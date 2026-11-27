@@ -153,6 +153,30 @@ def main() -> int:
         flat = " ".join(used_funcs)
         missing = [i for i in std_items if i.replace(" 표현하기", "").replace("하기", "").split("/")[0] not in flat]
         print(f"표준 기능 {len(std_items)}개 중 단원에 안 쓰인 것 {len(missing)}: {', '.join(missing)}")
+    # 2020 고시 성취기준 120개가 모두 자기 급의 실제 단원에 대응되는지
+    if not only:
+        import json
+        std = json.loads((HERE / "standard_2020_achievement.json").read_text(encoding="utf-8"))
+        amap = (HERE / "ACHIEVEMENT_MAP.md").read_text(encoding="utf-8")
+        units = set()
+        for path in HERE.glob("L*_*.md"):
+            lid = path.stem.split("_")[0]
+            t = path.read_text(encoding="utf-8")
+            if "## 단원 명세" in t:
+                units |= {f"{lid}.{u}" for u in re.findall(r"^### (U\d\d) ", t.split("## 단원 명세", 1)[1], re.M)}
+        mapped = 0
+        for k in "LSRW":
+            for g in "123456":
+                for i in range(1, 6):
+                    m = re.search(rf"^\| {k}{g}-{i} \|.*\| ([^|]*) \|$", amap, re.M)
+                    refs = [r.strip() for r in m.group(1).split(",")] if m else []
+                    ok_lv = {f"L{2*int(g)-1:02d}", f"L{2*int(g):02d}"}
+                    if not refs or any(r not in units or r.split(".")[0] not in ok_lv for r in refs):
+                        bad += 1
+                        print(f"성취기준 {k}{g}-{i} 대응 오류: {refs}")
+                    else:
+                        mapped += 1
+        print(f"2020 고시 성취기준 대응: {mapped}/120")
     print("violations:", bad)
     return 1 if bad else 0
 
