@@ -9,8 +9,8 @@ Half placement basis, in priority order:
   sejong:<book> u<unit>  - the item is a 목표 문법 of that unit in
                             세종한국어 회화 익힘책 (1~4) or 세종학당 한국어 5B/6B
                             (docs/data/sejong/syllabus_sejong*.json)
-  dr:<book>               - named for that book in the ChatGPT deep-research
-                            report (2026-11-27); secondary evidence
+  sejong:5A/6A u<unit>   - read from the 교재 구성표 of 세종학당 한국어 5A/6A
+                            (scanned PDF, rendered and read 2026-11-28)
   judgement               - linguistic sequencing: functional need of the
                             half's Can-do, form dependency, frequency
 
@@ -84,7 +84,8 @@ FIRST: dict[str, dict[str, str]] = {
         "-고 보다": "judgement", "-나 싶다": "judgement",
     },
     "5": {  # 5-1: 구체→추상(직업·교육·건강·예술·행복 평가)
-        "-는다는 것이": "dr:5A", "-기 나름이다": "dr:5A", "-는 법이다": "dr:5A",
+        "-는다는 것이": "sejong:5A u3", "-기 나름이다": "sejong:5A u2", "-는 법이다": "sejong:5A u9",
+        "는 말할 것도 없고": "sejong:5A u7",
         "-게 마련이다": "judgement", "-기에 따라": "judgement", "-기가 쉽다": "judgement",
         "-기만 하다": "judgement", "-기에 앞서(서)": "judgement",
         "-는 동시에": "judgement", "-는 듯하다": "judgement", "-는 이상": "judgement",
@@ -96,9 +97,10 @@ FIRST: dict[str, dict[str, str]] = {
         "-데": "judgement", "-는걸": "judgement", "-고말고": "judgement",
     },
     "6": {  # 6-1: 분석·요약·근거(현대 문어 논증)
-        "-는 한이 있어도": "dr:6A", "-을 바에": "dr:6A", "-건대": "judgement",
+        "-는 한이 있어도": "sejong:6A u3", "-을 바에": "sejong:6A u2", "-건대": "judgement",
+        "-으리라": "sejong:6A u9 (-으리라 여겨지던)",
         "-건만": "judgement", "-기로서니": "judgement", "-느니만큼": "judgement",
-        "-되": "judgement: 조건 단서(규정문)", "-은들": "judgement",
+        "-되": "sejong:6A u4", "-은들": "judgement",
         "-이라야": "judgement", "-자면1": "judgement", "-자면2": "judgement",
         "-기 일쑤이다": "judgement", "-기 짝이 없다": "judgement",
         "-는다는": "judgement", "-는다던가1": "judgement",
