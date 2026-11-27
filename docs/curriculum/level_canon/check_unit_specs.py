@@ -36,6 +36,30 @@ for r in csv.DictReader((HERE / "grammar_allocation.csv").open(encoding="utf-8")
             galloc[key] = r["level_id"]
 
 
+STD = (HERE / "STANDARD_CURRICULUM.md").read_text(encoding="utf-8")
+TOPICS = [t for t in re.findall(r"^\| ([^|]+?) \| [^|]+ \|$", STD.split("## 2.", 1)[1].split("## 3.", 1)[0], re.M)
+          if t not in ("범주",) and not t.startswith("-")]
+FUNCS: set[str] = set()
+for row in re.findall(r"^\| F\d [^|]+ \| ([^|]+) \|$", STD, re.M):
+    for item in row.split(","):
+        item = item.strip()
+        base = item.replace(" 표현하기", "")
+        for part in base.split("/"):
+            FUNCS.add(part.strip().replace("하기", "") )
+        FUNCS.add(item)
+
+
+def func_ok(name: str) -> bool:
+    inner = re.findall(r"\(([^)]*)\)", name)
+    cands = [re.sub(r"\(.*?\)", "", name)] + [c for i in inner for c in re.split(r"[·,]", i)]
+    for c in cands:
+        c = c.strip()
+        key = c.replace(" 표현하기", "").replace("하기", "")
+        if c in FUNCS or key in FUNCS or any(key and key in f for f in FUNCS):
+            return True
+    return False
+
+
 def words(line: str) -> list[str]:
     body = line.split(":", 1)[1]
     body = re.sub(r"\([^)]*\)", "", body)
@@ -45,6 +69,7 @@ def words(line: str) -> list[str]:
 def main() -> int:
     only = set(sys.argv[1:])
     bad = 0
+    used_funcs: set[str] = set()
     for path in sorted(HERE.glob("L*_*.md")):
         lid = path.stem.split("_")[0]
         if only and lid not in only:
@@ -76,6 +101,23 @@ def main() -> int:
                     elif grade and g > limit:
                         bad += 1
                         print(f"{lid} {unit} VOCAB {w} = {g}급 > 허용 {limit}급 ({line[2:7]})")
+            elif line.startswith("- 표준:"):
+                tm = re.search(r"주제\[(.*?)\] · 기능\[(.*?)\]", line)
+                if not tm:
+                    bad += 1
+                    print(f"{lid} {unit} 표준 줄 형식 오류")
+                    continue
+                for t in re.split(r"·(?![^(]*\))", tm.group(1)):
+                    t = re.sub(r"\(.*?\)", "", t).strip()
+                    if t not in TOPICS:
+                        bad += 1
+                        print(f"{lid} {unit} 표준 주제 아님: {t}")
+                for fn in re.split(r",(?![^(]*\))", tm.group(2)):
+                    fn = fn.strip()
+                    used_funcs.add(fn)
+                    if not func_ok(fn):
+                        bad += 1
+                        print(f"{lid} {unit} 표준 기능 아님: {fn}")
             elif line.startswith("- 문법:") and grade:
                 for f in words(line):
                     key = re.sub(r"\d+$", "", f)
@@ -105,6 +147,12 @@ def main() -> int:
                    and re.sub(r"\d+(\(\d\))?$", "", re.sub(r"\((?!\d\))[^)]*\)", "", r["form"])).strip() not in used]
         if missing:
             print(f"{path.stem.split('_')[0]} 단원에 안 붙은 문법 {len(missing)}: {', '.join(missing)}")
+    # function coverage over the whole course (52 standard functions)
+    if not only:
+        std_items = [i.strip() for row in re.findall(r"^\| F\d [^|]+ \| ([^|]+) \|$", STD, re.M) for i in row.split(",")]
+        flat = " ".join(used_funcs)
+        missing = [i for i in std_items if i.replace(" 표현하기", "").replace("하기", "").split("/")[0] not in flat]
+        print(f"표준 기능 {len(std_items)}개 중 단원에 안 쓰인 것 {len(missing)}: {', '.join(missing)}")
     print("violations:", bad)
     return 1 if bad else 0
 
