@@ -4,6 +4,7 @@ import argparse
 from dataclasses import dataclass
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 
@@ -37,6 +38,14 @@ FAMILIES = (
            'assets/illustrations/rewards/najeon/', 2),
     Family('spiele-reviewed', 'docs/assets/SPIELE_ANDROID_ARTWORK_20261103.json',
            'assets/illustrations/concept_c/spiele_preview/', 13),
+    Family('lernen-listening', 'docs/assets/LERNEN_LISTENING_ANDROID_ARTWORK_20261124.json',
+           'assets/illustrations/c_listening/', 75),
+    Family('einleitung-art', 'docs/assets/EINLEITUNG_ART_ANDROID_ARTWORK_20261124.json',
+           'assets/illustrations/einleitung_generated/', 35),
+    Family('games-art', 'docs/assets/GAMES_ART_ANDROID_ARTWORK_20261124.json',
+           'assets/illustrations/approved_games/', 29),
+    Family('dokkaebi-art', 'docs/assets/DOKKAEBI_ART_ANDROID_ARTWORK_20261124.json',
+           'assets/illustrations/dokkaebi_intro/', 17),
 )
 
 
@@ -171,8 +180,16 @@ def parse_manifest(text):
     return result
 
 
-def check_manifest(path, root=ROOT, families=FAMILIES):
-    expected, authorities = resolve_sources(root, families)
+def public_families():
+    return tuple(family for family in FAMILIES if not family.group.startswith('r16-'))
+
+
+def active_families():
+    return public_families() if os.getenv('HANGUL_PUBLIC_BUNDLE') == '1' else FAMILIES
+
+
+def check_manifest(path, root=ROOT, families=None):
+    expected, authorities = resolve_sources(root, active_families() if families is None else families)
     text = path.read_text(encoding='utf-8')
     if text != render_manifest(expected, authorities):
         raise ValueError('Stale artwork manifest; review authorities and regenerate explicitly')
@@ -183,7 +200,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true')
     args = parser.parse_args()
-    expected, authorities = resolve_sources()
+    expected, authorities = resolve_sources(families=active_families())
     output = ROOT / MANIFEST
     text = render_manifest(expected, authorities)
     if args.check:

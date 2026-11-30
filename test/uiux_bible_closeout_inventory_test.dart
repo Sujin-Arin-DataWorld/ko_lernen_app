@@ -111,9 +111,9 @@ void main() {
       }
     }
 
-    // Includes the C5 overview, R16 reference and existing indirect owners.
-    expect(seen, hasLength(132));
-    expect(documented, hasLength(132));
+    // Includes the C5 overview, R16 reference and public Hanok teaser.
+    expect(seen, hasLength(133));
+    expect(documented, hasLength(133));
     expect(seen.difference(documented), isEmpty);
     expect(documented.difference(seen), isEmpty);
   });

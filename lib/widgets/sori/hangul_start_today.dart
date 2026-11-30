@@ -1,3 +1,5 @@
+import '../../config/hanok_release.dart';
+
 import 'package:flutter/material.dart';
 
 import '../../l10n/generated/app_localizations.dart';
@@ -297,9 +299,11 @@ class HangulStartTodayLinks extends StatelessWidget {
           pair(
             _Shortcut(
               title: t.hangulStartTodayHanok,
-              subtitle: '$owned / 16',
+              subtitle: showUnfinishedHanok ? '$owned / 16' : null,
               artwork: Image.asset(
-                'assets/illustrations/concept_c/today/hanok-entrance.png',
+                showUnfinishedHanok
+                    ? 'assets/illustrations/concept_c/today/hanok-entrance.png'
+                    : hanokCourtyardTeaserAsset,
                 height: compact ? 30 : 41,
                 width: compact ? 31 : 64,
                 excludeFromSemantics: true,

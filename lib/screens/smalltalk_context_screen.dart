@@ -1,7 +1,13 @@
+import '../config/hanok_release.dart';
+
 import 'dart:async';
+
 import 'package:flutter/material.dart';
+
 import '../widgets/practice_magic.dart';
+
 import 'package:flutter/rendering.dart';
+
 import '../l10n/generated/app_localizations.dart';
 import '../models/practice_history.dart';
 import '../models/scenario.dart' show LocalizedText;
@@ -368,9 +374,8 @@ class _SmalltalkContextScreenState extends State<SmalltalkContextScreen> {
                     const SizedBox(height: Spacing.xs),
                     Text(
                       value.ko,
-                      style: SoriTextTheme.of(
-                        context,
-                      ).h3.copyWith(fontFamily: SoriFonts.learningKorean),
+                      style: SoriTextTheme.of(context).h3
+                          .copyWith(fontFamily: SoriFonts.learningKorean),
                     ),
                     const SizedBox(height: Spacing.xs),
                     _text(value),
@@ -709,9 +714,8 @@ class _SmalltalkContextScreenState extends State<SmalltalkContextScreen> {
                   ] else ...[
                     Text(
                       _expression!.text.ko,
-                      style: SoriTextTheme.of(
-                        context,
-                      ).h3.copyWith(fontFamily: SoriFonts.learningKorean),
+                      style: SoriTextTheme.of(context).h3
+                          .copyWith(fontFamily: SoriFonts.learningKorean),
                     ),
                     const SizedBox(height: Spacing.md),
                     if (_effectVisible)
@@ -866,7 +870,7 @@ class _SmalltalkContextScreenState extends State<SmalltalkContextScreen> {
                     ),
                   ),
                 ),
-                if (_complete) ...[
+                if (showUnfinishedHanok && _complete) ...[
                   const SizedBox(height: Spacing.md),
                   PracticeRaisedAction(
                     child: SoriButton.outlined(

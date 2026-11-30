@@ -1,0 +1,131 @@
+id,verdict,codes,example_korean_new,example_german_new,example_english_new,note
+vocab_b1_0032,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b2_0145,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b2_0146,REWRITE_TO_LEVEL,L4,명절이 되면 멀리 사는 친척들도 다 모여요.,"Zu den Feiertagen kommen auch die Verwandten, die weit weg wohnen, alle zusammen.","On holidays, even relatives who live far away all get together.",3어절 A1 틀을 -(으)면과 관형절로 B1화
+vocab_b1_0033,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0035,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0038,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0039,REWRITE_TO_LEVEL,L3;L4,포기하지 않으면 결국 성공하실 거예요.,"Wenn Sie nicht aufgeben, werden Sie am Ende Erfolg haben.","If you don't give up, you'll succeed in the end.",3어절 단문을 조건절로 B1화
+vocab_b1_0040,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0041,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0076,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0484,FIX_DE,T4;T1,,"Immer wenn es schwer war, hat mein Freund mich ermutigt.",,"Freundeskreis 우회형 제거, 자연스러운 한 형태"
+vocab_b1_0485,FIX_DE,T4;T1,,Ich habe einen traurigen Freund getröstet.,,Person aus meinem Freundeskreis 우회 제거
+vocab_b1_0486,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0083,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0087,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0099,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0100,KEEP,,,,,R3 스캐너 오탐 가능(드네요는 ㄹ탈락); 문장은 자연스러움
+vocab_b1_0101,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0102,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0103,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0487,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0488,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0489,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0449,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0450,REWRITE_TO_LEVEL,L4,전통차 부스는 입구 옆에 있어서 찾기 쉬워요.,Der Stand mit traditionellem Tee ist neben dem Eingang und deshalb leicht zu finden.,"The traditional-tea booth is next to the entrance, so it's easy to find.",A1 위치 틀을 -아서 -기 쉽다로 B1화
+vocab_a2_0451,FIX_KO+FIX_DE+FIX_EN,N1;N6;T1,한지 만들기를 체험하려면 먼저 줄을 서야 해요.,"Wenn man Hanji-Papierherstellung ausprobieren will, muss man sich zuerst anstellen.","To try making hanji paper, you have to line up first.","'체험하기 전에 줄을 서요'는 어색, 조건 구문으로 교정"
+vocab_a2_0452,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0453,REWRITE_TO_LEVEL,L4,안내원에게 물어보면 스탬프 위치를 알려 줘요.,"Wenn man den Guide fragt, sagt er einem, wo es den Stempel gibt.","If you ask the guide, they'll tell you where to get the stamp.","gloss Betreuer는 부정확(Guide/Infoperson 권장, gloss 변경 제외); 예문은 조건절로 B1화"
+vocab_a2_0454,REWRITE_TO_LEVEL,L4;T1,무료시식은 한 사람당 한 개만 드릴 수 있어요.,Pro Person können wir nur eine Kostprobe geben.,We can only give one free sample per person.,A1 N은 N이에요 틀 + DE 어색 교정
+vocab_a2_0455,RELEVEL,L1,,,,"5급 어휘, B2 이상 재배치; 예문 KO 해요체 vs DE Sie 명령 어긋남"
+vocab_a2_0456,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0457,REWRITE_TO_LEVEL,L4;T1,부스 운영시간이 여섯 시까지라서 서둘러야 해요.,"Die Öffnungszeit des Stands geht bis sechs Uhr, deshalb müssen wir uns beeilen.","The booth's opening hours run until six, so we need to hurry.",이유+의무 표현으로 B1화
+vocab_a2_0458,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0459,RELEVEL,L1,,,,"5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_a2_0460,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0004,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0018,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0031,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0034,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0042,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0077,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0078,RELEVEL,L1,,,,"5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_b1_0079,RELEVEL,L1,,,,"6급 어휘, C1 이상 후보(실용어면 C1)"
+vocab_b1_0088,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0089,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0152,REWRITE_TO_LEVEL,L4;T4,감기가 유행이라서 병원에 환자가 많아요.,"Gerade geht eine Erkältungswelle um, deshalb sind im Krankenhaus viele Patienten.","Colds are going around, so the hospital has lots of patients.","3어절 단문 B1화, DE 이중형 제거"
+vocab_b1_0153,REWRITE_TO_LEVEL,L3;L4,감기가 심해서 병원에서 주사를 맞았어요.,"Meine Erkältung war schlimm, deshalb bekam ich beim Arzt eine Spritze.","My cold was bad, so I got a shot at the doctor's.","2어절은 최소 3어절 미달, 이유절 추가"
+vocab_b1_0154,REWRITE_TO_LEVEL+FIX_DE,L4;T4,진찰을 받은 후에 의사가 처방전을 써 줬어요.,Nach der Untersuchung hat mir der Arzt ein Rezept ausgestellt.,"After the exam, the doctor wrote me a prescription.",DE 이중형 제거 + -(으)ㄴ 후에로 B1화
+vocab_b1_0155,REWRITE_TO_LEVEL,L3;L4,이가 너무 아파서 빨리 치료해야 해요.,"Mein Zahn tut so weh, dass er schnell behandelt werden muss.",My tooth hurts so much that I need to get it treated soon.,3어절 단문 B1화
+vocab_b1_0156,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0157,REWRITE_TO_LEVEL,L4,의사 선생님이 괜찮다고 해서 내일 퇴원할 수 있어요.,"Weil der Arzt grünes Licht gegeben hat, kann ich morgen entlassen werden.","The doctor said it's fine, so I can be discharged tomorrow.",간접화법 -다고 해서로 B1화
+vocab_b1_0158,REWRITE_TO_LEVEL,L3;L4;T1,열이 나서 약국에서 감기약을 샀어요.,Ich hatte Fieber und habe in der Apotheke Erkältungsmittel gekauft.,"I had a fever, so I bought cold medicine at the pharmacy.",3어절 단문 B1화; DE는 Erkältungsmittel이 자연스러움
+vocab_b1_0159,REWRITE_TO_LEVEL,L3;L4,머리가 너무 아픈데 두통약 있어요?,Mein Kopf tut so weh. Haben Sie Kopfschmerztabletten?,My head hurts so much. Do you have any headache medicine?,2어절 질문을 -는데 문장으로 B1화
+vocab_b1_0160,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0161,FIX_DE+FIX_EN,T6;T1,,"Weil mein Magen verstimmt war, habe ich ein Verdauungsmittel genommen.","My stomach was upset, so I took some digestive medicine.","속이 안 좋다=배탈, 인과 -아서 반영"
+vocab_b1_0162,FIX_DE,T6,,"Weil meine Augen trocken sind, nehme ich Augentropfen.",,-아서 인과 반영
+vocab_b1_0163,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a1_0325,RELEVEL,L1,,,,"5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_b1_0248,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0249,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0250,RELEVEL,L1,,,,"6급 어휘, C1 후보; 재배치 시 예문 DE 이중형(Mieter oder Mieterin)도 손볼 것"
+vocab_b1_0251,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0252,FIX_DE,T4,,"Ich habe mit dem Vermieter vereinbart, am Tag des Vertragsendes auszuziehen.",,"vermietende Person 우회 제거, '끝나는 날' 반영"
+vocab_b1_0253,FIX_DE,T4,,Nach Rücksprache mit dem Vermieter habe ich die Vertragslaufzeit um ein Jahr verlängert.,,Vermieterseite 우회 제거
+vocab_b1_0254,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0255,RELEVEL,L1,,,,"6급 어휘, C1 후보"
+vocab_b1_0256,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0257,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0258,RELEVEL,L1,,,,"5급 어휘, B2 이상 재배치; DE gloss 이중형 주의"
+vocab_b1_0259,FIX_EN,T1;T6,,,I sent my moving stuff ahead to the new home in the morning.,'first thing in the morning'은 '오전에 먼저'와 의미 어긋남
+vocab_a2_0149,RELEVEL,L1,,,,"5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_a2_0465,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0466,RELEVEL,L1,,,,"5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_a2_0467,RELEVEL,L1,,,,"5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_a2_0468,RELEVEL,L1,,,,"5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_a2_0469,RELEVEL,L1,,,,"5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_a2_0470,RELEVEL,L1,,,,"5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_a2_0471,RELEVEL,L1,,,,"5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_a2_0472,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0473,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0474,REWRITE_TO_LEVEL,L4,퇴근한 후에 방을 보러 가기로 했어요.,"Ich habe mir vorgenommen, nach Feierabend ein Zimmer zu besichtigen.",I decided to go look at a room after work.,"A2 -(으)러 가요를 -(으)ㄴ 후에, -기로 하다로 B1화"
+vocab_a2_0475,RELEVEL,L1,,,,"5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_a2_0476,RELEVEL,L1,,,,"5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_b1_0392,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0393,KEEP,,,,,gloss Leistungsrahmen보다 Leistungsumfang가 자연스러움(gloss 변경 제외)
+vocab_b1_0394,NEEDS_JIN,N1;N6,,,,표제어가 비원어민 조어(자기부담금/본인 부담금이 자연); 예문은 무난
+vocab_b1_0395,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0396,RELEVEL,L1,,,,"5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_b1_0397,RELEVEL,L1,,,,"5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_b1_0398,RELEVEL,L1,,,,"5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_b1_0399,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0400,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0401,RELEVEL,L1,,,,"5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_b1_0402,NEEDS_JIN,N1;N6,,,,표제어가 어색한 풀이(특약/추가 보장이 자연); 대체 여부 결정 필요
+vocab_b1_0403,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0437,FIX_DE+FIX_EN,T6,,Im Stationsbüro habe ich nach Fundsachen aus der U-Bahn gefragt.,I asked the station office about lost items on the subway.,"'지하철' 누락 보완, 복수 처리"
+vocab_a2_0438,KEEP,,,,,gloss finden은 '주워서 보관'과 차이(gloss 변경 제외)
+vocab_a2_0439,KEEP,,,,,gloss Aufbewahrung/holding desk보다 보관함=Fach/locker가 정확(gloss 변경 제외)
+vocab_a2_0440,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0441,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0442,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0443,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0444,FIX_DE,T1,,"Wenn man seinen Namen auf die persönlichen Sachen schreibt, findet man sie leichter.",,Habseligkeiten은 고어투
+vocab_a2_0445,FIX_DE,T6,,Ich habe meine Telefonnummer auf das Etikett innen in der Tasche geschrieben.,,"썼어요(행위) 반영, 전화번호 누락 보완"
+vocab_a2_0446,RELEVEL,L1,,,,"5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_a2_0447,FIX_DE+FIX_EN,T6,,"Nach der Aufbewahrungsfrist wird der Gegenstand weitergegeben, heißt es.",They say the item gets moved after the holding period.,-ㄴ대요 전언 누락 보완
+vocab_a2_0448,RELEVEL,L1,,,,"5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_b1_0104,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0105,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0106,REWRITE_TO_LEVEL,L3;L4,아침마다 뉴스를 보면서 커피를 마셔요.,Jeden Morgen schaue ich Nachrichten und trinke dabei Kaffee.,Every morning I watch the news while drinking coffee.,3어절 단문을 -(으)면서로 B1화
+vocab_b1_0107,REWRITE_TO_LEVEL+FIX_DE,L4;T4;N5,제가 좋아하는 배우가 나와서 그 드라마를 봐요.,"Ich schaue die Serie, weil mein Lieblingsschauspieler mitspielt.",I watch that drama because my favorite actor is in it.,"맥락 보완, DE 이중형 제거"
+vocab_b1_0108,REWRITE_TO_LEVEL,L4,친구가 표를 구해 줘서 주말에 공연을 보러 가요.,"Ein Freund hat Karten besorgt, deshalb gehe ich am Wochenende zu einer Aufführung.","A friend got me tickets, so I'm going to see a show this weekend.",-아서 이유절로 B1화
+vocab_b1_0109,REWRITE_TO_LEVEL+FIX_DE,L3;L4;T4,불이 꺼지고 나서 가수가 무대에 올라갔어요.,"Nachdem das Licht ausgegangen war, ging der Sänger auf die Bühne.","After the lights went out, the singer went up on stage.","3어절 단문을 -고 나서로 B1화, DE 이중형 제거"
+vocab_b1_0110,REWRITE_TO_LEVEL,L4,한국 문학에 관심이 생겨서 책을 읽기 시작했어요.,"Ich habe Interesse an koreanischer Literatur bekommen und angefangen, Bücher zu lesen.",I got interested in Korean literature and started reading books.,A2 관심이 있다를 B1 변화 표현으로
+vocab_b1_0111,REWRITE_TO_LEVEL,L4,이 마을은 오랫동안 전통을 지켜 왔어요.,Dieses Dorf bewahrt seine Tradition seit langer Zeit.,This village has kept its traditions for a long time.,-아/어 오다로 B1화
+vocab_b1_0112,REWRITE_TO_LEVEL,L4,이 노래가 유행하면서 가수도 유명해졌어요.,"Seit dieses Lied angesagt ist, ist auch der Sänger bekannt geworden.","As this song caught on, the singer became famous too.","-(으)면서, -아/어지다로 B1화"
+vocab_b1_0113,REWRITE_TO_LEVEL,L3;L4,미술관에 가려면 어느 역에서 내려야 해요?,"An welcher Station muss ich aussteigen, um zum Kunstmuseum zu kommen?",Which station should I get off at to go to the art museum?,3어절 A1 질문을 -(으)려면 -아/어야 하다로 B1화
+vocab_b1_0114,REWRITE_TO_LEVEL,L3;L4,박물관은 월요일에 쉬는데 화요일에 같이 갈까요?,Das Museum ist montags zu. Wollen wir am Dienstag zusammen hingehen?,"The museum is closed on Mondays, so should we go together on Tuesday?",3어절 단문을 -는데로 B1화
+vocab_b1_0115,REWRITE_TO_LEVEL,L3;L4,여행 기념품을 사려는데 어디에서 팔아요?,Ich möchte Reisesouvenirs kaufen. Wo werden die verkauft?,I'd like to buy a travel souvenir. Where do they sell them?,3어절 질문을 -(으)려는데로 B1화
+vocab_b1_0128,REWRITE_TO_LEVEL,L3;L4,자판기를 쓰려고 지폐를 동전으로 바꿨어요.,Für den Automaten habe ich den Geldschein in Münzen gewechselt.,I changed the bill into coins to use the vending machine.,3어절 단문에 목적 -(으)려고 추가
+vocab_b1_0129,REWRITE_TO_LEVEL,L3;L4,주차비를 내려는데 동전이 하나도 없어요.,"Ich will die Parkgebühr bezahlen, habe aber keine einzige Münze.","I am paying for parking, but I have no coins at all.",3어절 단문을 -(으)려는데로 B1화
+vocab_b1_0130,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0131,REWRITE_TO_LEVEL,L3;L4,월급을 받으면 먼저 공과금을 내요.,"Wenn ich mein Gehalt bekomme, bezahle ich zuerst die Nebenkosten.","When I get paid, I pay the utility bills first.",3어절 단문을 -(으)면으로 B1화
+vocab_b1_0132,REWRITE_TO_LEVEL,L3;L4,아무 데나 주차했다가 벌금을 냈어요.,Ich habe irgendwo geparkt und musste dafür ein Bußgeld zahlen.,I parked just anywhere and ended up paying a fine.,-았/었다가로 B1화
+vocab_b1_0133,REWRITE_TO_LEVEL,L4,여행을 가려고 매달 조금씩 예금하고 있어요.,Für eine Reise lege ich jeden Monat etwas Geld auf mein Sparkonto.,I'm putting a little money into savings every month for a trip.,A2 존재문을 목적절로 B1화
+vocab_b1_0134,REWRITE_TO_LEVEL,L4,서울은 생활비가 많이 들어서 아껴 써야 해요.,"In Seoul sind die Lebenshaltungskosten hoch, deshalb muss man sparsam sein.","Living costs in Seoul are high, so you have to be thrifty.",이유+의무로 B1화
+vocab_b1_0135,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0136,REWRITE_TO_LEVEL,L3;L4,입장료에 음성 안내도 포함되어 있나요?,Ist im Eintrittspreis auch ein Audioguide enthalten?,Does the admission fee include an audio guide?,"2어절 질문은 최소 어절 미달, 포함 표현으로 B1화"
+vocab_b1_0137,REWRITE_TO_LEVEL,L3;L4,현금 말고 카드로 지불해도 괜찮을까요?,Kann ich statt bar auch mit Karte bezahlen?,Would it be okay to pay by card instead of cash?,3어절 질문을 완곡 허락 요청으로 B1화
+vocab_b1_0138,REWRITE_TO_LEVEL,L3;L4,거스름돈을 받고 나서 금액이 맞는지 확인했어요.,"Nachdem ich das Wechselgeld bekommen hatte, habe ich geprüft, ob der Betrag stimmt.","After getting my change, I checked that the amount was right.","2어절은 최소 어절 미달, -고 나서/-는지로 B1화"

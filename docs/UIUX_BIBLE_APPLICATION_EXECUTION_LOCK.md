@@ -353,6 +353,7 @@ not disappear from phase review.
 | `C5CatalogOverview` | Catalog-owned native C overview | Parent owns typed launch, lock/details, history and catalog toggle; overview binds native labels and 48dp actions without a new route or progress writer | C5 kernel/catalog capture and route regression | C5 native 2026-10-30 |
 | `SoriStageGyeScreen` | safe viewport + embedded Gye | Preserve chooser/membership behavior | R/D Gye | 2C |
 | `SoriStageHanokScreen` | safe viewport + shortcut tiles | Preserve approved shortcuts/assets/evidence | R/D Hanok shortcuts | 2D |
+| `HanokTeaserScreen` | public Hanok tab and gated route fallback | Show the approved empty courtyard and return to learning | Teaser navigation and large-text tests | 2D |
 | `SoriStageRewardReceiptSheet` | Sori sheet + semantics | Keep evidence/result hierarchy | dedicated receipt | 2D |
 | `DiscoverScreen` | Std supporting catalog | Keep dormant/supporting surface aligned; do not add a route | R/D discover | 2B |
 | `BookshelfScreen` / `WordbookSearchScreen` / `HardWordsScreen` | Std compatibility wrappers around `BookshelfBody`, `WordbookSearchBody`, and `HardWordsBody` | Keep direct construction usable without duplicating route chrome inside the My Words tabs | D My Words bodies + existing focused suites | 5C |
