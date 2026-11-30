@@ -1,3 +1,5 @@
+import '../config/hanok_release.dart';
+
 import 'package:flutter/material.dart';
 
 import '../l10n/generated/app_localizations.dart';
@@ -327,24 +329,26 @@ List<DiscoverCatalogEntry> discoverCatalog(AppL10n t) =>
         accent: SoriColors.goldOnLight,
         route: '/dojangcheop',
       ),
-      DiscoverCatalogEntry(
-        id: 'hanok',
-        purpose: DiscoverPurpose.forMe,
-        icon: Icons.home_work_outlined,
-        title: t.hanokWorldTitle,
-        subtitle: t.hanokWorldIntro,
-        searchTerms: const ['hanok', 'house', 'map', 'rooms'],
-        accent: SoriColors.primary,
-        route: '/hanok',
-      ),
-      DiscoverCatalogEntry(
-        id: 'sarangbang',
-        purpose: DiscoverPurpose.forMe,
-        icon: Icons.chair_outlined,
-        title: t.sarangbangTitle,
-        subtitle: t.sarangbangHubDesc,
-        searchTerms: const ['sarangbang', 'room', 'rewards', 'study'],
-        accent: SoriColors.goldOnLight,
-        route: '/sarangbang',
-      ),
+      if (showUnfinishedHanok)
+        DiscoverCatalogEntry(
+          id: 'hanok',
+          purpose: DiscoverPurpose.forMe,
+          icon: Icons.home_work_outlined,
+          title: t.hanokWorldTitle,
+          subtitle: t.hanokWorldIntro,
+          searchTerms: const ['hanok', 'house', 'map', 'rooms'],
+          accent: SoriColors.primary,
+          route: '/hanok',
+        ),
+      if (showUnfinishedHanok)
+        DiscoverCatalogEntry(
+          id: 'sarangbang',
+          purpose: DiscoverPurpose.forMe,
+          icon: Icons.chair_outlined,
+          title: t.sarangbangTitle,
+          subtitle: t.sarangbangHubDesc,
+          searchTerms: const ['sarangbang', 'room', 'rewards', 'study'],
+          accent: SoriColors.goldOnLight,
+          route: '/sarangbang',
+        ),
     ]);

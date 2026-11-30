@@ -1,3 +1,5 @@
+import '../config/hanok_release.dart';
+
 import 'package:flutter/material.dart';
 
 import '../l10n/generated/app_localizations.dart';
@@ -428,7 +430,9 @@ List<Widget> _introContent(
         aspectRatio: 393 / 220,
         child: kHanokWorldUpdating
             ? Image.asset(
-                'assets/illustrations/hanok/estate_overview.webp',
+                showUnfinishedHanok
+                    ? 'assets/illustrations/hanok/estate_overview.webp'
+                    : hanokCourtyardTeaserAsset,
                 key: const ValueKey('gye-current-preview'),
                 fit: BoxFit.contain,
                 semanticLabel: t.soriStageGyeUpdating,
@@ -813,7 +817,9 @@ class _GyeCard extends StatelessWidget {
             aspectRatio: GyeHanok.isComplete(gye) ? 1600 / 1700 : 16 / 7,
             child: kHanokWorldUpdating
                 ? Image.asset(
-                    'assets/illustrations/hanok/estate_overview.webp',
+                    showUnfinishedHanok
+                        ? 'assets/illustrations/hanok/estate_overview.webp'
+                        : hanokCourtyardTeaserAsset,
                     fit: BoxFit.contain,
                     semanticLabel: t.soriStageGyeUpdating,
                   )
@@ -875,18 +881,16 @@ Future<void> showGyeChooser(BuildContext context) async {
               ),
               title: Text(t.gyeChooserCreate),
               onTap: () {
-                Navigator.of(
-                  sheetCtx,
-                ).pop((route: '/gye/create', arguments: null));
+                Navigator.of(sheetCtx)
+                    .pop((route: '/gye/create', arguments: null));
               },
             ),
             ListTile(
               leading: const Icon(Icons.login_rounded, color: SoriColors.info),
               title: Text(t.gyeChooserJoin),
               onTap: () {
-                Navigator.of(
-                  sheetCtx,
-                ).pop((route: '/gye/join', arguments: null));
+                Navigator.of(sheetCtx)
+                    .pop((route: '/gye/join', arguments: null));
               },
             ),
             const SizedBox(height: Spacing.sm),
@@ -896,8 +900,7 @@ Future<void> showGyeChooser(BuildContext context) async {
     ),
   );
   if (destination != null && context.mounted) {
-    await Navigator.of(
-      context,
-    ).pushNamed(destination.route, arguments: destination.arguments);
+    await Navigator.of(context)
+        .pushNamed(destination.route, arguments: destination.arguments);
   }
 }

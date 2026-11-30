@@ -1,4 +1,6 @@
+import '../config/hanok_release.dart';
 import '../data/canonical_companion_art.dart';
+
 import 'package:flutter/material.dart';
 
 import '../l10n/generated/app_localizations.dart';
@@ -136,7 +138,7 @@ class _DojangcheopScreenState extends State<DojangcheopScreen>
             ),
           ),
         ],
-        if (got > 0) ...[
+        if (showUnfinishedHanok && got > 0) ...[
           const SizedBox(height: Spacing.lg),
           // 도장은 이 컬렉션에 남으면서 개인 방에도 한 번 배치할 수
           // 있다. 획득 상태와 방 배치는 서로 다른 투영이다.
@@ -152,9 +154,8 @@ class _DojangcheopScreenState extends State<DojangcheopScreen>
                   container: true,
                   child: Text(
                     t.dojangDecorHintBody,
-                    style: SoriTextTheme.of(
-                      context,
-                    ).bodySmall.copyWith(color: s.textMuted),
+                    style: SoriTextTheme.of(context).bodySmall
+                        .copyWith(color: s.textMuted),
                   ),
                 ),
                 const SizedBox(height: Spacing.md),
@@ -273,16 +274,14 @@ class _StampSeriesSection extends StatelessWidget {
           const SizedBox(height: Spacing.xs),
           Text(
             body,
-            style: SoriTextTheme.of(
-              context,
-            ).bodySmall.copyWith(color: surfaces.textMuted),
+            style: SoriTextTheme.of(context).bodySmall
+                .copyWith(color: surfaces.textMuted),
           ),
           const SizedBox(height: Spacing.xs),
           Text(
             t.dojangProgress(got, motifs.length),
-            style: SoriTextTheme.of(
-              context,
-            ).meta.copyWith(color: SoriColors.contentCta),
+            style: SoriTextTheme.of(context).meta
+                .copyWith(color: SoriColors.contentCta),
           ),
           const SizedBox(height: Spacing.md),
           LayoutBuilder(
