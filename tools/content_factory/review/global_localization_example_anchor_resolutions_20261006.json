@@ -17,7 +17,8 @@
         "vocab_b2_0203#example", "vocab_a2_0259#example", "vocab_b2_0309#example",
         "vocab_a1_0266#example", "vocab_a2_0306#example", "vocab_a2_0339#example",
         "vocab_a2_0464#example", "vocab_a1_0435#example", "vocab_a2_0485#example",
-        "vocab_a2_0494#example", "vocab_a1_0719#example"
+        "vocab_a2_0494#example", "vocab_a1_0719#example",
+        "vocab_b1_0232#example", "vocab_b1_0241#example"
       ]
     },
     "multiword_realization": {

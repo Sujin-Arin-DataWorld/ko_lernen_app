@@ -1,0 +1,131 @@
+id,verdict,codes,example_korean_new,example_german_new,example_english_new,note
+vocab_b1_0080,KEEP,,,,,
+vocab_b1_0085,KEEP,,,,,
+vocab_b1_0236,REWRITE_TO_LEVEL,L3;L4,시험 기간이라서 요즘 도서관에서 늦게까지 공부해요.,"Es ist Prüfungszeit, deshalb lerne ich in letzter Zeit bis spät in der Bibliothek.","It's exam period, so lately I've been studying at the library until late.",B1 용법으로 재작성
+vocab_b1_0237,KEEP,,,,,
+vocab_b1_0238,REWRITE_TO_LEVEL,L3;L4,평일에는 회사에서 일하는데 주말에는 쉬어요.,"Unter der Woche arbeite ich in einer Firma, am Wochenende habe ich frei.","I work at a company on weekdays, but I rest on weekends.",B1 용법으로 재작성
+vocab_b1_0239,REWRITE_TO_LEVEL,L3;L4,이번 연휴에 여행을 가려고 하는데 같이 갈래요?,"Ich will über die langen Feiertage verreisen, kommst du mit?",I'm planning a trip over this long holiday. Do you want to come along?,B1 용법으로 재작성
+vocab_b1_0240,REWRITE_TO_LEVEL,L3;L4,세월이 지나면서 부모님도 나이가 많이 드셨어요.,Mit den Jahren sind meine Eltern viel älter geworden.,"As the years have passed, my parents have gotten a lot older.",B1 용법으로 재작성
+vocab_b1_0241,REWRITE_TO_LEVEL,L3;L4,저는 서울에서 태어났지만 부산에서 자랐어요.,"Ich bin in Seoul geboren, aber in Busan aufgewachsen.","I was born in Seoul, but I grew up in Busan.",B1 용법으로 재작성
+vocab_b1_0243,KEEP,,,,,
+vocab_b1_0244,KEEP,,,,,
+vocab_b1_0245,KEEP,,,,,
+vocab_b1_0246,REWRITE_TO_LEVEL,L3;L4,미래를 위해 매달 월급의 일부를 저축하고 있어요.,Für die Zukunft spare ich jeden Monat einen Teil meines Gehalts.,I'm saving part of my salary every month for the future.,B1 용법으로 재작성
+vocab_b1_0247,REWRITE_TO_LEVEL,L3;L4,옛날에는 여기가 시장이었는데 지금은 공원이 됐어요.,"Früher war hier ein Markt, aber jetzt ist es ein Park geworden.","This used to be a market, but now it's turned into a park.",B1 용법으로 재작성
+vocab_b1_0452,KEEP,,,,,
+vocab_b1_0453,FIX_DE+FIX_EN,N1;T1,,Ich lese die Regeln zur Rückerstattung in der Buchungsbestätigung noch einmal nach.,I'm rereading the refund policy in the booking confirmation.,DE Erstattungsregel 직역투; EN 'on the' 수정
+vocab_b1_0454,RELEVEL,L1,,,,nikl 5급: B2 권장
+vocab_b1_0455,KEEP,,,,,
+vocab_b1_0456,FIX_KO,N1;N6,숙소 이월이 되는지 저녁에 답변을 준대요.,"Ob eine Übernachtungsverschiebung möglich ist, sagen sie am Abend.",They will say this evening whether a stay shift is possible.,'답변 달래요'는 '답을 해 달라'는 뜻이라 오역; 표제어 숙소 이월 자체가 부자연스러움
+vocab_b1_0457,RELEVEL,L1,,,,nikl 5급: B2 권장; gloss Check-in-Schluss는 탑승 마감과 어긋남(Boarding-Ende)
+vocab_b1_0458,KEEP,,,,,
+vocab_b1_0459,FIX_DE+FIX_EN,T1,,Die Nachricht zur Neuzuweisung der Sitzplätze kam eine Stunde vor der Abfahrt.,The seat reassignment text arrived an hour before departure.,'reseating text' 부자연스러움
+vocab_b1_0460,KEEP,,,,,
+vocab_b1_0461,RELEVEL,L1,,,,nikl 5급: B2 권장
+vocab_b1_0462,KEEP,,,,,
+vocab_b1_0463,KEEP,,,,,표제어가 연어 덩어리지만 예문은 자연스러움
+vocab_a2_0344,FIX_KO,N1;N5,좌석 배정 때문에 자리가 멀어서 현우와 쪽지로 이야기했어요.,"Wegen der Sitzzuweisung saßen wir weit auseinander, also schrieben Hyunwoo und ich Zettel.","Because of the seat assignment we were seated far apart, so Hyunwoo and I passed notes.",'배정이 떨어져서' 모호; topic이 Partnerschaft로 잘못 붙음
+vocab_b1_0140,REWRITE_TO_LEVEL,L3;L4,열차가 곧 출발하니까 서둘러 타세요.,"Der Zug fährt gleich ab, steigen Sie bitte schnell ein.","The train is about to leave, so please hurry and get on.",B1 용법으로 재작성
+vocab_b1_0141,KEEP,,,,,
+vocab_b1_0142,REWRITE_TO_LEVEL,L3;L4,교통카드를 충전하려고 편의점에 들렀어요.,"Ich bin kurz bei einem Convenience-Store vorbeigegangen, um meine Verkehrskarte aufzuladen.",I stopped by a convenience store to top up my transit card.,B1 용법으로 재작성
+vocab_b1_0143,REWRITE_TO_LEVEL,L3;L4,공항철도로 갈아타려면 다음 역에서 내리세요.,"Wenn Sie in die Flughafenlinie umsteigen wollen, steigen Sie an der nächsten Station aus.","If you want to transfer to the airport line, get off at the next station.",B1 용법으로 재작성
+vocab_b1_0144,KEEP,,,,,
+vocab_b1_0145,KEEP,,,,,
+vocab_b1_0146,KEEP,,,,,
+vocab_b1_0147,REWRITE_TO_LEVEL,L3;L4,버스가 완전히 정차한 후에 내려 주세요.,"Bitte steigen Sie erst aus, wenn der Bus vollständig angehalten hat.",Please get off after the bus has come to a complete stop.,B1 용법으로 재작성
+vocab_b1_0148,REWRITE_TO_LEVEL,L3;L4,부산은 관광으로 유명해서 주말마다 사람이 많아요.,"Busan ist für den Tourismus bekannt, deshalb ist dort jedes Wochenende viel los.","Busan is famous for tourism, so it's crowded every weekend.",B1 용법으로 재작성
+vocab_b1_0149,REWRITE_TO_LEVEL,L3;L4,비상구가 어디에 있는지 미리 확인해 두세요.,"Prüfen Sie bitte vorher, wo sich der Notausgang befindet.",Please check ahead of time where the emergency exit is.,B1 용법으로 재작성
+vocab_b1_0150,REWRITE_TO_LEVEL,L3;L4,입장권을 미리 예매하면 줄을 서지 않아도 돼요.,"Wenn man die Eintrittskarte vorher bucht, muss man nicht anstehen.","If you book admission tickets in advance, you don't have to wait in line.",B1 용법으로 재작성
+vocab_b1_0151,FIX_DE,T1,,Am Eingang hängt ein Aushang.,,gloss Hinweisblatt는 부자연스러움(Aushang 권장)
+vocab_a2_0109,REWRITE_TO_LEVEL,L3;L4,다음 교차로를 지나서 편의점 앞에서 내려 주세요.,Lassen Sie mich bitte nach der nächsten Kreuzung vor dem Convenience-Store raus.,"After the next intersection, please drop me off in front of the convenience store.",B1 용법으로 재작성
+vocab_b1_0212,REWRITE_TO_LEVEL,L3;L4,체크아웃한 뒤에 가방을 호텔에 맡기고 시내를 구경했어요.,Nach dem Check-out habe ich die Tasche im Hotel abgegeben und die Stadt besichtigt.,"After checking out, I left my bag at the hotel and looked around the city.",B1 용법으로 재작성
+vocab_b1_0213,REWRITE_TO_LEVEL,L3;L4,손님이 오시기 전에 거실을 치워야 해요.,"Bevor die Gäste kommen, muss ich das Wohnzimmer aufräumen.",I have to tidy up the living room before the guests arrive.,B1 용법으로 재작성
+vocab_b1_0215,REWRITE_TO_LEVEL,L3;L4,길에서 지갑을 주워서 경찰서에 가져다줬어요.,Ich habe auf der Straße eine Geldbörse aufgehoben und sie zur Polizei gebracht.,I picked up a wallet on the street and took it to the police station.,B1 용법으로 재작성
+vocab_b1_0216,FIX_DE+FIX_EN,T1,,Ich habe eine Katze.,I have a cat.,'Ich halte'·'I am raising'은 부자연스러움
+vocab_b1_0217,REWRITE_TO_LEVEL,L3;L4,우표를 모으면서 세계 여러 나라에 대해 알게 됐어요.,Beim Briefmarkensammeln habe ich viel über verschiedene Länder erfahren.,Collecting stamps taught me about many countries around the world.,B1 용법으로 재작성
+vocab_b1_0218,REWRITE_TO_LEVEL,L3;L4,방학 동안 아르바이트로 돈을 벌어서 여행을 갔어요.,In den Semesterferien habe ich mit einem Nebenjob Geld verdient und bin verreist.,I earned money from a part-time job during break and went on a trip.,B1 용법으로 재작성
+vocab_b1_0219,REWRITE_TO_LEVEL,L3;L4,할머니가 사과를 깎아 주셔서 맛있게 먹었어요.,"Meine Oma hat mir einen Apfel geschält, den ich mit Appetit gegessen habe.","My grandma peeled an apple for me, and I enjoyed eating it.",B1 용법으로 재작성
+vocab_b1_0220,REWRITE_TO_LEVEL,L3;L4,삼 년 사귄 남자친구와 지난달에 헤어졌어요.,"Letzten Monat habe ich mich von meinem Freund getrennt, mit dem ich drei Jahre zusammen war.",Last month I broke up with my boyfriend of three years.,2어절 → B1 용법으로 재작성
+vocab_b1_0221,REWRITE_TO_LEVEL,L3;L4,바빠서 친구와의 약속을 깜빡 잊어버렸어요.,"Ich war so beschäftigt, dass ich die Verabredung mit meinem Freund völlig vergessen habe.",I was busy and completely forgot my plans with a friend.,B1 용법으로 재작성
+vocab_b1_0222,REWRITE_TO_LEVEL,L3;L4,컴퓨터가 고장 나서 서비스 센터에서 고쳐야 해요.,"Mein Computer ist kaputtgegangen, deshalb muss ich ihn im Service-Center reparieren lassen.","My computer broke down, so I need to get it fixed at the service center.",B1 용법으로 재작성
+vocab_b1_0223,REWRITE_TO_LEVEL,L3;L4,강아지가 좋아하니까 공을 멀리 던져 주세요.,"Der Welpe mag das, also wirf den Ball bitte weit.","The puppy likes it, so please throw the ball far.",B1 용법으로 재작성
+vocab_b1_0416,KEEP,,,,,
+vocab_b1_0417,KEEP,,,,,
+vocab_b1_0418,KEEP,,,,,
+vocab_b1_0419,FIX_DE+FIX_EN,T1,,Beim Einweisen auf der Straße trage ich eine Warnweste.,I wear a safety vest when I guide people on the road.,Wegweisung·'street guidance' 부자연스러움
+vocab_b1_0420,RELEVEL,L1,,,,nikl 5급: B2 권장
+vocab_b1_0421,KEEP,,,,,
+vocab_b1_0422,FIX_DE,T1,,Ich habe die Rolle groß auf das Namensschild geschrieben.,,원문이 '썼어요'와 동사 불일치(steht)
+vocab_b1_0423,RELEVEL,L1,,,,nikl 5급: B2 권장; EN 'emergency chain' 어색
+vocab_b1_0424,RELEVEL,L1,,,,nikl 5급: B2 권장
+vocab_b1_0425,KEEP,,,,,gloss Ablösezeit보다 Schichtwechsel이 흔함
+vocab_b1_0426,KEEP,,,,,
+vocab_b1_0427,RELEVEL,L1,,,,nikl 5급: B2 권장
+vocab_b1_0067,KEEP,,,,,
+vocab_b1_0068,KEEP,,,,,
+vocab_b1_0069,KEEP,,,,,
+vocab_b1_0070,REWRITE_TO_LEVEL,L3;L4,큰 문제 없이 일정대로 진행하고 있어요.,Alles läuft ohne größere Probleme nach Zeitplan.,Everything is going according to schedule without any big problems.,3어절·단순 문형 보강
+vocab_b1_0071,RELEVEL,L1,,,,nikl 5급: B2 권장
+vocab_b1_0072,KEEP,,,,,
+vocab_b1_0073,RELEVEL,L1,,,,nikl 5급: B2 권장
+vocab_b1_0074,KEEP,,,,,
+vocab_b1_0075,KEEP,,,,,
+vocab_b1_0090,KEEP,,,,,
+vocab_a2_0123,FIX_DE,T1,,Unser Chef ist ein bisschen pingelig.,,anspruchsvoll은 긍정 뉘앙스라 까다롭다와 어긋남
+vocab_a2_0237,RELEVEL,L1,,,,nikl 5급: B2 권장; gloss 남성 단일형
+vocab_b1_0164,FIX_EN,T1,,,I'm going on a business trip to Busan next week.,현재형 'I go'는 부자연스러움
+vocab_b1_0165,REWRITE_TO_LEVEL,L3;L4,형이 이번에 승진했다는 소식을 듣고 바로 전화했어요.,"Als ich erfuhr, dass mein großer Bruder befördert wurde, habe ich ihn sofort angerufen.","When I heard my older brother got promoted, I called him right away.",2어절 → B1 용법으로 재작성
+vocab_b1_0166,REWRITE_TO_LEVEL,L3;L4,형이 대학을 졸업한 후에 은행에 취직했어요.,Nach dem Studium hat mein großer Bruder eine Stelle bei einer Bank gefunden.,"After graduating from college, my older brother got a job at a bank.",B1 용법으로 재작성
+vocab_b1_0167,RELEVEL,L1,,,,nikl 5급: B2 권장; DE gloss 이중형 정리 필요
+vocab_b1_0168,REWRITE_TO_LEVEL,L3;L4,오늘은 업무가 많아서 점심도 못 먹었어요.,"Heute hatte ich so viel zu tun, dass ich nicht einmal zu Mittag essen konnte.",I had so much work today that I couldn't even eat lunch.,B1 용법으로 재작성
+vocab_b1_0169,REWRITE_TO_LEVEL,L3;L4,저는 주말에도 근무하기 때문에 쉬는 날이 평일이에요.,"Weil ich auch am Wochenende arbeite, habe ich unter der Woche frei.","Since I work on weekends too, my days off are on weekdays.",B1 용법으로 재작성
+vocab_b1_0170,REWRITE_TO_LEVEL,L3;L4,비자를 신청하려면 서류를 미리 준비해 주세요.,"Wenn Sie ein Visum beantragen wollen, bereiten Sie bitte vorher die Unterlagen vor.","If you want to apply for a visa, please prepare the documents in advance.",B1 용법으로 재작성
+vocab_b1_0171,KEEP,,,,,
+vocab_b1_0172,REWRITE_TO_LEVEL,L3;L4,계약서를 읽어 보신 후에 여기에 서명해 주세요.,"Bitte unterschreiben Sie hier, nachdem Sie den Vertrag gelesen haben.",Please sign here after you've read the contract.,B1 용법으로 재작성
+vocab_b1_0173,REWRITE_TO_LEVEL,L3;L4,열심히 준비한 덕분에 시험에 합격했어요!,Dank der intensiven Vorbereitung habe ich die Prüfung bestanden!,"Thanks to all my hard preparation, I passed the exam!",2어절 → B1 용법으로 재작성
+vocab_b1_0174,FIX_DE,T4,,Die Firma sucht neue Mitarbeiter.,,Mitarbeitende 우회형 제거
+vocab_b1_0175,REWRITE_TO_LEVEL,L3;L4,버스가 늦게 와서 오늘 회사에 지각했어요.,"Der Bus kam spät, deshalb bin ich heute zu spät zur Arbeit gekommen.","The bus came late, so I was late for work today.",B1 용법으로 재작성
+vocab_b1_0260,KEEP,,,,,
+vocab_b1_0261,KEEP,,,,,gloss 'Teilnahme oder Absage'는 어색하나 변경 불가
+vocab_b1_0262,RELEVEL,L1,,,,nikl 6급: C1 권장
+vocab_b1_0263,FIX_DE,T6,,Für die Besprechung am Nachmittag habe ich einen Besprechungsraum im dritten Stock reserviert.,,회의실 의미 누락
+vocab_b1_0264,KEEP,,,,,
+vocab_b1_0265,RELEVEL,L1,,,,nikl 5급: B2 권장
+vocab_b1_0266,RELEVEL,L1,,,,nikl 6급: C1 권장
+vocab_b1_0267,RELEVEL,L1,,,,nikl 5급: B2 권장
+vocab_b1_0268,KEEP,,,,,
+vocab_b1_0269,FIX_DE,T4,,"Nachdem ich die Teilnehmerzahl geprüft habe, lege ich den endgültigen Termin fest.",,Teilnehmenden 우회형 제거
+vocab_b1_0270,RELEVEL,L1,,,,nikl 5급: B2 권장
+vocab_b1_0271,FIX_DE,T1,,Vielen Dank für Ihr Entgegenkommen bei der Terminänderung.,,'mitgewirkt' 부자연스러움
+vocab_b1_0468,RELEVEL,L1,,,,nikl 5급: B2 권장
+vocab_b1_0469,KEEP,,,,,
+vocab_b1_0470,KEEP,,,,,
+vocab_b1_0471,KEEP,,,,,Termin des Vorstellungsgesprächs가 더 흔하나 허용
+vocab_b1_0472,KEEP,,,,,
+vocab_b1_0473,RELEVEL,L1,,,,nikl 5급: B2 권장
+vocab_b1_0474,RELEVEL,L1,,,,nikl 5급: B2 권장
+vocab_b1_0475,KEEP,,,,,
+vocab_b1_0476,KEEP,,,,,
+vocab_b1_0477,KEEP,,,,,
+vocab_b1_0478,KEEP,,,,,
+vocab_b1_0479,KEEP,,,,,
+vocab_b1_0464,KEEP,,,,,
+vocab_b1_0465,KEEP,,,,,
+vocab_b1_0466,RELEVEL,L1,,,,nikl 5급: B2 권장
+vocab_b1_0467,KEEP,,,,,
+vocab_b1_0480,KEEP,,,,,
+vocab_b1_0481,FIX_DE,T1,,Vielen Dank für Ihr Entgegenkommen bei der Terminanpassung.,,'mitgeholfen' 어색; 0271과 EN 중복
+vocab_b1_0482,KEEP,,,,,
+vocab_b1_0483,KEEP,,,,,
+vocab_b1_0368,KEEP,,,,,
+vocab_b1_0369,KEEP,,,,,
+vocab_b1_0370,RELEVEL,L1,,,,nikl 6급: C1 권장
+vocab_b1_0371,RELEVEL,L1,,,,nikl 6급: C1 권장
+vocab_b1_0372,KEEP,,,,,
+vocab_b1_0373,RELEVEL,L1,,,,nikl 5급: B2 권장
+vocab_b1_0374,KEEP,,,,,
+vocab_b1_0375,KEEP,,,,,EN gloss 'fix the subject'는 'edit the subject'가 자연스러움
+vocab_b1_0376,RELEVEL,L1,,,,nikl 6급: C1 권장; DE 'Folgmail' 오타(Folgemail)
+vocab_b1_0377,RELEVEL,L1,,,,nikl 6급: C1 권장
+vocab_b1_0378,NEEDS_JIN,N1;N6,,,,표제어 '공손한 맺음'은 원어민 표현이 아님(맺음말 권장); 등급 없음; 교체 여부 결정 필요
+vocab_b1_0379,RELEVEL,L1,,,,nikl 6급: C1 권장
