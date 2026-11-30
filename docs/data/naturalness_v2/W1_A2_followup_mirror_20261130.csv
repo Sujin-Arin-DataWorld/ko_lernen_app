@@ -1,0 +1,26 @@
+vocab_id,kind,id,field,before,after
+vocab_a2_0317,cloze,cloze_a2_0124,de,"Die Bettdecke im Gästezimmer war so dick, mir war heiß.",Unter der dicken Decke im Gästezimmer war mir heiß.
+vocab_a2_0321,cloze,cloze_a2_0128,sentenceKo,＿＿＿야 해서 알람을 네 개 맞췄어요.,＿＿＿려고 알람을 네 개 맞췄어요.
+vocab_a2_0321,cloze,cloze_a2_0128,fullKo,일찍 일어나야 해서 알람을 네 개 맞췄어요.,일찍 일어나려고 알람을 네 개 맞췄어요.
+vocab_a2_0321,cloze,cloze_a2_0128,de,"Ich muss früh aufstehen, deshalb habe ich vier Wecker gestellt.","Ich habe vier Wecker gestellt, um früh aufzustehen."
+vocab_a2_0321,cloze,cloze_a2_0128,en,"I have to get up early, so I set four alarms.",I set four alarms to get up early.
+vocab_a2_0346,cloze,cloze_a2_0153,de,"Nach dem Aussteigen am Bahnhof habe ich meiner Familie Bescheid gegeben, dass ich angekommen bin.","Am Bahnhof habe ich meiner Familie Bescheid gegeben, dass ich da bin."
+vocab_a2_0346,cloze,cloze_a2_0153,en,"After getting off at the station, I let my family know I had arrived.","At the station, I let my family know I'd arrived."
+vocab_a1_0386,cloze,cloze_a1_0274,de,"Im Frühling ist der Tag-Nacht-Unterschied groß, ich brauche eine Jacke.","Im Frühling ist der Tag-Nacht-Unterschied groß, also brauche ich eine Jacke."
+vocab_a2_0390,cloze,cloze_a2_0197,sentenceKo,＿＿＿을 락커에 넣어 둬요.,＿＿＿을 사물함에 넣어 둬요.
+vocab_a2_0390,cloze,cloze_a2_0197,fullKo,운동복을 락커에 넣어 둬요.,운동복을 사물함에 넣어 둬요.
+vocab_a2_0390,cloze,cloze_a2_0197,de,Ich lasse die Sportkleidung im Spind.,Ich lege die Sportkleidung in den Spind.
+vocab_a2_0390,cloze,cloze_a2_0197,en,I leave the workout clothes in the locker.,I put my workout clothes in the locker.
+vocab_a1_0513,cloze,cloze_a1_0447,de,Ich leihe mir ein Buch vom Freund.,Ich leihe mir ein Buch von einem Freund.
+vocab_a2_0317,satz,satz_a2_0087,promptDe,"Die Bettdecke im Gästezimmer war so dick, mir war heiß.",Unter der dicken Decke im Gästezimmer war mir heiß.
+vocab_a2_0321,satz,satz_a2_0091,targetKo,일찍 일어나야 해서 알람을 네 개 맞췄어요.,일찍 일어나려고 알람을 네 개 맞췄어요.
+vocab_a2_0321,satz,satz_a2_0091,promptDe,"Ich muss früh aufstehen, deshalb habe ich vier Wecker gestellt.","Ich habe vier Wecker gestellt, um früh aufzustehen."
+vocab_a2_0321,satz,satz_a2_0091,promptEn,"I have to get up early, so I set four alarms.",I set four alarms to get up early.
+vocab_a2_0346,satz,satz_a2_0116,promptDe,"Nach dem Aussteigen am Bahnhof habe ich meiner Familie Bescheid gegeben, dass ich angekommen bin.","Am Bahnhof habe ich meiner Familie Bescheid gegeben, dass ich da bin."
+vocab_a2_0346,satz,satz_a2_0116,promptEn,"After getting off at the station, I let my family know I had arrived.","At the station, I let my family know I'd arrived."
+vocab_a1_0386,satz,satz_a1_0238,promptDe,"Im Frühling ist der Tag-Nacht-Unterschied groß, ich brauche eine Jacke.","Im Frühling ist der Tag-Nacht-Unterschied groß, also brauche ich eine Jacke."
+vocab_a2_0390,satz,satz_a2_0160,targetKo,운동복을 락커에 넣어 둬요.,운동복을 사물함에 넣어 둬요.
+vocab_a2_0390,satz,satz_a2_0160,promptDe,Ich lasse die Sportkleidung im Spind.,Ich lege die Sportkleidung in den Spind.
+vocab_a2_0390,satz,satz_a2_0160,promptEn,I leave the workout clothes in the locker.,I put my workout clothes in the locker.
+vocab_a2_0200,satz,satz_a2_0391,promptDe,Ich habe auf eine neue Zahnbürste gewechselt.,Ich habe eine neue Zahnbürste genommen.
+vocab_a1_0513,satz,satz_a1_0428,promptDe,Ich leihe mir ein Buch vom Freund.,Ich leihe mir ein Buch von einem Freund.

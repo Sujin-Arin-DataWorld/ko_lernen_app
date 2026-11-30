@@ -10213,7 +10213,7 @@
       "sentenceKo": "＿＿＿은 이불이 두꺼워서 더웠어요.",
       "answer": "손님방",
       "fullKo": "손님방은 이불이 두꺼워서 더웠어요.",
-      "de": "Die Bettdecke im Gästezimmer war so dick, mir war heiß.",
+      "de": "Unter der dicken Decke im Gästezimmer war mir heiß.",
       "en": "The guest room blanket was so thick I got hot.",
       "distractors": [
         "화장실",
@@ -10270,11 +10270,11 @@
     {
       "id": "cloze_a2_0128",
       "level": "a2",
-      "sentenceKo": "＿＿＿야 해서 알람을 네 개 맞췄어요.",
+      "sentenceKo": "＿＿＿려고 알람을 네 개 맞췄어요.",
       "answer": "일찍 일어나",
-      "fullKo": "일찍 일어나야 해서 알람을 네 개 맞췄어요.",
-      "de": "Ich muss früh aufstehen, deshalb habe ich vier Wecker gestellt.",
-      "en": "I have to get up early, so I set four alarms.",
+      "fullKo": "일찍 일어나려고 알람을 네 개 맞췄어요.",
+      "de": "Ich habe vier Wecker gestellt, um früh aufzustehen.",
+      "en": "I set four alarms to get up early.",
       "distractors": [
         "세배하러 가",
         "싸 주",
@@ -10648,8 +10648,8 @@
       "sentenceKo": "역에 내려서 가족에게 ＿＿＿ 했어요.",
       "answer": "도착 연락을",
       "fullKo": "역에 내려서 가족에게 도착 연락을 했어요.",
-      "de": "Nach dem Aussteigen am Bahnhof habe ich meiner Familie Bescheid gegeben, dass ich angekommen bin.",
-      "en": "After getting off at the station, I let my family know I had arrived.",
+      "de": "Am Bahnhof habe ich meiner Familie Bescheid gegeben, dass ich da bin.",
+      "en": "At the station, I let my family know I'd arrived.",
       "distractors": [
         "장갑을",
         "지도를",
@@ -15703,7 +15703,7 @@
       "sentenceKo": "봄에는 ＿＿＿가 커서 겉옷이 필요해요.",
       "answer": "일교차",
       "fullKo": "봄에는 일교차가 커서 겉옷이 필요해요.",
-      "de": "Im Frühling ist der Tag-Nacht-Unterschied groß, ich brauche eine Jacke.",
+      "de": "Im Frühling ist der Tag-Nacht-Unterschied groß, also brauche ich eine Jacke.",
       "en": "In spring the day-to-night swing is big, so I need a jacket.",
       "distractors": [
         "미세먼지",
@@ -16345,11 +16345,11 @@
     {
       "id": "cloze_a2_0197",
       "level": "a2",
-      "sentenceKo": "＿＿＿을 락커에 넣어 둬요.",
+      "sentenceKo": "＿＿＿을 사물함에 넣어 둬요.",
       "answer": "운동복",
-      "fullKo": "운동복을 락커에 넣어 둬요.",
-      "de": "Ich lasse die Sportkleidung im Spind.",
-      "en": "I leave the workout clothes in the locker.",
+      "fullKo": "운동복을 사물함에 넣어 둬요.",
+      "de": "Ich lege die Sportkleidung in den Spind.",
+      "en": "I put my workout clothes in the locker.",
       "distractors": [
         "헬스장",
         "러닝머신",
@@ -30130,7 +30130,7 @@
       "sentenceKo": "친구한테 책을 ＿＿＿.",
       "answer": "빌려요",
       "fullKo": "친구한테 책을 빌려요.",
-      "de": "Ich leihe mir ein Buch vom Freund.",
+      "de": "Ich leihe mir ein Buch von einem Freund.",
       "en": "I borrow a book from a friend.",
       "distractors": [
         "마셔요",
