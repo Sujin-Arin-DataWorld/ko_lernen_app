@@ -131,13 +131,19 @@ class Batch17BuildTest(unittest.TestCase):
         }
         vocab_source = {}
         with (ROOT / "assets/data/korean_vocab.csv").open(encoding="utf-8-sig", newline="") as handle:
-            for row in csv.DictReader(handle):
-                parts = row["pack_id"].lower().split("_")
-                if parts and parts[-1].isdigit():
-                    parts.pop()
-                vocab_source.setdefault((row["level"].lower(), row["korean"]), []).append(pack_unit.get("_".join(parts)))
+            vocab_rows = list(csv.DictReader(handle))
+        for row in vocab_rows:
+            parts = row["pack_id"].lower().split("_")
+            if parts and parts[-1].isdigit():
+                parts.pop()
+            vocab_source.setdefault((row["level"].lower(), row["korean"]), []).append(pack_unit.get("_".join(parts)))
+        aliases = builder.reviewed_headword_aliases(vocab_rows)
         for item in self.records["satz"]:
-            routes = vocab_source.get((item["level"], item["vocabKo"]), [])
+            korean = item["vocabKo"]
+            current = aliases.get(korean)
+            if current is not None:
+                korean = current["korean"]
+            routes = vocab_source.get((item["level"], korean), [])
             self.assertEqual(routes, [item["courseUnitId"]], item["id"])
 
     def test_ids_match_promotion_state(self):

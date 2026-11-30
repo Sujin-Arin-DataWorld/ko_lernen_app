@@ -35640,7 +35640,7 @@
         "pos_en"
       ],
       "beforeSha256": "fc1be19153550f41f24378b81908444de7763bdfca20ffb95225b75a797e1fb8",
-      "afterSha256": "74fd0e956b60eee3070273bb9fff237cfb58792c9a8a72c2dcedf0da8194c44a"
+      "afterSha256": "210c9bc07892180ae77958c625a7fd0e5fe5ed30c03eb1aaf0fcc8078c3980b8"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
@@ -36022,6 +36022,12 @@
       "scope": "Final C2 random sample English alignment",
       "method": "Recomputed exact frozen-draft versus live copy fingerprints for revised rows with the production validator's own projections. Earlier human review requirements remain unchanged; this records model editorial work only.",
       "entriesRecorded": 3
+    },
+    {
+      "date": "2026-11-30",
+      "scope": "Match Korean form and gloss meaning for eight W1 headword updates",
+      "method": "Recomputed exact frozen-draft versus live copy fingerprints for revised rows with the production validator's own projections. Earlier human review requirements remain unchanged; this records model editorial work only.",
+      "entriesRecorded": 1
     }
   ],
   "batchFieldRevisions": [

@@ -28,6 +28,7 @@ from rr_romanize import romanize_korean
 from validate_promoted_batch import validate as validate_promoted_batch
 import validate_promoted_batch as promotion
 import scenario_store
+from vocab_headword_continuity import reviewed_headword_aliases
 
 
 BATCH_06_CLOZE = SCRIPT_DIR / "drafts" / "c2_batch06_cloze_b1_c2.json"
@@ -77,6 +78,7 @@ class PackSourceTest(unittest.TestCase):
             root=builder.ROOT, manifest_path=BATCH_09_MANIFEST,
         )
         live_by_id = {row["id"]: row for row in vocab}
+        aliases = reviewed_headword_aliases(vocab)
         authored_pack_ids = {pack["packId"] for pack in packs}
         # tools/content_factory/data/packs/<packId>.json is a frozen record
         # of what a pack was *authored* with (task T2.9a report; relevel_
@@ -138,6 +140,8 @@ class PackSourceTest(unittest.TestCase):
                     entry = corrections[0]
                     live_headword = entry["after"]["korean"]
                     self.assertEqual(live_by_id[entry["id"]]["korean"], live_headword)
+                if korean in aliases:
+                    live_headword = aliases[korean]["korean"]
                 self.assertNotIn(live_headword, other_live_korean, pack["packId"])
                 self.assertIn(live_headword, live_korean, pack["packId"])
                 headwords.append(live_headword)

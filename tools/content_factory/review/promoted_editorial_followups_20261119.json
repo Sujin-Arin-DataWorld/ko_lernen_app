@@ -6,9 +6,9 @@
   "humanReviewStatus": "required_before_native-quality-claim",
   "predecessorGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
   "predecessorLedgerSha256": "5ab0dc738ce392b03cbb5a84c4bd18eee481a0588180be25eaf94df8addd707b",
-  "firstAmendmentLedgerSha256": "6253586822d2d453c9489dedbce0a8f4e5bb2eaf7f1426516a336d95147d20a9",
-  "firstFollowupLedgerSha256": "45caccdb4c0a413cfc29af883b4c549eea8b24fe646b76acc3f99741dc9477ac",
-  "copyRevisionLedgerSha256": "b8c9481ff7484f7aa7d36545b0161064acbfa40296efbe4cd70906ae71e26171",
+  "firstAmendmentLedgerSha256": "b9b8c7a3ef51d528e7a1f20d315086d6c20fa449c8456afc4cc3e0e7d90a1c03",
+  "firstFollowupLedgerSha256": "9397acb118f757062ff5eeda038e09b78be446c86f5ff18c1e58a0f7ea655847",
+  "copyRevisionLedgerSha256": "ad78653d9752b9a4ab67526e5c51ebc92161823252474863ffe40eb4bc9eb16f",
   "entries": [
     {
       "manifest": "tools/content_factory/drafts/batch_01_manifest.json",

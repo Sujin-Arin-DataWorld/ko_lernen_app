@@ -10005,8 +10005,8 @@
       "id": "satz_b2_0248",
       "level": "b2",
       "targetKo": "연인끼리 쓰는 호칭은 둘만 있을 때 쓰기로 했어요.",
-      "promptDe": "Wir haben vereinbart, unsere Kosenamen nur zu verwenden, wenn wir unter uns sind.",
-      "promptEn": "We agreed to use our pet names only when we're alone together.",
+      "promptDe": "Wir haben vereinbart, die Anrede, die wir als Paar benutzen, für Momente unter vier Augen zu behalten.",
+      "promptEn": "We agreed to use the names we call each other as a couple only when we are alone together.",
       "distractors": [
         "악수",
         "안건을"

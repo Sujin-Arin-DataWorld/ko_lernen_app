@@ -209,13 +209,13 @@ vocab_b2_0521,satz,satz_b2_0246,promptEn,"When I offered my uncle my seat, he wa
 vocab_b2_0523,cloze,cloze_b2_0262,sentenceKo,＿＿＿을 밖에서 낮추지 않기로 했어요.,＿＿＿은 둘만 있을 때 쓰기로 했어요.
 vocab_b2_0523,cloze,cloze_b2_0262,answer,커플 호칭,연인끼리 쓰는 호칭
 vocab_b2_0523,cloze,cloze_b2_0262,fullKo,커플 호칭을 밖에서 낮추지 않기로 했어요.,연인끼리 쓰는 호칭은 둘만 있을 때 쓰기로 했어요.
-vocab_b2_0523,cloze,cloze_b2_0262,de,"Wir haben vereinbart, uns auch in der Öffentlichkeit weiterhin respektvoll anzureden.","Wir haben vereinbart, unsere Kosenamen nur zu verwenden, wenn wir unter uns sind."
-vocab_b2_0523,cloze,cloze_b2_0262,en,We agreed to keep using respectful forms of address with each other in public.,We agreed to use our pet names only when we're alone together.
+vocab_b2_0523,cloze,cloze_b2_0262,de,"Wir haben vereinbart, uns auch in der Öffentlichkeit weiterhin respektvoll anzureden.","Wir haben vereinbart, die Anrede, die wir als Paar benutzen, für Momente unter vier Augen zu behalten."
+vocab_b2_0523,cloze,cloze_b2_0262,en,We agreed to keep using respectful forms of address with each other in public.,We agreed to use the names we call each other as a couple only when we are alone together.
 vocab_b2_0523,cloze,cloze_b2_0262,distractors,"['양가 공평', '동창', '관객']","['공식 행사에서 쓰는 직함', '어른에게 쓰는 존칭', '친척을 부를 때 쓰는 명칭']"
 vocab_b2_0523,satz,satz_b2_0248,vocabKo,커플 호칭,연인끼리 쓰는 호칭
 vocab_b2_0523,satz,satz_b2_0248,targetKo,커플 호칭을 밖에서 낮추지 않기로 했어요.,연인끼리 쓰는 호칭은 둘만 있을 때 쓰기로 했어요.
-vocab_b2_0523,satz,satz_b2_0248,promptDe,"Wir haben vereinbart, uns auch in der Öffentlichkeit weiterhin respektvoll anzureden.","Wir haben vereinbart, unsere Kosenamen nur zu verwenden, wenn wir unter uns sind."
-vocab_b2_0523,satz,satz_b2_0248,promptEn,We agreed to keep using respectful forms of address with each other in public.,We agreed to use our pet names only when we're alone together.
+vocab_b2_0523,satz,satz_b2_0248,promptDe,"Wir haben vereinbart, uns auch in der Öffentlichkeit weiterhin respektvoll anzureden.","Wir haben vereinbart, die Anrede, die wir als Paar benutzen, für Momente unter vier Augen zu behalten."
+vocab_b2_0523,satz,satz_b2_0248,promptEn,We agreed to keep using respectful forms of address with each other in public.,We agreed to use the names we call each other as a couple only when we are alone together.
 vocab_b2_0526,cloze,cloze_b2_0265,sentenceKo,＿＿＿ 지키니 집 안 실수는 잊히는 편이었어요.,＿＿＿ 때는 가족끼리 있을 때와 다른 행동이 필요할 수 있어요.
 vocab_b2_0526,cloze,cloze_b2_0265,answer,밖에서 예의를,밖에서 예의를 지킬
 vocab_b2_0526,cloze,cloze_b2_0265,fullKo,밖에서 예의를 지키니 집 안 실수는 잊히는 편이었어요.,밖에서 예의를 지킬 때는 가족끼리 있을 때와 다른 행동이 필요할 수 있어요.

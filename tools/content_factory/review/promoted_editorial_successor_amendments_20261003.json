@@ -6,7 +6,7 @@
   "humanReviewStatus": "required_before_native-quality-claim",
   "predecessorGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
   "predecessorLedgerSha256": "5ab0dc738ce392b03cbb5a84c4bd18eee481a0588180be25eaf94df8addd707b",
-  "copyRevisionLedgerSha256": "b8c9481ff7484f7aa7d36545b0161064acbfa40296efbe4cd70906ae71e26171",
+  "copyRevisionLedgerSha256": "ad78653d9752b9a4ab67526e5c51ebc92161823252474863ffe40eb4bc9eb16f",
   "entries": [
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",

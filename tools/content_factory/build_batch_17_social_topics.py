@@ -26,6 +26,7 @@ from data.batch_17_records import (
     SMALLTALK_CATEGORIES_BY_SCENE,
 )
 
+from vocab_headword_continuity import reviewed_headword_aliases
 ROOT = SCRIPT_DIR.parents[1]
 BLANK = "＿＿＿"
 LEVELS = ("b2", "c1", "c2")
@@ -191,9 +192,12 @@ def _validate_source_contracts(root: Path, scenes: list[dict[str, Any]]) -> None
 
     live_vocab: dict[tuple[str, str], list[str]] = {}
     with (root / "assets/data/korean_vocab.csv").open(encoding="utf-8-sig", newline="") as handle:
-        for row in csv.DictReader(handle):
-            key = (row["level"].lower(), row["korean"])
-            live_vocab.setdefault(key, []).append(row["pack_id"])
+        vocab_rows = list(csv.DictReader(handle))
+    for row in vocab_rows:
+        key = (row["level"].lower(), row["korean"])
+        live_vocab.setdefault(key, []).append(row["pack_id"])
+    for old, row in reviewed_headword_aliases(vocab_rows).items():
+        live_vocab[(row["level"].lower(), old)] = [row["pack_id"]]
 
     for scene in scenes:
         level = scene["level"]
