@@ -21,6 +21,18 @@ class InternalSymbolWorkflowTest(unittest.TestCase):
     def index(self, name):
         return self.steps.index(self.by_name[name])
 
+    def test_manual_internal_release_requires_exact_main_ci(self):
+        guard = self.job['if']
+        self.assertIn("github.ref == 'refs/heads/main'", guard)
+        self.assertIn("github.event_name == 'workflow_dispatch'", guard)
+        self.assertIn("inputs.expected_sha == github.sha", guard)
+        self.assertIn("needs.build.result == 'skipped'", guard)
+        steps = self.job['steps']
+        step = next(s for s in steps if s.get('name') == 'Verify the one-time internal release target')
+        self.assertIn('event=push&status=success', step['run'])
+        self.assertIn('head_sha=', step['run'])
+        self.assertEqual(self.job['permissions']['actions'], 'read')
+
     def test_publication_keeps_internal_track_and_existing_release_gate(self):
         self.assertIn("vars.PLAY_INTERNAL_RELEASE_ENABLED == 'true'", self.job['if'])
         self.assertIn("needs.build.result == 'success'", self.job['if'])

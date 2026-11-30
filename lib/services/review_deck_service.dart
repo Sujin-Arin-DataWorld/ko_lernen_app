@@ -1,3 +1,4 @@
+import '../data/vocab_headword_aliases.dart';
 import '../models/book_page.dart';
 import '../models/learner_level.dart';
 import '../models/vocab.dart';
@@ -47,7 +48,7 @@ class ReviewDeckService {
     final seen = <String>{};
 
     void add(Vocab v) {
-      final k = v.korean.trim();
+      final k = VocabHeadwordAliases.storageKey(v.korean.trim());
       if (k.isEmpty || !seen.add(k)) return;
       out.add(v);
     }
@@ -152,11 +153,14 @@ class ReviewDeckService {
   static List<Vocab> deckForIds(List<Vocab> all, Iterable<String> ids) {
     final byId = <String, Vocab>{};
     for (final word in all) {
-      byId.putIfAbsent(word.korean, () => word);
+      byId.putIfAbsent(
+        VocabHeadwordAliases.storageKey(word.korean),
+        () => word,
+      );
     }
     return [
       for (final id in ids)
-        if (byId[id] case final word?) word,
+        if (byId[VocabHeadwordAliases.storageKey(id)] case final word?) word,
     ];
   }
 }

@@ -94,7 +94,7 @@ class Batch12ReconciliationTest(unittest.TestCase):
             with self.subTest(id=ident):
                 self.assertEqual(item["beforeSha256"], promoted._fingerprint(draft))
                 entry = editorial.revisions().get(ident) if kind == "smalltalk" else None
-                historical = entry["before"] if entry else live
+                historical = entry["before"] if entry else item["current"]
                 if entry:
                     self.assertEqual(entry["afterSha256"], promoted._fingerprint(live))
                 self.assertEqual(item["actualAfterSha256"], promoted._fingerprint(historical))

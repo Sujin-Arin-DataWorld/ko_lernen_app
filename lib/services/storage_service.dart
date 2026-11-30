@@ -1,11 +1,13 @@
 import 'dart:async';
 import 'dart:convert';
+
 import 'package:crypto/crypto.dart';
 import 'package:flutter/foundation.dart'
     show debugPrint, visibleForTesting, ValueNotifier;
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:shared_preferences_platform_interface/shared_preferences_platform_interface.dart';
 
+import '../data/vocab_headword_aliases.dart';
 import '../models/scenario_corpus_generation.dart';
 import '../models/grammar_study_plan.dart';
 import '../data/sori_activity_catalog.dart';
@@ -3191,8 +3193,9 @@ class Storage {
       final current = vokSeenIds;
       final updated = List<String>.of(current);
       for (final id in additions) {
-        if (!updated.contains(id)) {
-          updated.add(id);
+        final key = VocabHeadwordAliases.storageKey(id);
+        if (!updated.contains(key)) {
+          updated.add(key);
         }
       }
       if (_preferenceValueEquals(current, updated)) {
@@ -3214,7 +3217,11 @@ class Storage {
     if (!attempt._wrongCountSaved) {
       if (attempt.wrongCountId case final id?) {
         final updated = Map<String, int>.of(_readWrongCountMap())
-          ..update(id, (count) => count + 1, ifAbsent: () => 1);
+          ..update(
+            VocabHeadwordAliases.storageKey(id),
+            (count) => count + 1,
+            ifAbsent: () => 1,
+          );
         await _writeVocabString(
           attempt,
           _wrongCountKey,
@@ -6143,6 +6150,7 @@ class Storage {
     if (attempt._completed) {
       return true;
     }
+    final key = VocabHeadwordAliases.storageKey(attempt.id);
     if (_srsRecoveryClosed) {
       if (_srsNormalization != null) {
         if (!await _recoverSrsCommit(generation)) {
@@ -6178,11 +6186,11 @@ class Storage {
           return false;
         }
         afterHistory = List<String>.of(beforeHistory ?? const []);
-        if (!afterHistory.contains(attempt.id)) {
+        if (!afterHistory.contains(key)) {
           if (afterHistory.length >= _studyLogMaxIdsPerDay) {
             return false;
           }
-          afterHistory.add(attempt.id);
+          afterHistory.add(key);
         }
       }
       if (generation != _srsReviewMutationGeneration ||
@@ -6228,7 +6236,7 @@ class Storage {
         _loadSrs(confirmedRaw: beforeDeck.value ?? ''),
       );
       final old =
-          map[attempt.id] ??
+          map[key] ??
           const SrsCard(
             ease: 2.5,
             intervalDays: 0,
@@ -6242,7 +6250,7 @@ class Storage {
           : old.intervalDays == 1
           ? 3
           : (old.intervalDays * old.ease).round().clamp(1, 365);
-      map[attempt.id] = SrsCard(
+      map[key] = SrsCard(
         ease: (old.ease + (attempt.gotIt ? 0.05 : -0.2)).clamp(1.3, 3.5),
         intervalDays: interval,
         nextReviewIso: _isoOf(
@@ -6312,7 +6320,7 @@ class Storage {
     final map = _loadSrs();
     final today = _today();
     return allIds.where((id) {
-      final card = map[id];
+      final card = map[VocabHeadwordAliases.storageKey(id)];
       if (card == null) return true;
       return card.nextReviewIso.compareTo(today) <= 0;
     }).toSet();
@@ -6334,7 +6342,7 @@ class Storage {
     final map = _loadSrs();
     final out = <String>[];
     for (final id in allIds) {
-      if (map[id] == null) {
+      if (map[VocabHeadwordAliases.storageKey(id)] == null) {
         out.add(id);
         if (out.length >= max) break;
       }
@@ -6350,7 +6358,7 @@ class Storage {
     final today = _today();
     final out = <String>[];
     for (final id in allIds) {
-      final card = map[id];
+      final card = map[VocabHeadwordAliases.storageKey(id)];
       if (card == null) continue; // nie gesehen → "neu", nicht "review"
       if (card.reviewCount == 0) continue;
       if (card.nextReviewIso.isEmpty ||
@@ -6374,7 +6382,7 @@ class Storage {
     final seen = <String>{};
     final out = <String>[];
     for (final id in [...fresh, ...review]) {
-      if (seen.add(id)) out.add(id);
+      if (seen.add(VocabHeadwordAliases.storageKey(id))) out.add(id);
     }
     return out;
   }
@@ -6399,7 +6407,7 @@ class Storage {
     final seen = <String>{};
     final out = <String>[];
     for (final id in [...fresh, ...review]) {
-      if (seen.add(id)) {
+      if (seen.add(VocabHeadwordAliases.storageKey(id))) {
         out.add(id);
       }
     }
@@ -6407,7 +6415,8 @@ class Storage {
   }
 
   /// SRS-Status einer einzelnen Karte (z.B. für Debug/Anzeige).
-  static SrsCard? srsCard(String id) => _loadSrs()[id];
+  static SrsCard? srsCard(String id) =>
+      _loadSrs()[VocabHeadwordAliases.storageKey(id)];
 
   /// Anzahl aller Karten die jemals reviewed wurden.
   static int srsTotalReviewed() => _loadSrs().length;
@@ -6422,7 +6431,7 @@ class Storage {
     final map = _loadSrs();
     final out = <String>[];
     for (final id in allIds) {
-      final c = map[id];
+      final c = map[VocabHeadwordAliases.storageKey(id)];
       if (c == null) continue;
       if (c.reviewCount >= 3 && (c.ease <= 1.8 || c.intervalDays <= 1)) {
         out.add(id);
@@ -6438,7 +6447,7 @@ class Storage {
   /// - [MasteryState.reviewDue]  → Intervall > 3 Tage, fällig (heute/früher)
   /// - [MasteryState.strong]     → Intervall > 3 Tage, noch nicht fällig
   static MasteryState vocabMastery(String id, {DateTime? now}) {
-    final card = _loadSrs()[id];
+    final card = _loadSrs()[VocabHeadwordAliases.storageKey(id)];
     if (card == null || card.reviewCount == 0) return MasteryState.fresh;
     if (card.intervalDays <= 3) return MasteryState.learning;
     final today = _today(now);
@@ -6502,7 +6511,8 @@ class Storage {
   }
 
   /// 누적 실패 횟수 (모든 리트리벌 실패 — 같은 세션 내 반복 실패도 각각 셈).
-  static int wrongCountOf(String id) => _loadWrongCounts()[id] ?? 0;
+  static int wrongCountOf(String id) =>
+      _loadWrongCounts()[VocabHeadwordAliases.storageKey(id)] ?? 0;
 
   /// 실패 1회 기록. `srsReview(gotIt: false)` 를 부르는 지점 옆에 병치한다.
   static Future<void> incrementWrongCount(String id) async {
@@ -6523,7 +6533,7 @@ class Storage {
     if (map.isEmpty) return const [];
     final out = <String>[];
     for (final id in allIds) {
-      if ((map[id] ?? 0) < threshold) continue;
+      if ((map[VocabHeadwordAliases.storageKey(id)] ?? 0) < threshold) continue;
       if (vocabMastery(id) == MasteryState.strong) continue;
       out.add(id);
       if (out.length >= max) break;

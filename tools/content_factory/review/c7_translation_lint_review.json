@@ -944,6 +944,13 @@
       ],
       "textSha256": "4eb0ec5bb2e72100ec8e0788a9595e392ca951b1af0309cec3b3855a8a449041",
       "reason": "2026-11-27 Claude review at A2 Batch 45 promotion: the headword is used correctly in a contracted or irregular conjugation (vowel fusion 자랐어요/내려갔어요/데려갔어요/데려와도/뛰어갔어요/깼어요/꺼냈어요/남겼어요/넘어졌어요, 으-drop 들렀어요, ㄷ-irregular 실었어요, 르-irregular 잘랐어요) that a plain stem substring check cannot match."
+    },
+    "vocab_a1_0513": {
+      "rules": [
+        "R4"
+      ],
+      "reason": "Natural German uses von einem Freund and the article ein with Buch. Korean expresses the same meaning in three eojeol without articles.",
+      "textSha256": "41f38e8935955969a5a37e16914955aab7fe4653585b85100f4fcceca0be4a50"
     }
   }
 }

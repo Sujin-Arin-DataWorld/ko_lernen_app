@@ -90,6 +90,10 @@ on:
           - release-internal
           - release-website
           - regenerate-goldens
+      expected_sha:
+        description: Exact main SHA for a one-time internal Android release
+        required: false
+        type: string
       phase_native_level:
         description: 추가 iOS Phase 입력·녹음·공개 음성 검증 (task=ios 또는 full)
         required: false
@@ -295,6 +299,7 @@ jobs:
     # (or push to main) to run the gate.
     if: >-
       needs.changes.outputs.app == 'true' &&
+      !(github.event_name == 'workflow_dispatch' && inputs.task == 'release-internal') &&
       (github.event_name != 'pull_request' || github.event.pull_request.draft == false)
     runs-on: ubuntu-latest
     steps:
@@ -636,16 +641,21 @@ jobs:
     needs: [changes, build]
     if: >-
       always() &&
-      needs.build.result == 'success' &&
+      needs.changes.result == 'success' &&
       needs.changes.outputs.app == 'true' &&
-      vars.PLAY_INTERNAL_RELEASE_ENABLED == 'true' &&
-      ((github.event_name == 'push' && github.ref == 'refs/heads/main') ||
-       (github.event_name == 'workflow_dispatch' && inputs.task == 'release-internal'))
+      github.ref == 'refs/heads/main' &&
+      ((github.event_name == 'push' && vars.PLAY_INTERNAL_RELEASE_ENABLED == 'true' &&
+        needs.build.result == 'success') ||
+       (github.event_name == 'workflow_dispatch' && inputs.task == 'release-internal' &&
+        needs.build.result == 'skipped' && inputs.expected_sha == github.sha))
     runs-on: ubuntu-latest
     timeout-minutes: 45
     concurrency:
       group: google-play-internal
       cancel-in-progress: false
+    permissions:
+      contents: read
+      actions: read
     environment:
       name: google-play-internal
     steps:
@@ -653,6 +663,26 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 0
+
+      - name: Verify the one-time internal release target
+        if: github.event_name == 'workflow_dispatch'
+        shell: bash
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = "refs/heads/main"
+          test "$GITHUB_SHA" = "$EXPECTED_SHA"
+          test "$(git rev-parse HEAD)" = "$EXPECTED_SHA"
+          successes="$(
+            gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/ci.yml/runs?head_sha=${GITHUB_SHA}&branch=main&event=push&status=success&per_page=100" \
+              --jq '.total_count'
+          )"
+          if [[ "$successes" -lt 1 ]]; then
+            echo "::error::No successful main push CI run for $GITHUB_SHA."
+            exit 1
+          fi
 
       # The obfuscated release build plus the Flutter, Android SDK and Gradle
       # trees fill the ~14 GB runner disk. On 2026-08-17 (run 32001006286) the

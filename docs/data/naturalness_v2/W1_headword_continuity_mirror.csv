@@ -1,0 +1,679 @@
+vocab_id,kind,id,field,before,after
+vocab_b2_0401,satz,satz_b2_0490,vocabKo,제 멋대로,제멋대로
+vocab_b2_0401,satz,satz_b2_0490,targetKo,걔는 항상 제 멋대로야.,공동 규칙을 정해 놓고도 저 사람은 매번 제멋대로 행동해.
+vocab_b2_0401,satz,satz_b2_0490,promptDe,"Der macht immer, was er will.","Obwohl wir uns auf gemeinsame Regeln geeinigt haben, macht der jedes Mal, was er will."
+vocab_b2_0401,satz,satz_b2_0490,promptEn,That person always does whatever they want.,"Even though we agreed on rules, that guy still does whatever he wants every time."
+vocab_b2_0267,cloze,cloze_b2_0120,sentenceKo,선택지가 너무 많으니 두 안의 장단점을 비교해서 의견을 ＿＿＿.,양쪽 제안의 장단점을 비교하면서 서로의 ＿＿＿ 봐요.
+vocab_b2_0267,cloze,cloze_b2_0120,answer,좁혀 봐요,의견 차이를 좁혀
+vocab_b2_0267,cloze,cloze_b2_0120,fullKo,선택지가 너무 많으니 두 안의 장단점을 비교해서 의견을 좁혀 봐요.,양쪽 제안의 장단점을 비교하면서 서로의 의견 차이를 좁혀 봐요.
+vocab_b2_0267,cloze,cloze_b2_0120,de,Es gibt zu viele Möglichkeiten. Vergleichen wir die Vor- und Nachteile der beiden Vorschläge und grenzen die Auswahl ein.,"Vergleichen wir die Vor- und Nachteile beider Vorschläge und versuchen wir, uns anzunähern."
+vocab_b2_0267,cloze,cloze_b2_0120,en,"There are too many options, so let's compare the two proposals and narrow down our choice.",Let's weigh the pros and cons of both proposals and see if we can narrow our differences.
+vocab_b2_0267,cloze,cloze_b2_0120,distractors,"['늘려 봐요', '바꿔 봐요', '적어 봐요']","['결정을 미뤄', '논의를 중단해', '의견 차이를 벌려']"
+vocab_b2_0267,satz,satz_b2_0104,vocabKo,의견을 좁히다,의견 차이를 좁히다
+vocab_b2_0267,satz,satz_b2_0104,targetKo,선택지가 너무 많으니 두 안의 장단점을 비교해서 의견을 좁혀 봐요.,양쪽 제안의 장단점을 비교하면서 서로의 의견 차이를 좁혀 봐요.
+vocab_b2_0267,satz,satz_b2_0104,promptDe,Es gibt zu viele Möglichkeiten. Vergleichen wir die Vor- und Nachteile der beiden Vorschläge und grenzen die Auswahl ein.,"Vergleichen wir die Vor- und Nachteile beider Vorschläge und versuchen wir, uns anzunähern."
+vocab_b2_0267,satz,satz_b2_0104,promptEn,"There are too many options, so let's compare the two proposals and narrow down our choice.",Let's weigh the pros and cons of both proposals and see if we can narrow our differences.
+vocab_b2_0297,cloze,cloze_b2_0150,sentenceKo,이용 시간을 두고 계속 다투기보다 ＿＿＿ 해결했어요.,이용 시간을 두고 다투기보다 ＿＿＿ 해결했어요.
+vocab_b2_0297,cloze,cloze_b2_0150,answer,서로 한발씩 양보해서,서로 한 발씩 양보해서
+vocab_b2_0297,cloze,cloze_b2_0150,fullKo,이용 시간을 두고 계속 다투기보다 서로 한발씩 양보해서 해결했어요.,이용 시간을 두고 다투기보다 서로 한 발씩 양보해서 해결했어요.
+vocab_b2_0297,satz,satz_b2_0134,vocabKo,서로 한발씩 양보하다,서로 한 발씩 양보하다
+vocab_b2_0297,satz,satz_b2_0134,targetKo,이용 시간을 두고 계속 다투기보다 서로 한발씩 양보해서 해결했어요.,이용 시간을 두고 다투기보다 서로 한 발씩 양보해서 해결했어요.
+vocab_a2_0283,cloze,cloze_a2_0090,sentenceKo,어른인데 ＿＿＿을 두 번 하고 받았어요.,어른이라 ＿＿＿ 계속 권하셔서 결국 받았어요.
+vocab_a2_0283,cloze,cloze_a2_0090,answer,세뱃돈 사양,세뱃돈을 두 번이나 사양했지만
+vocab_a2_0283,cloze,cloze_a2_0090,fullKo,어른인데 세뱃돈 사양을 두 번 하고 받았어요.,어른이라 세뱃돈을 두 번이나 사양했지만 계속 권하셔서 결국 받았어요.
+vocab_a2_0283,cloze,cloze_a2_0090,de,Als Erwachsene lehnte ich das Geld zweimal ab und nahm es dann.,"Weil ich erwachsen bin, habe ich das Neujahrsgeld zweimal abgelehnt. Als es mir weiter angeboten wurde, habe ich es schließlich angenommen."
+vocab_a2_0283,cloze,cloze_a2_0090,en,"As an adult I declined the New Year money twice, then accepted.","Since I'm an adult, I turned down the Lunar New Year gift money twice but accepted it after they insisted."
+vocab_a2_0283,cloze,cloze_a2_0090,distractors,"['수건', '땅콩', '색연필']","['선물을 먼저 달라고 했지만', '봉투를 보자마자 받았지만', '새해 인사를 두 번이나 했지만']"
+vocab_a2_0283,satz,satz_a2_0053,vocabKo,세뱃돈 사양,세뱃돈을 사양하다
+vocab_a2_0283,satz,satz_a2_0053,targetKo,어른인데 세뱃돈 사양을 두 번 하고 받았어요.,어른이라 세뱃돈을 두 번이나 사양했지만 계속 권하셔서 결국 받았어요.
+vocab_a2_0283,satz,satz_a2_0053,promptDe,Als Erwachsene lehnte ich das Geld zweimal ab und nahm es dann.,"Weil ich erwachsen bin, habe ich das Neujahrsgeld zweimal abgelehnt. Als es mir weiter angeboten wurde, habe ich es schließlich angenommen."
+vocab_a2_0283,satz,satz_a2_0053,promptEn,"As an adult I declined the New Year money twice, then accepted.","Since I'm an adult, I turned down the Lunar New Year gift money twice but accepted it after they insisted."
+vocab_b2_0438,cloze,cloze_b2_0177,sentenceKo,＿＿＿ 방문 일정을 미리 정해 두니 양가와 조율하기 편해졌어요.,명절에 ＿＿＿ 하니 일정을 조율하기 편해졌어요.
+vocab_b2_0438,cloze,cloze_b2_0177,answer,명절 순환,양가를 번갈아 방문하기로
+vocab_b2_0438,cloze,cloze_b2_0177,fullKo,명절 순환 방문 일정을 미리 정해 두니 양가와 조율하기 편해졌어요.,명절에 양가를 번갈아 방문하기로 하니 일정을 조율하기 편해졌어요.
+vocab_b2_0438,cloze,cloze_b2_0177,de,"Seit wir den Wechsel der Feiertagsbesuche im Voraus planen, lassen sich die Termine mit beiden Familien leichter abstimmen.","Seit wir beschlossen haben, die Familien an den Feiertagen abwechselnd zu besuchen, lassen sich die Termine leichter abstimmen."
+vocab_b2_0438,cloze,cloze_b2_0177,en,Planning alternating holiday visits in advance made it easier to coordinate with both families.,"Once we decided to alternate which family we visit for the holidays, scheduling got easier."
+vocab_b2_0438,cloze,cloze_b2_0177,distractors,"['지참금 농담', '집 장만', '이견']","['한쪽 집만 방문하기로', '양가 방문을 취소하기로', '두 집을 같은 날 방문하기로']"
+vocab_b2_0438,satz,satz_b2_0163,vocabKo,명절 순환,명절에 번갈아 방문하다
+vocab_b2_0438,satz,satz_b2_0163,targetKo,명절 순환 방문 일정을 미리 정해 두니 양가와 조율하기 편해졌어요.,명절에 양가를 번갈아 방문하기로 하니 일정을 조율하기 편해졌어요.
+vocab_b2_0438,satz,satz_b2_0163,promptDe,"Seit wir den Wechsel der Feiertagsbesuche im Voraus planen, lassen sich die Termine mit beiden Familien leichter abstimmen.","Seit wir beschlossen haben, die Familien an den Feiertagen abwechselnd zu besuchen, lassen sich die Termine leichter abstimmen."
+vocab_b2_0438,satz,satz_b2_0163,promptEn,Planning alternating holiday visits in advance made it easier to coordinate with both families.,"Once we decided to alternate which family we visit for the holidays, scheduling got easier."
+vocab_b2_0460,cloze,cloze_b2_0199,sentenceKo,＿＿＿을 빼면 문장이 갑자기 차갑게 들렸어요.,＿＿＿ 이름만 부르니 말투가 갑자기 차갑게 들렸어요.
+vocab_b2_0460,cloze,cloze_b2_0199,answer,관계 말,가족 호칭을 빼고
+vocab_b2_0460,cloze,cloze_b2_0199,fullKo,관계 말을 빼면 문장이 갑자기 차갑게 들렸어요.,가족 호칭을 빼고 이름만 부르니 말투가 갑자기 차갑게 들렸어요.
+vocab_b2_0460,cloze,cloze_b2_0199,de,Ohne Beziehungswort klang der Satz plötzlich kalt.,"Als nur noch der Name fiel und die familiäre Anrede wegblieb, klang der Ton plötzlich kühl."
+vocab_b2_0460,cloze,cloze_b2_0199,en,Without the relationship word the sentence suddenly sounded cold.,The tone suddenly sounded cold when the person used only the name and dropped the family form of address.
+vocab_b2_0460,cloze,cloze_b2_0199,distractors,"['울림', '결론', '소신']","['어른을 직함으로 부르고', '존칭을 더 붙이고', '낯선 사람에게 인사하고']"
+vocab_b2_0460,satz,satz_b2_0185,vocabKo,관계 말,가족 호칭을 빼다
+vocab_b2_0460,satz,satz_b2_0185,targetKo,관계 말을 빼면 문장이 갑자기 차갑게 들렸어요.,가족 호칭을 빼고 이름만 부르니 말투가 갑자기 차갑게 들렸어요.
+vocab_b2_0460,satz,satz_b2_0185,promptDe,Ohne Beziehungswort klang der Satz plötzlich kalt.,"Als nur noch der Name fiel und die familiäre Anrede wegblieb, klang der Ton plötzlich kühl."
+vocab_b2_0460,satz,satz_b2_0185,promptEn,Without the relationship word the sentence suddenly sounded cold.,The tone suddenly sounded cold when the person used only the name and dropped the family form of address.
+vocab_b2_0462,cloze,cloze_b2_0201,sentenceKo,＿＿＿을 먼저 하니 긴장이 풀렸어요.,처음 뵌 분께 ＿＿＿ 여쭤봤어요.
+vocab_b2_0462,cloze,cloze_b2_0201,answer,호칭 질문,어떤 호칭을 쓰면 좋을지
+vocab_b2_0462,cloze,cloze_b2_0201,fullKo,호칭 질문을 먼저 하니 긴장이 풀렸어요.,처음 뵌 분께 어떤 호칭을 쓰면 좋을지 여쭤봤어요.
+vocab_b2_0462,cloze,cloze_b2_0201,de,"Als ich zuerst nach der passenden Anrede fragte, ließ die Anspannung nach.","Als wir uns zum ersten Mal begegneten, habe ich gleich gefragt, wie ich die Person anreden soll."
+vocab_b2_0462,cloze,cloze_b2_0201,en,Asking which form of address to use first eased the tension.,"When we first met, I asked what I should call them."
+vocab_b2_0462,cloze,cloze_b2_0201,distractors,"['약점', '결론', '민원']","['어떤 음식을 좋아하시는지', '모임이 언제 끝나는지', '누가 먼저 도착했는지']"
+vocab_b2_0462,satz,satz_b2_0187,vocabKo,호칭 질문,호칭을 묻다
+vocab_b2_0462,satz,satz_b2_0187,targetKo,호칭 질문을 먼저 하니 긴장이 풀렸어요.,처음 뵌 분께 어떤 호칭을 쓰면 좋을지 여쭤봤어요.
+vocab_b2_0462,satz,satz_b2_0187,promptDe,"Als ich zuerst nach der passenden Anrede fragte, ließ die Anspannung nach.","Als wir uns zum ersten Mal begegneten, habe ich gleich gefragt, wie ich die Person anreden soll."
+vocab_b2_0462,satz,satz_b2_0187,promptEn,Asking which form of address to use first eased the tension.,"When we first met, I asked what I should call them."
+vocab_b2_0464,cloze,cloze_b2_0203,sentenceKo,＿＿＿를 주머니에 넣고 화장실에서 봤어요.,가족 모임 전에 헷갈리는 ＿＿＿ 메모지를 주머니에 넣어 뒀어요.
+vocab_b2_0464,cloze,cloze_b2_0203,answer,호칭 메모,호칭을 메모해서
+vocab_b2_0464,cloze,cloze_b2_0203,fullKo,호칭 메모를 주머니에 넣고 화장실에서 봤어요.,가족 모임 전에 헷갈리는 호칭을 메모해서 메모지를 주머니에 넣어 뒀어요.
+vocab_b2_0464,cloze,cloze_b2_0203,de,Ich steckte meinen Spickzettel mit den Verwandtschaftsbezeichnungen ein und sah ihn mir auf der Toilette an.,"Vor dem Familientreffen habe ich mir die Anreden, bei denen ich unsicher war, notiert und den Zettel eingesteckt."
+vocab_b2_0464,cloze,cloze_b2_0203,en,I slipped my notes on family address terms into my pocket and checked them in the restroom.,"Before the family gathering, I wrote down the forms of address I wasn't sure about and tucked the note in my pocket."
+vocab_b2_0464,cloze,cloze_b2_0203,distractors,"['호칭 체계', '혼수', '휴식 교대']","['좌석 배치를 그려서', '장보기 목록을 적어서', '전화번호를 인쇄해서']"
+vocab_b2_0464,satz,satz_b2_0189,vocabKo,호칭 메모,호칭을 메모하다
+vocab_b2_0464,satz,satz_b2_0189,targetKo,호칭 메모를 주머니에 넣고 화장실에서 봤어요.,가족 모임 전에 헷갈리는 호칭을 메모해서 메모지를 주머니에 넣어 뒀어요.
+vocab_b2_0464,satz,satz_b2_0189,promptDe,Ich steckte meinen Spickzettel mit den Verwandtschaftsbezeichnungen ein und sah ihn mir auf der Toilette an.,"Vor dem Familientreffen habe ich mir die Anreden, bei denen ich unsicher war, notiert und den Zettel eingesteckt."
+vocab_b2_0464,satz,satz_b2_0189,promptEn,I slipped my notes on family address terms into my pocket and checked them in the restroom.,"Before the family gathering, I wrote down the forms of address I wasn't sure about and tucked the note in my pocket."
+vocab_b2_0466,cloze,cloze_b2_0205,sentenceKo,＿＿＿고 성함만 쓰니 갈등이 없었어요.,＿＿＿ 당분간 성함으로 부르기로 했어요.
+vocab_b2_0466,cloze,cloze_b2_0205,answer,호칭을 미루,호칭 정하기를 미루고
+vocab_b2_0466,cloze,cloze_b2_0205,fullKo,호칭을 미루고 성함만 쓰니 갈등이 없었어요.,호칭 정하기를 미루고 당분간 성함으로 부르기로 했어요.
+vocab_b2_0466,cloze,cloze_b2_0205,de,Ich verschob die Anrede und benutzte zunächst nur den Namen; so vermied ich einen Konflikt.,"Ich habe die Wahl der Anrede aufgeschoben und beschlossen, vorerst den Namen zu verwenden."
+vocab_b2_0466,cloze,cloze_b2_0205,en,"I put off choosing a form of address and used only the name, which helped me avoid conflict.",I put off choosing a form of address and decided to use their name for now.
+vocab_b2_0466,cloze,cloze_b2_0205,distractors,"['선을 긋', '소개를 미루', '예를 갖추']","['호칭을 바로 정하고', '별명을 새로 만들고', '가족 호칭을 공식화하고']"
+vocab_b2_0466,satz,satz_b2_0191,vocabKo,호칭을 미루다,호칭 정하기를 미루다
+vocab_b2_0466,satz,satz_b2_0191,targetKo,호칭을 미루고 성함만 쓰니 갈등이 없었어요.,호칭 정하기를 미루고 당분간 성함으로 부르기로 했어요.
+vocab_b2_0466,satz,satz_b2_0191,promptDe,Ich verschob die Anrede und benutzte zunächst nur den Namen; so vermied ich einen Konflikt.,"Ich habe die Wahl der Anrede aufgeschoben und beschlossen, vorerst den Namen zu verwenden."
+vocab_b2_0466,satz,satz_b2_0191,promptEn,"I put off choosing a form of address and used only the name, which helped me avoid conflict.",I put off choosing a form of address and decided to use their name for now.
+vocab_b2_0479,cloze,cloze_b2_0218,sentenceKo,부모님께 ＿＿＿는 봉투를 남편이 미리 준비했어요.,부모님께 ＿＿＿ 남편이 봉투를 미리 준비해 뒀어요.
+vocab_b2_0479,cloze,cloze_b2_0218,answer,용돈 드리,용돈을 드리려고
+vocab_b2_0479,cloze,cloze_b2_0218,fullKo,부모님께 용돈 드리는 봉투를 남편이 미리 준비했어요.,부모님께 용돈을 드리려고 남편이 봉투를 미리 준비해 뒀어요.
+vocab_b2_0479,cloze,cloze_b2_0218,de,Mein Mann hatte die Umschläge mit den Geldgeschenken für unsere Eltern schon vorbereitet.,"Mein Mann hatte schon Umschläge vorbereitet, um unseren Eltern Geld zu schenken."
+vocab_b2_0479,cloze,cloze_b2_0218,en,My husband had already prepared the envelopes with cash gifts for our parents.,My husband got the envelopes ready ahead of time so we could give our parents some money.
+vocab_b2_0479,cloze,cloze_b2_0218,distractors,"['노동을 나누', '높여 부르', '다시 여쭤보']","['선물을 포장하려고', '돈을 빌려 달라고 하려고', '봉투를 재활용하려고']"
+vocab_b2_0479,satz,satz_b2_0204,vocabKo,용돈 드리다,용돈을 드리다
+vocab_b2_0479,satz,satz_b2_0204,targetKo,부모님께 용돈 드리는 봉투를 남편이 미리 준비했어요.,부모님께 용돈을 드리려고 남편이 봉투를 미리 준비해 뒀어요.
+vocab_b2_0479,satz,satz_b2_0204,promptDe,Mein Mann hatte die Umschläge mit den Geldgeschenken für unsere Eltern schon vorbereitet.,"Mein Mann hatte schon Umschläge vorbereitet, um unseren Eltern Geld zu schenken."
+vocab_b2_0479,satz,satz_b2_0204,promptEn,My husband had already prepared the envelopes with cash gifts for our parents.,My husband got the envelopes ready ahead of time so we could give our parents some money.
+vocab_b2_0480,cloze,cloze_b2_0219,sentenceKo,＿＿＿가 나와서 제가 밥값을 먼저 냈어요.,＿＿＿ 말이 잘못 전달돼서 일단 제가 밥값을 냈어요.
+vocab_b2_0480,cloze,cloze_b2_0219,answer,더치페이 오해,더치페이를 하자는
+vocab_b2_0480,cloze,cloze_b2_0219,fullKo,더치페이 오해가 나와서 제가 밥값을 먼저 냈어요.,더치페이를 하자는 말이 잘못 전달돼서 일단 제가 밥값을 냈어요.
+vocab_b2_0480,cloze,cloze_b2_0219,de,"Ein Missverständnis um Getrenntzahlen entstand, also zahlte ich zuerst.","Es gab ein Missverständnis darüber, ob wir getrennt zahlen wollten, also habe ich erst einmal die Rechnung übernommen."
+vocab_b2_0480,cloze,cloze_b2_0219,en,"A split-bill misunderstanding appeared, so I paid for the meal first.","There was a misunderstanding about splitting the check, so I went ahead and paid for the meal."
+vocab_b2_0480,cloze,cloze_b2_0219,distractors,"['앉아서 기다리기', '양가 회의', '무료']","['비용은 제가 다 내겠다는', '예정대로 자리를 예약하자는', '식사 뒤에 만나자는']"
+vocab_b2_0480,satz,satz_b2_0205,vocabKo,더치페이 오해,더치페이
+vocab_b2_0480,satz,satz_b2_0205,targetKo,더치페이 오해가 나와서 제가 밥값을 먼저 냈어요.,더치페이를 하자는 말이 잘못 전달돼서 일단 제가 밥값을 냈어요.
+vocab_b2_0480,satz,satz_b2_0205,promptDe,"Ein Missverständnis um Getrenntzahlen entstand, also zahlte ich zuerst.","Es gab ein Missverständnis darüber, ob wir getrennt zahlen wollten, also habe ich erst einmal die Rechnung übernommen."
+vocab_b2_0480,satz,satz_b2_0205,promptEn,"A split-bill misunderstanding appeared, so I paid for the meal first.","There was a misunderstanding about splitting the check, so I went ahead and paid for the meal."
+vocab_b2_0487,cloze,cloze_b2_0226,sentenceKo,＿＿＿이 날카로워서 웃지 않고 물로 넘겼어요.,＿＿＿ 불편해서 웃지 않고 화제를 돌렸어요.
+vocab_b2_0487,cloze,cloze_b2_0226,answer,돈 농담,돈 얘기를 농담처럼 꺼냈지만
+vocab_b2_0487,cloze,cloze_b2_0226,fullKo,돈 농담이 날카로워서 웃지 않고 물로 넘겼어요.,돈 얘기를 농담처럼 꺼냈지만 불편해서 웃지 않고 화제를 돌렸어요.
+vocab_b2_0487,cloze,cloze_b2_0226,de,"Der Geldscherz war scharf, ich lachte nicht und trank Wasser.","Das Geld kam scherzhaft zur Sprache, doch mir war das unangenehm, also habe ich nicht gelacht und das Thema gewechselt."
+vocab_b2_0487,cloze,cloze_b2_0226,en,"The money joke was sharp, so I did not laugh and drank water.","Money came up as a joke, but I felt uncomfortable, so I didn't laugh and changed the subject."
+vocab_b2_0487,cloze,cloze_b2_0226,distractors,"['음복', '경력', '보상']","['모임 시간을 바로 확정했지만', '분위기를 바꾸려고 음악을 틀었지만', '비용을 정확하게 정산했지만']"
+vocab_b2_0487,satz,satz_b2_0212,vocabKo,돈 농담,돈 얘기를 농담처럼 꺼내다
+vocab_b2_0487,satz,satz_b2_0212,targetKo,돈 농담이 날카로워서 웃지 않고 물로 넘겼어요.,돈 얘기를 농담처럼 꺼냈지만 불편해서 웃지 않고 화제를 돌렸어요.
+vocab_b2_0487,satz,satz_b2_0212,promptDe,"Der Geldscherz war scharf, ich lachte nicht und trank Wasser.","Das Geld kam scherzhaft zur Sprache, doch mir war das unangenehm, also habe ich nicht gelacht und das Thema gewechselt."
+vocab_b2_0487,satz,satz_b2_0212,promptEn,"The money joke was sharp, so I did not laugh and drank water.","Money came up as a joke, but I felt uncomfortable, so I didn't laugh and changed the subject."
+vocab_b2_0491,cloze,cloze_b2_0230,sentenceKo,＿＿＿을 도우려다 기름이 손목에 튀었어요.,명절에 ＿＿＿ 일을 돕다가 손목에 뜨거운 기름이 튀었어요.
+vocab_b2_0491,cloze,cloze_b2_0230,answer,전 부침,전을 부치는
+vocab_b2_0491,cloze,cloze_b2_0230,fullKo,전 부침을 도우려다 기름이 손목에 튀었어요.,명절에 전을 부치는 일을 돕다가 손목에 뜨거운 기름이 튀었어요.
+vocab_b2_0491,cloze,cloze_b2_0230,de,Beim Braten der Pfannengerichte spritzte Öl aufs Handgelenk.,"Als ich beim Ausbacken der Jeon half, spritzte mir heißes Öl aufs Handgelenk."
+vocab_b2_0491,cloze,cloze_b2_0230,en,"While helping fry pancakes, oil splashed on my wrist.",Hot oil splashed onto my wrist while I was helping fry the holiday jeon.
+vocab_b2_0491,cloze,cloze_b2_0230,distractors,"['잘못된 형', '장인어른 건강', '오염']","['식탁을 정리하는', '과일을 깎는', '송편을 빚는']"
+vocab_b2_0491,satz,satz_b2_0216,vocabKo,전 부침,전을 부치다
+vocab_b2_0491,satz,satz_b2_0216,targetKo,전 부침을 도우려다 기름이 손목에 튀었어요.,명절에 전을 부치는 일을 돕다가 손목에 뜨거운 기름이 튀었어요.
+vocab_b2_0491,satz,satz_b2_0216,promptDe,Beim Braten der Pfannengerichte spritzte Öl aufs Handgelenk.,"Als ich beim Ausbacken der Jeon half, spritzte mir heißes Öl aufs Handgelenk."
+vocab_b2_0491,satz,satz_b2_0216,promptEn,"While helping fry pancakes, oil splashed on my wrist.",Hot oil splashed onto my wrist while I was helping fry the holiday jeon.
+vocab_b2_0492,cloze,cloze_b2_0231,sentenceKo,＿＿＿를 제안하니 이모가 놀라셨어요.,한 사람이 다 하지 않도록 ＿＿＿ 제안했어요.
+vocab_b2_0492,cloze,cloze_b2_0231,answer,설거지 교대,설거지를 번갈아 하자고
+vocab_b2_0492,cloze,cloze_b2_0231,fullKo,설거지 교대를 제안하니 이모가 놀라셨어요.,한 사람이 다 하지 않도록 설거지를 번갈아 하자고 제안했어요.
+vocab_b2_0492,cloze,cloze_b2_0231,de,Einen Abwaschwechsel vorzuschlagen überraschte die Tante.,"Ich habe vorgeschlagen, dass wir uns beim Abwasch abwechseln, damit nicht alles an einer Person hängen bleibt."
+vocab_b2_0492,cloze,cloze_b2_0231,en,Suggesting a dish-washing rotation surprised aunt.,I suggested taking turns doing the dishes so one person wouldn't have to do them all.
+vocab_b2_0492,cloze,cloze_b2_0231,distractors,"['국기', '온도', '위기']","['한 사람이 끝까지 설거지를 하자고', '설거지 순서를 한 사람에게 맡기자고', '식사 뒤에 그릇을 그대로 두자고']"
+vocab_b2_0492,satz,satz_b2_0217,vocabKo,설거지 교대,설거지를 번갈아 하다
+vocab_b2_0492,satz,satz_b2_0217,targetKo,설거지 교대를 제안하니 이모가 놀라셨어요.,한 사람이 다 하지 않도록 설거지를 번갈아 하자고 제안했어요.
+vocab_b2_0492,satz,satz_b2_0217,promptDe,Einen Abwaschwechsel vorzuschlagen überraschte die Tante.,"Ich habe vorgeschlagen, dass wir uns beim Abwasch abwechseln, damit nicht alles an einer Person hängen bleibt."
+vocab_b2_0492,satz,satz_b2_0217,promptEn,Suggesting a dish-washing rotation surprised aunt.,I suggested taking turns doing the dishes so one person wouldn't have to do them all.
+vocab_b2_0496,cloze,cloze_b2_0235,sentenceKo,＿＿＿를 말하니 처음엔 어색했지만 효과가 있었어요.,준비할 일이 많아서 한 사람씩 ＿＿＿ 했어요.
+vocab_b2_0496,cloze,cloze_b2_0235,answer,휴식 교대,번갈아 쉬기로
+vocab_b2_0496,cloze,cloze_b2_0235,fullKo,휴식 교대를 말하니 처음엔 어색했지만 효과가 있었어요.,준비할 일이 많아서 한 사람씩 번갈아 쉬기로 했어요.
+vocab_b2_0496,cloze,cloze_b2_0235,de,"Den Pausenwechsel anzusprechen war erst ungewohnt, wirkte dann.","Weil noch so viel vorzubereiten war, haben wir beschlossen, abwechselnd Pause zu machen."
+vocab_b2_0496,cloze,cloze_b2_0235,en,"Mentioning a rest rotation felt awkward at first, then worked.","There was still a lot to prepare, so we decided to take turns resting."
+vocab_b2_0496,cloze,cloze_b2_0235,distractors,"['시월드', '아이 돌보기', '양극화']","['한꺼번에 쉬기로', '쉬지 않고 계속하기로', '한 사람만 계속 쉬기로']"
+vocab_b2_0496,satz,satz_b2_0221,vocabKo,휴식 교대,번갈아 쉬다
+vocab_b2_0496,satz,satz_b2_0221,targetKo,휴식 교대를 말하니 처음엔 어색했지만 효과가 있었어요.,준비할 일이 많아서 한 사람씩 번갈아 쉬기로 했어요.
+vocab_b2_0496,satz,satz_b2_0221,promptDe,"Den Pausenwechsel anzusprechen war erst ungewohnt, wirkte dann.","Weil noch so viel vorzubereiten war, haben wir beschlossen, abwechselnd Pause zu machen."
+vocab_b2_0496,satz,satz_b2_0221,promptEn,"Mentioning a rest rotation felt awkward at first, then worked.","There was still a lot to prepare, so we decided to take turns resting."
+vocab_b2_0506,cloze,cloze_b2_0245,sentenceKo,부탁을 거절할 때 쓸 ＿＿＿을 미리 생각해 두었어요.,부담스러운 부탁에 대비해 ＿＿＿을 미리 생각해 뒀어요.
+vocab_b2_0506,cloze,cloze_b2_0245,answer,거절 문장,정중한 거절 표현
+vocab_b2_0506,cloze,cloze_b2_0245,fullKo,부탁을 거절할 때 쓸 거절 문장을 미리 생각해 두었어요.,부담스러운 부탁에 대비해 정중한 거절 표현을 미리 생각해 뒀어요.
+vocab_b2_0506,cloze,cloze_b2_0245,de,"Ich habe mir vorher überlegt, mit welchen Worten ich die Bitte ablehnen könnte.","Ich habe mir vorher eine höfliche Absage überlegt, falls ich um etwas gebeten werde, das ich nicht übernehmen kann."
+vocab_b2_0506,cloze,cloze_b2_0245,en,I thought in advance about how to phrase a refusal of the request.,I thought of a polite way to say no in case I was asked to take on too much.
+vocab_b2_0506,cloze,cloze_b2_0245,distractors,"['부모님 지원', '비결', '신념']","['모임에서 쓸 환영 문장', '일정을 소개할 안내문', '행사에서 낭독할 감사문']"
+vocab_b2_0506,satz,satz_b2_0231,vocabKo,거절 문장,거절 표현
+vocab_b2_0506,satz,satz_b2_0231,targetKo,부탁을 거절할 때 쓸 거절 문장을 미리 생각해 두었어요.,부담스러운 부탁에 대비해 정중한 거절 표현을 미리 생각해 뒀어요.
+vocab_b2_0506,satz,satz_b2_0231,promptDe,"Ich habe mir vorher überlegt, mit welchen Worten ich die Bitte ablehnen könnte.","Ich habe mir vorher eine höfliche Absage überlegt, falls ich um etwas gebeten werde, das ich nicht übernehmen kann."
+vocab_b2_0506,satz,satz_b2_0231,promptEn,I thought in advance about how to phrase a refusal of the request.,I thought of a polite way to say no in case I was asked to take on too much.
+vocab_b2_0509,cloze,cloze_b2_0248,sentenceKo,＿＿＿를 전부 맞출 수는 없다고 둘이 먼저 합의했어요.,＿＿＿를 모두 충족하기는 어렵다는 점에 우리 둘 다 동의했어요.
+vocab_b2_0509,cloze,cloze_b2_0248,answer,가족 기대,가족의 기대
+vocab_b2_0509,cloze,cloze_b2_0248,fullKo,가족 기대를 전부 맞출 수는 없다고 둘이 먼저 합의했어요.,가족의 기대를 모두 충족하기는 어렵다는 점에 우리 둘 다 동의했어요.
+vocab_b2_0509,cloze,cloze_b2_0248,de,"Wir haben zuerst gemeinsam beschlossen, dass wir nicht alle Erwartungen unserer Familien erfüllen können.","Wir waren uns beide einig, dass wir nicht alle Erwartungen unserer Familien erfüllen können."
+vocab_b2_0509,cloze,cloze_b2_0248,en,The two of us agreed up front that we can’t meet every expectation our families have of us.,We both agreed that we can't meet all our families' expectations.
+vocab_b2_0509,cloze,cloze_b2_0248,distractors,"['제사 음식 배치', '임대료', '제도']","['방문 순서', '가구 배치', '여행 날짜']"
+vocab_b2_0509,satz,satz_b2_0234,vocabKo,가족 기대,가족의 기대
+vocab_b2_0509,satz,satz_b2_0234,targetKo,가족 기대를 전부 맞출 수는 없다고 둘이 먼저 합의했어요.,가족의 기대를 모두 충족하기는 어렵다는 점에 우리 둘 다 동의했어요.
+vocab_b2_0509,satz,satz_b2_0234,promptDe,"Wir haben zuerst gemeinsam beschlossen, dass wir nicht alle Erwartungen unserer Familien erfüllen können.","Wir waren uns beide einig, dass wir nicht alle Erwartungen unserer Familien erfüllen können."
+vocab_b2_0509,satz,satz_b2_0234,promptEn,The two of us agreed up front that we can’t meet every expectation our families have of us.,We both agreed that we can't meet all our families' expectations.
+vocab_b2_0511,cloze,cloze_b2_0250,sentenceKo,같은 ＿＿＿에는 이유를 다시 설명하고 답을 바꾸지 않았어요.,＿＿＿ 이유를 다시 설명하고 처음 답을 유지했어요.
+vocab_b2_0511,cloze,cloze_b2_0250,answer,반복 요구,같은 요구가 반복됐지만
+vocab_b2_0511,cloze,cloze_b2_0250,fullKo,같은 반복 요구에는 이유를 다시 설명하고 답을 바꾸지 않았어요.,같은 요구가 반복됐지만 이유를 다시 설명하고 처음 답을 유지했어요.
+vocab_b2_0511,cloze,cloze_b2_0250,de,Bei derselben wiederholten Forderung habe ich den Grund erneut erklärt und bin bei meiner Antwort geblieben.,"Obwohl die Forderung wiederholt wurde, habe ich den Grund noch einmal erklärt und bin bei meiner ersten Antwort geblieben."
+vocab_b2_0511,cloze,cloze_b2_0250,en,"When the same demand was repeated, I explained my reason again and kept my answer unchanged.","The demand came up again, but I restated my reason and stood by my original answer."
+vocab_b2_0511,cloze,cloze_b2_0250,distractors,"['술잔 올리기', '시댁', '시어머니 말씀']","['요청이 철회됐지만', '부탁하는 사람이 바뀌었지만', '대답이 전달되지 않았지만']"
+vocab_b2_0511,satz,satz_b2_0236,vocabKo,반복 요구,요구가 반복되다
+vocab_b2_0511,satz,satz_b2_0236,targetKo,같은 반복 요구에는 이유를 다시 설명하고 답을 바꾸지 않았어요.,같은 요구가 반복됐지만 이유를 다시 설명하고 처음 답을 유지했어요.
+vocab_b2_0511,satz,satz_b2_0236,promptDe,Bei derselben wiederholten Forderung habe ich den Grund erneut erklärt und bin bei meiner Antwort geblieben.,"Obwohl die Forderung wiederholt wurde, habe ich den Grund noch einmal erklärt und bin bei meiner ersten Antwort geblieben."
+vocab_b2_0511,satz,satz_b2_0236,promptEn,"When the same demand was repeated, I explained my reason again and kept my answer unchanged.","The demand came up again, but I restated my reason and stood by my original answer."
+vocab_b2_0518,cloze,cloze_b2_0257,sentenceKo,＿＿＿는 집 안 말과 다르게 더 높였어요.,집에서 쓰던 별명 대신 ＿＿＿을 사용했어요.
+vocab_b2_0518,cloze,cloze_b2_0257,answer,호칭 공개,공식적인 자리의 호칭
+vocab_b2_0518,cloze,cloze_b2_0257,fullKo,호칭 공개는 집 안 말과 다르게 더 높였어요.,집에서 쓰던 별명 대신 공식적인 자리의 호칭을 사용했어요.
+vocab_b2_0518,cloze,cloze_b2_0257,de,Außer Haus wählte ich eine förmlichere Anrede als zu Hause.,"Ich habe die für den offiziellen Anlass passende Anrede verwendet, ohne unseren Spitznamen von zu Hause zu benutzen."
+vocab_b2_0518,cloze,cloze_b2_0257,en,I used a more formal way of addressing them in public than I did at home.,I used the formal form of address instead of our nickname from home.
+vocab_b2_0518,cloze,cloze_b2_0257,distractors,"['시월드', '아이 돌보기', '앉아서 기다리기']","['집에서 쓰는 별명', '아이들이 지은 애칭', '평소에만 쓰는 줄임말']"
+vocab_b2_0518,satz,satz_b2_0243,vocabKo,호칭 공개,공식적인 자리의 호칭
+vocab_b2_0518,satz,satz_b2_0243,targetKo,호칭 공개는 집 안 말과 다르게 더 높였어요.,집에서 쓰던 별명 대신 공식적인 자리의 호칭을 사용했어요.
+vocab_b2_0518,satz,satz_b2_0243,promptDe,Außer Haus wählte ich eine förmlichere Anrede als zu Hause.,"Ich habe die für den offiziellen Anlass passende Anrede verwendet, ohne unseren Spitznamen von zu Hause zu benutzen."
+vocab_b2_0518,satz,satz_b2_0243,promptEn,I used a more formal way of addressing them in public than I did at home.,I used the formal form of address instead of our nickname from home.
+vocab_b2_0519,cloze,cloze_b2_0258,sentenceKo,＿＿＿을 사과할 때 변명보다 감사를 먼저 했어요.,＿＿＿ 기다려 준 사람들에게 고맙다고 했어요.
+vocab_b2_0519,cloze,cloze_b2_0258,answer,모임 지각,모임에 늦어서 사과하고
+vocab_b2_0519,cloze,cloze_b2_0258,fullKo,모임 지각을 사과할 때 변명보다 감사를 먼저 했어요.,모임에 늦어서 사과하고 기다려 준 사람들에게 고맙다고 했어요.
+vocab_b2_0519,cloze,cloze_b2_0258,de,"Als ich mich für meine Verspätung entschuldigte, bedankte ich mich zuerst, statt mich zu rechtfertigen.","Weil ich zu spät zum Treffen kam, entschuldigte ich mich und bedankte mich fürs Warten."
+vocab_b2_0519,cloze,cloze_b2_0258,en,"When I apologized for being late to the gathering, I thanked them before explaining.",I apologized for arriving late and thanked everyone for waiting.
+vocab_b2_0519,cloze,cloze_b2_0258,distractors,"['며느리 역할', '명절 노동', '명절 순환']","['예정보다 일찍 와서 자리를 잡고', '비용을 먼저 계산하고', '모임 중간에 조용히 떠나고']"
+vocab_b2_0519,satz,satz_b2_0244,vocabKo,모임 지각,모임에 늦다
+vocab_b2_0519,satz,satz_b2_0244,targetKo,모임 지각을 사과할 때 변명보다 감사를 먼저 했어요.,모임에 늦어서 사과하고 기다려 준 사람들에게 고맙다고 했어요.
+vocab_b2_0519,satz,satz_b2_0244,promptDe,"Als ich mich für meine Verspätung entschuldigte, bedankte ich mich zuerst, statt mich zu rechtfertigen.","Weil ich zu spät zum Treffen kam, entschuldigte ich mich und bedankte mich fürs Warten."
+vocab_b2_0519,satz,satz_b2_0244,promptEn,"When I apologized for being late to the gathering, I thanked them before explaining.",I apologized for arriving late and thanked everyone for waiting.
+vocab_b2_0520,cloze,cloze_b2_0259,sentenceKo,＿＿＿는 큰 소리보다 고개가 중요했어요.,＿＿＿ 때는 가볍게 고개를 숙였어요.
+vocab_b2_0520,cloze,cloze_b2_0259,answer,단체 인사,여러 사람에게 한꺼번에 인사할
+vocab_b2_0520,cloze,cloze_b2_0259,fullKo,단체 인사는 큰 소리보다 고개가 중요했어요.,여러 사람에게 한꺼번에 인사할 때는 가볍게 고개를 숙였어요.
+vocab_b2_0520,cloze,cloze_b2_0259,de,Beim Gruß an die Gruppe kam es mehr auf die Verbeugung als auf die Lautstärke an.,"Als ich alle auf einmal begrüßte, neigte ich leicht den Kopf."
+vocab_b2_0520,cloze,cloze_b2_0259,en,"When greeting the group, the bow mattered more than how loudly I spoke.",I dipped my head slightly when greeting everyone at once.
+vocab_b2_0520,cloze,cloze_b2_0259,distractors,"['더치페이 오해', '윷놀이', '복지']","['안내판으로 행사 순서를 확인할', '조용히 빈자리를 찾을', '좌석표를 나눠 줄']"
+vocab_b2_0520,satz,satz_b2_0245,vocabKo,단체 인사,여러 사람에게 인사하다
+vocab_b2_0520,satz,satz_b2_0245,targetKo,단체 인사는 큰 소리보다 고개가 중요했어요.,여러 사람에게 한꺼번에 인사할 때는 가볍게 고개를 숙였어요.
+vocab_b2_0520,satz,satz_b2_0245,promptDe,Beim Gruß an die Gruppe kam es mehr auf die Verbeugung als auf die Lautstärke an.,"Als ich alle auf einmal begrüßte, neigte ich leicht den Kopf."
+vocab_b2_0520,satz,satz_b2_0245,promptEn,"When greeting the group, the bow mattered more than how loudly I spoke.",I dipped my head slightly when greeting everyone at once.
+vocab_b2_0521,cloze,cloze_b2_0260,sentenceKo,＿＿＿를 하자 삼촌이 괜찮다고 손짓하셨어요.,삼촌에게 ＿＿＿ 했는데 손을 내저으며 괜찮다고 하셨어요.
+vocab_b2_0521,cloze,cloze_b2_0260,answer,자리 양보,자리를 양보하려
+vocab_b2_0521,cloze,cloze_b2_0260,fullKo,자리 양보를 하자 삼촌이 괜찮다고 손짓하셨어요.,삼촌에게 자리를 양보하려 했는데 손을 내저으며 괜찮다고 하셨어요.
+vocab_b2_0521,cloze,cloze_b2_0260,en,"When I offered my uncle my seat, he waved me off and said he was fine.","I offered my uncle my seat, but he waved me off and said he was fine."
+vocab_b2_0521,cloze,cloze_b2_0260,distractors,"['몸매', '학위', '세계']","['길을 여쭤보려', '창문을 닫아 드리려', '다시 찾아뵈려']"
+vocab_b2_0521,satz,satz_b2_0246,vocabKo,자리 양보,자리를 양보하다
+vocab_b2_0521,satz,satz_b2_0246,targetKo,자리 양보를 하자 삼촌이 괜찮다고 손짓하셨어요.,삼촌에게 자리를 양보하려 했는데 손을 내저으며 괜찮다고 하셨어요.
+vocab_b2_0521,satz,satz_b2_0246,promptEn,"When I offered my uncle my seat, he waved me off and said he was fine.","I offered my uncle my seat, but he waved me off and said he was fine."
+vocab_b2_0523,cloze,cloze_b2_0262,sentenceKo,＿＿＿을 밖에서 낮추지 않기로 했어요.,＿＿＿은 둘만 있을 때 쓰기로 했어요.
+vocab_b2_0523,cloze,cloze_b2_0262,answer,커플 호칭,연인끼리 쓰는 호칭
+vocab_b2_0523,cloze,cloze_b2_0262,fullKo,커플 호칭을 밖에서 낮추지 않기로 했어요.,연인끼리 쓰는 호칭은 둘만 있을 때 쓰기로 했어요.
+vocab_b2_0523,cloze,cloze_b2_0262,de,"Wir haben vereinbart, uns auch in der Öffentlichkeit weiterhin respektvoll anzureden.","Wir haben vereinbart, die Anrede, die wir als Paar benutzen, für Momente unter vier Augen zu behalten."
+vocab_b2_0523,cloze,cloze_b2_0262,en,We agreed to keep using respectful forms of address with each other in public.,We agreed to use the names we call each other as a couple only when we are alone together.
+vocab_b2_0523,cloze,cloze_b2_0262,distractors,"['양가 공평', '동창', '관객']","['공식 행사에서 쓰는 직함', '어른에게 쓰는 존칭', '친척을 부를 때 쓰는 명칭']"
+vocab_b2_0523,satz,satz_b2_0248,vocabKo,커플 호칭,연인끼리 쓰는 호칭
+vocab_b2_0523,satz,satz_b2_0248,targetKo,커플 호칭을 밖에서 낮추지 않기로 했어요.,연인끼리 쓰는 호칭은 둘만 있을 때 쓰기로 했어요.
+vocab_b2_0523,satz,satz_b2_0248,promptDe,"Wir haben vereinbart, uns auch in der Öffentlichkeit weiterhin respektvoll anzureden.","Wir haben vereinbart, die Anrede, die wir als Paar benutzen, für Momente unter vier Augen zu behalten."
+vocab_b2_0523,satz,satz_b2_0248,promptEn,We agreed to keep using respectful forms of address with each other in public.,We agreed to use the names we call each other as a couple only when we are alone together.
+vocab_b2_0526,cloze,cloze_b2_0265,sentenceKo,＿＿＿ 지키니 집 안 실수는 잊히는 편이었어요.,＿＿＿ 때는 가족끼리 있을 때와 다른 행동이 필요할 수 있어요.
+vocab_b2_0526,cloze,cloze_b2_0265,answer,밖에서 예의를,밖에서 예의를 지킬
+vocab_b2_0526,cloze,cloze_b2_0265,fullKo,밖에서 예의를 지키니 집 안 실수는 잊히는 편이었어요.,밖에서 예의를 지킬 때는 가족끼리 있을 때와 다른 행동이 필요할 수 있어요.
+vocab_b2_0526,cloze,cloze_b2_0265,de,"Wenn ich mich draußen an die Etikette hielt, sah man mir kleinere Fehler zu Hause eher nach.",Die Umgangsformen in der Öffentlichkeit können sich von denen im Familienkreis unterscheiden.
+vocab_b2_0526,cloze,cloze_b2_0265,en,"When I kept good manners in public, people were more likely to overlook my small mistakes at home.",What's considered polite in public can differ from how we behave around family.
+vocab_b2_0526,cloze,cloze_b2_0265,distractors,"['각자 계산', '관계를 지키다', '관계부터 말하다']","['행사에 갈 시간을 정할', '집 안의 가구를 옮길', '가족 모임의 비용을 나눌']"
+vocab_b2_0526,satz,satz_b2_0251,vocabKo,밖에서 예의를,밖에서 예의를 지키다
+vocab_b2_0526,satz,satz_b2_0251,targetKo,밖에서 예의를 지키니 집 안 실수는 잊히는 편이었어요.,밖에서 예의를 지킬 때는 가족끼리 있을 때와 다른 행동이 필요할 수 있어요.
+vocab_b2_0526,satz,satz_b2_0251,promptDe,"Wenn ich mich draußen an die Etikette hielt, sah man mir kleinere Fehler zu Hause eher nach.",Die Umgangsformen in der Öffentlichkeit können sich von denen im Familienkreis unterscheiden.
+vocab_b2_0526,satz,satz_b2_0251,promptEn,"When I kept good manners in public, people were more likely to overlook my small mistakes at home.",What's considered polite in public can differ from how we behave around family.
+vocab_b2_0531,cloze,cloze_b2_0270,sentenceKo,＿＿＿을 할 때는 '꼼꼼하다'는 말보다 실제로 문제를 해결한 사례를 제시했어요.,＿＿＿을 기술할 때는 추상적인 표현 대신 문제를 해결한 사례를 제시했어요.
+vocab_b2_0531,cloze,cloze_b2_0270,answer,역량 기술,역량
+vocab_b2_0531,cloze,cloze_b2_0270,fullKo,역량 기술을 할 때는 '꼼꼼하다'는 말보다 실제로 문제를 해결한 사례를 제시했어요.,역량을 기술할 때는 추상적인 표현 대신 문제를 해결한 사례를 제시했어요.
+vocab_b2_0531,cloze,cloze_b2_0270,de,"Bei der Beschreibung meiner Kompetenzen habe ich ein konkretes Beispiel für eine Problemlösung genannt, statt mich nur als „sorgfältig“ zu bezeichnen.","Bei der Beschreibung meiner Kompetenzen habe ich anhand eines konkreten Beispiels gezeigt, wie ich ein Problem gelöst habe."
+vocab_b2_0531,cloze,cloze_b2_0270,en,"When describing my skills, I gave a concrete example of solving a problem rather than just saying I was thorough.","Instead of speaking in general terms about my skills, I gave an example of how I'd solved a problem."
+vocab_b2_0531,cloze,cloze_b2_0270,distractors,"['알다', '팔다', '과']","['휴가 일정', '납부 금액', '배송 방법']"
+vocab_b2_0531,satz,satz_b2_0256,vocabKo,역량 기술,역량을 기술하다
+vocab_b2_0531,satz,satz_b2_0256,targetKo,역량 기술을 할 때는 '꼼꼼하다'는 말보다 실제로 문제를 해결한 사례를 제시했어요.,역량을 기술할 때는 추상적인 표현 대신 문제를 해결한 사례를 제시했어요.
+vocab_b2_0531,satz,satz_b2_0256,promptDe,"Bei der Beschreibung meiner Kompetenzen habe ich ein konkretes Beispiel für eine Problemlösung genannt, statt mich nur als „sorgfältig“ zu bezeichnen.","Bei der Beschreibung meiner Kompetenzen habe ich anhand eines konkreten Beispiels gezeigt, wie ich ein Problem gelöst habe."
+vocab_b2_0531,satz,satz_b2_0256,promptEn,"When describing my skills, I gave a concrete example of solving a problem rather than just saying I was thorough.","Instead of speaking in general terms about my skills, I gave an example of how I'd solved a problem."
+vocab_b2_0535,cloze,cloze_b2_0274,sentenceKo,＿＿＿에는 제 역할이 팀의 결과에 어떻게 기여했는지 포함했어요.,＿＿＿ 팀의 성과에 제가 어떤 기여를 했는지도 적었어요.
+vocab_b2_0535,cloze,cloze_b2_0274,answer,강점 서술,제 강점을 설명하면서
+vocab_b2_0535,cloze,cloze_b2_0274,fullKo,강점 서술에는 제 역할이 팀의 결과에 어떻게 기여했는지 포함했어요.,제 강점을 설명하면서 팀의 성과에 제가 어떤 기여를 했는지도 적었어요.
+vocab_b2_0535,cloze,cloze_b2_0274,de,"Bei der Darstellung meiner Stärken habe ich erläutert, wie meine Rolle zum Teamergebnis beigetragen hat.","Bei der Beschreibung meiner Stärken habe ich auch erläutert, was ich zum Erfolg des Teams beigetragen habe."
+vocab_b2_0535,cloze,cloze_b2_0274,en,"In describing my strengths, I included how my role contributed to the team's results.","When describing my strengths, I explained how I'd contributed to the team's results."
+vocab_b2_0535,cloze,cloze_b2_0274,distractors,"['분홍색', '반찬', '면세점']","['팀원의 휴가 계획을 묻고', '다음 회의의 장소를 정하면서', '회사 규정을 그대로 옮기면서']"
+vocab_b2_0535,satz,satz_b2_0260,vocabKo,강점 서술,강점을 설명하다
+vocab_b2_0535,satz,satz_b2_0260,targetKo,강점 서술에는 제 역할이 팀의 결과에 어떻게 기여했는지 포함했어요.,제 강점을 설명하면서 팀의 성과에 제가 어떤 기여를 했는지도 적었어요.
+vocab_b2_0535,satz,satz_b2_0260,promptDe,"Bei der Darstellung meiner Stärken habe ich erläutert, wie meine Rolle zum Teamergebnis beigetragen hat.","Bei der Beschreibung meiner Stärken habe ich auch erläutert, was ich zum Erfolg des Teams beigetragen habe."
+vocab_b2_0535,satz,satz_b2_0260,promptEn,"In describing my strengths, I included how my role contributed to the team's results.","When describing my strengths, I explained how I'd contributed to the team's results."
+vocab_b2_0551,cloze,cloze_b2_0290,sentenceKo,기사의 ＿＿＿를 통해 인용한 수치가 정확한지 확인했다.,인용된 수치가 정확한지 확인하려고 ＿＿＿.
+vocab_b2_0551,cloze,cloze_b2_0290,answer,원문 대조,기사 내용과 원문을 대조했다
+vocab_b2_0551,cloze,cloze_b2_0290,fullKo,기사의 원문 대조를 통해 인용한 수치가 정확한지 확인했다.,인용된 수치가 정확한지 확인하려고 기사 내용과 원문을 대조했다.
+vocab_b2_0551,cloze,cloze_b2_0290,de,"Durch einen Abgleich mit der Originalquelle wurde geprüft, ob die im Artikel zitierten Zahlen korrekt waren.","Um die zitierten Zahlen zu überprüfen, wurde der Artikel mit der Originalquelle abgeglichen."
+vocab_b2_0551,cloze,cloze_b2_0290,en,The figures quoted in the article were checked for accuracy against the original source.,The article was checked against the original source to verify the quoted figures.
+vocab_b2_0551,cloze,cloze_b2_0290,distractors,"['드라이', '부가서비스', '슬리퍼']","['기사 제목만 고쳤다', '관련 없는 사례를 추가했다', '기존 수치를 그대로 옮겼다']"
+vocab_b2_0551,satz,satz_b2_0276,vocabKo,원문 대조,원문과 대조하다
+vocab_b2_0551,satz,satz_b2_0276,targetKo,기사의 원문 대조를 통해 인용한 수치가 정확한지 확인했다.,인용된 수치가 정확한지 확인하려고 기사 내용과 원문을 대조했다.
+vocab_b2_0551,satz,satz_b2_0276,promptDe,"Durch einen Abgleich mit der Originalquelle wurde geprüft, ob die im Artikel zitierten Zahlen korrekt waren.","Um die zitierten Zahlen zu überprüfen, wurde der Artikel mit der Originalquelle abgeglichen."
+vocab_b2_0551,satz,satz_b2_0276,promptEn,The figures quoted in the article were checked for accuracy against the original source.,The article was checked against the original source to verify the quoted figures.
+vocab_b2_0561,cloze,cloze_b2_0300,sentenceKo,＿＿＿을 구분한 뒤 요약 기사에서 원래 연구 보고서로 거슬러 올라갔다.,요약 기사가 ＿＿＿ 원래 연구 보고서를 찾아냈다.
+vocab_b2_0561,cloze,cloze_b2_0300,answer,출처 계층,인용한 자료를 추적해
+vocab_b2_0561,cloze,cloze_b2_0300,fullKo,출처 계층을 구분한 뒤 요약 기사에서 원래 연구 보고서로 거슬러 올라갔다.,요약 기사가 인용한 자료를 추적해 원래 연구 보고서를 찾아냈다.
+vocab_b2_0561,cloze,cloze_b2_0300,de,Nach der Unterscheidung der Quellenebenen wurde vom zusammenfassenden Artikel zum ursprünglichen Forschungsbericht zurückverfolgt.,Über die Quellenangaben des zusammenfassenden Artikels ließ sich der ursprüngliche Forschungsbericht finden.
+vocab_b2_0561,cloze,cloze_b2_0300,en,"After distinguishing the source levels, the information was traced from the summary article back to the original research report.",Following the sources cited in the summary article led back to the original research report.
+vocab_b2_0561,cloze,cloze_b2_0300,distractors,"['가방', '우산', '책상']","['기사 제목을 고쳐', '같은 기사를 다시 편집해', '별도의 설문을 새로 만들어']"
+vocab_b2_0561,satz,satz_b2_0286,vocabKo,출처 계층,인용 자료를 추적하다
+vocab_b2_0561,satz,satz_b2_0286,targetKo,출처 계층을 구분한 뒤 요약 기사에서 원래 연구 보고서로 거슬러 올라갔다.,요약 기사가 인용한 자료를 추적해 원래 연구 보고서를 찾아냈다.
+vocab_b2_0561,satz,satz_b2_0286,promptDe,Nach der Unterscheidung der Quellenebenen wurde vom zusammenfassenden Artikel zum ursprünglichen Forschungsbericht zurückverfolgt.,Über die Quellenangaben des zusammenfassenden Artikels ließ sich der ursprüngliche Forschungsbericht finden.
+vocab_b2_0561,satz,satz_b2_0286,promptEn,"After distinguishing the source levels, the information was traced from the summary article back to the original research report.",Following the sources cited in the summary article led back to the original research report.
+vocab_b2_0562,cloze,cloze_b2_0301,sentenceKo,확인되지 않은 소식은 ＿＿＿를 원칙으로 삼았다.,출처가 분명하지 않은 소식은 확인을 마칠 때까지 ＿＿＿.
+vocab_b2_0562,cloze,cloze_b2_0301,answer,공유 보류,공유를 보류한다
+vocab_b2_0562,cloze,cloze_b2_0301,fullKo,확인되지 않은 소식은 공유 보류를 원칙으로 삼았다.,출처가 분명하지 않은 소식은 확인을 마칠 때까지 공유를 보류한다.
+vocab_b2_0562,cloze,cloze_b2_0301,de,"Für unbestätigte Nachrichten galt der Grundsatz, sie vorerst nicht weiterzugeben.","Nachrichten mit unklarer Herkunft werden erst weitergegeben, wenn sie überprüft worden sind."
+vocab_b2_0562,cloze,cloze_b2_0301,en,The policy was to hold off on sharing unverified news.,We hold off on sharing news from an unclear source until we've verified it.
+vocab_b2_0562,cloze,cloze_b2_0301,distractors,"['봉투', '구두', '구']","['바로 공개한다', '먼저 단체방에 올린다', '사실이라고 단정한다']"
+vocab_b2_0562,satz,satz_b2_0287,vocabKo,공유 보류,공유를 보류하다
+vocab_b2_0562,satz,satz_b2_0287,targetKo,확인되지 않은 소식은 공유 보류를 원칙으로 삼았다.,출처가 분명하지 않은 소식은 확인을 마칠 때까지 공유를 보류한다.
+vocab_b2_0562,satz,satz_b2_0287,promptDe,"Für unbestätigte Nachrichten galt der Grundsatz, sie vorerst nicht weiterzugeben.","Nachrichten mit unklarer Herkunft werden erst weitergegeben, wenn sie überprüft worden sind."
+vocab_b2_0562,satz,satz_b2_0287,promptEn,The policy was to hold off on sharing unverified news.,We hold off on sharing news from an unclear source until we've verified it.
+vocab_b2_0566,cloze,cloze_b2_0305,sentenceKo,＿＿＿ 초안을 이틀 안에 검토해요.,빠진 안건이 없는지 ＿＿＿을 이틀 안에 검토해요.
+vocab_b2_0566,cloze,cloze_b2_0305,answer,회의 기록문,회의록 초안
+vocab_b2_0566,cloze,cloze_b2_0305,fullKo,회의 기록문 초안을 이틀 안에 검토해요.,빠진 안건이 없는지 회의록 초안을 이틀 안에 검토해요.
+vocab_b2_0566,cloze,cloze_b2_0305,de,Den Entwurf des Sitzungsprotokolls prüfe ich innerhalb von zwei Tagen.,Ich prüfe den Entwurf des Protokolls innerhalb von zwei Tagen auf fehlende Punkte.
+vocab_b2_0566,cloze,cloze_b2_0305,en,I review the minutes draft within two days.,I review the draft minutes within two days to check for missing agenda items.
+vocab_b2_0566,cloze,cloze_b2_0305,distractors,"['주민 의견', '안건 순서', '발언권']","['참석자 명단', '연락처 목록', '홍보물 원본']"
+vocab_b2_0566,satz,satz_b2_0291,vocabKo,회의 기록문,회의록 초안
+vocab_b2_0566,satz,satz_b2_0291,targetKo,회의 기록문 초안을 이틀 안에 검토해요.,빠진 안건이 없는지 회의록 초안을 이틀 안에 검토해요.
+vocab_b2_0566,satz,satz_b2_0291,promptDe,Den Entwurf des Sitzungsprotokolls prüfe ich innerhalb von zwei Tagen.,Ich prüfe den Entwurf des Protokolls innerhalb von zwei Tagen auf fehlende Punkte.
+vocab_b2_0566,satz,satz_b2_0291,promptEn,I review the minutes draft within two days.,I review the draft minutes within two days to check for missing agenda items.
+vocab_b2_0577,cloze,cloze_b2_0316,sentenceKo,거절만 하지 말고 ＿＿＿를 한 줄 붙어요.,상대의 제안을 그대로 받기 어려울 때는 이유와 함께 ＿＿＿.
+vocab_b2_0577,cloze,cloze_b2_0316,answer,대안 제시,대안을 제시해요
+vocab_b2_0577,cloze,cloze_b2_0316,fullKo,거절만 하지 말고 대안 제시를 한 줄 붙어요.,상대의 제안을 그대로 받기 어려울 때는 이유와 함께 대안을 제시해요.
+vocab_b2_0577,cloze,cloze_b2_0316,de,"Statt nur abzulehnen, hänge ich einen Gegenvorschlag an.","Wenn ich einen Vorschlag nicht so annehmen kann, erkläre ich warum und schlage eine Alternative vor."
+vocab_b2_0577,cloze,cloze_b2_0316,en,"Instead of only refusing, I add one line of counter-offer.","When I can't accept a proposal as it stands, I explain why and offer an alternative."
+vocab_b2_0577,cloze,cloze_b2_0316,distractors,"['커피', '우표', '머리']","['원안을 바로 승인해요', '같은 제안을 되풀이해요', '논의 없이 자리를 떠나요']"
+vocab_b2_0577,satz,satz_b2_0302,vocabKo,대안 제시,대안을 제시하다
+vocab_b2_0577,satz,satz_b2_0302,targetKo,거절만 하지 말고 대안 제시를 한 줄 붙어요.,상대의 제안을 그대로 받기 어려울 때는 이유와 함께 대안을 제시해요.
+vocab_b2_0577,satz,satz_b2_0302,promptDe,"Statt nur abzulehnen, hänge ich einen Gegenvorschlag an.","Wenn ich einen Vorschlag nicht so annehmen kann, erkläre ich warum und schlage eine Alternative vor."
+vocab_b2_0577,satz,satz_b2_0302,promptEn,"Instead of only refusing, I add one line of counter-offer.","When I can't accept a proposal as it stands, I explain why and offer an alternative."
+vocab_b2_0578,cloze,cloze_b2_0317,sentenceKo,협상 도중 ＿＿＿을 두어 상대가 제안 내용을 검토할 시간을 주었어요.,상대가 제안을 검토할 수 있도록 협상 도중 잠시 ＿＿＿.
+vocab_b2_0578,cloze,cloze_b2_0317,answer,침묵 구간,침묵이 흘렀어요
+vocab_b2_0578,cloze,cloze_b2_0317,fullKo,협상 도중 침묵 구간을 두어 상대가 제안 내용을 검토할 시간을 주었어요.,상대가 제안을 검토할 수 있도록 협상 도중 잠시 침묵이 흘렀어요.
+vocab_b2_0578,cloze,cloze_b2_0317,de,"Während der Verhandlung habe ich eine Pause gelassen, damit die andere Seite den Vorschlag prüfen konnte.","Während der Verhandlung wurde es kurz still, damit die andere Seite den Vorschlag in Ruhe prüfen konnte."
+vocab_b2_0578,cloze,cloze_b2_0317,en,"During the negotiation, I allowed a silent pause to give the other side time to consider the proposal.",The negotiation went quiet for a moment so the other side could consider the proposal.
+vocab_b2_0578,cloze,cloze_b2_0317,distractors,"['광장', '후식', '스타킹']","['고성이 오갔어요', '축하 음악이 울렸어요', '결론을 발표했어요']"
+vocab_b2_0578,satz,satz_b2_0303,vocabKo,침묵 구간,침묵이 흐르다
+vocab_b2_0578,satz,satz_b2_0303,targetKo,협상 도중 침묵 구간을 두어 상대가 제안 내용을 검토할 시간을 주었어요.,상대가 제안을 검토할 수 있도록 협상 도중 잠시 침묵이 흘렀어요.
+vocab_b2_0578,satz,satz_b2_0303,promptDe,"Während der Verhandlung habe ich eine Pause gelassen, damit die andere Seite den Vorschlag prüfen konnte.","Während der Verhandlung wurde es kurz still, damit die andere Seite den Vorschlag in Ruhe prüfen konnte."
+vocab_b2_0578,satz,satz_b2_0303,promptEn,"During the negotiation, I allowed a silent pause to give the other side time to consider the proposal.",The negotiation went quiet for a moment so the other side could consider the proposal.
+vocab_b2_0582,cloze,cloze_b2_0321,sentenceKo,＿＿＿을 위해 상대의 제안을 제 말로 요약했어요.,상대의 제안을 ＿＿＿ 제 말로 요약했어요.
+vocab_b2_0582,cloze,cloze_b2_0321,answer,이해 확인,제대로 이해했는지 확인하려고
+vocab_b2_0582,cloze,cloze_b2_0321,fullKo,이해 확인을 위해 상대의 제안을 제 말로 요약했어요.,상대의 제안을 제대로 이해했는지 확인하려고 제 말로 요약했어요.
+vocab_b2_0582,cloze,cloze_b2_0321,de,"Um sicherzugehen, dass ich alles verstanden hatte, habe ich den Vorschlag der anderen Seite mit eigenen Worten zusammengefasst.","Ich habe den Vorschlag mit eigenen Worten zusammengefasst, um sicherzugehen, dass ich ihn richtig verstanden habe."
+vocab_b2_0582,cloze,cloze_b2_0321,en,"To check my understanding, I summarized the other side's proposal in my own words.",I summed up their proposal in my own words to make sure I'd understood it correctly.
+vocab_b2_0582,cloze,cloze_b2_0321,distractors,"['사십', '입', '서랍']","['상대 제안을 곧바로 반박하려고', '합의한 내용을 밖에 알리려고', '서로의 제안을 비교하지 않으려고']"
+vocab_b2_0582,satz,satz_b2_0307,vocabKo,이해 확인,제대로 이해했는지 확인하다
+vocab_b2_0582,satz,satz_b2_0307,targetKo,이해 확인을 위해 상대의 제안을 제 말로 요약했어요.,상대의 제안을 제대로 이해했는지 확인하려고 제 말로 요약했어요.
+vocab_b2_0582,satz,satz_b2_0307,promptDe,"Um sicherzugehen, dass ich alles verstanden hatte, habe ich den Vorschlag der anderen Seite mit eigenen Worten zusammengefasst.","Ich habe den Vorschlag mit eigenen Worten zusammengefasst, um sicherzugehen, dass ich ihn richtig verstanden habe."
+vocab_b2_0582,satz,satz_b2_0307,promptEn,"To check my understanding, I summarized the other side's proposal in my own words.",I summed up their proposal in my own words to make sure I'd understood it correctly.
+vocab_b2_0586,cloze,cloze_b2_0325,sentenceKo,＿＿＿을 함께 확인한 뒤 회의 기록에 남겼어요.,＿＿＿를 양측이 함께 확인한 뒤 회의록에 남겼어요.
+vocab_b2_0586,cloze,cloze_b2_0325,answer,합의 문장,합의한 문구
+vocab_b2_0586,cloze,cloze_b2_0325,fullKo,합의 문장을 함께 확인한 뒤 회의 기록에 남겼어요.,합의한 문구를 양측이 함께 확인한 뒤 회의록에 남겼어요.
+vocab_b2_0586,cloze,cloze_b2_0325,de,Nach der gemeinsamen Prüfung der vereinbarten Formulierung haben wir sie im Sitzungsprotokoll festgehalten.,Beide Seiten prüften den vereinbarten Wortlaut gemeinsam und hielten ihn dann im Sitzungsprotokoll fest.
+vocab_b2_0586,cloze,cloze_b2_0325,en,"After checking the agreed wording together, we recorded it in the meeting minutes.",Both sides checked the agreed wording together and then recorded it in the minutes.
+vocab_b2_0586,cloze,cloze_b2_0325,distractors,"['눈싸움', '형광등', '목']","['일방적인 요구', '철회한 사유', '미확인 정보']"
+vocab_b2_0586,satz,satz_b2_0311,vocabKo,합의 문장,합의한 문구
+vocab_b2_0586,satz,satz_b2_0311,targetKo,합의 문장을 함께 확인한 뒤 회의 기록에 남겼어요.,합의한 문구를 양측이 함께 확인한 뒤 회의록에 남겼어요.
+vocab_b2_0586,satz,satz_b2_0311,promptDe,Nach der gemeinsamen Prüfung der vereinbarten Formulierung haben wir sie im Sitzungsprotokoll festgehalten.,Beide Seiten prüften den vereinbarten Wortlaut gemeinsam und hielten ihn dann im Sitzungsprotokoll fest.
+vocab_b2_0586,satz,satz_b2_0311,promptEn,"After checking the agreed wording together, we recorded it in the meeting minutes.",Both sides checked the agreed wording together and then recorded it in the minutes.
+vocab_b2_0589,cloze,cloze_b2_0328,sentenceKo,＿＿＿가 없으면 예상 수치를 확정된 사실로 오해할 수 있다.,＿＿＿ 예상 수치를 확정된 사실로 오해할 수 있다.
+vocab_b2_0589,cloze,cloze_b2_0328,answer,가정 명시,가정을 명시하지 않으면
+vocab_b2_0589,cloze,cloze_b2_0328,fullKo,가정 명시가 없으면 예상 수치를 확정된 사실로 오해할 수 있다.,가정을 명시하지 않으면 예상 수치를 확정된 사실로 오해할 수 있다.
+vocab_b2_0589,cloze,cloze_b2_0328,de,Ohne ausdrücklich genannte Annahmen können Prognosewerte mit gesicherten Fakten verwechselt werden.,Ohne klare Angaben zu den Annahmen können Schätzwerte mit gesicherten Fakten verwechselt werden.
+vocab_b2_0589,cloze,cloze_b2_0328,en,"Without explicit assumptions, projected figures may be mistaken for established facts.","If you don't state your assumptions, people may mistake projected figures for established facts."
+vocab_b2_0589,cloze,cloze_b2_0328,distractors,"['소포', '옆머리', '차']","['수치를 실제와 비교하면', '예상 기간을 짧게 잡으면', '표에 출처를 적으면']"
+vocab_b2_0589,satz,satz_b2_0314,vocabKo,가정 명시,가정을 명시하다
+vocab_b2_0589,satz,satz_b2_0314,targetKo,가정 명시가 없으면 예상 수치를 확정된 사실로 오해할 수 있다.,가정을 명시하지 않으면 예상 수치를 확정된 사실로 오해할 수 있다.
+vocab_b2_0589,satz,satz_b2_0314,promptDe,Ohne ausdrücklich genannte Annahmen können Prognosewerte mit gesicherten Fakten verwechselt werden.,Ohne klare Angaben zu den Annahmen können Schätzwerte mit gesicherten Fakten verwechselt werden.
+vocab_b2_0589,satz,satz_b2_0314,promptEn,"Without explicit assumptions, projected figures may be mistaken for established facts.","If you don't state your assumptions, people may mistake projected figures for established facts."
+vocab_b2_0590,cloze,cloze_b2_0329,sentenceKo,보고서는 정책의 ＿＿＿을 구분하고 각 집단의 편익과 부담을 비교했다.,보고서는 정책의 ＿＿＿을 나누고 각각의 편익과 부담을 비교했다.
+vocab_b2_0590,cloze,cloze_b2_0329,answer,영향 집단,영향을 받는 집단
+vocab_b2_0590,cloze,cloze_b2_0329,fullKo,보고서는 정책의 영향 집단을 구분하고 각 집단의 편익과 부담을 비교했다.,보고서는 정책의 영향을 받는 집단을 나누고 각각의 편익과 부담을 비교했다.
+vocab_b2_0590,cloze,cloze_b2_0329,de,Der Bericht unterschied die von der Maßnahme betroffenen Gruppen und verglich ihren jeweiligen Nutzen und ihre Belastungen.,Der Bericht unterschied zwischen den von der Maßnahme betroffenen Gruppen und verglich Nutzen und Belastungen für jede Gruppe.
+vocab_b2_0590,cloze,cloze_b2_0329,en,The report identified the groups affected by the policy and compared the benefits and burdens for each.,The report identified which groups the policy would affect and compared the benefits and burdens for each.
+vocab_b2_0590,cloze,cloze_b2_0329,distractors,"['시청', '두통약', '바람']","['보고서를 쓴 편집진', '예산안을 낸 의원', '질문에 답한 조사원']"
+vocab_b2_0590,satz,satz_b2_0315,vocabKo,영향 집단,영향을 받는 집단
+vocab_b2_0590,satz,satz_b2_0315,targetKo,보고서는 정책의 영향 집단을 구분하고 각 집단의 편익과 부담을 비교했다.,보고서는 정책의 영향을 받는 집단을 나누고 각각의 편익과 부담을 비교했다.
+vocab_b2_0590,satz,satz_b2_0315,promptDe,Der Bericht unterschied die von der Maßnahme betroffenen Gruppen und verglich ihren jeweiligen Nutzen und ihre Belastungen.,Der Bericht unterschied zwischen den von der Maßnahme betroffenen Gruppen und verglich Nutzen und Belastungen für jede Gruppe.
+vocab_b2_0590,satz,satz_b2_0315,promptEn,The report identified the groups affected by the policy and compared the benefits and burdens for each.,The report identified which groups the policy would affect and compared the benefits and burdens for each.
+vocab_b2_0592,cloze,cloze_b2_0331,sentenceKo,＿＿＿에서는 예상보다 참여율이 낮을 경우의 대응 방안을 검토했다.,예상보다 ＿＿＿ 별도의 대응 방안을 마련했다.
+vocab_b2_0592,cloze,cloze_b2_0331,answer,반대 시나리오,참여율이 낮은 시나리오에 대비해
+vocab_b2_0592,cloze,cloze_b2_0331,fullKo,반대 시나리오에서는 예상보다 참여율이 낮을 경우의 대응 방안을 검토했다.,예상보다 참여율이 낮은 시나리오에 대비해 별도의 대응 방안을 마련했다.
+vocab_b2_0592,cloze,cloze_b2_0331,de,"Im Gegenszenario wurde untersucht, wie auf eine niedrigere Beteiligung als erwartet reagiert werden könnte.","Für den Fall, dass die Beteiligung niedriger ausfällt als erwartet, wurde ein eigener Plan erarbeitet."
+vocab_b2_0592,cloze,cloze_b2_0331,en,The counter-scenario examined how to respond if participation was lower than expected.,A separate response plan was prepared in case participation was lower than expected.
+vocab_b2_0592,cloze,cloze_b2_0331,distractors,"['야채', '김치', '상가']","['높은 참여율을 전제로', '계획이 성공했다고 판단해', '위험을 더 이상 검토하지 않고']"
+vocab_b2_0592,satz,satz_b2_0317,vocabKo,반대 시나리오,시나리오에 대비하다
+vocab_b2_0592,satz,satz_b2_0317,targetKo,반대 시나리오에서는 예상보다 참여율이 낮을 경우의 대응 방안을 검토했다.,예상보다 참여율이 낮은 시나리오에 대비해 별도의 대응 방안을 마련했다.
+vocab_b2_0592,satz,satz_b2_0317,promptDe,"Im Gegenszenario wurde untersucht, wie auf eine niedrigere Beteiligung als erwartet reagiert werden könnte.","Für den Fall, dass die Beteiligung niedriger ausfällt als erwartet, wurde ein eigener Plan erarbeitet."
+vocab_b2_0592,satz,satz_b2_0317,promptEn,The counter-scenario examined how to respond if participation was lower than expected.,A separate response plan was prepared in case participation was lower than expected.
+vocab_b2_0594,cloze,cloze_b2_0333,sentenceKo,＿＿＿에는 제안한 조치와 그 조치가 필요한 조건을 함께 적었다.,＿＿＿에는 필요한 조치와 그 조치를 취할 조건을 함께 명시했다.
+vocab_b2_0594,cloze,cloze_b2_0333,answer,권고 문장,권고안
+vocab_b2_0594,cloze,cloze_b2_0333,fullKo,권고 문장에는 제안한 조치와 그 조치가 필요한 조건을 함께 적었다.,권고안에는 필요한 조치와 그 조치를 취할 조건을 함께 명시했다.
+vocab_b2_0594,cloze,cloze_b2_0333,de,"Die Empfehlung nannte sowohl die vorgeschlagene Maßnahme als auch die Bedingungen, unter denen sie nötig ist.",In der Empfehlung wurden sowohl die Maßnahme als auch die Bedingungen für ihre Umsetzung genannt.
+vocab_b2_0594,cloze,cloze_b2_0333,en,The recommendation stated both the proposed action and the conditions under which it was needed.,The recommendation specified the action and the conditions for taking it.
+vocab_b2_0594,cloze,cloze_b2_0333,distractors,"['예약금', '직진', '설탕']","['참석 명단', '회의실 배치도', '일정표']"
+vocab_b2_0594,satz,satz_b2_0319,vocabKo,권고 문장,권고안
+vocab_b2_0594,satz,satz_b2_0319,targetKo,권고 문장에는 제안한 조치와 그 조치가 필요한 조건을 함께 적었다.,권고안에는 필요한 조치와 그 조치를 취할 조건을 함께 명시했다.
+vocab_b2_0594,satz,satz_b2_0319,promptDe,"Die Empfehlung nannte sowohl die vorgeschlagene Maßnahme als auch die Bedingungen, unter denen sie nötig ist.",In der Empfehlung wurden sowohl die Maßnahme als auch die Bedingungen für ihre Umsetzung genannt.
+vocab_b2_0594,satz,satz_b2_0319,promptEn,The recommendation stated both the proposed action and the conditions under which it was needed.,The recommendation specified the action and the conditions for taking it.
+vocab_b2_0603,cloze,cloze_b2_0342,sentenceKo,같은 고장의 ＿＿＿을 모아 추가 점검을 요청했어요.,＿＿＿ 자료를 모아 추가 점검을 요청했어요.
+vocab_b2_0603,cloze,cloze_b2_0342,answer,재발 기록,고장이 재발한 시점을 기록한
+vocab_b2_0603,cloze,cloze_b2_0342,fullKo,같은 고장의 재발 기록을 모아 추가 점검을 요청했어요.,고장이 재발한 시점을 기록한 자료를 모아 추가 점검을 요청했어요.
+vocab_b2_0603,cloze,cloze_b2_0342,de,Ich habe die Aufzeichnungen über wiederholte gleiche Störungen zusammengestellt und um eine weitere Prüfung gebeten.,"Ich habe die Aufzeichnungen darüber gesammelt, wann die Störung erneut aufgetreten war, und um eine weitere Prüfung gebeten."
+vocab_b2_0603,cloze,cloze_b2_0342,en,I gathered records of the recurring fault and requested an additional inspection.,I gathered records of when the fault had recurred and requested another inspection.
+vocab_b2_0603,cloze,cloze_b2_0342,distractors,"['라면', '스타킹', '칠']","['접수 창구의 위치를 정리한', '직원 교육 시간을 적은', '장비 구입 비용을 모은']"
+vocab_b2_0603,satz,satz_b2_0328,vocabKo,재발 기록,재발한 시점을 기록하다
+vocab_b2_0603,satz,satz_b2_0328,targetKo,같은 고장의 재발 기록을 모아 추가 점검을 요청했어요.,고장이 재발한 시점을 기록한 자료를 모아 추가 점검을 요청했어요.
+vocab_b2_0603,satz,satz_b2_0328,promptDe,Ich habe die Aufzeichnungen über wiederholte gleiche Störungen zusammengestellt und um eine weitere Prüfung gebeten.,"Ich habe die Aufzeichnungen darüber gesammelt, wann die Störung erneut aufgetreten war, und um eine weitere Prüfung gebeten."
+vocab_b2_0603,satz,satz_b2_0328,promptEn,I gathered records of the recurring fault and requested an additional inspection.,I gathered records of when the fault had recurred and requested another inspection.
+vocab_b2_0604,cloze,cloze_b2_0343,sentenceKo,＿＿＿가 필요해 잠시 쉬고 나서 사실관계를 정리했어요.,＿＿＿ 잠시 쉬었다가 무슨 일이 있었는지 정리했어요.
+vocab_b2_0604,cloze,cloze_b2_0343,answer,감정 분리,감정과 사실을 분리하려고
+vocab_b2_0604,cloze,cloze_b2_0343,fullKo,감정 분리가 필요해 잠시 쉬고 나서 사실관계를 정리했어요.,감정과 사실을 분리하려고 잠시 쉬었다가 무슨 일이 있었는지 정리했어요.
+vocab_b2_0604,cloze,cloze_b2_0343,de,"Um Gefühle und Sachverhalt zu trennen, habe ich eine kurze Pause gemacht und danach die Fakten geordnet.","Um Gefühle und Fakten auseinanderzuhalten, habe ich eine kurze Pause gemacht und dann festgehalten, was passiert war."
+vocab_b2_0604,cloze,cloze_b2_0343,en,"I took a short break to separate my feelings from the issue, then organized the facts.","I took a short break to separate my feelings from the facts, then wrote down what had happened."
+vocab_b2_0604,cloze,cloze_b2_0343,distractors,"['보상 한도', '사건 번호', '대안 제시']","['판단을 감정에만 맡기려고', '기록을 보지 않고 결론을 내리려고', '일어난 일을 과장하려고']"
+vocab_b2_0604,satz,satz_b2_0329,vocabKo,감정 분리,감정과 사실을 분리하다
+vocab_b2_0604,satz,satz_b2_0329,targetKo,감정 분리가 필요해 잠시 쉬고 나서 사실관계를 정리했어요.,감정과 사실을 분리하려고 잠시 쉬었다가 무슨 일이 있었는지 정리했어요.
+vocab_b2_0604,satz,satz_b2_0329,promptDe,"Um Gefühle und Sachverhalt zu trennen, habe ich eine kurze Pause gemacht und danach die Fakten geordnet.","Um Gefühle und Fakten auseinanderzuhalten, habe ich eine kurze Pause gemacht und dann festgehalten, was passiert war."
+vocab_b2_0604,satz,satz_b2_0329,promptEn,"I took a short break to separate my feelings from the issue, then organized the facts.","I took a short break to separate my feelings from the facts, then wrote down what had happened."
+vocab_b2_0605,cloze,cloze_b2_0344,sentenceKo,공식 상담이 지연되자 이용할 수 있는 다른 ＿＿＿이 있는지 물었어요.,공식 상담이 지연돼 ＿＿＿가 있는지 물어봤어요.
+vocab_b2_0605,cloze,cloze_b2_0344,answer,우회 채널,다른 연락 경로
+vocab_b2_0605,cloze,cloze_b2_0344,fullKo,공식 상담이 지연되자 이용할 수 있는 다른 우회 채널이 있는지 물었어요.,공식 상담이 지연돼 다른 연락 경로가 있는지 물어봤어요.
+vocab_b2_0605,cloze,cloze_b2_0344,de,"Als sich die reguläre Beratung verzögerte, habe ich nach einem anderen verfügbaren Kontaktweg gefragt.","Als sich die reguläre Beratung verzögerte, habe ich nach einem anderen Kontaktweg gefragt."
+vocab_b2_0605,cloze,cloze_b2_0344,en,"When the regular support process was delayed, I asked whether another contact channel was available.","When regular support was delayed, I asked if there was another way to get in touch."
+vocab_b2_0605,cloze,cloze_b2_0344,distractors,"['귤', '배달', '샌들']","['상담원 근무표', '게시물 조회 수', '서비스 이용 후기']"
+vocab_b2_0605,satz,satz_b2_0330,vocabKo,우회 채널,다른 연락 경로
+vocab_b2_0605,satz,satz_b2_0330,targetKo,공식 상담이 지연되자 이용할 수 있는 다른 우회 채널이 있는지 물었어요.,공식 상담이 지연돼 다른 연락 경로가 있는지 물어봤어요.
+vocab_b2_0605,satz,satz_b2_0330,promptDe,"Als sich die reguläre Beratung verzögerte, habe ich nach einem anderen verfügbaren Kontaktweg gefragt.","Als sich die reguläre Beratung verzögerte, habe ich nach einem anderen Kontaktweg gefragt."
+vocab_b2_0605,satz,satz_b2_0330,promptEn,"When the regular support process was delayed, I asked whether another contact channel was available.","When regular support was delayed, I asked if there was another way to get in touch."
+vocab_b2_0613,cloze,cloze_b2_0352,sentenceKo,보고서의 ＿＿＿에는 조사 대상과 결과의 적용 범위를 명시했다.,보고서에서는 조사 대상과 결과를 적용할 범위를 밝히고 ＿＿＿.
+vocab_b2_0613,cloze,cloze_b2_0352,answer,한계 문장,연구의 한계를 설명했다
+vocab_b2_0613,cloze,cloze_b2_0352,fullKo,보고서의 한계 문장에는 조사 대상과 결과의 적용 범위를 명시했다.,보고서에서는 조사 대상과 결과를 적용할 범위를 밝히고 연구의 한계를 설명했다.
+vocab_b2_0613,cloze,cloze_b2_0352,de,Die Passage zu den Grenzen des Berichts benannte die untersuchte Gruppe und den Geltungsbereich der Ergebnisse.,"Der Bericht legte dar, wer untersucht wurde und für wen die Ergebnisse gelten, und erläuterte die Grenzen der Studie."
+vocab_b2_0613,cloze,cloze_b2_0352,en,The report's statement of limitations specified the population studied and the scope of the findings.,The report explained the study's limitations by identifying who was studied and how widely the findings apply.
+vocab_b2_0613,cloze,cloze_b2_0352,distractors,"['며칠', '여덟', '양말']","['결과를 어디에나 적용할 수 있다고 주장했다', '조사 대상의 범위를 숨겼다', '방법은 생략하고 결론만 적었다']"
+vocab_b2_0613,satz,satz_b2_0338,vocabKo,한계 문장,연구의 한계를 설명하다
+vocab_b2_0613,satz,satz_b2_0338,targetKo,보고서의 한계 문장에는 조사 대상과 결과의 적용 범위를 명시했다.,보고서에서는 조사 대상과 결과를 적용할 범위를 밝히고 연구의 한계를 설명했다.
+vocab_b2_0613,satz,satz_b2_0338,promptDe,Die Passage zu den Grenzen des Berichts benannte die untersuchte Gruppe und den Geltungsbereich der Ergebnisse.,"Der Bericht legte dar, wer untersucht wurde und für wen die Ergebnisse gelten, und erläuterte die Grenzen der Studie."
+vocab_b2_0613,satz,satz_b2_0338,promptEn,The report's statement of limitations specified the population studied and the scope of the findings.,The report explained the study's limitations by identifying who was studied and how widely the findings apply.
+vocab_b2_0614,cloze,cloze_b2_0353,sentenceKo,여러 자료의 ＿＿＿을 통해 인용한 수치가 같은 기준으로 산출되었는지 살폈다.,인용한 수치가 같은 기준으로 산출됐는지 ＿＿＿.
+vocab_b2_0614,cloze,cloze_b2_0353,answer,교차 확인,여러 자료를 대조했다
+vocab_b2_0614,cloze,cloze_b2_0353,fullKo,여러 자료의 교차 확인을 통해 인용한 수치가 같은 기준으로 산출되었는지 살폈다.,인용한 수치가 같은 기준으로 산출됐는지 여러 자료를 대조했다.
+vocab_b2_0614,cloze,cloze_b2_0353,de,"Durch den Abgleich mehrerer Quellen wurde geprüft, ob die zitierten Zahlen nach denselben Kriterien berechnet wurden.","Ich habe mehrere Quellen abgeglichen, um zu prüfen, ob die zitierten Zahlen nach denselben Kriterien berechnet wurden."
+vocab_b2_0614,cloze,cloze_b2_0353,en,Cross-checking several sources helped establish whether the quoted figures were calculated using the same criteria.,I cross-checked several sources to see whether the cited figures were calculated using the same criteria.
+vocab_b2_0614,cloze,cloze_b2_0353,distractors,"['연구 질문', '한계 문장', '가설 검증']","['출처가 다른 수치를 그대로 합쳤다', '첫 자료의 결론만 이용했다', '기준을 확인하지 않고 인용했다']"
+vocab_b2_0614,satz,satz_b2_0339,vocabKo,교차 확인,여러 자료를 대조하다
+vocab_b2_0614,satz,satz_b2_0339,targetKo,여러 자료의 교차 확인을 통해 인용한 수치가 같은 기준으로 산출되었는지 살폈다.,인용한 수치가 같은 기준으로 산출됐는지 여러 자료를 대조했다.
+vocab_b2_0614,satz,satz_b2_0339,promptDe,"Durch den Abgleich mehrerer Quellen wurde geprüft, ob die zitierten Zahlen nach denselben Kriterien berechnet wurden.","Ich habe mehrere Quellen abgeglichen, um zu prüfen, ob die zitierten Zahlen nach denselben Kriterien berechnet wurden."
+vocab_b2_0614,satz,satz_b2_0339,promptEn,Cross-checking several sources helped establish whether the quoted figures were calculated using the same criteria.,I cross-checked several sources to see whether the cited figures were calculated using the same criteria.
+vocab_b2_0617,cloze,cloze_b2_0356,sentenceKo,연구 ＿＿＿에 맞추어 '보인다'와 '확인되었다'를 구분해 썼다.,연구 결과가 뒷받침하는 범위 안에서 ＿＿＿.
+vocab_b2_0617,cloze,cloze_b2_0356,answer,결과의 강도,신중하게 결론을 내렸다
+vocab_b2_0617,cloze,cloze_b2_0356,fullKo,연구 결과의 강도에 맞추어 '보인다'와 '확인되었다'를 구분해 썼다.,연구 결과가 뒷받침하는 범위 안에서 신중하게 결론을 내렸다.
+vocab_b2_0617,cloze,cloze_b2_0356,de,Je nach Aussagekraft der Ergebnisse wurde zwischen „scheint“ und „wurde bestätigt“ unterschieden.,"Bei den Schlussfolgerungen blieb man vorsichtig und ging nicht über das hinaus, was die Ergebnisse stützen."
+vocab_b2_0617,cloze,cloze_b2_0356,en,“Appears” and “was confirmed” were used according to the strength of the findings.,We drew cautious conclusions and stayed within what the research findings could support.
+vocab_b2_0617,cloze,cloze_b2_0356,distractors,"['우표', '케이크', '버스']","['모든 경우에 해당한다고 단정했다', '근거 없이 예상치를 확정했다', '결과가 나오기 전에 결론을 발표했다']"
+vocab_b2_0617,satz,satz_b2_0342,vocabKo,결과의 강도,결론을 신중하게 내리다
+vocab_b2_0617,satz,satz_b2_0342,targetKo,연구 결과의 강도에 맞추어 '보인다'와 '확인되었다'를 구분해 썼다.,연구 결과가 뒷받침하는 범위 안에서 신중하게 결론을 내렸다.
+vocab_b2_0617,satz,satz_b2_0342,promptDe,Je nach Aussagekraft der Ergebnisse wurde zwischen „scheint“ und „wurde bestätigt“ unterschieden.,"Bei den Schlussfolgerungen blieb man vorsichtig und ging nicht über das hinaus, was die Ergebnisse stützen."
+vocab_b2_0617,satz,satz_b2_0342,promptEn,“Appears” and “was confirmed” were used according to the strength of the findings.,We drew cautious conclusions and stayed within what the research findings could support.
+vocab_b2_0618,cloze,cloze_b2_0357,sentenceKo,＿＿＿에서는 축의 단위와 비교 기간을 먼저 확인해야 한다.,＿＿＿ 수치의 단위와 비교 기간을 먼저 확인해야 한다.
+vocab_b2_0618,cloze,cloze_b2_0357,answer,도표 읽기,도표를 읽을 때는
+vocab_b2_0618,cloze,cloze_b2_0357,fullKo,도표 읽기에서는 축의 단위와 비교 기간을 먼저 확인해야 한다.,도표를 읽을 때는 수치의 단위와 비교 기간을 먼저 확인해야 한다.
+vocab_b2_0618,cloze,cloze_b2_0357,de,Beim Lesen eines Diagramms sollten zuerst die Einheiten der Achsen und der Vergleichszeitraum geprüft werden.,Beim Lesen eines Diagramms muss man zuerst die Einheit der angegebenen Werte und den Vergleichszeitraum prüfen.
+vocab_b2_0618,cloze,cloze_b2_0357,en,Reading a chart should begin with checking the axis units and the comparison period.,"When reading a chart, first check the units used for the figures and the comparison period."
+vocab_b2_0618,cloze,cloze_b2_0357,distractors,"['트리트먼트', '편지', '배']","['표지 색을 고를 때는', '회의 장소를 정할 때는', '보고서 제목을 줄일 때는']"
+vocab_b2_0618,satz,satz_b2_0343,vocabKo,도표 읽기,도표를 읽다
+vocab_b2_0618,satz,satz_b2_0343,targetKo,도표 읽기에서는 축의 단위와 비교 기간을 먼저 확인해야 한다.,도표를 읽을 때는 수치의 단위와 비교 기간을 먼저 확인해야 한다.
+vocab_b2_0618,satz,satz_b2_0343,promptDe,Beim Lesen eines Diagramms sollten zuerst die Einheiten der Achsen und der Vergleichszeitraum geprüft werden.,Beim Lesen eines Diagramms muss man zuerst die Einheit der angegebenen Werte und den Vergleichszeitraum prüfen.
+vocab_b2_0618,satz,satz_b2_0343,promptEn,Reading a chart should begin with checking the axis units and the comparison period.,"When reading a chart, first check the units used for the figures and the comparison period."
+vocab_b2_0619,cloze,cloze_b2_0358,sentenceKo,＿＿＿를 통해 처음 주장한 조건을 더 정확하게 수정했다.,주장과 맞지 않는 ＿＿＿.
+vocab_b2_0619,cloze,cloze_b2_0358,answer,반례 찾기,반례를 찾아서 처음에 제시한 조건을 다시 정리했다
+vocab_b2_0619,cloze,cloze_b2_0358,fullKo,반례 찾기를 통해 처음 주장한 조건을 더 정확하게 수정했다.,주장과 맞지 않는 반례를 찾아서 처음에 제시한 조건을 다시 정리했다.
+vocab_b2_0619,cloze,cloze_b2_0358,de,"Die Suche nach Gegenbeispielen half, die Bedingungen der ursprünglichen Behauptung genauer zu fassen.",Wir suchten nach Gegenbeispielen zu unserer Behauptung und präzisierten daraufhin die anfangs genannten Bedingungen.
+vocab_b2_0619,cloze,cloze_b2_0358,en,Looking for counterexamples helped refine the conditions of the original claim.,We looked for counterexamples to our claim and refined the conditions we'd originally set out.
+vocab_b2_0619,cloze,cloze_b2_0358,distractors,"['마스크', '배', '트레이너']","['같은 주장을 반복하며 기존 조건을 모두 지켰다', '질문을 받아 적고 분석을 중단했다', '표의 형식만 바꾸고 결론을 고정했다']"
+vocab_b2_0619,satz,satz_b2_0344,vocabKo,반례 찾기,반례를 찾다
+vocab_b2_0619,satz,satz_b2_0344,targetKo,반례 찾기를 통해 처음 주장한 조건을 더 정확하게 수정했다.,주장과 맞지 않는 반례를 찾아서 처음에 제시한 조건을 다시 정리했다.
+vocab_b2_0619,satz,satz_b2_0344,promptDe,"Die Suche nach Gegenbeispielen half, die Bedingungen der ursprünglichen Behauptung genauer zu fassen.",Wir suchten nach Gegenbeispielen zu unserer Behauptung und präzisierten daraufhin die anfangs genannten Bedingungen.
+vocab_b2_0619,satz,satz_b2_0344,promptEn,Looking for counterexamples helped refine the conditions of the original claim.,We looked for counterexamples to our claim and refined the conditions we'd originally set out.
+vocab_b2_0627,cloze,cloze_b2_0378,sentenceKo,회사는 지원자에게 ＿＿＿를 요청할 방법을 알려 줬습니다.,회사는 자동 선별 결과를 ＿＿＿ 요청하는 방법을 안내했습니다.
+vocab_b2_0627,cloze,cloze_b2_0378,answer,사람의 재검토,담당자가 다시 검토하도록
+vocab_b2_0627,cloze,cloze_b2_0378,fullKo,회사는 지원자에게 사람의 재검토를 요청할 방법을 알려 줬습니다.,회사는 자동 선별 결과를 담당자가 다시 검토하도록 요청하는 방법을 안내했습니다.
+vocab_b2_0627,cloze,cloze_b2_0378,de,"Das Unternehmen erklärte den Bewerbenden, wie sie eine menschliche Nachprüfung beantragen können.","Das Unternehmen erklärte, wie man beantragen kann, dass die automatische Auswahlentscheidung noch einmal persönlich geprüft wird."
+vocab_b2_0627,cloze,cloze_b2_0378,en,The company told applicants how to request human review.,The company explained how to request that a staff member review the automated screening decision.
+vocab_b2_0627,cloze,cloze_b2_0378,distractors,"['비속어', '주의', '오류']","['결과를 자동으로 확정하도록', '판정 기록을 바로 지우도록', '이의를 받지 않도록']"
+vocab_b2_0627,satz,satz_b2_0536,vocabKo,사람의 재검토,담당자가 다시 검토하다
+vocab_b2_0627,satz,satz_b2_0536,targetKo,회사는 지원자에게 사람의 재검토를 요청할 방법을 알려 줬습니다.,회사는 자동 선별 결과를 담당자가 다시 검토하도록 요청하는 방법을 안내했습니다.
+vocab_b2_0627,satz,satz_b2_0536,promptDe,"Das Unternehmen erklärte den Bewerbenden, wie sie eine menschliche Nachprüfung beantragen können.","Das Unternehmen erklärte, wie man beantragen kann, dass die automatische Auswahlentscheidung noch einmal persönlich geprüft wird."
+vocab_b2_0627,satz,satz_b2_0536,promptEn,The company told applicants how to request human review.,The company explained how to request that a staff member review the automated screening decision.
+vocab_c1_0032,cloze,cloze_c1_0032,sentenceKo,자료가 부족한데도 괜찮다고 단정하면 사람들에게 ＿＿＿.,근거가 부족한데도 괜찮다고 단정하면 사람들에게 ＿＿＿.
+vocab_c1_0032,cloze,cloze_c1_0032,answer,잘못된 안심을 줄 수 있어요,그릇된 안도감을 줄 수 있어요
+vocab_c1_0032,cloze,cloze_c1_0032,fullKo,자료가 부족한데도 괜찮다고 단정하면 사람들에게 잘못된 안심을 줄 수 있어요.,근거가 부족한데도 괜찮다고 단정하면 사람들에게 그릇된 안도감을 줄 수 있어요.
+vocab_c1_0032,cloze,cloze_c1_0032,distractors,"['질문의 범위를 좁힐 수 있어요', '대응 속도를 높일 수 있어요', '자료를 더 모을 수 있어요']","['확인 절차를 마칠 수 있어요', '위험성을 더 객관적으로 전달할 수 있어요', '검증 자료를 보충할 수 있어요']"
+vocab_c1_0032,satz,satz_c1_0032,vocabKo,잘못된 안심을 주다,그릇된 안도감을 주다
+vocab_c1_0032,satz,satz_c1_0032,targetKo,자료가 부족한데도 괜찮다고 단정하면 사람들에게 잘못된 안심을 줄 수 있어요.,근거가 부족한데도 괜찮다고 단정하면 사람들에게 그릇된 안도감을 줄 수 있어요.
+vocab_c1_0035,cloze,cloze_c1_0035,sentenceKo,확정된 내용이 적더라도 바뀐 점을 중심으로 ＿＿＿.,확정된 내용이 적더라도 새로 확인한 사항을 반영해 ＿＿＿.
+vocab_c1_0035,cloze,cloze_c1_0035,answer,상황을 계속 갱신하겠습니다,상황 보고를 계속 갱신하겠습니다
+vocab_c1_0035,cloze,cloze_c1_0035,fullKo,확정된 내용이 적더라도 바뀐 점을 중심으로 상황을 계속 갱신하겠습니다.,확정된 내용이 적더라도 새로 확인한 사항을 반영해 상황 보고를 계속 갱신하겠습니다.
+vocab_c1_0035,cloze,cloze_c1_0035,de,"Auch wenn wenig feststeht, werden wir die Lage mit den jeweils neuen Änderungen fortlaufend aktualisieren.","Auch wenn bisher wenig feststeht, werden wir den Lagebericht fortlaufend um neue bestätigte Informationen ergänzen."
+vocab_c1_0035,cloze,cloze_c1_0035,en,"Even if little is confirmed, we will keep updating the situation with what has changed.","Even though little has been confirmed so far, we will keep updating the situation report as new facts are verified."
+vocab_c1_0035,cloze,cloze_c1_0035,distractors,"['첫 발표만 남기겠습니다', '새 정보는 보류하겠습니다', '같은 수치를 반복하겠습니다']","['이전 발표를 그대로 반복하겠습니다', '아직 확인되지 않은 내용을 확정하겠습니다', '모든 상황 보고를 중단하겠습니다']"
+vocab_c1_0035,satz,satz_c1_0035,vocabKo,상황을 계속 갱신하다,상황 보고를 갱신하다
+vocab_c1_0035,satz,satz_c1_0035,targetKo,확정된 내용이 적더라도 바뀐 점을 중심으로 상황을 계속 갱신하겠습니다.,확정된 내용이 적더라도 새로 확인한 사항을 반영해 상황 보고를 계속 갱신하겠습니다.
+vocab_c1_0035,satz,satz_c1_0035,promptDe,"Auch wenn wenig feststeht, werden wir die Lage mit den jeweils neuen Änderungen fortlaufend aktualisieren.","Auch wenn bisher wenig feststeht, werden wir den Lagebericht fortlaufend um neue bestätigte Informationen ergänzen."
+vocab_c1_0035,satz,satz_c1_0035,promptEn,"Even if little is confirmed, we will keep updating the situation with what has changed.","Even though little has been confirmed so far, we will keep updating the situation report as new facts are verified."
+vocab_c1_0069,cloze,cloze_c1_0073,sentenceKo,가족회의에서는 ＿＿＿를 당연하게 여기지 말고 각자의 의사를 직접 확인해야 한다.,가족회의에서 ＿＿＿ 전에 각자의 의사를 직접 확인해야 한다.
+vocab_c1_0069,cloze,cloze_c1_0073,answer,침묵의 동의,침묵을 동의로 받아들이기
+vocab_c1_0069,cloze,cloze_c1_0073,fullKo,가족회의에서는 침묵의 동의를 당연하게 여기지 말고 각자의 의사를 직접 확인해야 한다.,가족회의에서 침묵을 동의로 받아들이기 전에 각자의 의사를 직접 확인해야 한다.
+vocab_c1_0069,cloze,cloze_c1_0073,distractors,"['과부하', '착취', '신고']","['침묵을 회의록에 기록하기', '논의 순서를 회의록에 옮기기', '다음 회의 날짜를 공지하기']"
+vocab_c1_0069,satz,satz_c1_0075,vocabKo,침묵의 동의,침묵을 동의로 받아들이다
+vocab_c1_0069,satz,satz_c1_0075,targetKo,가족회의에서는 침묵의 동의를 당연하게 여기지 말고 각자의 의사를 직접 확인해야 한다.,가족회의에서 침묵을 동의로 받아들이기 전에 각자의 의사를 직접 확인해야 한다.
+vocab_c1_0071,cloze,cloze_c1_0075,answer,노동을 보이게 할,보이지 않는 노동을 드러낼
+vocab_c1_0071,cloze,cloze_c1_0075,fullKo,집안일에 든 시간을 기록하면 그동안 당연하게 여겼던 노동을 보이게 할 수 있다.,집안일에 든 시간을 기록하면 그동안 당연하게 여겼던 보이지 않는 노동을 드러낼 수 있다.
+vocab_c1_0071,cloze,cloze_c1_0075,distractors,"['구조를 바꾸자', '다시 명명하자', '손님으로 두자']","['미뤄 둔 집안일을 대신할', '예정된 가족 행사를 생략할', '이미 쓴 비용을 돌려받을']"
+vocab_c1_0071,satz,satz_c1_0077,vocabKo,노동을 보이게 하다,보이지 않는 노동을 드러내다
+vocab_c1_0071,satz,satz_c1_0077,targetKo,집안일에 든 시간을 기록하면 그동안 당연하게 여겼던 노동을 보이게 할 수 있다.,집안일에 든 시간을 기록하면 그동안 당연하게 여겼던 보이지 않는 노동을 드러낼 수 있다.
+vocab_c1_0072,cloze,cloze_c1_0076,sentenceKo,가족 행사에서 ＿＿＿ 준비부터 정리까지 필요한 일을 함께 살펴야 한다.,가족 행사에 필요한 ＿＿＿ 준비부터 정리까지 숨은 수고도 살펴야 한다.
+vocab_c1_0072,cloze,cloze_c1_0076,answer,공평을 설계하려면,일을 공평하게 나누려면
+vocab_c1_0072,cloze,cloze_c1_0076,fullKo,가족 행사에서 공평을 설계하려면 준비부터 정리까지 필요한 일을 함께 살펴야 한다.,가족 행사에 필요한 일을 공평하게 나누려면 준비부터 정리까지 숨은 수고도 살펴야 한다.
+vocab_c1_0072,cloze,cloze_c1_0076,de,"Um eine Familienfeier fair zu organisieren, sollten alle Aufgaben von der Vorbereitung bis zum Aufräumen gemeinsam betrachtet werden.","Um die Aufgaben bei einer Familienfeier gerecht aufzuteilen, sollte man auch den oft übersehenen Aufwand von der Vorbereitung bis zum Aufräumen berücksichtigen."
+vocab_c1_0072,cloze,cloze_c1_0076,en,"Planning a family event fairly means considering all the work involved, from preparation to cleanup.","To divide the work for a family celebration fairly, consider the often overlooked effort from preparation through cleanup."
+vocab_c1_0072,cloze,cloze_c1_0076,distractors,"['자리를 재협상하니', '프레임을 드러내니', '구조를 바꾸니']","['행사 날짜를 앞당기려면', '초대장을 다시 보내려면', '장소의 사용 허가를 받으려면']"
+vocab_c1_0072,satz,satz_c1_0078,vocabKo,공평을 설계하다,일을 공평하게 나누다
+vocab_c1_0072,satz,satz_c1_0078,targetKo,가족 행사에서 공평을 설계하려면 준비부터 정리까지 필요한 일을 함께 살펴야 한다.,가족 행사에 필요한 일을 공평하게 나누려면 준비부터 정리까지 숨은 수고도 살펴야 한다.
+vocab_c1_0072,satz,satz_c1_0078,promptDe,"Um eine Familienfeier fair zu organisieren, sollten alle Aufgaben von der Vorbereitung bis zum Aufräumen gemeinsam betrachtet werden.","Um die Aufgaben bei einer Familienfeier gerecht aufzuteilen, sollte man auch den oft übersehenen Aufwand von der Vorbereitung bis zum Aufräumen berücksichtigen."
+vocab_c1_0072,satz,satz_c1_0078,promptEn,"Planning a family event fairly means considering all the work involved, from preparation to cleanup.","To divide the work for a family celebration fairly, consider the often overlooked effort from preparation through cleanup."
+vocab_c1_0087,cloze,cloze_c1_0091,sentenceKo,연구팀은 ＿＿＿을 별도로 작성해 전문 용어의 뜻과 연구의 한계를 풀어 썼다.,연구팀은 ＿＿＿을 따로 작성해 전문 용어의 뜻과 연구의 한계를 풀어 썼다.
+vocab_c1_0087,cloze,cloze_c1_0091,answer,비전문가 설명,비전문가용 설명
+vocab_c1_0087,cloze,cloze_c1_0091,fullKo,연구팀은 비전문가 설명을 별도로 작성해 전문 용어의 뜻과 연구의 한계를 풀어 썼다.,연구팀은 비전문가용 설명을 따로 작성해 전문 용어의 뜻과 연구의 한계를 풀어 썼다.
+vocab_c1_0087,cloze,cloze_c1_0091,distractors,"['브리핑 문안', '위험 등급', '질의 시간']","['연구 참여 동의 양식', '실험 장비 목록', '심사 안건 목록']"
+vocab_c1_0087,satz,satz_c1_0093,vocabKo,비전문가 설명,비전문가용 설명
+vocab_c1_0087,satz,satz_c1_0093,targetKo,연구팀은 비전문가 설명을 별도로 작성해 전문 용어의 뜻과 연구의 한계를 풀어 썼다.,연구팀은 비전문가용 설명을 따로 작성해 전문 용어의 뜻과 연구의 한계를 풀어 썼다.
+vocab_c1_0097,cloze,cloze_c1_0101,sentenceKo,＿＿＿를 줄이려면 질문과 선택지가 특정 답을 암시하는지 확인해요.,＿＿＿을 걸러 내려면 질문의 표현이나 선택지가 특정 답을 암시하는지 확인해요.
+vocab_c1_0097,cloze,cloze_c1_0101,answer,문항 유도,유도 문항
+vocab_c1_0097,cloze,cloze_c1_0101,fullKo,문항 유도를 줄이려면 질문과 선택지가 특정 답을 암시하는지 확인해요.,유도 문항을 걸러 내려면 질문의 표현이나 선택지가 특정 답을 암시하는지 확인해요.
+vocab_c1_0097,cloze,cloze_c1_0101,de,"Um Suggestion zu vermeiden, prüfe ich, ob Frage und Antwortoptionen eine bestimmte Antwort nahelegen.","Um Suggestivfragen zu erkennen, prüfe ich, ob die Formulierung oder die Antwortmöglichkeiten eine bestimmte Antwort nahelegen."
+vocab_c1_0097,cloze,cloze_c1_0101,en,"To reduce leading questions, I check whether the wording or answer options suggest a particular response.","To identify leading questions, I check whether the wording or the answer options suggest a particular response."
+vocab_c1_0097,cloze,cloze_c1_0101,distractors,"['총주거비', '권고', '비타민제']","['무응답 문항', '표본 편향', '응답 시점']"
+vocab_c1_0097,satz,satz_c1_0103,vocabKo,문항 유도,유도 문항
+vocab_c1_0097,satz,satz_c1_0103,targetKo,문항 유도를 줄이려면 질문과 선택지가 특정 답을 암시하는지 확인해요.,유도 문항을 걸러 내려면 질문의 표현이나 선택지가 특정 답을 암시하는지 확인해요.
+vocab_c1_0097,satz,satz_c1_0103,promptDe,"Um Suggestion zu vermeiden, prüfe ich, ob Frage und Antwortoptionen eine bestimmte Antwort nahelegen.","Um Suggestivfragen zu erkennen, prüfe ich, ob die Formulierung oder die Antwortmöglichkeiten eine bestimmte Antwort nahelegen."
+vocab_c1_0097,satz,satz_c1_0103,promptEn,"To reduce leading questions, I check whether the wording or answer options suggest a particular response.","To identify leading questions, I check whether the wording or the answer options suggest a particular response."
+vocab_c1_0116,cloze,cloze_c1_0120,sentenceKo,＿＿＿을 수치로 정해 두면 현장 판단의 기준이 더 분명해져요.,사전에 ＿＿＿을 정해 두면 현장에서 언제 대응해야 하는지 판단하기 쉬워져요.
+vocab_c1_0116,cloze,cloze_c1_0120,answer,행동 문턱,조치 기준값
+vocab_c1_0116,cloze,cloze_c1_0120,fullKo,행동 문턱을 수치로 정해 두면 현장 판단의 기준이 더 분명해져요.,사전에 조치 기준값을 정해 두면 현장에서 언제 대응해야 하는지 판단하기 쉬워져요.
+vocab_c1_0116,cloze,cloze_c1_0120,de,Ein numerischer Schwellenwert für Maßnahmen macht die Entscheidungsgrundlage vor Ort klarer.,"Ein vorab festgelegter Schwellenwert erleichtert es, vor Ort zu entscheiden, wann gehandelt werden muss."
+vocab_c1_0116,cloze,cloze_c1_0120,en,A numeric threshold for action makes the basis for decisions on site clearer.,Setting a threshold for action in advance makes it easier to decide on site when to respond.
+vocab_c1_0116,cloze,cloze_c1_0120,distractors,"['모임', '제사상', '근력']","['경보 전달망', '사후 평가 항목', '현장 책임 구분']"
+vocab_c1_0116,satz,satz_c1_0122,vocabKo,행동 문턱,조치 기준값
+vocab_c1_0116,satz,satz_c1_0122,targetKo,행동 문턱을 수치로 정해 두면 현장 판단의 기준이 더 분명해져요.,사전에 조치 기준값을 정해 두면 현장에서 언제 대응해야 하는지 판단하기 쉬워져요.
+vocab_c1_0116,satz,satz_c1_0122,promptDe,Ein numerischer Schwellenwert für Maßnahmen macht die Entscheidungsgrundlage vor Ort klarer.,"Ein vorab festgelegter Schwellenwert erleichtert es, vor Ort zu entscheiden, wann gehandelt werden muss."
+vocab_c1_0116,satz,satz_c1_0122,promptEn,A numeric threshold for action makes the basis for decisions on site clearer.,Setting a threshold for action in advance makes it easier to decide on site when to respond.
+vocab_c1_0127,cloze,cloze_c1_0131,sentenceKo,＿＿＿이 저녁 시간대 이용자에게 집중되는지 예약 기록을 분석했다.,＿＿＿이 저녁 시간대 이용자에게 집중되는지 확인하려고 예약 기록을 분석했다.
+vocab_c1_0127,cloze,cloze_c1_0131,answer,대기 불이익,대기로 인한 불이익
+vocab_c1_0127,cloze,cloze_c1_0131,fullKo,대기 불이익이 저녁 시간대 이용자에게 집중되는지 예약 기록을 분석했다.,대기로 인한 불이익이 저녁 시간대 이용자에게 집중되는지 확인하려고 예약 기록을 분석했다.
+vocab_c1_0127,cloze,cloze_c1_0131,de,"Die Buchungsdaten wurden daraufhin untersucht, ob sich Nachteile durch Wartezeiten auf die Abendstunden konzentrieren.","Anhand der Buchungsdaten wurde geprüft, ob von den Nachteilen langer Wartezeiten vor allem Menschen betroffen waren, die das Angebot am Abend nutzen."
+vocab_c1_0127,cloze,cloze_c1_0131,en,Booking records were analyzed to see whether disadvantages from waiting were concentrated among evening users.,Booking records were analyzed to see whether the disadvantages of waiting fell mainly on people who used the service in the evening.
+vocab_c1_0127,cloze,cloze_c1_0131,distractors,"['편향', '표본', '약국']","['야간 요금 인상', '현장 안내 누락', '시설 접근 개선']"
+vocab_c1_0127,satz,satz_c1_0133,vocabKo,대기 불이익,대기로 인한 불이익
+vocab_c1_0127,satz,satz_c1_0133,targetKo,대기 불이익이 저녁 시간대 이용자에게 집중되는지 예약 기록을 분석했다.,대기로 인한 불이익이 저녁 시간대 이용자에게 집중되는지 확인하려고 예약 기록을 분석했다.
+vocab_c1_0127,satz,satz_c1_0133,promptDe,"Die Buchungsdaten wurden daraufhin untersucht, ob sich Nachteile durch Wartezeiten auf die Abendstunden konzentrieren.","Anhand der Buchungsdaten wurde geprüft, ob von den Nachteilen langer Wartezeiten vor allem Menschen betroffen waren, die das Angebot am Abend nutzen."
+vocab_c1_0127,satz,satz_c1_0133,promptEn,Booking records were analyzed to see whether disadvantages from waiting were concentrated among evening users.,Booking records were analyzed to see whether the disadvantages of waiting fell mainly on people who used the service in the evening.
+vocab_c1_0134,cloze,cloze_c1_0138,sentenceKo,회의의 ＿＿＿ 방식을 정할 때는 먼저 신청한 사람에게만 기회가 집중되지 않도록 해야 한다.,회의에서 ＿＿＿ 때는 먼저 신청한 사람에게만 기회가 돌아가지 않도록 해야 한다.
+vocab_c1_0134,cloze,cloze_c1_0138,answer,발언 할당,발언 기회를 배분할
+vocab_c1_0134,cloze,cloze_c1_0138,fullKo,회의의 발언 할당 방식을 정할 때는 먼저 신청한 사람에게만 기회가 집중되지 않도록 해야 한다.,회의에서 발언 기회를 배분할 때는 먼저 신청한 사람에게만 기회가 돌아가지 않도록 해야 한다.
+vocab_c1_0134,cloze,cloze_c1_0138,de,"Bei der Verteilung der Redezeit in einer Sitzung sollte verhindert werden, dass nur früh angemeldete Personen zu Wort kommen.","Bei einer Sitzung sollten die Redegelegenheiten so verteilt werden, dass auch Personen zu Wort kommen, die sich später gemeldet haben."
+vocab_c1_0134,cloze,cloze_c1_0138,distractors,"['동창', '책임', '보름달']","['회의록을 작성할', '안건을 분류할', '회의 장소를 결정할']"
+vocab_c1_0134,satz,satz_c1_0140,vocabKo,발언 할당,발언 기회를 배분하다
+vocab_c1_0134,satz,satz_c1_0140,targetKo,회의의 발언 할당 방식을 정할 때는 먼저 신청한 사람에게만 기회가 집중되지 않도록 해야 한다.,회의에서 발언 기회를 배분할 때는 먼저 신청한 사람에게만 기회가 돌아가지 않도록 해야 한다.
+vocab_c1_0134,satz,satz_c1_0140,promptDe,"Bei der Verteilung der Redezeit in einer Sitzung sollte verhindert werden, dass nur früh angemeldete Personen zu Wort kommen.","Bei einer Sitzung sollten die Redegelegenheiten so verteilt werden, dass auch Personen zu Wort kommen, die sich später gemeldet haben."
+vocab_c1_0162,cloze,cloze_c1_0166,sentenceKo,절차가 바뀔 때마다 ＿＿＿을 실시해 현장 직원이 새 기준을 이해하도록 했다.,절차가 바뀔 때마다 ＿＿＿ 현장 직원이 새 기준을 이해하도록 했다.
+vocab_c1_0162,cloze,cloze_c1_0166,answer,교육 갱신,교육 내용을 갱신해
+vocab_c1_0162,cloze,cloze_c1_0166,fullKo,절차가 바뀔 때마다 교육 갱신을 실시해 현장 직원이 새 기준을 이해하도록 했다.,절차가 바뀔 때마다 교육 내용을 갱신해 현장 직원이 새 기준을 이해하도록 했다.
+vocab_c1_0162,cloze,cloze_c1_0166,distractors,"['편의점', '잔액', '음악']","['과거 기록을 폐기해', '강의 시간을 축소해', '집합 교육을 취소해']"
+vocab_c1_0162,satz,satz_c1_0168,vocabKo,교육 갱신,교육 내용을 갱신하다
+vocab_c1_0162,satz,satz_c1_0168,targetKo,절차가 바뀔 때마다 교육 갱신을 실시해 현장 직원이 새 기준을 이해하도록 했다.,절차가 바뀔 때마다 교육 내용을 갱신해 현장 직원이 새 기준을 이해하도록 했다.
+vocab_c1_0168,cloze,cloze_c1_0172,answer,지속 점검표,정기 점검표
+vocab_c1_0168,cloze,cloze_c1_0172,fullKo,지속 점검표를 활용해 행사 당일뿐 아니라 평소에도 시설 상태를 확인한다.,정기 점검표를 활용해 행사 당일뿐 아니라 평소에도 시설 상태를 확인한다.
+vocab_c1_0168,cloze,cloze_c1_0172,distractors,"['원리', '답례', '목도리']","['행사 순서표', '운영 예산표', '시설 배치도']"
+vocab_c1_0168,satz,satz_c1_0174,vocabKo,지속 점검표,정기 점검표
+vocab_c1_0168,satz,satz_c1_0174,targetKo,지속 점검표를 활용해 행사 당일뿐 아니라 평소에도 시설 상태를 확인한다.,정기 점검표를 활용해 행사 당일뿐 아니라 평소에도 시설 상태를 확인한다.
+vocab_c2_0006,cloze,cloze_c2_0006,answer,합의가 결렬되었습니다,협상이 결렬되었습니다
+vocab_c2_0006,cloze,cloze_c2_0006,fullKo,핵심 조항의 해석 차이를 좁히지 못해 막판에 합의가 결렬되었습니다.,핵심 조항의 해석 차이를 좁히지 못해 막판에 협상이 결렬되었습니다.
+vocab_c2_0006,cloze,cloze_c2_0006,de,"Weil sich die Auslegungsunterschiede bei der zentralen Klausel nicht ausräumen ließen, scheiterte die Einigung in letzter Minute.","Weil sich die Parteien über die Auslegung einer zentralen Klausel nicht verständigen konnten, scheiterten die Verhandlungen in letzter Minute."
+vocab_c2_0006,cloze,cloze_c2_0006,en,"The parties could not narrow their differences over a key clause, and the agreement collapsed at the last minute.","The parties could not narrow their differences over the interpretation of a key clause, and negotiations broke down at the last minute."
+vocab_c2_0006,cloze,cloze_c2_0006,distractors,"['검토가 빨리 끝났습니다', '조건이 모두 같아졌습니다', '서명이 곧 이뤄졌습니다']","['협정에 서명했습니다', '합의안이 통과됐습니다', '입장 차이가 해소됐습니다']"
+vocab_c2_0006,satz,satz_c2_0006,vocabKo,합의가 결렬되다,협상이 결렬되다
+vocab_c2_0006,satz,satz_c2_0006,targetKo,핵심 조항의 해석 차이를 좁히지 못해 막판에 합의가 결렬되었습니다.,핵심 조항의 해석 차이를 좁히지 못해 막판에 협상이 결렬되었습니다.
+vocab_c2_0006,satz,satz_c2_0006,promptDe,"Weil sich die Auslegungsunterschiede bei der zentralen Klausel nicht ausräumen ließen, scheiterte die Einigung in letzter Minute.","Weil sich die Parteien über die Auslegung einer zentralen Klausel nicht verständigen konnten, scheiterten die Verhandlungen in letzter Minute."
+vocab_c2_0006,satz,satz_c2_0006,promptEn,"The parties could not narrow their differences over a key clause, and the agreement collapsed at the last minute.","The parties could not narrow their differences over the interpretation of a key clause, and negotiations broke down at the last minute."
+vocab_c2_0015,cloze,cloze_c2_0015,sentenceKo,같은 하루를 세 인물의 ＿＿＿ 서로의 오해가 선명해집니다.,같은 하루를 그리면서 세 인물의 ＿＿＿ 서로에 대한 오해가 선명해집니다.
+vocab_c2_0015,cloze,cloze_c2_0015,answer,시점으로 교차해 보여 주니,시점을 교차시키니
+vocab_c2_0015,cloze,cloze_c2_0015,fullKo,같은 하루를 세 인물의 시점으로 교차해 보여 주니 서로의 오해가 선명해집니다.,같은 하루를 그리면서 세 인물의 시점을 교차시키니 서로에 대한 오해가 선명해집니다.
+vocab_c2_0015,cloze,cloze_c2_0015,de,Derselbe Tag wird abwechselnd aus der Sicht dreier Figuren erzählt. Dadurch werden ihre Missverständnisse deutlich.,"Die Erzählung schildert denselben Tag abwechselnd aus der Sicht dreier Figuren. So wird deutlich, wie sie einander missverstehen."
+vocab_c2_0015,cloze,cloze_c2_0015,en,Showing the same day through three alternating perspectives makes their misunderstandings clear.,"By shifting among three characters' perspectives on the same day, the story makes it clear how they misunderstand one another."
+vocab_c2_0015,cloze,cloze_c2_0015,distractors,"['목소리로 똑같이 반복하니', '결론만 짧게 알려 주니', '한 인물의 설명만 남기니']","['한 인물의 관점만 고수하니', '다른 인물의 설명을 다 빼니', '세 주인공의 이야기를 하나로 뭉치니']"
+vocab_c2_0015,satz,satz_c2_0015,vocabKo,시점을 교차하다,시점을 교차시키다
+vocab_c2_0015,satz,satz_c2_0015,targetKo,같은 하루를 세 인물의 시점으로 교차해 보여 주니 서로의 오해가 선명해집니다.,같은 하루를 그리면서 세 인물의 시점을 교차시키니 서로에 대한 오해가 선명해집니다.
+vocab_c2_0015,satz,satz_c2_0015,promptDe,Derselbe Tag wird abwechselnd aus der Sicht dreier Figuren erzählt. Dadurch werden ihre Missverständnisse deutlich.,"Die Erzählung schildert denselben Tag abwechselnd aus der Sicht dreier Figuren. So wird deutlich, wie sie einander missverstehen."
+vocab_c2_0015,satz,satz_c2_0015,promptEn,Showing the same day through three alternating perspectives makes their misunderstandings clear.,"By shifting among three characters' perspectives on the same day, the story makes it clear how they misunderstand one another."
+vocab_c2_0021,cloze,cloze_c2_0021,sentenceKo,처음에는 ＿＿＿ 다른 인물의 기록을 읽고 판단이 흔들렸습니다.,처음에는 한 ＿＿＿ 다른 인물의 이야기도 읽고 나니 판단이 달라졌어요.
+vocab_c2_0021,cloze,cloze_c2_0021,answer,주인공에게 이입했지만,인물에게 이입했지만
+vocab_c2_0021,cloze,cloze_c2_0021,fullKo,처음에는 주인공에게 이입했지만 다른 인물의 기록을 읽고 판단이 흔들렸습니다.,처음에는 한 인물에게 이입했지만 다른 인물의 이야기도 읽고 나니 판단이 달라졌어요.
+vocab_c2_0021,cloze,cloze_c2_0021,de,Zunächst identifizierte ich mich mit der Hauptfigur. Nach den Aufzeichnungen einer anderen Figur geriet mein Urteil ins Wanken.,"Anfangs habe ich mich mit einer Figur identifiziert. Nachdem ich auch die Geschichte einer anderen Figur gelesen hatte, änderte sich mein Urteil."
+vocab_c2_0021,cloze,cloze_c2_0021,en,"At first I identified with the main character, but another character's account unsettled my judgment.","At first I identified with one character, but reading another character's account changed my judgment."
+vocab_c2_0021,cloze,cloze_c2_0021,distractors,"['촉박하긴 하지만', '상대의 언어를 그대로 빌렸지만', '표현의 수위는 낮췄지만']","['주인공의 마음을 헤아리지 못했지만', '등장인물이 너무 많았지만', '서술자의 판단을 그대로 받아들였지만']"
+vocab_c2_0021,satz,satz_c2_0021,vocabKo,인물에 이입하다,인물에게 이입하다
+vocab_c2_0021,satz,satz_c2_0021,targetKo,처음에는 주인공에게 이입했지만 다른 인물의 기록을 읽고 판단이 흔들렸습니다.,처음에는 한 인물에게 이입했지만 다른 인물의 이야기도 읽고 나니 판단이 달라졌어요.
+vocab_c2_0021,satz,satz_c2_0021,promptDe,Zunächst identifizierte ich mich mit der Hauptfigur. Nach den Aufzeichnungen einer anderen Figur geriet mein Urteil ins Wanken.,"Anfangs habe ich mich mit einer Figur identifiziert. Nachdem ich auch die Geschichte einer anderen Figur gelesen hatte, änderte sich mein Urteil."
+vocab_c2_0021,satz,satz_c2_0021,promptEn,"At first I identified with the main character, but another character's account unsettled my judgment.","At first I identified with one character, but reading another character's account changed my judgment."
+vocab_c2_0044,cloze,cloze_c2_0044,sentenceKo,자동으로 나온 결과라는 말만으로 ＿＿＿.,결과가 자동으로 나왔다는 이유만으로 ＿＿＿.
+vocab_c2_0044,cloze,cloze_c2_0044,answer,책임을 시스템 탓으로 돌릴 수는 없어요,잘못을 시스템 탓으로 돌릴 수는 없어요
+vocab_c2_0044,cloze,cloze_c2_0044,fullKo,자동으로 나온 결과라는 말만으로 책임을 시스템 탓으로 돌릴 수는 없어요.,결과가 자동으로 나왔다는 이유만으로 잘못을 시스템 탓으로 돌릴 수는 없어요.
+vocab_c2_0044,cloze,cloze_c2_0044,de,"Die Aussage, das Ergebnis sei automatisch entstanden, reicht nicht aus, um die Verantwortung auf das System zu schieben.","Dass ein Ergebnis automatisch zustande kam, reicht allein nicht aus, um dem System die Schuld für den Fehler zu geben."
+vocab_c2_0044,cloze,cloze_c2_0044,en,Saying the result was automated is not enough to shift responsibility onto the system.,The fact that an outcome was generated automatically is no reason on its own to blame the system for the error.
+vocab_c2_0044,cloze,cloze_c2_0044,distractors,"['결과를 바로 믿어야 해요', '오류를 기록하지 않아도 돼요', '담당자를 없애도 돼요']","['사람의 승인 과정을 무시해도 돼요', '결과가 정확하다고 단정할 수 있어요', '담당자가 책임을 져서는 안 돼요']"
+vocab_c2_0044,satz,satz_c2_0044,vocabKo,책임을 시스템 탓으로 돌리다,시스템 탓으로 돌리다
+vocab_c2_0044,satz,satz_c2_0044,targetKo,자동으로 나온 결과라는 말만으로 책임을 시스템 탓으로 돌릴 수는 없어요.,결과가 자동으로 나왔다는 이유만으로 잘못을 시스템 탓으로 돌릴 수는 없어요.
+vocab_c2_0044,satz,satz_c2_0044,promptDe,"Die Aussage, das Ergebnis sei automatisch entstanden, reicht nicht aus, um die Verantwortung auf das System zu schieben.","Dass ein Ergebnis automatisch zustande kam, reicht allein nicht aus, um dem System die Schuld für den Fehler zu geben."
+vocab_c2_0044,satz,satz_c2_0044,promptEn,Saying the result was automated is not enough to shift responsibility onto the system.,The fact that an outcome was generated automatically is no reason on its own to blame the system for the error.
+vocab_c2_0044,satz,satz_c2_0227,vocabKo,책임을 시스템 탓으로 돌리다,시스템 탓으로 돌리다
+vocab_c2_0053,cloze,cloze_c2_0057,sentenceKo,소설은 가족 앞에서 ＿＿＿을 하던 인물이 혼자 있을 때 드러내는 불만을 대비시킨다.,소설은 인물이 가족 앞에서 ＿＿＿ 모습과 혼자 있을 때 드러내는 불만을 대비시킨다.
+vocab_c2_0053,cloze,cloze_c2_0057,answer,순응 연출,순응을 연출하는
+vocab_c2_0053,cloze,cloze_c2_0057,fullKo,소설은 가족 앞에서 순응 연출을 하던 인물이 혼자 있을 때 드러내는 불만을 대비시킨다.,소설은 인물이 가족 앞에서 순응을 연출하는 모습과 혼자 있을 때 드러내는 불만을 대비시킨다.
+vocab_c2_0053,cloze,cloze_c2_0057,de,Der Roman stellt die inszenierte Fügsamkeit der Figur vor ihrer Familie ihrer Unzufriedenheit im privaten Moment gegenüber.,"Der Roman stellt die Fügsamkeit, die die Figur vor ihrer Familie zur Schau stellt, der Unzufriedenheit gegenüber, die sie zeigt, sobald sie allein ist."
+vocab_c2_0053,cloze,cloze_c2_0057,en,The novel contrasts a character's performance of compliance before the family with the resentment they reveal in private.,The novel contrasts the character's show of compliance in front of their family with the dissatisfaction they show when alone.
+vocab_c2_0053,cloze,cloze_c2_0057,distractors,"['의사결정권', '이름 호명', '적발']","['마음속 불만을 숨김없이 말하는', '규칙에 공개적으로 저항하는', '가족에게 솔직하게 불평하는']"
+vocab_c2_0053,satz,satz_c2_0059,vocabKo,순응 연출,순응을 연출하다
+vocab_c2_0053,satz,satz_c2_0059,targetKo,소설은 가족 앞에서 순응 연출을 하던 인물이 혼자 있을 때 드러내는 불만을 대비시킨다.,소설은 인물이 가족 앞에서 순응을 연출하는 모습과 혼자 있을 때 드러내는 불만을 대비시킨다.
+vocab_c2_0053,satz,satz_c2_0059,promptDe,Der Roman stellt die inszenierte Fügsamkeit der Figur vor ihrer Familie ihrer Unzufriedenheit im privaten Moment gegenüber.,"Der Roman stellt die Fügsamkeit, die die Figur vor ihrer Familie zur Schau stellt, der Unzufriedenheit gegenüber, die sie zeigt, sobald sie allein ist."
+vocab_c2_0053,satz,satz_c2_0059,promptEn,The novel contrasts a character's performance of compliance before the family with the resentment they reveal in private.,The novel contrasts the character's show of compliance in front of their family with the dissatisfaction they show when alone.
+vocab_c2_0073,cloze,cloze_c2_0077,answer,담론 전제,담론의 전제
+vocab_c2_0073,cloze,cloze_c2_0077,fullKo,성장을 당연한 목표로 삼는 담론 전제는 정책의 다른 목적을 논의에서 밀어낼 수 있다.,성장을 당연한 목표로 삼는 담론의 전제는 정책의 다른 목적을 논의에서 밀어낼 수 있다.
+vocab_c2_0073,cloze,cloze_c2_0077,en,A discourse premise that treats growth as the default goal may push other policy objectives out of the discussion.,"When a discourse takes growth for granted as the goal, it can crowd other policy aims out of the debate."
+vocab_c2_0073,cloze,cloze_c2_0077,distractors,"['귀걸이', '총주거비', '말투']","['발언의 순서', '정책의 홍보 자료', '연설의 길이']"
+vocab_c2_0073,satz,satz_c2_0079,vocabKo,담론 전제,담론의 전제
+vocab_c2_0073,satz,satz_c2_0079,targetKo,성장을 당연한 목표로 삼는 담론 전제는 정책의 다른 목적을 논의에서 밀어낼 수 있다.,성장을 당연한 목표로 삼는 담론의 전제는 정책의 다른 목적을 논의에서 밀어낼 수 있다.
+vocab_c2_0073,satz,satz_c2_0079,promptEn,A discourse premise that treats growth as the default goal may push other policy objectives out of the discussion.,"When a discourse takes growth for granted as the goal, it can crowd other policy aims out of the debate."
+vocab_c2_0076,cloze,cloze_c2_0080,sentenceKo,이 글은 행위자를 생략한 '결정되었다'라는 표현을 ＿＿＿의 사례로 분석한다.,이 글은 '결정되었다'처럼 ＿＿＿ 책임 소재가 흐려질 수 있다고 지적한다.
+vocab_c2_0076,cloze,cloze_c2_0080,answer,수동 은폐,수동 표현으로 행위자를 가리면
+vocab_c2_0076,cloze,cloze_c2_0080,fullKo,이 글은 행위자를 생략한 '결정되었다'라는 표현을 수동 은폐의 사례로 분석한다.,이 글은 '결정되었다'처럼 수동 표현으로 행위자를 가리면 책임 소재가 흐려질 수 있다고 지적한다.
+vocab_c2_0076,cloze,cloze_c2_0080,de,"Der Text analysiert die Formulierung „Es wurde entschieden“, in der die Handelnden fehlen, als Beispiel für Verschleierung durch das Passiv.","Der Text weist darauf hin, dass das Passiv in Formulierungen wie „Es wurde entschieden“ die Handelnden verschleiern und dadurch Verantwortlichkeiten verwischen kann."
+vocab_c2_0076,cloze,cloze_c2_0080,en,The text analyzes the agentless phrase “It was decided” as an example of concealment through passive wording.,"The text points out that passive wording such as “It was decided” can obscure who acted, making it harder to determine who was responsible."
+vocab_c2_0076,cloze,cloze_c2_0080,distractors,"['샴푸', '입구', '생태계']","['결정을 내린 사람을 명시하면', '누가 책임질지 밝히면', '결정 주체를 반복해 설명하면']"
+vocab_c2_0076,satz,satz_c2_0082,vocabKo,수동 은폐,수동 표현으로 행위자를 가리다
+vocab_c2_0076,satz,satz_c2_0082,targetKo,이 글은 행위자를 생략한 '결정되었다'라는 표현을 수동 은폐의 사례로 분석한다.,이 글은 '결정되었다'처럼 수동 표현으로 행위자를 가리면 책임 소재가 흐려질 수 있다고 지적한다.
+vocab_c2_0076,satz,satz_c2_0082,promptDe,"Der Text analysiert die Formulierung „Es wurde entschieden“, in der die Handelnden fehlen, als Beispiel für Verschleierung durch das Passiv.","Der Text weist darauf hin, dass das Passiv in Formulierungen wie „Es wurde entschieden“ die Handelnden verschleiern und dadurch Verantwortlichkeiten verwischen kann."
+vocab_c2_0076,satz,satz_c2_0082,promptEn,The text analyzes the agentless phrase “It was decided” as an example of concealment through passive wording.,"The text points out that passive wording such as “It was decided” can obscure who acted, making it harder to determine who was responsible."
+vocab_c2_0110,cloze,cloze_c2_0114,sentenceKo,＿＿＿을 낮추려면 결정문에 쓰인 용어를 쉬운 말로 설명해야 한다.,＿＿＿을 낮추려면 결정문에 쓰인 표현을 쉬운 말로 풀어 설명해야 한다.
+vocab_c2_0110,cloze,cloze_c2_0114,answer,전문 장벽,전문 용어의 장벽
+vocab_c2_0110,cloze,cloze_c2_0114,fullKo,전문 장벽을 낮추려면 결정문에 쓰인 용어를 쉬운 말로 설명해야 한다.,전문 용어의 장벽을 낮추려면 결정문에 쓰인 표현을 쉬운 말로 풀어 설명해야 한다.
+vocab_c2_0110,cloze,cloze_c2_0114,de,"Um sprachliche Fachbarrieren zu senken, sollten die Begriffe im Bescheid verständlich erklärt werden.","Um die Hürde der Fachsprache abzubauen, müssen die Formulierungen im Bescheid in einfachen Worten erklärt werden."
+vocab_c2_0110,cloze,cloze_c2_0114,en,Reducing barriers created by technical language requires explaining the terms used in a decision notice clearly.,"To lower the barrier posed by technical language, decision notices must explain specialized terms in plain language."
+vocab_c2_0110,cloze,cloze_c2_0114,distractors,"['권한 집중', '책임 배분', '정보 비대칭']","['결정문의 분량', '처리 과정의 비용', '정책에 대한 반대 여론']"
+vocab_c2_0110,satz,satz_c2_0116,vocabKo,전문 장벽,전문 용어의 장벽
+vocab_c2_0110,satz,satz_c2_0116,targetKo,전문 장벽을 낮추려면 결정문에 쓰인 용어를 쉬운 말로 설명해야 한다.,전문 용어의 장벽을 낮추려면 결정문에 쓰인 표현을 쉬운 말로 풀어 설명해야 한다.
+vocab_c2_0110,satz,satz_c2_0116,promptDe,"Um sprachliche Fachbarrieren zu senken, sollten die Begriffe im Bescheid verständlich erklärt werden.","Um die Hürde der Fachsprache abzubauen, müssen die Formulierungen im Bescheid in einfachen Worten erklärt werden."
+vocab_c2_0110,satz,satz_c2_0116,promptEn,Reducing barriers created by technical language requires explaining the terms used in a decision notice clearly.,"To lower the barrier posed by technical language, decision notices must explain specialized terms in plain language."
+vocab_c2_0111,cloze,cloze_c2_0115,sentenceKo,이 글은 '다른 방법이 없다'라는 ＿＿＿가 대안 검토를 막는 방식을 분석한다.,이 글은 '다른 방법이 없다'처럼 ＿＿＿가 대안 검토를 막는 방식을 분석한다.
+vocab_c2_0111,cloze,cloze_c2_0115,answer,불가피 수사,불가피성을 내세우는 수사
+vocab_c2_0111,cloze,cloze_c2_0115,fullKo,이 글은 '다른 방법이 없다'라는 불가피 수사가 대안 검토를 막는 방식을 분석한다.,이 글은 '다른 방법이 없다'처럼 불가피성을 내세우는 수사가 대안 검토를 막는 방식을 분석한다.
+vocab_c2_0111,cloze,cloze_c2_0115,distractors,"['진지', '차이', '우비']","['반론을 요청하는 문구', '근거를 유보하는 어조', '다른 선택지를 권하는 문구']"
+vocab_c2_0111,satz,satz_c2_0117,vocabKo,불가피 수사,불가피성을 내세우는 수사
+vocab_c2_0111,satz,satz_c2_0117,targetKo,이 글은 '다른 방법이 없다'라는 불가피 수사가 대안 검토를 막는 방식을 분석한다.,이 글은 '다른 방법이 없다'처럼 불가피성을 내세우는 수사가 대안 검토를 막는 방식을 분석한다.
+vocab_c2_0114,cloze,cloze_c2_0118,sentenceKo,주장을 뒷받침할 때는 전문가의 ＿＿＿에만 기대지 말고 검증 가능한 자료도 제시해야 한다.,주장을 뒷받침하려고 ＿＿＿ 검증 가능한 자료를 함께 제시해야 한다.
+vocab_c2_0114,cloze,cloze_c2_0118,answer,권위 인용,전문가의 권위를 빌리더라도
+vocab_c2_0114,cloze,cloze_c2_0118,fullKo,주장을 뒷받침할 때는 전문가의 권위 인용에만 기대지 말고 검증 가능한 자료도 제시해야 한다.,주장을 뒷받침하려고 전문가의 권위를 빌리더라도 검증 가능한 자료를 함께 제시해야 한다.
+vocab_c2_0114,cloze,cloze_c2_0118,en,A claim should be supported by verifiable evidence as well as appeals to expert authority.,"Even when a claim draws on an expert's authority, it must also be backed by verifiable evidence."
+vocab_c2_0114,cloze,cloze_c2_0118,distractors,"['명령형 공지', '전문 장벽', '불가피 수사']","['전문가의 이름을 비판하더라도', '확인 가능한 자료를 모두 제외하더라도', '주장을 철회하더라도']"
+vocab_c2_0114,satz,satz_c2_0120,vocabKo,권위 인용,권위를 빌리다
+vocab_c2_0114,satz,satz_c2_0120,targetKo,주장을 뒷받침할 때는 전문가의 권위 인용에만 기대지 말고 검증 가능한 자료도 제시해야 한다.,주장을 뒷받침하려고 전문가의 권위를 빌리더라도 검증 가능한 자료를 함께 제시해야 한다.
+vocab_c2_0114,satz,satz_c2_0120,promptEn,A claim should be supported by verifiable evidence as well as appeals to expert authority.,"Even when a claim draws on an expert's authority, it must also be backed by verifiable evidence."
+vocab_c2_0118,cloze,cloze_c2_0122,sentenceKo,이 글은 개인의 취향을 모두가 따라야 할 규칙으로 바꾸는 방식을 ＿＿＿이라고 설명한다.,이 글은 개인의 취향을 누구나 따라야 할 ＿＿＿ 방식을 분석한다.
+vocab_c2_0118,cloze,cloze_c2_0122,answer,규범 포장,보편 규범으로 포장하는
+vocab_c2_0118,cloze,cloze_c2_0122,fullKo,이 글은 개인의 취향을 모두가 따라야 할 규칙으로 바꾸는 방식을 규범 포장이라고 설명한다.,이 글은 개인의 취향을 누구나 따라야 할 보편 규범으로 포장하는 방식을 분석한다.
+vocab_c2_0118,cloze,cloze_c2_0122,de,"Der Text beschreibt es als normative Verpackung, wenn persönliche Vorlieben zu Regeln gemacht werden, denen alle folgen sollen.","Der Text analysiert, wie persönliche Vorlieben als allgemeingültige Normen ausgegeben werden, denen alle folgen sollen."
+vocab_c2_0118,cloze,cloze_c2_0122,en,The text describes turning personal preferences into rules everyone is expected to follow as normative framing.,The text analyzes how personal preferences are passed off as universal norms everyone is expected to follow.
+vocab_c2_0118,cloze,cloze_c2_0122,distractors,"['부동산', '사전', '밖']","['사적인 취향으로 명시하는', '다양한 선택 중 하나로 인정하는', '개인적인 예외로 다루는']"
+vocab_c2_0118,satz,satz_c2_0124,vocabKo,규범 포장,보편 규범으로 포장하다
+vocab_c2_0118,satz,satz_c2_0124,targetKo,이 글은 개인의 취향을 모두가 따라야 할 규칙으로 바꾸는 방식을 규범 포장이라고 설명한다.,이 글은 개인의 취향을 누구나 따라야 할 보편 규범으로 포장하는 방식을 분석한다.
+vocab_c2_0118,satz,satz_c2_0124,promptDe,"Der Text beschreibt es als normative Verpackung, wenn persönliche Vorlieben zu Regeln gemacht werden, denen alle folgen sollen.","Der Text analysiert, wie persönliche Vorlieben als allgemeingültige Normen ausgegeben werden, denen alle folgen sollen."
+vocab_c2_0118,satz,satz_c2_0124,promptEn,The text describes turning personal preferences into rules everyone is expected to follow as normative framing.,The text analyzes how personal preferences are passed off as universal norms everyone is expected to follow.
+vocab_c2_0131,cloze,cloze_c2_0135,sentenceKo,이의 절차의 ＿＿＿가 법률 용어에 치우치면 비전문가가 설명을 이해하기 어려울 수 있다.,＿＿＿에 법률 용어가 지나치게 많으면 비전문가가 내용을 이해하기 어려울 수 있다.
+vocab_c2_0131,cloze,cloze_c2_0135,answer,접근 언어,절차 안내의 언어
+vocab_c2_0131,cloze,cloze_c2_0135,fullKo,이의 절차의 접근 언어가 법률 용어에 치우치면 비전문가가 설명을 이해하기 어려울 수 있다.,절차 안내의 언어에 법률 용어가 지나치게 많으면 비전문가가 내용을 이해하기 어려울 수 있다.
+vocab_c2_0131,cloze,cloze_c2_0135,de,"Ist die Sprache des Einspruchsverfahrens von juristischen Begriffen geprägt, können Nichtfachleute die Erklärungen schwer verstehen.","Wenn die Verfahrenshinweise zu viele juristische Fachbegriffe enthalten, können Nichtfachleute den Inhalt womöglich schwer verstehen."
+vocab_c2_0131,cloze,cloze_c2_0135,en,"If the language used to access an appeals process relies heavily on legal terms, non-specialists may struggle to understand the explanations.","If procedural guidance relies too heavily on legal jargon, people without legal expertise may struggle to understand it."
+vocab_c2_0131,cloze,cloze_c2_0135,distractors,"['스탬프', '계산서', '위']","['신청자 수', '이의 제기 기한', '처리 수수료']"
+vocab_c2_0131,satz,satz_c2_0137,vocabKo,접근 언어,절차 안내의 언어
+vocab_c2_0131,satz,satz_c2_0137,targetKo,이의 절차의 접근 언어가 법률 용어에 치우치면 비전문가가 설명을 이해하기 어려울 수 있다.,절차 안내의 언어에 법률 용어가 지나치게 많으면 비전문가가 내용을 이해하기 어려울 수 있다.
+vocab_c2_0131,satz,satz_c2_0137,promptDe,"Ist die Sprache des Einspruchsverfahrens von juristischen Begriffen geprägt, können Nichtfachleute die Erklärungen schwer verstehen.","Wenn die Verfahrenshinweise zu viele juristische Fachbegriffe enthalten, können Nichtfachleute den Inhalt womöglich schwer verstehen."
+vocab_c2_0131,satz,satz_c2_0137,promptEn,"If the language used to access an appeals process relies heavily on legal terms, non-specialists may struggle to understand the explanations.","If procedural guidance relies too heavily on legal jargon, people without legal expertise may struggle to understand it."
+vocab_c2_0161,cloze,cloze_c2_0165,answer,설명 가능 주장,설명 가능성에 대한 주장
+vocab_c2_0161,cloze,cloze_c2_0165,fullKo,설명 가능 주장을 평가할 때는 사후 설명이 실제 판단 과정을 반영하는지 확인해야 한다.,설명 가능성에 대한 주장을 평가할 때는 사후 설명이 실제 판단 과정을 반영하는지 확인해야 한다.
+vocab_c2_0161,cloze,cloze_c2_0165,de,"Bei der Bewertung von Aussagen zur Erklärbarkeit sollte geprüft werden, ob nachträgliche Erklärungen den tatsächlichen Entscheidungsprozess wiedergeben.","Wer Aussagen zur Erklärbarkeit bewertet, muss prüfen, ob nachträgliche Erklärungen den tatsächlichen Entscheidungsprozess wiedergeben."
+vocab_c2_0161,cloze,cloze_c2_0165,en,"When assessing claims of explainability, it needs to be checked whether post hoc explanations reflect the actual decision process.",Assessing claims of explainability requires checking whether post hoc explanations reflect the actual decision process.
+vocab_c2_0161,cloze,cloze_c2_0165,distractors,"['차등 영향', '오류 비용', '피드백 왜곡']","['처리 비용에 대한 추산', '이용 만족도에 대한 분석', '업무 시간에 대한 예측']"
+vocab_c2_0161,satz,satz_c2_0167,vocabKo,설명 가능 주장,설명 가능성에 대한 주장
+vocab_c2_0161,satz,satz_c2_0167,targetKo,설명 가능 주장을 평가할 때는 사후 설명이 실제 판단 과정을 반영하는지 확인해야 한다.,설명 가능성에 대한 주장을 평가할 때는 사후 설명이 실제 판단 과정을 반영하는지 확인해야 한다.
+vocab_c2_0161,satz,satz_c2_0167,promptDe,"Bei der Bewertung von Aussagen zur Erklärbarkeit sollte geprüft werden, ob nachträgliche Erklärungen den tatsächlichen Entscheidungsprozess wiedergeben.","Wer Aussagen zur Erklärbarkeit bewertet, muss prüfen, ob nachträgliche Erklärungen den tatsächlichen Entscheidungsprozess wiedergeben."
+vocab_c2_0161,satz,satz_c2_0167,promptEn,"When assessing claims of explainability, it needs to be checked whether post hoc explanations reflect the actual decision process.",Assessing claims of explainability requires checking whether post hoc explanations reflect the actual decision process.
+vocab_c2_0165,cloze,cloze_c2_0169,sentenceKo,보안 목적으로 모은 자료가 다른 행동 추적에 쓰이는 ＿＿＿을 경계해야 한다.,보안 목적으로 모은 자료를 다른 행동을 추적하는 ＿＿＿ 않도록 경계해야 한다.
+vocab_c2_0165,cloze,cloze_c2_0169,answer,감시 전환,감시 목적으로 전용하지
+vocab_c2_0165,cloze,cloze_c2_0169,fullKo,보안 목적으로 모은 자료가 다른 행동 추적에 쓰이는 감시 전환을 경계해야 한다.,보안 목적으로 모은 자료를 다른 행동을 추적하는 감시 목적으로 전용하지 않도록 경계해야 한다.
+vocab_c2_0165,cloze,cloze_c2_0169,distractors,"['차등 영향', '오류 비용', '피드백 왜곡']","['분석이 끝나자마자 삭제하지', '개인정보를 보호하는 데 활용하지', '필요한 정보만 보존하지']"
+vocab_c2_0165,satz,satz_c2_0171,vocabKo,감시 전환,감시 목적으로 전용하다
+vocab_c2_0165,satz,satz_c2_0171,targetKo,보안 목적으로 모은 자료가 다른 행동 추적에 쓰이는 감시 전환을 경계해야 한다.,보안 목적으로 모은 자료를 다른 행동을 추적하는 감시 목적으로 전용하지 않도록 경계해야 한다.
+vocab_b2_0490,cloze,cloze_b2_0229,sentenceKo,정확한 ＿＿＿로 하겠다고 말씀드리니 더는 묻지 않으셨어요.,정확한 액수는 ＿＿＿ 말씀드리니 더는 묻지 않으셨어요.
+vocab_b2_0490,cloze,cloze_b2_0229,answer,액수는 비밀,비밀로 하겠다고
+vocab_b2_0490,cloze,cloze_b2_0229,distractors,"['안', '흰색', '풀']","['곧바로 공개하겠다고', '표로 만들어 돌리겠다고', '누구에게나 알려 드리겠다고']"

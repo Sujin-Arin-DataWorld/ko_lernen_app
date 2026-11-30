@@ -1,3 +1,4 @@
+import '../data/vocab_headword_aliases.dart';
 import '../data/pack_progress_aliases.dart';
 import '../models/learner_level.dart';
 import '../models/pack_progress.dart';
@@ -377,7 +378,9 @@ class PackProgressService {
   /// Verzichtet auf eigenen Counter — leitet von vorhandener Quelle ab.
   static int wordsLearnedIn(VocabPack pack) {
     final seen = Storage.vokSeenIds.toSet();
-    return pack.words.where((w) => seen.contains(w.korean)).length;
+    return pack.words
+        .where((w) => seen.contains(VocabHeadwordAliases.storageKey(w.korean)))
+        .length;
   }
 
   // ── Direct-access compatibility ────────────────────────────────────

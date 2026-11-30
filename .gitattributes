@@ -51,3 +51,6 @@ hangul-sori-site-local/public/hanok/construction/*.html text eol=lf
 # New contracts are UTF-8 LF; historical CRLF receipts remain archival evidence.
 docs/hanok_r16/** -text
 tool/hanok_scene/r16/** -text
+
+# Batch 44 checks the frozen generator bytes on every platform.
+tools/content_factory/build_batch_44_c1_draft.py text eol=lf

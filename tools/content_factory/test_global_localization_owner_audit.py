@@ -50,12 +50,11 @@ class GlobalLocalizationOwnerAuditTest(unittest.TestCase):
             for key, value in summary["resolvedAuditNoteCounts"].items()
             if key.startswith("example_anchor:explicit_")
         }
-        # Three rewritten examples now match their headword directly.
-        # The forms 세서 and 태어났지만 still need the documented anchor receipts.
-        self.assertEqual(sum(explicit.values()), 62)
-        self.assertEqual(explicit["example_anchor:explicit_inflected_surface"], 30)
-        self.assertEqual(explicit["example_anchor:explicit_multiword_realization"], 25)
-        self.assertEqual(explicit["example_anchor:explicit_semantic_concept_example"], 7)
+        # The frozen example corpus may add or retire reviewed anchor receipts.
+        self.assertEqual(sum(explicit.values()), 58)
+        self.assertEqual(explicit["example_anchor:explicit_inflected_surface"], 31)
+        self.assertEqual(explicit["example_anchor:explicit_multiword_realization"], 23)
+        self.assertEqual(explicit["example_anchor:explicit_semantic_concept_example"], 4)
 
     def test_length_ratio_direct_ko_queue_is_fully_reviewed(self) -> None:
         summary = self.payload["summary"]

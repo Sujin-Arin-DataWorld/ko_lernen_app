@@ -4,6 +4,7 @@ import 'dart:math';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart' show rootBundle;
 
+import '../data/vocab_headword_aliases.dart';
 import '../models/course_mastery.dart';
 import '../models/curriculum.dart';
 import '../models/vocab.dart';
@@ -291,7 +292,8 @@ class WordRelationService {
   static Set<String> learnedKorean() {
     return {
       for (final word in [...Storage.vokSeenIds, ...Storage.srsReviewedIds])
-        if (word.trim().isNotEmpty) word.trim(),
+        if (word.trim().isNotEmpty)
+          VocabHeadwordAliases.currentSurface(word.trim()),
     };
   }
 
