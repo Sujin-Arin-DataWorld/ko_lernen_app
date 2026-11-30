@@ -37,6 +37,14 @@ FAMILIES = (
            'assets/illustrations/rewards/najeon/', 2),
     Family('spiele-reviewed', 'docs/assets/SPIELE_ANDROID_ARTWORK_20261103.json',
            'assets/illustrations/concept_c/spiele_preview/', 13),
+    Family('lernen-listening', 'docs/assets/LERNEN_LISTENING_ANDROID_ARTWORK_20261124.json',
+           'assets/illustrations/c_listening/', 75),
+    Family('einleitung-art', 'docs/assets/EINLEITUNG_ART_ANDROID_ARTWORK_20261124.json',
+           'assets/illustrations/einleitung_generated/', 35),
+    Family('games-art', 'docs/assets/GAMES_ART_ANDROID_ARTWORK_20261124.json',
+           'assets/illustrations/approved_games/', 29),
+    Family('dokkaebi-art', 'docs/assets/DOKKAEBI_ART_ANDROID_ARTWORK_20261124.json',
+           'assets/illustrations/dokkaebi_intro/', 17),
 )
 
 
