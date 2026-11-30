@@ -33044,7 +33044,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a1_misc_2",
         "sourceVocabId": "vocab_a1_0513",
-        "sourceVocabFingerprintSha256": "b603605faa30310716ee167459e014832fc60da46c669556fdd07195f25d8744",
+        "sourceVocabFingerprintSha256": "9af45db406fd59c8656214be6d402e9a8817727fd19b0201cd1250d81358f693",
         "level": "a1",
         "canDoSegmentId": "segment_a1_16_survival_capstone",
         "courseUnitId": "a1_16_survival_capstone"
@@ -39941,7 +39941,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a1_misc_2",
         "sourceVocabId": "vocab_a1_0513",
-        "sourceVocabFingerprintSha256": "b603605faa30310716ee167459e014832fc60da46c669556fdd07195f25d8744",
+        "sourceVocabFingerprintSha256": "9af45db406fd59c8656214be6d402e9a8817727fd19b0201cd1250d81358f693",
         "level": "a1",
         "canDoSegmentId": "segment_a1_16_survival_capstone",
         "courseUnitId": "a1_16_survival_capstone"
@@ -44627,7 +44627,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_weather_layer_1",
         "sourceVocabId": "vocab_a1_0386",
-        "sourceVocabFingerprintSha256": "3ab6fa5de707e480d82287042360836229c21e6bc74415378186e3aba31214ea",
+        "sourceVocabFingerprintSha256": "6a03dcc6e9030296fd0fd3c7a6dfa62ffcb32283d3d34972c64216047a41e696",
         "level": "a2",
         "canDoSegmentId": "segment_a2_feeling_sick",
         "courseUnitId": "a2_04_feelings_health"
@@ -45067,7 +45067,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_partner_overnight_1",
         "sourceVocabId": "vocab_a2_0317",
-        "sourceVocabFingerprintSha256": "a58d398230a76d4d35f1c9241b71cb75ee2c21ffb877ababf32a1e29a2fcd3f7",
+        "sourceVocabFingerprintSha256": "12d89d1b76c862c08cc9fe1fce962397bd931c527767f8a1505c36b3e699aab2",
         "level": "a2",
         "canDoSegmentId": "segment_a2_running_late",
         "courseUnitId": "a2_03_chat_relationships"
@@ -45111,7 +45111,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_partner_overnight_1",
         "sourceVocabId": "vocab_a2_0321",
-        "sourceVocabFingerprintSha256": "2d4479ba7bf86f3b3a7280ce89092a482469df1245a6c1d99f9834c89612e0b0",
+        "sourceVocabFingerprintSha256": "bbe5ca0280e8afabe2719b1294fa91a09cdf6d203a208bd30e7c20d205e25bda",
         "level": "a2",
         "canDoSegmentId": "segment_a2_running_late",
         "courseUnitId": "a2_03_chat_relationships"
@@ -45243,7 +45243,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_partner_hometown_trip_1",
         "sourceVocabId": "vocab_a2_0346",
-        "sourceVocabFingerprintSha256": "a335d62981b52b6eedb188f77e9714bae8b0ddac79bce5ccbf24947b231f4f42",
+        "sourceVocabFingerprintSha256": "c5c86af3a8105f5cfca8c4d24ef7ef0d25720b8082da7fe568d3b4e7327e4e9a",
         "level": "a2",
         "canDoSegmentId": "segment_a2_running_late",
         "courseUnitId": "a2_03_chat_relationships"
@@ -45331,7 +45331,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_gym_class_1",
         "sourceVocabId": "vocab_a2_0390",
-        "sourceVocabFingerprintSha256": "419e505d5ffd038ec6b02ee17f754710b44fae575a5f4dc209f9da54e8a90288",
+        "sourceVocabFingerprintSha256": "1632af36ceb55248233a5ae8070a30853fd22975bfb463811721337071da4d9a",
         "level": "a2",
         "canDoSegmentId": "segment_a2_feeling_sick",
         "courseUnitId": "a2_04_feelings_health"
@@ -50435,7 +50435,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_weather_layer_1",
         "sourceVocabId": "vocab_a1_0386",
-        "sourceVocabFingerprintSha256": "3ab6fa5de707e480d82287042360836229c21e6bc74415378186e3aba31214ea",
+        "sourceVocabFingerprintSha256": "6a03dcc6e9030296fd0fd3c7a6dfa62ffcb32283d3d34972c64216047a41e696",
         "level": "a2",
         "canDoSegmentId": "segment_a2_feeling_sick",
         "courseUnitId": "a2_04_feelings_health"
@@ -51249,7 +51249,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_partner_overnight_1",
         "sourceVocabId": "vocab_a2_0317",
-        "sourceVocabFingerprintSha256": "a58d398230a76d4d35f1c9241b71cb75ee2c21ffb877ababf32a1e29a2fcd3f7",
+        "sourceVocabFingerprintSha256": "12d89d1b76c862c08cc9fe1fce962397bd931c527767f8a1505c36b3e699aab2",
         "level": "a2",
         "canDoSegmentId": "segment_a2_running_late",
         "courseUnitId": "a2_03_chat_relationships"
@@ -51293,7 +51293,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_partner_overnight_1",
         "sourceVocabId": "vocab_a2_0321",
-        "sourceVocabFingerprintSha256": "2d4479ba7bf86f3b3a7280ce89092a482469df1245a6c1d99f9834c89612e0b0",
+        "sourceVocabFingerprintSha256": "bbe5ca0280e8afabe2719b1294fa91a09cdf6d203a208bd30e7c20d205e25bda",
         "level": "a2",
         "canDoSegmentId": "segment_a2_running_late",
         "courseUnitId": "a2_03_chat_relationships"
@@ -51425,7 +51425,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_partner_hometown_trip_1",
         "sourceVocabId": "vocab_a2_0346",
-        "sourceVocabFingerprintSha256": "a335d62981b52b6eedb188f77e9714bae8b0ddac79bce5ccbf24947b231f4f42",
+        "sourceVocabFingerprintSha256": "c5c86af3a8105f5cfca8c4d24ef7ef0d25720b8082da7fe568d3b4e7327e4e9a",
         "level": "a2",
         "canDoSegmentId": "segment_a2_running_late",
         "courseUnitId": "a2_03_chat_relationships"
@@ -51513,7 +51513,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_gym_class_1",
         "sourceVocabId": "vocab_a2_0390",
-        "sourceVocabFingerprintSha256": "419e505d5ffd038ec6b02ee17f754710b44fae575a5f4dc209f9da54e8a90288",
+        "sourceVocabFingerprintSha256": "1632af36ceb55248233a5ae8070a30853fd22975bfb463811721337071da4d9a",
         "level": "a2",
         "canDoSegmentId": "segment_a2_feeling_sick",
         "courseUnitId": "a2_04_feelings_health"
@@ -53460,7 +53460,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_household_1",
         "sourceVocabId": "vocab_a2_0200",
-        "sourceVocabFingerprintSha256": "16a1066b5a150a2cf00bb7cc3a4c650b66b161f239b7fb028389ea3aba493bf0",
+        "sourceVocabFingerprintSha256": "ecf7a82a1593c1ad19063e31075a9d09588be6c8a84c17f59e60dd1621bdde8b",
         "level": "a2",
         "canDoSegmentId": "segment_a2_rent_bank_transfer",
         "courseUnitId": "a2_08_home_money"

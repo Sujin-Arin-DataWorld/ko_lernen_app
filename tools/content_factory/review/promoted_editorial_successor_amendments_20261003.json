@@ -6,7 +6,7 @@
   "humanReviewStatus": "required_before_native-quality-claim",
   "predecessorGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
   "predecessorLedgerSha256": "5ab0dc738ce392b03cbb5a84c4bd18eee481a0588180be25eaf94df8addd707b",
-  "copyRevisionLedgerSha256": "76ab0206cb156e59c5ab6851c0ab3159c350a6998d93dba66a5c1d27c8d8ccb9",
+  "copyRevisionLedgerSha256": "5420caaf73c700f68ce3b36b792af7a529232d8a33cb2e3c13871941acae85c1",
   "entries": [
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -11414,8 +11414,8 @@
         "sentenceKo": "역에 내려서 가족에게 ＿＿＿ 했어요.",
         "answer": "도착 연락을",
         "fullKo": "역에 내려서 가족에게 도착 연락을 했어요.",
-        "de": "Nach dem Aussteigen am Bahnhof habe ich meiner Familie Bescheid gegeben, dass ich angekommen bin.",
-        "en": "After getting off at the station, I let my family know I had arrived.",
+        "de": "Am Bahnhof habe ich meiner Familie Bescheid gegeben, dass ich da bin.",
+        "en": "At the station, I let my family know I'd arrived.",
         "distractors": [
           "장갑을",
           "지도를",
@@ -11432,7 +11432,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "e172080c356aeb83370243ad5ea2d8407afba7bb8a427d8fa7672c15ee941628",
-      "afterSha256": "050a44e1c9a71f96c78a80433695d69405fe748e4672fd6277c23f51131ddab7",
+      "afterSha256": "62dbd36af68dbd94abe92749696c2b4079b97cc4b5bab2da0a954528eeffcd99",
       "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": "93dc0a7fde0971f3f60cac472caf23952cfeafb47a9f92ed442e7e6e0b657af4",
@@ -12630,7 +12630,7 @@
         "id": "satz_a2_0087",
         "level": "a2",
         "targetKo": "손님방은 이불이 두꺼워서 더웠어요.",
-        "promptDe": "Die Bettdecke im Gästezimmer war so dick, mir war heiß.",
+        "promptDe": "Unter der dicken Decke im Gästezimmer war mir heiß.",
         "promptEn": "The guest room blanket was so thick I got hot.",
         "distractors": [
           "현우",
@@ -12644,7 +12644,7 @@
         "targetKo"
       ],
       "beforeSha256": "dcf6c002e2ea287bf062dccc86649456afd159d47e9d1eb8d44664962ad06c4a",
-      "afterSha256": "4220facb0d0abb8791e9c2726b9985fabbb95d48b533fe468a07c2ae6adbab75",
+      "afterSha256": "12d579430f36d3d16abb173d5b27cc4c5154ba7958be479df54b40f7632a4df5",
       "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": "eefc3bee923eb04eca05eec027c2eb83f483afb9597f582dec98c63be359fa28",
@@ -12749,9 +12749,9 @@
       "after": {
         "id": "satz_a2_0091",
         "level": "a2",
-        "targetKo": "일찍 일어나야 해서 알람을 네 개 맞췄어요.",
-        "promptDe": "Ich muss früh aufstehen, deshalb habe ich vier Wecker gestellt.",
-        "promptEn": "I have to get up early, so I set four alarms.",
+        "targetKo": "일찍 일어나려고 알람을 네 개 맞췄어요.",
+        "promptDe": "Ich habe vier Wecker gestellt, um früh aufzustehen.",
+        "promptEn": "I set four alarms to get up early.",
         "distractors": [
           "된다고",
           "두래요"
@@ -12759,12 +12759,10 @@
         "vocabKo": "일찍 일어나다"
       },
       "fields": [
-        "promptDe",
-        "promptEn",
-        "targetKo"
+        "promptDe"
       ],
       "beforeSha256": "bcd475585803fd4d6cfa9d6cbb5365f370d3b760b2b91e8041579c66b048ef67",
-      "afterSha256": "1b14fc013a476bc517876d69f98ba1291a8709df2c37e6d5a99267fefb1d3812",
+      "afterSha256": "495d4512c1fd0030b271c1f787953fd0c00bb3ba80490279e53ae7ddcbae67e0",
       "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": "46f0ca5d99382dd782c4189bea3593ecd40ee49f5b3d539426c84f84c96477e7",
@@ -13156,8 +13154,8 @@
         "id": "satz_a2_0116",
         "level": "a2",
         "targetKo": "역에 내려서 가족에게 도착 연락을 했어요.",
-        "promptDe": "Nach dem Aussteigen am Bahnhof habe ich meiner Familie Bescheid gegeben, dass ich angekommen bin.",
-        "promptEn": "After getting off at the station, I let my family know I had arrived.",
+        "promptDe": "Am Bahnhof habe ich meiner Familie Bescheid gegeben, dass ich da bin.",
+        "promptEn": "At the station, I let my family know I'd arrived.",
         "distractors": [
           "일이에요",
           "일찍"
@@ -13171,7 +13169,7 @@
         "vocabKo"
       ],
       "beforeSha256": "c3bbaca274ca03e4347602015f29dc9b14aaccfd0e4801d2f7a7cd2b3b42c4c3",
-      "afterSha256": "57939952bf0a748f968423ab9183f0170317b9c0778e1158d541851602a863a2",
+      "afterSha256": "42ec7fc9943008ed43af0837d1f56c7f639fe0da626137e0a851afdd5f2c6489",
       "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": "c5aff3d1a5efa0cdc639d952a6cf1e491d65a1fab70f71898a7e9abd13357c42",
