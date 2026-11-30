@@ -1,0 +1,181 @@
+{
+  "sourceCommit": "8784502307abfd502c364362d0495f4cd01d474d",
+  "purpose": "Preserve shipped asset bytes and Flutter keys in the Android install-time artwork module",
+  "assets": [
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-book-tools.png",
+      "sha256": "2db8aaf09b8bc829efc833c41ca442e5aec92f2f3c2b2793d049059a15420fdc",
+      "bytes": 1750354
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-check.png",
+      "sha256": "89144f953ef9235c7263bde06fc8c1f283ca046598527adcd0b1b84d1b8b7e3f",
+      "bytes": 1377146
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-chevron.png",
+      "sha256": "d3a29d5361ecabfb2afd1a81a9c4b20e9cc28bf6b4d4f31807c3cfa7d347baf4",
+      "bytes": 367228
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-games-scene.png",
+      "sha256": "88c1fa529b1bbabbd5f3c89bde99f0fa6c5aa9c3c2d25c3e08ef80763445e4a9",
+      "bytes": 2251638
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-gold-button.png",
+      "sha256": "9f65271a81e51a10f78819e34a3de199918662ce4da24af0ee50e09f05518240",
+      "bytes": 852534
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-gye-reading.png",
+      "sha256": "87371f0da6687fd80e7411f3474cc63769768d9629f05bbd6b1d06513831192a",
+      "bytes": 2387531
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-hanok-original-de-hero.png",
+      "sha256": "b18933bb3c404dd1aabffeced0c0db7ec988b4ad4e6f956dae47fcd70d5f39a7",
+      "bytes": 1385985
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-hanok-scene.png",
+      "sha256": "68621abea34a66b0cb1a1dc8d4f56568616c41c676b9183213886c563a116501",
+      "bytes": 2529857
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-hanok-tools.png",
+      "sha256": "7047197f66f974126a732e1dd1e1c8364a882206e6671e4c175ebd64e1606657",
+      "bytes": 278046
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-header-right-leaves.png",
+      "sha256": "d30f68cec91a168d1c1860637f463fba0eebc9098536e33b97b1733d5aa3b96f",
+      "bytes": 1044892
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-interest-culture.png",
+      "sha256": "c867600b5b86e2cb492bfcafab36654d0033444ca872ce79efad9985ea652bec",
+      "bytes": 2492477
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-interest-kcontent-approved.jpg",
+      "sha256": "ff2b2d617a3e582208fd3cd97b8c6a5f8ef735c9082424709d9e8b1d82f5cbe6",
+      "bytes": 2695887
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-interest-study.png",
+      "sha256": "85184d1970123a1960c0a5edabe032d64aa3e7587f81b59c9162672fa0a22b08",
+      "bytes": 2409369
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-interest-travel.png",
+      "sha256": "899548ed570bfb61d426afa87c9d8d5e6b11c42ba04633b3564753d546327fe6",
+      "bytes": 2054681
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-jade-surface.png",
+      "sha256": "55b0e761d46859a36998aec85880e764da74e0f0f31b952c270915f3a8b2e4fe",
+      "bytes": 2396682
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-joy-close.png",
+      "sha256": "7237b65050543d5149cce0a278d52c6d9ec2f8ba78bf9b5713b4e6b58c5593ce",
+      "bytes": 1139006
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-level-a1.png",
+      "sha256": "8a407c9af57313a980659d0bc332d20ea45328372695f315a887ff443658df9b",
+      "bytes": 1566209
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-level-a2.png",
+      "sha256": "0af3f35bca1e8770fede3e2baa482f60c1ba619474dabfc629ddb0a729813129",
+      "bytes": 1711471
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-level-b1.png",
+      "sha256": "48414eb8ab868afe446e0ea33162b126153570475130c9e07a2ea53fd3424778",
+      "bytes": 1541850
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-level-b2.png",
+      "sha256": "af8ca4894a9624a7e05b34c3b63c4d9f88174615c2c58358f472d1e1cf0c7ef0",
+      "bytes": 1556798
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-level-beginner.png",
+      "sha256": "2b96e89161486e4bd1be8b0df55e6a9e2249415b3f3f5b51bd36940464fea474",
+      "bytes": 1627297
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-level-blank.png",
+      "sha256": "1fca7f57aafc7799d9055a2be9dc5246063f51f10ee92aa6ec0c88920421d97c",
+      "bytes": 1703962
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-level-c1.png",
+      "sha256": "03f6dcab2c0c2a41f04b8775efe490e4727e54e49cdee039dd914cd119174590",
+      "bytes": 1578211
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-level-c2.png",
+      "sha256": "9c099b64ba4c71e0da324b05b37278102492ffce3a1458595244862cbef803ec",
+      "bytes": 1594143
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-paper-footer.png",
+      "sha256": "a8d072e8ae73d875c64829c95bfd47af62ff8e0a1744ec8018e7f07a7e258c10",
+      "bytes": 1851430
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-path-scene.png",
+      "sha256": "fbd4caf41fc97dbe1dd78c5a26a81f3e6753af0e400026308f5f8290f5c37218",
+      "bytes": 2141362
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-plum-branch.png",
+      "sha256": "5ba7d29153b3f799d84d3b5682ff9b3205890c37f2d5df16936db78e808cd1c3",
+      "bytes": 1290886
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-scholar-original-de-hero.png",
+      "sha256": "4d87ea16ae81851651a953181d109f8787eca3009596bf50c0f8b58f10214dcc",
+      "bytes": 1307647
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-scholar-scene.png",
+      "sha256": "1c69acca1e44b4bcecc4a8b3c7a9ddac385f7b627e7931126a3c6fd2c25f1f26",
+      "bytes": 2334516
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-sound-original-de-hero.png",
+      "sha256": "8061c95c316924e6a86092746948be13ae466bf6d171360112dcc907ac7cdf64",
+      "bytes": 1112681
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-sound-scene.png",
+      "sha256": "f678c24138ae822168e8761e6a198a9ba4a9aa330802f58faa4e462890d4c48c",
+      "bytes": 1990987
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-speaker.png",
+      "sha256": "220246df2c7dde5279fa464369268db83f3fe7d2bdce25b37829489557306647",
+      "bytes": 1311108
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-taego-close.png",
+      "sha256": "f90348e614e6e73282283c00eb705d8b267ec203571601ab9288b31244558dca",
+      "bytes": 1160379
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-taego-header.png",
+      "sha256": "1ff68a172f4b1cb6911efcc6f9ba6780116769892dd1fdf3d6ea0dd84e59683b",
+      "bytes": 878494
+    },
+    {
+      "asset": "assets/illustrations/einleitung_generated/intro-welcome-scene.png",
+      "sha256": "b5082b040b4b976bcdb5f9fdf1c7a553c08509ba1afa54aaa5cfcee3734924a0",
+      "bytes": 2536453
+    }
+  ]
+}

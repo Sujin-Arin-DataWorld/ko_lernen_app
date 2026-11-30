@@ -1,3 +1,4 @@
+import '../config/hanok_release.dart';
 import '../widgets/sori/approved_games/approved_game_metrics.dart';
 import '../widgets/sori/intro_tokens.dart';
 import '../models/practice_history.dart';
@@ -2003,14 +2004,16 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
               )
             else
               const Text('🎉', style: TextStyle(fontSize: 28)),
-            const SizedBox(height: Spacing.md),
-            PracticeRaisedAction(
-              child: SoriButton.outlined(
-                label: t.practiceToSarangbang,
-                fullWidth: true,
-                onTap: () => Navigator.of(context).pushNamed('/sarangbang'),
+            if (showUnfinishedHanok) ...[
+              const SizedBox(height: Spacing.md),
+              PracticeRaisedAction(
+                child: SoriButton.outlined(
+                  label: t.practiceToSarangbang,
+                  fullWidth: true,
+                  onTap: () => Navigator.of(context).pushNamed('/sarangbang'),
+                ),
               ),
-            ),
+            ],
           ],
         ),
       ),

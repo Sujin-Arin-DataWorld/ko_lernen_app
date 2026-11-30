@@ -10,6 +10,16 @@ class AppL10nEn extends AppL10n {
   AppL10nEn([String locale = 'en']) : super(locale);
 
   @override
+  String get hanokTeaserTitle => 'A courtyard awaits you.';
+
+  @override
+  String get hanokTeaserBody =>
+      'Your Hanok will open later. In the meantime, keep learning Korean.';
+
+  @override
+  String get hanokTeaserContinue => 'Keep learning';
+
+  @override
   String get settingsHaptics => 'Touch feedback';
 
   @override

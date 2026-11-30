@@ -1,3 +1,5 @@
+import '../../config/hanok_release.dart';
+import 'hanok_teaser_screen.dart';
 import '../../services/storage_service.dart';
 import '../../services/yeopjeon_wallet_notifier.dart';
 import '../../widgets/sori/top_chrome.dart';
@@ -407,10 +409,13 @@ class _SoriStageShellState extends State<SoriStageShell> with RouteAware {
         active: _index == 2,
         refreshGeneration: _refreshGeneration,
       ),
-      SoriStageHanokScreen(
-        active: _index == 3,
-        refreshGeneration: _refreshGeneration,
-      ),
+      if (showUnfinishedHanok)
+        SoriStageHanokScreen(
+          active: _index == 3,
+          refreshGeneration: _refreshGeneration,
+        )
+      else
+        HanokTeaserScreen(onLearn: () => _select(1)),
       SoriStageGyeScreen(
         onContinueSolo: () => _select(0),
         active: _index == 4,

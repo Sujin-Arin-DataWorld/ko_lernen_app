@@ -97,6 +97,24 @@ abstract class AppL10n {
     Locale('en'),
   ];
 
+  /// No description provided for @hanokTeaserTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Ein Hof wartet auf dich.'**
+  String get hanokTeaserTitle;
+
+  /// No description provided for @hanokTeaserBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Dein Hanok öffnet später. Bis dahin kannst du weiter Koreanisch lernen.'**
+  String get hanokTeaserBody;
+
+  /// No description provided for @hanokTeaserContinue.
+  ///
+  /// In de, this message translates to:
+  /// **'Weiterlernen'**
+  String get hanokTeaserContinue;
+
   /// No description provided for @settingsHaptics.
   ///
   /// In de, this message translates to:

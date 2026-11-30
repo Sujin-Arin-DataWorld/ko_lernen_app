@@ -1,3 +1,5 @@
+import '../../config/hanok_release.dart';
+
 import 'package:flutter/material.dart';
 
 import '../../l10n/generated/app_localizations.dart';
@@ -10,8 +12,9 @@ import 'updating_scene.dart';
 import 'ildu_r16_layer_artwork.dart';
 
 /// Future-state artwork used only by the no-progression onboarding preview.
-const String kIlDuV3PreviewAsset =
-    'assets/illustrations/hanok/ildu_v3_preview.png';
+const String kIlDuV3PreviewAsset = showUnfinishedHanok
+    ? 'assets/illustrations/hanok/ildu_v3_preview.png'
+    : hanokCourtyardTeaserAsset;
 
 /// Compatibility preview for surfaces that do not yet own a course mastery
 /// snapshot. Production Hanok destinations use [SarangchaeStageArtwork].
@@ -65,6 +68,9 @@ class SarangchaeStageArtwork extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final t = AppL10n.of(context);
+    if (!showUnfinishedHanok) {
+      return Image.asset(hanokCourtyardTeaserAsset, fit: BoxFit.cover);
+    }
     final surfaces = SoriSurfaces.of(context);
     final earned = earnedStageCount
         .clamp(0, SarangchaeConstruction.stageCount)

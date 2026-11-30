@@ -1,4 +1,7 @@
 {
+  "hanokTeaserTitle": "A courtyard awaits you.",
+  "hanokTeaserBody": "Your Hanok will open later. In the meantime, keep learning Korean.",
+  "hanokTeaserContinue": "Keep learning",
   "settingsHaptics": "Touch feedback",
   "settingsHapticsDesc": "Gentle pulses for choices, correct answers and retries. Independent of sound.",
   "settingsReducedMotion": "Reduce movement",
