@@ -803,7 +803,7 @@
 | ✅ covered | `media_pop_culture_vocab` 미디어·대중문화 어휘 | 36 |
 | ✅ covered | `etiquette_honorific_lexis` 예절·높임·호칭 어휘 | 28 |
 | ✅ covered | `professions_workplace` 직업·직장 어휘 | 69 |
-| ✅ covered | `fixed_expressions_collocations` 관용 표현·연어·담화 표지(품사=표현) | 123 |
+| ✅ covered | `fixed_expressions_collocations` 관용 표현·연어·담화 표지(품사=표현) | 104 |
 | ➕ beyond_matrix | `arts_history_memory_lexis` 예술·역사·기억 담화 어휘 | 10 |
 | ➕ beyond_matrix | `colours_shapes_description` 색·모양·기본 묘사 형용사 | 4 |
 | ➕ beyond_matrix | `family_kinship_address_terms` 가족·친족 호칭·관계어 | 106 |
@@ -937,7 +937,7 @@
 | ✅ covered | `society_economy_abstract_nouns` 사회·경제·추상 명사 | 120 |
 | ❌ missing | `arts_history_memory_lexis` 예술·역사·기억 담화 어휘 | 0 |
 | ❌ missing | `language_metalanguage` 언어·문법·화법 메타언어 | 0 |
-| ✅ covered | `fixed_expressions_collocations` 관용 표현·연어·담화 표지(품사=표현) | 98 |
+| ✅ covered | `fixed_expressions_collocations` 관용 표현·연어·담화 표지(품사=표현) | 94 |
 | ➕ beyond_matrix | `body_health_symptoms` 신체·증상·의료 | 12 |
 | ➕ beyond_matrix | `family_kinship_address_terms` 가족·친족 호칭·관계어 | 36 |
 | ➕ beyond_matrix | `media_pop_culture_vocab` 미디어·대중문화 어휘 | 36 |
@@ -1057,7 +1057,7 @@
 | ✅ covered | `arts_history_memory_lexis` 예술·역사·기억 담화 어휘 | 36 |
 | ✅ covered | `language_metalanguage` 언어·문법·화법 메타언어 | 24 |
 | ✅ covered | `etiquette_honorific_lexis` 예절·높임·호칭 어휘 | 12 |
-| ✅ covered | `fixed_expressions_collocations` 관용 표현·연어·담화 표지(품사=표현) | 103 |
+| ✅ covered | `fixed_expressions_collocations` 관용 표현·연어·담화 표지(품사=표현) | 99 |
 | ➕ beyond_matrix | `family_kinship_address_terms` 가족·친족 호칭·관계어 | 24 |
 | ➕ beyond_matrix | `media_pop_culture_vocab` 미디어·대중문화 어휘 | 12 |
 | ➕ beyond_matrix | `money_prices_banking` 돈·가격·금융·계약 어휘 | 12 |
