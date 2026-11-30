@@ -5,6 +5,7 @@ import 'dart:math' as math;
 import 'package:crypto/crypto.dart';
 import 'package:flutter/foundation.dart';
 
+import '../data/vocab_headword_aliases.dart';
 import '../models/book_page.dart';
 import '../models/custom_pack.dart';
 import 'account/cloud_read_result.dart';
@@ -232,7 +233,7 @@ class CustomPackService {
 
   /// True when [korean] is already in the quick-save pack.
   static bool containsKorean(String korean) {
-    final needle = korean.trim();
+    final needle = VocabHeadwordAliases.storageKey(korean.trim());
     if (needle.isEmpty) {
       return false;
     }
@@ -240,7 +241,9 @@ class CustomPackService {
     if (pack == null) {
       return false;
     }
-    return pack.words.any((word) => word.korean.trim() == needle);
+    return pack.words.any(
+      (word) => VocabHeadwordAliases.storageKey(word.korean.trim()) == needle,
+    );
   }
 
   /// PackProgressService.wordsLearnedIn 과 동일 패턴 — 별도 카운터를 두지
@@ -249,7 +252,9 @@ class CustomPackService {
   /// 읽으므로 신규 쓰기 경로가 필요 없다).
   static int learnedWordCount(CustomPack pack) {
     final seen = Storage.vokSeenIds.toSet();
-    return pack.words.where((w) => seen.contains(w.korean)).length;
+    return pack.words
+        .where((w) => seen.contains(VocabHeadwordAliases.storageKey(w.korean)))
+        .length;
   }
 
   /// 책장 페이지에서 새 팩 생성 + 저장. 새 팩의 id 반환.
@@ -311,7 +316,11 @@ class CustomPackService {
         final raw = Map<String, dynamic>.from(_readRaw());
         var pack = _packFromRaw(raw, quickPackId);
         pack ??= CustomPack.manual(id: quickPackId, name: defaultPackName);
-        if (pack.words.any((w) => w.korean == word.korean)) {
+        if (pack.words.any(
+          (w) =>
+              VocabHeadwordAliases.storageKey(w.korean) ==
+              VocabHeadwordAliases.storageKey(word.korean),
+        )) {
           return WordbookAddResult.alreadyExists;
         }
         final updated = pack.copyWith(words: [...pack.words, word]);

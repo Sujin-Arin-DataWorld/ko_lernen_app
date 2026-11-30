@@ -1,12 +1,12 @@
 # W1 C1 어휘 재검수와 Jin 표본
 
-현재 어휘 288개 전부를 모델로 검수했다. 문구 148개를 반영하고, 표제어·레벨 직접 판단 건 15개를 원장에 기록했다.
+현재 어휘 288개 전부를 모델로 검수했다. 첫 검수에서 문구 148개를 반영했고, 후속 검수에서 표제어 12개와 기존 학습 기록 호환을 적용했다.
 
 - [항목별 원장](../naturalness_v2/W1_C1_final.csv)
 
 ## 무작위 재검수 10개
 
-실제 레벨에서 SHA-256 시드 `hs-w1-recheck-20261130-02|<level>|<id>`의 오름차순으로 골랐다. 연결되는 문장이 있으면 정답을 확인했다.
+실제 레벨에서 SHA-256 시드 `hs-w1-recheck-20261130-02|<level>|<id>`의 오름차순으로 골랐다. 연결되는 문장이 있으면 정답을 확인했다. 최종 문구에서 10개 모두 통과했다.
 
 ### 실적 (`vocab_c1_0268`) · 최종 문구 대조
 
@@ -68,7 +68,7 @@
 - DE Wenn die Pflege nach dem Fototermin endet, bleibt die Maßnahme wahrscheinlich reine Symbolik.
 - EN If maintenance stops after the photo op, the measure will probably turn out to be little more than a token gesture.
 
-## 수정분의 10% Jin 표본 (15개)
+## 첫 검수 수정분의 10% Jin 표본 (15개)
 
 SHA-256 시드 `hs-w1-jin-20261130|<level>|<id>`로 고른 변경 항목이다. 이전 문구 및 검토 사유는 항목별 원장에서 확인할 수 있다.
 
@@ -88,20 +88,13 @@ SHA-256 시드 `hs-w1-jin-20261130|<level>|<id>`로 고른 변경 항목이다. 
 - **속보 자제** (`vocab_c1_0090`) · 사실관계가 확인될 때까지는 속보 자제 원칙을 지키고 다음 확인 시각을 안내해야 합니다. / Solange die Fakten noch nicht bestätigt sind, müssen wir mit Eilmeldungen zurückhaltend sein und angeben, wann wir die Angaben erneut prüfen. / Until the facts are verified, we need to hold off on breaking news and say when we will check again.
 - **정착 역량** (`vocab_c1_0223`) · 지역 정착 역량을 평가하려면 일자리뿐 아니라 주거와 교육 여건까지 함께 살펴야 합니다. / local capacity to support settlement / Um die Aufnahmekapazität einer Region einzuschätzen, müssen neben Arbeitsplätzen auch die Wohn- und Bildungsmöglichkeiten betrachtet werden. / Assessing a region's capacity to support settlement means looking at housing and education as well as jobs.
 
-## 학습 키 또는 레벨 판단 대기
+## 표제어 호환 검수
 
-- `vocab_c1_0032` 잘못된 안심을 주다 · FLAG_LEXEME
-- `vocab_c1_0035` 상황을 계속 갱신하다 · FLAG_LEXEME
-- `vocab_c1_0069` 침묵의 동의 · FLAG_LEXEME
-- `vocab_c1_0071` 노동을 보이게 하다 · FLAG_LEXEME
-- `vocab_c1_0072` 공평을 설계하다 · FLAG_LEXEME
-- `vocab_c1_0087` 비전문가 설명 · FLAG_LEXEME
-- `vocab_c1_0097` 문항 유도 · FLAG_LEXEME
-- `vocab_c1_0116` 행동 문턱 · FLAG_LEXEME
-- `vocab_c1_0127` 대기 불이익 · FLAG_LEXEME
-- `vocab_c1_0134` 발언 할당 · FLAG_LEXEME
-- `vocab_c1_0162` 교육 갱신 · FLAG_LEXEME
-- `vocab_c1_0168` 지속 점검표 · FLAG_LEXEME
-- `vocab_c1_0169` 표본 · RELEVEL
-- `vocab_c1_0178` 검증 · RELEVEL
-- `vocab_c1_0191` 권고 · RELEVEL
+- [기존 학습 키와 새 표제어 원장](../naturalness_v2/W1_headword_continuity.csv)
+- [A1–C2 최종 무작위 검수 원장](../naturalness_v2/W1_final_random_recheck_20261130.csv)
+
+## 별도 레벨 재분류 제안
+
+- vocab_c1_0169 표본
+- vocab_c1_0178 검증
+- vocab_c1_0191 권고

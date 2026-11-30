@@ -1,0 +1,61 @@
+level,seed,id,headword,verdict,review_note,mirrored_cloze,mirrored_satz,reviewed_text_sha256
+A1,hs-w1-recheck-20261130-01,vocab_a1_0838,아,PASS,두 화자의 짧은 사과와 응답에 감탄사가 자연스럽다,cloze_a1_0772,satz_a1_0753,b565bf9bc750ce595a34b1b8558a03002667dc054edf86970fc50fff2b727cc4
+A1,hs-w1-recheck-20261130-01,vocab_a1_0648,유명,PASS,형용사 활용과 가수의 인지도가 세 언어에서 일치한다,cloze_a1_0582,satz_a1_0563,3a21c67a5810c79d881ab2212cb6d15c0b694175627ac14108a23f1b282f9282
+A1,hs-w1-recheck-20261130-01,vocab_a1_0694,아르바이트,PASS,편의점 아르바이트 상황과 두 번역이 일치한다,cloze_a1_0628,satz_a1_0609,18456d89673ad9189d0c2ba9291a789e428667367256038da04fd668dfc0b49a
+A1,hs-w1-recheck-20261130-01,vocab_a1_0167,잘 자요,PASS,수고를 인정한 뒤 잠자리 인사를 건넨다,,satz_a1_0293,ebac6ded09c0703a67aca5304a4dbd102afe3d557b016fae80bd60e0ab60ba81
+A1,hs-w1-recheck-20261130-01,vocab_a1_0451,내리다,PASS,하차 동작과 다음 역이라는 기준이 일치한다,cloze_a1_0385,satz_a1_0366,6e4bc668ff9d2bf7c345a25c5f222b5cf1840f8d79bce2e6ae57f1e38c1ebc30
+A1,hs-w1-recheck-20261130-01,vocab_a1_0466,케이크,PASS,오늘 케이크를 먹는 일상 표현을 전달한다,cloze_a1_0400,satz_a1_0381,ef8cbe5f8f7f8557f1ca3d89dc9f48caa480ad86f398af41ab3442735230a258
+A1,hs-w1-recheck-20261130-01,vocab_a1_0635,불,PASS,산에서 불이 난 뜻을 정확히 옮겼다,cloze_a1_0569,satz_a1_0550,664207e6b81758f3f07101e8b92a36124a7b495a9135a5b9fa9528f10ecb1db1
+A1,hs-w1-recheck-20261130-01,vocab_a1_0658,준비,PASS,명사 표제와 준비하다가 연결되고 여행을 준비하는 뜻이 일치한다,cloze_a1_0592,satz_a1_0573,40b71d54fb5d315b9963049e6dceb716180e6966775c361b145c5e8ba0b77b5b
+A1,hs-w1-recheck-20261130-01,vocab_a1_0721,들다,PASS,무거운 가방을 드는 뜻이 자연스럽다,cloze_a1_0655,satz_a1_0636,43258186d39aaad43311288b4a544320b50c28cbb0258cc71f6ce6bb504ebacb
+A1,hs-w1-recheck-20261130-01,vocab_a1_0544,프랑스,PASS,프랑스에 살고 싶다는 희망을 정확히 옮겼다,cloze_a1_0478,satz_a1_0459,aa656c59f70ec532a4b19205c9a9d4fa14ac90d760399d40075bf0974a7be71a
+A2,hs-w1-recheck-20261130-01,vocab_a2_0543,입학,PASS,초등학교 입학이라는 사건과 시점을 옮겼다,cloze_a2_0350,satz_a2_0535,bd5a07e08640d3dfcb7e53af8566479726bb5d33bbb3d23b025b4a3cd65c7e8c
+A2,hs-w1-recheck-20261130-01,vocab_a2_0624,청소년,PASS,도서관을 많이 이용하는 연령층을 가리킨다,cloze_a2_0431,satz_a2_0616,56e8715904cabf030bfd7d13e663bd71abe47867cc20eb6269039f3acd666ca5
+A2,hs-w1-recheck-20261130-01,vocab_a2_0625,교사,PASS,친구의 직업을 성별 가정 없이 옮겼다,cloze_a2_0432,satz_a2_0617,f24b4dcb1ecc84c0774b0b36a015b16bab40e3b305b215c2bedd7deac007ef17
+A2,hs-w1-recheck-20261130-01,vocab_a1_0373,승차,PASS,문이 열린 뒤 천천히 타라는 지시가 일치한다,cloze_a1_0261,satz_a1_0225,81c7c1ae0503983779028bd39eca2f7c731ea4c22f275c463739d50234c461ce
+A2,hs-w1-recheck-20261130-01,vocab_a2_0717,잘못하다,PASS,계산 실수와 초과 지불 액수를 정확히 옮겼다,cloze_a2_0524,satz_a2_0709,4ed6daa737a58fb61800f9b359985049cb8bf2a2ddf4503cf4fe6ffa5bf24a2e
+A2,hs-w1-recheck-20261130-01,vocab_a2_0246,교과서,PASS,교과서를 펼치는 지시와 페이지 번호가 일치한다,,satz_a2_0434,7b4a67e809e15bc8d6f6d574c9436f9ae38cfd06f3966e55b69957bcbab03c67
+A2,hs-w1-recheck-20261130-01,vocab_a2_0503,두껍다,PASS,코트의 두께와 따뜻함을 함께 전달한다,cloze_a2_0310,satz_a2_0495,2afdedeb0c93495d605835e2729113cf4d3d03592c12912334901cbeac90db8a
+A2,hs-w1-recheck-20261130-01,vocab_a1_0276,성묘,PASS,성묘 목적과 편한 신발을 신은 행동이 맞는다,cloze_a1_0164,satz_a1_0128,ea06905303b304341c253436b985fa6db92116923c24a0341c45be3fe9ba1a0b
+A2,hs-w1-recheck-20261130-01,vocab_a2_0207,화분,PASS,화분의 수와 창가 위치를 지켰다,,satz_a2_0398,816c7bdd261e06962a987b86ca06abc06bdd81c2c7026d32fea6e33acb960bd2
+A2,hs-w1-recheck-20261130-01,vocab_a2_0400,유산소,PASS,유산소 운동 후 호흡이 편해지는 뜻이 일치한다,cloze_a2_0207,satz_a2_0170,5680dc1b02a965779f76e09d5406ea12e72fd927349956c9eadfa781b52ccca6
+B1,hs-w1-recheck-20261130-01,vocab_b1_0445,재방문,PASS,부품 부족으로 다음 방문을 잡은 원인과 결과가 맞는다,cloze_b1_0257,satz_b1_0253,173e5ac4726306222d6f175d88cd047419a96118fede2f79d805aff3ca77f504
+B1,hs-w1-recheck-20261130-01,vocab_b1_0292,연봉 공개,PASS,정확한 연봉 대신 범위만 말한 의미가 맞는다,cloze_b1_0104,satz_b1_0100,eb60ddea799d102090be373166637711ab8c22bba1b784d1d8553fcaa032bde8
+B1,hs-w1-recheck-20261130-01,vocab_b1_0416,봉사 시간,PASS,이번 달 봉사 시간을 표에 적는 상황이 자연스럽다,cloze_b1_0228,satz_b1_0224,7eb06178765fa712649cbecb3a8474e50d0672188a318de660a7e2da3a848e45
+B1,hs-w1-recheck-20261130-01,vocab_b1_0324,이불 개다,PASS,이불을 개고 나와 칭찬받은 순서가 같다,cloze_b1_0136,satz_b1_0132,6e5b42b6b3721681d7fe77830ed842db8b23efb8d94eeec10c929d587ff0acad
+B1,hs-w1-recheck-20261130-01,vocab_b1_0237,순간,PASS,그 순간을 잊지 못한다는 의미가 맞는다,,satz_b1_0445,921294ba99582904e47c4d98ca160cdb3bfe579aed1aca94114f91609171a0c8
+B1,hs-w1-recheck-20261130-01,vocab_a1_0232,백화점 상품권,PASS,상품권의 편리함과 무심해 보일 수 있다는 뉘앙스가 맞는다,cloze_a1_0120,satz_a1_0084,c2dfb626ae3f870e52edc48176332eba33ae639dbcfe89c766ef06e011cf5196
+B1,hs-w1-recheck-20261130-01,vocab_b1_0187,외식,PASS,가족 외식을 위해 식당을 예약하는 상황이 자연스럽다,,satz_b1_0400,b51084f6f8682064d789722392dc0bf6243cc2875f6c6d0145c7e92dbaa64605
+B1,hs-w1-recheck-20261130-01,vocab_a1_0294,장난,PASS,발음을 장난스럽게 흉내 내고 함께 웃는 상황이 일치한다,cloze_a1_0182,satz_a1_0146,d3dc678babea9bce5e1263cfa37b0fc2050d933ec229d59faf052b9fc13687af
+B1,hs-w1-recheck-20261130-01,vocab_a1_0229,받아 주세요,PASS,작은 선물을 공손하게 받으라는 표현이 자연스럽다,cloze_a1_0117,satz_a1_0081,d696533b1b815307944eac85c5176065e2f6bfda5b56d9cbf12ce3eae28ee579
+B1,hs-w1-recheck-20261130-01,vocab_b1_0545,응급실,PASS,밤에 배가 아파 응급실에 갔다는 원인과 결과가 맞는다,cloze_b1_0347,satz_b1_0540,ba07c581a3da76df9912989275dd8966ab65634d7be87689342351d4936444ef
+B2,hs-w1-recheck-20261130-02,vocab_b2_0622,출처 목록,PASS,본문에 인용한 자료를 빠짐없이 목록에 실었다는 뜻이 맞는다,cloze_b2_0361,satz_b2_0347,5ea978de7058e8aafa80bbe747f1d89228f932c40945437de0b64c565ac8d075
+B2,hs-w1-recheck-20261130-02,vocab_b2_0440,장인어른 건강,PASS,장인어른 안부를 묻는 높임과 분위기 변화가 자연스럽다,cloze_b2_0179,satz_b2_0165,1f12fd2b836d796cdbc3279f981db91b05a273090b46726442383703ce94dbd6
+B2,hs-w1-recheck-20261130-02,vocab_b2_0305,무리해서 맞추다,PASS,모임마다 맞추느라 휴식 시간이 줄어드는 뜻을 전달한다,cloze_b2_0158,satz_b2_0142,fcdcda72ac671e8e67c54d5208b25af680cfc906b09f871314ca591175ec31e2
+B2,hs-w1-recheck-20261130-02,vocab_b2_0048,차별,PASS,채용 차별 검토와 집단별 결과 비교가 연결된다,,,d718e23491aa4411193de8c9fbdd5ecb6c18287ec94874a85c6381992eaf6392
+B2,hs-w1-recheck-20261130-02,vocab_b2_0308,답장을 재촉하지 않다,PASS,급한 경우 외에는 답장을 재촉하지 않는 조건이 맞는다,cloze_b2_0161,satz_b2_0145,8d53e481a6a639e38537521d4e3e2048fa35b17fac516148370fccec15282c80
+B2,hs-w1-recheck-20261130-02,vocab_b1_0405,구비 서류,PASS,필요 서류와 일부 온라인 제출이 정확히 대응한다,cloze_b1_0217,satz_b1_0213,770e806d567c73a0e017febbe537d7c3ac470bcd3925b48de2f8ea9e654ecaaa
+B2,hs-w1-recheck-20261130-02,vocab_b2_0157,위험,PASS,미표시 작업 구역에서 행인이 다칠 위험을 전달한다,,,4356386677ff61379cde9527e678ea6abb83921ec3a2e9e7b257bdb03c189e41
+B2,hs-w1-recheck-20261130-02,vocab_b2_0224,담당 부서,PASS,담당 부서 검토와 서면 답변 순서 및 격식이 맞는다,cloze_b2_0077,satz_b2_0061,c00c98a082eff32a7442ab6219105bb9836e795ae247cc58fe86e8c37bf3f77f
+B2,hs-w1-recheck-20261130-02,vocab_b2_0166,무조건,PASS,싼 업체를 무조건 선택할 필요가 없다는 범위가 맞는다,,,3c3fecebd077e1aaf6f8cec84532377c74dd05fd39752f86a8a93b92252bfa2b
+B2,hs-w1-recheck-20261130-02,vocab_b2_0576,핵심 조건,PASS,납품 기한의 우선순위와 협의 가능 항목이 구분된다,cloze_b2_0315,satz_b2_0301,144c04145115cf356649c0412612f53df43cad4a1a523ad84d5c7ad5ec3eaaf6
+C1,hs-w1-recheck-20261130-02,vocab_c1_0268,실적,PASS,시장 전망을 웃돈 실적과 발표 직후 주가 상승이 이어진다,cloze_c1_0278,satz_c1_0280,ad5da53184ee25b426b894fed2fa834fe2c01eaafe3c0e39e6859d4d8bf0bd83
+C1,hs-w1-recheck-20261130-02,vocab_c1_0060,자리를 재협상하다,PASS,가족 안의 위치 협상과 오래된 갈등을 맞닥뜨리는 관계가 맞는다,cloze_c1_0064,satz_c1_0066,bc620c16e6a3128614fa76c2ba070b3ef739f102a4cca048665356d7e07ab0d8
+C1,hs-w1-recheck-20261130-02,vocab_c1_0086,위험 등급,PASS,위험 등급 상향과 판단 기준을 모두 공개한다,cloze_c1_0090,satz_c1_0092,33322709a9e480cdcda5992e6bcff9b8cd1f1babb8332a2ff031c0b2de657bcf
+C1,hs-w1-recheck-20261130-02,vocab_c1_0241,여론,PASS,개편안 여론과 공개 토론에서의 발언 수위가 맞는다,cloze_c1_0251,satz_c1_0253,729eb6d33c098befa6e547b362e32e9eeb0077d0ebf0c2de636de2cbdea4d23b
+C1,hs-w1-recheck-20261130-02,vocab_c1_0224,제도 접근성,PASS,신청 자격이 있어도 안내가 접근을 어렵게 만든다,cloze_c1_0240,satz_c1_0242,81775d47f4da389ffa406ad832b7f19d7e4edb896683daa8b3db39e0dcaa1019
+C1,hs-w1-recheck-20261130-02,vocab_c1_0142,참여 피로,PASS,잦은 회의가 만드는 피로와 일정·안건 조정이 맞는다,cloze_c1_0146,satz_c1_0148,565c29c23a52f3ecf802fcbdd36e6cf3048741a23a754f323689e53b15c82dd2
+C1,hs-w1-recheck-20261130-02,vocab_c1_0007,불편을 감수하다,PASS,사용자 불편과 운영 절차 변경이 상황에 맞는다,cloze_c1_0007,satz_c1_0007,6613f303457261c52924114291e3996d3d280110efae46962fcb7f35e1a9b6f3
+C1,hs-w1-recheck-20261130-02,vocab_c1_0145,지역 여건,PASS,전국 평균 계획에서 놓칠 수 있는 지역 조건이 구체적이다,cloze_c1_0149,satz_c1_0151,bf14fa02cfc7a1d73cb52b6adf25cef3495772cc06950873bde273e3f23e4cd1
+C1,hs-w1-recheck-20261130-02,vocab_c1_0042,선택의 폭을 넓히다,PASS,배차 개선과 자가용 없는 이동 선택의 인과가 자연스럽다,cloze_c1_0042,satz_c1_0042,44a4d5f926dc9101bd56fc20eaed98f1da69110da45289f6152a3fb9f278e049
+C1,hs-w1-recheck-20261130-02,vocab_c1_0047,보여 주기식 대책에 그치다,PASS,촬영만 하고 관리가 멈치는 상황이 보여 주기식 대책을 설명한다,cloze_c1_0047,satz_c1_0047,37a8bbcf357709bf353c3c40385a1b1b2d37c22b1aeee756143de52b35c34fb3
+C2,hs-w1-recheck-20261130-02,vocab_c2_0242,호칭 관습,PASS,호칭 관습과 실제 의사결정 방식의 일치 여부만 묻도록 영어를 수정했다,cloze_c2_0252,satz_c2_0254,ce14a3882cf03abc593210a188c845b1f2a3ee0089fc7d9755db2d4bfd0d319c
+C2,hs-w1-recheck-20261130-02,vocab_c2_0224,대표성,PASS,대표성 평가에서 어떤 의견이 반영됐는지를 드러낸다,cloze_c2_0240,satz_c2_0242,87b070ca84a80c33fdb86538eb05dba8a99c89179eeea15eed3320778f97dc9b
+C2,hs-w1-recheck-20261130-02,vocab_c2_0106,복수 서사,PASS,복수의 서사와 승자 관점의 한계를 전달한다,cloze_c2_0110,satz_c2_0112,a17700670a2eca04ff534dbc0d2dadcc494178946497721765939200ba8f3ea3
+C2,hs-w1-recheck-20261130-02,vocab_c2_0163,피해 구제,PASS,보상과 결정 시정을 함께 구제 판단 기준으로 제시한다,cloze_c2_0167,satz_c2_0169,afa17e998d6085253ffd3a79dcfc4fa13a449e31e5e3ca8290f3d35c6071baba
+C2,hs-w1-recheck-20261130-02,vocab_c2_0070,이름을 되찾다,PASS,이름을 되찾아 독자의 인식이 바뀌는 서사가 맞는다,cloze_c2_0074,satz_c2_0076,4080cc5f3d30cc18ca7f40e56fbd5d9b4384dd59c826e5e21d627e3836a96c3f
+C2,hs-w1-recheck-20261130-02,vocab_c2_0044,시스템 탓으로 돌리다,PASS,시스템에 잘못을 돌리는 뜻과 부정 구문의 범위가 일치한다,cloze_c2_0044,satz_c2_0044,0653a1ceb881b6c10e828f8b543759dc803a8ce3c739a363152ff80ee0123e6c
+C2,hs-w1-recheck-20261130-02,vocab_c2_0217,담론 프레임,PASS,주거 문제를 개인 선택으로만 제시하는 프레임의 한계를 보여 준다,cloze_c2_0233,satz_c2_0235,82884b573d0aaa4277a4b938c1fa420994dfc6fd9d2d5de06f88ecea06716caf
+C2,hs-w1-recheck-20261130-02,vocab_c2_0194,각색,PASS,영화 각색에서 사건의 순서와 인물 동기가 바뀌는 뜻이 맞는다,cloze_c2_0198,satz_c2_0200,1a8ec681e31bfc413650e432604f74136b03eb3ac5f3a5c3f3f7b278275f6495
+C2,hs-w1-recheck-20261130-02,vocab_c2_0015,시점을 교차시키다,PASS,세 인물의 시점 교차와 그에 따른 오해의 드러남을 맞췄다,cloze_c2_0015,satz_c2_0015,1d0f98f8de9c4a31763a0e3cefd91737b714e364b66be11fc875c3cbec2269e2
+C2,hs-w1-recheck-20261130-02,vocab_c2_0195,미화,PASS,회고록의 미화가 갈등과 책임을 가릴 수 있음을 전달한다,cloze_c2_0199,satz_c2_0201,f24d9fbe35c0b5ba18ef5aa3bb4d5e0f3bf71d3df73d24545e75d38640f35881

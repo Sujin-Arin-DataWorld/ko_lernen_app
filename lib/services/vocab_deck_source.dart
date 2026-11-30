@@ -1,3 +1,4 @@
+import '../data/vocab_headword_aliases.dart';
 import '../models/book_page.dart';
 import '../models/vocab.dart';
 import 'custom_pack_corpus_resolver.dart';
@@ -23,7 +24,8 @@ class VocabDeckSource {
 
   String meaningFor(String korean, String languageCode) {
     for (final word in words) {
-      if (word.korean.trim() == korean) {
+      if (VocabHeadwordAliases.storageKey(word.korean.trim()) ==
+          VocabHeadwordAliases.storageKey(korean)) {
         return word.translationFor(languageCode);
       }
     }

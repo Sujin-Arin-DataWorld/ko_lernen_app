@@ -3328,14 +3328,14 @@
     {
       "id": "satz_b2_0104",
       "level": "b2",
-      "targetKo": "선택지가 너무 많으니 두 안의 장단점을 비교해서 의견을 좁혀 봐요.",
-      "promptDe": "Es gibt zu viele Möglichkeiten. Vergleichen wir die Vor- und Nachteile der beiden Vorschläge und grenzen die Auswahl ein.",
-      "promptEn": "There are too many options, so let's compare the two proposals and narrow down our choice.",
+      "targetKo": "양쪽 제안의 장단점을 비교하면서 서로의 의견 차이를 좁혀 봐요.",
+      "promptDe": "Vergleichen wir die Vor- und Nachteile beider Vorschläge und versuchen wir, uns anzunähern.",
+      "promptEn": "Let's weigh the pros and cons of both proposals and see if we can narrow our differences.",
       "distractors": [
         "세 번째 안을 바로",
         "결론부터 정하고"
       ],
-      "vocabKo": "의견을 좁히다"
+      "vocabKo": "의견 차이를 좁히다"
     },
     {
       "id": "satz_b2_0105",
@@ -3940,14 +3940,14 @@
     {
       "id": "satz_c2_0006",
       "level": "c2",
-      "targetKo": "핵심 조항의 해석 차이를 좁히지 못해 막판에 합의가 결렬되었습니다.",
-      "promptDe": "Weil sich die Auslegungsunterschiede bei der zentralen Klausel nicht ausräumen ließen, scheiterte die Einigung in letzter Minute.",
-      "promptEn": "The parties could not narrow their differences over a key clause, and the agreement collapsed at the last minute.",
+      "targetKo": "핵심 조항의 해석 차이를 좁히지 못해 막판에 협상이 결렬되었습니다.",
+      "promptDe": "Weil sich die Parteien über die Auslegung einer zentralen Klausel nicht verständigen konnten, scheiterten die Verhandlungen in letzter Minute.",
+      "promptEn": "The parties could not narrow their differences over the interpretation of a key clause, and negotiations broke down at the last minute.",
       "distractors": [
         "핵심 조항에 뜻을 모아",
         "해석 차이가 모두 해소돼"
       ],
-      "vocabKo": "합의가 결렬되다"
+      "vocabKo": "협상이 결렬되다"
     },
     {
       "id": "satz_c2_0007",
@@ -4048,14 +4048,14 @@
     {
       "id": "satz_c2_0015",
       "level": "c2",
-      "targetKo": "같은 하루를 세 인물의 시점으로 교차해 보여 주니 서로의 오해가 선명해집니다.",
-      "promptDe": "Derselbe Tag wird abwechselnd aus der Sicht dreier Figuren erzählt. Dadurch werden ihre Missverständnisse deutlich.",
-      "promptEn": "Showing the same day through three alternating perspectives makes their misunderstandings clear.",
+      "targetKo": "같은 하루를 그리면서 세 인물의 시점을 교차시키니 서로에 대한 오해가 선명해집니다.",
+      "promptDe": "Die Erzählung schildert denselben Tag abwechselnd aus der Sicht dreier Figuren. So wird deutlich, wie sie einander missverstehen.",
+      "promptEn": "By shifting among three characters' perspectives on the same day, the story makes it clear how they misunderstand one another.",
       "distractors": [
         "한 인물의 시점만 고정해서",
         "같은 장면을 모두 빼고"
       ],
-      "vocabKo": "시점을 교차하다"
+      "vocabKo": "시점을 교차시키다"
     },
     {
       "id": "satz_c2_0016",
@@ -4120,14 +4120,14 @@
     {
       "id": "satz_c2_0021",
       "level": "c2",
-      "targetKo": "처음에는 주인공에게 이입했지만 다른 인물의 기록을 읽고 판단이 흔들렸습니다.",
-      "promptDe": "Zunächst identifizierte ich mich mit der Hauptfigur. Nach den Aufzeichnungen einer anderen Figur geriet mein Urteil ins Wanken.",
-      "promptEn": "At first I identified with the main character, but another character's account unsettled my judgment.",
+      "targetKo": "처음에는 한 인물에게 이입했지만 다른 인물의 이야기도 읽고 나니 판단이 달라졌어요.",
+      "promptDe": "Anfangs habe ich mich mit einer Figur identifiziert. Nachdem ich auch die Geschichte einer anderen Figur gelesen hatte, änderte sich mein Urteil.",
+      "promptEn": "At first I identified with one character, but reading another character's account changed my judgment.",
       "distractors": [
         "다른 인물의 기록은 읽지 않고",
         "처음 판단이 끝까지 그대로여서"
       ],
-      "vocabKo": "인물에 이입하다"
+      "vocabKo": "인물에게 이입하다"
     },
     {
       "id": "satz_c2_0022",
@@ -4264,14 +4264,14 @@
     {
       "id": "satz_b2_0134",
       "level": "b2",
-      "targetKo": "이용 시간을 두고 계속 다투기보다 서로 한발씩 양보해서 해결했어요.",
+      "targetKo": "이용 시간을 두고 다투기보다 서로 한 발씩 양보해서 해결했어요.",
       "promptDe": "Statt weiter über die Nutzungszeit zu streiten, kamen beide Seiten einander entgegen und lösten das Problem.",
       "promptEn": "Rather than keep arguing over the schedule, both sides compromised and resolved it.",
       "distractors": [
         "자기 시간만 고집하며",
         "문제를 더 크게 만들려고"
       ],
-      "vocabKo": "서로 한발씩 양보하다"
+      "vocabKo": "서로 한 발씩 양보하다"
     },
     {
       "id": "satz_b2_0135",
@@ -4540,14 +4540,14 @@
     {
       "id": "satz_c1_0032",
       "level": "c1",
-      "targetKo": "자료가 부족한데도 괜찮다고 단정하면 사람들에게 잘못된 안심을 줄 수 있어요.",
+      "targetKo": "근거가 부족한데도 괜찮다고 단정하면 사람들에게 그릇된 안도감을 줄 수 있어요.",
       "promptDe": "Wenn man trotz dünner Daten behauptet, alles sei in Ordnung, kann das falsche Sicherheit vermitteln.",
       "promptEn": "Saying everything is fine when evidence is limited can give people false reassurance.",
       "distractors": [
         "근거가 없는데도 안전하다고 확언해",
         "불확실한 부분을 분명히 밝히고"
       ],
-      "vocabKo": "잘못된 안심을 주다"
+      "vocabKo": "그릇된 안도감을 주다"
     },
     {
       "id": "satz_c1_0033",
@@ -4576,14 +4576,14 @@
     {
       "id": "satz_c1_0035",
       "level": "c1",
-      "targetKo": "확정된 내용이 적더라도 바뀐 점을 중심으로 상황을 계속 갱신하겠습니다.",
-      "promptDe": "Auch wenn wenig feststeht, werden wir die Lage mit den jeweils neuen Änderungen fortlaufend aktualisieren.",
-      "promptEn": "Even if little is confirmed, we will keep updating the situation with what has changed.",
+      "targetKo": "확정된 내용이 적더라도 새로 확인한 사항을 반영해 상황 보고를 계속 갱신하겠습니다.",
+      "promptDe": "Auch wenn bisher wenig feststeht, werden wir den Lagebericht fortlaufend um neue bestätigte Informationen ergänzen.",
+      "promptEn": "Even though little has been confirmed so far, we will keep updating the situation report as new facts are verified.",
       "distractors": [
         "첫 공지 뒤에는 아무 말도 하지 않고",
         "변경 사항이 생겨도 이전 자료만"
       ],
-      "vocabKo": "상황을 계속 갱신하다"
+      "vocabKo": "상황 보고를 갱신하다"
     },
     {
       "id": "satz_c1_0036",
@@ -4972,14 +4972,14 @@
     {
       "id": "satz_c2_0044",
       "level": "c2",
-      "targetKo": "자동으로 나온 결과라는 말만으로 책임을 시스템 탓으로 돌릴 수는 없어요.",
-      "promptDe": "Die Aussage, das Ergebnis sei automatisch entstanden, reicht nicht aus, um die Verantwortung auf das System zu schieben.",
-      "promptEn": "Saying the result was automated is not enough to shift responsibility onto the system.",
+      "targetKo": "결과가 자동으로 나왔다는 이유만으로 잘못을 시스템 탓으로 돌릴 수는 없어요.",
+      "promptDe": "Dass ein Ergebnis automatisch zustande kam, reicht allein nicht aus, um dem System die Schuld für den Fehler zu geben.",
+      "promptEn": "The fact that an outcome was generated automatically is no reason on its own to blame the system for the error.",
       "distractors": [
         "사람이 승인한 과정은 숨기고",
         "오류가 나면 기계가 했다고만 말하며"
       ],
-      "vocabKo": "책임을 시스템 탓으로 돌리다"
+      "vocabKo": "시스템 탓으로 돌리다"
     },
     {
       "id": "satz_c2_0045",
@@ -6764,14 +6764,14 @@
     {
       "id": "satz_a2_0053",
       "level": "b2",
-      "targetKo": "어른인데 세뱃돈 사양을 두 번 하고 받았어요.",
-      "promptDe": "Als Erwachsene lehnte ich das Geld zweimal ab und nahm es dann.",
-      "promptEn": "As an adult I declined the New Year money twice, then accepted.",
+      "targetKo": "어른이라 세뱃돈을 두 번이나 사양했지만 계속 권하셔서 결국 받았어요.",
+      "promptDe": "Weil ich erwachsen bin, habe ich das Neujahrsgeld zweimal abgelehnt. Als es mir weiter angeboten wurde, habe ich es schließlich angenommen.",
+      "promptEn": "Since I'm an adult, I turned down the Lunar New Year gift money twice but accepted it after they insisted.",
       "distractors": [
         "기차가",
         "기차는"
       ],
-      "vocabKo": "세뱃돈 사양"
+      "vocabKo": "세뱃돈을 사양하다"
     },
     {
       "id": "satz_a2_0054",
@@ -8984,14 +8984,14 @@
     {
       "id": "satz_b2_0163",
       "level": "b2",
-      "targetKo": "명절 순환 방문 일정을 미리 정해 두니 양가와 조율하기 편해졌어요.",
-      "promptDe": "Seit wir den Wechsel der Feiertagsbesuche im Voraus planen, lassen sich die Termine mit beiden Familien leichter abstimmen.",
-      "promptEn": "Planning alternating holiday visits in advance made it easier to coordinate with both families.",
+      "targetKo": "명절에 양가를 번갈아 방문하기로 하니 일정을 조율하기 편해졌어요.",
+      "promptDe": "Seit wir beschlossen haben, die Familien an den Feiertagen abwechselnd zu besuchen, lassen sich die Termine leichter abstimmen.",
+      "promptEn": "Once we decided to alternate which family we visit for the holidays, scheduling got easier.",
       "distractors": [
         "눈치를",
         "늦게"
       ],
-      "vocabKo": "명절 순환"
+      "vocabKo": "명절에 번갈아 방문하다"
     },
     {
       "id": "satz_b2_0164",
@@ -9248,14 +9248,14 @@
     {
       "id": "satz_b2_0185",
       "level": "b2",
-      "targetKo": "관계 말을 빼면 문장이 갑자기 차갑게 들렸어요.",
-      "promptDe": "Ohne Beziehungswort klang der Satz plötzlich kalt.",
-      "promptEn": "Without the relationship word the sentence suddenly sounded cold.",
+      "targetKo": "가족 호칭을 빼고 이름만 부르니 말투가 갑자기 차갑게 들렸어요.",
+      "promptDe": "Als nur noch der Name fiel und die familiäre Anrede wegblieb, klang der Ton plötzlich kühl.",
+      "promptEn": "The tone suddenly sounded cold when the person used only the name and dropped the family form of address.",
       "distractors": [
         "밖에서만",
         "반복"
       ],
-      "vocabKo": "관계 말"
+      "vocabKo": "가족 호칭을 빼다"
     },
     {
       "id": "satz_b2_0186",
@@ -9272,14 +9272,14 @@
     {
       "id": "satz_b2_0187",
       "level": "b2",
-      "targetKo": "호칭 질문을 먼저 하니 긴장이 풀렸어요.",
-      "promptDe": "Als ich zuerst nach der passenden Anrede fragte, ließ die Anspannung nach.",
-      "promptEn": "Asking which form of address to use first eased the tension.",
+      "targetKo": "처음 뵌 분께 어떤 호칭을 쓰면 좋을지 여쭤봤어요.",
+      "promptDe": "Als wir uns zum ersten Mal begegneten, habe ich gleich gefragt, wie ich die Person anreden soll.",
+      "promptEn": "When we first met, I asked what I should call them.",
       "distractors": [
         "맞출",
         "맡으니"
       ],
-      "vocabKo": "호칭 질문"
+      "vocabKo": "호칭을 묻다"
     },
     {
       "id": "satz_b2_0188",
@@ -9296,14 +9296,14 @@
     {
       "id": "satz_b2_0189",
       "level": "b2",
-      "targetKo": "호칭 메모를 주머니에 넣고 화장실에서 봤어요.",
-      "promptDe": "Ich steckte meinen Spickzettel mit den Verwandtschaftsbezeichnungen ein und sah ihn mir auf der Toilette an.",
-      "promptEn": "I slipped my notes on family address terms into my pocket and checked them in the restroom.",
+      "targetKo": "가족 모임 전에 헷갈리는 호칭을 메모해서 메모지를 주머니에 넣어 뒀어요.",
+      "promptDe": "Vor dem Familientreffen habe ich mir die Anreden, bei denen ich unsicher war, notiert und den Zettel eingesteckt.",
+      "promptEn": "Before the family gathering, I wrote down the forms of address I wasn't sure about and tucked the note in my pocket.",
       "distractors": [
         "형제들이",
         "호칭은"
       ],
-      "vocabKo": "호칭 메모"
+      "vocabKo": "호칭을 메모하다"
     },
     {
       "id": "satz_b2_0190",
@@ -9320,14 +9320,14 @@
     {
       "id": "satz_b2_0191",
       "level": "b2",
-      "targetKo": "호칭을 미루고 성함만 쓰니 갈등이 없었어요.",
-      "promptDe": "Ich verschob die Anrede und benutzte zunächst nur den Namen; so vermied ich einen Konflikt.",
-      "promptEn": "I put off choosing a form of address and used only the name, which helped me avoid conflict.",
+      "targetKo": "호칭 정하기를 미루고 당분간 성함으로 부르기로 했어요.",
+      "promptDe": "Ich habe die Wahl der Anrede aufgeschoben und beschlossen, vorerst den Namen zu verwenden.",
+      "promptEn": "I put off choosing a form of address and decided to use their name for now.",
       "distractors": [
         "전에",
         "전에는"
       ],
-      "vocabKo": "호칭을 미루다"
+      "vocabKo": "호칭 정하기를 미루다"
     },
     {
       "id": "satz_b2_0192",
@@ -9476,26 +9476,26 @@
     {
       "id": "satz_b2_0204",
       "level": "b2",
-      "targetKo": "부모님께 용돈 드리는 봉투를 남편이 미리 준비했어요.",
-      "promptDe": "Mein Mann hatte die Umschläge mit den Geldgeschenken für unsere Eltern schon vorbereitet.",
-      "promptEn": "My husband had already prepared the envelopes with cash gifts for our parents.",
+      "targetKo": "부모님께 용돈을 드리려고 남편이 봉투를 미리 준비해 뒀어요.",
+      "promptDe": "Mein Mann hatte schon Umschläge vorbereitet, um unseren Eltern Geld zu schenken.",
+      "promptEn": "My husband got the envelopes ready ahead of time so we could give our parents some money.",
       "distractors": [
         "옆이",
         "예단은"
       ],
-      "vocabKo": "용돈 드리다"
+      "vocabKo": "용돈을 드리다"
     },
     {
       "id": "satz_b2_0205",
       "level": "b2",
-      "targetKo": "더치페이 오해가 나와서 제가 밥값을 먼저 냈어요.",
-      "promptDe": "Ein Missverständnis um Getrenntzahlen entstand, also zahlte ich zuerst.",
-      "promptEn": "A split-bill misunderstanding appeared, so I paid for the meal first.",
+      "targetKo": "더치페이를 하자는 말이 잘못 전달돼서 일단 제가 밥값을 냈어요.",
+      "promptDe": "Es gab ein Missverständnis darüber, ob wir getrennt zahlen wollten, also habe ich erst einmal die Rechnung übernommen.",
+      "promptEn": "There was a misunderstanding about splitting the check, so I went ahead and paid for the meal.",
       "distractors": [
         "건강을",
         "건드리지"
       ],
-      "vocabKo": "더치페이 오해"
+      "vocabKo": "더치페이"
     },
     {
       "id": "satz_b2_0206",
@@ -9572,14 +9572,14 @@
     {
       "id": "satz_b2_0212",
       "level": "b2",
-      "targetKo": "돈 농담이 날카로워서 웃지 않고 물로 넘겼어요.",
-      "promptDe": "Der Geldscherz war scharf, ich lachte nicht und trank Wasser.",
-      "promptEn": "The money joke was sharp, so I did not laugh and drank water.",
+      "targetKo": "돈 얘기를 농담처럼 꺼냈지만 불편해서 웃지 않고 화제를 돌렸어요.",
+      "promptDe": "Das Geld kam scherzhaft zur Sprache, doch mir war das unangenehm, also habe ich nicht gelacht und das Thema gewechselt.",
+      "promptEn": "Money came up as a joke, but I felt uncomfortable, so I didn't laugh and changed the subject.",
       "distractors": [
         "나온",
         "나와서"
       ],
-      "vocabKo": "돈 농담"
+      "vocabKo": "돈 얘기를 농담처럼 꺼내다"
     },
     {
       "id": "satz_b2_0213",
@@ -9620,26 +9620,26 @@
     {
       "id": "satz_b2_0216",
       "level": "b2",
-      "targetKo": "전 부침을 도우려다 기름이 손목에 튀었어요.",
-      "promptDe": "Beim Braten der Pfannengerichte spritzte Öl aufs Handgelenk.",
-      "promptEn": "While helping fry pancakes, oil splashed on my wrist.",
+      "targetKo": "명절에 전을 부치는 일을 돕다가 손목에 뜨거운 기름이 튀었어요.",
+      "promptDe": "Als ich beim Ausbacken der Jeon half, spritzte mir heißes Öl aufs Handgelenk.",
+      "promptEn": "Hot oil splashed onto my wrist while I was helping fry the holiday jeon.",
       "distractors": [
         "부담됐어요",
         "부담이"
       ],
-      "vocabKo": "전 부침"
+      "vocabKo": "전을 부치다"
     },
     {
       "id": "satz_b2_0217",
       "level": "b2",
-      "targetKo": "설거지 교대를 제안하니 이모가 놀라셨어요.",
-      "promptDe": "Einen Abwaschwechsel vorzuschlagen überraschte die Tante.",
-      "promptEn": "Suggesting a dish-washing rotation surprised aunt.",
+      "targetKo": "한 사람이 다 하지 않도록 설거지를 번갈아 하자고 제안했어요.",
+      "promptDe": "Ich habe vorgeschlagen, dass wir uns beim Abwasch abwechseln, damit nicht alles an einer Person hängen bleibt.",
+      "promptEn": "I suggested taking turns doing the dishes so one person wouldn't have to do them all.",
       "distractors": [
         "그려",
         "그리고"
       ],
-      "vocabKo": "설거지 교대"
+      "vocabKo": "설거지를 번갈아 하다"
     },
     {
       "id": "satz_b2_0218",
@@ -9680,14 +9680,14 @@
     {
       "id": "satz_b2_0221",
       "level": "b2",
-      "targetKo": "휴식 교대를 말하니 처음엔 어색했지만 효과가 있었어요.",
-      "promptDe": "Den Pausenwechsel anzusprechen war erst ungewohnt, wirkte dann.",
-      "promptEn": "Mentioning a rest rotation felt awkward at first, then worked.",
+      "targetKo": "준비할 일이 많아서 한 사람씩 번갈아 쉬기로 했어요.",
+      "promptDe": "Weil noch so viel vorzubereiten war, haben wir beschlossen, abwechselnd Pause zu machen.",
+      "promptEn": "There was still a lot to prepare, so we decided to take turns resting.",
       "distractors": [
         "농담",
         "농담으로"
       ],
-      "vocabKo": "휴식 교대"
+      "vocabKo": "번갈아 쉬다"
     },
     {
       "id": "satz_b2_0222",
@@ -9800,14 +9800,14 @@
     {
       "id": "satz_b2_0231",
       "level": "b2",
-      "targetKo": "부탁을 거절할 때 쓸 거절 문장을 미리 생각해 두었어요.",
-      "promptDe": "Ich habe mir vorher überlegt, mit welchen Worten ich die Bitte ablehnen könnte.",
-      "promptEn": "I thought in advance about how to phrase a refusal of the request.",
+      "targetKo": "부담스러운 부탁에 대비해 정중한 거절 표현을 미리 생각해 뒀어요.",
+      "promptDe": "Ich habe mir vorher eine höfliche Absage überlegt, falls ich um etwas gebeten werde, das ich nicht übernehmen kann.",
+      "promptEn": "I thought of a polite way to say no in case I was asked to take on too much.",
       "distractors": [
         "빈도를",
         "빠뜨릴"
       ],
-      "vocabKo": "거절 문장"
+      "vocabKo": "거절 표현"
     },
     {
       "id": "satz_b2_0232",
@@ -9836,14 +9836,14 @@
     {
       "id": "satz_b2_0234",
       "level": "b2",
-      "targetKo": "가족 기대를 전부 맞출 수는 없다고 둘이 먼저 합의했어요.",
-      "promptDe": "Wir haben zuerst gemeinsam beschlossen, dass wir nicht alle Erwartungen unserer Familien erfüllen können.",
-      "promptEn": "The two of us agreed up front that we can’t meet every expectation our families have of us.",
+      "targetKo": "가족의 기대를 모두 충족하기는 어렵다는 점에 우리 둘 다 동의했어요.",
+      "promptDe": "Wir waren uns beide einig, dass wir nicht alle Erwartungen unserer Familien erfüllen können.",
+      "promptEn": "We both agreed that we can't meet all our families' expectations.",
       "distractors": [
         "하기로",
         "하니"
       ],
-      "vocabKo": "가족 기대"
+      "vocabKo": "가족의 기대"
     },
     {
       "id": "satz_b2_0235",
@@ -9860,14 +9860,14 @@
     {
       "id": "satz_b2_0236",
       "level": "b2",
-      "targetKo": "같은 반복 요구에는 이유를 다시 설명하고 답을 바꾸지 않았어요.",
-      "promptDe": "Bei derselben wiederholten Forderung habe ich den Grund erneut erklärt und bin bei meiner Antwort geblieben.",
-      "promptEn": "When the same demand was repeated, I explained my reason again and kept my answer unchanged.",
+      "targetKo": "같은 요구가 반복됐지만 이유를 다시 설명하고 처음 답을 유지했어요.",
+      "promptDe": "Obwohl die Forderung wiederholt wurde, habe ich den Grund noch einmal erklärt und bin bei meiner ersten Antwort geblieben.",
+      "promptEn": "The demand came up again, but I restated my reason and stood by my original answer.",
       "distractors": [
         "넘겼어요",
         "넘기지"
       ],
-      "vocabKo": "반복 요구"
+      "vocabKo": "요구가 반복되다"
     },
     {
       "id": "satz_b2_0237",
@@ -9944,50 +9944,50 @@
     {
       "id": "satz_b2_0243",
       "level": "b2",
-      "targetKo": "호칭 공개는 집 안 말과 다르게 더 높였어요.",
-      "promptDe": "Außer Haus wählte ich eine förmlichere Anrede als zu Hause.",
-      "promptEn": "I used a more formal way of addressing them in public than I did at home.",
+      "targetKo": "집에서 쓰던 별명 대신 공식적인 자리의 호칭을 사용했어요.",
+      "promptDe": "Ich habe die für den offiziellen Anlass passende Anrede verwendet, ohne unseren Spitznamen von zu Hause zu benutzen.",
+      "promptEn": "I used the formal form of address instead of our nickname from home.",
       "distractors": [
         "음식",
         "음식을"
       ],
-      "vocabKo": "호칭 공개"
+      "vocabKo": "공식적인 자리의 호칭"
     },
     {
       "id": "satz_b2_0244",
       "level": "b2",
-      "targetKo": "모임 지각을 사과할 때 변명보다 감사를 먼저 했어요.",
-      "promptDe": "Als ich mich für meine Verspätung entschuldigte, bedankte ich mich zuerst, statt mich zu rechtfertigen.",
-      "promptEn": "When I apologized for being late to the gathering, I thanked them before explaining.",
+      "targetKo": "모임에 늦어서 사과하고 기다려 준 사람들에게 고맙다고 했어요.",
+      "promptDe": "Weil ich zu spät zum Treffen kam, entschuldigte ich mich und bedankte mich fürs Warten.",
+      "promptEn": "I apologized for arriving late and thanked everyone for waiting.",
       "distractors": [
         "노동이",
         "놀라셨어요"
       ],
-      "vocabKo": "모임 지각"
+      "vocabKo": "모임에 늦다"
     },
     {
       "id": "satz_b2_0245",
       "level": "b2",
-      "targetKo": "단체 인사는 큰 소리보다 고개가 중요했어요.",
-      "promptDe": "Beim Gruß an die Gruppe kam es mehr auf die Verbeugung als auf die Lautstärke an.",
-      "promptEn": "When greeting the group, the bow mattered more than how loudly I spoke.",
+      "targetKo": "여러 사람에게 한꺼번에 인사할 때는 가볍게 고개를 숙였어요.",
+      "promptDe": "Als ich alle auf einmal begrüßte, neigte ich leicht den Kopf.",
+      "promptEn": "I dipped my head slightly when greeting everyone at once.",
       "distractors": [
         "장부를",
         "장소를"
       ],
-      "vocabKo": "단체 인사"
+      "vocabKo": "여러 사람에게 인사하다"
     },
     {
       "id": "satz_b2_0246",
       "level": "b2",
-      "targetKo": "자리 양보를 하자 삼촌이 괜찮다고 손짓하셨어요.",
+      "targetKo": "삼촌에게 자리를 양보하려 했는데 손을 내저으며 괜찮다고 하셨어요.",
       "promptDe": "Als ich meinem Onkel meinen Platz anbot, winkte er ab und sagte, es sei schon in Ordnung.",
-      "promptEn": "When I offered my uncle my seat, he waved me off and said he was fine.",
+      "promptEn": "I offered my uncle my seat, but he waved me off and said he was fine.",
       "distractors": [
         "남기려고",
         "남자는"
       ],
-      "vocabKo": "자리 양보"
+      "vocabKo": "자리를 양보하다"
     },
     {
       "id": "satz_b2_0247",
@@ -10004,14 +10004,14 @@
     {
       "id": "satz_b2_0248",
       "level": "b2",
-      "targetKo": "커플 호칭을 밖에서 낮추지 않기로 했어요.",
-      "promptDe": "Wir haben vereinbart, uns auch in der Öffentlichkeit weiterhin respektvoll anzureden.",
-      "promptEn": "We agreed to keep using respectful forms of address with each other in public.",
+      "targetKo": "연인끼리 쓰는 호칭은 둘만 있을 때 쓰기로 했어요.",
+      "promptDe": "Wir haben vereinbart, unsere Kosenamen nur zu verwenden, wenn wir unter uns sind.",
+      "promptEn": "We agreed to use our pet names only when we're alone together.",
       "distractors": [
         "악수",
         "안건을"
       ],
-      "vocabKo": "커플 호칭"
+      "vocabKo": "연인끼리 쓰는 호칭"
     },
     {
       "id": "satz_b2_0249",
@@ -10040,14 +10040,14 @@
     {
       "id": "satz_b2_0251",
       "level": "b2",
-      "targetKo": "밖에서 예의를 지키니 집 안 실수는 잊히는 편이었어요.",
-      "promptDe": "Wenn ich mich draußen an die Etikette hielt, sah man mir kleinere Fehler zu Hause eher nach.",
-      "promptEn": "When I kept good manners in public, people were more likely to overlook my small mistakes at home.",
+      "targetKo": "밖에서 예의를 지킬 때는 가족끼리 있을 때와 다른 행동이 필요할 수 있어요.",
+      "promptDe": "Die Umgangsformen in der Öffentlichkeit können sich von denen im Familienkreis unterscheiden.",
+      "promptEn": "What's considered polite in public can differ from how we behave around family.",
       "distractors": [
         "제안하니",
         "조상님께"
       ],
-      "vocabKo": "밖에서 예의를"
+      "vocabKo": "밖에서 예의를 지키다"
     },
     {
       "id": "satz_c1_0055",
@@ -10292,14 +10292,14 @@
     {
       "id": "satz_c1_0075",
       "level": "c1",
-      "targetKo": "가족회의에서는 침묵의 동의를 당연하게 여기지 말고 각자의 의사를 직접 확인해야 한다.",
+      "targetKo": "가족회의에서 침묵을 동의로 받아들이기 전에 각자의 의사를 직접 확인해야 한다.",
       "promptDe": "In Familiengesprächen sollte Schweigen nicht selbstverständlich als Zustimmung gelten; die Beteiligten sollten ausdrücklich nach ihrer Meinung gefragt werden.",
       "promptEn": "In family discussions, silence should not automatically be taken as agreement; everyone's wishes should be checked explicitly.",
       "distractors": [
         "사람이라고",
         "사진이"
       ],
-      "vocabKo": "침묵의 동의"
+      "vocabKo": "침묵을 동의로 받아들이다"
     },
     {
       "id": "satz_c1_0076",
@@ -10316,26 +10316,26 @@
     {
       "id": "satz_c1_0077",
       "level": "c1",
-      "targetKo": "집안일에 든 시간을 기록하면 그동안 당연하게 여겼던 노동을 보이게 할 수 있다.",
+      "targetKo": "집안일에 든 시간을 기록하면 그동안 당연하게 여겼던 보이지 않는 노동을 드러낼 수 있다.",
       "promptDe": "Wer die für Hausarbeit aufgewendete Zeit erfasst, kann Arbeit sichtbar machen, die bisher als selbstverständlich galt.",
       "promptEn": "Recording time spent on housework can make visible the labor previously taken for granted.",
       "distractors": [
         "타고",
         "타자화가"
       ],
-      "vocabKo": "노동을 보이게 하다"
+      "vocabKo": "보이지 않는 노동을 드러내다"
     },
     {
       "id": "satz_c1_0078",
       "level": "c1",
-      "targetKo": "가족 행사에서 공평을 설계하려면 준비부터 정리까지 필요한 일을 함께 살펴야 한다.",
-      "promptDe": "Um eine Familienfeier fair zu organisieren, sollten alle Aufgaben von der Vorbereitung bis zum Aufräumen gemeinsam betrachtet werden.",
-      "promptEn": "Planning a family event fairly means considering all the work involved, from preparation to cleanup.",
+      "targetKo": "가족 행사에 필요한 일을 공평하게 나누려면 준비부터 정리까지 숨은 수고도 살펴야 한다.",
+      "promptDe": "Um die Aufgaben bei einer Familienfeier gerecht aufzuteilen, sollte man auch den oft übersehenen Aufwand von der Vorbereitung bis zum Aufräumen berücksichtigen.",
+      "promptEn": "To divide the work for a family celebration fairly, consider the often overlooked effort from preparation through cleanup.",
       "distractors": [
         "상을",
         "서사에"
       ],
-      "vocabKo": "공평을 설계하다"
+      "vocabKo": "일을 공평하게 나누다"
     },
     {
       "id": "satz_c2_0055",
@@ -10388,14 +10388,14 @@
     {
       "id": "satz_c2_0059",
       "level": "c2",
-      "targetKo": "소설은 가족 앞에서 순응 연출을 하던 인물이 혼자 있을 때 드러내는 불만을 대비시킨다.",
-      "promptDe": "Der Roman stellt die inszenierte Fügsamkeit der Figur vor ihrer Familie ihrer Unzufriedenheit im privaten Moment gegenüber.",
-      "promptEn": "The novel contrasts a character's performance of compliance before the family with the resentment they reveal in private.",
+      "targetKo": "소설은 인물이 가족 앞에서 순응을 연출하는 모습과 혼자 있을 때 드러내는 불만을 대비시킨다.",
+      "promptDe": "Der Roman stellt die Fügsamkeit, die die Figur vor ihrer Familie zur Schau stellt, der Unzufriedenheit gegenüber, die sie zeigt, sobald sie allein ist.",
+      "promptEn": "The novel contrasts the character's show of compliance in front of their family with the dissatisfaction they show when alone.",
       "distractors": [
         "체면",
         "체면이"
       ],
-      "vocabKo": "순응 연출"
+      "vocabKo": "순응을 연출하다"
     },
     {
       "id": "satz_c2_0060",
@@ -14132,14 +14132,14 @@
     {
       "id": "satz_b2_0256",
       "level": "b2",
-      "targetKo": "역량 기술을 할 때는 '꼼꼼하다'는 말보다 실제로 문제를 해결한 사례를 제시했어요.",
-      "promptDe": "Bei der Beschreibung meiner Kompetenzen habe ich ein konkretes Beispiel für eine Problemlösung genannt, statt mich nur als „sorgfältig“ zu bezeichnen.",
-      "promptEn": "When describing my skills, I gave a concrete example of solving a problem rather than just saying I was thorough.",
+      "targetKo": "역량을 기술할 때는 추상적인 표현 대신 문제를 해결한 사례를 제시했어요.",
+      "promptDe": "Bei der Beschreibung meiner Kompetenzen habe ich anhand eines konkreten Beispiels gezeigt, wie ich ein Problem gelöst habe.",
+      "promptEn": "Instead of speaking in general terms about my skills, I gave an example of how I'd solved a problem.",
       "distractors": [
         "성과 면담",
         "목표 대비"
       ],
-      "vocabKo": "역량 기술"
+      "vocabKo": "역량을 기술하다"
     },
     {
       "id": "satz_b2_0257",
@@ -14180,14 +14180,14 @@
     {
       "id": "satz_b2_0260",
       "level": "b2",
-      "targetKo": "강점 서술에는 제 역할이 팀의 결과에 어떻게 기여했는지 포함했어요.",
-      "promptDe": "Bei der Darstellung meiner Stärken habe ich erläutert, wie meine Rolle zum Teamergebnis beigetragen hat.",
-      "promptEn": "In describing my strengths, I included how my role contributed to the team's results.",
+      "targetKo": "제 강점을 설명하면서 팀의 성과에 제가 어떤 기여를 했는지도 적었어요.",
+      "promptDe": "Bei der Beschreibung meiner Stärken habe ich auch erläutert, was ich zum Erfolg des Teams beigetragen habe.",
+      "promptEn": "When describing my strengths, I explained how I'd contributed to the team's results.",
       "distractors": [
         "성과 면담",
         "목표 대비"
       ],
-      "vocabKo": "강점 서술"
+      "vocabKo": "강점을 설명하다"
     },
     {
       "id": "satz_b2_0261",
@@ -14372,14 +14372,14 @@
     {
       "id": "satz_b2_0276",
       "level": "b2",
-      "targetKo": "기사의 원문 대조를 통해 인용한 수치가 정확한지 확인했다.",
-      "promptDe": "Durch einen Abgleich mit der Originalquelle wurde geprüft, ob die im Artikel zitierten Zahlen korrekt waren.",
-      "promptEn": "The figures quoted in the article were checked for accuracy against the original source.",
+      "targetKo": "인용된 수치가 정확한지 확인하려고 기사 내용과 원문을 대조했다.",
+      "promptDe": "Um die zitierten Zahlen zu überprüfen, wurde der Artikel mit der Originalquelle abgeglichen.",
+      "promptEn": "The article was checked against the original source to verify the quoted figures.",
       "distractors": [
         "선택 편집",
         "후원 표시"
       ],
-      "vocabKo": "원문 대조"
+      "vocabKo": "원문과 대조하다"
     },
     {
       "id": "satz_b2_0277",
@@ -14492,26 +14492,26 @@
     {
       "id": "satz_b2_0286",
       "level": "b2",
-      "targetKo": "출처 계층을 구분한 뒤 요약 기사에서 원래 연구 보고서로 거슬러 올라갔다.",
-      "promptDe": "Nach der Unterscheidung der Quellenebenen wurde vom zusammenfassenden Artikel zum ursprünglichen Forschungsbericht zurückverfolgt.",
-      "promptEn": "After distinguishing the source levels, the information was traced from the summary article back to the original research report.",
+      "targetKo": "요약 기사가 인용한 자료를 추적해 원래 연구 보고서를 찾아냈다.",
+      "promptDe": "Über die Quellenangaben des zusammenfassenden Artikels ließ sich der ursprüngliche Forschungsbericht finden.",
+      "promptEn": "Following the sources cited in the summary article led back to the original research report.",
       "distractors": [
         "원문 대조",
         "선택 편집"
       ],
-      "vocabKo": "출처 계층"
+      "vocabKo": "인용 자료를 추적하다"
     },
     {
       "id": "satz_b2_0287",
       "level": "b2",
-      "targetKo": "확인되지 않은 소식은 공유 보류를 원칙으로 삼았다.",
-      "promptDe": "Für unbestätigte Nachrichten galt der Grundsatz, sie vorerst nicht weiterzugeben.",
-      "promptEn": "The policy was to hold off on sharing unverified news.",
+      "targetKo": "출처가 분명하지 않은 소식은 확인을 마칠 때까지 공유를 보류한다.",
+      "promptDe": "Nachrichten mit unklarer Herkunft werden erst weitergegeben, wenn sie überprüft worden sind.",
+      "promptEn": "We hold off on sharing news from an unclear source until we've verified it.",
       "distractors": [
         "원문 대조",
         "선택 편집"
       ],
-      "vocabKo": "공유 보류"
+      "vocabKo": "공유를 보류하다"
     },
     {
       "id": "satz_b2_0288",
@@ -14552,14 +14552,14 @@
     {
       "id": "satz_b2_0291",
       "level": "b2",
-      "targetKo": "회의 기록문 초안을 이틀 안에 검토해요.",
-      "promptDe": "Den Entwurf des Sitzungsprotokolls prüfe ich innerhalb von zwei Tagen.",
-      "promptEn": "I review the minutes draft within two days.",
+      "targetKo": "빠진 안건이 없는지 회의록 초안을 이틀 안에 검토해요.",
+      "promptDe": "Ich prüfe den Entwurf des Protokolls innerhalb von zwei Tagen auf fehlende Punkte.",
+      "promptEn": "I review the draft minutes within two days to check for missing agenda items.",
       "distractors": [
         "주민 의견",
         "안건 순서"
       ],
-      "vocabKo": "회의 기록문"
+      "vocabKo": "회의록 초안"
     },
     {
       "id": "satz_b2_0292",
@@ -14684,26 +14684,26 @@
     {
       "id": "satz_b2_0302",
       "level": "b2",
-      "targetKo": "거절만 하지 말고 대안 제시를 한 줄 붙어요.",
-      "promptDe": "Statt nur abzulehnen, hänge ich einen Gegenvorschlag an.",
-      "promptEn": "Instead of only refusing, I add one line of counter-offer.",
+      "targetKo": "상대의 제안을 그대로 받기 어려울 때는 이유와 함께 대안을 제시해요.",
+      "promptDe": "Wenn ich einen Vorschlag nicht so annehmen kann, erkläre ich warum und schlage eine Alternative vor.",
+      "promptEn": "When I can't accept a proposal as it stands, I explain why and offer an alternative.",
       "distractors": [
         "양보 범위",
         "핵심 조건"
       ],
-      "vocabKo": "대안 제시"
+      "vocabKo": "대안을 제시하다"
     },
     {
       "id": "satz_b2_0303",
       "level": "b2",
-      "targetKo": "협상 도중 침묵 구간을 두어 상대가 제안 내용을 검토할 시간을 주었어요.",
-      "promptDe": "Während der Verhandlung habe ich eine Pause gelassen, damit die andere Seite den Vorschlag prüfen konnte.",
-      "promptEn": "During the negotiation, I allowed a silent pause to give the other side time to consider the proposal.",
+      "targetKo": "상대가 제안을 검토할 수 있도록 협상 도중 잠시 침묵이 흘렀어요.",
+      "promptDe": "Während der Verhandlung wurde es kurz still, damit die andere Seite den Vorschlag in Ruhe prüfen konnte.",
+      "promptEn": "The negotiation went quiet for a moment so the other side could consider the proposal.",
       "distractors": [
         "양보 범위",
         "핵심 조건"
       ],
-      "vocabKo": "침묵 구간"
+      "vocabKo": "침묵이 흐르다"
     },
     {
       "id": "satz_b2_0304",
@@ -14744,14 +14744,14 @@
     {
       "id": "satz_b2_0307",
       "level": "b2",
-      "targetKo": "이해 확인을 위해 상대의 제안을 제 말로 요약했어요.",
-      "promptDe": "Um sicherzugehen, dass ich alles verstanden hatte, habe ich den Vorschlag der anderen Seite mit eigenen Worten zusammengefasst.",
-      "promptEn": "To check my understanding, I summarized the other side's proposal in my own words.",
+      "targetKo": "상대의 제안을 제대로 이해했는지 확인하려고 제 말로 요약했어요.",
+      "promptDe": "Ich habe den Vorschlag mit eigenen Worten zusammengefasst, um sicherzugehen, dass ich ihn richtig verstanden habe.",
+      "promptEn": "I summed up their proposal in my own words to make sure I'd understood it correctly.",
       "distractors": [
         "양보 범위",
         "핵심 조건"
       ],
-      "vocabKo": "이해 확인"
+      "vocabKo": "제대로 이해했는지 확인하다"
     },
     {
       "id": "satz_b2_0308",
@@ -14792,14 +14792,14 @@
     {
       "id": "satz_b2_0311",
       "level": "b2",
-      "targetKo": "합의 문장을 함께 확인한 뒤 회의 기록에 남겼어요.",
-      "promptDe": "Nach der gemeinsamen Prüfung der vereinbarten Formulierung haben wir sie im Sitzungsprotokoll festgehalten.",
-      "promptEn": "After checking the agreed wording together, we recorded it in the meeting minutes.",
+      "targetKo": "합의한 문구를 양측이 함께 확인한 뒤 회의록에 남겼어요.",
+      "promptDe": "Beide Seiten prüften den vereinbarten Wortlaut gemeinsam und hielten ihn dann im Sitzungsprotokoll fest.",
+      "promptEn": "Both sides checked the agreed wording together and then recorded it in the minutes.",
       "distractors": [
         "양보 범위",
         "핵심 조건"
       ],
-      "vocabKo": "합의 문장"
+      "vocabKo": "합의한 문구"
     },
     {
       "id": "satz_b2_0312",
@@ -14828,26 +14828,26 @@
     {
       "id": "satz_b2_0314",
       "level": "b2",
-      "targetKo": "가정 명시가 없으면 예상 수치를 확정된 사실로 오해할 수 있다.",
-      "promptDe": "Ohne ausdrücklich genannte Annahmen können Prognosewerte mit gesicherten Fakten verwechselt werden.",
-      "promptEn": "Without explicit assumptions, projected figures may be mistaken for established facts.",
+      "targetKo": "가정을 명시하지 않으면 예상 수치를 확정된 사실로 오해할 수 있다.",
+      "promptDe": "Ohne klare Angaben zu den Annahmen können Schätzwerte mit gesicherten Fakten verwechselt werden.",
+      "promptEn": "If you don't state your assumptions, people may mistake projected figures for established facts.",
       "distractors": [
         "한 장 요약",
         "선택지 비교"
       ],
-      "vocabKo": "가정 명시"
+      "vocabKo": "가정을 명시하다"
     },
     {
       "id": "satz_b2_0315",
       "level": "b2",
-      "targetKo": "보고서는 정책의 영향 집단을 구분하고 각 집단의 편익과 부담을 비교했다.",
-      "promptDe": "Der Bericht unterschied die von der Maßnahme betroffenen Gruppen und verglich ihren jeweiligen Nutzen und ihre Belastungen.",
-      "promptEn": "The report identified the groups affected by the policy and compared the benefits and burdens for each.",
+      "targetKo": "보고서는 정책의 영향을 받는 집단을 나누고 각각의 편익과 부담을 비교했다.",
+      "promptDe": "Der Bericht unterschied zwischen den von der Maßnahme betroffenen Gruppen und verglich Nutzen und Belastungen für jede Gruppe.",
+      "promptEn": "The report identified which groups the policy would affect and compared the benefits and burdens for each.",
       "distractors": [
         "한 장 요약",
         "선택지 비교"
       ],
-      "vocabKo": "영향 집단"
+      "vocabKo": "영향을 받는 집단"
     },
     {
       "id": "satz_b2_0316",
@@ -14864,14 +14864,14 @@
     {
       "id": "satz_b2_0317",
       "level": "b2",
-      "targetKo": "반대 시나리오에서는 예상보다 참여율이 낮을 경우의 대응 방안을 검토했다.",
-      "promptDe": "Im Gegenszenario wurde untersucht, wie auf eine niedrigere Beteiligung als erwartet reagiert werden könnte.",
-      "promptEn": "The counter-scenario examined how to respond if participation was lower than expected.",
+      "targetKo": "예상보다 참여율이 낮은 시나리오에 대비해 별도의 대응 방안을 마련했다.",
+      "promptDe": "Für den Fall, dass die Beteiligung niedriger ausfällt als erwartet, wurde ein eigener Plan erarbeitet.",
+      "promptEn": "A separate response plan was prepared in case participation was lower than expected.",
       "distractors": [
         "한 장 요약",
         "선택지 비교"
       ],
-      "vocabKo": "반대 시나리오"
+      "vocabKo": "시나리오에 대비하다"
     },
     {
       "id": "satz_b2_0318",
@@ -14888,14 +14888,14 @@
     {
       "id": "satz_b2_0319",
       "level": "b2",
-      "targetKo": "권고 문장에는 제안한 조치와 그 조치가 필요한 조건을 함께 적었다.",
-      "promptDe": "Die Empfehlung nannte sowohl die vorgeschlagene Maßnahme als auch die Bedingungen, unter denen sie nötig ist.",
-      "promptEn": "The recommendation stated both the proposed action and the conditions under which it was needed.",
+      "targetKo": "권고안에는 필요한 조치와 그 조치를 취할 조건을 함께 명시했다.",
+      "promptDe": "In der Empfehlung wurden sowohl die Maßnahme als auch die Bedingungen für ihre Umsetzung genannt.",
+      "promptEn": "The recommendation specified the action and the conditions for taking it.",
       "distractors": [
         "한 장 요약",
         "선택지 비교"
       ],
-      "vocabKo": "권고 문장"
+      "vocabKo": "권고안"
     },
     {
       "id": "satz_b2_0320",
@@ -14996,38 +14996,38 @@
     {
       "id": "satz_b2_0328",
       "level": "b2",
-      "targetKo": "같은 고장의 재발 기록을 모아 추가 점검을 요청했어요.",
-      "promptDe": "Ich habe die Aufzeichnungen über wiederholte gleiche Störungen zusammengestellt und um eine weitere Prüfung gebeten.",
-      "promptEn": "I gathered records of the recurring fault and requested an additional inspection.",
+      "targetKo": "고장이 재발한 시점을 기록한 자료를 모아 추가 점검을 요청했어요.",
+      "promptDe": "Ich habe die Aufzeichnungen darüber gesammelt, wann die Störung erneut aufgetreten war, und um eine weitere Prüfung gebeten.",
+      "promptEn": "I gathered records of when the fault had recurred and requested another inspection.",
       "distractors": [
         "상위 담당",
         "사건 번호"
       ],
-      "vocabKo": "재발 기록"
+      "vocabKo": "재발한 시점을 기록하다"
     },
     {
       "id": "satz_b2_0329",
       "level": "b2",
-      "targetKo": "감정 분리가 필요해 잠시 쉬고 나서 사실관계를 정리했어요.",
-      "promptDe": "Um Gefühle und Sachverhalt zu trennen, habe ich eine kurze Pause gemacht und danach die Fakten geordnet.",
-      "promptEn": "I took a short break to separate my feelings from the issue, then organized the facts.",
+      "targetKo": "감정과 사실을 분리하려고 잠시 쉬었다가 무슨 일이 있었는지 정리했어요.",
+      "promptDe": "Um Gefühle und Fakten auseinanderzuhalten, habe ich eine kurze Pause gemacht und dann festgehalten, was passiert war.",
+      "promptEn": "I took a short break to separate my feelings from the facts, then wrote down what had happened.",
       "distractors": [
         "상위 담당",
         "사건 번호"
       ],
-      "vocabKo": "감정 분리"
+      "vocabKo": "감정과 사실을 분리하다"
     },
     {
       "id": "satz_b2_0330",
       "level": "b2",
-      "targetKo": "공식 상담이 지연되자 이용할 수 있는 다른 우회 채널이 있는지 물었어요.",
-      "promptDe": "Als sich die reguläre Beratung verzögerte, habe ich nach einem anderen verfügbaren Kontaktweg gefragt.",
-      "promptEn": "When the regular support process was delayed, I asked whether another contact channel was available.",
+      "targetKo": "공식 상담이 지연돼 다른 연락 경로가 있는지 물어봤어요.",
+      "promptDe": "Als sich die reguläre Beratung verzögerte, habe ich nach einem anderen Kontaktweg gefragt.",
+      "promptEn": "When regular support was delayed, I asked if there was another way to get in touch.",
       "distractors": [
         "상위 담당",
         "사건 번호"
       ],
-      "vocabKo": "우회 채널"
+      "vocabKo": "다른 연락 경로"
     },
     {
       "id": "satz_b2_0331",
@@ -15116,26 +15116,26 @@
     {
       "id": "satz_b2_0338",
       "level": "b2",
-      "targetKo": "보고서의 한계 문장에는 조사 대상과 결과의 적용 범위를 명시했다.",
-      "promptDe": "Die Passage zu den Grenzen des Berichts benannte die untersuchte Gruppe und den Geltungsbereich der Ergebnisse.",
-      "promptEn": "The report's statement of limitations specified the population studied and the scope of the findings.",
+      "targetKo": "보고서에서는 조사 대상과 결과를 적용할 범위를 밝히고 연구의 한계를 설명했다.",
+      "promptDe": "Der Bericht legte dar, wer untersucht wurde und für wen die Ergebnisse gelten, und erläuterte die Grenzen der Studie.",
+      "promptEn": "The report explained the study's limitations by identifying who was studied and how widely the findings apply.",
       "distractors": [
         "연구 질문",
         "표본 크기"
       ],
-      "vocabKo": "한계 문장"
+      "vocabKo": "연구의 한계를 설명하다"
     },
     {
       "id": "satz_b2_0339",
       "level": "b2",
-      "targetKo": "여러 자료의 교차 확인을 통해 인용한 수치가 같은 기준으로 산출되었는지 살폈다.",
-      "promptDe": "Durch den Abgleich mehrerer Quellen wurde geprüft, ob die zitierten Zahlen nach denselben Kriterien berechnet wurden.",
-      "promptEn": "Cross-checking several sources helped establish whether the quoted figures were calculated using the same criteria.",
+      "targetKo": "인용한 수치가 같은 기준으로 산출됐는지 여러 자료를 대조했다.",
+      "promptDe": "Ich habe mehrere Quellen abgeglichen, um zu prüfen, ob die zitierten Zahlen nach denselben Kriterien berechnet wurden.",
+      "promptEn": "I cross-checked several sources to see whether the cited figures were calculated using the same criteria.",
       "distractors": [
         "연구 질문",
         "표본 크기"
       ],
-      "vocabKo": "교차 확인"
+      "vocabKo": "여러 자료를 대조하다"
     },
     {
       "id": "satz_b2_0340",
@@ -15164,38 +15164,38 @@
     {
       "id": "satz_b2_0342",
       "level": "b2",
-      "targetKo": "연구 결과의 강도에 맞추어 '보인다'와 '확인되었다'를 구분해 썼다.",
-      "promptDe": "Je nach Aussagekraft der Ergebnisse wurde zwischen „scheint“ und „wurde bestätigt“ unterschieden.",
-      "promptEn": "“Appears” and “was confirmed” were used according to the strength of the findings.",
+      "targetKo": "연구 결과가 뒷받침하는 범위 안에서 신중하게 결론을 내렸다.",
+      "promptDe": "Bei den Schlussfolgerungen blieb man vorsichtig und ging nicht über das hinaus, was die Ergebnisse stützen.",
+      "promptEn": "We drew cautious conclusions and stayed within what the research findings could support.",
       "distractors": [
         "연구 질문",
         "표본 크기"
       ],
-      "vocabKo": "결과의 강도"
+      "vocabKo": "결론을 신중하게 내리다"
     },
     {
       "id": "satz_b2_0343",
       "level": "b2",
-      "targetKo": "도표 읽기에서는 축의 단위와 비교 기간을 먼저 확인해야 한다.",
-      "promptDe": "Beim Lesen eines Diagramms sollten zuerst die Einheiten der Achsen und der Vergleichszeitraum geprüft werden.",
-      "promptEn": "Reading a chart should begin with checking the axis units and the comparison period.",
+      "targetKo": "도표를 읽을 때는 수치의 단위와 비교 기간을 먼저 확인해야 한다.",
+      "promptDe": "Beim Lesen eines Diagramms muss man zuerst die Einheit der angegebenen Werte und den Vergleichszeitraum prüfen.",
+      "promptEn": "When reading a chart, first check the units used for the figures and the comparison period.",
       "distractors": [
         "연구 질문",
         "표본 크기"
       ],
-      "vocabKo": "도표 읽기"
+      "vocabKo": "도표를 읽다"
     },
     {
       "id": "satz_b2_0344",
       "level": "b2",
-      "targetKo": "반례 찾기를 통해 처음 주장한 조건을 더 정확하게 수정했다.",
-      "promptDe": "Die Suche nach Gegenbeispielen half, die Bedingungen der ursprünglichen Behauptung genauer zu fassen.",
-      "promptEn": "Looking for counterexamples helped refine the conditions of the original claim.",
+      "targetKo": "주장과 맞지 않는 반례를 찾아서 처음에 제시한 조건을 다시 정리했다.",
+      "promptDe": "Wir suchten nach Gegenbeispielen zu unserer Behauptung und präzisierten daraufhin die anfangs genannten Bedingungen.",
+      "promptEn": "We looked for counterexamples to our claim and refined the conditions we'd originally set out.",
       "distractors": [
         "연구 질문",
         "표본 크기"
       ],
-      "vocabKo": "반례 찾기"
+      "vocabKo": "반례를 찾다"
     },
     {
       "id": "satz_b2_0345",
@@ -15404,14 +15404,14 @@
     {
       "id": "satz_c1_0093",
       "level": "c1",
-      "targetKo": "연구팀은 비전문가 설명을 별도로 작성해 전문 용어의 뜻과 연구의 한계를 풀어 썼다.",
+      "targetKo": "연구팀은 비전문가용 설명을 따로 작성해 전문 용어의 뜻과 연구의 한계를 풀어 썼다.",
       "promptDe": "Das Forschungsteam verfasste eine separate Erklärung für ein nicht fachkundiges Publikum, in der Fachbegriffe und die Grenzen der Studie erläutert wurden.",
       "promptEn": "The research team prepared a separate explanation for non-specialists, clarifying technical terms and the study's limitations.",
       "distractors": [
         "브리핑 문안",
         "위험 등급"
       ],
-      "vocabKo": "비전문가 설명"
+      "vocabKo": "비전문가용 설명"
     },
     {
       "id": "satz_c1_0094",
@@ -15524,14 +15524,14 @@
     {
       "id": "satz_c1_0103",
       "level": "c1",
-      "targetKo": "문항 유도를 줄이려면 질문과 선택지가 특정 답을 암시하는지 확인해요.",
-      "promptDe": "Um Suggestion zu vermeiden, prüfe ich, ob Frage und Antwortoptionen eine bestimmte Antwort nahelegen.",
-      "promptEn": "To reduce leading questions, I check whether the wording or answer options suggest a particular response.",
+      "targetKo": "유도 문항을 걸러 내려면 질문의 표현이나 선택지가 특정 답을 암시하는지 확인해요.",
+      "promptDe": "Um Suggestivfragen zu erkennen, prüfe ich, ob die Formulierung oder die Antwortmöglichkeiten eine bestimmte Antwort nahelegen.",
+      "promptEn": "To identify leading questions, I check whether the wording or the answer options suggest a particular response.",
       "distractors": [
         "무응답 처리",
         "가중치 부여"
       ],
-      "vocabKo": "문항 유도"
+      "vocabKo": "유도 문항"
     },
     {
       "id": "satz_c1_0104",
@@ -15752,14 +15752,14 @@
     {
       "id": "satz_c1_0122",
       "level": "c1",
-      "targetKo": "행동 문턱을 수치로 정해 두면 현장 판단의 기준이 더 분명해져요.",
-      "promptDe": "Ein numerischer Schwellenwert für Maßnahmen macht die Entscheidungsgrundlage vor Ort klarer.",
-      "promptEn": "A numeric threshold for action makes the basis for decisions on site clearer.",
+      "targetKo": "사전에 조치 기준값을 정해 두면 현장에서 언제 대응해야 하는지 판단하기 쉬워져요.",
+      "promptDe": "Ein vorab festgelegter Schwellenwert erleichtert es, vor Ort zu entscheiden, wann gehandelt werden muss.",
+      "promptEn": "Setting a threshold for action in advance makes it easier to decide on site when to respond.",
       "distractors": [
         "상대 위험",
         "절대 건수"
       ],
-      "vocabKo": "행동 문턱"
+      "vocabKo": "조치 기준값"
     },
     {
       "id": "satz_c1_0123",
@@ -15884,14 +15884,14 @@
     {
       "id": "satz_c1_0133",
       "level": "c1",
-      "targetKo": "대기 불이익이 저녁 시간대 이용자에게 집중되는지 예약 기록을 분석했다.",
-      "promptDe": "Die Buchungsdaten wurden daraufhin untersucht, ob sich Nachteile durch Wartezeiten auf die Abendstunden konzentrieren.",
-      "promptEn": "Booking records were analyzed to see whether disadvantages from waiting were concentrated among evening users.",
+      "targetKo": "대기로 인한 불이익이 저녁 시간대 이용자에게 집중되는지 확인하려고 예약 기록을 분석했다.",
+      "promptDe": "Anhand der Buchungsdaten wurde geprüft, ob von den Nachteilen langer Wartezeiten vor allem Menschen betroffen waren, die das Angebot am Abend nutzen.",
+      "promptEn": "Booking records were analyzed to see whether the disadvantages of waiting fell mainly on people who used the service in the evening.",
       "distractors": [
         "접근 비용",
         "유지 부담"
       ],
-      "vocabKo": "대기 불이익"
+      "vocabKo": "대기로 인한 불이익"
     },
     {
       "id": "satz_c1_0134",
@@ -15968,14 +15968,14 @@
     {
       "id": "satz_c1_0140",
       "level": "c1",
-      "targetKo": "회의의 발언 할당 방식을 정할 때는 먼저 신청한 사람에게만 기회가 집중되지 않도록 해야 한다.",
-      "promptDe": "Bei der Verteilung der Redezeit in einer Sitzung sollte verhindert werden, dass nur früh angemeldete Personen zu Wort kommen.",
+      "targetKo": "회의에서 발언 기회를 배분할 때는 먼저 신청한 사람에게만 기회가 돌아가지 않도록 해야 한다.",
+      "promptDe": "Bei einer Sitzung sollten die Redegelegenheiten so verteilt werden, dass auch Personen zu Wort kommen, die sich später gemeldet haben.",
       "promptEn": "When allocating speaking opportunities at a meeting, care should be taken not to favor only those who signed up first.",
       "distractors": [
         "참여 장벽",
         "대리 참여"
       ],
-      "vocabKo": "발언 할당"
+      "vocabKo": "발언 기회를 배분하다"
     },
     {
       "id": "satz_c1_0141",
@@ -16304,14 +16304,14 @@
     {
       "id": "satz_c1_0168",
       "level": "c1",
-      "targetKo": "절차가 바뀔 때마다 교육 갱신을 실시해 현장 직원이 새 기준을 이해하도록 했다.",
+      "targetKo": "절차가 바뀔 때마다 교육 내용을 갱신해 현장 직원이 새 기준을 이해하도록 했다.",
       "promptDe": "Bei jeder Verfahrensänderung wurden die Schulungen aktualisiert, damit das Personal vor Ort die neuen Vorgaben versteht.",
       "promptEn": "Training was updated whenever procedures changed so staff on site could understand the new standards.",
       "distractors": [
         "운영 인력",
         "교체 주기"
       ],
-      "vocabKo": "교육 갱신"
+      "vocabKo": "교육 내용을 갱신하다"
     },
     {
       "id": "satz_c1_0169",
@@ -16376,26 +16376,26 @@
     {
       "id": "satz_c1_0174",
       "level": "c1",
-      "targetKo": "지속 점검표를 활용해 행사 당일뿐 아니라 평소에도 시설 상태를 확인한다.",
+      "targetKo": "정기 점검표를 활용해 행사 당일뿐 아니라 평소에도 시설 상태를 확인한다.",
       "promptDe": "Mit einer Checkliste für laufende Kontrollen wird der Zustand der Einrichtung auch außerhalb von Veranstaltungen überprüft.",
       "promptEn": "An ongoing inspection checklist is used to check the facility's condition during routine operations as well as on event days.",
       "distractors": [
         "운영 인력",
         "교체 주기"
       ],
-      "vocabKo": "지속 점검표"
+      "vocabKo": "정기 점검표"
     },
     {
       "id": "satz_c2_0079",
       "level": "c2",
-      "targetKo": "성장을 당연한 목표로 삼는 담론 전제는 정책의 다른 목적을 논의에서 밀어낼 수 있다.",
+      "targetKo": "성장을 당연한 목표로 삼는 담론의 전제는 정책의 다른 목적을 논의에서 밀어낼 수 있다.",
       "promptDe": "Die diskursive Prämisse, Wachstum sei das selbstverständliche Ziel, kann andere politische Ziele aus der Diskussion verdrängen.",
-      "promptEn": "A discourse premise that treats growth as the default goal may push other policy objectives out of the discussion.",
+      "promptEn": "When a discourse takes growth for granted as the goal, it can crowd other policy aims out of the debate.",
       "distractors": [
         "은유 체계",
         "주어 선택"
       ],
-      "vocabKo": "담론 전제"
+      "vocabKo": "담론의 전제"
     },
     {
       "id": "satz_c2_0080",
@@ -16424,14 +16424,14 @@
     {
       "id": "satz_c2_0082",
       "level": "c2",
-      "targetKo": "이 글은 행위자를 생략한 '결정되었다'라는 표현을 수동 은폐의 사례로 분석한다.",
-      "promptDe": "Der Text analysiert die Formulierung „Es wurde entschieden“, in der die Handelnden fehlen, als Beispiel für Verschleierung durch das Passiv.",
-      "promptEn": "The text analyzes the agentless phrase “It was decided” as an example of concealment through passive wording.",
+      "targetKo": "이 글은 '결정되었다'처럼 수동 표현으로 행위자를 가리면 책임 소재가 흐려질 수 있다고 지적한다.",
+      "promptDe": "Der Text weist darauf hin, dass das Passiv in Formulierungen wie „Es wurde entschieden“ die Handelnden verschleiern und dadurch Verantwortlichkeiten verwischen kann.",
+      "promptEn": "The text points out that passive wording such as “It was decided” can obscure who acted, making it harder to determine who was responsible.",
       "distractors": [
         "담론 전제",
         "은유 체계"
       ],
-      "vocabKo": "수동 은폐"
+      "vocabKo": "수동 표현으로 행위자를 가리다"
     },
     {
       "id": "satz_c2_0083",
@@ -16832,26 +16832,26 @@
     {
       "id": "satz_c2_0116",
       "level": "c2",
-      "targetKo": "전문 장벽을 낮추려면 결정문에 쓰인 용어를 쉬운 말로 설명해야 한다.",
-      "promptDe": "Um sprachliche Fachbarrieren zu senken, sollten die Begriffe im Bescheid verständlich erklärt werden.",
-      "promptEn": "Reducing barriers created by technical language requires explaining the terms used in a decision notice clearly.",
+      "targetKo": "전문 용어의 장벽을 낮추려면 결정문에 쓰인 표현을 쉬운 말로 풀어 설명해야 한다.",
+      "promptDe": "Um die Hürde der Fachsprache abzubauen, müssen die Formulierungen im Bescheid in einfachen Worten erklärt werden.",
+      "promptEn": "To lower the barrier posed by technical language, decision notices must explain specialized terms in plain language.",
       "distractors": [
         "명령형 공지",
         "불가피 수사"
       ],
-      "vocabKo": "전문 장벽"
+      "vocabKo": "전문 용어의 장벽"
     },
     {
       "id": "satz_c2_0117",
       "level": "c2",
-      "targetKo": "이 글은 '다른 방법이 없다'라는 불가피 수사가 대안 검토를 막는 방식을 분석한다.",
+      "targetKo": "이 글은 '다른 방법이 없다'처럼 불가피성을 내세우는 수사가 대안 검토를 막는 방식을 분석한다.",
       "promptDe": "Der Text analysiert, wie die Rhetorik der Unvermeidlichkeit in „Es gibt keinen anderen Weg“ die Prüfung von Alternativen verhindert.",
       "promptEn": "The text analyzes how the rhetoric of inevitability in “There is no other way” prevents alternatives from being considered.",
       "distractors": [
         "명령형 공지",
         "전문 장벽"
       ],
-      "vocabKo": "불가피 수사"
+      "vocabKo": "불가피성을 내세우는 수사"
     },
     {
       "id": "satz_c2_0118",
@@ -16880,14 +16880,14 @@
     {
       "id": "satz_c2_0120",
       "level": "c2",
-      "targetKo": "주장을 뒷받침할 때는 전문가의 권위 인용에만 기대지 말고 검증 가능한 자료도 제시해야 한다.",
+      "targetKo": "주장을 뒷받침하려고 전문가의 권위를 빌리더라도 검증 가능한 자료를 함께 제시해야 한다.",
       "promptDe": "Eine Behauptung sollte nicht allein mit der Autorität von Fachleuten begründet werden, sondern auch mit überprüfbaren Belegen.",
-      "promptEn": "A claim should be supported by verifiable evidence as well as appeals to expert authority.",
+      "promptEn": "Even when a claim draws on an expert's authority, it must also be backed by verifiable evidence.",
       "distractors": [
         "명령형 공지",
         "전문 장벽"
       ],
-      "vocabKo": "권위 인용"
+      "vocabKo": "권위를 빌리다"
     },
     {
       "id": "satz_c2_0121",
@@ -16928,14 +16928,14 @@
     {
       "id": "satz_c2_0124",
       "level": "c2",
-      "targetKo": "이 글은 개인의 취향을 모두가 따라야 할 규칙으로 바꾸는 방식을 규범 포장이라고 설명한다.",
-      "promptDe": "Der Text beschreibt es als normative Verpackung, wenn persönliche Vorlieben zu Regeln gemacht werden, denen alle folgen sollen.",
-      "promptEn": "The text describes turning personal preferences into rules everyone is expected to follow as normative framing.",
+      "targetKo": "이 글은 개인의 취향을 누구나 따라야 할 보편 규범으로 포장하는 방식을 분석한다.",
+      "promptDe": "Der Text analysiert, wie persönliche Vorlieben als allgemeingültige Normen ausgegeben werden, denen alle folgen sollen.",
+      "promptEn": "The text analyzes how personal preferences are passed off as universal norms everyone is expected to follow.",
       "distractors": [
         "명령형 공지",
         "전문 장벽"
       ],
-      "vocabKo": "규범 포장"
+      "vocabKo": "보편 규범으로 포장하다"
     },
     {
       "id": "satz_c2_0125",
@@ -17084,14 +17084,14 @@
     {
       "id": "satz_c2_0137",
       "level": "c2",
-      "targetKo": "이의 절차의 접근 언어가 법률 용어에 치우치면 비전문가가 설명을 이해하기 어려울 수 있다.",
-      "promptDe": "Ist die Sprache des Einspruchsverfahrens von juristischen Begriffen geprägt, können Nichtfachleute die Erklärungen schwer verstehen.",
-      "promptEn": "If the language used to access an appeals process relies heavily on legal terms, non-specialists may struggle to understand the explanations.",
+      "targetKo": "절차 안내의 언어에 법률 용어가 지나치게 많으면 비전문가가 내용을 이해하기 어려울 수 있다.",
+      "promptDe": "Wenn die Verfahrenshinweise zu viele juristische Fachbegriffe enthalten, können Nichtfachleute den Inhalt womöglich schwer verstehen.",
+      "promptEn": "If procedural guidance relies too heavily on legal jargon, people without legal expertise may struggle to understand it.",
       "distractors": [
         "자동 결정",
         "인간 재심"
       ],
-      "vocabKo": "접근 언어"
+      "vocabKo": "절차 안내의 언어"
     },
     {
       "id": "satz_c2_0138",
@@ -17444,14 +17444,14 @@
     {
       "id": "satz_c2_0167",
       "level": "c2",
-      "targetKo": "설명 가능 주장을 평가할 때는 사후 설명이 실제 판단 과정을 반영하는지 확인해야 한다.",
-      "promptDe": "Bei der Bewertung von Aussagen zur Erklärbarkeit sollte geprüft werden, ob nachträgliche Erklärungen den tatsächlichen Entscheidungsprozess wiedergeben.",
-      "promptEn": "When assessing claims of explainability, it needs to be checked whether post hoc explanations reflect the actual decision process.",
+      "targetKo": "설명 가능성에 대한 주장을 평가할 때는 사후 설명이 실제 판단 과정을 반영하는지 확인해야 한다.",
+      "promptDe": "Wer Aussagen zur Erklärbarkeit bewertet, muss prüfen, ob nachträgliche Erklärungen den tatsächlichen Entscheidungsprozess wiedergeben.",
+      "promptEn": "Assessing claims of explainability requires checking whether post hoc explanations reflect the actual decision process.",
       "distractors": [
         "차등 영향",
         "오류 비용"
       ],
-      "vocabKo": "설명 가능 주장"
+      "vocabKo": "설명 가능성에 대한 주장"
     },
     {
       "id": "satz_c2_0168",
@@ -17492,14 +17492,14 @@
     {
       "id": "satz_c2_0171",
       "level": "c2",
-      "targetKo": "보안 목적으로 모은 자료가 다른 행동 추적에 쓰이는 감시 전환을 경계해야 한다.",
+      "targetKo": "보안 목적으로 모은 자료를 다른 행동을 추적하는 감시 목적으로 전용하지 않도록 경계해야 한다.",
       "promptDe": "Es sollte verhindert werden, dass zu Sicherheitszwecken erhobene Daten zur Überwachung anderer Verhaltensweisen umgenutzt werden.",
       "promptEn": "Care is needed to prevent data collected for security from being repurposed to monitor other behavior.",
       "distractors": [
         "차등 영향",
         "오류 비용"
       ],
-      "vocabKo": "감시 전환"
+      "vocabKo": "감시 목적으로 전용하다"
     },
     {
       "id": "satz_c2_0172",
@@ -24860,14 +24860,14 @@
     {
       "id": "satz_b2_0490",
       "level": "b2",
-      "targetKo": "걔는 항상 제 멋대로야.",
-      "promptDe": "Der macht immer, was er will.",
-      "promptEn": "That person always does whatever they want.",
+      "targetKo": "공동 규칙을 정해 놓고도 저 사람은 매번 제멋대로 행동해.",
+      "promptDe": "Obwohl wir uns auf gemeinsame Regeln geeinigt haben, macht der jedes Mal, was er will.",
+      "promptEn": "Even though we agreed on rules, that guy still does whatever he wants every time.",
       "distractors": [
         "갈등",
         "관점"
       ],
-      "vocabKo": "제 멋대로"
+      "vocabKo": "제멋대로"
     },
     {
       "id": "satz_b2_0491",
@@ -26883,7 +26883,7 @@
         "서로에게",
         "미루면"
       ],
-      "vocabKo": "책임을 시스템 탓으로 돌리다",
+      "vocabKo": "시스템 탓으로 돌리다",
       "sourceSeedId": "seed_batch17_c2_work_ai",
       "courseUnitId": "c2_02_technology_public_ethics",
       "conceptIds": [
@@ -27088,14 +27088,14 @@
     {
       "id": "satz_b2_0536",
       "level": "b2",
-      "targetKo": "회사는 지원자에게 사람의 재검토를 요청할 방법을 알려 줬습니다.",
-      "promptDe": "Das Unternehmen erklärte den Bewerbenden, wie sie eine menschliche Nachprüfung beantragen können.",
-      "promptEn": "The company told applicants how to request human review.",
+      "targetKo": "회사는 자동 선별 결과를 담당자가 다시 검토하도록 요청하는 방법을 안내했습니다.",
+      "promptDe": "Das Unternehmen erklärte, wie man beantragen kann, dass die automatische Auswahlentscheidung noch einmal persönlich geprüft wird.",
+      "promptEn": "The company explained how to request that a staff member review the automated screening decision.",
       "distractors": [
         "무심코",
         "단순히"
       ],
-      "vocabKo": "사람의 재검토",
+      "vocabKo": "담당자가 다시 검토하다",
       "sourceSeedId": "seed_batch18_b2_work_ai",
       "courseUnitId": "b2_06_advanced_capstone",
       "conceptIds": [
@@ -36009,7 +36009,7 @@
       "vocabKo": "호칭 관습",
       "targetKo": "기사는 직함 대신 이름으로 직원을 부르는 회사에서 호칭 관습과 실제 의사결정 구조가 일치하는지 살핀다.",
       "promptDe": "Der Artikel untersucht, ob in einem Unternehmen, das Beschäftigte mit Namen statt mit Titeln anspricht, dieser Umgang auch der tatsächlichen Entscheidungsstruktur entspricht.",
-      "promptEn": "The article examines whether a company that addresses employees by name instead of by title is equally nonhierarchical in how it makes decisions.",
+      "promptEn": "The article examines whether a company's practice of addressing employees by name instead of by title matches how decisions are actually made.",
       "distractors": [
         "모두 같으니",
         "정해진 대로"

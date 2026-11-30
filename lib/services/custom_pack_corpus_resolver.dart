@@ -1,3 +1,4 @@
+import '../data/vocab_headword_aliases.dart';
 import '../models/book_page.dart';
 import '../models/pronunciation_phrase.dart';
 import '../models/scenario.dart';
@@ -447,6 +448,7 @@ class CustomPackCorpusResolver {
 
   static Set<String> _normalized(Iterable<String> koreanHeadwords) => <String>{
     for (final word in koreanHeadwords)
-      if (word.trim().isNotEmpty) word.trim(),
+      if (word.trim().isNotEmpty)
+        VocabHeadwordAliases.currentSurface(word.trim()),
   };
 }

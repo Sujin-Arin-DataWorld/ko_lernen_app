@@ -1,18 +1,18 @@
 # W1 C2 어휘 재검수와 Jin 표본
 
-현재 어휘 264개 전부를 모델로 검수했다. 문구 158개를 반영하고, 표제어·레벨 직접 판단 건 14개를 원장에 기록했다.
+현재 어휘 264개 전부를 모델로 검수했다. 첫 검수에서 문구 158개를 반영했고, 후속 검수에서 표제어 14개와 기존 학습 기록 호환을 적용했다.
 
 - [항목별 원장](../naturalness_v2/W1_C2_final.csv)
 
 ## 무작위 재검수 10개
 
-실제 레벨에서 SHA-256 시드 `hs-w1-recheck-20261130-02|<level>|<id>`의 오름차순으로 골랐다. 연결되는 문장이 있으면 정답을 확인했다.
+실제 레벨에서 SHA-256 시드 `hs-w1-recheck-20261130-02|<level>|<id>`의 오름차순으로 골랐다. 연결되는 문장이 있으면 정답을 확인했다. 최종 문구에서 10개 모두 통과했다.
 
-### 호칭 관습 (`vocab_c2_0242`) · 최종 문구 대조
+### 호칭 관습 (`vocab_c2_0242`) · 통과
 
 - KO 기사는 직함 대신 이름으로 직원을 부르는 회사에서 호칭 관습과 실제 의사결정 구조가 일치하는지 살핀다.
 - DE Der Artikel untersucht, ob in einem Unternehmen, das Beschäftigte mit Namen statt mit Titeln anspricht, dieser Umgang auch der tatsächlichen Entscheidungsstruktur entspricht.
-- EN The article examines whether a company that addresses employees by name instead of by title is equally nonhierarchical in how it makes decisions.
+- EN The article examines whether a company's practice of addressing employees by name instead of by title matches how decisions are actually made.
 
 ### 대표성 (`vocab_c2_0224`) · 최종 문구 대조
 
@@ -38,11 +38,11 @@
 - DE Als die Figur, die bisher nur beim Spitznamen genannt wurde, ihren Namen zurückgewinnt, erscheint ihr Leben auch für die Leserschaft in einem neuen Licht.
 - EN As a character previously known only by a nickname reclaims their name, readers also begin to see their life differently.
 
-### 책임을 시스템 탓으로 돌리다 (`vocab_c2_0044`) · 판단 대기
+### 시스템 탓으로 돌리다 (`vocab_c2_0044`) · 통과
 
-- KO 자동으로 나온 결과라는 말만으로 책임을 시스템 탓으로 돌릴 수는 없어요.
-- DE Die Aussage, das Ergebnis sei automatisch entstanden, reicht nicht aus, um die Verantwortung auf das System zu schieben.
-- EN Saying the result was automated is not enough to shift responsibility onto the system.
+- KO 결과가 자동으로 나왔다는 이유만으로 잘못을 시스템 탓으로 돌릴 수는 없어요.
+- DE Dass ein Ergebnis automatisch zustande kam, reicht allein nicht aus, um dem System die Schuld für den Fehler zu geben.
+- EN The fact that an outcome was generated automatically is no reason on its own to blame the system for the error.
 
 ### 담론 프레임 (`vocab_c2_0217`) · 최종 문구 대조
 
@@ -56,11 +56,11 @@
 - DE Bei der Verfilmung wurden die Reihenfolge der Ereignisse und die Motive der Figuren gegenüber der Vorlage verändert.
 - EN The film adaptation changed the order of events and the characters' motivations from the original work.
 
-### 시점을 교차하다 (`vocab_c2_0015`) · 판단 대기
+### 시점을 교차시키다 (`vocab_c2_0015`) · 통과
 
-- KO 같은 하루를 세 인물의 시점으로 교차해 보여 주니 서로의 오해가 선명해집니다.
-- DE Derselbe Tag wird abwechselnd aus der Sicht dreier Figuren erzählt. Dadurch werden ihre Missverständnisse deutlich.
-- EN Showing the same day through three alternating perspectives makes their misunderstandings clear.
+- KO 같은 하루를 그리면서 세 인물의 시점을 교차시키니 서로에 대한 오해가 선명해집니다.
+- DE Die Erzählung schildert denselben Tag abwechselnd aus der Sicht dreier Figuren. So wird deutlich, wie sie einander missverstehen.
+- EN By shifting among three characters' perspectives on the same day, the story makes it clear how they misunderstand one another.
 
 ### 미화 (`vocab_c2_0195`) · 최종 문구 대조
 
@@ -68,7 +68,7 @@
 - DE Beschönigungen in Memoiren können Konflikte und Verantwortung in vergangenen Beziehungen verdecken.
 - EN Idealizing the past in a memoir can obscure conflict and responsibility in earlier relationships.
 
-## 수정분의 10% Jin 표본 (16개)
+## 첫 검수 수정분의 10% Jin 표본 (16개)
 
 SHA-256 시드 `hs-w1-jin-20261130|<level>|<id>`로 고른 변경 항목이다. 이전 문구 및 검토 사유는 항목별 원장에서 확인할 수 있다.
 
@@ -89,19 +89,7 @@ SHA-256 시드 `hs-w1-jin-20261130|<level>|<id>`로 고른 변경 항목이다. 
 - **절차를 기록하다** (`vocab_c2_0060`) · Seit wir festgehalten haben, wie über die Kosten von Familienfeiern entschieden wird, flammen dieselben Streitigkeiten seltener auf.
 - **이견을 조율하다** (`vocab_c2_0007`) · 표결에 앞서 소수 의견의 근거를 검토하고 쟁점별로 남은 이견을 조율했습니다. / zwischen unterschiedlichen Standpunkten vermitteln / Vor der Abstimmung haben wir geprüft, worauf sich die Minderheitsposition stützt, und bei den noch strittigen Punkten vermittelt. / Before the vote, we reviewed the reasons behind the minority position and worked to reconcile the remaining differences on each issue.
 
-## 학습 키 또는 레벨 판단 대기
+## 표제어 호환 검수
 
-- `vocab_c2_0006` 합의가 결렬되다 · FLAG_LEXEME
-- `vocab_c2_0015` 시점을 교차하다 · FLAG_LEXEME
-- `vocab_c2_0021` 인물에 이입하다 · FLAG_LEXEME
-- `vocab_c2_0044` 책임을 시스템 탓으로 돌리다 · FLAG_LEXEME
-- `vocab_c2_0053` 순응 연출 · FLAG_LEXEME
-- `vocab_c2_0073` 담론 전제 · FLAG_LEXEME
-- `vocab_c2_0076` 수동 은폐 · FLAG_LEXEME
-- `vocab_c2_0110` 전문 장벽 · FLAG_LEXEME
-- `vocab_c2_0111` 불가피 수사 · FLAG_LEXEME
-- `vocab_c2_0114` 권위 인용 · FLAG_LEXEME
-- `vocab_c2_0118` 규범 포장 · FLAG_LEXEME
-- `vocab_c2_0131` 접근 언어 · FLAG_LEXEME
-- `vocab_c2_0161` 설명 가능 주장 · FLAG_LEXEME
-- `vocab_c2_0165` 감시 전환 · FLAG_LEXEME
+- [기존 학습 키와 새 표제어 원장](../naturalness_v2/W1_headword_continuity.csv)
+- [A1–C2 최종 무작위 검수 원장](../naturalness_v2/W1_final_random_recheck_20261130.csv)

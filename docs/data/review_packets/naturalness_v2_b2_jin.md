@@ -1,12 +1,12 @@
 # W1 B2 어휘 재검수와 Jin 표본
 
-현재 어휘 560개 전부를 모델로 검수했다. 문구 392개를 반영하고, 표제어·레벨 직접 판단 건 47개를 원장에 기록했다.
+현재 어휘 560개 전부를 모델로 검수했다. 첫 검수에서 문구 392개를 반영했고, 후속 검수에서 표제어 47개와 기존 학습 기록 호환을 적용했다.
 
 - [항목별 원장](../naturalness_v2/W1_B2_final.csv)
 
 ## 무작위 재검수 10개
 
-실제 레벨에서 SHA-256 시드 `hs-w1-recheck-20261130-02|<level>|<id>`의 오름차순으로 골랐다. 연결되는 문장이 있으면 정답을 확인했다.
+실제 레벨에서 SHA-256 시드 `hs-w1-recheck-20261130-02|<level>|<id>`의 오름차순으로 골랐다. 연결되는 문장이 있으면 정답을 확인했다. 최종 문구에서 10개 모두 통과했다.
 
 ### 출처 목록 (`vocab_b2_0622`) · 최종 문구 대조
 
@@ -68,7 +68,7 @@
 - DE Die Lieferfrist ist entscheidend. Preis und Stückzahl lassen sich noch aushandeln.
 - EN The delivery deadline is the key condition. We can still negotiate the price and quantity.
 
-## 수정분의 10% Jin 표본 (40개)
+## 첫 검수 수정분의 10% Jin 표본 (40개)
 
 SHA-256 시드 `hs-w1-jin-20261130|<level>|<id>`로 고른 변경 항목이다. 이전 문구 및 검토 사유는 항목별 원장에서 확인할 수 있다.
 
@@ -113,52 +113,8 @@ SHA-256 시드 `hs-w1-jin-20261130|<level>|<id>`로 고른 변경 항목이다. 
 - **본질적이다** (`vocab_b2_0068`) · to be fundamental / to be essential
 - **자음** (`vocab_b2_0126`) · 한글은 기본 자음 열네 개와 된소리 자음 다섯 개를 사용해요. / Hangul verwendet vierzehn Grundkonsonantenzeichen und fünf Zeichen für gespannte Konsonanten. / Hangul uses fourteen basic consonant letters and five letters for tense consonants.
 
-## 학습 키 또는 레벨 판단 대기
+## 표제어 호환 검수
 
-- `vocab_b2_0401` 제 멋대로 · FLAG_LEXEME
-- `vocab_b2_0267` 의견을 좁히다 · FLAG_LEXEME
-- `vocab_b2_0297` 서로 한발씩 양보하다 · FLAG_LEXEME
-- `vocab_a2_0283` 세뱃돈 사양 · FLAG_LEXEME
-- `vocab_b2_0438` 명절 순환 · FLAG_LEXEME
-- `vocab_b2_0460` 관계 말 · FLAG_LEXEME
-- `vocab_b2_0462` 호칭 질문 · FLAG_LEXEME
-- `vocab_b2_0464` 호칭 메모 · FLAG_LEXEME
-- `vocab_b2_0466` 호칭을 미루다 · FLAG_LEXEME
-- `vocab_b2_0479` 용돈 드리다 · FLAG_LEXEME
-- `vocab_b2_0480` 더치페이 오해 · FLAG_LEXEME
-- `vocab_b2_0487` 돈 농담 · FLAG_LEXEME
-- `vocab_b2_0491` 전 부침 · FLAG_LEXEME
-- `vocab_b2_0492` 설거지 교대 · FLAG_LEXEME
-- `vocab_b2_0496` 휴식 교대 · FLAG_LEXEME
-- `vocab_b2_0506` 거절 문장 · FLAG_LEXEME
-- `vocab_b2_0509` 가족 기대 · FLAG_LEXEME
-- `vocab_b2_0511` 반복 요구 · FLAG_LEXEME
-- `vocab_b2_0518` 호칭 공개 · FLAG_LEXEME
-- `vocab_b2_0519` 모임 지각 · FLAG_LEXEME
-- `vocab_b2_0520` 단체 인사 · FLAG_LEXEME
-- `vocab_b2_0521` 자리 양보 · FLAG_LEXEME
-- `vocab_b2_0523` 커플 호칭 · FLAG_LEXEME
-- `vocab_b2_0526` 밖에서 예의를 · FLAG_LEXEME
-- `vocab_b2_0531` 역량 기술 · FLAG_LEXEME
-- `vocab_b2_0535` 강점 서술 · FLAG_LEXEME
-- `vocab_b2_0551` 원문 대조 · FLAG_LEXEME
-- `vocab_b2_0561` 출처 계층 · FLAG_LEXEME
-- `vocab_b2_0562` 공유 보류 · FLAG_LEXEME
-- `vocab_b2_0566` 회의 기록문 · FLAG_LEXEME
-- `vocab_b2_0577` 대안 제시 · FLAG_LEXEME
-- `vocab_b2_0578` 침묵 구간 · FLAG_LEXEME
-- `vocab_b2_0582` 이해 확인 · FLAG_LEXEME
-- `vocab_b2_0586` 합의 문장 · FLAG_LEXEME
-- `vocab_b2_0589` 가정 명시 · FLAG_LEXEME
-- `vocab_b2_0590` 영향 집단 · FLAG_LEXEME
-- `vocab_b2_0592` 반대 시나리오 · FLAG_LEXEME
-- `vocab_b2_0594` 권고 문장 · FLAG_LEXEME
-- `vocab_b2_0603` 재발 기록 · FLAG_LEXEME
-- `vocab_b2_0604` 감정 분리 · FLAG_LEXEME
-- `vocab_b2_0605` 우회 채널 · FLAG_LEXEME
-- `vocab_b2_0613` 한계 문장 · FLAG_LEXEME
-- `vocab_b2_0614` 교차 확인 · FLAG_LEXEME
-- `vocab_b2_0617` 결과의 강도 · FLAG_LEXEME
-- `vocab_b2_0618` 도표 읽기 · FLAG_LEXEME
-- `vocab_b2_0619` 반례 찾기 · FLAG_LEXEME
-- `vocab_b2_0627` 사람의 재검토 · FLAG_LEXEME
+- [기존 학습 키와 새 표제어 원장](../naturalness_v2/W1_headword_continuity.csv)
+- [A1–C2 최종 무작위 검수 원장](../naturalness_v2/W1_final_random_recheck_20261130.csv)
+- [별도 레벨 재분류 제안](../naturalness_v2/W1_B2_relevel_proposals.csv)

@@ -6,7 +6,7 @@
   "humanReviewStatus": "required_before_native-quality-claim",
   "predecessorGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
   "predecessorLedgerSha256": "5ab0dc738ce392b03cbb5a84c4bd18eee481a0588180be25eaf94df8addd707b",
-  "copyRevisionLedgerSha256": "0632d1ed13353a1d73a174961ff072cb1ed0f7eb4dbe75830411f170ba6eef66",
+  "copyRevisionLedgerSha256": "b8c9481ff7484f7aa7d36545b0161064acbfa40296efbe4cd70906ae71e26171",
   "entries": [
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -20923,6 +20923,300 @@
       "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": "76628c30e1ddda5a33a8a9ae9e71b55ae9e450905076f726e7716cd46ae0bbfc",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_a2_0053",
+      "before": {
+        "id": "satz_a2_0053",
+        "level": "a2",
+        "targetKo": "어른인데 세뱃돈 사양을 두 번 하고 받았어요.",
+        "promptDe": "Als Erwachsene lehnte ich das Geld zweimal ab und nahm es dann.",
+        "promptEn": "As an adult I declined the New Year money twice, then accepted.",
+        "distractors": [
+          "기차가",
+          "기차는"
+        ],
+        "vocabKo": "세뱃돈 사양"
+      },
+      "after": {
+        "id": "satz_a2_0053",
+        "level": "a2",
+        "targetKo": "어른이라 세뱃돈을 두 번이나 사양했지만 계속 권하셔서 결국 받았어요.",
+        "promptDe": "Weil ich erwachsen bin, habe ich das Neujahrsgeld zweimal abgelehnt. Als es mir weiter angeboten wurde, habe ich es schließlich angenommen.",
+        "promptEn": "Since I'm an adult, I turned down the Lunar New Year gift money twice but accepted it after they insisted.",
+        "distractors": [
+          "기차가",
+          "기차는"
+        ],
+        "vocabKo": "세뱃돈을 사양하다"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo",
+        "vocabKo"
+      ],
+      "beforeSha256": "3a792dad12b83f18aca44d1535fd026458c9cacaf55cde9b01112205a474622c",
+      "afterSha256": "be6ff8c55e4ab77623bafbb40f97682e3e9a0106cef499e59ae4fb40a68ce253",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "a3eb7b80268951de67f0f64bb9e3a3d279554490da49efca779c887c400bdac4",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0185",
+      "before": {
+        "id": "satz_b2_0185",
+        "level": "b2",
+        "targetKo": "관계 말을 빼면 문장이 갑자기 차갑게 들렸어요.",
+        "promptDe": "Ohne Beziehungswort klang der Satz plötzlich kalt.",
+        "promptEn": "Without the relationship word the sentence suddenly sounded cold.",
+        "distractors": [
+          "밖에서만",
+          "반복"
+        ],
+        "vocabKo": "관계 말"
+      },
+      "after": {
+        "id": "satz_b2_0185",
+        "level": "b2",
+        "targetKo": "가족 호칭을 빼고 이름만 부르니 말투가 갑자기 차갑게 들렸어요.",
+        "promptDe": "Als nur noch der Name fiel und die familiäre Anrede wegblieb, klang der Ton plötzlich kühl.",
+        "promptEn": "The tone suddenly sounded cold when the person used only the name and dropped the family form of address.",
+        "distractors": [
+          "밖에서만",
+          "반복"
+        ],
+        "vocabKo": "가족 호칭을 빼다"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo",
+        "vocabKo"
+      ],
+      "beforeSha256": "d51afc5501e06fa8ad46796e40cf76158691e0c9b84095395fbbe4233225cb2d",
+      "afterSha256": "cab49b279e22041af0175ece512a735f274231a1243b49e000b2435dd4422fb2",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "20910c67dc43b17b41ba478e1b5db2241ec2fd1eaba4fb237625d22a26fd8614",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0205",
+      "before": {
+        "id": "satz_b2_0205",
+        "level": "b2",
+        "targetKo": "더치페이 오해가 나와서 제가 밥값을 먼저 냈어요.",
+        "promptDe": "Ein Missverständnis um Getrenntzahlen entstand, also zahlte ich zuerst.",
+        "promptEn": "A split-bill misunderstanding appeared, so I paid for the meal first.",
+        "distractors": [
+          "건강을",
+          "건드리지"
+        ],
+        "vocabKo": "더치페이 오해"
+      },
+      "after": {
+        "id": "satz_b2_0205",
+        "level": "b2",
+        "targetKo": "더치페이를 하자는 말이 잘못 전달돼서 일단 제가 밥값을 냈어요.",
+        "promptDe": "Es gab ein Missverständnis darüber, ob wir getrennt zahlen wollten, also habe ich erst einmal die Rechnung übernommen.",
+        "promptEn": "There was a misunderstanding about splitting the check, so I went ahead and paid for the meal.",
+        "distractors": [
+          "건강을",
+          "건드리지"
+        ],
+        "vocabKo": "더치페이"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo",
+        "vocabKo"
+      ],
+      "beforeSha256": "7a1e62c62e2286584303c6d409483e2b97e36de3c6414e9dc43cb22c001d0476",
+      "afterSha256": "6fedaf0992dee0b72c186b0de92ff709db97fe8ab92d9406f6e233d3599abd80",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "b95aae7a329cb3284cdd5f5bb0abb2fa22bfe9dbe14886fa1c82bc03cf1b2d06",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0212",
+      "before": {
+        "id": "satz_b2_0212",
+        "level": "b2",
+        "targetKo": "돈 농담이 날카로워서 웃지 않고 물로 넘겼어요.",
+        "promptDe": "Der Geldscherz war scharf, ich lachte nicht und trank Wasser.",
+        "promptEn": "The money joke was sharp, so I did not laugh and drank water.",
+        "distractors": [
+          "나온",
+          "나와서"
+        ],
+        "vocabKo": "돈 농담"
+      },
+      "after": {
+        "id": "satz_b2_0212",
+        "level": "b2",
+        "targetKo": "돈 얘기를 농담처럼 꺼냈지만 불편해서 웃지 않고 화제를 돌렸어요.",
+        "promptDe": "Das Geld kam scherzhaft zur Sprache, doch mir war das unangenehm, also habe ich nicht gelacht und das Thema gewechselt.",
+        "promptEn": "Money came up as a joke, but I felt uncomfortable, so I didn't laugh and changed the subject.",
+        "distractors": [
+          "나온",
+          "나와서"
+        ],
+        "vocabKo": "돈 얘기를 농담처럼 꺼내다"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo",
+        "vocabKo"
+      ],
+      "beforeSha256": "4ac82955e4854750a8ba584667116cc0dc7ec95b04316d3746a7f79a932f6fbf",
+      "afterSha256": "5f7db703890527a9505a37fe8f493f7ed88693af24c38bc52e4721f8d3ca8700",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "1453828fd8763c230d102dd453a81eb9376597535316ce4ea8b044157107fe98",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0216",
+      "before": {
+        "id": "satz_b2_0216",
+        "level": "b2",
+        "targetKo": "전 부침을 도우려다 기름이 손목에 튀었어요.",
+        "promptDe": "Beim Braten der Pfannengerichte spritzte Öl aufs Handgelenk.",
+        "promptEn": "While helping fry pancakes, oil splashed on my wrist.",
+        "distractors": [
+          "부담됐어요",
+          "부담이"
+        ],
+        "vocabKo": "전 부침"
+      },
+      "after": {
+        "id": "satz_b2_0216",
+        "level": "b2",
+        "targetKo": "명절에 전을 부치는 일을 돕다가 손목에 뜨거운 기름이 튀었어요.",
+        "promptDe": "Als ich beim Ausbacken der Jeon half, spritzte mir heißes Öl aufs Handgelenk.",
+        "promptEn": "Hot oil splashed onto my wrist while I was helping fry the holiday jeon.",
+        "distractors": [
+          "부담됐어요",
+          "부담이"
+        ],
+        "vocabKo": "전을 부치다"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo",
+        "vocabKo"
+      ],
+      "beforeSha256": "5db56b9d0ce241da58efc399f3edeb4947cea423eabad7d27f7e447c51b64eda",
+      "afterSha256": "7e64a788d91941763a7bd08bb52ea7f3d5cf1149051ef4d41630519bb86bf0a2",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "35efaaf6f50a238848967af5bef7b1d63574edee8abe8fce6c89ff5e8dc97b43",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0217",
+      "before": {
+        "id": "satz_b2_0217",
+        "level": "b2",
+        "targetKo": "설거지 교대를 제안하니 이모가 놀라셨어요.",
+        "promptDe": "Einen Abwaschwechsel vorzuschlagen überraschte die Tante.",
+        "promptEn": "Suggesting a dish-washing rotation surprised aunt.",
+        "distractors": [
+          "그려",
+          "그리고"
+        ],
+        "vocabKo": "설거지 교대"
+      },
+      "after": {
+        "id": "satz_b2_0217",
+        "level": "b2",
+        "targetKo": "한 사람이 다 하지 않도록 설거지를 번갈아 하자고 제안했어요.",
+        "promptDe": "Ich habe vorgeschlagen, dass wir uns beim Abwasch abwechseln, damit nicht alles an einer Person hängen bleibt.",
+        "promptEn": "I suggested taking turns doing the dishes so one person wouldn't have to do them all.",
+        "distractors": [
+          "그려",
+          "그리고"
+        ],
+        "vocabKo": "설거지를 번갈아 하다"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo",
+        "vocabKo"
+      ],
+      "beforeSha256": "0e5145ce84f8dcc6f6b198a308a8c335adbad532b32f06a7f75ac180d082ae73",
+      "afterSha256": "2fa5b802098c25a6ab0d3fe270c394e90d705fd2fec675a60ebc249034f17c32",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "3996c9e20ef77d969fb5d07be94e478a2774db996ae14df6d1fd04080398ad2c",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0221",
+      "before": {
+        "id": "satz_b2_0221",
+        "level": "b2",
+        "targetKo": "휴식 교대를 말하니 처음엔 어색했지만 효과가 있었어요.",
+        "promptDe": "Den Pausenwechsel anzusprechen war erst ungewohnt, wirkte dann.",
+        "promptEn": "Mentioning a rest rotation felt awkward at first, then worked.",
+        "distractors": [
+          "농담",
+          "농담으로"
+        ],
+        "vocabKo": "휴식 교대"
+      },
+      "after": {
+        "id": "satz_b2_0221",
+        "level": "b2",
+        "targetKo": "준비할 일이 많아서 한 사람씩 번갈아 쉬기로 했어요.",
+        "promptDe": "Weil noch so viel vorzubereiten war, haben wir beschlossen, abwechselnd Pause zu machen.",
+        "promptEn": "There was still a lot to prepare, so we decided to take turns resting.",
+        "distractors": [
+          "농담",
+          "농담으로"
+        ],
+        "vocabKo": "번갈아 쉬다"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo",
+        "vocabKo"
+      ],
+      "beforeSha256": "8c98e4d07244860629911a8e2e39e9e535abf300bb7ffb8a296b3e2f37c3f5c1",
+      "afterSha256": "f65837481361df4168e8e243e14ff12b83552cba8bdbc4ed3256167656db88eb",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "f402a321e5a440006c8f94421f026764cdce3d579a7fe1fb0dbb1eabf9532aab",
       "normalization": "Existing exact promotion and relevel comparison projection",
       "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
     }
