@@ -12948,6 +12948,62 @@ class AppL10nDe extends AppL10n {
       'ㅏ ist ein Vokal. Am Silbenanfang ist ㅇ stumm.';
 
   @override
+  String get hangulStartContextWords => 'Wörter und Ausdrücke lesen';
+
+  @override
+  String get hangulOriginsLabel => 'Hangul entdecken';
+
+  @override
+  String get hangulOriginsLetterTitle => 'Eine Nachricht für dich';
+
+  @override
+  String get hangulOriginsLetterBody =>
+      '안녕 ist ein lockeres Hallo. Koreanisch ist die Sprache. Hangul ist die Schrift.';
+
+  @override
+  String get hangulOriginsHistoryTitle => 'Warum entstand Hangul?';
+
+  @override
+  String get hangulOriginsHistoryBody =>
+      'Viele Menschen konnten chinesische Schriftzeichen nur schwer lernen. König Sejong schuf Hangul, damit mehr Menschen ihre eigenen Worte aufschreiben konnten.';
+
+  @override
+  String get hangulOriginsHistoryDates =>
+      '1443 fertiggestellt, 1446 als Hunminjeongeum veröffentlicht.';
+
+  @override
+  String get hangulOriginsSoundTitle => 'Vom Laut zur Form';
+
+  @override
+  String get hangulOriginsSoundBody =>
+      'Sag mmm. Deine Lippen schließen sich. Die Form von ㅁ ist dem Mund nachempfunden.';
+
+  @override
+  String get hangulOriginsVowelTitle => 'Wie ㅏ entstand';
+
+  @override
+  String get hangulOriginsVowelBody =>
+      'Früher stand rechts vom senkrechten Strich ein Punkt. Heute ist es ein kurzer Strich. ㅏ klingt wie das a in Vater.';
+
+  @override
+  String get hangulOriginsBuildTitle => 'Bau eine Silbe';
+
+  @override
+  String get hangulOriginsBuildBody =>
+      'Lies zuerst ㅁ links und dann ㅏ rechts. Wie klingt die Silbe?';
+
+  @override
+  String get hangulOriginsTryAgain =>
+      'Beginne links mit m und lies dann rechts a. Versuch es noch einmal.';
+
+  @override
+  String get hangulOriginsResultTitle => 'Deine erste Silbe!';
+
+  @override
+  String get hangulOriginsResultBody =>
+      'Du hast 마 gelesen! Der Konsonant ㅁ und der Vokal ㅏ bilden zusammen einen Silbenblock.';
+
+  @override
   String get hangulStartLessonNoun => 'Lektion';
 
   @override

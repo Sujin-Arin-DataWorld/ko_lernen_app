@@ -57,6 +57,7 @@
         {"target": "이", "explain": {"ko": "ㅣ는 '이' 소리예요.", "de": "ㅣ klingt wie i in „Igel“.", "en": "ㅣ sounds like ee in “see”."}}
       ],
       "build": ["으", "이"],
+      "words": [{"ko": "아이", "de": "das Kind", "en": "child"}, {"ko": "오이", "de": "die Gurke", "en": "cucumber"}],
       "listen": [{"audio": "으", "options": ["으", "우"]}, {"audio": "이", "options": ["이", "으"]}],
       "check": [{"audio": "우", "options": ["우", "으"]}, {"audio": "이", "options": ["아", "이"]}, {"audio": "으", "options": ["으", "오"]}]
     },
@@ -85,6 +86,7 @@
         {"target": "다", "explain": {"ko": "ㄷ은 첫소리에서 부드럽게 나요.", "de": "ㄷ am Anfang klingt weich, zwischen d und t.", "en": "At the start ㄷ is soft, between d and t."}}
       ],
       "build": ["나", "모", "구", "디"],
+      "words": [{"ko": "고기", "de": "das Fleisch", "en": "meat"}, {"ko": "누나", "de": "die ältere Schwester eines Jungen oder Mannes", "en": "older sister of a boy or man"}, {"ko": "도구", "de": "das Werkzeug", "en": "tool"}],
       "listen": [{"audio": "나", "options": ["나", "마"]}, {"audio": "고", "options": ["고", "도"]}, {"audio": "무", "options": ["무", "누"]}],
       "check": [{"audio": "다", "options": ["다", "나"]}, {"audio": "기", "options": ["기", "디"]}, {"audio": "머", "options": ["머", "너"]}]
     },
@@ -150,6 +152,7 @@
         {"target": "싸", "explain": {"ko": "ㅆ: 힘을 준 날카로운 ㅅ이에요.", "de": "ㅆ: ein gespanntes, scharfes s.", "en": "ㅆ: a tense, sharp s."}}
       ],
       "build": ["토", "뻐", "찌"],
+      "words": [{"ko": "기차", "de": "der Zug", "en": "train"}],
       "listen": [{"audio": "타", "options": ["다", "타", "따"]}, {"audio": "파", "options": ["바", "파", "빠"]}, {"audio": "짜", "options": ["자", "차", "짜"]}, {"audio": "싸", "options": ["사", "싸"]}],
       "check": [{"audio": "토", "options": ["도", "토", "또"]}, {"audio": "뿌", "options": ["부", "푸", "뿌"]}, {"audio": "치", "options": ["지", "치", "찌"]}]
     },
@@ -164,6 +167,7 @@
         {"target": "워", "explain": {"ko": "ㅝ = ㅜ + ㅓ를 빨리 이어서 '워'.", "de": "ㅝ = ㅜ + ㅓ, schnell verbunden: wo.", "en": "ㅝ = ㅜ + ㅓ said quickly: wo."}}
       ],
       "build": ["개", "네", "과", "뭐"],
+      "words": [{"ko": "사과", "de": "der Apfel", "en": "apple"}, {"ko": "과자", "de": "der Snack", "en": "snack"}],
       "listen": [{"audio": "와", "options": ["와", "워"]}, {"audio": "워", "options": ["와", "워"]}, {"audio": "배", "options": ["배", "바"]}],
       "check": [{"audio": "과", "options": ["과", "거"]}, {"audio": "뭐", "options": ["뭐", "머"]}, {"audio": "세", "options": ["세", "사"]}]
     },
@@ -195,6 +199,7 @@
         {"target": "말", "explain": {"ko": "ㄹ 받침은 맑은 'l' 소리예요.", "de": "ㄹ unten klingt wie ein helles l.", "en": "ㄹ at the bottom sounds like a clear l."}}
       ],
       "build": ["반", "숨", "공", "길"],
+      "words": [{"ko": "왕", "de": "der König", "en": "king"}],
       "listen": [{"audio": "반", "options": ["반", "방"]}, {"audio": "감", "options": ["감", "강"]}, {"audio": "물", "options": ["물", "문"]}],
       "check": [{"audio": "산", "options": ["산", "상"]}, {"audio": "봄", "options": ["봄", "본"]}, {"audio": "길", "options": ["길", "김"]}]
     },
