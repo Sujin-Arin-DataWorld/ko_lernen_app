@@ -114,6 +114,7 @@ class ArtworkManifestTest(unittest.TestCase):
                               'today-originals': 24, 'najeon-originals': 2, 'spiele-reviewed': 13,
                               'lernen-listening': 75, 'einleitung-art': 35,
                               'games-art': 29, 'dokkaebi-art': 17,
+                              'hanok-art': 14,
                           })
 
     def test_spiele_delivery_keeps_exact_reviewed_selection_and_existing_crops(self):
