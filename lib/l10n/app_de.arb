@@ -1,4 +1,7 @@
 {
+  "hanokTeaserTitle": "Ein Hof wartet auf dich.",
+  "hanokTeaserBody": "Dein Hanok öffnet später. Bis dahin kannst du weiter Koreanisch lernen.",
+  "hanokTeaserContinue": "Weiterlernen",
   "settingsHaptics": "Vibrationsfeedback",
   "settingsHapticsDesc": "Sanfte Impulse bei Auswahl, richtigen Antworten und neuen Versuchen. Unabhängig vom Ton.",
   "settingsReducedMotion": "Bewegungen reduzieren",

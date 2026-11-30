@@ -1,3 +1,4 @@
+import '../../config/hanok_release.dart';
 import '../../widgets/sori/top_chrome.dart';
 import '../../widgets/sori/yeopjeon_wallet_card.dart';
 
@@ -877,20 +878,25 @@ class _TodayContent extends StatelessWidget {
                   ),
                 ] else if (!snapshot.today.isUnavailable) ...[
                   const SizedBox(height: 10),
-                  treasure(),
-                  const SizedBox(height: 10),
+                  if (showUnfinishedHanok ||
+                      snapshot.pendingBojagiCount > 0) ...[
+                    treasure(),
+                    const SizedBox(height: 10),
+                  ],
                   Row(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Expanded(
-                        child: _TodayHanokEntrance(
-                          owned: snapshot.ownedSarangchaeStage,
-                          unavailable: snapshot.walletUnavailable,
-                          height: discoveryHeight,
-                          onTap: () => open('/hanok'),
+                      if (showUnfinishedHanok) ...[
+                        Expanded(
+                          child: _TodayHanokEntrance(
+                            owned: snapshot.ownedSarangchaeStage,
+                            unavailable: snapshot.walletUnavailable,
+                            height: discoveryHeight,
+                            onTap: () => open('/hanok'),
+                          ),
                         ),
-                      ),
-                      const SizedBox(width: 8),
+                        const SizedBox(width: 8),
+                      ],
                       Expanded(
                         child: _TodayDiscovery(
                           key: const ValueKey('today-quick-play'),
@@ -1342,7 +1348,8 @@ class _TodayDetailsContent extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: Spacing.lg),
-                    stagger(_HanokProgress(snapshot: snapshot)),
+                    if (showUnfinishedHanok)
+                      stagger(_HanokProgress(snapshot: snapshot)),
                     const SizedBox(height: Spacing.md),
                     YeopjeonWalletCard(key: ObjectKey(snapshot), compact: true),
                     if (nearlyComplete.isNotEmpty) ...[

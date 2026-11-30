@@ -1,3 +1,5 @@
+import '../../config/hanok_release.dart';
+
 import 'package:flutter/material.dart';
 
 import '../../models/ildu_r16_art.dart';
@@ -72,41 +74,43 @@ class _IlDuR16ProcessImageState extends State<IlDuR16ProcessImage> {
   );
 
   @override
-  Widget build(BuildContext context) => FutureBuilder<IlDuR16ArtCatalog>(
-    future: _future,
-    builder: (context, snapshot) {
-      // Sarangchae has a complete foreground/shadow catalog. Fail closed in
-      // that renderer even if metadata fails; never flash the old studio mat.
-      if (widget.processId.startsWith('ildu.sarangchae-')) {
-        return IlDuR16LayerArtwork(
-          key: ValueKey('r16-${widget.processId}'),
-          processId: widget.processId,
-          fit: widget.fit,
-          semanticLabel: widget.semanticLabel,
-          excludeFromSemantics: widget.excludeFromSemantics,
+  Widget build(BuildContext context) => !showUnfinishedHanok
+      ? Image.asset(hanokCourtyardTeaserAsset, fit: widget.fit)
+      : FutureBuilder<IlDuR16ArtCatalog>(
+          future: _future,
+          builder: (context, snapshot) {
+            // Sarangchae has a complete foreground/shadow catalog. Fail closed in
+            // that renderer even if metadata fails; never flash the old studio mat.
+            if (widget.processId.startsWith('ildu.sarangchae-')) {
+              return IlDuR16LayerArtwork(
+                key: ValueKey('r16-${widget.processId}'),
+                processId: widget.processId,
+                fit: widget.fit,
+                semanticLabel: widget.semanticLabel,
+                excludeFromSemantics: widget.excludeFromSemantics,
+              );
+            }
+            if (!snapshot.hasData &&
+                !snapshot.hasError &&
+                snapshot.connectionState != ConnectionState.done) {
+              // The surrounding artwork frame retains its dimensions while local
+              // metadata resolves. Static artwork does not need a repeating timer.
+              return const SizedBox.shrink();
+            }
+            final stage = snapshot.data?.stagesByProcessId[widget.processId];
+            if (stage == null) {
+              return _fallback();
+            }
+            return Image.asset(
+              stage.image.asset,
+              key: ValueKey('r16-${widget.processId}'),
+              fit: widget.fit,
+              cacheHeight: widget.cacheHeight,
+              cacheWidth: widget.cacheWidth,
+              semanticLabel: widget.semanticLabel,
+              excludeFromSemantics: widget.excludeFromSemantics,
+              errorBuilder: (_, _, _) => _fallback(),
+            );
+          },
         );
-      }
-      if (!snapshot.hasData &&
-          !snapshot.hasError &&
-          snapshot.connectionState != ConnectionState.done) {
-        // The surrounding artwork frame retains its dimensions while local
-        // metadata resolves. Static artwork does not need a repeating timer.
-        return const SizedBox.shrink();
-      }
-      final stage = snapshot.data?.stagesByProcessId[widget.processId];
-      if (stage == null) {
-        return _fallback();
-      }
-      return Image.asset(
-        stage.image.asset,
-        key: ValueKey('r16-${widget.processId}'),
-        fit: widget.fit,
-        cacheHeight: widget.cacheHeight,
-        cacheWidth: widget.cacheWidth,
-        semanticLabel: widget.semanticLabel,
-        excludeFromSemantics: widget.excludeFromSemantics,
-        errorBuilder: (_, _, _) => _fallback(),
-      );
-    },
-  );
 }

@@ -1,0 +1,91 @@
+{
+  "sourceCommit": "8784502307abfd502c364362d0495f4cd01d474d",
+  "purpose": "Preserve shipped asset bytes and Flutter keys in the Android install-time artwork module",
+  "assets": [
+    {
+      "asset": "assets/illustrations/dokkaebi_intro/final.webp",
+      "sha256": "36ad676b957e1d7ac2fcef0a993fecc37dd6a05a5491030e56e759c1ccd137bc",
+      "bytes": 1838116
+    },
+    {
+      "asset": "assets/illustrations/dokkaebi_intro/frame_a.png",
+      "sha256": "e35aa7aced1b5c3e590314e43ba5f7fc1c040a58e28a9062800ee01e3a48215e",
+      "bytes": 1930209
+    },
+    {
+      "asset": "assets/illustrations/dokkaebi_intro/frame_b.png",
+      "sha256": "6c8bbc7f869bb5ff71b1a202b1441007e42a420f9a064203edad9b4cf13b7d54",
+      "bytes": 1867970
+    },
+    {
+      "asset": "assets/illustrations/dokkaebi_intro/frame_c.png",
+      "sha256": "2ad2bad267d9759e1ff2e16b62b5a7e576914676c68db5b54b6aced1d3c67ec8",
+      "bytes": 1856688
+    },
+    {
+      "asset": "assets/illustrations/dokkaebi_intro/frame_d.png",
+      "sha256": "4c4139fffa963ecd01d47f1bbcd3df7363ee4de67ab8cc7bed15e35f8221ec46",
+      "bytes": 1920864
+    },
+    {
+      "asset": "assets/illustrations/dokkaebi_intro/frame_e.png",
+      "sha256": "c72e9e61eb4c854ccf046f100aed667b578a9f8df07caf6f7a9f180ee2b3d0da",
+      "bytes": 1963488
+    },
+    {
+      "asset": "assets/illustrations/dokkaebi_intro/frame_f.png",
+      "sha256": "bb96258cad021c766faf61eec12070466e0bbcec1612ead7e590696f975ce033",
+      "bytes": 1955771
+    },
+    {
+      "asset": "assets/illustrations/dokkaebi_intro/frame_g.png",
+      "sha256": "f8969d8075b05e6efb46404536ee9355641f608ef68578492527f4ba395fe3a1",
+      "bytes": 1958573
+    },
+    {
+      "asset": "assets/illustrations/dokkaebi_intro/frame_h.png",
+      "sha256": "280e04630b960c51fe856a78b1513acd0bcedd50bc247dc7746b628d814d4b1f",
+      "bytes": 1839057
+    },
+    {
+      "asset": "assets/illustrations/dokkaebi_intro/frame_i.png",
+      "sha256": "0a883b80de40dc100066fd4af8d74e5e06f32fb5b91348e4e0f3c73671eb261a",
+      "bytes": 1873597
+    },
+    {
+      "asset": "assets/illustrations/dokkaebi_intro/frame_j.png",
+      "sha256": "5d9e9784cd9b6e9e1ece3e55981a3f40d1d66d6f9016b75d01ca91a8ddefb6c8",
+      "bytes": 1865398
+    },
+    {
+      "asset": "assets/illustrations/dokkaebi_intro/frame_k.png",
+      "sha256": "90182326a2d7d28d70e922a4c8c24ae42242d7c7caacb1a09ce78b30665144fb",
+      "bytes": 1898879
+    },
+    {
+      "asset": "assets/illustrations/dokkaebi_intro/frame_l.png",
+      "sha256": "7c23e3d892288f9329b89f17932c6a4f5245dcdfb48d19747ac966a03165b020",
+      "bytes": 1950736
+    },
+    {
+      "asset": "assets/illustrations/dokkaebi_intro/frame_m.png",
+      "sha256": "4094b8b0bd882f4fd4b285a34efbb844b900a1ccfb931d224f8792f928b43512",
+      "bytes": 1961610
+    },
+    {
+      "asset": "assets/illustrations/dokkaebi_intro/frame_n.png",
+      "sha256": "4cc2eda61fd22c799c32ea3c627be1d6581ee6a81b2d8dc2c9018c7db62b9032",
+      "bytes": 1957658
+    },
+    {
+      "asset": "assets/illustrations/dokkaebi_intro/frame_o.png",
+      "sha256": "24c8cd88026ecbdefec106d7a5ec55eeed482c6e5b1963eb968b4bd71b417bd5",
+      "bytes": 1905076
+    },
+    {
+      "asset": "assets/illustrations/dokkaebi_intro/frame_p.png",
+      "sha256": "06395f0087cb47cb04c0512f88cd10b7a4b6632de06fa89ce325f06b32435d9b",
+      "bytes": 1862078
+    }
+  ]
+}

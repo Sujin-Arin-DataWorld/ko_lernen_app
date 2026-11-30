@@ -1,5 +1,9 @@
+import '../config/hanok_release.dart';
+
 import 'package:flutter/material.dart';
+
 import '../widgets/sori/dialog.dart';
+
 import 'package:url_launcher/link.dart';
 
 import '../l10n/generated/app_localizations.dart';
@@ -685,12 +689,14 @@ class _ClaimedView extends StatelessWidget {
               ],
             ),
             const SizedBox(height: Spacing.xl),
-            SoriButton(
-              label: t.bojagiGoToRoom,
-              accent: CPalette.jade,
-              onTap: onRoom,
-            ),
-            const SizedBox(height: Spacing.sm),
+            if (showUnfinishedHanok) ...[
+              SoriButton(
+                label: t.bojagiGoToRoom,
+                accent: CPalette.jade,
+                onTap: onRoom,
+              ),
+              const SizedBox(height: Spacing.sm),
+            ],
             SoriButton(
               label: t.homeActionLabel,
               variant: SoriButtonVariant.outlined,

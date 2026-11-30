@@ -1,3 +1,5 @@
+import 'config/hanok_release.dart';
+import 'screens/sori_stage/hanok_teaser_screen.dart';
 import 'models/smalltalk_context_case.dart';
 import 'models/silben_practice.dart';
 import 'screens/smalltalk_context_screen.dart';
@@ -835,6 +837,16 @@ class _KoLernenAppState extends State<KoLernenApp> with WidgetsBindingObserver {
               !name.startsWith('/privacy')) {
             return SoriTransitions.page(
               (_) => const PackCompletionRecoveryScreen(),
+              settings: settings,
+            );
+          }
+          if (!showUnfinishedHanok && isUnfinishedHanokRoute(name)) {
+            return SoriTransitions.page(
+              (context) => HanokTeaserScreen(
+                onLearn: () =>
+                    Navigator.of(context).pushReplacementNamed('/path'),
+                showBack: true,
+              ),
               settings: settings,
             );
           }
