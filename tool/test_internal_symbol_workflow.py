@@ -26,6 +26,7 @@ class InternalSymbolWorkflowTest(unittest.TestCase):
         self.assertIn("github.ref == 'refs/heads/main'", guard)
         self.assertIn("github.event_name == 'workflow_dispatch'", guard)
         self.assertIn("inputs.expected_sha == github.sha", guard)
+        self.assertIn("needs.build.result == 'skipped'", guard)
         steps = self.job['steps']
         step = next(s for s in steps if s.get('name') == 'Verify the one-time internal release target')
         self.assertIn('event=push&status=success', step['run'])

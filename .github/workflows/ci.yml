@@ -300,6 +300,7 @@ jobs:
     # (or push to main) to run the gate.
     if: >-
       needs.changes.outputs.app == 'true' &&
+      !(github.event_name == 'workflow_dispatch' && inputs.task == 'release-internal') &&
       (github.event_name != 'pull_request' || github.event.pull_request.draft == false)
     runs-on: ubuntu-latest
     steps:
@@ -641,12 +642,13 @@ jobs:
     needs: [changes, build]
     if: >-
       always() &&
-      needs.build.result == 'success' &&
+      needs.changes.result == 'success' &&
       needs.changes.outputs.app == 'true' &&
       github.ref == 'refs/heads/main' &&
-      ((github.event_name == 'push' && vars.PLAY_INTERNAL_RELEASE_ENABLED == 'true') ||
+      ((github.event_name == 'push' && vars.PLAY_INTERNAL_RELEASE_ENABLED == 'true' &&
+        needs.build.result == 'success') ||
        (github.event_name == 'workflow_dispatch' && inputs.task == 'release-internal' &&
-        inputs.expected_sha == github.sha))
+        needs.build.result == 'skipped' && inputs.expected_sha == github.sha))
     runs-on: ubuntu-latest
     timeout-minutes: 45
     concurrency:
