@@ -26,8 +26,8 @@
       },
       "cloze": {
         "total": 5788,
-        "mapped": 5225,
-        "explicitUnmapped": 563
+        "mapped": 5224,
+        "explicitUnmapped": 564
       },
       "culture_story_arc": {
         "total": 5,
@@ -46,8 +46,8 @@
       },
       "satz": {
         "total": 7565,
-        "mapped": 6938,
-        "explicitUnmapped": 627
+        "mapped": 6939,
+        "explicitUnmapped": 626
       },
       "scenario": {
         "total": 920,
@@ -75,19 +75,19 @@
       "family_relationships": 3106,
       "house_home": 813,
       "neighbourhood_environment": 367,
-      "daily_life_routines": 1507,
+      "daily_life_routines": 1508,
       "numbers_time_dates": 817,
       "food_drink": 727,
       "shopping_consumption": 514,
       "transport_wayfinding": 464,
-      "travel_accommodation": 238,
+      "travel_accommodation": 239,
       "health_body": 561,
       "free_time_hobbies_sport": 502,
       "media_entertainment_culture_pop": 351,
       "education_study": 808,
       "work_career": 1242,
       "services_public_admin": 489,
-      "communication_phone_digital": 336,
+      "communication_phone_digital": 334,
       "weather_nature_climate": 523,
       "feelings_character": 764,
       "social_etiquette_customs": 487,
@@ -90929,12 +90929,13 @@
       "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
-        "score": 8,
+        "score": 10,
         "runnerUpScore": 2,
         "hits": {
           "technology_digital_ai": [
             "title:데이터",
-            "pack:data"
+            "pack:data",
+            "pack:internet"
           ],
           "science_research_evidence": [
             "pack:data"
@@ -90960,6 +90961,9 @@
         "hits": {
           "daily_life_routines": [
             "title:주말"
+          ],
+          "media_entertainment_culture_pop": [
+            "title:영상"
           ],
           "technology_digital_ai": [
             "title:데이터",
@@ -91107,25 +91111,32 @@
       "itemId": "cloze_a2_0181",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": "communication_phone_digital",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "top_topic_score_tie",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 2,
+        "reason": "top_topic_score_tie",
+        "scores": {
+          "work_career": 6,
+          "communication_phone_digital": 6,
+          "money_finance_contracts": 6
+        },
         "hits": {
+          "work_career": [
+            "title:직원"
+          ],
           "communication_phone_digital": [
             "title:전화"
           ],
-          "services_public_admin": [
-            "pack:service"
+          "money_finance_contracts": [
+            "title:요금"
           ]
         }
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "top_topic_score_tie"
     },
     {
       "kind": "cloze",
@@ -91233,20 +91244,13 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "topic_score_margin_too_small",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "topic_score_margin_too_small",
-        "scores": {
-          "numbers_time_dates": 2
-        },
-        "hits": {
-          "numbers_time_dates": [
-            "pack:number"
-          ]
-        }
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
       "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "topic_score_margin_too_small"
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "cloze",
@@ -135991,6 +135995,9 @@
           "daily_life_routines": [
             "title:주말"
           ],
+          "media_entertainment_culture_pop": [
+            "title:영상"
+          ],
           "technology_digital_ai": [
             "title:데이터",
             "pack:data"
@@ -136127,25 +136134,32 @@
       "itemId": "satz_a2_0144",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": "communication_phone_digital",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "top_topic_score_tie",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 2,
+        "reason": "top_topic_score_tie",
+        "scores": {
+          "work_career": 6,
+          "communication_phone_digital": 6,
+          "money_finance_contracts": 6
+        },
         "hits": {
+          "work_career": [
+            "title:직원"
+          ],
           "communication_phone_digital": [
             "title:전화"
           ],
-          "services_public_admin": [
-            "pack:service"
+          "money_finance_contracts": [
+            "title:요금"
           ]
         }
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "top_topic_score_tie"
     },
     {
       "kind": "satz",
@@ -136240,20 +136254,13 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "topic_score_margin_too_small",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "topic_score_margin_too_small",
-        "scores": {
-          "numbers_time_dates": 2
-        },
-        "hits": {
-          "numbers_time_dates": [
-            "pack:number"
-          ]
-        }
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
       "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "topic_score_margin_too_small"
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "satz",
@@ -149119,37 +149126,46 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "topic_score_margin_too_small",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "topic_score_margin_too_small",
+        "scores": {
+          "shopping_consumption": 2
+        },
+        "hits": {
+          "shopping_consumption": [
+            "pack:store"
+          ]
+        }
       },
       "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "unmappedReason": "topic_score_margin_too_small"
     },
     {
       "kind": "satz",
       "itemId": "satz_b1_0360",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "travel_accommodation",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "topic_score_margin_too_small",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "topic_score_margin_too_small",
-        "scores": {
-          "transport_wayfinding": 2
-        },
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 8,
+        "runnerUpScore": 2,
         "hits": {
+          "travel_accommodation": [
+            "title:공항",
+            "pack:airport"
+          ],
           "transport_wayfinding": [
             "pack:station"
           ]
         }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "topic_score_margin_too_small"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "satz",
@@ -149235,17 +149251,22 @@
       "itemId": "satz_b1_0365",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "daily_life_routines",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 6,
+        "runnerUpScore": 0,
+        "hits": {
+          "daily_life_routines": [
+            "title:주말"
+          ]
+        }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "satz",
@@ -149256,13 +149277,20 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "topic_score_margin_too_small",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "topic_score_margin_too_small",
+        "scores": {
+          "numbers_time_dates": 2
+        },
+        "hits": {
+          "numbers_time_dates": [
+            "pack:time"
+          ]
+        }
       },
       "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "unmappedReason": "topic_score_margin_too_small"
     },
     {
       "kind": "satz",
