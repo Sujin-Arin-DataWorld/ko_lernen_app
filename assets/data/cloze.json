@@ -5959,7 +5959,7 @@
       "sentenceKo": "현장 설명을 듣기 어려운 사람을 위해 자막과 문서 안내를 ＿＿＿.",
       "answer": "선택지로 마련했습니다",
       "fullKo": "현장 설명을 듣기 어려운 사람을 위해 자막과 문서 안내를 선택지로 마련했습니다.",
-      "de": "Für Personen, die der Erklärung vor Ort schwer folgen können, haben wir Untertitel und schriftliche Informationen als Alternativen bereitgestellt.",
+      "de": "Für Menschen, die der Erklärung vor Ort nur schwer folgen können, haben wir alternativ Untertitel und schriftliche Hinweise angeboten.",
       "en": "For people who may struggle to follow the in-person explanation, we provided captions and written guidance as alternatives.",
       "distractors": [
         "참여 조건에서 제외했습니다",
@@ -5971,11 +5971,11 @@
     {
       "id": "cloze_c1_0004",
       "level": "c1",
-      "sentenceKo": "편의를 추측해서 정하기 전에 실제 이용 ＿＿＿.",
+      "sentenceKo": "이용자에게 무엇이 필요한지 지레짐작해 편의 대책을 정하기 전에 ＿＿＿.",
       "answer": "당사자의 의견부터 들었습니다",
-      "fullKo": "편의를 추측해서 정하기 전에 실제 이용 당사자의 의견부터 들었습니다.",
-      "de": "Bevor wir Annahmen über ihre Bedürfnisse trafen, haben wir zuerst die Menschen angehört, die das Angebot tatsächlich nutzen.",
-      "en": "Before making assumptions about what would help, we listened to the people who actually use the service.",
+      "fullKo": "이용자에게 무엇이 필요한지 지레짐작해 편의 대책을 정하기 전에 당사자의 의견부터 들었습니다.",
+      "de": "Bevor wir aufgrund bloßer Vermutungen über den Unterstützungsbedarf Maßnahmen festlegten, hörten wir die Betroffenen an.",
+      "en": "Before deciding on accommodations based on assumptions about what users needed, we listened to those affected.",
       "distractors": [
         "담당자의 일정부터 바꿨습니다",
         "기존 규칙부터 적용했습니다",
@@ -6004,8 +6004,8 @@
       "sentenceKo": "원칙은 유지하되 건강이나 돌봄 사정이 있는 경우에는 ＿＿＿ 필요가 있습니다.",
       "answer": "예외를 둘",
       "fullKo": "원칙은 유지하되 건강이나 돌봄 사정이 있는 경우에는 예외를 둘 필요가 있습니다.",
-      "de": "Die Regel kann bestehen bleiben, doch bei gesundheitlichen Gründen oder Betreuungspflichten braucht es Ausnahmen.",
-      "en": "We can keep the rule while allowing exceptions for health needs or caregiving responsibilities.",
+      "de": "Die Regel bleibt bestehen, doch aus gesundheitlichen Gründen oder bei Betreuungspflichten sind Ausnahmen nötig.",
+      "en": "The rule should remain in place, with exceptions when health or caregiving circumstances warrant them.",
       "distractors": [
         "책임을 넘길",
         "절차를 숨길",
@@ -6019,8 +6019,8 @@
       "sentenceKo": "이용자가 매번 ＿＿＿ 대신 운영 절차 자체를 바꿔야 합니다.",
       "answer": "불편을 감수하게 두는",
       "fullKo": "이용자가 매번 불편을 감수하게 두는 대신 운영 절차 자체를 바꿔야 합니다.",
-      "de": "Statt den Nutzern jedes Mal Unannehmlichkeiten zuzumuten, sollten wir den Ablauf selbst ändern.",
-      "en": "Instead of making users put up with the same inconvenience every time, we should change the process itself.",
+      "de": "Statt den Nutzern jedes Mal Unannehmlichkeiten zuzumuten, müssen wir den Ablauf selbst ändern.",
+      "en": "Instead of leaving users to put up with inconvenience every time, we need to change the process itself.",
       "distractors": [
         "선택권을 넓혀 주는",
         "절차를 간단히 만드는",
@@ -6049,7 +6049,7 @@
       "sentenceKo": "문제만 지적하면 논의가 멈출 수 있어서 비용까지 고려한 ＿＿＿.",
       "answer": "개선안을 함께 제시했습니다",
       "fullKo": "문제만 지적하면 논의가 멈출 수 있어서 비용까지 고려한 개선안을 함께 제시했습니다.",
-      "de": "Nur auf das Problem hinzuweisen hätte die Diskussion blockiert. Deshalb habe ich einen Verbesserungsvorschlag samt Kostenrahmen vorgelegt.",
+      "de": "Ein bloßer Hinweis auf das Problem hätte die Diskussion ins Stocken bringen können. Deshalb habe ich auch einen Vorschlag vorgelegt, der die Kosten berücksichtigt.",
       "en": "Pointing out the problem alone could stall the discussion, so I also proposed an improvement that accounted for cost.",
       "distractors": [
         "결정을 다음으로 미뤘습니다",
@@ -6064,7 +6064,7 @@
       "sentenceKo": "접근성 문제는 급하지 않다는 이유로 자꾸 ＿＿＿.",
       "answer": "우선순위에서 밀리곤 합니다",
       "fullKo": "접근성 문제는 급하지 않다는 이유로 자꾸 우선순위에서 밀리곤 합니다.",
-      "de": "Fragen der Zugänglichkeit rutschen oft nach hinten, weil sie fälschlich als nicht dringend gelten.",
+      "de": "Fragen der Zugänglichkeit rutschen auf der Prioritätenliste immer wieder nach hinten, weil sie als nicht dringend gelten.",
       "en": "Accessibility issues often get pushed down the priority list because they are treated as less urgent.",
       "distractors": [
         "책임 있게 정정해야 합니다",
@@ -6076,11 +6076,11 @@
     {
       "id": "cloze_c1_0011",
       "level": "c1",
-      "sentenceKo": "행사 당일에야 통역이 없다는 걸 알게 되어 ＿＿＿.",
+      "sentenceKo": "행사 당일에야 자료에 빠진 항목을 발견해 ＿＿＿.",
       "answer": "사후에 보완할 수밖에 없었습니다",
-      "fullKo": "행사 당일에야 통역이 없다는 걸 알게 되어 사후에 보완할 수밖에 없었습니다.",
-      "de": "Erst am Veranstaltungstag fiel auf, dass eine Verdolmetschung fehlte. Uns blieb nur, nachträglich nachzubessern.",
-      "en": "We discovered on the day of the event that no interpretation was available, so we had no choice but to remedy it afterward.",
+      "fullKo": "행사 당일에야 자료에 빠진 항목을 발견해 사후에 보완할 수밖에 없었습니다.",
+      "de": "Erst am Veranstaltungstag fiel auf, dass in den Unterlagen ein Punkt fehlte. Uns blieb nur, ihn nachträglich zu ergänzen.",
+      "en": "We only noticed on the day of the event that an item was missing from the materials, so we had to add it afterward.",
       "distractors": [
         "처음부터 준비할 수 있었습니다",
         "문제를 바로 피할 수 있었습니다",
@@ -6109,8 +6109,8 @@
       "sentenceKo": "온라인 설문만 사용하면 인터넷을 자주 쓰지 않는 사람은 빠져 ＿＿＿ 수 있습니다.",
       "answer": "표본이 치우칠",
       "fullKo": "온라인 설문만 사용하면 인터넷을 자주 쓰지 않는 사람은 빠져 표본이 치우칠 수 있습니다.",
-      "de": "Bei einer reinen Online-Umfrage fehlen Menschen, die das Internet selten nutzen. Dadurch kann die Stichprobe verzerrt sein.",
-      "en": "An online-only survey may exclude people who rarely use the internet and leave the sample biased.",
+      "de": "Bei einer reinen Online-Umfrage kann die Stichprobe verzerrt sein, weil Menschen fehlen können, die das Internet selten nutzen.",
+      "en": "An online-only survey can produce a biased sample because it may miss people who rarely use the internet.",
       "distractors": [
         "응답이 빨라질",
         "질문이 짧아질",
@@ -6166,9 +6166,9 @@
     {
       "id": "cloze_c1_0017",
       "level": "c1",
-      "sentenceKo": "계산 결과를 제시하기 전에 어떤 가정을 두었는지 ＿＿＿.",
+      "sentenceKo": "계산 결과를 제시하기 전에 어떤 가정을 바탕으로 계산했는지 그 ＿＿＿.",
       "answer": "전제를 분명히 밝혔습니다",
-      "fullKo": "계산 결과를 제시하기 전에 어떤 가정을 두었는지 전제를 분명히 밝혔습니다.",
+      "fullKo": "계산 결과를 제시하기 전에 어떤 가정을 바탕으로 계산했는지 그 전제를 분명히 밝혔습니다.",
       "de": "Bevor ich das Ergebnis vorstellte, legte ich klar offen, von welchen Annahmen die Berechnung ausging.",
       "en": "Before presenting the calculation, I clearly stated the assumptions behind it.",
       "distractors": [
@@ -6181,11 +6181,11 @@
     {
       "id": "cloze_c1_0018",
       "level": "c1",
-      "sentenceKo": "사례 두 건만으로 일반화하기에는 ＿＿＿.",
+      "sentenceKo": "보고서에 제시된 사례 두 건만으로는 결과를 전체 집단에 일반화할 ＿＿＿.",
       "answer": "근거가 충분하지 않습니다",
-      "fullKo": "사례 두 건만으로 일반화하기에는 근거가 충분하지 않습니다.",
-      "de": "Zwei Einzelfälle reichen als Grundlage für eine Verallgemeinerung nicht aus.",
-      "en": "Two cases do not provide enough evidence for a general conclusion.",
+      "fullKo": "보고서에 제시된 사례 두 건만으로는 결과를 전체 집단에 일반화할 근거가 충분하지 않습니다.",
+      "de": "Die beiden im Bericht angeführten Fälle reichen als Beleg für eine Verallgemeinerung auf die gesamte Gruppe nicht aus.",
+      "en": "The two cases presented in the report do not provide enough evidence to generalize the findings to the whole group.",
       "distractors": [
         "표본이 지나치게 큽니다",
         "결론이 이미 확정됐습니다",
@@ -6196,11 +6196,11 @@
     {
       "id": "cloze_c1_0019",
       "level": "c1",
-      "sentenceKo": "일부 기간만 골라 보여 주면 실제 변화보다 ＿＿＿ 수 있습니다.",
+      "sentenceKo": "그래프의 세로축 범위를 임의로 조정하면 ＿＿＿ 수 있습니다.",
       "answer": "수치를 부풀려 보이게 할",
-      "fullKo": "일부 기간만 골라 보여 주면 실제 변화보다 수치를 부풀려 보이게 할 수 있습니다.",
-      "de": "Wer nur ausgewählte Zeiträume zeigt, kann Zahlen größer erscheinen lassen, als die tatsächliche Veränderung rechtfertigt.",
-      "en": "Showing only selected periods can make the figures look larger than the actual change.",
+      "fullKo": "그래프의 세로축 범위를 임의로 조정하면 수치를 부풀려 보이게 할 수 있습니다.",
+      "de": "Wer die Grenzen der senkrechten Achse willkürlich verschiebt, kann die Veränderung im Diagramm größer erscheinen lassen, als sie tatsächlich ist.",
+      "en": "Arbitrarily changing the range of the vertical axis can make the change look larger than it actually is.",
       "distractors": [
         "자료를 더 쉽게 읽게 할",
         "변화를 정확히 비교할",
@@ -6241,9 +6241,9 @@
     {
       "id": "cloze_c1_0022",
       "level": "c1",
-      "sentenceKo": "이번 분석의 ＿＿＿ 다음 연구가 선명해집니다.",
+      "sentenceKo": "이번 분석의 ＿＿＿ 다음 연구의 방향도 분명해집니다.",
       "answer": "한계를 솔직히 인정해야",
-      "fullKo": "이번 분석의 한계를 솔직히 인정해야 다음 연구가 선명해집니다.",
+      "fullKo": "이번 분석의 한계를 솔직히 인정해야 다음 연구의 방향도 분명해집니다.",
       "de": "Wenn wir offen anerkennen, was diese Analyse nicht erklärt, kann die nächste Untersuchung gezielter ansetzen.",
       "en": "Acknowledging what this analysis cannot explain will make the next study more focused.",
       "distractors": [
@@ -7006,11 +7006,11 @@
     {
       "id": "cloze_c1_0025",
       "level": "c1",
-      "sentenceKo": "수치가 아직 바뀔 수 있다는 ＿＿＿.",
+      "sentenceKo": "잠정 추정치를 공개하면서 표본이 작아 생기는 ＿＿＿.",
       "answer": "불확실성을 발표 첫머리에 명시했어요",
-      "fullKo": "수치가 아직 바뀔 수 있다는 불확실성을 발표 첫머리에 명시했어요.",
-      "de": "Zu Beginn der Mitteilung wurde ausdrücklich gesagt, dass sich die Zahlen noch ändern können.",
-      "en": "At the start of the announcement, we explicitly stated that the figures may still change.",
+      "fullKo": "잠정 추정치를 공개하면서 표본이 작아 생기는 불확실성을 발표 첫머리에 명시했어요.",
+      "de": "Bei der Bekanntgabe der vorläufigen Schätzungen wurde gleich zu Beginn auf die Unsicherheit durch die kleine Stichprobe hingewiesen.",
+      "en": "When releasing the preliminary estimates, we stated up front that the small sample made them uncertain.",
       "distractors": [
         "결론을 확정해서 발표했어요",
         "수치 자체를 감췄어요",
@@ -7021,11 +7021,11 @@
     {
       "id": "cloze_c1_0026",
       "level": "c1",
-      "sentenceKo": "드문 일이라는 이유만으로 ＿＿＿.",
+      "sentenceKo": "위험을 평가할 때는 발생 가능성이 낮다고 ＿＿＿.",
       "answer": "피해 규모까지 과소평가해서는 안 돼요",
-      "fullKo": "드문 일이라는 이유만으로 피해 규모까지 과소평가해서는 안 돼요.",
-      "de": "Nur weil etwas selten ist, darf man das mögliche Schadensausmaß nicht unterschätzen.",
-      "en": "Just because an event is rare does not mean we should underestimate the scale of its possible harm.",
+      "fullKo": "위험을 평가할 때는 발생 가능성이 낮다고 피해 규모까지 과소평가해서는 안 돼요.",
+      "de": "Bei der Risikobewertung darf man das mögliche Schadensausmaß nicht allein deshalb unterschätzen, weil das Ereignis unwahrscheinlich ist.",
+      "en": "When assessing risk, we should not underestimate the potential harm just because the event is unlikely.",
       "distractors": [
         "모든 활동을 중단해야 해요",
         "발생 횟수만 공개하면 돼요",
@@ -7054,7 +7054,7 @@
       "sentenceKo": "일어날 수 있다는 말과 실제로 일어날 확률이 높다는 말은 ＿＿＿.",
       "answer": "구분해야 해요",
       "fullKo": "일어날 수 있다는 말과 실제로 일어날 확률이 높다는 말은 구분해야 해요.",
-      "de": "Man muss unterscheiden zwischen möglich und tatsächlich wahrscheinlich.",
+      "de": "Man muss unterscheiden, ob etwas möglich ist oder ob es tatsächlich wahrscheinlich ist.",
       "en": "We need to distinguish between something being possible and it being likely to happen.",
       "distractors": [
         "같은 뜻으로 써야 해요",
@@ -7084,7 +7084,7 @@
       "sentenceKo": "공식 설명이 늦어지자 확인되지 않은 소문이 ＿＿＿.",
       "answer": "정보 공백을 메우기 시작했어요",
       "fullKo": "공식 설명이 늦어지자 확인되지 않은 소문이 정보 공백을 메우기 시작했어요.",
-      "de": "Als die offizielle Erklärung ausblieb, begannen unbestätigte Gerüchte die Informationslücke zu füllen.",
+      "de": "Als sich die offizielle Erklärung verzögerte, begannen unbestätigte Gerüchte die Informationslücke zu füllen.",
       "en": "When the official explanation was delayed, unverified rumors began filling the information gap.",
       "distractors": [
         "공식 자료를 지우기 시작했어요",
@@ -7096,11 +7096,11 @@
     {
       "id": "cloze_c1_0031",
       "level": "c1",
-      "sentenceKo": "추측이 커지는 걸 막기 위해 잠정 결과라도 ＿＿＿.",
+      "sentenceKo": "추측이 커지는 걸 막기 위해 잠정 결과라도 먼저 알리기로 하고 ＿＿＿.",
       "answer": "발표 시점을 앞당겼어요",
-      "fullKo": "추측이 커지는 걸 막기 위해 잠정 결과라도 발표 시점을 앞당겼어요.",
-      "de": "Um weitere Spekulationen zu verhindern, wurde selbst die vorläufige Mitteilung vorgezogen.",
-      "en": "To stop speculation from growing, we brought the announcement forward even though the results were preliminary.",
+      "fullKo": "추측이 커지는 걸 막기 위해 잠정 결과라도 먼저 알리기로 하고 발표 시점을 앞당겼어요.",
+      "de": "Um weiteren Spekulationen vorzubeugen, haben wir die Bekanntgabe vorgezogen und zunächst die vorläufigen Ergebnisse veröffentlicht.",
+      "en": "To keep speculation from growing, we moved up the announcement and shared the preliminary results.",
       "distractors": [
         "발표를 무기한 미뤘어요",
         "조사를 바로 끝냈어요",
@@ -7126,11 +7126,11 @@
     {
       "id": "cloze_c1_0033",
       "level": "c1",
-      "sentenceKo": "불편한 제한일수록 왜 필요한지 ＿＿＿.",
+      "sentenceKo": "불편이 큰 제한일수록 시민이 필요성을 판단할 수 있게 ＿＿＿.",
       "answer": "조치의 근거를 함께 공개해야 해요",
-      "fullKo": "불편한 제한일수록 왜 필요한지 조치의 근거를 함께 공개해야 해요.",
-      "de": "Gerade bei belastenden Einschränkungen sollte die Begründung der Maßnahme mitveröffentlicht werden.",
-      "en": "The more burdensome a restriction is, the more important it is to disclose the basis for it.",
+      "fullKo": "불편이 큰 제한일수록 시민이 필요성을 판단할 수 있게 조치의 근거를 함께 공개해야 해요.",
+      "de": "Je belastender eine Einschränkung ist, desto wichtiger ist es, die Gründe für die Maßnahme offenzulegen, damit die Bevölkerung beurteilen kann, ob sie nötig ist.",
+      "en": "The more burdensome a restriction is, the more important it is to disclose the reasons for it so the public can judge whether it is necessary.",
       "distractors": [
         "결정자 이름만 알려야 해요",
         "반대 의견을 막아야 해요",
@@ -7174,8 +7174,8 @@
       "sentenceKo": "잘못 전한 수치가 확인되면 이유와 영향을 설명하며 ＿＿＿.",
       "answer": "책임 있게 정정해야 합니다",
       "fullKo": "잘못 전한 수치가 확인되면 이유와 영향을 설명하며 책임 있게 정정해야 합니다.",
-      "de": "Wenn eine falsche Zahl bestätigt wird, muss sie mit Erklärung zu Ursache und Auswirkung verantwortungsvoll korrigiert werden.",
-      "en": "When a reported figure is found to be wrong, it should be corrected responsibly with an explanation of why and what it affects.",
+      "de": "Stellt sich eine veröffentlichte Zahl als falsch heraus, muss sie korrigiert werden. Zu einer verantwortungsvollen Korrektur gehört auch, Ursache und Folgen zu erklären.",
+      "en": "If a reported figure turns out to be wrong, it must be corrected responsibly, with an explanation of how the error arose and what it affects.",
       "distractors": [
         "조용히 삭제해야 합니다",
         "처음 발표를 고집해야 합니다",
@@ -7204,7 +7204,7 @@
       "sentenceKo": "설치 가격만 보지 말고 앞으로 들 ＿＿＿.",
       "answer": "유지 비용까지 따져 봐야 해요",
       "fullKo": "설치 가격만 보지 말고 앞으로 들 유지 비용까지 따져 봐야 해요.",
-      "de": "Man sollte nicht nur den Anschaffungspreis sehen, sondern auch die künftigen laufenden Kosten abwägen.",
+      "de": "Neben den Installationskosten sollte man auch die künftigen Wartungskosten berücksichtigen.",
       "en": "We should look beyond the installation price and consider future maintenance costs too.",
       "distractors": [
         "디자인만 골라야 해요",
@@ -7219,7 +7219,7 @@
       "sentenceKo": "수거함은 보기 좋은 곳보다 사람들이 ＿＿＿.",
       "answer": "실제로 지나는 동선을 고려해 놓아야 해요",
       "fullKo": "수거함은 보기 좋은 곳보다 사람들이 실제로 지나는 동선을 고려해 놓아야 해요.",
-      "de": "Sammelbehälter sollten nicht nur gut aussehen, sondern dort stehen, wo Menschen tatsächlich vorbeikommen.",
+      "de": "Sammelbehälter sollten dort stehen, wo die Menschen tatsächlich vorbeikommen. Ausschlaggebend ist der Weg, den sie nehmen, auch wenn ein anderer Standort schöner aussieht.",
       "en": "Collection bins should be placed based on where people actually walk, not just where they look good.",
       "distractors": [
         "눈에 안 띄는 곳에 숨겨야 해요",
@@ -7235,7 +7235,7 @@
       "answer": "절약 효과가 눈에 보이기 시작했어요",
       "fullKo": "전기 사용량이 매달 공개되자 절약 효과가 눈에 보이기 시작했어요.",
       "de": "Als der Stromverbrauch monatlich veröffentlicht wurde, wurden die Einsparerfolge sichtbar.",
-      "en": "Once electricity use was published each month, the savings began to become visible.",
+      "en": "Once electricity use was reported monthly, the savings started to show.",
       "distractors": [
         "참여 이유가 사라지기 시작했어요",
         "사용량이 감춰지기 시작했어요",
@@ -7261,11 +7261,11 @@
     {
       "id": "cloze_c1_0042",
       "level": "c1",
-      "sentenceKo": "대중교통 간격을 줄이면 차를 두고 올 수 있는 ＿＿＿.",
+      "sentenceKo": "대중교통의 배차 간격을 줄이면 자가용 없이 이동할 수 있는 ＿＿＿.",
       "answer": "선택의 폭이 넓어져요",
-      "fullKo": "대중교통 간격을 줄이면 차를 두고 올 수 있는 선택의 폭이 넓어져요.",
-      "de": "Kürzere Taktzeiten im Nahverkehr erweitern die Möglichkeit, das Auto stehen zu lassen.",
-      "en": "More frequent public transport broadens people's options for leaving the car at home.",
+      "fullKo": "대중교통의 배차 간격을 줄이면 자가용 없이 이동할 수 있는 선택의 폭이 넓어져요.",
+      "de": "Wenn Busse und Bahnen öfter fahren, gibt es mehr Möglichkeiten, ohne Auto unterwegs zu sein.",
+      "en": "When public transit runs more often, people have more ways to get around without a car.",
       "distractors": [
         "이동 시간이 사라져요",
         "모든 비용이 같아져요",
@@ -7294,8 +7294,8 @@
       "sentenceKo": "새 건물을 짓기 전에 비어 있는 주민센터 같은 ＿＿＿.",
       "answer": "기존 시설을 활용할 수 있는지 살펴봤어요",
       "fullKo": "새 건물을 짓기 전에 비어 있는 주민센터 같은 기존 시설을 활용할 수 있는지 살펴봤어요.",
-      "de": "Bevor wir neu bauen, prüften wir, ob sich freie Räume im Bürgerzentrum nutzen lassen.",
-      "en": "Before constructing a new building, we checked whether unused space in the community center could be used.",
+      "de": "Vor dem Bau eines neuen Gebäudes prüften wir, ob sich vorhandene Einrichtungen wie ein leer stehendes Bürgerzentrum nutzen lassen.",
+      "en": "Before building anything new, we checked whether we could use existing facilities, such as a vacant community center.",
       "distractors": [
         "새 부지를 바로 샀어요",
         "빈 공간을 계속 잠가 뒀어요",
@@ -7309,7 +7309,7 @@
       "sentenceKo": "충전기를 설치하기 전에 시간대별 이용 기록으로 ＿＿＿.",
       "answer": "예상 수요를 산정했어요",
       "fullKo": "충전기를 설치하기 전에 시간대별 이용 기록으로 예상 수요를 산정했어요.",
-      "de": "Vor der Installation der Ladestationen wurde der erwartete Bedarf anhand zeitlicher Nutzungsdaten berechnet.",
+      "de": "Vor dem Einbau der Ladestationen wurde der Bedarf anhand von Nutzungsdaten geschätzt, die nach Tageszeit aufgeschlüsselt waren.",
       "en": "Before installing chargers, we estimated demand using usage records by time of day.",
       "distractors": [
         "원하는 숫자를 정했어요",
@@ -7340,7 +7340,7 @@
       "answer": "보여 주기식 대책에 그칠 가능성이 커요",
       "fullKo": "사진 촬영 뒤에 관리가 멈춘다면 보여 주기식 대책에 그칠 가능성이 커요.",
       "de": "Wenn die Pflege nach dem Fototermin endet, bleibt die Maßnahme wahrscheinlich reine Symbolik.",
-      "en": "If maintenance stops after the photo opportunity, the measure is likely to be little more than a show.",
+      "en": "If maintenance stops after the photo op, the measure will probably turn out to be little more than a token gesture.",
       "distractors": [
         "생활 변화로 이어질 가능성이 커요",
         "비용이 줄어들 가능성이 커요",
@@ -13813,7 +13813,7 @@
       "sentenceKo": "소설에서 '＿＿＿'라는 호칭은 환영의 뜻을 담으면서도 집안일에 대한 기대를 드러낸다.",
       "answer": "우리 며느리",
       "fullKo": "소설에서 '우리 며느리'라는 호칭은 환영의 뜻을 담으면서도 집안일에 대한 기대를 드러낸다.",
-      "de": "Im Roman drückt die Anrede „unsere Schwiegertochter“ Zugehörigkeit aus, vermittelt aber zugleich Erwartungen an die Hausarbeit.",
+      "de": "Die Bezeichnung „unsere Schwiegertochter“ signalisiert im Roman ein Willkommen, lässt aber zugleich Erwartungen an ihre Mitarbeit im Haushalt erkennen.",
       "en": "In the novel, the phrase “our daughter-in-law” expresses acceptance while also conveying expectations about housework.",
       "distractors": [
         "프레임을 드러내다",
@@ -13843,8 +13843,8 @@
       "sentenceKo": "이 글은 '우리 가족'이라는 ＿＿＿이 누구를 포함하고 누구를 배제하는지 분석한다.",
       "answer": "소속 프레임",
       "fullKo": "이 글은 '우리 가족'이라는 소속 프레임이 누구를 포함하고 누구를 배제하는지 분석한다.",
-      "de": "Der Text untersucht, wen der Zugehörigkeitsrahmen „unsere Familie“ einschließt und wen er ausschließt.",
-      "en": "The text examines whom the framing of “our family” includes and whom it excludes.",
+      "de": "Der Text untersucht, wen die Bezeichnung „unsere Familie“ als zugehörig einordnet und wen sie ausschließt.",
+      "en": "The text analyzes how the phrase “our family” defines who belongs and who is left out.",
       "distractors": [
         "보이지 않는 일",
         "분배 기준",
@@ -13858,8 +13858,8 @@
       "sentenceKo": "이 글에서 ＿＿＿는 '며느리니까 해야 한다'처럼 가족 구성원의 의무를 규정하는 표현을 뜻한다.",
       "answer": "역할 언어",
       "fullKo": "이 글에서 역할 언어는 '며느리니까 해야 한다'처럼 가족 구성원의 의무를 규정하는 표현을 뜻한다.",
-      "de": "In diesem Text bezeichnet Rollensprache Formulierungen, die Familienmitgliedern Pflichten zuschreiben, etwa „Das gehört sich für eine Schwiegertochter“.",
-      "en": "In this text, role-based language means expressions that assign duties to family members, such as “A daughter-in-law should do that.”",
+      "de": "Der Text verwendet den Ausdruck für Formulierungen, die Familienmitgliedern Pflichten zuschreiben, etwa „Als Schwiegertochter musst du das machen“.",
+      "en": "In this text, the term refers to phrases that assign duties to family members, such as “You have to do it because you're the daughter-in-law.”",
       "distractors": [
         "침묵의 동의",
         "권고",
@@ -13978,8 +13978,8 @@
       "sentenceKo": "소설의 주인공은 가족 안에서 자신의 ＿＿＿ 오랫동안 미뤄 온 갈등과 마주한다.",
       "answer": "자리를 재협상하다가",
       "fullKo": "소설의 주인공은 가족 안에서 자신의 자리를 재협상하다가 오랫동안 미뤄 온 갈등과 마주한다.",
-      "de": "Als die Hauptfigur ihren Platz in der Familie neu aushandelt, stößt sie auf Konflikte, die lange aufgeschoben wurden.",
-      "en": "As the protagonist renegotiates their place in the family, they confront conflicts that have long been put off.",
+      "de": "Als die Hauptfigur ihre Stellung in der Familie neu aushandelt, muss sie sich einem lange aufgeschobenen Konflikt stellen.",
+      "en": "As the protagonist renegotiates their place in the family, they face a conflict that has long been put off.",
       "distractors": [
         "프레임을 드러내자",
         "공평을 설계하자",
@@ -14008,7 +14008,7 @@
       "sentenceKo": "이 보고서는 명절 가사 노동의 ＿＿＿이 어떻게 유지되는지 인터뷰를 통해 살펴본다.",
       "answer": "성별 분업",
       "fullKo": "이 보고서는 명절 가사 노동의 성별 분업이 어떻게 유지되는지 인터뷰를 통해 살펴본다.",
-      "de": "Der Bericht untersucht anhand von Interviews, wie die geschlechtliche Arbeitsteilung bei der Hausarbeit an Feiertagen fortbesteht.",
+      "de": "Der Bericht untersucht anhand von Interviews, wie die geschlechtsspezifische Arbeitsteilung im Haushalt an Feiertagen fortbesteht.",
       "en": "The report uses interviews to examine how the gendered division of domestic labor during holidays is maintained.",
       "distractors": [
         "돌봄 부담",
@@ -14020,10 +14020,10 @@
     {
       "id": "cloze_c1_0067",
       "level": "c1",
-      "sentenceKo": "＿＿＿이 한 사람에게 집중되면 유급 노동과 휴식에 쓸 수 있는 시간이 줄어들 수 있다.",
+      "sentenceKo": "＿＿＿이 한 사람에게 쏠리면 유급 노동과 휴식에 쓸 시간이 줄어들 수 있다.",
       "answer": "돌봄 부담",
-      "fullKo": "돌봄 부담이 한 사람에게 집중되면 유급 노동과 휴식에 쓸 수 있는 시간이 줄어들 수 있다.",
-      "de": "Konzentriert sich die Sorgearbeit auf eine Person, kann ihr weniger Zeit für Erwerbsarbeit und Erholung bleiben.",
+      "fullKo": "돌봄 부담이 한 사람에게 쏠리면 유급 노동과 휴식에 쓸 시간이 줄어들 수 있다.",
+      "de": "Wenn eine Person die Hauptlast der Sorgearbeit trägt, kann ihr weniger Zeit für Erwerbsarbeit und Erholung bleiben.",
       "en": "When the burden of care falls on one person, it may leave them less time for paid work and rest.",
       "distractors": [
         "보이지 않는 일",
@@ -14083,7 +14083,7 @@
       "sentenceKo": "명절 노동을 논하는 글은 일을 나누는 기준과 함께 ＿＿＿의 문제도 제기한다.",
       "answer": "휴식권",
       "fullKo": "명절 노동을 논하는 글은 일을 나누는 기준과 함께 휴식권의 문제도 제기한다.",
-      "de": "Der Text über Arbeit an Feiertagen thematisiert neben der Aufgabenverteilung auch das Recht auf Erholung.",
+      "de": "Der Text zur Arbeit an Feiertagen behandelt die Frage nach dem Recht auf Erholung ebenso wie die Kriterien für die Aufgabenverteilung.",
       "en": "The text on holiday labor raises the question of the right to rest alongside criteria for sharing tasks.",
       "distractors": [
         "보이지 않는 일",
@@ -20365,15 +20365,15 @@
     {
       "id": "cloze_c1_0082",
       "level": "c1",
-      "sentenceKo": "＿＿＿는 자료가 뒷받침하는 수준에 맞춰요.",
+      "sentenceKo": "설문 결과를 인과관계의 근거로 제시할 때는 자료가 뒷받침하는 수준에 맞춰 ＿＿＿를 조절해요.",
       "answer": "주장의 강도",
-      "fullKo": "주장의 강도는 자료가 뒷받침하는 수준에 맞춰요.",
-      "de": "Ich passe die Stärke der Aussage daran an, was die Daten tatsächlich belegen.",
-      "en": "I calibrate the strength of the claim to what the data can support.",
+      "fullKo": "설문 결과를 인과관계의 근거로 제시할 때는 자료가 뒷받침하는 수준에 맞춰 주장의 강도를 조절해요.",
+      "de": "Wer Umfrageergebnisse als Belege für einen Kausalzusammenhang anführt, muss die Aussage darauf abstimmen, was die Daten tatsächlich stützen.",
+      "en": "When citing survey results as evidence of a causal relationship, adjust the strength of the claim to what the data actually support.",
       "distractors": [
-        "소화제",
-        "락커",
-        "인과"
+        "발표 순서",
+        "질문 개수",
+        "표본 크기"
       ],
       "topic": "Evidenzvorbehalt"
     },
@@ -20410,11 +20410,11 @@
     {
       "id": "cloze_c1_0085",
       "level": "c1",
-      "sentenceKo": "기사에서 상관관계만을 근거로 ＿＿＿을 하면 독자가 연구 결과를 오해할 수 있다.",
+      "sentenceKo": "통계 검토에서는 ＿＿＿에 앞서 제삼의 변수가 두 지표에 영향을 줬는지 살펴야 한다.",
       "answer": "인과 단정",
-      "fullKo": "기사에서 상관관계만을 근거로 인과 단정을 하면 독자가 연구 결과를 오해할 수 있다.",
-      "de": "Wenn ein Artikel allein aus einer Korrelation auf Kausalität schließt, können Lesende die Forschungsergebnisse missverstehen.",
-      "en": "Readers may misunderstand research findings if an article asserts causation based only on a correlation.",
+      "fullKo": "통계 검토에서는 인과 단정에 앞서 제삼의 변수가 두 지표에 영향을 줬는지 살펴야 한다.",
+      "de": "Bei der statistischen Prüfung muss geklärt werden, ob eine Drittvariable beide Indikatoren beeinflusst hat, bevor man einen Kausalzusammenhang behauptet.",
+      "en": "Before drawing a causal conclusion from the statistics, check whether a third variable affected both indicators.",
       "distractors": [
         "감정",
         "실효성",
@@ -20443,8 +20443,8 @@
       "sentenceKo": "유리한 결과만 제시하는 ＿＿＿를 막으려면 분석한 지표를 모두 공개해야 한다.",
       "answer": "선택 보고",
       "fullKo": "유리한 결과만 제시하는 선택 보고를 막으려면 분석한 지표를 모두 공개해야 한다.",
-      "de": "Um zu verhindern, dass nur günstige Ergebnisse berichtet werden, sollten alle untersuchten Kennzahlen offengelegt werden.",
-      "en": "Preventing selective reporting of favorable results requires disclosing all the measures analyzed.",
+      "de": "Um zu verhindern, dass nur günstige Ergebnisse berichtet werden, müssen alle untersuchten Kennzahlen offengelegt werden.",
+      "en": "To prevent selective reporting of favorable results, all the measures analyzed must be disclosed.",
       "distractors": [
         "표집 오류",
         "분석 단위",
@@ -20545,11 +20545,11 @@
     {
       "id": "cloze_c1_0094",
       "level": "c1",
-      "sentenceKo": "확인 전에는 ＿＿＿가 필요하며, 다음 확인 시각을 안내해야 합니다.",
+      "sentenceKo": "사실관계가 확인될 때까지는 ＿＿＿ 원칙을 지키고 다음 확인 시각을 안내해야 합니다.",
       "answer": "속보 자제",
-      "fullKo": "확인 전에는 속보 자제가 필요하며, 다음 확인 시각을 안내해야 합니다.",
-      "de": "Vor der Prüfung sollten Eilmeldungen zurückgehalten und der Zeitpunkt der nächsten Überprüfung genannt werden.",
-      "en": "Before verification, breaking updates should be held back and the next check time made clear.",
+      "fullKo": "사실관계가 확인될 때까지는 속보 자제 원칙을 지키고 다음 확인 시각을 안내해야 합니다.",
+      "de": "Solange die Fakten noch nicht bestätigt sind, müssen wir mit Eilmeldungen zurückhaltend sein und angeben, wann wir die Angaben erneut prüfen.",
+      "en": "Until the facts are verified, we need to hold off on breaking news and say when we will check again.",
       "distractors": [
         "즉시 보도",
         "자료 삭제",
@@ -20575,11 +20575,11 @@
     {
       "id": "cloze_c1_0096",
       "level": "c1",
-      "sentenceKo": "＿＿＿를 설명하기 전에 축의 의미부터 확인해요.",
+      "sentenceKo": "브리핑에서 ＿＿＿를 설명하기 전에 그래프에 표시된 두 축의 단위부터 확인해요.",
       "answer": "시각 자료",
-      "fullKo": "시각 자료를 설명하기 전에 축의 의미부터 확인해요.",
-      "de": "Bevor ich die Grafik erkläre, prüfe ich, was die Achsen bedeuten.",
-      "en": "Before explaining the chart, I check what its axes mean.",
+      "fullKo": "브리핑에서 시각 자료를 설명하기 전에 그래프에 표시된 두 축의 단위부터 확인해요.",
+      "de": "Bevor ich die Grafik beim Briefing erläutere, prüfe ich zuerst, in welchen Einheiten beide Achsen beschriftet sind.",
+      "en": "Before presenting the chart at a briefing, I check the units shown on both axes.",
       "distractors": [
         "참가 안내",
         "발표 순서",
@@ -20698,8 +20698,8 @@
       "sentenceKo": "＿＿＿에 등록된 가구만 조사하면 등록되지 않은 가구의 의견은 빠질 수 있다.",
       "answer": "표집틀",
       "fullKo": "표집틀에 등록된 가구만 조사하면 등록되지 않은 가구의 의견은 빠질 수 있다.",
-      "de": "Wer nur Haushalte aus dem Auswahlrahmen befragt, erfasst möglicherweise nicht die Meinungen nicht registrierter Haushalte.",
-      "en": "Surveying only households listed in the sampling frame may leave out the views of unregistered households.",
+      "de": "Wer nur Haushalte aus dem Auswahlrahmen befragt, kann die Sichtweisen der Haushalte übersehen, die darin nicht erfasst sind.",
+      "en": "Surveying only households listed in the sampling frame may leave out the views of those that are missing from it.",
       "distractors": [
         "문항 유도",
         "무응답 처리",
@@ -20728,7 +20728,7 @@
       "sentenceKo": "설문이 길어 ＿＿＿이 커지면 뒤쪽 문항의 응답 품질이 떨어질 수 있어요.",
       "answer": "응답 부담",
       "fullKo": "설문이 길어 응답 부담이 커지면 뒤쪽 문항의 응답 품질이 떨어질 수 있어요.",
-      "de": "Wenn ein Fragebogen lang ist und die Antwortlast steigt, kann die Qualität der Antworten auf spätere Fragen sinken.",
+      "de": "Wenn ein langer Fragebogen die Befragten stark beansprucht, kann die Qualität ihrer Antworten gegen Ende sinken.",
       "en": "If a survey is long and responding becomes burdensome, the quality of answers to later questions may decline.",
       "distractors": [
         "귀성길",
@@ -20740,11 +20740,11 @@
     {
       "id": "cloze_c1_0107",
       "level": "c1",
-      "sentenceKo": "＿＿＿이 같은 의미를 갖는지 검토한 뒤 평균값을 사용할지 결정해야 한다.",
+      "sentenceKo": "＿＿＿이 실제로 같은 크기의 차이를 나타내는지 확인한 뒤 평균값을 사용할지 결정해야 한다.",
       "answer": "척도 간격",
-      "fullKo": "척도 간격이 같은 의미를 갖는지 검토한 뒤 평균값을 사용할지 결정해야 한다.",
-      "de": "Ob ein Mittelwert verwendet wird, sollte erst nach Prüfung entschieden werden, ob die Skalenabstände gleichbedeutend sind.",
-      "en": "Whether to use a mean should be decided after examining whether the intervals on the scale represent equal differences.",
+      "fullKo": "척도 간격이 실제로 같은 크기의 차이를 나타내는지 확인한 뒤 평균값을 사용할지 결정해야 한다.",
+      "de": "Bevor entschieden wird, ob ein Mittelwert sinnvoll ist, muss geprüft werden, ob gleich große Skalenabstände tatsächlich gleich große Unterschiede abbilden.",
+      "en": "Before deciding whether to use a mean, check whether the intervals on the scale represent equal differences.",
       "distractors": [
         "잠재력",
         "관광",
@@ -20755,11 +20755,11 @@
     {
       "id": "cloze_c1_0108",
       "level": "c1",
-      "sentenceKo": "＿＿＿ 과정에서는 인터뷰 자료에서 새로운 범주를 도출하고 그 근거를 기록한다.",
+      "sentenceKo": "＿＿＿ 단계에서는 인터뷰 자료를 읽으며 새로운 범주를 도출하고 분류의 근거를 기록한다.",
       "answer": "개방형 코딩",
-      "fullKo": "개방형 코딩 과정에서는 인터뷰 자료에서 새로운 범주를 도출하고 그 근거를 기록한다.",
-      "de": "Beim offenen Kodieren werden aus dem Interviewmaterial neue Kategorien entwickelt und ihre Grundlagen dokumentiert.",
-      "en": "Open coding involves developing new categories from interview material and documenting the basis for them.",
+      "fullKo": "개방형 코딩 단계에서는 인터뷰 자료를 읽으며 새로운 범주를 도출하고 분류의 근거를 기록한다.",
+      "de": "Beim offenen Kodieren wird das Interviewmaterial gelesen, um neue Kategorien zu bilden. Dabei wird auch festgehalten, warum einzelne Aussagen einer Kategorie zugeordnet werden.",
+      "en": "During open coding, we read the interview material, develop new categories, and record the basis for our classifications.",
       "distractors": [
         "문항 유도",
         "무응답 처리",
@@ -20770,11 +20770,11 @@
     {
       "id": "cloze_c1_0109",
       "level": "c1",
-      "sentenceKo": "여론조사의 ＿＿＿이 선거 직후였다는 점을 결과 해석에 반영해야 한다.",
+      "sentenceKo": "여론조사 자료의 ＿＿＿이 선거 직후였다는 점을 결과 해석에 반영해야 한다.",
       "answer": "수집 시점",
-      "fullKo": "여론조사의 수집 시점이 선거 직후였다는 점을 결과 해석에 반영해야 한다.",
+      "fullKo": "여론조사 자료의 수집 시점이 선거 직후였다는 점을 결과 해석에 반영해야 한다.",
       "de": "Bei der Interpretation der Umfrageergebnisse ist zu berücksichtigen, dass die Daten unmittelbar nach der Wahl erhoben wurden.",
-      "en": "Interpretation of the poll needs to take into account that the data was collected immediately after the election.",
+      "en": "When interpreting the poll results, we need to consider that the data were collected right after the election.",
       "distractors": [
         "통역",
         "서술",
@@ -20849,7 +20849,7 @@
       "answer": "절대 건수",
       "fullKo": "비율의 변화를 실제 규모와 연결해 해석하려면 절대 건수도 함께 제시해야 해요.",
       "de": "Um eine Veränderung der Quote in ihrer tatsächlichen Größenordnung einzuordnen, müssen wir auch die absolute Fallzahl angeben.",
-      "en": "To relate a change in rates to its actual scale, we also need to report the absolute number of cases.",
+      "en": "To understand how many cases a change in the rate represents, we also need to report the absolute number of cases.",
       "distractors": [
         "신뢰 구간",
         "관측 공백",
@@ -20860,11 +20860,11 @@
     {
       "id": "cloze_c1_0115",
       "level": "c1",
-      "sentenceKo": "안전 조치를 도입하더라도 ＿＿＿이 남을 수 있다는 점을 설명해야 한다.",
+      "sentenceKo": "안전 조치를 도입한 뒤에도 얼마만큼의 ＿＿＿이 있을 수 있는지 설명해야 한다.",
       "answer": "잔여 위험",
-      "fullKo": "안전 조치를 도입하더라도 잔여 위험이 남을 수 있다는 점을 설명해야 한다.",
-      "de": "Auch nach Einführung von Sicherheitsmaßnahmen sollte erklärt werden, dass ein Restrisiko bestehen bleiben kann.",
-      "en": "Even after safety measures are introduced, it should be explained that some residual risk may remain.",
+      "fullKo": "안전 조치를 도입한 뒤에도 얼마만큼의 잔여 위험이 있을 수 있는지 설명해야 한다.",
+      "de": "Auch nach Einführung von Sicherheitsmaßnahmen muss erläutert werden, wie groß das verbleibende Risiko sein kann.",
+      "en": "Even after safety measures are introduced, the potential extent of any residual risk must be explained.",
       "distractors": [
         "지갑",
         "여권",
@@ -20950,11 +20950,11 @@
     {
       "id": "cloze_c1_0121",
       "level": "c1",
-      "sentenceKo": "위험 ＿＿＿은 차분하게 유지하되 필요한 조치의 긴급성까지 낮추어서는 안 된다.",
+      "sentenceKo": "위험을 알릴 때는 ＿＿＿을 차분하게 유지하되 대피가 시급하다는 점은 분명히 전달해야 한다.",
       "answer": "소통 톤",
-      "fullKo": "위험 소통 톤은 차분하게 유지하되 필요한 조치의 긴급성까지 낮추어서는 안 된다.",
-      "de": "Der Ton der Risikokommunikation sollte ruhig bleiben, ohne die Dringlichkeit notwendiger Maßnahmen herunterzuspielen.",
-      "en": "Risk communication should remain calm without downplaying the urgency of necessary action.",
+      "fullKo": "위험을 알릴 때는 소통 톤을 차분하게 유지하되 대피가 시급하다는 점은 분명히 전달해야 한다.",
+      "de": "Bei der Risikokommunikation muss der Ton ruhig bleiben, zugleich muss deutlich werden, dass die Evakuierung dringend ist.",
+      "en": "When communicating a risk, keep the tone calm while making clear that evacuation is urgent.",
       "distractors": [
         "꽃병",
         "노란색",
@@ -21025,11 +21025,11 @@
     {
       "id": "cloze_c1_0126",
       "level": "c1",
-      "sentenceKo": "초기 설치비와 ＿＿＿을 구분해서 적습니다.",
+      "sentenceKo": "예산안을 비교할 때는 초기 설치비와 해마다 발생하는 ＿＿＿을 구분해서 적습니다.",
       "answer": "유지·관리 비용",
-      "fullKo": "초기 설치비와 유지·관리 비용을 구분해서 적습니다.",
-      "de": "Ich führe die anfänglichen Installationskosten und die laufenden Wartungskosten getrennt auf.",
-      "en": "I list initial installation costs and ongoing maintenance costs separately.",
+      "fullKo": "예산안을 비교할 때는 초기 설치비와 해마다 발생하는 유지·관리 비용을 구분해서 적습니다.",
+      "de": "Beim Vergleich der Haushaltsentwürfe führe ich die anfänglichen Installationskosten und die jährlichen Wartungs- und Betriebskosten getrennt auf.",
+      "en": "When comparing budget proposals, I list initial installation costs separately from annual upkeep costs.",
       "distractors": [
         "공휴일",
         "인터넷",
@@ -21085,11 +21085,11 @@
     {
       "id": "cloze_c1_0130",
       "level": "c1",
-      "sentenceKo": "＿＿＿이 앱 전용 절차라면 창구에서도 예약할 수 있게 해요.",
+      "sentenceKo": "앱으로만 신청해야 해서 ＿＿＿이 생긴다면 창구에서도 예약할 수 있게 해요.",
       "answer": "예약 장벽",
-      "fullKo": "예약 장벽이 앱 전용 절차라면 창구에서도 예약할 수 있게 해요.",
-      "de": "Wenn die Buchung nur per App möglich ist und dadurch eine Hürde entsteht, ermögliche ich auch Reservierungen am Schalter.",
-      "en": "If requiring an app creates a booking barrier, I also allow reservations at a service desk.",
+      "fullKo": "앱으로만 신청해야 해서 예약 장벽이 생긴다면 창구에서도 예약할 수 있게 해요.",
+      "de": "Wenn eine Buchung nur per App möglich ist und dadurch eine Hürde entsteht, bieten wir Buchungen auch am Schalter an.",
+      "en": "If app-only booking creates a barrier, we also make it possible to book at a service desk.",
       "distractors": [
         "군인",
         "밖",
@@ -21130,11 +21130,11 @@
     {
       "id": "cloze_c1_0133",
       "level": "c1",
-      "sentenceKo": "＿＿＿이 한국어 안내로 제한된다면 다른 언어로 된 요약도 덧붙여요.",
+      "sentenceKo": "한국어 안내만으로 ＿＿＿이 어렵다면 다른 언어로 요약한 내용을 덧붙여요.",
       "answer": "정보 접근",
-      "fullKo": "정보 접근이 한국어 안내로 제한된다면 다른 언어로 된 요약도 덧붙여요.",
-      "de": "Wenn die Informationen nur auf Koreanisch zugänglich sind, ergänze ich eine Zusammenfassung in einer weiteren Sprache.",
-      "en": "If access to the information is limited to Korean, I add a summary in another language.",
+      "fullKo": "한국어 안내만으로 정보 접근이 어렵다면 다른 언어로 요약한 내용을 덧붙여요.",
+      "de": "Wenn Hinweise ausschließlich auf Koreanisch den Zugang zu Informationen erschweren, ergänzen wir Zusammenfassungen in anderen Sprachen.",
+      "en": "If Korean-only instructions make information difficult to access, we add summaries in other languages.",
       "distractors": [
         "주인",
         "셋",
@@ -21145,11 +21145,11 @@
     {
       "id": "cloze_c1_0134",
       "level": "c1",
-      "sentenceKo": "＿＿＿에 계단만 있는지 점검하고 이동이 어려운 이용자를 위한 대안을 마련했다.",
+      "sentenceKo": "＿＿＿에 계단을 피할 길이 있는지 점검하고 이동이 어려운 이용자를 위한 대안을 마련했다.",
       "answer": "현장 동선",
-      "fullKo": "현장 동선에 계단만 있는지 점검하고 이동이 어려운 이용자를 위한 대안을 마련했다.",
-      "de": "Die Wege vor Ort wurden auf Treppen überprüft und Alternativen für Menschen mit eingeschränkter Mobilität geschaffen.",
-      "en": "Routes on site were checked for stairs, and alternatives were provided for users with limited mobility.",
+      "fullKo": "현장 동선에 계단을 피할 길이 있는지 점검하고 이동이 어려운 이용자를 위한 대안을 마련했다.",
+      "de": "Es wurde geprüft, ob es vor Ort stufenfreie Wege gibt. Für Menschen mit eingeschränkter Mobilität wurden Alternativen vorgesehen.",
+      "en": "The routes on site were checked for step-free access, and alternatives were arranged for users with limited mobility.",
       "distractors": [
         "접근 비용",
         "유지 부담",
@@ -21160,15 +21160,15 @@
     {
       "id": "cloze_c1_0135",
       "level": "c1",
-      "sentenceKo": "＿＿＿에 인력 교대 계획이 빠지면 서비스가 중단될 수 있어요.",
+      "sentenceKo": "＿＿＿을 정할 때 교대 근무 계획이 빠지면 서비스가 중단될 수 있어요.",
       "answer": "지속 운영 조건",
-      "fullKo": "지속 운영 조건에 인력 교대 계획이 빠지면 서비스가 중단될 수 있어요.",
-      "de": "Fehlt ein Plan für den Personalwechsel in den Bedingungen für einen dauerhaften Betrieb, kann der Dienst ausfallen.",
-      "en": "If staff rotation is left out of the conditions for keeping the service running, the service may be interrupted.",
+      "fullKo": "지속 운영 조건을 정할 때 교대 근무 계획이 빠지면 서비스가 중단될 수 있어요.",
+      "de": "Wer den dauerhaften Betrieb plant, muss auch für die Besetzung der Schichten sorgen. Sonst kann der Dienst ausfallen.",
+      "en": "If shift coverage is left out of the plans for ongoing operations, the service could be interrupted.",
       "distractors": [
         "접근 비용",
         "유지 부담",
-        "선택권 축소"
+        "설문 기준"
       ],
       "topic": "Zugangskosten"
     },
@@ -21178,8 +21178,8 @@
       "sentenceKo": "운영 ＿＿＿로 이용 요금이 오르면 저소득층의 접근성이 낮아질 수 있다.",
       "answer": "비용 전가",
       "fullKo": "운영 비용 전가로 이용 요금이 오르면 저소득층의 접근성이 낮아질 수 있다.",
-      "de": "Werden Betriebskosten auf die Gebühren umgelegt, kann sich der Zugang für Menschen mit geringem Einkommen verschlechtern.",
-      "en": "Passing operating costs on through higher user fees may reduce access for people on low incomes.",
+      "de": "Werden Betriebskosten in Form höherer Gebühren auf die Nutzer umgelegt, kann sich der Zugang für Menschen mit geringem Einkommen verschlechtern.",
+      "en": "Passing operating costs on to users through higher fees may make the service less accessible to people with low incomes.",
       "distractors": [
         "무료",
         "한국어",
@@ -21235,11 +21235,11 @@
     {
       "id": "cloze_c1_0140",
       "level": "c1",
-      "sentenceKo": "참여자의 제안이 어떻게 반영되었는지 알려 주는 ＿＿＿이 있어야 공동 설계가 이어질 수 있다.",
+      "sentenceKo": "참여자의 제안과 그 반영 결과가 오가는 ＿＿＿ 구조가 있어야 공동 설계가 이어진다.",
       "answer": "피드백 순환",
-      "fullKo": "참여자의 제안이 어떻게 반영되었는지 알려 주는 피드백 순환이 있어야 공동 설계가 이어질 수 있다.",
-      "de": "Eine Rückmeldeschleife, die zeigt, wie Vorschläge aufgegriffen wurden, hilft, die gemeinsame Gestaltung fortzuführen.",
-      "en": "A feedback loop showing how participants' suggestions were used helps sustain co-design.",
+      "fullKo": "참여자의 제안과 그 반영 결과가 오가는 피드백 순환 구조가 있어야 공동 설계가 이어진다.",
+      "de": "Die gemeinsame Gestaltung kann nur weitergehen, wenn es eine Rückmeldeschleife gibt, in der Beteiligte Vorschläge einbringen und erfahren, wie diese aufgegriffen wurden.",
+      "en": "Co-design can continue only if there is a feedback loop through which participants can make suggestions and learn how those suggestions were incorporated.",
       "distractors": [
         "강점",
         "고민",
@@ -21283,8 +21283,8 @@
       "sentenceKo": "＿＿＿를 확보하기 어려우면 온라인 참여를 병행하는 방안을 검토해야 한다.",
       "answer": "접근 가능한 장소",
       "fullKo": "접근 가능한 장소를 확보하기 어려우면 온라인 참여를 병행하는 방안을 검토해야 한다.",
-      "de": "Lässt sich kein barrierefrei zugänglicher Veranstaltungsort finden, sollte eine zusätzliche Online-Teilnahme geprüft werden.",
-      "en": "If an accessible venue is difficult to secure, offering online participation as well should be considered.",
+      "de": "Wenn ein barrierefreier Veranstaltungsort schwer zu finden ist, muss geprüft werden, ob zusätzlich eine Online-Teilnahme möglich ist.",
+      "en": "If an accessible venue is difficult to secure, organizers need to consider offering online participation as well.",
       "distractors": [
         "원상복구",
         "아주머니",
@@ -21298,7 +21298,7 @@
       "sentenceKo": "다양한 언어를 쓰는 주민이 참여할 수 있도록 행사 예산에 ＿＿＿을 포함했다.",
       "answer": "통역 지원",
       "fullKo": "다양한 언어를 쓰는 주민이 참여할 수 있도록 행사 예산에 통역 지원을 포함했다.",
-      "de": "Das Veranstaltungsbudget enthielt Mittel für Dolmetschleistungen, damit Menschen mit unterschiedlichen Sprachen teilnehmen können.",
+      "de": "Im Veranstaltungsbudget waren Mittel fürs Dolmetschen vorgesehen, damit auch Anwohner teilnehmen konnten, die unterschiedliche Sprachen sprechen.",
       "en": "The event budget included interpreting support so residents who speak different languages could participate.",
       "distractors": [
         "안약",
@@ -21328,7 +21328,7 @@
       "sentenceKo": "잦은 회의로 생기는 ＿＿＿를 줄이기 위해 일정과 논의할 안건을 조정했다.",
       "answer": "참여 피로",
       "fullKo": "잦은 회의로 생기는 참여 피로를 줄이기 위해 일정과 논의할 안건을 조정했다.",
-      "de": "Um die Belastung durch häufige Treffen zu verringern, wurden Termine und Tagesordnungspunkte angepasst.",
+      "de": "Um der Beteiligungsmüdigkeit durch häufige Sitzungen entgegenzuwirken, wurden Termine und Tagesordnungspunkte angepasst.",
       "en": "The schedule and agenda were adjusted to reduce participation fatigue from frequent meetings.",
       "distractors": [
         "치마",
@@ -21403,7 +21403,7 @@
       "sentenceKo": "같은 부지에서 주차장을 늘리려면 ＿＿＿과 충돌하는 부분을 검토해야 한다.",
       "answer": "녹지 보전",
       "fullKo": "같은 부지에서 주차장을 늘리려면 녹지 보전과 충돌하는 부분을 검토해야 한다.",
-      "de": "Soll auf demselben Grundstück mehr Parkraum entstehen, müssen Konflikte mit dem Erhalt von Grünflächen geprüft werden.",
+      "de": "Sollen auf demselben Grundstück mehr Parkplätze entstehen, muss geprüft werden, wo das mit dem Erhalt der Grünflächen in Konflikt gerät.",
       "en": "Adding parking on the same site requires examining where it conflicts with preserving green space.",
       "distractors": [
         "빈손",
@@ -21460,9 +21460,9 @@
     {
       "id": "cloze_c1_0155",
       "level": "c1",
-      "sentenceKo": "장마철이라는 ＿＿＿을 고려해 외부 공사는 우기가 끝난 뒤로 계획했다.",
+      "sentenceKo": "장마철이라는 ＿＿＿을 고려해 외부 공사는 장마가 끝난 뒤로 계획했다.",
       "answer": "계절 제약",
-      "fullKo": "장마철이라는 계절 제약을 고려해 외부 공사는 우기가 끝난 뒤로 계획했다.",
+      "fullKo": "장마철이라는 계절 제약을 고려해 외부 공사는 장마가 끝난 뒤로 계획했다.",
       "de": "Unter Berücksichtigung der Regenzeit wurden die Außenarbeiten für die Zeit danach geplant.",
       "en": "Outdoor construction was scheduled after the rainy season to account for seasonal constraints.",
       "distractors": [
@@ -21478,8 +21478,8 @@
       "sentenceKo": "주민이 누릴 ＿＿＿을 설명할 때는 일부 집단에 생길 부담도 함께 밝혀야 한다.",
       "answer": "공유 편익",
       "fullKo": "주민이 누릴 공유 편익을 설명할 때는 일부 집단에 생길 부담도 함께 밝혀야 한다.",
-      "de": "Wer den gemeinsamen Nutzen für die Bevölkerung erklärt, sollte auch Belastungen für einzelne Gruppen offenlegen.",
-      "en": "When explaining shared benefits for residents, the burdens on particular groups should also be disclosed.",
+      "de": "Wer den gemeinsamen Nutzen für die Bewohner erläutert, muss auch offenlegen, welche Belastungen für einzelne Gruppen entstehen können.",
+      "en": "When explaining shared benefits for residents, it is also necessary to disclose any burdens that particular groups may face.",
       "distractors": [
         "대표작",
         "기한",
@@ -21508,7 +21508,7 @@
       "sentenceKo": "＿＿＿을 늘릴 때는 보행 안전과 주변 주민의 수면에 미칠 영향을 함께 살펴요.",
       "answer": "야간 조명",
       "fullKo": "야간 조명을 늘릴 때는 보행 안전과 주변 주민의 수면에 미칠 영향을 함께 살펴요.",
-      "de": "Bei zusätzlicher Nachtbeleuchtung prüfen wir sowohl die Sicherheit der zu Fuß Gehenden als auch mögliche Auswirkungen auf den Schlaf der Anwohnenden.",
+      "de": "Wenn die Beleuchtung nachts ausgeweitet wird, berücksichtigen wir sowohl die Sicherheit im Fußverkehr als auch die möglichen Folgen für den Schlaf der Anwohner.",
       "en": "When adding night lighting, we consider both pedestrian safety and possible effects on nearby residents’ sleep.",
       "distractors": [
         "시행",
@@ -21523,8 +21523,8 @@
       "sentenceKo": "시설의 ＿＿＿를 나누어 배정하면 여러 집단이 같은 공간을 공유할 수 있다.",
       "answer": "이용 시간대",
       "fullKo": "시설의 이용 시간대를 나누어 배정하면 여러 집단이 같은 공간을 공유할 수 있다.",
-      "de": "Werden einer Einrichtung unterschiedliche Nutzungszeiten zugewiesen, können mehrere Gruppen denselben Raum teilen.",
-      "en": "Allocating different usage hours allows several groups to share the same facility.",
+      "de": "Wenn die Nutzungszeiten einer Einrichtung aufgeteilt werden, können mehrere Gruppen dieselben Räume nutzen.",
+      "en": "Assigning separate time slots lets several groups share the same facility.",
       "distractors": [
         "임계치",
         "재배",
@@ -21539,7 +21539,7 @@
       "answer": "현장 실험",
       "fullKo": "한 달간의 현장 실험을 통해 소음과 통행 불편에 관한 주민 의견을 수집했다.",
       "de": "In einem einmonatigen Feldversuch wurden Rückmeldungen der Bevölkerung zu Lärm und Verkehrsbehinderungen gesammelt.",
-      "en": "A month-long field trial collected residents' feedback on noise and travel disruptions.",
+      "en": "The month-long field trial was used to gather residents' feedback on noise and travel disruptions.",
       "distractors": [
         "평일",
         "수건",
@@ -21598,8 +21598,8 @@
       "sentenceKo": "＿＿＿에는 검사 날짜뿐 아니라 발견한 문제와 후속 조치도 기록해야 한다.",
       "answer": "점검 로그",
       "fullKo": "점검 로그에는 검사 날짜뿐 아니라 발견한 문제와 후속 조치도 기록해야 한다.",
-      "de": "Ein Wartungsprotokoll sollte neben dem Prüfdatum auch festgestellte Probleme und Folgemaßnahmen enthalten.",
-      "en": "An inspection log should record problems found and follow-up action as well as the inspection date.",
+      "de": "Ein Prüfprotokoll muss neben dem Prüfdatum auch festgestellte Probleme und Folgemaßnahmen enthalten.",
+      "en": "An inspection log must record the inspection date, any problems found, and the action taken to follow up.",
       "distractors": [
         "사이",
         "경제",
@@ -21673,7 +21673,7 @@
       "sentenceKo": "＿＿＿ 절차가 복잡하면 고장 사실을 파악하고 대응하는 데 시간이 더 걸릴 수 있다.",
       "answer": "사용자 신고",
       "fullKo": "사용자 신고 절차가 복잡하면 고장 사실을 파악하고 대응하는 데 시간이 더 걸릴 수 있다.",
-      "de": "Ein kompliziertes Meldeverfahren für Nutzende kann die Erkennung und Behebung von Störungen verzögern.",
+      "de": "Ein kompliziertes Meldeverfahren für Nutzende kann die Erkennung von Störungen und die Reaktion darauf verzögern.",
       "en": "A complicated user-reporting process may delay identifying and responding to faults.",
       "distractors": [
         "홍보물",
@@ -21704,7 +21704,7 @@
       "answer": "외주 의존",
       "fullKo": "외주 의존이 높으면 간단한 수정도 계약 업체의 일정에 영향을 받을 수 있다.",
       "de": "Bei starker Abhängigkeit von externen Dienstleistern können selbst kleine Änderungen von deren Zeitplan abhängen.",
-      "en": "Heavy reliance on external contractors may make even small changes dependent on the contractor's schedule.",
+      "en": "Heavy reliance on outside contractors may make even small changes depend on their schedules.",
       "distractors": [
         "촛불",
         "인용",
@@ -23185,11 +23185,11 @@
     {
       "id": "cloze_c1_0174",
       "level": "c1",
-      "sentenceKo": "성급한 ＿＿＿는 오해를 만듭니다.",
+      "sentenceKo": "일부 지역의 사례만 전체 집단에 적용하는 성급한 ＿＿＿는 조사 결과의 신뢰도를 떨어뜨립니다.",
       "answer": "일반화",
-      "fullKo": "성급한 일반화는 오해를 만듭니다.",
-      "de": "Eine vorschnelle Verallgemeinerung erzeugt Missverständnisse.",
-      "en": "A hasty generalisation creates misunderstandings.",
+      "fullKo": "일부 지역의 사례만 전체 집단에 적용하는 성급한 일반화는 조사 결과의 신뢰도를 떨어뜨립니다.",
+      "de": "Eine vorschnelle Verallgemeinerung von Fällen aus wenigen Regionen auf die gesamte Gruppe mindert die Glaubwürdigkeit der Untersuchungsergebnisse.",
+      "en": "A hasty generalization from cases in a few regions to the entire group undermines the credibility of the findings.",
       "distractors": [
         "무보수",
         "규제",
@@ -23218,7 +23218,7 @@
       "sentenceKo": "＿＿＿를 주장하려면 원인으로 지목한 사건이 결과보다 먼저 일어났는지 확인해야 한다.",
       "answer": "인과",
       "fullKo": "인과를 주장하려면 원인으로 지목한 사건이 결과보다 먼저 일어났는지 확인해야 한다.",
-      "de": "Wer Kausalität behauptet, muss prüfen, ob die als Ursache bezeichnete Begebenheit vor dem Ergebnis lag.",
+      "de": "Wer einen Kausalzusammenhang behauptet, muss prüfen, ob das als Ursache angeführte Ereignis vor dem beobachteten Ergebnis eingetreten ist.",
       "en": "A claim of causation requires checking that the event identified as the cause occurred before the outcome.",
       "distractors": [
         "상관관계",
@@ -23230,11 +23230,11 @@
     {
       "id": "cloze_c1_0177",
       "level": "c1",
-      "sentenceKo": "참가자를 모으는 방식에 ＿＿＿이 있었습니다.",
+      "sentenceKo": "온라인으로만 모집하면 인터넷 이용이 잦은 사람이 과도하게 포함돼 표본에 ＿＿＿이 생길 수 있습니다.",
       "answer": "편향",
-      "fullKo": "참가자를 모으는 방식에 편향이 있었습니다.",
-      "de": "Bei der Auswahl der Teilnehmenden gab es eine Verzerrung.",
-      "en": "There was bias in how participants were recruited.",
+      "fullKo": "온라인으로만 모집하면 인터넷 이용이 잦은 사람이 과도하게 포함돼 표본에 편향이 생길 수 있습니다.",
+      "de": "Wer Teilnehmer ausschließlich online gewinnt, kann eine verzerrte Stichprobe erhalten, in der Menschen überrepräsentiert sind, die das Internet häufig nutzen.",
+      "en": "Recruiting participants exclusively online can introduce bias by overrepresenting people who use the internet frequently.",
       "distractors": [
         "과장",
         "부작용",
@@ -23245,11 +23245,11 @@
     {
       "id": "cloze_c1_0178",
       "level": "c1",
-      "sentenceKo": "＿＿＿를 밝히지 않은 수치는 쓰지 않습니다.",
+      "sentenceKo": "편집진은 ＿＿＿를 확인할 수 없거나 집계 기준이 불분명한 수치를 기사에 싣지 않습니다.",
       "answer": "출처",
-      "fullKo": "출처를 밝히지 않은 수치는 쓰지 않습니다.",
-      "de": "Zahlen ohne Quellenangabe verwenden wir nicht.",
-      "en": "We don't use figures whose source isn't given.",
+      "fullKo": "편집진은 출처를 확인할 수 없거나 집계 기준이 불분명한 수치를 기사에 싣지 않습니다.",
+      "de": "Die Redaktion veröffentlicht keine Zahlen, deren Quelle sich nicht überprüfen lässt oder deren Erhebungsgrundlage unklar ist.",
+      "en": "The editors do not publish figures if the source cannot be verified or if it is unclear how the figures were compiled.",
       "distractors": [
         "지표",
         "완화",
@@ -23260,11 +23260,11 @@
     {
       "id": "cloze_c1_0179",
       "level": "c1",
-      "sentenceKo": "다른 연구팀이 같은 절차로 결과를 얻을 수 있는지 확인해야 ＿＿＿을 평가할 수 있다.",
+      "sentenceKo": "연구팀은 같은 자료와 절차로 결과가 다시 나오는지 확인해 분석의 ＿＿＿을 평가했다.",
       "answer": "재현성",
-      "fullKo": "다른 연구팀이 같은 절차로 결과를 얻을 수 있는지 확인해야 재현성을 평가할 수 있다.",
-      "de": "Um die Reproduzierbarkeit zu beurteilen, muss geprüft werden, ob ein anderes Forschungsteam mit demselben Verfahren dieselben Ergebnisse erzielen kann.",
-      "en": "Assessing reproducibility requires checking whether another research team can obtain the same results using the same procedure.",
+      "fullKo": "연구팀은 같은 자료와 절차로 결과가 다시 나오는지 확인해 분석의 재현성을 평가했다.",
+      "de": "Das Forschungsteam prüfte die Reproduzierbarkeit der Analyse, indem es mit denselben Daten und demselben Verfahren versuchte, zum gleichen Ergebnis zu gelangen.",
+      "en": "The team assessed the reproducibility of the analysis by checking whether the same data and procedure yielded the same results.",
       "distractors": [
         "편향",
         "오해석",
@@ -23278,7 +23278,7 @@
       "sentenceKo": "도표의 축과 조사 범위를 확인하지 않으면 수치에 대한 ＿＿＿이 생길 수 있다.",
       "answer": "오해석",
       "fullKo": "도표의 축과 조사 범위를 확인하지 않으면 수치에 대한 오해석이 생길 수 있다.",
-      "de": "Wer die Achsen und den Erhebungsumfang eines Diagramms nicht prüft, kann die Zahlen falsch interpretieren.",
+      "de": "Wer die Achsen des Diagramms und den Umfang der Erhebung nicht prüft, kann die Zahlen falsch interpretieren.",
       "en": "Failing to check a chart's axes and the survey scope may lead to misinterpretation of the figures.",
       "distractors": [
         "과장",
@@ -23290,11 +23290,11 @@
     {
       "id": "cloze_c1_0181",
       "level": "c1",
-      "sentenceKo": "기사 제목의 ＿＿＿이 본문에 제시된 연구 결과보다 강한 인상을 준다.",
+      "sentenceKo": "편집진은 연구가 보여 준 상관관계를 인과관계로 단정한 제목의 ＿＿＿을 지적했다.",
       "answer": "과장",
-      "fullKo": "기사 제목의 과장이 본문에 제시된 연구 결과보다 강한 인상을 준다.",
-      "de": "Die Übertreibung in der Schlagzeile vermittelt einen stärkeren Eindruck, als die im Artikel dargestellten Forschungsergebnisse rechtfertigen.",
-      "en": "The exaggerated headline creates a stronger impression than the research findings presented in the article support.",
+      "fullKo": "편집진은 연구가 보여 준 상관관계를 인과관계로 단정한 제목의 과장을 지적했다.",
+      "de": "Die Redaktion kritisierte die Übertreibung in der Überschrift, die aus dem in der Studie beobachteten Zusammenhang vorschnell eine Ursache ableitete.",
+      "en": "The editors pointed out that the headline exaggerated the findings by presenting the observed correlation as causation.",
       "distractors": [
         "편향",
         "오해석",
@@ -23320,11 +23320,11 @@
     {
       "id": "cloze_c1_0183",
       "level": "c1",
-      "sentenceKo": "제조사의 ＿＿＿에도 표본 문제는 남습니다.",
+      "sentenceKo": "제조사가 조사 결과를 ＿＿＿했지만 특정 연령대에 표본이 집중됐다는 문제는 해소되지 않았습니다.",
       "answer": "반박",
-      "fullKo": "제조사의 반박에도 표본 문제는 남습니다.",
-      "de": "Trotz des Einwands des Herstellers bleibt das Stichprobenproblem.",
-      "en": "Even after the maker's rebuttal the sampling problem remains.",
+      "fullKo": "제조사가 조사 결과를 반박했지만 특정 연령대에 표본이 집중됐다는 문제는 해소되지 않았습니다.",
+      "de": "Der Hersteller wies die Untersuchungsergebnisse zurück. Das Problem, dass eine bestimmte Altersgruppe in der Stichprobe überrepräsentiert war, blieb jedoch bestehen.",
+      "en": "The manufacturer challenged the findings, but the overrepresentation of one age group in the sample remained an issue.",
       "distractors": [
         "검증",
         "과장",
@@ -23335,11 +23335,11 @@
     {
       "id": "cloze_c1_0184",
       "level": "c1",
-      "sentenceKo": "＿＿＿할 때는 출처를 함께 밝힙니다.",
+      "sentenceKo": "보고서에서 전문가의 발언을 ＿＿＿할 때는 출처와 발언 당시의 맥락을 함께 밝혀야 합니다.",
       "answer": "인용",
-      "fullKo": "인용할 때는 출처를 함께 밝힙니다.",
-      "de": "Beim Zitieren geben wir die Quelle an.",
-      "en": "When we cite, we name the source.",
+      "fullKo": "보고서에서 전문가의 발언을 인용할 때는 출처와 발언 당시의 맥락을 함께 밝혀야 합니다.",
+      "de": "Wer in einem Bericht eine Fachperson zitiert, muss die Quelle und den Kontext der Äußerung angeben.",
+      "en": "When quoting an expert in a report, we need to give both the source and the context of the remark.",
       "distractors": [
         "표본",
         "검증",
@@ -23350,11 +23350,11 @@
     {
       "id": "cloze_c1_0185",
       "level": "c1",
-      "sentenceKo": "이용시간 ＿＿＿가 수면 시간을 늘렸는지 확인해야 합니다.",
+      "sentenceKo": "청소년의 게임 이용 시간 ＿＿＿가 수면 시간 증가로 이어졌는지 자료를 통해 확인해야 합니다.",
       "answer": "규제",
-      "fullKo": "이용시간 규제가 수면 시간을 늘렸는지 확인해야 합니다.",
-      "de": "Wir müssen prüfen, ob die Regulierung der Spielzeit den Schlaf verlängert hat.",
-      "en": "We have to check whether the play-time regulation lengthened sleep.",
+      "fullKo": "청소년의 게임 이용 시간 규제가 수면 시간 증가로 이어졌는지 자료를 통해 확인해야 합니다.",
+      "de": "Anhand der Daten müssen wir prüfen, ob die Begrenzung der Spielzeit dazu geführt hat, dass Jugendliche länger schlafen.",
+      "en": "We need to check the data to see whether restricting teens' gaming time actually increased the amount of sleep they got.",
       "distractors": [
         "완화",
         "지표",
@@ -23368,8 +23368,8 @@
       "sentenceKo": "＿＿＿ 첫해의 자료만으로는 정책의 장기적인 효과를 판단하기 어렵다.",
       "answer": "시행",
       "fullKo": "시행 첫해의 자료만으로는 정책의 장기적인 효과를 판단하기 어렵다.",
-      "de": "Allein anhand der Daten aus dem ersten Jahr der Umsetzung lässt sich die langfristige Wirkung der Maßnahme kaum beurteilen.",
-      "en": "Data from the first year of implementation alone makes it difficult to assess a policy's long-term effects.",
+      "de": "Allein anhand der Daten aus dem ersten Jahr nach der Einführung lässt sich die langfristige Wirkung der Regelung kaum beurteilen.",
+      "en": "Data from the first year of implementation alone are insufficient to assess the policy's long-term effects.",
       "distractors": [
         "규제",
         "산정",
@@ -23395,11 +23395,11 @@
     {
       "id": "cloze_c1_0188",
       "level": "c1",
-      "sentenceKo": "＿＿＿을 따지려면 비교 집단이 필요합니다.",
+      "sentenceKo": "새 규제의 ＿＿＿을 평가하려면 시행 후의 변화가 비교 집단에서도 나타났는지 확인해야 합니다.",
       "answer": "실효성",
-      "fullKo": "실효성을 따지려면 비교 집단이 필요합니다.",
-      "de": "Um die Wirksamkeit zu beurteilen, braucht es eine Vergleichsgruppe.",
-      "en": "Judging effectiveness requires a comparison group.",
+      "fullKo": "새 규제의 실효성을 평가하려면 시행 후의 변화가 비교 집단에서도 나타났는지 확인해야 합니다.",
+      "de": "Um die Wirksamkeit der neuen Regelung zu beurteilen, müssen wir prüfen, ob die Veränderungen nach ihrer Einführung auch in der Vergleichsgruppe auftraten.",
+      "en": "To evaluate the new regulation's effectiveness, we need to check whether the same changes occurred in the comparison group after it took effect.",
       "distractors": [
         "부작용",
         "소진",
@@ -23410,11 +23410,11 @@
     {
       "id": "cloze_c1_0189",
       "level": "c1",
-      "sentenceKo": "이용 시간을 ＿＿＿에 맡기는 방안도 규제안과 같은 기준으로 평가해야 한다.",
+      "sentenceKo": "이용 시간 관리를 개인의 ＿＿＿에 맡기는 방안도 규제안과 같은 기준으로 평가해야 한다.",
       "answer": "자율",
-      "fullKo": "이용 시간을 자율에 맡기는 방안도 규제안과 같은 기준으로 평가해야 한다.",
-      "de": "Auch der Vorschlag, die Nutzungsdauer der eigenen Entscheidung zu überlassen, sollte nach denselben Kriterien wie eine Regulierung bewertet werden.",
-      "en": "The option of leaving usage time to individual choice should be evaluated using the same criteria as regulation.",
+      "fullKo": "이용 시간 관리를 개인의 자율에 맡기는 방안도 규제안과 같은 기준으로 평가해야 한다.",
+      "de": "Auch der Vorschlag, die Kontrolle der Nutzungsdauer den Einzelnen zu überlassen, muss nach denselben Kriterien wie der Regulierungsvorschlag bewertet werden.",
+      "en": "The proposal to let individuals manage their own usage time must be evaluated by the same criteria as the proposed regulation.",
       "distractors": [
         "완화",
         "시행",
@@ -23425,11 +23425,11 @@
     {
       "id": "cloze_c1_0190",
       "level": "c1",
-      "sentenceKo": "＿＿＿ 이후 이용시간이 어떻게 달라졌는지 봅니다.",
+      "sentenceKo": "이용 제한 ＿＿＿ 이후 게임 이용 시간이 어떻게 달라졌는지 평일과 주말을 나눠 살펴봅니다.",
       "answer": "완화",
-      "fullKo": "완화 이후 이용시간이 어떻게 달라졌는지 봅니다.",
-      "de": "Wir sehen uns an, wie sich die Spielzeit nach der Lockerung verändert hat.",
-      "en": "We look at how play time changed after the easing.",
+      "fullKo": "이용 제한 완화 이후 게임 이용 시간이 어떻게 달라졌는지 평일과 주말을 나눠 살펴봅니다.",
+      "de": "Wir untersuchen getrennt nach Werktagen und Wochenenden, wie sich die Spielzeit nach der Lockerung der Beschränkungen verändert hat.",
+      "en": "We look at weekdays and weekends separately to see how gaming time changed after the restrictions were eased.",
       "distractors": [
         "규제",
         "우회",
@@ -23458,8 +23458,8 @@
       "sentenceKo": "게임 이용이 밤에 몰리는 ＿＿＿가 나타났는지 확인해야 합니다.",
       "answer": "역효과",
       "fullKo": "게임 이용이 밤에 몰리는 역효과가 나타났는지 확인해야 합니다.",
-      "de": "Wir müssen prüfen, ob sich das Spielen als unerwünschter Effekt in die Nacht verlagert hat.",
-      "en": "We need to check whether gaming shifted into the night as an unintended effect.",
+      "de": "Wir müssen prüfen, ob die Regelung insofern kontraproduktiv war, als sich das Spielen verstärkt in die Nacht verlagerte.",
+      "en": "We need to check whether the regulation backfired by concentrating gaming activity at night.",
       "distractors": [
         "우회",
         "완화",
@@ -23470,10 +23470,10 @@
     {
       "id": "cloze_c1_0193",
       "level": "c1",
-      "sentenceKo": "부모의 계정을 사용하는 ＿＿＿가 발생하는지 이용 기록을 추가로 살펴야 한다.",
+      "sentenceKo": "부모의 계정으로 규제를 ＿＿＿하는 사례가 있는지 이용 기록을 추가로 살펴야 한다.",
       "answer": "우회",
-      "fullKo": "부모의 계정을 사용하는 우회가 발생하는지 이용 기록을 추가로 살펴야 한다.",
-      "de": "Es sollten weitere Nutzungsdaten geprüft werden, um festzustellen, ob die Regel über Elternkonten umgangen wird.",
+      "fullKo": "부모의 계정으로 규제를 우회하는 사례가 있는지 이용 기록을 추가로 살펴야 한다.",
+      "de": "Weitere Nutzungsdaten müssen geprüft werden, um festzustellen, ob es Fälle gibt, in denen das Limit über Elternkonten umgangen wird.",
       "en": "Further usage records need to be examined to determine whether the rule is being circumvented through parents' accounts.",
       "distractors": [
         "역효과",
@@ -23515,9 +23515,9 @@
     {
       "id": "cloze_c1_0196",
       "level": "c1",
-      "sentenceKo": "제안된 하루 이용시간 ＿＿＿이 평일과 주말에 모두 적절한지 검토해야 한다.",
+      "sentenceKo": "제안된 하루 이용 시간 ＿＿＿이 평일과 주말에 모두 적절한지 검토해야 한다.",
       "answer": "상한",
-      "fullKo": "제안된 하루 이용시간 상한이 평일과 주말에 모두 적절한지 검토해야 한다.",
+      "fullKo": "제안된 하루 이용 시간 상한이 평일과 주말에 모두 적절한지 검토해야 한다.",
       "de": "Es muss geprüft werden, ob die vorgeschlagene tägliche Höchstdauer sowohl an Werktagen als auch am Wochenende angemessen ist.",
       "en": "The proposed daily usage cap needs to be examined for its suitability on both weekdays and weekends.",
       "distractors": [
@@ -23560,11 +23560,11 @@
     {
       "id": "cloze_c1_0199",
       "level": "c1",
-      "sentenceKo": "컴백 주간마다 ＿＿＿을 호소하는 사람이 늘어납니다.",
+      "sentenceKo": "컴백 주간마다 번역 요청이 한꺼번에 몰리면서 ＿＿＿을 호소하는 사람이 늘어납니다.",
       "answer": "소진",
-      "fullKo": "컴백 주간마다 소진을 호소하는 사람이 늘어납니다.",
-      "de": "In jeder Comeback-Woche klagen mehr Leute über Erschöpfung.",
-      "en": "Every comeback week more people report burnout.",
+      "fullKo": "컴백 주간마다 번역 요청이 한꺼번에 몰리면서 소진을 호소하는 사람이 늘어납니다.",
+      "de": "In der Comeback-Woche häufen sich jedes Mal die Übersetzungsanfragen, und mehr Menschen berichten von Erschöpfung.",
+      "en": "Each comeback week, translation requests pile up and more people report burnout.",
       "distractors": [
         "헌신",
         "동원",
@@ -23575,11 +23575,11 @@
     {
       "id": "cloze_c1_0200",
       "level": "c1",
-      "sentenceKo": "＿＿＿을 당연하게 여기면 남는 사람이 없습니다.",
+      "sentenceKo": "일부 운영진의 ＿＿＿을 당연하게 여기고 일을 몰아주면 결국 팀에 남는 사람이 없습니다.",
       "answer": "헌신",
-      "fullKo": "헌신을 당연하게 여기면 남는 사람이 없습니다.",
-      "de": "Wird Hingabe als selbstverständlich genommen, bleibt niemand übrig.",
-      "en": "If devotion is taken for granted, nobody stays.",
+      "fullKo": "일부 운영진의 헌신을 당연하게 여기고 일을 몰아주면 결국 팀에 남는 사람이 없습니다.",
+      "de": "Wenn man die Hingabe einiger weniger im Organisationsteam als selbstverständlich ansieht und ihnen zu viel Arbeit aufbürdet, bleibt am Ende niemand im Team.",
+      "en": "If a few organizers' dedication is taken for granted and most of the work falls on them, eventually no one will stay on the team.",
       "distractors": [
         "자발성",
         "소진",
@@ -23590,11 +23590,11 @@
     {
       "id": "cloze_c1_0201",
       "level": "c1",
-      "sentenceKo": "업무 ＿＿＿ 표를 만든 뒤 번역 작업의 야근 시간이 줄었다.",
+      "sentenceKo": "업무 ＿＿＿표를 만든 뒤 번역팀이 야근하는 시간이 눈에 띄게 줄었다.",
       "answer": "분담",
-      "fullKo": "업무 분담 표를 만든 뒤 번역 작업의 야근 시간이 줄었다.",
-      "de": "Nachdem ein Plan zur Aufgabenverteilung erstellt worden war, verringerte sich die Zeit für abendliche Mehrarbeit beim Übersetzen.",
-      "en": "After a task-sharing schedule was introduced, the translation team spent fewer hours working late.",
+      "fullKo": "업무 분담표를 만든 뒤 번역팀이 야근하는 시간이 눈에 띄게 줄었다.",
+      "de": "Nachdem ein Plan zur Aufgabenverteilung erstellt worden war, ging die Zahl der Überstunden im Übersetzungsteam merklich zurück.",
+      "en": "After the team drew up a plan for sharing tasks, it spent noticeably fewer hours working late on translations.",
       "distractors": [
         "위임",
         "여력",
@@ -23605,10 +23605,10 @@
     {
       "id": "cloze_c1_0202",
       "level": "c1",
-      "sentenceKo": "이 글은 자발적 참여를 내세워 지속적인 무급 노동을 요구하는 구조가 ＿＿＿로 이어질 수 있다고 지적한다.",
+      "sentenceKo": "이 글은 자발적 참여를 내세워 무급 노동을 계속 요구하면 ＿＿＿로 이어질 수 있다고 지적한다.",
       "answer": "착취",
-      "fullKo": "이 글은 자발적 참여를 내세워 지속적인 무급 노동을 요구하는 구조가 착취로 이어질 수 있다고 지적한다.",
-      "de": "Der Text weist darauf hin, dass fortlaufend verlangte unbezahlte Arbeit trotz angeblicher Freiwilligkeit in Ausbeutung münden kann.",
+      "fullKo": "이 글은 자발적 참여를 내세워 무급 노동을 계속 요구하면 착취로 이어질 수 있다고 지적한다.",
+      "de": "Der Text weist darauf hin, dass es zu Ausbeutung führen kann, wenn unter Verweis auf freiwillige Teilnahme immer wieder unbezahlte Arbeit verlangt wird.",
       "en": "The text argues that demanding ongoing unpaid work in the name of voluntary participation can lead to exploitation.",
       "distractors": [
         "과부하",
@@ -23620,11 +23620,11 @@
     {
       "id": "cloze_c1_0203",
       "level": "c1",
-      "sentenceKo": "행사 직전에 업무 ＿＿＿가 소수의 운영진에게 집중되었다.",
+      "sentenceKo": "행사 직전 문의가 폭주하면서 소수 운영진에게 업무가 몰려 ＿＿＿가 걸렸다.",
       "answer": "과부하",
-      "fullKo": "행사 직전에 업무 과부하가 소수의 운영진에게 집중되었다.",
-      "de": "Kurz vor der Veranstaltung konzentrierte sich die Arbeitsüberlastung auf wenige Mitglieder des Organisationsteams.",
-      "en": "Just before the event, the workload became overwhelming for a small group of organizers.",
+      "fullKo": "행사 직전 문의가 폭주하면서 소수 운영진에게 업무가 몰려 과부하가 걸렸다.",
+      "de": "Kurz vor der Veranstaltung gingen so viele Anfragen ein, dass einige wenige im Organisationsteam überlastet waren.",
+      "en": "Just before the event, a flood of inquiries overwhelmed a handful of organizers.",
       "distractors": [
         "착취",
         "출처",
@@ -23650,11 +23650,11 @@
     {
       "id": "cloze_c1_0205",
       "level": "c1",
-      "sentenceKo": "시험 기간에는 ＿＿＿이 거의 남지 않습니다.",
+      "sentenceKo": "시험 기간에는 번역할 ＿＿＿이 거의 남지 않으므로 마감 일정을 평소보다 여유 있게 잡습니다.",
       "answer": "여력",
-      "fullKo": "시험 기간에는 여력이 거의 남지 않습니다.",
-      "de": "In der Prüfungszeit bleibt kaum Kapazität übrig.",
-      "en": "During exams almost no spare capacity is left.",
+      "fullKo": "시험 기간에는 번역할 여력이 거의 남지 않으므로 마감 일정을 평소보다 여유 있게 잡습니다.",
+      "de": "In der Prüfungszeit haben wir kaum Kapazitäten zum Übersetzen. Deshalb setzen wir die Abgabefristen großzügiger an als sonst.",
+      "en": "Since there is little capacity for translation during exams, we set more generous deadlines than usual.",
       "distractors": [
         "분담",
         "성과물",
@@ -23680,11 +23680,11 @@
     {
       "id": "cloze_c1_0207",
       "level": "c1",
-      "sentenceKo": "＿＿＿의 권리를 누가 갖는지 정해 두지 않았습니다.",
+      "sentenceKo": "공동으로 만든 ＿＿＿의 권리를 누가 갖는지 정해 두지 않아 배포 일정이 늦어졌습니다.",
       "answer": "성과물",
-      "fullKo": "성과물의 권리를 누가 갖는지 정해 두지 않았습니다.",
-      "de": "Wem die Rechte am Arbeitsergebnis gehören, wurde nie festgelegt.",
-      "en": "Who owns the rights to the output was never settled.",
+      "fullKo": "공동으로 만든 성과물의 권리를 누가 갖는지 정해 두지 않아 배포 일정이 늦어졌습니다.",
+      "de": "Die Veröffentlichung verzögerte sich, weil nicht geklärt war, wem die Rechte an der gemeinsam erstellten Arbeit zustehen.",
+      "en": "The release was delayed because ownership of the rights to the work created together had not been settled.",
       "distractors": [
         "지속성",
         "분담",
@@ -23714,7 +23714,7 @@
       "answer": "익명",
       "fullKo": "익명으로 교류하는 단계에서는 상대가 밝힌 정보를 확인하기 어려울 수 있다.",
       "de": "Bei anonymen Kontakten kann es schwierig sein, die Angaben des Gegenübers zu überprüfen.",
-      "en": "At the stage of anonymous interaction, it may be difficult to verify the other person's claims.",
+      "en": "While people are still interacting anonymously, it may be hard to verify the information the other person provides.",
       "distractors": [
         "삼",
         "점장",
@@ -23740,11 +23740,11 @@
     {
       "id": "cloze_c1_0211",
       "level": "c1",
-      "sentenceKo": "직장 정보의 ＿＿＿은 되돌리기 어렵습니다.",
+      "sentenceKo": "온라인에 직장 정보가 ＿＿＿되면 게시물을 지워도 이미 공유된 정보까지 거두기는 어렵습니다.",
       "answer": "노출",
-      "fullKo": "직장 정보의 노출은 되돌리기 어렵습니다.",
-      "de": "Die Preisgabe von Angaben zum Arbeitsplatz lässt sich kaum rückgängig machen.",
-      "en": "Exposure of workplace details is hard to undo.",
+      "fullKo": "온라인에 직장 정보가 노출되면 게시물을 지워도 이미 공유된 정보까지 거두기는 어렵습니다.",
+      "de": "Wenn Angaben zum Arbeitsplatz online bekannt werden, lassen sich bereits weitergegebene Informationen kaum zurückholen, selbst wenn der Beitrag gelöscht wird.",
+      "en": "If workplace details are exposed online, deleting the post generally cannot take back information that has already been shared.",
       "distractors": [
         "익명",
         "재현성",
@@ -23755,11 +23755,11 @@
     {
       "id": "cloze_c1_0212",
       "level": "c1",
-      "sentenceKo": "첫 ＿＿＿ 장소는 사람이 많은 곳으로 정합니다.",
+      "sentenceKo": "온라인에서 알게 된 상대와 첫 ＿＿＿ 약속을 잡을 때는 사람이 많은 공개된 장소로 정합니다.",
       "answer": "대면",
-      "fullKo": "첫 대면 장소는 사람이 많은 곳으로 정합니다.",
-      "de": "Das erste persönliche Treffen legen wir an einen belebten Ort.",
-      "en": "The first meeting in person is set somewhere busy.",
+      "fullKo": "온라인에서 알게 된 상대와 첫 대면 약속을 잡을 때는 사람이 많은 공개된 장소로 정합니다.",
+      "de": "Für das erste persönliche Treffen mit jemandem, den wir online kennengelernt haben, wählen wir einen öffentlichen Ort, an dem viele Menschen sind.",
+      "en": "When meeting someone from online in person for the first time, we choose a busy public place.",
       "distractors": [
         "노출",
         "신원",
@@ -23770,11 +23770,11 @@
     {
       "id": "cloze_c1_0213",
       "level": "c1",
-      "sentenceKo": "신고서에 ＿＿＿를 시간 순서로 적게 합니다.",
+      "sentenceKo": "신고서에는 사건의 ＿＿＿를 시간 순서대로 적고 직접 본 사실과 전해 들은 내용을 구분하도록 합니다.",
       "answer": "경위",
-      "fullKo": "신고서에 경위를 시간 순서로 적게 합니다.",
-      "de": "Im Meldeformular soll der Hergang in zeitlicher Reihenfolge stehen.",
-      "en": "The report form asks for the sequence of events in time order.",
+      "fullKo": "신고서에는 사건의 경위를 시간 순서대로 적고 직접 본 사실과 전해 들은 내용을 구분하도록 합니다.",
+      "de": "Im Meldeformular soll der Hergang chronologisch geschildert werden. Eigene Beobachtungen sind dabei von Angaben aus zweiter Hand zu trennen.",
+      "en": "The report form asks for a chronological account that distinguishes what the person saw firsthand from what they heard from others.",
       "distractors": [
         "수위",
         "상관관계",
@@ -23803,8 +23803,8 @@
       "sentenceKo": "즉시 차단 대신 경고라는 ＿＿＿ 단계를 두는 방안의 효과를 검토했다.",
       "answer": "완충",
       "fullKo": "즉시 차단 대신 경고라는 완충 단계를 두는 방안의 효과를 검토했다.",
-      "de": "Es wurde geprüft, wie wirksam eine Warnung als Zwischenstufe vor einer sofortigen Sperrung wäre.",
-      "en": "The effect of using a warning as a buffer before immediate blocking was examined.",
+      "de": "Es wurde geprüft, wie wirksam es wäre, zunächst eine Warnung als Zwischenstufe vorzusehen, statt sofort zu sperren.",
+      "en": "The review examined how effective a warning would be as an intermediate step in place of an immediate block.",
       "distractors": [
         "선별",
         "경계",
@@ -23815,11 +23815,11 @@
     {
       "id": "cloze_c1_0216",
       "level": "c1",
-      "sentenceKo": "자동 ＿＿＿이 놓친 신고는 사람이 다시 봅니다.",
+      "sentenceKo": "자동 ＿＿＿에서 제외된 신고도 표본으로 뽑아 사람이 분류 오류가 있었는지 다시 검토합니다.",
       "answer": "선별",
-      "fullKo": "자동 선별이 놓친 신고는 사람이 다시 봅니다.",
-      "de": "Meldungen, die die automatische Vorauswahl übersieht, prüft ein Mensch erneut.",
-      "en": "Reports missed by the automatic filtering are reviewed by a person.",
+      "fullKo": "자동 선별에서 제외된 신고도 표본으로 뽑아 사람이 분류 오류가 있었는지 다시 검토합니다.",
+      "de": "Auch aussortierte Meldungen werden stichprobenartig von Menschen geprüft, um Fehler bei der automatischen Auswahl zu erkennen.",
+      "en": "People review a sample of reports excluded during automated screening to check for classification errors.",
       "distractors": [
         "완충",
         "신원",
@@ -23863,8 +23863,8 @@
       "sentenceKo": "＿＿＿한 뒤에도 이전 대화가 남는지 알려 줘야 합니다.",
       "answer": "차단",
       "fullKo": "차단한 뒤에도 이전 대화가 남는지 알려 줘야 합니다.",
-      "de": "Es muss klar sein, ob nach der Sperrung alte Nachrichten bleiben.",
-      "en": "It has to be clear whether old messages survive blocking.",
+      "de": "Es muss mitgeteilt werden, ob frühere Nachrichten nach dem Blockieren noch vorhanden sind.",
+      "en": "Users need to be told whether earlier messages are still there after a block.",
       "distractors": [
         "신고",
         "완충",
@@ -23875,11 +23875,11 @@
     {
       "id": "cloze_c1_0220",
       "level": "c1",
-      "sentenceKo": "서로의 ＿＿＿를 먼저 말해 두면 갈등이 줄어듭니다.",
+      "sentenceKo": "공동 작업 전에 연락 가능 시간 등 서로의 ＿＿＿를 확인하면 갈등을 줄일 수 있다.",
       "answer": "경계",
-      "fullKo": "서로의 경계를 먼저 말해 두면 갈등이 줄어듭니다.",
-      "de": "Werden die eigenen Grenzen vorab benannt, sinkt das Konfliktrisiko.",
-      "en": "Naming each other's boundaries early lowers conflict.",
+      "fullKo": "공동 작업 전에 연락 가능 시간 등 서로의 경계를 확인하면 갈등을 줄일 수 있다.",
+      "de": "Konflikte lassen sich eher vermeiden, wenn vor der Zusammenarbeit persönliche Grenzen besprochen werden, etwa wann man erreichbar ist.",
+      "en": "Discussing personal boundaries before working together, including when people are available, can help prevent conflict.",
       "distractors": [
         "수위",
         "착취",
@@ -25626,9 +25626,9 @@
     {
       "id": "cloze_c1_0234",
       "level": "c1",
-      "sentenceKo": "신규 계약이 적게 포함된 ＿＿＿은 현재의 주거 부담을 낮게 보이게 할 수 있다.",
+      "sentenceKo": "신규 계약 비중이 낮은 ＿＿＿은 현재의 실제 주거비 부담을 과소평가하게 할 수 있다.",
       "answer": "표본 구성",
-      "fullKo": "신규 계약이 적게 포함된 표본 구성은 현재의 주거 부담을 낮게 보이게 할 수 있다.",
+      "fullKo": "신규 계약 비중이 낮은 표본 구성은 현재의 실제 주거비 부담을 과소평가하게 할 수 있다.",
       "de": "Eine Stichprobe mit wenigen Neuverträgen kann die aktuelle Wohnkostenbelastung zu niedrig erscheinen lassen.",
       "en": "A sample containing few new leases may understate the current housing-cost burden.",
       "distractors": [
@@ -25666,9 +25666,9 @@
     {
       "id": "cloze_c1_0236",
       "level": "c1",
-      "sentenceKo": "자동화의 평균 효과보다 집단별 ＿＿＿를 따로 살펴야 합니다.",
+      "sentenceKo": "자동화의 평균 효과를 살피는 동시에 집단별 ＿＿＿도 따로 분석해야 합니다.",
       "answer": "분배 효과",
-      "fullKo": "자동화의 평균 효과보다 집단별 분배 효과를 따로 살펴야 합니다.",
+      "fullKo": "자동화의 평균 효과를 살피는 동시에 집단별 분배 효과도 따로 분석해야 합니다.",
       "de": "Neben dem Durchschnittseffekt der Automatisierung muss ihre Verteilungswirkung nach Gruppen geprüft werden.",
       "en": "We need to examine the distributional effect across groups, not only automation's average effect.",
       "distractors": [
@@ -25709,7 +25709,7 @@
       "sentenceKo": "오류를 줄이는 ＿＿＿ 없이 자동 선별의 속도만 강조해서는 안 됩니다.",
       "answer": "보완책",
       "fullKo": "오류를 줄이는 보완책 없이 자동 선별의 속도만 강조해서는 안 됩니다.",
-      "de": "Ohne Maßnahmen zur Verringerung von Fehlern darf nicht nur die Geschwindigkeit der automatisierten Vorauswahl betont werden.",
+      "de": "Ohne ergänzende Maßnahmen zur Fehlerverringerung darf nicht allein die Geschwindigkeit der automatisierten Vorauswahl hervorgehoben werden.",
       "en": "We must not emphasize only the speed of automated screening without measures to reduce errors.",
       "distractors": [
         "정착 역량",
@@ -25726,11 +25726,11 @@
     {
       "id": "cloze_c1_0239",
       "level": "c1",
-      "sentenceKo": "일자리 수요와 지역의 ＿＿＿을 같은 계획에서 검토해야 합니다.",
+      "sentenceKo": "지역 ＿＿＿을 평가하려면 일자리뿐 아니라 주거와 교육 여건까지 함께 살펴야 합니다.",
       "answer": "정착 역량",
-      "fullKo": "일자리 수요와 지역의 정착 역량을 같은 계획에서 검토해야 합니다.",
-      "de": "Arbeitskräftenachfrage und regionale Aufnahmekapazität müssen im selben Plan geprüft werden.",
-      "en": "Labor demand and local settlement capacity need to be considered in the same plan.",
+      "fullKo": "지역 정착 역량을 평가하려면 일자리뿐 아니라 주거와 교육 여건까지 함께 살펴야 합니다.",
+      "de": "Um die Aufnahmekapazität einer Region einzuschätzen, müssen neben Arbeitsplätzen auch die Wohn- und Bildungsmöglichkeiten betrachtet werden.",
+      "en": "Assessing a region's capacity to support settlement means looking at housing and education as well as jobs.",
       "distractors": [
         "제도 접근성",
         "무급 노동",
@@ -25770,7 +25770,7 @@
       "answer": "돌봄 공백",
       "fullKo": "교대 근무 가정의 돌봄 공백은 취업 지속성에 직접 영향을 줍니다.",
       "de": "Fehlende Betreuung in Familien mit Schichtarbeit wirkt sich direkt darauf aus, ob die Betroffenen dauerhaft berufstätig bleiben können.",
-      "en": "A care gap in shift-working families directly affects job retention.",
+      "en": "Gaps in care directly affect whether people in households with shift workers can stay employed.",
       "distractors": [
         "추천 편향",
         "자율",
@@ -25789,8 +25789,8 @@
       "sentenceKo": "＿＿＿이 크면 조회수가 실제 선호보다 노출 구조를 더 많이 반영합니다.",
       "answer": "추천 편향",
       "fullKo": "추천 편향이 크면 조회수가 실제 선호보다 노출 구조를 더 많이 반영합니다.",
-      "de": "Bei starker Empfehlungsverzerrung spiegeln Aufrufzahlen eher die Sichtbarkeitsstruktur als tatsächliche Vorlieben.",
-      "en": "With strong recommendation bias, view counts reflect the exposure system more than actual preference.",
+      "de": "Sind die Empfehlungen stark verzerrt, sagen die Aufrufzahlen mehr darüber aus, was angezeigt wurde, als darüber, was tatsächlich beliebt ist.",
+      "en": "When recommendations are strongly biased, view counts tell us more about what people were shown than about what they actually prefer.",
       "distractors": [
         "무급 노동",
         "표본 구성",
@@ -27583,11 +27583,11 @@
       "id": "cloze_c1_0246",
       "level": "c1",
       "topic": "AI 투명성과 문화 노동",
-      "fullKo": "합성 콘텐츠에는 사람이 판단할 수 있는 표시가 필요합니다.",
+      "fullKo": "합성 콘텐츠에는 이용자가 합성 여부를 알아볼 수 있도록 표시해야 합니다.",
       "answer": "합성 콘텐츠",
-      "sentenceKo": "＿＿＿에는 사람이 판단할 수 있는 표시가 필요합니다.",
-      "de": "Synthetische Inhalte brauchen eine Kennzeichnung, die Menschen einordnen können.",
-      "en": "Synthetic content needs labeling that people can interpret.",
+      "sentenceKo": "＿＿＿에는 이용자가 합성 여부를 알아볼 수 있도록 표시해야 합니다.",
+      "de": "Synthetische Inhalte müssen so gekennzeichnet sein, dass Nutzer sie als solche erkennen können.",
+      "en": "Synthetic content needs a label that lets users identify it as such.",
       "distractors": [
         "출처 표시",
         "알고리즘 편향",
@@ -27637,7 +27637,7 @@
       "fullKo": "설명 가능성은 기술 문서의 길이가 아니라 이의 제기에 쓸 수 있는 정보로 평가해야 합니다.",
       "answer": "설명 가능성",
       "sentenceKo": "＿＿＿은 기술 문서의 길이가 아니라 이의 제기에 쓸 수 있는 정보로 평가해야 합니다.",
-      "de": "Erklärbarkeit sollte nicht an der Länge technischer Dokumente, sondern an nutzbaren Informationen für Einwände gemessen werden.",
+      "de": "Erklärbarkeit muss daran gemessen werden, welche Informationen Betroffene für einen Einspruch nutzen können. Die Länge der technischen Unterlagen ist dafür kein Maßstab.",
       "en": "Explainability needs to be assessed by the information people can use to challenge a decision, rather than by the length of technical documents.",
       "distractors": [
         "인간 감독",
@@ -27654,8 +27654,8 @@
       "fullKo": "인간 감독이 형식적인 확인 절차에 그치지 않도록 권한을 분명히 해야 합니다.",
       "answer": "인간 감독",
       "sentenceKo": "＿＿＿이 형식적인 확인 절차에 그치지 않도록 권한을 분명히 해야 합니다.",
-      "de": "Damit menschliche Aufsicht nicht zur Formalität wird, müssen ihre Befugnisse klar sein.",
-      "en": "Human oversight needs clear authority so that it does not become a formality.",
+      "de": "Damit die menschliche Aufsicht keine bloße Formalität bleibt, müssen die Befugnisse der Verantwortlichen klar geregelt sein.",
+      "en": "The people responsible for oversight need clearly defined authority so their review does not become a mere formality.",
       "distractors": [
         "대면",
         "휴식권",
@@ -42911,16 +42911,16 @@
     {
       "id": "cloze_c1_0251",
       "sourceVocabId": "vocab_c1_0241",
-      "fullKo": "정치인들은 여론의 흐름을 살피며 발언 수위를 조절했다.",
-      "sentenceKo": "정치인들은 ＿＿＿ 흐름을 살피며 발언 수위를 조절했다.",
+      "fullKo": "정치인들은 개편안에 대한 여론의 변화를 살피며 공개 토론에서 발언 수위를 낮췄다.",
+      "sentenceKo": "정치인들은 개편안에 대한 ＿＿＿ 변화를 살피며 공개 토론에서 발언 수위를 낮췄다.",
       "answer": "여론의",
       "distractors": [
         "서론의",
         "토대의",
         "핵가족의"
       ],
-      "de": "Die Politiker verfolgten, wie sich die öffentliche Meinung entwickelte, und passten den Ton ihrer Äußerungen an.",
-      "en": "Politicians watched how public opinion was shifting and adjusted the tone of their remarks.",
+      "de": "Die Politiker verfolgten, wie sich die öffentliche Meinung zur geplanten Reform entwickelte, und mäßigten in der öffentlichen Debatte den Ton.",
+      "en": "Politicians monitored shifts in public opinion on the proposed reform and toned down their remarks in the public debate.",
       "level": "c1",
       "topic": "Medien & Evidenz",
       "courseUnitId": "c1_01_evidence_public_reasoning"
@@ -42928,8 +42928,8 @@
     {
       "id": "cloze_c1_0252",
       "sourceVocabId": "vocab_c1_0242",
-      "fullKo": "그 사건은 다음 날 주요 일간지의 1면을 차지했다.",
-      "sentenceKo": "그 사건은 다음 날 주요 ＿＿＿ 1면을 차지했다.",
+      "fullKo": "그 사건은 다음 날 주요 일간지의 일면을 장식했다.",
+      "sentenceKo": "그 사건은 다음 날 주요 ＿＿＿ 일면을 장식했다.",
       "answer": "일간지의",
       "distractors": [
         "응답자의",
@@ -42945,16 +42945,16 @@
     {
       "id": "cloze_c1_0253",
       "sourceVocabId": "vocab_c1_0243",
-      "fullKo": "그는 매주 신문에 경제 칼럼을 쓰고 있다.",
-      "sentenceKo": "그는 매주 신문에 경제 ＿＿＿ 쓰고 있다.",
+      "fullKo": "그는 기준금리 인상이 소상공인의 대출 부담에 미치는 영향을 분석한 경제 칼럼을 썼다.",
+      "sentenceKo": "그는 기준금리 인상이 소상공인의 대출 부담에 미치는 영향을 분석한 경제 ＿＿＿ 썼다.",
       "answer": "칼럼을",
       "distractors": [
         "매출을",
         "응용을",
         "근원을"
       ],
-      "de": "Er schreibt jede Woche eine Wirtschaftskolumne für eine Zeitung.",
-      "en": "He writes a weekly economics column for a newspaper.",
+      "de": "Er schrieb eine Wirtschaftskolumne darüber, wie die Anhebung des Leitzinses die Kreditbelastung kleiner Unternehmen verändert.",
+      "en": "He wrote an economics column analyzing how a benchmark rate hike affects borrowing costs for small businesses.",
       "level": "c1",
       "topic": "Medien & Evidenz",
       "courseUnitId": "c1_01_evidence_public_reasoning"
@@ -42962,16 +42962,16 @@
     {
       "id": "cloze_c1_0254",
       "sourceVocabId": "vocab_c1_0244",
-      "fullKo": "확인되지 않은 허위 정보가 온라인에서 빠르게 퍼졌다.",
-      "sentenceKo": "확인되지 않은 ＿＿＿ 정보가 온라인에서 빠르게 퍼졌다.",
+      "fullKo": "언론사는 수치의 출처를 추적한 뒤 온라인에 퍼진 허위 정보의 정정 기사를 냈다.",
+      "sentenceKo": "언론사는 수치의 출처를 추적한 뒤 온라인에 퍼진 ＿＿＿ 정보의 정정 기사를 냈다.",
       "answer": "허위",
       "distractors": [
         "서론",
         "토대",
         "근원"
       ],
-      "de": "Unbestätigte Falschinformationen verbreiteten sich online rasant.",
-      "en": "Unverified false information spread quickly online.",
+      "de": "Nachdem die Redaktion die Herkunft der Zahlen nachvollzogen hatte, veröffentlichte sie eine Richtigstellung zu den im Internet verbreiteten Falschinformationen.",
+      "en": "After tracing the source of the figures, the news outlet issued a correction to the false information circulating online.",
       "level": "c1",
       "topic": "Medien & Evidenz",
       "courseUnitId": "c1_01_evidence_public_reasoning"
@@ -42979,16 +42979,16 @@
     {
       "id": "cloze_c1_0255",
       "sourceVocabId": "vocab_c1_0245",
-      "fullKo": "회사가 문을 닫는다는 헛소문 때문에 직원들이 불안해했다.",
-      "sentenceKo": "회사가 문을 닫는다는 ＿＿＿ 때문에 직원들이 불안해했다.",
+      "fullKo": "임시 휴업 공지가 폐업 예고로 잘못 해석되면서 회사가 문을 닫는다는 헛소문이 돌았다.",
+      "sentenceKo": "임시 휴업 공지가 폐업 예고로 잘못 해석되면서 회사가 문을 닫는다는 ＿＿＿이 돌았다.",
       "answer": "헛소문",
       "distractors": [
         "핵가족",
         "응용",
-        "도시화"
+        "감사 소식"
       ],
-      "de": "Wegen des haltlosen Gerüchts, die Firma werde schließen, waren die Beschäftigten beunruhigt.",
-      "en": "Employees were anxious because of a groundless rumor that the company would close.",
+      "de": "Weil die Ankündigung einer vorübergehenden Schließung als endgültige Geschäftsaufgabe missverstanden wurde, ging das haltlose Gerücht um, die Firma werde schließen.",
+      "en": "A notice about a temporary closure was misread as a shutdown announcement, fueling a groundless rumor that the company was going out of business.",
       "level": "c1",
       "topic": "Medien & Evidenz",
       "courseUnitId": "c1_01_evidence_public_reasoning"
@@ -42996,16 +42996,16 @@
     {
       "id": "cloze_c1_0256",
       "sourceVocabId": "vocab_c1_0246",
-      "fullKo": "대변인은 문제가 된 발언에 대해 공식적으로 해명했다.",
-      "sentenceKo": "대변인은 문제가 된 발언에 대해 공식적으로 ＿＿＿.",
+      "fullKo": "논란이 커지자 대변인은 문제가 된 발언의 취지와 당시 맥락을 공식적으로 해명했다.",
+      "sentenceKo": "논란이 커지자 대변인은 문제가 된 발언의 취지와 당시 맥락을 공식적으로 ＿＿＿.",
       "answer": "해명했다",
       "distractors": [
         "응용했다",
         "양육했다",
         "창업했다"
       ],
-      "de": "Der Sprecher nahm offiziell Stellung zu der umstrittenen Äußerung.",
-      "en": "The spokesperson gave an official explanation of the controversial remark.",
+      "de": "Als die Kontroverse zunahm, erläuterte der Sprecher in einer offiziellen Stellungnahme, wie die umstrittene Äußerung gemeint war und in welchem Zusammenhang sie gefallen war.",
+      "en": "As the controversy grew, the spokesperson formally clarified what the remark was meant to convey and the context in which it was made.",
       "level": "c1",
       "topic": "Medien & Evidenz",
       "courseUnitId": "c1_01_evidence_public_reasoning"
@@ -43021,8 +43021,8 @@
         "해고를",
         "응답자를"
       ],
-      "de": "Der Bericht zeigt im Detail, wie es um die Wohnprobleme junger Menschen tatsächlich steht.",
-      "en": "The report shows in detail the reality of the housing problems young people face.",
+      "de": "Der Bericht zeigt im Detail, mit welchen Wohnungsproblemen junge Menschen tatsächlich konfrontiert sind.",
+      "en": "The report takes a detailed look at the housing problems young people face.",
       "level": "c1",
       "topic": "Medien & Evidenz",
       "courseUnitId": "c1_01_evidence_public_reasoning"
@@ -43030,16 +43030,16 @@
     {
       "id": "cloze_c1_0258",
       "sourceVocabId": "vocab_c1_0248",
-      "fullKo": "정부는 매달 지역별 일자리 현황을 발표한다.",
-      "sentenceKo": "정부는 매달 지역별 일자리 ＿＿＿ 발표한다.",
+      "fullKo": "정부는 고용 대책의 효과를 평가할 수 있도록 지역별·업종별 일자리 현황을 매달 발표한다.",
+      "sentenceKo": "정부는 고용 대책의 효과를 평가할 수 있도록 지역별·업종별 일자리 ＿＿＿ 매달 발표한다.",
       "answer": "현황을",
       "distractors": [
         "서론을",
         "근원을",
         "소외감을"
       ],
-      "de": "Die Regierung veröffentlicht jeden Monat den aktuellen Stand der Arbeitsplätze nach Regionen.",
-      "en": "Every month, the government publishes the current job situation by region.",
+      "de": "Damit sich die Wirkung der Beschäftigungsmaßnahmen beurteilen lässt, veröffentlicht die Regierung monatlich Arbeitsmarktdaten nach Regionen und Branchen.",
+      "en": "To make its employment measures easier to evaluate, the government publishes monthly figures on jobs by region and industry.",
       "level": "c1",
       "topic": "Medien & Evidenz",
       "courseUnitId": "c1_01_evidence_public_reasoning"
@@ -43047,16 +43047,16 @@
     {
       "id": "cloze_c1_0259",
       "sourceVocabId": "vocab_c1_0249",
-      "fullKo": "1인 가구가 늘어나는 추세는 앞으로도 이어질 전망이다.",
-      "sentenceKo": "1인 가구가 늘어나는 ＿＿＿ 앞으로도 이어질 전망이다.",
+      "fullKo": "일인 가구가 늘어나는 추세는 도심의 소형 임대 주택 수요에도 영향을 미쳤다.",
+      "sentenceKo": "일인 가구가 늘어나는 ＿＿＿ 도심의 소형 임대 주택 수요에도 영향을 미쳤다.",
       "answer": "추세는",
       "distractors": [
         "토대는",
         "금리는",
         "해고는"
       ],
-      "de": "Der Trend zu immer mehr Einpersonenhaushalten wird sich voraussichtlich fortsetzen.",
-      "en": "The trend toward more single-person households is expected to continue.",
+      "de": "Der Trend zu mehr Einpersonenhaushalten hat auch die Nachfrage nach kleinen Mietwohnungen in den Innenstädten beeinflusst.",
+      "en": "The rise in single-person households also affected demand for small rental units in city centers.",
       "level": "c1",
       "topic": "Medien & Evidenz",
       "courseUnitId": "c1_01_evidence_public_reasoning"
@@ -43081,16 +43081,16 @@
     {
       "id": "cloze_c1_0261",
       "sourceVocabId": "vocab_c1_0251",
-      "fullKo": "일부 언론은 신약의 효과를 과대평가해 보도했다.",
-      "sentenceKo": "일부 언론은 신약의 효과를 ＿＿＿ 보도했다.",
+      "fullKo": "일부 언론은 임상 시험의 한계를 다루지 않고 신약의 효과를 과대평가해 보도했다.",
+      "sentenceKo": "일부 언론은 임상 시험의 한계를 다루지 않고 신약의 효과를 ＿＿＿ 보도했다.",
       "answer": "과대평가해",
       "distractors": [
         "양육해",
         "창업해",
         "채용해"
       ],
-      "de": "Einige Medien überschätzten in ihren Berichten die Wirkung des neuen Medikaments.",
-      "en": "Some media outlets overstated the new drug's effect in their reports.",
+      "de": "Einige Medien ließen die Grenzen der klinischen Studie außer Acht und überschätzten die Wirkung des neuen Medikaments in ihren Berichten.",
+      "en": "Some news outlets overlooked the trial's limitations and overstated the new drug's effectiveness in their coverage.",
       "level": "c1",
       "topic": "Medien & Evidenz",
       "courseUnitId": "c1_01_evidence_public_reasoning"
@@ -43106,8 +43106,8 @@
         "감정적인",
         "극단적인"
       ],
-      "de": "Der Journalist bemühte sich, ohne Partei zu ergreifen, aus einer neutralen Position zu berichten.",
-      "en": "The reporter tried to report from a neutral position without taking either side.",
+      "de": "Der Journalist bemühte sich um eine neutrale Berichterstattung, ohne für eine Seite Partei zu ergreifen.",
+      "en": "The reporter tried to cover the story impartially, without taking sides.",
       "level": "c1",
       "topic": "Medien & Evidenz",
       "courseUnitId": "c1_01_evidence_public_reasoning"
@@ -43115,16 +43115,16 @@
     {
       "id": "cloze_c1_0263",
       "sourceVocabId": "vocab_c1_0253",
-      "fullKo": "저출산이 계속되면서 문을 닫는 초등학교가 늘고 있다.",
-      "sentenceKo": "＿＿＿ 계속되면서 문을 닫는 초등학교가 늘고 있다.",
+      "fullKo": "저출산이 이어져 학령 인구가 줄자 교육청은 여러 지역에서 초등학교 통폐합을 검토했다.",
+      "sentenceKo": "＿＿＿ 이어져 학령 인구가 줄자 교육청은 여러 지역에서 초등학교 통폐합을 검토했다.",
       "answer": "저출산이",
       "distractors": [
         "매출이",
         "실적이",
         "논술이"
       ],
-      "de": "Weil die Geburtenrate niedrig bleibt, schließen immer mehr Grundschulen.",
-      "en": "As the birth rate stays low, more and more elementary schools are closing.",
+      "de": "Weil die Geburtenrate niedrig blieb und die Zahl der Kinder im Schulalter sank, prüfte die Bildungsbehörde in mehreren Regionen eine Zusammenlegung von Grundschulen.",
+      "en": "As persistently low birth rates reduced the number of school-age children, education officials considered consolidating elementary schools in several areas.",
       "level": "c1",
       "topic": "Gesellschaft im Wandel",
       "courseUnitId": "c1_02_inclusive_sustainable_systems"
@@ -43132,16 +43132,16 @@
     {
       "id": "cloze_c1_0264",
       "sourceVocabId": "vocab_c1_0254",
-      "fullKo": "정부는 출산율을 높이기 위해 육아 지원을 확대했다.",
-      "sentenceKo": "정부는 ＿＿＿ 높이기 위해 육아 지원을 확대했다.",
+      "fullKo": "육아 지원 정책이 출산율을 높였는지 판단하려면 지원 확대 전후의 자료를 비교해야 한다.",
+      "sentenceKo": "육아 지원 정책이 ＿＿＿ 높였는지 판단하려면 지원 확대 전후의 자료를 비교해야 한다.",
       "answer": "출산율을",
       "distractors": [
         "실업률을",
         "소외감을",
         "현황을"
       ],
-      "de": "Um die Geburtenrate zu erhöhen, hat die Regierung die Unterstützung bei der Kinderbetreuung ausgeweitet.",
-      "en": "The government expanded childcare support to raise the birth rate.",
+      "de": "Um zu beurteilen, ob die Förderung von Familien mit Kindern die Fertilitätsrate erhöht hat, müssen die Daten vor und nach der Ausweitung der Förderung verglichen werden.",
+      "en": "To assess whether support for raising children increased the fertility rate, we need to compare data from before and after the support was expanded.",
       "level": "c1",
       "topic": "Gesellschaft im Wandel",
       "courseUnitId": "c1_02_inclusive_sustainable_systems"
@@ -43149,16 +43149,16 @@
     {
       "id": "cloze_c1_0265",
       "sourceVocabId": "vocab_c1_0255",
-      "fullKo": "빠른 도시화로 농촌 인구가 크게 줄었다.",
-      "sentenceKo": "빠른 ＿＿＿ 농촌 인구가 크게 줄었다.",
+      "fullKo": "빠른 도시화로 농촌 인구가 줄면서 일부 지역에서는 대중교통 노선의 유지도 어려워졌다.",
+      "sentenceKo": "빠른 ＿＿＿ 농촌 인구가 줄면서 일부 지역에서는 대중교통 노선의 유지도 어려워졌다.",
       "answer": "도시화로",
       "distractors": [
         "도표로",
         "응답자로",
         "토대로"
       ],
-      "de": "Durch die rasche Verstädterung ist die Landbevölkerung stark geschrumpft.",
-      "en": "Rapid urbanization has sharply reduced the rural population.",
+      "de": "Mit dem Rückgang der Landbevölkerung infolge der raschen Verstädterung wurde es in manchen Regionen auch schwieriger, die Linien des öffentlichen Verkehrs aufrechtzuerhalten.",
+      "en": "Rapid urbanization reduced the rural population, making it harder for some regions to maintain public transit routes.",
       "level": "c1",
       "topic": "Gesellschaft im Wandel",
       "courseUnitId": "c1_02_inclusive_sustainable_systems"
@@ -43166,16 +43166,16 @@
     {
       "id": "cloze_c1_0266",
       "sourceVocabId": "vocab_c1_0256",
-      "fullKo": "핵가족이 늘면서 명절 풍경도 많이 달라졌다.",
-      "sentenceKo": "＿＿＿ 늘면서 명절 풍경도 많이 달라졌다.",
+      "fullKo": "핵가족이 늘면서 명절에 여러 세대가 한집에 모이는 풍경도 점차 드물어졌다.",
+      "sentenceKo": "＿＿＿ 늘면서 명절에 여러 세대가 한집에 모이는 풍경도 점차 드물어졌다.",
       "answer": "핵가족이",
       "distractors": [
         "실적이",
         "논술이",
         "현황이"
       ],
-      "de": "Mit der Zunahme der Kleinfamilien haben sich auch die Feiertage stark verändert.",
-      "en": "As nuclear families have become more common, holidays have changed a great deal.",
+      "de": "Mit der Zunahme von Kleinfamilien kommt es an Feiertagen immer seltener vor, dass mehrere Generationen unter einem Dach zusammenkommen.",
+      "en": "As nuclear families became more common, it grew less usual for several generations to gather under one roof during holidays.",
       "level": "c1",
       "topic": "Gesellschaft im Wandel",
       "courseUnitId": "c1_02_inclusive_sustainable_systems"
@@ -43200,16 +43200,16 @@
     {
       "id": "cloze_c1_0268",
       "sourceVocabId": "vocab_c1_0258",
-      "fullKo": "맞벌이 부부에게 자녀 양육은 여전히 큰 부담이다.",
-      "sentenceKo": "맞벌이 부부에게 자녀 ＿＿＿ 여전히 큰 부담이다.",
+      "fullKo": "근무 시간을 조정하기 어려운 맞벌이 부부에게 자녀 양육은 여전히 큰 부담이다.",
+      "sentenceKo": "근무 시간을 조정하기 어려운 맞벌이 부부에게 자녀 ＿＿＿ 여전히 큰 부담이다.",
       "answer": "양육은",
       "distractors": [
         "응용은",
         "매출은",
         "근원은"
       ],
-      "de": "Für Doppelverdienerpaare ist die Kindererziehung nach wie vor eine große Belastung.",
-      "en": "For dual-income couples, raising children is still a heavy burden.",
+      "de": "Für Paare, bei denen beide berufstätig sind und ihre Arbeitszeiten kaum ändern können, bleibt die Kindererziehung eine große Belastung.",
+      "en": "Raising children remains a heavy burden for dual-income couples who have little flexibility in their work hours.",
       "level": "c1",
       "topic": "Gesellschaft im Wandel",
       "courseUnitId": "c1_02_inclusive_sustainable_systems"
@@ -43234,16 +43234,16 @@
     {
       "id": "cloze_c1_0270",
       "sourceVocabId": "vocab_c1_0260",
-      "fullKo": "물가가 오르면서 서민의 생활은 더욱 어려워졌다.",
-      "sentenceKo": "물가가 오르면서 ＿＿＿ 생활은 더욱 어려워졌다.",
+      "fullKo": "물가 상승으로 식비와 주거비 비중이 커지면서 서민의 가계 부담도 늘었다.",
+      "sentenceKo": "물가 상승으로 식비와 주거비 비중이 커지면서 ＿＿＿ 가계 부담도 늘었다.",
       "answer": "서민의",
       "distractors": [
         "도표의",
         "논술의",
         "실무의"
       ],
-      "de": "Mit den steigenden Preisen ist das Leben der einfachen Leute noch schwerer geworden.",
-      "en": "As prices have risen, life has become even harder for ordinary people.",
+      "de": "Weil Lebensmittel und Wohnen bei steigenden Preisen einen größeren Teil des Einkommens beanspruchen, geraten Haushalte mit kleinem Budget stärker unter Druck.",
+      "en": "As rising prices made food and housing take up more of the household budget, everyday people faced more financial pressure.",
       "level": "c1",
       "topic": "Gesellschaft im Wandel",
       "courseUnitId": "c1_02_inclusive_sustainable_systems"
@@ -43276,7 +43276,7 @@
         "출산율을",
         "매출을"
       ],
-      "de": "Da immer mehr ausländische Einwohner hier leben, ist auch an Schulen eine Bildung wichtig geworden, die kulturelle Vielfalt respektiert.",
+      "de": "Mit der wachsenden Zahl ausländischer Einwohner ist es auch an Schulen wichtiger geworden, den respektvollen Umgang mit kultureller Vielfalt zu vermitteln.",
       "en": "As the number of foreign residents grows, education that respects cultural diversity has become important in schools too.",
       "level": "c1",
       "topic": "Gesellschaft im Wandel",
@@ -43361,8 +43361,8 @@
         "평등",
         "도시화"
       ],
-      "de": "Dank ihrer langjährigen Praxiserfahrung genießt Andrea das Vertrauen ihres Teams.",
-      "en": "Thanks to years of hands-on experience, Andrea has her team's trust.",
+      "de": "Dank langjähriger Praxiserfahrung genießt Andrea das Vertrauen im Team.",
+      "en": "Thanks to years of hands-on experience, Andrea has earned the team's trust.",
       "level": "c1",
       "topic": "Arbeit & Wirtschaft",
       "courseUnitId": "c1_02_inclusive_sustainable_systems"
@@ -43370,16 +43370,16 @@
     {
       "id": "cloze_c1_0278",
       "sourceVocabId": "vocab_c1_0268",
-      "fullKo": "지난해 실적이 예상보다 좋아 주가가 올랐다.",
-      "sentenceKo": "지난해 ＿＿＿ 예상보다 좋아 주가가 올랐다.",
+      "fullKo": "지난해 실적이 시장 전망을 웃돌자 발표 직후 회사의 주가가 크게 올랐다.",
+      "sentenceKo": "지난해 ＿＿＿ 시장 전망을 웃돌자 발표 직후 회사의 주가가 크게 올랐다.",
       "answer": "실적이",
       "distractors": [
         "습관이",
         "가설이",
         "기억이"
       ],
-      "de": "Weil die Ergebnisse des vergangenen Jahres besser als erwartet ausfielen, stieg der Aktienkurs.",
-      "en": "Last year's results were better than expected, so the share price rose.",
+      "de": "Da das Ergebnis des vergangenen Jahres die Markterwartungen übertraf, stieg der Aktienkurs unmittelbar nach der Bekanntgabe deutlich.",
+      "en": "The company's share price jumped after it reported that last year's results beat market expectations.",
       "level": "c1",
       "topic": "Arbeit & Wirtschaft",
       "courseUnitId": "c1_02_inclusive_sustainable_systems"
@@ -43387,8 +43387,8 @@
     {
       "id": "cloze_c1_0279",
       "sourceVocabId": "vocab_c1_0269",
-      "fullKo": "그는 계약직으로 입사한 지 2년 만에 정규직으로 전환되었다.",
-      "sentenceKo": "그는 계약직으로 입사한 지 2년 만에 ＿＿＿ 전환되었다.",
+      "fullKo": "그는 계약직으로 입사한 지 두 해 만에 정규직으로 전환되었다.",
+      "sentenceKo": "그는 계약직으로 입사한 지 두 해 만에 ＿＿＿ 전환되었다.",
       "answer": "정규직으로",
       "distractors": [
         "균형으로",
@@ -43404,16 +43404,16 @@
     {
       "id": "cloze_c1_0280",
       "sourceVocabId": "vocab_c1_0270",
-      "fullKo": "회사는 경영이 어렵다는 이유로 직원을 함부로 해고할 수 없다.",
-      "sentenceKo": "회사는 경영이 어렵다는 이유로 직원을 함부로 ＿＿＿ 수 없다.",
+      "fullKo": "회사 측은 사업부가 적자를 냈다는 이유만으로 직원을 해고할 수 있는지 검토했다.",
+      "sentenceKo": "회사 측은 사업부가 적자를 냈다는 이유만으로 직원을 ＿＿＿ 수 있는지 검토했다.",
       "answer": "해고할",
       "distractors": [
         "양육할",
         "창업할",
         "해명할"
       ],
-      "de": "Ein Unternehmen darf Beschäftigte nicht einfach entlassen, nur weil es wirtschaftlich schwierig ist.",
-      "en": "A company cannot simply dismiss employees on the grounds that business is difficult.",
+      "de": "Das Unternehmen prüfte, ob es Mitarbeiter allein deshalb entlassen könnte, weil ein Geschäftsbereich Verluste geschrieben hatte.",
+      "en": "The company examined whether it could dismiss employees solely because a business unit had posted a loss.",
       "level": "c1",
       "topic": "Arbeit & Wirtschaft",
       "courseUnitId": "c1_02_inclusive_sustainable_systems"
@@ -43421,16 +43421,16 @@
     {
       "id": "cloze_c1_0281",
       "sourceVocabId": "vocab_c1_0271",
-      "fullKo": "그는 대학을 졸업하자마자 친구들과 창업에 뛰어들었다.",
-      "sentenceKo": "그는 대학을 졸업하자마자 친구들과 ＿＿＿ 뛰어들었다.",
+      "fullKo": "그는 대학을 졸업한 뒤 연구 성과를 사업화하기 위해 친구들과 창업에 나섰다.",
+      "sentenceKo": "그는 대학을 졸업한 뒤 연구 성과를 사업화하기 위해 친구들과 ＿＿＿ 나섰다.",
       "answer": "창업에",
       "distractors": [
         "균형에",
         "기억에",
         "가설에"
       ],
-      "de": "Gleich nach dem Studium gründete er mit Freunden ein eigenes Unternehmen.",
-      "en": "Right after graduating from university, he jumped into starting a business with friends.",
+      "de": "Nach dem Studium gründete er mit Freunden ein Unternehmen, um Forschungsergebnisse kommerziell zu nutzen.",
+      "en": "After graduating from college, he started a business with friends to bring research findings to market.",
       "level": "c1",
       "topic": "Arbeit & Wirtschaft",
       "courseUnitId": "c1_02_inclusive_sustainable_systems"
@@ -43438,16 +43438,16 @@
     {
       "id": "cloze_c1_0282",
       "sourceVocabId": "vocab_c1_0272",
-      "fullKo": "경기가 나빠지면서 문을 닫는 자영업자가 늘고 있다.",
-      "sentenceKo": "경기가 나빠지면서 문을 닫는 ＿＿＿ 늘고 있다.",
+      "fullKo": "경기 침체로 매출이 줄고 임대료 부담은 계속되면서 문을 닫는 자영업자가 늘고 있다.",
+      "sentenceKo": "경기 침체로 매출이 줄고 임대료 부담은 계속되면서 문을 닫는 ＿＿＿ 늘고 있다.",
       "answer": "자영업자가",
       "distractors": [
         "휴가가",
         "날씨가",
         "교과서가"
       ],
-      "de": "Da sich die Konjunktur verschlechtert, geben immer mehr Selbstständige ihr Geschäft auf.",
-      "en": "As the economy worsens, more and more self-employed people are closing their businesses.",
+      "de": "Weil die Umsätze in der schwachen Konjunktur sinken und die Mieten weiter belasten, geben immer mehr Selbstständige ihr Geschäft auf.",
+      "en": "With sales falling during the downturn and rents still weighing on them, more self-employed business owners are closing their doors.",
       "level": "c1",
       "topic": "Arbeit & Wirtschaft",
       "courseUnitId": "c1_02_inclusive_sustainable_systems"
@@ -43472,16 +43472,16 @@
     {
       "id": "cloze_c1_0284",
       "sourceVocabId": "vocab_c1_0274",
-      "fullKo": "경기 침체가 길어지면서 소비 심리도 얼어붙었다.",
-      "sentenceKo": "경기 ＿＿＿ 길어지면서 소비 심리도 얼어붙었다.",
+      "fullKo": "경기 침체가 길어지자 가계가 지출을 줄이면서 내구재 판매까지 크게 위축됐다.",
+      "sentenceKo": "경기 ＿＿＿ 길어지자 가계가 지출을 줄이면서 내구재 판매까지 크게 위축됐다.",
       "answer": "침체가",
       "distractors": [
         "휴가가",
         "교과서가",
         "날씨가"
       ],
-      "de": "Weil die Konjunkturflaute anhält, ist auch die Kauflaune eingebrochen.",
-      "en": "As the economic slump drags on, consumer sentiment has frozen too.",
+      "de": "Als die Konjunkturflaute anhielt, gaben die Haushalte weniger aus. Auch der Absatz langlebiger Konsumgüter ging deutlich zurück.",
+      "en": "As the slump dragged on, households cut spending and sales of durable goods fell sharply.",
       "level": "c1",
       "topic": "Arbeit & Wirtschaft",
       "courseUnitId": "c1_02_inclusive_sustainable_systems"
@@ -43489,16 +43489,16 @@
     {
       "id": "cloze_c1_0285",
       "sourceVocabId": "vocab_c1_0275",
-      "fullKo": "은행들이 금리를 올리자 대출 이자 부담이 커졌다.",
-      "sentenceKo": "은행들이 ＿＿＿ 올리자 대출 이자 부담이 커졌다.",
+      "fullKo": "은행들이 대출 금리를 올리자 변동 금리로 돈을 빌린 가계의 이자 부담이 커졌다.",
+      "sentenceKo": "은행들이 대출 ＿＿＿ 올리자 변동 금리로 돈을 빌린 가계의 이자 부담이 커졌다.",
       "answer": "금리를",
       "distractors": [
         "응답자를",
         "교과서를",
         "휴가를"
       ],
-      "de": "Als die Banken die Zinsen anhoben, stieg die Zinslast für Kredite.",
-      "en": "When banks raised interest rates, the interest burden on loans grew.",
+      "de": "Als die Banken die Kreditzinsen anhoben, stieg die Zinslast für Haushalte mit variabel verzinsten Krediten.",
+      "en": "When banks increased lending rates, households with variable-rate loans faced higher interest costs.",
       "level": "c1",
       "topic": "Arbeit & Wirtschaft",
       "courseUnitId": "c1_02_inclusive_sustainable_systems"
@@ -43532,7 +43532,7 @@
         "극단적"
       ],
       "de": "Diese Arbeit behandelt sowohl den theoretischen Hintergrund als auch konkrete Fallbeispiele.",
-      "en": "This paper covers both the theoretical background and real cases.",
+      "en": "This paper covers both the theoretical background and real-world examples.",
       "level": "c1",
       "topic": "Forschung & Evidenz",
       "courseUnitId": "c1_01_evidence_public_reasoning"
@@ -43600,7 +43600,7 @@
         "감상적인"
       ],
       "de": "Da dieses Ergebnis ein Ausnahmefall sein könnte, sind weitere Untersuchungen nötig.",
-      "en": "This result may be an exceptional case, so further research is needed.",
+      "en": "This result might be atypical, so further research is needed.",
       "level": "c1",
       "topic": "Forschung & Evidenz",
       "courseUnitId": "c1_01_evidence_public_reasoning"
@@ -43616,8 +43616,8 @@
         "교과서로",
         "날씨로"
       ],
-      "de": "Auf der Grundlage früherer Studien warf diese Arbeit neue Fragen auf.",
-      "en": "Building on earlier studies, this paper raised new questions.",
+      "de": "Auf der Grundlage früherer Studien warf diese Arbeit eine neue Frage auf.",
+      "en": "Building on earlier studies, this paper raised a new question.",
       "level": "c1",
       "topic": "Forschung & Evidenz",
       "courseUnitId": "c1_01_evidence_public_reasoning"
@@ -43650,8 +43650,8 @@
         "산책에서",
         "등산에서"
       ],
-      "de": "Hyuna legte in der Einleitung ihrer Arbeit zuerst Ziel und Umfang der Forschung dar.",
-      "en": "In the introduction of her thesis, Hyuna first set out the aim and scope of the research.",
+      "de": "In der Einleitung der Arbeit legte Hyuna zunächst Ziel und Umfang der Untersuchung dar.",
+      "en": "In the paper's introduction, Hyuna first set out the purpose and scope of the research.",
       "level": "c1",
       "topic": "Forschung & Evidenz",
       "courseUnitId": "c1_01_evidence_public_reasoning"
@@ -43676,16 +43676,16 @@
     {
       "id": "cloze_c1_0296",
       "sourceVocabId": "vocab_c1_0286",
-      "fullKo": "주장을 뒷받침할 만한 근거가 부족하면 설득력이 떨어진다.",
-      "sentenceKo": "주장을 ＿＿＿ 만한 근거가 부족하면 설득력이 떨어진다.",
+      "fullKo": "정책의 효과가 장기적으로 지속된다는 주장을 뒷받침할 만한 자료가 부족하면 설득력이 떨어진다.",
+      "sentenceKo": "정책의 효과가 장기적으로 지속된다는 주장을 ＿＿＿ 만한 자료가 부족하면 설득력이 떨어진다.",
       "answer": "뒷받침할",
       "distractors": [
         "양육할",
         "창업할",
         "이직할"
       ],
-      "de": "Fehlen Belege, die eine Behauptung untermauern, verliert sie an Überzeugungskraft.",
-      "en": "If there is not enough evidence to back up a claim, it becomes less persuasive.",
+      "de": "Fehlen Daten, die eine langfristige Wirkung der Maßnahme belegen, verliert die Behauptung an Überzeugungskraft.",
+      "en": "A claim that a policy has lasting effects is less persuasive without enough data to back it up.",
       "level": "c1",
       "topic": "Forschung & Evidenz",
       "courseUnitId": "c1_01_evidence_public_reasoning"
@@ -43710,16 +43710,16 @@
     {
       "id": "cloze_c1_0298",
       "sourceVocabId": "vocab_c1_0288",
-      "fullKo": "복잡한 통계는 도표로 정리하면 한눈에 이해하기 쉽다.",
-      "sentenceKo": "복잡한 통계는 ＿＿＿ 정리하면 한눈에 이해하기 쉽다.",
+      "fullKo": "지역별 증감 추세를 도표로 비교할 때는 모든 그래프에 같은 눈금을 써야 한다.",
+      "sentenceKo": "지역별 증감 추세를 ＿＿＿ 비교할 때는 모든 그래프에 같은 눈금을 써야 한다.",
       "answer": "도표로",
       "distractors": [
         "가설로",
         "침체로",
         "계절로"
       ],
-      "de": "Komplexe Statistiken sind auf einen Blick verständlich, wenn man sie in Diagrammen darstellt.",
-      "en": "Complex statistics are easy to grasp at a glance when presented in charts.",
+      "de": "Wer regionale Trends in Diagrammen vergleicht, muss für alle Grafiken denselben Maßstab verwenden.",
+      "en": "When comparing regional trends in charts, use the same scale for every chart.",
       "level": "c1",
       "topic": "Forschung & Evidenz",
       "courseUnitId": "c1_01_evidence_public_reasoning"

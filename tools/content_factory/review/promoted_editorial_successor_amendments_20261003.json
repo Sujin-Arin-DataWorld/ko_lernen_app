@@ -6,7 +6,7 @@
   "humanReviewStatus": "required_before_native-quality-claim",
   "predecessorGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
   "predecessorLedgerSha256": "5ab0dc738ce392b03cbb5a84c4bd18eee481a0588180be25eaf94df8addd707b",
-  "copyRevisionLedgerSha256": "ac11b2857ca999e11a3229565d8cb2248357c1f537d86576bec31e1fae00a207",
+  "copyRevisionLedgerSha256": "29199682979bd8f10d4571f1fe0bba6b79a19742551a0bb02ce58a3803c9cd97",
   "entries": [
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -20765,6 +20765,146 @@
       "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": "d64d2f7da25eb8b72bab3df75ddda7b5f1d78e80cc79d61088fd4c3992fb3c7a",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_12_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c1_0180",
+      "before": {
+        "korean": "인용",
+        "romanization": "inyong",
+        "german": "Zitat",
+        "level": "C1",
+        "pos_de": "Nomen",
+        "example_korean": "인용할 때는 출처를 함께 밝힙니다.",
+        "example_german": "Beim Zitieren geben wir die Quelle an.",
+        "topic": "Medien & Evidenz",
+        "pack_id": "c1_media_evidence_1",
+        "pack_order": "12",
+        "is_review_boss": "true",
+        "english": "citation",
+        "pos_en": "Noun",
+        "example_english": "When we cite, we name the source.",
+        "id": "vocab_c1_0180"
+      },
+      "after": {
+        "korean": "인용",
+        "romanization": "inyong",
+        "german": "Zitat",
+        "level": "C1",
+        "pos_de": "Nomen",
+        "example_korean": "보고서에서 전문가의 발언을 인용할 때는 출처와 발언 당시의 맥락을 함께 밝혀야 합니다.",
+        "example_german": "Wer in einem Bericht eine Fachperson zitiert, muss die Quelle und den Kontext der Äußerung angeben.",
+        "topic": "Medien & Evidenz",
+        "pack_id": "c1_media_evidence_1",
+        "pack_order": "12",
+        "is_review_boss": "true",
+        "english": "citation",
+        "pos_en": "Noun",
+        "example_english": "When quoting an expert in a report, we need to give both the source and the context of the remark.",
+        "id": "vocab_c1_0180"
+      },
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "38a1bf59ff416d264a3e01c1423846653a2b95c3ea48fcda1556bb45a49b58a7",
+      "afterSha256": "83916d9d4a3cddc6dfbeab239590fd4c636a51c8088b2baac4fd755c4bc2f30d",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/korean_vocab.csv",
+      "predecessorSuccessorSha256": "5cc5a873d087aa93ef91c589003783aba052e2b9efe4585c0a86cc0305ecb4a6",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_12_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c1_0184",
+      "before": {
+        "id": "cloze_c1_0184",
+        "level": "c1",
+        "sentenceKo": "＿＿＿할 때는 출처를 함께 밝힙니다.",
+        "answer": "인용",
+        "fullKo": "인용할 때는 출처를 함께 밝힙니다.",
+        "de": "Beim Zitieren geben wir die Quelle an.",
+        "en": "When we cite, we name the source.",
+        "distractors": [
+          "표본",
+          "검증",
+          "자율"
+        ],
+        "topic": "Medien & Evidenz"
+      },
+      "after": {
+        "id": "cloze_c1_0184",
+        "level": "c1",
+        "sentenceKo": "보고서에서 전문가의 발언을 ＿＿＿할 때는 출처와 발언 당시의 맥락을 함께 밝혀야 합니다.",
+        "answer": "인용",
+        "fullKo": "보고서에서 전문가의 발언을 인용할 때는 출처와 발언 당시의 맥락을 함께 밝혀야 합니다.",
+        "de": "Wer in einem Bericht eine Fachperson zitiert, muss die Quelle und den Kontext der Äußerung angeben.",
+        "en": "When quoting an expert in a report, we need to give both the source and the context of the remark.",
+        "distractors": [
+          "표본",
+          "검증",
+          "자율"
+        ],
+        "topic": "Medien & Evidenz"
+      },
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "78367d506c00ebef200e77289cf52071b04907845af1d81f84c9a7edd256b55a",
+      "afterSha256": "6bca725ccab8e52bf608cc8b4a72a90e475bd2e5949a81b7052f1a47fc8d6428",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/cloze.json",
+      "predecessorSuccessorSha256": "23ee955e504e1981098ef135d8497051fbb59c2b61f8ae506d3ce2d5e42d3ec4",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_12_manifest.json",
+      "kind": "satz",
+      "id": "satz_c1_0186",
+      "before": {
+        "id": "satz_c1_0186",
+        "level": "c1",
+        "targetKo": "인용할 때는 출처를 함께 밝힙니다.",
+        "promptDe": "Beim Zitieren geben wir die Quelle an.",
+        "promptEn": "When we cite, we name the source.",
+        "distractors": [
+          "편향이",
+          "과장을"
+        ],
+        "vocabKo": "인용"
+      },
+      "after": {
+        "id": "satz_c1_0186",
+        "level": "c1",
+        "targetKo": "보고서에서 전문가의 발언을 인용할 때는 출처와 발언 당시의 맥락을 함께 밝혀야 합니다.",
+        "promptDe": "Wer in einem Bericht eine Fachperson zitiert, muss die Quelle und den Kontext der Äußerung angeben.",
+        "promptEn": "When quoting an expert in a report, we need to give both the source and the context of the remark.",
+        "distractors": [
+          "편향이",
+          "과장을"
+        ],
+        "vocabKo": "인용"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "df19872b39b5e701f63f6006042a69cf6af812bbe3ad6b3a9218c2ace363d41b",
+      "afterSha256": "c72c6149e95844548b1746456ac02cdc28e5cddc18d407b5c00576a46d635e0f",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "76628c30e1ddda5a33a8a9ae9e71b55ae9e450905076f726e7716cd46ae0bbfc",
       "normalization": "Existing exact promotion and relevel comparison projection",
       "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
     }

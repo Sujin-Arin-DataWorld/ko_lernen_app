@@ -6,9 +6,9 @@
   "humanReviewStatus": "required_before_native-quality-claim",
   "predecessorGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
   "predecessorLedgerSha256": "5ab0dc738ce392b03cbb5a84c4bd18eee481a0588180be25eaf94df8addd707b",
-  "firstAmendmentLedgerSha256": "a108a01325567dfeead10358532f93216d5b593c10101ba26aeeeef9150b6602",
-  "firstFollowupLedgerSha256": "7ae97ac23685f1dcb10088ae5c1c08dff60a4a2cb5d319e6b3eca1a104c962f6",
-  "copyRevisionLedgerSha256": "ac11b2857ca999e11a3229565d8cb2248357c1f537d86576bec31e1fae00a207",
+  "firstAmendmentLedgerSha256": "fbca06187404873c95d14ff1086cf86c249518422a65a6985818c852f4d6f6ac",
+  "firstFollowupLedgerSha256": "4a42f021a2808bc7365d3716a541cdbaf5d07df79b91620e257973185beb74c7",
+  "copyRevisionLedgerSha256": "29199682979bd8f10d4571f1fe0bba6b79a19742551a0bb02ce58a3803c9cd97",
   "entries": [
     {
       "manifest": "tools/content_factory/drafts/batch_01_manifest.json",
@@ -3790,7 +3790,7 @@
         "sentenceKo": "＿＿＿을 늘릴 때는 보행 안전과 주변 주민의 수면에 미칠 영향을 함께 살펴요.",
         "answer": "야간 조명",
         "fullKo": "야간 조명을 늘릴 때는 보행 안전과 주변 주민의 수면에 미칠 영향을 함께 살펴요.",
-        "de": "Bei zusätzlicher Nachtbeleuchtung prüfen wir sowohl die Sicherheit der zu Fuß Gehenden als auch mögliche Auswirkungen auf den Schlaf der Anwohnenden.",
+        "de": "Wenn die Beleuchtung nachts ausgeweitet wird, berücksichtigen wir sowohl die Sicherheit im Fußverkehr als auch die möglichen Folgen für den Schlaf der Anwohner.",
         "en": "When adding night lighting, we consider both pedestrian safety and possible effects on nearby residents’ sleep.",
         "distractors": [
           "시행",
@@ -3800,10 +3800,11 @@
         "topic": "Ortliche Abwägung"
       },
       "fields": [
+        "de",
         "en"
       ],
       "beforeSha256": "d276bbd8cd956102acd3feb4543c54423a0c117670a3bd7539553568b941b389",
-      "afterSha256": "d0de096884c9bc4246b4331af49296675e3a7e854a4dfb5bb1a45ca65589902a",
+      "afterSha256": "31a2a41131b78018f7a1e12b2107cdb3f07840e3aace089f4255349161ef579b",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": "bf732f42dd0be8f14ae383b2194df734b4d6705d744efa639a3a9a4d034e092c",
