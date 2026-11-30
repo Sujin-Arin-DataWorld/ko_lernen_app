@@ -34,13 +34,36 @@ class HanokTeaserScreen extends StatelessWidget {
                 slivers: [
                   SliverPadding(
                     padding: const EdgeInsets.symmetric(horizontal: Spacing.md),
-                    sliver: SoriRootHeader(
-                      title: t.soriStageHanokNow,
-                      foreground: CPalette.paper,
-                      background: CPalette.jade,
-                      trailing: showBack
-                          ? const BackButton(color: CPalette.paper)
-                          : null,
+                    sliver: SliverToBoxAdapter(
+                      child: LayoutBuilder(
+                        builder: (context, constraints) => Column(
+                          crossAxisAlignment: CrossAxisAlignment.stretch,
+                          children: [
+                            const SizedBox(height: Spacing.sm),
+                            SoriTopChrome(
+                              width: constraints.maxWidth,
+                              foreground: CPalette.paper,
+                            ),
+                            Row(
+                              children: [
+                                if (showBack)
+                                  const BackButton(color: CPalette.paper),
+                                Expanded(
+                                  child: Semantics(
+                                    header: true,
+                                    child: Text(
+                                      t.soriStageHanokNow,
+                                      style: type.h1.copyWith(
+                                        color: CPalette.paper,
+                                      ),
+                                    ),
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ],
+                        ),
+                      ),
                     ),
                   ),
                   SliverPadding(
