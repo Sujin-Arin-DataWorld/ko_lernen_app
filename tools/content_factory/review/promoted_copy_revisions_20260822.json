@@ -24627,8 +24627,8 @@
       "entriesRecorded": 160
     },
     {
-      "date": "2026-11-25",
-      "scope": "A1 naturalness and level review of all 735 A1 vocab rows and their linked cloze/Satz text (PR #501)",
+      "date": "2026-11-30",
+      "scope": "W1 B1 naturalness review of 650 legacy vocabulary rows and their linked cloze/Satz text",
       "method": "Recomputed exact frozen-draft versus live copy fingerprints for revised rows with the production validator's own projections. Earlier human review requirements remain unchanged; this records model editorial work only.",
       "entriesRecorded": 317
     }

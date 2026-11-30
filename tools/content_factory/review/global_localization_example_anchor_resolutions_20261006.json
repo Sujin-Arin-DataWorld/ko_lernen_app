@@ -15,7 +15,7 @@
         "vocab_b1_0235#example", "vocab_b2_0154#example", "vocab_b2_0190#example",
         "vocab_b2_0200#example", "vocab_b2_0201#example", "vocab_b2_0202#example",
         "vocab_b2_0203#example", "vocab_a2_0259#example", "vocab_b2_0309#example",
-        "vocab_a1_0266#example", "vocab_a2_0306#example", "vocab_a2_0339#example",
+        "vocab_a1_0266#example", "vocab_a2_0306#example",
         "vocab_a2_0464#example", "vocab_a1_0435#example", "vocab_a2_0485#example",
         "vocab_a2_0494#example", "vocab_a1_0719#example",
         "vocab_b1_0232#example", "vocab_b1_0241#example"
@@ -39,8 +39,8 @@
       "note": "The row teaches a semantic/cultural concept or contrast rather than requiring the exact label to appear verbatim; the Korean example was manually checked to instantiate the intended concept without semantic drift.",
       "itemIds": [
         "vocab_b2_0283#example", "vocab_c2_0011#example", "vocab_c2_0014#example",
-        "vocab_b2_0307#example", "vocab_c1_0028#example", "vocab_a1_0292#example",
-        "vocab_a2_0309#example", "vocab_b1_0328#example", "vocab_b2_0434#example"
+        "vocab_b2_0307#example", "vocab_c1_0028#example",
+        "vocab_a2_0309#example", "vocab_b2_0434#example"
       ]
     }
   }

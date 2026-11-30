@@ -121,6 +121,7 @@ class HanokTeaserScreen extends StatelessWidget {
                               'hanok-teaser-continue-learning',
                             ),
                             label: t.hanokTeaserContinue,
+                            exactSurface: true,
                             onTap: onLearn,
                           ),
                         ],

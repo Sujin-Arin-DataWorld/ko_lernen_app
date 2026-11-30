@@ -6,7 +6,7 @@
   "humanReviewStatus": "required_before_native-quality-claim",
   "predecessorGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
   "predecessorLedgerSha256": "5ab0dc738ce392b03cbb5a84c4bd18eee481a0588180be25eaf94df8addd707b",
-  "copyRevisionLedgerSha256": "9abca8bb12827267d74866d21b60ff010f856a977d787b82e7efa83e01f2f36e",
+  "copyRevisionLedgerSha256": "9d3b66de64ce223c6792d05b6a27bcbd7078978fd33ba08535a15e57d37fbed1",
   "entries": [
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -13298,57 +13298,6 @@
     {
       "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
       "kind": "vocab",
-      "id": "vocab_a1_0216",
-      "before": {
-        "korean": "시아버지",
-        "romanization": "siabeoji",
-        "german": "Schwiegervater (Vater des Ehemanns)",
-        "level": "A1",
-        "pos_de": "Nomen",
-        "example_korean": "남편 집에 가니까 시아버지께서 환하게 반겨주셨어요.",
-        "example_german": "Als wir bei der Familie meines Mannes ankamen, hat mein Schwiegervater uns herzlich begrüßt.",
-        "topic": "Partnerschaft & koreanische Familie",
-        "pack_id": "a1_partner_meet_names_1",
-        "pack_order": "5",
-        "is_review_boss": "false",
-        "english": "father-in-law (husband's father)",
-        "pos_en": "Noun",
-        "example_english": "When we arrived at my husband's family's home, my father-in-law gave us a warm welcome.",
-        "id": "vocab_a1_0216"
-      },
-      "after": {
-        "korean": "시아버지",
-        "romanization": "siabeoji",
-        "german": "Schwiegervater (Vater des Ehemanns)",
-        "level": "A1",
-        "pos_de": "Nomen",
-        "example_korean": "시댁에 가니까 시아버지께서 환하게 반겨 주셨어요.",
-        "example_german": "Als wir bei meinen Schwiegereltern ankamen, hat mein Schwiegervater uns herzlich begrüßt.",
-        "topic": "Partnerschaft & koreanische Familie",
-        "pack_id": "a1_partner_meet_names_1",
-        "pack_order": "5",
-        "is_review_boss": "false",
-        "english": "father-in-law (husband's father)",
-        "pos_en": "Noun",
-        "example_english": "When we got to my in-laws' place, my father-in-law welcomed us warmly.",
-        "id": "vocab_a1_0216"
-      },
-      "fields": [
-        "example_english",
-        "example_german",
-        "example_korean"
-      ],
-      "beforeSha256": "5488f228e4ce8f1492b66e066ae5603de1a9a0b159c97198e454986073731490",
-      "afterSha256": "06ff217c31e984700fe3842be12fdb51e41551e1d8a67789f29f4a559f76a5e3",
-      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
-      "sourceGitPath": "assets/data/korean_vocab.csv",
-      "predecessorSuccessorSha256": "eca1d807e1928b3a93c4e55c4f2c55ba90bb4f9f8f13b1571f2c0d55290ceecb",
-      "normalization": "Existing exact promotion and relevel comparison projection",
-      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
-    },
-    {
-      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
-      "kind": "vocab",
       "id": "vocab_a1_0224",
       "before": {
         "korean": "과일 바구니",
@@ -14692,54 +14641,6 @@
     {
       "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
       "kind": "cloze",
-      "id": "cloze_a1_0104",
-      "before": {
-        "id": "cloze_a1_0104",
-        "level": "a1",
-        "sentenceKo": "남편 집에 가니까 ＿＿＿께서 환하게 반겨주셨어요.",
-        "answer": "시아버지",
-        "fullKo": "남편 집에 가니까 시아버지께서 환하게 반겨주셨어요.",
-        "de": "Als wir bei der Familie meines Mannes ankamen, hat mein Schwiegervater uns herzlich begrüßt.",
-        "en": "When we arrived at my husband's family's home, my father-in-law gave us a warm welcome.",
-        "distractors": [
-          "장인어른",
-          "장모님",
-          "형부"
-        ],
-        "topic": "Partnerschaft & koreanische Familie"
-      },
-      "after": {
-        "id": "cloze_a1_0104",
-        "level": "a1",
-        "sentenceKo": "시댁에 가니까 ＿＿＿께서 환하게 반겨 주셨어요.",
-        "answer": "시아버지",
-        "fullKo": "시댁에 가니까 시아버지께서 환하게 반겨 주셨어요.",
-        "de": "Als wir bei meinen Schwiegereltern ankamen, hat mein Schwiegervater uns herzlich begrüßt.",
-        "en": "When we got to my in-laws' place, my father-in-law welcomed us warmly.",
-        "distractors": [
-          "장인어른",
-          "장모님",
-          "형부"
-        ],
-        "topic": "Partnerschaft & koreanische Familie"
-      },
-      "fields": [
-        "de",
-        "en",
-        "fullKo",
-        "sentenceKo"
-      ],
-      "beforeSha256": "80b049944292b18a83b42cc0a578494f2d8dec12e7b3b77310998ce91c82d8f0",
-      "afterSha256": "7840a64fc81ff9b0398a6ae1c1263ac4e58516813670859c7ed69ca76d861be4",
-      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
-      "sourceGitPath": "assets/data/cloze.json",
-      "predecessorSuccessorSha256": "f7a55ab64a71acfc581816f16690ca632fd5ab046b45b5e79d7b566eca5b6b89",
-      "normalization": "Existing exact promotion and relevel comparison projection",
-      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
-    },
-    {
-      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
-      "kind": "cloze",
       "id": "cloze_a1_0112",
       "before": {
         "id": "cloze_a1_0112",
@@ -15894,47 +15795,6 @@
       "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": "93841c27179e8c1c3f5bc4088c130b6f358a09f3729a34c42aea020512c0f762",
-      "normalization": "Existing exact promotion and relevel comparison projection",
-      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
-    },
-    {
-      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
-      "kind": "satz",
-      "id": "satz_a1_0068",
-      "before": {
-        "id": "satz_a1_0068",
-        "level": "a1",
-        "targetKo": "남편 집에 가니까 시아버지께서 환하게 반겨주셨어요.",
-        "promptDe": "Als wir bei der Familie meines Mannes ankamen, hat mein Schwiegervater uns herzlich begrüßt.",
-        "promptEn": "When we arrived at my husband's family's home, my father-in-law gave us a warm welcome.",
-        "distractors": [
-          "신발을",
-          "신발이"
-        ],
-        "vocabKo": "시아버지"
-      },
-      "after": {
-        "id": "satz_a1_0068",
-        "level": "a1",
-        "targetKo": "시댁에 가니까 시아버지께서 환하게 반겨 주셨어요.",
-        "promptDe": "Als wir bei meinen Schwiegereltern ankamen, hat mein Schwiegervater uns herzlich begrüßt.",
-        "promptEn": "When we got to my in-laws' place, my father-in-law welcomed us warmly.",
-        "distractors": [
-          "신발을",
-          "신발이"
-        ],
-        "vocabKo": "시아버지"
-      },
-      "fields": [
-        "promptDe",
-        "promptEn",
-        "targetKo"
-      ],
-      "beforeSha256": "d3d01ccced1d198d99abdce7306897853ff8aa9880504428c8826b6b901c8b6b",
-      "afterSha256": "c28e7d55bc0d87ed30cec4fce68c742b137e83de205c76fa73ec76cde3fa0f1c",
-      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
-      "sourceGitPath": "assets/data/satz_sentences.json",
-      "predecessorSuccessorSha256": "d63f946e9bf8889ac07f34eed32a86eaf3c876176cf4707fb046137f4ca86b50",
       "normalization": "Existing exact promotion and relevel comparison projection",
       "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
     },
