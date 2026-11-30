@@ -15,8 +15,8 @@
   },
   "summary": {
     "trackedItemCount": 21587,
-    "mappedItemCount": 18994,
-    "explicitUnmappedItemCount": 2593,
+    "mappedItemCount": 18996,
+    "explicitUnmappedItemCount": 2591,
     "unparsedDraftSourceCount": 83,
     "byKind": {
       "canonical_scenario_brief": {
@@ -26,8 +26,8 @@
       },
       "cloze": {
         "total": 5788,
-        "mapped": 5224,
-        "explicitUnmapped": 564
+        "mapped": 5225,
+        "explicitUnmapped": 563
       },
       "culture_story_arc": {
         "total": 5,
@@ -46,8 +46,8 @@
       },
       "satz": {
         "total": 7565,
-        "mapped": 6939,
-        "explicitUnmapped": 626
+        "mapped": 6940,
+        "explicitUnmapped": 625
       },
       "scenario": {
         "total": 920,
@@ -82,7 +82,7 @@
       "transport_wayfinding": 464,
       "travel_accommodation": 239,
       "health_body": 561,
-      "free_time_hobbies_sport": 502,
+      "free_time_hobbies_sport": 504,
       "media_entertainment_culture_pop": 351,
       "education_study": 808,
       "work_career": 1242,
@@ -91658,17 +91658,22 @@
       "itemId": "cloze_a2_0207",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "free_time_hobbies_sport",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 6,
+        "runnerUpScore": 0,
+        "hits": {
+          "free_time_hobbies_sport": [
+            "title:운동"
+          ]
+        }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "cloze",
@@ -136625,17 +136630,22 @@
       "itemId": "satz_a2_0170",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "free_time_hobbies_sport",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 6,
+        "runnerUpScore": 0,
+        "hits": {
+          "free_time_hobbies_sport": [
+            "title:운동"
+          ]
+        }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "satz",

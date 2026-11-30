@@ -5649,8 +5649,8 @@
       "id": "satz_a1_0081",
       "level": "b1",
       "targetKo": "별건 아니지만 받아 주세요.",
-      "promptDe": "Es ist nichts Besonderes, aber bitte nehmen Sie es.",
-      "promptEn": "It's nothing special, but please take it.",
+      "promptDe": "Es ist nur eine Kleinigkeit. Bitte nehmen Sie das an.",
+      "promptEn": "It's just a little something, but please accept it.",
       "distractors": [
         "과일",
         "과일이"
@@ -5685,7 +5685,7 @@
       "id": "satz_a1_0084",
       "level": "b1",
       "targetKo": "백화점 상품권은 편하지만 정이 없어 보일 수 있어요.",
-      "promptDe": "Ein Kaufhausgutschein ist praktisch, wirkt aber schnell unpersönlich.",
+      "promptDe": "Ein Kaufhausgutschein ist praktisch, kann aber unpersönlich wirken.",
       "promptEn": "A department-store voucher is practical but can come across as impersonal.",
       "distractors": [
         "빚다가",
@@ -6214,7 +6214,7 @@
       "level": "a2",
       "targetKo": "성묘 갈 때는 편한 신발을 신었어요.",
       "promptDe": "Für den Grabbesuch zog ich bequeme Schuhe an.",
-      "promptEn": "I wore comfortable shoes for the grave visit.",
+      "promptEn": "I wore comfortable shoes to pay my respects at the grave.",
       "distractors": [
         "말렸어요",
         "말하니"
@@ -6429,7 +6429,7 @@
       "id": "satz_a1_0146",
       "level": "b1",
       "targetKo": "장난으로 제 발음을 따라 해서 같이 웃었어요.",
-      "promptDe": "Im Scherz ahmten sie meine Aussprache nach, und wir lachten.",
+      "promptDe": "Jemand hat zum Spaß meine Aussprache nachgemacht, und wir haben zusammen gelacht.",
       "promptEn": "They imitated my pronunciation as a joke, and we laughed together.",
       "distractors": [
         "찾아",
@@ -7989,8 +7989,8 @@
       "id": "satz_b1_0100",
       "level": "b1",
       "targetKo": "연봉 공개는 하지 않고 범위만 말했어요.",
-      "promptDe": "Ich habe mein Gehalt nicht offengelegt, sondern nur eine Spanne genannt.",
-      "promptEn": "I did not disclose the salary and only named a range.",
+      "promptDe": "Ich habe mein Jahresgehalt nicht offengelegt, sondern nur eine Spanne genannt.",
+      "promptEn": "I gave a range for my annual salary without disclosing the exact amount.",
       "distractors": [
         "짜니",
         "짧게"
@@ -8373,8 +8373,8 @@
       "id": "satz_b1_0132",
       "level": "b1",
       "targetKo": "아침에 이불 개고 나오니 칭찬을 들었어요.",
-      "promptDe": "Weil ich die Decke am Morgen gefaltet hatte, bekam ich ein Lob.",
-      "promptEn": "I folded the blanket in the morning and got a compliment.",
+      "promptDe": "Morgens habe ich vor dem Rausgehen die Decke gefaltet und dafür ein Kompliment bekommen.",
+      "promptEn": "I folded the bedding before I left that morning and got a compliment.",
       "distractors": [
         "모임",
         "목록을"
@@ -12200,9 +12200,9 @@
     {
       "id": "satz_a2_0170",
       "level": "a2",
-      "targetKo": "유산소 후에 숨이 고르게 돌아와요.",
-      "promptDe": "Nach dem Ausdauertraining wird die Atmung wieder ruhig.",
-      "promptEn": "After cardio my breathing steadies again.",
+      "targetKo": "유산소 운동 뒤에는 숨이 다시 편해져요.",
+      "promptDe": "Nach dem Ausdauertraining fällt mir das Atmen wieder leichter.",
+      "promptEn": "After cardio, it's easier to breathe again.",
       "distractors": [
         "헬스장",
         "운동복"
@@ -13509,8 +13509,8 @@
       "id": "satz_b1_0224",
       "level": "b1",
       "targetKo": "이번 달 봉사 시간을 표에 적어요.",
-      "promptDe": "Die Ehrenamtsstunden diesen Monat trage ich in die Tabelle ein.",
-      "promptEn": "I write this month's volunteer hours in the chart.",
+      "promptDe": "Ich trage die Ehrenamtsstunden für diesen Monat in die Tabelle ein.",
+      "promptEn": "I enter this month's volunteer hours in the table.",
       "distractors": [
         "배정표",
         "사전 교육"
@@ -13856,9 +13856,9 @@
     {
       "id": "satz_b1_0253",
       "level": "b1",
-      "targetKo": "부품이 없어서 재방문을 잡았어요.",
-      "promptDe": "Weil das Teil fehlt, habe ich einen zweiten Termin vereinbart.",
-      "promptEn": "The part is missing, so I booked a return visit.",
+      "targetKo": "부품이 없어서 재방문 날짜를 잡았어요.",
+      "promptDe": "Das Teil war nicht verfügbar, also habe ich einen weiteren Besuch vereinbart.",
+      "promptEn": "The part wasn't available, so I scheduled a return visit.",
       "distractors": [
         "고장 부위",
         "부품 교체"
@@ -19521,8 +19521,8 @@
       "id": "satz_a1_0293",
       "level": "a1",
       "targetKo": "오늘 수고했어요. 잘 자요.",
-      "promptDe": "Du hast heute viel geschafft. Schlaf gut.",
-      "promptEn": "You did a lot today. Sleep well.",
+      "promptDe": "Du hast dir heute viel Mühe gegeben. Schlaf gut.",
+      "promptEn": "You worked hard today. Sleep well.",
       "distractors": [
         "안녕하세요",
         "안녕"
@@ -21585,8 +21585,8 @@
       "id": "satz_b1_0400",
       "level": "b1",
       "targetKo": "오늘은 가족과 외식하기로 해서 식당을 예약했어요.",
-      "promptDe": "Heute gehen wir mit der Familie essen, deshalb habe ich ein Restaurant reserviert.",
-      "promptEn": "We decided to eat out with the family today, so I booked a restaurant.",
+      "promptDe": "Wir essen heute mit der Familie auswärts, also habe ich einen Tisch reserviert.",
+      "promptEn": "We decided to eat out with the family today, so I booked a table.",
       "distractors": [
         "경험",
         "문화"
@@ -32534,8 +32534,8 @@
       "id": "satz_a1_0573",
       "level": "a1",
       "targetKo": "내일 여행을 준비해요.",
-      "promptDe": "Ich bereite morgen die Reise vor.",
-      "promptEn": "I prepare for the trip tomorrow.",
+      "promptDe": "Morgen bereite ich die Reise vor.",
+      "promptEn": "Tomorrow I'll prepare for the trip.",
       "distractors": [
         "올해",
         "감기"
@@ -37132,7 +37132,7 @@
         "우유예요"
       ],
       "level": "a2",
-      "promptDe": "Hyuna, meine Freundin ist Grundschullehrerin.",
+      "promptDe": "Hyuna, eine befreundete Lehrkraft unterrichtet an einer Grundschule.",
       "promptEn": "Hyuna, my friend is an elementary school teacher.",
       "courseUnitId": "a2_06_study_work"
     },
@@ -38420,7 +38420,7 @@
         "만"
       ],
       "promptDe": "Ich habe mich verrechnet und tausend Won zu viel bezahlt.",
-      "promptEn": "I got the calculation wrong and paid a thousand won too much.",
+      "promptEn": "I miscalculated and paid a thousand won too much.",
       "level": "a2",
       "courseUnitId": "a2_07_travel_repair"
     },
@@ -40912,7 +40912,7 @@
         "영화관에"
       ],
       "promptDe": "Nachts hatte ich so starke Bauchschmerzen, dass ich in die Notaufnahme gegangen bin.",
-      "promptEn": "My stomach hurt so badly at night that I went to the emergency room.",
+      "promptEn": "My stomach hurt so badly during the night that I went to the ER.",
       "level": "b1",
       "courseUnitId": "b1_05_complaint_resolution"
     },

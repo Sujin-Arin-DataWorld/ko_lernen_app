@@ -6,9 +6,9 @@
   "humanReviewStatus": "required_before_native-quality-claim",
   "predecessorGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
   "predecessorLedgerSha256": "5ab0dc738ce392b03cbb5a84c4bd18eee481a0588180be25eaf94df8addd707b",
-  "firstAmendmentLedgerSha256": "9e16dfb5fc8cb2bf368578544848bfa4fba2c1b81d315a6352e640ab1389fcbe",
-  "firstFollowupLedgerSha256": "3326b7cd00484885ca0a718febcd3070b14df896398fb76f60a23be73937ffe1",
-  "copyRevisionLedgerSha256": "53c5e251411daa4de94307656501e0672a56d1817443a4319c2d70f00612704b",
+  "firstAmendmentLedgerSha256": "1b660665ecb734bdbeaaec7e3c6af9a5901fd9ae5413edc5dbd253e5d03f5384",
+  "firstFollowupLedgerSha256": "24ada39474b76673c0bb4f3df52ff403d2d2eb177b9dc3131f4dc647367e188b",
+  "copyRevisionLedgerSha256": "e87cbab1a4feb127b2576bd574df1de6ab3440500ca6c0f295d4d14420f57b10",
   "entries": [
     {
       "manifest": "tools/content_factory/drafts/batch_01_manifest.json",
@@ -6176,8 +6176,8 @@
         "id": "satz_a1_0293",
         "level": "a1",
         "targetKo": "오늘 수고했어요. 잘 자요.",
-        "promptDe": "Du hast heute viel geschafft. Schlaf gut.",
-        "promptEn": "You did a lot today. Sleep well.",
+        "promptDe": "Du hast dir heute viel Mühe gegeben. Schlaf gut.",
+        "promptEn": "You worked hard today. Sleep well.",
         "distractors": [
           "안녕하세요",
           "안녕"
@@ -6185,10 +6185,11 @@
         "vocabKo": "잘 자요"
       },
       "fields": [
-        "promptDe"
+        "promptDe",
+        "promptEn"
       ],
       "beforeSha256": "bdf95705e360087751dc403f5817a0128a44cb77f690063ce6782d3d9afcafc6",
-      "afterSha256": "1b87505efcf33ad278489a895f617c7f82e90211e6d4670e4372d43b5af19b0f",
+      "afterSha256": "6193d5cdd7c7b789f3b8e730334b65b9eeed72a60dcb4edbc111d3854ef797b5",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,

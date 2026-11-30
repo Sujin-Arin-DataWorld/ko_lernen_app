@@ -8308,8 +8308,8 @@
       "sentenceKo": "별건 아니지만 ＿＿＿.",
       "answer": "받아 주세요",
       "fullKo": "별건 아니지만 받아 주세요.",
-      "de": "Es ist nichts Besonderes, aber bitte nehmen Sie es.",
-      "en": "It's nothing special, but please take it.",
+      "de": "Es ist nur eine Kleinigkeit. Bitte nehmen Sie das an.",
+      "en": "It's just a little something, but please accept it.",
       "distractors": [
         "다음에 또 오세요",
         "댁에",
@@ -8353,7 +8353,7 @@
       "sentenceKo": "＿＿＿은 편하지만 정이 없어 보일 수 있어요.",
       "answer": "백화점 상품권",
       "fullKo": "백화점 상품권은 편하지만 정이 없어 보일 수 있어요.",
-      "de": "Ein Kaufhausgutschein ist praktisch, wirkt aber schnell unpersönlich.",
+      "de": "Ein Kaufhausgutschein ist praktisch, kann aber unpersönlich wirken.",
       "en": "A department-store voucher is practical but can come across as impersonal.",
       "distractors": [
         "설탕",
@@ -9014,7 +9014,7 @@
       "answer": "성묘",
       "fullKo": "성묘 갈 때는 편한 신발을 신었어요.",
       "de": "Für den Grabbesuch zog ich bequeme Schuhe an.",
-      "en": "I wore comfortable shoes for the grave visit.",
+      "en": "I wore comfortable shoes to pay my respects at the grave.",
       "distractors": [
         "형부",
         "호칭",
@@ -9283,7 +9283,7 @@
       "sentenceKo": "＿＿＿으로 제 발음을 따라 해서 같이 웃었어요.",
       "answer": "장난",
       "fullKo": "장난으로 제 발음을 따라 해서 같이 웃었어요.",
-      "de": "Im Scherz ahmten sie meine Aussprache nach, und wir lachten.",
+      "de": "Jemand hat zum Spaß meine Aussprache nachgemacht, und wir haben zusammen gelacht.",
       "en": "They imitated my pronunciation as a joke, and we laughed together.",
       "distractors": [
         "염색",
@@ -11233,8 +11233,8 @@
       "sentenceKo": "＿＿＿는 하지 않고 범위만 말했어요.",
       "answer": "연봉 공개",
       "fullKo": "연봉 공개는 하지 않고 범위만 말했어요.",
-      "de": "Ich habe mein Gehalt nicht offengelegt, sondern nur eine Spanne genannt.",
-      "en": "I did not disclose the salary and only named a range.",
+      "de": "Ich habe mein Jahresgehalt nicht offengelegt, sondern nur eine Spanne genannt.",
+      "en": "I gave a range for my annual salary without disclosing the exact amount.",
       "distractors": [
         "사진 올리기",
         "새벽 메시지",
@@ -11713,8 +11713,8 @@
       "sentenceKo": "아침에 ＿＿＿고 나오니 칭찬을 들었어요.",
       "answer": "이불 개",
       "fullKo": "아침에 이불 개고 나오니 칭찬을 들었어요.",
-      "de": "Weil ich die Decke am Morgen gefaltet hatte, bekam ich ein Lob.",
-      "en": "I folded the blanket in the morning and got a compliment.",
+      "de": "Morgens habe ich vor dem Rausgehen die Decke gefaltet und dafür ein Kompliment bekommen.",
+      "en": "I folded the bedding before I left that morning and got a compliment.",
       "distractors": [
         "아이 가지",
         "요약해서 전하",
@@ -16495,11 +16495,11 @@
     {
       "id": "cloze_a2_0207",
       "level": "a2",
-      "sentenceKo": "＿＿＿ 후에 숨이 고르게 돌아와요.",
+      "sentenceKo": "＿＿＿ 운동 뒤에는 숨이 다시 편해져요.",
       "answer": "유산소",
-      "fullKo": "유산소 후에 숨이 고르게 돌아와요.",
-      "de": "Nach dem Ausdauertraining wird die Atmung wieder ruhig.",
-      "en": "After cardio my breathing steadies again.",
+      "fullKo": "유산소 운동 뒤에는 숨이 다시 편해져요.",
+      "de": "Nach dem Ausdauertraining fällt mir das Atmen wieder leichter.",
+      "en": "After cardio, it's easier to breathe again.",
       "distractors": [
         "헬스장",
         "운동복",
@@ -18133,8 +18133,8 @@
       "sentenceKo": "이번 달 ＿＿＿을 표에 적어요.",
       "answer": "봉사 시간",
       "fullKo": "이번 달 봉사 시간을 표에 적어요.",
-      "de": "Die Ehrenamtsstunden diesen Monat trage ich in die Tabelle ein.",
-      "en": "I write this month's volunteer hours in the chart.",
+      "de": "Ich trage die Ehrenamtsstunden für diesen Monat in die Tabelle ein.",
+      "en": "I enter this month's volunteer hours in the table.",
       "distractors": [
         "입",
         "미용실",
@@ -18565,11 +18565,11 @@
     {
       "id": "cloze_b1_0257",
       "level": "b1",
-      "sentenceKo": "부품이 없어서 ＿＿＿을 잡았어요.",
+      "sentenceKo": "부품이 없어서 ＿＿＿ 날짜를 잡았어요.",
       "answer": "재방문",
-      "fullKo": "부품이 없어서 재방문을 잡았어요.",
-      "de": "Weil das Teil fehlt, habe ich einen zweiten Termin vereinbart.",
-      "en": "The part is missing, so I booked a return visit.",
+      "fullKo": "부품이 없어서 재방문 날짜를 잡았어요.",
+      "de": "Das Teil war nicht verfügbar, also habe ich einen weiteren Besuch vereinbart.",
+      "en": "The part wasn't available, so I scheduled a return visit.",
       "distractors": [
         "명상",
         "양손",
@@ -32595,8 +32595,8 @@
       "sentenceKo": "내일 여행을 ＿＿＿해요.",
       "answer": "준비",
       "fullKo": "내일 여행을 준비해요.",
-      "de": "Ich bereite morgen die Reise vor.",
-      "en": "I prepare for the trip tomorrow.",
+      "de": "Morgen bereite ich die Reise vor.",
+      "en": "Tomorrow I'll prepare for the trip.",
       "distractors": [
         "생일",
         "월",
@@ -38178,7 +38178,7 @@
       ],
       "level": "a2",
       "topic": "Bildung",
-      "de": "Hyuna, meine Freundin ist Grundschullehrerin.",
+      "de": "Hyuna, eine befreundete Lehrkraft unterrichtet an einer Grundschule.",
       "en": "Hyuna, my friend is an elementary school teacher.",
       "courseUnitId": "a2_06_study_work"
     },
@@ -39741,7 +39741,7 @@
         "잊어서"
       ],
       "de": "Ich habe mich verrechnet und tausend Won zu viel bezahlt.",
-      "en": "I got the calculation wrong and paid a thousand won too much.",
+      "en": "I miscalculated and paid a thousand won too much.",
       "level": "a2",
       "topic": "Alltag",
       "courseUnitId": "a2_07_travel_repair"
@@ -42767,7 +42767,7 @@
         "미용실에"
       ],
       "de": "Nachts hatte ich so starke Bauchschmerzen, dass ich in die Notaufnahme gegangen bin.",
-      "en": "My stomach hurt so badly at night that I went to the emergency room.",
+      "en": "My stomach hurt so badly during the night that I went to the ER.",
       "level": "b1",
       "topic": "Krankenhaus & Apotheke",
       "courseUnitId": "b1_05_complaint_resolution"

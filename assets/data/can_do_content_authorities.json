@@ -34617,7 +34617,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a1_home_daily_1",
         "sourceVocabId": "vocab_a1_0658",
-        "sourceVocabFingerprintSha256": "f1607674fa70462511a432a189df1ea2578cc384dedbcefaf4ace33a799f8863",
+        "sourceVocabFingerprintSha256": "950faad8867877f5b4cef38fb2ba4aeff31367f4694a1b010c7d78d29664c8a0",
         "level": "a1",
         "canDoSegmentId": "segment_a1_09_home_daily_life",
         "courseUnitId": "a1_09_home_daily_life"
@@ -35310,7 +35310,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a1_verbs_daily_1",
         "sourceVocabId": "vocab_a1_0721",
-        "sourceVocabFingerprintSha256": "2a50216c76d2fc2cc358ff989b33a7fddc46b990def5b7f60e7278e3696fb329",
+        "sourceVocabFingerprintSha256": "99fda38277f32b038df45297e7d5b48039768a0f31aa5b3f154bb59fd3361181",
         "level": "a1",
         "canDoSegmentId": "segment_a1_12_daily_negation",
         "courseUnitId": "a1_12_daily_negation"
@@ -38478,7 +38478,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a1_greetings_1",
         "sourceVocabId": "vocab_a1_0167",
-        "sourceVocabFingerprintSha256": "2134b3e8f63fea1cb308e45d4fe2937291757359b557a6205960029ea7076e2d",
+        "sourceVocabFingerprintSha256": "4dad85ea33419036eb9a9903460f0374fae24e5f39d4a62d31d6dd72c52b6943",
         "level": "a1",
         "canDoSegmentId": "segment_a1_01_greetings_hangul",
         "courseUnitId": "a1_01_greetings_hangul"
@@ -41536,7 +41536,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a1_home_daily_1",
         "sourceVocabId": "vocab_a1_0658",
-        "sourceVocabFingerprintSha256": "f1607674fa70462511a432a189df1ea2578cc384dedbcefaf4ace33a799f8863",
+        "sourceVocabFingerprintSha256": "950faad8867877f5b4cef38fb2ba4aeff31367f4694a1b010c7d78d29664c8a0",
         "level": "a1",
         "canDoSegmentId": "segment_a1_09_home_daily_life",
         "courseUnitId": "a1_09_home_daily_life"
@@ -42229,7 +42229,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a1_verbs_daily_1",
         "sourceVocabId": "vocab_a1_0721",
-        "sourceVocabFingerprintSha256": "2a50216c76d2fc2cc358ff989b33a7fddc46b990def5b7f60e7278e3696fb329",
+        "sourceVocabFingerprintSha256": "99fda38277f32b038df45297e7d5b48039768a0f31aa5b3f154bb59fd3361181",
         "level": "a1",
         "canDoSegmentId": "segment_a1_12_daily_negation",
         "courseUnitId": "a1_12_daily_negation"
@@ -43956,7 +43956,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_partner_chuseok_basic_1",
         "sourceVocabId": "vocab_a1_0276",
-        "sourceVocabFingerprintSha256": "6c740de62eb34df1a41203e47bf0aa973a899879b6facb0e0b0d5df87af7645e",
+        "sourceVocabFingerprintSha256": "4c75289c564e1301661489fc41c68c9b65cbac7be230f686c95e766304a48815",
         "level": "a2",
         "canDoSegmentId": "segment_a2_running_late",
         "courseUnitId": "a2_03_chat_relationships"
@@ -45419,7 +45419,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_gym_class_1",
         "sourceVocabId": "vocab_a2_0400",
-        "sourceVocabFingerprintSha256": "55d54453127874e1d4cea6409fd9ad18977067157c945aec757f05db7d197941",
+        "sourceVocabFingerprintSha256": "6979aba69179dc1041a0943494d10944ddc99130aba490ea8e61000767b8abd0",
         "level": "a2",
         "canDoSegmentId": "segment_a2_feeling_sick",
         "courseUnitId": "a2_04_feelings_health"
@@ -47223,7 +47223,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_school_1",
         "sourceVocabId": "vocab_a2_0625",
-        "sourceVocabFingerprintSha256": "82fc8acb71485a193edb118c0b421677ff56737af46b2fe1e120d91284337ebc",
+        "sourceVocabFingerprintSha256": "f7592848d89a626402708936934c9eebc22fd0eb30c3d99e9ddd8da82a978728",
         "level": "a2",
         "canDoSegmentId": "segment_a2_cafe_study",
         "courseUnitId": "a2_06_study_work"
@@ -48235,7 +48235,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_problems_help_1",
         "sourceVocabId": "vocab_a2_0717",
-        "sourceVocabFingerprintSha256": "c82d1e7a15bf9530efb6f4badb7394d0b7db85d41222bb4425c2fdfc3d72a768",
+        "sourceVocabFingerprintSha256": "7787e9142794d30e48e802f2ba3b2083da6904d17858ce837c6164c19ec8aad4",
         "level": "a2",
         "canDoSegmentId": "segment_a2_lost_phone",
         "courseUnitId": "a2_07_travel_repair"
@@ -49764,7 +49764,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_partner_chuseok_basic_1",
         "sourceVocabId": "vocab_a1_0276",
-        "sourceVocabFingerprintSha256": "6c740de62eb34df1a41203e47bf0aa973a899879b6facb0e0b0d5df87af7645e",
+        "sourceVocabFingerprintSha256": "4c75289c564e1301661489fc41c68c9b65cbac7be230f686c95e766304a48815",
         "level": "a2",
         "canDoSegmentId": "segment_a2_running_late",
         "courseUnitId": "a2_03_chat_relationships"
@@ -51623,7 +51623,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_gym_class_1",
         "sourceVocabId": "vocab_a2_0400",
-        "sourceVocabFingerprintSha256": "55d54453127874e1d4cea6409fd9ad18977067157c945aec757f05db7d197941",
+        "sourceVocabFingerprintSha256": "6979aba69179dc1041a0943494d10944ddc99130aba490ea8e61000767b8abd0",
         "level": "a2",
         "canDoSegmentId": "segment_a2_feeling_sick",
         "courseUnitId": "a2_04_feelings_health"
@@ -55858,7 +55858,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_school_1",
         "sourceVocabId": "vocab_a2_0625",
-        "sourceVocabFingerprintSha256": "82fc8acb71485a193edb118c0b421677ff56737af46b2fe1e120d91284337ebc",
+        "sourceVocabFingerprintSha256": "f7592848d89a626402708936934c9eebc22fd0eb30c3d99e9ddd8da82a978728",
         "level": "a2",
         "canDoSegmentId": "segment_a2_cafe_study",
         "courseUnitId": "a2_06_study_work"
@@ -56870,7 +56870,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_problems_help_1",
         "sourceVocabId": "vocab_a2_0717",
-        "sourceVocabFingerprintSha256": "c82d1e7a15bf9530efb6f4badb7394d0b7db85d41222bb4425c2fdfc3d72a768",
+        "sourceVocabFingerprintSha256": "7787e9142794d30e48e802f2ba3b2083da6904d17858ce837c6164c19ec8aad4",
         "level": "a2",
         "canDoSegmentId": "segment_a2_lost_phone",
         "courseUnitId": "a2_07_travel_repair"
@@ -58289,7 +58289,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b1_partner_first_gift_1",
         "sourceVocabId": "vocab_a1_0229",
-        "sourceVocabFingerprintSha256": "4c40fc7515d88886735b07f53589fbb1581b3306fc4b6a63265b16520bca975d",
+        "sourceVocabFingerprintSha256": "d052884cfc3db4748f20f1b1373185008cfcb709546eb8d907fdb00aabb0d503",
         "level": "b1",
         "canDoSegmentId": "segment_b1_intimate_feelings",
         "courseUnitId": "b1_04_relationships"
@@ -58322,7 +58322,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b1_partner_first_gift_1",
         "sourceVocabId": "vocab_a1_0232",
-        "sourceVocabFingerprintSha256": "3575cd5eb045d5882872012157cb8d2ebf2f7d1afc94fc27b180be07632b65ee",
+        "sourceVocabFingerprintSha256": "6620b2540f250cafc62abd4f998aa288c19e426cd9a517c5a87324e824c5a200",
         "level": "b1",
         "canDoSegmentId": "segment_b1_intimate_feelings",
         "courseUnitId": "b1_04_relationships"
@@ -58476,7 +58476,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b1_partner_siblings_hello_1",
         "sourceVocabId": "vocab_a1_0294",
-        "sourceVocabFingerprintSha256": "ae8b5e4182bb1eb32afbdee1f55da750d399d9961074c17e099c2a4262a26bc5",
+        "sourceVocabFingerprintSha256": "2031d1eaf29f2da5e24403b1ead5bdebb13e3cc25f20bfcef0221dec532fb06a",
         "level": "b1",
         "canDoSegmentId": "segment_b1_intimate_feelings",
         "courseUnitId": "b1_04_relationships"
@@ -60335,7 +60335,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b1_partner_job_visa_1",
         "sourceVocabId": "vocab_b1_0292",
-        "sourceVocabFingerprintSha256": "c75d0c18113ac3f28d2fd906007c7a2f3f0cffed2790270529f07f887ef56c78",
+        "sourceVocabFingerprintSha256": "2a74743fce04b02f16399896037242de1df7dc5bbee011482fbbe54efb0e38e0",
         "level": "b1",
         "canDoSegmentId": "segment_b1_intimate_feelings",
         "courseUnitId": "b1_04_relationships"
@@ -60687,7 +60687,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b1_partner_sleep_room_1",
         "sourceVocabId": "vocab_b1_0324",
-        "sourceVocabFingerprintSha256": "0c4543bf77d84411835c133b4deb6170590f1add7ec69c96d69464c50caa510d",
+        "sourceVocabFingerprintSha256": "5d6fcca8027410ce2e6d006f7c7edc01597db3080c4387e06c7ca5545204de09",
         "level": "b1",
         "canDoSegmentId": "segment_b1_intimate_feelings",
         "courseUnitId": "b1_04_relationships"
@@ -61545,7 +61545,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b1_volunteer_shift_1",
         "sourceVocabId": "vocab_b1_0416",
-        "sourceVocabFingerprintSha256": "bb8e2b994b35d818da8b24dab1575ba9f214ccf982ef4ca5161738fb5fef107b",
+        "sourceVocabFingerprintSha256": "7df8141da47c976bbbbe1b3f28482f5b0ae77fec2f1d72693b7993b2b6411a11",
         "level": "b1",
         "canDoSegmentId": "segment_b1_life_course_narrative",
         "courseUnitId": "b1_06_life_capstone"
@@ -61864,7 +61864,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b1_repair_words_1",
         "sourceVocabId": "vocab_b1_0445",
-        "sourceVocabFingerprintSha256": "28aeaa52e4da1ed681a38a79bc0ffcd7aecaa28673a0c52eed392516b6b08326",
+        "sourceVocabFingerprintSha256": "35c840e624e2ac9686a7f497fe555d6ca4e97c318c4ab511af7460038a17d3f9",
         "level": "b1",
         "canDoSegmentId": "segment_b1_delivery_resolution",
         "courseUnitId": "b1_05_complaint_resolution"
@@ -62843,7 +62843,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b1_health_hospital_2",
         "sourceVocabId": "vocab_b1_0545",
-        "sourceVocabFingerprintSha256": "59d97889b0df85bd0b564ad92e25a3a716e1c26f4da23a49db75216d85046c82",
+        "sourceVocabFingerprintSha256": "0a1220df3535db3dc93f988968831ca36b1bccf82fd20b48ac89caae7a66f953",
         "level": "b1",
         "canDoSegmentId": "segment_b1_safety_health_concern",
         "courseUnitId": "b1_05_complaint_resolution"
@@ -63019,7 +63019,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b1_partner_first_gift_1",
         "sourceVocabId": "vocab_a1_0229",
-        "sourceVocabFingerprintSha256": "4c40fc7515d88886735b07f53589fbb1581b3306fc4b6a63265b16520bca975d",
+        "sourceVocabFingerprintSha256": "d052884cfc3db4748f20f1b1373185008cfcb709546eb8d907fdb00aabb0d503",
         "level": "b1",
         "canDoSegmentId": "segment_b1_intimate_feelings",
         "courseUnitId": "b1_04_relationships"
@@ -63052,7 +63052,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b1_partner_first_gift_1",
         "sourceVocabId": "vocab_a1_0232",
-        "sourceVocabFingerprintSha256": "3575cd5eb045d5882872012157cb8d2ebf2f7d1afc94fc27b180be07632b65ee",
+        "sourceVocabFingerprintSha256": "6620b2540f250cafc62abd4f998aa288c19e426cd9a517c5a87324e824c5a200",
         "level": "b1",
         "canDoSegmentId": "segment_b1_intimate_feelings",
         "courseUnitId": "b1_04_relationships"
@@ -63206,7 +63206,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b1_partner_siblings_hello_1",
         "sourceVocabId": "vocab_a1_0294",
-        "sourceVocabFingerprintSha256": "ae8b5e4182bb1eb32afbdee1f55da750d399d9961074c17e099c2a4262a26bc5",
+        "sourceVocabFingerprintSha256": "2031d1eaf29f2da5e24403b1ead5bdebb13e3cc25f20bfcef0221dec532fb06a",
         "level": "b1",
         "canDoSegmentId": "segment_b1_intimate_feelings",
         "courseUnitId": "b1_04_relationships"
@@ -65758,7 +65758,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b1_partner_job_visa_1",
         "sourceVocabId": "vocab_b1_0292",
-        "sourceVocabFingerprintSha256": "c75d0c18113ac3f28d2fd906007c7a2f3f0cffed2790270529f07f887ef56c78",
+        "sourceVocabFingerprintSha256": "2a74743fce04b02f16399896037242de1df7dc5bbee011482fbbe54efb0e38e0",
         "level": "b1",
         "canDoSegmentId": "segment_b1_intimate_feelings",
         "courseUnitId": "b1_04_relationships"
@@ -66110,7 +66110,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b1_partner_sleep_room_1",
         "sourceVocabId": "vocab_b1_0324",
-        "sourceVocabFingerprintSha256": "0c4543bf77d84411835c133b4deb6170590f1add7ec69c96d69464c50caa510d",
+        "sourceVocabFingerprintSha256": "5d6fcca8027410ce2e6d006f7c7edc01597db3080c4387e06c7ca5545204de09",
         "level": "b1",
         "canDoSegmentId": "segment_b1_intimate_feelings",
         "courseUnitId": "b1_04_relationships"
@@ -66990,7 +66990,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b1_volunteer_shift_1",
         "sourceVocabId": "vocab_b1_0416",
-        "sourceVocabFingerprintSha256": "bb8e2b994b35d818da8b24dab1575ba9f214ccf982ef4ca5161738fb5fef107b",
+        "sourceVocabFingerprintSha256": "7df8141da47c976bbbbe1b3f28482f5b0ae77fec2f1d72693b7993b2b6411a11",
         "level": "b1",
         "canDoSegmentId": "segment_b1_life_course_narrative",
         "courseUnitId": "b1_06_life_capstone"
@@ -67309,7 +67309,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b1_repair_words_1",
         "sourceVocabId": "vocab_b1_0445",
-        "sourceVocabFingerprintSha256": "28aeaa52e4da1ed681a38a79bc0ffcd7aecaa28673a0c52eed392516b6b08326",
+        "sourceVocabFingerprintSha256": "35c840e624e2ac9686a7f497fe555d6ca4e97c318c4ab511af7460038a17d3f9",
         "level": "b1",
         "canDoSegmentId": "segment_b1_delivery_resolution",
         "courseUnitId": "b1_05_complaint_resolution"
@@ -68926,7 +68926,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b1_social_events_1",
         "sourceVocabId": "vocab_b1_0187",
-        "sourceVocabFingerprintSha256": "0f75cf700966e3dea3c1f9905ff7ee6b63bf372dde4ebcb099a5a1e0d9a1ba6e",
+        "sourceVocabFingerprintSha256": "2df4e48e4ba7808791b497f8d46bb6592593ec8d38663fd1b6a8d310969f3901",
         "level": "b1",
         "canDoSegmentId": "segment_b1_social_invitation",
         "courseUnitId": "b1_04_relationships"
@@ -70411,7 +70411,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b1_health_hospital_2",
         "sourceVocabId": "vocab_b1_0545",
-        "sourceVocabFingerprintSha256": "59d97889b0df85bd0b564ad92e25a3a716e1c26f4da23a49db75216d85046c82",
+        "sourceVocabFingerprintSha256": "0a1220df3535db3dc93f988968831ca36b1bccf82fd20b48ac89caae7a66f953",
         "level": "b1",
         "canDoSegmentId": "segment_b1_safety_health_concern",
         "courseUnitId": "b1_05_complaint_resolution"

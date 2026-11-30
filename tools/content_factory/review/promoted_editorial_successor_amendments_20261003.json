@@ -6,7 +6,7 @@
   "humanReviewStatus": "required_before_native-quality-claim",
   "predecessorGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
   "predecessorLedgerSha256": "5ab0dc738ce392b03cbb5a84c4bd18eee481a0588180be25eaf94df8addd707b",
-  "copyRevisionLedgerSha256": "53c5e251411daa4de94307656501e0672a56d1817443a4319c2d70f00612704b",
+  "copyRevisionLedgerSha256": "e87cbab1a4feb127b2576bd574df1de6ab3440500ca6c0f295d4d14420f57b10",
   "entries": [
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -16056,7 +16056,7 @@
         "id": "satz_a1_0146",
         "level": "a1",
         "targetKo": "장난으로 제 발음을 따라 해서 같이 웃었어요.",
-        "promptDe": "Im Scherz ahmten sie meine Aussprache nach, und wir lachten.",
+        "promptDe": "Jemand hat zum Spaß meine Aussprache nachgemacht, und wir haben zusammen gelacht.",
         "promptEn": "They imitated my pronunciation as a joke, and we laughed together.",
         "distractors": [
           "찾아",
@@ -16065,10 +16065,11 @@
         "vocabKo": "장난"
       },
       "fields": [
+        "promptDe",
         "promptEn"
       ],
       "beforeSha256": "908caed01bff2c914c740629a9372534db383702f801dbb141ebbc7db72fa38c",
-      "afterSha256": "bc80e150b234d0450a789344a458f49eb7171ecf40f3a60349561205acfba40c",
+      "afterSha256": "3ce11c9ead6ff0c931ca43236c6b929f740750cb968ad6332179c2d76e8fd357",
       "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": "904991a1fb13032c7cd15262ac56bb5af4effaa4b50009e5df5726436a5b8937",
@@ -17168,8 +17169,8 @@
         "id": "satz_b1_0100",
         "level": "b1",
         "targetKo": "연봉 공개는 하지 않고 범위만 말했어요.",
-        "promptDe": "Ich habe mein Gehalt nicht offengelegt, sondern nur eine Spanne genannt.",
-        "promptEn": "I did not disclose the salary and only named a range.",
+        "promptDe": "Ich habe mein Jahresgehalt nicht offengelegt, sondern nur eine Spanne genannt.",
+        "promptEn": "I gave a range for my annual salary without disclosing the exact amount.",
         "distractors": [
           "짜니",
           "짧게"
@@ -17177,10 +17178,11 @@
         "vocabKo": "연봉 공개"
       },
       "fields": [
-        "promptDe"
+        "promptDe",
+        "promptEn"
       ],
       "beforeSha256": "b910b32eb73ef2005233b0625ec76562a8b9aa0a1a6a1ac52fae12ba159de3d5",
-      "afterSha256": "47c6b60f7a2513ca45145c5c793cbe410bcc5a7cdf2e98d86674c8b63a396d2a",
+      "afterSha256": "6031ae62ce53a5f165db8b68170242909cc46ad1d75bcc3207ee3e7d82fac893",
       "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": "0846e2c58dabdef9cf35dbccc2f0f5039095af79190058759822056a59a7bc75",
@@ -18223,6 +18225,411 @@
       "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": "a4946e05366c302a177c30a8456e10ba0d44d81b23ed8dd8c05edb2a8a45e4be",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_a1_0229",
+      "before": {
+        "korean": "받아 주세요",
+        "romanization": "bada juseyo",
+        "german": "bitte nehmen Sie das",
+        "level": "A1",
+        "pos_de": "Ausdruck",
+        "example_korean": "별건 아니지만 받아 주세요.",
+        "example_german": "Es ist nichts Besonderes, aber bitte nehmen Sie es.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "a1_partner_first_gift_1",
+        "pack_order": "6",
+        "is_review_boss": "false",
+        "english": "please accept this",
+        "pos_en": "Expression",
+        "example_english": "It's nothing special, but please take it.",
+        "id": "vocab_a1_0229"
+      },
+      "after": {
+        "korean": "받아 주세요",
+        "romanization": "bada juseyo",
+        "german": "bitte nehmen Sie das",
+        "level": "A1",
+        "pos_de": "Ausdruck",
+        "example_korean": "별건 아니지만 받아 주세요.",
+        "example_german": "Es ist nur eine Kleinigkeit. Bitte nehmen Sie das an.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "a1_partner_first_gift_1",
+        "pack_order": "6",
+        "is_review_boss": "false",
+        "english": "please accept this",
+        "pos_en": "Expression",
+        "example_english": "It's just a little something, but please accept it.",
+        "id": "vocab_a1_0229"
+      },
+      "fields": [
+        "example_english",
+        "example_german"
+      ],
+      "beforeSha256": "9bc12b714926e70a05e183606c0b16e748272e250d49a306764a403c087ea028",
+      "afterSha256": "3efb59a6cedc1beb71bcd1e3f657001f58169a5d6a4156129146b4d7161a1df3",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/korean_vocab.csv",
+      "predecessorSuccessorSha256": "1393ac30d7c412597681a620eb6d3102610414bce93350798a6f4d5dc23c72bf",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_a1_0232",
+      "before": {
+        "korean": "백화점 상품권",
+        "romanization": "baekhwajeom sangpumgwon",
+        "german": "Kaufhausgutschein",
+        "level": "A1",
+        "pos_de": "Nomen",
+        "example_korean": "백화점 상품권은 편하지만 정이 없어 보일 수 있어요.",
+        "example_german": "Ein Kaufhausgutschein ist praktisch, wirkt aber schnell unpersönlich.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "a1_partner_first_gift_1",
+        "pack_order": "9",
+        "is_review_boss": "false",
+        "english": "department-store voucher",
+        "pos_en": "Noun",
+        "example_english": "A department-store voucher is practical but can come across as impersonal.",
+        "id": "vocab_a1_0232"
+      },
+      "after": {
+        "korean": "백화점 상품권",
+        "romanization": "baekhwajeom sangpumgwon",
+        "german": "Kaufhausgutschein",
+        "level": "A1",
+        "pos_de": "Nomen",
+        "example_korean": "백화점 상품권은 편하지만 정이 없어 보일 수 있어요.",
+        "example_german": "Ein Kaufhausgutschein ist praktisch, kann aber unpersönlich wirken.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "a1_partner_first_gift_1",
+        "pack_order": "9",
+        "is_review_boss": "false",
+        "english": "department-store voucher",
+        "pos_en": "Noun",
+        "example_english": "A department-store voucher is practical but can come across as impersonal.",
+        "id": "vocab_a1_0232"
+      },
+      "fields": [
+        "example_german"
+      ],
+      "beforeSha256": "8dfd17a1dc1245aa61a420c2dc1aef1ffc3da07062d7cc7f243aa3fc68142990",
+      "afterSha256": "0d1118802104e7c892cddcc2d19652a916a581df3e5b5994e2f57820e7828f58",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/korean_vocab.csv",
+      "predecessorSuccessorSha256": "b14619cd46c219bf17f0bb5204ebb313bd5dfed2c15e14aa8496fe021ad4849a",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_b1_0324",
+      "before": {
+        "korean": "이불 개다",
+        "romanization": "ibul gaeda",
+        "german": "die Decke falten",
+        "level": "B1",
+        "pos_de": "Ausdruck",
+        "example_korean": "아침에 이불 개고 나오니 칭찬을 들었어요.",
+        "example_german": "Weil ich die Decke am Morgen gefaltet hatte, bekam ich ein Lob.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b1_partner_sleep_room_1",
+        "pack_order": "5",
+        "is_review_boss": "false",
+        "english": "to fold the blanket",
+        "pos_en": "Expression",
+        "example_english": "I folded the blanket in the morning and got a compliment.",
+        "id": "vocab_b1_0324"
+      },
+      "after": {
+        "korean": "이불 개다",
+        "romanization": "ibul gaeda",
+        "german": "die Decke falten",
+        "level": "B1",
+        "pos_de": "Ausdruck",
+        "example_korean": "아침에 이불 개고 나오니 칭찬을 들었어요.",
+        "example_german": "Morgens habe ich vor dem Rausgehen die Decke gefaltet und dafür ein Kompliment bekommen.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b1_partner_sleep_room_1",
+        "pack_order": "5",
+        "is_review_boss": "false",
+        "english": "to fold the blanket",
+        "pos_en": "Expression",
+        "example_english": "I folded the bedding before I left that morning and got a compliment.",
+        "id": "vocab_b1_0324"
+      },
+      "fields": [
+        "example_english",
+        "example_german"
+      ],
+      "beforeSha256": "0c4543bf77d84411835c133b4deb6170590f1add7ec69c96d69464c50caa510d",
+      "afterSha256": "5d6fcca8027410ce2e6d006f7c7edc01597db3080c4387e06c7ca5545204de09",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/korean_vocab.csv",
+      "predecessorSuccessorSha256": "ac87a3864a68b6dfe9336195b32016e661afd926dcad8c99bd7074c19672df20",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_a1_0117",
+      "before": {
+        "id": "cloze_a1_0117",
+        "level": "a1",
+        "sentenceKo": "별건 아니지만 ＿＿＿.",
+        "answer": "받아 주세요",
+        "fullKo": "별건 아니지만 받아 주세요.",
+        "de": "Es ist nichts Besonderes, aber bitte nehmen Sie es.",
+        "en": "It's nothing special, but please take it.",
+        "distractors": [
+          "다음에 또 오세요",
+          "댁에",
+          "더 드세요"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "after": {
+        "id": "cloze_a1_0117",
+        "level": "a1",
+        "sentenceKo": "별건 아니지만 ＿＿＿.",
+        "answer": "받아 주세요",
+        "fullKo": "별건 아니지만 받아 주세요.",
+        "de": "Es ist nur eine Kleinigkeit. Bitte nehmen Sie das an.",
+        "en": "It's just a little something, but please accept it.",
+        "distractors": [
+          "다음에 또 오세요",
+          "댁에",
+          "더 드세요"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "fields": [
+        "de",
+        "en"
+      ],
+      "beforeSha256": "67daa1a79b1101208eea6b75d2d97dc71d3f7a2cd70a23ec7cbce66ba0117a08",
+      "afterSha256": "13d14e5a79783dbf97427300c2a3a66813228cb3509c286d72fcf7ec34e87b48",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/cloze.json",
+      "predecessorSuccessorSha256": "f2a78ff2c98dba1d0106a991efba45b1d2b7d78a37aba07a917dfd45e0a261f2",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_a1_0120",
+      "before": {
+        "id": "cloze_a1_0120",
+        "level": "a1",
+        "sentenceKo": "＿＿＿은 편하지만 정이 없어 보일 수 있어요.",
+        "answer": "백화점 상품권",
+        "fullKo": "백화점 상품권은 편하지만 정이 없어 보일 수 있어요.",
+        "de": "Ein Kaufhausgutschein ist praktisch, wirkt aber schnell unpersönlich.",
+        "en": "A department-store voucher is practical but can come across as impersonal.",
+        "distractors": [
+          "설탕",
+          "백",
+          "바람"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "after": {
+        "id": "cloze_a1_0120",
+        "level": "a1",
+        "sentenceKo": "＿＿＿은 편하지만 정이 없어 보일 수 있어요.",
+        "answer": "백화점 상품권",
+        "fullKo": "백화점 상품권은 편하지만 정이 없어 보일 수 있어요.",
+        "de": "Ein Kaufhausgutschein ist praktisch, kann aber unpersönlich wirken.",
+        "en": "A department-store voucher is practical but can come across as impersonal.",
+        "distractors": [
+          "설탕",
+          "백",
+          "바람"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "fields": [
+        "de"
+      ],
+      "beforeSha256": "5f73541518f17162253c0daacd0cabdce0520d156de4f51b19dfad9657396ddd",
+      "afterSha256": "7ba82ac645c1cc8031c9afa90fbeebc522ea194d8dc414078eed664827fcf7ee",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/cloze.json",
+      "predecessorSuccessorSha256": "f2a0495adbe03cdea2a1534b99a887ec9ef7f54822de02d851f00412fb35895b",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_b1_0136",
+      "before": {
+        "id": "cloze_b1_0136",
+        "level": "b1",
+        "sentenceKo": "아침에 ＿＿＿고 나오니 칭찬을 들었어요.",
+        "answer": "이불 개",
+        "fullKo": "아침에 이불 개고 나오니 칭찬을 들었어요.",
+        "de": "Weil ich die Decke am Morgen gefaltet hatte, bekam ich ein Lob.",
+        "en": "I folded the blanket in the morning and got a compliment.",
+        "distractors": [
+          "아이 가지",
+          "요약해서 전하",
+          "웃고 넘기"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "after": {
+        "id": "cloze_b1_0136",
+        "level": "b1",
+        "sentenceKo": "아침에 ＿＿＿고 나오니 칭찬을 들었어요.",
+        "answer": "이불 개",
+        "fullKo": "아침에 이불 개고 나오니 칭찬을 들었어요.",
+        "de": "Morgens habe ich vor dem Rausgehen die Decke gefaltet und dafür ein Kompliment bekommen.",
+        "en": "I folded the bedding before I left that morning and got a compliment.",
+        "distractors": [
+          "아이 가지",
+          "요약해서 전하",
+          "웃고 넘기"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "fields": [
+        "de",
+        "en"
+      ],
+      "beforeSha256": "9b3c5c8d4d821e2e43f47a196793edabe422d5d3363e90e340c058e8b58395f4",
+      "afterSha256": "3cc65f45cef1fa7aed26a1d92e8dcea9f393c519e90a9841e5a8e480db551854",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/cloze.json",
+      "predecessorSuccessorSha256": "2448ea8fff4579238210ec555731e59348aac5a98a176c446e96ffe3df2d3edc",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_a1_0081",
+      "before": {
+        "id": "satz_a1_0081",
+        "level": "a1",
+        "targetKo": "별건 아니지만 받아 주세요.",
+        "promptDe": "Es ist nichts Besonderes, aber bitte nehmen Sie es.",
+        "promptEn": "It's nothing special, but please take it.",
+        "distractors": [
+          "과일",
+          "과일이"
+        ],
+        "vocabKo": "받아 주세요"
+      },
+      "after": {
+        "id": "satz_a1_0081",
+        "level": "a1",
+        "targetKo": "별건 아니지만 받아 주세요.",
+        "promptDe": "Es ist nur eine Kleinigkeit. Bitte nehmen Sie das an.",
+        "promptEn": "It's just a little something, but please accept it.",
+        "distractors": [
+          "과일",
+          "과일이"
+        ],
+        "vocabKo": "받아 주세요"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn"
+      ],
+      "beforeSha256": "a5b56b58e285a373427142eaf67e06b39fc0c8ecbe44f33259a919bb282fcb3b",
+      "afterSha256": "3a58674b95aedcee388a73d54a532351b173b14576b4c65f22a1304fcfafeaad",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "ab259e59146897e247f9743e714cc6744ef96dd8300810dac2673fc7f9403ce5",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_a1_0084",
+      "before": {
+        "id": "satz_a1_0084",
+        "level": "a1",
+        "targetKo": "백화점 상품권은 편하지만 정이 없어 보일 수 있어요.",
+        "promptDe": "Ein Kaufhausgutschein ist praktisch, wirkt aber schnell unpersönlich.",
+        "promptEn": "A department-store voucher is practical but can come across as impersonal.",
+        "distractors": [
+          "빚다가",
+          "빨개졌어요"
+        ],
+        "vocabKo": "백화점 상품권"
+      },
+      "after": {
+        "id": "satz_a1_0084",
+        "level": "a1",
+        "targetKo": "백화점 상품권은 편하지만 정이 없어 보일 수 있어요.",
+        "promptDe": "Ein Kaufhausgutschein ist praktisch, kann aber unpersönlich wirken.",
+        "promptEn": "A department-store voucher is practical but can come across as impersonal.",
+        "distractors": [
+          "빚다가",
+          "빨개졌어요"
+        ],
+        "vocabKo": "백화점 상품권"
+      },
+      "fields": [
+        "promptDe"
+      ],
+      "beforeSha256": "9d35366500a7d2e5998910c80d1490c659a5867276a7db9f17fedf5c35a4a6fd",
+      "afterSha256": "7475a603d11909046bbd681c0304c4770d12aba189792a6d0c1333fdf9f9747d",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "982c2761cd46b8631f2a728f053585a01040b58417ee2851666b5c74575a85b3",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b1_0132",
+      "before": {
+        "id": "satz_b1_0132",
+        "level": "b1",
+        "targetKo": "아침에 이불 개고 나오니 칭찬을 들었어요.",
+        "promptDe": "Weil ich die Decke am Morgen gefaltet hatte, bekam ich ein Lob.",
+        "promptEn": "I folded the blanket in the morning and got a compliment.",
+        "distractors": [
+          "모임",
+          "목록을"
+        ],
+        "vocabKo": "이불 개다"
+      },
+      "after": {
+        "id": "satz_b1_0132",
+        "level": "b1",
+        "targetKo": "아침에 이불 개고 나오니 칭찬을 들었어요.",
+        "promptDe": "Morgens habe ich vor dem Rausgehen die Decke gefaltet und dafür ein Kompliment bekommen.",
+        "promptEn": "I folded the bedding before I left that morning and got a compliment.",
+        "distractors": [
+          "모임",
+          "목록을"
+        ],
+        "vocabKo": "이불 개다"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn"
+      ],
+      "beforeSha256": "f87b3fb1a7eb079e0b47390bc78e7e52f346ae4f9b82449b70d126a8d98c2502",
+      "afterSha256": "6b658c862aabd8cf0fa407e84e091f9380fe8c6ef60531858bffd229a9d7ac73",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "2e2482a5b22facad9fa71380c3fe28ecf2843b8e5543bd718603f66171ca04b3",
       "normalization": "Existing exact promotion and relevel comparison projection",
       "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
     }
