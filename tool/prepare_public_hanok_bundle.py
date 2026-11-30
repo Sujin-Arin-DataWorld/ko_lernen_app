@@ -54,7 +54,8 @@ def prepare(root, android):
         (root / MANIFEST).write_text(
             render_manifest(expected, authorities), encoding='utf-8', newline='\n',
         )
-    pubspec.write_text(''.join(kept), encoding='utf-8', newline='\n')
+    with pubspec.open('w', encoding='utf-8', newline='\n') as output:
+        output.writelines(kept)
     print('Excluded unfinished R16 artwork from the public Hanok payload.')
 
 
