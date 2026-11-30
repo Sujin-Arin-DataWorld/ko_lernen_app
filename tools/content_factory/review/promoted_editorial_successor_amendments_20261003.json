@@ -6,7 +6,7 @@
   "humanReviewStatus": "required_before_native-quality-claim",
   "predecessorGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
   "predecessorLedgerSha256": "5ab0dc738ce392b03cbb5a84c4bd18eee481a0588180be25eaf94df8addd707b",
-  "copyRevisionLedgerSha256": "e87cbab1a4feb127b2576bd574df1de6ab3440500ca6c0f295d4d14420f57b10",
+  "copyRevisionLedgerSha256": "ac11b2857ca999e11a3229565d8cb2248357c1f537d86576bec31e1fae00a207",
   "entries": [
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -18630,6 +18630,2141 @@
       "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": "2e2482a5b22facad9fa71380c3fe28ecf2843b8e5543bd718603f66171ca04b3",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_b2_0434",
+      "before": {
+        "korean": "사위 사랑",
+        "romanization": "sawi sarang",
+        "german": "die Zuneigung zum Schwiegersohn",
+        "level": "B2",
+        "pos_de": "Nomen",
+        "example_korean": "장모님이 너무 잘 챙겨주셔서 오히려 조금 부담스러웠어요.",
+        "example_german": "Meine Schwiegermutter hat sich so gut um mich gekümmert, dass es mir fast schon unangenehm war.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b2_partner_inlaws_1",
+        "pack_order": "4",
+        "is_review_boss": "false",
+        "english": "fondness for a son-in-law",
+        "pos_en": "Noun",
+        "example_english": "My mother-in-law took such good care of me that it started to feel like a bit too much.",
+        "id": "vocab_b2_0434"
+      },
+      "after": {
+        "korean": "사위 사랑",
+        "romanization": "sawi sarang",
+        "german": "die Zuneigung zum Schwiegersohn",
+        "level": "B2",
+        "pos_de": "Nomen",
+        "example_korean": "사위 사랑이라며 장모님이 너무 잘 챙겨주셔서 조금 부담스러웠어요.",
+        "example_german": "Meine Schwiegermutter nannte es Liebe zum Schwiegersohn. Wie sehr sie mich umsorgte, war mir etwas zu viel.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b2_partner_inlaws_1",
+        "pack_order": "4",
+        "is_review_boss": "false",
+        "english": "fondness for a son-in-law",
+        "pos_en": "Noun",
+        "example_english": "My mother-in-law said taking care of me was how she showed affection for her son-in-law. It felt like a little too much.",
+        "id": "vocab_b2_0434"
+      },
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "27f1946d155079db08127021ce180e5dcdef33a1a22b24d875f302cc9e0cf3f1",
+      "afterSha256": "5a7cbec64dd5173dd6516aeb789c2d44b6f2783bb29561dae43f056122ec2b0f",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/korean_vocab.csv",
+      "predecessorSuccessorSha256": "a9d4ac90bd2124913a953379e472c75ed3f4af8b9ea913322fff18d34f8e1acb",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_b2_0445",
+      "before": {
+        "korean": "결혼 준비 비용",
+        "romanization": "gyeolhon junbi biyong",
+        "german": "die Kosten der Hochzeitsvorbereitung",
+        "level": "B2",
+        "pos_de": "Nomen",
+        "example_korean": "결혼 준비 비용 이야기가 나와서 남편이 재빨리 화제를 돌렸어요.",
+        "example_german": "Als das Thema Hochzeitsvorbereitungskosten aufkam, hat mein Mann schnell das Gespräch gewechselt.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b2_partner_marriage_talk_1",
+        "pack_order": "3",
+        "is_review_boss": "false",
+        "english": "wedding preparation costs",
+        "pos_en": "Noun",
+        "example_english": "When the topic of wedding preparation costs came up, my husband quickly changed the subject.",
+        "id": "vocab_b2_0445"
+      },
+      "after": {
+        "korean": "결혼 준비 비용",
+        "romanization": "gyeolhon junbi biyong",
+        "german": "die Kosten der Hochzeitsvorbereitung",
+        "level": "B2",
+        "pos_de": "Nomen",
+        "example_korean": "결혼 준비 비용 이야기가 나와서 남편이 재빨리 화제를 돌렸어요.",
+        "example_german": "Als die Kosten für die Hochzeitsvorbereitungen zur Sprache kamen, wechselte mein Mann schnell das Thema.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b2_partner_marriage_talk_1",
+        "pack_order": "3",
+        "is_review_boss": "false",
+        "english": "wedding preparation costs",
+        "pos_en": "Noun",
+        "example_english": "When the topic of wedding preparation costs came up, my husband quickly changed the subject.",
+        "id": "vocab_b2_0445"
+      },
+      "fields": [
+        "example_german"
+      ],
+      "beforeSha256": "2119f71865d2fd8991b95672dcc46dba1940a9beb2fddbcba044d39b7a6b4cfa",
+      "afterSha256": "09ef3fa5eb9362b2123b732de68be456446f5f71e8fb448ccde97bcd4c3c8bdb",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/korean_vocab.csv",
+      "predecessorSuccessorSha256": "24b511abbba02afb25a59c84430012f7cf1661c89c7d6bed698aedcf5d9fdb4c",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_b2_0447",
+      "before": {
+        "korean": "명절 일정 조율",
+        "romanization": "myeongjeol iljeong joyul",
+        "german": "die Abstimmung der Feiertagstermine",
+        "level": "B2",
+        "pos_de": "Nomen",
+        "example_korean": "이번 명절에 양쪽 부모님 댁을 언제 방문할지 남편과 일정을 조율했어요.",
+        "example_german": "Für dieses Fest habe ich mit meinem Mann abgestimmt, wann wir zu welchen Eltern gehen.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b2_partner_marriage_talk_1",
+        "pack_order": "5",
+        "is_review_boss": "false",
+        "english": "coordinating the holiday schedule",
+        "pos_en": "Noun",
+        "example_english": "For this holiday, my husband and I worked out the schedule for when to visit each side of the family.",
+        "id": "vocab_b2_0447"
+      },
+      "after": {
+        "korean": "명절 일정 조율",
+        "romanization": "myeongjeol iljeong joyul",
+        "german": "die Abstimmung der Feiertagstermine",
+        "level": "B2",
+        "pos_de": "Nomen",
+        "example_korean": "양가를 모두 찾아뵐 수 있도록 남편과 명절 일정을 조율했어요.",
+        "example_german": "Ich habe die Feiertagstermine mit meinem Mann abgestimmt, damit wir beide Familien besuchen konnten.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b2_partner_marriage_talk_1",
+        "pack_order": "5",
+        "is_review_boss": "false",
+        "english": "coordinating the holiday schedule",
+        "pos_en": "Noun",
+        "example_english": "My husband and I coordinated the holiday schedule so we could visit both families.",
+        "id": "vocab_b2_0447"
+      },
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "583f32f91efbc1a448041f3703d4205e779d2592047df5e2377943e270608839",
+      "afterSha256": "f998699c35c84c6b8665d698c41ae546b519da4d2863ef64e4fe5469f8926469",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/korean_vocab.csv",
+      "predecessorSuccessorSha256": "675b204e3ce209a9d1518cee0e920523415e6e0152e92ebf47ddcedba4ef393c",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_b2_0455",
+      "before": {
+        "korean": "가족 호칭",
+        "romanization": "gajok hoching",
+        "german": "die Verwandtschaftsanrede",
+        "level": "B2",
+        "pos_de": "Nomen",
+        "example_korean": "한국은 시댁 식구들 호칭이 너무 복잡해서 따로 메모장에 적어뒀어요.",
+        "example_german": "In Korea sind die Anredeformen für die Familie meines Mannes so kompliziert, dass ich sie mir extra in einem Notizheft aufgeschrieben habe.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b2_partner_honorific_trap_1",
+        "pack_order": "1",
+        "is_review_boss": "false",
+        "english": "family address terms",
+        "pos_en": "Noun",
+        "example_english": "In Korea, the address terms for my husband's family are so complicated that I wrote them down separately in a notebook.",
+        "id": "vocab_b2_0455"
+      },
+      "after": {
+        "korean": "가족 호칭",
+        "romanization": "gajok hoching",
+        "german": "Anredeformen in der Familie",
+        "level": "B2",
+        "pos_de": "Nomen",
+        "example_korean": "시댁 식구들 호칭이 헷갈려 처음 뵙기 전에 남편에게 물었어요.",
+        "example_german": "Ich war unsicher, wie ich die Verwandten meines Mannes anreden sollte, und habe ihn vor unserem ersten Treffen gefragt.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b2_partner_honorific_trap_1",
+        "pack_order": "1",
+        "is_review_boss": "false",
+        "english": "forms of address for family members",
+        "pos_en": "Noun",
+        "example_english": "I wasn't sure what to call my husband's relatives, so I asked him before meeting them.",
+        "id": "vocab_b2_0455"
+      },
+      "fields": [
+        "english",
+        "example_english",
+        "example_german",
+        "example_korean",
+        "german"
+      ],
+      "beforeSha256": "5c36eb99f630a736e42d1afb4e8a740e4d2d825c87dfcb9ec0641585dd70ccbb",
+      "afterSha256": "4521be35a0354186ba3185bf3f1a898f36335bc0330b00dd6332790888c8bd8b",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/korean_vocab.csv",
+      "predecessorSuccessorSha256": "f732e673483da14cdb23f78e0137ab10835f2cf8e733fdacd465f768ca96793f",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_b2_0459",
+      "before": {
+        "korean": "호칭을 바로잡다",
+        "romanization": "hochingeul barojapda",
+        "german": "die Anrede richtigstellen",
+        "level": "B2",
+        "pos_de": "Ausdruck",
+        "example_korean": "가족들 호칭을 틀릴 때마다 남편이 바로 고쳐줬어요.",
+        "example_german": "Jedes Mal, wenn ich die Anrede innerhalb der Familie falsch benutzte, hat mein Mann sie sofort richtiggestellt.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b2_partner_honorific_trap_1",
+        "pack_order": "5",
+        "is_review_boss": "false",
+        "english": "to correct an address term",
+        "pos_en": "Expression",
+        "example_english": "Every time I got a family address term wrong, my husband corrected it right away.",
+        "id": "vocab_b2_0459"
+      },
+      "after": {
+        "korean": "호칭을 바로잡다",
+        "romanization": "hochingeul barojapda",
+        "german": "die Anrede richtigstellen",
+        "level": "B2",
+        "pos_de": "Ausdruck",
+        "example_korean": "제가 가족 호칭을 잘못 쓸 때마다 남편이 바로 고쳐줬어요.",
+        "example_german": "Wenn ich jemanden aus der Familie falsch angesprochen habe, hat mein Mann mich sofort korrigiert.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b2_partner_honorific_trap_1",
+        "pack_order": "5",
+        "is_review_boss": "false",
+        "english": "to correct an address term",
+        "pos_en": "Expression",
+        "example_english": "Whenever I used the wrong form of address for a relative, my husband corrected me right away.",
+        "id": "vocab_b2_0459"
+      },
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "cc5013e358d07d22e911b14a4e857baab6dd999a741757c4ab4a795b7fd58fec",
+      "afterSha256": "10a91a3f774da5aa8f892797c8bfa37714639935207de2d3aff5bc876f87f102",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/korean_vocab.csv",
+      "predecessorSuccessorSha256": "6836e50dfe3d929cc2450bfd656518a34cb68f4392fcbf84ded9ed088cce33a0",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_b2_0463",
+      "before": {
+        "korean": "호칭을 잘못 부르다",
+        "romanization": "hochingeul jalmot bureuda",
+        "german": "jemanden mit der falschen Anrede rufen",
+        "level": "B2",
+        "pos_de": "Ausdruck",
+        "example_korean": "아주버님을 무심코 '형'이라고 불렀다가 분위기가 어색해졌어요.",
+        "example_german": "Ich habe meinen Schwager aus Versehen Hyung genannt, und die Stimmung wurde für einen Moment unangenehm.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b2_partner_honorific_trap_1",
+        "pack_order": "9",
+        "is_review_boss": "false",
+        "english": "to use the wrong address term for someone",
+        "pos_en": "Expression",
+        "example_english": "I accidentally called my husband's older brother hyung, and the mood turned a bit awkward.",
+        "id": "vocab_b2_0463"
+      },
+      "after": {
+        "korean": "호칭을 잘못 부르다",
+        "romanization": "hochingeul jalmot bureuda",
+        "german": "jemanden falsch anreden",
+        "level": "B2",
+        "pos_de": "Ausdruck",
+        "example_korean": "가족 모임에서 아주버님을 실수로 '형'이라고 불렀다가 바로 사과했어요.",
+        "example_german": "Beim Familientreffen habe ich den älteren Bruder meines Mannes versehentlich so angesprochen, wie Männer ihren älteren Bruder nennen. Ich habe mich gleich entschuldigt.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b2_partner_honorific_trap_1",
+        "pack_order": "9",
+        "is_review_boss": "false",
+        "english": "to use the wrong address term for someone",
+        "pos_en": "Expression",
+        "example_english": "At a family gathering, I called my husband's older brother 'hyeong' by mistake and apologized immediately.",
+        "id": "vocab_b2_0463"
+      },
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean",
+        "german"
+      ],
+      "beforeSha256": "08717d5f62ba863bf6eb3b3414cc9677de848cdc30d80bfb377adb27fea912e5",
+      "afterSha256": "da703ef120ba26ac4c67e64d9a1a78eabb8858e464e1f134ced790d7b11292e0",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/korean_vocab.csv",
+      "predecessorSuccessorSha256": "fc1a9f27d4b071d85ef2e3b003e24192cd1f41c84dfa05e0d5f86a88f184516f",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_b2_0474",
+      "before": {
+        "korean": "명절 음식 준비",
+        "romanization": "myeongjeol eumsik junbi",
+        "german": "die Vorbereitung des Feiertagsessens",
+        "level": "B2",
+        "pos_de": "Nomen",
+        "example_korean": "명절 음식을 준비할 때, 제가 먼저 할 수 있는 일을 찾아서 도왔어요.",
+        "example_german": "Bei der Vorbereitung des Feiertagsessens habe ich mir selbst eine Aufgabe gesucht, die ich zuerst übernehmen konnte, und mitgeholfen.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b2_partner_ancestral_rite_1",
+        "pack_order": "8",
+        "is_review_boss": "false",
+        "english": "preparing holiday food",
+        "pos_en": "Noun",
+        "example_english": "When it was time to prepare the holiday food, I looked for something I could do first and pitched in.",
+        "id": "vocab_b2_0474"
+      },
+      "after": {
+        "korean": "명절 음식 준비",
+        "romanization": "myeongjeol eumsik junbi",
+        "german": "die Vorbereitung des Feiertagsessens",
+        "level": "B2",
+        "pos_de": "Nomen",
+        "example_korean": "명절 음식을 준비할 때 제가 맡을 수 있는 일을 찾아 도왔어요.",
+        "example_german": "Bei der Vorbereitung des Feiertagsessens habe ich mir eine Aufgabe gesucht und mitgeholfen.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b2_partner_ancestral_rite_1",
+        "pack_order": "8",
+        "is_review_boss": "false",
+        "english": "preparing holiday food",
+        "pos_en": "Noun",
+        "example_english": "While the holiday food was being prepared, I found a task I could take on and pitched in.",
+        "id": "vocab_b2_0474"
+      },
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "c0f403544fe34c915d61b74c33ca1ba68b3006068504e553ca98bfb540f96cc7",
+      "afterSha256": "60802e9163319b6725cda9e5f5bd5a46adf9ea768a503560621726451d3c5a93",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/korean_vocab.csv",
+      "predecessorSuccessorSha256": "b2d440c955523a081db1d15f7068ad2e622f00047060e9f10213791b5c454498",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_b2_0477",
+      "before": {
+        "korean": "가족 모임",
+        "romanization": "gajok moim",
+        "german": "das Familientreffen",
+        "level": "B2",
+        "pos_de": "Nomen",
+        "example_korean": "오랜만에 시댁 식구들이 다 같이 모여서 식사를 했어요.",
+        "example_german": "Nach langer Zeit ist die ganze Familie meines Mannes zusammengekommen, und wir haben gemeinsam gegessen.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b2_partner_ancestral_rite_1",
+        "pack_order": "11",
+        "is_review_boss": "true",
+        "english": "family gathering",
+        "pos_en": "Noun",
+        "example_english": "After a long time, my husband's whole family got together and we all had a meal.",
+        "id": "vocab_b2_0477"
+      },
+      "after": {
+        "korean": "가족 모임",
+        "romanization": "gajok moim",
+        "german": "das Familientreffen",
+        "level": "B2",
+        "pos_de": "Nomen",
+        "example_korean": "가족 모임에서 시댁 식구들이 다 같이 모여서 저녁을 먹었어요.",
+        "example_german": "Beim Familientreffen kam die ganze Familie meines Mannes zum Abendessen zusammen.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b2_partner_ancestral_rite_1",
+        "pack_order": "11",
+        "is_review_boss": "true",
+        "english": "family gathering",
+        "pos_en": "Noun",
+        "example_english": "At the family gathering, my husband's relatives all got together for dinner.",
+        "id": "vocab_b2_0477"
+      },
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "de57e3815632e2f69cda54c32b59a25910f311ee39bb8cb8cb98d1c8d17a3a4f",
+      "afterSha256": "638ee445c87cebc252b0faecb4e4530f2d67917b25485bb9973d37705256194e",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/korean_vocab.csv",
+      "predecessorSuccessorSha256": "86e7ebfd7ca28533ac785bca37cbdddc3355e5668d8eeda223c3f5e52ae3bb86",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_b2_0484",
+      "before": {
+        "korean": "빚 이야기",
+        "romanization": "bit iyagi",
+        "german": "über Schulden sprechen",
+        "level": "B2",
+        "pos_de": "Nomen",
+        "example_korean": "빚 이야기는 식탁이 아니라 나중에 둘이 하기로 했어요.",
+        "example_german": "Schuldenrede gehörte nicht an den Tisch, sondern später zu uns beiden.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b2_partner_family_money_1",
+        "pack_order": "6",
+        "is_review_boss": "false",
+        "english": "talk about debt",
+        "pos_en": "Noun",
+        "example_english": "Talk about debt was for later between us, not at the table.",
+        "id": "vocab_b2_0484"
+      },
+      "after": {
+        "korean": "빚 이야기",
+        "romanization": "bit iyagi",
+        "german": "Gespräch über Schulden",
+        "level": "B2",
+        "pos_de": "Nomen",
+        "example_korean": "식사 중에 빚 이야기가 나와서 나중에 둘이 다시 얘기하기로 했어요.",
+        "example_german": "Beim Essen kam das Thema Schulden auf. Wir beschlossen, später unter vier Augen weiter darüber zu reden.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b2_partner_family_money_1",
+        "pack_order": "6",
+        "is_review_boss": "false",
+        "english": "conversation about debt",
+        "pos_en": "Noun",
+        "example_english": "The subject of debt came up over dinner, so we decided to talk it over in private later.",
+        "id": "vocab_b2_0484"
+      },
+      "fields": [
+        "english",
+        "example_english",
+        "example_german",
+        "example_korean",
+        "german"
+      ],
+      "beforeSha256": "b04a65abab124a029066b2ec5a0e9e2526bc882a77d6aaf4a2f4730f0b9d0d13",
+      "afterSha256": "ecef88f404ef7d1b626481012ce9e590baac5ec543d32c2d49b6a564282886fc",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/korean_vocab.csv",
+      "predecessorSuccessorSha256": "a9074737e1ecdb9175eabea90319b1495d1b8ddd1ed78e8885aefa97ed6d1382",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_b2_0489",
+      "before": {
+        "korean": "봉투 준비",
+        "romanization": "bongtu junbi",
+        "german": "Umschlag vorbereiten",
+        "level": "B2",
+        "pos_de": "Nomen",
+        "example_korean": "봉투 준비를 빠뜨릴 뻔해서 편의점에서 샀어요.",
+        "example_german": "Den Umschlag hätte ich fast vergessen und kaufte einen im Spätkauf.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b2_partner_family_money_1",
+        "pack_order": "11",
+        "is_review_boss": "true",
+        "english": "preparing an envelope",
+        "pos_en": "Noun",
+        "example_english": "I almost forgot the envelope and bought one at the convenience store.",
+        "id": "vocab_b2_0489"
+      },
+      "after": {
+        "korean": "봉투 준비",
+        "romanization": "bongtu junbi",
+        "german": "Umschlag vorbereiten",
+        "level": "B2",
+        "pos_de": "Nomen",
+        "example_korean": "축의금 봉투 준비를 깜빡해서 예식장 근처 편의점에서 하나 샀어요.",
+        "example_german": "Ich hatte keinen Umschlag für das Geldgeschenk zur Hochzeit vorbereitet und kaufte einen in einem kleinen Laden in der Nähe des Veranstaltungsorts.",
+        "topic": "Partnerschaft & koreanische Familie",
+        "pack_id": "b2_partner_family_money_1",
+        "pack_order": "11",
+        "is_review_boss": "true",
+        "english": "preparing an envelope",
+        "pos_en": "Noun",
+        "example_english": "I hadn't prepared an envelope for the wedding cash gift, so I bought one at a convenience store near the venue.",
+        "id": "vocab_b2_0489"
+      },
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "1b84da78f7cf2b9a3fe9c051ebafe735dfe1b29e51b85682133d5fd4eac03996",
+      "afterSha256": "b8b4610776eaf069879ccc2a1cec22219a61ab998c3f9c95aa97c4f19f2c3448",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/korean_vocab.csv",
+      "predecessorSuccessorSha256": "52ac001bd6494fb423a3162177b6e2d827eb1442da5f07ac5413b5a32d682a0a",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_a1_0170",
+      "before": {
+        "id": "cloze_a1_0170",
+        "level": "a1",
+        "sentenceKo": "＿＿＿은 차 안에서 이미 시작됐어요.",
+        "answer": "명절 증후군",
+        "fullKo": "명절 증후군은 차 안에서 이미 시작됐어요.",
+        "de": "Der Feiertagsstress fing schon im Auto an.",
+        "en": "The holiday burnout had already started in the car.",
+        "distractors": [
+          "단체 사진",
+          "덕담",
+          "예절"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "after": {
+        "id": "cloze_a1_0170",
+        "level": "a1",
+        "sentenceKo": "＿＿＿은 차 안에서 이미 시작됐어요.",
+        "answer": "명절 증후군",
+        "fullKo": "명절 증후군은 차 안에서 이미 시작됐어요.",
+        "de": "Der Feiertagsstress fing schon im Auto an.",
+        "en": "The holiday stress had already started by the time we were in the car.",
+        "distractors": [
+          "단체 사진",
+          "덕담",
+          "예절"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "fields": [
+        "en"
+      ],
+      "beforeSha256": "7c51572abd64724e3aff7028d3b9ef50b05e4304a98b6c8be119f084b84a1e58",
+      "afterSha256": "757febb1072d3f1020312d53ad43c10a2bbc5fb76418b896183be3332f6a1dcc",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/cloze.json",
+      "predecessorSuccessorSha256": "aa4c1d1555d05242249000061310ddf8be4af23ec3d5ad9d7cda2c57257ecd1a",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_b2_0173",
+      "before": {
+        "id": "cloze_b2_0173",
+        "level": "b2",
+        "sentenceKo": "장모님이 너무 잘 ＿＿＿ 오히려 조금 부담스러웠어요.",
+        "answer": "챙겨주셔서",
+        "fullKo": "장모님이 너무 잘 챙겨주셔서 오히려 조금 부담스러웠어요.",
+        "de": "Meine Schwiegermutter hat sich so gut um mich gekümmert, dass es mir fast schon unangenehm war.",
+        "en": "My mother-in-law took such good care of me that it started to feel like a bit too much.",
+        "distractors": [
+          "도와주셔서",
+          "대접해주셔서",
+          "알려주셔서"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "after": {
+        "id": "cloze_b2_0173",
+        "level": "b2",
+        "sentenceKo": "사위 사랑이라며 장모님이 너무 잘 ＿＿＿ 조금 부담스러웠어요.",
+        "answer": "챙겨주셔서",
+        "fullKo": "사위 사랑이라며 장모님이 너무 잘 챙겨주셔서 조금 부담스러웠어요.",
+        "de": "Meine Schwiegermutter nannte es Liebe zum Schwiegersohn. Wie sehr sie mich umsorgte, war mir etwas zu viel.",
+        "en": "My mother-in-law said taking care of me was how she showed affection for her son-in-law. It felt like a little too much.",
+        "distractors": [
+          "도와주셔서",
+          "대접해주셔서",
+          "알려주셔서"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "5597a6944ab81a1b3448c267f427d849f2cc7ee0e4b6f53da817d7f149c6bf96",
+      "afterSha256": "ae25a4681f2b2ff1e84957c1c348c1c06671f867672505ac7cf794fe9ee44b20",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/cloze.json",
+      "predecessorSuccessorSha256": "3e0402b1f733eca831f7e8bf56111d9570945e235bcf615a5f65dc84d5ea0cc1",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_b2_0184",
+      "before": {
+        "id": "cloze_b2_0184",
+        "level": "b2",
+        "sentenceKo": "＿＿＿ 이야기가 나와서 남편이 재빨리 화제를 돌렸어요.",
+        "answer": "결혼 준비 비용",
+        "fullKo": "결혼 준비 비용 이야기가 나와서 남편이 재빨리 화제를 돌렸어요.",
+        "de": "Als das Thema Hochzeitsvorbereitungskosten aufkam, hat mein Mann schnell das Gespräch gewechselt.",
+        "en": "When the topic of wedding preparation costs came up, my husband quickly changed the subject.",
+        "distractors": [
+          "시댁 흉",
+          "전 여자친구",
+          "회사 스트레스"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "after": {
+        "id": "cloze_b2_0184",
+        "level": "b2",
+        "sentenceKo": "＿＿＿ 이야기가 나와서 남편이 재빨리 화제를 돌렸어요.",
+        "answer": "결혼 준비 비용",
+        "fullKo": "결혼 준비 비용 이야기가 나와서 남편이 재빨리 화제를 돌렸어요.",
+        "de": "Als die Kosten für die Hochzeitsvorbereitungen zur Sprache kamen, wechselte mein Mann schnell das Thema.",
+        "en": "When the topic of wedding preparation costs came up, my husband quickly changed the subject.",
+        "distractors": [
+          "시댁 흉",
+          "전 여자친구",
+          "회사 스트레스"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "fields": [
+        "de"
+      ],
+      "beforeSha256": "76c480abff6cdd21cde289e65673cb8bba5b2fab9e981df3f43c75ff9027f024",
+      "afterSha256": "f628e706ef33f7ab930f6a7b50e3e28e0f037f0401c9a0ef7472d793d765a006",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/cloze.json",
+      "predecessorSuccessorSha256": "dee1d5c0522de3715bfa314fc3b5a8f47a0bcb11a691d4b0f89eadd95bc76dcf",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_b2_0186",
+      "before": {
+        "id": "cloze_b2_0186",
+        "level": "b2",
+        "sentenceKo": "이번 명절에 양쪽 부모님 댁을 언제 방문할지 남편과 ＿＿＿.",
+        "answer": "일정을 조율했어요",
+        "fullKo": "이번 명절에 양쪽 부모님 댁을 언제 방문할지 남편과 일정을 조율했어요.",
+        "de": "Für dieses Fest habe ich mit meinem Mann abgestimmt, wann wir zu welchen Eltern gehen.",
+        "en": "For this holiday, my husband and I worked out the schedule for when to visit each side of the family.",
+        "distractors": [
+          "상의를 했어요",
+          "계획을 세웠어요",
+          "날짜를 정했어요"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "after": {
+        "id": "cloze_b2_0186",
+        "level": "b2",
+        "sentenceKo": "양가를 모두 찾아뵐 수 있도록 남편과 명절 ＿＿＿.",
+        "answer": "일정을 조율했어요",
+        "fullKo": "양가를 모두 찾아뵐 수 있도록 남편과 명절 일정을 조율했어요.",
+        "de": "Ich habe die Feiertagstermine mit meinem Mann abgestimmt, damit wir beide Familien besuchen konnten.",
+        "en": "My husband and I coordinated the holiday schedule so we could visit both families.",
+        "distractors": [
+          "상의를 했어요",
+          "계획을 세웠어요",
+          "날짜를 정했어요"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "d4a9e3f61989daebd9a4bbf20a039ef367c24fe8ead39de62d30214af771ccd9",
+      "afterSha256": "a8490a077290fd708d6a4cf5e711ca987da0f8b7a624acb8fe0da20e4775b8b3",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/cloze.json",
+      "predecessorSuccessorSha256": "a4e419ce827013bd57f876004ea4a1d6d60b46b1b73ff645a79f3d50ef22744c",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_b2_0194",
+      "before": {
+        "id": "cloze_b2_0194",
+        "level": "b2",
+        "sentenceKo": "한국은 시댁 ＿＿＿ 너무 복잡해서 따로 메모장에 적어뒀어요.",
+        "answer": "식구들 호칭이",
+        "fullKo": "한국은 시댁 식구들 호칭이 너무 복잡해서 따로 메모장에 적어뒀어요.",
+        "de": "In Korea sind die Anredeformen für die Familie meines Mannes so kompliziert, dass ich sie mir extra in einem Notizheft aufgeschrieben habe.",
+        "en": "In Korea, the address terms for my husband's family are so complicated that I wrote them down separately in a notebook.",
+        "distractors": [
+          "집안 문화가",
+          "가족 규칙이",
+          "인사 예절이"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "after": {
+        "id": "cloze_b2_0194",
+        "level": "b2",
+        "sentenceKo": "시댁 ＿＿＿ 헷갈려 처음 뵙기 전에 남편에게 물었어요.",
+        "answer": "식구들 호칭이",
+        "fullKo": "시댁 식구들 호칭이 헷갈려 처음 뵙기 전에 남편에게 물었어요.",
+        "de": "Ich war unsicher, wie ich die Verwandten meines Mannes anreden sollte, und habe ihn vor unserem ersten Treffen gefragt.",
+        "en": "I wasn't sure what to call my husband's relatives, so I asked him before meeting them.",
+        "distractors": [
+          "집안 문화가",
+          "가족 규칙이",
+          "인사 예절이"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "a733b7aa88601c93015a42f88f4423395d663b273f8d54e597cf356d44666a93",
+      "afterSha256": "2fd4ff2b8af091e5670cc47966c64b8082316a1c573207aaff9a6b4d90394791",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/cloze.json",
+      "predecessorSuccessorSha256": "34fec33e89691d2cb6e71601728df6831dbb9f3218a58057336da1f722a34205",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_b2_0198",
+      "before": {
+        "id": "cloze_b2_0198",
+        "level": "b2",
+        "sentenceKo": "가족들 호칭을 틀릴 때마다 남편이 바로 ＿＿＿.",
+        "answer": "고쳐줬어요",
+        "fullKo": "가족들 호칭을 틀릴 때마다 남편이 바로 고쳐줬어요.",
+        "de": "Jedes Mal, wenn ich die Anrede innerhalb der Familie falsch benutzte, hat mein Mann sie sofort richtiggestellt.",
+        "en": "Every time I got a family address term wrong, my husband corrected it right away.",
+        "distractors": [
+          "알려줬어요",
+          "웃어줬어요",
+          "넘어갔어요"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "after": {
+        "id": "cloze_b2_0198",
+        "level": "b2",
+        "sentenceKo": "제가 가족 호칭을 잘못 쓸 때마다 남편이 바로 ＿＿＿.",
+        "answer": "고쳐줬어요",
+        "fullKo": "제가 가족 호칭을 잘못 쓸 때마다 남편이 바로 고쳐줬어요.",
+        "de": "Wenn ich jemanden aus der Familie falsch angesprochen habe, hat mein Mann mich sofort korrigiert.",
+        "en": "Whenever I used the wrong form of address for a relative, my husband corrected me right away.",
+        "distractors": [
+          "알려줬어요",
+          "웃어줬어요",
+          "넘어갔어요"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "6a2d41d0e1497bc70d17b01716808adc04c4933b66e9dc3439d8061029d960e9",
+      "afterSha256": "36e9241fe6c5cd4d378883ec0c0bd6967e89fc5b0e6c45c750e6bef116a7592b",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/cloze.json",
+      "predecessorSuccessorSha256": "95ed510cc3bae822586c73cbd83c8703141407dee51827982310e885ae3f498a",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_b2_0202",
+      "before": {
+        "id": "cloze_b2_0202",
+        "level": "b2",
+        "sentenceKo": "아주버님을 무심코 ＿＿＿ 분위기가 어색해졌어요.",
+        "answer": "'형'이라고 불렀다가",
+        "fullKo": "아주버님을 무심코 '형'이라고 불렀다가 분위기가 어색해졌어요.",
+        "de": "Ich habe meinen Schwager aus Versehen Hyung genannt, und die Stimmung wurde für einen Moment unangenehm.",
+        "en": "I accidentally called my husband's older brother hyung, and the mood turned a bit awkward.",
+        "distractors": [
+          "'오빠'라고 불렀다가",
+          "'삼촌'이라고 불렀다가",
+          "'아저씨'라고 불렀다가"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "after": {
+        "id": "cloze_b2_0202",
+        "level": "b2",
+        "sentenceKo": "가족 모임에서 아주버님을 실수로 ＿＿＿ 바로 사과했어요.",
+        "answer": "'형'이라고 불렀다가",
+        "fullKo": "가족 모임에서 아주버님을 실수로 '형'이라고 불렀다가 바로 사과했어요.",
+        "de": "Beim Familientreffen habe ich den älteren Bruder meines Mannes versehentlich so angesprochen, wie Männer ihren älteren Bruder nennen. Ich habe mich gleich entschuldigt.",
+        "en": "At a family gathering, I called my husband's older brother 'hyeong' by mistake and apologized immediately.",
+        "distractors": [
+          "'오빠'라고 불렀다가",
+          "'삼촌'이라고 불렀다가",
+          "'아저씨'라고 불렀다가"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "e43557f1ef55ee0ec40cdd44a0e244f1db266100f5bdc8efe13dedb36991cd27",
+      "afterSha256": "5d4b825c5d1b9f211cc36e00ce81da6ee8e7e73ef99d4b460f0b31a1ac94e442",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/cloze.json",
+      "predecessorSuccessorSha256": "9e2032daa73a2c9d6890f26b069144e7d0866c4ec4b1a230dccd38c93c0e0a1c",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_b2_0208",
+      "before": {
+        "id": "cloze_b2_0208",
+        "level": "b2",
+        "sentenceKo": "＿＿＿ 순서를 놓쳐서 한 박자 늦게 했어요.",
+        "answer": "술잔 올리기",
+        "fullKo": "술잔 올리기 순서를 놓쳐서 한 박자 늦게 했어요.",
+        "de": "Die Reihenfolge beim Reichen verpasste ich um einen Schlag.",
+        "en": "I missed the wine-cup offering order and was one beat late.",
+        "distractors": [
+          "불공평",
+          "빚 이야기",
+          "사생활"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "after": {
+        "id": "cloze_b2_0208",
+        "level": "b2",
+        "sentenceKo": "제사 절차를 잘 몰라서 ＿＿＿ 차례가 되자 옆을 살폈어요.",
+        "answer": "술잔 올리기",
+        "fullKo": "제사 절차를 잘 몰라서 술잔 올리기 차례가 되자 옆을 살폈어요.",
+        "de": "Da ich den Ablauf des Ahnenrituals nicht gut kannte, schaute ich mich um, als das Darbringen des Bechers an der Reihe war.",
+        "en": "I wasn't familiar with the steps of the ancestral rite, so I looked around when it was time to offer the cup.",
+        "distractors": [
+          "불공평",
+          "빚 이야기",
+          "사생활"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "59faafc3dd07d2adf36c4f1e9d0ebeb29fa9716f391a8f44f3c8c64fff89615f",
+      "afterSha256": "dfd8c52d8db7392a57dc8f536b9401a586cf41f99a9873368983dfc60fbb27bc",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/cloze.json",
+      "predecessorSuccessorSha256": "3f14645560e8da3d2a975c746db4b93aac7d8a0ce879e1322726a21030e4117b",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_b2_0213",
+      "before": {
+        "id": "cloze_b2_0213",
+        "level": "b2",
+        "sentenceKo": "＿＿＿, 제가 먼저 할 수 있는 일을 찾아서 도왔어요.",
+        "answer": "명절 음식을 준비할 때",
+        "fullKo": "명절 음식을 준비할 때, 제가 먼저 할 수 있는 일을 찾아서 도왔어요.",
+        "de": "Bei der Vorbereitung des Feiertagsessens habe ich mir selbst eine Aufgabe gesucht, die ich zuerst übernehmen konnte, und mitgeholfen.",
+        "en": "When it was time to prepare the holiday food, I looked for something I could do first and pitched in.",
+        "distractors": [
+          "집안일을 나눌 때",
+          "상을 차릴 때",
+          "손님을 맞을 때"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "after": {
+        "id": "cloze_b2_0213",
+        "level": "b2",
+        "sentenceKo": "＿＿＿ 제가 맡을 수 있는 일을 찾아 도왔어요.",
+        "answer": "명절 음식을 준비할 때",
+        "fullKo": "명절 음식을 준비할 때 제가 맡을 수 있는 일을 찾아 도왔어요.",
+        "de": "Bei der Vorbereitung des Feiertagsessens habe ich mir eine Aufgabe gesucht und mitgeholfen.",
+        "en": "While the holiday food was being prepared, I found a task I could take on and pitched in.",
+        "distractors": [
+          "집안일을 나눌 때",
+          "상을 차릴 때",
+          "손님을 맞을 때"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "ce317cb0c80875dfc30a3612b6c7c95fa4a1b38eb9a32e3f33a85c4b0a88f7b9",
+      "afterSha256": "30856876f23dbc322001fdb2903bfbf3fc5132e5f3dcff29b762b435d2276b27",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/cloze.json",
+      "predecessorSuccessorSha256": "69be7b9b5592651aa5191e10f065a36d1550814ed154444506d0237c7d3bc9e6",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_b2_0216",
+      "before": {
+        "id": "cloze_b2_0216",
+        "level": "b2",
+        "sentenceKo": "오랜만에 시댁 식구들이 ＿＿＿ 식사를 했어요.",
+        "answer": "다 같이 모여서",
+        "fullKo": "오랜만에 시댁 식구들이 다 같이 모여서 식사를 했어요.",
+        "de": "Nach langer Zeit ist die ganze Familie meines Mannes zusammengekommen, und wir haben gemeinsam gegessen.",
+        "en": "After a long time, my husband's whole family got together and we all had a meal.",
+        "distractors": [
+          "둘러앉아서",
+          "줄을 서서",
+          "나뉘어서"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "after": {
+        "id": "cloze_b2_0216",
+        "level": "b2",
+        "sentenceKo": "가족 모임에서 시댁 식구들이 ＿＿＿ 저녁을 먹었어요.",
+        "answer": "다 같이 모여서",
+        "fullKo": "가족 모임에서 시댁 식구들이 다 같이 모여서 저녁을 먹었어요.",
+        "de": "Beim Familientreffen kam die ganze Familie meines Mannes zum Abendessen zusammen.",
+        "en": "At the family gathering, my husband's relatives all got together for dinner.",
+        "distractors": [
+          "둘러앉아서",
+          "줄을 서서",
+          "나뉘어서"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "ac849b6080130a84ba82ed710d6a38ca7194a92715f9c64acef113e956098392",
+      "afterSha256": "95a92b862852a468b0924b215d567ffff37ccd44a27ffa89c68cb7a603253b1d",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/cloze.json",
+      "predecessorSuccessorSha256": "558a815143a9ba52e602b61df66fb7b8baa1f7e43870de185f1d1baf58a0ba8b",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_b2_0228",
+      "before": {
+        "id": "cloze_b2_0228",
+        "level": "b2",
+        "sentenceKo": "＿＿＿를 빠뜨릴 뻔해서 편의점에서 샀어요.",
+        "answer": "봉투 준비",
+        "fullKo": "봉투 준비를 빠뜨릴 뻔해서 편의점에서 샀어요.",
+        "de": "Den Umschlag hätte ich fast vergessen und kaufte einen im Spätkauf.",
+        "en": "I almost forgot the envelope and bought one at the convenience store.",
+        "distractors": [
+          "자리 양보",
+          "지구",
+          "끈기"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "after": {
+        "id": "cloze_b2_0228",
+        "level": "b2",
+        "sentenceKo": "축의금 ＿＿＿를 깜빡해서 예식장 근처 편의점에서 하나 샀어요.",
+        "answer": "봉투 준비",
+        "fullKo": "축의금 봉투 준비를 깜빡해서 예식장 근처 편의점에서 하나 샀어요.",
+        "de": "Ich hatte keinen Umschlag für das Geldgeschenk zur Hochzeit vorbereitet und kaufte einen in einem kleinen Laden in der Nähe des Veranstaltungsorts.",
+        "en": "I hadn't prepared an envelope for the wedding cash gift, so I bought one at a convenience store near the venue.",
+        "distractors": [
+          "자리 양보",
+          "지구",
+          "끈기"
+        ],
+        "topic": "Partnerschaft & koreanische Familie"
+      },
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "5741a0b70c9025450da2df7099012ffec59ff092e68d83ca9e10b3d2e13e5731",
+      "afterSha256": "70e31df249f8495eab3ed958ee17c115c5afe4783e691454d6191c91c540ecc2",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/cloze.json",
+      "predecessorSuccessorSha256": "490706401190d74c4494ed531f7bb77f0e6a9efda4b8787f95e274de5bc93746",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_a1_0134",
+      "before": {
+        "id": "satz_a1_0134",
+        "level": "a1",
+        "targetKo": "명절 증후군은 차 안에서 이미 시작됐어요.",
+        "promptDe": "Der Feiertagsstress fing schon im Auto an.",
+        "promptEn": "The holiday burnout had already started in the car.",
+        "distractors": [
+          "초인종을",
+          "촬영"
+        ],
+        "vocabKo": "명절 증후군"
+      },
+      "after": {
+        "id": "satz_a1_0134",
+        "level": "a1",
+        "targetKo": "명절 증후군은 차 안에서 이미 시작됐어요.",
+        "promptDe": "Der Feiertagsstress fing schon im Auto an.",
+        "promptEn": "The holiday stress had already started by the time we were in the car.",
+        "distractors": [
+          "초인종을",
+          "촬영"
+        ],
+        "vocabKo": "명절 증후군"
+      },
+      "fields": [
+        "promptEn"
+      ],
+      "beforeSha256": "d4e12b89215749b6b756ddcd4650de4255937d16a347fcc58dccbfa98bd6d592",
+      "afterSha256": "374678fd93bba43ebbf1b6c84f1c3769758bc2e2c81060ac8d7d5aace005b707",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "cd42d7175c59580187475f8897346df4020cbe58984d3ca9e5708f90cea25faf",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0159",
+      "before": {
+        "id": "satz_b2_0159",
+        "level": "b2",
+        "targetKo": "장모님이 너무 잘 챙겨주셔서 오히려 조금 부담스러웠어요.",
+        "promptDe": "Meine Schwiegermutter hat sich so gut um mich gekümmert, dass es mir fast schon unangenehm war.",
+        "promptEn": "My mother-in-law took such good care of me that it started to feel like a bit too much.",
+        "distractors": [
+          "숫자를",
+          "쉬셨어요"
+        ],
+        "vocabKo": "사위 사랑"
+      },
+      "after": {
+        "id": "satz_b2_0159",
+        "level": "b2",
+        "targetKo": "사위 사랑이라며 장모님이 너무 잘 챙겨주셔서 조금 부담스러웠어요.",
+        "promptDe": "Meine Schwiegermutter nannte es Liebe zum Schwiegersohn. Wie sehr sie mich umsorgte, war mir etwas zu viel.",
+        "promptEn": "My mother-in-law said taking care of me was how she showed affection for her son-in-law. It felt like a little too much.",
+        "distractors": [
+          "숫자를",
+          "쉬셨어요"
+        ],
+        "vocabKo": "사위 사랑"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "6563310d36190de4fba89c631f1941244bbb8cff48d69b405efb5b9576abb53a",
+      "afterSha256": "499b294786e8f59f05ae2c3d9fcec512c666632cf5e1dcdbec46bc8c581f33da",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "7dcfa8469e580791e489032052f2858c0d0f6fddf01442f430f31c4f5de03cc4",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0169",
+      "before": {
+        "id": "satz_b2_0169",
+        "level": "b2",
+        "targetKo": "예식 날짜를 음력과 양력으로 둘 다 적었어요.",
+        "promptDe": "Das Hochzeitsdatum schrieb ich im Mond- und Sonnenkalender.",
+        "promptEn": "I wrote the wedding date in both lunar and solar calendars.",
+        "distractors": [
+          "웃음이",
+          "웃지"
+        ],
+        "vocabKo": "예식 날짜"
+      },
+      "after": {
+        "id": "satz_b2_0169",
+        "level": "b2",
+        "targetKo": "예식 날짜를 음력과 양력으로 둘 다 적었어요.",
+        "promptDe": "Ich habe das Hochzeitsdatum sowohl nach dem Mondkalender als auch nach dem Sonnenkalender notiert.",
+        "promptEn": "I wrote down the wedding date in both the lunar and solar calendars.",
+        "distractors": [
+          "웃음이",
+          "웃지"
+        ],
+        "vocabKo": "예식 날짜"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn"
+      ],
+      "beforeSha256": "8a40e38808a3a7a781d53e7a33d085d6c8ed66ac006ec88808824109856e241a",
+      "afterSha256": "74ad051e3485ec176eae09512748d6261583811aed6f8dbab4a1c3312e3604f3",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "9aa204e2123cc7900db70d85cd5eb0c6fe0c164116c1a1d93d7773d24d404380",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0170",
+      "before": {
+        "id": "satz_b2_0170",
+        "level": "b2",
+        "targetKo": "결혼 준비 비용 이야기가 나와서 남편이 재빨리 화제를 돌렸어요.",
+        "promptDe": "Als das Thema Hochzeitsvorbereitungskosten aufkam, hat mein Mann schnell das Gespräch gewechselt.",
+        "promptEn": "When the topic of wedding preparation costs came up, my husband quickly changed the subject.",
+        "distractors": [
+          "넘겼어요",
+          "넘기지"
+        ],
+        "vocabKo": "결혼 준비 비용"
+      },
+      "after": {
+        "id": "satz_b2_0170",
+        "level": "b2",
+        "targetKo": "결혼 준비 비용 이야기가 나와서 남편이 재빨리 화제를 돌렸어요.",
+        "promptDe": "Als die Kosten für die Hochzeitsvorbereitungen zur Sprache kamen, wechselte mein Mann schnell das Thema.",
+        "promptEn": "When the topic of wedding preparation costs came up, my husband quickly changed the subject.",
+        "distractors": [
+          "넘겼어요",
+          "넘기지"
+        ],
+        "vocabKo": "결혼 준비 비용"
+      },
+      "fields": [
+        "promptDe"
+      ],
+      "beforeSha256": "71f8e81c5363862a8ba72691672c11eac10f80535ca778828b7e2a5743dba685",
+      "afterSha256": "13f4f3d352eb57c157f6cfd3c5c5177c914bfe3d48338805cfcab7bf18d1715e",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "de8debad6ecfc45da917e3a5d3d8706199ce19dc72518e41c3e44aed9aa54210",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0172",
+      "before": {
+        "id": "satz_b2_0172",
+        "level": "b2",
+        "targetKo": "이번 명절에 양쪽 부모님 댁을 언제 방문할지 남편과 일정을 조율했어요.",
+        "promptDe": "Für dieses Fest habe ich mit meinem Mann abgestimmt, wann wir zu welchen Eltern gehen.",
+        "promptEn": "For this holiday, my husband and I worked out the schedule for when to visit each side of the family.",
+        "distractors": [
+          "아버지가",
+          "아이"
+        ],
+        "vocabKo": "명절 일정 조율"
+      },
+      "after": {
+        "id": "satz_b2_0172",
+        "level": "b2",
+        "targetKo": "양가를 모두 찾아뵐 수 있도록 남편과 명절 일정을 조율했어요.",
+        "promptDe": "Ich habe die Feiertagstermine mit meinem Mann abgestimmt, damit wir beide Familien besuchen konnten.",
+        "promptEn": "My husband and I coordinated the holiday schedule so we could visit both families.",
+        "distractors": [
+          "아버지가",
+          "아이"
+        ],
+        "vocabKo": "명절 일정 조율"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "d2cff07951f52851fd644f5f57cde086d0f4b117413ebcf0f56c0c5ee327f19d",
+      "afterSha256": "b25f890ead2b08b418961c962c34f3fa0c9d5f46bac3e99a08b2ec29111c2cab",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "ce948505422b42ffe7fb9c0d2bee69c2fa286bf40a2594829fbc5c911c08da4c",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0180",
+      "before": {
+        "id": "satz_b2_0180",
+        "level": "b2",
+        "targetKo": "한국은 시댁 식구들 호칭이 너무 복잡해서 따로 메모장에 적어뒀어요.",
+        "promptDe": "In Korea sind die Anredeformen für die Familie meines Mannes so kompliziert, dass ich sie mir extra in einem Notizheft aufgeschrieben habe.",
+        "promptEn": "In Korea, the address terms for my husband's family are so complicated that I wrote them down separately in a notebook.",
+        "distractors": [
+          "짧은",
+          "쪽에"
+        ],
+        "vocabKo": "가족 호칭"
+      },
+      "after": {
+        "id": "satz_b2_0180",
+        "level": "b2",
+        "targetKo": "시댁 식구들 호칭이 헷갈려 처음 뵙기 전에 남편에게 물었어요.",
+        "promptDe": "Ich war unsicher, wie ich die Verwandten meines Mannes anreden sollte, und habe ihn vor unserem ersten Treffen gefragt.",
+        "promptEn": "I wasn't sure what to call my husband's relatives, so I asked him before meeting them.",
+        "distractors": [
+          "짧은",
+          "쪽에"
+        ],
+        "vocabKo": "가족 호칭"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "f26a87445afd11749efaf83bf041d989271797f73a69b2f91a86a88b4230efb1",
+      "afterSha256": "bcc08a98a347b0f665439507fbc8dce053bcc962db1eadeafa260a9c32b02e63",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "74aadee0ca19929f3d699ed43bcad1edd83a105d52b6ae7d54759c246bce0c36",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0184",
+      "before": {
+        "id": "satz_b2_0184",
+        "level": "b2",
+        "targetKo": "가족들 호칭을 틀릴 때마다 남편이 바로 고쳐줬어요.",
+        "promptDe": "Jedes Mal, wenn ich die Anrede innerhalb der Familie falsch benutzte, hat mein Mann sie sofort richtiggestellt.",
+        "promptEn": "Every time I got a family address term wrong, my husband corrected it right away.",
+        "distractors": [
+          "지참금",
+          "지키니"
+        ],
+        "vocabKo": "호칭을 바로잡다"
+      },
+      "after": {
+        "id": "satz_b2_0184",
+        "level": "b2",
+        "targetKo": "제가 가족 호칭을 잘못 쓸 때마다 남편이 바로 고쳐줬어요.",
+        "promptDe": "Wenn ich jemanden aus der Familie falsch angesprochen habe, hat mein Mann mich sofort korrigiert.",
+        "promptEn": "Whenever I used the wrong form of address for a relative, my husband corrected me right away.",
+        "distractors": [
+          "지참금",
+          "지키니"
+        ],
+        "vocabKo": "호칭을 바로잡다"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "082d558aa014cb2597378538415795799e8fd151cc25d1f778db9860ff5e87c9",
+      "afterSha256": "6d77c666a5e4f7a085e41601c00b7a91226f5b6c758650e84f67867c402a7a7d",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "4a2a3e6af01a772ac835413641abb13b8aad43de62fe092ed9f389bd9fb84b5d",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0188",
+      "before": {
+        "id": "satz_b2_0188",
+        "level": "b2",
+        "targetKo": "아주버님을 무심코 '형'이라고 불렀다가 분위기가 어색해졌어요.",
+        "promptDe": "Ich habe meinen Schwager aus Versehen Hyung genannt, und die Stimmung wurde für einen Moment unangenehm.",
+        "promptEn": "I accidentally called my husband's older brother hyung, and the mood turned a bit awkward.",
+        "distractors": [
+          "했어요",
+          "허리가"
+        ],
+        "vocabKo": "호칭을 잘못 부르다"
+      },
+      "after": {
+        "id": "satz_b2_0188",
+        "level": "b2",
+        "targetKo": "가족 모임에서 아주버님을 실수로 '형'이라고 불렀다가 바로 사과했어요.",
+        "promptDe": "Beim Familientreffen habe ich den älteren Bruder meines Mannes versehentlich so angesprochen, wie Männer ihren älteren Bruder nennen. Ich habe mich gleich entschuldigt.",
+        "promptEn": "At a family gathering, I called my husband's older brother 'hyeong' by mistake and apologized immediately.",
+        "distractors": [
+          "했어요",
+          "허리가"
+        ],
+        "vocabKo": "호칭을 잘못 부르다"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "afefbeb4e7efa4d161efc7ddce3d5a1c02e444b3207afbf90bb0bb1122bb19c6",
+      "afterSha256": "25ee58c7a1ac17403c42831df4f0d4ac6d54e800ff0ca21d06323e0499a92cfd",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "deba74e0bbc5223d80697af5dcc6fb84c68b564cdef1ed4087ece96c17531b61",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0190",
+      "before": {
+        "id": "satz_b2_0190",
+        "level": "b2",
+        "targetKo": "헷갈리면 다시 여쭤보는 게 침묵보다 나았어요.",
+        "promptDe": "Bei Zweifel noch einmal höflich zu fragen war besser als Schweigen.",
+        "promptEn": "When unsure, asking again politely was better than silence.",
+        "distractors": [
+          "전부",
+          "전에"
+        ],
+        "vocabKo": "다시 여쭤보다"
+      },
+      "after": {
+        "id": "satz_b2_0190",
+        "level": "b2",
+        "targetKo": "확실하지 않은 호칭은 틀리게 쓰기보다 다시 여쭤보는 편이 나았어요.",
+        "promptDe": "Wenn ich bei einer Anrede unsicher war, habe ich lieber noch einmal höflich nachgefragt, als die falsche zu verwenden.",
+        "promptEn": "When I wasn't sure how to address someone, it was better to ask again politely than get it wrong.",
+        "distractors": [
+          "전부",
+          "전에"
+        ],
+        "vocabKo": "다시 여쭤보다"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "dfae2dfd3c1a61791e3b0eed8f9932aff4c216a226b685394a4a60f13b5325bb",
+      "afterSha256": "04a640ef089fe4c17770b007875a640e52b261857efd9f64094205398b3bce81",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "09c85e8df2f4780cf66187114bb9528bb20f7127b0f03f26c57a1cf5a87809d2",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0192",
+      "before": {
+        "id": "satz_b2_0192",
+        "level": "b2",
+        "targetKo": "제사상 앞에서는 발을 모으고 서 있었어요.",
+        "promptDe": "Vor dem Ahnentisch stand ich mit geschlossenen Füßen.",
+        "promptEn": "In front of the offering table I stood with my feet together.",
+        "distractors": [
+          "양가",
+          "양력으로"
+        ],
+        "vocabKo": "제사상"
+      },
+      "after": {
+        "id": "satz_b2_0192",
+        "level": "b2",
+        "targetKo": "제사상 앞에서는 발을 모으고 서 있었어요.",
+        "promptDe": "Vor dem Tisch mit den Opfergaben für die Ahnen stand ich mit aneinandergestellten Füßen.",
+        "promptEn": "In front of the offering table I stood with my feet together.",
+        "distractors": [
+          "양가",
+          "양력으로"
+        ],
+        "vocabKo": "제사상"
+      },
+      "fields": [
+        "promptDe"
+      ],
+      "beforeSha256": "558ecb003c0263ed78e7133ece4a02a5269591504811e4d9b5a6ad83524e03b3",
+      "afterSha256": "bdeb3ab5529d7633c05c1ef06b692a5dde973311a39e9699f7f4dc89692dca13",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "dda0abe58d65bcbb69f428ba401236ce784a40181fe03ab37e6bea8364b4fd27",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0193",
+      "before": {
+        "id": "satz_b2_0193",
+        "level": "b2",
+        "targetKo": "지방 쓰기는 제가 하지 않고 옆에서 종이만 잡았어요.",
+        "promptDe": "Den Ahnenzettel schrieb ich nicht, ich hielt nur das Papier.",
+        "promptEn": "I did not write the name paper; I only held the sheet.",
+        "distractors": [
+          "없으면",
+          "여기까지라고"
+        ],
+        "vocabKo": "지방 쓰기"
+      },
+      "after": {
+        "id": "satz_b2_0193",
+        "level": "b2",
+        "targetKo": "지방 쓰기가 낯설어서 어른이 종이에 어떤 내용을 적는지 지켜봤어요.",
+        "promptDe": "Da ich die Beschriftung der Ahnentafel aus Papier nicht kannte, habe ich zugesehen, was darauf geschrieben wurde.",
+        "promptEn": "I wasn't familiar with writing the paper ancestral tablet, so I watched to see what was written on it.",
+        "distractors": [
+          "없으면",
+          "여기까지라고"
+        ],
+        "vocabKo": "지방 쓰기"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "4ef37e058c19c8e529933ab4aeaaf7a0734e72c51a562cbca9a741a365cd6d97",
+      "afterSha256": "0001564693f157d603581de7c1661809b4bfefd0e40d8956d693c454f58043e6",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "87c535d30a76e76e897fd525ea047508acb165ae6fe6e9bd5cf117c9372f1164",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0194",
+      "before": {
+        "id": "satz_b2_0194",
+        "level": "b2",
+        "targetKo": "술잔 올리기 순서를 놓쳐서 한 박자 늦게 했어요.",
+        "promptDe": "Die Reihenfolge beim Reichen verpasste ich um einen Schlag.",
+        "promptEn": "I missed the wine-cup offering order and was one beat late.",
+        "distractors": [
+          "공평은",
+          "과해서"
+        ],
+        "vocabKo": "술잔 올리기"
+      },
+      "after": {
+        "id": "satz_b2_0194",
+        "level": "b2",
+        "targetKo": "제사 절차를 잘 몰라서 술잔 올리기 차례가 되자 옆을 살폈어요.",
+        "promptDe": "Da ich den Ablauf des Ahnenrituals nicht gut kannte, schaute ich mich um, als das Darbringen des Bechers an der Reihe war.",
+        "promptEn": "I wasn't familiar with the steps of the ancestral rite, so I looked around when it was time to offer the cup.",
+        "distractors": [
+          "공평은",
+          "과해서"
+        ],
+        "vocabKo": "술잔 올리기"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "1b931bfdd2a164db29a8fdbba6a36ac2dc1155860dbac477eafe67937b7eef9e",
+      "afterSha256": "8fa8384a768c253afc9afbb664ff7a62f43c841e6ba80c0f7734aed9b7cb6fbc",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "d122f5d56229f75831532172191da46513c0074a96d9a5660fd003893ee0b6da",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0199",
+      "before": {
+        "id": "satz_b2_0199",
+        "level": "b2",
+        "targetKo": "명절 음식을 준비할 때, 제가 먼저 할 수 있는 일을 찾아서 도왔어요.",
+        "promptDe": "Bei der Vorbereitung des Feiertagsessens habe ich mir selbst eine Aufgabe gesucht, die ich zuerst übernehmen konnte, und mitgeholfen.",
+        "promptEn": "When it was time to prepare the holiday food, I looked for something I could do first and pitched in.",
+        "distractors": [
+          "조상님께",
+          "존중한다고"
+        ],
+        "vocabKo": "명절 음식 준비"
+      },
+      "after": {
+        "id": "satz_b2_0199",
+        "level": "b2",
+        "targetKo": "명절 음식을 준비할 때 제가 맡을 수 있는 일을 찾아 도왔어요.",
+        "promptDe": "Bei der Vorbereitung des Feiertagsessens habe ich mir eine Aufgabe gesucht und mitgeholfen.",
+        "promptEn": "While the holiday food was being prepared, I found a task I could take on and pitched in.",
+        "distractors": [
+          "조상님께",
+          "존중한다고"
+        ],
+        "vocabKo": "명절 음식 준비"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "8840c4724ec73362ce2cf4f9a696c81707bd6b86efe7796d1cac9e567230d67c",
+      "afterSha256": "d96bc56726665857b3a08811da07769ccf0f82414d1d22aea01824192be9b422",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "a44d2451ead7b5d65abaa250097328b3fa76524f14da484546f69eaab61ff653",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0201",
+      "before": {
+        "id": "satz_b2_0201",
+        "level": "b2",
+        "targetKo": "조상님께 인사한다는 설명을 듣고 마음이 차분해졌어요.",
+        "promptDe": "Die Erklärung, den Vorfahren zu grüßen, beruhigte mich.",
+        "promptEn": "Hearing that we greet the ancestors calmed me.",
+        "distractors": [
+          "안전했어요",
+          "앉아서"
+        ],
+        "vocabKo": "조상님"
+      },
+      "after": {
+        "id": "satz_b2_0201",
+        "level": "b2",
+        "targetKo": "제사가 조상님을 기리는 의식이라는 설명을 듣고 마음이 차분해졌어요.",
+        "promptDe": "Als man mir erklärte, dass das Ritual dem Gedenken an die Vorfahren dient, wurde ich ruhiger.",
+        "promptEn": "I felt calmer after hearing that the rite honors our ancestors.",
+        "distractors": [
+          "안전했어요",
+          "앉아서"
+        ],
+        "vocabKo": "조상님"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "f17e7c1064b7a7ceb8fa7f6b333900213280b5a551358e4d1c592d2430ef7743",
+      "afterSha256": "61b4095c904dd3666d14921e7e3bde7e04e199062091f10c3a2848f39cbf21e1",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "cd4c46078b1603762a6b9701d3e2c1e5a8f8ed17b54218d97a3c1414dfe28afc",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0202",
+      "before": {
+        "id": "satz_b2_0202",
+        "level": "b2",
+        "targetKo": "오랜만에 시댁 식구들이 다 같이 모여서 식사를 했어요.",
+        "promptDe": "Nach langer Zeit ist die ganze Familie meines Mannes zusammengekommen, und wir haben gemeinsam gegessen.",
+        "promptEn": "After a long time, my husband's whole family got together and we all had a meal.",
+        "distractors": [
+          "명절",
+          "명절에"
+        ],
+        "vocabKo": "가족 모임"
+      },
+      "after": {
+        "id": "satz_b2_0202",
+        "level": "b2",
+        "targetKo": "가족 모임에서 시댁 식구들이 다 같이 모여서 저녁을 먹었어요.",
+        "promptDe": "Beim Familientreffen kam die ganze Familie meines Mannes zum Abendessen zusammen.",
+        "promptEn": "At the family gathering, my husband's relatives all got together for dinner.",
+        "distractors": [
+          "명절",
+          "명절에"
+        ],
+        "vocabKo": "가족 모임"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "1ff3729b6915c44a0fb26107d16895b49f1c8054127cdfdd02f127ca0ff822d4",
+      "afterSha256": "17945972aea2abde87e0e45c9d67d7ff9b2926034756cf615f7fa40925e3ace1",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "08fa72bdf1a2572bb3e5590c60c35a96ef18588ffb0a16dfe7b297f2fa6bdebf",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0203",
+      "before": {
+        "id": "satz_b2_0203",
+        "level": "b2",
+        "targetKo": "뜻을 몰라도 예를 갖추면 자리를 지킬 수 있었어요.",
+        "promptDe": "Auch ohne den Sinn zu kennen wahrte die Form meinen Platz.",
+        "promptEn": "Even without knowing the meaning, keeping form held my place.",
+        "distractors": [
+          "현우와",
+          "형식이"
+        ],
+        "vocabKo": "예를 갖추다"
+      },
+      "after": {
+        "id": "satz_b2_0203",
+        "level": "b2",
+        "targetKo": "절차를 잘 몰라서 어른들을 따라 예를 갖추려고 했어요.",
+        "promptDe": "Weil ich den Ablauf nicht gut kannte, orientierte ich mich an den Älteren, um den gebührenden Respekt zu zeigen.",
+        "promptEn": "I didn't know the steps well, so I followed the elders' lead to pay my respects.",
+        "distractors": [
+          "현우와",
+          "형식이"
+        ],
+        "vocabKo": "예를 갖추다"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "4ef477ed95044c53cf4781eacebb82ed9ec30f797df302dbbebf21a3ebe6cb82",
+      "afterSha256": "862be5254fb749c2e0117fa37e3a2412be87168261fe12b0b5b8227f89ba8829",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "9485bf053f06cdb50af92a518913a6cf257e52b7e26f9d48ffa8093f8dd37adc",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0208",
+      "before": {
+        "id": "satz_b2_0208",
+        "level": "b2",
+        "targetKo": "생활비 분담은 가족 앞에서 자세히 말하지 않았어요.",
+        "promptDe": "Die Teilung der Lebenshaltungskosten erklärte ich vor der Familie nicht im Detail.",
+        "promptEn": "I did not explain sharing living costs in detail in front of the family.",
+        "distractors": [
+          "관계를",
+          "관계부터"
+        ],
+        "vocabKo": "생활비 분담"
+      },
+      "after": {
+        "id": "satz_b2_0208",
+        "level": "b2",
+        "targetKo": "가족들 앞에서는 생활비 분담을 어떻게 하는지 자세히 말하지 않았어요.",
+        "promptDe": "Vor der Familie habe ich nicht im Detail erzählt, wie wir die Lebenshaltungskosten aufteilen.",
+        "promptEn": "I didn't go into detail in front of the family about how we split our living expenses.",
+        "distractors": [
+          "관계를",
+          "관계부터"
+        ],
+        "vocabKo": "생활비 분담"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "fc7c79fbdd8ac22e9fa4e6ac3988f0c7770893b9cc5227ca8624bfa0f5f6f253",
+      "afterSha256": "e38af8efd10c120592595aa00fa2ced621270d45560891d609c30e7bcf4b26fb",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "68d48b303edf9f1c3711baa8211516d2c6f6f963ffddb6232cab6fd68364752f",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0209",
+      "before": {
+        "id": "satz_b2_0209",
+        "level": "b2",
+        "targetKo": "빚 이야기는 식탁이 아니라 나중에 둘이 하기로 했어요.",
+        "promptDe": "Schuldenrede gehörte nicht an den Tisch, sondern später zu uns beiden.",
+        "promptEn": "Talk about debt was for later between us, not at the table.",
+        "distractors": [
+          "농담으로",
+          "농담이"
+        ],
+        "vocabKo": "빚 이야기"
+      },
+      "after": {
+        "id": "satz_b2_0209",
+        "level": "b2",
+        "targetKo": "식사 중에 빚 이야기가 나와서 나중에 둘이 다시 얘기하기로 했어요.",
+        "promptDe": "Beim Essen kam das Thema Schulden auf. Wir beschlossen, später unter vier Augen weiter darüber zu reden.",
+        "promptEn": "The subject of debt came up over dinner, so we decided to talk it over in private later.",
+        "distractors": [
+          "농담으로",
+          "농담이"
+        ],
+        "vocabKo": "빚 이야기"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "dc322a8c9574608317d5bc35e29ecad7992f9a2c85a16a2293b6c7aceac0f85a",
+      "afterSha256": "fe866d3f3b5017d1d8038d54d09dd805d79e5cd91e1e2ec877ab070dadd25503",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "03cf2e8cbadabfd60e501a27addf90c9377898c9bc71fc1ff2899e00077761f6",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0211",
+      "before": {
+        "id": "satz_b2_0211",
+        "level": "b2",
+        "targetKo": "부모님 지원 여부는 감사만 하고 액수는 숨겼어요.",
+        "promptDe": "Ob die Eltern unterstützen, dankte ich, die Summe blieb privat.",
+        "promptEn": "On parental support I only gave thanks and hid the amount.",
+        "distractors": [
+          "얼굴이",
+          "없다고"
+        ],
+        "vocabKo": "부모님 지원"
+      },
+      "after": {
+        "id": "satz_b2_0211",
+        "level": "b2",
+        "targetKo": "부모님 지원은 고맙지만 구체적인 액수는 가족들 앞에서 밝히지 않았어요.",
+        "promptDe": "Für die Unterstützung meiner Eltern war ich dankbar, aber vor der Familie habe ich den genauen Betrag nicht genannt.",
+        "promptEn": "I was grateful for my parents' help, but I didn't share the exact amount in front of the family.",
+        "distractors": [
+          "얼굴이",
+          "없다고"
+        ],
+        "vocabKo": "부모님 지원"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "39381c83f9999390cfa53ac5968810c8d77dfb9aa822943e077015480e11ba05",
+      "afterSha256": "61cad96cc9bf6534921f1f42fff56f6b9206df775d0054e6493cb21bacf598e0",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "5266cbff3c11a73d58bdbb298fd83caf5eb0a1d7d6c00ed0e7c778900b42afa1",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0213",
+      "before": {
+        "id": "satz_b2_0213",
+        "level": "b2",
+        "targetKo": "각자 계산은 가족 식사에서 서운해 보일 수 있어요.",
+        "promptDe": "Getrennt zahlen kann bei einem Familienessen gekränkt wirken.",
+        "promptEn": "Each paying their share can look cold at a family meal.",
+        "distractors": [
+          "싸움이",
+          "쓰기는"
+        ],
+        "vocabKo": "각자 계산"
+      },
+      "after": {
+        "id": "satz_b2_0213",
+        "level": "b2",
+        "targetKo": "가족 식사에서는 각자 계산하자는 말이 상대에게 서운하게 들릴 수 있어요.",
+        "promptDe": "Bei einem Familienessen kann der Vorschlag, getrennt zu zahlen, jemanden vor den Kopf stoßen.",
+        "promptEn": "At a family meal, suggesting that everyone pay their own way can hurt someone's feelings.",
+        "distractors": [
+          "싸움이",
+          "쓰기는"
+        ],
+        "vocabKo": "각자 계산"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "b649203711b0a736ecd53b1c7db90de9ee68b03280fdac05ab0b7b72a01f1b8b",
+      "afterSha256": "5736a6f2cbc8a3f1d1ff71b33b85a2e789c616159284e72702fd2cbf5c8b08a2",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "2a5449c0162a505e7b520bd5db45cba2ca3501aa9c2723e4ad669ef7d837a358",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0214",
+      "before": {
+        "id": "satz_b2_0214",
+        "level": "b2",
+        "targetKo": "봉투 준비를 빠뜨릴 뻔해서 편의점에서 샀어요.",
+        "promptDe": "Den Umschlag hätte ich fast vergessen und kaufte einen im Spätkauf.",
+        "promptEn": "I almost forgot the envelope and bought one at the convenience store.",
+        "distractors": [
+          "제사상",
+          "제안하니"
+        ],
+        "vocabKo": "봉투 준비"
+      },
+      "after": {
+        "id": "satz_b2_0214",
+        "level": "b2",
+        "targetKo": "축의금 봉투 준비를 깜빡해서 예식장 근처 편의점에서 하나 샀어요.",
+        "promptDe": "Ich hatte keinen Umschlag für das Geldgeschenk zur Hochzeit vorbereitet und kaufte einen in einem kleinen Laden in der Nähe des Veranstaltungsorts.",
+        "promptEn": "I hadn't prepared an envelope for the wedding cash gift, so I bought one at a convenience store near the venue.",
+        "distractors": [
+          "제사상",
+          "제안하니"
+        ],
+        "vocabKo": "봉투 준비"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "e050c1fcd93419989bc26db3629fbf1b8da7aa0e8006ceaa8d3c3c31c7710a9a",
+      "afterSha256": "3ec2be10b941f6cc293e1cd2f8d9b37e3e4c815947224df63b3607f8d45d1139",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "a4a9880a1bb1de3c3bad6e3007492794b9111d62f0dc0c35e04cdc8857511cc8",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0215",
+      "before": {
+        "id": "satz_b2_0215",
+        "level": "b2",
+        "targetKo": "액수는 비밀이라고 하니 더 묻지 않으셨어요.",
+        "promptDe": "Die Summe bleibt privat stoppte weitere Fragen.",
+        "promptEn": "Saying the amount stays private stopped further questions.",
+        "distractors": [
+          "공개",
+          "공개는"
+        ],
+        "vocabKo": "액수는 비밀"
+      },
+      "after": {
+        "id": "satz_b2_0215",
+        "level": "b2",
+        "targetKo": "정확한 액수는 비밀로 하겠다고 말씀드리니 더는 묻지 않으셨어요.",
+        "promptDe": "Als ich sagte, dass ich den genauen Betrag für mich behalten möchte, wurde nicht weiter nachgefragt.",
+        "promptEn": "When I said I'd rather keep the exact amount private, they stopped asking.",
+        "distractors": [
+          "공개",
+          "공개는"
+        ],
+        "vocabKo": "액수는 비밀"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "a24383c6a1d774651895620a91e86f3b5dbbb04147e6e66c6a4952808ba59994",
+      "afterSha256": "73893e40ef806be5342340397414d87b5b5cce0d1913fda672e2bf12c02ff1c7",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "24476bef5c0d2ec7fb46c98943f5c75787f6b9a34146a90f45b9265da5bb3702",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0219",
+      "before": {
+        "id": "satz_b2_0219",
+        "level": "b2",
+        "targetKo": "명절 노동이 한쪽에만 몰려 있어서 표를 그려 봤어요.",
+        "promptDe": "Die Feiertagsarbeit lastete auf einer Seite, also zeichnete ich eine Tabelle.",
+        "promptEn": "Holiday housework sat on one side, so I drew a chart.",
+        "distractors": [
+          "생겼어요",
+          "생활비"
+        ],
+        "vocabKo": "명절 노동"
+      },
+      "after": {
+        "id": "satz_b2_0219",
+        "level": "b2",
+        "targetKo": "명절 노동이 한 사람에게 몰리지 않도록 할 일을 표로 정리했어요.",
+        "promptDe": "Ich habe die Aufgaben in einer Tabelle festgehalten, damit die Hausarbeit an den Feiertagen nicht an einer Person hängen bleibt.",
+        "promptEn": "I made a chart of the tasks so the holiday housework wouldn't fall on one person.",
+        "distractors": [
+          "생겼어요",
+          "생활비"
+        ],
+        "vocabKo": "명절 노동"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "7e0b1e33a39bdac4f425fe3ab36fdcf1f4fb0c9000af7440b8c83bfecd6cf129",
+      "afterSha256": "c1850dd86abef5fcf12a2649266330da3bf85fa02c2171d8422e5cd41ecbadc5",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "3c3af3302c6df8928b7faca124f4eae9b2991d56d0ba19d04082e1fa366d31cd",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0220",
+      "before": {
+        "id": "satz_b2_0220",
+        "level": "b2",
+        "targetKo": "손님 대접은 웃는 일만이 아니라 물컵을 채우는 일이었어요.",
+        "promptDe": "Gästebewirtung war nicht nur Lächeln, sondern Gläser nachzufüllen.",
+        "promptEn": "Hosting guests was not only smiling but refilling water.",
+        "distractors": [
+          "올리기",
+          "외워"
+        ],
+        "vocabKo": "손님 대접"
+      },
+      "after": {
+        "id": "satz_b2_0220",
+        "level": "b2",
+        "targetKo": "손님 대접을 하면서 처음 온 분이 어색하지 않도록 먼저 말을 걸었어요.",
+        "promptDe": "Ich habe mich um die Gäste gekümmert und ein Gespräch mit einer Person begonnen, die zum ersten Mal da war, damit sie sich nicht unwohl fühlte.",
+        "promptEn": "While hosting, I started a conversation with the first-time guest so they'd feel welcome.",
+        "distractors": [
+          "올리기",
+          "외워"
+        ],
+        "vocabKo": "손님 대접"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "41d8a05bbd15e0be1de48a88b4f153f4468171f1e811d25dcdc05dec5c47aab7",
+      "afterSha256": "d72e50193a68bcc75114d1c6b5c9e4a22a9dd1ce8af893d79a5420c59dce463f",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "7119ed4fe3eaef51fec37ac0717598dffc916fc73e092e41db56830a1400bae0",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0222",
+      "before": {
+        "id": "satz_b2_0222",
+        "level": "b2",
+        "targetKo": "음식 나르기를 제가 맡으니 허리가 먼저 아팠어요.",
+        "promptDe": "Speisen zu tragen übernahm ich, und zuerst tat der Rücken weh.",
+        "promptEn": "I took on carrying dishes, and my back hurt first.",
+        "distractors": [
+          "있어요",
+          "있었어요"
+        ],
+        "vocabKo": "음식 나르기"
+      },
+      "after": {
+        "id": "satz_b2_0222",
+        "level": "b2",
+        "targetKo": "뜨거운 음식 나르기는 아이들이 없는 쪽으로 돌아가며 했어요.",
+        "promptDe": "Beim Tragen der heißen Speisen sind wir den Weg gegangen, auf dem keine Kinder standen.",
+        "promptEn": "When carrying the hot dishes, we went around the area where the children were.",
+        "distractors": [
+          "있어요",
+          "있었어요"
+        ],
+        "vocabKo": "음식 나르기"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "6e011086e9fbf640b71e4c5fed2dabda9becb04669fcbb3138c2c6ffccf3a9a5",
+      "afterSha256": "9b3bdafdc48f32df1790da441fa23fbc97a663fa13ce2bd5eeee8dc1de4b2c72",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "fb2a72e547c8bc3968a5b6a40bb43384c892d21dbd33f2b63e1e4e257ddfe3b2",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0224",
+      "before": {
+        "id": "satz_b2_0224",
+        "level": "b2",
+        "targetKo": "불공평을 바로 지적하지 않고 다음 할 일을 나눴어요.",
+        "promptDe": "Die Ungerechtigkeit nannte ich nicht sofort, wir teilten die nächste Aufgabe.",
+        "promptEn": "I did not name the unfairness at once; we split the next task.",
+        "distractors": [
+          "각도를",
+          "각자"
+        ],
+        "vocabKo": "불공평"
+      },
+      "after": {
+        "id": "satz_b2_0224",
+        "level": "b2",
+        "targetKo": "한 사람에게 일이 몰리는 건 불공평하다고 말하고 역할을 다시 나눴어요.",
+        "promptDe": "Ich sagte, dass es unfair sei, wenn alles an einer Person hängen bleibt, und wir verteilten die Aufgaben neu.",
+        "promptEn": "I said it was unfair for one person to do everything, so we divided the tasks again.",
+        "distractors": [
+          "각도를",
+          "각자"
+        ],
+        "vocabKo": "불공평"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "956ca95c0399a3df48513bf95fc2a39a448c883c0bc7657afd3d708cec5738ff",
+      "afterSha256": "a0cce44ebc4e48c2a974394a601e630c4403191e592c276c7146a2fafed5d4d9",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "b5f1dc2c5a64334450902839e1dec094bd783cbc2a810609f2644f44b7aec92b",
+      "normalization": "Existing exact promotion and relevel comparison projection",
+      "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
+      "kind": "satz",
+      "id": "satz_b2_0240",
+      "before": {
+        "id": "satz_b2_0240",
+        "level": "b2",
+        "targetKo": "공식 소개에서는 이름보다 관계를 먼저 말했어요.",
+        "promptDe": "In der formellen Vorstellung nannte ich zuerst die Beziehung, dann den Namen.",
+        "promptEn": "In the formal introduction I named the relationship before the name.",
+        "distractors": [
+          "나이",
+          "나이인데"
+        ],
+        "vocabKo": "공식 소개"
+      },
+      "after": {
+        "id": "satz_b2_0240",
+        "level": "b2",
+        "targetKo": "공식 소개에서는 이름을 말하기 전에 서로 어떤 관계인지 먼저 설명했어요.",
+        "promptDe": "Bei der formellen Vorstellung erklärte ich zuerst, wie wir zueinander stehen, und nannte dann den Namen.",
+        "promptEn": "When I formally introduced them, I explained how we knew each other before giving their name.",
+        "distractors": [
+          "나이",
+          "나이인데"
+        ],
+        "vocabKo": "공식 소개"
+      },
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "8b211509bea4462b1165bb1ea8b7c1c8850d2f4a1dbc15966db5b66738df53fd",
+      "afterSha256": "4f071e541d91a97b6f822e4723fa6473c7526af0a88cadfe4a12cf2b4a263010",
+      "sourceGitCommit": "45e4eb2371d88de60f23c37eacf39cebae173b02",
+      "sourceGitPath": "assets/data/satz_sentences.json",
+      "predecessorSuccessorSha256": "d64d2f7da25eb8b72bab3df75ddda7b5f1d78e80cc79d61088fd4c3992fb3c7a",
       "normalization": "Existing exact promotion and relevel comparison projection",
       "reason": "Direct final copy correction and synchronized practice; model-only review, original human gates retained"
     }
