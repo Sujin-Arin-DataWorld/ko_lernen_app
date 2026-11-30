@@ -1,0 +1,76 @@
+{
+  "sourceCommit": "c64c00efd039d0e75a45b58eeeb299d8578b03c7",
+  "purpose": "Preserve the shipped Hanok artwork bytes and Flutter asset keys in the Android install-time artwork module",
+  "assets": [
+    {
+      "asset": "assets/illustrations/hanok/achievements.png",
+      "sha256": "e9a7523e5ab0b114b24b645e2457e22fe7e9982760f70128a4a4d858db5f86ed",
+      "bytes": 385741
+    },
+    {
+      "asset": "assets/illustrations/hanok/calligraphy.png",
+      "sha256": "2829d9876c4a0899180285c265fb1dbc7d6b229f400becdd757853947d3e3130",
+      "bytes": 208560
+    },
+    {
+      "asset": "assets/illustrations/hanok/empty-courtyard-teaser.png",
+      "sha256": "e83066722e94edd00c255de66353fa019c66a970f584c72eb010d0f97b033918",
+      "bytes": 3124254
+    },
+    {
+      "asset": "assets/illustrations/hanok/estate_overview.webp",
+      "sha256": "778024829ef0fc1557505610568dc2e7c7c82363f5825bbf60bf3649fc9ff066",
+      "bytes": 344926
+    },
+    {
+      "asset": "assets/illustrations/hanok/gate_door_left.png",
+      "sha256": "d24d077b45343d92d21624166473e9f83c83989ec63165eaf156d150e80bd283",
+      "bytes": 223496
+    },
+    {
+      "asset": "assets/illustrations/hanok/gate_door_right.png",
+      "sha256": "00b40566e3b4f98ad14a624aabdc440866f778f3f9c2b1d6a628e8949fafd0fd",
+      "bytes": 212681
+    },
+    {
+      "asset": "assets/illustrations/hanok/gate_final.png",
+      "sha256": "3e80ac618b97f5d7d79a8eff3a3ac3961acf3f89c08415aea46e0057dfdd2fd5",
+      "bytes": 663576
+    },
+    {
+      "asset": "assets/illustrations/hanok/gate_frame.png",
+      "sha256": "87402f40b075b9f7d547299167ecf97b377d5f82716f67a28fad3900148bf62c",
+      "bytes": 106602
+    },
+    {
+      "asset": "assets/illustrations/hanok/ildu_v3_preview.png",
+      "sha256": "c35e5b89a2f2154a61b07ed0d8e0b02b6d6e7b063825b10b132f02a95f14c0c6",
+      "bytes": 2127303
+    },
+    {
+      "asset": "assets/illustrations/hanok/madang(light).png",
+      "sha256": "c6ff21c079f6e802ade69364d04e2e6ab4c1201e9118bcda45896e7b3f3c8355",
+      "bytes": 330734
+    },
+    {
+      "asset": "assets/illustrations/hanok/sarangbang_empty.png",
+      "sha256": "e9eb5e8de810c96d4f80b45fb83c05422e45d1a86ed8755f345c52de8e83227d",
+      "bytes": 2555888
+    },
+    {
+      "asset": "assets/illustrations/hanok/study_classroom.png",
+      "sha256": "efc5e61134360ab656b2282bd83d2d5bfac1e3fa6353913e8dd17e0537c842c1",
+      "bytes": 468320
+    },
+    {
+      "asset": "assets/illustrations/hanok/study_scholar.png",
+      "sha256": "13c56f3c675dfc1d1d6cf27b859e45fdd2fa8926c958641b1fb450431f11adb6",
+      "bytes": 417900
+    },
+    {
+      "asset": "assets/illustrations/hanok/taego-joy-duo.png",
+      "sha256": "2324f8efd846b67e2dde79c571b38f7f53087726d620318af3f6c032aeaa0f78",
+      "bytes": 434599
+    }
+  ]
+}
