@@ -7173,7 +7173,7 @@
       "id": "satz_a2_0087",
       "level": "a2",
       "targetKo": "손님방은 이불이 두꺼워서 더웠어요.",
-      "promptDe": "Die Bettdecke im Gästezimmer war so dick, mir war heiß.",
+      "promptDe": "Unter der dicken Decke im Gästezimmer war mir heiß.",
       "promptEn": "The guest room blanket was so thick I got hot.",
       "distractors": [
         "현우",
@@ -7220,9 +7220,9 @@
     {
       "id": "satz_a2_0091",
       "level": "a2",
-      "targetKo": "일찍 일어나야 해서 알람을 네 개 맞췄어요.",
-      "promptDe": "Ich muss früh aufstehen, deshalb habe ich vier Wecker gestellt.",
-      "promptEn": "I have to get up early, so I set four alarms.",
+      "targetKo": "일찍 일어나려고 알람을 네 개 맞췄어요.",
+      "promptDe": "Ich habe vier Wecker gestellt, um früh aufzustehen.",
+      "promptEn": "I set four alarms to get up early.",
       "distractors": [
         "된다고",
         "두래요"
@@ -7521,8 +7521,8 @@
       "id": "satz_a2_0116",
       "level": "a2",
       "targetKo": "역에 내려서 가족에게 도착 연락을 했어요.",
-      "promptDe": "Nach dem Aussteigen am Bahnhof habe ich meiner Familie Bescheid gegeben, dass ich angekommen bin.",
-      "promptEn": "After getting off at the station, I let my family know I had arrived.",
+      "promptDe": "Am Bahnhof habe ich meiner Familie Bescheid gegeben, dass ich da bin.",
+      "promptEn": "At the station, I let my family know I'd arrived.",
       "distractors": [
         "일이에요",
         "일찍"
@@ -11565,7 +11565,7 @@
       "id": "satz_a1_0238",
       "level": "a2",
       "targetKo": "봄에는 일교차가 커서 겉옷이 필요해요.",
-      "promptDe": "Im Frühling ist der Tag-Nacht-Unterschied groß, ich brauche eine Jacke.",
+      "promptDe": "Im Frühling ist der Tag-Nacht-Unterschied groß, also brauche ich eine Jacke.",
       "promptEn": "In spring the day-to-night swing is big, so I need a jacket.",
       "distractors": [
         "미세먼지",
@@ -12080,9 +12080,9 @@
     {
       "id": "satz_a2_0160",
       "level": "a2",
-      "targetKo": "운동복을 락커에 넣어 둬요.",
-      "promptDe": "Ich lasse die Sportkleidung im Spind.",
-      "promptEn": "I leave the workout clothes in the locker.",
+      "targetKo": "운동복을 사물함에 넣어 둬요.",
+      "promptDe": "Ich lege die Sportkleidung in den Spind.",
+      "promptEn": "I put my workout clothes in the locker.",
       "distractors": [
         "헬스장",
         "러닝머신"
@@ -24093,7 +24093,7 @@
       "id": "satz_a2_0391",
       "level": "a2",
       "targetKo": "새 칫솔로 바꿨어요.",
-      "promptDe": "Ich habe auf eine neue Zahnbürste gewechselt.",
+      "promptDe": "Ich habe eine neue Zahnbürste genommen.",
       "promptEn": "I switched to a new toothbrush.",
       "distractors": [
         "회사",
@@ -30504,7 +30504,7 @@
       "id": "satz_a1_0428",
       "level": "a1",
       "targetKo": "친구한테 책을 빌려요.",
-      "promptDe": "Ich leihe mir ein Buch vom Freund.",
+      "promptDe": "Ich leihe mir ein Buch von einem Freund.",
       "promptEn": "I borrow a book from a friend.",
       "distractors": [
         "예약",
