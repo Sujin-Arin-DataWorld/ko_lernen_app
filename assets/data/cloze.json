@@ -259,7 +259,7 @@
       "sentenceKo": "＿＿＿ 어디 갔어요?",
       "answer": "어제",
       "fullKo": "어제 어디 갔어요?",
-      "de": "Wohin sind Sie gestern gegangen?",
+      "de": "Wo waren Sie gestern?",
       "en": "Where did you go yesterday?",
       "distractors": [
         "내일",
@@ -364,7 +364,7 @@
       "sentenceKo": "＿＿＿랑 같이 가요.",
       "answer": "언니",
       "fullKo": "언니랑 같이 가요.",
-      "de": "Ich gehe mit meiner Schwester.",
+      "de": "Ich gehe mit meiner großen Schwester.",
       "en": "I'm going with my older sister.",
       "distractors": [
         "채소",
@@ -784,7 +784,7 @@
       "sentenceKo": "＿＿＿을 먹어요.",
       "answer": "아침",
       "fullKo": "아침을 먹어요.",
-      "de": "Ich esse Frühstück.",
+      "de": "Ich frühstücke.",
       "en": "I eat breakfast.",
       "distractors": [
         "십",
@@ -799,7 +799,7 @@
       "sentenceKo": "＿＿＿ 같이 먹어요.",
       "answer": "점심",
       "fullKo": "점심 같이 먹어요.",
-      "de": "Lass uns zusammen Mittagessen.",
+      "de": "Lass uns zusammen zu Mittag essen.",
       "en": "Let's have lunch together.",
       "distractors": [
         "목요일",
@@ -1834,8 +1834,8 @@
       "sentenceKo": "제 ＿＿＿은 달라요.",
       "answer": "생각",
       "fullKo": "제 생각은 달라요.",
-      "de": "Meine Meinung ist anders.",
-      "en": "My opinion is different.",
+      "de": "Ich sehe das anders.",
+      "en": "I see it differently.",
       "distractors": [
         "동물원",
         "유행",
@@ -2521,15 +2521,15 @@
     {
       "id": "cloze_a1_0080",
       "level": "a1",
-      "sentenceKo": "우리 ＿＿＿는 좋아요.",
+      "sentenceKo": "친구와 ＿＿＿가 좋아요.",
       "answer": "사이",
-      "fullKo": "우리 사이는 좋아요.",
-      "de": "Wir verstehen uns gut.",
-      "en": "We get along well.",
+      "fullKo": "친구와 사이가 좋아요.",
+      "de": "Ich verstehe mich gut mit meinem Freund.",
+      "en": "I get along well with my friend.",
       "distractors": [
         "빌리다",
         "읽다",
-        "와"
+        "으로"
       ],
       "topic": "Beziehungen"
     },
@@ -2641,11 +2641,11 @@
     {
       "id": "cloze_a1_0088",
       "level": "a1",
-      "sentenceKo": "＿＿＿ 가 봤어요.",
+      "sentenceKo": "책이 ＿＿＿ 있어요.",
       "answer": "거기",
-      "fullKo": "거기 가 봤어요.",
-      "de": "Da war ich schon mal.",
-      "en": "I've been there before.",
+      "fullKo": "책이 거기 있어요.",
+      "de": "Das Buch ist da.",
+      "en": "The book is there.",
       "distractors": [
         "커피",
         "바나나",
@@ -2731,11 +2731,11 @@
     {
       "id": "cloze_a1_0094",
       "level": "a1",
-      "sentenceKo": "한국어를 잘 못해요. 다시 ＿＿＿ 말해 주세요.",
+      "sentenceKo": "＿＿＿ 말해 주세요.",
       "answer": "천천히",
-      "fullKo": "한국어를 잘 못해요. 다시 천천히 말해 주세요.",
-      "de": "Ich spreche noch nicht gut Koreanisch. Bitte sprechen Sie noch einmal langsam.",
-      "en": "I don't speak Korean well yet. Please speak slowly once more.",
+      "fullKo": "천천히 말해 주세요.",
+      "de": "Bitte sprechen Sie langsam.",
+      "en": "Please speak slowly.",
       "distractors": [
         "잠깐",
         "매일",
@@ -8065,11 +8065,11 @@
     {
       "id": "cloze_a1_0101",
       "level": "a1",
-      "sentenceKo": "문 앞에서 먼저 ＿＿＿.",
+      "sentenceKo": "할머니께 먼저 ＿＿＿.",
       "answer": "인사드렸어요",
-      "fullKo": "문 앞에서 먼저 인사드렸어요.",
-      "de": "Vor der Tür habe ich sie zuerst respektvoll gegrüßt.",
-      "en": "I greeted them respectfully at the door first.",
+      "fullKo": "할머니께 먼저 인사드렸어요.",
+      "de": "Zuerst habe ich meine Oma respektvoll begrüßt.",
+      "en": "I greeted my grandmother respectfully first.",
       "distractors": [
         "보다",
         "오다",
@@ -8158,8 +8158,8 @@
       "sentenceKo": "부모님 앞에서는 ＿＿＿을 써요.",
       "answer": "높임말",
       "fullKo": "부모님 앞에서는 높임말을 써요.",
-      "de": "Vor seinen Eltern spreche ich in der Höflichkeitsform.",
-      "en": "In front of his parents I use honorific speech.",
+      "de": "Vor den Eltern spreche ich in der Höflichkeitsform.",
+      "en": "I use honorific speech in front of parents.",
       "distractors": [
         "인증샷",
         "장난",
@@ -8215,11 +8215,11 @@
     {
       "id": "cloze_a1_0111",
       "level": "a1",
-      "sentenceKo": "＿＿＿ 처음 와서 신발을 여기에 뒀어요.",
+      "sentenceKo": "할머니 ＿＿＿ 가요.",
       "answer": "댁에",
-      "fullKo": "댁에 처음 와서 신발을 여기에 뒀어요.",
-      "de": "Ich bin zum ersten Mal bei Ihnen zu Hause und habe die Schuhe hier hingestellt.",
-      "en": "I came to your home for the first time and put my shoes here.",
+      "fullKo": "할머니 댁에 가요.",
+      "de": "Ich fahre zu meiner Oma.",
+      "en": "I'm going to my grandma's place.",
       "distractors": [
         "받아 주세요",
         "방문 소감",
@@ -8518,7 +8518,7 @@
       "sentenceKo": "＿＿＿. 여기 있어요.",
       "answer": "물 드세요",
       "fullKo": "물 드세요. 여기 있어요.",
-      "de": "Trinken Sie etwas Wasser. Hier ist es.",
+      "de": "Trinken Sie doch etwas Wasser. Hier, bitte.",
       "en": "Please have some water. Here it is.",
       "distractors": [
         "실례해요",
@@ -8578,8 +8578,8 @@
       "sentenceKo": "＿＿＿을 간단히 확인했어요.",
       "answer": "방문 예절",
       "fullKo": "방문 예절을 간단히 확인했어요.",
-      "de": "Vor dem Besuch habe ich die Umgangsformen kurz geklärt.",
-      "en": "Before the visit, I checked the etiquette briefly.",
+      "de": "Ich habe die Benimmregeln für den Besuch kurz überprüft.",
+      "en": "I briefly checked the etiquette for visiting.",
       "distractors": [
         "모르다",
         "가다",
@@ -8650,11 +8650,11 @@
     {
       "id": "cloze_a1_0140",
       "level": "a1",
-      "sentenceKo": "＿＿＿. 하지만 과일은 먹어요.",
+      "sentenceKo": "이제 너무 ＿＿＿.",
       "answer": "배불러요",
-      "fullKo": "배불러요. 하지만 과일은 먹어요.",
-      "de": "Ich bin satt. Aber ich esse Obst.",
-      "en": "I'm full. But I eat fruit.",
+      "fullKo": "이제 너무 배불러요.",
+      "de": "Jetzt bin ich so satt.",
+      "en": "I'm so full now.",
       "distractors": [
         "물 드세요",
         "받아 주세요",
@@ -8743,8 +8743,8 @@
       "sentenceKo": "＿＿＿.",
       "answer": "수저를 놓아요",
       "fullKo": "수저를 놓아요.",
-      "de": "Ich lege Löffel und Stäbchen hin.",
-      "en": "I put down my spoon and chopsticks.",
+      "de": "Ich lege Löffel und Stäbchen auf den Tisch.",
+      "en": "I set out the spoons and chopsticks.",
       "distractors": [
         "밥을 더 먹어요",
         "자리에서 일어나요",
@@ -8785,11 +8785,11 @@
     {
       "id": "cloze_a1_0149",
       "level": "a1",
-      "sentenceKo": "＿＿＿를 해요.",
+      "sentenceKo": "설날에 할아버지께 ＿＿＿를 해요.",
       "answer": "세배",
-      "fullKo": "세배를 해요.",
-      "de": "Ich verbeuge mich zum Neujahrsfest.",
-      "en": "I give a New Year's bow.",
+      "fullKo": "설날에 할아버지께 세배를 해요.",
+      "de": "An Seollal mache ich vor meinem Opa die Neujahrsverbeugung.",
+      "en": "At Seollal, I do the New Year's bow to my grandfather.",
       "distractors": [
         "버스",
         "창구",
@@ -8995,11 +8995,11 @@
     {
       "id": "cloze_a1_0163",
       "level": "a2",
-      "sentenceKo": "＿＿＿ 기차표를 사려고 알람을 다섯 개 맞췄어요.",
+      "sentenceKo": "＿＿＿ 기차표를 사려고 알람을 맞췄어요.",
       "answer": "귀성",
-      "fullKo": "귀성 기차표를 사려고 알람을 다섯 개 맞췄어요.",
-      "de": "Für die Zugtickets nach Hause stellte ich fünf Wecker.",
-      "en": "I set five alarms to get train tickets home for the holiday.",
+      "fullKo": "귀성 기차표를 사려고 알람을 맞췄어요.",
+      "de": "Für die Zugtickets zur Heimfahrt habe ich mir einen Wecker gestellt.",
+      "en": "I set an alarm to buy my holiday train tickets home.",
       "distractors": [
         "빈손",
         "사진 전송",
@@ -9025,11 +9025,11 @@
     {
       "id": "cloze_a1_0165",
       "level": "a2",
-      "sentenceKo": "＿＿＿는 산에 올라가서 무덤가 풀을 깎는 일이에요.",
+      "sentenceKo": "＿＿＿는 묘의 풀을 깎는 일이에요.",
       "answer": "벌초",
-      "fullKo": "벌초는 산에 올라가서 무덤가 풀을 깎는 일이에요.",
-      "de": "Grabpflege heißt, den Hügel hinaufzugehen und das Gras am Grab zu schneiden.",
-      "en": "Tending the grave means going up the hill and cutting the grass around it.",
+      "fullKo": "벌초는 묘의 풀을 깎는 일이에요.",
+      "de": "Grabpflege heißt, das Gras am Grab zu schneiden.",
+      "en": "Tending the grave means cutting the grass around it.",
       "distractors": [
         "막내",
         "맏이",
@@ -9058,7 +9058,7 @@
       "sentenceKo": "＿＿＿을 차례상에 올렸어요.",
       "answer": "햇과일",
       "fullKo": "햇과일을 차례상에 올렸어요.",
-      "de": "Ich habe Obst der neuen Ernte auf den Ahnentisch gestellt.",
+      "de": "Ich habe die ersten Früchte der Ernte für das Ahnenritual auf den Tisch gestellt.",
       "en": "I put newly harvested fruit on the ancestral rite table.",
       "distractors": [
         "귀성",
@@ -9070,11 +9070,11 @@
     {
       "id": "cloze_a1_0168",
       "level": "a2",
-      "sentenceKo": "＿＿＿에는 보름달이 크다고 아이들이 말했어요.",
+      "sentenceKo": "＿＿＿에는 보름달이 정말 커요.",
       "answer": "한가위",
-      "fullKo": "한가위에는 보름달이 크다고 아이들이 말했어요.",
-      "de": "An Hangawi sagten die Kinder, der Vollmond sei besonders groß.",
-      "en": "At Hangawi the children said the full moon was especially big.",
+      "fullKo": "한가위에는 보름달이 정말 커요.",
+      "de": "An Hangawi ist der Vollmond ganz besonders groß.",
+      "en": "At Hangawi, the full moon looks really big.",
       "distractors": [
         "올케",
         "윗목",
@@ -9310,11 +9310,11 @@
     {
       "id": "cloze_a1_0184",
       "level": "a2",
-      "sentenceKo": "＿＿＿은 올리지 말라고 현우가 먼저 말했어요.",
+      "sentenceKo": "＿＿＿은 인터넷에 올리지 마세요.",
       "answer": "인증샷",
-      "fullKo": "인증샷은 올리지 말라고 현우가 먼저 말했어요.",
-      "de": "Hyunwoo sagte zuerst, das Foto nicht hochzuladen.",
-      "en": "Hyunwoo said first not to post the pic.",
+      "fullKo": "인증샷은 인터넷에 올리지 마세요.",
+      "de": "Bitte stellen Sie das Foto nicht ins Internet.",
+      "en": "Please don't post the photo online.",
       "distractors": [
         "설날",
         "설빔",
@@ -9343,7 +9343,7 @@
       "sentenceKo": "차례상 앞에 ＿＿＿ 안내가 있었어요.",
       "answer": "촬영 금지",
       "fullKo": "차례상 앞에 촬영 금지 안내가 있었어요.",
-      "de": "Vor dem Ahnentisch stand ein Hinweis, dass nicht fotografiert werden soll.",
+      "de": "Vor dem Ahnentisch stand ein Schild mit dem Hinweis „Fotografieren verboten“.",
       "en": "There was a sign not to take photos in front of the ancestral table.",
       "distractors": [
         "동생이에요",
@@ -9355,11 +9355,11 @@
     {
       "id": "cloze_a1_0187",
       "level": "a2",
-      "sentenceKo": "나갈 때 인사했어요. ＿＿＿!",
+      "sentenceKo": "나갈 때 “＿＿＿!” 하고 인사했어요.",
       "answer": "잘 다녀오겠습니다",
-      "fullKo": "나갈 때 인사했어요. 잘 다녀오겠습니다!",
-      "de": "Beim Rausgehen habe ich mich verabschiedet. Ich mache mich dann auf den Weg!",
-      "en": "I said goodbye as I left. I'll be heading out now!",
+      "fullKo": "나갈 때 “잘 다녀오겠습니다!” 하고 인사했어요.",
+      "de": "Beim Rausgehen habe ich mich mit „Ich mache mich dann auf den Weg!“ verabschiedet.",
+      "en": "As I left, I said, “I'll be heading out now!”",
       "distractors": [
         "보다",
         "돕다",
@@ -9370,11 +9370,11 @@
     {
       "id": "cloze_a1_0188",
       "level": "a2",
-      "sentenceKo": "식사 후에 ＿＿＿ 하고 인사했어요.",
+      "sentenceKo": "식사 후에 “＿＿＿” 하고 인사했어요.",
       "answer": "잘 먹었습니다",
-      "fullKo": "식사 후에 잘 먹었습니다 하고 인사했어요.",
-      "de": "Nach dem Essen sagte ich beim Verabschieden: Danke für das Essen.",
-      "en": "After the meal, I said thank you for the food.",
+      "fullKo": "식사 후에 “잘 먹었습니다” 하고 인사했어요.",
+      "de": "Nach dem Essen habe ich mich mit „Danke, es hat geschmeckt!“ bedankt.",
+      "en": "After the meal, I said, “Thank you for the meal.”",
       "distractors": [
         "인사드리겠습니다",
         "자다",
@@ -9385,11 +9385,11 @@
     {
       "id": "cloze_a1_0189",
       "level": "a2",
-      "sentenceKo": "＿＿＿. 그 말을 듣고 신발을 거꾸로 신었어요.",
+      "sentenceKo": "사장님이 “＿＿＿” 하고 인사했어요.",
       "answer": "다음에 또 오세요",
-      "fullKo": "다음에 또 오세요. 그 말을 듣고 신발을 거꾸로 신었어요.",
-      "de": "Kommen Sie bald wieder. Ich hörte das und zog aus Eile die Schuhe verkehrt herum an.",
-      "en": "Please come again. I heard that and put my shoes on backwards in my hurry.",
+      "fullKo": "사장님이 “다음에 또 오세요” 하고 인사했어요.",
+      "de": "Der Inhaber hat sich mit „Kommen Sie bald wieder!“ verabschiedet.",
+      "en": "The owner said goodbye with “Please come again.”",
       "distractors": [
         "맛있어요",
         "몇 살이세요",
@@ -9400,9 +9400,9 @@
     {
       "id": "cloze_a1_0190",
       "level": "a2",
-      "sentenceKo": "문 앞에서 ＿＿＿ 하고 손을 흔들었어요.",
+      "sentenceKo": "문 앞에서 “＿＿＿” 하고 손을 흔들었어요.",
       "answer": "연락드릴게요",
-      "fullKo": "문 앞에서 연락드릴게요 하고 손을 흔들었어요.",
+      "fullKo": "문 앞에서 “연락드릴게요” 하고 손을 흔들었어요.",
       "de": "An der Tür sagte ich, ich melde mich, und winkte.",
       "en": "At the door I said I'd be in touch and waved.",
       "distractors": [
@@ -9445,11 +9445,11 @@
     {
       "id": "cloze_a1_0193",
       "level": "a2",
-      "sentenceKo": "다음 날 ＿＿＿를 짧게 물었어요.",
+      "sentenceKo": "다음 날 할머니께 ＿＿＿ 전화를 드렸어요.",
       "answer": "안부",
-      "fullKo": "다음 날 안부를 짧게 물었어요.",
-      "de": "Am nächsten Tag fragte ich kurz nach ihrem Befinden.",
-      "en": "The next day I asked briefly how they were doing.",
+      "fullKo": "다음 날 할머니께 안부 전화를 드렸어요.",
+      "de": "Am nächsten Tag habe ich bei meiner Großmutter angerufen und gefragt, wie es ihr geht.",
+      "en": "The next day, I called my grandmother to see how she was doing.",
       "distractors": [
         "설거지",
         "일교차",
@@ -9475,11 +9475,11 @@
     {
       "id": "cloze_a1_0195",
       "level": "a2",
-      "sentenceKo": "＿＿＿은 따뜻했다고만 적었어요.",
+      "sentenceKo": "＿＿＿을 편지에 짧게 적었어요.",
       "answer": "방문 소감",
-      "fullKo": "방문 소감은 따뜻했다고만 적었어요.",
-      "de": "Als Eindruck schrieb ich nur, es sei warm gewesen.",
-      "en": "For my impression of the visit I only wrote that it felt warm.",
+      "fullKo": "방문 소감을 편지에 짧게 적었어요.",
+      "de": "Meine Eindrücke vom Besuch habe ich kurz in einem Brief aufgeschrieben.",
+      "en": "I briefly wrote my impressions of the visit in a letter.",
       "distractors": [
         "모르다",
         "타다",
@@ -9505,11 +9505,11 @@
     {
       "id": "cloze_a2_0077",
       "level": "a2",
-      "sentenceKo": "＿＿＿ 소리를 들으니 오히려 더 긴장됐어요.",
+      "sentenceKo": "＿＿＿! 어디에서 배웠어요?",
       "answer": "한국어 잘하시네요",
-      "fullKo": "한국어 잘하시네요 소리를 들으니 오히려 더 긴장됐어요.",
-      "de": "Das Lob für mein Koreanisch machte mich eher noch nervöser.",
-      "en": "Hearing that my Korean is good made me even more nervous.",
+      "fullKo": "한국어 잘하시네요! 어디에서 배웠어요?",
+      "de": "Sie sprechen aber gut Koreanisch! Wo haben Sie es gelernt?",
+      "en": "Your Korean is really good! Where did you learn it?",
       "distractors": [
         "앉으세요",
         "확인해 주세요",
@@ -9535,11 +9535,11 @@
     {
       "id": "cloze_a2_0079",
       "level": "a2",
-      "sentenceKo": "＿＿＿? 재작년에 왔어요.",
+      "sentenceKo": "한국에 ＿＿＿? 작년에 왔어요.",
       "answer": "언제 왔어요",
-      "fullKo": "언제 왔어요? 재작년에 왔어요.",
-      "de": "Wann sind Sie gekommen? Vorletztes Jahr.",
-      "en": "When did you come? The year before last.",
+      "fullKo": "한국에 언제 왔어요? 작년에 왔어요.",
+      "de": "Wann sind Sie nach Korea gekommen? Letztes Jahr.",
+      "en": "When did you come to Korea? Last year.",
       "distractors": [
         "아직 어색해요",
         "어디서 오셨어요",
@@ -9673,7 +9673,7 @@
       "sentenceKo": "오전에 할머니 댁에 ＿＿＿ 갔어요.",
       "answer": "세배하러",
       "fullKo": "오전에 할머니 댁에 세배하러 갔어요.",
-      "de": "Am Vormittag besuchte ich meine Großmutter zur Neujahrsverbeugung.",
+      "de": "Am Vormittag bin ich zu meiner Großmutter gegangen, um die Neujahrsverbeugung zu machen.",
       "en": "In the morning, I visited my grandmother to offer a New Year bow.",
       "distractors": [
         "환전하러",
@@ -9730,11 +9730,11 @@
     {
       "id": "cloze_a2_0092",
       "level": "a2",
-      "sentenceKo": "＿＿＿는 가족 어른께 여쭤봤어요.",
+      "sentenceKo": "＿＿＿는 할아버지께 물어봤어요.",
       "answer": "세배 순서",
-      "fullKo": "세배 순서는 가족 어른께 여쭤봤어요.",
-      "de": "Für die Reihenfolge der Neujahrsverbeugung fragte ich ein älteres Familienmitglied.",
-      "en": "I asked an older family member about the order for New Year bows.",
+      "fullKo": "세배 순서는 할아버지께 물어봤어요.",
+      "de": "Nach der Reihenfolge der Neujahrsverbeugung habe ich meinen Großvater gefragt.",
+      "en": "I asked my grandfather about the order of the New Year bows.",
       "distractors": [
         "팔찌",
         "스타일리스트",
@@ -9748,7 +9748,7 @@
       "sentenceKo": "아이 ＿＿＿에 세뱃돈을 넣어 주셨어요.",
       "answer": "복주머니",
       "fullKo": "아이 복주머니에 세뱃돈을 넣어 주셨어요.",
-      "de": "In den Glücksbeutel des Kindes steckten sie das Geld.",
+      "de": "Sie haben das Neujahrsgeld in den Glücksbeutel des Kindes gesteckt.",
       "en": "They put the New Year money into the child's lucky pouch.",
       "distractors": [
         "벌초 장갑",
@@ -9779,7 +9779,7 @@
       "answer": "세배 영상",
       "fullKo": "세배 영상을 가족에게만 보냈어요.",
       "de": "Das Video von der Neujahrsverbeugung schickte ich nur an die Familie.",
-      "en": "I sent the New Year-bow video only to family.",
+      "en": "I sent the video of the New Year bow only to my family.",
       "distractors": [
         "반말 연습",
         "반말 전환",
@@ -9793,7 +9793,7 @@
       "sentenceKo": "＿＿＿으로 전을 준비했어요.",
       "answer": "명절 음식",
       "fullKo": "명절 음식으로 전을 준비했어요.",
-      "de": "Für die Feiertage bereitete ich Jeon zu.",
+      "de": "Als Festtagsessen habe ich Jeon zubereitet.",
       "en": "I prepared jeon for the holiday.",
       "distractors": [
         "장갑",
@@ -9808,7 +9808,7 @@
       "sentenceKo": "＿＿＿다가 기름이 팔에 튀었어요.",
       "answer": "전 부치",
       "fullKo": "전 부치다가 기름이 팔에 튀었어요.",
-      "de": "Beim Jeon-Braten spritzte Öl auf meinen Arm.",
+      "de": "Beim Braten der Jeon spritzte mir Öl auf den Arm.",
       "en": "While frying jeon, oil splashed onto my arm.",
       "distractors": [
         "유창하",
@@ -9823,7 +9823,7 @@
       "sentenceKo": "＿＿＿을 거울 앞에서 열 번 했어요.",
       "answer": "세배 연습",
       "fullKo": "세배 연습을 거울 앞에서 열 번 했어요.",
-      "de": "Die Verbeugung übte ich zehnmal vor dem Spiegel.",
+      "de": "Ich habe die Neujahrsverbeugung zehnmal vor dem Spiegel geübt.",
       "en": "I practiced the bow ten times in front of the mirror.",
       "distractors": [
         "반말 전환",
@@ -9835,11 +9835,11 @@
     {
       "id": "cloze_a2_0099",
       "level": "a2",
-      "sentenceKo": "제 ＿＿＿는 한국어 일기예요.",
+      "sentenceKo": "제 ＿＿＿는 한국어 일기 쓰기예요.",
       "answer": "새해 목표",
-      "fullKo": "제 새해 목표는 한국어 일기예요.",
-      "de": "Mein Neujahrsvorsatz ist ein koreanisches Tagebuch.",
-      "en": "My new year's goal is a Korean diary.",
+      "fullKo": "제 새해 목표는 한국어 일기 쓰기예요.",
+      "de": "Mein Neujahrsvorsatz ist, Tagebuch auf Koreanisch zu schreiben.",
+      "en": "My New Year's goal is to keep a diary in Korean.",
       "distractors": [
         "야채",
         "계산서",
@@ -9850,11 +9850,11 @@
     {
       "id": "cloze_a2_0100",
       "level": "a2",
-      "sentenceKo": "＿＿＿에서 휴게소 호두과자를 샀어요.",
+      "sentenceKo": "＿＿＿에 휴게소에서 호두과자를 샀어요.",
       "answer": "귀성길",
-      "fullKo": "귀성길에서 휴게소 호두과자를 샀어요.",
-      "de": "Im Heimreiseverkehr kaufte ich Walnusskuchen an der Raststätte.",
-      "en": "In holiday traffic I bought walnut cakes at the rest stop.",
+      "fullKo": "귀성길에 휴게소에서 호두과자를 샀어요.",
+      "de": "Auf der Fahrt in die Heimat habe ich an der Raststätte Walnusskuchen gekauft.",
+      "en": "On the holiday drive home, I bought walnut cakes at a rest stop.",
       "distractors": [
         "친척 집",
         "코골이",
@@ -9883,7 +9883,7 @@
       "sentenceKo": "＿＿＿을 보면서 소원을 빌었어요.",
       "answer": "보름달",
       "fullKo": "보름달을 보면서 소원을 빌었어요.",
-      "de": "Beim Vollmond wünschte ich mir etwas.",
+      "de": "Beim Blick auf den Vollmond habe ich mir etwas gewünscht.",
       "en": "I made a wish while looking at the full moon.",
       "distractors": [
         "송편 맛",
@@ -9910,11 +9910,11 @@
     {
       "id": "cloze_a2_0104",
       "level": "a2",
-      "sentenceKo": "＿＿＿ 끼고 가족 묘소의 풀을 깎았어요.",
+      "sentenceKo": "＿＿＿ 끼고 풀을 깎았어요.",
       "answer": "벌초용 장갑을",
-      "fullKo": "벌초용 장갑을 끼고 가족 묘소의 풀을 깎았어요.",
-      "de": "Ich trug Handschuhe für die Grabpflege und schnitt das Gras an unseren Familiengräbern.",
-      "en": "I wore gloves for clearing the grass around our family graves.",
+      "fullKo": "벌초용 장갑을 끼고 풀을 깎았어요.",
+      "de": "Ich zog Handschuhe für die Grabpflege an und schnitt das Gras.",
+      "en": "I put on gloves for grave clearing and cut the grass.",
       "distractors": [
         "운동화를",
         "모자를",
@@ -9940,11 +9940,11 @@
     {
       "id": "cloze_a2_0106",
       "level": "a2",
-      "sentenceKo": "＿＿＿는 처음이라 모양이 잘 안 됐어요.",
+      "sentenceKo": "＿＿＿는 처음이라 어려웠어요.",
       "answer": "송편 만들기",
-      "fullKo": "송편 만들기는 처음이라 모양이 잘 안 됐어요.",
-      "de": "Da ich Songpyeon zum ersten Mal machte, gelang die Form nicht so gut.",
-      "en": "It was my first time making songpyeon, so the shapes did not turn out very well.",
+      "fullKo": "송편 만들기는 처음이라 어려웠어요.",
+      "de": "Ich habe zum ersten Mal Songpyeon gemacht, das war schwer.",
+      "en": "Making songpyeon for the first time was hard.",
       "distractors": [
         "마을 버스",
         "말실수",
@@ -9955,11 +9955,11 @@
     {
       "id": "cloze_a2_0107",
       "level": "a2",
-      "sentenceKo": "카톡 ＿＿＿는 짧게, 하지만 존댓말로 보냈어요.",
+      "sentenceKo": "＿＿＿는 짧게 문자로 보냈어요.",
       "answer": "명절 인사",
-      "fullKo": "카톡 명절 인사는 짧게, 하지만 존댓말로 보냈어요.",
-      "de": "Die Feiertagsnachricht schickte ich kurz, aber höflich.",
-      "en": "I kept the holiday hello short, but polite.",
+      "fullKo": "명절 인사는 짧게 문자로 보냈어요.",
+      "de": "Die Feiertagsgrüße habe ich kurz per Nachricht geschickt.",
+      "en": "I sent a short holiday greeting by text.",
       "distractors": [
         "추석 연휴",
         "월세",
@@ -9974,7 +9974,7 @@
       "answer": "고향집",
       "fullKo": "고향집 마당에 감이 아직 열려 있었어요.",
       "de": "Im Hof des Elternhauses hingen noch Kakis.",
-      "en": "Persimmons were still hanging in the hometown yard.",
+      "en": "Persimmons were still hanging in the yard of my family home.",
       "distractors": [
         "마을 버스",
         "말실수",
@@ -10015,11 +10015,11 @@
     {
       "id": "cloze_a2_0111",
       "level": "a2",
-      "sentenceKo": "＿＿＿ 마지막 날 기차표를 미리 샀어요.",
+      "sentenceKo": "＿＿＿ 기차표를 미리 샀어요.",
       "answer": "추석 연휴",
-      "fullKo": "추석 연휴 마지막 날 기차표를 미리 샀어요.",
-      "de": "Für den letzten Tag der Chuseok-Ferien kaufte ich das Zugticket frühzeitig.",
-      "en": "I bought my train ticket early for the last day of the Chuseok holiday.",
+      "fullKo": "추석 연휴 기차표를 미리 샀어요.",
+      "de": "Das Zugticket für die Chuseok-Ferien habe ich früh gekauft.",
+      "en": "I bought my train ticket for the Chuseok holiday early.",
       "distractors": [
         "문 닫기",
         "밀폐 용기",
@@ -10210,15 +10210,15 @@
     {
       "id": "cloze_a2_0124",
       "level": "a2",
-      "sentenceKo": "＿＿＿에 이불이 세 겹이라 더웠어요.",
+      "sentenceKo": "＿＿＿은 이불이 두꺼워서 더웠어요.",
       "answer": "손님방",
-      "fullKo": "손님방에 이불이 세 겹이라 더웠어요.",
-      "de": "Im Gästezimmer lagen drei Decken, es war zu warm.",
-      "en": "The guest room had three blankets, so it was too warm.",
+      "fullKo": "손님방은 이불이 두꺼워서 더웠어요.",
+      "de": "Die Bettdecke im Gästezimmer war so dick, mir war heiß.",
+      "en": "The guest room blanket was so thick I got hot.",
       "distractors": [
-        "한복 대여",
-        "호칭 연습",
-        "화장실 줄"
+        "화장실",
+        "부엌",
+        "현관"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -10243,7 +10243,7 @@
       "sentenceKo": "＿＿＿를 깜빡해서 새 칫솔을 받았어요.",
       "answer": "세면 도구",
       "fullKo": "세면 도구를 깜빡해서 새 칫솔을 받았어요.",
-      "de": "Ich hatte das Waschzeug vergessen und bekam eine neue Bürste.",
+      "de": "Ich hatte mein Waschzeug vergessen und bekam eine neue Zahnbürste.",
       "en": "I forgot my toiletries and was given a new toothbrush.",
       "distractors": [
         "존댓말 실수",
@@ -10258,8 +10258,8 @@
       "sentenceKo": "일어나서 먼저 ＿＿＿를 했어요.",
       "answer": "아침 인사",
       "fullKo": "일어나서 먼저 아침 인사를 했어요.",
-      "de": "Nach dem Aufstehen grüßte ich zuerst am Morgen.",
-      "en": "I greeted everyone first after getting up.",
+      "de": "Nach dem Aufstehen habe ich zuerst Guten Morgen gesagt.",
+      "en": "After getting up, I said good morning first.",
       "distractors": [
         "자리표",
         "냄새",
@@ -10270,11 +10270,11 @@
     {
       "id": "cloze_a2_0128",
       "level": "a2",
-      "sentenceKo": "＿＿＿려고 알람을 네 개 맞췄어요.",
+      "sentenceKo": "＿＿＿야 해서 알람을 네 개 맞췄어요.",
       "answer": "일찍 일어나",
-      "fullKo": "일찍 일어나려고 알람을 네 개 맞췄어요.",
-      "de": "Um früh aufzustehen, stellte ich vier Wecker.",
-      "en": "I set four alarms to get up early.",
+      "fullKo": "일찍 일어나야 해서 알람을 네 개 맞췄어요.",
+      "de": "Ich muss früh aufstehen, deshalb habe ich vier Wecker gestellt.",
+      "en": "I have to get up early, so I set four alarms.",
       "distractors": [
         "세배하러 가",
         "싸 주",
@@ -10285,11 +10285,11 @@
     {
       "id": "cloze_a2_0129",
       "level": "a2",
-      "sentenceKo": "＿＿＿이 있어서 잠깐 기다렸어요.",
+      "sentenceKo": "＿＿＿이 길어서 잠깐 기다렸어요.",
       "answer": "화장실 줄",
-      "fullKo": "화장실 줄이 있어서 잠깐 기다렸어요.",
-      "de": "Vor dem Bad war eine Schlange, deshalb wartete ich kurz.",
-      "en": "There was a line for the bathroom, so I waited a moment.",
+      "fullKo": "화장실 줄이 길어서 잠깐 기다렸어요.",
+      "de": "Die Schlange vor der Toilette war lang, deshalb habe ich kurz gewartet.",
+      "en": "The bathroom line was long, so I waited a bit.",
       "distractors": [
         "반말 연습",
         "반말 전환",
@@ -10300,11 +10300,11 @@
     {
       "id": "cloze_a2_0130",
       "level": "a2",
-      "sentenceKo": "＿＿＿ 대신 편한 티를 입어도 되냐고 물었어요.",
+      "sentenceKo": "＿＿＿ 대신 편한 티셔츠를 입어도 돼요?",
       "answer": "잠옷",
-      "fullKo": "잠옷 대신 편한 티를 입어도 되냐고 물었어요.",
-      "de": "Ich fragte, ob statt Schlafanzug ein T-Shirt reicht.",
-      "en": "I asked whether a T-shirt was fine instead of pajamas.",
+      "fullKo": "잠옷 대신 편한 티셔츠를 입어도 돼요?",
+      "de": "Darf ich statt eines Schlafanzugs ein bequemes T-Shirt anziehen?",
+      "en": "Can I wear a comfy T-shirt instead of pajamas?",
       "distractors": [
         "음식 취향",
         "이불",
@@ -10318,7 +10318,7 @@
       "sentenceKo": "옆방에서 ＿＿＿ 소리가 들려서 잠을 못 잤어요.",
       "answer": "코골이",
       "fullKo": "옆방에서 코골이 소리가 들려서 잠을 못 잤어요.",
-      "de": "Ich konnte nicht schlafen, weil ich aus dem Nebenzimmer Schnarchen hörte.",
+      "de": "Aus dem Nebenzimmer war Schnarchen zu hören, deshalb konnte ich nicht schlafen.",
       "en": "I couldn't sleep because I could hear snoring from the next room.",
       "distractors": [
         "복주머니",
@@ -10360,11 +10360,11 @@
     {
       "id": "cloze_a2_0134",
       "level": "a2",
-      "sentenceKo": "＿＿＿ 소리가 너무 커서 저도 깜짝 놀랐어요.",
+      "sentenceKo": "＿＿＿ 전에 가방을 한 번 확인했어요.",
       "answer": "문 닫기",
-      "fullKo": "문 닫기 소리가 너무 커서 저도 깜짝 놀랐어요.",
-      "de": "Die Tür fiel so laut zu, dass ich selbst erschrak.",
-      "en": "The door shut so loudly that I startled myself.",
+      "fullKo": "문 닫기 전에 가방을 한 번 확인했어요.",
+      "de": "Bevor ich die Tür geschlossen habe, habe ich noch einmal meine Tasche kontrolliert.",
+      "en": "Before closing the door, I checked my bag once more.",
       "distractors": [
         "별명",
         "보름달",
@@ -10375,11 +10375,11 @@
     {
       "id": "cloze_a2_0135",
       "level": "a2",
-      "sentenceKo": "아침에 할머니께 “＿＿＿?” 하고 여쭤봤어요.",
+      "sentenceKo": "아침에 할머니께 “＿＿＿?” 하고 인사했어요.",
       "answer": "잘 주무셨어요",
-      "fullKo": "아침에 할머니께 “잘 주무셨어요?” 하고 여쭤봤어요.",
-      "de": "Am Morgen fragte ich meine Großmutter: „Hast du gut geschlafen?“",
-      "en": "In the morning, I asked my grandmother, “Did you sleep well?”",
+      "fullKo": "아침에 할머니께 “잘 주무셨어요?” 하고 인사했어요.",
+      "de": "Am Morgen habe ich meine Großmutter begrüßt: „Hast du gut geschlafen?“",
+      "en": "In the morning, I greeted my grandmother with “Did you sleep well?”",
       "distractors": [
         "필요",
         "직업이 뭐예요",
@@ -10573,8 +10573,8 @@
       "sentenceKo": "＿＿＿ 좌석이 창가라서 할머니께 사진을 보냈어요.",
       "answer": "고속버스",
       "fullKo": "고속버스 좌석이 창가라서 할머니께 사진을 보냈어요.",
-      "de": "Der Fernbusplatz war am Fenster, also schickte ich der Großmutter ein Foto.",
-      "en": "The express-bus seat was by the window, so I sent grandmother a photo.",
+      "de": "Mein Platz im Fernbus war am Fenster, also schickte ich meiner Großmutter ein Foto.",
+      "en": "My express-bus seat was by the window, so I sent my grandmother a photo.",
       "distractors": [
         "손님방",
         "송편 만들기",
@@ -10588,7 +10588,7 @@
       "sentenceKo": "＿＿＿에서 호두과자를 사서 같이 먹었어요.",
       "answer": "휴게소",
       "fullKo": "휴게소에서 호두과자를 사서 같이 먹었어요.",
-      "de": "An der Raststätte kaufte ich Walnusskuchen, den wir zusammen aßen.",
+      "de": "An der Raststätte habe ich Walnusskuchen gekauft, und wir haben ihn zusammen gegessen.",
       "en": "I bought walnut cakes at the rest stop, and we ate them together.",
       "distractors": [
         "복주머니",
@@ -10600,11 +10600,11 @@
     {
       "id": "cloze_a2_0150",
       "level": "a2",
-      "sentenceKo": "＿＿＿ 금방 매진되니까 미리 예매했어요.",
+      "sentenceKo": "＿＿＿ 금방 팔려서 미리 샀어요.",
       "answer": "명절 기차표는",
-      "fullKo": "명절 기차표는 금방 매진되니까 미리 예매했어요.",
-      "de": "Zugtickets für die Feiertage sind schnell ausverkauft, deshalb habe ich früh gebucht.",
-      "en": "Holiday train tickets sell out quickly, so I booked mine early.",
+      "fullKo": "명절 기차표는 금방 팔려서 미리 샀어요.",
+      "de": "Zugtickets für die Feiertage sind schnell vergriffen, deshalb habe ich meines früh gekauft.",
+      "en": "Holiday train tickets sell fast, so I bought mine early.",
       "distractors": [
         "명절 음식은",
         "추석 선물은",
@@ -10630,26 +10630,26 @@
     {
       "id": "cloze_a2_0152",
       "level": "a2",
-      "sentenceKo": "기차를 타기 전에 큰 ＿＿＿ 택배로 부쳤어요.",
-      "answer": "짐을",
-      "fullKo": "기차를 타기 전에 큰 짐을 택배로 부쳤어요.",
-      "de": "Vor der Zugfahrt schickte ich mein großes Gepäck per Paketdienst voraus.",
-      "en": "Before taking the train, I sent my large bag ahead by courier.",
+      "sentenceKo": "큰 ＿＿＿ 택배로 미리 부쳤어요.",
+      "answer": "짐은",
+      "fullKo": "큰 짐은 택배로 미리 부쳤어요.",
+      "de": "Das große Gepäck habe ich vorab per Paketdienst geschickt.",
+      "en": "I sent my big bags ahead by courier.",
       "distractors": [
-        "지도를",
-        "수건을",
-        "열쇠를"
+        "지도는",
+        "수건은",
+        "열쇠는"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
     {
       "id": "cloze_a2_0153",
       "level": "a2",
-      "sentenceKo": "역에 도착해서 가족에게 ＿＿＿ 했어요.",
+      "sentenceKo": "역에 내려서 가족에게 ＿＿＿ 했어요.",
       "answer": "도착 연락을",
-      "fullKo": "역에 도착해서 가족에게 도착 연락을 했어요.",
-      "de": "Nach meiner Ankunft am Bahnhof gab ich meiner Familie Bescheid.",
-      "en": "When I arrived at the station, I let my family know.",
+      "fullKo": "역에 내려서 가족에게 도착 연락을 했어요.",
+      "de": "Nach dem Aussteigen am Bahnhof habe ich meiner Familie Bescheid gegeben, dass ich angekommen bin.",
+      "en": "After getting off at the station, I let my family know I had arrived.",
       "distractors": [
         "장갑을",
         "지도를",
@@ -10664,7 +10664,7 @@
       "answer": "친척 집",
       "fullKo": "친척 집이 언덕 위라 천천히 걸어갔어요.",
       "de": "Das Haus der Verwandten lag auf einem Hügel, deshalb ging ich langsam hinauf.",
-      "en": "The relatives’ house was up a hill, so I walked up slowly.",
+      "en": "My relatives' house was up on a hill, so I walked up slowly.",
       "distractors": [
         "나이 확인",
         "남은 반찬",
@@ -12373,8 +12373,8 @@
       "sentenceKo": "주말에 ＿＿＿에 가요.",
       "answer": "시댁",
       "fullKo": "주말에 시댁에 가요.",
-      "de": "Am Wochenende gehe ich zur Familie meines Mannes.",
-      "en": "I go to my husband's family on the weekend.",
+      "de": "Am Wochenende fahre ich zu meinen Schwiegereltern.",
+      "en": "I'm going to my in-laws' place on the weekend.",
       "distractors": [
         "사과",
         "우유",
@@ -12388,8 +12388,8 @@
       "sentenceKo": "설날에 ＿＿＿에 갔어요.",
       "answer": "처가",
       "fullKo": "설날에 처가에 갔어요.",
-      "de": "An Seollal bin ich zur Familie meiner Frau gegangen.",
-      "en": "I went to my wife's family for Seollal.",
+      "de": "An Seollal bin ich zu meinen Schwiegereltern gefahren.",
+      "en": "I visited my in-laws for Seollal.",
       "distractors": [
         "책",
         "의자",
@@ -14549,7 +14549,7 @@
       "answer": "소포",
       "fullKo": "이 소포를 독일로 보내고 싶어요.",
       "de": "Ich möchte dieses Paket nach Deutschland schicken.",
-      "en": "I want to send this parcel to Germany.",
+      "en": "I want to send this package to Germany.",
       "distractors": [
         "우표",
         "편지",
@@ -14594,7 +14594,7 @@
       "answer": "부치기",
       "fullKo": "소포를 부치기 전에 주소를 확인해요.",
       "de": "Bevor ich das Paket aufgebe, prüfe ich die Adresse.",
-      "en": "Before I mail the parcel, I check the address.",
+      "en": "Before I mail the package, I check the address.",
       "distractors": [
         "우표",
         "가격",
@@ -14605,11 +14605,11 @@
     {
       "id": "cloze_a1_0201",
       "level": "a1",
-      "sentenceKo": "＿＿＿가 이 킬로그램이에요.",
+      "sentenceKo": "＿＿＿가 삼 킬로그램이에요.",
       "answer": "무게",
-      "fullKo": "무게가 이 킬로그램이에요.",
-      "de": "Es wiegt zwei Kilogramm.",
-      "en": "It weighs two kilograms.",
+      "fullKo": "무게가 삼 킬로그램이에요.",
+      "de": "Es wiegt drei Kilogramm.",
+      "en": "It weighs three kilograms.",
       "distractors": [
         "우표",
         "소포",
@@ -14668,8 +14668,8 @@
       "sentenceKo": "독일까지 ＿＿＿ 걸려요?",
       "answer": "며칠",
       "fullKo": "독일까지 며칠 걸려요?",
-      "de": "Wie viele Tage braucht das Paket nach Deutschland?",
-      "en": "How many days does it take to Germany?",
+      "de": "Wie viele Tage dauert es bis Deutschland?",
+      "en": "How many days does it take to get to Germany?",
       "distractors": [
         "언제",
         "어디",
@@ -14710,11 +14710,11 @@
     {
       "id": "cloze_a1_0208",
       "level": "a2",
-      "sentenceKo": "＿＿＿는 어떻게 바르는지 약사에게 물어봤어요.",
+      "sentenceKo": "＿＿＿ 바르는 방법을 약사에게 물어봤어요.",
       "answer": "연고",
-      "fullKo": "연고는 어떻게 바르는지 약사에게 물어봤어요.",
-      "de": "Ich fragte in der Apotheke, wie ich die Salbe anwenden soll.",
-      "en": "I asked at the pharmacy how to use the ointment.",
+      "fullKo": "연고 바르는 방법을 약사에게 물어봤어요.",
+      "de": "Ich habe in der Apotheke gefragt, wie man die Salbe aufträgt.",
+      "en": "I asked the pharmacist how to apply the ointment.",
       "distractors": [
         "케이크",
         "우표",
@@ -14725,11 +14725,11 @@
     {
       "id": "cloze_a1_0209",
       "level": "a2",
-      "sentenceKo": "약국에서 ＿＿＿를 한 통 샀어요.",
+      "sentenceKo": "약국에서 ＿＿＿를 한 상자 샀어요.",
       "answer": "마스크",
-      "fullKo": "약국에서 마스크를 한 통 샀어요.",
+      "fullKo": "약국에서 마스크를 한 상자 샀어요.",
       "de": "In der Apotheke habe ich eine Packung Masken gekauft.",
-      "en": "I bought a pack of masks at the pharmacy.",
+      "en": "I bought a box of masks at the pharmacy.",
       "distractors": [
         "연고",
         "계산대",
@@ -14743,8 +14743,8 @@
       "sentenceKo": "＿＿＿ 앞에서 카드를 꺼냈어요.",
       "answer": "계산대",
       "fullKo": "계산대 앞에서 카드를 꺼냈어요.",
-      "de": "Vor der Kasse habe ich meine Karte herausgenommen.",
-      "en": "I took out my card in front of the checkout.",
+      "de": "An der Kasse habe ich meine Karte herausgeholt.",
+      "en": "I took out my card at the checkout.",
       "distractors": [
         "연고",
         "마스크",
@@ -14758,8 +14758,8 @@
       "sentenceKo": "＿＿＿을 종이에 적어 주세요.",
       "answer": "복용 시간",
       "fullKo": "복용 시간을 종이에 적어 주세요.",
-      "de": "Bitte schreiben Sie die Einnahmezeiten auf Papier.",
-      "en": "Please write the dose times on paper.",
+      "de": "Bitte schreiben Sie mir die Einnahmezeiten auf.",
+      "en": "Please write down the dosing times for me.",
       "distractors": [
         "보다",
         "팔다",
@@ -14800,11 +14800,11 @@
     {
       "id": "cloze_a1_0214",
       "level": "a2",
-      "sentenceKo": "＿＿＿이 있는지 찾고 있어요.",
+      "sentenceKo": "＿＿＿은 어디에 있어요?",
       "answer": "가글액",
-      "fullKo": "가글액이 있는지 찾고 있어요.",
-      "de": "Ich suche nach Mundspülung.",
-      "en": "I am looking for mouthwash.",
+      "fullKo": "가글액은 어디에 있어요?",
+      "de": "Wo ist die Mundspülung?",
+      "en": "Where is the mouthwash?",
       "distractors": [
         "계절",
         "손질",
@@ -14815,11 +14815,11 @@
     {
       "id": "cloze_a1_0215",
       "level": "a2",
-      "sentenceKo": "＿＿＿를 사서 집에 두었어요.",
+      "sentenceKo": "매일 아침 ＿＿＿를 먹어요.",
       "answer": "비타민제",
-      "fullKo": "비타민제를 사서 집에 두었어요.",
-      "de": "Ich kaufte ein Vitaminpräparat und stellte es zu Hause hin.",
-      "en": "I bought a vitamin supplement and put it away at home.",
+      "fullKo": "매일 아침 비타민제를 먹어요.",
+      "de": "Ich nehme jeden Morgen ein Vitaminpräparat.",
+      "en": "I take a vitamin supplement every morning.",
       "distractors": [
         "연고",
         "마스크",
@@ -14830,11 +14830,11 @@
     {
       "id": "cloze_a1_0216",
       "level": "a2",
-      "sentenceKo": "약을 사기 전에 ＿＿＿가 있는지 약사에게 말했어요.",
+      "sentenceKo": "＿＿＿가 있어서 약사에게 먼저 말했어요.",
       "answer": "알레르기",
-      "fullKo": "약을 사기 전에 알레르기가 있는지 약사에게 말했어요.",
-      "de": "Bevor ich das Mittel kaufte, sagte ich in der Apotheke, welche Allergien ich habe.",
-      "en": "Before buying the medicine, I told the pharmacist about any allergies I have.",
+      "fullKo": "알레르기가 있어서 약사에게 먼저 말했어요.",
+      "de": "Ich habe eine Allergie und habe das gleich in der Apotheke gesagt.",
+      "en": "I have an allergy, so I told the pharmacist first.",
       "distractors": [
         "연고",
         "마스크",
@@ -14908,8 +14908,8 @@
       "sentenceKo": "＿＿＿을 세 시로 바꿀까요?",
       "answer": "약속 시간",
       "fullKo": "약속 시간을 세 시로 바꿀까요?",
-      "de": "Sollen wir die Uhrzeit unseres Treffens auf drei Uhr ändern?",
-      "en": "Shall we change the meeting time to three?",
+      "de": "Sollen wir unser Treffen auf drei Uhr verlegen?",
+      "en": "Should we change the meeting time to three?",
       "distractors": [
         "지갑",
         "여권",
@@ -14980,11 +14980,11 @@
     {
       "id": "cloze_a1_0226",
       "level": "a1",
-      "sentenceKo": "오늘은 여기까지 하고 ＿＿＿.",
+      "sentenceKo": "오늘 고마워요. ＿＿＿.",
       "answer": "다음에 봐요",
-      "fullKo": "오늘은 여기까지 하고 다음에 봐요.",
-      "de": "Für heute reicht es, bis zum nächsten Mal.",
-      "en": "That's enough for today, see you next time.",
+      "fullKo": "오늘 고마워요. 다음에 봐요.",
+      "de": "Danke für heute. Bis zum nächsten Mal.",
+      "en": "Thanks for today. See you next time.",
       "distractors": [
         "입다",
         "다니다",
@@ -15028,8 +15028,8 @@
       "sentenceKo": "버스가 막혀서 ＿＿＿.",
       "answer": "늦을 것 같아요",
       "fullKo": "버스가 막혀서 늦을 것 같아요.",
-      "de": "Der Bus steckt fest, ich komme wahrscheinlich zu spät.",
-      "en": "The bus is stuck, so it looks like I'll be late.",
+      "de": "Der Bus steht im Stau, ich komme wahrscheinlich zu spät.",
+      "en": "The bus is stuck in traffic, so I'll probably be late.",
       "distractors": [
         "빠를 것 같아요",
         "추울 것 같아요",
@@ -15059,7 +15059,7 @@
       "answer": "먼저 가요",
       "fullKo": "저는 먼저 가요.",
       "de": "Ich gehe schon mal vor.",
-      "en": "I'll go ahead first.",
+      "en": "I'm heading out first.",
       "distractors": [
         "나중에 와요",
         "같이 앉아요",
@@ -15265,11 +15265,11 @@
     {
       "id": "cloze_a1_0245",
       "level": "a2",
-      "sentenceKo": "연필 실수를 ＿＿＿로 지워요.",
+      "sentenceKo": "연필로 쓴 걸 ＿＿＿로 지워요.",
       "answer": "지우개",
-      "fullKo": "연필 실수를 지우개로 지워요.",
-      "de": "Ich radiere den Bleistiftfehler mit dem Radiergummi weg.",
-      "en": "I erase the pencil mistake with an eraser.",
+      "fullKo": "연필로 쓴 걸 지우개로 지워요.",
+      "de": "Was ich mit Bleistift geschrieben habe, radiere ich mit dem Radiergummi weg.",
+      "en": "I erase what I wrote in pencil with an eraser.",
       "distractors": [
         "횟수",
         "드라이",
@@ -15343,8 +15343,8 @@
       "sentenceKo": "내일 수업 ＿＿＿을 가방에 넣어요.",
       "answer": "준비물",
       "fullKo": "내일 수업 준비물을 가방에 넣어요.",
-      "de": "Ich packe die Sachen für den Unterricht in die Tasche.",
-      "en": "I'm putting what I need for class in my bag.",
+      "de": "Ich packe die Sachen für den morgigen Unterricht in die Tasche.",
+      "en": "I'm putting what I need for tomorrow's class in my bag.",
       "distractors": [
         "필통",
         "스타킹",
@@ -15373,7 +15373,7 @@
       "sentenceKo": "선생님이 ＿＿＿에 단어를 썼어요.",
       "answer": "화이트보드",
       "fullKo": "선생님이 화이트보드에 단어를 썼어요.",
-      "de": "Die Lehrkraft hat das Wort auf das Whiteboard geschrieben.",
+      "de": "Der Lehrer hat ein Wort an das Whiteboard geschrieben.",
       "en": "The teacher wrote the word on the whiteboard.",
       "distractors": [
         "필통",
@@ -15415,11 +15415,11 @@
     {
       "id": "cloze_a1_0255",
       "level": "a2",
-      "sentenceKo": "수업 시작 전에 ＿＿＿?",
+      "sentenceKo": "곧 수업이 시작돼요. ＿＿＿?",
       "answer": "준비됐나요",
-      "fullKo": "수업 시작 전에 준비됐나요?",
-      "de": "Sind Sie bereit, bevor der Unterricht beginnt?",
-      "en": "Are you ready before class starts?",
+      "fullKo": "곧 수업이 시작돼요. 준비됐나요?",
+      "de": "Der Unterricht fängt gleich an. Seid ihr bereit?",
+      "en": "Class is about to start. Are you ready?",
       "distractors": [
         "타다",
         "읽다",
@@ -15478,7 +15478,7 @@
       "sentenceKo": "＿＿＿ 시간을 먼저 확인해요.",
       "answer": "막차",
       "fullKo": "막차 시간을 먼저 확인해요.",
-      "de": "Ich prüfe zuerst die Zeit des letzten Zuges.",
+      "de": "Ich prüfe zuerst, wann der letzte Zug fährt.",
       "en": "I check the last-train time first.",
       "distractors": [
         "출구",
@@ -15493,7 +15493,7 @@
       "sentenceKo": "시청역에서 ＿＿＿하면 됩니다.",
       "answer": "하차",
       "fullKo": "시청역에서 하차하면 됩니다.",
-      "de": "Sie können am Rathaus aussteigen.",
+      "de": "Sie können an der Station Rathaus aussteigen.",
       "en": "You can get off at City Hall station.",
       "distractors": [
         "환승",
@@ -15554,7 +15554,7 @@
       "answer": "노선도",
       "fullKo": "노선도에서 빨간 선을 찾아요.",
       "de": "Auf dem Linienplan suche ich die rote Linie.",
-      "en": "I look for the red line on the map.",
+      "en": "I look for the red line on the route map.",
       "distractors": [
         "환승",
         "출구",
@@ -15643,7 +15643,7 @@
       "sentenceKo": "＿＿＿를 보고 옷을 골라요.",
       "answer": "일기예보",
       "fullKo": "일기예보를 보고 옷을 골라요.",
-      "de": "Ich schaue den Wetterbericht und wähle die Kleidung.",
+      "de": "Ich schaue den Wetterbericht an und wähle Kleidung.",
       "en": "I check the forecast and choose clothes.",
       "distractors": [
         "미세먼지",
@@ -15658,7 +15658,7 @@
       "sentenceKo": "소나기 예보가 있어서 ＿＿＿를 챙겼어요.",
       "answer": "우비",
       "fullKo": "소나기 예보가 있어서 우비를 챙겼어요.",
-      "de": "Da ein Schauer vorhergesagt war, packte ich eine Regenjacke ein.",
+      "de": "Es war ein Schauer vorhergesagt, deshalb habe ich eine Regenjacke eingepackt.",
       "en": "A shower was forecast, so I packed a rain jacket.",
       "distractors": [
         "미세먼지",
@@ -15688,7 +15688,7 @@
       "sentenceKo": "밤에는 ＿＿＿을 입었어요.",
       "answer": "두꺼운 옷",
       "fullKo": "밤에는 두꺼운 옷을 입었어요.",
-      "de": "Nachts trug ich dicke Kleidung.",
+      "de": "Nachts habe ich dicke Kleidung angezogen.",
       "en": "I wore thick clothes at night.",
       "distractors": [
         "계란",
@@ -15703,7 +15703,7 @@
       "sentenceKo": "봄에는 ＿＿＿가 커서 겉옷이 필요해요.",
       "answer": "일교차",
       "fullKo": "봄에는 일교차가 커서 겉옷이 필요해요.",
-      "de": "Im Frühling ist der Temperaturunterschied groß, deshalb brauche ich eine Jacke.",
+      "de": "Im Frühling ist der Tag-Nacht-Unterschied groß, ich brauche eine Jacke.",
       "en": "In spring the day-to-night swing is big, so I need a jacket.",
       "distractors": [
         "미세먼지",
@@ -15715,15 +15715,15 @@
     {
       "id": "cloze_a1_0275",
       "level": "a2",
-      "sentenceKo": "오늘은 공기가 ＿＿＿ 창문을 열어요.",
-      "answer": "습해서",
-      "fullKo": "오늘은 공기가 습해서 창문을 열어요.",
-      "de": "Die Luft fühlt sich heute feucht an, deshalb öffne ich das Fenster.",
-      "en": "The air feels humid today, so I open the window.",
+      "sentenceKo": "오늘은 날씨가 정말 ＿＿＿.",
+      "answer": "습해요",
+      "fullKo": "오늘은 날씨가 정말 습해요.",
+      "de": "Heute ist es wirklich schwül.",
+      "en": "It's really humid today.",
       "distractors": [
-        "제출해서",
-        "졸업해서",
-        "입어서"
+        "제출해요",
+        "졸업해요",
+        "입어요"
       ],
       "topic": "Wetterschicht"
     },
@@ -15733,7 +15733,7 @@
       "sentenceKo": "아침이 ＿＿＿ 목도리를 했어요.",
       "answer": "쌀쌀해서",
       "fullKo": "아침이 쌀쌀해서 목도리를 했어요.",
-      "de": "Weil es am Morgen kühl war, wickelte ich mir einen Schal um.",
+      "de": "Weil es am Morgen kühl war, habe ich mir einen Schal umgelegt.",
       "en": "Because the morning was chilly, I put on a scarf.",
       "distractors": [
         "제출해서",
@@ -15748,8 +15748,8 @@
       "sentenceKo": "오후 예보가 ＿＿＿이에요.",
       "answer": "맑음",
       "fullKo": "오후 예보가 맑음이에요.",
-      "de": "Die Nachmittagsvorhersage ist heiter.",
-      "en": "The afternoon forecast is clear skies.",
+      "de": "Für den Nachmittag ist heiteres Wetter vorhergesagt.",
+      "en": "The forecast says clear skies this afternoon.",
       "distractors": [
         "겉옷",
         "준비운동",
@@ -15763,7 +15763,7 @@
       "sentenceKo": "＿＿＿가 금방 지나갈 것 같아요.",
       "answer": "소나기",
       "fullKo": "소나기가 금방 지나갈 것 같아요.",
-      "de": "Der Schauer scheint bald vorüberzuziehen.",
+      "de": "Der Schauer zieht wohl gleich vorüber.",
       "en": "It looks like the shower will pass soon.",
       "distractors": [
         "미세먼지",
@@ -15778,8 +15778,8 @@
       "sentenceKo": "일교차가 클 때는 옷을 ＿＿＿.",
       "answer": "겹쳐 입어요",
       "fullKo": "일교차가 클 때는 옷을 겹쳐 입어요.",
-      "de": "Bei großem Temperaturunterschied trage ich Kleidung in Lagen.",
-      "en": "When the temperature gap is large, I layer clothes.",
+      "de": "Wenn der Temperaturunterschied groß ist, ziehe ich mich nach dem Zwiebelprinzip an.",
+      "en": "When temperatures swing a lot, I dress in layers.",
       "distractors": [
         "새해 복 많이 받으세요",
         "앉으세요",
@@ -15850,15 +15850,15 @@
     {
       "id": "cloze_a1_0284",
       "level": "a1",
-      "sentenceKo": "친구에게 ＿＿＿ 전에 먼저 인사해요.",
-      "answer": "부탁하기",
-      "fullKo": "친구에게 부탁하기 전에 먼저 인사해요.",
-      "de": "Bevor ich einen Freund um einen Gefallen bitte, grüße ich zuerst.",
-      "en": "Before I ask a friend a favor, I greet them first.",
+      "sentenceKo": "친구에게 도움을 ＿＿＿.",
+      "answer": "부탁해요",
+      "fullKo": "친구에게 도움을 부탁해요.",
+      "de": "Ich bitte einen Freund um Hilfe.",
+      "en": "I ask a friend for help.",
       "distractors": [
-        "죄송하다",
-        "감사하다",
-        "잘못"
+        "사과해요",
+        "감사해요",
+        "대답해요"
       ],
       "topic": "Entschuldigung"
     },
@@ -15880,11 +15880,11 @@
     {
       "id": "cloze_a1_0286",
       "level": "a1",
-      "sentenceKo": "정말 고마워요! ＿＿＿!",
+      "sentenceKo": "아니에요, ＿＿＿!",
       "answer": "제가 더요",
-      "fullKo": "정말 고마워요! 제가 더요!",
-      "de": "Danke schön! Ich habe zu danken.",
-      "en": "Thank you! I should thank you.",
+      "fullKo": "아니에요, 제가 더요!",
+      "de": "Nein, ich danke dir!",
+      "en": "No, it's me who should thank you!",
       "distractors": [
         "먹다",
         "읽다",
@@ -15913,7 +15913,7 @@
       "sentenceKo": "잘 못 들었어요. ＿＿＿.",
       "answer": "다시 말해 주세요",
       "fullKo": "잘 못 들었어요. 다시 말해 주세요.",
-      "de": "Ich habe es nicht gut verstanden. Sagen Sie es bitte noch einmal.",
+      "de": "Ich habe es nicht richtig gehört. Sagen Sie es bitte noch einmal.",
       "en": "I didn't catch that. Please say it again.",
       "distractors": [
         "알다",
@@ -15955,11 +15955,11 @@
     {
       "id": "cloze_a1_0291",
       "level": "a1",
-      "sentenceKo": "발을 밟아서 ＿＿＿.",
+      "sentenceKo": "늦어서 ＿＿＿.",
       "answer": "정말 죄송해요",
-      "fullKo": "발을 밟아서 정말 죄송해요.",
-      "de": "Es tut mir sehr leid, dass ich auf Ihren Fuß getreten bin.",
-      "en": "I am very sorry I stepped on your foot.",
+      "fullKo": "늦어서 정말 죄송해요.",
+      "de": "Es tut mir sehr leid, dass ich zu spät bin.",
+      "en": "I'm very sorry I'm late.",
       "distractors": [
         "돕다",
         "알다",
@@ -16345,9 +16345,9 @@
     {
       "id": "cloze_a2_0197",
       "level": "a2",
-      "sentenceKo": "＿＿＿을 락커에 넣어 두어요.",
+      "sentenceKo": "＿＿＿을 락커에 넣어 둬요.",
       "answer": "운동복",
-      "fullKo": "운동복을 락커에 넣어 두어요.",
+      "fullKo": "운동복을 락커에 넣어 둬요.",
       "de": "Ich lasse die Sportkleidung im Spind.",
       "en": "I leave the workout clothes in the locker.",
       "distractors": [
@@ -16378,7 +16378,7 @@
       "sentenceKo": "시작 전에 ＿＿＿을 해요.",
       "answer": "스트레칭",
       "fullKo": "시작 전에 스트레칭을 해요.",
-      "de": "Vor dem Start mache ich Dehnungen.",
+      "de": "Bevor ich anfange, mache ich Dehnübungen.",
       "en": "I do stretching before starting.",
       "distractors": [
         "헬스장",
@@ -16513,7 +16513,7 @@
       "sentenceKo": "토요일 오전에 ＿＿＿에 예약했어요.",
       "answer": "미용실",
       "fullKo": "토요일 오전에 미용실에 예약했어요.",
-      "de": "Am Samstagvormittag habe ich im Friseursalon reserviert.",
+      "de": "Für Samstagvormittag habe ich einen Termin im Friseursalon gemacht.",
       "en": "I booked the hair salon for Saturday morning.",
       "distractors": [
         "커트",
@@ -16555,11 +16555,11 @@
     {
       "id": "cloze_a2_0211",
       "level": "a2",
-      "sentenceKo": "이번 ＿＿＿ 펌을 안 하려고요.",
+      "sentenceKo": "이번 ＿＿＿ 펌을 안 할 거예요.",
       "answer": "여름에는",
-      "fullKo": "이번 여름에는 펌을 안 하려고요.",
+      "fullKo": "이번 여름에는 펌을 안 할 거예요.",
       "de": "Diesen Sommer lasse ich mir keine Dauerwelle machen.",
-      "en": "This summer I will not get a perm.",
+      "en": "I'm not getting a perm this summer.",
       "distractors": [
         "겨울에는",
         "봄에는",
@@ -16618,7 +16618,7 @@
       "sentenceKo": "주말 예약이라 ＿＿＿을 냈어요.",
       "answer": "예약금",
       "fullKo": "주말 예약이라 예약금을 냈어요.",
-      "de": "Da ich fürs Wochenende reserviert habe, habe ich eine Anzahlung gezahlt.",
+      "de": "Für den Termin am Wochenende habe ich eine Anzahlung geleistet.",
       "en": "Because I booked for the weekend, I paid a deposit.",
       "distractors": [
         "반찬",
@@ -16633,7 +16633,7 @@
       "sentenceKo": "향이 약한 ＿＿＿로 감겨 주세요.",
       "answer": "샴푸",
       "fullKo": "향이 약한 샴푸로 감겨 주세요.",
-      "de": "Bitte waschen Sie mir die Haare mit einem Shampoo mit mildem Duft.",
+      "de": "Bitte waschen Sie mir die Haare mit einem dezent duftenden Shampoo.",
       "en": "Please wash my hair with a lightly scented shampoo.",
       "distractors": [
         "택시",
@@ -16649,7 +16649,7 @@
       "answer": "트리트먼트",
       "fullKo": "머리 끝이 갈라져서 트리트먼트를 추가했어요.",
       "de": "Meine Haarspitzen waren splissig, deshalb habe ich eine Kur dazugebucht.",
-      "en": "My hair ends were split, so I added a treatment.",
+      "en": "I had split ends, so I added a treatment.",
       "distractors": [
         "커트",
         "날씨",
@@ -16663,8 +16663,8 @@
       "sentenceKo": "＿＿＿가 귀를 덮지 않게 해 주세요.",
       "answer": "옆머리",
       "fullKo": "옆머리가 귀를 덮지 않게 해 주세요.",
-      "de": "Bitte schneiden Sie das Seitenhaar so, dass es die Ohren nicht bedeckt.",
-      "en": "Please keep the side hair from covering my ears.",
+      "de": "Bitte schneiden Sie die Haare an den Seiten so, dass sie meine Ohren nicht bedecken.",
+      "en": "Please make sure the hair on the sides doesn't cover my ears.",
       "distractors": [
         "커트",
         "파스",
@@ -27178,7 +27178,7 @@
       "fullKo": "약국에서 감기약을 사요.",
       "answer": "약국",
       "sentenceKo": "＿＿＿에서 감기약을 사요.",
-      "de": "Ich kaufe Erkältungsmedizin in der Apotheke.",
+      "de": "In der Apotheke kaufe ich Erkältungsmittel.",
       "en": "I buy cold medicine at the pharmacy.",
       "distractors": [
         "정류장",
@@ -27770,11 +27770,11 @@
       "id": "cloze_a1_0351",
       "level": "a1",
       "topic": "자기소개",
-      "fullKo": "저는 한국에 가요.",
+      "fullKo": "한국에 가요.",
       "answer": "한국",
-      "sentenceKo": "저는 ＿＿＿에 가요.",
-      "de": "Ich gehe nach Korea.",
-      "en": "I am going to Korea.",
+      "sentenceKo": "＿＿＿에 가요.",
+      "de": "Ich reise nach Korea.",
+      "en": "I'm going to Korea.",
       "distractors": [
         "국적",
         "이름",
@@ -27786,11 +27786,11 @@
       "id": "cloze_a1_0352",
       "level": "a1",
       "topic": "자기소개",
-      "fullKo": "독일에서 한국에 와요.",
+      "fullKo": "독일에서 왔어요.",
       "answer": "독일",
-      "sentenceKo": "＿＿＿에서 한국에 와요.",
-      "de": "Ich komme aus Deutschland nach Korea.",
-      "en": "I come to Korea from Germany.",
+      "sentenceKo": "＿＿＿에서 왔어요.",
+      "de": "Ich komme aus Deutschland.",
+      "en": "I'm from Germany.",
       "distractors": [
         "학교",
         "서울",
@@ -27821,8 +27821,8 @@
       "fullKo": "저는 외국인이에요.",
       "answer": "외국인",
       "sentenceKo": "저는 ＿＿＿이에요.",
-      "de": "Ich komme aus einem anderen Land.",
-      "en": "I'm from another country.",
+      "de": "Ich bin Ausländer.",
+      "en": "I'm a foreigner.",
       "distractors": [
         "고향",
         "이름",
@@ -28090,9 +28090,9 @@
       "id": "cloze_a1_0371",
       "level": "a1",
       "topic": "첫 수업",
-      "fullKo": "저는 매일 한국어 공부를 해요.",
+      "fullKo": "매일 한국어 공부를 해요.",
       "answer": "공부",
-      "sentenceKo": "저는 매일 한국어 ＿＿＿를 해요.",
+      "sentenceKo": "매일 한국어 ＿＿＿를 해요.",
       "de": "Ich lerne jeden Tag Koreanisch.",
       "en": "I study Korean every day.",
       "distractors": [
@@ -28653,7 +28653,7 @@
       "fullKo": "단추가 하나 떨어졌어요.",
       "answer": "단추",
       "sentenceKo": "＿＿＿가 하나 떨어졌어요.",
-      "de": "Ein Knopf ist abgegangen.",
+      "de": "Ein Knopf ist abgefallen.",
       "en": "A button has come off.",
       "distractors": [
         "컴퓨터",
@@ -29209,11 +29209,11 @@
     {
       "id": "cloze_a1_0393",
       "level": "a1",
-      "sentenceKo": "크리스티안은 지금 ＿＿＿이에요.",
+      "sentenceKo": "우리 아버지는 ＿＿＿이에요.",
       "answer": "회사원",
-      "fullKo": "크리스티안은 지금 회사원이에요.",
-      "de": "Christian ist jetzt Angestellter.",
-      "en": "Christian is now an office worker.",
+      "fullKo": "우리 아버지는 회사원이에요.",
+      "de": "Mein Vater ist Angestellter.",
+      "en": "My father is an office worker.",
       "distractors": [
         "설날",
         "내년",
@@ -29280,7 +29280,7 @@
       "sentenceKo": "아침에 ＿＿＿를 마셔요.",
       "answer": "우유",
       "fullKo": "아침에 우유를 마셔요.",
-      "de": "Am Morgen trinke ich Milch.",
+      "de": "Morgens trinke ich Milch.",
       "en": "I drink milk in the morning.",
       "distractors": [
         "거기",
@@ -29332,7 +29332,7 @@
       "answer": "케이크",
       "fullKo": "오늘 케이크를 먹어요.",
       "de": "Heute esse ich Kuchen.",
-      "en": "I am eating cake today.",
+      "en": "I'm having cake today.",
       "distractors": [
         "주소",
         "이",
@@ -29498,9 +29498,9 @@
     {
       "id": "cloze_a1_0410",
       "level": "a1",
-      "sentenceKo": "저는 지금 ＿＿＿ 가요.",
+      "sentenceKo": "지금 ＿＿＿ 가요.",
       "answer": "바로",
-      "fullKo": "저는 지금 바로 가요.",
+      "fullKo": "지금 바로 가요.",
       "de": "Ich gehe jetzt sofort.",
       "en": "I'm going right now.",
       "distractors": [
@@ -29552,8 +29552,8 @@
       "sentenceKo": "예, 잘 ＿＿＿.",
       "answer": "알겠습니다",
       "fullKo": "예, 잘 알겠습니다.",
-      "de": "Ja, ich habe es verstanden.",
-      "en": "Yes, I understand.",
+      "de": "Ja, verstanden.",
+      "en": "Yes, understood.",
       "distractors": [
         "오다",
         "쓰다",
@@ -29685,11 +29685,11 @@
     {
       "id": "cloze_a1_0421",
       "level": "a1",
-      "sentenceKo": "이 ＿＿＿을 주세요.",
+      "sentenceKo": "＿＿＿이 오늘 도착해요.",
       "answer": "물건",
-      "fullKo": "이 물건을 주세요.",
-      "de": "Geben Sie mir bitte diesen Artikel.",
-      "en": "Please give me this item.",
+      "fullKo": "물건이 오늘 도착해요.",
+      "de": "Die Ware kommt heute an.",
+      "en": "The item arrives today.",
       "distractors": [
         "검은색",
         "편의점",
@@ -29756,8 +29756,8 @@
       "sentenceKo": "현우는 ＿＿＿를 잘해요.",
       "answer": "인사",
       "fullKo": "현우는 인사를 잘해요.",
-      "de": "Hyunwoo grüßt immer freundlich.",
-      "en": "Hyunwoo always greets people politely.",
+      "de": "Hyunwoo grüßt höflich.",
+      "en": "Hyunwoo greets people politely.",
       "distractors": [
         "고기",
         "감사합니다",
@@ -29804,11 +29804,11 @@
     {
       "id": "cloze_a1_0428",
       "level": "a1",
-      "sentenceKo": "저는 ＿＿＿을 써요.",
+      "sentenceKo": "책을 볼 때 ＿＿＿을 써요.",
       "answer": "안경",
-      "fullKo": "저는 안경을 써요.",
-      "de": "Ich trage eine Brille.",
-      "en": "I wear glasses.",
+      "fullKo": "책을 볼 때 안경을 써요.",
+      "de": "Beim Lesen trage ich eine Brille.",
+      "en": "I wear glasses when I read.",
       "distractors": [
         "계란",
         "고향",
@@ -29824,7 +29824,7 @@
       "sentenceKo": "오늘 ＿＿＿를 썼어요.",
       "answer": "모자",
       "fullKo": "오늘 모자를 썼어요.",
-      "de": "Heute habe ich eine Mütze getragen.",
+      "de": "Heute hatte ich einen Hut auf.",
       "en": "Today I wore a hat.",
       "distractors": [
         "읽다",
@@ -30025,11 +30025,11 @@
     {
       "id": "cloze_a1_0441",
       "level": "a1",
-      "sentenceKo": "저는 친구를 ＿＿＿.",
+      "sentenceKo": "오늘 친구를 ＿＿＿.",
       "answer": "도와요",
-      "fullKo": "저는 친구를 도와요.",
-      "de": "Ich helfe meinem Freund.",
-      "en": "I help my friend.",
+      "fullKo": "오늘 친구를 도와요.",
+      "de": "Heute helfe ich meinem Freund.",
+      "en": "I'm helping my friend today.",
       "distractors": [
         "마셔요",
         "써요",
@@ -30059,9 +30059,9 @@
     {
       "id": "cloze_a1_0443",
       "level": "a1",
-      "sentenceKo": "저는 책을 ＿＿＿ 있어요.",
+      "sentenceKo": "책을 ＿＿＿ 있어요.",
       "answer": "가지고",
-      "fullKo": "저는 책을 가지고 있어요.",
+      "fullKo": "책을 가지고 있어요.",
       "de": "Ich habe ein Buch dabei.",
       "en": "I have a book with me.",
       "distractors": [
@@ -30093,9 +30093,9 @@
     {
       "id": "cloze_a1_0445",
       "level": "a1",
-      "sentenceKo": "저는 매일 학교에 ＿＿＿.",
+      "sentenceKo": "매일 학교에 ＿＿＿.",
       "answer": "다녀요",
-      "fullKo": "저는 매일 학교에 다녀요.",
+      "fullKo": "매일 학교에 다녀요.",
       "de": "Ich gehe jeden Tag zur Schule.",
       "en": "I go to school every day.",
       "distractors": [
@@ -30110,11 +30110,11 @@
     {
       "id": "cloze_a1_0446",
       "level": "a1",
-      "sentenceKo": "저는 이 옷을 ＿＿＿.",
+      "sentenceKo": "이 옷을 ＿＿＿.",
       "answer": "골랐어요",
-      "fullKo": "저는 이 옷을 골랐어요.",
-      "de": "Ich habe diese Kleidung ausgewählt.",
-      "en": "I chose these clothes.",
+      "fullKo": "이 옷을 골랐어요.",
+      "de": "Ich habe mir diese Sachen ausgesucht.",
+      "en": "I picked out these clothes.",
       "distractors": [
         "마셨어요",
         "읽었어요",
@@ -30127,11 +30127,11 @@
     {
       "id": "cloze_a1_0447",
       "level": "a1",
-      "sentenceKo": "저는 친구한테 책을 ＿＿＿.",
+      "sentenceKo": "친구한테 책을 ＿＿＿.",
       "answer": "빌려요",
-      "fullKo": "저는 친구한테 책을 빌려요.",
-      "de": "Ich leihe mir ein Buch von meinem Freund.",
-      "en": "I borrow a book from my friend.",
+      "fullKo": "친구한테 책을 빌려요.",
+      "de": "Ich leihe mir ein Buch vom Freund.",
+      "en": "I borrow a book from a friend.",
       "distractors": [
         "마셔요",
         "입어요",
@@ -30195,11 +30195,11 @@
     {
       "id": "cloze_a1_0451",
       "level": "a1",
-      "sentenceKo": "오늘 우리 학교에 학생이 ＿＿＿ 명 왔어요.",
+      "sentenceKo": "학생이 ＿＿＿ 명 왔어요.",
       "answer": "사십",
-      "fullKo": "오늘 우리 학교에 학생이 사십 명 왔어요.",
-      "de": "Heute sind vierzig Schüler in unsere Schule gekommen.",
-      "en": "Forty students came to our school today.",
+      "fullKo": "학생이 사십 명 왔어요.",
+      "de": "Vierzig Schüler sind gekommen.",
+      "en": "Forty students came.",
       "distractors": [
         "오빠",
         "한국",
@@ -30212,11 +30212,11 @@
     {
       "id": "cloze_a1_0452",
       "level": "a1",
-      "sentenceKo": "이 학교에 선생님이 ＿＿＿ 명 있어요.",
+      "sentenceKo": "학교에 선생님이 ＿＿＿ 명 있어요.",
       "answer": "오십",
-      "fullKo": "이 학교에 선생님이 오십 명 있어요.",
-      "de": "An dieser Schule gibt es fünfzig Lehrkräfte.",
-      "en": "There are fifty teachers at this school.",
+      "fullKo": "학교에 선생님이 오십 명 있어요.",
+      "de": "In der Schule gibt es fünfzig Lehrer.",
+      "en": "There are fifty teachers at the school.",
       "distractors": [
         "장모님",
         "설거지",
@@ -30229,11 +30229,11 @@
     {
       "id": "cloze_a1_0453",
       "level": "a1",
-      "sentenceKo": "제 방은 ＿＿＿ 층에 있어요.",
+      "sentenceKo": "한 시간은 ＿＿＿ 분이에요.",
       "answer": "육십",
-      "fullKo": "제 방은 육십 층에 있어요.",
-      "de": "Mein Zimmer ist im sechzigsten Stock.",
-      "en": "My room is on the sixtieth floor.",
+      "fullKo": "한 시간은 육십 분이에요.",
+      "de": "Eine Stunde hat sechzig Minuten.",
+      "en": "An hour has sixty minutes.",
       "distractors": [
         "가게",
         "신발",
@@ -30297,11 +30297,11 @@
     {
       "id": "cloze_a1_0457",
       "level": "a1",
-      "sentenceKo": "마야 씨, 이 ＿＿＿ 정말 재미있어요. 같이 할까요?",
+      "sentenceKo": "이 ＿＿＿ 같이 할까요?",
       "answer": "게임",
-      "fullKo": "마야 씨, 이 게임 정말 재미있어요. 같이 할까요?",
-      "de": "Maya, dieses Spiel ist wirklich lustig. Spielen wir zusammen?",
-      "en": "Maya, this game is really fun. Shall we play together?",
+      "fullKo": "이 게임 같이 할까요?",
+      "de": "Sollen wir dieses Spiel zusammen spielen?",
+      "en": "Want to play this game together?",
       "distractors": [
         "일월",
         "이월",
@@ -30382,11 +30382,11 @@
     {
       "id": "cloze_a1_0462",
       "level": "a1",
-      "sentenceKo": "안녕하세요! 저는 마야예요. ＿＿＿에서 왔어요.",
+      "sentenceKo": "마야 씨는 ＿＿＿에서 왔어요.",
       "answer": "미국",
-      "fullKo": "안녕하세요! 저는 마야예요. 미국에서 왔어요.",
-      "de": "Hallo! Ich bin Maya. Ich komme aus den USA.",
-      "en": "Hello! I'm Maya. I'm from the USA.",
+      "fullKo": "마야 씨는 미국에서 왔어요.",
+      "de": "Maya kommt aus den USA.",
+      "en": "Maya is from the USA.",
       "distractors": [
         "농구",
         "테니스",
@@ -30467,11 +30467,11 @@
     {
       "id": "cloze_a1_0467",
       "level": "a1",
-      "sentenceKo": "음... 제 생일이 ＿＿＿이에요.",
+      "sentenceKo": "＿＿＿은 날씨가 좋아요.",
       "answer": "오월",
-      "fullKo": "음... 제 생일이 오월이에요.",
-      "de": "Ähm... mein Geburtstag ist im Mai.",
-      "en": "Um... my birthday is in May.",
+      "fullKo": "오월은 날씨가 좋아요.",
+      "de": "Im Mai ist das Wetter schön.",
+      "en": "The weather is nice in May.",
       "distractors": [
         "감",
         "책상",
@@ -30487,8 +30487,8 @@
       "sentenceKo": "＿＿＿에 할머니 댁에 가요.",
       "answer": "유월",
       "fullKo": "유월에 할머니 댁에 가요.",
-      "de": "Im Juni besuche ich meine Großmutter.",
-      "en": "I visit my grandmother's place in June.",
+      "de": "Im Juni fahre ich zu meiner Oma.",
+      "en": "I'm going to my grandma's house in June.",
       "distractors": [
         "구경",
         "탁구",
@@ -30521,8 +30521,8 @@
       "sentenceKo": "＿＿＿에 여행을 가요.",
       "answer": "팔월",
       "fullKo": "팔월에 여행을 가요.",
-      "de": "Im August reise ich.",
-      "en": "I am travelling in August.",
+      "de": "Im August verreise ich.",
+      "en": "I'm traveling in August.",
       "distractors": [
         "김치찌개",
         "된장찌개",
@@ -30640,7 +30640,7 @@
       "sentenceKo": "＿＿＿에 친구가 있어요.",
       "answer": "영국",
       "fullKo": "영국에 친구가 있어요.",
-      "de": "Ich habe einen Freund im Vereinigten Königreich.",
+      "de": "Ich habe einen Freund in England.",
       "en": "I have a friend in the UK.",
       "distractors": [
         "등산",
@@ -30810,7 +30810,7 @@
       "sentenceKo": "저는 ＿＿＿를 잘해요.",
       "answer": "축구",
       "fullKo": "저는 축구를 잘해요.",
-      "de": "Ich bin gut im Fußball.",
+      "de": "Ich spiele gut Fußball.",
       "en": "I'm good at soccer.",
       "distractors": [
         "할아버지",
@@ -30858,11 +30858,11 @@
     {
       "id": "cloze_a1_0490",
       "level": "a1",
-      "sentenceKo": "마야 씨, 저는 ＿＿＿를 못하지만 괜찮아요.",
+      "sentenceKo": "＿＿＿를 잘 못해요.",
       "answer": "테니스",
-      "fullKo": "마야 씨, 저는 테니스를 못하지만 괜찮아요.",
-      "de": "Maya, ich kann nicht gut Tennis spielen, aber das ist okay.",
-      "en": "Maya, I'm not good at tennis, but that's okay.",
+      "fullKo": "테니스를 잘 못해요.",
+      "de": "Ich spiele nicht gut Tennis.",
+      "en": "I'm not good at tennis.",
       "distractors": [
         "축구",
         "야구",
@@ -30943,11 +30943,11 @@
     {
       "id": "cloze_a1_0495",
       "level": "a1",
-      "sentenceKo": "레나 씨, 우리 같이 ＿＿＿ 출까요?",
+      "sentenceKo": "같이 ＿＿＿ 출까요?",
       "answer": "춤을",
-      "fullKo": "레나 씨, 우리 같이 춤을 출까요?",
-      "de": "Lena, sollen wir zusammen tanzen?",
-      "en": "Lena, shall we dance together?",
+      "fullKo": "같이 춤을 출까요?",
+      "de": "Sollen wir zusammen tanzen?",
+      "en": "Shall we dance together?",
       "distractors": [
         "이월을",
         "삼월을",
@@ -30977,11 +30977,11 @@
     {
       "id": "cloze_a1_0497",
       "level": "a1",
-      "sentenceKo": "이번 주말에 ＿＿＿ 가요.",
+      "sentenceKo": "같이 서울 ＿＿＿ 갈까요?",
       "answer": "구경",
-      "fullKo": "이번 주말에 구경 가요.",
-      "de": "Lass uns dieses Wochenende bummeln gehen.",
-      "en": "Let's go sightseeing this weekend.",
+      "fullKo": "같이 서울 구경 갈까요?",
+      "de": "Sollen wir zusammen Seoul besichtigen?",
+      "en": "Shall we go sightseeing in Seoul together?",
       "distractors": [
         "등산",
         "산책",
@@ -31150,7 +31150,7 @@
       "sentenceKo": "＿＿＿ 좀 주세요.",
       "answer": "포도",
       "fullKo": "포도 좀 주세요.",
-      "de": "Etwas Trauben, bitte.",
+      "de": "Ein paar Trauben, bitte.",
       "en": "Some grapes, please.",
       "distractors": [
         "삼월",
@@ -31283,11 +31283,11 @@
     {
       "id": "cloze_a1_0515",
       "level": "a1",
-      "sentenceKo": "다니엘 씨, ＿＿＿ 같이 구경 갈까요?",
+      "sentenceKo": "＿＿＿ 같이 구경 갈까요?",
       "answer": "남대문",
-      "fullKo": "다니엘 씨, 남대문 같이 구경 갈까요?",
-      "de": "Daniel, sollen wir uns zusammen Namdaemun ansehen?",
-      "en": "Daniel, shall we go see Namdaemun together?",
+      "fullKo": "남대문 같이 구경 갈까요?",
+      "de": "Sollen wir uns zusammen Namdaemun ansehen?",
+      "en": "Shall we go see Namdaemun together?",
       "distractors": [
         "십일월",
         "십이월",
@@ -31541,8 +31541,8 @@
       "sentenceKo": "저는 이 ＿＿＿를 입었어요.",
       "answer": "티셔츠",
       "fullKo": "저는 이 티셔츠를 입었어요.",
-      "de": "Ich habe dieses T-Shirt getragen.",
-      "en": "I wore this T-shirt.",
+      "de": "Ich habe dieses T-Shirt an.",
+      "en": "I'm wearing this T-shirt.",
       "distractors": [
         "여행사",
         "근처",
@@ -31593,7 +31593,7 @@
       "answer": "잔으로",
       "fullKo": "이 잔으로 물을 마셔요.",
       "de": "Ich trinke Wasser aus diesem Glas.",
-      "en": "I drink water from this cup.",
+      "en": "I drink water from this glass.",
       "distractors": [
         "대사관으로",
         "건물로",
@@ -31708,11 +31708,11 @@
     {
       "id": "cloze_a1_0540",
       "level": "a1",
-      "sentenceKo": "이 ＿＿＿에 몇 명이 살아요?",
+      "sentenceKo": "친구는 ＿＿＿에 살아요.",
       "answer": "아파트",
-      "fullKo": "이 아파트에 몇 명이 살아요?",
-      "de": "Wie viele Leute wohnen in dieser Wohnung?",
-      "en": "How many people live in this apartment?",
+      "fullKo": "친구는 아파트에 살아요.",
+      "de": "Mein Freund wohnt in einer Wohnung.",
+      "en": "My friend lives in an apartment.",
       "distractors": [
         "티셔츠",
         "바지",
@@ -31847,8 +31847,8 @@
       "sentenceKo": "은행이 ＿＿＿에 있어요.",
       "answer": "건너편",
       "fullKo": "은행이 건너편에 있어요.",
-      "de": "Die Bank ist auf der gegenüberliegenden Seite.",
-      "en": "The bank is on the opposite side.",
+      "de": "Die Bank ist gegenüber.",
+      "en": "The bank is across the street.",
       "distractors": [
         "실례",
         "미안",
@@ -31980,10 +31980,10 @@
     {
       "id": "cloze_a1_0556",
       "level": "a1",
-      "sentenceKo": "정말 ＿＿＿에 바빴어요.",
+      "sentenceKo": "＿＿＿에 정말 바빴어요.",
       "answer": "지난달",
-      "fullKo": "정말 지난달에 바빴어요.",
-      "de": "Ich war letzten Monat wirklich beschäftigt.",
+      "fullKo": "지난달에 정말 바빴어요.",
+      "de": "Letzten Monat war ich wirklich beschäftigt.",
       "en": "I was really busy last month.",
       "distractors": [
         "대답",
@@ -31997,11 +31997,11 @@
     {
       "id": "cloze_a1_0557",
       "level": "a1",
-      "sentenceKo": "선생님, ＿＿＿에 아팠어요.",
+      "sentenceKo": "＿＿＿에 많이 아팠어요.",
       "answer": "지난주",
-      "fullKo": "선생님, 지난주에 아팠어요.",
-      "de": "Entschuldigen Sie, ich war letzte Woche krank.",
-      "en": "Teacher, I was sick last week.",
+      "fullKo": "지난주에 많이 아팠어요.",
+      "de": "Letzte Woche war ich ziemlich krank.",
+      "en": "I was pretty sick last week.",
       "distractors": [
         "설명",
         "가방",
@@ -32051,8 +32051,8 @@
       "sentenceKo": "오늘 ＿＿＿ 정말 피곤해요.",
       "answer": "하루",
       "fullKo": "오늘 하루 정말 피곤해요.",
-      "de": "Ich bin heute wirklich müde.",
-      "en": "I am really tired today.",
+      "de": "Ich bin heute den ganzen Tag wirklich müde.",
+      "en": "I've been really tired all day today.",
       "distractors": [
         "바지",
         "운동화",
@@ -32068,7 +32068,7 @@
       "sentenceKo": "잠시 ＿＿＿ 만나요.",
       "answer": "후에",
       "fullKo": "잠시 후에 만나요.",
-      "de": "Wir sehen uns in einem Moment.",
+      "de": "Wir sehen uns gleich.",
       "en": "See you in a moment.",
       "distractors": [
         "잔에",
@@ -32133,9 +32133,9 @@
     {
       "id": "cloze_a1_0565",
       "level": "a1",
-      "sentenceKo": "＿＿＿ 밑에 앉아요.",
+      "sentenceKo": "＿＿＿ 아래에 앉아요.",
       "answer": "나무",
-      "fullKo": "나무 밑에 앉아요.",
+      "fullKo": "나무 아래에 앉아요.",
       "de": "Ich setze mich unter den Baum.",
       "en": "I sit under the tree.",
       "distractors": [
@@ -32150,11 +32150,11 @@
     {
       "id": "cloze_a1_0566",
       "level": "a1",
-      "sentenceKo": "저는 주말에 ＿＿＿ 올라가요.",
+      "sentenceKo": "주말에 ＿＿＿ 올라가요.",
       "answer": "산에",
-      "fullKo": "저는 주말에 산에 올라가요.",
-      "de": "Ich steige am Wochenende auf den Berg.",
-      "en": "I climb the mountain on weekends.",
+      "fullKo": "주말에 산에 올라가요.",
+      "de": "Am Wochenende gehe ich in die Berge.",
+      "en": "On weekends I hike up a mountain.",
       "distractors": [
         "동안에",
         "학생증에",
@@ -32167,11 +32167,11 @@
     {
       "id": "cloze_a1_0567",
       "level": "a1",
-      "sentenceKo": "저는 ＿＿＿에서 수영해요.",
+      "sentenceKo": "여름에 ＿＿＿에서 수영해요.",
       "answer": "바다",
-      "fullKo": "저는 바다에서 수영해요.",
-      "de": "Ich schwimme im Meer.",
-      "en": "I swim in the sea.",
+      "fullKo": "여름에 바다에서 수영해요.",
+      "de": "Im Sommer schwimme ich im Meer.",
+      "en": "In summer, I swim in the sea.",
       "distractors": [
         "오후",
         "이번",
@@ -32235,11 +32235,11 @@
     {
       "id": "cloze_a1_0571",
       "level": "a1",
-      "sentenceKo": "저 ＿＿＿는 학생이에요.",
+      "sentenceKo": "＿＿＿가 공원에 있어요.",
       "answer": "아이",
-      "fullKo": "저 아이는 학생이에요.",
-      "de": "Dieses Kind ist ein Schüler.",
-      "en": "That child is a student.",
+      "fullKo": "아이가 공원에 있어요.",
+      "de": "Das Kind ist im Park.",
+      "en": "The child is in the park.",
       "distractors": [
         "지난주",
         "지난해",
@@ -32306,8 +32306,8 @@
       "sentenceKo": "오늘 ＿＿＿이 아파요.",
       "answer": "마음",
       "fullKo": "오늘 마음이 아파요.",
-      "de": "Mein Herz tut heute weh.",
-      "en": "My heart aches today.",
+      "de": "Mir ist heute schwer ums Herz.",
+      "en": "My heart is heavy today.",
       "distractors": [
         "건물",
         "건너편",
@@ -32320,11 +32320,11 @@
     {
       "id": "cloze_a1_0576",
       "level": "a1",
-      "sentenceKo": "저는 수진 씨를 ＿＿＿해요.",
+      "sentenceKo": "우리 가족을 정말 ＿＿＿해요.",
       "answer": "사랑",
-      "fullKo": "저는 수진 씨를 사랑해요.",
-      "de": "Ich liebe Sujin.",
-      "en": "I love Sujin.",
+      "fullKo": "우리 가족을 정말 사랑해요.",
+      "de": "Ich liebe meine Familie wirklich.",
+      "en": "I really love my family.",
       "distractors": [
         "층",
         "지난달",
@@ -32337,9 +32337,9 @@
     {
       "id": "cloze_a1_0577",
       "level": "a1",
-      "sentenceKo": "저는 오늘 정말 ＿＿＿해요.",
+      "sentenceKo": "오늘 정말 ＿＿＿해요.",
       "answer": "피곤",
-      "fullKo": "저는 오늘 정말 피곤해요.",
+      "fullKo": "오늘 정말 피곤해요.",
       "de": "Ich bin heute wirklich müde.",
       "en": "I'm really tired today.",
       "distractors": [
@@ -32391,7 +32391,7 @@
       "sentenceKo": "선생님이 정말 ＿＿＿해요.",
       "answer": "친절",
       "fullKo": "선생님이 정말 친절해요.",
-      "de": "Die Lehrkraft ist wirklich freundlich.",
+      "de": "Die Lehrerin ist wirklich freundlich.",
       "en": "The teacher is really kind.",
       "distractors": [
         "바다",
@@ -32728,15 +32728,15 @@
     {
       "id": "cloze_a1_0600",
       "level": "a1",
-      "sentenceKo": "오늘 친구한테 ＿＿＿해요.",
+      "sentenceKo": "저기요, ＿＿＿이 있어요.",
       "answer": "부탁",
-      "fullKo": "오늘 친구한테 부탁해요.",
-      "de": "Ich bitte heute einen Freund um einen Gefallen.",
-      "en": "I ask a friend for a favor today.",
+      "fullKo": "저기요, 부탁이 있어요.",
+      "de": "Entschuldigung, ich hätte eine Bitte.",
+      "en": "Excuse me, I have a favor to ask.",
       "distractors": [
         "월",
-        "잠시",
-        "주"
+        "명",
+        "번"
       ],
       "topic": "Höflichkeit",
       "sourceVocabId": "vocab_a1_0666",
@@ -32782,8 +32782,8 @@
       "sentenceKo": "동생이 한국 ＿＿＿ 봐요.",
       "answer": "드라마를",
       "fullKo": "동생이 한국 드라마를 봐요.",
-      "de": "Mein Geschwister schaut koreanische Dramen.",
-      "en": "My younger sibling watches Korean dramas.",
+      "de": "Meine kleine Schwester schaut koreanische Serien.",
+      "en": "My little sister watches Korean dramas.",
       "distractors": [
         "부탁을",
         "태권도를",
@@ -32799,8 +32799,8 @@
       "sentenceKo": "수진 씨, ＿＿＿ 보러 갈까요?",
       "answer": "연극",
       "fullKo": "수진 씨, 연극 보러 갈까요?",
-      "de": "Sujin, sollen wir ein Theaterstück ansehen gehen?",
-      "en": "Sujin, shall we go watch a play?",
+      "de": "Sujin, wollen wir uns ein Theaterstück ansehen?",
+      "en": "Sujin, want to go see a play?",
       "distractors": [
         "초대",
         "운동",
@@ -32816,8 +32816,8 @@
       "sentenceKo": "저분은 ＿＿＿.",
       "answer": "영화배우예요",
       "fullKo": "저분은 영화배우예요.",
-      "de": "Diese Person spielt in Filmen.",
-      "en": "That person is a film actor.",
+      "de": "Er ist Filmschauspieler.",
+      "en": "He is a movie actor.",
       "distractors": [
         "간호사예요",
         "요리사예요",
@@ -32851,7 +32851,7 @@
       "answer": "태권도를",
       "fullKo": "태권도를 배워요.",
       "de": "Ich lerne Taekwondo.",
-      "en": "I learn taekwondo.",
+      "en": "I'm learning taekwondo.",
       "distractors": [
         "프로그램을",
         "키를",
@@ -33054,8 +33054,8 @@
       "sentenceKo": "동생은 ＿＿＿ 커요.",
       "answer": "키가",
       "fullKo": "동생은 키가 커요.",
-      "de": "Mein jüngeres Geschwister ist groß.",
-      "en": "My younger sibling is tall.",
+      "de": "Mein kleiner Bruder ist groß.",
+      "en": "My younger brother is tall.",
       "distractors": [
         "시작이",
         "이야기가",
@@ -33105,8 +33105,8 @@
       "sentenceKo": "더워요. ＿＿＿ 마실까요?",
       "answer": "음료수",
       "fullKo": "더워요. 음료수 마실까요?",
-      "de": "Es ist heiß. Sollen wir ein Getränk trinken?",
-      "en": "It's hot. Shall we drink something?",
+      "de": "Sollen wir etwas trinken?",
+      "en": "Shall we have something to drink?",
       "distractors": [
         "시작",
         "이야기",
@@ -33119,11 +33119,11 @@
     {
       "id": "cloze_a1_0623",
       "level": "a1",
-      "sentenceKo": "종업원이 ＿＿＿ 줘요.",
-      "answer": "메뉴를",
-      "fullKo": "종업원이 메뉴를 줘요.",
-      "de": "Die Bedienung gibt die Speisekarte.",
-      "en": "The waiter gives the menu.",
+      "sentenceKo": "＿＿＿ 좀 주세요.",
+      "answer": "메뉴",
+      "fullKo": "메뉴 좀 주세요.",
+      "de": "Die Speisekarte, bitte.",
+      "en": "The menu, please.",
       "distractors": [
         "쇼핑을",
         "샤워를",
@@ -33258,7 +33258,7 @@
       "sentenceKo": "직원이 길을 ＿＿＿해요.",
       "answer": "안내",
       "fullKo": "직원이 길을 안내해요.",
-      "de": "Ein Mitglied des Personals weist den Weg.",
+      "de": "Ein Mitarbeiter zeigt den Weg.",
       "en": "A staff member shows the way.",
       "distractors": [
         "그림",
@@ -33275,7 +33275,7 @@
       "sentenceKo": "＿＿＿ 카드가 없어요.",
       "answer": "교통",
       "fullKo": "교통 카드가 없어요.",
-      "de": "Ich habe keine Verkehrskarte.",
+      "de": "Ich habe keine Nahverkehrskarte.",
       "en": "I don't have a transit card.",
       "distractors": [
         "달",
@@ -33360,8 +33360,8 @@
       "sentenceKo": "이＿＿＿ 사람이 많아요.",
       "answer": "곳에",
       "fullKo": "이곳에 사람이 많아요.",
-      "de": "An diesem Ort sind viele Leute.",
-      "en": "There are many people at this place.",
+      "de": "Hier sind viele Leute.",
+      "en": "There are a lot of people here.",
       "distractors": [
         "병원에",
         "학교에",
@@ -33394,8 +33394,8 @@
       "sentenceKo": "제 ＿＿＿ 아홉 살이에요.",
       "answer": "동생은",
       "fullKo": "제 동생은 아홉 살이에요.",
-      "de": "Mein jüngeres Geschwister ist neun Jahre alt.",
-      "en": "My younger sibling is nine years old.",
+      "de": "Mein kleiner Bruder ist neun Jahre alt.",
+      "en": "My little brother is nine years old.",
       "distractors": [
         "형은",
         "삼촌은",
@@ -33445,8 +33445,8 @@
       "sentenceKo": "동생한테 ＿＿＿ 줘요.",
       "answer": "선물을",
       "fullKo": "동생한테 선물을 줘요.",
-      "de": "Ich gebe meinem Geschwister ein Geschenk.",
-      "en": "I give my sibling a gift.",
+      "de": "Ich schenke meinem kleinen Bruder etwas.",
+      "en": "I give my little brother a gift.",
       "distractors": [
         "준비를",
         "생활을",
@@ -33527,9 +33527,9 @@
     {
       "id": "cloze_a1_0647",
       "level": "a1",
-      "sentenceKo": "여기 ＿＿＿ 앉아요.",
+      "sentenceKo": "여기 ＿＿＿ 앉으세요.",
       "answer": "잠시",
-      "fullKo": "여기 잠시 앉아요.",
+      "fullKo": "여기 잠시 앉으세요.",
       "de": "Setzen Sie sich hier für einen Moment.",
       "en": "Sit here for a moment.",
       "distractors": [
@@ -33561,9 +33561,9 @@
     {
       "id": "cloze_a1_0649",
       "level": "a1",
-      "sentenceKo": "저는 방에 그림을 ＿＿＿.",
+      "sentenceKo": "방에 그림을 ＿＿＿.",
       "answer": "걸어요",
-      "fullKo": "저는 방에 그림을 걸어요.",
+      "fullKo": "방에 그림을 걸어요.",
       "de": "Ich hänge ein Bild im Zimmer auf.",
       "en": "I hang a picture in the room.",
       "distractors": [
@@ -33578,11 +33578,11 @@
     {
       "id": "cloze_a1_0650",
       "level": "a1",
-      "sentenceKo": "저는 그림을 ＿＿＿.",
+      "sentenceKo": "공원에서 그림을 ＿＿＿.",
       "answer": "그려요",
-      "fullKo": "저는 그림을 그려요.",
-      "de": "Ich zeichne ein Bild.",
-      "en": "I draw a picture.",
+      "fullKo": "공원에서 그림을 그려요.",
+      "de": "Ich male im Park.",
+      "en": "I draw pictures in the park.",
       "distractors": [
         "꺼요",
         "닦아요",
@@ -33595,9 +33595,9 @@
     {
       "id": "cloze_a1_0651",
       "level": "a1",
-      "sentenceKo": "저는 어제 열이 ＿＿＿.",
+      "sentenceKo": "어제 열이 ＿＿＿.",
       "answer": "났어요",
-      "fullKo": "저는 어제 열이 났어요.",
+      "fullKo": "어제 열이 났어요.",
       "de": "Ich hatte gestern Fieber.",
       "en": "I had a fever yesterday.",
       "distractors": [
@@ -33612,10 +33612,10 @@
     {
       "id": "cloze_a1_0652",
       "level": "a1",
-      "sentenceKo": "저는 가방에 책을 ＿＿＿.",
+      "sentenceKo": "가방에 책을 ＿＿＿.",
       "answer": "넣어요",
-      "fullKo": "저는 가방에 책을 넣어요.",
-      "de": "Ich stecke ein Buch in die Tasche.",
+      "fullKo": "가방에 책을 넣어요.",
+      "de": "Ich packe ein Buch in die Tasche.",
       "en": "I put a book in my bag.",
       "distractors": [
         "걸어요",
@@ -33632,8 +33632,8 @@
       "sentenceKo": "크리스티안 씨, 우리 같이 ＿＿＿?",
       "answer": "놀까요",
       "fullKo": "크리스티안 씨, 우리 같이 놀까요?",
-      "de": "Christian, sollen wir zusammen spielen?",
-      "en": "Christian, shall we play together?",
+      "de": "Christian, wollen wir zusammen was machen?",
+      "en": "Christian, want to hang out?",
       "distractors": [
         "가다",
         "보다",
@@ -33663,11 +33663,11 @@
     {
       "id": "cloze_a1_0655",
       "level": "a1",
-      "sentenceKo": "저는 가방을 ＿＿＿.",
+      "sentenceKo": "무거운 가방을 ＿＿＿.",
       "answer": "들어요",
-      "fullKo": "저는 가방을 들어요.",
-      "de": "Ich halte die Tasche.",
-      "en": "I hold the bag.",
+      "fullKo": "무거운 가방을 들어요.",
+      "de": "Ich trage eine schwere Tasche.",
+      "en": "I'm carrying a heavy bag.",
       "distractors": [
         "도와요",
         "마셔요",
@@ -33697,11 +33697,11 @@
     {
       "id": "cloze_a1_0657",
       "level": "a1",
-      "sentenceKo": "저는 커피를 ＿＿＿.",
+      "sentenceKo": "카페에서 커피를 ＿＿＿.",
       "answer": "시켜요",
-      "fullKo": "저는 커피를 시켜요.",
-      "de": "Ich bestelle einen Kaffee.",
-      "en": "I order a coffee.",
+      "fullKo": "카페에서 커피를 시켜요.",
+      "de": "Im Café bestelle ich einen Kaffee.",
+      "en": "I order a coffee at the café.",
       "distractors": [
         "나눠요",
         "밀어요",
@@ -33714,11 +33714,11 @@
     {
       "id": "cloze_a1_0658",
       "level": "a1",
-      "sentenceKo": "저는 사진을 ＿＿＿.",
+      "sentenceKo": "친구 사진을 ＿＿＿.",
       "answer": "찍어요",
-      "fullKo": "저는 사진을 찍어요.",
-      "de": "Ich mache ein Foto.",
-      "en": "I take a photo.",
+      "fullKo": "친구 사진을 찍어요.",
+      "de": "Ich mache ein Foto von meinem Freund.",
+      "en": "I take a photo of my friend.",
       "distractors": [
         "벗어요",
         "서요",
@@ -33748,11 +33748,11 @@
     {
       "id": "cloze_a1_0660",
       "level": "a1",
-      "sentenceKo": "저는 테니스를 ＿＿＿.",
+      "sentenceKo": "주말에 테니스를 ＿＿＿.",
       "answer": "쳐요",
-      "fullKo": "저는 테니스를 쳐요.",
-      "de": "Ich spiele Tennis.",
-      "en": "I play tennis.",
+      "fullKo": "주말에 테니스를 쳐요.",
+      "de": "Am Wochenende spiele ich Tennis.",
+      "en": "I play tennis on weekends.",
       "distractors": [
         "만들어요",
         "심어요",
@@ -33765,11 +33765,11 @@
     {
       "id": "cloze_a1_0661",
       "level": "a1",
-      "sentenceKo": "저는 어제 시장에 ＿＿＿.",
+      "sentenceKo": "어제 시장에 ＿＿＿.",
       "answer": "다녀왔어요",
-      "fullKo": "저는 어제 시장에 다녀왔어요.",
-      "de": "Ich war gestern auf dem Markt und bin danach zurückgekommen.",
-      "en": "I went to the market and came back yesterday.",
+      "fullKo": "어제 시장에 다녀왔어요.",
+      "de": "Ich war gestern auf dem Markt.",
+      "en": "I went to the market yesterday.",
       "distractors": [
         "도왔어요",
         "마셨어요",
@@ -33782,11 +33782,11 @@
     {
       "id": "cloze_a1_0662",
       "level": "a1",
-      "sentenceKo": "저는 집에 ＿＿＿.",
+      "sentenceKo": "이제 집에 ＿＿＿.",
       "answer": "돌아가요",
-      "fullKo": "저는 집에 돌아가요.",
-      "de": "Ich gehe nach Hause zurück.",
-      "en": "I go back home.",
+      "fullKo": "이제 집에 돌아가요.",
+      "de": "Jetzt gehe ich nach Hause.",
+      "en": "I'm going back home now.",
       "distractors": [
         "사요",
         "써요",
@@ -33802,8 +33802,8 @@
       "sentenceKo": "아버지가 일찍 ＿＿＿.",
       "answer": "돌아오세요",
       "fullKo": "아버지가 일찍 돌아오세요.",
-      "de": "Vater kommt früh zurück.",
-      "en": "Father comes back early.",
+      "de": "Mein Vater kommt früh zurück.",
+      "en": "My father comes back early.",
       "distractors": [
         "닫으세요",
         "받으세요",
@@ -33955,8 +33955,8 @@
       "sentenceKo": "할아버지는 담배를 ＿＿＿.",
       "answer": "피우지 않아요",
       "fullKo": "할아버지는 담배를 피우지 않아요.",
-      "de": "Großvater raucht nicht.",
-      "en": "Grandfather doesn't smoke.",
+      "de": "Mein Großvater raucht nicht.",
+      "en": "My grandfather doesn't smoke.",
       "distractors": [
         "가지 않아요",
         "걷지 않아요",
@@ -33972,7 +33972,7 @@
       "sentenceKo": "크리스티안 씨는 한국어를 ＿＿＿.",
       "answer": "잘 못해요",
       "fullKo": "크리스티안 씨는 한국어를 잘 못해요.",
-      "de": "Christian kann noch nicht gut Koreanisch.",
+      "de": "Christian kann nicht gut Koreanisch.",
       "en": "Christian isn't very good at Korean.",
       "distractors": [
         "잘 사요",
@@ -33986,9 +33986,9 @@
     {
       "id": "cloze_a1_0674",
       "level": "a1",
-      "sentenceKo": "저는 친구한테 시간을 ＿＿＿.",
+      "sentenceKo": "친구한테 시간을 ＿＿＿.",
       "answer": "알려요",
-      "fullKo": "저는 친구한테 시간을 알려요.",
+      "fullKo": "친구한테 시간을 알려요.",
       "de": "Ich sage meinem Freund die Uhrzeit.",
       "en": "I tell my friend the time.",
       "distractors": [
@@ -34108,8 +34108,8 @@
       "sentenceKo": "＿＿＿. 저도 그렇게 생각해요.",
       "answer": "그래요",
       "fullKo": "그래요. 저도 그렇게 생각해요.",
-      "de": "Das denke ich auch.",
-      "en": "I think so too.",
+      "de": "Stimmt. Das denke ich auch.",
+      "en": "Right. I think so too.",
       "distractors": [
         "짜요",
         "무거워요",
@@ -34193,8 +34193,8 @@
       "sentenceKo": "제 생각은 ＿＿＿.",
       "answer": "달라요",
       "fullKo": "제 생각은 달라요.",
-      "de": "Meine Meinung ist anders.",
-      "en": "My opinion is different.",
+      "de": "Ich sehe das anders.",
+      "en": "I see it differently.",
       "distractors": [
         "싸요",
         "얇아요",
@@ -34224,11 +34224,11 @@
     {
       "id": "cloze_a1_0688",
       "level": "a1",
-      "sentenceKo": "이 물이 정말 ＿＿＿.",
+      "sentenceKo": "오늘은 하늘이 ＿＿＿.",
       "answer": "맑아요",
-      "fullKo": "이 물이 정말 맑아요.",
-      "de": "Dieses Wasser ist wirklich klar.",
-      "en": "This water is really clear.",
+      "fullKo": "오늘은 하늘이 맑아요.",
+      "de": "Heute ist der Himmel klar.",
+      "en": "The sky is clear today.",
       "distractors": [
         "밝아요",
         "좁아요",
@@ -34278,8 +34278,8 @@
       "sentenceKo": "이 물이 ＿＿＿.",
       "answer": "시원해요",
       "fullKo": "이 물이 시원해요.",
-      "de": "Dieses Wasser ist erfrischend.",
-      "en": "This water is refreshing.",
+      "de": "Dieses Wasser ist schön kühl.",
+      "en": "This water is nice and cold.",
       "distractors": [
         "커요",
         "피곤해요",
@@ -34296,7 +34296,7 @@
       "answer": "싫어요",
       "fullKo": "저는 비가 싫어요.",
       "de": "Ich mag Regen nicht.",
-      "en": "I dislike rain.",
+      "en": "I don't like the rain.",
       "distractors": [
         "커요",
         "많아요",
@@ -34312,8 +34312,8 @@
       "sentenceKo": "저는 학생이 ＿＿＿.",
       "answer": "아니에요",
       "fullKo": "저는 학생이 아니에요.",
-      "de": "Ich bin kein Student / keine Studentin.",
-      "en": "I am not a student.",
+      "de": "Ich bin kein Student.",
+      "en": "I'm not a student.",
       "distractors": [
         "비싸다",
         "쉽다",
@@ -34411,15 +34411,15 @@
     {
       "id": "cloze_a1_0699",
       "level": "a1",
-      "sentenceKo": "오늘은 정말 ＿＿＿.",
-      "answer": "특별해요",
-      "fullKo": "오늘은 정말 특별해요.",
-      "de": "Heute ist wirklich besonders.",
-      "en": "Today is really special.",
+      "sentenceKo": "오늘은 ＿＿＿ 날이에요.",
+      "answer": "특별한",
+      "fullKo": "오늘은 특별한 날이에요.",
+      "de": "Heute ist ein besonderer Tag.",
+      "en": "Today is a special day.",
       "distractors": [
-        "가벼워요",
-        "뜨거워요",
-        "멀어요"
+        "특별하게",
+        "특별해서",
+        "특별히"
       ],
       "topic": "Zeit",
       "sourceVocabId": "vocab_a1_0765",
@@ -34465,7 +34465,7 @@
       "sentenceKo": "비가 ＿＿＿ 와요.",
       "answer": "계속",
       "fullKo": "비가 계속 와요.",
-      "de": "Es regnet weiter.",
+      "de": "Es regnet die ganze Zeit.",
       "en": "It keeps raining.",
       "distractors": [
         "달",
@@ -34479,11 +34479,11 @@
     {
       "id": "cloze_a1_0703",
       "level": "a1",
-      "sentenceKo": "저는 선생님 ＿＿＿ 잘 들어요.",
+      "sentenceKo": "선생님 ＿＿＿ 잘 들어요.",
       "answer": "말을",
-      "fullKo": "저는 선생님 말을 잘 들어요.",
-      "de": "Ich höre der Lehrkraft gut zu.",
-      "en": "I listen carefully to the teacher.",
+      "fullKo": "선생님 말을 잘 들어요.",
+      "de": "Ich höre auf meinen Lehrer.",
+      "en": "I do what my teacher says.",
       "distractors": [
         "책을",
         "밥을",
@@ -34530,15 +34530,15 @@
     {
       "id": "cloze_a1_0706",
       "level": "a1",
-      "sentenceKo": "사과가 ＿＿＿ 있어요.",
-      "answer": "영 개",
-      "fullKo": "사과가 영 개 있어요.",
-      "de": "Es gibt null Äpfel.",
-      "en": "There are zero apples.",
+      "sentenceKo": "오늘은 ＿＿＿예요.",
+      "answer": "영 도",
+      "fullKo": "오늘은 영 도예요.",
+      "de": "Heute sind es null Grad.",
+      "en": "It's zero degrees today.",
       "distractors": [
         "영 마리",
-        "영 명",
-        "영 살"
+        "영 개",
+        "영 주"
       ],
       "topic": "Zahlen",
       "sourceVocabId": "vocab_a1_0772",
@@ -34567,8 +34567,8 @@
       "sentenceKo": "이 음식이 ＿＿＿ 맛있어요.",
       "answer": "제일",
       "fullKo": "이 음식이 제일 맛있어요.",
-      "de": "Dieses Essen ist am leckersten.",
-      "en": "This food is the most delicious.",
+      "de": "Dieses Essen schmeckt am besten.",
+      "en": "This food tastes the best.",
       "distractors": [
         "가운데",
         "먼저",
@@ -34581,11 +34581,11 @@
     {
       "id": "cloze_a1_0709",
       "level": "a1",
-      "sentenceKo": "이번 ＿＿＿ 가족을 만나요.",
-      "answer": "주일에",
-      "fullKo": "이번 주일에 가족을 만나요.",
-      "de": "Ich treffe meine Familie diesen Sonntag.",
-      "en": "I see my family this Sunday.",
+      "sentenceKo": "한 ＿＿＿ 동안 여행해요.",
+      "answer": "주일",
+      "fullKo": "한 주일 동안 여행해요.",
+      "de": "Ich reise eine Woche lang.",
+      "en": "I'm traveling for a week.",
       "distractors": [
         "영에",
         "가운데에",
@@ -34618,8 +34618,8 @@
       "sentenceKo": "내일 날씨가 ＿＿＿?",
       "answer": "흐릴까요",
       "fullKo": "내일 날씨가 흐릴까요?",
-      "de": "Wird das Wetter morgen bewölkt sein?",
-      "en": "Will the weather be cloudy tomorrow?",
+      "de": "Wird es morgen bewölkt sein?",
+      "en": "Will it be cloudy tomorrow?",
       "distractors": [
         "길까요",
         "많을까요",
@@ -34659,7 +34659,7 @@
       ],
       "level": "a1",
       "topic": "Alltag",
-      "de": "Dieser Kuchen ist am leckersten.",
+      "de": "Dieser Kuchen schmeckt am besten.",
       "en": "This cake is the tastiest.",
       "courseUnitId": "a1_13_register_switching"
     },
@@ -34683,8 +34683,8 @@
     {
       "id": "cloze_a1_0715",
       "sourceVocabId": "vocab_a1_0781",
-      "fullKo": "저는 시간이 없어요. 그러니까 빨리 가요.",
-      "sentenceKo": "저는 시간이 없어요. ＿＿＿ 빨리 가요.",
+      "fullKo": "시간이 없어요. 그러니까 빨리 가요.",
+      "sentenceKo": "시간이 없어요. ＿＿＿ 빨리 가요.",
       "answer": "그러니까",
       "distractors": [
         "오다",
@@ -34693,8 +34693,8 @@
       ],
       "level": "a1",
       "topic": "Alltag",
-      "de": "Ich habe keine Zeit. Deswegen sollten wir schnell los.",
-      "en": "I have no time. So let's go quickly.",
+      "de": "Wir haben keine Zeit, also lass uns schnell gehen.",
+      "en": "We have no time, so let's go quickly.",
       "courseUnitId": "a1_13_register_switching"
     },
     {
@@ -34795,7 +34795,7 @@
       ],
       "level": "a1",
       "topic": "Essen & Trinken",
-      "de": "Ich kann kein scharfes Essen essen.",
+      "de": "Ich kann nichts Scharfes essen.",
       "en": "I can't eat spicy food.",
       "courseUnitId": "a1_13_register_switching"
     },
@@ -34829,8 +34829,8 @@
       ],
       "level": "a1",
       "topic": "Freizeit",
-      "de": "Dieser Film macht viel Spaß.",
-      "en": "This movie is very interesting.",
+      "de": "Dieser Film ist sehr unterhaltsam.",
+      "en": "This movie is very entertaining.",
       "courseUnitId": "a1_13_register_switching"
     },
     {
@@ -34863,8 +34863,8 @@
       ],
       "level": "a1",
       "topic": "Begrüßung",
-      "de": "Lehrer, auf Wiedersehen!",
-      "en": "Teacher, goodbye!",
+      "de": "Auf Wiedersehen!",
+      "en": "Goodbye, teacher!",
       "courseUnitId": "a1_13_register_switching"
     },
     {
@@ -34972,9 +34972,9 @@
     {
       "id": "cloze_a1_0732",
       "sourceVocabId": "vocab_a1_0798",
-      "fullKo": "그는 한국어 학생이에요.",
-      "sentenceKo": "＿＿＿ 한국어 학생이에요.",
-      "answer": "그는",
+      "fullKo": "그 사람은 제 친구예요.",
+      "sentenceKo": "＿＿＿ 제 친구예요.",
+      "answer": "그 사람은",
       "distractors": [
         "얼마는",
         "뭐는",
@@ -34982,8 +34982,8 @@
       ],
       "level": "a1",
       "topic": "Beruf",
-      "de": "Er lernt Koreanisch.",
-      "en": "He is studying Korean.",
+      "de": "Er ist mein Freund.",
+      "en": "He is my friend.",
       "courseUnitId": "a1_08_clarify_repair"
     },
     {
@@ -35125,8 +35125,8 @@
     {
       "id": "cloze_a1_0741",
       "sourceVocabId": "vocab_a1_0807",
-      "fullKo": "저랑 이쪽으로 오세요.",
-      "sentenceKo": "저랑 ＿＿＿ 오세요.",
+      "fullKo": "손님, 이쪽으로 오세요.",
+      "sentenceKo": "손님, ＿＿＿ 오세요.",
       "answer": "이쪽으로",
       "distractors": [
         "언제로",
@@ -35135,8 +35135,8 @@
       ],
       "level": "a1",
       "topic": "Alltag",
-      "de": "Kommen Sie mit mir hierher.",
-      "en": "Come this way with me.",
+      "de": "Hier entlang, bitte.",
+      "en": "This way, please.",
       "courseUnitId": "a1_08_clarify_repair"
     },
     {
@@ -35254,7 +35254,7 @@
       ],
       "level": "a1",
       "topic": "Bildung",
-      "de": "Während der Prüfung trinke ich Kaffee.",
+      "de": "In der Prüfungszeit trinke ich Kaffee.",
       "en": "During exams, I drink coffee.",
       "courseUnitId": "a1_05_numbers_time"
     },
@@ -35288,7 +35288,7 @@
       ],
       "level": "a1",
       "topic": "Bildung",
-      "de": "Im Klassenzimmer sind zehn Lernende.",
+      "de": "Im Klassenzimmer sind zehn Schüler.",
       "en": "There are ten students in the classroom.",
       "courseUnitId": "a1_05_numbers_time"
     },
@@ -35305,8 +35305,8 @@
       ],
       "level": "a1",
       "topic": "Verkehr",
-      "de": "Dieser Bus ist Nummer drei.",
-      "en": "This bus is number three.",
+      "de": "Dieser Bus ist die Linie drei.",
+      "en": "This is the number 3 bus.",
       "courseUnitId": "a1_05_numbers_time"
     },
     {
@@ -35322,8 +35322,8 @@
       ],
       "level": "a1",
       "topic": "Familie",
-      "de": "Mein jüngeres Geschwister ist drei Jahre alt.",
-      "en": "My younger sibling is three years old.",
+      "de": "Mein kleiner Bruder ist drei Jahre alt.",
+      "en": "My little brother is three years old.",
       "courseUnitId": "a1_05_numbers_time"
     },
     {
@@ -35346,8 +35346,8 @@
     {
       "id": "cloze_a1_0754",
       "sourceVocabId": "vocab_a1_0820",
-      "fullKo": "저는 빵을 한 쪽 먹었어요.",
-      "sentenceKo": "저는 빵을 ＿＿＿ 먹었어요.",
+      "fullKo": "수박을 한 쪽 먹었어요.",
+      "sentenceKo": "수박을 ＿＿＿ 먹었어요.",
       "answer": "한 쪽",
       "distractors": [
         "한 살",
@@ -35356,8 +35356,8 @@
       ],
       "level": "a1",
       "topic": "Essen & Trinken",
-      "de": "Ich habe eine Scheibe Brot gegessen.",
-      "en": "I ate one slice of bread.",
+      "de": "Ich habe ein Stück Wassermelone gegessen.",
+      "en": "I ate a slice of watermelon.",
       "courseUnitId": "a1_05_numbers_time"
     },
     {
@@ -35380,8 +35380,8 @@
     {
       "id": "cloze_a1_0756",
       "sourceVocabId": "vocab_a1_0822",
-      "fullKo": "이것은 무슨 음식이에요?",
-      "sentenceKo": "이것은 ＿＿＿이에요?",
+      "fullKo": "이게 무슨 음식이에요?",
+      "sentenceKo": "이게 ＿＿＿이에요?",
       "answer": "무슨 음식",
       "distractors": [
         "가다 음식",
@@ -35390,7 +35390,7 @@
       ],
       "level": "a1",
       "topic": "Essen & Trinken",
-      "de": "Was für ein Essen ist das?",
+      "de": "Was ist das für ein Gericht?",
       "en": "What kind of food is this?",
       "courseUnitId": "a1_05_numbers_time"
     },
@@ -35431,9 +35431,9 @@
     {
       "id": "cloze_a1_0759",
       "sourceVocabId": "vocab_a1_0825",
-      "fullKo": "제 아버지는 마흔 살이에요.",
-      "sentenceKo": "제 아버지는 ＿＿＿.",
-      "answer": "마흔 살이에요",
+      "fullKo": "아버지는 마흔 살이세요.",
+      "sentenceKo": "아버지는 ＿＿＿ 살이세요.",
+      "answer": "마흔",
       "distractors": [
         "마흔 명이에요",
         "마흔 권이에요",
@@ -35441,7 +35441,7 @@
       ],
       "level": "a1",
       "topic": "Familie",
-      "de": "Mein Vater ist vierzig Jahre alt.",
+      "de": "Mein Vater ist vierzig.",
       "en": "My father is forty years old.",
       "courseUnitId": "a1_05_numbers_time"
     },
@@ -35465,8 +35465,8 @@
     {
       "id": "cloze_a1_0761",
       "sourceVocabId": "vocab_a1_0827",
-      "fullKo": "제 형은 서른 살이에요.",
-      "sentenceKo": "제 형은 ＿＿＿.",
+      "fullKo": "형은 서른 살이에요.",
+      "sentenceKo": "형은 ＿＿＿.",
       "answer": "서른 살이에요",
       "distractors": [
         "서른 명이에요",
@@ -35475,7 +35475,7 @@
       ],
       "level": "a1",
       "topic": "Familie",
-      "de": "Mein älterer Bruder ist dreißig Jahre alt.",
+      "de": "Mein älterer Bruder ist dreißig.",
       "en": "My older brother is thirty years old.",
       "courseUnitId": "a1_05_numbers_time"
     },
@@ -35499,9 +35499,9 @@
     {
       "id": "cloze_a1_0763",
       "sourceVocabId": "vocab_a1_0829",
-      "fullKo": "제 할머니는 아흔 살이에요.",
-      "sentenceKo": "제 할머니는 ＿＿＿.",
-      "answer": "아흔 살이에요",
+      "fullKo": "할머니는 아흔 살이세요.",
+      "sentenceKo": "할머니는 ＿＿＿ 살이세요.",
+      "answer": "아흔",
       "distractors": [
         "아흔 명이에요",
         "아흔 권이에요",
@@ -35509,16 +35509,16 @@
       ],
       "level": "a1",
       "topic": "Familie",
-      "de": "Meine Großmutter ist neunzig Jahre alt.",
+      "de": "Meine Oma ist neunzig.",
       "en": "My grandmother is ninety years old.",
       "courseUnitId": "a1_05_numbers_time"
     },
     {
       "id": "cloze_a1_0764",
       "sourceVocabId": "vocab_a1_0830",
-      "fullKo": "제 할아버지는 여든 살이에요.",
-      "sentenceKo": "제 할아버지는 ＿＿＿.",
-      "answer": "여든 살이에요",
+      "fullKo": "할아버지는 여든 살이세요.",
+      "sentenceKo": "할아버지는 ＿＿＿ 살이세요.",
+      "answer": "여든",
       "distractors": [
         "여든 명이에요",
         "여든 권이에요",
@@ -35526,16 +35526,16 @@
       ],
       "level": "a1",
       "topic": "Familie",
-      "de": "Mein Großvater ist achtzig Jahre alt.",
+      "de": "Mein Opa ist achtzig.",
       "en": "My grandfather is eighty years old.",
       "courseUnitId": "a1_05_numbers_time"
     },
     {
       "id": "cloze_a1_0765",
       "sourceVocabId": "vocab_a1_0831",
-      "fullKo": "제 선생님은 일흔 살이에요.",
-      "sentenceKo": "제 선생님은 ＿＿＿.",
-      "answer": "일흔 살이에요",
+      "fullKo": "선생님은 일흔 살이세요.",
+      "sentenceKo": "선생님은 ＿＿＿ 살이세요.",
+      "answer": "일흔",
       "distractors": [
         "일흔 명이에요",
         "일흔 권이에요",
@@ -35543,7 +35543,7 @@
       ],
       "level": "a1",
       "topic": "Bildung",
-      "de": "Mein Lehrer ist siebzig Jahre alt.",
+      "de": "Mein Lehrer ist siebzig.",
       "en": "My teacher is seventy years old.",
       "courseUnitId": "a1_05_numbers_time"
     },
@@ -35567,8 +35567,8 @@
     {
       "id": "cloze_a1_0767",
       "sourceVocabId": "vocab_a1_0833",
-      "fullKo": "저는 지금 수업 중이에요.",
-      "sentenceKo": "저는 지금 ＿＿＿.",
+      "fullKo": "지금 수업 중이에요.",
+      "sentenceKo": "지금 ＿＿＿.",
       "answer": "수업 중이에요",
       "distractors": [
         "회의 번이에요",
@@ -35578,7 +35578,7 @@
       "level": "a1",
       "topic": "Beruf",
       "de": "Ich bin gerade im Unterricht.",
-      "en": "I am in class right now.",
+      "en": "I'm in class right now.",
       "courseUnitId": "a1_16_survival_capstone"
     },
     {
@@ -35611,8 +35611,8 @@
       ],
       "level": "a1",
       "topic": "Zahlen",
-      "de": "Mein jüngeres Geschwister ist dieses Jahr zwanzig.",
-      "en": "My younger sibling is twenty this year.",
+      "de": "Mein kleiner Bruder wird dieses Jahr zwanzig.",
+      "en": "My little brother is twenty this year.",
       "courseUnitId": "a1_16_survival_capstone"
     },
     {
@@ -35629,7 +35629,7 @@
       "level": "a1",
       "topic": "Zahlen",
       "de": "Dieses Gebäude hat achtzig Stockwerke.",
-      "en": "This building is eighty floors.",
+      "en": "This building has eighty floors.",
       "courseUnitId": "a1_16_survival_capstone"
     },
     {
@@ -35662,7 +35662,7 @@
       ],
       "level": "a1",
       "topic": "Alltag",
-      "de": "Entschuldigung! Ach, das ist okay.",
+      "de": "Tut mir leid! Ach, schon gut.",
       "en": "Sorry! Oh, it's okay.",
       "courseUnitId": "a1_16_survival_capstone"
     },
@@ -35697,7 +35697,7 @@
       "level": "a1",
       "topic": "Zahlen",
       "de": "Diese Wohnung kostet hundert Millionen Won.",
-      "en": "This apartment is a hundred million won.",
+      "en": "This apartment costs a hundred million won.",
       "courseUnitId": "a1_05_numbers_time"
     },
     {

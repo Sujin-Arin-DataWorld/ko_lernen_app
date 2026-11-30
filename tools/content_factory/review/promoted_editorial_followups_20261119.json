@@ -6,9 +6,9 @@
   "humanReviewStatus": "required_before_native-quality-claim",
   "predecessorGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
   "predecessorLedgerSha256": "5ab0dc738ce392b03cbb5a84c4bd18eee481a0588180be25eaf94df8addd707b",
-  "firstAmendmentLedgerSha256": "0dcf40ff3cabb90c0d1d6b27ddc61401bb7bd647bc2637c4baad72b20d253487",
-  "firstFollowupLedgerSha256": "e43c409c4623d32f39426efeead2cb1416774443d53b3bd9482d6f6a921135ed",
-  "copyRevisionLedgerSha256": "4cc4ec4cdc3a8df86ebe020732d11806126bfe305211696320e2c9ba2c486c15",
+  "firstAmendmentLedgerSha256": "616f813b6a034b10eca6c606d5687dd3bd83c3498a7446a92443e18dae515928",
+  "firstFollowupLedgerSha256": "897e2b19eb7dade66e5e7c0aae2d3daee283d04ba4d48f618ae74ca1173e0e3a",
+  "copyRevisionLedgerSha256": "76ab0206cb156e59c5ab6851c0ab3159c350a6998d93dba66a5c1d27c8d8ccb9",
   "entries": [
     {
       "manifest": "tools/content_factory/drafts/batch_01_manifest.json",
@@ -2555,8 +2555,8 @@
         "sentenceKo": "독일까지 ＿＿＿ 걸려요?",
         "answer": "며칠",
         "fullKo": "독일까지 며칠 걸려요?",
-        "de": "Wie viele Tage braucht das Paket nach Deutschland?",
-        "en": "How many days does it take to Germany?",
+        "de": "Wie viele Tage dauert es bis Deutschland?",
+        "en": "How many days does it take to get to Germany?",
         "distractors": [
           "언제",
           "어디",
@@ -2565,10 +2565,10 @@
         "topic": "Postamt"
       },
       "fields": [
-        "de"
+        "en"
       ],
       "beforeSha256": "e2eba7cca0a0aa63de0ddab2053afb4f21ae9b2017d5c496d337a0704d5702b6",
-      "afterSha256": "ca84319592e6a76339f3996d2e2ea7af3c62d203ad40654b92c83938974389e3",
+      "afterSha256": "60bd4a7b305ba08b36fe25dc9b605194591b72939f80171f25cf5289489965b3",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": null,
@@ -2600,8 +2600,8 @@
         "sentenceKo": "＿＿＿을 세 시로 바꿀까요?",
         "answer": "약속 시간",
         "fullKo": "약속 시간을 세 시로 바꿀까요?",
-        "de": "Sollen wir die Uhrzeit unseres Treffens auf drei Uhr ändern?",
-        "en": "Shall we change the meeting time to three?",
+        "de": "Sollen wir unser Treffen auf drei Uhr verlegen?",
+        "en": "Should we change the meeting time to three?",
         "distractors": [
           "지갑",
           "여권",
@@ -2610,10 +2610,11 @@
         "topic": "Wochenendzusage"
       },
       "fields": [
-        "de"
+        "de",
+        "en"
       ],
       "beforeSha256": "2a529b496ad975104f161d13de32cf88c1e3cb42aecf1bbf60caccbc90cf5bea",
-      "afterSha256": "d142bdda4e2ee51c3e4fe637534124431ba7f6a1b029dca1a9cbddfd458bab9e",
+      "afterSha256": "946299b7d1ba312121717a975a440eb198825da2b570dec86ffc5fba2336c8d8",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": null,
@@ -2687,11 +2688,11 @@
       "after": {
         "id": "cloze_a1_0255",
         "level": "a1",
-        "sentenceKo": "수업 시작 전에 ＿＿＿?",
+        "sentenceKo": "곧 수업이 시작돼요. ＿＿＿?",
         "answer": "준비됐나요",
-        "fullKo": "수업 시작 전에 준비됐나요?",
-        "de": "Sind Sie bereit, bevor der Unterricht beginnt?",
-        "en": "Are you ready before class starts?",
+        "fullKo": "곧 수업이 시작돼요. 준비됐나요?",
+        "de": "Der Unterricht fängt gleich an. Seid ihr bereit?",
+        "en": "Class is about to start. Are you ready?",
         "distractors": [
           "타다",
           "읽다",
@@ -2700,10 +2701,13 @@
         "topic": "Schultasche"
       },
       "fields": [
-        "de"
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
       ],
       "beforeSha256": "cfac50e24bd16450e4786bd64971b80d049def0fd72a1be78ef844567cdd5b1a",
-      "afterSha256": "3245655847a1485f6b9eb825b94564ef844a7d56973d0524d610a87896982892",
+      "afterSha256": "44cfa473fef5092a0e972d9a525d86db7976d5b899d0ffcc3301f69df3818432",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": null,
@@ -2873,7 +2877,7 @@
         "sentenceKo": "향이 약한 ＿＿＿로 감겨 주세요.",
         "answer": "샴푸",
         "fullKo": "향이 약한 샴푸로 감겨 주세요.",
-        "de": "Bitte waschen Sie mir die Haare mit einem Shampoo mit mildem Duft.",
+        "de": "Bitte waschen Sie mir die Haare mit einem dezent duftenden Shampoo.",
         "en": "Please wash my hair with a lightly scented shampoo.",
         "distractors": [
           "택시",
@@ -2887,7 +2891,7 @@
         "en"
       ],
       "beforeSha256": "673f5fa008d2fe2a152f914486fad81b55ed3a6729fadd8ce4c7a68985391765",
-      "afterSha256": "06716dbcfdb0018de55a221cc8d488cfc45335c392be25d228ec6f6f7aa1e818",
+      "afterSha256": "685a449b45aabadcdd6a6227e5f65dd1ac6397d98cfb0c47e8b2daaa8967abf2",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": null,
@@ -3811,8 +3815,8 @@
         "id": "satz_a1_0169",
         "level": "a1",
         "targetKo": "독일까지 며칠 걸려요?",
-        "promptDe": "Wie viele Tage braucht das Paket nach Deutschland?",
-        "promptEn": "How many days does it take to Germany?",
+        "promptDe": "Wie viele Tage dauert es bis Deutschland?",
+        "promptEn": "How many days does it take to get to Germany?",
         "distractors": [
           "학교",
           "어제"
@@ -3820,10 +3824,10 @@
         "vocabKo": "며칠"
       },
       "fields": [
-        "promptDe"
+        "promptEn"
       ],
       "beforeSha256": "a640fafe9770a53bb014dfda40780e630fc5bf8b6b3ebbf5c716e79992a2cc08",
-      "afterSha256": "c7bd06798b580643cafb9baa9075a572a51105dcaf2c07ecd7ffa56f68084eae",
+      "afterSha256": "02dcf60c9c17f2c2dc058a5bb9a0c775518d43f3041ba17f48462236fc0af4ff",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -3850,8 +3854,8 @@
         "id": "satz_a1_0185",
         "level": "a1",
         "targetKo": "약속 시간을 세 시로 바꿀까요?",
-        "promptDe": "Sollen wir die Uhrzeit unseres Treffens auf drei Uhr ändern?",
-        "promptEn": "Shall we change the meeting time to three?",
+        "promptDe": "Sollen wir unser Treffen auf drei Uhr verlegen?",
+        "promptEn": "Should we change the meeting time to three?",
         "distractors": [
           "늦잠",
           "약속 장소"
@@ -3859,10 +3863,11 @@
         "vocabKo": "약속 시간"
       },
       "fields": [
-        "promptDe"
+        "promptDe",
+        "promptEn"
       ],
       "beforeSha256": "850859fd9cafc9c400152b17100d628a49b9ed03e25200e3f6872a9d543ed1f9",
-      "afterSha256": "90acf1ff2b643c52eb648b6a253aa488d425ca8699fa91d0200f5d0eb959e76f",
+      "afterSha256": "4efa64cf33cd454304cc108237189839629f26e9b7f9df3e21431611f04ac5ef",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -3967,9 +3972,9 @@
       "after": {
         "id": "satz_a1_0219",
         "level": "a1",
-        "targetKo": "수업 시작 전에 준비됐나요?",
-        "promptDe": "Sind Sie bereit, bevor der Unterricht beginnt?",
-        "promptEn": "Are you ready before class starts?",
+        "targetKo": "곧 수업이 시작돼요. 준비됐나요?",
+        "promptDe": "Der Unterricht fängt gleich an. Seid ihr bereit?",
+        "promptEn": "Class is about to start. Are you ready?",
         "distractors": [
           "필통",
           "지우개"
@@ -3977,10 +3982,12 @@
         "vocabKo": "준비됐나요"
       },
       "fields": [
-        "promptDe"
+        "promptDe",
+        "promptEn",
+        "targetKo"
       ],
       "beforeSha256": "90ddb6a292df857585aaa97ceafb1fd81d051c69ed000900364ef3d1a55373ce",
-      "afterSha256": "524f7c3d962c986f483e9008ae11e4f24fdab7add1ea85ecf2649693dec96f44",
+      "afterSha256": "a79929aa0a7c785cb74c588b26671ace55fe9a96e05e9d6065ae8914f668ffc3",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -4127,7 +4134,7 @@
         "id": "satz_a2_0179",
         "level": "a2",
         "targetKo": "향이 약한 샴푸로 감겨 주세요.",
-        "promptDe": "Bitte waschen Sie mir die Haare mit einem Shampoo mit mildem Duft.",
+        "promptDe": "Bitte waschen Sie mir die Haare mit einem dezent duftenden Shampoo.",
         "promptEn": "Please wash my hair with a lightly scented shampoo.",
         "distractors": [
           "미용실",
@@ -4140,7 +4147,7 @@
         "promptEn"
       ],
       "beforeSha256": "5d68c9acbd370e73c5fbc237cbd2f0da4fae1d7d6498e6ecdc01ef15bbb3d14d",
-      "afterSha256": "617ca416b4dd93c99d00c5fe780c15e434530932def8275e55d63a7c6ede2132",
+      "afterSha256": "d0648eb88a3370c810fe25dc9d6429973fbfa7a991b872e1bbd23e90e17e6266",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -6120,8 +6127,8 @@
         "id": "satz_a1_0284",
         "level": "a1",
         "targetKo": "여기 잠깐 서 있어요.",
-        "promptDe": "Bleiben Sie hier bitte kurz stehen.",
-        "promptEn": "Please stand here for a moment.",
+        "promptDe": "Ich stehe kurz hier.",
+        "promptEn": "I'm standing here for a moment.",
         "distractors": [
           "안녕하세요",
           "안녕"
@@ -6129,10 +6136,11 @@
         "vocabKo": "서다"
       },
       "fields": [
+        "promptDe",
         "promptEn"
       ],
       "beforeSha256": "7b9137e71b4fee309abb490e27eb9ee1e8c88cc2357c9cbb55bcddb36bc158bd",
-      "afterSha256": "2e6d4467672a0ce266cc87e591be738662ad16d90f70c06257f96de384de92c8",
+      "afterSha256": "237a6cc2d5bce4a1f07df2cc7a34e9a0c79b1b7e65337fc1de4ebafa49d9efdc",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -6355,7 +6363,7 @@
         "id": "satz_a2_0440",
         "level": "a2",
         "targetKo": "교수님 수업이 재미있어요.",
-        "promptDe": "Die Vorlesung ist interessant.",
+        "promptDe": "Die Vorlesung vom Professor ist interessant.",
         "promptEn": "The professor's lecture is interesting.",
         "distractors": [
           "회사",
@@ -6367,7 +6375,7 @@
         "promptDe"
       ],
       "beforeSha256": "cec13e86bc8ccf65469af4200f6bff4d10a0466923972bc0c01400da2cc4b3b4",
-      "afterSha256": "f837324452928513445c8f5a7b4dbe3b4fef657b63bd8f316022c8eb3c20fe1b",
+      "afterSha256": "a89297c68ba2546ed674c2204bbdfdeb640edb17794d053c239ee63129a4988a",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
