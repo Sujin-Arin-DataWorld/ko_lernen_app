@@ -6,9 +6,9 @@
   "humanReviewStatus": "required_before_native-quality-claim",
   "predecessorGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
   "predecessorLedgerSha256": "5ab0dc738ce392b03cbb5a84c4bd18eee481a0588180be25eaf94df8addd707b",
-  "firstAmendmentLedgerSha256": "fbca06187404873c95d14ff1086cf86c249518422a65a6985818c852f4d6f6ac",
-  "firstFollowupLedgerSha256": "4a42f021a2808bc7365d3716a541cdbaf5d07df79b91620e257973185beb74c7",
-  "copyRevisionLedgerSha256": "29199682979bd8f10d4571f1fe0bba6b79a19742551a0bb02ce58a3803c9cd97",
+  "firstAmendmentLedgerSha256": "276b0f750859dd2e65a63cec86657360311d8d7c6c348fa84cc6d5c961b2c1dc",
+  "firstFollowupLedgerSha256": "68c64147500a2a786fe9fca8ff4da64a4d06bb9072de0d9ccfd4324966d52ac1",
+  "copyRevisionLedgerSha256": "0632d1ed13353a1d73a174961ff072cb1ed0f7eb4dbe75830411f170ba6eef66",
   "entries": [
     {
       "manifest": "tools/content_factory/drafts/batch_01_manifest.json",
@@ -7242,18 +7242,18 @@
       "after": {
         "korean": "과다",
         "romanization": "gwada",
-        "german": "Übermaß / übermäßig",
+        "german": "ein Übermaß",
         "level": "C2",
         "pos_de": "Nomen",
-        "example_korean": "과다 제재는 문제를 해결하기보다 반발을 키울 수 있다.",
-        "example_german": "Übermäßige Sanktionen können eher Widerstand verstärken als das Problem lösen.",
+        "example_korean": "위반 정도에 비해 과다한 제재는 문제를 해결하기보다 집행 기준에 대한 반발을 키울 수 있다.",
+        "example_german": "Sanktionen, die außer Verhältnis zur Schwere des Verstoßes stehen, können den Widerstand gegen die Durchsetzungskriterien verstärken, statt das Problem zu lösen.",
         "topic": "Sanktion & Rechenschaft",
         "pack_id": "c2_sanction_accountability_1",
         "pack_order": "1",
         "is_review_boss": "false",
-        "english": "excess / excessive",
+        "english": "excess",
         "pos_en": "Noun",
-        "example_english": "Excessive sanctions can increase resistance rather than solve the problem.",
+        "example_english": "Sanctions that are excessive for the severity of the violation can deepen opposition to the enforcement criteria rather than solve the problem.",
         "id": "vocab_c2_0181"
       },
       "fields": [
@@ -7266,7 +7266,7 @@
         "romanization"
       ],
       "beforeSha256": "928c5e8332874c6b906c6638f7b76c3b77005c61e76632202d887aa3feeab65e",
-      "afterSha256": "04d43aab1216041345009a6cd34d482d38ea6fc5256c1084736e793dfdf773db",
+      "afterSha256": "ceb6f416a43bd7a6d341439abfd2d1bbcd015b5c9e676958c8d328c2fc30f4c9",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/korean_vocab.csv",
       "predecessorSuccessorSha256": "71f0ec1ec493400a237dd57b972ab1cbb052b1fb62c0090d06bb1cced580bd64",
@@ -7297,7 +7297,7 @@
       "after": {
         "korean": "함축",
         "romanization": "hamchuk",
-        "german": "Implikation / Verdichtung",
+        "german": "implizite Bedeutung",
         "level": "C2",
         "pos_de": "Nomen",
         "example_korean": "짧은 대사의 함축을 이해하려면 앞뒤 장면을 함께 봐야 한다.",
@@ -7306,7 +7306,7 @@
         "pack_id": "c2_relationship_narratives_1",
         "pack_order": "1",
         "is_review_boss": "false",
-        "english": "implication / compression",
+        "english": "implied meaning",
         "pos_en": "Noun",
         "example_english": "To understand the implication of a short line, you need to consider the surrounding scenes.",
         "id": "vocab_c2_0193"
@@ -7321,7 +7321,7 @@
         "romanization"
       ],
       "beforeSha256": "04325648b9fa2f92bdff6e98c9e57802897b99835622ab7dad406a1994f65313",
-      "afterSha256": "23de1a3d2f83f2727a32ee6d7df30bfac4e8c68284a75e1ec74ab314ecf31d90",
+      "afterSha256": "51056cd611fa687db8ea56627831d83bfccff9b62f4172e71e097ba94ff6668e",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/korean_vocab.csv",
       "predecessorSuccessorSha256": "00309ef7ce9d805b9673e2a5438345e9fad24dd1fe12971cdb1b2165b2ad2f6d",
@@ -8471,7 +8471,7 @@
         "fullKo": "같은 높임 표현도 용례를 비교하면 쓰이는 상황의 차이가 보인다.",
         "answer": "용례",
         "sentenceKo": "같은 높임 표현도 ＿＿＿를 비교하면 쓰이는 상황의 차이가 보인다.",
-        "de": "Vergleicht man die Verwendungsbeispiele derselben Höflichkeitsform, werden die Unterschiede zwischen den Verwendungssituationen sichtbar.",
+        "de": "Ein Vergleich der Verwendungsbeispiele zeigt, in welchen unterschiedlichen Situationen dieselbe koreanische Honorifikform gebraucht wird.",
         "en": "Comparing usage examples of the same honorific form reveals differences in when it is used.",
         "distractors": [
           "철자",
@@ -8489,7 +8489,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "6a9f44526900cc8adcfb60a848c420feb8694d2cb26acbd35578e107d1c21e68",
-      "afterSha256": "93a0647c431804cc548ece945445bc599220b0a72c5a529e91937230e4b6bb4d",
+      "afterSha256": "f5a368119ebb498134b2acfdbc2e3850e6bdbd70f39bf5c2c042bb758abfdf93",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": "9278debc9a042d9340d18315a04f8d2db4181ebe22540c3299e8ffeccbdeb7ac",
@@ -8520,7 +8520,7 @@
         "level": "c2",
         "vocabKo": "용례",
         "targetKo": "같은 높임 표현도 용례를 비교하면 쓰이는 상황의 차이가 보인다.",
-        "promptDe": "Vergleicht man die Verwendungsbeispiele derselben Höflichkeitsform, werden die Unterschiede zwischen den Verwendungssituationen sichtbar.",
+        "promptDe": "Ein Vergleich der Verwendungsbeispiele zeigt, in welchen unterschiedlichen Situationen dieselbe koreanische Honorifikform gebraucht wird.",
         "promptEn": "Comparing usage examples of the same honorific form reveals differences in when it is used.",
         "distractors": [
           "규칙 하나를",
@@ -8535,7 +8535,7 @@
         "vocabKo"
       ],
       "beforeSha256": "b9757ceddf4ca1152ee242ba0c2328f1a04c301a4bb94a8bd72f86a40ce140a7",
-      "afterSha256": "bd03dc8207dd620207849909cc62379bff07f2c70856f9feb9b6c76444379e79",
+      "afterSha256": "c7f4dc319c60015a1e39856c31f513474c49c1d087a1109761b27bac3c18dda6",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -8570,7 +8570,7 @@
         "level": "C2",
         "pos_de": "Nomen",
         "example_korean": "같은 높임 표현도 용례를 비교하면 쓰이는 상황의 차이가 보인다.",
-        "example_german": "Vergleicht man die Verwendungsbeispiele derselben Höflichkeitsform, werden die Unterschiede zwischen den Verwendungssituationen sichtbar.",
+        "example_german": "Ein Vergleich der Verwendungsbeispiele zeigt, in welchen unterschiedlichen Situationen dieselbe koreanische Honorifikform gebraucht wird.",
         "topic": "Ehrensprache",
         "pack_id": "c2_honorific_context_1",
         "pack_order": "3",
@@ -8590,7 +8590,7 @@
         "romanization"
       ],
       "beforeSha256": "ca741141a91ca6ff114fbe4584358136198b083ee646fbcdfa0bf500558c1e5e",
-      "afterSha256": "edd26c553f2852de24e840482ded9b6353612b906c28ca8acd48fa5d092abbbb",
+      "afterSha256": "99680c18aa4bf536f765a07c97dd421e053dcdd0288e2109d3b726517268e2c0",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/korean_vocab.csv",
       "predecessorSuccessorSha256": null,

@@ -4126,7 +4126,7 @@
       "sourceKo": "물가 상승",
       "sourceVocabId": "vocab_b2_0638",
       "sourceDe": "Preisanstieg",
-      "sourceEn": "price inflation",
+      "sourceEn": "rising prices / inflation",
       "level": "B2",
       "synonyms": [
         {
@@ -4368,7 +4368,7 @@
       "id": "rel_batch20_c2_03",
       "sourceKo": "책임 주체",
       "sourceVocabId": "vocab_c2_0235",
-      "sourceDe": "verantwortliche Stelle",
+      "sourceDe": "verantwortliche Person oder Stelle",
       "sourceEn": "responsible actor",
       "level": "C2",
       "synonyms": [

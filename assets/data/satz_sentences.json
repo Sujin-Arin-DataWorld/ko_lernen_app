@@ -2442,7 +2442,7 @@
       "level": "b2",
       "targetKo": "계약을 체결하기 전에 책임 범위를 정한 조항부터 검토해 보겠습니다.",
       "promptDe": "Bevor wir den Vertrag abschließen, prüfen wir zunächst die Klausel, die den Umfang der Verantwortlichkeiten festlegt.",
-      "promptEn": "Before signing the contract, we'll first review the clause that defines the scope of responsibility.",
+      "promptEn": "Before signing the contract, we'll first review the clause that says what each party is responsible for.",
       "distractors": [
         "기한을",
         "효력을"
@@ -3880,9 +3880,9 @@
     {
       "id": "satz_c2_0001",
       "level": "c2",
-      "targetKo": "한 부서만의 문제가 아니라 예산과 인사 권한까지 이해관계가 얽혀 있습니다.",
-      "promptDe": "Das Problem betrifft nicht nur eine Abteilung. Auch Budget- und Personalbefugnisse sind miteinander verflochten.",
-      "promptEn": "This is not an issue for one department alone. Budget and personnel authority are also intertwined.",
+      "targetKo": "한 부서만의 문제로 보기 어렵습니다. 예산과 인사 권한을 두고 여러 부서의 이해관계가 얽혀 있습니다.",
+      "promptDe": "Das Problem betrifft mehr als eine Abteilung. Bei den Zuständigkeiten für Haushalt und Personal greifen die Interessen mehrerer Abteilungen ineinander.",
+      "promptEn": "The issue goes beyond one department. Several departments' interests are intertwined over budget and personnel authority.",
       "distractors": [
         "한 부서만 결정하면 돼서",
         "예산과 인사 권한은 관계없고"
@@ -3893,8 +3893,8 @@
       "id": "satz_c2_0002",
       "level": "c2",
       "targetKo": "현장 판단이 늦어지지 않도록 일정 금액 이하의 결정 권한은 지역 팀에 위임했습니다.",
-      "promptDe": "Damit Entscheidungen vor Ort nicht unnötig warten, wurden Befugnisse bis zu einer bestimmten Summe an die Regionalteams übertragen.",
-      "promptEn": "To prevent delays in local decisions, we delegated authority for amounts below a set threshold to regional teams.",
+      "promptDe": "Damit Entscheidungen vor Ort nicht ins Stocken geraten, haben wir den Regionalteams die Entscheidungsbefugnis bis zu einem festgelegten Betrag übertragen.",
+      "promptEn": "To prevent delays in local decision-making, we delegated authority for decisions up to a set amount to the regional teams.",
       "distractors": [
         "모든 결정을 본부에 남겨",
         "현장 팀이 판단하지 못하게"
@@ -3916,9 +3916,9 @@
     {
       "id": "satz_c2_0004",
       "level": "c2",
-      "targetKo": "사고 원인을 찾는 일과 책임 소재를 가리는 일을 한꺼번에 하면 조사 자체가 방어적으로 흐를 수 있습니다.",
-      "promptDe": "Wenn Ursachenanalyse und Schuldzuweisung gleichzeitig erfolgen, kann die Untersuchung selbst defensiv werden.",
-      "promptEn": "Combining the search for causes with determining blame can make the investigation itself defensive.",
+      "targetKo": "사고 원인 분석과 책임 소재를 가리는 일을 병행하면 조사 과정에서 관계자들이 방어적으로 대응할 수 있습니다.",
+      "promptDe": "Werden die Unfallursache und die Verantwortlichkeiten gleichzeitig geklärt, können die Beteiligten im Laufe der Untersuchung defensiv reagieren.",
+      "promptEn": "If an investigation examines the cause of an accident and determines responsibility at the same time, those involved may respond defensively.",
       "distractors": [
         "원인과 책임을 분리해 살피면",
         "책임을 나중에 논의하면"
@@ -3929,8 +3929,8 @@
       "id": "satz_c2_0005",
       "level": "c2",
       "targetKo": "새 기준을 바로 적용하면 준비가 덜 된 기관이 있어 석 달의 유예 기간을 두었습니다.",
-      "promptDe": "Da einige Einrichtungen noch nicht vorbereitet waren, wurde für die neue Regelung eine Übergangsfrist von drei Monaten eingeräumt.",
-      "promptEn": "Some institutions were not ready for the new standard, so we allowed a three-month grace period.",
+      "promptDe": "Weil einige Einrichtungen auf eine sofortige Anwendung des neuen Standards noch nicht vorbereitet waren, haben wir ihnen eine Übergangsfrist von drei Monaten eingeräumt.",
+      "promptEn": "Some institutions were not ready to apply the new standard immediately, so we allowed a three-month grace period.",
       "distractors": [
         "모든 기관이 이미 준비돼서",
         "새 기준을 오늘부터 바로"
@@ -3952,9 +3952,9 @@
     {
       "id": "satz_c2_0007",
       "level": "c2",
-      "targetKo": "표결에 앞서 소수 의견이 무엇인지 확인하며 이견을 조율했습니다.",
-      "promptDe": "Vor der Abstimmung wurden die Minderheitspositionen angehört und die unterschiedlichen Auffassungen moderiert.",
-      "promptEn": "Before the vote, we heard the minority views and worked to reconcile the differences.",
+      "targetKo": "표결에 앞서 소수 의견의 근거를 검토하고 쟁점별로 남은 이견을 조율했습니다.",
+      "promptDe": "Vor der Abstimmung haben wir geprüft, worauf sich die Minderheitsposition stützt, und bei den noch strittigen Punkten vermittelt.",
+      "promptEn": "Before the vote, we reviewed the reasons behind the minority position and worked to reconcile the remaining differences on each issue.",
       "distractors": [
         "소수 의견을 듣지 않고",
         "표결 결과만 남긴 채"
@@ -3965,8 +3965,8 @@
       "id": "satz_c2_0008",
       "level": "c2",
       "targetKo": "실무 검토가 끝난 제안만 다음 운영위원회 안건으로 상정하기로 했습니다.",
-      "promptDe": "Nur Vorschläge, deren fachliche Prüfung abgeschlossen ist, sollen auf die Tagesordnung der nächsten Sitzung kommen.",
-      "promptEn": "We agreed to place only proposals that have completed working-level review on the next committee agenda.",
+      "promptDe": "Wir haben beschlossen, nur fachlich geprüfte Vorschläge auf die Tagesordnung der nächsten Sitzung des Lenkungsausschusses zu setzen.",
+      "promptEn": "We agreed that only proposals that had completed the staff review would go on the steering committee's next agenda.",
       "distractors": [
         "실무 검토가 끝나지 않아도",
         "모든 제안을 바로"
@@ -3988,9 +3988,9 @@
     {
       "id": "satz_c2_0010",
       "level": "c2",
-      "targetKo": "담당자마다 판단이 달라지지 않도록 예외 승인 기준을 문서로 명문화했습니다.",
-      "promptDe": "Damit Entscheidungen nicht von der zuständigen Person abhängen, wurden die Kriterien für Ausnahmen schriftlich festgehalten.",
-      "promptEn": "We codified the exception criteria so decisions would not vary from one person in charge to another.",
+      "targetKo": "담당자마다 판단이 달라지지 않도록 어떤 경우에 예외를 승인할지 그 기준을 명문화했습니다.",
+      "promptDe": "Damit die Beurteilung nicht von der zuständigen Person abhängt, haben wir schriftlich festgelegt, nach welchen Kriterien Ausnahmen genehmigt werden.",
+      "promptEn": "To keep decisions consistent across staff, we codified the criteria for approving exceptions.",
       "distractors": [
         "담당자마다 다르게 판단하도록",
         "예외 기준을 말로만 전해"
@@ -4000,9 +4000,9 @@
     {
       "id": "satz_c2_0011",
       "level": "c2",
-      "targetKo": "지원 대상을 넓히면서 생길 수 있는 행정 부담은 절차 간소화로 상쇄하려고 합니다.",
-      "promptDe": "Den zusätzlichen Verwaltungsaufwand durch den erweiterten Zugang wollen wir mit einem einfacheren Verfahren ausgleichen.",
-      "promptEn": "We plan to offset the administrative burden of broader eligibility by simplifying the process.",
+      "targetKo": "절차를 간소화해 지원 대상 확대에 따르는 행정 부담 등 부작용을 상쇄하려고 합니다.",
+      "promptDe": "Wir wollen das Verfahren vereinfachen, um negative Folgen der erweiterten Förderberechtigung wie den zusätzlichen Verwaltungsaufwand auszugleichen.",
+      "promptEn": "We plan to simplify the process to offset side effects of expanding eligibility, such as the added administrative burden.",
       "distractors": [
         "절차를 더 복잡하게 만들어",
         "행정 부담은 고려하지 않고"
@@ -4013,8 +4013,8 @@
       "id": "satz_c2_0012",
       "level": "c2",
       "targetKo": "전면 시행 전에 작은 지역에서 시험해 보면 예상하지 못한 시행착오를 줄일 수 있습니다.",
-      "promptDe": "Ein Test in einer kleinen Region vor der landesweiten Einführung kann unerwartete Anlaufschwierigkeiten verringern.",
-      "promptEn": "Testing in a small area before a full rollout can reduce unexpected trial and error.",
+      "promptDe": "Ein Test in einer kleinen Region vor der flächendeckenden Einführung kann helfen, unvorhergesehene Fehler bei der Umsetzung zu vermeiden.",
+      "promptEn": "Testing in a small area before a full rollout can help prevent unforeseen mistakes during implementation.",
       "distractors": [
         "바로 전면 시행하면",
         "시험 없이 전국에 적용해서"
@@ -4037,7 +4037,7 @@
       "id": "satz_c2_0014",
       "level": "c2",
       "targetKo": "서술자가 사건을 단정하지 않고 한발 물러서면서 독자가 스스로 판단하게 합니다.",
-      "promptDe": "Der Erzähler legt sich nicht fest, sondern hält Abstand und überlässt das Urteil den Lesenden.",
+      "promptDe": "Der Erzähler legt sich in seiner Deutung des Geschehens nicht fest, hält Distanz und überlässt das Urteil dem Publikum.",
       "promptEn": "The narrator avoids a firm judgment, steps back, and lets readers decide for themselves.",
       "distractors": [
         "서술자가 결론을 단정해",
@@ -4062,7 +4062,7 @@
       "level": "c2",
       "targetKo": "모든 감정을 설명하지 않고 여백을 남겨 둔 문장이 오히려 오래 기억에 남았습니다.",
       "promptDe": "Gerade der Satz, der nicht jedes Gefühl aussprach und eine Leerstelle ließ, blieb lange im Gedächtnis.",
-      "promptEn": "The sentence that left some feelings unexplained stayed with me the longest.",
+      "promptEn": "The sentence stayed with me for a long time precisely because it left room for interpretation instead of spelling out every feeling.",
       "distractors": [
         "모든 감정을 자세히 설명해",
         "해석할 틈을 없애서"
@@ -4085,7 +4085,7 @@
       "id": "satz_c2_0018",
       "level": "c2",
       "targetKo": "익숙한 영웅담의 맥락을 전복해 주변 인물의 침묵을 중심에 놓았습니다.",
-      "promptDe": "Die vertraute Heldenperspektive wird umgekehrt, indem das Schweigen der Nebenfiguren ins Zentrum rückt.",
+      "promptDe": "Der vertraute Deutungsrahmen der Heldengeschichte wurde auf den Kopf gestellt, indem das Schweigen der Nebenfiguren ins Zentrum rückte.",
       "promptEn": "The familiar heroic framing is overturned by placing the silence of minor characters at the center.",
       "distractors": [
         "익숙한 영웅담을 그대로 따라",
@@ -4097,8 +4097,8 @@
       "id": "satz_c2_0019",
       "level": "c2",
       "targetKo": "작가는 정답을 바로 밝히지 않고 대화 곳곳에 작은 단서를 흘립니다.",
-      "promptDe": "Die Autorin verrät die Antwort nicht sofort, sondern streut kleine Hinweise in die Dialoge ein.",
-      "promptEn": "The writer does not reveal the answer right away, but scatters small clues throughout the dialogue.",
+      "promptDe": "Die Antwort wird nicht gleich verraten. Stattdessen finden sich in den Dialogen immer wieder kleine Hinweise.",
+      "promptEn": "The writer does not reveal the answer right away, but drops little clues throughout the dialogue.",
       "distractors": [
         "정답을 첫 문장에 밝히고",
         "대화에 아무 힌트도 남기지 않아"
@@ -4133,7 +4133,7 @@
       "id": "satz_c2_0022",
       "level": "c2",
       "targetKo": "따로 진행되던 두 서사가 마지막 장면에서 맞물리며 앞의 장면들이 새롭게 보입니다.",
-      "promptDe": "Im letzten Bild greifen die beiden getrennten Erzählstränge ineinander, wodurch die früheren Szenen in neuem Licht erscheinen.",
+      "promptDe": "In der letzten Szene greifen die beiden bislang getrennten Erzählstränge ineinander, wodurch die früheren Szenen in neuem Licht erscheinen.",
       "promptEn": "The two separate narrative threads interlock in the final scene and cast the earlier scenes in a new light.",
       "distractors": [
         "두 이야기가 끝까지 따로 남아",
@@ -4145,7 +4145,7 @@
       "id": "satz_c2_0023",
       "level": "c2",
       "targetKo": "익숙한 사건을 어린아이의 눈으로 보여 줘 관점을 살짝 비틀었습니다.",
-      "promptDe": "Das vertraute Ereignis wird aus der Sicht eines Kindes erzählt und dadurch leicht verschoben.",
+      "promptDe": "Indem das vertraute Geschehen aus der Sicht eines Kindes erzählt wird, wirkt es auf einmal ein wenig fremd.",
       "promptEn": "Showing a familiar event through a child's eyes gives the perspective a subtle twist.",
       "distractors": [
         "익숙한 시각을 그대로 두고",
@@ -4157,8 +4157,8 @@
       "id": "satz_c2_0024",
       "level": "c2",
       "targetKo": "이야기는 갈등을 다 풀지 않은 채 결말을 유보하고 독자에게 다음 장면을 맡깁니다.",
-      "promptDe": "Die Geschichte löst den Konflikt nicht vollständig, lässt den Abschluss offen und überlässt den Lesenden die nächste Szene.",
-      "promptEn": "The story leaves some conflict unresolved, defers the ending, and lets readers imagine the next scene.",
+      "promptDe": "Die Geschichte lässt einen Teil des Konflikts ungelöst, hält das Ende offen und überlässt es dem Publikum, sich die nächste Szene auszumalen.",
+      "promptEn": "The story leaves part of the conflict unresolved and keeps the ending open, letting readers imagine the next scene.",
       "distractors": [
         "갈등을 전부 풀어 버린 뒤",
         "다음 장면까지 자세히 보여 주며"
@@ -4757,8 +4757,8 @@
       "id": "satz_c2_0026",
       "level": "c2",
       "targetKo": "효율이 가장 중요하다는 전제를 숨긴 채 선택지가 하나뿐이라고 말하고 있어요.",
-      "promptDe": "Es wird behauptet, es gebe nur eine Wahl, während die Prämisse verborgen bleibt, dass Effizienz über allem steht.",
-      "promptEn": "They claim there is only one option while hiding the assumption that efficiency matters most.",
+      "promptDe": "Es wird behauptet, es gebe nur eine Option. Dabei bleibt die Prämisse unausgesprochen, dass Effizienz Vorrang hat.",
+      "promptEn": "The claim that there is only one option conceals the assumption that efficiency matters most.",
       "distractors": [
         "무엇을 중요하게 보는지 먼저 말하고",
         "다른 가치도 함께 비교하면서"
@@ -4794,7 +4794,7 @@
       "level": "c2",
       "targetKo": "갈등을 줄이려고 표현의 수위는 낮췄지만 요구의 핵심까지 지우지는 않았어요.",
       "promptDe": "Um den Konflikt zu entschärfen, wurde der Ton gemildert, ohne die Kernforderung zu streichen.",
-      "promptEn": "We toned down the wording to reduce conflict, but did not erase the core demand.",
+      "promptEn": "We toned down the wording to ease the conflict while retaining the substance of our demand.",
       "distractors": [
         "핵심 요구까지 포기하고",
         "더 강한 표현만 반복하며"
@@ -4804,9 +4804,9 @@
     {
       "id": "satz_c2_0030",
       "level": "c2",
-      "targetKo": "말하지 않았다는 이유로 침묵을 동의로 간주하면 참여하기 어려운 사람을 배제할 수 있어요.",
-      "promptDe": "Wenn Schweigen als Zustimmung gilt, können Menschen ausgeschlossen werden, denen das Sprechen schwerfällt.",
-      "promptEn": "Treating silence as consent can exclude people who find it difficult to speak up.",
+      "targetKo": "회의에서 침묵을 동의로 간주하면 토론에 참여할 여건이 되지 않는 사람이 배제될 수 있어요.",
+      "promptDe": "Wer Schweigen in einer Sitzung als Zustimmung wertet, kann Menschen ausschließen, die sich unter den gegebenen Umständen nicht an der Diskussion beteiligen können.",
+      "promptEn": "Treating silence at a meeting as consent can exclude people whose circumstances make it difficult for them to take part in the discussion.",
       "distractors": [
         "대답하지 않은 사람에게 다시 확인하고",
         "여러 참여 방식을 마련하면"
@@ -4830,7 +4830,7 @@
       "level": "c2",
       "targetKo": "한 문장만 잘라 발화를 맥락에서 떼어 내면 원래 의도와 반대로 읽힐 수 있어요.",
       "promptDe": "Wird nur ein Satz herausgeschnitten, kann eine Äußerung entgegen ihrer ursprünglichen Absicht verstanden werden.",
-      "promptEn": "Cutting out a single sentence and removing it from context can reverse its original meaning.",
+      "promptEn": "If a single sentence is taken out of context, it can be read as meaning the opposite of what was intended.",
       "distractors": [
         "앞뒤 문장을 함께 인용하고",
         "누구에게 한 말인지 밝히면"
@@ -4841,8 +4841,8 @@
       "id": "satz_c2_0033",
       "level": "c2",
       "targetKo": "늘 그래 왔다는 표현은 바꿀 수 있는 불균형을 자연스럽게 보이게 할 때가 있어요.",
-      "promptDe": "Die Wendung, es sei schon immer so gewesen, lässt veränderbare Ungleichheit manchmal natürlich wirken.",
-      "promptEn": "Saying it has always been this way can make a changeable imbalance seem natural.",
+      "promptDe": "Die Wendung, es sei schon immer so gewesen, kann eine Ungleichheit als selbstverständlich erscheinen lassen, obwohl sie sich abbauen ließe.",
+      "promptEn": "Saying it has always been this way can make an imbalance seem natural even when it could be changed.",
       "distractors": [
         "역사적 원인을 구체적으로 밝히면",
         "다른 방식이 가능하다고 보여 주면"
@@ -4853,8 +4853,8 @@
       "id": "satz_c2_0034",
       "level": "c2",
       "targetKo": "찬반 중 하나만 고르게 하면 문제 제기 방식 자체가 반박의 틀을 제한할 수 있어요.",
-      "promptDe": "Wenn nur Ja oder Nein möglich ist, kann bereits die Fragestellung den Rahmen der Einwände begrenzen.",
-      "promptEn": "Forcing a yes-or-no choice can make the question itself restrict the frame of rebuttal.",
+      "promptDe": "Wenn man nur für oder gegen etwas sein kann, kann schon die Fragestellung die Möglichkeiten des Widerspruchs einschränken.",
+      "promptEn": "If the only choices are support or opposition, the way the question is framed can limit the objections people can raise.",
       "distractors": [
         "조건부 답변도 허용하고",
         "질문 자체에 이의를 제기하게 하면"
@@ -4865,7 +4865,7 @@
       "id": "satz_c2_0035",
       "level": "c2",
       "targetKo": "서로 다른 집단의 지지를 얻으려고 핵심 용어의 모호함을 전략적으로 남겼어요.",
-      "promptDe": "Um verschiedene Gruppen anzusprechen, ließ man den zentralen Begriff strategisch mehrdeutig.",
+      "promptDe": "Um die Unterstützung verschiedener Gruppen zu gewinnen, ließ man den zentralen Begriff bewusst mehrdeutig.",
       "promptEn": "To gain support from different groups, they strategically left the key term ambiguous.",
       "distractors": [
         "누구나 같은 뜻으로 이해하도록",
@@ -4878,7 +4878,7 @@
       "level": "c2",
       "targetKo": "반박하려고 상대의 언어를 그대로 빌렸지만 오히려 그 전제를 강화하고 말았어요.",
       "promptDe": "Um zu widersprechen, übernahm man die Begriffe der Gegenseite und stärkte damit ungewollt deren Prämisse.",
-      "promptEn": "In trying to rebut the argument, we borrowed the other side's language and ended up reinforcing its assumptions.",
+      "promptEn": "Borrowing the other side's language was meant to counter the argument, but only reinforced its premise.",
       "distractors": [
         "문제의 틀을 새로 만들고",
         "그 표현이 가진 전제를 거부하며"
@@ -4900,9 +4900,9 @@
     {
       "id": "satz_c2_0038",
       "level": "c2",
-      "targetKo": "정확도가 조금 높더라도 이유를 전혀 설명할 수 없다면 설명 가능성을 더 확보해야 해요.",
-      "promptDe": "Selbst bei etwas höherer Genauigkeit muss die Erklärbarkeit verbessert werden, wenn Gründe gar nicht genannt werden können.",
-      "promptEn": "Even if accuracy is slightly higher, we need more explainability if the reasons cannot be described at all.",
+      "targetKo": "정확도가 조금 높아도 판정 근거를 전혀 제시할 수 없다면 설명 가능성을 더 확보해야 해요.",
+      "promptDe": "Selbst bei etwas höherer Genauigkeit muss die Erklärbarkeit verbessert werden, wenn sich die Entscheidungen überhaupt nicht begründen lassen.",
+      "promptEn": "Even if accuracy is slightly higher, the decisions need to be more explainable if there is no way to give reasons for them.",
       "distractors": [
         "이유를 묻지 못하게 하고",
         "정확도 숫자 하나만 공개하며"
@@ -4936,9 +4936,9 @@
     {
       "id": "satz_c2_0041",
       "level": "c2",
-      "targetKo": "자동 판정이 틀릴 수 있는 만큼 당사자가 설명을 요구할 이의 제기 절차를 마련해야 해요.",
-      "promptDe": "Da automatische Entscheidungen falsch sein können, braucht es ein Verfahren, über das Betroffene eine Erklärung verlangen können.",
-      "promptEn": "Because automated decisions can be wrong, there must be an appeals process through which affected people can request an explanation.",
+      "targetKo": "자동 판정의 오류에 대비해 당사자가 재심사와 근거 설명을 요구할 이의 제기 절차를 마련해야 해요.",
+      "promptDe": "Für mögliche Fehler bei automatisierten Entscheidungen braucht es ein Einspruchsverfahren, in dem Betroffene eine erneute Prüfung und eine Begründung verlangen können.",
+      "promptEn": "To address possible errors in automated decisions, there must be an appeals process through which affected people can request a new review and an explanation.",
       "distractors": [
         "자동 결과는 틀릴 수 없다고 보고",
         "당사자의 질문을 받지 않은 채"
@@ -4961,8 +4961,8 @@
       "id": "satz_c2_0043",
       "level": "c2",
       "targetKo": "학습 자료를 공개하기 어렵더라도 데이터의 출처와 수집 동의 여부는 소명해야 해요.",
-      "promptDe": "Auch wenn Trainingsdaten nicht vollständig offengelegt werden können, müssen Herkunft und Einwilligung zur Erhebung belegt werden.",
-      "promptEn": "Even when training data cannot be fully disclosed, its source and consent status must be accounted for.",
+      "promptDe": "Auch wenn die Trainingsdaten nur schwer offenzulegen sind, muss dargelegt werden, woher sie stammen und ob die Erhebung mit Einwilligung erfolgte.",
+      "promptEn": "Even if the training data are difficult to disclose, it is necessary to substantiate where they came from and whether consent was obtained to collect them.",
       "distractors": [
         "어디서 모았는지 모른 채 사용하고",
         "동의 여부를 확인하지 않은 채"
@@ -4998,7 +4998,7 @@
       "level": "c2",
       "targetKo": "평균적인 이용자만 기준으로 삼으면 예외 사례를 제대로 처리하기 어려워요.",
       "promptDe": "Wenn nur durchschnittliche Nutzer als Maßstab dienen, lassen sich Ausnahmefälle schwer angemessen bearbeiten.",
-      "promptEn": "If the system is designed only around average users, it will struggle to handle edge cases properly.",
+      "promptEn": "Using only typical users as a benchmark makes it difficult to handle edge cases properly.",
       "distractors": [
         "다양한 이용 조건을 시험하고",
         "드문 상황도 미리 수집하면"
@@ -5009,8 +5009,8 @@
       "id": "satz_c2_0047",
       "level": "c2",
       "targetKo": "안전을 위한 장치라도 목적과 기간을 정해 감시 범위를 제한해야 해요.",
-      "promptDe": "Auch Sicherheitsmaßnahmen brauchen einen klaren Zweck und Zeitraum, um den Umfang der Überwachung zu begrenzen.",
-      "promptEn": "Even a safety measure needs a defined purpose and duration to limit the scope of surveillance.",
+      "promptDe": "Auch bei einer Sicherheitsmaßnahme muss der Umfang der Überwachung begrenzt werden, indem Zweck und Dauer festgelegt werden.",
+      "promptEn": "Even for a safety measure, the scope of surveillance must be limited by defining its purpose and duration.",
       "distractors": [
         "필요가 끝나도 계속 수집하고",
         "무엇에 쓸지 정하지 않은 채"
@@ -5020,9 +5020,9 @@
     {
       "id": "satz_c2_0048",
       "level": "c2",
-      "targetKo": "처음에 동의했더라도 나중에 데이터 제공을 철회할 권리를 보장해야 합니다.",
-      "promptDe": "Auch nach einer anfänglichen Einwilligung muss das Recht gewährleistet sein, die Datenfreigabe später zu widerrufen.",
-      "promptEn": "Even after initial consent, people must retain the right to withdraw permission to use their data.",
+      "targetKo": "처음에 동의했더라도 나중에 데이터 제공에 대한 동의를 철회할 권리를 보장해야 합니다.",
+      "promptDe": "Auch nach einer anfänglichen Einwilligung muss das Recht gewahrt bleiben, die Einwilligung zur Bereitstellung der Daten später zu widerrufen.",
+      "promptEn": "Even after giving initial consent, people must be guaranteed the right to withdraw their consent to provide data.",
       "distractors": [
         "한 번 동의하면 바꿀 수 없다고 하고",
         "철회 방법을 알리지 않은 채"
@@ -10341,7 +10341,7 @@
       "id": "satz_c2_0055",
       "level": "c2",
       "targetKo": "명절 행사에 관한 의사결정권이 특정 가족 구성원에게 집중되는 과정을 인터뷰로 분석했다.",
-      "promptDe": "Anhand von Interviews wurde untersucht, wie sich die Entscheidungsbefugnis über Feiertagsfeiern bei einzelnen Familienmitgliedern konzentriert.",
+      "promptDe": "Anhand von Interviews wurde untersucht, wie die Entscheidungsbefugnis über Familienfeiern an Feiertagen zunehmend bei bestimmten Familienmitgliedern liegt.",
       "promptEn": "Interviews were used to analyze how decision-making power over holiday events becomes concentrated among particular family members.",
       "distractors": [
         "역사가",
@@ -10364,9 +10364,9 @@
     {
       "id": "satz_c2_0057",
       "level": "c2",
-      "targetKo": "회의록에는 당사자의 의견과 다른 사람이 대신 말한 대리 발화를 구분해 기록했다.",
-      "promptDe": "Im Protokoll wurden eigene Äußerungen der Betroffenen von Aussagen unterschieden, die andere stellvertretend für sie machten.",
-      "promptEn": "The minutes distinguished the affected person's own views from statements made by someone else on their behalf.",
+      "targetKo": "회의록에는 당사자가 직접 밝힌 의견과 대리 발화를 구분해 각각 기록했다.",
+      "promptDe": "Das Protokoll hielt getrennt fest, was die Betroffenen selbst sagten und was stellvertretend für sie geäußert wurde.",
+      "promptEn": "The minutes recorded separately what those directly affected said themselves and what was said on their behalf.",
       "distractors": [
         "기록만",
         "기록을"
@@ -10377,8 +10377,8 @@
       "id": "satz_c2_0058",
       "level": "c2",
       "targetKo": "체면을 지키려고 가족 모임 예산보다 많은 돈을 쓰자는 말이 나왔어요.",
-      "promptDe": "Bei der Familienfeier schlug jemand vor, mehr als geplant auszugeben, um das Gesicht zu wahren.",
-      "promptEn": "At the family gathering, someone suggested spending more than budgeted to save face.",
+      "promptDe": "Um das Gesicht zu wahren, schlug jemand vor, mehr auszugeben, als für das Familientreffen eingeplant war.",
+      "promptEn": "Someone suggested exceeding the budget for the family gathering to save face.",
       "distractors": [
         "연출을",
         "영원히"
@@ -10413,8 +10413,8 @@
       "id": "satz_c2_0061",
       "level": "c2",
       "targetKo": "이 글은 가족회의에서 발언 순서와 호칭이 만들어 내는 말의 위계를 분석한다.",
-      "promptDe": "Der Text analysiert die sprachliche Hierarchie, die in Familiengesprächen durch Redereihenfolge und Anreden entsteht.",
-      "promptEn": "The text analyzes the hierarchy of speech created by speaking order and forms of address in family discussions.",
+      "promptDe": "Der Text untersucht, wie die Reihenfolge der Wortmeldungen und die Anredeformen bei Familienbesprechungen eine sprachliche Hierarchie entstehen lassen.",
+      "promptEn": "The text analyzes the hierarchy created at family meetings by the order in which people speak and the forms of address they use.",
       "distractors": [
         "손님이에요",
         "순응"
@@ -10437,7 +10437,7 @@
       "id": "satz_c2_0063",
       "level": "c2",
       "targetKo": "관계가 악화될 우려도 불복의 비용에 포함되므로 침묵을 자발적 동의로 단정할 수 없다.",
-      "promptDe": "Auch die Sorge um eine beschädigte Beziehung gehört zu den Kosten des Widerspruchs; Schweigen ist deshalb nicht ohne Weiteres freiwillige Zustimmung.",
+      "promptDe": "Auch die Sorge, eine Beziehung zu belasten, zählt zu den Kosten des Widerspruchs. Schweigen kann daher nicht ohne Weiteres als freiwillige Zustimmung gelten.",
       "promptEn": "The fear of damaging a relationship is also a cost of dissent, so silence cannot simply be assumed to mean voluntary agreement.",
       "distractors": [
         "동의의",
@@ -10449,8 +10449,8 @@
       "id": "satz_c2_0064",
       "level": "c2",
       "targetKo": "권력을 호명한다는 것은 누가 결정하고 누가 그 결과를 감당하는지 명시하는 일이다.",
-      "promptDe": "Macht zu benennen bedeutet, ausdrücklich festzuhalten, wer entscheidet und wer die Folgen trägt.",
-      "promptEn": "Naming power means making explicit who decides and who bears the consequences.",
+      "promptDe": "Machtverhältnisse zu benennen heißt, deutlich zu machen, wer entscheidet und wer die Folgen trägt.",
+      "promptEn": "Naming power relations means making clear who makes the decisions and who bears the consequences.",
       "distractors": [
         "형식이",
         "호명의"
@@ -10462,7 +10462,7 @@
       "level": "c2",
       "targetKo": "참석자들은 가족 행사 비용을 정하기 전에 모두의 의견을 확인하는 절차를 요구했다.",
       "promptDe": "Die Beteiligten verlangten ein Verfahren, in dem vor der Festlegung der Kosten einer Familienfeier alle Meinungen eingeholt werden.",
-      "promptEn": "Participants asked for a procedure that would seek everyone's views before deciding the costs of a family event.",
+      "promptEn": "The participants demanded a process for hearing everyone's views before setting the budget for a family event.",
       "distractors": [
         "되지",
         "되찾자고"
@@ -10473,7 +10473,7 @@
       "id": "satz_c2_0066",
       "level": "c2",
       "targetKo": "가족 행사 비용을 정하는 절차를 기록하자 같은 다툼이 줄었어요.",
-      "promptDe": "Seit wir festgehalten haben, wie über die Kosten von Familienfeiern entschieden wird, gibt es darüber weniger Streit.",
+      "promptDe": "Seit wir festgehalten haben, wie über die Kosten von Familienfeiern entschieden wird, flammen dieselben Streitigkeiten seltener auf.",
       "promptEn": "Once we documented how costs for family events would be decided, we had fewer repeat arguments.",
       "distractors": [
         "칭찬이",
@@ -10496,9 +10496,9 @@
     {
       "id": "satz_c2_0068",
       "level": "c2",
-      "targetKo": "사진집의 기억의 편집은 어떤 장면을 남기고 어떤 인물을 제외했는지에서 드러난다.",
-      "promptDe": "Die Bearbeitung von Erinnerungen im Fotoband zeigt sich darin, welche Szenen erhalten und welche Personen ausgeschlossen wurden.",
-      "promptEn": "The editing of memory in the photo collection becomes visible in the scenes preserved and the people left out.",
+      "targetKo": "사진집에서 기억의 편집은 어느 장면을 남기고 어느 인물을 제외했는지에서 드러난다.",
+      "promptDe": "Wie der Fotoband Erinnerungen bearbeitet, zeigt sich daran, welche Szenen er festhält und welche Personen er auslässt.",
+      "promptEn": "How the photo book edits memory is evident in the scenes it retains and the people it leaves out.",
       "distractors": [
         "쓰고",
         "아니게"
@@ -10520,9 +10520,9 @@
     {
       "id": "satz_c2_0070",
       "level": "c2",
-      "targetKo": "이 논문은 가족 호칭이 친밀함과 권력 관계를 함께 드러낸다는 점에서 호칭의 정치를 논한다.",
-      "promptDe": "Die Arbeit erörtert die Politik der Anrede, da familiäre Bezeichnungen sowohl Nähe als auch Machtverhältnisse ausdrücken.",
-      "promptEn": "The paper discusses the politics of address, arguing that family terms express both intimacy and power relations.",
+      "targetKo": "이 논문은 가족 내 호칭에 친밀함과 권력 관계가 함께 드러난다는 점에 주목해 호칭의 정치를 논한다.",
+      "promptDe": "Die Arbeit diskutiert die Politik der Anrede und zeigt, wie Anredeformen innerhalb einer Familie zugleich Nähe und Machtverhältnisse ausdrücken.",
+      "promptEn": "The paper discusses the politics of address, focusing on how forms of address within a family convey both intimacy and power relations.",
       "distractors": [
         "주인이",
         "주체가"
@@ -10532,9 +10532,9 @@
     {
       "id": "satz_c2_0071",
       "level": "c2",
-      "targetKo": "에세이는 '망각의 예절'을 상처를 되묻지 않는 배려로 설명하면서도 기록의 필요성을 강조한다.",
-      "promptDe": "Der Essay beschreibt die „Etikette des Vergessens“ als Rücksicht, die schmerzhafte Fragen vermeidet, betont aber zugleich die Notwendigkeit der Dokumentation.",
-      "promptEn": "The essay describes an “etiquette of forgetting” as the consideration shown by not reopening painful questions, while also stressing the need for records.",
+      "targetKo": "에세이는 '망각의 예절'을 지난 상처를 다시 들추지 않는 배려로 설명하면서도 기록의 필요성을 강조한다.",
+      "promptDe": "Der Essay beschreibt die „Etikette des Vergessens“ als Rücksicht, die alte Wunden nicht wieder aufreißt, betont aber zugleich, wie wichtig es ist, Geschehenes festzuhalten.",
+      "promptEn": "The essay describes an “etiquette of forgetting” as the consideration shown by not reopening old wounds, while also stressing the need to keep records.",
       "distractors": [
         "기대하는",
         "표지"
@@ -10556,9 +10556,9 @@
     {
       "id": "satz_c2_0073",
       "level": "c2",
-      "targetKo": "주인공의 호명의 거부는 자신을 가족 역할로만 부르는 방식에 대한 저항으로 읽을 수 있다.",
-      "promptDe": "Die Weigerung der Hauptfigur, eine bestimmte Anrede anzunehmen, lässt sich als Widerstand gegen die Reduktion auf eine Familienrolle lesen.",
-      "promptEn": "The protagonist's refusal of a form of address can be read as resistance to being defined solely by a family role.",
+      "targetKo": "주인공이 보여 준 호명의 거부는 자신을 가족 역할로만 부르는 데 대한 저항으로 읽힌다.",
+      "promptDe": "Die Weigerung der Hauptfigur, diese Anrede anzunehmen, lässt sich als Widerstand dagegen lesen, auf eine Familienrolle reduziert zu werden.",
+      "promptEn": "The protagonist's refusal of the address can be read as resistance to being defined solely by a family role.",
       "distractors": [
         "하지",
         "혈연으로만"
@@ -10568,9 +10568,9 @@
     {
       "id": "satz_c2_0074",
       "level": "c2",
-      "targetKo": "전시의 공동 기억은 공식 기록뿐 아니라 주민들의 서로 다른 증언을 통해 구성된다.",
-      "promptDe": "Die gemeinsame Erinnerung der Ausstellung entsteht aus offiziellen Aufzeichnungen und unterschiedlichen Aussagen der Bevölkerung.",
-      "promptEn": "The exhibition's shared memory is shaped by residents' differing testimonies as well as official records.",
+      "targetKo": "전시는 공식 기록뿐 아니라 주민들의 서로 다른 증언을 엮어 공동 기억을 구성한다.",
+      "promptDe": "Die Ausstellung verknüpft offizielle Aufzeichnungen mit unterschiedlichen Zeugenaussagen von Anwohnern und formt daraus eine gemeinsame Erinnerung.",
+      "promptEn": "The exhibition brings together official records and residents' differing accounts to construct a shared memory.",
       "distractors": [
         "손님만은",
         "손님이에요"
@@ -10582,7 +10582,7 @@
       "level": "c2",
       "targetKo": "소설에서 말의 유산은 후대가 반복하거나 거부하는 가족의 표현과 가치관으로 나타난다.",
       "promptDe": "Im Roman zeigt sich das sprachliche Erbe in familiären Ausdrücken und Wertvorstellungen, die spätere Generationen übernehmen oder ablehnen.",
-      "promptEn": "In the novel, the legacy of words appears in family expressions and values that later generations repeat or reject.",
+      "promptEn": "In the novel, a family's linguistic legacy emerges through the expressions and values that later generations repeat or reject.",
       "distractors": [
         "동의의",
         "됐어요"
@@ -10592,8 +10592,8 @@
     {
       "id": "satz_c2_0076",
       "level": "c2",
-      "targetKo": "별명으로만 불리던 인물이 이름을 되찾다 보니 독자도 그 인물의 삶을 새롭게 보게 된다.",
-      "promptDe": "Als die Figur, die bisher nur einen Spitznamen trug, ihren eigenen Namen zurückgewinnt, sehen auch die Lesenden ihr Leben neu.",
+      "targetKo": "별명으로만 불리던 인물이 이름을 되찾으면서 독자도 그 인물의 삶을 새롭게 보게 된다.",
+      "promptDe": "Als die Figur, die bisher nur beim Spitznamen genannt wurde, ihren Namen zurückgewinnt, erscheint ihr Leben auch für die Leserschaft in einem neuen Licht.",
       "promptEn": "As a character previously known only by a nickname reclaims their name, readers also begin to see their life differently.",
       "distractors": [
         "앨범에서",
@@ -10605,7 +10605,7 @@
       "id": "satz_c2_0077",
       "level": "c2",
       "targetKo": "전시 기획자는 사진의 순서를 바꾸어 기억을 재배치하고 기존의 사건 해석에 질문을 던진다.",
-      "promptDe": "Die Ausstellungskuration ordnet durch eine veränderte Reihenfolge der Fotos Erinnerungen neu und hinterfragt die bisherige Deutung des Ereignisses.",
+      "promptDe": "Bei der Konzeption der Ausstellung werden die Fotos anders angeordnet. So werden auch die Erinnerungen neu geordnet und die bisherige Deutung des Ereignisses infrage gestellt.",
       "promptEn": "By changing the order of the photographs, the curator rearranges memories and questions the established interpretation of the event.",
       "distractors": [
         "별명",
@@ -16412,9 +16412,9 @@
     {
       "id": "satz_c2_0081",
       "level": "c2",
-      "targetKo": "'위원회가 결정했다'라는 주어 선택은 '결정이 내려졌다'보다 행위자를 분명히 드러낸다.",
-      "promptDe": "Die Subjektwahl in „Der Ausschuss entschied“ benennt die Handelnden deutlicher als „Eine Entscheidung wurde getroffen“.",
-      "promptEn": "Choosing the subject in “The committee decided” identifies the actor more clearly than “A decision was made.”",
+      "targetKo": "‘위원회가 결정했다’의 주어 선택은 ‘결정이 내려졌다’에 비해 누가 결정했는지를 분명히 드러낸다.",
+      "promptDe": "„Der Ausschuss entschied“ nennt den Ausschuss als Subjekt und macht so deutlicher, wer gehandelt hat, als „Eine Entscheidung wurde getroffen“.",
+      "promptEn": "Making “the committee” the subject in “The committee decided” identifies who acted more clearly than “A decision was made.”",
       "distractors": [
         "담론 전제",
         "은유 체계"
@@ -16437,7 +16437,7 @@
       "id": "satz_c2_0083",
       "level": "c2",
       "targetKo": "민원을 범죄의 언어로 설명하는 범주 이동은 대응의 정당성을 따질 때 검토해야 한다.",
-      "promptDe": "Ein Kategorienwechsel, der Beschwerden in der Sprache des Strafrechts beschreibt, sollte bei der Prüfung der Angemessenheit einer Reaktion berücksichtigt werden.",
+      "promptDe": "Bei der Prüfung, ob die Reaktion gerechtfertigt ist, sollte man den Kategorienwechsel beachten, durch den Beschwerden in der Sprache der Kriminalität beschrieben werden.",
       "promptEn": "A category shift that describes complaints in the language of crime should be examined when assessing whether the response is justified.",
       "distractors": [
         "담론 전제",
@@ -16449,7 +16449,7 @@
       "id": "satz_c2_0084",
       "level": "c2",
       "targetKo": "분석의 시간 틀을 한 주로 제한하면 수년간 누적된 문제를 놓칠 수 있다.",
-      "promptDe": "Ein auf eine Woche begrenzter Analyserahmen kann Probleme übersehen, die sich über Jahre angesammelt haben.",
+      "promptDe": "Wird der Zeitraum der Analyse auf eine Woche begrenzt, können Probleme übersehen werden, die sich über Jahre angesammelt haben.",
       "promptEn": "Limiting the analytical time frame to one week may miss problems that have accumulated over years.",
       "distractors": [
         "담론 전제",
@@ -16462,7 +16462,7 @@
       "level": "c2",
       "targetKo": "안전과 자유라는 대비 쌍만으로 정책을 설명하면 두 가치를 함께 지키는 방안이 가려질 수 있다.",
       "promptDe": "Wer eine Maßnahme nur als Gegensatz von Sicherheit und Freiheit darstellt, kann Lösungen ausblenden, die beides schützen.",
-      "promptEn": "Explaining a policy only through the contrast pair of safety and freedom may obscure options that protect both.",
+      "promptEn": "Framing a policy solely as a choice between safety and freedom may obscure options that protect both.",
       "distractors": [
         "담론 전제",
         "은유 체계"
@@ -16472,9 +16472,9 @@
     {
       "id": "satz_c2_0086",
       "level": "c2",
-      "targetKo": "기사의 인용 권위가 직함에만 기대고 있다면 발언을 뒷받침하는 자료도 확인해야 한다.",
-      "promptDe": "Stützt sich die Autorität eines Zitats im Artikel allein auf einen Titel, sollten auch die Belege für die Aussage geprüft werden.",
-      "promptEn": "If the authority of a quotation in an article rests solely on a title, the evidence supporting the statement should also be checked.",
+      "targetKo": "기사에서 인용 권위가 화자의 직함에만 기대고 있다면 발언을 뒷받침하는 자료도 확인해야 한다.",
+      "promptDe": "Wenn eine im Artikel zitierte Aussage allein wegen der Stellung der zitierten Person Gewicht hat, müssen auch die Belege für die Aussage geprüft werden.",
+      "promptEn": "If a statement quoted in an article carries weight solely because of the speaker's position, the evidence supporting that statement must also be checked.",
       "distractors": [
         "담론 전제",
         "은유 체계"
@@ -16508,9 +16508,9 @@
     {
       "id": "satz_c2_0089",
       "level": "c2",
-      "targetKo": "논문은 연설의 청자 설정을 분석하며, ‘우리’라는 호칭이 누구를 포함하고 누구를 배제하는지 살폈다.",
-      "promptDe": "Die Studie untersucht, an wen sich die Rede richtet, und fragt, wen die Anrede „wir“ ein- oder ausschließt.",
-      "promptEn": "The study examines how the speech frames its audience and asks whom the word ‘we’ includes or excludes.",
+      "targetKo": "논문은 연설의 청자 설정을 분석하며, ‘우리’라는 대명사가 누구를 포함하고 누구를 배제하는지 살핀다.",
+      "promptDe": "Die Studie untersucht, wie die Rede ihr Publikum anspricht und wen das Pronomen „wir“ ein- oder ausschließt.",
+      "promptEn": "The paper examines how the speech positions its audience and whom the pronoun “we” includes or excludes.",
       "distractors": [
         "담론 전제",
         "은유 체계"
@@ -16546,7 +16546,7 @@
       "level": "c2",
       "targetKo": "공식 어조를 유지하더라도 누가 어떤 결정을 내렸는지는 분명히 밝혀야 한다.",
       "promptDe": "Auch in einem offiziellen Ton sollte klar benannt werden, wer welche Entscheidung getroffen hat.",
-      "promptEn": "Even when using a formal tone, it should be clear who made each decision.",
+      "promptEn": "Even in a formal statement, it must be clear who made each decision.",
       "distractors": [
         "제도적 권한",
         "위임 범위"
@@ -16568,9 +16568,9 @@
     {
       "id": "satz_c2_0094",
       "level": "c2",
-      "targetKo": "기록 의무가 느슨하면 나중에 기억을 선택적으로 제시할 여지가 생겨요.",
-      "promptDe": "Bei einer laxen Dokumentationspflicht entsteht Spielraum, Erinnerungen später selektiv darzustellen.",
-      "promptEn": "If record-keeping requirements are lax, there is room to present recollections selectively later.",
+      "targetKo": "기록 의무가 느슨하면 당시 상황을 나중에 기억에 의존해 선택적으로 설명할 여지가 생겨요.",
+      "promptDe": "Bei laxer Dokumentationspflicht besteht die Möglichkeit, das damalige Geschehen später aus dem Gedächtnis selektiv darzustellen.",
+      "promptEn": "If record-keeping requirements are lax, people have room to give a selective account of what happened based on memory.",
       "distractors": [
         "제도적 권한",
         "공식 어조"
@@ -16582,7 +16582,7 @@
       "level": "c2",
       "targetKo": "감사 보고서는 판단에 재량의 여지가 있더라도 그 기준은 공개해야 한다고 지적했다.",
       "promptDe": "Der Prüfbericht hält fest, dass Entscheidungsspielraum bestehen kann, die Kriterien dafür aber offengelegt werden müssen.",
-      "promptEn": "The audit report notes that there may be room for discretion, but the criteria for using it should be public.",
+      "promptEn": "The audit report notes that there may be room for discretion but that the criteria for exercising it must be made public.",
       "distractors": [
         "제도적 권한",
         "공식 어조"
@@ -16593,8 +16593,8 @@
       "id": "satz_c2_0096",
       "level": "c2",
       "targetKo": "항의 창구의 독립성을 평가하려면 담당자의 소속뿐 아니라 결정 권한도 살펴야 한다.",
-      "promptDe": "Um die Unabhängigkeit einer Beschwerdestelle zu beurteilen, müssen neben ihrer organisatorischen Zugehörigkeit auch ihre Entscheidungsbefugnisse betrachtet werden.",
-      "promptEn": "Assessing a complaints channel's independence requires examining its decision-making powers as well as its organizational position.",
+      "promptDe": "Um die Unabhängigkeit einer Beschwerdestelle zu beurteilen, muss man prüfen, welcher Organisationseinheit die Zuständigen angehören und welche Entscheidungsbefugnisse sie haben.",
+      "promptEn": "To assess the independence of a complaint channel, examine where the staff responsible sit in the organization and what authority they have to make decisions.",
       "distractors": [
         "제도적 권한",
         "공식 어조"
@@ -16616,9 +16616,9 @@
     {
       "id": "satz_c2_0098",
       "level": "c2",
-      "targetKo": "관행에 대한 호소만으로는 결정의 타당성을 입증할 수 없어요.",
-      "promptDe": "Die bloße Berufung auf eine gängige Praxis belegt noch nicht, dass eine Entscheidung gerechtfertigt ist.",
-      "promptEn": "An appeal to established practice alone does not establish that a decision is justified.",
+      "targetKo": "관행에 대한 호소만으로는 그 결정이 이번 사안에도 타당하다는 근거를 제시하기 어려워요.",
+      "promptDe": "Die bloße Berufung auf die gängige Praxis liefert kaum Belege dafür, dass die Entscheidung auch in diesem Fall sachgerecht ist.",
+      "promptEn": "Appealing to established practice alone does little to show that the decision is justified in this particular case.",
       "distractors": [
         "제도적 권한",
         "공식 어조"
@@ -16653,8 +16653,8 @@
       "id": "satz_c2_0101",
       "level": "c2",
       "targetKo": "권한 위임장 없이 대행하면 그 결정의 권한 근거가 불분명해질 수 있어요.",
-      "promptDe": "Ohne schriftliche Vollmacht kann unklar bleiben, auf welcher Grundlage diese Entscheidung getroffen wurde.",
-      "promptEn": "Without a written delegation of authority, the basis for that decision may be unclear.",
+      "promptDe": "Wer ohne schriftliche Vollmacht stellvertretend handelt, lässt womöglich offen, worauf die Befugnis zu der Entscheidung beruht.",
+      "promptEn": "If someone acts on another's behalf without written authorization, the basis for their authority to make the decision may be unclear.",
       "distractors": [
         "제도적 권한",
         "공식 어조"
@@ -16690,7 +16690,7 @@
       "level": "c2",
       "targetKo": "회고록의 선택적 기억을 검토하기 위해 당시의 편지와 일기를 함께 읽었다.",
       "promptDe": "Um die selektive Erinnerung in den Memoiren zu prüfen, wurden auch Briefe und Tagebücher aus jener Zeit gelesen.",
-      "promptEn": "Letters and diaries from the period were read alongside the memoir to examine its selective memory.",
+      "promptEn": "The memoir was read alongside letters and diaries from the time to examine which memories it chose to include.",
       "distractors": [
         "서술 시점",
         "증언의 배치"
@@ -16701,8 +16701,8 @@
       "id": "satz_c2_0105",
       "level": "c2",
       "targetKo": "전시에서 증언의 배치가 주변부에 치우치면 일부 경험이 덜 주목받을 수 있어요.",
-      "promptDe": "Werden Zeugnisse in einer Ausstellung am Rand platziert, können manche Erfahrungen weniger Beachtung finden.",
-      "promptEn": "If testimony is placed at the margins of an exhibition, some experiences may receive less attention.",
+      "promptDe": "Wenn Zeugenaussagen in einer Ausstellung überwiegend am Rand platziert werden, können manche Erfahrungen weniger Beachtung finden.",
+      "promptEn": "When most of the testimonies in an exhibition are placed at the margins, some experiences may receive less attention.",
       "distractors": [
         "서술 시점",
         "선택적 기억"
@@ -16736,7 +16736,7 @@
     {
       "id": "satz_c2_0108",
       "level": "c2",
-      "targetKo": "이 책은 전쟁 경험을 말하지 못한 이들을 '침묵의 세대'로 부르며 그 침묵의 이유를 묻는다.",
+      "targetKo": "이 책은 전쟁 경험을 말하지 못한 이들을 '침묵의 세대'라고 부르며 그 침묵의 이유를 묻는다.",
       "promptDe": "Das Buch bezeichnet Menschen, die nicht über ihre Kriegserfahrungen sprechen konnten, als „schweigende Generation“ und fragt nach den Gründen ihres Schweigens.",
       "promptEn": "The book calls those unable to speak about their wartime experiences a “silent generation” and asks why they remained silent.",
       "distractors": [
@@ -16749,7 +16749,7 @@
       "id": "satz_c2_0109",
       "level": "c2",
       "targetKo": "기념 문장을 작성할 때는 역사적 사건의 의미와 현재의 정치적 해석을 구분해야 한다.",
-      "promptDe": "Beim Verfassen eines Gedenktextes sollten die Bedeutung des historischen Ereignisses und seine heutige politische Deutung unterschieden werden.",
+      "promptDe": "Beim Verfassen eines Gedenktextes muss man zwischen der Bedeutung des historischen Ereignisses und seiner heutigen politischen Deutung unterscheiden.",
       "promptEn": "Writing a commemorative statement requires distinguishing the meaning of the historical event from its current political interpretation.",
       "distractors": [
         "서술 시점",
@@ -16761,8 +16761,8 @@
       "id": "satz_c2_0110",
       "level": "c2",
       "targetKo": "역사 연구팀은 기록 공백을 추측으로 메우지 않고 확인된 사실과 미확인 부분을 구분했다.",
-      "promptDe": "Das historische Forschungsteam füllte Lücken in den Aufzeichnungen nicht mit Vermutungen, sondern unterschied zwischen belegten Tatsachen und offenen Fragen.",
-      "promptEn": "The history research team did not fill gaps in the record with guesses; it separated established facts from open questions.",
+      "promptDe": "Das historische Forschungsteam füllte die Lücken in den Aufzeichnungen nicht mit Vermutungen, sondern unterschied zwischen belegten und unbestätigten Angaben.",
+      "promptEn": "The historical research team left gaps in the record unfilled rather than guessing, distinguishing established facts from details it could not verify.",
       "distractors": [
         "서술 시점",
         "선택적 기억"
@@ -16797,8 +16797,8 @@
       "id": "satz_c2_0113",
       "level": "c2",
       "targetKo": "저자는 불편한 사건의 자료를 남기지 않는 관행을 '망각 설계'라고 부른다.",
-      "promptDe": "Der Autor bezeichnet die Praxis, unbequeme Ereignisse nicht zu dokumentieren, als „geplantes Vergessen“.",
-      "promptEn": "The author calls the practice of leaving uncomfortable events undocumented “designed forgetting.”",
+      "promptDe": "Im Text wird die Praxis, unbequeme Ereignisse nicht zu dokumentieren, als „geplantes Vergessen“ bezeichnet.",
+      "promptEn": "The author calls the practice of leaving uncomfortable events undocumented “engineered forgetting.”",
       "distractors": [
         "서술 시점",
         "선택적 기억"
@@ -16809,7 +16809,7 @@
       "id": "satz_c2_0114",
       "level": "c2",
       "targetKo": "박물관은 어떤 유산을 누구의 관점에서 전달할지를 계승 쟁점으로 제시했다.",
-      "promptDe": "Das Museum stellte die Frage, welches Erbe aus wessen Perspektive weitergegeben wird, als zentrales Problem der Überlieferung dar.",
+      "promptDe": "Das Museum stellte zur Diskussion, welches Erbe weitergegeben werden soll und aus wessen Perspektive.",
       "promptEn": "The museum presented the question of which heritage is passed on, and from whose perspective, as an issue of cultural transmission.",
       "distractors": [
         "서술 시점",
@@ -16821,8 +16821,8 @@
       "id": "satz_c2_0115",
       "level": "c2",
       "targetKo": "명령형 공지에 조치의 이유를 덧붙이면 이용자가 요구 사항을 이해하는 데 도움이 된다.",
-      "promptDe": "Eine Begründung in einer anweisenden Mitteilung hilft Nutzenden, die Anforderungen zu verstehen.",
-      "promptEn": "Adding the reason for a measure to an imperative notice helps users understand what is required.",
+      "promptDe": "Wird in einer Mitteilung in Befehlsform der Grund für die Maßnahme genannt, können die Nutzenden die Anforderungen besser verstehen.",
+      "promptEn": "Explaining the reason for a measure in a notice phrased as a command helps users understand what is required.",
       "distractors": [
         "전문 장벽",
         "불가피 수사"
@@ -16856,9 +16856,9 @@
     {
       "id": "satz_c2_0118",
       "level": "c2",
-      "targetKo": "전문가 위임은 기술적 판단을 도울 수 있지만 정책 결정의 책임까지 대신하지는 않는다.",
-      "promptDe": "Die Übertragung von Aufgaben an Fachleute kann technische Urteile unterstützen, ersetzt aber nicht die Verantwortung für politische Entscheidungen.",
-      "promptEn": "Delegating tasks to experts can support technical judgments but does not replace responsibility for policy decisions.",
+      "targetKo": "전문가 위임으로 기술적 판단의 도움을 받더라도 정책 결정의 책임은 결정권자에게 남는다.",
+      "promptDe": "Auch wenn Fachleute durch die Übertragung technischer Aufgaben zur Entscheidungsfindung beitragen, behalten die Entscheidungsträger die Verantwortung für die Politikentscheidung.",
+      "promptEn": "Delegating technical work to experts can inform the decision, but responsibility for the policy remains with the decision-makers.",
       "distractors": [
         "명령형 공지",
         "전문 장벽"
@@ -16892,9 +16892,9 @@
     {
       "id": "satz_c2_0121",
       "level": "c2",
-      "targetKo": "해고를 ‘정리’라는 완곡어법으로만 표현하면 일자리를 잃는 사람이 가려져요.",
-      "promptDe": "Wenn eine Entlassung nur als „Umstrukturierung“ umschrieben wird, gerät aus dem Blick, dass jemand seine Stelle verliert.",
-      "promptEn": "Calling a dismissal merely a “restructuring” can obscure that someone is losing their job.",
+      "targetKo": "해고를 '인력 정리'라는 완곡어법으로만 표현하면 누가 일자리를 잃고 누가 결정했는지 가려져요.",
+      "promptDe": "Wenn Entlassungen nur mit dem Euphemismus „Personalanpassung“ umschrieben werden, kann aus dem Blick geraten, wer seine Stelle verliert und wer die Entscheidung getroffen hat.",
+      "promptEn": "Calling layoffs “workforce adjustments” can obscure who loses their job and who made the decision.",
       "distractors": [
         "명령형 공지",
         "전문 장벽"
@@ -16904,9 +16904,9 @@
     {
       "id": "satz_c2_0122",
       "level": "c2",
-      "targetKo": "청중 분할에 따라 내부와 외부에 다른 설명을 했다면 두 설명의 차이를 검토해야 한다.",
-      "promptDe": "Wurden internen und externen Zielgruppen unterschiedliche Erklärungen gegeben, sollten die Unterschiede geprüft werden.",
-      "promptEn": "If audience segmentation led to different explanations for internal and external audiences, those differences need to be examined.",
+      "targetKo": "청중 분할에 따라 내부와 외부에 서로 다른 설명을 했다면 그 차이가 타당한지 검토해야 한다.",
+      "promptDe": "Wurden die Adressaten in interne und externe Gruppen aufgeteilt und jeweils unterschiedlich informiert, muss geprüft werden, ob die Unterschiede gerechtfertigt sind.",
+      "promptEn": "If the audience was split into internal and external groups and each was given a different explanation, we need to check whether the differences were justified.",
       "distractors": [
         "명령형 공지",
         "전문 장벽"
@@ -16917,7 +16917,7 @@
       "id": "satz_c2_0123",
       "level": "c2",
       "targetKo": "되돌릴 수 없는 결정을 내리기 전에 예상되는 영향을 먼저 설명해야 해요.",
-      "promptDe": "Bevor eine unumkehrbare Entscheidung getroffen wird, sollten die absehbaren Folgen erklärt werden.",
+      "promptDe": "Bevor eine unumkehrbare Entscheidung getroffen wird, müssen die absehbaren Folgen erläutert werden.",
       "promptEn": "Before making an irreversible decision, we need to explain its likely effects.",
       "distractors": [
         "명령형 공지",
@@ -16940,9 +16940,9 @@
     {
       "id": "satz_c2_0125",
       "level": "c2",
-      "targetKo": "회의의 침묵 동의를 합의로 기록하기 전에 참석자에게 명시적으로 확인해야 한다.",
-      "promptDe": "Bevor Schweigen in einer Sitzung als Einigung protokolliert wird, sollte die Zustimmung der Beteiligten ausdrücklich eingeholt werden.",
-      "promptEn": "Before recording silence at a meeting as agreement, participants' consent should be confirmed explicitly.",
+      "targetKo": "회의에서 침묵 동의가 있었다고 기록하려면 참석자에게 실제로 동의했는지 먼저 확인해야 한다.",
+      "promptDe": "Bevor in einem Sitzungsprotokoll Schweigen als Zustimmung festgehalten wird, muss bei den Anwesenden nachgefragt werden, ob sie tatsächlich zugestimmt haben.",
+      "promptEn": "Before recording silence at a meeting as consent, it is necessary to check whether the participants actually agreed.",
       "distractors": [
         "명령형 공지",
         "전문 장벽"
@@ -16952,9 +16952,9 @@
     {
       "id": "satz_c2_0126",
       "level": "c2",
-      "targetKo": "일방적인 훈시가 이어지자 참석자들은 질문할 기회를 잃었습니다.",
-      "promptDe": "Als die einseitige Belehrung immer länger dauerte, kamen die Teilnehmenden kaum noch dazu, Fragen zu stellen.",
-      "promptEn": "As the one-sided lecture went on, participants lost the chance to ask questions.",
+      "targetKo": "회의 진행이 일방적인 훈시로 바뀌면서 참석자들은 안건의 타당성을 묻거나 이의를 제기할 기회를 잃었습니다.",
+      "promptDe": "Als die Sitzung in eine einseitige Belehrung überging, verloren die Anwesenden die Gelegenheit, nach der Begründung der Vorlage zu fragen oder Einwände zu erheben.",
+      "promptEn": "As the meeting turned into a one-sided lecture, participants lost the opportunity to question the merits of the proposal or raise objections.",
       "distractors": [
         "명령형 공지",
         "전문 장벽"
@@ -16988,9 +16988,9 @@
     {
       "id": "satz_c2_0129",
       "level": "c2",
-      "targetKo": "자동 판정 뒤의 담당자 재심사가 같은 점수만 다시 확인한다면, 이의 제기는 형식에 그친다.",
-      "promptDe": "Wenn die erneute Prüfung durch eine zuständige Person nach einer automatisierten Entscheidung nur denselben Wert bestätigt, bleibt die Beschwerdemöglichkeit bloße Formsache.",
-      "promptEn": "If review by a staff member after an automated decision merely confirms the same score, the appeal is a formality.",
+      "targetKo": "자동 판정 후 담당자 재심사가 기존 점수를 다시 확인하는 데 그친다면 이의 제기는 형식에 불과하다.",
+      "promptDe": "Wenn die erneute Prüfung durch eine zuständige Person lediglich den automatisch vergebenen Punktwert bestätigt, bleibt der Einspruch eine Formsache.",
+      "promptEn": "If the staff member reviewing an automated decision merely confirms the original score, the appeal is a formality.",
       "distractors": [
         "이의 경로",
         "자동 결정"
@@ -17025,8 +17025,8 @@
       "id": "satz_c2_0132",
       "level": "c2",
       "targetKo": "결정 요약에는 점수만 나열하지 말고 판단 이유를 간결하게 적어요.",
-      "promptDe": "In der Zusammenfassung der Entscheidung nenne ich die Gründe knapp, statt nur Punktzahlen aufzulisten.",
-      "promptEn": "In the decision summary, I give the reasons briefly instead of listing only scores.",
+      "promptDe": "Die Zusammenfassung der Entscheidung soll die Begründung knapp darlegen, statt nur Punktzahlen aufzulisten.",
+      "promptEn": "In the decision summary, briefly state the reasons for the decision rather than merely listing scores.",
       "distractors": [
         "이의 경로",
         "자동 결정"
@@ -17037,7 +17037,7 @@
       "id": "satz_c2_0133",
       "level": "c2",
       "targetKo": "항소 비용이 금전적 부담이 아니라 시간 부담이어도 권리 행사가 어려워질 수 있어요.",
-      "promptDe": "Auch wenn eine Beschwerde vor allem Zeit statt Geld kostet, kann das die Ausübung des Rechts erschweren.",
+      "promptDe": "Auch wenn eine Berufung vor allem Zeit statt Geld kostet, kann das die Ausübung des Rechts erschweren.",
       "promptEn": "Even when the cost of an appeal is time rather than money, it can make the right harder to exercise.",
       "distractors": [
         "이의 경로",
@@ -17049,8 +17049,8 @@
       "id": "satz_c2_0134",
       "level": "c2",
       "targetKo": "회신 의무에 기한이 없으면 이의 제기의 진행 상태를 예측하기 어려워요.",
-      "promptDe": "Ohne Frist für die Antwortpflicht ist schwer abzusehen, wann mit einer Reaktion auf den Einwand zu rechnen ist.",
-      "promptEn": "Without a deadline for a required reply, it is hard to know when to expect a response to an objection.",
+      "promptDe": "Muss auf einen Einspruch zwar geantwortet werden, gibt es dafür aber keine Frist, lässt sich der weitere Verlauf schwer abschätzen.",
+      "promptEn": "If a response is required but no deadline is set, it is difficult to anticipate how the appeal will proceed.",
       "distractors": [
         "이의 경로",
         "자동 결정"
@@ -17072,8 +17072,8 @@
     {
       "id": "satz_c2_0136",
       "level": "c2",
-      "targetKo": "철회 효과가 앞으로의 처리에만 미친다면 과거의 잘못된 결정은 별도로 재검토해야 한다.",
-      "promptDe": "Wirkt eine Rücknahme nur auf die künftige Verarbeitung, müssen frühere fehlerhafte Entscheidungen gesondert überprüft werden.",
+      "targetKo": "철회 효과가 향후 처리에만 국한된다면 과거의 잘못된 결정은 별도로 재검토해야 한다.",
+      "promptDe": "Gilt der Widerruf nur für die künftige Verarbeitung, müssen frühere fehlerhafte Entscheidungen gesondert überprüft werden.",
       "promptEn": "If withdrawal affects only future processing, past incorrect decisions need to be reviewed separately.",
       "distractors": [
         "이의 경로",
@@ -17121,8 +17121,8 @@
       "id": "satz_c2_0140",
       "level": "c2",
       "targetKo": "변경 이력에는 수정한 사람과 시각뿐 아니라 변경 이유도 남겨야 한다.",
-      "promptDe": "Die Änderungshistorie sollte neben Person und Zeitpunkt auch den Grund der Änderung festhalten.",
-      "promptEn": "The change history should record the reason for each change as well as who made it and when.",
+      "promptDe": "Aus der Änderungshistorie muss hervorgehen, wer die Änderung wann vorgenommen hat und warum.",
+      "promptEn": "The change history must record who made each change, when they made it, and why.",
       "distractors": [
         "추적 가능성",
         "접근 기록"
@@ -17169,7 +17169,7 @@
       "id": "satz_c2_0144",
       "level": "c2",
       "targetKo": "모델 버전이 결정문에 없으면 나중에 판단 과정을 재현하기 어려워요.",
-      "promptDe": "Fehlt die Modellversion im Bescheid, lässt sich der Entscheidungsprozess später nur schwer nachvollziehen oder reproduzieren.",
+      "promptDe": "Fehlt die Modellversion im Bescheid, lässt sich der Entscheidungsprozess später nur schwer reproduzieren.",
       "promptEn": "Without the model version in the decision notice, it may be difficult to reproduce the decision process later.",
       "distractors": [
         "추적 가능성",
@@ -17204,9 +17204,9 @@
     {
       "id": "satz_c2_0147",
       "level": "c2",
-      "targetKo": "로그 변조를 탐지하려면 로그의 무결성을 검증할 방법이 필요해요.",
-      "promptDe": "Um Manipulationen an Protokollen zu erkennen, brauchen wir eine Möglichkeit, ihre Integrität zu prüfen.",
-      "promptEn": "To detect log tampering, we need a way to verify the integrity of the logs.",
+      "targetKo": "로그 변조를 탐지하려면 처리 과정에서 남긴 기록이 그대로 보존됐는지 검증할 방법이 필요해요.",
+      "promptDe": "Um Manipulationen an Protokollen zu erkennen, muss sich prüfen lassen, ob die im Verarbeitungsprozess erstellten Aufzeichnungen unverändert geblieben sind.",
+      "promptEn": "Detecting log tampering requires a way to verify that the records created during processing have remained intact.",
       "distractors": [
         "추적 가능성",
         "변경 이력"
@@ -17229,8 +17229,8 @@
       "id": "satz_c2_0149",
       "level": "c2",
       "targetKo": "열람 창구가 우편 접수만 허용하면 신청과 회신에 걸리는 시간도 기한 산정에 고려해야 한다.",
-      "promptDe": "Wenn die Einsichtsstelle nur Postanträge annimmt, sollten auch Versand- und Antwortzeiten bei der Fristberechnung berücksichtigt werden.",
-      "promptEn": "If the records-access channel accepts only postal requests, the time for sending requests and receiving replies should also be considered when setting deadlines.",
+      "promptDe": "Wenn die Stelle für Akteneinsicht Anträge nur per Post annimmt, muss die Zeit für Antragstellung und Antwort bei der Fristberechnung berücksichtigt werden.",
+      "promptEn": "If records-access requests are accepted only by mail, both submission and response times must be factored into the deadline.",
       "distractors": [
         "추적 가능성",
         "변경 이력"
@@ -17265,8 +17265,8 @@
       "id": "satz_c2_0152",
       "level": "c2",
       "targetKo": "동의 철회 후에는 어떤 처리가 중단되고 어떤 자료가 남는지 이용자에게 설명해야 한다.",
-      "promptDe": "Nach dem Widerruf der Einwilligung sollte erklärt werden, welche Verarbeitung endet und welche Daten erhalten bleiben.",
-      "promptEn": "After consent is withdrawn, users should be told which processing stops and which data remains.",
+      "promptDe": "Nach dem Widerruf der Einwilligung muss den Nutzenden erklärt werden, welche Verarbeitungsvorgänge eingestellt werden und welche Daten gespeichert bleiben.",
+      "promptEn": "After consent is withdrawn, users must be told which processing activities will stop and which data will be retained.",
       "distractors": [
         "철회권",
         "파생 데이터"
@@ -17290,7 +17290,7 @@
       "level": "c2",
       "targetKo": "삭제한 자료의 복원 금지를 명시할 때는 백업 복구 과정에서 다시 나타날 가능성도 검토해야 한다.",
       "promptDe": "Wird die Wiederherstellung gelöschter Daten untersagt, muss auch geprüft werden, ob sie bei einer Wiederherstellung aus Backups erneut auftauchen können.",
-      "promptEn": "When prohibiting restoration of deleted data, the possibility that it may reappear during backup recovery also needs to be examined.",
+      "promptEn": "When specifying that deleted data must not be restored, also check whether it could reappear when restoring a backup.",
       "distractors": [
         "철회권",
         "동의 철회"
@@ -17312,8 +17312,8 @@
     {
       "id": "satz_c2_0156",
       "level": "c2",
-      "targetKo": "기본값 설계가 자료 수집에 유리하면 이용자가 원치 않는 제공을 계속할 수 있다.",
-      "promptDe": "Begünstigen die Voreinstellungen die Datenerhebung, können Nutzende weiterhin Daten freigeben, obwohl sie dies nicht wünschen.",
+      "targetKo": "자료 수집에 유리한 기본값 설계 때문에 이용자가 원치 않는 자료 제공을 계속하게 될 수 있다.",
+      "promptDe": "Werden Voreinstellungen so gestaltet, dass sie die Datenerhebung begünstigen, kann es sein, dass Nutzende weiter Daten bereitstellen, obwohl sie das nicht möchten.",
       "promptEn": "Default settings that favor data collection may lead users to keep sharing data they do not wish to provide.",
       "distractors": [
         "철회권",
@@ -17325,7 +17325,7 @@
       "id": "satz_c2_0157",
       "level": "c2",
       "targetKo": "자료 수집의 고지 시점이 동의 이후라면 이용자가 무엇에 동의했는지 이해하기 어려울 수 있다.",
-      "promptDe": "Erfolgt die Information über die Datenerhebung erst nach der Einwilligung, ist möglicherweise unklar, wozu die Nutzenden zugestimmt haben.",
+      "promptDe": "Erhalten Nutzende die Hinweise zur Datenerhebung erst nach der Einwilligung, können sie womöglich schwer nachvollziehen, wozu sie eingewilligt haben.",
       "promptEn": "If notice of data collection is given only after consent, users may struggle to understand what they agreed to.",
       "distractors": [
         "철회권",
@@ -17349,7 +17349,7 @@
       "id": "satz_c2_0159",
       "level": "c2",
       "targetKo": "연계 서비스에서도 자료가 처리된다면 철회 요청이 전달되는 범위를 확인해야 한다.",
-      "promptDe": "Werden Daten auch in verbundenen Diensten verarbeitet, sollte geklärt werden, an welche Stellen der Widerruf weitergegeben wird.",
+      "promptDe": "Werden Daten auch in verbundenen Diensten verarbeitet, muss geklärt werden, an welche dieser Dienste der Widerruf weitergeleitet wird.",
       "promptEn": "If linked services also process the data, it needs to be established how far the withdrawal request is passed on.",
       "distractors": [
         "철회권",
@@ -17373,8 +17373,8 @@
       "id": "satz_c2_0161",
       "level": "c2",
       "targetKo": "보존 예외를 적용할 때는 남겨 두는 자료와 보존 이유를 구체적으로 밝혀야 한다.",
-      "promptDe": "Bei Ausnahmen von der Löschung sollten die aufbewahrten Daten und die Gründe ihrer Aufbewahrung konkret benannt werden.",
-      "promptEn": "When applying retention exceptions, the data kept and the reasons for retaining it should be specified.",
+      "promptDe": "Bei einer Ausnahme von der Löschung muss konkret angegeben werden, welche Daten aufbewahrt werden und warum.",
+      "promptEn": "When a retention exception applies, the data being kept and the reasons for retaining it must be specified.",
       "distractors": [
         "동의 철회",
         "파생 데이터"
@@ -17384,9 +17384,9 @@
     {
       "id": "satz_c2_0162",
       "level": "c2",
-      "targetKo": "서비스 종료 경로가 전화로만 제공되면 상담 시간 밖에는 요청하기 어려울 수 있다.",
-      "promptDe": "Ist die Beendigung eines Dienstes nur telefonisch möglich, kann ein Antrag außerhalb der Beratungszeiten schwierig sein.",
-      "promptEn": "If a service can only be ended by phone, submitting a request outside support hours may be difficult.",
+      "targetKo": "서비스 종료 경로를 전화 상담으로 제한하면 운영 시간 밖에는 이용자가 해지를 요청하기 어려울 수 있다.",
+      "promptDe": "Ist die Kündigung nur über den telefonischen Kundendienst möglich, können Nutzer ihren Kündigungswunsch außerhalb der Servicezeiten womöglich nur schwer mitteilen.",
+      "promptEn": "If phone support is the only way to cancel a service, users may have difficulty requesting cancellation outside support hours.",
       "distractors": [
         "철회권",
         "동의 철회"
@@ -17397,7 +17397,7 @@
       "id": "satz_c2_0163",
       "level": "c2",
       "targetKo": "자동 판정의 차등 영향을 평가하려면 평균 정확도 외에 집단별 오류율도 비교해야 한다.",
-      "promptDe": "Zur Bewertung unterschiedlicher Auswirkungen automatisierter Entscheidungen sollten neben der durchschnittlichen Genauigkeit auch gruppenspezifische Fehlerquoten verglichen werden.",
+      "promptDe": "Um unterschiedliche Auswirkungen automatisierter Entscheidungen zu beurteilen, müssen neben der durchschnittlichen Genauigkeit auch die Fehlerquoten der einzelnen Gruppen verglichen werden.",
       "promptEn": "Assessing the differential impact of automated decisions requires comparing error rates across groups as well as average accuracy.",
       "distractors": [
         "오류 비용",
@@ -17409,7 +17409,7 @@
       "id": "satz_c2_0164",
       "level": "c2",
       "targetKo": "오류 비용이 특정 집단에 집중된다면 모델의 사용 범위와 중단 기준을 재검토해야 한다.",
-      "promptDe": "Konzentrieren sich die Kosten von Fehlern auf eine Gruppe, sollten Einsatzbereich und Abschaltkriterien des Modells überprüft werden.",
+      "promptDe": "Konzentrieren sich die Kosten von Fehlern auf eine bestimmte Gruppe, müssen der Einsatzbereich des Modells und die Kriterien für seine Aussetzung überprüft werden.",
       "promptEn": "If the costs of errors fall disproportionately on one group, the model's scope of use and suspension criteria need to be reviewed.",
       "distractors": [
         "차등 영향",
@@ -17432,9 +17432,9 @@
     {
       "id": "satz_c2_0166",
       "level": "c2",
-      "targetKo": "주소가 소득이나 출신 배경의 대리 변수로 쓰이면 직접 수집하지 않은 정보도 판단에 영향을 줄 수 있다.",
+      "targetKo": "주소를 소득이나 출신 배경의 대리 변수로 쓰면 직접 수집하지 않은 정보도 판단에 반영될 수 있다.",
       "promptDe": "Dient die Adresse als Ersatzvariable für Einkommen oder Herkunft, können auch nicht direkt erhobene Merkmale die Entscheidung beeinflussen.",
-      "promptEn": "If an address acts as a proxy variable for income or background, information not collected directly may still influence the decision.",
+      "promptEn": "If an address serves as a proxy for income or where someone comes from, even information that was not directly collected can influence a decision.",
       "distractors": [
         "차등 영향",
         "오류 비용"
@@ -17457,8 +17457,8 @@
       "id": "satz_c2_0168",
       "level": "c2",
       "targetKo": "긴급 차단이 필요할 때 누가 어떤 기준으로 시스템을 멈출 수 있는지 미리 정해야 한다.",
-      "promptDe": "Vorab sollte festgelegt werden, wer das System bei einem Notfall nach welchen Kriterien abschalten darf.",
-      "promptEn": "It should be established in advance who can shut down the system in an emergency and on what grounds.",
+      "promptDe": "Für eine Notabschaltung muss im Voraus feststehen, wer das System nach welchen Kriterien stoppen darf.",
+      "promptEn": "It must be established in advance who has the authority to shut down the system in an emergency and what criteria they must follow.",
       "distractors": [
         "차등 영향",
         "오류 비용"
@@ -17468,9 +17468,9 @@
     {
       "id": "satz_c2_0169",
       "level": "c2",
-      "targetKo": "피해 구제의 적절성은 보상액뿐 아니라 잘못된 결정이 수정되었는지도 기준으로 평가해야 한다.",
-      "promptDe": "Die Angemessenheit der Abhilfe sollte nicht nur an der Entschädigungshöhe, sondern auch an der Korrektur fehlerhafter Entscheidungen gemessen werden.",
-      "promptEn": "The adequacy of redress should be assessed by whether incorrect decisions were corrected as well as by the amount of compensation.",
+      "targetKo": "피해 구제가 적절했는지는 보상액뿐 아니라 잘못된 결정이 수정되었는지도 함께 살펴 판단해야 한다.",
+      "promptDe": "Um zu beurteilen, ob die Abhilfe angemessen war, muss man sowohl die Höhe der Entschädigung als auch die Frage berücksichtigen, ob die fehlerhaften Entscheidungen korrigiert wurden.",
+      "promptEn": "Assessing whether the redress was adequate requires weighing both the amount of compensation and whether the incorrect decisions were corrected.",
       "distractors": [
         "차등 영향",
         "오류 비용"
@@ -17505,7 +17505,7 @@
       "id": "satz_c2_0172",
       "level": "c2",
       "targetKo": "공동 대응 경로가 없으면 같은 피해를 입은 사람도 각자 문제를 제기해야 합니다.",
-      "promptDe": "Ohne einen gemeinsamen Weg, sich zu wehren, müssen Betroffene ihre Anliegen einzeln vorbringen.",
+      "promptDe": "Fehlt eine Möglichkeit zum gemeinsamen Vorgehen, müssen selbst Menschen, die denselben Schaden erlitten haben, ihre Anliegen einzeln vorbringen.",
       "promptEn": "Without a way to respond together, people affected by the same harm have to raise their concerns individually.",
       "distractors": [
         "차등 영향",
@@ -17517,8 +17517,8 @@
       "id": "satz_c2_0173",
       "level": "c2",
       "targetKo": "모델 폐기 결정에는 사용 중단뿐 아니라 남은 자료와 이전 결과의 처리 계획도 포함해야 한다.",
-      "promptDe": "Die Entscheidung zur Stilllegung eines Modells sollte neben dem Einsatzende auch den Umgang mit verbleibenden Daten und früheren Ergebnissen umfassen.",
-      "promptEn": "A decision to retire a model should include plans for remaining data and previous results as well as stopping its use.",
+      "promptDe": "Die Entscheidung zur Stilllegung eines Modells muss neben dem Einsatzende auch festlegen, wie mit verbleibenden Daten und früheren Ergebnissen umzugehen ist.",
+      "promptEn": "A decision to retire a model must set out how its use will end and how remaining data and earlier results will be handled.",
       "distractors": [
         "차등 영향",
         "오류 비용"
@@ -17529,8 +17529,8 @@
       "id": "satz_c2_0174",
       "level": "c2",
       "targetKo": "자율 규제의 한계를 평가할 때는 공적 감독이 어떤 역할을 할 수 있는지도 논의해야 한다.",
-      "promptDe": "Bei der Bewertung der Grenzen der Selbstregulierung sollte auch die mögliche Rolle öffentlicher Aufsicht diskutiert werden.",
-      "promptEn": "Evaluating the limits of self-regulation should also include discussion of the possible role of public oversight.",
+      "promptDe": "Bei der Bewertung der Grenzen der Selbstregulierung muss auch erörtert werden, welche Rolle öffentliche Aufsicht spielen kann.",
+      "promptEn": "An assessment of the limits of self-regulation must also consider what role public oversight could play.",
       "distractors": [
         "차등 영향",
         "오류 비용"
@@ -25821,7 +25821,7 @@
       "id": "satz_c2_0177",
       "level": "c2",
       "targetKo": "이용자에게 소명 기회를 주지 않고 내린 결정은 근거를 다시 검토할 필요가 있다.",
-      "promptDe": "Bei einer Entscheidung ohne Gelegenheit zur Stellungnahme sollten die Entscheidungsgrundlagen erneut geprüft werden.",
+      "promptDe": "Wurde entschieden, ohne der betroffenen Person Gelegenheit zur Stellungnahme zu geben, sind die Entscheidungsgründe erneut zu prüfen.",
       "promptEn": "The grounds for a decision made without allowing the user to explain their case need to be reviewed.",
       "distractors": [
         "구제가",
@@ -25846,7 +25846,7 @@
       "level": "c2",
       "targetKo": "재검토가 기존 점수를 반복해서 확인하는 데 그친다면 실질적인 오류 교정은 어렵다.",
       "promptDe": "Beschränkt sich eine Nachprüfung auf die Bestätigung des bisherigen Punktwerts, werden Fehler kaum tatsächlich korrigiert.",
-      "promptEn": "If a review merely confirms the existing score, it is unlikely to correct substantive errors.",
+      "promptEn": "If a review only checks the existing score over again, it is hard to correct errors in practice.",
       "distractors": [
         "통보를",
         "유예가"
@@ -25893,8 +25893,8 @@
       "id": "satz_c2_0183",
       "level": "c2",
       "targetKo": "이의 창구가 형식적 절차에 그치면 이용자가 오류를 바로잡기 어렵다.",
-      "promptDe": "Bleibt die Beschwerdestelle eine bloße Formalität, können Nutzende Fehler nur schwer korrigieren lassen.",
-      "promptEn": "If the appeals channel is merely a formality, users may struggle to have errors corrected.",
+      "promptDe": "Ist das Beschwerdeverfahren bloße Formsache, können Nutzende Fehler nur schwer korrigieren lassen.",
+      "promptEn": "If the appeal process is merely a formality, users may struggle to get errors corrected.",
       "distractors": [
         "구제가",
         "처분을"
@@ -25906,7 +25906,7 @@
       "level": "c2",
       "targetKo": "자동 처리에 사용한 판단 기준을 공개하면 결정 근거를 검토하는 데 도움이 된다.",
       "promptDe": "Die Offenlegung der Kriterien einer automatisierten Bearbeitung hilft, die Entscheidungsgrundlage zu prüfen.",
-      "promptEn": "Disclosing the criteria used in automated processing helps review the basis of the decision.",
+      "promptEn": "Disclosing the criteria used in automated processing makes it easier to examine the basis for a decision.",
       "distractors": [
         "통보가",
         "유예를"
@@ -25940,9 +25940,9 @@
     {
       "id": "satz_c2_0187",
       "level": "c2",
-      "targetKo": "과다 제재는 문제를 해결하기보다 반발을 키울 수 있다.",
-      "promptDe": "Übermäßige Sanktionen können eher Widerstand verstärken als das Problem lösen.",
-      "promptEn": "Excessive sanctions can increase resistance rather than solve the problem.",
+      "targetKo": "위반 정도에 비해 과다한 제재는 문제를 해결하기보다 집행 기준에 대한 반발을 키울 수 있다.",
+      "promptDe": "Sanktionen, die außer Verhältnis zur Schwere des Verstoßes stehen, können den Widerstand gegen die Durchsetzungskriterien verstärken, statt das Problem zu lösen.",
+      "promptEn": "Sanctions that are excessive for the severity of the violation can deepen opposition to the enforcement criteria rather than solve the problem.",
       "distractors": [
         "누적이",
         "재량을"
@@ -25965,8 +25965,8 @@
       "id": "satz_c2_0189",
       "level": "c2",
       "targetKo": "경미한 위반이 누적됐다는 사실만으로 중대한 위반과 같은 제재를 정당화할 수 있는지는 별도로 따져야 한다.",
-      "promptDe": "Ob die Häufung geringfügiger Verstöße dieselbe Sanktion wie ein schwerer Verstoß rechtfertigt, muss gesondert geprüft werden.",
-      "promptEn": "Whether an accumulation of minor violations justifies the same sanction as a serious violation must be assessed separately.",
+      "promptDe": "Ob allein die Häufung geringfügiger Verstöße dieselbe Sanktion wie bei einem schweren Verstoß rechtfertigt, muss gesondert geprüft werden.",
+      "promptEn": "It must be assessed separately whether the accumulation of minor violations alone justifies the same sanction as a serious violation.",
       "distractors": [
         "재량이",
         "소급을"
@@ -26001,7 +26001,7 @@
       "id": "satz_c2_0192",
       "level": "c2",
       "targetKo": "같은 위반에 서로 다른 제재가 내려진다면 기준 적용의 일관성을 점검해야 한다.",
-      "promptDe": "Wenn derselbe Verstoß zu unterschiedlichen Sanktionen führt, sollte die einheitliche Anwendung der Kriterien geprüft werden.",
+      "promptDe": "Wenn derselbe Verstoß zu unterschiedlichen Sanktionen führt, muss geprüft werden, ob die Kriterien einheitlich angewendet werden.",
       "promptEn": "If the same violation leads to different sanctions, the consistency of how the criteria are applied needs to be examined.",
       "distractors": [
         "적발이",
@@ -26012,9 +26012,9 @@
     {
       "id": "satz_c2_0193",
       "level": "c2",
-      "targetKo": "처벌의 무게가 위반의 정도에 비례하는지 따로 봅니다.",
-      "promptDe": "Wir prüfen gesondert, ob die Schwere der Sanktion im Verhältnis zum Verstoß steht.",
-      "promptEn": "We separately examine whether the severity of the penalty is proportionate to the violation.",
+      "targetKo": "제재 수위가 위반의 정도에 비례하는지는 처분의 적법성과 별도로 판단합니다.",
+      "promptDe": "Ob die Sanktion im Verhältnis zur Schwere des Verstoßes steht, wird getrennt von der Rechtmäßigkeit der Maßnahme beurteilt.",
+      "promptEn": "Whether the sanction is proportionate to the severity of the violation is assessed separately from the lawfulness of the administrative action.",
       "distractors": [
         "오탐이",
         "재량을"
@@ -26037,7 +26037,7 @@
       "id": "satz_c2_0195",
       "level": "c2",
       "targetKo": "자동 선별의 오탐으로 게시물이 차단된 경우를 위해 재검토 절차를 마련했다.",
-      "promptDe": "Für Beiträge, die durch einen Fehlalarm des automatischen Filters blockiert wurden, wurde ein Überprüfungsverfahren eingerichtet.",
+      "promptDe": "Für Fälle, in denen der automatische Filter einen Beitrag fälschlich blockiert hat, wurde ein Überprüfungsverfahren eingerichtet.",
       "promptEn": "A review process was established for posts blocked by false positives in automated filtering.",
       "distractors": [
         "소급이",
@@ -26049,8 +26049,8 @@
       "id": "satz_c2_0196",
       "level": "c2",
       "targetKo": "새 제재 기준의 소급 적용을 논할 때는 이전에 안내한 규칙과의 차이를 고려해야 한다.",
-      "promptDe": "Bei der Diskussion einer rückwirkenden Anwendung neuer Sanktionskriterien sollten Unterschiede zu den zuvor mitgeteilten Regeln berücksichtigt werden.",
-      "promptEn": "When discussing retroactive application of new sanction criteria, differences from the previously communicated rules should be considered.",
+      "promptDe": "Wird eine rückwirkende Anwendung neuer Sanktionskriterien erwogen, müssen die Unterschiede zu den zuvor mitgeteilten Regeln berücksichtigt werden.",
+      "promptEn": "When considering retroactive application of new sanction criteria, it is necessary to account for differences from the rules previously communicated.",
       "distractors": [
         "항변이",
         "오탐을"
@@ -26060,9 +26060,9 @@
     {
       "id": "satz_c2_0197",
       "level": "c2",
-      "targetKo": "계정 정지의 귀책 사유를 설명하지 않으면 이용자가 결정에 이의를 제기하기 어려워질 수 있다.",
+      "targetKo": "어떤 귀책 사유로 계정을 정지했는지 설명하지 않으면 이용자가 결정에 이의를 제기하기 어려울 수 있다.",
       "promptDe": "Wird nicht erläutert, welches Verschulden der Kontosperre zugrunde liegt, kann es schwerer sein, die Entscheidung anzufechten.",
-      "promptEn": "If the fault attributed to a user is not explained, it may become harder to challenge an account suspension.",
+      "promptEn": "If the grounds for the account suspension fail to explain what the user is held responsible for, the decision may be harder to challenge.",
       "distractors": [
         "재량이",
         "적발을"
@@ -26120,7 +26120,7 @@
     {
       "id": "satz_c2_0202",
       "level": "c2",
-      "targetKo": "이 소설은 가족은 언제나 화목해야 한다는 통념을 인물들의 갈등을 통해 질문한다.",
+      "targetKo": "이 소설은 인물들의 갈등을 통해 가족은 언제나 화목해야 한다는 통념에 의문을 제기한다.",
       "promptDe": "Der Roman hinterfragt durch die Konflikte seiner Figuren die gängige Vorstellung, Familien müssten immer harmonisch sein.",
       "promptEn": "Through its characters' conflicts, the novel questions the conventional belief that families should always be harmonious.",
       "distractors": [
@@ -26133,7 +26133,7 @@
       "id": "satz_c2_0203",
       "level": "c2",
       "targetKo": "주인공이 자신의 불안을 상대에게 투사하는 장면은 두 사람의 대화가 어긋나는 이유를 보여 준다.",
-      "promptDe": "Die Szene, in der die Hauptfigur ihre eigene Angst auf das Gegenüber projiziert, zeigt, warum das Gespräch zwischen beiden scheitert.",
+      "promptDe": "Die Szene, in der die Hauptfigur ihre eigene Angst auf das Gegenüber projiziert, zeigt, warum die beiden aneinander vorbeireden.",
       "promptEn": "The scene in which the protagonist projects their own anxiety onto the other person shows why the two talk past each other.",
       "distractors": [
         "서사가",
@@ -26182,7 +26182,7 @@
       "level": "c2",
       "targetKo": "문학 평론은 화자가 바뀔 때 같은 사건의 책임이 누구에게 있는지에 대한 독자의 판단도 달라진다고 분석한다.",
       "promptDe": "Die Literaturkritik zeigt, dass ein Wechsel der Erzählstimme auch das Urteil der Lesenden darüber verändert, wer für dasselbe Ereignis verantwortlich ist.",
-      "promptEn": "The literary essay argues that changing the narrator can alter a reader's judgment of who is responsible for the same event.",
+      "promptEn": "The literary analysis finds that a shift in the narrator also changes how readers assign responsibility for the same event.",
       "distractors": [
         "미화가",
         "재구성을"
@@ -26204,9 +26204,9 @@
     {
       "id": "satz_c2_0209",
       "level": "c2",
-      "targetKo": "소설 초반의 이상화가 이후에 드러나는 인물의 모순을 더 두드러지게 만든다.",
-      "promptDe": "Die Idealisierung zu Beginn des Romans lässt die später sichtbar werdenden Widersprüche der Figur stärker hervortreten.",
-      "promptEn": "The idealization at the start of the novel makes the character's later contradictions more striking.",
+      "targetKo": "초반의 이상화는 인물의 모순이 드러날수록 그를 완벽한 사람으로 기억하던 서술자의 시각을 의심하게 한다.",
+      "promptDe": "Mit jedem Widerspruch im Verhalten der Figur lässt die anfängliche Idealisierung stärker an der Erzählstimme zweifeln, in deren Erinnerung die Figur vollkommen war.",
+      "promptEn": "The initial idealization invites readers to question the narrator's memory of the character as perfect as the contradictions in the character's behavior come to light.",
       "distractors": [
         "서사가",
         "왜곡을"
@@ -26216,9 +26216,9 @@
     {
       "id": "satz_c2_0210",
       "level": "c2",
-      "targetKo": "한 장면만을 근거로 인물의 성격에 단정을 내리기보다 이후의 행동도 살펴야 한다.",
-      "promptDe": "Statt aus einer einzigen Szene ein endgültiges Urteil über eine Figur abzuleiten, sollten auch ihre späteren Handlungen betrachtet werden.",
-      "promptEn": "Rather than drawing a firm conclusion about a character from one scene, their later actions should also be examined.",
+      "targetKo": "한 장면만으로 인물의 성격을 단정하기보다 이후의 행동까지 살펴 판단해야 한다.",
+      "promptDe": "Bevor man sich anhand einer einzigen Szene ein festes Urteil über den Charakter einer Figur bildet, muss man auch ihr späteres Verhalten betrachten.",
+      "promptEn": "Before drawing a firm conclusion about a character's personality from a single scene, it is necessary to consider how they behave later on.",
       "distractors": [
         "각색이",
         "재구성을"
@@ -26229,7 +26229,7 @@
       "id": "satz_c2_0211",
       "level": "c2",
       "targetKo": "연구는 온라인 팬덤의 담론이 작품의 해석뿐 아니라 어떤 비판이 받아들여지는지도 좌우한다고 분석한다.",
-      "promptDe": "Die Studie zeigt, dass der Diskurs in Online-Fandoms sowohl die Deutung eines Werks als auch die Akzeptanz von Kritik prägt.",
+      "promptDe": "Die Studie kommt zu dem Schluss, dass der Diskurs in Online-Fangemeinden sowohl die Deutung eines Werks als auch die Frage bestimmt, welche Kritik akzeptiert wird.",
       "promptEn": "The study argues that discourse within online fandoms shapes both interpretations of a work and which criticisms are accepted.",
       "distractors": [
         "낙인이",
@@ -26240,8 +26240,8 @@
     {
       "id": "satz_c2_0212",
       "level": "c2",
-      "targetKo": "비판 이후 팬들의 결집이 이루어지는 과정을 게시물과 댓글의 흐름으로 분석했다.",
-      "promptDe": "Der Zusammenschluss der Fans nach der Kritik wurde anhand des Verlaufs von Beiträgen und Kommentaren analysiert.",
+      "targetKo": "비판이 나온 뒤 팬들이 어떻게 결집했는지 게시물과 댓글의 흐름을 따라 분석했다.",
+      "promptDe": "Anhand der Beiträge und Kommentare wurde im zeitlichen Verlauf untersucht, wie sich die Fans nach der Kritik zusammenschlossen.",
       "promptEn": "The way fans rallied after the criticism was analyzed through the sequence of posts and comments.",
       "distractors": [
         "담론이",
@@ -26253,7 +26253,7 @@
       "id": "satz_c2_0213",
       "level": "c2",
       "targetKo": "토론 공간에서 반대 의견의 배제가 반복되면 다양한 해석이 드러나기 어려울 수 있다.",
-      "promptDe": "Werden abweichende Meinungen in einem Diskussionsraum wiederholt ausgeschlossen, können unterschiedliche Deutungen schwer sichtbar werden.",
+      "promptDe": "Werden in einer Diskussion wiederholt abweichende Ansichten ausgeschlossen, kommen unterschiedliche Deutungen womöglich kaum noch zur Sprache.",
       "promptEn": "Repeated exclusion of dissenting views in a discussion space may prevent a range of interpretations from emerging.",
       "distractors": [
         "위계가",
@@ -26301,8 +26301,8 @@
       "id": "satz_c2_0217",
       "level": "c2",
       "targetKo": "반대 의견을 내기 어려운 상황에서 나타난 동조를 실제 합의와 구분해야 한다.",
-      "promptDe": "Zustimmung unter Bedingungen, die Widerspruch erschweren, sollte von tatsächlichem Konsens unterschieden werden.",
-      "promptEn": "Conformity in a situation where dissent is difficult should be distinguished from genuine agreement.",
+      "promptDe": "Wenn Widerspruch schwerfällt, muss man zwischen Anpassung an die vorherrschende Meinung und tatsächlichem Konsens unterscheiden.",
+      "promptEn": "Conformity in a situation where dissent is difficult must be distinguished from genuine agreement.",
       "distractors": [
         "담론이",
         "호명을"
@@ -26325,8 +26325,8 @@
       "id": "satz_c2_0219",
       "level": "c2",
       "targetKo": "같은 문장의 함의도 앞뒤 발화와 말한 사람의 위치에 따라 달라질 수 있다.",
-      "promptDe": "Die Implikation desselben Satzes kann je nach umgebenden Äußerungen und Position der sprechenden Person variieren.",
-      "promptEn": "The implication of the same sentence may vary with the surrounding utterances and the speaker's position.",
+      "promptDe": "Was derselbe Satz impliziert, kann sich je nach Gesprächsverlauf und sozialer Stellung der sprechenden Person ändern.",
+      "promptEn": "What the same sentence implies can vary with the surrounding remarks and the speaker's social position.",
       "distractors": [
         "결집이",
         "우세를"
@@ -26350,7 +26350,7 @@
       "level": "c2",
       "targetKo": "논점보다 특정 개인에 대한 비난이 앞서기 시작하면 생산적인 대화가 어려워집니다.",
       "promptDe": "Wenn persönliche Vorwürfe gegen eine bestimmte Person die sachliche Auseinandersetzung verdrängen, wird ein produktives Gespräch schwierig.",
-      "promptEn": "When criticism of a specific individual begins to overshadow the issue itself, productive discussion becomes difficult.",
+      "promptEn": "When blaming one particular person begins to take precedence over discussing the issue, productive conversation becomes difficult.",
       "distractors": [
         "위계가",
         "잣대를"
@@ -26360,9 +26360,9 @@
     {
       "id": "satz_c2_0222",
       "level": "c2",
-      "targetKo": "토론에서 목소리의 우세가 주장을 뒷받침하는 근거의 양과 같지는 않다.",
-      "promptDe": "Das Übergewicht einer Stimme in einer Debatte entspricht nicht der Menge an Belegen für ihre Behauptung.",
-      "promptEn": "The dominance of a voice in a debate is not the same as the amount of evidence supporting its claim.",
+      "targetKo": "토론에서 특정 주장이 우세해도 그 주장을 뒷받침할 근거가 더 많다는 뜻은 아니다.",
+      "promptDe": "Auch wenn sich eine Position in der Debatte durchsetzt, folgt daraus nicht, dass es dafür mehr Belege gibt.",
+      "promptEn": "Just because a position prevails in debate does not mean it is backed by more evidence.",
       "distractors": [
         "낙인이",
         "함의를"
@@ -27429,8 +27429,8 @@
       "id": "satz_c2_0235",
       "level": "c2",
       "targetKo": "집값 문제를 개인의 선택으로만 제시하는 담론 프레임은 제도 조건을 가립니다.",
-      "promptDe": "Ein Diskursrahmen, der Wohnkosten nur als individuelle Entscheidung darstellt, verdeckt institutionelle Bedingungen.",
-      "promptEn": "A discourse frame that treats housing costs only as personal choice hides institutional conditions.",
+      "promptDe": "Ein Diskursrahmen, der Wohnimmobilienpreise allein als Frage persönlicher Entscheidungen darstellt, blendet institutionelle Rahmenbedingungen aus.",
+      "promptEn": "Framing the problem of housing prices solely as a matter of personal choice obscures institutional conditions.",
       "distractors": [
         "무심코",
         "단순히"
@@ -27445,8 +27445,8 @@
     {
       "id": "satz_c2_0236",
       "level": "c2",
-      "targetKo": "주거 정책의 실패를 세입자에게 돌리는 책임 귀속이 타당한지 따져야 합니다.",
-      "promptDe": "Es ist zu prüfen, ob die Verantwortungszuweisung an Mietende für das Scheitern der Wohnungspolitik tragfähig ist.",
+      "targetKo": "주거 정책의 실패를 세입자 탓으로 돌리는 책임 귀속이 과연 타당한지 따져야 합니다.",
+      "promptDe": "Es muss geprüft werden, ob es gerechtfertigt ist, die Mieter für das Scheitern der Wohnungspolitik verantwortlich zu machen.",
       "promptEn": "We need to question whether attributing responsibility for housing-policy failure to tenants is justified.",
       "distractors": [
         "무심코",
@@ -27462,9 +27462,9 @@
     {
       "id": "satz_c2_0237",
       "level": "c2",
-      "targetKo": "감당 가능한 집이라는 표현의 숨은 전제는 가구마다 다를 수 있습니다.",
-      "promptDe": "Die verdeckte Prämisse hinter dem Ausdruck bezahlbarer Wohnraum kann je nach Haushalt variieren.",
-      "promptEn": "The hidden premise behind the phrase affordable housing can differ by household.",
+      "targetKo": "‘감당 가능한 주거비’에는 가구의 지출 여력을 어떻게 보는지에 대한 숨은 전제가 담겨 있습니다.",
+      "promptDe": "In der Wendung „bezahlbare Wohnkosten“ steckt eine unausgesprochene Annahme darüber, wie viel ein Haushalt ausgeben kann.",
+      "promptEn": "The phrase “affordable housing costs” carries an unstated assumption about how much a household can afford to spend.",
       "distractors": [
         "무심코",
         "단순히"
@@ -27496,9 +27496,9 @@
     {
       "id": "satz_c2_0239",
       "level": "c2",
-      "targetKo": "결과가 빨라도 설명과 이의 제기가 막혀 있으면 절차의 정당성이 약합니다.",
-      "promptDe": "Auch wenn ein Ergebnis schnell vorliegt, ist die Legitimität des Verfahrens geschwächt, wenn Erklärungen und Widerspruchsmöglichkeiten versperrt sind.",
-      "promptEn": "Even a quick result has weak procedural legitimacy if explanations and opportunities to appeal are blocked.",
+      "targetKo": "결과가 빨리 나와도 결정의 근거를 알거나 이의를 제기할 수 없다면 절차의 정당성은 떨어집니다.",
+      "promptDe": "Auch wenn ein Ergebnis rasch vorliegt, verliert das Verfahren an Legitimität, wenn Betroffene die Entscheidungsgründe nicht erfahren oder keinen Widerspruch einlegen können.",
+      "promptEn": "Even if the result is quick, the process loses legitimacy if people cannot find out why the decision was made or cannot challenge it.",
       "distractors": [
         "무심코",
         "단순히"
@@ -27513,9 +27513,9 @@
     {
       "id": "satz_c2_0240",
       "level": "c2",
-      "targetKo": "이의 절차가 형식적으로만 존재하는지 실제로 결정을 바꿀 수 있는지 확인해야 합니다.",
-      "promptDe": "Es muss geprüft werden, ob das Widerspruchsverfahren nur formal besteht oder Entscheidungen tatsächlich ändern kann.",
-      "promptEn": "We need to determine whether the appeal process merely exists on paper or can actually change decisions.",
+      "targetKo": "이의 절차가 형식적으로만 존재하는지, 그 절차를 통해 실제로 결정을 바꿀 수 있는지 확인해야 합니다.",
+      "promptDe": "Es muss geprüft werden, ob das Widerspruchsverfahren nur auf dem Papier besteht oder tatsächlich zu einer Änderung von Entscheidungen führen kann.",
+      "promptEn": "We need to determine whether the appeal process exists only on paper or can actually lead to decisions being changed.",
       "distractors": [
         "무심코",
         "단순히"
@@ -27530,9 +27530,9 @@
     {
       "id": "satz_c2_0241",
       "level": "c2",
-      "targetKo": "사람을 빈자리를 채울 수단으로만 말하면 인력의 도구화가 일어납니다.",
-      "promptDe": "Wer Menschen nur als Mittel zum Füllen von Stellen beschreibt, betreibt eine Instrumentalisierung von Arbeitskräften.",
-      "promptEn": "Describing people only as a way to fill vacancies instrumentalizes workers.",
+      "targetKo": "채용 정책이 사람을 빈자리를 채울 수단으로만 다룬다면 인력의 도구화라는 비판을 피하기 어렵습니다.",
+      "promptDe": "Wenn die Einstellungspolitik Menschen nur als Mittel zum Besetzen freier Stellen behandelt, lässt sich der Vorwurf der Instrumentalisierung von Arbeitskräften kaum vermeiden.",
+      "promptEn": "A hiring policy that treats people merely as a means of filling vacancies is hard to defend against charges of instrumentalizing workers.",
       "distractors": [
         "무심코",
         "단순히"
@@ -27547,9 +27547,9 @@
     {
       "id": "satz_c2_0242",
       "level": "c2",
-      "targetKo": "한 단체의 발언을 모든 이주민의 의견으로 읽기 전에 대표성을 물어야 합니다.",
-      "promptDe": "Bevor die Aussage eines Verbands als Meinung aller Zugewanderten gilt, muss seine Repräsentativität geprüft werden.",
-      "promptEn": "Before treating one association's statement as the view of all migrants, its representativeness must be examined.",
+      "targetKo": "한 단체가 이주민 전체를 대변한다고 보기 전에 누구의 의견이 반영됐는지 따져 대표성을 평가해야 합니다.",
+      "promptDe": "Bevor man annimmt, dass ein Verband für alle Zugewanderten spricht, muss geprüft werden, wessen Ansichten er tatsächlich vertritt.",
+      "promptEn": "Before assuming an association speaks for all migrants, we need to assess whose views it actually represents.",
       "distractors": [
         "무심코",
         "단순히"
@@ -27566,7 +27566,7 @@
       "level": "c2",
       "targetKo": "난민과 유학생을 같은 정책 대상으로 묶는 범주 혼동은 권리 차이를 지웁니다.",
       "promptDe": "Die Vermischung von Geflüchteten und internationalen Studierenden zu einer politischen Zielgruppe verwischt Unterschiede bei ihren Rechten.",
-      "promptEn": "Category confusion that treats refugees and international students as one policy group erases differences in rights.",
+      "promptEn": "Lumping refugees and international students together as a single group for policy purposes obscures differences in their rights.",
       "distractors": [
         "무심코",
         "단순히"
@@ -27581,9 +27581,9 @@
     {
       "id": "satz_c2_0244",
       "level": "c2",
-      "targetKo": "문화적 진정성을 하나의 원형으로 고정하면 지역의 재해석이 배제됩니다.",
-      "promptDe": "Wird kulturelle Authentizität auf ein einziges Original festgelegt, werden lokale Neuinterpretationen ausgeschlossen.",
-      "promptEn": "Fixing cultural authenticity to a single original excludes local reinterpretations.",
+      "targetKo": "문화적 진정성을 하나의 원형을 얼마나 충실히 따르는지로 판단하면 지역마다 다른 재해석이 배제됩니다.",
+      "promptDe": "Misst man kulturelle Authentizität allein daran, wie genau eine einzige Urform befolgt wird, bleiben unterschiedliche lokale Neuinterpretationen außen vor.",
+      "promptEn": "Judging cultural authenticity solely by fidelity to one original form excludes different local reinterpretations.",
       "distractors": [
         "무심코",
         "단순히"
@@ -27615,9 +27615,9 @@
     {
       "id": "satz_c2_0246",
       "level": "c2",
-      "targetKo": "추천과 수익 배분을 함께 통제하는 플랫폼 권력은 문화 유통의 조건을 바꿉니다.",
-      "promptDe": "Plattformmacht, die Empfehlung und Erlösverteilung zugleich kontrolliert, verändert die Bedingungen kultureller Verbreitung.",
-      "promptEn": "Platform power that controls both recommendation and revenue sharing changes the conditions of cultural circulation.",
+      "targetKo": "추천과 수익 배분을 모두 좌우할 수 있는 플랫폼 권력은 문화 유통의 조건을 바꿉니다.",
+      "promptDe": "Die Macht von Plattformen, sowohl Empfehlungen als auch die Erlösverteilung zu steuern, verändert die Bedingungen für die Verbreitung von Kultur.",
+      "promptEn": "The power platforms wield through control over both recommendations and revenue sharing changes how culture circulates.",
       "distractors": [
         "무심코",
         "단순히"
@@ -28585,7 +28585,7 @@
       "id": "satz_c2_0247",
       "level": "c2",
       "targetKo": "자동화가 개입해도 설계와 운영의 책임 주체를 분리해 기록해야 합니다.",
-      "promptDe": "Auch bei Automatisierung müssen die verantwortlichen Stellen für Entwicklung und Betrieb getrennt dokumentiert werden.",
+      "promptDe": "Auch bei automatisierten Abläufen muss getrennt festgehalten werden, wer für die Gestaltung und wer für den Betrieb verantwortlich ist.",
       "promptEn": "Even with automation, the responsible actors for design and operation must be documented separately.",
       "vocabKo": "책임 주체",
       "distractors": [
@@ -28599,7 +28599,7 @@
       "id": "satz_c2_0248",
       "level": "c2",
       "targetKo": "오류를 발견한 뒤 실제로 접근할 수 있는 제도적 구제가 필요합니다.",
-      "promptDe": "Nach Feststellung eines Fehlers braucht es einen tatsächlich zugänglichen institutionellen Rechtsbehelf.",
+      "promptDe": "Nach der Feststellung eines Fehlers muss es ein institutionelles Verfahren geben, über das Betroffene tatsächlich Abhilfe erlangen können.",
       "promptEn": "Once an error is found, people need institutional redress they can actually access.",
       "vocabKo": "제도적 구제",
       "distractors": [
@@ -28613,8 +28613,8 @@
       "id": "satz_c2_0249",
       "level": "c2",
       "targetKo": "이의 신청 기한을 정할 때는 당사자가 통지 내용을 이해하는 데 필요한 시간도 고려해야 한다.",
-      "promptDe": "Bei der Festlegung einer Einspruchsfrist sollte auch berücksichtigt werden, wie viel Zeit Betroffene zum Verstehen des Bescheids benötigen.",
-      "promptEn": "When setting a deadline for an appeal request, the time the affected person needs to understand the notice should also be considered.",
+      "promptDe": "Bei der Festlegung der Einspruchsfrist muss auch berücksichtigt werden, wie viel Zeit Betroffene brauchen, um den Bescheid zu verstehen.",
+      "promptEn": "The deadline for filing an appeal must allow for the time affected people need to understand the notice.",
       "vocabKo": "이의 신청",
       "distractors": [
         "세대 간 형평성",
@@ -28626,9 +28626,9 @@
     {
       "id": "satz_c2_0250",
       "level": "c2",
-      "targetKo": "자동 제재는 근거와 재검토 경로를 동시에 제시해야 합니다.",
-      "promptDe": "Eine automatische Sanktion muss zugleich Begründung und Überprüfungsweg nennen.",
-      "promptEn": "An automated sanction should provide both grounds and a review path.",
+      "targetKo": "자동 제재를 통지할 때는 당사자에게 제재 근거와 재검토를 요청할 방법을 함께 알려야 합니다.",
+      "promptDe": "Bei der Mitteilung einer automatisierten Sanktion muss den Betroffenen erklärt werden, worauf sie beruht und wie sie eine Überprüfung beantragen können.",
+      "promptEn": "A notice of an automated sanction must tell the affected person both why it was imposed and how to request a review.",
       "vocabKo": "자동 제재",
       "distractors": [
         "정책 효과",
@@ -28640,9 +28640,9 @@
     {
       "id": "satz_c2_0251",
       "level": "c2",
-      "targetKo": "표집 편향이 확인되면 결과의 적용 범위를 축소해야 합니다.",
-      "promptDe": "Wird eine Stichprobenverzerrung festgestellt, muss der Geltungsbereich der Ergebnisse eingeschränkt werden.",
-      "promptEn": "When sampling bias is identified, the scope of the findings must be narrowed.",
+      "targetKo": "표집 편향이 확인되면 결과의 적용 범위를 표본이 어느 정도 대표할 수 있는 집단으로 좁혀야 합니다.",
+      "promptDe": "Wird eine Stichprobenverzerrung festgestellt, dürfen die Ergebnisse nur auf Gruppen übertragen werden, die in der Stichprobe hinreichend repräsentiert sind.",
+      "promptEn": "If sampling bias is identified, the findings must be applied only to groups the sample can adequately represent.",
       "vocabKo": "표집 편향",
       "distractors": [
         "인과 추론",
@@ -36007,9 +36007,9 @@
       "sourceVocabId": "vocab_c2_0242",
       "level": "c2",
       "vocabKo": "호칭 관습",
-      "targetKo": "인터뷰 기사는 직원을 모두 이름으로 부르는 회사의 사례를 통해, 수평적인 호칭 관습과 실제 의사결정 구조가 일치하는지 묻는다.",
-      "promptDe": "Anhand eines Unternehmens, in dem alle Beschäftigten mit Namen angesprochen werden, fragt der Interviewartikel, ob hierarchiefreie Anredekonventionen mit den tatsächlichen Entscheidungsstrukturen übereinstimmen.",
-      "promptEn": "Using the example of a company where every employee is addressed by name, the interview article asks whether non-hierarchical address conventions match the actual decision-making structure.",
+      "targetKo": "기사는 직함 대신 이름으로 직원을 부르는 회사에서 호칭 관습과 실제 의사결정 구조가 일치하는지 살핀다.",
+      "promptDe": "Der Artikel untersucht, ob in einem Unternehmen, das Beschäftigte mit Namen statt mit Titeln anspricht, dieser Umgang auch der tatsächlichen Entscheidungsstruktur entspricht.",
+      "promptEn": "The article examines whether a company that addresses employees by name instead of by title is equally nonhierarchical in how it makes decisions.",
       "distractors": [
         "모두 같으니",
         "정해진 대로"
@@ -36022,7 +36022,7 @@
       "level": "c2",
       "vocabKo": "용례",
       "targetKo": "같은 높임 표현도 용례를 비교하면 쓰이는 상황의 차이가 보인다.",
-      "promptDe": "Vergleicht man die Verwendungsbeispiele derselben Höflichkeitsform, werden die Unterschiede zwischen den Verwendungssituationen sichtbar.",
+      "promptDe": "Ein Vergleich der Verwendungsbeispiele zeigt, in welchen unterschiedlichen Situationen dieselbe koreanische Honorifikform gebraucht wird.",
       "promptEn": "Comparing usage examples of the same honorific form reveals differences in when it is used.",
       "distractors": [
         "규칙 하나를",
@@ -36036,7 +36036,7 @@
       "level": "c2",
       "vocabKo": "주체 높임",
       "targetKo": "‘선생님께서 오신다’에서는 조사 ‘께서’와 선어말 어미 ‘시’를 통해 주체 높임이 나타난다.",
-      "promptDe": "In ‘선생님께서 오신다’ wird die Lehrkraft als Satzsubjekt durch die Partikel ‘께서’ und das Präfinalsuffix ‘시’ sprachlich geehrt.",
+      "promptDe": "In „선생님께서 오신다“ wird Respekt gegenüber dem Satzsubjekt, der Lehrkraft, durch die Partikel „께서“ und das Suffix „시“ vor der Satzendung ausgedrückt.",
       "promptEn": "In ‘선생님께서 오신다,’ subject honorification is expressed through the particle ‘께서’ and the prefinal ending ‘시.’",
       "distractors": [
         "듣는 사람을",
@@ -36050,8 +36050,8 @@
       "level": "c2",
       "vocabKo": "상대 높임법",
       "targetKo": "‘선생님이 오세요’와 ‘선생님이 오십니다’는 주체를 똑같이 높이지만, 상대 높임법에서는 격식성의 차이를 보인다.",
-      "promptDe": "‘선생님이 오세요’ und ‘선생님이 오십니다’ ehren das Satzsubjekt gleichermaßen, unterscheiden sich aber im Grad der Förmlichkeit gegenüber der angesprochenen Person.",
-      "promptEn": "‘선생님이 오세요’ and ‘선생님이 오십니다’ honor the subject equally, but differ in formality in their use of addressee honorification.",
+      "promptDe": "„선생님이 오세요“ und „선생님이 오십니다“ markieren denselben Respekt gegenüber dem Satzsubjekt, unterscheiden sich aber in der Förmlichkeit gegenüber der angesprochenen Person.",
+      "promptEn": "“선생님이 오세요” and “선생님이 오십니다” both honor the subject, but they use different levels of formality toward the addressee.",
       "distractors": [
         "문장 끝을",
         "글쓴이를"
@@ -36063,9 +36063,9 @@
       "sourceVocabId": "vocab_c2_0246",
       "level": "c2",
       "vocabKo": "종결 표현",
-      "targetKo": "대화록에서는 ‘지금 보내세요’가 ‘지금 보내 주시겠어요?’로 수정되어, 종결 표현의 변화가 요청의 어조에 미치는 영향을 보여 준다.",
-      "promptDe": "Im Gesprächsprotokoll wird ‘지금 보내세요’ durch ‘지금 보내 주시겠어요?’ ersetzt. Das zeigt, wie eine veränderte Satzschlussform den Ton einer Bitte beeinflusst.",
-      "promptEn": "In the transcript, ‘지금 보내세요’ is revised to ‘지금 보내 주시겠어요?’, showing how a change in the sentence-final expression affects the tone of a request.",
+      "targetKo": "대화록은 ‘지금 보내세요’를 ‘지금 보내시겠어요?’로 바꾼 예로 종결 표현이 요청의 어조를 어떻게 바꾸는지 보여 준다.",
+      "promptDe": "Das Gesprächsprotokoll zeigt am Wechsel von „지금 보내세요“ zu „지금 보내시겠어요?“, wie die Satzschlussform den Ton einer Bitte verändert.",
+      "promptEn": "By contrasting “지금 보내세요” with “지금 보내시겠어요?” the transcript shows how a sentence ending affects the tone of a request.",
       "distractors": [
         "단어 순서를",
         "말의 속도를"
@@ -36092,8 +36092,8 @@
       "level": "c2",
       "vocabKo": "발화 의도",
       "targetKo": "비평문은 소설 속 ‘괜찮아’라는 말의 발화 의도를 위로로 단정하지 않고, 앞선 갈등 장면과 연결해 해석했다.",
-      "promptDe": "Die Kritik deutete die Sprechabsicht hinter dem ‘괜찮아’ im Roman im Zusammenhang mit der vorangegangenen Konfliktszene, statt den Satz eindeutig als Trost einzuordnen.",
-      "promptEn": "The critical essay interpreted the communicative intent of ‘괜찮아’ in the novel in relation to the preceding conflict scene rather than assuming it was meant as comfort.",
+      "promptDe": "Der kritische Essay deutete die Absicht hinter „괜찮아“ im Roman im Licht des vorangegangenen Konflikts, ohne die Äußerung als eindeutig tröstend einzuordnen.",
+      "promptEn": "The critical essay interpreted the intent behind “괜찮아” in light of the preceding conflict scene instead of assuming it was meant to comfort.",
       "distractors": [
         "문장 길이를",
         "목소리 크기를"
@@ -36106,8 +36106,8 @@
       "level": "c2",
       "vocabKo": "화용론",
       "targetKo": "화용론은 ‘여기 좀 춥네요’가 단순한 온도 진술인지 창문을 닫아 달라는 요청인지 대화 맥락에서 설명한다.",
-      "promptDe": "Die Pragmatik erklärt anhand des Gesprächskontexts, ob ‘Hier ist es etwas kalt’ lediglich die Temperatur beschreibt oder eine Bitte ist, das Fenster zu schließen.",
-      "promptEn": "Pragmatics uses the conversational context to explain whether ‘It's a little cold in here’ is simply a statement about temperature or a request to close the window.",
+      "promptDe": "Die Pragmatik erklärt anhand des Gesprächskontexts, ob „Hier ist es etwas kalt“ die Raumtemperatur beschreibt oder als Bitte verstanden wird, das Fenster zu schließen.",
+      "promptEn": "Pragmatics uses the conversational context to explain whether “It's a little cold in here” describes the temperature or serves as a request to close the window.",
       "distractors": [
         "맞춤법에서는",
         "사전에서는"
@@ -36119,9 +36119,9 @@
       "sourceVocabId": "vocab_c2_0250",
       "level": "c2",
       "vocabKo": "간접성",
-      "targetKo": "논문은 부탁의 간접성이 배려로 받아들여질 수 있지만, 위계가 강한 조직에서는 오히려 압박으로 해석될 수 있다고 분석한다.",
-      "promptDe": "Die Studie legt dar, dass indirekte Bitten als rücksichtsvoll verstanden werden können, in stark hierarchischen Organisationen aber auch als Druck.",
-      "promptEn": "The paper argues that indirectness in a request may be taken as consideration, but can instead be interpreted as pressure in a strongly hierarchical organization.",
+      "targetKo": "논문은 부탁의 간접성이 배려로 읽혀도 위계적인 조직에서는 압박으로 받아들여질 수 있다고 분석한다.",
+      "promptDe": "Die Studie legt dar, dass indirekte Bitten als rücksichtsvoll gelten können, in hierarchischen Organisationen jedoch mitunter als Druck empfunden werden.",
+      "promptEn": "The paper argues that an indirect request can come across as considerate but may be perceived as pressure in a hierarchical organization.",
       "distractors": [
         "정확한 표현은",
         "직접적인 말은"
@@ -36134,8 +36134,8 @@
       "level": "c2",
       "vocabKo": "발화 전략",
       "targetKo": "토론에서는 상대의 결론을 곧바로 반박하기에 앞서 전제부터 확인하는 발화 전략으로 쟁점을 좁혔다.",
-      "promptDe": "In der Debatte wurde der Streitpunkt mit einer Sprechstrategie eingegrenzt, die zunächst die Prämissen prüfte, statt sofort die Schlussfolgerung des Gegenübers zu widerlegen.",
-      "promptEn": "The discussion narrowed the point of contention through a communication strategy that checked the premises before directly challenging the other side's conclusion.",
+      "promptDe": "In der Debatte grenzte man den strittigen Punkt ein, indem man zunächst die Prämissen prüfte, statt der Schlussfolgerung der Gegenseite sofort zu widersprechen.",
+      "promptEn": "Examining the premises before challenging the other side's conclusion helped narrow the point of contention in the debate.",
       "distractors": [
         "침묵하는",
         "동의하는"
@@ -36148,8 +36148,8 @@
       "level": "c2",
       "vocabKo": "상황 의존성",
       "targetKo": "교재는 ‘잘하셨네요’가 칭찬과 비꼼으로 모두 쓰일 수 있다는 예를 들어, 의미 해석의 상황 의존성을 설명한다.",
-      "promptDe": "Das Lehrbuch erklärt die Situationsabhängigkeit der Bedeutungsinterpretation am Beispiel von ‘잘하셨네요’, das sowohl als Lob als auch als Spott verwendet werden kann.",
-      "promptEn": "The textbook explains context dependence in interpreting meaning through the example of ‘잘하셨네요’, which can be used both as praise and as sarcasm.",
+      "promptDe": "Das Lehrbuch zeigt anhand von „잘하셨네요“, wie die Bedeutung von der Situation abhängt: Die Äußerung kann als Lob oder als sarkastische Bemerkung gemeint sein.",
+      "promptEn": "The textbook uses “잘하셨네요” to show how meaning depends on context: the remark can be sincere praise or sarcasm.",
       "distractors": [
         "문법 규칙만",
         "사전 뜻만"
@@ -36190,7 +36190,7 @@
       "level": "c2",
       "vocabKo": "경계 사례",
       "targetKo": "연구진은 찬반으로 나누기 어려운 경계 사례를 별도로 분석해, 기존 분류 기준의 한계를 검토했다.",
-      "promptDe": "Das Forschungsteam analysierte Grenzfälle, die sich nur schwer in Zustimmung oder Ablehnung einordnen ließen, gesondert und untersuchte so die Grenzen der bisherigen Klassifikationskriterien.",
+      "promptDe": "Das Forschungsteam untersuchte Fälle, die sich weder eindeutig als Zustimmung noch als Ablehnung einstufen ließen, gesondert, um die Grenzen der bisherigen Klassifikationskriterien auszuloten.",
       "promptEn": "The research team separately analyzed borderline cases that were difficult to classify as support or opposition, examining the limitations of the existing classification criteria.",
       "distractors": [
         "결론만",
@@ -36218,7 +36218,7 @@
       "level": "c2",
       "vocabKo": "적용 범위",
       "targetKo": "개정안은 규정의 적용 범위를 공공 기관으로 한정하되, 민간 위탁 업무도 포함할지는 추가로 논의하도록 했다.",
-      "promptDe": "Der Änderungsvorschlag beschränkt den Geltungsbereich der Regelung auf öffentliche Einrichtungen; ob auch an private Stellen ausgelagerte Aufgaben einbezogen werden, soll noch diskutiert werden.",
+      "promptDe": "Nach dem Änderungsvorschlag soll die Regelung nur für öffentliche Einrichtungen gelten. Ob auch an private Stellen ausgelagerte Aufgaben erfasst werden, soll weiter erörtert werden.",
       "promptEn": "The proposed amendment limits the scope of the regulation to public institutions, while leaving the inclusion of privately contracted services for further discussion.",
       "distractors": [
         "미리",
@@ -36245,9 +36245,9 @@
       "sourceVocabId": "vocab_c2_0259",
       "level": "c2",
       "vocabKo": "자격 요건",
-      "targetKo": "채용 공고는 학위와 실무 경력을 자격 요건으로 제시하되, 두 요건을 모두 충족해야 하는지는 명확히 밝히지 않았다.",
-      "promptDe": "Die Stellenanzeige nennt einen Hochschulabschluss und Berufserfahrung als Voraussetzungen, lässt aber offen, ob beide erfüllt sein müssen.",
-      "promptEn": "The job advertisement lists a degree and practical experience as eligibility requirements, but does not clearly state whether both must be met.",
+      "targetKo": "채용 공고는 학위와 실무 경력을 자격 요건으로 제시했지만 둘 다 필요한지는 밝히지 않았다.",
+      "promptDe": "Die Stellenanzeige nennt einen Hochschulabschluss und Berufserfahrung als Voraussetzungen, lässt aber offen, ob beides erforderlich ist.",
+      "promptEn": "The job posting lists a degree and work experience as qualifications but does not say whether both are required.",
       "distractors": [
         "나중에",
         "몰래"
@@ -36301,9 +36301,9 @@
       "sourceVocabId": "vocab_c2_0263",
       "level": "c2",
       "vocabKo": "맥락을 살피다",
-      "targetKo": "문학 평론은 등장인물의 침묵을 동의로 해석하기에 앞서, 그가 말할 수 없었던 사회적 맥락을 살펴야 한다고 강조한다.",
-      "promptDe": "Die Literaturkritik betont, dass vor einer Deutung des Schweigens einer Figur als Zustimmung der gesellschaftliche Kontext betrachtet werden muss, in dem diese Figur nicht sprechen konnte.",
-      "promptEn": "The literary commentary emphasizes that before interpreting a character's silence as agreement, one must examine the social context that prevented the character from speaking.",
+      "targetKo": "평론은 인물의 침묵을 동의로 읽기 전에 발화를 가로막은 사회적 맥락을 살펴야 한다고 강조한다.",
+      "promptDe": "Die Literaturkritik betont: Bevor man das Schweigen einer Figur als Zustimmung deutet, muss man die gesellschaftlichen Umstände betrachten, die sie am Sprechen hinderten.",
+      "promptEn": "The literary commentary stresses that before interpreting a character's silence as agreement, one must consider the social circumstances that prevented the character from speaking.",
       "distractors": [
         "무시해",
         "고정해"
@@ -36315,9 +36315,9 @@
       "sourceVocabId": "vocab_c2_0264",
       "level": "c2",
       "vocabKo": "한데 묶다",
-      "targetKo": "칼럼은 실업과 불안정 고용을 한데 묶어 설명하면, 일자리가 없는 문제와 일자리의 질 문제를 구분하기 어렵다고 지적한다.",
-      "promptDe": "Die Kolumne weist darauf hin, dass sich fehlende Arbeitsplätze und die Qualität vorhandener Arbeitsplätze schwer auseinanderhalten lassen, wenn Arbeitslosigkeit und unsichere Beschäftigung zusammengefasst werden.",
-      "promptEn": "The column points out that grouping unemployment and insecure employment together makes it difficult to distinguish a lack of jobs from problems with job quality.",
+      "targetKo": "칼럼은 실업과 불안정 고용을 한데 묶어 설명하면 일자리 부족과 고용의 질을 구분하기 어렵다고 지적한다.",
+      "promptDe": "Die Kolumne weist darauf hin, dass sich ein Mangel an Arbeitsplätzen und die Qualität bestehender Beschäftigung schwer unterscheiden lassen, wenn Arbeitslosigkeit und unsichere Beschäftigung zusammengefasst werden.",
+      "promptEn": "The column points out that grouping unemployment and insecure employment together makes it harder to distinguish a shortage of jobs from problems with job quality.",
       "distractors": [
         "나누면",
         "늘리면"

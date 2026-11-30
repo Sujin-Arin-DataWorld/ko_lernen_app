@@ -1123,7 +1123,7 @@
         "example_korean"
       ],
       "beforeSha256": "c410c8604ffd5a19e1e77187dd0a3a47849eb0bf6104f18c7ac384bd5369d72e",
-      "afterSha256": "5b6f77ec44a6ed1555534ab0444eee3f1e112531d5de02e1fd1f8107bee5fc27"
+      "afterSha256": "081e4165b2ec68ca86553b843393727cb32a82995d460532de26177ec32f807b"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -1154,7 +1154,7 @@
         "korean"
       ],
       "beforeSha256": "7de4bc1010c48fc61fdaabb11b0d833b78ff2b3f7a3787f4f1604ad14281a16c",
-      "afterSha256": "5973455af7d83550cbba816ae12875bf51dc840cfb7f1980b6229f67c2c35f79"
+      "afterSha256": "fe3e295fa614cdc034f24e7b46e8b0aba6df24599d845eb57adce4099758f9ef"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -1183,7 +1183,7 @@
         "korean"
       ],
       "beforeSha256": "71753781921197e17f9c86d30badd09fa3b1aca718e66dbe9ebb3939c8ea9c2c",
-      "afterSha256": "36c7aec67a4b5a922c7d7ca3ecb67d37fb03a1d144c62cb38939cf014a00b6c4"
+      "afterSha256": "4bb6e23e54d88285cd16d8eb07c604a05816061b42673eb81f1ba73690b7799a"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -1263,7 +1263,7 @@
         "german"
       ],
       "beforeSha256": "33cc094a3e8bb98e3e08053910c66ef6ed3b7a3bb2659e145c102087bb1b4baf",
-      "afterSha256": "3084fefe9789ed3997237d2e13187a53df4b5c50a3ca7e1af74c67415b65d903"
+      "afterSha256": "7d622239a79eefeaed02638a7bd32c407b69d34813da6d88246396aff65cf06e"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -1278,7 +1278,7 @@
         "german"
       ],
       "beforeSha256": "8f41a9e9e3db9fc5a15ca6ed1c1dfaee98e02e4fa91be02085b499e726f36a18",
-      "afterSha256": "27a37245be89e8267d7362d413c1613cd61f8335076d77b40887cdb02750b2a4"
+      "afterSha256": "9555f89621275039acb9d46ba93c2318317c705c6968e0fb55cb8743c3916e09"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -1291,7 +1291,7 @@
         "example_korean"
       ],
       "beforeSha256": "4df2010b1081f36e62c630357c002b556ec06702a4ed9c85f375e59324fc171f",
-      "afterSha256": "638f543c288900c9feb2eeccb828eb35b63e560b4450542f68165bcc101e43a4"
+      "afterSha256": "74625655cf0b1bb8157d149dadeffbb0c8fbbd2a137461cc7cd93ade8de9f080"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -3639,7 +3639,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "91bed7b8d2f16af6b9c32a7e95e0b817db8108d139e2e71b0242ff514c0cb460",
-      "afterSha256": "608c5e6b1c6e0c258bce11a6943a52ea77e4e7a1a9cb333228d76a27d720317b"
+      "afterSha256": "d464406b9d16ee3deb1f1f5c4e97e2e9ef108f86c4058c5227efefa5a799ccdc"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -3668,7 +3668,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "e265c39e4fbbf63d1404f68b9739fe4805deeff34b4dc0b9f5acd7e16b4a1082",
-      "afterSha256": "c977726f1aee949d566940b639067f4af4243023242da9b1522dca100c450cd3"
+      "afterSha256": "25abd4821e136e465603ea697ab2fd25971e0abfb15e77f8b537a8de34e12dda"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -3697,7 +3697,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "8ebe5cac194e7bc90bf6e344e17b4d69d55eece2975c1dc9973b67967421754d",
-      "afterSha256": "b631daaefa8d9590709ff810c7e84f5efaa9f7dcdd0d65d657e01a5a2f522a11"
+      "afterSha256": "a2c5025118caec90f21eefe2423168a2c0ce8dc8b764d1f288bd480a4d29bfce"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -3781,7 +3781,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "4073094c207ad0554765a2bda6b867f1d3d27c4c0ce48bfd6c147ec1aa0f8835",
-      "afterSha256": "d110245395a042fb932078bf3d70b4085b074facfa1c3ed969a9db1592e338ee"
+      "afterSha256": "c0747d7c27be222db6b987a959d98d7fe1f7a1810be52d2ae2fcd633c8cb6f92"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -3795,7 +3795,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "b3ecfb1fda253fe937c417aada0f0ff9f168564b71a3f9ab21e44b41712a83f2",
-      "afterSha256": "bcd0496599d1efb1c4bfe807977ff5c518d9207df30a601f9642a027f4e00a3f"
+      "afterSha256": "f0c88ec99e3beee5458210695f3cbc270a35ff5b2d7d62ac243afdc5a6fdce63"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -3809,7 +3809,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "0e98fcf617976bced9cac1a1b95934ce7ab1224a35e409a75d18ea606604cdba",
-      "afterSha256": "008c99e7449302eeba4b9feb65e384fd261679b5200f026bcfc4e89f7894e661"
+      "afterSha256": "d7a4508f457e1c4867fef82376dfc2a8a940e60cc5f96729a0884180c41a9c6f"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -3848,7 +3848,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "88df93ece9d9995127c30c1b8e85574905c3aed428c12fef9629794cbf3ad32e",
-      "afterSha256": "6301b65a00d469810b4f2165d4fcf5ac671651ba9049edb98a62e0d023dadf6b"
+      "afterSha256": "8e5d3b807b7afe80f28749be1790d599af457dddfcc6fa1d0472c9cc7de41633"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -4947,7 +4947,7 @@
         "targetKo"
       ],
       "beforeSha256": "1af25afca8ca6f24f44e0e285883093de00cd63671772165ca874c7482a7fb99",
-      "afterSha256": "b16102dce4e1915442b47374b273ff44550b1004587162eac6011b37d7d36858"
+      "afterSha256": "f71b94f53e4b95dea59af0148f7fdaaf44be548059b74d40d47934e72d1ad900"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -4974,7 +4974,7 @@
         "vocabKo"
       ],
       "beforeSha256": "d704bfee096ec962ebefe1b7dc9b6d452c226c40219046afe17633f954b53b97",
-      "afterSha256": "1c3934365253e9ea585a00cab334b357e5367e1a433c31de2ace1746a83b05b3"
+      "afterSha256": "b8ca73b82573df6746c38fd3ee3bc2f7348968702f9ca4fc2faeaa50e216b783"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -5013,7 +5013,7 @@
         "vocabKo"
       ],
       "beforeSha256": "d75b17e279fbebddff1f64baf2d4cfc7cad44c308daa212adad0d99aa01a6141",
-      "afterSha256": "380bee1c4b33845ebd7e6a566197dae80bc3a78f7aca96a3676faef3544463c8"
+      "afterSha256": "b45af624b24427ad54e38fb0514bef0a112d80f2c22567674e32b42c3d363f7f"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -5091,7 +5091,7 @@
         "targetKo"
       ],
       "beforeSha256": "8138527b3ec4ecce9962a1bb320be85590415a1234a205df8fa7adbbe2070e57",
-      "afterSha256": "935f59f6abba9fc029abd0d38bbfd761665d369593f726933a82dd30a0e44e08"
+      "afterSha256": "a2bdd90f30972a51878320bc80fe33da92fab5b5fa3636d002b597e101d62bde"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -5104,7 +5104,7 @@
         "targetKo"
       ],
       "beforeSha256": "4c44f891e4a58f2f4c4ef884456574345b4c1b38073470e5edd52fab0b560953",
-      "afterSha256": "5e4ed9b0447d144722e1ad57e77ea0efe98d99c0d162df180c7757884376ec94"
+      "afterSha256": "e8bf1472bfafad494d78617cff2a5a0ffc2e37db1d0556f548e22e912dad315c"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -5117,7 +5117,7 @@
         "targetKo"
       ],
       "beforeSha256": "178825ef292525c8d18808b9f6b6ab7eceacf24c33daba4913629a940e734e8d",
-      "afterSha256": "53d827aee98f2e77002b7a30ced9dd08a7cf7dc071ac57f3d97da13322900b65"
+      "afterSha256": "5edd75fd9ca6e41057fc847c7c168ee23bafa55101071de500650e7e7119243a"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -5143,7 +5143,7 @@
         "targetKo"
       ],
       "beforeSha256": "303992d8223f923bd85eb90eebbb66abea06be74e00cd1b09bd49de75880591b",
-      "afterSha256": "26ed6b1bd597f631b4798e0aea9811f52f91ebebc723aefce1a36417190e1d05"
+      "afterSha256": "39299e5c735c9210fd13014b4008557fa1b37d1dcd7a1e5605d56c96782208b8"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -7644,8 +7644,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "76f0bccc4cb799f24d3a858008bc86cce641bacc7012312859db461b483ffda5",
-      "afterSha256": "5d929826d1b11cd9e92a87a28b45ecbdfe46a57c6bca1723df004101ff14db83",
-      "reviewReceipt": "tools/content_factory/review/batch_12_reconciliation_20260917.json"
+      "afterSha256": "f53793ebfdf24a0eb296dd14f204e982be16e500cd4aaef0affc472d6e466ded"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_12_manifest.json",
@@ -7659,8 +7658,7 @@
         "vocabKo"
       ],
       "beforeSha256": "c326ab99d3fef52caf9df5cd8a49018a0eb1b06e508b5c9f9ebb44270e0a477f",
-      "afterSha256": "edc879bacc29a332d5a70708651b9f9ce677ab0592bad012cdfcd71c54d43490",
-      "reviewReceipt": "tools/content_factory/review/batch_12_reconciliation_20260917.json"
+      "afterSha256": "f8463495949c305f5d49bd44ba4a7a490a287022d15b27e5750a023266c760d1"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_19_manifest.json",
@@ -9080,7 +9078,7 @@
         "german"
       ],
       "beforeSha256": "5f6ec6f71df257f1ee4266c91fef4ddc70e3c26e0c5058dfa78c59b0f2eebc1e",
-      "afterSha256": "8a667e1c50583c142d5e83a4df5962f482ca0f922462ebf519b1d5e892a6c673"
+      "afterSha256": "392bf593ec5211a26928ad9294bbcb6a145d0eb0e8e3519830f19b78c5e4d9b0"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -9114,7 +9112,7 @@
         "romanization"
       ],
       "beforeSha256": "2088324ab3c0b8a87ec21a91c407f95fc5e66ff2b5492fc272251bb8143033ad",
-      "afterSha256": "be90107ae122fdede6f7b798e2e211c63eb3d2a316be16c0deef63b234575f30"
+      "afterSha256": "0776b40181e1f9f7ef6c410608fb58a14ac88cbd519b2da5aa789383b9caaebb"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -9128,7 +9126,7 @@
         "german"
       ],
       "beforeSha256": "df73383908cda6b3806907e06c6149fa4e30f58f214efb0f258ab4497fb7d32b",
-      "afterSha256": "8a76f6f3659737925536f54c6ad5953c9564a4d5cd10d1a017cc89925c252d95"
+      "afterSha256": "4db081f2dc70c2b52cec5db157cd6c470d302f2fae302cd92b3b3c0629c70fee"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -9173,7 +9171,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "472914688adcd3f8fe90bf11d5d4b35e73158f3c5079081ba46558dffdf9dcac",
-      "afterSha256": "a58b346eed7ebd380b3834f6267ce35c64d220ab265296991e1f39756a94425d"
+      "afterSha256": "bff647be7429a0b19b11f89d9f0638854b5b9c40ec4fb725ff182d4bac2cd826"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -9205,7 +9203,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "5dffb3f139cd763a1dfe48eb024c225c77eccd9d73a911578f73f761addbbfca",
-      "afterSha256": "6069a27002ec99cbf2e44b58b59ff044c31085cae8017c835523fb565cd5a8e9"
+      "afterSha256": "31ff021d0980297ddcc8b6081c95cd06b9eaff529ec7eda7659a252b93b04301"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -9220,7 +9218,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "e69c2a83093e11bac8e885654b6667e512fd1c55c79508b77db566e3cd844d39",
-      "afterSha256": "5ed669ca48538b208ee5da069e277518e03440abf806f4b7a0a7fe9cbdeb0676"
+      "afterSha256": "91d12b7517af70f6eb173056db0df0d20eaa1b687f398ab0d67c210ee3c0fca0"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -9276,7 +9274,7 @@
         "targetKo"
       ],
       "beforeSha256": "dc758701932530d54fc68aa36a842172279b45b24bb77c17494fe4efcc73b33a",
-      "afterSha256": "b5aa4553aed55733c3f382d5da5b6d0be866616f7fb73e15a35041c521d056f3"
+      "afterSha256": "e08de22fda136e9f1f3f6f2c29423b1821cdaf9838357185336fd36f750f69b4"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -9304,7 +9302,7 @@
         "vocabKo"
       ],
       "beforeSha256": "f8d860682ff0f76f8de1a2fe68c49e4985728e8eaf7ada5a0a6a076e7726f608",
-      "afterSha256": "1b396612ba00af46a7d462ae333edbc75b7ac04ebae74bc474f1ee2892df049e"
+      "afterSha256": "602c5b10190db93031b4ed9ee9a558d459600d7b4e795a238f40c94d39383a16"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -9317,7 +9315,7 @@
         "targetKo"
       ],
       "beforeSha256": "313dc9542848eb306c0c89590ccbbf2810fafa0f586c62016fafdb436c48cdcd",
-      "afterSha256": "aaefa4b27f45861855e155cc5e325b96c5ee35a4696902e8391daa097ed6e67d"
+      "afterSha256": "81b96f5268c434fe5cc216878e25145702e43879348301b8766c9c8b8d0cae5e"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -9356,7 +9354,7 @@
         "example_korean"
       ],
       "beforeSha256": "0ee28a01e270b93cfbda6df415f0c1d97122576e07adda8fadf07af1dbbfb60a",
-      "afterSha256": "7ac39703441fa0188f1cb4de7a81fec15e7b0773fb2907f0d413d5b4e8a172e6"
+      "afterSha256": "61de1320353d37df7d4c348005317e6ed214a9ab24b467950e1332601cd28c1e"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_12_manifest.json",
@@ -9370,7 +9368,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "fd6e39cda82cebf7c28b354f43c7384c5820aef870e9d49af7b86a38073cf904",
-      "afterSha256": "4c92ded6dae5b9eaca9ba9883d4a3b2920d29ab5cabf78512069e180c31d935f"
+      "afterSha256": "3cf9ff5974aa5669d698ccfbd2aea7e37832adfb45739d0e1579af7974d0d2da"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_12_manifest.json",
@@ -9383,7 +9381,7 @@
         "targetKo"
       ],
       "beforeSha256": "9b35177f0fcd1e07f16a41b6421b72d49d2fc3b382c5353f76adce822d5830c4",
-      "afterSha256": "c278d463929288d8c87cf281d64cb2d4a24f84fb1e8d7b4915b084afdce77c92"
+      "afterSha256": "c78ba8047c8973342164458797deabc638ee37bc5610f05633ff8d48a6068d25"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -9400,7 +9398,7 @@
         "romanization"
       ],
       "beforeSha256": "c8d729fd8b091af3fd9918cc6da15f697a0bb899748a70679ca6367d2518ad19",
-      "afterSha256": "b87b4b5be6e9f8679c67d66cd54076fbdc9565d6fd8c5f5eb7d38c9048c8a6b4"
+      "afterSha256": "dd9f3363b0fafbb1b1cfeadf3377e7a8d091d2d3539936e36c2418964a8e245e"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -9417,7 +9415,7 @@
         "romanization"
       ],
       "beforeSha256": "e5bc9ada1e7cd58f2c7094d18c23e0291bcd2ed9e02d053fbe049c42d9122ba2",
-      "afterSha256": "abdcff767d7a7b11a81b6c032299f91628d32d3a9ba772425de7f23f726658fd"
+      "afterSha256": "8c59b85a45e39239e3fc855436aad5ad2bfec2b159ad5489781a5d1f07a56332"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -9434,7 +9432,7 @@
         "romanization"
       ],
       "beforeSha256": "c57a699f1716a403e8671d84f7cb2976d08678ef05fac0da1c635c59c7890155",
-      "afterSha256": "f54dc9af6e16124835b47dfe3e21d25c3b425514d213f4260f733a9f6346875d"
+      "afterSha256": "6ee0bf26da57385ed80b64ae791346f52649e3cf3ae183b2af7fe43d994f0fdf"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -9450,7 +9448,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "00e3c513923a666d90aaa07225c215d227204957d287802f3b1f3453969e8255",
-      "afterSha256": "f42876e204d5ee9932ededfcc91b65bcf2bc794f5869a99c43bce2aac74f4c7c"
+      "afterSha256": "ed6011139d0f329c29409f9a0a07f485707c8687e086aa8a6527f8525852a09f"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -9466,7 +9464,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "ab0d9efd92a436b35509b5fae17eb90ad88ac280390a57f3a1c9447740413f40",
-      "afterSha256": "f9a0281c01d303e11e3ee66fe2049a9d0521709dca6671a3e69d11059232aab1"
+      "afterSha256": "516ce01a9367f30014d918cbf3a84248be55fbc88956b2408b271a178dfa7c42"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -9482,7 +9480,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "7e6a1f69a3bf6c6d29fcdcd8fe96a38ed956ef9ad7a19b70c7a7dd01f10c5b89",
-      "afterSha256": "62c317ede335d71893045d0cce026a55b33d15a08bf699c0d38f7fc7f799c33e"
+      "afterSha256": "2e64bdf704b35bde38db46b86c770034f9c45aa8d0acdb7c182ecf605203362a"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -9496,7 +9494,7 @@
         "vocabKo"
       ],
       "beforeSha256": "a5f983b354a4d7149dc09a1fd29680443f62003243905e4791111bd920ac5bfc",
-      "afterSha256": "1f968eabc0d36d6d57237b4e3254031b1a16116a570d2b4cb8c5c685c0d27cf3"
+      "afterSha256": "09f70f3089a9adf275d20c16eee7d7e63ee864691b54e0c7f26e855496e6661d"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -9510,7 +9508,7 @@
         "vocabKo"
       ],
       "beforeSha256": "631e2d6bd6892d5134b9d54648f66c745504615313ea7207920b6ff8a2ed2063",
-      "afterSha256": "96418972ca4064f170ea1f791deab45a53e9fed1e4fa18c90667c07932eed72d"
+      "afterSha256": "7da1e0870b7bde588aaefb8e29f124187a1ced0ecc08948f4f4ef4a56e24db6b"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -9524,7 +9522,7 @@
         "vocabKo"
       ],
       "beforeSha256": "8fb7967e7238644b8ed10dc7c1ff6b0f9b1f951599a43e4fc3e95ed03b007baa",
-      "afterSha256": "50b4dc286e2043eb3c9317f8a47268d6f4505a2a72324df6a3c3085c09ffa654"
+      "afterSha256": "1239d1b0bb82dad38c1c8963743f97070cdae0735bedc93ebb904976d870fc29"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
@@ -9543,7 +9541,7 @@
         "romanization"
       ],
       "beforeSha256": "20a615c9b1a5317d5706f272af0fba1845d9a29541999074b9e0920cf3f540db",
-      "afterSha256": "86ca90c6e07567a11ec856012b0f41f53328cd14efeb26fbf14053c7eaf8dc89"
+      "afterSha256": "bd804b5030cb8d48a471498c9513ecae8fb0c82ba44fd606ce730091d7486761"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
@@ -9560,7 +9558,7 @@
         "romanization"
       ],
       "beforeSha256": "1b31b83768971bbe2bf8c2e87044b683353c452ce1d0f3c7b0408da204a79667",
-      "afterSha256": "9d491797a5247d2371d743844cbb27f152776ddb8fc4ba706e599ab821da0111"
+      "afterSha256": "df44198ae1d3ac74c55f955e9765cb1ed89955404f6d2593bf5e5f8fbf22a368"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
@@ -9576,7 +9574,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "2d79f4b3d4eb616f93b3a516b5b5ddebeafd713a2c67eb30fc7c878b2b78d168",
-      "afterSha256": "2d08219b81e0f80c2bc5e6fb990e9712763db0981673a8804e636852337d7b97"
+      "afterSha256": "85a1670e41509d2d449fce3c68faa38bf3aa36b91e5e1eac1d080ea012b231fd"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
@@ -9592,7 +9590,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "bf064e9edd7d5b8ec35d6bc4c8a47815ee91d33110067dba32dce3781dfbf62a",
-      "afterSha256": "2f201e1bf16239143536ab744316795c625727499f9466a9194670a7521ce3b0"
+      "afterSha256": "e1c204cc14f682745ff0098a3f94e85de6205de94b0e84cfedeaa747162b191c"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
@@ -9607,7 +9605,7 @@
         "vocabKo"
       ],
       "beforeSha256": "b6009811c08de190f4a3fff817b8cc8800423c03abf52f00f294a3bd117f3672",
-      "afterSha256": "45d9875bec7356235973c92d3a3035e76abc44a4a7fd8228f8e6f70e1663389b"
+      "afterSha256": "bb2aee765c9fd35e8590a3b3e1b78717668194b5fa2be6b6f27e23223324c31e"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_07_partner_family_manifest.json",
@@ -9622,7 +9620,7 @@
         "vocabKo"
       ],
       "beforeSha256": "d48d6ab8123f292cbe4a20de723ccdad7456947c2e916ce932a7ee4115e6a0ec",
-      "afterSha256": "d1c80515952400ba91c48166fa3b3c1348aaba4960e6a591999a7eace5c0401c"
+      "afterSha256": "fe9603535041c492dd2f3e53e5c390ddb9912fbf8875c3ae8b7a097d44fca0fb"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_12_manifest.json",
@@ -10219,10 +10217,11 @@
       "level": "c2",
       "fields": [
         "example_english",
-        "example_german"
+        "example_german",
+        "example_korean"
       ],
       "beforeSha256": "d75f5edcb9bb7b96b39bc482b4eb1d8f115652584fc583045b00ccb7bb0258db",
-      "afterSha256": "0f2e96aa1946cb54d9e1effedec0c13c4888a56a3440061f69a92622e5d063e8"
+      "afterSha256": "aa3a8c3bc58898b664c981418bc79a6820f44baf04027d021bd6dfd79f248660"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
@@ -10230,10 +10229,11 @@
       "id": "vocab_c2_0225",
       "level": "c2",
       "fields": [
+        "example_english",
         "example_german"
       ],
       "beforeSha256": "0f8d98984c1fe05f147c65448b9a957da93891cf505f1ccc0977aef6fe435359",
-      "afterSha256": "64f3b47fc5e489f6476bf4fad993da7c9c33f104a258b2204bc63cd9fbcfb658"
+      "afterSha256": "189a3e0569138f34c837c10586b0d072d91e285220ca9a474c3cc73006af8f77"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -10334,10 +10334,11 @@
       "id": "vocab_c2_0233",
       "level": "c2",
       "fields": [
-        "example_english"
+        "example_english",
+        "example_korean"
       ],
       "beforeSha256": "3e4b7c8f89b7eb98a5c9a42b3aac21a944d6f8fb413e200675a337dbed08d765",
-      "afterSha256": "c9a0d57afb1cb33961b2d4e2d5a3d0dc975857c55eab4b45b213b64814f3ff3f"
+      "afterSha256": "161c3ce869d9e86bba907a5671954f73d70d1a55d5e97f17156f9bf3a146f155"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_20_manifest.json",
@@ -10474,10 +10475,12 @@
       "fields": [
         "de",
         "distractors",
-        "en"
+        "en",
+        "fullKo",
+        "sentenceKo"
       ],
       "beforeSha256": "7655f0e5c754091a2337a1da2205104fd260f0c5c18712b5be6cdccc87c844dc",
-      "afterSha256": "7c02a39637c9bc17fabf043a7863b8f1c8a43a70c7af527236585be1970a56b1"
+      "afterSha256": "78e6b791d1378d6c8373edb1c5b06d09120bc14244fb154ed476bdcd8fa5009f"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
@@ -10486,10 +10489,11 @@
       "level": "c2",
       "fields": [
         "de",
-        "distractors"
+        "distractors",
+        "en"
       ],
       "beforeSha256": "e0569fcd5c80a9c49364e984f085d83f8e26b378c815d4fa0bbdd60a761adeae",
-      "afterSha256": "c558337b68bb278d0f3b73f92038aeed6a18bd6b17412dd20cc33ae89392aec1"
+      "afterSha256": "ab795a0195038f3d0f6bd4edbc209bb2d7fbd450db10b08eeace8fb3e04ccee6"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -10558,10 +10562,12 @@
       "level": "c2",
       "fields": [
         "distractors",
-        "en"
+        "en",
+        "fullKo",
+        "sentenceKo"
       ],
       "beforeSha256": "5b9c6b893c06d0b5e382a2c18ee67fbf135fdece3f270514ef8bd5290c3f00bc",
-      "afterSha256": "9c2eed0f7bfbb7bd8e69829e2e78e301db22cc62e2a1588e1d3484fa8d29c750"
+      "afterSha256": "e74d779d4283db49e4487bab450231f97cc0ba95d4ac8d83f36dbb85f28dfeee"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_19_manifest.json",
@@ -10753,10 +10759,11 @@
       "level": "c2",
       "fields": [
         "promptDe",
-        "promptEn"
+        "promptEn",
+        "targetKo"
       ],
       "beforeSha256": "84e93494c6cf8536b4c598008cbb3626cadc1e29c185479b56ca3f9ed5da1b46",
-      "afterSha256": "db542f721bb8872c08b9c3ca0c99c770d09e769ef1c4c43940579738957b27c7"
+      "afterSha256": "de420d1c6715f25e78734651209d3547621ebae1ccc65e3a075034ef25d49180"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
@@ -10764,10 +10771,11 @@
       "id": "satz_c2_0243",
       "level": "c2",
       "fields": [
-        "promptDe"
+        "promptDe",
+        "promptEn"
       ],
       "beforeSha256": "8cf9b8f32730addd9ddbbbbb3f78dab046d61b002eaa88853ab9626908fa5adf",
-      "afterSha256": "4e49f0656e88cc6eeeaff6cedd82e7c12d0cfef6aa329d1a640715cec136c59a"
+      "afterSha256": "3f8053e54560472ce4a6961c38d59f1c6d14dfa731a75509086c7ce1b3d20552"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_09_4x_manifest.json",
@@ -10835,10 +10843,11 @@
       "level": "c2",
       "fields": [
         "promptDe",
-        "promptEn"
+        "promptEn",
+        "targetKo"
       ],
       "beforeSha256": "38c73a86a4370827ad7c69fad973d1a5468444017312dc98c103453c95db2cc4",
-      "afterSha256": "d2e69479170370377469a7cc10a5a7dbd4f3e6eab0a119c5fe357149e1d3fd15"
+      "afterSha256": "7a9a273a127b6557e1ff21a7702111508b9853a2750124db3155c0533838e97c"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_19_manifest.json",
@@ -24583,7 +24592,7 @@
         "example_korean"
       ],
       "beforeSha256": "ba819cf61a2e245e54c746a7411b105a49d2cf9119c3844b80b5526f1678d6c2",
-      "afterSha256": "72f481a26139980479045a1d1f3a00891185aa86e5792dc66d0515ac86c841c6"
+      "afterSha256": "9ccfa766a17271710a3b0051c22e2d266295e038a2d0faf9c5ad668f41f590fb"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_01_manifest.json",
@@ -24723,7 +24732,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "50dca8309652be4f67ac0e4972f4279795261065249a8d7ebda9974240f0efcb",
-      "afterSha256": "b56b664cd5b92a84e2a66ac807b048401c5e89450357af3ddbaacd8fafc9af30"
+      "afterSha256": "e8b9155bca1a12f8798c08d7fd4800ec94696becee54357e6b3dc1c4dd9f5d3e"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_01_manifest.json",
@@ -24840,7 +24849,7 @@
         "targetKo"
       ],
       "beforeSha256": "eb0f21f9c612ee7557286554a08637563adbaf0c6f8d2d0bc0501cef1c7298bc",
-      "afterSha256": "0911d34002660ea0a978b68c5bbaf396fb6d3d6355ca1100684a6e80bc899ce0"
+      "afterSha256": "5841ea7b5aa95bb8c2e08c5a44a39f3b74eeae657547ddfc503c0a0bd3247f38"
     },
     {
       "manifest": "tools/content_factory/drafts/batch_01_manifest.json",
@@ -32926,6 +32935,2043 @@
       ],
       "beforeSha256": "4c7ad0f7cca63510378b77d3e01dd9a2d1c7b39a239bc6e3204bf97c3e28afe9",
       "afterSha256": "39641f87ca2cecb3d3827b6fd2e44a6289fffc98309767e2a17f78e1bbc074ec"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0001",
+      "level": "c2",
+      "fields": [
+        "english",
+        "example_english",
+        "example_german",
+        "example_korean",
+        "german"
+      ],
+      "beforeSha256": "6ec2bfbf71b883bc18ea107d0ce9d7ab45b3845225d0fdb780d9bcfd939d5ced",
+      "afterSha256": "0be42e950472319f563a8bd4e22a8b939a5005c4de98067efc8954741b625ae5"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0002",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german"
+      ],
+      "beforeSha256": "89087c710032bb07ca412adce9640f9aca8f4715208a2beee52ab2d8a99f36c3",
+      "afterSha256": "518985bc22445eb255acab92c81ecef4196c801ea7cd71984c30b6df97045746"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0004",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "2a59ed94e4daeaa2edf4cd601f16a993aa0176316d46ea2d63f73da8d523399f",
+      "afterSha256": "7d75b6a9fe9b9f2ea41156294cb89e84c6d7f6339a62cd6375144d1f84e08319"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0005",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german"
+      ],
+      "beforeSha256": "6387a56e0fae666087c2510a4f77723164ba91930e7c4defe7372f482de43266",
+      "afterSha256": "351f2c4f9b4d025ff5314d6a40907958525a0603034c9a9bb84b03dd9b1acca1"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0008",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german"
+      ],
+      "beforeSha256": "eac5eaf69989b4eb7493ef7e7737e40d11cc3c70222c661b229225bb3b4e54b3",
+      "afterSha256": "dd9fd305d512d7f48cb2de377a43629b46230ace50e978d8d5539f84e65234cb"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0010",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "1d4356b26149a8f86541af12cf824ca546074e2dea39142bf525f564c2d6087c",
+      "afterSha256": "1df690a071f5dc71d89685ebbb39d30eef23f605761bbd35330604b2a090474a"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0011",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "ddfd72835f3c47808b45ab0e28bd450e83cc3e96ce06f8dbe50a8e13514e0793",
+      "afterSha256": "045b5a9fcaa767234056ab44b1f966931d25635d8023568c132cac2328dbe1a1"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0012",
+      "level": "c2",
+      "fields": [
+        "english",
+        "example_english",
+        "example_german",
+        "german"
+      ],
+      "beforeSha256": "e7c4a493a899d23746e3ddd91f32f715b6bf067a31b9c26bb913acf5061cc8bb",
+      "afterSha256": "c06e09aff5e32b9e44267c32af6ec7b0276a2f734c381ed1db1daf331c31c7a3"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0014",
+      "level": "c2",
+      "fields": [
+        "example_german"
+      ],
+      "beforeSha256": "2b1e55a9d757f9da36598b60e5bce3c00dc7de29ff7ef1bb107085d0426a5da3",
+      "afterSha256": "2faaf49b460da641624fade3fd91348a8debc5dce384c463db57f6276fbae6b0"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0016",
+      "level": "c2",
+      "fields": [
+        "example_english"
+      ],
+      "beforeSha256": "b64e5f542f61240d0c1b564c42248ce969242d9b067310b87b72b8020640db6c",
+      "afterSha256": "81311b459e4fcfea4f45c19fbfe48d0a2b6815954df515396f145d8100206e2c"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0018",
+      "level": "c2",
+      "fields": [
+        "example_german"
+      ],
+      "beforeSha256": "512a5bc4634c9800c26cdfbb5333efd4d1edf008ac7b1edc0e9837ad53866577",
+      "afterSha256": "0a8142c8745c146893284ccb2a000d181a610f88426d473febf7e53246bcf24c"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0019",
+      "level": "c2",
+      "fields": [
+        "english",
+        "example_english",
+        "example_german"
+      ],
+      "beforeSha256": "ba04c9370da6a7afae1dc07c1fa1ac348c0db814ead10c34cb6f230e65a42a25",
+      "afterSha256": "796e5673cc967314add074d41bf59b7a257afef1b24862a3f058397c3dbce52c"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0022",
+      "level": "c2",
+      "fields": [
+        "example_german"
+      ],
+      "beforeSha256": "9abff4c020f50a467ffa93a2c5eb356a46e4289585eb3bd7192c18913cf31c23",
+      "afterSha256": "d3b4505381fc0a6339bbce21122b04a4f7c155ab75bfda0b781fe2c1a8dbe4fc"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0023",
+      "level": "c2",
+      "fields": [
+        "example_german",
+        "german"
+      ],
+      "beforeSha256": "c89d179c4da38138d81afb162c42e9a7430db787bda2f0f573619e32eaea58d2",
+      "afterSha256": "286c910379063f7e20bfa0fe6687141e770cfdcdb5d1af3c6ca529fb3a5a6c47"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0024",
+      "level": "c2",
+      "fields": [
+        "english",
+        "example_english",
+        "example_german",
+        "german"
+      ],
+      "beforeSha256": "41385620be136d9a8484bea5a01a0ed3594c3f97f93f8c5bf5a011f4060d8104",
+      "afterSha256": "a41a62a1455fe8e60d14842e572b54a43c262279240488bd218f285441fa9a7c"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0026",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german"
+      ],
+      "beforeSha256": "88788c0c4ef40801280db8384a2073b6808b88da07738bf135b414526935c24b",
+      "afterSha256": "db1865bee9db15ceb9f05ef2c76fbf5a42752773d00eef7bcc447af7544482ef"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0028",
+      "level": "c2",
+      "fields": [
+        "english"
+      ],
+      "beforeSha256": "03b7a24b84dde3f22477ca166694869ade6e4bc606bf53cfc734fe05ba8a7c83",
+      "afterSha256": "cbb1908ed530140752f1e6df76e9d1a9eab8561552279bcc2879402e194749f8"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0029",
+      "level": "c2",
+      "fields": [
+        "example_english"
+      ],
+      "beforeSha256": "70fd2ee1a6c52a2213677b24f5b76d62dc8b06c6fea93d8ccee9b8510fb66e13",
+      "afterSha256": "ce56dc86b753e231ca7d1211ac0f85e5b1c18cd0a40c8daf4003163cf4323e37"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0030",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "813985f3b2afd2fe7498c17811615a60c613474052e57ec8ce540be3605580bd",
+      "afterSha256": "14f1f6475c8c17578fa326b6eea011729b805d690105a45c4a24cd0fabfbe9ea"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0032",
+      "level": "c2",
+      "fields": [
+        "example_english"
+      ],
+      "beforeSha256": "6e8bc63b498361f8ec1c58541bb4a6f87865c24dcb689739ef3256f32b517250",
+      "afterSha256": "d2948d84ee300810d2be0b1b202972cfa7d28620f10d35682a2b9cc3ea748c5e"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0033",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german"
+      ],
+      "beforeSha256": "b7e970c083417e65570ad6c621f8f2021a5a319acf9a433f39a6f66150d4e399",
+      "afterSha256": "0c87dc3cdd58c388f05efaab7c05ac37d402d30f090ead6acd6c8d72322f8fd1"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0034",
+      "level": "c2",
+      "fields": [
+        "english",
+        "example_english",
+        "example_german"
+      ],
+      "beforeSha256": "7c27de1f11deedfe1ff9bbe2eb117438d09ca5dd06591ac84302f0b69564b959",
+      "afterSha256": "6cd98cd1756c72cda1d031596849cf534a5fe585ec4497391b331e28d8f69e4b"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0035",
+      "level": "c2",
+      "fields": [
+        "english",
+        "example_german",
+        "german"
+      ],
+      "beforeSha256": "bab6cf303b5e03f7740bc9497c458b2a50856ec664b94da169c3390cf64f5ad9",
+      "afterSha256": "ff07e303114b4ce97e6719c6df379b8d67a71c7639162dd178bd1e538edcd681"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0036",
+      "level": "c2",
+      "fields": [
+        "example_english"
+      ],
+      "beforeSha256": "125a83052bc07387d0ec9ac3a09112742106ca027b7cbb41a32ade14f6f502c4",
+      "afterSha256": "da287ed566402716e26c9653a00f26945ba7a8810ad0a051ee589aa31444c1f2"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0038",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "f64e68c4b0a10e6b1ee83c7af60657fb8d59f45345ec385accf2183ff7a9d94e",
+      "afterSha256": "33e23ee67f40c257f30aeb8f518296022e3fd0424c25de99a1f4703ca6f0570b"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0041",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "6c5a71eb853e744571397536ab230370be44981e1f6615d4035557d177657176",
+      "afterSha256": "592de77d8abeb917f79f631b94ab227b5850e03ebbdabfd60281282e13d55185"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0043",
+      "level": "c2",
+      "fields": [
+        "english",
+        "example_english",
+        "example_german"
+      ],
+      "beforeSha256": "8b7e0f008c2b32d4c1832ebe41d419015001cf0e882a7d8975d7a0208f110f7a",
+      "afterSha256": "d39e7343710d5c6c0c70b46bd9f98193002a31de4c2ab3a0c91d72aea9e3a6e7"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0046",
+      "level": "c2",
+      "fields": [
+        "example_english"
+      ],
+      "beforeSha256": "223adeafb9bb84103af37da2af8e834a9f3e826bc5e769fb46005129fb160050",
+      "afterSha256": "d58f7b2ce4b70dbbe572eb2b6ef51799c02d771553b82911e0456f1a15a6ac54"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0047",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german"
+      ],
+      "beforeSha256": "273e74459aec364013225c9d21225ff88393b6388f28e223e888e00c2a7fdb74",
+      "afterSha256": "03879d09e59bada0b0e45823a92c9ca10fc638c0024346f875daf3055df2a011"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0048",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "0ad37d1c06ed17a0be0c8f75cf194fba9c7ecdaf7e99f18c96aa0872c19e1cf2",
+      "afterSha256": "199c90e8c04d81b3fa2ed393a58497b132a5a08504913391711e387f16d937fd"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0001",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "ed27b1d6524a470c130ddd0acc24a2583d17cef6eb891d512f1eb489013fe7e6",
+      "afterSha256": "b10f29c366a6dc3d3973f12b16f0465600e44f85f74f3cb9add0c077d2b7c295"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0002",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en"
+      ],
+      "beforeSha256": "f0fda0f63b848263ad3013fcffd306ad111e62c3cdeb33aca34fa0b9bbba5912",
+      "afterSha256": "603cd9886ecfc998095ddc015da44fca83fe616786b89d2a3e71ea60449b45d7"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0004",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "9807467cb05f11205a52c4dbcb15913b1ba239cf7898d061ac9d28fe9e30276f",
+      "afterSha256": "83bd041f8be4b571b06eb94e6e7fc72658d3763ee2330249593852505a18c7a5"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0005",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en"
+      ],
+      "beforeSha256": "b2c1f4493c89405004aa956ed22ab8d74dddeae390fa7506343db08b5c50109f",
+      "afterSha256": "5b29adff1b59b56e90dba5f73a51544af23bd7fa3596bbf26f9f23fd80b42626"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0007",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "9f2bb0834a3ed3b068fedbbd402287be9e23ddbc43d592109121a7db554d805d",
+      "afterSha256": "51b7587af49b171112e0b56fb23176becc82e2cb0af5b5beb4ccd931c029bf39"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0008",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en"
+      ],
+      "beforeSha256": "e9f9a49bc7faa93601424491cc300013c4d8dec18347efb9fef018e1ed44855c",
+      "afterSha256": "e0a04841aeb5d6abffa5eaf986895354c6d8c0a243d2d8a4c0ea0ba1e50d384e"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0010",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "bdd248c5e180e1546263a7b1533ad26bc5a1e3b1d44ceefb28d966024f123ae2",
+      "afterSha256": "3f8eba391b362d9b2830e1d6959766964883b065b61d4a81921975dcc193941b"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0011",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "a5cdfb06e82793fe6a6b43bc859a657d4deb43f80da14df004e25f815bd48e78",
+      "afterSha256": "a62e6b0c911bf498aa824a74316ce54fee3fbcac4629b7f7be6df8aa4fb48e17"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0012",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en"
+      ],
+      "beforeSha256": "63640b7dc8372d293e067c2282c6e7578fd9e9be31860b004aca020e70212570",
+      "afterSha256": "82af789070e6200b0ab970e02de7e82c70addd5cc60d711543c8956f1433d119"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0014",
+      "level": "c2",
+      "fields": [
+        "de"
+      ],
+      "beforeSha256": "cda332792099b8d210982e311d28344f7dc6cd57c9e0dad9fe6628f5f0f91818",
+      "afterSha256": "476e18623be960c4140a00eb5ad2799fbff005d4ffbc0778deffd58c450c5c68"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0016",
+      "level": "c2",
+      "fields": [
+        "en"
+      ],
+      "beforeSha256": "3dc2aaed8e386e32f28fa74d46862c68f69486ef00d495b382f829542e02e7d3",
+      "afterSha256": "75aade8942a3e5912942d955d30db60882576fca60500f4db33d71c9bec30177"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0018",
+      "level": "c2",
+      "fields": [
+        "de"
+      ],
+      "beforeSha256": "069de92e14c0a57054bc07421d36e0099500134ffd766d2a3aedb9f4f8dc41cf",
+      "afterSha256": "1b67d64eb540e739efbea4016f0e746776896010ea9496ef17711b72114fe96c"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0019",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en"
+      ],
+      "beforeSha256": "ceb439fd18274562b0cf431c5a013f2178fb576288a0f2ad01e5f2c4eb656e91",
+      "afterSha256": "defae8750f5a9742fcc4cd189d63090126d5284f9812d781c8d1a59bd5d03109"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0022",
+      "level": "c2",
+      "fields": [
+        "de"
+      ],
+      "beforeSha256": "054438e1f0a545d9c5b99c2c15a03f67d6216aeb61c5d110b7630f0bef6744fd",
+      "afterSha256": "c7bfaf6e3eb07eeaef6e2ae928e5f2d0e6e6d409cdabe96c152eb59339c175b4"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0023",
+      "level": "c2",
+      "fields": [
+        "de"
+      ],
+      "beforeSha256": "14aed4bc10d746dc94def3e375701b543e9976967a8fd5b59583d0e2392d4386",
+      "afterSha256": "293eaffb46d42252cd91860b952fd8826c09d70ae7c2b1923d54132742606e45"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0024",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en"
+      ],
+      "beforeSha256": "569ba2089c45f09232970a2c8bd9dd6b6a41de14c3cb7e3cbe5568a1d2710765",
+      "afterSha256": "99071b6b2e2a389c42bffde46f24b561f39f8de22d9f2d361b3a5fe921b21350"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0026",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en"
+      ],
+      "beforeSha256": "df070d8dd60ff582dee4c5d3499489e9769746e9b2a7e63351d77f1d3e5816cc",
+      "afterSha256": "6525f815bd1108aa6e462f77d5b29b6a3fc1946b5ac12b0d2490c51fd1235af0"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0029",
+      "level": "c2",
+      "fields": [
+        "en"
+      ],
+      "beforeSha256": "91b2aefeef0a275d318fd019cce14acc80ff35b491cf2125f1ed241869156e3d",
+      "afterSha256": "caeb32cf8b272a8e7df678dd99e1e0ab4ff332ac12f2c00166c1353b375e0bcd"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0030",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "6370cedb1ccca4ca11dfa52ff28cf0670c9251b446cd9515ab605867090081e4",
+      "afterSha256": "d70f2bd97fad1e4f71f811d66a1e86e0af6d2fef9a3d19fbc5190d076d9a68d2"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0032",
+      "level": "c2",
+      "fields": [
+        "en"
+      ],
+      "beforeSha256": "e06a9351b919b13105991892d712b549ef1d345a19605dc183c7496603015fa2",
+      "afterSha256": "7e206df610b116b741dd4d3a252ac2d90a71b2f1a97a26cb6a038f6482119ebf"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0033",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en"
+      ],
+      "beforeSha256": "b6080b68b80413e435f477a0a184fdf5aac849af5eac1f8fccbe4450595c1c2a",
+      "afterSha256": "2d46f723a3c60e77432d777a7a3099cc44ff2c5ba0515c4b0c5c66236f89ed34"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0034",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en"
+      ],
+      "beforeSha256": "30630ef880a9183dbb3d405f06cc38c03664585cebab46359a9ed084a89b3953",
+      "afterSha256": "220b63180a1eef2b1d1cbbc86bff49413bb771d2470e1ab6100ca743e0689406"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0035",
+      "level": "c2",
+      "fields": [
+        "de"
+      ],
+      "beforeSha256": "0cb9aca7bfaeb4453e601411b92ad6d88fb3a398dbb63163a6fd91b03199a05f",
+      "afterSha256": "bf48bb475157c4c1bea535848e76076fa3b6b302efb02be2ad17db0bfbba485b"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0036",
+      "level": "c2",
+      "fields": [
+        "en"
+      ],
+      "beforeSha256": "c586096addd211f9ee492e22c54d6586048ad9ce7c6544d0b9de95e113e830c2",
+      "afterSha256": "f2c0ca258cb34d78811b02a3782ee0b902efa17fbbb58ec610b5706d7f655cb8"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0038",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "64ff2a7780ed0523cca638a1d4703fec771a20676ea5a2d4dde3f4d01e90e0b5",
+      "afterSha256": "f7862faeb38c00165df14711c3d1d48f5c29fc443b83018f5a9b1e67d76201d6"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0041",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "b3301a13dfc96908edd6184434886050a8f9d4c4b8f04e03d0cac4a62dd47ae1",
+      "afterSha256": "c01ec5c61204b7a83d1c55e190de0b1d818eff8bff32052ee7349df1480b5718"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0043",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en"
+      ],
+      "beforeSha256": "8248f4e72e422a091b7b85f534ddedc87eacf5c72cf1fc61547eacce0747b66c",
+      "afterSha256": "85d001aca6acfbf8ce6712e46e6b909d00322fff724c1a74775bd1bfa0bc2f3e"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0046",
+      "level": "c2",
+      "fields": [
+        "en"
+      ],
+      "beforeSha256": "1b19df589f53242d0e965806e7dc629dbc3211731cbc384b2095366c3e7dfca5",
+      "afterSha256": "fd6e276ff5b021393e218d3187a185386744afb06720b05631fdee86819b32f7"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0047",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en"
+      ],
+      "beforeSha256": "68c09c3a0bd1adbb486482cf6ff429c2ff1c2b7b95874673e089c89e472af462",
+      "afterSha256": "009c5d0efc9bbf090868681b7b8879cb79de70d78d8a5d2c0100f9e48f409980"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0048",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "efccbc099b3f702e7236b7948aef0927a04ecd2aee70d160e5536d79b8a55521",
+      "afterSha256": "fccfa0f404f10f248d893bcb0a4d153d39308b7bdface69428dd9b8c23310eae"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0001",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "8e1072c76ff17fe7aadff2f1691c1999d62efe3c6c8e0115797fbc010c7a4b0b",
+      "afterSha256": "ec5492409dcb76c9b86d35b77a29c848968f8ff36897d1d42670a50380af3661"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0002",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn"
+      ],
+      "beforeSha256": "58da3d1a57116a5acd8b1a614ab1eda8623a0cdeeeaab9e077b4fab70d413a60",
+      "afterSha256": "2fb5b12e2c65549a0f55b016f2cef2f3a9a0dc3a5d2cbd9159a4345a07213c66"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0004",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "f659c137470a7c17c4661cf4c6986c82456f1275ce81f2f031da5ac59b2c63f8",
+      "afterSha256": "7e0036c7572a2131fd77321e1a52ea540f63e5a18dc207327b17179de21e6f02"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0005",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn"
+      ],
+      "beforeSha256": "696313059e8529a9451f66d1cbaa5fc44e30d99c3105533b8eeef1963dc04c0c",
+      "afterSha256": "a517d3d6c6589ce3094b5f04aef85e15ff22ec96a823fdccee80f8fca662000f"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0007",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "a9ded0655fdd7ebb5a929936a398800f788d9bb162e67f7cf4db3beb4def9250",
+      "afterSha256": "eb521432913390d68c12f487b3bbf756ece9b4df4bad739d9ad6f96865869a13"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0008",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn"
+      ],
+      "beforeSha256": "4374d41e2517f87671a70aa8f8a80cdd308f5a0ce151176a550403319ebd230b",
+      "afterSha256": "b39ff22350300c32ba196da01eb67ee9c64371e30917b0360cbc20302d83a35f"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0010",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "8f247c6516824a93cc77dbee1231c563f1e5a0586bd2fba90b15605b2a98cf68",
+      "afterSha256": "8db65d216406a956151e91ff8e147ffc1f700fceaaafc7e9f9e16856fa4232ed"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0011",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "9883992a21803ad058e37f1867cd170f5a71e771e040f75b1e6d3497210bc917",
+      "afterSha256": "edd45f03b63e93ebcb03959bddfc077aa4dd4232d585c4293f9c9a4be5774f15"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0012",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn"
+      ],
+      "beforeSha256": "aececf0ef7540b0f6bd86af26ec9b3acb04ad4fb19f6ff6b207ffc75ef5f97cd",
+      "afterSha256": "eab0d835067a8412cf974c553ea4f7f74b328e31ff2cb798af71bc97a958ec5c"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0014",
+      "level": "c2",
+      "fields": [
+        "promptDe"
+      ],
+      "beforeSha256": "082ce691bc3a7593f4404757c3c63bccf6b1ba250c9116100f3b6009007498c6",
+      "afterSha256": "594d94cf196491e547abf6cd84acef2f0edb4e211e23bc9071aa1446ecb93a7f"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0016",
+      "level": "c2",
+      "fields": [
+        "promptEn"
+      ],
+      "beforeSha256": "e4e47238ec309a4d16102d2c2df309a3f06316fbf0094f09e513a1e402e501a4",
+      "afterSha256": "8822204d800910118cbfc9b75f8594c76955c4ae294de70d26f97aadc9eff0ea"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0018",
+      "level": "c2",
+      "fields": [
+        "promptDe"
+      ],
+      "beforeSha256": "03e9d5b2f45912977c3382d0ebe6e25621bf0faca8ee359f54ef3a70096eab69",
+      "afterSha256": "d56d5c8c2537e7a70f05c57ea8cb55a9242ecf7435b69ab71faa78d43a333e4e"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0019",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn"
+      ],
+      "beforeSha256": "45db7f6d26942a5bd3b45421472857f052fea173b7695a55ad0e09fadcfb1e59",
+      "afterSha256": "30dff77259a42c4ce7536132a97ad89892cb3b44465f715019b5a9bcd00ebea5"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0022",
+      "level": "c2",
+      "fields": [
+        "promptDe"
+      ],
+      "beforeSha256": "3e09ea7fa46ba88b15800480baac96499c0d877dde53232012382da971584219",
+      "afterSha256": "f1e21e0d30b985b8db95ad4c1d8f5014eff2c0dcfbc81c90cc7d673ebc49ae3a"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0023",
+      "level": "c2",
+      "fields": [
+        "promptDe"
+      ],
+      "beforeSha256": "3bacc5a4aeaafa7d987a502d2f65f598ebba295acb3ec5a4ed4fa47ace2f98f6",
+      "afterSha256": "ab59bbd32d5b3b0ab57ba54e58cc4e46cd842f8498b1cda221118c637e505157"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0024",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn"
+      ],
+      "beforeSha256": "bff991989590205be8a447eb6ec1e1b908631707eacc5dd770481fdf4e273fb4",
+      "afterSha256": "0dda7c049849e1b6553288ad5a01173eed9846211a635d3e5b08934d1451acc8"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0026",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn"
+      ],
+      "beforeSha256": "f556caccb1fecc781d7f3554c5eb03d465f3e3d4d41e861503d2c9f18af40edf",
+      "afterSha256": "8851018740e97879b6c2c12b03ec16ded2e4be6fa114f365b9d6ff5c0ef3eac5"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0029",
+      "level": "c2",
+      "fields": [
+        "promptEn"
+      ],
+      "beforeSha256": "8f5fb3710a2d563d2e77c7e59b20b5f28502c0c89369acc1277dae336ab39b71",
+      "afterSha256": "6cda999d5763bae78967458e17219df43420e16a5620c4d9a8ed53b51abb0072"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0030",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "27f6b4121be59157dea347486d2cf8d94eca40b7c195550622e6555fef554f53",
+      "afterSha256": "6c4e14205f662e0834a55e6915b633b747fa613f1bf1bd7dc859d4e3c6c5b946"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0032",
+      "level": "c2",
+      "fields": [
+        "promptEn"
+      ],
+      "beforeSha256": "cb8bcbccda7926c58b75be556e7bf9888a19ba445985cb2c98665096e22b2f89",
+      "afterSha256": "6b92bc24190f8cc3ba2e6a62e6dba4a97547fca6489b123c762a01200b384634"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0033",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn"
+      ],
+      "beforeSha256": "316b1cb22b21266abc0f29c723fd8771ff17e0ce5d330b8576fab42287a87f9d",
+      "afterSha256": "ab9772ea0b74b9514331931da7cf88a569a55c13f03c5559c2593f902fed4e4b"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0034",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn"
+      ],
+      "beforeSha256": "aa76913da9b8160dc01ec55ea5ff959695428b3178f16b5c61f2de6f299ef2eb",
+      "afterSha256": "bff41bb25407be67c93a535e387e982044cadaee9b8344fcd477e7500499d433"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0035",
+      "level": "c2",
+      "fields": [
+        "promptDe"
+      ],
+      "beforeSha256": "a5772dd871a1a0051e145516b17a02752620db65a83a86384022949bb4586a37",
+      "afterSha256": "b9ba823b0a8e003345e3ae87f9d1e8223dd0aebebc6214350f2b897aa636f0ea"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0036",
+      "level": "c2",
+      "fields": [
+        "promptEn"
+      ],
+      "beforeSha256": "199be42bb7ae5c05eaf21d7593e4c18c9dff28d21d75c586e9281bfaec0278b6",
+      "afterSha256": "1caeb263c9f382a327cbdfc4482bfdbe565bd3a94eb102602d92d5bfc0264a5e"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0038",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "271411eeaa73626736cff782dc8171e7ffb89cfb4637cee409bbaa61f5db703e",
+      "afterSha256": "eec9029e2a9a2303abec1411129009f3eb441a9f43915b8e7bba38731cc35f90"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0041",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "d0cd53799a2a0ace6d1c0e20e3c9a7566bb566e08d25b54d3a9711da42a12b92",
+      "afterSha256": "429522bccc9c5294d51d838656119d199076bf97a777e7db1cea1a435f805b3a"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0043",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn"
+      ],
+      "beforeSha256": "351c98b0125fc09ed4b36a5c49c5cfc1c2ec0c63344014c780dc2bad3b595dff",
+      "afterSha256": "e9822938ef393ea4332385fdbdb871c5a3c31a01c7a5489e20589f653dc5d13a"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0046",
+      "level": "c2",
+      "fields": [
+        "promptEn"
+      ],
+      "beforeSha256": "b8814fad0d0b653c88d1818b092ca129decfbce8551f23427667f4af71e9bb88",
+      "afterSha256": "22738d722c5974c40d0cfa32d67ba09af97ad53a731b1f9b4b0ca9e4f1e8c9f6"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0047",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn"
+      ],
+      "beforeSha256": "13fa9afdb4d6fde3faa80fd60e4af0ad93aa7d4c337d09f4d72a94982ae80850",
+      "afterSha256": "4065881f9ed2f7cfdc16d22e03935aec08bff2f9a6b6a7a65af2cc1beafe4e09"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_05_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0048",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "4ac391ba6b71c3b7b0974ad1eb41b5bc8ba188cfc4578fb13956906078eca694",
+      "afterSha256": "45ac2aef89ce813dc3111b74fe257e63a11eb5d46c390b8ce2ca3dd900c4d828"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_12_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0215",
+      "level": "c2",
+      "fields": [
+        "english",
+        "example_english"
+      ],
+      "beforeSha256": "e0d53af07941e575d7cf3b71e2360012a5c46c2aaae55b1592df52fa8a22081f",
+      "afterSha256": "ee221c5334ba2b5c24d5021b9a104737d77fa2ea99333f47963f26840b4d300f"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_12_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0185",
+      "level": "c2",
+      "fields": [
+        "answer",
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "6180881ff70bee7291b5bbaf588aee9214fcd8c63b114581151526fa68694ebc",
+      "afterSha256": "b35697de9ccee6b7b985fba16c5dab299cbd7e9af6e40e3b2f56216f1f1a8107"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_12_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0187",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "327a86c3aa64588bb19e1c238d88ded523b3bd61d351f06d2a7ad4a56c16af8d",
+      "afterSha256": "7cbcc92160253d2dfa5fed12ef7f80cc24f3fec54d5f2bf44bc32dd06f211974"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_12_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0209",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "7b0789b0edc07270c50429d39ec2a96ebd49ff24b754c9e4734da3580d914f4c",
+      "afterSha256": "bcc7f2b2ee09c8d453eaf5bdae472e910cf252a2bb28ba06a436d033df3fb758"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_12_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0187",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo",
+        "vocabKo"
+      ],
+      "beforeSha256": "b791de896d25f66f44836ae4852db883256c4d4457f66b2f512fdb58e89254a4",
+      "afterSha256": "80ea00de205a5da33e1e4e34400d0bd31cd6471bee3ef53b1be9860aca3974e7"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_12_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0189",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "f514a13e47ad985eb77e94e961521d3624af5a8f7d08ebf2ed4a9f63930ddc00",
+      "afterSha256": "741d45ae5bbc669686644fa95d7aadc62a8fcd2e90a32b7ec22e5e0352ee078b"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_12_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0211",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "c1413e075fb79ec7cd6052b3ecb13cd541f1055a48eef2df0d8a3eb4b7f90c6c",
+      "afterSha256": "b8893a0cbe18e1e305b3b623e386faefa2881b9d5adad8ae854cbdd7cdfb9872"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0217",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german"
+      ],
+      "beforeSha256": "10235a4840254ad3fbca16d82e559afff736463b74d2f548540527cadb61e467",
+      "afterSha256": "0598ac9856ff14e6558ca452b4870411b311fe745fe523db0db76994dd0a55fd"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0218",
+      "level": "c2",
+      "fields": [
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "bbd1115e6032acd0cd2bc926ff355ef97c4c1257b611c6eae11ac2a56e8f9e71",
+      "afterSha256": "d9664128450e7c3a0c0970f1a988eb20be886a187328e7a42bd458291b9668f7"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0219",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "adf4853fabfef9d2c86eb525a48a2fd7c621486b458fea1313ed5b6987ab4185",
+      "afterSha256": "b02fd3e963e3523397d74334eaf60ffc32e14863ea4716c304ecf71dafbd899c"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0222",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "f2659c0670e4efb91b8422d021214c822973e2775a663fdf2fbe37aa7be00334",
+      "afterSha256": "8e8d44c71308bc2e10a2f9cc476e497f1129cb7ee7e725f892110d8ba2a98420"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0223",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "1b67af2630228c1ac54164d5742e0e9226d92118e6f722c48982a84524487735",
+      "afterSha256": "3c8377dbe3fc6d5602d472f926ef0d4671973110f4df36cedba0dc8290df7014"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0224",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "ba051f1ca8580d281d8bef969109d7f23f7b7798ae46c3f770df799835b392e1",
+      "afterSha256": "e0161d39fd3cdd383e1170bece431eb15931367bfd988906bae698fc322942ff"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0226",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "886ee26558ee46240509599d667983b9de5d8777167cec18e80b0996854cc7d2",
+      "afterSha256": "9fe31e1a92d9f399d408a9d05d0103cc085793e46cc63e3d0f900f21dc320dbd"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0228",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "5e87c8f4414c3d39fef08f968911c1b60e0c313317e1536e2af08fb1d54fca66",
+      "afterSha256": "5200d6a284bfcacedb4767475c17040e78055e054d11f97a0bc276ab2844ff18"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0233",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en"
+      ],
+      "beforeSha256": "93df9186a1673a4be6041c0290b86f57b6f534ca9d3261dac778ebd4ea088f46",
+      "afterSha256": "eb192e4ed602415768f37e4f546d628e6493455cc5a72953dce67268b3e641ee"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0234",
+      "level": "c2",
+      "fields": [
+        "de",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "3c6f276e26b8a5874045a00d4240f53fbcdf4b01d82e67cf23df9608d7245509",
+      "afterSha256": "668aba8de6a5cae46a770a23f8724a66536d826450c3e8e4312eae15020711c9"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0235",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "9e6df28685cfeb4435ed9767a597a99e0dec20a121ae524f1b1f842d8cd41e6f",
+      "afterSha256": "5fe85a943dd21ffec1c1ed5de9302c229d5f1ef75e8646ad5eeaf62708129d08"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0238",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "60572af94cc9e6a198a1e30ed00dcb8d7d7d2a83bbd4d9b5f8d981b3f9a1d8ce",
+      "afterSha256": "c55fa634675af233828b764cf2674dc1fd8a15a89336ff31867f055af07a9a77"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0239",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "7eb67d1eedce4e7c0052d4c84a781cbd9e6f73b0d2bcad6f3553d3b0a04525bd",
+      "afterSha256": "7413473f0cfd17f65aa1800d1c03a8e558f4ad84c2f0aa8bcca1393927718967"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0240",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "4cecf198becfc7c885587110e515aa957e7be2899b7c4ddc484f9c64ba8b3f08",
+      "afterSha256": "f3e2398753c231cae6a6019524f6263585ff805d80d50e24328caa4c1dd5f37e"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0242",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "473a504df0d6e4b20b15efe52ddca235defc720b56f080d927dae8f26dab3b3f",
+      "afterSha256": "f1827300b1c154ac6d7990a8badbf75609fe16ade9bb982f0ba7abf2c71be145"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0244",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "02f504c3ab59ab873bb6631e9f453cba3f041bc45183b7448703df58062fc825",
+      "afterSha256": "363d752a641fc00993bd6b48d8098bf1827cde0d1a5eaeecfb703eac026f7c6c"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0235",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn"
+      ],
+      "beforeSha256": "525a700af8bdbef205e3d4f6d8ceb6e65cb597509824798bfaca240c69e9beed",
+      "afterSha256": "2469c01b3c0be69a30d7a5a9270baafda56263ec3bf03a0919bef2f170612e3b"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0236",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "targetKo"
+      ],
+      "beforeSha256": "204976f0ffc1922ce529e463dd1267fe435e32ee9736ee8a5149e5f87c5e0876",
+      "afterSha256": "90a7d3139f83a3ec45ba8c314f112e281489f795c85da12304d74e3fb8d97d39"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0237",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "8960ec388d00723db0edc49e6f3c31a0897b7a2cc546eab3e86b6fa196f8d52d",
+      "afterSha256": "6a1d8bdede1763d64139b7a65c82f41b6169038ccec52f14527b5936a780fe88"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0240",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "b339f0bd993570d9cf83bd073980eca2282909a3ebb2f105e07084ab3f53127b",
+      "afterSha256": "4051a24df6c61550523586cf479770cdff7aa9d7880559af36bee2a4bf4f036a"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0241",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "530432ecc5e63c1db165f6cbaddbffb2d280f37fa6f2337e72ad44b15e61fa19",
+      "afterSha256": "0177bfae9ebb0fbb0b8ac39973b28ce509b7bdbcab2659f73f07d85013e34622"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0242",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "27aca77d3a3f93432e78201f4312356ae2eb7d1106329e2de27faaf4b06b81d0",
+      "afterSha256": "da2a56340a587aeeccfbc2c5b55c470e85956986db0c5e1bfb15efb6f3877a99"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0244",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "1aa49fed7846ad085bd79867a77a9e43ab6ac0fed2dad6f56f514f7fd75d112a",
+      "afterSha256": "5e951503e5a7feafa46c774b99619402b1ed2a235f3e5e6a03ab81e9f3feb915"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_18_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0246",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "3c8af5c22fd16848bc9cb77b844e7a0a71dde03fd7dc8774f2edd8f3e94c4dca",
+      "afterSha256": "ebc11f660770c0c6842469dd3dc48c53ebe15e00ce289101a0aa078863f7df31"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_20_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0231",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "e7dcc6fccbdaa298b669d1d5a605f90c4dc85437d2fc4a8b8e2da9b2dd4cdb8d",
+      "afterSha256": "824a91818c260be465262526027b701a91af763376e468f299b7c78ecb9a41a4"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_20_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0235",
+      "level": "c2",
+      "fields": [
+        "example_german",
+        "german"
+      ],
+      "beforeSha256": "ca0675ff455f30d95f44a93fbf25a691b305b0d3d616563e67b9f67e8b1dbaee",
+      "afterSha256": "e014e3bde502de63b802f9945176817b26a9af25cb93edf1db624dcdba7d6f1f"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_20_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0236",
+      "level": "c2",
+      "fields": [
+        "example_german",
+        "german"
+      ],
+      "beforeSha256": "c43a110136660741e340c244d7ff7d5d144be0a727d016f8577080873085d90f",
+      "afterSha256": "dc5870e7518d509bc3c52db2f3f78854189211bb69fa68da9b0bc5dde70e9dc0"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_20_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0238",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "488d7a4a1e571f6b238c6d264e74a9573cfd121e03973cbd04b151420fa01f0c",
+      "afterSha256": "f78df893ff8cf4f8306d5700dc48ed1e55729f064ad862f473db51ddd82ec7fe"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_20_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0247",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "67fafe4ff30492b3ce9e781abf7204a0a575062c021f1152377d0a49e3647317",
+      "afterSha256": "62af77e6d8979584e8fc4e7cf7f89c3ff4fa71bceafa8127bad1637fcf94f19c"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_20_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0248",
+      "level": "c2",
+      "fields": [
+        "en"
+      ],
+      "beforeSha256": "979f23b7e091e34b5961e21865a667712319299d06ddf67b97e705f286dc6caf",
+      "afterSha256": "8743aa0f66f03e5fa4ddec0f8cd9f487a2a4eb2a84ec19642c512ec6fcbdae0d"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_20_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0250",
+      "level": "c2",
+      "fields": [
+        "de"
+      ],
+      "beforeSha256": "f43d9dc9e415eff74a079354b193f81c7bca59904117c961890d92b5d33e53e5",
+      "afterSha256": "3b865a6ae05d4931356157eee581da0e8d68f8aa4709f788e3f071b1c28b05fa"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_20_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0247",
+      "level": "c2",
+      "fields": [
+        "promptDe"
+      ],
+      "beforeSha256": "1815c692a79b534d797089af1d5271c1d478772ad9a86d1c513332a18da5348e",
+      "afterSha256": "4ef59e5ca28ee9865be080c294f90618a84572cb9838179f99311d0c7aefc85f"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_20_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0248",
+      "level": "c2",
+      "fields": [
+        "promptDe"
+      ],
+      "beforeSha256": "1a863e039ae8fe389878248abfc4a66cfaa05de700310e377c9bd77b130bb9e1",
+      "afterSha256": "9e2d4a3511dfbc4bb20556adbbb847c498e4dfd2480649ca97fe3bf6ee7bd952"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_20_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0250",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "c979b014ce2a71b559042d4aa2cf9def7fa81aff385d7b54569d45ac90812ef6",
+      "afterSha256": "b3ebde99185697f5508a0fb10903315ef1d08b7ab4880822dbf19535e597e206"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0242",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "2b1c53ccac34cf226f61d0cd867055c2dbdc5aad50cbaa660ab5195aed6b5a64",
+      "afterSha256": "8520c706a635cfdbf17c7366e5d4a530945b80e1802b8588399d7590a94aa453"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0244",
+      "level": "c2",
+      "fields": [
+        "example_german",
+        "german"
+      ],
+      "beforeSha256": "d0b9aced49c7e145ddab7e1e27d3c2bdea5ad3bb9ad72a669c36f7781afb8b8c",
+      "afterSha256": "6ab4604cb4505d1998ad5e178b230a0b90d5a858c5beb4b4456ab46dece28741"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0245",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "german"
+      ],
+      "beforeSha256": "842a783b4f44f89f7b9f1f0aaa04393f73c8551f107c53ef4a2795dd8face7c8",
+      "afterSha256": "d312b6b8ebdf577b72b27bcf4c287dc076706ff5a5c2d3aeaecf4b3251447b0d"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0246",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "6e1336bf369d6b45a3db90431c8b2acdfbbabd5b5d3c2d9c421cb8709e9728ba",
+      "afterSha256": "cd53f2b77effc7e50de3389c27491ae7fddec1d84e7cd070a9e7a4c126678eda"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0248",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german"
+      ],
+      "beforeSha256": "700da4831159a475dcfbe31722c7ca537d9c9ab9ea6934866dbaa46f81fd3d92",
+      "afterSha256": "39ffbdad938425b4c4b5f84cb22e53bd2d0c358e48a4ffdfc870ad0867f9726e"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0249",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german"
+      ],
+      "beforeSha256": "44ae05c07cc76e63f78e0ad4b767e45515a037330ef3793466e3159c9899e48c",
+      "afterSha256": "aca6dd54a7ff5acf28eba52805e1eba7d214ff472945537db6dc416e0b5e9e90"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0250",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "e9b4329bcaad6dc979399277c37e7ef6c5732a2676ef3491b740d0b6169b98fe",
+      "afterSha256": "a1195b127e978c581330400e45d1501901cd435ae2292467f73f08768395a6c8"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0251",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german"
+      ],
+      "beforeSha256": "9a7c5a7de0c63a439e954605fdcbfa974da01c14e53971e031c5c35dd6dce8ba",
+      "afterSha256": "ea999dcf83d281c66c7ad5852d09ab2e24b73a2cdeb7707fc9b992b806847459"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0252",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german"
+      ],
+      "beforeSha256": "ee39cdb39a60d983cfdb29ab5b27e7b9f59fbdcad7923ab14a62e26b8c41c216",
+      "afterSha256": "24f2e96b10e55a28ac0e78eae2a052673a49c344f6b12552fa3117690365e437"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0252",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "2ee7aed924e6f010567b9d3983c509847475f4a33efd88faa7c7b5e834600d92",
+      "afterSha256": "29161899ed944ff57eea045bac04ce6c5bb25c32ef5f17e4ebdc00ad6a3f2c2b"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0255",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en"
+      ],
+      "beforeSha256": "77e874a26f4edd5dfda8a49f7b1202a99a79ec544e6ccabb0a6c3ae27ee73730",
+      "afterSha256": "35aa0896343a2225ebd8e693a2353714f44f3edbd0287a09acc41a247521cebe"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0256",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "5ae61453e6bc86372433a81a841c3962feaf0036fa1ba11256fe051734f565bc",
+      "afterSha256": "e7b78c2fa715889d4189f0c79395c65a65469d921de1cb09cb8dc5161d25b064"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0261",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en"
+      ],
+      "beforeSha256": "ba22278880270527f7085375cef3d79fabb8abdee016bb170c5431e8db00e396",
+      "afterSha256": "7381483bcd95ac4649e2fe4ec39eb2635c28c42095fdc69e95ff380f188fc522"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0254",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "3a06adda21d4b06e4f539beff8bd87a05edd4843ff7afc4cbcfe4313d57b553d",
+      "afterSha256": "453f95e77fd130331592bcebbd9a25546b3bb25169ba8328930daddcbff9def4"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0256",
+      "level": "c2",
+      "fields": [
+        "promptDe"
+      ],
+      "beforeSha256": "c79944295267c87b3cdac62bbdcc5719123f5bfd6728ddb3fdae5f4cd929bd99",
+      "afterSha256": "c3ec4bc117eda7987ee952910516fa45be2f6695f15ba797b90b62107450a4c0"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0257",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn"
+      ],
+      "beforeSha256": "7088bfa28e20e71ac881e0cc7375fe9f22979eb681c72471652bca2af652a378",
+      "afterSha256": "3ad9f00bd3191b66acef3f2bbeb2562cf865bce46d1922d5a277fee4c45da6c4"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0258",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "3af62348a35eb754600edd0e4b53f7717148d782f446f40cae68ce7c3267f632",
+      "afterSha256": "e86afbd1fbd5391743ceb21e6012a5ae90bba3322edd50cf511517e723bd186d"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0260",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn"
+      ],
+      "beforeSha256": "1dd50592587cd03d5776aa21864f5f25dc479d73d07e73bcd6fcd1faaedf7d23",
+      "afterSha256": "a0b977055bc73d220188ac7d777eb3f4a9e4e35ddfb2581fbda63ccf982b593c"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0261",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn"
+      ],
+      "beforeSha256": "f6107d73deffd5c65512be5ea76bd38f321be5f78c04d8029e9338c8e496424c",
+      "afterSha256": "56078adf74c7ef10abf5dcce29ed7a61dddd05b2f7a4c0fdd4ea2a0132eccbc6"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0262",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "2d54c39891e394cb424eddb5eec93cb323d1f777b3a0df28aabb3a8af99ad48d",
+      "afterSha256": "4f858251b24dc6a9150fe3b12f22c723668f72f8d9f34da98e38ff1b3c6627b1"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0263",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn"
+      ],
+      "beforeSha256": "4b485b9170df78eef648534d309f1a333b59b700e8dd0be93e38bd1b8b3039e5",
+      "afterSha256": "a7405e76a5846ec03b2ccb7ce3684f1fadfd6a90d8f9eae98f664d33bdbfedb0"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_35_c2_honorific_context_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0264",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn"
+      ],
+      "beforeSha256": "298f20b36730f60e02b841ddf8f27f983115dc1329aa317116d78ff184584695",
+      "afterSha256": "be2ffe8482318972c174784a305067b540f5fc9fab750ad84a59f56aea1373c7"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_37_c2_argument_scope_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0255",
+      "level": "c2",
+      "fields": [
+        "example_german"
+      ],
+      "beforeSha256": "5d4f583a3ab6db07d8863642adab5e687daba302baf1902467a01146a1d98dc3",
+      "afterSha256": "e1ea57cd4e740ebdd307dc3a07cca96167c38cbe764d370cab65c3022389b1fb"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_37_c2_argument_scope_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0257",
+      "level": "c2",
+      "fields": [
+        "example_german"
+      ],
+      "beforeSha256": "05be12df481a08eeb215ad0b56a0bd736df7fd9dcc614a95ee6ef27bc7e4bdbe",
+      "afterSha256": "cbc333231816a5ca7e0686a8f92e26f07dbda8a608cebb38e853bc4938885c9f"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_37_c2_argument_scope_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0259",
+      "level": "c2",
+      "fields": [
+        "english",
+        "example_english",
+        "example_german",
+        "example_korean",
+        "german"
+      ],
+      "beforeSha256": "daee2c4a372ed4add272742d2709511e41f96c250b7195da189523838bed16fa",
+      "afterSha256": "bafdd1a2d130611cb346cdffe1afb15f4c7823ec1563b0527507838d3fcd153f"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_37_c2_argument_scope_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0263",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "5a6e668fd8abfbd1e2f6093913e9346d8f0e1cfe35b7ab4e0725859f0be87d18",
+      "afterSha256": "b9db3a57678dd74042398a2b489ced23a7d5e2ccb63ec7eca73ebb13cd4d2a08"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_37_c2_argument_scope_manifest.json",
+      "kind": "vocab",
+      "id": "vocab_c2_0264",
+      "level": "c2",
+      "fields": [
+        "example_english",
+        "example_german",
+        "example_korean"
+      ],
+      "beforeSha256": "deadd7e26e1cb21a47e0426aa23a7bdb89c19cb6c4e5ce079b16d48d7fef67a0",
+      "afterSha256": "4bd9c6db084b5e6835b85a85c03443c36b0bf7e65fd7ab3678daf34e337f4a56"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_37_c2_argument_scope_manifest.json",
+      "kind": "cloze",
+      "id": "cloze_c2_0274",
+      "level": "c2",
+      "fields": [
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
+      ],
+      "beforeSha256": "0ab14dd5880d4df1933b5f8b2e4909a8154ddf6b11c95097096d8f52507458df",
+      "afterSha256": "4c74cae736aab8e77bf840028b003432dc18300adb0b403e6c9520bb48649092"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_37_c2_argument_scope_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0267",
+      "level": "c2",
+      "fields": [
+        "promptDe"
+      ],
+      "beforeSha256": "0f4b17e9006515b4adbfabc9346a747a14a9460d2a2baf7058d6d94daa375e8f",
+      "afterSha256": "06fb21910de527f96901af5f0746200996822ed190796b0e01b8d3e746aac737"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_37_c2_argument_scope_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0269",
+      "level": "c2",
+      "fields": [
+        "promptDe"
+      ],
+      "beforeSha256": "b9c3052a26a0b49badbc5a89f4d246746becc965ca3e596dbb5d4949988f21ed",
+      "afterSha256": "507d1b973f1f75fdfc3b1c150d250a9d72167307a7db906bcdb34f1ab5784d32"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_37_c2_argument_scope_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0271",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "f7c946570c3ad2abb494fb1aa7d7a6d00b026ad263a5252408a043784606d7eb",
+      "afterSha256": "159bc1f93801a21689920f6aac929933ea30a17387359aa709d62ccf7affcba8"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_37_c2_argument_scope_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0275",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "5ee16cb319a69639f30f8c98506d012b30555606098ffd4a650ea0407b96c1fc",
+      "afterSha256": "6c31c5abdd7f38cae52d06d7dd3f17731774ee9324e4bf209fbea4676b5d955a"
+    },
+    {
+      "manifest": "tools/content_factory/drafts/batch_37_c2_argument_scope_manifest.json",
+      "kind": "satz",
+      "id": "satz_c2_0276",
+      "level": "c2",
+      "fields": [
+        "promptDe",
+        "promptEn",
+        "targetKo"
+      ],
+      "beforeSha256": "185d6acf3e51e3e97540ba9854a5c093480822376ee3acebde1021a7da42d34c",
+      "afterSha256": "13b704cf309500d34f2d2ae41a053f333b04bddc12a76c2e23aff921f7271453"
     }
   ],
   "routingEntries": [
@@ -33260,6 +35306,12 @@
       "scope": "W1 C1 full vocabulary review",
       "method": "Recomputed exact frozen-draft versus live copy fingerprints for revised rows with the production validator's own projections. Earlier human review requirements remain unchanged; this records model editorial work only.",
       "entriesRecorded": 283
+    },
+    {
+      "date": "2026-11-30",
+      "scope": "W1 C2 review and W1 integration copy QA",
+      "method": "Recomputed exact frozen-draft versus live copy fingerprints for revised rows with the production validator's own projections. Earlier human review requirements remain unchanged; this records model editorial work only.",
+      "entriesRecorded": 225
     }
   ],
   "batchFieldRevisions": [

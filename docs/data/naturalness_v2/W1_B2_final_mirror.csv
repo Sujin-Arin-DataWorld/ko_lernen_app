@@ -2,7 +2,7 @@ vocab_id,kind,id,field,before,after
 vocab_b2_0081,cloze,cloze_b2_0054,en,Expected power generation and maintenance costs were compared when considering the installation of a solar power system.,Expected electricity generation and maintenance costs were compared when considering the installation of a solar power system.
 vocab_b2_0205,cloze,cloze_b2_0058,fullKo,계약서의 조항을 하나씩 검토해 보겠습니다.,계약을 체결하기 전에 책임 범위를 정한 조항부터 검토해 보겠습니다.
 vocab_b2_0205,cloze,cloze_b2_0058,de,Wir werden die Klauseln des Vertrags einzeln prüfen.,"Bevor wir den Vertrag abschließen, prüfen wir zunächst die Klausel, die den Umfang der Verantwortlichkeiten festlegt."
-vocab_b2_0205,cloze,cloze_b2_0058,en,We will review the clauses of the contract one by one.,"Before signing the contract, we'll first review the clause that defines the scope of responsibility."
+vocab_b2_0205,cloze,cloze_b2_0058,en,We will review the clauses of the contract one by one.,"Before signing the contract, we'll first review the clause that says what each party is responsible for."
 vocab_b2_0205,cloze,cloze_b2_0058,sentenceKo,계약서의 ＿＿＿을 하나씩 검토해 보겠습니다.,계약을 체결하기 전에 책임 범위를 정한 ＿＿＿부터 검토해 보겠습니다.
 vocab_b2_0206,cloze,cloze_b2_0059,en,If you terminate the contract early a penalty may apply.,"If you terminate the contract early, a penalty may apply."
 vocab_b2_0207,cloze,cloze_b2_0060,de,"Nachdem wir die Bedingungen geprüft hatten, beschlossen wir den Vertrag zu erneuern.","Nachdem wir die Bedingungen geprüft hatten, beschlossen wir, den Vertrag zu erneuern."
@@ -528,7 +528,7 @@ vocab_b2_0657,cloze,cloze_b2_0402,sentenceKo,일 년 동안의 연구 ＿＿＿�
 vocab_b2_0081,satz,satz_b2_0038,promptEn,Expected power generation and maintenance costs were compared when considering the installation of a solar power system.,Expected electricity generation and maintenance costs were compared when considering the installation of a solar power system.
 vocab_b2_0205,satz,satz_b2_0042,targetKo,계약서의 조항을 하나씩 검토해 보겠습니다.,계약을 체결하기 전에 책임 범위를 정한 조항부터 검토해 보겠습니다.
 vocab_b2_0205,satz,satz_b2_0042,promptDe,Wir werden die Klauseln des Vertrags einzeln prüfen.,"Bevor wir den Vertrag abschließen, prüfen wir zunächst die Klausel, die den Umfang der Verantwortlichkeiten festlegt."
-vocab_b2_0205,satz,satz_b2_0042,promptEn,We will review the clauses of the contract one by one.,"Before signing the contract, we'll first review the clause that defines the scope of responsibility."
+vocab_b2_0205,satz,satz_b2_0042,promptEn,We will review the clauses of the contract one by one.,"Before signing the contract, we'll first review the clause that says what each party is responsible for."
 vocab_b2_0206,satz,satz_b2_0043,promptEn,If you terminate the contract early a penalty may apply.,"If you terminate the contract early, a penalty may apply."
 vocab_b2_0207,satz,satz_b2_0044,promptDe,"Nachdem wir die Bedingungen geprüft hatten, beschlossen wir den Vertrag zu erneuern.","Nachdem wir die Bedingungen geprüft hatten, beschlossen wir, den Vertrag zu erneuern."
 vocab_b2_0207,satz,satz_b2_0044,promptEn,After reviewing the terms we decided to renew the contract.,"After reviewing the terms, we decided to renew the contract."
