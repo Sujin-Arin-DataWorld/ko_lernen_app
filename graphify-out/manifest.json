@@ -3522,9 +3522,9 @@
     "semantic_hash": ""
   },
   "test/asset_orphan_guard_test.dart": {
-    "mtime": 1796141758.0545366,
-    "seen": 1796144298.5409546,
-    "ast_hash": "7d66dba62ee81d09c1c46bc88db7677a",
+    "mtime": 1796165123.6480925,
+    "seen": 1796165781.481737,
+    "ast_hash": "2b6d954f99b04556a61f76b0fa89e0fc",
     "semantic_hash": ""
   },
   "test/audio_policy_guard_test.dart": {
@@ -5838,9 +5838,9 @@
     "semantic_hash": ""
   },
   "test/uiux_bible_closeout_inventory_test.dart": {
-    "mtime": 1796141758.9384027,
-    "seen": 1796144298.5423777,
-    "ast_hash": "35738aa8a7346448f2c9dba7f27669ee",
+    "mtime": 1796165019.5809,
+    "seen": 1796165782.0313141,
+    "ast_hash": "837159abeceef394cd0bda7a7da3f787",
     "semantic_hash": ""
   },
   "test/ux_gallery_no_write_test.dart": {
@@ -8832,9 +8832,9 @@
     "semantic_hash": ""
   },
   "docs/UIUX_BIBLE_APPLICATION_EXECUTION_LOCK.md": {
-    "mtime": 1796141748.2674606,
-    "seen": 1796144298.544702,
-    "ast_hash": "2be1bc22b079d5ae28aa4d0da76da01d",
+    "mtime": 1796165019.579898,
+    "seen": 1796165782.906719,
+    "ast_hash": "27ab6b74c771914d635a2d4ef73d59ff",
     "semantic_hash": ""
   },
   "docs/UIUX_DUOLINGO_GAP_AND_PLAN.md": {
@@ -22044,9 +22044,9 @@
     "semantic_hash": ""
   },
   "lib/screens/onboarding_v2/c_intro_welcome_reference.dart": {
-    "mtime": 1796160035.0404067,
-    "seen": 1796161010.002747,
-    "ast_hash": "6cfc3d2851fc903432b9d21fd4640d0e",
+    "mtime": 1796165047.6296427,
+    "seen": 1796165781.1782818,
+    "ast_hash": "4a050ed986630d34ce1ad14c5205efb0",
     "semantic_hash": ""
   },
   "lib/screens/onboarding_v2/c_onboarding.dart": {
@@ -35760,15 +35760,15 @@
     "semantic_hash": ""
   },
   "lib/screens/spielprofil/spielprofil_layout.dart": {
-    "mtime": 1796160431.9851375,
-    "seen": 1796161010.0281138,
-    "ast_hash": "f4e4453de8c3da4eddb232bfcf08757a",
+    "mtime": 1796165197.7061577,
+    "seen": 1796165781.2089956,
+    "ast_hash": "8517290ede715ed2986bf1110c21fc0b",
     "semantic_hash": ""
   },
   "lib/screens/spielprofil/spielprofil_screen.dart": {
-    "mtime": 1796160779.8877206,
-    "seen": 1796161010.0281239,
-    "ast_hash": "38bf5da328aa64764d80953481494bde",
+    "mtime": 1796165108.2065527,
+    "seen": 1796165781.2090049,
+    "ast_hash": "1c012def2b5b0eba2ac3abbcdf35ad1b",
     "semantic_hash": ""
   },
   "lib/services/account/facebook_oauth_client.dart": {
@@ -36144,9 +36144,9 @@
     "semantic_hash": ""
   },
   "lib/screens/onboarding_v2/intro_action.dart": {
-    "mtime": 1796160514.4146647,
-    "seen": 1796161010.002756,
-    "ast_hash": "e1441c111f2aab40087842078d5057cd",
+    "mtime": 1796165045.1495936,
+    "seen": 1796165781.1789372,
+    "ast_hash": "d0417a3349783ebf41a8cfdd2c0aff94",
     "semantic_hash": ""
   },
   "test/services/account/facebook_oauth_client_test.dart": {
@@ -36156,9 +36156,9 @@
     "semantic_hash": ""
   },
   "lib/widgets/sori/cta_plaque.dart": {
-    "mtime": 1796159015.587989,
-    "seen": 1796159367.8956878,
-    "ast_hash": "004a237c84de20ae535b287f8c09aca6",
+    "mtime": 1796165045.1516612,
+    "seen": 1796165781.368566,
+    "ast_hash": "beeacdd2e78fd1c14b7b4a04d29a385d",
     "semantic_hash": ""
   },
   "lib/widgets/sori/cta_image_catalog.dart": {
@@ -36180,15 +36180,339 @@
     "semantic_hash": ""
   },
   "lib/screens/spielprofil/spielprofil_pickers.dart": {
-    "mtime": 1796160316.8433542,
-    "seen": 1796161010.0281193,
-    "ast_hash": "c08bf4d21d42a1734bc1e0a57c16b5e5",
+    "mtime": 1796165197.7545872,
+    "seen": 1796165781.2090015,
+    "ast_hash": "816c161e4e5adb1b8869c4bd776b9d09",
     "semantic_hash": ""
   },
   "test/spielprofil_picker_test.dart": {
     "mtime": 1796160519.446351,
     "seen": 1796161010.4966955,
     "ast_hash": "6fd6472a9bef6520bfe9060f46d9cf89",
+    "semantic_hash": ""
+  },
+  "tool/spielprofil_approved_assets.json": {
+    "mtime": 1796162699.3224,
+    "seen": 1796165782.2154315,
+    "ast_hash": "73083de0809060bea95d468b5f3515f3",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/01.png": {
+    "mtime": 1796162698.724832,
+    "seen": 1796165783.4356768,
+    "ast_hash": "c442c3793a2b17879e171d5f64a61325",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/02.png": {
+    "mtime": 1796162698.7517776,
+    "seen": 1796165783.43568,
+    "ast_hash": "634719821801926cd41d21b068f08603",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/03.png": {
+    "mtime": 1796162698.782756,
+    "seen": 1796165783.435682,
+    "ast_hash": "174963ff4f47091283efd5e9d7781c47",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/04.png": {
+    "mtime": 1796162698.811297,
+    "seen": 1796165783.4356842,
+    "ast_hash": "b60a6541d19a9525923a50827356edd5",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/05.png": {
+    "mtime": 1796162698.8428102,
+    "seen": 1796165783.4356859,
+    "ast_hash": "cbd12bd71e1f4b58f29f12922a86487a",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/06.png": {
+    "mtime": 1796162698.8715956,
+    "seen": 1796165783.435689,
+    "ast_hash": "6163b5aa0622bafa7dafe7e9ee37c039",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/07.png": {
+    "mtime": 1796162698.9011858,
+    "seen": 1796165783.4356914,
+    "ast_hash": "cacd9893936ca8e5bb58f6f39bffd450",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/08.png": {
+    "mtime": 1796162698.931726,
+    "seen": 1796165783.4356937,
+    "ast_hash": "e1d642b695db6bbd20da3d4efe6dca28",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/09.png": {
+    "mtime": 1796162698.9657352,
+    "seen": 1796165783.4356956,
+    "ast_hash": "be853651349788b910ab130728a56159",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/10.png": {
+    "mtime": 1796162698.9956982,
+    "seen": 1796165783.435698,
+    "ast_hash": "f0ba0ed1ff33abb74339b1e6d65a75ab",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/11.png": {
+    "mtime": 1796162699.0213666,
+    "seen": 1796165783.4356995,
+    "ast_hash": "ce77a1da7a00d7c714183f6ed2a51a34",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/12.png": {
+    "mtime": 1796162699.0480795,
+    "seen": 1796165783.4357016,
+    "ast_hash": "8b7078c9d50f15a5f8ad74467f7c67e7",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/account/01.png": {
+    "mtime": 1796162697.4311593,
+    "seen": 1796165783.4357033,
+    "ast_hash": "e79e46d8a3321ab87df1531925860016",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/account/02.png": {
+    "mtime": 1796162697.497378,
+    "seen": 1796165783.4357057,
+    "ast_hash": "f18ada45d453d9f0478782a9f375a243",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/account/03.png": {
+    "mtime": 1796162697.6148353,
+    "seen": 1796165783.4357078,
+    "ast_hash": "6539e64b489b798b8156c303bbc62744",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/account/04.png": {
+    "mtime": 1796162697.7262247,
+    "seen": 1796165783.4357095,
+    "ast_hash": "245f8eb52c5f11d38ee6cfec9b899904",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/account/05.png": {
+    "mtime": 1796162697.8602247,
+    "seen": 1796165783.435711,
+    "ast_hash": "39250f2c71d7878562c2f6e896d01e28",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/account/06.png": {
+    "mtime": 1796162698.2531285,
+    "seen": 1796165783.4357126,
+    "ast_hash": "076de2ccc370b1efb9824976f1e08f78",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/account/07.png": {
+    "mtime": 1796162698.355619,
+    "seen": 1796165783.4357142,
+    "ast_hash": "b69659552e0fa11cc4cb48641e6ed036",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/account/08.png": {
+    "mtime": 1796162698.3979385,
+    "seen": 1796165783.4357157,
+    "ast_hash": "3eb53f459bee00bbc42de990ed296c9b",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/account/09.png": {
+    "mtime": 1796162698.5096674,
+    "seen": 1796165783.4357176,
+    "ast_hash": "6b6922c270f9157eb0bbefd758f9f8e4",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/account/10.png": {
+    "mtime": 1796162698.5642648,
+    "seen": 1796165783.4357193,
+    "ast_hash": "3c4f12705475b4ffad2b159a02889ec6",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/account/11.png": {
+    "mtime": 1796162698.6169746,
+    "seen": 1796165783.4357207,
+    "ast_hash": "2c1d208a20dae0e6717b1cf2b8a51f48",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/account/12.png": {
+    "mtime": 1796162698.6885176,
+    "seen": 1796165783.4357226,
+    "ast_hash": "82f37585c4fe053ff0cf5bac9ca52c26",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/ground-shadow.png": {
+    "mtime": 1796162699.073477,
+    "seen": 1796165783.4357243,
+    "ast_hash": "b061bb15e5cca17461535bf1f83d6704",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/profile/01.png": {
+    "mtime": 1796162697.453116,
+    "seen": 1796165783.4357266,
+    "ast_hash": "3e0fdeab94bbd053a21659ac096e915a",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/profile/02.png": {
+    "mtime": 1796162697.5210981,
+    "seen": 1796165783.4357283,
+    "ast_hash": "14e3bd772b40b22ab370923325ed2a51",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/profile/03.png": {
+    "mtime": 1796162697.6368847,
+    "seen": 1796165783.4357307,
+    "ast_hash": "51e3b7ba9beb60cf6931d6ed7b03c935",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/profile/04.png": {
+    "mtime": 1796162697.7100737,
+    "seen": 1796165783.4357321,
+    "ast_hash": "f06a41ce2e6575bad9b36cb3fdf1a6ec",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/profile/05.png": {
+    "mtime": 1796162697.8417015,
+    "seen": 1796165783.4357336,
+    "ast_hash": "9ea19fc6d89939aabf025287f861b26c",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/profile/06.png": {
+    "mtime": 1796162698.282177,
+    "seen": 1796165783.4357352,
+    "ast_hash": "8efbfbcb69ee2d88960ce9062ddc1da8",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/profile/07.png": {
+    "mtime": 1796162698.3316548,
+    "seen": 1796165783.4357371,
+    "ast_hash": "28c9377b6cdd7899a93f3322a007d40b",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/profile/08.png": {
+    "mtime": 1796162698.4469218,
+    "seen": 1796165783.4357386,
+    "ast_hash": "eaaea14b0dde55bb02a0fd99dfd08734",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/profile/09.png": {
+    "mtime": 1796162698.5289588,
+    "seen": 1796165783.43574,
+    "ast_hash": "8e5822091ae99a02d09851a7534c8064",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/profile/10.png": {
+    "mtime": 1796162698.5821664,
+    "seen": 1796165783.4357414,
+    "ast_hash": "8d22ec71dcfd91e83e0ba2541dfc2531",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/profile/11.png": {
+    "mtime": 1796162698.6358926,
+    "seen": 1796165783.435743,
+    "ast_hash": "083a0880573c247ddbdc98e9e46e896e",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/profile/12.png": {
+    "mtime": 1796162698.6708918,
+    "seen": 1796165783.435745,
+    "ast_hash": "6603f734baf486e9218434adcc63452d",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/selected.png": {
+    "mtime": 1796162699.0900583,
+    "seen": 1796165783.4357462,
+    "ast_hash": "a55ed9b499002f0a43cf08a919fa4cfb",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/tile/01.png": {
+    "mtime": 1796162697.477348,
+    "seen": 1796165783.4357479,
+    "ast_hash": "b2953172ba63f4effd82ad1b1f0fd881",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/tile/02.png": {
+    "mtime": 1796162697.5908146,
+    "seen": 1796165783.4357498,
+    "ast_hash": "26baa2ee2a7b360737a8d059f6d8bbc0",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/tile/03.png": {
+    "mtime": 1796162697.691033,
+    "seen": 1796165783.4357514,
+    "ast_hash": "9e6e77ba30759a914387170719de654f",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/tile/04.png": {
+    "mtime": 1796162697.8251867,
+    "seen": 1796165783.435753,
+    "ast_hash": "f6cf6ad9521ae9cd84f520099b433351",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/tile/05.png": {
+    "mtime": 1796162698.045684,
+    "seen": 1796165783.435755,
+    "ast_hash": "ad14e311b9b71d51b2d112fa4dfc82dc",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/tile/06.png": {
+    "mtime": 1796162698.3086824,
+    "seen": 1796165783.4357562,
+    "ast_hash": "9945756ab110b5ec40fd575692bf9dfe",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/tile/07.png": {
+    "mtime": 1796162698.3764021,
+    "seen": 1796165783.4357586,
+    "ast_hash": "1110eedfa6c3791d92e02fcd0fb209b0",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/tile/08.png": {
+    "mtime": 1796162698.4826329,
+    "seen": 1796165783.4357607,
+    "ast_hash": "59962e4090e8c82cb616b833da2ca14d",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/tile/09.png": {
+    "mtime": 1796162698.5477076,
+    "seen": 1796165783.4357622,
+    "ast_hash": "ca17f302b2ced5f1cc5db01b6b386661",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/tile/10.png": {
+    "mtime": 1796162698.6006224,
+    "seen": 1796165783.4357646,
+    "ast_hash": "c3588d0e1f3afa78035fef515a47143f",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/tile/11.png": {
+    "mtime": 1796162698.6535375,
+    "seen": 1796165783.435766,
+    "ast_hash": "b340360d2a5a20fb4636af42dc013197",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/characters/tile/12.png": {
+    "mtime": 1796162698.7058418,
+    "seen": 1796165783.4357677,
+    "ast_hash": "c9f283dd5a33b22dd4b830d3fa2b3320",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/sources/clean/02-profil.png": {
+    "mtime": 1796162697.551756,
+    "seen": 1796165783.435769,
+    "ast_hash": "31441c06641ee3b9cd462cae17b11b77",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/sources/clean/03-konto.png": {
+    "mtime": 1796162697.662117,
+    "seen": 1796165783.435771,
+    "ast_hash": "42e5dbd9c02458d8c226b60c6687efab",
+    "semantic_hash": ""
+  },
+  "design_assets/spielprofil/source/sources/clean/select-template.png": {
+    "mtime": 1796162699.1367364,
+    "seen": 1796165783.435773,
+    "ast_hash": "5e8731800b16a14c3b72f49819461004",
     "semantic_hash": ""
   }
 }

@@ -973,7 +973,7 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
       if (id == 'anmelden') {
         content.add(
           Padding(
-            padding: const EdgeInsets.only(top: SoriGaps.cardGap),
+            padding: const EdgeInsets.only(top: Spacing.lg),
             child: Text(t.spielprofilAlready, textAlign: TextAlign.center),
           ),
         );
