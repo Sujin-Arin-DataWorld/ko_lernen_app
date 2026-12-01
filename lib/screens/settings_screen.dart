@@ -26,6 +26,7 @@ import '../services/sound_service.dart';
 import '../services/notification_service.dart';
 import '../services/push_service.dart';
 import '../widgets/sori/privacy_choice_feedback.dart';
+import '../widgets/sori/spielprofil_contact_settings.dart';
 import '../services/word_image_service.dart';
 import '../widgets/sori/sheet.dart';
 import '../services/personalized_lesson_service.dart';
@@ -799,6 +800,13 @@ class _SettingsScreenState extends State<SettingsScreen> {
   }
 
   String _providerLabel(AppL10n t, AuthProviderState providers) {
+    if (providers.isFacebookLinked) {
+      return [
+        if (providers.isGoogleLinked) t.authProviderGoogle,
+        if (providers.isAppleLinked) t.authProviderApple,
+        'Facebook',
+      ].join(' · ');
+    }
     if (providers.isGoogleLinked && providers.isAppleLinked) {
       return t.authProviderGoogleAndApple;
     }
@@ -1258,6 +1266,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
         // ── Datenschutz: Analytics/Crashlytics Opt-in (TTDSG §25,
         //    DSGVO Art. 7 Abs. 3 — jederzeit widerrufbar) ──
         _Section(label: t.settingsPrivacySection),
+        const SpielprofilContactSettings(),
         PrivacyChoiceControl(
           purpose: PrivacyPurpose.analytics,
           title: t.settingsAnalyticsTitle,

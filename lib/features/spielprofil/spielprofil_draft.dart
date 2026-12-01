@@ -1,0 +1,93 @@
+import 'dart:convert';
+
+import '../../services/local_data_lifetime.dart';
+import '../../services/storage_service.dart';
+
+enum SpielprofilStep { select, profile, account, contacts, phone, complete }
+
+/// The entire local draft is replaced in a single preference write. An SMS
+/// challenge, phone number, and address book never enter this record.
+class SpielprofilDraft {
+  const SpielprofilDraft({
+    this.step = SpielprofilStep.select,
+    this.character = 1,
+    this.name = '',
+    this.age,
+    this.accountUid = '',
+  });
+
+  final SpielprofilStep step;
+  final int character;
+  final String name;
+  final int? age;
+  final String accountUid;
+
+  static SpielprofilDraft? read() {
+    final raw = Storage.spielprofilRecord;
+    if (raw.isEmpty) return null;
+    try {
+      final json = jsonDecode(raw);
+      if (json is! Map<String, dynamic>) return const SpielprofilDraft();
+      final character = json['character'];
+      final age = json['age'];
+      final name = json['name'];
+      final accountUid = json['accountUid'];
+      final stage = SpielprofilStep.values
+          .where((step) => step.name == json['step'])
+          .firstOrNull;
+      final usableProfile =
+          name is String &&
+          name.trim().isNotEmpty &&
+          age is int &&
+          age >= 1 &&
+          age <= 120;
+      return SpielprofilDraft(
+        step: switch (stage) {
+          SpielprofilStep.complete => SpielprofilStep.complete,
+          SpielprofilStep.select || null => SpielprofilStep.select,
+          _ => usableProfile ? stage : SpielprofilStep.profile,
+        },
+        character: character is int && character >= 1 && character <= 12
+            ? character
+            : 1,
+        name: name is String ? name : '',
+        age: age is int && age >= 1 && age <= 120 ? age : null,
+        accountUid: accountUid is String ? accountUid : '',
+      );
+    } on FormatException {
+      return const SpielprofilDraft();
+    }
+  }
+
+  static Future<void> beginIfAbsent() async {
+    if (Storage.spielprofilRecord.isEmpty) {
+      await const SpielprofilDraft().save(LocalDataLifetime.capture());
+    }
+  }
+
+  SpielprofilDraft copyWith({
+    SpielprofilStep? step,
+    int? character,
+    String? name,
+    int? age,
+    String? accountUid,
+  }) => SpielprofilDraft(
+    step: step ?? this.step,
+    character: character ?? this.character,
+    name: name ?? this.name,
+    age: age ?? this.age,
+    accountUid: accountUid ?? this.accountUid,
+  );
+
+  Future<void> save(LocalDataLifetimeLease lease) =>
+      Storage.setSpielprofilRecord(
+        jsonEncode({
+          'step': step.name,
+          'character': character,
+          'name': name,
+          'age': age,
+          'accountUid': accountUid,
+        }),
+        assertCurrentWrite: lease.assertCurrent,
+      );
+}

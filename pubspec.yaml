@@ -53,6 +53,7 @@ dependencies:
   # 6.x line in this maintenance batch so account-link/recovery semantics stay
   # stable across Android, iOS, and Web.
   google_sign_in:          ^6.3.0
+  flutter_facebook_auth:   ^7.3.2
   cloud_firestore:         ^6.10.2
   firebase_remote_config:  ^6.7.1   # v6.0 palette kill-switch (dancheong ↔ teal)
   firebase_analytics: ^12.6.1
@@ -93,6 +94,8 @@ dependencies:
   url_launcher: ^6.3.2
   sign_in_with_apple: ^8.1.0
   crypto: ^3.0.7
+  flutter_contacts: ^2.6.0
+  phone_numbers_parser: ^9.0.29
   video_player: ^2.11.1
   flutter_native_splash: ^2.4.2
   cloud_functions: ^6.5.1
@@ -137,6 +140,7 @@ flutter:
   generate: true                   # für ARB Localisations
 
   assets:
+    - assets/spielprofil/
     - assets/illustrations/ildu_r16_support/construction/left/
     - assets/illustrations/ildu_r16_support/construction/shrine/
     - assets/illustrations/ildu_r16_support/lessons/
@@ -167,6 +171,8 @@ flutter:
     - assets/illustrations/c_listening/
     - assets/illustrations/approved_games/
     - assets/illustrations/einleitung_generated/
+    - assets/illustrations/cta_images/
+    - assets/illustrations/cta_masters/gold-weiter.png
     - assets/data/
     - assets/illustrations/concept_c/hangul_start/
     # Approved R16 renders, losslessly packaged with exact process identities.

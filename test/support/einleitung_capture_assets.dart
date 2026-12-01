@@ -70,18 +70,17 @@ Future<void> loadEinleitungFonts() async {
 /// Decode whole Image widgets before capture, outside the widget-test clock.
 /// Einleitung renders independent images and has no atlas/cache dependency.
 Future<void> settleEinleitungCaptureAssets(WidgetTester tester) async {
-  final context = tester.element(find.byType(MaterialApp).first);
-  final providers = tester
-      .widgetList<Image>(find.byType(Image))
-      .map((image) => image.image)
-      .toSet();
+  // The profile pages have their own DefaultAssetBundle. Resolve each image
+  // with the same inherited bundle, DPR and locale that the renderer uses.
+  final elements = find.byType(Image).evaluate().toList();
   await tester.runAsync(() async {
     await Future.wait([
-      for (final provider in providers)
-        precacheImage(provider, context).timeout(
+      for (final element in elements)
+        precacheImage((element.widget as Image).image, element).timeout(
           const Duration(seconds: 15),
-          onTimeout: () =>
-              throw StateError('Image decode timed out: $provider'),
+          onTimeout: () => throw StateError(
+            'Image decode timed out: ${(element.widget as Image).image}',
+          ),
         ),
     ]);
   });

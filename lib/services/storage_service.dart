@@ -4473,6 +4473,17 @@ class Storage {
 
   // ───────── Onboarding ─────────
   static bool get hasCompletedOnboarding => _b('kl_onboarding_completed');
+  // Device-only, kept outside the cloud learning-progress payload.
+  static String get spielprofilRecord => _s('kl_spielprofil_v1');
+  static Future<void> setSpielprofilRecord(
+    String value, {
+    required void Function() assertCurrentWrite,
+  }) => _ssStrict(
+    'kl_spielprofil_v1',
+    value,
+    assertCurrentWrite: assertCurrentWrite,
+  );
+
   static Future<void> setHasCompletedOnboarding(bool v) =>
       _sb('kl_onboarding_completed', v);
   static Future<void> setHasCompletedOnboardingStrict(

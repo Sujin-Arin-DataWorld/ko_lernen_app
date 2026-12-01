@@ -10,6 +10,196 @@ class AppL10nDe extends AppL10n {
   AppL10nDe([String locale = 'de']) : super(locale);
 
   @override
+  String get spielprofilAllowLookup => 'Über meine Handynummer gefunden werden';
+
+  @override
+  String get spielprofilLookupDescription =>
+      'Wer deine Nummer gespeichert hat, kann dich beim Kontaktabgleich finden.';
+
+  @override
+  String get spielprofilNoContactMatches =>
+      'Keine passenden Kontakte gefunden.';
+
+  @override
+  String get spielprofilContactsUnavailable =>
+      'Der Kontaktabgleich ist gerade nicht verfügbar.';
+
+  @override
+  String get spielprofilRetryContacts => 'Erneut versuchen';
+
+  @override
+  String get spielprofilFacebookUnavailable =>
+      'Die Facebook-Anmeldung ist derzeit nicht verfügbar. Wähle eine andere Anmeldeart oder lerne als Gast weiter.';
+
+  @override
+  String get spielprofilTitleSelect => 'Wer möchtest du sein?';
+
+  @override
+  String get spielprofilBodySelect =>
+      'Such dir einen Charakter aus, der zu dir passt.';
+
+  @override
+  String get spielprofilMore => 'Mehr entdecken';
+
+  @override
+  String get spielprofilFirstChoice => 'Zur ersten Auswahl';
+
+  @override
+  String get spielprofilChoose => 'Das bin ich';
+
+  @override
+  String get spielprofilAlready => 'Schon ein Konto?';
+
+  @override
+  String get spielprofilLogin => 'Anmelden';
+
+  @override
+  String get spielprofilTitleProfile => 'Wie dürfen wir dich nennen?';
+
+  @override
+  String get spielprofilName => 'Dein Spielname';
+
+  @override
+  String get spielprofilAge => 'Dein Alter';
+
+  @override
+  String get spielprofilYears => 'Jahre';
+
+  @override
+  String get spielprofilLegalIntro =>
+      'Mit deiner Registrierung bei Hangul Sori stimmst du den';
+
+  @override
+  String get spielprofilTerms => 'Nutzungsbedingungen';
+
+  @override
+  String get spielprofilLegalAnd => 'und der';
+
+  @override
+  String get spielprofilPrivacy => 'Datenschutzerklärung';
+
+  @override
+  String get spielprofilLegalEnd => 'zu.';
+
+  @override
+  String get spielprofilNext => 'Weiter';
+
+  @override
+  String get spielprofilTitleAccount => 'Wie möchtest du starten?';
+
+  @override
+  String get spielprofilBodyAccount =>
+      'Mit einem Konto kannst du auf mehreren Geräten weiterlernen.';
+
+  @override
+  String get spielprofilGoogle => 'Mit Google registrieren';
+
+  @override
+  String get spielprofilFacebook => 'Mit Facebook registrieren';
+
+  @override
+  String get spielprofilApple => 'Mit Apple registrieren';
+
+  @override
+  String get spielprofilGuest => 'Als Gast weiterlernen';
+
+  @override
+  String get spielprofilTitleContacts => 'Lernt gemeinsam Koreanisch';
+
+  @override
+  String get spielprofilBodyContacts =>
+      'Finde Freunde aus deinen Kontakten, die schon bei Hangul Sori lernen.';
+
+  @override
+  String get spielprofilContacts => 'Kontakte synchronisieren';
+
+  @override
+  String get spielprofilSkipContacts => 'Ohne Synchronisierung weiter';
+
+  @override
+  String get spielprofilTitlePhone => 'Wie lautet deine Handynummer?';
+
+  @override
+  String get spielprofilBodyPhone =>
+      'Du bekommst einen sechsstelligen Code per SMS.';
+
+  @override
+  String get spielprofilPhone => 'Handynummer';
+
+  @override
+  String get spielprofilCountry => 'Ländervorwahl';
+
+  @override
+  String get spielprofilSend => 'SMS-Code anfordern';
+
+  @override
+  String get spielprofilTitleCode => 'Wie lautet dein Code?';
+
+  @override
+  String get spielprofilBodyCode => 'Gib die sechs Ziffern aus der SMS ein.';
+
+  @override
+  String get spielprofilCode => 'SMS-Code';
+
+  @override
+  String get spielprofilVerify => 'Code bestätigen';
+
+  @override
+  String get spielprofilResend => 'Code erneut senden';
+
+  @override
+  String get spielprofilChangeNumber => 'Nummer ändern';
+
+  @override
+  String get spielprofilBadName => 'Gib deinen Spielnamen ein.';
+
+  @override
+  String get spielprofilBadAge =>
+      'Gib dein Alter zwischen 1 und 120 Jahren ein.';
+
+  @override
+  String get spielprofilBadCountry =>
+      'Gib eine gültige Ländervorwahl ein, etwa +49.';
+
+  @override
+  String get spielprofilBadPhone =>
+      'Prüfe deine Handynummer und die Ländervorwahl.';
+
+  @override
+  String get spielprofilBadCode => 'Gib alle sechs Ziffern aus der SMS ein.';
+
+  @override
+  String get spielprofilServiceError =>
+      'Das hat nicht geklappt. Bitte versuche es erneut.';
+
+  @override
+  String get spielprofilSmsFailed =>
+      'Der Code konnte nicht gesendet werden. Prüfe deine Nummer und versuche es erneut.';
+
+  @override
+  String get spielprofilCodeFailed =>
+      'Der Code konnte nicht bestätigt werden. Prüfe die Ziffern oder fordere einen neuen Code an.';
+
+  @override
+  String get spielprofilSmsSent => 'Ein neuer Code wurde angefordert.';
+
+  @override
+  String get spielprofilSaveError =>
+      'Dein Profil konnte nicht gespeichert werden. Versuche es erneut.';
+
+  @override
+  String get spielprofilLoginGoogle => 'Mit Google anmelden';
+
+  @override
+  String get spielprofilLoginApple => 'Mit Apple anmelden';
+
+  @override
+  String get spielprofilLoginFacebook => 'Mit Facebook anmelden';
+
+  @override
+  String get spielprofilCharacter => 'Figur';
+
+  @override
   String get hanokTeaserTitle => 'Ein Hof wartet auf dich.';
 
   @override

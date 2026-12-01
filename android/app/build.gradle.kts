@@ -121,6 +121,7 @@ gradle.taskGraph.whenReady {
 }
 
 android {
+    buildFeatures { resValues = true }
     namespace = "com.sujinarin.ko_lernen_app"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
@@ -137,6 +138,14 @@ android {
 
     defaultConfig {
         applicationId = "com.sujinarin.ko_lernen_app"
+        // The App Secret belongs only in Firebase / Meta. Both values here are public client identifiers.
+        val facebookId = providers.gradleProperty("FACEBOOK_APP_ID")
+            .orElse(providers.environmentVariable("FACEBOOK_APP_ID")).orElse("0").get()
+        val facebookToken = providers.gradleProperty("FACEBOOK_CLIENT_TOKEN")
+            .orElse(providers.environmentVariable("FACEBOOK_CLIENT_TOKEN")).orElse("").get()
+        resValue("string", "facebook_app_id", facebookId)
+        resValue("string", "facebook_client_token", facebookToken)
+        resValue("string", "facebook_login_protocol_scheme", "fb$facebookId")
         // API 24/25 users must keep receiving the base app. Proofreading is
         // isolated behind the API 26+ dynamic-feature delivery condition.
         minSdk = 24

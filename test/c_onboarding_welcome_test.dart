@@ -9,6 +9,7 @@ import 'package:ko_lernen_app/l10n/generated/app_localizations.dart';
 import 'package:ko_lernen_app/screens/onboarding_v2/welcome_screen.dart';
 import 'package:ko_lernen_app/services/storage_service.dart';
 import 'package:ko_lernen_app/theme.dart';
+import 'package:ko_lernen_app/services/palette_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'support/einleitung_capture_assets.dart';
@@ -36,115 +37,142 @@ void main() {
       const Size(402, 934),
     ]) {
       for (final scale in [1.0, 2.0]) {
-        testWidgets(
-          'welcome full bleed and native text $language $size $scale',
-          (tester) async {
-            var starts = 0, later = 0;
-            await _pump(
+        testWidgets('welcome full bleed and native text $language $size $scale', (
+          tester,
+        ) async {
+          var starts = 0, later = 0;
+          await _pump(
+            tester,
+            scale,
+            WelcomeScreen(
+              onStart: () async => starts++,
+              onLater: () => later++,
+            ),
+            size: size,
+            language: language,
+          );
+          await settleEinleitungCaptureAssets(tester);
+          if (size.width == 393 || (size.width == 320 && scale == 2)) {
+            await _write(
               tester,
-              scale,
-              WelcomeScreen(
-                onStart: () async => starts++,
-                onLater: () => later++,
-              ),
-              size: size,
-              language: language,
+              'welcome-$language-${size.width.toInt()}-${size.height.toInt()}-${scale == 1 ? '100' : '200'}',
             );
-            await settleEinleitungCaptureAssets(tester);
-            if (size.width == 393) {
-              await _write(
-                tester,
-                'welcome-$language-393-873-${scale == 1 ? '100' : '200'}',
-              );
-            }
-            final t = lookupAppL10n(Locale(language));
-            expect(find.text(t.welcomeTitle), findsOneWidget);
-            expect(find.text(t.welcomeBody), findsOneWidget);
-            _expectCompleteParagraph(tester, find.text(t.welcomeTitle));
-            _expectCompleteParagraph(tester, find.text(t.welcomeBody));
-            final art = tester.widget<Image>(
-              find.byKey(const ValueKey('welcome-whole-art')),
-            );
-            expect(art.fit, BoxFit.cover);
-            final viewport = Offset.zero & size;
+          }
+          final t = lookupAppL10n(Locale(language));
+          expect(find.text(t.welcomeTitle), findsOneWidget);
+          expect(find.text(t.welcomeBody), findsOneWidget);
+          _expectCompleteParagraph(tester, find.text(t.welcomeTitle));
+          _expectCompleteParagraph(tester, find.text(t.welcomeBody));
+          final title = tester.renderObject<RenderParagraph>(
+            find.text(t.welcomeTitle),
+          );
+          for (final word in RegExp(r'\S+').allMatches(t.welcomeTitle)) {
             expect(
-              tester.getRect(find.byKey(const ValueKey('welcome-whole-art'))),
-              viewport,
+              title
+                  .getBoxesForSelection(
+                    TextSelection(
+                      baseOffset: word.start,
+                      extentOffset: word.end,
+                    ),
+                  )
+                  .length,
+              1,
+              reason: 'Keep "${word.group(0)}" on a single line.',
             );
-            final renderedArt = tester.renderObject<RenderImage>(
-              find.descendant(
-                of: find.byKey(const ValueKey('welcome-whole-art')),
-                matching: find.byType(RawImage),
-              ),
-            );
-            expect(renderedArt.image, isNotNull);
-            final fit = applyBoxFit(
-              BoxFit.cover,
-              Size(
-                renderedArt.image!.width.toDouble(),
-                renderedArt.image!.height.toDouble(),
-              ),
-              renderedArt.size,
-            );
-            expect(
-              fit.destination,
-              size,
-              reason: 'The decoded front image must fill the entire Scaffold.',
-            );
-            if (scale == 1) {
-              expect(find.byType(Scrollable), findsNothing);
-              final safeViewport = Rect.fromLTWH(
-                0,
-                62,
-                size.width,
-                size.height - 96,
-              );
-              for (final target in [
-                find.text(t.welcomeTitle),
-                find.text(t.welcomeBody),
-                find.byKey(const ValueKey('welcome-start')),
-                find.byKey(const ValueKey('welcome-later')),
-              ]) {
-                final rect = tester.getRect(target);
-                expect(safeViewport.contains(rect.topLeft), isTrue);
-                expect(
-                  safeViewport.contains(
-                    rect.bottomRight - const Offset(.01, .01),
-                  ),
-                  isTrue,
-                );
-              }
-            }
-            await tester.ensureVisible(
+          }
+          if (scale == 1 && size.width >= 393) {
+            final start = tester.getRect(
               find.byKey(const ValueKey('welcome-start')),
             );
-            await tester.tap(find.byKey(const ValueKey('welcome-start')));
-            await tester.pump();
-            expect(starts, 1);
-            await tester.ensureVisible(
+            final later = tester.getRect(
               find.byKey(const ValueKey('welcome-later')),
             );
-            await tester.tap(find.byKey(const ValueKey('welcome-later')));
-            expect(later, 1);
-            expect(
-              tester
-                  .getSize(find.byKey(const ValueKey('welcome-start')))
-                  .height,
-              greaterThanOrEqualTo(48),
+            expect(start.width, 308);
+            expect(later.width, 264);
+            expect(start.center.dx, later.center.dx);
+            expect(later.top - start.bottom, closeTo(8, .01));
+          }
+          final art = tester.widget<Image>(
+            find.byKey(const ValueKey('welcome-whole-art')),
+          );
+          expect(art.fit, BoxFit.cover);
+          final viewport = Offset.zero & size;
+          expect(
+            tester.getRect(find.byKey(const ValueKey('welcome-whole-art'))),
+            viewport,
+          );
+          final renderedArt = tester.renderObject<RenderImage>(
+            find.descendant(
+              of: find.byKey(const ValueKey('welcome-whole-art')),
+              matching: find.byType(RawImage),
+            ),
+          );
+          expect(renderedArt.image, isNotNull);
+          final fit = applyBoxFit(
+            BoxFit.cover,
+            Size(
+              renderedArt.image!.width.toDouble(),
+              renderedArt.image!.height.toDouble(),
+            ),
+            renderedArt.size,
+          );
+          expect(
+            fit.destination,
+            size,
+            reason: 'The decoded front image must fill the entire Scaffold.',
+          );
+          if (scale == 1) {
+            expect(find.byType(Scrollable), findsNothing);
+            final safeViewport = Rect.fromLTWH(
+              0,
+              62,
+              size.width,
+              size.height - 96,
             );
-            expect(
-              tester
-                  .getSize(find.byKey(const ValueKey('welcome-later')))
-                  .height,
-              greaterThanOrEqualTo(48),
-            );
-            expect(
-              tester.getRect(find.byKey(const ValueKey('welcome-whole-art'))),
-              viewport,
-            );
-            expect(tester.takeException(), isNull);
-          },
-        );
+            for (final target in [
+              find.text(t.welcomeTitle),
+              find.text(t.welcomeBody),
+              find.byKey(const ValueKey('welcome-start')),
+              find.byKey(const ValueKey('welcome-later')),
+            ]) {
+              final rect = tester.getRect(target);
+              expect(safeViewport.contains(rect.topLeft), isTrue);
+              expect(
+                safeViewport.contains(
+                  rect.bottomRight - const Offset(.01, .01),
+                ),
+                isTrue,
+              );
+            }
+          }
+          await tester.ensureVisible(
+            find.byKey(const ValueKey('welcome-start')),
+          );
+          await tester.tap(find.byKey(const ValueKey('welcome-start')));
+          await tester.pump();
+          expect(starts, 1);
+          await tester.ensureVisible(
+            find.byKey(const ValueKey('welcome-later')),
+          );
+          if (size.width == 320 && scale == 2) {
+            await _write(tester, 'welcome-$language-320-640-200-actions');
+          }
+          await tester.tap(find.byKey(const ValueKey('welcome-later')));
+          expect(later, 1);
+          expect(
+            tester.getSize(find.byKey(const ValueKey('welcome-start'))).height,
+            greaterThanOrEqualTo(48),
+          );
+          expect(
+            tester.getSize(find.byKey(const ValueKey('welcome-later'))).height,
+            greaterThanOrEqualTo(48),
+          );
+          expect(
+            tester.getRect(find.byKey(const ValueKey('welcome-whole-art'))),
+            viewport,
+          );
+          expect(tester.takeException(), isNull);
+        });
       }
     }
   }
@@ -218,7 +246,10 @@ Future<void> _pump(
       key: _capture,
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
-        theme: AppTheme.light,
+        theme: AppTheme.lightFor(
+          PaletteVariant.dancheong,
+          locale: Locale(language),
+        ),
         locale: Locale(language),
         localizationsDelegates: AppL10n.localizationsDelegates,
         supportedLocales: AppL10n.supportedLocales,

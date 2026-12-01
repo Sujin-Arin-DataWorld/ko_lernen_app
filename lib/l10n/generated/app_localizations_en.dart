@@ -10,6 +10,196 @@ class AppL10nEn extends AppL10n {
   AppL10nEn([String locale = 'en']) : super(locale);
 
   @override
+  String get spielprofilAllowLookup => 'Let people find me by my phone number';
+
+  @override
+  String get spielprofilLookupDescription =>
+      'People who have saved your number can find you when they sync their contacts.';
+
+  @override
+  String get spielprofilNoContactMatches => 'No matching contacts found.';
+
+  @override
+  String get spielprofilContactsUnavailable =>
+      'Contact discovery is currently unavailable.';
+
+  @override
+  String get spielprofilRetryContacts => 'Try again';
+
+  @override
+  String get spielprofilFacebookUnavailable =>
+      'Facebook sign-in is currently unavailable. Choose another sign-in method or continue as a guest.';
+
+  @override
+  String get spielprofilTitleSelect => 'Who would you like to be?';
+
+  @override
+  String get spielprofilBodySelect =>
+      'Choose a character that feels right for you.';
+
+  @override
+  String get spielprofilMore => 'Discover more';
+
+  @override
+  String get spielprofilFirstChoice => 'Back to the first selection';
+
+  @override
+  String get spielprofilChoose => 'That\'s me';
+
+  @override
+  String get spielprofilAlready => 'Already have an account?';
+
+  @override
+  String get spielprofilLogin => 'Sign in';
+
+  @override
+  String get spielprofilTitleProfile => 'What should we call you?';
+
+  @override
+  String get spielprofilName => 'Your game name';
+
+  @override
+  String get spielprofilAge => 'Your age';
+
+  @override
+  String get spielprofilYears => 'years';
+
+  @override
+  String get spielprofilLegalIntro =>
+      'By registering with Hangul Sori, you agree to the';
+
+  @override
+  String get spielprofilTerms => 'Terms of Use';
+
+  @override
+  String get spielprofilLegalAnd => 'and the';
+
+  @override
+  String get spielprofilPrivacy => 'Privacy Policy';
+
+  @override
+  String get spielprofilLegalEnd => '.';
+
+  @override
+  String get spielprofilNext => 'Continue';
+
+  @override
+  String get spielprofilTitleAccount => 'How would you like to start?';
+
+  @override
+  String get spielprofilBodyAccount =>
+      'With an account, you can keep learning across devices.';
+
+  @override
+  String get spielprofilGoogle => 'Register with Google';
+
+  @override
+  String get spielprofilFacebook => 'Register with Facebook';
+
+  @override
+  String get spielprofilApple => 'Register with Apple';
+
+  @override
+  String get spielprofilGuest => 'Continue as a guest';
+
+  @override
+  String get spielprofilTitleContacts => 'Learn Korean together';
+
+  @override
+  String get spielprofilBodyContacts =>
+      'Find friends in your contacts who already learn with Hangul Sori.';
+
+  @override
+  String get spielprofilContacts => 'Sync contacts';
+
+  @override
+  String get spielprofilSkipContacts => 'Continue without syncing';
+
+  @override
+  String get spielprofilTitlePhone => 'What\'s your mobile number?';
+
+  @override
+  String get spielprofilBodyPhone =>
+      'We\'ll send you a six-digit code by text message.';
+
+  @override
+  String get spielprofilPhone => 'Mobile number';
+
+  @override
+  String get spielprofilCountry => 'Country calling code';
+
+  @override
+  String get spielprofilSend => 'Request SMS code';
+
+  @override
+  String get spielprofilTitleCode => 'What\'s your code?';
+
+  @override
+  String get spielprofilBodyCode =>
+      'Enter the six digits from the text message.';
+
+  @override
+  String get spielprofilCode => 'SMS code';
+
+  @override
+  String get spielprofilVerify => 'Confirm code';
+
+  @override
+  String get spielprofilResend => 'Resend code';
+
+  @override
+  String get spielprofilChangeNumber => 'Change number';
+
+  @override
+  String get spielprofilBadName => 'Enter your game name.';
+
+  @override
+  String get spielprofilBadAge => 'Enter an age between 1 and 120.';
+
+  @override
+  String get spielprofilBadCountry =>
+      'Enter a valid country calling code, for example +49.';
+
+  @override
+  String get spielprofilBadPhone =>
+      'Check your mobile number and country calling code.';
+
+  @override
+  String get spielprofilBadCode =>
+      'Enter all six digits from the text message.';
+
+  @override
+  String get spielprofilServiceError =>
+      'Something went wrong. Please try again.';
+
+  @override
+  String get spielprofilSmsFailed =>
+      'We couldn\'t send the code. Check your number and try again.';
+
+  @override
+  String get spielprofilCodeFailed =>
+      'We couldn\'t verify the code. Check the digits or request a new code.';
+
+  @override
+  String get spielprofilSmsSent => 'A new code has been requested.';
+
+  @override
+  String get spielprofilSaveError =>
+      'Your profile couldn\'t be saved. Please try again.';
+
+  @override
+  String get spielprofilLoginGoogle => 'Sign in with Google';
+
+  @override
+  String get spielprofilLoginApple => 'Sign in with Apple';
+
+  @override
+  String get spielprofilLoginFacebook => 'Sign in with Facebook';
+
+  @override
+  String get spielprofilCharacter => 'Character';
+
+  @override
   String get hanokTeaserTitle => 'A courtyard awaits you.';
 
   @override
