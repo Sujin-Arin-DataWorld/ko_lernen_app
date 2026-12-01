@@ -44,6 +44,33 @@ Rect _rect(dynamic data) {
 const _green = Color(0xff17372c);
 const _paper = Color(0xfff9e9d4);
 
+/// Optical measurements and faces specific to the commissioned profile pages.
+abstract final class _ProfileBook {
+  // At this width the book's legal links and fields still have separate hits.
+  static const minIllustratedWidth = 350.0;
+  // Below this content width the portrait grid and country/phone row reflow.
+  static const minWideControls = 300.0;
+  static const primaryPlaqueWidth = 308.0;
+  static const guestPlaqueWidth = 264.0;
+  static const referenceWidth = 402.0;
+  static const fieldRadius = 9.0;
+  static const countryFieldRadius = 10.0;
+  static const phoneFocusArtRadius = 22.0;
+  static const codeFocusArtRadius = 19.0;
+  static const inputKeyboardClearance = 84.0;
+  static const heroHeight = 125.0;
+  static const headingToControls = 17.0;
+  static const countryDialogInset = 28.0;
+  static const countryFieldWidth = 290.0;
+  static const semanticsAnchor = 1.0;
+
+  // Manifest lettering and editable text must match their painted counterparts.
+  static const artSerif = 'Georgia';
+  static const artSans = 'Inter';
+  static const fieldFace = 'Manrope';
+  static const codeFace = 'monospace';
+}
+
 extension _SpielprofilLayout on _SpielprofilScreenState {
   String _label(String id) => switch (id) {
     'mehr-entdecken' => t.spielprofilMore,
@@ -101,7 +128,9 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
     final enabled = _enabled(id);
     return Semantics(
       key: ValueKey('spielprofil-$id'),
-      label: label ?? _label(id),
+      label: id == 'anmelden' && visual == null
+          ? '${t.spielprofilAlready} ${label ?? _label(id)}'
+          : label ?? _label(id),
       button: id != 'privacy' && id != 'terms',
       link: id == 'privacy' || id == 'terms',
       enabled: enabled,
@@ -113,7 +142,7 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
           child: InkWell(
             canRequestFocus: enabled,
             onTap: enabled ? () => _act(id) : null,
-            borderRadius: BorderRadius.circular(9),
+            borderRadius: BorderRadius.circular(_ProfileBook.fieldRadius),
             focusColor: const Color(0x697fb9a0),
             child: visual ?? const SizedBox.expand(),
           ),
@@ -206,12 +235,14 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
       style: TextStyle(
         color: _green,
         fontSize: fontSize,
-        fontFamily: painted ? 'Manrope' : null,
+        fontFamily: painted ? _ProfileBook.fieldFace : null,
         fontWeight: painted ? FontWeight.w600 : FontWeight.w500,
       ),
       textAlignVertical: TextAlignVertical.center,
       cursorColor: _green,
-      scrollPadding: const EdgeInsets.only(bottom: 84),
+      scrollPadding: const EdgeInsets.only(
+        bottom: _ProfileBook.inputKeyboardClearance,
+      ),
       decoration: InputDecoration(
         label: painted ? null : Text(label),
         hintText: painted
@@ -227,8 +258,8 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
         contentPadding:
             paintedPadding ??
             EdgeInsets.symmetric(
-              horizontal: painted ? 7 : 12,
-              vertical: painted ? 0 : 12,
+              horizontal: painted ? Spacing.tight : Spacing.md,
+              vertical: painted ? 0 : Spacing.md,
             ),
         suffixText: age && !painted ? t.spielprofilYears : null,
       ),
@@ -257,7 +288,9 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
         MediaQuery.textScalerOf(context).scale(16) <= 16.5;
     return LayoutBuilder(
       builder: (context, constraints) {
-        if (page == null || !normalGerman || constraints.maxWidth < 350) {
+        if (page == null ||
+            !normalGerman ||
+            constraints.maxWidth < _ProfileBook.minIllustratedWidth) {
           return _accessible(page);
         }
         final fullHeight = MediaQuery.sizeOf(context).height;
@@ -337,7 +370,7 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
             );
           }
           if (type == 'action' || type == 'plaque') {
-            final factor = 402 / page.size.width;
+            final factor = _ProfileBook.referenceWidth / page.size.width;
             draw.add(
               placed(
                 box,
@@ -400,12 +433,13 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
                 final style = TextStyle(
                   color: _color(layer['color']),
                   fontWeight: bold ? FontWeight.bold : FontWeight.normal,
-                  fontFamily: layer['fontFamily'] == 'Georgia'
-                      ? 'Georgia'
-                      : 'Inter',
-                  fontFamilyFallback: layer['fontFamily'] == 'Georgia'
-                      ? const ['serif', 'Belgrano']
-                      : const ['Manrope', 'sans-serif'],
+                  fontFamily: layer['fontFamily'] == _ProfileBook.artSerif
+                      ? _ProfileBook.artSerif
+                      : _ProfileBook.artSans,
+                  fontFamilyFallback:
+                      layer['fontFamily'] == _ProfileBook.artSerif
+                      ? ['serif', SoriLocaleFonts.german.heading]
+                      : const [_ProfileBook.fieldFace, 'sans-serif'],
                   fontSize:
                       ((layer['fontSize'] as num?)?.toDouble() ?? 34) * scale,
                   height: 1,
@@ -478,7 +512,9 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
                         ? DecoratedBox(
                             decoration: BoxDecoration(
                               border: Border.all(color: _green, width: 2),
-                              borderRadius: BorderRadius.circular(22 * scale),
+                              borderRadius: BorderRadius.circular(
+                                _ProfileBook.phoneFocusArtRadius * scale,
+                              ),
                             ),
                           )
                         : const SizedBox.shrink(),
@@ -497,11 +533,13 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
                             _prefix == (layer['defaultPrefix'] ?? '+49')
                         ? null
                         : Padding(
-                            padding: EdgeInsets.all(4 * scale),
+                            padding: EdgeInsets.all(Spacing.xs * scale),
                             child: DecoratedBox(
                               decoration: BoxDecoration(
                                 color: const Color(0xfffcecd5),
-                                borderRadius: BorderRadius.circular(7),
+                                borderRadius: BorderRadius.circular(
+                                  SoriRadius.tight,
+                                ),
                               ),
                               child: Row(
                                 mainAxisAlignment: MainAxisAlignment.center,
@@ -560,7 +598,9 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
                   box,
                   DecoratedBox(
                     decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(9),
+                      borderRadius: BorderRadius.circular(
+                        _ProfileBook.fieldRadius,
+                      ),
                       border: invalid
                           ? Border.all(
                               color: const Color(0xff9a3426),
@@ -580,8 +620,8 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
                     painted: true,
                     size: (layer['fontSize'] as num).toDouble() * scale,
                     paintedPadding: EdgeInsets.only(
-                      left: 18 * scale + 7,
-                      right: age ? 145 * scale : 12,
+                      left: Spacing.comfortable * scale + Spacing.tight,
+                      right: age ? 145 * scale : Spacing.md,
                       top: (box.top - hit.top) * scale,
                       bottom: (hit.bottom - box.bottom) * scale,
                     ),
@@ -602,7 +642,9 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
               child: Semantics(
                 header: true,
                 label: body.isEmpty ? title : '$title. $body',
-                child: const SizedBox(width: 1, height: 1),
+                child: const SizedBox.square(
+                  dimension: _ProfileBook.semanticsAnchor,
+                ),
               ),
             ),
           );
@@ -663,7 +705,7 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
     decoration: BoxDecoration(
       color: const Color(0xfffcecd5),
       border: Border.all(color: const Color(0xff536758), width: 1.3),
-      borderRadius: BorderRadius.circular(9),
+      borderRadius: BorderRadius.circular(_ProfileBook.fieldRadius),
     ),
   );
 
@@ -693,7 +735,9 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
                       child: ExcludeSemantics(
                         child: DecoratedBox(
                           decoration: BoxDecoration(
-                            borderRadius: BorderRadius.circular(19 * scale),
+                            borderRadius: BorderRadius.circular(
+                              _ProfileBook.codeFocusArtRadius * scale,
+                            ),
                             border: i == active
                                 ? Border.all(color: _green, width: 2)
                                 : null,
@@ -753,7 +797,7 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
                   ],
                   style: TextStyle(
                     color: Colors.transparent,
-                    fontFamily: 'monospace',
+                    fontFamily: _ProfileBook.codeFace,
                     fontSize: 43 * scale,
                     letterSpacing: (cells[1].left - cells[0].left - 26) * scale,
                   ),
@@ -819,11 +863,16 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
             fit: StackFit.expand,
             children: [
               Padding(
-                padding: const EdgeInsets.fromLTRB(2, 5, 3, 2),
+                padding: const EdgeInsets.fromLTRB(
+                  Spacing.hairline,
+                  Spacing.dense,
+                  Spacing.micro,
+                  Spacing.hairline,
+                ),
                 child: DecoratedBox(
                   decoration: BoxDecoration(
                     color: const Color(0xffffebcc),
-                    borderRadius: BorderRadius.circular(12),
+                    borderRadius: SoriRadius.brSm,
                     border: Border.all(color: const Color(0xff9d793f)),
                   ),
                   child: asset is String
@@ -910,13 +959,25 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
           .where((layer) => layer['id'] == id)
           .firstOrNull;
       final designWidth = layer == null || page == null
-          ? (id == 'als-gast-weiterlernen' ? 264.0 : 308.0)
-          : _rect(layer['bounds']).width * 402 / page.size.width;
+          ? (id == 'als-gast-weiterlernen'
+                ? _ProfileBook.guestPlaqueWidth
+                : _ProfileBook.primaryPlaqueWidth)
+          : _rect(layer['bounds']).width *
+                _ProfileBook.referenceWidth /
+                page.size.width;
       final gap = switch (id) {
-        'als-gast-weiterlernen' => 24.0,
-        'ohne-synchronisierung-weiter' || 'code-erneut-senden' => 16.0,
-        _ => 8.0,
+        'als-gast-weiterlernen' => Spacing.xl,
+        'ohne-synchronisierung-weiter' || 'code-erneut-senden' => Spacing.lg,
+        _ => Spacing.sm,
       };
+      if (id == 'anmelden') {
+        content.add(
+          Padding(
+            padding: const EdgeInsets.only(top: SoriGaps.cardGap),
+            child: Text(t.spielprofilAlready, textAlign: TextAlign.center),
+          ),
+        );
+      }
       content.add(
         Padding(
           padding: EdgeInsets.only(top: gap),
@@ -942,9 +1003,9 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
         content.add(
           LayoutBuilder(
             builder: (context, constraints) {
-              const gap = 8.0;
+              const gap = Spacing.sm;
               final columns =
-                  constraints.maxWidth < 300 ||
+                  constraints.maxWidth < _ProfileBook.minWideControls ||
                       MediaQuery.textScalerOf(context).scale(16) >= 24
                   ? 2
                   : 3;
@@ -969,9 +1030,9 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
       case SpielprofilStep.profile:
         content.addAll([
           _field('name'),
-          const SizedBox(height: 12),
+          const SizedBox(height: Spacing.md),
           _field('age'),
-          const SizedBox(height: 10),
+          const SizedBox(height: Spacing.control),
           _legalText(),
         ]);
         labels.add('weiter');
@@ -1000,30 +1061,20 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
             LayoutBuilder(
               builder: (context, bounds) {
                 final stacked =
-                    bounds.maxWidth < 300 ||
+                    bounds.maxWidth < _ProfileBook.minWideControls ||
                     MediaQuery.textScalerOf(context).scale(16) >= 24;
                 final country = Tooltip(
                   message: '${t.spielprofilCountry} $_prefix',
-                  child: OutlinedButton(
+                  child: SoriButton.outlined(
                     key: const ValueKey('spielprofil-country'),
-                    style: OutlinedButton.styleFrom(
-                      foregroundColor: _green,
-                      minimumSize: const Size(64, 48),
-                    ),
-                    onPressed: _busy ? null : () => _act('country'),
-                    child: Row(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        if (stacked)
-                          Flexible(
-                            child: Text('${t.spielprofilCountry}  $_prefix'),
-                          )
-                        else
-                          Text(_prefix),
-                        const SizedBox(width: 4),
-                        const Icon(Icons.expand_more, size: 20),
-                      ],
-                    ),
+                    label: stacked
+                        ? '${t.spielprofilCountry}  $_prefix'
+                        : _prefix,
+                    semanticLabel: '${t.spielprofilCountry} $_prefix',
+                    trailingIcon: Icons.expand_more,
+                    size: SoriButtonSize.sm,
+                    accent: _green,
+                    onTap: _busy ? null : () => _act('country'),
                   ),
                 );
                 if (stacked) {
@@ -1031,7 +1082,7 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
                       country,
-                      const SizedBox(height: 8),
+                      const SizedBox(height: Spacing.sm),
                       _field('phone'),
                     ],
                   );
@@ -1039,7 +1090,7 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
                 return Row(
                   children: [
                     country,
-                    const SizedBox(width: 8),
+                    const SizedBox(width: Spacing.sm),
                     Expanded(child: _field('phone')),
                   ],
                 );
@@ -1057,7 +1108,12 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
     return ColoredBox(
       color: _paper,
       child: SingleChildScrollView(
-        padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
+        padding: const EdgeInsets.fromLTRB(
+          Spacing.content,
+          Spacing.sm,
+          Spacing.content,
+          Spacing.xl,
+        ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
@@ -1072,7 +1128,7 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
             ),
             if (picture != null)
               SizedBox(
-                height: 125,
+                height: _ProfileBook.heroHeight,
                 child: Image.asset(
                   picture['asset'] as String,
                   fit: BoxFit.contain,
@@ -1084,8 +1140,8 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
               child: Text(
                 title,
                 textAlign: headingAlignment,
-                style: const TextStyle(
-                  fontFamily: 'Belgrano',
+                style: TextStyle(
+                  fontFamily: SoriLocaleFonts.german.heading,
                   fontSize: 29,
                   height: 1.2,
                   fontWeight: FontWeight.w600,
@@ -1095,14 +1151,14 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
             ),
             if (body.isNotEmpty)
               Padding(
-                padding: const EdgeInsets.only(top: 7),
+                padding: const EdgeInsets.only(top: Spacing.tight),
                 child: Text(
                   body,
                   textAlign: headingAlignment,
                   style: const TextStyle(fontSize: 16, color: _green),
                 ),
               ),
-            const SizedBox(height: 17),
+            const SizedBox(height: _ProfileBook.headingToControls),
             ...content,
           ],
         ),
@@ -1124,12 +1180,16 @@ extension _SpielprofilLayout on _SpielprofilScreenState {
           enabled: !_busy,
           onTap: _busy ? null : () => _act(id),
           child: ExcludeSemantics(
-            child: TextButton(
+            child: SoriTextAction(
               key: ValueKey('spielprofil-$id'),
+              label: _label(id),
               onPressed: _busy ? null : () => _act(id),
               style: TextButton.styleFrom(
                 foregroundColor: _green,
-                padding: const EdgeInsets.symmetric(horizontal: 2, vertical: 6),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: Spacing.hairline,
+                  vertical: Spacing.compact,
+                ),
                 alignment: AlignmentDirectional.centerStart,
                 minimumSize: const Size(0, kMinInteractiveDimension),
               ),

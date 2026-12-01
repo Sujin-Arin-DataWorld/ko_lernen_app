@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import 'cta_image_catalog.dart';
 import 'intro_tokens.dart';
+import 'tokens.dart';
 
 enum CtaMetal { bronze, gold }
 
@@ -64,7 +65,10 @@ class SoriCtaFace extends StatelessWidget {
         fontWeight: FontWeight.w600,
         height: 1.12,
       );
-      const padding = EdgeInsets.symmetric(horizontal: 10, vertical: 4);
+      const padding = EdgeInsets.symmetric(
+        horizontal: Spacing.control,
+        vertical: Spacing.xs,
+      );
       final width = math.max(1.0, bounds.maxWidth - padding.horizontal - 2);
       var height = minHeight;
       for (final value in [label, ...stableLabels]) {
@@ -84,7 +88,7 @@ class SoriCtaFace extends StatelessWidget {
         decoration: BoxDecoration(
           color: theme.colorScheme.surface,
           border: Border.all(color: theme.colorScheme.outline),
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: BorderRadius.circular(IntroGeometry.card),
         ),
         child: Text(label, style: style, textAlign: TextAlign.center),
       );

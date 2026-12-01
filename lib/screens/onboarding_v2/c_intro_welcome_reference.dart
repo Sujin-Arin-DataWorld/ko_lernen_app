@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 
 import '../../l10n/generated/app_localizations.dart';
+import '../../widgets/sori/tokens.dart';
+import '../../widgets/sori/window_class.dart';
 import 'intro_action.dart';
 import '../../widgets/sori/type_scale.dart';
 import '../../widgets/sori/intro_tokens.dart';
@@ -56,7 +58,7 @@ class CIntroWelcomeReference extends StatelessWidget {
         SafeArea(
           child: Center(
             child: ConstrainedBox(
-              constraints: const BoxConstraints(maxWidth: 600),
+              constraints: const BoxConstraints(maxWidth: SoriMaxWidth.form),
               child: SoriViewportTypeScale(
                 child: LayoutBuilder(
                   builder: (context, bounds) {
@@ -64,7 +66,8 @@ class CIntroWelcomeReference extends StatelessWidget {
                     final accessibility = !IntroLayout.usesReferenceText(
                       context,
                     );
-                    final narrow = bounds.maxWidth < 360;
+                    final narrow =
+                        bounds.maxWidth < SoriBreakpoints.narrowPhone;
                     final titleScale = compact ? .9 : 1.0;
                     final top = Column(
                       mainAxisSize: MainAxisSize.min,
@@ -144,7 +147,8 @@ class CIntroWelcomeReference extends StatelessWidget {
                                           const SizedBox(height: 24),
                                           ConstrainedBox(
                                             constraints: const BoxConstraints(
-                                              maxWidth: 380,
+                                              maxWidth: SoriAdaptiveWidth
+                                                  .onboardingCompactBody,
                                             ),
                                             child: actions,
                                           ),
@@ -159,7 +163,8 @@ class CIntroWelcomeReference extends StatelessWidget {
                                 const Spacer(),
                                 ConstrainedBox(
                                   constraints: const BoxConstraints(
-                                    maxWidth: 380,
+                                    maxWidth:
+                                        SoriAdaptiveWidth.onboardingCompactBody,
                                   ),
                                   child: actions,
                                 ),

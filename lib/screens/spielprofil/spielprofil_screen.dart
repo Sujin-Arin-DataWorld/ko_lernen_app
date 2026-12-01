@@ -14,10 +14,13 @@ import '../../services/account/account_ui_operations.dart';
 import '../../services/local_data_lifetime.dart';
 import '../../services/spielprofil_gateway.dart';
 import '../../widgets/sori/account_operation_ui.dart';
+import '../../widgets/sori/button.dart';
 import '../../widgets/sori/cta_plaque.dart';
 import '../../widgets/sori/dialog.dart';
 import '../../widgets/sori/external_link.dart';
 import '../../widgets/sori/sheet.dart';
+import '../../widgets/sori/toast.dart';
+import '../../widgets/sori/tokens.dart';
 
 part 'spielprofil_layout.dart';
 part 'spielprofil_pickers.dart';
@@ -342,8 +345,7 @@ class _SpielprofilScreenState extends State<SpielprofilScreen> {
       unawaited(_onAutomaticVerification(challenge, automatic));
     }
     if (resend && mounted) {
-      ScaffoldMessenger.of(context)
-          .showSnackBar(SnackBar(content: Text(t.spielprofilSmsSent)));
+      soriNotice(context, t.spielprofilSmsSent);
     }
   }
 
@@ -523,7 +525,14 @@ class _SpielprofilScreenState extends State<SpielprofilScreen> {
                 future: _layouts,
                 builder: (context, snapshot) {
                   if (snapshot.connectionState != ConnectionState.done) {
-                    return const Center(child: CircularProgressIndicator());
+                    return Center(
+                      child: Semantics(
+                        label: t.speechIndicatorResolving,
+                        child: const SoriLoadingIndicator(
+                          color: SoriColors.gold,
+                        ),
+                      ),
+                    );
                   }
                   final page = _visiblePage(snapshot.data);
                   return _layout(page);

@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
 
 import '../../l10n/generated/app_localizations.dart';
+import '../../widgets/sori/button.dart';
+import '../../widgets/sori/cta_plaque.dart';
 import '../../widgets/sori/intro_motion.dart';
 import '../../widgets/sori/intro_tokens.dart';
-import '../../widgets/sori/cta_plaque.dart';
+import '../../widgets/sori/tokens.dart';
 
 /// Centers a single action. Larger native labels can use the full reading width.
 class IntroActionWidth extends StatelessWidget {
@@ -82,13 +84,10 @@ class IntroAction extends StatelessWidget {
                 ),
                 if (busy)
                   const Positioned(
-                    right: 18,
+                    right: Spacing.comfortable,
                     child: SizedBox.square(
                       dimension: 18,
-                      child: CircularProgressIndicator(
-                        strokeWidth: 2,
-                        color: Color(0xffdee8ca),
-                      ),
+                      child: SoriLoadingIndicator(color: Color(0xffdee8ca)),
                     ),
                   ),
               ],

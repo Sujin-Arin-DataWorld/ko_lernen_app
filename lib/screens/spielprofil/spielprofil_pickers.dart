@@ -12,9 +12,11 @@ Future<String?> _showSpielprofilLogin(BuildContext context) {
     context: context,
     presentation: const SoriSheetPresentation(
       backgroundColor: _paper,
-      constraints: BoxConstraints(maxWidth: 480),
+      constraints: BoxConstraints(maxWidth: SoriBreakpoints.content),
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
+        borderRadius: BorderRadius.vertical(
+          top: Radius.circular(SoriRadius.xl),
+        ),
         side: BorderSide(color: Color(0xff9b865e)),
       ),
     ),
@@ -23,13 +25,20 @@ Future<String?> _showSpielprofilLogin(BuildContext context) {
       return SafeArea(
         top: false,
         child: SingleChildScrollView(
-          padding: const EdgeInsets.fromLTRB(20, 12, 20, 16),
+          padding: const EdgeInsets.fromLTRB(
+            Spacing.content,
+            Spacing.md,
+            Spacing.content,
+            Spacing.lg,
+          ),
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
               ConstrainedBox(
                 constraints: BoxConstraints(
-                  maxWidth: enlarged ? double.infinity : 308,
+                  maxWidth: enlarged
+                      ? double.infinity
+                      : _ProfileBook.primaryPlaqueWidth,
                 ),
                 child: Row(
                   children: [
@@ -38,9 +47,9 @@ Future<String?> _showSpielprofilLogin(BuildContext context) {
                         header: true,
                         child: Text(
                           t.spielprofilLogin,
-                          style: const TextStyle(
+                          style: TextStyle(
                             color: _green,
-                            fontFamily: 'Belgrano',
+                            fontFamily: SoriLocaleFonts.german.heading,
                             fontSize: 24,
                             height: 1.2,
                           ),
@@ -52,8 +61,8 @@ Future<String?> _showSpielprofilLogin(BuildContext context) {
                       tooltip: MaterialLocalizations.of(context)
                           .closeButtonTooltip,
                       constraints: const BoxConstraints.tightFor(
-                        width: 48,
-                        height: 48,
+                        width: kMinInteractiveDimension,
+                        height: kMinInteractiveDimension,
                       ),
                       color: _green,
                       icon: const Icon(Icons.close),
@@ -63,14 +72,17 @@ Future<String?> _showSpielprofilLogin(BuildContext context) {
                 ),
               ),
               for (final (provider, label) in providers) ...[
-                const SizedBox(height: 8),
+                const SizedBox(height: Spacing.sm),
                 ConstrainedBox(
                   constraints: BoxConstraints(
-                    maxWidth: enlarged ? double.infinity : 308,
+                    maxWidth: enlarged
+                        ? double.infinity
+                        : _ProfileBook.primaryPlaqueWidth,
                     minHeight: kMinInteractiveDimension,
                   ),
-                  child: TextButton(
+                  child: SoriTextAction(
                     key: ValueKey('spielprofil-login-$provider'),
+                    label: label,
                     style: TextButton.styleFrom(
                       padding: EdgeInsets.zero,
                       foregroundColor: _green,
@@ -99,7 +111,7 @@ Future<String?> _showSpielprofilCountry(BuildContext context, String prefix) {
   var input = prefix;
   final valid = RegExp(r'^\+?[1-9]\d{0,2}$');
   final fieldBorder = OutlineInputBorder(
-    borderRadius: BorderRadius.circular(10),
+    borderRadius: BorderRadius.circular(_ProfileBook.countryFieldRadius),
     borderSide: const BorderSide(color: Color(0xff647667)),
   );
   return showSoriDialog<String>(
@@ -113,10 +125,16 @@ Future<String?> _showSpielprofilCountry(BuildContext context, String prefix) {
 
       return SoriDialog(
         backgroundColor: _paper,
-        insetPadding: const EdgeInsets.symmetric(horizontal: 28, vertical: 24),
+        insetPadding: const EdgeInsets.symmetric(
+          horizontal: _ProfileBook.countryDialogInset,
+          vertical: Spacing.xl,
+        ),
         title: Text(
           t.spielprofilCountry,
-          style: const TextStyle(color: _green, fontFamily: 'Belgrano'),
+          style: TextStyle(
+            color: _green,
+            fontFamily: SoriLocaleFonts.german.heading,
+          ),
         ),
         content: Form(
           key: form,
@@ -127,7 +145,7 @@ Future<String?> _showSpielprofilCountry(BuildContext context, String prefix) {
               selectionHandleColor: _green,
             ),
             child: SizedBox(
-              width: 290,
+              width: _ProfileBook.countryFieldWidth,
               child: Semantics(
                 label: t.spielprofilCountry,
                 child: TextFormField(
@@ -174,22 +192,22 @@ Future<String?> _showSpielprofilCountry(BuildContext context, String prefix) {
           ),
         ),
         actions: [
-          TextButton(
+          SoriTextAction(
+            label: t.btnCancel,
             style: TextButton.styleFrom(
               foregroundColor: _green,
               minimumSize: const Size(64, 48),
             ),
             onPressed: () => Navigator.pop(context),
-            child: Text(t.btnCancel),
           ),
-          FilledButton(
-            style: FilledButton.styleFrom(
-              backgroundColor: _green,
-              foregroundColor: const Color(0xfffff5e8),
-              minimumSize: const Size(80, 48),
+          ConstrainedBox(
+            constraints: const BoxConstraints(minWidth: 80),
+            child: SoriButton.filled(
+              label: t.spielprofilNext,
+              onTap: submit,
+              accent: _green,
+              size: SoriButtonSize.sm,
             ),
-            onPressed: submit,
-            child: Text(t.spielprofilNext),
           ),
         ],
       );
