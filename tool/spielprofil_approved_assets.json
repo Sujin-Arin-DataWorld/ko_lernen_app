@@ -1,0 +1,544 @@
+{
+  "scope": "Approved Einleitung and Spielprofil additions, 2026-12-01",
+  "layout": "assets/spielprofil/layout.json",
+  "inheritedEinleitungArtwork": "tool/einleitung_generated_assets.json",
+  "ctaCatalog": "lib/widgets/sori/cta_image_catalog.dart",
+  "assets": {
+    "assets/spielprofil/01-3efa53.webp": {
+      "sha256": "9f37f55846109e59d90bd9ebe37b6de2b88e4aca261ced698c04dc3be81a5adc",
+      "source": "design_assets/spielprofil/source/characters/account/01.png",
+      "sourceSha256": "c32c1d378e30eb7a6d62ca4056de1491c25af5d767fb8b8f6a81952088b5d383"
+    },
+    "assets/spielprofil/01-4aaca4.webp": {
+      "sha256": "7c5b732ac83c95da5c02397c012f59e54a3bb6aeb79754576c52af60752d82aa",
+      "source": "design_assets/spielprofil/source/characters/profile/01.png",
+      "sourceSha256": "bc7137ccc2e06ee955f2b3611908037e49a2fe2b757ddcce852084ed27032ce4"
+    },
+    "assets/spielprofil/01.webp": {
+      "sha256": "3c83c4833afc4033466a13c00b908947f1e5c17b2eeedec5d963a9236e72cbe9",
+      "source": "design_assets/spielprofil/source/characters/tile/01.png",
+      "sourceSha256": "f0573814c7ca4ec612ecb38c5fe61b73d6e7fd6051810b36aad8efd63451aa4d"
+    },
+    "assets/spielprofil/02-a091a8.webp": {
+      "sha256": "b76c31ea68d7f5588e4d4c46e95d2bfeaa070d5e94ffeecc85feb75f1c58c5e7",
+      "source": "design_assets/spielprofil/source/characters/account/02.png",
+      "sourceSha256": "a273342be0cfe78872341d87f84958910d568dcffb1b695b2824d69929617d37"
+    },
+    "assets/spielprofil/02-a6bfb1.webp": {
+      "sha256": "db4add09804e90d9c788fdb19b2d758cba87350c39a1aa714143645593cd33cf",
+      "source": "design_assets/spielprofil/source/characters/profile/02.png",
+      "sourceSha256": "19371cb50aa423e6fa7dc5b5a0145719ca36a8ac46bb0cc37c352dbe4cb064a4"
+    },
+    "assets/spielprofil/02-profil.webp": {
+      "sha256": "0ceb66488f0f2eb5c2886c79c33079c77ee77056ac0aca20e3ff5153844e25f1",
+      "source": "design_assets/spielprofil/source/sources/clean/02-profil.png",
+      "sourceSha256": "37b56caa52d37cc937613be043f3de7421f3b9785dc53af6ee07cf4755a129fa"
+    },
+    "assets/spielprofil/02.webp": {
+      "sha256": "388b9beb0633828bd53d65cfa67d77f9814aba7a76fbfbcc1bf0b341a88459cb",
+      "source": "design_assets/spielprofil/source/characters/tile/02.png",
+      "sourceSha256": "1ab6ab6f189ed80111f1d13d04e7cec15190c971f020d72e586e131ac7add540"
+    },
+    "assets/spielprofil/03-7505f5.webp": {
+      "sha256": "cdd45c8a380f3b9a213db12cc0721ac7447b11ef6a3fc8eb5bff3c268f619f41",
+      "source": "design_assets/spielprofil/source/characters/account/03.png",
+      "sourceSha256": "342a8e12db221ccc19290aa5ad5b34dca53378350c11a49653231d9df152ba02"
+    },
+    "assets/spielprofil/03-c68713.webp": {
+      "sha256": "4c5ec01fc7792736c8dac148395a9ef54205b824f890f5616d7400db320ac75e",
+      "source": "design_assets/spielprofil/source/characters/profile/03.png",
+      "sourceSha256": "5ac17b7f66adc70514b1d98c38cee27116cad3ae2489791a0363b091d1bd7cac"
+    },
+    "assets/spielprofil/03-konto.webp": {
+      "sha256": "c9dea6c1eedf8d40e29c6193d7d0dfef4d1be71ca7371b4d078b2dc7df6bdfa8",
+      "source": "design_assets/spielprofil/source/sources/clean/03-konto.png",
+      "sourceSha256": "16cf9d92058b24cc625bdaadc155975749901b3ca23df7f82fe0d37e865976cd"
+    },
+    "assets/spielprofil/03.webp": {
+      "sha256": "ac4a89c09a2342e41ff240432513c27e44d90b9375c317264f367dae7681bedc",
+      "source": "design_assets/spielprofil/source/characters/tile/03.png",
+      "sourceSha256": "e9ddb1526af3ad6866ba82fae6b9562562d83e2330c0dc39c8c67a0b0f266a62"
+    },
+    "assets/spielprofil/04-66c5cb.webp": {
+      "sha256": "f8396822ae3e3c9bc59edaedac39e42e274820b226743ec70a8a01229f7d13df",
+      "source": "design_assets/spielprofil/source/characters/profile/04.png",
+      "sourceSha256": "ade2c2394b2804e532ae2e3489992fb0ac6ef1516559909e52b9dd0b0406c34e"
+    },
+    "assets/spielprofil/04-d433cd.webp": {
+      "sha256": "58f34f426109cb11aeb9bd1f99e4b2d6015198f311464f9423cf7c282ae271a7",
+      "source": "design_assets/spielprofil/source/characters/account/04.png",
+      "sourceSha256": "d5dd2d0bf8180966a6080886c12145173f8fb59f3817849d3b94dc0c69451424"
+    },
+    "assets/spielprofil/04-freunde-back.webp": {
+      "sha256": "b3293d3926ca0f8ca6ded30b46030dcaa5bdb3fef7f825af6c575b68435c93b2",
+      "source": "design_assets/spielprofil/source/assets/type/04-freunde-back.png",
+      "sourceSha256": "7cb4e3cb9a84c491de92a57c71372c2e70a02c5449e793ba93f4cdce9af68a10"
+    },
+    "assets/spielprofil/04-freunde-body.webp": {
+      "sha256": "d49ceac1e564e26b8e8cb1b37513e76040c69a89945aae622cc7b0e8689d0c7d",
+      "source": "design_assets/spielprofil/source/assets/type/04-freunde-body.png",
+      "sourceSha256": "dcd998d663216493c6c594f680370223aa70a3cd9e661f2a23e2ad0d64f7aaa9"
+    },
+    "assets/spielprofil/04-freunde-hero.webp": {
+      "sha256": "e62320c85f1a7d52e8b1694c32e8074d3f68cc35ab12cdbd8cfd30e506245307",
+      "source": "design_assets/spielprofil/source/assets/04-freunde-hero.png",
+      "sourceSha256": "f85125e0bbfc376d28139a8bada86d4fcefd51437df7ff4d20df21c51af95b58"
+    },
+    "assets/spielprofil/04-freunde-title.webp": {
+      "sha256": "cf71d891cd5f16cb4e9d0b2d6713bf49f42d6dc8739cac5cc733a1eed9d40322",
+      "source": "design_assets/spielprofil/source/assets/type/04-freunde-title.png",
+      "sourceSha256": "7929160cc8edba84b861a483f0fc49a75e8b35c392d211734cf6e460950fcd94"
+    },
+    "assets/spielprofil/04.webp": {
+      "sha256": "d88671b06b676b2589d9839f09cfc97064471b422c9cb7024125d57d6f1d6eb4",
+      "source": "design_assets/spielprofil/source/characters/tile/04.png",
+      "sourceSha256": "04795ac7738d47bac684612c5d08a8382dcc088a05c899938e5343531f2c4997"
+    },
+    "assets/spielprofil/05-346d57.webp": {
+      "sha256": "8932afcf7be8bfec02b80ce6ddbdae69678540860c4b25fb9e453824c4a676a8",
+      "source": "design_assets/spielprofil/source/characters/profile/05.png",
+      "sourceSha256": "32af86142a122c9ad692ce2bdfb403cf1f79492b8b15bb58de2f3a02978f2fb9"
+    },
+    "assets/spielprofil/05-c9c912.webp": {
+      "sha256": "8cb171b883a672fb4e50a2a5b6b19f418e43fb28490e8eb0c90c6c9872b1afeb",
+      "source": "design_assets/spielprofil/source/characters/account/05.png",
+      "sourceSha256": "4859711f69f2e9dd2dc4be4008f62280c9388cac80f430895f74747962a83db6"
+    },
+    "assets/spielprofil/05-nummer-back.webp": {
+      "sha256": "b3293d3926ca0f8ca6ded30b46030dcaa5bdb3fef7f825af6c575b68435c93b2",
+      "source": "design_assets/spielprofil/source/assets/type/05-nummer-back.png",
+      "sourceSha256": "7cb4e3cb9a84c491de92a57c71372c2e70a02c5449e793ba93f4cdce9af68a10"
+    },
+    "assets/spielprofil/05-nummer-body.webp": {
+      "sha256": "da2e6f515a453495a271b65701392c6fcd804000c10122761f6a5f5162c34c60",
+      "source": "design_assets/spielprofil/source/assets/type/05-nummer-body.png",
+      "sourceSha256": "f61106c2dc1a9bb236cbe04d5b1311d5661c9d422bdde7b5ce49a52ea454dba9"
+    },
+    "assets/spielprofil/05-nummer-hero.webp": {
+      "sha256": "ddc8161a7b736b976e8e3f8504eac05c159898e25accee7baabedc6391cb400b",
+      "source": "design_assets/spielprofil/source/assets/05-nummer-hero.png",
+      "sourceSha256": "7e2026c2598cdea872840f4eb8afabf2b4daaf55d3025aae6a61f94a8e5ea796"
+    },
+    "assets/spielprofil/05-nummer-label.webp": {
+      "sha256": "814b9420cad5009bc9a2241bc5dd52109a036bbae91035544ebb8415a29c4d43",
+      "source": "design_assets/spielprofil/source/assets/type/05-nummer-label.png",
+      "sourceSha256": "7f0ebc60d61ab8d8ae44a427861f603ca244cd4304230d3e16e040e64f6e6df2"
+    },
+    "assets/spielprofil/05-nummer-phone-input.webp": {
+      "sha256": "b1b3ad98414ea072fd08aea0e29926461a0c65903df1ca5d6844a768f709aea9",
+      "source": "design_assets/spielprofil/source/assets/type/05-nummer-phone-input.png",
+      "sourceSha256": "1b59747712c7e5acbc4302a8037c5e6508e74c131b7c7dc75655dfc862693af2"
+    },
+    "assets/spielprofil/05-nummer-title.webp": {
+      "sha256": "44f63eceb18ef7eeb1770fae2e274d1ceb4ffb91f7ff34d0f5c04ea1fb4dec04",
+      "source": "design_assets/spielprofil/source/assets/type/05-nummer-title.png",
+      "sourceSha256": "bf160b44bac087270007c64754383f1d78c2d1dac8edfa3286971eac34106b82"
+    },
+    "assets/spielprofil/05.webp": {
+      "sha256": "2adb6646dd31b9e4c0d7ba755d2e2786a5ed9829fb8352b3a020af67c077b81d",
+      "source": "design_assets/spielprofil/source/characters/tile/05.png",
+      "sourceSha256": "3623df5e7645197ba135dc69424ab69167d9912f4a3a0cc094f7142a18baba63"
+    },
+    "assets/spielprofil/06-code-back.webp": {
+      "sha256": "b3293d3926ca0f8ca6ded30b46030dcaa5bdb3fef7f825af6c575b68435c93b2",
+      "source": "design_assets/spielprofil/source/assets/type/06-code-back.png",
+      "sourceSha256": "7cb4e3cb9a84c491de92a57c71372c2e70a02c5449e793ba93f4cdce9af68a10"
+    },
+    "assets/spielprofil/06-code-body.webp": {
+      "sha256": "4eda957b9cc1762e903bee7c4ae955689315c9d51b948e6f0c38ce07777c7268",
+      "source": "design_assets/spielprofil/source/assets/type/06-code-body.png",
+      "sourceSha256": "65e31eea8915cc1b53fad85f557abf5fa2eb06412b47ff939fc322f37fc04505"
+    },
+    "assets/spielprofil/06-code-hero.webp": {
+      "sha256": "36f2c58fc53523e645e5db44300ec145aa058f44531434523953258d0ae1f3d9",
+      "source": "design_assets/spielprofil/source/assets/06-code-hero.png",
+      "sourceSha256": "c843c2c1baae55b82bccb33da5b4e39cf263b9582c141f48575d24f8a0e8fd84"
+    },
+    "assets/spielprofil/06-code-label.webp": {
+      "sha256": "d7c1a1da18828d7e0c6b9c7ab5ade404fc5a5f08d867bdb13c65cae0d57335d7",
+      "source": "design_assets/spielprofil/source/assets/type/06-code-label.png",
+      "sourceSha256": "cfc5bed312f27eb356546d476725bcb64f1232bd58cc533150a53d6bacc147f0"
+    },
+    "assets/spielprofil/06-code-sms-input.webp": {
+      "sha256": "0ebf5945c97851f811f8c8a3cc49723d5e44cc09647c9c05a20ba9fbac6ff1fd",
+      "source": "design_assets/spielprofil/source/assets/type/06-code-sms-input.png",
+      "sourceSha256": "d631f3762f108df349b15a717b163f76ed9cc1ab626da61a42734d7bd1ca6649"
+    },
+    "assets/spielprofil/06-code-title.webp": {
+      "sha256": "646e2850024f52c9e76eec6f339c5585211d69a8316dbc9106dd5eb790c6f113",
+      "source": "design_assets/spielprofil/source/assets/type/06-code-title.png",
+      "sourceSha256": "a42916d83a6d596f491be662eb298a7f47844e94e660d7fdcd6312416145b59d"
+    },
+    "assets/spielprofil/06-e266d3.webp": {
+      "sha256": "a74d4ecfe9b9bd0111272fa6e6a3d025f0fcdb28ccfa088b545f73410e8ba694",
+      "source": "design_assets/spielprofil/source/characters/account/06.png",
+      "sourceSha256": "0259c26f59147e2f020b18145af12241928d5bcd094355336b723b54b1340da7"
+    },
+    "assets/spielprofil/06-fc4961.webp": {
+      "sha256": "9871740f828d26e726a2dc8f8baeee8b9da6dc1baeedfa0f289eb1c8db5da4a0",
+      "source": "design_assets/spielprofil/source/characters/profile/06.png",
+      "sourceSha256": "083d7739a3fb073d6b9dfce75c83ee4c6807fe7c35de45ce830701005d3181b7"
+    },
+    "assets/spielprofil/06.webp": {
+      "sha256": "1c6f3b0533c43eca4406526e3ef368a89877a296391a09adf8340d5ec0c2685f",
+      "source": "design_assets/spielprofil/source/characters/tile/06.png",
+      "sourceSha256": "8ea30e28eb6bdbb74a2ddfe2a806d10268d44c99343fca672fdceb4d108c7df7"
+    },
+    "assets/spielprofil/07-0adb9e.webp": {
+      "sha256": "e9b983cbcfc36cad6fb822657e3dad098bab77003192638b22c2180295ec6581",
+      "source": "design_assets/spielprofil/source/characters/profile/07.png",
+      "sourceSha256": "8c73eedcac5713672fc68957ead57589c9b1b2df20a545e00753717857b1211e"
+    },
+    "assets/spielprofil/07-23ca9e.webp": {
+      "sha256": "b8c0871dc2e31e97ce4a46962f062e711c32382f416f961360c75fef35f2f038",
+      "source": "design_assets/spielprofil/source/characters/account/07.png",
+      "sourceSha256": "73071f46138b8bbd227f6d7e88483d1021ea4d5b2e3504d063041b14fb2375c6"
+    },
+    "assets/spielprofil/07.webp": {
+      "sha256": "681ac73439969dadb5c5a7c4b1478b999eac4c327a6f5f1fff778d1d4b099274",
+      "source": "design_assets/spielprofil/source/characters/tile/07.png",
+      "sourceSha256": "d5da2e509ef040b232460a3fe630a8e61735a37d885d9dff02031aa08557aceb"
+    },
+    "assets/spielprofil/08-41a959.webp": {
+      "sha256": "a8ed35bcdf8db203ddfaebb4340a9ab73cdbeba2d201c43caf7438b9ec62a2d3",
+      "source": "design_assets/spielprofil/source/characters/account/08.png",
+      "sourceSha256": "82eb2e1bc01100d827c1719c006ae02b2df45a9d1aeb40337c40f8211a24994f"
+    },
+    "assets/spielprofil/08-63bfa2.webp": {
+      "sha256": "9b61ad4f03ed1fcca6fd5a7fafedeffb28648a6b92ddaa6e08414585534ebce9",
+      "source": "design_assets/spielprofil/source/characters/profile/08.png",
+      "sourceSha256": "0768beecc0c01f852ec3b24339e9c3fa695e8b01119c927fb04741478f01c25f"
+    },
+    "assets/spielprofil/08.webp": {
+      "sha256": "1d39c4715ac69ab66a46e3034f874ed49c78612c537dbad388713370cb8cb1fd",
+      "source": "design_assets/spielprofil/source/characters/tile/08.png",
+      "sourceSha256": "d4cdbc2ae3da7f7d440727658b9af9cfb1b22dc872afbba0308230c8fb02f027"
+    },
+    "assets/spielprofil/09-44bdb0.webp": {
+      "sha256": "677b31d64edfad00772da1c278df393fc1172c61d0189fa388400f1c33e843b6",
+      "source": "design_assets/spielprofil/source/characters/account/09.png",
+      "sourceSha256": "2baeb13e95e3aa161327e48e47aca2a57eb77b49b9cefb0334b86045cccab0fd"
+    },
+    "assets/spielprofil/09-ef91a2.webp": {
+      "sha256": "afdc6a38cb4cc9e22fa2fa7158fc269605ba2380f47af8cd831bdb76f8d215b7",
+      "source": "design_assets/spielprofil/source/characters/profile/09.png",
+      "sourceSha256": "995ba7237d90eb4bb4bdf309b286d321a52d876f499aaa39d8ca4ea579f4d040"
+    },
+    "assets/spielprofil/09.webp": {
+      "sha256": "5522ab861f695f0214428dcb7e2914761a094627ca29c9c346b2fd115df033c5",
+      "source": "design_assets/spielprofil/source/characters/tile/09.png",
+      "sourceSha256": "463d96813ed80a657ef5af1ac2efaf8c533486ce31ae401c113d01e512c906f4"
+    },
+    "assets/spielprofil/10-a7bc56.webp": {
+      "sha256": "38afbb2eb4d938293024f764b7899e2001b810f560891f44a218cd87f7faad4f",
+      "source": "design_assets/spielprofil/source/characters/account/10.png",
+      "sourceSha256": "b189e6aa9053026e6ad635c4b391263f51c6e84816f5e8dfcabbb1b336e95586"
+    },
+    "assets/spielprofil/10-ac4417.webp": {
+      "sha256": "481082ef22757aefbd0e91d16dbc02b977255651d96c434bec5e5de0b31adf00",
+      "source": "design_assets/spielprofil/source/characters/profile/10.png",
+      "sourceSha256": "c03539f410d3ea23078ae48f84736caad6d688478683e9979ee1f0948715a1da"
+    },
+    "assets/spielprofil/10.webp": {
+      "sha256": "48f435fd8b0e412a1426c62186888ffc6abcb7a9a4c6f53ab9e2ed070e7e41ea",
+      "source": "design_assets/spielprofil/source/characters/tile/10.png",
+      "sourceSha256": "0c3a7d4e5ed87db55b4fca4d8a7452cd23fb671b9b9817d89a88702c4191f8b3"
+    },
+    "assets/spielprofil/11-24740b.webp": {
+      "sha256": "27c4b192a306e4a967395d695b2226f024945d1493275059173514eff3855038",
+      "source": "design_assets/spielprofil/source/characters/account/11.png",
+      "sourceSha256": "c6a9b623d96a3a066968fe4339528baa9847107819ff0a2b80b445543915ef74"
+    },
+    "assets/spielprofil/11-d5d9ff.webp": {
+      "sha256": "bfcdec5d2acbd180644ac7c6a0f3352cc9b94b38e8d7e8d6477f878a432cc225",
+      "source": "design_assets/spielprofil/source/characters/profile/11.png",
+      "sourceSha256": "5c3d2deeaa1252bf82abcebc003376defb3c4eae9684acaf4761a1b5eae6fe7d"
+    },
+    "assets/spielprofil/11.webp": {
+      "sha256": "e77edf8728a0b34b18f8165569419035994357bbf822e6b01467aba90a8f25a4",
+      "source": "design_assets/spielprofil/source/characters/tile/11.png",
+      "sourceSha256": "6548bc7341d64e6278e4aae08ee4e534ee87a5b8069ffd9ad8380a72b8881e78"
+    },
+    "assets/spielprofil/12-e5c54d.webp": {
+      "sha256": "6628b232be38c353b3e0704ff4e980ae231ed5fd01090126e9eac898f7f08347",
+      "source": "design_assets/spielprofil/source/characters/profile/12.png",
+      "sourceSha256": "0b78703147a7de7528145fe78fce9c4781715dee228376fda4e281c1b8368d15"
+    },
+    "assets/spielprofil/12-f05ab9.webp": {
+      "sha256": "fa82382f382feccbd931c21a15140891932ed83cc672d2b6f266a8da2e290291",
+      "source": "design_assets/spielprofil/source/characters/account/12.png",
+      "sourceSha256": "ebaedcc2bce443be472031dac47b91c3008da1857e3642bb8006789ea018e72a"
+    },
+    "assets/spielprofil/12.webp": {
+      "sha256": "2c36eebfe3c1ee5799d6bf15814f0936aaaafe791061671ade1be5928c1cd7a9",
+      "source": "design_assets/spielprofil/source/characters/tile/12.png",
+      "sourceSha256": "56473210a57c7c7fcfc7c739eb0155c54a6296cc4860659c92dbe1e69ef504d9"
+    },
+    "assets/spielprofil/character-01.webp": {
+      "sha256": "c8e810d6098b40550164021a6e8b8a990b1d526028037c5798b4477d9100006e",
+      "source": "design_assets/spielprofil/source/characters/01.png",
+      "sourceSha256": "e70fa5a2e57e832a80cec7580fc2bab8f72686f707af3ec4a3c711abcb084b73"
+    },
+    "assets/spielprofil/character-02.webp": {
+      "sha256": "14371b9ed48351e8ca050a523af9b678e2117e31d6fcef1d815b536cebf3b991",
+      "source": "design_assets/spielprofil/source/characters/02.png",
+      "sourceSha256": "487af55317538bc30a6c553eec414fa0fcad9d7904aab2f9fb14c5bd8a19aba6"
+    },
+    "assets/spielprofil/character-03.webp": {
+      "sha256": "ee653de4b873a1f7f92c23e513a5ea449b33aef6c4f0b2964b1eed164ea5488d",
+      "source": "design_assets/spielprofil/source/characters/03.png",
+      "sourceSha256": "0f7caa84e84784bba6ef3d640162f4c9503cfd88a7f628d0c3d880ecba2c7d35"
+    },
+    "assets/spielprofil/character-04.webp": {
+      "sha256": "7e104aa14461313f0506a499c6e7f7ba93144a9e542469400d8f208f8bf06933",
+      "source": "design_assets/spielprofil/source/characters/04.png",
+      "sourceSha256": "a9121a98df31ea3104c2245a8997f48993260ab4ae684587a41b9dff96730ef1"
+    },
+    "assets/spielprofil/character-05.webp": {
+      "sha256": "ada3fa577d858ec5cb2d82419d4d541c1c2a9d0b4be378eb141437d1f5b3c2cf",
+      "source": "design_assets/spielprofil/source/characters/05.png",
+      "sourceSha256": "e591a4582f17eed505e9212f0c46dbe198a2dd0c5afc77fc6ee0395259d33045"
+    },
+    "assets/spielprofil/character-06.webp": {
+      "sha256": "41065d45dbd2202d378af9ef1f82735f10b075ea0487b174c9b59fa37e0fd0c7",
+      "source": "design_assets/spielprofil/source/characters/06.png",
+      "sourceSha256": "ba51aaed4624b61c918ab396de66f353df69be4ae0de953b31592a62fa4db9ef"
+    },
+    "assets/spielprofil/character-07.webp": {
+      "sha256": "02d34741148f8377b5fcde4f2490b8910766a0ceb05107130b0317ff08202b3b",
+      "source": "design_assets/spielprofil/source/characters/07.png",
+      "sourceSha256": "49d445b05acfc93814ec508e712cb346ba0e1e110206d853352ce4c597d6deb9"
+    },
+    "assets/spielprofil/character-08.webp": {
+      "sha256": "64030b6c51c8460b6bf4147f1e473975b722017cfb874c293c9ce8545a87599b",
+      "source": "design_assets/spielprofil/source/characters/08.png",
+      "sourceSha256": "2259b3e7c06144e8238fe55a95d9df723453641dadbb7f90bfe0dc5e89c01e88"
+    },
+    "assets/spielprofil/character-09.webp": {
+      "sha256": "aeb1a16754cbbe7f2d061e7882e15ca987e6ce0836e34cd6e80742271f328644",
+      "source": "design_assets/spielprofil/source/characters/09.png",
+      "sourceSha256": "55a11ee796c0ba86937ef1e5b8cf2e399b672284c577dcbeeb561664b963bffd"
+    },
+    "assets/spielprofil/character-10.webp": {
+      "sha256": "70040081fcb269ca6efdd218d2bd3050a439a347cf6989121dbe4ee068b1ae34",
+      "source": "design_assets/spielprofil/source/characters/10.png",
+      "sourceSha256": "3e8cdecb0b7e4099c714bdf44f9dcc95a09357d32359a4d19af4b099afc800ba"
+    },
+    "assets/spielprofil/character-11.webp": {
+      "sha256": "faf75cce63e4d5cde0e76ae4c7529db6e0ee360c1257de5cc78f568d7ce60b2e",
+      "source": "design_assets/spielprofil/source/characters/11.png",
+      "sourceSha256": "776dea048a452b7fc10e6aab6e328593616704e9ad543ed43a49fb25e1dce46c"
+    },
+    "assets/spielprofil/character-12.webp": {
+      "sha256": "58a5efef6f51a9bac5594b1f26dc64335bf892c31b39888529fcc1cf854d66bf",
+      "source": "design_assets/spielprofil/source/characters/12.png",
+      "sourceSha256": "63c3f687d9d51401013b10236ae247a8af555d3bb6a0d39561888a2295c1ff45"
+    },
+    "assets/spielprofil/character-ground-shadow.webp": {
+      "sha256": "a95da6baf172a00530e51de7a95914466894bde79bce14e06ca3476095e1cc86",
+      "source": "design_assets/spielprofil/source/characters/ground-shadow.png",
+      "sourceSha256": "5adf219f0cf1ed8f2aa78e5deab83f2404d91b8bb6cf4654c1a21c9353dbac13"
+    },
+    "assets/spielprofil/character-selected.webp": {
+      "sha256": "419fdbb88be00b023b844411dedd424e469a9eaaa24d11a67a7d4a7ea28d9850",
+      "source": "design_assets/spielprofil/source/characters/selected.png",
+      "sourceSha256": "806d3cb423de8840c58c602df7c95f174ab4dbdecb6eec69383b60d69284feb8"
+    },
+    "assets/spielprofil/freunde-book-frame.webp": {
+      "sha256": "882e08c142173eb875230c3803e4f84921ef60105cc29bfb8976bb9d269ec0b8",
+      "source": "design_assets/spielprofil/source/assets/freunde-book-frame.png",
+      "sourceSha256": "4151986a31e0129204fb486e0cfba165221ca91324f31d314bdc5c425d8fa2c5"
+    },
+    "assets/spielprofil/select-template.webp": {
+      "sha256": "d34dbb7f49dc1d79bb050a142d9a90d54d02496def0160f21160a1f45d95e82e",
+      "source": "design_assets/spielprofil/source/sources/clean/select-template.png",
+      "sourceSha256": "565b4c908cf1cf451a1f5c50bb9b4745d607ad9a16b31e67199ce8948f8d81c8"
+    },
+    "assets/illustrations/cta_images/als-gast-weiterlernen-en.png": {
+      "sha256": "85a573714d9f646013179b7f9e40ae6ebcb9805047bbf09235c08e7e6f5c7a24"
+    },
+    "assets/illustrations/cta_images/als-gast-weiterlernen.png": {
+      "sha256": "db0d8c0504389b046814bf628cd7aeb81dbe368a99d6140323e568ce5f941654"
+    },
+    "assets/illustrations/cta_images/anhoeren-en.png": {
+      "sha256": "116c126c99185eec48ef551e55e36c3e0206c7506b54428f46a38530d17ac06e"
+    },
+    "assets/illustrations/cta_images/anhoeren.png": {
+      "sha256": "67e381cb29618da4e41228d207050258bb5d87a5b3691d126d075a8f4eb85410"
+    },
+    "assets/illustrations/cta_images/anmelden-compact.png": {
+      "sha256": "875cf6b53cbd005187a6da6f595074f1b59e2587586f20df7495a71dc4a296bc"
+    },
+    "assets/illustrations/cta_images/anmelden-en-compact.png": {
+      "sha256": "8096f4a64551c54681a812deacc53827c7bb41815adc43e366eee779065805df"
+    },
+    "assets/illustrations/cta_images/anmelden-en.png": {
+      "sha256": "69707cf8a4a0bba7e4395a6cd4dff8f963069b03bd66f2d61424eeb9f8756512"
+    },
+    "assets/illustrations/cta_images/anmelden.png": {
+      "sha256": "f78f35af17937bc24b114f2169d616a7a4c011d9d70656d518b48f54f3611d57"
+    },
+    "assets/illustrations/cta_images/apple-login-en.png": {
+      "sha256": "9c61e0628557f7d1813d45a7dbe0fdc62b034eafb0e96d9f41a447665e315114"
+    },
+    "assets/illustrations/cta_images/apple-login.png": {
+      "sha256": "ec45321e4e9feb6a94017ce5ae9153707c2afbca2bd37454fdf52fb25d4d2ed7"
+    },
+    "assets/illustrations/cta_images/auswahl-en.png": {
+      "sha256": "f80df36b9db3dc4a86f73f291731c5ee35cdf4c8c68e8be6fcbbb1579f9a859a"
+    },
+    "assets/illustrations/cta_images/auswahl.png": {
+      "sha256": "ea62f14a0a010a4e63a0a51d7580e646ff9c2cd06b91beba11cd6f1fb547e032"
+    },
+    "assets/illustrations/cta_images/code-bestaetigen-en.png": {
+      "sha256": "99820ed84c6724c9b8d7e4b8559212ca3a7b6efd2d0c76833db240d838a7ea0b"
+    },
+    "assets/illustrations/cta_images/code-bestaetigen.png": {
+      "sha256": "3047875d60cb5fa94750006d71436e4b052b0429ea5f3b1d58cd602f21da9376"
+    },
+    "assets/illustrations/cta_images/code-erneut-senden-en.png": {
+      "sha256": "046251896a9d3d822a558ed87aa566db28151055b0ba93ff1d777dd30d4ec499"
+    },
+    "assets/illustrations/cta_images/code-erneut-senden.png": {
+      "sha256": "e482b323d39e791b43b8db5472a636caa99fda3ab0aede153c31fbb6a238a1c2"
+    },
+    "assets/illustrations/cta_images/das-bin-ich-en.png": {
+      "sha256": "59c2a75eb6f5d0f7606b7140fd1904ff3d874f2085042527cba18e3b4a960b9d"
+    },
+    "assets/illustrations/cta_images/das-bin-ich.png": {
+      "sha256": "0fc94f9b0310b4473da21edf95af3d266c8dea9aad3cc7cc0cc4c0b64414d66d"
+    },
+    "assets/illustrations/cta_images/erneut-versuchen-en.png": {
+      "sha256": "7bdfb2ef1e9071f57710e923a1119c6d8e8c583080de71c9f9de631208fdd640"
+    },
+    "assets/illustrations/cta_images/erneut-versuchen.png": {
+      "sha256": "418dcc7c86bd6adfa5d2b8d9a68213ff0bedaa08539fee0c29d42acf24f35398"
+    },
+    "assets/illustrations/cta_images/facebook-login-en.png": {
+      "sha256": "e968f557df64a425d7271b0df1aba053a9752e9d19a32815f561aaa41ba3299d"
+    },
+    "assets/illustrations/cta_images/facebook-login.png": {
+      "sha256": "0dd2c6153ac7d64e9ec0b101ee13b33029a7854945d6987ed9dfc68d630dd6a3"
+    },
+    "assets/illustrations/cta_images/gold-continue.png": {
+      "sha256": "c53ab4acaea192ed38c37af202c2bb9dd38ef4d30bc75197782660481e09da6a"
+    },
+    "assets/illustrations/cta_images/gold-next.png": {
+      "sha256": "c1bd4b4cd2d754cbf794145b3230620eed1324b622f9efaf6c629c6df41a90ae"
+    },
+    "assets/illustrations/cta_images/google-login-en.png": {
+      "sha256": "485af90a9c9d2897ec6e1a70d6665f2b754a05769d8743be11d96e863af88428"
+    },
+    "assets/illustrations/cta_images/google-login.png": {
+      "sha256": "f11ca771bf60d8ea3346753be6c9c6bbb6f2b61a5649eea3e3b79c7137d733be"
+    },
+    "assets/illustrations/cta_images/joy-en.png": {
+      "sha256": "de7d639df3a20fdd62c144744ad6ca8af052a62fc7862bb46b5ee1e51f994be2"
+    },
+    "assets/illustrations/cta_images/joy.png": {
+      "sha256": "3ab1ff97a42f9ec44fd3c54ff56aa9ce7b40d7cdd1ccb679bb2edece50de4c3c"
+    },
+    "assets/illustrations/cta_images/kontakte-synchronisieren-en.png": {
+      "sha256": "ddb2bd0bebb83f39857391640e650057f95d0be373d25819ad26a17627e06c5c"
+    },
+    "assets/illustrations/cta_images/kontakte-synchronisieren.png": {
+      "sha256": "f6b0cefb4bec4f133a4c078fcda89b2ed4273f35115e5837e2283efcb972c03d"
+    },
+    "assets/illustrations/cta_images/los-gehts-en.png": {
+      "sha256": "6688a2d7fc047b9dc3608d57d8220a5dceac16b14c679b8b2c72bd8ac7c95e5b"
+    },
+    "assets/illustrations/cta_images/los-gehts.png": {
+      "sha256": "ca5263c711564050b6d4827d239f5e642876c6fbaedb7168ea73aa5fc4012abd"
+    },
+    "assets/illustrations/cta_images/mehr-entdecken-en.png": {
+      "sha256": "03b3be03942e2f228e525468f6e4e14219e128862aa607256f1cd91409567ebc"
+    },
+    "assets/illustrations/cta_images/mehr-entdecken.png": {
+      "sha256": "378f259e739163c15ff231f5af3bb9bef6ebedc6f45a83bc7d26be19e72722e1"
+    },
+    "assets/illustrations/cta_images/mit-apple-registrieren-en.png": {
+      "sha256": "12bf2787bcad1586ec2e5b59b804647bb3c238b1910eeb19b562fb6d42f3ff01"
+    },
+    "assets/illustrations/cta_images/mit-apple-registrieren.png": {
+      "sha256": "4a60074b3338385dad27fa51bc9845ae237ffa42919e501d7a2a779adc7570ac"
+    },
+    "assets/illustrations/cta_images/mit-facebook-registrieren-en.png": {
+      "sha256": "7fad5cf361e1de7ef21190b203639a5e6d6859949d1a8e053ea601317b4a9e89"
+    },
+    "assets/illustrations/cta_images/mit-facebook-registrieren.png": {
+      "sha256": "a1f5a3e2398c6a8dc81c95409c0b7b3151c3d83f4eb8a7b0c54670e891c07c42"
+    },
+    "assets/illustrations/cta_images/mit-google-registrieren-en.png": {
+      "sha256": "43a583bd2d7a56eabc53a8599a9b90d235aa02324edbe1b23e8a70daba22fdf7"
+    },
+    "assets/illustrations/cta_images/mit-google-registrieren.png": {
+      "sha256": "ddd811906c1bbfc6ae5b718470aa80435cf167d2646e5b329907bf66266b73c6"
+    },
+    "assets/illustrations/cta_images/niveau-en.png": {
+      "sha256": "2b188fed31ab8a3e67cbc757a8df814517db551a39f30e39b4bcff6c53629aa9"
+    },
+    "assets/illustrations/cta_images/niveau.png": {
+      "sha256": "71fec75323894b563155753e3b4d7aab82d5e220064b015ac824cfb69cc91134"
+    },
+    "assets/illustrations/cta_images/nummer-aendern-en.png": {
+      "sha256": "dad65f000a34d8e78cd799505b95254c05981cc417e7a77f0bc9f62941ff5d3f"
+    },
+    "assets/illustrations/cta_images/nummer-aendern.png": {
+      "sha256": "1407b95a6d955ef0dab5ca82a98463cbf8a4bbeaacdf13a0f03de85a465607cd"
+    },
+    "assets/illustrations/cta_images/ohne-synchronisierung-weiter-en.png": {
+      "sha256": "6eb66c560cc9a1c7a61c604fa65f50272f2875f29a81a75c44564d09b467942b"
+    },
+    "assets/illustrations/cta_images/ohne-synchronisierung-weiter.png": {
+      "sha256": "357d1d7b45535232e5cb37b22f2fcea788084cda1c38ef2c57f64e707db20c4e"
+    },
+    "assets/illustrations/cta_images/schliessen-compact.png": {
+      "sha256": "ad9471cd0ce8cf7abe3daa9c7d03399a7ff909885802d58ec43e60499a88cb8c"
+    },
+    "assets/illustrations/cta_images/schliessen-en-compact.png": {
+      "sha256": "9869f53fa52765a0187e121fe695551bd68fb10d6bfbcbd9e042cb1c78714e12"
+    },
+    "assets/illustrations/cta_images/schliessen-en.png": {
+      "sha256": "438abe6a7c5e1e6bd90a988ad6286255947328f53db2a419a5493138b6e88a4e"
+    },
+    "assets/illustrations/cta_images/schliessen.png": {
+      "sha256": "91aa64432df9f3d2fd7a023990166e4003186665219344e417ec8d3019f40290"
+    },
+    "assets/illustrations/cta_images/sms-code-anfordern-en.png": {
+      "sha256": "46f74f1b54e0df8dcab8d60913c9d60a74ea989b2c9817070cb1a4742b448eb3"
+    },
+    "assets/illustrations/cta_images/sms-code-anfordern.png": {
+      "sha256": "3984281d04f363b6dca2e4f581178acdca9fd83abb29f81772019544bc4c6d79"
+    },
+    "assets/illustrations/cta_images/spaeter-en.png": {
+      "sha256": "0b8c88fa704135fceb5d4558ef60b91b92ea2307aac6b9cf7d9dd89c65dc19fd"
+    },
+    "assets/illustrations/cta_images/spaeter.png": {
+      "sha256": "0a6e990f0dfbe2162b0994584ea700d7588998b544e64f0be25f1d07fbc20bcc"
+    },
+    "assets/illustrations/cta_images/stopp-en.png": {
+      "sha256": "bf58c2f7c357f9ecee306f23d6b7323139ded7600ea93136ac230301343981fb"
+    },
+    "assets/illustrations/cta_images/stopp.png": {
+      "sha256": "e79fc010455683cbd82d31741d4f2988f18283d7467422901a7b401a4fd1b9c6"
+    },
+    "assets/illustrations/cta_images/taego-en.png": {
+      "sha256": "ba971a2f7c06b59a9086a9b0b9132ab43b5bc41dcefb37f661476227b992905a"
+    },
+    "assets/illustrations/cta_images/taego.png": {
+      "sha256": "c2fff66546c327bfa0185084367f130ae0c55546cc6c31fe0fecb5e28f54c62b"
+    },
+    "assets/illustrations/cta_images/zur-ersten-auswahl-en.png": {
+      "sha256": "0139578bdadf23da1dedbfcb4d176c366c3ea6f0781e31a37e510d49c9934180"
+    },
+    "assets/illustrations/cta_images/zur-ersten-auswahl.png": {
+      "sha256": "17aa4805abfab38a9486e02dcc088160103c194aae9a678163f37a9cf012caf2"
+    },
+    "assets/illustrations/cta_masters/bronze.png": {
+      "sha256": "756eae6e4202bc95d263466bb88010076c7cd59a90435bdff3359976caf0103b"
+    },
+    "assets/illustrations/cta_masters/gold-weiter.png": {
+      "sha256": "755d91a087f199d16e37714a71a345dd85c24e955798671718982df47a407398"
+    }
+  }
+}
