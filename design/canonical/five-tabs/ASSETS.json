@@ -1,0 +1,1271 @@
+{
+  "scope": "HangulSori five-tab visual masters",
+  "approvedAt": "2026-12-02",
+  "sourceThread": "01a231f7-0017-7601-abcc-46bdfd7c71eb",
+  "baseGit": "76c55a71e803927755f4952fa4949765d054d727",
+  "curriculumStatus": "deferred_until_updated_Claude_content_is_final",
+  "roles": {
+    "approved-ui": "Directly approved UI or final instrument.",
+    "approved-v6-render-recovered": "Approved Hanok v6 design, recaptured from original components and recorded layout.",
+    "component-of-approved-design": "Art supporting the approved composition.",
+    "content-example-only": "Sample shown in the approved design. Final course assignment deferred.",
+    "approved-interaction-sample": "Reference for the globe interaction with example content.",
+    "supporting-page-reference": "Earlier second page for reference. It contains copy subsequently removed from the approved screen.",
+    "supporting-art": "Supplied or historical reference part.",
+    "globe-production-input": "Earlier input needed to reproduce the final instrument.",
+    "historical-approval-context": "Original multi-screen review board; only the Hanok scope identified in README is approved here.",
+    "hanok-layout-font": "Historical source for the Hanok layout recovery. See adjacent OFL license."
+  },
+  "files": [
+    {
+      "path": "globe/Lernpfad-constellations.blend",
+      "role": "approved-ui",
+      "source": "artifact/lernpfad-free-globe-review/Lernpfad-constellations.blend",
+      "bytes": 8669243,
+      "sha256": "e11871b4d1aea1d35e34ab637b26f767f2df4e5c1094396f09020104d599d3cb"
+    },
+    {
+      "path": "globe/materials/Clean instrument.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-free-globe-review/build/Clean instrument.png",
+      "bytes": 716215,
+      "sha256": "23dfb9a77ccb39ad50dc88350a88a5cdda03c08b52587846f31e3f4f92e14772",
+      "pixels": [
+        720,
+        720
+      ]
+    },
+    {
+      "path": "globe/materials/Constellation atlas.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-free-globe-review/build/Constellation atlas.png",
+      "bytes": 215894,
+      "sha256": "753ee315b723d7a14e3a22dbda32a80eab2fd5ac45c663ded06b2a168a66164f",
+      "pixels": [
+        2048,
+        1024
+      ]
+    },
+    {
+      "path": "globe/materials/Constellations in Blender.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-free-globe-review/build/Constellations in Blender.png",
+      "bytes": 750661,
+      "sha256": "867fdfd203301c08e91514d22420c7482cf3982e67e6c4f0e65c3adf053881da",
+      "pixels": [
+        720,
+        720
+      ]
+    },
+    {
+      "path": "globe/materials/Fixed studio light.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-blender-02-03/build/Fixed studio light.png",
+      "bytes": 245735,
+      "sha256": "55ecbd31a6c94b4e354f6ecf81b37aec38ffa1079acc9a2a85d38e8cd6272384",
+      "pixels": [
+        887,
+        887
+      ]
+    },
+    {
+      "path": "globe/materials/Foreground brass.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-free-globe-review/build/Foreground brass.png",
+      "bytes": 31469,
+      "sha256": "7e36c53d88505315d10d385b72abad8a844ad8d3017fd9f052d6945e39537e4b",
+      "pixels": [
+        720,
+        720
+      ]
+    },
+    {
+      "path": "globe/materials/Indigo star atlas.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-blender-02-03/build/Indigo star atlas.png",
+      "bytes": 3002990,
+      "sha256": "6bf7a8acf4b25437eb6553deb2c8f8f32a80bc86ee2121f9039e6c7384d34ae5",
+      "pixels": [
+        2048,
+        1024
+      ]
+    },
+    {
+      "path": "globe/source/Cheongu-02-03.blend",
+      "role": "globe-production-input",
+      "source": "artifact/lernpfad-cheongu-blender-02-03/Cheongu-02-03.blend",
+      "bytes": 8733518,
+      "sha256": "79e27c13fcde0925ba79be2365e6ee3f4c7502ae530d5983bdfe240b36093609"
+    },
+    {
+      "path": "globe/source/indigo.png",
+      "role": "globe-production-input",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/instrument/sphere.png",
+      "bytes": 1767581,
+      "sha256": "d17978f4a64a808b1bac9b0635cec49ec56289baa0525ae252be16353d016e8f",
+      "imageOriginal": "generated/01a231f8-be80-7e93-9049-fca41cb63ea2/exec-d03fc43e-16f8-4338-a954-36f44e81c52a.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "globe/source/instrument-study.png",
+      "role": "globe-production-input",
+      "source": "artifact/lernpfad-cheongu-depth-study/02-03-rotation-study.png",
+      "bytes": 2402220,
+      "sha256": "0949ad8bcacbc5cd7fc48edf87db3d5b628612912b71bbf5eff5560ea95d6198",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-ca31f58b-67ca-4e01-a297-d604c3a5efb0.png",
+      "pixels": [
+        1774,
+        887
+      ]
+    },
+    {
+      "path": "hanok/evidence/v6-final-review.jpg",
+      "role": "historical-approval-context",
+      "source": "original embedded v6 review board",
+      "bytes": 204754,
+      "sha256": "ce569f3e7a14672a89670a167a9da051f47a265148bdbc20c5609f32b7087411",
+      "pixels": [
+        1118,
+        736
+      ]
+    },
+    {
+      "path": "hanok/evidence/v6-Lernen-Gye-Belohnungen-Hanok-review.jpg",
+      "role": "historical-approval-context",
+      "source": "original embedded v6 review board",
+      "bytes": 260640,
+      "sha256": "85d857a8265184e956c4fcfcb7656d93d31a4df824936bbb5ca8cace4aee712d",
+      "pixels": [
+        1400,
+        700
+      ]
+    },
+    {
+      "path": "hanok/lettering/Dancheong.png",
+      "role": "component-of-approved-design",
+      "source": "generated/01a231f8-be80-7e93-9049-fca41cb63ea2/exec-3e757130-8da9-4e6f-8e87-b2ff0f249bac.png",
+      "bytes": 1031759,
+      "sha256": "24cf1b992edbbe7903536960896fb72e098cc1ddfd810add5110a10c12ef89c2",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "hanok/lettering/Gye.png",
+      "role": "component-of-approved-design",
+      "source": "generated/01a231f8-be80-7e93-9049-fca41cb63ea2/exec-a409cf00-8eef-4651-bf71-57b985c0fe8f.png",
+      "bytes": 1059519,
+      "sha256": "2e67e47666b7e4284521e9d8586bcfcaccd741e19314b2d544048bd481156aa0",
+      "pixels": [
+        1774,
+        887
+      ]
+    },
+    {
+      "path": "hanok/lettering/Mein-Hanok.png",
+      "role": "component-of-approved-design",
+      "source": "generated/01a231f8-be80-7e93-9049-fca41cb63ea2/exec-7a7ccaf5-c92b-414f-9973-af6d3685c8a0.png",
+      "bytes": 749626,
+      "sha256": "c789272403e6705f195a30052619200ee15b8b863e7ec3e08781783876f40c73",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "hanok/plates/Dancheong.png",
+      "role": "component-of-approved-design",
+      "source": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-0097271c-ab87-4914-a0ec-9bf6df3bf5de.png",
+      "bytes": 2456427,
+      "sha256": "d8814214f0a302fb2389f52d50b69ca3e80e46cee814bd72b9d74ccf2687c1e3",
+      "pixels": [
+        887,
+        1774
+      ]
+    },
+    {
+      "path": "hanok/plates/Gye.png",
+      "role": "component-of-approved-design",
+      "source": "generated/01a231f8-481b-74b0-8db9-c9f982cba30d/exec-65935273-ab82-44e2-a41b-1874a03fef23.png",
+      "bytes": 2477959,
+      "sha256": "c0f2ddf77fc2ca8233f3c379630b27c8e9298a37a8224bea9acf95ecdfc43737",
+      "pixels": [
+        887,
+        1774
+      ]
+    },
+    {
+      "path": "hanok/plates/Mein-Hanok.png",
+      "role": "component-of-approved-design",
+      "source": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-5fbc1475-a458-4183-ab89-e45cf672e68f.png",
+      "bytes": 2315570,
+      "sha256": "f9164cdda0627707c119e286621342960399fda71fcbee5021497868fce6e861",
+      "pixels": [
+        887,
+        1774
+      ]
+    },
+    {
+      "path": "hanok/source/dmsans.ttf",
+      "role": "hanok-layout-font",
+      "source": "artifact/five-tabs-foldout-20261201-v8/assets/dmsans.ttf",
+      "bytes": 240164,
+      "sha256": "8cd08d97e89c24d0aa92edd2f0f4c8ee6195eee9b7c9f154865a58b02f0c1c0d"
+    },
+    {
+      "path": "hanok/source/sourceserif4.ttf",
+      "role": "hanok-layout-font",
+      "source": "artifact/five-tabs-foldout-20261201-v8/assets/sourceserif4.ttf",
+      "bytes": 1209508,
+      "sha256": "97b2d4da6e3cb494b5a1e66ae176914d852ccabef49e0c02c0df25f3e39aca0b"
+    },
+    {
+      "path": "heute/approved-composition-base.png",
+      "role": "component-of-approved-design",
+      "source": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-de8dff55-d99d-4411-8143-a17a902321c8.png",
+      "bytes": 2360900,
+      "sha256": "46049a562004446cc0e1496862b44a7df8454c67cb8d86284fb2f41d6b03d4b2",
+      "pixels": [
+        934,
+        1683
+      ]
+    },
+    {
+      "path": "heute/Heute-lettering.png",
+      "role": "component-of-approved-design",
+      "source": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-53b62433-ad6f-4d17-8108-f9c16175619e.png",
+      "bytes": 1867047,
+      "sha256": "a7839ad8c2ba7276634e8eef9091362051d183c8f60ea464b77a1f10d2d814c1",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "heute/Im-Laden-lesson-example.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-starpath-preview-20261201/assets/shop-title.png",
+      "bytes": 665133,
+      "sha256": "44dc41df5b70b7a72f779762a77ebf105d6da7e7a081b4b085481d3a23961bcd",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-db0efb81-5fc8-45f6-a685-b7e9f30354fe.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "lernen/Book.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernen-vertikaler-lernpfad-20261201/assets/Book.png",
+      "bytes": 2496722,
+      "sha256": "339fef3b304f19aa7f436ee9a23ab6c52f62ffc49869bf390d9eae27cddc762c",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-e640ea5a-01af-42ed-9b37-0db9e0ae7415.png",
+      "pixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "path": "lernen/lettering/Alltagsszenen.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernen-book-review-20261201/assets/Alltagsszenen.png",
+      "bytes": 559997,
+      "sha256": "a0d88343e761b8dc6a23f12aefcb1fa67c539a93f9a3852c1bc71154d3f49fcf",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-a8c2ce5b-e287-4ebe-8471-ff607ebda339.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "lernen/lettering/atlasWord.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernen-book-review-20261201/assets/atlasWord.png",
+      "bytes": 922819,
+      "sha256": "207b46c083cfb4bb54fb9cf14c48363e072539bb59df6527b0ee4ce2ee24fa70",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-7633800e-1d80-48ec-8cae-de9a59691f9f.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "lernen/lettering/Aussprache.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernen-book-review-20261201/assets/Aussprache.png",
+      "bytes": 574600,
+      "sha256": "9bb290967aa5396a091fbf6dafb9438107dd04a52aacf0c77ae2d9519a5e15e0",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-f21558f7-662e-4833-9e3d-98261c1949b7.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "lernen/lettering/Buch-fotografieren.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernen-book-review-20261201/assets/Buch-fotografieren.png",
+      "bytes": 524468,
+      "sha256": "680dd5d2caa95d3a22004991213f2e4876c337c212f9f50181fa25ed4647c521",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-0fc6b000-d60f-4454-a754-8cb8a6c5b5d4.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "lernen/lettering/Buchstabe.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernen-book-review-20261201/assets/Buchstabe.png",
+      "bytes": 467028,
+      "sha256": "6ce930451118e638243b0ace715b16edd574df7720a6714af898b0ff8d4efc22",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-139a1b54-a364-4ab3-9653-021fca35e863.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "lernen/lettering/Grammatik.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernen-book-review-20261201/assets/Grammatik.png",
+      "bytes": 579440,
+      "sha256": "3240a8513f3d9713f01495e5099bb8bd6acb3550c8420375a0596976f92f3cee",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-a676415f-d7be-4260-b6aa-b56a328efea9.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "lernen/lettering/Hangul.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernen-book-review-20261201/assets/Hangul.png",
+      "bytes": 576812,
+      "sha256": "0d73bac52c3dc1164b2b6a3d094eb392a3fbc71def36c792c87fc09f1c8072c5",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-e2d3171e-19ec-482a-84e6-0dac58bc22e9.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "lernen/lettering/Hoeren.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernen-book-review-20261201/assets/Hoeren.png",
+      "bytes": 523462,
+      "sha256": "d2fa9280c571c45ed332c567ed8a4e21228c0836bf0caac6a099325575b9c296",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-28b92181-c96b-4c3c-83f6-7618c5003ffb.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "lernen/lettering/Lernen.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernen-book-review-20261201/assets/Lernen.png",
+      "bytes": 1672329,
+      "sha256": "40fb11a11ae38ef4a604517f9a2dddf2d1e5f5822db5f9c823e632f4acddd984",
+      "imageOriginal": "generated/01a231f8-be80-7e93-9049-fca41cb63ea2/exec-75af6c41-7c4b-4807-8a02-03dcf77e4ec8.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "lernen/lettering/lesson03.png",
+      "role": "content-example-only",
+      "source": "artifact/lernen-book-review-20261201/assets/lesson03.png",
+      "bytes": 909094,
+      "sha256": "1aed9b92eff3e3b2fdff575f74e8c10104e57b183f74e079f16ae8aeb9562895",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-3119d3e0-5406-4b43-82d1-8837f2729e2a.png",
+      "pixels": [
+        1774,
+        887
+      ]
+    },
+    {
+      "path": "lernen/lettering/Meine-Woerter.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernen-book-review-20261201/assets/Meine-Woerter.png",
+      "bytes": 540530,
+      "sha256": "122923c416425efa911112a535d99659e1ee4600fb025499283ad52b1d4b5eb3",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-e85c4b33-f2d1-4a6e-879c-0048e3fe834b.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "lernen/lettering/Nuancen.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernen-book-review-20261201/assets/Nuancen.png",
+      "bytes": 413137,
+      "sha256": "01c886d4053848d0e9bc97013779b9715955810e8eafec79afff681e975b4b78",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-27416683-0d28-4f68-bb06-44551948c839.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "lernen/lettering/Small-Talk.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernen-book-review-20261201/assets/Small-Talk.png",
+      "bytes": 594493,
+      "sha256": "30ce9d405dca0fffbad3be52175c1843e86c3109dd5e9abe4589dce06d11b4fb",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-0f62b9e7-e9cb-48f3-8646-6bd2980bf922.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "lernen/lettering/Wiederholen.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernen-book-review-20261201/assets/Wiederholen.png",
+      "bytes": 598693,
+      "sha256": "d4628b262eba3a1ac2b065b8eb3daef92193dc3b6b7f7701b49745c53be1ff64",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-6ac1e457-a20d-4c04-863f-047ed26def7f.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "lernen/lettering/Wortpakete.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernen-book-review-20261201/assets/Wortpakete.png",
+      "bytes": 675162,
+      "sha256": "ebb61ad839e7d47059efa5806c5e481bc78f72076ed32f4d870b7e7c7e16a12e",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-2a3fe8bc-b22e-4d5a-a87d-1f4896db5a91.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "lernen/reference/second-page-base.png",
+      "role": "supporting-page-reference",
+      "source": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-f467753c-b956-4750-80f8-e41935b36d3b.png",
+      "bytes": 2075441,
+      "sha256": "83e97ea16bfb2eb05daa4469fcf02022e30a8aa8a20a8ae5d224e6c1ac392350",
+      "pixels": [
+        887,
+        1774
+      ]
+    },
+    {
+      "path": "lernen/reference/second-page.png",
+      "role": "supporting-page-reference",
+      "source": "artifact/lernen-book-review-20261201/Lernen-2.png",
+      "bytes": 2984544,
+      "sha256": "7e8fa165c364be0690c46f763a2886ab67a08fd5852e14371baf133fbd907616",
+      "pixels": [
+        887,
+        1774
+      ]
+    },
+    {
+      "path": "review/fixtures/illustrations/01.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-free-globe-review/art/01.png",
+      "bytes": 1538515,
+      "sha256": "1bf5ab0a2d2412c01262f4f97172c1a477bbf09e167ccdd01a5c2a96986cf217",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-d0357a70-fe4b-4a0a-bc2e-55c88ac23a37.png",
+      "pixels": [
+        1942,
+        809
+      ]
+    },
+    {
+      "path": "review/fixtures/illustrations/02.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-free-globe-review/art/02.png",
+      "bytes": 2092594,
+      "sha256": "a6c8f90e9806f8114a44a20a35282a36e6288e8f0f57ed232936599e4e147123",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-bc4af4ff-ac1b-42e3-b792-f1e4a2d910b6.png",
+      "pixels": [
+        1942,
+        809
+      ]
+    },
+    {
+      "path": "review/fixtures/illustrations/03.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-free-globe-review/art/03.png",
+      "bytes": 1334614,
+      "sha256": "f60fb6ab782a6cc5907d2ee3c7525d40ba534525530cba424315c4117c58151d",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-ae31f7cd-5866-472e-97e4-d699bf183c81.png",
+      "pixels": [
+        1942,
+        809
+      ]
+    },
+    {
+      "path": "review/fixtures/illustrations/04.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-free-globe-review/art/04.png",
+      "bytes": 2747026,
+      "sha256": "63b8942f906d9354c80f5c2475ee601b1b96a94255bcab2f61fc47ab67e9cbef",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-637b2739-c8dc-4743-87bd-abe4571ea996.png",
+      "pixels": [
+        1920,
+        819
+      ]
+    },
+    {
+      "path": "review/fixtures/illustrations/05.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-free-globe-review/art/05.png",
+      "bytes": 1945857,
+      "sha256": "f7b97b97c0d9ddaf1dd4f355724e2e272cf380f7b51f714dba8cb72c4a9ff01d",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-7c04948d-e004-4715-9d90-00e75575b011.png",
+      "pixels": [
+        1942,
+        809
+      ]
+    },
+    {
+      "path": "review/fixtures/illustrations/06.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-free-globe-review/art/06.png",
+      "bytes": 2046670,
+      "sha256": "0acaca929b48481a449cf3cc90da31b7608ab8e3e5a7b00ac094aba954cb681c",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-61b4b196-16e2-4663-b791-db9ae1fb6c46.png",
+      "pixels": [
+        1942,
+        809
+      ]
+    },
+    {
+      "path": "review/fixtures/illustrations/07.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-free-globe-review/art/07.png",
+      "bytes": 2263023,
+      "sha256": "bcf6798b284632fb7668c6a887d04d855d8aa2fc1551b10a4c58cee1089e0e0d",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-b8031c11-5a32-40ca-a484-4201b2c6b801.png",
+      "pixels": [
+        1942,
+        809
+      ]
+    },
+    {
+      "path": "review/fixtures/illustrations/08.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-free-globe-review/art/08.png",
+      "bytes": 1951933,
+      "sha256": "203d6a2fb0f2018f99f9c80d238e72c1f236ebeda95a8e5ab5307d52b5c651f8",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-46974d51-9ad4-452b-8690-3b67f93869d1.png",
+      "pixels": [
+        1942,
+        809
+      ]
+    },
+    {
+      "path": "review/fixtures/illustrations/09.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-free-globe-review/art/09.png",
+      "bytes": 2179147,
+      "sha256": "33e0bb658db810671bd0ee079870805f67a964b2fef9a90f900cd5c44f7c97bb",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-79d30b3e-affc-4aa6-88ec-ab0a96459a29.png",
+      "pixels": [
+        1942,
+        809
+      ]
+    },
+    {
+      "path": "review/fixtures/illustrations/10.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-free-globe-review/art/10.png",
+      "bytes": 1989651,
+      "sha256": "197d9559916b057f760d6e1008bafc3889c87c21e42e113f2867f5b1c37d0fc1",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-ccfb5b72-94f9-457b-9f8d-04f01d6279a5.png",
+      "pixels": [
+        1942,
+        809
+      ]
+    },
+    {
+      "path": "review/fixtures/lettering/01.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/lettering/01.png",
+      "bytes": 510631,
+      "sha256": "496af8a6ecb74977ecdb2d468a4c1b89152a119aa5c95284c60cb24ea55aae71",
+      "imageOriginal": "generated/01a231f8-481b-74b0-8db9-c9f982cba30d/exec-cdd05437-733f-443b-955f-0aa47f490d64.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "review/fixtures/lettering/02-hero.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/lettering/02-hero.png",
+      "bytes": 584714,
+      "sha256": "bb1cd816d31243c3c8752dbd13eb69331a5425caf088889122dfa510b13e0457",
+      "imageOriginal": "generated/01a231f8-481b-74b0-8db9-c9f982cba30d/exec-11453bb5-2274-4676-ab0c-9f75b73c0c33.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "review/fixtures/lettering/02-korean.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/lettering/02-korean.png",
+      "bytes": 525751,
+      "sha256": "988d5f4183b4eff08b1933a517de228b0e2bd54d90ab2c2da251dd79f89fefa1",
+      "imageOriginal": "generated/01a231f8-481b-74b0-8db9-c9f982cba30d/exec-9a26fef3-6557-4985-b97d-536be58b04c7.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "review/fixtures/lettering/02.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/lettering/02.png",
+      "bytes": 475196,
+      "sha256": "38036730fe4a68fd7e6ea1b7a89d53acc24d10b32c275a737c3f23b941e1151a",
+      "imageOriginal": "generated/01a231f8-481b-74b0-8db9-c9f982cba30d/exec-59b58ede-a451-42ee-8085-b66afd451dee.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "review/fixtures/lettering/03-hero.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/lettering/03-hero.png",
+      "bytes": 487800,
+      "sha256": "5d46cb71a714d2746957d44914660d854ed82d7462b2f46d825f846229d56f68",
+      "imageOriginal": "generated/01a231f8-481b-74b0-8db9-c9f982cba30d/exec-f5f62eb8-f090-4625-909e-850cb0d09a50.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "review/fixtures/lettering/03.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/lettering/03.png",
+      "bytes": 520576,
+      "sha256": "ec8c598832c9a5be45d333c6a824fe63c6c7af78205924e2d5fa988153d6d543",
+      "imageOriginal": "generated/01a231f8-481b-74b0-8db9-c9f982cba30d/exec-1eb9057f-fbff-4fed-bd03-4c516d1aa52b.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "review/fixtures/lettering/04.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/lettering/04.png",
+      "bytes": 514865,
+      "sha256": "3ed0a3d69d603ac6dcb016bf4da320200c775528241e920f2c2bf35d3a2f6787",
+      "imageOriginal": "generated/01a231f8-481b-74b0-8db9-c9f982cba30d/exec-38963904-efcf-410a-b19a-97abed231fa9.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "review/fixtures/lettering/05.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/lettering/05.png",
+      "bytes": 439821,
+      "sha256": "f5167fb2999fc3d557623c5db7731f46169fd39c152a24f83a493636c708a01d",
+      "imageOriginal": "generated/01a231f8-481b-74b0-8db9-c9f982cba30d/exec-3e78398a-4f21-4e23-aad9-1acaa1630b1d.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "review/fixtures/lettering/06.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/lettering/06.png",
+      "bytes": 506829,
+      "sha256": "384c8e876ef3138f09b5b46a609f9d4a7cb869842d37dc8f19edd5ad361c06f8",
+      "imageOriginal": "generated/01a231f8-481b-74b0-8db9-c9f982cba30d/exec-dcc50fdf-fa2c-44f9-9447-9075aae55e44.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "review/fixtures/lettering/07.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/lettering/07.png",
+      "bytes": 588587,
+      "sha256": "af10cf0e50b9d067eac6ff0e1b9d9ecea42ade183d666190cf341c074ae7caac",
+      "imageOriginal": "generated/01a231f8-481b-74b0-8db9-c9f982cba30d/exec-1beaad04-2edd-48e2-beb4-52620b40f53f.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "review/fixtures/lettering/08.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/lettering/08.png",
+      "bytes": 568821,
+      "sha256": "7a98da838653678d71a1bde7ef0950b48b116df775eac39630a61877cc53681d",
+      "imageOriginal": "generated/01a231f8-481b-74b0-8db9-c9f982cba30d/exec-adf404c3-bcf6-45d3-8a26-44bf26c6483f.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "review/fixtures/lettering/09.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/lettering/09.png",
+      "bytes": 574075,
+      "sha256": "b844359825e756d955354ce7a476225c4aa8d4c57c98af98b77a7738d8f41e27",
+      "imageOriginal": "generated/01a231f8-481b-74b0-8db9-c9f982cba30d/exec-d4f05e16-5470-4825-b63f-207c6cfad65c.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "review/fixtures/lettering/10.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/lettering/10.png",
+      "bytes": 739193,
+      "sha256": "5fa2e8a288433723e6c74bce49fbbb177ba506e9f755c7cba6f12896377dc0ac",
+      "imageOriginal": "generated/01a231f8-481b-74b0-8db9-c9f982cba30d/exec-af67b802-315e-406e-b466-1bed739080fc.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "review/fixtures/lettering/wiederholen.png",
+      "role": "content-example-only",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/lettering/wiederholen.png",
+      "bytes": 542611,
+      "sha256": "971923cede97175362d6061dc641d3af7d08a3a13355aa0f897ea89f087df495",
+      "imageOriginal": "generated/01a231f8-481b-74b0-8db9-c9f982cba30d/exec-8c1b00e6-b23b-4819-b22e-7684da6c3d81.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "review/fixtures/numbered-folios/Folio-01.png",
+      "role": "content-example-only",
+      "source": "artifact/lernen-vertikaler-lernpfad-20261201/assets/Folio-01.png",
+      "bytes": 3261503,
+      "sha256": "ad2d056747a476b4d1f4e0ae2de7699d9772f3894325141032f1cd0b1003a3c9",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-48691248-c645-4e01-82ee-c672c42de377.png",
+      "pixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "path": "review/fixtures/numbered-folios/Folio-02.png",
+      "role": "content-example-only",
+      "source": "artifact/lernen-vertikaler-lernpfad-20261201/assets/Folio-02.png",
+      "bytes": 2915423,
+      "sha256": "26ab7dd9197ea3acd81d2449d43754bb80f15d07785c577964e2d1c22cd3cc7d",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-c5583a9e-7163-4a37-8b07-729c36923c83.png",
+      "pixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "path": "review/Lernen-Lernpfad.html",
+      "role": "approved-interaction-sample",
+      "source": "artifact/lernpfad-free-globe-review/Lernen-Lernpfad.html",
+      "bytes": 7530033,
+      "sha256": "09b4b46478192001457241fcc9186337746a27c69e45945a4d5b59ad74e93529"
+    },
+    {
+      "path": "review/Lernpfad-01-04.mp4",
+      "role": "approved-interaction-sample",
+      "source": "artifact/lernpfad-free-globe-review/Lernpfad-01-04.mp4",
+      "bytes": 949445,
+      "sha256": "6e94d6a6c50516eba7ff0fa65148d4763e5652e0d108d444ab0838c9b664d31a"
+    },
+    {
+      "path": "screens/Dancheong.png",
+      "role": "approved-v6-render-recovered",
+      "source": "V6 source layers and original layout, 444x888 at 2x",
+      "bytes": 2268058,
+      "sha256": "97acff9f4bbcf8ba88c14993e70f857cce85284621c94b6adf3232b845708014",
+      "pixels": [
+        888,
+        1776
+      ]
+    },
+    {
+      "path": "screens/Gye.png",
+      "role": "approved-v6-render-recovered",
+      "source": "V6 source layers and original layout, 444x888 at 2x",
+      "bytes": 2295824,
+      "sha256": "28e3d1805fc2b27d5cca0b80077fc23d867cfd17f90047b1a16eb21d7cbec438",
+      "pixels": [
+        888,
+        1776
+      ]
+    },
+    {
+      "path": "screens/Hanok.png",
+      "role": "approved-v6-render-recovered",
+      "source": "V6 source layers and original layout, 444x888 at 2x",
+      "bytes": 2170863,
+      "sha256": "30d97784e2bcdb2d049aac07e7949754a4b90845bc1539fca01e24e2e3e295b0",
+      "pixels": [
+        888,
+        1776
+      ]
+    },
+    {
+      "path": "screens/Heute.png",
+      "role": "approved-ui",
+      "source": "artifact/lernpfad-atlas-review-20261201/Heute.png",
+      "bytes": 3482942,
+      "sha256": "fb2815331ff09c3be8f92e4878048b65d2daedeac12d49ae331bbdc877fd9519",
+      "pixels": [
+        934,
+        1683
+      ]
+    },
+    {
+      "path": "screens/Lernen.png",
+      "role": "approved-ui",
+      "source": "artifact/lernen-vertikaler-lernpfad-20261201/01-Lernen.png",
+      "bytes": 2074890,
+      "sha256": "501bb198914c43922f2d19597eeaf7ff3108ca2b76f6bf894da8aaef1b16dbb2",
+      "pixels": [
+        840,
+        1700
+      ]
+    },
+    {
+      "path": "shared/background.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/canonical/bg.png",
+      "bytes": 2631708,
+      "sha256": "3840212a1acef56bb11d4643122e7955c54a3dacf1e9d956f2bb2d320370b971",
+      "pixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "path": "shared/calendar.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/canonical/day.png",
+      "bytes": 1538815,
+      "sha256": "ec6bd9c18301e71fbce249100833803dbdd4368e221cbfc3644994063ba978f9",
+      "imageOriginal": "generated/공통UI정본/exec-beddb81c-234b-40bc-967b-ae1c4148883d.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "shared/cloud.png",
+      "role": "component-of-approved-design",
+      "source": "generated/공통UI정본/cloud.png",
+      "bytes": 512974,
+      "sha256": "c728baced6dd3bff2729bf2a28dbf62e3954ad91a04594e04dc923fbd530f6a5",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "shared/controls/back.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/controls/back.png",
+      "bytes": 1170042,
+      "sha256": "36d39b1f1868036ee397efea90b8b2c923119a1016da0b901161a59a376178be",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-98f0b377-d492-4be9-8209-61cd3b3da2ed.png",
+      "pixels": [
+        1312,
+        1199
+      ]
+    },
+    {
+      "path": "shared/controls/bookmark.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/controls/bookmark.png",
+      "bytes": 2575842,
+      "sha256": "35c2f4eedef64fdc79e26d80b507fb3f5348c7016c85386249d5c454b3d4db91",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-8ff63b5f-f163-48ce-827a-d0e5f73820b5.png",
+      "pixels": [
+        1774,
+        887
+      ]
+    },
+    {
+      "path": "shared/controls/digit-0.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/controls/digit-0.png",
+      "bytes": 1028628,
+      "sha256": "f5ed5a2f3ca565bcad0d8e6e0b172cb03032af7633b435c67dc31a49fb768fc2",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-09f73776-acc3-449e-aee6-2f442c5ef00c.png",
+      "pixels": [
+        1312,
+        1199
+      ]
+    },
+    {
+      "path": "shared/controls/digit-1.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/controls/digit-1.png",
+      "bytes": 1676236,
+      "sha256": "30987ea03ebef06bd8acab302330bd17677324260070b97f12d1d245470aa1e9",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-a1a3827f-cf50-4fb9-95f0-7f1cd371ce71.png",
+      "pixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "path": "shared/controls/digit-2.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/controls/digit-2.png",
+      "bytes": 1711948,
+      "sha256": "b66ea5092cc67573f8807de6ac73473f729335471f4e7733c6115f0ba169563b",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-8e8152b3-6ccf-4e0b-be32-78eda9ba2356.png",
+      "pixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "path": "shared/controls/digit-3.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/controls/digit-3.png",
+      "bytes": 932204,
+      "sha256": "f85dec3b38da013f5a017c4a1a5dcf7ab87e4fcb1fbc62b0c4c104f8700180ae",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-9b5f92ba-f23e-4bdd-8692-fc054673daad.png",
+      "pixels": [
+        1273,
+        1236
+      ]
+    },
+    {
+      "path": "shared/controls/digit-4.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/controls/digit-4.png",
+      "bytes": 811825,
+      "sha256": "1019a161c89814ae80a9d32cb1853d2f4e6435fcbe638d1109bc0a84b998f4eb",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-12f74904-b779-4eef-af6a-539ef23a51ca.png",
+      "pixels": [
+        1312,
+        1199
+      ]
+    },
+    {
+      "path": "shared/controls/digit-5.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/controls/digit-5.png",
+      "bytes": 793161,
+      "sha256": "b87f523c4197a6dd1ae1816b9bd125a29d2325fd72469cb43b695cbb1f0aaa1d",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-658fb26d-4d96-491d-a2fb-31223da94fd5.png",
+      "pixels": [
+        1312,
+        1199
+      ]
+    },
+    {
+      "path": "shared/controls/digit-6.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/controls/digit-6.png",
+      "bytes": 880965,
+      "sha256": "b7af4de7b5bd4d3e64b7c77908d4f1f205f01ef4facb5c7a0ee38ac76d0ed936",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-b57f206f-ebf0-4417-91a8-18d3e1109f07.png",
+      "pixels": [
+        1261,
+        1247
+      ]
+    },
+    {
+      "path": "shared/controls/digit-7.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/controls/digit-7.png",
+      "bytes": 617025,
+      "sha256": "5c1ed798017de6f7e36e68e2ee2052f7b9d0a375a98033942289e512bc8454c6",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-6db6e866-5a9a-454d-bfea-35dee958fdcd.png",
+      "pixels": [
+        1261,
+        1247
+      ]
+    },
+    {
+      "path": "shared/controls/digit-8.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/controls/digit-8.png",
+      "bytes": 1920756,
+      "sha256": "cf0ad7745c3c34e889c1d64de3e8cead7238106911ab3905028ac434fc5492fd",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-ccaa18d6-0f39-46df-b1ca-b5b32d560ffd.png",
+      "pixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "path": "shared/controls/digit-9.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/controls/digit-9.png",
+      "bytes": 1067479,
+      "sha256": "c3ca09fd9a4a93de7738e3ce2eb870e3d0bfb1735f875455cabe01fa467d3cea",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-ea478fcb-8771-407a-8dda-4a2384a74ef6.png",
+      "pixels": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "path": "shared/controls/digit-slash.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/controls/digit-slash.png",
+      "bytes": 256711,
+      "sha256": "d4d9d924e520d93f21aa486c3f83d41d8c1514ba9afd198d2c1779eca6e3521b",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-1499ab11-79e5-4009-9c82-e181a773a86f.png",
+      "pixels": [
+        1774,
+        887
+      ]
+    },
+    {
+      "path": "shared/controls/tab-material.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/controls/tab-material.png",
+      "bytes": 1800153,
+      "sha256": "12fb7ce48f0d35547738d2a9b830dd52aad0419a366ebc0493e4b4c6127d07e2",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-1deb62ab-3568-4951-984e-a5df26c34b6b.png",
+      "pixels": [
+        2098,
+        749
+      ]
+    },
+    {
+      "path": "shared/controls/tab-text.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/controls/tab-text.png",
+      "bytes": 888929,
+      "sha256": "5a5003dcf727cc68720ed22146a4ac8262bd0076877c2b608084b4fbcea44a74",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-bfb22e15-c384-4cac-aafa-0309aa494fc2.png",
+      "pixels": [
+        2172,
+        724
+      ]
+    },
+    {
+      "path": "shared/controls/thread-map.png",
+      "role": "supporting-art",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/controls/thread-map.png",
+      "bytes": 228653,
+      "sha256": "fc32fffa35125d725abcd6442feeff0b6394c1973a1b182b710471f8bb1c3ba4",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-78b26eac-bed9-4e16-8d8c-e9cebee89cf9.png",
+      "pixels": [
+        724,
+        2172
+      ]
+    },
+    {
+      "path": "shared/jade-arrow.png",
+      "role": "supporting-art",
+      "source": "generated/공통UI정본/exec-1a627447-8541-4c6c-981c-cee33b6eaee4.png",
+      "bytes": 1139047,
+      "sha256": "d6a07f08a239c422bd1fee8de03fdbfe93602b4fdcb0a97e1c030416646a9e14",
+      "pixels": [
+        1378,
+        1141
+      ]
+    },
+    {
+      "path": "shared/jade-heart.png",
+      "role": "supporting-art",
+      "source": "generated/공통UI정본/exec-b7f7eca0-fc17-4216-9c5f-088428981484.png",
+      "bytes": 787389,
+      "sha256": "92f20c9dfdb3e65faa43b56399fef7be38754136773674b3dbf2506186c1dc22",
+      "pixels": [
+        1324,
+        1188
+      ]
+    },
+    {
+      "path": "shared/levels/A1.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/five-tabs-foldout-20261201-v8/assets/A1.png",
+      "bytes": 2094861,
+      "sha256": "c220f27affa19e4f911ea210f7296235cb2d5ab6d2da14c86a443c438d4c184d",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-e4928d45-2bbf-46ab-8a39-cee354202169.png",
+      "pixels": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "path": "shared/levels/A2.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/five-tabs-foldout-20261201-v8/assets/A2.png",
+      "bytes": 2101343,
+      "sha256": "2e402cd5fd681d8453dd3c8c6ced0c26ff356414e07a516411e79b024e4e3518",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-1c8f7250-df93-4f5a-8102-767709dfff12.png",
+      "pixels": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "path": "shared/levels/B1.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/five-tabs-foldout-20261201-v8/assets/B1.png",
+      "bytes": 2117124,
+      "sha256": "bb8e42a635d062acdbb8bf0d4927014951ec662fb67c3c63303e4775ff2d1366",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-d71e98f1-71e2-440c-9285-a649e944a64b.png",
+      "pixels": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "path": "shared/levels/B2.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/five-tabs-foldout-20261201-v8/assets/B2.png",
+      "bytes": 2194602,
+      "sha256": "9dfdd6d943b4397e6cac35a50cda2f564a9d83e66e3acf212bb77d9b1020f172",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-3e2b1675-f02d-48cf-973d-b928352fecd6.png",
+      "pixels": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "path": "shared/levels/C1.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/five-tabs-foldout-20261201-v8/assets/C1.png",
+      "bytes": 2032954,
+      "sha256": "422b4bca424e2bdcf4e86f7d07bd52b4d7af310b61170883525ea83f3e1f3114",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-8637421c-b765-469b-8b41-56a33ed5eaaf.png",
+      "pixels": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "path": "shared/levels/C2.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/five-tabs-foldout-20261201-v8/assets/C2.png",
+      "bytes": 2024011,
+      "sha256": "7a7c6de4c0ef0c8a3662ceefae359a428ee910e16688637c5b8ed70c74fea48f",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-1e093cb3-6df9-4ba5-b73e-803da70cae7f.png",
+      "pixels": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "path": "shared/levels/Suffix-1.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernen-vertikaler-lernpfad-20261201/assets/Suffix-1.png",
+      "bytes": 1087807,
+      "sha256": "79fbeafebb2f19c00af8e9a77650cf139a61997763418571fed07988bf5d8412",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-212b8fc0-1e2c-4c7c-8b23-60aa8433a33e.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "shared/levels/Suffix-2.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernen-vertikaler-lernpfad-20261201/assets/Suffix-2.png",
+      "bytes": 1196128,
+      "sha256": "fee347e461e4fc0f610f80c38b5c65c4eceea006708fe4d8d5c2649f3bee797a",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-59c94e20-3885-403f-81a9-931421393ec6.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "shared/navigation-four.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/canonical/nav-sheet.png",
+      "bytes": 917074,
+      "sha256": "da8d27525b64b94ce63b84a834d96dab796db2aafd7a463fd2e4addb94e765ea",
+      "imageOriginal": "generated/공통UI정본/탭.png",
+      "pixels": [
+        1748,
+        724
+      ]
+    },
+    {
+      "path": "shared/settings-gear.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/canonical/gear.png",
+      "bytes": 1799712,
+      "sha256": "bee0e7a48115fe34c1a1a6f3fba17d022c0bd978470004ae5e92a2bf378c068d",
+      "imageOriginal": "generated/공통UI정본/settings-gear.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "shared/Themenblatt.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/canonical/paper.png",
+      "bytes": 2630913,
+      "sha256": "2bb2d0c84bd80e4dbbe7633d32439fa20ba9546e8202a68b884f12dc03413ca3",
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-0be6d5ac-b225-4b23-8b2a-70aab8dffc80.png",
+      "pixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "path": "shared/Weiter-gold.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/canonical/weiter.png",
+      "bytes": 1264897,
+      "sha256": "755d91a087f199d16e37714a71a345dd85c24e955798671718982df47a407398",
+      "imageOriginal": "generated/공통UI정본/exec-bc07d5ce-f90b-44b3-91c2-a019cbedc264.png",
+      "pixels": [
+        2148,
+        732
+      ]
+    },
+    {
+      "path": "shared/Weiter-green.png",
+      "role": "component-of-approved-design",
+      "source": "generated/01a22d3f-6cc7-78c3-87e3-cbe0edb94dda/exec-51322d09-63f6-41ca-a0e7-2f5d5770687f.png",
+      "bytes": 1189317,
+      "sha256": "3c7cc036618f3789a53ee46843c218d2e5ca722fad74213e3d11a266fe4c6bcb",
+      "pixels": [
+        2148,
+        732
+      ]
+    },
+    {
+      "path": "shared/yeopjeon-front.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/lernpfad-cheongu-A1-1-review/canonical/coin.png",
+      "bytes": 2512559,
+      "sha256": "c187032485925a52d6a6148fdeea11382a95648f0c37eecdfd1cd5654959f40f",
+      "imageOriginal": "generated/공통UI정본/yeopjeon-front.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    }
+  ]
+}
