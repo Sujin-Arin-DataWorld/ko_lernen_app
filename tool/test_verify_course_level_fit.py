@@ -1,6 +1,16 @@
 import unittest
+from unittest.mock import patch
 
-from tool.verify_course_level_fit import missing_token, nearest_option
+from tool.verify_course_level_fit import missing_token, nearest_option, skill_links
+
+
+class StandardMappingTest(unittest.TestCase):
+    def test_supplemental_activity_counts_only_for_its_primary_skill(self):
+        unit = {"items": [{"id": "read", "skill": "reading"}],
+                "objectivePractice": [{"id": "hear", "skill": "listening"}]}
+        with patch("tool.verify_course_level_fit.MAP", {"L1": ["L01.U06"], "W1": ["L01.U06"]}):
+            links = skill_links({"L01.U06": unit})
+        self.assertEqual([link["primary_skill_items"] for link in links], ["hear", ""])
 
 
 class AnswerProbeTest(unittest.TestCase):
