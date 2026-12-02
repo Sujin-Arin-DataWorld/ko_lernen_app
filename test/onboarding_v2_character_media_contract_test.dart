@@ -12,6 +12,7 @@ import 'package:ko_lernen_app/features/onboarding_v2/onboarding_journey_state.da
 import 'package:ko_lernen_app/l10n/generated/app_localizations.dart';
 import 'package:ko_lernen_app/models/learner_level.dart';
 import 'package:ko_lernen_app/screens/intro_gate_screen.dart';
+import 'package:ko_lernen_app/screens/spielprofil/spielprofil_screen.dart';
 import 'package:ko_lernen_app/screens/onboarding_v2/onboarding_character_media.dart';
 import 'package:ko_lernen_app/screens/onboarding_v2/c_intro_art.dart';
 import 'package:ko_lernen_app/screens/onboarding_v2/onboarding_companion_screen.dart';
@@ -103,14 +104,13 @@ void main() {
       SharedPreferences.setMockInitialValues({'kl_consent_accepted': true});
       await Storage.init();
       final initialState =
-          OnboardingJourneyState.initial(
-            DateTime.utc(2026, 9, 10, 12),
-          ).copyWith(
-            phase: OnboardingPhase.companion,
-            storyPage: StoryPageId.heritageJourney,
-            purposeDraft: OnboardingPurpose.dailyTravel,
-            levelDraft: LearnerLevel.a1,
-          );
+          OnboardingJourneyState.initial(DateTime.utc(2026, 9, 10, 12))
+              .copyWith(
+                phase: OnboardingPhase.companion,
+                storyPage: StoryPageId.heritageJourney,
+                purposeDraft: OnboardingPurpose.dailyTravel,
+                levelDraft: LearnerLevel.a1,
+              );
       final repository = _DelayedJourneyRepository(initialState);
       final coordinator = FirstRunCoordinator(
         repository: repository,
@@ -178,13 +178,14 @@ void main() {
         find.byKey(const ValueKey('onboarding-v2-companion-continue')),
       );
       await tester.pump();
-      await _releaseSaves(tester, repository, count: 5);
+      await _releaseSaves(tester, repository, count: 6);
       await tester.pump();
 
-      expect(repository.state?.phase, OnboardingPhase.gate);
+      expect(repository.state?.phase, OnboardingPhase.complete);
       expect(repository.state?.companionDraft, OnboardingCompanion.taego);
       expect(find.byType(OnboardingCompanionConfirmationScreen), findsNothing);
-      expect(find.byType(IntroGateScreen), findsOneWidget);
+      expect(find.byType(IntroGateScreen), findsNothing);
+      expect(find.byType(SpielprofilScreen), findsOneWidget);
       expect(tester.takeException(), isNull);
       semantics.dispose();
     },
@@ -198,14 +199,13 @@ void main() {
       SharedPreferences.setMockInitialValues({'kl_consent_accepted': true});
       await Storage.init();
       final initialState =
-          OnboardingJourneyState.initial(
-            DateTime.utc(2026, 9, 10, 12),
-          ).copyWith(
-            phase: OnboardingPhase.companion,
-            storyPage: StoryPageId.heritageJourney,
-            purposeDraft: OnboardingPurpose.dailyTravel,
-            levelDraft: LearnerLevel.a1,
-          );
+          OnboardingJourneyState.initial(DateTime.utc(2026, 9, 10, 12))
+              .copyWith(
+                phase: OnboardingPhase.companion,
+                storyPage: StoryPageId.heritageJourney,
+                purposeDraft: OnboardingPurpose.dailyTravel,
+                levelDraft: LearnerLevel.a1,
+              );
       final repository = _DelayedJourneyRepository(initialState);
       final coordinator = FirstRunCoordinator(
         repository: repository,
@@ -273,13 +273,14 @@ void main() {
 
       await tester.tap(continueButton);
       await tester.pump();
-      await _releaseSaves(tester, repository, count: 5);
+      await _releaseSaves(tester, repository, count: 6);
       await tester.pump();
 
-      expect(repository.state?.phase, OnboardingPhase.gate);
+      expect(repository.state?.phase, OnboardingPhase.complete);
       expect(repository.state?.companionDraft, OnboardingCompanion.taego);
       expect(find.byType(OnboardingCompanionConfirmationScreen), findsNothing);
-      expect(find.byType(IntroGateScreen), findsOneWidget);
+      expect(find.byType(IntroGateScreen), findsNothing);
+      expect(find.byType(SpielprofilScreen), findsOneWidget);
       expect(tester.takeException(), isNull);
       semantics.dispose();
     },

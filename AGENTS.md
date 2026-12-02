@@ -712,3 +712,10 @@ graphify-out 전체가 추적 중이었고 `.gitignore` 항목이 없었으며 g
 커밋에 얹어 함께 커밋한다. 이전의 세션당 40MB 대비 1/40 이다.
 히스토리에 이미 박힌 3.7GB 는 남아 있고,
 줄이려면 `filter-repo` + force-push 가 필요하다 (원격 `origin`·`ci`·`archive` 3개가 걸려 별건).
+
+## Einleitung·Spielprofil CTA 원본
+
+- 기본 글자 크기의 버튼은 글자까지 완성된 원본 PNG 한 장을 표시한다. 청동판 기준은 `assets/illustrations/cta_masters/bronze.png`, 독일어 금색 Weiter는 `assets/illustrations/cta_masters/gold-weiter.png`이다.
+- 새 화면은 `SoriCtaFace`에서 중앙 이미지 목록을 조회한다. 같은 문구·형태가 있으면 그 파일을 재사용한다. 청동판이나 양각 글자를 Figma, Flutter, 그림 스크립트로 다시 만들지 않는다.
+- 새 문구에 이미지가 필요하면 동일한 무문자 원본과 기존 완성 PNG를 참조해 ImageGen으로 문구 하나당 한 번 제작하고 공통 목록에 등록한다. 화면을 잘라 쓰지 않는다. 시스템 글자 확대는 읽을 수 있는 네이티브 텍스트를 유지한다.
+- 원본 해시, 등록된 이미지와 접근성은 `flutter test test/cta_plaque_test.dart`로 검사한다.

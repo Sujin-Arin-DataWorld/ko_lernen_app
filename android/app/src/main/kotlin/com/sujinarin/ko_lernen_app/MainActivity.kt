@@ -30,6 +30,16 @@ class MainActivity : FlutterActivity() {
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "hangul_sori/facebook_configuration")
+            .setMethodCallHandler { call, result ->
+                if (call.method == "isConfigured") {
+                    val id = getString(R.string.facebook_app_id)
+                    result.success(id.matches(Regex("[1-9][0-9]*")) &&
+                        getString(R.string.facebook_client_token).isNotBlank())
+                } else {
+                    result.notImplemented()
+                }
+            }
         proofreadingChannel =
             MethodChannel(
                 flutterEngine.dartExecutor.binaryMessenger,

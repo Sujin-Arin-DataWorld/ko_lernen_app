@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 
 import '../../l10n/generated/app_localizations.dart';
 import '../../widgets/sori/intro_motion.dart';
-import '../../widgets/sori/button.dart';
 import '../../widgets/sori/window_class.dart';
 import 'c_intro_art.dart';
 import 'onboarding_v2_presentation.dart';
@@ -740,9 +739,7 @@ class IntroReferenceLevelSheet extends StatelessWidget {
                 0,
                 64,
                 48,
-                Semantics(
-                  button: true,
-                  label: t.btnClose,
+                ExcludeSemantics(
                   child: GestureDetector(
                     behavior: HitTestBehavior.opaque,
                     onTap: onClose,
@@ -776,24 +773,14 @@ class IntroReferenceLevelSheet extends StatelessWidget {
                 ),
               ),
               Positioned(
-                left: 307 * s,
+                right: 16 * s,
                 top: 50 * s - 24,
-                width: 79 * s,
+                width: 48,
                 height: 48,
-                child: SoriTextAction(
+                child: CloseButton(
                   key: const ValueKey('c-onboarding-sheet-close'),
-                  label: t.btnClose,
+                  color: IntroPalette.ink,
                   onPressed: onClose,
-                  style: TextButton.styleFrom(
-                    padding: EdgeInsets.zero,
-                    alignment: Alignment.centerRight,
-                  ),
-                  maxLines: 1,
-                  softWrap: false,
-                  textStyle: IntroTypography.localized(
-                    context,
-                    IntroTypography.sheetClose(s),
-                  ),
                 ),
               ),
               at(

@@ -36,6 +36,13 @@ typedef ProfilePlacementInitializer =
     Future<void> Function(String levelCode, {required bool syncBrowseLevel});
 
 String _providerLabel(AppL10n t, AuthProviderState providers) {
+  if (providers.isFacebookLinked) {
+    return [
+      if (providers.isGoogleLinked) t.authProviderGoogle,
+      if (providers.isAppleLinked) t.authProviderApple,
+      'Facebook',
+    ].join(' · ');
+  }
   if (providers.isGoogleLinked && providers.isAppleLinked) {
     return t.authProviderGoogleAndApple;
   }

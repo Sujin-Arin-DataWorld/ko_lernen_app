@@ -1,7 +1,7 @@
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/foundation.dart';
 
-enum AccountLinkProvider { google, apple }
+enum AccountLinkProvider { google, apple, facebook }
 
 sealed class AnonymousCredentialLinkResult {
   const AnonymousCredentialLinkResult();
@@ -109,6 +109,9 @@ Future<AnonymousCredentialLinkResult> _attemptAnonymousCredentialLink<T>({
     if (currentUid() != sourceUid) {
       throw const AccountLinkSafetyFailure();
     }
-    return ExistingAccountLinkConflict(provider, credential: credential);
+    return ExistingAccountLinkConflict(
+      provider,
+      credential: credential ?? error.credential,
+    );
   }
 }

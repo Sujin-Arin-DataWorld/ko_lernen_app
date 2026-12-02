@@ -1,5 +1,7 @@
+import 'dart:convert';
 import 'dart:io';
 
+import 'package:crypto/crypto.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 /// 번들에 들어가는데 아무도 안 부르는 에셋을 잡는 **전 폴더** 가드.
@@ -110,6 +112,7 @@ void main() {
           .whereType<File>()
           .where((f) => f.path.endsWith('.dart'))
           .map((f) => f.readAsStringSync()),
+      File('assets/spielprofil/layout.json').readAsStringSync(),
       File(
         'assets/illustrations/concept_c/approved_20261018/figma-assets.json',
       ).readAsStringSync(),
@@ -122,6 +125,54 @@ void main() {
         .map((m) => m.group(1)!)
         .toList();
   });
+
+  test(
+    'approved profile images match both the runtime layers and the bundle',
+    () {
+      const manifest = 'assets/spielprofil/layout.json';
+      expect(libSource, contains(manifest));
+      final data = jsonDecode(File(manifest).readAsStringSync()) as Map;
+      final referenced = <String>{
+        for (final screen in data['screens'] as List)
+          for (final layer in screen['layers'] as List)
+            for (final key in ['asset', 'visualAsset'])
+              if (layer[key] is String) layer[key] as String,
+      };
+      final files = Directory('assets/spielprofil')
+          .listSync()
+          .whereType<File>()
+          .where((f) => f.path.endsWith('.webp'))
+          .map((f) => f.path.replaceAll('\\', '/'))
+          .toSet();
+      expect(referenced, files);
+      final approved = jsonDecode(
+        File('tool/spielprofil_approved_assets.json').readAsStringSync(),
+      ) as Map;
+      final artwork = approved['assets'] as Map;
+      expect(
+        artwork.keys
+            .whereType<String>()
+            .where((s) => s.startsWith('assets/spielprofil/'))
+            .toSet(),
+        files,
+      );
+      for (final entry in artwork.entries) {
+        final image = File(entry.key as String);
+        expect(
+          sha256.convert(image.readAsBytesSync()).toString(),
+          entry.value['sha256'],
+          reason: image.path,
+        );
+        if (entry.value['source'] case final String source) {
+          expect(
+            sha256.convert(File(source).readAsBytesSync()).toString(),
+            entry.value['sourceSha256'],
+            reason: source,
+          );
+        }
+      }
+    },
+  );
 
   test('pubspec 에 등록된 에셋 폴더를 실제로 찾았다', () {
     // 이 가드가 조용히 0 개를 훑고 통과하는 사고를 막는다.

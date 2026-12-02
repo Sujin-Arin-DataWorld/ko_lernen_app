@@ -8,8 +8,11 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ko_lernen_app/l10n/generated/app_localizations.dart';
 import 'package:ko_lernen_app/models/learner_level.dart';
+import 'package:ko_lernen_app/services/palette_service.dart';
+import 'package:ko_lernen_app/theme.dart';
 import 'package:ko_lernen_app/screens/onboarding_v2/c_intro_art.dart';
 import 'package:ko_lernen_app/screens/onboarding_v2/c_onboarding.dart';
+import 'package:ko_lernen_app/widgets/sori/cta_plaque.dart';
 import 'package:ko_lernen_app/screens/onboarding_v2/onboarding_companion_screen.dart';
 import 'package:ko_lernen_app/screens/onboarding_v2/onboarding_games_demo.dart';
 import 'package:ko_lernen_app/screens/onboarding_v2/onboarding_setup_screen.dart';
@@ -99,7 +102,22 @@ void main() {
           );
           expect(action.hitTestable(), findsOneWidget);
           expect(tester.getSize(action).height, greaterThanOrEqualTo(48));
+          if (configuration.scale == 1) {
+            expect(tester.getSize(action).width, 308);
+            expect(tester.getCenter(action).dx, configuration.width / 2);
+          }
+          _expectWholeWords(
+            tester,
+            find.text('${page.toString().padLeft(2, '0')}/07'),
+          );
+          final face = tester.widget<SoriCtaFace>(
+            find.descendant(of: action, matching: find.byType(SoriCtaFace)),
+          );
+          expect(face.metal, page == 7 ? CtaMetal.bronze : CtaMetal.gold);
           if (configuration.width == 320 && configuration.scale == 2) {
+            if (page == 7) {
+              expect(tester.getSize(action).height, lessThan(140));
+            }
             if (page == 1) {
               for (final purpose in copy.setup.purposes) {
                 final card = find.byKey(
@@ -236,6 +254,12 @@ void main() {
       );
       expect(companionScrolls, findsNothing);
       Map<String, Object> geometry() => {
+        'confirmButton': () {
+          final rect = tester.getRect(
+            find.byKey(const ValueKey('onboarding-v2-companion-continue')),
+          );
+          return [rect.left, rect.top, rect.width, rect.height];
+        }(),
         'scrollOffset': 0.0,
         'maxScrollExtent': 0.0,
         'viewportHeight': tester
@@ -296,6 +320,7 @@ void main() {
             stubSoriSpeech();
             final t = lookupAppL10n(Locale(configuration.language));
             final copy = onboardingV2Copy(t);
+            var continued = false;
             final Widget screen = switch (page) {
               1 => OnboardingSetupScreen(
                 copy: copy,
@@ -316,7 +341,7 @@ void main() {
                 copy: copy,
                 pageIndex: page - 2,
                 selectedLevel: LearnerLevel.a2,
-                onContinue: (_) {},
+                onContinue: (_) => continued = true,
                 onPrevious: (_) {},
               ),
             };
@@ -395,6 +420,19 @@ void main() {
               bodyRect.bottom,
               lessThanOrEqualTo(tester.getRect(action).top),
             );
+            if (page == 3) {
+              final listen = find.byKey(
+                const ValueKey('c-onboarding-original-listen'),
+              );
+              await tester.ensureVisible(listen);
+              await tester.pumpAndSettle();
+              expect(listen.hitTestable(), findsOneWidget);
+            }
+            if (page == 3 || page == 4) {
+              await tester.ensureVisible(action);
+              await tester.tap(action);
+              expect(continued, isTrue);
+            }
           },
         );
       }
@@ -471,6 +509,13 @@ void main() {
           find.byKey(const ValueKey('c-onboarding-change-level')),
         );
         await tester.pumpAndSettle();
+        final close = find.byKey(const ValueKey('c-onboarding-sheet-close'));
+        expect(close.hitTestable(), findsOneWidget);
+        expect(tester.getSize(close), const Size.square(48));
+        expect(
+          find.descendant(of: close, matching: find.byType(CloseButtonIcon)),
+          findsOneWidget,
+        );
         await _tap(tester, 'onboarding-v2-level-C2');
         expect(
           selected,
@@ -596,7 +641,22 @@ void main() {
       }
       expect(tester.takeException(), isNull, reason: 'preview ${index + 2}');
       if (index != 2) {
-        await tester.tap(find.text(lookupAppL10n(const Locale('de')).btnClose));
+        final close = find.byKey(const ValueKey('c-onboarding-sheet-close'));
+        expect(close.hitTestable(), findsOneWidget);
+        expect(tester.getSize(close).width, 264);
+        expect(tester.getSize(close).height, greaterThanOrEqualTo(48));
+        if (captureDirectory.isNotEmpty) {
+          await settleEinleitungCaptureAssets(tester);
+          await expectLater(
+            find.byType(MaterialApp),
+            matchesGoldenFile(
+              Uri.file(
+                '$captureDirectory/intro-preview-0${index + 2}-de-390-844-1x.png',
+              ),
+            ),
+          );
+        }
+        await tester.tap(close);
         await tester.pumpAndSettle();
       }
       await _tap(tester, 'onboarding-v2-story-next');
@@ -650,8 +710,8 @@ void main() {
         Tristate.isTrue,
       );
       expect(
-        find.text(lookupAppL10n(const Locale('de')).onboardingDemoStop),
-        findsOneWidget,
+        tester.getSemantics(listen).getSemanticsData().label,
+        lookupAppL10n(const Locale('de')).onboardingDemoStop,
       );
       expect(find.byType(BottomSheet), findsNothing);
       await _tap(tester, 'c-onboarding-original-listen');
@@ -860,6 +920,10 @@ Future<void> _pump(
     MaterialApp(
       debugShowCheckedModeBanner: false,
       locale: Locale(language),
+      theme: AppTheme.lightFor(
+        PaletteVariant.dancheong,
+        locale: Locale(language),
+      ),
       supportedLocales: AppL10n.supportedLocales,
       localizationsDelegates: AppL10n.localizationsDelegates,
       builder: (context, child) => MediaQuery(
