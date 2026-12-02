@@ -20,6 +20,8 @@ import re
 import sys
 from pathlib import Path
 
+from check_intro_specs import validate as validate_intro
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 ORDER = ["1-1", "1-2", "2-1", "2-2", "3-1", "3-2", "4-1", "4-2", "5-1", "5-2", "6-1", "6-2"]
@@ -77,6 +79,16 @@ def main() -> int:
         level = path.stem.split("_", 1)[1]
         grade = 0 if level == "intro" else int(level[0])
         text = path.read_text(encoding="utf-8")
+        if lid == "L00":
+            try:
+                intro_errors = validate_intro(text)
+            except ValueError as error:
+                intro_errors = [str(error)]
+            for error in intro_errors:
+                print(f"{lid}: {error}")
+            bad += len(intro_errors)
+            if not intro_errors:
+                print(f"{lid}: 40 required jamo and nine unseen transfer examples verified")
         if "## 단원 명세" not in text:
             print(f"{lid}: 단원 명세 없음")
             continue

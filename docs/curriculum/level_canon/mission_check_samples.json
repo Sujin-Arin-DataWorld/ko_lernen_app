@@ -1,0 +1,467 @@
+{
+  "L01.U06": {
+    "sourceKo": "안내판\n1층　문구점　공책 2,000원\n3층　서점　한국어 책 5,000원",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "한국어 책은 몇 층에 있어요?",
+        "de": "Welche Etage ist auf dem Schild für das Koreanischbuch angegeben?",
+        "en": "Which floor is the Korean book on?"
+      },
+      "sampleAnswerKo": "삼 층에 있어요.",
+      "feedback": {
+        "ko": "‘서점’ 앞의 3을 읽어 보세요. ‘삼 층’이나 ‘3층’도 맞아요.",
+        "de": "Vor 서점 steht die 3. 삼 층 und 3층 passen beide.",
+        "en": "Look for the 3 before 서점. Accept 삼 층 or 3층."
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "소피가 “한국어 책은 얼마예요?”라고 물어요. 가격을 소리 내어 말해 보세요.",
+        "de": "Sophie fragt nach dem Preis des Koreanischbuchs. Sag ihr den Preis auf Koreanisch.",
+        "en": "Sophie asks how much the Korean book costs. Tell her the price in Korean."
+      },
+      "sampleAnswerKo": "오천 원이에요.",
+      "feedback": {
+        "ko": "책 가격은 5,000원이에요. ‘오천 원’도 좋아요. 공책은 이천 원이에요.",
+        "de": "Das Buch kostet 오천 원. Auch diese kurze Antwort passt. 이천 원 ist der Preis des Hefts.",
+        "en": "The book costs 오천 원. That short answer works too. 이천 원 is the price of the notebook."
+      }
+    }
+  },
+  "L02.U02": {
+    "sourceKo": "소피: 요즘 수영을 배우고 있어요. 이번 토요일에는 친구랑 등산을 할 거예요.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "소피는 요즘 뭐 해요? 토요일에는 뭐 할 거예요?",
+        "de": "Was macht Sophie zurzeit? Was hat sie am Samstag vor?",
+        "en": "What is Sophie doing these days? What is she planning for Saturday?"
+      },
+      "sampleAnswerKo": "요즘 수영을 배워요. 토요일에는 등산을 할 거예요.",
+      "feedback": {
+        "ko": "지금 배우는 것은 수영이에요. 등산은 토요일 계획이에요.",
+        "de": "Schwimmen lernt sie gerade. Die Wanderung ist für Samstag geplant.",
+        "en": "She’s learning to swim now. The hike is her plan for Saturday."
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "소피에게 요즘 하는 취미와 이번 주말 계획을 말해 보세요.",
+        "de": "Erzähl Sophie von deinem Hobby und deinem Plan fürs Wochenende.",
+        "en": "Tell Sophie about a current hobby and your plan for the weekend."
+      },
+      "sampleAnswerKo": "요즘 요리를 배우고 있어요. 주말에는 친구랑 김밥을 만들 거예요.",
+      "feedback": {
+        "ko": "자기 이야기로 바꿔도 돼요. 지금 하는 일과 주말 계획을 구별해 보세요.",
+        "de": "Eigene Angaben passen. Mach deutlich, was du jetzt machst und was du vorhast.",
+        "en": "Use your own details. Make it clear what you do now and what you plan to do."
+      }
+    }
+  },
+  "L03.U01": {
+    "sourceKo": "마리아: 아린 생일이 내일이에요. 아린은 꽃을 좋아해요. 단 음식은 먹지 않아요. 꽃이나 케이크는 어때요?",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "둘 중에 어떤 선물이 아린에게 더 잘 맞아요? 이유도 말해 보세요.",
+        "de": "Welches der beiden Geschenke passt besser zu Arin? Warum?",
+        "en": "Which of the two gifts suits Arin better? Why?"
+      },
+      "sampleAnswerKo": "꽃이 좋아요. 아린은 꽃을 좋아하고 단 음식은 먹지 않아요.",
+      "feedback": {
+        "ko": "꽃과 케이크 중에서 고르고, 글에 나온 아린의 취향을 이유로 들어요.",
+        "de": "Wähle zwischen Blumen und Kuchen und begründe deine Wahl mit Arins Vorlieben.",
+        "en": "Choose flowers or cake and use Arin’s preferences to explain why."
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "책을 좋아하는 친구의 생일이에요. 선물 두 가지를 제안한 뒤 하나를 고르고 이유를 말하세요.",
+        "de": "Ein Freund oder eine Freundin liest gern. Schlage zwei Geburtstagsgeschenke vor, wähle eines und begründe deine Wahl.",
+        "en": "A friend who likes reading has a birthday coming up. Suggest two gifts, choose one and say why."
+      },
+      "sampleAnswerKo": "책이나 컵은 어때요? 친구가 책을 좋아해서 책을 살 거예요.",
+      "feedback": {
+        "ko": "두 가지 제안과 마지막 선택이 들리면 돼요. 자기 이유도 말해 보세요.",
+        "de": "Nenne beide Vorschläge, deine Wahl und den Grund dafür.",
+        "en": "Give both suggestions, your choice and your reason."
+      }
+    }
+  },
+  "L04.U01": {
+    "sourceKo": "현우: 작년에 부산에 가 봤어요. 경주에는 아직 못 가 봤어요. 이번 방학에 경주에 가려고 해요.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "현우가 가 본 곳과 앞으로 가려는 곳을 각각 고르세요. 부산 / 경주",
+        "de": "Ordne 부산 und 경주 zu. Wo war Hyeonu schon und wohin möchte er fahren?",
+        "en": "Match 부산 and 경주. Which has Hyeonu visited and which does he plan to visit?"
+      },
+      "sampleAnswerKo": "가 본 곳은 부산이고 가려는 곳은 경주예요.",
+      "feedback": {
+        "ko": "‘가 봤어요’는 경험이고 ‘가려고 해요’는 계획이에요.",
+        "de": "가 봤어요 bezeichnet eine Erfahrung, 가려고 해요 einen Plan.",
+        "en": "가 봤어요 describes experience. 가려고 해요 expresses a plan."
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "여행에서 가 본 곳 한 곳과 다음에 가고 싶은 곳 한 곳을 현우에게 소개하세요. 가상의 여행이어도 돼요.",
+        "de": "Erzähl Hyeonu von einem Ort, an dem du warst, und einem Ziel für die nächste Reise. Du kannst Orte erfinden.",
+        "en": "Tell Hyeonu one place you’ve visited and one you’d like to visit next. An imaginary trip is fine."
+      },
+      "sampleAnswerKo": "서울에 가 본 적이 있어요. 다음에는 제주도에 가려고 해요.",
+      "feedback": {
+        "ko": "어느 곳이 경험이고 어느 곳이 다음 여행지인지 들리도록 말해 보세요.",
+        "de": "Mach hörbar, welcher Ort zu einer Erfahrung und welcher zu deinem Plan gehört.",
+        "en": "Make it clear which place belongs to your experience and which to your plan."
+      }
+    }
+  },
+  "L05.U02": {
+    "sourceKo": "현우: 퇴근하면 한동안 일 생각만 해요. 그런데 저녁에 한강을 따라 걷고 나면 마음이 가벼워져요. 그래서 수요일 저녁은 비워 둬요.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "현우가 수요일 저녁을 비워 두는 이유를 산책 전후의 변화로 설명하세요.",
+        "de": "Warum hält Hyeonu sich den Mittwochabend frei? Beschreibe, was sich durch den Spaziergang ändert.",
+        "en": "Why does Hyeonu keep Wednesday evening free? Explain what changes after his walk."
+      },
+      "sampleAnswerKo": "퇴근 뒤에는 일 생각이 나지만 걷고 나면 마음이 가벼워져서 산책할 시간을 비워 둬요.",
+      "feedback": {
+        "ko": "걷는 장소만 말하면 이유가 빠져요. 걷기 전과 후의 마음을 비교하세요.",
+        "de": "Der Ort allein erklärt den Grund noch nicht. Vergleiche seine Stimmung vor und nach dem Spaziergang.",
+        "en": "The location alone doesn’t explain why. Compare his mood before and after the walk."
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "친구에게 쉬는 날에 즐기는 활동을 소개하고 그 활동을 하고 나면 무엇이 달라지는지 말하세요.",
+        "de": "Erzähl von einer Freizeitbeschäftigung und davon, was sich danach für dich ändert.",
+        "en": "Tell a friend about something you do in your free time and what changes for you afterward."
+      },
+      "sampleAnswerKo": "저는 쉬는 날에 기타를 쳐요. 좋아하는 곡을 치고 나면 복잡했던 생각이 정리돼요.",
+      "feedback": {
+        "ko": "취미 이름과 그 뒤에 느끼는 변화를 연결해 보세요.",
+        "de": "Verbinde die Beschäftigung mit dem, was du danach bemerkst.",
+        "en": "Connect the activity to a change you notice afterward."
+      }
+    }
+  },
+  "L06.U02": {
+    "sourceKo": "영상 자막 · 팬에 기름을 두르고 양파부터 볶아요. 양파가 부드러워지면 간장을 넣어요. 간장이 타지 않도록 불을 약하게 줄여요.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "간장은 언제 넣나요? 그다음 불을 줄이는 이유는 무엇인가요?",
+        "de": "Wann kommt die Sojasoße dazu und warum wird die Hitze dann reduziert?",
+        "en": "When is the soy sauce added, and why is the heat reduced next?"
+      },
+      "sampleAnswerKo": "양파가 부드러워지면 넣어요. 간장이 타지 않도록 불을 줄여요.",
+      "feedback": {
+        "ko": "양파의 상태와 불을 줄이는 목적을 모두 짚으세요.",
+        "de": "Nenne den Zustand der Zwiebeln und den Grund für die geringere Hitze.",
+        "en": "Identify the state of the onions and the reason for lowering the heat."
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "친구가 간장부터 부으려고 해요. 자막을 보지 않고 순서와 주의할 점을 알려 주세요.",
+        "de": "Jemand möchte die Sojasoße zuerst hineingießen. Erkläre ohne Untertitel die Reihenfolge und worauf man achten muss.",
+        "en": "A friend is about to add the soy sauce first. Without looking at the captions, explain the order and what to watch out for."
+      },
+      "sampleAnswerKo": "먼저 양파를 볶아. 부드러워지면 간장을 넣고, 타지 않도록 불을 줄여.",
+      "feedback": {
+        "ko": "양파와 간장의 순서가 바뀌지 않았는지 확인하세요. 친구에게 해요체로 설명해도 돼요.",
+        "de": "Prüfe die Reihenfolge von Zwiebeln und Sojasoße. Auch eine Erklärung im 해요-Stil passt.",
+        "en": "Check the order of the onions and the soy sauce. Polite 해요-style also works."
+      }
+    }
+  },
+  "L07.U01": {
+    "sourceKo": "소피는 모임에서 말수가 적었다. 발표 자료가 사라지자 소피는 당황한 팀원에게 자기 메모를 건넸다. 발표가 끝날 때까지 옆자리에 남았다.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "말수가 적었다는 관찰과 배려심이 있다는 해석을 구별하세요. 어떤 행동이 두 번째 판단을 뒷받침하나요?",
+        "de": "Unterscheide Beobachtung und Deutung. Welches Verhalten spricht dafür, dass Sophie rücksichtsvoll war?",
+        "en": "Distinguish observation from interpretation. Which action supports the idea that Sophie was considerate?"
+      },
+      "sampleAnswerKo": "말수가 적었다는 것은 관찰이다. 메모를 건네고 곁에 남은 행동을 보고 배려심이 있다고 해석할 수 있다.",
+      "feedback": {
+        "ko": "성격을 설명할 때 근거가 된 장면도 짚으세요.",
+        "de": "Beziehe dich beim Beschreiben der Eigenschaft auf eine konkrete Handlung.",
+        "en": "Point to a specific action when describing the trait."
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "다른 팀원에게 소피의 첫인상과 지금의 인상을 설명하세요. 두 인상이 달라진 이유를 행동 한 가지로 뒷받침하세요.",
+        "de": "Beschreibe einem Teammitglied deinen ersten und deinen jetzigen Eindruck von Sophie. Begründe den Unterschied mit einer Handlung.",
+        "en": "Tell a teammate your first and current impressions of Sophie. Explain the difference with one action."
+      },
+      "sampleAnswerKo": "처음에는 조용해 보였어요. 그런데 자기 메모를 건네는 걸 보고 다른 사람을 잘 살피는 사람이라는 생각이 들었어요.",
+      "feedback": {
+        "ko": "첫인상은 ‘보였다’처럼 표현하고 나중 판단에는 행동을 근거로 들어 보세요.",
+        "de": "Kennzeichne den ersten Eindruck als Eindruck und stütze die spätere Einschätzung auf eine Handlung.",
+        "en": "Mark the first impression as an impression and ground the later judgment in an action."
+      }
+    }
+  },
+  "L08.U01": {
+    "sourceKo": "아린은 집에서 가까운 일자리와 멀지만 배울 기회가 많은 일자리 중에서 고민한다. 아린은 가족과 저녁을 보내는 일이 중요하지만, 출근 일수를 조정할 수 있다면 먼 곳도 고려하겠다고 했다.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "아린이 중요하게 여기는 가치와 선택을 바꿀 수 있는 조건을 구별하세요.",
+        "de": "Was ist Arin wichtig und unter welcher Bedingung käme die andere Stelle infrage?",
+        "en": "What matters to Arin, and under what condition would the other job be an option?"
+      },
+      "sampleAnswerKo": "가족과 저녁을 보낼 시간은 중요하지만 출근 일수를 조정할 수 있다면 먼 직장도 생각해 볼 수 있어요.",
+      "feedback": {
+        "ko": "중요하게 여기는 것과 조정할 수 있는 것을 나누어 설명하세요.",
+        "de": "Trenne das persönliche Anliegen von der verhandelbaren Bedingung.",
+        "en": "Separate the underlying value from the condition that can be adjusted."
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "두 일자리 중 하나를 골라 보세요. 자기 기준을 설명하고 어떤 조건이면 선택을 바꿀지도 말하세요.",
+        "de": "Entscheide dich für eine der beiden Stellen. Erkläre deinen Maßstab und eine Bedingung, unter der du anders entscheiden würdest.",
+        "en": "Choose one job. Explain your priority and a condition that would make you reconsider."
+      },
+      "sampleAnswerKo": "저는 가까운 곳을 고르겠어요. 가족과 보내는 시간이 중요해요. 다만 먼 곳에서 주 이틀만 출근해도 된다면 다시 생각해 볼 것 같아요.",
+      "feedback": {
+        "ko": "어느 쪽을 골라도 돼요. 가치, 선택, 선택을 바꿀 조건이 연결되는지 확인하세요.",
+        "de": "Beide Stellen sind möglich. Verbinde Wert, Entscheidung und Bedingung nachvollziehbar.",
+        "en": "Either job works. Connect your value, decision and condition clearly."
+      }
+    }
+  },
+  "L09.U01": {
+    "sourceKo": "진로 모임 설문(수업용 가상 자료) · 응답자 20명 중 12명이 연봉보다 배울 기회를 우선한다고 답했다. 응답자는 모두 직무 교육 설명회 참석자였다. 마리아는 이전 직장에서 멘토와 함께 일한 기간에 가장 많이 배웠다고 했다.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "설문과 마리아의 경험은 각각 어떤 주장을 뒷받침하며, 누구에게까지 일반화할 수 있나요?",
+        "de": "Was stützen Umfrage und Erfahrungsbericht jeweils, und wie weit lassen sich die Aussagen verallgemeinern?",
+        "en": "What does the survey support, what does Maria’s experience support, and how far can either be generalized?"
+      },
+      "sampleAnswerKo": "설문은 교육 설명회 응답자 상당수가 배울 기회를 중시한다는 근거다. 마리아의 말은 멘토가 개인의 성장에 도움이 된 한 사례다. 어느 쪽도 전체 구직자의 순위를 보여 주지는 않는다.",
+      "feedback": {
+        "ko": "응답자 범위와 한 사람의 경험을 구분하세요.",
+        "de": "Unterscheide den Kreis der Befragten vom Einzelfall.",
+        "en": "Distinguish the group surveyed from one person’s experience."
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "진로 모임에 글을 쓰세요. 자신의 선택 기준을 밝히고, 설문 결과와 개인 경험을 서로 다른 근거로 사용하세요. 경험은 가상이어도 돼요.",
+        "de": "Schreib für die Berufsorientierungsgruppe. Nenne dein Kriterium und nutze Umfrage und persönliche Erfahrung als unterschiedliche Belege. Ein erfundenes Beispiel ist möglich.",
+        "en": "Write to the careers group. Give your criterion and use the survey and a personal experience as distinct evidence. The experience may be fictional."
+      },
+      "sampleAnswerKo": "저는 처음 맡는 직무라면 피드백을 받을 기회를 우선하겠습니다. 실습 때 선배의 조언으로 같은 실수를 줄인 경험이 있기 때문입니다. 설명회 설문에서도 20명 중 12명이 배울 기회를 골랐지만, 참석자의 관심이 결과에 영향을 주었을 수 있습니다.",
+      "feedback": {
+        "ko": "숫자, 경험, 자신의 판단이 각각 어떤 역할을 하는지 밝혀 보세요.",
+        "de": "Mach deutlich, wie Zahl, Erfahrung und eigenes Urteil zur Begründung beitragen.",
+        "en": "Show how the figure, your experience and your own judgment each contribute."
+      }
+    }
+  },
+  "L10.U01": {
+    "sourceKo": "소피의 화요일 기록 · 작년에는 퇴근하자마자 짧은 영상을 이어 봤다. 요즘에는 친구가 동네에서 같이 달리자고 한 뒤로 화요일마다 운동화를 챙긴다. 비 오는 날에는 여전히 영상을 본다.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "기록에서 달라진 점 한 가지와 달라지지 않은 조건 한 가지를 찾으세요.",
+        "de": "Was hat sich verändert, und unter welcher Bedingung bleibt Sophie bei ihrer früheren Gewohnheit?",
+        "en": "What has changed, and under what condition does Sophie keep her old habit?"
+      },
+      "sampleAnswerKo": "화요일에는 친구와 달리는 습관이 생겼지만, 비가 오면 예전처럼 영상을 본다.",
+      "feedback": {
+        "ko": "변화의 범위를 화요일과 비 오는 날의 조건에 맞추세요.",
+        "de": "Achte auf den Dienstag und die Ausnahme bei Regen.",
+        "en": "Keep the claim tied to Tuesdays and the exception for rain."
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "소피의 화요일을 짧은 인물 소개 글로 써 보세요. 변화의 계기와 예외를 담고 한 사람의 습관을 세대 전체의 경향으로 넓히지 마세요.",
+        "de": "Schreib ein kurzes Porträt über Sophies Dienstag. Nenne Anlass und Ausnahme und bleib bei diesem Einzelfall.",
+        "en": "Write a short profile of Sophie’s Tuesdays. Include the trigger and the exception, keeping your claim about this one person."
+      },
+      "sampleAnswerKo": "전에는 퇴근하기가 바쁘게 짧은 영상을 켰던 소피가 요즘 화요일이면 운동화를 먼저 찾는다. 동네에서 함께 달리자는 친구의 제안이 계기였다. 비 오는 날엔 여전히 휴대폰으로 영상을 본다.",
+      "feedback": {
+        "ko": "계기, 바뀐 행동, 남아 있는 습관을 하나의 글로 연결하세요.",
+        "de": "Verbinde Anlass, Veränderung und verbliebene Gewohnheit zu einem kurzen Text.",
+        "en": "Connect the trigger, the change and the remaining habit in one short text."
+      }
+    }
+  },
+  "L11.U01": {
+    "sourceKo": "동아리 회의에서 누군가 “현우는 성격 검사에서 내향형이 나왔으니 발표를 맡기기 어렵다”고 말했다. 현우는 낯선 사람과의 즉흥 대화는 부담스럽지만 준비한 발표는 즐긴다고 답했다. 작년 발표의 청중 평가는 아직 확인하지 않았다.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "회의 발언의 숨은 전제를 밝히고, 현우의 답변이 무엇을 반박하며 무엇까지는 입증하지 못하는지 설명하세요.",
+        "de": "Benenne die unausgesprochene Prämisse. Was entkräftet Hyeonus Antwort, und was belegt sie noch nicht?",
+        "en": "Identify the unstated premise. What does Hyeonu’s response challenge, and what does it still not establish?"
+      },
+      "sampleAnswerKo": "내향형이라는 결과가 발표 능력 부족을 뜻한다는 전제가 숨어 있다. 현우의 답변은 즉흥 대화와 준비된 발표를 같은 경험으로 보는 데 반례가 된다. 발표를 즐긴다는 말만으로 실제 수행 수준이 검증되지는 않는다.",
+      "feedback": {
+        "ko": "유형에서 능력을 추정한 과정과 ‘즐긴다’에서 ‘잘한다’를 추정하는 과정을 각각 검토하세요.",
+        "de": "Prüfe beide Schlüsse: vom Typ zur Fähigkeit und von der Freude an einer Aufgabe zur Leistung.",
+        "en": "Examine both inferences: from type to ability and from enjoyment to performance."
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "회의록에 남길 대안을 쓰세요. 역할 배정에 필요한 근거를 제시하고 개인 진술과 검증된 평가를 구별하세요.",
+        "de": "Formuliere einen Vorschlag für das Protokoll. Nenne eine Grundlage für die Rollenvergabe und unterscheide Selbstauskunft von überprüftem Feedback.",
+        "en": "Propose an alternative for the minutes. Give a basis for assigning the role and distinguish self-report from verified feedback."
+      },
+      "sampleAnswerKo": "성격 유형만으로 발표자를 배제하는 것은 근거가 약하다. 현우가 준비한 발표를 즐긴다는 의사는 기록하되 역량 평가와 섞지 말자. 희망자에게 같은 준비 시간을 주고 짧은 시연을 본 뒤 역할을 정하는 편이 타당하다.",
+      "feedback": {
+        "ko": "당사자 의사와 능력의 근거를 따로 적고, 실제 적용할 배정 기준을 제시하세요.",
+        "de": "Halte Wunsch und Leistungsbeleg auseinander und formuliere ein anwendbares Auswahlkriterium.",
+        "en": "Separate preference from evidence of performance and give a workable selection criterion."
+      }
+    }
+  },
+  "L12.U01": {
+    "sourceKo": "국제 독서 모임에서 아린은 다음 모임 날짜를 제안했다. 현우가 “그날은 조금 어렵겠네요”라고 하자 아린은 일정을 그대로 두었다. 모임 뒤 현우는 그 말로 날짜 변경을 부탁했다고 설명했다. 아린은 단지 사정을 알려 준 줄 알았다고 했다.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "두 사람은 같은 말을 어떤 다른 행동으로 받아들였나요? 각자의 해석을 뒷받침하는 단서를 찾으세요.",
+        "de": "Welche zwei Sprechhandlungen haben die Beteiligten in derselben Äußerung erkannt? Belege beide Lesarten mit dem Text.",
+        "en": "What two different speech acts did the participants hear in the same remark? Give evidence for each reading."
+      },
+      "sampleAnswerKo": "현우에게는 날짜를 바꿔 달라는 간접 요청이었다. 아린은 개인 사정을 알리는 말로 이해해서 일정을 유지했다.",
+      "feedback": {
+        "ko": "바란 행동과 실제로 한 행동을 각각 짚으세요. 두 해석을 자기 말로 대비하면 돼요.",
+        "de": "Benenne die erhoffte Reaktion und das tatsächliche Verhalten. Du kannst beide Deutungen in eigenen Worten gegenüberstellen.",
+        "en": "Identify the expected response and what actually happened. Contrast the interpretations in your own words."
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "다음 모임 진행자를 위해 짧은 메모를 쓰세요. 오해가 생긴 이유를 설명하고 상대의 의도를 확인할 말을 제안하세요.",
+        "de": "Schreib der nächsten Gesprächsleitung eine kurze Notiz. Erkläre das Missverständnis und schlage eine klärende Rückfrage vor.",
+        "en": "Write a short note for the next facilitator. Explain the misunderstanding and propose a question to clarify intent."
+      },
+      "sampleAnswerKo": "날짜가 어렵다는 말에서 요청까지 알아들어야 하는지가 두 사람에게 달랐다. 다음에는 “날짜를 바꾸면 참석할 수 있다는 말씀이세요?”라고 확인할 수 있다. 이 사례 하나를 집단 전체의 문화로 일반화하기는 어렵다.",
+      "feedback": {
+        "ko": "발언의 두 해석과 실제 쓸 수 있는 확인 질문이 있으면 돼요. 국적만으로 의도를 단정하지 않아요.",
+        "de": "Erkläre die zwei Lesarten und formuliere eine verwendbare Rückfrage. Die Herkunft allein belegt keine Absicht.",
+        "en": "Explain both readings and give a usable clarifying question. Nationality alone does not establish intent."
+      }
+    }
+  },
+  "L12.U04": {
+    "sourceKo": "가상의 장터 앱은 자체 상품을 검색 결과 맨 위에 놓았다. 입점 상인은 노출 순위의 근거를 공개해 달라고 했다. 운영사는 계산식을 전부 공개하면 순위 조작이 쉬워진다고 답했다. 이용자가 두 상품을 어떻게 비교하는지에 관한 자료는 아직 없다.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "양측이 각각 우려하는 문제는 무엇이며, 지문만으로 판단할 수 없는 영향은 무엇인가요?",
+        "de": "Welche Bedenken haben Händler und Betreiber jeweils? Welche Auswirkung lässt sich aus dem Text nicht ableiten?",
+        "en": "What does each side fear, and what effect cannot be inferred from the text?"
+      },
+      "sampleAnswerKo": "상인은 자체 상품 우대와 불투명한 순위를, 운영사는 순위 조작 가능성을 우려한다. 이 배치가 구매 선택을 얼마나 바꾸는지는 자료가 없다.",
+      "feedback": {
+        "ko": "각자의 이해와 아직 측정하지 않은 구매 영향을 구별하세요.",
+        "de": "Trenne die Interessen beider Seiten von der noch ungeklärten Wirkung auf Kaufentscheidungen.",
+        "en": "Distinguish each side’s interest from the unmeasured effect on purchasing decisions."
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "운영사에 보낼 의견서를 쓰세요. 공개할 정보와 유보할 정보를 나누고, 결정을 바꿀 조건을 제시하세요.",
+        "de": "Schreib dem Betreiber eine Stellungnahme. Begründe, welche Angaben er offenlegen oder zurückhalten sollte und wann du das neu bewerten würdest.",
+        "en": "Write a position statement for the operator. Distinguish what should be disclosed or withheld and say when you would reconsider."
+      },
+      "sampleAnswerKo": "자체 상품을 우선 노출한다는 점과 주요 정렬 기준은 공개하되 세부 가중치는 유보할 수 있다. 표시를 바꾼 뒤 이용자 조사에서 자체 상품이 맨 위에 뜨는 이유를 알아보기 어렵다는 응답이 많다면 표시 방식을 다시 검토하자.",
+      "feedback": {
+        "ko": "공개 범위, 반대 측 우려, 재검토 조건이 논리적으로 연결되면 다른 결론도 가능해요.",
+        "de": "Andere Schlüsse sind möglich, wenn Umfang der Offenlegung, Einwand und Bedingung für eine Neubewertung zusammenpassen.",
+        "en": "Other conclusions work when the scope of disclosure, the objection and the condition for reconsideration fit together."
+      }
+    }
+  },
+  "L12.U05": {
+    "sourceKo": "한 동네의 가상 설문에서 모임에 참여하지 않는 주민은 교통편 부족과 늦은 퇴근을 이유로 들었다. 설문은 도서관 방문자만을 대상으로 했다. 편집자는 ‘고립은 주민 성향 탓’이라는 제목을 제안했다.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "제목의 원인 해석과 응답 내용은 어떻게 다른가요? 표본 때문에 생기는 한계를 하나 설명하세요.",
+        "de": "Worin widerspricht die Überschrift den geschilderten Gründen? Nenne eine Grenze der Stichprobe.",
+        "en": "How does the headline’s explanation differ from the reasons given? Explain one limitation of the sample."
+      },
+      "sampleAnswerKo": "제목은 개인 성향을 원인으로 삼지만 응답에는 이동과 시간의 제약이 나온다. 도서관에 오지 못하는 주민의 경험은 조사에 반영되지 않았다.",
+      "feedback": {
+        "ko": "응답에 실제로 나온 이유와 조사에서 빠질 수 있는 사람을 함께 짚으세요.",
+        "de": "Nenne einen tatsächlich genannten Grund und eine Gruppe, deren Erfahrungen fehlen könnten.",
+        "en": "Identify a reported reason and a group whose experience may be missing."
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "기사의 제목을 다시 쓰고 편집자에게 이유를 설명하세요. 자료가 뒷받침하는 범위와 추가로 들어야 할 목소리를 명시하세요.",
+        "de": "Formuliere eine neue Überschrift und begründe sie gegenüber der Redaktion. Grenze die Aussage ein und benenne eine Gruppe für eine weitere Befragung.",
+        "en": "Rewrite the headline and explain your choice to the editor. Limit the claim to the evidence and name a group to consult next."
+      },
+      "sampleAnswerKo": "‘모임에 못 가는 이유, 시간과 교통도 걸림돌’이 적절하다. 방문자 응답만으로 고립의 원인을 확정할 수 없다. 다음에는 야간 근무자와 이동이 어려운 주민의 경험도 들어볼 필요가 있다.",
+      "feedback": {
+        "ko": "제목과 본문이 같은 범위의 주장을 하는지 확인하세요. 제안한 추가 인터뷰가 어떤 공백을 메우는지도 보세요.",
+        "de": "Prüfe, ob Überschrift und Begründung gleich weit reichen und ob die vorgeschlagene Befragung die Lücke trifft.",
+        "en": "Check that the headline and explanation make claims of the same scope and that the proposed interview addresses the gap."
+      }
+    }
+  },
+  "L12.U06": {
+    "sourceKo": "가상의 학생 식당에서 ‘작은 접시 먼저’ 시범 운영 기간에 잔반은 한 끼 평균 60g에서 45g으로 줄었다. 같은 기간 메뉴도 바뀌었다. 학생회는 배식 줄이 길어졌다는 의견을 접수했지만 대기 시간은 재지 않았다.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "확인된 변화와 아직 검증되지 않은 주장을 구별하세요. 접시 효과만 따로 구하기 어려운 이유는 무엇인가요?",
+        "de": "Trenne beobachtete Veränderungen von ungeprüften Behauptungen. Warum lässt sich die Wirkung der Teller allein nicht bestimmen?",
+        "en": "Distinguish the observed change from unverified claims. Why can’t the effect of plate size be isolated?"
+      },
+      "sampleAnswerKo": "잔반이 평균 15g 줄었다. 메뉴도 바뀌어 감소분 전체를 접시 탓으로 돌릴 수 없다. 대기 시간이 실제로 늘었는지도 측정하지 않았다.",
+      "feedback": {
+        "ko": "두 수치의 차이, 동시에 바뀐 조건, 재지 않은 값을 구별하세요.",
+        "de": "Unterscheide die gemessene Differenz, die zweite Änderung und den nicht erhobenen Wert.",
+        "en": "Separate the measured difference, the other change and the quantity that wasn’t measured."
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "학생회에서 시범 운영의 연장 여부를 제안하세요. 비교 방법과 확대 또는 철회의 조건을 함께 말하세요.",
+        "de": "Empfiehl dem Studierendenrat, ob der Versuch weiterlaufen sollte. Erkläre den Vergleich und eine Bedingung für Ausweitung oder Abbruch.",
+        "en": "Recommend whether the student council should extend the trial. Give a comparison method and a condition for expanding or stopping it."
+      },
+      "sampleAnswerKo": "비교 자료를 얻을 때까지 시범 운영을 연장하자. 메뉴가 같은 날 두 배식대에 크기가 다른 접시를 놓고 잔반과 대기 시간을 함께 재면 된다. 작은 접시에서만 잔반이 줄고 대기 시간이 늘지 않는다면 확대할 만하다.",
+      "feedback": {
+        "ko": "측정 항목과 비교 조건을 명시하고, 결과에 따라 결정이 어떻게 달라질지 말하면 돼요.",
+        "de": "Nenne Messgrößen und Vergleichsbedingungen und erkläre, wie das Ergebnis die Entscheidung ändern würde.",
+        "en": "State what to measure, how to compare and how the result would affect the decision."
+      }
+    }
+  }
+}

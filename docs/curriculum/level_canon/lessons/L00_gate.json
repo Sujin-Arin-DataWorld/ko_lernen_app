@@ -1,0 +1,297 @@
+{
+  "id": "L00.gate",
+  "nextId": "L01.U01",
+  "status": "manuscript",
+  "sections": [
+    {
+      "kind": "read_aloud",
+      "prompt": {
+        "ko": "카드를 한 장씩 소리 내어 읽으세요. 읽은 다음에 모델을 들을 수 있어요.",
+        "de": "Lies jede Karte laut. Hör das Beispiel erst nach deinem Versuch an.",
+        "en": "Read each card aloud before listening to the model."
+      },
+      "feedback": {
+        "ko": "어느 칸에서 막혔나요? 첫소리와 모음을 맞춘 다음, 아래에 글자가 있는지 보세요.",
+        "de": "Bei welchem Block bist du hängen geblieben? Lies Anlaut und Vokal, dann prüfe den unteren Rand.",
+        "en": "Which block was hard? Read its initial consonant and vowel, then check for a final letter."
+      },
+      "criteriaKo": "진행자가 첫 시도에서 음절 순서, 첫소리·모음, 받침과 해당 연음을 알아들을 수 있으면 그 낱말을 인정한다. 자기 대조는 연습 기록으로 남긴다.",
+      "items": [
+        {
+          "id": "L00.G.read1",
+          "textKo": "두부",
+          "modelSoundKo": "두부"
+        },
+        {
+          "id": "L00.G.read2",
+          "textKo": "비누",
+          "modelSoundKo": "비누"
+        },
+        {
+          "id": "L00.G.read3",
+          "textKo": "두루미",
+          "modelSoundKo": "두루미"
+        },
+        {
+          "id": "L00.G.read4",
+          "textKo": "고래",
+          "modelSoundKo": "고래"
+        },
+        {
+          "id": "L00.G.read5",
+          "textKo": "바구니",
+          "modelSoundKo": "바구니"
+        },
+        {
+          "id": "L00.G.read6",
+          "textKo": "별",
+          "modelSoundKo": "별"
+        },
+        {
+          "id": "L00.G.read7",
+          "textKo": "우산",
+          "modelSoundKo": "우산"
+        },
+        {
+          "id": "L00.G.read8",
+          "textKo": "연필",
+          "modelSoundKo": "연필"
+        },
+        {
+          "id": "L00.G.read9",
+          "textKo": "얼음",
+          "modelSoundKo": "어름"
+        },
+        {
+          "id": "L00.G.read10",
+          "textKo": "수박",
+          "modelSoundKo": "수박"
+        }
+      ]
+    },
+    {
+      "kind": "dictation",
+      "prompt": {
+        "ko": "뜻 단서를 보고 낱말을 들은 뒤 한글로 쓰세요. 한 낱말씩 진행해요.",
+        "de": "Lies den Bedeutungshinweis, hör das Wort und schreib es auf Koreanisch. Bearbeite immer nur ein Wort.",
+        "en": "Read the meaning cue, listen to the word and write it in Hangul, one word at a time."
+      },
+      "feedback": {
+        "ko": "처음 들은 음절 수만큼 칸을 그리고, 끝소리가 있는 칸을 다시 들어 보세요.",
+        "de": "Zeichne für jede gehörte Silbe einen Block. Hör die Silben mit Endlaut noch einmal an.",
+        "en": "Draw a block for each syllable and listen again for any final consonants."
+      },
+      "criteriaKo": "뜻 단서는 학습자 언어로 제시한다. 진행자는 대본의 낱말만 들려준다. 자모와 음절 순서가 일치하면 인정하고 글씨체는 자유롭게 둔다.",
+      "items": [
+        {
+          "id": "L00.G.dict1",
+          "scriptKo": "포크",
+          "cue": {
+            "ko": "먹을 때 쓰는 도구",
+            "de": "Gabel",
+            "en": "fork"
+          },
+          "answerKo": "포크"
+        },
+        {
+          "id": "L00.G.dict2",
+          "scriptKo": "자두",
+          "cue": {
+            "ko": "둥근 여름 과일",
+            "de": "Pflaume",
+            "en": "plum"
+          },
+          "answerKo": "자두"
+        },
+        {
+          "id": "L00.G.dict3",
+          "scriptKo": "수저",
+          "cue": {
+            "ko": "숟가락과 젓가락",
+            "de": "Löffel und Stäbchen",
+            "en": "spoon and chopsticks"
+          },
+          "answerKo": "수저"
+        },
+        {
+          "id": "L00.G.dict4",
+          "scriptKo": "도로",
+          "cue": {
+            "ko": "차가 다니는 길",
+            "de": "Straße",
+            "en": "road"
+          },
+          "answerKo": "도로"
+        },
+        {
+          "id": "L00.G.dict5",
+          "scriptKo": "풍선",
+          "cue": {
+            "ko": "바람을 넣어 부푸는 장난감",
+            "de": "Luftballon",
+            "en": "balloon"
+          },
+          "answerKo": "풍선"
+        },
+        {
+          "id": "L00.G.dict6",
+          "scriptKo": "그림",
+          "cue": {
+            "ko": "종이에 그린 작품",
+            "de": "Bild, Zeichnung",
+            "en": "drawing"
+          },
+          "answerKo": "그림"
+        },
+        {
+          "id": "L00.G.dict7",
+          "scriptKo": "소금",
+          "cue": {
+            "ko": "음식에 짠맛을 내는 것",
+            "de": "Salz",
+            "en": "salt"
+          },
+          "answerKo": "소금"
+        },
+        {
+          "id": "L00.G.dict8",
+          "scriptKo": "당근",
+          "cue": {
+            "ko": "주황색 뿌리채소",
+            "de": "Karotte",
+            "en": "carrot"
+          },
+          "answerKo": "당근"
+        }
+      ]
+    },
+    {
+      "kind": "listen_choice",
+      "prompt": {
+        "ko": "세 음절을 눈으로 확인하고, 들은 음절 하나를 고르세요.",
+        "de": "Schau dir die drei Silben an. Wähle die, die du hörst.",
+        "en": "Look at the three syllables and choose the one you hear."
+      },
+      "feedback": {
+        "ko": "내가 고른 소리와 정답 소리를 번갈아 듣고 첫소리를 비교한 뒤 다시 시작하세요.",
+        "de": "Hör dir das gewählte und das gesuchte Beispiel abwechselnd an. Vergleiche die Anlaute und versuch es erneut.",
+        "en": "Alternate the sound you chose with the target sound. Compare their onsets, then try again."
+      },
+      "criteriaKo": "진행자는 같은 목소리와 보통 속도로 대본의 한 음절만 들려준다. 고른 글자가 대본과 일치하면 인정한다.",
+      "items": [
+        {
+          "id": "L00.G.sound1",
+          "optionsKo": [
+            "보",
+            "포",
+            "뽀"
+          ],
+          "scriptKo": "포",
+          "answerKo": "포"
+        },
+        {
+          "id": "L00.G.sound2",
+          "optionsKo": [
+            "투",
+            "두",
+            "뚜"
+          ],
+          "scriptKo": "두",
+          "answerKo": "두"
+        },
+        {
+          "id": "L00.G.sound3",
+          "optionsKo": [
+            "꾸",
+            "구",
+            "쿠"
+          ],
+          "scriptKo": "꾸",
+          "answerKo": "꾸"
+        },
+        {
+          "id": "L00.G.sound4",
+          "optionsKo": [
+            "저",
+            "쩌",
+            "처"
+          ],
+          "scriptKo": "처",
+          "answerKo": "처"
+        },
+        {
+          "id": "L00.G.sound5",
+          "optionsKo": [
+            "뿌",
+            "푸",
+            "부"
+          ],
+          "scriptKo": "부",
+          "answerKo": "부"
+        },
+        {
+          "id": "L00.G.sound6",
+          "optionsKo": [
+            "따",
+            "다",
+            "타"
+          ],
+          "scriptKo": "따",
+          "answerKo": "따"
+        }
+      ]
+    },
+    {
+      "kind": "sign",
+      "prompt": {
+        "ko": "지하철을 타러 들어가요. 아래 표지에서 필요한 낱말을 소리 내어 읽고 어느 쪽으로 갈지 말하거나 가리키세요.",
+        "de": "Du willst in die U-Bahn. Lies auf dem Schild das passende Wort laut und zeig oder sag, in welche Richtung du gehst.",
+        "en": "You want to enter the subway. Read the relevant word aloud and point or say which way to go."
+      },
+      "feedback": {
+        "ko": "입구는 들어가는 곳이에요. 입구 옆 화살표를 손으로 따라가 보세요.",
+        "de": "입구 bedeutet Eingang. Folge mit dem Finger dem Pfeil neben 입구.",
+        "en": "입구 means entrance. Trace the arrow beside it with your finger."
+      },
+      "criteriaKo": "입구를 알아듣게 읽고 왼쪽을 고르면 인정한다. 방향은 가리키거나 어느 언어로 답해도 된다.",
+      "items": [
+        {
+          "id": "L00.G.sign1",
+          "displayKo": "← 입구　│　출구 →",
+          "sampleAnswerKo": "입구 [입꾸]. 왼쪽."
+        }
+      ]
+    },
+    {
+      "kind": "name",
+      "prompt": {
+        "ko": "사용하고 싶은 이름을 한 번 말하고 빈 이름표에 한글로 써 보세요. 완성한 이름을 짚으며 다시 읽어 보세요.",
+        "de": "Sag den Namen, den du verwenden möchtest. Schreib ihn auf Koreanisch auf das leere Namensschild und lies ihn wieder vor.",
+        "en": "Say the name you want to use, write it in Hangul on a blank name tag and read it back."
+      },
+      "feedback": {
+        "ko": "이름을 천천히 말하고 음절마다 한 칸을 짚어 보세요. 평소 부르는 소리와 맞는지 확인하세요.",
+        "de": "Sprich den Namen langsam und zeig für jede Silbe auf einen Block. Passt das zur Aussprache, die du verwendest?",
+        "en": "Say the name slowly and point to a block for each syllable. Check it against the pronunciation you use."
+      },
+      "criteriaKo": "실명·가명 모두 가능하다. 스스로 정한 발음과 연결되는 자모를 읽을 수 있는 음절 칸으로 배열하고 다시 읽어 주면 인정한다. 이름에 가능한 표기가 여럿이면 본인이 사용하는 표기를 존중한다.",
+      "items": [
+        {
+          "id": "L00.G.name1",
+          "displayKo": "이름 __________________",
+          "sampleAnswerKo": "예시 이름 Maria를 마리아라고 발음하는 학습자 → 마리아. 학습자 자신이 선택한 이름으로 답한다."
+        }
+      ]
+    }
+  ],
+  "decision": {
+    "status": "editorial_proposal",
+    "criteriaKo": "원고 시범 판정안. 첫 시도에서 읽기 8/10 이상(받침 낱말 4/5 포함), 받아쓰기 6/8 이상, 듣기 5/6 이상, 간판과 이름 각각 충족 시 1-1 자기소개로 간다. 읽기나 이름 쓰기를 스스로 대조한 경우 진행자 확인 전까지 결과는 연습으로 기록한다.",
+    "retryKo": "한 영역만 미충족이면 그 영역을 다시 연습한다. 받침·연음은 U7~U8, 세 소리는 U3·U6, 표지와 이름은 U9로 돌아간다. 같은 문항을 다시 본 결과는 도움 후 수행으로 기록한다.",
+    "transition": {
+      "ko": "이름표를 가지고 첫 만남으로 가요. 소피가 이름을 물으면 자기 이름으로 답해 보세요.",
+      "de": "Nimm dein Namensschild mit zur ersten Begegnung. Antworte mit deinem Namen, wenn Sophie danach fragt.",
+      "en": "Bring your name tag to your first meeting. When Sophie asks, answer with your own name."
+    }
+  }
+}

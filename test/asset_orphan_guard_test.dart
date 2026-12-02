@@ -94,7 +94,11 @@ void main() {
   // assets/data/ 밖 tools/content_factory/ 로 옮겨 이 목록에서 뺐다 —
   // 이제 pubspec 에 등록된 assets/data/ 폴더 자체에 없으니 이 가드가 애초에
   // 훑지 않는다.
-  const testOnlyAssets = <String, String>{};
+  const testOnlyAssets = <String, String>{
+    // R1 packages the proposed curriculum for validation before navigation switches.
+    'assets/data/course_levels.json': 'test/course_levels_review_assets_test.dart',
+    'assets/data/hangul_l00.json': 'test/course_levels_review_assets_test.dart',
+  };
 
   late final String libSource;
   late final List<String> assetDirs;

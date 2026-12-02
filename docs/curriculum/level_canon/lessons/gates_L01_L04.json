@@ -1,0 +1,401 @@
+{
+  "L01": {
+    "items": [
+      {
+        "id": "L01.G01",
+        "skill": "speaking",
+        "sourceKo": "첫 수업 · 가상 역할 카드\n이름　마리아\n나라　독일\n직업　회사원\n소피: 안녕하세요. 저는 소피예요. 이름이 뭐예요?",
+        "prompt": {
+          "ko": "카드 속 사람이나 자기 자신으로 답하세요. 처음 만난 소피에게 인사하고 이름, 나라, 직업을 각각 한 문장으로 말하세요.",
+          "de": "Antworte als Person auf der Karte oder als du selbst. Begrüße Sophie und stell dich in drei Sätzen vor. Nenne deinen Namen, dein Herkunftsland und deinen Beruf.",
+          "en": "Play the person on the card or introduce yourself. Greet Sophie and give your name, home country and occupation in three separate sentences."
+        },
+        "sampleAnswerKo": "안녕하세요. 저는 마리아예요. 독일 사람이에요. 회사원이에요.",
+        "criteriaKo": [
+          "첫 만남에 어울리는 인사를 한다.",
+          "이름·나라·직업을 각각 한 문장으로 전한다. 자기 정보나 일관된 가상 정보도 인정한다.",
+          "듣는 사람이 세 정보를 알아들을 수 있다. 주어 반복과 생략을 모두 허용한다."
+        ],
+        "feedback": {
+          "ko": "‘저는’을 세 번 말할 필요는 없어요. 듣는 사람이 이름과 나라와 직업을 각각 알아들을 수 있는지 확인하세요.",
+          "de": "Du musst 저는 nicht in jedem Satz wiederholen. Kann Sophie deinen Namen, dein Herkunftsland und deinen Beruf heraushören?",
+          "en": "You can leave out 저는 when it is clear you are talking about yourself. Can Sophie pick out your name, home country and occupation?"
+        }
+      },
+      {
+        "id": "L01.G02",
+        "skill": "listening",
+        "sourceKo": "직원: 물은 칠백 원이에요. 사과 주스는 이천오백 원이에요.",
+        "prompt": {
+          "ko": "대본을 가리고 들으세요. 사과 주스 가격을 듣고 숫자와 ‘원’으로 받아쓰세요.",
+          "de": "Hör zu, ohne das Skript mitzulesen. Schreib den gehörten Preis des Apfelsafts in Ziffern mit 원 auf.",
+          "en": "Listen without looking at the script. Write the price you hear for the apple juice in digits followed by 원."
+        },
+        "sampleAnswerKo": "2,500원",
+        "criteriaKo": [
+          "사과 주스의 가격을 물의 가격과 구별한다.",
+          "2500 또는 2,500을 쓰고 화폐 단위 ‘원’을 적는다. 쉼표와 띄어쓰기는 판정에 영향을 주지 않는다."
+        ],
+        "feedback": {
+          "ko": "‘이천’은 2,000이고 ‘오백’은 500이에요. 두 수를 합치세요. 칠백 원은 물값이에요.",
+          "de": "이천 sind 2.000, 오백 sind 500. Zähl beides zusammen. 700 Won kostet das Wasser.",
+          "en": "이천 is 2,000 and 오백 is 500. Add them together. 700 won is the price of water."
+        }
+      },
+      {
+        "id": "L01.G03",
+        "skill": "speaking",
+        "sourceKo": "카페 주문 카드\n커피　2잔\n물　1병\n직원: 뭐 드릴까요?\n손님이 주문한 뒤, 직원: 커피 한 잔 맞아요?",
+        "prompt": {
+          "ko": "카드를 보고 커피와 물을 주문하세요. 직원이 커피 한 잔이 맞는지 물으면 수량을 다시 알려 주세요.",
+          "de": "Bestell den Kaffee und das Wasser auf der Karte. Die Bedienung fragt dann, ob du einen Kaffee möchtest. Gib die richtige Menge an.",
+          "en": "Order the coffee and water on the card. The server then asks whether you wanted one coffee. Give the correct quantity."
+        },
+        "sampleAnswerKo": "커피 두 잔하고 물 한 병 주세요. / 아니요, 커피 두 잔이요.",
+        "criteriaKo": [
+          "커피 두 잔과 물 한 병을 주문한다.",
+          "음료와 수량에 맞는 단위 ‘잔’과 ‘병’을 사용한다.",
+          "한 잔이냐는 확인 질문에 커피가 두 잔이라고 정정한다. 분리 주문도 인정한다."
+        ],
+        "feedback": {
+          "ko": "물은 ‘한 병’, 커피는 ‘두 잔’이에요. 확인할 때에는 ‘두 잔이요’처럼 이미 아는 음료 이름을 빼도 돼요.",
+          "de": "Für das Wasser passt 한 병, für den Kaffee 두 잔. Beim Korrigieren reicht 두 잔이요, weil es schon um den Kaffee geht.",
+          "en": "Use 한 병 for the water and 두 잔 for the coffee. When correcting the server, 두 잔이요 is enough because the drink is clear."
+        }
+      },
+      {
+        "id": "L01.G04",
+        "skill": "speaking",
+        "sourceKo": "수업 일정표\n한국어 수업　6월 8일　오후 2시 30분\n역할 1　일정을 모르는 학생\n역할 2　일정표를 보는 학생",
+        "prompt": {
+          "ko": "첫 번째 학생이 되어 수업 날짜와 시간을 물으세요. 다음에는 시간표를 가진 학생이 되어 두 질문에 답하세요.",
+          "de": "Frag in der ersten Rolle nach Datum und Uhrzeit des Kurses. Wechsle dann die Rolle und beantworte beide Fragen anhand des Plans.",
+          "en": "In the first role, ask for the date and time of the class. Switch roles and answer both questions using the schedule."
+        },
+        "sampleAnswerKo": "수업은 며칠이에요? 몇 시예요? / 유월 팔 일이에요. 오후 두 시 반이에요.",
+        "criteriaKo": [
+          "수업 날짜와 시간을 둘 다 묻는다.",
+          "6월 8일을 유월 팔 일로 말한다.",
+          "오후 2시 30분을 전달한다. ‘두 시 반’과 ‘두 시 삼십 분’을 모두 인정한다."
+        ],
+        "feedback": {
+          "ko": "날짜를 물을 때는 ‘며칠’, 시간을 물을 때는 ‘몇 시’를 써요. 6월은 ‘유월’이에요. 시간이 오전인지 오후인지도 알려 주세요.",
+          "de": "며칠 fragt nach dem Datum, 몇 시 nach der Uhrzeit. 6월 spricht man 유월. Gib bei der Uhrzeit auch die Tageshälfte an.",
+          "en": "Use 며칠 for the date and 몇 시 for the time. 6월 is pronounced 유월. Say whether the class is in the morning or afternoon."
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "id": "L01.R01",
+        "skill": "speaking",
+        "sourceKo": "첫 방문 · 역할 카드\n소피: 안녕하세요. 이름이 뭐예요?\n가방 → 의자 옆\n화장실 → 문 옆\n소피: 가방이 어디에 있어요? 화장실은요?",
+        "prompt": {
+          "ko": "처음 만난 소피에게 인사하고 이름을 말하세요. 카드에서 가방과 화장실 위치를 찾아 두 질문에 답하세요.",
+          "de": "Begrüße Sophie beim ersten Treffen und nenne deinen Namen. Sag ihr anhand der Karte, wo die Tasche und die Toilette sind.",
+          "en": "Greet Sophie when you first meet and give your name. Use the card to answer her questions about the bag and the restroom."
+        },
+        "sampleAnswerKo": "안녕하세요. 저는 아린이에요. 가방은 의자 옆에 있어요. 화장실은 문 옆에 있어요.",
+        "criteriaKo": [
+          "인사와 본인 또는 역할 이름을 말한다.",
+          "가방과 화장실을 각각 의자 옆, 문 옆에 연결한다.",
+          "상대가 위치를 구별할 수 있다. ‘의자 옆이에요’ 같은 짧은 답도 허용한다."
+        ],
+        "feedback": {
+          "ko": "‘옆에 있어요’는 두 번 써도 돼요. 무엇의 옆인지 의자와 문을 구별하세요.",
+          "de": "Du kannst beide Male 옆에 있어요 verwenden. Unterscheide den Bezugspunkt, Stuhl oder Tür.",
+          "en": "You can use 옆에 있어요 both times. Make the reference point clear by naming the chair or the door."
+        },
+        "unitAfter": "L01.U05"
+      },
+      {
+        "id": "L01.R02",
+        "skill": "speaking",
+        "sourceKo": "도시에 도착한 첫날 · 역할 카드\n처음 만나는 사람　현우\n가방　책상 아래\n화장실　카페 안\n물 한 병　900원",
+        "prompt": {
+          "ko": "현우와 인사를 나누고 가방 위치를 알려 주세요. 여행자 역할로 화장실 위치와 물 한 병 가격을 각각 묻고, 현우 역할로 답하세요.",
+          "de": "Begrüße Hyeonu und sag, wo die Tasche ist. Frag als Gast nach der Toilette und dem Preis einer Flasche Wasser. Antworte dann als Hyeonu.",
+          "en": "Greet Hyeonu and say where the bag is. As a visitor, ask where the restroom is and what a bottle of water costs. Switch to Hyeonu and answer."
+        },
+        "sampleAnswerKo": "안녕하세요. 가방은 책상 아래에 있어요. / 화장실은 어디에 있어요? 물 한 병은 얼마예요? / 화장실은 카페 안에 있어요. 물 한 병은 구백 원이에요.",
+        "criteriaKo": [
+          "첫 만남의 인사와 가방의 위치를 전달한다.",
+          "화장실 위치와 물 한 병 가격을 둘 다 질문한다.",
+          "카페 안과 900원을 각각 알맞은 질문에 연결해 답한다."
+        ],
+        "feedback": {
+          "ko": "가방은 ‘책상 아래’, 화장실은 ‘카페 안’이에요. 가격을 묻는 말은 ‘얼마예요?’, 들려줄 가격은 ‘구백 원’이에요.",
+          "de": "Die Tasche liegt unter dem Schreibtisch, die Toilette ist im Café. Frag mit 얼마예요? nach dem Preis. Die Antwort lautet 구백 원.",
+          "en": "The bag is under the desk and the restroom is in the café. Ask the price with 얼마예요? and give it as 구백 원."
+        },
+        "unitAfter": "L01.U10"
+      }
+    ]
+  },
+  "L02": {
+    "items": [
+      {
+        "id": "L02.G01",
+        "skill": "speaking",
+        "sourceKo": "주말 메모\n토요일 오전　도서관 · 친구 · 책\n토요일 저녁　집 · 요리\n일요일　공원 · 자전거\n아린: 지난 주말에 뭐 했어요?",
+        "prompt": {
+          "ko": "메모 속 주말이나 실제 지난 주말을 이야기하세요. 지난 일을 세 문장 이상으로 말하세요.",
+          "de": "Erzähl Arin vom Wochenende auf dem Zettel oder von deinem eigenen letzten Wochenende. Bilde mindestens drei Sätze über vergangene Erlebnisse.",
+          "en": "Tell Arin about the weekend in the notes or your own last weekend. Use at least three sentences about past events."
+        },
+        "sampleAnswerKo": "토요일 오전에 친구랑 도서관에서 책을 읽었어요. 저녁에는 집에서 요리했어요. 일요일에는 공원에서 자전거를 탔어요.",
+        "criteriaKo": [
+          "지난 주말에 실제로 하거나 역할에 맞게 상상한 활동을 세 문장 이상 말한다.",
+          "친구가 무슨 일이 있었는지 알 수 있게 활동과 지난 때를 연결한다.",
+          "활동을 과거형으로 표현한다. 활동의 종류와 순서를 스스로 정할 수 있다."
+        ],
+        "feedback": {
+          "ko": "‘했어요’만 반복하지 않아도 돼요. ‘읽었어요’, ‘탔어요’처럼 실제 활동에 맞는 과거형으로 무슨 일이 있었는지 들려주세요.",
+          "de": "Wähle passende Vergangenheitsformen wie 읽었어요 oder 탔어요. Nach drei Sätzen soll Arin wissen, was an deinem Wochenende passiert ist.",
+          "en": "Choose past forms that fit your activities, such as 읽었어요 or 탔어요. After three sentences, Arin should know what happened that weekend."
+        }
+      },
+      {
+        "id": "L02.G02",
+        "skill": "speaking",
+        "sourceKo": "약속 카드\n소피　토요일 오후 네 시부터 시간 있음\n현우　토요일 오후 다섯 시까지 시간 있음\n장소 후보　공원 앞 / 카페",
+        "prompt": {
+          "ko": "소피 역할로 두 사람 모두 가능한 시간과 장소를 제안하세요. 현우 역할로 제안을 받아들이고 약속을 다시 확인하세요.",
+          "de": "Schlag als Sophie eine Zeit und einen Ort vor, die zu beiden passen. Nimm als Hyeonu den Vorschlag an und bestätige die Verabredung.",
+          "en": "As Sophie, suggest a time and place that work for both of you. As Hyeonu, accept and confirm the arrangement."
+        },
+        "sampleAnswerKo": "토요일 오후 네 시 반에 카페에서 만날까요? / 네, 좋아요. 토요일 네 시 반에 카페에서 만나요.",
+        "criteriaKo": [
+          "토요일 오후 4시부터 5시 사이 가능한 시각과 장소 하나를 제안한다.",
+          "상대 역할에서 명확히 수락한다.",
+          "확정한 요일·시각·장소가 앞 제안과 일치한다."
+        ],
+        "feedback": {
+          "ko": "두 사람이 함께 시간을 낼 수 있는 때는 오후 네 시부터 다섯 시까지예요. 상대가 수락한 후 시간과 장소를 한 번 더 맞춰 보세요.",
+          "de": "Beide haben zwischen 16 und 17 Uhr Zeit. Bestätige nach der Zusage noch einmal Uhrzeit und Treffpunkt.",
+          "en": "Both are free between 4 and 5 p.m. Once the invitation is accepted, confirm the time and place."
+        }
+      },
+      {
+        "id": "L02.G03",
+        "skill": "writing",
+        "sourceKo": "선생님의 메시지: 어제는 왜 수업에 못 왔어요? 괜찮아요?\n상황 카드: 어제 아침부터 열이 나서 집에서 쉼",
+        "prompt": {
+          "ko": "선생님께 보낼 답장을 쓰세요. 어제 결석한 이유와 사과를 담으세요.",
+          "de": "Antworte deiner Lehrkraft. Erkläre, warum du gestern im Unterricht gefehlt hast, und entschuldige dich.",
+          "en": "Reply to your teacher. Explain why you missed yesterday’s class and apologise."
+        },
+        "sampleAnswerKo": "죄송해요, 선생님. 어제 열이 나서 수업에 못 갔어요.",
+        "criteriaKo": [
+          "어제 수업에 가지 못한 일을 전한다.",
+          "열이 난 일과 결석 사이의 이유 관계가 드러난다.",
+          "교사에게 적절한 말투로 사과한다. 한 문장 또는 여러 문장으로 써도 된다."
+        ],
+        "feedback": {
+          "ko": "열이 났다는 말과 결석을 ‘-아서/어서’로 이을 수 있어요. ‘열이 났어요. 그래서 수업에 못 갔어요’도 이유가 분명해요.",
+          "de": "Mit -아서/어서 kannst du Fieber und Fehlen verbinden. Auch 열이 났어요. 그래서 수업에 못 갔어요 macht den Zusammenhang klar.",
+          "en": "You can connect the fever and the absence with -아서/어서. 열이 났어요. 그래서 수업에 못 갔어요 also makes the reason clear."
+        }
+      },
+      {
+        "id": "L02.G04",
+        "skill": "speaking",
+        "sourceKo": "가족 사진 · 역할 카드\n할머니　지금 집 · 책 읽기\n남동생　학교 · 한국어 공부\n마리아: 가족사진이에요? 두 분은 뭐 하세요?",
+        "prompt": {
+          "ko": "사진 속 두 사람과의 관계를 말하고 지금 어디에서 무엇을 하는지 소개하세요. 할머니를 소개할 때 높임말을 쓰세요.",
+          "de": "Stell die beiden Personen auf dem Familienfoto vor. Sag, wie sie mit dir verwandt sind und wo sie gerade was machen. Verwende für die Großmutter die passende koreanische Höflichkeitsform.",
+          "en": "Introduce the two people in the family photo. Say how they are related to you and where and what each is doing. Use honorific language for the grandmother."
+        },
+        "sampleAnswerKo": "제 할머니하고 남동생이에요. 할머니께서는 집에서 책을 읽으세요. 남동생은 학교에서 한국어를 공부해요.",
+        "criteriaKo": [
+          "할머니와 남동생을 가족 호칭으로 구별한다.",
+          "할머니의 집·독서와 남동생의 학교·한국어 공부를 각각 전달한다.",
+          "할머니에 맞는 높임 선어말 또는 높임말을 사용한다. ‘할머니는 … 읽으세요’도 인정한다."
+        ],
+        "feedback": {
+          "ko": "할머니 이야기에서는 ‘책을 읽으세요’가 자연스러워요. 남동생이 하는 일은 ‘공부해요’처럼 말하면 돼요.",
+          "de": "Für die Großmutter passt 책을 읽으세요, für die Tätigkeit des jüngeren Bruders genügt 공부해요.",
+          "en": "책을 읽으세요 is appropriate for the grandmother. 공부해요 works for the younger brother."
+        }
+      }
+    ],
+    "reviews": []
+  },
+  "L03": {
+    "items": [
+      {
+        "id": "L03.G01",
+        "skill": "speaking",
+        "sourceKo": "오늘의 메뉴\n비빔밥　7,000원\n된장찌개　8,000원\n직원: 주문하시겠어요?\n식사 중: 물병에 물이 없어요.",
+        "prompt": {
+          "ko": "메뉴를 하나 고르고 수량을 말해 주문하세요. 식사 중에는 빈 물병을 보고 직원에게 물을 더 부탁하세요.",
+          "de": "Wähle ein Gericht und bestell es mit Mengenangabe. Beim Essen ist die Wasserflasche leer. Bitte die Bedienung um mehr Wasser.",
+          "en": "Choose a dish and order it, giving the quantity. During the meal the water bottle is empty. Ask the server for more water."
+        },
+        "sampleAnswerKo": "비빔밥 하나 주세요. / 물 좀 더 주실 수 있어요?",
+        "criteriaKo": [
+          "메뉴에 있는 음식 중 하나를 수량과 함께 주문한다.",
+          "두 번째 차례에서 물을 추가로 부탁한다.",
+          "식당 직원에게 부탁하는 말투를 쓴다. 두 메뉴 중 어느 것을 골라도 되고, 수량은 자유롭다."
+        ],
+        "feedback": {
+          "ko": "‘된장찌개 두 개 주세요’도 주문이 돼요. 두 번째 부탁에 ‘더’를 넣으면 추가로 필요하다는 뜻이 잘 전달돼요.",
+          "de": "된장찌개 두 개 주세요 ist eine mögliche Bestellung. Mit 더 in der zweiten Bitte wird klar, dass du Wasser nachbestellst.",
+          "en": "된장찌개 두 개 주세요 is another possible order. Adding 더 to the second request makes it clear you want more water."
+        }
+      },
+      {
+        "id": "L03.G02",
+        "skill": "listening",
+        "sourceKo": "현우: 도서관에 가세요? 이 길로 똑바로 가세요. 사거리에서 왼쪽으로 도세요. 도서관은 은행 옆에 있어요.",
+        "prompt": {
+          "ko": "대본을 가리고 들으세요. 사거리에서 어느 쪽으로 돌아야 해요? 도서관 옆에는 뭐가 있어요?",
+          "de": "Hör zu, ohne das Skript mitzulesen. In welche Richtung sollst du an der Kreuzung abbiegen? Was ist neben der Bibliothek?",
+          "en": "Listen without looking at the script. Which way should you turn at the intersection? What is next to the library?"
+        },
+        "sampleAnswerKo": "왼쪽으로 돌아요. 도서관 옆에는 은행이 있어요.",
+        "criteriaKo": [
+          "사거리에서 왼쪽으로 돌아야 한다는 정보를 알아듣는다.",
+          "도서관 옆의 건물이 은행임을 구별한다. ‘왼쪽, 은행’처럼 핵심어만 답해도 된다."
+        ],
+        "feedback": {
+          "ko": "처음에는 똑바로 가지만 사거리에서는 왼쪽으로 돌아요. 마지막에 들리는 건물 이름은 은행이에요.",
+          "de": "Zuerst geht es geradeaus, an der Kreuzung dann links. Das Gebäude neben der Bibliothek ist die Bank.",
+          "en": "Start by going straight, then turn left at the intersection. The building next to the library is the bank."
+        }
+      },
+      {
+        "id": "L03.G03",
+        "skill": "speaking",
+        "sourceKo": "예약 전화 · 손님 카드\n토요일 저녁　3명 · 창가 희망\n직원(첫 질문): 여보세요. 몇 시에 오세요?\n직원(손님 답변 후): 여섯 시에는 창가가 없어요. 일곱 시는 어때요?",
+        "prompt": {
+          "ko": "손님 역할로 토요일 저녁 여섯 시에 세 사람이 앉을 창가 자리를 부탁하세요. 직원의 두 번째 말을 들은 뒤, 일곱 시로 바꾸고 창가 자리인지 확인하세요.",
+          "de": "Bitte am Telefon um einen Fenstertisch für drei am Samstagabend um sechs. Geh dann auf den Vorschlag mit sieben Uhr ein und frag nach, ob ihr am Fenster sitzt.",
+          "en": "Call to request a window table for three at six on Saturday evening. Accept the suggested change to seven and check that it is a window table."
+        },
+        "sampleAnswerKo": "토요일 저녁 여섯 시에 세 명 예약하고 싶어요. 창가 자리 있어요? / 그럼 일곱 시로 해 주세요. 창가 자리 맞지요?",
+        "criteriaKo": [
+          "첫 차례에 토요일 오후 6시·세 명·창가 희망 조건을 말한다.",
+          "여섯 시에는 창가가 없다는 답에 맞춰 일곱 시를 선택한다.",
+          "최종 자리가 창가인지 확인하는 질문을 한다. 조건을 처음에 말한 것만으로 확인을 대신하지 않는다."
+        ],
+        "feedback": {
+          "ko": "처음에는 희망 조건을 알려 주세요. 시간을 바꾼 뒤에는 ‘일곱 시에는 창가에 앉을 수 있어요?’처럼 바뀐 예약의 자리 조건을 확인하세요.",
+          "de": "Nenne zuerst deine Wünsche. Frag nach der Zeitänderung zum Beispiel 일곱 시에는 창가에 앉을 수 있어요?, um den Fensterplatz zu klären.",
+          "en": "First state your preferences. After changing the time, a question like 일곱 시에는 창가에 앉을 수 있어요? checks the window seat for the new booking."
+        }
+      },
+      {
+        "id": "L03.G04",
+        "skill": "writing",
+        "sourceKo": "소피의 질문: 보통 하루를 어떻게 보내요?\n일과 메모　아침 식사 7시 / 출근 8시 / 점심 산책 / 퇴근 후 운동 / 저녁 설거지",
+        "prompt": {
+          "ko": "메모 속 하루나 실제 일과를 소피에게 다섯 문장으로 써 주세요. 언제 무엇을 하는지 하루의 순서가 보이게 쓰세요.",
+          "de": "Beschreibe Sophie in fünf Sätzen den Tagesablauf auf dem Zettel oder deinen eigenen. Lass erkennen, was du wann machst und in welcher Reihenfolge.",
+          "en": "Write Sophie five sentences about the daily routine in the notes or your own routine. Make clear when you do things and in what order."
+        },
+        "sampleAnswerKo": "보통 일곱 시에 아침을 먹어요. 여덟 시에 출근해요. 점심을 먹은 후에 산책해요. 퇴근하면 운동해요. 저녁에는 설거지를 해요.",
+        "criteriaKo": [
+          "일상적인 활동을 다섯 문장으로 기록한다.",
+          "오전부터 저녁까지 시간대나 전후 표현으로 활동 순서를 드러낸다.",
+          "언제 하는 습관인지 독자가 이해할 수 있다. 자신의 직업·학교·휴일에 맞게 활동을 바꿀 수 있다."
+        ],
+        "feedback": {
+          "ko": "‘-은 후에’ 같은 표현과 ‘아침에’, ‘저녁에는’ 같은 시간 말을 함께 쓸 수 있어요. 다섯 문장을 시간 순서로 읽어 보세요.",
+          "de": "Mit -은 후에, 아침에 oder 저녁에는 kannst du die fünf Sätze zeitlich ordnen. Lies sie noch einmal in dieser Reihenfolge.",
+          "en": "Use expressions such as -은 후에, 아침에 or 저녁에는 to organise the five sentences. Read them back in time order."
+        }
+      }
+    ],
+    "reviews": []
+  },
+  "L04": {
+    "items": [
+      {
+        "id": "L04.G01",
+        "skill": "speaking",
+        "sourceKo": "여행 수첩 · 예시 카드\n지난 여름　부산 · 바닷가 산책\n다음 봄　경주 · 기차 여행\n현우: 어디에 가 봤어요? 다음에는 어디로 갈 거예요?",
+        "prompt": {
+          "ko": "카드나 자기 경험을 바탕으로 가 본 곳과 거기서 한 일을 말하세요. 다음 여행의 목적지와 계획도 들려주세요.",
+          "de": "Erzähl anhand der Karte oder deiner eigenen Erfahrung, wo du schon warst und was du dort gemacht hast. Nenne dann dein nächstes Reiseziel und einen Plan dafür.",
+          "en": "Use the card or your own experience to say where you have been and what you did there. Then name your next destination and a plan for that trip."
+        },
+        "sampleAnswerKo": "지난여름에 부산에 가 봤어요. 바닷가에서 산책했어요. 다음 봄에는 기차로 경주에 가려고 해요.",
+        "criteriaKo": [
+          "이미 방문한 곳과 경험한 활동을 말한다.",
+          "다음 목적지와 계획(시기·교통편·활동 중 하나 이상)을 말한다.",
+          "경험과 계획을 구분하며 ‘가 봤어요/간 적이 있어요’ 또는 동등한 경험 표현을 사용한다."
+        ],
+        "feedback": {
+          "ko": "앞 여행에는 ‘가 봤어요’가 어울리고 다음 여행에는 ‘가려고 해요’가 어울려요. 다른 장소를 골라도 경험과 계획이 구분되면 돼요.",
+          "de": "가 봤어요 passt zu einer früheren Reise, 가려고 해요 zu einer geplanten. Eigene Reiseziele sind ebenso möglich.",
+          "en": "가 봤어요 fits a past trip and 가려고 해요 fits a plan. You can use different destinations as long as experience and intention are clear."
+        }
+      },
+      {
+        "id": "L04.G02",
+        "skill": "speaking",
+        "sourceKo": "안내소 · 상황 카드\n배경　방금 2층 교실에서 수업을 마침\n문제　책상 위에 둔 휴대폰이 보이지 않음\n직원: 무슨 일이세요?",
+        "prompt": {
+          "ko": "직원에게 어떤 상황이었는지 먼저 말하세요. 휴대폰이 어디에서 보이지 않게 됐는지 설명하고 구체적인 도움을 요청하세요.",
+          "de": "Erklär dem Personal zuerst die Situation. Sag, wo du dein Handy nicht mehr finden kannst, und bitte um konkrete Hilfe.",
+          "en": "Start by giving the staff member the background. Explain where you can no longer find your phone and ask for specific help."
+        },
+        "sampleAnswerKo": "방금 2층 교실에서 수업이 끝났어요. 책상 위에 휴대폰을 뒀는데 지금은 없어요. 같이 찾아 주실 수 있어요?",
+        "criteriaKo": [
+          "수업이 끝난 2층 교실이라는 배경을 먼저 제시한다.",
+          "책상 위에 둔 휴대폰이 보이지 않는다는 문제를 설명한다. 도난이나 범인을 단정하지 않는다.",
+          "찾기·분실물 확인 등 직원이 도울 수 있는 행동을 구체적으로 부탁한다."
+        ],
+        "feedback": {
+          "ko": "배경을 말한 뒤에 무엇이 없어졌는지 알려 주세요. ‘혹시 들어온 휴대폰이 있어요?’처럼 접수된 물건을 확인해도 좋아요.",
+          "de": "Nenne nach dem Hintergrund den vermissten Gegenstand. Du kannst auch mit 혹시 들어온 휴대폰이 있어요? nachfragen, ob jemand ein Handy abgegeben hat.",
+          "en": "After the background, identify what is missing. You can also ask whether a phone has been handed in, for example 혹시 들어온 휴대폰이 있어요?."
+        }
+      },
+      {
+        "id": "L04.G03",
+        "skill": "reading",
+        "sourceKo": "도서관 공지\n토요일에는 2층을 청소합니다. 오전 9시부터 오후 1시까지 2층에 들어가지 마세요. 그동안 책을 빌리거나 돌려주실 분은 1층으로 와 주세요. 오후 1시부터는 2층도 이용할 수 있습니다.",
+        "prompt": {
+          "ko": "토요일 오전 열 시에 책을 돌려주려면 어디로 가야 해요? 공지에서 2층을 다시 쓸 수 있다고 한 시각은 언제예요?",
+          "de": "Wo gibst du am Samstag um zehn Uhr vormittags ein Buch zurück? Ab wann ist Ebene 2 laut Aushang wieder zugänglich?",
+          "en": "Where should you return a book at ten on Saturday morning? From what time does the notice say level 2 can be used again?"
+        },
+        "sampleAnswerKo": "오전 열 시에는 1층으로 가야 해요. 2층은 오후 한 시부터 쓸 수 있어요.",
+        "criteriaKo": [
+          "오전 10시에 반납 가능한 장소가 1층임을 찾는다.",
+          "다시 이용할 수 있다고 명시된 시각은 오후 1시임을 구별한다.",
+          "두 질문에 맞게 다른 정보를 연결한다. ‘1층 / 오후 1시’ 같은 짧은 답도 허용한다."
+        ],
+        "feedback": {
+          "ko": "오전 열 시는 2층 청소 시간이에요. 이때 반납은 1층에서 하고, 2층은 오후 한 시부터 쓸 수 있어요.",
+          "de": "Um zehn Uhr wird Ebene 2 gereinigt. Für die Rückgabe gehst du auf Ebene 1. Ebene 2 ist ab 13 Uhr wieder zugänglich.",
+          "en": "Level 2 is being cleaned at ten. Return the book on level 1. Level 2 opens again at 1 p.m."
+        }
+      },
+      {
+        "id": "L04.G04",
+        "skill": "writing",
+        "sourceKo": "초대 카드\n일요일 오후 세 시 · 공원 입구\n행사　친구들과 소풍\n확인할 것　함께 갈 수 있는지",
+        "prompt": {
+          "ko": "소피에게 소풍 초대 문자를 쓰세요. 언제 어디서 만나는지 알려 주고 함께 갈 수 있는지 물으세요.",
+          "de": "Lade Sophie per Nachricht zum Picknick ein. Nenne Zeit und Treffpunkt und frag, ob sie mitkommen kann.",
+          "en": "Text Sophie an invitation to the picnic. Give the time and meeting place and ask whether she can join."
+        },
+        "sampleAnswerKo": "소피 씨, 일요일에 같이 소풍 갈래요? 오후 세 시에 공원 입구에서 만나요. 시간 괜찮아요?",
+        "criteriaKo": [
+          "친구들과의 소풍에 참여하도록 초대한다.",
+          "일요일 오후 3시와 공원 입구를 전달한다.",
+          "상대가 참석 여부를 답할 수 있게 묻는다. 초대 문장 자체가 이 질문을 겸해도 된다."
+        ],
+        "feedback": {
+          "ko": "모임 정보만 써 보내면 소피가 자기도 초대된 건지 모를 수 있어요. ‘같이 갈래요?’나 ‘올 수 있어요?’로 답할 기회를 주세요.",
+          "de": "Mit 같이 갈래요? oder 올 수 있어요? machst du deutlich, dass die Nachricht eine Einladung ist, auf die Sophie antworten kann.",
+          "en": "같이 갈래요? or 올 수 있어요? makes clear that the message is an invitation Sophie can answer."
+        }
+      }
+    ],
+    "reviews": []
+  }
+}
