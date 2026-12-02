@@ -196,7 +196,6 @@ class _CourseResponseReplayState extends State<CourseResponseReplay> {
       children: [
         SoriButton.ghost(
           onTap: _playing ? _player.stop : _play,
-          icon: _playing ? Icons.stop : Icons.play_arrow,
           label: _playing ? t.pronunciationReplayStop : t.phaseTaskReplay,
         ),
         if (_failed) Text(t.pronunciationReplayUnavailable),

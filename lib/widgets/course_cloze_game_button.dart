@@ -17,7 +17,6 @@ class CourseClozeGameButton extends StatelessWidget {
     }
     return SoriButton.outlined(
       key: const ValueKey('course-cloze-game'),
-      icon: Icons.short_text,
       label: AppL10n.of(context).clozeTitle,
       onTap: () => Navigator.of(context).push<void>(
         SoriTransitions.page<void>(

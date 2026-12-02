@@ -26,7 +26,6 @@ class CourseSentenceGameButton extends StatelessWidget {
     }
     return SoriButton.outlined(
       key: const ValueKey('course-sentence-game'),
-      icon: Icons.view_module_outlined,
       label: AppL10n.of(context).courseStudyBuildSentence,
       onTap: () => Navigator.of(context).push<void>(
         SoriTransitions.page<void>((_) => _UnitSentences(items, onResult)),

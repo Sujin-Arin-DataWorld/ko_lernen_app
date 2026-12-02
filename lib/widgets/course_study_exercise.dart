@@ -188,7 +188,6 @@ class _CourseStudyAudioButtonsState extends State<CourseStudyAudioButtons>
             ),
             SoriButton.ghost(
               onTap: _playing ? null : () => _play(true),
-              icon: Icons.slow_motion_video,
               label: t.diktatListenSlow,
             ),
           ],
