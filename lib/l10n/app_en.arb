@@ -4626,7 +4626,7 @@
   "settingsGuideTitle": "Open the Hangul Sori guide",
   "settingsGuideDescription": "Review learning, games, saved items, rewards, your book, and important settings at any time.",
   "settingsCourseStartConfirmTitle": "Change learning path starting point?",
-  "settingsCourseStartConfirmDescription": "Continue your course at {level}? Your completed lessons, practice results and rewards carry over.",
+  "settingsCourseStartConfirmDescription": "Continue your learning path at {level}? Your completed lessons, practice results and rewards carry over.",
   "@settingsCourseStartConfirmDescription": {
     "placeholders": {
       "level": {

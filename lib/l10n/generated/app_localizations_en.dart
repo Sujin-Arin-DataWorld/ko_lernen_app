@@ -9991,7 +9991,7 @@ class AppL10nEn extends AppL10n {
 
   @override
   String settingsCourseStartConfirmDescription(String level) {
-    return 'Continue your course at $level? Your completed lessons, practice results and rewards carry over.';
+    return 'Continue your learning path at $level? Your completed lessons, practice results and rewards carry over.';
   }
 
   @override

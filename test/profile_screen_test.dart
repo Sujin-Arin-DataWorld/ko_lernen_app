@@ -106,6 +106,13 @@ void main() {
       ),
     );
     await tester.pump();
+    expect(
+      find.text(_l10n.profileLearningStartPointConfirmTitle),
+      findsOneWidget,
+    );
+    await tester.tap(find.text(_l10n.profileLearningStartPointConfirmCancel));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 400));
 
     await tester.scrollUntilVisible(
       find.text('Mein Fortschritt'),

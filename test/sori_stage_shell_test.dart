@@ -41,7 +41,12 @@ import 'support/real_fonts.dart';
 import 'support/sori_speech_stubs.dart';
 
 void main() {
-  setUpAll(() => loadSoriRealFonts(materialIcons: true));
+  setUpAll(() async {
+    await loadSoriRealFonts(materialIcons: true);
+    // Today and the reward receipt read the same bundled workbook. Load it
+    // before any single widget test owns the asset bundle's cached future.
+    await CourseStudyCatalog.load();
+  });
   setUp(() async {
     LearningJourneyObserver.shared.cancel();
     CourseProgressService.shared.resetForTesting();
@@ -525,6 +530,7 @@ void main() {
         activityId: 'grammar',
       );
       await pumpUntilFound(tester, find.text('owned activity'));
+      expect(find.text('owned activity'), findsOneWidget);
       final journey = LearningJourneyObserver.shared.active!;
       final link = ContentLink(
         id: 'assess-grammar',
@@ -552,12 +558,16 @@ void main() {
         after: CourseMasterySnapshot(evidence: [evidence]),
       );
       nav.currentState!.pop();
+      // The return waits for optional reward measurements, each bounded by
+      // five seconds. Let those timers run on the widget test's clock.
+      await pumpSoriStage(tester, settle: const Duration(seconds: 5));
       await pumpUntilFound(tester, find.byType(FirstVoiceSuccessScreen));
+      expect(find.byType(FirstVoiceSuccessScreen), findsOneWidget);
       nav.currentState!.pop();
       await pumpSoriStage(tester);
       expect(find.byType(FirstVoiceSuccessScreen), findsNothing);
-      await returned;
       expect(scope.notifier!.launching, isFalse);
+      await returned;
       await tester.pumpWidget(const SizedBox());
     },
   );
