@@ -6258,9 +6258,9 @@
     "semantic_hash": ""
   },
   "tool/generate_tts.py": {
-    "mtime": 1796222504.1072798,
-    "seen": 1796226046.8187213,
-    "ast_hash": "535c0ac4db8cd8f902ef1dc17cc3d955",
+    "mtime": 1796230278.940017,
+    "seen": 1796233496.0534036,
+    "ast_hash": "0a004713f0967ecd4e1aba4096294a58",
     "semantic_hash": ""
   },
   "tool/home_hero_matte_report.json": {
@@ -13326,9 +13326,9 @@
     "semantic_hash": ""
   },
   "functions/tts/canonical_manifest.json": {
-    "mtime": 1796223069.6214314,
-    "seen": 1796226046.2220535,
-    "ast_hash": "7e8a9de9f1c1b5d2b6901db34b09ef21",
+    "mtime": 1796232599.343502,
+    "seen": 1796233495.4718583,
+    "ast_hash": "407a840a73dc319f4117ebc0a8ad19b4",
     "semantic_hash": ""
   },
   "functions/tts/privacy_migration.js": {
@@ -13542,9 +13542,9 @@
     "semantic_hash": ""
   },
   "lib/services/pronunciation_playback.dart": {
-    "mtime": 1796170947.4504802,
-    "seen": 1796221833.7959633,
-    "ast_hash": "9085f951756b54e6e3bb9258757c12b7",
+    "mtime": 1796230394.6731012,
+    "seen": 1796233495.643022,
+    "ast_hash": "ff180c35203bce9e0f6f9f4d83924e93",
     "semantic_hash": ""
   },
   "lib/services/saved_word_localization.dart": {
@@ -36000,15 +36000,15 @@
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/L05_3-1.md": {
-    "mtime": 1796183421.8266091,
-    "seen": 1796221833.8153298,
-    "ast_hash": "3e9461c73041d00a468744015a4b9670",
+    "mtime": 1796231733.1127708,
+    "seen": 1796233496.5173702,
+    "ast_hash": "1d24eaa7ae9519516b7d2807a5f9a6d5",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/L06_3-2.md": {
-    "mtime": 1796183421.8294287,
-    "seen": 1796221833.8153331,
-    "ast_hash": "b94a38ca6a04a0b6667922a3ccdb1bff",
+    "mtime": 1796231733.1320648,
+    "seen": 1796233496.5173724,
+    "ast_hash": "c90432bc1329678fadaabc5502b98acc",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/L07_4-1.md": {
@@ -36024,33 +36024,33 @@
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/L09_5-1.md": {
-    "mtime": 1796183314.0359042,
-    "seen": 1796221833.8153417,
-    "ast_hash": "de08cd1df6a371b68d6a40aeb8e92dec",
+    "mtime": 1796231733.2102246,
+    "seen": 1796233496.5178876,
+    "ast_hash": "c48ba39c727ff89f1a19977b99111a9a",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/L10_5-2.md": {
-    "mtime": 1796183314.0379019,
-    "seen": 1796221833.8153446,
-    "ast_hash": "dc543516b19f1478989616a9d285c0df",
+    "mtime": 1796231733.2784076,
+    "seen": 1796233496.5178897,
+    "ast_hash": "80f8a2ff708ada558d43943ff4d27f31",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/L11_6-1.md": {
-    "mtime": 1796183275.7192633,
-    "seen": 1796221833.815348,
-    "ast_hash": "989c9a3e5085606f3660b4e8969074ca",
+    "mtime": 1796231733.3147745,
+    "seen": 1796233496.5178921,
+    "ast_hash": "6596ff8cab9f0d2c59cb7e4cb7bac6c4",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/L12_6-2.md": {
-    "mtime": 1796183275.7217832,
-    "seen": 1796221833.8153522,
-    "ast_hash": "b335e4916b5749b60190a4473715cfc7",
+    "mtime": 1796231733.3419054,
+    "seen": 1796233496.5178938,
+    "ast_hash": "47a9fe371ee78788a84d35901a0c7c51",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/README.md": {
-    "mtime": 1796222777.2648246,
-    "seen": 1796226047.3067055,
-    "ast_hash": "d6813d4ea7f6bd63c6deab026fa48dca",
+    "mtime": 1796227835.90449,
+    "seen": 1796228880.4988594,
+    "ast_hash": "e47aa2171a1e73c2b9cfd378eb3da7c8",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/RESTRUCTURE_PLAN_kp_to_13.md": {
@@ -36066,9 +36066,9 @@
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/STANDARD_CURRICULUM.md": {
-    "mtime": 1796170929.2983088,
-    "seen": 1796221833.8153741,
-    "ast_hash": "7ed86b3991e37995e1496501a7da8f6f",
+    "mtime": 1796227835.9054904,
+    "seen": 1796228880.4993603,
+    "ast_hash": "b8138cd080a26b035828f3bb217a269c",
     "semantic_hash": ""
   },
   "docs/data/review_packets/batch_42_a2_jin_sample.md": {
@@ -36540,57 +36540,57 @@
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/L00_gate.json": {
-    "mtime": 1796177738.3304029,
-    "seen": 1796221833.7876456,
-    "ast_hash": "44cef0eb63e36db148a90e0ee12642ee",
+    "mtime": 1796232513.513354,
+    "seen": 1796233495.2565975,
+    "ast_hash": "1da21443ab2f203e82eb4b099301443a",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/gates_L01_L04.json": {
-    "mtime": 1796177738.2521672,
-    "seen": 1796221833.787649,
-    "ast_hash": "d358453293125b7c14f728fcbaee560b",
+    "mtime": 1796232513.5163586,
+    "seen": 1796233495.2566054,
+    "ast_hash": "7770895d316da1c2a48b7644d9dfe50f",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/gates_L05_L08.json": {
-    "mtime": 1796183421.8363855,
-    "seen": 1796221833.7876523,
-    "ast_hash": "78260c042a5c622996264f28517344d1",
+    "mtime": 1796232513.528157,
+    "seen": 1796233495.2566094,
+    "ast_hash": "32f6b0f9d9775be8955fb6c2a7cd1898",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/gates_L09_L12.json": {
-    "mtime": 1796183587.775355,
-    "seen": 1796221833.7876556,
-    "ast_hash": "2369870cb4ab580bb8cfa94374b56331",
+    "mtime": 1796232513.5453167,
+    "seen": 1796233495.2566125,
+    "ast_hash": "f4d82b9f0fcf4c825bdb37278135af7e",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/mission_L01_L04.json": {
-    "mtime": 1796177738.261248,
-    "seen": 1796221833.7876585,
-    "ast_hash": "aef3798b991e8c65a2927803e200d916",
+    "mtime": 1796232551.3952904,
+    "seen": 1796233495.2566156,
+    "ast_hash": "cc77cc7b1b25cc47a57327608f405e5e",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/mission_L05_L08.json": {
-    "mtime": 1796183650.6341197,
-    "seen": 1796221833.787661,
-    "ast_hash": "589f12e300b8843946a0ba5bfcf146f9",
+    "mtime": 1796232551.397761,
+    "seen": 1796233495.2566197,
+    "ast_hash": "0d9ca6554f6ef8080a2bda1b4b030cc8",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/mission_L09_L12.json": {
-    "mtime": 1796182205.5375576,
-    "seen": 1796221833.7876644,
-    "ast_hash": "a747822c8008536e355951d4ccb1bca0",
+    "mtime": 1796232513.5655856,
+    "seen": 1796233495.2566245,
+    "ast_hash": "8f91e1c81be1420f9fa1d9d0c2834600",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/mission_check_samples.json": {
-    "mtime": 1796183702.7712429,
-    "seen": 1796221833.7876725,
-    "ast_hash": "a989633c8eee77b68f1123ec9adc0850",
+    "mtime": 1796232513.5747392,
+    "seen": 1796233495.2569962,
+    "ast_hash": "b1a974e4d0e1fa41fe58af6ef22073ae",
     "semantic_hash": ""
   },
   "lib/models/course_study_catalog.dart": {
-    "mtime": 1796224236.107309,
-    "seen": 1796226046.275131,
-    "ast_hash": "86f0683a436a2450382bdb95233cb3bb",
+    "mtime": 1796232602.1915812,
+    "seen": 1796233495.533761,
+    "ast_hash": "af0329444a2cc8227aaef44f22eb3637",
     "semantic_hash": ""
   },
   "lib/screens/course_study_screen.dart": {
@@ -36618,9 +36618,9 @@
     "semantic_hash": ""
   },
   "lib/widgets/course_study_exercise.dart": {
-    "mtime": 1796225855.7532623,
-    "seen": 1796226046.383728,
-    "ast_hash": "290e17b8784e3f973ea6d456ea2a444c",
+    "mtime": 1796232602.1615136,
+    "seen": 1796233495.6642396,
+    "ast_hash": "4589c363cf56546a0832a22d004c5a7d",
     "semantic_hash": ""
   },
   "lib/widgets/course_unit_words.dart": {
@@ -36654,9 +36654,9 @@
     "semantic_hash": ""
   },
   "tool/audit_course_practice_alignment.py": {
-    "mtime": 1796224496.2334068,
-    "seen": 1796226046.7912726,
-    "ast_hash": "2dc086ec60cd762a83eeae770ec234cc",
+    "mtime": 1796232753.2334354,
+    "seen": 1796233496.0253258,
+    "ast_hash": "3e41e4b706dce3d5c39e2490fa03f7da",
     "semantic_hash": ""
   },
   "tool/build_course_levels.py": {
@@ -36666,9 +36666,9 @@
     "semantic_hash": ""
   },
   "tool/build_course_practice_units.py": {
-    "mtime": 1796224079.5525293,
-    "seen": 1796226046.795635,
-    "ast_hash": "2e241631f71694af387448207a3fe07a",
+    "mtime": 1796232585.387908,
+    "seen": 1796233496.0296376,
+    "ast_hash": "d8be747d7c3217ea5a08ca25ec5a597e",
     "semantic_hash": ""
   },
   "tool/build_course_workbooks.py": {
@@ -36678,27 +36678,27 @@
     "semantic_hash": ""
   },
   "tool/course_sentence_games.py": {
-    "mtime": 1796223933.622917,
-    "seen": 1796226046.8058963,
-    "ast_hash": "813c5ba53e7f76215c56f15de9525dd9",
+    "mtime": 1796231893.841489,
+    "seen": 1796233496.0402617,
+    "ast_hash": "c5a99f28c4678f6f3cac51788097f35e",
     "semantic_hash": ""
   },
   "tool/produce_course_audio.py": {
-    "mtime": 1796222504.1429465,
-    "seen": 1796226046.8665159,
-    "ast_hash": "79fc35995ce0f18749684f6806a933f1",
+    "mtime": 1796232127.9022317,
+    "seen": 1796233496.1038406,
+    "ast_hash": "8517d5c6030e0fdc44fbeb71d90868bb",
     "semantic_hash": ""
   },
   "tool/test_build_course_levels.py": {
-    "mtime": 1796183253.4737468,
-    "seen": 1796221833.8065488,
-    "ast_hash": "52d5093cc47209f4ba8392a3f048768a",
+    "mtime": 1796233287.0505157,
+    "seen": 1796233496.1194274,
+    "ast_hash": "0335b61a9e49f0ceebe94ffe185e7c4c",
     "semantic_hash": ""
   },
   "tool/test_build_course_practice_units.py": {
-    "mtime": 1796225816.3552117,
-    "seen": 1796226046.8822768,
-    "ast_hash": "766b7649a13dedd01588e50464e9eba9",
+    "mtime": 1796232704.884504,
+    "seen": 1796233496.1194305,
+    "ast_hash": "fd9c2a53ea47df930eafb943d37a3728",
     "semantic_hash": ""
   },
   "tool/test_unit_vocab_allocation.py": {
@@ -36708,14 +36708,14 @@
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/COURSE_AUDIO.md": {
-    "mtime": 1796225624.4447646,
-    "seen": 1796226047.3025877,
-    "ast_hash": "70658148c2d4309da4ddeeabd9446442",
+    "mtime": 1796232889.262803,
+    "seen": 1796233496.5153015,
+    "ast_hash": "e006d7be2607ab3555a68768d6cb89c5",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/PRACTICE_COVERAGE.md": {
-    "mtime": 1796224498.717997,
-    "seen": 1796226047.3067024,
+    "mtime": 1796232768.1478035,
+    "seen": 1796233496.517898,
     "ast_hash": "25014fd2f2dbc8f2162b4414ef5a3c7f",
     "semantic_hash": ""
   },
@@ -36732,87 +36732,87 @@
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/README.md": {
-    "mtime": 1796221576.3735702,
-    "seen": 1796221833.8154032,
-    "ast_hash": "bb56566d61f0f82d4bbc894f8981c1ae",
+    "mtime": 1796232704.6774576,
+    "seen": 1796233496.519343,
+    "ast_hash": "210cc482c901af1971dc2ce80207da0a",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L00.md": {
-    "mtime": 1796222402.8414402,
-    "seen": 1796226047.3083022,
-    "ast_hash": "a25724f30a841cc22d44a549f2c9364e",
+    "mtime": 1796232597.7598941,
+    "seen": 1796233496.519346,
+    "ast_hash": "0d7844f8a71626d206ed465fe3220c15",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L01.md": {
-    "mtime": 1796222402.8432622,
-    "seen": 1796226047.3083065,
-    "ast_hash": "2cd6d2e60c44af1897bd5553989f02ed",
+    "mtime": 1796232597.7622297,
+    "seen": 1796233496.519348,
+    "ast_hash": "1790bab9f5f2aae89fd07e06af81e7ba",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L02.md": {
-    "mtime": 1796222402.8442755,
-    "seen": 1796226047.3083088,
-    "ast_hash": "cd7176f2c36c0ab97330f9a75845bb08",
+    "mtime": 1796232597.7632287,
+    "seen": 1796233496.5193503,
+    "ast_hash": "cc1be344bc258fca569234cbd13c787a",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L03.md": {
-    "mtime": 1796222402.845788,
-    "seen": 1796226047.3083107,
-    "ast_hash": "78121d1435156a7d4a31bd5ad039b92f",
+    "mtime": 1796232597.7656448,
+    "seen": 1796233496.5193527,
+    "ast_hash": "ad3f74ea8aa14198e3c7981aab472b2e",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L04.md": {
-    "mtime": 1796222402.8478017,
-    "seen": 1796226047.3083143,
-    "ast_hash": "5ca6da754b890a1faffa24b9565e9651",
+    "mtime": 1796232597.7656448,
+    "seen": 1796233496.5193543,
+    "ast_hash": "84c96346cd1c7bc6daa483253dd9065f",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L05.md": {
-    "mtime": 1796222402.8493092,
-    "seen": 1796226047.3083167,
-    "ast_hash": "ce2d0fabdb817c3b2dc32ad5a4ffcda3",
+    "mtime": 1796232597.7684605,
+    "seen": 1796233496.5193565,
+    "ast_hash": "2f1e003c2d9224d64f19edb83aa1193c",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L06.md": {
-    "mtime": 1796222402.8508275,
-    "seen": 1796226047.3083196,
-    "ast_hash": "e69d0089355453ac35a036f43d85d020",
+    "mtime": 1796232597.7694662,
+    "seen": 1796233496.5193596,
+    "ast_hash": "f5d53995b9c7ba5bb913910e371646d3",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L07.md": {
-    "mtime": 1796222402.8518343,
-    "seen": 1796226047.3083222,
-    "ast_hash": "208ae0e913956c7e6a95a81566e2f710",
+    "mtime": 1796232597.7706454,
+    "seen": 1796233496.5193632,
+    "ast_hash": "9061c36abc58578434aa66c31558947e",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L08.md": {
-    "mtime": 1796222402.8528488,
-    "seen": 1796226047.308324,
-    "ast_hash": "b5bfa31bb30e67c1e613c3da0cb83bf5",
+    "mtime": 1796232597.7721262,
+    "seen": 1796233496.5193667,
+    "ast_hash": "2596585218b0014808e112a4066e6683",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L09.md": {
-    "mtime": 1796222402.8553493,
-    "seen": 1796226047.3083262,
-    "ast_hash": "7646cbf448d112092777cc0178e5c2f8",
+    "mtime": 1796232597.773254,
+    "seen": 1796233496.5193703,
+    "ast_hash": "6a0c0d791b25e1a2e3865db6bfa258d7",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L10.md": {
-    "mtime": 1796222402.8573506,
-    "seen": 1796226047.308328,
-    "ast_hash": "be42599a54f9ef63f5bb95a1c7380403",
+    "mtime": 1796232597.7752953,
+    "seen": 1796233496.5193722,
+    "ast_hash": "bc288c83a61f3f4fa497ed0d3bd9386e",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L11.md": {
-    "mtime": 1796222402.8593507,
-    "seen": 1796226047.30833,
-    "ast_hash": "95ccca577f0dc6d85895604efcdf4a8c",
+    "mtime": 1796232597.7762952,
+    "seen": 1796233496.519375,
+    "ast_hash": "f8d3e92fb56b9b19f6d8627f22509432",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L12.md": {
-    "mtime": 1796222402.8613505,
-    "seen": 1796226047.3083315,
-    "ast_hash": "c037d96a9eabba5f17e835200f85bf0d",
+    "mtime": 1796232597.7772965,
+    "seen": 1796233496.519378,
+    "ast_hash": "46de59debd86cbf6318d7063bd86aa52",
     "semantic_hash": ""
   },
   "lib/widgets/course_cloze_game_button.dart": {
@@ -36861,6 +36861,60 @@
     "mtime": 1796225062.8084314,
     "seen": 1796226046.886682,
     "ast_hash": "d6e730c94eb6ea326779fe14c53e7a5b",
+    "semantic_hash": ""
+  },
+  "docs/curriculum/level_canon/validation/review_inputs.json": {
+    "mtime": 1796227837.824777,
+    "seen": 1796228879.5877366,
+    "ast_hash": "7e6dc37b255e2e763eaf7a6f97469c3f",
+    "semantic_hash": ""
+  },
+  "tool/test_verify_course_level_fit.py": {
+    "mtime": 1796228182.6576555,
+    "seen": 1796228880.2218623,
+    "ast_hash": "34e8dfd39e6d0c8e6b40f49a8de73347",
+    "semantic_hash": ""
+  },
+  "tool/verify_course_level_fit.py": {
+    "mtime": 1796232385.0699089,
+    "seen": 1796233496.135324,
+    "ast_hash": "95fceefbd2cd84bc43a9bb9652f3c979",
+    "semantic_hash": ""
+  },
+  "tool/verify_course_level_sources.py": {
+    "mtime": 1796228091.4688246,
+    "seen": 1796228880.223386,
+    "ast_hash": "79806b15bf306e7b905a34f094e2ade3",
+    "semantic_hash": ""
+  },
+  "docs/curriculum/level_canon/validation/README.md": {
+    "mtime": 1796232889.2179544,
+    "seen": 1796233496.5193803,
+    "ast_hash": "df3213c2be339b5c08b9730034580944",
+    "semantic_hash": ""
+  },
+  "docs/curriculum/level_canon/lessons/game_example_adaptations.json": {
+    "mtime": 1796231895.6267638,
+    "seen": 1796233495.2566023,
+    "ast_hash": "b6f560070d5fdd5b2920bce18bf4f3d9",
+    "semantic_hash": ""
+  },
+  "docs/curriculum/level_canon/lessons/practice_item_copy.json": {
+    "mtime": 1796232513.5757632,
+    "seen": 1796233495.2566283,
+    "ast_hash": "c8646a403bd084fd0e99103204cd201a",
+    "semantic_hash": ""
+  },
+  "lib/widgets/course_spoken_response.dart": {
+    "mtime": 1796232602.1675005,
+    "seen": 1796233495.6642356,
+    "ast_hash": "bdb897de151d66cada434e54ba6648bf",
+    "semantic_hash": ""
+  },
+  "test/course_gate_response_test.dart": {
+    "mtime": 1796232831.0542085,
+    "seen": 1796233495.7827811,
+    "ast_hash": "7169c587dae4c18ba780fe96b0b1ba77",
     "semantic_hash": ""
   }
 }

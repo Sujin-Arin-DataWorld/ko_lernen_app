@@ -2,11 +2,13 @@
 import collections
 import csv
 import json
+import sys
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_course_levels import ASSETS, CANON, ROOT, attach_vocabulary_guidance, build
 from audit_course_level_placement import PAST_POLITE, learner_text
 
