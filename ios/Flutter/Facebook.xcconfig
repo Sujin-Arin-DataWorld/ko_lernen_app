@@ -1,3 +1,5 @@
-// Override these public identifiers in the Runner build settings or with xcodebuild.
+// Add the Meta App ID and SDK client token to the ignored Facebook.local.xcconfig.
+// Keep the Meta App Secret in Firebase Authentication.
 FACEBOOK_APP_ID = 0
 FACEBOOK_CLIENT_TOKEN =
+#include? "Facebook.local.xcconfig"
