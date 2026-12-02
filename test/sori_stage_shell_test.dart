@@ -573,9 +573,9 @@ void main() {
       final prefs = await SharedPreferences.getInstance();
       final catalog = (await tester.runAsync(() async {
         await CurriculumCatalog.load();
+        await CourseProgressService.shared.initializeForPlacement('a1');
         return CourseStudyCatalog.load();
       }))!;
-      await CourseProgressService.shared.initializeForPlacement('a1');
       await tester.pumpWidget(
         MaterialApp(
           navigatorKey: nav,
