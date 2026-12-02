@@ -1,0 +1,54 @@
+{
+  "method": "Exact master bypassed. Normalize both ink boxes to the same height, keep their proportions, compare binary alpha inside the full word. This is a geometric diagnostic, not a style score.",
+  "samples": [
+    {
+      "tab": "Heute",
+      "kind": "title",
+      "label": "Heute",
+      "aspectRatioDifferencePercent": -1,
+      "wholeWordSilhouetteIoU": 0.956
+    },
+    {
+      "tab": "Lernen",
+      "kind": "content",
+      "label": "Wortpakete",
+      "aspectRatioDifferencePercent": 0.4,
+      "wholeWordSilhouetteIoU": 0.896
+    },
+    {
+      "tab": "Spiele",
+      "kind": "content",
+      "label": "Wortkette",
+      "aspectRatioDifferencePercent": 0.6,
+      "wholeWordSilhouetteIoU": 0.828
+    },
+    {
+      "tab": "Hanok",
+      "kind": "action",
+      "label": "Muster",
+      "aspectRatioDifferencePercent": 0.5,
+      "wholeWordSilhouetteIoU": 0.954
+    },
+    {
+      "tab": "Belohnungen",
+      "kind": "quest",
+      "label": "Erste neue Einheit",
+      "aspectRatioDifferencePercent": 0.7,
+      "wholeWordSilhouetteIoU": 0.79
+    },
+    {
+      "tab": "Spiele",
+      "kind": "content",
+      "label": "Karten lernen",
+      "aspectRatioDifferencePercent": 9.4,
+      "wholeWordSilhouetteIoU": 0.485
+    },
+    {
+      "tab": "Belohnungen",
+      "kind": "amount",
+      "label": "+20",
+      "aspectRatioDifferencePercent": 0.3,
+      "wholeWordSilhouetteIoU": 0.976
+    }
+  ]
+}

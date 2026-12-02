@@ -1,0 +1,21 @@
+{
+  "scope": "approved design preview",
+  "resume": {
+    "key": "preview.market",
+    "scenario": "mart_grocery",
+    "route": "market",
+    "topicLettering": "heute/Im-Laden-lesson-example.png",
+    "displayNumber": "03",
+    "curriculumUnit": null
+  },
+  "previous": {
+    "key": "introduction.ask-name",
+    "ko": "이름이 뭐예요?",
+    "level": "A1.1",
+    "unit": "L01_U01",
+    "atlasPosition": 1,
+    "source": "docs/curriculum/level_canon/L01_1-1.md",
+    "revision": "5ed4ffdb0",
+    "presentation": "approved Heute composition, previous phrase example"
+  }
+}

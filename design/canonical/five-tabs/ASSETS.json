@@ -14,7 +14,9 @@
     "supporting-art": "Supplied or historical reference part.",
     "globe-production-input": "Earlier input needed to reproduce the final instrument.",
     "historical-approval-context": "Original multi-screen review board; only the Hanok scope identified in README is approved here.",
-    "hanok-layout-font": "Historical source for the Hanok layout recovery. See adjacent OFL license."
+    "hanok-layout-font": "Historical source for the Hanok layout recovery. See adjacent OFL license.",
+    "hd-production-record": "Contemporaneous source or placement documentation for the approved HD book.",
+    "supporting-motion-part": "Separate source illustration in the HD delivery for animation work."
   },
   "files": [
     {
@@ -1266,6 +1268,329 @@
         1254,
         1254
       ]
+    },
+    {
+      "path": "lernen/hd/Lernen-HD.png",
+      "role": "approved-ui",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/HD-Review/Lernen-HD.png",
+      "bytes": 11119222,
+      "sha256": "68438e8f99c015bb006160fe0ab5287a6a4eca9cd574c895b4d9eaceb39e06dd",
+      "pixels": [
+        2048,
+        3072
+      ]
+    },
+    {
+      "path": "lernen/hd/evidence/Markt-prompt.txt",
+      "role": "hd-production-record",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/HD-Review/originals/Markt-prompt.txt",
+      "bytes": 819,
+      "sha256": "8a9338580ea8868ca0555bf710b7adadedc6228d3854b0193de5f3fea02a23ad",
+      "archiveMember": "originals/Markt-prompt.txt"
+    },
+    {
+      "path": "lernen/hd/evidence/compose.cjs",
+      "role": "hd-production-record",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/HD-Review/compose.cjs",
+      "bytes": 3492,
+      "sha256": "3e6a6f0dffbdb7049f6010069262b68a615ebfc5b967c524d8029e80af677e81"
+    },
+    {
+      "path": "lernen/hd/evidence/generation.json",
+      "role": "hd-production-record",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/parts-review/generation.json",
+      "bytes": 5257,
+      "sha256": "25ac23175a3f952752a1ebdffb1481312139bb78da6800a0e5ab07a55a473cc6",
+      "archiveMember": "parts/generation.json"
+    },
+    {
+      "path": "lernen/hd/evidence/imagegen.json",
+      "role": "hd-production-record",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/HD-Review/imagegen.json",
+      "bytes": 5529,
+      "sha256": "0e5c9e33b3ba49e9bbe236f908797c2163bc1e7cf664e943fe0e4b76a7be2bfe",
+      "archiveMember": "imagegen.json"
+    },
+    {
+      "path": "lernen/hd/evidence/resolution.json",
+      "role": "hd-production-record",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/HD-Review/resolution.json",
+      "bytes": 2790,
+      "sha256": "84eb142b4e31a78aa028a53168e2cd9b7a5b73b480626cb044016fe305667b4f",
+      "archiveMember": "resolution.json"
+    },
+    {
+      "path": "lernen/hd/originals/Alltagsszenen.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/HD-Review/originals/Alltagsszenen.png",
+      "bytes": 1716534,
+      "sha256": "ff6b54c4fef5bf6b3189e0464891b293a6b9aa6e86cc12bc60e17d9f5fa76d89",
+      "archiveMember": "new/Alltagsszenen.png",
+      "pixels": [
+        1448,
+        1086
+      ],
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-b4354041-24b7-49ca-a581-4d9f8c1ce80a.png"
+    },
+    {
+      "path": "lernen/hd/originals/Book-frame.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/HD-Review/originals/Book-frame.png",
+      "bytes": 2243998,
+      "sha256": "df471bbe9540089af51ff8798adfceb8147c55171c890bbdc5449d8de3a280e0",
+      "archiveMember": "new/Book-frame.png",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-7b14dd7c-4b4f-4738-8e29-6a8d78b49580.png"
+    },
+    {
+      "path": "lernen/hd/originals/Grammatik.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/HD-Review/originals/Grammatik.png",
+      "bytes": 2072256,
+      "sha256": "54b9d4897ca5ec0f58ed3cde6a29b748122e26676f1f5955cd3c2ec5686e9ec3",
+      "archiveMember": "new/Grammatik.png",
+      "pixels": [
+        1448,
+        1086
+      ],
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-78db658d-6829-48aa-b65c-2538b551d2b1.png"
+    },
+    {
+      "path": "lernen/hd/originals/Hoeren.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/HD-Review/originals/Hoeren.png",
+      "bytes": 1195141,
+      "sha256": "37dcc7b1b4e5a7229e9defdc7f4dec3d36565913327012fc95a9e806f38f1324",
+      "archiveMember": "new/Hoeren.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-9f35c723-82db-4275-9387-0e0d089255de.png"
+    },
+    {
+      "path": "lernen/hd/originals/Markt.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/HD-Review/originals/Markt.png",
+      "bytes": 2902897,
+      "sha256": "799768769ac3d330aff36d17eddc6d6f4c270e1c45b9ff8c76dc3766f684f986",
+      "archiveMember": "new/Markt.png",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-477825bf-dbdd-4c0a-9fa4-dc845b45ebc2.png"
+    },
+    {
+      "path": "lernen/hd/originals/Sternkugel.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/HD-Review/originals/Sternkugel.png",
+      "bytes": 1542457,
+      "sha256": "5350280be6aa2403abd5d684182273a1c1c72fe85521fd22f4b96d0f3646d677",
+      "archiveMember": "new/Sternkugel.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-fb5cfdb6-cb7b-4a2a-90dd-bfa8d3d6005a.png"
+    },
+    {
+      "path": "lernen/hd/parts/grammar-green.png",
+      "role": "supporting-motion-part",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/parts-review/grammar-green.png",
+      "bytes": 1369648,
+      "sha256": "5fdc5f1a3932792014ef094871e2bf4ab83dbeeafa1012556f5b139a551f16f1",
+      "archiveMember": "parts/grammar-green.png",
+      "pixels": [
+        1774,
+        887
+      ],
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-f798581b-bbc6-498e-a015-bd670502c275.png"
+    },
+    {
+      "path": "lernen/hd/parts/grammar-red.png",
+      "role": "supporting-motion-part",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/parts-review/grammar-red.png",
+      "bytes": 1083074,
+      "sha256": "689a1ccf2fa063fe47009678c588aa1e23bc747f504e44d0209df70e14f1d0bf",
+      "archiveMember": "parts/grammar-red.png",
+      "pixels": [
+        2172,
+        724
+      ],
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-8cf1b640-adfb-4222-9cbe-ec4c74bd13e1.png"
+    },
+    {
+      "path": "lernen/hd/parts/hangul-a.png",
+      "role": "supporting-motion-part",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/parts-review/hangul-a.png",
+      "bytes": 1285994,
+      "sha256": "f510868a72ab173417e9985f8c83efdc553bbd37a521e14df0f3140fab6b5481",
+      "archiveMember": "parts/hangul-a.png",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-91c5a6f8-a248-4863-8078-aafafde65585.png"
+    },
+    {
+      "path": "lernen/hd/parts/hangul-board.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/parts-review/hangul-board.png",
+      "bytes": 2055985,
+      "sha256": "f29fa9244b9defb7242748cf82aed4ed6df3556382d265619f8ba68c5eec53b0",
+      "archiveMember": "parts/hangul-board.png",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-e9d41ac6-fb17-41a8-9dac-27134f8a1b93.png"
+    },
+    {
+      "path": "lernen/hd/parts/hangul-giyeok.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/parts-review/hangul-giyeok.png",
+      "bytes": 1263366,
+      "sha256": "c11c57a6d1dc7dcf9268cef67c8ba808c40863662fdb5c96b4a03ac98c82dce0",
+      "archiveMember": "parts/hangul-giyeok.png",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-69a8ea29-2a22-400f-ad54-fca8db0dc61d.png"
+    },
+    {
+      "path": "lernen/hd/parts/horn.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/parts-review/horn.png",
+      "bytes": 1763202,
+      "sha256": "6592e35b3d0c6d409c1097e8ce4b76a6cf4e757db7d5951727fa5971ede6279a",
+      "archiveMember": "parts/horn.png",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-c6e8a354-fc39-4f98-a1fa-7c910980c7ae.png"
+    },
+    {
+      "path": "lernen/hd/parts/sound-wave.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/parts-review/sound-wave.png",
+      "bytes": 1020124,
+      "sha256": "2529023d0d2ed3ca6ad48d4df85343baa763f26685e1da88a65ebe2ebdc18d3f",
+      "archiveMember": "parts/sound-wave.png",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-9b463ca7-1ab2-4e16-abc2-17bc4a4ffffc.png"
+    },
+    {
+      "path": "lernen/hd/parts/tea-base.png",
+      "role": "supporting-motion-part",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/parts-review/tea-base.png",
+      "bytes": 1929195,
+      "sha256": "af13171fa3ba05c76ac5e01187562b7afd39db499a5aaa7979ce40def4b4d3a0",
+      "archiveMember": "parts/tea-base.png",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-84f3524a-3429-4141-ac8a-4510b3c3f97a.png"
+    },
+    {
+      "path": "lernen/hd/parts/tea-lid.png",
+      "role": "supporting-motion-part",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/parts-review/tea-lid.png",
+      "bytes": 1264057,
+      "sha256": "3df895f71ce21df7c95556cfe63c9ecc1144b1915f804671f7ab8ed0f3b725d2",
+      "archiveMember": "parts/tea-lid.png",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-719fe516-6d42-4644-9d12-71dfe37a40be.png"
+    },
+    {
+      "path": "lernen/hd/parts/word-card.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/parts-review/word-card.png",
+      "bytes": 1842478,
+      "sha256": "328e4a93f2267c5dad85b374209d0abb803fa81795c926d1d28944265394d95b",
+      "archiveMember": "parts/word-card.png",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-652e32d1-85a7-46e1-b6a5-530a33412b3d.png"
+    },
+    {
+      "path": "lernen/hd/parts/word-deck.png",
+      "role": "component-of-approved-design",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/parts-review/word-deck.png",
+      "bytes": 2430561,
+      "sha256": "8a7a39ebd4ffc004c6b06aec3c535d913cdfc2f6e9dec4e105ae1e25de792838",
+      "archiveMember": "parts/word-deck.png",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "imageOriginal": "generated/01a231f7-0017-7601-abcc-46bdfd7c71eb/exec-2abc76cc-4520-49e1-83e4-5ee962b0561a.png"
+    },
+    {
+      "path": "lernen/hd/Lernen-HD-registered.png",
+      "role": "approved-ui",
+      "source": "artifact/five-tabs-motion-phase1/Lernen/HD-Motion/registered/Lernen-HD.png",
+      "bytes": 11026439,
+      "sha256": "bcd97962ec3bcd99ea5bdabd3df0b84cb228f043d9d2075848b02de5a0a8610c"
+    },
+    {
+      "path": "shared/navigation-lernen.json",
+      "role": "approved-navigation-layout",
+      "source": "approved Lernen motion preview + independent shared artwork",
+      "bytes": 1522,
+      "sha256": "c88b436d5fe298255c7813214b48a69207eb6a2928a733e2e059909b77ecc9b8"
     }
-  ]
+  ],
+  "lernenBook": {
+    "current": "lernen/hd/Lernen-HD-registered.png",
+    "layoutReference": "screens/Lernen.png",
+    "previousBook": "lernen/Book.png",
+    "approvedAt": "2026-12-02",
+    "approvalScope": "Corrected HD book, including repaired horn, Hangul spacing, shared 03 digits and Im Laden lettering, and the reviewed interactions.",
+    "archive": {
+      "source": "artifact/five-tabs-motion-phase1/Lernen/HD-Review/Lernen-Originale.zip",
+      "sha256": "ab946bbe569bc661b6640ec32b72374895d0d615ceceb327c9d1c7ab866ac80c",
+      "bytes": 28997760,
+      "entries": 21
+    },
+    "sharedDigits": [
+      "shared/controls/digit-0.png",
+      "shared/controls/digit-3.png"
+    ],
+    "previousHD": "lernen/hd/Lernen-HD.png",
+    "approvedMotion": {
+      "source": "artifact/five-tabs-motion-phase1/Lernen/HD-Motion/Lernen-Blender.zip",
+      "sha256": "2e7943b18d8960b6c876744a1c15b3e0464da8c664fdfccfe1fb9bb2cc37f89f"
+    }
+  },
+  "navigation": {
+    "layout": "shared/navigation-lernen.json",
+    "icons": [
+      "shared/calendar.png",
+      "shared/navigation-four.png"
+    ],
+    "reference": "Lernen",
+    "tabs": [
+      "Heute",
+      "Lernen",
+      "Spiele",
+      "Hanok",
+      "Belohnungen"
+    ],
+    "visualLabels": false
+  }
 }
