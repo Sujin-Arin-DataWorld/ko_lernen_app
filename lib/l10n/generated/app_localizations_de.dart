@@ -10665,7 +10665,7 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get phaseTaskRecordingNotice =>
-      'Die Aufnahme bleibt nur für diese Aufgabe im Speicher und wird nicht hochgeladen.';
+      'Deine Aufnahme bleibt auf deinem Gerät. Zum Abspielen kann die App vorübergehend eine Datei anlegen.';
 
   @override
   String get phaseStepDone => 'Schritt abgeschlossen';
@@ -13383,6 +13383,9 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get courseStudyListenFirst => 'Hör dir zuerst die Aufnahme an.';
+
+  @override
+  String get courseStudySpeaker => 'Am Mikrofon';
 
   @override
   String get courseStudyLegacyPractice => 'Schon im bisherigen Lernpfad geübt';

@@ -8,9 +8,11 @@ from pathlib import Path
 from zlib import crc32
 
 if __package__:
+    from .build_course_levels import reading_model_text
     from .course_sentence_games import unit_cloze, unit_sentences
     from .generate_tts import auto_voice
 else:
+    from build_course_levels import reading_model_text
     from course_sentence_games import unit_cloze, unit_sentences
     from generate_tts import auto_voice
 
@@ -336,7 +338,7 @@ def intro_gate(gate):
                                    answerIndex=options.index(target), **rule))
             elif kind == "read_aloud":
                 result.append(item(uid, "selfCheck", "speaking", prompt, task["textKo"],
-                                   task["modelSoundKo"], feedback, modelAudio=[audio(task["textKo"])], **rule))
+                                   reading_model_text(task), feedback, modelAudio=[audio(task["textKo"])], **rule))
             elif kind in ("sign", "name"):
                 result.append(item(uid, "selfCheck", "reading" if kind == "sign" else "writing",
                                    prompt, task["displayKo"], task["sampleAnswerKo"], feedback,

@@ -5054,7 +5054,7 @@
   "phaseTaskReplay": "Aufnahme anhören",
   "phaseTaskError": "Das hat nicht geklappt. Prüfe Ton, Mikrofon und Verbindung und versuche es erneut.",
   "phaseTaskAccountChanged": "Dein Konto hat sich geändert. Öffne die Aufgabe erneut.",
-  "phaseTaskRecordingNotice": "Die Aufnahme bleibt nur für diese Aufgabe im Speicher und wird nicht hochgeladen.",
+  "phaseTaskRecordingNotice": "Deine Aufnahme bleibt auf deinem Gerät. Zum Abspielen kann die App vorübergehend eine Datei anlegen.",
   "phaseStepDone": "Schritt abgeschlossen",
   "phaseStepNext": "Nächster Schritt: {title}",
   "@phaseStepNext": {
@@ -6294,6 +6294,7 @@
   "courseStudyFinished": "Du hast alle Stufen bearbeitet.",
   "courseStudyTranscript": "Hörtext",
   "courseStudyListenFirst": "Hör dir zuerst die Aufnahme an.",
+  "courseStudySpeaker": "Am Mikrofon",
   "courseStudyLegacyPractice": "Schon im bisherigen Lernpfad geübt",
   "courseStudyAssembleHint": "Tippe die beiden Buchstaben in der richtigen Reihenfolge an.",
   "courseStudyCheckpointRetry": "Offene Aufgaben noch einmal üben",

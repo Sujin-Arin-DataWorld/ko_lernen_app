@@ -1,7 +1,7 @@
 """Render the authoring catalogs as readable lessons with separate facilitator keys."""
 import argparse
 
-from build_course_levels import ASSETS, CANON, read_json
+from build_course_levels import ASSETS, CANON, read_json, reading_model_text
 
 BOOKS = CANON / "lessons" / "workbooks"
 SKILLS = {"reading": "읽기", "listening": "듣기", "speaking": "말하기", "writing": "쓰기",
@@ -146,7 +146,7 @@ def introductory(intro, level):
         out.extend([f"### {SKILLS[kind]}", copy(section["prompt"])])
         for item in section["items"]:
             if kind == "read_aloud":
-                card, key = item["textKo"], item["modelSoundKo"]
+                card, key = item["textKo"], reading_model_text(item)
             elif kind == "dictation":
                 card, key = copy(item["cue"]), item["scriptKo"]
             elif kind == "listen_choice":

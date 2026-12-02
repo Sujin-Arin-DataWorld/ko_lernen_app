@@ -344,7 +344,7 @@
       {
         "id": "L03.G01",
         "skill": "speaking",
-        "sourceKo": "오늘의 메뉴\n비빔밥　7,000원\n된장찌개　8,000원\n직원: 주문하시겠어요?\n식사 중: 물병에 물이 없어요.",
+        "sourceKo": "오늘의 메뉴\n비빔밥　7,000원\n된장찌개　8,000원\n직원: 주문하시겠어요?\n식사 중: 물병이 비어서 직원을 불렀어요.\n직원: 뭐 드릴까요?",
         "prompt": {
           "ko": "메뉴를 하나 고르고 수량을 말해 주문하세요. 식사 중에는 빈 물병을 보고 직원에게 물을 더 부탁하세요.",
           "de": "Wähle ein Gericht und bestell es mit Mengenangabe. Beim Essen ist die Wasserflasche leer. Bitte die Bedienung um mehr Wasser.",

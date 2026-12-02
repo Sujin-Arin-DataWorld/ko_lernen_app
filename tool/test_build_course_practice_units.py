@@ -73,6 +73,15 @@ class CoursePracticeAuthoringTest(unittest.TestCase):
                 self.assertIn(source["id"], source_ids)
             expected = [t["id"] for t in unit.get("cumulativeReview", {}).get("items", [])]
             self.assertEqual(expected, [t["id"] for t in published if t["role"] == "review"])
+        published_gate = {item["id"]: item for item in self.gates["L00"]}
+        read_aloud = next(section for section in self.intro["gate"]["sections"]
+                          if section["kind"] == "read_aloud")
+        for card in read_aloud["items"]:
+            item = published_gate[card["id"]]
+            spelling, sound = card["textKo"], card["modelSoundKo"]
+            self.assertEqual(item["sourceKo"], spelling)
+            self.assertEqual(item["modelKo"], spelling if sound == spelling else f"{spelling} [{sound}]")
+            self.assertEqual([line["textKo"] for line in item["modelAudio"]], [spelling])
         for level in self.canon["levels"][1:]:
             expected = level["gate"]["items"]
             gate = self.gates[level["id"]]

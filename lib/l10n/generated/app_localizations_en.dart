@@ -10615,7 +10615,7 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get phaseTaskRecordingNotice =>
-      'The recording stays in memory for this task and is not uploaded.';
+      'Your recording stays on your device. The app may create a temporary file to play it back.';
 
   @override
   String get phaseStepDone => 'Step completed';
@@ -13319,6 +13319,9 @@ class AppL10nEn extends AppL10n {
   @override
   String get courseStudyListenFirst =>
       'Listen to the recording before answering.';
+
+  @override
+  String get courseStudySpeaker => 'Speaker';
 
   @override
   String get courseStudyLegacyPractice =>

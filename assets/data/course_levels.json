@@ -3390,7 +3390,7 @@
           {
             "id": "L03.G01",
             "skill": "speaking",
-            "sourceKo": "오늘의 메뉴\n비빔밥　7,000원\n된장찌개　8,000원\n직원: 주문하시겠어요?\n식사 중: 물병에 물이 없어요.",
+            "sourceKo": "오늘의 메뉴\n비빔밥　7,000원\n된장찌개　8,000원\n직원: 주문하시겠어요?\n식사 중: 물병이 비어서 직원을 불렀어요.\n직원: 뭐 드릴까요?",
             "prompt": {
               "ko": "메뉴를 하나 고르고 수량을 말해 주문하세요. 식사 중에는 빈 물병을 보고 직원에게 물을 더 부탁하세요.",
               "de": "Wähle ein Gericht und bestell es mit Mengenangabe. Beim Essen ist die Wasserflasche leer. Bitte die Bedienung um mehr Wasser.",
@@ -10030,11 +10030,11 @@
               "status": "manuscript",
               "skill": "writing",
               "prompt": {
-                "ko": "동네 소식지에 인구 변화와 전망을 쓰세요. 수와 비율을 비교하고, 조사 노트의 설명이 확인된 사실인지 밝힌 뒤 조건을 붙여 전망하세요.",
-                "de": "Schreib für das Stadtteilblatt über Entwicklung und Ausblick. Vergleiche Zahlen und Anteile. Mach deutlich, ob die Erklärung aus der Erhebungsnotiz belegt ist, und knüpfe deine Prognose an eine Bedingung.",
-                "en": "Write a neighborhood bulletin on population trends and prospects. Compare counts and shares, say whether the explanation in the survey note is established, and make your outlook conditional."
+                "ko": "동네 소식지에 출생아 수, 1인 가구 수, 전체 가구 중 1인 가구 비율이 어떻게 달라졌는지 쓰세요. 조사 노트의 설명이 확인된 사실인지 밝힌 뒤 조건을 붙여 전망하세요.",
+                "de": "Schreib für das Stadtteilblatt, wie sich die Geburtenzahl, die Zahl der Einpersonenhaushalte und deren Anteil an allen Haushalten entwickelt haben. Ist die Erklärung in der Erhebungsnotiz belegt? Gib eine Prognose ab und sag, unter welcher Bedingung sie gilt.",
+                "en": "Write for the neighborhood bulletin about changes in births, the number of one-person households, and their share of all households. Say whether the data support the survey note’s explanation, then give a forecast and state the condition it depends on."
               },
-              "sampleAnswerKo": "가람동에서 태어난 아기는 40명에서 32명으로 줄었지만, 1인 가구는 200가구에서 250가구로 늘었다. 전체 가구 수도 늘어 네 집 중 한 집이 혼자 산다는 비율에는 변화가 없다. 조사 노트는 독립한 청년이 늘었을 가능성을 든다. 다만 그래프에는 나이가 나오지 않아 늘어난 50가구가 청년 가구였는지는 알 수 없다. 앞으로도 전체 가구 수가 늘고 지금과 비율이 비슷하다면 혼자 살 집을 찾는 사람도 더 많아질 수 있다.",
+              "sampleAnswerKo": "가람동에서 태어난 아기는 40명에서 32명으로 줄었지만, 1인 가구는 200가구에서 250가구로 늘었다. 전체 가구 수도 800가구에서 1,000가구로 늘어 1인 가구가 차지하는 비율은 두 시점 모두 25%였다. 조사 노트는 독립한 청년이 늘었을 가능성을 든다. 다만 그래프에는 나이가 나오지 않아 늘어난 50가구가 청년 가구였는지는 알 수 없다. 앞으로도 전체 가구 수가 늘고 1인 가구 비율이 유지된다면 혼자 사는 가구도 더 늘어날 것이다.",
               "feedback": {
                 "ko": "출생아 수와 출생률, 1인 가구 수와 그 비율을 구별하세요. 청년 독립은 조사 노트가 제시한 가능성이라는 점이 독자에게 보여야 해요.",
                 "de": "Unterscheide Geburtenzahl und Geburtenrate sowie Zahl und Anteil der Einpersonenhaushalte. Mach deutlich, dass die Notiz den Auszug junger Menschen als mögliche Erklärung nennt.",
@@ -12396,7 +12396,7 @@
               "de": "Schreib einen argumentativen Text mit rund 800 koreanischen Schriftzeichen darüber, unter welchen Bedingungen die Erläuterung der Auftragsvergabe ausgeweitet werden soll. Beurteile Belege und Grenzen, formuliere einen fairen Einwand und antworte darauf. Nenne zum Schluss Zuständigkeit und Prüfkriterien.",
               "en": "Write an argument of about 800 Korean characters about when the platform should expand its explanations of delivery assignments. State your position, evaluate the evidence and its limits, present a fair objection, and respond to it. Conclude with who would put your proposal into practice and how you would evaluate it."
             },
-            "sampleAnswerKo": "배달을 기다리는 사람이 배정 이유를 묻는 것은 남보다 먼저 배정받게 해 달라는 요구와 다르다. 나는 배정 이유 안내를 확대하되, 자신에 관한 기록의 오류를 바로잡을 통로와 함께 도입해야 한다고 본다. 기존 화면에서는 기다리라는 말밖에 들을 수 없었다. 시험 화면에서는 거리와 대기 시간이 고려됐음을 알게 됐다. 설명이 생긴 덕에 이용자는 자기 위치가 잘못 등록됐는지 물을 수 있게 됐다.\n하지만 현우의 말처럼 오류를 발견하고도 알릴 곳이 없다면, 화면은 문제를 보여 주고 해결은 당사자에게 미루는 결과가 될 수 있다. 그렇다고 이 한 사례로 배정 오류가 흔하다거나 설명을 자세히 할수록 배정이 공정해진다고 단정할 수는 없다. 시험에 몇 명이 참여했는지조차 알려지지 않았다.\n운영팀의 우려도 가볍게 볼 일이 아니다. 왜 다른 사람이 주문을 받았는지 전부 설명하자면 그 사람이 어디서 얼마나 기다렸는지까지 드러날 수 있다. 그렇지만 개인의 기록을 확인하는 데 다른 사람의 경로가 반드시 필요한 것은 아니다. 운영팀은 개인 화면에 본인에게 적용한 항목과 기록 시각만 표시하고, 위치가 틀리면 당사자가 정정을 요청할 수 있게 해야 한다. 답을 줄 때도 다른 사람과의 순위가 아니라 어떤 기록을 다시 살폈으며 무엇을 고쳤는지를 알려 주면 된다.\n처음부터 전 지역에 적용할 필요는 없다. 한 구역에서 시범 운영한 뒤 운영팀은 접수부터 답변까지 걸린 시간, 실제 정정 건수, 다른 사람의 정보가 보였다는 신고를 함께 검토하자. 정정 건수가 적어도 오류가 없다는 뜻은 아니다. 요청 방법을 찾기 어려웠던 사람이 있는지도 물어야 확대 여부를 판단할 수 있다.",
+            "sampleAnswerKo": "배달을 기다리는 사람이 배정 이유를 묻는 것은 남보다 먼저 배정받게 해 달라는 요구와 다르다. 나는 배정 이유 안내를 확대하되, 자신에 관한 기록의 오류를 바로잡을 통로와 함께 도입해야 한다고 본다. 기존 화면에서는 기다리라는 말밖에 들을 수 없었다. 시험 화면에서는 거리와 대기 시간이 고려됐음을 알게 됐다. 배정 결과가 예상과 다르다면 등록된 위치에 오류가 있을 가능성도 떠올릴 수 있게 됐다.\n하지만 현우의 말처럼 오류를 발견하고도 알릴 곳이 없다면, 화면은 문제를 보여 주고 해결은 당사자에게 미루는 결과가 될 수 있다. 그렇다고 이 한 사례로 배정 오류가 흔하다거나 설명을 자세히 할수록 배정이 공정해진다고 단정할 수는 없다. 시험에 몇 명이 참여했는지조차 알려지지 않았다.\n운영팀의 우려도 가볍게 볼 일이 아니다. 왜 다른 사람이 주문을 받았는지 전부 설명하자면 그 사람이 어디서 얼마나 기다렸는지까지 드러날 수 있다. 그렇지만 개인의 기록을 확인하는 데 다른 사람의 경로가 반드시 필요한 것은 아니다. 운영팀은 개인 화면에 본인에게 적용한 항목과 기록 시각만 표시하고, 위치가 틀리면 당사자가 정정을 요청할 수 있게 해야 한다. 답을 줄 때도 다른 사람과의 순위가 아니라 어떤 기록을 다시 살폈으며 무엇을 고쳤는지를 알려 주면 된다.\n처음부터 전 지역에 적용할 필요는 없다. 한 구역에서 시범 운영한 뒤 운영팀은 접수부터 답변까지 걸린 시간, 실제 정정 건수, 다른 사람의 정보가 보였다는 신고를 함께 검토하자. 정정 건수가 적어도 오류가 없다는 뜻은 아니다. 요청 방법을 찾기 어려웠던 사람이 있는지도 물어야 확대 여부를 판단할 수 있다.",
             "criteriaKo": [
               "약 800자 안에서 입장·근거·반론·재반박·조건부 결론을 논리적으로 연결한다.",
               "당사자 경험은 인정하되 빈도가 확인되지 않은 점과 다른 사람의 정보 노출 우려를 구분한다.",
@@ -12952,11 +12952,11 @@
               "status": "manuscript",
               "skill": "writing",
               "prompt": {
-                "ko": "운영사에 보낼 의견서를 쓰세요. 공개할 정보와 유보할 정보를 나누고, 결정을 바꿀 조건을 제시하세요.",
-                "de": "Schreib dem Betreiber eine Stellungnahme. Begründe, welche Angaben er offenlegen oder zurückhalten sollte und wann du das neu bewerten würdest.",
-                "en": "Write a position statement for the operator. Distinguish what should be disclosed or withheld and say when you would reconsider."
+                "ko": "운영사에 보낼 의견서를 쓰세요. 검색 순위에 관해 어떤 정보를 공개하고 어떤 정보를 유보할지 그 이유와 함께 제시하세요. 어떤 조건이라면 공개 범위를 바꾸겠는지도 쓰세요.",
+                "de": "Schreib eine Stellungnahme für den Betreiber. Welche Angaben zur Rangfolge der Suchergebnisse sollte er offenlegen, welche vorerst zurückhalten? Begründe deine Wahl und nenne eine Bedingung, unter der du mehr oder weniger offenlegen würdest.",
+                "en": "Write a position statement for the operator. Explain which details about search rankings it should disclose, which it should withhold for now, and why. Give a condition under which you would disclose more or less."
               },
-              "sampleAnswerKo": "자체 상품을 우선 노출한다는 점과 주요 정렬 기준은 공개하되 세부 가중치는 유보할 수 있다. 표시를 바꾼 뒤 이용자 조사에서 자체 상품이 맨 위에 뜨는 이유를 알아보기 어렵다는 응답이 많다면 표시 방식을 다시 검토하자.",
+              "sampleAnswerKo": "이용자가 검색 결과를 비교할 수 있도록 운영사가 자체 상품을 우선 노출한다는 사실과 주요 정렬 기준은 공개하자. 다만 정확한 가중치까지 공개하면 순위 조작이 쉬워질 수 있으므로 그 수치는 유보하는 편이 낫다. 시범 운영 뒤 이용자 조사에서 어느 기준이 순위에 더 큰 영향을 주는지 알기 어렵다는 응답이 많다면, 가중치 수치는 유보하더라도 기준 간 우선순위까지는 공개하자.",
               "feedback": {
                 "ko": "공개 범위, 반대 측 우려, 재검토 조건이 논리적으로 연결되면 다른 결론도 가능해요.",
                 "de": "Andere Schlüsse sind möglich, wenn Umfang der Offenlegung, Einwand und Bedingung für eine Neubewertung zusammenpassen.",

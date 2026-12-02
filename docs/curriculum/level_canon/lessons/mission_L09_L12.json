@@ -329,11 +329,11 @@
     "production": {
       "skill": "writing",
       "prompt": {
-        "ko": "동네 소식지에 인구 변화와 전망을 쓰세요. 수와 비율을 비교하고, 조사 노트의 설명이 확인된 사실인지 밝힌 뒤 조건을 붙여 전망하세요.",
-        "de": "Schreib für das Stadtteilblatt über Entwicklung und Ausblick. Vergleiche Zahlen und Anteile. Mach deutlich, ob die Erklärung aus der Erhebungsnotiz belegt ist, und knüpfe deine Prognose an eine Bedingung.",
-        "en": "Write a neighborhood bulletin on population trends and prospects. Compare counts and shares, say whether the explanation in the survey note is established, and make your outlook conditional."
+        "ko": "동네 소식지에 출생아 수, 1인 가구 수, 전체 가구 중 1인 가구 비율이 어떻게 달라졌는지 쓰세요. 조사 노트의 설명이 확인된 사실인지 밝힌 뒤 조건을 붙여 전망하세요.",
+        "de": "Schreib für das Stadtteilblatt, wie sich die Geburtenzahl, die Zahl der Einpersonenhaushalte und deren Anteil an allen Haushalten entwickelt haben. Ist die Erklärung in der Erhebungsnotiz belegt? Gib eine Prognose ab und sag, unter welcher Bedingung sie gilt.",
+        "en": "Write for the neighborhood bulletin about changes in births, the number of one-person households, and their share of all households. Say whether the data support the survey note’s explanation, then give a forecast and state the condition it depends on."
       },
-      "sampleAnswerKo": "가람동에서 태어난 아기는 40명에서 32명으로 줄었지만, 1인 가구는 200가구에서 250가구로 늘었다. 전체 가구 수도 늘어 네 집 중 한 집이 혼자 산다는 비율에는 변화가 없다. 조사 노트는 독립한 청년이 늘었을 가능성을 든다. 다만 그래프에는 나이가 나오지 않아 늘어난 50가구가 청년 가구였는지는 알 수 없다. 앞으로도 전체 가구 수가 늘고 지금과 비율이 비슷하다면 혼자 살 집을 찾는 사람도 더 많아질 수 있다.",
+      "sampleAnswerKo": "가람동에서 태어난 아기는 40명에서 32명으로 줄었지만, 1인 가구는 200가구에서 250가구로 늘었다. 전체 가구 수도 800가구에서 1,000가구로 늘어 1인 가구가 차지하는 비율은 두 시점 모두 25%였다. 조사 노트는 독립한 청년이 늘었을 가능성을 든다. 다만 그래프에는 나이가 나오지 않아 늘어난 50가구가 청년 가구였는지는 알 수 없다. 앞으로도 전체 가구 수가 늘고 1인 가구 비율이 유지된다면 혼자 사는 가구도 더 늘어날 것이다.",
       "feedback": {
         "ko": "출생아 수와 출생률, 1인 가구 수와 그 비율을 구별하세요. 청년 독립은 조사 노트가 제시한 가능성이라는 점이 독자에게 보여야 해요.",
         "de": "Unterscheide Geburtenzahl und Geburtenrate sowie Zahl und Anteil der Einpersonenhaushalte. Mach deutlich, dass die Notiz den Auszug junger Menschen als mögliche Erklärung nennt.",

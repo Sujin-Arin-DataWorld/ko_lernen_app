@@ -424,11 +424,11 @@
     "production": {
       "skill": "writing",
       "prompt": {
-        "ko": "운영사에 보낼 의견서를 쓰세요. 공개할 정보와 유보할 정보를 나누고, 결정을 바꿀 조건을 제시하세요.",
-        "de": "Schreib dem Betreiber eine Stellungnahme. Begründe, welche Angaben er offenlegen oder zurückhalten sollte und wann du das neu bewerten würdest.",
-        "en": "Write a position statement for the operator. Distinguish what should be disclosed or withheld and say when you would reconsider."
+        "ko": "운영사에 보낼 의견서를 쓰세요. 검색 순위에 관해 어떤 정보를 공개하고 어떤 정보를 유보할지 그 이유와 함께 제시하세요. 어떤 조건이라면 공개 범위를 바꾸겠는지도 쓰세요.",
+        "de": "Schreib eine Stellungnahme für den Betreiber. Welche Angaben zur Rangfolge der Suchergebnisse sollte er offenlegen, welche vorerst zurückhalten? Begründe deine Wahl und nenne eine Bedingung, unter der du mehr oder weniger offenlegen würdest.",
+        "en": "Write a position statement for the operator. Explain which details about search rankings it should disclose, which it should withhold for now, and why. Give a condition under which you would disclose more or less."
       },
-      "sampleAnswerKo": "자체 상품을 우선 노출한다는 점과 주요 정렬 기준은 공개하되 세부 가중치는 유보할 수 있다. 표시를 바꾼 뒤 이용자 조사에서 자체 상품이 맨 위에 뜨는 이유를 알아보기 어렵다는 응답이 많다면 표시 방식을 다시 검토하자.",
+      "sampleAnswerKo": "이용자가 검색 결과를 비교할 수 있도록 운영사가 자체 상품을 우선 노출한다는 사실과 주요 정렬 기준은 공개하자. 다만 정확한 가중치까지 공개하면 순위 조작이 쉬워질 수 있으므로 그 수치는 유보하는 편이 낫다. 시범 운영 뒤 이용자 조사에서 어느 기준이 순위에 더 큰 영향을 주는지 알기 어렵다는 응답이 많다면, 가중치 수치는 유보하더라도 기준 간 우선순위까지는 공개하자.",
       "feedback": {
         "ko": "공개 범위, 반대 측 우려, 재검토 조건이 논리적으로 연결되면 다른 결론도 가능해요.",
         "de": "Andere Schlüsse sind möglich, wenn Umfang der Offenlegung, Einwand und Bedingung für eine Neubewertung zusammenpassen.",

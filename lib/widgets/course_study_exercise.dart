@@ -53,6 +53,7 @@ class _CourseStudyAudioButtonsState extends State<CourseStudyAudioButtons>
     with WidgetsBindingObserver {
   bool _playing = false;
   bool _failed = false;
+  String? _playingSpeaker;
   int _playback = 0;
 
   @override
@@ -88,11 +89,15 @@ class _CourseStudyAudioButtonsState extends State<CourseStudyAudioButtons>
     setState(() {
       _playing = true;
       _failed = false;
+      _playingSpeaker = widget.lines.firstOrNull?.speaker;
     });
     bool heard = true;
     try {
       for (var index = 0; index < widget.lines.length; index++) {
         final line = widget.lines[index];
+        if (line.speaker != _playingSpeaker) {
+          setState(() => _playingSpeaker = line.speaker);
+        }
         if (!await widget.speak(line, slow)) {
           heard = false;
           break;
@@ -151,9 +156,24 @@ class _CourseStudyAudioButtonsState extends State<CourseStudyAudioButtons>
         onPressed: _playing ? _stop : () => _play(false),
       );
     }
+    final speakers = widget.lines.map((line) => line.speaker).toSet();
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
+        if (speakers.length > 1) ...[
+          Text(
+            t.courseStudySpeaker,
+            style: Theme.of(context).textTheme.labelLarge,
+          ),
+          Semantics(
+            container: true,
+            liveRegion: true,
+            localeForSubtree: const Locale('ko'),
+            child: Text(
+              _playing ? _playingSpeaker! : widget.lines.first.speaker,
+            ),
+          ),
+        ],
         Wrap(
           spacing: Spacing.sm,
           runSpacing: Spacing.xs,

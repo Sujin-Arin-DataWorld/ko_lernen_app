@@ -33,7 +33,60 @@ void main() {
         row['id']: CourseStudyItem.fromJson(row),
   };
   for (final lang in ['de', 'en']) {
-    for (final id in ['L06.G02', 'L07.G03', 'L09.G01', 'L11.G03', 'L12.G02']) {
+    testWidgets('$lang identifies each L06.G02 speaker during playback', (
+      tester,
+    ) async {
+      final t = await AppL10n.delegate.load(Locale(lang));
+      final item = gates['L06.G02']!;
+      late Completer<bool> utterance;
+      final heard = <CourseStudyAudio>[];
+      await tester.pumpWidget(
+        MaterialApp(
+          locale: Locale(lang),
+          supportedLocales: AppL10n.supportedLocales,
+          localizationsDelegates: AppL10n.localizationsDelegates,
+          home: Scaffold(
+            body: SingleChildScrollView(
+              child: CourseStudyExercise(
+                item: item,
+                onNext: () {},
+                onRecord: (_) async => true,
+                speak: (line, _) {
+                  heard.add(line);
+                  utterance = Completer<bool>();
+                  return utterance.future;
+                },
+              ),
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      expect(find.text(t.courseStudySpeaker), findsOneWidget);
+      expect(find.text('안내 직원'), findsOneWidget);
+      await tester.tap(find.text(t.btnHoeren));
+      await tester.pump();
+      for (final speaker in ['안내 직원', '소피', '현우']) {
+        expect(heard.last.speaker, speaker);
+        final cue = tester.getSemantics(find.bySemanticsLabel(speaker));
+        expect(cue.getSemanticsData().flagsCollection.isLiveRegion, isTrue);
+        expect(find.text(heard.last.textKo), findsNothing);
+        utterance.complete(true);
+        await tester.pump();
+        await tester.pump(Duration(milliseconds: heard.last.pauseMs));
+        await tester.pump();
+      }
+      expect(heard.map((line) => line.voice), ['male', 'female', 'male']);
+      expect(find.text(t.phaseTaskRecord), findsOneWidget);
+    });
+    for (final id in [
+      'L03.G01',
+      'L06.G02',
+      'L07.G03',
+      'L09.G01',
+      'L11.G03',
+      'L12.G02',
+    ]) {
       testWidgets(
         '$lang $id requires heard input and a recorded reply per turn',
         (tester) async {
@@ -116,6 +169,10 @@ void main() {
               reason: 'Captured reply for $id turn $turn',
             );
             await tap(advance);
+          }
+          if (id == 'L03.G01') {
+            expect(heard, ['주문하시겠어요?', '뭐 드릴까요?']);
+            expect(turns, 2);
           }
           expect(find.text(item.modelKo), findsOneWidget);
           expect(

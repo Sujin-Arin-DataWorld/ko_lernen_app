@@ -19,6 +19,11 @@ def read_json(path):
     return json.loads(path.read_text(encoding="utf-8-sig"))
 
 
+def reading_model_text(card):
+    spelling, pronunciation = card["textKo"], card["modelSoundKo"]
+    return spelling if pronunciation == spelling else f"{spelling} [{pronunciation}]"
+
+
 def indexed_rows(path, key):
     with path.open(encoding="utf-8-sig", newline="") as stream:
         index = {}

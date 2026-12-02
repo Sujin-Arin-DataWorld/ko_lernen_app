@@ -18099,7 +18099,7 @@ abstract class AppL10n {
   /// No description provided for @phaseTaskRecordingNotice.
   ///
   /// In de, this message translates to:
-  /// **'Die Aufnahme bleibt nur für diese Aufgabe im Speicher und wird nicht hochgeladen.'**
+  /// **'Deine Aufnahme bleibt auf deinem Gerät. Zum Abspielen kann die App vorübergehend eine Datei anlegen.'**
   String get phaseTaskRecordingNotice;
 
   /// No description provided for @phaseStepDone.
@@ -22673,6 +22673,12 @@ abstract class AppL10n {
   /// In de, this message translates to:
   /// **'Hör dir zuerst die Aufnahme an.'**
   String get courseStudyListenFirst;
+
+  /// No description provided for @courseStudySpeaker.
+  ///
+  /// In de, this message translates to:
+  /// **'Am Mikrofon'**
+  String get courseStudySpeaker;
 
   /// No description provided for @courseStudyLegacyPractice.
   ///
