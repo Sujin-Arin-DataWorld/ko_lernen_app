@@ -62,15 +62,15 @@
     }
   },
   "L03.U01": {
-    "sourceKo": "마리아: 아린 생일이 내일이에요. 아린은 꽃을 좋아해요. 단 음식은 먹지 않아요. 꽃이나 케이크는 어때요?",
+    "sourceKo": "마리아: 아린 생일이 내일이에요. 아린은 꽃을 좋아해요. 케이크는 먹지 않아요. 선물은 뭐가 좋을까요?",
     "comprehension": {
       "skill": "reading",
       "prompt": {
-        "ko": "둘 중에 어떤 선물이 아린에게 더 잘 맞아요? 이유도 말해 보세요.",
-        "de": "Welches der beiden Geschenke passt besser zu Arin? Warum?",
-        "en": "Which of the two gifts suits Arin better? Why?"
+        "ko": "꽃과 케이크 중 어떤 선물이 아린에게 더 잘 맞아요? 이유도 말해 보세요.",
+        "de": "Was passt besser zu Arin, Blumen oder ein Kuchen? Warum?",
+        "en": "Which would suit Arin better, flowers or a cake? Why?"
       },
-      "sampleAnswerKo": "꽃이 좋아요. 아린은 꽃을 좋아하고 단 음식은 먹지 않아요.",
+      "sampleAnswerKo": "꽃이 좋아요. 아린은 꽃을 좋아하고 케이크는 먹지 않아요.",
       "feedback": {
         "ko": "꽃과 케이크 중에서 고르고, 글에 나온 아린의 취향을 이유로 들어요.",
         "de": "Wähle zwischen Blumen und Kuchen und begründe deine Wahl mit Arins Vorlieben.",
@@ -97,11 +97,11 @@
     "comprehension": {
       "skill": "reading",
       "prompt": {
-        "ko": "현우가 가 본 곳과 앞으로 가려는 곳을 각각 고르세요. 부산 / 경주",
+        "ko": "현우는 어디에 가 봤어요? 다음에는 어디로 가려고 해요? 부산 / 경주",
         "de": "Ordne 부산 und 경주 zu. Wo war Hyeonu schon und wohin möchte er fahren?",
         "en": "Match 부산 and 경주. Which has Hyeonu visited and which does he plan to visit?"
       },
-      "sampleAnswerKo": "가 본 곳은 부산이고 가려는 곳은 경주예요.",
+      "sampleAnswerKo": "부산에 가 봤어요. 다음에는 경주에 가려고 해요.",
       "feedback": {
         "ko": "‘가 봤어요’는 경험이고 ‘가려고 해요’는 계획이에요.",
         "de": "가 봤어요 bezeichnet eine Erfahrung, 가려고 해요 einen Plan.",
@@ -146,7 +146,7 @@
         "de": "Erzähl von einer Freizeitbeschäftigung und davon, was sich danach für dich ändert.",
         "en": "Tell a friend about something you do in your free time and what changes for you afterward."
       },
-      "sampleAnswerKo": "저는 쉬는 날에 기타를 쳐요. 좋아하는 곡을 치고 나면 복잡했던 생각이 정리돼요.",
+      "sampleAnswerKo": "저는 쉬는 날에 기타를 쳐요. 좋아하는 곡을 치고 나면 마음이 편해져요.",
       "feedback": {
         "ko": "취미 이름과 그 뒤에 느끼는 변화를 연결해 보세요.",
         "de": "Verbinde die Beschäftigung mit dem, was du danach bemerkst.",
@@ -248,7 +248,7 @@
     }
   },
   "L09.U01": {
-    "sourceKo": "진로 모임 설문(수업용 가상 자료) · 응답자 20명 중 12명이 연봉보다 배울 기회를 우선한다고 답했다. 응답자는 모두 직무 교육 설명회 참석자였다. 마리아는 이전 직장에서 멘토와 함께 일한 기간에 가장 많이 배웠다고 했다.",
+    "sourceKo": "진로 모임 설문(수업용 가상 자료) · 응답자 20명 중 12명이 연봉보다 배울 기회를 우선한다고 답했다. 응답자는 모두 업무 교육 설명회 참석자였다. 마리아는 이전 직장에서 멘토와 함께 일한 기간에 가장 많이 배웠다고 했다.",
     "comprehension": {
       "skill": "reading",
       "prompt": {
@@ -270,7 +270,7 @@
         "de": "Schreib für die Berufsorientierungsgruppe. Nenne dein Kriterium und nutze Umfrage und persönliche Erfahrung als unterschiedliche Belege. Ein erfundenes Beispiel ist möglich.",
         "en": "Write to the careers group. Give your criterion and use the survey and a personal experience as distinct evidence. The experience may be fictional."
       },
-      "sampleAnswerKo": "저는 처음 맡는 직무라면 피드백을 받을 기회를 우선하겠습니다. 실습 때 선배의 조언으로 같은 실수를 줄인 경험이 있기 때문입니다. 설명회 설문에서도 20명 중 12명이 배울 기회를 골랐지만, 참석자의 관심이 결과에 영향을 주었을 수 있습니다.",
+      "sampleAnswerKo": "저는 처음 맡는 일이라면 피드백을 받을 기회를 우선하겠습니다. 실습 때 선배의 조언으로 같은 실수를 줄인 경험이 있기 때문입니다. 설명회 설문에서도 20명 중 12명이 배울 기회를 골랐지만, 참석자의 관심이 결과에 영향을 주었을 수 있습니다.",
       "feedback": {
         "ko": "숫자, 경험, 자신의 판단이 각각 어떤 역할을 하는지 밝혀 보세요.",
         "de": "Mach deutlich, wie Zahl, Erfahrung und eigenes Urteil zur Begründung beitragen.",
@@ -359,32 +359,32 @@
     "production": {
       "skill": "writing",
       "prompt": {
-        "ko": "다음 모임 진행자를 위해 짧은 메모를 쓰세요. 오해가 생긴 이유를 설명하고 상대의 의도를 확인할 말을 제안하세요.",
-        "de": "Schreib der nächsten Gesprächsleitung eine kurze Notiz. Erkläre das Missverständnis und schlage eine klärende Rückfrage vor.",
-        "en": "Write a short note for the next facilitator. Explain the misunderstanding and propose a question to clarify intent."
+        "ko": "다음 모임 진행자를 위해 ‘간접 요청’을 자기 말로 정의하세요. 그 정의로 두 해석이 갈린 이유를 설명하고, 어느 쪽도 탓하지 않고 뜻을 확인할 질문을 적으세요.",
+        "de": "Erkläre der nächsten Gesprächsleitung in eigenen Worten, was eine indirekte Bitte ist. Zeige daran, wie beide Deutungen zustande kamen, und formuliere eine Rückfrage, die niemandem einen Vorwurf macht.",
+        "en": "Explain to the next facilitator, in your own words, what an indirect request is. Use your definition to account for both readings and suggest a question that checks the speaker’s intent without blaming either person."
       },
-      "sampleAnswerKo": "날짜가 어렵다는 말에서 요청까지 알아들어야 하는지가 두 사람에게 달랐다. 다음에는 “날짜를 바꾸면 참석할 수 있다는 말씀이세요?”라고 확인할 수 있다. 이 사례 하나를 집단 전체의 문화로 일반화하기는 어렵다.",
+      "sampleAnswerKo": "간접 요청이란 원하는 행동을 바로 말하지 않고 상대가 상황에서 알아듣도록 하는 말이다. 현우는 그날 참석하기 어렵다고 말하면 날짜를 바꿔 달라는 뜻이 전해지리라 생각했다. 아린에게는 그가 자기 사정만 알린 것으로 들렸다. 다음에는 “날짜를 바꾸면 참석할 수 있다는 말씀이세요?” 하고 물어보면 두 가능성을 모두 열어 둘 수 있다.",
       "feedback": {
-        "ko": "발언의 두 해석과 실제 쓸 수 있는 확인 질문이 있으면 돼요. 국적만으로 의도를 단정하지 않아요.",
-        "de": "Erkläre die zwei Lesarten und formuliere eine verwendbare Rückfrage. Die Herkunft allein belegt keine Absicht.",
-        "en": "Explain both readings and give a usable clarifying question. Nationality alone does not establish intent."
+        "ko": "정의에서 말로 밝힌 내용과 추론할 행동을 나누고, 두 사람의 실제 말에 적용하세요. 확인 질문은 상대가 다른 뜻이었다고 답할 여지를 남겨야 해요.",
+        "de": "Unterscheide in deiner Definition das Gesagte von der erbetenen Handlung. Beziehe beides auf den Wortwechsel und lass mit deiner Rückfrage Raum für eine andere Absicht.",
+        "en": "Distinguish what is said from the action listeners are meant to infer. Apply both parts to the exchange and leave room for a different intention in your question."
       }
     }
   },
   "L12.U04": {
-    "sourceKo": "가상의 장터 앱은 자체 상품을 검색 결과 맨 위에 놓았다. 입점 상인은 노출 순위의 근거를 공개해 달라고 했다. 운영사는 계산식을 전부 공개하면 순위 조작이 쉬워진다고 답했다. 이용자가 두 상품을 어떻게 비교하는지에 관한 자료는 아직 없다.",
+    "sourceKo": "[수업용 가상 자료 · 장터 앱 검색 순위 공개 시범 운영안]\n제1항(현행 배치) 운영사는 자체 상품을 검색 결과 맨 위에 놓고 있다.\n제2항(검토할 사항) 입점 상인은 노출 순위의 근거를 공개해 달라고 했다. 운영사는 계산식을 전부 공개하면 순위 조작이 쉬워진다고 답했다. 공개 범위는 아직 정하지 않았다.\n부기(미조사 항목) 이용자가 두 상품을 어떻게 비교하는지에 관한 자료는 아직 없다.",
     "comprehension": {
       "skill": "reading",
       "prompt": {
-        "ko": "양측이 각각 우려하는 문제는 무엇이며, 지문만으로 판단할 수 없는 영향은 무엇인가요?",
-        "de": "Welche Bedenken haben Händler und Betreiber jeweils? Welche Auswirkung lässt sich aus dem Text nicht ableiten?",
-        "en": "What does each side fear, and what effect cannot be inferred from the text?"
+        "ko": "운영안에서 이미 시행하는 것과 검토 중인 것을 가르세요. 상인과 운영사는 각각 무엇을 우려하며, 부기에서 측정하지 않았다고 밝힌 영향은 무엇인가요?",
+        "de": "Was gilt laut Entwurf schon, was ist noch offen? Welche Bedenken haben Händler und Betreiber jeweils, und welche Auswirkung wurde laut Anmerkung noch nicht untersucht?",
+        "en": "What is already in place under the draft, and what is still under discussion? What does each side fear, and which effect does the note say has yet to be measured?"
       },
-      "sampleAnswerKo": "상인은 자체 상품 우대와 불투명한 순위를, 운영사는 순위 조작 가능성을 우려한다. 이 배치가 구매 선택을 얼마나 바꾸는지는 자료가 없다.",
+      "sampleAnswerKo": "자체 상품의 우선 노출은 현행 방식이고, 순위 근거의 공개 범위는 검토 중이다. 상인은 순위가 불투명한 점을, 운영사는 순위가 조작될 가능성을 우려한다. 노출 순서가 이용자의 구매 선택을 얼마나 바꾸는지는 조사하지 않았다.",
       "feedback": {
-        "ko": "각자의 이해와 아직 측정하지 않은 구매 영향을 구별하세요.",
-        "de": "Trenne die Interessen beider Seiten von der noch ungeklärten Wirkung auf Kaufentscheidungen.",
-        "en": "Distinguish each side’s interest from the unmeasured effect on purchasing decisions."
+        "ko": "제1항의 현행 방식, 제2항의 양측 의견과 미결 사항, 부기의 조사 공백을 각각 찾아보세요. 상인의 요구를 확정한 규정으로 읽지 않도록 해요.",
+        "de": "Unterscheide die bestehende Regel in Abschnitt 1, die Positionen und die offene Frage in Abschnitt 2 sowie die Forschungslücke in der Anmerkung. Die Forderung der Händler ist noch kein Beschluss.",
+        "en": "Distinguish current practice in section 1, the positions and open question in section 2, and the missing evidence in the note. The merchants’ request has yet to be adopted."
       }
     },
     "production": {

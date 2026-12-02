@@ -8,7 +8,7 @@
         "de": "Decke den Text ab und hör zu. Welche zwei Dinge macht Christian zurzeit? Worüber hat er noch nicht entschieden?",
         "en": "Cover the transcript and listen. What two things is Christian doing now? What has he yet to decide?"
       },
-      "sampleAnswerKo": "서점에서 일하면서 번역을 공부해요. 내년에 대학원에 갈지는 아직 정하지 않았어요.",
+      "sampleAnswerKo": "서점에서 일하면서 번역을 공부해요. 내년에 대학원에 가는 건 아직 생각 중이에요.",
       "feedback": {
         "ko": "서점 일과 번역 공부는 이미 하고 있어요. 대학원에 가는 건 아직 생각 중이에요.",
         "de": "Christian arbeitet bereits in der Buchhandlung und lernt Übersetzen. Über das weiterführende Studium denkt er noch nach.",
@@ -22,7 +22,7 @@
         "de": "Erzähl Christian von zwei Dingen, die du zurzeit parallel machst, und von einem Plan, bei dem du noch unsicher bist.",
         "en": "Tell Christian about two things you’re doing alongside each other and a plan you’re still considering."
       },
-      "sampleAnswerKo": "낮에는 일하면서 저녁에 한국어를 배워요. 봄에 한국에서 한 달 지낼까 해요.",
+      "sampleAnswerKo": "요즘 일하면서 한국어도 배워요. 봄에 한국에서 한 달 지낼까 해요.",
       "feedback": {
         "ko": "‘-으면서’로 지금 하는 일을 연결하고 ‘-을까 해요’처럼 망설임이 드러나게 말하면 돼요.",
         "de": "Verbinde die beiden Tätigkeiten etwa mit -으면서. Eine Form wie -을까 해요 lässt den Plan offen.",
@@ -62,29 +62,29 @@
     }
   },
   "L05.U04": {
-    "sourceKo": "마리아가 룸메이트에게 남긴 메모\n아린아, 설거지는 해 놨어. 빨래는 아직 마르는 중이야. 다 마르면 걷어서 소파에 놔 줄래? 저녁에 내가 갤게.",
+    "sourceKo": "마리아가 룸메이트에게 남긴 메모\n아린아, 설거지는 해 놨어. 세탁기는 아직 돌아가고 있어. 빨래가 다 되면 마당에 좀 널어 줄래? 저녁엔 내가 쓰레기를 버릴게.",
     "comprehension": {
       "skill": "reading",
       "prompt": {
-        "ko": "메모를 읽은 아린은 어떤 집안일을 언제 하면 돼요? 빨래를 개는 사람은 누구예요?",
-        "de": "Was soll Arin laut Zettel wann erledigen? Wer faltet die Wäsche?",
-        "en": "What does the note ask Arin to do, and when? Who will fold the laundry?"
+        "ko": "아린은 어떤 집안일을 언제 하면 돼요? 마리아는 저녁에 뭘 할 거예요?",
+        "de": "Was soll Arin wann erledigen? Was übernimmt Maria am Abend?",
+        "en": "What does Arin need to do, and when? What will Maria do in the evening?"
       },
-      "sampleAnswerKo": "빨래가 마르면 걷어서 소파에 놓으면 돼요. 개는 건 마리아가 해요.",
+      "sampleAnswerKo": "세탁기가 멈추면 빨래를 마당에 널면 돼요. 저녁에 쓰레기를 버리는 건 마리아가 해요.",
       "feedback": {
-        "ko": "‘다 마르면’이 기다려야 하는 이유예요. 빨래를 걷는 일과 개는 일은 두 사람이 나눠요.",
-        "de": "다 마르면 heißt, dass die Wäsche erst trocken sein muss. Abnehmen und Zusammenlegen sind auf die beiden verteilt.",
-        "en": "다 마르면 means once the laundry is dry. Taking it down and folding it are two separate jobs."
+        "ko": "세탁기가 아직 돌아가고 있어요. 빨래가 다 되면 아린이 널고, 저녁에는 마리아가 쓰레기를 버려요.",
+        "de": "Die Maschine läuft noch. Arin hängt die Wäsche nach dem Waschen auf. Maria bringt abends den Müll raus.",
+        "en": "The machine is still running. Arin hangs the laundry out after the wash. Maria takes out the rubbish in the evening."
       }
     },
     "production": {
       "skill": "writing",
       "prompt": {
-        "ko": "아린이 되어 마리아에게 메모를 남기세요. 오후에 빨래를 어디에 두었는지 알리고, 집안일 한 가지를 부탁하세요.",
-        "de": "Schreib als Arin eine Nachricht an Maria. Sag, wo du die Wäsche am Nachmittag hingelegt hast, und bitte Maria, eine andere Aufgabe im Haushalt zu übernehmen.",
-        "en": "Write Maria a note as Arin. Say where you left the laundry that afternoon and ask her to do one household job."
+        "ko": "아린이 되어 마리아에게 메모를 남기세요. 오후에 빨래를 어디에 널었는지 알리고, 집안일 한 가지를 부탁하세요.",
+        "de": "Schreib als Arin eine Nachricht an Maria. Sag, wo du die Wäsche am Nachmittag aufgehängt hast, und bitte Maria um eine andere Aufgabe im Haushalt.",
+        "en": "Write Maria a note as Arin. Say where you hung the laundry that afternoon and ask her to do one other household job."
       },
-      "sampleAnswerKo": "마리아, 빨래는 소파에 올려 뒀어. 저녁에 쓰레기도 좀 버려 줄래?",
+      "sampleAnswerKo": "마리아, 빨래는 마당에 널어 뒀어. 저녁에 화분에 물 좀 줄래?",
       "feedback": {
         "ko": "한 일은 ‘-어 뒀어’나 ‘-어 놨어’로 장소와 함께 알려 줘요. 새로 부탁하는 일은 상대가 알아듣게 따로 말해요.",
         "de": "Nenne den Ort und beschreibe mit -어 뒀어 oder -어 놨어, was du erledigt hast. Formuliere die neue Bitte separat.",
@@ -93,17 +93,17 @@
     }
   },
   "L05.U05": {
-    "sourceKo": "현우: 여행 첫날에는 시장 입구에서 한참 기다렸어요. 이튿날엔 아침 일찍 갔더니 기다리지 않고 들어갔어요. 날씨가 흐려서 그런지 관광객도 별로 없었어요.",
+    "sourceKo": "현우: 여행 첫날에는 시장 입구에서 한참 기다렸어요. 다음 날엔 아침 일찍 갔더니 기다리지 않고 들어갔어요. 날씨가 흐려서 그런지 관광객도 별로 없었어요.",
     "comprehension": {
       "skill": "listening",
       "prompt": {
-        "ko": "대본을 가리고 들으세요. 현우가 둘째 날에 직접 본 건 뭐예요? 관광객이 적었던 이유로 무엇을 짐작해요?",
+        "ko": "대본을 가리고 들으세요. 둘째 날에 현우가 직접 본 건 뭐예요? 관광객이 적은 이유로 무엇을 떠올려요?",
         "de": "Decke den Text ab und hör zu. Was hat Hyeonu am zweiten Tag selbst erlebt? Welche Erklärung vermutet er für die wenigen Besucher?",
         "en": "Cover the transcript and listen. What did Hyeonu experience on the second day? What might explain the small number of visitors, in his view?"
       },
-      "sampleAnswerKo": "일찍 가서 바로 들어갔고 관광객도 별로 없었어요. 날씨가 흐려서 사람이 적었나 봐요.",
+      "sampleAnswerKo": "일찍 가서 바로 들어갔어요. 날씨가 흐려서 그런지 관광객도 별로 없었어요.",
       "feedback": {
-        "ko": "줄을 서지 않은 것과 관광객이 적었던 것은 경험이에요. 날씨가 원인인지는 현우도 몰라요.",
+        "ko": "현우는 기다리지 않고 들어갔고 관광객도 별로 못 봤어요. 사람이 적은 이유는 짐작한 거예요.",
         "de": "Dass er gleich hineinkam und wenige Besucher sah, hat er selbst erlebt. Das Wetter ist seine Vermutung.",
         "en": "He got in right away and saw few visitors. The weather is his guess about why."
       }
@@ -111,7 +111,7 @@
     "production": {
       "skill": "speaking",
       "prompt": {
-        "ko": "여행에서 예상과 달랐던 일을 이야기하세요. 무엇을 했더니 어떤 결과가 나왔나요? 그 이유도 짐작해 보세요.",
+        "ko": "여행에서 놀란 일을 이야기하세요. 무엇을 했더니 어떤 결과가 나왔나요? 그 이유도 짐작해 보세요.",
         "de": "Erzähl von einer Überraschung auf einer Reise. Was hast du gemacht, was ist daraufhin passiert und woran könnte das gelegen haben?",
         "en": "Describe a surprise on a trip. What did you do, what happened, and what do you think might explain it?"
       },
@@ -155,7 +155,7 @@
     }
   },
   "L05.U07": {
-    "sourceKo": "걷기 챌린지 참가 신청서 · 이름: 마리아 / 목표: 일주일 동안 매일 걷기\n참가 후 한마디 · 비 오는 날 나가기 싫기는 했어요. 그래도 일주일 내내 걸어서 뿌듯해요. 다음번에는 동생도 같이 걸었으면 좋겠어요.",
+    "sourceKo": "걷기 챌린지 참가 신청서 · 이름: 마리아 / 목표: 일주일 동안 매일 걷기\n참가 후 한마디 · 비 오는 날 나가기 싫기는 했어요. 그래도 일주일 내내 걸어서 기뻐요. 다음번에는 동생도 같이 걸었으면 좋겠어요.",
     "comprehension": {
       "skill": "reading",
       "prompt": {
@@ -173,7 +173,7 @@
     "production": {
       "skill": "writing",
       "prompt": {
-        "ko": "짧은 챌린지 신청서의 목표 칸을 채워 보세요. 챌린지가 끝났다고 생각하고 힘들었던 점, 소감, 다음번 바람도 덧붙이세요.",
+        "ko": "짧은 챌린지 신청서의 목표 칸을 채워 보세요. 이제 챌린지가 끝났어요. 힘든 점과 소감, 다음번 바람을 덧붙이세요.",
         "de": "Trag ein Ziel für eine kurze Challenge ein. Stell dir dann vor, sie ist vorbei. Schreib, was schwer war, wie es dir damit ging und was du dir fürs nächste Mal wünschst.",
         "en": "Fill in a goal for a short challenge. Imagine it’s over and add what was hard, how you felt, and one wish for next time."
       },
@@ -194,9 +194,9 @@
         "de": "Decke den Text ab und hör zu. Was macht Sophie Sorgen? Auf welche Erfahrung stützt Arin ihren Vorschlag, klein anzufangen?",
         "en": "Cover the transcript and listen. What worries Sophie? What experience does Arin draw on when suggesting she start small?"
       },
-      "sampleAnswerKo": "한국어로 수업 내내 설명할 수 있을지 걱정해요. 아린에게 그림 그리는 법을 잘 설명한 적이 있어요.",
+      "sampleAnswerKo": "한국어로 계속 설명하는 게 걱정이에요. 그래도 아린에게 그림 그리는 법을 잘 설명한 적이 있어요.",
       "feedback": {
-        "ko": "걱정은 그림 실력보다 한국어로 오래 설명하는 데 있어요. 아린은 자기가 전에 들었던 설명을 떠올려요.",
+        "ko": "소피는 한국어로 오래 설명하는 게 걱정이에요. 아린은 전에 소피가 그림 그리는 법을 설명해 준 일을 떠올려요.",
         "de": "Die Sorge betrifft das Erklären auf Koreanisch während des gesamten Unterrichts. Arin erinnert sich daran, wie Sophie ihr das Zeichnen erklärt hat.",
         "en": "The concern is explaining in Korean for an entire lesson. Arin remembers Sophie explaining how to draw to her."
       }
@@ -217,7 +217,7 @@
     }
   },
   "L06.U03": {
-    "sourceKo": "아린의 식사 모임 기록\n빈자리가 보여서 먼저 앉으려는데 옆 사람이 잠깐만 기다리라고 했다. 나중에 보니 어르신이 편하게 드나들 만한 자리는 거기뿐이었다. ‘아, 이 모임에서는 그 자리를 비워 두는구나’ 싶었다.",
+    "sourceKo": "아린의 식사 모임 기록\n한 자리가 비어 있어서 앉으려고 했다. 옆 사람이 잠깐 기다려 달라고 했다. 나중에 보니 어르신이 다른 사람 뒤로 돌아가지 않고 앉을 수 있는 자리는 거기뿐이었다. 아, 이 모임에서는 그 자리를 비워 두는구나!",
     "comprehension": {
       "skill": "reading",
       "prompt": {
@@ -225,7 +225,7 @@
         "de": "Wie erklärt sich Arin die Bitte zu warten? Was hat sie beobachtet?",
         "en": "How does Arin interpret the request to wait? What did she notice?"
       },
-      "sampleAnswerKo": "어르신을 위해 자리를 비워 두나 봐요. 편하게 드나들 수 있는 자리가 거기뿐이었거든요.",
+      "sampleAnswerKo": "나이 많은 분을 위해 자리를 비워 두나 봐요. 다른 사람 뒤로 돌아가지 않고 앉을 수 있는 자리가 거기뿐이었거든요.",
       "feedback": {
         "ko": "관찰한 건 자리의 위치예요. 자리를 비운 이유는 아린이 그 모임에서 한 해석이에요.",
         "de": "Beobachtet hat Arin die Lage des Platzes. Den Grund für das Freihalten erschließt sie aus der Situation bei diesem Treffen.",
@@ -239,7 +239,7 @@
         "de": "Bei einem für Sophie neuen Treffen fotografieren alle vor dem Essen gemeinsam die Speisen. Erzähl aus ihrer Sicht, was du zunächst erwartet hast und wie du die Situation später deutest.",
         "en": "At a gathering Sophie is new to, everyone takes photos of the food together before eating. Speak as Sophie. What did you expect, and how did you interpret it afterward?"
       },
-      "sampleAnswerKo": "음식이 나오면 바로 먹는 줄 알았어요. 다들 사진을 찍는 걸 보니까 이 모임은 사진부터 남기나 봐요.",
+      "sampleAnswerKo": "음식이 나오면 바로 먹을 거라고 생각했어요. 그런데 다들 사진을 찍었어요. 이 모임에서는 사진부터 남기나 봐요.",
       "feedback": {
         "ko": "처음 예상과 나중에 본 행동을 구별해요. ‘이 모임에서는’이나 ‘-나 봐요’로 해석의 범위를 보여 줘요.",
         "de": "Unterscheide deine erste Erwartung vom beobachteten Verhalten. 이 모임에서는 oder -나 봐요 zeigt, wie weit deine Deutung reicht.",
@@ -248,7 +248,7 @@
     }
   },
   "L06.U04": {
-    "sourceKo": "현우: 공연장에 전화해 봤어요. 토요일 저녁 표는 매진됐대요. 일요일 낮 표는 아직 있대요.\n마리아: 그러면 일요일에 같이 가요. 제가 오늘 저녁에 예매할게요.",
+    "sourceKo": "현우: 공연장에 전화해 봤어요. 직원이 토요일 저녁 표는 다 팔렸다고 했어요. 일요일 낮 표는 아직 있다고 해요.\n마리아: 그러면 일요일에 같이 가요. 제가 오늘 저녁에 예매할게요.",
     "comprehension": {
       "skill": "listening",
       "prompt": {
@@ -256,7 +256,7 @@
         "de": "Decke den Text ab und hör zu. Welche Auskunft kam vom Veranstaltungsort? Was hat Maria angeboten zu übernehmen?",
         "en": "Cover the transcript and listen. What did the venue say, and what did Maria offer to do?"
       },
-      "sampleAnswerKo": "토요일 저녁 표는 다 팔렸고 일요일 낮 표는 남았대요. 마리아가 오늘 저녁에 예매하겠다고 했어요.",
+      "sampleAnswerKo": "직원이 토요일 저녁 표는 다 팔렸다고 했어요. 일요일 낮 표는 아직 있어요. 마리아가 오늘 저녁에 예매하겠다고 했어요.",
       "feedback": {
         "ko": "표가 남았다는 소식과 예매하겠다는 약속을 구별해요. 아직 표를 샀다는 말은 없어요.",
         "de": "Unterscheide die Auskunft über verfügbare Karten von Marias Ankündigung. Gebucht hat sie laut Gespräch noch nicht.",
@@ -266,20 +266,20 @@
     "production": {
       "skill": "writing",
       "prompt": {
-        "ko": "대화를 못 들은 소피에게 메시지를 쓰세요. 공연장에서 알려 준 내용과 마리아의 제안, 예매 계획을 들은 대로 전하세요.",
+        "ko": "대화를 못 들은 소피에게 메시지를 쓰세요. 공연장에서 알려 준 내용과 마리아의 제안, 예매 계획을 전하세요.",
         "de": "Sophie hat das Gespräch verpasst. Schreib ihr, was der Veranstaltungsort mitgeteilt hat, was Maria vorgeschlagen hat und wann sie buchen will.",
         "en": "Sophie missed the conversation. Text her the information from the venue, Maria’s suggestion and her booking plan."
       },
-      "sampleAnswerKo": "현우 씨가 공연장에 전화했는데 토요일 저녁은 매진이고 일요일 낮은 표가 있대요. 마리아 씨가 일요일에 같이 가자고 했어요. 오늘 저녁에 예매하겠대요.",
+      "sampleAnswerKo": "현우 씨가 공연장에 전화해 봤어요. 직원이 토요일 저녁 표는 다 팔렸다고 했어요. 일요일 낮 표는 아직 있다고 해요. 마리아 씨는 일요일에 같이 가자고 했어요. 오늘 저녁에 예매하겠다고 했어요.",
       "feedback": {
-        "ko": "표 소식의 출처와 ‘같이 가자’고 한 사람을 밝혀요. ‘예매하겠대요’는 앞으로 할 일이라는 뜻이에요.",
-        "de": "Mach deutlich, woher die Auskunft stammt und wer den gemeinsamen Besuch vorschlägt. 예매하겠대요 bezeichnet die angekündigte Buchung.",
-        "en": "Identify the source of the ticket information and who suggested going together. 예매하겠대요 reports a future booking."
+        "ko": "직원의 안내는 ‘표가 있다고 했어요’, 마리아의 제안은 ‘같이 가자고 했어요’처럼 전해요. 예매는 오늘 저녁에 할 일이에요.",
+        "de": "Gib die Auskunft etwa mit 표가 있다고 했어요 wieder, den Vorschlag mit 같이 가자고 했어요. Maria will erst heute Abend buchen.",
+        "en": "Report the staff member’s information with a form like 표가 있다고 했어요 and Maria’s suggestion with 같이 가자고 했어요. She plans to book this evening."
       }
     }
   },
   "L06.U05": {
-    "sourceKo": "마리아: 어제 계단을 내려가다가 마지막 계단에서 발을 잘못 디뎠어요. 그때는 걸을 수 있었는데 오늘 아침에는 오른쪽 발목이 부었어요. 걸을 때마다 아파요.",
+    "sourceKo": "마리아: 어제 계단을 내려가다가 마지막 계단에서 미끄러졌어요. 그때는 걸을 수 있었는데 오늘 아침에는 오른쪽 발목이 부었어요. 걸을 때마다 아파요.",
     "comprehension": {
       "skill": "listening",
       "prompt": {
@@ -287,23 +287,23 @@
         "de": "Decke den Text ab und hör zu. Wo und wie hat sich Maria verletzt, und welche Beschwerden hat sie heute Morgen?",
         "en": "Cover the transcript and listen. Where and how did Maria get hurt, and what symptoms does she have this morning?"
       },
-      "sampleAnswerKo": "계단을 내려가다가 발을 잘못 디뎠어요. 오른쪽 발목이 부었고 걸을 때 아파요.",
+      "sampleAnswerKo": "계단을 내려가다가 미끄러졌어요. 오른쪽 발목이 부었고 걸을 때 아파요.",
       "feedback": {
-        "ko": "계단에서 발을 잘못 디딘 건 어제예요. 지금 느끼는 건 오른쪽 발목의 통증과 부기예요.",
-        "de": "Der Fehltritt auf der Treppe war gestern. Heute sind Schmerzen beim Gehen und die Schwellung am rechten Knöchel wichtig.",
-        "en": "The misstep on the stairs was yesterday. Today the right ankle is swollen and hurts when she walks."
+        "ko": "계단에서 미끄러진 건 어제예요. 오늘은 오른쪽 발목이 붓고 걸을 때 아파요.",
+        "de": "Maria ist gestern auf der Treppe ausgerutscht. Heute ist ihr rechter Knöchel geschwollen und tut beim Gehen weh.",
+        "en": "Maria slipped on the stairs yesterday. Today her right ankle is swollen and hurts when she walks."
       }
     },
     "production": {
       "skill": "speaking",
       "prompt": {
-        "ko": "진료실에서 어제 상자를 옮기다가 왼쪽 손목을 다친 경위를 말하세요. 지금 어떤 동작을 할 때 아픈지도 설명하세요.",
+        "ko": "진료실에서 어제 상자를 옮길 때 왼쪽 손목을 다친 일을 설명하세요. 지금은 어떤 동작을 할 때 아파요?",
         "de": "Erkläre in der Arztpraxis, wie du dir gestern beim Tragen einer Kiste das linke Handgelenk verletzt hast. Bei welcher Bewegung tut es jetzt weh?",
         "en": "At a medical appointment, explain how you hurt your left wrist while moving a box yesterday. Describe a movement that hurts now."
       },
-      "sampleAnswerKo": "어제 상자를 옮기다가 왼쪽 손목을 문에 부딪쳤어요. 지금은 컵을 들 때마다 손목이 아파요.",
+      "sampleAnswerKo": "어제 상자를 옮기다가 넘어져서 왼쪽 손목을 다쳤어요. 지금은 컵을 들 때마다 손목이 아파요.",
       "feedback": {
-        "ko": "‘-다가’로 다친 상황을 연결하고, 어느 쪽이 어떤 동작에서 아픈지 말해요. 부딪친 경위와 동작은 다르게 설정해도 돼요.",
+        "ko": "‘-다가’로 다친 상황을 연결하고, 어느 쪽이 어떤 동작에서 아픈지 말해요. 다친 과정과 지금 아픈 동작은 다르게 설정해도 돼요.",
         "de": "Verbinde mit -다가 die Tätigkeit und den Unfall. Nenne die Seite und eine schmerzhafte Bewegung. Der genaue Hergang und die Bewegung können variieren.",
         "en": "Use -다가 to connect the activity to the injury. Name the side and a painful movement. The precise mishap and movement can vary."
       }
@@ -314,11 +314,11 @@
     "comprehension": {
       "skill": "reading",
       "prompt": {
-        "ko": "크리스티안이 장보기 전에 바꾼 행동은 무엇인가요? 생활비 메모에서 확인할 수 있는 이점과 불편한 점을 하나씩 찾으세요.",
+        "ko": "크리스티안은 장보기 전에 뭘 다르게 했나요? 생활비 메모를 읽고 그 방법의 좋은 점과 불편한 점을 하나씩 찾으세요.",
         "de": "Was macht Christian vor dem Einkauf jetzt anders? Nenne je einen Vor- und Nachteil aus seinen Notizen.",
         "en": "What did Christian change before shopping? Give one benefit and one drawback from his notes."
       },
-      "sampleAnswerKo": "냉장고를 보고 살 것을 적었어요. 식비가 4만 원 줄어든 반면 장보기 준비에 시간이 더 걸렸어요.",
+      "sampleAnswerKo": "냉장고를 보고 살 것을 적었어요. 식비는 4만 원 줄었지만 장보기 준비에는 시간이 더 걸렸어요.",
       "feedback": {
         "ko": "지난달 28만 원과 이번 달 24만 원을 비교하면 4만 원 차이예요. 시간이 더 든 건 장보기 전 준비예요.",
         "de": "Von 280.000 auf 240.000 Won sind es 40.000 Won weniger. Mehr Zeit kostete die Vorbereitung vor dem Einkauf.",
@@ -332,7 +332,7 @@
         "de": "Stell die Sparidee im Forum der Gruppe vor. Beschreibe anhand von Christians Monatsbilanz einen Vorteil und einen Nachteil.",
         "en": "Introduce this saving tip in the group forum. Use Christian’s monthly figures to describe a benefit and a drawback."
       },
-      "sampleAnswerKo": "장을 보기 전에 냉장고를 확인하고 목록을 써 보세요. 크리스티안 씨는 이렇게 한 달 동안 식비를 지난달보다 4만 원 덜 썼대요. 돈을 아낀 반면 준비 시간은 좀 더 걸렸대요.",
+      "sampleAnswerKo": "장을 보기 전에 냉장고를 보고 살 것만 적어 보세요. 크리스티안 씨는 지난달보다 식비를 4만 원 덜 썼다고 해요. 돈을 아낀 반면 준비에는 시간이 좀 더 걸렸다고 해요.",
       "feedback": {
         "ko": "무엇을 했는지 설명하고 두 달의 식비 차이와 준비 시간을 짚어요. 한 사람의 기록이므로 누구나 같은 금액을 아낀다고 약속하지 않아요.",
         "de": "Nenne das Vorgehen, den Ausgabenunterschied und die zusätzliche Vorbereitungszeit. Christians Zahlen sind ein Erfahrungswert für eine Person.",
@@ -380,7 +380,7 @@
         "de": "Warum hat sich die Person auf dem Foto bei dem Treffen nicht geäußert? Was will Sophie künftig anders machen?",
         "en": "Why did the friend in the photo stay silent at the gathering? What will Sophie do differently?"
       },
-      "sampleAnswerKo": "분위기를 깨뜨릴까 봐 말을 못 했대요. 소피는 사진을 올리기 전에 먼저 물어보기로 했어요.",
+      "sampleAnswerKo": "분위기를 깨뜨릴까 봐 말을 못 했다고 해요. 소피는 사진을 올리기 전에 먼저 물어보기로 했어요.",
       "feedback": {
         "ko": "친구가 걱정한 건 모임 분위기예요. 소피의 약속에서는 사진을 올리는 일과 물어보는 일의 순서가 중요해요.",
         "de": "Die Sorge galt der Stimmung beim Treffen. Bei Sophies Vorsatz zählt die Reihenfolge von Nachfragen und Veröffentlichen.",
@@ -434,7 +434,7 @@
     }
   },
   "L07.U04": {
-    "sourceKo": "크리스티안: 어제 사진전에 갔어요. 한 사진가가 사라지는 동네 가게들을 십 년 동안 찍었더군요. 처음에는 간판만 있는 줄 알았는데 사진 옆에 주인들의 이야기도 적혀 있었어요. 마지막 가게는 벌써 문을 닫았대요.",
+    "sourceKo": "크리스티안: 어제 사진전에 갔어요. 전시 안내를 읽어 보니 이 사진가는 십 년 동안 동네 가게들을 찍어서 사진 대회에서 상을 탔더군요. 처음에는 간판만 있는 줄 알았는데 사진 옆에 주인들의 이야기도 적혀 있었어요. 마지막 가게는 벌써 문을 닫았대요.",
     "comprehension": {
       "skill": "listening",
       "prompt": {
@@ -456,7 +456,7 @@
         "de": "Stell die Person hinter den Fotos so vor, als hättest du die Ausstellung besucht. Was hat sie dokumentiert, was ist dir aufgefallen und weshalb bewunderst du die Arbeit?",
         "en": "Introduce the photographer as if you had been to the exhibition. What did they preserve, what did you notice and why do you admire the work?"
       },
-      "sampleAnswerKo": "이 사진가는 동네 가게들을 십 년 동안 기록했어요. 전시장에 가 보니 사진 옆에 주인들의 이야기도 있더군요. 가게가 사라진 뒤에도 그분들의 목소리를 만날 수 있게 한 점이 존경스러워요.",
+      "sampleAnswerKo": "이 사진가는 동네 가게들을 십 년 동안 찍었어요. 그 사진들로 대회에서 상도 탔다고 해요. 전시장에 가 보니 사진 옆에 주인들의 이야기도 있더군요. 가게가 사라진 뒤에도 그분들의 목소리를 만날 수 있게 한 점이 존경스러워요.",
       "feedback": {
         "ko": "기록한 대상과 전시에서 본 점을 이어 소개해요. ‘-더군요’나 ‘-더라’로 관찰을 회상하고 그 의미를 자기 말로 설명해요.",
         "de": "Verbinde das dokumentierte Thema mit einer Beobachtung in der Ausstellung. Erinnere dich etwa mit -더군요 oder -더라 daran und erkläre die Bedeutung in eigenen Worten.",
@@ -518,7 +518,7 @@
         "de": "Erzähl jemandem aus deinem Freundeskreis von einer Gewohnheit. Was war der ursprüngliche Anlass und wie hat die Wiederholung deinen Alltag verändert?",
         "en": "Tell a friend about a habit you developed. Why did it start, and how has repeating it changed your day?"
       },
-      "sampleAnswerKo": "처음에는 퇴근하는 김에 한 정거장만 걸었어. 매일 걸었더니 이젠 비가 안 오면 저절로 걷게 돼. 전보다 집에 조금 늦게 도착하지만 기분이 좋아.",
+      "sampleAnswerKo": "전에는 빨래를 걷으면 의자에 쌓아 뒀어. 그러면 아침마다 양말을 찾느라 바빴어. 요즘은 빨래를 걷는 김에 바로 개서 넣어 둬. 이제 아침 준비가 훨씬 편해졌어.",
       "feedback": {
         "ko": "처음 행동과 반복해서 굳어진 습관을 구별해요. 생활에서 실제로 달라진 점이 하나 있으면 돼요.",
         "de": "Unterscheide den ersten Anlass von der späteren Gewohnheit und nenne eine konkrete Veränderung im Alltag.",
@@ -545,15 +545,15 @@
     "production": {
       "skill": "speaking",
       "prompt": {
-        "ko": "평일에 가려는 현우에게 소피의 후기를 축약 인용으로 전하세요. 후기를 어디까지 믿을 수 있는지 말하고, 확인할 일을 하나 제안하세요.",
-        "de": "Hyeonu möchte unter der Woche hin. Gib Sophies Bericht mit einer koreanischen Kurzform der indirekten Rede wieder. Sag, wie weit er reicht, und schlage vor, was Hyeonu prüfen könnte.",
-        "en": "Hyeonu plans to go on a weekday. Relay Sophie’s review using a contracted Korean quotation, explain its limits and suggest one thing to check."
+        "ko": "소피에게 토요일에 들은 대기 시간이 맞는지 확인하세요. 그런 다음 평일에 갈 현우에게 소피의 후기를 전하고 무엇을 더 알아봐야 할지 말하세요.",
+        "de": "Frag bei Sophie nach, ob du die Wartezeit für Samstag richtig verstanden hast. Hyeonu will unter der Woche hin. Gib Sophies Erfahrung weiter und sag ihm, was er noch klären sollte.",
+        "en": "Check with Sophie that you heard the Saturday waiting time correctly. Hyeonu plans to visit on a weekday. Pass on Sophie’s experience and tell him what he still needs to check."
       },
-      "sampleAnswerKo": "소피 씨는 토요일에 한 시간 기다렸대요. 평일에도 그런지는 모르니까 가기 전에 전시장에 한번 물어보는 게 어때요?",
+      "sampleAnswerKo": "소피 씨, 토요일엔 한 시간 기다렸다면서요?\n현우 씨, 소피 씨는 토요일에 한 시간 기다렸다고 해요. 평일에도 그런지는 모르니까 전시장에 한번 물어보세요.",
       "feedback": {
-        "ko": "‘기다렸대요’처럼 출처가 있는 경험을 전하고 토요일이라는 조건을 남겨요. 평일 상황은 확인할 문제로 두면 돼요.",
-        "de": "Ordne die Erfahrung mit einer Form wie 기다렸대요 der Quelle zu und behalte den Samstag bei. Für den Werktag bleibt eine Rückfrage offen.",
-        "en": "Attribute the experience with a form like 기다렸대요 and keep the Saturday detail. Leave the weekday situation as something to check."
+        "ko": "‘기다렸다면서요?’는 들은 말을 확인하는 질문이에요. 현우에게 전할 때는 토요일과 평일을 구별해요.",
+        "de": "Mit 기다렸다면서요? fragst du nach, ob du richtig gehört hast. Mach für Hyeonu deutlich, was für Samstag gilt und was für Werktage offen ist.",
+        "en": "기다렸다면서요? checks something you have heard. Tell Hyeonu what is known about Saturday and what remains open for weekdays."
       }
     }
   },
@@ -580,7 +580,7 @@
         "de": "Christian bewirbt sich zum ersten Mal und hat kein einschlägiges Zertifikat. Erkläre anhand der Anzeige, ob er sich bewerben kann, was er zuerst vorbereiten soll und wie es weitergeht.",
         "en": "Christian is applying for the first time and has no relevant certificate. Using the notice, explain whether he can apply, what to prepare first and what happens next."
       },
-      "sampleAnswerKo": "처음 지원하는 분도 괜찮고 자격증이 없어도 된대요. 금요일 오후까지 보낼 수 있게 이력서부터 써 놓으세요. 면접 날짜는 도서관에서 따로 연락을 준대요.",
+      "sampleAnswerKo": "안내를 읽어 보니 처음 지원해도 괜찮고 자격증이 없어도 돼요. 금요일 오후까지 보낼 수 있게 이력서부터 써 놓으세요. 면접 날짜는 도서관에서 따로 알려 준다고 해요.",
       "feedback": {
         "ko": "처음 지원해도 되고 자격증도 필수가 아니라는 점을 알려 줘요. 이력서 마감과 개별 면접 안내를 구분해요.",
         "de": "Erkläre, dass eine erste Bewerbung auch ohne Zertifikat möglich ist. Unterscheide die Frist für den Lebenslauf von der späteren persönlichen Nachricht zum Termin.",
@@ -607,15 +607,15 @@
     "production": {
       "skill": "speaking",
       "prompt": {
-        "ko": "산책로로 가려는 친구에게 문자의 원인과 행동 요령을 전하세요. 어느 길을 이용할 수 있는지도 알려 주세요.",
-        "de": "Jemand aus deinem Freundeskreis will den Uferweg nehmen. Erkläre anhand der Meldung den Grund, die Anweisung und die nutzbare Alternative.",
-        "en": "A friend is heading for the path. Pass on the cause, the instruction and the route they can still use."
+        "ko": "산책로로 가려는 친구에게 문자의 내용을 전하세요. 왜 들어가면 안 되는지와 대신 갈 수 있는 길을 말하고, 들은 소식을 전하는 짧은 말끝 ‘-대’를 한 번 써 보세요.",
+        "de": "Gib die Meldung an jemanden weiter, der den Uferweg nehmen will. Nenne den Grund für die Sperrung und den offenen Weg. Verwende einmal die Kurzform -대 für eine übermittelte Nachricht.",
+        "en": "Relay the alert to a friend heading for the path. Explain the closure and the route still open. Use the short reported-speech ending -대 once."
       },
       "sampleAnswerKo": "비가 많이 와서 솔개천 산책로가 일부 잠겼대. 지금은 산책로로 들어가면 안 돼. 대신 솔개교 위 도로로는 갈 수 있대.",
       "feedback": {
-        "ko": "비로 인한 침수, 산책로 출입 금지, 다리 위 도로 통행 가능을 모두 전해요. 친구에게는 쉬운 말로 풀어도 돼요.",
-        "de": "Gib alle drei Punkte weiter: Überschwemmung durch Regen, gesperrter Uferweg und offene Straße über die Brücke. Einfache Worte passen im Gespräch.",
-        "en": "Include all three points: flooding from rain, the closed path and the open bridge road. Everyday wording works when talking to a friend."
+        "ko": "‘잠겼대’나 ‘갈 수 있대’는 문자에서 알게 된 소식을 전해요. 친구가 피할 길과 대신 갈 길이 분명한지 확인해요.",
+        "de": "Mit 잠겼대 oder 갈 수 있대 gibst du die Meldung weiter. Ist klar, welchen Weg man meiden und welchen man nehmen kann?",
+        "en": "잠겼대 or 갈 수 있대 passes on information from the alert. Make clear which path to avoid and which route is open."
       }
     }
   },

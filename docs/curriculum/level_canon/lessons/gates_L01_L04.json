@@ -179,22 +179,22 @@
       {
         "id": "L02.G03",
         "skill": "writing",
-        "sourceKo": "선생님의 메시지: 어제는 왜 수업에 못 왔어요? 괜찮아요?\n상황 카드: 어제 아침부터 열이 나서 집에서 쉼",
+        "sourceKo": "선생님의 메시지: 어제는 왜 수업에 못 왔어요? 괜찮아요?\n상황 카드: 어제 아침부터 머리가 아파서 집에서 쉼",
         "prompt": {
           "ko": "선생님께 보낼 답장을 쓰세요. 어제 결석한 이유와 사과를 담으세요.",
           "de": "Antworte deiner Lehrkraft. Erkläre, warum du gestern im Unterricht gefehlt hast, und entschuldige dich.",
           "en": "Reply to your teacher. Explain why you missed yesterday’s class and apologise."
         },
-        "sampleAnswerKo": "죄송해요, 선생님. 어제 열이 나서 수업에 못 갔어요.",
+        "sampleAnswerKo": "죄송해요, 선생님. 어제 머리가 아파서 수업에 못 갔어요.",
         "criteriaKo": [
           "어제 수업에 가지 못한 일을 전한다.",
-          "열이 난 일과 결석 사이의 이유 관계가 드러난다.",
+          "머리가 아팠다는 사실과 결석 사이의 이유 관계가 드러난다.",
           "교사에게 적절한 말투로 사과한다. 한 문장 또는 여러 문장으로 써도 된다."
         ],
         "feedback": {
-          "ko": "열이 났다는 말과 결석을 ‘-아서/어서’로 이을 수 있어요. ‘열이 났어요. 그래서 수업에 못 갔어요’도 이유가 분명해요.",
-          "de": "Mit -아서/어서 kannst du Fieber und Fehlen verbinden. Auch 열이 났어요. 그래서 수업에 못 갔어요 macht den Zusammenhang klar.",
-          "en": "You can connect the fever and the absence with -아서/어서. 열이 났어요. 그래서 수업에 못 갔어요 also makes the reason clear."
+          "ko": "‘머리가 아파서 수업에 못 갔어요’처럼 이유를 이을 수 있어요. ‘머리가 아팠어요. 그래서 수업에 못 갔어요’도 좋아요.",
+          "de": "Mit 머리가 아파서 erklärst du, warum du gefehlt hast. Zwei Sätze passen auch: 머리가 아팠어요. 그래서 수업에 못 갔어요.",
+          "en": "Use 머리가 아파서 to explain why you missed class. Two sentences work too: 머리가 아팠어요. 그래서 수업에 못 갔어요."
         }
       },
       {
@@ -273,16 +273,16 @@
           "de": "Bitte am Telefon um einen Fenstertisch für drei am Samstagabend um sechs. Geh dann auf den Vorschlag mit sieben Uhr ein und frag nach, ob ihr am Fenster sitzt.",
           "en": "Call to request a window table for three at six on Saturday evening. Accept the suggested change to seven and check that it is a window table."
         },
-        "sampleAnswerKo": "토요일 저녁 여섯 시에 세 명 예약하고 싶어요. 창가 자리 있어요? / 그럼 일곱 시로 해 주세요. 창가 자리 맞지요?",
+        "sampleAnswerKo": "토요일 저녁 여섯 시에 세 명 예약하고 싶어요. 창문 옆에 자리 있어요? / 그럼 일곱 시로 해 주세요. 창문 옆이지요?",
         "criteriaKo": [
           "첫 차례에 토요일 오후 6시·세 명·창가 희망 조건을 말한다.",
           "여섯 시에는 창가가 없다는 답에 맞춰 일곱 시를 선택한다.",
-          "최종 자리가 창가인지 확인하는 질문을 한다. 조건을 처음에 말한 것만으로 확인을 대신하지 않는다."
+          "바꾼 시간이면 창문 옆에 앉을 수 있는지 묻는다. ‘창문 옆’으로 충분하다. 처음에 희망을 말한 뒤 확인하는 질문이 필요하다."
         ],
         "feedback": {
-          "ko": "처음에는 희망 조건을 알려 주세요. 시간을 바꾼 뒤에는 ‘일곱 시에는 창가에 앉을 수 있어요?’처럼 바뀐 예약의 자리 조건을 확인하세요.",
-          "de": "Nenne zuerst deine Wünsche. Frag nach der Zeitänderung zum Beispiel 일곱 시에는 창가에 앉을 수 있어요?, um den Fensterplatz zu klären.",
-          "en": "First state your preferences. After changing the time, a question like 일곱 시에는 창가에 앉을 수 있어요? checks the window seat for the new booking."
+          "ko": "처음에는 희망 조건을 알려 주세요. 시간을 바꾼 뒤에는 ‘일곱 시에는 창문 옆에 앉을 수 있어요?’처럼 바뀐 예약의 자리 조건을 확인하세요.",
+          "de": "Nenne zuerst deine Wünsche. Frag nach der Zeitänderung zum Beispiel 일곱 시에는 창문 옆에 앉을 수 있어요?, um den Fensterplatz zu klären.",
+          "en": "First state your preferences. After changing the time, a question like 일곱 시에는 창문 옆에 앉을 수 있어요? checks the window seat for the new booking."
         }
       },
       {

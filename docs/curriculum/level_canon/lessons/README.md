@@ -2,6 +2,8 @@
 
 입문은 [훈민정음 한글 이야기](L00_U01_U02.md)에서 시작한다. 세종이 백성을 위해 글자를 만든 까닭을 떠올리고 **마**를 함께 조립한다. 첫날 **나무**를 혼자 읽은 뒤, 아홉 단원과 졸업 관문을 거쳐 [1-1 자기소개](L01_U01.md)로 간다.
 
+일반 교재는 각 단원의 배정 근거에서 목표 행동과 장르를 확인할 수 있다. 단어를 직접 쓰는지 읽거나 듣고 이해하는지는 [단원별 어휘 배정표](../unit_vocab_allocation.csv), 단계 사이의 차이는 [13단계 레벨 기준](../README.md)에서 찾을 수 있다.
+
 | 교재 | 단원 | 수업에서 만나는 과제 |
 |---|---:|---|
 | [입문](workbooks/L00.md) | 9 | 훈민정음 이야기에서 첫 간판까지 |
@@ -32,6 +34,7 @@
 교재를 고칠 때는 단계별 정본, 이 폴더의 집필용 JSON, 첫 수업 두 편을 편집한다. 저장소 루트에서 아래 순서로 카탈로그와 읽기용 교재를 생성한다. 각 명령에 `--check`를 붙이면 원본과 생성물이 같은지 검사한다.
 
 ```text
+python docs/curriculum/level_canon/build_unit_vocab_allocation.py
 python docs/curriculum/level_canon/build_intro_catalog.py
 python tool/build_course_levels.py
 python tool/build_course_workbooks.py

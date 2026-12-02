@@ -30,6 +30,25 @@ class CourseReviewTest(unittest.TestCase):
         self.assertEqual(self.owners["KP03:grammar:09"], "L01.U10")
         self.assertEqual(self.owners["KP02:speaking:01"], "L02.U07")
 
+    def test_skill_practice_follows_the_action_required_of_the_learner(self):
+        for task, unit in {
+            "KP03:reading:01": "L03.U04",   # menu and budget
+            "KP08:speaking:01": "L05.U03",  # register with a friend and a new member
+            "KP10:listening:01": "L07.U05", # reconstruct an incident
+            "KP20:writing:01": "L12.U07",   # relay qualified findings to different audiences
+        }.items():
+            with self.subTest(task=task):
+                self.assertEqual(self.owners[task], unit)
+
+    def test_regular_graduation_goals_have_a_practice_unit(self):
+        for level in self.catalog["levels"][1:]:
+            with self.subTest(level=level["id"]):
+                expected = {goal["id"] for goal in level["canDo"]}
+                taught = {goal for unit in level["units"] for goal in unit["canDoIds"]}
+                self.assertEqual(taught, expected)
+        self.assertIn("L10.cd2", self.units["L10.U06"]["canDoIds"])
+        self.assertEqual(self.units["L10.U06"]["missionChecks"]["comprehension"]["skill"], "listening")
+
     def test_followups_resolve_by_stable_id_and_a_stale_live_example_is_rejected(self):
         examples = {entry["vocabId"]: unit["id"] for unit in self.units.values()
                     for entry in unit.get("w1ExampleReferences", [])}
@@ -109,7 +128,7 @@ class CourseReviewTest(unittest.TestCase):
         import re
         from build_course_workbooks import introductory, regular
         intro = json.loads((ASSETS / "hangul_l00.json").read_text(encoding="utf-8"))
-        book = "\n\n".join(introductory(intro))
+        book = "\n\n".join(introductory(intro, self.catalog["levels"][0]))
         visible = re.sub(r"<details>.*?</details>", "", book, flags=re.S)
         sign = next(s for s in intro["gate"]["sections"] if s["kind"] == "sign")
         self.assertIn(sign["items"][0]["displayKo"], visible)

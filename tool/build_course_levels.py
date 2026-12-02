@@ -55,7 +55,11 @@ def load_levels():
                       re.findall(r"^(\d+)\. (.+)$", goals_section[1], re.M)]
         if not objectives:
             raise ValueError(f"{lid}: missing graduation objectives")
+        profile = re.search(r"^## 1\. 이 레벨의 한 문장\s*\n([^\n]+)", text, re.M)
+        if not profile:
+            raise ValueError(f"{lid}: missing level placement criterion")
         level = {
+            "placementCriterionKo": profile[1].strip().replace("**", ""),
             "id": lid, "display": "입문" if lid == "L00" else half,
             "cefrLabel": "Pre-A1" if lid == "L00" else CEFR[int(half[0]) - 1],
             "canDo": objectives, "units": [], "gate": {"taskIds": [], "status": "needs_authoring"},
@@ -85,12 +89,14 @@ def load_levels():
                     raise ValueError(f"{lid}.{uid}: missing productive vocabulary")
                 lesson_content[f"{lid}.{uid}"] = [
                     {"labelKo": label, "textKo": value.strip()} for label, value in
-                    re.findall(r"^- ([^:\n]+): (.+)$", block, re.M) if label not in {"미션", "표준"}]
+                    re.findall(r"^- ([^:\n]+): (.+)$", block, re.M) if label != "미션"]
+                if sum(n["labelKo"] == "표준" for n in lesson_content[f"{lid}.{uid}"]) != 1:
+                    raise ValueError(f"{lid}.{uid}: missing or duplicate topic, function and text reference")
                 core_words[f"{lid}.{uid}"] = [w.strip().rstrip("*") for w in words[1].split(",")]
         for uid, title, mission, tags in entries:
             goal_ids = goals.pop(uid)["can_do_ids"].split()
-            if not set(goal_ids) <= {g["id"] for g in objectives}:
-                raise ValueError(f"{uid}: unknown Can-do")
+            if not goal_ids or len(set(goal_ids)) != len(goal_ids) or not set(goal_ids) <= {g["id"] for g in objectives}:
+                raise ValueError(f"{uid}: missing, duplicate or unknown Can-do")
             unit = {"id": uid, "titleKo": title, "missionKo": mission, "canDoIds": goal_ids,
                     "grammarKeys": [], "taskIds": [], "status": "needs_authoring"}
             if uid in lesson_content:

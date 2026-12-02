@@ -44,9 +44,18 @@ def regular(level):
            "듣기에서는 진행자가 접힌 대본을 읽어 준다. 학습자가 먼저 답한 뒤 피드백을 연다. "
            "열린 과제에서는 맥락에 맞는 다른 응답도 가능하다.",
            "## 이 단계를 마치면", "\n".join("- " + goal["ko"] for goal in level["canDo"])]
+    objectives = {goal["id"]: goal["ko"] for goal in level["canDo"]}
+    out.extend(["## 이 반단계의 콘텐츠 기준", level["placementCriterionKo"],
+                "단원의 ‘배정 근거’에는 이번 미션이 연습하는 졸업 목표를 연결했다. 두 점검에서 실제로 요구하는 행동은 각 문항에 나온다. "
+                "[단계 경계와 어휘·표현 판정 기준](../../README.md)"])
     for unit in level["units"]:
         out.extend([f"## {unit['id']} · {unit['titleKo']}", unit["missionKo"]])
         for note in unit["teachingNotes"]:
+            if note["labelKo"] == "표준":
+                aims = [objectives[key] for key in unit["canDoIds"]]
+                out.append(folded("배정 근거 · 주제, 기능, 단원 목표", note["textKo"] + "\n\n"
+                                  + "\n".join(f"- {aim}" for aim in aims)))
+                continue
             out.append(f"**{note['labelKo']}** {note['textKo']}")
         for ref in unit.get("w1ExampleReferences", []):
             out.append(folded(f"W1 검수 예문 · {ref['useKo']}", copy(ref["example"])))
@@ -86,17 +95,29 @@ def intro_activity(item):
     return out
 
 
-def introductory(intro):
+def introductory(intro, level):
     out = ["# 입문 · 한글 첫 수업부터 자기소개까지", "[전체 교재](../README.md)",
+           "## 입문의 콘텐츠 기준", level["placementCriterionKo"],
+           "새 낱말을 혼자 읽는 과제에는 그날까지 배운 자모와 음절 원리를 쓴다. [9단원의 도입 순서와 졸업 목표](../../L00_intro.md)",
            "## 필수 첫 수업 · 훈민정음 이야기 → 마 → U1·U2",
            "아직 한글을 읽지 못하는 학습자에게는 독일어 또는 영어로 이야기를 들려준다. "
            "세종이 새 글자를 만든 까닭을 자기 말로 떠올리고 함께 마를 조립한다. "
            "[이야기·모음 자리·나무 읽기·첫 누적 복습 전문](../L00_U01_U02.md)"]
-    for u in intro["units"][2:]:
-        out.extend([f"## {u['id']} · {u['titleKo']}", copy(u["explanation"]), copy(u["exploration"])])
+    for u in intro["units"]:
+        out.append(f"## {u['id']} · {u['titleKo']}")
+        cards = []
+        for mode, label in (("read_first", "먼저 혼자 읽기 · Erst selbst lesen · Read on your own first"),
+                            ("model_first", "듣고 따라 읽기 · Erst zuhören und nachsprechen · Listen first, then repeat")):
+            words = [card["text"] for card in u["reading"] if card["mode"] == mode]
+            if words:
+                cards.append(f"**{label}** " + " · ".join(words))
+        if "activities" not in u:  # U1 and U2 are taught in the linked opening lesson.
+            out.extend(cards)
+            continue
+        out.extend([copy(u["explanation"]), copy(u["exploration"])])
         a, reading, *rest = u["activities"]
         out.extend(intro_activity(a))
-        out.append("**오늘의 읽기 카드** " + " · ".join(r["text"] for r in u["reading"]))
+        out.extend(cards)
         out.extend(intro_activity(reading))
         for item in rest:
             out.extend(intro_activity(item))
@@ -140,7 +161,7 @@ def main():
         BOOKS.mkdir(exist_ok=True)
     for level in levels:
         path = BOOKS / (level["id"] + ".md")
-        parts = introductory(intro) if level["id"] == "L00" else regular(level)
+        parts = introductory(intro, level) if level["id"] == "L00" else regular(level)
         expected = "\n\n".join(parts) + "\n"
         if args.check:
             if not path.is_file() or path.read_text(encoding="utf-8") != expected:

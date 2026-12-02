@@ -653,9 +653,9 @@
         {
           "kind": "read_aloud",
           "modelKo": [
-            "좋아요",
-            "읽어요",
-            "앉아요"
+            "옷이",
+            "집에",
+            "좋아요"
           ],
           "prompt": {
             "ko": "낱말을 먼저 소리 내어 읽고 모델과 비교하세요.",
@@ -663,9 +663,9 @@
             "en": "Read the words aloud before listening to the model."
           },
           "feedback": {
-            "ko": "[조아요], [일거요], [안자요]를 차례로 들어요. 읽어요의 ㄹ과 앉아요의 ㄴ은 앞 음절 끝에 남아요.",
-            "de": "Hör [조아요], [일거요] und [안자요]. ㄹ in 읽어요 und ㄴ in 앉아요 bleiben am Ende der ersten Silbe hörbar.",
-            "en": "Listen to [조아요], [일거요] and [안자요]. The ㄹ in 읽어요 and the ㄴ in 앉아요 stay at the end of the first syllable."
+            "ko": "옷이[오시]와 집에[지베]에서는 받침 소리가 다음 칸으로 이어져요. 좋아요[조아요]에서는 ㅎ이 들리지 않아요.",
+            "de": "Bei 옷이 [오시] und 집에 [지베] hörst du den Endkonsonanten am Anfang der nächsten Silbe. Bei 좋아요 [조아요] fällt ㅎ weg.",
+            "en": "In 옷이 [오시] and 집에 [지베], the final consonant starts the next syllable. In 좋아요 [조아요], the ㅎ is silent."
           },
           "id": "L00.U08.2"
         },
@@ -694,17 +694,17 @@
         {
           "kind": "handwriting",
           "modelKo": [
-            "읽어요"
+            "밥을"
           ],
           "prompt": {
-            "ko": "먼저 ㅇ과 ㅣ를 쓰세요. 그 아래에 ㄹ과 ㄱ을 왼쪽부터 나란히 쓰고 다음 칸에 어, 마지막에 요를 쓰세요.",
-            "de": "Schreib ㅇ und ㅣ. Setz darunter von links nach rechts ㄹ und ㄱ. Schreib dann je einen Block für 어 und 요.",
-            "en": "Write ㅇ and ㅣ, then place ㄹ and ㄱ beneath them from left to right. Give 어 and 요 a block each."
+            "ko": "‘밥’을 보고 써 보세요. 이제 오른쪽에 을을 써서 두 칸을 읽어 보세요.",
+            "de": "Schreib 밥 ab. Setz den Block 을 rechts daneben und lies beide Blöcke laut.",
+            "en": "Copy 밥, then add 을 to its right. Read the two blocks aloud."
           },
           "feedback": {
-            "ko": "받침 두 자음이 모두 읽 한 칸에 들어가요.",
-            "de": "Beide Endbuchstaben gehören zum Block 읽.",
-            "en": "Both final letters belong in the block 읽."
+            "ko": "‘밥을’은 [바블]로 읽어요. 받침 ㅂ은 밥 아래에 그대로 써요.",
+            "de": "밥을 klingt wie [바블]. Beim Schreiben bleibt das zweite ㅂ unten im Block 밥.",
+            "en": "밥을 sounds like [바블]. When you write it, keep the second ㅂ at the bottom of 밥."
           },
           "id": "L00.U08.4"
         },
@@ -774,9 +774,9 @@
         {
           "kind": "read_aloud",
           "modelKo": [
-            "약국",
-            "편의점",
-            "화장실"
+            "카페",
+            "화장실",
+            "라면"
           ],
           "prompt": {
             "ko": "낱말을 먼저 소리 내어 읽고 모델과 비교하세요.",
@@ -784,9 +784,9 @@
             "en": "Read the words aloud before listening to the model."
           },
           "feedback": {
-            "ko": "약을 사는 곳은 약국, 필요한 물건을 사는 작은 가게는 편의점이에요.",
-            "de": "약국 bedeutet Apotheke. 편의점 ist ein kleiner Laden für den täglichen Bedarf.",
-            "en": "약국 is a pharmacy. 편의점 is a convenience store."
+            "ko": "카페는 두 칸, 화장실은 세 칸이에요. 메뉴에서 라면을 찾으면 두 번째 칸 아래에 ㄴ이 보여요.",
+            "de": "카페 hat zwei Blöcke, 화장실 drei. Bei 라면 auf der Speisekarte steht ㄴ unten im zweiten Block.",
+            "en": "카페 has two blocks and 화장실 has three. In 라면 on the menu, ㄴ sits at the bottom of the second block."
           },
           "id": "L00.U09.2"
         },
@@ -1091,7 +1091,7 @@
           "kind": "read_aloud",
           "modelKo": [
             "꽃",
-            "읽어요"
+            "꽃이"
           ],
           "prompt": {
             "ko": "낱말을 먼저 소리 내어 읽고 모델과 비교하세요.",
@@ -1099,9 +1099,9 @@
             "en": "Read the words aloud before listening to the model."
           },
           "feedback": {
-            "ko": "꽃은 [꼳]이고 읽어요는 [일거요]예요. 읽어요의 첫 음절 끝에 ㄹ이 남아요.",
-            "de": "Du hörst [꼳] und [일거요]. Bei 읽어요 schließt ㄹ die erste Silbe ab.",
-            "en": "You hear [꼳] and [일거요]. In 읽어요, ㄹ stays at the end of the first syllable."
+            "ko": "‘꽃’은 [꼳], ‘꽃이’는 [꼬치]예요. 뒤에 이가 오면 ㅊ 소리가 둘째 칸으로 이어져요.",
+            "de": "Du hörst [꼳] und [꼬치]. Vor 이 klingt das ㅊ am Anfang der nächsten Silbe.",
+            "en": "You hear [꼳] and [꼬치]. Before 이, the ㅊ sound starts the next syllable."
           },
           "id": "L00.R08.4"
         }

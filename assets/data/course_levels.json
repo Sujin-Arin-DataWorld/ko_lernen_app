@@ -17,6 +17,7 @@
   },
   "levels": [
     {
+      "placementCriterionKo": "한글이 왜, 어떤 원리로 만들어졌는지 이해하고, 그 원리로 처음 보는 진짜 단어를 스스로 읽는다.",
       "id": "L00",
       "display": "입문",
       "cefrLabel": "Pre-A1",
@@ -192,6 +193,7 @@
       }
     },
     {
+      "placementCriterionKo": "아주 익숙한 정보를 해요체 한 문장으로 묻고 답한다. 시제는 현재뿐이고, 문장은 연결하지 않는다.",
       "id": "L01",
       "display": "1-1",
       "cefrLabel": "A1",
@@ -227,6 +229,10 @@
         {
           "id": "L01.cd8",
           "ko": "이름표·가격표·메뉴판·달력 같은 짧은 실물 자료를 읽을 수 있다."
+        },
+        {
+          "id": "L01.cd9",
+          "ko": "가리킨 물건이 무엇인지 묻고, 이름이 맞는지 확인하거나 잘못 들은 이름을 바로잡을 수 있다."
         }
       ],
       "units": [
@@ -258,6 +264,10 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[개인 신상(이름·국적·직업)] · 기능[인사하기, 소개하기] · 텍스트[대화, 프로필 카드]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "안녕하세요? 저는 크리스티안이에요. / 저는 독일 사람이에요. / 학생이에요. / 이름이 뭐예요?(통째) / 만나서 반가워요.(통째)"
             },
@@ -268,6 +278,10 @@
             {
               "labelKo": "확장 어휘",
               "textKo": "대학생, 친구, 가수, 배우, 외국인, 국적"
+            },
+            {
+              "labelKo": "지도 메모",
+              "textKo": "‘안녕하세요’는 처음 만날 때 쓰는 인사말 한 덩어리로 연습한다. 이름과 직업은 이미 배운 ‘저는 …예요/이에요’로 소개한다."
             },
             {
               "labelKo": "문법",
@@ -324,7 +338,7 @@
           "titleKo": "이게 뭐예요?",
           "missionKo": "주변 물건을 묻고 맞는지 아닌지 대답한다.",
           "canDoIds": [
-            "L01.cd8"
+            "L01.cd9"
           ],
           "grammarKeys": [
             "G1:이",
@@ -338,6 +352,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[쇼핑(가정용품)·일상생활] · 기능[질문하고 답하기, 확인하기, 부인하기] · 텍스트[대화, 이름표]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "이게 뭐예요? / 가방이에요. / 이게 우산이에요? / 아니요, 우산이 아니에요. 모자예요."
@@ -425,6 +443,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[일상생활] · 기능[질문하고 답하기, 진술하기] · 텍스트[대화]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "지금 뭐 해요? / 책을 읽어요. / 커피를 마셔요. / 한국어를 공부해요."
@@ -517,7 +539,7 @@
           "titleKo": "어디에 가요?",
           "missionKo": "어디에 가는지 말하고 장소를 안다.",
           "canDoIds": [
-            "L01.cd4"
+            "L01.cd2"
           ],
           "grammarKeys": [
             "G1:에"
@@ -528,6 +550,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[교통(위치)·주거와 환경(장소)] · 기능[질문하고 답하기] · 텍스트[대화, 간판]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "어디에 가요? / 학교에 가요. / 집에 와요. / 회사에 가요."
@@ -612,6 +638,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[주거와 환경(방·가구)] · 기능[묘사하기, 질문하고 답하기] · 텍스트[대화, 안내 표지판]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "지갑이 어디에 있어요? / 책상 위에 있어요. / 가방 안에 없어요. / 이건 소피 씨의 책이에요."
@@ -705,6 +735,10 @@
           "taskIds": [],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[쇼핑(가격)·개인 신상(전화번호)] · 기능[질문하고 답하기, 확인하기] · 텍스트[가격표, 대화]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "전화번호가 뭐예요? / 공일공의 …예요. / 이거 얼마예요? / 오천 원이에요. / 몇 층이에요? 삼 층이에요."
@@ -802,6 +836,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[식음료(음료·외식)·쇼핑] · 기능[요청하기] · 텍스트[메뉴판, 키오스크 화면]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "커피 두 잔 주세요. / 사과 세 개하고 바나나 한 개 주세요. / 몇 개 드릴까요?(듣기) / 다 얼마예요?"
@@ -907,6 +945,10 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[식음료(음식)] · 기능[선호 표현하기, 진술하기] · 텍스트[대화, 짧은 소개 글]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "무슨 음식을 좋아해요? / 김밥을 좋아해요. / 저는 고기를 안 먹어요. / 떡볶이도 먹어요? / 아주 맛있어요."
             },
@@ -1006,6 +1048,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[일상생활(시간·날짜)] · 기능[질문하고 답하기] · 텍스트[달력, 일정표]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "오늘 무슨 요일이에요? / 금요일이에요. / 지금 몇 시예요? / 두 시 삼십 분이에요. / 수업이 아홉 시부터 열두 시까지예요. / 토요일에 영화를 봐요."
@@ -1111,6 +1157,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[일상생활(학교생활)] · 기능[요청하기, 질문하고 답하기] · 텍스트[교실 대화]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "어디에서 공부해요? / 도서관에서 공부해요. / 집에서 쉬어요. / 앉으세요. / 천천히 말해 주세요.(통째) / 다시 한번 말해 주세요.(통째) / 잘 모르겠어요.(통째)"
@@ -1324,6 +1374,7 @@
       ]
     },
     {
+      "placementCriterionKo": "익숙한 상황에서 한 일·할 일·하고 싶은 일과 그 이유를 짧게 주고받는다.",
       "id": "L02",
       "display": "1-2",
       "cefrLabel": "A1",
@@ -1338,7 +1389,7 @@
         },
         {
           "id": "L02.cd3",
-          "ko": "가족을 높임말로 소개할 수 있다(\"할아버지께서 낚시를 좋아하세요\")."
+          "ko": "가족을 높임말로 소개할 수 있다(\"할아버지께서 수영을 좋아하세요\")."
         },
         {
           "id": "L02.cd4",
@@ -1387,6 +1438,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[일상생활·여가와 오락(휴일)] · 기능[서술하기, 질문하고 답하기] · 텍스트[대화, 메시지]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "주말에 뭐 했어요? / 친구랑 영화를 봤어요. / 공원에서 자전거를 탔어요. / 어제 집에서 쉬었어요."
@@ -1488,7 +1543,6 @@
             "KP02:production:08",
             "KP03:grammar:06",
             "KP03:listening:01",
-            "KP03:reading:01",
             "KP03:production:06",
             "KP06:grammar:14",
             "KP06:production:14",
@@ -1499,6 +1553,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[여가와 오락(취미·관심)] · 기능[선호 표현하기, 의도 표현하기] · 텍스트[대화]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "취미가 뭐예요? / 저는 요리를 좋아해요. / 요즘 태권도를 배우고 있어요. / 이번 주말에 등산을 할 거예요. / 저는 운동을 좋아하지 않아요."
@@ -1525,8 +1583,7 @@
             }
           ],
           "adaptSceneTaskIds": [
-            "KP03:listening:01",
-            "KP03:reading:01"
+            "KP03:listening:01"
           ],
           "w1HeadwordCandidateIds": [
             "vocab_a2_0003",
@@ -1608,8 +1665,12 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[개인 신상(가족)] · 기능[소개하기, 호칭하기] · 텍스트[가족 소개 글]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "가족이 몇 명이에요? / 할아버지께서 낚시를 좋아하세요. / 어머니는 회사에 다니세요. / 동생은 학교에 공부하러 가요."
+              "textKo": "가족이 몇 명이에요? / 할아버지께서 수영을 좋아하세요. / 어머니는 회사에 다니세요. / 동생은 학교에 공부하러 가요."
             },
             {
               "labelKo": "핵심 어휘",
@@ -1618,6 +1679,10 @@
             {
               "labelKo": "확장 어휘",
               "textKo": "낚시, 드시다, 연세"
+            },
+            {
+              "labelKo": "지도 메모",
+              "textKo": "‘드시다’는 어른이 먹거나 마시는 장면에서 듣는 높임말이다. 가족 소개에서는 ‘할아버지는 수영을 좋아하세요’처럼 배운 동사로 높임을 표현해도 된다."
             },
             {
               "labelKo": "문법",
@@ -1720,6 +1785,10 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[대인 관계(모임·초대)] · 기능[제안하기, 바람·희망·기대 표현하기] · 텍스트[메신저 대화]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "토요일에 같이 영화 볼까요? / 좋아요. 몇 시에 만날까요? / 세 시에 극장 앞에서 만납시다. / 영화 보기 전에 밥 먹고 싶어요. / 영화 본 후에 커피 마셔요."
             },
@@ -1814,6 +1883,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[기후(날씨·계절)] · 기능[묘사하기, 추측하기] · 텍스트[날씨 앱, 대화]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "오늘 날씨가 어때요? / 맑고 따뜻해요. / 내일은 비가 오겠어요. / 서울은 겨울에 아주 추워요."
@@ -1916,16 +1989,20 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[쇼핑(의복)] · 기능[대조하기, 비교하기, 선호 표현하기] · 텍스트[대화, 상품 설명]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "이 치마가 예쁘지만 좀 비싸요. / 저 바지보다 이 바지가 더 커요. / 동생에게 티셔츠를 선물했어요. / 친구한테 모자를 줬어요."
             },
             {
               "labelKo": "핵심 어휘",
-              "textKo": "옷, 치마, 바지, 티셔츠, 구두, 신발, 운동화, 모자, 입다, 신다, 쓰다, 크다, 작다, 길다, 예쁘다, 멋있다, 비싸다, 싸다, 선물, 더, 제일, 색*"
+              "textKo": "옷, 치마, 바지, 티셔츠, 구두, 신발, 운동화, 모자, 입다, 신다, 크다, 작다, 길다, 예쁘다, 멋있다, 비싸다, 싸다, 선물, 더, 제일, 색*"
             },
             {
               "labelKo": "확장 어휘",
-              "textKo": "빨간색, 파란색, 노란색, 검은색, 흰색, 어울리다"
+              "textKo": "빨간색, 파란색, 노란색, 검은색, 흰색, 어울리다, 쓰다"
             },
             {
               "labelKo": "문법",
@@ -1933,7 +2010,7 @@
             },
             {
               "labelKo": "특수",
-              "textKo": "색 이름의 ㅎ 불규칙(빨갛다→빨개요)은 2-2. 여기서는 '빨간색'처럼 명사로 쓴다."
+              "textKo": "색 이름의 ㅎ 불규칙(빨갛다→빨개요)은 2-2. 여기서는 '빨간색'처럼 명사로 쓴다. ‘모자를 쓰다’는 듣고 뜻을 알아본다. 날씨에 맞게 모자를 쓰라고 말하는 것은 2-1 U06에서 연습한다."
             },
             {
               "labelKo": "발음",
@@ -1948,7 +2025,6 @@
             "vocab_a1_0598",
             "vocab_a1_0495",
             "vocab_a1_0113",
-            "vocab_a1_0104",
             "vocab_a1_0116",
             "vocab_a1_0117",
             "vocab_a1_0128",
@@ -2025,8 +2101,12 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[건강(질병)·대인 관계] · 기능[사과 표현하기, 진술하기(이유)] · 텍스트[결석·지각 메시지]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "감기에 걸려서 파티에 못 갔어요. / 바빠서 숙제를 하지 못했어요. / 비가 오니까 택시를 탑시다. / 한국어를 배우려고 한국에 왔어요. / 미안해요. 다음에 꼭 갈게요.(통째)"
+              "textKo": "감기에 걸려서 학교에 못 갔어요. / 바빠서 숙제를 하지 못했어요. / 비가 오니까 버스를 탔어요. / 한국어를 배우려고 한국에 왔어요. / 미안해요. 다음에 꼭 가고 싶어요."
             },
             {
               "labelKo": "핵심 어휘",
@@ -2132,12 +2212,16 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[공공 서비스·교통] · 기능[소개하기, 지시하기, 가능/불가능 표현하기] · 텍스트[안내 방송, 공식 자기소개]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "안녕하십니까? 저는 크리스티안입니다. / 독일에서 왔습니다. / 질문이 있습니까? / 여기에 이름을 쓰십시오. / 지하철 2호선으로 갈아타야 됩니다. / 저는 한국어를 조금 할 수 있습니다."
+              "textKo": "안녕하십니까? 저는 크리스티안입니다. / 독일에서 왔습니다. / 질문이 있습니까? / 여기에 이름을 쓰십시오.(안내 듣기) / 여기에서 버스로 갈아타야 합니다. / 저는 한국어를 조금 할 수 있습니다."
             },
             {
               "labelKo": "핵심 어휘",
-              "textKo": "여러분, 안내, 손님, 직원, 지하철, 지하철역, 버스, 정류장, 갈아타다, 내리다, 타다, 출발, 도착, 호, 표, 소개, 시작, 끝나다"
+              "textKo": "여러분, 안내, 손님, 직원, 지하철, 지하철역, 버스, 정류장, 갈아타다, 내리다, 타다, 출발, 도착, 표, 소개, 시작, 끝나다"
             },
             {
               "labelKo": "확장 어휘",
@@ -2164,7 +2248,6 @@
             "vocab_a1_0450",
             "vocab_a1_0448",
             "vocab_a1_0449",
-            "vocab_a1_0821",
             "vocab_a1_0600",
             "vocab_a1_0650",
             "vocab_a1_0699",
@@ -2255,22 +2338,22 @@
           {
             "id": "L02.G03",
             "skill": "writing",
-            "sourceKo": "선생님의 메시지: 어제는 왜 수업에 못 왔어요? 괜찮아요?\n상황 카드: 어제 아침부터 열이 나서 집에서 쉼",
+            "sourceKo": "선생님의 메시지: 어제는 왜 수업에 못 왔어요? 괜찮아요?\n상황 카드: 어제 아침부터 머리가 아파서 집에서 쉼",
             "prompt": {
               "ko": "선생님께 보낼 답장을 쓰세요. 어제 결석한 이유와 사과를 담으세요.",
               "de": "Antworte deiner Lehrkraft. Erkläre, warum du gestern im Unterricht gefehlt hast, und entschuldige dich.",
               "en": "Reply to your teacher. Explain why you missed yesterday’s class and apologise."
             },
-            "sampleAnswerKo": "죄송해요, 선생님. 어제 열이 나서 수업에 못 갔어요.",
+            "sampleAnswerKo": "죄송해요, 선생님. 어제 머리가 아파서 수업에 못 갔어요.",
             "criteriaKo": [
               "어제 수업에 가지 못한 일을 전한다.",
-              "열이 난 일과 결석 사이의 이유 관계가 드러난다.",
+              "머리가 아팠다는 사실과 결석 사이의 이유 관계가 드러난다.",
               "교사에게 적절한 말투로 사과한다. 한 문장 또는 여러 문장으로 써도 된다."
             ],
             "feedback": {
-              "ko": "열이 났다는 말과 결석을 ‘-아서/어서’로 이을 수 있어요. ‘열이 났어요. 그래서 수업에 못 갔어요’도 이유가 분명해요.",
-              "de": "Mit -아서/어서 kannst du Fieber und Fehlen verbinden. Auch 열이 났어요. 그래서 수업에 못 갔어요 macht den Zusammenhang klar.",
-              "en": "You can connect the fever and the absence with -아서/어서. 열이 났어요. 그래서 수업에 못 갔어요 also makes the reason clear."
+              "ko": "‘머리가 아파서 수업에 못 갔어요’처럼 이유를 이을 수 있어요. ‘머리가 아팠어요. 그래서 수업에 못 갔어요’도 좋아요.",
+              "de": "Mit 머리가 아파서 erklärst du, warum du gefehlt hast. Zwei Sätze passen auch: 머리가 아팠어요. 그래서 수업에 못 갔어요.",
+              "en": "Use 머리가 아파서 to explain why you missed class. Two sentences work too: 머리가 아팠어요. 그래서 수업에 못 갔어요."
             }
           },
           {
@@ -2302,6 +2385,7 @@
       "cumulativeReviews": []
     },
     {
+      "placementCriterionKo": "주문·길 찾기·전화·예약처럼 순서가 정해진 생활 과업을 처음부터 끝까지 처리한다.",
       "id": "L03",
       "display": "2-1",
       "cefrLabel": "A2",
@@ -2363,6 +2447,10 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[대인 관계(초대)·쇼핑] · 기능[권유하기, 축하하기] · 텍스트[대화, 축하 카드]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "꽃이나 케이크는 어때요? / 책을 사거나 영화표를 사요. / 친구가 커피를 좋아해서 컵을 샀어요. / 선생님께 꽃을 드렸어요."
             },
@@ -2373,6 +2461,10 @@
             {
               "labelKo": "확장 어휘",
               "textKo": "집들이, 향수"
+            },
+            {
+              "labelKo": "지도 메모",
+              "textKo": "‘마음에 들다’는 선물에 대한 반응으로 익힌다. 고른 이유는 ‘책을 좋아해요’처럼 말해도 된다."
             },
             {
               "labelKo": "문법",
@@ -2395,17 +2487,17 @@
             "vocab_a1_0108",
             "vocab_b2_0198"
           ],
-          "missionSourceKo": "마리아: 아린 생일이 내일이에요. 아린은 꽃을 좋아해요. 단 음식은 먹지 않아요. 꽃이나 케이크는 어때요?",
+          "missionSourceKo": "마리아: 아린 생일이 내일이에요. 아린은 꽃을 좋아해요. 케이크는 먹지 않아요. 선물은 뭐가 좋을까요?",
           "missionChecks": {
             "comprehension": {
               "status": "manuscript",
               "skill": "reading",
               "prompt": {
-                "ko": "둘 중에 어떤 선물이 아린에게 더 잘 맞아요? 이유도 말해 보세요.",
-                "de": "Welches der beiden Geschenke passt besser zu Arin? Warum?",
-                "en": "Which of the two gifts suits Arin better? Why?"
+                "ko": "꽃과 케이크 중 어떤 선물이 아린에게 더 잘 맞아요? 이유도 말해 보세요.",
+                "de": "Was passt besser zu Arin, Blumen oder ein Kuchen? Warum?",
+                "en": "Which would suit Arin better, flowers or a cake? Why?"
               },
-              "sampleAnswerKo": "꽃이 좋아요. 아린은 꽃을 좋아하고 단 음식은 먹지 않아요.",
+              "sampleAnswerKo": "꽃이 좋아요. 아린은 꽃을 좋아하고 케이크는 먹지 않아요.",
               "feedback": {
                 "ko": "꽃과 케이크 중에서 고르고, 글에 나온 아린의 취향을 이유로 들어요.",
                 "de": "Wähle zwischen Blumen und Kuchen und begründe deine Wahl mit Arins Vorlieben.",
@@ -2452,6 +2544,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[대인 관계(친구·동료)] · 기능[인사하기, 진술하기, 감사하기] · 텍스트[대화, 안부 메시지]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "오랜만이에요. 잘 지냈어요? / 덕분에 잘 지냈어요. 고마워요. / 요즘 회사 일이 많아서 바빴습니다. / 이사도 하고 새 일도 시작했어요. / 부모님께서도 잘 지내세요?"
@@ -2540,8 +2636,12 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[교통(길·교통수단)] · 기능[질문하고 답하기, 설명하기] · 텍스트[지도 앱, 대화]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "시청에 어떻게 가요? / 지하철로 가세요. 2호선을 타고 시청역에서 내리세요. / 여기에서 거기까지 얼마나 걸려요? / 버스로 10분쯤 걸려요. / 지도 앱처럼 쉽게 설명해 주세요."
+              "textKo": "시청에 어떻게 가요? / 지하철로 가세요. 2호선을 타고 시청역에서 내리세요. / 여기에서 거기까지 얼마나 걸려요? / 버스로 10분쯤 걸려요. / 저도 시장에 가요. 저처럼 2번 버스를 타세요."
             },
             {
               "labelKo": "핵심 어휘",
@@ -2550,6 +2650,10 @@
             {
               "labelKo": "확장 어휘",
               "textKo": "갈아타다, 환승, 쭉"
+            },
+            {
+              "labelKo": "지도 메모",
+              "textKo": "‘어떻게 가요?’는 길을 묻는 질문으로 익힌다. ‘걸어서’는 ‘걷다’의 활용형이고 ‘쯤’은 대략의 시간을 나타낸다. ‘환승’ 표시는 ‘여기에서 내려요. 2호선을 타요’로 풀어 확인한다."
             },
             {
               "labelKo": "문법",
@@ -2611,9 +2715,7 @@
           "titleKo": "식당 주문",
           "missionKo": "메뉴를 고르고, 맛을 묻고, 추가 주문한다.",
           "canDoIds": [
-            "L03.cd1",
-            "L03.cd4",
-            "L03.cd8"
+            "L03.cd4"
           ],
           "grammarKeys": [
             "G2:-게2",
@@ -2623,6 +2725,7 @@
             "G2:-어 주다"
           ],
           "taskIds": [
+            "KP03:reading:01",
             "KP05:grammar:05",
             "KP05:grammar:09",
             "KP05:production:05",
@@ -2637,6 +2740,10 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[식음료(외식)] · 기능[요청하기, 선호 표현하기] · 텍스트[메뉴판, 주문 대화]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "점심 먹으러 갈래요? / 뭐 먹을래요? / 비빔밥 하나하고 냉면 하나 주세요. / 맵지 않게 해 주세요. / 반찬 좀 더 주세요. / 물밖에 없어요."
             },
@@ -2647,6 +2754,10 @@
             {
               "labelKo": "확장 어휘",
               "textKo": "숟가락, 젓가락, 앞접시, 리필, 배고프다"
+            },
+            {
+              "labelKo": "지도 메모",
+              "textKo": "‘맛보다’는 음식을 조금 먹어 보는 뜻이다. ‘계산하다’는 이 장면에서 식사 값을 치르는 말이다. ‘얼마예요?’, ‘반찬 좀 더 주세요’로도 주문을 마칠 수 있다. ‘앞접시’는 음식을 덜어 먹는 작은 접시, ‘리필’은 더 채워 준다는 안내로 읽는다."
             },
             {
               "labelKo": "문법",
@@ -2660,6 +2771,9 @@
               "labelKo": "발음",
               "textKo": "유음화(설날[설랄]은 듣기만), 맛있게[마싣께]"
             }
+          ],
+          "adaptSceneTaskIds": [
+            "KP03:reading:01"
           ],
           "w1HeadwordCandidateIds": [
             "vocab_a1_0689",
@@ -2715,7 +2829,8 @@
           "titleKo": "하루 일과",
           "missionKo": "하루 일과와 생활 습관을 시간 순서로 말한다.",
           "canDoIds": [
-            "L03.cd5"
+            "L03.cd5",
+            "L03.cd8"
           ],
           "grammarKeys": [
             "G2:-다가1(1)",
@@ -2736,8 +2851,12 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[일상생활(가정생활)] · 기능[서술하기] · 텍스트[일과표, 일기]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "아침에 일어나서 운동을 해요. / 저녁 먹은 후에 조깅을 해요. / 음악을 들으면서 공부해요. / 주말마다 빨래를 해요. / 방학 동안 아르바이트를 했어요."
+              "textKo": "아침에 일어나서 운동을 해요. / 저녁을 먹은 후에 산책해요. / 음악을 들으면서 공부해요. / 주말마다 빨래를 해요. / 방학 동안 아르바이트를 했어요."
             },
             {
               "labelKo": "핵심 어휘",
@@ -2870,12 +2989,16 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[기후·건강] · 기능[설명하기, 걱정 표현하기] · 텍스트[날씨 예보, 대화]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "날씨가 추우니까 따뜻하게 입으세요. / 푹 쉬어서 괜찮아졌어요.(통째) / 감기 때문에 학교에 못 갔어요. / 매일 운동해서 건강하게 됐어요."
+              "textKo": "밖이 추우니까 모자를 쓰세요. / 열이 나서 집에서 쉬어요. / 감기 때문에 학교에 못 갔어요. / 요즘 아침마다 걷게 됐어요."
             },
             {
               "labelKo": "핵심 어휘",
-              "textKo": "감기, 열, 기침, 콧물, 목, 아프다, 낫다, 푹, 쉬다, 조심하다, 건강, 날씨, 기온, 따뜻하다, 쌀쌀하다, 장마"
+              "textKo": "감기, 열, 기침, 콧물, 목, 아프다, 낫다, 푹, 쉬다, 조심하다, 건강, 날씨, 기온, 따뜻하다, 쌀쌀하다, 장마, 쓰다"
             },
             {
               "labelKo": "확장 어휘",
@@ -2891,7 +3014,7 @@
             },
             {
               "labelKo": "특수",
-              "textKo": "'-아지다'는 3급이라 '괜찮아졌어요'처럼 통째로만."
+              "textKo": "‘모자를 쓰다’의 쓰다를 산출한다. ‘괜찮아졌어요’는 회복을 알리는 말로 듣는다. 다른 형용사를 ‘-어지다’로 바꿔 말하는 수업은 3-2 U02다."
             },
             {
               "labelKo": "발음",
@@ -2907,7 +3030,8 @@
             "vocab_b1_0013",
             "vocab_a2_0004",
             "vocab_a1_0753",
-            "vocab_a1_0388"
+            "vocab_a1_0388",
+            "vocab_a1_0104"
           ],
           "w1ExampleReferences": [
             {
@@ -2920,7 +3044,7 @@
               }
             }
           ],
-          "missionSourceKo": "현우: 오늘 낮에는 따뜻해요. 저녁에는 쌀쌀할 거예요.\n소피: 그래요? 그럼 겉옷을 가져가야 돼요. 어제부터 기침도 나요.",
+          "missionSourceKo": "현우: 오늘 낮에는 따뜻해요. 저녁에는 쌀쌀할 거예요.\n소피: 그래요? 그럼 모자를 가져가야겠어요. 어제부터 기침도 나요.",
           "missionChecks": {
             "comprehension": {
               "status": "manuscript",
@@ -2930,26 +3054,26 @@
                 "de": "Hör zu, ohne das Skript mitzulesen. Was nimmt Sophie zum Anziehen mit? Welches Wetter erwartet Hyeonu für den Abend? Welche Beschwerden hat Sophie?",
                 "en": "Listen without looking at the script. What will Sophie take to wear? What weather does Hyeonu expect this evening? What symptom does Sophie have?"
               },
-              "sampleAnswerKo": "겉옷을 가져가요. 저녁에는 쌀쌀할 거예요. 소피는 기침이 나요.",
+              "sampleAnswerKo": "모자를 가져가요. 저녁에는 쌀쌀할 거예요. 소피는 기침이 나요.",
               "feedback": {
-                "ko": "현우는 저녁에 쌀쌀할 거라고 했어요. 소피는 겉옷을 챙기고, 어제부터 기침이 난다고 했어요.",
-                "de": "Hyeonu erwartet einen kühlen Abend. Sophie nimmt etwas zum Überziehen mit und hat seit gestern Husten.",
-                "en": "Hyeonu expects a chilly evening. Sophie is taking an extra layer and has had a cough since yesterday."
+                "ko": "저녁에는 쌀쌀할 거예요. 그래서 소피는 모자를 가져가요. 어제부터 기침도 나요.",
+                "de": "Am Abend soll es kühl werden. Sophie nimmt deshalb eine Mütze mit. Seit gestern hat sie auch Husten.",
+                "en": "It will probably be chilly this evening, so Sophie is taking a hat. She’s also had a cough since yesterday."
               }
             },
             "production": {
               "status": "manuscript",
               "skill": "speaking",
               "prompt": {
-                "ko": "밖에서 만나기로 했는데 오늘은 춥고 목이 아파요. 현우에게 몸 상태를 말하고, 날씨를 이유로 안에서 만나자고 제안하세요.",
-                "de": "Ihr wollt euch draußen treffen. Heute ist es kalt und dir tut der Hals weh. Sag Hyeonu, wie es dir geht, und schlag wegen der Kälte einen Treffpunkt drinnen vor.",
-                "en": "You planned to meet outside. It is cold today and you have a sore throat. Tell Hyeonu how you feel and suggest meeting indoors because of the cold."
+                "ko": "오늘 현우와 공원에서 산책하기로 했어요. 아침에 열이 나서 집에서 쉬어야 해요. 현우에게 몸 상태를 설명하고 다음에 같이 가자고 하세요.",
+                "de": "Du wolltest heute mit Hyeonu im Park spazieren gehen. Du hast seit heute Morgen Fieber und musst dich zu Hause ausruhen. Erklär Hyeonu, wie es dir geht, und schlag einen anderen Tag vor.",
+                "en": "You planned to go for a walk in the park with Hyeonu today. You’ve had a fever since this morning and need to rest at home. Tell Hyeonu how you feel and suggest going another day."
               },
-              "sampleAnswerKo": "목이 좀 아파요. 오늘은 추우니까 안에서 만날까요?",
+              "sampleAnswerKo": "아침부터 열이 나요. 오늘은 집에서 쉬어야 해요. 다음에 같이 갈까요?",
               "feedback": {
-                "ko": "목 상태와 추운 날씨를 모두 알려 주세요. ‘밖이 추워서 카페에서 만나고 싶어요’도 이유와 제안이 전달돼요.",
-                "de": "Nenne Halsweh und Kälte. Auch 밖이 추워서 카페에서 만나고 싶어요 erklärt, warum du lieber drinnen wärst.",
-                "en": "Mention the sore throat and the cold. 밖이 추워서 카페에서 만나고 싶어요 also explains why you would prefer to meet indoors."
+                "ko": "‘열이 나서 오늘은 못 가요. 다음에 같이 걸을까요?’처럼 말해도 돼요. 몸 상태와 다음 제안을 모두 전하세요.",
+                "de": "Mit 열이 나서 오늘은 못 가요 erklärst du deine Absage. Frag dann, ob ihr ein anderes Mal gehen könnt.",
+                "en": "열이 나서 오늘은 못 가요 explains why you can’t go. Then ask if you can go another time."
               }
             }
           }
@@ -2959,8 +3083,7 @@
           "titleKo": "앱과 전화로 예약하기",
           "missionKo": "앱이나 전화로 식당·미용실을 예약하고 조건을 확인한다.",
           "canDoIds": [
-            "L03.cd6",
-            "L03.cd8"
+            "L03.cd6"
           ],
           "grammarKeys": [
             "G2:-으면",
@@ -2988,8 +3111,12 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[공공 서비스(전화)·식음료] · 기능[요청하기, 확인하기, 허락 구하기] · 텍스트[전화 대화, 예약 앱]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "여보세요, 일곱 시로 예약해 주세요. / 몇 분이세요? / 네 명이요. / 창가 자리가 있으면 거기로 해 주세요. / 앱으로 예약해도 돼요? / 내일 오시지요? / 다음 주 토요일에 만나기로 했어요."
+              "textKo": "여보세요, 일곱 시로 예약해 주세요. / 몇 분이세요? / 네 명이요. / 창문 옆에 자리가 있으면 거기로 해 주세요. / 앱으로 예약해도 돼요? / 내일 오시지요? / 다음 주 토요일에 만나기로 했어요."
             },
             {
               "labelKo": "핵심 어휘",
@@ -2998,6 +3125,10 @@
             {
               "labelKo": "확장 어휘",
               "textKo": "변경, 예약금, 인원, 창가, 확인하다, 가능하다"
+            },
+            {
+              "labelKo": "지도 메모",
+              "textKo": "‘예약금’은 자리를 잡아 두려고 미리 내는 돈이다. 안내에서 이 말을 들어도 예약하는 사람은 시간·인원·자리만 말하면 된다."
             },
             {
               "labelKo": "문법",
@@ -3009,7 +3140,7 @@
             },
             {
               "labelKo": "발음",
-              "textKo": "조건절 뒤 짧은 쉼(자리가 있으면 / 거기로)"
+              "textKo": "조건절 뒤 짧은 쉼(자리가 있으면 / 거기로). 앉다[안따]와 앉아요[안자요]를 각각 읽고, 뒤에 오는 소리에 따라 ㄵ이 어떻게 들리는지 비교한다."
             }
           ],
           "adaptSceneTaskIds": [
@@ -3035,11 +3166,11 @@
                 "de": "Hör zu, ohne das Skript mitzulesen. Für welche Uhrzeit und welchen Platz bittet Maria um eine Reservierung?",
                 "en": "Listen without looking at the script. What time and what kind of table does Maria ask to reserve?"
               },
-              "sampleAnswerKo": "일곱 시에 창가 자리요.",
+              "sampleAnswerKo": "일곱 시에 창문 옆 자리요.",
               "feedback": {
-                "ko": "여섯 시에도 자리는 있지만 창가는 일곱 시부터예요. 마리아가 고른 것은 일곱 시 창가 자리예요.",
-                "de": "Schon um sechs ist ein Tisch frei. Einen Platz am Fenster gibt es ab sieben. Maria wählt den Fensterplatz um sieben.",
-                "en": "There is a table at six. A window table is available from seven. Maria chooses the window table at seven."
+                "ko": "창가는 창문 옆이에요. 마리아는 그 자리가 있는 일곱 시를 골랐어요.",
+                "de": "창가 heißt „am Fenster“. Maria wählt sieben Uhr, weil dann ein Platz am Fenster frei ist.",
+                "en": "창가 means “by the window.” Maria chooses seven because a window table is available then."
               }
             },
             "production": {
@@ -3115,16 +3246,16 @@
               "de": "Bitte am Telefon um einen Fenstertisch für drei am Samstagabend um sechs. Geh dann auf den Vorschlag mit sieben Uhr ein und frag nach, ob ihr am Fenster sitzt.",
               "en": "Call to request a window table for three at six on Saturday evening. Accept the suggested change to seven and check that it is a window table."
             },
-            "sampleAnswerKo": "토요일 저녁 여섯 시에 세 명 예약하고 싶어요. 창가 자리 있어요? / 그럼 일곱 시로 해 주세요. 창가 자리 맞지요?",
+            "sampleAnswerKo": "토요일 저녁 여섯 시에 세 명 예약하고 싶어요. 창문 옆에 자리 있어요? / 그럼 일곱 시로 해 주세요. 창문 옆이지요?",
             "criteriaKo": [
               "첫 차례에 토요일 오후 6시·세 명·창가 희망 조건을 말한다.",
               "여섯 시에는 창가가 없다는 답에 맞춰 일곱 시를 선택한다.",
-              "최종 자리가 창가인지 확인하는 질문을 한다. 조건을 처음에 말한 것만으로 확인을 대신하지 않는다."
+              "바꾼 시간이면 창문 옆에 앉을 수 있는지 묻는다. ‘창문 옆’으로 충분하다. 처음에 희망을 말한 뒤 확인하는 질문이 필요하다."
             ],
             "feedback": {
-              "ko": "처음에는 희망 조건을 알려 주세요. 시간을 바꾼 뒤에는 ‘일곱 시에는 창가에 앉을 수 있어요?’처럼 바뀐 예약의 자리 조건을 확인하세요.",
-              "de": "Nenne zuerst deine Wünsche. Frag nach der Zeitänderung zum Beispiel 일곱 시에는 창가에 앉을 수 있어요?, um den Fensterplatz zu klären.",
-              "en": "First state your preferences. After changing the time, a question like 일곱 시에는 창가에 앉을 수 있어요? checks the window seat for the new booking."
+              "ko": "처음에는 희망 조건을 알려 주세요. 시간을 바꾼 뒤에는 ‘일곱 시에는 창문 옆에 앉을 수 있어요?’처럼 바뀐 예약의 자리 조건을 확인하세요.",
+              "de": "Nenne zuerst deine Wünsche. Frag nach der Zeitänderung zum Beispiel 일곱 시에는 창문 옆에 앉을 수 있어요?, um den Fensterplatz zu klären.",
+              "en": "First state your preferences. After changing the time, a question like 일곱 시에는 창문 옆에 앉을 수 있어요? checks the window seat for the new booking."
             }
           },
           {
@@ -3156,6 +3287,7 @@
       "cumulativeReviews": []
     },
     {
+      "placementCriterionKo": "사람·물건·때를 수식어로 특정하고, 문제 상황을 설명해 도움이나 대안을 청한다.",
       "id": "L04",
       "display": "2-2",
       "cefrLabel": "A2",
@@ -3217,6 +3349,10 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[여행(관광지·일정)] · 기능[서술하기, 의도 표현하기] · 텍스트[여행 후기]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "부산에 가 봤어요? / 네, 작년에 가 본 적이 있어요. / 아직 제주도에는 못 가 봤어요. / 방학에 경주에 가려고 해요."
             },
@@ -3227,6 +3363,10 @@
             {
               "labelKo": "확장 어휘",
               "textKo": "관광지, 일정, 숙소"
+            },
+            {
+              "labelKo": "지도 메모",
+              "textKo": "‘비행기표’는 비행기를 탈 때 쓰는 표라는 뜻으로 익힌다. 여행 경험은 ‘비행기로 부산에 갔어요’로도 설명할 수 있다."
             },
             {
               "labelKo": "문법",
@@ -3266,11 +3406,11 @@
               "status": "manuscript",
               "skill": "reading",
               "prompt": {
-                "ko": "현우가 가 본 곳과 앞으로 가려는 곳을 각각 고르세요. 부산 / 경주",
+                "ko": "현우는 어디에 가 봤어요? 다음에는 어디로 가려고 해요? 부산 / 경주",
                 "de": "Ordne 부산 und 경주 zu. Wo war Hyeonu schon und wohin möchte er fahren?",
                 "en": "Match 부산 and 경주. Which has Hyeonu visited and which does he plan to visit?"
               },
-              "sampleAnswerKo": "가 본 곳은 부산이고 가려는 곳은 경주예요.",
+              "sampleAnswerKo": "부산에 가 봤어요. 다음에는 경주에 가려고 해요.",
               "feedback": {
                 "ko": "‘가 봤어요’는 경험이고 ‘가려고 해요’는 계획이에요.",
                 "de": "가 봤어요 bezeichnet eine Erfahrung, 가려고 해요 einen Plan.",
@@ -3329,8 +3469,12 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[대인 관계(초대·모임)] · 기능[초대하기(권유하기), 약속(의도 표현하기), 환영하기] · 텍스트[초대 메시지]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "이번 축제 때 꼭 오세요. / 와 줘서 고마워요. 환영해요! / 시간이 있을 때 연락하세요. / 제가 음식을 가져갈게요. / 몇 시까지 가면 돼요?(통째)"
+              "textKo": "이번 집들이 때 꼭 오세요. / 와 줘서 고마워요. 환영해요! / 시간이 있을 때 연락하세요. / 제가 음식을 가져갈게요. / 몇 시까지 가면 돼요?(통째)"
             },
             {
               "labelKo": "핵심 어휘",
@@ -3339,6 +3483,10 @@
             {
               "labelKo": "확장 어휘",
               "textKo": "축제, 돌잔치, 축의금, 참석하다"
+            },
+            {
+              "labelKo": "지도 메모",
+              "textKo": "‘돌잔치’와 ‘축의금’은 초대장과 행사 대화에서 알아보는 문화 어휘다. 초대에 답할 때는 참석 여부와 약속 시간으로 뜻을 전한다."
             },
             {
               "labelKo": "문법",
@@ -3399,7 +3547,8 @@
           "titleKo": "새 룸메이트 찾기",
           "missionKo": "같이 살 사람의 조건과 내가 원하는 집을 수식어로 설명한다.",
           "canDoIds": [
-            "L04.cd3"
+            "L04.cd3",
+            "L04.cd8"
           ],
           "grammarKeys": [
             "G2:-는2",
@@ -3424,6 +3573,10 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[주거와 환경(숙소·방)·개인 신상(성격)] · 기능[묘사하기, 바람·희망·기대 표현하기] · 텍스트[구인 글, 방 소개]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "취미가 같은 사람을 찾고 있어요. / 깨끗한 걸 좋아하는 사람을 찾고 있어요. / 어제 본 방이 마음에 들어요. / 같이 살 사람은 조용했으면 해요.(수용) / 제가 제일 중요하게 생각하는 것은 청소예요."
             },
@@ -3434,6 +3587,10 @@
             {
               "labelKo": "확장 어휘",
               "textKo": "유머, 다정하다, 듬직하다, 활발하다, 성실하다, 외모"
+            },
+            {
+              "labelKo": "지도 메모",
+              "textKo": "‘듬직하다’는 믿고 의지할 만하다는 인물 묘사에서 이해한다. 직접 쓰는 소개에는 ‘조용한 사람’처럼 자신이 원하는 조건을 하나 고른다."
             },
             {
               "labelKo": "문법",
@@ -3526,24 +3683,29 @@
             "KP08:grammar:13",
             "KP08:listening:01",
             "KP08:reading:01",
-            "KP08:writing:01",
-            "KP08:speaking:01",
-            "KP08:writing:02",
             "KP08:production:13"
           ],
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[공공 서비스·교통] · 기능[금지하기, 주의 주기] · 텍스트[안내문, 게시문]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "지하철에서 큰 소리로 통화하지 마세요. / 도서관에서는 휴대폰을 무음으로 해야 돼요. / 여기에서 음식을 먹으면 안 돼요?(수용) / 공용 주방 사용 후 정리할 것.(안내문 읽기)"
+              "textKo": "지하철에서 큰 소리로 통화하지 마세요. / 공연 중에는 휴대폰을 꺼야 돼요. / 여기에서 음식을 먹으면 안 돼요?(수용) / 공용 주방 사용 후 정리할 것.(안내문 읽기)"
             },
             {
               "labelKo": "핵심 어휘",
-              "textKo": "규칙, 예절*, 공연*, 지키다, 조용히, 줄, 서다, 사용하다, 금지, 버리다, 쓰레기, 떠들다, 통화하다, 공용"
+              "textKo": "규칙, 예절*, 공연*, 지키다, 조용히, 줄, 서다, 사용하다, 금지, 버리다, 쓰레기, 떠들다, 통화하다"
             },
             {
               "labelKo": "확장 어휘",
-              "textKo": "관람, 주의, 공공장소"
+              "textKo": "공용, 관람, 주의, 공공장소"
+            },
+            {
+              "labelKo": "지도 메모",
+              "textKo": "‘공용 주방’은 여럿이 함께 쓰는 주방이라는 안내다. 규칙은 ‘여기에서 담배를 피우지 마세요’처럼 장소와 행동으로 말할 수 있다."
             },
             {
               "labelKo": "문법",
@@ -3557,9 +3719,6 @@
               "labelKo": "발음",
               "textKo": "찍지 마세요[찍찌 마세요] 경음"
             }
-          ],
-          "adaptSceneTaskIds": [
-            "KP08:writing:02"
           ],
           "w1HeadwordCandidateIds": [
             "vocab_a1_0110"
@@ -3629,6 +3788,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[주거와 환경(지역)·일상생활] · 기능[서술하기, 설명하기] · 텍스트[대화, 짧은 생활문]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "서울에 이사 온 지 두 달 됐어요. / 한국어를 배운 지 일 년이 넘었어요. / 집이 좀 먼데 교통이 편해요. / 날씨가 좋은데 산책할까요?"
@@ -3703,7 +3866,8 @@
           "titleKo": "도와주세요 — 문제 해결",
           "missionKo": "고장·분실 같은 문제를 설명하고 도움을 청한다.",
           "canDoIds": [
-            "L04.cd6"
+            "L04.cd6",
+            "L04.cd8"
           ],
           "grammarKeys": [
             "G2:-는데1",
@@ -3723,7 +3887,6 @@
             "KP08:grammar:12",
             "KP08:listening:03",
             "KP08:reading:02",
-            "KP08:speaking:02",
             "KP08:production:12",
             "KP10:grammar:17",
             "KP10:production:17",
@@ -3737,6 +3900,10 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[공공 서비스(경찰서)·일상생활] · 기능[요청하기, 설명하기] · 텍스트[신고 대화, 분실물 안내]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "지갑을 잃어버렸는데 좀 도와줄 수 있어요? / 문이 잠겨 있어요. / 불이 꺼져 있어서 아무것도 안 보여요.(통째) / 고칠 수밖에 없어요. / 고장이 난 것 같아요."
             },
@@ -3747,6 +3914,10 @@
             {
               "labelKo": "확장 어휘",
               "textKo": "수리, 분실, 관리실, 잠그다, 신고하다, 분실물"
+            },
+            {
+              "labelKo": "지도 메모",
+              "textKo": "‘관리실’은 건물의 문제를 알리는 곳으로 안내문에서 확인한다. 도움을 청할 때는 ‘문이 안 열려요. 좀 도와주세요’로도 충분하다."
             },
             {
               "labelKo": "문법",
@@ -3833,8 +4004,12 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[교육] · 기능[놀람 표현하기, 걱정 표현하기] · 텍스트[학습 기록, 메모]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "벌써 백 일 동안 공부했네요! / 발음이 많이 좋아졌군요. / 오늘의 목표: 단어 열 개 외우기.(메모 쓰기) / 시험이 어려울까 봐 걱정돼요."
+              "textKo": "벌써 백 일 동안 공부했네요! / 이제 긴 글도 읽는군요. / 오늘 할 일: 단어 열 개 외우기.(메모 쓰기) / 시험이 어려울까 봐 걱정돼요."
             },
             {
               "labelKo": "핵심 어휘",
@@ -3843,6 +4018,10 @@
             {
               "labelKo": "확장 어휘",
               "textKo": "목표, 성적, 실력"
+            },
+            {
+              "labelKo": "지도 메모",
+              "textKo": "‘걱정되다’는 걱정이 드는 마음을 말한다. 학습 기록에서는 ‘전에는 어려웠어요. 지금은 읽을 수 있어요’처럼 변화를 말해도 된다."
             },
             {
               "labelKo": "문법",
@@ -3999,6 +4178,7 @@
       "cumulativeReviews": []
     },
     {
+      "placementCriterionKo": "상대와의 관계에 맞춰 반말과 해요체를 골라 쓰며, 계획·약속·교환·신청을 협의한다.",
       "id": "L05",
       "display": "3-1",
       "cefrLabel": "B1",
@@ -4079,6 +4259,10 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[교육(진로)·일과 직업] · 기능[진술하기, 의도 표현하기] · 텍스트[대화, 근황 메시지]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "요즘 일하면서 대학원 준비를 하고 있어요. / 내년에 유학을 갈까 해요. / 아직 정하지는 않았어요."
             },
@@ -4125,7 +4309,7 @@
                 "de": "Decke den Text ab und hör zu. Welche zwei Dinge macht Christian zurzeit? Worüber hat er noch nicht entschieden?",
                 "en": "Cover the transcript and listen. What two things is Christian doing now? What has he yet to decide?"
               },
-              "sampleAnswerKo": "서점에서 일하면서 번역을 공부해요. 내년에 대학원에 갈지는 아직 정하지 않았어요.",
+              "sampleAnswerKo": "서점에서 일하면서 번역을 공부해요. 내년에 대학원에 가는 건 아직 생각 중이에요.",
               "feedback": {
                 "ko": "서점 일과 번역 공부는 이미 하고 있어요. 대학원에 가는 건 아직 생각 중이에요.",
                 "de": "Christian arbeitet bereits in der Buchhandlung und lernt Übersetzen. Über das weiterführende Studium denkt er noch nach.",
@@ -4140,7 +4324,7 @@
                 "de": "Erzähl Christian von zwei Dingen, die du zurzeit parallel machst, und von einem Plan, bei dem du noch unsicher bist.",
                 "en": "Tell Christian about two things you’re doing alongside each other and a plan you’re still considering."
               },
-              "sampleAnswerKo": "낮에는 일하면서 저녁에 한국어를 배워요. 봄에 한국에서 한 달 지낼까 해요.",
+              "sampleAnswerKo": "요즘 일하면서 한국어도 배워요. 봄에 한국에서 한 달 지낼까 해요.",
               "feedback": {
                 "ko": "‘-으면서’로 지금 하는 일을 연결하고 ‘-을까 해요’처럼 망설임이 드러나게 말하면 돼요.",
                 "de": "Verbinde die beiden Tätigkeiten etwa mit -으면서. Eine Form wie -을까 해요 lässt den Plan offen.",
@@ -4165,6 +4349,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[여가와 오락(취미·스포츠)] · 기능[소개하기, 설명하기, 능력 표현하기] · 텍스트[동호회 소개 글]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "테니스를 치고 나면 스트레스가 풀려요. / 저는 수영할 줄 몰라요.(통째) / 주말에는 주로 동호회 모임에 나가요."
@@ -4219,7 +4407,7 @@
                 "de": "Erzähl von einer Freizeitbeschäftigung und davon, was sich danach für dich ändert.",
                 "en": "Tell a friend about something you do in your free time and what changes for you afterward."
               },
-              "sampleAnswerKo": "저는 쉬는 날에 기타를 쳐요. 좋아하는 곡을 치고 나면 복잡했던 생각이 정리돼요.",
+              "sampleAnswerKo": "저는 쉬는 날에 기타를 쳐요. 좋아하는 곡을 치고 나면 마음이 편해져요.",
               "feedback": {
                 "ko": "취미 이름과 그 뒤에 느끼는 변화를 연결해 보세요.",
                 "de": "Verbinde die Beschäftigung mit dem, was du danach bemerkst.",
@@ -4248,6 +4436,8 @@
             "G3:-잖아"
           ],
           "taskIds": [
+            "KP08:writing:01",
+            "KP08:speaking:01",
             "KP09:grammar:01",
             "KP09:grammar:02",
             "KP09:grammar:03",
@@ -4272,6 +4462,10 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[대인 관계(친구)] · 기능[제안하기, 거절 표현하기, 수정하기] · 텍스트[반말 메신저 대화]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "내일 뭐 해? / 아무 데나 괜찮아. / 그럼 세 시에 만나자. / 미안, 일이 생겨서 좀 늦을 것 같아. / 그래, 그럼 네 시로 하자."
             },
@@ -4289,7 +4483,7 @@
             },
             {
               "labelKo": "보충 예문",
-              "textKo": "-는다: 나 지금 간다. / -니2: 너 어디 가니? / -잖아: 내가 어제 말했잖아. / 보고: 엄마가 나보고 빨리 오래. / 같이: 우린 가족같이 친해. / 만큼: 나도 너만큼 바빠. / 이고: 토요일이고 일요일이고 다 괜찮아. / -어야지1: 이제 숙제해야지."
+              "textKo": "-는다: 나 지금 간다. / -니2: 너 어디 가니? / -잖아: 내가 어제 말했잖아. / 보고: 친구가 나보고 “내일 시간 있어?” 했어. / 같이: 우린 가족같이 친해. / 만큼: 나도 너만큼 바빠. / 이고: 토요일이고 일요일이고 다 괜찮아. / -어야지1: 지금 출발해야지 약속 시간에 도착해."
             },
             {
               "labelKo": "특수",
@@ -4368,12 +4562,16 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[일상생활(가정생활)·주거와 환경] · 기능[요청하기, 지시하기] · 텍스트[대화, 공지 메모]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "필요한 물건은 같이 사러 가자. / 설거지는 내가 해 놓을게. / 지민아, 빨래 좀 걷어 줘. / 부모님께 반찬을 갖다 드렸어. / 택배는 문 앞에다가 놔 줘."
+              "textKo": "필요한 물건은 같이 사러 가자. / 설거지는 내가 해 놓을게. / 지민아, 빨래 좀 널어 줄래? / 부모님께 반찬을 갖다 드렸어. / 택배는 문 앞에다가 놔 줘."
             },
             {
               "labelKo": "핵심 어휘",
-              "textKo": "집안일, 설거지, 빨래, 청소기, 쓰레기, 정리하다, 치우다, 걷다, 개다, 나누다, 룸메이트, 장보기"
+              "textKo": "집안일, 설거지, 빨래, 청소기, 쓰레기, 정리하다, 치우다, 널다, 말리다, 나누다, 룸메이트, 장보기"
             },
             {
               "labelKo": "확장 어휘",
@@ -4396,35 +4594,34 @@
             "vocab_a1_0259",
             "vocab_a2_0145",
             "vocab_a2_0134",
-            "vocab_b1_0213",
-            "vocab_a2_0056"
+            "vocab_b1_0213"
           ],
-          "missionSourceKo": "마리아가 룸메이트에게 남긴 메모\n아린아, 설거지는 해 놨어. 빨래는 아직 마르는 중이야. 다 마르면 걷어서 소파에 놔 줄래? 저녁에 내가 갤게.",
+          "missionSourceKo": "마리아가 룸메이트에게 남긴 메모\n아린아, 설거지는 해 놨어. 세탁기는 아직 돌아가고 있어. 빨래가 다 되면 마당에 좀 널어 줄래? 저녁엔 내가 쓰레기를 버릴게.",
           "missionChecks": {
             "comprehension": {
               "status": "manuscript",
               "skill": "reading",
               "prompt": {
-                "ko": "메모를 읽은 아린은 어떤 집안일을 언제 하면 돼요? 빨래를 개는 사람은 누구예요?",
-                "de": "Was soll Arin laut Zettel wann erledigen? Wer faltet die Wäsche?",
-                "en": "What does the note ask Arin to do, and when? Who will fold the laundry?"
+                "ko": "아린은 어떤 집안일을 언제 하면 돼요? 마리아는 저녁에 뭘 할 거예요?",
+                "de": "Was soll Arin wann erledigen? Was übernimmt Maria am Abend?",
+                "en": "What does Arin need to do, and when? What will Maria do in the evening?"
               },
-              "sampleAnswerKo": "빨래가 마르면 걷어서 소파에 놓으면 돼요. 개는 건 마리아가 해요.",
+              "sampleAnswerKo": "세탁기가 멈추면 빨래를 마당에 널면 돼요. 저녁에 쓰레기를 버리는 건 마리아가 해요.",
               "feedback": {
-                "ko": "‘다 마르면’이 기다려야 하는 이유예요. 빨래를 걷는 일과 개는 일은 두 사람이 나눠요.",
-                "de": "다 마르면 heißt, dass die Wäsche erst trocken sein muss. Abnehmen und Zusammenlegen sind auf die beiden verteilt.",
-                "en": "다 마르면 means once the laundry is dry. Taking it down and folding it are two separate jobs."
+                "ko": "세탁기가 아직 돌아가고 있어요. 빨래가 다 되면 아린이 널고, 저녁에는 마리아가 쓰레기를 버려요.",
+                "de": "Die Maschine läuft noch. Arin hängt die Wäsche nach dem Waschen auf. Maria bringt abends den Müll raus.",
+                "en": "The machine is still running. Arin hangs the laundry out after the wash. Maria takes out the rubbish in the evening."
               }
             },
             "production": {
               "status": "manuscript",
               "skill": "writing",
               "prompt": {
-                "ko": "아린이 되어 마리아에게 메모를 남기세요. 오후에 빨래를 어디에 두었는지 알리고, 집안일 한 가지를 부탁하세요.",
-                "de": "Schreib als Arin eine Nachricht an Maria. Sag, wo du die Wäsche am Nachmittag hingelegt hast, und bitte Maria, eine andere Aufgabe im Haushalt zu übernehmen.",
-                "en": "Write Maria a note as Arin. Say where you left the laundry that afternoon and ask her to do one household job."
+                "ko": "아린이 되어 마리아에게 메모를 남기세요. 오후에 빨래를 어디에 널었는지 알리고, 집안일 한 가지를 부탁하세요.",
+                "de": "Schreib als Arin eine Nachricht an Maria. Sag, wo du die Wäsche am Nachmittag aufgehängt hast, und bitte Maria um eine andere Aufgabe im Haushalt.",
+                "en": "Write Maria a note as Arin. Say where you hung the laundry that afternoon and ask her to do one other household job."
               },
-              "sampleAnswerKo": "마리아, 빨래는 소파에 올려 뒀어. 저녁에 쓰레기도 좀 버려 줄래?",
+              "sampleAnswerKo": "마리아, 빨래는 마당에 널어 뒀어. 저녁에 화분에 물 좀 줄래?",
               "feedback": {
                 "ko": "한 일은 ‘-어 뒀어’나 ‘-어 놨어’로 장소와 함께 알려 줘요. 새로 부탁하는 일은 상대가 알아듣게 따로 말해요.",
                 "de": "Nenne den Ort und beschreibe mit -어 뒀어 oder -어 놨어, was du erledigt hast. Formuliere die neue Bitte separat.",
@@ -4462,6 +4659,10 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[여행] · 기능[서술하기, 추측하기] · 텍스트[여행 이야기]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "저도 뉴욕에 가 본 적이 있어요. / 사람이 많아서 그런지 좀 피곤했어요. / 일찍 갔더니 줄이 없었어요. / 비행기를 타자마자 잠이 들었어요."
             },
@@ -4471,7 +4672,7 @@
             },
             {
               "labelKo": "확장 어휘",
-              "textKo": "배낭여행"
+              "textKo": "배낭여행, 유적"
             },
             {
               "labelKo": "문법",
@@ -4496,19 +4697,19 @@
             "vocab_a1_0603",
             "vocab_a2_0062"
           ],
-          "missionSourceKo": "현우: 여행 첫날에는 시장 입구에서 한참 기다렸어요. 이튿날엔 아침 일찍 갔더니 기다리지 않고 들어갔어요. 날씨가 흐려서 그런지 관광객도 별로 없었어요.",
+          "missionSourceKo": "현우: 여행 첫날에는 시장 입구에서 한참 기다렸어요. 다음 날엔 아침 일찍 갔더니 기다리지 않고 들어갔어요. 날씨가 흐려서 그런지 관광객도 별로 없었어요.",
           "missionChecks": {
             "comprehension": {
               "status": "manuscript",
               "skill": "listening",
               "prompt": {
-                "ko": "대본을 가리고 들으세요. 현우가 둘째 날에 직접 본 건 뭐예요? 관광객이 적었던 이유로 무엇을 짐작해요?",
+                "ko": "대본을 가리고 들으세요. 둘째 날에 현우가 직접 본 건 뭐예요? 관광객이 적은 이유로 무엇을 떠올려요?",
                 "de": "Decke den Text ab und hör zu. Was hat Hyeonu am zweiten Tag selbst erlebt? Welche Erklärung vermutet er für die wenigen Besucher?",
                 "en": "Cover the transcript and listen. What did Hyeonu experience on the second day? What might explain the small number of visitors, in his view?"
               },
-              "sampleAnswerKo": "일찍 가서 바로 들어갔고 관광객도 별로 없었어요. 날씨가 흐려서 사람이 적었나 봐요.",
+              "sampleAnswerKo": "일찍 가서 바로 들어갔어요. 날씨가 흐려서 그런지 관광객도 별로 없었어요.",
               "feedback": {
-                "ko": "줄을 서지 않은 것과 관광객이 적었던 것은 경험이에요. 날씨가 원인인지는 현우도 몰라요.",
+                "ko": "현우는 기다리지 않고 들어갔고 관광객도 별로 못 봤어요. 사람이 적은 이유는 짐작한 거예요.",
                 "de": "Dass er gleich hineinkam und wenige Besucher sah, hat er selbst erlebt. Das Wetter ist seine Vermutung.",
                 "en": "He got in right away and saw few visitors. The weather is his guess about why."
               }
@@ -4517,7 +4718,7 @@
               "status": "manuscript",
               "skill": "speaking",
               "prompt": {
-                "ko": "여행에서 예상과 달랐던 일을 이야기하세요. 무엇을 했더니 어떤 결과가 나왔나요? 그 이유도 짐작해 보세요.",
+                "ko": "여행에서 놀란 일을 이야기하세요. 무엇을 했더니 어떤 결과가 나왔나요? 그 이유도 짐작해 보세요.",
                 "de": "Erzähl von einer Überraschung auf einer Reise. Was hast du gemacht, was ist daraufhin passiert und woran könnte das gelegen haben?",
                 "en": "Describe a surprise on a trip. What did you do, what happened, and what do you think might explain it?"
               },
@@ -4535,8 +4736,7 @@
           "titleKo": "온라인 쇼핑 교환·반품",
           "missionKo": "온라인으로 산 물건의 교환·반품을 요청하고 조건을 협의한다.",
           "canDoIds": [
-            "L05.cd6",
-            "L05.cd8"
+            "L05.cd6"
           ],
           "grammarKeys": [
             "G3:-느라고",
@@ -4557,8 +4757,12 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[쇼핑] · 기능[요청하기, 확인하기, 허락 구하기] · 텍스트[교환·반품 안내, 이메일]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "사이즈가 작아서 교환하려고요. / 상자를 버렸어도 반품돼요? / 이미 입었으면 안 돼요?(수용) / 안내받은 대로 사진을 보내 드릴게요. / 이사 준비를 하느라고 반품 기간을 놓쳤어요."
+              "textKo": "사이즈가 작아서 교환하려고요. / 상자를 버렸어도 반품돼요? / 이미 입었으면 안 돼요?(수용) / 약속대로 사진을 보내 드릴게요. / 이사 준비를 하느라고 반품 기간을 놓쳤어요."
             },
             {
               "labelKo": "핵심 어휘",
@@ -4637,8 +4841,6 @@
           "taskIds": [
             "KP09:listening:02",
             "KP09:speaking:02",
-            "KP10:listening:01",
-            "KP10:reading:01",
             "KP10:reading:02",
             "KP10:writing:01",
             "KP10:writing:02",
@@ -4651,16 +4853,20 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[여가와 오락(스포츠)] · 기능[바람·희망·기대 표현하기, 심정 표현하기, 만족/불만족 표현하기] · 텍스트[신청서, 소감문]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "10킬로미터 마라톤에 참가 신청을 했어요. / 이번에는 끝까지 완주할 수 있었으면 좋겠어요. / 힘들기는 했지만 정말 뿌듯했어요. / 건강해지기 위해 매일 30분씩 뛰어요."
+              "textKo": "10킬로미터 마라톤에 참가 신청을 했어요. / 이번에는 끝까지 달릴 수 있었으면 좋겠어요. / 힘들기는 했지만 끝까지 달려서 정말 기뻤어요. / 건강해지기 위해 매일 30분씩 뛰어요."
             },
             {
               "labelKo": "핵심 어휘",
-              "textKo": "대회, 참가, 신청, 신청서, 상, 타다, 소감, 떨리다, 긴장하다, 발표, 결과, 기대하다"
+              "textKo": "대회, 참가, 신청, 신청서, 상, 받다, 소감, 떨리다, 긴장하다, 발표, 결과, 기대하다"
             },
             {
               "labelKo": "확장 어휘",
-              "textKo": "심사, 수상, 예선"
+              "textKo": "심사, 예선"
             },
             {
               "labelKo": "문법",
@@ -4673,19 +4879,18 @@
           ],
           "adaptSceneTaskIds": [
             "KP09:speaking:02",
-            "KP10:reading:01",
             "KP10:reading:02",
             "KP10:writing:01",
             "KP10:writing:02",
             "KP10:speaking:01"
           ],
           "w1HeadwordCandidateIds": [
-            "vocab_a1_0450",
+            "vocab_a1_0108",
             "vocab_a2_0120",
             "vocab_b1_0021",
             "vocab_b1_0103"
           ],
-          "missionSourceKo": "걷기 챌린지 참가 신청서 · 이름: 마리아 / 목표: 일주일 동안 매일 걷기\n참가 후 한마디 · 비 오는 날 나가기 싫기는 했어요. 그래도 일주일 내내 걸어서 뿌듯해요. 다음번에는 동생도 같이 걸었으면 좋겠어요.",
+          "missionSourceKo": "걷기 챌린지 참가 신청서 · 이름: 마리아 / 목표: 일주일 동안 매일 걷기\n참가 후 한마디 · 비 오는 날 나가기 싫기는 했어요. 그래도 일주일 내내 걸어서 기뻐요. 다음번에는 동생도 같이 걸었으면 좋겠어요.",
           "missionChecks": {
             "comprehension": {
               "status": "manuscript",
@@ -4706,7 +4911,7 @@
               "status": "manuscript",
               "skill": "writing",
               "prompt": {
-                "ko": "짧은 챌린지 신청서의 목표 칸을 채워 보세요. 챌린지가 끝났다고 생각하고 힘들었던 점, 소감, 다음번 바람도 덧붙이세요.",
+                "ko": "짧은 챌린지 신청서의 목표 칸을 채워 보세요. 이제 챌린지가 끝났어요. 힘든 점과 소감, 다음번 바람을 덧붙이세요.",
                 "de": "Trag ein Ziel für eine kurze Challenge ein. Stell dir dann vor, sie ist vorbei. Schreib, was schwer war, wie es dir damit ging und was du dir fürs nächste Mal wünschst.",
                 "en": "Fill in a goal for a short challenge. Imagine it’s over and add what was hard, how you felt, and one wish for next time."
               },
@@ -4755,7 +4960,7 @@
               "de": "Antworte der Reihe nach auf beide Äußerungen. Erkläre den Umtauschgrund und die gewünschte Größe, kläre die Bedingung und nenne dann den Tag der Lieferung.",
               "en": "Respond to each of the employee’s two turns. Explain the reason and the size you want, check the exchange condition, then say when the shoes arrived."
             },
-            "sampleAnswerKo": "첫 답: 온라인으로 산 운동화가 작아서 한 치수 큰 걸로 바꾸려고요. 집 안에서만 신어 봤는데 교환할 수 있을까요?\n두 번째 답: 어제 받았어요.",
+            "sampleAnswerKo": "첫 답: 인터넷으로 산 운동화가 작아서 한 치수 큰 걸로 바꾸려고요. 집 안에서만 신어 봤는데 교환할 수 있을까요?\n두 번째 답: 어제 받았어요.",
             "criteriaKo": [
               "사이즈가 작아 한 치수 큰 운동화를 원한다고 말한다.",
               "실외에서 신지 않았다는 조건을 밝혀 교환 가능성을 정중하게 확인한다.",
@@ -4776,7 +4981,7 @@
               "de": "Füll nach der Ankündigung die drei Felder im Anmeldeformular aus. Übernimm die passende Zeit und wähle selbst ein Fotomotiv.",
               "en": "Use the notice to fill out the three fields in the registration form. Match the event time and choose a scene you’d like to photograph."
             },
-            "sampleAnswerKo": "이름: 아린\n참가 시간: 토요일 오전 9시부터 10시까지\n찍고 싶은 모습: 아침에 가게 문을 여는 상인들",
+            "sampleAnswerKo": "이름: 아린\n참가 시간: 토요일 오전 9시부터 10시까지\n찍고 싶은 모습: 아침에 가게 문을 여는 사람들",
             "criteriaKo": [
               "이름, 참가 시간, 찍고 싶은 대상을 모두 적는다.",
               "참가 시간은 토요일 오전 아홉 시부터 한 시간에 맞춘다.",
@@ -4797,7 +5002,7 @@
               "de": "Stell dir vor, der Fotospaziergang ist vorbei. Schreib einen kurzen Beitrag über dein Motiv, einen schwierigen oder schönen Moment, dein Gefühl dabei und einen Wunsch fürs nächste Treffen.",
               "en": "Imagine the photo walk has finished. Write a short post about your subject, a difficult or enjoyable moment, how you felt and a wish for the next gathering."
             },
-            "sampleAnswerKo": "가게 앞에서 꽃에 물을 주는 모습을 찍었어요. 처음엔 사진을 부탁하기가 어렵기는 했지만 웃으며 괜찮다고 해 주셔서 마음이 놓였어요. 다음에는 서로 찍은 사진을 보면서 이야기할 시간이 있었으면 좋겠어요.",
+            "sampleAnswerKo": "가게 앞에서 꽃에 물을 주는 모습을 찍었어요. 처음엔 사진을 부탁하기가 어려웠어요. 그래도 가게 주인이 웃으며 “그럼요!” 하셔서 마음이 놓였어요. 다음에는 서로 찍은 사진을 보면서 이야기할 시간이 있었으면 좋겠어요.",
             "criteriaKo": [
               "실제로 참가한 시점에서 촬영 대상과 한 장면을 과거형으로 돌아본다.",
               "장면에 연결되는 소감을 말한다.",
@@ -4817,6 +5022,7 @@
       "cumulativeReviews": []
     },
     {
+      "placementCriterionKo": "절차·증상·들은 말을 순서대로 전하고, 상대의 고민을 듣고 조언한다.",
       "id": "L06",
       "display": "3-2",
       "cefrLabel": "B1",
@@ -4831,7 +5037,7 @@
         },
         {
           "id": "L06.cd3",
-          "ko": "문화 차이로 겪은 일을 이야기할 수 있다(마다, -을 뻔하다는 수용만)."
+          "ko": "문화 차이로 겪은 일을 말하고 그 모임에서 관찰한 행동을 바탕으로 이유를 짐작할 수 있다(-나 보다)."
         },
         {
           "id": "L06.cd4",
@@ -4843,7 +5049,7 @@
         },
         {
           "id": "L06.cd6",
-          "ko": "경제생활 정보를 경험 근거와 함께 전할 수 있다(-는 편이다, -더라고요)."
+          "ko": "자기 소비 습관을 설명하고 두 방법의 장단점을 비교할 수 있다(-는 편이다, -는 반면)."
         },
         {
           "id": "L06.cd7",
@@ -4881,6 +5087,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[대인 관계·교육(진로)] · 기능[조언하기, 걱정 표현하기, 고민 표현하기] · 텍스트[상담 대화]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "내 꿈이 한국어 선생님인데 가능할지 모르겠어. / 요즘 잠을 잘 못 자거든. / 일단 경험을 쌓아 보는 게 어때?"
@@ -4926,9 +5136,9 @@
                 "de": "Decke den Text ab und hör zu. Was macht Sophie Sorgen? Auf welche Erfahrung stützt Arin ihren Vorschlag, klein anzufangen?",
                 "en": "Cover the transcript and listen. What worries Sophie? What experience does Arin draw on when suggesting she start small?"
               },
-              "sampleAnswerKo": "한국어로 수업 내내 설명할 수 있을지 걱정해요. 아린에게 그림 그리는 법을 잘 설명한 적이 있어요.",
+              "sampleAnswerKo": "한국어로 계속 설명하는 게 걱정이에요. 그래도 아린에게 그림 그리는 법을 잘 설명한 적이 있어요.",
               "feedback": {
-                "ko": "걱정은 그림 실력보다 한국어로 오래 설명하는 데 있어요. 아린은 자기가 전에 들었던 설명을 떠올려요.",
+                "ko": "소피는 한국어로 오래 설명하는 게 걱정이에요. 아린은 전에 소피가 그림 그리는 법을 설명해 준 일을 떠올려요.",
                 "de": "Die Sorge betrifft das Erklären auf Koreanisch während des gesamten Unterrichts. Arin erinnert sich daran, wie Sophie ihr das Zeichnen erklärt hat.",
                 "en": "The concern is explaining in Korean for an entire lesson. Arin remembers Sophie explaining how to draw to her."
               }
@@ -4982,6 +5192,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[식음료(음식)] · 기능[설명하기, 지시하기] · 텍스트[조리법, 영상 자막]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "면을 살짝 볶고 나서 소스를 넣어. / 마트에서 재료를 사다가 집에서 만들었어요. / 타지 않도록 불을 약하게 해요. / 영상대로 했는데 결국 태우고 말았어요."
@@ -5080,8 +5294,12 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[대인 관계·사회] · 기능[추측하기, 놀람 표현하기] · 텍스트[에세이, 대화]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "한국 사람들은 나이를 자주 물어보나 봐요. / 아, 그래서 그렇구나. / 제가 실수할 뻔했네요.(-을 뻔하다는 4급이라 수용만)"
+              "textKo": "여기서는 어르신을 위해 문 옆 자리를 비워 두나 봐요. / 아, 그래서 먼저 앉지 않고 기다리는구나."
             },
             {
               "labelKo": "핵심 어휘",
@@ -5101,7 +5319,7 @@
             },
             {
               "labelKo": "특수",
-              "textKo": "-을 뻔하다는 4급이라 수용만."
+              "textKo": "«제가 실수할 뻔했네요.»를 들으면 실수할 상황이었지만 실제로는 피했다는 뜻을 알아본다. 직접 말하는 것은 4-1 U05에서 연습한다."
             },
             {
               "labelKo": "발음",
@@ -5118,7 +5336,7 @@
             "vocab_a2_0047",
             "vocab_a1_0011"
           ],
-          "missionSourceKo": "아린의 식사 모임 기록\n빈자리가 보여서 먼저 앉으려는데 옆 사람이 잠깐만 기다리라고 했다. 나중에 보니 어르신이 편하게 드나들 만한 자리는 거기뿐이었다. ‘아, 이 모임에서는 그 자리를 비워 두는구나’ 싶었다.",
+          "missionSourceKo": "아린의 식사 모임 기록\n한 자리가 비어 있어서 앉으려고 했다. 옆 사람이 잠깐 기다려 달라고 했다. 나중에 보니 어르신이 다른 사람 뒤로 돌아가지 않고 앉을 수 있는 자리는 거기뿐이었다. 아, 이 모임에서는 그 자리를 비워 두는구나!",
           "missionChecks": {
             "comprehension": {
               "status": "manuscript",
@@ -5128,7 +5346,7 @@
                 "de": "Wie erklärt sich Arin die Bitte zu warten? Was hat sie beobachtet?",
                 "en": "How does Arin interpret the request to wait? What did she notice?"
               },
-              "sampleAnswerKo": "어르신을 위해 자리를 비워 두나 봐요. 편하게 드나들 수 있는 자리가 거기뿐이었거든요.",
+              "sampleAnswerKo": "나이 많은 분을 위해 자리를 비워 두나 봐요. 다른 사람 뒤로 돌아가지 않고 앉을 수 있는 자리가 거기뿐이었거든요.",
               "feedback": {
                 "ko": "관찰한 건 자리의 위치예요. 자리를 비운 이유는 아린이 그 모임에서 한 해석이에요.",
                 "de": "Beobachtet hat Arin die Lage des Platzes. Den Grund für das Freihalten erschließt sie aus der Situation bei diesem Treffen.",
@@ -5143,7 +5361,7 @@
                 "de": "Bei einem für Sophie neuen Treffen fotografieren alle vor dem Essen gemeinsam die Speisen. Erzähl aus ihrer Sicht, was du zunächst erwartet hast und wie du die Situation später deutest.",
                 "en": "At a gathering Sophie is new to, everyone takes photos of the food together before eating. Speak as Sophie. What did you expect, and how did you interpret it afterward?"
               },
-              "sampleAnswerKo": "음식이 나오면 바로 먹는 줄 알았어요. 다들 사진을 찍는 걸 보니까 이 모임은 사진부터 남기나 봐요.",
+              "sampleAnswerKo": "음식이 나오면 바로 먹을 거라고 생각했어요. 그런데 다들 사진을 찍었어요. 이 모임에서는 사진부터 남기나 봐요.",
               "feedback": {
                 "ko": "처음 예상과 나중에 본 행동을 구별해요. ‘이 모임에서는’이나 ‘-나 봐요’로 해석의 범위를 보여 줘요.",
                 "de": "Unterscheide deine erste Erwartung vom beobachteten Verhalten. 이 모임에서는 oder -나 봐요 zeigt, wie weit deine Deutung reicht.",
@@ -5157,8 +5375,7 @@
           "titleKo": "콘서트·팝업 소식 전하기",
           "missionKo": "콘서트·팝업 스토어 소식을 들은 대로 다른 사람에게 전한다.",
           "canDoIds": [
-            "L06.cd4",
-            "L06.cd8"
+            "L06.cd4"
           ],
           "grammarKeys": [
             "G3:-는다거나1",
@@ -5200,6 +5417,10 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[여가와 오락(영화·공연)] · 기능[보고하기(전달), 권유하기] · 텍스트[안내문, 대화]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "그 가수가 다음 달에 서울에서 공연한다고 해요. / 친구가 같이 팝업 스토어에 가자고 했어요. / 표가 금방 매진될 테니까 미리 예매하세요. / 사람이 많을 텐데 괜찮겠어요?"
             },
@@ -5221,7 +5442,7 @@
             },
             {
               "labelKo": "특수",
-              "textKo": "간접 인용은 평서(-는다고)와 청유(-자고)를 먼저, 의문(-냐고)과 명령(-라고)은 U07에서."
+              "textKo": "소식은 «표가 있다고 해요», 제안은 «같이 가자고 했어요»처럼 인용한다. 의문·명령 인용은 U07, 축약형 «있대요»의 산출은 4-2 U03에서 다룬다."
             },
             {
               "labelKo": "발음",
@@ -5236,7 +5457,7 @@
             "vocab_b1_0113",
             "vocab_b1_0107"
           ],
-          "missionSourceKo": "현우: 공연장에 전화해 봤어요. 토요일 저녁 표는 매진됐대요. 일요일 낮 표는 아직 있대요.\n마리아: 그러면 일요일에 같이 가요. 제가 오늘 저녁에 예매할게요.",
+          "missionSourceKo": "현우: 공연장에 전화해 봤어요. 직원이 토요일 저녁 표는 다 팔렸다고 했어요. 일요일 낮 표는 아직 있다고 해요.\n마리아: 그러면 일요일에 같이 가요. 제가 오늘 저녁에 예매할게요.",
           "missionChecks": {
             "comprehension": {
               "status": "manuscript",
@@ -5246,7 +5467,7 @@
                 "de": "Decke den Text ab und hör zu. Welche Auskunft kam vom Veranstaltungsort? Was hat Maria angeboten zu übernehmen?",
                 "en": "Cover the transcript and listen. What did the venue say, and what did Maria offer to do?"
               },
-              "sampleAnswerKo": "토요일 저녁 표는 다 팔렸고 일요일 낮 표는 남았대요. 마리아가 오늘 저녁에 예매하겠다고 했어요.",
+              "sampleAnswerKo": "직원이 토요일 저녁 표는 다 팔렸다고 했어요. 일요일 낮 표는 아직 있어요. 마리아가 오늘 저녁에 예매하겠다고 했어요.",
               "feedback": {
                 "ko": "표가 남았다는 소식과 예매하겠다는 약속을 구별해요. 아직 표를 샀다는 말은 없어요.",
                 "de": "Unterscheide die Auskunft über verfügbare Karten von Marias Ankündigung. Gebucht hat sie laut Gespräch noch nicht.",
@@ -5257,15 +5478,15 @@
               "status": "manuscript",
               "skill": "writing",
               "prompt": {
-                "ko": "대화를 못 들은 소피에게 메시지를 쓰세요. 공연장에서 알려 준 내용과 마리아의 제안, 예매 계획을 들은 대로 전하세요.",
+                "ko": "대화를 못 들은 소피에게 메시지를 쓰세요. 공연장에서 알려 준 내용과 마리아의 제안, 예매 계획을 전하세요.",
                 "de": "Sophie hat das Gespräch verpasst. Schreib ihr, was der Veranstaltungsort mitgeteilt hat, was Maria vorgeschlagen hat und wann sie buchen will.",
                 "en": "Sophie missed the conversation. Text her the information from the venue, Maria’s suggestion and her booking plan."
               },
-              "sampleAnswerKo": "현우 씨가 공연장에 전화했는데 토요일 저녁은 매진이고 일요일 낮은 표가 있대요. 마리아 씨가 일요일에 같이 가자고 했어요. 오늘 저녁에 예매하겠대요.",
+              "sampleAnswerKo": "현우 씨가 공연장에 전화해 봤어요. 직원이 토요일 저녁 표는 다 팔렸다고 했어요. 일요일 낮 표는 아직 있다고 해요. 마리아 씨는 일요일에 같이 가자고 했어요. 오늘 저녁에 예매하겠다고 했어요.",
               "feedback": {
-                "ko": "표 소식의 출처와 ‘같이 가자’고 한 사람을 밝혀요. ‘예매하겠대요’는 앞으로 할 일이라는 뜻이에요.",
-                "de": "Mach deutlich, woher die Auskunft stammt und wer den gemeinsamen Besuch vorschlägt. 예매하겠대요 bezeichnet die angekündigte Buchung.",
-                "en": "Identify the source of the ticket information and who suggested going together. 예매하겠대요 reports a future booking."
+                "ko": "직원의 안내는 ‘표가 있다고 했어요’, 마리아의 제안은 ‘같이 가자고 했어요’처럼 전해요. 예매는 오늘 저녁에 할 일이에요.",
+                "de": "Gib die Auskunft etwa mit 표가 있다고 했어요 wieder, den Vorschlag mit 같이 가자고 했어요. Maria will erst heute Abend buchen.",
+                "en": "Report the staff member’s information with a form like 표가 있다고 했어요 and Maria’s suggestion with 같이 가자고 했어요. She plans to book this evening."
               }
             }
           }
@@ -5289,6 +5510,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[건강(질병·치료)] · 기능[설명하기, 묘사하기] · 텍스트[진료 대화]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "무거운 짐을 들다가 손목을 다쳤어요. / 걷기 힘들 정도로 아파요. / 얼굴이 좀 부어 보여요."
@@ -5319,7 +5544,7 @@
             "vocab_a1_0241",
             "vocab_b1_0153"
           ],
-          "missionSourceKo": "마리아: 어제 계단을 내려가다가 마지막 계단에서 발을 잘못 디뎠어요. 그때는 걸을 수 있었는데 오늘 아침에는 오른쪽 발목이 부었어요. 걸을 때마다 아파요.",
+          "missionSourceKo": "마리아: 어제 계단을 내려가다가 마지막 계단에서 미끄러졌어요. 그때는 걸을 수 있었는데 오늘 아침에는 오른쪽 발목이 부었어요. 걸을 때마다 아파요.",
           "missionChecks": {
             "comprehension": {
               "status": "manuscript",
@@ -5329,24 +5554,24 @@
                 "de": "Decke den Text ab und hör zu. Wo und wie hat sich Maria verletzt, und welche Beschwerden hat sie heute Morgen?",
                 "en": "Cover the transcript and listen. Where and how did Maria get hurt, and what symptoms does she have this morning?"
               },
-              "sampleAnswerKo": "계단을 내려가다가 발을 잘못 디뎠어요. 오른쪽 발목이 부었고 걸을 때 아파요.",
+              "sampleAnswerKo": "계단을 내려가다가 미끄러졌어요. 오른쪽 발목이 부었고 걸을 때 아파요.",
               "feedback": {
-                "ko": "계단에서 발을 잘못 디딘 건 어제예요. 지금 느끼는 건 오른쪽 발목의 통증과 부기예요.",
-                "de": "Der Fehltritt auf der Treppe war gestern. Heute sind Schmerzen beim Gehen und die Schwellung am rechten Knöchel wichtig.",
-                "en": "The misstep on the stairs was yesterday. Today the right ankle is swollen and hurts when she walks."
+                "ko": "계단에서 미끄러진 건 어제예요. 오늘은 오른쪽 발목이 붓고 걸을 때 아파요.",
+                "de": "Maria ist gestern auf der Treppe ausgerutscht. Heute ist ihr rechter Knöchel geschwollen und tut beim Gehen weh.",
+                "en": "Maria slipped on the stairs yesterday. Today her right ankle is swollen and hurts when she walks."
               }
             },
             "production": {
               "status": "manuscript",
               "skill": "speaking",
               "prompt": {
-                "ko": "진료실에서 어제 상자를 옮기다가 왼쪽 손목을 다친 경위를 말하세요. 지금 어떤 동작을 할 때 아픈지도 설명하세요.",
+                "ko": "진료실에서 어제 상자를 옮길 때 왼쪽 손목을 다친 일을 설명하세요. 지금은 어떤 동작을 할 때 아파요?",
                 "de": "Erkläre in der Arztpraxis, wie du dir gestern beim Tragen einer Kiste das linke Handgelenk verletzt hast. Bei welcher Bewegung tut es jetzt weh?",
                 "en": "At a medical appointment, explain how you hurt your left wrist while moving a box yesterday. Describe a movement that hurts now."
               },
-              "sampleAnswerKo": "어제 상자를 옮기다가 왼쪽 손목을 문에 부딪쳤어요. 지금은 컵을 들 때마다 손목이 아파요.",
+              "sampleAnswerKo": "어제 상자를 옮기다가 넘어져서 왼쪽 손목을 다쳤어요. 지금은 컵을 들 때마다 손목이 아파요.",
               "feedback": {
-                "ko": "‘-다가’로 다친 상황을 연결하고, 어느 쪽이 어떤 동작에서 아픈지 말해요. 부딪친 경위와 동작은 다르게 설정해도 돼요.",
+                "ko": "‘-다가’로 다친 상황을 연결하고, 어느 쪽이 어떤 동작에서 아픈지 말해요. 다친 과정과 지금 아픈 동작은 다르게 설정해도 돼요.",
                 "de": "Verbinde mit -다가 die Tätigkeit und den Unfall. Nenne die Seite und eine schmerzhafte Bewegung. Der genaue Hergang und die Bewegung können variieren.",
                 "en": "Use -다가 to connect the activity to the injury. Name the side and a painful movement. The precise mishap and movement can vary."
               }
@@ -5381,6 +5606,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[사회(경제)·쇼핑] · 기능[비교하기, 보고하기] · 텍스트[정보 글]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "저는 돈을 아껴 쓰는 편이에요. / 카드는 편리한 반면 돈을 많이 쓰게 돼요. / 가계부를 쓴 결과 생활비가 줄었어요."
@@ -5424,11 +5653,11 @@
               "status": "manuscript",
               "skill": "reading",
               "prompt": {
-                "ko": "크리스티안이 장보기 전에 바꾼 행동은 무엇인가요? 생활비 메모에서 확인할 수 있는 이점과 불편한 점을 하나씩 찾으세요.",
+                "ko": "크리스티안은 장보기 전에 뭘 다르게 했나요? 생활비 메모를 읽고 그 방법의 좋은 점과 불편한 점을 하나씩 찾으세요.",
                 "de": "Was macht Christian vor dem Einkauf jetzt anders? Nenne je einen Vor- und Nachteil aus seinen Notizen.",
                 "en": "What did Christian change before shopping? Give one benefit and one drawback from his notes."
               },
-              "sampleAnswerKo": "냉장고를 보고 살 것을 적었어요. 식비가 4만 원 줄어든 반면 장보기 준비에 시간이 더 걸렸어요.",
+              "sampleAnswerKo": "냉장고를 보고 살 것을 적었어요. 식비는 4만 원 줄었지만 장보기 준비에는 시간이 더 걸렸어요.",
               "feedback": {
                 "ko": "지난달 28만 원과 이번 달 24만 원을 비교하면 4만 원 차이예요. 시간이 더 든 건 장보기 전 준비예요.",
                 "de": "Von 280.000 auf 240.000 Won sind es 40.000 Won weniger. Mehr Zeit kostete die Vorbereitung vor dem Einkauf.",
@@ -5443,7 +5672,7 @@
                 "de": "Stell die Sparidee im Forum der Gruppe vor. Beschreibe anhand von Christians Monatsbilanz einen Vorteil und einen Nachteil.",
                 "en": "Introduce this saving tip in the group forum. Use Christian’s monthly figures to describe a benefit and a drawback."
               },
-              "sampleAnswerKo": "장을 보기 전에 냉장고를 확인하고 목록을 써 보세요. 크리스티안 씨는 이렇게 한 달 동안 식비를 지난달보다 4만 원 덜 썼대요. 돈을 아낀 반면 준비 시간은 좀 더 걸렸대요.",
+              "sampleAnswerKo": "장을 보기 전에 냉장고를 보고 살 것만 적어 보세요. 크리스티안 씨는 지난달보다 식비를 4만 원 덜 썼다고 해요. 돈을 아낀 반면 준비에는 시간이 좀 더 걸렸다고 해요.",
               "feedback": {
                 "ko": "무엇을 했는지 설명하고 두 달의 식비 차이와 준비 시간을 짚어요. 한 사람의 기록이므로 누구나 같은 금액을 아낀다고 약속하지 않아요.",
                 "de": "Nenne das Vorgehen, den Ausgabenunterschied und die zusätzliche Vorbereitungszeit. Christians Zahlen sind ein Erfahrungswert für eine Person.",
@@ -5482,6 +5711,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[대인 관계] · 기능[충고하기, 조언하기, 위로 표현하기] · 텍스트[상담 대화, 고민 게시판]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "한국으로 여행을 한번 가 보지 그래요?(통째) / 힘들어도 포기하지 마세요. / 친구가 어디 사냐고 물었어요. / 선생님이 숙제를 내라고 하셨어요. / 이번에는 꼭 말해야겠어요."
@@ -5569,7 +5802,7 @@
               "de": "Schreib einen Videotext zum Mitkochen. Beschreibe die vier Szenen in der richtigen Reihenfolge und sag, wann und wie man die Hitze anpasst.",
               "en": "Write a video script viewers can cook along with. Cover the four scenes in order and say when and how to adjust the heat."
             },
-            "sampleAnswerKo": "먼저 양파를 잘게 썰어요. 팬에 기름을 두르고 양파를 볶아 주세요. 양파가 부드러워지면 불을 약하게 줄이고 두부와 간장 양념을 넣어요. 양념이 골고루 묻도록 살살 섞은 다음에 밥 위에 올려 주세요.",
+            "sampleAnswerKo": "먼저 양파를 잘게 썰어요. 팬에 기름을 두르고 양파를 볶아 주세요. 양파가 부드러워지면 불을 약하게 줄이고 두부와 간장 양념을 넣어요. 두부와 양념을 잘 섞은 다음에 밥 위에 올려 주세요.",
             "criteriaKo": [
               "양파 썰기, 기름에 볶기, 두부와 양념 넣고 섞기, 밥 위에 올리기를 순서대로 설명한다.",
               "양파가 부드러워졌을 때 약한 불로 조절한다.",
@@ -5612,7 +5845,7 @@
               "de": "Hör Sophies Sorge und schlage eine Möglichkeit vor. Reagiere dann auf das Terminproblem und biete eine Alternative an, die sie allein ausprobieren kann.",
               "en": "Hear Sophie out and suggest one way to practise. Then respond to the scheduling problem with an alternative she can try on her own."
             },
-            "sampleAnswerKo": "첫 답: 동생이 자면 큰 소리로 연습하긴 어렵겠다. 낮에 밖에서 나랑 한 번 연습해 보는 게 어때?\n두 번째 답: 그럼 낮에 산책할 때 혼자 짧게 녹음해 봐. 집에서는 이어폰으로 들으면서 고칠 부분만 적어도 되잖아.",
+            "sampleAnswerKo": "첫 답: 동생이 자면 큰 소리로 연습하긴 어렵겠다. 낮에 밖에서 나랑 한 번 연습해 보는 게 어때?\n두 번째 답: 그럼 낮에 산책할 때 혼자 짧게 녹음해 봐. 산책하고 나서 녹음을 다시 듣고 고칠 부분을 적어 봐.",
             "criteriaKo": [
               "집에서는 저녁에 소리 내기 어렵다는 사정을 받아들인다.",
               "첫 제안은 발표 연습에 실제로 도움이 된다.",
@@ -5627,22 +5860,22 @@
           {
             "id": "L06.G04",
             "skill": "speaking",
-            "sourceKo": "진료실 역할 카드 · 어제 오후 자전거에서 내리다가 오른쪽 무릎을 자전거에 부딪쳤다. 어제는 걸을 만했다. 오늘은 무릎이 조금 부었고 굽힐 때 아프다.\n의사: 언제 어떻게 다치셨어요? 어제와 비교해서 지금은 어떠세요?",
+            "sourceKo": "진료실 역할 카드 · 어제 오후 자전거에서 내리다가 넘어져서 오른쪽 무릎을 다쳤다. 어제는 걸을 수 있었다. 오늘은 무릎이 조금 부었고 계단을 내려갈 때 아프다.\n의사: 언제 어떻게 다치셨어요? 어제와 비교해서 지금은 어떠세요?",
             "prompt": {
               "ko": "진료실에서 환자가 되어 두 질문에 답하세요. 다친 경위와 부위를 설명하고, 어제와 오늘의 증상을 비교하세요.",
               "de": "Antworte in der Arztpraxis aus Sicht der verletzten Person. Erkläre den Hergang, nenne die Körperstelle und vergleiche die Beschwerden gestern und heute.",
               "en": "Answer the clinician in the patient’s role. Explain how you got hurt, identify the body part and compare yesterday’s symptoms with today’s."
             },
-            "sampleAnswerKo": "어제 오후에 자전거에서 내리다가 오른쪽 무릎을 자전거에 부딪쳤어요. 어제는 걸을 만했는데 오늘은 무릎이 조금 부었어요. 특히 무릎을 굽힐 때 아파요.",
+            "sampleAnswerKo": "어제 오후에 자전거에서 내리다가 넘어져서 오른쪽 무릎을 다쳤어요. 어제는 걸을 수 있었는데 오늘 아침에 보니 무릎이 조금 부었어요. 계단을 내려갈 때 특히 아파요.",
             "criteriaKo": [
-              "어제 오후 자전거에서 내리는 중 자전거에 오른쪽 무릎을 부딪친 과정을 말한다.",
-              "어제는 걸을 만했지만 오늘은 약간 붓고 굽힐 때 아프다는 변화가 드러난다.",
+              "어제 오후 자전거에서 내리는 중에 넘어져 오른쪽 무릎을 다쳤다고 설명한다.",
+              "어제는 걸을 수 있었고 오늘은 무릎이 조금 부어 계단을 내려갈 때 아프다는 변화가 드러난다.",
               "의사에게 자기 경험과 증상을 이해할 수 있는 말투로 설명한다."
             ],
             "feedback": {
-              "ko": "오른쪽 무릎, 부기, 굽힐 때의 통증을 짚어요. ‘내리다가’는 다친 시점을 활동과 연결해 줘요.",
-              "de": "Nenne das rechte Knie, die Schwellung und die Schmerzen beim Beugen. 내리다가 verbindet den Unfall mit dem Absteigen.",
-              "en": "Include the right knee, swelling and pain on bending. 내리다가 connects the injury to getting off the bike."
+              "ko": "어느 쪽 무릎이 부었는지, 언제 아픈지 말해요. ‘내리다가’는 다친 시점을 활동과 연결해 줘요.",
+              "de": "Sag, welches Knie geschwollen ist und bei welcher Bewegung es wehtut. Mit 내리다가 erklärst du, dass der Sturz beim Absteigen passiert ist.",
+              "en": "Say which knee is swollen and which movement hurts. 내리다가 shows that the fall happened as you got off the bike."
             }
           }
         ],
@@ -5653,13 +5886,14 @@
       "cumulativeReviews": []
     },
     {
+      "placementCriterionKo": "사람·사건·감정·습관을 원인과 결과로 엮어 단락 단위로 설명한다.",
       "id": "L07",
       "display": "4-1",
       "cefrLabel": "B2",
       "canDo": [
         {
           "id": "L07.cd1",
-          "ko": "사람의 성격과 특징을 겉모습과 근거로 설명할 수 있다(-아/어 보이다(복습), -기 때문에)."
+          "ko": "사람의 첫인상과 관찰한 행동을 구별해 성격을 설명할 수 있다(-아/어 보이다(복습), -기 때문에)."
         },
         {
           "id": "L07.cd2",
@@ -5671,11 +5905,11 @@
         },
         {
           "id": "L07.cd4",
-          "ko": "위인이나 과거 인물의 업적을 회상하며 감탄할 수 있다(-았던, -더라)."
+          "ko": "존경하는 인물이 이룬 일을 소개하고 그에 대해 직접 보고 느낀 점을 말할 수 있다(-더라, -더군)."
         },
         {
           "id": "L07.cd5",
-          "ko": "사건·사고의 원인과 결과를 책임 표현을 골라 설명할 수 있다(-는 바람에, -는 탓에, -었더라면)."
+          "ko": "사건·사고의 원인과 결과를 책임 표현을 골라 설명할 수 있다(-는 바람에, -는 탓에, -을 뻔하다)."
         },
         {
           "id": "L07.cd6",
@@ -5683,7 +5917,7 @@
         },
         {
           "id": "L07.cd7",
-          "ko": "들은 말을 축약 인용으로 전하고 평가할 수 있다(-대요, -을 만하다)."
+          "ko": "축약 인용을 듣고 정보의 출처를 구별하며, 들은 내용을 상대에게 확인할 수 있다(-는다면서요?)."
         },
         {
           "id": "L07.cd8",
@@ -5694,7 +5928,7 @@
         {
           "id": "L07.U01",
           "titleKo": "사람의 성격",
-          "missionKo": "사람의 성격과 특징을 겉모습과 근거로 설명한다.",
+          "missionKo": "첫인상을 말하고 관찰한 행동으로 성격 판단을 뒷받침한다.",
           "canDoIds": [
             "L07.cd1"
           ],
@@ -5717,8 +5951,12 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[개인 신상(성격)] · 기능[묘사하기, 설명하기] · 텍스트[인물 소개]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "현우 씨는 성격이 참 좋아 보여요. / 책임감이 강하기 때문에 팀장이 됐어요. / 그 사람은 늘 웃듯이 말해요."
+              "textKo": "처음엔 소피 씨가 조용해 보였어요. / 발표 전에 자기 메모를 건네는 걸 보고 다른 사람을 잘 살핀다는 생각이 들었어요. / 소피 씨가 늘 하듯이 저도 먼저 도움이 필요한지 물어봤어요."
             },
             {
               "labelKo": "핵심 어휘",
@@ -5786,7 +6024,8 @@
           "titleKo": "생활 예절",
           "missionKo": "예절을 지키는 이유와 관계에 대한 걱정을 말한다.",
           "canDoIds": [
-            "L07.cd2"
+            "L07.cd2",
+            "L07.cd8"
           ],
           "grammarKeys": [
             "G4:-다시피",
@@ -5812,12 +6051,16 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[대인 관계] · 기능[주의 주기, 걱정 표현하기, 명령하기] · 텍스트[칼럼]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "사이가 나빠질까 봐 참고 있어. / 다른 사람이 불편하지 않도록 조용히 해요. / 바쁘더라도 인사는 꼭 해야 돼요."
             },
             {
               "labelKo": "핵심 어휘",
-              "textKo": "예절, 예의, 사이, 관계, 배려하다, 존중하다, 참다, 불편하다, 실례, 흉보다, 신세, 사과하다, 오해"
+              "textKo": "예절, 예의, 사이, 관계, 배려하다, 존중하다, 참다, 불편하다, 실례, 흉보다, 허락, 사과하다, 오해"
             },
             {
               "labelKo": "확장 어휘",
@@ -5856,7 +6099,7 @@
                 "de": "Warum hat sich die Person auf dem Foto bei dem Treffen nicht geäußert? Was will Sophie künftig anders machen?",
                 "en": "Why did the friend in the photo stay silent at the gathering? What will Sophie do differently?"
               },
-              "sampleAnswerKo": "분위기를 깨뜨릴까 봐 말을 못 했대요. 소피는 사진을 올리기 전에 먼저 물어보기로 했어요.",
+              "sampleAnswerKo": "분위기를 깨뜨릴까 봐 말을 못 했다고 해요. 소피는 사진을 올리기 전에 먼저 물어보기로 했어요.",
               "feedback": {
                 "ko": "친구가 걱정한 건 모임 분위기예요. 소피의 약속에서는 사진을 올리는 일과 물어보는 일의 순서가 중요해요.",
                 "de": "Die Sorge galt der Stimmung beim Treffen. Bei Sophies Vorsatz zählt die Reihenfolge von Nachfragen und Veröffentlichen.",
@@ -5905,6 +6148,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[개인 신상·건강] · 기능[심정 표현하기, 희로애락 표현하기] · 텍스트[에세이]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "너무 긴장해 가지고 말이 안 나왔어요. / 생각 없이 걷다 보면 스트레스가 풀려요. / 연습할수록 자신감이 생겨요."
@@ -5994,16 +6241,20 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[사회·예술] · 기능[묘사하기, 칭찬하기] · 텍스트[인물 소개 글]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "직접 전시를 보니까 그 작가의 노력이 정말 대단하더라. / 그분은 평생 어려운 사람들을 도왔더군요. / 한글을 만든 세종은 백성을 위해 글자를 만든 왕이에요."
+              "textKo": "그 사진가는 시장에서 찍은 사진으로 상을 탔대요.(듣기) / 직접 전시를 보니까 작은 가게 하나도 빠짐없이 담았더군요. / 한글을 만든 세종은 백성을 위해 글자를 만든 왕이에요."
             },
             {
               "labelKo": "핵심 어휘",
-              "textKo": "역사, 인물, 업적, 위대하다, 용감하다, 훌륭하다, 왕, 발명하다, 존경하다, 남기다, 기념하다"
+              "textKo": "역사, 인물, 업적, 위대하다, 용감하다, 훌륭하다, 왕, 발명하다, 존경하다, 남기다, 기념하다, 타다"
             },
             {
               "labelKo": "확장 어휘",
-              "textKo": "전쟁, 백성, 장군"
+              "textKo": "전쟁, 백성, 장군, 궁, 전설"
             },
             {
               "labelKo": "문법",
@@ -6021,9 +6272,10 @@
           "w1HeadwordCandidateIds": [
             "vocab_b1_0211",
             "vocab_a2_0241",
-            "vocab_b2_0175"
+            "vocab_b2_0175",
+            "vocab_a1_0450"
           ],
-          "missionSourceKo": "크리스티안: 어제 사진전에 갔어요. 한 사진가가 사라지는 동네 가게들을 십 년 동안 찍었더군요. 처음에는 간판만 있는 줄 알았는데 사진 옆에 주인들의 이야기도 적혀 있었어요. 마지막 가게는 벌써 문을 닫았대요.",
+          "missionSourceKo": "크리스티안: 어제 사진전에 갔어요. 전시 안내를 읽어 보니 이 사진가는 십 년 동안 동네 가게들을 찍어서 사진 대회에서 상을 탔더군요. 처음에는 간판만 있는 줄 알았는데 사진 옆에 주인들의 이야기도 적혀 있었어요. 마지막 가게는 벌써 문을 닫았대요.",
           "missionChecks": {
             "comprehension": {
               "status": "manuscript",
@@ -6048,7 +6300,7 @@
                 "de": "Stell die Person hinter den Fotos so vor, als hättest du die Ausstellung besucht. Was hat sie dokumentiert, was ist dir aufgefallen und weshalb bewunderst du die Arbeit?",
                 "en": "Introduce the photographer as if you had been to the exhibition. What did they preserve, what did you notice and why do you admire the work?"
               },
-              "sampleAnswerKo": "이 사진가는 동네 가게들을 십 년 동안 기록했어요. 전시장에 가 보니 사진 옆에 주인들의 이야기도 있더군요. 가게가 사라진 뒤에도 그분들의 목소리를 만날 수 있게 한 점이 존경스러워요.",
+              "sampleAnswerKo": "이 사진가는 동네 가게들을 십 년 동안 찍었어요. 그 사진들로 대회에서 상도 탔다고 해요. 전시장에 가 보니 사진 옆에 주인들의 이야기도 있더군요. 가게가 사라진 뒤에도 그분들의 목소리를 만날 수 있게 한 점이 존경스러워요.",
               "feedback": {
                 "ko": "기록한 대상과 전시에서 본 점을 이어 소개해요. ‘-더군요’나 ‘-더라’로 관찰을 회상하고 그 의미를 자기 말로 설명해요.",
                 "de": "Verbinde das dokumentierte Thema mit einer Beobachtung in der Ausstellung. Erinnere dich etwa mit -더군요 oder -더라 daran und erkläre die Bedeutung in eigenen Worten.",
@@ -6076,6 +6328,8 @@
             "G4:-을 뻔하다"
           ],
           "taskIds": [
+            "KP10:listening:01",
+            "KP10:reading:01",
             "KP15:grammar:03",
             "KP15:grammar:04",
             "KP15:grammar:05",
@@ -6098,12 +6352,16 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[일상생활·사회(범죄·사고)] · 기능[설명하기, 보고하기] · 텍스트[사고 경위서]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "늦잠을 자는 바람에 회사에 지각했어요. / 공사 소음 탓에 잠을 못 잤어요. / 아이들이 떠드는 통에 집중을 못 했어요. / 조금만 일찍 나왔더라면 안 늦었을 거예요.(수용)"
+              "textKo": "늦잠을 자는 바람에 회사에 지각했어요. / 공사 소음 탓에 잠을 못 잤어요. / 안내판이 넘어지는 바람에 옆에 서 있던 사람이 안내판에 부딪칠 뻔했어요."
             },
             {
               "labelKo": "핵심 어휘",
-              "textKo": "사건, 사고, 원인, 결과, 지각하다, 늦잠, 소음, 공사, 실수, 책임, 피해, 다행히"
+              "textKo": "사건, 사고, 원인, 결과, 지각하다, 늦잠, 소음, 공사, 실수, 책임, 피해, 다행히, 부딪치다"
             },
             {
               "labelKo": "확장 어휘",
@@ -6119,12 +6377,15 @@
             },
             {
               "labelKo": "특수",
-              "textKo": "'-았더라면'은 336 목록 밖 통째 표현."
+              "textKo": "«조금만 일찍 나왔더라면 안 늦었을 거예요.»는 실제로 일어나지 않은 일을 가정하는 읽기 예다."
             },
             {
               "labelKo": "발음",
               "textKo": "원인절 뒤 휴지"
             }
+          ],
+          "adaptSceneTaskIds": [
+            "KP10:reading:01"
           ],
           "w1HeadwordCandidateIds": [
             "vocab_b2_0164",
@@ -6199,12 +6460,16 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[일상생활·건강] · 기능[서술하기, 후회 표현하기] · 텍스트[대화]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "야식을 먹었더니 습관이 돼 버렸어. / 운동을 시작하더니 살이 빠졌어요. / 너 요즘 계속 늦게 자잖아."
+              "textKo": "예전에는 빨래를 걷으면 의자에 그냥 쌓아 뒀어. / 이제는 걷는 김에 바로 개는 게 습관이 돼 버렸어. / 너 요즘 계속 늦게 자잖아."
             },
             {
               "labelKo": "핵심 어휘",
-              "textKo": "습관, 버릇, 야식, 늦잠, 고치다, 끊다, 살이 찌다, 살이 빠지다, 규칙적, 계속, 점점, 저절로"
+              "textKo": "습관, 버릇, 야식, 늦잠, 고치다, 끊다, 살이 찌다, 살이 빠지다, 규칙적, 계속, 점점, 저절로, 걷다, 개다"
             },
             {
               "labelKo": "확장 어휘",
@@ -6227,7 +6492,8 @@
             "vocab_b1_0016",
             "vocab_a1_0332",
             "vocab_b1_0222",
-            "vocab_a1_0768"
+            "vocab_a1_0768",
+            "vocab_a2_0056"
           ],
           "missionSourceKo": "아린: 처음엔 자기 전에 내일 쓸 알람만 맞췄어. 알람을 맞추는 김에 짧은 영상을 하나씩 봤더니 이젠 한 시간씩 봐. 요즘 자꾸 늦잠을 자서 후회돼.\n소피: 나는 휴대폰을 방 밖에 두고 따로 알람 시계를 써.",
           "missionChecks": {
@@ -6254,7 +6520,7 @@
                 "de": "Erzähl jemandem aus deinem Freundeskreis von einer Gewohnheit. Was war der ursprüngliche Anlass und wie hat die Wiederholung deinen Alltag verändert?",
                 "en": "Tell a friend about a habit you developed. Why did it start, and how has repeating it changed your day?"
               },
-              "sampleAnswerKo": "처음에는 퇴근하는 김에 한 정거장만 걸었어. 매일 걸었더니 이젠 비가 안 오면 저절로 걷게 돼. 전보다 집에 조금 늦게 도착하지만 기분이 좋아.",
+              "sampleAnswerKo": "전에는 빨래를 걷으면 의자에 쌓아 뒀어. 그러면 아침마다 양말을 찾느라 바빴어. 요즘은 빨래를 걷는 김에 바로 개서 넣어 둬. 이제 아침 준비가 훨씬 편해졌어.",
               "feedback": {
                 "ko": "처음 행동과 반복해서 굳어진 습관을 구별해요. 생활에서 실제로 달라진 점이 하나 있으면 돼요.",
                 "de": "Unterscheide den ersten Anlass von der späteren Gewohnheit und nenne eine konkrete Veränderung im Alltag.",
@@ -6266,10 +6532,9 @@
         {
           "id": "L07.U07",
           "titleKo": "소문과 리뷰",
-          "missionKo": "들은 소문과 온라인 리뷰를 축약 인용으로 전하고 평가한다.",
+          "missionKo": "후기와 소문에서 확인된 내용을 구별하고 상대에게 다시 묻는다.",
           "canDoIds": [
-            "L07.cd7",
-            "L07.cd8"
+            "L07.cd7"
           ],
           "grammarKeys": [
             "G4:-는지",
@@ -6296,16 +6561,20 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[여가와 오락·식음료] · 기능[보고하기(전달), 추측하기] · 텍스트[온라인 리뷰, 대화]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "그 빵집이 요즘 제일 유명한 가게래요. / 거기 웨이팅이 두 시간이라면서요? / 리뷰가 좋다니 한번 가 봐야겠어요. / 맛이 어떤지 직접 먹어 봐야 알걸요."
+              "textKo": "그 빵집은 주말이면 줄이 길대요.(듣기) / 토요일엔 한 시간 기다렸다면서요? / 소피 씨는 주말에 갔다고 했어요. 평일엔 얼마나 기다리는지 물어볼까요?"
             },
             {
               "labelKo": "핵심 어휘",
-              "textKo": "소문, 정보, 전하다, 들리다, 유적, 유명하다, 오래되다, 다행, 사실, 확인하다"
+              "textKo": "소문, 정보, 전하다, 들리다, 입장, 유명하다, 기다리다, 사실, 확인하다"
             },
             {
               "labelKo": "확장 어휘",
-              "textKo": "전설, 평판, 궁"
+              "textKo": "평판, 관람"
             },
             {
               "labelKo": "문법",
@@ -6313,11 +6582,11 @@
             },
             {
               "labelKo": "보충 예문",
-              "textKo": "-던데1: 그 식당 괜찮던데요. / -는 대로: 들은 대로 전할게요."
+              "textKo": "-던데1: 저번에 가 보니 줄이 길던데 평일에도 그래요? / -는 대로: 들은 대로 전할게요."
             },
             {
               "labelKo": "특수",
-              "textKo": "'-대요/-래요'는 -는다고 해요의 준말(3-2 인용의 축약). '-을 만하다'는 5급이라 수용만."
+              "textKo": "«기다렸대요»는 들은 말을 줄여 전한 것으로 알아듣는다. 이 단원에서 직접 말할 때는 «기다렸다고 해요»나 «기다렸다면서요?»를 쓴다. 축약형 산출은 4-2 U03, «가 볼 만하다» 산출은 5-1이다."
             },
             {
               "labelKo": "발음",
@@ -6326,7 +6595,8 @@
           ],
           "w1HeadwordCandidateIds": [
             "vocab_b1_0026",
-            "vocab_b2_0186"
+            "vocab_b2_0186",
+            "vocab_a1_0455"
           ],
           "missionSourceKo": "전시 후기 · 소피: 토요일에 갔는데 입장까지 한 시간 기다렸어요. 사진은 마지막 방에서만 찍을 수 있었어요.\n마리아의 메시지: 요즘 거긴 매일 한 시간씩 기다린다면서요? 평일에도 그런지는 모르겠어요.",
           "missionChecks": {
@@ -6349,15 +6619,15 @@
               "status": "manuscript",
               "skill": "speaking",
               "prompt": {
-                "ko": "평일에 가려는 현우에게 소피의 후기를 축약 인용으로 전하세요. 후기를 어디까지 믿을 수 있는지 말하고, 확인할 일을 하나 제안하세요.",
-                "de": "Hyeonu möchte unter der Woche hin. Gib Sophies Bericht mit einer koreanischen Kurzform der indirekten Rede wieder. Sag, wie weit er reicht, und schlage vor, was Hyeonu prüfen könnte.",
-                "en": "Hyeonu plans to go on a weekday. Relay Sophie’s review using a contracted Korean quotation, explain its limits and suggest one thing to check."
+                "ko": "소피에게 토요일에 들은 대기 시간이 맞는지 확인하세요. 그런 다음 평일에 갈 현우에게 소피의 후기를 전하고 무엇을 더 알아봐야 할지 말하세요.",
+                "de": "Frag bei Sophie nach, ob du die Wartezeit für Samstag richtig verstanden hast. Hyeonu will unter der Woche hin. Gib Sophies Erfahrung weiter und sag ihm, was er noch klären sollte.",
+                "en": "Check with Sophie that you heard the Saturday waiting time correctly. Hyeonu plans to visit on a weekday. Pass on Sophie’s experience and tell him what he still needs to check."
               },
-              "sampleAnswerKo": "소피 씨는 토요일에 한 시간 기다렸대요. 평일에도 그런지는 모르니까 가기 전에 전시장에 한번 물어보는 게 어때요?",
+              "sampleAnswerKo": "소피 씨, 토요일엔 한 시간 기다렸다면서요?\n현우 씨, 소피 씨는 토요일에 한 시간 기다렸다고 해요. 평일에도 그런지는 모르니까 전시장에 한번 물어보세요.",
               "feedback": {
-                "ko": "‘기다렸대요’처럼 출처가 있는 경험을 전하고 토요일이라는 조건을 남겨요. 평일 상황은 확인할 문제로 두면 돼요.",
-                "de": "Ordne die Erfahrung mit einer Form wie 기다렸대요 der Quelle zu und behalte den Samstag bei. Für den Werktag bleibt eine Rückfrage offen.",
-                "en": "Attribute the experience with a form like 기다렸대요 and keep the Saturday detail. Leave the weekday situation as something to check."
+                "ko": "‘기다렸다면서요?’는 들은 말을 확인하는 질문이에요. 현우에게 전할 때는 토요일과 평일을 구별해요.",
+                "de": "Mit 기다렸다면서요? fragst du nach, ob du richtig gehört hast. Mach für Hyeonu deutlich, was für Samstag gilt und was für Werktage offen ist.",
+                "en": "기다렸다면서요? checks something you have heard. Tell Hyeonu what is known about Saturday and what remains open for weekdays."
               }
             }
           }
@@ -6377,7 +6647,7 @@
               "de": "Schreib für das Veranstaltungsteam einen Vorfallsbericht. Schildere der Reihe nach, was das Schild zu Fall brachte, wie reagiert wurde und wie es für die drei Teilnehmenden und die Veranstaltung ausging. Markiere einen ungesicherten Zusammenhang.",
               "en": "Write an incident report for the event team. In order, explain what made the sign fall, the response, and the outcomes for the three attendees and the event. Identify an unconfirmed causal link."
             },
-            "sampleAnswerKo": "아홉 시 반에 세운 안내판이 아홉 시 사십 분에 강한 바람에 넘어졌습니다. 2분 뒤 입구에 도착한 참가자 세 명이 다른 건물로 갔습니다. 안내판이 넘어진 탓인지는 확인하지 못했습니다. 아홉 시 사십오 분에 현우 씨가 안내판을 발견하고 다시 세웠습니다. 세 분은 아홉 시 오십 분에 행사장에 도착했고 행사는 열 시에 예정대로 시작했습니다.",
+            "sampleAnswerKo": "아홉 시 반에 세운 안내판이 아홉 시 사십 분에 강한 바람에 넘어졌습니다. 2분 뒤 입구에 도착한 세 분이 다른 건물로 갔습니다. 안내판이 넘어진 탓인지는 확인하지 못했습니다. 아홉 시 사십오 분에 현우 씨가 안내판을 발견하고 다시 세웠습니다. 세 분은 아홉 시 오십 분에 행사장에 도착했고 행사는 열 시에 예정대로 시작했습니다.",
             "criteriaKo": [
               "강한 바람 → 안내판 넘어짐이라는 확인된 원인을 쓴다.",
               "세 참가자의 이동, 안내판 발견과 복구, 참가자 도착과 정시 시작을 순서에 맞춘다.",
@@ -6419,7 +6689,7 @@
               "de": "Decke den Text ab und hör zu. Welche Öffnungszeit nennt Christian vom Hörensagen, und wie lange hat Sophie selbst gewartet? Welche Nachfrage von Maria bleibt ungeklärt?",
               "en": "Cover the transcript and listen. What opening time does Christian report, and how long did Sophie actually wait? Which point Maria asks about remains unconfirmed?"
             },
-            "sampleAnswerKo": "일곱 시에 연대요. 소피는 지난 토요일에 이십 분쯤 기다렸대요. 이 대화에서는 오늘 대기 시간을 확인할 수 없어요.",
+            "sampleAnswerKo": "크리스티안은 빵집이 아침 일곱 시에 문을 연다고 들었어요. 소피는 지난 토요일에 이십 분쯤 기다렸다고 했어요. 오늘 얼마나 기다리는지는 아직 몰라요.",
             "criteriaKo": [
               "오전 일곱 시에 문을 연다는 말을 크리스티안이 들은 소식으로 파악한다.",
               "소피의 경험은 지난 토요일 약 이십 분이라고 답한다.",
@@ -6439,6 +6709,7 @@
       "cumulativeReviews": []
     },
     {
+      "placementCriterionKo": "개인 생활을 넘어 직장·재난·제품·기술 같은 사회적 상황을 격식에 맞게 설명한다.",
       "id": "L08",
       "display": "4-2",
       "cefrLabel": "B2",
@@ -6453,7 +6724,7 @@
         },
         {
           "id": "L08.cd3",
-          "ko": "재해의 원인과 결과를 뉴스 문체로 설명할 수 있다(으로 인하여, -는 데다가(수용))."
+          "ko": "재난 문자의 원인과 결과를 이해하고 행동 요령을 친구에게 축약 인용으로 전할 수 있다(-는대요)."
         },
         {
           "id": "L08.cd4",
@@ -6465,7 +6736,7 @@
         },
         {
           "id": "L08.cd6",
-          "ko": "기술 발전에 따른 사회 변화를 비교하며 말할 수 있다(-게 하다(복습), 에 비하여)."
+          "ko": "기술을 쓰기 전후의 생활이나 업무를 사례에 근거해 비교할 수 있다(-게 하다(복습), 에 비하여)."
         },
         {
           "id": "L08.cd7",
@@ -6473,7 +6744,7 @@
         },
         {
           "id": "L08.cd8",
-          "ko": "뉴스·보고서·설명서에서 정보를 정확히 찾고 요약할 수 있다."
+          "ko": "지역 뉴스·회의록·사용 설명서에서 필요한 정보를 골라 다른 사람에게 전할 수 있다."
         }
       ],
       "units": [
@@ -6506,8 +6777,12 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[개인 신상·전문 분야(철학)] · 기능[진술하기, 동의하기] · 텍스트[칼럼]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "하고 싶은 일을 해야 행복할 거라고 생각해요. / 성공하려면 건강하든지 돈이 많든지 해야 돼요. / 가족이야말로 가장 소중해요.(수용)"
+              "textKo": "하고 싶은 일을 해야 행복할 거라고 생각해요. / 집에서 일하든지 가까운 회사로 가든지 가족과 저녁을 먹을 수 있으면 좋겠어요. / 가족이야말로 가장 소중해요.(수용)"
             },
             {
               "labelKo": "핵심 어휘",
@@ -6596,8 +6871,12 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[일과 직업(취업)] · 기능[설명하기, 조언하기] · 텍스트[채용 공고, 면접]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "자격증을 따 놓으면 도움이 될 거야. / 지원서는 홈페이지에서 내려받을 수 있던데요. / 해외에서 일하고자 영어를 공부합니다. / 경력이 없는 한 어렵습니다."
+              "textKo": "자격증을 따 놓으면 도움이 될 거야. / 지원서는 홈페이지에서 내려받을 수 있던데요. / 해외에서 일하고자 영어를 공부합니다. / 처음 지원하는 분도 괜찮고요. 자격증이 있으면 이력서에 적어 주세요."
             },
             {
               "labelKo": "핵심 어휘",
@@ -6613,7 +6892,7 @@
             },
             {
               "labelKo": "보충 예문",
-              "textKo": "-고4: 경력은요? 자격증도 있으시고요? / -을 모양이다: 곧 결과를 발표할 모양이에요."
+              "textKo": "-고4: 이력서는 금요일까지 보내 주세요. 면접 날짜는 따로 알려 드리고요. / -을 모양이다: 곧 결과를 발표할 모양이에요."
             },
             {
               "labelKo": "발음",
@@ -6651,7 +6930,7 @@
                 "de": "Christian bewirbt sich zum ersten Mal und hat kein einschlägiges Zertifikat. Erkläre anhand der Anzeige, ob er sich bewerben kann, was er zuerst vorbereiten soll und wie es weitergeht.",
                 "en": "Christian is applying for the first time and has no relevant certificate. Using the notice, explain whether he can apply, what to prepare first and what happens next."
               },
-              "sampleAnswerKo": "처음 지원하는 분도 괜찮고 자격증이 없어도 된대요. 금요일 오후까지 보낼 수 있게 이력서부터 써 놓으세요. 면접 날짜는 도서관에서 따로 연락을 준대요.",
+              "sampleAnswerKo": "안내를 읽어 보니 처음 지원해도 괜찮고 자격증이 없어도 돼요. 금요일 오후까지 보낼 수 있게 이력서부터 써 놓으세요. 면접 날짜는 도서관에서 따로 알려 준다고 해요.",
               "feedback": {
                 "ko": "처음 지원해도 되고 자격증도 필수가 아니라는 점을 알려 줘요. 이력서 마감과 개별 면접 안내를 구분해요.",
                 "de": "Erkläre, dass eine erste Bewerbung auch ohne Zertifikat möglich ist. Unterscheide die Frist für den Lebenslauf von der späteren persönlichen Nachricht zum Termin.",
@@ -6696,8 +6975,12 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[사회·기후] · 기능[보고하기, 경고하기] · 텍스트[재난 문자, 뉴스]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "태풍으로 인하여 큰 피해가 발생했습니다. / 비가 많이 왔으므로 산에 가지 마십시오. / 경찰에 의하면 부상자는 없으며 복구 중입니다. / 오늘 밤에 비가 더 온대."
+              "textKo": "태풍으로 인하여 산책로 일부가 물에 잠겼습니다.(읽기) / 산책로 입구를 닫았으므로 다리 위 도로를 이용해 주십시오.(읽기) / 산책로는 못 들어간대. 다리 위 도로로 가래."
             },
             {
               "labelKo": "핵심 어휘",
@@ -6746,15 +7029,15 @@
               "status": "manuscript",
               "skill": "speaking",
               "prompt": {
-                "ko": "산책로로 가려는 친구에게 문자의 원인과 행동 요령을 전하세요. 어느 길을 이용할 수 있는지도 알려 주세요.",
-                "de": "Jemand aus deinem Freundeskreis will den Uferweg nehmen. Erkläre anhand der Meldung den Grund, die Anweisung und die nutzbare Alternative.",
-                "en": "A friend is heading for the path. Pass on the cause, the instruction and the route they can still use."
+                "ko": "산책로로 가려는 친구에게 문자의 내용을 전하세요. 왜 들어가면 안 되는지와 대신 갈 수 있는 길을 말하고, 들은 소식을 전하는 짧은 말끝 ‘-대’를 한 번 써 보세요.",
+                "de": "Gib die Meldung an jemanden weiter, der den Uferweg nehmen will. Nenne den Grund für die Sperrung und den offenen Weg. Verwende einmal die Kurzform -대 für eine übermittelte Nachricht.",
+                "en": "Relay the alert to a friend heading for the path. Explain the closure and the route still open. Use the short reported-speech ending -대 once."
               },
               "sampleAnswerKo": "비가 많이 와서 솔개천 산책로가 일부 잠겼대. 지금은 산책로로 들어가면 안 돼. 대신 솔개교 위 도로로는 갈 수 있대.",
               "feedback": {
-                "ko": "비로 인한 침수, 산책로 출입 금지, 다리 위 도로 통행 가능을 모두 전해요. 친구에게는 쉬운 말로 풀어도 돼요.",
-                "de": "Gib alle drei Punkte weiter: Überschwemmung durch Regen, gesperrter Uferweg und offene Straße über die Brücke. Einfache Worte passen im Gespräch.",
-                "en": "Include all three points: flooding from rain, the closed path and the open bridge road. Everyday wording works when talking to a friend."
+                "ko": "‘잠겼대’나 ‘갈 수 있대’는 문자에서 알게 된 소식을 전해요. 친구가 피할 길과 대신 갈 길이 분명한지 확인해요.",
+                "de": "Mit 잠겼대 oder 갈 수 있대 gibst du die Meldung weiter. Ist klar, welchen Weg man meiden und welchen man nehmen kann?",
+                "en": "잠겼대 or 갈 수 있대 passes on information from the alert. Make clear which path to avoid and which route is open."
               }
             }
           }
@@ -6776,6 +7059,8 @@
             "G4:에 따라"
           ],
           "taskIds": [
+            "KP08:writing:02",
+            "KP08:speaking:02",
             "KP14:grammar:05",
             "KP14:grammar:06",
             "KP14:grammar:08",
@@ -6808,8 +7093,12 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[일과 직업(직장생활·업무)] · 기능[보고하기, 지시하기, 요청하기] · 텍스트[회의, 업무 메모]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "팀장으로서 책임을 지겠습니다. / 설문 조사를 하는 데 시간이 얼마나 걸릴까요?(통째) / 상황에 따라 일정이 바뀔 수 있습니다. / 회의로써 문제를 해결했습니다."
+              "textKo": "설문을 맡은 사람으로서 제가 질문을 준비하겠습니다. / 질문을 두 개 더 넣으면 금요일까지 시간이 필요해요. / 질문 수에 따라 일정이 바뀔 수 있습니다. / 이 회의로써 행사 준비를 마칩니다.(문어)"
             },
             {
               "labelKo": "핵심 어휘",
@@ -6833,6 +7122,7 @@
             }
           ],
           "adaptSceneTaskIds": [
+            "KP08:writing:02",
             "KP14:reading:02",
             "KP16:reading:01",
             "KP16:writing:01",
@@ -6887,8 +7177,7 @@
           "titleKo": "앱·기기 오류 해결",
           "missionKo": "앱·기기 오류를 고객센터에 설명하고 해결을 요청한다.",
           "canDoIds": [
-            "L08.cd5",
-            "L08.cd8"
+            "L08.cd5"
           ],
           "grammarKeys": [
             "G4:-고도",
@@ -6914,6 +7203,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[쇼핑·공공 서비스] · 기능[불평·불만 표현하기, 요청하기] · 텍스트[고객센터 대화, 이메일]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "앱을 다시 설치하고도 로그인이 안 돼요. / 버튼을 눌러도 화면이 안 켜져요. / 사과는커녕 답장도 없었어요. / 벌써 고장 나다니!"
@@ -7005,8 +7298,12 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[사회·전문 분야(과학)] · 기능[비교하기, 설명하기] · 텍스트[설명문]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "옛날에 비하여 생활이 훨씬 편리해졌습니다. / 스마트폰은 마치 몸의 일부인 듯 쓰입니다. / 새것치고 값이 싸요. / 이 앱은 쓸수록 좋은 것 같아요."
+              "textKo": "옛날에 비하여 생활이 훨씬 편리해졌습니다. / 녹음과 비교해 보니 사람 이름을 잘못 적은 듯합니다. / 처음 써 본 기기치고는 사용법이 쉬웠어요. / 이 앱은 쓸수록 좋은 것 같아요."
             },
             {
               "labelKo": "핵심 어휘",
@@ -7091,6 +7388,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[일과 직업·개인 신상] · 기능[의도 표현하기, 진술하기] · 텍스트[발표, 자기소개서]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "누군가에게 도움이 되는 일을 하기로 했어요. / 저는 최선을 다했을 따름입니다. / 시간도 없거니와 돈도 부족했습니다. / 마지막 기회마저 놓쳤지만 포기하지 않겠습니다."
@@ -7181,24 +7482,22 @@
           {
             "id": "L08.G02",
             "skill": "speaking",
-            "sourceKo": "동네 책 행사 준비 회의록 · 팀에 보고할 사람은 소피다.\n목표: 처음 오는 참가자도 안내만 보고 두 행사장을 시간 안에 찾을 수 있게 한다.\n지난 행사: 참가자 여섯 명이 입구에서 장소를 다시 물었다. 어느 표지를 못 봤는지는 기록하지 않았다.\n이번 논의: 지도를 입구에만 두자는 의견과 각 방 앞에도 두자는 의견이 나왔다. 한 장만 놓으면 준비 시간이 짧다. 두 행사장이 다른 층에 있어 방 앞 안내도 필요하다는 의견이 있었다.\n합의: 입구에 층별 지도를 붙이고 두 행사장 문에는 방 이름과 시작 시각을 표시한다. 소피는 수요일까지 지도를 만들고 마리아는 목요일 오전까지 문에 붙일 안내를 쓴다. 현우는 목요일 오후 세 시에 소피, 마리아와 함께 길을 따라가며 점검한다.\n조건: 목요일 정오까지 방 배치가 바뀌면 지도와 문 안내를 고친다. 수정 뒤 점검할 시각은 그때 다시 정한다. 배치가 그대로면 기존 점검 시각을 유지한다.\n미결: 행사 당일 문의를 누가 기록할지 정하지 못했다. 다음 회의에서 담당자를 정한다.",
+            "sourceKo": "동네 책 행사 준비 회의록 · 소피가 자리에 없던 동료들에게 회의 내용을 전한다.\n지난 행사 때는 참가자들이 입구에서 길을 다시 물었다. 이번에는 입구에 층별 지도를 붙이고 두 행사장 문에는 방 이름과 시작 시각을 표시하기로 했다.\n소피는 수요일까지 지도를 만든다. 마리아는 목요일 오전까지 두 행사장 문에 붙일 안내를 쓴다. 두 사람은 목요일 오후 세 시에 현우와 함께 입구부터 행사장까지 걸어 보며 안내를 점검한다.\n목요일 정오까지 방 배치가 바뀌면 지도를 고치고 점검 시각을 다시 정한다.",
             "prompt": {
-              "ko": "소피가 되어 회의에 못 온 동료들에게 약 3분 동안 보고하세요. 목표, 지난 행사의 근거와 한계, 두 의견과 합의, 담당자별 일정, 변경 조건과 미결 안건을 연결하세요.",
-              "de": "Berichte als Sophie den abwesenden Teammitgliedern etwa drei Minuten lang. Erkläre das Ziel, die Beobachtung vom letzten Mal und ihre Grenze, die zwei Vorschläge und den Beschluss, Aufgaben und Termine, die Änderungsbedingung und den offenen Punkt.",
-              "en": "As Sophie, give the colleagues who missed the meeting a roughly three-minute report. Cover the aim, the evidence from last time and its limit, the two views and the agreement, responsibilities and deadlines, the condition for changing the plan and the unresolved issue."
+              "ko": "소피가 되어 회의에 못 온 동료들에게 간단히 보고하세요. 행사 안내를 왜 바꾸는지, 누가 언제 무엇을 준비하는지, 방이 바뀌면 어떻게 할지 전하세요.",
+              "de": "Berichte als Sophie den Kolleginnen und Kollegen, die beim Treffen gefehlt haben. Warum ändert ihr die Wegbeschreibung? Wer übernimmt was bis wann, und was macht ihr bei einem Raumwechsel?",
+              "en": "As Sophie, give a short update to the colleagues who missed the meeting. Explain why the directions will change, who will do what by when, and what the team will do if the rooms change."
             },
-            "sampleAnswerKo": "오늘 회의에서는 처음 오는 참가자가 두 행사장을 쉽게 찾아갈 수 있게 안내를 어떻게 바꿀지 논의했습니다. 지난 행사 때는 여섯 분이 입구에서 장소를 다시 물으셨습니다. 여기서 알 수 있는 건 입구에서 길을 다시 물은 분이 있었다는 점입니다. 그분들이 어떤 표지를 못 보셨는지까지는 기록이 없어서 특정 표지에 문제가 있었다고 결론을 내리지는 않았습니다.\n먼저 준비 시간을 줄이기 위해 입구에 지도 한 장만 두자는 의견이 있었습니다. 들어오자마자 두 장소를 한눈에 볼 수 있다는 장점도 있습니다. 한편 두 행사장은 서로 다른 층에 있습니다. 지도를 보고 층을 찾아간 사람도 행사장 문 앞에 서면 여기가 맞는지 다시 확인하고 싶을 수 있다는 의견이 나왔습니다.\n그래서 두 곳에 같은 지도를 여러 장 붙이지는 않기로 했습니다. 입구에서는 층별 지도를 볼 수 있게 하고, 각 행사장 문에는 방 이름과 시작 시각을 표시하기로 했습니다. 입구에서는 어느 층으로 가야 하는지를, 그 층에 도착해서는 어느 방에 들어가야 하는지를 알려 주는 방식입니다.\n이제 역할과 일정을 말씀드리겠습니다. 지도는 제가 수요일까지 만들겠습니다. 마리아 씨는 목요일 오전까지 두 행사장 문에 붙일 안내를 작성합니다. 그 뒤 목요일 오후 세 시에 현우 씨가 안내 점검을 맡습니다. 저와 마리아 씨도 함께 입구에서 방까지 걸어 볼 예정입니다. 다만 이 시각은 방 배치가 그대로일 때의 일정입니다.\n목요일 정오까지 방 배치가 바뀌면 먼저 지도를 고치고 문 안내에도 바뀐 내용을 반영해야 합니다. 그 경우 오후 세 시 점검을 그대로 진행한다고 생각하시면 안 됩니다. 수정을 마친 뒤 함께 점검할 시각을 다시 정하겠습니다.\n마지막으로 아직 맡을 사람을 정하지 못한 일이 하나 있습니다. 행사 당일 어떤 문의가 나오는지 기록하는 일입니다. 지난번처럼 문의가 있었다는 사실만 남으면 다음 행사에 무엇을 바꿀지 판단하기 어렵습니다. 기록 담당자는 다음 회의에서 정하기로 했습니다. 여기까지가 오늘 합의한 내용입니다.",
+            "sampleAnswerKo": "지난 행사 때 입구에서 길을 다시 묻는 분들이 있었습니다. 그래서 이번에는 입구에 층별 지도를 붙이고 각 행사장 문에는 방 이름과 시작 시각을 적기로 했습니다.\n지도는 제가 수요일까지 만들겠습니다. 마리아 씨는 목요일 오전까지 문에 붙일 안내를 씁니다. 목요일 오후 세 시에 저희 둘과 현우 씨가 함께 입구에서 행사장까지 걸어 보겠습니다.\n다만 목요일 정오까지 방 배치가 바뀌면 먼저 지도를 고쳐야 합니다. 그때는 점검 시간도 다시 정하겠습니다.",
             "criteriaKo": [
-              "약 3분 분량의 회의 보고를 격식 있는 발표체로 조직한다.",
-              "지난 행사에서 여섯 명이 장소를 다시 물었다는 사실과 어느 표지를 못 봤는지 모른다는 한계를 구분한다.",
-              "입구에만 둘지 방 앞에도 둘지 논의한 뒤 정한 안내 방식과 두 장소의 역할을 설명한다.",
-              "소피·마리아·현우의 업무와 수요일, 목요일 오전, 목요일 오후 세 시를 정확히 연결한다.",
-              "목요일 정오까지 방 배치 변경 시 수정·점검 일정 재협의, 변경 없으면 기존 일정 유지, 기록 담당 미정과 다음 회의 결정을 전한다."
+              "지난번 길 문의와 이번에 정한 입구 지도·행사장 문 안내를 연결한다.",
+              "소피의 수요일 지도 준비, 마리아의 목요일 오전 안내 준비, 세 사람의 목요일 오후 세 시 점검을 전한다.",
+              "목요일 정오까지 방 배치가 바뀌면 지도를 수정하고 점검 시각을 다시 정한다고 동료에게 알린다."
             ],
             "feedback": {
-              "ko": "보고를 듣는 동료가 누가 언제 무엇을 할지, 방이 바뀌면 무엇을 다시 정할지 알아야 해요. 여섯 분이 질문한 이유는 확인되지 않았어요. 약 3분 안에 합의와 남은 일을 모두 전해 보세요.",
-              "de": "Nach dem Bericht sollten die anderen wissen, wer was bis wann tut und was bei einem Raumwechsel neu vereinbart wird. Der Grund für die Nachfragen der sechs Personen ist offen. Gib Beschlüsse und offene Punkte in rund drei Minuten wieder.",
-              "en": "Listeners should know who does what when and what must be rescheduled if the rooms change. The reason for the six attendees’ questions is unknown. Cover decisions and outstanding work in about three minutes."
+              "ko": "동료가 듣고 그대로 준비할 수 있게 사람과 시간을 연결해요. 목요일 정오는 방 변경을 확인하는 때이고, 오후 세 시는 함께 점검할 때예요.",
+              "de": "Nenne zu jeder Aufgabe die zuständige Person und den Termin. Donnerstagmittag ist die Frist für einen Raumwechsel. Der gemeinsame Rundgang ist für 15 Uhr geplant.",
+              "en": "Match each task to a person and time. Noon on Thursday is the deadline for a room change. Three in the afternoon is the planned walkthrough."
             }
           },
           {
@@ -7210,7 +7509,7 @@
               "de": "Schreib als Christian eine formelle E-Mail an den Anbieter. Ergänze Betreff und Anrede, Kaufzeitpunkt und Fehlerbild, den bisherigen Lösungsversuch sowie die Fragen nach Abhilfe und Einsendeadresse.",
               "en": "Write the company a formal email as Christian. Include a subject and greeting, when you bought the product, the fault, the step you tried and questions about a remedy and where to send it."
             },
-            "sampleAnswerKo": "제목: 무선 스피커 전원 문제로 수리 또는 교환을 문의드립니다\n\n안녕하세요. 지난주에 구입한 무선 스피커 때문에 문의드립니다. 처음에는 잘 작동했는데 어제부터 충전한 뒤에도 전원 버튼을 누르면 표시등이 잠깐 켜졌다가 꺼집니다. 설명서에 따라 충전 케이블을 바꾸고도 같은 문제가 생겼습니다.\n수리나 교환이 가능한지 확인해 주시겠습니까? 제품을 보내야 한다면 어느 주소로 보내야 하는지도 안내해 주시면 감사하겠습니다.\n크리스티안 드림",
+            "sampleAnswerKo": "제목: 스피커 전원 문제로 수리 또는 교환을 문의드립니다\n\n안녕하세요. 지난주에 구입한 스피커 때문에 문의드립니다. 처음에는 잘 작동했는데 어제부터는 전원 버튼을 누르면 표시등이 잠깐 켜졌다가 꺼집니다. 설명서를 보고 케이블도 바꿔 봤지만 여전히 같은 문제가 생깁니다.\n수리나 교환이 가능한지 확인해 주시겠습니까? 제품을 보내야 한다면 어느 주소로 보내야 하는지도 안내해 주시면 감사하겠습니다.\n크리스티안 드림",
             "criteriaKo": [
               "제목·인사·맺음말이 있고 격식 있는 서술과 요청을 유지한다.",
               "지난주 구매, 어제부터 나타난 증상, 케이블 교체 후에도 문제가 지속된 점을 밝힌다.",
@@ -7230,6 +7529,7 @@
       "cumulativeReviews": []
     },
     {
+      "placementCriterionKo": "교육·직업·건강·예술·행복 같은 추상 주제를 근거를 들어 평가한다.",
       "id": "L09",
       "display": "5-1",
       "cefrLabel": "C1",
@@ -7256,7 +7556,7 @@
         },
         {
           "id": "L09.cd6",
-          "ko": "기사·칼럼을 요약하고 자기 의견을 붙인 요약문을 쓸 수 있다. (2020 고시 R5-3·W5-1)"
+          "ko": "기사·칼럼·게시글의 요지를 자기 말로 정리하고 자신의 의견을 덧붙일 수 있다. (2020 고시 R5-3·W5-1)"
         },
         {
           "id": "L09.cd7",
@@ -7286,6 +7586,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[일과 직업·교육] · 기능[설명하기, 의도 표현하기] · 텍스트[인터뷰, 설문 결과]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "최근 조사에 따르면 직장을 고를 때 성장 가능성을 중시하는 사람이 늘었다.(통째) / 저는 일하는 동시에 대학원 공부도 하고 있습니다. / 연봉 문제를 가지고 오래 고민했지만 결국 배움을 택했습니다."
@@ -7318,7 +7622,7 @@
             "vocab_b1_0025",
             "vocab_c1_0266"
           ],
-          "missionSourceKo": "진로 모임 설문(수업용 가상 자료) · 응답자 20명 중 12명이 연봉보다 배울 기회를 우선한다고 답했다. 응답자는 모두 직무 교육 설명회 참석자였다. 마리아는 이전 직장에서 멘토와 함께 일한 기간에 가장 많이 배웠다고 했다.",
+          "missionSourceKo": "진로 모임 설문(수업용 가상 자료) · 응답자 20명 중 12명이 연봉보다 배울 기회를 우선한다고 답했다. 응답자는 모두 업무 교육 설명회 참석자였다. 마리아는 이전 직장에서 멘토와 함께 일한 기간에 가장 많이 배웠다고 했다.",
           "missionChecks": {
             "comprehension": {
               "status": "manuscript",
@@ -7343,7 +7647,7 @@
                 "de": "Schreib für die Berufsorientierungsgruppe. Nenne dein Kriterium und nutze Umfrage und persönliche Erfahrung als unterschiedliche Belege. Ein erfundenes Beispiel ist möglich.",
                 "en": "Write to the careers group. Give your criterion and use the survey and a personal experience as distinct evidence. The experience may be fictional."
               },
-              "sampleAnswerKo": "저는 처음 맡는 직무라면 피드백을 받을 기회를 우선하겠습니다. 실습 때 선배의 조언으로 같은 실수를 줄인 경험이 있기 때문입니다. 설명회 설문에서도 20명 중 12명이 배울 기회를 골랐지만, 참석자의 관심이 결과에 영향을 주었을 수 있습니다.",
+              "sampleAnswerKo": "저는 처음 맡는 일이라면 피드백을 받을 기회를 우선하겠습니다. 실습 때 선배의 조언으로 같은 실수를 줄인 경험이 있기 때문입니다. 설명회 설문에서도 20명 중 12명이 배울 기회를 골랐지만, 참석자의 관심이 결과에 영향을 주었을 수 있습니다.",
               "feedback": {
                 "ko": "숫자, 경험, 자신의 판단이 각각 어떤 역할을 하는지 밝혀 보세요.",
                 "de": "Mach deutlich, wie Zahl, Erfahrung und eigenes Urteil zur Begründung beitragen.",
@@ -7387,6 +7691,10 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[일과 직업(업무)] · 기능[제안하기, 동의하기, 반대하기] · 텍스트[화상 회의, 사내 공지]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "음, 그 부분은 팀마다 상황 나름이라고 생각합니다. / 집에서 일하다 보면 일과 쉼의 경계가 흐려지게 마련입니다. / 회의가 길어지면 집중력을 잃기가 쉽습니다. / 저는 회의를 하고는 꼭 요약을 공유합니다."
             },
@@ -7408,7 +7716,7 @@
             },
             {
               "labelKo": "보충 예문",
-              "textKo": "-기에 따라: 업무 성격에 따라 출근 요일을 정하면 좋겠습니다."
+              "textKo": "-기에 따라: 장비 설명을 언제 잡느냐에 따라 출근 요일도 달라집니다. 같은 상황도 보기에 따라 의견이 다를 수 있어요."
             },
             {
               "labelKo": "발음",
@@ -7467,7 +7775,6 @@
           "titleKo": "배움의 미래",
           "missionKo": "평생 학습과 AI 학습 도구의 장단점을 평가한다.",
           "canDoIds": [
-            "L09.cd4",
             "L09.cd5"
           ],
           "grammarKeys": [
@@ -7477,7 +7784,6 @@
           "taskIds": [
             "KP20:listening:01",
             "KP20:reading:01",
-            "KP20:writing:01",
             "KP20:speaking:01",
             "KP21:grammar:05",
             "KP21:production:05",
@@ -7487,8 +7793,12 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[교육(학교 교육·진로)] · 기능[진술하기, 문제 제기하기] · 텍스트[칼럼, 강연]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "배운다는 것은 질문하는 힘을 기른다는 것이다. / 요즘은 은퇴한 뒤조차 새 기술을 배우는 사람이 많다. / AI가 답을 대신 써 주면 배움이 깊어지기 어렵다."
+              "textKo": "조사 하나만 고친다는 것이 문장 전체를 바꿔 버렸다. / 마리아는 자기가 고친 문장조차 설명하지 못했다. / AI가 답을 대신 써 주면 배움이 깊어지기 어렵다."
             },
             {
               "labelKo": "핵심 어휘",
@@ -7504,7 +7814,7 @@
             },
             {
               "labelKo": "발음",
-              "textKo": "정의 문장 '-는 것이다'의 하강"
+              "textKo": "처음 의도와 실제 결과 사이에서 끊어 말하기"
             }
           ],
           "w1HeadwordCandidateIds": [
@@ -7512,7 +7822,7 @@
             "vocab_b1_0195",
             "vocab_b2_0654"
           ],
-          "missionSourceKo": "[수업용 창작 자료]\n야간 강좌 운영 일지\n첫 주에 마리아는 작문 과제를 AI에 넣어 문장을 통째로 고쳤다. 다음 날 왜 그 조사를 썼느냐는 질문에는 답하지 못했다. 둘째 주에는 자기가 쓴 두 문장을 먼저 비교하고, 뜻이 어떻게 달라지는지만 도구에 물었다. 수업 때는 도구가 내놓은 예문 하나에 오히려 반례를 들었다.",
+          "missionSourceKo": "[수업용 창작 자료]\n야간 강좌 운영 일지\n첫 주에 마리아는 AI로 조사 하나만 고치려다가 도구가 써 준 문장으로 한 단락을 전부 바꿨다. 다음 날 왜 그 조사를 썼느냐는 질문에는 답하지 못했다. 둘째 주에는 자기가 쓴 두 문장을 먼저 비교하고, 뜻이 어떻게 달라지는지만 도구에 물었다. 수업 때는 도구가 내놓은 예문 하나에 오히려 반례를 들었다.",
           "missionChecks": {
             "comprehension": {
               "status": "manuscript",
@@ -7537,7 +7847,7 @@
                 "de": "Empfiehl im Kursrundbrief einen Umgang mit KI. Beziehe dich auf das Kurstagebuch und erläutere einen Nutzen und ein Risiko der Abhängigkeit.",
                 "en": "Recommend a way to use AI in the course newsletter. Refer to the log and explain both a useful role and a risk of dependence."
               },
-              "sampleAnswerKo": "마리아는 첫 주에는 고친 이유조차 설명하지 못했다. 도구가 답을 내놓는다는 것이 곧 내가 배웠다는 뜻은 아니다. 먼저 자기 문장을 쓰고 두 표현의 차이를 물어보면, 답을 그대로 옮기는 대신 그 설명에 다시 질문할 수 있다.",
+              "sampleAnswerKo": "마리아는 조사 하나만 고친다는 것이 한 단락을 전부 바꿨고, 이튿날에는 고친 이유조차 설명하지 못했다. 둘째 주처럼 먼저 자기 문장을 쓰고 두 표현의 차이를 물어보면 어떨까. 도구가 대신 쓰게 두는 것보다 설명이 맞는지 스스로 따져 볼 기회가 생긴다.",
               "feedback": {
                 "ko": "한 사람의 사례가 보여 주는 범위를 지키세요. 어떤 단계에서 누가 판단하는지 드러나면 제안이 구체적이에요.",
                 "de": "Bleib bei dem, was der Einzelfall zeigt. Sag, wer in welchem Schritt die sprachliche Entscheidung trifft.",
@@ -7571,12 +7881,20 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[공공 서비스·주거와 환경(주거비)] · 기능[요청하기, 거절 표현하기, 확인하기] · 텍스트[상담 통화, 계약서]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "계약 기간이 남아 있는 이상 위약금은 피하기 어렵습니다. / 조건이 조금 불리할지라도 이번에는 계약하겠습니다. / 혹시 요금을 조정할 방법이 있을까요?"
             },
             {
               "labelKo": "핵심 어휘",
               "textKo": "계약, 조건, 기간, 요금, 할인, 위약금, 상담원, 협상*, 조정하다, 불리하다, 유리하다, 해지"
+            },
+            {
+              "labelKo": "용법 예문",
+              "textKo": "요금이나 납부 날짜를 조정하는 것은 금액이나 일정을 바꾸는 일이다. 여기서 ‘조정’은 4급 ‘날짜 조정’과 같은 뜻이다. 두 당사자의 이견을 조정하는 중재는 6급 ‘의견 조정’에 해당한다."
             },
             {
               "labelKo": "확장 어휘",
@@ -7627,7 +7945,7 @@
                 "de": "Arin zieht vielleicht in drei Monaten um. Stelle als Arin die Entscheidung über den Rabatt höflich zurück und frage nach einer Bedingung, die für deine Wahl wichtig ist.",
                 "en": "Arin might move in three months. As Arin, politely hold off on the discount and ask about one condition that matters to your decision."
               },
-              "sampleAnswerKo": "요금이 조금 내려갈지라도 일 년 약정은 지금 결정하기 어려워요. 석 달 뒤에 이사하면 같은 조건으로 새 주소에서도 쓸 수 있을까요?",
+              "sampleAnswerKo": "요금이 조금 내려갈지라도 지금 일 년 계약을 다시 맺기는 어려워요. 석 달 뒤에 이사하면 같은 조건으로 새 주소에서도 쓸 수 있을까요?",
               "feedback": {
                 "ko": "보류를 수락이나 즉시 해지로 바꾸지 마세요. 이사 가능성이 왜 그 질문을 낳는지 들리면 돼요.",
                 "de": "Lass die Entscheidung offen. Deine Rückfrage sollte erkennen lassen, warum ein möglicher Umzug für die Wahl wichtig ist.",
@@ -7641,7 +7959,6 @@
           "titleKo": "건강 정보 읽기",
           "missionKo": "인터넷 건강 정보를 출처와 함께 전하고 믿을 만한지 따진다.",
           "canDoIds": [
-            "L09.cd4",
             "L09.cd5"
           ],
           "grammarKeys": [
@@ -7659,6 +7976,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[건강] · 기능[확인하기, 추측하기, 경고하기] · 텍스트[생활 정보 방송, 기사]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "그 방법은 한번 시도해 볼 만하다. / 광고에서 말하는 효과는 과장됐을 법하다. / 정보를 찾기만 하고 확인하지 않으면 위험하다."
@@ -7727,7 +8048,7 @@
           "titleKo": "번아웃과 회복",
           "missionKo": "과로의 원인을 설명하고 회복 방법을 조언한다.",
           "canDoIds": [
-            "L09.cd5"
+            "L09.cd1"
           ],
           "grammarKeys": [
             "G5:-기에 앞서(서)",
@@ -7744,6 +8065,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[건강·전문 분야(심리학)] · 기능[서술하기, 조언하기, 걱정 표현하기] · 텍스트[상담 대화, 에세이]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "새 일을 시작하기에 앞서 충분히 쉬는 것이 좋다. / 성과에 집착한 나머지 건강을 잃는 사람이 많다. / 노트북을 켠 채로 잠드는 날이 이어졌다."
@@ -7809,7 +8134,7 @@
         {
           "id": "L09.U07",
           "titleKo": "K-콘텐츠 이야기",
-          "missionKo": "좋아하는 노래·드라마를 소개하고 그 의미를 해석한다.",
+          "missionKo": "노래를 소개하며 수상 소감에서 들은 이야기와 자신이 가사에서 받은 인상을 구별한다.",
           "canDoIds": [
             "L09.cd7"
           ],
@@ -7831,12 +8156,16 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[예술(음악)·여가와 오락] · 기능[묘사하기, 선호 표현하기] · 텍스트[가사, 리뷰]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "이 노래는 한국은 말할 것도 없고 해외에서도 사랑받았다. / 가사는 마치 이별을 담담하게 이야기하는 듯하다. / 처음 들었던 날의 감정이 아직도 생생하다."
+              "textKo": "작곡자는 수상 소감에서 누군가를 기다리던 밤을 떠올렸다고 했다. / 가사는 마치 이별을 담담하게 이야기하는 듯하다. / 가사는 말할 것도 없고 마지막에 남았던 피아노 소리도 기억난다."
             },
             {
               "labelKo": "핵심 어휘",
-              "textKo": "가사, 노래, 드라마, 장면, 감정, 해석, 인기, 팬, 감상, 표현, 상징, 공감"
+              "textKo": "가사, 노래, 드라마, 장면, 감정, 해석, 인기, 팬, 감상, 표현, 상징, 공감, 수상"
             },
             {
               "labelKo": "확장 어휘",
@@ -7860,7 +8189,7 @@
             "vocab_b1_0188",
             "vocab_b2_0248"
           ],
-          "missionSourceKo": "[수업용 창작 자료]\n창작곡 〈문턱〉의 두 절\n1절 “떠난 네가 돌아오면 / 문 앞에 불 하나 켜 둘게”\n2절 “돌아오지 않는 날도 / 내 발밑에 불 하나 켜 둘게”\n소피의 감상 노트에는 “같은 불인데 두 번째는 덜 춥게 들렸다”라고 쓰여 있다.",
+          "missionSourceKo": "[수업용 창작 자료]\n창작곡 〈문턱〉의 두 절\n1절 “떠난 네가 돌아오면 / 문 앞에 불 하나 켜 둘게”\n2절 “돌아오지 않는 날도 / 내 발밑에 불 하나 켜 둘게”\n소피의 감상 노트에는 “같은 불인데 두 번째는 덜 춥게 들렸다”라고 쓰여 있다.\n동네 창작곡 공모전에서 상을 받은 작곡자는 수상 소감에서 “밤길에서 누군가를 기다리던 생각이 났어요”라고 했다.",
           "missionChecks": {
             "comprehension": {
               "status": "manuscript",
@@ -7870,7 +8199,7 @@
                 "de": "Wo brennt das Licht jeweils und für wen? Deute Sophies Höreindruck anhand dieser Verschiebung.",
                 "en": "Where is the light in each verse, and who is it for? Use that shift to interpret Sophie’s reaction."
               },
-              "sampleAnswerKo": "문 앞의 불은 돌아올 사람에게 길을 보여 주지만 발밑의 불은 남은 화자의 걸음을 비추는 듯하다. 기다림 속에서도 자기를 돌보는 기색이 느껴져 덜 쓸쓸하게 들렸을 수 있다.",
+              "sampleAnswerKo": "문 앞의 불은 돌아올 사람에게 길을 보여 주지만 발밑의 불은 기다리는 사람의 걸음을 비추는 듯하다. 그 사람이 이제 자기 길도 살피기 시작한 것 같아 소피에게는 덜 쓸쓸하게 들렸을 수 있다.",
               "feedback": {
                 "ko": "‘덜 춥다’의 뜻을 가사 속 단서로 설명하세요. 다른 해석도 두 절의 변화와 맞으면 돼요.",
                 "de": "Erkläre 덜 춥다 mit einem Hinweis aus dem Lied. Auch andere Lesarten passen, wenn sie den Wechsel zwischen den Strophen erklären.",
@@ -7881,15 +8210,15 @@
               "status": "manuscript",
               "skill": "writing",
               "prompt": {
-                "ko": "음악 모임 게시판에 이 노래를 소개하세요. 마음에 남은 표현을 직접 인용하고, 다른 사람이 다르게 들을 여지가 있는 부분도 짚으세요.",
-                "de": "Stell das Lied im Musikforum vor. Zitiere eine Formulierung, die dir nachgeht, und zeig, wo jemand anders das Lied anders hören könnte.",
-                "en": "Introduce the song to a music group. Quote a phrase that stayed with you and identify a detail someone might hear differently."
+                "ko": "음악 모임에 이 노래를 소개하세요. 작곡자의 수상 소감을 전하고, 자신에게 특히 마음에 남은 가사 한 구절과 그 이유를 쓰세요.",
+                "de": "Stell das Lied im Musikforum vor. Berichte, von welcher Erinnerung in der Dankesrede die Rede war. Zitiere eine Zeile, die dir nachgeht, und erkläre, warum.",
+                "en": "Introduce the song to your music group. Report what the songwriter said when accepting the award. Quote a line that stayed with you and say why."
               },
-              "sampleAnswerKo": "〈문턱〉에서 가장 오래 남았던 말은 ‘내 발밑에’였다. 내게는 노래 속 인물이 마침내 자기 길을 보려는 것처럼 들렸다. 다만 여전히 불을 켜 둔다는 데 귀를 기울이면 기다림이 끝나지 않았다는 노래로도 들린다.",
+              "sampleAnswerKo": "〈문턱〉의 작곡자는 수상 소감에서 누군가를 기다리던 밤을 떠올렸다고 했다. 내게 가장 오래 남았던 말은 2절의 ‘내 발밑에’였다. 처음엔 돌아올 사람에게 길을 밝혀 주더니 이번에는 불빛이 기다리는 사람의 발도 비춰 주는 듯했다.",
               "feedback": {
-                "ko": "좋고 싫다는 말에서 한 걸음 더 나아가세요. 자기 해석과 다른 해석이 어느 말에 기대는지 각각 밝혀 주세요.",
-                "de": "Geh über ein Geschmacksurteil hinaus. Zeig für beide Lesarten, auf welche Worte sie sich stützen.",
-                "en": "Go beyond whether you liked it. Show which words support each reading."
+                "ko": "수상 소감에서 들은 이야기와 자신이 가사를 듣고 느낀 점이 구별되나요? 어느 구절에서 그런 느낌을 받았는지 짚으세요.",
+                "de": "Ist erkennbar, was bei der Preisverleihung gesagt wurde und was du selbst im Lied hörst? Zeig, welche Textstelle deinen Eindruck erklärt.",
+                "en": "Make it clear which words came from the award speech and which impression is yours. Point to the lyric behind it."
               }
             }
           }
@@ -7913,6 +8242,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[예술(미술)·여가와 오락(전시회)] · 기능[묘사하기, 칭찬하기, 비교하기] · 텍스트[전시 소개문, 리뷰]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "작가는 버려진 재료로 새로운 형태를 만들어 냈다. / 포스터가 독특하길래 전시를 보러 갔다. / 단순한 디자인이 오히려 오래 기억에 남는다."
@@ -7978,7 +8311,7 @@
           "titleKo": "웰빙과 행복",
           "missionKo": "행복의 조건을 논하고 자기 경험을 나눈다.",
           "canDoIds": [
-            "L09.cd6"
+            "L09.cd4"
           ],
           "grammarKeys": [
             "G5:따라",
@@ -7998,6 +8331,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[전문 분야(심리학)·개인 신상] · 기능[진술하기, 심정 표현하기, 동의하기] · 텍스트[대담, 에세이]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "사람은 남과 비교할수록 불행해지는 법이다. / 그럼, 건강이 제일이고말고. / 생각보다 작은 일이 행복을 주는걸. / 오늘따라 마음이 편하다."
@@ -8024,7 +8361,7 @@
             "vocab_b2_0650",
             "vocab_b1_0025"
           ],
-          "missionSourceKo": "[수업용 창작 · 듣기 진행자용 대본 · 첫 응답 전에는 학습자에게 글을 가려 주세요]\n대담\n크리스티안: 시간이 남으면 행복할 줄 알았는데, 일정을 다 비운 주말엔 뭘 할지 몰라 자꾸 남들 사진만 봤어요.\n소피: 전 반대였어요. 오랜만에 빈 오후가 생겼는데 아무한테도 답장 안 해도 되는 게 그렇게 좋더라고요.\n크리스티안: 듣고 보니 빈 시간 자체보다 그 시간을 어떻게 느끼느냐가 문제였네요.",
+          "missionSourceKo": "[수업용 창작 · 듣기 진행자용 대본 · 첫 응답 전에는 학습자에게 글을 가려 주세요]\n생활 정보 방송 대담 · 주말을 비워 두면 더 행복할까?\n크리스티안: 시간이 남으면 행복할 줄 알았는데, 일정을 다 비운 주말엔 뭘 할지 몰라 자꾸 남들 사진만 봤어요.\n소피: 전 반대였어요. 오랜만에 빈 오후가 생겼는데 아무한테도 답장 안 해도 되는 게 그렇게 좋더라고요.\n크리스티안: 듣고 보니 빈 시간 자체보다 그 시간을 어떻게 느끼느냐가 문제였네요.",
           "missionChecks": {
             "comprehension": {
               "status": "manuscript",
@@ -8049,7 +8386,7 @@
                 "de": "Bring eine Bedingung für Glück in die Gesprächsrunde ein. Erzähl von einer Erfahrung und nenne einen Fall, in dem deine Aussage an Grenzen stößt. Die Erfahrung darf erfunden sein.",
                 "en": "Join the discussion with one condition for happiness. Give a brief experience and a case where your claim has limits. The experience may be fictional."
               },
-              "sampleAnswerKo": "저는 약속을 제가 고를 수 있을 때 마음이 놓이는 편이에요. 지난번엔 약속 하나를 미뤘더니 오히려 다른 사람과의 시간이 더 반갑더라고요. 그렇지만 누군가를 꼭 만나고 싶은 날이라면 빈 오후가 더 쓸쓸할 수도 있겠죠.",
+              "sampleAnswerKo": "저는 약속을 제가 고를 수 있을 때 마음이 놓이는 편이에요. 지난번엔 약속 하나를 미뤘더니 오히려 다음에 만났을 때 더 반가웠어요. 그렇지만 누군가를 꼭 만나고 싶은 날이라면 빈 오후가 더 쓸쓸할 수도 있겠죠.",
               "feedback": {
                 "ko": "‘사람은 다 그렇다’로 끝내지 말고, 자기 경험에서 어떤 조건이 달라지면 판단도 달라질지 말해 보세요.",
                 "de": "Zeig, unter welchen anderen Umständen du dein Beispiel anders beurteilen würdest. Eine Aussage über alle Menschen wäre zu weit gefasst.",
@@ -8078,8 +8415,12 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[사회(경제)·쇼핑] · 기능[보고하기, 비교하기, 경고하기] · 텍스트[금융 기사, 대화]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "동료가 그러는데 요즘은 구독료만 한 달에 십만 원이 넘는 사람도 많데. / 가계부를 써 보니 생각보다 커피값이 많더라고. / 투자는 손실도 생각해야 한다."
+              "textKo": "가계부를 펴 보니 구독료만 해도 꽤 되데. / 한 달 동안 적어 보니 커피값도 생각보다 많이 들더라고. / 동료는 연간 구독이 더 싸다고 하던데, 매달 쓰는 사람 얘기였어."
             },
             {
               "labelKo": "핵심 어휘",
@@ -8102,7 +8443,7 @@
             "vocab_b2_0035",
             "vocab_c1_0275"
           ],
-          "missionSourceKo": "[수업용 창작 자료]\n가계부 모임 게시판\n현우: ‘연간 구독이 월간보다 두 달치 싸다’는 문구를 보고 결제했어요. 그런데 제 가계부를 보니 그 서비스를 실제로 쓴 달은 지난 일 년 중 넉 달이더라고요.\n마리아: 저는 매달 써요. 둘 다 같은 광고를 봤어도 아낄 수 있는 금액은 다르겠네요.",
+          "missionSourceKo": "[수업용 창작 자료]\n가계부 모임 게시판\n현우: ‘일 년치를 한꺼번에 내면 한 달씩 낼 때보다 두 달치 싸다’는 문구를 보고 결제했어요. 그런데 제 가계부를 보니 그 서비스를 실제로 쓴 달은 지난 일 년 중 넉 달이더라고요.\n마리아: 저는 매달 써요. 둘 다 같은 광고를 봤어도 아낄 수 있는 금액은 다르겠네요.\n현우가 함께 올린 가계부 메모: 연간 이용권 결제. 지난 일 년에 이용한 달은 2월, 3월, 7월, 9월.",
           "missionChecks": {
             "comprehension": {
               "status": "manuscript",
@@ -8112,7 +8453,7 @@
                 "de": "Von welcher Nutzung geht das Versprechen aus, zwei Monatsbeiträge zu sparen? Prüfe es an Hyeonus Aufzeichnungen und Marias Aussage.",
                 "en": "What usage pattern underlies the promise to save two months’ fees? Test it against Hyeonu’s records and Maria’s account."
               },
-              "sampleAnswerKo": "열두 달 모두 월간 요금을 낼 때가 비교 기준이다. 넉 달만 쓸 현우라면 그 달만 결제하는 편이 더 싸다. 매달 쓰는 마리아에게는 광고의 비교가 들어맞을 수 있다.",
+              "sampleAnswerKo": "열두 달 내내 한 달씩 따로 결제할 때가 비교 기준이다. 넉 달만 쓸 현우라면 그 달만 결제하는 편이 더 싸다. 매달 쓰는 마리아에게는 광고의 비교가 들어맞을 수 있다.",
               "feedback": {
                 "ko": "같은 서비스를 같은 조건으로 비교한다는 전제에서 생각하세요. 광고가 모든 이용자의 실제 지출을 줄인다고 말할 근거는 없어요.",
                 "de": "Vergleiche denselben Dienst zu sonst gleichen Konditionen. Eine tatsächliche Ersparnis für alle lässt sich daraus nicht ableiten.",
@@ -8147,33 +8488,33 @@
             "skill": "speaking",
             "sourceKo": "[수업용 창작 · 화상 회의 역할극] 팀은 매주 목요일에 사무실에서 신입 직원의 질문을 받는다. 소피는 다음 달부터 목요일 오전에 현장 지원을 나간다. 현우 역의 학습자는 수요일 오후에만 장비를 시연할 수 있다. 모두가 모이는 날을 바꾸면 목요일 오후 상담을 기다리는 사람이 불편할 수 있다.",
             "prompt": {
-              "ko": "현우가 되어 화면 너머 소피와 협의하세요. 생각할 시간을 얻는 말을 한 번 쓰고, 공동 목표에 동의하면서 요일 변경의 조건을 제안하세요. 추가 질문에 답하고 후속 일정을 확인하세요.",
-              "de": "Verhandle als Hyeonu per Video mit Sophie. Nimm dir mit einer passenden Wendung kurz Zeit zum Nachdenken, greife das gemeinsame Ziel auf und schlage Bedingungen für den Tageswechsel vor. Antworte auf die Rückfragen und bestätige den nächsten Schritt.",
-              "en": "Negotiate with Sophie by video as Hyeonu. Use a natural hesitation to buy thinking time, acknowledge the shared aim and propose conditions for a change of day. Respond to the follow-ups and confirm the next step."
+              "ko": "화상 회의에서 현우가 되어 소피와 협의하세요. 잠시 생각할 시간을 얻은 뒤 전부 수요일로 옮기는 안과 장비 시연만 옮기는 안의 장단점을 비교하세요. 아직 결정하기 어려운 점을 밝히고, 소피의 질문에 답하며 누가 언제 확인할지 합의하세요.",
+              "de": "Verhandle als Hyeonu per Video mit Sophie. Nimm dir kurz Bedenkzeit. Wäge ab, was dafür und dagegen spricht, alles oder nur die Gerätevorführung auf Mittwoch zu verlegen. Sag, was noch offen ist, geh auf Sophies Fragen ein und vereinbare, wer das bis wann klärt.",
+              "en": "Negotiate with Sophie by video as Hyeonu. Take a moment to think, then weigh the advantages and drawbacks of moving everything to Wednesday versus moving only the equipment demonstration. Say what is still unclear, respond to Sophie’s questions and agree on who will check by when."
             },
-            "sampleAnswerKo": "첫 발언 뒤: 음, 잠깐만요. 질문을 제때 받자는 데에는 저도 동의합니다. 수요일 오후라면 제가 장비를 보여 드릴 수 있는데, 상담까지 전부 옮겨도 될지는 확인해야겠어요.\n두 번째 발언 뒤: 그 점이 걸리네요. 장비 시연만 수요일로 옮기고 목요일 오후 상담은 한 달 동안 그대로 두면 어떨까요? 두 날에 어떤 질문이 들어오는지 봐야 할 것 같아요.\n마지막 질문 뒤: 제가 이번 주 금요일까지 상담을 이용하는 분들께 가능한 시간을 묻겠습니다. 다음 주 회의 때 그 답을 보고 일정을 확정하면 어떨까요?",
+            "sampleAnswerKo": "첫 발언 뒤: 음, 잠깐만요. 질문을 제때 받자는 데에는 저도 동의해요. 수요일에 모두 모이면 장비를 보여 드리고 바로 상담도 할 수 있겠네요. 그런데 목요일 오후에 오던 분들도 수요일에 올 수 있는지는 아직 모르잖아요.\n두 번째 발언 뒤: 시연만 수요일로 옮기면 그분들은 원래 시간에 상담받을 수 있어요. 대신 장비도 보고 상담도 받을 분은 이틀을 따로 와야 할 수도 있겠네요. 두 가지가 다 필요한 분이 얼마나 되는지 먼저 물어보면 어떨까요?\n마지막 질문 뒤: 제가 이번 금요일까지 목요일 상담을 이용하는 분들께 수요일에도 올 수 있는지, 시연도 함께 보고 싶은지 묻겠습니다. 다음 주 회의 때 그 답을 보고 결정하시죠.",
             "criteriaKo": [
               "자연스러운 주저 표현 뒤에 실제 판단이나 재정리가 이어진다.",
-              "공동 목표와 수요일 시연·목요일 상담의 충돌을 짚고 실행 가능한 조건을 제시한다.",
+              "전부 옮기는 안과 시연만 옮기는 안이 각 이용자에게 주는 이점과 부담을 비교하고 아직 모르는 조건을 밝힌다.",
               "상대의 재질문에 반응하며 의견을 모을 사람과 시점을 확인한다."
             ],
             "feedback": {
-              "ko": "주저한 뒤 제안이 어떻게 구체화되는지 들어 보세요. 상대의 두 질문에 같은 말을 반복하기보다 상담 방식과 다음 확인 일정을 각각 답하세요.",
-              "de": "Achte darauf, wie du nach der Denkpause konkret wirst. Beantworte die beiden Rückfragen getrennt: Wie läuft die Beratung, und wer klärt bis wann den Termin?",
-              "en": "Listen for a concrete proposal after the pause. Address the two follow-ups separately: how the advice session would work and who will check the schedule by when."
+              "ko": "두 안에서 누가 한 번만 오면 되고 누가 이틀을 와야 할 수 있는지 떠올리세요. 모르는 점은 질문으로 남기고, 다음 회의 전까지 누가 답을 알아볼지 정하세요.",
+              "de": "Überlege für beide Vorschläge, wer an einem einzigen Tag kommen kann und wer womöglich zweimal kommen müsste. Formuliere den offenen Punkt als Frage und vereinbare, wer ihn vor der nächsten Sitzung klärt.",
+              "en": "For each option, consider who can come on one day and who might need to come twice. Turn the unknown into a question and agree on who will get an answer before the next meeting."
             },
             "partnerScriptKo": "소피의 첫 발언: “현장에 나가면 목요일 오전엔 질문을 받기 어려워요. 공동 출근일을 아예 수요일로 바꾸면 어떨까요?”\n학습자가 답한 뒤 소피의 두 번째 발언: “그럼 목요일 오후에 상담받던 분들은 어떻게 하죠?”\n소피의 마지막 질문: “누가 언제 의견을 모을지 정하고 끝낼까요?”"
           },
           {
             "id": "L09.G02",
             "skill": "writing",
-            "sourceKo": "[수업용 창작 칼럼 〈질문이 남는 강의실〉] 동네 야간 강좌에서 강의 자료를 미리 나눠 주자는 제안이 나왔다. 첫 주에는 자료를 수업 직후에만 보냈다. 아린은 집에 돌아와 용어를 찾아보고서야 질문이 떠올랐다. 다음 주에는 강사가 어려운 용어 세 개와 사례 하나를 전날 보냈다. 아린은 그 사례가 자기 일터에도 들어맞는지 물을 수 있었다. 반면 퇴근 직전에 신청한 소피는 자료가 있었다는 사실조차 몰랐다. 누가 더 열심히 했는지 가르는 자료가 되어서는 곤란하다. 예고의 가치는 미리 읽은 사람에게 가산점을 주는 데 있지 않다. 모르는 것을 말할 문턱을 낮추되, 당일 처음 온 사람도 질문할 자리를 열어 두는 데 있다.",
+            "sourceKo": "[수업용 창작 칼럼 〈질문이 남는 강의실〉] 동네 야간 강좌에서 강의 자료를 미리 나눠 주자는 제안이 나왔다. 첫 주에는 자료를 수업 직후에만 보냈다. 아린은 집에 돌아와 용어를 찾아보고서야 질문이 떠올랐다. 다음 주에는 강사가 어려운 용어 세 개와 사례 하나를 전날 보냈다. 아린은 그 사례가 자기가 일하는 곳에도 들어맞는지 물을 수 있었다. 반면 퇴근 직전에 신청한 소피는 자료가 있었다는 사실조차 몰랐다. 누가 더 열심히 했는지 가르는 자료가 되어서는 곤란하다. 예고의 가치는 미리 읽은 사람에게 가산점을 주는 데 있지 않다. 모르는 것을 말할 문턱을 낮추되, 당일 처음 온 사람도 질문할 자리를 열어 두는 데 있다.",
             "prompt": {
               "ko": "칼럼을 300자 안팎으로 요약하고 자기 의견을 붙이세요. 글쓴이의 주장과 두 사례의 관계를 살리고, 어디부터 자신의 의견인지 드러내세요.",
               "de": "Fasse die Kolumne auf Koreanisch in rund 300 Schriftzeichen einschließlich deiner Stellungnahme zusammen. Zeige, wie beide Beispiele zur These passen, und kennzeichne deine eigene Sicht.",
               "en": "Summarize the column in about 300 Korean characters including your own view. Connect both cases to the author’s claim and signal where your own judgment begins."
             },
-            "sampleAnswerKo": "글쓴이는 강의 자료를 미리 나눠 주는 목적이 준비한 사람을 가려내는 데 있지 않고, 질문을 꺼내기 쉽게 하는 데 있다고 본다. 아린은 전날 받은 사례 덕분에 자기 일터와 연결해 물을 수 있었다. 하지만 늦게 신청한 소피는 자료가 있는 줄도 몰랐다. 미리 읽을 여유가 있는 사람만 수업에 참여하기 쉬워질 수도 있다는 뜻이다. 나는 예고를 계속하되 강의 첫머리에 그 사례를 다시 보여 주면 좋겠다. 새로 온 사람도 함께 생각할 시간을 주고, 미리 읽은 사람에게는 자기 질문을 더 다듬을 기회를 줄 수 있기 때문이다. 그래야 예고의 취지가 산다.",
+            "sampleAnswerKo": "글쓴이는 강의 자료를 미리 나눠 주는 목적이 준비한 사람을 가려내는 데 있지 않고, 질문을 꺼내기 쉽게 하는 데 있다고 본다. 아린은 전날 받은 사례 덕분에 자기가 일할 때도 그렇게 할 수 있는지 물었다. 하지만 늦게 신청한 소피는 자료가 있는 줄도 몰랐다. 미리 읽을 여유가 있는 사람만 수업에 참여하기 쉬워질 수도 있다는 뜻이다. 나는 예고를 계속하되 강의 첫머리에 그 사례를 다시 보여 주면 좋겠다. 새로 온 사람도 함께 생각할 시간을 주고, 미리 읽은 사람에게는 자기 질문을 더 다듬을 기회를 줄 수 있기 때문이다. 그래야 미리 자료를 보낸 보람이 있다.",
             "criteriaKo": [
               "약 300자 분량으로 글의 주장과 대비되는 두 경험을 자기 말로 압축한다.",
               "칼럼의 해석과 자기 의견을 구분하고 자기 의견에 이유를 붙인다.",
@@ -8190,20 +8531,20 @@
             "skill": "speaking",
             "sourceKo": "[수업용 창작 · 발표 자료] 동네 문화센터는 한정된 저녁 시간에 ‘영상으로 미리 작품을 본 뒤 전시장에서 토론하는 프로그램’을 시험했다. 소피는 영상을 되감아 재료 이름을 익히고 현장에서 작품을 자세히 볼 수 있었다. 아린은 영상에 없던 작품 앞에서 질문하려다가 진행자가 영상 순서대로만 말해 질문을 접었다. 크리스티안은 저녁 근무 뒤에 와서 영상을 볼 시간이 없었다. 전체 참석 인원과 만족도는 기록하지 않았다. 다음 달부터 모든 전시에 이 방식을 적용할지가 회의 안건이다.",
             "prompt": {
-              "ko": "전체 전시에 사전 영상을 도입할지 3분 동안 발표하세요. 자료를 근거로 찬성과 반대를 각각 설명한 뒤 자신의 입장, 적용 조건, 효과를 확인할 방법을 밝히세요.",
-              "de": "Halte einen dreiminütigen Vortrag über die Einführung von Vorbereitungsvideos für alle Ausstellungen. Belege Pro und Kontra mit dem Material. Formuliere deine Position, Bedingungen und eine Möglichkeit zur Überprüfung.",
-              "en": "Give a three-minute presentation on using advance videos for all exhibitions. Use the material for both a supporting and an opposing argument. State your position, conditions and how to assess the outcome."
+              "ko": "전체 전시에 사전 영상을 도입할지 3분 동안 발표하세요. 자료를 근거로 찬성과 반대를 각각 설명하고 자신의 입장을 밝히세요. 누구에게 어떤 조건에서 도움이 될지를 예로 들어 마무리하세요.",
+              "de": "Halte einen dreiminütigen Vortrag über Vorbereitungsvideos für alle Ausstellungen. Belege Pro und Kontra mit Beispielen aus dem Material und beziehe Stellung. Zeige zum Schluss, wem dein Vorschlag unter welchen Bedingungen helfen könnte.",
+              "en": "Give a three-minute presentation on using advance videos for all exhibitions. Support a point for and a point against with examples from the material and state your position. Finish by illustrating whom your proposal could help and under what conditions."
             },
-            "sampleAnswerKo": "저는 사전 영상을 다음 달에도 만들어 보자는 데 찬성합니다. 다만 모든 전시를 영상에 맞춰 진행하자는 데에는 유보할 점이 있습니다. 먼저 이 방법이 누구에게 어떻게 도움이 됐는지 보겠습니다. 소피 씨는 모르는 재료 이름이 나오면 영상을 멈추고 다시 들을 수 있었습니다. 그 덕분에 현장에서는 이름을 외우는 데 시간을 쓰지 않고 작품을 볼 수 있었습니다. 설명을 한 번 놓치면 그다음까지 놓치기 쉬운 분에게는 이 차이가 클 겁니다.\n반면 아린 씨는 영상을 보고 왔는데도 질문을 접었습니다. 영상에 안 나온 작품에서 오히려 궁금한 점이 생겼지만, 진행자가 정한 순서에 그 질문이 들어갈 자리가 없었습니다. 이 사례는 준비를 열심히 하라는 말만으로 해결되지 않습니다. 저녁 근무 뒤에 온 크리스티안 씨처럼 보고 싶어도 볼 시간이 없는 분은 어떨까요? 그분이 설명을 따라오지 못한다면 참여 의지가 부족해서라고 판단해도 될까요? 저는 그렇게 볼 근거가 없다고 생각합니다.\n그래서 우선 한 전시에서 두 가지를 함께 시험해 보기를 제안합니다. 영상은 미리 보내되 현장에서 처음 보는 분에게도 꼭 필요한 재료와 용어는 짧게 소개합시다. 또 안내 중간에 작품 하나를 관객이 고르는 시간을 둡시다. 그 자리에서는 영상에 나온 순서를 따르지 않아도 좋겠습니다. 그러면 예습할 시간을 낸 분은 자기 질문을 깊게 다룰 수 있고, 사전 자료를 못 본 분도 눈앞의 작품부터 이야기를 시작할 수 있습니다.\n마지막으로 어떤 기준으로 결정할지 말씀드리겠습니다. 참석 인원만으로는 누가 질문을 포기했는지 알 수 없습니다. 영상을 본 분과 보지 못한 분 모두에게 하고 싶었지만 못 한 질문이 있었는지 물어봅시다. 그 답과 현장의 질문 기록을 비교한 뒤 다른 전시에도 넓힐지 정하면 좋겠습니다.",
+            "sampleAnswerKo": "저는 사전 영상을 다음 달에도 만들어 보자는 데 찬성합니다. 다만 모든 전시를 영상에 맞춰 진행하자는 데에는 유보할 점이 있습니다. 먼저 이 방법이 누구에게 어떻게 도움이 됐는지 보겠습니다. 소피 씨는 모르는 재료 이름이 나오면 영상을 멈추고 다시 들을 수 있었습니다. 그 덕분에 현장에서는 이름을 외우는 데 시간을 쓰지 않고 작품을 볼 수 있었습니다. 설명을 한 번 놓치면 그다음까지 놓치기 쉬운 분에게는 이 차이가 클 겁니다.\n반면 아린 씨는 영상을 보고 왔는데도 질문을 접었습니다. 영상에 안 나온 작품에서 오히려 궁금한 점이 생겼지만, 진행자가 정한 순서에 그 질문이 들어갈 자리가 없었습니다. 이 사례는 준비를 열심히 하라는 말만으로 해결되지 않습니다. 저녁 근무 뒤에 온 크리스티안 씨처럼 보고 싶어도 볼 시간이 없는 분은 어떨까요? 그분이 설명을 따라오지 못한다면 참여 의지가 부족해서라고 판단해도 될까요? 저는 그렇게 볼 근거가 없다고 생각합니다.\n그래서 우선 한 전시에서 두 가지를 함께 시험해 보기를 제안합니다. 영상은 미리 보내되 현장에서 처음 보는 분에게도 꼭 필요한 재료와 용어는 짧게 소개합시다. 또 안내 중간에 작품 하나를 관객이 고르는 시간을 둡시다. 그 자리에서는 영상에 나온 순서를 따르지 않아도 좋겠습니다. 그러면 예습할 시간을 낸 분은 자기 질문을 깊게 다룰 수 있고, 사전 자료를 못 본 분도 눈앞의 작품부터 이야기를 시작할 수 있습니다.\n다음 달에 크리스티안 씨가 일을 마치고 바로 전시장에 왔다고 생각해 봅시다. 영상을 안 봤어도 눈에 들어온 작품을 고르고 그 자리에서 재료 이야기를 들을 수 있다면 토론에 끼실 수 있겠지요. 소피 씨는 미리 궁금해진 점을 그때 물으실 수 있고요. 두 분이 그렇게 한 작품 앞에서 이야기를 나눌 수 있는 전시부터 시작하자는 것이 제 의견입니다.",
             "criteriaKo": [
               "약 3분 동안 도입·찬성 근거·반대 근거·조건부 결론이 청중에게 들리도록 발표한다.",
               "각 입장을 서로 다른 구체적 경험에 연결하고 제시되지 않은 전체 효과를 단정하지 않는다.",
-              "실행 조건과 확인 기준을 제시한다. 다른 결론도 근거와 조건이 일관되면 인정한다."
+              "찬반 사례를 바탕으로 제안이 누구에게 어떤 조건에서 도움이 될지 설명한다. 다른 결론도 근거와 조건이 일관되면 인정한다."
             ],
             "feedback": {
-              "ko": "중간에 시계를 보고 근거와 결론 모두에 시간을 남겨 두세요. 반대 사례가 제안의 조건을 실제로 바꾸는지, 조사 방법이 놓친 질문을 포착할지 들어 보세요.",
-              "de": "Teile die drei Minuten so ein, dass Belege und Schluss zu hören sind. Prüfe, ob der Einwand deine Bedingungen beeinflusst und ob die Auswertung übergangene Fragen erfasst.",
-              "en": "Pace the three minutes so the evidence and conclusion both get time. Check that the objection shapes your conditions and that the proposed check could uncover unasked questions."
+              "ko": "자료에서 각자의 경험을 정확히 옮겼나요? 마지막에는 영상에서 도움을 받은 사람과 영상을 보지 못한 사람이 모두 따라올 수 있는지, 제안한 운영 방식에 비추어 설명하세요.",
+              "de": "Hast du die Erfahrungen aus dem Material treffend wiedergegeben? Zeig zum Schluss an deinem Vorschlag, wie sowohl Menschen mit hilfreicher Vorbereitung als auch Gäste ohne Vorwissen teilnehmen könnten.",
+              "en": "Represent each person’s experience accurately. In your conclusion, use your proposal to explain how both visitors who benefited from preparing and those who could not watch the video could take part."
             }
           }
         ],
@@ -8214,6 +8555,7 @@
       "cumulativeReviews": []
     },
     {
+      "placementCriterionKo": "사회 현상을 비교하고, 장단점과 관점을 뉴스·강의·수필 같은 장르에 맞게 논의한다.",
       "id": "L10",
       "display": "5-2",
       "cefrLabel": "C1",
@@ -8253,8 +8595,7 @@
           "titleKo": "숏폼 시대의 여가",
           "missionKo": "여가를 보내는 방식이 어떻게 바뀌었는지 예를 들어 설명한다.",
           "canDoIds": [
-            "L10.cd2",
-            "L10.cd4"
+            "L10.cd1"
           ],
           "grammarKeys": [
             "G5:이라든가",
@@ -8271,6 +8612,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[여가와 오락] · 기능[설명하기, 기술하기] · 텍스트[기사, 인터뷰]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "짧은 영상이라든가 온라인 게임이라든가 혼자 즐기는 여가가 늘었다. / 러닝이 유행이라기에 나도 동호회에 가입했다. / 퇴근하기가 바쁘게 휴대폰을 켠다."
@@ -8338,7 +8683,7 @@
         {
           "id": "L10.U02",
           "titleKo": "줄어드는 인구, 달라지는 가족",
-          "missionKo": "저출생·1인 가구 그래프를 해석해 원인과 전망을 쓴다.",
+          "missionKo": "출생아 수와 1인 가구 그래프에서 수와 비율의 변화를 비교하고, 자료가 허용하는 범위에서 전망을 쓴다.",
           "canDoIds": [
             "L10.cd1",
             "L10.cd3"
@@ -8358,6 +8703,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[사회·개인 신상(가족)] · 기능[보고하기, 문제 제기하기] · 텍스트[통계 그래프, 뉴스]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "1인 가구는 생활이 자유로울뿐더러 소비 방식도 다르다. / 여러 지원 정책에도 불구하고 출생아 수는 계속 줄었다. / 이대로라면 시골 학교가 문을 닫게 생겼다."
@@ -8407,15 +8756,15 @@
               "status": "manuscript",
               "skill": "writing",
               "prompt": {
-                "ko": "동네 소식지에 변화와 전망을 쓰세요. 수치 두 종류를 해석하고, 원인에 대한 가설 하나와 그 전망을 점검할 자료를 제시하세요.",
-                "de": "Schreib für das Stadtteilblatt über Entwicklung und Ausblick. Deute zwei Kennzahlen, formuliere eine mögliche Ursache und nenne Daten, mit denen sich dein Ausblick prüfen ließe.",
-                "en": "Write a neighborhood bulletin item about the trend and outlook. Interpret two indicators, propose a possible cause and identify data that could test the outlook."
+                "ko": "동네 소식지에 인구 변화와 전망을 쓰세요. 수와 비율을 비교하고, 조사 노트의 설명이 확인된 사실인지 밝힌 뒤 조건을 붙여 전망하세요.",
+                "de": "Schreib für das Stadtteilblatt über Entwicklung und Ausblick. Vergleiche Zahlen und Anteile. Mach deutlich, ob die Erklärung aus der Erhebungsnotiz belegt ist, und knüpfe deine Prognose an eine Bedingung.",
+                "en": "Write a neighborhood bulletin on population trends and prospects. Compare counts and shares, say whether the explanation in the survey note is established, and make your outlook conditional."
               },
-              "sampleAnswerKo": "가람동은 출생아 수가 40명에서 32명으로 줄었음에도 불구하고 전체 가구 수는 늘었다. 1인 가구도 늘었지만 비율은 그대로였다. 청년의 독립이 이어져 소형 주택 수요가 커질 가능성은 있다. 다만 연령별 전입 자료와 새로 찾는 주택의 크기를 함께 조사해야 이 전망을 가늠할 수 있다.",
+              "sampleAnswerKo": "가람동에서 태어난 아기는 40명에서 32명으로 줄었지만, 1인 가구는 200가구에서 250가구로 늘었다. 전체 가구 수도 늘어 네 집 중 한 집이 혼자 산다는 비율에는 변화가 없다. 조사 노트는 독립한 청년이 늘었을 가능성을 든다. 다만 그래프에는 나이가 나오지 않아 늘어난 50가구가 청년 가구였는지는 알 수 없다. 앞으로도 전체 가구 수가 늘고 지금과 비율이 비슷하다면 혼자 살 집을 찾는 사람도 더 많아질 수 있다.",
               "feedback": {
-                "ko": "출생아 ‘수’를 출생률로 바꾸지 마세요. 전망에는 조건을 붙이고, 제안한 자료가 그 조건을 확인할 수 있는지 보세요.",
-                "de": "Mach aus der Geburtenzahl keine Geburtenrate. Formuliere den Ausblick bedingt und prüfe, ob die vorgeschlagenen Daten dazu passen.",
-                "en": "Keep the birth count distinct from a birth rate. Make the outlook conditional and choose data that would test it."
+                "ko": "출생아 수와 출생률, 1인 가구 수와 그 비율을 구별하세요. 청년 독립은 조사 노트가 제시한 가능성이라는 점이 독자에게 보여야 해요.",
+                "de": "Unterscheide Geburtenzahl und Geburtenrate sowie Zahl und Anteil der Einpersonenhaushalte. Mach deutlich, dass die Notiz den Auszug junger Menschen als mögliche Erklärung nennt.",
+                "en": "Distinguish birth count from birth rate and the number of one-person households from their share. Attribute the suggestion about young people moving out to the survey note."
               }
             }
           }
@@ -8425,7 +8774,6 @@
           "titleKo": "어디에서 살까",
           "missionKo": "수도권과 지방의 생활을 비교하고 살고 싶은 곳을 정한다.",
           "canDoIds": [
-            "L10.cd3",
             "L10.cd4"
           ],
           "grammarKeys": [
@@ -8440,6 +8788,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[주거와 환경(주거비·생활 편의 시설·지역)] · 기능[비교하기, 대조하기] · 텍스트[비교 설명문]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "지방은 서울에 비하여 집값이 싸다는 장점이 있다.(통째 문형) / 살 테면 교통이 좋은 곳에 살아라. / 월세는 비쌀 테지만 출퇴근 시간이 줄어든다."
@@ -8518,6 +8870,10 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[주거와 환경(지역)·예술] · 기능[묘사하기, 진술하기] · 텍스트[공간 리뷰, 소개문]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "낡은 공장이 문화 공간으로 바뀌는 가운데 동네 분위기도 달라졌다. / 이 건물은 옛 모습을 살리면서 쓰임을 바꿨다."
             },
@@ -8583,7 +8939,7 @@
           "titleKo": "기념일과 의례의 변화",
           "missionKo": "결혼식·돌잔치·명절이 어떻게 바뀌고 있는지 설명한다.",
           "canDoIds": [
-            "L10.cd2",
+            "L10.cd1",
             "L10.cd7"
           ],
           "grammarKeys": [
@@ -8598,6 +8954,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[대인 관계·사회] · 기능[서술하기, 추측하기] · 텍스트[칼럼, 대화]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "결혼식은 말할 것도 없고 명절 모습도 많이 바뀌었다. / 의례는 마음이 중요하지 형식이 중요한 것은 아니다. / 설마 명절 문화가 완전히 사라지려고?"
@@ -8627,7 +8987,7 @@
             "vocab_b1_0083",
             "vocab_a1_0018"
           ],
-          "missionSourceKo": "[수업용 창작 · 듣기 진행자용 대본 · 첫 응답 전에는 학습자에게 글을 가려 주세요]\n가족 행사 인터뷰\n아린: 우리 집은 돌잔치 때 식당을 빌리는 대신 집에서 국수를 먹었어요. 먼 친척께는 영상으로 인사드렸고요.\n소피: 그러면 인사하는 순서도 없앴나요?\n아린: 아뇨, 식사 전에 어른들께 아이를 소개하는 순서는 그대로 뒀어요. 준비하는 사람이 식탁에도 좀 앉아 보자고 바꾼 거죠.",
+          "missionSourceKo": "[수업용 창작 · 듣기 진행자용 대본 · 첫 응답 전에는 학습자에게 글을 가려 주세요]\n[낭독 지시] 두 사람이 역할을 나눈다. 질문은 짧게 자연스러운 속도로, 답은 가족 행사의 순서가 들리도록 구절 사이를 두고 읽는다.\n가족 행사 인터뷰\n아린: 우리 집은 돌잔치 때 식당을 빌리는 대신 집에서 국수를 먹었어요. 먼 친척께는 영상으로 인사드렸고요.\n소피: 그러면 인사하는 순서도 없앴나요?\n아린: 아뇨, 식사 전에 어른들께 아이를 소개하는 순서는 그대로 뒀어요. 준비하는 사람이 식탁에도 좀 앉아 보자고 바꾼 거죠.",
           "missionChecks": {
             "comprehension": {
               "status": "manuscript",
@@ -8694,6 +9054,10 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[일과 직업·개인 신상] · 기능[후회 표현하기, 심정 표현하기, 놀람 표현하기, 안도 표현하기] · 텍스트[라디오 다큐멘터리 인터뷰, 에세이]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "일이 많은데도 아무렇지 않은 척했다. / 주변의 걱정에도 불구하고 1년 쉬기로 했다. / 다시는 남의 기준으로 살지 않을 테다. / 그 좋은 회사를 그만두다니! / 후회하지 않는다니 다행이다."
             },
@@ -8721,21 +9085,21 @@
             "vocab_b1_0017",
             "vocab_b1_0083"
           ],
-          "missionSourceKo": "[수업용 창작 · 듣기 진행자용 대본 · 첫 응답 전에는 학습자에게 글을 가려 주세요]\n동창 모임 인터뷰\n소피: 그만두고 나면 여행부터 갈 줄 알았는데, 첫 달에는 잠만 잤어요. 회사에 있을 때도 힘들었는데 괜찮은 척했거든요.\n크리스티안: 그럼 퇴사를 후회해요?\n소피: 쉬기로 한 건 잘했어요. 아쉬운 건 나가기 전에 업무를 나눌 방법을 한 번도 물어보지 않았다는 거예요.",
+          "missionSourceKo": "[수업용 창작 · 듣기 진행자용 대본 · 첫 응답 전에는 학습자에게 글을 가려 주세요]\n[낭독 지시] 두 사람이 역할을 나눈다. 크리스티안은 질문을 한 호흡에 하고, 소피는 결정을 긍정하는 말 뒤 잠시 쉬었다가 아쉬운 점을 말한다.\n라디오 다큐멘터리 〈일을 멈춘 뒤〉 · 인터뷰 발췌\n크리스티안(내레이션): 퇴사를 후회하는지 물으러 소피를 만났습니다.\n소피: 그만두고 나면 여행부터 갈 줄 알았는데, 첫 달에는 잠만 잤어요. 회사에 있을 때도 힘들었는데 괜찮은 척했거든요.\n크리스티안: 그럼 퇴사를 후회해요?\n소피: 쉬기로 한 건 잘했어요. 아쉬운 건 나가기 전에 업무를 나눌 방법을 한 번도 물어보지 않았다는 거예요.\n크리스티안(내레이션): 돌아오는 길에야 제 질문이 너무 좁았다는 생각이 들었습니다.",
           "missionChecks": {
             "comprehension": {
               "status": "manuscript",
               "skill": "listening",
               "prompt": {
-                "ko": "크리스티안의 질문은 후회의 대상을 어떻게 짐작했나요? 소피가 실제로 아쉬워한 것과 대조하세요.",
-                "de": "Was vermutet Christian hinter Sophies Bedauern? Worin unterscheidet sich das von dem, was sie tatsächlich bereut?",
-                "en": "What does Christian think Sophie may regret? Contrast that with what she actually regrets."
+                "ko": "소피는 일을 그만둔 뒤 첫 달을 어떻게 보냈나요? 크리스티안이 끝에 가서 자기 질문을 좁다고 한 이유를 소피의 말에서 찾으세요.",
+                "de": "Wie verbrachte Sophie den ersten Monat nach ihrer Kündigung? Erkläre anhand ihrer Antwort, weshalb Christian seine eigene Frage am Ende zu eng fand.",
+                "en": "How did Sophie spend her first month after quitting? Use her answer to explain why Christian thought his question was too narrow by the end."
               },
-              "sampleAnswerKo": "크리스티안은 퇴사한 선택 자체를 후회하는지 물었다. 소피는 쉰 결정에는 만족하지만 그 전에 업무를 나눌 가능성을 묻지 않은 게 아쉽다고 했다.",
+              "sampleAnswerKo": "소피는 여행할 줄 알았는데 첫 달엔 거의 잠만 잤다고 했다. 크리스티안은 퇴사를 후회하는지 물었지만, 소피는 쉰 결정에는 만족했다. 아쉬운 건 그만두기 전에 일을 나눌 수 있는지 묻지 않은 점이었다.",
               "feedback": {
-                "ko": "‘쉬기로 한 건’ 뒤의 긍정과 ‘아쉬운 건’ 뒤의 내용을 따로 들어 보세요.",
-                "de": "Achte auf die Zustimmung nach 쉬기로 한 건 und darauf, was nach 아쉬운 건 folgt.",
-                "en": "Listen separately to what follows 쉬기로 한 건 and what follows 아쉬운 건."
+                "ko": "첫 달에 하려고 했던 일과 실제로 한 일을 가르세요. 진행자의 첫 질문을 소피의 마지막 대답과 나란히 놓으면 그가 생각을 바꾼 이유가 들려요.",
+                "de": "Unterscheide für den ersten Monat Erwartung und Wirklichkeit. Vergleiche Christians erste Frage mit Sophies letzter Antwort. Was hat er anfangs übersehen?",
+                "en": "Separate what Sophie expected to do that first month from what she actually did. Compare Christian’s first question with her final answer. What had he overlooked?"
               }
             },
             "production": {
@@ -8778,9 +9142,6 @@
             "KP21:grammar:08",
             "KP21:production:08",
             "KP23:listening:01",
-            "KP23:listening:02",
-            "KP23:reading:01",
-            "KP23:writing:01",
             "KP23:speaking:01",
             "KP24:grammar:01",
             "KP24:grammar:03",
@@ -8796,12 +9157,16 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[예술(문학)] · 기능[서술하기, 묘사하기] · 텍스트[수필]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "그 에세이는 문장이 담백한 데다가 여운까지 길다. / 오늘도 버스 창밖으로 계절이 지나갔네. / 천천히 가거라, 하고 할머니는 말씀하셨다. / 산다는 것은 무엇인가. / 하늘이 유난히 맑다."
+              "textKo": "그 에세이는 문장이 담백한 데다가 여운까지 길다. / 오늘도 버스 창밖으로 계절이 지나갔네. / 천천히 가거라, 하고 할머니는 말씀하셨다. / 산다는 것은 무엇인가. / 운동화에 묻은 흙을 보니 모처럼 내 시간을 낸 게 뿌듯했다."
             },
             {
               "labelKo": "핵심 어휘",
-              "textKo": "에세이, 수필, 문장, 일상, 소재, 표현, 감상, 공감, 여운, 담백하다, 진솔하다"
+              "textKo": "에세이, 수필, 문장, 일상, 소재, 표현, 감상, 공감, 여운, 담백하다, 진솔하다, 뿌듯하다"
             },
             {
               "labelKo": "확장 어휘",
@@ -8818,9 +9183,6 @@
           ],
           "adaptSceneTaskIds": [
             "KP23:listening:01",
-            "KP23:listening:02",
-            "KP23:reading:01",
-            "KP23:writing:01",
             "KP23:speaking:01"
           ],
           "w1HeadwordCandidateIds": [
@@ -8828,7 +9190,7 @@
             "vocab_b1_0188",
             "vocab_b2_0241"
           ],
-          "missionSourceKo": "[수업용 창작 자료]\n짧은 수필 〈반쪽〉\n식빵 두 쪽을 굽는 데다가 컵도 늘 두 개를 꺼냈다. 오늘은 컵 하나를 찬장에 도로 넣었다. 빵은 한 쪽만 굽자고 몇 번이나 생각했건만 손은 벌써 두 번째 조각을 집고 있었다. 식은 빵 반쪽을 들고 창가에 섰다. 오늘도 햇빛은 꼭 두 사람이 앉을 만큼 들어왔다.",
+          "missionSourceKo": "[수업용 창작 자료]\n짧은 수필 〈반쪽〉\n식빵 두 쪽을 굽는 데다가 컵도 늘 두 개를 꺼냈다. 오늘은 컵 하나를 찬장에 도로 넣었다. 빵은 한 쪽만 굽자고 몇 번이나 생각했는데도 손은 벌써 두 번째 조각을 집고 있었다. 식은 빵 반쪽을 들고 창가에 섰다. 오늘도 햇빛은 꼭 두 사람이 앉을 만큼 들어왔다.",
           "missionChecks": {
             "comprehension": {
               "status": "manuscript",
@@ -8853,7 +9215,7 @@
                 "de": "Schreib einen kurzen Essay über einen veränderten Alltag. Lass denselben Gegenstand am Anfang und am Ende auftauchen, am Ende aber anders wirken.",
                 "en": "Write a short personal essay about a changed routine. Return to the same object at the end and let it carry a different feeling."
               },
-              "sampleAnswerKo": "버스를 놓칠까 봐 현관에 늘 운동화를 내놓았다. 재택근무 첫날에도 끈부터 묶었다가 웃었다. 오후가 길어진 데다가 목소리를 들을 일까지 줄어들던 어느 날, 다시 그 끈을 묶었다. 이번에는 놓칠 버스가 없었다. 걷고 싶어서 나갔다.",
+              "sampleAnswerKo": "버스를 놓칠까 봐 현관에 늘 운동화를 내놓았다. 재택근무 첫날에도 끈부터 묶었다가 웃었다. 오후가 길어진 데다가 목소리를 들을 일까지 줄어들던 어느 날, 다시 그 끈을 묶었다. 버스 정류장을 그냥 지나 천천히 한 바퀴 돌았다. 돌아와 운동화에 묻은 흙을 보니 모처럼 내 시간을 낸 게 뿌듯했다.",
               "feedback": {
                 "ko": "‘외로웠다’ 같은 설명이 없어도 돼요. 처음과 끝의 행동이나 맥락이 사물의 느낌을 바꾸는지 살펴보세요.",
                 "de": "Du musst das Gefühl nicht ausdrücklich benennen. Prüfe, wie Handlung oder Zusammenhang dem Gegenstand am Ende eine andere Bedeutung geben.",
@@ -8867,7 +9229,6 @@
           "titleKo": "신조어와 세대",
           "missionKo": "신조어·줄임말이 세대 간 소통에 주는 영향을 논한다.",
           "canDoIds": [
-            "L10.cd2",
             "L10.cd4"
           ],
           "grammarKeys": [
@@ -8889,6 +9250,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[전문 분야(언어학)·사회] · 기능[문제 제기하기, 경고하기] · 텍스트[강연, 칼럼]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "줄임말만 쓰다가는 부모 세대와 대화가 끊길 수도 있다. / 이 말도 곧 유행이 지나려나 보다. / 모르는 말을 아는 척하느니 차라리 물어보겠다. / 친구가 같이 배우자기에 신조어 사전을 찾아봤다."
@@ -8924,7 +9289,7 @@
                 "de": "Was hat der Vater missverstanden, und was blieb Hyeonu unklar? Warum erklärt ein Generationsunterschied allein nicht beide Reaktionen?",
                 "en": "What did the father misunderstand, and what was Hyeonu unsure about? Why is a generation gap alone an insufficient explanation?"
               },
-              "sampleAnswerKo": "아버지는 신청 자격을 오해했다. 현우는 줄임말의 뜻은 알았지만 사진이 필수인지 알 수 없었다. 단어를 아는 사람에게도 공지의 행동 지침이 모호했다.",
+              "sampleAnswerKo": "아버지는 신청 자격을 오해했다. 현우는 줄임말의 뜻은 알았지만 사진이 필수인지 알 수 없었다. 단어를 아는 사람도 공지만 봐서는 무엇을 꼭 해야 하는지 알기 어려웠다.",
               "feedback": {
                 "ko": "낯선 단어와 불명확한 요청은 다른 문제예요. 두 사람의 나이를 비교할 자료는 없어요.",
                 "de": "Trenne das unbekannte Wort von der unklaren Aufforderung. Zum Alter der beiden im Vergleich gibt es keine Angaben.",
@@ -8953,8 +9318,7 @@
           "titleKo": "작은 발명, 큰 변화",
           "missionKo": "생활을 바꾼 발명품이나 스타트업 아이디어를 소개한다.",
           "canDoIds": [
-            "L10.cd1",
-            "L10.cd4"
+            "L10.cd1"
           ],
           "grammarKeys": [
             "G5:-는 가운데"
@@ -8967,6 +9331,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[전문 분야(과학)·일과 직업] · 기능[설명하기, 제안하기] · 텍스트[인터뷰, 제품 소개]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "많은 사람이 지켜보는 가운데 새 제품이 공개되었다. / 그는 생활 속 불편을 줄이려고 기발한 물건을 만들었다."
@@ -9036,10 +9404,9 @@
         {
           "id": "L10.U10",
           "titleKo": "생활 속 과학",
-          "missionKo": "생활 과학 상식을 강연처럼 설명한다.",
+          "missionKo": "짧은 과학 강연에서 실험의 결과를 비교하고 가능한 이유를 관찰 사실과 구별해 말한다.",
           "canDoIds": [
-            "L10.cd1",
-            "L10.cd3"
+            "L10.cd1"
           ],
           "grammarKeys": [
             "G5:-다가는",
@@ -9051,6 +9418,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[전문 분야(과학)] · 기능[설명하기, 경고하기] · 텍스트[과학 강연, 생활 정보]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "전문가라면 몰라도 일반인은 그 원리를 알기 어렵다. / 냉장고 문을 자주 열다가는 전기를 낭비하게 된다."
@@ -9088,7 +9459,7 @@
                 "de": "Vergleiche, um wie viele Grad das Wasser abkühlte. Trenne den beobachteten Befund von der Frage, was man zur Erklärung noch prüfen müsste.",
                 "en": "Compare the temperature drops. Separate the observation from what else would need checking to explain how it happened."
               },
-              "sampleAnswerKo": "뚜껑을 덮은 쪽은 8도, 열린 쪽은 14도 내려갔다. 이 조건에서는 덮은 쪽이 덜 식었다. 차이 중 얼마가 증발 때문인지는 물이 줄어든 양 등을 재지 않아 가려내기 어렵다.",
+              "sampleAnswerKo": "뚜껑을 덮은 쪽은 8도, 열린 쪽은 14도 내려갔다. 이 조건에서는 덮은 쪽이 덜 식었다. 열린 컵에서 물이 수증기로 더 많이 빠져나갔는지는 물의 양을 재지 않아 알기 어렵다.",
               "feedback": {
                 "ko": "마지막 온도와 하락 폭은 달라요. 두 측정값만으로 열이 빠져나간 경로별 몫을 나눌 수는 없어요.",
                 "de": "Endtemperatur und Temperaturabfall sind verschieden. Aus den zwei Werten lassen sich die einzelnen Wege des Wärmeverlusts nicht beziffern.",
@@ -9099,15 +9470,15 @@
               "status": "manuscript",
               "skill": "speaking",
               "prompt": {
-                "ko": "과학 교실에서 짧게 발표하세요. 실험 결과와 가능한 설명을 청중에게 풀어 주고, 조건을 바꿀 때 주의할 점이나 후속 실험 하나를 덧붙이세요.",
-                "de": "Halte einen kurzen Vortrag für den Kurs. Erkläre das Ergebnis und eine mögliche Deutung und ergänze einen Vorbehalt bei veränderten Bedingungen oder einen Folgeversuch.",
-                "en": "Give a short talk to the class. Explain the result and a possible explanation, then add a caveat about changed conditions or a follow-up test."
+                "ko": "과학 교실에서 짧게 발표하세요. 두 컵의 결과를 숫자로 비교하고, 가능한 이유 하나를 들어 무엇을 관찰했고 무엇을 추측하는지 청중에게 설명하세요.",
+                "de": "Halte einen kurzen Vortrag im Kurs. Vergleiche die beiden Becher anhand der Messwerte und nenne einen möglichen Grund. Mach für dein Publikum deutlich, was beobachtet wurde und was eine Vermutung ist.",
+                "en": "Give a short talk to the class. Compare the two cups using the readings and give one possible reason for the difference. Make clear to your listeners what was observed and what you infer."
               },
-              "sampleAnswerKo": "같은 물을 담았는데 열린 컵이 6도 더 많이 식었습니다. 뚜껑을 덮어 물이 공기 중으로 덜 빠져나간 영향도 있었을 수 있습니다. 같은 컵이라면 몰라도 모양이 다른 컵끼리 비교하면 뚜껑의 영향만 보기 어렵겠지요. 다음에는 컵의 무게도 실험 전후에 재 보겠습니다.",
+              "sampleAnswerKo": "두 컵 모두 처음엔 60도였습니다. 15분 뒤 뚜껑을 덮은 쪽은 8도, 열린 쪽은 14도 내려갔습니다. 이 조건에서는 열린 컵이 6도 더 많이 식은 셈입니다. 열린 쪽에서 물이 수증기로 더 많이 빠져나가면서 빨리 식었을 수 있습니다. 다만 온도만 쟀으니 물이 실제로 얼마나 줄었는지는 모릅니다.",
               "feedback": {
-                "ko": "듣는 사람이 숫자의 뜻과 추측의 강도를 구별할 수 있게 말하세요. 후속 확인은 가능한 설명을 실제로 점검해야 해요.",
-                "de": "Lass erkennen, was die Zahlen zeigen und was eine mögliche Erklärung ist. Ein Folgeversuch sollte diese Erklärung prüfen.",
-                "en": "Make it clear what the figures show and what remains a possible explanation. A follow-up should test that explanation."
+                "ko": "같은 출발 온도와 15분 뒤의 차이를 듣는 사람이 따라갈 수 있게 말하세요. 가능한 이유에는 ‘영향이 있었을 수 있다’처럼 추측임을 알리는 표현이 어울려요.",
+                "de": "Nimm dein Publikum von der gleichen Ausgangstemperatur bis zum Unterschied nach 15 Minuten mit. Kennzeichne den möglichen Grund sprachlich als Vermutung.",
+                "en": "Walk your listeners from the shared starting temperature to the difference after 15 minutes. Phrase your possible reason as a hypothesis."
               }
             }
           }
@@ -9127,7 +9498,7 @@
               "de": "Verfasse für das Stadtteilblatt eine Grafikauswertung mit rund 600 koreanischen Schriftzeichen. Beschreibe alle drei Termine, unterscheide Zahl und Quote der Anwesenden, erörtere eine mögliche Erklärung zur Terminänderung samt Grenze und formuliere eine Frage für die nächste Erhebung.",
               "en": "Write a graph commentary of about 600 Korean characters for the bulletin. Cover all three sessions, distinguish attendance counts from rates, discuss a possible explanation involving the schedule and its limits, and pose a follow-up question."
             },
-            "sampleAnswerKo": "가람동 공방 저녁반에 신청한 사람은 첫 회 40명에서 둘째 회 50명, 셋째 회 60명으로 꾸준히 늘었다. 실제 참석 인원도 계속 늘어난 것은 아니다. 첫 두 회에는 신청자가 열 명 늘었는데도 온 사람은 각각 30명이었다. 그 결과 신청자 가운데 참석한 비율은 첫 회 75%에서 둘째 회 60%로 낮아졌다. 셋째 회에는 45명이 와서 참석 인원이 가장 많았지만, 참석률은 75%로 첫 회와 같았다. 신청 규모와 참석률을 함께 보아야 ‘가장 많이 왔다’는 말의 의미가 분명해진다.\n셋째 회가 금요일 밤 여덟 시에 열린 점은 눈여겨볼 만하다. 여섯 시에 오기 어려웠던 사람이 늦은 시간에는 일을 마치고 올 수 있었을지도 모른다. 그러나 요일과 시각이 동시에 바뀌었고 누가 다시 신청했는지도 모른다. 숫자만으로 금요일이 좋았는지, 시작이 늦어서 좋았는지 가르기는 어렵다. 다음에는 신청한 뒤 오지 못한 사람에게도 어떤 요일과 시각이면 참석할 수 있었는지 물어보자. 같은 요일에 시작 시각을 달리한 반도 운영해 본다면 시간 변경이 실제로 누구에게 도움이 되는지 한 걸음 더 살필 수 있다. 같은 사람이 여러 번 왔는지도 확인하면 관심을 보인 사람이 늘었는지, 꾸준히 온 사람이 늘었는지도 나누어 볼 수 있다.",
+            "sampleAnswerKo": "가람동 공방 저녁반에 신청한 사람은 첫 회 40명에서 둘째 회 50명, 셋째 회 60명으로 꾸준히 늘었다. 실제 참석 인원도 계속 늘어난 것은 아니다. 첫 두 회에는 신청자가 열 명 늘었는데도 온 사람은 각각 30명이었다. 그 결과 신청자 가운데 참석한 비율은 첫 회 75%에서 둘째 회 60%로 낮아졌다. 셋째 회에는 45명이 와서 참석 인원이 가장 많았지만, 참석률은 75%로 첫 회와 같았다. 신청 규모와 참석률을 함께 보아야 ‘가장 많이 왔다’는 말의 의미가 분명해진다.\n셋째 회가 금요일 밤 여덟 시에 열린 점은 눈여겨볼 만하다. 여섯 시에 오기 어려웠던 사람이 늦은 시간에는 일을 마치고 올 수 있었을지도 모른다. 그러나 요일과 시각이 동시에 바뀌었고 누가 다시 신청했는지도 모른다. 숫자만으로 금요일이 좋았는지, 시작이 늦어서 좋았는지 가르기는 어렵다. 다음에는 신청한 뒤 오지 못한 사람에게도 어떤 요일과 시각이면 참석할 수 있었는지 물어보자. 셋째 회에 온 사람에게도 이전 회차에 신청한 적이 있는지 물어보면 좋겠다. 계속 오던 사람이 이번에도 온 것인지, 지난번에는 못 왔던 사람이 저녁 여덟 시라서 올 수 있었는지에 따라 이 숫자가 들려주는 이야기는 달라질 것이다.",
             "criteriaKo": [
               "세 회차 수치의 방향과 참석률 75%·60%·75%를 해석하고 인원과 비율을 구분한다.",
               "약 600자의 기사체 글에서 관찰, 시간 변경에 대한 가설, 자료의 한계를 구분한다.",
@@ -9189,6 +9560,7 @@
       "cumulativeReviews": []
     },
     {
+      "placementCriterionKo": "복합 자료를 요약·분석하고, 근거의 강도를 조절하며 논증한다.",
       "id": "L11",
       "display": "6-1",
       "cefrLabel": "C2",
@@ -9224,8 +9596,7 @@
           "titleKo": "성격 유형의 함정",
           "missionKo": "성격 유형 검사로 사람을 단정하는 일반화를 비판한다.",
           "canDoIds": [
-            "L11.cd1",
-            "L11.cd5"
+            "L11.cd6"
           ],
           "grammarKeys": [
             "G6:-건대",
@@ -9239,6 +9610,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[전문 분야(심리학)·개인 신상(성격)] · 기능[반대하기, 문제 제기하기] · 텍스트[칼럼, 토론]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "내향형이라고 해서 사람을 싫어하는 것은 아니다.(통째 문형) / 네 글자로 사람을 판단하는 것은 성급하기 짝이 없다. / 생각건대 성격은 상황에 따라 달라진다."
@@ -9306,8 +9681,7 @@
           "titleKo": "선택의 심리",
           "missionKo": "미루기·충동구매 같은 행동의 원인을 분석하고 바꾸는 방법을 충고한다.",
           "canDoIds": [
-            "L11.cd1",
-            "L11.cd2"
+            "L11.cd1"
           ],
           "grammarKeys": [
             "G6:-은들",
@@ -9327,6 +9701,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[전문 분야(심리학)] · 기능[설명하기, 충고하기] · 텍스트[강연, 자기계발 칼럼]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "억지로 할 바에야 차라리 계획을 다시 세우는 게 낫다. / 지금 후회한들 시간이 돌아오지는 않는다. / 공부를 할라치면 꼭 알림이 울린다. / 계획을 세우고도 미루기 일쑤이다."
@@ -9394,8 +9772,7 @@
           "titleKo": "기업의 생존과 신뢰",
           "missionKo": "위기에 빠진 기업이 신뢰를 지키는 방법을 토론한다.",
           "canDoIds": [
-            "L11.cd2",
-            "L11.cd5"
+            "L11.cd6"
           ],
           "grammarKeys": [
             "G6:-자면1",
@@ -9412,6 +9789,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[사회(경제)·일과 직업] · 기능[진술하기, 반대하기] · 텍스트[경제 기사, 토론]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "손해를 보는 한이 있어도 고객의 신뢰는 지켜야 한다. / 시장에서 살아남자면 변화를 받아들여야 한다. / 모두가 어려운 마당에 경영진만 성과급을 받을 수는 없다."
@@ -9478,8 +9859,9 @@
           "titleKo": "일의 미래",
           "missionKo": "자동화·플랫폼 노동에 대해 조건을 붙인 정책을 제안한다.",
           "canDoIds": [
-            "L11.cd3",
-            "L11.cd5"
+            "L11.cd1",
+            "L11.cd2",
+            "L11.cd3"
           ],
           "grammarKeys": [
             "G6:-느니만큼",
@@ -9497,12 +9879,16 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[일과 직업·사회(제도)] · 기능[제안하기, 의무 표현하기] · 텍스트[정책 보고서, 강연]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "자동화는 확대하되 일자리를 잃는 사람을 위한 교육도 마련해야 한다. / 기술이 빨리 바뀌느니만큼 직업 교육도 바뀌어야 한다. / 일을 대충 해 치우는 방식으로는 경쟁할 수 없다."
             },
             {
               "labelKo": "핵심 어휘",
-              "textKo": "자동화, 노동, 일자리, 고용, 플랫폼, 배달, 임금, 보호, 제도, 전환, 대체하다, 전망"
+              "textKo": "자동화, 노동, 일자리, 직무, 고용, 플랫폼, 배달, 임금, 보호, 제도, 전환, 대체하다, 전망"
             },
             {
               "labelKo": "확장 어휘",
@@ -9547,7 +9933,7 @@
                 "de": "Schlage in der Anhörung Bedingungen für die automatische Zuteilung vor. Wer ist zuständig, wann soll ein Einwand möglich sein und woran würdest du die Regel prüfen?",
                 "en": "Propose conditions for automated assignment at the meeting. Name the responsible party, when an objection could be raised and a criterion for reviewing your proposal."
               },
-              "sampleAnswerKo": "자동 배정은 유지하되 대기 시간이 평소보다 크게 늘어난 사람은 플랫폼에 배정 기록 확인을 요청할 수 있게 합시다. 플랫폼은 기록을 검토한 뒤 이유와 정정 여부를 당사자에게 알려야 합니다. 한 달 뒤 요청 처리에 걸린 시간과 정정된 건을 함께 보고 제도가 제 역할을 하는지 살펴보죠.",
+              "sampleAnswerKo": "자동 배정은 유지하되 대기 시간이 평소보다 크게 늘어난 사람은 플랫폼에 배정 기록 확인을 요청할 수 있게 합시다. 배정 기록을 검토하고 당사자에게 결과를 설명하는 일을 담당자의 정식 직무로 정해야 합니다. 한 달 뒤 요청 처리에 걸린 시간과 정정된 건을 함께 보고 제도가 제 역할을 하는지 살펴보죠.",
               "feedback": {
                 "ko": "제안과 이미 있는 제도를 혼동하지 않도록 말하세요. 전체 평균이 좋아져도 개별 문제를 놓칠 수 있다는 반론에 답해야 해요.",
                 "de": "Kennzeichne deinen Vorschlag als solchen. Er sollte auf den Einwand antworten, dass bessere Durchschnittswerte Einzelfälle verdecken können.",
@@ -9559,10 +9945,9 @@
         {
           "id": "L11.U05",
           "titleKo": "폭염과 도시",
-          "missionKo": "기후 변화에 적응하는 도시들의 방법을 비교한다.",
+          "missionKo": "두 도시의 폭염 대책을 비교해 한 지역에 맞게 고치고, 예상 반론을 검토할 때 비교할 조건과 들을 사람을 정한다.",
           "canDoIds": [
-            "L11.cd1",
-            "L11.cd4"
+            "L11.cd6"
           ],
           "grammarKeys": [
             "G6:-기로서니",
@@ -9577,8 +9962,12 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[기후·주거와 환경(지리·지역)] · 기능[비교하기, 추측하기] · 텍스트[다큐멘터리, 비교 설명문]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "이런 폭염이라면 도시의 설계부터 바꿔야 한다. / 덥기로서니 하루 종일 에어컨만 켤 수는 없다. / 나무 그늘이 많은 도시는 기온이 훨씬 낮다."
+              "textKo": "이런 폭염이라면 도시의 설계부터 바꿔야 한다. / 방 안이 시원하기로서니 계단을 오르기 어려운 사람까지 그곳에서 쉴 수 있는 것은 아니다. / 어느 쉼터를 더 쉽게 찾는지 알려면 비슷하게 더운 날, 같은 시간대에 살펴봐야 한다."
             },
             {
               "labelKo": "핵심 어휘",
@@ -9619,11 +10008,11 @@
               "status": "manuscript",
               "skill": "writing",
               "prompt": {
-                "ko": "언덕 주택가 주민 회의에 제안서를 쓰세요. 두 도시 중 한 방법을 골라 지형에 맞게 고치고, 예상 반론과 이를 확인할 방법을 붙이세요.",
-                "de": "Schreib für die Versammlung im Hangviertel. Passe eine der beiden Maßnahmen an das Gelände an. Greife einen Einwand auf und schlage vor, wie er sich prüfen lässt.",
-                "en": "Write to the hillside residents’ meeting. Adapt one city’s measure to the terrain, address an objection and suggest how to test it."
+                "ko": "언덕 주택가 주민 회의에 제안서를 쓰세요. 한 도시의 대책을 지형에 맞게 고치고 예상 반론을 제시하세요. 그 반론을 검토하려면 어떤 조건에서 무엇을 비교하고 누구에게 물을지 정하세요.",
+                "de": "Schreib einen Vorschlag für die Versammlung im Hangviertel. Passe eine Maßnahme an das Gelände an und greife einen möglichen Einwand auf. Erkläre, was du unter welchen Bedingungen vergleichen und wen du dazu befragen würdest.",
+                "en": "Write a proposal for a hillside residents’ meeting. Adapt one city’s measure to the terrain and address a possible objection. Specify what you would compare, under what conditions, and whom you would ask."
               },
-              "sampleAnswerKo": "언덕 위 방에 냉방이 잘되기로서니 계단을 오르기 어려운 분들까지 쉴 수 있는 것은 아니다. 아래쪽에도 작은 쉼터를 시범 운영하자. 두 곳으로 나누면 이용자가 드물 거라는 반론이 있을 수 있다. 방문 인원만 세지 말고 문밖까지 나오기 어려웠던 주민에게도 그 이유를 물어보자.",
+              "sampleAnswerKo": "언덕 위 방이 시원하기로서니 계단을 오르기 어려운 분들까지 그곳에서 쉴 수 있는 것은 아니다. 아래쪽에도 작은 쉼터를 시범 운영하자. 두 곳으로 나누면 기존 이용자만 흩어질 거라는 반론이 있을 수 있다. 새 쉼터를 열기 전후에 비슷하게 더운 날, 같은 시간대를 골라 두 곳을 합쳐 몇 명이 왔는지 비교하자. 방문 숫자만 보면 전에는 못 왔던 사람이 새로 왔는지 알 수 없다. 처음 온 분과 여전히 못 오는 주민에게 이동 경로도 물어보자.",
               "feedback": {
                 "ko": "예상 반론을 실제 주민의 발언처럼 인용하지 마세요. 검증 방법은 찾아온 사람 이외의 경험까지 담을 수 있어야 해요.",
                 "de": "Kennzeichne den Einwand als mögliche Reaktion. Die Prüfung sollte auch diejenigen erreichen, die nicht zur Einrichtung kommen.",
@@ -9637,7 +10026,6 @@
           "titleKo": "탄소 중립의 조건",
           "missionKo": "개인의 실천과 정부·기업의 책임 가운데 무엇이 먼저인지 논한다.",
           "canDoIds": [
-            "L11.cd2",
             "L11.cd6"
           ],
           "grammarKeys": [
@@ -9657,6 +10045,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[사회(제도)·기후] · 기능[진술하기, 경고하기] · 텍스트[기사, 토론]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "기후 위기는 이 시대 최대의 과제라고 해도 과언이 아니다.(통째 문형) / 개인이 실천하려도 대안이 없으면 어렵다. / 결국 정부라야 큰 변화를 만들 수 있다는 주장도 있다."
@@ -9746,6 +10138,10 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[사회·전문 분야(철학)] · 기능[서술하기, 진술하기] · 텍스트[다큐멘터리, 감상평]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "많은 시민이 기록을 남겼기에 진실이 알려질 수 있었다.(통째 문형) / 그토록 기다렸건만 끝내 가족을 만나지 못한 사람도 있었다. / 그 영화에 과장이라고는 찾아볼 수 없었다."
             },
@@ -9809,7 +10205,8 @@
           "missionKo": "한국 음식이 세계로 퍼진 과정과 그 의미를 분석한다.",
           "canDoIds": [
             "L11.cd1",
-            "L11.cd3"
+            "L11.cd3",
+            "L11.cd4"
           ],
           "grammarKeys": [
             "G6:깨나",
@@ -9824,8 +10221,12 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[식음료·사회(국제 관계)] · 기능[설명하기, 기술하기] · 텍스트[강연, 기사]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "김치는 나라를 막론하고 사랑받는 음식이 되었다. / 그는 한국 음식에 대해서는 지식 깨나 있는 사람이다. / 현지 입맛에 맞게 바뀌면서 대중화되었다."
+              "textKo": "이 모임에서는 국적을 막론하고 누구나 자기 집에서 쓰는 채소를 가져왔다. / 지역마다 다른 김밥 속을 설명하는 걸 보니 이쪽에 지식깨나 있는 모양이다. / 한 모임의 경험만으로 다른 지역에서도 김밥이 같은 이유로 인기를 얻었다고 보기는 어렵다."
             },
             {
               "labelKo": "핵심 어휘",
@@ -9888,8 +10289,7 @@
           "titleKo": "생성형 AI와 창작",
           "missionKo": "AI가 만든 작품의 저작권과 창작의 의미를 토론한다.",
           "canDoIds": [
-            "L11.cd2",
-            "L11.cd4"
+            "L11.cd6"
           ],
           "grammarKeys": [
             "G6:-으리라",
@@ -9906,6 +10306,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[전문 분야(과학)·예술] · 기능[문제 제기하기, 반대하기] · 텍스트[강연, 토론]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "불가능하리라 여겨지던 일이 현실이 되었다. / AI가 창작을 돕는다던가 위협한다던가 의견이 엇갈린다. / AI 작품도 창작물이라는 주장에는 근거가 필요하다."
@@ -9970,8 +10374,8 @@
           "titleKo": "데이터와 개인 정보",
           "missionKo": "맞춤형 서비스의 편리함과 개인 정보 보호의 균형을 논한다.",
           "canDoIds": [
-            "L11.cd5",
-            "L11.cd6"
+            "L11.cd1",
+            "L11.cd3"
           ],
           "grammarKeys": [
             "G6:-자면2"
@@ -9987,6 +10391,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[사회(제도)·전문 분야] · 기능[동의하기, 반대하기] · 텍스트[칼럼, 이용 약관]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "말하자면 우리는 편리함과 정보를 맞바꾸고 있는 셈이다. / 약관을 다 읽자면 하루가 걸린다. / 편리하다고 해서 모든 정보를 제공해야 하는 것은 아니다."
@@ -10130,6 +10538,7 @@
       "cumulativeReviews": []
     },
     {
+      "placementCriterionKo": "정의·분류·반론을 청자와 장르에 맞게 다시 짜고, 문학과 전통 문체까지 해석해 현대어로 옮긴다.",
       "id": "L12",
       "display": "6-2",
       "cefrLabel": "C2",
@@ -10177,8 +10586,12 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[사회·전문 분야(철학)] · 기능[설명하기, 비교하기] · 텍스트[학술 개론, 강연]"
+            },
+            {
               "labelKo": "핵심 표현",
-              "textKo": "고맥락 문화란 말보다 상황과 관계가 의미를 전하는 문화를 말한다.(통째 문형) / 한국 직장에서는 회의 전에 의견을 미리 맞추는 경향이 있다.(통째 문형) / 같은 말이라도 문화에 따라 다르게 해석된다."
+              "textKo": "간접 요청이란 원하는 행동을 바로 말하지 않고 상대가 상황에서 알아듣도록 하는 말이다.(통째 문형) / 일정이 어렵다는 말을 날짜를 바꿔 달라는 뜻으로 받아들이는 사람도 있다. / 한 번의 대화로 그 모임 전체에 그런 경향이 있다고 말하기는 어렵다."
             },
             {
               "labelKo": "핵심 어휘",
@@ -10225,15 +10638,15 @@
               "status": "manuscript",
               "skill": "writing",
               "prompt": {
-                "ko": "다음 모임 진행자를 위해 짧은 메모를 쓰세요. 오해가 생긴 이유를 설명하고 상대의 의도를 확인할 말을 제안하세요.",
-                "de": "Schreib der nächsten Gesprächsleitung eine kurze Notiz. Erkläre das Missverständnis und schlage eine klärende Rückfrage vor.",
-                "en": "Write a short note for the next facilitator. Explain the misunderstanding and propose a question to clarify intent."
+                "ko": "다음 모임 진행자를 위해 ‘간접 요청’을 자기 말로 정의하세요. 그 정의로 두 해석이 갈린 이유를 설명하고, 어느 쪽도 탓하지 않고 뜻을 확인할 질문을 적으세요.",
+                "de": "Erkläre der nächsten Gesprächsleitung in eigenen Worten, was eine indirekte Bitte ist. Zeige daran, wie beide Deutungen zustande kamen, und formuliere eine Rückfrage, die niemandem einen Vorwurf macht.",
+                "en": "Explain to the next facilitator, in your own words, what an indirect request is. Use your definition to account for both readings and suggest a question that checks the speaker’s intent without blaming either person."
               },
-              "sampleAnswerKo": "날짜가 어렵다는 말에서 요청까지 알아들어야 하는지가 두 사람에게 달랐다. 다음에는 “날짜를 바꾸면 참석할 수 있다는 말씀이세요?”라고 확인할 수 있다. 이 사례 하나를 집단 전체의 문화로 일반화하기는 어렵다.",
+              "sampleAnswerKo": "간접 요청이란 원하는 행동을 바로 말하지 않고 상대가 상황에서 알아듣도록 하는 말이다. 현우는 그날 참석하기 어렵다고 말하면 날짜를 바꿔 달라는 뜻이 전해지리라 생각했다. 아린에게는 그가 자기 사정만 알린 것으로 들렸다. 다음에는 “날짜를 바꾸면 참석할 수 있다는 말씀이세요?” 하고 물어보면 두 가능성을 모두 열어 둘 수 있다.",
               "feedback": {
-                "ko": "발언의 두 해석과 실제 쓸 수 있는 확인 질문이 있으면 돼요. 국적만으로 의도를 단정하지 않아요.",
-                "de": "Erkläre die zwei Lesarten und formuliere eine verwendbare Rückfrage. Die Herkunft allein belegt keine Absicht.",
-                "en": "Explain both readings and give a usable clarifying question. Nationality alone does not establish intent."
+                "ko": "정의에서 말로 밝힌 내용과 추론할 행동을 나누고, 두 사람의 실제 말에 적용하세요. 확인 질문은 상대가 다른 뜻이었다고 답할 여지를 남겨야 해요.",
+                "de": "Unterscheide in deiner Definition das Gesagte von der erbetenen Handlung. Beziehe beides auf den Wortwechsel und lass mit deiner Rückfrage Raum für eine andere Absicht.",
+                "en": "Distinguish what is said from the action listeners are meant to infer. Apply both parts to the exchange and leave room for a different intention in your question."
               }
             }
           }
@@ -10243,7 +10656,7 @@
           "titleKo": "말 속의 사회",
           "missionKo": "호칭·존댓말·외래어 사용으로 한국 사회의 관계 구조를 분석한다.",
           "canDoIds": [
-            "L12.cd2",
+            "L12.cd1",
             "L12.cd5"
           ],
           "grammarKeys": [
@@ -10262,12 +10675,16 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[전문 분야(언어학)] · 기능[기술하기, 문제 제기하기] · 텍스트[칼럼, 학술 요약]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "한국어 높임법은 상대 높임과 주체 높임으로 나뉠 수 있다.(통째 문형) / 직함으로 부른다는 것은 관계를 드러낸다는 뜻이다. / 선배라고 다 반말을 해도 되는 것은 아니다. / 영어를 섞는다고 세련돼 보이지는 않는다."
             },
             {
               "labelKo": "핵심 어휘",
-              "textKo": "호칭, 존댓말, 반말, 높임법, 위계, 직함, 외래어, 관계, 반영하다, 사회"
+              "textKo": "호칭, 존댓말, 반말, 높임법, 위계, 직함, 외래어, 관계, 반영하다, 사회, 신세"
             },
             {
               "labelKo": "확장 어휘",
@@ -10282,6 +10699,10 @@
               "textKo": "**-거들랑2** 소설 속 오랜 친구가 «난 그 별명이 더 편하거들랑.» 하고 자기 마음을 털어놓는다. 문장이 여기서 끝난다. 현대의 친근한 말로 이유를 풀면? → 나는 그 별명이 더 편하거든. 친한 사이의 인물 말투로 읽는다."
             },
             {
+              "labelKo": "보충 예문",
+              "textKo": "“현우 님, 지난번에 제 발표를 대신 맡아 주셔서 신세를 졌어요.” 여기서 ‘신세를 지다’는 구체적인 도움을 받았다는 뜻이다. 감사 인사만으로 상대에게 최종 결정권이 있다고 볼 수 있는지 인터뷰의 다른 발언과 대조한다."
+            },
+            {
               "labelKo": "발음",
               "textKo": "인용어 강조"
             }
@@ -10294,7 +10715,7 @@
             "vocab_b1_0005",
             "vocab_b1_0003"
           ],
-          "missionSourceKo": "[수업용 창작 · 듣기 진행자용 대본 · 첫 응답 전에는 학습자에게 글을 가려 주세요]\n협업 공간의 호칭에 관한 인터뷰\n아린: 우리 모임에서 직함 대신 이름에 ‘님’을 붙이자고 했어요. 회의 때 제가 ‘현우 님, 이 부분은 다시 보시면 좋겠어요’라고 했더니 누구나 의견을 말할 수 있게 됐다고들 하더라고요.\n현우: 부르는 말은 바뀌었죠. 그런데 최종안은 전처럼 제 확인을 거쳐야 했어요. 이름을 부른다고 결정하는 순서도 달라진 걸까요?",
+          "missionSourceKo": "[수업용 창작 · 듣기 진행자용 대본 · 첫 응답 전에는 학습자에게 글을 가려 주세요]\n시사 라디오 대담 · 협업 공간에서 호칭을 바꾸면 무엇이 달라질까?\n아린: 우리 모임에서 직함 대신 이름에 ‘님’을 붙이자고 했어요. 지난 발표를 현우 님이 대신 맡아 주셔서 “지난번엔 신세를 졌어요” 하고 인사했죠. 그러고는 회의 때 제가 ‘현우 님, 이 부분은 다시 보시면 좋겠어요’라고 했더니 누구나 의견을 말할 수 있게 됐다고들 하더라고요.\n현우: 부르는 말은 바뀌었죠. 그런데 최종안은 전처럼 제 확인을 거쳐야 했어요. 이름을 부른다고 결정하는 순서도 달라진 걸까요?",
           "missionChecks": {
             "comprehension": {
               "status": "manuscript",
@@ -10315,15 +10736,15 @@
               "status": "manuscript",
               "skill": "speaking",
               "prompt": {
-                "ko": "두 사람의 시각을 모임에서 중재하세요. 공유하는 사실, 해석이 갈리는 지점, 관계 변화 여부를 살필 관찰 질문을 하나씩 말하세요.",
-                "de": "Vermittle im Gespräch zwischen beiden. Nenne einen gemeinsamen Befund, den strittigen Schluss und eine Beobachtungsfrage zur Veränderung der Beziehungen.",
-                "en": "Mediate between the speakers. State one shared finding, the disputed interpretation and an observation question about changes in relationships."
+                "ko": "모임에서 두 사람의 시각을 중재하세요. 아린이 어떤 도움에 고마움을 표했는지 짚고, 이견을 낼 수 있는 분위기와 결정 권한을 구별하세요. 두 시각을 함께 살필 질문으로 마무리하세요.",
+                "de": "Vermittle im Gespräch zwischen beiden. Erkläre, für welche Hilfe Arin sich bedankt hat. Unterscheide zwischen der Möglichkeit, Widerspruch zu äußern, und der Befugnis zu entscheiden. Schließe mit einer Frage, die beide Sichtweisen aufgreift.",
+                "en": "Mediate between the two speakers. Say what help Arin thanked Hyeonu for. Distinguish being able to voice disagreement from having the authority to decide. Finish with a question that addresses both perspectives."
               },
-              "sampleAnswerKo": "두 분 다 직함 대신 이름을 쓴다는 점에는 동의하시네요. 아린 님은 이견을 말하는 분위기를, 현우 님은 최종 확인 권한을 보고 계신 것 같아요. 다음 회의에서 제안에 반대하는 말이 누구에게서 나오고 그 말이 최종안에 어떻게 반영되는지 살펴보면 어떨까요?",
+              "sampleAnswerKo": "아린 님이 신세를 졌다고 하신 건 현우 님이 지난 발표를 대신 맡아 주셨기 때문이죠. 그러고도 수정 의견을 낼 수 있었다는 게 아린 님께는 변화였고요. 현우 님은 최종 확인은 여전히 본인 몫이었다고 하시네요. 다음 회의에서는 누가 이견을 내는지, 또 그 이견을 반영할지는 누가 정하는지 함께 살펴보면 어떨까요?",
               "feedback": {
-                "ko": "한 사람을 상대의 말을 반박하는 역할로만 만들지 마세요. 서로 다른 주장이 어떤 관찰로 함께 검토될지 제안하세요.",
-                "de": "Behandle die zweite Position nicht bloß als Widerspruch. Schlage eine Beobachtung vor, die beide Gesichtspunkte erfasst.",
-                "en": "Don’t reduce either position to a contradiction. Suggest an observation that addresses both perspectives."
+                "ko": "감사 인사의 근거는 대신 맡아 준 발표예요. 그 인사만으로 지시할 권한까지 추론하지 마세요. 마지막 질문이 발언 기회와 최종 결정권을 모두 다루면 돼요.",
+                "de": "Der Dank gilt dem übernommenen Vortrag. Daraus allein folgt keine Weisungsbefugnis. Die Schlussfrage sollte sowohl die Mitsprache als auch die letzte Entscheidung erfassen.",
+                "en": "The thanks are for taking over the presentation. That does not in itself establish authority to give orders. Address both the opportunity to speak and the final decision in your last question."
               }
             }
           }
@@ -10333,8 +10754,7 @@
           "titleKo": "플랫폼 시대의 소비자",
           "missionKo": "소비자 권리와 플랫폼 기업의 책임을 논한다.",
           "canDoIds": [
-            "L12.cd1",
-            "L12.cd3"
+            "L12.cd5"
           ],
           "grammarKeys": [
             "G6:-을망정"
@@ -10345,6 +10765,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[사회(경제)·쇼핑] · 기능[진술하기, 반대하기] · 텍스트[시사 대담, 소비자 보고서]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "무엇을 사느냐는 무엇을 믿느냐에 달려 있다.(통째 문형) / 조금 비쌀망정 믿을 수 있는 판매자를 고르겠다. / 별점과 리뷰가 조작된다면 시장의 신뢰가 무너진다."
@@ -10417,6 +10841,10 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[사회(정치·경제·제도)] · 기능[진술하기, 동의하기] · 텍스트[사설, 정책 토론]"
+            },
+            {
               "labelKo": "핵심 표현",
               "textKo": "시장이 커지는 만큼 책임도 커진다. / 혁신은 장려하되 독점은 막아야 한다. / 규제가 지나치면 새 기업이 자라기 어렵다."
             },
@@ -10442,21 +10870,21 @@
             "vocab_c1_0181",
             "vocab_b2_0044"
           ],
-          "missionSourceKo": "가상의 장터 앱은 자체 상품을 검색 결과 맨 위에 놓았다. 입점 상인은 노출 순위의 근거를 공개해 달라고 했다. 운영사는 계산식을 전부 공개하면 순위 조작이 쉬워진다고 답했다. 이용자가 두 상품을 어떻게 비교하는지에 관한 자료는 아직 없다.",
+          "missionSourceKo": "[수업용 가상 자료 · 장터 앱 검색 순위 공개 시범 운영안]\n제1항(현행 배치) 운영사는 자체 상품을 검색 결과 맨 위에 놓고 있다.\n제2항(검토할 사항) 입점 상인은 노출 순위의 근거를 공개해 달라고 했다. 운영사는 계산식을 전부 공개하면 순위 조작이 쉬워진다고 답했다. 공개 범위는 아직 정하지 않았다.\n부기(미조사 항목) 이용자가 두 상품을 어떻게 비교하는지에 관한 자료는 아직 없다.",
           "missionChecks": {
             "comprehension": {
               "status": "manuscript",
               "skill": "reading",
               "prompt": {
-                "ko": "양측이 각각 우려하는 문제는 무엇이며, 지문만으로 판단할 수 없는 영향은 무엇인가요?",
-                "de": "Welche Bedenken haben Händler und Betreiber jeweils? Welche Auswirkung lässt sich aus dem Text nicht ableiten?",
-                "en": "What does each side fear, and what effect cannot be inferred from the text?"
+                "ko": "운영안에서 이미 시행하는 것과 검토 중인 것을 가르세요. 상인과 운영사는 각각 무엇을 우려하며, 부기에서 측정하지 않았다고 밝힌 영향은 무엇인가요?",
+                "de": "Was gilt laut Entwurf schon, was ist noch offen? Welche Bedenken haben Händler und Betreiber jeweils, und welche Auswirkung wurde laut Anmerkung noch nicht untersucht?",
+                "en": "What is already in place under the draft, and what is still under discussion? What does each side fear, and which effect does the note say has yet to be measured?"
               },
-              "sampleAnswerKo": "상인은 자체 상품 우대와 불투명한 순위를, 운영사는 순위 조작 가능성을 우려한다. 이 배치가 구매 선택을 얼마나 바꾸는지는 자료가 없다.",
+              "sampleAnswerKo": "자체 상품의 우선 노출은 현행 방식이고, 순위 근거의 공개 범위는 검토 중이다. 상인은 순위가 불투명한 점을, 운영사는 순위가 조작될 가능성을 우려한다. 노출 순서가 이용자의 구매 선택을 얼마나 바꾸는지는 조사하지 않았다.",
               "feedback": {
-                "ko": "각자의 이해와 아직 측정하지 않은 구매 영향을 구별하세요.",
-                "de": "Trenne die Interessen beider Seiten von der noch ungeklärten Wirkung auf Kaufentscheidungen.",
-                "en": "Distinguish each side’s interest from the unmeasured effect on purchasing decisions."
+                "ko": "제1항의 현행 방식, 제2항의 양측 의견과 미결 사항, 부기의 조사 공백을 각각 찾아보세요. 상인의 요구를 확정한 규정으로 읽지 않도록 해요.",
+                "de": "Unterscheide die bestehende Regel in Abschnitt 1, die Positionen und die offene Frage in Abschnitt 2 sowie die Forschungslücke in der Anmerkung. Die Forderung der Händler ist noch kein Beschluss.",
+                "en": "Distinguish current practice in section 1, the positions and open question in section 2, and the missing evidence in the note. The merchants’ request has yet to be adopted."
               }
             },
             "production": {
@@ -10481,13 +10909,16 @@
           "titleKo": "마음의 건강과 사회",
           "missionKo": "정신 건강을 개인이 아닌 사회의 문제로 분석한다.",
           "canDoIds": [
-            "L12.cd1",
             "L12.cd6"
           ],
           "grammarKeys": [],
           "taskIds": [],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[건강·사회(제도)] · 기능[문제 제기하기, 설명하기] · 텍스트[보도, 보고서]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "고립은 개인의 성격 문제가 아니라는 점에서 사회가 함께 풀어야 한다. / 모두가 지친 마당에 상담 비용까지 개인에게 맡길 수는 없다."
@@ -10553,8 +10984,8 @@
           "titleKo": "지속 가능한 식탁",
           "missionKo": "대체 식품과 음식물 쓰레기 정책을 평가하고 제안한다.",
           "canDoIds": [
-            "L12.cd1",
-            "L12.cd2"
+            "L12.cd3",
+            "L12.cd5"
           ],
           "grammarKeys": [
             "G6:-을망정"
@@ -10562,6 +10993,10 @@
           "taskIds": [],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[식음료·사회] · 기능[진술하기, 제안하기] · 텍스트[보고서, 기사]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "이 정책은 버려지는 음식을 줄이는 데 목적이 있다.(통째 문형) / 맛이 조금 덜할망정 환경에는 낫다. / 소비자의 선택이 바뀌어야 생산도 바뀐다."
@@ -10626,17 +11061,24 @@
           "titleKo": "여론과 미디어 리터러시",
           "missionKo": "여론 조사와 뉴스 보도의 신뢰도를 분석한다.",
           "canDoIds": [
-            "L12.cd1",
-            "L12.cd5"
+            "L12.cd6"
           ],
           "grammarKeys": [],
           "taskIds": [
+            "KP20:writing:01",
+            "KP23:listening:02",
+            "KP23:reading:01",
+            "KP23:writing:01",
             "KP28:listening:01",
             "KP28:reading:01",
             "KP28:writing:01"
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[사회(여론·정치)] · 기능[확인하기, 반대하기] · 텍스트[여론 조사 보도, 대담]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "여론 조사란 표본을 통해 전체 의견을 추정하는 것을 말한다.(통째 문형) / 표본이 작다면 결과를 그대로 믿기 어렵다. / 제목만 보고 판단하는 습관이 가짜 뉴스를 키운다."
@@ -10657,6 +11099,11 @@
               "labelKo": "발음",
               "textKo": "수치·비율 읽기"
             }
+          ],
+          "adaptSceneTaskIds": [
+            "KP23:listening:02",
+            "KP23:reading:01",
+            "KP23:writing:01"
           ],
           "w1HeadwordCandidateIds": [
             "vocab_c1_0241",
@@ -10702,7 +11149,6 @@
           "titleKo": "리더십과 변화",
           "missionKo": "사회를 바꾼 인물의 삶을 평전 형식으로 쓴다.",
           "canDoIds": [
-            "L12.cd5",
             "L12.cd6"
           ],
           "grammarKeys": [],
@@ -10711,6 +11157,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[사회·개인 신상] · 기능[서술하기, 진술하기] · 텍스트[평전, 인터뷰]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "그는 한 사건을 계기로 사회 운동에 뛰어들게 되었다.(통째 문형) / 현장을 아는 사람이라야 바른 결정을 내릴 수 있다. / 그의 헌신은 많은 사람에게 영향을 주었다."
@@ -10774,7 +11224,7 @@
         {
           "id": "L12.U09",
           "titleKo": "한국 문학 읽기",
-          "missionKo": "현대 단편 소설이나 시를 읽고 인물과 주제를 감상한다.",
+          "missionKo": "현대 단편 소설이나 시의 한 장면을 두 가지로 읽고, 각 해석을 뒷받침하는 표현을 대조해 자기 해석을 옹호한다.",
           "canDoIds": [
             "L12.cd4"
           ],
@@ -10794,6 +11244,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[예술(문학)] · 기능[묘사하기, 심정 표현하기] · 텍스트[단편 소설, 시]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "주인공은 가난할망정 비굴하게 살지는 않겠다고 다짐한다. / 이 시는 짧은 행 안에 긴 그리움을 담고 있다. / 작가는 평범한 하루를 통해 상실을 이야기한다."
@@ -10851,7 +11305,7 @@
                 "de": "Schreib für den Lesekreis. Deute den verbliebenen Namen oder die weiße Hand als Symbol und wäge deine Lesart anhand des Textes gegen eine andere ab.",
                 "en": "Write for a reading group. Read the remaining name or white hand as a symbol and weigh your interpretation against another using the text."
               },
-              "sampleAnswerKo": "하얀 손은 떠나는 사람이 끝내 가지고 나간 흔적처럼 보인다. 아린이 남의 이름을 지울 권리가 없다고 느꼈을 뿐이라는 해석도 가능하다. 그렇게 읽을망정 ‘한참 서 있다가’라는 망설임까지 지나칠 수는 없다. 내게는 교실의 마지막 장면을 자기 손으로 끝내지 못한 사람의 마음이 더 오래 남았다.",
+              "sampleAnswerKo": "하얀 손을 보며 나는 아린이 교실을 떠나도 그날의 흔적은 가져가게 된다고 읽었다. 남의 이름을 지울 권리가 없어서 손을 뗐다는 해석도 가능하다. 실제로 아린이 지운 건 자기 이름뿐이다. 하지만 그 설명만으로는 왜 칠판 앞에 “한참 서 있다가” 바람이 지워 줄 거라고 말하는지 풀리지 않는다. 바람마저 창밖에서만 분다는 마지막 문장 때문에 내게는 떠나기를 망설이는 마음이 더 크게 다가왔다.",
               "feedback": {
                 "ko": "상징의 뜻을 사전처럼 하나로 고정하지 마세요. 다른 읽기를 인정하면서 자기 쪽에 더 무게를 주는 구절을 고르세요.",
                 "de": "Lege das Symbol nicht auf eine feste Bedeutung fest. Nimm die andere Lesart ernst und nenne die Stelle, die für deine spricht.",
@@ -10865,8 +11319,7 @@
           "titleKo": "비평 쓰기",
           "missionKo": "영화·웹툰·소설 한 편을 골라 비평문을 쓴다.",
           "canDoIds": [
-            "L12.cd2",
-            "L12.cd4"
+            "L12.cd2"
           ],
           "grammarKeys": [
             "G6:-노라면"
@@ -10883,6 +11336,10 @@
           ],
           "status": "manuscript",
           "teachingNotes": [
+            {
+              "labelKo": "표준",
+              "textKo": "주제[예술] · 기능[진술하기, 평가(칭찬하기·반대하기)] · 텍스트[평론]"
+            },
             {
               "labelKo": "핵심 표현",
               "textKo": "이 작품은 시대의 고통을 외면하지 않았다는 점에서 의미가 있다. / 가난할지언정 비굴하지 않겠다는 인물의 태도가 작품의 중심이다.(통째 문형) / 이 장면을 보노라면 오래 잊었던 얼굴이 떠오른다."
@@ -11040,16 +11497,20 @@
           "status": "manuscript",
           "teachingNotes": [
             {
+              "labelKo": "표준",
+              "textKo": "주제[예술(문학)·전문 분야(언어학)] · 기능[수정하기, 설명하기] · 텍스트[사극 대사, 옛 소설]"
+            },
+            {
               "labelKo": "핵심 표현(이해)",
               "textKo": "자네, 어디 가는가? → 너 어디 가? / 이리 오시오. → 이리 오세요. / 내 반드시 돌아오리라. → 저는 반드시 돌아올 거예요. / 비가 오거들랑 쉬어 가게. → 비가 오면 쉬었다 가."
             },
             {
               "labelKo": "핵심 어휘",
-              "textKo": "자네, 그대, 하게체, 하오체, 사극, 옛말, 문어체"
+              "textKo": "하게체, 하오체, 사극, 옛말, 문어체"
             },
             {
               "labelKo": "확장 어휘",
-              "textKo": "하소서체, 고어"
+              "textKo": "자네, 그대, 하소서체, 고어"
             },
             {
               "labelKo": "문법",
@@ -11065,7 +11526,7 @@
             },
             {
               "labelKo": "특수",
-              "textKo": "이해와 현대어로 바꾸기가 목표다. 산출은 사극 역할극 안에서만 한다."
+              "textKo": "옛말을 듣고 질문·권유·다짐을 알아본다. 역할극과 관문에서는 같은 관계와 의도를 살린 현대 한국어 대사를 직접 말하거나 쓴다."
             },
             {
               "labelKo": "발음",

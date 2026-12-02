@@ -7,16 +7,9 @@ import json
 import re
 from pathlib import Path
 
-from check_intro_specs import CANON, CLUSTERS, JAMO, reading_pairs, spelling, unit_rows, validate
+from check_intro_specs import CANON, CLUSTERS, JAMO, reading_cards, spelling, unit_rows, validate
 
 ASSET = CANON.parents[3] / "assets" / "data" / "hangul_l00.json"
-
-
-def reading_data(field: str) -> list[dict[str, str]]:
-    return [
-        {"text": text} if sound is None else {"text": text, "sound": sound}
-        for text, sound in reading_pairs(field)
-    ]
 
 
 def introduction(lesson: str) -> dict:
@@ -225,7 +218,7 @@ def build(document: str, lesson: str) -> dict:
             "titleKo": title,
             "principleKo": principle,
             "newLetters": [letter for letter in letters if letter in JAMO],
-            "reading": reading_data(examples),
+            "reading": reading_cards(examples),
             "transfer": {"id": f"{unit_id}.transfer", "word": word, "actionKo": action, "skillKo": skill},
             "reviewAfter": order in review_after,
         })

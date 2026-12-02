@@ -2,6 +2,8 @@
 
 ⛔ **콘텐츠를 추가·수정하기 전에 §B(레벨 프로필)·§C(판정 절차)·§D(작성 규칙)를 읽는다.**
 
+입문과 1-1~6-2 교재의 단원 배정에는 이 기준과 [13단계의 주제·기능·어휘 배정 절차](curriculum/level_canon/README.md#23-주제단어표현을-한-단원에-놓는-판단-순서)를 함께 쓴다.
+
 > **v2 확정.** 이 문서는 2026-09-16 "Bible v2 확정 + relevel 1차" PR에서
 > `docs/CONTENT_LEVEL_BIBLE_v2_DRAFT.md`(Fable 설계, Sonnet 물질화)와
 > `docs/data/level_bible/V2_jin_decisions.md`의 9건 결정(Jin: 전부 Fable

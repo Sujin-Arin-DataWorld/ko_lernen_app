@@ -589,7 +589,7 @@
     }
   },
   "L03.U06": {
-    "sourceKo": "현우: 오늘 낮에는 따뜻해요. 저녁에는 쌀쌀할 거예요.\n소피: 그래요? 그럼 겉옷을 가져가야 돼요. 어제부터 기침도 나요.",
+    "sourceKo": "현우: 오늘 낮에는 따뜻해요. 저녁에는 쌀쌀할 거예요.\n소피: 그래요? 그럼 모자를 가져가야겠어요. 어제부터 기침도 나요.",
     "comprehension": {
       "skill": "listening",
       "prompt": {
@@ -597,25 +597,25 @@
         "de": "Hör zu, ohne das Skript mitzulesen. Was nimmt Sophie zum Anziehen mit? Welches Wetter erwartet Hyeonu für den Abend? Welche Beschwerden hat Sophie?",
         "en": "Listen without looking at the script. What will Sophie take to wear? What weather does Hyeonu expect this evening? What symptom does Sophie have?"
       },
-      "sampleAnswerKo": "겉옷을 가져가요. 저녁에는 쌀쌀할 거예요. 소피는 기침이 나요.",
+      "sampleAnswerKo": "모자를 가져가요. 저녁에는 쌀쌀할 거예요. 소피는 기침이 나요.",
       "feedback": {
-        "ko": "현우는 저녁에 쌀쌀할 거라고 했어요. 소피는 겉옷을 챙기고, 어제부터 기침이 난다고 했어요.",
-        "de": "Hyeonu erwartet einen kühlen Abend. Sophie nimmt etwas zum Überziehen mit und hat seit gestern Husten.",
-        "en": "Hyeonu expects a chilly evening. Sophie is taking an extra layer and has had a cough since yesterday."
+        "ko": "저녁에는 쌀쌀할 거예요. 그래서 소피는 모자를 가져가요. 어제부터 기침도 나요.",
+        "de": "Am Abend soll es kühl werden. Sophie nimmt deshalb eine Mütze mit. Seit gestern hat sie auch Husten.",
+        "en": "It will probably be chilly this evening, so Sophie is taking a hat. She’s also had a cough since yesterday."
       }
     },
     "production": {
       "skill": "speaking",
       "prompt": {
-        "ko": "밖에서 만나기로 했는데 오늘은 춥고 목이 아파요. 현우에게 몸 상태를 말하고, 날씨를 이유로 안에서 만나자고 제안하세요.",
-        "de": "Ihr wollt euch draußen treffen. Heute ist es kalt und dir tut der Hals weh. Sag Hyeonu, wie es dir geht, und schlag wegen der Kälte einen Treffpunkt drinnen vor.",
-        "en": "You planned to meet outside. It is cold today and you have a sore throat. Tell Hyeonu how you feel and suggest meeting indoors because of the cold."
+        "ko": "오늘 현우와 공원에서 산책하기로 했어요. 아침에 열이 나서 집에서 쉬어야 해요. 현우에게 몸 상태를 설명하고 다음에 같이 가자고 하세요.",
+        "de": "Du wolltest heute mit Hyeonu im Park spazieren gehen. Du hast seit heute Morgen Fieber und musst dich zu Hause ausruhen. Erklär Hyeonu, wie es dir geht, und schlag einen anderen Tag vor.",
+        "en": "You planned to go for a walk in the park with Hyeonu today. You’ve had a fever since this morning and need to rest at home. Tell Hyeonu how you feel and suggest going another day."
       },
-      "sampleAnswerKo": "목이 좀 아파요. 오늘은 추우니까 안에서 만날까요?",
+      "sampleAnswerKo": "아침부터 열이 나요. 오늘은 집에서 쉬어야 해요. 다음에 같이 갈까요?",
       "feedback": {
-        "ko": "목 상태와 추운 날씨를 모두 알려 주세요. ‘밖이 추워서 카페에서 만나고 싶어요’도 이유와 제안이 전달돼요.",
-        "de": "Nenne Halsweh und Kälte. Auch 밖이 추워서 카페에서 만나고 싶어요 erklärt, warum du lieber drinnen wärst.",
-        "en": "Mention the sore throat and the cold. 밖이 추워서 카페에서 만나고 싶어요 also explains why you would prefer to meet indoors."
+        "ko": "‘열이 나서 오늘은 못 가요. 다음에 같이 걸을까요?’처럼 말해도 돼요. 몸 상태와 다음 제안을 모두 전하세요.",
+        "de": "Mit 열이 나서 오늘은 못 가요 erklärst du deine Absage. Frag dann, ob ihr ein anderes Mal gehen könnt.",
+        "en": "열이 나서 오늘은 못 가요 explains why you can’t go. Then ask if you can go another time."
       }
     }
   },
@@ -628,11 +628,11 @@
         "de": "Hör zu, ohne das Skript mitzulesen. Für welche Uhrzeit und welchen Platz bittet Maria um eine Reservierung?",
         "en": "Listen without looking at the script. What time and what kind of table does Maria ask to reserve?"
       },
-      "sampleAnswerKo": "일곱 시에 창가 자리요.",
+      "sampleAnswerKo": "일곱 시에 창문 옆 자리요.",
       "feedback": {
-        "ko": "여섯 시에도 자리는 있지만 창가는 일곱 시부터예요. 마리아가 고른 것은 일곱 시 창가 자리예요.",
-        "de": "Schon um sechs ist ein Tisch frei. Einen Platz am Fenster gibt es ab sieben. Maria wählt den Fensterplatz um sieben.",
-        "en": "There is a table at six. A window table is available from seven. Maria chooses the window table at seven."
+        "ko": "창가는 창문 옆이에요. 마리아는 그 자리가 있는 일곱 시를 골랐어요.",
+        "de": "창가 heißt „am Fenster“. Maria wählt sieben Uhr, weil dann ein Platz am Fenster frei ist.",
+        "en": "창가 means “by the window.” Maria chooses seven because a window table is available then."
       }
     },
     "production": {

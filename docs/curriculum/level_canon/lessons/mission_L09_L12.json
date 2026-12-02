@@ -31,7 +31,7 @@
     }
   },
   "L09.U03": {
-    "sourceKo": "[수업용 창작 자료]\n야간 강좌 운영 일지\n첫 주에 마리아는 작문 과제를 AI에 넣어 문장을 통째로 고쳤다. 다음 날 왜 그 조사를 썼느냐는 질문에는 답하지 못했다. 둘째 주에는 자기가 쓴 두 문장을 먼저 비교하고, 뜻이 어떻게 달라지는지만 도구에 물었다. 수업 때는 도구가 내놓은 예문 하나에 오히려 반례를 들었다.",
+    "sourceKo": "[수업용 창작 자료]\n야간 강좌 운영 일지\n첫 주에 마리아는 AI로 조사 하나만 고치려다가 도구가 써 준 문장으로 한 단락을 전부 바꿨다. 다음 날 왜 그 조사를 썼느냐는 질문에는 답하지 못했다. 둘째 주에는 자기가 쓴 두 문장을 먼저 비교하고, 뜻이 어떻게 달라지는지만 도구에 물었다. 수업 때는 도구가 내놓은 예문 하나에 오히려 반례를 들었다.",
     "comprehension": {
       "skill": "reading",
       "prompt": {
@@ -53,7 +53,7 @@
         "de": "Empfiehl im Kursrundbrief einen Umgang mit KI. Beziehe dich auf das Kurstagebuch und erläutere einen Nutzen und ein Risiko der Abhängigkeit.",
         "en": "Recommend a way to use AI in the course newsletter. Refer to the log and explain both a useful role and a risk of dependence."
       },
-      "sampleAnswerKo": "마리아는 첫 주에는 고친 이유조차 설명하지 못했다. 도구가 답을 내놓는다는 것이 곧 내가 배웠다는 뜻은 아니다. 먼저 자기 문장을 쓰고 두 표현의 차이를 물어보면, 답을 그대로 옮기는 대신 그 설명에 다시 질문할 수 있다.",
+      "sampleAnswerKo": "마리아는 조사 하나만 고친다는 것이 한 단락을 전부 바꿨고, 이튿날에는 고친 이유조차 설명하지 못했다. 둘째 주처럼 먼저 자기 문장을 쓰고 두 표현의 차이를 물어보면 어떨까. 도구가 대신 쓰게 두는 것보다 설명이 맞는지 스스로 따져 볼 기회가 생긴다.",
       "feedback": {
         "ko": "한 사람의 사례가 보여 주는 범위를 지키세요. 어떤 단계에서 누가 판단하는지 드러나면 제안이 구체적이에요.",
         "de": "Bleib bei dem, was der Einzelfall zeigt. Sag, wer in welchem Schritt die sprachliche Entscheidung trifft.",
@@ -84,7 +84,7 @@
         "de": "Arin zieht vielleicht in drei Monaten um. Stelle als Arin die Entscheidung über den Rabatt höflich zurück und frage nach einer Bedingung, die für deine Wahl wichtig ist.",
         "en": "Arin might move in three months. As Arin, politely hold off on the discount and ask about one condition that matters to your decision."
       },
-      "sampleAnswerKo": "요금이 조금 내려갈지라도 일 년 약정은 지금 결정하기 어려워요. 석 달 뒤에 이사하면 같은 조건으로 새 주소에서도 쓸 수 있을까요?",
+      "sampleAnswerKo": "요금이 조금 내려갈지라도 지금 일 년 계약을 다시 맺기는 어려워요. 석 달 뒤에 이사하면 같은 조건으로 새 주소에서도 쓸 수 있을까요?",
       "feedback": {
         "ko": "보류를 수락이나 즉시 해지로 바꾸지 마세요. 이사 가능성이 왜 그 질문을 낳는지 들리면 돼요.",
         "de": "Lass die Entscheidung offen. Deine Rückfrage sollte erkennen lassen, warum ein möglicher Umzug für die Wahl wichtig ist.",
@@ -155,7 +155,7 @@
     }
   },
   "L09.U07": {
-    "sourceKo": "[수업용 창작 자료]\n창작곡 〈문턱〉의 두 절\n1절 “떠난 네가 돌아오면 / 문 앞에 불 하나 켜 둘게”\n2절 “돌아오지 않는 날도 / 내 발밑에 불 하나 켜 둘게”\n소피의 감상 노트에는 “같은 불인데 두 번째는 덜 춥게 들렸다”라고 쓰여 있다.",
+    "sourceKo": "[수업용 창작 자료]\n창작곡 〈문턱〉의 두 절\n1절 “떠난 네가 돌아오면 / 문 앞에 불 하나 켜 둘게”\n2절 “돌아오지 않는 날도 / 내 발밑에 불 하나 켜 둘게”\n소피의 감상 노트에는 “같은 불인데 두 번째는 덜 춥게 들렸다”라고 쓰여 있다.\n동네 창작곡 공모전에서 상을 받은 작곡자는 수상 소감에서 “밤길에서 누군가를 기다리던 생각이 났어요”라고 했다.",
     "comprehension": {
       "skill": "reading",
       "prompt": {
@@ -163,7 +163,7 @@
         "de": "Wo brennt das Licht jeweils und für wen? Deute Sophies Höreindruck anhand dieser Verschiebung.",
         "en": "Where is the light in each verse, and who is it for? Use that shift to interpret Sophie’s reaction."
       },
-      "sampleAnswerKo": "문 앞의 불은 돌아올 사람에게 길을 보여 주지만 발밑의 불은 남은 화자의 걸음을 비추는 듯하다. 기다림 속에서도 자기를 돌보는 기색이 느껴져 덜 쓸쓸하게 들렸을 수 있다.",
+      "sampleAnswerKo": "문 앞의 불은 돌아올 사람에게 길을 보여 주지만 발밑의 불은 기다리는 사람의 걸음을 비추는 듯하다. 그 사람이 이제 자기 길도 살피기 시작한 것 같아 소피에게는 덜 쓸쓸하게 들렸을 수 있다.",
       "feedback": {
         "ko": "‘덜 춥다’의 뜻을 가사 속 단서로 설명하세요. 다른 해석도 두 절의 변화와 맞으면 돼요.",
         "de": "Erkläre 덜 춥다 mit einem Hinweis aus dem Lied. Auch andere Lesarten passen, wenn sie den Wechsel zwischen den Strophen erklären.",
@@ -173,15 +173,15 @@
     "production": {
       "skill": "writing",
       "prompt": {
-        "ko": "음악 모임 게시판에 이 노래를 소개하세요. 마음에 남은 표현을 직접 인용하고, 다른 사람이 다르게 들을 여지가 있는 부분도 짚으세요.",
-        "de": "Stell das Lied im Musikforum vor. Zitiere eine Formulierung, die dir nachgeht, und zeig, wo jemand anders das Lied anders hören könnte.",
-        "en": "Introduce the song to a music group. Quote a phrase that stayed with you and identify a detail someone might hear differently."
+        "ko": "음악 모임에 이 노래를 소개하세요. 작곡자의 수상 소감을 전하고, 자신에게 특히 마음에 남은 가사 한 구절과 그 이유를 쓰세요.",
+        "de": "Stell das Lied im Musikforum vor. Berichte, von welcher Erinnerung in der Dankesrede die Rede war. Zitiere eine Zeile, die dir nachgeht, und erkläre, warum.",
+        "en": "Introduce the song to your music group. Report what the songwriter said when accepting the award. Quote a line that stayed with you and say why."
       },
-      "sampleAnswerKo": "〈문턱〉에서 가장 오래 남았던 말은 ‘내 발밑에’였다. 내게는 노래 속 인물이 마침내 자기 길을 보려는 것처럼 들렸다. 다만 여전히 불을 켜 둔다는 데 귀를 기울이면 기다림이 끝나지 않았다는 노래로도 들린다.",
+      "sampleAnswerKo": "〈문턱〉의 작곡자는 수상 소감에서 누군가를 기다리던 밤을 떠올렸다고 했다. 내게 가장 오래 남았던 말은 2절의 ‘내 발밑에’였다. 처음엔 돌아올 사람에게 길을 밝혀 주더니 이번에는 불빛이 기다리는 사람의 발도 비춰 주는 듯했다.",
       "feedback": {
-        "ko": "좋고 싫다는 말에서 한 걸음 더 나아가세요. 자기 해석과 다른 해석이 어느 말에 기대는지 각각 밝혀 주세요.",
-        "de": "Geh über ein Geschmacksurteil hinaus. Zeig für beide Lesarten, auf welche Worte sie sich stützen.",
-        "en": "Go beyond whether you liked it. Show which words support each reading."
+        "ko": "수상 소감에서 들은 이야기와 자신이 가사를 듣고 느낀 점이 구별되나요? 어느 구절에서 그런 느낌을 받았는지 짚으세요.",
+        "de": "Ist erkennbar, was bei der Preisverleihung gesagt wurde und was du selbst im Lied hörst? Zeig, welche Textstelle deinen Eindruck erklärt.",
+        "en": "Make it clear which words came from the award speech and which impression is yours. Point to the lyric behind it."
       }
     }
   },
@@ -217,7 +217,7 @@
     }
   },
   "L09.U09": {
-    "sourceKo": "[수업용 창작 · 듣기 진행자용 대본 · 첫 응답 전에는 학습자에게 글을 가려 주세요]\n대담\n크리스티안: 시간이 남으면 행복할 줄 알았는데, 일정을 다 비운 주말엔 뭘 할지 몰라 자꾸 남들 사진만 봤어요.\n소피: 전 반대였어요. 오랜만에 빈 오후가 생겼는데 아무한테도 답장 안 해도 되는 게 그렇게 좋더라고요.\n크리스티안: 듣고 보니 빈 시간 자체보다 그 시간을 어떻게 느끼느냐가 문제였네요.",
+    "sourceKo": "[수업용 창작 · 듣기 진행자용 대본 · 첫 응답 전에는 학습자에게 글을 가려 주세요]\n생활 정보 방송 대담 · 주말을 비워 두면 더 행복할까?\n크리스티안: 시간이 남으면 행복할 줄 알았는데, 일정을 다 비운 주말엔 뭘 할지 몰라 자꾸 남들 사진만 봤어요.\n소피: 전 반대였어요. 오랜만에 빈 오후가 생겼는데 아무한테도 답장 안 해도 되는 게 그렇게 좋더라고요.\n크리스티안: 듣고 보니 빈 시간 자체보다 그 시간을 어떻게 느끼느냐가 문제였네요.",
     "comprehension": {
       "skill": "listening",
       "prompt": {
@@ -239,7 +239,7 @@
         "de": "Bring eine Bedingung für Glück in die Gesprächsrunde ein. Erzähl von einer Erfahrung und nenne einen Fall, in dem deine Aussage an Grenzen stößt. Die Erfahrung darf erfunden sein.",
         "en": "Join the discussion with one condition for happiness. Give a brief experience and a case where your claim has limits. The experience may be fictional."
       },
-      "sampleAnswerKo": "저는 약속을 제가 고를 수 있을 때 마음이 놓이는 편이에요. 지난번엔 약속 하나를 미뤘더니 오히려 다른 사람과의 시간이 더 반갑더라고요. 그렇지만 누군가를 꼭 만나고 싶은 날이라면 빈 오후가 더 쓸쓸할 수도 있겠죠.",
+      "sampleAnswerKo": "저는 약속을 제가 고를 수 있을 때 마음이 놓이는 편이에요. 지난번엔 약속 하나를 미뤘더니 오히려 다음에 만났을 때 더 반가웠어요. 그렇지만 누군가를 꼭 만나고 싶은 날이라면 빈 오후가 더 쓸쓸할 수도 있겠죠.",
       "feedback": {
         "ko": "‘사람은 다 그렇다’로 끝내지 말고, 자기 경험에서 어떤 조건이 달라지면 판단도 달라질지 말해 보세요.",
         "de": "Zeig, unter welchen anderen Umständen du dein Beispiel anders beurteilen würdest. Eine Aussage über alle Menschen wäre zu weit gefasst.",
@@ -248,7 +248,7 @@
     }
   },
   "L09.U10": {
-    "sourceKo": "[수업용 창작 자료]\n가계부 모임 게시판\n현우: ‘연간 구독이 월간보다 두 달치 싸다’는 문구를 보고 결제했어요. 그런데 제 가계부를 보니 그 서비스를 실제로 쓴 달은 지난 일 년 중 넉 달이더라고요.\n마리아: 저는 매달 써요. 둘 다 같은 광고를 봤어도 아낄 수 있는 금액은 다르겠네요.",
+    "sourceKo": "[수업용 창작 자료]\n가계부 모임 게시판\n현우: ‘일 년치를 한꺼번에 내면 한 달씩 낼 때보다 두 달치 싸다’는 문구를 보고 결제했어요. 그런데 제 가계부를 보니 그 서비스를 실제로 쓴 달은 지난 일 년 중 넉 달이더라고요.\n마리아: 저는 매달 써요. 둘 다 같은 광고를 봤어도 아낄 수 있는 금액은 다르겠네요.\n현우가 함께 올린 가계부 메모: 연간 이용권 결제. 지난 일 년에 이용한 달은 2월, 3월, 7월, 9월.",
     "comprehension": {
       "skill": "reading",
       "prompt": {
@@ -256,7 +256,7 @@
         "de": "Von welcher Nutzung geht das Versprechen aus, zwei Monatsbeiträge zu sparen? Prüfe es an Hyeonus Aufzeichnungen und Marias Aussage.",
         "en": "What usage pattern underlies the promise to save two months’ fees? Test it against Hyeonu’s records and Maria’s account."
       },
-      "sampleAnswerKo": "열두 달 모두 월간 요금을 낼 때가 비교 기준이다. 넉 달만 쓸 현우라면 그 달만 결제하는 편이 더 싸다. 매달 쓰는 마리아에게는 광고의 비교가 들어맞을 수 있다.",
+      "sampleAnswerKo": "열두 달 내내 한 달씩 따로 결제할 때가 비교 기준이다. 넉 달만 쓸 현우라면 그 달만 결제하는 편이 더 싸다. 매달 쓰는 마리아에게는 광고의 비교가 들어맞을 수 있다.",
       "feedback": {
         "ko": "같은 서비스를 같은 조건으로 비교한다는 전제에서 생각하세요. 광고가 모든 이용자의 실제 지출을 줄인다고 말할 근거는 없어요.",
         "de": "Vergleiche denselben Dienst zu sonst gleichen Konditionen. Eine tatsächliche Ersparnis für alle lässt sich daraus nicht ableiten.",
@@ -297,15 +297,15 @@
     "production": {
       "skill": "writing",
       "prompt": {
-        "ko": "동네 소식지에 변화와 전망을 쓰세요. 수치 두 종류를 해석하고, 원인에 대한 가설 하나와 그 전망을 점검할 자료를 제시하세요.",
-        "de": "Schreib für das Stadtteilblatt über Entwicklung und Ausblick. Deute zwei Kennzahlen, formuliere eine mögliche Ursache und nenne Daten, mit denen sich dein Ausblick prüfen ließe.",
-        "en": "Write a neighborhood bulletin item about the trend and outlook. Interpret two indicators, propose a possible cause and identify data that could test the outlook."
+        "ko": "동네 소식지에 인구 변화와 전망을 쓰세요. 수와 비율을 비교하고, 조사 노트의 설명이 확인된 사실인지 밝힌 뒤 조건을 붙여 전망하세요.",
+        "de": "Schreib für das Stadtteilblatt über Entwicklung und Ausblick. Vergleiche Zahlen und Anteile. Mach deutlich, ob die Erklärung aus der Erhebungsnotiz belegt ist, und knüpfe deine Prognose an eine Bedingung.",
+        "en": "Write a neighborhood bulletin on population trends and prospects. Compare counts and shares, say whether the explanation in the survey note is established, and make your outlook conditional."
       },
-      "sampleAnswerKo": "가람동은 출생아 수가 40명에서 32명으로 줄었음에도 불구하고 전체 가구 수는 늘었다. 1인 가구도 늘었지만 비율은 그대로였다. 청년의 독립이 이어져 소형 주택 수요가 커질 가능성은 있다. 다만 연령별 전입 자료와 새로 찾는 주택의 크기를 함께 조사해야 이 전망을 가늠할 수 있다.",
+      "sampleAnswerKo": "가람동에서 태어난 아기는 40명에서 32명으로 줄었지만, 1인 가구는 200가구에서 250가구로 늘었다. 전체 가구 수도 늘어 네 집 중 한 집이 혼자 산다는 비율에는 변화가 없다. 조사 노트는 독립한 청년이 늘었을 가능성을 든다. 다만 그래프에는 나이가 나오지 않아 늘어난 50가구가 청년 가구였는지는 알 수 없다. 앞으로도 전체 가구 수가 늘고 지금과 비율이 비슷하다면 혼자 살 집을 찾는 사람도 더 많아질 수 있다.",
       "feedback": {
-        "ko": "출생아 ‘수’를 출생률로 바꾸지 마세요. 전망에는 조건을 붙이고, 제안한 자료가 그 조건을 확인할 수 있는지 보세요.",
-        "de": "Mach aus der Geburtenzahl keine Geburtenrate. Formuliere den Ausblick bedingt und prüfe, ob die vorgeschlagenen Daten dazu passen.",
-        "en": "Keep the birth count distinct from a birth rate. Make the outlook conditional and choose data that would test it."
+        "ko": "출생아 수와 출생률, 1인 가구 수와 그 비율을 구별하세요. 청년 독립은 조사 노트가 제시한 가능성이라는 점이 독자에게 보여야 해요.",
+        "de": "Unterscheide Geburtenzahl und Geburtenrate sowie Zahl und Anteil der Einpersonenhaushalte. Mach deutlich, dass die Notiz den Auszug junger Menschen als mögliche Erklärung nennt.",
+        "en": "Distinguish birth count from birth rate and the number of one-person households from their share. Attribute the suggestion about young people moving out to the survey note."
       }
     }
   },
@@ -372,7 +372,7 @@
     }
   },
   "L10.U05": {
-    "sourceKo": "[수업용 창작 · 듣기 진행자용 대본 · 첫 응답 전에는 학습자에게 글을 가려 주세요]\n가족 행사 인터뷰\n아린: 우리 집은 돌잔치 때 식당을 빌리는 대신 집에서 국수를 먹었어요. 먼 친척께는 영상으로 인사드렸고요.\n소피: 그러면 인사하는 순서도 없앴나요?\n아린: 아뇨, 식사 전에 어른들께 아이를 소개하는 순서는 그대로 뒀어요. 준비하는 사람이 식탁에도 좀 앉아 보자고 바꾼 거죠.",
+    "sourceKo": "[수업용 창작 · 듣기 진행자용 대본 · 첫 응답 전에는 학습자에게 글을 가려 주세요]\n[낭독 지시] 두 사람이 역할을 나눈다. 질문은 짧게 자연스러운 속도로, 답은 가족 행사의 순서가 들리도록 구절 사이를 두고 읽는다.\n가족 행사 인터뷰\n아린: 우리 집은 돌잔치 때 식당을 빌리는 대신 집에서 국수를 먹었어요. 먼 친척께는 영상으로 인사드렸고요.\n소피: 그러면 인사하는 순서도 없앴나요?\n아린: 아뇨, 식사 전에 어른들께 아이를 소개하는 순서는 그대로 뒀어요. 준비하는 사람이 식탁에도 좀 앉아 보자고 바꾼 거죠.",
     "comprehension": {
       "skill": "listening",
       "prompt": {
@@ -403,19 +403,19 @@
     }
   },
   "L10.U06": {
-    "sourceKo": "[수업용 창작 · 듣기 진행자용 대본 · 첫 응답 전에는 학습자에게 글을 가려 주세요]\n동창 모임 인터뷰\n소피: 그만두고 나면 여행부터 갈 줄 알았는데, 첫 달에는 잠만 잤어요. 회사에 있을 때도 힘들었는데 괜찮은 척했거든요.\n크리스티안: 그럼 퇴사를 후회해요?\n소피: 쉬기로 한 건 잘했어요. 아쉬운 건 나가기 전에 업무를 나눌 방법을 한 번도 물어보지 않았다는 거예요.",
+    "sourceKo": "[수업용 창작 · 듣기 진행자용 대본 · 첫 응답 전에는 학습자에게 글을 가려 주세요]\n[낭독 지시] 두 사람이 역할을 나눈다. 크리스티안은 질문을 한 호흡에 하고, 소피는 결정을 긍정하는 말 뒤 잠시 쉬었다가 아쉬운 점을 말한다.\n라디오 다큐멘터리 〈일을 멈춘 뒤〉 · 인터뷰 발췌\n크리스티안(내레이션): 퇴사를 후회하는지 물으러 소피를 만났습니다.\n소피: 그만두고 나면 여행부터 갈 줄 알았는데, 첫 달에는 잠만 잤어요. 회사에 있을 때도 힘들었는데 괜찮은 척했거든요.\n크리스티안: 그럼 퇴사를 후회해요?\n소피: 쉬기로 한 건 잘했어요. 아쉬운 건 나가기 전에 업무를 나눌 방법을 한 번도 물어보지 않았다는 거예요.\n크리스티안(내레이션): 돌아오는 길에야 제 질문이 너무 좁았다는 생각이 들었습니다.",
     "comprehension": {
       "skill": "listening",
       "prompt": {
-        "ko": "크리스티안의 질문은 후회의 대상을 어떻게 짐작했나요? 소피가 실제로 아쉬워한 것과 대조하세요.",
-        "de": "Was vermutet Christian hinter Sophies Bedauern? Worin unterscheidet sich das von dem, was sie tatsächlich bereut?",
-        "en": "What does Christian think Sophie may regret? Contrast that with what she actually regrets."
+        "ko": "소피는 일을 그만둔 뒤 첫 달을 어떻게 보냈나요? 크리스티안이 끝에 가서 자기 질문을 좁다고 한 이유를 소피의 말에서 찾으세요.",
+        "de": "Wie verbrachte Sophie den ersten Monat nach ihrer Kündigung? Erkläre anhand ihrer Antwort, weshalb Christian seine eigene Frage am Ende zu eng fand.",
+        "en": "How did Sophie spend her first month after quitting? Use her answer to explain why Christian thought his question was too narrow by the end."
       },
-      "sampleAnswerKo": "크리스티안은 퇴사한 선택 자체를 후회하는지 물었다. 소피는 쉰 결정에는 만족하지만 그 전에 업무를 나눌 가능성을 묻지 않은 게 아쉽다고 했다.",
+      "sampleAnswerKo": "소피는 여행할 줄 알았는데 첫 달엔 거의 잠만 잤다고 했다. 크리스티안은 퇴사를 후회하는지 물었지만, 소피는 쉰 결정에는 만족했다. 아쉬운 건 그만두기 전에 일을 나눌 수 있는지 묻지 않은 점이었다.",
       "feedback": {
-        "ko": "‘쉬기로 한 건’ 뒤의 긍정과 ‘아쉬운 건’ 뒤의 내용을 따로 들어 보세요.",
-        "de": "Achte auf die Zustimmung nach 쉬기로 한 건 und darauf, was nach 아쉬운 건 folgt.",
-        "en": "Listen separately to what follows 쉬기로 한 건 and what follows 아쉬운 건."
+        "ko": "첫 달에 하려고 했던 일과 실제로 한 일을 가르세요. 진행자의 첫 질문을 소피의 마지막 대답과 나란히 놓으면 그가 생각을 바꾼 이유가 들려요.",
+        "de": "Unterscheide für den ersten Monat Erwartung und Wirklichkeit. Vergleiche Christians erste Frage mit Sophies letzter Antwort. Was hat er anfangs übersehen?",
+        "en": "Separate what Sophie expected to do that first month from what she actually did. Compare Christian’s first question with her final answer. What had he overlooked?"
       }
     },
     "production": {
@@ -434,7 +434,7 @@
     }
   },
   "L10.U07": {
-    "sourceKo": "[수업용 창작 자료]\n짧은 수필 〈반쪽〉\n식빵 두 쪽을 굽는 데다가 컵도 늘 두 개를 꺼냈다. 오늘은 컵 하나를 찬장에 도로 넣었다. 빵은 한 쪽만 굽자고 몇 번이나 생각했건만 손은 벌써 두 번째 조각을 집고 있었다. 식은 빵 반쪽을 들고 창가에 섰다. 오늘도 햇빛은 꼭 두 사람이 앉을 만큼 들어왔다.",
+    "sourceKo": "[수업용 창작 자료]\n짧은 수필 〈반쪽〉\n식빵 두 쪽을 굽는 데다가 컵도 늘 두 개를 꺼냈다. 오늘은 컵 하나를 찬장에 도로 넣었다. 빵은 한 쪽만 굽자고 몇 번이나 생각했는데도 손은 벌써 두 번째 조각을 집고 있었다. 식은 빵 반쪽을 들고 창가에 섰다. 오늘도 햇빛은 꼭 두 사람이 앉을 만큼 들어왔다.",
     "comprehension": {
       "skill": "reading",
       "prompt": {
@@ -456,7 +456,7 @@
         "de": "Schreib einen kurzen Essay über einen veränderten Alltag. Lass denselben Gegenstand am Anfang und am Ende auftauchen, am Ende aber anders wirken.",
         "en": "Write a short personal essay about a changed routine. Return to the same object at the end and let it carry a different feeling."
       },
-      "sampleAnswerKo": "버스를 놓칠까 봐 현관에 늘 운동화를 내놓았다. 재택근무 첫날에도 끈부터 묶었다가 웃었다. 오후가 길어진 데다가 목소리를 들을 일까지 줄어들던 어느 날, 다시 그 끈을 묶었다. 이번에는 놓칠 버스가 없었다. 걷고 싶어서 나갔다.",
+      "sampleAnswerKo": "버스를 놓칠까 봐 현관에 늘 운동화를 내놓았다. 재택근무 첫날에도 끈부터 묶었다가 웃었다. 오후가 길어진 데다가 목소리를 들을 일까지 줄어들던 어느 날, 다시 그 끈을 묶었다. 버스 정류장을 그냥 지나 천천히 한 바퀴 돌았다. 돌아와 운동화에 묻은 흙을 보니 모처럼 내 시간을 낸 게 뿌듯했다.",
       "feedback": {
         "ko": "‘외로웠다’ 같은 설명이 없어도 돼요. 처음과 끝의 행동이나 맥락이 사물의 느낌을 바꾸는지 살펴보세요.",
         "de": "Du musst das Gefühl nicht ausdrücklich benennen. Prüfe, wie Handlung oder Zusammenhang dem Gegenstand am Ende eine andere Bedeutung geben.",
@@ -473,7 +473,7 @@
         "de": "Was hat der Vater missverstanden, und was blieb Hyeonu unklar? Warum erklärt ein Generationsunterschied allein nicht beide Reaktionen?",
         "en": "What did the father misunderstand, and what was Hyeonu unsure about? Why is a generation gap alone an insufficient explanation?"
       },
-      "sampleAnswerKo": "아버지는 신청 자격을 오해했다. 현우는 줄임말의 뜻은 알았지만 사진이 필수인지 알 수 없었다. 단어를 아는 사람에게도 공지의 행동 지침이 모호했다.",
+      "sampleAnswerKo": "아버지는 신청 자격을 오해했다. 현우는 줄임말의 뜻은 알았지만 사진이 필수인지 알 수 없었다. 단어를 아는 사람도 공지만 봐서는 무엇을 꼭 해야 하는지 알기 어려웠다.",
       "feedback": {
         "ko": "낯선 단어와 불명확한 요청은 다른 문제예요. 두 사람의 나이를 비교할 자료는 없어요.",
         "de": "Trenne das unbekannte Wort von der unklaren Aufforderung. Zum Alter der beiden im Vergleich gibt es keine Angaben.",
@@ -535,7 +535,7 @@
         "de": "Vergleiche, um wie viele Grad das Wasser abkühlte. Trenne den beobachteten Befund von der Frage, was man zur Erklärung noch prüfen müsste.",
         "en": "Compare the temperature drops. Separate the observation from what else would need checking to explain how it happened."
       },
-      "sampleAnswerKo": "뚜껑을 덮은 쪽은 8도, 열린 쪽은 14도 내려갔다. 이 조건에서는 덮은 쪽이 덜 식었다. 차이 중 얼마가 증발 때문인지는 물이 줄어든 양 등을 재지 않아 가려내기 어렵다.",
+      "sampleAnswerKo": "뚜껑을 덮은 쪽은 8도, 열린 쪽은 14도 내려갔다. 이 조건에서는 덮은 쪽이 덜 식었다. 열린 컵에서 물이 수증기로 더 많이 빠져나갔는지는 물의 양을 재지 않아 알기 어렵다.",
       "feedback": {
         "ko": "마지막 온도와 하락 폭은 달라요. 두 측정값만으로 열이 빠져나간 경로별 몫을 나눌 수는 없어요.",
         "de": "Endtemperatur und Temperaturabfall sind verschieden. Aus den zwei Werten lassen sich die einzelnen Wege des Wärmeverlusts nicht beziffern.",
@@ -545,15 +545,15 @@
     "production": {
       "skill": "speaking",
       "prompt": {
-        "ko": "과학 교실에서 짧게 발표하세요. 실험 결과와 가능한 설명을 청중에게 풀어 주고, 조건을 바꿀 때 주의할 점이나 후속 실험 하나를 덧붙이세요.",
-        "de": "Halte einen kurzen Vortrag für den Kurs. Erkläre das Ergebnis und eine mögliche Deutung und ergänze einen Vorbehalt bei veränderten Bedingungen oder einen Folgeversuch.",
-        "en": "Give a short talk to the class. Explain the result and a possible explanation, then add a caveat about changed conditions or a follow-up test."
+        "ko": "과학 교실에서 짧게 발표하세요. 두 컵의 결과를 숫자로 비교하고, 가능한 이유 하나를 들어 무엇을 관찰했고 무엇을 추측하는지 청중에게 설명하세요.",
+        "de": "Halte einen kurzen Vortrag im Kurs. Vergleiche die beiden Becher anhand der Messwerte und nenne einen möglichen Grund. Mach für dein Publikum deutlich, was beobachtet wurde und was eine Vermutung ist.",
+        "en": "Give a short talk to the class. Compare the two cups using the readings and give one possible reason for the difference. Make clear to your listeners what was observed and what you infer."
       },
-      "sampleAnswerKo": "같은 물을 담았는데 열린 컵이 6도 더 많이 식었습니다. 뚜껑을 덮어 물이 공기 중으로 덜 빠져나간 영향도 있었을 수 있습니다. 같은 컵이라면 몰라도 모양이 다른 컵끼리 비교하면 뚜껑의 영향만 보기 어렵겠지요. 다음에는 컵의 무게도 실험 전후에 재 보겠습니다.",
+      "sampleAnswerKo": "두 컵 모두 처음엔 60도였습니다. 15분 뒤 뚜껑을 덮은 쪽은 8도, 열린 쪽은 14도 내려갔습니다. 이 조건에서는 열린 컵이 6도 더 많이 식은 셈입니다. 열린 쪽에서 물이 수증기로 더 많이 빠져나가면서 빨리 식었을 수 있습니다. 다만 온도만 쟀으니 물이 실제로 얼마나 줄었는지는 모릅니다.",
       "feedback": {
-        "ko": "듣는 사람이 숫자의 뜻과 추측의 강도를 구별할 수 있게 말하세요. 후속 확인은 가능한 설명을 실제로 점검해야 해요.",
-        "de": "Lass erkennen, was die Zahlen zeigen und was eine mögliche Erklärung ist. Ein Folgeversuch sollte diese Erklärung prüfen.",
-        "en": "Make it clear what the figures show and what remains a possible explanation. A follow-up should test that explanation."
+        "ko": "같은 출발 온도와 15분 뒤의 차이를 듣는 사람이 따라갈 수 있게 말하세요. 가능한 이유에는 ‘영향이 있었을 수 있다’처럼 추측임을 알리는 표현이 어울려요.",
+        "de": "Nimm dein Publikum von der gleichen Ausgangstemperatur bis zum Unterschied nach 15 Minuten mit. Kennzeichne den möglichen Grund sprachlich als Vermutung.",
+        "en": "Walk your listeners from the shared starting temperature to the difference after 15 minutes. Phrase your possible reason as a hypothesis."
       }
     }
   },
@@ -642,7 +642,7 @@
         "de": "Schlage in der Anhörung Bedingungen für die automatische Zuteilung vor. Wer ist zuständig, wann soll ein Einwand möglich sein und woran würdest du die Regel prüfen?",
         "en": "Propose conditions for automated assignment at the meeting. Name the responsible party, when an objection could be raised and a criterion for reviewing your proposal."
       },
-      "sampleAnswerKo": "자동 배정은 유지하되 대기 시간이 평소보다 크게 늘어난 사람은 플랫폼에 배정 기록 확인을 요청할 수 있게 합시다. 플랫폼은 기록을 검토한 뒤 이유와 정정 여부를 당사자에게 알려야 합니다. 한 달 뒤 요청 처리에 걸린 시간과 정정된 건을 함께 보고 제도가 제 역할을 하는지 살펴보죠.",
+      "sampleAnswerKo": "자동 배정은 유지하되 대기 시간이 평소보다 크게 늘어난 사람은 플랫폼에 배정 기록 확인을 요청할 수 있게 합시다. 배정 기록을 검토하고 당사자에게 결과를 설명하는 일을 담당자의 정식 직무로 정해야 합니다. 한 달 뒤 요청 처리에 걸린 시간과 정정된 건을 함께 보고 제도가 제 역할을 하는지 살펴보죠.",
       "feedback": {
         "ko": "제안과 이미 있는 제도를 혼동하지 않도록 말하세요. 전체 평균이 좋아져도 개별 문제를 놓칠 수 있다는 반론에 답해야 해요.",
         "de": "Kennzeichne deinen Vorschlag als solchen. Er sollte auf den Einwand antworten, dass bessere Durchschnittswerte Einzelfälle verdecken können.",
@@ -669,11 +669,11 @@
     "production": {
       "skill": "writing",
       "prompt": {
-        "ko": "언덕 주택가 주민 회의에 제안서를 쓰세요. 두 도시 중 한 방법을 골라 지형에 맞게 고치고, 예상 반론과 이를 확인할 방법을 붙이세요.",
-        "de": "Schreib für die Versammlung im Hangviertel. Passe eine der beiden Maßnahmen an das Gelände an. Greife einen Einwand auf und schlage vor, wie er sich prüfen lässt.",
-        "en": "Write to the hillside residents’ meeting. Adapt one city’s measure to the terrain, address an objection and suggest how to test it."
+        "ko": "언덕 주택가 주민 회의에 제안서를 쓰세요. 한 도시의 대책을 지형에 맞게 고치고 예상 반론을 제시하세요. 그 반론을 검토하려면 어떤 조건에서 무엇을 비교하고 누구에게 물을지 정하세요.",
+        "de": "Schreib einen Vorschlag für die Versammlung im Hangviertel. Passe eine Maßnahme an das Gelände an und greife einen möglichen Einwand auf. Erkläre, was du unter welchen Bedingungen vergleichen und wen du dazu befragen würdest.",
+        "en": "Write a proposal for a hillside residents’ meeting. Adapt one city’s measure to the terrain and address a possible objection. Specify what you would compare, under what conditions, and whom you would ask."
       },
-      "sampleAnswerKo": "언덕 위 방에 냉방이 잘되기로서니 계단을 오르기 어려운 분들까지 쉴 수 있는 것은 아니다. 아래쪽에도 작은 쉼터를 시범 운영하자. 두 곳으로 나누면 이용자가 드물 거라는 반론이 있을 수 있다. 방문 인원만 세지 말고 문밖까지 나오기 어려웠던 주민에게도 그 이유를 물어보자.",
+      "sampleAnswerKo": "언덕 위 방이 시원하기로서니 계단을 오르기 어려운 분들까지 그곳에서 쉴 수 있는 것은 아니다. 아래쪽에도 작은 쉼터를 시범 운영하자. 두 곳으로 나누면 기존 이용자만 흩어질 거라는 반론이 있을 수 있다. 새 쉼터를 열기 전후에 비슷하게 더운 날, 같은 시간대를 골라 두 곳을 합쳐 몇 명이 왔는지 비교하자. 방문 숫자만 보면 전에는 못 왔던 사람이 새로 왔는지 알 수 없다. 처음 온 분과 여전히 못 오는 주민에게 이동 경로도 물어보자.",
       "feedback": {
         "ko": "예상 반론을 실제 주민의 발언처럼 인용하지 마세요. 검증 방법은 찾아온 사람 이외의 경험까지 담을 수 있어야 해요.",
         "de": "Kennzeichne den Einwand als mögliche Reaktion. Die Prüfung sollte auch diejenigen erreichen, die nicht zur Einrichtung kommen.",
@@ -837,7 +837,7 @@
     }
   },
   "L12.U02": {
-    "sourceKo": "[수업용 창작 · 듣기 진행자용 대본 · 첫 응답 전에는 학습자에게 글을 가려 주세요]\n협업 공간의 호칭에 관한 인터뷰\n아린: 우리 모임에서 직함 대신 이름에 ‘님’을 붙이자고 했어요. 회의 때 제가 ‘현우 님, 이 부분은 다시 보시면 좋겠어요’라고 했더니 누구나 의견을 말할 수 있게 됐다고들 하더라고요.\n현우: 부르는 말은 바뀌었죠. 그런데 최종안은 전처럼 제 확인을 거쳐야 했어요. 이름을 부른다고 결정하는 순서도 달라진 걸까요?",
+    "sourceKo": "[수업용 창작 · 듣기 진행자용 대본 · 첫 응답 전에는 학습자에게 글을 가려 주세요]\n시사 라디오 대담 · 협업 공간에서 호칭을 바꾸면 무엇이 달라질까?\n아린: 우리 모임에서 직함 대신 이름에 ‘님’을 붙이자고 했어요. 지난 발표를 현우 님이 대신 맡아 주셔서 “지난번엔 신세를 졌어요” 하고 인사했죠. 그러고는 회의 때 제가 ‘현우 님, 이 부분은 다시 보시면 좋겠어요’라고 했더니 누구나 의견을 말할 수 있게 됐다고들 하더라고요.\n현우: 부르는 말은 바뀌었죠. 그런데 최종안은 전처럼 제 확인을 거쳐야 했어요. 이름을 부른다고 결정하는 순서도 달라진 걸까요?",
     "comprehension": {
       "skill": "listening",
       "prompt": {
@@ -855,15 +855,15 @@
     "production": {
       "skill": "speaking",
       "prompt": {
-        "ko": "두 사람의 시각을 모임에서 중재하세요. 공유하는 사실, 해석이 갈리는 지점, 관계 변화 여부를 살필 관찰 질문을 하나씩 말하세요.",
-        "de": "Vermittle im Gespräch zwischen beiden. Nenne einen gemeinsamen Befund, den strittigen Schluss und eine Beobachtungsfrage zur Veränderung der Beziehungen.",
-        "en": "Mediate between the speakers. State one shared finding, the disputed interpretation and an observation question about changes in relationships."
+        "ko": "모임에서 두 사람의 시각을 중재하세요. 아린이 어떤 도움에 고마움을 표했는지 짚고, 이견을 낼 수 있는 분위기와 결정 권한을 구별하세요. 두 시각을 함께 살필 질문으로 마무리하세요.",
+        "de": "Vermittle im Gespräch zwischen beiden. Erkläre, für welche Hilfe Arin sich bedankt hat. Unterscheide zwischen der Möglichkeit, Widerspruch zu äußern, und der Befugnis zu entscheiden. Schließe mit einer Frage, die beide Sichtweisen aufgreift.",
+        "en": "Mediate between the two speakers. Say what help Arin thanked Hyeonu for. Distinguish being able to voice disagreement from having the authority to decide. Finish with a question that addresses both perspectives."
       },
-      "sampleAnswerKo": "두 분 다 직함 대신 이름을 쓴다는 점에는 동의하시네요. 아린 님은 이견을 말하는 분위기를, 현우 님은 최종 확인 권한을 보고 계신 것 같아요. 다음 회의에서 제안에 반대하는 말이 누구에게서 나오고 그 말이 최종안에 어떻게 반영되는지 살펴보면 어떨까요?",
+      "sampleAnswerKo": "아린 님이 신세를 졌다고 하신 건 현우 님이 지난 발표를 대신 맡아 주셨기 때문이죠. 그러고도 수정 의견을 낼 수 있었다는 게 아린 님께는 변화였고요. 현우 님은 최종 확인은 여전히 본인 몫이었다고 하시네요. 다음 회의에서는 누가 이견을 내는지, 또 그 이견을 반영할지는 누가 정하는지 함께 살펴보면 어떨까요?",
       "feedback": {
-        "ko": "한 사람을 상대의 말을 반박하는 역할로만 만들지 마세요. 서로 다른 주장이 어떤 관찰로 함께 검토될지 제안하세요.",
-        "de": "Behandle die zweite Position nicht bloß als Widerspruch. Schlage eine Beobachtung vor, die beide Gesichtspunkte erfasst.",
-        "en": "Don’t reduce either position to a contradiction. Suggest an observation that addresses both perspectives."
+        "ko": "감사 인사의 근거는 대신 맡아 준 발표예요. 그 인사만으로 지시할 권한까지 추론하지 마세요. 마지막 질문이 발언 기회와 최종 결정권을 모두 다루면 돼요.",
+        "de": "Der Dank gilt dem übernommenen Vortrag. Daraus allein folgt keine Weisungsbefugnis. Die Schlussfrage sollte sowohl die Mitsprache als auch die letzte Entscheidung erfassen.",
+        "en": "The thanks are for taking over the presentation. That does not in itself establish authority to give orders. Address both the opportunity to speak and the final decision in your last question."
       }
     }
   },
@@ -983,7 +983,7 @@
         "de": "Schreib für den Lesekreis. Deute den verbliebenen Namen oder die weiße Hand als Symbol und wäge deine Lesart anhand des Textes gegen eine andere ab.",
         "en": "Write for a reading group. Read the remaining name or white hand as a symbol and weigh your interpretation against another using the text."
       },
-      "sampleAnswerKo": "하얀 손은 떠나는 사람이 끝내 가지고 나간 흔적처럼 보인다. 아린이 남의 이름을 지울 권리가 없다고 느꼈을 뿐이라는 해석도 가능하다. 그렇게 읽을망정 ‘한참 서 있다가’라는 망설임까지 지나칠 수는 없다. 내게는 교실의 마지막 장면을 자기 손으로 끝내지 못한 사람의 마음이 더 오래 남았다.",
+      "sampleAnswerKo": "하얀 손을 보며 나는 아린이 교실을 떠나도 그날의 흔적은 가져가게 된다고 읽었다. 남의 이름을 지울 권리가 없어서 손을 뗐다는 해석도 가능하다. 실제로 아린이 지운 건 자기 이름뿐이다. 하지만 그 설명만으로는 왜 칠판 앞에 “한참 서 있다가” 바람이 지워 줄 거라고 말하는지 풀리지 않는다. 바람마저 창밖에서만 분다는 마지막 문장 때문에 내게는 떠나기를 망설이는 마음이 더 크게 다가왔다.",
       "feedback": {
         "ko": "상징의 뜻을 사전처럼 하나로 고정하지 마세요. 다른 읽기를 인정하면서 자기 쪽에 더 무게를 주는 구절을 고르세요.",
         "de": "Lege das Symbol nicht auf eine feste Bedeutung fest. Nimm die andere Lesart ernst und nenne die Stelle, die für deine spricht.",

@@ -253,7 +253,7 @@
         "de": "입구 bedeutet Eingang. Folge mit dem Finger dem Pfeil neben 입구.",
         "en": "입구 means entrance. Trace the arrow beside it with your finger."
       },
-      "criteriaKo": "입구를 알아듣게 읽고 왼쪽을 고르면 인정한다. 방향은 가리키거나 어느 언어로 답해도 된다.",
+      "criteriaKo": "입구를 알아듣게 읽고 왼쪽을 고르면 인정한다. [입꾸]의 된소리까지 내는 것은 필수가 아니다. 방향은 가리키거나 어느 언어로 답해도 된다.",
       "items": [
         {
           "id": "L00.G.sign1",

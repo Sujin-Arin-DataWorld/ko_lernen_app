@@ -53,21 +53,20 @@ def spelling(text: str) -> set[tuple[str, str]]:
     return parts
 
 
-def reading_pairs(field: str) -> list[tuple[str, str | None]]:
+def reading_cards(field: str) -> list[dict[str, str]]:
     if " + 인사말(" in field:
         words, greetings = field.removesuffix(")").split(" + 인사말(", 1)
         field = f"{words}, {greetings.replace('·', ',')}"
-    pairs = []
+    cards = []
     for item in field.split(","):
-        match = re.fullmatch(r"([가-힣 ]+)(?:\[([가-힣 ]+)\])?", item.strip())
+        match = re.fullmatch(r"([가-힣 ]+)(?:\[([가-힣 ]+)\])?(†)?", item.strip())
         if not match:
             raise ValueError(f"invalid reading example: {item.strip()!r}")
-        pairs.append((match[1].strip(), match[2]))
-    return pairs
-
-
-def reading_examples(field: str) -> list[str]:
-    return [text for text, _ in reading_pairs(field)]
+        card = {"text": match[1].strip(), "mode": "model_first" if match[3] else "read_first"}
+        if match[2]:
+            card["sound"] = match[2]
+        cards.append(card)
+    return cards
 
 
 def validate(document: str) -> list[str]:
@@ -90,15 +89,15 @@ def validate(document: str) -> list[str]:
             if unit == 7:
                 finals -= CLUSTERS
             allowed |= {("coda", char) for char in finals}
-        guided = reading_examples(words)
+        examples = [card["text"] for card in reading_cards(words)]
         test_word, _, _ = transfers[unit]
-        if test_word in seen or test_word in guided:
+        if test_word in seen or test_word in examples:
             errors.append(f"U{unit}: transfer example {test_word!r} was already shown")
-        for word in [*guided, test_word]:
+        for word in [*examples, test_word]:
             missing = spelling(word) - allowed
             if missing:
                 errors.append(f"U{unit} {word!r}: untaught {sorted(missing)}")
-        seen.update([*guided, test_word])
+        seen.update([*examples, test_word])
     if taught != JAMO:
         errors.append(f"missing modern initials or vowels: {''.join(sorted(JAMO - taught))}")
     return errors

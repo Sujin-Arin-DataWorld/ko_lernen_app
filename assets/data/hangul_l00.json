@@ -68,19 +68,24 @@
       ],
       "reading": [
         {
-          "text": "아이"
+          "text": "아이",
+          "mode": "read_first"
         },
         {
-          "text": "이"
+          "text": "이",
+          "mode": "read_first"
         },
         {
-          "text": "오"
+          "text": "오",
+          "mode": "read_first"
         },
         {
-          "text": "아우"
+          "text": "아우",
+          "mode": "read_first"
         },
         {
-          "text": "아"
+          "text": "아",
+          "mode": "read_first"
         }
       ],
       "transfer": {
@@ -145,43 +150,56 @@
       ],
       "reading": [
         {
-          "text": "나"
+          "text": "나",
+          "mode": "read_first"
         },
         {
-          "text": "너"
+          "text": "너",
+          "mode": "read_first"
         },
         {
-          "text": "나무"
+          "text": "나무",
+          "mode": "read_first"
         },
         {
-          "text": "누나"
+          "text": "누나",
+          "mode": "read_first"
         },
         {
-          "text": "어머니"
+          "text": "어머니",
+          "mode": "read_first"
         },
         {
-          "text": "이마"
+          "text": "이마",
+          "mode": "read_first"
         },
         {
-          "text": "거미"
+          "text": "거미",
+          "mode": "read_first"
         },
         {
-          "text": "고기"
+          "text": "고기",
+          "mode": "read_first"
         },
         {
-          "text": "모기"
+          "text": "모기",
+          "mode": "read_first"
         },
         {
-          "text": "가수"
+          "text": "가수",
+          "mode": "read_first"
         },
         {
-          "text": "사이"
+          "text": "사이",
+          "mode": "read_first"
         },
         {
-          "text": "소"
+          "text": "소",
+          "mode": "read_first"
         },
         {
-          "text": "오아시스"
+          "text": "오아시스",
+          "mode": "read_first"
         }
       ],
       "transfer": {
@@ -332,46 +350,60 @@
       ],
       "reading": [
         {
-          "text": "바다"
+          "text": "바다",
+          "mode": "read_first"
         },
         {
-          "text": "다리"
+          "text": "다리",
+          "mode": "read_first"
         },
         {
-          "text": "모자"
+          "text": "모자",
+          "mode": "read_first"
         },
         {
-          "text": "지도"
+          "text": "지도",
+          "mode": "read_first"
         },
         {
-          "text": "치마"
+          "text": "치마",
+          "mode": "read_first"
         },
         {
-          "text": "기차"
+          "text": "기차",
+          "mode": "read_first"
         },
         {
-          "text": "코"
+          "text": "코",
+          "mode": "read_first"
         },
         {
-          "text": "포도"
+          "text": "포도",
+          "mode": "read_first"
         },
         {
-          "text": "하마"
+          "text": "하마",
+          "mode": "read_first"
         },
         {
-          "text": "버스"
+          "text": "버스",
+          "mode": "read_first"
         },
         {
-          "text": "라디오"
+          "text": "라디오",
+          "mode": "read_first"
         },
         {
-          "text": "피아노"
+          "text": "피아노",
+          "mode": "read_first"
         },
         {
-          "text": "토마토"
+          "text": "토마토",
+          "mode": "read_first"
         },
         {
-          "text": "커피"
+          "text": "커피",
+          "mode": "read_first"
         }
       ],
       "transfer": {
@@ -519,40 +551,52 @@
       ],
       "reading": [
         {
-          "text": "우유"
+          "text": "우유",
+          "mode": "read_first"
         },
         {
-          "text": "여우"
+          "text": "여우",
+          "mode": "read_first"
         },
         {
-          "text": "야구"
+          "text": "야구",
+          "mode": "read_first"
         },
         {
-          "text": "요리"
+          "text": "요리",
+          "mode": "read_first"
         },
         {
-          "text": "휴지"
+          "text": "휴지",
+          "mode": "read_first"
         },
         {
-          "text": "개"
+          "text": "개",
+          "mode": "read_first"
         },
         {
-          "text": "배"
+          "text": "배",
+          "mode": "read_first"
         },
         {
-          "text": "노래"
+          "text": "노래",
+          "mode": "read_first"
         },
         {
-          "text": "카메라"
+          "text": "카메라",
+          "mode": "read_first"
         },
         {
-          "text": "얘기"
+          "text": "얘기",
+          "mode": "read_first"
         },
         {
-          "text": "시계"
+          "text": "시계",
+          "mode": "read_first"
         },
         {
-          "text": "세계"
+          "text": "세계",
+          "mode": "read_first"
         }
       ],
       "transfer": {
@@ -781,34 +825,44 @@
       ],
       "reading": [
         {
-          "text": "사과"
+          "text": "사과",
+          "mode": "read_first"
         },
         {
-          "text": "과자"
+          "text": "과자",
+          "mode": "read_first"
         },
         {
-          "text": "회사"
+          "text": "회사",
+          "mode": "read_first"
         },
         {
-          "text": "가위"
+          "text": "가위",
+          "mode": "read_first"
         },
         {
-          "text": "귀"
+          "text": "귀",
+          "mode": "read_first"
         },
         {
-          "text": "돼지"
+          "text": "돼지",
+          "mode": "read_first"
         },
         {
-          "text": "왜"
+          "text": "왜",
+          "mode": "read_first"
         },
         {
-          "text": "뭐"
+          "text": "뭐",
+          "mode": "read_first"
         },
         {
-          "text": "의자"
+          "text": "의자",
+          "mode": "read_first"
         },
         {
-          "text": "의사"
+          "text": "의사",
+          "mode": "read_first"
         }
       ],
       "transfer": {
@@ -954,31 +1008,40 @@
       ],
       "reading": [
         {
-          "text": "까치"
+          "text": "까치",
+          "mode": "read_first"
         },
         {
-          "text": "토끼"
+          "text": "토끼",
+          "mode": "read_first"
         },
         {
-          "text": "아빠"
+          "text": "아빠",
+          "mode": "read_first"
         },
         {
-          "text": "어깨"
+          "text": "어깨",
+          "mode": "read_first"
         },
         {
-          "text": "꼬리"
+          "text": "꼬리",
+          "mode": "read_first"
         },
         {
-          "text": "뿌리"
+          "text": "뿌리",
+          "mode": "read_first"
         },
         {
-          "text": "찌개"
+          "text": "찌개",
+          "mode": "read_first"
         },
         {
-          "text": "쓰레기"
+          "text": "쓰레기",
+          "mode": "read_first"
         },
         {
-          "text": "오빠"
+          "text": "오빠",
+          "mode": "read_first"
         }
       ],
       "transfer": {
@@ -1198,55 +1261,71 @@
       "newLetters": [],
       "reading": [
         {
-          "text": "한국"
+          "text": "한국",
+          "mode": "read_first"
         },
         {
-          "text": "한글"
+          "text": "한글",
+          "mode": "read_first"
         },
         {
-          "text": "사람"
+          "text": "사람",
+          "mode": "read_first"
         },
         {
-          "text": "서울"
+          "text": "서울",
+          "mode": "read_first"
         },
         {
-          "text": "김밥"
+          "text": "김밥",
+          "mode": "read_first"
         },
         {
-          "text": "밥"
+          "text": "밥",
+          "mode": "read_first"
         },
         {
-          "text": "집"
+          "text": "집",
+          "mode": "read_first"
         },
         {
-          "text": "물"
+          "text": "물",
+          "mode": "read_first"
         },
         {
-          "text": "책"
+          "text": "책",
+          "mode": "read_first"
         },
         {
-          "text": "방"
+          "text": "방",
+          "mode": "read_first"
         },
         {
           "text": "꽃",
+          "mode": "read_first",
           "sound": "꼳"
         },
         {
           "text": "옷",
+          "mode": "read_first",
           "sound": "옫"
         },
         {
           "text": "부엌",
+          "mode": "read_first",
           "sound": "부억"
         },
         {
-          "text": "힙합"
+          "text": "힙합",
+          "mode": "model_first"
         },
         {
-          "text": "스낵"
+          "text": "스낵",
+          "mode": "read_first"
         },
         {
-          "text": "핸드폰"
+          "text": "핸드폰",
+          "mode": "read_first"
         }
       ],
       "transfer": {
@@ -1384,26 +1463,32 @@
       "reading": [
         {
           "text": "한국어",
+          "mode": "read_first",
           "sound": "한구거"
         },
         {
           "text": "음악",
+          "mode": "read_first",
           "sound": "으막"
         },
         {
           "text": "옷이",
+          "mode": "read_first",
           "sound": "오시"
         },
         {
           "text": "좋아요",
+          "mode": "read_first",
           "sound": "조아요"
         },
         {
           "text": "읽어요",
+          "mode": "model_first",
           "sound": "일거요"
         },
         {
           "text": "앉아요",
+          "mode": "model_first",
           "sound": "안자요"
         }
       ],
@@ -1445,9 +1530,9 @@
         {
           "kind": "read_aloud",
           "modelKo": [
-            "좋아요",
-            "읽어요",
-            "앉아요"
+            "옷이",
+            "집에",
+            "좋아요"
           ],
           "prompt": {
             "ko": "낱말을 먼저 소리 내어 읽고 모델과 비교하세요.",
@@ -1455,9 +1540,9 @@
             "en": "Read the words aloud before listening to the model."
           },
           "feedback": {
-            "ko": "[조아요], [일거요], [안자요]를 차례로 들어요. 읽어요의 ㄹ과 앉아요의 ㄴ은 앞 음절 끝에 남아요.",
-            "de": "Hör [조아요], [일거요] und [안자요]. ㄹ in 읽어요 und ㄴ in 앉아요 bleiben am Ende der ersten Silbe hörbar.",
-            "en": "Listen to [조아요], [일거요] and [안자요]. The ㄹ in 읽어요 and the ㄴ in 앉아요 stay at the end of the first syllable."
+            "ko": "옷이[오시]와 집에[지베]에서는 받침 소리가 다음 칸으로 이어져요. 좋아요[조아요]에서는 ㅎ이 들리지 않아요.",
+            "de": "Bei 옷이 [오시] und 집에 [지베] hörst du den Endkonsonanten am Anfang der nächsten Silbe. Bei 좋아요 [조아요] fällt ㅎ weg.",
+            "en": "In 옷이 [오시] and 집에 [지베], the final consonant starts the next syllable. In 좋아요 [조아요], the ㅎ is silent."
           },
           "id": "L00.U08.2"
         },
@@ -1486,17 +1571,17 @@
         {
           "kind": "handwriting",
           "modelKo": [
-            "읽어요"
+            "밥을"
           ],
           "prompt": {
-            "ko": "먼저 ㅇ과 ㅣ를 쓰세요. 그 아래에 ㄹ과 ㄱ을 왼쪽부터 나란히 쓰고 다음 칸에 어, 마지막에 요를 쓰세요.",
-            "de": "Schreib ㅇ und ㅣ. Setz darunter von links nach rechts ㄹ und ㄱ. Schreib dann je einen Block für 어 und 요.",
-            "en": "Write ㅇ and ㅣ, then place ㄹ and ㄱ beneath them from left to right. Give 어 and 요 a block each."
+            "ko": "‘밥’을 보고 써 보세요. 이제 오른쪽에 을을 써서 두 칸을 읽어 보세요.",
+            "de": "Schreib 밥 ab. Setz den Block 을 rechts daneben und lies beide Blöcke laut.",
+            "en": "Copy 밥, then add 을 to its right. Read the two blocks aloud."
           },
           "feedback": {
-            "ko": "받침 두 자음이 모두 읽 한 칸에 들어가요.",
-            "de": "Beide Endbuchstaben gehören zum Block 읽.",
-            "en": "Both final letters belong in the block 읽."
+            "ko": "‘밥을’은 [바블]로 읽어요. 받침 ㅂ은 밥 아래에 그대로 써요.",
+            "de": "밥을 klingt wie [바블]. Beim Schreiben bleibt das zweite ㅂ unten im Block 밥.",
+            "en": "밥을 sounds like [바블]. When you write it, keep the second ㅂ at the bottom of 밥."
           },
           "id": "L00.U08.4"
         },
@@ -1597,7 +1682,7 @@
             "kind": "read_aloud",
             "modelKo": [
               "꽃",
-              "읽어요"
+              "꽃이"
             ],
             "prompt": {
               "ko": "낱말을 먼저 소리 내어 읽고 모델과 비교하세요.",
@@ -1605,9 +1690,9 @@
               "en": "Read the words aloud before listening to the model."
             },
             "feedback": {
-              "ko": "꽃은 [꼳]이고 읽어요는 [일거요]예요. 읽어요의 첫 음절 끝에 ㄹ이 남아요.",
-              "de": "Du hörst [꼳] und [일거요]. Bei 읽어요 schließt ㄹ die erste Silbe ab.",
-              "en": "You hear [꼳] and [일거요]. In 읽어요, ㄹ stays at the end of the first syllable."
+              "ko": "‘꽃’은 [꼳], ‘꽃이’는 [꼬치]예요. 뒤에 이가 오면 ㅊ 소리가 둘째 칸으로 이어져요.",
+              "de": "Du hörst [꼳] und [꼬치]. Vor 이 klingt das ㅊ am Anfang der nächsten Silbe.",
+              "en": "You hear [꼳] and [꼬치]. Before 이, the ㅊ sound starts the next syllable."
             },
             "id": "L00.R08.4"
           }
@@ -1621,52 +1706,68 @@
       "newLetters": [],
       "reading": [
         {
-          "text": "카페"
+          "text": "카페",
+          "mode": "read_first"
         },
         {
-          "text": "편의점"
+          "text": "편의점",
+          "mode": "model_first"
         },
         {
-          "text": "약국"
+          "text": "약국",
+          "mode": "model_first"
         },
         {
-          "text": "지하철"
+          "text": "지하철",
+          "mode": "read_first"
         },
         {
-          "text": "화장실"
+          "text": "화장실",
+          "mode": "read_first"
         },
         {
-          "text": "출구"
+          "text": "출구",
+          "mode": "read_first"
         },
         {
-          "text": "김밥"
+          "text": "김밥",
+          "mode": "read_first"
         },
         {
-          "text": "라면"
+          "text": "라면",
+          "mode": "read_first"
         },
         {
-          "text": "떡볶이"
+          "text": "떡볶이",
+          "mode": "model_first"
         },
         {
-          "text": "서울역"
+          "text": "서울역",
+          "mode": "model_first"
         },
         {
-          "text": "안녕하세요"
+          "text": "안녕하세요",
+          "mode": "model_first"
         },
         {
-          "text": "감사합니다"
+          "text": "감사합니다",
+          "mode": "model_first"
         },
         {
-          "text": "죄송합니다"
+          "text": "죄송합니다",
+          "mode": "model_first"
         },
         {
-          "text": "네"
+          "text": "네",
+          "mode": "model_first"
         },
         {
-          "text": "아니요"
+          "text": "아니요",
+          "mode": "model_first"
         },
         {
-          "text": "주세요"
+          "text": "주세요",
+          "mode": "model_first"
         }
       ],
       "transfer": {
@@ -1707,9 +1808,9 @@
         {
           "kind": "read_aloud",
           "modelKo": [
-            "약국",
-            "편의점",
-            "화장실"
+            "카페",
+            "화장실",
+            "라면"
           ],
           "prompt": {
             "ko": "낱말을 먼저 소리 내어 읽고 모델과 비교하세요.",
@@ -1717,9 +1818,9 @@
             "en": "Read the words aloud before listening to the model."
           },
           "feedback": {
-            "ko": "약을 사는 곳은 약국, 필요한 물건을 사는 작은 가게는 편의점이에요.",
-            "de": "약국 bedeutet Apotheke. 편의점 ist ein kleiner Laden für den täglichen Bedarf.",
-            "en": "약국 is a pharmacy. 편의점 is a convenience store."
+            "ko": "카페는 두 칸, 화장실은 세 칸이에요. 메뉴에서 라면을 찾으면 두 번째 칸 아래에 ㄴ이 보여요.",
+            "de": "카페 hat zwei Blöcke, 화장실 drei. Bei 라면 auf der Speisekarte steht ㄴ unten im zweiten Block.",
+            "en": "카페 has two blocks and 화장실 has three. In 라면 on the menu, ㄴ sits at the bottom of the second block."
           },
           "id": "L00.U09.2"
         },
@@ -2051,7 +2152,7 @@
           "de": "입구 bedeutet Eingang. Folge mit dem Finger dem Pfeil neben 입구.",
           "en": "입구 means entrance. Trace the arrow beside it with your finger."
         },
-        "criteriaKo": "입구를 알아듣게 읽고 왼쪽을 고르면 인정한다. 방향은 가리키거나 어느 언어로 답해도 된다.",
+        "criteriaKo": "입구를 알아듣게 읽고 왼쪽을 고르면 인정한다. [입꾸]의 된소리까지 내는 것은 필수가 아니다. 방향은 가리키거나 어느 언어로 답해도 된다.",
         "items": [
           {
             "id": "L00.G.sign1",
