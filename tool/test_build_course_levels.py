@@ -7,7 +7,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from build_course_levels import ASSETS, CANON, ROOT, build
+from build_course_levels import ASSETS, CANON, ROOT, attach_vocabulary_guidance, build
 from audit_course_level_placement import PAST_POLITE, learner_text
 
 
@@ -24,6 +24,39 @@ class CourseReviewTest(unittest.TestCase):
         self.assertEqual(collections.Counter(assigned), collections.Counter(t["id"] for t in source["tasks"]))
         self.assertEqual(len(self.catalog["levels"]), 13)
         self.assertEqual(sum(unit.startswith("L00.") for unit in self.units), 9)
+
+    def test_ungraded_notes_are_unit_specific_and_examples_are_in_the_teacher_panel(self):
+        import re
+        from build_course_workbooks import regular
+
+        with (CANON / "unit_vocab_allocation.csv").open(encoding="utf-8-sig", newline="") as stream:
+            expected = {(r["unit_id"], r["word"]) for r in csv.DictReader(stream)
+                        if r["unit_id"] >= "L05." and not r["selected_grade"]}
+        actual = {(u["id"], e["word"]) for u in self.units.values() for e in u.get("vocabularyGuidance", [])}
+        self.assertEqual(actual, expected)
+        examples = {}
+        for level in self.catalog["levels"][5:]:
+            book = "\n\n".join(regular(level))
+            panels = re.findall(r"<summary>진행자용 · 어휘의 뜻과 응답 판정</summary>(.*?)</details>", book, re.S)
+            for u in level["units"]:
+                for e in u.get("vocabularyGuidance", []):
+                    self.assertTrue(any(e["guideKo"] in panel and e["exampleKo"] in panel for panel in panels))
+                    if e["word"] == "가계부":
+                        examples[u["id"]] = e["exampleKo"]
+        self.assertNotEqual(examples["L06.U06"], examples["L09.U10"])
+
+    def test_incomplete_or_duplicate_ungraded_vocabulary_decisions_fail(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            canon = Path(tmp)
+            (canon / "unit_vocab_allocation.csv").write_text(
+                "unit_id,word,role,selected_grade\nL05.U01,앞으로,핵심,\n", encoding="utf-8")
+            heading = "unit_id,word,assessment_use,guide_ko,accepted_ko\n"
+            note = "L05.U01,앞으로,뜻으로 표현,다음에 할 일을 말한다.,다음 달부터 수영을 할까 해요.\n"
+            for rows, message in [("", "Missing"), (note + note, "duplicate")]:
+                with self.subTest(message=message), patch("build_course_levels.CANON", canon):
+                    (canon / "unit_vocab_guidance.csv").write_text(heading + rows, encoding="utf-8")
+                    with self.assertRaisesRegex(ValueError, message):
+                        attach_vocabulary_guidance([{"display": "3-1", "units": [{"id": "L05.U01"}]}])
 
     def test_past_and_polite_request_follow_the_new_half_levels(self):
         self.assertTrue(self.owners["KP02:grammar:06"].startswith("L02."))

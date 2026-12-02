@@ -193,7 +193,7 @@
         "criteriaKo": [
           "강한 바람 → 안내판 넘어짐이라는 확인된 원인을 쓴다.",
           "세 참가자의 이동, 안내판 발견과 복구, 참가자 도착과 정시 시작을 순서에 맞춘다.",
-          "참가자가 다른 건물로 간 이유는 추측으로 남긴다."
+          "참가자 세 명이 다른 건물로 간 이유는 확인하지 못했다고 밝힌다."
         ],
         "feedback": {
           "ko": "‘바람에 안내판이 넘어졌다’는 확인했어요. ‘안내판 때문에 참가자가 길을 잘못 들었다’는 확인되지 않았어요. 행사 시작 시각을 결과에 포함하세요.",
@@ -295,9 +295,9 @@
         "skill": "writing",
         "sourceKo": "제품 문의용 상황 카드 · 크리스티안은 지난주 무선 스피커를 샀다. 처음에는 작동했지만 어제부터 충전한 뒤에도 전원 버튼을 누르면 표시등이 잠깐 켜졌다 꺼진다. 설명서대로 충전 케이블을 바꿔 봤지만 결과가 같았다. 업체가 수리 또는 교환을 해 줄 수 있는지, 제품을 어디로 보내야 하는지 알고 싶다.",
         "prompt": {
-          "ko": "크리스티안이 되어 업체에 격식 있는 이메일을 쓰세요. 제목과 인사를 넣고, 구매 시점과 증상, 시도한 해결 방법, 원하는 조치와 보낼 곳에 관한 질문을 적으세요.",
-          "de": "Schreib als Christian eine formelle E-Mail an den Anbieter. Ergänze Betreff und Anrede, Kaufzeitpunkt und Fehlerbild, den bisherigen Lösungsversuch sowie die Fragen nach Abhilfe und Einsendeadresse.",
-          "en": "Write the company a formal email as Christian. Include a subject and greeting, when you bought the product, the fault, the step you tried and questions about a remedy and where to send it."
+          "ko": "크리스티안이 되어 업체에 격식 있는 이메일을 쓰세요. 제목, 첫인사와 맺음말을 갖추세요. 언제 샀고 어떤 문제가 생겼으며 무엇을 해 봤는지 설명한 뒤, 수리나 교환이 가능한지와 보내야 한다면 어디로 보낼지 물으세요.",
+          "de": "Schreib als Christian eine formelle E-Mail an den Anbieter, mit Betreff, Anrede und Grußformel. Erkläre, wann du den Lautsprecher gekauft hast, was nicht funktioniert und was du schon versucht hast. Frag, ob eine Reparatur oder ein Umtausch möglich ist und wohin du den Lautsprecher gegebenenfalls schicken sollst.",
+          "en": "Write a formal email to the company as Christian, with a subject, greeting and sign-off. Explain when you bought the speaker, what goes wrong and what you’ve tried. Ask whether it can be repaired or exchanged and where to send it if needed."
         },
         "sampleAnswerKo": "제목: 스피커 전원 문제로 수리 또는 교환을 문의드립니다\n\n안녕하세요. 지난주에 구입한 스피커 때문에 문의드립니다. 처음에는 잘 작동했는데 어제부터는 전원 버튼을 누르면 표시등이 잠깐 켜졌다가 꺼집니다. 설명서를 보고 케이블도 바꿔 봤지만 여전히 같은 문제가 생깁니다.\n수리나 교환이 가능한지 확인해 주시겠습니까? 제품을 보내야 한다면 어느 주소로 보내야 하는지도 안내해 주시면 감사하겠습니다.\n크리스티안 드림",
         "criteriaKo": [

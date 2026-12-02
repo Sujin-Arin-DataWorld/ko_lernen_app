@@ -148,9 +148,9 @@
       },
       "sampleAnswerKo": "저는 쉬는 날에 기타를 쳐요. 좋아하는 곡을 치고 나면 마음이 편해져요.",
       "feedback": {
-        "ko": "취미 이름과 그 뒤에 느끼는 변화를 연결해 보세요.",
-        "de": "Verbinde die Beschäftigung mit dem, was du danach bemerkst.",
-        "en": "Connect the activity to a change you notice afterward."
+        "ko": "쉬는 날 무엇을 하는지, 하고 나면 무엇이 달라지는지 들려주세요. “수영을 하고 나면 마음이 편해져요”처럼 자기 말로 말해도 좋아요.",
+        "de": "Erzähl, was du an einem freien Tag machst und was sich danach für dich ändert. Das geht auch in eigenen Worten, etwa mit „수영을 하고 나면 마음이 편해져요“.",
+        "en": "Say what you do on a day off and what changes for you afterward. Use your own words, for example “수영을 하고 나면 마음이 편해져요.”"
       }
     }
   },
@@ -427,9 +427,9 @@
       },
       "sampleAnswerKo": "‘모임에 못 가는 이유, 시간과 교통도 걸림돌’이 적절하다. 방문자 응답만으로 고립의 원인을 확정할 수 없다. 다음에는 야간 근무자와 이동이 어려운 주민의 경험도 들어볼 필요가 있다.",
       "feedback": {
-        "ko": "제목과 본문이 같은 범위의 주장을 하는지 확인하세요. 제안한 추가 인터뷰가 어떤 공백을 메우는지도 보세요.",
-        "de": "Prüfe, ob Überschrift und Begründung gleich weit reichen und ob die vorgeschlagene Befragung die Lücke trifft.",
-        "en": "Check that the headline and explanation make claims of the same scope and that the proposed interview addresses the gap."
+        "ko": "도서관 방문자의 응답에서 모임에 못 간 이유를 찾으세요. 그 응답만으로 주민이 고립돼 있다거나 그 원인이 개인의 성향이라고 말할 수 있을까요? 제목과 본문에 조사 범위를 밝히고, 누구의 경험을 더 들을지 쓰세요.",
+        "de": "Warum konnten die befragten Bibliotheksbesucher nicht teilnehmen? Belegen ihre Antworten soziale Isolation oder einen Zusammenhang mit der Persönlichkeit? Mach in Überschrift und Text deutlich, wen die Umfrage erfasst hat, und nenne weitere Personen, die du befragen würdest.",
+        "en": "Why did the library visitors surveyed miss gatherings? Do their answers establish social isolation or show that personality caused it? Make clear in the headline and text who was surveyed, and say whose experience you would seek next."
       }
     }
   },
@@ -444,9 +444,9 @@
       },
       "sampleAnswerKo": "잔반이 평균 15g 줄었다. 메뉴도 바뀌어 감소분 전체를 접시 탓으로 돌릴 수 없다. 대기 시간이 실제로 늘었는지도 측정하지 않았다.",
       "feedback": {
-        "ko": "두 수치의 차이, 동시에 바뀐 조건, 재지 않은 값을 구별하세요.",
-        "de": "Unterscheide die gemessene Differenz, die zweite Änderung und den nicht erhobenen Wert.",
-        "en": "Separate the measured difference, the other change and the quantity that wasn’t measured."
+        "ko": "한 끼에 접시에 남은 음식이 평균 15g 줄었어요. 자기 말로 풀 때도 무엇을 쟀는지 밝혀 주세요. 메뉴도 바뀌었고, 줄이 길어졌다는 의견은 있었지만 대기 시간은 재지 않았어요.",
+        "de": "Pro Mahlzeit blieben im Schnitt 15 g weniger auf dem Teller. Benenne auch in eigenen Worten genau, was gemessen wurde. Der Speiseplan änderte sich ebenfalls. Es gab eine Rückmeldung zu längeren Schlangen. Messwerte zur Wartezeit fehlen.",
+        "en": "On average, 15 g less food was left on the plate per meal. Keep that measure clear when you put it in your own words. The menu also changed. The council received feedback about longer lines. The trial did not measure waiting times."
       }
     },
     "production": {

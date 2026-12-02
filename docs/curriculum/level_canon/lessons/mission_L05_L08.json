@@ -297,15 +297,15 @@
     "production": {
       "skill": "speaking",
       "prompt": {
-        "ko": "진료실에서 어제 상자를 옮길 때 왼쪽 손목을 다친 일을 설명하세요. 지금은 어떤 동작을 할 때 아파요?",
-        "de": "Erkläre in der Arztpraxis, wie du dir gestern beim Tragen einer Kiste das linke Handgelenk verletzt hast. Bei welcher Bewegung tut es jetzt weh?",
-        "en": "At a medical appointment, explain how you hurt your left wrist while moving a box yesterday. Describe a movement that hurts now."
+        "ko": "병원에서 의사에게 말하세요. 어제 상자를 옮기는 중에 왼쪽 손목을 다쳤어요. ‘-다가’를 써서 다친 경위를 설명하고, 지금 어떤 동작을 하면 아픈지 말하세요.",
+        "de": "Erkläre in der Arztpraxis mit -다가, wie du dir gestern beim Tragen einer Kiste das linke Handgelenk verletzt hast. Bei welcher Bewegung tut es jetzt weh?",
+        "en": "At a medical appointment, use -다가 to explain how you hurt your left wrist while moving a box yesterday. Describe a movement that hurts now."
       },
       "sampleAnswerKo": "어제 상자를 옮기다가 넘어져서 왼쪽 손목을 다쳤어요. 지금은 컵을 들 때마다 손목이 아파요.",
       "feedback": {
-        "ko": "‘-다가’로 다친 상황을 연결하고, 어느 쪽이 어떤 동작에서 아픈지 말해요. 다친 과정과 지금 아픈 동작은 다르게 설정해도 돼요.",
-        "de": "Verbinde mit -다가 die Tätigkeit und den Unfall. Nenne die Seite und eine schmerzhafte Bewegung. Der genaue Hergang und die Bewegung können variieren.",
-        "en": "Use -다가 to connect the activity to the injury. Name the side and a painful movement. The precise mishap and movement can vary."
+        "ko": "‘-다가’로 상자를 옮기던 동작과 왼쪽 손목을 다친 일을 이어 주세요. 상자를 옮기다가 구체적으로 어떤 일이 있었는지, 지금 어떤 동작이 아픈지는 직접 정해도 돼요.",
+        "de": "Erzähl mit -다가, wie du dir gestern beim Tragen einer Kiste das linke Handgelenk verletzt hast. Was dabei genau passiert ist und welche Bewegung jetzt wehtut, kannst du selbst entscheiden.",
+        "en": "Use -다가 to explain how you hurt your left wrist while moving a box yesterday. You can choose exactly what happened as you moved it and which movement hurts now."
       }
     }
   },

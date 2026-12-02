@@ -57,6 +57,16 @@ def regular(level):
                                   + "\n".join(f"- {aim}" for aim in aims)))
                 continue
             out.append(f"**{note['labelKo']}** {note['textKo']}")
+        if unit.get("vocabularyGuidance"):
+            notes = []
+            for entry in unit["vocabularyGuidance"]:
+                use = entry["assessmentUseKo"]
+                label = "인정할 표현 예" if use in ("뜻으로 표현", "형태 목표") else "뜻·사용 예"
+                notes.append(f"**{entry['word']}** ({entry['roleKo']} · {use})<br>\n"
+                             f"{entry['guideKo']}<br>\n{label} — {entry['exampleKo']}")
+            out.append(folded("진행자용 · 어휘의 뜻과 응답 판정",
+                              "아래 예는 낱말의 뜻을 보여 준다. 전체 응답은 해당 문항이 지정한 과업·근거·목표 문법과 상대에 맞는 말투나 글 형식까지 살핀다."
+                              + "\n\n" + "\n\n".join(notes)))
         for ref in unit.get("w1ExampleReferences", []):
             out.append(folded(f"W1 검수 예문 · {ref['useKo']}", copy(ref["example"])))
         if unit["id"] == "L01.U01":

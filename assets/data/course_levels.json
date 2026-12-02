@@ -4331,7 +4331,16 @@
                 "en": "Link the two current activities, for example with -으면서. A form such as -을까 해요 keeps the plan tentative."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "앞으로",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "지금 하는 두 가지 일에 이어 아직 정하지 않은 계획을 말한다. 구체적인 때를 밝혀도 된다.",
+              "exampleKo": "요즘 일하면서 번역을 배워요. 내년엔 대학원에 갈까 해요."
+            }
+          ]
         },
         {
           "id": "L05.U02",
@@ -4409,12 +4418,49 @@
               },
               "sampleAnswerKo": "저는 쉬는 날에 기타를 쳐요. 좋아하는 곡을 치고 나면 마음이 편해져요.",
               "feedback": {
-                "ko": "취미 이름과 그 뒤에 느끼는 변화를 연결해 보세요.",
-                "de": "Verbinde die Beschäftigung mit dem, was du danach bemerkst.",
-                "en": "Connect the activity to a change you notice afterward."
+                "ko": "쉬는 날 무엇을 하는지, 하고 나면 무엇이 달라지는지 들려주세요. “수영을 하고 나면 마음이 편해져요”처럼 자기 말로 말해도 좋아요.",
+                "de": "Erzähl, was du an einem freien Tag machst und was sich danach für dich ändert. Das geht auch in eigenen Worten, etwa mit „수영을 하고 나면 마음이 편해져요“.",
+                "en": "Say what you do on a day off and what changes for you afterward. Use your own words, for example “수영을 하고 나면 마음이 편해져요.”"
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "캠핑",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "쉬는 날의 활동은 자유롭게 고른다. 캠핑을 고른 사람은 어디서 무엇을 즐기고 나면 어떤 변화가 있는지 말할 수 있다.",
+              "exampleKo": "주말에 텐트를 치고 자고 나면 일 생각을 잠시 잊어요."
+            },
+            {
+              "word": "취미 생활",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "친구에게 쉬는 날 즐기는 활동을 소개하고 그 후의 변화를 말한다. 활동 이름이나 하는 일을 바로 말해도 된다.",
+              "exampleKo": "쉬는 날에는 기타를 쳐요. 한 곡 치고 나면 마음이 좀 가벼워져요."
+            },
+            {
+              "word": "서핑",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "쉬는 날 즐기는 활동의 한 예다. 산책이나 연주를 골라도 같은 기준으로 활동 뒤의 변화를 살핀다.",
+              "exampleKo": "바다에서 보드를 타고 파도를 즐기고 나면 상쾌해요."
+            },
+            {
+              "word": "래프팅",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "여럿이 급류를 타는 활동을 골랐을 때 쓸 수 있다. 특정 운동 종목을 아는지는 채점하지 않는다.",
+              "exampleKo": "친구들과 고무보트를 타고 급류를 내려오고 나면 스트레스가 풀려요."
+            },
+            {
+              "word": "기분 전환",
+              "roleKo": "확장",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "현우가 산책 전후에 느낀 차이를 근거로 수요일 저녁을 비운 이유를 알아본다. 자기 활동을 소개할 때는 다른 효과도 말할 수 있다.",
+              "exampleKo": "퇴근하면 계속 일 생각이 나는데 걸으면 마음이 가벼워져서 그 시간을 비워 둬요."
+            }
+          ]
         },
         {
           "id": "L05.U03",
@@ -4534,7 +4580,23 @@
                 "en": "Accept three o’clock and suggest a different place. A casual question such as 안에서 볼까? works too."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "말을 놓다",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "친한 친구에게 세 시를 받아들이고 다른 장소를 반말로 제안한다. 이미 반말을 쓰는 사이이므로 말투를 바꾸자는 제안은 필요 없다.",
+              "exampleKo": "말을 놓는다는 건 서로 반말을 쓰기 시작한다는 뜻이다. 이 답장에서는 “세 시 좋아. 안에서 만나자!”라고 할 수 있다."
+            },
+            {
+              "word": "약속을 어기다",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "친구가 동의한 시간은 유지하고 장소 변경을 제안한다. 약속을 깼다고 말할 근거는 없다.",
+              "exampleKo": "만나기로 하고도 약속을 지키지 않는 일. 이 대화에서는 시간을 세 시로 바꾸는 데 둘 다 동의했다."
+            }
+          ]
         },
         {
           "id": "L05.U04",
@@ -4628,7 +4690,37 @@
                 "en": "Name the spot and use a form such as -어 뒀어 or -어 놨어 for what you’ve done. Make the new request clear."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "룸메이트",
+              "roleKo": "핵심",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "메모를 쓴 마리아와 부탁을 받은 아린이 함께 산다는 것을 파악해 두 사람의 집안일을 구별한다. 상대를 부를 때는 이름을 써도 된다.",
+              "exampleKo": "같이 사는 아린에게 마리아가 빨래를 널어 달라고 부탁했다."
+            },
+            {
+              "word": "장보기",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "빨래를 넌 곳을 알린 뒤 자유롭게 고를 집안일 가운데 하나다. 다른 부탁도 가능하다.",
+              "exampleKo": "빨래는 마당에 널어 뒀어. 오는 길에 우유 좀 사다 줄래?"
+            },
+            {
+              "word": "음식물 쓰레기",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "마리아는 저녁에 쓰레기를 버리겠다고 했다. 메모만으로 무슨 종류인지 특정할 필요는 없다.",
+              "exampleKo": "먹고 남아 버리는 밥이나 반찬."
+            },
+            {
+              "word": "건조대",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "빨래를 어디에 널었는지 알리면 된다. 마당에 널었다는 답에 도구 이름을 덧붙일 필요는 없다.",
+              "exampleKo": "젖은 옷을 펼쳐 걸어 말리는 데 쓰는 틀."
+            }
+          ]
         },
         {
           "id": "L05.U05",
@@ -4729,7 +4821,23 @@
                 "en": "Connect what you did with what you discovered, for example with 갔더니. Use a form like -아서 그런지 for a possible cause."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "시차",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "여행 경험의 이유를 짐작할 때 쓸 수 있다. 시장에 관광객이 적었던 이유로 현우가 떠올린 것은 흐린 날씨였다.",
+              "exampleKo": "여행지와 집의 현지 시각이 달라서 그런지 밤에 잠이 안 왔어요."
+            },
+            {
+              "word": "잠이 들다",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "여행하며 겪은 뜻밖의 일을 고를 때 쓸 수 있다. 행동과 결과를 잇고 이유를 짐작하면 잠에 관한 경험은 없어도 된다.",
+              "exampleKo": "기차에서 잠깐 눈을 감았더니 어느새 자고 있었어요. 아침에 일찍 나와서 그랬나 봐요."
+            }
+          ]
         },
         {
           "id": "L05.U06",
@@ -5158,7 +5266,16 @@
                 "en": "Build on what Christian has already done and leave him a choice, for example with -는 게 어때?."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "진로 상담",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "크리스티안이 둘이서 이야기해 본 경험을 살려 모임에서도 해 볼 작은 시도를 제안한다. 직업 상담을 받으라고 권할 필요는 없다.",
+              "exampleKo": "어떤 공부를 더 할지, 나중에 무슨 일을 할지 의논하는 것."
+            }
+          ]
         },
         {
           "id": "L06.U02",
@@ -5259,7 +5376,16 @@
                 "en": "Check the order of the onions and the soy sauce. Polite 해요-style also works."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "간을 보다",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "양파를 볶고 간장을 넣은 뒤 타지 않게 불을 줄이는 순서를 설명한다. 맛을 확인하는 절차는 영상 자막에 없다.",
+              "exampleKo": "음식을 조금 맛봐서 짠지 싱거운지 확인하는 것."
+            }
+          ]
         },
         {
           "id": "L06.U03",
@@ -5368,7 +5494,30 @@
                 "en": "Separate your initial expectation from what people did. A phrase like 이 모임에서는 or -나 봐요 keeps the interpretation grounded."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "식사 예절",
+              "roleKo": "핵심",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "식사 모임에서 어르신을 위해 자리를 비워 두었다는 아린의 해석을 자리의 위치와 연결한다. 이를 모든 식사 자리의 규칙으로 일반화하지 않는다.",
+              "exampleKo": "그 자리만 다른 사람 뒤로 돌아가지 않고 앉을 수 있어서 어르신께 비워 둔 것 같아요."
+            },
+            {
+              "word": "문화 충격",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "소피가 예상한 식사 순서와 이 모임에서 본 행동을 구별한다. 낯선 일을 보고 큰 충격을 받았다고 할 필요는 없다.",
+              "exampleKo": "다른 문화의 생활 방식이 너무 낯설어서 크게 당황하는 것."
+            },
+            {
+              "word": "고정관념",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "식사 전에 함께 사진을 찍은 일을 그 모임에서 본 경험으로 말한다. 소피가 누구에게 편견을 가졌다는 설명은 요구하지 않는다.",
+              "exampleKo": "모임마다 다를 수 있는데도 사람들은 어디서나 똑같이 행동한다고 단정하는 생각."
+            }
+          ]
         },
         {
           "id": "L06.U04",
@@ -5489,7 +5638,16 @@
                 "en": "Report the staff member’s information with a form like 표가 있다고 했어요 and Maria’s suggestion with 같이 가자고 했어요. She plans to book this evening."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "도슨트",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "표가 남았다는 말은 공연장 직원에게서 왔다. 소식을 전할 때 그 직원의 직무를 전시 해설로 바꾸지 않는다.",
+              "exampleKo": "전시에서 관람객에게 작품을 설명해 주는 사람."
+            }
+          ]
         },
         {
           "id": "L06.U05",
@@ -5565,18 +5723,41 @@
               "status": "manuscript",
               "skill": "speaking",
               "prompt": {
-                "ko": "진료실에서 어제 상자를 옮길 때 왼쪽 손목을 다친 일을 설명하세요. 지금은 어떤 동작을 할 때 아파요?",
-                "de": "Erkläre in der Arztpraxis, wie du dir gestern beim Tragen einer Kiste das linke Handgelenk verletzt hast. Bei welcher Bewegung tut es jetzt weh?",
-                "en": "At a medical appointment, explain how you hurt your left wrist while moving a box yesterday. Describe a movement that hurts now."
+                "ko": "병원에서 의사에게 말하세요. 어제 상자를 옮기는 중에 왼쪽 손목을 다쳤어요. ‘-다가’를 써서 다친 경위를 설명하고, 지금 어떤 동작을 하면 아픈지 말하세요.",
+                "de": "Erkläre in der Arztpraxis mit -다가, wie du dir gestern beim Tragen einer Kiste das linke Handgelenk verletzt hast. Bei welcher Bewegung tut es jetzt weh?",
+                "en": "At a medical appointment, use -다가 to explain how you hurt your left wrist while moving a box yesterday. Describe a movement that hurts now."
               },
               "sampleAnswerKo": "어제 상자를 옮기다가 넘어져서 왼쪽 손목을 다쳤어요. 지금은 컵을 들 때마다 손목이 아파요.",
               "feedback": {
-                "ko": "‘-다가’로 다친 상황을 연결하고, 어느 쪽이 어떤 동작에서 아픈지 말해요. 다친 과정과 지금 아픈 동작은 다르게 설정해도 돼요.",
-                "de": "Verbinde mit -다가 die Tätigkeit und den Unfall. Nenne die Seite und eine schmerzhafte Bewegung. Der genaue Hergang und die Bewegung können variieren.",
-                "en": "Use -다가 to connect the activity to the injury. Name the side and a painful movement. The precise mishap and movement can vary."
+                "ko": "‘-다가’로 상자를 옮기던 동작과 왼쪽 손목을 다친 일을 이어 주세요. 상자를 옮기다가 구체적으로 어떤 일이 있었는지, 지금 어떤 동작이 아픈지는 직접 정해도 돼요.",
+                "de": "Erzähl mit -다가, wie du dir gestern beim Tragen einer Kiste das linke Handgelenk verletzt hast. Was dabei genau passiert ist und welche Bewegung jetzt wehtut, kannst du selbst entscheiden.",
+                "en": "Use -다가 to explain how you hurt your left wrist while moving a box yesterday. You can choose exactly what happened as you moved it and which movement hurts now."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "깁스",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "상자를 옮길 때 다친 왼쪽 손목과 지금 아픈 동작을 설명한다. 손목을 어떻게 치료했는지는 주어지지 않았다.",
+              "exampleKo": "다친 곳이 움직이지 않게 단단히 감싸 고정하는 것."
+            },
+            {
+              "word": "엑스레이",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "환자 역할에서는 다친 경위와 지금 느끼는 증상을 전달한다. 검사를 받았는지나 검사 결과는 채점 대상이 아니다.",
+              "exampleKo": "뼈 등이 어떻게 보이는지 확인하려고 엑스선으로 찍는 사진."
+            },
+            {
+              "word": "물리 치료",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "현재 어떤 동작에서 손목이 아픈지 말하면 된다. 특정 치료를 받았거나 받아야 한다는 정보는 없다.",
+              "exampleKo": "운동이나 열 등을 이용해 몸의 움직임을 회복하도록 돕는 치료."
+            }
+          ]
         },
         {
           "id": "L06.U06",
@@ -5679,7 +5860,23 @@
                 "en": "Describe the method, the difference in spending and the extra preparation time. Christian’s figures are one person’s experience."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "가계부",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "생활비 메모를 보고 식비 차이를 비교한다. 소개할 절약 방법은 냉장고를 확인하고 살 것을 적어 가는 것이므로 가계부 쓰기를 절약의 원인으로 바꾸지 않는다.",
+              "exampleKo": "날짜별로 번 돈과 쓴 돈을 적어 두는 장부."
+            },
+            {
+              "word": "포인트",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "크리스티안의 식비가 줄어든 경험을 전할 때에는 장보기 전에 한 일과 준비 시간을 설명한다. 구매 적립 혜택은 기록에 없다.",
+              "exampleKo": "물건을 살 때 쌓아 두었다가 다음에 쓸 수 있는 점수."
+            }
+          ]
         },
         {
           "id": "L06.U07",
@@ -6017,7 +6214,23 @@
                 "en": "Mark the first impression as an impression and ground the later judgment in an action."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "계획성",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "성격 판단에는 소피가 메모를 건네고 곁에 남은 행동을 근거로 든다. 이 행동만으로 미리 계획을 세웠다고 단정할 수 없다.",
+              "exampleKo": "할 일의 순서와 시간을 미리 정해 두는 성향."
+            },
+            {
+              "word": "조심성",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "소피가 모임에서 말수가 적었다는 관찰과 성격에 대한 해석을 구별한다. 말이 적다는 이유만으로 조심성 있다고 판단하지 않는다.",
+              "exampleKo": "실수하지 않으려고 행동하기 전에 잘 살피는 성향."
+            }
+          ]
         },
         {
           "id": "L07.U02",
@@ -6121,7 +6334,16 @@
                 "en": "Nobody has objected yet. Use a form like -을까 봐 for the concern and add a concrete suggestion."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "흉보다",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "사진이 올라가면 누군가 불편해할까 걱정된다고 말하고 먼저 물어보자고 제안한다. 누가 다른 사람을 나쁘게 말했다는 내용은 없다.",
+              "exampleKo": "다른 사람의 말이나 행동에서 흠을 잡아 나쁘게 말하는 것."
+            }
+          ]
         },
         {
           "id": "L07.U03",
@@ -6219,7 +6441,16 @@
                 "en": "Connect the turning point with the later action. -을수록 works for a feeling that changes gradually."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "마음이 편하다",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "일기에서 처음의 불편한 감정이 어떤 계기로 달라졌는지 뒤이은 행동으로 보여 준다. 안도감이나 자신감 등 경험에 맞는 변화도 인정한다.",
+              "exampleKo": "처음엔 떨려서 듣기만 했다. 몇 번 같이 연습하고 나니 긴장이 풀려 오늘은 내가 먼저 노래를 시작했다."
+            }
+          ]
         },
         {
           "id": "L07.U04",
@@ -6427,7 +6658,16 @@
                 "en": "Keep the events in order and give the cause of the ten-minute delay. The two saw the tags on the floor but did not see how they got there."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "과실",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "경위서에서 접수가 십 분 늦어진 직접 원인을 밝힌다. 현우와 아린은 이름표가 떨어지는 과정을 보지 못했으므로 사람에게 잘못을 돌릴 필요는 없다.",
+              "exampleKo": "조심했어야 하는데 주의를 기울이지 않아 생긴 잘못. 여기서는 이름표가 어떻게 떨어졌는지 알 수 없다."
+            }
+          ]
         },
         {
           "id": "L07.U06",
@@ -6527,7 +6767,30 @@
                 "en": "Distinguish the initial action from the habit that took hold. Include one concrete effect on daily life."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "야식",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "반복해서 생긴 생활 습관은 자유롭게 고른다. 밤에 먹는 습관을 골랐다면 시작한 계기와 일상의 변화를 설명한다.",
+              "exampleKo": "늦게 퇴근한 날 밤에 먹기 시작했는데, 이젠 일찍 집에 오는 날도 그 시간에 배가 고파."
+            },
+            {
+              "word": "살이 찌다",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "습관 때문에 생활이 어떻게 달라졌는지 말할 때 선택할 수 있는 결과다. 체중 변화나 식습관을 밝힐 필요는 없다.",
+              "exampleKo": "몸무게가 전보다 늘었다."
+            },
+            {
+              "word": "살이 빠지다",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "습관의 결과를 체중으로 설명하고 싶을 때 쓴다. 예를 들어 빨래를 바로 개서 아침 준비가 편해졌다고 해도 충분하다.",
+              "exampleKo": "예전보다 몸무게가 줄었다."
+            }
+          ]
         },
         {
           "id": "L07.U07",
@@ -6630,7 +6893,16 @@
                 "en": "기다렸다면서요? checks something you have heard. Tell Hyeonu what is known about Saturday and what remains open for weekdays."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "평판",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "소피가 토요일에 기다린 시간과 평일에 확인할 일을 나누어 말한다. 후기 한 건으로 전시장에 대한 여러 사람의 평가를 단정하지 않는다.",
+              "exampleKo": "여러 사람이 그 전시장을 어떻게 평가하는지."
+            }
+          ]
         }
       ],
       "gate": {
@@ -6651,7 +6923,7 @@
             "criteriaKo": [
               "강한 바람 → 안내판 넘어짐이라는 확인된 원인을 쓴다.",
               "세 참가자의 이동, 안내판 발견과 복구, 참가자 도착과 정시 시작을 순서에 맞춘다.",
-              "참가자가 다른 건물로 간 이유는 추측으로 남긴다."
+              "참가자 세 명이 다른 건물로 간 이유는 확인하지 못했다고 밝힌다."
             ],
             "feedback": {
               "ko": "‘바람에 안내판이 넘어졌다’는 확인했어요. ‘안내판 때문에 참가자가 길을 잘못 들었다’는 확인되지 않았어요. 행사 시작 시각을 결과에 포함하세요.",
@@ -6937,7 +7209,23 @@
                 "en": "Explain that a first-time applicant without a certificate may apply. Distinguish the résumé deadline from the later individual notice about the interview."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "불합격",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "공고에 있는 지원 조건, 이력서 마감, 면접 날짜를 알리는 절차를 설명한다. 아직 나오지 않은 결과를 예측하지 않는다.",
+              "exampleKo": "지원했지만 선발되지 않은 결과."
+            },
+            {
+              "word": "공채",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "도서관 공고에서 처음 지원하는 사람도 신청할 수 있다는 점과 제출 방법을 파악한다. 채용 방식을 따로 분류할 필요는 없다.",
+              "exampleKo": "지원자를 공개적으로 모집해 뽑는 방식."
+            }
+          ]
         },
         {
           "id": "L08.U03",
@@ -7040,7 +7328,30 @@
                 "en": "잠겼대 or 갈 수 있대 passes on information from the alert. Make clear which path to avoid and which route is open."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "부상자",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "재난 문자의 통행 제한과 우회로를 전한다. 다친 사람이 있는지, 몇 명인지는 자료에 없다.",
+              "exampleKo": "다친 사람. 문자만으로는 다친 사람이 있는지 알 수 없다."
+            },
+            {
+              "word": "이재민",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "친구에게 피해야 할 길과 대신 갈 길을 전한다. 산책로가 잠겼다는 말만으로 집을 잃은 주민이 있다고 단정하지 않는다.",
+              "exampleKo": "재난으로 집이나 재산에 피해를 입은 주민."
+            },
+            {
+              "word": "구조대",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "통제된 산책로와 통행할 수 있는 도로를 구별해 전한다. 문자에 없는 구조 활동을 보고할 필요는 없다.",
+              "exampleKo": "위험에 빠진 사람을 구하러 가는 팀."
+            }
+          ]
         },
         {
           "id": "L08.U04",
@@ -7170,7 +7481,23 @@
                 "en": "Connect three questions by Thursday with five by Friday morning. Ask for agreement on the schedule change."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "설문 조사",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "소피가 맡은 일이 응답 정리가 아니라 질문 작성임을 바탕으로 문항 수와 마감을 협의한다. ‘질문’이나 ‘문항’으로도 업무를 가리킬 수 있다.",
+              "exampleKo": "원래 목요일까지 질문 세 개를 만들기로 했는데요. 두 개 더 넣으면 금요일 오전까지 드려도 될까요?"
+            },
+            {
+              "word": "출장비",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "회의에서 합의할 것은 질문 수와 마감이다. 업무에 드는 비용을 산정하거나 요청하는 대화는 없다.",
+              "exampleKo": "일 때문에 다른 곳에 다녀오면서 드는 교통비나 숙박비 등."
+            }
+          ]
         },
         {
           "id": "L08.U05",
@@ -7269,7 +7596,30 @@
                 "en": "Describe what happens after pressing the button and the step already taken. Ask both how to check the text and how to resolve the saving problem."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "서비스 센터",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "메일은 오류를 해결해 줄 고객센터에 쓴다. 수리 장소를 특정하거나 첫인사에서 기관 이름을 부를 필요는 없다.",
+              "exampleKo": "제품을 점검하거나 수리해 주는 곳. 앱 문의 메일은 “안녕하세요. 저장할 때 문제가 생겨 문의드립니다.”로 시작해도 된다."
+            },
+            {
+              "word": "앱",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "저장할 때 멈추는 프로그램을 닫았다 다시 열어 보았다고 설명한다. 같은 대상을 가리키는 말이면 된다.",
+              "exampleKo": "저장 버튼을 누르면 화면이 멈춥니다. 프로그램을 껐다 다시 켜 봐도 마찬가지입니다."
+            },
+            {
+              "word": "유상",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "자료에 수리 비용이나 보증 조건이 없다. 앱 오류 문의나 스피커 교환 문의에서 비용을 내야 한다고 전제하지 않는다.",
+              "exampleKo": "‘유상 수리’는 수리받는 사람이 비용을 내는 수리다."
+            }
+          ]
         },
         {
           "id": "L08.U06",
@@ -7367,7 +7717,37 @@
                 "en": "Include one hour versus twenty minutes, the name check and colleagues’ consent. Keep the claim grounded in Arin’s experience."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "인공 지능",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "어떤 도구로 회의록 초안을 만드는지 전한다. 도구의 역할이 드러나면 약칭이나 풀어 쓴 설명을 인정한다. 사용 전후의 시간, 이름 확인, 동료들의 동의도 살핀다.",
+              "exampleKo": "아린 씨는 동료들이 동의하면 AI로 회의록 초안을 만듭니다. 작성 시간은 한 시간에서 이십 분으로 줄었지만 이름은 직접 녹음과 대조합니다."
+            },
+            {
+              "word": "스마트폰",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "회의록을 작성한 방법을 비교할 때 기기 종류는 밝히지 않아도 된다. 아린이 어떤 기기로 초안을 만들었는지는 기록에 없다.",
+              "exampleKo": "앱을 설치하고 인터넷을 쓸 수 있는 휴대전화."
+            },
+            {
+              "word": "개발하다",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "기술이나 기기를 새로 만드는 뜻으로 다룬다. 발표에서 아린은 도구를 쓴 사람이며 도구를 만든 사람이라고 소개하지 않는다.",
+              "exampleKo": "회의록 초안을 만들어 주는 프로그램을 새로 만드는 것."
+            },
+            {
+              "word": "자동화",
+              "roleKo": "확장",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "기록에서 도구에 맡긴 초안 작성과 아린이 직접 하는 이름 확인을 구별한다. 회의록 작성 전부가 자동으로 끝난다고 해석하지 않는다.",
+              "exampleKo": "도구가 초안을 만들어 주지만 사람 이름은 아린 씨가 녹음을 다시 들으며 확인해요."
+            }
+          ]
         },
         {
           "id": "L08.U07",
@@ -7505,9 +7885,9 @@
             "skill": "writing",
             "sourceKo": "제품 문의용 상황 카드 · 크리스티안은 지난주 무선 스피커를 샀다. 처음에는 작동했지만 어제부터 충전한 뒤에도 전원 버튼을 누르면 표시등이 잠깐 켜졌다 꺼진다. 설명서대로 충전 케이블을 바꿔 봤지만 결과가 같았다. 업체가 수리 또는 교환을 해 줄 수 있는지, 제품을 어디로 보내야 하는지 알고 싶다.",
             "prompt": {
-              "ko": "크리스티안이 되어 업체에 격식 있는 이메일을 쓰세요. 제목과 인사를 넣고, 구매 시점과 증상, 시도한 해결 방법, 원하는 조치와 보낼 곳에 관한 질문을 적으세요.",
-              "de": "Schreib als Christian eine formelle E-Mail an den Anbieter. Ergänze Betreff und Anrede, Kaufzeitpunkt und Fehlerbild, den bisherigen Lösungsversuch sowie die Fragen nach Abhilfe und Einsendeadresse.",
-              "en": "Write the company a formal email as Christian. Include a subject and greeting, when you bought the product, the fault, the step you tried and questions about a remedy and where to send it."
+              "ko": "크리스티안이 되어 업체에 격식 있는 이메일을 쓰세요. 제목, 첫인사와 맺음말을 갖추세요. 언제 샀고 어떤 문제가 생겼으며 무엇을 해 봤는지 설명한 뒤, 수리나 교환이 가능한지와 보내야 한다면 어디로 보낼지 물으세요.",
+              "de": "Schreib als Christian eine formelle E-Mail an den Anbieter, mit Betreff, Anrede und Grußformel. Erkläre, wann du den Lautsprecher gekauft hast, was nicht funktioniert und was du schon versucht hast. Frag, ob eine Reparatur oder ein Umtausch möglich ist und wohin du den Lautsprecher gegebenenfalls schicken sollst.",
+              "en": "Write a formal email to the company as Christian, with a subject, greeting and sign-off. Explain when you bought the speaker, what goes wrong and what you’ve tried. Ask whether it can be repaired or exchanged and where to send it if needed."
             },
             "sampleAnswerKo": "제목: 스피커 전원 문제로 수리 또는 교환을 문의드립니다\n\n안녕하세요. 지난주에 구입한 스피커 때문에 문의드립니다. 처음에는 잘 작동했는데 어제부터는 전원 버튼을 누르면 표시등이 잠깐 켜졌다가 꺼집니다. 설명서를 보고 케이블도 바꿔 봤지만 여전히 같은 문제가 생깁니다.\n수리나 교환이 가능한지 확인해 주시겠습니까? 제품을 보내야 한다면 어느 주소로 보내야 하는지도 안내해 주시면 감사하겠습니다.\n크리스티안 드림",
             "criteriaKo": [
@@ -7654,7 +8034,30 @@
                 "en": "Show how the figure, your experience and your own judgment each contribute."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "안정성",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "진로를 고르는 기준은 학습자가 정한다. 고용이 얼마나 안정적인지를 골랐다면 자기 경험으로 설명할 수 있다.",
+              "exampleKo": "저는 한 직장에서 오래 일할 수 있는지를 먼저 봅니다."
+            },
+            {
+              "word": "커리어 전환",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "일의 방향을 바꾼 경험은 진로 글의 소재로 쓸 수 있다. 설문이나 마리아의 경험에 직종을 바꿨다는 내용은 없다.",
+              "exampleKo": "다른 분야의 일을 시작한 경험"
+            },
+            {
+              "word": "사이드 프로젝트",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "개인 경험으로 본업과 따로 해 본 일을 들 수 있다. 제시된 설문 결과에는 그런 활동이 나오지 않는다.",
+              "exampleKo": "본업과 별도로 해 본 작은 작업"
+            }
+          ]
         },
         {
           "id": "L09.U02",
@@ -7768,7 +8171,58 @@
                 "en": "Name the shared aim and a concrete condition to check. You may suggest a different day."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "재택근무",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "집에서 일하는 경우를 예로 들 수 있다. 회의에서 일정을 정할 때는 현우가 수요일에 현장에 나간다는 점을 반영한다.",
+              "exampleKo": "회사에 출근하지 않고 집에서 일하는 것"
+            },
+            {
+              "word": "화상",
+              "roleKo": "핵심",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "대본 첫머리에서 회의가 어떤 방식으로 열리는지 짚어 준다. 발언할 때는 회의 방식을 다시 말할 필요가 없다.",
+              "exampleKo": "화면으로 만나 출근 일정을 의논하는 회의"
+            },
+            {
+              "word": "조율하다",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "현우 역으로 장비 설명과 신입 직원의 질문 시간을 어떻게 맞출지 제안하면 된다. ‘조율하다’를 직접 쓸 필요는 없다.",
+              "exampleKo": "새로 오신 분들이 바로 물어보실 수 있게, 장비를 처음 쓰는 주에는 제가 현장에 안 나가는 날로 맞춰 볼까요?"
+            },
+            {
+              "word": "업무량",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "일이 얼마나 몰리는지 알아보자는 제안도 할 수 있다. 현우가 수요일에 장비를 설명하기 어려운 이유로 확인된 것은 현장 일정이다.",
+              "exampleKo": "요일을 정하기 전에 그날 각자 맡은 일이 얼마나 되는지도 살펴볼까요?"
+            },
+            {
+              "word": "유연하다",
+              "roleKo": "핵심",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "소피가 출근 요일을 매주 바꾸려는지, 특정 주에만 바꾸려는지 가려 듣는다. 일정을 바꿀 수 있는 범위를 자기 말로 짚으면 된다.",
+              "exampleKo": "평소 출근 요일은 두고 장비를 처음 쓰는 주에만 다른 날에 모이자는 뜻이에요."
+            },
+            {
+              "word": "하이브리드",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "사무실 출근과 원격 근무를 섞는 방식의 이름이다. 현우 역의 발언은 정해진 주에 장비를 설명할 방법을 제안하면 된다.",
+              "exampleKo": "어떤 날은 사무실에 나가고 다른 날은 원격으로 일하는 방식"
+            },
+            {
+              "word": "비대면",
+              "roleKo": "확장",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "화상 회의와 소피가 제안한 공동 출근을 구별해 듣는다. 회의 방식의 명칭은 응답에 넣지 않아도 된다.",
+              "exampleKo": "지금은 같은 장소에 모이지 않고 화면으로 의논해요. 얘기하고 있는 건 다 같이 출근할 요일이에요."
+            }
+          ]
         },
         {
           "id": "L09.U03",
@@ -7854,7 +8308,30 @@
                 "en": "Keep the claim within the scope of this case. Specify who makes the language choice at each step."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "평생 학습",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "야간 강좌를 평생 학습의 사례로 소개할 수 있다. 소식지에서는 마리아가 두 주에 걸쳐 도구를 쓴 방식을 근거로 제안한다.",
+              "exampleKo": "학교를 마친 뒤에도 일을 하거나 생활하면서 계속 배우는 것"
+            },
+            {
+              "word": "에듀테크",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "교육에 쓰는 기술을 묶어 부르는 말이다. AI 활용을 제안할 때는 마리아가 실제로 무엇을 물었는지 쓰면 된다.",
+              "exampleKo": "수업이나 학습에 활용하는 기술로, 이 강좌에서는 문장을 비교할 때 AI를 썼다."
+            },
+            {
+              "word": "자기 주도 학습",
+              "roleKo": "확장",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "AI를 유용하게 쓰면서도 학습자가 직접 판단할 방법을 제안한다. 누가 먼저 쓰고 무엇을 점검하는지 설명하면 된다.",
+              "exampleKo": "자기 문장을 먼저 써 보고 도구에 두 표현의 차이를 물어보자. 나온 설명이 내 예문에도 맞는지는 직접 따져 보자."
+            }
+          ]
         },
         {
           "id": "L09.U04",
@@ -7952,7 +8429,37 @@
                 "en": "Leave the decision open. Your question should show why a possible move affects the choice."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "위약금",
+              "roleKo": "핵심",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "어떤 경우에 계약을 끝내도 추가로 낼 돈이 없는지 듣는다. 계약을 바꾼 뒤 중간에 그만둘 때의 액수는 제시되지 않았다.",
+              "exampleKo": "지금 조건으로 남은 두 달을 채우면 그 뒤에 계약을 끝낼 때 따로 낼 돈이 없어요."
+            },
+            {
+              "word": "해지",
+              "roleKo": "핵심",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "통화에서 계약을 오늘 끝내는 경우와 만료 뒤에 끝내는 경우를 구별한다. 아린 역의 답에서는 할인 제안을 보류한다.",
+              "exampleKo": "오늘 바로 계약을 끝내는 것과 남은 두 달을 다 쓰고 끝내는 것은 조건이 달라요."
+            },
+            {
+              "word": "약정",
+              "roleKo": "확장",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "할인을 선택할 때 새로 시작되는 계약 기간과 요금이 내려가는 시점을 구별하면 된다.",
+              "exampleKo": "오늘 바꾸면 오늘부터 다시 일 년을 쓰기로 하는 거고, 요금은 다음 달부터 낮아져요."
+            },
+            {
+              "word": "특약",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "별도로 정한 계약 조건을 가리킨다. 이사와 관련한 조건은 상담원에게 물을 수 있지만 그런 조항이 이미 있다고 단정하지 않는다.",
+              "exampleKo": "계약 당사자가 따로 정해 넣은 조건"
+            }
+          ]
         },
         {
           "id": "L09.U05",
@@ -8041,7 +8548,30 @@
                 "en": "Attribute the observation. The point you want checked should help assess the claimed effect."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "신뢰하다",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "편집자에게 후기의 출처와 한계를 밝히고 무엇을 더 확인할지 쓴다. ‘믿는다’의 사용 여부보다 판단 근거를 본다.",
+              "exampleKo": "판매자가 고른 후기 두 편만으로는 차 덕분인지 알기 어렵습니다. 어떤 기준으로 후기를 골랐는지 확인하고 싶습니다."
+            },
+            {
+              "word": "면역력",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "건강 정보에서 접할 만한 말이다. 구매 후기에서 언급한 변화는 아침 피로에 한정한다.",
+              "exampleKo": "몸이 병원체에 맞서 자신을 지키는 힘"
+            },
+            {
+              "word": "임상 시험",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "건강 정보의 근거를 더 알아볼 때 소개할 수 있는 연구 방식이다. 게시판 자료에 실린 것은 구매자 두 사람의 후기다.",
+              "exampleKo": "사람을 대상으로 어떤 방법의 효과나 안전성을 계획에 따라 알아보는 연구"
+            }
+          ]
         },
         {
           "id": "L09.U06",
@@ -8129,7 +8659,23 @@
                 "en": "Address the late handover and phrase the suggestion so Hyeonu can add his perspective."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "번아웃",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "심하게 지친 상태를 말할 때 쓸 수 있다. 현우의 걱정에 답할 때는 그에게 병명이나 상태명을 붙일 필요가 없다.",
+              "exampleKo": "오래 무리해서 일한 끝에 몸도 마음도 지친 상태"
+            },
+            {
+              "word": "디지털 디톡스",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "기기 사용을 잠시 줄이는 방법을 소개할 수 있다. 현우에게 조언할 때는 오전에 들어온 일이 늦게 전달되는 사정까지 반영한다.",
+              "exampleKo": "쉬는 동안 휴대폰이나 컴퓨터 사용을 의식적으로 줄이는 것"
+            }
+          ]
         },
         {
           "id": "L09.U07",
@@ -8221,7 +8767,16 @@
                 "en": "Make it clear which words came from the award speech and which impression is yours. Point to the lyric behind it."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "떡밥",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "작품이 뒤의 전개를 미리 암시하는 단서를 가리키는 구어다. 노래 소개에서는 두 절의 불빛을 듣고 받은 인상을 설명하면 된다.",
+              "exampleKo": "나중에 벌어질 일을 미리 짐작하게 하는 단서"
+            }
+          ]
         },
         {
           "id": "L09.U08",
@@ -8304,7 +8859,30 @@
                 "en": "You needn’t pretend to have visited. Explain how a detail such as the placement or sign shapes the experience."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "리뷰",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "전시를 보러 갈 독자가 작품을 상상할 수 있게 배치와 관객 경험을 근거로 평가한다. 글 안에 장르명을 쓸 필요는 없다.",
+              "exampleKo": "손잡이를 손이 닿는 높이에 매단 덕분에 버스에서 하던 동작까지 작품의 일부가 된다. 방명록의 아린도 자기도 모르게 손을 뻗었다고 했다."
+            },
+            {
+              "word": "큐레이션",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "작품을 고르고 배치하는 일을 더 이야기할 수 있다. 전시 평가에서는 손잡이의 높이 같은 세부 하나를 관객의 반응과 연결하면 된다.",
+              "exampleKo": "무엇을 보여 줄지 고르고 관객이 어떻게 보게 할지 배치를 정하는 일"
+            },
+            {
+              "word": "업사이클링",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "재료를 다른 용도로 되살리는 작업을 소개할 때 쓴다. 이 전시의 설명문은 손잡이가 오래됐다고만 하므로 버려진 경위까지 추측하지 않는다.",
+              "exampleKo": "쓰임을 다한 물건에 새로운 쓰임과 가치를 주는 것"
+            }
+          ]
         },
         {
           "id": "L09.U09",
@@ -8393,7 +8971,23 @@
                 "en": "Say what change in circumstances would alter your judgment. A claim about everyone would go beyond your example."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "소확행",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "행복을 느낀 경험의 한 예로 들 수 있다. 대담에서 고를 행복의 조건은 사람마다 다를 수 있다.",
+              "exampleKo": "밀린 답장을 신경 쓰지 않고 차 한 잔 마실 때처럼, 일상에서 느끼는 작지만 확실한 행복"
+            },
+            {
+              "word": "자존감",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "자신을 어떻게 여기는지를 행복의 조건으로 골라도 된다. 대담에서 남의 사진을 봤다는 말만으로 화자의 자존감을 판단하지 않는다.",
+              "exampleKo": "자기 자신을 소중하고 가치 있는 사람으로 여기는 마음"
+            }
+          ]
         },
         {
           "id": "L09.U10",
@@ -8475,7 +9069,37 @@
                 "en": "Attribute the price comparison and the observed use to their respective sources. Let the criterion account for different habits."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "구독료",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "댓글에서 광고가 어느 두 결제 방식을 비교하는지 설명한다. 정기 이용에 드는 돈을 자기 말로 표현해도 된다.",
+              "exampleKo": "광고는 열두 달 내내 달마다 내는 돈과 일 년치를 한꺼번에 내는 돈을 비교했어요."
+            },
+            {
+              "word": "가계부",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "광고의 가격 비교와 현우가 올린 지출 기록에서 확인한 사실을 나누어 쓴다. 기록의 주인과 내용이 드러나면 된다.",
+              "exampleKo": "현우 씨가 올린 기록을 보니 일 년권을 샀지만 지난 일 년 동안 실제로 쓴 달은 넉 달이었어요."
+            },
+            {
+              "word": "짠테크",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "돈을 아끼는 여러 습관을 묶어 부르는 표현이다. 댓글은 서비스 이용 횟수를 토대로 결제 방식을 고를 기준을 주면 된다.",
+              "exampleKo": "작은 지출부터 꼼꼼히 줄여 돈을 모으는 생활 방식"
+            },
+            {
+              "word": "무지출 챌린지",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "절약 실천의 다른 사례로 소개할 수 있다. 이용권 결제를 비교한 게시판 글에는 돈을 쓰지 않기로 한 기간이 없다.",
+              "exampleKo": "기간을 정해 지출 없이 지내 보는 도전"
+            }
+          ]
         }
       ],
       "gate": {
@@ -8678,7 +9302,23 @@
                 "en": "Connect the trigger, the change and the remaining habit in one short text."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "숏폼",
+              "roleKo": "확장",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "소피가 예전에 즐기던 것과 비 오는 날에 이어 가는 습관을 짧은 소개 글에 담는다. 영상의 길이를 일상어로 나타내도 된다.",
+              "exampleKo": "소피는 예전엔 퇴근하자마자 짧은 영상을 이어 봤다. 요즘도 비 오는 날이면 예전처럼 영상을 본다."
+            },
+            {
+              "word": "러닝 크루",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "함께 달리는 모임을 소개할 때 쓸 수 있다. 소피는 친구의 제안으로 동네에서 달리기 시작했고, 모임 가입 여부는 기록에 없다.",
+              "exampleKo": "여럿이 정기적으로 함께 달리는 모임"
+            }
+          ]
         },
         {
           "id": "L10.U02",
@@ -8767,7 +9407,23 @@
                 "en": "Distinguish birth count from birth rate and the number of one-person households from their share. Attribute the suggestion about young people moving out to the survey note."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "저출생",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "인구 현상을 논할 때 쓰는 말이다. 소식지에서는 출생아 수의 변화를 수치로 보고한다. 그래프에는 출생률이나 출생 수준을 비교할 기준이 없다.",
+              "exampleKo": "가람동에서 태어난 아기는 3년 전 40명에서 올해 32명으로 줄었다."
+            },
+            {
+              "word": "비혼",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "결혼을 선택하지 않는 삶을 가리킨다. 혼자 사는 가구가 늘었다는 통계로 혼인 상태나 결혼 의사를 추정하지 않는다.",
+              "exampleKo": "결혼하지 않기로 한 삶의 선택"
+            }
+          ]
         },
         {
           "id": "L10.U03",
@@ -8850,7 +9506,23 @@
                 "en": "Either choice can work. Explain which advantage or drawback carries more weight under your condition."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "편의 시설",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "두 집을 비교할 때 주변 시설을 기준으로 골라도 된다. 대화에 나온 가까운 공원을 짚을 수 있고, 야간 교통과 월세를 중심으로 권해도 된다.",
+              "exampleKo": "집 가까이에서 이용할 수 있는 시설. 지방 후보지 근처에는 공원이 있다."
+            },
+            {
+              "word": "지방 소멸",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "인구 감소가 지역의 존속에 미치는 영향을 다룰 때 소개한다. 집 두 곳의 막차 시간이나 월세 차이만으로 지역의 미래를 판단하지 않는다.",
+              "exampleKo": "사람이 계속 줄어 한 지역의 공동체를 유지하기 어려워지는 현상"
+            }
+          ]
         },
         {
           "id": "L10.U04",
@@ -8932,7 +9604,30 @@
                 "en": "Check that the proposed access change is compatible with the feature you want to preserve."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "개발",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "도시 공간을 새로 조성하거나 바꾸는 일을 다루는 말이다. 리뷰는 옛 목욕탕에 남긴 흔적과 출입을 개선할 위치를 짚으면 된다.",
+              "exampleKo": "도시의 땅이나 공간을 새로운 용도에 맞게 조성하는 일"
+            },
+            {
+              "word": "도시 재생",
+              "roleKo": "확장",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "오래된 공간에 새 쓰임을 준다는 점을 옛 목욕탕의 두 시설에서 읽는다. 현장에 남은 흔적을 설명할 수 있으면 된다.",
+              "exampleKo": "욕조가 있던 자리가 무대가 되고, 신발장은 주민들이 기증한 물건을 보여 주는 전시대가 됐다."
+            },
+            {
+              "word": "젠트리피케이션",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "동네 변화로 임대료가 올라 기존 주민이나 가게가 밀려나는 현상을 소개할 때 쓴다. 목욕탕 소개문에는 임대료나 이주에 관한 자료가 없다.",
+              "exampleKo": "동네가 인기를 끌고 임대료가 오르면서 오래 살던 사람이나 장사하던 가게가 떠밀려 나가는 현상"
+            }
+          ]
         },
         {
           "id": "L10.U05",
@@ -9019,7 +9714,37 @@
                 "en": "Signal what Arin reported and what you infer. Keep the example specific to this family."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "의례",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "소식지 녹음에서는 들은 행사 순서와 그 순서에 어떤 뜻이 있다고 느꼈는지 구분한다. 추상적인 명칭을 말하는지는 평가하지 않는다.",
+              "exampleKo": "식사 전에 어른들께 아이를 소개하는 순서는 남겼대요. 저는 그 자리가 가족이 아이를 함께 맞는다는 뜻처럼 느껴졌어요."
+            },
+            {
+              "word": "돌잔치",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "아린 가족이 어떤 행사를 어떻게 바꿨는지 소개한다. 아이의 첫 생일이라는 뜻이 통하면 다른 표현도 인정한다.",
+              "exampleKo": "아린 씨 댁은 아이의 첫 생일을 집에서 국수를 먹으며 축하했대요."
+            },
+            {
+              "word": "간소화",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "행사에서 무엇을 간단히 하고 무엇을 그대로 뒀는지 사례로 설명한다. 달라진 이유를 말할 때는 준비한 사람도 식사에 함께하려 했다는 말을 살린다.",
+              "exampleKo": "준비한 사람도 자리에 앉을 수 있게 식당을 빌리는 대신 집에서 국수를 먹었지만, 식사 전에 어른들께 아이를 소개하는 순서는 남겼대요."
+            },
+            {
+              "word": "스몰 웨딩",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "규모를 줄인 결혼식은 다른 가족 행사를 비교할 때 쓸 수 있다. 인터뷰에 나온 행사는 아이의 첫 생일이다.",
+              "exampleKo": "가까운 사람들을 초대해 작은 규모로 치르는 결혼식"
+            }
+          ]
         },
         {
           "id": "L10.U06",
@@ -9117,7 +9842,23 @@
                 "en": "A mixed assessment is fine. Make clear what you stand by and what you would do differently."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "퇴사",
+              "roleKo": "핵심",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "진행자가 묻는 결정과 소피가 실제로 아쉬워한 행동이 어떻게 다른지 듣는다. 자기 음성 메시지에서는 다른 선택을 돌아봐도 된다.",
+              "exampleKo": "소피는 회사를 그만두고 쉰 건 잘했다고 했어요. 아쉬운 건 나가기 전에 업무를 나눌 수 있는지 물어보지 않은 거래요."
+            },
+            {
+              "word": "갭이어",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "진로를 돌아보기 위해 학업이나 일을 잠시 쉬는 선택을 예로 들 수 있다. 인터뷰에서 소피가 쉰 전체 기간은 나오지 않는다.",
+              "exampleKo": "하던 공부나 일을 잠시 멈추고 다른 경험을 하며 앞으로의 방향을 찾는 기간"
+            }
+          ]
         },
         {
           "id": "L10.U07",
@@ -9222,7 +9963,51 @@
                 "en": "You needn’t name the feeling outright. Check how a new action or context changes the object’s significance."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "에세이",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "단계 관문과 단원 쓰기에서는 일상의 작은 변화가 보이는 수필을 완성하는지를 본다. 자기 글을 ‘에세이’라고 부를 필요는 없다.",
+              "exampleKo": "그땐 버스를 놓칠까 봐 운동화 끈을 대충 묶고 뛰어나갔다. 오늘 아침엔 같은 끈을 천천히 고쳐 묶었다. 정류장까지 걸어가도 좋겠다는 생각이 들었다."
+            },
+            {
+              "word": "여운",
+              "roleKo": "핵심",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "컵과 빵을 다루는 손의 차이가 마지막 햇빛을 어떻게 느끼게 하는지 원문을 근거로 설명한다. 읽고 남는 느낌을 자기 말로 나타내면 된다.",
+              "exampleKo": "컵은 하나만 남겼는데 손은 아직도 빵 두 쪽을 집는다. 그래서 두 사람 몫의 햇빛에도 빈자리가 남아 있는 듯하다."
+            },
+            {
+              "word": "담백하다",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "수필의 표현을 평할 때 쓸 수 있다. 글에 붙인 형용사보다 어떤 사물이나 행동에서 그렇게 읽었는지가 중요하다.",
+              "exampleKo": "마음을 길게 설명하지 않고 컵 하나를 찬장에 도로 넣는 동작만 보여 준다."
+            },
+            {
+              "word": "진솔하다",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "글에서 느낀 솔직함을 평할 때 쓰는 말이다. 작문에서는 사실로 확인할 수 있는 자기 고백까지 요구하지 않는다.",
+              "exampleKo": "자기 마음을 과장하거나 꾸미지 않고 드러낸다는 뜻"
+            },
+            {
+              "word": "문체",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "사물과 행동을 그린 글의 표현 방식을 살필 때 쓴다. 수필 쓰기에서는 문체의 이름을 밝히기보다 끝에서 같은 사물의 느낌이 달라지도록 쓴다.",
+              "exampleKo": "감정을 직접 말하기보다 빵을 한 쪽 더 집는 손을 보여 주는 글쓰기 방식"
+            },
+            {
+              "word": "서정",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "수필 속 장면에 배어 있는 감정을 더 이야기할 때 소개한다. 독해에서는 컵과 빵, 햇빛에서 읽은 느낌에 근거를 대면 된다.",
+              "exampleKo": "사물을 보며 마음에 떠오르는 감정. 〈반쪽〉에서는 두 사람 몫의 햇빛을 보며 빈자리를 떠올릴 수 있다."
+            }
+          ]
         },
         {
           "id": "L10.U08",
@@ -9311,7 +10096,44 @@
                 "en": "You needn’t ban abbreviations. Could someone hearing only the new notice tell what to do and when?"
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "신조어",
+              "roleKo": "핵심",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "공지의 낯선 표현이 운동 모임의 신청 조건처럼 들릴 수 있음을 짚는다. 새말의 명칭이나 생긴 시기를 외울 필요는 없다.",
+              "exampleKo": "‘오운완’은 ‘오늘 운동 완료’를 줄여 이르는 말이에요. 이 공지에서는 운동을 마친 사람만 신청할 수 있다는 뜻이 아니에요."
+            },
+            {
+              "word": "줄임말",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "운영자에게 어떤 말 때문에 무엇을 오해할 수 있었는지 설명하고 공지를 고친다. 용어를 쓰지 않고도 신청과 운동 후의 요청을 구별할 수 있다.",
+              "exampleKo": "‘오운완 인증’이라고만 쓰면 벌써 운동을 마쳐야 신청할 수 있다는 뜻처럼 들려요. 처음 운동할 분도 신청하고, 운동한 뒤에는 한마디 남겨 주세요. 사진은 선택이에요."
+            },
+            {
+              "word": "유행어",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "한동안 널리 쓰이는 표현이라는 뜻을 소개할 수 있다. 공지의 오해를 설명할 때 이 말이 얼마나 널리 퍼졌는지는 판단할 필요가 없다.",
+              "exampleKo": "일정 기간 여러 사람이 즐겨 쓰는 말"
+            },
+            {
+              "word": "밈",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "온라인에서 반복해서 쓰거나 변형하는 표현을 더 배울 때 쓴다. 공지의 사진 선택 여부는 게시물이 밈인지와 관계없이 밝혀야 한다.",
+              "exampleKo": "인터넷에서 여러 사람이 따라 하거나 조금씩 바꿔 퍼뜨리는 말·이미지·영상"
+            },
+            {
+              "word": "은어",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "특정 집단 안에서 통하는 표현과 비교할 때 소개한다. 아버지가 말을 몰랐다는 사실만으로 공지 작성자가 일부러 외부인을 배제했다고 보지 않는다.",
+              "exampleKo": "어떤 집단 안에서는 통하지만 다른 사람은 뜻을 알아듣기 어려운 말"
+            }
+          ]
         },
         {
           "id": "L10.U09",
@@ -9399,7 +10221,23 @@
                 "en": "Specify which action becomes easier. The behavior observed should test the change you propose."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "개발",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "개발 모임에 낼 제안서에서는 개봉일 표시의 장점을 살려 제품을 어떻게 고치고 어떤 행동을 관찰할지 쓴다. ‘개발’이라는 명사 없이 제안해도 된다.",
+              "exampleKo": "뚜껑을 처음 열 때 날짜판부터 맞추게 해 보자. 우유를 처음 따르는 사람이 실제로 개봉일을 표시하는지 살펴보자."
+            },
+            {
+              "word": "스타트업",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "새 제품이나 서비스를 시도하는 초기 기업을 소개할 때 쓴다. 시제품을 공개했다는 메모만으로 소피가 회사를 세웠다고 볼 수는 없다.",
+              "exampleKo": "새 제품이나 사업 방식으로 성장을 시도하는 초기 기업"
+            }
+          ]
         },
         {
           "id": "L10.U10",
@@ -9481,7 +10319,23 @@
                 "en": "Walk your listeners from the shared starting temperature to the difference after 15 minutes. Phrase your possible reason as a hypothesis."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "열역학",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "물의 온도 변화를 학문 분야와 연결할 때 소개한다. 발표에서는 실측한 하락 폭과 가능성으로 제시하는 이유를 구별하면 된다.",
+              "exampleKo": "열과 에너지가 이동하거나 바뀌는 현상을 다루는 물리학 분야"
+            },
+            {
+              "word": "삼투압",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "다른 생활 과학 주제로 소개할 수 있다. 컵의 뚜껑을 덮은 실험에는 막이나 농도 차이에 관한 관찰값이 없다.",
+              "exampleKo": "물만 통과하는 막을 사이에 두고 한쪽에는 순수한 물을, 다른 쪽에는 소금물을 둔다. 이때 물이 소금물 쪽으로 모여드는 것을 막기 위해 소금물에 더 가해야 하는 압력이 삼투압이다."
+            }
+          ]
         }
       ],
       "gate": {
@@ -9674,7 +10528,37 @@
                 "en": "Separate preference from evidence of performance and give a workable selection criterion."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "일반화",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "회의록에서 성격 검사 결과를 발표 능력에까지 적용한 판단의 비약을 짚으면 된다.",
+              "exampleKo": "내향형이라는 결과만으로 준비한 발표까지 못할 거라고 판단할 수는 없다."
+            },
+            {
+              "word": "MBTI",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "성격 검사 이름은 배경 어휘로 다룬다. 회의 자료에는 어떤 검사를 했는지 나오지 않는다.",
+              "exampleKo": "MBTI는 성격 유형 검사의 한 예다. 현우가 받은 검사의 이름은 알 수 없다."
+            },
+            {
+              "word": "확증 편향",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "자기 믿음에 맞는 증거만 고르는 경우를 설명할 때 소개한다. 회의 발언만으로 그런 과정까지 단정할 수 없다.",
+              "exampleKo": "현우가 발표를 잘한 사례는 빼고 실수한 때만 근거로 든다면 처음 판단에 맞는 증거만 고른 셈이다."
+            },
+            {
+              "word": "고정관념",
+              "roleKo": "확장",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "내향적인 사람이라면 누구나 발표에 약할 것이라는 전제를 자기 말로 드러내면 된다.",
+              "exampleKo": "성격이 비슷하다고 발표할 때도 모두 똑같은 건 아니다."
+            }
+          ]
         },
         {
           "id": "L11.U02",
@@ -9765,7 +10649,30 @@
                 "en": "Say what the reward would be, when it would come and what Arin could count or compare afterward."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "설계하다",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "아린이 일주일 동안 시험할 행동을 제안한다. 보상을 받는 시점과 결과를 확인하는 방법이 드러나면 된다.",
+              "exampleKo": "일주일 동안 첫 문장을 쓴 직후 완료 표시를 해 봐요. 파일 정리보다 글쓰기를 먼저 한 날을 세어 보고요."
+            },
+            {
+              "word": "넛지",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "선택을 강요하지 않고 행동을 유도하는 방법을 더 살펴볼 때 소개한다. 실험 제안에 기법 이름을 붙일 필요는 없다.",
+              "exampleKo": "다른 파일도 그대로 열 수 있게 두고, 시작 화면에는 초안 파일을 먼저 띄워 두면 어떨까요?"
+            },
+            {
+              "word": "도파민",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "보상과 관련된 뇌의 작용을 더 공부할 때 쓰는 말이다. 아린의 말에서 특정 물질이 얼마나 분비됐는지 추론할 수 없다.",
+              "exampleKo": "도파민은 보상과 관련된 신호를 전달하는 물질이다. 아린이 직접 말한 건 목록을 정리하면 뭔가 해낸 느낌이 든다는 점이다."
+            }
+          ]
         },
         {
           "id": "L11.U03",
@@ -9852,7 +10759,37 @@
                 "en": "Promise an action the company can control. Give customers the information and management the reason for the choice."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "신뢰",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "점검 시각과 복구 약속을 가르는 이유를 경영진에게 설명한다. 고객이 회사의 말을 믿을 근거를 자기 말로 제시하면 된다.",
+              "exampleKo": "언제 복구될지는 몰라도 다음 소식을 언제 알릴지는 우리가 지킬 수 있는 약속입니다."
+            },
+            {
+              "word": "투명하다",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "공지에 확인된 내용과 아직 모르는 점을 나누어 쓰면 된다. 회사를 평가하는 형용사를 넣을 필요는 없다.",
+              "exampleKo": "서비스가 중단됐습니다. 원인은 조사 중이며 오후 네 시 점검 뒤 확인한 내용을 알려 드리겠습니다."
+            },
+            {
+              "word": "ESG",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "환경·사회·지배구조를 함께 다루는 기업 평가 용어로 소개한다. 고객 공지는 서비스 중단과 다음 조치에 집중한다.",
+              "exampleKo": "기업의 환경·사회·지배구조를 함께 살필 때 쓰는 말이다."
+            },
+            {
+              "word": "사회적 책임",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "기업이 사람과 사회에 미치는 영향을 다루는 확장 개념이다. 이번 공지는 고객에게 회사가 맡을 다음 행동을 밝히면 된다.",
+              "exampleKo": "어떤 영향을 주었는지 고객에게 알리고 대응 과정을 설명하는 일도 기업이 책임을 지는 한 방식이다."
+            }
+          ]
         },
         {
           "id": "L11.U04",
@@ -9940,7 +10877,44 @@
                 "en": "Present the policy as a proposal. Address the objection that improved averages can hide individual cases."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "자동화",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "배정 방식을 어떤 조건으로 운영할지 제안한다. 무엇을 시스템이 맡는지 드러나면 된다.",
+              "exampleKo": "시스템이 주문을 나눠 주더라도 대기가 갑자기 길어지면 담당자에게 기록을 확인해 달라고 할 수 있게 합시다."
+            },
+            {
+              "word": "플랫폼",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "배정 기록을 누가 검토하고 답할지 제안한다. 배달 일을 연결하는 서비스나 그 운영자를 풀어 써도 된다.",
+              "exampleKo": "배달 주문을 연결하는 업체에 이의를 제기할 수 있게 하고, 업체가 확인한 내용을 기사에게 알려 주도록 합시다."
+            },
+            {
+              "word": "전망",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "일자리의 앞날을 다룰 때 확장해 쓸 수 있다. 설명회 과제에서는 당장 적용할 조건과 나중에 점검할 기준을 제시한다.",
+              "exampleKo": "앞으로 배달 기사의 일이 어떻게 달라질지 내다보는 것."
+            },
+            {
+              "word": "플랫폼 노동",
+              "roleKo": "확장",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "현우가 앱을 통해 일감을 배정받는 맥락을 짚으면 된다. 노동 유형의 이름으로 설명할 필요는 없다.",
+              "exampleKo": "배달 주문을 앱으로 받아 일하는 사람이 왜 자기 대기가 길어졌는지 묻는다."
+            },
+            {
+              "word": "기본 소득",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "소득 보장 정책을 함께 다룰 때 소개한다. 자동 배정 기록에 이의를 제기하는 절차와는 별개의 논점이다.",
+              "exampleKo": "소득이 얼마인지, 일자리가 있는지와 관계없이 구성원 각자에게 정기적으로 주는 돈."
+            }
+          ]
         },
         {
           "id": "L11.U05",
@@ -10019,7 +10993,30 @@
                 "en": "Present the objection as a possible response. The check should reach residents who don’t come to the facility."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "열섬",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "도시와 주변 지역의 온도 차이를 설명할 때 쓴다. 그늘막 사진과 쉼터 증언만으로 이런 차이를 확인할 수 없다.",
+              "exampleKo": "주변보다 기온이 높은 도시 지역. 두 도시의 쉼터 자료에는 주변 지역과 비교한 기온이 없다."
+            },
+            {
+              "word": "열섬 현상",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "폭염의 도시 환경을 설명하는 보충어다. 쉼터의 접근성을 비교할 때 기온 차이를 원인으로 내세울 필요는 없다.",
+              "exampleKo": "도시 중심부의 기온이 주변 지역보다 높게 나타나는 현상."
+            },
+            {
+              "word": "기후 적응",
+              "roleKo": "확장",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "언덕 주택가에서 폭염 피해를 줄일 구체적인 방안을 제시한다. 그 방안을 가리키는 정책 용어까지 쓸 필요는 없다.",
+              "exampleKo": "더운 날 계단을 오르기 어려운 주민도 쉴 수 있도록 언덕 아래에 쉼터를 한 곳 더 열어 보자."
+            }
+          ]
         },
         {
           "id": "L11.U06",
@@ -10115,7 +11112,51 @@
                 "en": "Connect the equipment change to individual action. Account for changes in usage when comparing energy consumption."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "탄소",
+              "roleKo": "핵심",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "회의 제목에서 줄이려는 것은 탄소 배출이다. 일지로 직접 확인한 조명 상태와 아직 측정하지 않은 사용량을 가르면 된다.",
+              "exampleKo": "온실가스 배출을 줄이려는 회의다. 스위치를 따로 달면 전기를 얼마나 아낄지는 아직 모른다."
+            },
+            {
+              "word": "기후 위기",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "탄소 감축을 논의하는 배경으로 소개한다. 제안에서는 일지에 남은 조명 상황을 근거로 삼고 구역별 전력 사용량은 앞으로 비교할 지표로 제안한다.",
+              "exampleKo": "기후 변화가 사람들의 생활과 생태계에 심각한 위험을 주는 상황."
+            },
+            {
+              "word": "재생 에너지",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "발전 방식을 더 살펴볼 때 다룬다. 작업장이 쓰는 전기의 공급원은 자료에 나오지 않는다.",
+              "exampleKo": "햇빛이나 바람처럼 자연에서 다시 얻을 수 있는 에너지."
+            },
+            {
+              "word": "대안",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "이용자에게 소등만 요구하는 방식을 대신할 조치를 구체적으로 제안하면 된다.",
+              "exampleKo": "관리팀이 먼저 전력 사용량을 재고 스위치를 나누면 이용자가 복도는 밝힌 채 빈방 불만 끌 수 있다."
+            },
+            {
+              "word": "탄소 중립",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "단원 제목의 개념을 배출 감축과 구별해 소개한다. 조명 개선으로 탄소 중립을 달성했다고 판단할 근거는 없다.",
+              "exampleKo": "온실가스 배출량에서 흡수·제거한 양을 뺀 값이 0이 되는 상태."
+            },
+            {
+              "word": "탄소 발자국",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "활동에 따른 온실가스 배출량을 따져 보는 확장 어휘다. 이번 비교에서는 비슷한 작업 시간대의 전력 사용량을 재면 된다.",
+              "exampleKo": "작업장 조명을 쓰는 활동으로 온실가스가 얼마나 배출되는지 따진 값."
+            }
+          ]
         },
         {
           "id": "L11.U07",
@@ -10197,7 +11238,30 @@
                 "en": "Keep the label’s interpretation identifiable as such. Readers should be able to trace details to the record or the recollection."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "증언",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "전시 문구에서 당시 소식지와 훗날 상인이 직접 들려준 경험을 구분한다. 누가 언제 말했는지 밝혀도 된다.",
+              "exampleKo": "그날 소식지는 시장이 예정대로 열렸다고 전한다. 훗날 마리아는 단골에게 새 자리를 알리는 데 시간이 걸렸다고 했다."
+            },
+            {
+              "word": "현대사",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "오늘날과 가까운 시기의 역사를 다루는 말로 소개한다. 시장 이전의 연대와 국가 차원의 사건은 자료에 없다.",
+              "exampleKo": "시장 이전을 겪은 이들의 경험을 모으면 그 시절 동네 사람들이 어떻게 살았는지 살펴볼 수 있다."
+            },
+            {
+              "word": "아카이브",
+              "roleKo": "확장",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "전시 문구를 맡긴 지역 기록관이 어떤 곳인지 이해하면 된다. 안내문에 기관을 뜻하는 외래어를 쓸 필요는 없다.",
+              "exampleKo": "당시 소식지와 상인의 인터뷰처럼 동네의 기록을 모아 보관하고 보여 주는 곳."
+            }
+          ]
         },
         {
           "id": "L11.U08",
@@ -10282,7 +11346,16 @@
                 "en": "Describe the path within this group and limit the generalization. A change of ingredients alone needn’t mean a tradition was lost."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "K-푸드",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "축제에서 한국 음식이 퍼지는 과정을 소개할 때 쓸 수 있다. 이 사례는 김밥을 가리키고 한 모임의 경험임을 밝히면 된다.",
+              "exampleKo": "여기서 소개하는 한국 음식은 김밥입니다. 모임 사람들은 집에서 쓰는 채소를 가져와 직접 싸 봤습니다."
+            }
+          ]
         },
         {
           "id": "L11.U09",
@@ -10367,7 +11440,37 @@
                 "en": "Propose a rule for this competition. Explain the criterion and review process without treating the scene as a legal ruling."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "인공 지능",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "전시 표기 제안에서 도구가 만들어 낸 단계와 사람들이 맡은 작업을 구별한다. 약칭이나 과정 설명도 인정한다.",
+              "exampleKo": "소피가 밑그림을 그렸고, AI가 만든 여러 이미지 가운데 아린이 그림을 골라 다시 색을 칠했다."
+            },
+            {
+              "word": "데이터",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "도구 학습에 쓰는 자료와 창작에 사용한 밑그림을 구별할 때 소개한다. 소피가 학습 이용까지 허락했다는 근거는 없다.",
+              "exampleKo": "밑그림을 작업에 써도 좋다는 답을 받았다. 그 그림이 도구를 학습시키는 자료로 쓰였는지는 알 수 없다."
+            },
+            {
+              "word": "생성형 AI",
+              "roleKo": "확장",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "여러 이미지를 낸 도구의 역할을 자료에서 찾는다. 모델의 종류나 기술 이름까지 구분할 필요는 없다.",
+              "exampleKo": "여러 장의 그림을 만들어 낸 것은 도구이고, 그중 어느 그림을 쓸지 고른 것은 아린이다."
+            },
+            {
+              "word": "딥페이크",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "실제 인물의 모습이나 목소리를 흉내 낸 합성물을 다룰 때 쓴다. 공모 작품이 그런 합성물이라는 단서는 없다.",
+              "exampleKo": "사람의 얼굴이나 목소리를 실제처럼 합성한 영상이나 음성."
+            }
+          ]
         },
         {
           "id": "L11.U10",
@@ -10458,7 +11561,65 @@
                 "en": "Distinguish current features from your proposal. Explain the purpose of the extra data and what declining would change."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "개인 정보",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "동의 화면에서 이용자에 관한 어떤 기록을 어떤 용도로 쓸지 나눈다. 기록을 구체적으로 가리키면 된다.",
+              "exampleKo": "내가 읽은 책 목록을 추천에 쓸지, 장마다 머문 시간까지 보탤지 따로 고르게 해 주세요."
+            },
+            {
+              "word": "데이터",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "추천에 쓸 기록을 종류별로 제시하면 된다. 자료를 통칭하는 외래어는 필수 표현이 아니다.",
+              "exampleKo": "읽은 책 목록과 각 장에 머문 시간을 따로 표시하고 무엇을 추천에 쓸지 선택하게 합시다."
+            },
+            {
+              "word": "수집",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "앱이 어떤 이용 기록을 모으며 무엇을 거절할 수 있을지 설명한다. 동사로 풀어 써도 된다.",
+              "exampleKo": "읽은 책은 목록에 남기되 장마다 머문 시간까지 모을지는 따로 물어봅시다."
+            },
+            {
+              "word": "약관",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "서비스 이용 조건을 정한 문서를 살펴보는 심화 어휘다. 듣기 자료는 담당자의 구두 안내이며 실제 약관 조항은 나오지 않는다.",
+              "exampleKo": "서비스를 이용할 때 적용되는 조건을 적어 둔 문서."
+            },
+            {
+              "word": "맞춤형",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "개인별 추천과 누구나 이용할 수 있는 검색을 구별한다. 누구에게 무엇을 골라 주는지 설명해도 된다.",
+              "exampleKo": "어떤 책을 읽었는지 보고 그 사람이 관심을 가질 만한 책을 골라 주는 기능이에요."
+            },
+            {
+              "word": "유출",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "정보가 허가된 범위 밖으로 새는 경우를 다룰 때 쓴다. 간담회의 쟁점은 추천에 쓸 기록의 범위다.",
+              "exampleKo": "이용자의 독서 기록이 볼 권한이 없는 사람에게 넘어가는 일."
+            },
+            {
+              "word": "알고리즘",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "추천 방식을 더 설명할 때 쓴다. 자료만으로 내부 계산 방식이나 머문 시간이 추천을 얼마나 개선하는지는 알 수 없다.",
+              "exampleKo": "어떤 책을 추천할지 정할 때 따라가는 계산 절차."
+            },
+            {
+              "word": "쿠키",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "웹에서 정보를 저장하고 다시 읽는 방식을 더 배울 때 소개한다. 도서 앱이 기록을 저장하는 방식은 명시되지 않았다.",
+              "exampleKo": "웹사이트가 이용자의 브라우저에 남겨 두었다가 다시 읽을 수 있는 작은 데이터."
+            }
+          ]
         }
       ],
       "gate": {
@@ -10520,7 +11681,7 @@
             "sampleAnswerKo": "입론 — 저는 목소리에 담긴 정보를 전시할 가치가 있다고 봅니다. 웃기 전 망설이는 소리는 글 한 줄로 옮기기 어려우니까요. 다만 글을 발췌해도 좋다는 답이 자기 목소리를 그대로 틀어도 좋다는 답은 아닙니다. 저는 당사자가 들려주기로 고른 부분부터 공개하자는 입장입니다.\n질문 — 목소리를 살리고 싶다는 말씀에 공감해요. 지금 예산으로 당사자가 들을 대목을 직접 확인하고 결정할 시간은 낼 수 있을까요? [상대의 답을 듣는다.] 재확인은 가능하지만 편집 시간은 많지 않다는 말씀이군요. 그렇다면 긴 인터뷰를 우리가 먼저 잘게 편집하기보다 공개 후보를 한 곳씩만 골라 본인에게 들려주면 어떨까요? 앞뒤를 잘라 뜻이 달라지지는 않았는지도 그때 함께 확인하면 좋겠습니다.\n첫 반론에 대한 답 — 말씀하신 것처럼 아무것도 볼 수 없다면 방문객에게도 손해겠지요. 하지만 세 분 모두 글 발췌에는 동의했습니다. 지금 허락받은 글은 먼저 전시할 수 있습니다. ‘이 대목에서 한참 뒤에 대답했다’는 설명도 기록에 실제로 있고 당사자가 그 설명을 확인한다면 글 옆에 붙일 수 있겠지요. 없는 웃음이나 마음을 대신 지어내지는 말아야 합니다. 목소리를 공개하지 말라고 한 분께 다시 허락을 요구하는 방식으로 일정을 앞당기는 것은 어떨까요? 저는 그 방법에는 동의하기 어렵습니다. 이미 밝힌 뜻을 존중하고, 나머지 두 분에게만 선택지를 안내하는 편이 낫겠습니다.\n재질문에 대한 답 — 전시 중에도 마음이 바뀔 수 있다는 지적은 중요합니다. 허락받는 순간에 이야기가 끝나는 건 아니니까요. 공개할 대목, 공개 장소와 기간, 중간에 내리고 싶을 때 연락할 곳을 미리 알려 드립시다. 운영자가 연락을 받으면 우선 해당 대목의 재생을 멈추고, 글 발췌까지 내리기를 원하는지 따로 확인하면 됩니다. 음성을 내리면 글도 당연히 내리는 것이라고 우리가 결정해서는 안 됩니다.\n정리 — 정리하면, 들을 수 있는 전시의 가치에는 두 사람 다 동의합니다. 글은 허락받은 범위에서 먼저 공개하고, 음성은 선택한 사람의 확인을 받은 대목부터 재생하자는 데까지는 합의할 수 있겠습니까? 남은 문제는 담당자가 제한된 시간 안에 어느 대목부터 검토하느냐입니다. 그 순서와 중단 요청을 받을 연락처를 다음 회의에서 정하면 좋겠습니다.",
             "criteriaKo": [
               "약 5분 동안 상대와 입론, 실제 질문·응답, 반론·재반박, 정리를 주고받는다.",
-              "글 발췌 동의·음성 비동의·미확인 상태를 구분하며 상대의 예산·관람 경험 논점을 왜곡하지 않는다.",
+              "세 사람 모두가 동의한 글 발췌, 한 사람이 거부한 음성 공개, 나머지 두 사람이 아직 의사를 밝히지 않은 음성 공개를 구별한다. 상대가 실제로 제기한 논점을 정확히 반영한다.",
               "상대 답을 반영해 조건을 조정하고 구체적 합의점과 열린 쟁점을 제시한다."
             ],
             "feedback": {
@@ -10649,7 +11810,37 @@
                 "en": "Distinguish what is said from the action listeners are meant to infer. Apply both parts to the exchange and leave room for a different intention in your question."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "집단주의",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "개인과 집단을 어떻게 보는지 비교할 때 쓰는 개념이다. 회의 일정에 관한 한마디로 참석자나 문화권 전체의 가치관을 분류하지 않는다.",
+              "exampleKo": "개인의 선택보다 집단의 목표나 결속을 중시하는 관점."
+            },
+            {
+              "word": "해석하다",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "현우가 부탁한 행동과 아린이 이해한 뜻을 대비한다. 두 사람이 어떻게 받아들였는지 풀어 쓰면 된다.",
+              "exampleKo": "현우는 날짜를 바꿔 달라는 뜻으로 말했고, 아린은 그날 참석하기 어렵다는 사정을 들은 줄 알았다."
+            },
+            {
+              "word": "문화 상대주의",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "다른 관습을 그 사회의 맥락에서 이해하는 관점을 소개한다. 날짜 변경 요청을 확인하는 데 학설 이름은 필요하지 않다.",
+              "exampleKo": "자기 문화의 잣대로 다른 관습을 판단하기 전에 그곳에서 어떤 뜻을 갖는지 살피는 관점."
+            },
+            {
+              "word": "고맥락",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "상황과 공유한 배경에 기대어 뜻을 전하는 방식을 더 살필 때 쓴다. 두 사람의 대화만으로 한 문화 전체를 분류하지 않는다.",
+              "exampleKo": "말로 다 밝히지 않아도 상황을 보고 상대가 뜻을 짐작하리라고 기대하는 소통 방식."
+            }
+          ]
         },
         {
           "id": "L12.U02",
@@ -10747,7 +11938,37 @@
                 "en": "The thanks are for taking over the presentation. That does not in itself establish authority to give orders. Address both the opportunity to speak and the final decision in your last question."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "위계",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "중재할 때 호칭과 결정 권한을 가른다. 마지막 확인을 누가 맡는지 구체적으로 말하면 된다.",
+              "exampleKo": "이름으로 부르며 의견을 내도 최종안은 전처럼 현우 님의 확인을 거쳐야 했어요."
+            },
+            {
+              "word": "직함",
+              "roleKo": "핵심",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "대담에서 모임이 무엇을 바꿔 부르기로 했는지 이해한다. 확인 권한의 변화는 따로 따져야 한다.",
+              "exampleKo": "맡은 자리의 이름으로 부르던 방식에서 개인 이름 뒤에 ‘님’을 붙이는 방식으로 바뀌었다."
+            },
+            {
+              "word": "언어 상대성",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "언어와 사고의 관계를 다루는 학설을 더 배울 때 소개한다. 호칭을 바꾼 뒤 나온 발언 하나로 사고의 변화를 입증할 수 없다.",
+              "exampleKo": "쓰는 언어의 차이가 사물을 인식하는 방식에 영향을 줄 수 있다는 생각."
+            },
+            {
+              "word": "코드 전환",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "말을 주고받는 중에 언어나 언어 변종을 바꾸는 사례를 더 볼 때 쓴다. 직함 대신 이름을 썼다는 사실만으로 그런 전환을 단정하지 않는다.",
+              "exampleKo": "가령 한 대화에서 한국어로 말하다가 독일어로 바꿔 말하는 것."
+            }
+          ]
         },
         {
           "id": "L12.U03",
@@ -10826,7 +12047,51 @@
                 "en": "Keep fault open while making it clear who takes which immediate step."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "플랫폼",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "문의 처리를 제안할 때 판매자와 장터 운영자의 역할을 나누어 적는다. 운영자를 일상어로 가리켜도 된다.",
+              "exampleKo": "온라인 장터 쪽에서 문의를 한 번만 접수하고, 판매자가 입력한 내용도 같은 건에 덧붙이게 합시다."
+            },
+            {
+              "word": "리뷰",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "판매자 평가를 다룰 때 쓰는 확장 개념이다. 소피가 보낸 환불 문의와 구매 후기는 목적이 다르다.",
+              "exampleKo": "물건을 받은 뒤 상품이나 구매 경험이 어땠는지 남기는 글."
+            },
+            {
+              "word": "별점",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "판매자 평가 방식을 더 살펴볼 때 쓴다. 발송 표시의 경위를 확인하는 증거로 자료에 제시된 점수는 없다.",
+              "exampleKo": "구매 경험을 별의 개수로 매긴 점수."
+            },
+            {
+              "word": "신뢰",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "소비자가 장터를 믿을 근거를 논할 때 덧붙일 수 있다. 필수 제안은 문의를 반복하지 않을 처리 절차와 판단에 앞서 살필 기록이다.",
+              "exampleKo": "소비자와 판매자 모두 어떤 기록을 보고 판단했는지 알 수 있다면 처리 결과를 더 믿을 수 있다."
+            },
+            {
+              "word": "다크 패턴",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "이용자를 원치 않는 선택으로 유도하는 화면 설계를 설명할 때 쓴다. 발송 표시가 왜 달랐는지는 아직 확인 중이다.",
+              "exampleKo": "원하지 않는 선택을 하도록 사용자를 유도하는 화면 설계."
+            },
+            {
+              "word": "가치 소비",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "무엇을 기준으로 구매하는지 더 이야기할 때 쓴다. 이 환불 문의에서는 소피의 소비 가치관을 추정하지 않는다.",
+              "exampleKo": "가격이나 편의뿐 아니라 환경 등 자신이 중요하게 여기는 기준에 따라 물건을 고르는 일."
+            }
+          ]
         },
         {
           "id": "L12.U04",
@@ -10902,7 +12167,23 @@
                 "en": "Other conclusions work when the scope of disclosure, the objection and the condition for reconsideration fit together."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "빅테크",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "거대 기술 기업의 영향력을 다루는 배경 어휘다. 가상 장터 운영사의 규모는 제시되지 않았다.",
+              "exampleKo": "기술 분야에서 큰 영향력을 지닌 대기업. 이 사례의 운영사가 그런 규모인지는 자료로 알 수 없다."
+            },
+            {
+              "word": "반독점",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "시장의 경쟁을 지키는 정책을 다룰 때 소개한다. 이번 의견서에서는 검색 순위 공개 범위와 재검토 조건을 설명한다.",
+              "exampleKo": "한 기업이 시장을 지배해 경쟁을 막는 일을 방지하려는 정책."
+            }
+          ]
         },
         {
           "id": "L12.U05",
@@ -10972,12 +12253,35 @@
               },
               "sampleAnswerKo": "‘모임에 못 가는 이유, 시간과 교통도 걸림돌’이 적절하다. 방문자 응답만으로 고립의 원인을 확정할 수 없다. 다음에는 야간 근무자와 이동이 어려운 주민의 경험도 들어볼 필요가 있다.",
               "feedback": {
-                "ko": "제목과 본문이 같은 범위의 주장을 하는지 확인하세요. 제안한 추가 인터뷰가 어떤 공백을 메우는지도 보세요.",
-                "de": "Prüfe, ob Überschrift und Begründung gleich weit reichen und ob die vorgeschlagene Befragung die Lücke trifft.",
-                "en": "Check that the headline and explanation make claims of the same scope and that the proposed interview addresses the gap."
+                "ko": "도서관 방문자의 응답에서 모임에 못 간 이유를 찾으세요. 그 응답만으로 주민이 고립돼 있다거나 그 원인이 개인의 성향이라고 말할 수 있을까요? 제목과 본문에 조사 범위를 밝히고, 누구의 경험을 더 들을지 쓰세요.",
+                "de": "Warum konnten die befragten Bibliotheksbesucher nicht teilnehmen? Belegen ihre Antworten soziale Isolation oder einen Zusammenhang mit der Persönlichkeit? Mach in Überschrift und Text deutlich, wen die Umfrage erfasst hat, und nenne weitere Personen, die du befragen würdest.",
+                "en": "Why did the library visitors surveyed miss gatherings? Do their answers establish social isolation or show that personality caused it? Make clear in the headline and text who was surveyed, and say whose experience you would seek next."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "정신 건강",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "정서나 심리 상태를 다루는 단원 배경어다. 도서관 설문이 묻고 확인한 것은 모임에 참여하지 못한 이유다.",
+              "exampleKo": "사람의 정서와 심리 상태를 가리키는 말. 늦게 퇴근해 모임에 못 왔다는 응답만으로 그 상태를 알 수는 없다."
+            },
+            {
+              "word": "사회적 고립",
+              "roleKo": "확장",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "편집자가 모임 불참을 어떻게 확대 해석했는지 짚는다. 설문은 주민의 관계 전반이나 고립의 원인을 확인하지 않았다.",
+              "exampleKo": "편집자는 주민들이 다른 사람과 어울리지 못하는 까닭을 성향 탓으로 봤지만, 응답에는 시간과 교통 문제도 나온다."
+            },
+            {
+              "word": "마음 건강",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "정신 건강을 일상적으로 가리키는 표현으로 소개한다. 근거에 맞게 고친 기사 제목에 주민의 심리 상태를 넣을 필요는 없다.",
+              "exampleKo": "정서적으로나 심리적으로 어떻게 지내는지를 가리키는 말."
+            }
+          ]
         },
         {
           "id": "L12.U06",
@@ -11034,9 +12338,9 @@
               },
               "sampleAnswerKo": "잔반이 평균 15g 줄었다. 메뉴도 바뀌어 감소분 전체를 접시 탓으로 돌릴 수 없다. 대기 시간이 실제로 늘었는지도 측정하지 않았다.",
               "feedback": {
-                "ko": "두 수치의 차이, 동시에 바뀐 조건, 재지 않은 값을 구별하세요.",
-                "de": "Unterscheide die gemessene Differenz, die zweite Änderung und den nicht erhobenen Wert.",
-                "en": "Separate the measured difference, the other change and the quantity that wasn’t measured."
+                "ko": "한 끼에 접시에 남은 음식이 평균 15g 줄었어요. 자기 말로 풀 때도 무엇을 쟀는지 밝혀 주세요. 메뉴도 바뀌었고, 줄이 길어졌다는 의견은 있었지만 대기 시간은 재지 않았어요.",
+                "de": "Pro Mahlzeit blieben im Schnitt 15 g weniger auf dem Teller. Benenne auch in eigenen Worten genau, was gemessen wurde. Der Speiseplan änderte sich ebenfalls. Es gab eine Rückmeldung zu längeren Schlangen. Messwerte zur Wartezeit fehlen.",
+                "en": "On average, 15 g less food was left on the plate per meal. Keep that measure clear when you put it in your own words. The menu also changed. The council received feedback about longer lines. The trial did not measure waiting times."
               }
             },
             "production": {
@@ -11054,7 +12358,37 @@
                 "en": "State what to measure, how to compare and how the result would affect the decision."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "음식물 쓰레기",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "학생 식당에서 실제로 잰 것은 식사 뒤 남긴 음식이다. 비교 지표를 그 범위에 맞게 제시하면 된다.",
+              "exampleKo": "같은 메뉴를 낸 날에 접시 크기별로 한 끼에 남긴 음식의 무게와 줄 서는 시간을 함께 재 보자."
+            },
+            {
+              "word": "지속 가능하다",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "식당 운영 방식의 환경적·장기적 효과를 논할 때 쓴다. 짧은 시험의 잔반 감소만으로 그 효과를 확정하지 않는다.",
+              "exampleKo": "음식을 덜 버리는 방식을 환경에 무리를 주지 않으면서 오래 이어 갈 수 있다."
+            },
+            {
+              "word": "대체육",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "식재료 선택을 더 다룰 때 소개한다. 시범 기간에 메뉴가 바뀌었지만 어떤 재료를 썼는지는 밝히지 않았다.",
+              "exampleKo": "콩 등 다른 재료로 고기의 맛이나 식감을 내도록 만든 식품."
+            },
+            {
+              "word": "푸드 마일리지",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "식재료 운송의 영향을 살펴보는 보충어다. 접시 크기 시범 운영에서 잰 잔반 무게와 구별한다.",
+              "exampleKo": "식품이 생산된 곳부터 소비되는 곳까지 운송된 거리와 운송량을 반영하는 지표."
+            }
+          ]
         },
         {
           "id": "L12.U07",
@@ -11142,7 +12476,37 @@
                 "en": "The headline should identify the respondents. Explain which missing voices the follow-up would reach."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "오차",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "수치가 실제 값과 어긋날 가능성을 더 설명할 때 쓴다. 자발적으로 응답한 시청자와 전체 주민이 다른 문제를 임의의 숫자로 보정하지 않는다.",
+              "exampleKo": "응답자 100명 중 68명이 찬성한 것은 맞지만 전체 주민의 찬성률이 이 값과 얼마나 다를지는 알 수 없다."
+            },
+            {
+              "word": "신뢰성",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "기사에서 68명이라는 집계와 그 집계로 내릴 수 있는 결론을 구분한다. 독자가 어디까지 믿을 수 있는지 풀어 쓰면 된다.",
+              "exampleKo": "이 수치는 투표에 답한 시청자의 선택을 보여 준다. 응답자가 모두 주민인지도 확인되지 않아 주민 전체의 뜻이라고 할 수 없다."
+            },
+            {
+              "word": "오차 범위",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "표본 조사의 불확실성을 수치로 나타내는 말을 소개한다. 이 자발적 응답 자료만으로 주민 찬성률에 통계적 오차 범위를 붙이지 않는다.",
+              "exampleKo": "이 조사만 보고 주민 전체의 찬성률이 68%에서 몇 퍼센트포인트 안팎이라고 말할 수는 없다."
+            },
+            {
+              "word": "팩트 체크",
+              "roleKo": "확장",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "기사 제목이 실제 투표 기록과 맞는지 대조하고 조사 대상을 바로잡는다. 검증 활동의 이름을 쓸 필요는 없다.",
+              "exampleKo": "투표 기록을 확인해 보니 주민 전체를 조사한 게 아니다. 제목에는 ‘생중계 투표 응답자 100명 중 68명 찬성’이라고 쓰자."
+            }
+          ]
         },
         {
           "id": "L12.U08",
@@ -11219,7 +12583,30 @@
                 "en": "Link choices and consequences in the profile. Increased attendance isn’t established by the sources."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "사회 운동",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "공동의 사회 변화를 이루려는 활동을 설명할 때 쓴다. 자료로 확인할 수 있는 야학 운영과 시간 변경은 구체적인 참여자별로 서술한다.",
+              "exampleKo": "사람들이 사회를 바꾸려고 함께 벌이는 활동. 야학의 기록만으로 마리아가 더 넓은 운동을 이끌었다고 할 수는 없다."
+            },
+            {
+              "word": "평전",
+              "roleKo": "확장",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "소식지에 인물의 행동을 서술하고 그 의미를 자료에 기대어 평가한다. 글 안에 장르 이름을 넣을 필요는 없다.",
+              "exampleKo": "마리아가 제안한 저녁 교실은 늦게 퇴근하는 사람들의 요청으로 시작 시각을 바꿨다. 야학을 만들어 간 공은 여럿에게 돌아간다."
+            },
+            {
+              "word": "공동체 리더",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "지역에서 변화를 이끈 사람을 설명할 때 쓰는 말이다. 마리아에게 공식 직함을 붙이거나 시간 변경까지 혼자 이끌었다고 단정하지 않는다.",
+              "exampleKo": "마리아는 동네 저녁 교실을 먼저 제안한 사람이다."
+            }
+          ]
         },
         {
           "id": "L12.U09",
@@ -11312,7 +12699,16 @@
                 "en": "Leave room for more than one symbolic meaning. Take the other reading seriously and identify the phrase that favors yours."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "서사",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "장면이 사건을 들려주는 방식을 가리키는 비평 어휘다. 감상문에서는 원문 단서를 들어 두 해석을 견주면 된다.",
+              "exampleKo": "아린이 제 이름을 지운 뒤 다른 이름 앞에 멈춰 선 일을 차례로 들려준다."
+            }
+          ]
         },
         {
           "id": "L12.U10",
@@ -11396,7 +12792,30 @@
                 "en": "Go beyond plot summary to explain the effect of framing or sound. A different verdict can work if supported by the scene."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "서사",
+              "roleKo": "핵심",
+              "assessmentUseKo": "뜻으로 표현",
+              "guideKo": "장면을 어떤 순서와 관점으로 보여 주어 판단이 달라지는지 설명한다. 이야기 짜임을 자기 말로 분석해도 된다.",
+              "exampleKo": "처음엔 가게 안에서 두드리는 소리만 들린다. 거리에서 기다리는 아린을 본 뒤에는 같은 소리를 누군가의 응답을 구하는 소리로도 들을 수 있다."
+            },
+            {
+              "word": "외면하다",
+              "roleKo": "핵심",
+              "assessmentUseKo": "보충",
+              "guideKo": "종이의 글씨와 아린의 말을 숨긴 연출을 비판하는 한 가지 표현이다. 다른 평가도 장면의 근거와 반론을 갖추면 된다.",
+              "exampleKo": "아린을 비추면서도 끝내 목소리를 들려주지 않아 그의 사정을 지나쳤다는 비판도 가능하다."
+            },
+            {
+              "word": "클리셰",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "여러 작품에서 되풀이되는 익숙한 설정을 논할 때 쓴다. 이 장면의 시점과 생략을 비평하는 데 다른 작품과의 비교는 필수가 아니다.",
+              "exampleKo": "영화나 이야기에서 너무 자주 써서 뻔하게 느껴지는 장면이나 설정."
+            }
+          ]
         },
         {
           "id": "L12.U11",
@@ -11569,7 +12988,44 @@
                 "en": "You don’t need to produce historical endings. Different modern styles work if the question stays a question and the realization sounds newly noticed."
               }
             }
-          }
+          },
+          "vocabularyGuidance": [
+            {
+              "word": "하게체",
+              "roleKo": "핵심",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "스승의 ‘왔는가’와 ‘앉게’에서 질문과 권유를 구별해 현대 대사로 옮긴다. 말투의 이름을 대거나 옛 어미를 만들어 쓰는 일은 평가하지 않는다.",
+              "exampleKo": "이걸 여기까지 직접 지고 왔어요? 거기 앉아요."
+            },
+            {
+              "word": "하오체",
+              "roleKo": "핵심",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "‘남았구려’에서 스승이 새삼 알아차린 점을 현대 대사로 살린다. 옛 말끝이나 문체 이름을 답에 되풀이할 필요는 없다.",
+              "exampleKo": "종이는 젖었는데도 그 안에 적힌 말은 그대로네요."
+            },
+            {
+              "word": "문어체",
+              "roleKo": "핵심",
+              "assessmentUseKo": "자료에서 이해",
+              "guideKo": "제자의 ‘비를 만났으나’처럼 글에서 자주 쓰는 표현을 말로 옮길 때, 비를 맞고도 글씨는 남았다는 대조를 살린다. 글투의 명칭은 묻지 않는다.",
+              "exampleKo": "스승님, 오는 길에 비를 맞았지만 글씨는 그대로 남아 있어요."
+            },
+            {
+              "word": "하소서체",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "상대를 아주 높이는 옛 말투를 추가로 살펴볼 때 쓴다. 장부를 건네는 장면에는 그 말투로 새 대사를 지어 넣지 않는다.",
+              "exampleKo": "임금에게 ‘살펴 주시옵소서’라고 아주 높여 아뢰는 옛 말투."
+            },
+            {
+              "word": "고어",
+              "roleKo": "확장",
+              "assessmentUseKo": "보충",
+              "guideKo": "오늘날에는 잘 쓰이지 않는 옛말을 폭넓게 가리키는 어휘다. 과제에서는 주어진 표현의 기능에 맞는 현대 대사를 만든다.",
+              "exampleKo": "옛 소설에서 ‘뫼’가 나오면 문맥에 따라 오늘날의 ‘산’으로 풀이할 수 있다."
+            }
+          ]
         }
       ],
       "gate": {

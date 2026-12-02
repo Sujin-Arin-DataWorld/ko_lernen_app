@@ -291,6 +291,33 @@ def place_legacy_tasks():
     return levels, core_words, manual, tasks
 
 
+def attach_vocabulary_guidance(levels):
+    """Link the editorial notes for ungraded 3–6급 vocabulary to their actual units."""
+    units = {unit["id"]: unit for level in levels if level["display"][:1] in ("3", "4", "5", "6")
+             for unit in level["units"]}
+    with (CANON / "unit_vocab_allocation.csv").open(encoding="utf-8-sig", newline="") as stream:
+        expected = {(r["unit_id"], r["word"]): r["role"] for r in csv.DictReader(stream)
+                    if r["unit_id"] in units and not r["selected_grade"]}
+    choices = {"뜻으로 표현", "자료에서 이해", "보충", "형태 목표"}
+    with (CANON / "unit_vocab_guidance.csv").open(encoding="utf-8-sig", newline="") as stream:
+        for row in csv.DictReader(stream):
+            uid, word = row["unit_id"], row["word"]
+            role = expected.pop((uid, word), None)
+            if role is None:
+                raise ValueError(f"{uid} {word}: duplicate or unexpected ungraded vocabulary note")
+            use = row["assessment_use"]
+            guide, example = row["guide_ko"].strip(), row["accepted_ko"].strip()
+            if use not in choices or not guide or not example:
+                raise ValueError(f"{uid} {word}: incomplete vocabulary teaching decision")
+            if role == "확장" and use == "형태 목표":
+                raise ValueError(f"{uid} {word}: receptive vocabulary cannot require exact production")
+            units[uid].setdefault("vocabularyGuidance", []).append({
+                "word": word, "roleKo": role, "assessmentUseKo": use, "guideKo": guide, "exampleKo": example,
+            })
+    if expected:
+        raise ValueError(f"Missing ungraded vocabulary notes: {sorted(expected)}")
+
+
 def build():
     levels, core_words, manual, _ = place_legacy_tasks()
     review = indexed_rows(CANON / "skill_task_level_review.csv", "task_id")
@@ -298,6 +325,7 @@ def build():
         raise ValueError("Skill task language review does not match the placement table")
     vocab = reviewed_vocabulary(levels, core_words)
     attach_manuscripts(levels)
+    attach_vocabulary_guidance(levels)
     return {"schemaVersion": 3, "status": "editorial_review", "taskIdsRole": "legacy_practice_bank",
             "w1Vocabulary": vocab, "levels": levels}
 
