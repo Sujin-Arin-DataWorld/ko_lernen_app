@@ -12,7 +12,7 @@
         "en": "Give a one-minute talk at a careers meetup about choosing a first job. Use the survey and Maria’s experience as distinct sources. When might another priority make sense?"
       },
       "sourceKo": "진로 모임 설문(수업용 가상 자료) · 응답자 20명 중 12명이 연봉보다 배울 기회를 우선한다고 답했다. 응답자는 모두 업무 교육 설명회 참석자였다. 마리아는 이전 직장에서 멘토와 함께 일한 기간에 가장 많이 배웠다고 했다.",
-      "modelKo": "저는 처음 일을 배울 때 누구에게 질문할 수 있는지부터 살펴보겠습니다. 업무 교육 설명회에서 스무 명 중 열두 명이 급여보다 배울 기회를 골랐습니다. 교육에 관심이 있어 온 사람들의 답이니 모든 구직자의 순위라고 볼 수는 없습니다. 마리아 씨의 경우에는 선배와 함께 일한 기간이 성장에 도움이 됐다고 합니다. 저는 그래서 멘토가 있는 곳을 고르겠습니다. 다만 당장 생활비를 마련해야 하는 사람이라면 급여를 앞세우는 게 타당합니다.",
+      "modelKo": "저는 처음 일을 배울 때 누구에게 질문할 수 있는지부터 살펴보겠습니다. 업무 교육 설명회에서 스무 명 중 열두 명이 급여보다 배울 기회를 골랐습니다. 응답자가 모두 업무 교육 설명회 참석자였으므로, 이 결과가 모든 구직자의 우선순위를 보여 준다고 할 수는 없습니다. 마리아 씨의 경우에는 멘토와 함께 일한 기간이 성장에 도움이 됐다고 합니다. 저는 그래서 멘토가 있는 곳을 고르겠습니다. 다만 당장 생활비를 마련해야 하는 사람이라면 급여를 앞세우는 게 타당합니다.",
       "feedback": {
         "ko": "녹음에서 내 선택, 설문 참여자의 범위, 한 사람의 사례가 각각 들리는지 확인하세요. 다른 선택이 타당한 조건도 제시했나요?",
         "de": "Hör nach, ob du deine Wahl begründest, den Kreis der Befragten benennst und Marias Beispiel als Einzelfall darstellst. Unter welcher Bedingung würdest du anders entscheiden?",
@@ -27,16 +27,16 @@
       "kind": "selfCheck",
       "skill": "listening",
       "prompt": {
-        "ko": "상담을 들으세요. 아린은 두 번째 발언으로 무엇을 확인하려고 하나요? 상담원의 조건을 근거로, 아린이 이미 해지를 결정했다고까지 볼 수 있는지도 쓰세요.",
+        "ko": "상담을 들으세요. 아린은 상담원에게 무엇을 확인하려고 하나요? 상담원의 조건을 근거로, 아린이 이미 해지를 결정했다고까지 볼 수 있는지도 쓰세요.",
         "de": "Hör das Beratungsgespräch. Was möchte Arin mit ihrer Nachfrage klären? Beziehe die Bedingungen des Beraters ein. Hat sie sich bereits für die Kündigung entschieden?",
-        "en": "Listen to the consultation. What is Arin trying to establish with her follow-up? Use the adviser’s conditions to explain whether she has already decided to cancel."
+        "en": "Listen to the consultation. What is Arin trying to establish with her follow-up? Use the terms the representative describes to explain whether the conversation tells you that Arin has decided to cancel."
       },
       "sourceKo": "",
       "modelKo": "아린은 요금을 바꾸지 않고 남은 두 달을 채우면 위약금 없이 해지할 수 있는지 알아보려 한다. 오늘 요금을 바꾸면 약정이 새로 시작된다는 말을 듣고 다른 선택의 비용을 따지는 중이다. 해지를 확정했다는 말은 없다.",
       "feedback": {
         "ko": "두 달이 남은 기존 약정과 변경 시 새로 시작할 약정을 구별했나요? 조건을 묻는 말과 해지를 확정하는 말은 다릅니다.",
-        "de": "Unterscheide die zwei verbleibenden Monate vom neuen Vertragsjahr. Arin erkundigt sich nach einer Möglichkeit und hat sich noch nicht festgelegt.",
-        "en": "Distinguish the two remaining months from a new contract year. Arin is checking an option and has yet to commit to it."
+        "de": "Unterscheide die zwei verbleibenden Monate vom neuen Vertragsjahr. Arin fragt nach den Bedingungen. Aus ihrer Frage geht nicht hervor, ob sie sich bereits für die Kündigung entschieden hat.",
+        "en": "Distinguish the two remaining months from a new contract year. Arin asks about an option. She doesn’t say whether she’s decided to cancel."
       },
       "audio": [
         {
@@ -69,8 +69,8 @@
       "responseMode": "recorded",
       "prompt": {
         "ko": "음악 모임에서 두 절의 불빛이 누구를 비추는지 해석하고, 특히 마음에 남은 구절을 소리 내어 소개하세요. 작곡자의 말과 자신의 감상을 구별하세요.",
-        "de": "Erkläre im Musiktreff, wem das Licht in den beiden Strophen leuchtet. Zitiere eine Zeile, die dich berührt, und trenne deinen Eindruck von der Aussage des Komponisten.",
-        "en": "At a music group, explain who the light is for in each verse. Quote a line that stayed with you and distinguish your reading from the songwriter’s comment."
+        "de": "Erkläre im Musiktreff, wem das Licht in den beiden Strophen leuchtet. Zitiere eine Zeile, die dich berührt, und unterscheide deinen Eindruck von dem, was die Person gesagt hat, die das Lied geschrieben hat.",
+        "en": "At a music club meeting, explain who the light shines on in each verse. Read aloud a line that stayed with you and distinguish your reading from the songwriter’s comment."
       },
       "sourceKo": "창작곡 〈문턱〉의 두 절\n1절 “떠난 네가 돌아오면 / 문 앞에 불 하나 켜 둘게”\n2절 “돌아오지 않는 날도 / 내 발밑에 불 하나 켜 둘게”\n소피의 감상 노트에는 “같은 불인데 두 번째는 덜 춥게 들렸다”라고 쓰여 있다.\n동네 창작곡 공모전에서 상을 받은 작곡자는 수상 소감에서 “밤길에서 누군가를 기다리던 생각이 났어요”라고 했다.",
       "modelKo": "작곡자는 누군가를 기다리던 밤을 떠올렸다고 했죠. 제게는 두 번째 절의 ‘내 발밑에’가 오래 남았어요. 문 앞의 불은 돌아올 사람에게 길을 보여 주는데, 발밑의 불은 기다리는 사람도 걸어갈 수 있게 비춰 주잖아요. 기다림을 포기했다기보다 자신도 돌보기 시작한 것 같았어요.",
@@ -89,7 +89,7 @@
       "skill": "listening",
       "prompt": {
         "ko": "동네 라디오의 생활 코너에 두 주민의 인터뷰를 편집해 넣었습니다. 빈 시간에 각자 무엇을 했거나 하지 않아도 됐나요? 끝에서 누구의 생각이 어떻게 달라졌는지 메모하세요.",
-        "de": "In einem nachgestellten Radiobeitrag erzählen zwei Leute von ihrer freien Zeit. Was tat die eine Person, wozu fühlte sich die andere nicht verpflichtet? Wessen Sicht ändert sich am Ende? Mach dir Notizen.",
+        "de": "Im Alltagsmagazin des Lokalradios erzählen zwei Menschen aus dem Viertel von ihrer freien Zeit. Was tat die eine Person, wozu fühlte sich die andere nicht verpflichtet? Wessen Sicht ändert sich am Ende, und wie? Mach dir Notizen.",
         "en": "In this simulated community radio segment, two residents describe their free time. What did one do, and what did the other feel free not to do? Note whose view changed at the end and how."
       },
       "sourceKo": "",
@@ -97,7 +97,7 @@
       "feedback": {
         "ko": "남의 사진을 들여다본 사람은 크리스티안이고 답장을 안 해도 돼 좋았던 사람은 소피입니다. 마지막 발언의 달라진 생각까지 적었나요?",
         "de": "Christian schaute sich Fotos anderer Leute an. Sophie genoss es, nicht antworten zu müssen. Hast du auch Christians neue Sicht am Ende festgehalten?",
-        "en": "Christian looked at other people’s photos. Sophie enjoyed having no messages to answer. Did you also capture Christian’s change of view at the end?"
+        "en": "Christian looked at other people’s photos. Sophie liked not having to reply to anyone. Did you also capture Christian’s change of view at the end?"
       },
       "audio": [
         {
@@ -130,11 +130,11 @@
       "responseMode": "recorded",
       "prompt": {
         "ko": "주민 토론회에서 옛 공간을 공연장으로 바꿀 때 무엇을 보존하고 무엇을 고칠지 발언하세요. 관객 두 사람에게 같은 시설이 줄 수 있는 이점과 어려움을 비교하고, 다른 의견에 답하세요.",
-        "de": "Nimm bei einer Bürgerrunde Stellung zum Umbau des alten Badehauses. Vergleiche, was der Raum zwei verschiedenen Gästen bietet und was ihnen Schwierigkeiten macht. Geh auf einen Einwand ein.",
-        "en": "Speak at a residents’ meeting about adapting the old bathhouse. Compare what two different visitors might value or find difficult. Respond to an objection and say what should change."
+        "de": "Sag bei der Bürgerrunde, was vom alten Badehaus erhalten bleiben und was sich für die Aufführungen ändern sollte. Erkläre, wie dasselbe Detail für einen Gast wertvoll und für einen anderen ein Hindernis sein kann. Geh auf einen Einwand ein.",
+        "en": "At a neighborhood meeting, explain what you would keep and what you would change when turning the old bathhouse into a performance space. Compare how the same feature could help one visitor and pose a problem for another. Respond to a different view."
       },
       "sourceKo": "옛 목욕탕을 고친 동네 공연장 소개문\n욕조 자리는 무대로, 신발장은 작은 전시대로 바뀌었다. 전시대에는 주민들이 기증한 옛 물건들이 놓여 있다. 입구의 높은 턱도 옛 모습 그대로 남았다. 개관일에 아린은 유모차를 밀고 왔다가 다른 관객이 앞바퀴를 들어 준 뒤에야 안으로 들어갔다.",
-      "modelKo": "옛 신발장은 그대로 두면 좋겠습니다. 이곳을 기억하는 주민에게는 자기 물건을 전시할 자리니까요. 반면 입구 턱은 처음 온 사람에게 추억보다는 장벽이 될 수 있습니다. 유모차를 밀고 혼자 못 들어온 관객이 있었지요. 턱까지 없애면 옛 공간의 흔적이 사라진다는 의견도 이해합니다. 옆에 경사로를 내면 들어가는 길을 고치면서 턱 자체는 남길 수 있겠습니다.",
+      "modelKo": "옛 신발장은 그대로 두면 좋겠습니다. 이곳을 기억하는 주민에게는 자기 물건을 전시할 자리니까요. 입구 턱까지 없애면 옛 모습이 사라진다는 의견도 이해합니다. 옛 목욕탕을 기억하는 관객에게는 그 턱도 추억의 일부일 수 있습니다. 하지만 유모차를 밀고 온 아린 씨는 다른 사람이 앞바퀴를 들어 준 뒤에야 턱을 넘었습니다. 턱 옆에 경사로를 내면 옛 흔적을 남기면서 드나들기 편해지겠습니다.",
       "feedback": {
         "ko": "보존의 이점과 이용상의 불편을 같은 공간에서 비교했나요? 반대하는 사람이 받아들일 만한 근거가 있는지 녹음으로 확인하세요.",
         "de": "Vergleichst du am selben Ort den Wert der Erhaltung mit einer konkreten Zugangshürde? Hör nach, ob dein Vorschlag auf den Einwand eingeht.",
@@ -150,11 +150,11 @@
       "skill": "listening",
       "prompt": {
         "ko": "두 화자의 말 빠르기와 말투에 귀 기울이세요. 소피가 아쉽다고 한 일과 후회하지 않는 일을 나누고, 크리스티안이 돌아오는 길에 자기 질문을 어떻게 다시 보았는지 쓰세요.",
-        "de": "Achte beim Hören auf die unterschiedlichen Stimmen und ihr Sprechtempo. Was bedauert Sophie, und wozu steht sie? Wie beurteilt Christian auf dem Rückweg seine eigene Frage?",
-        "en": "Listen to the speakers’ different voices and pacing. Distinguish Sophie’s regret from the decision she stands by. How does Christian reconsider his question on the way home?"
+        "de": "Achte darauf, wie schnell die beiden sprechen und in welchem Ton. Was bedauert Sophie, und wozu steht sie? Wie beurteilt Christian auf dem Rückweg seine eigene Frage?",
+        "en": "Listen to how fast each person speaks and the tone they use. Distinguish Sophie’s regret from the decision she stands by. How does Christian reconsider his question on the way back?"
       },
       "sourceKo": "",
-      "modelKo": "소피는 여행할 줄 알았는데 첫 달엔 거의 잠만 잤다고 했다. 크리스티안은 퇴사를 후회하는지 물었지만, 소피는 쉰 결정에는 만족했다. 아쉬운 건 그만두기 전에 일을 나눌 수 있는지 묻지 않은 점이었다.",
+      "modelKo": "소피는 여행할 줄 알았는데 첫 달엔 거의 잠만 잤다고 했다. 크리스티안은 퇴사를 후회하는지 물었지만, 소피는 쉰 결정에는 만족했다. 아쉬운 건 그만두기 전에 일을 나눌 수 있는지 묻지 않은 점이었다. 돌아오는 길에 크리스티안은 퇴사를 후회하는지만 물은 자기 질문이 너무 좁았다고 생각했다.",
       "feedback": {
         "ko": "소피는 쉬기로 한 선택을 지지하고, 그전에 업무 분담을 묻지 않은 것을 아쉬워합니다. 크리스티안의 마지막 혼잣말과 구별했나요?",
         "de": "Sophie steht zur Pause. Sie bedauert, vorher nicht nach einer anderen Aufgabenverteilung gefragt zu haben. Unterscheide ihre Einschätzung von Christians letztem Gedanken.",
@@ -207,14 +207,14 @@
       "skill": "writing",
       "prompt": {
         "ko": "주민 회의에서 읽을 짧은 논증문을 쓰세요. 폭염 대책의 근거를 ‘시설의 존재’와 ‘시설을 이용할 수 있는 조건’으로 분류하고, 두 도시의 세부를 분석하세요. 두 범주의 차이를 비유 하나로 설명하고 그 비유가 설명하지 못하는 점도 밝히세요.",
-        "de": "Schreib für die Bürgerversammlung einen kurzen argumentativen Text. Ordne die Belege danach, ob sie vorhandene Einrichtungen oder deren Erreichbarkeit betreffen. Vergleiche beide Städte, veranschauliche den Unterschied mit einem Vergleich und zeige dessen Grenze.",
+        "de": "Schreib für die Bürgerversammlung einen kurzen argumentativen Text. Ordne die Belege danach, ob sie das Vorhandensein der Einrichtungen oder die Bedingungen für ihre Nutzung betreffen. Vergleiche beide Städte, veranschauliche den Unterschied mit einem Vergleich und zeige dessen Grenze.",
         "en": "Write a short argument for the residents’ meeting. Classify the evidence under facilities provided and conditions of access. Analyze details from both cities, use an analogy to explain the distinction, and state where the analogy breaks down."
       },
       "sourceKo": "가상 두 도시의 폭염 대책 현장 노트\n가람시는 평지의 환승 정류장에 그늘막을 세웠다. 정오 사진에는 그늘 아래 사람들이 줄을 서 있다. 누리시는 언덕 주택가의 빈방을 쉼터로 열었다. 주민 소피는 “방은 시원한데 거기까지 계단을 오르기가 더 힘들었다”고 했다. 두 도시 모두 이용하지 않은 주민의 경험은 기록하지 않았다.",
       "modelKo": "쉼터가 있다는 증거와 누구나 쓸 수 있다는 증거를 나누어 보자. 가람시 사진에는 정오에 그늘에 선 사람이 보이지만 다른 시간에 못 온 사람은 보이지 않는다. 누리시의 방은 시원해도 언덕의 계단을 오르기 어렵다는 주민이 있었다. 시설을 마련하는 일이 문을 여는 일이라면 접근 조건을 살피는 일은 그 문 앞까지 길이 이어지는지 보는 일이다. 다만 길이 이어진다는 비유만으로 이용 시간이나 실내 혼잡까지 설명할 수는 없다. 두 시 모두 이용하지 않은 주민에게 이유를 물은 뒤 보완책을 정하자.",
       "feedback": {
         "ko": "두 범주가 실제 자료에서 구분되는지 보세요. 사진 한 장과 주민 한 명의 증언으로 어느 도시 대책이 더 효과적인지 단정할 수는 없습니다. 비유의 한계도 적었나요?",
-        "de": "Sind beide Kategorien mit konkreten Beobachtungen belegt? Ein Foto und eine einzelne Aussage reichen für ein Wirkungsranking nicht aus. Wo endet dein Vergleich?",
+        "de": "Sind beide Kategorien mit konkreten Beobachtungen belegt? Ein Foto und eine einzelne Aussage reichen nicht aus, um zu beurteilen, welche Maßnahme wirksamer ist. Wo endet dein Vergleich?",
         "en": "Check that each category has concrete evidence. A photo and one resident’s testimony do not establish which city’s response is more effective. Where does your analogy stop working?"
       }
     }
@@ -227,7 +227,7 @@
       "skill": "listening",
       "prompt": {
         "ko": "음식 문화 발표의 질의응답을 듣습니다. 발표자가 처음 한 일, 참가자에게 나중에 부탁한 일, 참가자가 집에서 했다고 전한 일을 순서대로 메모하세요. 질문자가 제시한 설명에는 어떤 과정이 빠져 있나요?",
-        "de": "Hör den nachgestellten Frageblock zu einem Vortrag über Esskultur. Halte in der richtigen Reihenfolge fest, was die Referentin zunächst tat, worum sie die Gruppe später bat und was Teilnehmende zu Hause ausprobierten. Was lässt die Erklärung des Fragestellers aus?",
+        "de": "Hör dir die Fragerunde nach einem Vortrag über Esskultur an. Halte in der richtigen Reihenfolge fest, was die Referentin zunächst tat, worum sie die Gruppe später bat und was Teilnehmende nach eigenen Angaben zu Hause ausprobiert haben. Was lässt die Erklärung des Fragestellers aus?",
         "en": "Listen to this simulated Q&A after a food culture presentation. Note in order what the presenter did first, what she later asked participants to do and what participants reported trying at home. Which part does the questioner’s explanation leave out?"
       },
       "sourceKo": "",
@@ -294,8 +294,8 @@
       "modelKo": "아린은 이름 뒤에 님을 붙이면서 이견을 낸 경험을 이야기하지만 그전에는 아무도 반대하지 못했다는 뜻은 아니다. 현우에 따르면 최종안은 여전히 자신의 확인을 거친다. 호칭이 권한을 바꾸었다고 보려면 변경 전후에 누가 수정을 제안했고 누구의 판단으로 제안이 채택되었는지 비교해야 한다. 다른 운영 방식도 함께 바뀌었는지 살펴야 한다.",
       "feedback": {
         "ko": "한 사람이 이견을 낸 경험, 최종안 확인 절차, 호칭 변화의 인과 효과를 나누었나요? 추가 자료는 단순한 참석자 수보다 실제 제안과 결정에 관한 것이어야 합니다.",
-        "de": "Unterscheide eine geäußerte Gegenstimme, die abschließende Freigabe und eine vermutete Ursache. Zusätzliche Belege sollten zeigen, wer Vorschläge macht und wer entscheidet.",
-        "en": "Separate one instance of dissent, the final approval procedure and a causal claim. Further evidence should identify who makes proposals and who decides."
+        "de": "Unterscheide den geäußerten Einwand, Hyeonus Prüfung der Endfassung und den vermuteten Zusammenhang mit der neuen Anrede. Zusätzliche Belege sollten zeigen, wer Vorschläge macht und wer entscheidet.",
+        "en": "Separate one instance of dissent, who still reviews the final proposal and a causal claim. Further evidence should identify who makes proposals and who decides."
       },
       "audio": [
         {
@@ -325,7 +325,7 @@
         "en": "Use each document’s purpose and wording to distinguish what a seller can request now, what is under consideration, and which observation the study cannot generalize. Quote supporting words from each text."
       },
       "sourceKo": "수업용 가상 장터 자료\n이용계약 제4조: 입점 상인은 자기 상품의 노출 순위 기록 열람을 청구할 수 있다. 운영사는 청구를 받은 날부터 7일 이내에 회신한다.\n운영안 제2항: 순위 계산식의 일부 공개를 검토한다. 공개 범위와 시행일은 추후 결정한다.\n연구 요약: 상인 8명을 인터뷰한 결과, 5명이 순위를 설명하는 문구를 찾기 어려웠다고 답했다. 참여자는 모두 도움말 창을 이용한 상인이었다.",
-      "modelKo": "계약의 “열람을 청구할 수 있다”는 문구에 따라 상인은 자기 상품의 기록 열람을 요청할 수 있다. 운영사가 7일 안에 해야 하는 일은 회신이지 계산식 공개가 아니다. 운영안은 “추후 결정한다”고 했으므로 부분 공개가 이미 시행되었다고 읽을 수 없다. 연구 요약의 5명은 도움말 창을 이용한 참여자 8명 중 5명이다. 전체 입점 상인의 경험으로 일반화할 수 없다.",
+      "modelKo": "계약의 “열람을 청구할 수 있다”는 문구에 따라 상인은 자기 상품의 기록 열람을 요청할 수 있다. 운영사가 7일 안에 해야 하는 일은 회신이지 계산식 공개가 아니다. 운영안은 “추후 결정한다”고 했으므로 부분 공개가 이미 시행되었다고 읽을 수 없다. 연구 요약에서 “5명이 순위를 설명하는 문구를 찾기 어려웠다고 답했다”는 것은 도움말 창을 이용한 상인 8명에게서 나온 결과다. 전체 입점 상인의 경험으로 일반화할 수 없다.",
       "feedback": {
         "ko": "계약의 기한이 무엇에 붙는지 확인하세요. 운영안의 미래 표현과 연구 요약의 표집 조건을 각각 근거로 썼나요?",
         "de": "Worauf bezieht sich die Frist im Vertrag? Belegst du den vorläufigen Charakter des Plans und die begrenzte Stichprobe jeweils aus dem richtigen Text?",

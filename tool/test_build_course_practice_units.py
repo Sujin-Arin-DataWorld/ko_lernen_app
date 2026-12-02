@@ -94,6 +94,20 @@ class CoursePracticeAuthoringTest(unittest.TestCase):
         self.assertEqual(Counter(t["kind"] for t in self.gates["L00"]),
                          {"selfCheck": 12, "dictation": 8, "choice": 6})
 
+    def test_choice_overrides_publish_the_same_question_in_all_three_languages(self):
+        for level in self.canon["levels"][1:]:
+            for unit in level["units"]:
+                question = unit["missionChecks"]["comprehension"].get("choicePrompt")
+                if question:
+                    self.assertEqual(set(question), {"ko", "de", "en"}, unit["id"])
+                    self.assertEqual(self.units[unit["id"]]["items"][0]["prompt"], question)
+
+    def test_floor_dictation_requires_the_requested_numeral_and_unit(self):
+        floor = next(item for item in self.units["L01.U06"]["objectivePractice"]
+                     if item["id"] == "L01.U06.objective2")
+        self.assertIn(floor["modelKo"], floor["accepted"])
+        self.assertEqual(set(floor["accepted"]), {"3층", "3 층"})
+
     def test_script_directions_and_dictation_keys_never_become_visible_stimuli(self):
         for task in self.items:
             with self.subTest(id=task["id"]):

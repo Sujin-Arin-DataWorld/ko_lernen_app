@@ -1,16 +1,16 @@
 # Graph Report - ko_lernen_app  (2026-12-02)
 
 ## Corpus Check
-- 5270 files · ~40,713,053 words
+- 5296 files · ~40,739,072 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 78359 nodes · 108842 edges · 2530 communities (2216 shown, 314 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 1315 edges (avg confidence: 0.86)
+- 78692 nodes · 109567 edges · 2548 communities (2234 shown, 314 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 1316 edges (avg confidence: 0.86)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `48f70bef`
+- Built from commit: `bcdbf047`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -21,20 +21,20 @@
 - _
 - Work items
 - package:shared_preferences/shared_preferences.dart
-- package:flutter_test/flutter_test.dart
+- dart:convert
 - package:ko_lernen_app/l10n/generated/app_localizations.dart
-- package:flutter/material.dart
+- support/real_fonts.dart
 - book_result_screen.dart
-- legacy_vocab_screen.dart
+- vocab_pack_screen.dart
 - spielprofil_flow_test.dart
-- dart:ui
+- content_learning_ui_test.dart
 - sori_stage_today_screen.dart
-- listening_play_screen.dart
-- smalltalk_screen.dart
-- grammar_smalltalk_evidence_recovery_test.dart
+- String get
+- smalltalk.dart
+- package:ko_lernen_app/models/scenario.dart
 - SESSION_LOG_ARCHIVE — ko_lernen_app (Hangul Sori)
 - StatelessWidget
-- pronunciation_studio_screen_test.dart
+- review_hub_screen.dart
 - onboarding_v2_accessibility_gate_test.dart
 - quest_engines_uiux_test.dart
 - custom_pack_games_uiux_test.dart
@@ -45,74 +45,74 @@
 - choice_quizzes_uiux_test.dart
 - phase_task_screen.dart
 - scenario_player_screen.dart
-- standard_page.dart
+- onboarding_v2_presentation_test.dart
 - _
 - nuancen_c.dart
-- custom_pack_matching_screen.dart
+- List
 - silben_kreuz_screen.dart
-- package:ko_lernen_app/services/account/cloud_write_session.dart
+- package:flutter_test/flutter_test.dart
 - _
 - _
 - hangul_screen.dart
 - grammar_screen.dart
 - DETAIL_INDEX.md
-- entry_onboarding_uiux_test.dart
+- package:flutter/material.dart
 - _
-- phase_task_screen_test.dart
+- review_session_screen.dart
 - pronunciation_studio_screen.dart
-- Color
+- deck_action_bar.dart
 - SESSION_LOG — ko_lernen_app (Hangul Sori)
-- hangul_start_material.dart
+- c5_catalog_overview.dart
 - intro_gate_screen.dart
-- content_feedback_outbox_test.dart
+- content_feedback_lifecycle_test.dart
 - _
 - _
-- account_progress_recovery_profile_test.dart
+- settings_screen_test.dart
 - account_switch_coordinator_test.dart
 - cloud_sync_test.dart
 - relevel_bundle.py
-- circular_feedback_widget_test.dart
+- likes_confirmed_controls_test.dart
 - spielprofil_screen.dart
 - ildu_world_screen.dart
-- services/learning_focus.dart
-- static const
-- book_analysis_service.dart
-- static const int
+- dart:ui
+- practice_dokkaebi_introduction.dart
+- celebration.dart
+- package:flutter/foundation.dart
 - test_relevel_bundle.py
-- gye_dedication_action.dart
+- bojagi_reveal.dart
 - bookshelf_service.dart
-- chosung_quiz_screen.dart
+- smalltalk_context_screen.dart
 - cefr_lexicon.py
 - korean_proofreading_service.dart
 - c_onboarding_companion_stability_test.dart
 - gye/index.js
-- _
+- cloud_backup_deletion_test.dart
 - data_migration_service.dart
-- grammar_choice_quiz_screen.dart
+- quests_screen.dart
 - course_segment_catalog.dart
-- listening_topic_shelf.dart
+- onboarding_story_practice.dart
 - reward_chest_screen.dart
 - TestBatch34VocabRows
 - crop_recovery_service.dart
 - account_switch_coordinator.dart
 - AndroidReleaseEvidenceTest
 - Technology/digital/AI conversational QA packet
-- review_session_screen.dart
+- CustomPainter
 - content_lesson_screen.dart
 - vocab_packs_screen.dart
 - course_mastery_service.dart
 - foundation-2-v35/README.md
 - DeliveryFixture
-- personal_room_furnish_screen.dart
+- Set
 - _
 - vocab_pack_result_screen.dart
-- button.dart
+- intro_motion.dart
 - first_link_backfill_journal.dart
 - kkeunmari_engine.dart
 - lib/main.dart
 - word_web_ui_test.dart
-- test/profile_screen_test.dart
-- CefrLexicon
+- circular_feedback_widget_test.dart
+- learning_data_export_service.dart
 - _
 - _
 - curriculum_catalog.dart
@@ -120,31 +120,31 @@
 - auth_service_test.dart
 - gye_screen.dart
 - learning_path_screen.dart
-- vocab_pack_screen.dart
-- approved_word_chain_view.dart
-- reward_chest_prelude.dart
-- standalone_games_uiux_test.dart
+- course_mission_screen.dart
+- button.dart
+- image_navigation_bar.dart
+- support/sori_speech_stubs.dart
 - onboarding_v2_presentation.dart
 - analytics_service.dart
 - handle
-- cloze_game_screen.dart
-- satz_bauen_quest.dart
+- content_learning_models.dart
+- hoerverstehen_quest.dart
 - Ledger
 - ildu_construction_plan.dart
 - guide_runtime.dart
 - hangul_start_screen.dart
 - _
 - _
-- vocab_pack_finish_coordinator.dart
+- course_progress_service.dart
 - TestBatch32VocabRows
 - TestBatch33VocabRows
 - character_clip.dart
 - intro_tokens.dart
 - account_operations_runtime.js
-- _
+- @immutable
 - c_calligraphy_ink.dart
 - swipe_card.dart
-- custom_pack_quiz_screen.dart
+- _
 - cloud_sync.dart
 - approved_game_material.dart
 - Curriculum final verification - 100 current manuscripts PASS
@@ -155,20 +155,20 @@
 - TestBatch30VocabRows
 - TestBatch31VocabRows
 - audit_content_levels.py
-- 편집 읽기 기록
+- ildu-season1-manuscripts-20261105/README.md
 - REVIEW_MATRIX.md
 - guide_contract.dart
 - first_run_coordinator.dart
 - book_page.dart
-- account_progress_recovery_flow_test.dart
+- grammar_smalltalk_evidence_recovery_test.dart
 - privacy_consent_service.dart
 - onboarding_v2_journey_screen.dart
 - validate_batch_01.py
 - TestBatch25VocabRows
 - account_operation_client.dart
 - ildu-season1-manuscripts-20261105/INDEX.md
-- loc
-- kkeunmari_screen.dart
+- phase_task_authoring.py
+- quest_flow.dart
 - cloze_distractor_rules.py
 - scenario.dart
 - TestBatch28VocabRows
@@ -177,7 +177,7 @@
 - ildu_world_screen_test.dart
 - _
 - TestBatch29VocabRows
-- net_timeout_guard_test.dart
+- icon_button_tooltip_guard_test.dart
 - _
 - video_lease.dart
 - audit_curriculum_matrix.py
@@ -186,13 +186,13 @@
 - _
 - book_analysis_security_test.dart
 - Global Localization QA Review Packet ? health_body conversational registers
-- content_learning_service.dart
+- ../../models/learner_level.dart
 - 문항·도움·오답·회상
 - Final changed-unit Korean-German review: 68/68 assigned manuscripts
 - gye_dedication_runtime.js
-- profile_screen.dart
+- practice_motion.dart
 - gye_dedication_service.dart
-- productive_mastery_service_test.dart
+- hanok_experience_projector_test.dart
 - can_do_segment.dart
 - c_materials.dart
 - audio_policy.dart
@@ -206,33 +206,33 @@
 - character_selection_screen.dart
 - diktat_quest.dart
 - _
-- course_reassessment_screen_test.dart
+- profile_screen.dart
 - course_reassessment_screen.dart
 - verify_ios_store_contract.dart
-- wordbook_search_screen.dart
+- _
 - account_operations_runtime.test.js
 - tester_feedback_runtime.js
 - onboarding_character_media.dart
 - window_class.dart
 - pressable.dart
-- int get
+- chosung_quiz_screen.dart
 - dancheong_screens.dart
 - 표제어 교체 (63건)
 - sori_stage_progression.dart
 - preview.dart
-- scan_grammar_level.py
+- scan_a1_grammar.py
 - practice_scholar_clip_test.dart
-- account_switch_resolution_recovery_test.dart
+- satz_bauen_quest.dart
 - firestore_progress_service.dart
 - A1.1-06 · 아니에요, 이거예요
-- bool get
+- grammar.dart
 - deploy-production.mjs
-- word_relation_service.dart
+- word_relation.dart
 - game_reward.dart
 - android_artwork_manifest.py
 - dancheong_share_contract.js
 - spotlight_coach.dart
-- account_operation_ui.dart
+- content_feedback_outbox_test.dart
 - privacy_choice_feedback.dart
 - audit_learning_phases.py
 - study_library_screen.dart
@@ -243,7 +243,7 @@
 - security.py
 - curriculum_alignment_contract.dart
 - _
-- settings_screen_test.dart
+- app_update_service.dart
 - scenario_revision_review.py
 - onboarding_journey_scenes.dart
 - main.py
@@ -251,8 +251,8 @@
 - hanok_asset_image.dart
 - _
 - decoration_reward_service.dart
-- culture_discovery_service.dart
-- _
+- bookshelf_screen.dart
+- vocab_pack_finish_coordinator.dart
 - build_can_do_segments.py
 - tiger_video.dart
 - study_library_repository_test.dart
@@ -261,53 +261,53 @@
 - hangul_foundation_catalog.dart
 - stroke_matcher.dart
 - onboarding_v2_character_media_contract_test.dart
-- diagnostics_service.dart
+- custom_pack_edit_screen.dart
 - smalltalk_context_case.dart
 - book_preview_screen.dart
 - PrivateTtsPlayerPlugin
 - content_feedback_service.dart
 - A1.1-02 · 나를 조금 더 소개하기
 - P · 시범과 도움 연습
-- hard_choice_quiz_screen.dart
+- loc
 - _
 - SceneContractTest
-- course_progress_service.dart
+- CefrLexicon
 - 항목별 판정·근거
 - course_segment_catalog_test.dart
 - validate_listening_lessons.py
-- Path
-- satz_arcade_screen.dart
+- culture_discovery_service.dart
+- approved_matching_view.dart
 - A1.1-04 · 필요한 것을 부탁하기
-- typedef
+- services/learning_focus.dart
 - bookshelf_sync_outbox.dart
 - hanok_asset_delivery.dart
-- content_feedback.dart
+- content_feedback_sheet.dart
 - package:ko_lernen_app/widgets/sori/button.dart
 - build
 - Money/finance/contracts conversational QA packet
 - _
 - verify-live.mjs
 - path_trail.dart
-- learning_journey.dart
+- int get
 - apply_naturalness_patch.py
 - _
 - deletion_cleanup_adapters.test.js
 - site.tsx
 - ildu_r16_layer_artwork.dart
-- vocab_pack_recall_screen.dart
+- c_calligraphy_canvas.dart
 - course_study_screen.dart
 - app_startup_coordinator.dart
 - audit_scene_assets.py
-- build
+- dancheong_stamp.dart
 - _
 - b1 (9 items)
 - 2. 시나리오 대사 (33개)
 - apply_batch
-- book_capture_screen.dart
+- account_switch_resolution.dart
 - ildu_construction_art.dart
 - properties
 - scenario_store.py
-- approved_word_chain_lifecycle_test.dart
+- static const
 - Map
 - 레벨별 콘텐츠 DB 작성·검수 안내서
 - 디자인 전면 세련화 계획 — "촌스럽다"를 끝내는 로드맵
@@ -317,7 +317,7 @@
 - course_study_progress.dart
 - F0.1.above-below · 아래쪽에 놓는 두 소리
 - Lernenweg × 일두고택 Implementation Plan
-- SimpleNamespace
+- _Firestore
 - createDeletionCleanupAdapters
 - hanok_grant_catalog.dart
 - AGENTS.md — ko_lernen_app (Hangul Sori) · 모든 세션의 단일 진입점(SSoT)
@@ -327,7 +327,7 @@
 - _
 - 6-2 수업 원고
 - audit
-- gye_dedication_runtime.test.js
+- dancheong_burst.dart
 - ._move
 - Global Constraints
 - verify_deployed_source.py
@@ -342,20 +342,20 @@
 - content_feedback_client.dart
 - CP2026_CONTINUATION.md
 - 7. 전수표 (도구 생성)
-- wordbook_add.dart
+- account_switch_restart_test.dart
 - _
 - hanok_header.dart
 - illustrated_card_grid.dart
 - _
 - data_migration_failure_test.dart
 - onboarding_journey_state.dart
-- Any
+- practice_impact_frame.dart
 - course_study_catalog.dart
 - TestBatch42Rows
 - build_batch_17_social_topics.py
 - integrate_review_batches.py
 - romanize_korean
-- game_result_recovery.dart
+- approved_quiz_view.dart
 - text_field.dart
 - 입문 · 한글 첫 수업부터 자기소개까지
 - build_backlog
@@ -366,22 +366,22 @@
 - hangul_perturbation.dart
 - 6-1 수업 원고
 - book_word_gloss_resolver.dart
-- app_shell.dart
+- study_evidence_recovery_lifetime_test.dart
 - retired_record
 - build_theme_park_date_tts_manifest.py
 - _
 - Batch 11 시나리오 36개 집필 계획
-- scenario_loader.dart
+- tts_bundled_manifest.dart
 - utils.js
 - course_spoken_response.dart
-- hanok_asset_store_native.dart
+- hanok_asset_store.dart
 - push_service_test.dart
 - practice_character_clip.dart
 - Scenario (36)
-- media_lifecycle_test.dart
-- content_feedback_sheet.dart
+- a2_draft_rules.py
+- approved_onboarding_games_demo.dart
 - _
-- TestBatch33Cloze
+- account_switch_resolution_harness.dart
 - practice_history.dart
 - Next Spiele review: Silben-Rätsel
 - 살아 있는 한옥 V1 PR3 인수인계 — 2026-08-16
@@ -411,14 +411,14 @@
 - Satz (36)
 - ContentValidator
 - text_paint_evidence.dart
-- dancheong_store.dart
+- productive_mastery_service_test.dart
 - Content UI Bible — Hangul Sori
 - scripts
 - braces [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=W8YFZ425KND68) [![NPM version](https://img.shields.io/npm/v/braces.svg?style=flat)](https://www.npmjs.com/package/braces) [![NPM monthly downloads](https://img.shields.io/npm/dm/braces.svg?style=flat)](https://npmjs.org/package/braces) [![NPM total downloads](https://img.shields.io/npm/dt/braces.svg?style=flat)](https://npmjs.org/package/braces) [![Linux Build Status](https://img.shields.io/travis/micromatch/braces.svg?style=flat&label=Travis)](https://travis-ci.org/micromatch/braces)
-- spielprofil_contacts.dart
-- test_build_level_bible_tables.py
+- cloze_loader.dart
+- onboarding_learning_demo.dart
 - guide_presentation.dart
-- account_switch_restart_test.dart
+- particle_pop_quest.dart
 - course_study_exercise.dart
 - STEP 3: 앱 콘텐츠 설정 (필수 — 모두 완료해야 출시 가능)
 - produce.py
@@ -428,7 +428,7 @@
 - 한글소리 · 〈일두 — 지워진 목소리〉
 - 살아 있는 한옥 V1 — 학습경로 ↔ 한옥 외관·사랑방 내부 매핑 / 이미지 목록 / "같은 기초 위에 스타일 변화 없이 쌓기" 파이프라인 재검토
 - tts_request_guard.js
-- hanok_learning_receipt.dart
+- _
 - data_loader.dart
 - book_capture_image_quality.dart
 - Deutsche Version
@@ -451,7 +451,7 @@
 - audit_content_naturalness.py
 - measure_audio_gain.py
 - render_adjudication_packets.py
-- FakeDocumentReference
+- stroke_canvas.dart
 - 인수인계 — 레벨 바이블 완결(336 교수 정보 + 표현 축 신설) 2026-09-09
 - 홈 개편 재계획 v2 — 검수 반영본
 - 홈 개편 재계획 v2 — 검수 반영본
@@ -477,7 +477,7 @@
 - 문항·도움·오답·회상
 - access_sdk_harness.dart
 - BillableEndpointTest
-- build_f1
+- mascot_pop.dart
 - picker_recovery_service.dart
 - ildu_turntable_catalog.dart
 - dancheong_renderer.dart
@@ -489,17 +489,17 @@
 - 문항·도움·오답·회상
 - Batch01PreReviewValidationTest
 - hanok_asset_delivery.py
-- adapterFailure
-- _
+- createFirestoreDeletionAdapters
+- net_timeout_guard_test.dart
 - _
 - ASSET_GENERATION_BIBLE.md
 - 한글소리 (Hangul Sori) — 상용화 준비도 종합 평가
 - 5. 구현 순서
 - Hangul Sori — 3일 main 전수 감사 + 권장 해결
 - store/README.md
-- home_action.dart
+- onboarding_v3_demo_support.dart
 - heritage_journey_contract_test.dart
-- c5_scene_assets.dart
+- package:flutter/widgets.dart
 - TestBatch30Cloze
 - patch_einleitung_draft_state.js
 - test_play_internal_status.cjs
@@ -508,7 +508,7 @@
 - SceneContractTest
 - gemini_audit_canonical_scenarios.py
 - _
-- docs/README.md
+- 기능 보존과 워크트리 정리 정본
 - _load_json
 - curriculum_alignment_registry.dart
 - 20261104-story-only/README.md
@@ -539,10 +539,10 @@
 - Korean 1A Model Editorial Pass — 2026-10-06
 - apple_revocation_adapter.js
 - tester-application.ts
-- course_mission_navigation.dart
+- batchim_drop_quest.dart
 - audit_grammar_card_faces.py
 - SceneContractTest
-- SceneContractTest
+- quest
 - c2d2_build_jin_packet.py
 - Batch17BuildTest
 - 문항·도움·오답·회상
@@ -556,22 +556,22 @@
 - audit_loanword_spelling.py
 - FirestoreIdempotencyGate
 - gye_dedication.dart
-- _
+- package:firebase_auth/firebase_auth.dart
 - scripts
 - keywords
 - cultural_glossary.dart
 - hanok_turntable_2d.dart
 - quest.dart
 - activity_illustration.dart
-- hangul_composer.dart
-- List
-- account_reconciliation_field_policy.dart
+- media_cleanup_gate.dart
+- stats_screen.dart
+- tts_installation_id.dart
 - build_einleitung_companion_flow.js
 - stone_shape_r11.py
 - normalize_stamp_asset.dart
 - audit_content_text.py
 - audit_game_loader_coverage.py
-- F9HeadwordEmbeddedGrammarAgreementTest
+- ambient_particles.dart
 - batch_10_scene_scripts.py
 - ApplyReviewTest
 - ReferenceIntakeValidator
@@ -605,7 +605,7 @@
 - 입문 4-5 · 글자는 두고 소리를 잇기
 - 작은 활동별 실제 수업
 - 입문 3-11 · 두 자리의 ㅇ, 문에 이름 달기
-- splash_screen.dart
+- c_objects.dart
 - 일두고택 V3 건물별 가변 공정·문화 Lernpfad 설계
 - Erste Begrüßung und noch einmal fragen
 - First greetings and asking again
@@ -618,19 +618,19 @@
 - Exchanging contact details naturally
 - prepare_korean_analysis_text
 - mission_recommender.dart
-- speed_match_screen.dart
+- kkeunmari_screen.dart
 - ildu_anchor_placement_service.dart
 - Task 7 report: App Check and typed server account operations
-- _
+- mascot.dart
 - 3-1 수업 원고
 - learning_phase_contracts.py
 - .load
 - 3-2 수업 원고
 - IngestIntegrationTests
 - yeopjeon_wallet.dart
-- SmalltalkEditorialSuccessionTest
+- account_transition_journal.dart
 - DetectorUnitTest
-- ContentValidatorTest
+- cloud_write_session.dart
 - KoreanProofreadingGatewayImpl
 - Handoff: Beyond Humanizer v3
 - Handoff: Wire the approved Chaekgado listening asset pack
@@ -653,8 +653,8 @@
 - 4-1 수업 원고
 - 4-2 수업 원고
 - dokkaebi_intro.dart
-- quest
-- cultural-glossary.tsx
+- first_link_backfill.dart
+- listening_playback_controller.dart
 - scenario_write_after_roleplay_card_test.dart
 - Task 3 보고서 — `vocab_pack_screen` 다음 카드/문항 프리페치
 - 입문 4-6 · 처음 남기는 쪽지
@@ -673,7 +673,7 @@
 - 한글소리 · 이름을 가진 주인공과 이어지는 대화
 - 문항·도움·오답·회상
 - 입문 4-3 · ㅒ·ㅖ와 짧은 대답
-- dart:math
+- cloze_game_screen.dart
 - 듣기 카테고리 카드 아트 명세 — 72장
 - Hangul Sori culture-world roadmap
 - 일두고택 V3 도면 기반 누적 8단계 에셋 설계
@@ -682,10 +682,10 @@
 - Korean 1A Production Architecture — 2026-10-06
 - chaekgado_shelf.dart
 - cloud_backup_deletion_runtime.js
-- createFirestoreDeletionAdapters
+- dialog.dart
 - deletion_adapters.test.js
 - public-contract.ts
-- load_grammar_correspondences
+- hangul_start_progress.dart
 - check_style_conformance.py
 - compose_home_hero_hanji.py
 - refine_einleitung_controls.js
@@ -693,7 +693,7 @@
 - build_sejong_syllabus.py
 - build_global_localization_owner_audit.py
 - rr_romanize.py
-- TestBatch34Cloze
+- _
 - ScenarioCorpusPipelineTest
 - Handoff: 한옥 자산을 스킬로 다시 실측한 인수인계
 - access_snapshot_controller.dart
@@ -726,19 +726,19 @@
 - pronunciation_request_guard.js
 - visitor-studio.tsx
 - hangul_data.dart
-- today_guide_section.dart
+- 편집 읽기 기록
 - run_persona_culture_authoring.py
 - ../../l10n/generated/app_localizations.dart
 - apply_riso_v2.py
 - origin/main (#253–#255) 머지 리포트
-- cloud_write_session.dart
+- pack_sync_queue.dart
 - portable_materials_r16.py
 - 사랑채 R11 수정 전 환경 미술 검수
-- TestLivingKoreaD4SurfaceMorphology
+- test_cefr_lexicon.py
 - whiten_frame
 - promote_batch23_l3a_units.py
 - RelationshipGraphTest
-- c_palette.dart
+- level_filter_bar.dart
 - custom_pack_import_service.dart
 - build_level_bible_tables.py
 - Handoff: 살아 있는 한옥 — 원장/PR-B~D/Phase 2 자동화 완료 + 사랑방 소품 감사(진행 중)
@@ -752,15 +752,15 @@
 - 문항·도움·오답·회상
 - media_phrase.dart
 - 문항·도움·오답·회상
-- static const String
+- word_relation_service.dart
 - 입문 4-4 · 마지막 모음과 골라 보는 복습
 - 입문 4-2 · ㅙ·ㅞ의 모양을 더 살펴보기
 - Stage C — app-wide Level Canonicalization Program
 - Global Constraints
 - tts/package.json
-- account_transition_journal.dart
+- scan_grammar_level.py
 - word_image_service.dart
-- content_feedback_lifecycle.dart
+- apple_oauth_request.dart
 - 문항·도움·오답·회상
 - promote_ildu_anchae_turntable.py
 - TestCefrLexiconSynthetic
@@ -811,7 +811,7 @@
 - room_layout.dart
 - Analytics & Privacy Plan — Hangul Sori
 - 에셋 파일명 ↔ 트리거 1:1 매핑 (2026-07-31 갱신)
-- content_factory/README.md
+- docs/README.md
 - build_intro_catalog.py
 - L03 2-1 — 생활 과업
 - L04 2-2 — 문제 해결
@@ -842,20 +842,20 @@
 - Global Constraints
 - Tier 1 Native-Usage Research — Batch 03 / 1A Readiness
 - hanok_competence_fixture.dart
-- 2026-11-14 A1 KO–DE 독립 교차 검토
+- grammar_choice_quiz.dart
 - service_cost_policy.test.js
 - build_course_practice_units.py
 - PackAssignmentPlanTest
 - verify_course_level_fit.py
-- 2026-11-14 C2 KO–EN 독립 모델 교차 검토
+- ildu_r16_art.dart
 - bookshelf_generation_manifest_test.dart
-- book_result_uiux_test.dart
+- gye_entry_uiux_test.dart
 - I · 상황 사용·별도 근거 확인
 - Task 2 Report: Ordered cloud startup and privacy-safe crash/push lifecycle
 - Task 6 Report: Restore, English Book Analysis, and TTS Playback Rate
 - Task 8 Report: Managed Media Lifecycle and Picker Recovery
 - T2.3 리포트 — SoriGaps 8토큰 배선 (지시서 4.8/4.10)
-- File
+- build_batch_34_a2_draft.py
 - app_shell_onboarding_analytics_retry_test.dart
 - TestT24aTokenizerFalsePositiveGoldenCases
 - test_check_card_style.py
@@ -887,15 +887,15 @@
 - 못 들었을 때 다시 묻기
 - braces/package.json
 - billable_receipts.js
-- privacy-consent-panel.tsx
-- classify_culture_word
+- layout.tsx
+- OverlayValidationTest
 - hanok_asset_manifest.dart
 - ildu_decoration_placement_service.dart
 - persona_presentation.dart
 - PromotionBoundaryTest
 - account_cleanup_test.dart
-- TestBatch44Rows
-- _
+- canonical_course_segment_loader_test.dart
+- account_reconciliation_field_policy.dart
 - build_stamp_contact_sheets.dart
 - dialogueSpineRequiredFields
 - Hangul Sori (한글소리) — Play Store Listing
@@ -903,13 +903,13 @@
 - T2.1 report — 스테이지 진입 대표 문장 자동재생 (지시서 4.5)
 - produce_course_audio.py
 - build_course_levels.py
-- interior_warmth_refine_r12.py
+- SimpleNamespace
 - SyntheticGateTest
 - ios_store_contract_test.dart
 - build
 - surfacePolicies
 - GeminiCanonicalAuditTest
-- _card_style_baseline_text
+- practice_hub_ui_test.dart
 - Handoff: SESSION_LOG 폐지 + DE/EN 스킬 설치
 - 20261102/README.md
 - 에셋 격차 확정 목록 (R6) — Joy 클립 + 비마스코트
@@ -944,13 +944,13 @@
 - endpoint_singleflight.test.js
 - compilerOptions
 - painted_text_contrast_test.dart
-- hanok_asset_store.dart
+- vocab.dart
 - scripts
 - OrderedDict
 - cloze_content_guard_test.dart
 - picker_lost_data_recovery_test.dart
 - normalize_form_variants
-- build_structural_stone_r10.py
+- produce_exact_r12.py
 - D
 - refine_sarang.py
 - 사랑채 목표 이미지 재현 · 미술팀 실행 계획
@@ -959,7 +959,7 @@
 - reviewed_dictation_variants
 - build_theme_park_date_smalltalk.py
 - properties
-- Reference
+- resolve_access
 - specifications/README.md
 - 태고: 외형·재질·치수·연기 제작 명세
 - ADR-001: 영상 플레이어 수명을 누가 소유하는가
@@ -986,7 +986,7 @@
 - auth_cleanup/package.json
 - pronunciation/package.json
 - font_bundle_guard_test.dart
-- a2_draft_rules.py
+- reward_chest_prelude.dart
 - dancheong_visitor_entry.dart
 - Task 6 report: server-owned deletion worker and restrictive rules
 - Task 3 Report: Android picker policy, signing safety, notification icon, and manifest privacy
@@ -1013,7 +1013,7 @@
 - Part 1 — the 10 most consequential meaning fixes
 - 무작위 재검수 10개
 - 입문 4-3 · ㅒ·ㅖ와 짧은 대답
-- can_do_segment_asset_test.dart
+- reward_chest_guide.dart
 - A1.1-01 · 처음 만난 사람과 다시 묻기
 - B2.1-03 — 일어난 일과 평가
 - B2.1-04 — 글의 근거와 목적
@@ -1035,30 +1035,30 @@
 - 한글소리 전세계 정식 출시 준비 설계
 - required
 - consentPolicy
-- course_reading_cards.dart
+- usage_note.dart
 - smoke_test.py
 - MemoryOperationRepository
 - weekly_contribution_runtime.js
 - pronunciation/index.js
 - CommercialSecurityContractTest
 - include
-- spielprofil_contacts.js
-- course_sentence_game_button.dart
+- _expand_ab_practice
+- grammar_difficulty_persistence_test.dart
 - 2026-11-14 A2.2–B1 KO–EN 독립 모델 교차 검토
-- _
-- curriculum_alignment_contract_test.dart
+- phase_attempt_retention_test.dart
+- scenario_culture_link.dart
 - typed_study_bookmark_store_test.dart
 - Jin이 직접 해야 하는 일 (순서대로)
 - Kkeunmari 단어 풀 자동 확장 — 장기형 4-소스 파이프라인
 - silent_catch_ratchet_test.dart
 - R1 takeover report — data protection / migration failure boundary
 - bookshelf_service_test.dart
-- package:flutter/foundation.dart
-- phase_task_panel.dart
+- onboarding_rollout_service.dart
+- FakeQuery
 - build_vocab_pack_card_manifest.py
 - wood_review_refine_r12.py
 - style_lock.py
-- test_cefr_lexicon.py
+- TestR7DerivedBasic2023MinSynthetic
 - TestT25LevelExceptionsGoldenCases
 - CommittedAssetCheckTest
 - FirebaseSecurityPatchTest
@@ -1109,13 +1109,13 @@
 - reward_preferences_platform.dart
 - swipe_rails.dart
 - directive_content_lock_test.dart
-- book_analysis_timeout_test.dart
+- hanok_asset_cached_read_test.dart
 - instagram.mjs
-- runtime.test.js
+- hanok_asset_store_native.dart
 - release_integrity.py
 - R3 + R4 takeover report — 2026-09-03
 - content_feedback_card.dart
-- onboarding_story_catalog_projector_test.dart
+- dancheong_store.dart
 - pack_progress.dart
 - check_committed_assets.py
 - gen_silben_puzzles.py
@@ -1129,8 +1129,8 @@
 - Content Factory (M5 — 오프라인 콘텐츠 생성)
 - Scenario (12)
 - C1/C2 단원·시나리오 수정 후보
-- hanok_asset_transport_test.dart
-- scan_text
+- stepper.dart
+- grounded_book_study_card.dart
 - build_textbook_reuse_audit.py
 - materialize_remaining_one_a_units.py
 - app/build.gradle.kts
@@ -1152,7 +1152,7 @@
 - 한옥 V1 / 배포준비 연속 인수인계 (2026-08-17 최신 기준)
 - 입문 4-2 · ㅙ·ㅞ의 모양을 더 살펴보기
 - 입문 4-4 · 마지막 모음과 골라 보는 복습
-- push_ownership_transition_coordinator_test.dart
+- today_subject_art.dart
 - B2.1-06 — 자료 두 개로 설명하기
 - F0.1.above-below · 아래쪽에 놓는 두 소리
 - F0.1.straight-lines · 두 선, 다시 듣는 부탁
@@ -1183,13 +1183,13 @@
 - 타이포그래피·간격·반응형 바이블
 - 🔥 Firebase 설정 가이드
 - scenario_writing_check_service_test.dart
-- TranslationCacheCleanupTest
+- cleanup_translation_cache.py
 - pronunciation/access_policy.js
 - select_flutter_tests.py
-- String get
-- createFirestoreCloudBackupDeletionRepository
+- silben_puzzle.dart
+- build_f1
 - L00.U04 · 획을 더해 모음 넓히기
-- toast.dart
+- dancheong_publication_service.dart
 - scroll_palette.dart
 - qaDimensions
 - TestBatch26VocabRows
@@ -1200,7 +1200,7 @@
 - load_frames
 - L00.U06 · 같은 글자 두 번 — 된소리
 - build
-- jamo_speech_test.dart
+- learn_session_queue.dart
 - 연이 8세·12세 일러스트 상세 명세
 - 세부 제작 목표
 - PR-L2a T2.2 -- 번들 이동 목록 (초안)
@@ -1245,14 +1245,14 @@
 - L00.U08 · 소리가 이어진다
 - pronunciation_free_beta.test.js
 - FontsharePreparationTest
-- RESTRUCTURE_PLAN_kp_to_13.md
+- level_canon/README.md
 - window_class_guard_test.dart
 - spielprofil_draft.dart
 - phase_objective_binding.dart
 - required
 - prepare_firebase_hosting.cjs
 - T2.2 report — 정답 효과(burst+sound+haptic) 5엔진 통일 + batchim_drop SoriSpeech 이관 (지시서 4.7)
-- bookshelf_sync_outbox_backoff_test.dart
+- splash_screen.dart
 - .add
 - build_scenario_review_ledger.py
 - recover_alpha
@@ -1262,7 +1262,7 @@
 - compare_sejong_vs_app_ocr.py
 - verify_sejong_citations.py
 - apply_adjudications_20260915.py
-- grounded_book_study_card.dart
+- F9HeadwordEmbeddedGrammarAgreementTest
 - build_batch_07_partner_family.py
 - build_global_localization_coverage.py
 - build_hanok_grants.py
@@ -1330,18 +1330,18 @@
 - CurriculumContextInventoryTest
 - A1.1-02 · 나를 조금 더 소개하기
 - render_packet
-- guide_progress_service.dart
+- today_guide_section.dart
 - AudioGainAuditTest
 - Batch07GrammarReconciliationTest
 - GlobalLocalizationCoverageTest
 - qualityDimensions
 - process
-- test_level_content_4x.py
+- pronunciation_phrase.dart
 - Task 11 production audit remediation report
 - Report — CI release gates (2026-09-03)
 - R2 Takeover Report — WebKit blank-screen fix + Playwright hardening
 - vocab_recall_evidence.dart
-- UsageNoteContractTest
+- managed_media_image.dart
 - fix_dangling_stems.py
 - promote_ildu_changgo_turntable.py
 - ocr_sejong_pages.py
@@ -1353,7 +1353,7 @@
 - build
 - partner_family_packs.py
 - 01 · 공부책의 첫 소리
-- GrammarQuizReconciliationTest
+- _
 - HanokGrantGeneratorTest
 - LivingKoreaProgramManifestTest
 - LivingKoreaSceneFirstDraftTest
@@ -1377,18 +1377,18 @@
 - 시즌1 핵심 5명
 - A1.1-02 · 나를 조금 더 소개하기
 - A1.1-06 · 아니에요, 이거예요
-- F0.3.double-strokes · 지우기 전에 한 번 더
+- milestone.dart
 - A2.1-02 · 바꾸거나 돌려주기
 - 1-1 · U01 자기소개
 - A2.2-01 · 해 본 일, 계속한 일
-- HUMAN_REVIEW_DECISION.schema.json
+- gye_dedication_service_test.dart
 - A2.2-03 · 마음을 듣고 반응하기
 - A2.2-04 · 약속과 의향을 조정하기
 - B1.1-01 · 기억의 시간선
 - B1.1-02 · 순서가 뒤섞인 사건
 - B1.1-03 · 원인과 남은 결과
 - B1.1-04 · 친해져도 확인하기
-- real_fonts.dart
+- adapterFailure
 - B1.1-06 · 조건에 맞는 해결책
 - B1.2-01 · 누가 그렇게 말했나요
 - B1.2-02 · 왜 그렇게 생각해요
@@ -1455,9 +1455,9 @@
 - properties
 - dependencies
 - PreferenceBoolStore
-- hanok_asset_delivery_test_support.dart
+- persona_card_motion.dart
 - placement_diagnostic.dart
-- ildu_world_projection_adapter.dart
+- test_build_level_bible_tables.py
 - korean_romanization.dart
 - sori_icon.dart
 - _Response
@@ -1468,7 +1468,7 @@
 - T2.6 — 대사 카드 책갈피 (지시서 1.24 파생, §9-2 룰링)
 - Implementation Plan: Sori Stage
 - gate_art.dart
-- C2.2-01 · 결말 뒤에 다시 읽는 기록
+- account_progress_recovery_sheet.dart
 - prepare
 - register
 - build_sejong_syllabus_ocr.py
@@ -1482,16 +1482,16 @@
 - render_pdf_audit_samples.py
 - Scenario (5)
 - Scenario (5)
-- B1.2-04 · 한쪽 말만 듣지 않기
+- crop_recovery_test.dart
 - CurriculumRevisionDraftTests
 - DialogueAuthoringContractTest
 - FileBoundaryMutation
-- FakeQuery
+- _
 - LegacyGameWriteGuardTest
 - LivingKoreaFreshnessGateTest
 - PersonaCultureAuthoringPipelineTest
 - TrilingualNativeUsageRegistryTest
-- B1GrammarSenseCoverageTest
+- srs_commit_journal.dart
 - RequireReviewedCopyRevisionBatchComposeTest
 - web/manifest.json
 - 2026-09-06 계정 연동·삭제 근본 수정 인수인계
@@ -1510,7 +1510,7 @@
 - Quiz · Matching — Figma reconstruction handoff
 - 2026-08-12 최종 통합·실기기 검증표
 - Changes needed before model-copy pass
-- BucketForShelfTest
+- hangul_stroke_order_test.dart
 - 05 · 남측 측간 · 2막
 - 08 · 북측 측간 · 3막
 - 일두 시즌 1 · 앱 목업 이미지 제작 브리프
@@ -1574,9 +1574,9 @@
 - LivingKoreaSecondWaveLanguageMiningTest
 - MoveShapeTest
 - ScenarioGrammarLevelContractTest
-- theme.dart
+- load_grammar_correspondences
 - TrilingualNativeUsageProgressTest
-- Set
+- catalog_recommendations.dart
 - graphify reference: extra exports and benchmark
 - 도깨비 — 머리부터 발끝까지의 일러스트 명세
 - 캐릭터 제작·외형·재질 검수 절차
@@ -1613,7 +1613,7 @@
 - ThemeParkDateBuildTest
 - C1.1-01 — 복잡한 자료의 구조
 - C1.1-03 — 주장의 강도를 조절하기
-- FencedMemoryBackupStore
+- VolitionalVsReportedContractionTest
 - C1.2-04 — 다른 관점을 중개하기
 - C2.1-03 — 서술의 시선과 평가
 - C2.2-03 · 누가 읽느냐에 따라 달라지는 설명
@@ -1652,8 +1652,8 @@
 - avoid
 - ownerSurfaceTypes
 - T2.5 — Silben SoriSpeech 이관 (지시서 2.9 파생)
-- C2.1-05 — 관계와 인용의 여러 층
-- C2.2-02 · 같은 사건, 다른 시점
+- account_transition_coordinator.dart
+- sheet.dart
 - access_snapshot_controller_test.dart
 - sheet
 - refresh_can_do_vocab_fingerprints.py
@@ -1661,7 +1661,7 @@
 - TestR7AuxiliaryConstructionGoldenCases
 - @Deprecated
 - StyleLockLoaderTest
-- apply_content_humanization.py
+- spielprofil_contacts.js
 - build_batch_05_tts_manifest.py
 - build_batch_08_partner_family_scenarios.py
 - build_c1_batch04_scenarios.py
@@ -1673,7 +1673,7 @@
 - .error
 - repair_batches_32_34_naturalness_20261125.py
 - Smalltalk (8)
-- F0.3.round-corner · 위에 놓인 위 카드
+- can_do_segment_asset_test.dart
 - LivingKoreaCrossPersonaArcsTest
 - LivingKoreaFirstWaveManifestTest
 - LivingKoreaSecondWaveCrossPersonaArcsTest
@@ -1705,15 +1705,15 @@
 - Hanok R16 목업 상태·이미지 출처 검토
 - 통합 생성기·연결 명세 작성자 외 검토
 - integration-20261102/validate_package.py
-- 첫 네 단원 KO–EN 수정본 독립 재검토
+- _
 - 근거 차이와 해결 상태
 - 4.2 제작자 정본 5단계 시간선 (1490년대 ~ 2026년)
-- diagnostics_route_observer.dart
+- onboarding_contract_validation.dart
 - A1.1-05 · 내 것과 함께 있는 사람
 - 입문 2-1 · 창고로 가져갈 첫소리
-- stamp_contact_sheet_golden_test.dart
+- package:image/image.dart
 - C1.1-04 — 읽는 사람을 위한 보고
-- TestBatch30PromotedToLiveAssets
+- TestBatch26Cloze
 - hangul-sori-site-local/package.json
 - C1.2-01 — 관계에 맞게 같은 뜻 말하기
 - AutomaticKeepAliveClientMixin
@@ -1723,7 +1723,7 @@
 - 녹음·그림·선택지 제작과 판정 명세
 - F0.4.first-input · 처음 남기는 쪽지
 - A1.1-01 · 처음 만난 사람과 다시 묻기
-- FakeCollectionReference
+- tts_public_web_audio_test.dart
 - COMMON final Korean-German review
 - Final common-document Korean-English review
 - full-cross-review-20261115/validate_package.py
@@ -1768,8 +1768,8 @@
 - 한글소리 UI/UX 심층 진단 및 디자인 바이블 제안
 - 한글소리만의 디자인 시스템
 - UIUX_DUOLINGO_GAP_AND_PLAN.md
-- CircuitBreaker
-- 훈민정음 한글 이야기 · U1과 U2 첫 수업
+- test_level_content_4x.py
+- grammar_task
 - apple_oauth_callback.test.js
 - scroll_if_needed.dart
 - resource_limits.test.js
@@ -1844,15 +1844,15 @@
 - 입문 1~4 · 28단원 대표 목업 연결표
 - season1-scene-mockups-20261030/MANIFEST.json
 - id
-- TrilingualContentTopicCoverageTest
+- _load_json
 - 가르친 범위와 확인된 능력을 구별하는 계약
 - 구간별 학습 범위와 기대 결과
-- CourseReviewTest
-- C2.2-05 · 긴 보고를 짧은 답으로
-- F0.3.corner-vowels · 모퉁이를 도는 모음
+- AccountUiOperations
+- hanok_asset_delivery_test_support.dart
+- approved_chrome_assets.dart
 - sori_gaps_usage_guard_test.dart
 - F0.4.small-pair · 예라고 답하는 자리
-- C9SampleTest
+- audio_gain_contract_test.dart
 - 원고 편집 사전 대조
 - Units
 - Initial full100 Korean-English review
@@ -1920,7 +1920,7 @@
 - properties
 - SnapshotParseTest
 - A2.1-04 · 해도 되는 일과 해야 하는 일
-- F0.3.firm-two · 한 번에 한 서랍
+- build_course_workbooks.py
 - ExtractScenarioKeyVocabTest
 - test_batch_43_draft.py
 - build_micro_unit_splits.py
@@ -1987,7 +1987,7 @@
 - R16 정본과 현재 라이브 5탭 연결
 - Approved Sarangchae: sixteen construction lessons in the live learning flow
 - enum
-- scenario_stock_fixtures.dart
+- book_analysis_timeout_test.dart
 - LEARNER_PILOT_EVENT.schema.json
 - enum
 - PILOT_TASK_ENTRY.schema.json
@@ -2008,12 +2008,12 @@
 - 인수인계 2026-08-27 반영 상태 · Play 릴리스 구조
 - Hangul Sori 개인정보 보호 출시 체크리스트
 - contributors
-- sori_net.dart
+- classify_culture_word
 - phase_tasks_driver.dart
 - enum
 - derivedSurfaceTypes
 - 제1막 — 집을 다시 열다 (36공정: 사랑채 16 · 창고 8 · 중문간채 12)
-- StudyLibraryLikedReader
+- A2.2-02 · 하다가 생긴 일
 - classify_romanization
 - build_kkeunmari_lexicon.py
 - _check
@@ -2035,7 +2035,7 @@
 - add_scenarios_batch5.py
 - ux_preview_app.dart
 - MigrationTransactionTest
-- StudyLibrarySrsReader
+- B1.1-05 · 부담을 덜어 주는 도움
 - AccessibilityGuideline
 - reference/ — 외부 공개 데이터셋 사본
 - manage_scenario_corpus.py
@@ -2072,7 +2072,7 @@
 - 살아 있는 한옥 V1 PR4 — 코드 파이프라인 인수인계
 - Hangul Sori 앱 점검 후 개선 사항 지시서
 - 개인 한옥 지도 실기기 QA
-- participantCode
+- 상위 원고 집필자 저장 상태 — 2026-11-14
 - allowScripts
 - Localized proposals
 - edit_a21.py
@@ -2093,12 +2093,12 @@
 - Korean learning and Hanok growth onboarding
 - Release consolidation and iOS App Review submission
 - Curriculum Alignment — Korean 1–6 / 1A–6B
-- TestSentenceUnknownRatio
+- silben_practice.dart
 - enum
 - resolverMode
 - §7. 🦵 진짜 교대 보행 — 4다리 정확 메커니즘 (핵심)
 - 🪑 B. Idle / 앉기 (4장 — stand 또는 sit)
-- TestR7DerivedBasic2023MinReal
+- canonical_companion_art.dart
 - dependency_security.test.js
 - CircuitBreaker
 - CircuitBreaker
@@ -2163,7 +2163,7 @@
 - Sejong Institute Textbook Inventory — Q-S Phase 1
 - Hören: canonical UI and recovery footer
 - Karten · 콘텐츠 길이별 이미지 목업
-- main
+- BatchValidationError
 - 2.1 유저 커스텀 주인공 (`Player` / `{이름}`) 운영 규칙 (`W03` 확장)
 - 8. 전체 교육과정(F0.1~C2.2) 연동 퀘스트 · 계절 이벤트 · 현대 이벤트 총람
 - build_reader_index.py
@@ -2191,11 +2191,11 @@
 - Unit 04 Pilot — EN Immediate Post
 - type
 - targetIds
-- load_csv
+- tts_private_playback.dart
 - promptLevel
 - promptLevelDefault
 - type
-- MemoryAccessSnapshotStore
+- C9SampleTest
 - 🔄 C. 방향 전환 (좌/우, profile로의 진입·복귀)
 - 화면별 개선 방향
 - 저장소와 HANDOFF를 전부 대조한 현재 상태
@@ -2230,7 +2230,7 @@
 - refine_einleitung_figma.js
 - TestR8StackedEndingsGoldenCases
 - TestR3TokenizerGoldenCases
-- ScenarioBrief
+- SceneContractTest
 - Batch 19 — Loader Coverage Review Packet
 - Batch 20 — Full-Surface A1-C2 Review Packet
 - Gemini 정본 120개 다국어·레벨 감사
@@ -2256,7 +2256,7 @@
 - R26b V1 independent design postflight
 - R26c V1 independent design postflight
 - R27a V1 independent design postflight
-- build_batch_34_a2_draft.py
+- test_audit_grammar_card_faces.py
 - Curriculum completion triage backlog
 - 11. 전 채 공통 규칙
 - 레벨별 KO / EN / DE 교차 매핑
@@ -2282,9 +2282,9 @@
 - Unit 04 Pilot — EN Delayed 7d
 - Unit 04 Pilot — EN Transfer
 - Textbook Quality Gates
-- instructionEn
+- RelevelNormalizedLiveTest
 - sourceTaskId
-- successSignal
+- B1.2-04 · 한쪽 말만 듣지 않기
 - crosslinkId
 - printAnchor
 - starter/manifest.json
@@ -2293,7 +2293,7 @@
 - cultural-glossary.test.mjs
 - dancheong-public.test.mjs
 - vite.config.ts
-- PushAuthClient
+- hanok_asset_transport_test.dart
 - B2.2-04 — 오해를 고치는 대화
 - C1.2-03 — 말하지 않은 의도 살피기
 - code-review-graph
@@ -2318,12 +2318,12 @@
 - canDoKo
 - counterpartGoal
 - event
-- PushMessagingClient
+- screen_background.dart
 - playerCharacterId
 - playerGoal
 - portfolioBucket
 - build
-- sori_stage_pump.dart
+- 첫 네 단원 KO–EN 수정본 독립 재검토
 - turningPoint
 - writerRole
 - regressionThemes
@@ -2429,7 +2429,7 @@
 - session_worktree.sh
 - batch_18_review_packet.md
 - korean_proofreading_service_test.dart
-- PushTokenRepository
+- HUMAN_REVIEW_DECISION.schema.json
 - bool?
 - DateTime
 - Exception
@@ -2438,106 +2438,124 @@
 - MethodChannel
 - Path?
 - String?
-- TestBatch30DraftFilesExist
+- TopicMapper
 - C1.1-06 — 질문을 받아 다시 설명하기
 - 네 단원 교정 보고
 - _AtelierCardGesture
-- build_canonical_manifest.py
-- cleanup_translation_cache.py
+- flip_card_advance_regression_test.dart
+- packet
 - card.dart
 - enum
 - eslint
-- beta_mission_catalog.dart
+- test_batch_26_draft.py
 - eslint-config-next
 - 입문 3 — v3.5 중문간채 「문에 이름 달기」
-- canonical_companion_art.dart
-- @tailwindcss/postcss
-- MemoryBackupStore
+- TestBatch26PromotedToLiveAssets
+- B1GrammarSenseCoverageTest
+- B2.2-05 — 누구에게 공개할까요
 - SpielprofilScreen
 - F0.3.silent-or-sounding · 동그라미의 두 자리
 - F0.4.closed-endings · 등불 아래 닫히는 소리
 - @types/react
 - typescript
-- Batch19ReconciliationTest
+- TestBatch30PromotedToLiveAssets
 - @vitejs/plugin-react
-- FakeTransactionalFirestore
+- F0.4.last-vowel · 마지막 모음의 여러 소리
 - wrangler
-- GuideHubRouteScreen
+- A1.1-04 · 필요한 것을 부탁하기
 - UnitVocabularyAllocationTest
-- GuideTopicDetailRouteScreen
+- C1.1-02 — 인용과 요약의 책임
 - Batch12ReconciliationTest
 - tailwindcss
-- _parser
-- .test_target_is_at_least_three_tokens
-- ../../services/local_data_lifetime.dart
+- C1.1-05 — 다른 분야의 설명을 배우기
+- C1.2-05 — 문체를 바꿔도 남아야 할 뜻
+- test_ildu_settlement_art.py
 - cta_image_catalog.dart
 - Duration
-- _auto_voice
-- _stable_content_link_id
-- .__init__
-- test_rr_romanize.py
+- FakeCollectionReference
+- phase_native_configuration.dart
+- F0.3.firm-one · 두 장이 아니라 한 글자
+- review_session_queue_test.dart
 - ScenarioStoreTest
+- media_mutation_lock.dart
+- row
 - relationship
-- regenerate_romanization.py
-- stone_review_refine_r12.py
-- verify_course_level_sources.py
-- test_ildu_settlement_art.py
+- TestBatch26Satz
+- F0.4.linked-sounds · 글자는 두고 소리를 잇기
+- F0.4.wide-vowels · 왜와 웨의 빈칸
+- 한글소리 13단계 수업과 Lernen·Spiele 연결 계획
+- TestBatch31A2GrammarScan
+- participantCode
+- free_text
+- Reference
+- TestR8ExactHeadwordFirstGoldenCases
+- pilotTaskId
+- SpielprofilGateway
 - build_promoted_copy_revision_ledger.py
-- theme_park_date_scenarios.py
-- test_batch05_reconciliation.py
-- test_batch18_routing_reconciliation.py
+- CheckStyleLockDocsTest
+- kp22
+- kp27
+- kp28
 - 한글소리 레벨 검증
 - A1.1 공통 운영·도움·복습 원고
-- produce_exact_r12.py
-- sarang_guardian_r6.py
+- TestVocabUnknownRatio
+- _frame_key
+- TestBatch30DraftFilesExist
+- _AtelierDemonstrationState
+- @vitejs/plugin-rsc
 - RELEVEL Resolution — 2026-10-06
-- editionScope
-- CheckStyleLockDocsTest
+- ProductiveCriterionKind
+- unitId
+- GyeFeedType
+- ProductiveEvidenceRole
+- ProductiveOralProductionAuthority
+- _parser
+- .test_target_is_at_least_three_tokens
 
 ## God Nodes (most connected - your core abstractions)
 1. `_` - 991 edges
 2. `Work items` - 809 edges
-3. `StatelessWidget` - 678 edges
+3. `StatelessWidget` - 689 edges
 4. `SESSION_LOG_ARCHIVE — ko_lernen_app (Hangul Sori)` - 390 edges
 5. `_` - 318 edges
-6. `_State` - 291 edges
+6. `_State` - 296 edges
 7. `_` - 257 edges
 8. `_` - 246 edges
 9. `_` - 236 edges
 10. `_` - 222 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `shot()` --indirect_call--> `D()`  [INFERRED]
+  tool/hanok_scene/r16/produce_sculpt_r11.py → tools/content_factory/batch_34_choice_design.py
 - `render_part8()` --calls--> `introduction()`  [INFERRED]
   tool/audit_learning_phases.py → docs/curriculum/level_canon/build_intro_catalog.py
 - `kp06()` --calls--> `introduction()`  [INFERRED]
   tools/content_factory/author_phase_kp06.py → docs/curriculum/level_canon/build_intro_catalog.py
-- `apply_pack_overrides()` --calls--> `replace()`  [INFERRED]
-  tool/audit_content_levels.py → docs/learning/ildu-season1-manuscripts-20261105/reviews/full-cross-review-20261115/edit_a1_followup.py
-- `_expand_ab_practice()` --calls--> `replace()`  [INFERRED]
-  tools/content_factory/build_can_do_segments.py → docs/learning/ildu-season1-manuscripts-20261105/reviews/full-cross-review-20261115/edit_a1_followup.py
-- `validate_plan()` --calls--> `replace()`  [INFERRED]
-  tools/content_factory/plan_pack_assignments.py → docs/learning/ildu-season1-manuscripts-20261105/reviews/full-cross-review-20261115/edit_a1_followup.py
+- `main()` --calls--> `bare_form()`  [INFERRED]
+  docs/curriculum/level_canon/check_unit_specs.py → tool/build_course_levels.py
+- `main()` --calls--> `unit_forms()`  [INFERRED]
+  docs/curriculum/level_canon/check_unit_specs.py → tool/build_course_levels.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (2530 total, 314 thin omitted)
+## Communities (2548 total, 314 thin omitted)
 
 ### Community 0 - "app_localizations.dart"
 Cohesion: 0.00
-Nodes (3788): app_localizations_de.dart, app_localizations_en.dart, accountAdditionalProviderConsent, accountAdditionalProviderTitle, accountAppleConfigurationBody, accountDeletionPendingBody, accountDeletionPendingTitle, accountFailureReasonAppCheck (+3780 more)
+Nodes (3796): app_localizations_de.dart, app_localizations_en.dart, accountAdditionalProviderConsent, accountAdditionalProviderTitle, accountAppleConfigurationBody, accountDeletionPendingBody, accountDeletionPendingTitle, accountFailureReasonAppCheck (+3788 more)
 
 ### Community 1 - "app_localizations_de.dart"
 Cohesion: 0.00
-Nodes (3777): accountAdditionalProviderConsent, accountAdditionalProviderTitle, accountAppleConfigurationBody, accountDeletionPendingBody, accountDeletionPendingTitle, accountFailureReasonAppCheck, accountFailureReasonAuth, accountFailureReasonOffline (+3769 more)
+Nodes (3785): accountAdditionalProviderConsent, accountAdditionalProviderTitle, accountAppleConfigurationBody, accountDeletionPendingBody, accountDeletionPendingTitle, accountFailureReasonAppCheck, accountFailureReasonAuth, accountFailureReasonOffline (+3777 more)
 
 ### Community 2 - "app_localizations_en.dart"
 Cohesion: 0.00
-Nodes (3778): app_localizations.dart, accountAdditionalProviderConsent, accountAdditionalProviderTitle, accountAppleConfigurationBody, accountDeletionPendingBody, accountDeletionPendingTitle, accountFailureReasonAppCheck, accountFailureReasonAuth (+3770 more)
+Nodes (3786): app_localizations.dart, accountAdditionalProviderConsent, accountAdditionalProviderTitle, accountAppleConfigurationBody, accountDeletionPendingBody, accountDeletionPendingTitle, accountFailureReasonAppCheck, accountFailureReasonAuth (+3778 more)
 
 ### Community 3 - "_"
 Cohesion: 0.00
-Nodes (898): acknowledge, acknowledgedResult, _acknowledgement, _acknowledgementConfirmed, _acknowledgementGeneration, admissionClosed, admit, admitted (+890 more)
+Nodes (897): acknowledge, acknowledgedResult, _acknowledgement, _acknowledgementConfirmed, _acknowledgementGeneration, admissionClosed, admit, admitted (+889 more)
 
 ### Community 4 - "Work items"
 Cohesion: 0.00
@@ -2545,100 +2563,102 @@ Nodes (809): `A1|grammar_anchor|grammar_a1_action_location_particle|unassigned`,
 
 ### Community 5 - "package:shared_preferences/shared_preferences.dart"
 Cohesion: 0.01
-Nodes (482): Completer, dart:async, VocabPackRecallScreen, DataMigrationResult, DiagnosticsSink, FirebaseDiagnosticsSink, IlDuWorldStateGenerationConflict, raw (+474 more)
+Nodes (475): dart:async, DiagnosticsSink, FirebaseDiagnosticsSink, IlDuWorldStateGenerationConflict, raw, readLegacyPreferencesNativeSnapshot, StaleLocalDataLifetimeException, PrivacyAgeEligibilityException (+467 more)
 
-### Community 6 - "package:flutter_test/flutter_test.dart"
+### Community 6 - "dart:convert"
 Cohesion: 0.00
-Nodes (470): ByteData, dart:convert, dart:io, Directory, FileSystemException, hanok_asset_delivery_test_support.dart, audioEnabled, binding (+462 more)
+Nodes (664): ByteData, CachingAssetBundle, dart:convert, dart:io, Directory, Fake, File, FileSystemException (+656 more)
 
 ### Community 7 - "package:ko_lernen_app/l10n/generated/app_localizations.dart"
 Cohesion: 0.01
-Nodes (389): CoursePracticeContext? courseContext,
-  bool, DropdownButtonFormField, Finder get, helpers/deck_actions.dart, DefaultVocabPackFinishOperations, VocabPackFinishOperations, _anim, back (+381 more)
+Nodes (382): CoursePracticeContext? courseContext,
+  bool, DropdownButtonFormField, Finder get, helpers/deck_actions.dart, ContentLink, VocabPack, DefaultVocabPackFinishOperations, VocabPackFinishOperations (+374 more)
 
-### Community 8 - "package:flutter/material.dart"
+### Community 8 - "support/real_fonts.dart"
 Cohesion: 0.01
-Nodes (467): Align, ChoiceChip, ColoredBox, DecoratedBox, SarangchaeConstruction, SoriStageNetworkBeforeFields, SoriStageProgressionSnapshot, SoriStageTab (+459 more)
+Nodes (434): ArgumentError, ChoiceChip, AppL10n, SarangchaeConstruction, SoriStageNetworkBeforeFields, SoriStageProgressionSnapshot, LearningFocus, YeopjeonLearningCheckpoint (+426 more)
 
 ### Community 9 - "book_result_screen.dart"
 Cohesion: 0.01
-Nodes (196): GrammarHit, BookPage, ExtractedWord, TranslatedSentence, allowActions, allowTts, _analysisGeneration, _analysisLanguage (+188 more)
+Nodes (187): GrammarHit, _addExpressions, _addGrammar, _addSentences, _addWords, createProductionStudyLibraryRepository, _dateOnly, grammar (+179 more)
 
-### Community 10 - "legacy_vocab_screen.dart"
-Cohesion: 0.02
-Nodes (130): class _CustomPackPlayScreenState extends State, class _LegacyVocabScreenState extends State, _createWordbook, _advance, _Back, build, buildCoachSteps, _buildDone (+122 more)
+### Community 10 - "vocab_pack_screen.dart"
+Cohesion: 0.01
+Nodes (263): class _CustomPackPlayScreenState extends State, class _LegacyVocabScreenState extends State, _advance, _Back, build, buildCoachSteps, _buildDone, _canUseCard (+255 more)
 
 ### Community 11 - "spielprofil_flow_test.dart"
-Cohesion: 0.01
-Nodes (171): CachingAssetBundle, HanokConnectivity? connectivity,
-  Set, CourseStudyCatalog, CourseStudyProgressStore, HanokPackStatus, CourseStudyAudioButtons, HanokTurntableFrameImage, package:ko_lernen_app/features/spielprofil/spielprofil_draft.dart (+163 more)
+Cohesion: 0.03
+Nodes (63): package:ko_lernen_app/features/spielprofil/spielprofil_draft.dart, package:ko_lernen_app/screens/spielprofil/spielprofil_entry.dart, package:ko_lernen_app/services/spielprofil_gateway.dart, automatic, boundary, bundle, byId, capture (+55 more)
 
-### Community 12 - "dart:ui"
+### Community 12 - "content_learning_ui_test.dart"
 Cohesion: 0.01
-Nodes (341): Anfang, CalendarDatePicker, CheckboxListTile, dart:ui, FileImage, ContentLessonScreen, SmalltalkContextRequest, ReviewSessionScreen (+333 more)
+Nodes (149): ContentLessonScreen, package:ko_lernen_app/features/content_learning/content_learning_catalog.dart, package:ko_lernen_app/features/content_learning/content_learning_hub.dart, package:ko_lernen_app/features/content_learning/content_learning_models.dart, package:ko_lernen_app/features/content_learning/content_learning_service.dart, package:ko_lernen_app/features/content_learning/content_learning_state.dart, package:ko_lernen_app/features/content_learning/content_lesson_screen.dart, package:ko_lernen_app/features/content_learning/listening_figma_materials.dart (+141 more)
 
 ### Community 13 - "sori_stage_today_screen.dart"
 Cohesion: 0.01
-Nodes (446): ../bojagi_screen.dart, bool shelf,, c5_catalog_overview.dart, c_gallery/c_materials.dart, c_gallery/c_objects.dart, c_stage_chrome.dart, ../../config/hanok_release.dart, ../../data/sori_activity_catalog.dart (+438 more)
+Nodes (359): ../bojagi_screen.dart, c5_catalog_overview.dart, c_stage_chrome.dart, course_activity_unavailable.dart, ../../features/dancheong/dancheong_catalog.dart, ../../features/dancheong/dancheong_connections.dart, ../../features/dancheong/dancheong_screens.dart, ../../features/dancheong/dancheong_store.dart (+351 more)
 
-### Community 14 - "listening_play_screen.dart"
-Cohesion: 0.02
-Nodes (97): ChangeNotifier, ../controllers/listening_playback_controller.dart, currentIndex, dispose, _disposed, enterReview, expandedTranslations, _generation (+89 more)
-
-### Community 15 - "smalltalk_screen.dart"
+### Community 14 - "String get"
 Cohesion: 0.01
-Nodes (155): ../features/study_library/study_library_models.dart, category, de, _defaultAlternative, _defaultFollowUp, _defaultRelationshipContext, emoji, en (+147 more)
+Nodes (257): a2,
+  b1,
+  b2,
+  c1,, ../content_learning/content_learning_catalog.dart, ../content_learning/content_learning_models.dart, ../controllers/listening_playback_controller.dart, ../data/chaekgado_shelf.dart, ../features/content_learning/listening_object_art.dart, ../../features/personas/persona_dialogue_index.dart, ../features/personas/persona_people_screen.dart (+249 more)
 
-### Community 16 - "grammar_smalltalk_evidence_recovery_test.dart"
+### Community 15 - "smalltalk.dart"
+Cohesion: 0.06
+Nodes (35): category, de, _defaultAlternative, _defaultFollowUp, _defaultRelationshipContext, emoji, en, followUp (+27 more)
+
+### Community 16 - "package:ko_lernen_app/models/scenario.dart"
 Cohesion: 0.01
-Nodes (432): CoursePracticeContext? courseContext,
-  Scenario, FormatException, GrammarCheckpointRecorder? checkpointRecorder,
-  bool, PhaseTask, PhaseTaskResult, LocalReconciliationGenerationConflict, CourseMasteryService, CourseUpdate (+424 more)
+Nodes (455): CoursePracticeContext? courseContext,
+  Scenario, Key? playerKey,
+  Size, ScenarioCompletionSummary, LocalReconciliationGenerationConflict, CourseMasteryService, CurriculumCatalog, CoursePick, AddToWordbookButton (+447 more)
 
 ### Community 17 - "SESSION_LOG_ARCHIVE — ko_lernen_app (Hangul Sori)"
 Cohesion: 0.01
 Nodes (380): 2026-05-21 (2차) — 발견 이슈 수정 + 역동적 애니메이션, 2026-05-21 — 코드베이스 audit + 마스코트/퀘스트/홈 긴급 수정, 2026-05-22 — 출시 폴리시 Week 1–4 (plan: hangul-sori-temporal-wombat), 2026-05-25 — v1.0.0 출시 plan + Track A·C 완료 (plan: snappy-conjuring-lemur), 2026-05-27 (3차) — AAB 크기 최적화 (97MB → 예상 ~55MB), 2026-05-27 — Play Console 타겟 연령 결정 + iOS AdMob 잔재 정리, 2026-05-27 — Track D 콘텐츠 완료 (시나리오 13→21), 2026-05-27 — 출시 직전 더블 크로스체크 + Play Console 일관성 픽스 (+372 more)
 
 ### Community 18 - "StatelessWidget"
-Cohesion: 0.01
-Nodes (399): approved_chrome_assets.dart, bool active,, bool brass,, bool needsReview,, bool ownTurn,, bool saving, failed,, c_gallery/c_palette.dart, collapsing_header.dart (+391 more)
+Cohesion: 0.00
+Nodes (581): approved_chrome_assets.dart, bool active,, bool brass,, bool needsReview,, bool ownTurn,, bool saving, failed,, BorderRadius, c_gallery/c_palette.dart (+573 more)
 
-### Community 19 - "pronunciation_studio_screen_test.dart"
+### Community 19 - "review_hub_screen.dart"
 Cohesion: 0.01
-Nodes (344): AudioRecorder, dart:typed_data, int sampleRate,, _NativeRecorderDiagnostics, add, _carry, channels, _outputRemaining (+336 more)
+Nodes (171): ../../config/hanok_release.dart, hard_choice_quiz_screen.dart, _openContext, build, build, accent, discoverCatalog, DiscoverCatalogEntry (+163 more)
 
 ### Community 20 - "onboarding_v2_accessibility_gate_test.dart"
-Cohesion: 0.01
-Nodes (216): AnimatedSwitcher, ClipPath, _CompanionHarnessState, GamesPreviewAction, CIntroArt, IntroCompanionPortraitRim, IntroAction, OnboardingCharacterMedia (+208 more)
+Cohesion: 0.05
+Nodes (36): AnimatedSwitcher, OnboardingCharacterMedia, package:ko_lernen_app/screens/study_library_screen.dart, bookmarkRecord, data, devicePixelRatio, ensureVisible, _expect48DpButton (+28 more)
 
 ### Community 21 - "quest_engines_uiux_test.dart"
 Cohesion: 0.01
-Nodes (315): Key? playerKey,
-  Size, ScenarioCompletionSummary, Material, package:ko_lernen_app/controllers/listening_playback_controller.dart, package:ko_lernen_app/features/guide/guide_scenario_category_stock.dart, package:ko_lernen_app/features/scenarios/scenario_quest_stock.dart, package:ko_lernen_app/models/scenario.dart, package:ko_lernen_app/screens/quest_engines/batchim_drop_quest.dart (+307 more)
+Nodes (153): EdgeInsets, Material, NavigatorObserver? observer,
+  Map, package:ko_lernen_app/features/scenarios/scenario_quest_stock.dart, package:ko_lernen_app/screens/quest_engines/batchim_drop_quest.dart, package:ko_lernen_app/screens/quest_engines/diktat_quest.dart, package:ko_lernen_app/screens/quest_engines/luecken_quest.dart, package:ko_lernen_app/screens/quest_engines/particle_pop_quest.dart (+145 more)
 
 ### Community 22 - "custom_pack_games_uiux_test.dart"
 Cohesion: 0.01
-Nodes (311): AnimatedContainer, ApprovedGameFrame, ApprovedGameNavigation, ApprovedMatchingView, ApprovedQuizView, GameOverCard, package:ko_lernen_app/features/study_library/study_library.dart, package:ko_lernen_app/models/book_page.dart (+303 more)
+Nodes (327): AnimatedContainer, AnalyticsRouteObserver, LearningJourneyObserver, ApprovedGameFrame, ApprovedGameNavigation, ApprovedMatchingView, ApprovedQuizView, GameOverCard (+319 more)
 
 ### Community 23 - "_State"
 Cohesion: 0.01
-Nodes (355): _AtelierDemonstration, _AtelierDemonstrationState, _CompanionHarness, Duration get, _Harness, _HarnessState, ContentLearningDayRefresh, _ContentLessonScreenState (+347 more)
+Nodes (297): _WortpaketeCatalog, _WortpaketeCatalogState, _CompanionHarness, _Harness, ContentLearningDayRefresh, _ContentLessonScreenState, TodayGuideChecklistCard, _TodayGuideChecklistCardState (+289 more)
 
 ### Community 24 - "room_layout_service.dart"
 Cohesion: 0.05
-Nodes (40): analytics_service.dart, _, completeAfterLevelSelection, OnboardingFlowService, addItem, _decodeSurfaces, defaultWidth, _hasRoomCapacity (+32 more)
+Nodes (41): analytics_service.dart, _, completeAfterLevelSelection, OnboardingFlowService, addItem, _decodeSurfaces, defaultWidth, _hasRoomCapacity (+33 more)
 
 ### Community 25 - "_"
 Cohesion: 0.01
-Nodes (165): AccountDeletionWorkflow get, AppUpdateChecker get, AppVersionReader get, _, account, AccountDeletionCleanupAdapter, AccountDeletionCleanupOperations, _accountDeletionKey (+157 more)
+Nodes (214): account_operation_ui.dart, account_progress_recovery_sheet.dart, AccountDeletionWorkflow get, AccountUiPendingStateSource? get, AppUpdateChecker get, AppVersionReader get, _, account (+206 more)
 
 ### Community 26 - "c_onboarding.dart"
 Cohesion: 0.01
-Nodes (314): ../app_review_demo_screen.dart, bool bold,, bool selected, busy,, c_intro_art.dart, c_intro_reference_companion.dart, c_intro_reference_setup.dart, c_intro_reference_story.dart, c_intro_welcome_reference.dart (+306 more)
+Nodes (288): ../app_review_demo_screen.dart, bool bold,, bool selected, busy,, c_intro_art.dart, c_intro_reference_companion.dart, c_intro_reference_setup.dart, c_intro_reference_story.dart, c_intro_welcome_reference.dart (+280 more)
 
 ### Community 27 - "choice_quizzes_uiux_test.dart"
 Cohesion: 0.01
-Nodes (179): BoxDecoration, Container, ListeningPlayScreen, SoriSwipeRails, package:ko_lernen_app/screens/bookshelf_screen.dart, package:ko_lernen_app/screens/listening_play_screen.dart, package:ko_lernen_app/widgets/sori/card.dart, package:ko_lernen_app/widgets/sori/deck_coach.dart (+171 more)
+Nodes (202): ContainerBoxParentData, Icon, SoriSwipeRails, _SectionData, package:ko_lernen_app/models/media_phrase.dart, package:ko_lernen_app/screens/bookshelf_screen.dart, package:ko_lernen_app/screens/media_phrase_screen.dart, package:ko_lernen_app/widgets/sori/card.dart (+194 more)
 
 ### Community 28 - "phase_task_screen.dart"
 Cohesion: 0.04
@@ -2646,11 +2666,11 @@ Nodes (55): AudioPlayer get, _answer, _answers, arguments, assessment, _attemptI
 
 ### Community 29 - "scenario_player_screen.dart"
 Cohesion: 0.01
-Nodes (244): class _ScenarioPlayerScreenState extends State, firstTry, passed, QuestResult, _abandonTracker, _absorbQuestOverflowIntoPoster, accept, action (+236 more)
+Nodes (255): class _ScenarioPlayerScreenState extends State, ScenarioCanDoResult, firstTry, passed, QuestResult, _abandonTracker, _absorbQuestOverflowIntoPoster, accept (+247 more)
 
-### Community 30 - "standard_page.dart"
-Cohesion: 0.02
-Nodes (116): adaptive_navigation.dart, app_bar.dart, c_learning_surface.dart, home_action.dart, image_navigation_bar.dart, InheritedWidget, build, _compactRailWidth (+108 more)
+### Community 30 - "onboarding_v2_presentation_test.dart"
+Cohesion: 0.01
+Nodes (179): ClipPath, _CompanionHarnessState, IntroCompanionPortraitRim, JourneyReading, TraceCanvas, package:ko_lernen_app/data/curriculum_alignment_registry.dart, package:ko_lernen_app/features/onboarding_v2/curriculum_evidence_projector.dart, package:ko_lernen_app/models/curriculum_alignment_contract.dart (+171 more)
 
 ### Community 31 - "_"
 Cohesion: 0.01
@@ -2658,19 +2678,19 @@ Nodes (257): account/account_deletion_status_receipt.dart, account/account_failu
 
 ### Community 32 - "nuancen_c.dart"
 Cohesion: 0.01
-Nodes (152): CrossAxisAlignment, EdgeInsetsGeometry, learning_stage_navigation.dart, action, actions, blueInk, body, build (+144 more)
+Nodes (237): adaptive_navigation.dart, app_bar.dart, c_learning_surface.dart, home_action.dart, image_navigation_bar.dart, learning_stage_navigation.dart, build, _compactRailWidth (+229 more)
 
-### Community 33 - "custom_pack_matching_screen.dart"
-Cohesion: 0.02
-Nodes (127): book_page.dart, class _CustomPackMatchingScreenState extends State, class _CustomPackTypingScreenState extends State, cultural_help.dart, copyWith, createdAtIso, CustomPack, displayName (+119 more)
+### Community 33 - "List"
+Cohesion: 0.01
+Nodes (473): book_page.dart, bool get, chosung_quiz_screen.dart, class _CustomPackMatchingScreenState extends State, class _CustomPackQuizScreenState extends State, class _CustomPackTypingScreenState extends State, class _DailyChallengeScreenState extends State, class _HardChoiceQuizScreenState extends State (+465 more)
 
 ### Community 34 - "silben_kreuz_screen.dart"
-Cohesion: 0.01
-Nodes (174): class _SilbenKreuzScreenState extends State, actions, body, build, ContentLearningLayout, header, topAligned, PracticeAttempt (+166 more)
+Cohesion: 0.02
+Nodes (105): class _SilbenKreuzScreenState extends State, _activeWord, build, buildCoachSteps, _byLevel, _cellBox, _clueRow, _clues (+97 more)
 
-### Community 35 - "package:ko_lernen_app/services/account/cloud_write_session.dart"
+### Community 35 - "package:flutter_test/flutter_test.dart"
 Cohesion: 0.01
-Nodes (182): DancheongEditorArgs, DancheongStore, DancheongStoreFailure, PackStatus, CloudWriteResult, CloudSyncCompositeDocuments, CloudSyncDocument, SoriNetTimeout (+174 more)
+Nodes (294): FormatException, ../integration_test/support/phase_native_configuration.dart, DancheongStoreFailure, PackStatus, AccountReconciliationSnapshot, SoriNetTimeout, CloudBackupDeletionResetBlockedException, package:fake_async/fake_async.dart (+286 more)
 
 ### Community 36 - "_"
 Cohesion: 0.01
@@ -2678,7 +2698,7 @@ Nodes (231): _, accent, accentSoft, actionGold, _base, between, bg, body (+223 m
 
 ### Community 37 - "_"
 Cohesion: 0.01
-Nodes (226): _, acceptedVariants, accuracy, action, assessmentAttemptId, assessmentCatalog, assessmentItemId, assessmentItemIds (+218 more)
+Nodes (222): _, acceptedVariants, accuracy, action, assessmentAttemptId, assessmentCatalog, assessmentItemId, assessmentItemIds (+214 more)
 
 ### Community 38 - "hangul_screen.dart"
 Cohesion: 0.01
@@ -2686,76 +2706,75 @@ Nodes (206): bool _strict,, actions, _atelierAction, _atelierBodySize, _atelierB
 
 ### Community 39 - "grammar_screen.dart"
 Cohesion: 0.01
-Nodes (157): grammar_choice_quiz_screen.dart, Grammar? get, GrammarStudyPlan? get, _abandonTracker, _activePlan, _all, answerId, _applyFilters (+149 more)
+Nodes (289): ../features/study_library/study_library_models.dart, grammar_choice_quiz_screen.dart, Grammar? get, GrammarStudyPlan? get, _abandonTracker, _activePlan, _all, answerId (+281 more)
 
 ### Community 40 - "DETAIL_INDEX.md"
 Cohesion: 0.01
 Nodes (158): Composition requirements, Provenance and restoration, R16 transparent presentation assets, 1. 현재의 제작 순서, 2. 승인 C안의 미술 기준, 3. 캐릭터와 소품 고정, 4. R16 사용 계약, 5. EN/DE와 서체 (+150 more)
 
-### Community 41 - "entry_onboarding_uiux_test.dart"
+### Community 41 - "package:flutter/material.dart"
 Cohesion: 0.01
-Nodes (306): ContainerBoxParentData, CustomPaint, binding, canRecordOnboardingStarted, fullV2Coordinator, launch, main, previewFailures (+298 more)
+Nodes (343): binding, canRecordOnboardingStarted, fullV2Coordinator, launch, main, previewFailures, pumpUntilFound, recordCompanionPreviewFailure (+335 more)
 
 ### Community 42 - "_"
 Cohesion: 0.01
 Nodes (198): @visibleForTesting, finishPostMigrationStartup, launchKoLernenApp, runPostMigrationStudyLogMaintenance, runStartupMigrationBeforeCloudServices, configureForTesting, firstLearningActionForLessonType, resetConsentedFirstLearningActionForTesting (+190 more)
 
-### Community 43 - "phase_task_screen_test.dart"
-Cohesion: 0.02
-Nodes (112): EditableText, IgnorePointer, GyeException, MaterialPageRoute, package:ko_lernen_app/data/dure_title.dart, package:ko_lernen_app/data/gye_dedication_catalog.dart, package:ko_lernen_app/data/profanity_denylist.dart, package:ko_lernen_app/models/gye.dart (+104 more)
+### Community 43 - "review_session_screen.dart"
+Cohesion: 0.01
+Nodes (136): ../app_error.dart, game_reward.dart, clear, load, preferenceKey, _quarantine, quarantinePreferenceKey, save (+128 more)
 
 ### Community 44 - "pronunciation_studio_screen.dart"
 Cohesion: 0.01
-Nodes (199): approved_games_preview_art.dart, approved_games_preview_data.dart, BytesBuilder, class _PronunciationHeader extends, LearnerLevel, activityIds, _audio, _back (+191 more)
+Nodes (161): bookshelf_screen.dart, BytesBuilder, class _PronunciationHeader extends, hard_words_screen.dart, bookCaptureJpegQuality, bookCaptureQuotaBlocksPick, build, buildBookPreviewArguments (+153 more)
 
-### Community 45 - "Color"
-Cohesion: 0.01
-Nodes (207): BorderRadius, c_material_assets.dart, Color, double? noiseAlpha,
-  int, hanok_tokens.dart, IconData, accent, discoverCatalog (+199 more)
+### Community 45 - "deck_action_bar.dart"
+Cohesion: 0.07
+Nodes (27): assetName, background, border, build, _DeckActionButton, deckActionKey, _deckCustomAssetsReady, diameter (+19 more)
 
 ### Community 46 - "SESSION_LOG — ko_lernen_app (Hangul Sori)"
 Cohesion: 0.01
 Nodes (181): 2026-08-17 (Claude) — Batch 11 시나리오 36편 review-only 초안 (레벨 6 × 카테고리 6), 2026-08-17 (Claude) — Batch 12 슬라이스 1 초안: C1/C2 새 유닛 2개와 콘텐츠 78개, 2026-08-17 (Claude) — Batch 12 슬라이스 2·3·4 초안: C1/C2 유닛 8개 완성, 콘텐츠 312개, 2026-08-17 (Claude, macOS) — 한옥·장식 에셋 443개 전수 인벤토리 + 스타일 계보 정정, 2026-08-17 (Claude, Windows) — 07′ 크기 검증: 소켓 대비 너무 큼, 3차 시도(4.3 credit) 포함, 2026-08-17 (Claude, Windows) — A1 07 뒷줄 재생성 시도 4·5 + 기계 합성 07m (누적 20.6 credit), 2026-08-17 (Claude, Windows) — A1 16단계 전부 완성 → Jin 승인 → 런타임 승격 + D1 rename, 2026-08-17 (Claude, Windows) — A1 뒷기둥 결함 확인 + BBANANA 07′ 파일럿 2회 (계약 밖, 8.3 credit) (+173 more)
 
-### Community 47 - "hangul_start_material.dart"
-Cohesion: 0.01
-Nodes (143): double?, double top,, double width,, Key?, art, build, C5OverviewTile, _content (+135 more)
+### Community 47 - "c5_catalog_overview.dart"
+Cohesion: 0.03
+Nodes (69): bool shelf,, double?, double width,, art, build, C5CatalogOverview, C5OverviewTile, _content (+61 more)
 
 ### Community 48 - "intro_gate_screen.dart"
 Cohesion: 0.03
 Nodes (68): _activate, build, child, _codeStarted, _complete, _completeGateAndNavigate, _courtyardAsset, _coverGateFrame (+60 more)
 
-### Community 49 - "content_feedback_outbox_test.dart"
-Cohesion: 0.01
-Nodes (160): AccountDeletionJournal, AccountDeletionJournalStore, _SharedPreferencesAccountDeletionJournalStore, ContentFeedbackCallableClient, ContentFeedbackClient, FeedbackOutboxStore, SecureFeedbackOutboxStore, ContentFeedbackResumeResult (+152 more)
+### Community 49 - "content_feedback_lifecycle_test.dart"
+Cohesion: 0.02
+Nodes (119): AccountDeletionCleanupAdapter, AccountDeletionCleanupOperations, AccountDeletionFailure, AccountDeletionJournal, ContentFeedbackCallableClient, ContentFeedbackClient, FeedbackOutboxStore, SecureFeedbackOutboxStore (+111 more)
 
 ### Community 50 - "_"
-Cohesion: 0.02
-Nodes (128): cloud_read_result.dart, _, _accountCourseConflictKind, AccountLocalReader, AccountLocalWriter, AccountReconciliationConflictKind, AccountReconciliationCoordinator, AccountReconciliationMerger (+120 more)
+Cohesion: 0.01
+Nodes (153): cloud_read_result.dart, ildu_world_state_service.dart, legacy_preferences_native_snapshot.dart, IlDuWorldState, _, _accountCourseConflictKind, AccountLocalReader, AccountLocalWriter (+145 more)
 
 ### Community 51 - "_"
 Cohesion: 0.01
 Nodes (157): _, _beop, _bu, _bu2, _byeon, _byeong, _byKorean, _cha (+149 more)
 
-### Community 52 - "account_progress_recovery_profile_test.dart"
+### Community 52 - "settings_screen_test.dart"
 Cohesion: 0.01
-Nodes (167): class _RecoveryOperations, FilledButton, AccountDeletionFailure, _PreviewAccountUiOperations, AccountSwitchResult, AccountLinkUnavailable, DurableAccountTransitionNotSupported, AccountUiLinkBlocked (+159 more)
+Nodes (271): class _RecoveryOperations, class ResolutionOperations, FilledButton, AccountSwitchResult, AccountSwitchResolutionOutcome, AccountSwitchResolutionPreviewStatus, AccountLinkUnavailable, DurableAccountTransitionNotSupported (+263 more)
 
 ### Community 53 - "account_switch_coordinator_test.dart"
-Cohesion: 0.02
-Nodes (87): AccountSwitchCoordinator get, AccountReconciliationResult, AccountSwitchCoordinator, AccountSwitchIdentity, AccountSwitchJournal, AccountSwitchCommitEvidence, _FirebaseAccountSwitchIdentity, activateBackfill (+79 more)
+Cohesion: 0.05
+Nodes (43): AccountSwitchCoordinator get, activateBackfill, activateBackfillCalls, activateBackfillThrows, catalog, clear, clearCalls, clearReconciliationJournal (+35 more)
 
 ### Community 54 - "cloud_sync_test.dart"
 Cohesion: 0.02
-Nodes (123): PreferenceStringListStore, PreferenceStringStore, _SharedPreferenceStringListStore, _SharedPreferenceStringStore, package:ko_lernen_app/services/crop_recovery_service.dart, package:ko_lernen_app/services/gye_member_quest_service.dart, package:ko_lernen_app/services/pronunciation_progress_service.dart, package:ko_lernen_app/services/quest_action_resolver.dart (+115 more)
+Nodes (118): _, absent, CloudReadResult, CloudReadState, invalid, isPresent, present, revision (+110 more)
 
 ### Community 55 - "relevel_bundle.py"
 Cohesion: 0.04
 Nodes (141): _add_string_to_py_tuple(), _append_json_array_entry(), append_pack_progress_aliases(), append_report_section(), _atomic_write_bytes(), _balanced_object_spans(), _bucket_for_shelf(), _bump_order_entries() (+133 more)
 
-### Community 56 - "circular_feedback_widget_test.dart"
+### Community 56 - "likes_confirmed_controls_test.dart"
 Cohesion: 0.01
-Nodes (224): Finder, CAtelierButton, _CAtelierButtonState, ConfirmedChoiceActionOwner, StrokeCanvas, math.Random, package:ko_lernen_app/data/hangul_data.dart, package:ko_lernen_app/data/hangul_strokes.dart (+216 more)
+Nodes (190): CustomPaint, GestureDetector, CAtelierButton, ConfirmedChoiceActionOwner, package:ko_lernen_app/data/chaekgado_shelf.dart, package:ko_lernen_app/data/hangul_data.dart, package:ko_lernen_app/features/guide/guide_hub_screen.dart, package:ko_lernen_app/features/guide/guide_presentation.dart (+182 more)
 
 ### Community 57 - "spielprofil_screen.dart"
 Cohesion: 0.02
@@ -2765,41 +2784,41 @@ Nodes (120): _accessible, _ArtPage, artSans, artSerif, b, _characterTile, codeFa
 Cohesion: 0.01
 Nodes (141): hanok_downloads_screen.dart, _addDecoration, anchor, _anchorDirections, _anchorGestureActive, _anchorGestureMapTransform, _AnchorGestureSession, anchorId (+133 more)
 
-### Community 59 - "services/learning_focus.dart"
-Cohesion: 0.03
-Nodes (70): course_mission_navigation.dart, learning_journey.dart, destination, GyePromiseNavigationKind, GyePromiseNavigationResolution, GyeWeeklyPromiseNavigation, kind, load (+62 more)
-
-### Community 60 - "static const"
+### Community 59 - "dart:ui"
 Cohesion: 0.01
-Nodes (245): Animation, bool play,, fromRoute, level, levels, PhaseNativeConfiguration, restoreOnly, canonical120 (+237 more)
+Nodes (312): Anfang, BoxDecoration, CalendarDatePicker, CheckboxListTile, Container, dart:ui, CanonicalCourseSegmentBundle, DecorationRewardOffer (+304 more)
 
-### Community 61 - "book_analysis_service.dart"
-Cohesion: 0.09
-Nodes (21): book_ocr_document.dart, book_word_gloss_resolver.dart, analyze, appCheckToken, autoFill, _blockedResult, BookAnalysisCredentials, BookAnalysisCredentialsProvider (+13 more)
+### Community 60 - "practice_dokkaebi_introduction.dart"
+Cohesion: 0.02
+Nodes (117): bool play,, HanokPracticeEntry, asset, build, pose, PracticeDokkaebiArt, PracticeDokkaebiPose, aspectRatio (+109 more)
 
-### Community 62 - "static const int"
-Cohesion: 0.03
-Nodes (62): IlDuWorldState, AccountDiagnosticsSink, AccountFailureDiagnostics, AccountFailureRecord, AccountResolutionFieldBucket, code, _defaultSink, describe (+54 more)
+### Community 61 - "celebration.dart"
+Cohesion: 0.04
+Nodes (58): _PhaseTaskScreenState, build, child, createState, didChangeDependencies, didUpdateWidget, dispose, _enabled (+50 more)
+
+### Community 62 - "package:flutter/foundation.dart"
+Cohesion: 0.02
+Nodes (127): audio_policy.dart, ../../firebase_options.dart, FlutterError, haptic_service.dart, _compileTimeEnabled, _enabledOverride, isEnabled, UxPreviewFeatureGate (+119 more)
 
 ### Community 63 - "test_relevel_bundle.py"
-Cohesion: 0.05
-Nodes (30): GrammarMissingReviewTransactionTest, Releveling must not invent an unreviewed grammar answer set., ApplyTest, AtomicWriteWindowsLockTest, by_bundle_report(), CanDoClusterIdTest, DryRunTest, _grammar_move_dict() (+22 more)
+Cohesion: 0.04
+Nodes (40): GrammarMissingReviewTransactionTest, Releveling must not invent an unreviewed grammar answer set., ApplyTest, AtomicWriteWindowsLockTest, BucketForShelfTest, by_bundle_report(), CanDoClusterIdTest, _card_style_baseline_text() (+32 more)
 
-### Community 64 - "gye_dedication_action.dart"
-Cohesion: 0.02
-Nodes (101): ../../data/gye_dedication_catalog.dart, ../../data/quest_catalog.dart, gye_dedication_picker.dart, bottom, bySlot, eligibleGyeDedicationSlugs, GyeDedicationSlot, index (+93 more)
+### Community 64 - "bojagi_reveal.dart"
+Cohesion: 0.06
+Nodes (31): _active, build, _chest, _chestPrecached, _cloth, _controller, createState, didChangeAppLifecycleState (+23 more)
 
 ### Community 65 - "bookshelf_service.dart"
 Cohesion: 0.02
 Nodes (97): account/account_transition_journal.dart, account/bookshelf_generation_manifest.dart, account/bookshelf_sync_outbox.dart, account/media_cleanup_gate.dart, custom_pack_import_service.dart, FirebaseFirestore, activateManifest, _attemptPendingSync (+89 more)
 
-### Community 66 - "chosung_quiz_screen.dart"
-Cohesion: 0.02
-Nodes (80): class _ChosungQuizScreenState extends State, _abandonTracker, _acceptsInput, _appendJamo, _backspaceJamo, build, buildCoachSteps, _captureDurationMs (+72 more)
+### Community 66 - "smalltalk_context_screen.dart"
+Cohesion: 0.03
+Nodes (70): PracticeAttempt, _cases, _coursePuzzles, createState, _date, HanokPracticeScreen, _HanokPracticeScreenState, initState (+62 more)
 
 ### Community 67 - "cefr_lexicon.py"
-Cohesion: 0.04
-Nodes (68): Pattern, apply_length_rule(), _auxiliary_main_verb_repair(), _auxiliary_tensed_repair(), compile_pattern_regex(), _compile_segment(), _copula_noun_stem(), _dedupe_overlapping_hits() (+60 more)
+Cohesion: 0.05
+Nodes (57): Pattern, apply_length_rule(), _auxiliary_main_verb_repair(), _auxiliary_tensed_repair(), compile_pattern_regex(), _compile_segment(), _copula_noun_stem(), _dedupe_overlapping_hits() (+49 more)
 
 ### Community 68 - "korean_proofreading_service.dart"
 Cohesion: 0.02
@@ -2813,37 +2832,37 @@ Nodes (59): double pixels, extent,, Element, OnboardingCompanion? selected,
 
 ### Community 70 - "gye/index.js"
 Cohesion: 0.03
-Nodes (115): timestamp, format, type, createRealAdapters(), {
+Nodes (116): timestamp, format, type, createGapicCollectionIdPager(), createRealAdapters(), {
   ACCESS_CALLABLE_OPTIONS, AccessFailure, createAccessRuntime,
-}, accessEnvironment, accessHandlers, accountDeletionWorkerRuntime (+107 more)
+}, accessEnvironment, accessHandlers (+108 more)
 
-### Community 71 - "_"
-Cohesion: 0.02
-Nodes (119): account_failure_reason.dart, class, InMemorySharedPreferencesStore, _, _authGate, _canProveJournalAbsent, _clearCompletedJournal, clearIfCurrent (+111 more)
+### Community 71 - "cloud_backup_deletion_test.dart"
+Cohesion: 0.04
+Nodes (57): InMemorySharedPreferencesStore, CloudBackupDeletionIdentityChangeBlockedException, CloudBackupDeletionJournal, CloudBackupDeletionJournalStore, SharedPreferencesCloudBackupDeletionJournalStore, _ClearCloudBackupDeletionJournalStore, _DelayedClearCloudBackupDeletionJournalStore, callBarrier (+49 more)
 
 ### Community 72 - "data_migration_service.dart"
-Cohesion: 0.02
-Nodes (97): ildu_world_state_service.dart, legacy_preferences_native_snapshot.dart, ClozeTopicGroups, countsForLevel, filterItems, groupForTopic, _ordered, partition (+89 more)
+Cohesion: 0.03
+Nodes (79): backend, _backupKey, backupPreferenceKey, capture, _checked, _cleanup, cleanupPending, code (+71 more)
 
-### Community 73 - "grammar_choice_quiz_screen.dart"
-Cohesion: 0.02
-Nodes (103): chosung_quiz_screen.dart, cloze_game_screen.dart, custom_pack_matching_screen.dart, custom_pack_play_screen.dart, custom_pack_quiz_screen.dart, custom_pack_typing_screen.dart, CustomPack get, CustomPackCorpusMatch get (+95 more)
+### Community 73 - "quests_screen.dart"
+Cohesion: 0.01
+Nodes (175): ../../data/quest_catalog.dart, GlobalKey, QuestDefinition, WordExpression, WordNeighbor, WordRelationCluster, build, buildCoachSteps (+167 more)
 
 ### Community 74 - "course_segment_catalog.dart"
 Cohesion: 0.02
 Nodes (113): allowed, _allowedEditionTransition, _allowedReleaseTrackTransition, _allowedSegmentTransition, assessmentAuthorities, assessmentAuthoritySegments, code, _compareSegments (+105 more)
 
-### Community 75 - "listening_topic_shelf.dart"
-Cohesion: 0.02
-Nodes (84): bool featured, resume,, actionHeight, _artFraction, build, choice, complete, copyWidth, _featuredHeight (+76 more)
+### Community 75 - "onboarding_story_practice.dart"
+Cohesion: 0.06
+Nodes (36): _answer, _BojagiReveal, build, character, _composed, composition, _correct, createState (+28 more)
 
 ### Community 76 - "reward_chest_screen.dart"
 Cohesion: 0.02
-Nodes (110): _a, _ambientGlow, angle, _aurora, _auroraPetals, baselineShift, birth, bottom (+102 more)
+Nodes (112): reward_chest_guide.dart, reward_chest_prelude.dart, _a, _ambientGlow, angle, _aurora, _auroraPetals, baselineShift (+104 more)
 
 ### Community 77 - "TestBatch34VocabRows"
-Cohesion: 0.03
-Nodes (20): build, _load_json(), _load_vocab_rows(), _nikl_grades(), Path, The shape audit_batch_live_promotion.py loads without structural errors (Batch…, Brief: 2-3 boss words per pack (live A2 convention: 3 for a 12-word pack, 2 for…, Hand-grep of the scanner blind spots the Batch 32 note lists plus two grade-3… (+12 more)
+Cohesion: 0.02
+Nodes (21): build, _load_json(), _load_vocab_rows(), _nikl_grades(), Path, The shape audit_batch_live_promotion.py loads without structural errors (Batch…, Brief: 2-3 boss words per pack (live A2 convention: 3 for a 12-word pack, 2 for…, Hand-grep of the scanner blind spots the Batch 32 note lists plus two grade-3… (+13 more)
 
 ### Community 78 - "crop_recovery_service.dart"
 Cohesion: 0.08
@@ -2861,21 +2880,21 @@ Nodes (47): Popen, archive_release(), _artifacts(), BuildRequest, _check_receipt
 Cohesion: 0.02
 Nodes (107): 001. qa_4f184bb88d75 ? institutional_public, 002. qa_03b06333c18f ? everyday_neutral, 003. qa_0b1fc90bd880 ? everyday_neutral, 004. qa_129f6ba64d7a ? everyday_neutral, 005. qa_1642ca6678cd ? everyday_neutral, 006. qa_1d0744529f11 ? everyday_neutral, 007. qa_1faeef6e1fcc ? everyday_neutral, 008. qa_1fe3a3c4a839 ? everyday_neutral (+99 more)
 
-### Community 82 - "review_session_screen.dart"
-Cohesion: 0.02
-Nodes (102): action, _actionMaxFraction, build, content, contentAlignment, gap, _overhang, QuestLayout (+94 more)
+### Community 82 - "CustomPainter"
+Cohesion: 0.04
+Nodes (54): _AtelierPracticeGuide, _AtelierWritingGrid, _BackPainter, CustomPainter, FragmentShader?, _SunMoonStagePainter, _StrokePainter, SoriDottedSlotPainter (+46 more)
 
 ### Community 83 - "content_lesson_screen.dart"
 Cohesion: 0.01
-Nodes (370): bool completed,, bool reviewable, mistakes,, class _ContentLessonScreenState extends State, content_learning_catalog.dart, ../content_learning/content_learning_catalog.dart, ../content_learning/content_learning_models.dart, content_learning_day_refresh.dart, content_learning_layout.dart (+362 more)
+Nodes (213): AppLifecycleListener, bool featured, resume,, bool reviewable, mistakes,, class _ContentLessonScreenState extends State, content_learning_catalog.dart, content_learning_service.dart, content_learning_widgets.dart, content_lesson_screen.dart (+205 more)
 
 ### Community 84 - "vocab_packs_screen.dart"
-Cohesion: 0.01
-Nodes (152): art, _badge, _badgeRadius, _brass, _breakLastWord, browseLevel, _byLevel, _cardExamples (+144 more)
+Cohesion: 0.02
+Nodes (107): art, _badge, _badgeRadius, _brass, _breakLastWord, browseLevel, _byLevel, _cardExamples (+99 more)
 
 ### Community 85 - "course_mastery_service.dart"
 Cohesion: 0.02
-Nodes (106): CourseMasterySnapshot get, CourseUnit? get, acceptedEvidence, _accuracy, _advanceIfPassed, applyReconciledSnapshot, _boundedCheckpoints, _boundedCheckpointsFor (+98 more)
+Nodes (123): course_segment_catalog.dart, CourseMasterySnapshot get, CourseUnit? get, hanok_grant_catalog.dart, CanDoSegment, acceptedEvidence, _accuracy, _advanceIfPassed (+115 more)
 
 ### Community 86 - "foundation-2-v35/README.md"
 Cohesion: 0.02
@@ -2885,9 +2904,9 @@ Nodes (96): I · 별도 확인, P · 도움받는 연습, R · 다음 날 먼저
 Cohesion: 0.09
 Nodes (8): ActivationTests, AppCheckTests, BundledR16ManifestTests, DeliveryFixture, ManifestTests, PubspecTests, Path, StagingTests
 
-### Community 88 - "personal_room_furnish_screen.dart"
+### Community 88 - "Set"
 Cohesion: 0.01
-Nodes (218): ../../data/personal_room_catalog.dart, ../../features/content_learning/content_learning_widgets.dart, free_room_layer.dart, backgroundAsset, kPersonalRoomDefinitions, PersonalRoomDefinition, personalRoomFor, slots (+210 more)
+Nodes (223): canonical_companion_art.dart, ../../data/personal_room_catalog.dart, ../../data/sticker_catalog.dart, free_room_layer.dart, ../../l10n/sticker_localizations.dart, backgroundAsset, kPersonalRoomDefinitions, PersonalRoomDefinition (+215 more)
 
 ### Community 89 - "_"
 Cohesion: 0.02
@@ -2899,40 +2918,40 @@ Nodes (105): commonResidential,
   livedIn,, _, a1ConstructionStep, active, activeLoadout, actorId (+97 more)
 
 ### Community 90 - "vocab_pack_result_screen.dart"
-Cohesion: 0.02
-Nodes (105): ContentFeedbackContext? get, CoursePracticeContext? get, LearningAttempt? get, accent, _acknowledgedId, _acknowledgedOwner, actualXpAwarded, bossAccuracy (+97 more)
+Cohesion: 0.01
+Nodes (135): ContentFeedbackContext? get, CoursePracticeContext? get, LearningAttempt? get, LearningJourneyResult get, after, before, body, buildCoachSteps (+127 more)
 
-### Community 91 - "button.dart"
-Cohesion: 0.02
-Nodes (108): ButtonStyle?, CircularProgressIndicator, Decoration idle,, double get, actions, adaptTitleAtNormalScale, appearance, automaticallyImplyLeading (+100 more)
+### Community 91 - "intro_motion.dart"
+Cohesion: 0.05
+Nodes (39): Decoration idle,, active, build, child, _controller, createState, didChangeAppLifecycleState, didChangeDependencies (+31 more)
 
 ### Community 92 - "first_link_backfill_journal.dart"
-Cohesion: 0.03
-Nodes (69): first_link_backfill_journal.dart, activate, backfill, base64UrlEncode, begin, _blockedOrStale, bytes, createSecureFirstDurableLinkBackfillToken (+61 more)
+Cohesion: 0.05
+Nodes (40): bookshelfPending, clearIfCurrent, _controlCharacterPattern, createIfAbsent, currentVersion, FirstDurableLinkBackfillJournal, FirstDurableLinkBackfillJournalStore, fromJson (+32 more)
 
 ### Community 93 - "kkeunmari_engine.dart"
-Cohesion: 0.03
-Nodes (59): _currentByStorageKey, currentSurface, storageKey, _storageKeyByCurrent, VocabHeadwordAliases, call, current, currentFor (+51 more)
+Cohesion: 0.02
+Nodes (94): age_gate_service.dart, _availableCandidates, _cached, _cumulativePool, dictionary, english, findExact, first (+86 more)
 
 ### Community 94 - "lib/main.dart"
-Cohesion: 0.02
-Nodes (118): config/ux_preview_feature.dart, features/content_learning/content_learning_hub.dart, features/dancheong/dancheong_visitor_entry.dart, features/guide/guide_runtime.dart, child, _contentFeedbackActivationBlocked, _contentFeedbackDeletionActive, _contentFeedbackLifecycle (+110 more)
+Cohesion: 0.01
+Nodes (148): ../app_shell.dart, config/ux_preview_feature.dart, features/content_learning/content_learning_hub.dart, features/dancheong/dancheong_visitor_entry.dart, features/guide/guide_runtime.dart, ../features/onboarding_v2/first_run_coordinator.dart, ../features/spielprofil/spielprofil_draft.dart, child (+140 more)
 
 ### Community 95 - "word_web_ui_test.dart"
 Cohesion: 0.02
-Nodes (126): NuancenLinkedPanel, NuancenScopeChoice, package:ko_lernen_app/models/word_relation.dart, package:ko_lernen_app/screens/word_web_quiz_screen.dart, package:ko_lernen_app/screens/word_web_screen.dart, package:ko_lernen_app/screens/word_web_study_screen.dart, package:ko_lernen_app/services/word_relation_service.dart, package:ko_lernen_app/widgets/sori/nuancen_c.dart (+118 more)
+Nodes (126): NuancenScopeChoice, ListView, package:ko_lernen_app/models/word_relation.dart, package:ko_lernen_app/screens/word_web_quiz_screen.dart, package:ko_lernen_app/screens/word_web_screen.dart, package:ko_lernen_app/screens/word_web_study_screen.dart, package:ko_lernen_app/services/word_relation_service.dart, package:ko_lernen_app/widgets/sori/nuancen_c.dart (+118 more)
 
-### Community 96 - "test/profile_screen_test.dart"
-Cohesion: 0.01
-Nodes (138): ArgumentError, Column, IconButton, ContentFeedbackDraft, ContentFeedbackSubmitResult, ContentFeedbackCard, _ContentFeedbackCardState, ListView (+130 more)
+### Community 96 - "circular_feedback_widget_test.dart"
+Cohesion: 0.02
+Nodes (125): Column, Finder, ContentFeedbackDraft, ContentFeedbackSubmitResult, ContentFeedbackCard, math.Random, package:ko_lernen_app/config/tester_feedback_feature.dart, package:ko_lernen_app/data/hangul_strokes.dart (+117 more)
 
-### Community 97 - "CefrLexicon"
-Cohesion: 0.09
-Nodes (25): CefrLexicon, _is_latin_or_digit_token(), _LexiconRow, _numeral_grade(), R7 item 7: classify a numeral token, or return None (not a numeral -- callers…, high' for kiiq/derived/alias, 'low' for basic2023, else None (R3 item 2),…, Word/phrase/sentence CEFR-grade judge (plan §3.C, §4.1; R3-revised — see module…, T2.5: exact-string match against ``level_exceptions.csv`` (headword exactly as… (+17 more)
+### Community 97 - "learning_data_export_service.dart"
+Cohesion: 0.06
+Nodes (30): ../features/content_learning/content_learning_state.dart, ContentShareService, ShareOutcome, shareStory, buildPackage, bytes, data, _decodeMap (+22 more)
 
 ### Community 98 - "_"
-Cohesion: 0.02
-Nodes (97): FlutterSecureStorage, _, AccountDeletionStatusReceipt, AccountDeletionStatusReceiptFailure, AccountDeletionStatusReceiptFailureCode, AccountDeletionStatusReceiptGenerator, AccountDeletionStatusReceiptSecureStorage, bindOperation (+89 more)
+Cohesion: 0.03
+Nodes (66): _, AccountDeletionStatusReceipt, AccountDeletionStatusReceiptFailure, AccountDeletionStatusReceiptFailureCode, AccountDeletionStatusReceiptGenerator, AccountDeletionStatusReceiptSecureStorage, bindOperation, byteLength (+58 more)
 
 ### Community 99 - "_"
 Cohesion: 0.02
@@ -2943,43 +2962,42 @@ Cohesion: 0.02
 Nodes (97): cloze_loader.dart, addMapped, assessmentGroups, assetPath, _buildLinks, byContent, _cache, clozeTopicUnitMap (+89 more)
 
 ### Community 101 - "responsive.dart"
-Cohesion: 0.02
-Nodes (93): AlignmentGeometry, BoxConstraints?, Clip, Color? barrierColor,
-  bool, double? maxWidth,
-  EdgeInsets, actions, actionsPadding, alignment (+85 more)
+Cohesion: 0.04
+Nodes (48): double? maxWidth,
+  EdgeInsets, alignment, base, baseStyle, budget, build, child, children (+40 more)
 
 ### Community 102 - "auth_service_test.dart"
 Cohesion: 0.02
-Nodes (95): AuthProviderState get, AccountOperationFailure, AccountDeletionRecoveryException, _completedCheckpoint, main, sourceProviders, acknowledgeAccountDeletionStatusReceipt, ackPrecededIdentityRecovery (+87 more)
+Nodes (90): AuthProviderState get, acknowledgeAccountDeletionStatusReceipt, ackPrecededIdentityRecovery, ackSawDurableCompletedJournal, appleAuthorizationCode, appleFailures, appleOperationIds, appleReauthFailure (+82 more)
 
 ### Community 103 - "gye_screen.dart"
 Cohesion: 0.01
-Nodes (258): celebration.dart, ../../data/dure_title.dart, display_sized_file_image.dart, dure_weekly_heading.dart, ../l10n/gye_error_text.dart, DureTitle, dureTitleFor, joined (+250 more)
+Nodes (432): cultural_help.dart, ../../data/dure_title.dart, dure_weekly_heading.dart, ../../features/content_learning/content_learning_widgets.dart, Future, gye_tab_screen.dart, ../l10n/gye_error_text.dart, DureTitle (+424 more)
 
 ### Community 104 - "learning_path_screen.dart"
 Cohesion: 0.02
-Nodes (95): _applyPreview, artworkHeight, body, buildCoachSteps, cleared, _clearedTotal, coachId, coachReady (+87 more)
+Nodes (99): _applyPreview, artworkHeight, body, buildCoachSteps, cleared, _clearedTotal, coachId, coachReady (+91 more)
 
-### Community 105 - "vocab_pack_screen.dart"
-Cohesion: 0.02
-Nodes (127): CourseMissionStep, _abandonTracker, _advanceLearn, _advanceQuiz, _advanceTimer, advanceTimerFactory, _assessmentOrderRng, _assessmentOrdersPrepared (+119 more)
+### Community 105 - "course_mission_screen.dart"
+Cohesion: 0.03
+Nodes (62): empty_state.dart, CourseMissionBrief, CourseMissionBriefStep, build, _buildBriefFrame, _catalog, courseUnitId, createState (+54 more)
 
-### Community 106 - "approved_word_chain_view.dart"
+### Community 106 - "button.dart"
 Cohesion: 0.01
-Nodes (174): approved_game_material.dart, approved_game_metrics.dart, bool enabled,, bool userTurn, checkingDictionary, urgent,, cta_image_catalog.dart, intro_tokens.dart, Key? lastWordKey, timerKey,, ApprovedMatchingTile (+166 more)
+Nodes (159): ButtonStyle?, CircularProgressIndicator, double get, _HanokMapHeaderDelegate, actions, adaptTitleAtNormalScale, appearance, automaticallyImplyLeading (+151 more)
 
-### Community 107 - "reward_chest_prelude.dart"
+### Community 107 - "image_navigation_bar.dart"
 Cohesion: 0.08
-Nodes (25): _alpha, chestWidth, _colors, _ellipse, floor, _gold, _groundLight, _lavender (+17 more)
+Nodes (27): artSize, asset, assets, barHeight, build, createState, didChangeAppLifecycleState, dispose (+19 more)
 
-### Community 108 - "standalone_games_uiux_test.dart"
+### Community 108 - "support/sori_speech_stubs.dart"
 Cohesion: 0.01
-Nodes (395): ClozeItem? injected,
-  Locale, InkWell, SilbenCrossingWedges, SilbenKreuzScreen, AppError, SoriChip, ClozePromptCard, SoriCloseAction (+387 more)
+Nodes (398): ClozeItem? injected,
+  Locale, InkWell, SilbenKreuzScreen, AppError, ClozePromptCard, SoriEmptyState, GameOutcome, SoriStudyFrame (+390 more)
 
 ### Community 109 - "onboarding_v2_presentation.dart"
-Cohesion: 0.01
-Nodes (165): @immutable, GuideDestinationOpenResult, arcId, arcs, CultureStoryArc, CultureStoryArcCatalog, CultureStoryArcStep, CultureStoryLocalizedText (+157 more)
+Cohesion: 0.02
+Nodes (93): assetReviewNote, authorLabel, back, body, brandKorean, brandLatin, canDo, canDoLabel (+85 more)
 
 ### Community 110 - "analytics_service.dart"
 Cohesion: 0.02
@@ -2987,19 +3005,19 @@ Nodes (96): _accuracyBand, Analytics, AnalyticsController, AnalyticsEventClient,
 
 ### Community 111 - "handle"
 Cohesion: 0.03
-Nodes (21): handle(), main(), probe(), (전체 길이, 앞 묵음, 뒤 묵음) 초. 실패하면 None., 프레임 경계에서 무손실 절단. 성공하면 True., trim(), CRLF(윈도우 autocrlf 워킹카피)와 LF(Linux CI 체크아웃) 원본이 같은 내용이면 sourceSha256/전체 매니페스트가…, 고정 콘텐츠가 수집에 빠지면 런타임에 OS 폴백(옛 음성)으로 샌다. 2026-08-12: satz 목표문장 55/191 이 수집에 없어… (+13 more)
+Nodes (18): handle(), main(), probe(), (전체 길이, 앞 묵음, 뒤 묵음) 초. 실패하면 None., 프레임 경계에서 무손실 절단. 성공하면 True., trim(), CRLF(윈도우 autocrlf 워킹카피)와 LF(Linux CI 체크아웃) 원본이 같은 내용이면 sourceSha256/전체 매니페스트가…, 고정 콘텐츠가 수집에 빠지면 런타임에 OS 폴백(옛 음성)으로 샌다. 2026-08-12: satz 목표문장 55/191 이 수집에 없어… (+10 more)
 
-### Community 112 - "cloze_game_screen.dart"
-Cohesion: 0.02
-Nodes (105): class _ClozeGameScreenState extends State, class _DailyChallengeScreenState extends State, ../data/cloze_topic_groups.dart, generated/app_localizations.dart, ../l10n/cloze_topic_group_localizations.dart, ClozeTopicGroupId, ClozeTopicGroupLocalizations, localizedDescription (+97 more)
+### Community 112 - "content_learning_models.dart"
+Cohesion: 0.03
+Nodes (61): bool completed,, content_learning_day_refresh.dart, content_learning_layout.dart, DateTime? lastUpdatedAt,, answers, completedAt, completedCount, completedIds (+53 more)
 
-### Community 113 - "satz_bauen_quest.dart"
-Cohesion: 0.01
-Nodes (242): content_feedback_card.dart, ../../data/milestone.dart, ContentFeedbackContext, _addBatchim, allowDontKnow, _audioKo, BatchimDropQuest, _BatchimDropQuestState (+234 more)
+### Community 113 - "hoerverstehen_quest.dart"
+Cohesion: 0.03
+Nodes (80): allowDontKnow, audioEnabled, _audioKo, build, _check, correctFeedback, _correctIndex, createState (+72 more)
 
 ### Community 114 - "Ledger"
 Cohesion: 0.05
-Nodes (26): Ledger, LedgerEntry, LedgerError, load_ledger(), Any, Path, ValueError, In-memory view of ``relevel_ledger.json`` plus the operations… (+18 more)
+Nodes (26): _ledger_record(), `kind`/`entry_id` 에 대한 ledger 항목을 추가(첫 이동)하거나 교체(재 이동)한다. `from_level` 은 항상 id…, Ledger, LedgerEntry, LedgerError, load_ledger(), Any, Path (+18 more)
 
 ### Community 115 - "ildu_construction_plan.dart"
 Cohesion: 0.02
@@ -3010,7 +3028,7 @@ Nodes (91): floorNumaru,
 
 ### Community 116 - "guide_runtime.dart"
 Cohesion: 0.02
-Nodes (86): guide_hub_screen.dart, guide_scenario_category_stock.dart, guide_topic_detail_screen.dart, _actionLabel, actionSpecs, _availabilityLabel, build, _cardActionInFlight (+78 more)
+Nodes (90): guide_hub_screen.dart, guide_scenario_category_stock.dart, guide_topic_detail_screen.dart, _actionLabel, actionSpecs, _availabilityLabel, build, _cardActionInFlight (+82 more)
 
 ### Community 117 - "hangul_start_screen.dart"
 Cohesion: 0.02
@@ -3024,21 +3042,21 @@ Nodes (90): Directory get, _, _allowedExtension, _basename, BookImageService, _c
 Cohesion: 0.02
 Nodes (90): IlDuWorldEra get, _, a, allowedYards, anchorWidth, anchorX, anchorY, asset (+82 more)
 
-### Community 120 - "vocab_pack_finish_coordinator.dart"
+### Community 120 - "course_progress_service.dart"
 Cohesion: 0.02
-Nodes (87): bool configured, initialized,, course_activity_reporter.dart, Expando, _, _backupCourseEvidence, clamp, conceptId, contentId (+79 more)
+Nodes (110): account/reconciliation_errors.dart, course_mastery_service.dart, curriculum_catalog.dart, CurriculumText, _, _backupCourseEvidence, clamp, conceptId (+102 more)
 
 ### Community 121 - "TestBatch32VocabRows"
 Cohesion: 0.03
-Nodes (18): _load_json(), _load_vocab_rows(), Path, This batch documents ZERO outside-grade helper words (see…, A2 반말 (bare -어/-았어/-을래 endings without 요) is only permitted between 수진<->크리스티안,…, R8 round 2 (Fable review of commit 5a0b5353, 2026-09-16): the first speaker-row…, The authoritative check: 'scan_grammar_level --level A2 must return 0 on your…, D6 per-batch reuse cap (Fable R8 round 2 review of commit 5a0b5353,… (+10 more)
+Nodes (16): _load_json(), _load_vocab_rows(), Path, This batch documents ZERO outside-grade helper words (see…, A2 반말 (bare -어/-았어/-을래 endings without 요) is only permitted between 수진<->크리스티안,…, R8 round 2 (Fable review of commit 5a0b5353, 2026-09-16): the first speaker-row…, D6 per-batch reuse cap (Fable R8 round 2 review of commit 5a0b5353,…, Every headword NOT in OPEN_FRAME_TIER_B_HEADWORDS is a Tier-A noun-particle-… (+8 more)
 
 ### Community 122 - "TestBatch33VocabRows"
-Cohesion: 0.03
-Nodes (18): _load_json(), _load_vocab_rows(), _nikl_grades(), Path, The shape audit_batch_live_promotion.py loads without structural errors (Batch…, Brief: 2-3 boss words per pack (live A2 convention: 3 for a 12-word pack, 2 for…, Hand-grep of the scanner blind spots the Batch 32 note lists plus two grade-3…, Batch 28-32 rule: a persona counts for a row only as (a) the unambiguous… (+10 more)
+Cohesion: 0.02
+Nodes (23): _load_json(), _load_vocab_rows(), _nikl_grades(), Path, The shape audit_batch_live_promotion.py loads without structural errors (Batch…, Brief: 2-3 boss words per pack (live A2 convention: 3 for a 12-word pack, 2 for…, Hand-grep of the scanner blind spots the Batch 32 note lists plus two grade-3…, Batch 28-32 rule: a persona counts for a row only as (a) the unambiguous… (+15 more)
 
 ### Community 123 - "character_clip.dart"
 Cohesion: 0.02
-Nodes (88): applyMultiplyFilter, asset, _audio, _base, blendColor, build, _canonicalStill, CharacterClipFailureReason (+80 more)
+Nodes (87): applyMultiplyFilter, asset, _audio, _base, blendColor, build, _canonicalStill, CharacterClipFailureReason (+79 more)
 
 ### Community 124 - "intro_tokens.dart"
 Cohesion: 0.02
@@ -3048,9 +3066,9 @@ Nodes (86): action, actionGap, adaptivePortrait, adaptiveSheet, backAction, back
 Cohesion: 0.05
 Nodes (113): applyAttemptResult(), BLOCKED_REASON_CODES, CANCELLABLE_REPLACEMENT_PHASES, cancelReplacementOperation(), claimDeletionProof(), classifyRetry(), createOrReuseOperation(), initialOperation() (+105 more)
 
-### Community 126 - "_"
-Cohesion: 0.02
-Nodes (105): bookshelf_service.dart, custom_pack_corpus_resolver.dart, custom_pack_service.dart, ../data/vocab_headword_aliases.dart, kkeunmari_engine.dart, Vocab, _, chosung (+97 more)
+### Community 126 - "@immutable"
+Cohesion: 0.03
+Nodes (84): @immutable, GuideDestinationOpenResult, activityIds, availability, available, descriptorVersion, displayUnit, estateId (+76 more)
 
 ### Community 127 - "c_calligraphy_ink.dart"
 Cohesion: 0.02
@@ -3058,19 +3076,19 @@ Nodes (85): add, angle, animateRegrip, bend, _bendVelocity, bleed, bleedMs, born
 
 ### Community 128 - "swipe_card.dart"
 Cohesion: 0.02
-Nodes (130): bool enter,, _arrival, baseColor, _box, build, _canAnimate, child, _consumePulse (+122 more)
+Nodes (84): alignment, _anyWired, asset, _axis, _AxisDriver, badge, _blockedHintDistance, _blockedHintFired (+76 more)
 
-### Community 129 - "custom_pack_quiz_screen.dart"
-Cohesion: 0.02
-Nodes (100): AppLifecycleListener, class _CustomPackQuizScreenState extends State, content_learning_service.dart, _dayLifecycle, _dayTimer, _displayedDate, dispose, initState (+92 more)
+### Community 129 - "_"
+Cohesion: 0.04
+Nodes (57): account_failure_reason.dart, _, _authGate, _canProveJournalAbsent, _clearCompletedJournal, clearIfCurrent, _clearSameUidFirstLinkReceipt, CloudBackupDeletionAuthGate (+49 more)
 
 ### Community 130 - "cloud_sync.dart"
 Cohesion: 0.01
-Nodes (176): account/account_failure_diagnostics.dart, account/account_reconciliation_field_policy.dart, account/cloud_restore_result.dart, account/cloud_write_session.dart, auth_service.dart, cloud_sync.dart, cloud_sync_service.dart, ../data/pack_progress_aliases.dart (+168 more)
+Nodes (151): account/account_failure_diagnostics.dart, account/account_reconciliation_field_policy.dart, account/cloud_restore_result.dart, auth_service.dart, cloud_sync.dart, cloud_sync_service.dart, course_progress_service.dart, ../features/content_learning/content_learning_catalog.dart (+143 more)
 
 ### Community 131 - "approved_game_material.dart"
-Cohesion: 0.02
-Nodes (94): bool korean,, bool selected, matched,, BoxShadow?, _materials, _sourceCrops, double faceHeight,, double size,, FontWeight (+86 more)
+Cohesion: 0.01
+Nodes (175): approved_game_material.dart, approved_game_metrics.dart, bool enabled,, bool korean,, bool selected, matched,, bool userTurn, checkingDictionary, urgent,, BoxShadow?, _materials (+167 more)
 
 ### Community 132 - "Curriculum final verification - 100 current manuscripts PASS"
 Cohesion: 0.02
@@ -3082,11 +3100,11 @@ Nodes (82): A1.1-02 — PASS, A1.1-03 — PASS, A1.1-05 — PASS, A1.1-06 — PA
 
 ### Community 134 - "generate_tts.py"
 Cohesion: 0.05
-Nodes (75): NamedTuple, _auth(), auto_voice(), build_first_line_manifest(), build_storage_verification_receipt(), build_upload_command(), _bundled_first_line(), cache_relative_path() (+67 more)
+Nodes (80): main(), payload(), Build hash-only allowlists from the checked-in approved runtime corpus. No…, NamedTuple, _auth(), auto_voice(), build_first_line_manifest(), build_storage_verification_receipt() (+72 more)
 
 ### Community 135 - "speakable.dart"
-Cohesion: 0.03
-Nodes (80): CatalogHistoryLease, _historyGeneration, isCurrent, _local, resetForTesting, session, _testGeneration, _ (+72 more)
+Cohesion: 0.02
+Nodes (112): ../../features/study_library/study_library.dart, _, assertCurrent, capture, _changes, _epoch, invalidate, isCurrent (+104 more)
 
 ### Community 136 - "FixtureTest"
 Cohesion: 0.06
@@ -3098,19 +3116,19 @@ Nodes (4): None of the batch's headwords collide with a *different* word already
 
 ### Community 138 - "TestBatch31VocabRows"
 Cohesion: 0.03
-Nodes (17): _load_json(), _load_vocab_rows(), Path, Batch 31 was Jin-approved (7/64 sample, 2026-09-16, owner chat 'Batch 30·31 표본…, R.FORBIDDEN_GRAMMAR_PATTERNS only catches the specific grade>=3 short-fragment…, docs/CONTENT_LEVEL_BIBLE.md §B.2 ⑤: '2급 밖 단어 <=1' -- unlike A1's 0-tolerance…, The authoritative check the task brief asked for: 'scan_grammar_level --level…, D6 per-batch reuse cap (C3-T5b, 2026-09-16): cloze_distractor_rules.… (+9 more)
+Nodes (15): _load_json(), _load_vocab_rows(), Path, Batch 31 was Jin-approved (7/64 sample, 2026-09-16, owner chat 'Batch 30·31 표본…, R.FORBIDDEN_GRAMMAR_PATTERNS only catches the specific grade>=3 short-fragment…, docs/CONTENT_LEVEL_BIBLE.md §B.2 ⑤: '2급 밖 단어 <=1' -- unlike A1's 0-tolerance…, D6 per-batch reuse cap (C3-T5b, 2026-09-16): cloze_distractor_rules.…, Every headword NOT in the Tier-B or N+하다 buckets above is a Tier-A noun-… (+7 more)
 
 ### Community 139 - "audit_content_levels.py"
 Cohesion: 0.06
 Nodes (80): apply_pack_overrides(), AuditResult, build_matrix(), build_summary(), _can_do_ids_by_kind(), _capped_grade(), _classify(), _classify_with_confidence() (+72 more)
 
-### Community 140 - "편집 읽기 기록"
-Cohesion: 0.02
-Nodes (75): 결과물, 일두고택 시즌1 — 원고 집필 전용 작업, 책임과 검토, 출처와 경계, An dich, wenn du die Worte in diesem Haus liest, To you, reading the words left in this house, 이 집에 남은 말을 읽는 당신에게, 일두고택 시즌1 — 입문부터 C2.2까지 (+67 more)
+### Community 140 - "ildu-season1-manuscripts-20261105/README.md"
+Cohesion: 0.03
+Nodes (67): 결과물, 일두고택 시즌1 — 원고 집필 전용 작업, 책임과 검토, 출처와 경계, An dich, wenn du die Worte in diesem Haus liest, To you, reading the words left in this house, 이 집에 남은 말을 읽는 당신에게, 일두고택 시즌1 — 입문부터 C2.2까지 (+59 more)
 
 ### Community 141 - "REVIEW_MATRIX.md"
-Cohesion: 0.02
-Nodes (72): A1.1-04 · 필요한 것을 부탁하기, 단어 / Vocabulary / Wortschatz, 빈 컵을 보고 / Looking at an empty cup / Ein leerer Becher, 선택·새 확인·전이 / Choices, check, transfer / Auswahl, Aufgabe, Anwendung, 세 장면으로 배우기 / Three separate scenes / Drei getrennte Szenen, 집필자 메모, 현대 듣기 — 쉬는 자리 / Listening: a break / Hören: eine Pause, A2.2-02 · 하다가 생긴 일 (+64 more)
+Cohesion: 0.03
+Nodes (61): B2.2-06 — 합의를 기록으로 남기기, 다음과 집필자 메모, 듣기 — 합의안을 다시 읽기, 목표와 이야기 / Aim and story / Ziel und Geschichte, 스몰토크·독립 확인·전이, 시범·지원 / Model and practice / Modell und Übung, 현대 자료 / Modern materials / Moderne Materialien, C2.2-02 · 같은 사건, 다른 시점 (+53 more)
 
 ### Community 142 - "guide_contract.dart"
 Cohesion: 0.03
@@ -3127,24 +3145,25 @@ Cohesion: 0.03
 Nodes (71): browseLevel, canonicalPlacementLevel, canRecordOnboardingCompleted, canRecordOnboardingStarted, commit, commitFromCompanion, commitFromCompanionMinimal, _commitGateway (+63 more)
 
 ### Community 144 - "book_page.dart"
-Cohesion: 0.03
-Nodes (79): alternativeHeadword, ambiguous, analysisLanguage, blockingWarnings, _bookLanguage, capturedAtIso, confidence, copyWith (+71 more)
-
-### Community 145 - "account_progress_recovery_flow_test.dart"
 Cohesion: 0.02
-Nodes (91): account_reconciliation.dart, account_reconciliation_field_policy.dart, class ResolutionOperations, dialog.dart, acceptsComponents, acceptsLocalFields, AccountSwitchCommitEvidenceReader, AccountSwitchResolutionCandidateBuilder (+83 more)
+Nodes (81): alternativeHeadword, ambiguous, analysisLanguage, audioVoice, blockingWarnings, _bookLanguage, capturedAtIso, confidence (+73 more)
+
+### Community 145 - "grammar_smalltalk_evidence_recovery_test.dart"
+Cohesion: 0.02
+Nodes (123): GrammarCheckpointRecorder? checkpointRecorder,
+  bool, SoriChip, SoriIllustratedCard, package:ko_lernen_app/models/smalltalk.dart, package:ko_lernen_app/screens/listening_screen.dart, package:ko_lernen_app/screens/listening_shelf_screen.dart, package:ko_lernen_app/screens/smalltalk_screen.dart, package:ko_lernen_app/services/personalized_lesson_service.dart (+115 more)
 
 ### Community 146 - "privacy_consent_service.dart"
 Cohesion: 0.02
-Nodes (87): _accountBlocked, active, _activePersistsChoice, admitted, _ageEligible, _analytics, analyticsAdmitted, analyticsClient (+79 more)
+Nodes (88): _accountBlocked, active, _activePersistsChoice, admitted, _ageEligible, _analytics, analyticsAdmitted, analyticsClient (+80 more)
 
 ### Community 147 - "onboarding_v2_journey_screen.dart"
 Cohesion: 0.04
 Nodes (54): ../features/onboarding_v2/onboarding_journey_state.dart, FirstRunCoordinator get, _applyState, build, _busy, _commitAndOpenProfile, _companionForId, _companionId (+46 more)
 
 ### Community 148 - "validate_batch_01.py"
-Cohesion: 0.11
-Nodes (62): _add_new_mapping(), ArtifactContract, ArtifactPayload, ArtifactSpec, BatchValidationError, BatchValidationResult, _copy_json(), _course_catalog() (+54 more)
+Cohesion: 0.12
+Nodes (59): _add_new_mapping(), ArtifactContract, ArtifactPayload, ArtifactSpec, BatchValidationResult, _copy_json(), _course_catalog(), _curriculum_mapping_groups() (+51 more)
 
 ### Community 149 - "TestBatch25VocabRows"
 Cohesion: 0.03
@@ -3155,20 +3174,20 @@ Cohesion: 0.03
 Nodes (76): account_deletion_status_receipt.dart, AccountOperationBlockedReason, AccountOperationClient, AccountOperationFailureCode, AccountOperationGateway, AccountOperationKind, AccountOperationPhase, AccountOperationRetryDelay (+68 more)
 
 ### Community 151 - "ildu-season1-manuscripts-20261105/INDEX.md"
-Cohesion: 0.02
-Nodes (75): 단원별 원고, B1.1-05 · 부담을 덜어 주는 도움, 다음 장면 / Next scene / Nächste Szene, 도움 단어 / Words for helping / Wörter zum Helfen, 목표 / Aim / Ziel, 새 확인과 생활 전이 / Fresh check and transfer / Neue Aufgabe und Alltag, 스몰토크 / Small talk / Kurzes Gespräch, 시작 장면 / Opening / Anfang (+67 more)
+Cohesion: 0.03
+Nodes (62): 단원별 원고, C2.1-05 — 관계와 인용의 여러 층, 기능별 시범 / Function models / Funktionsbeispiele, 다음과 메모, 듣기 — 누구의 부탁인가요?, 목표·이야기 / Aim and story / Ziel und Geschichte, 스몰토크·독립 확인·전이, 자료·어휘 / Materials and vocabulary / Materialien und Wortschatz (+54 more)
 
-### Community 152 - "loc"
-Cohesion: 0.05
-Nodes (86): kp01(), kp02(), kp03(), kp04(), Additional authored A1 genres, kept separate from publication review., kp02(), kp03(), kp04() (+78 more)
+### Community 152 - "phase_task_authoring.py"
+Cohesion: 0.07
+Nodes (28): production(), Authored A1 sentence production; no publication approvals are written here., A2 bounded production from explicit facts; publication requires review., kp10(), KP10 authored event sequences; generation does not approve publication., kp15(), KP15 causal claims and evaluation. Source generation does not approve it., kp18() (+20 more)
 
-### Community 153 - "kkeunmari_screen.dart"
-Cohesion: 0.02
-Nodes (119): class _KkeunmariScreenState extends State, SilbenPuzzle, _abandonTracker, _acceptsInput, _acceptUserWord, _armPendingTurnAction, build, buildCoachSteps (+111 more)
+### Community 153 - "quest_flow.dart"
+Cohesion: 0.01
+Nodes (216): course_activity_unit_shelf.dart, course_cloze_game_button.dart, course_game_activity.dart, course_reading_cards.dart, course_reference_activity.dart, course_study_exercise.dart, course_unit_words.dart, course_word_puzzles.dart (+208 more)
 
 ### Community 154 - "cloze_distractor_rules.py"
-Cohesion: 0.04
-Nodes (66): choose_for_item(), main(), Returns (distractors, tier_label, tier_a_words)., audit_item(), main(), judge(), main(), Plain-language ✗ judgement note for the substituted sentence -- Tier A: same… (+58 more)
+Cohesion: 0.03
+Nodes (73): Random, _FixedRandom, main(), pick_waiver_distractors(), choose_for_item(), main(), Returns (distractors, tier_label, tier_a_words)., audit_item() (+65 more)
 
 ### Community 155 - "scenario.dart"
 Cohesion: 0.03
@@ -3179,16 +3198,16 @@ Cohesion: 0.04
 Nodes (20): _is_noun_like(), _load_json(), _load_vocab_rows(), Path, Batch 28 was Jin-approved and promoted 2026-09-16 (C3-T3, after Batch 26/27):…, Require frozen reviewed copy or an exact recorded copy revision., 진짜' must never appear -- A1 emphasis is always '정말' (carried over from Batch…, Cross-checked against the packet's own 화자 table via the manifest's… (+12 more)
 
 ### Community 157 - "content_feed.dart"
-Cohesion: 0.02
-Nodes (107): deck_action_bar.dart, deck_coach.dart, _HanokMapHeaderDelegate, background, body, build, _buildExpanded, collapsedTitle (+99 more)
+Cohesion: 0.03
+Nodes (74): deck_action_bar.dart, deck_coach.dart, actionBuilder, bookmarked, bookmarkKey, bookmarkLabel, bookmarkUnitId, build (+66 more)
 
 ### Community 158 - "_"
 Cohesion: 0.06
 Nodes (38): ProductionStudyLibraryBookmarkReader, _, add, _bookmarkReader, _bookshelfReader, build, _comparePresentation, _customPackReader (+30 more)
 
 ### Community 159 - "ildu_world_screen_test.dart"
-Cohesion: 0.04
-Nodes (50): GestureDetector, InteractiveViewer, IlDuWorldManifest, package:ko_lernen_app/models/ildu_world_manifest.dart, package:ko_lernen_app/services/ildu_anchor_placement_service.dart, package:ko_lernen_app/services/ildu_decoration_placement_service.dart, Slider, main (+42 more)
+Cohesion: 0.05
+Nodes (39): InteractiveViewer, package:ko_lernen_app/services/ildu_anchor_placement_service.dart, package:ko_lernen_app/services/ildu_decoration_placement_service.dart, Slider, _activeSaves, anchors, box, boxes (+31 more)
 
 ### Community 160 - "_"
 Cohesion: 0.04
@@ -3198,9 +3217,9 @@ Nodes (52): _, additionalExample, _additionalSentence, answer, _areComparableGra
 Cohesion: 0.03
 Nodes (18): _ending_group(), _has_ssangsiot_batchim(), _load_json(), _load_vocab_rows(), Path, Classify a conjugated 용언 form into a coarse ending/tense group, by EXCLUSION…, Batch 29 was Jin-approved (10.9% sample, 2026-09-16, owner chat 'Batch 29 표본…, Every one of the batch's 64 headwords must appear in the live korean_vocab.csv… (+10 more)
 
-### Community 162 - "net_timeout_guard_test.dart"
-Cohesion: 0.03
-Nodes (71): ArgumentList, AstNode, NamedExpression, package:analyzer/dart/analysis/utilities.dart, package:analyzer/dart/ast/ast.dart, package:analyzer/dart/ast/visitor.dart, RecursiveAstVisitor, _add (+63 more)
+### Community 162 - "icon_button_tooltip_guard_test.dart"
+Cohesion: 0.05
+Nodes (36): ArgumentList, AstNode, NamedExpression, package:analyzer/dart/analysis/utilities.dart, package:analyzer/dart/ast/ast.dart, package:analyzer/dart/ast/visitor.dart, RecursiveAstVisitor, _add (+28 more)
 
 ### Community 163 - "_"
 Cohesion: 0.03
@@ -3227,16 +3246,16 @@ Cohesion: 0.03
 Nodes (72): can_do_segment.dart, _, accuracy, assessmentAttemptId, assessmentItemId, authorityFingerprint, canDoSegmentId, conceptId (+64 more)
 
 ### Community 169 - "book_analysis_security_test.dart"
-Cohesion: 0.06
-Nodes (34): BaseRequest?, fixtures/book_ocr/gloss_resolver_fixtures.dart, http.BaseClient, read, TtsPublicWebAudio, package:http/http.dart, package:ko_lernen_app/services/book_analysis_service.dart, package:ko_lernen_app/services/kkeunmari_dictionary_service.dart (+26 more)
+Cohesion: 0.07
+Nodes (30): BaseRequest?, fixtures/book_ocr/gloss_resolver_fixtures.dart, http.BaseClient, package:http/http.dart, package:ko_lernen_app/services/book_analysis_service.dart, _RecordingClient, body, _FailIfCalledClient (+22 more)
 
 ### Community 170 - "Global Localization QA Review Packet ? health_body conversational registers"
 Cohesion: 0.03
 Nodes (71): 01. qa_26986e255485 ? GLQ-014 ? everyday_casual, 02. qa_2a5d5fa5c281 ? GLQ-014 ? everyday_casual, 03. qa_6fa53c4b52e4 ? GLQ-014 ? everyday_casual, 04. qa_7ae891782316 ? GLQ-014 ? everyday_casual, 05. qa_86cc18b42254 ? GLQ-014 ? everyday_casual, 06. qa_89c71a2732a5 ? GLQ-014 ? everyday_casual, 07. qa_9edd75e0d795 ? GLQ-014 ? everyday_casual, 08. qa_a4a19de26163 ? GLQ-014 ? everyday_casual (+63 more)
 
-### Community 171 - "content_learning_service.dart"
-Cohesion: 0.04
-Nodes (45): content_learning_models.dart, content_learning_state.dart, _cache, ContentLearningCatalog, load, reset, validate, activeDaily (+37 more)
+### Community 171 - "../../models/learner_level.dart"
+Cohesion: 0.03
+Nodes (63): content_learning_models.dart, content_learning_state.dart, _cache, ContentLearningCatalog, load, reset, validate, activeDaily (+55 more)
 
 ### Community 172 - "문항·도움·오답·회상"
 Cohesion: 0.07
@@ -3247,34 +3266,32 @@ Cohesion: 0.03
 Nodes (71): A1.1-02 - PASS, A1.1-03 - PASS, A1.1-05 - PASS, A1.1-06 - PASS, A1.2-01 - PASS, A1.2-02 - PASS, A1.2-03 - PASS, A1.2-04 - PASS (+63 more)
 
 ### Community 174 - "gye_dedication_runtime.js"
-Cohesion: 0.12
-Nodes (38): activeMembership(), activeRevision(), appendReceipt(), BoundaryFailure, createGyeDedicationRuntime(), execute(), setGyeDecorationDedication(), currentDedicationKind() (+30 more)
+Cohesion: 0.05
+Nodes (52): activeMembership(), activeRevision(), appendReceipt(), BoundaryFailure, CALLABLE_OPTIONS, createGyeDedicationCallable(), createGyeDedicationRuntime(), execute() (+44 more)
 
-### Community 175 - "profile_screen.dart"
-Cohesion: 0.02
-Nodes (91): AccountUiOperations get, ../../data/learner_motivation.dart, LearnerMotivation, LearnerMotivationX, forMotivation, motivation, OnboardingFirstScene, scenarioId (+83 more)
+### Community 175 - "practice_motion.dart"
+Cohesion: 0.04
+Nodes (56): bool enter,, _arrival, baseColor, _box, build, _canAnimate, child, _consumePulse (+48 more)
 
 ### Community 176 - "gye_dedication_service.dart"
-Cohesion: 0.05
-Nodes (38): absentExhibit, activeExhibit, callableName, category, decorationSlug, expectedRevision, _firebaseCallableInvokerForRegion, _firebaseFailure (+30 more)
+Cohesion: 0.06
+Nodes (35): absentExhibit, activeExhibit, callableName, category, decorationSlug, expectedRevision, _firebaseCallableInvokerForRegion, _firebaseFailure (+27 more)
 
-### Community 177 - "productive_mastery_service_test.dart"
-Cohesion: 0.02
-Nodes (101): DateTime? occurredAt,
-  bool, DateTime? occurredAt,
-  double, CourseSegmentCatalog, HanokGrantCatalog, ProductiveAssessmentCatalog, package:ko_lernen_app/models/can_do_segment.dart, package:ko_lernen_app/models/hanok_growth.dart, package:ko_lernen_app/services/canonical_course_segment_loader.dart (+93 more)
+### Community 177 - "hanok_experience_projector_test.dart"
+Cohesion: 0.05
+Nodes (45): CourseSegmentCatalog, HanokGrantCatalog, ProductiveAssessmentCatalog, package:ko_lernen_app/models/hanok_growth.dart, package:ko_lernen_app/services/canonical_course_segment_loader.dart, package:ko_lernen_app/services/course_segment_catalog.dart, package:ko_lernen_app/services/hanok_experience_projector.dart, package:ko_lernen_app/services/hanok_grant_catalog.dart (+37 more)
 
 ### Community 178 - "can_do_segment.dart"
 Cohesion: 0.03
 Nodes (68): assessmentItemId, assessmentRequirements, canDo, CanDoSegmentLifecycle, CanDoSegmentLifecycleX, code, conceptIds, constructLineageId (+60 more)
 
 ### Community 179 - "c_materials.dart"
-Cohesion: 0.02
-Nodes (95): BoxFit, c5_scene_assets.dart, c_objects.dart, c_palette.dart, actionText, aspectRatio, build, CGameObject (+87 more)
+Cohesion: 0.03
+Nodes (69): c5_scene_assets.dart, c_objects.dart, Duration get, entranceDuration, reduceMotion, reverseTransitionDuration, _shouldReduceMotion, SoriPageRoute (+61 more)
 
 ### Community 180 - "audio_policy.dart"
-Cohesion: 0.03
-Nodes (67): audio_policy.dart, haptic_service.dart, _ambienceGain, applyPlatformAudioContext, buildAndroidContext, _clamp01, _defaultOn, defaultOnOf (+59 more)
+Cohesion: 0.04
+Nodes (55): _ambienceGain, applyPlatformAudioContext, buildAndroidContext, _clamp01, _defaultOn, defaultOnOf, _defaultVol, defaultVolumeOf (+47 more)
 
 ### Community 181 - "curriculum.dart"
 Cohesion: 0.03
@@ -3297,16 +3314,16 @@ Cohesion: 0.03
 Nodes (68): BookOcrDocument, _, angle, _arrangeBand, arrangeBlocksForReading, blockCount, blockIndex, blocks (+60 more)
 
 ### Community 186 - "integrate_scenario_batch.py"
-Cohesion: 0.16
-Nodes (36): _atomic_restore(), _atomic_write(), _fsync_overwrite(), integrate(), _json_text(), main(), _project(), Any (+28 more)
+Cohesion: 0.08
+Nodes (41): _atomic_restore(), _atomic_write(), _fsync_overwrite(), integrate(), _json_text(), main(), _project(), Any (+33 more)
 
 ### Community 187 - "c_atelier_materials.dart"
 Cohesion: 0.03
-Nodes (66): ActivateIntent, bool framed, enabled,, actionHeight, actionLabel, actionRadius, art, bare, baselineGap (+58 more)
+Nodes (67): ActivateIntent, bool framed, enabled,, actionHeight, actionLabel, actionRadius, art, bare, baselineGap (+59 more)
 
 ### Community 188 - "character_selection_screen.dart"
-Cohesion: 0.03
-Nodes (77): accent, build, _buildConfirmationScreen, _buildOptionalCompanionScreen, _CharacterCard, CharacterSelectionScreen, _CharacterSelectionScreenState, _completeOptional (+69 more)
+Cohesion: 0.02
+Nodes (103): accent, build, _buildConfirmationScreen, _buildOptionalCompanionScreen, _CharacterCard, _completeOptional, _confirmOptionalSelection, createState (+95 more)
 
 ### Community 189 - "diktat_quest.dart"
 Cohesion: 0.04
@@ -3314,23 +3331,24 @@ Nodes (50): _acceptedTargets, _addToken, allowDontKnow, allowWordBankFallback, _
 
 ### Community 190 - "_"
 Cohesion: 0.03
-Nodes (67): _, actorNickname, actorUid, code, createdAt, documentIdFor, fallback, fromDoc (+59 more)
+Nodes (64): _, actorNickname, actorUid, code, createdAt, documentIdFor, fallback, fromDoc (+56 more)
 
-### Community 191 - "course_reassessment_screen_test.dart"
-Cohesion: 0.03
-Nodes (67): CanonicalCourseSegmentBundle, package:ko_lernen_app/screens/course_mission_screen.dart, package:ko_lernen_app/screens/course_reassessment_screen.dart, package:ko_lernen_app/widgets/sori/module_card.dart, package:ko_lernen_app/widgets/sori/page_header.dart, package:ko_lernen_app/widgets/sori/standard_page.dart, _link, main (+59 more)
+### Community 191 - "profile_screen.dart"
+Cohesion: 0.02
+Nodes (106): AccountUiOperations get, Color get, ../../data/learner_motivation.dart, LearnerMotivation get, LearnerMotivation? motivation,
+  MascotKind, accent, homeTigerBubble, icon (+98 more)
 
 ### Community 192 - "course_reassessment_screen.dart"
 Cohesion: 0.03
-Nodes (66): _acceptResult, allowUnreviewedContentForTesting, _answerController, arguments, build, _buildAssessment, _buildComplete, _buildConnectedEvidence (+58 more)
+Nodes (64): _acceptResult, allowUnreviewedContentForTesting, _answerController, arguments, build, _buildAssessment, _buildComplete, _buildConnectedEvidence (+56 more)
 
 ### Community 193 - "verify_ios_store_contract.dart"
 Cohesion: 0.03
 Nodes (66): any, array, body, _bundleIdentifier, children, contains, _deCameraPurpose, _dePhotoPurpose (+58 more)
 
-### Community 194 - "wordbook_search_screen.dart"
-Cohesion: 0.03
-Nodes (65): _addExpressions, _addGrammar, _addSentences, _addWords, createProductionStudyLibraryRepository, _dateOnly, grammar, languageCode (+57 more)
+### Community 194 - "_"
+Cohesion: 0.02
+Nodes (98): ../data/pack_progress_aliases.dart, activeScenarioCheckpointContext, arguments, assessmentItemId, canDoSegmentId, context, courseContext, CourseMissionDestination (+90 more)
 
 ### Community 195 - "account_operations_runtime.test.js"
 Cohesion: 0.03
@@ -3352,63 +3370,60 @@ Nodes (64): compact,
   medium,, alignment, AppContentFrame, AppWindowClass, appWindowClassOf, build, catalogCardArtRow, catalogFeaturedRow (+56 more)
 
 ### Community 199 - "pressable.dart"
-Cohesion: 0.02
-Nodes (117): Alignment, character_clip.dart, Curve, dancheong_burst.dart, HitTestBehavior, accent, bubble, _BubbleTailPainter (+109 more)
+Cohesion: 0.03
+Nodes (68): AnimationController, Curve, HitTestBehavior, AppLoading, _AppLoadingState, asset, assetSize, build (+60 more)
 
-### Community 200 - "int get"
-Cohesion: 0.12
-Nodes (15): a2,
-  b1,
-  b2,
-  c1,, int get, completedDays, copyWith, fromJson, GrammarStudyPlan, itemsPerDay, level (+7 more)
+### Community 200 - "chosung_quiz_screen.dart"
+Cohesion: 0.02
+Nodes (91): class _ChosungQuizScreenState extends State, _abandonTracker, _acceptsInput, _appendJamo, _backspaceJamo, build, buildCoachSteps, _captureDurationMs (+83 more)
 
 ### Community 201 - "dancheong_screens.dart"
 Cohesion: 0.03
-Nodes (63): dancheong_controller.dart, dancheong_publication_service.dart, dancheong_share_service.dart, dancheong_visitor_entry.dart, activeCaptionKey, arguments, _ArtworkState, _borderName (+55 more)
+Nodes (64): dancheong_controller.dart, dancheong_publication_service.dart, dancheong_share_service.dart, dancheong_visitor_entry.dart, activeCaptionKey, arguments, _ArtworkState, _borderName (+56 more)
 
 ### Community 202 - "표제어 교체 (63건)"
 Cohesion: 0.03
 Nodes (64): 10. cloze_b1_0138_v1 (b1), 11. cloze_b1_0138_v2 (b1) ✅ Jin 확정 적용 (2026-08-26) — 실제 cloze_id는 cloze_b1_0138 (v1/v2는 이 초안 문서 안의 두 후보안 구분용, 실데이터엔 버전 분기 없음). 표제어는 v2 초안대로 **발소리를 죽이다** 로 확정, 문장은 Jin이 새로 확정, 12. cloze_b1_0140_v1 (b1) ✅ Jin 확정 적용 (2026-08-26) — 실제 cloze_id는 cloze_b1_0140 (v1/v2는 이 초안 문서 안의 두 후보안 구분용). 표제어는 v1 초안대로 **다용도 공간** 으로 확정, 문장은 Jin이 새로 확정, 13. cloze_b1_0140_v2 (b1), 14. cloze_b1_0151_v1 (b1), 15. cloze_b1_0151_v2 (b1), 16. cloze_b1_0152 (b1), 17. cloze_b1_0154 (b1) (+56 more)
 
 ### Community 203 - "sori_stage_progression.dart"
-Cohesion: 0.02
-Nodes (95): hanok_competence.dart, activityIds, availability, available, descriptorVersion, displayUnit, estateId, examples (+87 more)
+Cohesion: 0.03
+Nodes (63): hanok_competence.dart, activityId, activityProgress, amount, arguments, b2ConstructionStageAfter, b2ConstructionStageBefore, colorRole (+55 more)
 
 ### Community 204 - "preview.dart"
 Cohesion: 0.03
 Nodes (63): activity, activityRules, art, artPath, build, button, compactArt, companionFrame (+55 more)
 
-### Community 205 - "scan_grammar_level.py"
-Cohesion: 0.07
-Nodes (44): Apply the editor's individually reviewed A1 manuscript decisions once., replace(), _attributive_noun_hits(), build_report(), _contracted_aux_hits(), disambiguate_volitional_hit(), _grammar_hits_ge2(), grammar_scan_text() (+36 more)
+### Community 205 - "scan_a1_grammar.py"
+Cohesion: 0.11
+Nodes (23): Apply the editor's individually reviewed A1 manuscript decisions once., replace(), _attributive_noun_hits(), build_report(), _contracted_aux_hits(), disambiguate_volitional_hit(), _grammar_hits_ge2(), grammar_scan_text() (+15 more)
 
 ### Community 206 - "practice_scholar_clip_test.dart"
 Cohesion: 0.01
-Nodes (161): AnimatedBuilder, AnimatedOpacity, FractionallySizedBox, Opacity, package:flutter/gestures.dart, package:ko_lernen_app/widgets/practice_character_clip.dart, package:ko_lernen_app/widgets/practice_dokkaebi_art.dart, package:ko_lernen_app/widgets/practice_dokkaebi_canvas.dart (+153 more)
+Nodes (198): SilbenCrossingWedges, SoriSpeechIndicator, package:ko_lernen_app/models/practice_history.dart, package:ko_lernen_app/models/scenario_character.dart, package:ko_lernen_app/models/silben_practice.dart, package:ko_lernen_app/models/silben_puzzle.dart, package:ko_lernen_app/models/smalltalk_context_case.dart, package:ko_lernen_app/screens/hanok_practice_screen.dart (+190 more)
 
-### Community 207 - "account_switch_resolution_recovery_test.dart"
-Cohesion: 0.03
-Nodes (60): AccountReconciliationSnapshot, CloudBackupDeletionResetBlockedException, package:ko_lernen_app/services/account/account_transition_journal.dart, package:ko_lernen_app/services/account/first_link_backfill_journal.dart, package:ko_lernen_app/services/account/media_cleanup_gate.dart, adapter, backfills, candidate (+52 more)
+### Community 207 - "satz_bauen_quest.dart"
+Cohesion: 0.04
+Nodes (48): allowDontKnow, _answer, _audioKo, _bank, build, _buildTile, _check, compact (+40 more)
 
 ### Community 208 - "firestore_progress_service.dart"
-Cohesion: 0.04
-Nodes (56): afterWriting, _captureLegacyValue, committed, _containsProgress, data, defaultReadLimitBytes, firestoreCasWriter, firestoreMembershipReader (+48 more)
+Cohesion: 0.02
+Nodes (94): account/cloud_read_result.dart, _, _canonicalize, CloudSyncCasResult, CloudSyncCasStatus, CloudSyncCasWriter, CloudSyncCompositeDocuments, CloudSyncCompositeReader (+86 more)
 
 ### Community 209 - "A1.1-06 · 아니에요, 이거예요"
 Cohesion: 0.06
 Nodes (35): A1.1-06-I01, A1.1-06-I02, A1.1-06-I03, A1.1-06-I04, A1.1-06-I05, A1.1-06-I06, A1.1-06-P01, A1.1-06-P02 (+27 more)
 
-### Community 210 - "bool get"
-Cohesion: 0.02
-Nodes (96): bool get, content_id.dart, _compileTimeEnabled, _enabledOverride, isEnabled, UxPreviewFeatureGate, exampleEn, exampleEnFocus (+88 more)
+### Community 210 - "grammar.dart"
+Cohesion: 0.08
+Nodes (25): exampleEn, exampleEnFocus, exampleFocusFor, exampleFor, exampleGerman, exampleGermanFocus, exampleKorean, explanationDe (+17 more)
 
 ### Community 211 - "deploy-production.mjs"
 Cohesion: 0.07
 Nodes (52): projectRoot, resilientRemoveOptions, createDeployArguments(), deployProduction(), ensureTargetIsCurrentMain(), execFileAsync, git(), gitExitCode() (+44 more)
 
-### Community 212 - "word_relation_service.dart"
-Cohesion: 0.03
-Nodes (61): answerKo, antonyms, clusterId, de, en, example, exampleDe, exampleEn (+53 more)
+### Community 212 - "word_relation.dart"
+Cohesion: 0.06
+Nodes (35): answerKo, antonyms, clusterId, de, en, example, exampleDe, exampleEn (+27 more)
 
 ### Community 213 - "game_reward.dart"
 Cohesion: 0.03
@@ -3424,11 +3439,13 @@ Nodes (49): createDancheongShareAdapters(), {createHash}, assert, {createDancheo
 
 ### Community 216 - "spotlight_coach.dart"
 Cohesion: 0.03
-Nodes (59): body, build, _buildTooltip, _CoachSide, _CoachTooltip, _CoachTooltipLayout, createState, cutoutPadding (+51 more)
+Nodes (61): body, build, _buildTooltip, _CoachSide, _CoachTooltip, _CoachTooltipLayout, createState, cutoutPadding (+53 more)
 
-### Community 217 - "account_operation_ui.dart"
+### Community 217 - "content_feedback_outbox_test.dart"
 Cohesion: 0.04
-Nodes (56): account_operation_ui.dart, account_progress_recovery_sheet.dart, AccountUiPendingStateSource? get, _AccountNudgeSheet, _AccountNudgeSheetState, accountOperations, build, _busy (+48 more)
+Nodes (46): class, ContentFeedbackVersionProvider, PackageContentFeedbackVersionProvider, readVersion, required ContentFeedbackClient client,
+  bool, String? betaMissionId,
+  String, _VersionProvider, buildService (+38 more)
 
 ### Community 218 - "privacy_choice_feedback.dart"
 Cohesion: 0.05
@@ -3439,8 +3456,8 @@ Cohesion: 0.11
 Nodes (52): AppCorpus, build_summary(), _bullets(), _cell(), check_app_anchors(), check_axis_ids(), check_bridges(), check_coverage() (+44 more)
 
 ### Community 220 - "study_library_screen.dart"
-Cohesion: 0.04
-Nodes (53): action, body, bookmarkHealth, _BookmarkHealthCard, bookmarkStore, color, createState, didChangeDependencies (+45 more)
+Cohesion: 0.02
+Nodes (91): main, build, _openHub, build, _openPromisePath, build, build, _openBojagi (+83 more)
 
 ### Community 221 - "hanok_asset_delivery_test.dart"
 Cohesion: 0.08
@@ -3448,11 +3465,11 @@ Nodes (22): HanokNetwork, HanokAssetFailure, HanokAssetFailureKind, kind, toStri
 
 ### Community 222 - "return"
 Cohesion: 0.04
-Nodes (49): hanokCourtyardTeaserAsset, isUnfinishedHanokRoute, path, showUnfinishedHanok, _categoryVignettes, _chaekgadoAssetRoot, chaekgadoCardAsset, chaekgadoCategoryVignetteAsset (+41 more)
+Nodes (46): hanokCourtyardTeaserAsset, isUnfinishedHanokRoute, path, showUnfinishedHanok, package:ko_lernen_app/services/hangul_composer.dart, package:ko_lernen_app/services/hangul_perturbation.dart, return, _blankStringsAndComments (+38 more)
 
 ### Community 223 - "scenario_corpus_pipeline.py"
-Cohesion: 0.15
-Nodes (55): assert_level_approved(), assert_tts_ready_for_promotion(), _brief_for(), build_prompt_packet(), build_tts_pending_manifest(), candidate_paths_for_level(), candidate_set_hash(), _canonical_dir() (+47 more)
+Cohesion: 0.12
+Nodes (62): assert_level_approved(), assert_tts_ready_for_promotion(), _auto_voice(), _brief_for(), build_prompt_packet(), build_tts_pending_manifest(), candidate_paths_for_level(), candidate_set_hash() (+54 more)
 
 ### Community 224 - "first_run_coordinator_test.dart"
 Cohesion: 0.03
@@ -3460,7 +3477,7 @@ Nodes (57): class _CommitGateway, OnboardingPlacementHistoryConflictException, a
 
 ### Community 225 - "security.py"
 Cohesion: 0.07
-Nodes (45): bounded_text(), millis(), Python mirror of the universal access policy in both Node backends. Deployment…, resolve_access(), safe_int(), valid_uid(), prepare_cost_reservation(), Server authority and shared atomic worst-case AI cost reservations. (+37 more)
+Nodes (38): allowed_firebase_app_ids(), _as_nonnegative_int(), _as_utc_datetime(), _bearer_token(), CircuitBreaker, consume_quota_state(), _firebase_app(), _header() (+30 more)
 
 ### Community 226 - "curriculum_alignment_contract.dart"
 Cohesion: 0.03
@@ -3470,21 +3487,21 @@ Nodes (58): approvedDomains, approvedOfficialUrls, approvedTaskTypes, authority,
 Cohesion: 0.03
 Nodes (59): _, activateManifest, addBytes, addNode, BookshelfGenerationRecord, BookshelfGenerationSync, BookshelfGenerationWriteResult, BookshelfGenerationWriteStatus (+51 more)
 
-### Community 228 - "settings_screen_test.dart"
-Cohesion: 0.02
-Nodes (126): AppUpdateResult, AppUpdateAvailability, AppUpdateChecker, AppUpdateGateway, AppUpdateStartResult, AppUpdateStatus, appUpdateStatusFrom, availability (+118 more)
+### Community 228 - "app_update_service.dart"
+Cohesion: 0.05
+Nodes (45): AppUpdateResult, AppUpdateAvailability, AppUpdateChecker, AppUpdateGateway, AppUpdateStartResult, AppUpdateStatus, appUpdateStatusFrom, availability (+37 more)
 
 ### Community 229 - "scenario_revision_review.py"
-Cohesion: 0.08
-Nodes (35): build_current_index(), _canonical_sha256(), _context(), _decode_pointer_token(), _file_sha256(), _forbid_approval_claims(), _forbid_taxi_payment_claim(), _is_korean_path() (+27 more)
+Cohesion: 0.20
+Nodes (30): build_current_index(), _canonical_sha256(), _context(), _decode_pointer_token(), _file_sha256(), _forbid_approval_claims(), _forbid_taxi_payment_claim(), _is_korean_path() (+22 more)
 
 ### Community 230 - "onboarding_journey_scenes.dart"
-Cohesion: 0.02
-Nodes (88): CustomClipper, art, beginner, build, _captured, child, _construction, createState (+80 more)
+Cohesion: 0.04
+Nodes (52): ../../data/curriculum_alignment_registry.dart, OnboardingCurriculumEvidenceProjection, OnboardingCurriculumEvidenceProjector, project, _referenceIdentity, references, art, beginner (+44 more)
 
 ### Community 231 - "main.py"
-Cohesion: 0.08
-Nodes (50): CircuitBreaker, _analysis_response(), analyze_korean_text(), _cache_expires_at(), _cache_key(), _cache_payload(), _cached_translation(), _complete_book_analysis() (+42 more)
+Cohesion: 0.06
+Nodes (55): CircuitBreaker, _analysis_response(), analyze_korean_text(), _cache_expires_at(), _cache_key(), _cache_payload(), _cached_translation(), _complete_book_analysis() (+47 more)
 
 ### Community 232 - "verify_ios_firebase_config.dart"
 Cohesion: 0.03
@@ -3502,33 +3519,33 @@ Nodes (58): _, archivedProductiveEvidence, archivedProductiveProjectStepEvidence
 Cohesion: 0.04
 Nodes (52): archiveCompleteCollectionBox, candidates, candidatesForQuest, claimNextBox, _daysSinceEarnedBucket, DecorationRewardClaimResult, DecorationRewardOfferState, DecorationRewardRecoveryResult (+44 more)
 
-### Community 236 - "culture_discovery_service.dart"
-Cohesion: 0.04
-Nodes (43): cultural_glossary_repository.dart, culture_story_arc_repository.dart, arc, availableTermCount, catalogAvailable, completedStepCount, completionScenarioIds, _completionScenarioIdsLoader (+35 more)
+### Community 236 - "bookshelf_screen.dart"
+Cohesion: 0.03
+Nodes (62): _addPhoto, _bodyKey, BookshelfScreen, _BookshelfScreenState, bounded, build, buildCoachSteps, coachId (+54 more)
 
-### Community 237 - "_"
-Cohesion: 0.04
-Nodes (56): access_snapshot_controller.dart, account/cloud_read_result.dart, _access, accessSnapshotNotifier, AccessSnapshotService, _clock, _environment, _expiryTimer (+48 more)
+### Community 237 - "vocab_pack_finish_coordinator.dart"
+Cohesion: 0.03
+Nodes (59): bool configured, initialized,, course_activity_reporter.dart, Expando, anonymous, authenticationInitialized, blockingKeys, confirm, _identity (+51 more)
 
 ### Community 238 - "build_can_do_segments.py"
-Cohesion: 0.11
-Nodes (49): _at_nested_field(), build_assets(), _build_c_specs(), _build_specs(), _copy_revision_metadata(), _default_seed(), _expand_ab_practice(), _generic_can_do() (+41 more)
+Cohesion: 0.17
+Nodes (31): _at_nested_field(), _copy_revision_metadata(), _default_seed(), _humanization_changes_by_id(), _json_bytes(), _json_fingerprint(), _lcp_moved_reference_pairs(), _lcp_moved_seed_pairs() (+23 more)
 
 ### Community 239 - "tiger_video.dart"
 Cohesion: 0.04
-Nodes (53): _audio, _audioStarted, blendColor, build, _builtFor, _completion, createState, didChangeDependencies (+45 more)
+Nodes (55): AudioPlayer?, _audio, _audioStarted, blendColor, build, _builtFor, _completion, createState (+47 more)
 
 ### Community 240 - "study_library_repository_test.dart"
-Cohesion: 0.08
-Nodes (25): StudyLibraryBookmarkHealth, ProductionStudyLibraryBookshelfReader, ProductionStudyLibraryCustomPackReader, StudyLibraryBookshelfReader, StudyLibraryCustomPackReader, _BookshelfReader, _CustomPackReader, health (+17 more)
+Cohesion: 0.06
+Nodes (35): StudyLibraryBookmarkHealth, ProductionStudyLibraryBookshelfReader, ProductionStudyLibraryCustomPackReader, ProductionStudyLibraryLikedReader, ProductionStudyLibrarySrsReader, StudyLibraryBookshelfReader, StudyLibraryCustomPackReader, StudyLibraryLikedReader (+27 more)
 
 ### Community 241 - "trace_canvas.dart"
-Cohesion: 0.01
-Nodes (181): bool uniform,, c_calligraphy_ink.dart, _AtelierPracticeGuide, _AtelierWritingGrid, _BackPainter, CustomPainter, ../data/hangul_strokes.dart, EagerGestureRecognizer (+173 more)
+Cohesion: 0.03
+Nodes (63): EagerGestureRecognizer, center, CircleStroke, hangulStrokes, LineStroke, points, radius, Stroke (+55 more)
 
 ### Community 242 - "push_service.dart"
-Cohesion: 0.04
-Nodes (55): FirebaseMessaging get, addToken, _attemptCleanup, auth, bindCurrentUser, body, _cancelSubscriptions, _cancelSubscriptionsForCleanup (+47 more)
+Cohesion: 0.03
+Nodes (64): FirebaseMessaging get, addToken, _attemptCleanup, auth, bindCurrentUser, body, _cancelSubscriptions, _cancelSubscriptionsForCleanup (+56 more)
 
 ### Community 243 - "hangul_foundation_catalog.dart"
 Cohesion: 0.04
@@ -3540,39 +3557,39 @@ Nodes (55): backward, bestError, bestIndex, checkDirection, _circleError, cx, cy
 
 ### Community 245 - "onboarding_v2_character_media_contract_test.dart"
 Cohesion: 0.05
-Nodes (41): LegacyOnboardingSnapshot, attemptedStates, browse, build, clear, companion, _CompanionHarness, completedSaves (+33 more)
+Nodes (42): LegacyOnboardingSnapshot, OnboardingCompanion, attemptedStates, browse, build, clear, companion, _CompanionHarness (+34 more)
 
-### Community 246 - "diagnostics_service.dart"
-Cohesion: 0.04
-Nodes (41): diagnostics_service.dart, all, _byKo, CultureNote, CultureNotesLoader, CultureNotesService, de, en (+33 more)
+### Community 246 - "custom_pack_edit_screen.dart"
+Cohesion: 0.03
+Nodes (59): _addOrEdit, _addWordKey, _autoFill, _autoLoading, _autoNote, buildCoachSteps, coachId, _consumeRecoveredWord (+51 more)
 
 ### Community 247 - "smalltalk_context_case.dart"
-Cohesion: 0.05
-Nodes (42): level, levelFor, levels, puzzleId, revision, SilbenHelpState, silbenPracticeSource, SilbenReviewRequest (+34 more)
+Cohesion: 0.06
+Nodes (31): acceptedExpressionIds, base, caseId, characterId, context, effect, expressions, followUp (+23 more)
 
 ### Community 248 - "book_preview_screen.dart"
-Cohesion: 0.05
-Nodes (42): BookOcrDocument? get, args, _bodyStyle, _BookPreviewImage, _BookPreviewImageFallback, bookPreviewImageMaxHeight, BookPreviewImageResolver, BookPreviewMediaOwner (+34 more)
+Cohesion: 0.02
+Nodes (81): BookOcrDocument? get, args, _bodyStyle, _BookPreviewImage, _BookPreviewImageFallback, bookPreviewImageMaxHeight, BookPreviewImageResolver, BookPreviewMediaOwner (+73 more)
 
 ### Community 249 - "PrivateTtsPlayerPlugin"
 Cohesion: 0.06
 Nodes (36): AVAudioPlayer, AVAudioPlayerDelegate, AVFoundation, Data, Error, Flutter, FlutterAppDelegate, FlutterBinaryMessageHandler (+28 more)
 
 ### Community 250 - "content_feedback_service.dart"
-Cohesion: 0.04
-Nodes (53): content_feedback_outbox.dart, content_feedback_version_provider.dart, _activeStorageOperations, blockedByDeletion, _clearOutbox, client, closeAndDiscard, closed (+45 more)
+Cohesion: 0.03
+Nodes (78): ../../config/tester_feedback_feature.dart, content_feedback_outbox.dart, content_feedback_service.dart, content_feedback_version_provider.dart, TesterFeedbackFeatureGate, _activate, activateAfterCompletedDeletion, _activatedDeletedUid (+70 more)
 
 ### Community 251 - "A1.1-02 · 나를 조금 더 소개하기"
-Cohesion: 0.08
-Nodes (25): A1.1-02-I01, A1.1-02-I02, A1.1-02-I03, A1.1-02-I04, A1.1-02-I05, A1.1-02-P01, A1.1-02-P02, A1.1-02-P03 (+17 more)
+Cohesion: 0.06
+Nodes (30): A1.1-02-I01, A1.1-02-I02, A1.1-02-I03, A1.1-02-I04, A1.1-02-I05, A1.1-02-P01, A1.1-02-P02, A1.1-02-P03 (+22 more)
 
 ### Community 252 - "P · 시범과 도움 연습"
 Cohesion: 0.08
 Nodes (25): A1.1-03-I01, A1.1-03-I02, A1.1-03-I03, A1.1-03-I04, A1.1-03-I05, A1.1-03-P01, A1.1-03-P02, A1.1-03-P03 (+17 more)
 
-### Community 253 - "hard_choice_quiz_screen.dart"
-Cohesion: 0.02
-Nodes (87): class _HardChoiceQuizScreenState extends State, _acceptsInput, _advanceAfterFeedback, _blocklist, build, _buildDone, _buildEmpty, _buildQuestion (+79 more)
+### Community 253 - "loc"
+Cohesion: 0.15
+Nodes (25): kp01(), kp02(), kp03(), kp04(), Additional authored A1 genres, kept separate from publication review., kp05(), kp06(), kp07() (+17 more)
 
 ### Community 254 - "_"
 Cohesion: 0.04
@@ -3582,9 +3599,9 @@ Nodes (53): content_feedback.dart, FeedbackCompletion? get, _, bookAnalysis, Boo
 Cohesion: 0.08
 Nodes (9): build(), main(), Any, Path, _sort_key(), _to_record(), BuildOutputTest, SceneContractTest (+1 more)
 
-### Community 256 - "course_progress_service.dart"
-Cohesion: 0.03
-Nodes (61): account/reconciliation_errors.dart, CurriculumText, app, applyReconciledSnapshot, browseLevelCode, canonicalGeneration, captureForCloudReconciliation, captureForPlacementVerification (+53 more)
+### Community 256 - "CefrLexicon"
+Cohesion: 0.08
+Nodes (32): CefrLexicon, _is_latin_or_digit_token(), _LexiconRow, _normalize_token(), _numeral_grade(), Strip the longest single PARTICLES-table suffix from `token`, or return `token`…, Whitespace eojeol split (quotation marks stripped first -- see…, R7 item 7: classify a numeral token, or return None (not a numeral -- callers… (+24 more)
 
 ### Community 257 - "항목별 판정·근거"
 Cohesion: 0.04
@@ -3599,21 +3616,21 @@ Nodes (52): required String evidenceMode,
 Cohesion: 0.08
 Nodes (8): Validate coverage, dialogue grounding and serialization of listening lessons.…, Validate authored draft lessons without replacing the live catalog., unique_object(), validate(), validate_records(), Batch38PersonaCultureDraftTest, Batch39PersonaCultureDraftTest, Batch40PersonaCultureDraftTest
 
-### Community 260 - "Path"
-Cohesion: 0.13
-Nodes (5): CultureStoryArcTransactionTest, Path, ScenarioBatchTransactionTest, ScenarioBatchValidationTest, ScenarioCultureLinkTransactionTest
+### Community 260 - "culture_discovery_service.dart"
+Cohesion: 0.04
+Nodes (42): cultural_glossary_repository.dart, culture_story_arc_repository.dart, arc, availableTermCount, catalogAvailable, completedStepCount, completionScenarioIds, _completionScenarioIdsLoader (+34 more)
 
-### Community 261 - "satz_arcade_screen.dart"
+### Community 261 - "approved_matching_view.dart"
 Cohesion: 0.05
-Nodes (39): class _SatzArcadeScreenState extends State, _all, _allLevels, _answerPending, build, _buildDone, courseContext, courseUnitId (+31 more)
+Nodes (43): ApprovedMatchingTile, boardKey, build, candidates, counter, displayText, footer, forContent (+35 more)
 
 ### Community 262 - "A1.1-04 · 필요한 것을 부탁하기"
 Cohesion: 0.07
 Nodes (29): A1.1-04-I01, A1.1-04-I02, A1.1-04-I03, A1.1-04-I04, A1.1-04-P01, A1.1-04-P02, A1.1-04-P03, A1.1-04-P04 (+21 more)
 
-### Community 263 - "typedef"
-Cohesion: 0.01
-Nodes (167): canonical_companion_art.dart, asset, assetOverride, category, code, kStickers, slug, stickerByCode (+159 more)
+### Community 263 - "services/learning_focus.dart"
+Cohesion: 0.03
+Nodes (72): course_mission_navigation.dart, learning_journey.dart, kQuestById, kQuestCatalog, _seasonChildrensDay, _seasonChuseok, _seasonHangeulDay, _seasonSeollal (+64 more)
 
 ### Community 264 - "bookshelf_sync_outbox.dart"
 Cohesion: 0.04
@@ -3623,17 +3640,17 @@ Nodes (51): allowParentOnlyLegacy, attempt, BookshelfDeletionWorkflow, Bookshelf
 Cohesion: 0.04
 Nodes (50): hanok_asset_store_web.dart, hanok_asset_transport.dart, _active, availableBytes, _bundle, _bundled, _bundledPaths, _cachePreparation (+42 more)
 
-### Community 266 - "content_feedback.dart"
-Cohesion: 0.05
-Nodes (50): actualOutcome, appVersion, betaMissionId, bugFrequency, bugImpact, category, completionId, contentFeedbackMaxMessageLength (+42 more)
+### Community 266 - "content_feedback_sheet.dart"
+Cohesion: 0.02
+Nodes (98): actualOutcome, appVersion, betaMissionId, bugFrequency, bugImpact, category, completionId, contentFeedbackMaxMessageLength (+90 more)
 
 ### Community 267 - "package:ko_lernen_app/widgets/sori/button.dart"
-Cohesion: 0.01
-Nodes (220): _WortpaketeLevelCopy, AppL10n, AppL10nDe, AppL10nEn, of, GrammarPlanConflictException, GrammarPlanRecoveryValueException, build (+212 more)
+Cohesion: 0.00
+Nodes (522): AudioRecorder, Completer, dart:typed_data, IconButton, IgnorePointer, int sampleRate,, _NativeRecorderDiagnostics, add (+514 more)
 
 ### Community 268 - "build"
-Cohesion: 0.06
-Nodes (28): apply_steps(), build(), main(), Path, Project the authored Phase goals and related live missions into a small asset.…, Attach ordered steps; every phase task must sit in exactly one step., render(), build() (+20 more)
+Cohesion: 0.07
+Nodes (25): apply_steps(), build(), main(), Path, Project the authored Phase goals and related live missions into a small asset.…, Attach ordered steps; every phase task must sit in exactly one step., render(), build() (+17 more)
 
 ### Community 269 - "Money/finance/contracts conversational QA packet"
 Cohesion: 0.04
@@ -3648,12 +3665,12 @@ Cohesion: 0.05
 Nodes (30): assertDeletionPageContract(), subjects, visibleMarkup(), visibleText(), assertPublicAssetBody(), requestPublicAsset(), assertStoreAccessCtas(), cliArguments (+22 more)
 
 ### Community 272 - "path_trail.dart"
-Cohesion: 0.03
-Nodes (67): dancheong_stamp.dart, ../../data/pack_artwork_catalog.dart, illustrated_card.dart, PackProgress, addedCount, addedSlugs, reconcile, skippedQuarantinedProgress (+59 more)
+Cohesion: 0.04
+Nodes (50): ahead, badge, build, centersY, centerXFor, cleared, _clipBlend, _clipSize (+42 more)
 
-### Community 273 - "learning_journey.dart"
-Cohesion: 0.05
-Nodes (39): LearningJourneyResult get, abandoned, active, attempts, begin, beginAttempt, cancel, cancelled (+31 more)
+### Community 273 - "int get"
+Cohesion: 0.04
+Nodes (41): FileImage, int get, completedDays, copyWith, fromJson, GrammarStudyPlan, itemsPerDay, level (+33 more)
 
 ### Community 274 - "apply_naturalness_patch.py"
 Cohesion: 0.09
@@ -3679,32 +3696,32 @@ Nodes (21): createDeletionWorkerRuntime(), {
 } (+13 more)
 
 ### Community 277 - "site.tsx"
-Cohesion: 0.06
-Nodes (20): CookieSettingsButton(), fallbackPath, label, metadata, metadata, metadata, metadata, content (+12 more)
+Cohesion: 0.05
+Nodes (27): CookieSettingsButton(), fallbackPath, label, chrome, CulturalCatalog, CulturalCopy, CulturalEntry, CulturalGlossaryContext (+19 more)
 
 ### Community 278 - "ildu_r16_layer_artwork.dart"
-Cohesion: 0.07
-Nodes (29): build, _bundle, _catalog, _clear, createState, didChangeDependencies, dispose, _error (+21 more)
+Cohesion: 0.04
+Nodes (48): ildu_r16_art.dart, _, asset, assetPath, bytes, canonicalPromotionSha256, foreground, fromJson (+40 more)
 
-### Community 279 - "vocab_pack_recall_screen.dart"
+### Community 279 - "c_calligraphy_canvas.dart"
 Cohesion: 0.05
-Nodes (39): build, _buildDone, _buildPrompt, createState, _current, _directCorrect, dispose, _done (+31 more)
+Nodes (42): bool uniform,, c_calligraphy_ink.dart, brush, brushAngle, brushOverflow, brushScale, _brushStroke, build (+34 more)
 
 ### Community 280 - "course_study_screen.dart"
 Cohesion: 0.03
-Nodes (60): _answered, _body, build, _canPlay, _catalog, _comparing, _continue, CourseStudyScreen (+52 more)
+Nodes (62): CourseStudyLevel, CourseStudyStory, _answered, _body, build, _canPlay, _catalog, _comparing (+54 more)
 
 ### Community 281 - "app_startup_coordinator.dart"
-Cohesion: 0.05
-Nodes (40): AccountStartupRestoration, AccountStartupRestorationKind, AppStartupCoordinator, blocked, cloudBackupDeletion, currentUserId, deletion, deletionReceiptPending (+32 more)
+Cohesion: 0.02
+Nodes (80): book_analysis_service.dart, book_ocr_document.dart, book_word_gloss_resolver.dart, diagnostics_service.dart, korean_noun_lexicon.dart, AccountStartupRestoration, AccountStartupRestorationKind, AppStartupCoordinator (+72 more)
 
 ### Community 282 - "audit_scene_assets.py"
 Cohesion: 0.10
 Nodes (48): category_loop_name(), category_poster_name(), _color_space(), dedicated_loop_name(), dedicated_poster_name(), _dedupe_issues(), _escape_cell(), find_category_poster_lock_issues() (+40 more)
 
-### Community 283 - "build"
-Cohesion: 0.25
-Nodes (8): _openHub, build, build, Route /content/goals, Route /course/phases, Route /guide, Route /profile, main
+### Community 283 - "dancheong_stamp.dart"
+Cohesion: 0.05
+Nodes (44): animate, assetPath, base, _baseOf, build, createState, _ctrl, dancheongMotifName (+36 more)
 
 ### Community 284 - "_"
 Cohesion: 0.04
@@ -3722,9 +3739,9 @@ Nodes (47): 1. 단어 예문 (558) — `단어 · 예문 · (뜻)`, 2. 시나리
 Cohesion: 0.16
 Nodes (19): apply_batch(), vocab/cloze_root/satz_root/authorities/curriculum 을 제자리 수정. (계획 로그, 경고, 새 항목이…, _authorities(), _batch(), _cloze_root(), _curriculum(), _empty_env(), _fixture() (+11 more)
 
-### Community 288 - "book_capture_screen.dart"
+### Community 288 - "account_switch_resolution.dart"
 Cohesion: 0.05
-Nodes (38): bookCaptureJpegQuality, bookCaptureQuotaBlocksPick, BookCaptureScreen, _BookCaptureScreenState, build, buildBookPreviewArguments, _buildCapture, _busy (+30 more)
+Nodes (42): account_reconciliation.dart, account_reconciliation_field_policy.dart, acceptsComponents, acceptsLocalFields, AccountSwitchCommitEvidenceReader, AccountSwitchResolutionCandidateBuilder, AccountSwitchResolutionFingerprint, AccountSwitchResolutionInputs (+34 more)
 
 ### Community 289 - "ildu_construction_art.dart"
 Cohesion: 0.04
@@ -3735,16 +3752,16 @@ Cohesion: 0.04
 Nodes (46): allowedLanguage, code, cognitiveTasks, contentScope, koreanCourseLevel, portfolio, socialRange, additionalProperties (+38 more)
 
 ### Community 291 - "scenario_store.py"
-Cohesion: 0.07
-Nodes (27): apply_moves(), _load(), main(), main(), plan_migration(), Any, Path, 주입된 사본과 리포트를 만든다. 입력은 변형하지 않는다. (+19 more)
+Cohesion: 0.04
+Nodes (39): apply_moves(), _load(), main(), main(), plan_migration(), Any, Path, 주입된 사본과 리포트를 만든다. 입력은 변형하지 않는다. (+31 more)
 
-### Community 292 - "approved_word_chain_lifecycle_test.dart"
-Cohesion: 0.06
-Nodes (34): book_analysis_service.dart, GlobalKey, korean_noun_lexicon.dart, isValid, KkeunmariDictionaryResult, KkeunmariDictionaryService, KkeunmariDictionaryStatus, status (+26 more)
+### Community 292 - "static const"
+Cohesion: 0.02
+Nodes (89): Alignment, BoxFit, c_materials.dart, guide_presentation.dart, assetFor, _assetRoot, dedicatedPackIds, hasDedicatedArtwork (+81 more)
 
 ### Community 293 - "Map"
-Cohesion: 0.01
-Nodes (128): kPackProgressAliases, _allowed, allowsScenario, _canonical, count, fromCorpus, minimumPerEngineAndLevel, _payload (+120 more)
+Cohesion: 0.04
+Nodes (46): kPackProgressAliases, _allowed, allowsScenario, _canonical, count, fromCorpus, minimumPerEngineAndLevel, _payload (+38 more)
 
 ### Community 294 - "레벨별 콘텐츠 DB 작성·검수 안내서"
 Cohesion: 0.04
@@ -3759,16 +3776,16 @@ Cohesion: 0.04
 Nodes (46): hanok_growth.dart, _, activeDesignSelections, actorId, carePreferences, _careSettingsKey, clock, compareTo (+38 more)
 
 ### Community 297 - "pronunciation_playback.dart"
-Cohesion: 0.06
-Nodes (32): AudioPlayer?, _activePaths, AudioplayersPronunciationPlayback, _cancel, clear, _completionSubscription, dispose, _disposed (+24 more)
+Cohesion: 0.07
+Nodes (30): _activePaths, AudioplayersPronunciationPlayback, _cancel, clear, _completionSubscription, dispose, _disposed, _done (+22 more)
 
 ### Community 298 - "1-1 수업 원고"
 Cohesion: 0.05
 Nodes (40): 1-1 수업 원고, 1 · 듣기, 1 · 듣기, 1 · 듣기, 1 · 듣기, 1 · 읽기, 1 · 읽기, 1 · 읽기 (+32 more)
 
 ### Community 299 - "course_study_progress.dart"
-Cohesion: 0.02
-Nodes (84): catalog_history_lease.dart, course_study_legacy.dart, hangul_foundation_catalog.dart, hangul_start_progress.dart, CourseMasterySnapshot, canStartAtL01, course, CourseStudyLegacy (+76 more)
+Cohesion: 0.04
+Nodes (57): course_study_legacy.dart, hangul_start_progress.dart, CourseMasterySnapshot, canStartAtL01, course, CourseStudyLegacy, foundation, _foundationLinks (+49 more)
 
 ### Community 300 - "F0.1.above-below · 아래쪽에 놓는 두 소리"
 Cohesion: 0.04
@@ -3778,27 +3795,27 @@ Nodes (44): A1.1-01 · 처음 만난 사람과 다시 묻기, F0.1.above-below �
 Cohesion: 0.05
 Nodes (41): 꼭 지킬 기술 경계, 다음 첫 작업, 새 세션에 전달할 시작 문장, 이번에 실제로 끝난 것, 일두고택 × Lernenweg — 다음 세션 시작 문서, 읽을 순서, 현재 소스와 보존할 WIP, 확정 사항 (+33 more)
 
-### Community 302 - "SimpleNamespace"
-Cohesion: 0.07
-Nodes (11): _Batch, _CollectionReference, _DocumentReference, _Firestore, Unit tests for source-free, expiring translation cache documents., _Snapshot, TranslationCachePrivacyTest, KoreanAnalysisEndpointQualityTest (+3 more)
+### Community 302 - "_Firestore"
+Cohesion: 0.11
+Nodes (7): _Batch, _CollectionReference, _DocumentReference, _Firestore, Unit tests for source-free, expiring translation cache documents., _Snapshot, TranslationCachePrivacyTest
 
 ### Community 303 - "createDeletionCleanupAdapters"
-Cohesion: 0.17
-Nodes (31): boundedPageSize(), {
+Cohesion: 0.11
+Nodes (42): boundedPageSize(), {
   buildDeletionCleanupTargetClaim,
-}, cleanupFailure(), COMMUNITY_COLLECTIONS, createDeletionCleanupAdapters(), assertActiveFence(), assertDeadline(), assertMarkerScope() (+23 more)
+}, cleanupFailure(), COMMUNITY_COLLECTIONS, createDeletionCleanupAdapters(), assertActiveFence(), assertDeadline(), assertMarkerScope() (+34 more)
 
 ### Community 304 - "hanok_grant_catalog.dart"
-Cohesion: 0.03
-Nodes (61): course_segment_catalog.dart, hanok_grant_catalog.dart, CanDoSegment, HanokDesignSlot, HanokOptionProvenance, best, _bestSatisfyingProgress, candidateIds (+53 more)
+Cohesion: 0.04
+Nodes (44): HanokDesignSlot, HanokOptionProvenance, _decodeGrant, _denominatorSegmentIds, designSlot, era, fromJson, grants (+36 more)
 
 ### Community 305 - "AGENTS.md — ko_lernen_app (Hangul Sori) · 모든 세션의 단일 진입점(SSoT)"
 Cohesion: 0.04
 Nodes (45): 2026-10-23 기능 보존 및 워크트리 정리 공통 지침, 3계층 — 무엇을 커밋하는가, AGENTS.md — ko_lernen_app (Hangul Sori) · 모든 세션의 단일 진입점(SSoT), android-video-decoder-reclaim, cloze-shared-prompt-widget, code-review-graph — 구조 그래프 기반 MCP 탐색/리뷰, Dart 문법, Einleitung·Spielprofil CTA 원본 (+37 more)
 
 ### Community 306 - "gye_dedication_action_test.dart"
-Cohesion: 0.06
-Nodes (30): GyeMembershipEpoch, GyeDedicationClientFailure, GyeDedicationMutation, package:ko_lernen_app/services/gye_dedication_service.dart, package:ko_lernen_app/widgets/sori/gye_dedication_action.dart, _currentExhibit, _host, main (+22 more)
+Cohesion: 0.12
+Nodes (15): GyeMembershipEpoch, GyeDedicationMutation, package:ko_lernen_app/widgets/sori/gye_dedication_action.dart, _currentExhibit, _host, main, _membershipEpochOne, _membershipEpochTwo (+7 more)
 
 ### Community 307 - "sori/viewport_pages.dart"
 Cohesion: 0.05
@@ -3820,15 +3837,9 @@ Nodes (40): 1 · 듣기, 1 · 읽기, 1 · 읽기, 1 · 읽기, 1 · 읽기, 1 �
 Cohesion: 0.10
 Nodes (26): audit(), context_hash(), main(), Verify reviewed quotes against actual dialogue, never grammar declarations., Read actual approved receptive materials, never titles or declared keys. Keep…, Historical records keep their bytes and never establish current coverage., Keep the first review's attribution distinct from a current source check., report() (+18 more)
 
-### Community 312 - "gye_dedication_runtime.test.js"
-Cohesion: 0.07
-Nodes (14): CALLABLE_OPTIONS, createGyeDedicationCallable(), assert, BASE_PAYLOAD, {
-  CALLABLE_OPTIONS,
-  DEDICATION_RECEIPT_LIMIT,
-  DEDICATION_SLOT_COUNT,
-  createGyeDedicationCallable,
-  createGyeDedicationRuntime,
-}, clone(), createHarness(), FakeCollection (+6 more)
+### Community 312 - "dancheong_burst.dart"
+Cohesion: 0.05
+Nodes (41): baseWidth, build, _BurstLayer, _BurstLayerState, _clampAxis, _coins, _coinSheet, createState (+33 more)
 
 ### Community 313 - "._move"
 Cohesion: 0.08
@@ -3875,8 +3886,8 @@ Cohesion: 0.05
 Nodes (14): D1BatchimClassTests, D2ParticleFormTests, D3PosFormTests, D4ActivityNounTests, D5DetectionTests, D6ExposureDuplicateTests, FakeVocab, LiveCorpusRatchetTest (+6 more)
 
 ### Community 324 - "content_feedback_client.dart"
-Cohesion: 0.05
-Nodes (41): ../../data/beta_mission_catalog.dart, acknowledgement, callableName, category, completed, ContentFeedbackAcknowledgement, ContentFeedbackCallableInvoker, ContentFeedbackClientFailure (+33 more)
+Cohesion: 0.04
+Nodes (53): ../../data/beta_mission_catalog.dart, allowedContentTypes, BetaMission, betaMissionCatalog, betaMissionCatalogVersion, completed, id, labelKey (+45 more)
 
 ### Community 325 - "CP2026_CONTINUATION.md"
 Cohesion: 0.05
@@ -3886,9 +3897,9 @@ Nodes (31): Batch 05: smalltalk 번역 교정과 미해결 교육과정 이력, 
 Cohesion: 0.05
 Nodes (42): 7. 전수표 (도구 생성), `assets/icons/` — 2개 · 0.2 MB · 번들 O · lib 미참조 0개, `assets/illustrations/activities/` — 24개 · 2.1 MB · 번들 O · lib 미참조 0개, `assets/illustrations/book/` — 5개 · 0.9 MB · 번들 O · lib 미참조 0개, `assets/illustrations/burst/` — 2개 · 0.3 MB · 번들 O · lib 미참조 0개, `assets/illustrations/decorations/` — 24개 · 8.2 MB · 번들 O · lib 미참조 0개, `assets/illustrations/empty/` — 2개 · 1.3 MB · 번들 O · lib 미참조 0개, `assets/illustrations/error/` — 2개 · 0.2 MB · 번들 O · lib 미참조 0개 (+34 more)
 
-### Community 327 - "wordbook_add.dart"
+### Community 327 - "account_switch_restart_test.dart"
 Cohesion: 0.05
-Nodes (41): ../../features/study_library/study_library.dart, _add, addToWordbook, AddToWordbookButton, _AddToWordbookButtonState, addTypedBookmarkWithWordbookMirror, build, coachEnabled (+33 more)
+Nodes (41): AccountTransitionJournalStore, SharedPreferencesAccountTransitionJournalStore, AccountSwitchIdentity, AccountTransitionJournal, _FirebaseAccountSwitchIdentity, _MemoryJournalStore, _FakeIdentity, _NewSwitchIdentity (+33 more)
 
 ### Community 328 - "_"
 Cohesion: 0.06
@@ -3899,8 +3910,8 @@ Cohesion: 0.06
 Nodes (35): _ambienceVolume, animate, _applyVolume, aspectRatio, asset, build, createState, didChangeDependencies (+27 more)
 
 ### Community 330 - "illustrated_card_grid.dart"
-Cohesion: 0.05
-Nodes (39): bodyPadding, bodyWidth, buffer, build, cached, cacheKey, cardBorderInset, _cellAspectRatio (+31 more)
+Cohesion: 0.04
+Nodes (50): Iterable, bossWords, fallbackLabel, id, learnWords, level, normalWords, total (+42 more)
 
 ### Community 331 - "_"
 Cohesion: 0.05
@@ -3912,43 +3923,43 @@ Nodes (25): _backup, boot, clear, _done, expectLocked, failNext, failRead, _Faul
 
 ### Community 333 - "onboarding_journey_state.dart"
 Cohesion: 0.05
-Nodes (42): beginnerDraft, canCommit, code, commitStage, companionDraft, copyWith, currentSchemaVersion, fromCode (+34 more)
+Nodes (41): beginnerDraft, canCommit, code, commitStage, companionDraft, copyWith, currentSchemaVersion, fromCode (+33 more)
 
-### Community 334 - "Any"
-Cohesion: 0.16
-Nodes (4): Any, Fail closed when a reviewed source item has no curriculum route. The Flutter…, 샤딩된 코퍼스의 병합 뷰. 실패는 issue 로 낮춰 게이트를 죽이지 않는다., Validate the runtime ``VocabRef`` shape, not only its list length.…
+### Community 334 - "practice_impact_frame.dart"
+Cohesion: 0.05
+Nodes (39): Animation, _anim, back, build, createState, _ctrl, didUpdateWidget, dispose (+31 more)
 
 ### Community 335 - "course_study_catalog.dart"
-Cohesion: 0.04
-Nodes (56): accepted, answerIndex, assembly, assetPath, audio, choices, clozeGame, CourseStudyAudio (+48 more)
+Cohesion: 0.03
+Nodes (60): accepted, answerIndex, assembly, assetPath, audio, choices, clozeGame, coreWords (+52 more)
 
 ### Community 336 - "TestBatch42Rows"
 Cohesion: 0.09
 Nodes (6): load_json(), load_rows(), TestBatch42ClozeSatz, TestBatch42DraftState, TestBatch42Grammar, TestBatch42Rows
 
 ### Community 337 - "build_batch_17_social_topics.py"
-Cohesion: 0.21
-Nodes (22): Batch17Error, build(), _check_unique(), _grammar_block(), _grammar_rows(), _levels(), main(), _mapped_unit() (+14 more)
+Cohesion: 0.17
+Nodes (23): Batch17Error, build(), _check_unique(), _grammar_block(), _grammar_rows(), _levels(), main(), _mapped_unit() (+15 more)
 
 ### Community 338 - "integrate_review_batches.py"
 Cohesion: 0.15
 Nodes (41): _add_mapping(), _assert_new_records(), _atomic_restore(), _atomic_write(), _base_pack_id(), BatchPayload, _csv_text(), _ensure_motifs() (+33 more)
 
 ### Community 339 - "romanize_korean"
-Cohesion: 0.11
-Nodes (6): Return RR-style romanization of `text`, preserving spaces between words. `pos`…, romanize_korean(), The 10 vocab.csv rows sampled as RR-rule-caused romanization defects., One vector per bullet in the C2a brief's rule list., SampledDefectTests, SoundChangeVectorTests
+Cohesion: 0.08
+Nodes (9): Return RR-style romanization of `text`, preserving spaces between words. `pos`…, romanize_korean(), ConsonantTests, Test-vector suite for rr_romanize.romanize_korean (task C2a). Vectors come from…, The 10 vocab.csv rows sampled as RR-rule-caused romanization defects., One vector per bullet in the C2a brief's rule list., SampledDefectTests, SoundChangeVectorTests (+1 more)
 
-### Community 340 - "game_result_recovery.dart"
+### Community 340 - "approved_quiz_view.dart"
 Cohesion: 0.05
-Nodes (39): ../app_error.dart, ../app_loading.dart, game_reward.dart, didChangeDependencies, dispose, _gameAttempt, _gameCompletion, _gameExpired (+31 more)
+Nodes (40): build, _choice, choiceHeights, choiceSize, correctFeedback, correctOption, height, instruction (+32 more)
 
 ### Community 341 - "text_field.dart"
 Cohesion: 0.05
 Nodes (40): GestureTapCallback?, alignLabelWithHint, autocorrect, autofocus, build, controller, counterText, enabled (+32 more)
 
 ### Community 342 - "입문 · 한글 첫 수업부터 자기소개까지"
-Cohesion: 0.05
-Nodes (40): L00.U01 · 하늘·땅·사람, L00.U02 · 입 모양을 그린 자음, L00.U03.1 · 글자 조립, L00.U03.2 · 소리 내어 읽기, L00.U03.3 · 듣고 고르기, L00.U03.4 · 손으로 쓰기, L00.U03.5 · 받아쓰기, L00.U03 · 획을 더해 자음 계열을 만든다 (+32 more)
+Cohesion: 0.04
+Nodes (52): A · 훈민정음 한글 이야기 — 세종이 새 글자를 만든 까닭, B · 같은 ㅇ, 다른 자리, C · 글자가 먼저, 뜻은 나중에, D · 듣고 고르기, 듣고 쓰기, E · U1 혼자 읽기, F · 입 모양에서 자음으로, G · 두 칸으로 나무 읽기, H · 귀와 손으로 다시 해 보기 (+44 more)
 
 ### Community 343 - "build_backlog"
 Cohesion: 0.12
@@ -3971,20 +3982,20 @@ Cohesion: 0.15
 Nodes (19): main(), Path, _sha256(), _expected_image_data_length(), main(), Path, Return width, height, color type, and whether a tRNS chunk is present., Return every App Store screenshot validation issue found in ``path``. (+11 more)
 
 ### Community 348 - "hangul_perturbation.dart"
-Cohesion: 0.09
-Nodes (21): blocklist, _Candidate, candidates, _choGroups, _choNeighbors, count, _jongGroups, _jongNeighbors (+13 more)
+Cohesion: 0.05
+Nodes (38): hangul_util.dart, _addConsonant, addJamo, _addVowel, backspace, _cho, _choToJong, clear (+30 more)
 
 ### Community 349 - "6-1 수업 원고"
 Cohesion: 0.05
 Nodes (37): 1 · 듣기, 1 · 듣기, 1 · 듣기, 1 · 듣기, 1 · 읽기, 1 · 읽기, 1 · 읽기, 1 · 읽기 (+29 more)
 
 ### Community 350 - "book_word_gloss_resolver.dart"
-Cohesion: 0.07
-Nodes (29): _adverbParticleChains, alternativeHeadword, ambiguous, BookWordGlossResolver, _copulaForms, _copulaMatches, _disambiguateNounVerbHomograph, _hangulRun (+21 more)
+Cohesion: 0.03
+Nodes (70): ClozeTopicGroups, countsForLevel, filterItems, groupForTopic, _ordered, partition, _topicToGroup, id (+62 more)
 
-### Community 351 - "app_shell.dart"
-Cohesion: 0.07
-Nodes (27): ../app_shell.dart, ../features/onboarding_v2/first_run_coordinator.dart, ../features/spielprofil/spielprofil_draft.dart, AppShell, _AppShellState, build, createState, dispose (+19 more)
+### Community 351 - "study_evidence_recovery_lifetime_test.dart"
+Cohesion: 0.03
+Nodes (58): AnimatedBuilder, DecoratedBox, RoomLayoutItem, Opacity, package:flutter/gestures.dart, package:ko_lernen_app/widgets/practice_layout.dart, package:ko_lernen_app/widgets/practice_magic.dart, package:ko_lernen_app/widgets/sori/bojagi_reveal.dart (+50 more)
 
 ### Community 352 - "retired_record"
 Cohesion: 0.12
@@ -3995,32 +4006,32 @@ Cohesion: 0.12
 Nodes (30): _auto_voice(), build_manifest(), _candidate_set_hash(), _character_voices(), _json(), main(), _mapping(), Any (+22 more)
 
 ### Community 354 - "_"
-Cohesion: 0.01
-Nodes (179): course_mastery_service.dart, course_progress_service.dart, curriculum_catalog.dart, data_loader.dart, decoration_reward_service.dart, ../features/content_learning/content_learning_catalog.dart, ../features/content_learning/content_learning_models.dart, ../features/content_learning/content_learning_service.dart (+171 more)
+Cohesion: 0.02
+Nodes (87): ../features/onboarding_v2/onboarding_learning_start.dart, getNextLesson, getUserLevel, kind, LessonKind, LessonPath, LessonRecommenderService, level (+79 more)
 
 ### Community 355 - "Batch 11 시나리오 36개 집필 계획"
 Cohesion: 0.05
 Nodes (37): 36칸 확정표, A1 — xpReward 120, A2 — xpReward 140, B1 — xpReward 160, B2 — xpReward 180, Batch 11 시나리오 36개 집필 계획, C1 — xpReward 190, C2 — xpReward 200 (+29 more)
 
-### Community 356 - "scenario_loader.dart"
+### Community 356 - "tts_bundled_manifest.dart"
 Cohesion: 0.02
-Nodes (88): assetPath, _cachedCatalog, CulturalGlossaryRepository, load, _loadSafely, resetForTesting, setLoaderForTesting, candidatesForSlot (+80 more)
+Nodes (105): _currentByStorageKey, currentSurface, storageKey, _storageKeyByCurrent, VocabHeadwordAliases, assetPath, _cachedCatalog, CulturalGlossaryRepository (+97 more)
 
 ### Community 357 - "utils.js"
 Cohesion: 0.09
 Nodes (27): compile, expand, parse, stringify, { assertBoundedAst }, compile(), fill, utils (+19 more)
 
 ### Community 358 - "course_spoken_response.dart"
-Cohesion: 0.07
-Nodes (28): build, _busy, _bytes, CourseResponseReplay, _CourseResponseReplayState, CourseSpokenResponse, _CourseSpokenResponseState, createState (+20 more)
+Cohesion: 0.08
+Nodes (27): build, _busy, _bytes, CourseResponseReplay, _CourseResponseReplayState, CourseSpokenResponse, _CourseSpokenResponseState, createState (+19 more)
 
-### Community 359 - "hanok_asset_store_native.dart"
-Cohesion: 0.07
-Nodes (29): hanok_asset_failure.dart, hanok_asset_manifest.dart, hanok_asset_store.dart, capacity, containsVerified, createHanokAssetStore, _defaultDirectory, _directory (+21 more)
+### Community 359 - "hanok_asset_store.dart"
+Cohesion: 0.09
+Nodes (22): hanok_asset_failure.dart, hanok_asset_manifest.dart, capacity, containsVerified, _files, hanokCacheCapacity, read, reconcile (+14 more)
 
 ### Community 360 - "push_service_test.dart"
-Cohesion: 0.05
-Nodes (38): PushCleanupException, PushOwnershipTransitionException, PushPermissionStatus, StackTrace?, additions, addToken, autoInitFailures, autoInitValues (+30 more)
+Cohesion: 0.04
+Nodes (50): PushCleanupException, PushOwnershipTransitionException, PushPermissionStatus, PushService, PushTokenOwner, ServerConfirmedPreMarkerRejection, package:ko_lernen_app/services/push_service.dart, StackTrace? (+42 more)
 
 ### Community 361 - "practice_character_clip.dart"
 Cohesion: 0.05
@@ -4030,21 +4041,21 @@ Nodes (38): build, _checkImpact, _completion, createState, didChangeDependencies
 Cohesion: 0.05
 Nodes (38): 10. `a2_youtube_send_the_link` · A2, 11. `a2_gaming_cant_connect` · A2, 12. `a2_kpop_concert_queue` · A2, 13. `b1_daily_cut_the_bills` · B1, 14. `b1_friends_he_said_that` · B1, 15. `b1_dating_anniversary_gap` · B1, 16. `b1_youtube_up_all_night` · B1, 17. `b1_gaming_team_voice` · B1 (+30 more)
 
-### Community 363 - "media_lifecycle_test.dart"
+### Community 363 - "a2_draft_rules.py"
 Cohesion: 0.06
-Nodes (36): ManagedMediaStore, package:ko_lernen_app/services/media_mutation_lock.dart, package:ko_lernen_app/services/media_workflow.dart, package:ko_lernen_app/services/word_image_service.dart, _ImageStore, documents, _FailingMigrationStore, main (+28 more)
+Nodes (17): build_helper_word_scanner(), distractor_stem(), distractor_stem_reuse_counts(), _hangul_syllables(), load_nikl_grade_le2(), Counter, Path, Build the "safe word" set for an A2 batch's own helper-word scan: NIKL grade<=2… (+9 more)
 
-### Community 364 - "content_feedback_sheet.dart"
-Cohesion: 0.04
-Nodes (48): _actualOutcomeController, _alternateRoutes, _backOrCancel, _bugFields, _bugFrequency, _bugFrequencyLabel, _bugImpact, _bugImpactLabel (+40 more)
+### Community 364 - "approved_onboarding_games_demo.dart"
+Cohesion: 0.05
+Nodes (39): approved_games_preview_art.dart, approved_games_preview_data.dart, activityIds, _audio, _back, _board, build, _cards (+31 more)
 
 ### Community 365 - "_"
 Cohesion: 0.06
 Nodes (38): Comparable, dart:collection, _, bookmarkHealth, compareTo, due, encoded, entries (+30 more)
 
-### Community 366 - "TestBatch33Cloze"
-Cohesion: 0.08
-Nodes (5): D6 per-batch STEM cap: the word counted with ALL particles and stacked…, D4: N+하다/잘하다 slots may not use an activity noun as distractor., Batch 32 R8 round-3 standing rule, encoded: a distractor must not form a fixed…, Verb rows with a fixed object: every distractor must carry the SAME ending as…, TestBatch33Cloze
+### Community 366 - "account_switch_resolution_harness.dart"
+Cohesion: 0.05
+Nodes (38): AccountReconciliationResult, AccountSwitchCoordinator, AccountSwitchJournal, AccountSwitchCommitEvidence, allowCloud, allowDevice, backfills, catalogFingerprint (+30 more)
 
 ### Community 367 - "practice_history.dart"
 Cohesion: 0.05
@@ -4083,23 +4094,23 @@ Cohesion: 0.10
 Nodes (17): _attributive_candidates(), detect_grammar(), _load_grammar_patterns(), localize_pos_tag(), _localized_pattern_result(), normalize_language(), Any, Dependency-free language handling for deterministic grammar analysis. (+9 more)
 
 ### Community 376 - "cloud_backup_deletion_runtime.test.js"
-Cohesion: 0.07
-Nodes (20): createCloudBackupDeletionRuntime(), createFirestoreCloudBackupStore(), assert, {
+Cohesion: 0.04
+Nodes (24): BACKUP_FIELDS, createCloudBackupDeletionCallable(), createFirestoreCloudBackupStore(), assert, {
   BACKUP_FIELDS,
   BACKUP_ROOTS,
   createCloudBackupDeletionCallable,
   createCloudBackupDeletionRuntime,
   createFirestoreCloudBackupDeletionRepository,
   createFirestoreCloudBackupStore,
-}, createHarness(), { createHmac }, createTransactionalFirestoreHarness(), CursorPagingBackupStore (+12 more)
+}, createHarness(), { createHmac }, createTransactionalFirestoreHarness() (+16 more)
 
 ### Community 377 - "legal.tsx"
 Cohesion: 0.07
 Nodes (20): AccountDeletion(), content, generateMetadata(), Locale, localeFrom(), PageProps, groups, metadata (+12 more)
 
 ### Community 378 - "account_deletion_receipt_recovery_test.dart"
-Cohesion: 0.06
-Nodes (31): _JournalStore, AccountDeletionStatusReceiptStore, AccountOperationResult, ackCalls, ackSawCompletedJournal, clearCompleted, clearPending, clearPrecededRecovery (+23 more)
+Cohesion: 0.04
+Nodes (49): _JournalStore, AccountDeletionStatusReceiptStore, AccountOperationFailure, AccountOperationResult, AccountDeletionJournalStore, AccountDeletionRecoveryException, _SharedPreferencesAccountDeletionJournalStore, package:ko_lernen_app/services/account/account_failure_diagnostics.dart (+41 more)
 
 ### Community 379 - "audit_scenario_quests.py"
 Cohesion: 0.08
@@ -4130,8 +4141,8 @@ Cohesion: 0.05
 Nodes (36): 1. Listen first, 2. A powerful ordering frame, 3. 을/를 when describing what you eat or drink, 4. Change one condition, 5. Sound and rhythm, 6. Read a small menu, 7. Listening mission, 8. Speaking mission (+28 more)
 
 ### Community 387 - "hanok_asset_catalog_upgrade_test.dart"
-Cohesion: 0.05
-Nodes (41): hanok_asset_delivery_test.dart, MemoryHanokAssetStore, package:ko_lernen_app/services/hanok_assets/hanok_asset_delivery.dart, package:ko_lernen_app/services/hanok_assets/hanok_asset_store_native.dart, _FailingRemoveStore, asset, connectivityChecks, _CorruptReadStore (+33 more)
+Cohesion: 0.09
+Nodes (22): hanok_asset_delivery_test.dart, package:ko_lernen_app/services/hanok_assets/hanok_asset_delivery.dart, package:ko_lernen_app/services/hanok_assets/hanok_asset_store_native.dart, bytesByPath, calls, capacity, failFirst, gate (+14 more)
 
 ### Community 388 - "study_library_screen_test.dart"
 Cohesion: 0.05
@@ -4158,16 +4169,18 @@ Cohesion: 0.05
 Nodes (37): 10. `satz_b2_0529` · B2, 11. `satz_b2_0530` · B2, 12. `satz_b2_0531` · B2, 13. `satz_c1_0223` · C1, 14. `satz_c1_0224` · C1, 15. `satz_c1_0225` · C1, 16. `satz_c1_0226` · C1, 17. `satz_c1_0227` · C1 (+29 more)
 
 ### Community 394 - "ContentValidator"
-Cohesion: 0.15
-Nodes (8): ContentValidator, Issue, C9-T0: `usage_notes.json` sidecar (§4-2 depth backfill program). Additive and…, Require the canonical user-reviewed dialogue contract on future scene-…, Require future localization to consume the 32-topic deep-pass corpus., Fail closed on silent gaps in the 32-topic research coverage ledger., Fail-closed cross-check of relevel_ledger.json against the live content it…, 샤드 파일이 자기 레벨만 담고 있는지 — 잘못 라우팅된 append 를 잡는다.
+Cohesion: 0.05
+Nodes (23): IntegrateReviewBatchesTest, skipIf, Build a review-only fixture from the shipped, already-merged tree., UsageNoteContractTest, ContentValidatorTest, T1.7 (b): trim `vocab_a1_0216` out of a temp copy of relevel_ledger.json, load…, T1.7 (c): smalltalk had no legacy-exception tolerance at all before this task;…, ContentValidator (+15 more)
 
 ### Community 395 - "text_paint_evidence.dart"
 Cohesion: 0.06
 Nodes (32): double reportedRequired,, int width,, boxes, _captureFrame, captureTextPaintEvidence, color, description, evaluate (+24 more)
 
-### Community 396 - "dancheong_store.dart"
-Cohesion: 0.09
-Nodes (22): assertCurrent, _changes, code, currentOwner, currentOwnerKey, DancheongStoreError, deleteArtwork, deleteDraft (+14 more)
+### Community 396 - "productive_mastery_service_test.dart"
+Cohesion: 0.05
+Nodes (38): DateTime? occurredAt,
+  bool, DateTime? occurredAt,
+  double, addRole, available, bundle, _connectedEvidenceResult, curriculum, _evidenceFor (+30 more)
 
 ### Community 397 - "Content UI Bible — Hangul Sori"
 Cohesion: 0.06
@@ -4181,25 +4194,25 @@ Nodes (35): @firebase/rules-unit-testing, firebase-tools, dependencies, firebase
 Cohesion: 0.06
 Nodes (35): About, Author, Benchmarks, Better algorithms, Brace Expansion vs. Compilation, Brace matching, Brace matching pitfalls, braces [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=W8YFZ425KND68) [![NPM version](https://img.shields.io/npm/v/braces.svg?style=flat)](https://www.npmjs.com/package/braces) [![NPM monthly downloads](https://img.shields.io/npm/dm/braces.svg?style=flat)](https://npmjs.org/package/braces) [![NPM total downloads](https://img.shields.io/npm/dt/braces.svg?style=flat)](https://npmjs.org/package/braces) [![Linux Build Status](https://img.shields.io/travis/micromatch/braces.svg?style=flat&label=Travis)](https://travis-ci.org/micromatch/braces) (+27 more)
 
-### Community 400 - "spielprofil_contacts.dart"
-Cohesion: 0.02
-Nodes (86): age_gate_service.dart, android, DefaultFirebaseOptions, ios, acceptedAnswers, acceptedVariants, accepts, answer (+78 more)
+### Community 400 - "cloze_loader.dart"
+Cohesion: 0.03
+Nodes (62): course_activity_scope.dart, Vocab, acceptedAnswers, acceptedVariants, accepts, answer, _cache, ClozeLoader (+54 more)
 
-### Community 401 - "test_build_level_bible_tables.py"
-Cohesion: 0.16
-Nodes (9): DeterministicOutputTest, F1RepositorySelectionTest, F6MissingSourcesDirTest, Path, Tests for tool/build_level_bible_tables.py (plan §3.F / §6 T1.4). TDD per the…, Write tiny, schema-matched but wholly synthetic KERIS 사회 CSV / 전국초중등 표준데이터 JSON…, Runs the real generator end-to-end (all of F1/F2/F3/F5/F6/F7/F9), so F6 needs a…, R9: F6's two sources are OPTIONAL -- an absent sources-dir (the normal state on… (+1 more)
+### Community 401 - "onboarding_learning_demo.dart"
+Cohesion: 0.05
+Nodes (38): _animation, _area, beginner, build, _choose, color, _compact, _compactConversation (+30 more)
 
 ### Community 402 - "guide_presentation.dart"
-Cohesion: 0.02
-Nodes (92): guide_presentation.dart, availability, _AvailabilityBadge, build, color, completedLabel, copy, footer (+84 more)
-
-### Community 403 - "account_switch_restart_test.dart"
 Cohesion: 0.06
-Nodes (35): AccountTransitionJournalStore, SharedPreferencesAccountTransitionJournalStore, AccountTransitionJournal, _MemoryJournalStore, allowCommit, backfills, coordinator, currentIsAnonymous (+27 more)
+Nodes (35): actionLabel, actions, actionsTitle, appBarTitle, availabilityLabel, body, categories, completedLabel (+27 more)
+
+### Community 403 - "particle_pop_quest.dart"
+Cohesion: 0.06
+Nodes (35): allowDontKnow, _answerState, audioEnabled, build, _buildSentenceRow, _buildSlot, _checkSelection, _completed (+27 more)
 
 ### Community 404 - "course_study_exercise.dart"
-Cohesion: 0.05
-Nodes (40): course_spoken_response.dart, CourseStudyItem, allowNextAfterReview, _AnswerPage, build, _choice, clipLabel, CourseStudyExercise (+32 more)
+Cohesion: 0.04
+Nodes (46): course_spoken_response.dart, CourseStudyItem, allowNextAfterReview, _AnswerPage, build, _choice, clipLabel, CourseStudyAudioButtons (+38 more)
 
 ### Community 405 - "STEP 3: 앱 콘텐츠 설정 (필수 — 모두 완료해야 출시 가능)"
 Cohesion: 0.06
@@ -4210,8 +4223,8 @@ Cohesion: 0.10
 Nodes (25): Read-only verification of the user's hybrid-material proposal on Sarangchae., light(), Native derivative building production; original architecture and IDs locked., architecture(), bounds(), build(), construction(), fit_camera() (+17 more)
 
 ### Community 407 - "motion.dart"
-Cohesion: 0.02
-Nodes (91): AnimationController, Brightness, asset, assetSize, colors, controllerValue, createState, _ctrl (+83 more)
+Cohesion: 0.05
+Nodes (39): build, _c, cardCurve, cardDuration, child, createState, delay, _delayTimer (+31 more)
 
 ### Community 408 - "문장만 재작성 (34건)"
 Cohesion: 0.06
@@ -4233,13 +4246,16 @@ Nodes (34): 0. 배경 (왜 이 계획인가), 10. 하지 않는 것, 1.1 국가�
 Cohesion: 0.11
 Nodes (30): abandonTtsReplay(), CALLABLE_OPTIONS, claimTtsReplay(), completedTtsReceipt(), completeTtsReplay(), crypto, DEFAULT_DAILY_LIMITS, GRPC_STATUS_NAMES (+22 more)
 
-### Community 413 - "hanok_learning_receipt.dart"
-Cohesion: 0.12
-Nodes (16): defaultScenesPerBeam, earnedExpressionCount, empty, fromSnapshot, hanokExpressionForScenario, HanokLearningReceipt, latestSafeExpressionKo, latestSafeScenarioId (+8 more)
+### Community 413 - "_"
+Cohesion: 0.03
+Nodes (68): course_mastery.dart, curriculum.dart, dancheong,
+  gate,
+  windows,
+  sideBuilding,, hanok_stage.dart, ildu_construction_art.dart, _, CourseMissionStepPlan, displayIndex (+60 more)
 
 ### Community 414 - "data_loader.dart"
-Cohesion: 0.03
-Nodes (63): Grammar, BookGrammarLinks, resolve, targets, unlinkedReasons, asset, _BundledContentCache, DataLoader (+55 more)
+Cohesion: 0.06
+Nodes (34): asset, _BundledContentCache, DataLoader, error, failureMessage, _generation, grammarError, _grammars (+26 more)
 
 ### Community 415 - "book_capture_image_quality.dart"
 Cohesion: 0.09
@@ -4262,8 +4278,8 @@ Cohesion: 0.07
 Nodes (29): add(), changed, clearReactions(), collection, created, createdCollectionIds, createdVariableIds, fontMap (+21 more)
 
 ### Community 421 - "smalltalk_editorial_revisions.py"
-Cohesion: 0.10
-Nodes (25): main(), main(), _phrase(), Any, Resolve an existing text leaf, including objects inside indexed arrays., text_field(), Any, Human-editable source records for the review-only Theme Park Date pack. (+17 more)
+Cohesion: 0.05
+Nodes (43): main(), apply(), _at_path(), _fingerprint(), main(), Any, Path, _read() (+35 more)
 
 ### Community 422 - "build_kkeunmari_pool.py"
 Cohesion: 0.08
@@ -4302,8 +4318,8 @@ Cohesion: 0.06
 Nodes (33): F0.3.silent-or-sounding · ㅇ이 첫자리와 받침에서 하는 일을 구분한다, LQ-03 · 중문간채 착공의 이름표, M01 · 첫자리/받침 ㅇ 지도, M02 · 받침 ㅇ 지도, R 문항, ㅇ의 역할 선택, 강 · RIVER, 공 · BALL (+25 more)
 
 ### Community 431 - "bookshelf_sync_outbox_test.dart"
-Cohesion: 0.09
-Nodes (22): BookshelfSyncOutboxStore, SharedPreferencesBookshelfSyncOutboxStore, _MemoryOutboxStore, _OutboxStore, _MemoryOutboxStore, clearCalls, clearIfMatches, clearStarted (+14 more)
+Cohesion: 0.07
+Nodes (32): BookshelfSyncOutboxStore, BookshelfSyncPending, SharedPreferencesBookshelfSyncOutboxStore, _MemoryOutboxStore, package:ko_lernen_app/services/account/bookshelf_sync_outbox.dart, _OutboxStore, clearIfMatches, main (+24 more)
 
 ### Community 432 - "_"
 Cohesion: 0.06
@@ -4321,9 +4337,9 @@ Nodes (33): _asset_spec(), AssetSpec, build_report(), calculate_gain(), discover
 Cohesion: 0.11
 Nodes (23): defect_status(), header_block(), load_live_cloze(), load_live_satz(), load_live_scenarios(), load_live_vocab(), main(), md_cell() (+15 more)
 
-### Community 436 - "FakeDocumentReference"
-Cohesion: 0.18
-Nodes (3): assert, FakeDocumentReference, FakeWriteBatch
+### Community 436 - "stroke_canvas.dart"
+Cohesion: 0.06
+Nodes (36): build, color, _completeWithoutMotion, _completionNotificationScheduled, createState, _ctrl, didChangeDependencies, didUpdateWidget (+28 more)
 
 ### Community 437 - "인수인계 — 레벨 바이블 완결(336 교수 정보 + 표현 축 신설) 2026-09-09"
 Cohesion: 0.06
@@ -4354,8 +4370,8 @@ Cohesion: 0.06
 Nodes (31): 네 건물 원도면 직접 확인 목록, 10. 원도면 확인으로 정한 적용 범위, 11.1 좌표와 설치 상태, 11.2 부재 접합과 설치 전제, 11.3 공정당 확인할 네 상태, 11. 어긋남을 막는 입체 제작 계약, 12.1 중문채 — `jungmunganchae`, 12.2 아래채 — `araechae` (+23 more)
 
 ### Community 444 - "account_ui_operations.dart"
-Cohesion: 0.02
-Nodes (121): account_failure_diagnostics.dart, account_operation_client.dart, account_switch_coordinator.dart, account_transition_coordinator.dart, apple_oauth_configuration.dart, AuthCredential?, AuthorizationCredentialAppleID, class ExistingAccountLinkConflict extends (+113 more)
+Cohesion: 0.05
+Nodes (46): account_failure_diagnostics.dart, account_switch_coordinator.dart, class ProductionAccountUiOperations, durable_provider_link.dart, google_oauth_client.dart, AccountUiAppleConfigurationMissing, AccountUiCurriculumCatalogLoader, AccountUiLinkBlocked (+38 more)
 
 ### Community 445 - "data_integrity_test.dart"
 Cohesion: 0.09
@@ -4390,12 +4406,12 @@ Cohesion: 0.05
 Nodes (37): attach_matching_particle(), build_helper_word_scanner(), cloze_answer_is_fair(), cloze_answer_syllable_count(), distractor_particle_mismatches(), frame_key(), load_json(), load_nikl_grade1() (+29 more)
 
 ### Community 453 - "account_operation_client_test.dart"
-Cohesion: 0.15
-Nodes (15): AndroidDebugProvider, AndroidPlayIntegrityProvider, AppleAppAttestWithDeviceCheckFallbackProvider, AppleDebugProvider, package:firebase_app_check/firebase_app_check.dart, package:ko_lernen_app/services/account/firebase_app_check_initializer.dart, ReCaptchaV3Provider, call (+7 more)
+Cohesion: 0.07
+Nodes (29): AndroidDebugProvider, AndroidPlayIntegrityProvider, AppleAppAttestWithDeviceCheckFallbackProvider, AppleDebugProvider, activate, debugAppCheckToken, FirebaseAppCheckActivator, FirebaseAppCheckConfigurationException (+21 more)
 
 ### Community 454 - "spielprofil_gateway.dart"
 Cohesion: 0.06
-Nodes (34): ConfirmationResult?, abandon, automatic, automaticVerification, codeSent, confirmSms, _contacts, discardContacts (+26 more)
+Nodes (31): ConfirmationResult?, abandon, automatic, automaticVerification, codeSent, confirmSms, _contacts, discardContacts (+23 more)
 
 ### Community 455 - "표준 성취기준(2020 고시) ↔ 한글소리 단원 대응표"
 Cohesion: 0.06
@@ -4421,9 +4437,9 @@ Nodes (31): A1.2-06-I01 · I / structured, A1.2-06-I02 · I / structured, A1.2-0
 Cohesion: 0.06
 Nodes (31): FirebaseAuthPlatform, FirebaseFunctionsPlatform, FirebasePlatform, HttpsCallablePlatform, MultiFactorPlatform, package:cloud_functions_platform_interface/cloud_functions_platform_interface.dart, package:firebase_auth_platform_interface/firebase_auth_platform_interface.dart, package:firebase_core_platform_interface/firebase_core_platform_interface.dart (+23 more)
 
-### Community 462 - "build_f1"
-Cohesion: 0.15
-Nodes (10): build_f1(), F1Row, GrammarCorrespondence, nikl_source_key(), _nikl_variant_strings(), One exact NIKL-to-app grammar correspondence. ``source_key`` deliberately…, Return the immutable registry key for one original NIKL row. Validation…, F1: every nikl grammar form matched against app grammar ids (plan §6/T1.4 F1).… (+2 more)
+### Community 462 - "mascot_pop.dart"
+Cohesion: 0.06
+Nodes (34): dancheong_burst.dart, _avatar, build, _burstDuration, _BurstFrame, burstOrigin, burstScale, _cancelTimers (+26 more)
 
 ### Community 463 - "picker_recovery_service.dart"
 Cohesion: 0.06
@@ -4439,15 +4455,15 @@ Nodes (31): DancheongFormat, artworkId, borderImage, build, bundle, c, compositi
 
 ### Community 466 - "pack_session_srs_ledger.dart"
 Cohesion: 0.06
-Nodes (32): _canRecordEvidence, evidenceAttempt, expectedPackId, fromRouteArgument, gotIt, isPracticeOnly, isValidForPack, ledger (+24 more)
+Nodes (33): _canRecordEvidence, evidenceAttempt, expectedPackId, fromRouteArgument, gotIt, isPracticeOnly, isValidForPack, ledger (+25 more)
 
 ### Community 467 - "1-2 수업 원고"
 Cohesion: 0.06
 Nodes (32): 1-2 수업 원고, 1 · 듣기, 1 · 듣기, 1 · 듣기, 1 · 읽기, 1 · 읽기, 1 · 읽기, 1 · 읽기 (+24 more)
 
 ### Community 468 - "cloze_prompt.dart"
-Cohesion: 0.07
-Nodes (29): game_layout.dart, ko_wrap.dart, acceptedAnswers, build, candidates, ClozeOptionsList, emph, g (+21 more)
+Cohesion: 0.06
+Nodes (30): game_layout.dart, ko_wrap.dart, acceptedAnswers, allowAnswerAudio, build, candidates, ClozeOptionsList, emph (+22 more)
 
 ### Community 469 - "build_einleitung_figma.js"
 Cohesion: 0.09
@@ -4469,16 +4485,13 @@ Nodes (6): Batch01PreReviewValidationTest, Path, skipIf, Exercise the actual Bat
 Cohesion: 0.17
 Nodes (31): _app_check_token_from_env(), _asset_record(), build_manifest(), _canonical_relative_path(), _check_deadline(), _content_type(), firebase_media_url(), iter_assets() (+23 more)
 
-### Community 474 - "adapterFailure"
-Cohesion: 0.23
-Nodes (23): adapterFailure(), collectionPathsFromPage(), deleteRootAndCleanupReceipts(), newNode(), persistDocumentPage(), persistRootDiscoveryPage(), safeDiscoveryPage(), safeDocumentPage() (+15 more)
+### Community 474 - "createFirestoreDeletionAdapters"
+Cohesion: 0.21
+Nodes (24): createFirestoreDeletionAdapters(), assertActiveLease(), captureCommunityTargets(), completeCollectionIfDrained(), deleteUserTreePage(), markerState(), newNode(), newWork() (+16 more)
 
-### Community 475 - "_"
-Cohesion: 0.05
-Nodes (41): course_mastery.dart, dancheong,
-  gate,
-  windows,
-  sideBuilding,, hanok_stage.dart, ildu_construction_art.dart, CourseUnit, _, a1Ratio, a2Ratio (+33 more)
+### Community 475 - "net_timeout_guard_test.dart"
+Cohesion: 0.06
+Nodes (35): boundedAck, budget, buffer, cleaned, end, false, i, _isDirectlyAwaited (+27 more)
 
 ### Community 476 - "_"
 Cohesion: 0.07
@@ -4504,17 +4517,17 @@ Nodes (30): 0. 한 줄 결론, 10. 검증 기록 (이 세션), 1. 지금 당장 
 Cohesion: 0.09
 Nodes (21): App name, App Store Listing — English, Description, Keywords, Promotional text, Subtitle, What's New in 2.0.5, Deutsch (max. 500 Zeichen) (+13 more)
 
-### Community 482 - "home_action.dart"
-Cohesion: 0.09
-Nodes (21): body, build, _close, closeConfirmBody, closeConfirmLeaveLabel, closingRoute, confirmBody, confirmed (+13 more)
+### Community 482 - "onboarding_v3_demo_support.dart"
+Cohesion: 0.06
+Nodes (35): _audioGeneration, build, children, _content, createState, demoAudioFailed, DemoChoice, DemoChoiceRow (+27 more)
 
 ### Community 483 - "heritage_journey_contract_test.dart"
-Cohesion: 0.11
-Nodes (17): EstateProgressSnapshot, HeritageAvailability, LearningBeatBinding, approvalEvidenceId, _approvedAsset, _approvedBinding, assetAuthority, availability (+9 more)
+Cohesion: 0.06
+Nodes (29): EstateProgressSnapshot, HeritageAssetAuthority, HeritageAvailability, LearningBeatBinding, package:ko_lernen_app/features/onboarding_v2/onboarding_story_catalog_projector.dart, package:ko_lernen_app/models/heritage_journey_contract.dart, approved, assetAuthority (+21 more)
 
-### Community 484 - "c5_scene_assets.dart"
-Cohesion: 0.14
-Nodes (13): all, book, C5SceneAssets, goldAction, goldRegion, hangul, hangulRegion, review (+5 more)
+### Community 484 - "package:flutter/widgets.dart"
+Cohesion: 0.06
+Nodes (27): all, book, C5SceneAssets, goldAction, goldRegion, hangul, hangulRegion, review (+19 more)
 
 ### Community 485 - "TestBatch30Cloze"
 Cohesion: 0.09
@@ -4546,19 +4559,19 @@ Nodes (30): actual_cost(), _audit_instructions(), audit_request_hash(), audit_sc
 
 ### Community 492 - "_"
 Cohesion: 0.06
-Nodes (34): _, _cleanKoreanHead, _cleanMeaning, _emptyParens, _hangul, hangulLineCount, _isKoreanHeadwordLine, _isMostlyKorean (+26 more)
+Nodes (33): _, _cleanKoreanHead, _cleanMeaning, _emptyParens, _hangul, hangulLineCount, _isKoreanHeadwordLine, _isMostlyKorean (+25 more)
 
-### Community 493 - "docs/README.md"
-Cohesion: 0.07
-Nodes (22): 공공누리 제1유형 자료의 예외, 금지 입력, 기존 데이터, 목적, 작성과 검수, 콘텐츠 출처 격리 정책, 허용 입력, 허용되는 격리 감사 (+14 more)
+### Community 493 - "기능 보존과 워크트리 정리 정본"
+Cohesion: 0.15
+Nodes (11): R16 실행 연결 및 추가 정리 (2026-11-26), 기능 보존과 워크트리 정리 정본, 보존된 범위, 복원 절차, 삭제 조건과 유지할 의존성, 원격 검증 및 이번 삭제 결과, 원격 보관 위치, 일두고택 R16 제작 정본 (+3 more)
 
 ### Community 494 - "_load_json"
 Cohesion: 0.16
 Nodes (5): _load_json(), _load_vocab_rows(), Path, TestBatch30Packs, TestBatch30Satz
 
 ### Community 495 - "curriculum_alignment_registry.dart"
-Cohesion: 0.07
-Nodes (28): ../../data/curriculum_alignment_registry.dart, _cefrCompanionVolume2020, _courseStarts, _domainsForLevel, listeningStatementMatching, _niklStandardCurriculum2020, productionCurriculumAlignmentRegistry, productionCurriculumClaimValidator (+20 more)
+Cohesion: 0.09
+Nodes (21): _cefrCompanionVolume2020, _courseStarts, _domainsForLevel, listeningStatementMatching, _niklStandardCurriculum2020, productionCurriculumAlignmentRegistry, productionCurriculumClaimValidator, productionCurriculumPromotionAuthority (+13 more)
 
 ### Community 496 - "20261104-story-only/README.md"
 Cohesion: 0.07
@@ -4578,15 +4591,15 @@ Nodes (25): ACCESS_ENVIRONMENTS, {createHash}, millis(), resolveAccess(), subjec
 
 ### Community 500 - "learning_semantic_contract.dart"
 Cohesion: 0.07
-Nodes (29): learner_level.dart, action, aligned, allowedMutations, bookmark, browseLevel, BrowseLevelIntent, courseStart (+21 more)
+Nodes (28): action, aligned, allowedMutations, bookmark, browseLevel, BrowseLevelIntent, courseStart, CourseStartLevelIntent (+20 more)
 
 ### Community 501 - "confirmed_choice_action.dart"
 Cohesion: 0.05
 Nodes (43): BuildContext?, ConfirmedLocalChoiceOperation, _acceptsInput, active, _assertCurrentGeneration, _buildFeedback, ConfirmedChoiceFamily, ConfirmedChoiceTarget (+35 more)
 
 ### Community 502 - "productive_assessment_service_test.dart"
-Cohesion: 0.08
-Nodes (24): ProductiveAssessmentDefinition, ProductiveOralProductionAuthority, _AdvancedFixture, assess, assessUnscripted, calls, catalog, connected (+16 more)
+Cohesion: 0.07
+Nodes (26): ProductiveAssessmentDefinition, package:ko_lernen_app/models/can_do_segment.dart, package:ko_lernen_app/models/productive_mastery.dart, _AdvancedFixture, assess, assessUnscripted, calls, catalog (+18 more)
 
 ### Community 503 - "build_pool.py"
 Cohesion: 0.11
@@ -4622,7 +4635,7 @@ Nodes (6): load_json(), load_rows(), TestBatch45ClozeSatz, TestBatch45DraftState
 
 ### Community 511 - "devDependencies"
 Cohesion: 0.12
-Nodes (17): braces, @cloudflare/vite-plugin, devDependencies, braces, @cloudflare/vite-plugin, react-server-dom-webpack, @types/node, @types/react-dom (+9 more)
+Nodes (17): braces, @cloudflare/vite-plugin, devDependencies, braces, @cloudflare/vite-plugin, react-server-dom-webpack, @tailwindcss/postcss, @types/node (+9 more)
 
 ### Community 512 - "시즌1 이야기 연결 목업 — 15개 상태"
 Cohesion: 0.07
@@ -4641,8 +4654,8 @@ Cohesion: 0.07
 Nodes (28): 가방이 무겁다 (`vocab_a2_0338`), 갈아타다 (`vocab_b1_0143`), 같이 자면 (`vocab_b1_0331`), 거스름돈 (`vocab_b1_0138`), 결혼기념일 (`vocab_b1_0182`), 고장 부위 (`vocab_b1_0440`), 기간 (`vocab_b1_0236`), 기념품 (`vocab_b1_0115`) (+20 more)
 
 ### Community 516 - "A1.1-01 · 처음 만난 사람과 다시 묻기"
-Cohesion: 0.07
-Nodes (28): A1.1-01-I01, A1.1-01-I02, A1.1-01-I03, A1.1-01-I04, A1.1-01-P01, A1.1-01-P02, A1.1-01-P03, A1.1-01-P04 (+20 more)
+Cohesion: 0.09
+Nodes (23): A1.1-01-I01, A1.1-01-I02, A1.1-01-I03, A1.1-01-I04, A1.1-01-P01, A1.1-01-P02, A1.1-01-P03, A1.1-01-P04 (+15 more)
 
 ### Community 517 - "문항·도움·오답·회상"
 Cohesion: 0.07
@@ -4677,21 +4690,21 @@ Nodes (21): AppleRevocationError, createAppleRevocationAdapter(), createClientSe
 Cohesion: 0.10
 Nodes (23): AssetFetcher, contentSecurityPolicy(), createNonce(), Env, ExecutionContext, securedGalleryDocuments, withSecurityHeaders(), worker (+15 more)
 
-### Community 524 - "course_mission_navigation.dart"
-Cohesion: 0.03
-Nodes (73): id, nameDe, nameEn, nameFor, nameKo, profileFor, profiles, ScenarioCharacterCatalog (+65 more)
+### Community 524 - "batchim_drop_quest.dart"
+Cohesion: 0.06
+Nodes (33): _addBatchim, allowDontKnow, _audioKo, BatchimDropQuest, _BatchimDropQuestState, build, _buildChips, _buildSyllableRow (+25 more)
 
 ### Community 525 - "audit_grammar_card_faces.py"
-Cohesion: 0.12
-Nodes (22): audit(), derive_faces(), GrammarCardFaces, group_by_level(), level_summary(), load_rows(), main(), Path (+14 more)
+Cohesion: 0.22
+Nodes (17): audit(), derive_faces(), GrammarCardFaces, group_by_level(), level_summary(), load_rows(), main(), Path (+9 more)
 
 ### Community 526 - "SceneContractTest"
 Cohesion: 0.08
 Nodes (9): build(), main(), Any, Path, _sort_key(), _to_record(), authored_levels(), BuildOutputTest (+1 more)
 
-### Community 527 - "SceneContractTest"
+### Community 527 - "quest"
 Cohesion: 0.08
-Nodes (9): build(), main(), Any, Path, _sort_key(), _to_record(), BuildOutputTest, SceneContractTest (+1 more)
+Nodes (17): build(), main(), Any, Path, _sort_key(), _to_record(), build(), main() (+9 more)
 
 ### Community 528 - "c2d2_build_jin_packet.py"
 Cohesion: 0.12
@@ -4745,9 +4758,9 @@ Nodes (15): _quota_gate(), AccountUnavailable, FirestoreIdempotencyGate, Firesto
 Cohesion: 0.07
 Nodes (26): gye.dart, currentSchemaVersion, decorationSlug, GyeDedicationState, hashCode, isActive, _isSafeIdentifier, _isSafeMembershipId (+18 more)
 
-### Community 541 - "_"
-Cohesion: 0.11
-Nodes (19): curriculum.dart, _, CourseMissionStepPlan, displayIndex, fromLinks, index, link, progress (+11 more)
+### Community 541 - "package:firebase_auth/firebase_auth.dart"
+Cohesion: 0.06
+Nodes (30): account_operation_client.dart, cloud_backup_deletion.dart, FirebaseAuthException, AccountFailureReason, classifyAccountFailure, _configuration, _configured, credentialFromResult (+22 more)
 
 ### Community 542 - "scripts"
 Cohesion: 0.07
@@ -4763,7 +4776,7 @@ Nodes (27): _byTermId, CulturalGlossaryCopy, CulturalGlossarySource, decorationS
 
 ### Community 545 - "hanok_turntable_2d.dart"
 Cohesion: 0.05
-Nodes (39): ../../data/ildu_turntable_catalog.dart, HanokAssetDelivery, build, cacheWidth, createState, delivery, didUpdateWidget, direction (+31 more)
+Nodes (38): ../../data/ildu_turntable_catalog.dart, build, cacheWidth, createState, delivery, didUpdateWidget, direction, _dragAccumulator (+30 more)
 
 ### Community 546 - "quest.dart"
 Cohesion: 0.07
@@ -4773,41 +4786,41 @@ Nodes (27): active, completed, completedAtIso, completionVerified, contains, cur
 Cohesion: 0.07
 Nodes (27): SoriActivityColorRole, action, ActivityIconFallback, activityIllustrationAsset, book, build, card, coffee (+19 more)
 
-### Community 548 - "hangul_composer.dart"
-Cohesion: 0.10
-Nodes (19): hangul_util.dart, Iterable, _addConsonant, addJamo, _addVowel, backspace, _cho, _choToJong (+11 more)
+### Community 548 - "media_cleanup_gate.dart"
+Cohesion: 0.06
+Nodes (30): account_transition_coordinator.dart, account_transition_journal.dart, cloud_write_session.dart, CloudRestoreComponentResult, CloudRestoreResult, hasRemoteData, status, CloudWriteResult (+22 more)
 
-### Community 549 - "List"
-Cohesion: 0.00
-Nodes (472): bookshelf_screen.dart, hard_choice_quiz_screen.dart, hard_words_screen.dart, assetFor, _assetRoot, dedicatedPackIds, hasDedicatedArtwork, originalAssetFor (+464 more)
+### Community 549 - "stats_screen.dart"
+Cohesion: 0.03
+Nodes (73): action, build, busy, _busyPacks, createState, decimal, delivery, _deliveryChanged (+65 more)
 
-### Community 550 - "account_reconciliation_field_policy.dart"
-Cohesion: 0.07
-Nodes (25): ../grammar_plan_service.dart, AccountReconciliationFieldPolicy, _date, _ids, mergeGrammarPlan, mergeLearnerGoal, mergeStudyLog, mergeWallet (+17 more)
+### Community 550 - "tts_installation_id.dart"
+Cohesion: 0.06
+Nodes (31): FlutterSecureStorage, buildTtsCallableData, _cached, getOrCreate, _inFlight, _loadOrCreate, read, SecureTtsInstallationIdStore (+23 more)
 
 ### Community 551 - "build_einleitung_companion_flow.js"
 Cohesion: 0.08
 Nodes (22): add(), back, cards, cardsNone, cardsSet, changed, clearReactions(), collection (+14 more)
 
 ### Community 552 - "stone_shape_r11.py"
-Cohesion: 0.12
-Nodes (31): array(), build(), make_material(), Closed native roof cap using the user's exact front and side design. Image-…, smooth(), _bounds(), _closed_edges(), _cross() (+23 more)
+Cohesion: 0.15
+Nodes (27): array(), _bounds(), _closed_edges(), _cross(), _deform_coordinates(), _dot(), _joint_delta(), _joint_warp() (+19 more)
 
 ### Community 553 - "normalize_stamp_asset.dart"
 Cohesion: 0.07
 Nodes (27): _Bounds, _canvasSize, center, centerX, centerY, cropped, cropX, cropY (+19 more)
 
 ### Community 554 - "audit_content_text.py"
-Cohesion: 0.13
-Nodes (18): build_inventory(), collect_copy_leaves(), ContentSurface, find_incomplete_language_triplets(), _level_counts(), main(), _print_human(), Any (+10 more)
+Cohesion: 0.08
+Nodes (27): build_inventory(), collect_copy_leaves(), ContentSurface, find_incomplete_language_triplets(), _level_counts(), main(), _print_human(), Any (+19 more)
 
 ### Community 555 - "audit_game_loader_coverage.py"
 Cohesion: 0.16
 Nodes (19): _app_call_site(), _coverage_errors(), _distribution(), _level(), LoaderCoverageAudit, main(), _mapped_unit(), _pack_base() (+11 more)
 
-### Community 556 - "F9HeadwordEmbeddedGrammarAgreementTest"
-Cohesion: 0.13
-Nodes (4): F9HeadwordEmbeddedGrammarAgreementTest, LiveA1CorpusGuardTest, After the C2d rewrite, every A1 row in the three corpora must be grammar-clean…, F9 (Jin ruling 2026-09-16, extended round 2): tools/content_factory/…
+### Community 556 - "ambient_particles.dart"
+Cohesion: 0.06
+Nodes (31): Brightness, _AmbientPainter, AmbientParticles, _AmbientParticlesState, brightness, build, _c, colorIdx (+23 more)
 
 ### Community 557 - "batch_10_scene_scripts.py"
 Cohesion: 0.12
@@ -4879,7 +4892,7 @@ Nodes (25): _blankStringsAndComments, c, _callSpans, clean, end, entries, _expec
 
 ### Community 574 - "privacy_preferences_platform.dart"
 Cohesion: 0.06
-Nodes (35): _HeldAnalytics, applied, calls, clear, commitBeforeFailure, deleteEntered, deleteRelease, deleteUnsentReports (+27 more)
+Nodes (33): applied, calls, clear, commitBeforeFailure, deleteEntered, deleteRelease, deleteUnsentReports, disable (+25 more)
 
 ### Community 575 - "deck_coach.dart"
 Cohesion: 0.08
@@ -4898,8 +4911,8 @@ Cohesion: 0.15
 Nodes (32): activate(), ActivationRefused, _asset_block(), _atomic_replace(), DeliveryError, ensure_non_main_worktree(), _git_output(), hybrid_pubspec() (+24 more)
 
 ### Community 579 - "pack_completion_record.dart"
-Cohesion: 0.08
-Nodes (25): bool justCleared,, after, boss, bossAccuracy, boxKey, courseContext, courseKeys, decode (+17 more)
+Cohesion: 0.07
+Nodes (26): bool justCleared,, after, boss, bossAccuracy, boxKey, courseContext, courseKeys, decode (+18 more)
 
 ### Community 580 - "progress_meter.dart"
 Cohesion: 0.06
@@ -4941,9 +4954,9 @@ Nodes (26): M01 · ㅃ 지도, M02 · ㅆ 지도, M03 · ㅉ 지도, R 문항, �
 Cohesion: 0.08
 Nodes (26): LQ-03 · 중문간채 착공의 이름표, M01 · 첫자리/받침 ㅇ 지도, M02 · 받침 ㅇ 지도, R 문항, ㅇ의 역할 선택, 강 · RIVER, 공 · BALL, 다음 날 복습 R (+18 more)
 
-### Community 590 - "splash_screen.dart"
-Cohesion: 0.11
-Nodes (18): ../features/onboarding_v2/first_run_runtime.dart, ../features/onboarding_v2/onboarding_rollout_service.dart, build, createState, displayDuration, firstRunCoordinator, gateTimeout, initState (+10 more)
+### Community 590 - "c_objects.dart"
+Cohesion: 0.07
+Nodes (30): c_palette.dart, actionFocus, actionFocusChanged, active, build, CArrow, CBrandWordmark, CLantern (+22 more)
 
 ### Community 591 - "일두고택 V3 건물별 가변 공정·문화 Lernpfad 설계"
 Cohesion: 0.08
@@ -4990,12 +5003,12 @@ Cohesion: 0.14
 Nodes (17): KoreanAnalysisTextQualityTest, Regression tests for bilingual OCR text preparation., contains_hangul(), _filter_supported_characters(), _is_forbidden_format_character(), _is_supported_character(), prepare_korean_analysis_text(), PreparedKoreanText (+9 more)
 
 ### Community 602 - "mission_recommender.dart"
-Cohesion: 0.05
-Nodes (46): courseLevel, CoursePick, currentUnit, dueCount, end, fraction, HangulIntroPick, i (+38 more)
+Cohesion: 0.06
+Nodes (35): checkpoint, courseLevel, currentUnit, dueCount, end, fraction, HangulIntroPick, i (+27 more)
 
-### Community 603 - "speed_match_screen.dart"
-Cohesion: 0.02
-Nodes (82): class _SpeedMatchScreenState extends State, accent, _acceptsInput, _active, _all, _allLevels, _applyPendingSlotCount, _applySlotCount (+74 more)
+### Community 603 - "kkeunmari_screen.dart"
+Cohesion: 0.01
+Nodes (229): ../app_loading.dart, class _KkeunmariScreenState extends State, class _SpeedMatchScreenState extends State, custom_pack_corpus_resolver.dart, kkeunmari_engine.dart, SilbenPuzzle, _abandonTracker, _acceptsInput (+221 more)
 
 ### Community 604 - "ildu_anchor_placement_service.dart"
 Cohesion: 0.08
@@ -5005,9 +5018,9 @@ Nodes (25): anchorId, copyWith, direction, halfHeight, halfWidth, IlDuAnchorPlac
 Cohesion: 0.08
 Nodes (25): Commit, Concerns and external gates, Created, Files, Finding resolved, Findings resolved, Fix-round commit, Fix-round commit (+17 more)
 
-### Community 606 - "_"
-Cohesion: 0.11
-Nodes (19): ildu_r16_art.dart, _, asset, assetPath, bytes, canonicalPromotionSha256, foreground, fromJson (+11 more)
+### Community 606 - "mascot.dart"
+Cohesion: 0.06
+Nodes (30): animate, _assetFor, build, _buildPose, createState, didChangeDependencies, didUpdateWidget, dispose (+22 more)
 
 ### Community 607 - "3-1 수업 원고"
 Cohesion: 0.07
@@ -5018,8 +5031,8 @@ Cohesion: 0.30
 Nodes (11): check_declared_metadata(), check_dependency_order(), check_nested_fields(), check_reference_order(), check_transfer_targets(), grammar_key(), GrammarIndex, has_text() (+3 more)
 
 ### Community 609 - ".load"
-Cohesion: 0.06
-Nodes (37): audit(), grammar_lookup(), learner_text(), main(), Screen the practice and assessment texts of legacy skill tasks for follow-up…, Keep instructions, feedback, prompts, input and answer options distinguishable., GrammarIndex, load_character_names() (+29 more)
+Cohesion: 0.07
+Nodes (28): load_character_names(), load_f9_headword_embedded_grammar(), load_grammar_rows(), load_level_exceptions(), load_nikl_grammar_rows(), Path, Every `recurringCharacters[].displayNames.ko` name from…, Read assets/data/grammar.csv (id, level, pattern, ...). (+20 more)
 
 ### Community 610 - "3-2 수업 원고"
 Cohesion: 0.07
@@ -5033,13 +5046,13 @@ Nodes (10): _build_minimal_xlsx(), _escape(), GradeParsingTests, IngestIntegrati
 Cohesion: 0.08
 Nodes (24): b2EligibleStage, b2OwnedStage, balance, claims, completedSourceIds, copyWith, decode, dominates (+16 more)
 
-### Community 613 - "SmalltalkEditorialSuccessionTest"
-Cohesion: 0.11
-Nodes (10): enrich_phrase(), is_complete_turn(), load_source(), main(), Any, validate(), Exact successors cannot silently approve a new route or overwrite live copy., The follow-up simplifications extend, rather than rewrite, old evidence. (+2 more)
+### Community 613 - "account_transition_journal.dart"
+Cohesion: 0.06
+Nodes (31): account_switch_resolution.dart, AccountSwitchResolutionConsent, AccountReplacementPhase, copyWith, currentVersion, fromJson, fromSession, maxLocalCustomPackBaseIdBytes (+23 more)
 
-### Community 615 - "ContentValidatorTest"
-Cohesion: 0.20
-Nodes (3): ContentValidatorTest, T1.7 (b): trim `vocab_a1_0216` out of a temp copy of relevel_ledger.json, load…, T1.7 (c): smalltalk had no legacy-exception tolerance at all before this task;…
+### Community 615 - "cloud_write_session.dart"
+Cohesion: 0.06
+Nodes (30): CloudWriteSession? get, acquire, assertCurrent, _changes, clear, CloudWriteFence, CloudWriteMode, CloudWriteSessionSynchronizer (+22 more)
 
 ### Community 616 - "KoreanProofreadingGatewayImpl"
 Cohesion: 0.14
@@ -5062,8 +5075,8 @@ Cohesion: 0.14
 Nodes (24): Corpus, _clause_count(), depth_fields(), example_richness(), grammar_coverage(), grammar_sample(), _is_content_eojeol(), main() (+16 more)
 
 ### Community 621 - "relevel_vocab.py"
-Cohesion: 0.16
-Nodes (17): check_target_level_grammar(), _ledger_record(), load_batch(), load_vocab(), main(), migrate(), Any, Path (+9 more)
+Cohesion: 0.19
+Nodes (15): check_target_level_grammar(), load_batch(), load_vocab(), main(), migrate(), Any, Path, Post-apply gate (Fable R8/R9, 2026-09-16): for every id this batch moved… (+7 more)
 
 ### Community 622 - "HANGUL SORI — Design Tokens"
 Cohesion: 0.08
@@ -5131,17 +5144,17 @@ Nodes (28): 1 · 듣기, 1 · 듣기, 1 · 읽기, 1 · 읽기, 1 · 읽기, 1 �
 Cohesion: 0.07
 Nodes (30): dokkaebi_flame_frame.dart, build, _completion, createState, didChangeDependencies, didUpdateWidget, dispose, DokkaebiIntro (+22 more)
 
-### Community 638 - "quest"
-Cohesion: 0.16
-Nodes (9): build(), main(), Any, Path, _sort_key(), _to_record(), Any, quest() (+1 more)
+### Community 638 - "first_link_backfill.dart"
+Cohesion: 0.07
+Nodes (29): first_link_backfill_journal.dart, activate, backfill, base64UrlEncode, begin, _blockedOrStale, bytes, createSecureFirstDurableLinkBackfillToken (+21 more)
 
-### Community 639 - "cultural-glossary.tsx"
-Cohesion: 0.14
-Nodes (13): AnalyticsPageViews(), CookiebotConsentScripts(), chrome, CulturalCatalog, CulturalCopy, CulturalEntry, CulturalGlossaryContext, CulturalGlossaryContextValue (+5 more)
+### Community 639 - "listening_playback_controller.dart"
+Cohesion: 0.07
+Nodes (28): currentIndex, dispose, _disposed, enterReview, expandedTranslations, _generation, isPlaying, _legacyVoiceForLine (+20 more)
 
 ### Community 640 - "scenario_write_after_roleplay_card_test.dart"
 Cohesion: 0.10
-Nodes (19): KoreanProofreadingResult, app, availability, check, close, download, downloadAvailability, downloadCalls (+11 more)
+Nodes (19): KoreanProofreadingAvailability, app, availability, check, close, download, downloadAvailability, downloadCalls (+11 more)
 
 ### Community 641 - "Task 3 보고서 — `vocab_pack_screen` 다음 카드/문항 프리페치"
 Cohesion: 0.08
@@ -5166,10 +5179,6 @@ Nodes (25): 10. `satz_b2_0153` · B2, 11. `satz_b2_0154` · B2, 12. `satz_b2_015
 ### Community 646 - "Smalltalk (24)"
 Cohesion: 0.08
 Nodes (25): 10. `smalltalk_c1_0034` · C1, 11. `smalltalk_c1_0035` · C1, 12. `smalltalk_c1_0036` · C1, 13. `smalltalk_c1_0037` · C1, 14. `smalltalk_c1_0038` · C1, 15. `smalltalk_c1_0039` · C1, 16. `smalltalk_c1_0040` · C1, 17. `smalltalk_c2_0033` · C2 (+17 more)
-
-### Community 647 - "EditorialSuccessorChainTest"
-Cohesion: 0.13
-Nodes (4): row(), CanDoEditorialHistoryTest, Exact source lineage and published descriptors preserve approved routes., EditorialSuccessorChainTest
 
 ### Community 648 - "ildu_r16_process_image.dart"
 Cohesion: 0.09
@@ -5211,9 +5220,9 @@ Nodes (23): A2.1-01-I01 · I / structured, A2.1-01-I02 · I / structured, A2.1-0
 Cohesion: 0.08
 Nodes (23): F0.4.small-pair · ㅒ·ㅖ를 기본·이중 모음과 비교한다, M01 · ㅒ 지도, M02 · ㅖ 지도, 걔는 이해용 예시로만 보기, 기존 콘텐츠 연결, 다음 날 복습 R, 다음 날 실제 문항, 도움 연습 (+15 more)
 
-### Community 658 - "dart:math"
-Cohesion: 0.01
-Nodes (142): c_materials.dart, dart:math, ../../data/sticker_catalog.dart, ../../l10n/sticker_localizations.dart, center, CircleStroke, hangulStrokes, LineStroke (+134 more)
+### Community 658 - "cloze_game_screen.dart"
+Cohesion: 0.02
+Nodes (112): class _ClozeGameScreenState extends State, class _SatzArcadeScreenState extends State, ../data/cloze_topic_groups.dart, generated/app_localizations.dart, ../l10n/cloze_topic_group_localizations.dart, ClozeTopicGroupId, ClozeTopicGroupLocalizations, localizedDescription (+104 more)
 
 ### Community 659 - "듣기 카테고리 카드 아트 명세 — 72장"
 Cohesion: 0.08
@@ -5244,12 +5253,13 @@ Cohesion: 0.12
 Nodes (15): ChaekgadoCompartment, chaekgadoImageKeyForShelf, chaekgadoShelfId, ChaekgadoSlot, chaekgadoSlotLabel, chaekgadoSlotShortLabel, count, imageKey (+7 more)
 
 ### Community 666 - "cloud_backup_deletion_runtime.js"
-Cohesion: 0.14
-Nodes (22): assertBackupPath(), assertParentChild(), assertRequest(), authorizationHeader(), BACKUP_FIELDS, BACKUP_ROOTS, BoundaryFailure, CALLABLE_OPTIONS (+14 more)
+Cohesion: 0.15
+Nodes (41): assertBackupPath(), assertParentChild(), assertRequest(), authorizationHeader(), BACKUP_ROOTS, BoundaryFailure, CALLABLE_OPTIONS, createCloudBackupDeletionRuntime() (+33 more)
 
-### Community 667 - "createFirestoreDeletionAdapters"
-Cohesion: 0.20
-Nodes (21): createFirestoreDeletionAdapters(), assertActiveLease(), captureCommunityTargets(), completeCollectionIfDrained(), deleteUserTreePage(), markerState(), newWork(), nextPendingNode() (+13 more)
+### Community 667 - "dialog.dart"
+Cohesion: 0.07
+Nodes (29): AlignmentGeometry, Clip, Color? barrierColor,
+  bool, actions, actionsPadding, alignment, backgroundColor, barrierColor (+21 more)
 
 ### Community 668 - "deletion_adapters.test.js"
 Cohesion: 0.12
@@ -5262,9 +5272,9 @@ Nodes (7): clone(), {
 Cohesion: 0.17
 Nodes (16): generateMetadata(), PublicArtwork(), languageChoice(), motifs, PublicManifest, publicSnapshot, segmenter, templateChoice() (+8 more)
 
-### Community 670 - "load_grammar_correspondences"
-Cohesion: 0.23
-Nodes (8): load_grammar_correspondences(), Load and validate the explicit semantic correspondence registry. The registry…, GrammarCorrespondenceValidationTest, The semantic registry must fail closed instead of inflating F1., GrammarCorrespondenceCatalogTest, Path, Regression tests for the reviewed semantic grammar correspondence catalog., _read_csv()
+### Community 670 - "hangul_start_progress.dart"
+Cohesion: 0.07
+Nodes (29): catalog_history_lease.dart, hangul_foundation_catalog.dart, HangulFoundation, catalog, _check, complete, completed, completedCount (+21 more)
 
 ### Community 671 - "check_style_conformance.py"
 Cohesion: 0.13
@@ -5291,12 +5301,12 @@ Cohesion: 0.13
 Nodes (15): anchor_resolution_index(), direct_ko_review_index(), _embedded_korean_is_intentional(), load_json(), main(), Any, Path, qa_findings_for() (+7 more)
 
 ### Community 677 - "rr_romanize.py"
-Cohesion: 0.20
-Nodes (14): _apply_sound_changes(), _decode(), find_h_boundary_words(), is_cheoneon_pos(), _liaise(), Revised Romanization (RR) engine for Hangul Sori vocab content. Implements 국어의…, True when `pos` (pos_de or pos_en) reads as 체언 (noun-like, does not conjugate)…, Split `word` into hangul-run segments; each run is a list of [cho, jung, jong]… (+6 more)
+Cohesion: 0.13
+Nodes (22): _load_rows(), main(), _manual_review_rows(), Return (new_rows, changes, held, overridden). Codex P1 (PR #327): a row flagged…, regenerate(), _write_report(), _apply_sound_changes(), _decode() (+14 more)
 
-### Community 678 - "TestBatch34Cloze"
-Cohesion: 0.11
-Nodes (3): D6 per-batch STEM cap: the word counted with ALL particles and stacked…, Verb rows with a fixed object: every distractor must carry the SAME ending as…, TestBatch34Cloze
+### Community 678 - "_"
+Cohesion: 0.08
+Nodes (27): _, _analytics, _apply, build, _changed, child, _confirmed, _ConsentInviteBody (+19 more)
 
 ### Community 680 - "Handoff: 한옥 자산을 스킬로 다시 실측한 인수인계"
 Cohesion: 0.09
@@ -5304,7 +5314,7 @@ Nodes (23): Architecture Overview, Assumptions Made, Blockers/Open Questions, Co
 
 ### Community 681 - "access_snapshot_controller.dart"
 Cohesion: 0.07
-Nodes (26): checkpoint, create, dispose, _disposed, environment, _highWaterWall, invalidateIdentity, key (+18 more)
+Nodes (29): AccessSnapshotStore, checkpoint, create, dispose, _disposed, environment, _highWaterWall, invalidateIdentity (+21 more)
 
 ### Community 682 - "조이(Joy) — 외형·치수·재질·연기 제작 명세"
 Cohesion: 0.09
@@ -5415,16 +5425,16 @@ Cohesion: 0.15
 Nodes (19): crypto, decodeBase64(), expiryMillis(), idempotencyExpiresAt(), invalidRequest(), isPendingPronunciationReplay(), nextQuotaState(), parseAzureAssessment() (+11 more)
 
 ### Community 709 - "visitor-studio.tsx"
-Cohesion: 0.17
-Nodes (12): Border, Template, parseVisitorDraft(), segmenter, VisitorDraft, frameSources, image(), renderVisitor() (+4 more)
+Cohesion: 0.14
+Nodes (15): Border, Template, parseVisitorDraft(), segmenter, VisitorDraft, frameSources, image(), renderVisitor() (+7 more)
 
 ### Community 710 - "hangul_data.dart"
 Cohesion: 0.09
 Nodes (22): composition, consonants, descriptionDe, descriptionEn, descriptionFor, exampleDe, exampleEn, exampleFor (+14 more)
 
-### Community 711 - "today_guide_section.dart"
-Cohesion: 0.10
-Nodes (21): guide_progress_service.dart, guide_runtime.dart, GuideProgressService get, build, createState, _dismiss, _dismissedStatus, _dismissInFlight (+13 more)
+### Community 711 - "편집 읽기 기록"
+Cohesion: 0.08
+Nodes (26): 2026-11-06 재개 뒤 전편 읽기, 2026-11-14 재개와 편집, 2026-11-15 첫 책 3단원·A1.1-01 교차 교정 완료, A2.1-01 예약 변경, A2.1-02 물건 교환, A2.1-03 교통 안내, A2.1-04 — 허가와 금지, A2.1-05 — 사진을 구별하는 수식 (+18 more)
 
 ### Community 712 - "run_persona_culture_authoring.py"
 Cohesion: 0.34
@@ -5432,7 +5442,7 @@ Nodes (22): _glossary_ids(), _known_support_role_ids(), main(), _nonempty_text()
 
 ### Community 713 - "../../l10n/generated/app_localizations.dart"
 Cohesion: 0.01
-Nodes (316): activity_illustration.dart, button.dart, card.dart, chip.dart, ildu_r16_process_image.dart, ../../l10n/generated/app_localizations.dart, level_chip.dart, _learn (+308 more)
+Nodes (450): activity_illustration.dart, button.dart, card.dart, celebration.dart, character_clip.dart, chip.dart, content_feedback_card.dart, dancheong_stamp.dart (+442 more)
 
 ### Community 714 - "apply_riso_v2.py"
 Cohesion: 0.18
@@ -5442,9 +5452,9 @@ Nodes (22): _discover_batch_targets(), _edge_bleed(), _grain_delta(), _luma(), m
 Cohesion: 0.09
 Nodes (22): `flutter analyze --no-pub`, `.github/scripts/ci_scope.py`, `.github/scripts/test_ci_scope.py`, `.github/workflows/ci.yml`, graphify 결과, l10n 재생성, `lib/services/tts_service.dart` (4개 충돌 블록, 모두 "양쪽 추가"), `lib/widgets/sori/speakable.dart` (+14 more)
 
-### Community 716 - "cloud_write_session.dart"
+### Community 716 - "pack_sync_queue.dart"
 Cohesion: 0.02
-Nodes (94): CloudWriteSession? get, ../../firebase_options.dart, GoogleSignIn, acquire, assertCurrent, _changes, clear, CloudWriteFence (+86 more)
+Nodes (119): access_snapshot_controller.dart, account/cloud_write_session.dart, firestore_progress_service.dart, GoogleSignIn, _access, accessSnapshotNotifier, AccessSnapshotService, _clock (+111 more)
 
 ### Community 717 - "portable_materials_r16.py"
 Cohesion: 0.17
@@ -5453,6 +5463,10 @@ Nodes (21): _adapt(), apply(), _attach(), _classify(), _clone_socket(), _coordin
 ### Community 718 - "사랑채 R11 수정 전 환경 미술 검수"
 Cohesion: 0.09
 Nodes (22): G1. 정면의 얼굴 세부에 비해 큰 얼굴 덩어리의 깊이가 약하다, G2. 측면이 일정한 두께의 장식 판이고 문양이 포장지처럼 이어진다, G3. 받침 기와와의 접합 및 문양 범위가 불분명하다, R12 원본 디자인 복원 후 재검수 — 2026-10-24, R12 통합 생산 첫 렌더 검수 — guardian-front.png, S1. 같은 높이의 수평 행이 벽 전체를 가른다, S2. 사각 외곽과 모서리 깎임의 폭이 너무 비슷하다, S3. 넓은 전면과 코너의 실제 깊이 변화가 작다 (+14 more)
+
+### Community 719 - "test_cefr_lexicon.py"
+Cohesion: 0.09
+Nodes (9): Tests for tool/cefr_lexicon.py (plan Section 6/T1.2; R3-revised). Three layers:…, R8 item 4 (Fable direct-read finding): word_grade() called DIRECTLY on a…, Ratchet sentence unknown-token ratio over every cloze fullKo. The original R3…, R7 item 2, real data: 사양하다 (Fable's flagged wrong-sense case -- the kiiq root…, TestC7ReviewedUnknownOwners, TestLivingKoreaD4SurfaceMorphology, TestR7DerivedBasic2023MinReal, TestR8HeadwordCopulaGoldenCases (+1 more)
 
 ### Community 720 - "whiten_frame"
 Cohesion: 0.17
@@ -5466,9 +5480,9 @@ Nodes (22): by_id(), check_cloze_contract(), check_satz_contract(), fingerprint(
 Cohesion: 0.10
 Nodes (5): CharacterProfilesSpeechStyleTest, _forbidden_a1_pattern(), Guards the top-level `relationshipGraph` added alongside speechStyle (dense,…, Return the offending A2+ pattern in `line`, or None if it is 1급-safe., RelationshipGraphTest
 
-### Community 723 - "c_palette.dart"
-Cohesion: 0.12
-Nodes (15): brass, cMaterialText, copyWith, CPalette, deepJade, fineEdge, fonts, ink (+7 more)
+### Community 723 - "level_filter_bar.dart"
+Cohesion: 0.07
+Nodes (28): hanok_tokens.dart, build, color, fillRatio, _GiwaPainter, GiwaPattern, height, paint (+20 more)
 
 ### Community 724 - "custom_pack_import_service.dart"
 Cohesion: 0.09
@@ -5522,9 +5536,9 @@ Nodes (19): conceptIds, context, contextDe, contextEn, courseUnitId, english, fr
 Cohesion: 0.09
 Nodes (21): A2.2-04-I01 · I / structured, A2.2-04-I02 · I / structured, A2.2-04-I03 · I / structured, A2.2-04-I04 · I / structured, A2.2-04-P01 · P / structured, A2.2-04-P02 · P / structured, A2.2-04-P03 · P / structured, A2.2-04-P04 · P / structured (+13 more)
 
-### Community 737 - "static const String"
-Cohesion: 0.03
-Nodes (62): ../features/content_learning/content_learning_state.dart, all, byId, byScenarioId, cafeOrder, cafeOrderDefinition, courseUnitId, defaultId (+54 more)
+### Community 737 - "word_relation_service.dart"
+Cohesion: 0.02
+Nodes (116): bookshelf_service.dart, custom_pack_service.dart, data_loader.dart, ../data/vocab_headword_aliases.dart, decoration_reward_service.dart, gye_member_quest_service.dart, all, byId (+108 more)
 
 ### Community 738 - "입문 4-4 · 마지막 모음과 골라 보는 복습"
 Cohesion: 0.09
@@ -5546,17 +5560,17 @@ Nodes (21): Global Constraints, Self-Review 결과, Task 10: SRS 일별 학습 �
 Cohesion: 0.09
 Nodes (21): @firebase/app, dependencies, firebase-admin, @firebase/app, firebase-functions, @google-cloud/text-to-speech, description, engines (+13 more)
 
-### Community 743 - "account_transition_journal.dart"
-Cohesion: 0.04
-Nodes (51): account_switch_resolution.dart, account_transition_journal.dart, cloud_write_session.dart, AccountSwitchResolutionConsent, AccountReplacementPhase, copyWith, currentVersion, fromJson (+43 more)
+### Community 743 - "scan_grammar_level.py"
+Cohesion: 0.12
+Nodes (27): GrammarIndex, _GrammarRule, _literal_syllable_count(), R3 item 6 (rules c/d): the Hangul-syllable length of `raw`'s LONGEST…, Regex-based grammar-pattern detector (plan §4.1; R3-revised — see module…, _slug(), _apply_manual_hits(), _attributive_noun_hits() (+19 more)
 
 ### Community 744 - "word_image_service.dart"
 Cohesion: 0.13
 Nodes (14): book_image_service.dart, CameraPermissionDeniedException, causes, deleteAll, deleteAllStrict, ManagedMediaCleanupException, pickPending, resolve (+6 more)
 
-### Community 745 - "content_feedback_lifecycle.dart"
+### Community 745 - "apple_oauth_request.dart"
 Cohesion: 0.07
-Nodes (29): ../../config/tester_feedback_feature.dart, content_feedback_service.dart, _compileTimeEnabled, _enabledOverride, isEnabled, TesterFeedbackFeatureGate, _activate, activateAfterCompletedDeletion (+21 more)
+Nodes (25): apple_oauth_configuration.dart, AuthorizationCredentialAppleID, AccountLinkSafetyFailure, AppleOAuthConfiguration, AppleOAuthConfigurationMissing, fromEnvironment, redirectUrl, requireWebOptions (+17 more)
 
 ### Community 746 - "문항·도움·오답·회상"
 Cohesion: 0.09
@@ -5569,10 +5583,6 @@ Nodes (20): build_bundle(), _build_runtime_frames(), _build_sheet(), _connected_
 ### Community 749 - "test_check_style_conformance.py"
 Cohesion: 0.13
 Nodes (17): _closed_temp_png_path(), _drift_saturation_value(), _hsv_to_rgb(), PaletteDistanceIsWarningOnlyTest, ndarray, Path, Calibration-discipline tests for tool/check_style_conformance.py. Phase 2-2 of…, Rule 1: every shipped family member passes the gate it's measured under. (+9 more)
-
-### Community 750 - "PromotedCopySuccessorTest"
-Cohesion: 0.14
-Nodes (9): main(), Any, Path, Append exact model copy successors while preserving both published ledgers.…, reconcile(), _records(), successor_entry(), PromotedCopySuccessorTest (+1 more)
 
 ### Community 751 - "A1 정본 시나리오 검토"
 Cohesion: 0.09
@@ -5746,8 +5756,8 @@ Cohesion: 0.20
 Nodes (19): _adj_frames(), _adv_frames(), example_for(), _expr_frames(), _frames(), _noun_frames(), Level-aware example frames that keep the Korean headword visible., _verb_frames() (+11 more)
 
 ### Community 790 - "materialize_canonical_scenarios.py"
-Cohesion: 0.32
-Nodes (20): _audit(), AuthoredSourceError, _concepts_by_unit(), _dialog(), _grammar_for(), _load_authored(), _load_grammar_patterns(), _localized() (+12 more)
+Cohesion: 0.30
+Nodes (21): _audit(), AuthoredSourceError, _concepts_by_unit(), _dialog(), _grammar_for(), _load_authored(), _load_grammar_patterns(), _localized() (+13 more)
 
 ### Community 791 - "build_ledgers"
 Cohesion: 0.22
@@ -5770,13 +5780,13 @@ Nodes (19): 0. 원칙 (모든 결정의 기준), 1. 지금 코드로 구현된 �
 Cohesion: 0.10
 Nodes (19): assets/icons/ (2), assets/illustrations/book/ (5) — 책 한 컷 플로우 ⚠️, assets/illustrations/decorations/ (18) — 퀘스트 보상 + 학습경로 마당 합성, assets/illustrations/empty/ · error/ (4), assets/illustrations/gye/ (8) — `GyeHanok` 공동한옥 ⚠️(계 가입 시), assets/illustrations/hanok/ (13) — 헤더 포스터 + 대문 아트, assets/illustrations/hanok_stages/ (12) — 학습경로 헤더 (진행도별 1장), assets/illustrations/mascot/ (19; 전부 사용) — `Mascot` 위젯 (emotion→png) (+11 more)
 
-### Community 796 - "content_factory/README.md"
-Cohesion: 0.10
-Nodes (11): Batch 07: 초안·검수표·라이브 이력 감사, 별도 문법 검토에서 확인한 다음 교정 대상, 세 갈래 이력과 공백, 재현, 확인된 사실, A1-C2 content batch drafts, Review and merge boundary, Reference Intake (+3 more)
+### Community 796 - "docs/README.md"
+Cohesion: 0.06
+Nodes (22): 공공누리 제1유형 자료의 예외, 금지 입력, 기존 데이터, 목적, 작성과 검수, 콘텐츠 출처 격리 정책, 허용 입력, 허용되는 격리 감사 (+14 more)
 
 ### Community 797 - "build_intro_catalog.py"
-Cohesion: 0.28
-Nodes (14): attach_workbook(), build(), first_review(), introduction(), listening_cards(), main(), Package the verified L00 unit sequence for the Flutter app., main() (+6 more)
+Cohesion: 0.15
+Nodes (23): attach_workbook(), build(), first_review(), introduction(), listening_cards(), main(), Package the verified L00 unit sequence for the Flutter app., main() (+15 more)
 
 ### Community 798 - "L03 2-1 — 생활 과업"
 Cohesion: 0.10
@@ -5887,40 +5897,40 @@ Cohesion: 0.10
 Nodes (19): 1. First meetings are not miniature résumés, 1A implication, 2. Contact exchange is a boundary act, 3. Communication repair must distinguish three failures, 4. Politeness is not one shared switch, Cross-language rule, English, English (+11 more)
 
 ### Community 826 - "hanok_competence_fixture.dart"
-Cohesion: 0.06
-Nodes (28): ApprovedChromeAssets, ApprovedChromeImage, asset, build, cloud, coinAngled, coinFront, games (+20 more)
-
-### Community 827 - "2026-11-14 A1 KO–DE 독립 교차 검토"
 Cohesion: 0.13
-Nodes (15): 2026-11-14 A1 KO–DE 독립 교차 검토, A1.1-01, A1.1-02, A1.1-03, A1.1-04, A1.1-05, A1.1-06, A1.2-01 (+7 more)
+Nodes (14): a1Completed, a1Total, a2Completed, a2Total, addLevel, b1Completed, b1Total, b2Completed (+6 more)
+
+### Community 827 - "grammar_choice_quiz.dart"
+Cohesion: 0.08
+Nodes (24): Grammar, all, buildGrammarChoiceQuestion, buildGrammarChoiceRound, byId, end, grammarChoiceOptionCount, GrammarChoiceQuestion (+16 more)
 
 ### Community 828 - "service_cost_policy.test.js"
 Cohesion: 0.16
 Nodes (15): approvalText(), prepareCostReservation(), readCostControl(), recordCostApprovalFailure(), safeInt(), ServiceCostError, assert, fixture (+7 more)
 
 ### Community 829 - "build_course_practice_units.py"
-Cohesion: 0.16
-Nodes (32): alternatives(), attach_intro_reading(), audio(), build(), display_text(), editorial_rows(), first_meeting(), first_regular_items() (+24 more)
+Cohesion: 0.15
+Nodes (33): reading_model_text(), alternatives(), attach_intro_reading(), audio(), build(), display_text(), editorial_rows(), first_meeting() (+25 more)
 
 ### Community 830 - "PackAssignmentPlanTest"
 Cohesion: 0.19
 Nodes (4): _csv_text(), PackAssignmentPlanTest, Path, _vocab_row()
 
 ### Community 831 - "verify_course_level_fit.py"
-Cohesion: 0.10
-Nodes (24): Build ACHIEVEMENT_MAP.md: every 2020 고시 성취기준 (4 skills x 6 grades x 5) ->…, asset(), inventory(), main(), Reconcile live practice sources with the 13-stage course and historical…, read_csv(), report(), _csv() (+16 more)
+Cohesion: 0.09
+Nodes (28): Build ACHIEVEMENT_MAP.md: every 2020 고시 성취기준 (4 skills x 6 grades x 5) ->…, asset(), inventory(), main(), Reconcile live practice sources with the 13-stage course and historical…, read_csv(), report(), conversation_links() (+20 more)
 
-### Community 832 - "2026-11-14 C2 KO–EN 독립 모델 교차 검토"
-Cohesion: 0.14
-Nodes (13): 2026-11-14 C2 KO–EN 독립 모델 교차 검토, C2.1-01 — 수정 요청 1건, C2.1-02 — 수정 요청 1건, C2.2-01 — 수정 요청 3건, 편집 제안 1건, C2.2-02 — 수정 요청 1건, C2.2-03 — 수정 요청 2건, C2.2-04 — 수정 요청 2건, C2.2-05 — 명료화 요청 1건, 문장 다듬기 1건 (+5 more)
+### Community 832 - "ildu_r16_art.dart"
+Cohesion: 0.08
+Nodes (24): asset, assetPath, buildings, estate, fromJson, full, height, id (+16 more)
 
 ### Community 833 - "bookshelf_generation_manifest_test.dart"
 Cohesion: 0.10
 Nodes (19): BookshelfGenerationRepository, _FirestoreBookshelfGenerationRepository, package:ko_lernen_app/services/account/bookshelf_generation_manifest.dart, _LegacyBookshelfRepository, activateManifest, active, failManifestFlip, failRecordId (+11 more)
 
-### Community 834 - "book_result_uiux_test.dart"
+### Community 834 - "gye_entry_uiux_test.dart"
 Cohesion: 0.01
-Nodes (211): EdgeInsets, Icon, BookAnalysisResult, CulturalGlossary, RoomLayoutItem, DecorationRewardOffer, RoomLayoutMutation, SoriBojagiReveal (+203 more)
+Nodes (137): Align, AnimatedOpacity, ColoredBox, EditableText, FractionallySizedBox, GyeException, SoriAppBar, package:ko_lernen_app/data/dure_title.dart (+129 more)
 
 ### Community 835 - "I · 상황 사용·별도 근거 확인"
 Cohesion: 0.07
@@ -5942,13 +5952,13 @@ Nodes (19): Boundaries, Boundaries, Final Verification, Fix-Round-2 Verification
 Cohesion: 0.10
 Nodes (19): 1. quest_flow.dart 6곳 전부 원복, 2. SoriGaps 가드 재설계, 3. 검증, (a) 옵션 타일 사이 간격 → `SoriGaps.optionGap` (8→12, 의도된 시각 변경), analyze, (b) 문제→옵션 간격 → `SoriGaps.questionToOptions` (=24, 대부분 무변경), (c) 잔여 6토큰 → `quest_flow.dart` (지시서 4.8/4.10 "카드/라벨→필드/크롬→본문/, Diffstat (+11 more)
 
-### Community 840 - "File"
-Cohesion: 0.03
-Nodes (52): Fake, File, collectDashes, de, en, main, unpluralized, userFacingKeys (+44 more)
+### Community 840 - "build_batch_34_a2_draft.py"
+Cohesion: 0.14
+Nodes (17): C(), lemma_components(), Authored, translation-supported Batch 34 choices; never a random word pool. The…, Reject missing task evidence; this does not certify semantic quality., T(), validate_choice_contract(), apply_predecessor_repairs(), build_batch34() (+9 more)
 
 ### Community 841 - "app_shell_onboarding_analytics_retry_test.dart"
-Cohesion: 0.06
-Nodes (29): OnboardingJourneyState, package:ko_lernen_app/features/onboarding_v2/first_run_coordinator.dart, package:ko_lernen_app/features/onboarding_v2/onboarding_rollout_service.dart, allowed, _app, calls, canRecordOnboardingCompleted, clear (+21 more)
+Cohesion: 0.05
+Nodes (39): OnboardingJourneyRepository, SharedPreferencesOnboardingJourneyRepository, OnboardingJourneyState, package:ko_lernen_app/features/onboarding_v2/first_run_coordinator.dart, package:ko_lernen_app/features/onboarding_v2/onboarding_rollout_service.dart, allowed, _app, calls (+31 more)
 
 ### Community 843 - "test_check_card_style.py"
 Cohesion: 0.12
@@ -5963,7 +5973,7 @@ Cohesion: 0.16
 Nodes (16): apply_cloze(), apply_satz(), apply_vocab(), main(), Mirror build_satzbauen.py's algorithm exactly: 2 short (<=4 char) real eojeol…, _satz_distractors(), strip_punct(), fp() (+8 more)
 
 ### Community 846 - "_scenario_test_report"
-Cohesion: 0.19
+Cohesion: 0.21
 Nodes (6): EditScenarioBriefsSourceTest, Uses the *real* tools/content_factory/canonical_scenarios/authored/…, _scenario_test_move(), _scenario_test_report(), SyncCanonicalAuthoredScenariosTest, SyncReviewCandidateScenariosTest
 
 ### Community 847 - "Handoff: Beyond Humanizer v2"
@@ -6067,41 +6077,41 @@ Cohesion: 0.18
 Nodes (11): resolvePronunciationPolicy(), {createHash, randomUUID}, millis(), {nextFreeTierUsage}, PronunciationReceipts, {PronunciationRequestError, nextQuotaState, pronunciationReplayId,
   pronunciationReplayFromDocument, pronunciationReplayDocument}, {resolvePronunciationPolicy, readCostControl, prepareCostReservation}, freeTierAssessmentEnabled() (+3 more)
 
-### Community 872 - "privacy-consent-panel.tsx"
-Cohesion: 0.26
-Nodes (11): CookiebotApi, copy, getCookiebot(), getLocale(), hasExplicitResponse(), Locale, PrivacyConsentPanel(), hideVendorDialog() (+3 more)
+### Community 872 - "layout.tsx"
+Cohesion: 0.16
+Nodes (14): AnalyticsPageViews(), CookiebotConsentScripts(), metadata, CookiebotApi, copy, getCookiebot(), getLocale(), hasExplicitResponse() (+6 more)
 
-### Community 873 - "classify_culture_word"
-Cohesion: 0.32
-Nodes (5): classify_culture_word(), (cefr, reason) for one culture headword. 0. (Fable 룰링 2026-09-07, brief R5#7,…, ClassifyCultureWordTest, _lexicon(), Minimal CefrLexicon fixture: only kiiq rows matter for these tests.
+### Community 873 - "OverlayValidationTest"
+Cohesion: 0.10
+Nodes (5): CompleteScenarioReviewTest, CurrentReviewIndexTest, OverlayValidationTest, ReviewOutputSafetyTest, SalvageEvidenceTest
 
 ### Community 874 - "hanok_asset_manifest.dart"
 Cohesion: 0.11
 Nodes (18): asset, assets, bucket, bytes, contentType, filename, HanokAsset, HanokAssetPack (+10 more)
 
 ### Community 875 - "ildu_decoration_placement_service.dart"
-Cohesion: 0.11
-Nodes (18): copyWith, definitionId, IlDuDecorationPlacement, IlDuDecorationPlacementStore, instanceId, key, load, maximumPlacements (+10 more)
+Cohesion: 0.07
+Nodes (28): IlDuWorldEra, copyWith, definitionId, IlDuDecorationPlacement, IlDuDecorationPlacementStore, instanceId, key, load (+20 more)
 
 ### Community 876 - "persona_presentation.dart"
-Cohesion: 0.06
-Nodes (30): assetPath, characterId, description, identity, interests, people, PersonaPresentation, PersonaPresentationCatalog (+22 more)
+Cohesion: 0.12
+Nodes (16): assetPath, characterId, description, identity, interests, people, PersonaPresentation, PersonaPresentationCatalog (+8 more)
 
 ### Community 878 - "account_cleanup_test.dart"
 Cohesion: 0.11
 Nodes (18): PreferenceRemovalStore, PreferenceResetException, _SharedPreferenceRemovalStore, cache, containsKey, durable, _FakePreferenceRemovalStore, getKeys (+10 more)
 
-### Community 879 - "TestBatch44Rows"
-Cohesion: 0.09
-Nodes (5): load_json(), load_rows(), TestBatch44ClozeSatz, TestBatch44DraftState, TestBatch44Rows
+### Community 879 - "canonical_course_segment_loader_test.dart"
+Cohesion: 0.11
+Nodes (17): authorities, _canonicalize, curriculum, decode, _fingerprint, _fixture, headers, _json (+9 more)
 
-### Community 880 - "_"
-Cohesion: 0.18
-Nodes (12): _, absent, CloudReadResult, CloudReadState, invalid, isPresent, present, revision (+4 more)
+### Community 880 - "account_reconciliation_field_policy.dart"
+Cohesion: 0.07
+Nodes (25): ../grammar_plan_service.dart, AccountReconciliationFieldPolicy, _date, _ids, mergeGrammarPlan, mergeLearnerGoal, mergeStudyLog, mergeWallet (+17 more)
 
 ### Community 881 - "build_stamp_contact_sheets.dart"
-Cohesion: 0.07
-Nodes (25): package:image/image.dart, package:integration_test/integration_test_driver_extended.dart, create, integrationDriver, main, output, outputDirectory, main (+17 more)
+Cohesion: 0.12
+Nodes (16): buildStampContactSheet, buildStampSilhouetteSheet, cell, cellHeight, cellWidth, center, columns, loadStampContactSheetSources (+8 more)
 
 ### Community 882 - "dialogueSpineRequiredFields"
 Cohesion: 0.15
@@ -6113,23 +6123,23 @@ Nodes (18): 📱 ADB 스크린샷 명령, 🌐 App Names (per Locale), 🏷️ C
 
 ### Community 884 - "approved_word_chain_gallery.dart"
 Cohesion: 0.11
-Nodes (18): String? word,, ApprovedWordChainFixture, approvedWordChainFixtureNames, _ApprovedWordChainFixtureState, ApprovedWordChainGalleryApp, autofocus, build, captureKey (+10 more)
+Nodes (19): package:ko_lernen_app/widgets/sori/approved_games/approved_word_chain_view.dart, String? word,, ApprovedWordChainFixture, approvedWordChainFixtureNames, _ApprovedWordChainFixtureState, ApprovedWordChainGalleryApp, autofocus, build (+11 more)
 
 ### Community 885 - "T2.1 report — 스테이지 진입 대표 문장 자동재생 (지시서 4.5)"
 Cohesion: 0.11
 Nodes (18): `audioEnabled` flag — no existing flag to reuse (INTERFACE clause, "없으면 보고"), Brief defect — uebersetzen_quest.dart excluded (STOP that item, per 상시 규칙 #12), Diffstat, Diffstat (this round, lib/ + test/), Fix round 1 (Fable 룰링, 2026-09-04), Implemented, Questions (≤3), Questions (max 3) (+10 more)
 
 ### Community 886 - "produce_course_audio.py"
-Cohesion: 0.26
-Nodes (14): cloud_json(), direction(), encoded(), load(), main(), metrics(), parallel(), playback_read() (+6 more)
+Cohesion: 0.16
+Nodes (19): cloud_json(), direction(), encoded(), load(), main(), metrics(), parallel(), playback_read() (+11 more)
 
 ### Community 887 - "build_course_levels.py"
-Cohesion: 0.13
-Nodes (26): main(), Index the vocabulary actually selected for the manuscripts, retaining evidence…, read_csv(), resolve_sense(), vocabulary_rows(), words(), func_ok(), main() (+18 more)
+Cohesion: 0.08
+Nodes (25): audit(), grammar_lookup(), learner_text(), main(), Screen the practice and assessment texts of legacy skill tasks for follow-up…, Keep instructions, feedback, prompts, input and answer options distinguishable., attach_manuscripts(), attach_vocabulary_guidance() (+17 more)
 
-### Community 888 - "interior_warmth_refine_r12.py"
-Cohesion: 0.31
-Nodes (10): apply(), _geometry_signature(), _path_probe(), _protected_signature(), Reconnect two existing interior lights to visible floor paths. No materials,…, Return an unchanged orthographic framing with all ray origins above ground., Apply only the two existing local lights and return a measured receipt., _state() (+2 more)
+### Community 888 - "SimpleNamespace"
+Cohesion: 0.11
+Nodes (14): KoreanAnalysisEndpointQualityTest, SimpleNamespace, apply(), _geometry_signature(), _path_probe(), _protected_signature(), Reconnect two existing interior lights to visible floor paths. No materials,…, Return an unchanged orthographic framing with all ray origins above ground. (+6 more)
 
 ### Community 889 - "SyntheticGateTest"
 Cohesion: 0.19
@@ -6147,9 +6157,9 @@ Nodes (15): build(), _check_unique(), _cloze_items(), _levels(), main(), Any, Pa
 Cohesion: 0.11
 Nodes (19): freedom, rule, freedom, rule, freedom, rule, freedom, rule (+11 more)
 
-### Community 894 - "_card_style_baseline_text"
-Cohesion: 0.23
-Nodes (7): _card_style_baseline_text(), _card_style_test_move(), CardStyleRegistrySyncEntryPointTest, EditCardStyleRegistryTest, The standalone --sync-artwork-registry retroactive entry point (task T2.9b) --…, Task T2.9b: docs/assets/CARD_STYLE_BASELINE.json path rename + STYLE_LOCK.json…, _style_lock_text()
+### Community 894 - "practice_hub_ui_test.dart"
+Cohesion: 0.07
+Nodes (25): package:ko_lernen_app/widgets/sori/module_card.dart, _app, _AppHome, build, main, subtitle, button, _closeSheet (+17 more)
 
 ### Community 895 - "Handoff: SESSION_LOG 폐지 + DE/EN 스킬 설치"
 Cohesion: 0.11
@@ -6204,8 +6214,8 @@ Cohesion: 0.11
 Nodes (17): 0. 미션 한 문장, 1. Jin 의 구속력 있는 결정 (변경 금지), 2. 완료된 것 (이 세션, 전부 미커밋), 3. 계약·Gotcha (어기면 회귀), 4-A. 스와이프 확산 (task #8 잔여), 4-B. Phase 3 — 핵심 화면 리스타일 (task #6, 순서대로 각각 배포 가능), 4-C. Phase 4 (Phase 2 배포 1릴리스 후), 4. 남은 작업 (우선순위순) (+9 more)
 
 ### Community 908 - "validate_promoted_batch.py"
-Cohesion: 0.19
-Nodes (28): _base_pack(), _batch_field_revisions(), _copy_revisions(), _csv(), _editorial_predecessor(), _editorial_route_identity(), _editorial_successors(), _fingerprint() (+20 more)
+Cohesion: 0.09
+Nodes (34): Batch05ReconciliationTest, Keep Batch 05 copy history exact without granting human approval., Batch18RoutingReconciliationTest, Reconcile one historical category route without moving published progress., GrammarQuizReconciliationTest, Keep exact historical evidence and reject known semantic alternate answers., _base_pack(), _batch_field_revisions() (+26 more)
 
 ### Community 909 - "입문 2-4 · ㅅ·ㅈ으로 이어 보는 글자"
 Cohesion: 0.11
@@ -6268,8 +6278,8 @@ Cohesion: 0.11
 Nodes (17): 1. Problem, 2. Decisions, 3. Terminology and boundary, 4. Preview contract, 5. One-time data migration, 6. Runtime retirement, 7. CI and regression protection, 8. Completion boundary (+9 more)
 
 ### Community 924 - "AuthenticationFailed"
-Cohesion: 0.10
-Nodes (14): allowed_firebase_app_ids(), AuthenticationFailed, _bearer_token(), Caller, _header(), Reads a comma-separated allowlist for the configured Android/iOS apps., Returns a caller only after both Firebase token types are verified., The request did not have verified Firebase Auth and App Check tokens. (+6 more)
+Cohesion: 0.18
+Nodes (6): AuthenticationFailed, Caller, The request did not have verified Firebase Auth and App Check tokens., EndpointSecurityTest, HTTP-boundary tests for the authentication and quota integration., _RecordingGate
 
 ### Community 926 - "endpoint_singleflight.test.js"
 Cohesion: 0.11
@@ -6283,9 +6293,9 @@ Nodes (18): compilerOptions, allowJs, esModuleInterop, incremental, isolatedModu
 Cohesion: 0.12
 Nodes (15): SemanticsHandle?, support/text_paint_evidence.dart, description, evaluate, handle, _ink, main, paint (+7 more)
 
-### Community 929 - "hanok_asset_store.dart"
-Cohesion: 0.13
-Nodes (14): capacity, containsVerified, _files, HanokAssetStore, hanokCacheCapacity, NativeHanokAssetStore, read, reconcile (+6 more)
+### Community 929 - "vocab.dart"
+Cohesion: 0.08
+Nodes (24): content_id.dart, courseUnitId, english, exampleEnglish, exampleFor, exampleGerman, exampleKorean, fromRow (+16 more)
 
 ### Community 930 - "scripts"
 Cohesion: 0.11
@@ -6307,13 +6317,13 @@ Nodes (12): ImagePickerLostDataGateway, LostDataGateway, LostPickerData, package
 Cohesion: 0.20
 Nodes (3): normalize_form_variants(), Expand one grammar pattern/form string (app ``pattern`` column or nikl…, NormalizeFormVariantsTest
 
-### Community 935 - "build_structural_stone_r10.py"
-Cohesion: 0.18
-Nodes (10): block(), finish_mesh(), perimeter(), seed(), span(), build_guardians(), make_material(), Native semantic relief, fitted to measured original roof components. No image… (+2 more)
+### Community 935 - "produce_exact_r12.py"
+Cohesion: 0.12
+Nodes (13): build(), make_material(), Closed native roof cap using the user's exact front and side design. Image-…, smooth(), build_guardians(), make_material(), Native semantic relief, fitted to measured original roof components. No image…, Sculpted features in face coordinates: sockets, brows, cheeks, muzzle and fangs. (+5 more)
 
 ### Community 936 - "D"
-Cohesion: 0.19
-Nodes (11): linear(), main(), Calibrate each material independently under the locked render-2 lighting., shot(), shot(), main(), material(), palette() (+3 more)
+Cohesion: 0.17
+Nodes (15): linear(), main(), Calibrate each material independently under the locked render-2 lighting., shot(), main(), material(), palette(), rail() (+7 more)
 
 ### Community 937 - "refine_sarang.py"
 Cohesion: 0.14
@@ -6336,12 +6346,16 @@ Cohesion: 0.24
 Nodes (11): basic_definition(), build(), c_definitions(), _dictation_surface_key(), localized(), main(), project_key(), Any (+3 more)
 
 ### Community 942 - "build_theme_park_date_smalltalk.py"
-Cohesion: 0.25
-Nodes (17): build(), _draft_phrase(), main(), _parse_args(), Any, Namespace, Path, ValueError (+9 more)
+Cohesion: 0.17
+Nodes (23): build(), _draft_phrase(), main(), _parse_args(), Any, Namespace, Path, ValueError (+15 more)
 
 ### Community 943 - "properties"
 Cohesion: 0.11
 Nodes (18): type, minLength, type, type, minLength, type, properties, anchorKey (+10 more)
+
+### Community 944 - "resolve_access"
+Cohesion: 0.13
+Nodes (14): bounded_text(), millis(), Python mirror of the universal access policy in both Node backends. Deployment…, resolve_access(), safe_int(), valid_uid(), prepare_cost_reservation(), Server authority and shared atomic worst-case AI cost reservations. (+6 more)
 
 ### Community 945 - "specifications/README.md"
 Cohesion: 0.27
@@ -6447,13 +6461,13 @@ Nodes (16): dependencies, firebase-admin, firebase-functions, engines, node, fir
 Cohesion: 0.15
 Nodes (12): package:ko_lernen_app/widgets/sori/intro_tokens.dart, _cmapCodepoints, cmapOffset, d, _introKoreanDisplayFaces, _introLatinFaces, _koreanFaces, _localeLatinWeights (+4 more)
 
-### Community 971 - "a2_draft_rules.py"
-Cohesion: 0.19
-Nodes (12): build_helper_word_scanner(), distractor_stem(), distractor_stem_reuse_counts(), _hangul_syllables(), load_nikl_grade_le2(), Counter, Path, Build the "safe word" set for an A2 batch's own helper-word scan: NIKL grade<=2… (+4 more)
+### Community 971 - "reward_chest_prelude.dart"
+Cohesion: 0.07
+Nodes (26): _alpha, chestWidth, _colors, _ellipse, floor, _gold, _groundLight, _lavender (+18 more)
 
 ### Community 972 - "dancheong_visitor_entry.dart"
 Cohesion: 0.11
-Nodes (19): DancheongTemplate, build, coordinator, createState, DancheongVisitorEntry, DancheongVisitorGate, entry, parse (+11 more)
+Nodes (18): dancheong_models.dart, DancheongTemplate, build, coordinator, createState, DancheongVisitorEntry, DancheongVisitorGate, entry (+10 more)
 
 ### Community 973 - "Task 6 report: server-owned deletion worker and restrictive rules"
 Cohesion: 0.12
@@ -6551,9 +6565,9 @@ Nodes (15): W1 C1 어휘 재검수와 Jin 표본, 무작위 재검수 10개, 별
 Cohesion: 0.12
 Nodes (16): M01 · ㅒ 지도, M02 · ㅖ 지도, 걔는 이해용 예시로만 보기, 다음 날 복습 R, 다음 날 실제 문항, 도움 연습, 도움 연습, 도움·오답·정답의 실제 문구 (+8 more)
 
-### Community 998 - "can_do_segment_asset_test.dart"
-Cohesion: 0.12
-Nodes (15): canonical, _canonicalize, convert, counts, _csv, _fingerprint, headers, _idsForKind (+7 more)
+### Community 998 - "reward_chest_guide.dart"
+Cohesion: 0.08
+Nodes (25): actionLabel, build, chestWidth, child, description, _GuideArrival, itemName, itemTerm (+17 more)
 
 ### Community 999 - "A1.1-01 · 처음 만난 사람과 다시 묻기"
 Cohesion: 0.12
@@ -6639,13 +6653,13 @@ Nodes (15): additionalProperties, $id, cohortId, edition, schemaVersion, status,
 Cohesion: 0.12
 Nodes (16): additionalProperties, properties, required, type, const, type, consentPolicy, noEmailInEventLog (+8 more)
 
-### Community 1020 - "course_reading_cards.dart"
-Cohesion: 0.10
-Nodes (21): course_study_exercise.dart, course_word_puzzles.dart, build, _checked, CourseReadingCards, _CourseReadingCardsState, createState, didUpdateWidget (+13 more)
+### Community 1020 - "usage_note.dart"
+Cohesion: 0.09
+Nodes (21): collocations, contrasts, de, en, examples, forLang, fromJson, headword (+13 more)
 
 ### Community 1021 - "smoke_test.py"
-Cohesion: 0.26
-Nodes (12): app_id_from_app_check_token(), check(), credentials_from_environment(), main(), _parser(), post(), Read the JWT subject without printing or trusting it as verification. The…, Return the two credentials required by the production endpoint. (+4 more)
+Cohesion: 0.19
+Nodes (14): app_id_from_app_check_token(), check(), credentials_from_environment(), main(), _parser(), post(), Read the JWT subject without printing or trusting it as verification. The…, Return the two credentials required by the production endpoint. (+6 more)
 
 ### Community 1023 - "weekly_contribution_runtime.js"
 Cohesion: 0.23
@@ -6665,25 +6679,25 @@ Nodes (13): AZURE_SPEECH_KEY, callAzure(), {defineSecret}, {freeTierAssessmentEn
 Cohesion: 0.20
 Nodes (9): exclude, include, **/*.mts, .next/dev/types/**/*.ts, next-env.d.ts, .next/types/**/*.ts, node_modules, **/*.ts (+1 more)
 
-### Community 1027 - "spielprofil_contacts.js"
-Cohesion: 0.17
-Nodes (11): {activeDeletionOperation}, CALLABLE_OPTIONS, {createHash, createHmac}, createSpielprofilContacts(), phoneDigest(), assert, {CALLABLE_OPTIONS, createSpielprofilContacts, phoneDigest}, {createHash} (+3 more)
+### Community 1027 - "_expand_ab_practice"
+Cohesion: 0.16
+Nodes (18): build_assets(), _build_c_specs(), _build_specs(), _expand_ab_practice(), _generic_can_do(), _named_spec(), _promotion_segment_key(), Route every existing A1-B2 practice source exactly once. Cloze rows inherit… (+10 more)
 
-### Community 1028 - "course_sentence_game_button.dart"
-Cohesion: 0.10
-Nodes (19): build, CourseGameResult, score, build, CourseSentenceGameButton, createState, _index, items (+11 more)
+### Community 1028 - "grammar_difficulty_persistence_test.dart"
+Cohesion: 0.09
+Nodes (21): clear, _expectNeighborsPreserved, getAll, _hardKey, init, _initializeNativeStorage, main, _NativeWriteOutcome (+13 more)
 
 ### Community 1029 - "2026-11-14 A2.2–B1 KO–EN 독립 모델 교차 검토"
 Cohesion: 0.08
 Nodes (24): 2026-11-14 A2.2–B1 KO–EN 독립 모델 교차 검토, A2.1-03 새 어휘 한 행 — KO_EN_DELTA_ACCEPT, A2.2-01 — KO_EN_MODEL_ACCEPT, A2.2-02 — KO_EN_MODEL_ACCEPT, A2.2-03 — 소규모 의미·자연성 교정 요청, A2.2-04 — KO_EN_MODEL_ACCEPT, A2.2-05 — 지원 자료의 행위 명료화 요청, A2.2-06 — 새 생산 문형의 독립 과제 보강 요청 (+16 more)
 
-### Community 1030 - "_"
-Cohesion: 0.18
-Nodes (12): TtsBundledCachePath, _, currentRevision, forRequest, hash, isUsableAudio, _repairedLocalObjects, revision (+4 more)
+### Community 1030 - "phase_attempt_retention_test.dart"
+Cohesion: 0.10
+Nodes (19): PhaseTask, PhaseTaskResult, changed, containsKey, curriculum, failingResult, getString, main (+11 more)
 
-### Community 1031 - "curriculum_alignment_contract_test.dart"
-Cohesion: 0.18
-Nodes (10): package:ko_lernen_app/data/curriculum_alignment_registry.dart, package:ko_lernen_app/features/onboarding_v2/curriculum_evidence_projector.dart, package:ko_lernen_app/models/curriculum_alignment_contract.dart, _approvedTopik, main, _record, _testPracticeId, _testTopikPromotionAuthority (+2 more)
+### Community 1031 - "scenario_culture_link.dart"
+Cohesion: 0.10
+Nodes (19): _byScenarioId, fromJson, fromJsonString, linkForScenario, links, map, _nonEmptyString, _objectMap (+11 more)
 
 ### Community 1032 - "typed_study_bookmark_store_test.dart"
 Cohesion: 0.22
@@ -6709,29 +6723,29 @@ Nodes (15): Behavioural summary of `lib/services/data_migration_service.dart` (+
 Cohesion: 0.14
 Nodes (14): BookshelfGenerationManifest, activateManifest, active, _DelayedManifestRepository, generations, main, manifest, _MemoryRepository (+6 more)
 
-### Community 1038 - "package:flutter/foundation.dart"
-Cohesion: 0.02
-Nodes (93): first_run_coordinator.dart, FlutterError, currentMode, defaultRaw, _fetch, fetchAndApply, _initialFetch, _mode (+85 more)
+### Community 1038 - "onboarding_rollout_service.dart"
+Cohesion: 0.08
+Nodes (23): first_run_coordinator.dart, currentMode, defaultRaw, _fetch, fetchAndApply, _initialFetch, _mode, OnboardingRolloutService (+15 more)
 
-### Community 1039 - "phase_task_panel.dart"
-Cohesion: 0.07
-Nodes (30): main, build, _browseAllPacks, _body, build, createState, _data, didUpdateWidget (+22 more)
+### Community 1039 - "FakeQuery"
+Cohesion: 0.11
+Nodes (5): assert, directChildDocumentPaths(), FakeDocumentReference, FakeQuery, FakeWriteBatch
 
 ### Community 1040 - "build_vocab_pack_card_manifest.py"
 Cohesion: 0.21
 Nodes (10): _base_pack_id(), _load_packs(), main(), _parse_dedicated_pack_ids(), _parse_motif_map(), Path, _sha256(), _validate_review() (+2 more)
 
 ### Community 1041 - "wood_review_refine_r12.py"
-Cohesion: 0.23
-Nodes (14): Read-only scene inspection and optional in-memory validation; never saves a…, _ancestors(), apply(), _attach(), _broad_grain(), _linear(), _math(), _node() (+6 more)
+Cohesion: 0.20
+Nodes (15): Apply bounded review corrections to saved R12 without rebuilding geometry., Read-only scene inspection and optional in-memory validation; never saves a…, _ancestors(), apply(), _attach(), _broad_grain(), _linear(), _math() (+7 more)
 
 ### Community 1042 - "style_lock.py"
 Cohesion: 0.20
 Nodes (15): all_member_dirs(), allowed_models(), denied_models(), family_for_slug(), gates_for_family(), load_style_lock(), model_routing_error(), Any (+7 more)
 
-### Community 1043 - "test_cefr_lexicon.py"
-Cohesion: 0.08
-Nodes (13): _alias_row(), _basic_row(), _kiiq_row(), Tests for tool/cefr_lexicon.py (plan Section 6/T1.2; R3-revised). Three layers:…, R8 item 4 (Fable direct-read finding): word_grade() called DIRECTLY on a…, R8 item 4's second check (strip 적 further when the bare X적 stem is not itself…, Ratchet word_grade() unknown-ratio over all live headwords. The original R3…, R7 item 2, synthetic: pin down the exact 'medium' vs 'high' boundary… (+5 more)
+### Community 1043 - "TestR7DerivedBasic2023MinSynthetic"
+Cohesion: 0.15
+Nodes (7): _alias_row(), _basic_row(), _kiiq_row(), R8 item 4's second check (strip 적 further when the bare X적 stem is not itself…, R7 item 2, synthetic: pin down the exact 'medium' vs 'high' boundary…, TestR7DerivedBasic2023MinSynthetic, TestR8HeadwordCopulaSyntheticFixture
 
 ### Community 1046 - "FirebaseSecurityPatchTest"
 Cohesion: 0.24
@@ -6742,8 +6756,8 @@ Cohesion: 0.35
 Nodes (15): audit(), BatchAuditError, _draft_records(), _index_by_id(), _live_records(), main(), _print_human(), _projection_fingerprint() (+7 more)
 
 ### Community 1048 - "dialogue"
-Cohesion: 0.24
-Nodes (3): AuthoredWordTileTests, dialogue(), Prevent sentence-sized tiles and partial writes during authored materialization.
+Cohesion: 0.18
+Nodes (5): kp13(), KP13 sources, quotation and inference; generated material is unsigned., AuthoredWordTileTests, dialogue(), Prevent sentence-sized tiles and partial writes during authored materialization.
 
 ### Community 1049 - "digital_contact_permission_responsibility"
 Cohesion: 0.12
@@ -6925,17 +6939,17 @@ Nodes (21): _activeAlpha, _activeThickness, build, color, down, hashCode, inset,
 Cohesion: 0.10
 Nodes (19): clozeById, clozeItems, clozeRaw, clozeText, field, iExampleKorean, iId, iKorean (+11 more)
 
-### Community 1094 - "book_analysis_timeout_test.dart"
-Cohesion: 0.14
-Nodes (13): StreamedResponse, aborted, _analyze, body, close, closed, _credentials, headers (+5 more)
+### Community 1094 - "hanok_asset_cached_read_test.dart"
+Cohesion: 0.11
+Nodes (19): MemoryHanokAssetStore, _FailingRemoveStore, asset, connectivityChecks, _CorruptReadStore, deliveryFor, entered, fetches (+11 more)
 
 ### Community 1095 - "instagram.mjs"
 Cohesion: 0.29
 Nodes (14): cmdAdd(), cmdApprove(), cmdList(), cmdPublish(), HERE, loadEnv(), main(), MARKETING (+6 more)
 
-### Community 1096 - "runtime.test.js"
-Cohesion: 0.28
-Nodes (11): buildDeletionCleanupTargetClaim(), cleanupGyeForDeletedUser(), deletionCleanupTargetClaimMatches(), mergeDeletionCleanupGyeIds(), orphanGyeCleanupUserIds(), processNotificationDocuments(), runDeletedUserCleanupRuntime(), stageNotificationOutboxWrites() (+3 more)
+### Community 1096 - "hanok_asset_store_native.dart"
+Cohesion: 0.09
+Nodes (21): hanok_asset_store.dart, HanokAssetStore, capacity, containsVerified, createHanokAssetStore, _defaultDirectory, _directory, _locks (+13 more)
 
 ### Community 1097 - "release_integrity.py"
 Cohesion: 0.29
@@ -6946,12 +6960,12 @@ Cohesion: 0.13
 Nodes (14): 1. Cleanup status, 2. Test counts, 3. CLI smoke tests (read-only, no network, no uploads), 4. Third-party dependencies, 5. Behavioral summaries, 6. Unexpected findings, 7. Open questions (≤3), Commit (+6 more)
 
 ### Community 1099 - "content_feedback_card.dart"
-Cohesion: 0.05
-Nodes (40): content_feedback_sheet.dart, ContentFeedbackPassportStateReader, ContentFeedbackSubmitStatus, _acceptedStamp, build, completedMissionIds, _completionGeneration, createState (+32 more)
+Cohesion: 0.04
+Nodes (45): content_feedback_sheet.dart, InheritedWidget, ContentFeedbackPassportStateReader, ContentFeedbackSubmitStatus, _acceptedStamp, build, completedMissionIds, _completionGeneration (+37 more)
 
-### Community 1100 - "onboarding_story_catalog_projector_test.dart"
-Cohesion: 0.15
-Nodes (12): HeritageAssetAuthority, package:ko_lernen_app/features/onboarding_v2/onboarding_story_catalog_projector.dart, package:ko_lernen_app/models/heritage_journey_contract.dart, approved, assetAuthority, estateId, _heritageChapter, _heritageDescriptorWithoutIldu (+4 more)
+### Community 1100 - "dancheong_store.dart"
+Cohesion: 0.09
+Nodes (22): assertCurrent, _changes, code, currentOwner, currentOwnerKey, DancheongStoreError, deleteArtwork, deleteDraft (+14 more)
 
 ### Community 1101 - "pack_progress.dart"
 Cohesion: 0.10
@@ -6997,13 +7011,13 @@ Nodes (14): 10. `c2_work_ai_accountability_board` · C2, 11. `c2_daily_integrati
 Cohesion: 0.13
 Nodes (15): Batch 05의 남은 curriculum 차이, C1/C2 단원·시나리오 수정 후보, C1 · 폭염 쉼터가 있어도 이용하기 어려울 때, c2_01_interpretation_institutions, c2_02_technology_public_ethics, C2 · 복지 신청이 자동으로 거절됐을 때 책임을 묻기, 검수와 승격의 남은 조건, 단원 영어 설명 제안 (+7 more)
 
-### Community 1114 - "hanok_asset_transport_test.dart"
-Cohesion: 0.18
-Nodes (10): http.BaseResponseWithUrl, http.StreamedResponse, asset, close, closed, main, ResponseWithUrl, send (+2 more)
+### Community 1114 - "stepper.dart"
+Cohesion: 0.11
+Nodes (18): active, build, currentStep, data, icon, _iconMat, label, leading (+10 more)
 
-### Community 1115 - "scan_text"
-Cohesion: 0.19
-Nodes (9): de_fields(), main(), Yield (field_label, text) for every DE string in one note., Return reviewer candidates, never a correctness or approval verdict. Homograph…, run(), scan_text(), GermanTriageTest, Deterministic C9 contracts; these tests cannot approve language quality. (+1 more)
+### Community 1115 - "grounded_book_study_card.dart"
+Cohesion: 0.09
+Nodes (22): BookAnalysisResult, GroundedBookQuestion, GroundedBookTarget, _answerContent, build, _content, createState, didUpdateWidget (+14 more)
 
 ### Community 1116 - "build_textbook_reuse_audit.py"
 Cohesion: 0.30
@@ -7089,9 +7103,9 @@ Nodes (14): M01 · ㅙ 지도, M02 · ㅞ 지도, 다음 날 복습 R, 다음 �
 Cohesion: 0.14
 Nodes (14): ㅢ 도움 연습, ㅢ 표기 확인, 고른 표기 하나 다시 보기, 다음 날 복습 R, 다음 날 실제 문항, 도움·오답·정답의 실제 문구, 도입 장면 — 새 집필 대사, 마무리와 후속 연결 (+6 more)
 
-### Community 1137 - "push_ownership_transition_coordinator_test.dart"
-Cohesion: 0.15
-Nodes (12): PushService, PushTokenOwner, ServerConfirmedPreMarkerRejection, package:ko_lernen_app/services/push_service.dart, _Push, _FakePushTokenOwner, _FakePush, bindCurrentUser (+4 more)
+### Community 1137 - "today_subject_art.dart"
+Cohesion: 0.09
+Nodes (22): atlas, chest, courseSubjects, environments, forPick, greetings, hangul, _LinkedSubject (+14 more)
 
 ### Community 1138 - "B2.1-06 — 자료 두 개로 설명하기"
 Cohesion: 0.14
@@ -7211,11 +7225,11 @@ Nodes (13): 1단계 — Firebase Console에서 프로젝트 만들기 (3분), 2�
 
 ### Community 1167 - "scenario_writing_check_service_test.dart"
 Cohesion: 0.10
-Nodes (19): KoreanProofreadingAvailability, package:ko_lernen_app/services/scenario_writing_check_service.dart, availability, check, checkCalls, close, closeCalls, download (+11 more)
+Nodes (19): KoreanProofreadingResult, package:ko_lernen_app/services/scenario_writing_check_service.dart, availability, check, checkCalls, close, closeCalls, download (+11 more)
 
-### Community 1168 - "TranslationCacheCleanupTest"
-Cohesion: 0.18
-Nodes (3): _Batch, _Snapshot, TranslationCacheCleanupTest
+### Community 1168 - "cleanup_translation_cache.py"
+Cohesion: 0.12
+Nodes (15): cache_version_from_source(), cleanup_documents(), CleanupReport, _gcloud_credentials(), main(), _parser(), Any, ArgumentParser (+7 more)
 
 ### Community 1169 - "pronunciation/access_policy.js"
 Cohesion: 0.19
@@ -7225,22 +7239,21 @@ Nodes (12): ACCESS_ENVIRONMENTS, {createHash}, millis(), resolveAccess(), subjec
 Cohesion: 0.25
 Nodes (13): build_import_graph(), classify_paths(), _closure(), dart_import_specs(), decide(), main(), Path, Return (mode, tests, changed_paths) for the current CI event. (+5 more)
 
-### Community 1171 - "String get"
-Cohesion: 0.02
-Nodes (91): Color get, IconData get, LearnerMotivation get, LearnerMotivation? motivation,
-  MascotKind, activeControls, approvedForSnap, axes, axesExercised (+83 more)
+### Community 1171 - "silben_puzzle.dart"
+Cohesion: 0.08
+Nodes (25): learner_level.dart, answer, col, cols, courseBestId, courseBestIds, courseIdPrefix, dir (+17 more)
 
-### Community 1172 - "createFirestoreCloudBackupDeletionRepository"
-Cohesion: 0.39
-Nodes (20): processClaim(), createFirestoreCloudBackupDeletionRepository(), advanceWork(), assertLease(), claim(), completeWork(), completeWorkInTransaction(), currentWork() (+12 more)
+### Community 1172 - "build_f1"
+Cohesion: 0.15
+Nodes (10): build_f1(), F1Row, GrammarCorrespondence, nikl_source_key(), _nikl_variant_strings(), One exact NIKL-to-app grammar correspondence. ``source_key`` deliberately…, Return the immutable registry key for one original NIKL row. Validation…, F1: every nikl grammar form matched against app grammar ids (plan §6/T1.4 F1).… (+2 more)
 
 ### Community 1173 - "L00.U04 · 획을 더해 모음 넓히기"
 Cohesion: 0.17
 Nodes (12): L00.R04.1 · 글자 조립, L00.R04.2 · 듣고 고르기, L00.R04.3 · 받아쓰기, L00.R04.4 · 소리 내어 읽기, L00.U04.1 · 글자 조립, L00.U04.2 · 소리 내어 읽기, L00.U04.3 · 듣고 고르기, L00.U04.4 · 손으로 쓰기 (+4 more)
 
-### Community 1174 - "toast.dart"
-Cohesion: 0.18
-Nodes (10): duration, liveRegion, messenger, showSnackBar, showSoriActionNotice, showSoriToast, soriNotice, soriToast (+2 more)
+### Community 1174 - "dancheong_publication_service.dart"
+Cohesion: 0.08
+Nodes (23): dancheong_renderer.dart, call, current, currentFor, DancheongCallable, DancheongPublicationService, _document, _firebaseCall (+15 more)
 
 ### Community 1175 - "scroll_palette.dart"
 Cohesion: 0.14
@@ -7251,15 +7264,15 @@ Cohesion: 0.14
 Nodes (14): collocation, derived_owner_parity, sense_alignment, translationese, display_vs_spoken_suitability, native_fluency, pedagogical_alignment, persona_fidelity (+6 more)
 
 ### Community 1177 - "TestBatch26VocabRows"
-Cohesion: 0.03
-Nodes (33): _build_helper_word_scanner(), _eojeol_count(), _frame_key(), _is_noun_like(), _load_json(), _load_nikl_grade1(), _load_vocab_rows(), Path (+25 more)
+Cohesion: 0.09
+Nodes (7): None of the batch's headwords collide with a *different* word already live…, Age must use native-Korean numerals (스무 살, 예순 살, ...), never a Sino-Korean…, The exact "우리 같이" invitation opener may not appear in more than 6 rows, so it…, A sentence-initial reaction interjection (와/아/음/네/좋아요 등, followed by a comma or…, 와" reacts to something visible/present -- it must be followed by a…, 네" and "좋아요" answer a question -- valid only inside a reply. Every Batch 26…, TestBatch26VocabRows
 
 ### Community 1178 - "author_smalltalk_lessons_20260922.py"
 Cohesion: 0.30
 Nodes (13): alternatives(), build(), main(), meaning(), near_topic(), nuance_rows(), Rebuild the authored Small Talk catalog; no network, randomness or source…, Rank reviewed source contrasts; never turn free paraphrases into errors. The… (+5 more)
 
 ### Community 1179 - "math"
-Cohesion: 0.31
+Cohesion: 0.28
 Nodes (9): apply(), Bounded per-member crops of the existing wood atlas; no mesh/UV edits., apply(), Role-specific amber/brown balance and selective existing knot definition., apply(), attach(), math(), node() (+1 more)
 
 ### Community 1180 - "test_alert_policies.py"
@@ -7282,9 +7295,9 @@ Nodes (12): L00.R06.1 · 글자 조립, L00.R06.2 · 듣고 고르기, L00.R06.3
 Cohesion: 0.32
 Nodes (10): build(), _contains_keyword(), _load_json(), main(), _norm(), Any, Path, _record() (+2 more)
 
-### Community 1185 - "jamo_speech_test.dart"
-Cohesion: 0.18
-Nodes (10): body, isSingleSyllable, leads, main, parseDartCarriers, parsePythonCarriers, runes, source (+2 more)
+### Community 1185 - "learn_session_queue.dart"
+Cohesion: 0.11
+Nodes (17): current, defer, hasCompletedFirstPass, isDone, LearnAnswerOutcome, LearnSessionQueue, markKnown, markUnknown (+9 more)
 
 ### Community 1186 - "연이 8세·12세 일러스트 상세 명세"
 Cohesion: 0.15
@@ -7458,13 +7471,13 @@ Nodes (12): L00.R08.1 · 글자 조립, L00.R08.2 · 듣고 고르기, L00.R08.3
 Cohesion: 0.15
 Nodes (9): assert, {FREE_TIER_DAILY_ASSESSMENTS, FREE_MONTHLY_AUDIO_SECONDS, PCM_BYTES_PER_SECOND}, fs, guard, path, {resolvePronunciationPolicy}, scores, test (+1 more)
 
-### Community 1230 - "RESTRUCTURE_PLAN_kp_to_13.md"
-Cohesion: 0.20
-Nodes (5): 원고로 수업하기, 편집 근거와 재현, 한글소리 수업 원고, 수업과 게임의 콘텐츠 대응표, 자료별 대조
+### Community 1230 - "level_canon/README.md"
+Cohesion: 0.17
+Nodes (6): 원고로 수업하기, 편집 근거와 재현, 한글소리 수업 원고, 목표를 직접 수행하는 연습, 수업과 게임의 콘텐츠 대응표, 자료별 대조
 
 ### Community 1231 - "window_class_guard_test.dart"
-Cohesion: 0.11
-Nodes (18): _blankStringsAndComments, clean, entries, _expectAtMost, i, join, layoutSources, main (+10 more)
+Cohesion: 0.05
+Nodes (33): activeControls, approvedForSnap, axes, axesExercised, FeedPhysicsCandidate, feedPhysicsCandidates, id, nestedScrollRisk (+25 more)
 
 ### Community 1232 - "spielprofil_draft.dart"
 Cohesion: 0.17
@@ -7486,9 +7499,9 @@ Nodes (12): assertInside(), assertRegularFileInside(), fs, listRelativeFiles(), 
 Cohesion: 0.15
 Nodes (12): 1. `SoriQuestCorrectFeedback` wired into the 5 remaining engines, 2. `batchim_drop_quest.dart` — `TtsService` → `SoriSpeech`, 3. Tests, Behavior changes worth flagging (not gating — this task's stated purpose), Diffstat, Extra diligence (beyond the brief's named gate — wide blast radius), Implemented, Questions (≤3) (+4 more)
 
-### Community 1237 - "bookshelf_sync_outbox_backoff_test.dart"
-Cohesion: 0.17
-Nodes (11): BookshelfSyncPending, package:ko_lernen_app/services/account/bookshelf_sync_outbox.dart, clearIfMatches, _FixedRandom, main, nextBool, nextDouble, nextInt (+3 more)
+### Community 1237 - "splash_screen.dart"
+Cohesion: 0.10
+Nodes (20): ../features/onboarding_v2/first_run_runtime.dart, ../features/onboarding_v2/onboarding_rollout_service.dart, FirstRunCoordinator, build, createState, displayDuration, firstRunCoordinator, gateTimeout (+12 more)
 
 ### Community 1238 - ".add"
 Cohesion: 0.21
@@ -7511,8 +7524,8 @@ Cohesion: 0.26
 Nodes (11): main(), prune(), Stone and plaster only, on preserved R4 Sarang native geometry., stone(), wall(), main(), point(), Render one immutable R16 estate layer with a shared camera and lighting.… (+3 more)
 
 ### Community 1243 - "stone_material_r12.py"
-Cohesion: 0.32
-Nodes (12): _active_source(), _family(), _geometry_hash(), _lighting_state(), _materials_hash(), _new_material(), _protected_slots(), Warm, distinct mineral materials for the 220 HS10 display stones only. Call… (+4 more)
+Cohesion: 0.21
+Nodes (17): _active_source(), _family(), _geometry_hash(), _lighting_state(), _materials_hash(), _new_material(), _protected_slots(), Warm, distinct mineral materials for the 220 HS10 display stones only. Call… (+9 more)
 
 ### Community 1244 - "compare_sejong_vs_app_ocr.py"
 Cohesion: 0.29
@@ -7526,9 +7539,9 @@ Nodes (12): fuzzy_contains(), get_ocr_page_text(), get_page_text(), levenshtein(
 Cohesion: 0.31
 Nodes (12): apply_cloze_vocab_satz(), apply_scenarios(), load_json(), main(), parse_scenarios52_packet(), print_change_table(), Path, Replace dialog ko/de/en for all 52 scenarios. Returns scenario ids whose FIRST… (+4 more)
 
-### Community 1247 - "grounded_book_study_card.dart"
-Cohesion: 0.10
-Nodes (21): GroundedBookQuestion, GroundedBookTarget, _answerContent, build, _content, createState, didUpdateWidget, GroundedBookAskButton (+13 more)
+### Community 1247 - "F9HeadwordEmbeddedGrammarAgreementTest"
+Cohesion: 0.12
+Nodes (4): F9HeadwordEmbeddedGrammarAgreementTest, LiveA1CorpusGuardTest, After the C2d rewrite, every A1 row in the three corpora must be grammar-clean…, F9 (Jin ruling 2026-09-16, extended round 2): tools/content_factory/…
 
 ### Community 1248 - "build_batch_07_partner_family.py"
 Cohesion: 0.29
@@ -7691,7 +7704,7 @@ Cohesion: 0.17
 Nodes (12): 01 · 사랑채 / 16단계 — 「다시 열린 책」, 02 · 창고 / 8단계 — 「도깨비의 품삯」, 03 · 중문간채 / 12단계 — 「들어가도 될까요?」, 04 · 아랫채 / 12단계 — 「책을 가지고 떠난 아이」, 05 · 남측 측간 / 9단계 — 「조선시대 화장실 대소동」, 06 · 안채 / 14단계 — 「그 집의 딸」, 07 · 안채곳간채 / 11단계 — 「봄마다 온 것」, 08 · 북측 측간 / 9단계 — 「이 집의 평범한 하루」 (+4 more)
 
 ### Community 1289 - "듣기 카드 확정 레시피 (2026-08-17, Jin 승인)"
-Cohesion: 0.17
+Cohesion: 0.18
 Nodes (11): 검수 체크리스트 (번들 전 매 장), 듣기 카드 확정 레시피 (2026-08-17, Jin 승인), 생성 파라미터, 실패 원인 (전부 이번 세션 실측 — 되풀이 금지), 역사적 예외: `C1-source-original` 11장, 진행 상황 (2026-08-30 기준), 질감 규약 (Jin 2026-08-17 — `A1Arrival` 이 정본), 코드 배선 (아직 안 함) (+3 more)
 
 ### Community 1290 - "intermediateStages"
@@ -7752,7 +7765,7 @@ Nodes (12): minLength, type, type, properties, cohortId, facilitatorCode, schema
 
 ### Community 1304 - "properties"
 Cohesion: 0.17
-Nodes (12): type, minLength, type, pattern, type, properties, changedContextRequired, instructionDe (+4 more)
+Nodes (12): type, minLength, type, minLength, type, properties, changedContextRequired, instructionDe (+4 more)
 
 ### Community 1305 - "l1Scope"
 Cohesion: 0.17
@@ -7794,9 +7807,9 @@ Nodes (22): A1.1-02-I01, A1.1-02-I02, A1.1-02-I03, A1.1-02-I04, A1.1-02-I05, A1.
 Cohesion: 0.33
 Nodes (10): main(), _markdown_value(), _parse_args(), Any, Namespace, Path, Show every authored field without losing nested game choices., _read_review_rows() (+2 more)
 
-### Community 1315 - "guide_progress_service.dart"
-Cohesion: 0.09
-Nodes (22): completedTopicIds, completedTopicIdsKey, dismissTodayCard, GuidePreferencesLoader, GuideProgressService, GuideProgressSnapshot, hasOpened, isComplete (+14 more)
+### Community 1315 - "today_guide_section.dart"
+Cohesion: 0.05
+Nodes (43): guide_progress_service.dart, guide_runtime.dart, GuideProgressService get, completedTopicIds, completedTopicIdsKey, dismissTodayCard, GuidePreferencesLoader, GuideProgressService (+35 more)
 
 ### Community 1319 - "qualityDimensions"
 Cohesion: 0.17
@@ -7806,9 +7819,9 @@ Nodes (12): human-beat/humor equivalence, locale conventions, display-vs-spoken 
 Cohesion: 0.31
 Nodes (7): grain(), 종이/인쇄물 그레인 후처리 — 일러스트 세트 공통 파이프라인 (2026-08-14 §I). Jin 피드백("벡터같이 깨끗함 — 인쇄물 질감…, main(), process(), CompletedProcess, Path, _run_checker()
 
-### Community 1321 - "test_level_content_4x.py"
-Cohesion: 0.16
-Nodes (8): Batch09ReviewDraftTest, Batch10ScenarioDraftTest, _json_ids(), _live_ids(), PackSourceTest, Path, RevisedRomanizationTest, SupersededFourXTrackTest
+### Community 1321 - "pronunciation_phrase.dart"
+Cohesion: 0.12
+Nodes (16): de, deDisplay, en, focus, focusDe, focusEn, fromJson, id (+8 more)
 
 ### Community 1322 - "Task 11 production audit remediation report"
 Cohesion: 0.17
@@ -7825,6 +7838,10 @@ Nodes (11): 1. Cleanup status, 2. Node test — `tool/test_web_bootstrap.mjs`, 3
 ### Community 1325 - "vocab_recall_evidence.dart"
 Cohesion: 0.11
 Nodes (17): evidence, gradeVocabRecallAnswer, hardIds, ids, isCorrect, normalizeVocabRecallAnswer, revealedVocabRecallAnswer, _sameWordOrder (+9 more)
+
+### Community 1326 - "managed_media_image.dart"
+Cohesion: 0.11
+Nodes (19): display_sized_file_image.dart, borderRadius, build, createState, didChangeAppLifecycleState, didUpdateWidget, dispose, _file (+11 more)
 
 ### Community 1327 - "fix_dangling_stems.py"
 Cohesion: 0.30
@@ -7861,6 +7878,10 @@ Nodes (7): Content-factory lexicons for review-only expansion batches. Learner-f
 ### Community 1337 - "01 · 공부책의 첫 소리"
 Cohesion: 0.03
 Nodes (60): 01 · 공부책의 첫 소리, 1. 이야기와 실제 대사, 2. 가르치는 말, 3. 도움 연습 P — 완성 모형 제공, 4. 별도 확인 I — 정답 모형 숨김, 5. 도움과 오답 피드백, 6. 구어 경험 — 탈선비에게 첫 인사, 7. 마무리와 다음 행동 (+52 more)
+
+### Community 1338 - "_"
+Cohesion: 0.12
+Nodes (17): _, build, color, _emoji, _fgFor, filled, _icon, _label (+9 more)
 
 ### Community 1342 - "Deploy Checklist: 한글소리 에셋 배치 (신규 영상·이미지 트리거 검수)"
 Cohesion: 0.18
@@ -7945,9 +7966,9 @@ Nodes (10): A1.1-02 · 나를 조금 더 소개하기, 나누어 배우기 / Lea
 Cohesion: 0.18
 Nodes (10): A1.1-06 · 아니에요, 이거예요, 단어 / Vocabulary / Wortschatz, 독립 확인과 전이 / Independent check and transfer / Selbstständige Aufgabe und Anwendung, 세 갈래 시범 / Three separate models / Drei getrennte Vorbilder, 스몰토크와 전이 / Small talk and transfer / Kurzes Gespräch und Anwendung, 잘못 건넨 모자 / The wrong hat / Der falsche Hut, 진행자용 답 — 응답 뒤 공개 / Facilitator answers — after the attempt / Lösungen für die Kursleitung — nach dem Versuch, 집필자 메모 (+2 more)
 
-### Community 1362 - "F0.3.double-strokes · 지우기 전에 한 번 더"
-Cohesion: 0.20
-Nodes (9): F0.3.double-strokes · 지우기 전에 한 번 더, 두 번째 작은 활동 — ㅕ, 생활 전이와 지우개가 남은 자리, 스몰토크 — 말로도 선택할 수 있어요, 이번 목표와 연결, 중문 앞 연습판, 집필자 메모, 첫 번째 작은 활동 — ㅑ (+1 more)
+### Community 1362 - "milestone.dart"
+Cohesion: 0.12
+Nodes (15): IconData get, body, check, hashCode, icon, id, Milestone, milestoneThresholds (+7 more)
 
 ### Community 1363 - "A2.1-02 · 바꾸거나 돌려주기"
 Cohesion: 0.18
@@ -7961,9 +7982,9 @@ Nodes (9): 1-1 · U01 자기소개, 1-1 난도 확인, 1 · 두 사람은 누구
 Cohesion: 0.18
 Nodes (10): A2.2-01 · 해 본 일, 계속한 일, 새 취미 카드로 독립 확인, 스몰토크 · 아직 안 해 봤어요, 시간 이야기에 쓰는 단어, 안마당에서 · 본편 S1-E06.middle 이후에 읽기, 안마당으로 돌아가는 한마디 · 같은 공개 조건, 집필자 메모, 처음 해 본 때와 지금 하는 일 (+2 more)
 
-### Community 1366 - "HUMAN_REVIEW_DECISION.schema.json"
-Cohesion: 0.20
-Nodes (9): additionalProperties, $defs, lane, $id, additionalProperties, type, $schema, title (+1 more)
+### Community 1366 - "gye_dedication_service_test.dart"
+Cohesion: 0.11
+Nodes (18): FirebaseGyeDedicationGateway, GyeDedicationClientFailure, GyeDedicationGateway, package:ko_lernen_app/services/gye_dedication_service.dart, calls, decorationSlug, expectedJoinedAtNanos, expectedJoinedAtSeconds (+10 more)
 
 ### Community 1367 - "A2.2-03 · 마음을 듣고 반응하기"
 Cohesion: 0.18
@@ -7989,9 +8010,9 @@ Nodes (10): B1.1-03 · 원인과 남은 결과, 목표 / Aim / Ziel, 새 확인�
 Cohesion: 0.18
 Nodes (10): B1.1-04 · 친해져도 확인하기, 관계 단어 / Relationship words / Wörter zum Umgang miteinander, 다음 장면 / Next scene / Nächste Szene, 뜻과 시범 / Meaning and models / Bedeutung und Muster, 목표 / Aim / Ziel, 새 확인과 전이 / Fresh task and transfer / Neue Aufgabe und Alltag, 스몰토크 / Small talk / Kurzes Gespräch, 시작 장면 / Opening / Anfang (+2 more)
 
-### Community 1373 - "real_fonts.dart"
-Cohesion: 0.20
-Nodes (9): families, flutterRoot, _loaded, _loadMaterialIconsIfFound, loadSoriRealFonts, _loadTextFonts, materialBytes, _materialIconsLoaded (+1 more)
+### Community 1373 - "adapterFailure"
+Cohesion: 0.25
+Nodes (19): adapterFailure(), collectionPathsFromPage(), deleteRootAndCleanupReceipts(), safeDiscoveryPage(), safeDocumentPage(), startLateDiscovery(), validateNodeSnapshot(), createGapicDocumentPager() (+11 more)
 
 ### Community 1374 - "B1.1-06 · 조건에 맞는 해결책"
 Cohesion: 0.18
@@ -8249,17 +8270,17 @@ Nodes (11): existingLocalizationResearch, koreanDialogueContract, nativeUsagePro
 Cohesion: 0.29
 Nodes (7): _PrivacyPreferenceStore, PreferenceBoolStore, PreferenceIntStore, _SharedPreferenceBoolStore, _SharedPreferenceIntStore, _FalseButDurableBoolStore, _RejectingBoolStore
 
-### Community 1440 - "hanok_asset_delivery_test_support.dart"
-Cohesion: 0.17
-Nodes (11): HanokAssetManifest, bundledPaths, create, delivery, deliveryPaths, dispose, _fetchedPaths, HanokAssetDeliveryTestSupport (+3 more)
+### Community 1440 - "persona_card_motion.dart"
+Cohesion: 0.11
+Nodes (18): borderRadius, build, child, createState, depth, entrance, _focused, _hovered (+10 more)
 
 ### Community 1441 - "placement_diagnostic.dart"
 Cohesion: 0.12
 Nodes (16): band, choices, choicesDe, choicesEn, correctIndex, korean, level, PlacementDiagnosticQuestion (+8 more)
 
-### Community 1442 - "ildu_world_projection_adapter.dart"
-Cohesion: 0.18
-Nodes (10): IlDuWorldEra, earnedGrantIds, era, fromExperience, hasVerifiedEvidence, IlDuWorldProjection, IlDuWorldProjectionAdapter, isAvailable (+2 more)
+### Community 1442 - "test_build_level_bible_tables.py"
+Cohesion: 0.16
+Nodes (9): DeterministicOutputTest, F1RepositorySelectionTest, F6MissingSourcesDirTest, Path, Tests for tool/build_level_bible_tables.py (plan §3.F / §6 T1.4). TDD per the…, Write tiny, schema-matched but wholly synthetic KERIS 사회 CSV / 전국초중등 표준데이터 JSON…, Runs the real generator end-to-end (all of F1/F2/F3/F5/F6/F7/F9), so F6 needs a…, R9: F6's two sources are OPTIONAL -- an absent sources-dir (the normal state on… (+1 more)
 
 ### Community 1443 - "korean_romanization.dart"
 Cohesion: 0.18
@@ -8297,9 +8318,9 @@ Nodes (10): Architecture Decisions, Boundaries, Code Style, Implementation Plan:
 Cohesion: 0.12
 Nodes (15): FilterQuality, build, _doorH, _doorLeft, _doorRightLeft, _doorTop, _doorW, filterQuality (+7 more)
 
-### Community 1453 - "C2.2-01 · 결말 뒤에 다시 읽는 기록"
-Cohesion: 0.22
-Nodes (8): C2.2-01 · 결말 뒤에 다시 읽는 기록, 독립 과제 · 열람실 운영 / Independent task / Selbstständige Aufgabe, 듣기 · 제목을 내기 전 / Before choosing a headline / Vor der Überschrift, 사랑채 책의 뒷장 / The back of the book / Hinten im Buch, 스몰토크 / Small talk / Kurzes Gespräch, 어휘와 예문 / Vocabulary and examples / Wortschatz und Beispiele, 지원 연습 / Guided practice / Übung mit Hilfe, 현대 자료 · 비가 오지 않았더라면 / If it hadn't rained / Wenn es trocken geblieben wäre
+### Community 1453 - "account_progress_recovery_sheet.dart"
+Cohesion: 0.12
+Nodes (17): dialog.dart, AccountSwitchResolutionPreview, AccountSwitchResolutionSide, accountProgressRecoveryMessage, AccountProgressRecoverySheet, _AccountProgressRecoverySheetState, _activeProgressReviews, build (+9 more)
 
 ### Community 1454 - "prepare"
 Cohesion: 0.35
@@ -8341,9 +8362,9 @@ Nodes (10): 1. `a2_andrea_minho_bojagi_housewarming` · A2, 2. `b1_minho_christi
 Cohesion: 0.18
 Nodes (10): 1. `b1_jun_coding_club_speech_switch` · B1, 2. `b1_minho_coworker_hoesik_leave_early` · B1, 3. `a2_dongsun_christian_maehwa_gift` · A2, 4. `b1_dongsun_customer_maedeup_repair` · B1, 5. `b1_byeongcheol_hyuna_daecheong_rest` · B1, Batch 40 — Complete Review Packet, Culture Story Arcs (review-only), `patterns_repairs_and_spaces` (+2 more)
 
-### Community 1467 - "B1.2-04 · 한쪽 말만 듣지 않기"
-Cohesion: 0.18
-Nodes (10): B1.2-04 · 한쪽 말만 듣지 않기, 같은 상황의 다른 기능 / Different functions in one setting / Verschiedene Funktionen im selben Kontext, 목표 / Aim / Ziel, 새 선택과 생활 전이 / Fresh choice and transfer / Neue Wahl und Alltag, 스몰토크 / Small talk / Kurzes Gespräch, 의견 단어 / Opinion words / Wörter für Meinungen, 이야기 뒤 / Story ending / Schluss der Geschichte, 이야기 앞 / Story opening / Anfang der Geschichte (+2 more)
+### Community 1467 - "crop_recovery_test.dart"
+Cohesion: 0.12
+Nodes (15): package:ko_lernen_app/services/crop_recovery_service.dart, cache, _CacheMutatingMarkerStore, calls, containsKey, durable, error, getString (+7 more)
 
 ### Community 1468 - "CurriculumRevisionDraftTests"
 Cohesion: 0.24
@@ -8352,6 +8373,14 @@ Nodes (3): CurriculumRevisionDraftTests, Approval, TTS, and production-task boun
 ### Community 1470 - "FileBoundaryMutation"
 Cohesion: 0.18
 Nodes (3): FileBoundaryMutation, Executable contracts for offline release-tool verification (no downloads)., Keep real bytes and file descriptors; change only at a read boundary.
+
+### Community 1471 - "_"
+Cohesion: 0.14
+Nodes (15): _, assetPath, canonicalSha256, _copy, fromJson, load, SarangchaeConstructionStage, sequence (+7 more)
+
+### Community 1476 - "srs_commit_journal.dart"
+Cohesion: 0.13
+Nodes (14): afterDeck, afterHistory, beforeDeck, beforeHistory, date, decode, encode, historyKey (+6 more)
 
 ### Community 1477 - "RequireReviewedCopyRevisionBatchComposeTest"
 Cohesion: 0.18
@@ -8425,9 +8454,9 @@ Nodes (9): 2026-08-12 최종 통합·실기기 검증표, Worktree·브랜치 �
 Cohesion: 0.20
 Nodes (9): Changes needed before model-copy pass, Final recheck - 2026-11-02 14:25 Europe/Berlin, Other findings and limits, R-COPY-01: resume overstates confirmed storage in EN/de-DE, R-GOAL-01: F0.1.sound-signs changes the goal, R-GOAL-02: A1.1-02 loses the concrete information scope, R-GOAL-03: A1.1-06 loses the restrictive request function, Recommended wording improvements (+1 more)
 
-### Community 1495 - "BucketForShelfTest"
-Cohesion: 0.19
-Nodes (3): BucketForShelfTest, PackOrderBumpTest, T2.3-R1 STEP 1c: explicit `packOrder` inserts at that exact number, shifting…
+### Community 1495 - "hangul_stroke_order_test.dart"
+Cohesion: 0.13
+Nodes (13): package:ko_lernen_app/services/stroke_matcher.dart, canvas, circlePoints, hi, _isKnownPair, knownIndistinguishable, lo, main (+5 more)
 
 ### Community 1496 - "05 · 남측 측간 · 2막"
 Cohesion: 0.20
@@ -8526,16 +8555,16 @@ Cohesion: 0.20
 Nodes (9): ID rule, Korean 1A Stable Task Registry — 2026-10-06, Page map, Result, Review tasks, Stability rule, Standard per-unit task inventory, Student book — 11 tasks (+1 more)
 
 ### Community 1520 - "dancheong_controller.dart"
-Cohesion: 0.06
-Nodes (36): dancheong_catalog.dart, dancheong_models.dart, dancheong_renderer.dart, dancheong_screens.dart, dancheong_store.dart, build, compact, confirmedOwnedReceiptMotif (+28 more)
+Cohesion: 0.07
+Nodes (30): dancheong_catalog.dart, dancheong_screens.dart, dancheong_store.dart, build, compact, confirmedOwnedReceiptMotif, DancheongDraftResume, DancheongEntryCard (+22 more)
 
 ### Community 1521 - "required"
 Cohesion: 0.20
 Nodes (10): cohortId, taskId, unitId, required, attemptStage, l1, participantCode, responseMode (+2 more)
 
 ### Community 1522 - "type"
-Cohesion: 0.20
-Nodes (10): type, sourceRefs, targetRefs, transferRiskRefs, items, type, items, type (+2 more)
+Cohesion: 0.14
+Nodes (14): items, minItems, type, type, editionScope, sourceRefs, targetRefs, transferRiskRefs (+6 more)
 
 ### Community 1523 - "🎬 A. 인트로 (9장, 누움→눈맞춤→일어남→인사)"
 Cohesion: 0.20
@@ -8566,8 +8595,8 @@ Cohesion: 0.20
 Nodes (9): dependencies, firebase-functions, devDependencies, @playwright/test, @types/node, firebase-functions, @types/node, scripts (+1 more)
 
 ### Community 1532 - "avoid"
-Cohesion: 0.22
-Nodes (9): automatic 해요체 -> Sie mapping, Fachdeutsch in ordinary private dialogue, regional labels treated as universal German, word-for-word Korean discourse-marker substitution, avoid, defaultConversationalRule, relationshipEncoding, target (+1 more)
+Cohesion: 0.20
+Nodes (10): automatic 해요체 -> Sie mapping, Fachdeutsch in ordinary private dialogue, regional labels treated as universal German, word-for-word Korean discourse-marker substitution, avoid, defaultConversationalRule, relationshipEncoding, target (+2 more)
 
 ### Community 1533 - "required"
 Cohesion: 0.20
@@ -8614,8 +8643,8 @@ Cohesion: 0.33
 Nodes (6): capture(), digest_file(), main(), preserve_entry(), Preserve exact artwork DEX/TOC evidence before the strict release gate runs.…, ArtworkDiagnosticsTest
 
 ### Community 1544 - "build_ildu_roof_variant.py"
-Cohesion: 0.36
-Nodes (9): assign(), check_material_addresses(), main(), material_names(), materials(), Add verified standalone roof geometry to a NEW R16 full/stage derivative.…, read(), required_inputs() (+1 more)
+Cohesion: 0.20
+Nodes (14): assign(), check_material_addresses(), main(), material_names(), materials(), Add verified standalone roof geometry to a NEW R16 full/stage derivative.…, read(), required_inputs() (+6 more)
 
 ### Community 1545 - "extract_sejong_text.py"
 Cohesion: 0.31
@@ -8637,21 +8666,17 @@ Nodes (9): 1. `b1_dongsun_norigae_shop_post` · B1, 2. `b1_byeongcheol_hwaseong_
 Cohesion: 0.20
 Nodes (10): items, type, type, items, type, interests, personality, writerHints (+2 more)
 
-### Community 1552 - "GrammarQuizRepairContractTest"
-Cohesion: 0.13
-Nodes (9): kp05(), A2 source authoring. Nothing here signs a publication review., kp06(), KP06 experience and duration sources; publication requires separate review., kp07(), KP07 schedule repair: distinguish background, inference and commitments., kp08(), KP08 notice mediation and resulting states. Unsigned authored sources. (+1 more)
-
 ### Community 1558 - "ScenarioGrammarLevelContractTest"
 Cohesion: 0.31
 Nodes (4): _live_scenarios(), _read_json(), _scenario_array(), ScenarioGrammarLevelContractTest
 
-### Community 1559 - "theme.dart"
-Cohesion: 0.18
-Nodes (10): AppTheme, _build, _buildTextTheme, dark, darkFor, light, lightFor, package:flutter/cupertino.dart (+2 more)
+### Community 1559 - "load_grammar_correspondences"
+Cohesion: 0.23
+Nodes (8): load_grammar_correspondences(), Load and validate the explicit semantic correspondence registry. The registry…, GrammarCorrespondenceValidationTest, The semantic registry must fail closed instead of inflating F1., GrammarCorrespondenceCatalogTest, Path, Regression tests for the reviewed semantic grammar correspondence catalog., _read_csv()
 
-### Community 1561 - "Set"
-Cohesion: 0.03
-Nodes (58): containsProfanity, _denyList, false, norm, _sep, CatalogRecommendations, dayKey, _dayMs (+50 more)
+### Community 1561 - "catalog_recommendations.dart"
+Cohesion: 0.11
+Nodes (17): CatalogRecommendations, dayKey, _dayMs, discover, dismiss, dismissed, everUsed, lastShown (+9 more)
 
 ### Community 1562 - "graphify reference: extra exports and benchmark"
 Cohesion: 0.22
@@ -8793,6 +8818,10 @@ Nodes (8): C1.1-01 — 복잡한 자료의 구조, 다음과 집필자 메모, �
 Cohesion: 0.22
 Nodes (8): C1.1-03 — 주장의 강도를 조절하기, 다음과 메모, 듣기 / Listening script / Hörskript, 목표·이야기 / Aim and story / Ziel und Geschichte, 생산형별 새 자료 / Fresh production materials / Neue Formulierungsaufgaben, 세 묶음 / Three groups / Drei Gruppen, 스몰토크·독립 확인·전이, 자료·어휘 / Data and words / Daten und Wörter
 
+### Community 1598 - "VolitionalVsReportedContractionTest"
+Cohesion: 0.14
+Nodes (6): A1ParityTest, A2LiveRatchetTest, --level A1 must reproduce the legacy scan_a1_grammar.py script's own flagged-…, Live ratchet: the current A2 corpus (vocab/cloze/satz) must carry 0 nikl…, grammar_b2_quoted_contractions (assets/data/grammar.csv) is matched as a bare…, VolitionalVsReportedContractionTest
+
 ### Community 1599 - "C1.2-04 — 다른 관점을 중개하기"
 Cohesion: 0.22
 Nodes (8): C1.2-04 — 다른 관점을 중개하기, 다음과 메모, 두 묶음의 시범 / Two model groups / Zwei Beispielgruppen, 듣기 / Listening / Hörskript, 목표·이야기 / Aim and story / Ziel und Geschichte, 스몰토크·독립 확인·전이, 자료·어휘 / Materials and words / Materialien und Wörter, 출처를 남기는 새 연습 / Fresh source-preserving practice / Neue Übungen mit Quellenzuordnung
@@ -8922,8 +8951,8 @@ Cohesion: 0.22
 Nodes (9): A1 예시 — 초석을 놓는다, A1에서 C2까지 한국어 학습을 건축 퀘스트로 연결하는 방법, A2 예시 — 손님을 맞을 사랑방을 준비한다, B1 예시 — 목수에게 공정 설명하기, B2 예시 — 마당 배치를 협의한다, C1 예시 — 겨울 전에 집을 점검한다, C2 예시 — 외국인에게 종가를 해설한다, 레벨별 언어 행동 설계 (+1 more)
 
 ### Community 1634 - "avoid"
-Cohesion: 0.20
-Nodes (10): bureaucratic wording in family/friend dialogue, Korean sentence-structure leakage, literal honorific translation, voice phishing as a universal casual label for unrelated scam channels, avoid, defaultConversationalRule, relationshipEncoding, target (+2 more)
+Cohesion: 0.22
+Nodes (9): bureaucratic wording in family/friend dialogue, Korean sentence-structure leakage, literal honorific translation, voice phishing as a universal casual label for unrelated scam channels, avoid, defaultConversationalRule, relationshipEncoding, target (+1 more)
 
 ### Community 1635 - "ownerSurfaceTypes"
 Cohesion: 0.22
@@ -8933,17 +8962,17 @@ Nodes (9): culture_editorial_copy, listening_source_turn, living_korea_turn, sce
 Cohesion: 0.22
 Nodes (8): Diffstat, grep 출력, T2.5 — Silben SoriSpeech 이관 (지시서 2.9 파생), 개별 실행 결과, 순서 및 RED/GREEN 로그, 앵커 재검증, 예상 밖 가드 실패, 의문 (≤3)
 
-### Community 1637 - "C2.1-05 — 관계와 인용의 여러 층"
-Cohesion: 0.25
-Nodes (7): C2.1-05 — 관계와 인용의 여러 층, 기능별 시범 / Function models / Funktionsbeispiele, 다음과 메모, 듣기 — 누구의 부탁인가요?, 목표·이야기 / Aim and story / Ziel und Geschichte, 스몰토크·독립 확인·전이, 자료·어휘 / Materials and vocabulary / Materialien und Wortschatz
+### Community 1637 - "account_transition_coordinator.dart"
+Cohesion: 0.13
+Nodes (16): AuthCredential?, class ExistingAccountLinkConflict extends, AccountLinkProvider, AnonymousCredentialLinked, AnonymousCredentialLinkResult, _attemptAnonymousCredentialLink, credential, currentUid (+8 more)
 
-### Community 1638 - "C2.2-02 · 같은 사건, 다른 시점"
-Cohesion: 0.25
-Nodes (7): C2.2-02 · 같은 사건, 다른 시점, 독립 과제와 전이 / Independent task and transfer / Selbstständige Aufgabe und Transfer, 듣기 · 한 줄을 살리는 방법 / Keeping a line / Eine Zeile behalten, 새 쪽에 든 빛 / Light on the new page / Licht auf der neuen Seite, 스몰토크 / Small talk / Kurzes Gespräch, 어휘 / Vocabulary / Wortschatz, 현대 자료 · 창가의 화분 / The pot by the window / Der Topf am Fenster
+### Community 1638 - "sheet.dart"
+Cohesion: 0.12
+Nodes (16): BoxConstraints?, backgroundColor, build, child, constraints, enableDrag, isDismissible, maxHeightFactor (+8 more)
 
 ### Community 1639 - "access_snapshot_controller_test.dart"
-Cohesion: 0.18
-Nodes (10): package:ko_lernen_app/services/access_snapshot_controller.dart, controller, create, elapsed, main, sessions, shortLivedSnapshot, snapshot (+2 more)
+Cohesion: 0.11
+Nodes (17): ChangeNotifier, ListeningPlaybackController, DancheongController, AccessSnapshotController, AudioPolicy, ContentFeedbackResumeDeliveryNotifier, TraceCanvasController, package:ko_lernen_app/services/access_snapshot_controller.dart (+9 more)
 
 ### Community 1640 - "sheet"
 Cohesion: 0.33
@@ -8961,9 +8990,9 @@ Nodes (8): cutout(), fit_circle(), main(), Image, 테두리에서 닿는 흰 영
 Cohesion: 0.67
 Nodes (3): @Deprecated, evaluate, SarangbangStudyRecommendationLoader
 
-### Community 1646 - "apply_content_humanization.py"
-Cohesion: 0.50
-Nodes (8): apply(), _at_path(), _fingerprint(), main(), Any, Path, _read(), _sync_route_fingerprints()
+### Community 1646 - "spielprofil_contacts.js"
+Cohesion: 0.17
+Nodes (11): {activeDeletionOperation}, CALLABLE_OPTIONS, {createHash, createHmac}, createSpielprofilContacts(), phoneDigest(), assert, {CALLABLE_OPTIONS, createSpielprofilContacts, phoneDigest}, {createHash} (+3 more)
 
 ### Community 1647 - "build_batch_05_tts_manifest.py"
 Cohesion: 0.50
@@ -9009,9 +9038,9 @@ Nodes (8): dump(), edit_builder(), edit_inputs(), load(), main(), read_csv(), re
 Cohesion: 0.22
 Nodes (9): 1. `smalltalk_b1_0053` · B1, 2. `smalltalk_b1_0054` · B1, 3. `smalltalk_b2_0081` · B2, 4. `smalltalk_b2_0082` · B2, 5. `smalltalk_c1_0017` · C1, 6. `smalltalk_c1_0018` · C1, 7. `smalltalk_c2_0017` · C2, 8. `smalltalk_c2_0018` · C2 (+1 more)
 
-### Community 1658 - "F0.3.round-corner · 위에 놓인 위 카드"
-Cohesion: 0.25
-Nodes (7): F0.3.round-corner · 위에 놓인 위 카드, 글자와 소리 / Letters and sounds / Schrift und Laut, 뜻과 예 / Meaning and examples / Bedeutung und Beispiele, 응답과 전이 / Response and transfer / Antwort und Anwendung, 장면과 목표 / Scene and aim / Szene und Ziel, 집필자 메모, 현대 듣기 / Present-day listening / Hören in der Gegenwart
+### Community 1658 - "can_do_segment_asset_test.dart"
+Cohesion: 0.12
+Nodes (15): canonical, _canonicalize, convert, counts, _csv, _fingerprint, headers, _idsForKind (+7 more)
 
 ### Community 1663 - "allocate_source_pool.py"
 Cohesion: 0.53
@@ -9117,9 +9146,9 @@ Nodes (7): 검토 스냅샷, 구현·증거 경계 검토, 문서 명확화 수�
 Cohesion: 0.46
 Nodes (7): check(), ids(), language(), Validate authoring completeness, exact references and frozen source bytes. Does…, raw(), read(), validate()
 
-### Community 1690 - "첫 네 단원 KO–EN 수정본 독립 재검토"
-Cohesion: 0.20
-Nodes (9): A1의 실제 응답과 상대 턴, DE-R1 델타 확인 — 2026-11-15, 나머지 F0 과제의 실제 텍스트 풀이, 별도 판정, 읽기 범위와 현재 바이트, 조립 12문항을 다시 푼 답, 첫 네 단원 KO–EN 수정본 독립 재검토, 초기 소견별 처리 (+1 more)
+### Community 1690 - "_"
+Cohesion: 0.17
+Nodes (13): course_study_progress.dart, _, catalog, CourseActivityMode, courseActivityRoutes, fromProgress, load, loadWords (+5 more)
 
 ### Community 1691 - "근거 차이와 해결 상태"
 Cohesion: 0.25
@@ -9129,9 +9158,9 @@ Nodes (8): CONFLICT-01 · unresolved_policy, CONFLICT-02 · unconfirmed_numeric_
 Cohesion: 0.25
 Nodes (8): 4.1 보호 대상: 곁기록 〈남은말첩〉과 ‘지워진 이름’의 반전 (`R1` · `R2` · `R3`), 4.2 제작자 정본 5단계 시간선 (1490년대 ~ 2026년), 4. 500년 마스터 연대기와 3대 미스터리의 진실, 제1기 [1490년대 초 ~ 1498년 낮 · 햇살의 시절과 정여창의 유배], 제2기 [1498년 유배 직후의 밤 · 폭풍의 탈출과 신수들의 동면 (`S1-E04`·`E05`·`E10`)], 제3기 [1498년 이후 수년간 · 짧은 무사 안부와 탈선비의 잠듦 (`R3-INITIAL-NOTES`)], 제4기 [연이의 생애 수십 년 · 이름 없는 사계절의 돌봄과 양방향의 아픔 (`S1-E02`·`E07`·`E08`)], 제5기 [연이의 말년 ~ 2026년 · 전승과 부서진 기억 (`S1-E11`·`E12`)]
 
-### Community 1693 - "diagnostics_route_observer.dart"
-Cohesion: 0.25
-Nodes (7): DiagnosticsRouteObserver, didPop, didPush, didReplace, _nameOf, _record, ../../services/diagnostics_service.dart
+### Community 1693 - "onboarding_contract_validation.dart"
+Cohesion: 0.08
+Nodes (22): code, ContractValidationResult, ContractViolation, field, hasCode, isDartLocalizationKey, isSecurePublicUrl, isStableSemanticId (+14 more)
 
 ### Community 1694 - "A1.1-05 · 내 것과 함께 있는 사람"
 Cohesion: 0.25
@@ -9141,17 +9170,17 @@ Nodes (7): A1.1-05 · 내 것과 함께 있는 사람, 곁에 있다고 같은 �
 Cohesion: 0.11
 Nodes (17): F0.2.first-names · ㄴ·ㅁ을 기본 모음과 결합한다, I · 별도 확인, P · 도움받는 연습, R · 다음 날 먼저 해 보기, 기존 콘텐츠 연결, 도움·오답·정답의 실제 문구, 도입 장면 — 새 집필 대사, 마무리와 후속 연결 (+9 more)
 
-### Community 1696 - "stamp_contact_sheet_golden_test.dart"
-Cohesion: 0.25
-Nodes (7): decoded, _decodeGolden, _expectExactPixels, file, main, sources, ../tool/build_stamp_contact_sheets.dart
+### Community 1696 - "package:image/image.dart"
+Cohesion: 0.11
+Nodes (16): package:image/image.dart, package:integration_test/integration_test_driver_extended.dart, create, integrationDriver, main, output, outputDirectory, main (+8 more)
 
 ### Community 1697 - "C1.1-04 — 읽는 사람을 위한 보고"
 Cohesion: 0.25
 Nodes (7): C1.1-04 — 읽는 사람을 위한 보고, 다음과 메모, 목표와 이야기 / Aim and story / Ziel und Geschichte, 스몰토크·독립 확인·전이, 시범과 연습 / Model and practice / Modell und Übung, 자료·어휘 / Materials and words / Materialien und Wörter, 현대 듣기 / Modern listening / Modernes Hörskript
 
-### Community 1698 - "TestBatch30PromotedToLiveAssets"
-Cohesion: 0.25
-Nodes (4): Batch 30 was Jin-approved (7/62 sample, 2026-09-16, owner chat 'Batch 30·31 표본…, Every one of the batch's 62 headwords must appear in the live korean_vocab.csv…, Require frozen reviewed copy or an exact recorded copy revision., TestBatch30PromotedToLiveAssets
+### Community 1698 - "TestBatch26Cloze"
+Cohesion: 0.14
+Nodes (5): _is_noun_like(), When ＿＿＿ is immediately followed by a batchim-alternating particle (이/가, 을/를,…, No single distractor word may be reused more than 4 times across the whole…, Every Batch 26 headword is a Nomen, so at least 2 of the 3 distractors must…, TestBatch26Cloze
 
 ### Community 1699 - "hangul-sori-site-local/package.json"
 Cohesion: 0.20
@@ -9188,6 +9217,10 @@ Nodes (7): F0.4.first-input · 처음 남기는 쪽지, 뒤이어 배우고 쓰�
 ### Community 1707 - "A1.1-01 · 처음 만난 사람과 다시 묻기"
 Cohesion: 0.25
 Nodes (7): A1.1-01 · 처음 만난 사람과 다시 묻기, 단어와 짧은 예 / Vocabulary and examples / Wörter und Beispiele, 두 가지 작은 연습 / Two small practices / Zwei kleine Übungen, 스몰토크·독립 확인·전이 / Small talk, check, transfer / Gespräch, Aufgabe, Anwendung, 중문 앞의 역할놀이 / A game at the gate / Ein Rollenspiel am Tor, 집필자 메모, 현대 듣기 — 이름을 놓쳤을 때 / Listening: a missed name / Hören: den Namen verpasst
+
+### Community 1708 - "tts_public_web_audio_test.dart"
+Cohesion: 0.13
+Nodes (13): TtsBundledCachePath, TtsCacheKey, package:http/testing.dart, package:ko_lernen_app/services/tts_cache_key.dart, package:ko_lernen_app/services/tts_public_web_audio.dart, cache, main, mp3 (+5 more)
 
 ### Community 1709 - "COMMON final Korean-German review"
 Cohesion: 0.25
@@ -9365,13 +9398,13 @@ Nodes (8): Base surfaces, Dancheong semantic colors, SVG 사용 규칙, 단청�
 Cohesion: 0.25
 Nodes (7): 0. 핵심 진단 (왜 뒤처져 보이나), §1. 앱 UI/UX — 듀오링고 대비 격차, §2. 웹사이트(`hangul-sori.com`) — 듀오링고(.com) 대비 격차, §3. 실행 순서 제안, ⚠️ ARCHIVED — Duolingo 격차 분석 (2026-06-02), 앱 개선 계획 (우선순위), 웹사이트 개선 계획
 
-### Community 1753 - "CircuitBreaker"
-Cohesion: 0.29
-Nodes (3): CircuitBreaker, In-process fail-fast guard for DeepL, Azure, and Cloud TTS., CircuitBreakerTest
+### Community 1753 - "test_level_content_4x.py"
+Cohesion: 0.21
+Nodes (7): Batch09ReviewDraftTest, Batch10ScenarioDraftTest, _json_ids(), _live_ids(), Path, RevisedRomanizationTest, SupersededFourXTrackTest
 
-### Community 1754 - "훈민정음 한글 이야기 · U1과 U2 첫 수업"
-Cohesion: 0.17
-Nodes (12): A · 훈민정음 한글 이야기 — 세종이 새 글자를 만든 까닭, B · 같은 ㅇ, 다른 자리, C · 글자가 먼저, 뜻은 나중에, D · 듣고 고르기, 듣고 쓰기, E · U1 혼자 읽기, F · 입 모양에서 자음으로, G · 두 칸으로 나무 읽기, H · 귀와 손으로 다시 해 보기 (+4 more)
+### Community 1754 - "grammar_task"
+Cohesion: 0.13
+Nodes (13): kp02(), kp03(), kp04(), Authored A1 extensions; publication requires the separate review ledger., kp05(), A2 source authoring. Nothing here signs a publication review., kp06(), KP06 experience and duration sources; publication requires separate review. (+5 more)
 
 ### Community 1755 - "apple_oauth_callback.test.js"
 Cohesion: 0.32
@@ -9629,6 +9662,10 @@ Nodes (6): applicationCodeChanged, generationTool, inputReferences, outputs, pix
 Cohesion: 0.67
 Nodes (3): pattern, type, id
 
+### Community 1829 - "_load_json"
+Cohesion: 0.21
+Nodes (6): _load_json(), _load_vocab_rows(), Path, Any personal name used in an example must be one of the app's recurring…, Sanity check for the selection rationale: every touched existing pack should…, TestBatch26PacksFilledTo12
+
 ### Community 1830 - "가르친 범위와 확인된 능력을 구별하는 계약"
 Cohesion: 0.29
 Nodes (6): 가르친 범위와 확인된 능력을 구별하는 계약, 네 가지 결과, 시작 조건, 저장·복구와 완료 분모, 전이와 복습, 활동과 근거
@@ -9637,17 +9674,17 @@ Nodes (6): 가르친 범위와 확인된 능력을 구별하는 계약, 네 가�
 Cohesion: 0.29
 Nodes (6): EN·DE 설명 기준, 공식 자료와 설계 판단의 경계, 구간별 학습 범위와 기대 결과, 단원을 읽는 법, 분량·재미·중단 기준, 열 가지 축을 구간별로 연결하기
 
-### Community 1832 - "CourseReviewTest"
+### Community 1832 - "AccountUiOperations"
+Cohesion: 0.22
+Nodes (14): _PreviewAccountUiOperations, AccountUiOperations, AccountUiPendingStateSource, AccountUiSwitchResolutionOperations, ProductionAccountUiOperations, _AlwaysReadyAccountOperations, _FixedResultOperations, _DelayedLinkedAccountOperations (+6 more)
+
+### Community 1833 - "hanok_asset_delivery_test_support.dart"
 Cohesion: 0.14
-Nodes (12): answer(), assessment(), copy(), folded(), intro_activity(), introductory(), main(), Render the authoring catalogs as readable lessons with separate facilitator… (+4 more)
+Nodes (13): HanokAssetDelivery, HanokAssetManifest, _ControlledStatusDelivery, bundledPaths, create, delivery, deliveryPaths, dispose (+5 more)
 
-### Community 1833 - "C2.2-05 · 긴 보고를 짧은 답으로"
-Cohesion: 0.29
-Nodes (6): C2.2-05 · 긴 보고를 짧은 답으로, 독립 과제 · 사진 파일과 공개 / Independent task / Selbstständige Aufgabe, 듣기 · 들어갈 문을 묻는 사람 / Which door do I use? / Durch welche Tür soll ich gehen?, 스몰토크 / Small talk / Kurzes Gespräch, 어휘와 예문 / Vocabulary and examples / Wortschatz und Beispiele, 현대 모의 중개 · 안드레아의 한 문장 요청 / Andrea asks for one sentence / Andrea bittet um einen Satz
-
-### Community 1834 - "F0.3.corner-vowels · 모퉁이를 도는 모음"
-Cohesion: 0.29
-Nodes (6): F0.3.corner-vowels · 모퉁이를 도는 모음, 뜻 있는 말 / Useful language / Nützliche Sprache, 장면과 목표 / Scene and aim / Szene und Ziel, 집필자 메모, 하나씩 배우기 / One at a time / Schritt für Schritt, 현대 듣기와 스몰토크 / Listening and small talk / Hören und Small Talk
+### Community 1834 - "approved_chrome_assets.dart"
+Cohesion: 0.14
+Nodes (13): ApprovedChromeAssets, asset, build, cloud, coinAngled, coinFront, games, gye (+5 more)
 
 ### Community 1835 - "sori_gaps_usage_guard_test.dart"
 Cohesion: 0.17
@@ -9657,9 +9694,9 @@ Nodes (11): bodyStart, depth, _extractClassBody, headerMatch, isUsed, knownUnado
 Cohesion: 0.29
 Nodes (6): F0.4.small-pair · 예라고 답하는 자리, 뜻과 관계 / Meaning and relationship / Bedeutung und Beziehung, 작은 두 활동 / Two short activities / Zwei kurze Übungen, 장면과 목표 / Scene and aim / Szene und Ziel, 집필자 메모, 현대 듣기 / Present-day listening / Hören in der Gegenwart
 
-### Community 1837 - "C9SampleTest"
-Cohesion: 0.21
-Nodes (5): build(), main(), render(), sample_ids(), C9SampleTest
+### Community 1837 - "audio_gain_contract_test.dart"
+Cohesion: 0.17
+Nodes (11): _audioExtensions, dot, _extensionOf, main, report, root, rows, _runtimeMediaUnder (+3 more)
 
 ### Community 1838 - "원고 편집 사전 대조"
 Cohesion: 0.29
@@ -9849,10 +9886,6 @@ Nodes (6): matte_video_frame(), prepare(), ndarray, Path, Prepare the two author
 Cohesion: 0.29
 Nodes (4): changed, created, fonts, ids
 
-### Community 1888 - "TestR3ConfidenceAndProperNouns"
-Cohesion: 0.15
-Nodes (4): R8 item 1 (Fable direct-read finding on live sentence_profile() data):…, R3 items 2 and 5 against the real lexicon + character_profiles.json., TestR3ConfidenceAndProperNouns, TestR8ExactHeadwordFirstGoldenCases
-
 ### Community 1890 - "test_web_bootstrap.mjs"
 Cohesion: 0.29
 Nodes (3): indexHtml, inlineScripts, repositoryRoot
@@ -9905,13 +9938,13 @@ Nodes (7): type, properties, type, type, de, en, ko
 Cohesion: 0.18
 Nodes (10): A2.1-04 · 해도 되는 일과 해야 하는 일, 같은 행동, 다른 뜻, 고택 · 괜찮은 척하지 않아도 돼요, 다시 도깨비 곁으로, 부탁에 필요한 단어, 새 장소에서 독립 확인, 스몰토크 · 괜찮으세요?, 집필자 메모 (+2 more)
 
-### Community 1905 - "F0.3.firm-two · 한 번에 한 서랍"
-Cohesion: 0.29
-Nodes (6): F0.3.firm-two · 한 번에 한 서랍, 뜻 있는 말 / Words with meaning / Wörter mit Bedeutung, 서랍 앞에서 / At the drawers / Vor den Schubladen, 세 번의 작은 활동 / Three short activities / Drei kleine Übungen, 집필자 메모, 현대 듣기와 응답 / Listening and responding / Hören und reagieren
+### Community 1905 - "build_course_workbooks.py"
+Cohesion: 0.48
+Nodes (10): answer(), assessment(), copy(), folded(), intro_activity(), introductory(), main(), Render the authoring catalogs as readable lessons with separate facilitator… (+2 more)
 
 ### Community 1907 - "test_batch_43_draft.py"
-Cohesion: 0.10
-Nodes (7): load_json(), load_rows(), nikl_grade_le3(), TestBatch43ClozeSatz, TestBatch43DraftState, TestBatch43Grammar, TestBatch43Rows
+Cohesion: 0.11
+Nodes (6): load_json(), load_rows(), nikl_grade_le3(), TestBatch43ClozeSatz, TestBatch43DraftState, TestBatch43Rows
 
 ### Community 1908 - "build_micro_unit_splits.py"
 Cohesion: 0.57
@@ -10169,9 +10202,9 @@ Nodes (5): Approved Sarangchae: sixteen construction lessons in the live learnin
 Cohesion: 0.33
 Nodes (6): enum, type, de, en, shared, edition
 
-### Community 1972 - "scenario_stock_fixtures.dart"
-Cohesion: 0.33
-Nodes (5): question, scene, stockedCatalogLesson, stockedScenarioCorpus, stockQuestions
+### Community 1972 - "book_analysis_timeout_test.dart"
+Cohesion: 0.14
+Nodes (13): StreamedResponse, aborted, _analyze, body, close, closed, _credentials, headers (+5 more)
 
 ### Community 1973 - "LEARNER_PILOT_EVENT.schema.json"
 Cohesion: 0.33
@@ -10241,9 +10274,9 @@ Nodes (5): Cookiebot Manager, Google Analytics 4, Hangul Sori 개인정보 보�
 Cohesion: 0.33
 Nodes (6): contributors, Brian Woodward (https://twitter.com/doowb), Elan Shanker (https://github.com/es128), Eugene Sharygin (https://github.com/eush77), hemanth.hm (http://h3manth.com), Jon Schlinkert (http://twitter.com/jonschlinkert)
 
-### Community 1993 - "sori_net.dart"
-Cohesion: 0.12
-Nodes (16): backoffDelay, base, cappedMicros, clampedMicros, defaultNetTimeout, exponent, jitteredMicros, jitterFraction (+8 more)
+### Community 1993 - "classify_culture_word"
+Cohesion: 0.32
+Nodes (5): classify_culture_word(), (cefr, reason) for one culture headword. 0. (Fable 룰링 2026-09-07, brief R5#7,…, ClassifyCultureWordTest, _lexicon(), Minimal CefrLexicon fixture: only kiiq rows matter for these tests.
 
 ### Community 1994 - "phase_tasks_driver.dart"
 Cohesion: 0.33
@@ -10261,9 +10294,9 @@ Nodes (6): cloze_translation, listening_question_copy, satz_prompt, scenario_que
 Cohesion: 0.50
 Nodes (4): 01 · 사랑채 / 16단계 — 「다시 열린 책」, 02 · 창고 / 8단계 — 「도깨비의 품삯」, 03 · 중문간채 / 12단계 — 「들어가도 될까요?」, 제1막 — 집을 다시 열다 (36공정: 사랑채 16 · 창고 8 · 중문간채 12)
 
-### Community 1998 - "StudyLibraryLikedReader"
-Cohesion: 0.40
-Nodes (5): ProductionStudyLibraryLikedReader, StudyLibraryLikedReader, _LikedReader, _LikedReader, _LikedReader
+### Community 1998 - "A2.2-02 · 하다가 생긴 일"
+Cohesion: 0.18
+Nodes (10): A2.2-02 · 하다가 생긴 일, 겹친 행동과 달라진 상황, 고택 · 조이가 섞어 놓은 순서 카드, 다시 카드 순서로 · 같은 공개 조건, 새 분실 상황으로 독립 확인, 스몰토크 · 같이 찾을까요?, 움직임과 변화의 단어, 집필자 메모 (+2 more)
 
 ### Community 1999 - "classify_romanization"
 Cohesion: 0.33
@@ -10322,12 +10355,12 @@ Cohesion: 0.47
 Nodes (4): main(), tri(), v(), validate()
 
 ### Community 2018 - "ux_preview_app.dart"
-Cohesion: 0.02
-Nodes (101): character_selection_screen.dart, course_mission_screen.dart, discover_screen.dart, first_voice_success_screen.dart, gye_screen.dart, hanok_preview_screen.dart, ildu_construction_screen.dart, learning_path_screen.dart (+93 more)
+Cohesion: 0.01
+Nodes (150): c_gallery/c_materials.dart, c_gallery/c_objects.dart, character_selection_screen.dart, course_mission_screen.dart, CustomClipper, discover_screen.dart, double top,, first_voice_success_screen.dart (+142 more)
 
-### Community 2020 - "StudyLibrarySrsReader"
-Cohesion: 0.40
-Nodes (5): ProductionStudyLibrarySrsReader, StudyLibrarySrsReader, _SrsReader, _SrsReader, _SrsReader
+### Community 2020 - "B1.1-05 · 부담을 덜어 주는 도움"
+Cohesion: 0.18
+Nodes (10): B1.1-05 · 부담을 덜어 주는 도움, 다음 장면 / Next scene / Nächste Szene, 도움 단어 / Words for helping / Wörter zum Helfen, 목표 / Aim / Ziel, 새 확인과 생활 전이 / Fresh check and transfer / Neue Aufgabe und Alltag, 스몰토크 / Small talk / Kurzes Gespräch, 시작 장면 / Opening / Anfang, 의미와 시범 / Meaning and models / Bedeutung und Muster (+2 more)
 
 ### Community 2021 - "AccessibilityGuideline"
 Cohesion: 0.67
@@ -10473,9 +10506,9 @@ Nodes (4): 2\. Spiele:, 3\. Video Assset 변경할것:, 4\. Szenarien Asset 변�
 Cohesion: 0.40
 Nodes (4): 개인 한옥 지도 실기기 QA, 기록 형식, 대상 기기와 상태, 확인 항목
 
-### Community 2057 - "participantCode"
-Cohesion: 0.50
-Nodes (4): description, minLength, type, participantCode
+### Community 2057 - "상위 원고 집필자 저장 상태 — 2026-11-14"
+Cohesion: 0.18
+Nodes (10): B2.2 최근 과제 · 수정 필요한 조건, C2.1-06 · 확인한 출전, C2 새 어휘행 · 독립 DE 변경분 확인, root 수정 직후 재확인, 남아 있는 검토, 상위 원고 집필자 저장 상태 — 2026-11-14, 실제 저장 범위, 이번에 반영한 교정 (+2 more)
 
 ### Community 2058 - "allowScripts"
 Cohesion: 0.50
@@ -10541,6 +10574,10 @@ Nodes (4): Authoritative inputs, Release consolidation and iOS App Review submis
 Cohesion: 0.40
 Nodes (4): A/B split principle, Curriculum Alignment — Korean 1–6 / 1A–6B, Hard inheritance, Modern publishing overlay
 
+### Community 2078 - "silben_practice.dart"
+Cohesion: 0.15
+Nodes (12): level, levelFor, levels, puzzleId, revision, SilbenHelpState, silbenPracticeSource, SilbenReviewRequest (+4 more)
+
 ### Community 2079 - "enum"
 Cohesion: 0.40
 Nodes (5): enum, type, de, en, edition
@@ -10556,6 +10593,10 @@ Nodes (5): §7. 🦵 진짜 교대 보행 — 4다리 정확 메커니즘 (핵�
 ### Community 2082 - "🪑 B. Idle / 앉기 (4장 — stand 또는 sit)"
 Cohesion: 0.40
 Nodes (5): 🪑 B. Idle / 앉기 (4장 — stand 또는 sit), `sit_idle_a` (앉은 기본 자세), `sit_idle_b` (앉은 미세 변화), `stand_idle_a` (살짝 체중 이동), `stand_idle_b` (귀·꼬리 변화)
+
+### Community 2083 - "canonical_companion_art.dart"
+Cohesion: 0.17
+Nodes (11): baekhoExpressions, baekhoGuide, baekhoPortrait, baekhoSeated, baekhoStanding, CanonicalCompanionArt, magpieCelebrate, magpieExpressions (+3 more)
 
 ### Community 2084 - "dependency_security.test.js"
 Cohesion: 0.40
@@ -10765,9 +10806,9 @@ Nodes (3): Hören: canonical UI and recovery footer, Layout contract, Motion dec
 Cohesion: 0.50
 Nodes (3): Karten · 콘텐츠 길이별 이미지 목업, 설계 판단, 제작·검수 경계
 
-### Community 2148 - "main"
-Cohesion: 0.67
-Nodes (3): main(), _parse_args(), Namespace
+### Community 2148 - "BatchValidationError"
+Cohesion: 0.29
+Nodes (6): BatchValidationError, ValueError, One or more non-reviewable Batch 01 contract violations., main(), _parse_args(), Namespace
 
 ### Community 2149 - "2.1 유저 커스텀 주인공 (`Player` / `{이름}`) 운영 규칙 (`W03` 확장)"
 Cohesion: 0.50
@@ -10857,9 +10898,9 @@ Nodes (4): minimum, type, number, completionSeconds
 Cohesion: 0.50
 Nodes (4): type, targetIds, items, type
 
-### Community 2176 - "load_csv"
-Cohesion: 0.83
-Nodes (3): load_csv(), load_json(), main()
+### Community 2176 - "tts_private_playback.dart"
+Cohesion: 0.18
+Nodes (10): _activeId, _channel, _nextId, _pendingStopId, play, PrivateTtsRoute, requiresStop, routeFor (+2 more)
 
 ### Community 2177 - "promptLevel"
 Cohesion: 0.50
@@ -10873,9 +10914,9 @@ Nodes (4): maximum, minimum, type, promptLevelDefault
 Cohesion: 0.50
 Nodes (4): type, null, string, deeplinkKey
 
-### Community 2180 - "MemoryAccessSnapshotStore"
-Cohesion: 0.67
-Nodes (3): AccessSnapshotStore, MemoryAccessSnapshotStore, PreferencesAccessSnapshotStore
+### Community 2180 - "C9SampleTest"
+Cohesion: 0.21
+Nodes (5): build(), main(), render(), sample_ids(), C9SampleTest
 
 ### Community 2181 - "🔄 C. 방향 전환 (좌/우, profile로의 진입·복귀)"
 Cohesion: 0.50
@@ -10973,10 +11014,6 @@ Nodes (3): digest(), main(), Package generated tactile topic icons; never edit t
 Cohesion: 0.50
 Nodes (3): changed, created, screens
 
-### Community 2215 - "ScenarioBrief"
-Cohesion: 0.29
-Nodes (4): ScenarioBrief, validate_candidate(), ValidationReport, _walk_keys()
-
 ### Community 2216 - "Batch 19 — Loader Coverage Review Packet"
 Cohesion: 0.50
 Nodes (3): Batch 19 — Loader Coverage Review Packet, Promoted counts, Supplemental live coverage
@@ -11025,9 +11062,9 @@ Nodes (15): build, _isHangul, kSoriWordJoiner, maxLines, out, overflow, runes, s
 Cohesion: 0.67
 Nodes (3): Blockers/Open Questions, Deferred Items, Immediate Next Steps
 
-### Community 2242 - "build_batch_34_a2_draft.py"
-Cohesion: 0.14
-Nodes (17): C(), lemma_components(), Authored, translation-supported Batch 34 choices; never a random word pool. The…, Reject missing task evidence; this does not certify semantic quality., T(), validate_choice_contract(), apply_predecessor_repairs(), build_batch34() (+9 more)
+### Community 2242 - "test_audit_grammar_card_faces.py"
+Cohesion: 0.27
+Nodes (5): CsvLoadingTest, DeriveFacesTest, Unit tests for tool/audit_grammar_card_faces.py -- W10 PR-A T-G4. 실제 앞면은 패턴과…, ReportTest, _row()
 
 ### Community 2244 - "11. 전 채 공통 규칙"
 Cohesion: 0.67
@@ -11057,17 +11094,13 @@ Nodes (3): 2026-08-04 · 단청 도장 8종 → 14종 + 매핑 구멍 수리, gi
 Cohesion: 0.67
 Nodes (3): 2026-08-04 · 장면 포스터 11종 완성 + 카테고리 하중 재분배, 가드 테스트 추가, 포스터 정규화 결과
 
-### Community 2268 - "instructionEn"
-Cohesion: 0.67
-Nodes (3): minLength, type, instructionEn
-
 ### Community 2269 - "sourceTaskId"
 Cohesion: 0.67
 Nodes (3): sourceTaskId, minLength, type
 
-### Community 2270 - "successSignal"
-Cohesion: 0.67
-Nodes (3): successSignal, minLength, type
+### Community 2270 - "B1.2-04 · 한쪽 말만 듣지 않기"
+Cohesion: 0.18
+Nodes (10): B1.2-04 · 한쪽 말만 듣지 않기, 같은 상황의 다른 기능 / Different functions in one setting / Verschiedene Funktionen im selben Kontext, 목표 / Aim / Ziel, 새 선택과 생활 전이 / Fresh choice and transfer / Neue Wahl und Alltag, 스몰토크 / Small talk / Kurzes Gespräch, 의견 단어 / Opinion words / Wörter für Meinungen, 이야기 뒤 / Story ending / Schluss der Geschichte, 이야기 앞 / Story opening / Anfang der Geschichte (+2 more)
 
 ### Community 2271 - "crosslinkId"
 Cohesion: 0.67
@@ -11077,9 +11110,9 @@ Nodes (3): minLength, type, crosslinkId
 Cohesion: 0.67
 Nodes (3): minLength, type, printAnchor
 
-### Community 2279 - "PushAuthClient"
-Cohesion: 0.67
-Nodes (3): FirebasePushAuthClient, PushAuthClient, _FakePushAuth
+### Community 2279 - "hanok_asset_transport_test.dart"
+Cohesion: 0.18
+Nodes (10): http.BaseResponseWithUrl, http.StreamedResponse, asset, close, closed, main, ResponseWithUrl, send (+2 more)
 
 ### Community 2280 - "B2.2-04 — 오해를 고치는 대화"
 Cohesion: 0.22
@@ -11109,9 +11142,9 @@ Nodes (3): minLength, type, counterpartGoal
 Cohesion: 0.67
 Nodes (3): minLength, type, event
 
-### Community 2305 - "PushMessagingClient"
-Cohesion: 0.67
-Nodes (3): FirebasePushMessagingClient, PushMessagingClient, _FakePushMessaging
+### Community 2305 - "screen_background.dart"
+Cohesion: 0.22
+Nodes (8): ambient_particles.dart, hanok/hanji_texture.dart, build, child, noiseAlpha, particleCount, particles, SoriScreenBackground
 
 ### Community 2306 - "playerCharacterId"
 Cohesion: 0.67
@@ -11129,9 +11162,9 @@ Nodes (3): minLength, type, portfolioBucket
 Cohesion: 0.60
 Nodes (4): build(), dump(), Path, write_csv()
 
-### Community 2310 - "sori_stage_pump.dart"
-Cohesion: 0.13
-Nodes (14): dashboard, entrance, frames, openTodayDetails, pump, pumpSoriStage, pumpUntilFound, runAsync (+6 more)
+### Community 2310 - "첫 네 단원 KO–EN 수정본 독립 재검토"
+Cohesion: 0.20
+Nodes (9): A1의 실제 응답과 상대 턴, DE-R1 델타 확인 — 2026-11-15, 나머지 F0 과제의 실제 텍스트 풀이, 별도 판정, 읽기 범위와 현재 바이트, 조립 12문항을 다시 푼 답, 첫 네 단원 KO–EN 수정본 독립 재검토, 초기 소견별 처리 (+1 more)
 
 ### Community 2311 - "turningPoint"
 Cohesion: 0.67
@@ -11146,8 +11179,8 @@ Cohesion: 0.67
 Nodes (3): regressionThemes, minItems, type
 
 ### Community 2378 - "first_run_runtime.dart"
-Cohesion: 0.09
-Nodes (22): _RecordingJourneyEventSink, NoopOnboardingCompletionEventSink, NoopOnboardingJourneyEventSink, OnboardingCompletionEventSink, OnboardingJourneyEventSink, _AnalyticsOnboardingCompletionEventSink, _AnalyticsOnboardingJourneyEventSink, canRecordOnboardingCompleted (+14 more)
+Cohesion: 0.08
+Nodes (23): _RecordingJourneyEventSink, NoopOnboardingCompletionEventSink, NoopOnboardingJourneyEventSink, OnboardingCompletionEventSink, OnboardingJourneyEventSink, _AnalyticsOnboardingCompletionEventSink, _AnalyticsOnboardingJourneyEventSink, canRecordOnboardingCompleted (+15 more)
 
 ### Community 2379 - "build"
 Cohesion: 0.60
@@ -11161,9 +11194,13 @@ Nodes (14): build_report(), census_quotative_and_contracted(), _eojeol_count(), 
 Cohesion: 0.40
 Nodes (4): package:ko_lernen_app/services/korean_proofreading_service.dart, channel, main, messenger
 
-### Community 2426 - "PushTokenRepository"
-Cohesion: 0.67
-Nodes (3): FirestorePushTokenRepository, PushTokenRepository, _FakePushTokenRepository
+### Community 2426 - "HUMAN_REVIEW_DECISION.schema.json"
+Cohesion: 0.20
+Nodes (9): additionalProperties, $defs, lane, $id, additionalProperties, type, $schema, title (+1 more)
+
+### Community 2475 - "TopicMapper"
+Cohesion: 0.22
+Nodes (3): Resolves app labels to taxonomy topic ids using ``appAliases``., Keyword match on the underscore tokens of a pack/unit id. A keyword must equal…, TopicMapper
 
 ### Community 2476 - "C1.1-06 — 질문을 받아 다시 설명하기"
 Cohesion: 0.25
@@ -11173,33 +11210,37 @@ Nodes (7): C1.1-06 — 질문을 받아 다시 설명하기, 다음과 집필자
 Cohesion: 0.25
 Nodes (7): 1차 소견 처리, 네 단원 교정 보고, 보존 확인과 남은 경계, 인계할 SHA-256, 직접 재계산한 답, 추가 교정 DE-R1 — 2026-11-15, 파일별 변경
 
-### Community 2479 - "build_canonical_manifest.py"
-Cohesion: 0.67
-Nodes (3): main(), payload(), Build hash-only allowlists from the checked-in approved runtime corpus. No…
+### Community 2479 - "flip_card_advance_regression_test.dart"
+Cohesion: 0.20
+Nodes (9): _HarnessState, advance, build, card, createState, flipped, _Harness, main (+1 more)
 
-### Community 2480 - "cleanup_translation_cache.py"
-Cohesion: 0.31
-Nodes (12): cache_version_from_source(), cleanup_documents(), CleanupReport, _gcloud_credentials(), main(), _parser(), Any, ArgumentParser (+4 more)
+### Community 2480 - "packet"
+Cohesion: 0.27
+Nodes (8): kp01(), kp02(), kp03(), kp04(), A1 interaction, announcement and repair paths; unsigned until reviewed., kp17(), KP17 quotation, checking and witnessed evidence. Generated source is unsigned., packet()
 
 ### Community 2481 - "card.dart"
-Cohesion: 0.05
-Nodes (43): ambient_particles.dart, BorderRadius get, EdgeInsetsGeometry get, hanok/eaves_corner.dart, hanok/hanji_texture.dart, accent, backgroundColor, _borderRadius (+35 more)
+Cohesion: 0.06
+Nodes (35): BorderRadius get, EdgeInsetsGeometry get, hanok/eaves_corner.dart, accent, backgroundColor, _borderRadius, build, child (+27 more)
 
 ### Community 2482 - "enum"
 Cohesion: 0.50
 Nodes (4): female, male, voice, enum
 
-### Community 2484 - "beta_mission_catalog.dart"
-Cohesion: 0.15
-Nodes (12): allowedContentTypes, BetaMission, betaMissionCatalog, betaMissionCatalogVersion, completed, id, labelKey, matches (+4 more)
+### Community 2484 - "test_batch_26_draft.py"
+Cohesion: 0.28
+Nodes (5): _build_helper_word_scanner(), _load_nikl_grade1(), Every non-headword word in example_korean must be judged against the NIKL KIIQ…, TestBatch26DraftFilesExist, _unresolved_helper_tokens()
 
 ### Community 2486 - "입문 3 — v3.5 중문간채 「문에 이름 달기」"
 Cohesion: 0.29
 Nodes (7): 다음 날 복습의 간격과 범위, 단원별 원고, 도움·오답·증거, 실제 진행 순서와 학습 목표, 언어·출처·남은 검토, 이야기의 고정 범위, 입문 3 — v3.5 중문간채 「문에 이름 달기」
 
-### Community 2487 - "canonical_companion_art.dart"
-Cohesion: 0.17
-Nodes (11): baekhoExpressions, baekhoGuide, baekhoPortrait, baekhoSeated, baekhoStanding, CanonicalCompanionArt, magpieCelebrate, magpieExpressions (+3 more)
+### Community 2487 - "TestBatch26PromotedToLiveAssets"
+Cohesion: 0.22
+Nodes (5): Batch 26 was Jin-approved and promoted 2026-09-16 (C3-T3, alongside Batch 27):…, Every one of the batch's 66 headwords must appear in the live korean_vocab.csv…, Frozen approval and exact model-copy successors must both validate., Batch 26 must not reuse any of Batch 25's 64 headwords., TestBatch26PromotedToLiveAssets
+
+### Community 2489 - "B2.2-05 — 누구에게 공개할까요"
+Cohesion: 0.25
+Nodes (7): B2.2-05 — 누구에게 공개할까요, 다음과 집필자 메모, 목표와 앞장면 / Aim and opening / Ziel und Einstieg, 스몰토크·독립 확인·전이, 시범과 지원 / Model and support / Modell und Hilfe, 읽을 자료 / Reading materials / Lesematerial, 현대 듣기 — 게시 전 마음이 바뀌면
 
 ### Community 2490 - "SpielprofilScreen"
 Cohesion: 0.67
@@ -11213,97 +11254,141 @@ Nodes (6): F0.3.silent-or-sounding · 동그라미의 두 자리, 뜻과 시범 
 Cohesion: 0.29
 Nodes (6): F0.4.closed-endings · 등불 아래 닫히는 소리, 단어와 뜻 / Words and meanings / Wörter und Bedeutungen, 세 번의 시범과 확인 / Three models and checks / Drei Vorbilder und Aufgaben, 장면과 목표 / Scene and aim / Szene und Ziel, 집필자 메모, 현대 듣기 / Present-day listening / Hören in der Gegenwart
 
-### Community 2495 - "Batch19ReconciliationTest"
-Cohesion: 0.20
-Nodes (3): Batch19ReconciliationTest, Guard quiz meaning and distinguish exact copy repair from scenario retirement., records()
+### Community 2495 - "TestBatch30PromotedToLiveAssets"
+Cohesion: 0.25
+Nodes (4): Batch 30 was Jin-approved (7/62 sample, 2026-09-16, owner chat 'Batch 30·31 표본…, Every one of the batch's 62 headwords must appear in the live korean_vocab.csv…, Require frozen reviewed copy or an exact recorded copy revision., TestBatch30PromotedToLiveAssets
 
-### Community 2506 - "../../services/local_data_lifetime.dart"
-Cohesion: 0.11
-Nodes (18): clear, load, OnboardingJourneyRepository, preferenceKey, _quarantine, quarantinePreferenceKey, save, SharedPreferencesOnboardingJourneyRepository (+10 more)
+### Community 2497 - "F0.4.last-vowel · 마지막 모음의 여러 소리"
+Cohesion: 0.29
+Nodes (6): F0.4.last-vowel · 마지막 모음의 여러 소리, 시범·지원·새 확인 / Model, support, new check / Vorbild, Hilfe, neue Aufgabe, 실제 단어 / A real word / Ein echtes Wort, 장면과 목표 / Scene and aim / Szene und Ziel, 집필자 메모, 현대 듣기와 응답 / Listening and response / Hören und reagieren
+
+### Community 2499 - "A1.1-04 · 필요한 것을 부탁하기"
+Cohesion: 0.25
+Nodes (7): A1.1-04 · 필요한 것을 부탁하기, 단어 / Vocabulary / Wortschatz, 빈 컵을 보고 / Looking at an empty cup / Ein leerer Becher, 선택·새 확인·전이 / Choices, check, transfer / Auswahl, Aufgabe, Anwendung, 세 장면으로 배우기 / Three separate scenes / Drei getrennte Szenen, 집필자 메모, 현대 듣기 — 쉬는 자리 / Listening: a break / Hören: eine Pause
+
+### Community 2501 - "C1.1-02 — 인용과 요약의 책임"
+Cohesion: 0.25
+Nodes (7): C1.1-02 — 인용과 요약의 책임, 다음과 집필자 메모, 목표·이야기 / Aim and story / Ziel und Geschichte, 스몰토크·독립 확인·전이, 시범·지원 / Model and support / Modell und Hilfe, 자료·어휘 / Sources and words / Quellen und Wörter, 현대 듣기 — 빠진 문장을 찾다
+
+### Community 2504 - "C1.1-05 — 다른 분야의 설명을 배우기"
+Cohesion: 0.25
+Nodes (7): C1.1-05 — 다른 분야의 설명을 배우기, 다음과 메모, 목표·장면 / Aim and scene / Ziel und Szene, 스몰토크·독립 확인·전이, 시범·지원 / Model and support / Modell und Hilfe, 읽을 자료와 어휘 / Reading and vocabulary / Lesetext und Wortschatz, 현대 듣기 — 시제품이면 다 된 건가요?
+
+### Community 2505 - "C1.2-05 — 문체를 바꿔도 남아야 할 뜻"
+Cohesion: 0.25
+Nodes (7): C1.2-05 — 문체를 바꿔도 남아야 할 뜻, 다음과 메모, 목표·장면 / Aim and scene / Ziel und Szene, 스몰토크·독립 확인·전이, 시범·지원 / Model and support / Modell und Hilfe, 자료·어휘 / Sources and vocabulary / Quellen und Wortschatz, 현대 듣기 / Modern listening / Modernes Hörskript
+
+### Community 2506 - "test_ildu_settlement_art.py"
+Cohesion: 0.38
+Nodes (3): Integrity and approval boundaries for the preserved settlement artwork., read_json(), SettlementArtTest
 
 ### Community 2507 - "cta_image_catalog.dart"
 Cohesion: 0.20
 Nodes (9): asset, canvas, _compact, CtaArtwork, ctaImageFor, face, file, _gold (+1 more)
 
 ### Community 2508 - "Duration"
-Cohesion: 0.08
-Nodes (22): Duration, endAsset, forRequest, impactAt, PracticeDokkaebiClip, startAsset, _stem, videoAsset (+14 more)
+Cohesion: 0.03
+Nodes (62): Duration, backoffDelay, base, cappedMicros, clampedMicros, defaultNetTimeout, exponent, jitteredMicros (+54 more)
 
-### Community 2512 - "test_rr_romanize.py"
-Cohesion: 0.20
-Nodes (3): ConsonantTests, Test-vector suite for rr_romanize.romanize_korean (task C2a). Vectors come from…, VowelTests
+### Community 2510 - "phase_native_configuration.dart"
+Cohesion: 0.33
+Nodes (5): fromRoute, level, levels, PhaseNativeConfiguration, restoreOnly
+
+### Community 2511 - "F0.3.firm-one · 두 장이 아니라 한 글자"
+Cohesion: 0.25
+Nodes (7): F0.3.firm-one · 두 장이 아니라 한 글자, 목표와 장면 / Aim and scene / Ziel und Szene, 쉬는 시간의 말 / Words for a break / Wörter für eine Pause, 스몰토크·생활 전이 / Small talk and transfer / Small Talk und Anwendung, 집필자 메모, 하나씩 배우기 / One at a time / Eins nach dem anderen, 현대 듣기 / Present-day listening / Hören im heutigen Alltag
+
+### Community 2512 - "review_session_queue_test.dart"
+Cohesion: 0.25
+Nodes (7): _Item, package:ko_lernen_app/services/review_session_queue.dart, id, _Item, label, main, _queue
+
+### Community 2514 - "media_mutation_lock.dart"
+Cohesion: 0.25
+Nodes (7): busy, MediaMutationLock, _MediaMutationLockState, resetForTesting, _state, waiters, static _MediaMutationLockState
+
+### Community 2515 - "row"
+Cohesion: 0.33
+Nodes (3): row(), CanDoEditorialHistoryTest, Exact source lineage and published descriptors preserve approved routes.
 
 ### Community 2516 - "relationship"
 Cohesion: 0.67
 Nodes (3): relationship, minLength, type
 
-### Community 2519 - "regenerate_romanization.py"
-Cohesion: 0.36
-Nodes (8): _load_rows(), main(), _manual_review_rows(), Return (new_rows, changes, held, overridden). Codex P1 (PR #327): a row flagged…, regenerate(), _write_report(), find_ambiguous_liaison_words(), Words in `text` (not already resolved via `_WORD_OVERRIDES` or…
+### Community 2518 - "F0.4.linked-sounds · 글자는 두고 소리를 잇기"
+Cohesion: 0.29
+Nodes (6): F0.4.linked-sounds · 글자는 두고 소리를 잇기, 말과 뜻 / Language and meaning / Sprache und Bedeutung, 시범과 새 확인 / Models and new checks / Vorbilder und neue Aufgaben, 장면과 목표 / Scene and aim / Szene und Ziel, 집필자 메모, 현대 듣기와 스몰토크 / Listening and small talk / Hören und Small Talk
 
-### Community 2522 - "stone_review_refine_r12.py"
-Cohesion: 0.43
-Nodes (6): Apply bounded review corrections to saved R12 without rebuilding geometry., apply(), _configure(), _node(), _pore_signature(), Refine the existing HS12 stone material after the first R12 render review.…
+### Community 2519 - "F0.4.wide-vowels · 왜와 웨의 빈칸"
+Cohesion: 0.29
+Nodes (6): F0.4.wide-vowels · 왜와 웨의 빈칸, 뜻 있는 말 / Useful language / Nützliche Sprache, 모양을 보는 두 활동 / Two shape activities / Zwei Formübungen, 장면과 목표 / Scene and aim / Szene und Ziel, 집필자 메모, 현대 듣기와 선택 / Listening and choice / Hören und wählen
 
-### Community 2526 - "verify_course_level_sources.py"
-Cohesion: 0.38
-Nodes (5): compact(), fields(), Verify the stored achievement statements and lexicons against official…, verify_lexicon(), verify_statements()
+### Community 2520 - "한글소리 13단계 수업과 Lernen·Spiele 연결 계획"
+Cohesion: 0.29
+Nodes (7): 1. 먼저 무엇을 ‘대응한다’고 볼지 정한다, 2. 두 학습 흐름으로 설계를 먼저 검증한다, 3. 실제 진입 경로를 차례로 연결한다, 4. 완료를 판정할 증거, 구현 및 검증 결과, 출발점, 한글소리 13단계 수업과 Lernen·Spiele 연결 계획
 
-### Community 2527 - "test_ildu_settlement_art.py"
-Cohesion: 0.38
-Nodes (3): Integrity and approval boundaries for the preserved settlement artwork., read_json(), SettlementArtTest
+### Community 2522 - "participantCode"
+Cohesion: 0.50
+Nodes (4): description, minLength, type, participantCode
+
+### Community 2523 - "free_text"
+Cohesion: 0.14
+Nodes (10): kp11(), KP11 comparison and evidence-based review, unsigned until individual review., kp12(), KP12 conditions and responsibilities; source generation is unsigned., kp14(), KP14 definitions, roles, methods and comparisons. Source is unsigned., kp16(), KP16 scope of hypothetical conditions, concessions and alternatives. (+2 more)
+
+### Community 2526 - "pilotTaskId"
+Cohesion: 0.67
+Nodes (3): pattern, type, pilotTaskId
+
+### Community 2527 - "SpielprofilGateway"
+Cohesion: 0.67
+Nodes (3): SpielprofilGateway, _Gateway, _Member
 
 ### Community 2528 - "build_promoted_copy_revision_ledger.py"
 Cohesion: 0.62
 Nodes (6): build(), _bytes(), _fingerprint(), main(), Any, _read_records()
 
-### Community 2529 - "theme_park_date_scenarios.py"
-Cohesion: 0.52
-Nodes (6): Any, _quests(), Reviewed Sujin-Christian Theme Park Date scenario source. Korean is the…, _scenario(), _triad(), _turn()
-
 ### Community 2533 - "한글소리 레벨 검증"
-Cohesion: 0.25
+Cohesion: 0.29
 Nodes (7): 무엇을 기준으로 삼았나, 세 언어를 직접 대조한 편집 판단, 수정 전 세 언어 검수 결과, 수정과 재검증 순서, 자료에서 직접 재현한 결과, 재현, 한글소리 레벨 검증
 
 ### Community 2534 - "A1.1 공통 운영·도움·복습 원고"
 Cohesion: 0.33
 Nodes (6): A1.1 공통 운영·도움·복습 원고, P / I / R 진행, 다음 날 R의 실제 제시 순서, 번역 규칙, 실제 시작 문구, 재시도와 오답 판정
 
-### Community 2538 - "produce_exact_r12.py"
-Cohesion: 0.40
-Nodes (3): linear(), Role-specific timber palettes with stable object and island pigment variation., refine_materials()
-
-### Community 2539 - "sarang_guardian_r6.py"
-Cohesion: 0.67
-Nodes (5): bounds(), main(), plaque_material(), simple(), stone()
+### Community 2536 - "_frame_key"
+Cohesion: 0.50
+Nodes (3): _frame_key(), Replace the (first occurrence of the) headword with a placeholder so two…, Replacing each row's headword with a placeholder must not yield the same…
 
 ### Community 2540 - "RELEVEL Resolution — 2026-10-06"
 Cohesion: 0.40
 Nodes (4): Actual moves, Final decisions, Key correction to the audit model, RELEVEL Resolution — 2026-10-06
 
-### Community 2541 - "editionScope"
-Cohesion: 0.50
-Nodes (4): items, minItems, type, editionScope
+### Community 2542 - "unitId"
+Cohesion: 0.67
+Nodes (3): unitId, minLength, type
+
+### Community 2543 - "GyeFeedType"
+Cohesion: 0.67
+Nodes (3): GyeFeedType, GyeFeedTypeReaction, GyeFeedTypeWire
 
 ## Knowledge Gaps
-- **55353 isolated node(s):** `capture_app_store_screenshots.sh script`, `PATH`, `uvx`, `test`, `assert` (+55348 more)
+- **55578 isolated node(s):** `capture_app_store_screenshots.sh script`, `PATH`, `uvx`, `test`, `assert` (+55573 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **314 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `_` connect `_` to `course_progress_service.dart`, `cloud_sync.dart`, `package:shared_preferences/shared_preferences.dart`, `package:flutter_test/flutter_test.dart`, `speakable.dart`, `typedef`, `legacy_vocab_screen.dart`, `package:ko_lernen_app/widgets/sori/button.dart`, `course_mission_navigation.dart`, `sori_stage_today_screen.dart`, `package:flutter/foundation.dart`, `spielprofil_contacts.dart`, `_State`, `PreferenceBoolStore`, `_`, `List`, `Map`, `grammar_screen.dart`, `account_reconciliation_field_policy.dart`, `_`, `course_study_progress.dart`, `pronunciation_studio_screen.dart`, `cloud_sync_test.dart`, `static const`, `static const int`, `bookshelf_service.dart`, `_`, `int get`, `../../l10n/generated/app_localizations.dart`, `data_migration_service.dart`, `account_switch_resolution_recovery_test.dart`, `bool get`, `pack_session_srs_ledger.dart`, `review_session_screen.dart`, `game_reward.dart`, `personal_room_furnish_screen.dart`, `privacy_choice_feedback.dart`, `kkeunmari_engine.dart`, `return`, `static const String`, `_`, `curriculum_catalog.dart`, `settings_screen_test.dart`, `scenario_loader.dart`, `account_cleanup_test.dart`, `confirmed_choice_action.dart`, `diagnostics_service.dart`, `vocab_pack_finish_coordinator.dart`, `gye_hanok.dart`, `_`?**
+- **Why does `_` connect `_` to `cloud_sync.dart`, `package:shared_preferences/shared_preferences.dart`, `dart:convert`, `services/learning_focus.dart`, `speakable.dart`, `vocab_pack_screen.dart`, `package:ko_lernen_app/widgets/sori/button.dart`, `sori_stage_today_screen.dart`, `int get`, `_State`, `quest_flow.dart`, `app_startup_coordinator.dart`, `_`, `hangul_start_progress.dart`, `PreferenceBoolStore`, `_`, `List`, `package:flutter_test/flutter_test.dart`, `static const`, `Map`, `tts_installation_id.dart`, `grammar_screen.dart`, `_`, `review_session_screen.dart`, `../../models/learner_level.dart`, `cloud_sync_test.dart`, `package:flutter/foundation.dart`, `bookshelf_service.dart`, `../../l10n/generated/app_localizations.dart`, `pack_sync_queue.dart`, `pack_session_srs_ledger.dart`, `game_reward.dart`, `Set`, `content_feedback_outbox_test.dart`, `privacy_choice_feedback.dart`, `kkeunmari_engine.dart`, `return`, `book_word_gloss_resolver.dart`, `word_relation_service.dart`, `curriculum_catalog.dart`, `tts_bundled_manifest.dart`, `gye_screen.dart`, `vocab_pack_finish_coordinator.dart`, `account_cleanup_test.dart`, `account_reconciliation_field_policy.dart`, `confirmed_choice_action.dart`, `course_progress_service.dart`, `gye_hanok.dart`?**
   _High betweenness centrality (0.031) - this node is a cross-community bridge._
 - **Why does `refine_stones()` connect `stone_shape_r12.py` to `.error`?**
-  _High betweenness centrality (0.025) - this node is a cross-community bridge._
-- **Why does `handle()` connect `handle` to `validate_listening_lessons.py`, `Path`, `generate_tts.py`, `capture`, `build_batch_18_social_language.py`, `build_level_content_4x.py`, `ContentValidator`, `validate_promoted_batch.py`, `rebalance_scenario_units.py`, `author_listening_lessons.py`, `SceneContractTest`, `build_vocab_pack_card_manifest.py`, `SceneContractTest`, `Batch17BuildTest`, `validate_batch_01.py`, `materialize_canonical_scenarios.py`, `audit_batch_live_promotion.py`, `build_ledgers`, `ScenarioGrammarLevelContractTest`, `collect`, `apply_batch`, `build`, `render_packet`, `scenario_store.py`, `build_global_localization_owner_audit.py`, `plan_pack_assignments.py`, `CanDoSegmentGeneratorTest`, `test_level_content_4x.py`, `audit_content_text.py`, `audit_game_loader_coverage.py`, `C9SampleTest`, `build_theme_park_date_smalltalk.py`, `ApplyReviewTest`, `ReferenceIntakeValidator`, `render_adjudication_packets.py`, `build_living_korea_promotion_batch.py`, `build`, `relevel_bundle.py`, `integrate_scenario_batch.py`, `ThemeParkDateBuildTest`, `test_relevel_bundle.py`, `gen_silben_puzzles.py`, `normalize_scene_poster`, `build_batch_17_social_topics.py`, `integrate_review_batches.py`, `C4G1GrammarTest`, `RelationshipGraphTest`, `android_artwork_manifest.py`, `ColdstartTest`, `build_backlog`, `regenerate_romanization.py`, `Batch01PreReviewValidationTest`, `build_batch_07_partner_family.py`, `build_global_localization_coverage.py`, `build_promoted_copy_revision_ledger.py`, `ContentValidatorTest`, `SceneContractTest`, `StyleLockLoaderTest`, `build_can_do_segments.py`, `build_batch_05_tts_manifest.py`, `build_batch_08_partner_family_scenarios.py`, `build_c1_batch04_scenarios.py`, `PromotedCopySuccessorTest`, `promote_batch_19_loader_coverage.py`, `WordRelationPreservationTests`, `apply_review.py`, `build`, `promote_batch_20_full_surface.py`, `quest`, `SceneContractTest`?**
-  _High betweenness centrality (0.023) - this node is a cross-community bridge._
+  _High betweenness centrality (0.031) - this node is a cross-community bridge._
+- **Why does `Border` connect `visitor-studio.tsx` to `choice_quizzes_uiux_test.dart`, `dart:ui`, `deck_action_bar.dart`, `public-contract.ts`?**
+  _High betweenness centrality (0.019) - this node is a cross-community bridge._
 - **What connects `capture_app_store_screenshots.sh script`, `PATH`, `uvx` to the rest of the system?**
-  _55353 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _55578 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `app_localizations.dart` be split into smaller, more focused modules?**
-  _Cohesion score 0.0005278437582475588 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0005267316302343956 - nodes in this community are weakly interconnected._
 - **Should `app_localizations_de.dart` be split into smaller, more focused modules?**
-  _Cohesion score 0.0005293806246691371 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0005282620179609086 - nodes in this community are weakly interconnected._
 - **Should `app_localizations_en.dart` be split into smaller, more focused modules?**
-  _Cohesion score 0.0005292405398253506 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0005281225244256667 - nodes in this community are weakly interconnected._

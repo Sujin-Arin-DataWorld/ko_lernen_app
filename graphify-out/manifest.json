@@ -360,9 +360,9 @@
     "semantic_hash": ""
   },
   "functions/gye/firestore.rules.test.js": {
-    "mtime": 1796170942.6764514,
-    "seen": 1796221833.7918024,
-    "ast_hash": "f31cad0f1716a9194f86382ea5ca485e",
+    "mtime": 1796242106.0341327,
+    "seen": 1796245690.1566653,
+    "ast_hash": "d0977506447205d9bf60bab3e6ece174",
     "semantic_hash": ""
   },
   "functions/gye/gye_dedication_cleanup.js": {
@@ -936,21 +936,21 @@
     "semantic_hash": ""
   },
   "lib/l10n/generated/app_localizations.dart": {
-    "mtime": 1796225426.67532,
-    "seen": 1796226046.2713175,
-    "ast_hash": "67eb5984c78cfc36837ac46bbacb12a1",
+    "mtime": 1796246059.4141862,
+    "seen": 1796246940.97315,
+    "ast_hash": "fde84261bf450f9787ccec4de15104b3",
     "semantic_hash": ""
   },
   "lib/l10n/generated/app_localizations_de.dart": {
-    "mtime": 1796225426.0174463,
-    "seen": 1796226046.2713208,
-    "ast_hash": "0cdbaccd252a1344375eeb031836bf99",
+    "mtime": 1796246058.5716867,
+    "seen": 1796246940.9731524,
+    "ast_hash": "d5f062c2ee84751df771a7634abf3743",
     "semantic_hash": ""
   },
   "lib/l10n/generated/app_localizations_en.dart": {
-    "mtime": 1796225426.3282382,
-    "seen": 1796226046.2713234,
-    "ast_hash": "676da45cebbc43799902ec034b740482",
+    "mtime": 1796246059.003863,
+    "seen": 1796246940.9731543,
+    "ast_hash": "a52288c6c15615849fdecc7baaf75e2e",
     "semantic_hash": ""
   },
   "lib/l10n/gye_error_text.dart": {
@@ -966,15 +966,15 @@
     "semantic_hash": ""
   },
   "lib/main.dart": {
-    "mtime": 1796221030.5588675,
-    "seen": 1796221833.7934697,
-    "ast_hash": "d6f451c09a0295ee3abefd1871f3cc57",
+    "mtime": 1796245267.541192,
+    "seen": 1796245690.3199832,
+    "ast_hash": "8b3a4bbb4d38ede8d267c2f5c8b70f7c",
     "semantic_hash": ""
   },
   "lib/models/book_page.dart": {
-    "mtime": 1796170946.873034,
-    "seen": 1796221833.7935,
-    "ast_hash": "057309231035669b079f357c3a665f99",
+    "mtime": 1796245946.608727,
+    "seen": 1796246940.974011,
+    "ast_hash": "31b22297f0f0c625dd1cb97dbb625202",
     "semantic_hash": ""
   },
   "lib/models/can_do_segment.dart": {
@@ -1146,9 +1146,9 @@
     "semantic_hash": ""
   },
   "lib/models/pronunciation_phrase.dart": {
-    "mtime": 1796170946.928028,
-    "seen": 1796221833.7939525,
-    "ast_hash": "1e8255bc501516860c525aa7007803da",
+    "mtime": 1796242648.4991426,
+    "seen": 1796245690.3427563,
+    "ast_hash": "5ea35ae85c5b85e1549e304718d81886",
     "semantic_hash": ""
   },
   "lib/models/quest.dart": {
@@ -1176,9 +1176,9 @@
     "semantic_hash": ""
   },
   "lib/models/silben_puzzle.dart": {
-    "mtime": 1796170946.9408526,
-    "seen": 1796221833.7940106,
-    "ast_hash": "388052d6a639bf0e2cb689064fd2d981",
+    "mtime": 1796244394.891861,
+    "seen": 1796245690.3465528,
+    "ast_hash": "ce9f2c6c8489d6b0554a8007026b7210",
     "semantic_hash": ""
   },
   "lib/models/smalltalk.dart": {
@@ -1200,9 +1200,9 @@
     "semantic_hash": ""
   },
   "lib/models/vocab.dart": {
-    "mtime": 1796170946.946946,
-    "seen": 1796221833.7940395,
-    "ast_hash": "7b9764f27fb4e6531b1a6c1f3812cbef",
+    "mtime": 1796245691.2000284,
+    "seen": 1796246940.9889455,
+    "ast_hash": "60290a810b3718bc31e3b882861eefaf",
     "semantic_hash": ""
   },
   "lib/models/vocab_pack.dart": {
@@ -1272,15 +1272,15 @@
     "semantic_hash": ""
   },
   "lib/screens/chosung_quiz_screen.dart": {
-    "mtime": 1796224079.5619285,
-    "seen": 1796226046.2933547,
-    "ast_hash": "1711591f682c483203669f0a9e3a52d8",
+    "mtime": 1796245946.6283324,
+    "seen": 1796246940.9926429,
+    "ast_hash": "b21c7bf751f6976d7f8f28279a83ce6f",
     "semantic_hash": ""
   },
   "lib/screens/cloze_game_screen.dart": {
-    "mtime": 1796224079.553832,
-    "seen": 1796226046.293358,
-    "ast_hash": "8b44d3fb48af92790b6ed3f123e0574f",
+    "mtime": 1796244173.7618525,
+    "seen": 1796245690.3585954,
+    "ast_hash": "5138b59ed13a0b9667cd3e225208ffd1",
     "semantic_hash": ""
   },
   "lib/screens/consent_screen.dart": {
@@ -1320,27 +1320,27 @@
     "semantic_hash": ""
   },
   "lib/screens/custom_pack_play_screen.dart": {
-    "mtime": 1796170946.9846246,
-    "seen": 1796221833.7942004,
-    "ast_hash": "770797f2c80cb77af4bd8f8f3799a0e2",
+    "mtime": 1796245946.644899,
+    "seen": 1796246940.9949636,
+    "ast_hash": "631ab4703e28bd1226219a79b8774c95",
     "semantic_hash": ""
   },
   "lib/screens/custom_pack_quiz_screen.dart": {
-    "mtime": 1796170946.9856226,
-    "seen": 1796221833.7942052,
-    "ast_hash": "e7a18ef36fc924a55a01774e07dababe",
+    "mtime": 1796245946.6554186,
+    "seen": 1796246940.9949658,
+    "ast_hash": "68dd74ffb492bd7f2fdf251d7fa3469a",
     "semantic_hash": ""
   },
   "lib/screens/custom_pack_typing_screen.dart": {
-    "mtime": 1796170946.987622,
-    "seen": 1796221833.7942088,
-    "ast_hash": "063f82b8a7fce7c47037295d0207cfe0",
+    "mtime": 1796245946.6524181,
+    "seen": 1796246940.9949703,
+    "ast_hash": "ccf685a61af33156e90458653522ac0a",
     "semantic_hash": ""
   },
   "lib/screens/daily_challenge_screen.dart": {
-    "mtime": 1796170946.9881287,
-    "seen": 1796221833.7942126,
-    "ast_hash": "e2189061b86ae728716985f4d83108e0",
+    "mtime": 1796243810.3246553,
+    "seen": 1796245690.3657057,
+    "ast_hash": "9594a8c51b6d6d9b792060a578437e3f",
     "semantic_hash": ""
   },
   "lib/screens/daily_char_sheet.dart": {
@@ -1434,9 +1434,9 @@
     "semantic_hash": ""
   },
   "lib/screens/kkeunmari_screen.dart": {
-    "mtime": 1796223320.1255424,
-    "seen": 1796226046.3028588,
-    "ast_hash": "816c784e51e5063f6bd54149efd2a0a0",
+    "mtime": 1796244397.1694238,
+    "seen": 1796245690.3764431,
+    "ast_hash": "7b000f2061585b4b82f56c3d572c13fc",
     "semantic_hash": ""
   },
   "lib/screens/learning_path_screen.dart": {
@@ -1500,9 +1500,9 @@
     "semantic_hash": ""
   },
   "lib/screens/pronunciation_studio_screen.dart": {
-    "mtime": 1796170947.0979812,
-    "seen": 1796221833.7945054,
-    "ast_hash": "dfca2bab41537c949f7f3aded4eb15ec",
+    "mtime": 1796244668.1728616,
+    "seen": 1796245690.400297,
+    "ast_hash": "1e8e898a0ae6f5ed5c01bfa71f5ab69f",
     "semantic_hash": ""
   },
   "lib/screens/quest_engines/batchim_drop_quest.dart": {
@@ -1572,9 +1572,9 @@
     "semantic_hash": ""
   },
   "lib/screens/review_session_screen.dart": {
-    "mtime": 1796170947.124132,
-    "seen": 1796221833.7946804,
-    "ast_hash": "d7506800e9a5a100ea76f091875a5197",
+    "mtime": 1796245946.636898,
+    "seen": 1796246941.0145695,
+    "ast_hash": "c5127dc43f7fd495fad8e37402d9430d",
     "semantic_hash": ""
   },
   "lib/screens/sarangbang_furnish_screen.dart": {
@@ -1590,21 +1590,21 @@
     "semantic_hash": ""
   },
   "lib/screens/satz_arcade_screen.dart": {
-    "mtime": 1796170947.1302404,
-    "seen": 1796221833.794691,
-    "ast_hash": "535e0024294975b4f8ac49028cf2bf7d",
+    "mtime": 1796242687.3908477,
+    "seen": 1796245690.4074578,
+    "ast_hash": "bda5d049b0bcd80e3b914cf5f45c18af",
     "semantic_hash": ""
   },
   "lib/screens/scenario_player_screen.dart": {
-    "mtime": 1796170947.1371722,
-    "seen": 1796221833.794695,
-    "ast_hash": "e00732d1e86a523a14a701fde282360c",
+    "mtime": 1796246386.644127,
+    "seen": 1796246941.0152948,
+    "ast_hash": "ce819caa015ac7f9983be15812ee9152",
     "semantic_hash": ""
   },
   "lib/screens/scenarios_list_screen.dart": {
-    "mtime": 1796170947.1396132,
-    "seen": 1796221833.7946992,
-    "ast_hash": "21a86bcb05fc4feb494b599ff74100c9",
+    "mtime": 1796246229.6498501,
+    "seen": 1796246941.0152972,
+    "ast_hash": "f51540a6f35803d979a10fcfc5d02acc",
     "semantic_hash": ""
   },
   "lib/screens/settings_screen.dart": {
@@ -1614,9 +1614,9 @@
     "semantic_hash": ""
   },
   "lib/screens/silben_kreuz_screen.dart": {
-    "mtime": 1796223320.1846185,
-    "seen": 1796226046.3196604,
-    "ast_hash": "32ff5beb89c2f05ba5187e78789bd10a",
+    "mtime": 1796244397.1367178,
+    "seen": 1796245690.408315,
+    "ast_hash": "24c27159891e7ef41551905abba5b5d9",
     "semantic_hash": ""
   },
   "lib/screens/smalltalk_screen.dart": {
@@ -1626,9 +1626,9 @@
     "semantic_hash": ""
   },
   "lib/screens/sori_stage/sori_stage_catalog_screen.dart": {
-    "mtime": 1796221063.1351745,
-    "seen": 1796221833.7947392,
-    "ast_hash": "317923684640480e33bb120bf68195ac",
+    "mtime": 1796244839.4826477,
+    "seen": 1796245690.4104931,
+    "ast_hash": "849ae5849da68b2041c8d923bb10eac7",
     "semantic_hash": ""
   },
   "lib/screens/sori_stage/sori_stage_common.dart": {
@@ -1668,9 +1668,9 @@
     "semantic_hash": ""
   },
   "lib/screens/sori_stage/sori_stage_today_screen.dart": {
-    "mtime": 1796170947.1758332,
-    "seen": 1796221833.7948656,
-    "ast_hash": "d2d60f145c0912950b6f223a091efd0a",
+    "mtime": 1796245792.948155,
+    "seen": 1796246941.0190213,
+    "ast_hash": "53c7070c06cc486b29e04e8b6ee6fe15",
     "semantic_hash": ""
   },
   "lib/screens/speed_match_screen.dart": {
@@ -1770,9 +1770,9 @@
     "semantic_hash": ""
   },
   "lib/screens/wordbook_search_screen.dart": {
-    "mtime": 1796170947.20898,
-    "seen": 1796221833.7950218,
-    "ast_hash": "b80c05bdd7d0ded3963486ae7b5b4ab1",
+    "mtime": 1796246056.6435263,
+    "seen": 1796246941.0241172,
+    "ast_hash": "6326371ae35e69c48006644f482a1c5c",
     "semantic_hash": ""
   },
   "lib/services/account/account_deletion_status_receipt.dart": {
@@ -2112,9 +2112,9 @@
     "semantic_hash": ""
   },
   "lib/services/custom_pack_service.dart": {
-    "mtime": 1796170947.3411183,
-    "seen": 1796221833.7955525,
-    "ast_hash": "e9824901a53ee3cf49d4673c62704ad0",
+    "mtime": 1796244712.2044573,
+    "seen": 1796245690.5068116,
+    "ast_hash": "bfff142696db923447808ad1dcb52c83",
     "semantic_hash": ""
   },
   "lib/services/daily_char_service.dart": {
@@ -2286,9 +2286,9 @@
     "semantic_hash": ""
   },
   "lib/services/mission_recommender.dart": {
-    "mtime": 1796170947.417925,
-    "seen": 1796221833.7958794,
-    "ast_hash": "b39b7b498dba5eca4915fbcccc2eb533",
+    "mtime": 1796244156.2271817,
+    "seen": 1796245690.539127,
+    "ast_hash": "d0b057fb30dad2a78fb11975551ce681",
     "semantic_hash": ""
   },
   "lib/services/notification_service.dart": {
@@ -2412,9 +2412,9 @@
     "semantic_hash": ""
   },
   "lib/services/review_deck_service.dart": {
-    "mtime": 1796170947.4600334,
-    "seen": 1796221833.7959883,
-    "ast_hash": "fc46e1259a7cce480dd202c2902b30a1",
+    "mtime": 1796245946.6178017,
+    "seen": 1796246941.0643747,
+    "ast_hash": "61f6d63502faf33734adcce10f05d3ad",
     "semantic_hash": ""
   },
   "lib/services/room_layout_service.dart": {
@@ -2484,9 +2484,9 @@
     "semantic_hash": ""
   },
   "lib/services/sori_stage_progression_service.dart": {
-    "mtime": 1796170947.4802542,
-    "seen": 1796221833.7960422,
-    "ast_hash": "86cb9755f872a4ff2d50103676b83f69",
+    "mtime": 1796245475.6203523,
+    "seen": 1796245690.557385,
+    "ast_hash": "b935f1b2fdb3b4c0490a530ae7f2296a",
     "semantic_hash": ""
   },
   "lib/services/sori_stage_reward_receipt_service.dart": {
@@ -2520,9 +2520,9 @@
     "semantic_hash": ""
   },
   "lib/services/today_learning_snapshot.dart": {
-    "mtime": 1796170947.4993849,
-    "seen": 1796221833.7960916,
-    "ast_hash": "26da710e94ac918b7aeac55331ee99f0",
+    "mtime": 1796245792.7488725,
+    "seen": 1796246941.0708103,
+    "ast_hash": "9b80f86d082e613327b34c6baf7d9ed6",
     "semantic_hash": ""
   },
   "lib/services/tts_installation_id.dart": {
@@ -2628,9 +2628,9 @@
     "semantic_hash": ""
   },
   "lib/widgets/sori/activity_sheet.dart": {
-    "mtime": 1796170947.576253,
-    "seen": 1796221833.7963712,
-    "ast_hash": "8adc66281c84b83189a95507d4a5da11",
+    "mtime": 1796243988.410758,
+    "seen": 1796245690.5892887,
+    "ast_hash": "db1ae5c0c7a7a4f52e148ee8dd3797e6",
     "semantic_hash": ""
   },
   "lib/widgets/sori/adaptive_navigation.dart": {
@@ -2712,9 +2712,9 @@
     "semantic_hash": ""
   },
   "lib/widgets/sori/cloze_prompt.dart": {
-    "mtime": 1796170947.6641064,
-    "seen": 1796221833.7969608,
-    "ast_hash": "04353e57594cc2725006f550470e41b9",
+    "mtime": 1796243808.4414468,
+    "seen": 1796245690.6049943,
+    "ast_hash": "f96c041f2eb991fb87f5e8772061f3a6",
     "semantic_hash": ""
   },
   "lib/widgets/sori/consent_invite_sheet.dart": {
@@ -2724,9 +2724,9 @@
     "semantic_hash": ""
   },
   "lib/widgets/sori/content_feed.dart": {
-    "mtime": 1796170947.6726727,
-    "seen": 1796221833.7969806,
-    "ast_hash": "34e5cb7c27c81c39738a9e41fa0e5ba0",
+    "mtime": 1796245691.4591167,
+    "seen": 1796246941.0949438,
+    "ast_hash": "0ddda868583768c1c89fd81b7f9021d8",
     "semantic_hash": ""
   },
   "lib/widgets/sori/content_feedback_card.dart": {
@@ -3312,9 +3312,9 @@
     "semantic_hash": ""
   },
   "lib/widgets/sori/wordbook_add.dart": {
-    "mtime": 1796170947.8851392,
-    "seen": 1796221833.7985017,
-    "ast_hash": "5acd3cd67d0a11a412ebe141bf7fbef9",
+    "mtime": 1796245946.615263,
+    "seen": 1796246941.1295846,
+    "ast_hash": "ee7ad813eb6594c9c7de0b544a50e1fc",
     "semantic_hash": ""
   },
   "lib/widgets/stroke_canvas.dart": {
@@ -5778,9 +5778,9 @@
     "semantic_hash": ""
   },
   "test/today_learning_snapshot_test.dart": {
-    "mtime": 1796170952.2989886,
-    "seen": 1796221833.8044186,
-    "ast_hash": "3b6fdcbd16186b59293fd52d2e3b4b17",
+    "mtime": 1796245792.9867134,
+    "seen": 1796246941.3204162,
+    "ast_hash": "d6d61b52d18972e4032e09cd62aa63c9",
     "semantic_hash": ""
   },
   "test/tts_cache_key_test.dart": {
@@ -5838,9 +5838,9 @@
     "semantic_hash": ""
   },
   "test/uiux_bible_closeout_inventory_test.dart": {
-    "mtime": 1796218015.0189512,
-    "seen": 1796221833.8046186,
-    "ast_hash": "837159abeceef394cd0bda7a7da3f787",
+    "mtime": 1796244664.82517,
+    "seen": 1796245691.3960981,
+    "ast_hash": "cf040749b274e1595e12f8e9c472ee33",
     "semantic_hash": ""
   },
   "test/ux_gallery_no_write_test.dart": {
@@ -6084,9 +6084,9 @@
     "semantic_hash": ""
   },
   "test/wordbook_quick_add_test.dart": {
-    "mtime": 1796170952.4946368,
-    "seen": 1796221833.804834,
-    "ast_hash": "0b4739e90cd64c95c29a057e85cfcace",
+    "mtime": 1796245811.676638,
+    "seen": 1796246941.339052,
+    "ast_hash": "636a4b76b47b1186a8c5af1bcf211d47",
     "semantic_hash": ""
   },
   "test/wrong_count_storage_test.dart": {
@@ -6258,9 +6258,9 @@
     "semantic_hash": ""
   },
   "tool/generate_tts.py": {
-    "mtime": 1796230278.940017,
-    "seen": 1796233496.0534036,
-    "ast_hash": "0a004713f0967ecd4e1aba4096294a58",
+    "mtime": 1796245619.2384357,
+    "seen": 1796245691.521544,
+    "ast_hash": "69b9869959bc91de0304c8d69950197b",
     "semantic_hash": ""
   },
   "tool/home_hero_matte_report.json": {
@@ -6498,9 +6498,9 @@
     "semantic_hash": ""
   },
   "tools/content_factory/audit_content_text.py": {
-    "mtime": 1796170953.7415166,
-    "seen": 1796221833.8068302,
-    "ast_hash": "a3e92efa8faa0bb6ae602873419eef73",
+    "mtime": 1796246669.538718,
+    "seen": 1796246941.4258978,
+    "ast_hash": "a4e3180857b56817dc08313e63d6ab7a",
     "semantic_hash": ""
   },
   "tools/content_factory/audit_game_loader_coverage.py": {
@@ -8832,9 +8832,9 @@
     "semantic_hash": ""
   },
   "docs/UIUX_BIBLE_APPLICATION_EXECUTION_LOCK.md": {
-    "mtime": 1796218014.7172434,
-    "seen": 1796221833.8151631,
-    "ast_hash": "27ab6b74c771914d635a2d4ef73d59ff",
+    "mtime": 1796244454.2583692,
+    "seen": 1796245692.0835648,
+    "ast_hash": "0881fbb9ada838be87b1b8867c7c7259",
     "semantic_hash": ""
   },
   "docs/UIUX_DUOLINGO_GAP_AND_PLAN.md": {
@@ -12786,9 +12786,9 @@
     "semantic_hash": ""
   },
   "test/study_home_escape_guard_test.dart": {
-    "mtime": 1796170952.1717913,
-    "seen": 1796221833.8042195,
-    "ast_hash": "1aafdc834bc83156243a28dffe6586ca",
+    "mtime": 1796245548.396514,
+    "seen": 1796245691.3027327,
+    "ast_hash": "e99806d9a60e0360f7b2f3db217ccec1",
     "semantic_hash": ""
   },
   "test/vocab_packs_level_progress_responsive_test.dart": {
@@ -13326,8 +13326,8 @@
     "semantic_hash": ""
   },
   "functions/tts/canonical_manifest.json": {
-    "mtime": 1796232599.343502,
-    "seen": 1796233495.4718583,
+    "mtime": 1796236110.2429,
+    "seen": 1796245690.188354,
     "ast_hash": "407a840a73dc319f4117ebc0a8ad19b4",
     "semantic_hash": ""
   },
@@ -13608,9 +13608,9 @@
     "semantic_hash": ""
   },
   "test/chosung_quiz_audio_test.dart": {
-    "mtime": 1796170948.1374292,
-    "seen": 1796221833.799211,
-    "ast_hash": "9e82751bbcf20db0b362587f308ff696",
+    "mtime": 1796245236.3679812,
+    "seen": 1796245690.7122955,
+    "ast_hash": "edf4ca48062ac49016f30142b9335163",
     "semantic_hash": ""
   },
   "test/custom_pack_typing_haptic_test.dart": {
@@ -17172,9 +17172,9 @@
     "semantic_hash": ""
   },
   "lib/widgets/sori/learning_focus.dart": {
-    "mtime": 1796170947.773661,
-    "seen": 1796221833.797477,
-    "ast_hash": "a3d362b240f05770498efc014e8acd52",
+    "mtime": 1796244156.417352,
+    "seen": 1796245690.6321306,
+    "ast_hash": "6ad7cbf993441ea91623c71446a7b516",
     "semantic_hash": ""
   },
   "test/catalog_history_test.dart": {
@@ -17220,9 +17220,9 @@
     "semantic_hash": ""
   },
   "test/sori_stage_catalog_composition_test.dart": {
-    "mtime": 1796221392.0047853,
-    "seen": 1796221833.8039143,
-    "ast_hash": "f7899c021ec5cddcf36cb9b0e044de6e",
+    "mtime": 1796245619.2444398,
+    "seen": 1796245691.2361083,
+    "ast_hash": "d036d285596ecf2dd835b3aa18199797",
     "semantic_hash": ""
   },
   "test/sori_stage_remaining_composition_test.dart": {
@@ -19572,9 +19572,9 @@
     "semantic_hash": ""
   },
   "lib/features/content_learning/content_lesson_screen.dart": {
-    "mtime": 1796170946.767488,
-    "seen": 1796221833.7929819,
-    "ast_hash": "edddaf2e4a8049a3fe0238e7fc0654e4",
+    "mtime": 1796246249.3078387,
+    "seen": 1796246940.9624481,
+    "ast_hash": "9153dc4c6cbdfd2fc16b68f317c06fa4",
     "semantic_hash": ""
   },
   "test/content_learning_catalog_test.dart": {
@@ -19998,9 +19998,9 @@
     "semantic_hash": ""
   },
   "lib/services/vocab_deck_source.dart": {
-    "mtime": 1796170947.5168025,
-    "seen": 1796221833.7961507,
-    "ast_hash": "59cf2187effbdd4111eb0d444501c1bf",
+    "mtime": 1796244397.1899638,
+    "seen": 1796245690.5680304,
+    "ast_hash": "7f26a57b3db766a5b91616a206f408cc",
     "semantic_hash": ""
   },
   "test/custom_pack_kkeunmari_test.dart": {
@@ -20070,9 +20070,9 @@
     "semantic_hash": ""
   },
   "test/today_scenario_stock_test.dart": {
-    "mtime": 1796170952.3002186,
-    "seen": 1796221833.8044221,
-    "ast_hash": "2f5e1f01b4201e6a8e6610dd126f89af",
+    "mtime": 1796245513.936444,
+    "seen": 1796245691.3685865,
+    "ast_hash": "6c93ffcb3f2a951fe0e74e8aaaf62ef4",
     "semantic_hash": ""
   },
   "test/privacy_age_reapply_test.dart": {
@@ -21438,9 +21438,9 @@
     "semantic_hash": ""
   },
   "lib/models/practice_history.dart": {
-    "mtime": 1796170946.9256294,
-    "seen": 1796221833.7939434,
-    "ast_hash": "5d211a9c0822f46cdf41bb7eb541eda7",
+    "mtime": 1796242687.3055298,
+    "seen": 1796245690.34229,
+    "ast_hash": "dbc4437c2ab8f9ac67df268c6f9b38a3",
     "semantic_hash": ""
   },
   "lib/models/silben_practice.dart": {
@@ -21456,9 +21456,9 @@
     "semantic_hash": ""
   },
   "lib/screens/hanok_practice_screen.dart": {
-    "mtime": 1796170947.013477,
-    "seen": 1796221833.794286,
-    "ast_hash": "7c5149b3bb62302df6c41f5f9ee33260",
+    "mtime": 1796242687.5043344,
+    "seen": 1796245690.3736749,
+    "ast_hash": "990cdcb3aa78a440fcd65b975b345e2a",
     "semantic_hash": ""
   },
   "lib/screens/smalltalk_context_screen.dart": {
@@ -26670,9 +26670,9 @@
     "semantic_hash": ""
   },
   "lib/widgets/sori/today_learning_card.dart": {
-    "mtime": 1796170947.8651457,
-    "seen": 1796221833.798457,
-    "ast_hash": "137ed647a6f35dad25a7752ac56728b2",
+    "mtime": 1796244156.373808,
+    "seen": 1796245690.6610603,
+    "ast_hash": "10c8953099e89dd4a8a46133e4e8f1f6",
     "semantic_hash": ""
   },
   "lib/widgets/sori/today_subject_art.dart": {
@@ -31158,9 +31158,9 @@
     "semantic_hash": ""
   },
   "tools/content_factory/review/global_localization_derived_reconciliation_20261006.json": {
-    "mtime": 1796170956.284209,
-    "seen": 1796221833.811659,
-    "ast_hash": "678db3a36caa0d2df2fd5a1136530bdc",
+    "mtime": 1796246776.575299,
+    "seen": 1796246941.5710216,
+    "ast_hash": "2cf586e49ca36ea02864d7a0fccdf80b",
     "semantic_hash": ""
   },
   "tools/content_factory/review/global_localization_derived_topic_resolutions_20261006.json": {
@@ -35646,9 +35646,9 @@
     "semantic_hash": ""
   },
   "lib/screens/sori_stage/sori_free_learning_screen.dart": {
-    "mtime": 1796170947.1597252,
-    "seen": 1796221833.7947342,
-    "ast_hash": "ff486240a0454612a99fd0823160f1bb",
+    "mtime": 1796244839.481622,
+    "seen": 1796245690.4104881,
+    "ast_hash": "d4c884acf06a27eebaa210a290a100d9",
     "semantic_hash": ""
   },
   "lib/widgets/sori/c_gallery/c_free_learning_art.dart": {
@@ -36546,9 +36546,9 @@
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/gates_L01_L04.json": {
-    "mtime": 1796232513.5163586,
-    "seen": 1796233495.2566054,
-    "ast_hash": "7770895d316da1c2a48b7644d9dfe50f",
+    "mtime": 1796236092.4323645,
+    "seen": 1796245689.6344945,
+    "ast_hash": "bbbc00af7e1df91069c4538f8725ff6b",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/gates_L05_L08.json": {
@@ -36558,9 +36558,9 @@
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/gates_L09_L12.json": {
-    "mtime": 1796232513.5453167,
-    "seen": 1796233495.2566125,
-    "ast_hash": "f4d82b9f0fcf4c825bdb37278135af7e",
+    "mtime": 1796236043.5613432,
+    "seen": 1796245689.6357834,
+    "ast_hash": "ccefcae1c5aac65ae292fb95455e4e4b",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/mission_L01_L04.json": {
@@ -36576,27 +36576,27 @@
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/mission_L09_L12.json": {
-    "mtime": 1796232513.5655856,
-    "seen": 1796233495.2566245,
-    "ast_hash": "8f91e1c81be1420f9fa1d9d0c2834600",
+    "mtime": 1796236067.0521948,
+    "seen": 1796245689.6373184,
+    "ast_hash": "5cde800d877375893d426f9f3e66f2c9",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/mission_check_samples.json": {
-    "mtime": 1796232513.5747392,
-    "seen": 1796233495.2569962,
-    "ast_hash": "b1a974e4d0e1fa41fe58af6ef22073ae",
+    "mtime": 1796236033.8301604,
+    "seen": 1796245689.6394198,
+    "ast_hash": "4a8394581469a729afa4709533d37515",
     "semantic_hash": ""
   },
   "lib/models/course_study_catalog.dart": {
-    "mtime": 1796232602.1915812,
-    "seen": 1796233495.533761,
-    "ast_hash": "af0329444a2cc8227aaef44f22eb3637",
+    "mtime": 1796245811.6575444,
+    "seen": 1796246940.97561,
+    "ast_hash": "0034fd952de7534de53429acafe75890",
     "semantic_hash": ""
   },
   "lib/screens/course_study_screen.dart": {
-    "mtime": 1796225855.7359722,
-    "seen": 1796226046.2943475,
-    "ast_hash": "878f7f5add20792731b758d64eb44a26",
+    "mtime": 1796244454.3087313,
+    "seen": 1796245690.362284,
+    "ast_hash": "b42edc416da07305b8c007e927936502",
     "semantic_hash": ""
   },
   "lib/services/course_study_legacy.dart": {
@@ -36606,27 +36606,27 @@
     "semantic_hash": ""
   },
   "lib/services/course_study_progress.dart": {
-    "mtime": 1796220261.2435935,
-    "seen": 1796221833.79552,
-    "ast_hash": "e7f7de3e3f8ba07bcb152a36b543978a",
+    "mtime": 1796244205.9976332,
+    "seen": 1796245690.4957867,
+    "ast_hash": "c05f8e53678ab2147e201ffd4f7f3f81",
     "semantic_hash": ""
   },
   "lib/widgets/course_sentence_game_button.dart": {
-    "mtime": 1796220298.837713,
-    "seen": 1796221833.796213,
-    "ast_hash": "daca76a30a20c982acea423943a72bc1",
+    "mtime": 1796238398.2145836,
+    "seen": 1796245690.576552,
+    "ast_hash": "fab2495e6c276c41d26d2dc22f7738d0",
     "semantic_hash": ""
   },
   "lib/widgets/course_study_exercise.dart": {
-    "mtime": 1796232602.1615136,
-    "seen": 1796233495.6642396,
-    "ast_hash": "4589c363cf56546a0832a22d004c5a7d",
+    "mtime": 1796245513.779771,
+    "seen": 1796245690.5765605,
+    "ast_hash": "10ed395b552b018c2289467357c32e66",
     "semantic_hash": ""
   },
   "lib/widgets/course_unit_words.dart": {
-    "mtime": 1796225816.3486586,
-    "seen": 1796226046.3837306,
-    "ast_hash": "cda8bfea1cc3f4de30273966e681a18b",
+    "mtime": 1796245946.6308546,
+    "seen": 1796246941.0778527,
+    "ast_hash": "8ecc2bc7ec44eb14fe4e51c91ad47ee8",
     "semantic_hash": ""
   },
   "test/course_levels_review_assets_test.dart": {
@@ -36642,9 +36642,9 @@
     "semantic_hash": ""
   },
   "test/course_study_screen_test.dart": {
-    "mtime": 1796224476.2236238,
-    "seen": 1796226046.5186725,
-    "ast_hash": "57602bcfad1f6041a43d176a71aaadf7",
+    "mtime": 1796235316.9721832,
+    "seen": 1796245690.743672,
+    "ast_hash": "df499cd1fbbda048d99432de74c84142",
     "semantic_hash": ""
   },
   "tool/audit_course_level_placement.py": {
@@ -36654,27 +36654,27 @@
     "semantic_hash": ""
   },
   "tool/audit_course_practice_alignment.py": {
-    "mtime": 1796232753.2334354,
-    "seen": 1796233496.0253258,
-    "ast_hash": "3e41e4b706dce3d5c39e2490fa03f7da",
+    "mtime": 1796246508.4246957,
+    "seen": 1796246941.3435524,
+    "ast_hash": "89347cc53be954031bd3f4b5138ee374",
     "semantic_hash": ""
   },
   "tool/build_course_levels.py": {
-    "mtime": 1796183252.94767,
-    "seen": 1796221833.8049836,
-    "ast_hash": "3a70e0defacb2ef4df90c5f4841e2ff3",
+    "mtime": 1796246913.9358182,
+    "seen": 1796246941.346249,
+    "ast_hash": "150bd29cad0fd7a8bd1c6b5eb5913587",
     "semantic_hash": ""
   },
   "tool/build_course_practice_units.py": {
-    "mtime": 1796232585.387908,
-    "seen": 1796233496.0296376,
-    "ast_hash": "d8be747d7c3217ea5a08ca25ec5a597e",
+    "mtime": 1796246913.9423578,
+    "seen": 1796246941.3462515,
+    "ast_hash": "5e64bc3c7f707356571b5ce0bdab279f",
     "semantic_hash": ""
   },
   "tool/build_course_workbooks.py": {
-    "mtime": 1796183650.686748,
-    "seen": 1796221833.8049893,
-    "ast_hash": "78b5332a9e8e58cfd8266e429951dabb",
+    "mtime": 1796236033.839821,
+    "seen": 1796245691.470753,
+    "ast_hash": "f4719a3032df080bed59115d757d929f",
     "semantic_hash": ""
   },
   "tool/course_sentence_games.py": {
@@ -36684,9 +36684,9 @@
     "semantic_hash": ""
   },
   "tool/produce_course_audio.py": {
-    "mtime": 1796232127.9022317,
-    "seen": 1796233496.1038406,
-    "ast_hash": "8517d5c6030e0fdc44fbeb71d90868bb",
+    "mtime": 1796245619.240439,
+    "seen": 1796245691.603618,
+    "ast_hash": "693a67aac286e12ef582ce6189447031",
     "semantic_hash": ""
   },
   "tool/test_build_course_levels.py": {
@@ -36696,9 +36696,9 @@
     "semantic_hash": ""
   },
   "tool/test_build_course_practice_units.py": {
-    "mtime": 1796232704.884504,
-    "seen": 1796233496.1194305,
-    "ast_hash": "fd9c2a53ea47df930eafb943d37a3728",
+    "mtime": 1796245105.5250328,
+    "seen": 1796245691.6274524,
+    "ast_hash": "da06e7b76f02390ba557e19e1f562188",
     "semantic_hash": ""
   },
   "tool/test_unit_vocab_allocation.py": {
@@ -36714,9 +36714,9 @@
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/PRACTICE_COVERAGE.md": {
-    "mtime": 1796232768.1478035,
-    "seen": 1796233496.517898,
-    "ast_hash": "25014fd2f2dbc8f2162b4414ef5a3c7f",
+    "mtime": 1796246513.8104477,
+    "seen": 1796246941.6894798,
+    "ast_hash": "fc06a3e8f89b652b6d1366f284c675ec",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/L00_U01_U02.md": {
@@ -36738,117 +36738,117 @@
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L00.md": {
-    "mtime": 1796232597.7598941,
-    "seen": 1796233496.519346,
-    "ast_hash": "0d7844f8a71626d206ed465fe3220c15",
+    "mtime": 1796236107.5528166,
+    "seen": 1796245692.101621,
+    "ast_hash": "afaed026953d4f7ea3b509a1bf9fac62",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L01.md": {
-    "mtime": 1796232597.7622297,
-    "seen": 1796233496.519348,
+    "mtime": 1796236107.5547645,
+    "seen": 1796245692.101626,
     "ast_hash": "1790bab9f5f2aae89fd07e06af81e7ba",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L02.md": {
-    "mtime": 1796232597.7632287,
-    "seen": 1796233496.5193503,
+    "mtime": 1796236107.5559814,
+    "seen": 1796245692.1016295,
     "ast_hash": "cc1be344bc258fca569234cbd13c787a",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L03.md": {
-    "mtime": 1796232597.7656448,
-    "seen": 1796233496.5193527,
-    "ast_hash": "ad3f74ea8aa14198e3c7981aab472b2e",
+    "mtime": 1796236107.558997,
+    "seen": 1796245692.1016326,
+    "ast_hash": "6a3c52415e0e791d3965b766ca8dd4bc",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L04.md": {
-    "mtime": 1796232597.7656448,
-    "seen": 1796233496.5193543,
+    "mtime": 1796236107.561312,
+    "seen": 1796245692.101635,
     "ast_hash": "84c96346cd1c7bc6daa483253dd9065f",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L05.md": {
-    "mtime": 1796232597.7684605,
-    "seen": 1796233496.5193565,
+    "mtime": 1796236107.5633237,
+    "seen": 1796245692.101638,
     "ast_hash": "2f1e003c2d9224d64f19edb83aa1193c",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L06.md": {
-    "mtime": 1796232597.7694662,
-    "seen": 1796233496.5193596,
+    "mtime": 1796236107.566322,
+    "seen": 1796245692.1016412,
     "ast_hash": "f5d53995b9c7ba5bb913910e371646d3",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L07.md": {
-    "mtime": 1796232597.7706454,
-    "seen": 1796233496.5193632,
+    "mtime": 1796236107.5693266,
+    "seen": 1796245692.1016436,
     "ast_hash": "9061c36abc58578434aa66c31558947e",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L08.md": {
-    "mtime": 1796232597.7721262,
-    "seen": 1796233496.5193667,
+    "mtime": 1796236107.571322,
+    "seen": 1796245692.1016479,
     "ast_hash": "2596585218b0014808e112a4066e6683",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L09.md": {
-    "mtime": 1796232597.773254,
-    "seen": 1796233496.5193703,
+    "mtime": 1796236107.5753212,
+    "seen": 1796245692.1016517,
     "ast_hash": "6a0c0d791b25e1a2e3865db6bfa258d7",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L10.md": {
-    "mtime": 1796232597.7752953,
-    "seen": 1796233496.5193722,
-    "ast_hash": "bc288c83a61f3f4fa497ed0d3bd9386e",
+    "mtime": 1796236107.5793982,
+    "seen": 1796245692.1016555,
+    "ast_hash": "0fd6f6b0a60016314fd05e0daf44dabe",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L11.md": {
-    "mtime": 1796232597.7762952,
-    "seen": 1796233496.519375,
-    "ast_hash": "f8d3e92fb56b9b19f6d8627f22509432",
+    "mtime": 1796236107.5824113,
+    "seen": 1796245692.1016586,
+    "ast_hash": "9f880f3965953873559eb1d1d1e93fd9",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/workbooks/L12.md": {
-    "mtime": 1796232597.7772965,
-    "seen": 1796233496.519378,
-    "ast_hash": "46de59debd86cbf6318d7063bd86aa52",
+    "mtime": 1796236107.5864103,
+    "seen": 1796245692.1016617,
+    "ast_hash": "af0bac30bb5508fca569b8c18b3229bf",
     "semantic_hash": ""
   },
   "lib/widgets/course_cloze_game_button.dart": {
-    "mtime": 1796225062.815777,
-    "seen": 1796226046.3833573,
-    "ast_hash": "19ed9afe793721fe8302329867c9d693",
+    "mtime": 1796238398.208193,
+    "seen": 1796245690.5765297,
+    "ast_hash": "dab4591e096ebf8ff2a59c9999452ff5",
     "semantic_hash": ""
   },
   "lib/widgets/course_game_result.dart": {
-    "mtime": 1796224325.751468,
-    "seen": 1796226046.3833606,
-    "ast_hash": "1ed250aaf088aa5e8538731c249e1263",
+    "mtime": 1796235414.4518445,
+    "seen": 1796245690.5765376,
+    "ast_hash": "568ab7453eed2a99ca7d154b49f2b95b",
     "semantic_hash": ""
   },
   "lib/widgets/course_reading_cards.dart": {
-    "mtime": 1796225062.8118508,
-    "seen": 1796226046.3833623,
-    "ast_hash": "24a2e94e08b94814f4659cdf5bed9c67",
+    "mtime": 1796235245.3025537,
+    "seen": 1796245690.5765445,
+    "ast_hash": "03c526a227c91c959514f12f84c5ab6d",
     "semantic_hash": ""
   },
   "lib/widgets/course_word_puzzles.dart": {
-    "mtime": 1796223381.499179,
-    "seen": 1796226046.3837333,
-    "ast_hash": "7409c38478d91ca325d450e9cf9cab5e",
+    "mtime": 1796245194.733653,
+    "seen": 1796245690.5765676,
+    "ast_hash": "015f2726ce5bc0befa794a6e9d226048",
     "semantic_hash": ""
   },
   "test/course_unit_games_test.dart": {
-    "mtime": 1796225855.776391,
-    "seen": 1796226046.5189042,
-    "ast_hash": "31ec46033d6f29dd2c0438aab1147060",
+    "mtime": 1796244040.217417,
+    "seen": 1796245690.7440975,
+    "ast_hash": "7caa71535d31a615071c49b0b32287b6",
     "semantic_hash": ""
   },
   "test/course_word_puzzles_test.dart": {
-    "mtime": 1796223568.3135526,
-    "seen": 1796226046.5189083,
-    "ast_hash": "4ebaf7cabc4c455efaeb6b12e261f1de",
+    "mtime": 1796245108.9055626,
+    "seen": 1796245690.7441027,
+    "ast_hash": "eee2a1ac8e3de3e0ecf8bf62c40fed6b",
     "semantic_hash": ""
   },
   "tool/course_source_reviews.py": {
@@ -36888,9 +36888,9 @@
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/validation/README.md": {
-    "mtime": 1796232889.2179544,
-    "seen": 1796233496.5193803,
-    "ast_hash": "df3213c2be339b5c08b9730034580944",
+    "mtime": 1796236211.0180953,
+    "seen": 1796245692.1016653,
+    "ast_hash": "1a0eb5dbf148868a09c30b6764e22224",
     "semantic_hash": ""
   },
   "docs/curriculum/level_canon/lessons/game_example_adaptations.json": {
@@ -36906,15 +36906,171 @@
     "semantic_hash": ""
   },
   "lib/widgets/course_spoken_response.dart": {
-    "mtime": 1796232602.1675005,
-    "seen": 1796233495.6642356,
-    "ast_hash": "bdb897de151d66cada434e54ba6648bf",
+    "mtime": 1796238398.2201204,
+    "seen": 1796245690.5765562,
+    "ast_hash": "1f4011168024ecbd044f954590b48fc2",
     "semantic_hash": ""
   },
   "test/course_gate_response_test.dart": {
-    "mtime": 1796232831.0542085,
-    "seen": 1796233495.7827811,
-    "ast_hash": "7169c587dae4c18ba780fe96b0b1ba77",
+    "mtime": 1796236220.6967614,
+    "seen": 1796245690.7345643,
+    "ast_hash": "ce2413de8a07432573c75e7f67abddc7",
+    "semantic_hash": ""
+  },
+  "docs/curriculum/level_canon/lessons/goal_practice_advanced.json": {
+    "mtime": 1796244609.495363,
+    "seen": 1796245689.6357884,
+    "ast_hash": "019f7debe9333d22a1e44ed0176b1615",
+    "semantic_hash": ""
+  },
+  "docs/curriculum/level_canon/lessons/goal_practice_intermediate.json": {
+    "mtime": 1796244909.6650443,
+    "seen": 1796245689.6357927,
+    "ast_hash": "5451e57b8d16c6b7d70d589223ad77c5",
+    "semantic_hash": ""
+  },
+  "docs/curriculum/level_canon/lessons/goal_practice_listening.json": {
+    "mtime": 1796244643.146837,
+    "seen": 1796245689.6357965,
+    "ast_hash": "74dd10f7a00537cdf48c025c5f349048",
+    "semantic_hash": ""
+  },
+  "lib/features/content_learning/course_listening_tasks.dart": {
+    "mtime": 1796244814.7797058,
+    "seen": 1796245690.2852356,
+    "ast_hash": "a6a800c388b9935ef0b21eb3a9b92a8d",
+    "semantic_hash": ""
+  },
+  "lib/features/scenarios/course_conversation_links.dart": {
+    "mtime": 1796244875.0908284,
+    "seen": 1796245690.3121426,
+    "ast_hash": "78b22e5e875d3c934e4528c8a5312829",
+    "semantic_hash": ""
+  },
+  "lib/screens/course_activity_unit_shelf.dart": {
+    "mtime": 1796246239.2137806,
+    "seen": 1796246940.9931343,
+    "ast_hash": "edc2ca39a25b59d305d87d040e3a0a4b",
+    "semantic_hash": ""
+  },
+  "lib/screens/course_listening_screen.dart": {
+    "mtime": 1796246514.3699467,
+    "seen": 1796246940.993137,
+    "ast_hash": "69003ac8bbf4559fc65961553f40e4b9",
+    "semantic_hash": ""
+  },
+  "lib/screens/course_pronunciation_screen.dart": {
+    "mtime": 1796244411.2089565,
+    "seen": 1796245690.3617115,
+    "ast_hash": "0d79b82808e7cf621a74a8c5f644a6e0",
+    "semantic_hash": ""
+  },
+  "lib/screens/course_scenario_screen.dart": {
+    "mtime": 1796246014.5897539,
+    "seen": 1796246940.994029,
+    "ast_hash": "ad46b5714e89428d0723412f8c6d996b",
+    "semantic_hash": ""
+  },
+  "lib/screens/course_smalltalk_screen.dart": {
+    "mtime": 1796246239.2377565,
+    "seen": 1796246940.9940312,
+    "ast_hash": "6e37d0f37de350e37af1da4b2d7eeb9e",
+    "semantic_hash": ""
+  },
+  "lib/services/course_activity_scope.dart": {
+    "mtime": 1796245811.6012979,
+    "seen": 1796246941.0387075,
+    "ast_hash": "47434f2ae1ce6a101a5593028e569770",
+    "semantic_hash": ""
+  },
+  "lib/services/course_crosswords.dart": {
+    "mtime": 1796244394.8944025,
+    "seen": 1796245690.4878364,
+    "ast_hash": "e508be11dd7502a37d62d16ef6e2a5eb",
+    "semantic_hash": ""
+  },
+  "lib/widgets/course_activity_entry.dart": {
+    "mtime": 1796246514.3970523,
+    "seen": 1796246941.0763497,
+    "ast_hash": "da5fdd9b25d4bf14c5c366e3aced8044",
+    "semantic_hash": ""
+  },
+  "lib/widgets/course_activity_unavailable.dart": {
+    "mtime": 1796246514.4000733,
+    "seen": 1796246941.076352,
+    "ast_hash": "a4eef704fbc2ab1e29d67255dffad9fd",
+    "semantic_hash": ""
+  },
+  "lib/widgets/course_game_activity.dart": {
+    "mtime": 1796246014.5988436,
+    "seen": 1796246941.0766046,
+    "ast_hash": "bcd4db408c40593f9c0a2be221f6b881",
+    "semantic_hash": ""
+  },
+  "lib/widgets/course_objective_practice.dart": {
+    "mtime": 1796246514.4055815,
+    "seen": 1796246941.0769124,
+    "ast_hash": "9dc4338539a80309c96170fbc41c130a",
+    "semantic_hash": ""
+  },
+  "lib/widgets/course_reference_activity.dart": {
+    "mtime": 1796246514.4140751,
+    "seen": 1796246941.0771432,
+    "ast_hash": "1464c304ded816023ac081b952ba5f50",
+    "semantic_hash": ""
+  },
+  "test/course_audio_activities_test.dart": {
+    "mtime": 1796244831.7481208,
+    "seen": 1796245690.7337449,
+    "ast_hash": "77cbf7cef885559dbd6d2f5db256fdbc",
+    "semantic_hash": ""
+  },
+  "test/course_conversation_screens_test.dart": {
+    "mtime": 1796246417.866358,
+    "seen": 1796246941.1645515,
+    "ast_hash": "942308bb7146ddfc023b00a11a44fccb",
+    "semantic_hash": ""
+  },
+  "test/course_game_activity_test.dart": {
+    "mtime": 1796244173.756403,
+    "seen": 1796245690.734559,
+    "ast_hash": "96e65f7cb17bc8ad70b7aea690951574",
+    "semantic_hash": ""
+  },
+  "docs/superpowers/plans/2026-12-02-lernen-spiele-curriculum.md": {
+    "mtime": 1796246082.2163513,
+    "seen": 1796246941.8406143,
+    "ast_hash": "5922556d171d7a9430392bb3fa74cde5",
+    "semantic_hash": ""
+  },
+  "docs/curriculum/level_canon/lessons/goal_practice_beginner.json": {
+    "mtime": 1796245381.7233164,
+    "seen": 1796246940.764746,
+    "ast_hash": "b924e6d3591a08a99636d200540c8b32",
+    "semantic_hash": ""
+  },
+  "lib/widgets/course_activity_detail.dart": {
+    "mtime": 1796246229.642931,
+    "seen": 1796246941.0763452,
+    "ast_hash": "a11e0a480caa6b9105ad72a892f5b016",
+    "semantic_hash": ""
+  },
+  "test/course_activity_entry_test.dart": {
+    "mtime": 1796245811.6698809,
+    "seen": 1796246941.1639616,
+    "ast_hash": "fbef192535c77d82bb77914f50452579",
+    "semantic_hash": ""
+  },
+  "test/wordbook_course_search_test.dart": {
+    "mtime": 1796245955.091558,
+    "seen": 1796246941.3388367,
+    "ast_hash": "a109fafb5379cb292a437c71a5f62f8b",
+    "semantic_hash": ""
+  },
+  "tool/course_objective_coverage.py": {
+    "mtime": 1796246508.4374707,
+    "seen": 1796246941.3536856,
+    "ast_hash": "9ba4ad55df66d6e2afaf2caa01e07901",
     "semantic_hash": ""
   }
 }

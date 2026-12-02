@@ -175,8 +175,18 @@ SURFACES: tuple[ContentSurface, ...] = (
     ContentSurface(
         "course_practice_units.json", "playable course lessons and graduation gates",
         "CourseStudyCatalog / CourseStudyScreen",
-        ("levels.units.items", "levels.gate.items"),
+        ("levels.units.items", "levels.units.objectivePractice", "levels.gate.items"),
         "KO/DE/EN instructions, prompts, feedback, criteria and Korean audio turns",
+    ),
+    ContentSurface(
+        "course_intro_roleplay.json", "guided self-introduction",
+        "CourseScenarioScreen", ("single",),
+        "KO/DE/EN speaking instructions and feedback, Korean partner audio and example response",
+    ),
+    ContentSurface(
+        "course_scenario_cues.json", "situations for workbook transfer tasks",
+        "CourseScenarioScreen", ("values",),
+        "Korean partner lines and written cues for the corresponding workbook units",
     ),
     ContentSurface(
         "course_practice_words.json", "course word decks",
@@ -377,7 +387,7 @@ COPY_KEYS = frozenset({
     "note_en", "options", "pattern", "prefix", "promptDe", "promptEn",
     "quiz_focus_de", "quiz_focus_en", "reply", "sentence", "sentenceKo",
     "suffix", "targetKo", "targetWord", "title", "type_de", "type_en",
-    "usageContext", "vocabKo", "word",
+    "usageContext", "vocabKo", "word", "modelKo", "sourceKo", "textKo", "written",
 })
 UNRESOLVED_MARKER = re.compile(r"(?:^|\W)(?:TODO|TBD|FIXME)(?:$|\W)", re.IGNORECASE)
 
@@ -385,7 +395,7 @@ LANGUAGE_KEYS = {
     "ko": frozenset({
         "answer", "audioKo", "evidenceKo", "exampleKo", "example_korean", "fullKo",
         "ko", "korean", "sentenceKo", "targetKo", "targetWord",
-        "vocabKo", "word",
+        "vocabKo", "word", "modelKo", "sourceKo", "textKo", "written",
     }),
     "de": frozenset({
         "de", "exampleDe", "example_german", "german", "name_de",
@@ -580,6 +590,10 @@ def _records(value: Any, path: str) -> Iterable[dict[str, Any]]:
         if isinstance(children, dict):
             children = [children]
         return (record for child in children for record in _records(child, rest))
+    if path == "single":
+        return (value,) if isinstance(value, dict) else ()
+    if path == "values":
+        return value.values() if isinstance(value, dict) else ()
     if path == "*":
         return (row for deck in value.values() for row in deck)
     if path == "rows":

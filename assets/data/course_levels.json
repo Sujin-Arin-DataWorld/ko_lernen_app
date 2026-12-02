@@ -1022,6 +1022,8 @@
                 "en": "떡볶이 and 매워요 answer both questions. Hyeonu likes naengmyeon too."
               },
               "choicePrompt": {
+                "ko": "현우는 무슨 음식을 안 먹어요? 맛이 어때요?",
+                "de": "Welches Gericht isst Hyeonu nicht? Wie schmeckt es für Hyeonu?",
                 "en": "Which food does Hyeonu avoid, and what does he say about its taste?"
               }
             },
@@ -2158,6 +2160,7 @@
                 "en": "The favorite color is white. The white hat costs 12,000 won, and the blue one costs 8,000 won."
               },
               "choicePrompt": {
+                "ko": "동생이 가장 좋아하는 색의 모자는 얼마예요?",
                 "de": "Sophies jüngere Schwester oder ihr jüngerer Bruder hat eine Lieblingsfarbe. Was kostet die Mütze in dieser Farbe?",
                 "en": "Sophie mentions her younger sibling’s favorite color. How much is the hat in that color?"
               }
@@ -2669,7 +2672,9 @@
                 "en": "Choose flowers or cake and use Arin’s preferences to explain why."
               },
               "choicePrompt": {
-                "ko": "아린에게 꽃과 케이크 중 어느 선물이 더 잘 맞나요? 글에 나오는 이유는 무엇인가요?"
+                "ko": "아린에게 꽃과 케이크 중 어느 선물이 더 잘 맞나요? 글에 나오는 이유는 무엇인가요?",
+                "de": "Was passt besser zu Arin, Blumen oder ein Kuchen? Warum?",
+                "en": "Which would suit Arin better, flowers or a cake? Why?"
               }
             },
             "production": {
@@ -2861,6 +2866,8 @@
                 "en": "It takes 25 minutes on foot and 10 by bus. In conversation, 버스로 십 분 is enough."
               },
               "choicePrompt": {
+                "ko": "도서관에서 시장까지 어느 쪽이 더 빨라요? 얼마나 걸려요?",
+                "de": "Wie kommst du laut App schneller von der Bibliothek zum Markt? Wie lange dauert es?",
                 "en": "Which route shown here gets you from the library to the market faster? How long does it take?"
               }
             },
@@ -3767,6 +3774,8 @@
                 "en": "The housewarming is on Saturday evening at Arin’s home. Sophie accepts and offers to bring fruit."
               },
               "choicePrompt": {
+                "ko": "아린은 언제 어디로 초대했어요? 소피는 무엇을 약속했어요?",
+                "de": "Wann und wohin lädt Arin ein? Was sagt Sophie zu?",
                 "en": "When and where is Arin’s housewarming party? What does Sophie promise to do?"
               }
             },
@@ -3986,6 +3995,8 @@
                 "en": "The bin is beside the door. From 10 p.m., the rule applies to loud phone calls."
               },
               "choicePrompt": {
+                "ko": "안내문에 따르면 음식물 쓰레기는 어디에 버려야 해요? 큰 소리로 통화하면 안 되는 때는 언제예요?",
+                "de": "Wohin gehören laut Aushang die Küchenabfälle? Ab wann sind laute Telefonate untersagt?",
                 "en": "According to the notice, where should food waste go? When does the rule against loud phone calls start?"
               }
             },
@@ -4319,6 +4330,7 @@
               },
               "choicePrompt": {
                 "ko": "어느 점수가 올랐어요? 아린은 듣기 연습을 얼마나 자주 했다고 적었어요?",
+                "de": "In welchem Bereich ist die Punktzahl gestiegen? Was steht in der Notiz darüber, wie oft Arin geübt hat?",
                 "en": "Which score went up? What do the notes say about how often Arin practiced?"
               }
             },
@@ -7596,6 +7608,8 @@
                 "en": "Separate the underlying value from the condition that can be adjusted."
               },
               "choicePrompt": {
+                "ko": "아린이 중요하게 여기는 가치와 선택을 바꿀 수 있는 조건을 구별하세요.",
+                "de": "Was ist Arin wichtig und unter welcher Bedingung käme die andere Stelle infrage?",
                 "en": "What matters to Arin, and under what condition would Arin consider the job farther away?"
               }
             },
@@ -7693,7 +7707,9 @@
                 "en": "Applicants must email their résumé by Friday afternoon. They only need to list relevant certifications if they have any. The notice doesn’t give an interview date."
               },
               "choicePrompt": {
-                "ko": "지원할 때 꼭 해야 하는 일은 무엇인가요? 공고에는 자격증과 면접 날짜에 대해 어떤 내용이 있나요?"
+                "ko": "지원할 때 꼭 해야 하는 일은 무엇인가요? 공고에는 자격증과 면접 날짜에 대해 어떤 내용이 있나요?",
+                "de": "Was ist bei der Bewerbung Pflicht? Was erfährst du über Qualifikationsnachweise und den Interviewtermin?",
+                "en": "What must applicants do? What does the notice say about certificates and the interview date?"
               }
             },
             "production": {
@@ -7816,7 +7832,8 @@
               },
               "choicePrompt": {
                 "ko": "어느 길에 왜 들어가면 안 되나요? 아직 이용할 수 있는 길은 어디이고, 정해지지 않은 것은 무엇인가요?",
-                "de": "Welcher Weg ist gesperrt, und warum? Welche Verbindung bleibt offen, und was ist noch unklar?"
+                "de": "Welcher Weg ist gesperrt, und warum? Welche Verbindung bleibt offen, und was ist noch unklar?",
+                "en": "Which path is closed, and why? What route remains open, and what detail has yet to be decided?"
               }
             },
             "production": {
@@ -9207,6 +9224,7 @@
               },
               "choicePrompt": {
                 "ko": "현우가 밤에도 일을 놓기 어려운 이유는 무엇인가요? 어떤 걱정이 있고, 그 걱정은 일이 전달되는 시각과 어떻게 이어지나요?",
+                "de": "Warum kommt Hyeonu abends schwer von der Arbeit los? Unterscheide seine Befürchtung vom Zeitpunkt der Aufgabenübergabe.",
                 "en": "Why does Hyeonu find it hard to stop thinking about work at night? How does the timing of the handoff relate to his concern?"
               }
             },
@@ -10023,6 +10041,8 @@
                 "en": "Divide 200 by 800 and 250 by 1,000. A rising count can leave the share unchanged when the total also rises."
               },
               "choicePrompt": {
+                "ko": "출생아 수와 1인 가구 수의 방향을 읽고, 전체 가구 중 1인 가구 비율도 달라졌는지 계산해 보세요. 청년 독립에 관해 무엇을 알 수 있나요?",
+                "de": "Beschreibe, wie sich Geburtenzahl und Zahl der Einpersonenhaushalte entwickelt haben. Berechne deren Anteil an allen Haushalten. Was lässt sich über den Auszug junger Menschen sagen?",
                 "en": "How did the number of births and the number of one-person households change? For each year, calculate what percentage of all households consisted of one person. What can you tell about young people moving out?"
               }
             },
@@ -10126,6 +10146,7 @@
               },
               "choicePrompt": {
                 "ko": "현우는 무엇을 먼저 확인하자고 했나요? 그 답에 따라 같은 교통 여건의 중요도가 어떻게 달라지나요?",
+                "de": "Was möchte Hyeonu vor dem Wohnungsvergleich klären? Warum kann dieselbe Verkehrsanbindung je nach Antwort unterschiedlich wichtig sein?",
                 "en": "What does Hyeonu want to settle before comparing the homes? Why might the same transit options matter more on one work schedule than on another?"
               }
             },
@@ -10343,6 +10364,7 @@
               },
               "choicePrompt": {
                 "ko": "아린의 가족은 돌잔치에서 무엇을 바꾸고 무엇을 그대로 뒀나요? 바꾼 이유는 무엇인가요?",
+                "de": "Was hat Arins Familie am Ablauf geändert, was beibehalten, und aus welchem Grund hat sie die Feier umgestaltet?",
                 "en": "What did Arin’s family change about the celebration, what did they keep, and why did they make the change?"
               }
             },
@@ -10474,6 +10496,8 @@
                 "en": "Separate what Sophie expected to do that first month from what she actually did. Compare Christian’s first question with her final answer. What had he overlooked?"
               },
               "choicePrompt": {
+                "ko": "소피는 일을 그만둔 뒤 첫 달을 어떻게 보냈나요? 크리스티안이 끝에 가서 자기 질문을 좁다고 한 이유를 소피의 말에서 찾으세요.",
+                "de": "Wie verbrachte Sophie den ersten Monat nach ihrer Kündigung? Erkläre anhand ihrer Antwort, weshalb Christian seine eigene Frage am Ende zu eng fand.",
                 "en": "How did Sophie spend her first month after quitting? Which part of her account helps explain why Christian came to see his question as too narrow?"
               }
             },
@@ -11335,7 +11359,9 @@
                 "en": "Distinguish the reported behavior from the incentive you infer. This scene doesn’t identify other people’s motives."
               },
               "choicePrompt": {
-                "ko": "‘시간 부족’이라는 설명에 어떤 반례가 나오나요? 아린은 일을 미룰 때 어떤 보상을 얻나요?"
+                "ko": "‘시간 부족’이라는 설명에 어떤 반례가 나오나요? 아린은 일을 미룰 때 어떤 보상을 얻나요?",
+                "de": "Welche Beobachtung spricht gegen Zeitmangel als Erklärung? Welcher kurzfristige Gewinn macht das Aufschieben für Arin attraktiv?",
+                "en": "What observation challenges lack of time as the explanation? What immediate reward makes delay attractive to Arin?"
               }
             },
             "production": {
@@ -11449,6 +11475,7 @@
               },
               "choicePrompt": {
                 "ko": "두 팀 모두 피하려는 약속은 무엇이고, 상담팀이 알리려는 시각은 어떤 시각인가요? 두 시각을 구별하는 것이 왜 신뢰에 중요할 수 있나요?",
+                "de": "Welches Versprechen wollen beide Teams vermeiden, und welche Zeitangabe möchte der Kundendienst trotzdem nennen? Warum kann die Unterscheidung für das Vertrauen wichtig sein?",
                 "en": "Which promise do both teams want to avoid? What kind of time does customer support still want to give customers, and why might that distinction matter for trust?"
               }
             },
@@ -11570,6 +11597,8 @@
                 "en": "Hyeonu doesn’t call for abolishing automation. Identify the individual question an average leaves unanswered."
               },
               "choicePrompt": {
+                "ko": "현우가 받아들이는 장점과 제기한 반론을 구별하세요. 전체 평균과 개인의 처지 사이에 어떤 정보가 비어 있나요?",
+                "de": "Welchen Vorteil erkennt Hyeonu an und was wendet er ein? Welche Information fehlt zwischen Gesamtdurchschnitt und Einzelfall?",
                 "en": "What benefit does Hyeonu acknowledge, and what is his objection? What can’t the overall average tell someone about their own wait or assignment?"
               }
             },
@@ -12048,6 +12077,7 @@
               },
               "choicePrompt": {
                 "ko": "현우의 설명에는 어떤 요인이 들어 있고 무엇이 빠져 있나요? 소피의 경험담은 어디까지 근거가 되나요?",
+                "de": "Welchen Faktor erfasst Hyeonus Erklärung, welchen lässt sie aus? Wie weit trägt Sophies Erfahrungsbericht als Beleg?",
                 "en": "Which factor does Hyeonu’s explanation capture, and which one does it leave out? What does Sophie’s account establish about this group, and how broadly can it apply?"
               }
             },
@@ -12145,6 +12175,8 @@
                 "en": "Providing the sketch doesn’t establish agreement to every condition. The rules are still a draft."
               },
               "choicePrompt": {
+                "ko": "소피가 허락한 행동과 두 사람이 아직 정하지 않은 일을 가르세요. 제출자 이름만 적을 때 어떤 창작 과정이 보이지 않게 되나요?",
+                "de": "Was hat Sophie erlaubt und was ist zwischen den beiden noch offen? Welcher Teil der Arbeit wird unsichtbar, wenn nur die einreichende Person genannt wird?",
                 "en": "What did Sophie permit, and what is still undecided? Which parts of the creative process go uncredited if only the person submitting the image is named?"
               }
             },
@@ -12270,6 +12302,7 @@
               },
               "choicePrompt": {
                 "ko": "크리스티안이 원하는 서비스는 무엇이고, 어떤 정보까지 수집하는 데 의문을 제기하나요? 단순한 켜기·끄기로는 왜 부족한가요?",
+                "de": "Welchen Dienst möchte Christian nutzen und welche Datenerhebung stellt er infrage? Warum genügt ihm Ein- oder Ausschalten nicht?",
                 "en": "Which service does Christian want to keep, and what data does he question collecting? Why doesn’t an on/off switch meet that request?"
               }
             },
@@ -12822,6 +12855,8 @@
                 "en": "Distinguish the label, the claim and the unverified record. Taking a refund request isn’t the same as promising a refund."
               },
               "choicePrompt": {
+                "ko": "발송 표시의 책임에 관해 확인된 사실과 판매자의 주장을 가르세요. 소피의 요청은 사실 조사와 어떤 관계인가요?",
+                "de": "Was ist zur Versandangabe belegt und was behauptet der Verkäufer? Wie verhält sich Sophies Anliegen zur laufenden Klärung?",
                 "en": "What is known about the “ships today” message on the listing, and what does the seller claim? How does Sophie’s request relate to the investigation?"
               }
             },
@@ -12945,6 +12980,8 @@
                 "en": "Distinguish current practice in section 1, the positions and open question in section 2, and the missing evidence in the note. The merchants’ request has yet to be adopted."
               },
               "choicePrompt": {
+                "ko": "운영안에서 이미 시행하는 것과 검토 중인 것을 가르세요. 상인과 운영사는 각각 무엇을 우려하며, 부기에서 측정하지 않았다고 밝힌 영향은 무엇인가요?",
+                "de": "Was gilt laut Entwurf schon, was ist noch offen? Welche Bedenken haben Händler und Betreiber jeweils, und welche Auswirkung wurde laut Anmerkung noch nicht untersucht?",
                 "en": "What is already happening, and which disclosure rule is still under consideration? What concerns does each side raise? Which effect hasn’t been measured, according to the note?"
               }
             },
@@ -13263,6 +13300,7 @@
               },
               "choicePrompt": {
                 "ko": "투표 결과와 기사 제목에서 의견을 대표한다고 본 대상은 각각 누구인가요? 응답자 수를 정확하게 세도 무엇을 알 수 없나요?",
+                "de": "Wie verändert sich die Bezugsgruppe vom Votum zur Überschrift? Welches Problem bleibt auch bei korrekt gezählten Stimmen bestehen?",
                 "en": "Whose views does the poll represent, and whose views does the headline claim to represent? What can’t an accurate count tell us about the residents?"
               }
             },
@@ -13789,7 +13827,8 @@
               },
               "choicePrompt": {
                 "ko": "스승의 첫 발화 중 무엇이 질문이고 무엇이 권유인가요? 스승은 마지막에 무엇을 새로 깨달았고 제자는 어떤 사실을 보고했나요?",
-                "de": "Die erste Äußerung der Lehrperson enthält eine Frage und eine Einladung. Welche sind es? Was erkennt die Lehrperson am Ende, und welche Tatsache berichtet der Schüler?"
+                "de": "Die erste Äußerung der Lehrperson enthält eine Frage und eine Einladung. Welche sind es? Was erkennt die Lehrperson am Ende, und welche Tatsache berichtet der Schüler?",
+                "en": "Distinguish the question from the invitation in the teacher’s first turn. What does the teacher realize at the end, and what fact does the pupil report?"
               }
             },
             "production": {

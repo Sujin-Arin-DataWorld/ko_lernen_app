@@ -7,14 +7,14 @@
       "skill": "speaking",
       "prompt": {
         "ko": "한글 이야기를 처음 듣는 친구에게 누가 새 글자를 만들었고 왜 만들었는지 한두 문장으로 말해 주세요. 편한 언어로 말해도 돼요.",
-        "de": "Erzähl jemandem, der die Geschichte von Hangeul noch nicht kennt, wer die Schrift geschaffen hat und warum. Ein bis zwei Sätze in deiner eigenen Sprache genügen.",
+        "de": "Erzähl jemandem, der die Geschichte von Hangeul noch nicht kennt, wer die Schrift geschaffen hat und warum. Sag es in ein oder zwei Sätzen in einer Sprache deiner Wahl.",
         "en": "Tell someone who is new to Hangul who created it and why. Use one or two sentences in any language you’re comfortable speaking."
       },
       "sourceKo": "",
       "modelKo": "세종은 사람들이 하고 싶은 말을 글로 쉽게 적을 수 있도록 한글을 만들었어요.",
       "feedback": {
         "ko": "세종과 그가 사람들에게 쉽게 해 주고 싶었던 일을 모두 말했나요?",
-        "de": "Hast du König Sejong genannt und erklärt, dass die Menschen im Alltag ihre eigenen Worte leichter aufschreiben sollten?",
+        "de": "Hast du König Sejong genannt und erklärt, dass er es den Menschen erleichtern wollte, im Alltag aufzuschreiben, was sie sagen wollten?",
         "en": "Did you name King Sejong and explain that he wanted people to be able to write down their own words more easily?"
       },
       "responseMode": "recorded"
@@ -26,8 +26,8 @@
       "skill": "speaking",
       "prompt": {
         "ko": "옛 모음의 점은 하늘, 가로줄은 땅, 세로줄은 선 사람을 본떴어요. 세 글자를 손으로 가리키며 뜻을 말한 뒤, 땅을 나타내는 글자를 공중에 그려 보세요. 편한 언어로 말해도 돼요.",
-        "de": "Der Punkt steht für den Himmel, die waagerechte Linie für die Erde und die senkrechte für einen stehenden Menschen. Zeig auf die drei Formen und erkläre sie in deiner Sprache. Zeichne dann das Zeichen für die Erde in die Luft.",
-        "en": "The dot represents the sky, the horizontal line the earth, and the vertical line a standing person. Point to each symbol and explain it in your own language. Then draw the symbol for the earth in the air."
+        "de": "Der Punkt steht für den Himmel, die waagerechte Linie für die Erde und die senkrechte für einen stehenden Menschen. Zeig auf die drei Formen und erkläre ihre Bedeutung in einer Sprache deiner Wahl. Zeichne dann das Zeichen für die Erde in die Luft.",
+        "en": "The dot represents the sky, the horizontal line the earth, and the vertical line a standing person. Point to each symbol and explain it in any language you’re comfortable speaking. Then draw the symbol for the earth in the air."
       },
       "sourceKo": "ㆍ   ㅡ   ㅣ",
       "modelKo": "ㆍ는 하늘, ㅡ는 땅, ㅣ는 사람을 본떴어요. 땅처럼 가로로 긴 획은 ㅡ예요.",
@@ -47,8 +47,8 @@
       "skill": "speaking",
       "prompt": {
         "ko": "ㅁ은 몸의 어느 부분을 본떴나요? 오른쪽 세 글자에서 뒤의 글자는 앞의 글자와 어떻게 이어지나요? 두 원리를 편한 언어로 설명하세요.",
-        "de": "Welchen Körperteil bildet ㅁ ab? Erkläre dann anhand der drei Buchstaben rechts, wie aus einem der nächste entsteht. Sprich in deiner eigenen Sprache.",
-        "en": "Which part of the body does ㅁ represent? Use the three letters on the right to explain how each new letter is formed. You can speak in your own language."
+        "de": "Welchen Körperteil bildet ㅁ ab? Erkläre dann anhand der drei Buchstaben rechts, wie aus einem der nächste entsteht. Du kannst dafür eine Sprache deiner Wahl verwenden.",
+        "en": "Which part of the body does ㅁ represent? Use the three letters on the right to explain how each new letter is formed. You can speak in any language you’re comfortable speaking."
       },
       "sourceKo": "ㅁ     ㄴ → ㄷ → ㅌ",
       "modelKo": "ㅁ은 입 모양을 본떴어요. ㄴ에 획을 더하면 ㄷ이 되고, ㄷ에 한 획을 더하면 ㅌ이 돼요.",
@@ -68,8 +68,8 @@
       "skill": "speaking",
       "prompt": {
         "ko": "첫 줄의 옛 모음은 각각 무엇을 본떴나요? 둘째 줄에서 바뀐 획을 짚고, 마지막 물음표에 들어갈 모음을 손으로 써 보세요. 설명은 편한 언어로 해도 돼요.",
-        "de": "Wofür stehen die drei alten Vokalzeichen? Zeig in der zweiten Zeile auf den hinzugekommenen Strich und schreib den Vokal an die Stelle des Fragezeichens. Erkläre es in deiner Sprache.",
-        "en": "What do the three old vowel symbols represent? Point out the added stroke in the second line, then write the vowel that belongs in place of the question mark. Explain in your own language."
+        "de": "Wofür stehen die drei alten Vokalzeichen? Zeig in der zweiten Zeile auf den hinzugekommenen Strich und schreib den fehlenden Vokal mit der Hand. Du kannst es in einer Sprache deiner Wahl erklären.",
+        "en": "What do the three old vowel symbols represent? Point out the added stroke in the second line, then write the vowel that belongs in place of the question mark. Explain in any language you’re comfortable speaking."
       },
       "sourceKo": "ㆍ   ㅡ   ㅣ\nㅏ → ㅑ       ㅗ + ㅏ → ?",
       "modelKo": "ㆍ는 하늘, ㅡ는 땅, ㅣ는 사람이에요. ㅏ에 짧은 획을 하나 더하면 ㅑ가 되고, ㅗ와 ㅏ를 합치면 ㅘ가 돼요.",
@@ -164,9 +164,9 @@
       "role": "objective",
       "skill": "speaking",
       "prompt": {
-        "ko": "일곱 낱말을 차례대로 소리 내세요. 낱말 사이에 잠깐 쉬면서 각각의 끝소리를 내 보세요.",
-        "de": "Lies die sieben Wörter laut. Mach dazwischen kurz Pause, damit du jeden Endlaut für sich sprichst.",
-        "en": "Read the seven words aloud. Pause between words so you pronounce each final sound on its own."
+        "ko": "일곱 낱말을 차례대로 소리 내세요. 한 낱말을 읽을 때마다 잠깐 멈추고, 그 낱말이 어떤 소리로 끝나는지 들어 보세요.",
+        "de": "Lies die sieben Wörter laut. Mach nach jedem Wort eine kurze Pause und achte darauf, wie das Wort endet.",
+        "en": "Read the seven words aloud. Pause briefly after each word and listen to how it ends."
       },
       "sourceKo": "책 · 라면 · 옷 · 물 · 사람 · 밥 · 방",
       "modelKo": "책 · 라면 · 옷 [옫] · 물 · 사람 · 밥 · 방",
@@ -269,7 +269,7 @@
         "en": "Point to the object your partner is holding and ask what it is. Read their answer, then check that you heard the name correctly."
       },
       "sourceKo": "교실에서 짝이 물건 하나를 들고 있어요.\n짝: 연필이에요.",
-      "modelKo": "이게 뭐예요? / 아, 연필이에요?",
+      "modelKo": "그게 뭐예요? / 아, 연필이에요?",
       "feedback": {
         "ko": "처음에는 물건 이름을 묻고, 다음에는 들은 이름을 넣어 확인해요. 두 번째 질문 끝을 살짝 올려 보세요.",
         "de": "Frag zuerst nach dem Gegenstand. Nimm dann das Wort 연필 in deine Rückfrage auf. Heb die Stimme am Ende leicht an.",
@@ -351,9 +351,7 @@
       },
       "accepted": [
         "3층",
-        "3 층",
-        "삼 층",
-        "삼층"
+        "3 층"
       ],
       "audio": [
         {
@@ -458,7 +456,7 @@
       "skill": "speaking",
       "prompt": {
         "ko": "오랜만에 친구에게 전화했어요. 두 사람 역할로 어제 저녁과 지난 주말에 한 일을 서로 묻고 답하세요. 메모나 자신의 경험을 써도 돼요.",
-        "de": "Du telefonierst mit jemandem, den du länger nicht gesprochen hast. Spiel beide Rollen. Stellt euch gegenseitig Fragen zu gestern Abend und zum letzten Wochenende. Nimm die Notizen oder eigene Erlebnisse.",
+        "de": "Du telefonierst mit jemandem, den du länger nicht gesprochen hast. Spiel beide Rollen. Frag nach gestern Abend und dem letzten Wochenende. Antworte jeweils in der anderen Rolle. Nimm die Notizen oder eigene Erlebnisse.",
         "en": "You call a friend you haven’t spoken to in a while. Play both parts. Ask each other about yesterday evening and last weekend, then answer. Use the notes or your own experiences."
       },
       "sourceKo": "어제 저녁  집 · 영화\n지난 주말  공원 · 자전거",
@@ -480,14 +478,14 @@
       "prompt": {
         "ko": "한국에 오려는 친구에게 지금 계절과 오늘 날씨를 알려 주세요. 내일 날씨도 메모를 보고 예상해 보세요.",
         "de": "Jemand plant einen Besuch in Korea. Nenn die Jahreszeit und das heutige Wetter. Sag anhand der Notiz, welches Wetter du morgen erwartest.",
-        "en": "A friend is coming to Korea. Say what season it is and what the weather is like today. Use the note to predict tomorrow’s weather."
+        "en": "A friend is planning to come to Korea. Say what season it is and what the weather is like today. Use the note to predict tomorrow’s weather."
       },
       "sourceKo": "계절   겨울\n오늘   춥고 바람이 붊\n내일   눈이 올 가능성이 큼",
       "modelKo": "지금은 겨울이에요. 오늘은 춥고 바람이 불어요. 내일은 눈이 오겠어요.",
       "feedback": {
         "ko": "겨울이라는 계절, 오늘 느끼는 날씨, 내일의 예상을 구별했나요? 내일 일은 눈이 오겠어요처럼 말할 수 있어요.",
-        "de": "Nenn die Jahreszeit, beschreib das Wetter heute und mach deutlich, dass das Wetter morgen eine Vorhersage ist, etwa mit 눈이 오겠어요.",
-        "en": "Name the season and describe today’s weather. Make it clear that tomorrow’s weather is a prediction, for example with 눈이 오겠어요."
+        "de": "Nenn die Jahreszeit, beschreib das Wetter heute und mach deutlich, dass du für morgen eine Vorhersage machst, etwa mit 눈이 오겠어요.",
+        "en": "Name the season and describe today’s weather. Make it clear that you’re making a prediction about tomorrow, for example with 눈이 오겠어요."
       },
       "responseMode": "recorded"
     }
@@ -501,7 +499,7 @@
       "prompt": {
         "ko": "오늘 입을 옷을 고르고 있어요. 두 옷의 좋은 점과 아쉬운 점을 친구에게 말해 주세요. 코트 색깔의 장단점도 설명하고 어느 옷을 입을지 고르세요.",
         "de": "Du überlegst, was du heute anziehen sollst. Beschreib die Vor- und Nachteile beider Kleidungsstücke. Was spricht für und gegen die Farbe des Mantels? Sag dann, welches Kleidungsstück du wählst.",
-        "en": "You’re deciding what to wear today. Tell a friend the advantages and drawbacks of each garment. Include what you like and dislike about the coat’s color, then choose one to wear."
+        "en": "You’re deciding what to wear today. Tell a friend what you like about each piece and what could be a problem. Say what’s good about the coat’s color and what makes it less practical. Then choose what to wear."
       },
       "sourceKo": "흰 코트   따뜻해요 / 흰색이 예뻐요 / 조금만 더러워져도 보여요.\n파란 점퍼   가벼워요 / 얇아요.",
       "modelKo": "흰 코트는 따뜻해요. 흰색이 예쁘지만 조금만 더러워져도 보여요. 파란 점퍼는 가볍지만 얇아요. 오늘은 추워서 코트를 입을래요.",
@@ -521,7 +519,7 @@
       "skill": "speaking",
       "prompt": {
         "ko": "어제 공원에 오지 않은 이유를 친구가 물어요. 못 한 일과 이유를 음성 메시지로 답하세요.",
-        "de": "Eine Freundin fragt, warum du gestern nicht im Park warst. Sag ihr in einer Sprachnachricht, was du nicht machen konntest und warum.",
+        "de": "Jemand aus deinem Freundeskreis fragt, warum du gestern nicht im Park warst. Antworte mit einer Sprachnachricht und sag, was du nicht machen konntest und warum.",
         "en": "A friend asks why you didn’t come to the park yesterday. Leave a voice message explaining what you couldn’t do and why."
       },
       "sourceKo": "어제 약속   공원에서 친구 만나기\n어제 몸 상태   다리가 아팠어요.",
@@ -569,7 +567,7 @@
       "prompt": {
         "ko": "학교 행사에서 지난 학기 선생님을 만났어요. 학생과 선생님 역할을 번갈아 안부를 주고받으세요. 학생은 합니다체로 인사하고 선생님의 질문에도 답하세요.",
         "de": "Bei einer Schulveranstaltung triffst du deine Lehrkraft vom letzten Semester wieder. Spiel beide Rollen. Begrüße die Lehrkraft als Schüler oder Schülerin im formellen Stil und beantworte auch ihre Gegenfrage.",
-        "en": "At a school event you meet your teacher from last semester. Play both roles. As the student, greet the teacher in the formal style, ask how they’ve been, and answer their question in return."
+        "en": "At a school event you meet your teacher from last semester. Play both roles. As the student, greet the teacher using 합니다체, the formal polite speech style, ask how they’ve been, and answer their question in return."
       },
       "sourceKo": "지난 학기 한국어 수업 · 오늘 학교 행사에서 선생님과 다시 만남",
       "modelKo": "선생님, 오랜만입니다. 잘 지내셨습니까? / 네, 잘 지냈어요. 소피 씨는요? / 저도 잘 지냈습니다. 감사합니다.",
@@ -590,7 +588,7 @@
       "prompt": {
         "ko": "방문객이 되어 도서관에서 시장까지 가는 길과 시간을 물으세요. 이번에는 길을 아는 사람이 되어 빠른 방법과 걸리는 시간을 알려 주세요.",
         "de": "Frag als Ortsfremder nach dem Weg von der Bibliothek zum Markt und nach der Dauer. Antworte dann als jemand, der sich auskennt. Nenn die schnellere Verbindung und die Fahrzeit.",
-        "en": "As a visitor, ask how to get from the library to the market and how long it takes. Then give directions as a local. Name the faster way and say how long it takes."
+        "en": "As a visitor, ask how to get from the library to the market and how long it takes. Then play the person who knows the way. Name the faster way and say how long it takes."
       },
       "sourceKo": "도서관 앞 → 시장\n버스 10분    걸어서 25분",
       "modelKo": "도서관에서 시장까지 어떻게 가요? 얼마나 걸려요? / 도서관 앞에서 버스를 타세요. 시장까지 버스로 십 분쯤 걸려요.",
@@ -609,7 +607,7 @@
       "role": "objective",
       "skill": "speaking",
       "prompt": {
-        "ko": "친구가 방금 먹어 본 비빔밥 맛이 어떠냐고 물어요. 메모를 보고 어떤 맛인지, 마음에 드는지 대답하세요.",
+        "ko": "비빔밥을 한술 먹었더니 친구가 “맛이 어때요?” 하고 물어요. 메모를 보고 어떤 맛인지, 마음에 드는지 대답하세요.",
         "de": "Du hast gerade dein Bibimbap probiert. Jemand fragt, wie es schmeckt. Beschreib mithilfe der Notiz den Geschmack und sag, wie es dir gefällt.",
         "en": "You’ve just tasted your bibimbap. A friend asks how it is. Use the note to describe the flavor and say whether you like it."
       },
@@ -663,7 +661,7 @@
       "feedback": {
         "ko": "하루 있었던 일인지 평소 습관인지 알 수 있나요? 평일에는, 먹은 후에처럼 반복하는 때와 순서를 밝혀 주세요.",
         "de": "Wird klar, dass es um deine Gewohnheiten geht? 평일에는 zeigt die Regelmäßigkeit, 먹은 후에 die Reihenfolge.",
-        "en": "Is it clear this is a routine? 평일에는 signals the recurring occasion and 먹은 후에 shows the order."
+        "en": "Is it clear this is a routine? 평일에는 tells us this happens on weekdays. 먹은 후에 tells us what happens after you eat."
       },
       "responseMode": "recorded"
     }
