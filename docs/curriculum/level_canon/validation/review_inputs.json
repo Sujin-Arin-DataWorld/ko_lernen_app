@@ -1,0 +1,15 @@
+{
+  "revision": "8b8280fc43c9633e3103dbba137ebc61d2e406ab",
+  "sha256_lf": {
+    "assets/data/course_practice_units.json": "5b53222c1991e402d3c9de43452c5f6df0aa208a94646db4d0f420c732f8911a",
+    "assets/data/course_levels.json": "2a2e501c65c5220143f3165508054881c1b57e61b2fdfc6744f94b6365ad013f",
+    "assets/data/course_practice_words.json": "c718cd250afcc5dca52be580cd68494f98864141adb25b37611e19611c8c07da",
+    "lib/widgets/course_study_exercise.dart": "d5ab6858f9e1624ca70b6ea973de6cf71d6fb5ef110c3bd8ebf920cee48e49aa",
+    "lib/models/course_study_catalog.dart": "94ff1efabee79a47bf0ac5e4933eaee453d39fa9907f5077dfee75f501d8cf06",
+    "lib/screens/course_study_screen.dart": "457a0b0e20b1ba0b7d1487f56af1d2eba1fd471aedffbc0d338f7fc42f19ce9e",
+    "lib/services/course_study_progress.dart": "471be80795dc9d2da9005083b87259ed93434ae7f38acc2321505db448976673",
+    "lib/screens/cloze_game_screen.dart": "8376254b1fb651a945ccf4c84e2665d36d031b6169ee017383d4a86a07541d59",
+    "lib/l10n/app_en.arb": "99e84afb3d0a32acbc046eb139b59edb2033d15462d012f63369fe1856f5ef9a",
+    "lib/l10n/app_de.arb": "ae9194e8b173a13e65fa0ba8aa7f4a329aae6f44ca1c614391f8a24248a78419"
+  }
+}
