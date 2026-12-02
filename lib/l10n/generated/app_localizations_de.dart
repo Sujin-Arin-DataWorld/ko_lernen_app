@@ -5218,7 +5218,7 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get profileLearningStartPointConfirmBody =>
-      'Dabei werden dein bisheriger Lernpfad-Fortschritt, abgeschlossene Einheiten, Übungsnachweise und Szenen-Checks zurückgesetzt. Gespeicherte Vokabeln und Kontodaten bleiben erhalten.';
+      'Deine nächste Lektion richtet sich nach der gewählten Stufe. Deine abgeschlossenen Lektionen, Übungsergebnisse und gespeicherten Vokabeln bleiben erhalten.';
 
   @override
   String get profileLearningStartPointConfirmCancel => 'Abbrechen';
@@ -10000,7 +10000,7 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get settingsCourseStartDescription =>
-      'Legt fest, wo dein fortlaufender Lernpfad beginnt. Eine neue Wahl ersetzt den aktuellen Lernpfad; frühere Einheiten gelten dadurch weder als beherrscht noch erhältst du XP oder Belohnungen.';
+      'Wähle die Stufe, auf der du weiterlernen möchtest. Deine abgeschlossenen Lektionen und Übungsergebnisse bleiben gespeichert.';
 
   @override
   String get settingsBrowseLevelTitle => 'Stufe zum Stöbern';
@@ -10039,7 +10039,7 @@ class AppL10nDe extends AppL10n {
 
   @override
   String settingsCourseStartConfirmDescription(String level) {
-    return 'Dein fortlaufender Lernpfad startet bei $level neu und ersetzt den bisherigen Lernpfad-Fortschritt. Andere Übungsdaten, XP, Belohnungen und Sammlungen bleiben erhalten; frühere Einheiten gelten nicht als abgeschlossen.';
+    return 'Möchtest du auf Stufe $level weiterlernen? Deine abgeschlossenen Lektionen, Übungsergebnisse und Belohnungen bleiben erhalten.';
   }
 
   @override

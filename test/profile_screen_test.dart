@@ -8,6 +8,11 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:ko_lernen_app/data/learner_motivation.dart';
 import 'package:ko_lernen_app/l10n/generated/app_localizations.dart';
 import 'package:ko_lernen_app/models/gye.dart';
+import 'package:ko_lernen_app/models/course_study_catalog.dart';
+import 'package:ko_lernen_app/models/course_practice_context.dart';
+import 'package:ko_lernen_app/services/course_study_progress.dart';
+import 'package:ko_lernen_app/services/course_progress_service.dart';
+import 'package:ko_lernen_app/services/curriculum_catalog.dart';
 import 'package:ko_lernen_app/models/scenario.dart';
 import 'package:ko_lernen_app/screens/consent_screen.dart';
 import 'package:ko_lernen_app/screens/profile_screen.dart';
@@ -186,49 +191,44 @@ void main() {
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.resetPhysicalSize);
       addTearDown(tester.view.resetDevicePixelRatio);
-      const existingSnapshot =
-          '{"version":2,"placementLevel":"a1",'
-          '"currentCourseUnitId":"a1_02_self_intro_identity",'
-          '"completedUnitIds":["a1_01_greetings_hangul"],'
-          '"bypassedPrerequisiteUnitIds":[],"evidence":[],'
-          '"scenarioCheckpoints":[]}';
-      await Storage.setCourseMasteryStateAtomically(
-        canonicalSnapshotJson: existingSnapshot,
-        placementLevelCode: 'a1',
-        browseLevelCode: 'b1',
-        currentCourseUnitId: 'a1_02_self_intro_identity',
-        mirrorLegacyUserLevel: true,
+      final progress = CourseProgressService.shared;
+      progress.resetForTesting();
+      final (catalog, workbook) = (await tester.runAsync(
+        () => (CurriculumCatalog.load(), CourseStudyCatalog.load()).wait,
+      ))!;
+      await progress.initializeForPlacement('a1');
+      final first = catalog.courseUnitFor('a1_01_greetings_hangul')!;
+      final link = catalog
+          .linksForCourseUnit(first.id)
+          .singleWhere(
+            (link) =>
+                link.contentId == 'airport_arrival' &&
+                link.exactlyAssesses(first),
+          );
+      final context = CoursePracticeContext.fromLink(link);
+      for (final concept in first.requiredConceptIds) {
+        await progress.recordContentAttempt(
+          link.contentKind,
+          link.contentId,
+          true,
+          conceptId: concept,
+          courseContext: context,
+        );
+      }
+      await progress.recordScenarioCheckpoint(
+        link.contentId,
+        .70,
+        courseContext: context,
       );
-      bool? requestedBrowseSync;
-
-      await tester.pumpWidget(
-        _wrap(
-          ProfileScreen(
-            initializePlacement: (levelCode, {required syncBrowseLevel}) async {
-              requestedBrowseSync = syncBrowseLevel;
-              await Storage.setCourseMasteryStateAtomically(
-                canonicalSnapshotJson:
-                    '{"version":2,"placementLevel":"$levelCode",'
-                    '"currentCourseUnitId":"a2_01_polite_daily",'
-                    '"completedUnitIds":[],'
-                    '"bypassedPrerequisiteUnitIds":[],'
-                    '"evidence":[],"scenarioCheckpoints":[]}',
-                placementLevelCode: levelCode,
-                browseLevelCode: syncBrowseLevel ? levelCode : null,
-                currentCourseUnitId: 'a2_01_polite_daily',
-                mirrorLegacyUserLevel: true,
-              );
-            },
-            enableCoach: false,
-          ),
-        ),
-      );
+      await Storage.setBrowseLevelCode('b1');
+      final before = (await progress.readForDisplay())!;
+      expect(before.completedUnitIds, contains('a1_01_greetings_hangul'));
+      await tester.pumpWidget(_wrap(const ProfileScreen(enableCoach: false)));
       await tester.pump();
 
       await _chooseProfileLevel(tester, 'A2 · Grundkenntnisse');
       await tester.pump();
 
-      expect(requestedBrowseSync, isFalse);
       expect(Storage.userLevelCode, 'a2');
       expect(Storage.dedicatedCoursePlacementLevelCode, 'a2');
       expect(Storage.browseLevelCode, 'b1');
@@ -241,11 +241,19 @@ void main() {
         Storage.courseMasterySnapshotRawJson,
         contains('"currentCourseUnitId":"${Storage.courseUnitId}"'),
       );
-      expect(Storage.courseMasterySnapshotRawJson, isNot(existingSnapshot));
+      final after = (await progress.readForDisplay())!;
+      expect(after.completedUnitIds, before.completedUnitIds);
       expect(
-        Storage.courseMasterySnapshotRawJson,
-        contains('"completedUnitIds":[]'),
+        after.evidence.map((e) => e.toJson()),
+        before.evidence.map((e) => e.toJson()),
       );
+      expect(
+        after.scenarioCheckpoints.map((e) => e.toJson()),
+        before.scenarioCheckpoints.map((e) => e.toJson()),
+      );
+      final state = await CourseStudyProgressStore().load(workbook);
+      expect(state.currentUnitId, 'L03.U01');
+      expect(state.gameUnitIds, isEmpty);
 
       await tester.pumpWidget(const SizedBox.shrink());
       await tester.pump();

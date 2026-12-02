@@ -21,6 +21,7 @@ import '../widgets/app_loading.dart';
 import '../widgets/course_activity_detail.dart';
 import '../widgets/course_activity_unavailable.dart';
 import '../widgets/sori/badge.dart';
+import '../widgets/sori/button.dart';
 import '../widgets/sori/card.dart';
 import '../widgets/sori/empty_state.dart';
 import '../widgets/sori/persona_card_motion.dart';
@@ -255,8 +256,6 @@ class _ScenariosListScreenState extends State<ScenariosListScreen>
                       .firstWhere((item) => item.role == 'recall')
                       .prompt
                       .pick(lang),
-                  maxLines: 2,
-                  overflow: TextOverflow.ellipsis,
                 ),
                 onTap: () => Navigator.pushNamed(
                   context,
@@ -278,10 +277,10 @@ class _ScenariosListScreenState extends State<ScenariosListScreen>
                 ),
               const SizedBox(height: Spacing.lg),
             ],
-          TextButton(
-            onPressed: () => Navigator.of(context)
+          SoriButton.ghost(
+            label: t.courseActivityFree,
+            onTap: () => Navigator.of(context)
                 .pushNamed('/scenarios', arguments: CourseActivityMode.free),
-            child: Text(t.courseActivityFree),
           ),
         ],
       );

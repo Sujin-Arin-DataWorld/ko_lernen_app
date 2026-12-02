@@ -923,20 +923,18 @@ class _TodayContent extends StatelessWidget {
                       spacing: Spacing.sm,
                       children: [
                         if (snapshot.today.resumePackId case final id?)
-                          TextButton(
+                          SoriButton.ghost(
                             key: const ValueKey('today-resume-existing-pack'),
-                            onPressed: () => open('/vocab/pack', id),
-                            child: Text(
-                              '${t.contentLearningResume} · ${VocabPackService.displayLabel(id, lang: Localizations.localeOf(context).languageCode)}',
-                            ),
+                            size: SoriButtonSize.sm,
+                            label: '${t.contentLearningResume} · ${VocabPackService.displayLabel(id, lang: Localizations.localeOf(context).languageCode)}',
+                            onTap: () => open('/vocab/pack', id),
                           ),
                         if (snapshot.today.dueCount > 0)
-                          TextButton(
+                          SoriButton.ghost(
                             key: const ValueKey('today-saved-review'),
-                            onPressed: () => open('/review'),
-                            child: Text(
-                              t.homeReviewDue(snapshot.today.dueCount),
-                            ),
+                            size: SoriButtonSize.sm,
+                            label: t.homeReviewDue(snapshot.today.dueCount),
+                            onTap: () => open('/review'),
                           ),
                       ],
                     ),
