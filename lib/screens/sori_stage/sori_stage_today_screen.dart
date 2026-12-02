@@ -29,6 +29,7 @@ import '../../services/sori_stage_reward_receipt_service.dart';
 import '../../services/storage_service.dart';
 import '../../services/today_learning_snapshot.dart';
 import '../../services/today_learning_navigation.dart';
+import '../../services/vocab_pack_service.dart';
 import '../../widgets/app_loading.dart';
 import '../../widgets/sori/activity_illustration.dart';
 import '../../widgets/sori/button.dart';
@@ -809,8 +810,8 @@ class _TodayContent extends StatelessWidget {
             tight ? 190.0 : 220.0,
             440.0,
           );
-          Future<void> open(String route) async {
-            await Navigator.pushNamed(context, route);
+          Future<void> open(String route, [Object? arguments]) async {
+            await Navigator.pushNamed(context, route, arguments: arguments);
             if (context.mounted) onRefresh();
           }
 
@@ -866,6 +867,12 @@ class _TodayContent extends StatelessWidget {
                     ),
                   ),
                 if (!snapshot.today.isUnavailable &&
+                    snapshot.today.scenarioUnit != null)
+                  _TodayCourseScenario(
+                    today: snapshot.today,
+                    onReturn: onRefresh,
+                  ),
+                if (!snapshot.today.isUnavailable &&
                     (beginner || readyForA11)) ...[
                   const SizedBox(height: 8),
                   HangulStartTodayLinks(
@@ -909,11 +916,74 @@ class _TodayContent extends StatelessWidget {
                       ),
                     ],
                   ),
+                  if (snapshot.today.pick is WorkbookPick &&
+                      (snapshot.today.resumePackId != null ||
+                          snapshot.today.dueCount > 0))
+                    Wrap(
+                      spacing: Spacing.sm,
+                      children: [
+                        if (snapshot.today.resumePackId case final id?)
+                          TextButton(
+                            key: const ValueKey('today-resume-existing-pack'),
+                            onPressed: () => open('/vocab/pack', id),
+                            child: Text(
+                              '${t.contentLearningResume} · ${VocabPackService.displayLabel(id, lang: Localizations.localeOf(context).languageCode)}',
+                            ),
+                          ),
+                        if (snapshot.today.dueCount > 0)
+                          TextButton(
+                            key: const ValueKey('today-saved-review'),
+                            onPressed: () => open('/review'),
+                            child: Text(
+                              t.homeReviewDue(snapshot.today.dueCount),
+                            ),
+                          ),
+                      ],
+                    ),
                 ],
               ],
             ),
           );
         },
+      ),
+    );
+  }
+}
+
+class _TodayCourseScenario extends StatelessWidget {
+  const _TodayCourseScenario({required this.today, required this.onReturn});
+  final TodayLearningSnapshot today;
+  final VoidCallback onReturn;
+
+  @override
+  Widget build(BuildContext context) {
+    final unit = today.scenarioUnit!;
+    final t = AppL10n.of(context);
+    final lang = Localizations.localeOf(context).languageCode;
+    return Padding(
+      padding: const EdgeInsets.only(top: Spacing.sm),
+      child: SoriCard(
+        key: const ValueKey('today-course-scenario'),
+        cMaterial: true,
+        raised: true,
+        onTap: () async {
+          await TodayLearningNavigation.open(
+            today.scenarioDestination,
+            openRoute: (route, args) async {
+              await Navigator.pushNamed(context, route, arguments: args);
+            },
+          );
+          if (context.mounted) {
+            onReturn();
+          }
+        },
+        child: ListTile(
+          contentPadding: EdgeInsets.zero,
+          leading: const Icon(Icons.forum_outlined),
+          title: Text(t.courseScenarioToday),
+          subtitle: Text('${unit.id} · ${unit.title.pick(lang)}'),
+          trailing: const Icon(Icons.chevron_right),
+        ),
       ),
     );
   }
@@ -1334,6 +1404,11 @@ class _TodayDetailsContent extends StatelessWidget {
                   // dashboard. In particular, neither reward collection nor
                   // unrelated activity CTAs may accompany its safe retry path.
                   if (!todayUnavailable) ...[
+                    if (snapshot.today.scenarioUnit != null)
+                      _TodayCourseScenario(
+                        today: snapshot.today,
+                        onReturn: onRefresh,
+                      ),
                     if (snapshot.pendingBojagiCount > 0) ...[
                       const SizedBox(height: Spacing.md),
                       stagger(
@@ -1423,11 +1498,16 @@ class _TodayMissionStage extends StatelessWidget {
     final entry = activityForRoute(destination?.route);
     // 3중 반복("Heutige Mission starten" ×2 + brand eyebrow) 해체 —
     // 제목은 오늘 활동의 로컬라이즈드 타이틀이 말한다.
-    final String title = destination == null
-        ? t.soriStageTodayEmpty
-        : (entry == null
-              ? t.soriStageMissionAction
-              : localCopy(context, entry.title));
+    final title = switch (snapshot.today.pick) {
+      WorkbookPick(:final title) => title.pick(
+        Localizations.localeOf(context).languageCode,
+      ),
+      _ when destination == null => t.soriStageTodayEmpty,
+      _ =>
+        entry == null
+            ? t.soriStageMissionAction
+            : localCopy(context, entry.title),
+    };
     final compact = MediaQuery.sizeOf(context).height < 750;
     // The standalone fallback has no shared learning-focus card to size its
     // artwork. Keep it legible on tablets instead of retaining a phone thumbnail.

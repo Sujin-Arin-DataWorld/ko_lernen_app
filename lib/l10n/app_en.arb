@@ -6088,6 +6088,12 @@
     }
   },
   "courseStudyTitle": "Korean learning path",
+  "courseScenarioToday": "Today’s scenario",
+  "courseActivityFree": "Free practice",
+  "courseActivityEmpty": "This activity needs more material from the lessons you’ve studied.",
+  "courseObjectivePractice": "Practise the learning goal",
+  "courseCoreWords": "Core vocabulary",
+  "courseAdditionalWords": "Additional vocabulary",
   "courseStudyBrowse": "Explore all levels",
   "courseStudyFreeNote": "Try any unit here. We’ll save your place on the learning path.",
   "courseStudyGames": "Practise what you’ve learned",

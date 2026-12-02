@@ -6269,6 +6269,12 @@
     "placeholders": { "done": { "type": "int" }, "total": { "type": "int" } }
   },
   "courseStudyTitle": "Lernpfad Koreanisch",
+  "courseScenarioToday": "Szene des Tages",
+  "courseActivityFree": "Frei üben",
+  "courseActivityEmpty": "Für diese Aktivität brauchst du mehr Material aus deinen Einheiten.",
+  "courseObjectivePractice": "Übungen zum Lernziel",
+  "courseCoreWords": "Grundwortschatz",
+  "courseAdditionalWords": "Erweiterter Wortschatz",
   "courseStudyBrowse": "Alle Stufen erkunden",
   "courseStudyFreeNote": "Hier kannst du jede Einheit ausprobieren. Wir speichern, wo du im Lernpfad aufgehört hast.",
   "courseStudyGames": "Mit Gelerntem üben",

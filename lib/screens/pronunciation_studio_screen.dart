@@ -1,5 +1,6 @@
 import '../data/canonical_companion_art.dart';
 import '../services/learning_journey.dart';
+
 import 'dart:async';
 import 'dart:math' as math;
 import 'dart:typed_data';
@@ -45,6 +46,7 @@ class PronunciationStudioScreen extends StatefulWidget {
     this.phraseLoader,
     this.phrases,
     this.initialPhraseId,
+    this.courseUnit,
     this.playback,
     this.cloudAssessmentEnabled = freePronunciationAssessmentEnabled,
   });
@@ -59,6 +61,7 @@ class PronunciationStudioScreen extends StatefulWidget {
 
   /// Notebook studio subset.
   final List<PronunciationPhrase>? phrases;
+  final ({String title, List<PronunciationLine> lines})? courseUnit;
 
   /// Selects a known phrase for deterministic widget captures.
   final String? initialPhraseId;
@@ -82,7 +85,7 @@ class _PronunciationStudioScreenState extends State<PronunciationStudioScreen>
   Completer<void>? _audioDone;
   Timer? _stopTimer;
   final BytesBuilder _audio = BytesBuilder(copy: false);
-  List<PronunciationPhrase> _phrases = const <PronunciationPhrase>[];
+  List<PronunciationLine> _phrases = const [];
   List<PronunciationPhrase> _allPhrases = const <PronunciationPhrase>[];
   late LearnerLevel _selectedLevel;
   int _phraseIndex = 0;
@@ -114,7 +117,7 @@ class _PronunciationStudioScreenState extends State<PronunciationStudioScreen>
   Future<void>? _recorderTransition;
   Future<void> _ownerCleanup = Future<void>.value();
 
-  PronunciationPhrase? get _currentPhrase {
+  PronunciationLine? get _currentPhrase {
     if (_phrases.isEmpty) {
       return null;
     }
@@ -310,6 +313,15 @@ class _PronunciationStudioScreenState extends State<PronunciationStudioScreen>
   }
 
   Future<void> _loadPhrases() async {
+    if (widget.courseUnit case final unit?) {
+      setState(() {
+        _phrases = unit.lines;
+        _phraseIndex = 0;
+        _loading = false;
+        _loadFailed = false;
+      });
+      return;
+    }
     final usesBundledAsset =
         widget.phraseLoader == null && widget.phrases == null;
     setState(() {
@@ -626,6 +638,11 @@ class _PronunciationStudioScreenState extends State<PronunciationStudioScreen>
   bool get _captureBusy =>
       _preparingRecording || _recording || _finishingRecording || _pausingAudio;
 
+  bool get _confirmExit =>
+      _captureBusy ||
+      _assessing ||
+      (widget.courseUnit != null && _capturedAttempt != null);
+
   bool get _phraseChangeBlocked =>
       _pausingAudio ||
       _recording ||
@@ -703,7 +720,7 @@ class _PronunciationStudioScreenState extends State<PronunciationStudioScreen>
       if (stopping) {
         await SoriSpeech.stop();
       } else {
-        unawaited(SoriSpeech.speak(phrase.ko));
+        unawaited(SoriSpeech.speak(phrase.ko, voice: phrase.voice));
       }
     } catch (_) {
       if (mounted && generation == _playbackGeneration) {
@@ -910,7 +927,7 @@ class _PronunciationStudioScreenState extends State<PronunciationStudioScreen>
             bottomNavigationBar: SoriLearningStageNavigation(
               expandedArtwork: true,
               learningStyle: SoriLearningNavStyle.pronunciation,
-              escape: SoriHomeEscape(confirmWhen: _captureBusy || _assessing),
+              escape: SoriHomeEscape(confirmWhen: _confirmExit),
             ),
             leadingVisual: const Icon(
               Icons.chevron_left,
@@ -926,7 +943,7 @@ class _PronunciationStudioScreenState extends State<PronunciationStudioScreen>
               leading: leading,
               home: actions.first,
             ),
-            homeEscape: SoriHomeEscape(confirmWhen: _captureBusy || _assessing),
+            homeEscape: SoriHomeEscape(confirmWhen: _confirmExit),
             child: Builder(
               builder: (context) {
                 if (_loading) {
@@ -946,23 +963,24 @@ class _PronunciationStudioScreenState extends State<PronunciationStudioScreen>
                 if (phrase == null) {
                   return Column(
                     children: [
-                      DropdownButton<LearnerLevel>(
-                        key: const ValueKey('pronunciation-level'),
-                        value: _selectedLevel,
-                        items: LearnerLevel.values
-                            .map(
-                              (level) => DropdownMenuItem(
-                                value: level,
-                                child: Text(level.display),
-                              ),
-                            )
-                            .toList(),
-                        onChanged: (level) {
-                          if (level != null) {
-                            unawaited(_selectLevel(level));
-                          }
-                        },
-                      ),
+                      if (widget.courseUnit == null)
+                        DropdownButton<LearnerLevel>(
+                          key: const ValueKey('pronunciation-level'),
+                          value: _selectedLevel,
+                          items: LearnerLevel.values
+                              .map(
+                                (level) => DropdownMenuItem(
+                                  value: level,
+                                  child: Text(level.display),
+                                ),
+                              )
+                              .toList(),
+                          onChanged: (level) {
+                            if (level != null) {
+                              unawaited(_selectLevel(level));
+                            }
+                          },
+                        ),
                       Expanded(
                         child: SoriEmptyState(
                           asset: CanonicalCompanionArt.magpieGuide,
@@ -1005,7 +1023,7 @@ class _PronunciationStudioScreenState extends State<PronunciationStudioScreen>
                         !tight &&
                         window.width >= _referenceWidth &&
                         window.height >= 900;
-                    final level = Row(
+                    final levelSelector = Row(
                       children: [
                         Container(
                           padding: const EdgeInsets.symmetric(horizontal: 8),
@@ -1103,6 +1121,12 @@ class _PronunciationStudioScreenState extends State<PronunciationStudioScreen>
                           ),
                       ],
                     );
+                    final level = widget.courseUnit != null
+                        ? Text(
+                            widget.courseUnit!.title,
+                            style: type.h3.copyWith(fontSize: 18, height: 1.2),
+                          )
+                        : levelSelector;
                     final audio = _PronunciationAudioPanel(
                       key: const ValueKey('pronunciation-audio-panel'),
                       compare: hasRecording,
@@ -1250,20 +1274,22 @@ class _PronunciationStudioScreenState extends State<PronunciationStudioScreen>
                           body.maxHeight;
 
                       return [
-                        Padding(
-                          padding: const EdgeInsets.only(left: 6),
-                          child: Text(
-                            phrase.localizedFocus(
-                                  Localizations.localeOf(context).languageCode,
-                                ) ??
-                                _localizedFocus(t, phrase.focus),
-                            style: type.body.copyWith(
-                              fontFamily: bodyFont,
-                              fontSize: 18,
-                              height: 1.2,
+                        if (phrase.focus.isNotEmpty)
+                          Padding(
+                            padding: const EdgeInsets.only(left: 6),
+                            child: Text(
+                              phrase.localizedFocus(
+                                    Localizations.localeOf(context)
+                                        .languageCode,
+                                  ) ??
+                                  _localizedFocus(t, phrase.focus),
+                              style: type.body.copyWith(
+                                fontFamily: bodyFont,
+                                fontSize: 18,
+                                height: 1.2,
+                              ),
                             ),
                           ),
-                        ),
                         SizedBox(
                           height: reference ? 17 : (compactReview ? 8 : 12),
                         ),
@@ -1274,15 +1300,16 @@ class _PronunciationStudioScreenState extends State<PronunciationStudioScreen>
                             phraseBudget,
                             measure,
                           ),
-                          ..._phrasePages(
-                            translation,
-                            translationStyle,
-                            phraseBudget,
-                            measure,
-                            firstKey: const ValueKey(
-                              'pronunciation-translation',
+                          if (translation.isNotEmpty)
+                            ..._phrasePages(
+                              translation,
+                              translationStyle,
+                              phraseBudget,
+                              measure,
+                              firstKey: const ValueKey(
+                                'pronunciation-translation',
+                              ),
                             ),
-                          ),
                         ] else
                           Container(
                             padding: EdgeInsets.fromLTRB(
@@ -1380,34 +1407,36 @@ class _PronunciationStudioScreenState extends State<PronunciationStudioScreen>
                                     ),
                                   ],
                                 ),
-                                SizedBox(height: compactReview ? 10 : 19),
-                                Container(
-                                  margin: const EdgeInsets.only(left: 14),
-                                  padding: const EdgeInsets.symmetric(
-                                    horizontal: 5,
-                                    vertical: 2,
-                                  ),
-                                  decoration: BoxDecoration(
-                                    color: const Color(0xffe4d4bc),
-                                    borderRadius: BorderRadius.circular(
-                                      SoriRadius.micro,
+                                if (translation.isNotEmpty) ...[
+                                  SizedBox(height: compactReview ? 10 : 19),
+                                  Container(
+                                    margin: const EdgeInsets.only(left: 14),
+                                    padding: const EdgeInsets.symmetric(
+                                      horizontal: 5,
+                                      vertical: 2,
+                                    ),
+                                    decoration: BoxDecoration(
+                                      color: const Color(0xffe4d4bc),
+                                      borderRadius: BorderRadius.circular(
+                                        SoriRadius.micro,
+                                      ),
+                                    ),
+                                    child: Text(
+                                      Localizations.localeOf(context)
+                                          .languageCode
+                                          .toUpperCase(),
+                                      style: type.bodySmall.copyWith(
+                                        fontSize: 13,
+                                        height: 1.1,
+                                      ),
                                     ),
                                   ),
-                                  child: Text(
-                                    Localizations.localeOf(
-                                      context,
-                                    ).languageCode.toUpperCase(),
-                                    style: type.bodySmall.copyWith(
-                                      fontSize: 13,
-                                      height: 1.1,
-                                    ),
+                                  const SizedBox(height: 4),
+                                  _PronunciationTranslation(
+                                    phrase: phrase,
+                                    style: translationStyle,
                                   ),
-                                ),
-                                const SizedBox(height: 4),
-                                _PronunciationTranslation(
-                                  phrase: phrase,
-                                  style: translationStyle,
-                                ),
+                                ],
                               ],
                             ),
                           ),
@@ -1725,7 +1754,7 @@ class _PronunciationHeader extends StatelessWidget
 class _PronunciationTranslation extends StatelessWidget {
   const _PronunciationTranslation({required this.phrase, required this.style});
 
-  final PronunciationPhrase phrase;
+  final PronunciationLine phrase;
   final TextStyle style;
 
   @override
@@ -1920,9 +1949,8 @@ class _PronunciationAudioPanel extends StatelessWidget {
                   size: SoriButtonSize.md,
                   trailingIcon: Icons.keyboard_arrow_down,
                   accent: const Color(0xffffe3a3),
-                  textStyle: SoriTextTheme.of(
-                    context,
-                  ).body.copyWith(fontFamily: font, fontSize: 17),
+                  textStyle: SoriTextTheme.of(context).body
+                      .copyWith(fontFamily: font, fontSize: 17),
                   onTap: disabled ? null : open,
                   surfaceBuilder: (_, child) => DecoratedBox(
                     decoration: BoxDecoration(

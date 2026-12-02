@@ -1,26 +1,21 @@
 import 'scenario.dart' show LearnerLevel;
 
-/// A reviewed Korean sentence offered by the pronunciation studio.
-///
-/// The source identity and CEFR level come from
-/// `assets/data/pronunciation_phrases.json`. Keeping the level as
-/// [LearnerLevel] prevents a malformed string from silently becoming an A1
-/// exercise in the assessment flow.
-class PronunciationPhrase {
-  const PronunciationPhrase({
+/// A recording target, with glosses and pronunciation notes when available.
+class PronunciationLine {
+  const PronunciationLine({
     required this.id,
-    required this.level,
     required this.ko,
-    required this.de,
-    required this.en,
-    required this.focus,
+    this.de = '',
+    this.en = '',
+    this.focus = '',
+    this.voice = 'auto',
     this.deDisplay,
     this.focusDe,
     this.focusEn,
   });
 
   final String id;
-  final LearnerLevel level;
+  final String voice;
   final String ko;
   final String de;
 
@@ -36,6 +31,23 @@ class PronunciationPhrase {
     'en' => focusEn,
     _ => null,
   };
+}
+
+/// A reviewed, CEFR-graded sentence in the free pronunciation studio.
+class PronunciationPhrase extends PronunciationLine {
+  const PronunciationPhrase({
+    required super.id,
+    required this.level,
+    required super.ko,
+    required super.de,
+    required super.en,
+    required super.focus,
+    super.deDisplay,
+    super.focusDe,
+    super.focusEn,
+  });
+
+  final LearnerLevel level;
 
   factory PronunciationPhrase.fromJson(Map<String, dynamic> json) {
     final levelCode = _requiredString(json, 'level');
@@ -45,9 +57,8 @@ class PronunciationPhrase {
     }
 
     final id = _requiredString(json, 'id');
-    final idMatch = RegExp(
-      r'^pronunciation_(a1|a2|b1|b2|c1|c2)_\d+$',
-    ).firstMatch(id);
+    final idMatch = RegExp(r'^pronunciation_(a1|a2|b1|b2|c1|c2)_\d+$')
+        .firstMatch(id);
     if (idMatch == null) {
       throw FormatException('Invalid pronunciation phrase id: $id');
     }

@@ -4,6 +4,7 @@ import '../models/learner_level.dart';
 import '../models/vocab.dart';
 import 'bookshelf_service.dart';
 import 'custom_pack_service.dart';
+import 'course_activity_scope.dart';
 import 'data_loader.dart';
 import 'personalized_lesson_service.dart';
 import 'storage_service.dart';
@@ -33,12 +34,16 @@ class ReviewDeckService {
 
   static Vocab _fromWord(ExtractedWord w) => Vocab(
     korean: w.korean,
+    courseUnitId: w.sourceUnitId,
+    voice: w.audioVoice,
     romanization: w.romanization,
     german: w.translationDe,
+    english: w.translationEn,
     level: customLevelTag,
     posDe: w.posDe,
     exampleKorean: w.exampleKorean,
     exampleGerman: w.exampleDe,
+    exampleEnglish: w.exampleEn,
     topic: '',
   );
 
@@ -88,6 +93,53 @@ class ReviewDeckService {
     return out;
   }
 
+  /// Use the meaning taught most recently for a workbook headword. Previous
+  /// scheduled cards and explicitly collected words remain available.
+  static Future<List<Vocab>> workbookReviewPool() async {
+    final (scope, library) = await (
+      CourseActivityScope.load(),
+      allReviewable(),
+    ).wait;
+    final oldIds = library.map((word) => word.korean).toList();
+    final known = {
+      ...Storage.vokSeenIds,
+      ...Storage.todayReviewIds(oldIds, max: oldIds.length),
+      ...Storage.hardIds(oldIds, max: oldIds.length),
+    };
+    final words = <String, Vocab>{};
+    void add(Vocab word) {
+      words.putIfAbsent(
+        VocabHeadwordAliases.storageKey(word.korean),
+        () => word,
+      );
+    }
+
+    for (final unit in scope.units) {
+      for (final word in scope.wordsByUnit[unit.id]!) {
+        add(word);
+      }
+    }
+    for (final pack in CustomPackService.getAll()) {
+      for (final word in pack.words) {
+        add(_fromWord(word));
+      }
+    }
+    for (final page in BookshelfService.getAllLocal()) {
+      for (final word in page.words) {
+        add(_fromWord(word));
+      }
+    }
+    for (final word in library) {
+      if (known.contains(word.korean) || word.level == customLevelTag) {
+        add(word);
+      }
+    }
+    return words.values.toList(growable: false);
+  }
+
+  static Future<List<Vocab>> workbookTodayWords() async =>
+      todaySelectionFromPool(await workbookReviewPool()).words;
+
   /// Builds the shared daily SRS selection for the learner's current level.
   ///
   /// Both new and scheduled bundled cards must match the exact CEFR level.
@@ -101,15 +153,31 @@ class ReviewDeckService {
     int reviewMax = 15,
   }) {
     final level = LearnerLevel.fromCode(levelCode) ?? LearnerLevel.a1;
-    final allIds = all.map((word) => word.korean).toList(growable: false);
-    final newCandidateIds = all
+    final candidates = all
         .where(
           (word) =>
               word.level == customLevelTag ||
               LearnerLevel.fromCode(word.level) == level,
         )
-        .map((word) => word.korean)
         .toList(growable: false);
+    return todaySelectionFromPool(
+      all,
+      candidates: candidates,
+      newMax: newMax,
+      reviewMax: reviewMax,
+    );
+  }
+
+  static TodayReviewSelection todaySelectionFromPool(
+    List<Vocab> all, {
+    List<Vocab>? candidates,
+    int newMax = 10,
+    int reviewMax = 15,
+  }) {
+    final allIds = all.map((word) => word.korean).toList(growable: false);
+    final newCandidateIds =
+        candidates?.map((word) => word.korean).toList(growable: false) ??
+        allIds;
     final newIds = Storage.todayNewIds(newCandidateIds, max: newMax);
     final reviewIds = Storage.todayReviewIds(newCandidateIds, max: reviewMax);
     final goalIds = Storage.todayGoalIdsForNewPool(

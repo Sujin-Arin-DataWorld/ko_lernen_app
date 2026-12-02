@@ -13242,6 +13242,25 @@ class AppL10nEn extends AppL10n {
   String get courseStudyTitle => 'Korean learning path';
 
   @override
+  String get courseScenarioToday => 'Today’s scenario';
+
+  @override
+  String get courseActivityFree => 'Free practice';
+
+  @override
+  String get courseActivityEmpty =>
+      'This activity needs more material from the lessons you’ve studied.';
+
+  @override
+  String get courseObjectivePractice => 'Practise the learning goal';
+
+  @override
+  String get courseCoreWords => 'Core vocabulary';
+
+  @override
+  String get courseAdditionalWords => 'Additional vocabulary';
+
+  @override
   String get courseStudyBrowse => 'Explore all levels';
 
   @override

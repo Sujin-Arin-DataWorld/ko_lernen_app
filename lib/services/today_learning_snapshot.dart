@@ -4,12 +4,15 @@ import '../features/onboarding_v2/onboarding_learning_start.dart';
 import '../features/content_learning/content_learning_models.dart';
 import '../features/content_learning/content_learning_service.dart';
 import '../features/scenarios/scenario_quest_stock.dart';
+import '../features/scenarios/course_conversation_links.dart';
 import '../models/course_mastery.dart';
+import '../models/course_study_catalog.dart';
 import '../models/curriculum.dart';
 import '../models/pack_progress.dart';
 import '../models/scenario.dart';
 import '../models/vocab_pack.dart';
 import 'course_progress_service.dart';
+import 'course_activity_scope.dart';
 import 'curriculum_catalog.dart';
 import 'hangul_foundation_catalog.dart';
 import 'hangul_start_progress.dart';
@@ -49,6 +52,7 @@ TodayLearningDestination? todayLearningDestinationFor(MissionPick? pick) =>
             : HangulStartEntry.map,
       ),
       HangulIntroPick() => const TodayLearningDestination(route: '/hangul'),
+      WorkbookPick() => const TodayLearningDestination(route: '/course/study'),
       CoursePick() => const TodayLearningDestination(route: '/course/mission'),
       PackPick(:final pack) => TodayLearningDestination(
         route: '/vocab/pack',
@@ -74,6 +78,7 @@ class TodayLearningInputs {
   final int dueCount;
   final Scenario? scenario;
   final bool scenarioCompleted;
+  final bool scenarioFromStudiedUnit;
   final LearnerLevel userLevel;
 
   TodayLearningInputs({
@@ -84,6 +89,7 @@ class TodayLearningInputs {
     this.dueCount = 0,
     this.scenario,
     this.scenarioCompleted = false,
+    this.scenarioFromStudiedUnit = false,
     required this.userLevel,
   }) : courseUnits = List.unmodifiable(courseUnits),
        completedUnitIds = Set.unmodifiable(completedUnitIds);
@@ -180,6 +186,14 @@ class TodayLearningSnapshot {
 
   final MissionPick? pick;
   final Scenario? scenario;
+  final CourseStudyUnit? scenarioUnit;
+  final String? resumePackId;
+  TodayLearningDestination? get scenarioDestination => scenarioUnit == null
+      ? null
+      : TodayLearningDestination(
+          route: '/course/scenario',
+          arguments: scenarioUnit!.id,
+        );
   final TodayLearningDestination? destination;
   final int dueCount;
   final int hardCount;
@@ -193,6 +207,8 @@ class TodayLearningSnapshot {
   const TodayLearningSnapshot({
     required this.pick,
     this.scenario,
+    this.scenarioUnit,
+    this.resumePackId,
     this.destination,
     this.dueCount = 0,
     this.hardCount = 0,
@@ -216,6 +232,8 @@ class TodayLearningSnapshot {
 
   factory TodayLearningSnapshot.fromInputs(
     TodayLearningInputs inputs, {
+    WorkbookPick? workbook,
+    CourseStudyUnit? scenarioUnit,
     bool startWithHangul = false,
     HangulStartHome? hangulStart,
     bool hangulStartFinished = false,
@@ -227,21 +245,32 @@ class TodayLearningSnapshot {
   }) {
     final pick = startWithHangul
         ? HangulIntroPick(start: hangulStart)
-        : recommendMission(
-            courseUnits: inputs.courseUnits,
-            currentCourseUnitId: inputs.currentCourseUnitId,
-            completedUnitIds: inputs.completedUnitIds,
-            nowNode: inputs.nowNode,
-            dueCount: inputs.dueCount,
-            scenario: inputs.scenario == null
-                ? null
-                : (id: inputs.scenario!.id, level: inputs.scenario!.level),
-            scenarioCompleted: inputs.scenarioCompleted,
-            userLevel: inputs.userLevel,
-          );
+        : workbook ??
+              recommendMission(
+                courseUnits: inputs.courseUnits,
+                currentCourseUnitId: inputs.currentCourseUnitId,
+                completedUnitIds: inputs.completedUnitIds,
+                nowNode: inputs.nowNode,
+                dueCount: inputs.dueCount,
+                scenario: inputs.scenario == null
+                    ? null
+                    : (id: inputs.scenario!.id, level: inputs.scenario!.level),
+                scenarioCompleted: inputs.scenarioCompleted,
+                scenarioFromStudiedUnit: inputs.scenarioFromStudiedUnit,
+                userLevel: inputs.userLevel,
+              );
     return TodayLearningSnapshot(
       pick: pick,
       scenario: inputs.scenario,
+      scenarioUnit: scenarioUnit,
+      resumePackId: switch (inputs.nowNode) {
+        (:final pack, :final progress)
+            when pick is WorkbookPick &&
+                progress.progressFraction > 0 &&
+                progress.status != PackStatus.cleared =>
+          pack.id,
+        _ => null,
+      },
       destination: todayLearningDestinationFor(pick),
       dueCount: inputs.dueCount,
       hardCount: hardCount,
@@ -287,12 +316,17 @@ class TodayLearningSnapshotLoader {
   }) async {
     final userLevel = _recommendationLevel;
     final completedScenarios = Storage.completedScenarios.toSet();
+    CourseActivityScope? workbook;
     final sourceReaders =
         readers ??
-        const TodayLearningSourceReaders(
+        TodayLearningSourceReaders(
           course: _loadCourseInput,
           nowNode: _loadNowNode,
-          scenario: _loadScenarioInput,
+          scenario: () async {
+            final scope = await CourseActivityScope.load();
+            workbook = scope;
+            return _loadScenarioInput(scope);
+          },
           review: _loadReviewInput,
         );
     final networkFuture = _readNetworkStatus(
@@ -389,15 +423,36 @@ class TodayLearningSnapshotLoader {
             );
       }
     }
+    final scope = workbook;
+    final progress = scope?.progress;
+    final unit = scope?.catalog.unit(progress?.currentUnitId ?? '');
+    final checkpoint = scope?.catalog.level(progress?.currentGateId ?? '');
+    final workbookPick = unit != null
+        ? WorkbookPick(
+            id: unit.id,
+            title: unit.title,
+            checkpoint: false,
+            started: progress!.introduced(unit.id) || progress.storyCompleted,
+          )
+        : checkpoint == null
+        ? null
+        : WorkbookPick(
+            id: checkpoint.gate.id,
+            title: checkpoint.title,
+            checkpoint: true,
+            started: true,
+          );
     return TodayLearningSnapshot.fromInputs(
       TodayLearningInputs(
-        courseUnits: course.value.units,
+        courseUnits: readers == null ? const [] : course.value.units,
         currentCourseUnitId: course.value.snapshot?.currentCourseUnitId,
         completedUnitIds:
             course.value.snapshot?.completedUnitIds.toSet() ?? const {},
         nowNode: nowNode.value,
         dueCount: review.value.dueCount,
         scenario: scenario.value.current,
+        scenarioFromStudiedUnit:
+            readers == null && scenario.value.current != null,
         scenarioCompleted:
             scenario.value.current != null &&
             scenario.value.completed.contains(scenario.value.current!.id),
@@ -405,7 +460,16 @@ class TodayLearningSnapshotLoader {
       ),
       hardCount: review.value.hardCount,
       contentDaily: contentDaily.value,
-      startWithHangul: startWithHangul,
+      workbook: workbookPick,
+      scenarioUnit: scope?.units
+          .where((u) => courseScenarioTask(u) != null)
+          .firstOrNull,
+      startWithHangul:
+          startWithHangul &&
+          (readers != null ||
+              (hangulStart?.progress.started == true &&
+                  progress?.storyCompleted == false &&
+                  scope!.units.isEmpty)),
       hangulStart: hangulStart,
       hangulStartFinished: hangulStartFinished,
       availability: unavailableReason == null
@@ -429,72 +493,41 @@ class TodayLearningSnapshotLoader {
     final level = _recommendationLevel.display;
     final view = await PackProgressService.loadLevelView(level);
     for (final entry in view) {
-      if (entry.progress.status != PackStatus.cleared) {
+      if (entry.progress.status != PackStatus.cleared &&
+          entry.progress.progressFraction > 0) {
         return entry;
       }
     }
     return null;
   }
 
-  static Future<TodayScenarioSourceValue> _loadScenarioInput() async {
+  static Future<TodayScenarioSourceValue> _loadScenarioInput(
+    CourseActivityScope scope,
+  ) async {
     final userLevel = _recommendationLevel;
     final completed = Storage.completedScenarios.toSet();
+    if (scope.units.isEmpty) {
+      return (current: null, completed: completed, userLevel: userLevel);
+    }
     final corpus = await ScenarioLoader.load();
     final stock = ScenarioQuestStock.fromCorpus(corpus);
-    // Count the complete corpus before choosing a level or a fallback. Today
-    // must not recommend a lesson that the assessment player cannot open.
-    final scenarios = corpus
-        .where(stock.allowsScenario)
-        .toList(growable: false);
-    Scenario? current;
-    for (final scenario in scenarios.where((item) => item.level == userLevel)) {
-      if (!completed.contains(scenario.id)) {
-        current = scenario;
-        break;
-      }
-    }
-    // Advanced levels do not have dedicated scenario packs yet. Prefer the
-    // closest available lower level instead of dropping a C1/C2 learner into
-    // the first A1 scenario in the asset.
-    if (current == null) {
-      for (
-        var rank = userLevel.rank - 1;
-        rank >= LearnerLevel.a1.rank;
-        rank--
-      ) {
-        final fallbackLevel = LearnerLevel.values[rank];
-        for (final scenario in scenarios.where(
-          (item) => item.level == fallbackLevel,
-        )) {
-          if (!completed.contains(scenario.id)) {
-            current = scenario;
-            break;
-          }
-        }
-        if (current != null) break;
-      }
-    }
-    if (current == null) {
-      for (final scenario in scenarios) {
-        if (!completed.contains(scenario.id)) {
-          current = scenario;
-          break;
-        }
-      }
-    }
-    current ??= scenarios.isEmpty ? null : scenarios.first;
+    final grouped = courseScenariosByUnit(
+      scope.units,
+      corpus.where(stock.allowsScenario),
+    );
+    final current = grouped.values
+        .expand((scenes) => scenes)
+        .where((scene) => !completed.contains(scene.id))
+        .firstOrNull;
     return (current: current, completed: completed, userLevel: userLevel);
   }
 
   static Future<TodayReviewSourceValue> _loadReviewInput() async {
-    final all = await ReviewDeckService.allReviewable();
+    final all = await ReviewDeckService.workbookReviewPool();
     final koreans = all.map((entry) => entry.korean);
-    final today = ReviewDeckService.todaySelectionForLevel(
-      all,
-      levelCode: _recommendationLevel.code,
-    );
+    final today = ReviewDeckService.todaySelectionFromPool(all);
     return (
-      dueCount: today.words.length,
+      dueCount: today.reviewCount,
       hardCount: Storage.hardIds(koreans).length,
     );
   }

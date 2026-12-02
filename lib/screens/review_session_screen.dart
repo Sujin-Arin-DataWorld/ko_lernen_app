@@ -198,7 +198,7 @@ class _ReviewSessionScreenState extends State<ReviewSessionScreen>
     );
     _load().then((_) {
       if (mounted && _queue?.current != null) {
-        _speech.playOnEnter(_card.korean);
+        _speech.playOnEnter(_card.korean, voice: _card.voice);
       }
     });
     scheduleCoach();
@@ -328,7 +328,10 @@ class _ReviewSessionScreenState extends State<ReviewSessionScreen>
       posDe: card.posDe,
       exampleKorean: card.exampleKorean,
       exampleDe: card.exampleGerman,
-      source: 'content_bookmark',
+      exampleEn: card.exampleEnglish,
+      source: card.courseUnitId.isEmpty ? 'content_bookmark' : 'course_word',
+      sourceUnitId: card.courseUnitId,
+      audioVoice: card.voice,
     );
   }
 
@@ -376,7 +379,7 @@ class _ReviewSessionScreenState extends State<ReviewSessionScreen>
       _flipped = false;
       _cardRevealed = false;
     });
-    _speech.playOnEnter(_card.korean);
+    _speech.playOnEnter(_card.korean, voice: _card.voice);
   }
 
   void _showPrevious() {
@@ -391,7 +394,7 @@ class _ReviewSessionScreenState extends State<ReviewSessionScreen>
       _flipped = false;
       _cardRevealed = false;
     });
-    _speech.playOnEnter(_card.korean);
+    _speech.playOnEnter(_card.korean, voice: _card.voice);
   }
 
   void _showNextHistory() {
@@ -406,7 +409,7 @@ class _ReviewSessionScreenState extends State<ReviewSessionScreen>
       _flipped = false;
       _cardRevealed = false;
     });
-    _speech.playOnEnter(_card.korean);
+    _speech.playOnEnter(_card.korean, voice: _card.voice);
   }
 
   void _toggleFlip() {
@@ -492,9 +495,11 @@ class _ReviewSessionScreenState extends State<ReviewSessionScreen>
           _flipped = false;
           _cardRevealed = false;
         });
-        _speech.playOnEnter(_card.korean);
+        _speech.playOnEnter(_card.korean, voice: _card.voice);
         final next = queue.peekNext;
-        _speech.prefetchNeighbors([if (next != null) next.korean]);
+        if (next != null) {
+          _speech.prefetchNeighbors([next.korean], voice: next.voice);
+        }
         return;
       }
       final attempt = _learningAttempt ??=
@@ -903,9 +908,10 @@ class _ReviewSessionScreenState extends State<ReviewSessionScreen>
                     onLike: forThisCard(_likeCurrent),
                     onBookmark: forThisCard(_saveCurrent),
                     bookmarkKey: _card.korean,
+                    bookmarkUnitId: _card.courseUnitId,
                     topAccessory: compact
                         ? null
-                        : SoriSpeechIndicator(text: card.korean),
+                        : SoriSpeechIndicator(text: card.korean, voice: card.voice),
                     onShare: forThisCard(_shareCurrent),
                     onFlip: forThisCard(_toggleFlip),
                     liked: LikedContentService.isLiked(
@@ -996,7 +1002,7 @@ class _ReviewSessionScreenState extends State<ReviewSessionScreen>
             if (compact)
               Padding(
                 padding: const EdgeInsets.only(top: Spacing.sm),
-                child: SoriSpeechIndicator(text: card.korean),
+                child: SoriSpeechIndicator(text: card.korean, voice: card.voice),
               ),
             Expanded(
               child: SoriContentActions(
@@ -1004,6 +1010,7 @@ class _ReviewSessionScreenState extends State<ReviewSessionScreen>
                 onShare: forThisCard(_shareCurrent),
                 onBookmark: forThisCard(_saveCurrent),
                 bookmarkKey: card.korean,
+                bookmarkUnitId: card.courseUnitId,
                 flipLabel: t.contentActionFlip,
                 shareLabel: t.contentActionShare,
                 likeLabel: t.contentActionLike,

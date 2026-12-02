@@ -6,13 +6,16 @@ checked-in summary. A headword match alone never promotes a library exercise.
 import argparse
 import csv
 import json
+import io
 from collections import Counter, defaultdict
 from pathlib import Path
 
 if __package__:
     from .course_source_reviews import library_review_sources
+    from .course_objective_coverage import conversation_links, objective_coverage, unit_activity_rows
 else:
     from course_source_reviews import library_review_sources
+    from course_objective_coverage import conversation_links, objective_coverage, unit_activity_rows
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "assets/data"
@@ -53,6 +56,7 @@ def inventory():
         for tid in level["gate"].get("taskIds", []):
             task_units[tid] = level["id"] + ".gate"
     records = []
+    conversation_quotes = {}
     def add(surface, source, key, level="", units="", evidence="", use="library", book_key=""):
         previous = book.get((book_key, key), {})
         if surface in {"korean_vocab", "cloze", "sentence_building", "scenario", "smalltalk_lesson", "listening_lesson"}:
@@ -99,7 +103,10 @@ def inventory():
         for r in collection(source, "scenarios", "scenario", "live_scenario"):
             for key in ("dialog", "quests"):
                 for n, part in enumerate(r[key], 1):
-                    add("scenario_" + key, source, f"{r['id']}/{key}/{n}", level)
+                    item_id = f"{r['id']}/{key}/{n}"
+                    add("scenario_" + key, source, item_id, level)
+                    if key == "dialog":
+                        conversation_quotes[r["id"], item_id] = part["ko"]
     for name in ("listening", "smalltalk"):
         source = name + "_lessons.json"
         for r in collection(source, "lessons", name + "_lesson", name + "_lesson"):
@@ -107,6 +114,8 @@ def inventory():
                 if "correctIndex" in q and not 0 <= q["correctIndex"] < len(q["options"]):
                     raise ValueError(f"{q['id']}: incorrect answer index")
                 add(name + "_question", source, q["id"], r["level"])
+                if name == "smalltalk":
+                    conversation_quotes[r["id"], q["id"]] = q.get("evidenceKo") or q.get("audioKo")
     for level, puzzles in asset("silben_puzzles.json")["levels"].items():
         for puzzle in puzzles:
             for word in puzzle["words"]:
@@ -143,10 +152,10 @@ def inventory():
     vocabulary = asset("course_practice_words.json")
     with (CANON / "validation/game_words.tsv").open(encoding="utf-8", newline="") as stream:
         evidence = {(row["unit_id"], row["ko"]) for row in csv.DictReader(stream, delimiter="\t")}
-    if set(vocabulary) != {u["id"] for level in playable[1:] for u in level["units"]}:
-        raise ValueError("Unit word decks must cover every post-intro unit")
+    if set(vocabulary) != {u["id"] for level in playable for u in level["units"]}:
+        raise ValueError("Unit vocabulary must cover every unit")
     for uid, words in vocabulary.items():
-        if len(words) < 2:
+        if not words or (len(words) < 2 and uid != "L00.U01"):
             raise ValueError(f"{uid}: insufficient words for matching")
         for lang in ("ko", "de", "en"):
             labels = {w[lang].strip() for w in words}
@@ -176,6 +185,58 @@ def inventory():
                     raise ValueError(f"{gap['id']}: gap does not restore the taught sentence")
                 add("course_cloze", "course_practice_units.json", gap["id"], level["id"],
                     owner["id"], "taught sentence and word bank", "course")
+    for level in playable:
+        for unit in level["units"]:
+            uid = unit["id"]
+            for field in ("coreWords", "extensionWords"):
+                for word in unit.get(field, []):
+                    add("allocated_" + field, "unit_vocab_allocation.csv", uid + "/" + word,
+                        level["id"], uid, field, "unit_reference")
+            for item in unit.get("objectivePractice", []):
+                add("goal_exercise", "course_practice_units.json", item["id"], level["id"], uid,
+                    item["prompt"]["ko"], "course")
+    roleplay = asset("course_intro_roleplay.json")
+    add("course_roleplay", "course_intro_roleplay.json", roleplay["id"], "L01", "L01.U01",
+        roleplay["prompt"]["ko"], "course")
+    for uid, cue in asset("course_scenario_cues.json").items():
+        if uid not in vocabulary or bool(cue.get("audio")) == bool(cue.get("written")):
+            raise ValueError(f"{uid}: expected one spoken or written scenario cue")
+        for index, text in enumerate([line["textKo"] for line in cue.get("audio", [])]
+                                     or [cue["written"]], 1):
+            add("scenario_unit_cue", "course_scenario_cues.json", f"{uid}.cue{index}",
+                uid.partition(".")[0], uid, text, "course")
+    # Index the same reviewed IDs used by the app's two conversation pickers.
+    owners = {(row["surface"], row["id"]): row for row in records}
+    for surface, name in (("scenario", "courseScenarioIds"), ("smalltalk_lesson", "courseSmalltalkLessonIds")):
+        for uid, keys in conversation_links(ROOT, name).items():
+            if uid not in vocabulary:
+                raise ValueError(f"Unknown conversation unit {uid}")
+            for key in keys:
+                row = owners[surface, key]
+                row["use"] = "unit_transfer"
+                row["unit"] = " ".join(dict.fromkeys([*row["unit"].split(), uid]))
+                if surface == "scenario":
+                    for part in records:
+                        if part["surface"] in ("scenario_dialog", "scenario_quests") and part["id"].startswith(key + "/"):
+                            part.update(use="unit_transfer", unit=row["unit"])
+                else:
+                    lessons = asset("smalltalk_lessons.json")["lessons"]
+                    for question in next(x for x in lessons if x["id"] == key)["questions"]:
+                        owners["smalltalk_question", question["id"]].update(use="unit_transfer", unit=row["unit"])
+    tasks = {item["id"]: item for level in playable for unit in level["units"] for item in unit["items"]}
+    linked = {(r["unit"], r["id"]) for r in records
+              if r["use"] == "unit_transfer" and r["surface"] in ("scenario", "smalltalk_lesson")}
+    with (CANON / "validation/conversation_evidence.tsv").open(encoding="utf-8", newline="") as stream:
+        evidence_rows = list(csv.DictReader(stream, delimiter="\t"))
+    if {(r["unit_id"], r["activity_id"]) for r in evidence_rows} != linked or len(evidence_rows) != len(linked):
+        raise ValueError("Reviewed conversation bindings differ from the runtime")
+    for row in evidence_rows:
+        source = tasks[row["source_item_id"]]
+        if not row["source_item_id"].startswith(row["unit_id"] + ".") or row["workbook_ko"] not in json.dumps(source, ensure_ascii=False):
+            raise ValueError(f"Unmatched workbook quote for {row['activity_id']}")
+        actual = conversation_quotes.get((row["activity_id"], row["activity_item_id"]))
+        if not actual or row["activity_ko"] != actual:
+            raise ValueError(f"Unmatched conversation quote for {row['activity_item_id']}")
     ids = Counter((r["surface"],r["id"]) for r in records)
     duplicates = [key for key, n in ids.items() if n > 1]
     if duplicates:
@@ -183,7 +244,7 @@ def inventory():
     return records
 
 
-def report(rows):
+def report(rows, goal_counts):
     counts = defaultdict(Counter)
     for r in rows:
         counts[r["surface"]][r["level"] or "—"] += 1
@@ -209,6 +270,23 @@ def report(rows):
     for name, levels in sorted(counts.items()):
         lines.append(f"| {name} | {sum(levels.values()):,} | "
                      + " · ".join(f"{k} {v}" for k,v in sorted(levels.items())) + " |")
+    lines.extend(["", "## 목표를 직접 수행하는 연습", "",
+        "[단원 목표·제시문·선수 단원·문항 ID](validation/unit_activity_links.tsv)에서 각 단원의 첫 문제와 적용 문제를 찾을 수 있다. "
+        "단원 원고를 읽은 뒤 일반 연습이 열린다. 기존 F01~F14 이수자는 입문 관문을 건너뛸 수 있다.", "",
+        "| 단계 | 수행 목표 | 연결 근거가 있는 목표 | 보충 문항 | 핵심 어휘 배정 | 확장 어휘 배정 |",
+        "|---|---:|---:|---:|---:|---:|"])
+    levels = asset("course_levels.json")["levels"]
+    for stage, player in zip(levels, asset("course_practice_units.json")["levels"], strict=True):
+        units = player["units"]
+        sums = [sum(len(unit.get(field, [])) for unit in units)
+                for field in ("objectivePractice", "coreWords", "extensionWords")]
+        lines.append(f"| {stage['display']} | {len(stage['canDo'])} | {goal_counts[stage['id']]} | "
+                     + " | ".join(map(str, sums)) + " |")
+    lines.extend(["", "각 판단의 한국어 근거와 실제 활동 ID는 [입문·초급](validation/objectives_beginner.tsv), "
+                  "[중급](validation/objectives_intermediate.tsv), [고급](validation/objectives_advanced.tsv)에 있다. "
+                  "단원별 어휘 배정에는 한국어로 제시하는 확장 목록도 포함된다. 게임에서 번역·출제하는 단어는 별도 집계한다.", "",
+                  "기존 라이브러리는 자유 연습에서 고를 수 있다. 일반 경로의 기존 대화는 단원 ID와 장면 ID를 함께 지정한 경우에 열린다. "
+                  "내 단어와 책에서 가져온 자료는 학습자가 선택한 내용으로 연습한다.", ""])
     dictionary_size = len(asset("kkeunmari_nouns.json")["words"])
     actions = Counter(r["suggested_action"] for r in read_csv(ROOT / "tool/content_level_suspects.csv"))
     lines.extend(["", f"끝말잇기 자유 입력을 판정하는 사전은 {dictionary_size:,}개 표기를 담고 있다. "
@@ -234,7 +312,22 @@ def main():
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     rows = inventory()
-    output = report(rows)
+    canon = asset("course_levels.json")["levels"]
+    workbook = asset("course_practice_units.json")["levels"]
+    goals = objective_coverage(canon, workbook, asset("course_intro_roleplay.json"),
+                               asset("hangul_l00.json")["introduction"], CANON)
+    output = report(rows, goals)
+    unit_rows = unit_activity_rows(canon, workbook, asset("course_practice_words.json"))
+    buffer = io.StringIO(newline="")
+    writer = csv.DictWriter(buffer, fieldnames=unit_rows[0].keys(), delimiter="\t", lineterminator="\n")
+    writer.writeheader()
+    writer.writerows(unit_rows)
+    bindings = CANON / "validation/unit_activity_links.tsv"
+    if args.check:
+        if bindings.read_text(encoding="utf-8") != buffer.getvalue():
+            raise SystemExit("Unit activity evidence is stale")
+    else:
+        bindings.write_text(buffer.getvalue(), encoding="utf-8", newline="\n")
     if args.check:
         if SUMMARY.read_text(encoding="utf-8") != output:
             raise SystemExit("Course practice coverage report is stale")

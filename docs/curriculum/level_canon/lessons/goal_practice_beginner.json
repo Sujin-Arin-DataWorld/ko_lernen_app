@@ -1,0 +1,718 @@
+{
+  "L00.U01": [
+    {
+      "id": "L00.U01.objective1",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "한글 이야기를 처음 듣는 친구에게 누가 새 글자를 만들었고 왜 만들었는지 한두 문장으로 말해 주세요. 편한 언어로 말해도 돼요.",
+        "de": "Erzähl jemandem, der die Geschichte von Hangeul noch nicht kennt, wer die Schrift geschaffen hat und warum. Ein bis zwei Sätze in deiner eigenen Sprache genügen.",
+        "en": "Tell someone who is new to Hangul who created it and why. Use one or two sentences in any language you’re comfortable speaking."
+      },
+      "sourceKo": "",
+      "modelKo": "세종은 사람들이 하고 싶은 말을 글로 쉽게 적을 수 있도록 한글을 만들었어요.",
+      "feedback": {
+        "ko": "세종과 그가 사람들에게 쉽게 해 주고 싶었던 일을 모두 말했나요?",
+        "de": "Hast du König Sejong genannt und erklärt, dass die Menschen im Alltag ihre eigenen Worte leichter aufschreiben sollten?",
+        "en": "Did you name King Sejong and explain that he wanted people to be able to write down their own words more easily?"
+      },
+      "responseMode": "recorded"
+    },
+    {
+      "id": "L00.U01.objective2",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "옛 모음의 점은 하늘, 가로줄은 땅, 세로줄은 선 사람을 본떴어요. 세 글자를 손으로 가리키며 뜻을 말한 뒤, 땅을 나타내는 글자를 공중에 그려 보세요. 편한 언어로 말해도 돼요.",
+        "de": "Der Punkt steht für den Himmel, die waagerechte Linie für die Erde und die senkrechte für einen stehenden Menschen. Zeig auf die drei Formen und erkläre sie in deiner Sprache. Zeichne dann das Zeichen für die Erde in die Luft.",
+        "en": "The dot represents the sky, the horizontal line the earth, and the vertical line a standing person. Point to each symbol and explain it in your own language. Then draw the symbol for the earth in the air."
+      },
+      "sourceKo": "ㆍ   ㅡ   ㅣ",
+      "modelKo": "ㆍ는 하늘, ㅡ는 땅, ㅣ는 사람을 본떴어요. 땅처럼 가로로 긴 획은 ㅡ예요.",
+      "feedback": {
+        "ko": "하늘은 ㆍ, 땅은 ㅡ, 사람은 ㅣ예요. 손가락이 옆으로 움직였나요?",
+        "de": "ㆍ steht für den Himmel, ㅡ für die Erde und ㅣ für den Menschen. Beim Zeichen für die Erde bewegt sich dein Finger waagerecht.",
+        "en": "ㆍ stands for the sky, ㅡ for the earth, and ㅣ for a person. Your finger moves sideways to draw the earth."
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L00.U03": [
+    {
+      "id": "L00.U03.objective1",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "ㅁ은 몸의 어느 부분을 본떴나요? 오른쪽 세 글자에서 뒤의 글자는 앞의 글자와 어떻게 이어지나요? 두 원리를 편한 언어로 설명하세요.",
+        "de": "Welchen Körperteil bildet ㅁ ab? Erkläre dann anhand der drei Buchstaben rechts, wie aus einem der nächste entsteht. Sprich in deiner eigenen Sprache.",
+        "en": "Which part of the body does ㅁ represent? Use the three letters on the right to explain how each new letter is formed. You can speak in your own language."
+      },
+      "sourceKo": "ㅁ     ㄴ → ㄷ → ㅌ",
+      "modelKo": "ㅁ은 입 모양을 본떴어요. ㄴ에 획을 더하면 ㄷ이 되고, ㄷ에 한 획을 더하면 ㅌ이 돼요.",
+      "feedback": {
+        "ko": "ㅁ의 네모는 입 모양을 본뜬 거예요. ㄴ 계열에서는 획을 더한 자리를 손으로 짚어 보세요.",
+        "de": "Die Form von ㅁ geht auf den Mund zurück. Zeig bei der Reihe mit ㄴ auf die Striche, die jeweils dazukommen.",
+        "en": "The shape of ㅁ comes from the mouth. In the ㄴ series, point to each stroke that was added."
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L00.U05": [
+    {
+      "id": "L00.U05.objective1",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "첫 줄의 옛 모음은 각각 무엇을 본떴나요? 둘째 줄에서 바뀐 획을 짚고, 마지막 물음표에 들어갈 모음을 손으로 써 보세요. 설명은 편한 언어로 해도 돼요.",
+        "de": "Wofür stehen die drei alten Vokalzeichen? Zeig in der zweiten Zeile auf den hinzugekommenen Strich und schreib den Vokal an die Stelle des Fragezeichens. Erkläre es in deiner Sprache.",
+        "en": "What do the three old vowel symbols represent? Point out the added stroke in the second line, then write the vowel that belongs in place of the question mark. Explain in your own language."
+      },
+      "sourceKo": "ㆍ   ㅡ   ㅣ\nㅏ → ㅑ       ㅗ + ㅏ → ?",
+      "modelKo": "ㆍ는 하늘, ㅡ는 땅, ㅣ는 사람이에요. ㅏ에 짧은 획을 하나 더하면 ㅑ가 되고, ㅗ와 ㅏ를 합치면 ㅘ가 돼요.",
+      "feedback": {
+        "ko": "ㅑ에는 오른쪽에 짧은 획이 두 개 있어요. ㅘ에는 ㅗ와 ㅏ의 모양이 둘 다 남아요.",
+        "de": "Bei ㅑ stehen rechts zwei kurze Striche. In ㅘ kannst du sowohl ㅗ als auch ㅏ erkennen.",
+        "en": "ㅑ has two short strokes to the right. You can see both ㅗ and ㅏ in ㅘ."
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L00.U06": [
+    {
+      "id": "L00.U06.objective1",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "각 자음에 ㅏ를 붙인다고 생각하고 왼쪽부터 한 음절씩 소리 내세요. 첫소리 ㅇ은 소리가 없어요.",
+        "de": "Setz in Gedanken ㅏ hinter jeden Konsonanten. Lies die Silben von links nach rechts laut. Am Silbenanfang bleibt ㅇ stumm.",
+        "en": "Imagine pairing each consonant with ㅏ. Say the resulting syllables from left to right. Initial ㅇ is silent."
+      },
+      "sourceKo": "ㅍ  ㄴ  ㅈ  ㅁ  ㄱ  ㅌ  ㅇ  ㅂ  ㅅ  ㄹ",
+      "modelKo": "파 나 자 마 가 타 아 바 사 라",
+      "feedback": {
+        "ko": "예시와 한 음절씩 대조하세요. 달랐던 음절은 첫 자음을 가리키며 다시 읽어 보세요.",
+        "de": "Vergleiche Silbe für Silbe. Wenn eine anders klang, zeig auf ihren Anfangsbuchstaben und lies sie noch einmal.",
+        "en": "Compare one syllable at a time. If one sounded different, point to its initial consonant and try it again."
+      },
+      "responseMode": "recorded"
+    },
+    {
+      "id": "L00.U06.objective2",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "각 자음에 ㅏ를 붙인다고 생각하고 왼쪽부터 한 음절씩 소리 내세요. 첫소리 ㅇ은 소리가 없어요.",
+        "de": "Setz in Gedanken ㅏ hinter jeden Konsonanten. Lies die Silben von links nach rechts laut. Am Silbenanfang bleibt ㅇ stumm.",
+        "en": "Imagine pairing each consonant with ㅏ. Say the resulting syllables from left to right. Initial ㅇ is silent."
+      },
+      "sourceKo": "ㅊ  ㅆ  ㅋ  ㄸ  ㄷ  ㅃ  ㅎ  ㅉ  ㄲ",
+      "modelKo": "차 싸 카 따 다 빠 하 짜 까",
+      "feedback": {
+        "ko": "예시와 한 음절씩 대조하세요. 달랐던 음절은 첫 자음을 가리키며 다시 읽어 보세요.",
+        "de": "Vergleiche Silbe für Silbe. Wenn eine anders klang, zeig auf ihren Anfangsbuchstaben und lies sie noch einmal.",
+        "en": "Compare one syllable at a time. If one sounded different, point to its initial consonant and try it again."
+      },
+      "responseMode": "recorded"
+    },
+    {
+      "id": "L00.U06.objective3",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "writing",
+      "prompt": {
+        "ko": "왼쪽부터 모음을 하나씩 읽고, 각 모음에 첫소리 ㅇ을 붙인 음절도 한 줄로 써 보세요.",
+        "de": "Lies die Vokale von links nach rechts. Schreib dann jeden als Silbe mit ㅇ am Anfang. Behalte die Reihenfolge bei.",
+        "en": "Read the vowels from left to right. Then write each as a syllable beginning with ㅇ, in the same order."
+      },
+      "sourceKo": "ㅕ  ㅣ  ㅑ  ㅡ  ㅜ  ㅔ  ㅏ  ㅠ  ㅗ  ㅓ  ㅛ",
+      "modelKo": "여 이 야 으 우 에 아 유 오 어 요",
+      "feedback": {
+        "ko": "소리가 비슷한 모음도 글자 모양은 달라요. 쓴 글자를 예시와 한 자리씩 대조하세요.",
+        "de": "Auch ähnlich klingende Vokale haben unterschiedliche Formen. Vergleiche jedes geschriebene Zeichen mit der Lösung.",
+        "en": "Even vowels that sound alike can be written differently. Compare each syllable you wrote with the model."
+      }
+    },
+    {
+      "id": "L00.U06.objective4",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "writing",
+      "prompt": {
+        "ko": "왼쪽부터 모음을 하나씩 읽고, 각 모음에 첫소리 ㅇ을 붙인 음절도 한 줄로 써 보세요.",
+        "de": "Lies die Vokale von links nach rechts. Schreib dann jeden als Silbe mit ㅇ am Anfang. Behalte die Reihenfolge bei.",
+        "en": "Read the vowels from left to right. Then write each as a syllable beginning with ㅇ, in the same order."
+      },
+      "sourceKo": "ㅙ  ㅒ  ㅘ  ㅖ  ㅟ  ㅚ  ㅝ  ㅐ  ㅢ  ㅞ",
+      "modelKo": "왜 얘 와 예 위 외 워 애 의 웨",
+      "feedback": {
+        "ko": "소리가 비슷한 모음도 글자 모양은 달라요. 쓴 글자를 예시와 한 자리씩 대조하세요.",
+        "de": "Auch ähnlich klingende Vokale haben unterschiedliche Formen. Vergleiche jedes geschriebene Zeichen mit der Lösung.",
+        "en": "Even vowels that sound alike can be written differently. Compare each syllable you wrote with the model."
+      }
+    }
+  ],
+  "L00.U07": [
+    {
+      "id": "L00.U07.objective1",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "일곱 낱말을 차례대로 소리 내세요. 낱말 사이에 잠깐 쉬면서 각각의 끝소리를 내 보세요.",
+        "de": "Lies die sieben Wörter laut. Mach dazwischen kurz Pause, damit du jeden Endlaut für sich sprichst.",
+        "en": "Read the seven words aloud. Pause between words so you pronounce each final sound on its own."
+      },
+      "sourceKo": "책 · 라면 · 옷 · 물 · 사람 · 밥 · 방",
+      "modelKo": "책 · 라면 · 옷 [옫] · 물 · 사람 · 밥 · 방",
+      "feedback": {
+        "ko": "끝소리는 차례로 ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ이에요. 옷을 혼자 읽을 때 ㅅ은 끝소리 ㄷ으로 나요.",
+        "de": "Die Endlaute sind der Reihe nach ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ und ㅇ. Wenn 옷 allein steht, klingt sein ㅅ wie ein auslautendes ㄷ.",
+        "en": "The final sounds are ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, and ㅇ in order. When 옷 stands alone, its ㅅ is pronounced as a final ㄷ."
+      },
+      "responseMode": "recorded",
+      "modelAudio": [
+        {
+          "textKo": "책",
+          "speaker": "낭독",
+          "voice": "female",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "라면",
+          "speaker": "낭독",
+          "voice": "female",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "옷",
+          "speaker": "낭독",
+          "voice": "female",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "물",
+          "speaker": "낭독",
+          "voice": "female",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "사람",
+          "speaker": "낭독",
+          "voice": "female",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "밥",
+          "speaker": "낭독",
+          "voice": "female",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "방",
+          "speaker": "낭독",
+          "voice": "female",
+          "pauseMs": 500
+        }
+      ]
+    }
+  ],
+  "L00.U09": [
+    {
+      "id": "L00.U09.objective1",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "분식집 메뉴에서 음식 이름 두 개를 읽어 주세요.",
+        "de": "Lies die Namen der beiden Gerichte auf der Speisekarte vor.",
+        "en": "Read aloud the names of the two dishes on this snack bar menu."
+      },
+      "sourceKo": "분식집 메뉴\n라면     김밥",
+      "modelKo": "라면, 김밥",
+      "feedback": {
+        "ko": "첫째 줄에는 가게 안내가 있어요. 그 아래 음식은 라면과 김밥이에요.",
+        "de": "Oben steht, dass es eine Speisekarte ist. Darunter stehen die beiden Gerichte 라면 und 김밥.",
+        "en": "The top line identifies the menu. The two dishes listed below are 라면 and 김밥."
+      },
+      "responseMode": "recorded",
+      "modelAudio": [
+        {
+          "textKo": "라면",
+          "speaker": "낭독",
+          "voice": "female",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "김밥",
+          "speaker": "낭독",
+          "voice": "female",
+          "pauseMs": 500
+        }
+      ]
+    }
+  ],
+  "L01.U02": [
+    {
+      "id": "L01.U02.objective1",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "짝이 든 물건을 가리키며 이름을 물어보세요. 짝의 대답을 보고, 잘 들었는지 그 이름을 다시 물어 확인하세요.",
+        "de": "Zeig auf den Gegenstand in der Hand deines Gegenübers und frag, was das ist. Lies die Antwort und frag noch einmal nach, ob du den Namen richtig verstanden hast.",
+        "en": "Point to the object your partner is holding and ask what it is. Read their answer, then check that you heard the name correctly."
+      },
+      "sourceKo": "교실에서 짝이 물건 하나를 들고 있어요.\n짝: 연필이에요.",
+      "modelKo": "이게 뭐예요? / 아, 연필이에요?",
+      "feedback": {
+        "ko": "처음에는 물건 이름을 묻고, 다음에는 들은 이름을 넣어 확인해요. 두 번째 질문 끝을 살짝 올려 보세요.",
+        "de": "Frag zuerst nach dem Gegenstand. Nimm dann das Wort 연필 in deine Rückfrage auf. Heb die Stimme am Ende leicht an.",
+        "en": "First ask what the object is. Use 연필 in your follow-up question and let your voice rise slightly at the end."
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L01.U05": [
+    {
+      "id": "L01.U05.objective1",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "늦게 온 친구가 소피 씨와 가방을 찾고 있어요. 메모를 보고 둘이 어디 있는지 말해 주세요.",
+        "de": "Jemand kommt zu spät und sucht Sophie und die Tasche. Sag mithilfe des Zettels, wo die beiden sind.",
+        "en": "A friend arrives late and is looking for Sophie and the bag. Use the note to tell them where to find each one."
+      },
+      "sourceKo": "소피 — 문 옆\n가방 — 의자 아래",
+      "modelKo": "소피 씨는 문 옆에 있어요. 가방은 의자 아래에 있어요.",
+      "feedback": {
+        "ko": "소피는 문 옆에, 가방은 의자 아래에 있어요. 각각 무엇의 옆이나 아래인지도 말했나요?",
+        "de": "Sophie ist neben der Tür, die Tasche unter dem Stuhl. Hast du Tür und Stuhl in deiner Antwort genannt?",
+        "en": "Sophie is next to the door, and the bag is under the chair. Did you mention the door as well as the chair?"
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L01.U06": [
+    {
+      "id": "L01.U06.objective1",
+      "kind": "dictation",
+      "role": "objective",
+      "skill": "listening",
+      "prompt": {
+        "ko": "연습용 전화번호를 듣고 숫자로 입력하세요. 숫자 사이에 붙임표를 써도 돼요.",
+        "de": "Hör dir die Telefonnummer an und tippe sie in Ziffern ein. Bindestriche sind möglich.",
+        "en": "Listen to the practice phone number and enter it in digits. Hyphens are optional."
+      },
+      "sourceKo": "",
+      "modelKo": "010-1234-5678",
+      "feedback": {
+        "ko": "전화번호에서 공은 0이에요. 010 뒤의 두 묶음도 한 자리씩 대조해 보세요.",
+        "de": "Bei Telefonnummern steht 공 für die Null. Vergleiche nach 010 auch die beiden Vierergruppen Ziffer für Ziffer.",
+        "en": "In phone numbers, 공 means zero. After 010, compare the two groups of four digits one digit at a time."
+      },
+      "accepted": [
+        "010-1234-5678",
+        "01012345678",
+        "010 1234 5678",
+        "010.1234.5678"
+      ],
+      "audio": [
+        {
+          "textKo": "공일공, 일이삼사, 오육칠팔이에요.",
+          "speaker": "안내 직원",
+          "voice": "male",
+          "pauseMs": 500
+        }
+      ]
+    },
+    {
+      "id": "L01.U06.objective2",
+      "kind": "dictation",
+      "role": "objective",
+      "skill": "listening",
+      "prompt": {
+        "ko": "질문과 답을 듣고 몇 층인지 숫자와 ‘층’으로 쓰세요.",
+        "de": "Hör dir die Frage und die Antwort an. Schreib das Stockwerk als Ziffer mit 층.",
+        "en": "Listen to the question and answer. Write the floor number in digits followed by 층."
+      },
+      "sourceKo": "",
+      "modelKo": "3층",
+      "feedback": {
+        "ko": "삼은 3이에요. 건물의 층수에는 삼 층처럼 한자어 수를 써요.",
+        "de": "삼 bedeutet drei. Bei Stockwerken verwendest du die sinokoreanischen Zahlen, hier 삼 층.",
+        "en": "삼 means three. Floor numbers use Sino-Korean numbers, as in 삼 층."
+      },
+      "accepted": [
+        "3층",
+        "3 층",
+        "삼 층",
+        "삼층"
+      ],
+      "audio": [
+        {
+          "textKo": "몇 층이에요? 삼 층이에요.",
+          "speaker": "안내",
+          "voice": "female",
+          "pauseMs": 500
+        }
+      ]
+    },
+    {
+      "id": "L01.U06.objective3",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "새 학생이 안내 카드를 볼 수 없어요. 적힌 전화번호를 한 자리씩 읽고, 교실이 몇 층인지 알려 주세요.",
+        "de": "Ein neuer Kursteilnehmer kann die Karte nicht sehen. Lies die Telefonnummer Ziffer für Ziffer vor und sag, in welchem Stockwerk der Unterricht ist.",
+        "en": "A new student can’t see the information card. Read the phone number digit by digit and say which floor the classroom is on."
+      },
+      "sourceKo": "한국어 교실 안내\n연습용 전화번호   010-4321-8765\n교실   2층",
+      "modelKo": "공일공, 사삼이일, 팔칠육오예요. 교실은 이 층에 있어요.",
+      "feedback": {
+        "ko": "전화번호의 0은 공, 2층의 2는 이로 읽어요. 전화번호 끝 네 자리도 거꾸로 읽지 않았는지 들어 보세요.",
+        "de": "Lies die Null in der Telefonnummer als 공 und die 2 in 2층 als 이. Hör nach, ob die letzten vier Ziffern in der richtigen Reihenfolge sind.",
+        "en": "Say 공 for zero in the number and 이 for the two in 2층. Check the order of the last four digits in your recording."
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L01.U08": [
+    {
+      "id": "L01.U08.objective1",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "같이 점심을 먹을 친구에게 카드에 있는 두 가지를 말하세요. 자기 입맛에 맞게 음식 이름을 바꿔도 돼요.",
+        "de": "Ihr wollt zusammen zu Mittag essen. Sag mithilfe der Karte, was du gern isst und was du nicht isst. Du kannst auch eigene Beispiele wählen.",
+        "en": "You’re having lunch with a friend. Tell them what you like and what you don’t eat. Use the card or choose foods that fit your own tastes."
+      },
+      "sourceKo": "좋아하는 음식   냉면\n먹지 않는 음식   고기",
+      "modelKo": "저는 냉면을 좋아해요. 고기는 안 먹어요.",
+      "feedback": {
+        "ko": "좋아하는 음식에는 좋아해요, 먹지 않는 음식에는 안 먹어요를 쓸 수 있어요.",
+        "de": "Mit 좋아해요 sagst du, was du magst. 안 먹어요 heißt, dass du etwas nicht isst.",
+        "en": "Use 좋아해요 to say what you like and 안 먹어요 to say what you don’t eat."
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L01.U09": [
+    {
+      "id": "L01.U09.objective1",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "수업을 신청하는 사람과 안내 직원 역할을 차례로 해 보세요. 날짜·요일·시간을 묻고, 직원이 되어 일정표대로 답하세요.",
+        "de": "Spiel zuerst die Person, die sich zum Kurs anmeldet, dann die Person am Schalter. Frag nach Datum, Wochentag und Uhrzeit. Antworte anhand des Plans.",
+        "en": "Play both the student signing up and the person at the desk. Ask for the date, day of the week, and time, then give the answers from the schedule."
+      },
+      "sourceKo": "한국어 수업\n6월 8일 (월)   14:30",
+      "modelKo": "수업은 며칠이에요? 무슨 요일이에요? 몇 시예요? / 유월 팔 일이에요. 월요일이에요. 오후 두 시 반이에요.",
+      "feedback": {
+        "ko": "며칠, 무슨 요일, 몇 시로 다른 정보를 물어요. 오후 두 시 반은 14:30이에요.",
+        "de": "며칠 fragt nach dem Datum, 무슨 요일 nach dem Wochentag und 몇 시 nach der Uhrzeit. 14:30 ist 오후 두 시 반.",
+        "en": "며칠 asks for the date, 무슨 요일 for the day, and 몇 시 for the time. 14:30 is 오후 두 시 반."
+      },
+      "responseMode": "recorded"
+    },
+    {
+      "id": "L01.U09.objective2",
+      "kind": "choice",
+      "role": "objective",
+      "skill": "reading",
+      "prompt": {
+        "ko": "이름표 주인의 수업 날짜를 달력에서 찾으세요. 그날 카페에서 사과 주스를 한 잔 사려면 얼마가 필요할까요? 날짜와 가격이 모두 맞는 답을 고르세요.",
+        "de": "Such auf dem Kalender das Kursdatum der Person mit dem Namensschild. Sie möchte an dem Tag einen Apfelsaft kaufen. Welche Antwort nennt das richtige Datum und den richtigen Preis?",
+        "en": "Use the name badge to find the learner’s class date on the calendar. They want an apple juice that day. Choose the correct date and price."
+      },
+      "sourceKo": "이름표  김아린 / 기초반\n6월 수업 달력  기초반 8일 · 회화반 9일\n카페 메뉴  커피 · 사과 주스\n가격표  커피 2,000원 · 사과 주스 2,500원",
+      "modelKo": "6월 8일 · 2,500원",
+      "feedback": {
+        "ko": "이름표는 기초반이에요. 달력에서 기초반은 8일이고, 가격표에서 사과 주스는 2,500원이에요.",
+        "de": "Auf dem Namensschild steht 기초반. Dieser Kurs ist am 8. Juni. Laut Preisschild kostet der Apfelsaft 2.500 Won.",
+        "en": "The name badge says 기초반. That class meets on June 8. The price list gives 2,500 won for the apple juice."
+      },
+      "choices": [
+        "6월 9일 · 2,500원",
+        "6월 8일 · 2,000원",
+        "6월 8일 · 2,500원"
+      ],
+      "answerIndex": 2
+    }
+  ],
+  "L02.U01": [
+    {
+      "id": "L02.U01.objective1",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "오랜만에 친구에게 전화했어요. 두 사람 역할로 어제 저녁과 지난 주말에 한 일을 서로 묻고 답하세요. 메모나 자신의 경험을 써도 돼요.",
+        "de": "Du telefonierst mit jemandem, den du länger nicht gesprochen hast. Spiel beide Rollen. Stellt euch gegenseitig Fragen zu gestern Abend und zum letzten Wochenende. Nimm die Notizen oder eigene Erlebnisse.",
+        "en": "You call a friend you haven’t spoken to in a while. Play both parts. Ask each other about yesterday evening and last weekend, then answer. Use the notes or your own experiences."
+      },
+      "sourceKo": "어제 저녁  집 · 영화\n지난 주말  공원 · 자전거",
+      "modelKo": "어제 저녁에 뭐 했어요? / 집에서 영화를 봤어요. 지난 주말에는 뭐 했어요? / 공원에서 자전거를 탔어요.",
+      "feedback": {
+        "ko": "두 사람이 번갈아 묻고 답했나요? 지난 일에는 봤어요, 탔어요처럼 과거 표현을 써요.",
+        "de": "Haben beide eine Frage gestellt und beantwortet? Für Vergangenes passen Formen wie 봤어요 und 탔어요.",
+        "en": "Did both speakers ask and answer a question? Use past forms such as 봤어요 and 탔어요 for things that have already happened."
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L02.U05": [
+    {
+      "id": "L02.U05.objective1",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "한국에 오려는 친구에게 지금 계절과 오늘 날씨를 알려 주세요. 내일 날씨도 메모를 보고 예상해 보세요.",
+        "de": "Jemand plant einen Besuch in Korea. Nenn die Jahreszeit und das heutige Wetter. Sag anhand der Notiz, welches Wetter du morgen erwartest.",
+        "en": "A friend is coming to Korea. Say what season it is and what the weather is like today. Use the note to predict tomorrow’s weather."
+      },
+      "sourceKo": "계절   겨울\n오늘   춥고 바람이 붊\n내일   눈이 올 가능성이 큼",
+      "modelKo": "지금은 겨울이에요. 오늘은 춥고 바람이 불어요. 내일은 눈이 오겠어요.",
+      "feedback": {
+        "ko": "겨울이라는 계절, 오늘 느끼는 날씨, 내일의 예상을 구별했나요? 내일 일은 눈이 오겠어요처럼 말할 수 있어요.",
+        "de": "Nenn die Jahreszeit, beschreib das Wetter heute und mach deutlich, dass das Wetter morgen eine Vorhersage ist, etwa mit 눈이 오겠어요.",
+        "en": "Name the season and describe today’s weather. Make it clear that tomorrow’s weather is a prediction, for example with 눈이 오겠어요."
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L02.U06": [
+    {
+      "id": "L02.U06.objective1",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "오늘 입을 옷을 고르고 있어요. 두 옷의 좋은 점과 아쉬운 점을 친구에게 말해 주세요. 코트 색깔의 장단점도 설명하고 어느 옷을 입을지 고르세요.",
+        "de": "Du überlegst, was du heute anziehen sollst. Beschreib die Vor- und Nachteile beider Kleidungsstücke. Was spricht für und gegen die Farbe des Mantels? Sag dann, welches Kleidungsstück du wählst.",
+        "en": "You’re deciding what to wear today. Tell a friend the advantages and drawbacks of each garment. Include what you like and dislike about the coat’s color, then choose one to wear."
+      },
+      "sourceKo": "흰 코트   따뜻해요 / 흰색이 예뻐요 / 조금만 더러워져도 보여요.\n파란 점퍼   가벼워요 / 얇아요.",
+      "modelKo": "흰 코트는 따뜻해요. 흰색이 예쁘지만 조금만 더러워져도 보여요. 파란 점퍼는 가볍지만 얇아요. 오늘은 추워서 코트를 입을래요.",
+      "feedback": {
+        "ko": "흰색은 예쁘지만 때가 잘 보여요. 파란 점퍼는 가볍지만 얇아요. 색과 옷에 관해 무엇이 좋고 무엇이 아쉬운지 구별했나요?",
+        "de": "Dir gefällt das Weiß, aber auf Weiß sieht man den Schmutz schnell. Die blaue Jacke ist leicht, aber dünn. Hast du sowohl die Farbe als auch die Kleidungsstücke verglichen?",
+        "en": "You like the white color, but it shows dirt easily. The blue jacket is light but thin. Did you weigh the color as well as the garments themselves?"
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L02.U07": [
+    {
+      "id": "L02.U07.objective1",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "어제 공원에 오지 않은 이유를 친구가 물어요. 못 한 일과 이유를 음성 메시지로 답하세요.",
+        "de": "Eine Freundin fragt, warum du gestern nicht im Park warst. Sag ihr in einer Sprachnachricht, was du nicht machen konntest und warum.",
+        "en": "A friend asks why you didn’t come to the park yesterday. Leave a voice message explaining what you couldn’t do and why."
+      },
+      "sourceKo": "어제 약속   공원에서 친구 만나기\n어제 몸 상태   다리가 아팠어요.",
+      "modelKo": "어제 다리가 아파서 공원에 못 갔어요. 미안해요.",
+      "feedback": {
+        "ko": "못 갔어요만으로는 이유를 알 수 없어요. 다리가 아파서처럼 몸 상태도 말해 주세요.",
+        "de": "못 갔어요 sagt, dass du nicht kommen konntest. Ergänze den Grund, zum Beispiel 다리가 아파서.",
+        "en": "못 갔어요 tells your friend you couldn’t go. Include the reason too, for example 다리가 아파서."
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L02.U08": [
+    {
+      "id": "L02.U08.objective1",
+      "kind": "choice",
+      "role": "objective",
+      "skill": "reading",
+      "prompt": {
+        "ko": "안내문을 읽으세요. 모임은 언제 시작하고, 참가자는 어디에서 이름을 쓰나요?",
+        "de": "Lies den Aushang. Wann beginnt das Treffen und wo trägst du deinen Namen ein?",
+        "en": "Read the notice. When does the meeting start, and where do you write your name?"
+      },
+      "sourceKo": "한국어 모임 안내\n오늘 모임은 오후 세 시에 시작합니다.\n일 층에서 이름을 씁니다. 모임은 이 층에서 합니다.",
+      "modelKo": "오후 세 시 · 일 층에서 이름을 써요.",
+      "feedback": {
+        "ko": "시작합니다 앞에 시작 시간이 있어요. 이름은 일 층에서 쓰고 모임에 참가하려면 이 층으로 가요.",
+        "de": "Vor 시작합니다 steht die Anfangszeit. Eintragen musst du dich auf Ebene 1. Das Treffen selbst ist auf Ebene 2.",
+        "en": "The time appears before 시작합니다. Sign in on level 1, then go to level 2 for the meeting."
+      },
+      "choices": [
+        "오후 세 시 · 일 층에서 이름을 써요.",
+        "오후 세 시 · 이 층에서 이름을 써요.",
+        "오전 세 시 · 일 층에서 이름을 써요."
+      ],
+      "answerIndex": 0
+    }
+  ],
+  "L03.U02": [
+    {
+      "id": "L03.U02.objective1",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "학교 행사에서 지난 학기 선생님을 만났어요. 학생과 선생님 역할을 번갈아 안부를 주고받으세요. 학생은 합니다체로 인사하고 선생님의 질문에도 답하세요.",
+        "de": "Bei einer Schulveranstaltung triffst du deine Lehrkraft vom letzten Semester wieder. Spiel beide Rollen. Begrüße die Lehrkraft als Schüler oder Schülerin im formellen Stil und beantworte auch ihre Gegenfrage.",
+        "en": "At a school event you meet your teacher from last semester. Play both roles. As the student, greet the teacher in the formal style, ask how they’ve been, and answer their question in return."
+      },
+      "sourceKo": "지난 학기 한국어 수업 · 오늘 학교 행사에서 선생님과 다시 만남",
+      "modelKo": "선생님, 오랜만입니다. 잘 지내셨습니까? / 네, 잘 지냈어요. 소피 씨는요? / 저도 잘 지냈습니다. 감사합니다.",
+      "feedback": {
+        "ko": "학생은 오랜만입니다, 잘 지내셨습니까, 잘 지냈습니다처럼 말할 수 있어요. 상대의 안부를 물은 뒤 자기 안부도 전했나요?",
+        "de": "Als Lernende oder Lernender kannst du 오랜만입니다, 잘 지내셨습니까 und 잘 지냈습니다 verwenden. Hast du nachgefragt und auch von dir erzählt?",
+        "en": "As the student, you might say 오랜만입니다, 잘 지내셨습니까, and 잘 지냈습니다. Did you ask after the other person and say how you’ve been?"
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L03.U03": [
+    {
+      "id": "L03.U03.objective1",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "방문객이 되어 도서관에서 시장까지 가는 길과 시간을 물으세요. 이번에는 길을 아는 사람이 되어 빠른 방법과 걸리는 시간을 알려 주세요.",
+        "de": "Frag als Ortsfremder nach dem Weg von der Bibliothek zum Markt und nach der Dauer. Antworte dann als jemand, der sich auskennt. Nenn die schnellere Verbindung und die Fahrzeit.",
+        "en": "As a visitor, ask how to get from the library to the market and how long it takes. Then give directions as a local. Name the faster way and say how long it takes."
+      },
+      "sourceKo": "도서관 앞 → 시장\n버스 10분    걸어서 25분",
+      "modelKo": "도서관에서 시장까지 어떻게 가요? 얼마나 걸려요? / 도서관 앞에서 버스를 타세요. 시장까지 버스로 십 분쯤 걸려요.",
+      "feedback": {
+        "ko": "출발지와 목적지를 묻고, 버스와 십 분을 함께 말했나요? 걸어서 가는 시간은 25분이에요.",
+        "de": "Sind Start und Ziel in der Frage klar? Für die schnellere Verbindung gehören 버스 und 십 분 zusammen. Zu Fuß wären es 25 Minuten.",
+        "en": "Did you identify the starting point and destination? The faster option is the bus and takes ten minutes. Walking takes 25."
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L03.U04": [
+    {
+      "id": "L03.U04.objective1",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "친구가 방금 먹어 본 비빔밥 맛이 어떠냐고 물어요. 메모를 보고 어떤 맛인지, 마음에 드는지 대답하세요.",
+        "de": "Du hast gerade dein Bibimbap probiert. Jemand fragt, wie es schmeckt. Beschreib mithilfe der Notiz den Geschmack und sag, wie es dir gefällt.",
+        "en": "You’ve just tasted your bibimbap. A friend asks how it is. Use the note to describe the flavor and say whether you like it."
+      },
+      "sourceKo": "내가 시킨 음식   비빔밥\n첫술을 먹어 보니   조금 매움 / 맛있음",
+      "modelKo": "비빔밥이 조금 매운데 맛있어요. 다음에도 이걸 먹을래요.",
+      "feedback": {
+        "ko": "조금 매워요는 맛을, 맛있어요는 먹어 본 사람의 평가를 알려 줘요. 둘 다 말했나요?",
+        "de": "조금 매워요 beschreibt die Schärfe. 맛있어요 sagt, dass es dir schmeckt. Enthält deine Antwort beides?",
+        "en": "조금 매워요 describes the heat. 맛있어요 gives your opinion of the dish. Did you include both?"
+      },
+      "responseMode": "recorded"
+    },
+    {
+      "id": "L03.U04.objective2",
+      "kind": "choice",
+      "role": "objective",
+      "skill": "reading",
+      "prompt": {
+        "ko": "문자와 메뉴 설명을 읽으세요. 소피가 먹을 수 있고 돈도 충분한 음식과 가격을 고르세요.",
+        "de": "Lies Sophies Nachricht und die Beschreibungen auf der Speisekarte. Welches Gericht kann sie essen und bezahlen? Wähle Gericht und Preis.",
+        "en": "Read Sophie’s message and the menu descriptions. Which dish can she eat and afford? Choose the dish and its price."
+      },
+      "sourceKo": "오늘의 메뉴\n비빔밥  7,000원 · 매운 고추장이 들어가요.\n잔치국수  6,000원 · 따뜻한 국물이에요. 맵지 않아요.\n\n소피의 문자\n오늘은 매운 음식을 못 먹어요. 점심값으로 6,000원이 있어요.",
+      "modelKo": "잔치국수 · 6,000원",
+      "feedback": {
+        "ko": "잔치국수 설명에는 맵지 않아요라고 쓰여 있어요. 가격은 소피가 가진 돈과 같아요.",
+        "de": "Laut Karte ist 잔치국수 mild und kostet genau die 6.000 Won, die Sophie dabeihat.",
+        "en": "The menu says 잔치국수 isn’t spicy. Its price matches the 6,000 won Sophie has."
+      },
+      "choices": [
+        "비빔밥 · 7,000원",
+        "잔치국수 · 7,000원",
+        "잔치국수 · 6,000원"
+      ],
+      "answerIndex": 2
+    }
+  ],
+  "L03.U05": [
+    {
+      "id": "L03.U05.objective1",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "새로 같이 살게 된 사람에게 평일 아침 일과를 이야기하세요. 메모나 자신의 습관을 이용해 세 가지 일을 시간 순서대로 말하세요.",
+        "de": "Erzähl deinem neuen Mitbewohner oder deiner neuen Mitbewohnerin, wie bei dir ein Werktagmorgen abläuft. Nenne drei Dinge in zeitlicher Reihenfolge. Die Notiz oder deine eigenen Gewohnheiten helfen dir.",
+        "en": "Tell your new housemate what a weekday morning looks like for you. Describe three things in order, using the note or your own routine."
+      },
+      "sourceKo": "평일 아침\n07:00 아침 식사   07:20 설거지   07:40 버스",
+      "modelKo": "평일에는 일곱 시에 아침을 먹어요. 먹은 후에 설거지를 해요. 일곱 시 사십 분에 버스를 타요.",
+      "feedback": {
+        "ko": "하루 있었던 일인지 평소 습관인지 알 수 있나요? 평일에는, 먹은 후에처럼 반복하는 때와 순서를 밝혀 주세요.",
+        "de": "Wird klar, dass es um deine Gewohnheiten geht? 평일에는 zeigt die Regelmäßigkeit, 먹은 후에 die Reihenfolge.",
+        "en": "Is it clear this is a routine? 평일에는 signals the recurring occasion and 먹은 후에 shows the order."
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L03.U06": [
+    {
+      "id": "L03.U06.objective1",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "prompt": {
+        "ko": "친구 역할로 오늘 집에 가도 되는지 물으세요. 집에 있는 사람 역할로 오늘은 어렵다고 말하고 이유를 설명하세요.",
+        "de": "Frag als Gast, ob du heute vorbeikommen darfst. Übernimm dann die andere Rolle. Sag freundlich ab und erkläre, warum es heute nicht geht.",
+        "en": "As the visitor, ask if you can come over today. Then play the person at home. Turn down the visit politely and explain why."
+      },
+      "sourceKo": "친구는 오늘 집에 놀러 오고 싶어요. 나는 감기에 걸려서 쉬어야 해요.",
+      "modelKo": "오늘 집에 놀러 가도 돼요? / 미안해요. 감기에 걸렸기 때문에 오늘은 좀 어려워요. 다음에 와 주세요.",
+      "feedback": {
+        "ko": "가도 돼요?는 허락을 구해요. 감기에 걸렸기 때문에처럼 이유를 덧붙이고, 오늘은 어렵다는 답을 했나요?",
+        "de": "Mit 가도 돼요? bittest du um Erlaubnis. Sag in deiner Antwort, warum es heute nicht geht, zum Beispiel mit 감기에 걸렸기 때문에.",
+        "en": "가도 돼요? asks permission. In your reply, say why a visit won’t work today, for example with 감기에 걸렸기 때문에."
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L04.U02": [
+    {
+      "id": "L04.U02.objective1",
+      "kind": "choice",
+      "role": "objective",
+      "skill": "reading",
+      "prompt": {
+        "ko": "아린의 초대장을 읽으세요. 집들이는 언제이고, 초대받은 사람은 지하철역에 도착하면 무엇을 해야 하나요?",
+        "de": "Lies Arins Einladung. Wann ist die Einweihungsfeier und was sollst du bei der Ankunft an der U-Bahn-Station tun?",
+        "en": "Read Arin’s invitation. When is the housewarming, and what should a guest do upon reaching the subway station?"
+      },
+      "sourceKo": "집들이 초대장\n이번 토요일 오후 여섯 시에 저희 새집으로 오세요.\n지하철역에 도착하면 문자를 주세요. 제가 데리러 갈게요.\n아린",
+      "modelKo": "토요일 여섯 시 · 역에 도착하면 아린에게 문자를 보내요.",
+      "feedback": {
+        "ko": "집들이는 토요일 여섯 시예요. 역에 도착한 사람이 문자를 보내면 아린이 데리러 가요.",
+        "de": "Die Feier ist am Samstag um sechs. Schreib Arin von der Station aus eine Nachricht, dann holt sie dich ab.",
+        "en": "The party is on Saturday at six. Send Arin a text from the station so she can pick you up."
+      },
+      "choices": [
+        "토요일 여섯 시 · 역에 도착하면 아린에게 전화해요.",
+        "토요일 여섯 시 · 역에 도착하면 아린에게 문자를 보내요.",
+        "일요일 여섯 시 · 집에 도착하면 아린에게 문자를 보내요."
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

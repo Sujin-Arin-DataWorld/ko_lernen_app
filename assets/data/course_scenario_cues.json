@@ -1,0 +1,22 @@
+{
+  "L01.U02": { "written": "소피: 그게 공책이에요?" },
+  "L01.U03": { "audio": [
+    { "speaker": "소피", "textKo": "크리스티안 씨, 지금 뭐 해요?", "voice": "female" }
+  ] },
+  "L01.U05": { "written": "소피: 우산이 어디에 있어요?" },
+  "L01.U06": { "written": "소피: 한국어 책은 얼마예요?" },
+  "L01.U07": { "audio": [
+    { "speaker": "직원", "textKo": "주문하시겠어요?", "voice": "male" }
+  ] },
+  "L01.U10": { "audio": [
+    { "speaker": "선생님", "textKo": "도서관에서 공부해요.", "voice": "female" }
+  ] },
+  "L03.U02": { "audio": [
+    { "speaker": "선생님", "textKo": "오랜만이에요. 잘 지냈어요?", "voice": "female" }
+  ] },
+  "L03.U04": { "audio": [
+    { "speaker": "직원", "textKo": "주문하시겠어요?", "voice": "male" },
+    { "speaker": "직원", "textKo": "뭐 드릴까요?", "voice": "male" }
+  ] },
+  "L06.U01": { "written": "크리스티안: 모임에서 한국어로 길게 말할 자신이 없어. 둘이서는 한국어로 이야기해 봤는데…" }
+}

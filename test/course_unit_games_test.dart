@@ -72,7 +72,7 @@ void main() {
     await tester.tap(
       find.descendant(
         of: find.widgetWithText(ListTile, '가구'),
-        matching: find.byType(IconButton),
+        matching: find.byIcon(Icons.volume_up_outlined),
       ),
     );
     await tester.pumpAndSettle();

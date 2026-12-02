@@ -1,0 +1,22 @@
+{
+  "id": "L01.U01.roleplay",
+  "role": "transfer",
+  "kind": "selfCheck",
+  "skill": "speaking",
+  "responseMode": "recorded",
+  "prompt": {
+    "ko": "새 짝의 소개를 들으세요. 짝의 이름을 불러 인사하고, 내 이름과 나라, 직업을 말해 보세요. 카드의 인물이 되어 말해도 돼요.",
+    "de": "Hör zu, wie sich deine neue Kurspartnerin vorstellt. Begrüße sie mit Namen und sag, wie du heißt, woher du kommst und was du beruflich machst. Du kannst auch die Rolle auf der Karte übernehmen.",
+    "en": "Listen to your new classmate. Greet her by name, then tell her your name, where you’re from and what you do. You can use the role on the card."
+  },
+  "sourceKo": "아린 · 한국 · 의사",
+  "modelKo": "마리아 씨, 안녕하세요. 저는 아린이에요. 한국 사람이에요. 의사예요.",
+  "feedback": {
+    "ko": "녹음한 답에서 짝의 이름이 마리아인지 확인하세요. 내 이름과 나라, 직업도 들리나요?",
+    "de": "Hör dir deine Antwort an. Hast du Maria mit ihrem Namen begrüßt? Kannst du deinen eigenen Namen, dein Herkunftsland und deinen Beruf hören?",
+    "en": "Listen back. Did you greet Maria by name? Can you hear your own name, where you’re from and what you do?"
+  },
+  "partnerAudio": [
+    { "textKo": "안녕하세요. 저는 마리아예요. 회사원이에요.", "speaker": "마리아", "voice": "female" }
+  ]
+}

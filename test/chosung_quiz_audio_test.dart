@@ -9,6 +9,7 @@ import 'package:ko_lernen_app/services/storage_service.dart';
 import 'package:ko_lernen_app/theme.dart';
 import 'package:ko_lernen_app/widgets/sori/card.dart';
 import 'package:ko_lernen_app/widgets/sori/speakable.dart';
+
 import 'support/sori_speech_stubs.dart';
 
 void main() {
@@ -47,6 +48,7 @@ void main() {
         Vocab(
           id: 'cq-1',
           korean: '사과',
+          voice: 'female',
           romanization: 'sagwa',
           german: 'Apfel',
           english: 'apple',
@@ -70,6 +72,12 @@ void main() {
   });
 
   testWidgets('정답을 맞히면 공개 직후 1회 자동으로 읽고, 카드 탭으로도 재생할 수 있다', (tester) async {
+    final voices = <String>[];
+    final speak = SoriSpeech.speakImpl;
+    SoriSpeech.speakImpl = (text, voice) {
+      voices.add(voice);
+      return speak(text, voice);
+    };
     await tester.pumpWidget(host());
     await tester.pump();
     await tester.enterText(find.byType(TextField), '사과');
@@ -81,6 +89,7 @@ void main() {
     expect(find.byType(SoriSpeakable), findsOneWidget);
     final indicator = find.byKey(const Key('chosung-quiz-speak'));
     expect(indicator, findsOneWidget, reason: '공개 후에는 좌상단 인디케이터가 있어야 한다');
+    expect(tester.widget<SoriSpeechIndicator>(indicator).voice, 'female');
     // 인디케이터는 _QuizCard의 Stack 안에서 SoriCard 와 형제다 — 그 Stack
     // 조상 안에서 SoriCard 를 찾는다(speech_indicator_placement_test.dart
     // 하네스와 같은 패턴).
@@ -99,6 +108,7 @@ void main() {
     await tester.tap(find.byType(SoriSpeakable));
     await tester.pump();
     expect(stub.spoken, ['사과', '사과'], reason: '탭 재생은 자동 읽기에 더해 추가로 들린다');
+    expect(voices, ['female', 'female']);
     // 정답 제출은 700ms 뒤 다음 문항으로 넘어가는 Future.delayed를 예약한다
     // (chosung_quiz_screen.dart _submit) — 테스트 종료 전에 흘려보내지 않으면
     // "Timer is still pending" 프레임워크 불변식 검사에 걸린다.

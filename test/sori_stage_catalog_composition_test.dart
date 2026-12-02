@@ -3,6 +3,7 @@ import 'dart:async';
 import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
+import 'package:ko_lernen_app/services/course_activity_scope.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -59,13 +60,14 @@ void main() {
       final controller = LearningFocusController()..value = focus;
       addTearDown(controller.dispose);
       final opened = <(String?, String)>[];
+      final modes = <Object?>[];
       await tester.pumpWidget(
         catalogTestApp(
           locale: 'de',
           scale: scale,
           showAll: false,
           controller: controller,
-          onOpen: (destination, id) => opened.add((id, destination.route)),
+          onOpen: (destination, id) { opened.add((id, destination.route)); modes.add(destination.arguments); },
         ),
       );
       await tester.pumpAndSettle();
@@ -109,6 +111,16 @@ void main() {
       await tester.tap(reviewTile);
       await tester.pumpAndSettle();
       expect(opened.last, (review.id, review.route));
+      expect(modes.last, CourseActivityMode.guided);
+      final free = find.byKey(const ValueKey('course-shelf-free-mode'));
+      await tester.ensureVisible(free);
+      await tester.tap(free);
+      await tester.pumpAndSettle();
+      final freeReview = find.byKey(const ValueKey('free-learning-tile-srs'));
+      await tester.ensureVisible(freeReview);
+      await tester.tap(freeReview);
+      await tester.pumpAndSettle();
+      expect(modes.last, CourseActivityMode.free);
       expect(shelf, findsOneWidget);
       final back = find.descendant(
         of: shelf,
@@ -340,7 +352,7 @@ void main() {
             await tester.tap(start);
             await tester.pumpAndSettle();
             expect(routes.last.name, game.value);
-            expect(routes.last.arguments, isNull);
+            expect(routes.last.arguments, CourseActivityMode.guided);
             await tester.tap(find.byType(BackButton));
             await tester.pumpAndSettle();
           }

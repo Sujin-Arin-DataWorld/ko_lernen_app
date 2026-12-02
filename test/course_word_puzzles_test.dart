@@ -8,6 +8,10 @@ import 'package:ko_lernen_app/models/vocab.dart';
 import 'package:ko_lernen_app/screens/kkeunmari_screen.dart';
 import 'package:ko_lernen_app/screens/silben_kreuz_screen.dart';
 import 'package:ko_lernen_app/services/kkeunmari_engine.dart';
+import 'package:ko_lernen_app/services/course_crosswords.dart'
+    show courseArcadeCrosswords, restoreCourseCrosswords;
+import 'package:ko_lernen_app/services/hangul_util.dart';
+import 'package:ko_lernen_app/widgets/sori/chosung_hint.dart';
 import 'package:ko_lernen_app/services/practice_history_store.dart';
 import 'package:ko_lernen_app/services/storage_service.dart';
 import 'package:ko_lernen_app/services/tts_canonical_manifest.dart';
@@ -34,6 +38,7 @@ void main() {
         for (final w in words as List)
           Vocab(
             korean: w['ko'],
+            voice: w['voice'] ?? 'auto',
             german: w['de'],
             english: w['en'],
             romanization: '',
@@ -61,9 +66,12 @@ void main() {
   test('all published word decks use only legal crossings and verified noun links with known audio', () async {
     final puzzles = <String>{};
     final chains = <String>{};
-    final spoken = <String>{};
+    final spoken = <(String, String)>{};
     for (final entry in decks.entries) {
       final byKo = {for (final w in entry.value) w.korean: w};
+      for (final word in entry.value) {
+        spoken.add((word.korean, word.voice));
+      }
       final crossword = courseCrossword(entry.key, entry.value);
       if (crossword != null) {
         puzzles.add(entry.key);
@@ -77,7 +85,8 @@ void main() {
           expect(w.meaningFor('en'), byKo[w.answer]!.english);
           expect(w.meaningFor('de'), byKo[w.answer]!.german);
           expect(w.exampleKoSpoken, isEmpty);
-          spoken.add(w.answer);
+          expect(w.voice, byKo[w.answer]!.voice);
+          spoken.add((w.answer, w.voice));
         }
       }
       final source = courseWordChainSource(entry.key, entry.value);
@@ -87,20 +96,97 @@ void main() {
         for (final w in pool) {
           expect(source.meaningFor(w.word, 'en'), byKo[w.word]!.english);
           expect(source.meaningFor(w.word, 'de'), byKo[w.word]!.german);
-          spoken.add(w.word);
+          expect(source.voices[w.word], byKo[w.word]!.voice);
+          spoken.add((w.word, source.voices[w.word]!));
         }
       }
     }
-    expect(decks, hasLength(101));
+    expect(decks, hasLength(110));
     expect(puzzles, {'L11.U09'});
     expect(chains, {'L05.U06', 'L07.U03'});
-    for (final word in spoken) {
+    for (final (word, voice) in spoken) {
       final key = TtsCacheKey.forRequest(
-        voice: TtsVoicePolicy.resolve(text: word),
+        voice: TtsVoicePolicy.resolve(text: word, voice: voice),
         text: word,
       );
       expect(await TtsCanonicalManifest.contains(key), isTrue, reason: word);
     }
+  });
+
+  test('all 110 cumulative scopes use taught clues, legal crossings and verified noun links', () {
+    final words = <Vocab>[];
+    final chainUnits = <String>[];
+    final crosswordUnits = <String>[];
+    final initialsByClue = <(String, String, String), String>{};
+    for (final entry in decks.entries) {
+      words.insertAll(0, entry.value);
+      final byKo = {for (final word in words.reversed) word.korean: word};
+      for (final word in entry.value) {
+        for (final mode in HintMode.values) {
+          expect(
+            buildChosungHintPlan(word.korean, mode).revealsAnswer,
+            isFalse,
+            reason: word.id,
+          );
+        }
+        for (final lang in ['de', 'en']) {
+          final clue = (
+            lang,
+            extractChosung(word.korean),
+            word.translationFor(lang).trim().toLowerCase(),
+          );
+          expect(
+            initialsByClue.putIfAbsent(clue, () => word.korean),
+            word.korean,
+            reason: '$clue',
+          );
+        }
+      }
+      final source = courseWordChainSource(entry.key, words);
+      final pool = source.wordChainPool(dictionary);
+      for (final w in pool) {
+        expect(source.voices[w.word], byKo[w.word]!.voice);
+      }
+      if (KkeunmariEngine.hasChain(pool)) {
+        chainUnits.add(entry.key);
+        final start = KkeunmariEngine.pickStart(source: pool);
+        expect(
+          KkeunmariEngine.nextCountFor(start.last, {start.word}, source: pool),
+          greaterThan(0),
+        );
+        expect(pool.every((word) => byKo.containsKey(word.word)), isTrue);
+      }
+      final puzzles = courseArcadeCrosswords(words);
+      if (puzzles.isNotEmpty) {
+        crosswordUnits.add(entry.key);
+      }
+      for (final p in puzzles) {
+        expect(p.solution.values, unorderedEquals(p.pool));
+        expect(
+          p.memberships.values.where((group) => group.length == 2),
+          hasLength(2),
+        );
+        for (final w in p.words) {
+          expect(w.english, byKo[w.answer]!.english);
+          expect(w.german, byKo[w.answer]!.german);
+          expect(w.voice, byKo[w.answer]!.voice);
+          for (final (i, cell) in w.cells.indexed) {
+            expect(p.solution[cell], w.answer[i]);
+          }
+        }
+      }
+      if (puzzles.isNotEmpty) {
+        final sample = puzzles.first;
+        expect(
+          restoreCourseCrosswords([sample.id], decks)[sample.id]?.solution,
+          sample.solution,
+        );
+      }
+    }
+    expect(crosswordUnits, hasLength(103));
+    expect(crosswordUnits.first, 'L00.U08');
+    expect(chainUnits, hasLength(101));
+    expect(chainUnits.first, 'L01.U01');
   });
 
   Future<void> openWords(

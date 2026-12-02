@@ -13307,6 +13307,25 @@ class AppL10nDe extends AppL10n {
   String get courseStudyTitle => 'Lernpfad Koreanisch';
 
   @override
+  String get courseScenarioToday => 'Szene des Tages';
+
+  @override
+  String get courseActivityFree => 'Frei üben';
+
+  @override
+  String get courseActivityEmpty =>
+      'Für diese Aktivität brauchst du mehr Material aus deinen Einheiten.';
+
+  @override
+  String get courseObjectivePractice => 'Übungen zum Lernziel';
+
+  @override
+  String get courseCoreWords => 'Grundwortschatz';
+
+  @override
+  String get courseAdditionalWords => 'Erweiterter Wortschatz';
+
+  @override
   String get courseStudyBrowse => 'Alle Stufen erkunden';
 
   @override

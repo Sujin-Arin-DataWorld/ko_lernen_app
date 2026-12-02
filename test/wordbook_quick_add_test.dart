@@ -65,6 +65,38 @@ void main() {
     );
   });
 
+  test(
+    'the two meanings of 가구 reopen with their original bilingual glosses',
+    () async {
+      final furniture = ExtractedWord.manual(
+        korean: '가구',
+        translationDe: 'Möbel',
+        translationEn: 'furniture',
+      );
+      final household = ExtractedWord.manual(
+        korean: '가구',
+        translationDe: 'Haushalt',
+        translationEn: 'household',
+        sourceUnitId: 'L10.U02',
+      );
+      for (final word in [furniture, household, household]) {
+        await CustomPackService.quickAdd(defaultPackName: 'Wörter', word: word);
+      }
+      final saved = CustomPackService.getById(CustomPackService.quickPackId)!
+          .words;
+      expect(saved.map((word) => word.translationFor('en')), [
+        'furniture',
+        'household',
+      ]);
+      expect(saved.last.translationFor('de'), 'Haushalt');
+      expect(saved.last.sourceUnitId, 'L10.U02');
+      expect(
+        CustomPackService.containsKorean('가구', sourceUnitId: 'L01.U01'),
+        isFalse,
+      );
+    },
+  );
+
   test('containsKorean follows the quick-save pack', () async {
     expect(CustomPackService.containsKorean('사과'), isFalse);
     await CustomPackService.quickAdd(

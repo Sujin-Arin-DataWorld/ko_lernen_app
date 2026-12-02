@@ -97,6 +97,7 @@ class ChosungQuizScreen extends StatefulWidget {
     List<Vocab>? deck,
     this.source,
     this.courseWordPractice = false,
+    this.courseArcade = false,
     this.vocabLoader,
   }) : assert(deck == null || source == null),
        _deck = deck;
@@ -105,10 +106,15 @@ class ChosungQuizScreen extends StatefulWidget {
   final List<Vocab>? _deck;
   final VocabDeckSource? source;
   final bool courseWordPractice;
+  final bool courseArcade;
   List<Vocab>? get deck => source?.chosung ?? _deck;
 
   /// Optional deterministic seam. Production keeps [DataLoader.loadVocab].
   final Future<List<Vocab>> Function()? vocabLoader;
+
+  static bool supports(Vocab word) =>
+      word.korean.trim().isNotEmpty &&
+      word.korean.runes.every((c) => (c >= 0xAC00 && c <= 0xD7A3) || c == 0x20);
 
   @override
   State<ChosungQuizScreen> createState() => _ChosungQuizScreenState();
@@ -120,7 +126,9 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
         WidgetsBindingObserver,
         GameResultRecovery<ChosungQuizScreen>,
         StudyEvidenceRecovery<ChosungQuizScreen> {
-  static const int _roundSize = 10;
+  int get _roundSize => (widget.courseArcade || widget.courseWordPractice)
+      ? min(10, _deck.length)
+      : 10;
 
   // ── 코치마크 타겟 ──
   final GlobalKey _quizCardKey = GlobalKey();
@@ -207,7 +215,9 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
-    _level = widget.courseWordPractice && widget.deck?.isNotEmpty == true
+    _level =
+        (widget.courseWordPractice || widget.courseArcade) &&
+            widget.deck?.isNotEmpty == true
         ? widget.deck!.first.level.toUpperCase()
         : learnerLevelDisplayForStoredCode(Storage.userLevelCode);
     _load();
@@ -289,13 +299,7 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
     // C1/C2 vocabulary is intentionally phrase-based. Spaces are rendered as
     // literal hint separators and remain typeable with the system keyboard
     // used above A2.
-    final compatible = source
-        .where(
-          (v) => v.korean.runes.every(
-            (c) => (c >= 0xAC00 && c <= 0xD7A3) || c == 0x20,
-          ),
-        )
-        .toList();
+    final compatible = source.where(ChosungQuizScreen.supports).toList();
     final filtered =
         compatible
             .where(
@@ -468,7 +472,7 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
     // 2.9 잔여 — 답 공개 직후(정/오답 무관) 정답 단어를 1회 자동으로 읽는다.
     // 카드 좌상단 인디케이터(_QuizCard)·탭 재생(SoriSpeakable)과 같은
     // word 텍스트를 쓰므로 in-flight dedupe 로 탭=정지 계약이 성립한다.
-    SoriSpeech.speak(card.korean);
+    SoriSpeech.speak(card.korean, voice: card.voice);
     // Persistenz + Haptik
     if (ok) {
       SoundService.correct();
@@ -526,7 +530,7 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
     });
     HapticService.selectionClick();
     // 2.9 잔여 — 스킵도 정답 공개이므로 동일하게 1회 자동으로 읽는다.
-    SoriSpeech.speak(card.korean);
+    SoriSpeech.speak(card.korean, voice: card.voice);
     if (!widget.courseWordPractice) {
       Storage.incChosungWrong();
     }
@@ -642,7 +646,7 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
   }
 
   String? _recommendation(AppL10n t) {
-    if (_roundDurationsMs.isEmpty) return null;
+    if (_roundDurationsMs.isEmpty || widget.courseArcade) return null;
     final accuracy = _roundCorrect / _roundSize;
     final levels = LearnerLevel.values.map((level) => level.display).toList();
     final idx = levels.indexOf(_level);
@@ -714,7 +718,9 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
   @override
   Widget build(BuildContext context) {
     if (widget.courseWordPractice && _roundComplete) {
-      return CourseGameResult(score: AppL10n.of(context).quizScore(_roundCorrect, _roundSize));
+      return CourseGameResult(
+        score: AppL10n.of(context).quizScore(_roundCorrect, _roundSize),
+      );
     }
     final presentation = _presentation;
     final title = AppL10n.of(context).gameChosungTitle;
@@ -763,7 +769,7 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
     }
 
     final card = _card;
-    final showPad = _level == 'A1' || _level == 'A2';
+    final showPad = _level == 'PRE-A1' || _level == 'A1' || _level == 'A2';
     final roundPos =
         (_roundIndex.clamp(0, _roundSize)) + (_roundComplete ? 0 : 1);
     final roundProgress = _roundComplete
@@ -778,16 +784,21 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
             !_roundComplete && (_roundIndex > 0 || _state != _State.waiting),
       ),
       actions: [
-        // 현재 글자를 내 단어장에 담기.
-        AddToWordbookButton(
-          korean: card.korean,
-          translationDe: card.german,
-          romanization: card.romanization,
-          posDe: card.posDe,
-          exampleKorean: card.exampleKorean,
-          exampleDe: card.exampleGerman,
-          compact: true,
-        ),
+        // Saving the revealed word preserves the lesson's contextual meaning.
+        if (!widget.courseArcade || _state != _State.waiting)
+          AddToWordbookButton(
+            korean: card.korean,
+            translationDe: card.german,
+            translationEn: card.english,
+            source: card.courseUnitId.isEmpty ? null : 'course_word',
+            sourceUnitId: card.courseUnitId,
+            audioVoice: card.voice,
+            romanization: card.romanization,
+            posDe: card.posDe,
+            exampleKorean: card.exampleKorean,
+            exampleDe: card.exampleGerman,
+            compact: true,
+          ),
       ],
       padding: const EdgeInsets.fromLTRB(18, 8, 18, 16),
       child: Column(
@@ -806,7 +817,8 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
                   // ── 레벨 선택 ──────────────────────────────────────────
                   SoriChromeRow(
                     key: _levelRowKey,
-                    onFilterTap: widget.courseWordPractice
+                    onFilterTap:
+                        widget.courseWordPractice || widget.courseArcade
                         ? null
                         : () => _showLevelFilter(t, presentation),
                     filterKey: const Key('chosung-level-selector'),
@@ -816,7 +828,7 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
                       label:
                           '${t.chosungCorrectCount(_correct)}. ${t.chosungWrongCount(_wrong)}. ${t.gameRoundProgress(roundPos, _roundSize)}',
                       child: Text(
-                        '$_level · ${_levelCounts[_level] ?? 0}',
+                        '$_level · ${widget.courseArcade ? _deck.length : _levelCounts[_level] ?? 0}',
                         style: SoriTextTheme.of(context).meta,
                       ),
                     ),
@@ -854,6 +866,7 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
                       key: _quizCardKey,
                       child: _QuizCard(
                         word: card.korean,
+                        voice: card.voice,
                         mode: _mode,
                         translation: card.translationFor(
                           Localizations.localeOf(context).languageCode,
@@ -1220,6 +1233,7 @@ class _JamoPad extends StatelessWidget {
 // 재설계: 플랫 "ㅇㅏㅃㅏ" 텍스트 → 음절 스캐폴드(초성/중성/종성 슬롯). 채울 칸은
 // 점선 박스 + 모음/받침 라벨. 뜻은 힌트 게이트 없이 항상 표시(= 단서).
 class _QuizCard extends StatelessWidget {
+  final String voice;
   final String word; // 정답 한국어
   final HintMode mode;
   final String translation;
@@ -1227,6 +1241,7 @@ class _QuizCard extends StatelessWidget {
 
   const _QuizCard({
     required this.word,
+    required this.voice,
     required this.mode,
     required this.translation,
     required this.state,
@@ -1277,6 +1292,7 @@ class _QuizCard extends StatelessWidget {
                 switch (state) {
                   _State.correct => SoriSpeakable(
                     text: word,
+                    voice: voice,
                     child: Text(
                       word,
                       style: SoriTextTheme.of(context).caption.copyWith(
@@ -1288,6 +1304,7 @@ class _QuizCard extends StatelessWidget {
                   ),
                   _State.wrong => SoriSpeakable(
                     text: word,
+                    voice: voice,
                     child: Column(
                       children: [
                         Text(
@@ -1330,6 +1347,7 @@ class _QuizCard extends StatelessWidget {
               child: SoriSpeechIndicator(
                 key: const Key('chosung-quiz-speak'),
                 text: word,
+                voice: voice,
               ),
             ),
         ],

@@ -14,6 +14,10 @@ import 'services/pack_completion_owner.dart';
 import 'services/vocab_pack_finish_coordinator.dart';
 import 'services/learning_journey.dart';
 import 'screens/phase_task_screen.dart';
+import 'screens/course_scenario_screen.dart';
+import 'services/course_activity_scope.dart';
+import 'services/review_deck_service.dart';
+import 'widgets/course_activity_entry.dart';
 
 import 'dart:async';
 
@@ -851,6 +855,10 @@ class _KoLernenAppState extends State<KoLernenApp> with WidgetsBindingObserver {
               settings: settings,
             );
           }
+          if (courseActivityRoutes.contains(name) &&
+              (settings.arguments == null || settings.arguments == CourseActivityMode.guided)) {
+            return SoriTransitions.page((_) => CourseActivityEntry(route: name), settings: settings);
+          }
           switch (name.startsWith('/dancheong-entry?')
               ? '/dancheong-entry'
               : settings.name) {
@@ -1120,8 +1128,9 @@ class _KoLernenAppState extends State<KoLernenApp> with WidgetsBindingObserver {
                 settings: settings,
               );
             case '/calligraphy':
+              final letter = settings.arguments;
               return SoriTransitions.page(
-                (_) => const DailyCalligraphyRouteScreen(),
+                (_) => DailyCalligraphyRouteScreen(character: letter is String ? letter : null),
                 settings: settings,
               );
             case '/practice':
@@ -1189,6 +1198,7 @@ class _KoLernenAppState extends State<KoLernenApp> with WidgetsBindingObserver {
               return SoriTransitions.page(
                 (_) => const ReviewSessionScreen(
                   feedbackContentId: 'today_review',
+                  reviewableLoader: ReviewDeckService.workbookTodayWords,
                 ),
                 settings: settings,
               );
@@ -1472,6 +1482,12 @@ class _KoLernenAppState extends State<KoLernenApp> with WidgetsBindingObserver {
               final gyeId = settings.arguments as String? ?? '';
               return SoriTransitions.page(
                 (_) => GyeMembersScreen(gyeId: gyeId),
+                settings: settings,
+              );
+            case '/course/scenario':
+              final unitId = settings.arguments;
+              return SoriTransitions.page(
+                (_) => CourseScenarioScreen(unitId: unitId is String ? unitId : null),
                 settings: settings,
               );
             case '/course/study':

@@ -22524,6 +22524,42 @@ abstract class AppL10n {
   /// **'Lernpfad Koreanisch'**
   String get courseStudyTitle;
 
+  /// No description provided for @courseScenarioToday.
+  ///
+  /// In de, this message translates to:
+  /// **'Szene des Tages'**
+  String get courseScenarioToday;
+
+  /// No description provided for @courseActivityFree.
+  ///
+  /// In de, this message translates to:
+  /// **'Frei üben'**
+  String get courseActivityFree;
+
+  /// No description provided for @courseActivityEmpty.
+  ///
+  /// In de, this message translates to:
+  /// **'Für diese Aktivität brauchst du mehr Material aus deinen Einheiten.'**
+  String get courseActivityEmpty;
+
+  /// No description provided for @courseObjectivePractice.
+  ///
+  /// In de, this message translates to:
+  /// **'Übungen zum Lernziel'**
+  String get courseObjectivePractice;
+
+  /// No description provided for @courseCoreWords.
+  ///
+  /// In de, this message translates to:
+  /// **'Grundwortschatz'**
+  String get courseCoreWords;
+
+  /// No description provided for @courseAdditionalWords.
+  ///
+  /// In de, this message translates to:
+  /// **'Erweiterter Wortschatz'**
+  String get courseAdditionalWords;
+
   /// No description provided for @courseStudyBrowse.
   ///
   /// In de, this message translates to:

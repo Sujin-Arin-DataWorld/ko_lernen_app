@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:crypto/crypto.dart';
+import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:shared_preferences_platform_interface/shared_preferences_platform_interface.dart';
 
@@ -204,6 +205,8 @@ class CourseStudyProgress {
 /// The legacy, cloud-reconciled mastery graph remains the authority for its own
 /// evidence; it is projected on read and is never rewritten by this store.
 final class CourseStudyProgressStore {
+  static final _activityChanges = ValueNotifier<int>(0);
+  static ValueListenable<int> get activityChanges => _activityChanges;
   CourseStudyProgressStore({
     CatalogHistoryLease? lease,
     DateTime Function()? clock,
@@ -294,6 +297,9 @@ final class CourseStudyProgressStore {
         state._read(raw);
       }
       if (change != null) {
+        final current = state.currentUnitId;
+        final introduced = current != null && state.introduced(current);
+        final story = state.storyCompleted;
         final before = state._encode();
         change(state);
         final after = state._encode();
@@ -318,6 +324,11 @@ final class CourseStudyProgressStore {
             _nativeWrite = null;
           }
           _assertCurrent();
+          if (current != state.currentUnitId ||
+              story != state.storyCompleted ||
+              (current != null && introduced != state.introduced(current))) {
+            _activityChanges.value++;
+          }
         }
       }
       return state;

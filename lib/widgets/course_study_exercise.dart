@@ -24,7 +24,7 @@ Future<bool> speakCourseStudyLine(CourseStudyAudio line, bool slow) =>
     TtsService.speak(
       line.textKo,
       voice: line.voice,
-      rateMultiplier: slow ? 0.65 : 1,
+      rateMultiplier: line.rateMultiplier * (slow ? 0.65 : 1),
       completionTimeout: Duration(
         seconds: (30 + line.textKo.runes.length * 2).clamp(30, 900),
       ),
@@ -217,6 +217,8 @@ class CourseStudyExercise extends StatefulWidget {
     this.reviewLesson,
     this.resumeIncorrect = false,
     this.allowNextAfterReview = false,
+    this.recordSpokenResponse = false,
+    this.partnerCues,
     this.createRecorder = RecordPronunciationRecorder.new,
     this.speak = speakCourseStudyLine,
   });
@@ -227,6 +229,8 @@ class CourseStudyExercise extends StatefulWidget {
   final String? reviewLesson;
   final bool resumeIncorrect;
   final bool allowNextAfterReview;
+  final bool recordSpokenResponse;
+  final List<CourseStudyAudio>? partnerCues;
   final PronunciationRecorder Function() createRecorder;
   final CourseStudySpeak speak;
 
@@ -235,6 +239,8 @@ class CourseStudyExercise extends StatefulWidget {
 }
 
 class _CourseStudyExerciseState extends State<CourseStudyExercise> {
+  List<CourseStudyAudio> get _partner =>
+      widget.partnerCues ?? widget.item.partnerAudio;
   final _text = TextEditingController();
   int? _choice;
   bool _heard = false;
@@ -287,7 +293,7 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
     FocusScope.of(context).unfocus();
     final item = widget.item;
     if (item.kind == 'selfCheck') {
-      if (_turn + 1 < item.partnerAudio.length + (item.learnerOpens ? 1 : 0)) {
+      if (_turn + 1 < _partner.length + (item.learnerOpens ? 1 : 0)) {
         setState(() {
           _turn++;
           _heard = false;
@@ -318,14 +324,19 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
     final item = widget.item;
     final lang = Localizations.localeOf(context).languageCode;
     final partnerIndex = _turn - (item.learnerOpens ? 1 : 0);
-    final partner = item.partnerAudio;
+    final partner = _partner;
     final lines = partner.isNotEmpty && partnerIndex >= 0
         ? [partner[partnerIndex]]
         : item.audio;
     final listening = lines.isNotEmpty;
-    final recorded = item.responseMode == 'recorded';
+    final recorded =
+        item.responseMode == 'recorded' ||
+        (widget.recordSpokenResponse &&
+            item.skill == 'speaking' &&
+            item.kind == 'selfCheck');
     final moreTurns = _turn + 1 < partner.length + (item.learnerOpens ? 1 : 0);
     final spoken =
+        !recorded &&
         item.kind == 'selfCheck' &&
         (item.responseMode == 'spoken' ||
             (item.responseMode == null &&

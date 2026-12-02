@@ -121,7 +121,12 @@ class CoursePracticeAuthoringTest(unittest.TestCase):
         words = practice.read_json(practice.DATA / "course_practice_words.json")
         for cards in words.values():
             for card in cards:
-                pairs.add((generate_tts.auto_voice(card["ko"]), card["ko"]))
+                pairs.add((card.get("voice") or generate_tts.auto_voice(card["ko"]), card["ko"]))
+        for _, line in generate_tts.course_conversation_audio(
+            practice.read_json(practice.DATA / "course_intro_roleplay.json"),
+            practice.read_json(practice.DATA / "course_scenario_cues.json")
+        ):
+            pairs.add((line["voice"], line["textKo"]))
         receipt = practice.ROOT / "docs/curriculum/level_canon/course_audio_files.csv"
         with receipt.open(encoding="utf-8-sig", newline="") as stream:
             rows = list(csv.DictReader(stream))
@@ -149,7 +154,10 @@ class CoursePracticeAuthoringTest(unittest.TestCase):
             unit = self.units[uid]
             for lang in ("de", "en"):
                 field = r[f"source_{lang}_ui"]
-                if field == "lesson." + lang:
+                if field == "reading":
+                    self.assertIn(r["ko"], [card["text"] for card in unit["reading"]])
+                    source = r["ko"]
+                elif field == "lesson." + lang:
                     source = unit["lesson"][lang]
                 else:
                     role, key, *index = field.removeprefix(uid + ".").split(".")
@@ -160,7 +168,7 @@ class CoursePracticeAuthoringTest(unittest.TestCase):
                 self.assertIn(r["attested_form"], quote, (uid, r["ko"]))
         for uid in words:
             unit = self.units[uid]
-            for example in unit["sentenceGame"]:
+            for example in unit.get("sentenceGame", []):
                 for lang in ("ko", "de", "en"):
                     self.assertIn(example["targetKo"], unit["lesson"][lang], uid)
 

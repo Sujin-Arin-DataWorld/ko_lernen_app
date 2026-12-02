@@ -1,4 +1,208 @@
 {
+  "L00.U01": [
+    {
+      "ko": "아이",
+      "de": "Kind",
+      "en": "child",
+      "voice": "female"
+    }
+  ],
+  "L00.U02": [
+    {
+      "ko": "나무",
+      "de": "Baum",
+      "en": "tree",
+      "voice": "female"
+    },
+    {
+      "ko": "거미",
+      "de": "Spinne",
+      "en": "spider",
+      "voice": "female"
+    },
+    {
+      "ko": "모기",
+      "de": "Mücke",
+      "en": "mosquito",
+      "voice": "female"
+    },
+    {
+      "ko": "가수",
+      "de": "Sängerin oder Sänger",
+      "en": "singer",
+      "voice": "female"
+    }
+  ],
+  "L00.U03": [
+    {
+      "ko": "바다",
+      "de": "Meer",
+      "en": "sea",
+      "voice": "female"
+    },
+    {
+      "ko": "기차",
+      "de": "Zug",
+      "en": "train",
+      "voice": "female"
+    },
+    {
+      "ko": "포도",
+      "de": "Weintrauben",
+      "en": "grapes",
+      "voice": "female"
+    },
+    {
+      "ko": "피아노",
+      "de": "Klavier",
+      "en": "piano",
+      "voice": "female"
+    }
+  ],
+  "L00.U04": [
+    {
+      "ko": "우유",
+      "de": "Milch",
+      "en": "milk",
+      "voice": "female"
+    },
+    {
+      "ko": "여우",
+      "de": "Fuchs",
+      "en": "fox",
+      "voice": "female"
+    },
+    {
+      "ko": "야구",
+      "de": "Baseball",
+      "en": "baseball",
+      "voice": "female"
+    },
+    {
+      "ko": "시계",
+      "de": "Uhr",
+      "en": "clock or watch",
+      "voice": "female"
+    }
+  ],
+  "L00.U05": [
+    {
+      "ko": "과자",
+      "de": "Knabberzeug oder Gebäck",
+      "en": "snack or cookie",
+      "voice": "female"
+    },
+    {
+      "ko": "가위",
+      "de": "Schere",
+      "en": "scissors",
+      "voice": "female"
+    },
+    {
+      "ko": "귀",
+      "de": "Ohr",
+      "en": "ear",
+      "voice": "female"
+    },
+    {
+      "ko": "의자",
+      "de": "Stuhl",
+      "en": "chair",
+      "voice": "female"
+    }
+  ],
+  "L00.U06": [
+    {
+      "ko": "까치",
+      "de": "Elster",
+      "en": "magpie",
+      "voice": "female"
+    },
+    {
+      "ko": "토끼",
+      "de": "Kaninchen",
+      "en": "rabbit",
+      "voice": "female"
+    },
+    {
+      "ko": "어깨",
+      "de": "Schulter",
+      "en": "shoulder",
+      "voice": "female"
+    },
+    {
+      "ko": "꼬리",
+      "de": "Schwanz",
+      "en": "tail",
+      "voice": "female"
+    }
+  ],
+  "L00.U07": [
+    {
+      "ko": "한글",
+      "de": "koreanische Schrift",
+      "en": "Korean alphabet",
+      "voice": "female"
+    },
+    {
+      "ko": "한국",
+      "de": "Korea",
+      "en": "Korea",
+      "voice": "female"
+    },
+    {
+      "ko": "책",
+      "de": "Buch",
+      "en": "book",
+      "voice": "female"
+    },
+    {
+      "ko": "물",
+      "de": "Wasser",
+      "en": "water",
+      "voice": "female"
+    }
+  ],
+  "L00.U08": [
+    {
+      "ko": "한국어",
+      "de": "koreanische Sprache",
+      "en": "Korean language",
+      "voice": "female"
+    },
+    {
+      "ko": "음악",
+      "de": "Musik",
+      "en": "music",
+      "voice": "female"
+    }
+  ],
+  "L00.U09": [
+    {
+      "ko": "약국",
+      "de": "Apotheke",
+      "en": "pharmacy",
+      "voice": "male"
+    },
+    {
+      "ko": "지하철",
+      "de": "U-Bahn",
+      "en": "subway",
+      "voice": "female"
+    },
+    {
+      "ko": "화장실",
+      "de": "Toilette",
+      "en": "restroom",
+      "voice": "female"
+    },
+    {
+      "ko": "출구",
+      "de": "Ausgang",
+      "en": "exit",
+      "voice": "female"
+    }
+  ],
   "L01.U01": [
     {
       "ko": "이름",

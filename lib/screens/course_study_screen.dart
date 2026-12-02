@@ -8,6 +8,7 @@ import '../widgets/course_reading_cards.dart';
 import '../widgets/course_sentence_game_button.dart';
 import '../widgets/course_study_exercise.dart';
 import '../widgets/course_unit_words.dart';
+import '../widgets/course_objective_practice.dart';
 import '../widgets/sori/app_bar.dart';
 import '../widgets/sori/button.dart';
 import '../widgets/sori/progress.dart';
@@ -447,6 +448,8 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
             showGames: _canPlay(unit),
             speak: widget.speak,
           ),
+          CourseAllocatedVocabulary(unit: unit),
+          if (unit.objectivePractice.isNotEmpty) CourseObjectivePractice(unit: unit, speak: widget.speak),
           const SizedBox(height: Spacing.content),
           SoriButton.filled(
             onTap: _saving ? null : _startUnit,
