@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 
 import '../l10n/generated/app_localizations.dart';
+import '../motion/transitions.dart';
 import '../screens/cloze_game_screen.dart';
 import '../services/cloze_loader.dart';
+import 'sori/button.dart';
 
 class CourseClozeGameButton extends StatelessWidget {
   const CourseClozeGameButton({super.key, required this.items});
@@ -13,14 +15,13 @@ class CourseClozeGameButton extends StatelessWidget {
     if (items.isEmpty) {
       return const SizedBox.shrink();
     }
-    return OutlinedButton.icon(
+    return SoriButton.outlined(
       key: const ValueKey('course-cloze-game'),
-      icon: const Icon(Icons.short_text),
-      label: Text(AppL10n.of(context).clozeTitle),
-      onPressed: () => Navigator.of(context).push<void>(
-        MaterialPageRoute(
-          builder: (_) =>
-              ClozeGameScreen(items: items, courseSentencePractice: true),
+      icon: Icons.short_text,
+      label: AppL10n.of(context).clozeTitle,
+      onTap: () => Navigator.of(context).push<void>(
+        SoriTransitions.page<void>(
+          (_) => ClozeGameScreen(items: items, courseSentencePractice: true),
         ),
       ),
     );

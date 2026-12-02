@@ -4,11 +4,15 @@ import 'package:flutter/material.dart';
 
 import '../l10n/generated/app_localizations.dart';
 import '../models/course_study_catalog.dart';
+import '../models/learner_level.dart';
 import '../models/vocab.dart';
+import '../motion/transitions.dart';
 import '../screens/chosung_quiz_screen.dart';
 import '../screens/speed_match_screen.dart';
 import 'course_study_exercise.dart';
 import 'course_word_puzzles.dart';
+import 'sori/button.dart';
+import 'sori/tokens.dart';
 
 /// The lesson and both games share these exact contextual meanings.
 class CourseUnitWords extends StatelessWidget {
@@ -44,14 +48,7 @@ class CourseUnitWords extends StatelessWidget {
           return const SizedBox.shrink();
         }
         final grade = int.parse(unitId.substring(1, 3));
-        final level = const [
-          'A1',
-          'A2',
-          'B1',
-          'B2',
-          'C1',
-          'C2',
-        ][(grade - 1) ~/ 2];
+        final level = LearnerLevel.values[(grade - 1) ~/ 2].display;
         final words = [
           for (final row in rows.cast<Map<String, dynamic>>())
             Vocab(
@@ -87,31 +84,31 @@ class CourseUnitWords extends StatelessWidget {
             if (showGames)
               Wrap(
                 alignment: WrapAlignment.center,
-                spacing: 8,
+                spacing: Spacing.sm,
                 children: [
-                  OutlinedButton(
+                  SoriButton.outlined(
                     key: const ValueKey('course-word-pairs'),
-                    onPressed: () => Navigator.of(context).push<void>(
-                      MaterialPageRoute(
-                        builder: (_) => SpeedMatchScreen(
+                    onTap: () => Navigator.of(context).push<void>(
+                      SoriTransitions.page<void>(
+                        (_) => SpeedMatchScreen(
                           items: words,
                           courseWordPractice: true,
                         ),
                       ),
                     ),
-                    child: Text(t.speedMatchTitle),
+                    label: t.speedMatchTitle,
                   ),
-                  OutlinedButton(
+                  SoriButton.outlined(
                     key: const ValueKey('course-first-sounds'),
-                    onPressed: () => Navigator.of(context).push<void>(
-                      MaterialPageRoute(
-                        builder: (_) => ChosungQuizScreen(
+                    onTap: () => Navigator.of(context).push<void>(
+                      SoriTransitions.page<void>(
+                        (_) => ChosungQuizScreen(
                           deck: words,
                           courseWordPractice: true,
                         ),
                       ),
                     ),
-                    child: Text(t.gameChosungTitle),
+                    label: t.gameChosungTitle,
                   ),
                   ...courseWordPuzzleButtons(context, unitId, words),
                 ],

@@ -22521,7 +22521,7 @@ abstract class AppL10n {
   /// No description provided for @courseStudyTitle.
   ///
   /// In de, this message translates to:
-  /// **'Koreanischkurs'**
+  /// **'Lernpfad Koreanisch'**
   String get courseStudyTitle;
 
   /// No description provided for @courseStudyBrowse.
@@ -22533,7 +22533,7 @@ abstract class AppL10n {
   /// No description provided for @courseStudyFreeNote.
   ///
   /// In de, this message translates to:
-  /// **'Hier kannst du jede Einheit ausprobieren. Dein Platz im Kurs bleibt gespeichert.'**
+  /// **'Hier kannst du jede Einheit ausprobieren. Wir speichern, wo du im Lernpfad aufgehört hast.'**
   String get courseStudyFreeNote;
 
   /// No description provided for @courseStudyGames.
@@ -22653,7 +22653,7 @@ abstract class AppL10n {
   /// No description provided for @courseStudyStartNext.
   ///
   /// In de, this message translates to:
-  /// **'Im Kurs weiterlernen'**
+  /// **'Im Lernpfad weiterlernen'**
   String get courseStudyStartNext;
 
   /// No description provided for @courseStudyFinished.

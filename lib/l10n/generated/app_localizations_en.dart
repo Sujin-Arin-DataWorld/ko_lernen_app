@@ -13239,14 +13239,14 @@ class AppL10nEn extends AppL10n {
   String get hangulStartReplayLesson => 'Repeat lesson';
 
   @override
-  String get courseStudyTitle => 'Korean course';
+  String get courseStudyTitle => 'Korean learning path';
 
   @override
   String get courseStudyBrowse => 'Explore all levels';
 
   @override
   String get courseStudyFreeNote =>
-      'Try any unit here. Your place in the course stays saved.';
+      'Try any unit here. We’ll save your place on the learning path.';
 
   @override
   String get courseStudyGames => 'Practise what you’ve learned';
@@ -13308,7 +13308,7 @@ class AppL10nEn extends AppL10n {
   String get courseStudyStartExercise => 'Start the exercises';
 
   @override
-  String get courseStudyStartNext => 'Continue the course';
+  String get courseStudyStartNext => 'Continue your learning path';
 
   @override
   String get courseStudyFinished => 'You’ve worked through every level.';

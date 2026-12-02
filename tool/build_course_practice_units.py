@@ -191,7 +191,7 @@ def first_meeting():
             if lang != "ko":
                 lines.append(de if lang == "de" else en)
         vocabulary = " · ".join(w[0] for w in words) if lang == "ko" else "\n".join(
-            f"{w[0]} — {w[i]}" for w in words)
+            f"{w[0]} ({w[i]})" for w in words)
         paragraphs[lang] = "\n".join(lines) + "\n\n" + vocabulary
     return paragraphs
 

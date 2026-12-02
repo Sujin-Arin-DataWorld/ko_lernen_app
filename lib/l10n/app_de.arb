@@ -6268,9 +6268,9 @@
   "@hangulStartDoneCount": {
     "placeholders": { "done": { "type": "int" }, "total": { "type": "int" } }
   },
-  "courseStudyTitle": "Koreanischkurs",
+  "courseStudyTitle": "Lernpfad Koreanisch",
   "courseStudyBrowse": "Alle Stufen erkunden",
-  "courseStudyFreeNote": "Hier kannst du jede Einheit ausprobieren. Dein Platz im Kurs bleibt gespeichert.",
+  "courseStudyFreeNote": "Hier kannst du jede Einheit ausprobieren. Wir speichern, wo du im Lernpfad aufgehört hast.",
   "courseStudyGames": "Mit Gelerntem üben",
   "courseStudyGamesEmpty": "Lies zuerst die Erklärung in deiner aktuellen Einheit. Danach kannst du hier damit üben.",
   "courseStudyLegacy": "Bisheriger Lernpfad",
@@ -6290,7 +6290,7 @@
   "courseStudyReturn": "Zurück zur Aufgabe",
   "courseStudyReviewTitle": "Noch einmal ansehen",
   "courseStudyStartExercise": "Zur ersten Aufgabe",
-  "courseStudyStartNext": "Im Kurs weiterlernen",
+  "courseStudyStartNext": "Im Lernpfad weiterlernen",
   "courseStudyFinished": "Du hast alle Stufen bearbeitet.",
   "courseStudyTranscript": "Hörtext",
   "courseStudyListenFirst": "Hör dir zuerst die Aufnahme an.",

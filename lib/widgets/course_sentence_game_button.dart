@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
 
 import '../l10n/generated/app_localizations.dart';
+import '../motion/transitions.dart';
 import '../screens/quest_engines/quest_models.dart';
 import '../screens/quest_engines/satz_bauen_quest.dart';
 import '../services/satz_loader.dart';
+import 'sori/button.dart';
 import 'sori/study_frame.dart';
 
 /// Reuse the sentence arcade's tiles with only examples shown in this lesson.
@@ -22,12 +24,12 @@ class CourseSentenceGameButton extends StatelessWidget {
     if (items.isEmpty) {
       return const SizedBox.shrink();
     }
-    return OutlinedButton.icon(
+    return SoriButton.outlined(
       key: const ValueKey('course-sentence-game'),
-      icon: const Icon(Icons.view_module_outlined),
-      label: Text(AppL10n.of(context).courseStudyBuildSentence),
-      onPressed: () => Navigator.of(context).push<void>(
-        MaterialPageRoute(builder: (_) => _UnitSentences(items, onResult)),
+      icon: Icons.view_module_outlined,
+      label: AppL10n.of(context).courseStudyBuildSentence,
+      onTap: () => Navigator.of(context).push<void>(
+        SoriTransitions.page<void>((_) => _UnitSentences(items, onResult)),
       ),
     );
   }
@@ -89,16 +91,16 @@ class _UnitSentencesState extends State<_UnitSentences> {
           : t.courseStudyCount(_index + 1, widget.items.length),
       child: finished
           ? Center(
-              child: FilledButton(
-                onPressed: () => Navigator.of(context).pop(),
-                child: Text(t.courseStudyCompletedPractice),
+              child: SoriButton.filled(
+                onTap: () => Navigator.of(context).pop(),
+                label: t.courseStudyCompletedPractice,
               ),
             )
           : _retry != null
           ? Center(
-              child: FilledButton(
-                onPressed: () => _record(_retry!),
-                child: Text(t.btnRetry),
+              child: SoriButton.filled(
+                onTap: () => _record(_retry!),
+                label: t.btnRetry,
               ),
             )
           : SoriAdaptiveStudyBody(

@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -102,13 +103,14 @@ void main() {
       expect(find.text(recall.prompt.en), findsOneWidget);
       expect(find.text(t.courseStudyTranscript), findsNothing);
       expect(find.text(recall.feedback.en), findsNothing);
+      await tester.ensureVisible(find.text(t.btnSubmit));
       expect(
         tester
-            .widget<FilledButton>(
-              find.widgetWithText(FilledButton, t.btnSubmit),
-            )
-            .onPressed,
-        isNull,
+            .getSemantics(find.bySemanticsLabel(t.btnSubmit))
+            .getSemanticsData()
+            .flagsCollection
+            .isEnabled,
+        ui.Tristate.isFalse,
       );
       await tap(tester, t.btnHoeren);
       expect(find.text(t.ttsUnavailableAudio), findsOneWidget);

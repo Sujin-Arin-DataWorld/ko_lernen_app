@@ -9,8 +9,11 @@ import '../widgets/course_sentence_game_button.dart';
 import '../widgets/course_study_exercise.dart';
 import '../widgets/course_unit_words.dart';
 import '../widgets/sori/app_bar.dart';
+import '../widgets/sori/button.dart';
+import '../widgets/sori/progress.dart';
 import '../widgets/sori/responsive.dart';
 import '../widgets/sori/screen_background.dart';
+import '../widgets/sori/toast.dart';
 import '../widgets/sori/tokens.dart';
 
 enum _StudyPage {
@@ -180,8 +183,7 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
         if (!_store.isCurrent) {
           setState(() => _loadError = true);
         }
-        ScaffoldMessenger.of(context)
-            .showSnackBar(SnackBar(content: Text(t.courseCheckpointSaveError)));
+        soriToast(context, t.courseCheckpointSaveError);
       }
       return false;
     } finally {
@@ -350,18 +352,19 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
                       mainAxisSize: MainAxisSize.min,
                       children: [
                         Text(t.loadErrorTryAgain),
-                        OutlinedButton(
-                          onPressed: _load,
-                          child: Text(t.btnRetry),
-                        ),
+                        SoriButton.outlined(onTap: _load, label: t.btnRetry),
                       ],
                     ),
                   )
                 : _catalog == null
-                ? const Center(child: CircularProgressIndicator())
+                ? Center(
+                    child: SoriLoadingIndicator(
+                      color: Theme.of(context).colorScheme.primary,
+                    ),
+                  )
                 : SoriContentClamp(
                     maxWidth: 620,
-                    base: const EdgeInsets.fromLTRB(20, 20, 20, 40),
+                    base: Spacing.page,
                     builder: (context, padding) => SingleChildScrollView(
                       key: ValueKey((_page, _unit?.id, _level?.id, _itemIndex)),
                       padding: padding,
@@ -403,10 +406,10 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
           Text(unit.title.pick(_lang), style: styles.h1),
           if (_progress?.legacyPractice(unit.id).isNotEmpty ?? false)
             Text(t.courseStudyLegacyPractice, style: styles.caption),
-          const SizedBox(height: 16),
+          const SizedBox(height: Spacing.lg),
           SelectableText(unit.lesson.pick(_lang), style: styles.taskBody),
           if (unit.lessonAudio.isNotEmpty) ...[
-            const SizedBox(height: 12),
+            const SizedBox(height: Spacing.md),
             CourseStudyAudioButtons(
               lines: unit.lessonAudio,
               speak: widget.speak,
@@ -414,10 +417,10 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
           ],
           CourseReadingCards(readings: unit.reading, speak: widget.speak),
           if (unit.sentenceGame.isNotEmpty) ...[
-            const SizedBox(height: 20),
+            const SizedBox(height: Spacing.content),
             Text(t.courseStudyExamples, style: styles.h3),
             for (final example in unit.sentenceGame) ...[
-              const SizedBox(height: 8),
+              const SizedBox(height: Spacing.sm),
               Row(
                 children: [
                   Expanded(
@@ -444,10 +447,10 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
             showGames: _canPlay(unit),
             speak: widget.speak,
           ),
-          const SizedBox(height: 20),
-          FilledButton(
-            onPressed: _saving ? null : _startUnit,
-            child: Text(t.courseStudyStartExercise),
+          const SizedBox(height: Spacing.content),
+          SoriButton.filled(
+            onTap: _saving ? null : _startUnit,
+            label: t.courseStudyStartExercise,
           ),
           if (_canPlay(unit)) ...[
             if (unit.sentenceGame.isNotEmpty) _gameButton(unit),
@@ -459,12 +462,12 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
         return [
           Text(_level!.title.pick(_lang), style: styles.eyebrow),
           Text(t.courseStudyGate, style: styles.h1),
-          const SizedBox(height: 16),
+          const SizedBox(height: Spacing.lg),
           Text(t.courseStudyCheckpointsScope, style: styles.body),
-          const SizedBox(height: 16),
-          FilledButton(
-            onPressed: () => setState(_startItems),
-            child: Text(t.courseMissionBriefCheckpointCta),
+          const SizedBox(height: Spacing.lg),
+          SoriButton.filled(
+            onTap: () => setState(_startItems),
+            label: t.courseMissionBriefCheckpointCta,
           ),
         ];
       case _StudyPage.exercise:
@@ -487,9 +490,9 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
             t.courseStudyCount(_itemIndex + 1, _items.length),
             style: styles.meta,
           ),
-          const SizedBox(height: 8),
-          LinearProgressIndicator(value: _itemIndex / _items.length),
-          const SizedBox(height: 20),
+          const SizedBox(height: Spacing.sm),
+          SoriProgressBar(value: _itemIndex / _items.length),
+          const SizedBox(height: Spacing.content),
           CourseStudyExercise(
             key: ValueKey(item.id),
             speak: widget.speak,
@@ -510,9 +513,9 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
             !_progress!.gateReadyToFinish(_level!.id)) {
           return [
             Text(t.courseStudyGate, style: styles.h1),
-            FilledButton(
-              onPressed: () => setState(_startItems),
-              child: Text(t.courseStudyCheckpointRetry),
+            SoriButton.filled(
+              onTap: () => setState(_startItems),
+              label: t.courseStudyCheckpointRetry,
             ),
           ];
         }
@@ -529,12 +532,12 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
                 : t.courseStudySavedReview,
             style: styles.h1,
           ),
-          const SizedBox(height: 16),
-          FilledButton(
-            onPressed: _saving ? null : _continue,
-            child: Text(
-              _optional ? t.hangulStartChooseLesson : t.courseStudyStartNext,
-            ),
+          const SizedBox(height: Spacing.lg),
+          SoriButton.filled(
+            onTap: _saving ? null : _continue,
+            label: _optional
+                ? t.hangulStartChooseLesson
+                : t.courseStudyStartNext,
           ),
           if (!_isGate && _canPlay(_unit!)) ...[
             if (_unit!.sentenceGame.isNotEmpty) _gameButton(_unit!),
@@ -545,9 +548,9 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
       case _StudyPage.finished:
         return [
           Text(t.courseStudyFinished, style: styles.h1),
-          TextButton(
-            onPressed: () => _visit('/course/free-practice'),
-            child: Text(t.courseStudyBrowse),
+          SoriButton.ghost(
+            onTap: () => _visit('/course/free-practice'),
+            label: t.courseStudyBrowse,
           ),
         ];
     }
@@ -583,26 +586,26 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
       return [
         Text(t.courseStudyGames, style: styles.h1),
         if (ids.isEmpty) ...[
-          const SizedBox(height: 12),
+          const SizedBox(height: Spacing.md),
           Text(t.courseStudyGamesEmpty),
-          FilledButton(
-            onPressed: () => _visit('/course/study'),
-            child: Text(t.hangulStartBeginLesson),
+          SoriButton.filled(
+            onTap: () => _visit('/course/study'),
+            label: t.hangulStartBeginLesson,
           ),
         ],
         for (final id in ids) _unitTile(_catalog!.unit(id)!),
         const Divider(),
-        TextButton(
-          onPressed: () => _visit('/course/free-practice'),
-          child: Text(t.courseStudyBrowse),
+        SoriButton.ghost(
+          onTap: () => _visit('/course/free-practice'),
+          label: t.courseStudyBrowse,
         ),
       ];
     }
     return [
       Text(t.courseStudyBrowse, style: styles.h1),
-      const SizedBox(height: 8),
+      const SizedBox(height: Spacing.sm),
       Text(t.courseStudyFreeNote, style: styles.body),
-      const SizedBox(height: 16),
+      const SizedBox(height: Spacing.lg),
       for (final level in _catalog!.levels)
         ExpansionTile(
           key: PageStorageKey(level.id),
@@ -663,12 +666,12 @@ class _StoryRecallState extends State<_StoryRecall> {
       children: [
         Text(t.courseStudyStory, style: style.h1),
         for (final paragraph in story.text[lang] ?? story.text['en']!) ...[
-          const SizedBox(height: 12),
+          const SizedBox(height: Spacing.md),
           Text(paragraph, style: style.body),
         ],
-        const SizedBox(height: 20),
+        const SizedBox(height: Spacing.content),
         Text(story.recall.pick(lang), style: style.taskTitle),
-        const SizedBox(height: 8),
+        const SizedBox(height: Spacing.sm),
         TextField(
           enabled: !_comparing,
           minLines: 1,
@@ -680,25 +683,22 @@ class _StoryRecallState extends State<_StoryRecall> {
           onChanged: (text) =>
               setState(() => _answered = text.trim().isNotEmpty),
         ),
-        const SizedBox(height: 12),
+        const SizedBox(height: Spacing.md),
         if (!_comparing)
-          FilledButton(
-            onPressed: !_answered
+          SoriButton.filled(
+            onTap: !_answered
                 ? null
                 : () {
                     FocusScope.of(context).unfocus();
                     setState(() => _comparing = true);
                   },
-            child: Text(t.courseStudyCompare),
+            label: t.courseStudyCompare,
           )
         else ...[
           Text(t.courseStudyModel, style: style.label),
           Text(story.example.pick(lang), style: style.body),
-          const SizedBox(height: 16),
-          FilledButton(
-            onPressed: widget.onNext,
-            child: Text(t.courseStudyAssemble),
-          ),
+          const SizedBox(height: Spacing.lg),
+          SoriButton.filled(onTap: widget.onNext, label: t.courseStudyAssemble),
         ],
       ],
     );
@@ -726,12 +726,12 @@ class _StoryAssemblyState extends State<_StoryAssembly> {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         Text(t.courseStudyAssemble, style: style.h1),
-        const SizedBox(height: 12),
+        const SizedBox(height: Spacing.md),
         Text(
           story.assembly.pick(Localizations.localeOf(context).languageCode),
           style: style.body,
         ),
-        const SizedBox(height: 20),
+        const SizedBox(height: Spacing.content),
         Semantics(
           liveRegion: true,
           child: Center(
@@ -744,11 +744,11 @@ class _StoryAssemblyState extends State<_StoryAssembly> {
         if (!done) ...[
           Text(t.courseStudyAssembleHint),
           Wrap(
-            spacing: 12,
+            spacing: Spacing.md,
             children: [
               for (final (index, letter) in story.letters.indexed)
-                OutlinedButton(
-                  onPressed: index < _placed
+                SoriButton.outlined(
+                  onTap: index < _placed
                       ? null
                       : () => setState(() {
                           _mistake = index != _placed;
@@ -756,7 +756,9 @@ class _StoryAssemblyState extends State<_StoryAssembly> {
                             _placed++;
                           }
                         }),
-                  child: Text(letter, style: style.h2),
+                  label: letter,
+                  textStyle: style.h2,
+                  textRole: SoriButtonTextRole.learning,
                 ),
             ],
           ),
@@ -769,10 +771,10 @@ class _StoryAssemblyState extends State<_StoryAssembly> {
           CourseStudyAudioButtons(
             lines: [CourseStudyAudio(story.firstSyllable)],
           ),
-          const SizedBox(height: 16),
-          FilledButton(
-            onPressed: widget.onNext,
-            child: Text(t.hangulStartBeginLesson),
+          const SizedBox(height: Spacing.lg),
+          SoriButton.filled(
+            onTap: widget.onNext,
+            label: t.hangulStartBeginLesson,
           ),
         ],
       ],

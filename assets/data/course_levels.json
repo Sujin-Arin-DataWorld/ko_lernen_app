@@ -13798,7 +13798,7 @@
               "prompt": {
                 "ko": "같은 장면을 오늘날의 스승과 제자 대화로 바꾸어 읽어 주세요. 질문·권유·보고·깨달음과 관계의 거리를 살리고 말끝은 현대어로 고르세요.",
                 "de": "Übertrage die Szene in ein heutiges Gespräch zwischen Lehrperson und Schüler und lies sie vor. Erhalte Frage, Einladung, Bericht und neue Erkenntnis. Wähle heutige Satzenden, die zeigen, wie die beiden zueinander stehen.",
-                "en": "Read the scene as a present-day teacher–pupil exchange. Preserve the question, invitation, report, realization and relationship using modern endings."
+                "en": "Read the scene aloud as a conversation between a teacher and a pupil today. Keep the question, invitation, report and moment of realization. Choose modern sentence endings that reflect the relationship between the speakers."
               },
               "sampleAnswerKo": "스승: 이걸 직접 여기까지 지고 왔어요? 거기 앉아요. / 제자: 오는 길에 비를 맞았지만 글씨는 남아 있어요. / 스승: 종이는 젖었어도 그 안의 말은 그대로네요.",
               "feedback": {

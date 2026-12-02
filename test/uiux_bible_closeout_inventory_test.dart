@@ -36,7 +36,7 @@ void main() {
     }
     expect(unresolved, isEmpty);
     expect(ambiguous, isEmpty);
-    expect(registered, hasLength(89));
+    expect(registered, hasLength(93));
     expect(registered.toSet(), hasLength(registered.length));
 
     final lock = File(_lockPath).readAsStringSync();
@@ -52,7 +52,7 @@ void main() {
       r'^\| `(/[^`]*)` \|',
       multiLine: true,
     ).allMatches(routeInventory).map((match) => match.group(1)!).toList();
-    expect(documented, hasLength(89));
+    expect(documented, hasLength(93));
     expect(documented.toSet(), hasLength(documented.length));
 
     registered.sort();
@@ -111,9 +111,8 @@ void main() {
       }
     }
 
-    // Includes the C5 overview, R16 reference and public Hanok teaser.
-    expect(seen, hasLength(134));
-    expect(documented, hasLength(134));
+    expect(seen, hasLength(135));
+    expect(documented, hasLength(135));
     expect(seen.difference(documented), isEmpty);
     expect(documented.difference(seen), isEmpty);
   });

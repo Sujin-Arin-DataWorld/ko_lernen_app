@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
+import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -76,9 +77,15 @@ void main() {
           final turns = item.partnerAudio.length + (item.learnerOpens ? 1 : 0);
           for (var turn = 0; turn < (turns == 0 ? 1 : turns); turn++) {
             expect(find.byType(TextField), findsNothing);
+            final advance = turn + 1 < turns ? t.btnNext : t.courseStudyCompare;
+            await tester.ensureVisible(find.text(advance));
             expect(
-              tester.widget<FilledButton>(find.byType(FilledButton)).onPressed,
-              isNull,
+              tester
+                  .getSemantics(find.bySemanticsLabel(advance))
+                  .getSemanticsData()
+                  .flagsCollection
+                  .isEnabled,
+              ui.Tristate.isFalse,
             );
             final next = item.learnerOpens ? turn - 1 : turn;
             if (next >= 0) {
@@ -98,12 +105,17 @@ void main() {
             await tap(t.phaseTaskStop);
             await tester.pump(const Duration(milliseconds: 100));
             await tester.pump();
+            await tester.ensureVisible(find.text(advance));
             expect(
-              tester.widget<FilledButton>(find.byType(FilledButton)).onPressed,
-              isNotNull,
+              tester
+                  .getSemantics(find.bySemanticsLabel(advance))
+                  .getSemanticsData()
+                  .flagsCollection
+                  .isEnabled,
+              ui.Tristate.isTrue,
               reason: 'Captured reply for $id turn $turn',
             );
-            await tap(turn + 1 < turns ? t.btnNext : t.courseStudyCompare);
+            await tap(advance);
           }
           expect(find.text(item.modelKo), findsOneWidget);
           expect(

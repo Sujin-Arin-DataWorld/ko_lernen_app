@@ -6,10 +6,12 @@ import '../l10n/generated/app_localizations.dart';
 import '../models/book_page.dart';
 import '../models/silben_puzzle.dart';
 import '../models/vocab.dart';
+import '../motion/transitions.dart';
 import '../screens/kkeunmari_screen.dart';
 import '../screens/silben_kreuz_screen.dart';
 import '../services/kkeunmari_engine.dart';
 import '../services/vocab_deck_source.dart';
+import 'sori/button.dart';
 
 /// A three-word crossword has one spine crossed by two parallel words.
 /// The published Silben generator uses 2–3-syllable words, requires at
@@ -111,11 +113,11 @@ List<Widget> courseWordPuzzleButtons(
   );
   return [
     if (puzzle != null)
-      OutlinedButton(
+      SoriButton.outlined(
         key: const ValueKey('course-silben'),
-        onPressed: () => Navigator.of(context).push<void>(
-          MaterialPageRoute(
-            builder: (_) => SilbenKreuzScreen(
+        onTap: () => Navigator.of(context).push<void>(
+          SoriTransitions.page<void>(
+            (_) => SilbenKreuzScreen(
               courseWordPractice: true,
               puzzleLoader: () async => {
                 words.first.level: [puzzle],
@@ -123,7 +125,7 @@ List<Widget> courseWordPuzzleButtons(
             ),
           ),
         ),
-        child: Text(t.screenWordleTitle),
+        label: t.screenWordleTitle,
       ),
     if (hasMatchingEnds)
       FutureBuilder<List<KkeunmariWord>>(
@@ -134,18 +136,18 @@ List<Widget> courseWordPuzzleButtons(
           if (!KkeunmariEngine.hasChain(pool)) {
             return const SizedBox.shrink();
           }
-          return OutlinedButton(
+          return SoriButton.outlined(
             key: const ValueKey('course-kkeunmari'),
-            onPressed: () => Navigator.of(context).push<void>(
-              MaterialPageRoute(
-                builder: (_) => KkeunmariScreen(
+            onTap: () => Navigator.of(context).push<void>(
+              SoriTransitions.page<void>(
+                (_) => KkeunmariScreen(
                   source: source,
                   courseWordPractice: true,
                   poolLoader: () async => pool,
                 ),
               ),
             ),
-            child: Text(t.kkeunmariTitle),
+            label: t.kkeunmariTitle,
           );
         },
       ),

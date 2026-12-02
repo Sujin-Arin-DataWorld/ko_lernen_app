@@ -20,6 +20,8 @@ import 'package:ko_lernen_app/widgets/course_study_exercise.dart';
 import 'package:ko_lernen_app/widgets/course_unit_words.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'support/sori_speech_stubs.dart';
+
 class _WordBundle extends CachingAssetBundle {
   final words = File('assets/data/course_practice_words.json')
       .readAsStringSync();
@@ -32,6 +34,7 @@ class _WordBundle extends CachingAssetBundle {
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   setUp(() async {
+    stubSoriSpeech();
     SharedPreferences.setMockInitialValues({});
     await Storage.init();
   });

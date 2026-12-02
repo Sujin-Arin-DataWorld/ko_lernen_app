@@ -3,6 +3,8 @@ import 'package:flutter/material.dart';
 import '../l10n/generated/app_localizations.dart';
 import '../models/course_study_catalog.dart';
 import 'course_study_exercise.dart';
+import 'sori/button.dart';
+import 'sori/tokens.dart';
 
 class CourseReadingCards extends StatefulWidget {
   const CourseReadingCards({
@@ -45,7 +47,7 @@ class _CourseReadingCardsState extends State<CourseReadingCards> {
     final showAudio = card.modelFirst || _checked;
     return Card(
       child: Padding(
-        padding: const EdgeInsets.all(14),
+        padding: const EdgeInsets.all(Spacing.inset),
         child: Column(
           children: [
             Text(card.modelFirst ? t.courseReadModelFirst : t.courseReadFirst),
@@ -65,9 +67,9 @@ class _CourseReadingCardsState extends State<CourseReadingCards> {
                   speak: widget.speak,
                 ),
             ] else
-              TextButton(
-                onPressed: () => setState(() => _checked = true),
-                child: Text(t.courseCheckReading),
+              SoriButton.ghost(
+                onTap: () => setState(() => _checked = true),
+                label: t.courseCheckReading,
               ),
             Row(
               mainAxisAlignment: MainAxisAlignment.center,

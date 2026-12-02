@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import '../l10n/generated/app_localizations.dart';
 import '../services/pronunciation_playback.dart';
 import '../services/pronunciation_recorder.dart';
+import 'sori/button.dart';
 
 /// One local recording per reply. Leaving the task drops the samples.
 class CourseSpokenResponse extends StatefulWidget {
@@ -139,14 +140,14 @@ class _CourseSpokenResponseState extends State<CourseSpokenResponse>
       children: [
         Text(t.phaseTaskRecordingNotice),
         if (widget.onListenAgain != null)
-          TextButton(
-            onPressed: _busy || _stream != null ? null : widget.onListenAgain,
-            child: Text(t.btnHoeren),
+          SoriButton.ghost(
+            onTap: _busy || _stream != null ? null : widget.onListenAgain,
+            label: t.btnHoeren,
           ),
-        OutlinedButton.icon(
-          icon: Icon(_stream == null ? Icons.mic : Icons.stop),
-          onPressed: _busy ? null : (_stream == null ? _start : _finish),
-          label: Text(_stream == null ? t.phaseTaskRecord : t.phaseTaskStop),
+        SoriButton.outlined(
+          icon: _stream == null ? Icons.mic : Icons.stop,
+          onTap: _busy ? null : (_stream == null ? _start : _finish),
+          label: _stream == null ? t.phaseTaskRecord : t.phaseTaskStop,
         ),
         if (_error) Text(t.phaseTaskError),
       ],
@@ -193,10 +194,10 @@ class _CourseResponseReplayState extends State<CourseResponseReplay> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        TextButton.icon(
-          onPressed: _playing ? _player.stop : _play,
-          icon: Icon(_playing ? Icons.stop : Icons.play_arrow),
-          label: Text(_playing ? t.pronunciationReplayStop : t.phaseTaskReplay),
+        SoriButton.ghost(
+          onTap: _playing ? _player.stop : _play,
+          icon: _playing ? Icons.stop : Icons.play_arrow,
+          label: _playing ? t.pronunciationReplayStop : t.phaseTaskReplay,
         ),
         if (_failed) Text(t.pronunciationReplayUnavailable),
       ],

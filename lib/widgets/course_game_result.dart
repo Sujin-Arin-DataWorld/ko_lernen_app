@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../l10n/generated/app_localizations.dart';
+import 'sori/button.dart';
 import 'sori/study_frame.dart';
 
 /// Unit exercises return to the lesson without issuing an arcade reward.
@@ -18,9 +19,9 @@ class CourseGameResult extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
             Text(score, style: Theme.of(context).textTheme.titleLarge),
-            FilledButton(
-              onPressed: () => Navigator.pop(context),
-              child: Text(t.btnClose),
+            SoriButton.filled(
+              onTap: () => Navigator.pop(context),
+              label: t.btnClose,
             ),
           ],
         ),

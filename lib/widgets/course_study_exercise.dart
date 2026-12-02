@@ -10,6 +10,9 @@ import '../services/course_study_progress.dart';
 import '../services/pronunciation_recorder.dart';
 import '../services/tts_service.dart';
 import 'course_spoken_response.dart';
+import 'sori/button.dart';
+import 'sori/quiz_choice.dart';
+import 'sori/tokens.dart';
 import 'sori/tts_unavailable_banner.dart';
 
 typedef CourseStudySpeak = Future<bool> Function(
@@ -152,18 +155,18 @@ class _CourseStudyAudioButtonsState extends State<CourseStudyAudioButtons>
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Wrap(
-          spacing: 8,
-          runSpacing: 4,
+          spacing: Spacing.sm,
+          runSpacing: Spacing.xs,
           children: [
-            OutlinedButton.icon(
-              onPressed: _playing ? _stop : () => _play(false),
-              icon: Icon(icon),
-              label: Text(label),
+            SoriButton.outlined(
+              onTap: _playing ? _stop : () => _play(false),
+              icon: icon,
+              label: label,
             ),
-            TextButton.icon(
-              onPressed: _playing ? null : () => _play(true),
-              icon: const Icon(Icons.slow_motion_video),
-              label: Text(t.diktatListenSlow),
+            SoriButton.ghost(
+              onTap: _playing ? null : () => _play(true),
+              icon: Icons.slow_motion_video,
+              label: t.diktatListenSlow,
             ),
           ],
         ),
@@ -327,11 +330,11 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
       children: [
         Text(item.prompt.pick(lang), style: theme.titleLarge),
         if (item.sourceKo.isNotEmpty) ...[
-          const SizedBox(height: 12),
+          const SizedBox(height: Spacing.md),
           Text(t.courseStudySource, style: theme.labelLarge),
           SelectableText(item.sourceKo, style: theme.titleMedium),
         ],
-        const SizedBox(height: 16),
+        const SizedBox(height: Spacing.lg),
         if (partner.isNotEmpty && responding)
           Text(
             '${_turn + 1} / ${partner.length + (item.learnerOpens ? 1 : 0)}',
@@ -344,31 +347,24 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
             speak: widget.speak,
             onHeard: () => setState(() => _heard = true),
           ),
-          const SizedBox(height: 8),
+          const SizedBox(height: Spacing.sm),
         ],
         if (responding) ...[
           if (item.kind == 'choice')
             for (final (index, label) in item.choices.indexed)
               Padding(
-                padding: const EdgeInsets.only(bottom: 6),
-                child: Semantics(
-                  selected: _choice == index,
-                  child: OutlinedButton(
-                    style: OutlinedButton.styleFrom(
-                      alignment: Alignment.centerLeft,
-                      backgroundColor: _choice == index
-                          ? Theme.of(context).colorScheme.secondaryContainer
-                          : null,
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 14,
-                        vertical: 12,
-                      ),
-                    ),
-                    onPressed: _saving || listening && !_heard
-                        ? null
-                        : () => setState(() => _choice = index),
-                    child: Text(label),
-                  ),
+                padding: const EdgeInsets.only(bottom: Spacing.compact),
+                child: QuizChoice(
+                  text: label,
+                  isCorrect: index == item.answerIndex,
+                  isSelected: _choice == index,
+                  idleBorderColor: _choice == index
+                      ? Theme.of(context).colorScheme.primary
+                      : null,
+                  semanticTapEnabled: true,
+                  onSelected: _saving || listening && !_heard
+                      ? null
+                      : () => setState(() => _choice = index),
                 ),
               )
           else if (recorded && (!listening || _heard))
@@ -401,18 +397,16 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
               ),
               onChanged: (_) => setState(() {}),
             ),
-          const SizedBox(height: 12),
-          FilledButton(
-            onPressed: canAnswer && !_saving ? _submit : null,
-            child: Text(
-              moreTurns
-                  ? t.btnNext
-                  : spoken
-                  ? t.courseStudySpoken
-                  : item.kind == 'selfCheck'
-                  ? t.courseStudyCompare
-                  : t.btnSubmit,
-            ),
+          const SizedBox(height: Spacing.md),
+          SoriButton.filled(
+            onTap: canAnswer && !_saving ? _submit : null,
+            label: moreTurns
+                ? t.btnNext
+                : spoken
+                ? t.courseStudySpoken
+                : item.kind == 'selfCheck'
+                ? t.courseStudyCompare
+                : t.btnSubmit,
           ),
         ],
         if (_page == _AnswerPage.incorrect) ...[
@@ -420,10 +414,10 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
             liveRegion: true,
             child: Text(t.vocabPackRecallIncorrect, style: theme.titleMedium),
           ),
-          const SizedBox(height: 12),
-          FilledButton(
-            onPressed: () => setState(() => _page = _AnswerPage.review),
-            child: Text(t.courseStudyReview),
+          const SizedBox(height: Spacing.md),
+          SoriButton.filled(
+            onTap: () => setState(() => _page = _AnswerPage.review),
+            label: t.courseStudyReview,
           ),
         ],
         if (showModel) ...[
@@ -456,7 +450,7 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
             ),
           ],
           if (_text.text.trim().isNotEmpty && _page == _AnswerPage.compare) ...[
-            const SizedBox(height: 12),
+            const SizedBox(height: Spacing.md),
             Text(t.courseStudyAnswer, style: theme.labelLarge),
             SelectableText(_text.text.trim()),
           ],
@@ -465,12 +459,12 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
             SelectableText(widget.reviewLesson!),
           ],
           if (item.modelKo.isNotEmpty) ...[
-            const SizedBox(height: 12),
+            const SizedBox(height: Spacing.md),
             Text(t.courseStudyModel, style: theme.labelLarge),
             SelectableText(item.modelKo, style: theme.titleMedium),
           ],
           if (listening || partner.isNotEmpty) ...[
-            const SizedBox(height: 12),
+            const SizedBox(height: Spacing.md),
             Text(t.courseStudyTranscript, style: theme.labelLarge),
             SelectableText(
               (partner.isEmpty ? item.audio : partner)
@@ -493,28 +487,25 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
               speak: widget.speak,
             ),
           if (feedback.isNotEmpty) ...[
-            const SizedBox(height: 12),
+            const SizedBox(height: Spacing.md),
             Text(feedback),
           ],
           for (final criterion in item.criteriaFor(lang)) Text('• $criterion'),
-          const SizedBox(height: 16),
+          const SizedBox(height: Spacing.lg),
           if (_page == _AnswerPage.review) ...[
-            FilledButton(onPressed: _retry, child: Text(t.courseStudyReturn)),
+            SoriButton.filled(onTap: _retry, label: t.courseStudyReturn),
             if (widget.allowNextAfterReview)
-              TextButton(onPressed: widget.onNext, child: Text(t.btnNext)),
+              SoriButton.ghost(onTap: widget.onNext, label: t.btnNext),
           ] else if (_page == _AnswerPage.compare) ...[
-            FilledButton(
-              onPressed: _saving
+            SoriButton.filled(
+              onTap: _saving
                   ? null
                   : () => _record(CourseStudyOutcome.selfChecked),
-              child: Text(t.courseStudySelfChecked),
+              label: t.courseStudySelfChecked,
             ),
-            TextButton(
-              onPressed: _saving ? null : _retry,
-              child: Text(t.btnRetry),
-            ),
+            SoriButton.ghost(onTap: _saving ? null : _retry, label: t.btnRetry),
           ] else
-            FilledButton(onPressed: widget.onNext, child: Text(t.btnNext)),
+            SoriButton.filled(onTap: widget.onNext, label: t.btnNext),
         ],
       ],
     );

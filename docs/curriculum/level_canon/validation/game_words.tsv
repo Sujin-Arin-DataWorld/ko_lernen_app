@@ -1,6 +1,6 @@
 unit_id	ko	attested_form	source_en_ui	quote_en_ui	source_de_ui	quote_de_ui
 L01.U01	이름	이름이	L01.U01.transfer.modelKo	이름이 뭐예요?	L01.U01.transfer.modelKo	이름이 뭐예요?
-L01.U01	학생	학생	lesson.en	학생 — student	lesson.de	학생이에요.
+L01.U01	학생	학생	lesson.en	학생 (student)	lesson.de	학생이에요.
 L01.U01	의사	의사	L01.U01.transfer.sourceKo	아린 · 한국 · 의사	L01.U01.transfer.sourceKo	아린 · 한국 · 의사
 L01.U02	연필	연필이에요	L01.U02.recall.audio.1	연필이에요.	L01.U02.recall.audio.1	연필이에요.
 L01.U02	볼펜	볼펜이에요	L01.U02.recall.audio.0	이게 볼펜이에요?	L01.U02.recall.audio.0	이게 볼펜이에요?

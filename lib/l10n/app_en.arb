@@ -6087,9 +6087,9 @@
       }
     }
   },
-  "courseStudyTitle": "Korean course",
+  "courseStudyTitle": "Korean learning path",
   "courseStudyBrowse": "Explore all levels",
-  "courseStudyFreeNote": "Try any unit here. Your place in the course stays saved.",
+  "courseStudyFreeNote": "Try any unit here. We’ll save your place on the learning path.",
   "courseStudyGames": "Practise what you’ve learned",
   "courseStudyGamesEmpty": "Read the lesson in your current unit first. Then you can practise it here.",
   "courseStudyLegacy": "Original learning path",
@@ -6109,7 +6109,7 @@
   "courseStudyReturn": "Back to the exercise",
   "courseStudyReviewTitle": "Take another look",
   "courseStudyStartExercise": "Start the exercises",
-  "courseStudyStartNext": "Continue the course",
+  "courseStudyStartNext": "Continue your learning path",
   "courseStudyFinished": "You’ve worked through every level.",
   "courseStudyTranscript": "Transcript",
   "courseStudyListenFirst": "Listen to the recording before answering.",
