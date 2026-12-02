@@ -20,20 +20,26 @@ import re
 import sys
 from pathlib import Path
 
+from check_intro_specs import validate as validate_intro
+from build_unit_vocab_allocation import vocabulary_rows
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
+sys.path.insert(0, str(ROOT / "tool"))
+from build_course_levels import bare_form, unit_forms
+
 ORDER = ["1-1", "1-2", "2-1", "2-2", "3-1", "3-2", "4-1", "4-2", "5-1", "5-2", "6-1", "6-2"]
 
-vgrade: dict[str, int] = {}
-for r in csv.DictReader((ROOT / "tools/content_factory/lexicon/nikl_kiiq_2017_vocab.csv").open(encoding="utf-8")):
-    vgrade[r["headword"]] = min(vgrade.get(r["headword"], 9), int(r["grade"]))
-galloc: dict[str, str] = {}
-ALLOC = list(csv.DictReader((HERE / "grammar_allocation.csv").open(encoding="utf-8")))
-for r in csv.DictReader((HERE / "grammar_allocation.csv").open(encoding="utf-8")):
-    for f in [r["form"]] + [v.strip() for v in r["variants"].split(",") if v.strip()]:
-        key = re.sub(r"\d+(\(\d\))?$", "", re.sub(r"\((?!\d\))[^)]*\)", "", f)).strip()
-        if key not in galloc or ORDER.index(r["level_id"]) < ORDER.index(galloc[key]):
-            galloc[key] = r["level_id"]
+with (HERE / "grammar_allocation.csv").open(encoding="utf-8-sig", newline="") as stream:
+    ALLOC = list(csv.DictReader(stream))
+
+# Keep the published sense number. Only unnumbered curriculum notation can match a family.
+exact_levels: dict[str, set[str]] = {}
+family_levels: dict[str, set[str]] = {}
+for row in ALLOC:
+    for form in [row["form"], *filter(None, (v.strip() for v in row["variants"].split(",")))]:
+        exact_levels.setdefault(form, set()).add(row["level_id"])
+        family_levels.setdefault(bare_form(form), set()).add(row["level_id"])
 
 
 STD = (HERE / "STANDARD_CURRICULUM.md").read_text(encoding="utf-8")
@@ -60,16 +66,16 @@ def func_ok(name: str) -> bool:
     return False
 
 
-def words(line: str) -> list[str]:
-    body = line.split(":", 1)[1]
-    body = re.sub(r"\([^)]*\)", "", body)
-    return [w.strip() for w in re.split(r"[,·/]", body) if w.strip()]
-
-
 def main() -> int:
     only = set(sys.argv[1:])
     bad = 0
+    try:
+        vocab_rows = list(vocabulary_rows(only or None))
+    except ValueError as error:
+        print(error)
+        return 1
     used_funcs: set[str] = set()
+    used_topics: set[str] = set()
     for path in sorted(HERE.glob("L*_*.md")):
         lid = path.stem.split("_")[0]
         if only and lid not in only:
@@ -77,38 +83,36 @@ def main() -> int:
         level = path.stem.split("_", 1)[1]
         grade = 0 if level == "intro" else int(level[0])
         text = path.read_text(encoding="utf-8")
+        if lid == "L00":
+            try:
+                intro_errors = validate_intro(text)
+            except ValueError as error:
+                intro_errors = [str(error)]
+            for error in intro_errors:
+                print(f"{lid}: {error}")
+            bad += len(intro_errors)
+            if not intro_errors:
+                print(f"{lid}: 40 required jamo and nine unseen transfer examples verified")
         if "## 단원 명세" not in text:
             print(f"{lid}: 단원 명세 없음")
             continue
         spec = text.split("## 단원 명세", 1)[1]
         unit = "?"
-        info: list[str] = []
-        exc: list[str] = []
+        level_vocab = [r for r in vocab_rows if r["unit_id"].startswith(lid + ".")]
+        info = [r["word"] for r in level_vocab if not r["selected_grade"]]
+        exc = [r["word"] for r in level_vocab if r["exception"]]
         for line in spec.splitlines():
             if line.startswith("### "):
                 unit = line[4:].split()[0]
-            elif line.startswith("- 핵심 어휘:") or line.startswith("- 확장 어휘:"):
-                limit = grade if "핵심" in line else grade + 1
-                for w in words(line):
-                    if w.endswith("*"):
-                        exc.append(w[:-1])
-                        continue
-                    g = vgrade.get(w)
-                    if g is None and w.endswith("하다") and len(w) > 2:
-                        g = vgrade.get(w[:-2])
-                    if g is None:
-                        info.append(w)
-                    elif grade and g > limit:
-                        bad += 1
-                        print(f"{lid} {unit} VOCAB {w} = {g}급 > 허용 {limit}급 ({line[2:7]})")
             elif line.startswith("- 표준:"):
-                tm = re.search(r"주제\[(.*?)\] · 기능\[(.*?)\]", line)
+                tm = re.search(r"주제\[([^\]]+)\] · 기능\[([^\]]+)\] · 텍스트\[([^\]]+)\]$", line)
                 if not tm:
                     bad += 1
                     print(f"{lid} {unit} 표준 줄 형식 오류")
                     continue
                 for t in re.split(r"·(?![^(]*\))", tm.group(1)):
                     t = re.sub(r"\(.*?\)", "", t).strip()
+                    used_topics.add(t)
                     if t not in TOPICS:
                         bad += 1
                         print(f"{lid} {unit} 표준 주제 아님: {t}")
@@ -119,18 +123,21 @@ def main() -> int:
                         bad += 1
                         print(f"{lid} {unit} 표준 기능 아님: {fn}")
             elif line.startswith("- 문법:") and grade:
-                for f in words(line):
-                    key = re.sub(r"\d+$", "", f)
-                    lv = galloc.get(key)
-                    if lv is None:
-                        print(f"{lid} {unit} chunk(336 밖): {f}")
-                    elif ORDER.index(lv) > ORDER.index(level):
+                for f in sorted(unit_forms(line.split(":", 1)[1])):
+                    choices = exact_levels.get(f, set()) if f != bare_form(f) else family_levels.get(f, set())
+                    if not choices:
+                        if f != bare_form(f) and bare_form(f) in family_levels:
+                            bad += 1
+                            print(f"{lid} {unit} 등록되지 않은 문법 뜻 번호: {f}")
+                        else:
+                            print(f"{lid} {unit} chunk(336 밖): {f}")
+                    elif all(ORDER.index(lv) > ORDER.index(level) for lv in choices):
                         bad += 1
-                        print(f"{lid} {unit} GRAMMAR {f} = {lv} > {level}")
+                        print(f"{lid} {unit} GRAMMAR {f} = {sorted(choices)} > {level}")
         if exc:
             print(f"{lid} 정본 예외(*) {len(exc)}: {', '.join(exc)}")
         if info:
-            print(f"{lid} NIKL 밖 단어 {len(info)}: {', '.join(sorted(set(info)))}")
+            print(f"{lid} 용례 급수 미확인 {len(info)}: {', '.join(sorted(set(info)))}")
     # coverage: every allocated grammar item must appear in some unit 문법 line of its level
     for path in sorted(HERE.glob("L*_*.md")):
         level = path.stem.split("_", 1)[1]
@@ -142,16 +149,21 @@ def main() -> int:
         used = set()
         for line in text.split("## 단원 명세", 1)[1].splitlines():
             if line.startswith("- 문법:"):
-                used |= {re.sub(r"\d+$", "", w) for w in words(line)}
+                used |= unit_forms(line.split(":", 1)[1])
         missing = [r["form"] for r in ALLOC if r["level_id"] == level
-                   and re.sub(r"\d+(\(\d\))?$", "", re.sub(r"\((?!\d\))[^)]*\)", "", r["form"])).strip() not in used]
+                   and r["form"] not in used and bare_form(r["form"]) not in used]
         if missing:
+            bad += len(missing)
             print(f"{path.stem.split('_')[0]} 단원에 안 붙은 문법 {len(missing)}: {', '.join(missing)}")
     # function coverage over the whole course (52 standard functions)
     if not only:
+        missing_topics = sorted(set(TOPICS) - used_topics)
+        bad += len(missing_topics)
+        print(f"표준 주제 {len(TOPICS)}개 중 단원에 안 쓰인 것 {len(missing_topics)}: {', '.join(missing_topics)}")
         std_items = [i.strip() for row in re.findall(r"^\| F\d [^|]+ \| ([^|]+) \|$", STD, re.M) for i in row.split(",")]
         flat = " ".join(used_funcs)
         missing = [i for i in std_items if i.replace(" 표현하기", "").replace("하기", "").split("/")[0] not in flat]
+        bad += len(missing)
         print(f"표준 기능 {len(std_items)}개 중 단원에 안 쓰인 것 {len(missing)}: {', '.join(missing)}")
     # 2020 고시 성취기준 120개가 모두 자기 급의 실제 단원에 대응되는지
     if not only:

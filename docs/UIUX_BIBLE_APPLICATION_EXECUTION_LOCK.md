@@ -329,7 +329,11 @@ listed dependency.
 | `/gye/hub` | `GyeTabScreen` / Custom | Retain approved compact landing | membership stream/chooser | R/D Gye landing | H / 2C |
 | `/gye` | `GyeScreen` / mixed | Preserve nested/member state; standard outer chrome | feed, promise, dedication | R/D Gye screen | H / 4C |
 | `/gye/members` | `GyeMembersScreen` / Std | Shared moderation form/dialog patterns | member roles/report service | D Gye members | H / 4C |
+| `/course/study` | `CourseStudyScreen` / Study | Resume the guided lesson or level checkpoint | per-account unit progress, checkpoint results and answer outcomes | course_study_screen_test, course_study_progress_test | H / 3C |
+| `/course/practice` | `CourseStudyScreen` / Study | Open practice for an eligible unit or show the practice library | unlocked units and practice outcomes | course_study_screen_test, course_unit_games_test | H / 3C |
+| `/course/free-practice` | `CourseStudyScreen` / Study | Browse and try any unit | optional practice keeps the learner’s guided position | course_study_screen_test, course_study_progress_test | H / 3C |
 | `/path` | `LearningPathScreen` / Std | Preserve evidence path; token/semantics polish | course graph and unlock rules | R/S/D learning path | H / 3C |
+| `/course/legacy-path` | `LearningPathScreen` / Std | Open the existing learning path through its compatibility URL | course graph and unlock rules shared with `/path` | learning_path_screen_ui_test | H / 3C |
 | `/course/phases` | `LearningPhasesScreen` / Std | 30 goals, shared level filter, preparing artwork | packaged Phase catalog; no progress writes | R/D learning phases | H / 3C |
 | `/course/phase` | `LearningPhaseDetailScreen` / Std | Goal and available related conversation practice | existing scenario IDs; mastery stays in its service | R/D learning phases | H / 3C |
 | `/learning-phase/task` | `PhaseTaskScreen` / Std | Reviewed Phase materials, practice/assessment, criterion feedback and retry | v5 versioned evidence; account-isolated drafts; free speech and unmatched sentences unscored | phase_task_screen_test; 320px DE 200% | H / Phase pilot |

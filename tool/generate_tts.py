@@ -832,6 +832,28 @@ def collect_context_dialog_pairs(data, character_voices):
     return sorted(pairs)
 
 
+def collect_course_study_pairs(course, first_syllable):
+    """Exact Korean heard in the course player, including the Satz bauen game."""
+    pairs = {(auto_voice(first_syllable), first_syllable)}
+    for level in course["levels"]:
+        items = list(level["gate"]["items"])
+        for unit in level["units"]:
+            items.extend(unit["items"])
+            for line in unit["lessonAudio"]:
+                pairs.add((line["voice"], line["textKo"]))
+            for reading in unit.get("reading", []):
+                for line in reading["audio"]:
+                    pairs.add((line["voice"], line["textKo"]))
+            for sentence in unit.get("sentenceGame", []):
+                text = sentence["targetKo"]
+                pairs.add((auto_voice(text), text))
+        for item in items:
+            for line in (*item.get("audio", []), *item.get("modelAudio", []),
+                         *item.get("partnerAudio", [])):
+                pairs.add((line["voice"], line["textKo"]))
+    return sorted(pairs)
+
+
 def collect():
     """(voice, text) 쌍을 dedup 수집.
 
@@ -1175,6 +1197,14 @@ def collect():
 
     for pair in collect_phase_audio():
         texts[pair] = None
+    for pair in collect_course_study_pairs(
+        _load_json("assets/data/course_practice_units.json"),
+        _load_json("assets/data/hangul_l00.json")["introduction"]["firstSyllable"],
+    ):
+        texts[pair] = None
+    for words in _load_json("assets/data/course_practice_words.json").values():
+        for word in words:
+            add_auto(word["ko"])
     return list(texts.keys())
 
 
@@ -1185,10 +1215,10 @@ def collect():
 QUOTA_BACKOFF_SECONDS = (5, 10, 20, 40, 60, 60)
 
 
-def _synth_raw(tok, voice_name, text, rate):
+def _synth_raw(tok, voice_name, text, rate, *, markup=None):
     body = json.dumps(
         {
-            "input": {"text": text},
+            "input": {"markup": markup} if markup is not None else {"text": text},
             "voice": {"languageCode": "ko-KR", "name": voice_name},
             "audioConfig": {"audioEncoding": "MP3", "speakingRate": rate},
         }

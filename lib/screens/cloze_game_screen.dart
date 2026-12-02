@@ -16,6 +16,7 @@ import '../models/curriculum.dart';
 import '../models/vocab.dart';
 import '../services/analytics_service.dart';
 import '../services/cloze_loader.dart';
+import '../widgets/course_game_result.dart';
 import '../services/course_activity_reporter.dart';
 import '../services/curriculum_catalog.dart';
 import '../services/data_loader.dart';
@@ -48,6 +49,9 @@ class ClozeGameScreen extends StatefulWidget {
   /// Optional test fixture; production loads the curated cloze asset.
   final List<ClozeItem>? items;
 
+  /// Workbook tiles may be inflected fragments, unsuitable as SRS headwords.
+  final bool courseSentencePractice;
+
   /// When opened from a course mission, only graph-linked items are drawn.
   /// Library entry keeps the existing all-level behavior.
   final String? courseUnitId;
@@ -56,6 +60,7 @@ class ClozeGameScreen extends StatefulWidget {
   const ClozeGameScreen({
     super.key,
     this.items,
+    this.courseSentencePractice = false,
     this.courseUnitId,
     this.courseContext,
   });
@@ -401,7 +406,7 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
     // 되어 `n / 10 richtig` 카운터가 의미를 잃는다.
     final firstTry = !_retried;
     final judgment = ++_presentation;
-    if (firstTry) {
+    if (firstTry && !widget.courseSentencePractice) {
       // SRS uses Korean headwords, so keep the existing word's review history.
       final srsAttempt = SrsReviewAttempt(
         id: _vocabFor(item)?.korean ?? item.answer,
@@ -494,6 +499,9 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
     if (!_acceptsInput ||
         presentation != _presentation ||
         _idx < _round.length) {
+      return;
+    }
+    if (widget.courseSentencePractice) {
       return;
     }
     final pct = _round.isEmpty ? 0 : ((_score / _round.length) * 100).round();
@@ -701,6 +709,9 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
   }
 
   Widget _buildDone(AppL10n t, int presentation) {
+    if (widget.courseSentencePractice) {
+      return CourseGameResult(score: t.quizScore(_score, _round.length));
+    }
     final pct = _round.isEmpty ? 0 : ((_score / _round.length) * 100).round();
     return SoriStudyFrame(
       onLeave: _retireStudy,

@@ -18099,7 +18099,7 @@ abstract class AppL10n {
   /// No description provided for @phaseTaskRecordingNotice.
   ///
   /// In de, this message translates to:
-  /// **'Die Aufnahme bleibt nur für diese Aufgabe im Speicher und wird nicht hochgeladen.'**
+  /// **'Deine Aufnahme bleibt auf deinem Gerät. Zum Abspielen kann die App vorübergehend eine Datei anlegen.'**
   String get phaseTaskRecordingNotice;
 
   /// No description provided for @phaseStepDone.
@@ -22517,6 +22517,258 @@ abstract class AppL10n {
   /// In de, this message translates to:
   /// **'Lektion wiederholen'**
   String get hangulStartReplayLesson;
+
+  /// No description provided for @courseStudyTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Lernpfad Koreanisch'**
+  String get courseStudyTitle;
+
+  /// No description provided for @courseStudyBrowse.
+  ///
+  /// In de, this message translates to:
+  /// **'Alle Stufen erkunden'**
+  String get courseStudyBrowse;
+
+  /// No description provided for @courseStudyFreeNote.
+  ///
+  /// In de, this message translates to:
+  /// **'Hier kannst du jede Einheit ausprobieren. Wir speichern, wo du im Lernpfad aufgehört hast.'**
+  String get courseStudyFreeNote;
+
+  /// No description provided for @courseStudyGames.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit Gelerntem üben'**
+  String get courseStudyGames;
+
+  /// No description provided for @courseStudyGamesEmpty.
+  ///
+  /// In de, this message translates to:
+  /// **'Lies zuerst die Erklärung in deiner aktuellen Einheit. Danach kannst du hier damit üben.'**
+  String get courseStudyGamesEmpty;
+
+  /// No description provided for @courseStudyLegacy.
+  ///
+  /// In de, this message translates to:
+  /// **'Bisheriger Lernpfad'**
+  String get courseStudyLegacy;
+
+  /// No description provided for @courseStudyStory.
+  ///
+  /// In de, this message translates to:
+  /// **'Wie Hangeul entstand'**
+  String get courseStudyStory;
+
+  /// No description provided for @courseStudyAssemble.
+  ///
+  /// In de, this message translates to:
+  /// **'Deine erste Silbe'**
+  String get courseStudyAssemble;
+
+  /// No description provided for @courseStudyRecall.
+  ///
+  /// In de, this message translates to:
+  /// **'Aus dem Gedächtnis'**
+  String get courseStudyRecall;
+
+  /// No description provided for @courseStudyTransfer.
+  ///
+  /// In de, this message translates to:
+  /// **'Selbst anwenden'**
+  String get courseStudyTransfer;
+
+  /// No description provided for @courseStudyGate.
+  ///
+  /// In de, this message translates to:
+  /// **'Stufenrückblick'**
+  String get courseStudyGate;
+
+  /// No description provided for @courseStudyGateDone.
+  ///
+  /// In de, this message translates to:
+  /// **'Stufenrückblick abgeschlossen'**
+  String get courseStudyGateDone;
+
+  /// No description provided for @courseStudyCompare.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit dem Beispiel vergleichen'**
+  String get courseStudyCompare;
+
+  /// No description provided for @courseStudySpoken.
+  ///
+  /// In de, this message translates to:
+  /// **'Ich habe laut geantwortet'**
+  String get courseStudySpoken;
+
+  /// No description provided for @courseStudySelfChecked.
+  ///
+  /// In de, this message translates to:
+  /// **'Ich habe meine Antwort verglichen'**
+  String get courseStudySelfChecked;
+
+  /// No description provided for @courseStudySelfNote.
+  ///
+  /// In de, this message translates to:
+  /// **'Vergleiche deine Antwort mit dem Beispiel und den Hinweisen. Du schätzt selbst ein, was dir schon gelingt.'**
+  String get courseStudySelfNote;
+
+  /// No description provided for @courseStudyModel.
+  ///
+  /// In de, this message translates to:
+  /// **'Beispielantwort'**
+  String get courseStudyModel;
+
+  /// No description provided for @courseStudyAnswer.
+  ///
+  /// In de, this message translates to:
+  /// **'Deine Antwort'**
+  String get courseStudyAnswer;
+
+  /// No description provided for @courseStudyReview.
+  ///
+  /// In de, this message translates to:
+  /// **'Erklärung noch einmal lesen'**
+  String get courseStudyReview;
+
+  /// No description provided for @courseStudyReturn.
+  ///
+  /// In de, this message translates to:
+  /// **'Zurück zur Aufgabe'**
+  String get courseStudyReturn;
+
+  /// No description provided for @courseStudyReviewTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Noch einmal ansehen'**
+  String get courseStudyReviewTitle;
+
+  /// No description provided for @courseStudyStartExercise.
+  ///
+  /// In de, this message translates to:
+  /// **'Zur ersten Aufgabe'**
+  String get courseStudyStartExercise;
+
+  /// No description provided for @courseStudyStartNext.
+  ///
+  /// In de, this message translates to:
+  /// **'Im Lernpfad weiterlernen'**
+  String get courseStudyStartNext;
+
+  /// No description provided for @courseStudyFinished.
+  ///
+  /// In de, this message translates to:
+  /// **'Du hast alle Stufen bearbeitet.'**
+  String get courseStudyFinished;
+
+  /// No description provided for @courseStudyTranscript.
+  ///
+  /// In de, this message translates to:
+  /// **'Hörtext'**
+  String get courseStudyTranscript;
+
+  /// No description provided for @courseStudyListenFirst.
+  ///
+  /// In de, this message translates to:
+  /// **'Hör dir zuerst die Aufnahme an.'**
+  String get courseStudyListenFirst;
+
+  /// No description provided for @courseStudySpeaker.
+  ///
+  /// In de, this message translates to:
+  /// **'Am Mikrofon'**
+  String get courseStudySpeaker;
+
+  /// No description provided for @courseStudyLegacyPractice.
+  ///
+  /// In de, this message translates to:
+  /// **'Schon im bisherigen Lernpfad geübt'**
+  String get courseStudyLegacyPractice;
+
+  /// No description provided for @courseStudyAssembleHint.
+  ///
+  /// In de, this message translates to:
+  /// **'Tippe die beiden Buchstaben in der richtigen Reihenfolge an.'**
+  String get courseStudyAssembleHint;
+
+  /// No description provided for @courseStudyCheckpointRetry.
+  ///
+  /// In de, this message translates to:
+  /// **'Offene Aufgaben noch einmal üben'**
+  String get courseStudyCheckpointRetry;
+
+  /// No description provided for @courseStudyCount.
+  ///
+  /// In de, this message translates to:
+  /// **'Aufgabe {current} von {total}'**
+  String courseStudyCount(int current, int total);
+
+  /// No description provided for @courseStudySource.
+  ///
+  /// In de, this message translates to:
+  /// **'Koreanischer Text'**
+  String get courseStudySource;
+
+  /// No description provided for @courseStudyExamples.
+  ///
+  /// In de, this message translates to:
+  /// **'Beispiele'**
+  String get courseStudyExamples;
+
+  /// No description provided for @courseStudySavedReview.
+  ///
+  /// In de, this message translates to:
+  /// **'Einheit bearbeitet'**
+  String get courseStudySavedReview;
+
+  /// No description provided for @courseStudyRetrySound.
+  ///
+  /// In de, this message translates to:
+  /// **'Aufnahme erneut abspielen'**
+  String get courseStudyRetrySound;
+
+  /// No description provided for @courseStudyCompletedPractice.
+  ///
+  /// In de, this message translates to:
+  /// **'Übung beendet'**
+  String get courseStudyCompletedPractice;
+
+  /// No description provided for @courseStudyCheckpointsScope.
+  ///
+  /// In de, this message translates to:
+  /// **'Offene Aufgaben vergleichst du selbst mit einem Beispiel. Dafür gibt es keine Bewertung.'**
+  String get courseStudyCheckpointsScope;
+
+  /// No description provided for @courseStudyStopAudio.
+  ///
+  /// In de, this message translates to:
+  /// **'Wiedergabe stoppen'**
+  String get courseStudyStopAudio;
+
+  /// No description provided for @courseStudyBuildSentence.
+  ///
+  /// In de, this message translates to:
+  /// **'Sätze aus dieser Lektion bauen'**
+  String get courseStudyBuildSentence;
+
+  /// No description provided for @courseReadFirst.
+  ///
+  /// In de, this message translates to:
+  /// **'Lies das Wort zuerst selbst laut.'**
+  String get courseReadFirst;
+
+  /// No description provided for @courseReadModelFirst.
+  ///
+  /// In de, this message translates to:
+  /// **'Hör zuerst zu. Sprich das Wort dann nach.'**
+  String get courseReadModelFirst;
+
+  /// No description provided for @courseCheckReading.
+  ///
+  /// In de, this message translates to:
+  /// **'Aussprache vergleichen'**
+  String get courseCheckReading;
 }
 
 class _AppL10nDelegate extends LocalizationsDelegate<AppL10n> {

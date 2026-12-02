@@ -543,7 +543,6 @@ class _SoriStageCatalogScreenState extends State<SoriStageCatalogScreen> {
       }
     }
 
-    final course = entry('course');
     final hero = entry('syllable_cross');
     const gameIds = [
       'daily_game',
@@ -565,30 +564,22 @@ class _SoriStageCatalogScreenState extends State<SoriStageCatalogScreen> {
       _ => CGameReferencePart.hero,
     };
     final heroPart = partFor(hero?.id);
-    final brief = LearningFocusScope.maybeOf(context)?.notifier?.value?.brief;
-    final unit = brief?.unit.title.pick(
-      Localizations.localeOf(context).languageCode,
-    );
     return C5CatalogOverview(
       key: const ValueKey('c5-catalog-overview'),
       games: games,
       maxHeight: maxHeight,
-      primaryLabel: games ? t.catalogStartSession : t.learningFocusViewCourse,
-      heroLabel: games
-          ? localCopy(context, hero!.title)
-          : unit ?? localCopy(context, course!.title),
+      primaryLabel: games ? t.courseStudyGames : t.learningFocusViewCourse,
+      heroLabel: games ? localCopy(context, hero!.title) : t.courseStudyTitle,
       hero: games
           ? CGameReferenceArt(heroPart)
           : const CReferenceArt(CReferencePart.book),
-      onPrimary: _opening ? null : () => open(games ? hero! : course!),
+      onPrimary: _opening
+          ? null
+          : () =>
+                Navigator.of(context)
+                    .pushNamed(games ? '/course/practice' : '/course/study'),
       detailsLabel: t.catalogDetails,
       onDetails: games && hero != null ? () => open(hero, details: true) : null,
-      unitMeta: games || brief == null
-          ? null
-          : t.learningFocusCoursePosition(
-              brief.unit.level.toUpperCase(),
-              brief.unit.order,
-            ),
       tiles: games
           ? [
               for (final id in gameIds)

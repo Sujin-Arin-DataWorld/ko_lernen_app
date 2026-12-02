@@ -1536,6 +1536,45 @@
       "decision": "keep_current",
       "category": "b2_domain_core",
       "reason": "Reviewed as B2 domain-core vocabulary for professional, civic, research, housing, policy, or culture tasks; domain specialization alone does not make the learner task C2."
+    },
+    {
+      "id": "vocab_b2_0480",
+      "korean": "더치페이",
+      "currentLevel": "b2",
+      "packId": "b2_partner_family_money_1",
+      "topic": "Partnerschaft & koreanische Familie",
+      "decision": "keep_current",
+      "category": "b2_relationship_repair",
+      "reviewedAt": "2026-12-02",
+      "reviewedExampleKo": "더치페이를 하자는 말이 잘못 전달돼서 일단 제가 밥값을 냈어요.",
+      "source": "docs/data/naturalness_v2/W1_B2_final.csv",
+      "reason": "밥값을 나누자는 말이 잘못 전달된 경위와 자신이 먼저 낸 결과를 설명한다. 이 장면은 4-1의 원인·결과 설명에 맞는다. 더치페이 자체의 공인 어휘 급수는 미확인이다."
+    },
+    {
+      "id": "vocab_b2_0551",
+      "korean": "원문과 대조하다",
+      "currentLevel": "b2",
+      "packId": "b2_media_literacy_1",
+      "topic": "Medienkompetenz",
+      "decision": "keep_current",
+      "category": "b2_media_literacy",
+      "reviewedAt": "2026-12-02",
+      "reviewedExampleKo": "인용된 수치가 정확한지 확인하려고 기사 내용과 원문을 대조했다.",
+      "source": "docs/data/naturalness_v2/W1_B2_final.csv",
+      "reason": "기사에 인용된 수치와 원문을 대조해 정확성을 확인하는 한 가지 행동을 연습한다. 복수 관점의 논거 평가나 담화 재구성은 요구하지 않는다. 원문과 대조하다의 합성 추정치는 C2다."
+    },
+    {
+      "id": "vocab_b2_0603",
+      "korean": "재발한 시점을 기록하다",
+      "currentLevel": "b2",
+      "packId": "b2_customer_escalation_1",
+      "topic": "Eskalation",
+      "decision": "keep_current",
+      "category": "b2_customer_escalation",
+      "reviewedAt": "2026-12-02",
+      "reviewedExampleKo": "고장이 재발한 시점을 기록한 자료를 모아 추가 점검을 요청했어요.",
+      "source": "docs/data/naturalness_v2/W1_B2_final.csv",
+      "reason": "같은 고장이 다시 난 시점을 근거로 후속 점검을 요청하는 소비자 문제 해결 과제다. 기록을 모은 목적과 다음 조치를 설명하는 B2 묶음에 둔다. C2는 기초어휘 폴백 추정치다."
     }
   ]
 }

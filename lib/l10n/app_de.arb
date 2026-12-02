@@ -5054,7 +5054,7 @@
   "phaseTaskReplay": "Aufnahme anhören",
   "phaseTaskError": "Das hat nicht geklappt. Prüfe Ton, Mikrofon und Verbindung und versuche es erneut.",
   "phaseTaskAccountChanged": "Dein Konto hat sich geändert. Öffne die Aufgabe erneut.",
-  "phaseTaskRecordingNotice": "Die Aufnahme bleibt nur für diese Aufgabe im Speicher und wird nicht hochgeladen.",
+  "phaseTaskRecordingNotice": "Deine Aufnahme bleibt auf deinem Gerät. Zum Abspielen kann die App vorübergehend eine Datei anlegen.",
   "phaseStepDone": "Schritt abgeschlossen",
   "phaseStepNext": "Nächster Schritt: {title}",
   "@phaseStepNext": {
@@ -6267,5 +6267,57 @@
   },
   "@hangulStartDoneCount": {
     "placeholders": { "done": { "type": "int" }, "total": { "type": "int" } }
-  }
+  },
+  "courseStudyTitle": "Lernpfad Koreanisch",
+  "courseStudyBrowse": "Alle Stufen erkunden",
+  "courseStudyFreeNote": "Hier kannst du jede Einheit ausprobieren. Wir speichern, wo du im Lernpfad aufgehört hast.",
+  "courseStudyGames": "Mit Gelerntem üben",
+  "courseStudyGamesEmpty": "Lies zuerst die Erklärung in deiner aktuellen Einheit. Danach kannst du hier damit üben.",
+  "courseStudyLegacy": "Bisheriger Lernpfad",
+  "courseStudyStory": "Wie Hangeul entstand",
+  "courseStudyAssemble": "Deine erste Silbe",
+  "courseStudyRecall": "Aus dem Gedächtnis",
+  "courseStudyTransfer": "Selbst anwenden",
+  "courseStudyGate": "Stufenrückblick",
+  "courseStudyGateDone": "Stufenrückblick abgeschlossen",
+  "courseStudyCompare": "Mit dem Beispiel vergleichen",
+  "courseStudySpoken": "Ich habe laut geantwortet",
+  "courseStudySelfChecked": "Ich habe meine Antwort verglichen",
+  "courseStudySelfNote": "Vergleiche deine Antwort mit dem Beispiel und den Hinweisen. Du schätzt selbst ein, was dir schon gelingt.",
+  "courseStudyModel": "Beispielantwort",
+  "courseStudyAnswer": "Deine Antwort",
+  "courseStudyReview": "Erklärung noch einmal lesen",
+  "courseStudyReturn": "Zurück zur Aufgabe",
+  "courseStudyReviewTitle": "Noch einmal ansehen",
+  "courseStudyStartExercise": "Zur ersten Aufgabe",
+  "courseStudyStartNext": "Im Lernpfad weiterlernen",
+  "courseStudyFinished": "Du hast alle Stufen bearbeitet.",
+  "courseStudyTranscript": "Hörtext",
+  "courseStudyListenFirst": "Hör dir zuerst die Aufnahme an.",
+  "courseStudySpeaker": "Am Mikrofon",
+  "courseStudyLegacyPractice": "Schon im bisherigen Lernpfad geübt",
+  "courseStudyAssembleHint": "Tippe die beiden Buchstaben in der richtigen Reihenfolge an.",
+  "courseStudyCheckpointRetry": "Offene Aufgaben noch einmal üben",
+  "courseStudyCount": "Aufgabe {current} von {total}",
+  "courseStudySource": "Koreanischer Text",
+  "courseStudyExamples": "Beispiele",
+  "courseStudySavedReview": "Einheit bearbeitet",
+  "courseStudyRetrySound": "Aufnahme erneut abspielen",
+  "courseStudyCompletedPractice": "Übung beendet",
+  "courseStudyCheckpointsScope": "Offene Aufgaben vergleichst du selbst mit einem Beispiel. Dafür gibt es keine Bewertung.",
+  "courseStudyStopAudio": "Wiedergabe stoppen",
+  "@courseStudyCount": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "courseStudyBuildSentence": "Sätze aus dieser Lektion bauen",
+  "courseReadFirst": "Lies das Wort zuerst selbst laut.",
+  "courseReadModelFirst": "Hör zuerst zu. Sprich das Wort dann nach.",
+  "courseCheckReading": "Aussprache vergleichen"
 }

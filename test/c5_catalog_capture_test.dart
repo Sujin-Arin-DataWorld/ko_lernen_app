@@ -129,7 +129,13 @@ void main() {
                   showAll: false,
                   controller: owner,
                   scrollController: scroll,
-                  onOpen: (_, id) => opened.add(id!),
+                  onGenerateRoute: (settings) {
+                    opened.add(settings.name!);
+                    return MaterialPageRoute<void>(
+                      settings: settings,
+                      builder: (_) => const Scaffold(body: BackButton()),
+                    );
+                  },
                 ),
               ),
             );
@@ -254,8 +260,10 @@ void main() {
             await tester.tap(primary);
             await pumpSoriStage(tester);
             expect(opened, [
-              tab == SoriStageTab.learn ? 'course' : 'syllable_cross',
+              tab == SoriStageTab.learn ? '/course/study' : '/course/practice',
             ]);
+            await tester.tap(find.byType(BackButton));
+            await pumpSoriStage(tester);
             await Scrollable.ensureVisible(tester.element(all), alignment: .8);
             await pumpSoriStage(tester);
             final overviewOffset = scroll.offset;

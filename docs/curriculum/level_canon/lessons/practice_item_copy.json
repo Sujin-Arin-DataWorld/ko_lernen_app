@@ -1,0 +1,209 @@
+{
+  "L00.U01.recall": {
+    "feedback": {
+      "ko": "둘째 음절의 모음을 다시 들어 보세요. 우예요."
+    }
+  },
+  "L00.U02.H3": {
+    "feedback": {
+      "ko": "한 번 더 듣고 낱말마다 음절 순서를 확인하세요. 띄어쓰기는 두 낱말 사이에만 해요.",
+      "de": "Hör dir beide Wörter noch einmal an und prüfe die Reihenfolge der Silben. Setz das Leerzeichen nur zwischen die Wörter.",
+      "en": "Listen again and check the syllables in each word. Use a space only between the two words."
+    }
+  },
+  "L00.R02.1": {
+    "prompt": {
+      "ko": "종이에 ㅇ + ㅣ와 ㅁ + ㅜ를 각각 한 음절 칸에 써 보세요.",
+      "de": "Schreib auf Papier zwei Silbenblöcke: einen aus ㅇ und ㅣ, den anderen aus ㅁ und ㅜ.",
+      "en": "Write two syllable blocks on paper: one with ㅇ and ㅣ and one with ㅁ and ㅜ."
+    }
+  },
+  "L00.U03.recall": {
+    "prompt": {
+      "de": "Hör dir das Beispiel einmal an und wähle die passende Karte.",
+      "en": "Listen once, then choose the matching card."
+    }
+  },
+  "L00.U03.1": {
+    "prompt": {
+      "ko": "종이에 ㄷ과 ㅏ로 한 칸을 쓰세요. 그 옆에 첫 자음만 ㅌ으로 바꿔 다시 쓰세요.",
+      "de": "Schreib einen Block aus ㄷ und ㅏ auf Papier. Schreib ihn daneben noch einmal, diesmal mit ㅌ als erstem Konsonanten.",
+      "en": "On paper, write a block using ㄷ and ㅏ. Next to it, write the block again with ㅌ as the first consonant."
+    }
+  },
+  "L00.U04.recall": {
+    "prompt": {
+      "de": "Hör dir das Beispiel einmal an und wähle die passende Karte.",
+      "en": "Listen once, then choose the matching card."
+    }
+  },
+  "L00.R04.1": {
+    "prompt": {
+      "ko": "종이에 ㅇ과 ㅕ를 한 칸에 쓰세요. 다음 칸에는 ㅇ과 ㅛ를 쓰세요.",
+      "de": "Schreib auf Papier einen Block aus ㅇ und ㅕ. Schreib im nächsten Block ㅇ und ㅛ zusammen.",
+      "en": "On paper, write a block with ㅇ and ㅕ. In the next block, combine ㅇ and ㅛ."
+    }
+  },
+  "L00.R04.2": {
+    "prompt": {
+      "de": "Hör dir das Beispiel einmal an und wähle die passende Karte.",
+      "en": "Listen once, then choose the matching card."
+    }
+  },
+  "L00.R04.3": {
+    "feedback": {
+      "de": "Vergleiche, wie viele kurze Striche bei ㅜ in 무 und bei ㅠ in 유 nach unten zeigen.",
+      "en": "Compare how many short strokes point down in ㅜ in 무 and in ㅠ in 유."
+    }
+  },
+  "L00.U05.recall": {
+    "prompt": {
+      "de": "Hör dir das Beispiel einmal an und wähle die passende Karte.",
+      "en": "Listen once, then choose the matching card."
+    }
+  },
+  "L00.U05.transfer": {
+    "prompt": {
+      "ko": "가족 호칭 카드를 읽으세요. 합친 모음이 있는 음절을 고르세요.",
+      "de": "Lies das Wort auf der Karte. Welche Silbe enthält einen zusammengesetzten Vokal?",
+      "en": "Read the family term on the card. Choose the syllable with a compound vowel."
+    }
+  },
+  "L00.U05.1": {
+    "prompt": {
+      "ko": "종이에 ㄱ, ㅗ, ㅏ를 한 칸에 써 보세요. 다음 칸에는 ㄱ, ㅜ, ㅣ를 써 보세요.",
+      "de": "Schreib auf Papier einen Silbenblock aus ㄱ, ㅗ und ㅏ. Verwende für den nächsten ㄱ, ㅜ und ㅣ.",
+      "en": "On paper, write one block with ㄱ, ㅗ, and ㅏ. In the next block, use ㄱ, ㅜ, and ㅣ."
+    }
+  },
+  "L00.U06.recall": {
+    "feedback": {
+      "ko": "까를 한 번 더 들어 보세요. 첫 자음은 ㄲ이에요.",
+      "de": "Hör dir 까 noch einmal an. Der erste Konsonant ist ㄲ.",
+      "en": "Listen to 까 again. Its first consonant is ㄲ."
+    },
+    "prompt": {
+      "de": "Hör dir das Beispiel einmal an und wähle die passende Karte.",
+      "en": "Listen once, then choose the matching card."
+    }
+  },
+  "L00.U06.1": {
+    "prompt": {
+      "ko": "종이에 ㄱ과 ㅏ로 한 칸을 쓰세요. 그 옆에 첫 자음만 ㄲ으로 바꿔 다시 쓰세요.",
+      "de": "Schreib auf Papier einen Block aus ㄱ und ㅏ. Schreib ihn daneben noch einmal, diesmal mit ㄲ als erstem Konsonanten.",
+      "en": "On paper, write a block with ㄱ and ㅏ. Write it again next to the first block, using ㄲ as the first consonant."
+    }
+  },
+  "L00.U06.4": {
+    "feedback": {
+      "de": "Die beiden ㄱ und ein einziges ㅏ bilden zusammen den Silbenblock 까."
+    }
+  },
+  "L00.R06.1": {
+    "prompt": {
+      "ko": "종이에 두 칸을 쓰세요. 첫 칸에는 ㄲ과 ㅏ를, 둘째 칸에는 ㄱ과 ㅘ를 써요.",
+      "de": "Schreib auf Papier zwei Blöcke: den ersten aus ㄲ und ㅏ, den zweiten aus ㄱ und ㅘ.",
+      "en": "Write two blocks on paper. Use ㄲ and ㅏ in the first, then ㄱ and ㅘ in the second."
+    }
+  },
+  "L00.R06.2": {
+    "feedback": {
+      "de": "찌 beginnt mit ㅉ. Dafür schreibt man ㅈ zweimal nebeneinander."
+    },
+    "prompt": {
+      "de": "Hör dir das Beispiel einmal an und wähle die passende Karte.",
+      "en": "Listen once, then choose the matching card."
+    }
+  },
+  "L00.U07.recall": {
+    "feedback": {
+      "ko": "밥을 다시 들어 보세요. 밥은 마지막 ㅂ에서 입술을 닫아요.",
+      "de": "Hör dir 밥 noch einmal an. Beim abschließenden ㅂ schließen sich die Lippen.",
+      "en": "Listen to 밥 again. Your lips close for the final ㅂ."
+    },
+    "prompt": {
+      "de": "Hör dir das Beispiel einmal an und wähle die passende Karte.",
+      "en": "Listen once, then choose the matching card."
+    }
+  },
+  "L00.U07.transfer": {
+    "prompt": {
+      "ko": "세 글자가 모여 어떤 몸의 부분을 나타내나요? 맞는 칸을 고르고 소리 내어 읽으세요.",
+      "de": "Welchen Körperteil bezeichnet das Wort aus diesen drei Buchstaben? Wähle den passenden Silbenblock und lies ihn laut.",
+      "en": "Which body part do these three letters spell? Choose the matching block and read it aloud."
+    }
+  },
+  "L00.U07.1": {
+    "prompt": {
+      "ko": "종이에 ㅂ과 ㅏ를 한 칸에 쓰고 읽으세요. 옆에 같은 칸을 한 번 더 쓰면서 두 글자 아래에 ㅂ을 붙이고 읽으세요.",
+      "de": "Schreib auf Papier einen Block aus ㅂ und ㅏ und lies ihn vor. Schreib den Block daneben noch einmal, diesmal mit einem zweiten ㅂ unten, und lies ihn vor.",
+      "en": "On paper, write a block with ㅂ and ㅏ, then read it aloud. Write the block again with another ㅂ underneath and read it aloud."
+    }
+  },
+  "L00.U08.recall": {
+    "feedback": {
+      "ko": "첫 음절은 [안]이고, 그다음에는 [자]가 들려요."
+    },
+    "prompt": {
+      "de": "Hör dir das Beispiel einmal an und wähle die passende Karte.",
+      "en": "Listen once, then choose the matching card."
+    }
+  },
+  "L00.U08.1": {
+    "prompt": {
+      "ko": "종이에 옷을 쓰고 바로 오른쪽에 조사 이를 쓰세요. 두 칸의 철자를 그대로 두고 이어 읽으세요.",
+      "de": "Schreib 옷 auf Papier und die Partikel 이 direkt rechts daneben. Lies beide Blöcke verbunden, ohne die Schreibweise zu ändern.",
+      "en": "Write 옷 on paper with the particle 이 just to its right. Read the blocks together without changing their spelling."
+    }
+  },
+  "L00.R08.1": {
+    "prompt": {
+      "ko": "종이에 옷을 쓰고 읽으세요. 바로 오른쪽에 조사 이를 붙여 쓰고 다시 읽으세요.",
+      "de": "Schreib 옷 auf Papier und lies es laut. Füge rechts die Partikel 이 an und lies die neue Form.",
+      "en": "Write 옷 on paper and read it aloud. Add the particle 이 to the right and read the new form."
+    }
+  },
+  "L00.R08.2": {
+    "prompt": {
+      "de": "Hör dir das Beispiel einmal an und wähle die passende Karte.",
+      "en": "Listen once, then choose the matching card."
+    }
+  },
+  "L00.R08.3": {
+    "feedback": {
+      "de": "Am Ende von 물 hörst du ㄹ, am Ende von 밥 hörst du ㅂ. Schreib die Endkonsonanten mit."
+    }
+  },
+  "L00.U09.recall": {
+    "prompt": {
+      "de": "Hör dir das Beispiel einmal an und wähle die passende Karte.",
+      "en": "Listen once, then choose the matching card."
+    }
+  },
+  "L00.U09.transfer": {
+    "prompt": {
+      "ko": "역에서 길을 물어보려 해요. 알맞은 표지를 읽고 어느 쪽으로 가야 할지 화살표를 고르세요.",
+      "de": "Du möchtest im Bahnhof nach dem Weg fragen. Lies die Schilder und wähle den Pfeil für die richtige Richtung.",
+      "en": "You want to ask for directions at the station. Read the signs and choose the arrow that shows where to go."
+    }
+  },
+  "L00.U09.1": {
+    "prompt": {
+      "ko": "복도에 붙일 출구 표지를 만드세요. 구와 출을 알맞은 순서로 종이에 써 보세요.",
+      "de": "Schreib ein Ausgangsschild für den Flur. Schreib 구 und 출 in der richtigen Reihenfolge auf Papier.",
+      "en": "Make an exit sign for the hallway. Write 구 and 출 in the correct order on paper."
+    }
+  },
+  "L00.U09.4": {
+    "prompt": {
+      "ko": "종이에 Arin의 이름표를 한글로 써 보세요. 아를 쓴 뒤 둘째 칸에 ㄹ·ㅣ를 쓰고 아래에 ㄴ을 붙이세요.",
+      "de": "Schreib auf Papier ein Namensschild für Arin in Hangeul. Schreib zuerst 아. Schreib im zweiten Block ㄹ und ㅣ und setz ㄴ darunter.",
+      "en": "Make a name tag for Arin in Hangul on paper. Write 아 first. In the second block, write ㄹ and ㅣ, then add ㄴ underneath."
+    }
+  },
+  "L01.U01.transfer": {
+    "prompt": {
+      "en": "Greet your new partner. Give your name, country, and occupation, then ask your partner’s name. You can use the card or your own details."
+    }
+  }
+}

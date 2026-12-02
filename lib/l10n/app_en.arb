@@ -4872,7 +4872,7 @@
   "phaseTaskReplay": "Listen to recording",
   "phaseTaskError": "That did not work. Check audio, microphone and connection, then try again.",
   "phaseTaskAccountChanged": "Your account changed. Reopen this task.",
-  "phaseTaskRecordingNotice": "The recording stays in memory for this task and is not uploaded.",
+  "phaseTaskRecordingNotice": "Your recording stays on your device. The app may create a temporary file to play it back.",
   "phaseStepDone": "Step completed",
   "phaseStepNext": "Next step: {title}",
   "phaseTaskHistory": "Assessed criteria already met",
@@ -6086,5 +6086,57 @@
         "type": "int"
       }
     }
-  }
+  },
+  "courseStudyTitle": "Korean learning path",
+  "courseStudyBrowse": "Explore all levels",
+  "courseStudyFreeNote": "Try any unit here. We’ll save your place on the learning path.",
+  "courseStudyGames": "Practise what you’ve learned",
+  "courseStudyGamesEmpty": "Read the lesson in your current unit first. Then you can practise it here.",
+  "courseStudyLegacy": "Original learning path",
+  "courseStudyStory": "How Hangeul began",
+  "courseStudyAssemble": "Your first syllable",
+  "courseStudyRecall": "From memory",
+  "courseStudyTransfer": "Try it in a new situation",
+  "courseStudyGate": "Level checkpoint",
+  "courseStudyGateDone": "Level checkpoint complete",
+  "courseStudyCompare": "Compare with the example",
+  "courseStudySpoken": "I’ve answered aloud",
+  "courseStudySelfChecked": "I’ve compared my answer",
+  "courseStudySelfNote": "Compare your response with the example and the criteria. You judge how closely your answer fits.",
+  "courseStudyModel": "Model answer",
+  "courseStudyAnswer": "Your answer",
+  "courseStudyReview": "Review the explanation",
+  "courseStudyReturn": "Back to the exercise",
+  "courseStudyReviewTitle": "Take another look",
+  "courseStudyStartExercise": "Start the exercises",
+  "courseStudyStartNext": "Continue your learning path",
+  "courseStudyFinished": "You’ve worked through every level.",
+  "courseStudyTranscript": "Transcript",
+  "courseStudyListenFirst": "Listen to the recording before answering.",
+  "courseStudySpeaker": "Speaker",
+  "courseStudyLegacyPractice": "Practised on your previous learning path",
+  "courseStudyAssembleHint": "Tap the two letters in order.",
+  "courseStudyCheckpointRetry": "Retry the remaining exercises",
+  "courseStudyCount": "Exercise {current} of {total}",
+  "courseStudySource": "Korean text",
+  "courseStudyExamples": "Examples",
+  "courseStudySavedReview": "Unit complete",
+  "courseStudyRetrySound": "Retry the recording",
+  "courseStudyCompletedPractice": "Practice complete",
+  "courseStudyCheckpointsScope": "Compare your own open responses with a model. These responses are self-assessed.",
+  "courseStudyStopAudio": "Stop playback",
+  "@courseStudyCount": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "courseStudyBuildSentence": "Build sentences from this lesson",
+  "courseReadFirst": "Read the word aloud on your own first.",
+  "courseReadModelFirst": "Listen first, then say the word aloud.",
+  "courseCheckReading": "Check the pronunciation"
 }

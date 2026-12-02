@@ -1,0 +1,810 @@
+{
+  "L05.U01": {
+    "sourceKo": "크리스티안: 요즘은 서점에서 일하면서 번역을 공부해요. 내년에는 대학원에 갈까 해요. 수업 시간을 아직 몰라서 결정은 못 했어요.",
+    "comprehension": {
+      "skill": "listening",
+      "prompt": {
+        "ko": "대본을 가리고 들으세요. 크리스티안이 지금 하는 두 가지 일은 뭐예요? 아직 결정하지 못한 건 뭐예요?",
+        "de": "Decke den Text ab und hör zu. Welche zwei Dinge macht Christian zurzeit? Worüber hat er noch nicht entschieden?",
+        "en": "Cover the transcript and listen. What two things is Christian doing now? What has he yet to decide?"
+      },
+      "sampleAnswerKo": "서점에서 일하면서 번역을 공부해요. 내년에 대학원에 가는 건 아직 생각 중이에요.",
+      "feedback": {
+        "ko": "서점 일과 번역 공부는 이미 하고 있어요. 대학원에 가는 건 아직 생각 중이에요.",
+        "de": "Christian arbeitet bereits in der Buchhandlung und lernt Übersetzen. Über das weiterführende Studium denkt er noch nach.",
+        "en": "He already works at the bookshop and studies translation. Graduate school is still a possibility."
+      },
+      "choicePrompt": {
+        "ko": "크리스티안이 지금 하는 두 가지 일은 뭐예요? 아직 결정하지 못한 건 뭐예요?",
+        "de": "Welche zwei Dinge macht Christian zurzeit? Worüber hat er noch nicht entschieden?",
+        "en": "What two things is Christian doing now? What has he yet to decide?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "크리스티안에게 요즘 하고 있는 두 가지 일과 아직 고민 중인 계획을 말해 보세요.",
+        "de": "Erzähl Christian von zwei Dingen, die du zurzeit parallel machst, und von einem Plan, bei dem du noch unsicher bist.",
+        "en": "Tell Christian about two things you’re doing alongside each other and a plan you’re still considering."
+      },
+      "sampleAnswerKo": "요즘 일하면서 한국어도 배워요. 봄에 한국에서 한 달 지낼까 해요.",
+      "feedback": {
+        "ko": "‘-으면서’로 지금 하는 일을 연결하고 ‘-을까 해요’처럼 망설임이 드러나게 말하면 돼요.",
+        "de": "Verbinde die beiden Tätigkeiten etwa mit -으면서. Eine Form wie -을까 해요 lässt den Plan offen.",
+        "en": "Link the two current activities, for example with -으면서. A form such as -을까 해요 keeps the plan tentative."
+      }
+    }
+  },
+  "L05.U03": {
+    "sourceKo": "소피: 아린아, 내일 두 시에 도서관 앞에서 보는 거 맞지?\n아린: 응. 그런데 두 시에는 못 갈 것 같아. 세 시는 어때?\n소피: 좋아. 장소는 그대로 하자.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "둘은 결국 언제 어디에서 만나기로 했어요? 처음 약속에서 뭐가 바뀌었어요?",
+        "de": "Wann und wo treffen sich die beiden jetzt? Was hat sich gegenüber der ersten Verabredung geändert?",
+        "en": "When and where will they meet now? What changed from the original plan?"
+      },
+      "sampleAnswerKo": "두 시에서 세 시로 바꿨어요. 도서관 앞에서 만나는 건 그대로예요.",
+      "feedback": {
+        "ko": "마지막에 소피가 받아들인 건 세 시예요. 장소를 바꾸자는 말은 없어요.",
+        "de": "Sophie stimmt drei Uhr zu. Der Treffpunkt vor der Bibliothek bleibt gleich.",
+        "en": "Sophie agrees to three o’clock. They keep the spot outside the library."
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "당신은 아린의 친한 친구예요. 세 시는 좋지만 도서관 앞에서 기다리기는 추워요. 장소를 바꾸자고 반말로 답장을 써 보세요.",
+        "de": "Du und Arin seid eng befreundet. Drei Uhr passt, aber vor der Bibliothek ist es zum Warten zu kalt. Schlag Arin im vertrauten 반말 einen anderen Treffpunkt vor.",
+        "en": "You and Arin are close friends. Three works, but it’s too cold to wait outside the library. Text Arin in casual Korean and suggest another spot."
+      },
+      "sampleAnswerKo": "세 시 좋아! 근데 밖은 추우니까 도서관 안에서 만나자.",
+      "feedback": {
+        "ko": "세 시를 받아들이고 다른 장소를 제안해요. ‘안에서 볼까?’처럼 편한 말투도 어울려요.",
+        "de": "Sag drei Uhr zu und schlage einen anderen Ort vor. Auch eine vertraute Frage wie 안에서 볼까? passt.",
+        "en": "Accept three o’clock and suggest a different place. A casual question such as 안에서 볼까? works too."
+      }
+    }
+  },
+  "L05.U04": {
+    "sourceKo": "마리아가 룸메이트에게 남긴 메모\n아린아, 설거지는 해 놨어. 세탁기는 아직 돌아가고 있어. 빨래가 다 되면 마당에 좀 널어 줄래? 저녁엔 내가 쓰레기를 버릴게.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "아린은 어떤 집안일을 언제 하면 돼요? 마리아는 저녁에 뭘 할 거예요?",
+        "de": "Was soll Arin wann erledigen? Was übernimmt Maria am Abend?",
+        "en": "What does Arin need to do, and when? What will Maria do in the evening?"
+      },
+      "sampleAnswerKo": "세탁기가 멈추면 빨래를 마당에 널면 돼요. 저녁에 쓰레기를 버리는 건 마리아가 해요.",
+      "feedback": {
+        "ko": "세탁기가 아직 돌아가고 있어요. 빨래가 다 되면 아린이 널고, 저녁에는 마리아가 쓰레기를 버려요.",
+        "de": "Die Maschine läuft noch. Arin hängt die Wäsche nach dem Waschen auf. Maria bringt abends den Müll raus.",
+        "en": "The washer is still running. Arin hangs the laundry when it’s done. Maria takes out the trash that evening."
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "아린이 되어 마리아에게 메모를 남기세요. 오후에 빨래를 어디에 널었는지 알리고, 집안일 한 가지를 부탁하세요.",
+        "de": "Schreib als Arin eine Nachricht an Maria. Sag ihr, wo du am Nachmittag die Wäsche aufgehängt hast, und bitte sie, eine andere Sache im Haushalt zu erledigen.",
+        "en": "Write Maria a note as Arin. Tell her where you hung the laundry that afternoon and ask her to take care of another household chore."
+      },
+      "sampleAnswerKo": "마리아, 빨래는 마당에 널어 뒀어. 저녁에 화분에 물 좀 줄래?",
+      "feedback": {
+        "ko": "한 일은 ‘-어 뒀어’나 ‘-어 놨어’로 장소와 함께 알려 줘요. 새로 부탁하는 일은 상대가 알아듣게 따로 말해요.",
+        "de": "Nenne den Ort und beschreibe mit -어 뒀어 oder -어 놨어, was du erledigt hast. Formuliere die neue Bitte separat.",
+        "en": "Name the spot and use a form such as -어 뒀어 or -어 놨어 for what you’ve done. Make the new request clear."
+      }
+    }
+  },
+  "L05.U05": {
+    "sourceKo": "현우: 여행 첫날에는 시장 입구에서 한참 기다렸어요. 다음 날엔 아침 일찍 갔더니 기다리지 않고 들어갔어요. 날씨가 흐려서 그런지 관광객도 별로 없었어요.",
+    "comprehension": {
+      "skill": "listening",
+      "prompt": {
+        "ko": "대본을 가리고 들으세요. 둘째 날에 현우가 직접 본 건 뭐예요? 관광객이 적은 이유로 무엇을 떠올려요?",
+        "de": "Decke den Text ab und hör zu. Was hat Hyeonu am zweiten Tag selbst erlebt? Welche Erklärung vermutet er für die wenigen Besucher?",
+        "en": "Cover the transcript and listen. What did Hyeonu experience on the second day? What might explain the small number of visitors, in his view?"
+      },
+      "sampleAnswerKo": "일찍 가서 바로 들어갔어요. 날씨가 흐려서 그런지 관광객도 별로 없었어요.",
+      "feedback": {
+        "ko": "현우는 기다리지 않고 들어갔고 관광객도 별로 못 봤어요. 사람이 적은 이유는 짐작한 거예요.",
+        "de": "Dass er gleich hineinkam und wenige Besucher sah, hat er selbst erlebt. Das Wetter ist seine Vermutung.",
+        "en": "He got in right away and saw few visitors. The weather is his guess about why."
+      },
+      "choicePrompt": {
+        "ko": "둘째 날에 현우가 직접 본 건 뭐예요? 관광객이 적은 이유로 무엇을 떠올려요?",
+        "de": "Was hat Hyeonu am zweiten Tag selbst erlebt? Welche Erklärung vermutet er für die wenigen Besucher?",
+        "en": "What did Hyeonu experience on the second day? What might explain the small number of visitors, in his view?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "여행에서 놀란 일을 이야기하세요. 무엇을 했더니 어떤 결과가 나왔나요? 그 이유도 짐작해 보세요.",
+        "de": "Erzähl von einer Überraschung auf einer Reise. Was hast du gemacht, was ist daraufhin passiert und woran könnte das gelegen haben?",
+        "en": "Describe a surprise on a trip. What did you do, what happened, and what do you think might explain it?"
+      },
+      "sampleAnswerKo": "배를 타러 갔더니 표가 벌써 다 팔렸어요. 주말이라서 그런지 사람이 많았어요.",
+      "feedback": {
+        "ko": "‘갔더니’처럼 행동과 알게 된 일을 연결해요. ‘-아서 그런지’처럼 이유를 추측으로 남겨도 돼요.",
+        "de": "Verbinde dein Erlebnis mit dem, was du dabei festgestellt hast, etwa mit 갔더니. -아서 그런지 eignet sich für eine vermutete Ursache.",
+        "en": "Connect what you did with what you discovered, for example with 갔더니. Use a form like -아서 그런지 for a possible cause."
+      }
+    }
+  },
+  "L05.U06": {
+    "sourceKo": "온라인 가게 교환 안내\n옷을 받은 날부터 일주일 안에 신청해 주세요. 배송 상자는 없어도 됩니다. 옷에 달린 가격표는 떼면 안 됩니다.\n소피: 사흘 전에 받은 셔츠가 작아요. 상자는 버렸는데 가격표는 그대로예요.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "안내에 따르면 소피는 교환을 신청할 수 있어요? 기간과 포장 조건을 보고 이유를 설명하세요.",
+        "de": "Kann Sophie laut Hinweis einen Umtausch beantragen? Begründe deine Antwort mit der Frist und den Vorgaben zu Karton und Etikett.",
+        "en": "Can Sophie request an exchange under this shop’s policy? Explain using the time limit and the rules about the box and tag."
+      },
+      "sampleAnswerKo": "네. 받은 지 사흘이라 아직 일주일 안이에요. 상자는 없어도 되고 가격표도 붙어 있어요.",
+      "feedback": {
+        "ko": "이 가게에서는 상자를 버려도 돼요. 일주일 이내인지, 가격표가 붙어 있는지 확인해요.",
+        "de": "Bei diesem Laden darf der Karton fehlen. Entscheidend sind die Frist von einer Woche und das noch befestigte Preisschild.",
+        "en": "This store doesn’t require the shipping box. Check whether Sophie is within the one-week exchange period and whether the price tag is still attached."
+      },
+      "choicePrompt": {
+        "ko": "가게 안내에 따르면 소피는 교환을 신청할 수 있나요? 기간과 포장 조건에 맞는 설명은 무엇인가요?",
+        "de": "Kann Sophie einen Umtausch beantragen? Welche Erklärung berücksichtigt die Frist und die Regeln für Karton und Etikett?",
+        "en": "Can Sophie request an exchange? Which explanation accounts for the time limit and the rules about the box and tag?"
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "소피가 되어 가게에 글을 쓰세요. 왜 무엇으로 교환하고 싶은지 밝히고, 다른 상자로 보내도 되는지 물어보세요.",
+        "de": "Schreib dem Laden als Sophie. Sag, weshalb du das Hemd umtauschen möchtest und welches du brauchst. Frag, ob du es in einem anderen Karton schicken kannst.",
+        "en": "Write to the shop as Sophie. Say why you’d like an exchange and what you’d like instead. Ask if you can send it in a different box."
+      },
+      "sampleAnswerKo": "안녕하세요. 셔츠가 작아서 한 치수 큰 걸로 바꾸려고 해요. 가격표는 그대로인데 다른 상자에 넣어 보내도 될까요?",
+      "feedback": {
+        "ko": "셔츠가 작다는 이유와 원하는 사이즈를 모두 밝혀요. ‘다른 상자에 보내도 될까요?’처럼 보내는 방법을 확인해요.",
+        "de": "Nenne den Grund und die gewünschte Größe. Eine Frage wie 다른 상자에 보내도 될까요? klärt die Verpackung für den Versand.",
+        "en": "Give the reason and the size you want. A question like 다른 상자에 보내도 될까요? checks the packaging for the return."
+      }
+    }
+  },
+  "L05.U07": {
+    "sourceKo": "걷기 챌린지 참가 신청서 · 이름: 마리아 / 목표: 일주일 동안 매일 걷기\n참가 후 한마디 · 비 오는 날 나가기 싫기는 했어요. 그래도 일주일 내내 걸어서 기뻐요. 다음번에는 동생도 같이 걸었으면 좋겠어요.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "마리아가 이번에 이룬 목표와 다음번에 바라는 점은 무엇인가요?",
+        "de": "Was hat Maria bei dieser Challenge geschafft? Was wünscht sie sich für das nächste Mal?",
+        "en": "What goal did Maria reach in this challenge? What does she hope for next time?"
+      },
+      "sampleAnswerKo": "일주일 동안 매일 걸었어요. 다음에는 동생과 함께 걷고 싶어 해요.",
+      "feedback": {
+        "ko": "일주일 내내 걸었다는 건 이미 이룬 일이에요. 동생과 함께 걷는 건 다음번 바람이에요.",
+        "de": "Eine Woche lang ist Maria jeden Tag zu Fuß gegangen. Fürs nächste Mal wünscht sie sich, dass auch ihr jüngerer Bruder oder ihre jüngere Schwester mitmacht.",
+        "en": "She already walked daily for a week. Walking with her younger sibling is a hope for next time."
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "짧은 챌린지 신청서의 목표 칸을 채워 보세요. 이제 챌린지가 끝났어요. 힘든 점과 소감, 다음번 바람을 덧붙이세요.",
+        "de": "Trag ein Ziel für eine kurze Challenge ein. Stell dir dann vor, sie ist vorbei. Schreib, was schwer war, wie es dir damit ging und was du dir fürs nächste Mal wünschst.",
+        "en": "Fill in a goal for a short challenge. Imagine it’s over and add what was hard, how you felt, and one wish for next time."
+      },
+      "sampleAnswerKo": "목표: 사흘 동안 아침마다 뛰기. 소감: 일찍 일어나기가 힘들기는 했지만 끝까지 해서 기뻤어요. 다음엔 친구랑 뛰었으면 좋겠어요.",
+      "feedback": {
+        "ko": "신청할 때 세운 목표와 끝난 뒤의 소감을 나눠 써요. ‘힘들기는 했지만’처럼 어려움과 느낌을 함께 쓰고 다음 바람을 더해요.",
+        "de": "Trenne das ursprüngliche Ziel vom Rückblick. Nenne eine Schwierigkeit, dein Gefühl dazu und einen Wunsch für die nächste Runde.",
+        "en": "Keep the initial goal separate from your reflection. Include a difficulty, your reaction and a wish for the next round."
+      }
+    }
+  },
+  "L06.U01": {
+    "sourceKo": "소피: 나 한국어로 동네 아이들한테 그림을 가르쳐 보고 싶어. 근데 수업 내내 한국어로 설명할 자신이 없어.\n아린: 지난번에 나한테 그림 그리는 법을 잘 설명했잖아. 처음엔 한 명한테만 가르쳐 보는 게 어때?",
+    "comprehension": {
+      "skill": "listening",
+      "prompt": {
+        "ko": "대본을 가리고 들으세요. 소피는 무엇을 걱정하나요? 아린은 어떤 경험을 근거로 작은 시도를 제안하나요?",
+        "de": "Decke den Text ab und hör zu. Was macht Sophie Sorgen? Auf welche Erfahrung stützt Arin ihren Vorschlag, klein anzufangen?",
+        "en": "Cover the transcript and listen. What worries Sophie? What experience does Arin draw on when suggesting she start small?"
+      },
+      "sampleAnswerKo": "한국어로 계속 설명하는 게 걱정이에요. 그래도 아린에게 그림 그리는 법을 잘 설명한 적이 있어요.",
+      "feedback": {
+        "ko": "소피는 한국어로 오래 설명하는 게 걱정이에요. 아린은 전에 소피가 그림 그리는 법을 설명해 준 일을 떠올려요.",
+        "de": "Die Sorge betrifft das Erklären auf Koreanisch während des gesamten Unterrichts. Arin erinnert sich daran, wie Sophie ihr das Zeichnen erklärt hat.",
+        "en": "Sophie is worried about having to explain things in Korean for an entire lesson. Arin remembers a time when Sophie showed her how to draw."
+      },
+      "choicePrompt": {
+        "ko": "소피는 무엇을 걱정하나요? 아린은 어떤 경험을 근거로 작은 시도를 제안하나요?",
+        "de": "Was macht Sophie Sorgen? Auf welche Erfahrung stützt Arin ihren Vorschlag, klein anzufangen?",
+        "en": "What worries Sophie? What experience does Arin draw on when suggesting she start small?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "친한 친구 크리스티안이 “모임에서 한국어로 길게 말할 자신이 없어. 둘이서는 한국어로 이야기해 봤는데…”라고 해요. 그 경험을 살려 작은 시도를 제안하세요.",
+        "de": "Dein guter Freund Christian traut sich bei einem Gruppentreffen keinen längeren Beitrag auf Koreanisch zu. Zu zweit hat er schon auf Koreanisch gesprochen. Schlag ihm einen kleinen ersten Schritt vor, der daran anknüpft.",
+        "en": "Your close friend Christian is unsure about speaking at length in Korean at a meetup. He has spoken Korean one-on-one. Build on that experience and suggest a small first step."
+      },
+      "sampleAnswerKo": "둘이서는 얘기해 봤잖아. 처음엔 모임에서 한 사람한테만 말 걸어 보는 게 어때?",
+      "feedback": {
+        "ko": "이미 해 본 일과 해 볼 일을 연결하세요. ‘-는 게 어때?’처럼 친구가 선택할 수 있는 제안이면 돼요.",
+        "de": "Knüpfe an Christians Erfahrung an und lass ihm die Wahl. Dafür passt zum Beispiel die Frage -는 게 어때?",
+        "en": "Build on Christian’s experience and let him decide. You could ask a question ending in -는 게 어때?"
+      },
+      "sourceAudioTurns": []
+    }
+  },
+  "L06.U03": {
+    "sourceKo": "아린의 식사 모임 기록\n한 자리가 비어 있어서 앉으려고 했다. 옆 사람이 잠깐 기다려 달라고 했다. 나중에 보니 어르신이 다른 사람 뒤로 돌아가지 않고 앉을 수 있는 자리는 거기뿐이었다. 아, 이 모임에서는 그 자리를 비워 두는구나!",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "아린은 왜 기다려야 했는지 어떻게 이해했나요? 무엇을 보고 그렇게 생각했나요?",
+        "de": "Wie erklärt sich Arin die Bitte zu warten? Was hat sie beobachtet?",
+        "en": "How does Arin interpret the request to wait? What did she notice?"
+      },
+      "sampleAnswerKo": "나이 많은 분을 위해 자리를 비워 두나 봐요. 다른 사람 뒤로 돌아가지 않고 앉을 수 있는 자리가 거기뿐이었거든요.",
+      "feedback": {
+        "ko": "관찰한 건 자리의 위치예요. 자리를 비운 이유는 아린이 그 모임에서 한 해석이에요.",
+        "de": "Beobachtet hat Arin die Lage des Platzes. Den Grund für das Freihalten erschließt sie aus der Situation bei diesem Treffen.",
+        "en": "Arin observed the location of the seat. The reason for keeping it free is her interpretation of this gathering."
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "소피가 처음 간 모임에서는 식사를 시작하기 전에 다 같이 음식 사진을 찍었어요. 소피가 되어 처음엔 무엇을 예상했고 나중에 어떻게 이해했는지 말해 보세요.",
+        "de": "Sophie ist zum ersten Mal bei einem Treffen dieser Gruppe. Vor dem Essen fotografieren alle gemeinsam die Speisen. Erzähl aus ihrer Sicht, was du zuerst erwartet hast und wie du das Verhalten später gedeutet hast.",
+        "en": "At a gathering Sophie is new to, everyone takes photos of the food together before eating. Speak as Sophie. What did you expect, and how did you interpret it afterward?"
+      },
+      "sampleAnswerKo": "음식이 나오면 바로 먹을 거라고 생각했어요. 그런데 다들 사진을 찍었어요. 이 모임에서는 사진부터 남기나 봐요.",
+      "feedback": {
+        "ko": "처음 예상과 나중에 본 행동을 구별해요. ‘이 모임에서는’이나 ‘-나 봐요’로 해석의 범위를 보여 줘요.",
+        "de": "Unterscheide deine erste Erwartung vom beobachteten Verhalten. 이 모임에서는 oder -나 봐요 zeigt, wie weit deine Deutung reicht.",
+        "en": "Separate your initial expectation from what people did. A phrase like 이 모임에서는 or -나 봐요 keeps the interpretation grounded."
+      }
+    }
+  },
+  "L06.U04": {
+    "sourceKo": "현우: 공연장에 전화해 봤어요. 직원이 토요일 저녁 표는 다 팔렸다고 했어요. 일요일 낮 표는 아직 있다고 해요.\n마리아: 그러면 일요일에 같이 가요. 제가 오늘 저녁에 예매할게요.",
+    "comprehension": {
+      "skill": "listening",
+      "prompt": {
+        "ko": "대본을 가리고 들으세요. 공연장에서 들은 소식은 무엇이고 마리아가 하겠다고 한 일은 무엇인가요?",
+        "de": "Decke den Text ab und hör zu. Welche Auskunft kam vom Veranstaltungsort? Was hat Maria angeboten zu übernehmen?",
+        "en": "Cover the transcript and listen. What did the venue say, and what did Maria offer to do?"
+      },
+      "sampleAnswerKo": "직원이 토요일 저녁 표는 다 팔렸다고 했어요. 일요일 낮 표는 아직 있어요. 마리아가 오늘 저녁에 예매하겠다고 했어요.",
+      "feedback": {
+        "ko": "표가 남았다는 소식과 예매하겠다는 약속을 구별해요. 아직 표를 샀다는 말은 없어요.",
+        "de": "Unterscheide die Auskunft über verfügbare Karten von Marias Ankündigung. Gebucht hat sie laut Gespräch noch nicht.",
+        "en": "Distinguish ticket availability from Maria’s offer. The conversation doesn’t say she has booked yet."
+      },
+      "choicePrompt": {
+        "ko": "공연장에서 들은 소식은 무엇이고 마리아가 하겠다고 한 일은 무엇인가요?",
+        "de": "Welche Auskunft kam vom Veranstaltungsort? Was hat Maria angeboten zu übernehmen?",
+        "en": "What did the venue say, and what did Maria offer to do?"
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "대화를 못 들은 소피에게 메시지를 쓰세요. 공연장에서 알려 준 내용과 마리아의 제안, 예매 계획을 전하세요.",
+        "de": "Sophie hat das Gespräch verpasst. Schreib ihr, was der Veranstaltungsort mitgeteilt hat, was Maria vorgeschlagen hat und wann sie buchen will.",
+        "en": "Sophie missed the conversation. Text her the information from the venue, Maria’s suggestion and her booking plan."
+      },
+      "sampleAnswerKo": "현우 씨가 공연장에 전화해 봤어요. 직원이 토요일 저녁 표는 다 팔렸다고 했어요. 일요일 낮 표는 아직 있다고 해요. 마리아 씨는 일요일에 같이 가자고 했어요. 오늘 저녁에 예매하겠다고 했어요.",
+      "feedback": {
+        "ko": "직원의 안내는 ‘표가 있다고 했어요’, 마리아의 제안은 ‘같이 가자고 했어요’처럼 전해요. 예매는 오늘 저녁에 할 일이에요.",
+        "de": "Gib die Auskunft etwa mit 표가 있다고 했어요 wieder, den Vorschlag mit 같이 가자고 했어요. Maria will erst heute Abend buchen.",
+        "en": "Report the staff member’s information with a form like 표가 있다고 했어요 and Maria’s suggestion with 같이 가자고 했어요. She plans to book this evening."
+      }
+    }
+  },
+  "L06.U05": {
+    "sourceKo": "마리아: 어제 계단을 내려가다가 마지막 계단에서 미끄러졌어요. 그때는 걸을 수 있었는데 오늘 아침에는 오른쪽 발목이 부었어요. 걸을 때마다 아파요.",
+    "comprehension": {
+      "skill": "listening",
+      "prompt": {
+        "ko": "대본을 가리고 들으세요. 어디서 어떻게 다쳤고, 오늘 아침에는 어떤 증상이 있나요?",
+        "de": "Decke den Text ab und hör zu. Wo und wie hat sich Maria verletzt, und welche Beschwerden hat sie heute Morgen?",
+        "en": "Cover the transcript and listen. Where and how did Maria get hurt, and what symptoms does she have this morning?"
+      },
+      "sampleAnswerKo": "계단을 내려가다가 미끄러졌어요. 오른쪽 발목이 부었고 걸을 때 아파요.",
+      "feedback": {
+        "ko": "계단에서 미끄러진 건 어제예요. 오늘은 오른쪽 발목이 붓고 걸을 때 아파요.",
+        "de": "Maria ist gestern auf der Treppe ausgerutscht. Heute ist ihr rechter Knöchel geschwollen und tut beim Gehen weh.",
+        "en": "Maria slipped on the stairs yesterday. Today her right ankle is swollen and hurts when she walks."
+      },
+      "choicePrompt": {
+        "ko": "어디서 어떻게 다쳤고, 오늘 아침에는 어떤 증상이 있나요?",
+        "de": "Wo und wie hat sich Maria verletzt, und welche Beschwerden hat sie heute Morgen?",
+        "en": "Where and how did Maria get hurt, and what symptoms does she have this morning?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "병원에서 의사에게 말하세요. 어제 상자를 옮기는 중에 왼쪽 손목을 다쳤어요. ‘-다가’를 써서 다친 경위를 설명하고, 지금 어떤 동작을 하면 아픈지 말하세요.",
+        "de": "Erkläre in der Arztpraxis mit -다가, wie du dir gestern beim Tragen einer Kiste das linke Handgelenk verletzt hast. Bei welcher Bewegung tut es jetzt weh?",
+        "en": "At a medical appointment, use -다가 to explain how you hurt your left wrist while moving a box yesterday. Describe a movement that hurts now."
+      },
+      "sampleAnswerKo": "어제 상자를 옮기다가 넘어져서 왼쪽 손목을 다쳤어요. 지금은 컵을 들 때마다 손목이 아파요.",
+      "feedback": {
+        "ko": "‘-다가’로 상자를 옮기던 동작과 왼쪽 손목을 다친 일을 이어 주세요. 상자를 옮기다가 구체적으로 어떤 일이 있었는지, 지금 어떤 동작이 아픈지는 직접 정해도 돼요.",
+        "de": "Erzähl mit -다가, wie du dir gestern beim Tragen einer Kiste das linke Handgelenk verletzt hast. Was dabei genau passiert ist und welche Bewegung jetzt wehtut, kannst du selbst entscheiden.",
+        "en": "Use -다가 to explain how you hurt your left wrist while moving a box yesterday. You can choose exactly what happened as you moved it and which movement hurts now."
+      },
+      "sourceAudioTurns": []
+    }
+  },
+  "L06.U06": {
+    "sourceKo": "크리스티안의 한 달 생활비 메모\n지난달에는 식비로 28만 원을 썼다. 이번 달에는 장보기 전에 냉장고 안을 확인하고 살 것만 적어 갔다. 식비는 24만 원이 들었다. 대신 장 보러 가기 전에 시간이 조금 더 걸렸다.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "크리스티안은 장보기 전에 뭘 다르게 했나요? 생활비 메모를 읽고 그 방법의 좋은 점과 불편한 점을 하나씩 찾으세요.",
+        "de": "Was macht Christian vor dem Einkauf jetzt anders? Nenne je einen Vor- und Nachteil aus seinen Notizen.",
+        "en": "What did Christian change before shopping? Give one benefit and one drawback from his notes."
+      },
+      "sampleAnswerKo": "냉장고를 보고 살 것을 적었어요. 식비는 4만 원 줄었지만 장보기 준비에는 시간이 더 걸렸어요.",
+      "feedback": {
+        "ko": "지난달 28만 원과 이번 달 24만 원을 비교하면 4만 원 차이예요. 시간이 더 든 건 장보기 전 준비예요.",
+        "de": "Von 280.000 auf 240.000 Won sind es 40.000 Won weniger. Mehr Zeit kostete die Vorbereitung vor dem Einkauf.",
+        "en": "Spending fell from 280,000 to 240,000 won, a difference of 40,000. It was the preparation that took longer."
+      },
+      "choicePrompt": {
+        "ko": "크리스티안은 장보기 전에 무엇을 바꿨나요? 그 방법의 장점과 불편한 점이 하나씩 담긴 답은 무엇인가요?",
+        "de": "Was macht Christian vor dem Einkauf jetzt anders? Welche Antwort nennt je einen Vor- und Nachteil aus seinen Notizen?",
+        "en": "What did Christian change before shopping? Which answer identifies both a benefit and a drawback from his notes?"
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "모임 게시판에 이 절약 방법을 소개하세요. 크리스티안의 한 달 기록을 근거로 장점과 불편한 점을 적어 보세요.",
+        "de": "Stell die Sparidee im Forum der Gruppe vor. Beschreibe anhand von Christians Monatsbilanz einen Vorteil und einen Nachteil.",
+        "en": "Write a post about Christian’s way of saving money. Use his notes to explain one advantage and one drawback."
+      },
+      "sampleAnswerKo": "장을 보기 전에 냉장고를 보고 살 것만 적어 보세요. 크리스티안 씨는 지난달보다 식비를 4만 원 덜 썼다고 해요. 돈을 아낀 반면 준비에는 시간이 좀 더 걸렸다고 해요.",
+      "feedback": {
+        "ko": "무엇을 했는지 설명하고 두 달의 식비 차이와 준비 시간을 짚어요. 한 사람의 기록이므로 누구나 같은 금액을 아낀다고 약속하지 않아요.",
+        "de": "Nenne das Vorgehen, den Ausgabenunterschied und die zusätzliche Vorbereitungszeit. Christians Zahlen sind ein Erfahrungswert für eine Person.",
+        "en": "Describe what Christian did, how much less he spent, and the extra time he needed to get ready. His experience doesn’t tell us that everyone will save the same amount."
+      }
+    }
+  },
+  "L06.U07": {
+    "sourceKo": "고민 게시판 · 현우\n한국어 모임에서 내가 말할 때마다 한 친구가 문장을 끝까지 고쳐 줘요. 도움은 되는데 요즘엔 입을 열기가 어려워요. 이제 모임을 그만둘까요?",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "친구의 도움에 대해 현우가 좋게 생각하는 점과 힘들어하는 점은 무엇인가요?",
+        "de": "Was schätzt Hyeonu an der Hilfe, und was fällt ihm dadurch schwer?",
+        "en": "What does Hyeonu appreciate about the help, and what difficulty does it cause him?"
+      },
+      "sampleAnswerKo": "문장을 고쳐 주는 건 도움이 되지만 말할 때마다 고치니까 말을 꺼내기가 어려워요.",
+      "feedback": {
+        "ko": "친구는 문장을 고쳐 주고 현우도 도움을 느껴요. 다만 매번 고치는 방식 때문에 말하기가 부담스러워졌어요.",
+        "de": "Hyeonu findet die Korrekturen hilfreich. Dass sie bei jedem Beitrag kommen, hemmt ihn beim Sprechen.",
+        "en": "Hyeonu finds the corrections helpful. Getting them every time he speaks makes him reluctant to start."
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "현우에게 답하세요. 모임을 바로 그만두자는 생각에 부드럽게 반대하고, 고치는 방식을 친구와 어떻게 바꿔 볼지 제안하세요.",
+        "de": "Antworte Hyeonu. Sprich dich behutsam dagegen aus, gleich auszusteigen. Schlag ihm vor, wie er mit seinem Freund oder seiner Freundin die Korrekturen anders gestalten könnte.",
+        "en": "Reply to Hyeonu. Gently disagree with quitting right away and suggest a change he could discuss with his friend."
+      },
+      "sampleAnswerKo": "그럴 때마다 말하기가 부담스럽겠어요. 그래도 바로 그만두기보다는 다 말한 뒤에 한두 개만 고쳐 달라고 해 보는 건 어때요?",
+      "feedback": {
+        "ko": "부담을 알아주고 바로 그만두는 데 대한 다른 의견을 전해요. 언제 또는 얼마나 고쳐 달라고 할지 구체적인 제안을 하나 하면 돼요.",
+        "de": "Zeig Verständnis und stell den sofortigen Ausstieg vorsichtig infrage. Ein konkreter Vorschlag zum Zeitpunkt oder Umfang der Korrekturen genügt.",
+        "en": "Acknowledge the pressure and gently question quitting now. One concrete suggestion about when or how much to correct is enough."
+      }
+    }
+  },
+  "L07.U02": {
+    "sourceKo": "소피의 모임 칼럼\n지난주 모임에서 한 분이 사진을 올린 뒤에야 사진 속 친구에게 괜찮은지 물었다. 친구는 불편해 보였지만 분위기를 깨뜨릴까 봐 아무 말도 못 했다고 한다. 나는 아무리 바쁘더라도 올리기 전에 먼저 물어보기로 했다.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "친구는 왜 그 자리에서 말하지 못했나요? 소피는 앞으로 무엇을 다르게 하기로 했나요?",
+        "de": "Warum hat sich die Person auf dem Foto bei dem Treffen nicht geäußert? Was will Sophie künftig anders machen?",
+        "en": "Why did the friend in the photo stay silent at the gathering? What will Sophie do differently?"
+      },
+      "sampleAnswerKo": "분위기를 깨뜨릴까 봐 말을 못 했다고 해요. 소피는 사진을 올리기 전에 먼저 물어보기로 했어요.",
+      "feedback": {
+        "ko": "친구가 걱정한 건 모임 분위기예요. 소피의 약속에서는 사진을 올리는 일과 물어보는 일의 순서가 중요해요.",
+        "de": "Die Sorge galt der Stimmung beim Treffen. Bei Sophies Vorsatz zählt die Reihenfolge von Nachfragen und Veröffentlichen.",
+        "en": "The friend worried about spoiling the mood. The order of asking and posting matters in Sophie’s decision."
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "친한 친구가 방금 찍은 단체 사진을 올리려고 해요. 누군가 불편해할까 걱정된다고 말하고, 올리기 전에 할 일을 제안하세요.",
+        "de": "Jemand aus deinem engen Freundeskreis will gerade ein Gruppenfoto posten. Sag, warum dir das Sorgen macht, und schlag vor, was ihr vor dem Posten tun könnt.",
+        "en": "A close friend is about to post a group photo. Express concern that someone might feel uncomfortable and suggest something to do first."
+      },
+      "sampleAnswerKo": "잠깐, 누가 사진 올라가는 걸 불편해할까 봐 그래. 올리기 전에 다들 괜찮은지 한번 물어보자.",
+      "feedback": {
+        "ko": "아직 누가 싫다고 한 건 아니에요. ‘-을까 봐’로 걱정을 말하고 실제로 할 수 있는 제안을 덧붙여요.",
+        "de": "Niemand hat bisher widersprochen. Formuliere die Sorge etwa mit -을까 봐 und schlage einen konkreten Schritt vor.",
+        "en": "Nobody has objected yet. Use a form like -을까 봐 for the concern and add a concrete suggestion."
+      }
+    }
+  },
+  "L07.U03": {
+    "sourceKo": "마리아의 발표 일기\n첫 연습 때는 목소리가 떨려서 첫 문장도 끝내지 못했다. 다음날 현우가 맨 앞에 앉아 고개를 끄덕여 주었다. 연습을 거듭할수록 현우 말고 다른 사람의 얼굴도 보였다. 마지막에는 누가 질문을 할지 궁금하기까지 했다.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "처음과 마지막에 마리아의 마음은 어떻게 달랐나요? 그 변화를 보여 주는 행동이나 생각을 찾아보세요.",
+        "de": "Wie fühlte sich Maria am Anfang und wie am Ende? Woran lässt sich die Veränderung erkennen?",
+        "en": "How did Maria feel at the start and at the end? What action or thought shows the change?"
+      },
+      "sampleAnswerKo": "처음에는 긴장해서 한 문장도 끝내지 못했어요. 나중에는 사람들을 바라보고 질문을 기다릴 만큼 마음이 편해졌어요.",
+      "feedback": {
+        "ko": "첫 문장에서 막힌 순간과 나중에 사람들을 바라보며 질문을 기다린 순간을 비교해 보세요. 직접 이야기할 때는 장면에 맞는 다른 감정 표현도 쓸 수 있어요.",
+        "de": "Vergleiche, wie Maria beim ersten Satz stockt und später neugierig auf Fragen ins Publikum blickt. Wenn du selbst von ihren Gefühlen erzählst, kannst du auch andere Wörter wählen, die zur Szene passen.",
+        "en": "Compare Maria’s hesitation on the first sentence with the way she later looks at the audience and wonders what they’ll ask. When discussing her feelings yourself, you can use other words that fit those details."
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "처음엔 마음이 불편했지만 몇 차례 해 보며 달라진 일을 짧은 일기로 쓰세요. 처음 감정, 달라진 계기, 나중의 행동을 담으세요.",
+        "de": "Schreib einen kurzen Tagebucheintrag über etwas, bei dem du dich anfangs unwohl gefühlt hast. Zeig das erste Gefühl, den Anlass für die Veränderung und was du nach mehreren Versuchen getan hast.",
+        "en": "Write a short diary entry about something that felt uncomfortable at first. Show the initial feeling, what helped it change, and what you did after several attempts."
+      },
+      "sampleAnswerKo": "처음 동네 합창단에 갔을 때는 틀릴까 봐 작은 소리로만 노래했다. 옆 사람이 틀려도 같이 웃어 줬다. 같이 부를수록 마음이 편해져서 오늘은 내가 먼저 노래를 시작했다.",
+      "feedback": {
+        "ko": "변화를 일으킨 사건과 나중 행동이 이어지면 돼요. ‘-을수록’은 조금씩 바뀌는 마음을 보여 줄 때 어울려요.",
+        "de": "Verknüpfe den Anlass mit dem späteren Handeln. -을수록 passt, wenn sich das Gefühl nach und nach verändert.",
+        "en": "Connect the turning point with the later action. -을수록 works for a feeling that changes gradually."
+      }
+    }
+  },
+  "L07.U04": {
+    "sourceKo": "크리스티안: 어제 사진전에 갔어요. 전시 안내를 읽어 보니 이 사진가는 십 년 동안 동네 가게들을 찍어서 사진 대회에서 상을 탔더군요. 처음에는 간판만 있는 줄 알았는데 사진 옆에 주인들의 이야기도 적혀 있었어요. 마지막 가게는 벌써 문을 닫았대요.",
+    "comprehension": {
+      "skill": "listening",
+      "prompt": {
+        "ko": "대본을 가리고 들으세요. 크리스티안이 전시에서 직접 본 것과 전해 들은 소식을 하나씩 말하세요.",
+        "de": "Decke den Text ab und hör zu. Nenne eine Sache, die Christian in der Ausstellung selbst gesehen hat, und eine Nachricht, von der er nur gehört hat.",
+        "en": "Cover the transcript and listen. Give one thing Christian saw himself at the exhibition and one piece of news he heard from someone else."
+      },
+      "sampleAnswerKo": "사진 옆에 가게 주인들의 이야기가 적혀 있는 걸 봤어요. 마지막 가게가 이미 문을 닫았다는 건 들은 소식이에요.",
+      "feedback": {
+        "ko": "사진이나 그 옆의 이야기는 직접 본 예가 돼요. 가게가 문을 닫았다는 말에는 전해 들은 ‘-대요’가 붙어요.",
+        "de": "Die Fotos und die Texte daneben sind mögliche Beobachtungen. Die Schließung des Ladens gibt Christian mit -대요 als Nachricht wieder.",
+        "en": "The photos or the stories next to them count as observations. Christian uses -대요 to report the shop’s closure."
+      },
+      "choicePrompt": {
+        "ko": "크리스티안이 전시에서 직접 본 것과 전해 들은 소식을 하나씩 짝지은 답은 무엇인가요?",
+        "de": "Welche Antwort nennt sowohl eine eigene Beobachtung Christians in der Ausstellung als auch eine Nachricht, von der er nur gehört hat?",
+        "en": "Which answer pairs something Christian saw at the exhibit with something he heard from someone else?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "이 전시를 본 사람으로서 사진가를 소개하세요. 남긴 기록, 전시에서 발견한 점, 그 일이 존경스러운 이유를 넣으세요.",
+        "de": "Stell die Person hinter den Fotos so vor, als hättest du die Ausstellung besucht. Was hat sie dokumentiert, was ist dir aufgefallen und weshalb bewunderst du die Arbeit?",
+        "en": "Introduce the photographer as if you had been to the exhibition. What did they preserve, what did you notice and why do you admire the work?"
+      },
+      "sampleAnswerKo": "이 사진가는 동네 가게들을 십 년 동안 찍었어요. 그 사진들로 대회에서 상도 탔다고 해요. 전시장에 가 보니 사진 옆에 주인들의 이야기도 있더군요. 가게가 사라진 뒤에도 그분들의 목소리를 만날 수 있게 한 점이 존경스러워요.",
+      "feedback": {
+        "ko": "기록한 대상과 전시에서 본 점을 이어 소개해요. ‘-더군요’나 ‘-더라’로 관찰을 회상하고 그 의미를 자기 말로 설명해요.",
+        "de": "Erkläre, was die Person dokumentiert hat und was dir in der Ausstellung aufgefallen ist. Mit -더군요 oder -더라 kannst du eine eigene Beobachtung rückblickend schildern. Erkläre in eigenen Worten, warum sie dir etwas bedeutet.",
+        "en": "Connect the subject of the work with something seen at the exhibition. Recall it using a form like -더군요 or -더라 and explain what makes it meaningful."
+      }
+    }
+  },
+  "L07.U05": {
+    "sourceKo": "현우의 행사 기록\n오후 두 시, 빗물이 천막 안으로 들어왔다. 현우와 아린이 책 상자를 안쪽으로 옮겼다. 돌아와 보니 접수대 위에 있던 이름표가 바닥에 떨어져 젖어 있었다. 이름표가 어떻게 떨어졌는지는 두 사람 다 보지 못했다. 젖은 이름표를 다시 쓰는 바람에 접수가 십 분 늦어졌다.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "접수가 십 분 늦어진 직접적인 이유는 무엇인가요? 현우와 아린은 이름표에 관해 무엇을 확인하지 못했나요?",
+        "de": "Warum begann die Anmeldung zehn Minuten später? Was wissen Hyeonu und Arin über die Namensschilder nicht?",
+        "en": "What directly delayed registration by ten minutes? What do Hyeonu and Arin still not know about the name tags?"
+      },
+      "sampleAnswerKo": "젖은 이름표를 다시 써야 해서 접수가 십 분 늦어졌어요. 두 사람은 이름표가 어떻게 바닥에 떨어졌는지 보지 못했어요.",
+      "feedback": {
+        "ko": "접수가 늦어진 이유는 이름표를 다시 썼기 때문이에요. 어떻게 떨어졌는지는 두 사람 모두 보지 못했어요.",
+        "de": "Das erneute Beschriften erklärt die Verspätung. Wie die Schilder zu Boden kamen, haben die beiden nicht gesehen.",
+        "en": "Rewriting the tags explains the delay. Neither person saw how the tags ended up on the floor."
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "현우가 되어 짧은 경위서를 쓰세요. 비가 들어온 때부터 접수가 늦어진 때까지 순서대로 적고, 확인되지 않은 점도 한 가지 밝히세요.",
+        "de": "Schreib als Hyeonu einen kurzen Vorfallsbericht. Schildere den Ablauf vom eindringenden Regen bis zur verspäteten Anmeldung und benenne eine offene Frage.",
+        "en": "Write a short incident report as Hyeonu. Follow the events from the rain entering the tent to the delay and state one uncertainty."
+      },
+      "sampleAnswerKo": "오후 두 시에 행사장 안으로 빗물이 들어왔습니다. 아린 씨와 제가 책 상자를 옮기고 돌아와 보니 이름표가 바닥에 떨어져 젖어 있었습니다. 어떻게 떨어졌는지는 보지 못했습니다. 젖은 이름표를 다시 쓰는 바람에 접수가 십 분 늦어졌습니다.",
+      "feedback": {
+        "ko": "시간 순서와 십 분 지연의 원인이 드러나야 해요. 이름표가 바닥에 떨어져 있는 건 봤지만, 떨어진 과정은 보지 못했다고 밝혀요.",
+        "de": "Halte die Reihenfolge und den Grund für die zehn Minuten Verspätung fest. Die beiden haben die Schilder am Boden gesehen, aber nicht, wie sie dorthin kamen.",
+        "en": "Keep the events in order and give the cause of the ten-minute delay. The two saw the tags on the floor but did not see how they got there."
+      }
+    }
+  },
+  "L07.U06": {
+    "sourceKo": "아린: 처음엔 자기 전에 내일 쓸 알람만 맞췄어. 알람을 맞추는 김에 짧은 영상을 하나씩 봤더니 이젠 한 시간씩 봐. 요즘 자꾸 늦잠을 자서 후회돼.\n소피: 나는 휴대폰을 방 밖에 두고 따로 알람 시계를 써.",
+    "comprehension": {
+      "skill": "listening",
+      "prompt": {
+        "ko": "대본을 가리고 들으세요. 아린은 처음에 왜 휴대폰을 들었고 어떤 습관이 생겼나요? 그 결과는 무엇인가요?",
+        "de": "Decke den Text ab und hör zu. Wozu nahm Arin das Handy ursprünglich in die Hand? Welche Gewohnheit und welche Folge beschreibt sie?",
+        "en": "Cover the transcript and listen. Why did Arin first pick up her phone at night? What habit developed, and what has it led to?"
+      },
+      "sampleAnswerKo": "알람을 맞추려고 휴대폰을 들었어요. 자기 전에 영상을 한 시간씩 보게 됐고 요즘은 자꾸 늦잠을 자요.",
+      "feedback": {
+        "ko": "알람 맞추기가 시작이고, 오래 영상을 보는 게 새 버릇이에요. 따로 알람 시계를 쓰는 사람은 소피예요.",
+        "de": "Arin wollte zuerst nur den Wecker stellen. Inzwischen schaut sie lange Videos. Sophie benutzt einen eigenen Wecker.",
+        "en": "Setting the alarm came first, and long stretches of watching videos became the habit. Sophie is the one who uses a separate alarm clock."
+      },
+      "choicePrompt": {
+        "ko": "아린은 처음에 왜 휴대폰을 들었고 어떤 습관이 생겼나요? 그 결과는 무엇인가요?",
+        "de": "Wozu nahm Arin das Handy ursprünglich in die Hand? Welche Gewohnheit und welche Folge beschreibt sie?",
+        "en": "Why did Arin first pick up her phone at night? What habit developed, and what has it led to?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "당신에게 생긴 습관 하나를 친구에게 이야기하세요. 처음에는 왜 시작했고 반복한 결과 생활이 어떻게 달라졌나요?",
+        "de": "Erzähl jemandem aus deinem Freundeskreis von einer Gewohnheit. Was war der ursprüngliche Anlass und wie hat die Wiederholung deinen Alltag verändert?",
+        "en": "Tell a friend about a habit you developed. Why did it start, and how has repeating it changed your day?"
+      },
+      "sampleAnswerKo": "전에는 빨래를 걷으면 의자에 쌓아 뒀어. 그러면 아침마다 양말을 찾느라 바빴어. 요즘은 빨래를 걷는 김에 바로 개서 넣어 둬. 이제 아침 준비가 훨씬 편해졌어.",
+      "feedback": {
+        "ko": "처음 행동과 반복해서 굳어진 습관을 구별해요. 생활에서 실제로 달라진 점이 하나 있으면 돼요.",
+        "de": "Unterscheide den ersten Anlass von der späteren Gewohnheit und nenne eine konkrete Veränderung im Alltag.",
+        "en": "Distinguish the initial action from the habit that took hold. Include one concrete effect on daily life."
+      }
+    }
+  },
+  "L07.U07": {
+    "sourceKo": "전시 후기 · 소피: 토요일에 갔는데 입장까지 한 시간 기다렸어요. 사진은 마지막 방에서만 찍을 수 있었어요.\n마리아의 메시지: 요즘 거긴 매일 한 시간씩 기다린다면서요? 평일에도 그런지는 모르겠어요.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "소피의 후기에서 확인되는 것은 무엇인가요? 마리아의 말에서 아직 확인되지 않은 부분은 무엇인가요?",
+        "de": "Was ist durch Sophies Erfahrungsbericht belegt? Welcher Teil von Marias Nachricht bleibt offen?",
+        "en": "What does Sophie’s review establish? What part of Maria’s message is still unconfirmed?"
+      },
+      "sampleAnswerKo": "소피는 토요일에 한 시간 기다렸고 마지막 방에서만 사진을 찍을 수 있었어요. 매일 그렇게 기다리는지는 확인되지 않았어요.",
+      "feedback": {
+        "ko": "토요일 한 번의 경험이 평일 대기 시간까지 알려 주지는 않아요. ‘-다면서요?’는 들은 말을 확인하는 질문이에요.",
+        "de": "Sophies Besuch am Samstag sagt nichts darüber aus, wie lange man unter der Woche wartet. Mit -다면서요? fragt Maria nach etwas, das sie gehört hat.",
+        "en": "One Saturday visit does not establish weekday waiting times. With -다면서요? Maria asks about something she has heard."
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "소피에게 토요일에 들은 대기 시간이 맞는지 확인하세요. 그런 다음 평일에 갈 현우에게 소피의 후기를 전하고 무엇을 더 알아봐야 할지 말하세요.",
+        "de": "Frag bei Sophie nach, ob du die Wartezeit für Samstag richtig verstanden hast. Hyeonu will unter der Woche hin. Gib Sophies Erfahrung weiter und sag ihm, was er noch klären sollte.",
+        "en": "Check with Sophie that you heard the Saturday waiting time correctly. Hyeonu plans to visit on a weekday. Pass on Sophie’s experience and tell him what he still needs to check."
+      },
+      "sampleAnswerKo": "소피 씨, 토요일엔 한 시간 기다렸다면서요?\n현우 씨, 소피 씨는 토요일에 한 시간 기다렸다고 해요. 평일에도 그런지는 모르니까 전시장에 한번 물어보세요.",
+      "feedback": {
+        "ko": "‘기다렸다면서요?’는 들은 말을 확인하는 질문이에요. 현우에게 전할 때는 토요일과 평일을 구별해요.",
+        "de": "Mit 기다렸다면서요? fragst du nach, ob du richtig gehört hast. Erkläre Hyeonu, was am Samstag war und was für die Tage unter der Woche offen ist.",
+        "en": "기다렸다면서요? checks something you have heard. Tell Hyeonu what is known about Saturday and what remains open for weekdays."
+      }
+    }
+  },
+  "L08.U02": {
+    "sourceKo": "동네 도서관 채용 공고 · 어린이 행사 진행 보조 1명\n금요일 오후까지 이력서를 이메일로 보내 주세요. 처음 지원하는 분도 가능합니다. 관련 자격증이 있으면 이력서에 적어 주세요. 면접 날짜는 서류 검토 후 개별 안내합니다.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "지원할 때 꼭 해야 하는 일은 무엇인가요? 자격증과 면접 날짜에 관해 공고에서 알 수 있는 내용을 설명하세요.",
+        "de": "Was ist bei der Bewerbung Pflicht? Was erfährst du über Qualifikationsnachweise und den Interviewtermin?",
+        "en": "What must applicants do? What does the notice say about certificates and the interview date?"
+      },
+      "sampleAnswerKo": "금요일 오후까지 이력서를 이메일로 보내야 해요. 자격증은 있으면 적고, 면접 날짜는 서류 검토 후 따로 알려 줘요.",
+      "feedback": {
+        "ko": "필수 제출물은 이력서예요. 자격증은 있는 경우에만 쓰고 면접 날짜는 이 공고에 나오지 않아요.",
+        "de": "Pflicht ist der Lebenslauf per E-Mail bis Freitagnachmittag. Nachweise werden nur angegeben, wenn vorhanden. Ein fester Interviewtermin steht noch nicht in der Anzeige.",
+        "en": "Applicants must email their résumé by Friday afternoon. They only need to list relevant certifications if they have any. The notice doesn’t give an interview date."
+      },
+      "choicePrompt": {
+        "ko": "지원할 때 꼭 해야 하는 일은 무엇인가요? 공고에는 자격증과 면접 날짜에 대해 어떤 내용이 있나요?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "처음 지원하는 크리스티안은 관련 자격증이 없어요. 이 공고를 바탕으로 지원 가능 여부를 설명하고, 먼저 준비할 일과 다음 단계를 조언하세요.",
+        "de": "Christian bewirbt sich zum ersten Mal und hat kein einschlägiges Zertifikat. Erkläre anhand der Anzeige, ob er sich bewerben kann, was er zuerst vorbereiten soll und wie es weitergeht.",
+        "en": "Christian is applying for the first time and has no relevant certificate. Using the notice, explain whether he can apply, what to prepare first and what happens next."
+      },
+      "sampleAnswerKo": "안내를 읽어 보니 처음 지원해도 괜찮고 자격증이 없어도 돼요. 금요일 오후까지 보낼 수 있게 이력서부터 써 놓으세요. 면접 날짜는 도서관에서 따로 알려 준다고 해요.",
+      "feedback": {
+        "ko": "처음 지원해도 되고 자격증도 필수가 아니라는 점을 알려 줘요. 이력서 마감과 개별 면접 안내를 구분해요.",
+        "de": "Erkläre, dass eine erste Bewerbung auch ohne Zertifikat möglich ist. Unterscheide die Frist für den Lebenslauf von der späteren persönlichen Nachricht zum Termin.",
+        "en": "Explain that a first-time applicant without a certificate may apply. Distinguish the résumé deadline from the later individual notice about the interview."
+      }
+    }
+  },
+  "L08.U03": {
+    "sourceKo": "가상 재난 문자 · 오늘 오후 집중호우로 인하여 솔개천 산책로 일부가 물에 잠겼습니다. 돌다리 입구와 강변 계단을 폐쇄했으므로 산책로에 들어가지 마십시오. 솔개교 위 도로는 통행할 수 있습니다. 산책로 재개 시간은 정해지지 않았습니다.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "왜 어디로 들어가면 안 되나요? 아직 이용할 수 있는 길과 정해지지 않은 정보를 하나씩 말하세요.",
+        "de": "Weshalb ist welcher Weg gesperrt? Welche Verbindung bleibt offen und welche Information steht noch aus?",
+        "en": "Which path is closed, and why? What route remains open, and what detail has yet to be decided?"
+      },
+      "sampleAnswerKo": "비가 많이 와서 솔개천 산책로 일부가 잠겼어요. 산책로에는 들어가면 안 되지만 솔개교 위 도로는 다닐 수 있어요. 산책로를 다시 열 시간은 아직 몰라요.",
+      "feedback": {
+        "ko": "침수된 산책로와 통행 가능한 다리 위 도로를 구분해요. 통행 재개 시각은 정해지지 않았어요.",
+        "de": "Unterscheide den überfluteten Uferweg von der offenen Straße über die Brücke. Die Wiederöffnung des Uferwegs hat noch keinen Termin.",
+        "en": "Distinguish the flooded path from the open road on the bridge. No reopening time has been set for the path."
+      },
+      "choicePrompt": {
+        "ko": "어느 길에 왜 들어가면 안 되나요? 아직 이용할 수 있는 길은 어디이고, 정해지지 않은 것은 무엇인가요?",
+        "de": "Welcher Weg ist gesperrt, und warum? Welche Verbindung bleibt offen, und was ist noch unklar?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "산책로로 가려는 친구에게 문자의 내용을 전하세요. 왜 들어가면 안 되는지와 대신 갈 수 있는 길을 말하고, 들은 소식을 전하는 짧은 말끝 ‘-대’를 한 번 써 보세요.",
+        "de": "Eine Freundin oder ein Freund will den Uferweg nehmen. Erkläre, warum der Weg gesperrt ist und welcher Weg stattdessen offen ist. Verwende einmal die Kurzform -대, um die Meldung wiederzugeben.",
+        "en": "A friend wants to take the riverside path. Explain why it’s closed and which route is open. Use the short ending -대 once to pass on something you learned from the alert."
+      },
+      "sampleAnswerKo": "비가 많이 와서 솔개천 산책로가 일부 잠겼대. 지금은 산책로로 들어가면 안 돼. 대신 솔개교 위 도로로는 갈 수 있어.",
+      "feedback": {
+        "ko": "‘잠겼대’나 ‘갈 수 있대’는 문자에서 알게 된 소식을 전해요. 친구가 피할 길과 대신 갈 길이 분명한지 확인해요.",
+        "de": "Mit 잠겼대 oder 갈 수 있대 gibst du die Meldung weiter. Ist klar, welchen Weg man meiden und welchen man nehmen kann?",
+        "en": "잠겼대 or 갈 수 있대 passes on information from the alert. Make clear which path to avoid and which route is open."
+      }
+    }
+  },
+  "L08.U04": {
+    "sourceKo": "소피: 회의록에는 제가 설문 질문을 맡는다고 적혀 있어요. 응답 정리도 제 몫인가요?\n현우: 응답 정리는 제가 할게요. 질문은 목요일까지 받을 수 있을까요?\n소피: 세 문항이면 목요일까지 돼요. 다섯 문항이면 금요일 오전까지 시간이 필요해요.\n현우: 그럼 세 문항으로 정하죠.",
+    "comprehension": {
+      "skill": "listening",
+      "prompt": {
+        "ko": "대본을 가리고 들으세요. 회의에서 정한 역할과 마감은 어떻게 되나요? 금요일 오전이 거론된 조건은 무엇인가요?",
+        "de": "Decke den Text ab und hör zu. Welche Aufgabenverteilung und Frist wurden vereinbart? Unter welcher Bedingung war Freitagvormittag im Gespräch?",
+        "en": "Cover the transcript and listen. What division of work and deadline did they agree on? Under what condition was Friday morning mentioned?"
+      },
+      "sampleAnswerKo": "소피가 목요일까지 질문 세 개를 만들고 현우가 응답을 정리해요. 질문이 다섯 개면 금요일 오전까지 필요하다고 했어요.",
+      "feedback": {
+        "ko": "목요일은 질문 세 개를 위한 마감이에요. 응답 정리는 현우가 맡지만 그 일의 마감은 나오지 않아요.",
+        "de": "Donnerstag ist die Frist für die drei Fragen. Hyeonu stellt die Antworten zusammen. Für diese Aufgabe wird keine Frist genannt.",
+        "en": "Thursday is the deadline for the three questions. Hyeonu will organize the responses, but no deadline is given for that job."
+      },
+      "choicePrompt": {
+        "ko": "회의에서 정한 역할과 마감은 어떻게 되나요? 금요일 오전이 거론된 조건은 무엇인가요?",
+        "de": "Welche Aufgabenverteilung und Frist wurden vereinbart? Unter welcher Bedingung war Freitagvormittag im Gespräch?",
+        "en": "What division of work and deadline did they agree on? Under what condition was Friday morning mentioned?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "회의가 끝난 뒤 질문 두 개를 더 넣어 달라는 요청이 왔어요. 소피가 되어 기존 합의를 설명하고, 새 마감에 동의할 수 있는지 현우에게 물으세요.",
+        "de": "Nach dem Treffen werden zwei zusätzliche Fragen gewünscht. Erinnere Hyeonu als Sophie an die Vereinbarung und frag, ob die neue Frist für ihn passt.",
+        "en": "After the meeting, someone asks for two more questions. As Sophie, explain the original agreement and ask whether Hyeonu can accept the new deadline."
+      },
+      "sampleAnswerKo": "원래 제가 목요일까지 질문 세 개를 만들기로 했는데 두 개가 더 필요하대요. 질문 수에 따라 일정이 달라져서요. 다섯 개를 금요일 오전까지 드려도 될까요?",
+      "feedback": {
+        "ko": "기존의 세 문항·목요일과 새 범위인 다섯 문항·금요일 오전을 연결해요. 일정은 상대와 협의할 수 있게 질문으로 확인해요.",
+        "de": "Stell den drei Fragen bis Donnerstag die fünf Fragen bis Freitagvormittag gegenüber. Frag nach Zustimmung zur Änderung.",
+        "en": "Connect three questions by Thursday with five by Friday morning. Ask for agreement on the schedule change."
+      }
+    }
+  },
+  "L08.U05": {
+    "sourceKo": "마리아의 고객센터 문의 기록\n앱을 켜면 첫 화면은 잘 뜹니다. 그런데 ‘저장’을 누르면 화면이 멈춥니다. 설명서대로 앱을 닫았다가 다시 열고도 똑같았습니다. 작성한 글이 저장됐는지는 확인할 수 없습니다.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "어떤 상황에서 문제가 생기나요? 이미 시도한 방법과 아직 확인하지 못한 결과를 구별해 보세요.",
+        "de": "Wann tritt das Problem auf? Was hat Maria schon versucht und was konnte sie noch nicht überprüfen?",
+        "en": "When does the problem occur? What has Maria already tried, and what outcome can she still not confirm?"
+      },
+      "sampleAnswerKo": "‘저장’을 누르면 화면이 멈춰요. 앱을 닫았다 다시 열어도 그랬고 글이 저장됐는지는 아직 몰라요.",
+      "feedback": {
+        "ko": "앱 자체는 열려요. 문제가 생기는 지점은 저장 버튼이고 글이 사라졌다고 단정할 수는 없어요.",
+        "de": "Die App startet. Sie hängt beim Speichern. Ob der Text verloren ist, bleibt offen.",
+        "en": "The app opens. It freezes when Save is pressed. It is still unclear whether the text was lost."
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "마리아가 되어 고객센터에 메일을 쓰세요. 증상과 시도한 조치를 설명하고, 글을 확인할 방법과 다시 저장할 방법을 문의하세요.",
+        "de": "Schreib als Maria eine E-Mail an den Kundendienst. Beschreibe den Fehler und was du bereits versucht hast. Frag, wie du herausfinden kannst, ob dein Text gespeichert wurde, und wie du wieder speichern kannst.",
+        "en": "Write to customer support as Maria. Describe the problem and what you’ve tried. Ask how to tell whether your text was saved and how to get saving to work again."
+      },
+      "sampleAnswerKo": "안녕하세요. 저장 버튼을 누르면 화면이 멈춥니다. 앱을 닫았다가 다시 열고도 같은 문제가 생겼습니다. 작성한 글이 저장됐는지 확인하는 방법과 다시 저장할 수 있는 방법을 알려 주시겠습니까?",
+      "feedback": {
+        "ko": "버튼을 누른 뒤의 증상과 이미 시도한 방법이 있어야 해요. 글의 상태를 확인하는 일과 오류를 해결하는 일을 모두 요청해요.",
+        "de": "Beschreibe, was beim Speichern passiert und welchen Lösungsversuch du schon gemacht hast. Der Kundendienst soll dir helfen herauszufinden, ob der Text gespeichert ist, und wie du künftig speichern kannst.",
+        "en": "Describe what happens when you tap Save and what you already tried. Ask for help finding out whether your text was saved and getting Save to work again."
+      }
+    }
+  },
+  "L08.U06": {
+    "sourceKo": "아린의 기록\n예전에는 회의가 끝나면 녹음을 처음부터 들으며 회의록을 썼다. 지금은 동료들의 동의를 얻고 인공 지능으로 초안을 만든다. 작성 시간은 한 시간에서 이십 분으로 줄었다. 다만 사람 이름을 틀리게 적는 경우가 있어 녹음과 대조하는 일은 여전히 아린이 한다.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "도구를 쓰기 전과 비교해 아린의 일이 어떻게 달라졌나요? 여전히 직접 하는 일과 그 이유는 무엇인가요?",
+        "de": "Was hat sich für Arin durch das Werkzeug verändert? Was erledigt sie weiterhin selbst und weshalb?",
+        "en": "How has the tool changed Arin’s work? What does she still do herself, and why?"
+      },
+      "sampleAnswerKo": "초안을 만드는 데 인공 지능을 써서 작성 시간이 한 시간에서 이십 분으로 줄었어요. 이름이 틀릴 수 있어서 직접 녹음과 대조해요.",
+      "feedback": {
+        "ko": "달라진 건 초안을 만드는 방식과 시간이에요. 최종 확인은 사람 이름을 바로잡기 위해 여전히 필요해요.",
+        "de": "Geändert haben sich die Art des Entwurfs und der Zeitaufwand. Die Kontrolle anhand der Aufnahme bleibt nötig, weil Namen falsch sein können.",
+        "en": "The drafting method and time have changed. Checking against the recording is still needed because names can be wrong."
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "아린의 경험을 모임에서 소개하세요. 예전에 비해 얻은 점을 수치로 비교하고, 사람이 확인할 부분과 도구를 쓰는 조건도 설명하세요.",
+        "de": "Stell Arins Erfahrung in der Gruppe vor. Vergleiche den Zeitaufwand anhand der Zahlen und erkläre, was sie selbst prüfen muss und unter welcher Voraussetzung sie das Werkzeug nutzt.",
+        "en": "Present Arin’s experience to the group. Compare the time figures and explain what she still checks and under what condition she uses the tool."
+      },
+      "sampleAnswerKo": "도구를 쓰기 전에 비해 회의록 작성 시간이 한 시간에서 이십 분으로 줄었습니다. 아린 씨는 동료들이 동의하면 인공 지능으로 초안을 만듭니다. 이름이 틀릴 수 있어 마지막에는 직접 녹음과 대조합니다.",
+      "feedback": {
+        "ko": "한 시간과 이십 분의 비교, 이름 확인, 동료들의 동의가 모두 있어야 해요. 효과를 아린의 경험 범위에서 설명해요.",
+        "de": "Nenne den Vergleich von einer Stunde mit zwanzig Minuten, die Kontrolle der Namen und die Zustimmung der Beteiligten. Beziehe die Wirkung auf Arins Erfahrung.",
+        "en": "Include one hour versus twenty minutes, the name check and colleagues’ consent. Keep the claim grounded in Arin’s experience."
+      }
+    }
+  },
+  "L08.U07": {
+    "sourceKo": "크리스티안: 처음 안내 봉사를 했을 때는 준비한 설명을 읽기만 했습니다. 질문을 받으면 아는 말마저 잘 나오지 않았습니다. 그 뒤로 매주 소피 씨와 길을 묻고 답하는 연습을 했습니다. 다음 행사에서는 안내문 없이 방문객을 맞이하고자 합니다.",
+    "comprehension": {
+      "skill": "listening",
+      "prompt": {
+        "ko": "대본을 가리고 들으세요. 첫 봉사에서 어떤 어려움이 있었나요? 그 뒤의 노력과 앞으로의 각오를 구별해 보세요.",
+        "de": "Decke den Text ab und hör zu. Was fiel Christian beim ersten Einsatz schwer? Unterscheide seine bisherige Übung von seinem Vorhaben für den nächsten Einsatz.",
+        "en": "Cover the transcript and listen. What was difficult for Christian during his first volunteer shift? Distinguish his practice since then from his aim for next time."
+      },
+      "sampleAnswerKo": "질문을 받으면 아는 말도 잘 안 나왔어요. 그 뒤 매주 길 안내를 연습했어요. 다음 행사에서는 안내문 없이 방문객을 맞이할 계획이에요.",
+      "feedback": {
+        "ko": "매주 한 연습은 이미 해 온 일이에요. ‘맞이하고자 합니다’는 다음 행사에서 그렇게 하겠다는 의도예요.",
+        "de": "Die wöchentliche Übung hat schon stattgefunden. Mit 맞이하고자 합니다 erklärt Christian seine Absicht für den nächsten Einsatz.",
+        "en": "Christian has already been practicing each week. With 맞이하고자 합니다, he explains what he intends to do at the next event."
+      },
+      "choicePrompt": {
+        "ko": "첫 봉사에서 어떤 어려움이 있었나요? 그 뒤의 노력과 앞으로의 각오를 구별해 보세요.",
+        "de": "Was fiel Christian beim ersten Einsatz schwer? Unterscheide seine bisherige Übung von seinem Vorhaben für den nächsten Einsatz.",
+        "en": "What was difficult for Christian during his first volunteer shift? Distinguish his practice since then from his aim for next time."
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "새 봉사 활동에 지원한다고 생각하고 짧은 자기소개를 쓰세요. 어려웠던 일, 그 뒤에 계속한 노력, 앞으로의 각오를 격식 있게 밝히세요.",
+        "de": "Stell dich für eine neue ehrenamtliche Aufgabe kurz vor. Schreib in einem formellen Ton, was dir schwerfiel, was du seither regelmäßig getan hast und was du dir für die Zukunft vornimmst.",
+        "en": "Write a brief introduction for a new volunteer role. Use a formal tone to describe a difficulty, your sustained effort since then and what you intend to do next."
+      },
+      "sampleAnswerKo": "처음 책을 읽어 드렸을 때는 목소리가 작아 뒷자리까지 잘 들리지 않았습니다. 이후 매주 소리 내어 읽고 제 목소리를 녹음해 왔습니다. 다음 모임에서는 맨 뒷자리에서도 편히 들을 수 있도록 읽고자 합니다.",
+      "feedback": {
+        "ko": "‘해 왔습니다’처럼 이어 온 노력과 ‘-고자 합니다’처럼 앞으로의 각오를 구분해요. 자기소개 전체의 격식을 맞추면 사례는 자유예요.",
+        "de": "Unterscheide das, was du schon länger tust, etwa mit 해 왔습니다, von deinem Vorsatz, etwa mit -고자 합니다. Du kannst dein Beispiel frei wählen. Bleib beim formellen Ton.",
+        "en": "Distinguish your ongoing efforts, for example with 해 왔습니다, from your future intention, for example with -고자 합니다. Choose your own example and keep the tone formal."
+      }
+    }
+  }
+}

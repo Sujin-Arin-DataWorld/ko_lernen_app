@@ -3,7 +3,9 @@ import '../services/haptic_service.dart';
 import '../widgets/sori/game_reward.dart';
 import '../services/learning_journey.dart';
 import '../models/sori_stage_progression.dart';
+
 import 'dart:async';
+
 import 'package:flutter/material.dart';
 
 import '../l10n/generated/app_localizations.dart';
@@ -60,9 +62,11 @@ class KkeunmariScreen extends StatefulWidget {
     this.poolLoader,
     this.dictionaryValidator,
     this.source,
-  });
+    this.courseWordPractice = false,
+  }) : assert(!courseWordPractice || source != null);
 
   final VocabDeckSource? source;
+  final bool courseWordPractice;
 
   /// Optional deterministic seam. Production keeps [KkeunmariEngine.load].
   final Future<List<KkeunmariWord>> Function()? poolLoader;
@@ -741,6 +745,14 @@ class _KkeunmariScreenState extends State<KkeunmariScreen>
     _finishing = true;
     _stopTimer();
     _cancelPendingTurnAction();
+    if (widget.courseWordPractice) {
+      _abandonTracker.markCompleted();
+      setState(() {
+        _end = reason;
+        _finishing = false;
+      });
+      return;
+    }
     final didWin = reason == _End.tigerStuck || reason == _End.deadEnd;
     final outcome = await saveGameResult(
       gameId: 'kkeunmari',

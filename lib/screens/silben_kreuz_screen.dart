@@ -63,7 +63,13 @@ import '../widgets/sori/tokens.dart';
 const _pagedHintHeight = 64.0;
 
 class SilbenKreuzScreen extends StatefulWidget {
-  const SilbenKreuzScreen({super.key, this.puzzleLoader, this.review});
+  const SilbenKreuzScreen({
+    super.key,
+    this.puzzleLoader,
+    this.review,
+    this.courseWordPractice = false,
+  }) : assert(!courseWordPractice || puzzleLoader != null);
+  final bool courseWordPractice;
   final SilbenReviewRequest? review;
 
   /// Optional deterministic seam. Production keeps [SilbenPuzzleLoader.load].
@@ -451,7 +457,8 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
   }
 
   Future<void> _saveViewed(int presentation) async {
-    if (!mounted ||
+    if (widget.courseWordPractice ||
+        !mounted ||
         presentation != _presentation ||
         !_practiceSession.isCurrent) {
       return;
@@ -641,6 +648,10 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
         _finishing ||
         _solved ||
         !_practiceSession.isCurrent) {
+      return;
+    }
+    if (widget.courseWordPractice) {
+      setState(() => _solved = true);
       return;
     }
     _finishing = true;
@@ -1214,7 +1225,9 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
                   SilbenHeader(
                     close: close,
                     controls: SoriChromeRow.compact(
-                      filterControl: _levelControl(t),
+                      filterControl: widget.courseWordPractice
+                          ? const SizedBox.shrink()
+                          : _levelControl(t),
                       trailing: _speedControl(t),
                     ),
                   ),
@@ -1927,6 +1940,19 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
   String get _hintLanguage => Localizations.localeOf(context).languageCode;
 
   Widget _solvedCard(AppL10n t) {
+    if (widget.courseWordPractice) {
+      return SoriCard(
+        child: Column(
+          children: [
+            Text(t.wordleResultWin, style: SoriTextTheme.of(context).h2),
+            SoriButton.outlined(
+              label: t.btnClose,
+              onTap: () => Navigator.pop(context),
+            ),
+          ],
+        ),
+      );
+    }
     if (widget.review != null) {
       return SoriCard(
         child: Column(

@@ -1,0 +1,337 @@
+id	status	dimension	rationale
+L00.U01.recall	aligned	meaning_and_action	„zweite Silbe: 우“ lenkt beim Kontrast 아이/아우 auf die entscheidende Stelle.
+L00.U01.transfer	aligned	meaning_and_action	„vom ㅇ aus gesehen“ klärt den Bezug des Pfeils bei 이. „Gurke“ erläutert das koreanische Lernwort.
+L00.U01.D3	aligned	meaning_and_action	Die Reihenfolge 아 이 und das Leerzeichen sind klar. Der Hinweis vergleicht den kurzen mit dem langen Strich.
+L00.U02.recall	aligned	meaning_and_action	„Lippen zuerst geschlossen“ beschreibt den Start von 모 im gehörten 모기.
+L00.U02.transfer	aligned	meaning_and_action	„direkt vor 나무“ grenzt die Auswahl auf 소 ein. „eine Kiefer“ erklärt den zusammengesetzten Baumnamen.
+L00.U02.H3	aligned	meaning_and_action	Das Leerzeichen trennt 누나 und 이마. „jede Silbe in einen eigenen Block“ beschreibt ihre innere Gliederung.
+L00.R02.1	revise	modality	„Setz … zusammen“ lässt das geforderte Schreiben offen. Auf der handschriftlichen Seite gibt es keine verschiebbaren Zeichen.
+L00.R02.2	aligned	meaning_and_action	Die drei genannten Wörter erscheinen als Auswahl. „beginnt mit 고“ erklärt die Entscheidung für 고기.
+L00.R02.3	aligned	meaning_and_action	Für 아이 나무 stimmen Reihenfolge, Trennung und die Lage von ㅏ und ㅜ im Feedback.
+L00.R02.4	aligned	meaning_and_action	„laut“ und „auf jeden Silbenblock“ verlangen für 오이 und 이마 dieselben zwei Handlungen wie das Original.
+L00.U03.recall	revise	hint_scope	„한 번“ fordert einmaliges Hören von 지도. Die DE-Anweisung „Hör zu“ lässt die Anzahl offen.
+L00.U03.transfer	aligned	meaning_and_action	„am Anfang“ verlangt den ersten Konsonanten von 파도. Das Feedback identifiziert dessen Lage links von ㅏ.
+L00.U03.1	aligned	meaning_and_action	Der Austausch ㄷ → ㅌ an erster Stelle lässt ㅏ rechts stehen und ergibt die beiden Muster 다 und 타.
+L00.U03.2	aligned	meaning_and_action	Die Wörter 바다 bis 버스 werden vor dem Anhören laut gelesen. Auf der anschließenden Vergleichsseite wird die eigene Lesung ausdrücklich dem Beispiel gegenübergestellt.
+L00.U03.4	aligned	meaning_and_action	Die Abfolge oberer Knick, innerer Querstrich und ㅗ darunter passt zur handschriftlichen Bildung von 코.
+L00.U03.5	aligned	meaning_and_action	Beide Hörwörter 모자 und 다리 haben zwei Blöcke. Der Hinweis nennt die Anlaute der zweiten Blöcke zutreffend.
+L00.U04.recall	revise	hint_scope	Bei 요리 fehlt „한 번“ im Auftrag. Das Feedback nennt die zwei Striche, lässt den gezielten Vergleich mit 오 aus.
+L00.U04.transfer	aligned	meaning_and_action	„erster Vokal“ bezieht sich eindeutig auf ㅑ in 야채 und fragt nach den zwei kurzen Strichen.
+L00.U04.1	aligned	meaning_and_action	Der zweite kurze Strich und die Richtungen „rechts“ und „unten“ unterscheiden 야 und 유 wie im Original.
+L00.U04.2	aligned	meaning_and_action	Reihenfolge der Laute in 여우 und 우유 stimmt. Nach dem eigenen Lesen lädt die deutsche Vergleichsseite zum Abgleich mit den Modellaufnahmen ein.
+L00.U04.4	aligned	meaning_and_action	„oben und dann unten“ und „rechts am langen Strich“ erhalten die Reihenfolge für 야.
+L00.U04.5	aligned	meaning_and_action	Der Lagevergleich bei 야 und 휴 stützt die Schreibweise beider diktierten Wörter 야구 und 휴지.
+L00.R04.1	aligned	meaning_and_action	„im nächsten Block“ trennt 여 und 요, mit korrektem Lagehinweis zum jeweiligen Vokal.
+L00.R04.2	revise	hint_scope	Für 기차 überträgt „Hör zu“ die Aufforderung zum Hören, lässt „한 번“ aber offen.
+L00.R04.3	revise	meaning	„unter ㅜ … und ㅠ“ verortet die kurzen Striche unter den ganzen Vokalzeichen. Gemeint sind die unteren Striche der Zeichen selbst.
+L00.R04.4	aligned	meaning_and_action	카메라 und 노래 werden laut gelesen. Modellaufnahmen, Vergleichshinweis und das Feedback zu ㅔ und ㅐ ergänzen sich.
+L00.U05.recall	revise	hint_scope	Bei 돼지 entfällt in „Hör zu“ das einmalige Hören. Der Hinweis zum Endblock 지 und zum Vokal ㅙ stimmt.
+L00.U05.transfer	aligned	meaning_and_action	Die Karte 사위 und die Auswahl 사/위 ermöglichen das verlangte Zeigen auf den Block mit ㅟ. „Schwiegersohn“ trifft die Erklärung.
+L00.U05.1	aligned	meaning_and_action	Die beiden angegebenen Zeichengruppen ergeben wie im Modell 과 und 귀, je einen Block.
+L00.U05.2	aligned	meaning_and_action	Nach dem eigenen Lesen kann man die Aufnahme zu 가위 und 의자 vergleichen. Der Hinweis zum Zeigen auf jeden Block mit zusammengesetztem Vokal passt.
+L00.U05.4	aligned	meaning_and_action	Die räumlichen Angaben unten und rechts sowie „im selben Block“ führen schrittweise zu 과.
+L00.U05.5	aligned	meaning_and_action	„귀 nur einen“ und der lange Strich rechts unterscheiden den Einsilber vom zweisilbigen 과자.
+L00.U06.recall	revise	screen_action	„Hör dir die drei Silben noch einmal an“ ist nicht ausführbar. Der Player wiederholt nur 까, 가 und 카 sind lediglich Antworttexte.
+L00.U06.transfer	aligned	meaning_and_action	„hier salzig sein“ trifft den gewählten Sinn von 짜다 und lässt den gesuchten Doppelkonsonanten ㅉ erkennen.
+L00.U06.1	aligned	meaning_and_action	„Ersetze den Anlaut durch ㄲ“ lässt den Vokal wie verlangt stehen und führt von 가 zu 까.
+L00.U06.2	aligned	meaning_and_action	Die deutsche Vergleichsseite fordert nach dem eigenen Lesen zum Abgleich mit dem Modell auf. Für 토끼, 아빠 und 찌개 ist die Lage des gespannten Lauts richtig angegeben.
+L00.U06.4	revise	de_usage	„der eine Block 까“ klingt forciert. „Zusammen mit ㅏ bilden die beiden ㄱ den Silbenblock 까“ benennt die Zeichen präziser.
+L00.U06.5	aligned	meaning_and_action	Der Gegensatz 꼬/뿌 und die gemeinsame Endsilbe 리 passen zu beiden Hörwörtern.
+L00.R06.1	aligned	meaning_and_action	Die Unterscheidung verdoppelter Anlaut in 까 und zweiteiliger Vokal in 과 ist verständlich und deckt beide Schreibaufträge ab.
+L00.R06.2	revise	meaning	„dem verdoppelten ㅉ“ suggeriert, ㅉ werde verdoppelt. In 찌 ist ㅉ bereits das doppelte ㅈ. Auch „한 번“ fehlt.
+L00.R06.3	aligned	meaning_and_action	Die Hinweise auf ㅘ in 과 und ㄲ am Anfang von 끼 stützen das Diktat 사과 토끼.
+L00.R06.4	aligned	meaning_and_action	Eigene Lesung und Modell für 귀 und 어깨 lassen sich auf der Vergleichsseite abgleichen. Der Gegensatz zwischen einem und zwei Blöcken ist klar.
+L00.U07.recall	revise	screen_action	„Hör dir 바 und 밥 noch einmal an“ verlangt zwei Hörbeispiele, abspielbar ist hier nur 밥.
+L00.U07.transfer	revise	de_usage	„zu einem Körperteil zusammen“ lässt Buchstaben zum Körperteil werden. Gefragt ist der Silbenblock für das Wort Fuß, 발.
+L00.U07.1	revise	meaning	„Lies den Block“ überspringt das Anordnen von ㅂ und ㅏ. Vor dem zweiten ㅂ verlangt KO das eigene Bilden und Lesen von 바.
+L00.U07.2	aligned	meaning_and_action	Der Vergleichshinweis erscheint nach dem Lesen. Für 물, 방 und 꽃 erklärt das Feedback den Endlaut und warnt vor einem zusätzlichen Vokal.
+L00.U07.4	aligned	meaning_and_action	Dreistufiger Schreibauftrag zu 물 mit explizitem Platz unten für ㄹ. Oben, Mitte und unten passen zum Muster.
+L00.U07.5	aligned	meaning_and_action	람, 김 und 밥 sind als Endkonsonantenbeispiele korrekt auf die Diktatwörter 사람 und 김밥 bezogen.
+L00.U08.recall	revise	hint_scope	Der Hinweis [안] und dann [자] passt zu 앉아요. Die Einschränkung „한 번“ fehlt.
+L00.U08.transfer	aligned	meaning_and_action	Die Frage nach dem Zusammenziehen der Silben lässt die gesuchte Aussprache [우러요] von der Schreibung 울어요 unterscheiden.
+L00.U08.1	aligned	meaning_and_action	옷 und die Partikel 이 sollen getrennt gesetzt und verbunden gelesen werden. Der deutsche Satzgloss erleichtert das Verständnis nach dem Versuch.
+L00.U08.2	aligned	meaning_and_action	Das Modell zu 옷이, 집에 und 좋아요 ist nach dem eigenen Lesen abrufbar. Die Vergleichsseite erläutert Lautverbindung und ausfallendes ㅎ.
+L00.U08.4	aligned	meaning_and_action	Erst 밥 abschreiben, dann 을 rechts anfügen und lesen. Das Feedback unterscheidet den Laut [바블] sauber von der Schreibung.
+L00.U08.5	aligned	meaning_and_action	Der Schreibhinweis erhält ㅎ in 좋아요 und die beiden Blöcke von 음악, obwohl der Endkonsonant nicht wie geschrieben hörbar ist.
+L00.R08.1	aligned	meaning_and_action	Die Anweisung verlangt beide Formen 옷/옷이. Ihre Aussprache und die unveränderte Position des geschriebenen ㅅ werden erklärt.
+L00.R08.2	revise	hint_scope	Die Zuordnung [조아요] → 좋아요 ist klar. DE lässt die Zahl der Hörversuche aus „한 번“ ungenannt.
+L00.R08.3	revise	meaning	„Schreib unten ㄹ … und ㅂ“ gibt nur die Schreibposition an. Die Verknüpfung mit den gehörten Endlauten von 물 und 밥 fehlt.
+L00.R08.4	aligned	meaning_and_action	Auf der Vergleichsseite hört man 꽃 und 꽃이. Die Rückmeldung verknüpft [꼳] und [꼬치] mit dem folgenden 이.
+L00.U09.recall	revise	hint_scope	Bei 카페 stimmen 페 und der Kaffeehinweis. „Hör zu“ entspricht der Einschränkung auf einen Hörversuch nur teilweise.
+L00.U09.transfer	aligned	meaning_and_action	Die Bahnhofssituation und die Richtungswahl am Schild 안내 sind mit den drei Pfeilen lösbar. „Auskunft“ trifft das Ziel.
+L00.U09.1	aligned	meaning_and_action	Aus 구 und 출 soll ein Ausgangsschild entstehen. Der Hinweis ordnet beide Silben und erklärt das finale ㄹ korrekt.
+L00.U09.2	aligned	meaning_and_action	Auf die eigene Lesung von 카페, 화장실 und 라면 folgen Vergleichsauftrag und Tonbeispiele. Blockzahl und Schlusszeichen sind zutreffend erklärt.
+L00.U09.4	revise	meaning	„린 mit ㄴ als letztem Strichzug“ verrät die fertige Silbe und überspringt die im Original geforderte Anordnung von ㄹ und ㅣ.
+L00.U09.5	aligned	meaning_and_action	Der Endbuchstabenvergleich von 출구 und 라면 und die zwei Blöcke pro Wort sind eindeutig.
+L00.G.read1	revise	criteria_access	Bei 두부 sind „hör … erst“ statt der Möglichkeit „들을 수 있어요“ und die nur koreanische Regel zur ersten Lesung für Einsteiger problematisch.
+L00.G.read2	revise	criteria_access	Für 비누 nennt DE das spätere Anhören als Aufforderung. Die eingeblendete Bewertung der ersten Lesung steht nur auf Koreanisch.
+L00.G.read3	revise	criteria_access	Bei 두루미 bleibt der Maßstab für die Reihenfolge der drei Silben allein im koreanischen Kriterienabsatz.
+L00.G.read4	revise	criteria_access	Beim Lesen von 고래 erfährt man auf Deutsch nicht, dass die Selbstkontrolle als Übung zählt. Der Kriterienabsatz ist nur koreanisch.
+L00.G.read5	revise	criteria_access	Für 바구니 sind Silbenfolge und Erkennbarkeit beim ersten Versuch Bewertungskriterien. Beide stehen ausschließlich im koreanischen Zusatz.
+L00.G.read6	revise	criteria_access	Bei 별 ist „prüfe den unteren Rand“ unspezifisch für den Schlussbuchstaben. Die Kriterien für die Anerkennung stehen nur koreanisch da.
+L00.G.read7	revise	criteria_access	Für 우산 nennt der koreanische Kriterienabsatz Erkennbarkeit des Endkonsonanten. Die deutsche Rückmeldung benennt nur den „unteren Rand“.
+L00.G.read8	revise	criteria_access	Für 연필 bleibt der deutschsprachige Anfänger ohne Übersetzung des Maßstabs für Anfangs- und Schlusslaute der ersten Lesung.
+L00.G.read9	revise	criteria_access	Bei 얼음 und dem Lautmodell 어름 ist die Wertung der Lautverbindung wesentlich. Sie steht nur im koreanischen Kriterienabsatz.
+L00.G.read10	revise	criteria_access	Für 수박 erklärt allein der koreanische Text die Anerkennung der ersten Lesung und den Status der Selbstkontrolle.
+L00.G.dict1	revise	hint_scope	„Gabel“ nennt die Übersetzung von 포크. KO gibt nur „먹을 때 쓰는 도구“ als offene Beschreibung.
+L00.G.dict2	revise	hint_scope	„Pflaume“ nimmt 자두 semantisch vorweg. „eine runde Sommerfrucht“ würde die koreanische Hinweisbreite bewahren.
+L00.G.dict3	revise	screen_action	„Löffel und Stäbchen“ entspricht 숟가락과 젓가락. 수저 hat jedoch keine Silbe mit Endkonsonant für „Hör die Silben mit Endlaut … an“.
+L00.G.dict4	revise	hint_scope	„Straße“ löst 도로 semantisch auf. KO beschreibt einen Weg, auf dem Autos fahren.
+L00.G.dict5	revise	hint_scope	„Luftballon“ ersetzt den umschreibenden Hinweis auf ein Spielzeug, das beim Aufblasen größer wird, durch die Lösung zu 풍선.
+L00.G.dict6	revise	hint_scope	„Bild, Zeichnung“ gibt die Bedeutung von 그림 direkt an. Der Hinweis „종이에 그린 작품“ beschreibt nur das Ergebnis auf Papier.
+L00.G.dict7	revise	hint_scope	Mit „Salz“ ist 소금 vorübersetzt. KO beschreibt seine Funktion beim Würzen.
+L00.G.dict8	revise	hint_scope	„Karotte“ verrät die Bedeutung von 당근 vorab. KO grenzt nur die Kategorie auf ein orangefarbenes Wurzelgemüse ein.
+L00.G.sound1	revise	screen_action	Für 포 gibt es nur dessen Hörspur. „das gewählte und das gesuchte Beispiel abwechselnd“ geht nach einer Wahl von 보 oder 뽀 nicht.
+L00.G.sound2	revise	screen_action	Für 두 fehlen die getrennten Aufnahmen der Auswahl 투 und 뚜 zum verlangten abwechselnden Anhören.
+L00.G.sound3	revise	screen_action	Der Player zu 꾸 wiederholt 꾸. Mit 구 oder 쿠 als falscher Auswahl ist kein Audiowechsel möglich.
+L00.G.sound4	revise	screen_action	„abwechselnd“ setzt auch für 저 oder 쩌 einen Player voraus. Vorhanden ist nur das gehörte 처.
+L00.G.sound5	revise	screen_action	Bei 부 kann man den Ziellaut wiederholen, die Alternativen 뿌 und 푸 aber nicht im verlangten Wechsel abspielen.
+L00.G.sound6	revise	screen_action	Für 따 zeigt die Auswahl 다 und 타 als Text. Die Rückmeldung verlangt den akustischen Vergleich mit der Auswahl ohne entsprechende Tonspur.
+L00.G.sign1	revise	criteria_access	„zeig oder sag“ erhält die Antwortwahl. Bei 입구 steht die ausdrückliche Zulassung jeder Antwortsprache und des ungespannten Lauts nur auf Koreanisch.
+L00.G.name1	revise	criteria_access	Der Name ist im Auftrag frei wählbar. Zulässige Pseudonyme und mehrere mögliche Schreibweisen des eigenen Namens erklärt die App nur koreanisch.
+L01.U01.recall	aligned	meaning_and_action	Die Frage zum Namensschild verlangt sowohl 마리아 als auch 회사원. Im Feedback werden beide Hörstellen benannt.
+L01.U01.transfer	aligned	meaning_and_action	Die Karte 아린·한국·의사 und eigene Angaben bleiben wählbar. Die Rückfrage und die erlaubte Auslassung von 저는 sind verständlich.
+L01.U02.recall	revise	de_usage	„Was ist der Gegenstand laut Hyeonu?“ wirkt steif. „Was hat Hyeonu da?“ passt zur Frage, ob es ein Kugelschreiber ist, und zur Lösung 연필.
+L01.U02.transfer	revise	screen_action	Der Buch/Heft-Auftrag ist verständlich. Vor der Antwort erzwingt die Seite aber das Anhören des Dialogs über Kugelschreiber und Bleistift.
+L01.U03.recall	aligned	meaning_and_action	„gerade“ entspricht 지금 in der Tonspur. Christians Film lässt sich klar von Sophies Buch unterscheiden.
+L01.U03.transfer	revise	screen_action	Vor der eigenen Antwort „커피를 마셔요“ muss man den Dialog über Filmsehen und Lesen abspielen. Die Sprecherwechsel im Auftrag werden so uneindeutig.
+L01.U04.recall	aligned	meaning_and_action	Die Zielrichtung „Wohin“ passt zu 에 und trennt Marias Bank von Arins Bibliothek.
+L01.U04.transfer	revise	meaning	„Auf dem Weg zur Schule fragt dich Hyeonu“ bezieht die Ortsangabe grammatisch auf Hyeonu. Im Original ist die antwortende Person auf dem Schulweg.
+L01.U05.recall	aligned	meaning_and_action	Die Frage zur Tasche und der Hinweis auf den Tisch trennen Schlüssel und Portemonnaie. Der Name 열쇠 genügt in der Erklärung.
+L01.U05.transfer	revise	screen_action	Der Auftrag nennt Schirm, Tasche und Stuhl. Der vorgeschaltete Pflichtdialog behandelt Geldbeutel, Schlüssel und Schreibtisch.
+L01.R01	revise	criteria_access	Stuhl und Tür sind im DE-Feedback klar. Dass Rollenname und Kurzantworten wie 의자 옆이에요 gelten, erscheint nur als koreanisches Kriterium.
+L01.U06.recall	aligned	meaning_and_action	„Welche Etage …?“ passt zum Schild mit 3층 서점. Beide im Feedback genannten Schreibweisen meinen diese Etage.
+L01.U06.transfer	aligned	meaning_and_action	„Sag ihr den Preis“ und die Kurzantwort 오천 원 stimmen mit dem Schild überein. Das Heft kostet dagegen 이천 원.
+L01.U07.recall	aligned	meaning_and_action	Gläser Apfelsaft und die einzelne Wasserflasche sind über 두 잔 und 한 병 eindeutig auf dem Bestellzettel zuzuordnen.
+L01.U07.transfer	aligned	meaning_and_action	„einen Kaffee und drei Gläser Apfelsaft“ erhält die Bestellmengen. Zwei Sätze sind ebenso zulässig wie die gemeinsame Bestellung.
+L01.U08.recall	aligned	meaning_and_action	Die beiden Fragen zum Gericht und Geschmack lassen sich mit der einen Auswahl 떡볶이/매워요 gemeinsam beantworten.
+L01.U08.transfer	aligned	meaning_and_action	Hyeonus Text dient als Beispiel. Welche zwei Speisen man für Vorliebe und Verzicht einsetzt, bleibt ausdrücklich frei.
+L01.U09.recall	aligned	meaning_and_action	14:30–15:30 Uhr ist eine natürliche deutsche Wiedergabe der Nachmittagsangaben. 반 und 삼십 분 bleiben gleichberechtigt.
+L01.U09.transfer	aligned	meaning_and_action	Wochentag und Zeit werden in einer Nachricht verlangt. Die Kurzform 화요일 오전 10시 passt zum Ende des Dienstagskurses.
+L01.U10.recall	aligned	meaning_and_action	„Wo liest Maria Bücher?“ grenzt das Zuhause korrekt vom Lernort Schule ab; 집에서 bleibt als kurze Antwort verständlich.
+L01.U10.transfer	aligned	meaning_and_action	Die Bitte an die Lehrkraft enthält sowohl „langsam“ als auch „wiederholen“. Ein zweiteiliger koreanischer Satz bleibt zugelassen.
+L01.R02	revise	criteria_access	Die Rollen und die zwei Fragen sind im DE-Auftrag erkennbar. Die Selbstprüfung von Café und 900 Won als jeweiligem Antwortpaar erscheint nur auf Koreanisch.
+L01.G01	revise	criteria_access	Der Auftrag trennt drei Angaben und die Begrüßung korrekt. Die Zulassung konsistenter eigener Fantasiedaten außerhalb der Karte steht nur koreanisch da.
+L01.G02	revise	hint_scope	Ein deutsches „2.500원“ erfüllt „in Ziffern mit 원“ und passt zur im Feedback verwendeten Tausendertrennung „2.000“, wird vom Abgleich aber abgewiesen.
+L01.G03	revise	criteria_access	„ob du einen Kaffee möchtest“ klingt wie eine Frage nach dem Wunsch statt nach der Stückzahl. Die Zulassung getrennter Bestellsätze bleibt koreanisch.
+L01.G04	revise	criteria_access	„Tageshälfte“ ist verständlich. Dass neben 두 시 반 auch 두 시 삼십 분 genügt, erfährt man nur in den koreanischen Kriterien.
+L02.U01.recall	revise	de_usage	„mit jemandem aus seinem Freundeskreis unterwegs“ ist für 친구랑 unnötig umständlich. Eine Frage nach dem gemeinsamen Wochentag und der Aktivität reicht.
+L02.U01.transfer	aligned	meaning_and_action	Die schriftliche Rückfrage an Sophie, Ort und Wochenendaktivität sind explizit. 봤어요/쉬었어요 illustrieren die Vergangenheit.
+L02.U02.recall	aligned	meaning_and_action	„zurzeit“ und „am Samstag vor“ halten gegenwärtigen Schwimmunterricht und geplante Wanderung auseinander.
+L02.U02.transfer	aligned	meaning_and_action	Der aktuelle Freizeitbezug wird im Feedback präzisiert. Hobby und Wochenendplan dürfen dem eigenen Leben entnommen werden.
+L02.U03.recall	aligned	meaning_and_action	Die Angaben zu Großmutter, Schwester und Vater stützen beide Fragen. Die Höflichkeitsformen bleiben im koreanischen Lerntext.
+L02.U03.transfer	aligned	meaning_and_action	Das Rollenspiel ordnet Großvater und Mutter korrekt zu. Die Formulierung erklärt, für wen koreanische Höflichkeitsformen und optional 께서 gelten.
+L02.U04.recall	aligned	meaning_and_action	„einigen sich“ fragt nach der endgültigen Verabredung. Der Hinweis grenzt vier Uhr vor dem Kino vom ursprünglichen Vorschlag drei Uhr ab.
+L02.U04.transfer	aligned	meaning_and_action	„Jede Uhrzeit vor 18 Uhr“ erhält die freie Wahl des Treffpunkts und der Zeit. 어때요? bleibt eine mögliche Vorschlagsform.
+L02.U05.recall	aligned	meaning_and_action	Die zwei Fragen unterscheiden Sophies Beobachtung vom erwarteten Regen. Morgen wird treffend als Vorhersage bezeichnet.
+L02.U05.transfer	aligned	meaning_and_action	„für morgen früh“ bleibt beim Schneesymbol erhalten. Für heute werden Kälte und Wind verlangt, für morgen eine Erwartung.
+L02.U06.recall	revise	de_usage	„in der Lieblingsfarbe von Sophies jüngerem Geschwisterkind“ klingt nach Verwaltungssprache. Die Familienrelation lässt sich als „für Sophies jüngeren Bruder oder ihre jüngere Schwester“ ausdrücken.
+L02.U06.transfer	revise	de_usage	„deinem jüngeren Geschwisterkind“ klingt im direkten Rollenspiel unüblich. Die freie Wahl beider Mützen und die zwei koreanischen Empfängerformen sind richtig.
+L02.U07.recall	aligned	meaning_and_action	„nicht kommen“ übernimmt Marias Perspektive im Dialog. Die Erkältung als Grund bleibt von der Folge, dem Ausruhen, getrennt.
+L02.U07.transfer	aligned	meaning_and_action	„konntest nicht mit“ und die Erklärung zu 못 erhalten den Unterschied zwischen fehlender Möglichkeit und freiwilligem Fernbleiben.
+L02.U08.recall	aligned	meaning_and_action	„Was soll man vorher tun?“ gibt die Anweisung der Lehrkraft pragmatisch wieder. Name aufschreiben und Beginn um zehn sind unterscheidbar.
+L02.U08.transfer	revise	meaning	Die deutsche Aufforderung nennt weder die erste Begegnung noch ausdrücklich genau eine Fähigkeit oder die verlangte Endung -습니다. Der spätere Beispielhinweis ersetzt den Auftrag nur teilweise.
+L02.G01	revise	criteria_access	Mindestens drei vergangene Erlebnissätze werden verlangt. Die freie Reihenfolge und freie Auswahl der Tätigkeiten sind nur im koreanischen Kriterientext ausdrücklich zugelassen.
+L02.G02	revise	criteria_access	Akzeptieren und bestätigen sind verständlich. Die Übereinstimmung auch des Wochentags, neben Zeit und Ort, steht nur in der koreanischen Checkliste.
+L02.G03	revise	criteria_access	Die Nachricht erklärt Kopfschmerzen und Abwesenheit und erlaubt zwei Sätze. Die Bewertung des gegenüber der Lehrkraft angemessenen Registers bleibt koreanisch.
+L02.G04	revise	criteria_access	Das DE-Feedback weist die Höflichkeitsform der Großmutter zu. Die zulässige Kurzvariante „할머니는 … 읽으세요“ erscheint nur im koreanischen Kriterium.
+L03.U01.recall	aligned	meaning_and_action	Die Wahl Blumen/Kuchen verlangt Arins Vorlieben als Grund. Eine Auswahl enthält beides, die Aufgabe ist so lösbar.
+L03.U01.transfer	aligned	meaning_and_action	Zwei mögliche Geburtstagsgeschenke, eine eigene Wahl und deren Grund bleiben klare getrennte Bestandteile.
+L03.U02.recall	aligned	meaning_and_action	Arin als Quelle und Sophies Umzug als Inhalt sind unabhängig erfragt. 에게서 bleibt neben 한테서 zulässig.
+L03.U02.transfer	aligned	meaning_and_action	Im Wiedersehen mit der Lehrkraft wird die höfliche Rückfrage ausdrücklich genannt. Den Inhalt der eigenen Neuigkeit darf man wählen.
+L03.U03.recall	aligned	meaning_and_action	Der Kontrast zwischen 25 Minuten zu Fuß und zehn Minuten im Bus beantwortet beide Fragen zum schnelleren Weg.
+L03.U03.transfer	aligned	meaning_and_action	„ein- und aussteigen“ trifft die zwei verlangten Wegschritte vor der Bibliothek und am Markt. Ein verbundener Satz bleibt möglich.
+L03.U04.recall	aligned	meaning_and_action	Anzahl und gewünschte Schärfe des Eintopfs sind in einer Auswahl enthalten. Die knappe Antwort 덜 맵게요 bleibt zulässig.
+L03.U04.transfer	aligned	meaning_and_action	Bestellung des milderen Bibimbap und spätere Bitte um Beilagen sind deutlich zwei Gesprächszeitpunkte.
+L03.U05.recall	aligned	meaning_and_action	Die konkrete Frage nach Frühstück nach dem Waschen und Tasche vor dem Gehen trennt 7:10 von 7:30.
+L03.U05.transfer	aligned	meaning_and_action	Die eigene Frühstückszeit und die beiden Aktivitäten davor und danach dürfen von Marias Zettel abweichen.
+L03.U06.recall	revise	hint_scope	„zum Anziehen“ grenzt die offene Frage „무엇을 가져가요?“ zusätzlich auf Kleidung ein und erleichtert so die Lösung 모자.
+L03.U06.transfer	revise	meaning	„schlag einen anderen Tag vor“ kann einen bestimmten Ersatztermin verlangen. KO und das Muster gestatten das offene 다음에 같이 갈까요?.
+L03.U07.recall	aligned	meaning_and_action	Fensterplatz und Uhrzeit der Reservierungsbitte sind richtig verknüpft. „am Fenster“ erläutert 창가.
+L03.U07.transfer	aligned	meaning_and_action	Auch ohne Fensterplatz bleibt sechs Uhr für zwei Personen möglich. Das Feedback gestattet ausdrücklich eine einzige Reservierungsfrage.
+L03.G01	revise	criteria_access	Menge, Wunschgericht und spätere Wasserbitte sind verständlich. Freie Menge und passendes Register gegenüber der Bedienung stehen als Kriterien nur koreanisch da.
+L03.G02	revise	criteria_access	Beim gehörten Weg zur Bibliothek fehlt deutsch der Hinweis, dass die beiden Stichwörter „왼쪽, 은행“ als Antwort ausreichen.
+L03.G03	revise	criteria_access	Der Dialog auf der Karte ermöglicht Wechsel auf sieben Uhr und Nachfrage. Dass „창문 옆“ für die Platzangabe genügt, bleibt koreanisch.
+L03.G04	revise	criteria_access	Fünf Sätze und die zeitliche Ordnung sind klar. Das zusätzliche Prüfkriterium zur Zeitspanne von morgens bis abends steht nur koreanisch da.
+L04.U01.recall	aligned	meaning_and_action	부산 und 경주 stehen ausdrücklich zur Wahl. Erfahrung und Reiseplan werden mit den passenden koreanischen Formen erklärt.
+L04.U01.transfer	revise	meaning	„Du kannst Orte erfinden“ betrifft erfundene Orte. KO erlaubt eine erfundene Reise, auch zu realen Orten. „Du kannst dir die Reise ausdenken“ trifft die Freiheit.
+L04.U02.recall	aligned	meaning_and_action	Einladung zu Arin und Zusage samt Obst bleiben getrennt. Das Einzugsfest am Samstag ist im Feedback treffend benannt.
+L04.U02.transfer	aligned	meaning_and_action	Sonntagmittag und die zwei Rollen stimmen. Auch Ablehnen und ein anderes Versprechen werden im Feedback explizit erlaubt.
+L04.U03.recall	aligned	meaning_and_action	Die Wohnungs- und Personenmerkmale sind getrennt erfragt. 조용한 ist der Wohnung, 고양이를 좋아하는 dem gesuchten Mitbewohner zugeordnet.
+L04.U03.transfer	aligned	meaning_and_action	Kurze Anzeige, eine gewünschte Wohnungseigenschaft und eine frei wählbare Gewohnheit entsprechen dem Schreibauftrag.
+L04.U04.recall	aligned	meaning_and_action	„Küchenabfälle“ und „laute Telefonate“ trennen die zwei Regeln. Der Behälter neben der Tür und 22 Uhr sind klar.
+L04.U04.transfer	aligned	meaning_and_action	Die beiden Regeln sind dem koreanischen Aushang zu entnehmen. „höflich“ und das Beispiel 씻어 주세요 treffen die gewünschte Gesprächsform.
+L04.U05.recall	aligned	meaning_and_action	Drei Monate im Viertel und der Wechsel von einer Stunde Busfahrt zu zehn Minuten Fußweg sind korrekt wiedergegeben.
+L04.U05.transfer	aligned	meaning_and_action	Raum anfangs nicht finden, heute den Weg kennen und zwei Monate Kursbesuch bilden eine klare Vorher-nachher-Erzählung.
+L04.U06.recall	aligned	meaning_and_action	„Fundort“ und „zur Abholung“ unterscheiden Bibliothekstür und Ebene 1. Die Nummer 1층 wird beibehalten.
+L04.U06.transfer	aligned	meaning_and_action	Beschreiben des verlorenen Portemonnaies und Erlaubnis zum Ansehen sind zwei getrennte Bitten. Schwarz oder Busfahrkarte genügt als Merkmal.
+L04.U07.recall	aligned	meaning_and_action	Die Fragen nach verbessertem Bereich und Übungshäufigkeit passen zu Hören 5→8 und 매일 im koreanischen Protokoll.
+L04.U07.transfer	aligned	meaning_and_action	Überraschung oder Freude bleiben gleichwertig. Die Übung der nächsten Woche ist frei wählbar.
+L04.G01	revise	criteria_access	Die eigene Erfahrung ist zulässig. Die Bewertungsalternativen Zeitpunkt, Verkehrsmittel oder Aktivität sowie gleichwertige Erfahrungsformen stehen nur koreanisch da.
+L04.G02	revise	criteria_access	Die Fundsachenbitte ist verständlich. Dass keine Behauptung über Diebstahl oder Täter zulässig ist, erklärt nur der koreanische Kriterienabschnitt.
+L04.G03	revise	criteria_access	Die beiden Sachantworten Ebene 1 und 13 Uhr sind klar. Dass Stichwörter genügen, geht im deutschen Feedback verloren.
+L04.G04	revise	criteria_access	Die Einladung per Nachricht ist vollständig. Dass die Einladung zugleich als Frage nach der Teilnahme zählt, steht ausdrücklich nur auf Koreanisch.
+L05.U01.recall	revise	screen_action	„Decke den Text ab“ verlangt das Verbergen eines bereits automatisch ausgeblendeten Transkripts. Die beiden laufenden Tätigkeiten und das offene Studium stimmen.
+L05.U01.transfer	aligned	meaning_and_action	Zwei parallele Tätigkeiten und ein unsicherer Plan werden verlangt. „etwa“ und „wie“ kennzeichnen die Grammatikformen als Hilfen.
+L05.U02.recall	aligned	meaning_and_action	Die Stimmung vor und nach dem Spaziergang begründet den freien Mittwochabend. Die Ortsangabe allein reicht auch im Deutschen nicht.
+L05.U02.transfer	revise	meaning	DE fragt nach Freizeitbeschäftigung und Wirkung, verliert aber den ausdrücklich als Adressaten genannten Freund („친구에게“).
+L05.U03.recall	aligned	meaning_and_action	Drei statt zwei Uhr, weiterhin vor der Bibliothek. Der DE-Auftrag fragt gezielt nach Endstand und Änderung.
+L05.U03.transfer	aligned	meaning_and_action	„eng befreundet“ begründet das verlangte 반말. Die Zustimmung zu drei Uhr und Wahl eines anderen Treffpunkts bleiben erhalten.
+L05.U04.recall	aligned	meaning_and_action	Die Frage trennt Arins Aufgabe nach Ende der Wäsche von Marias Müllentsorgung am Abend. Der koreanische Zettel liefert den Ort.
+L05.U04.transfer	revise	meaning	„bitte Maria um eine andere Aufgabe“ kann bedeuten, dass Maria dir eine Aufgabe geben soll. Hier soll Maria selbst eine weitere Hausarbeit übernehmen.
+L05.U05.recall	revise	screen_action	„Decke den Text ab“ ist vor der Antwort nicht ausführbar, da der Player nur die Aufnahme zeigt. Beobachtung und Wettervermutung werden richtig getrennt.
+L05.U05.transfer	aligned	meaning_and_action	Handlung, überraschendes Ergebnis und nur vermutete Ursache bleiben als drei Schritte erkennbar. „könnte“ erhält den Vorbehalt.
+L05.U06.recall	aligned	meaning_and_action	Frist, Karton und Etikett werden getrennt geprüft. Die Formulierung beschränkt die Auskunft auf diesen Laden.
+L05.U06.transfer	aligned	meaning_and_action	Grund, gewünschte Hemdgröße und Erlaubnis für einen anderen Versandkarton werden wie in Sophies Situation erfragt.
+L05.U07.recall	aligned	meaning_and_action	Erreichtes Gehziel und künftiger Wunsch bleiben getrennt. „Bruder oder … Schwester“ legt das Geschlecht von 동생 nicht fest.
+L05.U07.transfer	aligned	meaning_and_action	Das eine Textfeld reicht für ursprüngliches Ziel und nachträglichen Bericht. Schwierigkeit, Gefühl und Wunsch sind einzeln benannt.
+L05.G01	revise	criteria_access	Dieselbe Reservierung und zwei unterschiedliche Register sind klar. Das Verbot, die Änderung als bereits durchgeführt darzustellen, steht nur in der koreanischen Checkliste.
+L05.G02	revise	criteria_access	Der Liefertag ist vom Anprobieren getrennt. Die Bewertung setzt eine höfliche Rückfrage zur Umtauschmöglichkeit voraus, ausdrücklich steht das nur koreanisch da.
+L05.G03	revise	screen_action	„die drei Felder im Anmeldeformular“ verspricht drei Eingabefelder. Auf der Seite gibt es ein Textfeld für Name, Zeit und Motiv.
+L05.G04	revise	criteria_access	„Dein Motiv“ und das Gefühl beim konkreten Moment passen. Die ausdrückliche Bewertung der Vergangenheitsformen im Rückblick bleibt koreanisch.
+L06.U01.recall	revise	screen_action	Das Rollengespräch zu Sophies Unterrichtssorge ist abspielbar. „Decke den Text ab“ bezieht sich auf ein vor der Antwort unsichtbares Transkript.
+L06.U01.transfer	revise	de_usage	„im Treffen“ klingt unüblich für 모임에서. „bei einem Treffen der Gruppe“ passt zu Christians Sprechhemmung. In „-는 게 어때?.“ steht ein überzähliger Punkt.
+L06.U02.recall	aligned	meaning_and_action	„wann … Sojasoße“ und der Grund fürs Herunterdrehen erfassen weiche Zwiebeln und die Gefahr des Anbrennens.
+L06.U02.transfer	revise	meaning	Aus „친구“ wird „Jemand“. Dadurch fehlt der Adressat, der die freie Wahl des vertrauten oder höflichen koreanischen Stils erklärt.
+L06.U03.recall	aligned	meaning_and_action	Die beobachtete Lage des Sitzplatzes und Arins Deutung für genau dieses Treffen bleiben getrennt. Keine allgemeine Kulturregel wird behauptet.
+L06.U03.transfer	revise	de_usage	„Bei einem für Sophie neuen Treffen“ klingt steif. Gemeint ist ein Treffen einer Gruppe, bei dem Sophie zum ersten Mal dabei ist. Die Begrenzung der Deutung bleibt erhalten.
+L06.U04.recall	revise	screen_action	Kartenverfügbarkeit und Marias Reservierungsabsicht sind richtig getrennt. Vor dem Hören ist kein Text zum verlangten Abdecken eingeblendet.
+L06.U04.transfer	aligned	meaning_and_action	Mitteilung, Vorschlag und erst bevorstehende Buchung lassen sich aus dem Gespräch entnehmen. Das Feedback nennt passende Formen der indirekten Rede.
+L06.U05.recall	revise	screen_action	„Decke den Text ab“ hat auf dieser Hörseite keinen sichtbaren Gegenstand. Sturz, rechter Knöchel und Schmerz beim Gehen sind richtig wiedergegeben.
+L06.U05.transfer	aligned	meaning_and_action	Das linke Handgelenk und der Sturz beim Kistentragen sind von der Hörvorlage getrennt. Details und schmerzhafte Bewegung bleiben ausdrücklich frei.
+L06.U06.recall	aligned	meaning_and_action	Je ein Vor- und Nachteil passt zum Ausgabenrückgang um 40.000 Won und zur längeren Vorbereitungszeit.
+L06.U06.transfer	aligned	meaning_and_action	Die Formulierung behandelt Christians Zahlen ausdrücklich als seine Erfahrung und verspricht anderen keine identische Ersparnis.
+L06.U07.recall	aligned	meaning_and_action	„schätzt“ und „fällt … schwer“ stellen Nutzen und Sprechhemmung durch die laufenden Korrekturen gleichwertig nebeneinander.
+L06.U07.transfer	aligned	meaning_and_action	Behutsamer Widerspruch und eine konkrete Alternative zu Zeitpunkt oder Umfang der Korrekturen erhalten Hyeonus Entscheidungsspielraum.
+L06.G01	revise	criteria_access	Die vier Kochschritte und geringe Hitze sind nachvollziehbar. Hinweise zum bewerteten Anleitungsstil und zu Verknüpfungen für Reihenfolge/Zweck fehlen deutsch.
+L06.G02	revise	screen_action	„hör den drei Personen zu“ ist mit diesem Item nicht möglich. Die drei Äußerungen liegen als sichtbarer sourceKo-Text ohne Audio vor.
+L06.G03	revise	screen_action	„Hör Sophies Sorge“ verlangt eine Aufnahme. Hier sieht man beide Äußerungen der Freundin nur als Text und antwortet mündlich.
+L06.G04	revise	criteria_access	Hergang, Körperstelle und zeitlicher Vergleich sind abgedeckt. Das de-DE-Feedback benennt nicht den auf Verständlichkeit für die Ärztin oder den Arzt bezogenen Bewertungsmaßstab.
+L07.U01.recall	revise	hint_scope	Der deutsche Auftrag benennt Sophies Rücksicht, lässt aber den explizit gegebenen ersten Befund „말수가 적었다“ weg. Damit verändert sich die Hilfestellung.
+L07.U01.transfer	aligned	meaning_and_action	Erster und heutiger Eindruck von Sophie sowie eine konkrete Handlung als Beleg entsprechen dem Auftrag an das Teammitglied.
+L07.U02.recall	aligned	meaning_and_action	Die Sorge um die Stimmung und Sophies künftiges Fragen vor dem Veröffentlichen bleiben den richtigen Personen zugeordnet.
+L07.U02.transfer	revise	de_usage	„schlage einen Schritt vor dem Posten vor“ ist schwer lesbar. „Schlag vor, was ihr vor dem Posten tun könnt“ erhält die offene Handlungswahl.
+L07.U03.recall	revise	screen_action	„Andere passende Gefühlswörter zählen ebenfalls“ verspricht bei der reinen Auswahl eine freie Wortwahl, die auf dieser Seite nicht eingegeben werden kann.
+L07.U03.transfer	aligned	meaning_and_action	Tagebuch, anfängliches Unbehagen, Auslöser und späteres Handeln werden verlangt. -을수록 ist als Hilfestellung gekennzeichnet.
+L07.U04.recall	revise	screen_action	„Decke den Text ab“ passt nicht zum automatisch verborgenen Transkript. Fotos/Texte und die übermittelte Schließung sind korrekt unterschieden.
+L07.U04.transfer	revise	de_usage	„Erinnere dich etwa mit -더군요 … daran“ lässt die Endung das Erinnern auslösen. Sie dient dazu, eine eigene Beobachtung rückblickend zu schildern.
+L07.U05.recall	aligned	meaning_and_action	Nachbeschriften als direkte Verzögerungsursache und unbeobachteter Sturz der Schilder bleiben sauber getrennt.
+L07.U05.transfer	aligned	meaning_and_action	Hyeonus Vorfallsbericht soll Regen, nasse Schilder und Verspätung chronologisch ordnen und den unbekannten Hergang ausdrücklich offenlassen.
+L07.U06.recall	revise	screen_action	Der Text zum Abdecken ist während des Hörversuchs unsichtbar. „Weckerstellen“ und „Videoschauen“ klingen zudem schwerfälliger als entsprechende Verben.
+L07.U06.transfer	aligned	meaning_and_action	Erster Anlass, entstandene Gewohnheit und eine konkrete Veränderung im Alltag bleiben frei am eigenen Beispiel darstellbar.
+L07.U07.recall	revise	meaning	„alle Werktage“ schließt im deutschen Sprachgebrauch auch Samstage ein. Der Kontrast lautet hier Samstag gegenüber den Tagen unter der Woche.
+L07.U07.transfer	revise	meaning	„unter der Woche“ im Auftrag passt. Das Feedback wechselt zu „Werktage“, zu denen in Deutschland auch der gerade abgegrenzte Samstag zählen kann.
+L07.G01	revise	criteria_access	Windursache und ungeklärter Weg der Teilnehmenden sind deutlich. Die als Kriterien eingeblendeten Zwischenstationen Wiederaufstellen und Eintreffen sind nur koreanisch formuliert.
+L07.G02	revise	criteria_access	Der Zweiminutenvortrag samt zwei Beobachtungen ist verständlich. Nur der koreanische Prüftext verlangt, die Gedanken des beobachteten Besuchers offenzulassen.
+L07.G03	revise	screen_action	„Decke den Text ab“ setzt einen sichtbaren Text voraus. Während der Aufnahme zu Öffnungszeit und Wartezeit zeigt der Player kein Transkript.
+L08.U01.recall	aligned	meaning_and_action	Persönliches Anliegen Familienzeit und verhandelbare Präsenztage werden als Wert und Bedingung klar unterschieden.
+L08.U01.transfer	aligned	meaning_and_action	„Beide Stellen sind möglich“ erhält die freie Wahl. Die Bedingung für einen Wechsel muss zum eigenen Kriterium passen.
+L08.U02.recall	aligned	meaning_and_action	Lebenslauf ist verpflichtend, Zertifikate sind optional und der Gesprächstermin ist offen. Die Formulierung verlangt keine Belege als Anhänge.
+L08.U02.transfer	aligned	meaning_and_action	Die Möglichkeit einer ersten Bewerbung ohne Zertifikat sowie Frist und späterer Terminbescheid sind richtig voneinander abgegrenzt.
+L08.U03.recall	revise	de_usage	„Weshalb ist welcher Weg gesperrt?“ ist eine unnatürliche doppelte Frage. „Welcher Weg ist gesperrt, und warum?“ erhält denselben Auftrag.
+L08.U03.transfer	revise	meaning	„jemanden“ tilgt, dass dies eine informelle Nachricht an einen Freund ist. Genau diese Beziehung motiviert die verlangte Kurzform -대.
+L08.U04.recall	revise	screen_action	Hören und Fragen zu Rollen und Frist sind möglich. „Decke den Text ab“ ist vor der Antwort unnötig und mangels sichtbarem Transkript nicht ausführbar.
+L08.U04.transfer	aligned	meaning_and_action	Drei Fragen bis Donnerstag und fünf bis Freitagvormittag sind klar getrennt. Die Friständerung bedarf Hyeonus Zustimmung.
+L08.U05.recall	aligned	meaning_and_action	App-Start, hängender Speichervorgang und unbekannter Zustand des Textes bleiben klar unterscheidbar. Datenverlust wird nicht als Tatsache behauptet.
+L08.U05.transfer	revise	meaning	„den Text überprüfen“ klingt nach Korrekturlesen. Maria will vom Kundendienst wissen, ob ihr Text gespeichert wurde und wie sie wieder speichern kann.
+L08.U06.recall	aligned	meaning_and_action	Schnellere Protokollentwürfe und weiterhin nötiger Namensabgleich mit der Aufnahme beantworten beide Fragen.
+L08.U06.transfer	aligned	meaning_and_action	Zeitvergleich 60/20 Minuten, Zustimmung der Beteiligten und manuelle Namenskontrolle werden auf Arins Erfahrung begrenzt.
+L08.U07.recall	revise	screen_action	Die Übung unterscheidet bisherigen Einsatz und neuen Vorsatz. Die deutsche Aufforderung zum Abdecken findet vor dem Hören kein sichtbares Transkript vor.
+L08.U07.transfer	revise	meaning	„deine anschließende Übung“ verengt „계속한 노력“ auf eine Übung. Erlaubt sind andere fortgesetzte Bemühungen für das Ehrenamt.
+L08.G01	revise	screen_action	Vor den Nachrichten ist das Transkript bereits verborgen. Abdecken ist als Benutzerhandlung nicht verfügbar. Sechs Uhr und acht Uhr sind korrekt erklärt.
+L08.G02	revise	meaning	„Frist für einen Raumwechsel“ macht Donnerstagmittag zur Umzugsfrist. Gemeint ist die Bedingung für Änderungen am Plan: Ändert sich bis dahin die Raumaufteilung, werden Karte und Rundgang angepasst.
+L08.G03	revise	criteria_access	Der formelle E-Mail-Auftrag zur Reparatur ist verständlich. Die Bewertungscheckliste mit Kaufwoche, Beginn gestern und unverändertem Fehler nach Kabeltausch erscheint nur auf Koreanisch.
+L09.U01.recall	aligned	meaning_and_action	Die Grenze zwischen 20 befragten Veranstaltungsteilnehmenden und Marias Mentoring-Erfahrung wird als Reichweite der Belege erfragt.
+L09.U01.transfer	aligned	meaning_and_action	Die eigene Berufswahl soll auf Umfrage und Einzelfall unterschiedlich gestützt werden. Ein erfundenes Erfahrungsbeispiel bleibt möglich.
+L09.U02.recall	revise	meaning	„Einführungswoche“ kann die erste Arbeitswoche meinen. Im Gespräch gilt der andere Bürotag nur in der Woche, in der das Gerät erstmals benutzt wird.
+L09.U02.transfer	aligned	meaning_and_action	Hyeonu soll das gemeinsame Ziel unterstützen und einen Klärungspunkt vorschlagen. Ein anderer Wochentag bleibt möglich.
+L09.U03.recall	aligned	meaning_and_action	Der Unterschied zwischen fertigem Text und selbst gegebenem Gegenbeispiel ist klar. Es muss kein Gegenbeispiel erfunden werden.
+L09.U03.transfer	aligned	meaning_and_action	Nutzen und Risiko der KI sowie die Entscheidung des Lernenden in einem konkreten Arbeitsschritt bleiben auf Marias Einzelfall begrenzt.
+L09.U04.recall	revise	meaning	„wurde nicht beziffert“ legt nahe, dass nach dem Wechsel tatsächlich eine Gebühr existiert. Das Gespräch sagt nichts über mögliche Kosten einer vorzeitigen Kündigung nach dem Wechsel.
+L09.U04.transfer	aligned	meaning_and_action	Der mögliche Umzug in drei Monaten begründet eine Rückfrage. Aufschub bleibt von sofortiger Kündigung und Annahme der Rabattkonditionen getrennt.
+L09.U05.recall	aligned	meaning_and_action	Weniger Müdigkeit, Wegfall der Überstunden und selektive Erfahrungsberichte werden als unterschiedliche Belegarten behandelt. Die Berichte werden nicht als erfunden dargestellt.
+L09.U05.transfer	revise	modality	„Deine Rückfrage“ schreibt eine Frage vor. KO erlaubt auch, im Redaktionstext zu benennen und zu begründen, was noch geprüft werden sollte.
+L09.U06.recall	revise	de_usage	„Die offenen Benachrichtigungen“ ist im Deutschen unüblich und meint nicht die eingeschalteten Benachrichtigungen. Eine angeordnete Nachtschicht wird zutreffend ausgeschlossen.
+L09.U06.transfer	aligned	meaning_and_action	Eine mögliche Änderung im Team soll Hyeonus Sorge wegen der späten Übergabe berücksichtigen. Der Vorschlag bleibt offen für seine Sicht.
+L09.U07.recall	revise	screen_action	„Auch andere Lesarten passen“ lässt eine eigene Textdeutung erwarten. Das Auswahlformat zur Lichtverschiebung erlaubt nur die hinterlegte Antwort.
+L09.U07.transfer	revise	hint_scope	„Zitiere eine Zeile“ ist enger als „가사 한 구절“. Auch ein kurzer Ausdruck wie „내 발밑에“ im Muster muss als Zitat möglich bleiben.
+L09.U08.recall	aligned	meaning_and_action	Hängung auf Griffhöhe und Arins spontane Bewegung bleiben zwei Informationsquellen. Die erlebte Wirkung wird nicht zur Künstlerabsicht erklärt.
+L09.U08.transfer	aligned	meaning_and_action	Die Rezension darf sich auf Hängung oder Hinweisschild stützen. „keinen eigenen Besuch erfinden“ bewahrt die Rolle als künftiger Besucher.
+L09.U09.recall	aligned	meaning_and_action	Freie Zeit wird aus zwei Perspektiven betrachtet. Die Menge an Freizeit wird den beiden Personen richtigerweise nicht zugeschrieben.
+L09.U09.transfer	aligned	meaning_and_action	Die eigene Glücksbedingung, ein gegebenenfalls erfundenes Erlebnis und ein Gegenfall bleiben frei wählbar.
+L09.U10.recall	aligned	meaning_and_action	Zwölf Monate im Preisvergleich und Hyeonus vier Nutzungsmonate bleiben unterscheidbar. Das Versprechen gilt nicht pauschal für alle.
+L09.U10.transfer	aligned	meaning_and_action	Die Quellen des Preisversprechens und der tatsächlichen Nutzung sind ausdrücklich auseinanderzuhalten. Die Entscheidung wird an die eigenen Gewohnheiten geknüpft.
+L09.G01	revise	screen_action	„geh auf Sophies Fragen ein“ ist im Selbstcheck nicht ausführbar. Der Rollentext beschreibt Bedingungen, enthält aber weder Sophies Fragen noch eine Tonspur.
+L09.G02	revise	criteria_access	Die etwa 300 Zeichen einschließlich der Stellungnahme entsprechen dem Levelkanon. Die Selbstprüfung verlangt zusätzlich nur auf Koreanisch eine Begründung der eigenen Meinung und die Begrenzung auf die beiden Fälle.
+L09.G03	revise	meaning	„Gäste ohne Vorwissen“ setzt fehlendes Vorwissen mit nicht angesehenem Video gleich. Christian konnte das Video zeitlich nicht ansehen, sein Vorwissen ist unbekannt.
+L10.U01.recall	aligned	meaning_and_action	Die neue Dienstagsgewohnheit und die alte Gewohnheit bei Regen werden als Veränderung und Ausnahme erfragt.
+L10.U01.transfer	aligned	meaning_and_action	Das Porträt soll den Anstoß durch die Freundin oder den Freund und die Ausnahme bei Regen auf Sophies Einzelfall beschränken.
+L10.U02.recall	aligned	meaning_and_action	„200 durch 800“ und „250 durch 1.000“ sind die richtigen Bezugsgrößen. Für den Auszug junger Menschen sind keine Altersdaten gegeben.
+L10.U02.transfer	aligned	meaning_and_action	Anzahlen und Anteile, Geburtenzahl und Geburtenrate sowie mögliche Erklärung und bedingte Prognose bleiben klar voneinander getrennt.
+L10.U03.recall	aligned	meaning_and_action	Die Frage nach der Verkehrsanbindung bleibt auf die zwei Wohnorte und die künftigen Arbeitszeiten begrenzt.
+L10.U03.transfer	aligned	meaning_and_action	Beide Wohnungen dürfen je nach Arbeitszeiten empfohlen werden. Neben der Empfehlung ist eine Bedingung für die Gegenwahl verlangt.
+L10.U04.recall	aligned	meaning_and_action	Die Spur der früheren Nutzung und die hohe Eingangsschwelle liefern für die zwei Teile der Frage jeweils einen räumlichen Beleg.
+L10.U04.transfer	aligned	meaning_and_action	Der Beitrag für die Kulturseite soll an einer konkret benannten Stelle den Zugang verbessern und den Wert des Erhaltenen würdigen.
+L10.U05.recall	aligned	meaning_and_action	Die Umgestaltung der Feier, das beibehaltene Vorstellen des Kindes und das Mitessen der vorbereitenden Personen werden unterschieden.
+L10.U05.transfer	revise	screen_action	„Sprich … ein“ fordert eine Aufnahme. Der koreanische Auftrag stellt das Aufnehmen nur vor, und der Selbstcheck bietet keine Aufnahmefunktion.
+L10.U06.recall	aligned	meaning_and_action	Eigene Kündigung, erster Monat und Christians zu enge Frage werden dem Interview zugeordnet. Reue über die Entscheidung wird Sophie nicht unterstellt.
+L10.U06.transfer	revise	screen_action	„Hinterlasse eine Sprachnachricht“ ist im Selbstcheck nicht möglich. Man kann den Beitrag laut sprechen, aber weder aufnehmen noch hinterlegen.
+L10.U07.recall	revise	screen_action	„Andere Deutungen sind möglich“ passt zum Essay über Tasse und Brot, aber die Auswahlseite nimmt ausschließlich eine vorgegebene Deutung an.
+L10.U07.transfer	aligned	meaning_and_action	Derselbe Gegenstand am Anfang und Ende soll durch Handlungen anders wirken. Die Benennung eines Gefühls bleibt optional.
+L10.U08.recall	aligned	meaning_and_action	Missverstandene Teilnahmevoraussetzung und Unklarheit über das Foto bleiben zwei verschiedene Probleme. Das Alter wird nicht als Erklärung gesetzt.
+L10.U08.transfer	revise	de_usage	„sprich eine neue Ankündigung“ ist unüblich. „Formuliere eine neue Ansage“ erhält die mündliche Aufgabe und die Freiwilligkeit des Fotos.
+L10.U09.recall	aligned	meaning_and_action	Die Unterscheidung zwischen Ablesen und Einstellen des Datums passt zum Prototyp. Ein Einzelfeedback begründet keine Häufigkeit.
+L10.U09.transfer	aligned	meaning_and_action	Der Verbesserungsvorschlag soll den Vorteil der Datumsanzeige bewahren und ein beobachtbares Verhalten beim Benutzen nennen.
+L10.U10.recall	aligned	meaning_and_action	Temperaturabfall und Endtemperatur werden unterschieden. Ohne weitere Beobachtungen lassen sich die Anteile der Verlustwege nicht bestimmen.
+L10.U10.transfer	aligned	meaning_and_action	Beide Becher starten bei 60 Grad. Messvergleich nach 15 Minuten und mögliche Erklärung werden als Beobachtung und Vermutung getrennt.
+L10.G01	revise	criteria_access	600 Zeichen, Nennerwechsel und zugleich neue Uhrzeit und neuer Wochentag sind verständlich. Die bewerteten drei Quoten 75/60/75 stehen nur in der koreanischen Checkliste.
+L10.G02	revise	criteria_access	„Marken“ ist als Nummernmarken aus dem Hörtext auflösbar. Die eingeblendete Prüfliste zur Nutzung in Wäscherei und Werkzeugverleih ist ausschließlich koreanisch.
+L10.G03	revise	criteria_access	Motivwahl und Schlussbild bleiben frei. Die Bewertungsbedingungen zu Perspektivtreue und Trennung von Erdachtem und Beobachtetem liegen nur auf Koreanisch vor.
+L11.U01.recall	aligned	meaning_and_action	Die zwei Fehlschlüsse vom Persönlichkeitstyp zur Fähigkeit und von Freude zur Leistung werden unterschieden. Das fehlende Publikumsfeedback bleibt offen.
+L11.U01.transfer	aligned	meaning_and_action	Wunsch, Selbstauskunft und belegte Leistung sollen im Vorschlag zur Rollenvergabe unterscheidbar bleiben. Ein praktisch einsetzbares Kriterium ist verlangt.
+L11.U02.recall	aligned	meaning_and_action	Der freie Nachmittag liefert den Gegenbeleg zum Zeitmangel. Der kurzfristige Anreiz für Arins Aufschieben wird ausdrücklich als Deutung behandelt.
+L11.U02.transfer	aligned	meaning_and_action	Eine Woche, geänderter Anreiz und messbares Kriterium sind klar genannt. Mangelnder Wille wird Arin nicht zugeschrieben.
+L11.U03.recall	aligned	meaning_and_action	Die Uhrzeit der Prüfung wird sauber von der Zusage einer Wiederherstellung getrennt. Der Zeitpunkt einer neuen Meldung bleibt vorschlagbar.
+L11.U03.transfer	aligned	meaning_and_action	Kundenmitteilung und anschließender Begründungssatz für die Geschäftsleitung haben klare Adressaten. Versprochen werden darf ein kontrollierbarer nächster Schritt.
+L11.U04.recall	aligned	meaning_and_action	Kürzere durchschnittliche Wartezeit und fehlende Auskunft oder Korrektur im Einzelfall sind verständlich getrennt. Abschaffung wird Hyeonu nicht zugeschrieben.
+L11.U04.transfer	revise	meaning	„Anhörung“ gibt der 설명회 einen formelleren institutionellen Status. Hier spricht jemand bei einer Informationsveranstaltung über Voraussetzungen für automatische Zuteilung.
+L11.U05.recall	aligned	meaning_and_action	Das Foto einer Schlange und Sophies Bericht sind unterschiedliche Belege. Nichtnutzende und verschiedene örtliche Bedingungen werden berücksichtigt.
+L11.U05.transfer	aligned	meaning_and_action	Anpassung ans Gelände, erwarteter Einwand und Befragung auch der Nichterschienenen bleiben Bestandteile eines Vorschlags ohne erfundenes Zitat.
+L11.U06.recall	aligned	meaning_and_action	„angelassenes Licht“ wird nicht als Gleichgültigkeit gewertet. Bekannte Einbaukosten und fehlende Verbrauchswerte für die Ersparnis sind klar getrennt.
+L11.U06.transfer	revise	modality	„Berücksichtige … Änderungen in der Nutzung“ macht das zusätzliche Argument zur Pflicht. KO empfiehlt es als Möglichkeit, die Begründung zu stärken.
+L11.U07.recall	aligned	meaning_and_action	Eröffnungstermin und spätere Rückkehr der Kundschaft sind verschiedene Anfänge. Beide Quellen können gleichzeitig zutreffen.
+L11.U07.transfer	aligned	meaning_and_action	Bericht zur Eröffnung und spätere Erinnerung bleiben für den Archivtext als Quellen unterscheidbar. Eine fehlende Perspektive ist verlangt.
+L11.U08.recall	aligned	meaning_and_action	Sophies „맛도 있겠지만“ lässt Geschmack als Einfluss zu. Die Grenze eines einzelnen Kimbap-Gruppenberichts wird richtig erfragt.
+L11.U08.transfer	aligned	meaning_and_action	Veränderte Zutaten und erhaltene Zubereitungsweise werden am Gruppenbeispiel erklärt. Eine globale Erfolgserklärung oder ein Traditionsverlust folgt daraus nicht.
+L11.U09.recall	aligned	meaning_and_action	Erlaubnis zur Verwendung der Skizze und offene Nennung für die Ausstellung sind getrennt. Der Ausschreibungsentwurf wird nicht als geltende Regel ausgegeben.
+L11.U09.transfer	aligned	meaning_and_action	Für die Beschriftung werden Kriterium, möglicher Einwand und Abstimmung verlangt. Der Vorschlag darf keine Entscheidung über Rechtsansprüche vorwegnehmen.
+L11.U10.recall	aligned	meaning_and_action	Empfehlungsdienst, Verweildauer pro Kapitel und die weiterhin mögliche Suche werden nicht vermischt. Eine pauschale Ablehnung wird nicht unterstellt.
+L11.U10.transfer	revise	meaning	Aus der erfragten „한계“ wird eine beliebige „offene Frage“. Gemeint ist eine Grenze des vorgeschlagenen Verfahrens, deren Bewertung beim Team liegt.
+L11.G01	revise	meaning	„These, Beleg und unausgesprochene Annahme der Leitung“ lässt auch die Hauptthese zur Leitung gehören. KO verlangt ausdrücklich die Hauptthese des Verfassers und davon getrennt Beleg/Prämisse der Leitung.
+L11.G02	revise	criteria_access	Der Text von etwa 800 Zeichen verlangt Einwand und Antwort. Die separat bewertete eigene These und die Trennung von unbekannter Fehlerhäufigkeit und Datenschutzsorge stehen nicht vollständig auf Deutsch.
+L11.G03	revise	screen_action	„Warte die Antwort ab“ verlangt ein reales Gegenüber. Das Einzel-Selbstcheck-Widget bietet weder Gegenrede noch Interaktionspartner und nennt kein Verfahren für Lernende allein.
+L12.U01.recall	revise	screen_action	„in eigenen Worten gegenüberstellen“ fordert eine freie Gegenüberstellung von Bitte und Sachinformation. Auf der Auswahlseite lässt sich keine eigene Formulierung eintragen.
+L12.U01.transfer	aligned	meaning_and_action	Die Definition einer indirekten Bitte trennt Gesagtes und erbetene Handlung. Eine klärende Rückfrage muss eine andere Absicht zulassen.
+L12.U02.recall	aligned	meaning_and_action	Die neue Anrede und der unveränderte Freigabeweg werden unterschieden. Das Feedback nennt die Grenzen des Rückschlusses auf das gesamte Verhältnis.
+L12.U02.transfer	aligned	meaning_and_action	Dank für die übernommene Präsentation, Mitsprache und Entscheidungsbefugnis sind richtig zugeordnet. Aus dem Dank wird keine Weisungsbefugnis abgeleitet.
+L12.U03.recall	aligned	meaning_and_action	Versandangabe, Behauptung des Verkäufers und offene Protokollprüfung bleiben getrennt. Annahme der Anfrage ist keine Erstattungszusage.
+L12.U03.transfer	aligned	meaning_and_action	Stellungnahme des Verkäufers und einmalige Anfrage Sophies sind miteinander vereinbar. Schuld und endgültige Entscheidung bleiben offen.
+L12.U04.recall	aligned	meaning_and_action	Der Unterschied zwischen aktueller Bevorzugung, geforderter Offenlegung und ungemessener Wirkung bleibt gewahrt. Keine Forderung wird zum Beschluss erklärt.
+L12.U04.transfer	aligned	meaning_and_action	Zur Offenlegung dürfen Grenzen und eine begründete Bedingung für Neubewertung vorgeschlagen werden. Im Feedback sind andere Schlüsse zugelassen.
+L12.U05.recall	revise	meaning	„widerspricht“ unterstellt einen logischen Widerspruch. Die Antworten nennen Zeit- und Verkehrsgründe und belegen die Persönlichkeitsbehauptung der Überschrift nicht.
+L12.U05.transfer	aligned	meaning_and_action	Neue Überschrift und Erklärung müssen den Kreis der Bibliotheksbesucher kenntlich machen. Zusätzliche Stimmen bleiben als Vorschlag offen.
+L12.U06.recall	revise	screen_action	„auch in eigenen Worten“ ist beim Auswählen eines vorgefertigten Satzes nicht möglich. Die Angaben 15 g und fehlende Messung der Wartezeit stimmen.
+L12.U06.transfer	aligned	meaning_and_action	Verlängerung des Versuchs, Vergleichsbedingungen und Kriterien für Ausweitung oder Abbruch bleiben Vorschläge an den Studierendenrat.
+L12.U07.recall	aligned	meaning_and_action	68 Stimmen aus 100 Antworten im Livestream decken nicht die Anwohnerschaft ab. Die unbekannte Verzerrung wird nicht mit einer Zahl korrigiert.
+L12.U07.transfer	revise	meaning	„welche … Menschen die zweite Befragung erreicht“ suggeriert erfolgreichen Einschluss. KO fragt, wessen Untererfassung der Vorschlag verringern könnte.
+L12.U08.recall	aligned	meaning_and_action	Bekanntmachung, Erinnerung und zwei Stundenpläne tragen verschiedene Aussagen. Ohne Anwesenheitslisten bleibt eine Zunahme der Teilnahme unbelegt.
+L12.U08.transfer	aligned	meaning_and_action	Das biografische Porträt verbindet Marias Initiative mit dem Beitrag der Teilnehmenden. „quellengebundenes Urteil“ entspricht dem geforderten Schluss.
+L12.U09.recall	revise	screen_action	Die Rückmeldung lässt „eine andere Deutung“ von Name, Hand und Wind zu, doch die Auswahl lässt keine eigene begründete Lesart zu.
+L12.U09.transfer	aligned	meaning_and_action	Die zwei Symbole sind Alternativen. Eine Gegenlesart ist anhand des Textes abzuwägen, ohne die Bedeutung festzuschreiben.
+L12.U10.recall	aligned	meaning_and_action	Sichtbarer Perspektivwechsel und fehlende Information zum Blatt bleiben erkennbar. Argument und Einwand dürfen derselben Szene entnommen werden.
+L12.U10.transfer	revise	meaning	„Schreib eine Filmkritik“ verliert das Publikum der Filmzeitschrift bzw. des Filmrundbriefs aus „영화 소식지에“. These, Gegenposition und Schluss passen.
+L12.U11.recall	revise	meaning	„Aufforderung“ verwischt „권하는 말“, hier das Angebot, Platz zu nehmen. Die Unterscheidung ist bei einer Übung zur Sprechhandlung von -게 wesentlich.
+L12.U11.transfer	revise	meaning	„Aufforderung“ und „Anredeformen“ verkürzen Einladung und moderne Sprechweise. Erhalten bleiben sollen auch Beziehungsdistanz und Funktion der Satzenden.
+L12.G01	revise	criteria_access	Definition und bedingtes Urteil passen zur Aufgabe. Die explizite Prüfgrenze gegen die Verallgemeinerung einer einzelnen Sitzung auf die Gesellschaft steht nur auf Koreanisch.
+L12.G02	revise	de_usage	„antworte bedingt“ klingt wie eine eingeschränkte Antwortfähigkeit. Gemeint ist eine an den Suchzweck geknüpfte Antwort, gestützt auf echte und falsche Treffer.
+L12.G03	revise	meaning	„Der Regen ist die Bedingung“ kehrt die Handlungsbedingung um. Erst wenn der Regen aufgehört hat („비가 그치면“), soll das Fenster geöffnet werden.

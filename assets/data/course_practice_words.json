@@ -1,0 +1,1719 @@
+{
+  "L01.U01": [
+    {
+      "ko": "이름",
+      "de": "Name",
+      "en": "name"
+    },
+    {
+      "ko": "학생",
+      "de": "Schüler/-in oder Student/-in",
+      "en": "student"
+    },
+    {
+      "ko": "의사",
+      "de": "Arzt oder Ärztin",
+      "en": "doctor"
+    }
+  ],
+  "L01.U02": [
+    {
+      "ko": "연필",
+      "de": "Bleistift",
+      "en": "pencil"
+    },
+    {
+      "ko": "볼펜",
+      "de": "Kugelschreiber",
+      "en": "ballpoint pen"
+    },
+    {
+      "ko": "공책",
+      "de": "Heft",
+      "en": "notebook"
+    }
+  ],
+  "L01.U03": [
+    {
+      "ko": "마시다",
+      "de": "trinken",
+      "en": "to drink"
+    },
+    {
+      "ko": "읽다",
+      "de": "lesen",
+      "en": "to read"
+    },
+    {
+      "ko": "영화",
+      "de": "Film",
+      "en": "movie"
+    }
+  ],
+  "L01.U04": [
+    {
+      "ko": "학교",
+      "de": "Schule",
+      "en": "school"
+    },
+    {
+      "ko": "도서관",
+      "de": "Bibliothek",
+      "en": "library"
+    },
+    {
+      "ko": "은행",
+      "de": "Bank",
+      "en": "bank"
+    }
+  ],
+  "L01.U05": [
+    {
+      "ko": "책상",
+      "de": "Schreibtisch",
+      "en": "desk"
+    },
+    {
+      "ko": "의자",
+      "de": "Stuhl",
+      "en": "chair"
+    },
+    {
+      "ko": "열쇠",
+      "de": "Schlüssel",
+      "en": "key"
+    }
+  ],
+  "L01.U06": [
+    {
+      "ko": "공책",
+      "de": "Heft",
+      "en": "notebook"
+    },
+    {
+      "ko": "안내판",
+      "de": "Hinweisschild",
+      "en": "information sign"
+    },
+    {
+      "ko": "서점",
+      "de": "Buchladen",
+      "en": "bookstore"
+    }
+  ],
+  "L01.U07": [
+    {
+      "ko": "하나",
+      "de": "eins (beim Zählen)",
+      "en": "one (when counting)"
+    },
+    {
+      "ko": "둘",
+      "de": "zwei (beim Zählen)",
+      "en": "two (when counting)"
+    },
+    {
+      "ko": "셋",
+      "de": "drei (beim Zählen)",
+      "en": "three (when counting)"
+    }
+  ],
+  "L01.U08": [
+    {
+      "ko": "맵다",
+      "de": "scharf schmecken",
+      "en": "to taste spicy"
+    },
+    {
+      "ko": "냉면",
+      "de": "kalte Nudeln",
+      "en": "cold noodles"
+    },
+    {
+      "ko": "떡볶이",
+      "de": "Tteokbokki (scharfe koreanische Reiskuchen)",
+      "en": "tteokbokki (spicy Korean rice cakes)"
+    }
+  ],
+  "L01.U09": [
+    {
+      "ko": "화요일",
+      "de": "Dienstag",
+      "en": "Tuesday"
+    },
+    {
+      "ko": "목요일",
+      "de": "Donnerstag",
+      "en": "Thursday"
+    },
+    {
+      "ko": "오전",
+      "de": "Vormittag",
+      "en": "morning (a.m.)"
+    }
+  ],
+  "L01.U10": [
+    {
+      "ko": "공부하다",
+      "de": "lernen",
+      "en": "to study"
+    },
+    {
+      "ko": "다시",
+      "de": "noch einmal",
+      "en": "again"
+    },
+    {
+      "ko": "천천히",
+      "de": "langsam",
+      "en": "slowly"
+    }
+  ],
+  "L02.U01": [
+    {
+      "ko": "주말",
+      "de": "Wochenende",
+      "en": "weekend"
+    },
+    {
+      "ko": "친구",
+      "de": "Freund oder Freundin",
+      "en": "friend"
+    },
+    {
+      "ko": "자전거",
+      "de": "Fahrrad",
+      "en": "bicycle"
+    }
+  ],
+  "L02.U02": [
+    {
+      "ko": "등산",
+      "de": "Wandern",
+      "en": "hiking"
+    },
+    {
+      "ko": "수영",
+      "de": "Schwimmen",
+      "en": "swimming"
+    },
+    {
+      "ko": "취미",
+      "de": "Hobby",
+      "en": "hobby"
+    }
+  ],
+  "L02.U03": [
+    {
+      "ko": "할아버지",
+      "de": "Großvater",
+      "en": "grandfather"
+    },
+    {
+      "ko": "할머니",
+      "de": "Großmutter",
+      "en": "grandmother"
+    },
+    {
+      "ko": "여동생",
+      "de": "jüngere Schwester",
+      "en": "younger sister"
+    }
+  ],
+  "L02.U04": [
+    {
+      "ko": "토요일",
+      "de": "Samstag",
+      "en": "Saturday"
+    },
+    {
+      "ko": "오후",
+      "de": "Nachmittag",
+      "en": "afternoon (p.m.)"
+    },
+    {
+      "ko": "영화관",
+      "de": "Kino",
+      "en": "movie theater"
+    }
+  ],
+  "L02.U05": [
+    {
+      "ko": "맑다",
+      "de": "klar sein (Wetter)",
+      "en": "to be clear (weather)"
+    },
+    {
+      "ko": "따뜻하다",
+      "de": "warm sein",
+      "en": "to be warm"
+    },
+    {
+      "ko": "바람",
+      "de": "Wind",
+      "en": "wind"
+    }
+  ],
+  "L02.U06": [
+    {
+      "ko": "바지",
+      "de": "Hose",
+      "en": "pants"
+    },
+    {
+      "ko": "모자",
+      "de": "Hut, Mütze",
+      "en": "hat"
+    },
+    {
+      "ko": "흰색",
+      "de": "weiß",
+      "en": "white"
+    }
+  ],
+  "L02.U07": [
+    {
+      "ko": "감기",
+      "de": "Erkältung",
+      "en": "cold (illness)"
+    },
+    {
+      "ko": "쉬다",
+      "de": "sich ausruhen",
+      "en": "to rest"
+    },
+    {
+      "ko": "학교",
+      "de": "Schule",
+      "en": "school"
+    }
+  ],
+  "L02.U08": [
+    {
+      "ko": "이름",
+      "de": "Name",
+      "en": "name"
+    },
+    {
+      "ko": "수업",
+      "de": "Unterricht",
+      "en": "class"
+    },
+    {
+      "ko": "질문",
+      "de": "Frage",
+      "en": "question"
+    }
+  ],
+  "L03.U01": [
+    {
+      "ko": "선물",
+      "de": "Geschenk",
+      "en": "gift"
+    },
+    {
+      "ko": "생일",
+      "de": "Geburtstag",
+      "en": "birthday"
+    },
+    {
+      "ko": "케이크",
+      "de": "Torte",
+      "en": "cake"
+    }
+  ],
+  "L03.U02": [
+    {
+      "ko": "소식",
+      "de": "Neuigkeiten",
+      "en": "news"
+    },
+    {
+      "ko": "이사",
+      "de": "Umzug",
+      "en": "move to a new home"
+    },
+    {
+      "ko": "선생님",
+      "de": "Lehrer oder Lehrerin",
+      "en": "teacher"
+    }
+  ],
+  "L03.U03": [
+    {
+      "ko": "지도",
+      "de": "Karte",
+      "en": "map"
+    },
+    {
+      "ko": "타다",
+      "de": "einsteigen",
+      "en": "to get on"
+    },
+    {
+      "ko": "내리다",
+      "de": "aussteigen",
+      "en": "to get off"
+    }
+  ],
+  "L03.U04": [
+    {
+      "ko": "반찬",
+      "de": "Beilage",
+      "en": "side dish"
+    },
+    {
+      "ko": "비빔밥",
+      "de": "Bibimbap (Reis mit gemischten Zutaten)",
+      "en": "bibimbap (rice mixed with assorted toppings)"
+    },
+    {
+      "ko": "맵다",
+      "de": "scharf schmecken",
+      "en": "to taste spicy"
+    }
+  ],
+  "L03.U05": [
+    {
+      "ko": "일어나다",
+      "de": "aufstehen",
+      "en": "to get up"
+    },
+    {
+      "ko": "세수",
+      "de": "sich das Gesicht waschen",
+      "en": "washing your face"
+    },
+    {
+      "ko": "설거지",
+      "de": "Abwasch",
+      "en": "doing the dishes"
+    }
+  ],
+  "L03.U06": [
+    {
+      "ko": "기침",
+      "de": "Husten",
+      "en": "cough"
+    },
+    {
+      "ko": "감기",
+      "de": "Erkältung",
+      "en": "cold (illness)"
+    },
+    {
+      "ko": "모자",
+      "de": "Hut, Mütze",
+      "en": "hat"
+    }
+  ],
+  "L03.U07": [
+    {
+      "ko": "예약하다",
+      "de": "reservieren",
+      "en": "to make a reservation"
+    },
+    {
+      "ko": "창문",
+      "de": "Fenster",
+      "en": "window"
+    },
+    {
+      "ko": "자리",
+      "de": "Sitzplatz",
+      "en": "seat"
+    }
+  ],
+  "L04.U01": [
+    {
+      "ko": "제주도",
+      "de": "Insel Jeju",
+      "en": "Jeju Island"
+    },
+    {
+      "ko": "방학",
+      "de": "Schul- oder Semesterferien",
+      "en": "school break"
+    },
+    {
+      "ko": "작년",
+      "de": "letztes Jahr",
+      "en": "last year"
+    }
+  ],
+  "L04.U02": [
+    {
+      "ko": "집들이",
+      "de": "Einweihungsfeier",
+      "en": "housewarming party"
+    },
+    {
+      "ko": "과일",
+      "de": "Obst",
+      "en": "fruit"
+    },
+    {
+      "ko": "음료수",
+      "de": "Getränk",
+      "en": "drink"
+    }
+  ],
+  "L04.U03": [
+    {
+      "ko": "고양이",
+      "de": "Katze",
+      "en": "cat"
+    },
+    {
+      "ko": "조용하다",
+      "de": "ruhig sein",
+      "en": "to be quiet"
+    },
+    {
+      "ko": "손님방",
+      "de": "Gästezimmer",
+      "en": "guest room"
+    }
+  ],
+  "L04.U04": [
+    {
+      "ko": "그릇",
+      "de": "Geschirr",
+      "en": "dishes"
+    },
+    {
+      "ko": "통화",
+      "de": "Telefonat",
+      "en": "phone call"
+    },
+    {
+      "ko": "쓰레기",
+      "de": "Müll",
+      "en": "trash"
+    }
+  ],
+  "L04.U05": [
+    {
+      "ko": "이사",
+      "de": "Umzug",
+      "en": "moving to a new home"
+    },
+    {
+      "ko": "동네",
+      "de": "Wohnviertel",
+      "en": "neighborhood"
+    },
+    {
+      "ko": "버스",
+      "de": "Bus",
+      "en": "bus"
+    }
+  ],
+  "L04.U06": [
+    {
+      "ko": "지갑",
+      "de": "Geldbeutel",
+      "en": "wallet"
+    },
+    {
+      "ko": "잃어버리다",
+      "de": "verlieren",
+      "en": "to lose"
+    },
+    {
+      "ko": "분실물",
+      "de": "Fundsache",
+      "en": "lost item"
+    }
+  ],
+  "L04.U07": [
+    {
+      "ko": "듣다",
+      "de": "hören",
+      "en": "to listen"
+    },
+    {
+      "ko": "읽다",
+      "de": "lesen",
+      "en": "to read"
+    },
+    {
+      "ko": "매일",
+      "de": "jeden Tag",
+      "en": "every day"
+    }
+  ],
+  "L05.U01": [
+    {
+      "ko": "대학원",
+      "de": "Graduiertenschule",
+      "en": "graduate school"
+    },
+    {
+      "ko": "유학",
+      "de": "Auslandsstudium",
+      "en": "studying abroad"
+    },
+    {
+      "ko": "서점",
+      "de": "Buchladen",
+      "en": "bookstore"
+    }
+  ],
+  "L05.U02": [
+    {
+      "ko": "산책",
+      "de": "Spaziergang",
+      "en": "walk"
+    },
+    {
+      "ko": "퇴근하다",
+      "de": "Feierabend machen",
+      "en": "to get off work"
+    },
+    {
+      "ko": "스트레스",
+      "de": "Stress",
+      "en": "stress"
+    }
+  ],
+  "L05.U03": [
+    {
+      "ko": "도서관",
+      "de": "Bibliothek",
+      "en": "library"
+    },
+    {
+      "ko": "내일",
+      "de": "morgen",
+      "en": "tomorrow"
+    },
+    {
+      "ko": "장소",
+      "de": "Treffpunkt",
+      "en": "meeting place"
+    }
+  ],
+  "L05.U04": [
+    {
+      "ko": "빨래",
+      "de": "Wäsche",
+      "en": "laundry"
+    },
+    {
+      "ko": "세탁기",
+      "de": "Waschmaschine",
+      "en": "washing machine"
+    },
+    {
+      "ko": "룸메이트",
+      "de": "Mitbewohner oder Mitbewohnerin",
+      "en": "roommate"
+    }
+  ],
+  "L05.U05": [
+    {
+      "ko": "입구",
+      "de": "Eingang",
+      "en": "entrance"
+    },
+    {
+      "ko": "관광객",
+      "de": "Tourist",
+      "en": "tourist"
+    },
+    {
+      "ko": "기다리다",
+      "de": "warten",
+      "en": "to wait"
+    }
+  ],
+  "L05.U06": [
+    {
+      "ko": "교환",
+      "de": "Umtausch",
+      "en": "exchange"
+    },
+    {
+      "ko": "환불",
+      "de": "Rückerstattung",
+      "en": "refund"
+    },
+    {
+      "ko": "상자",
+      "de": "Karton, Kiste",
+      "en": "box"
+    }
+  ],
+  "L05.U07": [
+    {
+      "ko": "신청서",
+      "de": "Anmeldeformular",
+      "en": "application form"
+    },
+    {
+      "ko": "소감",
+      "de": "persönlicher Eindruck",
+      "en": "personal impression"
+    },
+    {
+      "ko": "목표",
+      "de": "Ziel",
+      "en": "goal"
+    }
+  ],
+  "L06.U01": [
+    {
+      "ko": "자신",
+      "de": "Selbstvertrauen",
+      "en": "confidence"
+    },
+    {
+      "ko": "경험",
+      "de": "Erfahrung",
+      "en": "experience"
+    },
+    {
+      "ko": "그림",
+      "de": "Zeichnung",
+      "en": "drawing"
+    }
+  ],
+  "L06.U02": [
+    {
+      "ko": "볶다",
+      "de": "unter Rühren anbraten",
+      "en": "to stir-fry"
+    },
+    {
+      "ko": "간장",
+      "de": "Sojasoße",
+      "en": "soy sauce"
+    },
+    {
+      "ko": "기름",
+      "de": "Öl",
+      "en": "oil"
+    }
+  ],
+  "L06.U03": [
+    {
+      "ko": "어르신",
+      "de": "ältere Person (respektvoll)",
+      "en": "older person (respectful)"
+    },
+    {
+      "ko": "식사",
+      "de": "Mahlzeit",
+      "en": "meal"
+    },
+    {
+      "ko": "자리",
+      "de": "Sitzplatz",
+      "en": "seat"
+    }
+  ],
+  "L06.U04": [
+    {
+      "ko": "공연장",
+      "de": "Veranstaltungsort für Aufführungen",
+      "en": "performance venue"
+    },
+    {
+      "ko": "예매하다",
+      "de": "Karten im Voraus buchen",
+      "en": "to book tickets in advance"
+    },
+    {
+      "ko": "직원",
+      "de": "Mitarbeiter oder Mitarbeiterin",
+      "en": "staff member"
+    }
+  ],
+  "L06.U05": [
+    {
+      "ko": "다치다",
+      "de": "sich verletzen",
+      "en": "to get hurt"
+    },
+    {
+      "ko": "발목",
+      "de": "Knöchel",
+      "en": "ankle"
+    },
+    {
+      "ko": "손목",
+      "de": "Handgelenk",
+      "en": "wrist"
+    }
+  ],
+  "L06.U06": [
+    {
+      "ko": "생활비",
+      "de": "Lebenshaltungskosten",
+      "en": "living expenses"
+    },
+    {
+      "ko": "식비",
+      "de": "Essenskosten",
+      "en": "food expenses"
+    },
+    {
+      "ko": "냉장고",
+      "de": "Kühlschrank",
+      "en": "refrigerator"
+    }
+  ],
+  "L06.U07": [
+    {
+      "ko": "도움",
+      "de": "Hilfe",
+      "en": "help"
+    },
+    {
+      "ko": "고민",
+      "de": "Sorge",
+      "en": "concern"
+    },
+    {
+      "ko": "문장",
+      "de": "Satz",
+      "en": "sentence"
+    }
+  ],
+  "L07.U01": [
+    {
+      "ko": "행동",
+      "de": "Verhalten",
+      "en": "behavior"
+    },
+    {
+      "ko": "해석",
+      "de": "Deutung",
+      "en": "interpretation"
+    },
+    {
+      "ko": "메모",
+      "de": "Notiz",
+      "en": "note"
+    }
+  ],
+  "L07.U02": [
+    {
+      "ko": "분위기",
+      "de": "Stimmung",
+      "en": "mood"
+    },
+    {
+      "ko": "사진",
+      "de": "Foto",
+      "en": "photo"
+    },
+    {
+      "ko": "물어보다",
+      "de": "nachfragen",
+      "en": "to ask"
+    }
+  ],
+  "L07.U03": [
+    {
+      "ko": "감정",
+      "de": "Gefühl",
+      "en": "emotion"
+    },
+    {
+      "ko": "자신감",
+      "de": "Selbstvertrauen",
+      "en": "self-confidence"
+    },
+    {
+      "ko": "목소리",
+      "de": "Stimme",
+      "en": "voice"
+    }
+  ],
+  "L07.U04": [
+    {
+      "ko": "사진",
+      "de": "Foto",
+      "en": "photo"
+    },
+    {
+      "ko": "대회",
+      "de": "Wettbewerb",
+      "en": "competition"
+    },
+    {
+      "ko": "가게",
+      "de": "Geschäft",
+      "en": "store"
+    }
+  ],
+  "L07.U05": [
+    {
+      "ko": "지각",
+      "de": "Zuspätkommen",
+      "en": "being late"
+    },
+    {
+      "ko": "행사",
+      "de": "Veranstaltung",
+      "en": "event"
+    },
+    {
+      "ko": "바닥",
+      "de": "Boden",
+      "en": "floor"
+    }
+  ],
+  "L07.U06": [
+    {
+      "ko": "습관",
+      "de": "Gewohnheit",
+      "en": "habit"
+    },
+    {
+      "ko": "늦잠",
+      "de": "Verschlafen",
+      "en": "oversleeping"
+    },
+    {
+      "ko": "휴대폰",
+      "de": "Handy",
+      "en": "cell phone"
+    }
+  ],
+  "L07.U07": [
+    {
+      "ko": "기다리다",
+      "de": "warten",
+      "en": "to wait"
+    },
+    {
+      "ko": "평일",
+      "de": "Wochentag",
+      "en": "weekday"
+    },
+    {
+      "ko": "메시지",
+      "de": "Nachricht",
+      "en": "message"
+    }
+  ],
+  "L08.U01": [
+    {
+      "ko": "직장",
+      "de": "Arbeitsplatz",
+      "en": "workplace"
+    },
+    {
+      "ko": "기회",
+      "de": "Gelegenheit",
+      "en": "opportunity"
+    },
+    {
+      "ko": "출근",
+      "de": "Weg zur Arbeit",
+      "en": "going to work"
+    }
+  ],
+  "L08.U02": [
+    {
+      "ko": "면접",
+      "de": "Vorstellungsgespräch",
+      "en": "job interview"
+    },
+    {
+      "ko": "서류",
+      "de": "Bewerbungsunterlagen",
+      "en": "application documents"
+    },
+    {
+      "ko": "자격증",
+      "de": "Qualifikationsnachweis",
+      "en": "professional certification"
+    }
+  ],
+  "L08.U03": [
+    {
+      "ko": "폐쇄",
+      "de": "Sperrung",
+      "en": "closure"
+    },
+    {
+      "ko": "도로",
+      "de": "Straße",
+      "en": "road"
+    },
+    {
+      "ko": "입구",
+      "de": "Eingang",
+      "en": "entrance"
+    }
+  ],
+  "L08.U04": [
+    {
+      "ko": "회의록",
+      "de": "Sitzungsprotokoll",
+      "en": "meeting minutes"
+    },
+    {
+      "ko": "일정",
+      "de": "Zeitplan",
+      "en": "schedule"
+    },
+    {
+      "ko": "질문",
+      "de": "Frage",
+      "en": "question"
+    }
+  ],
+  "L08.U05": [
+    {
+      "ko": "버튼",
+      "de": "Schaltfläche",
+      "en": "button"
+    },
+    {
+      "ko": "화면",
+      "de": "Bildschirm",
+      "en": "screen"
+    },
+    {
+      "ko": "설명서",
+      "de": "Bedienungsanleitung",
+      "en": "instruction manual"
+    }
+  ],
+  "L08.U06": [
+    {
+      "ko": "회의록",
+      "de": "Sitzungsprotokoll",
+      "en": "meeting minutes"
+    },
+    {
+      "ko": "동의",
+      "de": "Einwilligung",
+      "en": "consent"
+    },
+    {
+      "ko": "대조",
+      "de": "Abgleich",
+      "en": "cross-check"
+    }
+  ],
+  "L08.U07": [
+    {
+      "ko": "녹음",
+      "de": "Tonaufnahme",
+      "en": "audio recording"
+    },
+    {
+      "ko": "연습",
+      "de": "Übung",
+      "en": "practice"
+    },
+    {
+      "ko": "안내문",
+      "de": "Informationstext",
+      "en": "written notice"
+    }
+  ],
+  "L09.U01": [
+    {
+      "ko": "응답자",
+      "de": "befragte Person",
+      "en": "respondent"
+    },
+    {
+      "ko": "연봉",
+      "de": "Jahresgehalt",
+      "en": "annual salary"
+    },
+    {
+      "ko": "기회",
+      "de": "Gelegenheit",
+      "en": "opportunity"
+    }
+  ],
+  "L09.U02": [
+    {
+      "ko": "사무실",
+      "de": "Büro",
+      "en": "office"
+    },
+    {
+      "ko": "장비",
+      "de": "Ausrüstung",
+      "en": "equipment"
+    },
+    {
+      "ko": "출근",
+      "de": "Weg zur Arbeit",
+      "en": "going to work"
+    }
+  ],
+  "L09.U03": [
+    {
+      "ko": "조사",
+      "de": "Partikel (Grammatik)",
+      "en": "grammatical particle"
+    },
+    {
+      "ko": "비교하다",
+      "de": "vergleichen",
+      "en": "to compare"
+    },
+    {
+      "ko": "예문",
+      "de": "Beispielsatz",
+      "en": "example sentence"
+    }
+  ],
+  "L09.U04": [
+    {
+      "ko": "위약금",
+      "de": "Gebühr bei vorzeitiger Kündigung",
+      "en": "early termination fee"
+    },
+    {
+      "ko": "계약",
+      "de": "Vertrag",
+      "en": "contract"
+    },
+    {
+      "ko": "해지",
+      "de": "Kündigung",
+      "en": "contract cancellation"
+    }
+  ],
+  "L09.U05": [
+    {
+      "ko": "광고",
+      "de": "Werbung",
+      "en": "advertising"
+    },
+    {
+      "ko": "피로",
+      "de": "Erschöpfung",
+      "en": "fatigue"
+    },
+    {
+      "ko": "과장",
+      "de": "Übertreibung",
+      "en": "exaggeration"
+    }
+  ],
+  "L09.U06": [
+    {
+      "ko": "자정",
+      "de": "Mitternacht",
+      "en": "midnight"
+    },
+    {
+      "ko": "대기",
+      "de": "Bereitschaft",
+      "en": "being on standby"
+    },
+    {
+      "ko": "지시",
+      "de": "Anweisung",
+      "en": "instruction"
+    }
+  ],
+  "L09.U07": [
+    {
+      "ko": "가사",
+      "de": "Liedtext",
+      "en": "lyrics"
+    },
+    {
+      "ko": "소감",
+      "de": "persönlicher Eindruck",
+      "en": "personal impression"
+    },
+    {
+      "ko": "수상",
+      "de": "Erhalt einer Auszeichnung",
+      "en": "receiving an award"
+    }
+  ],
+  "L09.U08": [
+    {
+      "ko": "작품",
+      "de": "Kunstwerk",
+      "en": "work of art"
+    },
+    {
+      "ko": "재료",
+      "de": "Material",
+      "en": "material"
+    },
+    {
+      "ko": "관객",
+      "de": "Besucherin oder Besucher einer Ausstellung",
+      "en": "exhibition visitor"
+    }
+  ],
+  "L09.U09": [
+    {
+      "ko": "행복",
+      "de": "Glück",
+      "en": "happiness"
+    },
+    {
+      "ko": "의무",
+      "de": "Verpflichtung",
+      "en": "obligation"
+    },
+    {
+      "ko": "답장",
+      "de": "Antwort auf eine Nachricht",
+      "en": "reply to a message"
+    }
+  ],
+  "L09.U10": [
+    {
+      "ko": "가계부",
+      "de": "Haushaltsbuch",
+      "en": "household spending record"
+    },
+    {
+      "ko": "구독료",
+      "de": "Abonnementgebühr",
+      "en": "subscription fee"
+    },
+    {
+      "ko": "결제하다",
+      "de": "bezahlen",
+      "en": "to pay"
+    }
+  ],
+  "L10.U01": [
+    {
+      "ko": "유행",
+      "de": "Trend",
+      "en": "trend"
+    },
+    {
+      "ko": "동호회",
+      "de": "Interessengruppe",
+      "en": "hobby club"
+    },
+    {
+      "ko": "습관",
+      "de": "Gewohnheit",
+      "en": "habit"
+    }
+  ],
+  "L10.U02": [
+    {
+      "ko": "인구",
+      "de": "Bevölkerung",
+      "en": "population"
+    },
+    {
+      "ko": "가구",
+      "de": "Haushalt",
+      "en": "household"
+    },
+    {
+      "ko": "비율",
+      "de": "Anteil",
+      "en": "proportion"
+    }
+  ],
+  "L10.U03": [
+    {
+      "ko": "막차",
+      "de": "letzter Bus",
+      "en": "last bus"
+    },
+    {
+      "ko": "월세",
+      "de": "Monatsmiete",
+      "en": "monthly rent"
+    },
+    {
+      "ko": "교대",
+      "de": "Arbeitsschicht",
+      "en": "work shift"
+    }
+  ],
+  "L10.U04": [
+    {
+      "ko": "보존",
+      "de": "Erhaltung",
+      "en": "preservation"
+    },
+    {
+      "ko": "무대",
+      "de": "Bühne",
+      "en": "stage"
+    },
+    {
+      "ko": "출입",
+      "de": "Zutritt",
+      "en": "entry"
+    }
+  ],
+  "L10.U05": [
+    {
+      "ko": "의례",
+      "de": "Ritual",
+      "en": "ritual"
+    },
+    {
+      "ko": "국수",
+      "de": "Nudeln",
+      "en": "noodles"
+    },
+    {
+      "ko": "돌잔치",
+      "de": "Fest zum ersten Geburtstag",
+      "en": "first birthday party"
+    }
+  ],
+  "L10.U06": [
+    {
+      "ko": "퇴사",
+      "de": "Ausscheiden aus einer Firma",
+      "en": "leaving a job"
+    },
+    {
+      "ko": "후회",
+      "de": "Bedauern",
+      "en": "regret"
+    },
+    {
+      "ko": "업무",
+      "de": "Arbeitsaufgaben",
+      "en": "work duties"
+    }
+  ],
+  "L10.U07": [
+    {
+      "ko": "여운",
+      "de": "Nachklang",
+      "en": "lasting impression"
+    },
+    {
+      "ko": "현관",
+      "de": "Eingangsbereich",
+      "en": "entryway"
+    },
+    {
+      "ko": "햇빛",
+      "de": "Sonnenlicht",
+      "en": "sunlight"
+    }
+  ],
+  "L10.U08": [
+    {
+      "ko": "오해",
+      "de": "Missverständnis",
+      "en": "misunderstanding"
+    },
+    {
+      "ko": "줄임말",
+      "de": "Kurzform",
+      "en": "shortened expression"
+    },
+    {
+      "ko": "자격",
+      "de": "Teilnahmeberechtigung",
+      "en": "eligibility"
+    }
+  ],
+  "L10.U09": [
+    {
+      "ko": "절차",
+      "de": "Ablauf",
+      "en": "procedure"
+    },
+    {
+      "ko": "뚜껑",
+      "de": "Deckel",
+      "en": "lid"
+    },
+    {
+      "ko": "날짜",
+      "de": "Datum",
+      "en": "date"
+    }
+  ],
+  "L10.U10": [
+    {
+      "ko": "조건",
+      "de": "Bedingung",
+      "en": "condition"
+    },
+    {
+      "ko": "실험",
+      "de": "Experiment",
+      "en": "experiment"
+    },
+    {
+      "ko": "온도",
+      "de": "Temperatur",
+      "en": "temperature"
+    }
+  ],
+  "L11.U01": [
+    {
+      "ko": "유형",
+      "de": "Typ",
+      "en": "type"
+    },
+    {
+      "ko": "검증",
+      "de": "Überprüfung",
+      "en": "verification"
+    },
+    {
+      "ko": "전제",
+      "de": "Prämisse",
+      "en": "premise"
+    }
+  ],
+  "L11.U02": [
+    {
+      "ko": "평가",
+      "de": "Bewertung",
+      "en": "evaluation"
+    },
+    {
+      "ko": "정리",
+      "de": "Ordnen von Unterlagen",
+      "en": "organizing files"
+    },
+    {
+      "ko": "목록",
+      "de": "Liste",
+      "en": "list"
+    }
+  ],
+  "L11.U03": [
+    {
+      "ko": "시각",
+      "de": "Uhrzeit",
+      "en": "time of day"
+    },
+    {
+      "ko": "신뢰",
+      "de": "Vertrauen",
+      "en": "trust"
+    },
+    {
+      "ko": "약속",
+      "de": "Versprechen",
+      "en": "promise"
+    }
+  ],
+  "L11.U04": [
+    {
+      "ko": "자동화",
+      "de": "Automatisierung",
+      "en": "automation"
+    },
+    {
+      "ko": "당사자",
+      "de": "betroffene Person",
+      "en": "person directly affected"
+    },
+    {
+      "ko": "오류",
+      "de": "Fehler",
+      "en": "error"
+    }
+  ],
+  "L11.U05": [
+    {
+      "ko": "폭염",
+      "de": "Hitzewelle",
+      "en": "heat wave"
+    },
+    {
+      "ko": "경로",
+      "de": "Weg",
+      "en": "route"
+    },
+    {
+      "ko": "환승",
+      "de": "Umsteigen",
+      "en": "transit transfer"
+    }
+  ],
+  "L11.U06": [
+    {
+      "ko": "조명",
+      "de": "Beleuchtung",
+      "en": "lighting"
+    },
+    {
+      "ko": "감축",
+      "de": "Verringerung",
+      "en": "reduction"
+    },
+    {
+      "ko": "전력",
+      "de": "elektrische Energie",
+      "en": "electric power"
+    }
+  ],
+  "L11.U07": [
+    {
+      "ko": "증언",
+      "de": "Zeugenaussage",
+      "en": "testimony"
+    },
+    {
+      "ko": "매출",
+      "de": "Umsatz",
+      "en": "sales revenue"
+    },
+    {
+      "ko": "기록",
+      "de": "Aufzeichnung",
+      "en": "record"
+    }
+  ],
+  "L11.U08": [
+    {
+      "ko": "채소",
+      "de": "Gemüse",
+      "en": "vegetables"
+    },
+    {
+      "ko": "입맛",
+      "de": "Geschmacksvorliebe",
+      "en": "taste preference"
+    },
+    {
+      "ko": "확산",
+      "de": "Verbreitung",
+      "en": "spread"
+    }
+  ],
+  "L11.U09": [
+    {
+      "ko": "다시",
+      "de": "noch einmal",
+      "en": "again"
+    },
+    {
+      "ko": "표시",
+      "de": "Kennzeichnung",
+      "en": "labeling"
+    },
+    {
+      "ko": "표현",
+      "de": "künstlerischer Ausdruck",
+      "en": "artistic expression"
+    }
+  ],
+  "L11.U10": [
+    {
+      "ko": "수집",
+      "de": "Datenerhebung",
+      "en": "data collection"
+    },
+    {
+      "ko": "목록",
+      "de": "Liste",
+      "en": "list"
+    },
+    {
+      "ko": "거절",
+      "de": "Ablehnung",
+      "en": "refusal"
+    }
+  ],
+  "L12.U01": [
+    {
+      "ko": "요청",
+      "de": "Bitte",
+      "en": "request"
+    },
+    {
+      "ko": "변경",
+      "de": "Änderung",
+      "en": "change"
+    },
+    {
+      "ko": "사정",
+      "de": "Umstände",
+      "en": "circumstances"
+    }
+  ],
+  "L12.U02": [
+    {
+      "ko": "호칭",
+      "de": "Anredeform",
+      "en": "form of address"
+    },
+    {
+      "ko": "직함",
+      "de": "Funktionsbezeichnung",
+      "en": "job title"
+    },
+    {
+      "ko": "이견",
+      "de": "abweichende Meinung",
+      "en": "differing opinion"
+    }
+  ],
+  "L12.U03": [
+    {
+      "ko": "환불",
+      "de": "Rückerstattung",
+      "en": "refund"
+    },
+    {
+      "ko": "경위",
+      "de": "Hergang",
+      "en": "sequence of events"
+    },
+    {
+      "ko": "판매자",
+      "de": "Verkäufer oder Verkäuferin",
+      "en": "seller"
+    }
+  ],
+  "L12.U04": [
+    {
+      "ko": "독점",
+      "de": "Monopol",
+      "en": "monopoly"
+    },
+    {
+      "ko": "노출",
+      "de": "Sichtbarkeit in den Suchergebnissen",
+      "en": "visibility in search results"
+    },
+    {
+      "ko": "조작",
+      "de": "Manipulation",
+      "en": "manipulation"
+    }
+  ],
+  "L12.U05": [
+    {
+      "ko": "고립",
+      "de": "Isolation",
+      "en": "isolation"
+    },
+    {
+      "ko": "성향",
+      "de": "Neigung",
+      "en": "disposition"
+    },
+    {
+      "ko": "야간",
+      "de": "Nachtzeit",
+      "en": "nighttime"
+    }
+  ],
+  "L12.U06": [
+    {
+      "ko": "평균",
+      "de": "Durchschnitt",
+      "en": "average"
+    },
+    {
+      "ko": "접시",
+      "de": "Teller",
+      "en": "plate"
+    },
+    {
+      "ko": "연장하다",
+      "de": "verlängern",
+      "en": "to extend"
+    }
+  ],
+  "L12.U07": [
+    {
+      "ko": "표본",
+      "de": "Stichprobe",
+      "en": "sample"
+    },
+    {
+      "ko": "여론",
+      "de": "öffentliche Meinung",
+      "en": "public opinion"
+    },
+    {
+      "ko": "응답자",
+      "de": "befragte Person",
+      "en": "respondent"
+    }
+  ],
+  "L12.U08": [
+    {
+      "ko": "계기",
+      "de": "Anlass",
+      "en": "catalyst for change"
+    },
+    {
+      "ko": "시간표",
+      "de": "Stundenplan",
+      "en": "class schedule"
+    },
+    {
+      "ko": "입증",
+      "de": "Nachweis",
+      "en": "proof"
+    }
+  ],
+  "L12.U09": [
+    {
+      "ko": "칠판",
+      "de": "Tafel",
+      "en": "chalkboard"
+    },
+    {
+      "ko": "상실",
+      "de": "Verlust",
+      "en": "loss"
+    },
+    {
+      "ko": "손바닥",
+      "de": "Handfläche",
+      "en": "palm"
+    }
+  ],
+  "L12.U10": [
+    {
+      "ko": "카메라",
+      "de": "Kamera",
+      "en": "camera"
+    },
+    {
+      "ko": "화면",
+      "de": "Filmbild",
+      "en": "image on screen"
+    },
+    {
+      "ko": "관객",
+      "de": "Filmpublikum",
+      "en": "audience"
+    }
+  ],
+  "L12.U11": [
+    {
+      "ko": "사극",
+      "de": "historisches Drama",
+      "en": "historical drama"
+    },
+    {
+      "ko": "자네",
+      "de": "du (vertrauliche Anrede für eine jüngere oder unterstellte Person)",
+      "en": "you (a familiar form of address to someone younger or junior)"
+    },
+    {
+      "ko": "종이",
+      "de": "Papier",
+      "en": "paper"
+    }
+  ]
+}

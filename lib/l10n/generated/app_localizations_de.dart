@@ -10665,7 +10665,7 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get phaseTaskRecordingNotice =>
-      'Die Aufnahme bleibt nur für diese Aufgabe im Speicher und wird nicht hochgeladen.';
+      'Deine Aufnahme bleibt auf deinem Gerät. Zum Abspielen kann die App vorübergehend eine Datei anlegen.';
 
   @override
   String get phaseStepDone => 'Schritt abgeschlossen';
@@ -13302,4 +13302,138 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get hangulStartReplayLesson => 'Lektion wiederholen';
+
+  @override
+  String get courseStudyTitle => 'Lernpfad Koreanisch';
+
+  @override
+  String get courseStudyBrowse => 'Alle Stufen erkunden';
+
+  @override
+  String get courseStudyFreeNote =>
+      'Hier kannst du jede Einheit ausprobieren. Wir speichern, wo du im Lernpfad aufgehört hast.';
+
+  @override
+  String get courseStudyGames => 'Mit Gelerntem üben';
+
+  @override
+  String get courseStudyGamesEmpty =>
+      'Lies zuerst die Erklärung in deiner aktuellen Einheit. Danach kannst du hier damit üben.';
+
+  @override
+  String get courseStudyLegacy => 'Bisheriger Lernpfad';
+
+  @override
+  String get courseStudyStory => 'Wie Hangeul entstand';
+
+  @override
+  String get courseStudyAssemble => 'Deine erste Silbe';
+
+  @override
+  String get courseStudyRecall => 'Aus dem Gedächtnis';
+
+  @override
+  String get courseStudyTransfer => 'Selbst anwenden';
+
+  @override
+  String get courseStudyGate => 'Stufenrückblick';
+
+  @override
+  String get courseStudyGateDone => 'Stufenrückblick abgeschlossen';
+
+  @override
+  String get courseStudyCompare => 'Mit dem Beispiel vergleichen';
+
+  @override
+  String get courseStudySpoken => 'Ich habe laut geantwortet';
+
+  @override
+  String get courseStudySelfChecked => 'Ich habe meine Antwort verglichen';
+
+  @override
+  String get courseStudySelfNote =>
+      'Vergleiche deine Antwort mit dem Beispiel und den Hinweisen. Du schätzt selbst ein, was dir schon gelingt.';
+
+  @override
+  String get courseStudyModel => 'Beispielantwort';
+
+  @override
+  String get courseStudyAnswer => 'Deine Antwort';
+
+  @override
+  String get courseStudyReview => 'Erklärung noch einmal lesen';
+
+  @override
+  String get courseStudyReturn => 'Zurück zur Aufgabe';
+
+  @override
+  String get courseStudyReviewTitle => 'Noch einmal ansehen';
+
+  @override
+  String get courseStudyStartExercise => 'Zur ersten Aufgabe';
+
+  @override
+  String get courseStudyStartNext => 'Im Lernpfad weiterlernen';
+
+  @override
+  String get courseStudyFinished => 'Du hast alle Stufen bearbeitet.';
+
+  @override
+  String get courseStudyTranscript => 'Hörtext';
+
+  @override
+  String get courseStudyListenFirst => 'Hör dir zuerst die Aufnahme an.';
+
+  @override
+  String get courseStudySpeaker => 'Am Mikrofon';
+
+  @override
+  String get courseStudyLegacyPractice => 'Schon im bisherigen Lernpfad geübt';
+
+  @override
+  String get courseStudyAssembleHint =>
+      'Tippe die beiden Buchstaben in der richtigen Reihenfolge an.';
+
+  @override
+  String get courseStudyCheckpointRetry => 'Offene Aufgaben noch einmal üben';
+
+  @override
+  String courseStudyCount(int current, int total) {
+    return 'Aufgabe $current von $total';
+  }
+
+  @override
+  String get courseStudySource => 'Koreanischer Text';
+
+  @override
+  String get courseStudyExamples => 'Beispiele';
+
+  @override
+  String get courseStudySavedReview => 'Einheit bearbeitet';
+
+  @override
+  String get courseStudyRetrySound => 'Aufnahme erneut abspielen';
+
+  @override
+  String get courseStudyCompletedPractice => 'Übung beendet';
+
+  @override
+  String get courseStudyCheckpointsScope =>
+      'Offene Aufgaben vergleichst du selbst mit einem Beispiel. Dafür gibt es keine Bewertung.';
+
+  @override
+  String get courseStudyStopAudio => 'Wiedergabe stoppen';
+
+  @override
+  String get courseStudyBuildSentence => 'Sätze aus dieser Lektion bauen';
+
+  @override
+  String get courseReadFirst => 'Lies das Wort zuerst selbst laut.';
+
+  @override
+  String get courseReadModelFirst =>
+      'Hör zuerst zu. Sprich das Wort dann nach.';
+
+  @override
+  String get courseCheckReading => 'Aussprache vergleichen';
 }

@@ -167,6 +167,28 @@ SURFACES: tuple[ContentSurface, ...] = (
         "DE/EN pattern names and explanations",
     ),
     ContentSurface(
+        "course_levels.json", "13-stage curriculum manuscripts",
+        "build_course_practice_units / build_course_workbooks",
+        ("levels.units", "levels.gate.items"),
+        "Unit objectives, worked examples, practice sources and graduation criteria",
+    ),
+    ContentSurface(
+        "course_practice_units.json", "playable course lessons and graduation gates",
+        "CourseStudyCatalog / CourseStudyScreen",
+        ("levels.units.items", "levels.gate.items"),
+        "KO/DE/EN instructions, prompts, feedback, criteria and Korean audio turns",
+    ),
+    ContentSurface(
+        "course_practice_words.json", "course word decks",
+        "CourseUnitWords / unit games", ("*",),
+        "Korean headwords and their German and English meanings in the unit",
+    ),
+    ContentSurface(
+        "hangul_l00.json", "introductory Hangul course",
+        "CourseStudyCatalog / build_course_practice_units", ("units", "gate.sections.items"),
+        "Hangul creation story, teaching notes, reading cards, review tasks and exit gate",
+    ),
+    ContentSurface(
         "hangul_foundation.json",
         "Hangul-Start foundation track and Kurztest",
         "HangulFoundationCatalog",
@@ -552,6 +574,14 @@ def find_incomplete_language_triplets(
 
 
 def _records(value: Any, path: str) -> Iterable[dict[str, Any]]:
+    if "." in path:
+        key, rest = path.split(".", 1)
+        children = value.get(key, []) if isinstance(value, dict) else []
+        if isinstance(children, dict):
+            children = [children]
+        return (record for child in children for record in _records(child, rest))
+    if path == "*":
+        return (row for deck in value.values() for row in deck)
     if path == "rows":
         return value if isinstance(value, list) else ()
     if path == "root":

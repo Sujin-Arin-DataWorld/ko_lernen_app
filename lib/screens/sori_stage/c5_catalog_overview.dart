@@ -170,6 +170,7 @@ class C5CatalogOverview extends StatelessWidget {
       ),
     );
     final children = <Widget>[
+      if (games) ...[_primary(), const SizedBox(height: 8)],
       if (!games) ...[
         if (unitMeta case final meta?) ...[
           Text(meta, style: labelStyle.copyWith(color: CPalette.deepJade)),
@@ -181,7 +182,10 @@ class C5CatalogOverview extends StatelessWidget {
       if (bounded) Flexible(fit: FlexFit.loose, child: art) else art,
       const SizedBox(height: 4),
       if (games) ...[title, const SizedBox(height: 8)],
-      if (games || short || large) ...[_primary(), const SizedBox(height: 8)],
+      if (!games && (short || large)) ...[
+        _primary(),
+        const SizedBox(height: 8),
+      ],
       if (large)
         for (var i = 0; i < tiles.length; i++) ...[
           if (i > 0) const SizedBox(height: 8),

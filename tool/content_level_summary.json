@@ -3,12 +3,12 @@
     "cloze": {
       "accepted_relevel": 0,
       "fallback_over2": 0,
-      "over1": 154,
+      "over1": 160,
       "over2": 0,
       "replacement_backlog": 0,
       "reviewed_owner": 0,
       "total": 2749,
-      "under2": 483,
+      "under2": 469,
       "unknown": 0
     },
     "grammar": {
@@ -47,12 +47,12 @@
     "satz": {
       "accepted_relevel": 0,
       "fallback_over2": 0,
-      "over1": 150,
+      "over1": 160,
       "over2": 0,
       "replacement_backlog": 0,
       "reviewed_owner": 0,
       "total": 3269,
-      "under2": 668,
+      "under2": 564,
       "unknown": 0
     },
     "scenario": {
@@ -78,14 +78,14 @@
       "unknown": 0
     },
     "vocab": {
-      "accepted_relevel": 66,
+      "accepted_relevel": 65,
       "fallback_over2": 0,
-      "over1": 311,
+      "over1": 312,
       "over2": 0,
       "replacement_backlog": 0,
-      "reviewed_owner": 142,
+      "reviewed_owner": 145,
       "total": 3352,
-      "under2": 227,
+      "under2": 234,
       "unknown": 0
     }
   },
@@ -98,8 +98,8 @@
     },
     "grade2": {
       "at_level": 469,
-      "missing": 417,
-      "present_in_app": 651,
+      "missing": 416,
+      "present_in_app": 652,
       "total_unique": 1068
     },
     "grade3": {
@@ -109,21 +109,21 @@
       "total_unique": 1554
     },
     "grade4": {
-      "at_level": 149,
-      "missing": 1812,
-      "present_in_app": 277,
+      "at_level": 150,
+      "missing": 1811,
+      "present_in_app": 278,
       "total_unique": 2089
     },
     "grade5": {
       "at_level": 75,
-      "missing": 1972,
-      "present_in_app": 199,
+      "missing": 1969,
+      "present_in_app": 202,
       "total_unique": 2171
     },
     "grade6": {
-      "at_level": 49,
-      "missing": 2350,
-      "present_in_app": 129,
+      "at_level": 50,
+      "missing": 2349,
+      "present_in_app": 130,
       "total_unique": 2479
     }
   },

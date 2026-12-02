@@ -1,0 +1,456 @@
+{
+  "L09": {
+    "items": [
+      {
+        "id": "L09.G01",
+        "skill": "speaking",
+        "sourceKo": "[수업용 창작 · 화상 회의 역할극] 팀은 매주 목요일에 사무실에서 신입 직원의 질문을 받는다. 소피는 다음 달부터 목요일 오전에 현장 지원을 나간다. 현우 역의 학습자는 수요일 오후에만 장비를 시연할 수 있다. 모두가 모이는 날을 바꾸면 목요일 오후 상담을 기다리는 사람이 불편할 수 있다.",
+        "prompt": {
+          "ko": "화상 회의를 연습해요. 현우가 되어 소피의 발언에 차례로 답하세요. 잠시 생각할 시간을 얻은 뒤 전부 수요일로 옮기는 안과 장비 시연만 옮기는 안을 비교하세요. 아직 모르는 점을 밝히고, 누가 언제 확인할지 소피와 맞춰 보세요.",
+          "de": "Übe ein Videogespräch. Antworte als Hyeonu der Reihe nach auf Sophies Beiträge. Bitte kurz um Bedenkzeit. Wäge ab, alles auf Mittwoch zu verlegen oder nur die Gerätevorführung. Sag, was noch offen ist, und kläre mit Sophie, wer es bis wann überprüft.",
+          "en": "Practice a video meeting. As Hyeonu, respond to Sophie’s turns in order. Ask for a moment to think. Compare moving everything to Wednesday with moving only the equipment demonstration. Explain what you still need to know and agree on who will check it and by when."
+        },
+        "sampleAnswerKo": "첫 발언 뒤: 음, 잠깐만요. 질문을 제때 받자는 데에는 저도 동의해요. 수요일에 모두 모이면 장비를 보여 드리고 바로 상담도 할 수 있겠네요. 그런데 목요일 오후에 오던 분들도 수요일에 올 수 있는지는 아직 모르잖아요.\n두 번째 발언 뒤: 시연만 수요일로 옮기면 그분들은 원래 시간에 상담받을 수 있어요. 대신 장비도 보고 상담도 받을 분은 이틀을 따로 와야 할 수도 있겠네요. 두 가지가 다 필요한 분이 얼마나 되는지 먼저 물어보면 어떨까요?\n마지막 질문 뒤: 제가 이번 금요일까지 목요일 상담을 이용하는 분들께 수요일에도 올 수 있는지, 시연도 함께 보고 싶은지 묻겠습니다. 다음 주 회의 때 그 답을 보고 결정하시죠.",
+        "criteriaKo": [
+          "자연스러운 주저 표현 뒤에 실제 판단이나 재정리가 이어진다.",
+          "전부 옮기는 안과 시연만 옮기는 안이 각 이용자에게 주는 이점과 부담을 비교하고 아직 모르는 조건을 밝힌다.",
+          "상대의 재질문에 반응하며 의견을 모을 사람과 시점을 확인한다."
+        ],
+        "feedback": {
+          "ko": "두 안에서 누가 한 번만 오면 되고 누가 이틀을 와야 할 수 있는지 떠올리세요. 모르는 점은 질문으로 남기고, 다음 회의 전까지 누가 답을 알아볼지 정하세요.",
+          "de": "Überlege für beide Vorschläge, wer an einem einzigen Tag kommen kann und wer womöglich zweimal kommen müsste. Formuliere den offenen Punkt als Frage und vereinbare, wer ihn vor der nächsten Sitzung klärt.",
+          "en": "For each option, consider who can come on one day and who might need to come twice. Turn the unknown into a question and agree on who will get an answer before the next meeting."
+        },
+        "partnerScriptKo": "소피의 첫 발언: “현장에 나가면 목요일 오전엔 질문을 받기 어려워요. 공동 출근일을 아예 수요일로 바꾸면 어떨까요?”\n학습자가 답한 뒤 소피의 두 번째 발언: “그럼 목요일 오후에 상담받던 분들은 어떻게 하죠?”\n소피의 마지막 질문: “누가 언제 의견을 모을지 정하고 끝낼까요?”",
+        "partnerTurns": [
+          {
+            "speaker": "소피",
+            "textKo": "현장에 나가면 목요일 오전엔 질문을 받기 어려워요. 공동 출근일을 아예 수요일로 바꾸면 어떨까요?"
+          },
+          {
+            "speaker": "소피",
+            "textKo": "그럼 목요일 오후에 상담받던 분들은 어떻게 하죠?"
+          },
+          {
+            "speaker": "소피",
+            "textKo": "누가 언제 의견을 모을지 정하고 끝낼까요?"
+          }
+        ],
+        "criteria": {
+          "de": [
+            "Nimm dir mit einer natürlichen Wendung kurz Bedenkzeit. Lass darauf eine Einschätzung oder eine neue Zusammenfassung folgen.",
+            "Vergleiche, wem eine vollständige Verlegung hilft und wen sie belastet. Mach dasselbe für die Verlegung nur der Vorführung und benenne eine noch offene Bedingung.",
+            "Reagiere auf die Rückfrage. Klärt, wer die Meinungen einholt und bis wann."
+          ],
+          "en": [
+            "Use a natural expression to buy a little thinking time, then give your assessment or restate the issue.",
+            "For each option—moving everything or just the demonstration—compare the benefits and burdens for the people affected. Identify a condition that’s still unknown.",
+            "Respond to the follow-up question and confirm who will collect input and by when."
+          ]
+        }
+      },
+      {
+        "id": "L09.G02",
+        "skill": "writing",
+        "sourceKo": "[수업용 창작 칼럼 〈질문이 남는 강의실〉] 동네 야간 강좌에서 강의 자료를 미리 나눠 주자는 제안이 나왔다. 첫 주에는 자료를 수업 직후에만 보냈다. 아린은 집에 돌아와 용어를 찾아보고서야 질문이 떠올랐다. 다음 주에는 강사가 어려운 용어 세 개와 사례 하나를 전날 보냈다. 아린은 그 사례가 자기가 일하는 곳에도 들어맞는지 물을 수 있었다. 반면 퇴근 직전에 신청한 소피는 자료가 있었다는 사실조차 몰랐다. 누가 더 열심히 했는지 가르는 자료가 되어서는 곤란하다. 예고의 가치는 미리 읽은 사람에게 가산점을 주는 데 있지 않다. 모르는 것을 말할 문턱을 낮추되, 당일 처음 온 사람도 질문할 자리를 열어 두는 데 있다.",
+        "prompt": {
+          "ko": "자기 의견을 포함해 300자 안팎의 글을 쓰세요. 칼럼의 주장과 두 사례의 관계를 요약하고, 어디부터 자신의 의견인지 드러내세요.",
+          "de": "Fasse die Kolumne auf Koreanisch in rund 300 Schriftzeichen einschließlich deiner Stellungnahme zusammen. Zeige, wie beide Beispiele zur These passen, und kennzeichne deine eigene Sicht.",
+          "en": "Summarize the column in about 300 Korean characters including your own view. Connect both cases to the author’s claim and signal where your own judgment begins."
+        },
+        "sampleAnswerKo": "글쓴이는 강의 자료를 미리 나눠 주는 목적이 준비한 사람을 가려내는 데 있지 않고, 질문을 꺼내기 쉽게 하는 데 있다고 본다. 아린은 전날 받은 사례 덕분에 자기가 일할 때도 그렇게 할 수 있는지 물었다. 하지만 늦게 신청한 소피는 자료가 있는 줄도 몰랐다. 미리 읽을 여유가 있는 사람만 수업에 참여하기 쉬워질 수도 있다는 뜻이다. 나는 예고를 계속하되 강의 첫머리에 그 사례를 다시 보여 주면 좋겠다. 새로 온 사람도 함께 생각할 시간을 주고, 미리 읽은 사람에게는 자기 질문을 더 다듬을 기회를 줄 수 있기 때문이다. 그래야 미리 자료를 보낸 보람이 있다.",
+        "criteriaKo": [
+          "약 300자 분량으로 글의 주장과 대비되는 두 경험을 자기 말로 압축한다.",
+          "칼럼의 해석과 자기 의견을 구분하고 자기 의견에 이유를 붙인다.",
+          "사례를 전체 학습자의 성향이나 효과로 확대하지 않는다."
+        ],
+        "feedback": {
+          "ko": "아린의 질문만 남기면 소피의 사례가 주장에 거는 조건이 사라져요. 자신의 제안이 두 사람 모두에게 어떤 의미가 있을지 살펴보세요.",
+          "de": "Ohne Sophies Beispiel geht die Einschränkung der These verloren. Prüfe, was dein eigener Vorschlag für beide Personen bedeuten würde.",
+          "en": "Leaving Sophie out loses the condition attached to the claim. Check what your own proposal would mean for both people."
+        },
+        "criteria": {
+          "de": [
+            "Fasse These und beide gegensätzlichen Erfahrungen in eigenen Worten zusammen. Der Text mit deiner Stellungnahme soll etwa 300 koreanische Schriftzeichen umfassen.",
+            "Trenne deine Meinung von deiner Wiedergabe der Kolumne und begründe deine Meinung.",
+            "Verallgemeinere die zwei Erfahrungen nicht zu Aussagen über alle Lernenden oder die Wirkung auf alle."
+          ],
+          "en": [
+            "Summarize the claim and the two contrasting experiences in your own words. Aim for about 300 Korean characters for the whole piece, including your response.",
+            "Separate your reading of the column from your own opinion, and give a reason for your opinion.",
+            "Avoid drawing conclusions about all learners or about effects on everyone from these two cases."
+          ]
+        }
+      },
+      {
+        "id": "L09.G03",
+        "skill": "speaking",
+        "sourceKo": "[수업용 창작 · 발표 자료] 동네 문화센터는 한정된 저녁 시간에 ‘영상으로 미리 작품을 본 뒤 전시장에서 토론하는 프로그램’을 시험했다. 소피는 영상을 되감아 재료 이름을 익히고 현장에서 작품을 자세히 볼 수 있었다. 아린은 영상에 없던 작품 앞에서 질문하려다가 진행자가 영상 순서대로만 말해 질문을 접었다. 크리스티안은 저녁 근무 뒤에 와서 영상을 볼 시간이 없었다. 전체 참석 인원과 만족도는 기록하지 않았다. 다음 달부터 모든 전시에 이 방식을 적용할지가 회의 안건이다.",
+        "prompt": {
+          "ko": "전체 전시에 사전 영상을 도입할지 3분 동안 발표하세요. 자료를 근거로 찬성과 반대를 각각 설명하고 자신의 입장을 밝히세요. 누구에게 어떤 조건에서 도움이 될지를 예로 들어 마무리하세요.",
+          "de": "Halte einen dreiminütigen Vortrag über Vorbereitungsvideos für alle Ausstellungen. Belege Pro und Kontra mit Beispielen aus dem Material und beziehe Stellung. Zeige zum Schluss, wem dein Vorschlag unter welchen Bedingungen helfen könnte.",
+          "en": "Give a three-minute presentation on using advance videos for all exhibitions. Support a point for and a point against with examples from the material and state your position. Finish by illustrating whom your proposal could help and under what conditions."
+        },
+        "sampleAnswerKo": "저는 사전 영상을 다음 달에도 만들어 보자는 데 찬성합니다. 다만 모든 전시를 영상에 맞춰 진행하자는 데에는 유보할 점이 있습니다. 먼저 이 방법이 누구에게 어떻게 도움이 됐는지 보겠습니다. 소피 씨는 모르는 재료 이름이 나오면 영상을 멈추고 다시 들을 수 있었습니다. 그 덕분에 현장에서는 이름을 외우는 데 시간을 쓰지 않고 작품을 볼 수 있었습니다. 설명을 한 번 놓치면 그다음까지 놓치기 쉬운 분에게는 이 차이가 클 겁니다.\n반면 아린 씨는 영상을 보고 왔는데도 질문을 접었습니다. 영상에 안 나온 작품에서 오히려 궁금한 점이 생겼지만, 진행자가 정한 순서에 그 질문이 들어갈 자리가 없었습니다. 이 사례는 준비를 열심히 하라는 말만으로 해결되지 않습니다. 저녁 근무 뒤에 온 크리스티안 씨처럼 보고 싶어도 볼 시간이 없는 분은 어떨까요? 그분이 설명을 따라오지 못한다면 참여 의지가 부족해서라고 판단해도 될까요? 저는 그렇게 볼 근거가 없다고 생각합니다.\n그래서 우선 한 전시에서 두 가지를 함께 시험해 보기를 제안합니다. 영상은 미리 보내되 현장에서 처음 보는 분에게도 꼭 필요한 재료와 용어는 짧게 소개합시다. 또 안내 중간에 작품 하나를 관객이 고르는 시간을 둡시다. 그 자리에서는 영상에 나온 순서를 따르지 않아도 좋겠습니다. 그러면 예습할 시간을 낸 분은 자기 질문을 깊게 다룰 수 있고, 사전 자료를 못 본 분도 눈앞의 작품부터 이야기를 시작할 수 있습니다.\n다음 달에 크리스티안 씨가 일을 마치고 바로 전시장에 왔다고 생각해 봅시다. 영상을 안 봤어도 눈에 들어온 작품을 고르고 그 자리에서 재료 이야기를 들을 수 있다면 토론에 끼실 수 있겠지요. 소피 씨는 미리 궁금해진 점을 그때 물으실 수 있고요. 두 분이 그렇게 한 작품 앞에서 이야기를 나눌 수 있는 전시부터 시작하자는 것이 제 의견입니다.",
+        "criteriaKo": [
+          "약 3분 동안 도입·찬성 근거·반대 근거·조건부 결론이 청중에게 들리도록 발표한다.",
+          "각 입장을 서로 다른 구체적 경험에 연결하고 제시되지 않은 전체 효과를 단정하지 않는다.",
+          "찬반 사례를 바탕으로 제안이 누구에게 어떤 조건에서 도움이 될지 설명한다. 다른 결론도 근거와 조건이 일관되면 인정한다."
+        ],
+        "feedback": {
+          "ko": "자료에서 각자의 경험을 정확히 옮겼나요? 마지막에는 영상에서 도움을 받은 사람과 영상을 보지 못한 사람이 모두 따라올 수 있는지, 제안한 운영 방식에 비추어 설명하세요.",
+          "de": "Hast du die Erfahrungen aus dem Material zutreffend wiedergegeben? Erkläre, wie dein Vorschlag sowohl Gästen hilft, die vom Video profitiert haben, als auch jenen, die es nicht ansehen konnten.",
+          "en": "Did you describe the experiences accurately? Explain how your plan would work both for visitors who benefited from the video and for those who couldn’t watch it."
+        },
+        "criteria": {
+          "de": [
+            "Gliedere deinen etwa dreiminütigen Vortrag so, dass dein Publikum Einführung, Gründe dafür und dagegen sowie den bedingten Schluss erkennt.",
+            "Belege beide Seiten mit unterschiedlichen konkreten Erfahrungen. Behaupte keine Gesamtwirkung, zu der Daten fehlen.",
+            "Erkläre anhand der Beispiele, wem dein Vorschlag unter welchen Bedingungen helfen könnte. Andere Schlussfolgerungen sind möglich, wenn Gründe und Bedingungen zusammenpassen."
+          ],
+          "en": [
+            "In a talk of about three minutes, make it easy to follow your introduction, reasons for and against the proposal, and a conclusion stating the conditions.",
+            "Support each side with a different concrete experience. Avoid claims about the overall effect that the material doesn’t establish.",
+            "Use the examples to explain whom your proposal might help and under what conditions. A different conclusion is fine if the evidence and conditions support it."
+          ]
+        }
+      }
+    ],
+    "reviews": []
+  },
+  "L10": {
+    "items": [
+      {
+        "id": "L10.G01",
+        "skill": "writing",
+        "sourceKo": "[수업용 가상 그래프 · 가람동 공방 저녁반] 막대 한 칸은 5명을 뜻한다. 신청자는 회차마다 새로 받았고 같은 사람이 다시 신청했는지는 기록하지 않았다. 1·2회는 수요일 오후 6시, 3회는 금요일 오후 8시에 열었다.\n회차　신청자　　　　　　　　　실제 참석자\n1회　████████ 40명　　　　██████ 30명\n2회　██████████ 50명　　　██████ 30명\n3회　████████████ 60명　　█████████ 45명\n참석률은 각 회차의 실제 참석자를 그 회차 신청자로 나눈 값이다. 취소 이유와 근무 시간은 조사하지 않았다.",
+        "prompt": {
+          "ko": "소식지에 실을 그래프 해석 글을 600자 안팎으로 쓰세요. 세 회차의 추세, 참석 인원과 참석률의 차이, 시간 변경과 관련된 가능한 설명 및 그 한계, 다음 조사 질문을 담으세요.",
+          "de": "Verfasse für das Stadtteilblatt eine Grafikauswertung mit rund 600 koreanischen Schriftzeichen. Beschreibe alle drei Termine, unterscheide Zahl und Quote der Anwesenden, erörtere eine mögliche Erklärung zur Terminänderung samt Grenze und formuliere eine Frage für die nächste Erhebung.",
+          "en": "Write a short article of about 600 Korean characters explaining the graph for the neighborhood newsletter. Describe the trend across all three sessions and distinguish attendance numbers from attendance rates. Give a possible explanation related to the schedule change, its limits, and a question for the next survey."
+        },
+        "sampleAnswerKo": "가람동 공방 저녁반에 신청한 사람은 첫 회 40명에서 둘째 회 50명, 셋째 회 60명으로 꾸준히 늘었다. 실제 참석 인원도 계속 늘어난 것은 아니다. 첫 두 회에는 신청자가 열 명 늘었는데도 온 사람은 각각 30명이었다. 그 결과 신청자 가운데 참석한 비율은 첫 회 75%에서 둘째 회 60%로 낮아졌다. 셋째 회에는 45명이 와서 참석 인원이 가장 많았지만, 참석률은 75%로 첫 회와 같았다. 신청 규모와 참석률을 함께 보아야 ‘가장 많이 왔다’는 말의 의미가 분명해진다.\n셋째 회가 금요일 밤 여덟 시에 열린 점은 눈여겨볼 만하다. 여섯 시에 오기 어려웠던 사람이 늦은 시간에는 일을 마치고 올 수 있었을지도 모른다. 그러나 요일과 시각이 동시에 바뀌었고 누가 다시 신청했는지도 모른다. 숫자만으로 금요일이 좋았는지, 시작이 늦어서 좋았는지 가르기는 어렵다. 다음에는 신청한 뒤 오지 못한 사람에게도 어떤 요일과 시각이면 참석할 수 있었는지 물어보자. 셋째 회에 온 사람에게도 이전 회차에 신청한 적이 있는지 물어보면 좋겠다. 계속 오던 사람이 이번에도 온 것인지, 지난번에는 못 왔던 사람이 저녁 여덟 시라서 올 수 있었는지에 따라 이 숫자가 들려주는 이야기는 달라질 것이다.",
+        "criteriaKo": [
+          "세 회차 수치의 방향과 참석률 75%·60%·75%를 해석하고 인원과 비율을 구분한다.",
+          "약 600자의 기사체 글에서 관찰, 시간 변경에 대한 가설, 자료의 한계를 구분한다.",
+          "다른 요인이나 누락된 응답을 확인할 수 있는 질문을 제시한다."
+        ],
+        "feedback": {
+          "ko": "신청자 수가 회차마다 달라요. 셋째 회의 참석 인원은 가장 많지만 참석률은 첫 회와 같다는 점을 놓치지 마세요. 요일과 시각이 함께 바뀐 사실도 해석에 반영하세요.",
+          "de": "Die Bezugsgröße wechselt. Beim dritten Termin waren die meisten da, die Teilnahmequote entsprach aber der ersten. Bedenke, dass sich Wochentag und Uhrzeit zugleich änderten.",
+          "en": "The denominator changes. The third session drew the most people but matched the first attendance rate. Account for the fact that both the day and time changed."
+        },
+        "criteria": {
+          "de": [
+            "Beschreibe die Entwicklung über drei Termine. Unterscheide die Zahl der Anwesenden von den Teilnahmequoten von 75 %, 60 % und 75 %.",
+            "Schreib einen Artikel mit etwa 600 koreanischen Schriftzeichen. Unterscheide Beobachtung, Vermutung zum geänderten Termin und Grenzen der Daten.",
+            "Formuliere eine Frage, mit der sich ein anderer möglicher Einfluss oder eine fehlende Antwort untersuchen lässt."
+          ],
+          "en": [
+            "Describe the trend across all three sessions. Distinguish the number attending from the attendance rates of 75%, 60%, and 75%.",
+            "In a news article of about 600 Korean characters, distinguish observations, a hypothesis about the schedule change, and the limits of the data.",
+            "Pose a question that could uncover another factor or gather a missing response."
+          ]
+        }
+      },
+      {
+        "id": "L10.G02",
+        "skill": "listening",
+        "sourceKo": "[수업용 창작 · 강의 진행자용 대본 · 첫 응답 전에는 학습자에게 글을 가려 주세요] 오래된 세탁소를 동네 공구 대여소로 바꾼 사례를 보겠습니다. 바뀐 간판 사진만 보면 세탁소가 사라지고 대여소가 들어선 셈이지요. 그런데 안에 들어가면 예전 번호표가 남아 있습니다. 주인은 손님이 맡긴 옷에 번호를 붙이고 같은 번호표를 건네곤 했습니다. 지금은 같은 방법으로 빌린 공구의 번호를 알려 줍니다. 이 번호표가 반갑다는 주민도 있습니다. 그렇다고 누구나 쉽게 쓸까요? 처음 온 사람은 번호표만 들고 어느 선반으로 가야 할지 몰라 입구에서 기다렸습니다. 제 요점은 낡은 것을 지키느냐 버리느냐 둘 중 하나를 고르자는 게 아닙니다. 남겨 둔 방식이 처음 온 사람에게도 읽히게 할 수 있는지 보자는 겁니다. 다음 방문 때 저는 번호 옆에 선반 그림을 붙인 뒤, 설명을 듣지 않은 사람이 혼자 공구를 찾는지 살펴볼 생각입니다.",
+        "prompt": {
+          "ko": "강의를 듣고 요점을 메모하여 한국어로 정리하세요. 사례 속 번호표의 두 쓰임, 서로 다른 이용자의 경험, 강연자가 앞으로 확인하려는 점을 구별하세요.",
+          "de": "Hör den Vortrag und fasse die Hauptgedanken anhand deiner Notizen auf Koreanisch zusammen. Unterscheide die zwei Verwendungen der Marken, die Erfahrungen der Nutzer und die geplante Beobachtung.",
+          "en": "Listen and summarize the main points in Korean from your notes. Distinguish the two uses of the numbered tickets, the users’ different experiences and the speaker’s planned observation."
+        },
+        "sampleAnswerKo": "세탁소에서 맡긴 옷을 찾게 하던 번호표가 대여소에서는 빌린 공구의 번호를 알려 준다. 일부 주민은 예전 방식이 반가웠지만 처음 온 사람은 어느 선반인지 몰랐다. 강연자는 보존 여부만 따지기보다 남은 방식을 새 이용자도 알아볼 수 있게 하자고 한다. 선반 그림을 붙인 뒤 설명 없이 공구를 찾을 수 있는지 살필 계획이다.",
+        "criteriaKo": [
+          "번호표가 이전에 맡은 기능과 지금 맡은 기능을 구분한다.",
+          "익숙한 주민과 처음 온 이용자의 경험을 강연자의 주장과 연결한다.",
+          "선반 그림의 효과는 이미 확인한 결과가 아니라 앞으로 알아볼 점이라고 요약한다."
+        ],
+        "feedback": {
+          "ko": "강연자가 마지막에 미래형으로 말한 일을 완료된 성과로 적지 마세요. 세부 사례가 왜 나왔는지 강의의 주장과 연결해 보세요.",
+          "de": "Achte auf die Zukunftsform am Ende. Die geplante Beobachtung ist noch kein Ergebnis. Verknüpfe beide Beispiele mit der These.",
+          "en": "Notice the future tense at the end. The observation is planned, not a result yet. Connect the examples to the speaker’s main point."
+        },
+        "criteria": {
+          "de": [
+            "Erkläre, wozu die Nummernmarken früher dienten und wozu sie heute dienen.",
+            "Beziehe die Erfahrungen vertrauter und neuer Nutzer auf die Aussage des Vortrags.",
+            "Beschreibe die Wirkung der Regalbilder als offene Frage für die geplante Beobachtung."
+          ],
+          "en": [
+            "Distinguish what the numbered tags were used for before from how they’re used now.",
+            "Connect the experiences of longtime residents and first-time users to the speaker’s point.",
+            "Describe the effect of the shelf pictures as something the speaker plans to check. It hasn’t been established yet."
+          ]
+        }
+      },
+      {
+        "id": "L10.G03",
+        "skill": "writing",
+        "sourceKo": "[수업용 창작 · 수필 쓰기 소재] 도서관 입구의 우산꽂이. 퇴근길마다 보이는 낡은 파란 우산 한 자루. 어느 날은 같은 칸이 비어 있다. 무엇이 달라졌는지, 누구 우산인지는 정해져 있지 않다. 학습자가 다른 일상의 사물과 장면을 골라도 된다.",
+        "prompt": {
+          "ko": "작은 일상의 변화에서 출발해 완결된 수필 한 편을 쓰세요. 사물이나 장면을 구체적으로 묘사하고 처음의 생각이 어떻게 달라지는지 보여 주세요. 제공한 소재나 직접 고른 소재를 써도 됩니다.",
+          "de": "Schreib einen in sich geschlossenen persönlichen Essay über eine kleine Alltagsveränderung. Beschreibe einen Gegenstand oder eine Szene konkret und zeig, wie sich dein erster Gedanke wandelt. Nutze den Impuls oder wähle ein eigenes Motiv.",
+          "en": "Write a complete personal essay starting from a small change in daily life. Describe an object or scene in detail and show how your initial thought changes. Use this prompt or choose your own."
+        },
+        "sampleAnswerKo": "내가 빌린 적 없는 우산\n도서관에 들어설 때마다 파란 우산부터 봤다. 손잡이 한쪽에 하얀 테이프를 감은 데다가 끝은 늘 복도 쪽으로 삐져나와 있었다. 누가 저렇게 오래 잊고 사나 싶어 발끝으로 살짝 밀어 넣고 지나갔다. 어느 날 그 칸이 비었다. 드디어 찾아갔네. 속으로 중얼거리곤 책을 반납했는데, 나오면서도 빈칸을 들여다봤다.\n며칠 뒤 가방 밑에서 내 접이식 우산을 꺼냈다. 물을 털다가 손잡이 고리가 풀린 것을 보았다. 끊어진 줄 알았던 고리는 다시 걸면 그만이었다. 그제야 파란 우산의 하얀 테이프가 생각났다. 오래 버려진 물건의 표식이라 여겼는데, 어쩌면 오래 쓰겠다는 누군가의 손길이었을지도 모른다.\n그 우산이 정말 주인을 찾아갔는지는 모른다. 다만 요즘은 우산꽂이를 지나면서 삐져나온 손잡이를 먼저 밀어 넣지 않는다. 저마다 잡기 좋은 방향이 있을 테니까.",
+        "criteriaKo": [
+          "도입·전개·마무리가 이어지는 수필 한 편으로 완성한다.",
+          "구체적 사물의 세부나 행동을 다시 가져와 처음과 나중의 감정·관점 차이를 드러낸다.",
+          "상상한 내용과 장면에서 직접 본 내용을 무리 없이 구별하며 일관된 서술 시점을 유지한다."
+        ],
+        "feedback": {
+          "ko": "같은 물건을 다시 보게 되는 계기가 글 속에 있는지 확인하세요. 결말은 교훈을 선언하는 대신 바뀐 행동이나 장면으로 마무리해도 좋아요.",
+          "de": "Gibt es im Essay einen Auslöser für den neuen Blick? Ein verändertes Verhalten oder ein Schlussbild kann an die Stelle einer ausdrücklich formulierten Lehre treten.",
+          "en": "Check that the essay gives a reason to see the object anew. A changed action or final image can close the piece without stating a moral."
+        },
+        "criteria": {
+          "de": [
+            "Schreib einen vollständigen Essay mit zusammenhängendem Einstieg, Mittelteil und Schluss.",
+            "Greife ein konkretes Detail oder eine Handlung erneut auf. Zeig damit, wie sich Gefühl oder Sichtweise seit dem Anfang verändert haben.",
+            "Unterscheide, was du dir vorstellst und was in der Szene tatsächlich zu sehen ist. Behalte die Erzählperspektive bei."
+          ],
+          "en": [
+            "Write a complete essay with a beginning, middle, and ending that fit together.",
+            "Return to a specific detail or action to show how the feeling or perspective has changed since the beginning.",
+            "Make it clear what’s imagined and what was directly observed in the scene. Keep a consistent narrative point of view."
+          ]
+        }
+      }
+    ],
+    "reviews": []
+  },
+  "L11": {
+    "items": [
+      {
+        "id": "L11.G01",
+        "skill": "reading",
+        "sourceKo": "[수업용 창작 사설 〈쉼터의 문턱에서〉] 폭염 쉼터의 성패를 방문자 수 하나로 매겨서는 곤란하다. 지난달 새 쉼터에는 이웃 쉼터보다 두 배 많은 사람이 다녀갔다. 운영진은 이 수치를 들어 새 쉼터의 방식을 모든 동에 적용하자고 한다. 그러나 새 쉼터는 환승 정류장 바로 옆에 있고 이웃 쉼터는 언덕 위에 있다. 많이 왔다는 말은 지나가던 사람이 쉽게 들어올 수 있었다는 뜻일 수도 있다. 더위에 취약해도 계단을 오르지 못해 집에 남은 사람은 어느 방문 기록에도 나타나지 않는다. 물론 방문 집계는 운영 시간을 정하는 데 쓸 만하다. 문제는 애초에 누가 문밖에 남았는지 모른 채 가장 큰 숫자를 가장 좋은 보호책으로 읽는 데 있다. 방문 기록은 계속 남기되, 쉼터에 오기 어려웠던 주민에게도 이동 경로와 문을 여는 시간을 물어보자.",
+        "prompt": {
+          "ko": "사설의 논증 구조를 한국어로 분석하세요. 필자의 중심 주장, 운영진의 근거와 숨은 전제, 필자의 반론과 양보, 마지막 제안의 역할을 구분하고 자료만으로 판단할 수 없는 점을 밝히세요.",
+          "de": "Analysiere auf Koreanisch, wie der Kommentar argumentiert. Was ist die Hauptthese des Verfassers? Welche Belege und welche unausgesprochene Annahme führt die Leitung an? Unterscheide Einwand, Zugeständnis und abschließenden Vorschlag des Verfassers und benenne, was die Quellen offenlassen.",
+          "en": "Analyze the editorial’s argument in Korean. Distinguish the thesis, the organizers’ evidence and unstated assumption, the writer’s objection and concession, and the role of the final proposal. Identify what remains unresolved."
+        },
+        "sampleAnswerKo": "필자는 방문자 수만으로 보호 효과를 판단하지 말자고 주장한다. 운영진은 새 쉼터 방문자가 두 배였다는 비교를 근거로 그 방식을 확대하자고 한다. 많이 찾아왔을수록 도움이 필요한 사람을 더 잘 보호했다는 전제가 깔려 있다. 필자는 두 곳의 위치가 다르고 오지 못한 주민은 양쪽 기록에서 모두 빠진다고 반박한다. 그러면서도 집계가 운영 시간 조정에 쓰일 수 있다는 점은 인정한다. 마지막 제안은 집계를 버리자는 것이 아니라 이동과 시간의 제약을 추가로 조사해 기록의 빈틈을 메우자는 것이다. 각 쉼터가 실제로 누구의 위험을 얼마나 줄였는지는 이 자료로 판단할 수 없다.",
+        "criteriaKo": [
+          "필자와 운영진의 주장을 혼동하지 않고 수치에서 결론으로 넘어가는 전제를 드러낸다.",
+          "위치 차이와 누락된 주민을 반론으로, 집계의 운영상 가치를 양보로 분류한다.",
+          "마지막 제안이 측정의 공백을 어떻게 다루는지, 무엇이 미확인인지 설명한다."
+        ],
+        "feedback": {
+          "ko": "문장을 등장 순서대로 요약하는 데서 그치지 마세요. 같은 방문자 수가 운영진에게는 확대의 근거이고 필자에게는 제한적으로 쓸 자료라는 점을 짚어 보세요.",
+          "de": "Geh über die Reihenfolge der Sätze hinaus. Erkläre, warum dieselbe Zahl für die Leitung eine Ausweitung begründet, für den Verfasser aber nur einen begrenzten Nutzen hat.",
+          "en": "Go beyond retelling the paragraphs. Explain why the same count supports expansion for the organizers but has only a limited use for the writer."
+        },
+        "criteria": {
+          "de": [
+            "Halte die Positionen des Verfassers und der Leitung auseinander. Nenne die Annahme, die von den Zahlen zur Schlussfolgerung führt.",
+            "Ordne unterschiedliche Standorte und fehlende Bewohnerstimmen als Einwände ein. Der praktische Nutzen der Besucherzahlen ist ein Zugeständnis.",
+            "Erkläre, wie der abschließende Vorschlag die Lücke in der Erhebung aufgreift und was ungeklärt bleibt."
+          ],
+          "en": [
+            "Distinguish the author’s position from the management team’s. Explain the assumption connecting the numbers to the conclusion.",
+            "Identify the different locations and the residents missing from the count as objections. Identify the operational value of visitor counts as a concession.",
+            "Explain how the final proposal addresses a gap in the measurement and what remains unknown."
+          ]
+        }
+      },
+      {
+        "id": "L11.G02",
+        "skill": "writing",
+        "sourceKo": "[수업용 창작 · 논설 자료] 가상의 배달 플랫폼이 배정 이유 안내를 시험했다. 기존 화면에는 ‘다음 주문을 기다려 주세요’만 떴다. 시험 화면에는 배정에 고려한 거리와 대기 시간 항목이 표시되지만, 등록된 위치가 틀렸을 때 바로잡을 창구는 아직 없다. 현우는 “오류를 발견하고도 할 수 있는 게 없었다”고 말했다. 운영팀은 “설명을 너무 자세히 공개하면 다른 사람의 이동 정보가 드러날 수 있다”고 우려한다. 참여자가 몇 명이었는지, 오류가 얼마나 자주 발생했는지는 알려지지 않았다.",
+        "prompt": {
+          "ko": "배정 이유 안내를 어떤 조건으로 확대할지 800자 안팎의 논설문을 쓰세요. 주장을 세우고 자료의 근거와 한계를 평가한 뒤 반론을 공정하게 제시하고 재반박하세요. 시행 주체와 점검 기준을 결론에 담으세요.",
+          "de": "Schreib einen argumentativen Text mit rund 800 koreanischen Schriftzeichen darüber, unter welchen Bedingungen die Erläuterung der Auftragsvergabe ausgeweitet werden soll. Beurteile Belege und Grenzen, formuliere einen fairen Einwand und antworte darauf. Nenne zum Schluss Zuständigkeit und Prüfkriterien.",
+          "en": "Write an argument of about 800 Korean characters about when the platform should expand its explanations of delivery assignments. State your position, evaluate the evidence and its limits, present a fair objection, and respond to it. Conclude with who would put your proposal into practice and how you would evaluate it."
+        },
+        "sampleAnswerKo": "배달을 기다리는 사람이 배정 이유를 묻는 것은 남보다 먼저 배정받게 해 달라는 요구와 다르다. 나는 배정 이유 안내를 확대하되, 자신에 관한 기록의 오류를 바로잡을 통로와 함께 도입해야 한다고 본다. 기존 화면에서는 기다리라는 말밖에 들을 수 없었다. 시험 화면에서는 거리와 대기 시간이 고려됐음을 알게 됐다. 배정 결과가 예상과 다르다면 등록된 위치에 오류가 있을 가능성도 떠올릴 수 있게 됐다.\n하지만 현우의 말처럼 오류를 발견하고도 알릴 곳이 없다면, 화면은 문제를 보여 주고 해결은 당사자에게 미루는 결과가 될 수 있다. 그렇다고 이 한 사례로 배정 오류가 흔하다거나 설명을 자세히 할수록 배정이 공정해진다고 단정할 수는 없다. 시험에 몇 명이 참여했는지조차 알려지지 않았다.\n운영팀의 우려도 가볍게 볼 일이 아니다. 왜 다른 사람이 주문을 받았는지 전부 설명하자면 그 사람이 어디서 얼마나 기다렸는지까지 드러날 수 있다. 그렇지만 개인의 기록을 확인하는 데 다른 사람의 경로가 반드시 필요한 것은 아니다. 운영팀은 개인 화면에 본인에게 적용한 항목과 기록 시각만 표시하고, 위치가 틀리면 당사자가 정정을 요청할 수 있게 해야 한다. 답을 줄 때도 다른 사람과의 순위가 아니라 어떤 기록을 다시 살폈으며 무엇을 고쳤는지를 알려 주면 된다.\n처음부터 전 지역에 적용할 필요는 없다. 한 구역에서 시범 운영한 뒤 운영팀은 접수부터 답변까지 걸린 시간, 실제 정정 건수, 다른 사람의 정보가 보였다는 신고를 함께 검토하자. 정정 건수가 적어도 오류가 없다는 뜻은 아니다. 요청 방법을 찾기 어려웠던 사람이 있는지도 물어야 확대 여부를 판단할 수 있다.",
+        "criteriaKo": [
+          "약 800자 안에서 입장·근거·반론·재반박·조건부 결론을 논리적으로 연결한다.",
+          "당사자 경험은 인정하되 빈도가 확인되지 않은 점과 다른 사람의 정보 노출 우려를 구분한다.",
+          "누가 어떤 기록을 어떻게 처리·점검할지 실행 가능한 기준을 제시한다."
+        ],
+        "feedback": {
+          "ko": "운영팀의 가장 설득력 있는 반론을 실제 내용대로 다룬 뒤 답하세요. ‘투명하게 하자’는 결론을 어느 정보를 누구에게 보여 줄지로 구체화해 보세요.",
+          "de": "Greife den stärksten Einwand der Leitung in seiner tatsächlichen Form auf. Konkretisiere Transparenz: Wer sollte welche Information sehen?",
+          "en": "Address the strongest version of the team’s actual objection. Make transparency concrete by specifying who should see which information."
+        },
+        "criteria": {
+          "de": [
+            "Verbinde in etwa 800 koreanischen Schriftzeichen deine These, Belege, Einwand, Erwiderung und bedingten Schluss zu einem Argument.",
+            "Nimm die persönliche Erfahrung ernst. Trenne die unbekannte Fehlerhäufigkeit von der Sorge, Daten anderer könnten sichtbar werden.",
+            "Nenne umsetzbare Kriterien dafür, wer welche Einträge wie bearbeiten und prüfen soll."
+          ],
+          "en": [
+            "In about 800 Korean characters, connect your claim, evidence, objection, rebuttal, and conditional conclusion.",
+            "Acknowledge the individual’s experience. Distinguish the unknown frequency of errors from the concern about exposing other people’s information.",
+            "Give practical criteria for who should handle and review which records, and how."
+          ]
+        }
+      },
+      {
+        "id": "L11.G03",
+        "skill": "speaking",
+        "sourceKo": "[수업용 창작 · 5분 토론] 동네 기록관이 주민 인터뷰의 음성 원본을 전시할지 논의한다. 인터뷰에 응한 세 사람은 글로 발췌하는 데 동의했다. 그중 한 명은 목소리를 공개하지 말아 달라고 했다. 나머지 두 사람의 음성 공개 의사는 확인하지 않았다. 방문객은 목소리에서 망설임과 웃음을 들을 수 있다는 의견을 냈다.",
+        "prompt": {
+          "ko": "약 5분 길이의 토론을 연습하세요. 입장을 세우고 상대 주장에 관해 질문하세요. 다음 발언을 듣고 그 내용을 반영해 자료에 근거한 반론과 재질문에 답하세요. 마지막에 합의할 조건과 남은 쟁점을 정리하세요.",
+          "de": "Übe eine Diskussion von etwa fünf Minuten. Begründe deine Position und stelle eine Rückfrage zur Gegenposition. Hör dir den nächsten Beitrag an und geh darauf ein. Antworte anhand des Materials auf Einwand und Nachfrage. Fasse zum Schluss mögliche Bedingungen für eine Einigung und den offenen Punkt zusammen.",
+          "en": "Practice a discussion lasting about five minutes. State your position and ask a question about the opposing view. Listen to the next turn and use it in your response. Use the material to address the objection and follow-up question. End with conditions for agreement and an issue that is still open."
+        },
+        "sampleAnswerKo": "입론 — 저는 목소리에 담긴 정보를 전시할 가치가 있다고 봅니다. 웃기 전 망설이는 소리는 글 한 줄로 옮기기 어려우니까요. 다만 글을 발췌해도 좋다는 답이 자기 목소리를 그대로 틀어도 좋다는 답은 아닙니다. 저는 당사자가 들려주기로 고른 부분부터 공개하자는 입장입니다.\n질문 — 목소리를 살리고 싶다는 말씀에 공감해요. 지금 예산으로 당사자가 들을 대목을 직접 확인하고 결정할 시간은 낼 수 있을까요? [상대의 답을 듣는다.] 재확인은 가능하지만 편집 시간은 많지 않다는 말씀이군요. 그렇다면 긴 인터뷰를 우리가 먼저 잘게 편집하기보다 공개 후보를 한 곳씩만 골라 본인에게 들려주면 어떨까요? 앞뒤를 잘라 뜻이 달라지지는 않았는지도 그때 함께 확인하면 좋겠습니다.\n첫 반론에 대한 답 — 말씀하신 것처럼 아무것도 볼 수 없다면 방문객에게도 손해겠지요. 하지만 세 분 모두 글 발췌에는 동의했습니다. 지금 허락받은 글은 먼저 전시할 수 있습니다. ‘이 대목에서 한참 뒤에 대답했다’는 설명도 기록에 실제로 있고 당사자가 그 설명을 확인한다면 글 옆에 붙일 수 있겠지요. 없는 웃음이나 마음을 대신 지어내지는 말아야 합니다. 목소리를 공개하지 말라고 한 분께 다시 허락을 요구하는 방식으로 일정을 앞당기는 것은 어떨까요? 저는 그 방법에는 동의하기 어렵습니다. 이미 밝힌 뜻을 존중하고, 나머지 두 분에게만 선택지를 안내하는 편이 낫겠습니다.\n재질문에 대한 답 — 전시 중에도 마음이 바뀔 수 있다는 지적은 중요합니다. 허락받는 순간에 이야기가 끝나는 건 아니니까요. 공개할 대목, 공개 장소와 기간, 중간에 내리고 싶을 때 연락할 곳을 미리 알려 드립시다. 운영자가 연락을 받으면 우선 해당 대목의 재생을 멈추고, 글 발췌까지 내리기를 원하는지 따로 확인하면 됩니다. 음성을 내리면 글도 당연히 내리는 것이라고 우리가 결정해서는 안 됩니다.\n정리 — 정리하면, 들을 수 있는 전시의 가치에는 두 사람 다 동의합니다. 글은 허락받은 범위에서 먼저 공개하고, 음성은 선택한 사람의 확인을 받은 대목부터 재생하자는 데까지는 합의할 수 있겠습니까? 남은 문제는 담당자가 제한된 시간 안에 어느 대목부터 검토하느냐입니다. 그 순서와 중단 요청을 받을 연락처를 다음 회의에서 정하면 좋겠습니다.",
+        "criteriaKo": [
+          "약 5분 동안 상대와 입론, 실제 질문·응답, 반론·재반박, 정리를 주고받는다.",
+          "세 사람 모두가 동의한 글 발췌, 한 사람이 거부한 음성 공개, 나머지 두 사람이 아직 의사를 밝히지 않은 음성 공개를 구별한다. 상대가 실제로 제기한 논점을 정확히 반영한다.",
+          "상대 답을 반영해 조건을 조정하고 구체적 합의점과 열린 쟁점을 제시한다."
+        ],
+        "feedback": {
+          "ko": "상대 발언을 끝까지 들은 다음 그 내용을 자기 답에 반영하세요. 약 5분은 상대 발화와 내 응답을 모두 포함한 시간이에요. 글로 인용할 때와 음성을 공개할 때의 동의를 구별하세요.",
+          "de": "Hör dir jeden Beitrag zu Ende an und greife ihn in deiner Antwort auf. Die etwa fünf Minuten umfassen beide Seiten des Gesprächs. Unterscheide die Zustimmung zu Textauszügen von der Freigabe der Stimme.",
+          "en": "Listen to each full turn and respond to what the other speaker actually said. The five minutes include both sides of the discussion. Distinguish consent to quote text from permission to publish someone’s voice."
+        },
+        "partnerScriptKo": "0:00~1:00 두 사람이 짧은 입론을 나눈다. 상대역: “목소리를 들어야 글에서 빠진 마음까지 느낄 수 있어요.”\n1:00~2:00 학습자가 질문하고 상대역이 대답한다. 상대역의 입장: 예산상 편집 시간은 제한되어 있지만 공개 전 재확인은 가능하다.\n2:00~3:15 상대역의 반론: “동의를 받을 때까지 자료를 모두 묶어 두면 이번 전시에서는 무엇을 들려주죠?”\n3:15~4:15 상대역의 재질문: “동의를 받은 뒤 전시 중에 마음이 바뀌면요?”\n4:15~5:00 양측이 합의점과 남은 이견을 확인한다. 진행자는 학습자의 질문에 맞춰 표현을 바꾸고 정해진 사실을 유지한다.",
+        "partnerTurns": [
+          {
+            "speaker": "상대역",
+            "textKo": "목소리를 들어야 글에서 빠진 마음까지 느낄 수 있어요."
+          },
+          {
+            "speaker": "상대역",
+            "textKo": "편집에 쓸 수 있는 시간은 많지 않지만 전시 전에 당사자에게 다시 확인할 수는 있어요."
+          },
+          {
+            "speaker": "상대역",
+            "textKo": "동의를 받을 때까지 자료를 모두 묶어 두면 이번 전시에서는 무엇을 들려주죠?"
+          },
+          {
+            "speaker": "상대역",
+            "textKo": "동의를 받은 뒤 전시 중에 마음이 바뀌면요?"
+          },
+          {
+            "speaker": "상대역",
+            "textKo": "지금까지 합의한 조건은 무엇이고, 어떤 쟁점이 남았나요?"
+          }
+        ],
+        "criteria": {
+          "de": [
+            "Tauscht in etwa fünf Minuten eure Standpunkte aus, stellt und beantwortet echte Rückfragen, reagiert auf Einwände und fasst das Gespräch zusammen.",
+            "Alle drei haben Textauszügen zugestimmt. Eine Person hat die Freigabe ihrer Stimme abgelehnt, die beiden anderen haben dazu noch nichts gesagt. Gib das Argument deines Gegenübers zutreffend wieder.",
+            "Passe die Bedingungen an die Antwort deines Gegenübers an. Benenne einen konkreten möglichen Konsens und eine offene Frage."
+          ],
+          "en": [
+            "In about five minutes, exchange opening positions, ask and answer each other’s questions, respond to objections, and sum up the discussion.",
+            "All three agreed to written excerpts. One declined to share their voice, and the other two haven’t given their position on audio. Address the point your partner actually made.",
+            "Adjust your conditions in response to your partner. Identify a specific point of agreement and an issue that remains open."
+          ]
+        }
+      }
+    ],
+    "reviews": []
+  },
+  "L12": {
+    "items": [
+      {
+        "id": "L12.G01",
+        "skill": "writing",
+        "sourceKo": "[수업용 창작 · 학술 에세이 자료] 가람동 회의에서는 모든 참여자가 직함을 떼고 이름에 ‘님’을 붙이기로 했다. 처음 회의에 온 마리아는 회의록에 “사람을 틀린 직함으로 부를 걱정이 줄어 질문할 수 있었다”고 남겼다. 반면 안건을 상정하려면 이전과 같이 진행자가 먼저 동의해야 했다. 아린의 제안은 시간이 없다는 이유로 다음 회의로 넘어갔다. 회의 뒤 소피는 “누구나 말할 수 있다면서 안건이 어떻게 선택되는지는 여전히 알 수 없다”고 했다. 발언 시간이나 실제 반영 건수는 기록되지 않았다. 다른 동네와의 비교 자료도 없다.",
+        "prompt": {
+          "ko": "‘회의 참여의 평등’을 자기 말로 정의한 학술 에세이를 1,000자 안팎으로 쓰세요. 정의의 기준을 사례에 적용하고, 대안적 해석과 그 한계를 검토한 뒤 더 필요한 자료와 조건부 결론을 제시하세요.",
+          "de": "Schreib einen akademischen Essay mit rund 1.000 koreanischen Schriftzeichen. Definiere in eigenen Worten, was gleichberechtigte Beteiligung an einer Sitzung bedeutet. Wende deine Kriterien an, prüfe eine alternative Deutung und ihre Grenzen und schließe mit offenen Datenfragen und einem bedingten Urteil.",
+          "en": "Write an academic essay of about 1,000 Korean characters. Define equal participation in a meeting in your own terms. Apply the criteria, examine an alternative reading and its limits, and conclude with the evidence still needed and a conditional judgment."
+        },
+        "sampleAnswerKo": "회의 참여의 평등이란 참석자에게 똑같은 말을 쓰게 하는 상태일까. 이 글에서는 그것을 처음 온 사람도 질문을 꺼낼 수 있고, 그 질문이나 제안이 어떤 절차를 거쳐 다뤄지는지 알 수 있는 상태라고 정의한다. 여기서 평등은 모든 제안이 채택되어야 한다는 뜻이 아니다. 관심 있는 사람이 의견을 낼 수 있는지, 채택되지 않았을 때도 어떤 기준이 작용했는지 확인할 수 있는지를 함께 묻는 개념이다.\n가람동에서 직함 대신 이름에 ‘님’을 붙이기로 한 변화는 첫째 기준에서 의미가 있다. 마리아는 정확한 직함을 모른다는 걱정이 줄어 질문할 수 있었다고 직접 기록했다. 질문을 망설이던 이유 하나가 적어도 한 사람에게서 약해졌다는 근거다. 그러나 이 기록에는 다른 사람이 얼마나 자주 발언했는지, 누구의 의견이 결정에 영향을 미쳤는지는 나오지 않는다. 질문이 한 번 나왔다는 사실로 참여의 평등이 이루어졌다고 결론 내리기는 이르다.\n다른 해석도 가능하다. 회의 시간이 짧다면 진행자가 안건을 골라야 할 때가 있고, 하나를 다음 회의로 넘겼다는 사실만으로 아린이 차별받았다고 할 수는 없다. 오히려 순서를 정해 주어야 말이 길어지는 몇 사람에게 시간이 집중되는 것을 막을 수도 있다. 다만 이런 해석이 설득력을 얻으려면 순서가 무엇을 기준으로 정해지고 보류한 안건에 다시 기회가 돌아오는지 참여자가 알 수 있어야 한다. 소피가 문제 삼은 것도 진행자가 있다는 사실 자체보다 그 선택 과정이 보이지 않는다는 점이었다.\n다음 회의에서는 발언 횟수만 세지 말고 누가 어떤 안건을 냈는지, 보류 이유를 설명했는지, 뒤의 회의에서 그 안건을 실제로 다뤘는지 기록해 보자. 말을 꺼내지 않은 참석자에게는 질문이 없었는지, 질문할 틈을 찾지 못했는지도 따로 물을 필요가 있다. 이런 자료가 쌓여야 호칭의 변화와 절차의 변화를 나누어 살필 수 있다. 가람동의 사례는 호칭이 참여의 문을 열 수 있음을 보여 준다. 그 문을 지난 뒤에도 제안을 다룰 기준이 누구에게나 보일 때, 비로소 회의 전체가 더 평등해졌다는 평가에 힘이 실릴 것이다.",
+        "criteriaKo": [
+          "약 1,000자 분량의 학술 에세이에 개념의 명시적 정의와 적용할 수 있는 판단 기준을 제시한다.",
+          "호칭과 발언 진입, 진행 권한과 안건 반영을 구분하며 사례에 정의를 일관되게 적용한다.",
+          "대안적 해석·증거의 한계·추가 자료·조건부 결론을 연결하고 한 회의를 사회 전체로 일반화하지 않는다."
+        ],
+        "feedback": {
+          "ko": "정의에 넣은 각 기준이 본문의 어느 관찰과 연결되는지 확인하세요. 제안 하나가 보류됐다는 사실에서 차별이나 평등을 곧바로 단정하지 말고, 무엇을 더 알아야 하는지 적어 보세요.",
+          "de": "Prüfe für jedes Kriterium deiner Definition, welche Beobachtung dazu passt. Ein vertagter Antrag belegt weder Benachteiligung noch Gleichberechtigung. Benenne die fehlenden Informationen.",
+          "en": "Connect every criterion in your definition to an observation. A single deferred item doesn’t establish either unfairness or equality. Identify the missing evidence."
+        },
+        "criteria": {
+          "de": [
+            "Definiere das Thema in deinem akademischen Essay von etwa 1.000 koreanischen Schriftzeichen ausdrücklich. Formuliere Kriterien, die sich auf den Fall anwenden lassen.",
+            "Wende die Definition durchgehend an. Unterscheide Anrede und Zugang zum Gespräch von der Sitzungsleitung und der Frage, welche Vorschläge berücksichtigt werden.",
+            "Verknüpfe alternative Deutung, Beleggrenzen, zusätzlich benötigte Daten und bedingtes Urteil. Verallgemeinere die eine Sitzung nicht auf die Gesellschaft."
+          ],
+          "en": [
+            "In an academic essay of about 1,000 Korean characters, explicitly define the concept and give criteria you can apply to the case.",
+            "Apply your definition consistently. Distinguish forms of address and opportunities to speak from control over the meeting and which proposals are taken up.",
+            "Connect the alternative interpretation, limits of the evidence, additional data needed, and conditional conclusion. Avoid generalizing from one meeting to society as a whole."
+          ]
+        }
+      },
+      {
+        "id": "L12.G02",
+        "skill": "speaking",
+        "sourceKo": "[수업용 창작 전문 기사 〈구술 기록의 자동 전사와 검색 누락〉] 가람 기록관은 동네 구술 자료를 문자로 바꾸는 두 전사 방식을 시험했다. 같은 화자의 음성 열 편에서 사람이 먼저 지명 스무 곳의 등장 위치를 표시하고 이를 참조 기준으로 삼았다. 방식 가는 실제 지명 스무 곳 중 열여섯 곳을 찾아냈고, 지명이 아닌 말 두 곳을 지명으로 표시했다. 방식 나는 열아홉 곳을 찾고 일곱 곳을 잘못 표시했다. ‘재현율’은 실제 지명 중 시스템이 찾은 몫을 가리킨다. 이 시험에서 나는 재현율이 높았지만 확인해야 할 잘못된 표시도 많았다. 화자나 녹음 조건이 바뀌었을 때 어느 방식이 나을지는 시험하지 않았다.\n청중의 질문: “그러면 동네 이름을 찾으려는 우리는 그냥 나 방식만 쓰면 되나요?”",
+        "prompt": {
+          "ko": "기사를 읽고 기록관을 처음 찾은 주민에게 말로 설명하세요. 전문 용어 하나를 생활어로 풀고, 수치의 이점과 대가를 예로 보여 준 뒤 질문에 조건을 붙여 답하세요. 기사에 없는 확신을 덧붙이지 마세요.",
+          "de": "Erkläre den Artikel mündlich jemandem, der zum ersten Mal im Archiv ist. Erkläre einen Fachbegriff in Alltagssprache. Zeig an den Zahlen, was die Verfahren jeweils leisten und welche Fehler dabei entstehen. Antworte auf die Frage je nach Suchziel und bleib bei dem, was aus dem Artikel hervorgeht.",
+          "en": "Explain the article aloud to a first-time archive visitor. Put one technical term in everyday language, illustrate the benefit and trade-off with figures, and give a conditional answer to the visitor’s question. Preserve the article’s uncertainty."
+        },
+        "sampleAnswerKo": "여기서 ‘재현율’이라는 건 녹음에 실제로 나온 동네 이름을 얼마나 놓치지 않고 찾아냈느냐는 뜻이에요. 사람이 먼저 스무 군데에 표시를 해 뒀는데, 가는 그중 열여섯 군데를 찾았고 나는 열아홉 군데를 찾았어요. 오래된 지명이 혹시 한 군데라도 더 나오는지 살피려면 나 방식이 도움이 되겠죠. 대신 지명이 아닌 말 일곱 군데에도 지명 표시가 붙었으니, 검색 목록에 뜬 말은 직접 들어 봐야 해요. 가 방식은 그런 잘못된 표시가 두 군데였고요. 무엇을 놓치는 게 더 아쉬운지, 후보를 들어 볼 시간이 얼마나 되는지에 따라 고르면 돼요. 이번에는 한 사람의 녹음만 시험했으니 다른 분의 자료에서도 같을지는 아직 몰라요.",
+        "criteriaKo": [
+          "‘실제로 등장한 지명 중 찾은 몫’을 비전문가가 이해할 말로 정확히 풀고 분모를 바꾸지 않는다.",
+          "더 많이 찾은 점과 잘못 표시한 점을 실제 수치에 연결한다.",
+          "방문객의 사용 목적에 맞게 조건을 붙이며 다른 화자·녹음에 대한 일반화를 피한다."
+        ],
+        "feedback": {
+          "ko": "‘열아홉 곳을 찾았다’와 ‘검색 결과 열아홉 개가 전부 맞다’는 말은 달라요. 방문객이 검색 뒤 무엇을 직접 확인하면 좋은지 알려 주세요.",
+          "de": "„19 echte Treffer gefunden“ bedeutet nicht, dass alle Suchergebnisse stimmen. Erkläre, was der Gast nach der Suche selbst überprüfen kann.",
+          "en": "Finding 19 actual mentions doesn’t mean that every search result is correct. Explain what the visitor can check after searching."
+        },
+        "criteria": {
+          "de": [
+            "Erkläre den Begriff ohne Fachsprache: Welchen Anteil aller tatsächlich vorkommenden Ortsnamen findet das System? Behalte diese Bezugsgröße bei.",
+            "Belege mit den tatsächlichen Zahlen, wie viele echte Treffer die Verfahren finden und wie viele falsche Markierungen hinzukommen.",
+            "Knüpfe deine Antwort an das Suchziel des Gastes. Übertrage das Ergebnis nicht ungeprüft auf andere Stimmen oder Aufnahmen."
+          ],
+          "en": [
+            "Explain the term in everyday language: what fraction of all the place-name mentions that actually occur did the system find? Keep that denominator.",
+            "Use the actual figures to compare the additional correct matches with the incorrect labels.",
+            "Make your answer depend on the visitor’s goal. Avoid extending the result to other speakers or recordings."
+          ]
+        }
+      },
+      {
+        "id": "L12.G03",
+        "skill": "writing",
+        "sourceKo": "[수업용 창작 사극 장면 · 옛 문체는 이해용] 오래된 책을 옮기는 날, 스승이 제자에게 말한다.\n스승: “자네, 어제 물이 어디까지 찼던가? 책을 윗방으로 옮기게. 비가 그치거들랑 창을 열어 두게.”\n제자: “물이 문턱까지 찼소. 소중한 책을 어찌 여기에 두고 가리오?”\n스승: “벌써 첫 권을 옮겨 놓았구려.”\n제자가 나머지 짐을 가지러 자리를 뜬다. 스승은 혼잣말로 “내 여기 남아 끝까지 지키리라” 한다.",
+        "prompt": {
+          "ko": "이 장면을 오늘날의 한국어 대사로 고쳐 쓰세요. 회상하여 묻기, 조건이 붙은 지시, 수사적 물음, 새로 알아차림, 혼잣말의 다짐을 살리세요. 마지막에 옛 표현 하나와 선택한 현대 표현의 기능을 짧게 설명하세요.",
+          "de": "Übertrage die Szene in heutige koreanische Dialogsprache. Erhalte die Frage nach einer Erinnerung, die bedingte Anweisung, die rhetorische Frage, die neue Erkenntnis und den Vorsatz im Selbstgespräch. Erkläre abschließend kurz die Funktion eines alten Ausdrucks und deiner modernen Entsprechung.",
+          "en": "Rewrite the dialogue in present-day Korean. Preserve the request to recall, the conditional instruction, the rhetorical question, the new realization and the private resolve. Briefly explain the function of one historical form and your modern rendering."
+        },
+        "sampleAnswerKo": "스승: “어제 물이 어디까지 찼는지 기억나요? 책을 윗방으로 옮겨 주세요. 비가 그치면 창문을 열어 두고요.”\n제자: “문턱까지 찼어요. 이렇게 소중한 책을 어떻게 여기 두고 가겠어요?”\n스승: “벌써 첫 권은 옮겨 놓았네요.”\n스승의 혼잣말: “난 여기 남아서 끝까지 지킬 거야.”\n‘어찌 … 가리오?’는 방법을 묻는 말이라기보다 그럴 수 없다는 뜻을 강하게 드러내요. 그래서 현대 대사도 ‘어떻게 … 가겠어요?’라고 옮겼어요.",
+        "criteriaKo": [
+          "옛 어미를 만들어 쓰지 않고 제시된 대사를 자연스러운 현대 한국어로 바꾼다.",
+          "질문·부탁·조건·수사적 부정·새로 알아차림·다짐에 맞는 현대 표현을 선택한다.",
+          "스승과 제자의 관계, 이미 옮긴 첫 권과 남은 책, 공개 발화와 혼잣말을 보존하고 한 표현의 기능을 설명한다."
+        ],
+        "feedback": {
+          "ko": "‘비가 그치면’은 창을 열 조건이에요. 이미 옮긴 책과 앞으로 할 일도 나누어 보세요. 말끝은 달라도 관계와 화행이 살아 있으면 적절해요.",
+          "de": "Das Fenster soll geöffnet werden, wenn der Regen aufgehört hat. Unterscheide, welches Buch schon weggebracht wurde und was noch zu tun ist. Verschiedene heutige Satzenden passen, wenn die Beziehung und die Sprechabsicht erhalten bleiben.",
+          "en": "The rain stopping is the condition for opening the window. Separate what is already done from what remains. Different modern endings work if they preserve the relationship and intent."
+        },
+        "criteria": {
+          "de": [
+            "Übertrage die vorgegebenen Dialogzeilen in natürliches heutiges Koreanisch. Du brauchst keine historischen Endungen zu erfinden.",
+            "Wähle passende heutige Formen für Frage, Bitte, Bedingung, rhetorische Verneinung, neue Erkenntnis und Vorsatz.",
+            "Erhalte das Verhältnis zwischen Lehrperson und Schüler, die Unterscheidung zwischen dem ersten, schon weggebrachten Buch und den übrigen sowie den Wechsel von Gespräch zu Selbstgespräch. Erkläre die Funktion eines Ausdrucks."
+          ],
+          "en": [
+            "Rewrite the dialogue in natural present-day Korean, without inventing historical endings.",
+            "Choose modern expressions that preserve the question, request, condition, rhetorical refusal, new realization, and resolve.",
+            "Preserve the relationship between teacher and pupil, the distinction between the first book already moved and the remaining books, and the change from dialogue to private speech. Explain what one expression does."
+          ]
+        }
+      }
+    ],
+    "reviews": []
+  }
+}

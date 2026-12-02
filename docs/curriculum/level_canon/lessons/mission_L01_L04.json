@@ -1,0 +1,926 @@
+{
+  "L01.U02": {
+    "sourceKo": "아린: 이게 볼펜이에요?\n현우: 아니요, 볼펜이 아니에요. 연필이에요.",
+    "comprehension": {
+      "skill": "listening",
+      "prompt": {
+        "ko": "대본을 가리고 들으세요. 현우의 대답을 듣고 물건 이름을 말하세요.",
+        "de": "Hör zu, ohne das Skript mitzulesen. Was ist der Gegenstand laut Hyeonu?",
+        "en": "Listen without looking at the script. What does Hyeonu say the object is?"
+      },
+      "sampleAnswerKo": "연필이에요.",
+      "feedback": {
+        "ko": "아린은 볼펜인지 물었어요. 현우의 대답은 ‘연필’이에요.",
+        "de": "Arin fragt, ob es ein Kugelschreiber ist. Hyeonu nennt einen Bleistift (연필).",
+        "en": "Arin asks if it is a pen. Hyeonu identifies it as a pencil (연필)."
+      },
+      "choicePrompt": {
+        "ko": "현우는 무슨 물건이라고 했어요?",
+        "de": "Was ist es laut Hyeonu für ein Gegenstand?",
+        "en": "What does Hyeonu say the object is?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "책을 들고 있어요. 소피가 “그게 공책이에요?”라고 물어요. 아니라고 하고 물건의 이름을 말하세요.",
+        "de": "Du hältst ein Buch. Sophie fragt, ob es ein Heft ist. Verneine und sag ihr, was du in der Hand hast.",
+        "en": "You are holding a book. Sophie asks if it is a notebook. Say no and tell her what you are holding."
+      },
+      "sampleAnswerKo": "아니요, 공책이 아니에요. 책이에요.",
+      "feedback": {
+        "ko": "‘아니요, 책이에요’도 맞아요. 공책과 책을 구별해 주세요.",
+        "de": "아니요, 책이에요 reicht auch. Entscheidend ist der Unterschied zwischen Heft und Buch.",
+        "en": "아니요, 책이에요 works too. Make clear that the object is a book."
+      },
+      "sourceAudioTurns": []
+    }
+  },
+  "L01.U03": {
+    "sourceKo": "소피: 크리스티안 씨, 지금 뭐 해요?\n크리스티안: 영화를 봐요. 소피 씨는요?\n소피: 책을 읽어요.",
+    "comprehension": {
+      "skill": "listening",
+      "prompt": {
+        "ko": "대본을 가리고 들으세요. 누가 영화를 봐요?",
+        "de": "Hör zu, ohne das Skript mitzulesen. Wer schaut gerade einen Film?",
+        "en": "Listen without looking at the script. Who is watching a film?"
+      },
+      "sampleAnswerKo": "크리스티안이요.",
+      "feedback": {
+        "ko": "‘영화를 봐요’는 크리스티안의 대답이에요. 말로 답할 때는 이름만 말해도 돼요.",
+        "de": "Christian sagt 영화를 봐요. Wenn du mündlich antwortest, genügt sein Name.",
+        "en": "Christian says 영화를 봐요. If you’re answering aloud, his name is enough."
+      },
+      "choicePrompt": {
+        "ko": "누가 영화를 봐요?",
+        "de": "Wer schaut gerade einen Film?",
+        "en": "Who is watching a film?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "지금 커피를 마셔요. 소피가 뭘 하는지 물으면 대답하고 소피에게도 같은 질문을 하세요.",
+        "de": "Du trinkst gerade Kaffee. Antworte Sophie, wenn sie fragt, was du machst, und frag sie dann dasselbe.",
+        "en": "You are drinking coffee. Answer Sophie when she asks what you are doing, then ask her the same question."
+      },
+      "sampleAnswerKo": "커피를 마셔요. 지금 뭐 해요?",
+      "feedback": {
+        "ko": "‘커피 마셔요’처럼 조사를 빼고 대답해도 돼요. 행동을 알려 주고 상대에게도 물어보세요.",
+        "de": "커피 마셔요 geht auch ohne Partikel. Nenne deine Tätigkeit und gib die Frage an Sophie zurück.",
+        "en": "커피 마셔요 works without the particle too. Say what you are doing, then ask Sophie about herself."
+      },
+      "sourceAudioTurns": []
+    }
+  },
+  "L01.U04": {
+    "sourceKo": "마리아: 어디에 가요?\n아린: 도서관에 가요. 마리아 씨는요?\n마리아: 저는 은행에 가요.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "마리아는 어디에 가요?",
+        "de": "Wohin geht Maria?",
+        "en": "Where is Maria going?"
+      },
+      "sampleAnswerKo": "은행에 가요.",
+      "feedback": {
+        "ko": "마리아의 목적지는 은행이에요. 도서관에 가는 사람은 아린이에요.",
+        "de": "Maria geht zur Bank. Arin geht in die Bibliothek.",
+        "en": "Maria is going to the bank. Arin is going to the library."
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "학교에 가요. 현우가 메시지를 보내요. “어디에 가요?” 답장을 쓰고, 현우는 어디에 가는지도 물으세요.",
+        "de": "Du bist auf dem Weg zur Schule. Hyeonu fragt dich im Chat, wohin du gehst. Antworte und frag, wohin Hyeonu geht.",
+        "en": "You’re on your way to school when Hyeonu texts to ask where you’re going. Reply, then ask where Hyeonu is going."
+      },
+      "sampleAnswerKo": "학교에 가요. 어디에 가요?",
+      "feedback": {
+        "ko": "‘학교’ 뒤에 ‘에’를 붙여 목적지를 보여 주세요. 이어서 현우의 목적지도 물으세요.",
+        "de": "에 nach 학교 gibt dein Ziel an. Frag anschließend auch Hyeonu nach dem Ziel.",
+        "en": "에 after 학교 marks your destination. Then ask where Hyeonu is going."
+      }
+    }
+  },
+  "L01.U05": {
+    "sourceKo": "소피: 지갑이 가방 안에 있어요?\n아린: 아니요. 지갑은 책상 위에 있어요. 열쇠가 가방 안에 있어요.",
+    "comprehension": {
+      "skill": "listening",
+      "prompt": {
+        "ko": "대본을 가리고 들으세요. 가방 안에 뭐가 있어요?",
+        "de": "Hör zu, ohne das Skript mitzulesen. Was ist in der Tasche?",
+        "en": "Listen without looking at the script. What is inside the bag?"
+      },
+      "sampleAnswerKo": "열쇠가 있어요.",
+      "feedback": {
+        "ko": "말로 답할 때는 ‘열쇠’만으로도 충분해요. 지갑은 책상 위에 있어요.",
+        "de": "Wenn du mündlich antwortest, reicht 열쇠. Das Portemonnaie liegt auf dem Tisch.",
+        "en": "In a spoken answer, 열쇠 is enough. The wallet is on the desk."
+      },
+      "choicePrompt": {
+        "ko": "가방 안에 뭐가 있어요?",
+        "de": "Was ist in der Tasche?",
+        "en": "What is inside the bag?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "소피가 우산을 찾아요. 가방 안은 비어 있고 우산은 의자 옆에 있어요. 두 곳을 짚어 알려 주세요.",
+        "de": "Sophie sucht ihren Regenschirm. Die Tasche ist leer. Der Schirm ist neben dem Stuhl. Sag ihr, dass er nicht in der Tasche ist und wo sie ihn findet.",
+        "en": "Sophie is looking for her umbrella. The bag is empty. The umbrella is beside the chair. Tell her it isn’t in the bag and where to find it."
+      },
+      "sampleAnswerKo": "가방 안에 없어요. 의자 옆에 있어요.",
+      "feedback": {
+        "ko": "가방에는 ‘없어요’, 의자 옆에는 ‘있어요’를 쓰면 소피가 우산을 찾을 수 있어요.",
+        "de": "Mit 없어요 für die Tasche und 있어요 für den Platz neben dem Stuhl kann Sophie den Schirm finden.",
+        "en": "Use 없어요 for the bag and 있어요 for the spot beside the chair so Sophie knows where to look."
+      },
+      "sourceAudioTurns": []
+    }
+  },
+  "L01.U07": {
+    "sourceKo": "주문 내역\n커피　한 잔\n사과 주스　두 잔\n물　한 병",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "사과 주스는 몇 잔이에요?",
+        "de": "Wie viele Gläser Apfelsaft stehen auf dem Bestellzettel?",
+        "en": "How many glasses of apple juice are on the order?"
+      },
+      "sampleAnswerKo": "두 잔이에요.",
+      "feedback": {
+        "ko": "사과 주스 옆에는 ‘두 잔’이라고 쓰여 있어요. ‘한 병’은 물의 수량이에요.",
+        "de": "Neben 사과 주스 steht 두 잔. 한 병 gehört zum Wasser.",
+        "en": "The order shows 두 잔 next to the apple juice. 한 병 is for the bottle of water."
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "카페에서 커피 한 잔과 사과 주스 세 잔을 주문하세요.",
+        "de": "Bestell im Café einen Kaffee und drei Gläser Apfelsaft.",
+        "en": "Order one coffee and three glasses of apple juice at the café."
+      },
+      "sampleAnswerKo": "커피 한 잔하고 사과 주스 세 잔 주세요.",
+      "feedback": {
+        "ko": "‘커피 한 잔 주세요. 사과 주스 세 잔 주세요’처럼 나눠도 돼요. ‘잔’ 앞에서는 ‘한’, ‘세’를 써요.",
+        "de": "Zwei einzelne Bestellsätze passen auch. Vor 잔 werden 하나 und 셋 zu 한 und 세.",
+        "en": "You can order the drinks in two sentences. Before 잔, use 한 for one and 세 for three."
+      }
+    }
+  },
+  "L01.U08": {
+    "sourceKo": "현우: 김밥을 좋아해요. 냉면도 좋아해요. 떡볶이는 안 먹어요. 아주 매워요.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "현우는 무슨 음식을 안 먹어요? 맛이 어때요?",
+        "de": "Welches Gericht isst Hyeonu nicht? Wie schmeckt es für Hyeonu?",
+        "en": "Which food does Hyeonu avoid? How does it taste to Hyeonu?"
+      },
+      "sampleAnswerKo": "떡볶이는 안 먹어요. 아주 매워요.",
+      "feedback": {
+        "ko": "‘떡볶이’와 ‘매워요’가 두 질문의 답이에요. 냉면도 좋아한다고 했어요.",
+        "de": "Mit 떡볶이 und 매워요 hast du beide Fragen beantwortet. Naengmyeon mag Hyeonu ebenfalls.",
+        "en": "떡볶이 and 매워요 answer both questions. Hyeonu likes naengmyeon too."
+      },
+      "choicePrompt": {
+        "en": "Which food does Hyeonu avoid, and what does he say about its taste?"
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "같이 먹을 점심을 정해요. 좋아하는 음식 하나와 먹지 않는 음식 하나를 현우에게 써 주세요.",
+        "de": "Ihr überlegt, was ihr zu Mittag essen wollt. Schreib Hyeonu, welches Gericht du magst und welches du nicht isst.",
+        "en": "You are deciding what to have for lunch together. Write to Hyeonu about one food you like and one you do not eat."
+      },
+      "sampleAnswerKo": "저는 비빔밥을 좋아해요. 고기는 안 먹어요.",
+      "feedback": {
+        "ko": "음식은 바꿔도 돼요. 좋아하는 것과 먹지 않는 것이 각각 드러나면 돼요.",
+        "de": "Wähle die Speisen selbst. Es soll klar sein, was du magst und was du nicht isst.",
+        "en": "You can choose your own foods. Make clear which one you like and which one you do not eat."
+      }
+    }
+  },
+  "L01.U09": {
+    "sourceKo": "한국어 수업\n화요일　오전 9:00~10:00\n목요일　오후 2:30~3:30",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "목요일 수업은 몇 시부터 몇 시까지예요?",
+        "de": "Wann beginnt und endet der Kurs am Donnerstag?",
+        "en": "What time does Thursday’s class start and finish?"
+      },
+      "sampleAnswerKo": "오후 두 시 반부터 세 시 반까지예요.",
+      "feedback": {
+        "ko": "시작은 2시 30분, 끝은 3시 30분이에요. ‘반’과 ‘삼십 분’ 모두 맞아요.",
+        "de": "Der Kurs geht von 14:30 bis 15:30 Uhr. Für die halbe Stunde passen 반 und 삼십 분.",
+        "en": "Class runs from 2:30 to 3:30 p.m. Both 반 and 삼십 분 express the half hour."
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "화요일 수업이 끝나면 바로 소피를 만나요. 소피에게 요일과 시간을 써 주세요.",
+        "de": "Direkt nach dem Dienstagskurs triffst du Sophie. Schreib ihr den Wochentag und die Uhrzeit.",
+        "en": "You are meeting Sophie right after Tuesday’s class. Text her the day and time."
+      },
+      "sampleAnswerKo": "화요일 오전 열 시에 만나요.",
+      "feedback": {
+        "ko": "화요일 수업은 오전 열 시에 끝나요. ‘화요일 오전 10시’처럼 짧게 써도 돼요.",
+        "de": "Der Dienstagskurs endet um zehn Uhr vormittags. Auch die kurze Nachricht 화요일 오전 10시 passt.",
+        "en": "Tuesday’s class ends at ten in the morning. The short message 화요일 오전 10시 works too."
+      }
+    }
+  },
+  "L01.U10": {
+    "sourceKo": "아린: 어디에서 한국어를 공부해요?\n마리아: 학교에서 공부해요. 집에서는 책을 읽어요.",
+    "comprehension": {
+      "skill": "listening",
+      "prompt": {
+        "ko": "대본을 가리고 들으세요. 마리아는 어디에서 책을 읽어요?",
+        "de": "Hör zu, ohne das Skript mitzulesen. Wo liest Maria Bücher?",
+        "en": "Listen without looking at the script. Where does Maria read books?"
+      },
+      "sampleAnswerKo": "집에서 읽어요.",
+      "feedback": {
+        "ko": "말로 답할 때는 ‘집에서’만으로도 돼요. 학교는 한국어를 공부하는 곳이에요.",
+        "de": "Mündlich genügt 집에서. In der Schule lernt Maria Koreanisch.",
+        "en": "In conversation, 집에서 is enough. School is where Maria studies Korean."
+      },
+      "choicePrompt": {
+        "ko": "마리아는 어디에서 책을 읽어요?",
+        "de": "Wo liest Maria Bücher?",
+        "en": "Where does Maria read books?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "수업에서 선생님이 다음에 공부할 장소를 말했는데 잘 못 들었어요. 천천히 다시 말해 달라고 부탁하세요.",
+        "de": "Du hast nicht verstanden, wo ihr das nächste Mal lernt. Bitte die Lehrkraft, es langsam zu wiederholen.",
+        "en": "In class, you did not catch where you will study next. Ask the teacher to repeat it slowly."
+      },
+      "sampleAnswerKo": "선생님, 천천히 다시 말해 주세요.",
+      "feedback": {
+        "ko": "‘다시 한번 말해 주세요. 천천히요’도 좋아요. 반복과 속도, 두 가지를 부탁하세요.",
+        "de": "다시 한번 말해 주세요. 천천히요 passt auch. Bitte sowohl um Wiederholung als auch um ein langsameres Tempo.",
+        "en": "다시 한번 말해 주세요. 천천히요 also works. Ask for both repetition and a slower pace."
+      },
+      "sourceAudioTurns": []
+    }
+  },
+  "L02.U01": {
+    "sourceKo": "소피: 지난 토요일에는 뭐 했어요?\n크리스티안: 도서관에서 책을 빌렸어요. 일요일에는 친구랑 공원에서 자전거를 탔어요.",
+    "comprehension": {
+      "skill": "listening",
+      "prompt": {
+        "ko": "대본을 가리고 들으세요. 크리스티안은 무슨 요일에 친구랑 뭘 했어요?",
+        "de": "Hör zu, ohne das Skript mitzulesen. An welchem Tag war Christian mit jemandem aus seinem Freundeskreis unterwegs? Was haben die beiden gemacht?",
+        "en": "Listen without looking at the script. On which day did Christian do something with a friend? What did they do?"
+      },
+      "sampleAnswerKo": "일요일에 친구랑 자전거를 탔어요.",
+      "feedback": {
+        "ko": "토요일은 책을 빌린 날이에요. 친구와 자전거를 탄 날은 일요일이에요.",
+        "de": "Am Samstag hat Christian ein Buch ausgeliehen. Die Radtour zu zweit war am Sonntag.",
+        "en": "Christian borrowed a book on Saturday. The bike ride with a friend was on Sunday."
+      },
+      "choicePrompt": {
+        "ko": "크리스티안은 무슨 요일에 친구랑 뭘 했어요?",
+        "de": "An welchem Tag hat Christian etwas mit einem Freund oder einer Freundin unternommen? Was haben sie gemacht?",
+        "en": "When did Christian spend time with a friend? What did they do?"
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "소피가 “지난 주말에 뭐 했어요?” 하고 물어요. 어디에서 무엇을 했는지 쓰고 소피에게도 물으세요.",
+        "de": "Sophie fragt nach deinem letzten Wochenende. Schreib, wo du was gemacht hast, und frag auch nach ihrem Wochenende.",
+        "en": "Sophie asks about last weekend. Write back with a place and an activity, then ask about her weekend too."
+      },
+      "sampleAnswerKo": "저는 집에서 영화를 봤어요. 소피 씨는 주말에 뭐 했어요?",
+      "feedback": {
+        "ko": "장소와 지난 일을 쓰고 질문을 덧붙이세요. ‘봤어요’나 ‘쉬었어요’처럼 지난 일은 과거로 말해요.",
+        "de": "Nenne Ort und Tätigkeit und frag zurück. Formen wie 봤어요 oder 쉬었어요 zeigen, dass du vom vergangenen Wochenende erzählst.",
+        "en": "Include the place and activity and ask a question in return. Forms like 봤어요 or 쉬었어요 put the activity in the past."
+      }
+    }
+  },
+  "L02.U03": {
+    "sourceKo": "현우의 가족 소개\n할머니께서는 지금 집에 계세요. 아버지는 학교에 일하러 가세요. 여동생은 도서관에 공부하러 가요.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "지금 집에는 누가 계세요? 누가 일하러 가세요?",
+        "de": "Wer ist gerade zu Hause? Wer geht zur Arbeit?",
+        "en": "Who is at home now? Who is going to work?"
+      },
+      "sampleAnswerKo": "할머니께서 집에 계세요. 아버지께서 일하러 가세요.",
+      "feedback": {
+        "ko": "집에 계신 분은 할머니예요. 여동생은 공부하러 가고, 아버지는 일하러 가세요.",
+        "de": "Zu Hause ist die Großmutter. Die jüngere Schwester geht lernen, der Vater geht arbeiten.",
+        "en": "The grandmother is at home. The younger sister is going to study and the father is going to work."
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "가족 사진을 보여 준다고 생각하세요. 할아버지와 어머니를 높임말로 소개하세요. 단서: 할아버지 — 지금 집 / 어머니 — 운동하러 가는 중.",
+        "de": "Stell dir vor, du zeigst ein Familienfoto. Stell beide Personen mit den passenden koreanischen Höflichkeitsformen vor: Der Großvater ist gerade zu Hause, die Mutter ist auf dem Weg zum Sport.",
+        "en": "Imagine showing someone a family photo. Introduce both people using appropriate Korean honorifics. Your grandfather is at home, and your mother is on her way to exercise."
+      },
+      "sampleAnswerKo": "할아버지는 지금 집에 계세요. 어머니는 운동하러 가세요.",
+      "feedback": {
+        "ko": "가족 호칭과 행동을 맞춰 주세요. ‘할아버지께서는 집에 계세요’처럼 ‘께서’를 써도 돼요.",
+        "de": "Ordne jeder Person die richtige Angabe zu. 할아버지께서는 집에 계세요 geht ebenfalls, mit 께서 für den Großvater.",
+        "en": "Match each person with the right detail. 할아버지께서는 집에 계세요 also works, using 께서 for the grandfather."
+      }
+    }
+  },
+  "L02.U04": {
+    "sourceKo": "아린: 토요일 세 시에 영화관 앞에서 만날까요?\n마리아: 세 시에는 수업이 있어요. 네 시는 어때요?\n아린: 좋아요. 그럼 네 시에 영화관 앞에서 만나요.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "두 사람이 정한 약속은 몇 시예요? 어디에서 만나요?",
+        "de": "Auf welche Uhrzeit und welchen Treffpunkt einigen sich die beiden?",
+        "en": "What time and place do they agree on?"
+      },
+      "sampleAnswerKo": "네 시에 영화관 앞에서 만나요.",
+      "feedback": {
+        "ko": "처음 제안한 시간은 세 시였어요. 마지막 메시지에서 네 시로 바뀌고 장소는 그대로예요.",
+        "de": "Drei Uhr war der erste Vorschlag. In der letzten Nachricht steht vier Uhr, weiterhin vor dem Kino.",
+        "en": "Three was the first suggestion. The final message says four, still in front of the cinema."
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "아린과 영화를 보기로 했어요. 영화는 오후 여섯 시에 시작해요. 그 전에 만날 시간과 장소를 정해서 메시지로 제안하세요.",
+        "de": "Du willst mit Arin ins Kino gehen. Der Film beginnt um 18 Uhr. Schlag im Chat einen Treffpunkt und eine Uhrzeit vor Filmbeginn vor.",
+        "en": "You are going to see a film with Arin. It starts at 6 p.m. Text a suggested meeting place and a time before the film."
+      },
+      "sampleAnswerKo": "오후 다섯 시 반에 영화관 앞에서 만날까요?",
+      "feedback": {
+        "ko": "여섯 시 전의 시간과 만날 장소가 있으면 돼요. ‘어때요?’로 제안해도 좋아요.",
+        "de": "Jede Uhrzeit vor 18 Uhr passt, wenn du auch einen Treffpunkt vorschlägst. Eine Frage mit 어때요? geht ebenfalls.",
+        "en": "Any time before 6 p.m. works if you also suggest a place. A suggestion ending in 어때요? works too."
+      }
+    }
+  },
+  "L02.U05": {
+    "sourceKo": "소피: 오늘 서울은 맑고 따뜻해요. 내일 날씨도 좋아요?\n현우: 내일은 비가 오겠어요.",
+    "comprehension": {
+      "skill": "listening",
+      "prompt": {
+        "ko": "대본을 가리고 들으세요. 소피가 말한 오늘 날씨는 어때요? 현우는 내일 날씨를 어떻게 예상해요?",
+        "de": "Hör zu, ohne das Skript mitzulesen. Wie beschreibt Sophie das Wetter heute? Was erwartet Hyeonu für morgen?",
+        "en": "Listen without looking at the script. How does Sophie describe today’s weather? What does Hyeonu expect tomorrow?"
+      },
+      "sampleAnswerKo": "오늘은 맑고 따뜻해요. 내일은 비가 오겠어요.",
+      "feedback": {
+        "ko": "오늘은 맑고 따뜻하다는 관찰이에요. 내일 비가 온다는 말은 예상이에요.",
+        "de": "Heute ist es sonnig und warm. Der Regen für morgen ist eine Vorhersage.",
+        "en": "Sophie says it’s sunny and warm today. Hyeonu thinks it will rain tomorrow."
+      },
+      "choicePrompt": {
+        "ko": "소피가 말한 오늘 날씨는 어때요? 현우는 내일 날씨를 어떻게 예상해요?",
+        "de": "Wie beschreibt Sophie das Wetter heute? Was erwartet Hyeonu für morgen?",
+        "en": "How does Sophie describe today’s weather? What does Hyeonu expect tomorrow?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "오늘은 춥고 바람이 불어요. 내일 아침 예보에는 눈 그림이 있어요. 같이 갈 사람에게 오늘 날씨와 내일 예상을 말하세요.",
+        "de": "Heute ist es kalt und windig. Für morgen früh zeigt die Vorhersage eine Schneeflocke. Beschreib deiner Begleitung das heutige Wetter und sag, was du für morgen erwartest.",
+        "en": "It is cold and windy today. The forecast shows a snowflake for tomorrow morning. Tell your companion what it is like today and what you expect tomorrow."
+      },
+      "sampleAnswerKo": "오늘은 춥고 바람이 불어요. 내일 아침에는 눈이 오겠어요.",
+      "feedback": {
+        "ko": "오늘의 추위와 바람을 말한 뒤, ‘눈이 오겠어요’처럼 내일 일을 예상해서 말하세요.",
+        "de": "Nenne für heute Kälte und Wind. Drück den Schnee für morgen als Vorhersage aus, etwa mit 눈이 오겠어요.",
+        "en": "Mention today’s cold and wind. Present tomorrow’s snow as a prediction, for example 눈이 오겠어요."
+      },
+      "sourceAudioTurns": []
+    }
+  },
+  "L02.U06": {
+    "sourceKo": "모자 가게\n파란색 모자　8,000원\n흰색 모자　12,000원\n소피: 동생은 흰색을 제일 좋아해요.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "동생이 가장 좋아하는 색의 모자는 얼마예요?",
+        "de": "Wie viel kostet die Mütze in der Lieblingsfarbe von Sophies jüngerem Geschwisterkind?",
+        "en": "How much is the hat in Sophie’s younger sibling’s favourite colour?"
+      },
+      "sampleAnswerKo": "만 이천 원이에요.",
+      "feedback": {
+        "ko": "동생은 흰색을 제일 좋아해요. 흰색 모자는 만 이천 원이에요. 팔천 원은 파란색 모자 가격이에요.",
+        "de": "Die Lieblingsfarbe ist Weiß. Die weiße Mütze kostet 12.000 Won, die blaue 8.000 Won.",
+        "en": "The favorite color is white. The white hat costs 12,000 won, and the blue one costs 8,000 won."
+      },
+      "choicePrompt": {
+        "de": "Sophies jüngere Schwester oder ihr jüngerer Bruder hat eine Lieblingsfarbe. Was kostet die Mütze in dieser Farbe?",
+        "en": "Sophie mentions her younger sibling’s favorite color. How much is the hat in that color?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "소피 역할이에요. 두 모자의 가격을 비교하고 동생에게 어떤 모자를 선물할지 말하세요.",
+        "de": "Du bist Sophie. Vergleiche die Preise der beiden Mützen. Welche würdest du deinem jüngeren Bruder oder deiner jüngeren Schwester schenken?",
+        "en": "Play Sophie. Compare the prices of the two hats and say which you will give your younger sibling."
+      },
+      "sampleAnswerKo": "(흰색 모자를 가리키며) 이 모자가 저 모자보다 비싸요. 동생한테 이 모자를 줄 거예요.",
+      "feedback": {
+        "ko": "가격 비교가 맞으면 둘 중 어느 모자를 골라도 돼요. ‘동생에게’와 ‘동생한테’ 모두 자연스러워요.",
+        "de": "Wenn der Preisvergleich stimmt, kannst du jede der beiden Mützen wählen. Für die Person, die das Geschenk bekommt, passen 동생에게 und 동생한테.",
+        "en": "Either choice works if the price comparison is accurate. Both 동생에게 and 동생한테 can mark the person receiving the gift."
+      }
+    }
+  },
+  "L02.U07": {
+    "sourceKo": "마리아: 아린 씨, 어제 왜 못 왔어요?\n아린: 미안해요. 감기에 걸려서 집에서 쉬었어요.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "아린은 왜 못 갔어요?",
+        "de": "Warum konnte Arin nicht kommen?",
+        "en": "Why couldn’t Arin come?"
+      },
+      "sampleAnswerKo": "감기에 걸려서 못 갔어요.",
+      "feedback": {
+        "ko": "이유는 감기예요. 집에서 쉰 것은 그다음에 한 일이에요.",
+        "de": "Der Grund war eine Erkältung. Zu Hause hat Arin sich ausgeruht.",
+        "en": "A cold was the reason. Resting at home is what Arin did as a result."
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "어제 현우와 산책 약속이 있었어요. 다리가 아파서 못 갔어요. 현우에게 짧은 사과와 이유를 쓰세요.",
+        "de": "Du wolltest gestern mit Hyeonu spazieren gehen. Dein Bein tat weh und du konntest nicht mit. Schreib Hyeonu eine kurze Entschuldigung mit dem Grund.",
+        "en": "You planned to go for a walk with Hyeonu yesterday. Your leg hurt and you could not go. Send Hyeonu a short apology with the reason."
+      },
+      "sampleAnswerKo": "어제 못 가서 미안해요. 다리가 아팠어요.",
+      "feedback": {
+        "ko": "‘미안해요. 다리가 아파서 못 갔어요’도 좋아요. 스스로 안 간 것이 아니라 아파서 갈 수 없었다는 뜻을 전하세요.",
+        "de": "미안해요. 다리가 아파서 못 갔어요 passt auch. Mit 못 wird klar, dass du wegen der Schmerzen nicht mitgehen konntest.",
+        "en": "미안해요. 다리가 아파서 못 갔어요 works too. 못 shows that the pain kept you from going."
+      }
+    }
+  },
+  "L02.U08": {
+    "sourceKo": "안내 방송: 여러분, 한국어 수업은 열 시에 시작합니다. 수업 전에 여기에 이름을 쓰십시오.",
+    "comprehension": {
+      "skill": "listening",
+      "prompt": {
+        "ko": "대본을 가리고 들으세요. 수업이 몇 시에 시작합니까? 그 전에 무엇을 해야 합니까?",
+        "de": "Hör zu, ohne das Skript mitzulesen. Wann beginnt der Kurs? Was soll man vorher tun?",
+        "en": "Listen without looking at the script. When does class start? What are participants asked to do beforehand?"
+      },
+      "sampleAnswerKo": "열 시에 시작합니다. 이름을 써야 합니다.",
+      "feedback": {
+        "ko": "수업은 열 시에 시작해요. 먼저 할 일을 말로 답할 때는 ‘이름을 씁니다’도 맞아요.",
+        "de": "Der Kurs beginnt um zehn. Wenn du mündlich antwortest, kannst du für die Aufgabe vorher auch 이름을 씁니다 sagen.",
+        "en": "Class starts at ten. If you answer aloud, 이름을 씁니다 is another way to say what to do before class."
+      },
+      "choicePrompt": {
+        "ko": "수업이 몇 시에 시작합니까? 그 전에 무엇을 해야 합니까?",
+        "de": "Wann beginnt der Kurs? Was soll man vorher tun?",
+        "en": "When does class start? What are participants asked to do beforehand?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "첫 수업이에요. 처음 만난 사람들에게 인사하고 이름을 말하세요. 한국어로 할 수 있는 일도 하나 소개하세요. ‘-습니다’ 말투를 쓰세요.",
+        "de": "Du bist zum ersten Mal im Kurs. Begrüße die anderen, stell dich mit Namen vor und nenne eine Sache, die du auf Koreanisch kannst. Verwende den formellen Stil mit -습니다.",
+        "en": "It’s your first class. Greet the group, say your name, and tell them one thing you can do in Korean. Use the formal -습니다 style."
+      },
+      "sampleAnswerKo": "안녕하십니까? 저는 소피입니다. 한국어로 제 이름을 쓸 수 있습니다.",
+      "feedback": {
+        "ko": "자기 이름과 실제로 할 수 있는 일을 말해도 돼요. ‘입니다’와 ‘할 수 있습니다’처럼 같은 격식체를 유지하세요.",
+        "de": "Du kannst deinen eigenen Namen und etwas nennen, das du tatsächlich kannst. Bleib beim formellen Stil, etwa mit 입니다 und 할 수 있습니다.",
+        "en": "Use your own name and a skill you have if you like. Keep the formal style throughout, for example with 입니다 and 할 수 있습니다."
+      },
+      "sourceAudioTurns": []
+    }
+  },
+  "L03.U02": {
+    "sourceKo": "마리아: 소피 씨, 오랜만이에요. 아린 씨한테서 이사 소식을 들었어요. 요즘 어때요?\n소피: 새 집은 학교하고 가까워서 좋아요. 덕분에 잘 지내요.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "마리아는 누구에게서 무슨 소식을 들었어요?",
+        "de": "Von wem hat Maria die Neuigkeit, und worum geht es?",
+        "en": "Who told Maria the news, and what was it about?"
+      },
+      "sampleAnswerKo": "아린 씨한테서 소피 씨의 이사 소식을 들었어요.",
+      "feedback": {
+        "ko": "소식은 아린이 전했고, 이사한 사람은 소피예요. 말할 때는 ‘한테서’ 대신 ‘에게서’를 써도 돼요.",
+        "de": "Arin hat die Neuigkeit erzählt, Sophie ist umgezogen. Wenn du das selbst erzählst, kannst du 에게서 anstelle von 한테서 sagen.",
+        "en": "Arin shared the news, and Sophie is the one who moved. When telling someone about it, you can say 에게서 instead of 한테서."
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "예전 한국어 선생님을 오랜만에 만났어요. 선생님이 “잘 지냈어요?” 하고 물으세요. 새 소식 한 가지를 말하고 선생님의 안부도 물으세요.",
+        "de": "Du triffst nach längerer Zeit deine frühere Koreanischlehrkraft. Sie erkundigt sich nach dir. Erzähl eine Neuigkeit und frag höflich zurück.",
+        "en": "You run into your former Korean teacher after a long time. They ask how you have been. Share one piece of news and ask how they have been."
+      },
+      "sampleAnswerKo": "네, 잘 지냈어요. 지난달에 이사했어요. 선생님도 잘 지내셨어요?",
+      "feedback": {
+        "ko": "새 소식은 바꿔도 돼요. 선생님께 안부를 물을 때 ‘지내셨어요?’나 ‘어떻게 지내세요?’처럼 높여 말하세요.",
+        "de": "Deine Neuigkeit ist frei wählbar. Sprich die Lehrkraft mit einer höflichen Form wie 지내셨어요? oder 어떻게 지내세요? an.",
+        "en": "Choose any piece of news. Use an honorific form such as 지내셨어요? or 어떻게 지내세요? when asking about the teacher."
+      }
+    }
+  },
+  "L03.U03": {
+    "sourceKo": "지도 앱 · 도서관 → 시장\n걸어서 25분\n버스 10분 · 도서관 앞에서 타기 · 시장에서 내리기",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "도서관에서 시장까지 어느 쪽이 더 빨라요? 얼마나 걸려요?",
+        "de": "Wie kommst du laut App schneller von der Bibliothek zum Markt? Wie lange dauert es?",
+        "en": "Which option in the app gets you from the library to the market faster? How long does it take?"
+      },
+      "sampleAnswerKo": "버스가 더 빨라요. 십 분 걸려요.",
+      "feedback": {
+        "ko": "걸으면 25분, 버스로는 10분이에요. 말로 답할 때는 ‘버스로 십 분’도 돼요.",
+        "de": "Zu Fuß dauert es 25 Minuten, mit dem Bus zehn. Wenn du mündlich antwortest, reicht 버스로 십 분.",
+        "en": "It takes 25 minutes on foot and 10 by bus. In conversation, 버스로 십 분 is enough."
+      },
+      "choicePrompt": {
+        "en": "Which route shown here gets you from the library to the market faster? How long does it take?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "현우가 도서관에서 시장까지 버스로 가려고 해요. 지도 앱을 보고 어디서 타고 어디서 내릴지 알려 주세요.",
+        "de": "Hyeonu möchte mit dem Bus von der Bibliothek zum Markt. Erkläre anhand der Wegbeschreibung, wo man ein- und aussteigen muss.",
+        "en": "Hyeonu wants to take the bus from the library to the market. Use the route shown here to explain where to get on and where to get off."
+      },
+      "sampleAnswerKo": "도서관 앞에서 버스를 타세요. 시장에서 내리세요.",
+      "feedback": {
+        "ko": "‘도서관 앞에서 타고 시장에서 내리세요’처럼 이어도 돼요. 출발 지점은 도서관 앞이에요.",
+        "de": "도서관 앞에서 타고 시장에서 내리세요 verbindet beide Schritte. Als Einstieg ist der Platz vor der Bibliothek angegeben.",
+        "en": "도서관 앞에서 타고 시장에서 내리세요 joins the two steps. The boarding point is in front of the library."
+      }
+    }
+  },
+  "L03.U04": {
+    "sourceKo": "아린: 이 찌개 많이 매워요?\n직원: 조금 매워요. 덜 맵게도 할 수 있어요.\n아린: 그럼 찌개 하나 주세요. 덜 맵게 해 주세요.",
+    "comprehension": {
+      "skill": "listening",
+      "prompt": {
+        "ko": "대본을 가리고 들으세요. 아린은 무엇을 주문해요? 맛은 어떻게 해 달라고 해요?",
+        "de": "Hör zu, ohne das Skript mitzulesen. Was bestellt Arin? Was soll die Küche am Geschmack ändern?",
+        "en": "Listen without looking at the script. What does Arin order? How does Arin want the flavour adjusted?"
+      },
+      "sampleAnswerKo": "찌개 하나요. 덜 맵게요.",
+      "feedback": {
+        "ko": "아린은 찌개 한 개를 덜 맵게 해 달라고 했어요. 말로는 ‘찌개 하나. 덜 맵게요’처럼 나눠 답해도 돼요.",
+        "de": "Arin möchte einen Eintopf, etwas weniger scharf. Mündlich kannst du auch in zwei Teilen antworten: 찌개 하나. 덜 맵게요.",
+        "en": "Arin asks for one stew, a little less spicy. When you say the order aloud, you can split it up: 찌개 하나. 덜 맵게요."
+      },
+      "choicePrompt": {
+        "ko": "아린은 무엇을 주문해요? 맛은 어떻게 해 달라고 해요?",
+        "de": "Was bestellt Arin, und wie scharf soll es sein?",
+        "en": "What does Arin order, and how spicy does Arin want it?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "식당에서 비빔밥을 덜 맵게 주문하세요. 식사 중에 반찬이 더 필요해요. 직원에게 두 번에 나누어 부탁하세요.",
+        "de": "Bestell ein Bibimbap mit weniger Schärfe. Bitte dann während des Essens um mehr Beilagen. Sprich die Bedienung zweimal an.",
+        "en": "Order a less spicy bibimbap. Then, during the meal, ask for more side dishes. Make the two requests separately."
+      },
+      "sampleAnswerKo": "비빔밥 하나 주세요. 덜 맵게 해 주세요. / 반찬 좀 더 주세요.",
+      "feedback": {
+        "ko": "먼저 비빔밥의 매운 정도를 말하고, 다음에는 반찬을 추가로 부탁하세요. ‘반찬 더 주실 수 있어요?’도 좋아요.",
+        "de": "Gib bei der Bestellung an, wie scharf das Bibimbap sein soll. Für den Nachschlag passt auch 반찬 더 주실 수 있어요?",
+        "en": "Specify the heat level when you order. For the extra side dishes, 반찬 더 주실 수 있어요? also works."
+      },
+      "sourceAudioTurns": []
+    }
+  },
+  "L03.U05": {
+    "sourceKo": "마리아의 아침 메모\n7:00　일어나기\n7:10　세수하기\n7:30　아침 먹기\n8:00　집에서 나가기\n문 닫기 전에 가방 확인!",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "마리아는 세수한 후에 몇 시에 아침을 먹어요? 나가기 직전에 무엇을 확인해요?",
+        "de": "Um wie viel Uhr frühstückt Maria, nachdem sie sich das Gesicht gewaschen hat? Was prüft sie kurz vor dem Gehen?",
+        "en": "What time does Maria eat breakfast after washing her face? What does she check just before leaving?"
+      },
+      "sampleAnswerKo": "일곱 시 반에 아침을 먹어요. 나가기 전에 가방을 확인해요.",
+      "feedback": {
+        "ko": "7시 10분은 세수하는 시간이에요. 아침은 7시 30분이고, 마지막 메모에 가방이 나와요.",
+        "de": "Um 7:10 Uhr wäscht sich Maria das Gesicht. Frühstück ist um 7:30 Uhr. In der letzten Zeile steht 가방, die Tasche.",
+        "en": "Maria washes her face at 7:10 and eats breakfast at 7:30. The last line names the bag, 가방."
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "새 룸메이트와 아침에 부엌을 같이 써요. 아침을 보통 언제 먹는지, 먹기 전과 먹은 후에 뭘 하는지 짧은 메모를 쓰세요.",
+        "de": "Du teilst die Küche mit jemandem, der neu eingezogen ist. Schreib kurz, wann du gewöhnlich frühstückst und was du davor und danach machst.",
+        "en": "You share the kitchen with a new housemate. Leave a note saying when you usually eat breakfast and what you do before and after it."
+      },
+      "sampleAnswerKo": "아침 먹기 전에 샤워해요. 보통 일곱 시에 먹어요. 먹은 후에 설거지해요.",
+      "feedback": {
+        "ko": "습관과 시간은 달라도 돼요. 아침 식사 전후에 하는 일을 순서대로 구별해 주세요.",
+        "de": "Uhrzeit und Gewohnheiten können andere sein. Zeig, was du vor dem Frühstück und was du danach machst.",
+        "en": "Your time and routines may differ. Make clear what comes before breakfast and what comes after."
+      }
+    }
+  },
+  "L03.U06": {
+    "sourceKo": "현우: 오늘 낮에는 따뜻해요. 저녁에는 쌀쌀할 거예요.\n소피: 그래요? 그럼 모자를 가져가야겠어요. 어제부터 기침도 나요.",
+    "comprehension": {
+      "skill": "listening",
+      "prompt": {
+        "ko": "대본을 가리고 들으세요. 소피는 무엇을 가져가요? 현우는 저녁 날씨가 어떨 거라고 해요? 소피는 어디가 불편해요?",
+        "de": "Hör zu, ohne das Skript mitzulesen. Was nimmt Sophie zum Anziehen mit? Welches Wetter erwartet Hyeonu für den Abend? Welche Beschwerden hat Sophie?",
+        "en": "Listen without looking at the script. What will Sophie take to wear? What weather does Hyeonu expect this evening? What symptom does Sophie have?"
+      },
+      "sampleAnswerKo": "모자를 가져가요. 저녁에는 쌀쌀할 거예요. 소피는 기침이 나요.",
+      "feedback": {
+        "ko": "저녁에는 쌀쌀할 거예요. 그래서 소피는 모자를 가져가요. 어제부터 기침도 나요.",
+        "de": "Am Abend soll es kühl werden. Sophie nimmt deshalb eine Mütze mit. Seit gestern hat sie auch Husten.",
+        "en": "It will probably be chilly this evening, so Sophie is taking a hat. She’s also had a cough since yesterday."
+      },
+      "choicePrompt": {
+        "ko": "소피는 무엇을 가져가요? 현우는 저녁 날씨가 어떨 거라고 해요? 소피에게 어떤 증상이 있어요?",
+        "de": "Was nimmt Sophie mit? Welches Wetter erwartet Hyeonu für den Abend? Welche Beschwerden hat Sophie?",
+        "en": "What is Sophie taking along? What weather does Hyeonu expect this evening, and what symptoms does Sophie mention?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "오늘 현우와 공원에서 산책하기로 했어요. 아침에 열이 나서 집에서 쉬어야 해요. 현우에게 몸 상태를 설명하고 다음에 같이 가자고 하세요.",
+        "de": "Du wolltest heute mit Hyeonu im Park spazieren gehen. Heute Morgen hast du Fieber bekommen und musst dich zu Hause ausruhen. Erklär Hyeonu, wie es dir geht, und schlag vor, ein anderes Mal zusammen zu gehen.",
+        "en": "You planned to go for a walk in the park with Hyeonu today. You’ve had a fever since this morning and need to rest at home. Tell Hyeonu how you feel and suggest going another day."
+      },
+      "sampleAnswerKo": "아침부터 열이 나요. 오늘은 집에서 쉬어야 해요. 다음에 같이 갈까요?",
+      "feedback": {
+        "ko": "‘열이 나서 오늘은 못 가요. 다음에 같이 걸을까요?’처럼 말해도 돼요. 몸 상태와 다음 제안을 모두 전하세요.",
+        "de": "Mit 열이 나서 오늘은 못 가요 erklärst du deine Absage. Frag dann, ob ihr ein anderes Mal gehen könnt.",
+        "en": "열이 나서 오늘은 못 가요 explains why you can’t go. Then ask if you can go another time."
+      },
+      "sourceAudioTurns": []
+    }
+  },
+  "L03.U07": {
+    "sourceKo": "직원: 여보세요. 오늘 저녁 여섯 시에는 두 분 자리가 있어요. 창가 자리는 일곱 시부터 있어요.\n마리아: 그럼 일곱 시에 창가 자리로 예약해 주세요.",
+    "comprehension": {
+      "skill": "listening",
+      "prompt": {
+        "ko": "대본을 가리고 들으세요. 마리아가 예약을 부탁한 시간과 자리 위치는 어떻게 돼요?",
+        "de": "Hör zu, ohne das Skript mitzulesen. Für welche Uhrzeit und welchen Platz bittet Maria um eine Reservierung?",
+        "en": "Listen without looking at the script. What time and what kind of table does Maria ask to reserve?"
+      },
+      "sampleAnswerKo": "일곱 시에 창문 옆 자리요.",
+      "feedback": {
+        "ko": "창가는 창문 옆이에요. 마리아는 그 자리가 있는 일곱 시를 골랐어요.",
+        "de": "창가 heißt „am Fenster“. Maria wählt sieben Uhr, weil dann ein Platz am Fenster frei ist.",
+        "en": "창가 means “by the window.” Maria chooses seven because a window table is available then."
+      },
+      "choicePrompt": {
+        "ko": "마리아가 예약을 부탁한 시간과 자리 위치는 어떻게 돼요?",
+        "de": "Für welche Uhrzeit und welchen Platz bittet Maria um eine Reservierung?",
+        "en": "What time would Maria like to reserve a table, and where does she want to sit?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "두 사람이 오늘 여섯 시에 먹으려고 전화했어요. 창가가 아니어도 괜찮아요. 예약을 부탁하고 두 사람 자리인지 확인하세요.",
+        "de": "Ihr möchtet heute zu zweit um sechs essen. Ein Tisch ohne Fensterplatz ist auch in Ordnung. Bitte am Telefon um eine Reservierung und frag nach, ob der Tisch für zwei ist.",
+        "en": "You’re calling to reserve a table for two at six today. You don’t need a window seat. Ask for the reservation and confirm that the table is for two."
+      },
+      "sampleAnswerKo": "오늘 저녁 여섯 시로 예약해 주세요. 두 명도 앉을 수 있지요?",
+      "feedback": {
+        "ko": "‘오늘 여섯 시에 두 명 예약해도 돼요?’처럼 한 문장으로 두 가지를 함께 물어도 돼요.",
+        "de": "오늘 여섯 시에 두 명 예약해도 돼요? klärt die Reservierung für sechs Uhr und die Personenzahl in einem Satz.",
+        "en": "오늘 여섯 시에 두 명 예약해도 돼요? checks the booking for six and the party size in one question."
+      },
+      "sourceAudioTurns": [
+        0
+      ]
+    }
+  },
+  "L04.U02": {
+    "sourceKo": "아린: 토요일에 집들이를 해요. 오후 여섯 시에 저희 집에 올 수 있어요?\n소피: 네, 갈게요. 제가 과일을 가져갈게요.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "아린은 언제 어디로 초대했어요? 소피는 무엇을 약속했어요?",
+        "de": "Wann und wohin lädt Arin ein? Was sagt Sophie zu?",
+        "en": "When and where is Arin’s invitation for? What does Sophie promise to do?"
+      },
+      "sampleAnswerKo": "토요일 오후 여섯 시에 아린 씨 집으로 초대했어요. 소피 씨는 집들이에 가기로 했어요. 과일도 가져가기로 했어요.",
+      "feedback": {
+        "ko": "집들이는 토요일 저녁 아린의 집에서 열려요. 소피는 가겠다고 했고 과일을 가져가기로 했어요.",
+        "de": "Die Einweihungsfeier ist am Samstagabend bei Arin. Sophie sagt zu und will Obst mitbringen.",
+        "en": "The housewarming is on Saturday evening at Arin’s home. Sophie accepts and offers to bring fruit."
+      },
+      "choicePrompt": {
+        "en": "When and where is Arin’s housewarming party? What does Sophie promise to do?"
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "현우를 일요일 점심 집들이에 초대하는 메시지를 쓰세요. 이어서 현우 역할로 갈 수 있는지 답하고 무엇을 해 줄지 한 가지 약속하세요.",
+        "de": "Lade Hyeonu für Sonntagmittag zur Einweihungsfeier bei dir ein. Antworte dann als Hyeonu, ob du kommen kannst, und sag eine Sache zu.",
+        "en": "Invite Hyeonu to your housewarming on Sunday at lunchtime. Then reply as Hyeonu, say whether you can come and promise one thing."
+      },
+      "sampleAnswerKo": "일요일 점심에 저희 집에 오실래요? 집들이를 해요. / 네, 갈게요. 제가 음료수를 가져갈게요.",
+      "feedback": {
+        "ko": "초대에는 날과 때가 있어야 해요. 답장은 ‘못 가요. 저녁에 전화할게요’처럼 거절과 다른 약속을 담아도 돼요.",
+        "de": "Aus der Einladung sollen Tag und Tageszeit hervorgehen. Auch eine Absage mit einem anderen Versprechen passt, etwa 못 가요. 저녁에 전화할게요.",
+        "en": "Include the day and time of day in the invitation. A refusal with a different promise also works, for example 못 가요. 저녁에 전화할게요."
+      }
+    }
+  },
+  "L04.U03": {
+    "sourceKo": "같이 살 사람을 찾아요!\n아린: 일찍 자서 조용한 집이 좋아요. 손님방이 하나 있어요. 저는 고양이 한 마리와 살아요. 고양이를 좋아하는 분을 찾아요.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "아린은 어떤 집을 좋아해요? 어떤 룸메이트를 찾아요?",
+        "de": "Was für eine Wohnung mag Arin? Was wünscht sich Arin von der Person, die einzieht?",
+        "en": "What kind of home does Arin like? What quality would Arin like in a housemate?"
+      },
+      "sampleAnswerKo": "조용한 집을 좋아해요. 고양이를 좋아하는 사람을 찾아요.",
+      "feedback": {
+        "ko": "집의 조건은 ‘조용한’, 사람의 조건은 ‘고양이를 좋아하는’이에요. 손님방은 집에 있는 방이에요.",
+        "de": "조용한 beschreibt die Wohnung. 고양이를 좋아하는 beschreibt die gesuchte Person. Das Gästezimmer gehört zur Wohnung.",
+        "en": "조용한 describes the home. 고양이를 좋아하는 describes the housemate. The guest room is a feature of the home."
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "같이 살 사람을 찾는 짧은 글을 쓰세요. 어떤 집을 원하는지, 어떤 생활 습관을 가진 사람과 살고 싶은지 한 가지씩 쓰세요.",
+        "de": "Schreib eine kurze Anzeige. Beschreibe deine Wunschwohnung und eine Gewohnheit, die du dir von der Person wünschst, die mit dir einzieht.",
+        "en": "Write a short ad. Describe the home you want and one habit you would like a housemate to have."
+      },
+      "sampleAnswerKo": "학교하고 가까운 집을 찾고 있어요. 요리한 후에 바로 설거지하는 사람과 같이 살고 싶어요.",
+      "feedback": {
+        "ko": "‘가까운 집’, ‘설거지하는 사람’처럼 각각 무엇을 꾸미는지 분명하게 쓰세요. 집과 습관은 자유롭게 골라도 돼요.",
+        "de": "In 가까운 집 und 설거지하는 사람 ist klar, was beschrieben wird. Wohnung und Gewohnheit kannst du frei wählen.",
+        "en": "In 가까운 집 and 설거지하는 사람 it is clear which noun each phrase describes. Choose your own home and habit."
+      }
+    }
+  },
+  "L04.U04": {
+    "sourceKo": "공용 주방 안내\n다 쓴 그릇은 바로 씻을 것.\n음식물 쓰레기는 문 옆 통에 버릴 것.\n밤 10시 이후에는 큰 소리로 통화하지 말 것.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "안내문에 따르면 음식물 쓰레기는 어디에 버려야 해요? 큰 소리로 통화하면 안 되는 때는 언제예요?",
+        "de": "Wohin gehören laut Aushang die Küchenabfälle? Ab wann sind laute Telefonate untersagt?",
+        "en": "According to the notice, where should food waste go? From what time are loud phone calls prohibited?"
+      },
+      "sampleAnswerKo": "문 옆 통에 버려야 해요. 밤 열 시부터 큰 소리로 통화하지 마세요.",
+      "feedback": {
+        "ko": "쓰레기통 위치는 문 옆이고 시간 제한은 밤 10시부터예요. 안내문은 큰 소리로 하는 통화를 제한해요.",
+        "de": "Der Behälter steht neben der Tür. Ab 22 Uhr gilt die Regel für laute Telefonate.",
+        "en": "The bin is beside the door. From 10 p.m., the rule applies to loud phone calls."
+      },
+      "choicePrompt": {
+        "en": "According to the notice, where should food waste go? When does the rule against loud phone calls start?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "공용 주방에 새로 온 사람에게 그릇을 다 쓴 뒤 해야 하는 일과 밤 10시 이후 하지 말아야 할 일을 정중하게 알려 주세요.",
+        "de": "Erkläre jemandem, der die Gemeinschaftsküche zum ersten Mal benutzt, höflich die Regel fürs Geschirr und die Regel ab 22 Uhr.",
+        "en": "Politely explain two rules to someone new to the shared kitchen. Tell them what to do with used dishes and what to avoid after 10 p.m."
+      },
+      "sampleAnswerKo": "그릇은 다 쓴 후에 바로 씻어 주세요. 밤 열 시 이후에는 큰 소리로 통화하지 마세요.",
+      "feedback": {
+        "ko": "안내문의 ‘씻을 것’은 대화에서 ‘씻어 주세요’로 전할 수 있어요. 통화 금지는 시간과 소리 크기를 함께 전하세요.",
+        "de": "Aus 씻을 것 auf dem Aushang kann im Gespräch 씻어 주세요 werden. Nenne bei den Telefonaten die Uhrzeit und die Lautstärke.",
+        "en": "The written instruction 씻을 것 can become 씻어 주세요 in conversation. Include both the time and the volume when explaining the phone rule."
+      }
+    }
+  },
+  "L04.U05": {
+    "sourceKo": "마리아: 이 동네에 이사 온 지 세 달 됐어요. 전에는 회사까지 버스로 한 시간 걸렸는데 지금은 걸어서 십 분이에요.",
+    "comprehension": {
+      "skill": "listening",
+      "prompt": {
+        "ko": "대본을 가리고 들으세요. 마리아가 이사 온 지 얼마나 됐어요? 출근길은 어떻게 달라졌어요?",
+        "de": "Hör zu, ohne das Skript mitzulesen. Wie lange wohnt Maria schon in dem Viertel? Was hat sich an ihrem Arbeitsweg geändert?",
+        "en": "Listen without looking at the script. How long has Maria lived in the neighbourhood? How has the commute changed?"
+      },
+      "sampleAnswerKo": "이사 온 지 세 달 됐어요. 전에는 버스로 한 시간 걸렸는데 지금은 걸어서 십 분이에요.",
+      "feedback": {
+        "ko": "산 기간은 세 달이에요. 출근 시간은 한 시간에서 십 분으로 줄었고 지금은 걸어서 가요.",
+        "de": "Maria wohnt seit drei Monaten dort. Aus einer Stunde Busfahrt sind zehn Minuten Fußweg geworden.",
+        "en": "Maria has lived there for three months. An hour on the bus has become a ten-minute walk."
+      },
+      "choicePrompt": {
+        "ko": "마리아가 이사 온 지 얼마나 됐어요? 출근길은 어떻게 달라졌어요?",
+        "de": "Wie lange wohnt Maria schon in dem Viertel? Was hat sich an ihrem Arbeitsweg geändert?",
+        "en": "How long has Maria lived in the neighborhood? How has her commute changed?"
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "한국어 수업에 다닌 지 두 달이에요. 처음에는 교실을 못 찾았지만 지금은 길을 알아요. 새로 온 사람에게 기간과 달라진 점을 말하세요.",
+        "de": "Du besuchst den Koreanischkurs seit zwei Monaten. Anfangs hast du den Raum nicht gefunden, inzwischen kennst du den Weg. Erzähl das jemandem, der neu im Kurs ist.",
+        "en": "You have been taking Korean classes for two months. At first you could not find the classroom, but now you know the way. Tell a newcomer how long you have been there and what has changed."
+      },
+      "sampleAnswerKo": "한국어 수업을 시작한 지 두 달 됐어요. 처음에는 교실을 못 찾았는데 지금은 길을 알아요.",
+      "feedback": {
+        "ko": "‘수업에 다닌 지 두 달 됐어요’도 좋아요. 기간을 말하고 처음과 지금의 차이를 설명하세요.",
+        "de": "수업에 다닌 지 두 달 됐어요 passt ebenfalls. Nenne die Dauer und zeig, was heute anders ist als am Anfang.",
+        "en": "수업에 다닌 지 두 달 됐어요 works too. Give the duration and explain how things differ from the beginning."
+      },
+      "sourceAudioTurns": []
+    }
+  },
+  "L04.U06": {
+    "sourceKo": "분실물 안내\n도서관 문 앞에서 지갑을 찾았어요. 검은색이고 안에 버스 카드가 있어요. 찾으시는 분은 1층으로 와 주세요.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "어디에서 지갑을 찾았어요? 주인은 어디로 가야 해요?",
+        "de": "Wo wurde das Portemonnaie gefunden? Wo kann es abgeholt werden?",
+        "en": "Where was the wallet found? Where should its owner go to claim it?"
+      },
+      "sampleAnswerKo": "도서관 문 앞에서 찾았어요. 일 층으로 가야 해요.",
+      "feedback": {
+        "ko": "‘문 앞’은 발견 장소이고 ‘1층’은 찾으러 갈 곳이에요. 두 장소를 구분하세요.",
+        "de": "Vor der Bibliothekstür ist der Fundort. Zur Abholung geht man auf Ebene 1 (1층).",
+        "en": "The library entrance is where it was found. Level 1 (1층) is where its owner should go."
+      }
+    },
+    "production": {
+      "skill": "speaking",
+      "prompt": {
+        "ko": "1층에서 직원에게 말을 걸어요. 잃어버린 물건을 설명하고 안내문 속 물건인지 확인할 수 있게 보여 달라고 부탁하세요.",
+        "de": "Sprich auf Ebene 1 das Personal an. Beschreibe, was du verloren hast, und bitte darum, das Fundstück ansehen zu dürfen. So kannst du prüfen, ob es dir gehört.",
+        "en": "Speak to the staff on level 1. Describe what you lost and ask to see the item so you can check whether it is yours."
+      },
+      "sampleAnswerKo": "검은색 지갑을 잃어버렸는데 안에 버스 카드가 있어요. 지갑을 좀 보여 주실 수 있어요?",
+      "feedback": {
+        "ko": "‘검은색’이나 ‘버스 카드’로 지갑을 구별하고, ‘한번 봐도 돼요?’처럼 확인할 수 있게 부탁하세요.",
+        "de": "Mit „schwarz“ oder „Busfahrkarte“ lässt sich das Portemonnaie beschreiben. 한번 봐도 돼요? ist eine passende Bitte, es ansehen zu dürfen.",
+        "en": "Use the color or the bus card to identify the wallet. 한번 봐도 돼요? is another way to ask to see it."
+      }
+    }
+  },
+  "L04.U07": {
+    "sourceKo": "한국어 연습 기록\n지난달: 듣기 5/10 · 읽기 8/10\n이번 달: 듣기 8/10 · 읽기 8/10\n아린의 메모: 듣기 연습은 매일 했음.",
+    "comprehension": {
+      "skill": "reading",
+      "prompt": {
+        "ko": "어느 점수가 올랐어요? 연습한 횟수에 대해 메모에서 알 수 있는 것은 뭐예요?",
+        "de": "In welchem Bereich ist die Punktzahl gestiegen? Was steht in der Notiz darüber, wie oft Arin geübt hat?",
+        "en": "Which score went up? What does the note say about how often Arin practised?"
+      },
+      "sampleAnswerKo": "듣기 점수가 올랐어요. 듣기 연습은 매일 했어요.",
+      "feedback": {
+        "ko": "듣기는 5점에서 8점으로 올랐고 읽기는 두 번 다 8점이에요. 메모의 ‘매일’이 빈도를 알려 줘요.",
+        "de": "Beim Hören sind es jetzt acht statt fünf Punkte. Beim Lesen blieb es bei acht. 매일 bedeutet „jeden Tag“.",
+        "en": "Listening rose from five to eight. Reading stayed at eight. 매일 tells you the practice was daily."
+      },
+      "choicePrompt": {
+        "ko": "어느 점수가 올랐어요? 아린은 듣기 연습을 얼마나 자주 했다고 적었어요?",
+        "en": "Which score went up? What do the notes say about how often Arin practiced?"
+      }
+    },
+    "production": {
+      "skill": "writing",
+      "prompt": {
+        "ko": "아린 역할로 기록 아래에 소감을 쓰세요. 달라진 점에 놀라거나 기뻐하는 반응과 다음 주에 하고 싶은 연습 한 가지를 담으세요.",
+        "de": "Schreib als Arin einen Kommentar zum Ergebnis. Zeig Überraschung oder Freude über die Veränderung und nenne eine Übung, die du nächste Woche machen möchtest.",
+        "en": "As Arin, write a comment about the results. Express surprise or pleasure at the change, then say what you’d like to practice next week."
+      },
+      "sampleAnswerKo": "듣기 점수가 많이 올랐네요! 다음 주에는 말하기도 연습하고 싶어요.",
+      "feedback": {
+        "ko": "달라진 점은 듣기 점수예요. 반응에는 ‘올랐네요’나 ‘늘었군요’를 쓸 수 있어요. 다음 연습은 자유롭게 정하세요.",
+        "de": "Verändert hat sich das Ergebnis beim Hören. 올랐네요 oder 늘었군요 drückt eine Reaktion darauf aus. Die nächste Übung kannst du selbst wählen.",
+        "en": "It is the listening score that changed. 올랐네요 or 늘었군요 can express your reaction. Choose your own practice for next week."
+      }
+    }
+  }
+}
