@@ -156,11 +156,14 @@ class _CourseStudyAudioButtonsState extends State<CourseStudyAudioButtons>
         onPressed: _playing ? _stop : () => _play(false),
       );
     }
-    final speakers = widget.lines.map((line) => line.speaker).toSet();
+    final speaker = _playing
+        ? _playingSpeaker
+        : widget.lines.firstOrNull?.speaker;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        if (speakers.length > 1) ...[
+        if (speaker != null &&
+            widget.lines.any((line) => line.speaker != speaker)) ...[
           Text(
             t.courseStudySpeaker,
             style: Theme.of(context).textTheme.labelLarge,
@@ -168,10 +171,10 @@ class _CourseStudyAudioButtonsState extends State<CourseStudyAudioButtons>
           Semantics(
             container: true,
             liveRegion: true,
+            label: speaker,
             localeForSubtree: const Locale('ko'),
-            child: Text(
-              _playing ? _playingSpeaker! : widget.lines.first.speaker,
-            ),
+            excludeSemantics: true,
+            child: Text(speaker),
           ),
         ],
         Wrap(
