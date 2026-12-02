@@ -225,9 +225,8 @@ class _AccountPendingOperationPanelState
           children: [
             Text(
               t.accountRecoveryPendingTitle,
-              style: SoriTextTheme.of(
-                context,
-              ).body.copyWith(fontWeight: FontWeight.w800),
+              style: SoriTextTheme.of(context).body
+                  .copyWith(fontWeight: FontWeight.w800),
             ),
             const SizedBox(height: Spacing.sm),
             Text(t.accountRecoveryPendingBody),
@@ -308,6 +307,69 @@ class _AccountPendingOperationPanelState
         ),
       ),
     );
+  }
+}
+
+/// Reuses the existing explicit confirmation and recovery before changing accounts.
+Future<void> confirmExistingAccountSwitch(
+  BuildContext context, {
+  required ExistingAccountLinkConflict conflict,
+  required AccountUiOperations operations,
+  required Future<void> Function() retry,
+  Future<void> Function()? onCompleted,
+}) async {
+  final t = AppL10n.of(context);
+  final confirmedSwitch = await showSoriDialog<bool>(
+    context: context,
+    builder: (dialogContext) => SoriDialog(
+      title: Text(t.accountSwitchTitle),
+      content: Text(t.accountSwitchBody),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.pop(dialogContext, false),
+          child: Text(t.btnCancel),
+        ),
+        FilledButton(
+          onPressed: () => Navigator.pop(dialogContext, true),
+          child: Text(t.accountSwitchConfirm),
+        ),
+      ],
+    ),
+  );
+  if (confirmedSwitch != true || !context.mounted) return;
+  _showProgress(context, t.accountOperationInProgress);
+  late final AccountSwitchResult switchResult;
+  try {
+    switchResult = await operations.switchToExisting(conflict);
+  } catch (_) {
+    if (!context.mounted) return;
+    Navigator.of(context, rootNavigator: true).pop();
+    await showSafeAccountFailure(context, retry: retry);
+    return;
+  }
+  if (!context.mounted) return;
+  Navigator.of(context, rootNavigator: true).pop();
+  switch (switchResult.status) {
+    case AccountSwitchStatus.completed:
+      // Same as the completed-link branch above: the first-link
+      // backfill only covers bookshelf + pack progress.
+      unawaited(
+        CloudSync.backup().catchError((Object error) {
+          AccountFailureDiagnostics.log('link.autoBackupFailed', error);
+        }),
+      );
+      await onCompleted?.call();
+    case AccountSwitchStatus.mergeDeferred:
+      // No CloudSync.backup() here — it would overwrite the unmerged
+      // cloud copy before the next-launch merge runs.
+      await _showLinkProblem(
+        context,
+        title: t.accountSwitchDeferredTitle,
+        body: t.accountSwitchDeferredBody,
+      );
+      await onCompleted?.call();
+    case AccountSwitchStatus.failed:
+      await showSafeAccountFailure(context, retry: retry);
   }
 }
 
@@ -431,59 +493,19 @@ Future<void> runConfirmedAccountLink(
           );
           return;
         }
-        final confirmedSwitch = await showSoriDialog<bool>(
-          context: context,
-          builder: (dialogContext) => SoriDialog(
-            title: Text(t.accountSwitchTitle),
-            content: Text(t.accountSwitchBody),
-            actions: [
-              TextButton(
-                onPressed: () => Navigator.pop(dialogContext, false),
-                child: Text(t.btnCancel),
-              ),
-              FilledButton(
-                onPressed: () => Navigator.pop(dialogContext, true),
-                child: Text(t.accountSwitchConfirm),
-              ),
-            ],
+        await confirmExistingAccountSwitch(
+          context,
+          conflict: conflict,
+          operations: operations,
+          retry: () => runConfirmedAccountLink(
+            context,
+            operations: operations,
+            provider: provider,
+            additionalProvider: additionalProvider,
+            onCompleted: onCompleted,
           ),
+          onCompleted: onCompleted,
         );
-        if (confirmedSwitch != true || !context.mounted) return;
-        _showProgress(context, t.accountOperationInProgress);
-        final switchResult = await operations.switchToExisting(conflict);
-        if (!context.mounted) return;
-        Navigator.of(context, rootNavigator: true).pop();
-        switch (switchResult.status) {
-          case AccountSwitchStatus.completed:
-            // Same as the completed-link branch above: the first-link
-            // backfill only covers bookshelf + pack progress.
-            unawaited(
-              CloudSync.backup().catchError((Object error) {
-                AccountFailureDiagnostics.log('link.autoBackupFailed', error);
-              }),
-            );
-            await onCompleted?.call();
-          case AccountSwitchStatus.mergeDeferred:
-            // No CloudSync.backup() here — it would overwrite the unmerged
-            // cloud copy before the next-launch merge runs.
-            await _showLinkProblem(
-              context,
-              title: t.accountSwitchDeferredTitle,
-              body: t.accountSwitchDeferredBody,
-            );
-            await onCompleted?.call();
-          case AccountSwitchStatus.failed:
-            await showSafeAccountFailure(
-              context,
-              retry: () => runConfirmedAccountLink(
-                context,
-                operations: operations,
-                provider: provider,
-                additionalProvider: additionalProvider,
-                onCompleted: onCompleted,
-              ),
-            );
-        }
     }
   } catch (error) {
     // ⚠️ 예전엔 `catch (_)` 였다. Google 연동이 실패해도 오류 객체를 통째로

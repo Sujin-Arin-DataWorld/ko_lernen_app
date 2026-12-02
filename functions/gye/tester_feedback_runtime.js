@@ -651,6 +651,7 @@ function createTesterFeedbackCallable({ handler, onCall } = {}) {
 }
 
 module.exports = {
+  activeDeletionOperation,
   CALLABLE_OPTIONS,
   FEEDBACK_ONLY_CONTENT_TYPES,
   MISSION_CATALOG,

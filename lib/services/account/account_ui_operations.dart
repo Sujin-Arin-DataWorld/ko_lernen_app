@@ -247,6 +247,7 @@ class ProductionAccountUiOperations
       final user = switch (provider) {
         AccountLinkProvider.google => await AuthService.linkWithGoogle(),
         AccountLinkProvider.apple => await AuthService.linkWithApple(),
+        AccountLinkProvider.facebook => await AuthService.linkWithFacebook(),
       };
       // 여기 도달한 null 은 **사용자가 계정 선택 시트를 닫은 것**뿐이다.
       // 시스템 불가는 AccountLinkUnavailable 로, 나머지 실패는 아래 catch 로 온다.

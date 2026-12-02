@@ -24,12 +24,16 @@ import 'package:ko_lernen_app/screens/onboarding_v2/onboarding_v2_journey_screen
 import 'package:ko_lernen_app/screens/onboarding_v2/welcome_screen.dart';
 import 'package:ko_lernen_app/screens/placement_diagnostic_screen.dart';
 import 'package:ko_lernen_app/screens/splash_screen.dart';
+import 'package:ko_lernen_app/screens/spielprofil/spielprofil_screen.dart';
+import 'package:ko_lernen_app/features/spielprofil/spielprofil_draft.dart';
+import 'package:ko_lernen_app/services/local_data_lifetime.dart';
 import 'package:ko_lernen_app/services/storage_service.dart';
 import 'package:ko_lernen_app/theme.dart';
 import 'package:ko_lernen_app/widgets/sori/card.dart';
 import 'package:ko_lernen_app/widgets/sori/mascot_preference.dart';
 import 'package:ko_lernen_app/widgets/sori/tiger_video.dart';
 import 'package:ko_lernen_app/widgets/sori/type_scale.dart';
+
 import 'support/einleitung_capture_assets.dart';
 
 const _safeInsets = EdgeInsets.only(top: 44, bottom: 34);
@@ -225,56 +229,102 @@ void main() {
     await _disposeEntry(tester);
   });
 
-  testWidgets('V2 final commit never exposes the generic guide loading state', (
+  for (final companion in OnboardingCompanion.values) {
+    testWidgets(
+      '${companion.name} opens Spielprofil directly on confirmation',
+      (tester) async {
+        final state =
+            OnboardingJourneyState.initial(DateTime.utc(2026, 8, 26, 12))
+                .copyWith(
+                  phase: OnboardingPhase.companion,
+                  storyPage: StoryPageId.heritageJourney,
+                  purposeDraft: OnboardingPurpose.dailyTravel,
+                  levelDraft: LearnerLevel.a1,
+                );
+        final repository = _MemoryJourneyRepository(state);
+        final coordinator = _coordinator(repository: repository);
+
+        await _pumpEntry(
+          tester,
+          OnboardingV2JourneyScreen(
+            firstRunCoordinator: coordinator,
+            initialResolution: FirstRunResolution(
+              entry: FirstRunEntry.companion,
+              state: state,
+              migratedLegacyState: false,
+            ),
+          ),
+          locale: const Locale('de'),
+          viewport: const (size: Size(390, 844), textScale: 1),
+          disableAnimations: false,
+        );
+        await _pumpUntilFound(
+          tester,
+          find.byKey(const ValueKey('onboarding-v2-companion-continue')),
+        );
+
+        final choice = find.byKey(
+          ValueKey('onboarding-v2-companion-${companion.name}'),
+        );
+        await tester.ensureVisible(choice);
+        await tester.tap(choice);
+        await tester.pump();
+        await tester.tap(
+          find.byKey(const ValueKey('onboarding-v2-companion-continue')),
+        );
+        for (var frame = 0; frame < 80; frame++) {
+          await tester.pump(const Duration(milliseconds: 16));
+          expect(
+            find.byType(IntroGateScreen, skipOffstage: false),
+            findsNothing,
+          );
+          expect(
+            find.text('Deine Anleitung wird vorbereitet …'),
+            findsNothing,
+            reason: 'Keep the companion visible until the profile is ready.',
+          );
+          if (find.byType(SpielprofilScreen).evaluate().isNotEmpty) break;
+        }
+        expect(find.byType(SpielprofilScreen), findsOneWidget);
+        expect(repository.state?.companionDraft, companion);
+        expect(repository.state?.phase, OnboardingPhase.complete);
+        expect(SpielprofilDraft.read()?.step, SpielprofilStep.select);
+        await _disposeEntry(tester);
+      },
+    );
+  }
+
+  testWidgets('cold restart at the old gate opens the saved profile step', (
     tester,
   ) async {
-    final state = OnboardingJourneyState.initial(DateTime.utc(2026, 8, 26, 12))
-        .copyWith(
-          phase: OnboardingPhase.companion,
-          storyPage: StoryPageId.heritageJourney,
-          purposeDraft: OnboardingPurpose.dailyTravel,
-          levelDraft: LearnerLevel.a1,
-          companionDraft: OnboardingCompanion.taego,
-        );
-    final repository = _MemoryJourneyRepository(state);
-    final coordinator = _coordinator(repository: repository);
-
+    final repository = _MemoryJourneyRepository(_gateState());
+    await const SpielprofilDraft(
+      step: SpielprofilStep.account,
+      name: 'Mika',
+      age: 24,
+      character: 12,
+    ).save(LocalDataLifetime.capture());
     await _pumpEntry(
       tester,
-      OnboardingV2JourneyScreen(
-        firstRunCoordinator: coordinator,
-        initialResolution: FirstRunResolution(
-          entry: FirstRunEntry.companion,
-          state: state,
-          migratedLegacyState: false,
-        ),
+      SplashScreen(
+        firstRunCoordinator: _coordinator(repository: repository),
+        displayDuration: Duration.zero,
+        readyGate: () async {},
       ),
       locale: const Locale('de'),
-      viewport: const (size: Size(390, 844), textScale: 1),
-      disableAnimations: false,
+      viewport: const (size: Size(402, 874), textScale: 1),
     );
-    await _pumpUntilFound(
-      tester,
-      find.byKey(const ValueKey('onboarding-v2-companion-continue')),
+    await _pumpUntilFound(tester, find.byType(SpielprofilScreen));
+    final screen = tester.widget<SpielprofilScreen>(
+      find.byType(SpielprofilScreen),
     );
-
-    await tester.tap(
-      find.byKey(const ValueKey('onboarding-v2-companion-continue')),
+    expect(
+      (screen.initial.step, screen.initial.character),
+      (SpielprofilStep.account, 12),
     );
-    var reachedGate = false;
-    for (var frame = 0; frame < 80; frame++) {
-      await tester.pump(const Duration(milliseconds: 16));
-      expect(
-        find.text('Deine Anleitung wird vorbereitet …'),
-        findsNothing,
-        reason: 'The durable gate state must not reuse initial-load UI.',
-      );
-      if (find.byType(IntroGateScreen).evaluate().isNotEmpty) {
-        reachedGate = true;
-        break;
-      }
-    }
-    expect(reachedGate, isTrue);
+    expect(find.byType(IntroGateScreen, skipOffstage: false), findsNothing);
+    expect(repository.state?.phase, OnboardingPhase.complete);
+    await _disposeEntry(tester);
   });
 
   testWidgets(

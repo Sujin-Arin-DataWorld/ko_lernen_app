@@ -10,12 +10,11 @@ import '../../models/learner_level.dart';
 import '../../motion/transitions.dart';
 import '../../services/analytics_service.dart';
 import '../../widgets/app_loading.dart';
-import '../../widgets/sori/button.dart';
+import 'intro_action.dart';
 import '../../widgets/sori/intro_motion.dart';
 import '../../widgets/sori/tokens.dart';
 import '../../widgets/sori/toast.dart';
-import '../app_shell.dart';
-import '../intro_gate_screen.dart';
+import '../spielprofil/spielprofil_entry.dart';
 import 'onboarding_companion_screen.dart';
 import 'onboarding_setup_screen.dart';
 import 'onboarding_story_screen.dart';
@@ -100,10 +99,10 @@ class _OnboardingV2JourneyScreenState extends State<OnboardingV2JourneyScreen> {
           Navigator.of(context).pushReplacementNamed('/splash');
           return;
         case FirstRunEntry.gate:
-          _replace(IntroGateScreen(firstRunCoordinator: _coordinator));
+          await _openSpielprofil();
           return;
         case FirstRunEntry.appShell:
-          _replace(AppShell(firstRunCoordinator: _coordinator));
+          _replace(afterEinleitung(firstRunCoordinator: _coordinator));
           return;
         case FirstRunEntry.story:
         case FirstRunEntry.setup:
@@ -118,7 +117,7 @@ class _OnboardingV2JourneyScreenState extends State<OnboardingV2JourneyScreen> {
           }
           _applyState(journeyState);
           if (resolution.entry == FirstRunEntry.committing) {
-            unawaited(_commitAndOpenGate());
+            unawaited(_commitAndOpenProfile());
           }
       }
     } catch (error) {
@@ -133,8 +132,6 @@ class _OnboardingV2JourneyScreenState extends State<OnboardingV2JourneyScreen> {
   void _replace(Widget screen) {
     _recordStoryExit(OnboardingStoryExit.dropped);
     // Completing first run must remove older first-run routes underneath it.
-    // The gate remains the next route when required by the durable journal;
-    // its eventual AppShell replacement must not reveal a stale draft on Back.
     Navigator.of(context).pushAndRemoveUntil(
       SoriTransitions.firstRun(context, (_) => screen),
       (_) => false,
@@ -270,7 +267,12 @@ class _OnboardingV2JourneyScreenState extends State<OnboardingV2JourneyScreen> {
     }
   }
 
-  Future<void> _commitAndOpenGate({bool fromCompanion = false}) async {
+  Future<void> _openSpielprofil() async {
+    final screen = await finishEinleitung(_coordinator);
+    if (mounted) _replace(screen);
+  }
+
+  Future<void> _commitAndOpenProfile({bool fromCompanion = false}) async {
     if (_busy) {
       return;
     }
@@ -279,24 +281,16 @@ class _OnboardingV2JourneyScreenState extends State<OnboardingV2JourneyScreen> {
       if (fromCompanion && !await _companionSave) {
         return;
       }
-      final next = fromCompanion
-          ? await _coordinator.commitFromCompanion()
-          : await _coordinator.commit();
+      if (fromCompanion) {
+        await _coordinator.commitFromCompanion();
+      } else {
+        await _coordinator.commit();
+      }
       if (!mounted) {
         return;
       }
       _recordJourneyDuration();
-      if (next.phase == OnboardingPhase.complete) {
-        _applyState(next);
-        _replace(AppShell(firstRunCoordinator: _coordinator));
-      } else {
-        // The durable gate journal is already committed. Keep the companion
-        // UI mounted behind the route transition instead of rendering the
-        // generic initial-load state. If route replacement is interrupted, the
-        // learner retains a usable retry surface and the next launch resolves
-        // the persisted gate directly.
-        _replace(IntroGateScreen(firstRunCoordinator: _coordinator));
-      }
+      await _openSpielprofil();
     } on OnboardingPlacementHistoryConflictException {
       _showPlacementHistoryConflict();
       await _load();
@@ -445,7 +439,7 @@ class _OnboardingV2JourneyScreenState extends State<OnboardingV2JourneyScreen> {
         },
         onContinue: (_) {
           unawaited(
-            _commitAndOpenGate(
+            _commitAndOpenProfile(
               fromCompanion: state.phase != OnboardingPhase.committing,
             ),
           );
@@ -453,13 +447,9 @@ class _OnboardingV2JourneyScreenState extends State<OnboardingV2JourneyScreen> {
         onBack: () =>
             unawaited(_runTransition(_coordinator.returnToStoryFromCompanion)),
       ),
-      // A durable gate is executable state, never a loading state. This branch
-      // is the fail-safe for an injected/restored state that reaches the
-      // presentation without going through [_load]'s route replacement.
-      OnboardingPhase.gate => IntroGateScreen(
+      OnboardingPhase.gate || OnboardingPhase.complete => afterEinleitung(
         firstRunCoordinator: _coordinator,
       ),
-      OnboardingPhase.complete => AppShell(firstRunCoordinator: _coordinator),
     };
 
     return Stack(
@@ -553,10 +543,9 @@ class _LoadFailure extends StatelessWidget {
           ],
         ),
       ),
-      footer: SoriButton.filled(
+      footer: IntroAction(
         key: const ValueKey('onboarding-v2-load-retry'),
         label: t.btnRetry,
-        fullWidth: true,
         onTap: () => unawaited(onRetry()),
       ),
     );

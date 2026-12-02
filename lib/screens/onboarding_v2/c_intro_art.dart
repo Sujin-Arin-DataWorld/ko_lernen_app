@@ -29,32 +29,6 @@ class CIntroArt extends StatelessWidget {
   );
 }
 
-class IntroCompactGoldBevel extends CustomPainter {
-  const IntroCompactGoldBevel();
-  @override
-  void paint(Canvas canvas, Size size) {
-    final rect = (Offset.zero & size).deflate(1.6);
-    canvas.drawRRect(
-      RRect.fromRectAndRadius(
-        rect,
-        const Radius.circular(IntroGeometry.compactBevel),
-      ),
-      Paint()
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = 1.5
-        ..shader = const LinearGradient(
-          begin: Alignment.topCenter,
-          end: Alignment.bottomCenter,
-          colors: [Color(0xe6ffedb0), Color(0x20ffedb0), Color(0x734d2608)],
-          stops: [0, .5, 1],
-        ).createShader(rect),
-    );
-  }
-
-  @override
-  bool shouldRepaint(covariant IntroCompactGoldBevel oldDelegate) => false;
-}
-
 class IntroPanel extends StatelessWidget {
   const IntroPanel({
     super.key,

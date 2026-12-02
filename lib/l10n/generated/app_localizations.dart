@@ -97,6 +97,354 @@ abstract class AppL10n {
     Locale('en'),
   ];
 
+  /// No description provided for @spielprofilAllowLookup.
+  ///
+  /// In de, this message translates to:
+  /// **'Über meine Handynummer gefunden werden'**
+  String get spielprofilAllowLookup;
+
+  /// No description provided for @spielprofilLookupDescription.
+  ///
+  /// In de, this message translates to:
+  /// **'Wer deine Nummer gespeichert hat, kann dich beim Kontaktabgleich finden.'**
+  String get spielprofilLookupDescription;
+
+  /// No description provided for @spielprofilNoContactMatches.
+  ///
+  /// In de, this message translates to:
+  /// **'Keine passenden Kontakte gefunden.'**
+  String get spielprofilNoContactMatches;
+
+  /// No description provided for @spielprofilContactsUnavailable.
+  ///
+  /// In de, this message translates to:
+  /// **'Der Kontaktabgleich ist gerade nicht verfügbar.'**
+  String get spielprofilContactsUnavailable;
+
+  /// No description provided for @spielprofilRetryContacts.
+  ///
+  /// In de, this message translates to:
+  /// **'Erneut versuchen'**
+  String get spielprofilRetryContacts;
+
+  /// No description provided for @spielprofilFacebookUnavailable.
+  ///
+  /// In de, this message translates to:
+  /// **'Die Facebook-Anmeldung ist derzeit nicht verfügbar. Wähle eine andere Anmeldeart oder lerne als Gast weiter.'**
+  String get spielprofilFacebookUnavailable;
+
+  /// No description provided for @spielprofilTitleSelect.
+  ///
+  /// In de, this message translates to:
+  /// **'Wer möchtest du sein?'**
+  String get spielprofilTitleSelect;
+
+  /// No description provided for @spielprofilBodySelect.
+  ///
+  /// In de, this message translates to:
+  /// **'Such dir einen Charakter aus, der zu dir passt.'**
+  String get spielprofilBodySelect;
+
+  /// No description provided for @spielprofilMore.
+  ///
+  /// In de, this message translates to:
+  /// **'Mehr entdecken'**
+  String get spielprofilMore;
+
+  /// No description provided for @spielprofilFirstChoice.
+  ///
+  /// In de, this message translates to:
+  /// **'Zur ersten Auswahl'**
+  String get spielprofilFirstChoice;
+
+  /// No description provided for @spielprofilChoose.
+  ///
+  /// In de, this message translates to:
+  /// **'Das bin ich'**
+  String get spielprofilChoose;
+
+  /// No description provided for @spielprofilAlready.
+  ///
+  /// In de, this message translates to:
+  /// **'Schon ein Konto?'**
+  String get spielprofilAlready;
+
+  /// No description provided for @spielprofilLogin.
+  ///
+  /// In de, this message translates to:
+  /// **'Anmelden'**
+  String get spielprofilLogin;
+
+  /// No description provided for @spielprofilTitleProfile.
+  ///
+  /// In de, this message translates to:
+  /// **'Wie dürfen wir dich nennen?'**
+  String get spielprofilTitleProfile;
+
+  /// No description provided for @spielprofilName.
+  ///
+  /// In de, this message translates to:
+  /// **'Dein Spielname'**
+  String get spielprofilName;
+
+  /// No description provided for @spielprofilAge.
+  ///
+  /// In de, this message translates to:
+  /// **'Dein Alter'**
+  String get spielprofilAge;
+
+  /// No description provided for @spielprofilYears.
+  ///
+  /// In de, this message translates to:
+  /// **'Jahre'**
+  String get spielprofilYears;
+
+  /// No description provided for @spielprofilLegalIntro.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit deiner Registrierung bei Hangul Sori stimmst du den'**
+  String get spielprofilLegalIntro;
+
+  /// No description provided for @spielprofilTerms.
+  ///
+  /// In de, this message translates to:
+  /// **'Nutzungsbedingungen'**
+  String get spielprofilTerms;
+
+  /// No description provided for @spielprofilLegalAnd.
+  ///
+  /// In de, this message translates to:
+  /// **'und der'**
+  String get spielprofilLegalAnd;
+
+  /// No description provided for @spielprofilPrivacy.
+  ///
+  /// In de, this message translates to:
+  /// **'Datenschutzerklärung'**
+  String get spielprofilPrivacy;
+
+  /// No description provided for @spielprofilLegalEnd.
+  ///
+  /// In de, this message translates to:
+  /// **'zu.'**
+  String get spielprofilLegalEnd;
+
+  /// No description provided for @spielprofilNext.
+  ///
+  /// In de, this message translates to:
+  /// **'Weiter'**
+  String get spielprofilNext;
+
+  /// No description provided for @spielprofilTitleAccount.
+  ///
+  /// In de, this message translates to:
+  /// **'Wie möchtest du starten?'**
+  String get spielprofilTitleAccount;
+
+  /// No description provided for @spielprofilBodyAccount.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit einem Konto kannst du auf mehreren Geräten weiterlernen.'**
+  String get spielprofilBodyAccount;
+
+  /// No description provided for @spielprofilGoogle.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit Google registrieren'**
+  String get spielprofilGoogle;
+
+  /// No description provided for @spielprofilFacebook.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit Facebook registrieren'**
+  String get spielprofilFacebook;
+
+  /// No description provided for @spielprofilApple.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit Apple registrieren'**
+  String get spielprofilApple;
+
+  /// No description provided for @spielprofilGuest.
+  ///
+  /// In de, this message translates to:
+  /// **'Als Gast weiterlernen'**
+  String get spielprofilGuest;
+
+  /// No description provided for @spielprofilTitleContacts.
+  ///
+  /// In de, this message translates to:
+  /// **'Lernt gemeinsam Koreanisch'**
+  String get spielprofilTitleContacts;
+
+  /// No description provided for @spielprofilBodyContacts.
+  ///
+  /// In de, this message translates to:
+  /// **'Finde Freunde aus deinen Kontakten, die schon bei Hangul Sori lernen.'**
+  String get spielprofilBodyContacts;
+
+  /// No description provided for @spielprofilContacts.
+  ///
+  /// In de, this message translates to:
+  /// **'Kontakte synchronisieren'**
+  String get spielprofilContacts;
+
+  /// No description provided for @spielprofilSkipContacts.
+  ///
+  /// In de, this message translates to:
+  /// **'Ohne Synchronisierung weiter'**
+  String get spielprofilSkipContacts;
+
+  /// No description provided for @spielprofilTitlePhone.
+  ///
+  /// In de, this message translates to:
+  /// **'Wie lautet deine Handynummer?'**
+  String get spielprofilTitlePhone;
+
+  /// No description provided for @spielprofilBodyPhone.
+  ///
+  /// In de, this message translates to:
+  /// **'Du bekommst einen sechsstelligen Code per SMS.'**
+  String get spielprofilBodyPhone;
+
+  /// No description provided for @spielprofilPhone.
+  ///
+  /// In de, this message translates to:
+  /// **'Handynummer'**
+  String get spielprofilPhone;
+
+  /// No description provided for @spielprofilCountry.
+  ///
+  /// In de, this message translates to:
+  /// **'Ländervorwahl'**
+  String get spielprofilCountry;
+
+  /// No description provided for @spielprofilSend.
+  ///
+  /// In de, this message translates to:
+  /// **'SMS-Code anfordern'**
+  String get spielprofilSend;
+
+  /// No description provided for @spielprofilTitleCode.
+  ///
+  /// In de, this message translates to:
+  /// **'Wie lautet dein Code?'**
+  String get spielprofilTitleCode;
+
+  /// No description provided for @spielprofilBodyCode.
+  ///
+  /// In de, this message translates to:
+  /// **'Gib die sechs Ziffern aus der SMS ein.'**
+  String get spielprofilBodyCode;
+
+  /// No description provided for @spielprofilCode.
+  ///
+  /// In de, this message translates to:
+  /// **'SMS-Code'**
+  String get spielprofilCode;
+
+  /// No description provided for @spielprofilVerify.
+  ///
+  /// In de, this message translates to:
+  /// **'Code bestätigen'**
+  String get spielprofilVerify;
+
+  /// No description provided for @spielprofilResend.
+  ///
+  /// In de, this message translates to:
+  /// **'Code erneut senden'**
+  String get spielprofilResend;
+
+  /// No description provided for @spielprofilChangeNumber.
+  ///
+  /// In de, this message translates to:
+  /// **'Nummer ändern'**
+  String get spielprofilChangeNumber;
+
+  /// No description provided for @spielprofilBadName.
+  ///
+  /// In de, this message translates to:
+  /// **'Gib deinen Spielnamen ein.'**
+  String get spielprofilBadName;
+
+  /// No description provided for @spielprofilBadAge.
+  ///
+  /// In de, this message translates to:
+  /// **'Gib dein Alter zwischen 1 und 120 Jahren ein.'**
+  String get spielprofilBadAge;
+
+  /// No description provided for @spielprofilBadCountry.
+  ///
+  /// In de, this message translates to:
+  /// **'Gib eine gültige Ländervorwahl ein, etwa +49.'**
+  String get spielprofilBadCountry;
+
+  /// No description provided for @spielprofilBadPhone.
+  ///
+  /// In de, this message translates to:
+  /// **'Prüfe deine Handynummer und die Ländervorwahl.'**
+  String get spielprofilBadPhone;
+
+  /// No description provided for @spielprofilBadCode.
+  ///
+  /// In de, this message translates to:
+  /// **'Gib alle sechs Ziffern aus der SMS ein.'**
+  String get spielprofilBadCode;
+
+  /// No description provided for @spielprofilServiceError.
+  ///
+  /// In de, this message translates to:
+  /// **'Das hat nicht geklappt. Bitte versuche es erneut.'**
+  String get spielprofilServiceError;
+
+  /// No description provided for @spielprofilSmsFailed.
+  ///
+  /// In de, this message translates to:
+  /// **'Der Code konnte nicht gesendet werden. Prüfe deine Nummer und versuche es erneut.'**
+  String get spielprofilSmsFailed;
+
+  /// No description provided for @spielprofilCodeFailed.
+  ///
+  /// In de, this message translates to:
+  /// **'Der Code konnte nicht bestätigt werden. Prüfe die Ziffern oder fordere einen neuen Code an.'**
+  String get spielprofilCodeFailed;
+
+  /// No description provided for @spielprofilSmsSent.
+  ///
+  /// In de, this message translates to:
+  /// **'Ein neuer Code wurde angefordert.'**
+  String get spielprofilSmsSent;
+
+  /// No description provided for @spielprofilSaveError.
+  ///
+  /// In de, this message translates to:
+  /// **'Dein Profil konnte nicht gespeichert werden. Versuche es erneut.'**
+  String get spielprofilSaveError;
+
+  /// No description provided for @spielprofilLoginGoogle.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit Google anmelden'**
+  String get spielprofilLoginGoogle;
+
+  /// No description provided for @spielprofilLoginApple.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit Apple anmelden'**
+  String get spielprofilLoginApple;
+
+  /// No description provided for @spielprofilLoginFacebook.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit Facebook anmelden'**
+  String get spielprofilLoginFacebook;
+
+  /// No description provided for @spielprofilCharacter.
+  ///
+  /// In de, this message translates to:
+  /// **'Figur'**
+  String get spielprofilCharacter;
+
   /// No description provided for @hanokTeaserTitle.
   ///
   /// In de, this message translates to:

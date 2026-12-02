@@ -44,6 +44,18 @@ void main() {
             expectedUid: 'mixed-uid',
           ),
           (
+            name: 'Facebook-linked member with an optional phone number',
+            uid: 'facebook-uid',
+            providerIds: <String>['phone', 'facebook.com'],
+            expectedUid: 'facebook-uid',
+          ),
+          (
+            name: 'phone number by itself is not a durable onboarding provider',
+            uid: 'phone-uid',
+            providerIds: <String>['phone'],
+            expectedUid: null,
+          ),
+          (
             name: 'missing UID despite Google provider',
             uid: null,
             providerIds: <String>['google.com'],

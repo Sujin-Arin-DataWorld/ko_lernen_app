@@ -30,12 +30,15 @@ import 'account/cloud_write_session.dart';
 import 'account/first_link_backfill.dart';
 import 'account/first_link_backfill_journal.dart';
 import 'account/google_oauth_client.dart';
+import 'account/facebook_oauth_client.dart';
 import 'app_startup_coordinator.dart';
 import 'bookshelf_service.dart';
 import 'pack_progress_service.dart';
 import 'push_service.dart';
 import 'storage_service.dart';
+
 import 'dart:async' show unawaited;
+
 import 'diagnostics_service.dart';
 
 @immutable
@@ -43,6 +46,7 @@ class AuthProviderState {
   const AuthProviderState({
     required this.isGoogleLinked,
     required this.isAppleLinked,
+    this.isFacebookLinked = false,
   });
 
   factory AuthProviderState.fromProviderIds(Iterable<String> providerIds) {
@@ -50,13 +54,15 @@ class AuthProviderState {
     return AuthProviderState(
       isGoogleLinked: ids.contains('google.com'),
       isAppleLinked: ids.contains('apple.com'),
+      isFacebookLinked: ids.contains('facebook.com'),
     );
   }
 
   final bool isGoogleLinked;
   final bool isAppleLinked;
+  final bool isFacebookLinked;
 
-  bool get isDurable => isGoogleLinked || isAppleLinked;
+  bool get isDurable => isGoogleLinked || isAppleLinked || isFacebookLinked;
 }
 
 /// Selects the Firebase UID that may own learning-data cloud backups.
@@ -99,6 +105,7 @@ abstract interface class AccountDeletionOperations {
 
   Future<void> reauthenticateWithGoogle();
   Future<String?> reauthenticateWithApple();
+  Future<void> reauthenticateWithFacebook();
   Future<void> recoverDeletedIdentity();
 
   /// Deletes the current Firebase Auth user from this device's session.
@@ -212,7 +219,7 @@ class AccountDeletionJournal {
       final sourceProviders = <String>{};
       for (final provider in rawSourceProviders) {
         if (provider is! String ||
-            !const {'google', 'apple'}.contains(provider) ||
+            !AccountLinkProvider.values.any((p) => p.name == provider) ||
             !sourceProviders.add(provider)) {
           throw const FormatException();
         }
@@ -411,6 +418,7 @@ Future<void> recoverCompletedDeletionIdentity({
   required String? currentUid,
   required bool currentIsAnonymous,
   CompletedDeletionProviderCleanup? cleanupGoogleProvider,
+  CompletedDeletionProviderCleanup? cleanupFacebookProvider,
   required CompletedDeletionFirebaseRecovery recoverFirebaseIdentity,
 }) async {
   assertCompletedDeletionRecoveryIdentitySafe(
@@ -421,9 +429,13 @@ Future<void> recoverCompletedDeletionIdentity({
   final normalizedCurrent = currentUid?.trim();
 
   final failures = <Object>[];
-  if (checkpoint.sourceProviders.contains('google')) {
+  for (final entry in {
+    'google': cleanupGoogleProvider,
+    'facebook': cleanupFacebookProvider,
+  }.entries) {
+    if (!checkpoint.sourceProviders.contains(entry.key)) continue;
     try {
-      final cleanup = cleanupGoogleProvider;
+      final cleanup = entry.value;
       if (cleanup == null) {
         throw const AccountOperationFailure(
           AccountOperationFailureCode.unavailable,
@@ -723,6 +735,8 @@ class AccountDeletionCoordinator {
       appleAuthorizationCode = code == null || code.isEmpty ? null : code;
     } else if (providers.isGoogleLinked) {
       await operations.reauthenticateWithGoogle();
+    } else if (providers.isFacebookLinked) {
+      await operations.reauthenticateWithFacebook();
     }
 
     AccountDeletionJournal? journal;
@@ -756,6 +770,7 @@ class AccountDeletionCoordinator {
             sourceProviders: {
               if (operations.providerState.isGoogleLinked) 'google',
               if (operations.providerState.isAppleLinked) 'apple',
+              if (operations.providerState.isFacebookLinked) 'facebook',
             },
           );
           await operations.writeDeletionJournal(journal!);
@@ -1490,6 +1505,13 @@ class _FirebaseAccountDeletionOperations implements AccountDeletionOperations {
   @override
   Future<void> recoverDeletedIdentity() async {
     final failures = <Object>[];
+    if (providerState.isFacebookLinked) {
+      try {
+        await FacebookOAuthClient.signOut();
+      } catch (error) {
+        failures.add(error);
+      }
+    }
     if (providerState.isGoogleLinked) {
       try {
         await GoogleOAuthClient.signOut();
@@ -1621,6 +1643,10 @@ class _FirebaseAccountDeletionOperations implements AccountDeletionOperations {
   Future<void> reauthenticateWithGoogle() {
     return AuthService._reauthenticateWithGoogle(user);
   }
+
+  @override
+  Future<void> reauthenticateWithFacebook() =>
+      AuthService._reauthenticateWithFacebook(user);
 
   @override
   Future<AccountOperationResult> requestAccountDeletion(
@@ -2102,6 +2128,7 @@ class AuthService {
 
   static bool get isGoogleLinked => providerState.isGoogleLinked;
   static bool get isAppleLinked => providerState.isAppleLinked;
+  static bool get isFacebookLinked => providerState.isFacebookLinked;
   static bool get isDurableLinked => providerState.isDurable;
 
   /// UID eligible for learning-progress backup, or `null` for anonymous-only
@@ -2430,6 +2457,80 @@ class AuthService {
     });
   }
 
+  static Future<User?> linkWithFacebook() async {
+    try {
+      if (isDurableLinked) {
+        return await _linkAdditionalProvider(AccountLinkProvider.facebook);
+      }
+      return await _runDurableIdentityMutation(() async {
+        final auth = _auth;
+        if (auth == null) throw const AccountLinkUnavailable();
+        await ensureSignedIn();
+        final user = auth.currentUser;
+        ensureAnonymousLinkSession(
+          hasUser: user != null,
+          isAnonymous: user?.isAnonymous ?? false,
+        );
+        if (user == null) throw const AccountLinkUnavailable();
+        final sourceUid = user.uid;
+        final credential = kIsWeb ? null : await _facebookNativeCredential(fresh: true);
+        if (!kIsWeb && credential == null) return null;
+        final attempt = await attemptAnonymousCredentialLink<User?>(
+          provider: AccountLinkProvider.facebook,
+          sourceUid: sourceUid,
+          currentUid: () => auth.currentUser?.uid,
+          credential: credential,
+          linkCredential: () async {
+            final result = kIsWeb
+                ? await user.linkWithPopup(FacebookAuthProvider())
+                : await user.linkWithCredential(credential!);
+            if (result.user?.uid != sourceUid) {
+              throw const AccountLinkSafetyFailure();
+            }
+            return result.user;
+          },
+        );
+        if (attempt is ExistingAccountLinkConflict) throw attempt;
+        return _activateSignedInUser(
+          (attempt as AnonymousCredentialLinked<User?>).value,
+          sourceUid: sourceUid,
+        );
+      });
+    } on FirebaseAuthException catch (error) {
+      if (const {
+        'popup-closed-by-user',
+        'cancelled-popup-request',
+        'target-verification-cancelled',
+      }.contains(error.code)) {
+        return null;
+      }
+      rethrow;
+    }
+  }
+
+  static Future<AuthCredential?> _facebookNativeCredential({
+    bool fresh = false,
+  }) {
+    final nonce = _generateNonce();
+    return FacebookOAuthClient.nativeCredential(
+      rawNonce: nonce,
+      nonceHash: _sha256(nonce),
+      fresh: fresh,
+    );
+  }
+
+  static Future<void> _reauthenticateWithFacebook(User user) async {
+    if (kIsWeb) {
+      await user.reauthenticateWithPopup(FacebookOAuthClient.webProvider);
+      return;
+    }
+    final credential = await _facebookNativeCredential(fresh: true);
+    if (credential == null) {
+      throw FirebaseAuthException(code: 'reauth-cancelled');
+    }
+    await user.reauthenticateWithCredential(credential);
+  }
+
   static Future<User?> _linkAdditionalProvider(AccountLinkProvider provider) {
     final user = current;
     final session = cloudWriteSessionController.current;
@@ -2460,6 +2561,13 @@ class AuthService {
         },
         linkCredential: (credential) async =>
             (await user.linkWithCredential(credential)).user?.uid,
+        reauthenticateFacebookPopup: kIsWeb
+            ? () => _reauthenticateWithFacebook(user)
+            : null,
+        linkFacebookPopup: kIsWeb
+            ? () async =>
+                  (await user.linkWithPopup(FacebookAuthProvider())).user?.uid
+            : null,
         reload: user.reload,
       );
       if (current?.uid != user.uid ||
@@ -3212,6 +3320,7 @@ class AuthService {
       cleanupGoogleProvider: () async {
         await GoogleOAuthClient.signOut();
       },
+      cleanupFacebookProvider: FacebookOAuthClient.signOut,
       recoverFirebaseIdentity: () async {
         if (auth == null) {
           throw const AccountOperationFailure(
@@ -3472,13 +3581,16 @@ class AuthService {
     return _runDurableIdentityMutation(() async {
       final auth = _auth;
       final oldUid = auth?.currentUser?.uid;
+      final facebookLinked = isFacebookLinked;
+      final googleLinked = isGoogleLinked;
       if (auth == null || oldUid == null) {
         return;
       }
       await _pushOwnershipTransitions.run(
         oldUid: oldUid,
         transition: () async {
-          await GoogleOAuthClient.signOut();
+          if (googleLinked || !facebookLinked) await GoogleOAuthClient.signOut();
+          if (facebookLinked) await FacebookOAuthClient.signOut();
           await auth.signOut();
           await ensureSignedIn(); // wieder anonym
         },
@@ -3507,6 +3619,13 @@ class AuthService {
     void Function()? assertCurrent,
   }) async {
     switch (provider) {
+      case AccountLinkProvider.facebook:
+        final facebook = await _facebookNativeCredential(fresh: true);
+        assertCurrent?.call();
+        if (facebook == null) {
+          throw FirebaseAuthException(code: 'target-verification-cancelled');
+        }
+        return facebook;
       case AccountLinkProvider.google:
         final googleUser = await GoogleOAuthClient.signInFresh(
           assertCurrent: assertCurrent ?? () {},
