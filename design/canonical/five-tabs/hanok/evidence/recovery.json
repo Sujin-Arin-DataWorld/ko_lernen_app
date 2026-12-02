@@ -1,0 +1,60 @@
+{
+  "viewport": [
+    444,
+    888
+  ],
+  "device_scale_factor": 2,
+  "channel": "chrome",
+  "historical_render_bytes": {
+    "Hanok": 2170863,
+    "Gye": 2295824,
+    "Dancheong": 2268058
+  },
+  "reconstructed": {
+    "Hanok": {
+      "size": [
+        888,
+        1776
+      ],
+      "bytes": 2170863,
+      "sha256": "30d97784e2bcdb2d049aac07e7949754a4b90845bc1539fca01e24e2e3e295b0"
+    },
+    "Gye": {
+      "size": [
+        888,
+        1776
+      ],
+      "bytes": 2295824,
+      "sha256": "28e3d1805fc2b27d5cca0b80077fc23d867cfd17f90047b1a16eb21d7cbec438"
+    },
+    "Dancheong": {
+      "size": [
+        888,
+        1776
+      ],
+      "bytes": 2268058,
+      "sha256": "97acff9f4bbcf8ba88c14993e70f857cce85284621c94b6adf3232b845708014"
+    }
+  },
+  "all_historic_byte_counts_match": true,
+  "historical_contact_jpeg_reencode_comparison": {
+    "Gye": {
+      "tested_size": [
+        318,
+        700
+      ],
+      "same_rgb_pixels_percent": 100.0,
+      "max_channel_diff": 0,
+      "mean_abs_channel_diff": 0.0
+    },
+    "Hanok": {
+      "tested_size": [
+        334,
+        700
+      ],
+      "same_rgb_pixels_percent": 100.0,
+      "max_channel_diff": 0,
+      "mean_abs_channel_diff": 0.0
+    }
+  }
+}

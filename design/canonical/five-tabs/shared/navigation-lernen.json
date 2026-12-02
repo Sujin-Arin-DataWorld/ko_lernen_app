@@ -1,0 +1,101 @@
+{
+  "reference": "Lernen first page, approved 2026-12-02",
+  "coordinates": "540 x 1080 reference, visual y relative to top of rail",
+  "top": 987,
+  "height": 93,
+  "width": 540,
+  "background": [
+    "#f8e0bc",
+    "#fbe6c7",
+    "#f7dfb9"
+  ],
+  "marker": {
+    "xOffset": 0,
+    "y": 75,
+    "width": 52,
+    "height": 5,
+    "color": "#39765b"
+  },
+  "items": [
+    {
+      "label": "Heute",
+      "source": "calendar.png",
+      "sourceRect": [
+        210,
+        146,
+        822,
+        957
+      ],
+      "rect": [
+        30,
+        12,
+        48,
+        56
+      ]
+    },
+    {
+      "label": "Lernen",
+      "source": "navigation-four.png",
+      "sourceRect": [
+        12,
+        239,
+        444,
+        324
+      ],
+      "rect": [
+        129,
+        21,
+        66,
+        48
+      ]
+    },
+    {
+      "label": "Spiele",
+      "source": "navigation-four.png",
+      "sourceRect": [
+        465,
+        212,
+        378,
+        363
+      ],
+      "rect": [
+        238,
+        14,
+        64,
+        61
+      ]
+    },
+    {
+      "label": "Hanok",
+      "source": "navigation-four.png",
+      "sourceRect": [
+        850,
+        181,
+        459,
+        385
+      ],
+      "rect": [
+        345,
+        12,
+        66,
+        56
+      ]
+    },
+    {
+      "label": "Belohnungen",
+      "source": "navigation-four.png",
+      "sourceRect": [
+        1325,
+        224,
+        381,
+        335
+      ],
+      "rect": [
+        457,
+        14,
+        59,
+        52
+      ]
+    }
+  ]
+}

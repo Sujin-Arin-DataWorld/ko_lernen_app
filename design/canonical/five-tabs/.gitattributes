@@ -1,0 +1,9 @@
+*.blend binary
+/review/Lernen-Lernpfad.html binary
+*-OFL.txt -whitespace
+*.zip binary
+review/phase1.template.html -text -whitespace
+review/phase1-media/*.html binary
+lernen/hd/evidence/** -text -whitespace
+shared/navigation-lernen.json -text -whitespace
+lettering/review.in.html whitespace=-blank-at-eof
