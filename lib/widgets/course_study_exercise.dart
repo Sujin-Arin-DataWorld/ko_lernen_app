@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 import 'package:unorm_dart/unorm_dart.dart' as unorm;
@@ -6,7 +7,9 @@ import 'package:unorm_dart/unorm_dart.dart' as unorm;
 import '../l10n/generated/app_localizations.dart';
 import '../models/course_study_catalog.dart';
 import '../services/course_study_progress.dart';
+import '../services/pronunciation_recorder.dart';
 import '../services/tts_service.dart';
+import 'course_spoken_response.dart';
 import 'sori/tts_unavailable_banner.dart';
 
 typedef CourseStudySpeak = Future<bool> Function(
@@ -189,6 +192,7 @@ class CourseStudyExercise extends StatefulWidget {
     this.reviewLesson,
     this.resumeIncorrect = false,
     this.allowNextAfterReview = false,
+    this.createRecorder = RecordPronunciationRecorder.new,
     this.speak = speakCourseStudyLine,
   });
 
@@ -198,6 +202,7 @@ class CourseStudyExercise extends StatefulWidget {
   final String? reviewLesson;
   final bool resumeIncorrect;
   final bool allowNextAfterReview;
+  final PronunciationRecorder Function() createRecorder;
   final CourseStudySpeak speak;
 
   @override
@@ -209,6 +214,9 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
   int? _choice;
   bool _heard = false;
   bool _saving = false;
+  int _turn = 0;
+  int _reviewTurn = 0;
+  final _responses = <int, Uint8List>{};
   late _AnswerPage _page = widget.resumeIncorrect
       ? _AnswerPage.incorrect
       : _AnswerPage.answer;
@@ -223,6 +231,9 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
     setState(() {
       _choice = null;
       _heard = false;
+      _turn = 0;
+      _reviewTurn = 0;
+      _responses.clear();
       _text.clear();
       _page = _AnswerPage.answer;
     });
@@ -251,6 +262,13 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
     FocusScope.of(context).unfocus();
     final item = widget.item;
     if (item.kind == 'selfCheck') {
+      if (_turn + 1 < item.partnerAudio.length + (item.learnerOpens ? 1 : 0)) {
+        setState(() {
+          _turn++;
+          _heard = false;
+        });
+        return;
+      }
       setState(() => _page = _AnswerPage.compare);
       return;
     }
@@ -274,7 +292,14 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
     final t = AppL10n.of(context);
     final item = widget.item;
     final lang = Localizations.localeOf(context).languageCode;
-    final listening = item.audio.isNotEmpty;
+    final partnerIndex = _turn - (item.learnerOpens ? 1 : 0);
+    final partner = item.partnerAudio;
+    final lines = partner.isNotEmpty && partnerIndex >= 0
+        ? [partner[partnerIndex]]
+        : item.audio;
+    final listening = lines.isNotEmpty;
+    final recorded = item.responseMode == 'recorded';
+    final moreTurns = _turn + 1 < partner.length + (item.learnerOpens ? 1 : 0);
     final spoken =
         item.kind == 'selfCheck' &&
         (item.responseMode == 'spoken' ||
@@ -294,21 +319,28 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
         (!listening || _heard) &&
         (item.kind == 'choice'
             ? _choice != null
+            : recorded
+            ? _responses.containsKey(_turn)
             : spoken || byHand || _text.text.trim().isNotEmpty);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         Text(item.prompt.pick(lang), style: theme.titleLarge),
-        if (!listening && item.sourceKo.isNotEmpty) ...[
+        if (item.sourceKo.isNotEmpty) ...[
           const SizedBox(height: 12),
           Text(t.courseStudySource, style: theme.labelLarge),
           SelectableText(item.sourceKo, style: theme.titleMedium),
         ],
         const SizedBox(height: 16),
-        if (listening && responding) ...[
+        if (partner.isNotEmpty && responding)
+          Text(
+            '${_turn + 1} / ${partner.length + (item.learnerOpens ? 1 : 0)}',
+          ),
+        if (listening && responding && (!recorded || !_heard)) ...[
           Text(t.courseStudyListenFirst),
           CourseStudyAudioButtons(
-            lines: item.audio,
+            key: ValueKey('${item.id}.$_turn'),
+            lines: lines,
             speak: widget.speak,
             onHeard: () => setState(() => _heard = true),
           ),
@@ -339,7 +371,25 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
                   ),
                 ),
               )
-          else if (!spoken && !byHand)
+          else if (recorded && (!listening || _heard))
+            CourseSpokenResponse(
+              key: ValueKey('${item.id}.response.$_turn'),
+              createRecorder: widget.createRecorder,
+              onListenAgain: listening
+                  ? () => setState(() {
+                      _heard = false;
+                      _responses.remove(_turn);
+                    })
+                  : null,
+              onResponse: (samples) => setState(() {
+                if (samples == null) {
+                  _responses.remove(_turn);
+                } else {
+                  _responses[_turn] = samples;
+                }
+              }),
+            )
+          else if (!recorded && !spoken && !byHand)
             TextField(
               controller: _text,
               enabled: !_saving && (!listening || _heard),
@@ -355,7 +405,9 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
           FilledButton(
             onPressed: canAnswer && !_saving ? _submit : null,
             child: Text(
-              spoken
+              moreTurns
+                  ? t.btnNext
+                  : spoken
                   ? t.courseStudySpoken
                   : item.kind == 'selfCheck'
                   ? t.courseStudyCompare
@@ -381,6 +433,28 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
               child: Text(t.questCorrect, style: theme.titleMedium),
             ),
           if (_page == _AnswerPage.compare) Text(t.courseStudySelfNote),
+          if (_page == _AnswerPage.review && _choice != null) ...[
+            Text(t.courseStudyAnswer, style: theme.labelLarge),
+            SelectableText(item.choices[_choice!]),
+          ],
+          if (_responses.isNotEmpty) ...[
+            if (_responses.length > 1)
+              DropdownButton<int>(
+                value: _reviewTurn,
+                items: [
+                  for (final turn in _responses.keys)
+                    DropdownMenuItem(
+                      value: turn,
+                      child: Text('${t.courseStudyAnswer} ${turn + 1}'),
+                    ),
+                ],
+                onChanged: (value) => setState(() => _reviewTurn = value!),
+              ),
+            CourseResponseReplay(
+              _responses[_reviewTurn]!,
+              key: ValueKey(_reviewTurn),
+            ),
+          ],
           if (_text.text.trim().isNotEmpty && _page == _AnswerPage.compare) ...[
             const SizedBox(height: 12),
             Text(t.courseStudyAnswer, style: theme.labelLarge),
@@ -395,19 +469,24 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
             Text(t.courseStudyModel, style: theme.labelLarge),
             SelectableText(item.modelKo, style: theme.titleMedium),
           ],
-          if (listening) ...[
+          if (listening || partner.isNotEmpty) ...[
             const SizedBox(height: 12),
             Text(t.courseStudyTranscript, style: theme.labelLarge),
             SelectableText(
-              item.audio
+              (partner.isEmpty ? item.audio : partner)
                   .map(
-                    (line) => dialogue && line.speaker.isNotEmpty
+                    (line) =>
+                        (dialogue || partner.isNotEmpty) &&
+                            line.speaker.isNotEmpty
                         ? '${line.speaker} · ${line.textKo}'
                         : line.textKo,
                   )
                   .join('\n'),
             ),
-            CourseStudyAudioButtons(lines: item.audio, speak: widget.speak),
+            CourseStudyAudioButtons(
+              lines: partner.isEmpty ? item.audio : partner,
+              speak: widget.speak,
+            ),
           ] else if (item.modelAudio.isNotEmpty)
             CourseStudyAudioButtons(
               lines: item.modelAudio,
@@ -417,8 +496,7 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
             const SizedBox(height: 12),
             Text(feedback),
           ],
-          if (item.criteriaKo.isNotEmpty)
-            for (final criterion in item.criteriaKo) Text('• $criterion'),
+          for (final criterion in item.criteriaFor(lang)) Text('• $criterion'),
           const SizedBox(height: 16),
           if (_page == _AnswerPage.review) ...[
             FilledButton(onPressed: _retry, child: Text(t.courseStudyReturn)),

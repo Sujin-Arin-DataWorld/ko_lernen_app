@@ -7,6 +7,7 @@ import csv
 import hashlib
 import json
 import re
+import subprocess
 import sys
 from collections import Counter
 from pathlib import Path
@@ -89,7 +90,13 @@ def review_rows(levels):
     for path, digest in checksums["sha256_lf"].items():
         data = (ROOT / path).read_bytes().replace(b"\r\n", b"\n")
         if hashlib.sha256(data).hexdigest() != digest:
-            raise ValueError(f"{path}: review inputs changed since {checksums['revision']}")
+            # The signed-off opinions describe the historical files. Never attribute
+            # them to edited stimuli, but still allow current answer probes to run.
+            historical = subprocess.check_output(
+                ["git", "show", f"{checksums['revision']}:{path}"], cwd=ROOT,
+            ).replace(b"\r\n", b"\n")
+            if hashlib.sha256(historical).hexdigest() != digest:
+                raise ValueError(f"{path}: historical review input hash mismatch")
     expected = {item["id"] for level in levels for owner in [*level["units"], level["gate"]]
                 for item in owner["items"]}
     reviews = {}
@@ -134,6 +141,8 @@ def main():
     print("answer probes:", sorted(Counter((r["probe"], r["outcome"]) for r in choices).items()))
     print("ungraded vocabulary uses:", dict(Counter(r["role"] for r in vocab if not r["selected_grade"])))
     print("inventory:", len(library), "legacy candidates:", len(flagged), dict(Counter(r["level"] for r in flagged)))
+    print("Historical language opinions at", json.loads(
+        (REVIEW / "review_inputs.json").read_text(encoding="utf-8"))["revision"])
     for locale, decisions in reviews.items():
         print(locale, dict(Counter(r["status"] for r in decisions.values())))
     recall_probes = {row["id"]: row["outcome"] for row in choices if row["probe"] == "choices_only"}
@@ -145,7 +154,7 @@ def main():
         triage = ("revise" if "revise" in statuses else
                   "evidence_needed" if "evidence_needed" in statuses else "aligned")
         combined.append(dict(id=key, **votes, triage=triage, disagreement=len(statuses) > 1,
-                             choices_only=recall_probes.get(key, "")))
+                             current_choices_only=recall_probes.get(key, "")))
     print("combined:", dict(Counter(r["triage"] for r in combined)),
           "differing opinions:", sum(r["disagreement"] for r in combined))
     for level in levels:

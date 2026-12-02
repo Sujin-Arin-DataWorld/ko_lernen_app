@@ -44,7 +44,8 @@ def save(path, data):
 def direction(text, sites):
     if tts._min_duration_for(text):
         return "short-word-gate", None
-    if text == "일정이 어렵다는 말을 날짜를 바꿔 달라는 뜻으로 받아들이는 사람도 있다.":
+    if text in ("일정이 어렵다는 말을 날짜를 바꿔 달라는 뜻으로 받아들이는 사람도 있다.",
+                "설명회 설문에 따르면 응답자 스무 명 중 열두 명이 연봉보다 배울 기회를 우선했다."):
         # The first take had 371 ms before a reliably audible onset.
         return 0.98, None
     phrases = {
@@ -85,7 +86,8 @@ def usages(course, intro, words):
                 add(tts.auto_voice(text), text, sentence["id"])
             items.extend(unit["items"])
         for task in items:
-            for line in (*task.get("audio", []), *task.get("modelAudio", [])):
+            for line in (*task.get("audio", []), *task.get("modelAudio", []),
+                         *task.get("partnerAudio", [])):
                 add(line["voice"], line["textKo"], task["id"])
     for uid, cards in words.items():
         for card in cards:

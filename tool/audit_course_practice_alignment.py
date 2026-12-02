@@ -141,11 +141,9 @@ def inventory():
                 level, use="preview")
     playable = asset("course_practice_units.json")["levels"]
     vocabulary = asset("course_practice_words.json")
-    core = defaultdict(set)
-    for row in read_csv(CANON / "unit_vocab_allocation.csv"):
-        if row["role"] == "핵심":
-            core[row["unit_id"]].add(row["word"])
-    if set(vocabulary) != set(core):
+    with (CANON / "validation/game_words.tsv").open(encoding="utf-8", newline="") as stream:
+        evidence = {(row["unit_id"], row["ko"]) for row in csv.DictReader(stream, delimiter="\t")}
+    if set(vocabulary) != {u["id"] for level in playable[1:] for u in level["units"]}:
         raise ValueError("Unit word decks must cover every post-intro unit")
     for uid, words in vocabulary.items():
         if len(words) < 2:
@@ -155,10 +153,10 @@ def inventory():
             if "" in labels or len(labels) != len(words):
                 raise ValueError(f"{uid}: ambiguous or absent {lang} word-game labels")
         for word in words:
-            if word["ko"] not in core[uid]:
-                raise ValueError(f"{uid}: {word['ko']} not a taught core word")
+            if (uid, word["ko"]) not in evidence:
+                raise ValueError(f"{uid}: {word['ko']} has no teaching evidence")
             add("course_word", "course_practice_words.json", f"{uid}/{word['ko']}",
-                uid.split(".")[0], uid, "core word; first sounds and speed pairs", "course")
+                uid.split(".")[0], uid, "word in lesson or activity; first sounds and speed pairs", "course")
     for canonical, level in zip(levels, playable, strict=True):
         expected = [u["id"] for u in canonical["units"]]
         if expected != [u["id"] for u in level["units"]]:

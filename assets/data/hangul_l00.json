@@ -1906,12 +1906,12 @@
         "kind": "read_aloud",
         "prompt": {
           "ko": "카드를 한 장씩 소리 내어 읽으세요. 읽은 다음에 모델을 들을 수 있어요.",
-          "de": "Lies jede Karte laut. Hör das Beispiel erst nach deinem Versuch an.",
-          "en": "Read each card aloud before listening to the model."
+          "de": "Lies das Wort auf der Karte laut vor. Danach kannst du dir die Aussprache anhören.",
+          "en": "Read the word on the card aloud. After your first try, you can listen to it."
         },
         "feedback": {
           "ko": "어느 칸에서 막혔나요? 첫소리와 모음을 맞춘 다음, 아래에 글자가 있는지 보세요.",
-          "de": "Bei welchem Block bist du hängen geblieben? Lies Anlaut und Vokal, dann prüfe den unteren Rand.",
+          "de": "Welcher Silbenblock war schwierig? Verbinde den ersten Konsonanten mit dem Vokal. Steht unten noch ein Buchstabe?",
           "en": "Which block was hard? Read its initial consonant and vowel, then check for a final letter."
         },
         "criteriaKo": "진행자가 첫 시도에서 음절 순서, 첫소리·모음, 받침과 해당 연음을 알아들을 수 있으면 그 낱말을 인정한다. 자기 대조는 연습 기록으로 남긴다.",
@@ -1966,29 +1966,37 @@
             "textKo": "수박",
             "modelSoundKo": "수박"
           }
-        ]
+        ],
+        "criteria": {
+          "de": [
+            "Das Wort zählt, wenn die Person, die die Übung leitet, beim ersten Versuch Silbenfolge, Anlaute, Vokale und vorhandene Endkonsonanten oder Lautverbindungen versteht. Vergleichst du deine Aussprache selbst mit dem Beispiel, zählt das als Übung."
+          ],
+          "en": [
+            "The word counts if the person leading the activity can recognize the syllables in order, their first consonants and vowels, and any final consonants or links between syllables on your first try. Comparing your own reading with the example counts as practice."
+          ]
+        }
       },
       {
         "kind": "dictation",
         "prompt": {
-          "ko": "뜻 단서를 보고 낱말을 들은 뒤 한글로 쓰세요. 한 낱말씩 진행해요.",
-          "de": "Lies den Bedeutungshinweis, hör das Wort und schreib es auf Koreanisch. Bearbeite immer nur ein Wort.",
-          "en": "Read the meaning cue, listen to the word and write it in Hangul, one word at a time."
+          "ko": "뜻 단서를 읽고 낱말을 들으세요. 들은 낱말을 한글로 입력하세요.",
+          "de": "Lies den Hinweis und hör dir das Wort an. Tippe das gehörte Wort in Hangeul.",
+          "en": "Read the clue and listen. Type the word you hear in Hangul."
         },
         "feedback": {
-          "ko": "처음 들은 음절 수만큼 칸을 그리고, 끝소리가 있는 칸을 다시 들어 보세요.",
-          "de": "Zeichne für jede gehörte Silbe einen Block. Hör die Silben mit Endlaut noch einmal an.",
-          "en": "Draw a block for each syllable and listen again for any final consonants."
+          "ko": "다시 들으며 음절마다 한 칸씩 적었는지 확인하세요. 받침이 들린 칸에는 그 자음도 써요.",
+          "de": "Hör noch einmal zu. Hast du für jede Silbe einen Block getippt? Hörst du am Silbenende einen Konsonanten, schreib ihn mit.",
+          "en": "Listen again. Did you type one block for each syllable? If you hear a final consonant, include it in that block."
         },
-        "criteriaKo": "뜻 단서는 학습자 언어로 제시한다. 진행자는 대본의 낱말만 들려준다. 자모와 음절 순서가 일치하면 인정하고 글씨체는 자유롭게 둔다.",
+        "criteriaKo": "입력한 낱말의 자모와 음절 순서가 들은 낱말과 일치하면 정답이에요.",
         "items": [
           {
             "id": "L00.G.dict1",
             "scriptKo": "포크",
             "cue": {
               "ko": "먹을 때 쓰는 도구",
-              "de": "Gabel",
-              "en": "fork"
+              "de": "ein Gegenstand, den man zum Essen benutzt",
+              "en": "a utensil used for eating"
             },
             "answerKo": "포크"
           },
@@ -1997,8 +2005,8 @@
             "scriptKo": "자두",
             "cue": {
               "ko": "둥근 여름 과일",
-              "de": "Pflaume",
-              "en": "plum"
+              "de": "eine runde Sommerfrucht",
+              "en": "a round summer fruit"
             },
             "answerKo": "자두"
           },
@@ -2008,7 +2016,7 @@
             "cue": {
               "ko": "숟가락과 젓가락",
               "de": "Löffel und Stäbchen",
-              "en": "spoon and chopsticks"
+              "en": "a spoon and chopsticks"
             },
             "answerKo": "수저"
           },
@@ -2017,8 +2025,8 @@
             "scriptKo": "도로",
             "cue": {
               "ko": "차가 다니는 길",
-              "de": "Straße",
-              "en": "road"
+              "de": "ein Weg, auf dem Autos fahren",
+              "en": "a route that cars travel on"
             },
             "answerKo": "도로"
           },
@@ -2027,8 +2035,8 @@
             "scriptKo": "풍선",
             "cue": {
               "ko": "바람을 넣어 부푸는 장난감",
-              "de": "Luftballon",
-              "en": "balloon"
+              "de": "ein Spielzeug, das beim Aufblasen größer wird",
+              "en": "a toy that gets bigger when you blow air into it"
             },
             "answerKo": "풍선"
           },
@@ -2037,8 +2045,8 @@
             "scriptKo": "그림",
             "cue": {
               "ko": "종이에 그린 작품",
-              "de": "Bild, Zeichnung",
-              "en": "drawing"
+              "de": "ein Kunstwerk, das jemand auf Papier gezeichnet hat",
+              "en": "a piece of artwork someone drew on paper"
             },
             "answerKo": "그림"
           },
@@ -2047,8 +2055,8 @@
             "scriptKo": "소금",
             "cue": {
               "ko": "음식에 짠맛을 내는 것",
-              "de": "Salz",
-              "en": "salt"
+              "de": "etwas, das Essen salzig schmecken lässt",
+              "en": "something that gives food a salty taste"
             },
             "answerKo": "소금"
           },
@@ -2057,12 +2065,20 @@
             "scriptKo": "당근",
             "cue": {
               "ko": "주황색 뿌리채소",
-              "de": "Karotte",
-              "en": "carrot"
+              "de": "ein orangefarbenes Wurzelgemüse",
+              "en": "an orange root vegetable"
             },
             "answerKo": "당근"
           }
-        ]
+        ],
+        "criteria": {
+          "de": [
+            "Deine Eingabe stimmt, wenn die Buchstaben und die Reihenfolge der Silben zum gehörten Wort passen."
+          ],
+          "en": [
+            "Your answer is correct if the letters and syllable order match the word you heard."
+          ]
+        }
       },
       {
         "kind": "listen_choice",
@@ -2072,11 +2088,11 @@
           "en": "Look at the three syllables and choose the one you hear."
         },
         "feedback": {
-          "ko": "내가 고른 소리와 정답 소리를 번갈아 듣고 첫소리를 비교한 뒤 다시 시작하세요.",
-          "de": "Hör dir das gewählte und das gesuchte Beispiel abwechselnd an. Vergleiche die Anlaute und versuch es erneut.",
-          "en": "Alternate the sound you chose with the target sound. Compare their onsets, then try again."
+          "ko": "음절을 다시 듣고 첫소리에 집중하세요. 정답의 첫 자음과 내가 고른 글자의 첫 자음을 비교해 보세요.",
+          "de": "Hör dir die Silbe noch einmal an und achte auf den ersten Laut. Vergleiche den ersten Buchstaben der Lösung mit dem deiner Antwort.",
+          "en": "Listen to the syllable again and focus on its first sound. Compare the first letter of the correct answer with the first letter of your choice."
         },
-        "criteriaKo": "진행자는 같은 목소리와 보통 속도로 대본의 한 음절만 들려준다. 고른 글자가 대본과 일치하면 인정한다.",
+        "criteriaKo": "고른 글자가 녹음에서 들은 음절과 일치하면 정답이에요.",
         "items": [
           {
             "id": "L00.G.sound1",
@@ -2138,7 +2154,15 @@
             "scriptKo": "따",
             "answerKo": "따"
           }
-        ]
+        ],
+        "criteria": {
+          "de": [
+            "Deine Auswahl stimmt, wenn der gewählte Silbenblock zur Aufnahme passt."
+          ],
+          "en": [
+            "Your choice is correct if the syllable block matches the recording."
+          ]
+        }
       },
       {
         "kind": "sign",
@@ -2159,14 +2183,22 @@
             "displayKo": "← 입구　│　출구 →",
             "sampleAnswerKo": "입구 [입꾸]. 왼쪽."
           }
-        ]
+        ],
+        "criteria": {
+          "de": [
+            "Lies 입구 verständlich und zeig oder sag, dass du nach links gehst. Du kannst in jeder Sprache antworten. Das gespannte [꾸] in [입꾸] ist hier freiwillig."
+          ],
+          "en": [
+            "Read 입구 clearly and indicate left. You can point or answer in any language. The tense [꾸] in [입꾸] is optional."
+          ]
+        }
       },
       {
         "kind": "name",
         "prompt": {
-          "ko": "사용하고 싶은 이름을 한 번 말하고 빈 이름표에 한글로 써 보세요. 완성한 이름을 짚으며 다시 읽어 보세요.",
-          "de": "Sag den Namen, den du verwenden möchtest. Schreib ihn auf Koreanisch auf das leere Namensschild und lies ihn wieder vor.",
-          "en": "Say the name you want to use, write it in Hangul on a blank name tag and read it back."
+          "ko": "사용하고 싶은 이름을 한 번 말하고 종이 이름표에 한글로 써 보세요. 완성한 이름을 짚으며 다시 읽어 보세요.",
+          "de": "Sag den Namen, den du verwenden möchtest, und schreib ihn in Hangeul auf ein Namensschild aus Papier. Zeig auf den fertigen Namen und lies ihn noch einmal laut.",
+          "en": "Say the name you want to use, then write it in Hangul on a paper name tag. Point to the name you wrote and read it aloud again."
         },
         "feedback": {
           "ko": "이름을 천천히 말하고 음절마다 한 칸을 짚어 보세요. 평소 부르는 소리와 맞는지 확인하세요.",
@@ -2180,7 +2212,15 @@
             "displayKo": "이름 __________________",
             "sampleAnswerKo": "예시 이름 Maria를 마리아라고 발음하는 학습자 → 마리아. 학습자 자신이 선택한 이름으로 답한다."
           }
-        ]
+        ],
+        "criteria": {
+          "de": [
+            "Du kannst deinen echten Namen oder einen erfundenen nehmen. Ordne die Buchstaben passend zu deiner Aussprache in lesbare Silbenblöcke und lies den Namen vor. Sind mehrere Schreibweisen möglich, gilt die von dir verwendete."
+          ],
+          "en": [
+            "Use your real name or an alias. Arrange letters that match your pronunciation into readable syllable blocks, then read the name aloud. If more than one spelling is possible, the spelling you use is accepted."
+          ]
+        }
       }
     ],
     "decision": {

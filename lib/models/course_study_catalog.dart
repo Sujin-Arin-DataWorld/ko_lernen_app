@@ -154,8 +154,13 @@ class CourseStudyItem {
       answerIndex = json['answerIndex'] as int?,
       accepted = _strings(json['accepted']),
       audio = _rows(json['audio'], CourseStudyAudio.fromJson),
+      partnerAudio = _rows(json['partnerAudio'], CourseStudyAudio.fromJson),
+      learnerOpens = json['learnerOpens'] == true,
       modelAudio = _rows(json['modelAudio'], CourseStudyAudio.fromJson),
-      criteriaKo = _strings(json['criteriaKo']);
+      criteriaKo = _strings(json['criteriaKo']),
+      criteria = (json['criteria'] as Map<String, dynamic>? ?? const {}).map(
+        (lang, entries) => MapEntry(lang, _strings(entries)),
+      );
 
   final String id;
   final String kind;
@@ -171,7 +176,11 @@ class CourseStudyItem {
   final List<String> accepted;
   final List<CourseStudyAudio> audio;
   final List<CourseStudyAudio> modelAudio;
+  final List<CourseStudyAudio> partnerAudio;
+  final bool learnerOpens;
   final List<String> criteriaKo;
+  final Map<String, List<String>> criteria;
+  List<String> criteriaFor(String lang) => criteria[lang] ?? criteriaKo;
 }
 
 class CourseStudyStory {

@@ -6,9 +6,9 @@
         "skill": "speaking",
         "sourceKo": "첫 수업 · 가상 역할 카드\n이름　마리아\n나라　독일\n직업　회사원\n소피: 안녕하세요. 저는 소피예요. 이름이 뭐예요?",
         "prompt": {
-          "ko": "카드 속 사람이나 자기 자신으로 답하세요. 처음 만난 소피에게 인사하고 이름, 나라, 직업을 각각 한 문장으로 말하세요.",
-          "de": "Antworte als Person auf der Karte oder als du selbst. Begrüße Sophie und stell dich in drei Sätzen vor. Nenne deinen Namen, dein Herkunftsland und deinen Beruf.",
-          "en": "Play the person on the card or introduce yourself. Greet Sophie and give your name, home country and occupation in three separate sentences."
+          "ko": "카드 속 사람이나 자기 자신으로 답해도 되고, 앞뒤가 맞는 가상 인물을 만들어도 돼요. 처음 만난 소피에게 인사하고 이름, 나라, 직업을 각각 한 문장으로 말하세요.",
+          "de": "Antworte als Person auf der Karte, als du selbst oder mit erfundenen Angaben, die zusammenpassen. Begrüße Sophie beim ersten Treffen. Nenne in je einem Satz deinen Namen, dein Herkunftsland und deinen Beruf.",
+          "en": "You can play the person on the card, be yourself, or make up a person whose details fit together. Greet Sophie as you meet for the first time, then give your name, country, and occupation in one sentence each."
         },
         "sampleAnswerKo": "안녕하세요. 저는 마리아예요. 독일 사람이에요. 회사원이에요.",
         "criteriaKo": [
@@ -20,6 +20,18 @@
           "ko": "‘저는’을 세 번 말할 필요는 없어요. 듣는 사람이 이름과 나라와 직업을 각각 알아들을 수 있는지 확인하세요.",
           "de": "Du musst 저는 nicht in jedem Satz wiederholen. Kann Sophie deinen Namen, dein Herkunftsland und deinen Beruf heraushören?",
           "en": "You can leave out 저는 when it is clear you are talking about yourself. Can Sophie pick out your name, home country and occupation?"
+        },
+        "criteria": {
+          "de": [
+            "Begrüße Sophie so, wie man jemanden zum ersten Mal begrüßt.",
+            "Nenne Namen, Herkunftsland und Beruf in je einem Satz. Eigene oder in sich stimmige erfundene Angaben sind möglich.",
+            "Alle drei Angaben sollen verständlich sein. Du kannst das Subjekt wiederholen oder weglassen."
+          ],
+          "en": [
+            "Greet Sophie as you would when meeting someone for the first time.",
+            "Give your name, country, and occupation in one sentence each. Use your own details or a consistent set of made-up details.",
+            "Make all three details clear to your listener. You can repeat the subject or leave it out."
+          ]
         }
       },
       {
@@ -27,9 +39,9 @@
         "skill": "listening",
         "sourceKo": "직원: 물은 칠백 원이에요. 사과 주스는 이천오백 원이에요.",
         "prompt": {
-          "ko": "대본을 가리고 들으세요. 사과 주스 가격을 듣고 숫자와 ‘원’으로 받아쓰세요.",
-          "de": "Hör zu, ohne das Skript mitzulesen. Schreib den gehörten Preis des Apfelsafts in Ziffern mit 원 auf.",
-          "en": "Listen without looking at the script. Write the price you hear for the apple juice in digits followed by 원."
+          "ko": "사과 주스 가격을 듣고 숫자와 ‘원’으로 받아쓰세요.",
+          "de": "Hör dir die Preise an. Schreib den Preis des Apfelsafts in Ziffern mit 원 auf.",
+          "en": "Listen to the prices. Type the price of the apple juice in digits followed by 원."
         },
         "sampleAnswerKo": "2,500원",
         "criteriaKo": [
@@ -40,6 +52,16 @@
           "ko": "‘이천’은 2,000이고 ‘오백’은 500이에요. 두 수를 합치세요. 칠백 원은 물값이에요.",
           "de": "이천 sind 2.000, 오백 sind 500. Zähl beides zusammen. 700 Won kostet das Wasser.",
           "en": "이천 is 2,000 and 오백 is 500. Add them together. 700 won is the price of water."
+        },
+        "criteria": {
+          "de": [
+            "Gib den Preis des Apfelsafts an. Verwechsle ihn nicht mit dem Wasserpreis.",
+            "Schreib den Betrag in Ziffern mit 원, etwa 2500원 oder 2,500 원. Auch ohne Komma oder Leerzeichen ist die Antwort richtig."
+          ],
+          "en": [
+            "Give the price of the apple juice. Make sure it’s the juice price, not the water price.",
+            "Write the amount in digits followed by 원, for example 2500원 or 2,500 원. The comma and the space are optional."
+          ]
         }
       },
       {
@@ -48,7 +70,7 @@
         "sourceKo": "카페 주문 카드\n커피　2잔\n물　1병\n직원: 뭐 드릴까요?\n손님이 주문한 뒤, 직원: 커피 한 잔 맞아요?",
         "prompt": {
           "ko": "카드를 보고 커피와 물을 주문하세요. 직원이 커피 한 잔이 맞는지 물으면 수량을 다시 알려 주세요.",
-          "de": "Bestell den Kaffee und das Wasser auf der Karte. Die Bedienung fragt dann, ob du einen Kaffee möchtest. Gib die richtige Menge an.",
+          "de": "Bestell den Kaffee und das Wasser auf der Karte. Die Bedienung fragt nach: „Ein Kaffee, stimmt das?“ Stell die Menge richtig.",
           "en": "Order the coffee and water on the card. The server then asks whether you wanted one coffee. Give the correct quantity."
         },
         "sampleAnswerKo": "커피 두 잔하고 물 한 병 주세요. / 아니요, 커피 두 잔이요.",
@@ -61,6 +83,18 @@
           "ko": "물은 ‘한 병’, 커피는 ‘두 잔’이에요. 확인할 때에는 ‘두 잔이요’처럼 이미 아는 음료 이름을 빼도 돼요.",
           "de": "Für das Wasser passt 한 병, für den Kaffee 두 잔. Beim Korrigieren reicht 두 잔이요, weil es schon um den Kaffee geht.",
           "en": "Use 한 병 for the water and 두 잔 for the coffee. When correcting the server, 두 잔이요 is enough because the drink is clear."
+        },
+        "criteria": {
+          "de": [
+            "Bestell zwei Tassen Kaffee und eine Flasche Wasser.",
+            "Verwende 잔 für die Tassen Kaffee und 병 für die Flasche Wasser.",
+            "Wenn die Bedienung nach einem Kaffee fragt, stell klar, dass du zwei möchtest. Du kannst die Getränke auch einzeln bestellen."
+          ],
+          "en": [
+            "Order two cups of coffee and one bottle of water.",
+            "Use 잔 to count cups of coffee and 병 for the bottle of water.",
+            "When the server asks if it’s one coffee, correct the amount to two. You can order the drinks separately."
+          ]
         }
       },
       {
@@ -82,6 +116,18 @@
           "ko": "날짜를 물을 때는 ‘며칠’, 시간을 물을 때는 ‘몇 시’를 써요. 6월은 ‘유월’이에요. 시간이 오전인지 오후인지도 알려 주세요.",
           "de": "며칠 fragt nach dem Datum, 몇 시 nach der Uhrzeit. 6월 spricht man 유월. Gib bei der Uhrzeit auch die Tageshälfte an.",
           "en": "Use 며칠 for the date and 몇 시 for the time. 6월 is pronounced 유월. Say whether the class is in the morning or afternoon."
+        },
+        "criteria": {
+          "de": [
+            "Frag sowohl nach dem Datum als auch nach der Uhrzeit des Kurses.",
+            "Sprich den 8. Juni auf Koreanisch als 유월 팔 일 aus.",
+            "Nenne 14:30 Uhr. 두 시 반 und 두 시 삼십 분 sind beide richtig."
+          ],
+          "en": [
+            "Ask for both the date and the time of the class.",
+            "Say June 8 as 유월 팔 일 in Korean.",
+            "Give the time as 2:30 p.m. Both 두 시 반 and 두 시 삼십 분 are correct."
+          ]
         }
       }
     ],
@@ -106,7 +152,19 @@
           "de": "Du kannst beide Male 옆에 있어요 verwenden. Unterscheide den Bezugspunkt, Stuhl oder Tür.",
           "en": "You can use 옆에 있어요 both times. Make the reference point clear by naming the chair or the door."
         },
-        "unitAfter": "L01.U05"
+        "unitAfter": "L01.U05",
+        "criteria": {
+          "de": [
+            "Begrüße Sophie und nenne deinen eigenen Namen oder den deiner Rolle.",
+            "Die Tasche ist neben dem Stuhl, die Toilette neben der Tür. Ordne beide Orte richtig zu.",
+            "Sophie soll die zwei Orte auseinanderhalten können. Eine kurze Antwort wie 의자 옆이에요 reicht."
+          ],
+          "en": [
+            "Greet Sophie and give your own name or your character’s name.",
+            "The bag is next to the chair and the restroom is next to the door. Match each one to the right place.",
+            "Make it clear which place you mean. A short answer such as 의자 옆이에요 is fine."
+          ]
+        }
       },
       {
         "id": "L01.R02",
@@ -128,7 +186,19 @@
           "de": "Die Tasche liegt unter dem Schreibtisch, die Toilette ist im Café. Frag mit 얼마예요? nach dem Preis. Die Antwort lautet 구백 원.",
           "en": "The bag is under the desk and the restroom is in the café. Ask the price with 얼마예요? and give it as 구백 원."
         },
-        "unitAfter": "L01.U10"
+        "unitAfter": "L01.U10",
+        "criteria": {
+          "de": [
+            "Begrüße Hyeonu so, wie man jemanden zum ersten Mal begrüßt, und sag, wo die Tasche ist.",
+            "Frag, wo die Toilette ist und wie viel eine Flasche Wasser kostet.",
+            "Ordne den Antworten die richtigen Fragen zu: Die Toilette ist im Café. Das Wasser kostet 900 Won."
+          ],
+          "en": [
+            "Greet Hyeonu as you would when meeting someone for the first time, and say where the bag is.",
+            "Ask where the restroom is and how much a bottle of water costs.",
+            "Match each answer to its question. The restroom is inside the café. The water costs 900 won."
+          ]
+        }
       }
     ]
   },
@@ -151,8 +221,20 @@
         ],
         "feedback": {
           "ko": "‘했어요’만 반복하지 않아도 돼요. ‘읽었어요’, ‘탔어요’처럼 실제 활동에 맞는 과거형으로 무슨 일이 있었는지 들려주세요.",
-          "de": "Wähle passende Vergangenheitsformen wie 읽었어요 oder 탔어요. Nach drei Sätzen soll Arin wissen, was an deinem Wochenende passiert ist.",
-          "en": "Choose past forms that fit your activities, such as 읽었어요 or 탔어요. After three sentences, Arin should know what happened that weekend."
+          "de": "Verwende passende Vergangenheitsformen wie 읽었어요 oder 탔어요. Nach mindestens drei Sätzen soll Arin wissen, was an deinem Wochenende passiert ist.",
+          "en": "Use past-tense forms that fit your activities, such as 읽었어요 and 탔어요. After at least three sentences, Arin should know what happened last weekend."
+        },
+        "criteria": {
+          "de": [
+            "Erzähl in mindestens drei Sätzen von deinem letzten Wochenende. Die Aktivitäten können echt oder für die Rolle ausgedacht sein.",
+            "Mach deutlich, wann du was gemacht hast, damit dein Gegenüber dir folgen kann.",
+            "Beschreibe die Aktivitäten in der Vergangenheit. Welche du wählst und in welcher Reihenfolge du sie erzählst, entscheidest du."
+          ],
+          "en": [
+            "Use at least three sentences to talk about last weekend. Your activities can be real or made up for the role.",
+            "Connect the activities to times in the past so your friend can follow what happened.",
+            "Use the past tense. Choose your activities and the order you tell them in."
+          ]
         }
       },
       {
@@ -174,6 +256,18 @@
           "ko": "두 사람이 함께 시간을 낼 수 있는 때는 오후 네 시부터 다섯 시까지예요. 상대가 수락한 후 시간과 장소를 한 번 더 맞춰 보세요.",
           "de": "Beide haben zwischen 16 und 17 Uhr Zeit. Bestätige nach der Zusage noch einmal Uhrzeit und Treffpunkt.",
           "en": "Both are free between 4 and 5 p.m. Once the invitation is accepted, confirm the time and place."
+        },
+        "criteria": {
+          "de": [
+            "Schlag für Samstag zwischen 16 und 17 Uhr einen möglichen Zeitpunkt und einen Treffpunkt vor.",
+            "Nimm den Vorschlag in der anderen Rolle ausdrücklich an.",
+            "Achte darauf, dass Wochentag, Uhrzeit und Treffpunkt bei der Bestätigung zu deinem Vorschlag passen."
+          ],
+          "en": [
+            "Suggest one time you are both available between 4 and 5 p.m. on Saturday and one meeting place.",
+            "In the other role, clearly accept the suggestion.",
+            "When you confirm the plan, keep the same day, time, and place you proposed."
+          ]
         }
       },
       {
@@ -183,7 +277,7 @@
         "prompt": {
           "ko": "선생님께 보낼 답장을 쓰세요. 어제 결석한 이유와 사과를 담으세요.",
           "de": "Antworte deiner Lehrkraft. Erkläre, warum du gestern im Unterricht gefehlt hast, und entschuldige dich.",
-          "en": "Reply to your teacher. Explain why you missed yesterday’s class and apologise."
+          "en": "Write back to your teacher. Explain why you missed yesterday’s class and apologize."
         },
         "sampleAnswerKo": "죄송해요, 선생님. 어제 머리가 아파서 수업에 못 갔어요.",
         "criteriaKo": [
@@ -195,6 +289,18 @@
           "ko": "‘머리가 아파서 수업에 못 갔어요’처럼 이유를 이을 수 있어요. ‘머리가 아팠어요. 그래서 수업에 못 갔어요’도 좋아요.",
           "de": "Mit 머리가 아파서 erklärst du, warum du gefehlt hast. Zwei Sätze passen auch: 머리가 아팠어요. 그래서 수업에 못 갔어요.",
           "en": "Use 머리가 아파서 to explain why you missed class. Two sentences work too: 머리가 아팠어요. 그래서 수업에 못 갔어요."
+        },
+        "criteria": {
+          "de": [
+            "Erwähne, dass du gestern nicht zum Unterricht kommen konntest.",
+            "Mach deutlich, dass die Kopfschmerzen der Grund für dein Fehlen waren.",
+            "Entschuldige dich in einem Ton, der zur Lehrkraft passt. Ein oder mehrere Sätze sind möglich."
+          ],
+          "en": [
+            "Say that you couldn’t attend class yesterday.",
+            "Make it clear that you missed class because you had a headache.",
+            "Apologize in a tone appropriate for your teacher. You can use one sentence or several."
+          ]
         }
       },
       {
@@ -204,7 +310,7 @@
         "prompt": {
           "ko": "사진 속 두 사람과의 관계를 말하고 지금 어디에서 무엇을 하는지 소개하세요. 할머니를 소개할 때 높임말을 쓰세요.",
           "de": "Stell die beiden Personen auf dem Familienfoto vor. Sag, wie sie mit dir verwandt sind und wo sie gerade was machen. Verwende für die Großmutter die passende koreanische Höflichkeitsform.",
-          "en": "Introduce the two people in the family photo. Say how they are related to you and where and what each is doing. Use honorific language for the grandmother."
+          "en": "Introduce the two people in the family photo. Say how each person is related to you, where they are, and what they’re doing. Use an appropriate Korean honorific for your grandmother."
         },
         "sampleAnswerKo": "제 할머니하고 남동생이에요. 할머니께서는 집에서 책을 읽으세요. 남동생은 학교에서 한국어를 공부해요.",
         "criteriaKo": [
@@ -216,6 +322,18 @@
           "ko": "할머니 이야기에서는 ‘책을 읽으세요’가 자연스러워요. 남동생이 하는 일은 ‘공부해요’처럼 말하면 돼요.",
           "de": "Für die Großmutter passt 책을 읽으세요, für die Tätigkeit des jüngeren Bruders genügt 공부해요.",
           "en": "책을 읽으세요 is appropriate for the grandmother. 공부해요 works for the younger brother."
+        },
+        "criteria": {
+          "de": [
+            "Sag mit den koreanischen Verwandtschaftsbezeichnungen, wer die Großmutter und wer der jüngere Bruder ist.",
+            "Deine Großmutter liest zu Hause, dein jüngerer Bruder lernt in der Schule Koreanisch. Ordne Tätigkeit und Ort richtig zu.",
+            "Verwende für die Großmutter eine passende koreanische Höflichkeitsform, etwa -시-. Auch 할머니는 … 읽으세요 ist richtig."
+          ],
+          "en": [
+            "Use the Korean family terms for your grandmother and your younger brother.",
+            "Say that your grandmother is reading at home and your younger brother is studying Korean at school.",
+            "Use an appropriate Korean honorific for your grandmother, such as -시-. 할머니는 … 읽으세요 is also correct."
+          ]
         }
       }
     ],
@@ -242,6 +360,18 @@
           "ko": "‘된장찌개 두 개 주세요’도 주문이 돼요. 두 번째 부탁에 ‘더’를 넣으면 추가로 필요하다는 뜻이 잘 전달돼요.",
           "de": "된장찌개 두 개 주세요 ist eine mögliche Bestellung. Mit 더 in der zweiten Bitte wird klar, dass du Wasser nachbestellst.",
           "en": "된장찌개 두 개 주세요 is another possible order. Adding 더 to the second request makes it clear you want more water."
+        },
+        "criteria": {
+          "de": [
+            "Bestell ein Gericht von der Karte und gib die Menge an.",
+            "Bitte in deinem zweiten Gesprächsbeitrag um mehr Wasser.",
+            "Formuliere deine Bitten so, wie du sie an eine Bedienung richten würdest. Du kannst eines der beiden Gerichte und eine beliebige Menge wählen."
+          ],
+          "en": [
+            "Order a dish from the menu and say how many you’d like.",
+            "In your second turn, ask for more water.",
+            "Use the tone you’d use when making a request to a server. Choose either dish and any quantity."
+          ]
         }
       },
       {
@@ -249,9 +379,9 @@
         "skill": "listening",
         "sourceKo": "현우: 도서관에 가세요? 이 길로 똑바로 가세요. 사거리에서 왼쪽으로 도세요. 도서관은 은행 옆에 있어요.",
         "prompt": {
-          "ko": "대본을 가리고 들으세요. 사거리에서 어느 쪽으로 돌아야 해요? 도서관 옆에는 뭐가 있어요?",
-          "de": "Hör zu, ohne das Skript mitzulesen. In welche Richtung sollst du an der Kreuzung abbiegen? Was ist neben der Bibliothek?",
-          "en": "Listen without looking at the script. Which way should you turn at the intersection? What is next to the library?"
+          "ko": "길 안내를 듣고 답하세요. 사거리에서 어느 쪽으로 돌아야 해요? 도서관 옆에는 뭐가 있어요?",
+          "de": "Hör dir die Wegbeschreibung an. In welche Richtung sollst du an der Kreuzung abbiegen? Was ist neben der Bibliothek?",
+          "en": "Listen to the directions. Which way should you turn at the intersection? What is next to the library?"
         },
         "sampleAnswerKo": "왼쪽으로 돌아요. 도서관 옆에는 은행이 있어요.",
         "criteriaKo": [
@@ -262,6 +392,16 @@
           "ko": "처음에는 똑바로 가지만 사거리에서는 왼쪽으로 돌아요. 마지막에 들리는 건물 이름은 은행이에요.",
           "de": "Zuerst geht es geradeaus, an der Kreuzung dann links. Das Gebäude neben der Bibliothek ist die Bank.",
           "en": "Start by going straight, then turn left at the intersection. The building next to the library is the bank."
+        },
+        "criteria": {
+          "de": [
+            "Erkenne, dass du an der Kreuzung links abbiegen sollst.",
+            "Neben der Bibliothek steht die Bank. Stichwörter wie 왼쪽, 은행 reichen für die beiden Antworten."
+          ],
+          "en": [
+            "Identify that you need to turn left at the intersection.",
+            "The building next to the library is the bank. Keywords such as 왼쪽, 은행 are enough for the two answers."
+          ]
         }
       },
       {
@@ -283,6 +423,18 @@
           "ko": "처음에는 희망 조건을 알려 주세요. 시간을 바꾼 뒤에는 ‘일곱 시에는 창문 옆에 앉을 수 있어요?’처럼 바뀐 예약의 자리 조건을 확인하세요.",
           "de": "Nenne zuerst deine Wünsche. Frag nach der Zeitänderung zum Beispiel 일곱 시에는 창문 옆에 앉을 수 있어요?, um den Fensterplatz zu klären.",
           "en": "First state your preferences. After changing the time, a question like 일곱 시에는 창문 옆에 앉을 수 있어요? checks the window seat for the new booking."
+        },
+        "criteria": {
+          "de": [
+            "Bitte zuerst um einen Fensterplatz für drei Personen am Samstag um 18 Uhr.",
+            "Um sechs ist kein Fensterplatz frei. Geh deshalb auf den Vorschlag für sieben Uhr ein.",
+            "Frag dann, ob ihr um sieben am Fenster sitzen könnt. 창문 옆 genügt für den Platzwunsch. Nach dem ersten Wunsch ist eine Rückfrage nötig."
+          ],
+          "en": [
+            "First, ask for a table by the window for three people at 6 p.m. on Saturday.",
+            "There’s no table by the window at six. Respond by choosing seven o’clock.",
+            "Then ask whether you can sit by the window at seven. 창문 옆 is enough to describe the seat. Follow your initial request with a question to confirm it."
+          ]
         }
       },
       {
@@ -303,7 +455,19 @@
         "feedback": {
           "ko": "‘-은 후에’ 같은 표현과 ‘아침에’, ‘저녁에는’ 같은 시간 말을 함께 쓸 수 있어요. 다섯 문장을 시간 순서로 읽어 보세요.",
           "de": "Mit -은 후에, 아침에 oder 저녁에는 kannst du die fünf Sätze zeitlich ordnen. Lies sie noch einmal in dieser Reihenfolge.",
-          "en": "Use expressions such as -은 후에, 아침에 or 저녁에는 to organise the five sentences. Read them back in time order."
+          "en": "Expressions such as -은 후에, 아침에, and 저녁에는 can help you put the five sentences in order. Read them back from beginning to end."
+        },
+        "criteria": {
+          "de": [
+            "Beschreibe deinen Tagesablauf in fünf Sätzen.",
+            "Ordne sie von morgens bis abends. Nutze Tageszeiten oder sag, was vor oder nach einer anderen Tätigkeit passiert.",
+            "Es soll verständlich sein, wann du was gewöhnlich machst. Du kannst die Tätigkeiten an deine Arbeit, Schule oder freien Tage anpassen."
+          ],
+          "en": [
+            "Describe your daily activities in five sentences.",
+            "Show the order from morning to evening. Use times of day or say what happens before or after another activity.",
+            "Make it clear when you usually do each activity. Choose activities that fit your own workdays, school days, or days off."
+          ]
         }
       }
     ],
@@ -330,6 +494,18 @@
           "ko": "앞 여행에는 ‘가 봤어요’가 어울리고 다음 여행에는 ‘가려고 해요’가 어울려요. 다른 장소를 골라도 경험과 계획이 구분되면 돼요.",
           "de": "가 봤어요 passt zu einer früheren Reise, 가려고 해요 zu einer geplanten. Eigene Reiseziele sind ebenso möglich.",
           "en": "가 봤어요 fits a past trip and 가려고 해요 fits a plan. You can use different destinations as long as experience and intention are clear."
+        },
+        "criteria": {
+          "de": [
+            "Nenne einen Ort, an dem du schon warst, und eine Aktivität, die du dort gemacht hast.",
+            "Nenne dein nächstes Reiseziel und mindestens ein Detail zum Zeitpunkt, Verkehrsmittel oder zu einer geplanten Aktivität.",
+            "Unterscheide frühere Erfahrungen von Plänen. Für Erfahrungen passen 가 봤어요, 간 적이 있어요 oder eine gleichwertige Formulierung."
+          ],
+          "en": [
+            "Name a place you’ve visited and something you did there.",
+            "Give your next destination and at least one plan for when you’ll go, how you’ll get there, or what you’ll do.",
+            "Distinguish your experience from your plan. Use 가 봤어요, 간 적이 있어요, or another expression with the same meaning for your experience."
+          ]
         }
       },
       {
@@ -350,7 +526,19 @@
         "feedback": {
           "ko": "배경을 말한 뒤에 무엇이 없어졌는지 알려 주세요. ‘혹시 들어온 휴대폰이 있어요?’처럼 접수된 물건을 확인해도 좋아요.",
           "de": "Nenne nach dem Hintergrund den vermissten Gegenstand. Du kannst auch mit 혹시 들어온 휴대폰이 있어요? nachfragen, ob jemand ein Handy abgegeben hat.",
-          "en": "After the background, identify what is missing. You can also ask whether a phone has been handed in, for example 혹시 들어온 휴대폰이 있어요?."
+          "en": "Set the scene, then identify the missing phone. You could ask whether one was turned in: 혹시 들어온 휴대폰이 있어요?"
+        },
+        "criteria": {
+          "de": [
+            "Sag zuerst, dass der Unterricht im Raum auf Ebene 2 gerade vorbei ist.",
+            "Erkläre, dass das Handy, das du auf den Schreibtisch gelegt hast, nicht zu sehen ist. Lass offen, ob es gestohlen wurde und wer dafür verantwortlich sein könnte.",
+            "Bitte um konkrete Hilfe, etwa beim Suchen oder beim Nachsehen, ob ein Handy abgegeben wurde."
+          ],
+          "en": [
+            "Start by saying that class has just ended in the classroom on level 2.",
+            "Explain that you can’t see the phone you left on the desk. Don’t assume a theft or identify anyone as responsible.",
+            "Ask the staff for specific help, such as looking for the phone or checking lost and found."
+          ]
         }
       },
       {
@@ -360,7 +548,7 @@
         "prompt": {
           "ko": "토요일 오전 열 시에 책을 돌려주려면 어디로 가야 해요? 공지에서 2층을 다시 쓸 수 있다고 한 시각은 언제예요?",
           "de": "Wo gibst du am Samstag um zehn Uhr vormittags ein Buch zurück? Ab wann ist Ebene 2 laut Aushang wieder zugänglich?",
-          "en": "Where should you return a book at ten on Saturday morning? From what time does the notice say level 2 can be used again?"
+          "en": "Where do you return a book at ten on Saturday morning? According to the notice, when does the second floor reopen?"
         },
         "sampleAnswerKo": "오전 열 시에는 1층으로 가야 해요. 2층은 오후 한 시부터 쓸 수 있어요.",
         "criteriaKo": [
@@ -372,6 +560,18 @@
           "ko": "오전 열 시는 2층 청소 시간이에요. 이때 반납은 1층에서 하고, 2층은 오후 한 시부터 쓸 수 있어요.",
           "de": "Um zehn Uhr wird Ebene 2 gereinigt. Für die Rückgabe gehst du auf Ebene 1. Ebene 2 ist ab 13 Uhr wieder zugänglich.",
           "en": "Level 2 is being cleaned at ten. Return the book on level 1. Level 2 opens again at 1 p.m."
+        },
+        "criteria": {
+          "de": [
+            "Finde heraus, auf welcher Ebene du das Buch um 10 Uhr zurückgeben kannst: auf Ebene 1.",
+            "Nenne die angekündigte Zeit, ab der Ebene 2 wieder zugänglich ist: 13 Uhr.",
+            "Ordne den beiden Fragen die richtigen Angaben zu. Eine Kurzantwort wie 1층 / 오후 1시 genügt."
+          ],
+          "en": [
+            "Identify level 1 as the place to return the book at 10 a.m.",
+            "Identify 1 p.m. as the stated time when level 2 reopens.",
+            "Match the information to the two questions. A short answer such as 1층 / 오후 1시 is enough."
+          ]
         }
       },
       {
@@ -381,7 +581,7 @@
         "prompt": {
           "ko": "소피에게 소풍 초대 문자를 쓰세요. 언제 어디서 만나는지 알려 주고 함께 갈 수 있는지 물으세요.",
           "de": "Lade Sophie per Nachricht zum Picknick ein. Nenne Zeit und Treffpunkt und frag, ob sie mitkommen kann.",
-          "en": "Text Sophie an invitation to the picnic. Give the time and meeting place and ask whether she can join."
+          "en": "Text Sophie an invitation to the picnic. Give the day, time, and meeting place, then ask if she can come."
         },
         "sampleAnswerKo": "소피 씨, 일요일에 같이 소풍 갈래요? 오후 세 시에 공원 입구에서 만나요. 시간 괜찮아요?",
         "criteriaKo": [
@@ -393,6 +593,18 @@
           "ko": "모임 정보만 써 보내면 소피가 자기도 초대된 건지 모를 수 있어요. ‘같이 갈래요?’나 ‘올 수 있어요?’로 답할 기회를 주세요.",
           "de": "Mit 같이 갈래요? oder 올 수 있어요? machst du deutlich, dass die Nachricht eine Einladung ist, auf die Sophie antworten kann.",
           "en": "같이 갈래요? or 올 수 있어요? makes clear that the message is an invitation Sophie can answer."
+        },
+        "criteria": {
+          "de": [
+            "Lade Sophie zum Picknick mit deinen Freunden ein.",
+            "Nenne Sonntag um 15 Uhr und den Parkeingang als Treffpunkt.",
+            "Frag so, dass Sophie zu- oder absagen kann. Die Einladung selbst darf schon als Frage formuliert sein."
+          ],
+          "en": [
+            "Invite Sophie to go on a picnic with your friends.",
+            "Give the time as 3 p.m. on Sunday and the meeting place as the park entrance.",
+            "Give her a chance to say whether she can come. The invitation itself can serve as that question."
+          ]
         }
       }
     ],

@@ -1,102 +1,102 @@
-unit	ko	de	en	gap
-L01.U01	안녕하세요? 저는 크리스티안이에요.	Hallo, ich bin Christian.	Hello, I’m Christian.	크리스티안이에요
-L01.U02	이게 뭐예요?	Was ist das?	What’s this?	뭐예요
-L01.U03	지금 뭐 해요?	Was machst du gerade?	What are you doing right now?	지금
-L01.U04	어디에 가요?	Wohin gehst du?	Where are you going?	어디에
-L01.U05	지갑이 어디에 있어요?	Wo ist das Portemonnaie?	Where is the wallet?	지갑이
-L01.U06	전화번호가 뭐예요?	Wie lautet Ihre Telefonnummer?	What’s your phone number?	전화번호가
-L01.U07	커피 두 잔 주세요.	Zwei Tassen Kaffee, bitte.	Two cups of coffee, please.	잔
-L01.U08	무슨 음식을 좋아해요?	Was isst du gern?	What kind of food do you like?	음식을
-L01.U09	오늘 무슨 요일이에요?	Welcher Wochentag ist heute?	What day of the week is it?	요일이에요
-L01.U10	어디에서 공부해요?	Wo lernst du?	Where do you study?	공부해요
-L02.U01	주말에 뭐 했어요?	Was hast du am Wochenende gemacht?	What did you do over the weekend?	했어요
-L02.U02	취미가 뭐예요?	Was ist dein Hobby?	What’s your hobby?	취미가
-L02.U03	가족이 몇 명이에요?	Wie viele Personen gehören zu deiner Familie?	How many people are in your family?	명이에요
-L02.U04	토요일에 같이 영화 볼까요?	Wollen wir am Samstag zusammen einen Film schauen?	Shall we watch a movie together on Saturday?	볼까요
-L02.U05	오늘 날씨가 어때요?	Wie ist das Wetter heute?	What’s the weather like today?	날씨가
-L02.U06	이 치마가 예쁘지만 좀 비싸요.	Der Rock ist hübsch, aber etwas teuer.	This skirt is pretty, but a little expensive.	비싸요
-L02.U07	감기에 걸려서 학교에 못 갔어요.	Ich war erkältet und konnte deshalb nicht zur Schule gehen.	I had a cold, so I couldn’t go to school.	걸려서
-L02.U08	안녕하십니까? 저는 크리스티안입니다.	Guten Tag, ich bin Christian.	Hello, I’m Christian.	크리스티안입니다
-L03.U01	꽃이나 케이크는 어때요?	Wie wäre es mit Blumen oder einer Torte?	How about flowers or a cake?	케이크는
-L03.U02	오랜만이에요. 잘 지냈어요?	Wir haben uns lange nicht gesehen. Wie ist es dir ergangen?	It’s been a while. Have you been well?	지냈어요
-L03.U03	시청에 어떻게 가요?	Wie komme ich zum Rathaus?	How do I get to city hall?	어떻게
-L03.U04	점심 먹으러 갈래요?	Hast du Lust, Mittagessen zu gehen?	Would you like to go out for lunch?	먹으러
-L03.U05	아침에 일어나서 운동을 해요.	Morgens stehe ich auf und mache Sport.	I get up in the morning and exercise.	일어나서
-L03.U06	밖이 추우니까 모자를 쓰세요.	Draußen ist es kalt. Setz eine Mütze auf.	It’s cold outside, so put on a hat.	추우니까
-L03.U07	여보세요, 일곱 시로 예약해 주세요.	Hallo, ich würde gern für sieben Uhr reservieren.	Hello, I’d like to make a reservation for seven.	예약해
-L04.U01	부산에 가 봤어요?	Warst du schon mal in Busan?	Have you ever been to Busan?	봤어요
-L04.U02	이번 집들이 때 꼭 오세요.	Komm unbedingt zu meiner Einweihungsfeier.	Do come to my housewarming party.	집들이
-L04.U03	취미가 같은 사람을 찾고 있어요.	Ich suche jemanden mit denselben Hobbys.	I’m looking for someone who shares my hobbies.	같은
-L04.U04	지하철에서 큰 소리로 통화하지 마세요.	Bitte telefonieren Sie in der U-Bahn leise.	Please don’t talk loudly on the phone on the subway.	통화하지
-L04.U05	서울에 이사 온 지 두 달 됐어요.	Ich bin vor zwei Monaten nach Seoul gezogen.	It’s been two months since I moved to Seoul.	지
-L04.U06	지갑을 잃어버렸는데 좀 도와줄 수 있어요?	Ich habe mein Portemonnaie verloren. Können Sie mir helfen?	I lost my wallet. Could you help me?	도와줄
-L04.U07	벌써 백 일 동안 공부했네요!	Ich lerne schon seit hundert Tagen!	I’ve been studying for a hundred days already!	동안
-L05.U01	요즘 일하면서 대학원 준비를 하고 있어요.	Zurzeit arbeite ich und bereite mich gleichzeitig auf ein weiterführendes Studium vor.	I’m working and preparing for graduate school at the same time these days.	일하면서
-L05.U02	테니스를 치고 나면 스트레스가 풀려요.	Nach dem Tennisspielen fühle ich mich entspannter.	Playing tennis helps me unwind.	나면
-L05.U03	내일 뭐 해?	Was machst du morgen?	What are you doing tomorrow?	내일
-L05.U04	필요한 물건은 같이 사러 가자.	Lass uns zusammen einkaufen gehen, was wir brauchen.	Let’s go and buy the things we need together.	같이
-L05.U05	저도 뉴욕에 가 본 적이 있어요.	Ich war auch schon mal in New York.	I’ve been to New York too.	적이
-L05.U06	사이즈가 작아서 교환하려고요.	Es ist zu klein. Ich möchte es umtauschen.	It’s too small, so I’d like to exchange it.	교환하려고요
-L05.U07	10킬로미터 마라톤에 참가 신청을 했어요.	Ich habe mich für einen Zehn-Kilometer-Lauf angemeldet.	I signed up for a ten-kilometre race.	신청을
-L06.U01	내 꿈이 한국어 선생님인데 가능할지 모르겠어.	Ich möchte Koreanisch unterrichten, aber ich weiß nicht, ob das klappt.	I dream of becoming a Korean teacher, but I don’t know if I can.	가능할지
-L06.U02	면을 살짝 볶고 나서 소스를 넣어.	Brate die Nudeln kurz an und gib dann die Soße dazu.	Lightly stir-fry the noodles, then add the sauce.	볶고
-L06.U03	여기서는 어르신을 위해 문 옆 자리를 비워 두나 봐요.	Anscheinend lassen die Leute hier die Plätze an der Tür für ältere Menschen frei.	It looks like people here leave the seats by the door free for older people.	위해
-L06.U04	그 가수가 다음 달에 서울에서 공연한다고 해요.	Ich habe gehört, der Popstar tritt nächsten Monat in Seoul auf.	I hear that singer is performing in Seoul next month.	공연한다고
-L06.U05	무거운 짐을 들다가 손목을 다쳤어요.	Als ich schweres Gepäck angehoben habe, habe ich mir das Handgelenk verletzt.	I hurt my wrist while lifting some heavy luggage.	들다가
-L06.U06	저는 돈을 아껴 쓰는 편이에요.	Ich gehe eher sparsam mit Geld um.	I tend to be careful with money.	편이에요
-L06.U07	한국으로 여행을 한번 가 보지 그래요?	Wie wäre es mit einer Reise nach Korea?	Why don’t you take a trip to Korea?	그래요
-L07.U01	처음엔 소피 씨가 조용해 보였어요.	Am Anfang wirkte Sophie auf mich ruhig.	At first, Sophie seemed quiet to me.	보였어요
-L07.U02	사이가 나빠질까 봐 참고 있어.	Ich halte mich zurück, weil ich befürchte, dass sich unser Verhältnis verschlechtert.	I’m holding back because I’m afraid it might hurt our relationship.	나빠질까
-L07.U03	너무 긴장해 가지고 말이 안 나왔어요.	Ich war so nervös, dass ich kein Wort herausbrachte.	I was so nervous I couldn’t get a word out.	긴장해
-L07.U04	그 사진가는 시장에서 찍은 사진으로 상을 탔대요.	Ich habe gehört, dass der Fotograf für ein Foto vom Markt einen Preis gewonnen hat.	I heard the photographer won an award for a photo taken at the market.	사진으로
-L07.U05	늦잠을 자는 바람에 회사에 지각했어요.	Ich habe verschlafen und bin deshalb zu spät zur Arbeit gekommen.	I overslept and ended up getting to work late.	바람에
-L07.U06	예전에는 빨래를 걷으면 의자에 그냥 쌓아 뒀어.	Früher habe ich die Wäsche nach dem Abnehmen einfach auf einen Stuhl gestapelt.	I used to take the laundry down and just pile it on a chair.	걷으면
-L07.U07	그 빵집은 주말이면 줄이 길대요.	An den Wochenenden soll die Schlange vor dieser Bäckerei lang sein.	I hear there’s a long queue at that bakery on weekends.	주말이면
-L08.U01	하고 싶은 일을 해야 행복할 거라고 생각해요.	Ich glaube, man muss das tun, was man tun möchte, um glücklich zu sein.	I think doing what you want to do is necessary for happiness.	해야
-L08.U02	자격증을 따 놓으면 도움이 될 거야.	Es wird dir helfen, wenn du dir das Zertifikat schon jetzt holst.	Getting the certificate in advance will help you.	놓으면
-L08.U03	태풍으로 인하여 산책로 일부가 물에 잠겼습니다.	Durch den Taifun stehen Teile des Spazierwegs unter Wasser.	Parts of the walking path have been flooded by the typhoon.	인하여
-L08.U04	설문을 맡은 사람으로서 제가 질문을 준비하겠습니다.	Da ich für die Umfrage zuständig bin, bereite ich die Fragen vor.	As the person in charge of the survey, I’ll prepare the questions.	사람으로서
-L08.U05	앱을 다시 설치하고도 로그인이 안 돼요.	Auch nach der Neuinstallation der App kann ich mich nicht anmelden.	Even after reinstalling the app, I still can’t log in.	설치하고도
-L08.U06	옛날에 비하여 생활이 훨씬 편리해졌습니다.	Das Leben ist im Vergleich zu früher viel bequemer geworden.	Life has become much more convenient than it used to be.	비하여
-L08.U07	누군가에게 도움이 되는 일을 하기로 했어요.	Ich habe beschlossen, etwas zu tun, das jemandem hilft.	I’ve decided to do something that helps someone.	하기로
-L09.U01	최근 조사에 따르면 직장을 고를 때 성장 가능성을 중시하는 사람이 늘었다.	Laut einer aktuellen Umfrage achten bei der Wahl eines Arbeitsplatzes mehr Menschen auf Entwicklungsmöglichkeiten.	A recent survey found that more people now value opportunities for growth when choosing a job.	따르면
-L09.U02	음, 그 부분은 팀마다 상황 나름이라고 생각합니다.	Hm, ich glaube, das hängt von der Situation im jeweiligen Team ab.	Well, I think that depends on the circumstances in each team.	나름이라고
-L09.U03	조사 하나만 고친다는 것이 문장 전체를 바꿔 버렸다.	Ich wollte nur eine Partikel korrigieren und habe am Ende den ganzen Satz geändert.	I meant to correct just one particle and ended up changing the whole sentence.	것이
-L09.U04	계약 기간이 남아 있는 이상 위약금은 피하기 어렵습니다.	Solange der Vertrag noch läuft, lässt sich eine Vertragsstrafe kaum vermeiden.	As long as the contract is still in effect, a penalty will be hard to avoid.	이상
-L09.U05	그 방법은 한번 시도해 볼 만하다.	Die Methode ist einen Versuch wert.	That method is worth a try.	만하다
-L09.U06	새 일을 시작하기에 앞서 충분히 쉬는 것이 좋다.	Bevor man etwas Neues beginnt, sollte man sich ausreichend ausruhen.	It’s a good idea to get plenty of rest before starting something new.	앞서
-L09.U07	작곡자는 수상 소감에서 누군가를 기다리던 밤을 떠올렸다고 했다.	Bei der Preisverleihung erzählte der Komponist, er habe an eine Nacht gedacht, in der er auf jemanden wartete.	In the acceptance speech, the composer said they had recalled a night spent waiting for someone.	소감에서
-L09.U08	작가는 버려진 재료로 새로운 형태를 만들어 냈다.	Aus weggeworfenen Materialien schuf der Künstler eine neue Form.	The artist created a new form from discarded materials.	재료로
-L09.U09	사람은 남과 비교할수록 불행해지는 법이다.	Je mehr man sich mit anderen vergleicht, desto unglücklicher wird man.	The more people compare themselves to others, the unhappier they tend to become.	비교할수록
-L09.U10	가계부를 펴 보니 구독료만 해도 꽤 되데.	Beim Blick ins Haushaltsbuch ist mir aufgefallen, dass allein die Abos ganz schön ins Geld gehen.	When I opened my budget book, I realised the subscriptions alone added up to quite a bit.	구독료만
-L10.U01	짧은 영상이라든가 온라인 게임이라든가 혼자 즐기는 여가가 늘었다.	Freizeitbeschäftigungen, denen man allein nachgeht, etwa kurze Videos oder Onlinespiele, haben zugenommen.	More leisure activities are now enjoyed alone, such as watching short videos or playing online games.	영상이라든가
-L10.U02	1인 가구는 생활이 자유로울뿐더러 소비 방식도 다르다.	Wer allein lebt, ist im Alltag freier und konsumiert auch anders.	People who live alone have more freedom in their daily lives, and their spending habits also differ.	자유로울뿐더러
-L10.U03	지방은 서울에 비하여 집값이 싸다는 장점이 있다.	Ein Vorteil anderer Regionen sind die im Vergleich zu Seoul niedrigeren Immobilienpreise.	One advantage of living outside Seoul is that housing prices are lower.	비하여
-L10.U04	낡은 공장이 문화 공간으로 바뀌는 가운데 동네 분위기도 달라졌다.	Als die alte Fabrik zum Kulturzentrum wurde, veränderte sich auch die Atmosphäre im Viertel.	As the old factory became a cultural space, the atmosphere in the neighbourhood changed too.	가운데
-L10.U05	결혼식은 말할 것도 없고 명절 모습도 많이 바뀌었다.	Nicht nur Hochzeiten haben sich stark verändert, sondern auch die Art, wie man traditionelle Feiertage begeht.	Weddings have changed a lot, and so has the way people celebrate traditional holidays.	없고
-L10.U06	일이 많은데도 아무렇지 않은 척했다.	Obwohl ich viel zu tun hatte, tat ich so, als wäre alles in Ordnung.	Although I had a lot of work, I acted as if everything was fine.	척했다
-L10.U07	그 에세이는 문장이 담백한 데다가 여운까지 길다.	Der Essay ist schlicht geschrieben und wirkt noch lange nach.	The essay is written in plain prose and leaves a lasting impression.	데다가
-L10.U08	줄임말만 쓰다가는 부모 세대와 대화가 끊길 수도 있다.	Wer nur Abkürzungen verwendet, kann den Gesprächsfaden zur Elterngeneration verlieren.	Using only abbreviations could cut off communication with the parents’ generation.	쓰다가는
-L10.U09	많은 사람이 지켜보는 가운데 새 제품이 공개되었다.	Vor den Augen vieler Zuschauer wurde das neue Produkt vorgestellt.	The new product was unveiled as a large crowd looked on.	가운데
-L10.U10	전문가라면 몰라도 일반인은 그 원리를 알기 어렵다.	Fachleute mögen das Prinzip verstehen, für Laien ist es schwer nachvollziehbar.	Experts may understand the principle, but it’s difficult for a layperson to grasp.	몰라도
-L11.U01	내향형이라고 해서 사람을 싫어하는 것은 아니다.	Wer introvertiert ist, muss andere Menschen deshalb nicht unsympathisch finden.	Being introverted doesn’t mean you dislike people.	내향형이라고
-L11.U02	억지로 할 바에야 차라리 계획을 다시 세우는 게 낫다.	Statt sich dazu zu zwingen, sollte man den Plan lieber noch einmal überdenken.	If it means forcing yourself to do it, you’d be better off revising your plan.	바에야
-L11.U03	손해를 보는 한이 있어도 고객의 신뢰는 지켜야 한다.	Selbst wenn wir Verluste machen, müssen wir das Vertrauen unserer Kunden wahren.	Even if it means taking a loss, we must retain our customers’ trust.	한이
-L11.U04	자동화는 확대하되 일자리를 잃는 사람을 위한 교육도 마련해야 한다.	Die Automatisierung sollte vorangetrieben werden. Zugleich brauchen Menschen, die dadurch ihre Arbeit verlieren, Weiterbildungen.	Automation should expand, with training also provided for people who lose their jobs.	확대하되
-L11.U05	이런 폭염이라면 도시의 설계부터 바꿔야 한다.	Bei solcher Hitze müssen wir schon bei der Stadtplanung ansetzen.	With heat this severe, we need to rethink the very design of our cities.	폭염이라면
-L11.U06	기후 위기는 이 시대 최대의 과제라고 해도 과언이 아니다.	Es ist keine Übertreibung, die Klimakrise als größte Herausforderung unserer Zeit zu bezeichnen.	It is no exaggeration to call the climate crisis the greatest challenge of our time.	과언이
-L11.U07	많은 시민이 기록을 남겼기에 진실이 알려질 수 있었다.	Dass die Wahrheit ans Licht kam, war den Aufzeichnungen vieler Bürger zu verdanken.	The truth could come to light because so many citizens kept records.	남겼기에
-L11.U08	이 모임에서는 국적을 막론하고 누구나 자기 집에서 쓰는 채소를 가져왔다.	Zu diesem Treffen brachten alle unabhängig von ihrer Nationalität Gemüse mit, das sie zu Hause verwenden.	At this gathering, everyone brought vegetables they use at home, regardless of nationality.	막론하고
-L11.U09	불가능하리라 여겨지던 일이 현실이 되었다.	Was einst als unmöglich galt, ist Wirklichkeit geworden.	Something once thought impossible has become a reality.	여겨지던
-L11.U10	말하자면 우리는 편리함과 정보를 맞바꾸고 있는 셈이다.	Gewissermaßen tauschen wir unsere Daten gegen Bequemlichkeit ein.	In a sense, we’re trading our information for convenience.	셈이다
-L12.U01	간접 요청이란 원하는 행동을 바로 말하지 않고 상대가 상황에서 알아듣도록 하는 말이다.	Bei einer indirekten Bitte wird die gewünschte Handlung nicht ausdrücklich genannt. Das Gegenüber soll sie aus der Situation erschließen.	An indirect request leaves the desired action unstated so the listener can infer it from the situation.	간접
-L12.U02	한국어 높임법은 상대 높임과 주체 높임으로 나뉠 수 있다.	Im Koreanischen unterscheidet man unter anderem Höflichkeitsformen für das Gegenüber und für das Subjekt eines Satzes.	Korean honorifics can be divided into forms that show respect to the addressee and forms that honour the subject.	주체
-L12.U03	무엇을 사느냐는 무엇을 믿느냐에 달려 있다.	Was man kauft, hängt davon ab, wem oder was man vertraut.	What you buy depends on what you trust.	달려
-L12.U04	시장이 커지는 만큼 책임도 커진다.	Mit dem Markt wächst auch die Verantwortung.	Responsibility grows as the market grows.	만큼
-L12.U05	고립은 개인의 성격 문제가 아니라는 점에서 사회가 함께 풀어야 한다.	Weil Isolation über die Persönlichkeit des Einzelnen hinausgeht, muss die Gesellschaft sie gemeinsam angehen.	Because isolation goes beyond individual personality, society must address it collectively.	점에서
-L12.U06	이 정책은 버려지는 음식을 줄이는 데 목적이 있다.	Mit dieser Maßnahme soll weniger Essen weggeworfen werden.	The aim of this policy is to reduce food waste.	줄이는
-L12.U07	여론 조사란 표본을 통해 전체 의견을 추정하는 것을 말한다.	Bei einer Meinungsumfrage schließt man von einer Stichprobe auf die Ansichten der gesamten Bevölkerung.	An opinion poll uses a sample to estimate the views of the whole population.	표본을
-L12.U08	그는 한 사건을 계기로 사회 운동에 뛰어들게 되었다.	Ein bestimmtes Ereignis veranlasste ihn, sich in einer sozialen Bewegung zu engagieren.	A particular event led him to get involved in a social movement.	계기로
-L12.U09	주인공은 가난할망정 비굴하게 살지는 않겠다고 다짐한다.	Die Hauptfigur schwört sich, auch in Armut ein Leben in Würde zu führen.	The protagonist resolves that, poor as they may be, they will not live without dignity.	가난할망정
-L12.U10	이 작품은 시대의 고통을 외면하지 않았다는 점에서 의미가 있다.	Das Werk ist bedeutsam, weil es sich dem Leid seiner Zeit gestellt hat.	The work is significant because it confronted the suffering of its time.	외면하지
-L12.U11	자네, 어디 가는가?	Wohin gehst du?	Where are you going?	가는가
+unit	ko	de	en	gap	token_index	wrong_a	wrong_b
+L01.U01	안녕하세요? 저는 크리스티안이에요.	Hallo, ich bin Christian.	Hello, I’m Christian.	크리스티안이에요	2	마리아예요	현우예요
+L01.U02	이게 뭐예요?	Was ist das?	What’s this?	뭐예요	1	얼마예요	맞아요
+L01.U03	지금 뭐 해요?	Was machst du gerade?	What are you doing right now?	지금	0	내일	주말에
+L01.U04	어디에 가요?	Wohin gehst du?	Where are you going?	어디에	0	언제	누구랑
+L01.U05	지갑이 어디에 있어요?	Wo ist das Portemonnaie?	Where is the wallet?	지갑이	0	우산이	가방이
+L01.U06	전화번호가 뭐예요?	Wie lautet Ihre Telefonnummer?	What’s your phone number?	전화번호가	0	주소가	이름이
+L01.U07	커피 두 잔 주세요.	Zwei Tassen Kaffee, bitte.	Two cups of coffee, please.	두	1	한	세
+L01.U08	무슨 음식을 좋아해요?	Was isst du gern?	What kind of food do you like?	음식을	1	운동을	색을
+L01.U09	오늘 무슨 요일이에요?	Welcher Wochentag ist heute?	What day of the week is it?	오늘	0	내일	어제
+L01.U10	어디에서 공부해요?	Wo lernst du?	Where do you study?	공부해요	1	운동해요	일해요
+L02.U01	주말에 뭐 했어요?	Was hast du am Wochenende gemacht?	What did you do over the weekend?	했어요	2	해요	할까요
+L02.U02	취미가 뭐예요?	Was ist dein Hobby?	What’s your hobby?	취미가	0	직업이	전공이
+L02.U03	가족이 몇 명이에요?	Wie viele Personen gehören zu deiner Familie?	How many people are in your family?	가족이	0	학생이	손님이
+L02.U04	토요일에 같이 영화 볼까요?	Wollen wir am Samstag zusammen einen Film schauen?	Shall we watch a movie together on Saturday?	토요일에	0	일요일에	금요일에
+L02.U05	오늘 날씨가 어때요?	Wie ist das Wetter heute?	What’s the weather like today?	오늘	0	내일	어제
+L02.U06	이 치마가 예쁘지만 좀 비싸요.	Der Rock ist hübsch, aber etwas teuer.	This skirt is pretty, but a little expensive.	비싸요	4	작아요	길어요
+L02.U07	감기에 걸려서 학교에 못 갔어요.	Ich war erkältet und konnte deshalb nicht zur Schule gehen.	I had a cold, so I couldn’t go to school.	학교에	2	회사에	병원에
+L02.U08	안녕하십니까? 저는 크리스티안입니다.	Guten Tag, ich bin Christian.	Hello, I’m Christian.	크리스티안입니다	2	마리아입니다	현우입니다
+L03.U01	꽃이나 케이크는 어때요?	Wie wäre es mit Blumen oder einer Torte?	How about flowers or a cake?	케이크는	1	화분은	책은
+L03.U02	오랜만이에요. 잘 지냈어요?	Wir haben uns lange nicht gesehen. Wie ist es dir ergangen?	It’s been a while. Have you been well?	지냈어요	2	잤어요	도착했어요
+L03.U03	시청에 어떻게 가요?	Wie komme ich zum Rathaus?	How do I get to city hall?	시청에	0	공항에	도서관에
+L03.U04	점심 먹으러 갈래요?	Hast du Lust, Mittagessen zu gehen?	Would you like to go out for lunch?	점심	0	저녁	아침
+L03.U05	아침에 일어나서 운동을 해요.	Morgens stehe ich auf und mache Sport.	I get up in the morning and exercise.	아침에	0	저녁에	점심에
+L03.U06	밖이 추우니까 모자를 쓰세요.	Draußen ist es kalt. Setz eine Mütze auf.	It’s cold outside, so put on a hat.	추우니까	1	더우니까	어두우니까
+L03.U07	여보세요, 일곱 시로 예약해 주세요.	Hallo, ich würde gern für sieben Uhr reservieren.	Hello, I’d like to make a reservation for seven o’clock.	일곱	1	여섯	여덟
+L04.U01	부산에 가 봤어요?	Warst du schon mal in Busan?	Have you ever been to Busan?	부산에	0	경주에	서울에
+L04.U02	이번 집들이 때 꼭 오세요.	Komm unbedingt zu meiner Einweihungsfeier.	Do come to my housewarming party.	집들이	1	졸업식	송별회
+L04.U03	취미가 같은 사람을 찾고 있어요.	Ich suche jemanden mit denselben Hobbys.	I’m looking for someone who shares my hobbies.	같은	1	다른	다양한
+L04.U04	지하철에서 큰 소리로 통화하지 마세요.	Bitte telefonieren Sie in der U-Bahn leise.	Please don’t talk loudly on the phone on the subway.	통화하지	3	노래하지	웃지
+L04.U05	서울에 이사 온 지 두 달 됐어요.	Ich bin vor zwei Monaten nach Seoul gezogen.	It’s been two months since I moved to Seoul.	두	4	세	여섯
+L04.U06	지갑을 잃어버렸는데 좀 도와줄 수 있어요?	Ich habe mein Portemonnaie verloren. Können Sie mir helfen?	I lost my wallet. Could you help me?	지갑을	0	휴대폰을	열쇠를
+L04.U07	벌써 백 일 동안 공부했네요!	Ich lerne schon seit hundert Tagen!	I’ve been studying for a hundred days already!	백	1	십	천
+L05.U01	요즘 일하면서 대학원 준비를 하고 있어요.	Zurzeit arbeite ich und bereite mich gleichzeitig auf ein weiterführendes Studium vor.	I’m working and preparing for graduate school at the same time these days.	일하면서	1	쉬면서	여행하면서
+L05.U02	테니스를 치고 나면 스트레스가 풀려요.	Nach dem Tennisspielen fühle ich mich entspannter.	Playing tennis helps me unwind.	테니스를	0	탁구를	배구를
+L05.U03	내일 뭐 해?	Was machst du morgen?	What are you doing tomorrow?	내일	0	오늘	모레
+L05.U04	필요한 물건은 같이 사러 가자.	Lass uns zusammen einkaufen gehen, was wir brauchen.	Let’s go and buy the things we need together.	같이	2	따로	나중에
+L05.U05	저도 뉴욕에 가 본 적이 있어요.	Ich war auch schon mal in New York.	I’ve been to New York too.	뉴욕에	1	도쿄에	런던에
+L05.U06	사이즈가 작아서 교환하려고요.	Es ist zu klein. Ich möchte es umtauschen.	It’s too small, so I’d like to exchange it.	교환하려고요	2	환불받으려고요	선물하려고요
+L05.U07	10킬로미터 달리기 대회에 참가 신청을 했어요.	Ich habe mich für einen Zehn-Kilometer-Lauf angemeldet.	I signed up for a ten-kilometre race.	10킬로미터	0	5킬로미터	3킬로미터
+L06.U01	내 꿈은 한국어 선생님이 되는 건데, 나도 할 수 있을지 모르겠어.	Ich träume davon, Koreanisch zu unterrichten, aber ich weiß nicht, ob ich das schaffe.	I dream of becoming a Korean teacher, but I don’t know whether I can do it.	한국어	2	일본어	영어
+L06.U02	면을 살짝 볶고 나서 소스를 넣어.	Brate die Nudeln kurz an und gib dann die Soße dazu.	Lightly stir-fry the noodles, then add the sauce.	볶고	2	삶고	자르고
+L06.U03	여기서는 어르신을 위해 문 옆 자리를 비워 두나 봐요.	Anscheinend lassen die Leute hier die Plätze an der Tür für ältere Menschen frei.	It looks like people here leave the seats by the door free for older people.	어르신을	1	어린이를	선생님을
+L06.U04	그 가수가 다음 달에 서울에서 공연한다고 해요.	Ich habe gehört, der Sänger tritt nächsten Monat in Seoul auf.	I hear that singer is performing in Seoul next month.	서울에서	4	부산에서	도쿄에서
+L06.U05	무거운 짐을 들다가 손목을 다쳤어요.	Als ich schweres Gepäck angehoben habe, habe ich mir das Handgelenk verletzt.	I hurt my wrist while lifting some heavy luggage.	손목을	3	발목을	무릎을
+L06.U06	저는 돈을 아껴 쓰는 편이에요.	Ich gehe eher sparsam mit Geld um.	I tend to be careful with money.	아껴	2	빌려	미리
+L06.U07	한국으로 여행을 한번 가 보지 그래요?	Wie wäre es mit einer Reise nach Korea?	Why don’t you take a trip to Korea?	한국으로	0	일본으로	독일로
+L07.U01	처음엔 소피 씨가 조용해 보였어요.	Am Anfang wirkte Sophie auf mich ruhig.	At first, Sophie seemed quiet to me.	조용해	3	활발해	불안해
+L07.U02	사이가 나빠질까 봐 참고 있어.	Ich halte mich zurück, weil ich befürchte, dass sich unser Verhältnis verschlechtert.	I’m holding back because I’m afraid it might hurt our relationship.	사이가	0	성적이	평판이
+L07.U03	너무 긴장해 가지고 말이 안 나왔어요.	Ich war so nervös, dass ich kein Wort herausbrachte.	I was so nervous I couldn’t get a word out.	긴장해	1	피곤해	신나
+L07.U04	그 사진가는 시장에서 찍은 사진으로 상을 탔대요.	Ich habe gehört, dass der Fotograf für ein Foto vom Markt einen Preis gewonnen hat.	I heard the photographer won an award for a photo taken at the market.	탔대요	6	놓쳤대요	노렸대요
+L07.U05	늦잠을 자는 바람에 회사에 지각했어요.	Ich habe verschlafen und bin deshalb zu spät zur Arbeit gekommen.	I overslept and ended up getting to work late.	회사에	3	학교에	모임에
+L07.U06	예전에는 빨래를 걷으면 의자에 그냥 쌓아 뒀어.	Früher habe ich die Wäsche nach dem Abnehmen einfach auf einen Stuhl gestapelt.	I used to take the laundry down and just pile it on a chair.	의자에	3	침대에	바닥에
+L07.U07	그 빵집은 주말이면 줄이 길대요.	An den Wochenenden soll die Schlange vor dieser Bäckerei lang sein.	I hear there’s a long queue at that bakery on weekends.	주말이면	2	월요일이면	공휴일이면
+L08.U01	하고 싶은 일을 해야 행복할 거라고 생각해요.	Ich glaube, man muss das tun, was man tun möchte, um glücklich zu sein.	I think doing what you want to do is necessary for happiness.	행복할	4	성공할	건강할
+L08.U02	자격증을 따 놓으면 도움이 될 거야.	Es wird dir helfen, wenn du dir das Zertifikat schon jetzt holst.	Getting the certificate in advance will help you.	도움이	3	부담이	자랑이
+L08.U03	태풍으로 인하여 산책로 일부가 물에 잠겼습니다.	Durch den Taifun stehen Teile des Spazierwegs unter Wasser.	Parts of the walking path have been flooded by the typhoon.	태풍으로	0	지진으로	폭설로
+L08.U04	설문을 맡은 사람으로서 제가 질문을 준비하겠습니다.	Da ich für die Umfrage zuständig bin, bereite ich die Fragen vor.	As the person in charge of the survey, I’ll prepare the questions.	준비하겠습니다	5	검토했습니다	전달했습니다
+L08.U05	앱을 다시 설치하고도 로그인이 안 돼요.	Auch nach der Neuinstallation der App kann ich mich nicht anmelden.	Even after reinstalling the app, I still can’t log in.	로그인이	3	검색이	결제가
+L08.U06	옛날에 비하여 생활이 훨씬 편리해졌습니다.	Das Leben ist im Vergleich zu früher viel bequemer geworden.	Life has become much more convenient than it used to be.	편리해졌습니다	4	복잡해졌습니다	불편해졌습니다
+L08.U07	누군가에게 도움이 되는 일을 하기로 했어요.	Ich habe beschlossen, etwas zu tun, das jemandem hilft.	I’ve decided to do something that helps someone.	하기로	4	미루기로	그만두기로
+L09.U01	설명회 설문에 따르면 응답자 스무 명 중 열두 명이 연봉보다 배울 기회를 우선했다.	Laut der Umfrage bei der Infoveranstaltung legten zwölf der zwanzig Befragten mehr Wert auf Lernmöglichkeiten als auf das Gehalt.	According to the survey at the information session, twelve of the twenty respondents valued opportunities to learn more than salary.	열두	7	여덟	여섯
+L09.U02	음, 어느 요일이 좋을지는 팀 나름이라고 생각합니다.	Hm, ich denke, welcher Wochentag am besten passt, hängt vom jeweiligen Team ab.	Well, I think the best day of the week depends on the team.	요일이	2	장소가	시간대가
+L09.U03	조사 하나만 고친다는 것이 문장 전체를 바꿔 버렸다.	Ich wollte nur eine Partikel korrigieren und habe am Ende den ganzen Satz geändert.	I meant to correct just one particle and ended up changing the whole sentence.	조사	0	어미	단어
+L09.U04	새 약정의 해지 조건을 모르는 이상 위약금이 얼마일지는 말하기 어렵습니다.	Solange die Kündigungsbedingungen des neuen Vertrags unbekannt sind, lässt sich die Höhe einer möglichen Gebühr nicht angeben.	Without knowing the cancellation terms of the new contract, it’s hard to say how much a cancellation fee might be.	위약금이	6	월세가	구독료가
+L09.U05	그 방법은 한번 시도해 볼 만하다.	Die Methode ist einen Versuch wert.	That method is worth a try.	시도해	3	의심해	피해
+L09.U06	새 일을 시작하기에 앞서 충분히 쉬는 것이 좋다.	Bevor man etwas Neues beginnt, sollte man sich ausreichend ausruhen.	It’s a good idea to get plenty of rest before starting something new.	쉬는	5	연습하는	준비하는
+L09.U07	작곡자는 수상 소감에서 누군가를 기다리던 밤을 떠올렸다고 했다.	Bei der Preisverleihung erzählte der Komponist, er habe an eine Nacht gedacht, in der er auf jemanden wartete.	In the acceptance speech, the composer said they had recalled a night spent waiting for someone.	밤을	5	주말을	아침을
+L09.U08	작가는 버려진 재료로 새로운 형태를 만들어 냈다.	Aus weggeworfenen Materialien schuf der Künstler eine neue Form.	The artist created a new form from discarded materials.	버려진	1	수입한	빌린
+L09.U09	같은 빈 오후도 어떻게 보내느냐에 따라 다르게 느껴지는 법이다.	Selbst ein freier Nachmittag kann sich ganz unterschiedlich anfühlen, je nachdem, wie man ihn verbringt.	Even a free afternoon tends to feel different depending on how you spend it.	다르게	6	짧게	길게
+L09.U10	가계부를 펴 보니 구독료만 해도 꽤 되더라고.	Beim Blick ins Haushaltsbuch ist mir aufgefallen, dass allein die Abos ganz schön ins Geld gehen.	When I opened my budget book, I realised the subscriptions alone added up to quite a bit.	구독료만	3	교통비만	식비만
+L10.U01	저는 퇴근하고 나면 짧은 영상 보기라든가 친구와 달리기 같은 걸 해요.	Nach Feierabend schaue ich mir zum Beispiel kurze Videos an oder gehe mit einem Freund oder einer Freundin laufen.	After work I do things like watching short videos or going running with a friend.	달리기	7	걷기	수영하기
+L10.U02	가람동에서는 1인 가구가 늘었을뿐더러 전체 가구 수도 늘었다.	In Garam-dong ist nicht nur die Zahl der Einpersonenhaushalte gestiegen, sondern auch die Gesamtzahl der Haushalte.	In Garam-dong, both the number of one-person households and the total number of households increased.	늘었을뿐더러	3	줄었을뿐더러	일정할뿐더러
+L10.U03	두 집 가운데 지방에 있는 집은 수도권에 있는 집에 비하여 월세가 싸다.	Von den beiden Wohnungen kostet die außerhalb der Hauptstadtregion weniger Monatsmiete als die in der Hauptstadtregion.	Of the two homes, the one outside the capital region has a lower monthly rent than the one in the capital region.	월세가	10	관리비가	전세금이
+L10.U04	낡은 공장이 문화 공간으로 바뀌는 가운데 동네 분위기도 달라졌다.	Als die alte Fabrik zum Kulturzentrum wurde, veränderte sich auch die Atmosphäre im Viertel.	As the old factory became a cultural space, the atmosphere in the neighbourhood changed too.	공장이	1	학교가	시장이
+L10.U05	결혼식은 말할 것도 없고 명절 모습도 많이 바뀌었다.	Nicht nur Hochzeiten haben sich stark verändert, sondern auch die Art, wie man traditionelle Feiertage begeht.	Weddings have changed a lot, and so has the way people celebrate traditional holidays.	결혼식은	0	졸업식은	생일잔치는
+L10.U06	일이 많은데도 아무렇지 않은 척했다.	Obwohl ich viel zu tun hatte, tat ich so, als wäre alles in Ordnung.	Although I had a lot of work, I acted as if everything was fine.	많은데도	1	적은데도	없는데도
+L10.U07	그 에세이는 문장이 담백한 데다가 여운까지 길다.	Der Essay ist schlicht geschrieben und wirkt noch lange nach.	The essay is written in plain prose and leaves a lasting impression.	담백한	3	화려한	난해한
+L10.U08	‘오운완 인증’이라고만 쓰다가는 사진을 꼭 올려야 한다는 오해를 살 수도 있다.	Steht in der Ankündigung nur „Training erledigt – Nachweis“, könnte man denken, ein Foto sei Pflicht.	If the notice just says “workout done — proof,” people might think posting a photo is compulsory.	사진을	4	이름을	주소를
+L10.U09	많은 사람이 지켜보는 가운데 새 제품이 공개되었다.	Vor den Augen vieler Zuschauer wurde das neue Produkt vorgestellt.	The new product was unveiled as a large crowd looked on.	제품이	5	서비스가	작품이
+L10.U10	온도 차이라면 몰라도 증발한 물의 양은 이번 측정값으로 알기 어렵다.	Den Temperaturunterschied kann man aus diesen Messwerten ablesen, die Menge des verdunsteten Wassers aber kaum.	These measurements tell us the temperature difference, but not how much water evaporated.	증발한	3	추가한	흘린
+L11.U01	내향형이라고 해서 사람을 싫어하는 것은 아니다.	Wer introvertiert ist, muss andere Menschen deshalb nicht unsympathisch finden.	Being introverted doesn’t mean you dislike people.	내향형이라고	0	외향형이라고	낙천적이라고
+L11.U02	억지로 할 바에야 차라리 계획을 다시 세우는 게 낫다.	Statt sich dazu zu zwingen, sollte man den Plan lieber noch einmal überdenken.	If it means forcing yourself to do it, you’d be better off revising your plan.	계획을	4	예산을	일정을
+L11.U03	손해를 보는 한이 있어도 고객의 신뢰는 지켜야 한다.	Selbst wenn wir Verluste machen, müssen wir das Vertrauen unserer Kunden wahren.	Even if it means taking a loss, we must retain our customers’ trust.	신뢰는	5	시간은	이익은
+L11.U04	자동화는 확대하되 일자리를 잃는 사람을 위한 교육도 마련해야 한다.	Die Automatisierung sollte vorangetrieben werden. Zugleich brauchen Menschen, die dadurch ihre Arbeit verlieren, Weiterbildungen.	Automation should expand, with training also provided for people who lose their jobs.	교육도	6	보상도	숙소도
+L11.U05	이런 폭염이라면 도시의 설계부터 바꿔야 한다.	Bei solcher Hitze müssen wir schon bei der Stadtplanung ansetzen.	With heat this severe, we need to rethink the very design of our cities.	도시의	2	도로의	건물의
+L11.U06	기후 위기는 이 시대 최대의 과제라고 해도 과언이 아니다.	Es ist keine Übertreibung, die Klimakrise als größte Herausforderung unserer Zeit zu bezeichnen.	It is no exaggeration to call the climate crisis the greatest challenge of our time.	이	2	지난	다음
+L11.U07	개장 소식지가 남아 있기에 새 시장이 예정대로 문을 열었다는 기록을 확인할 수 있다.	Weil das Mitteilungsblatt zur Eröffnung erhalten geblieben ist, lässt sich nachlesen, dass der neue Markt planmäßig eröffnete.	Because the newsletter from the opening survives, we can check the record that the new market opened on schedule.	소식지가	1	안내판이	초대장이
+L11.U08	다음 모임에서도 국적을 막론하고 누구나 익숙한 채소를 가져와 함께 김밥을 싸 보면 어떨까요?	Wie wäre es, wenn beim nächsten Treffen alle unabhängig von ihrer Nationalität Gemüse mitbringen, das sie von zu Hause kennen, und gemeinsam Gimbap rollen?	How about inviting everyone at the next gathering, regardless of nationality, to bring vegetables they know and roll gimbap together?	채소를	6	과일을	곡물을
+L11.U09	불가능하리라 여겨지던 일이 현실이 되었다.	Was einst als unmöglich galt, ist Wirklichkeit geworden.	Something once thought impossible has become a reality.	불가능하리라	0	실패하리라	반복되리라
+L11.U10	말하자면 우리는 편리함과 정보를 맞바꾸고 있는 셈이다.	Gewissermaßen tauschen wir unsere Daten gegen Bequemlichkeit ein.	In a sense, we’re trading our information for convenience.	정보를	3	시간을	비용을
+L12.U01	간접 요청이란 원하는 행동을 바로 말하지 않고 상대가 상황에서 알아듣도록 하는 말이다.	Bei einer indirekten Bitte wird die gewünschte Handlung nicht ausdrücklich genannt. Das Gegenüber soll sie aus der Situation erschließen.	An indirect request leaves the desired action unstated so the listener can infer it from the situation.	원하는	2	거절한	금지한
+L12.U02	한국어 높임법에는 듣는 사람을 높이는 상대 높임, 주어를 높이는 주체 높임, 행위가 미치는 대상을 높이는 객체 높임이 있다.	Im Koreanischen kann sich die sprachliche Höflichkeit auf das Gegenüber, das Subjekt oder die Person beziehen, auf die eine Handlung gerichtet ist.	In Korean, honorifics can show respect to the listener, to the subject, or to the person towards whom an action is directed.	주어를	7	목적어를	청자를
+L12.U03	무엇을 사느냐는 무엇을 믿느냐에 달려 있다.	Was man kauft, hängt davon ab, wem oder was man vertraut.	What you buy depends on what you trust.	믿느냐에	3	먹느냐에	보느냐에
+L12.U04	시장이 커지는 만큼 책임도 커진다.	Mit dem Markt wächst auch die Verantwortung.	Responsibility grows as the market grows.	책임도	3	수익도	비용도
+L12.U05	도서관 방문자만 조사했다는 점에서 이 결과를 주민 전체에 적용하기는 어렵다.	Da nur Bibliotheksbesucher befragt wurden, lassen sich die Ergebnisse kaum auf die gesamte Nachbarschaft übertragen.	Because only library visitors were surveyed, it is difficult to generalise the findings to all residents.	방문자만	1	직원만	비이용자만
+L12.U06	이 정책은 버려지는 음식을 줄이는 데 목적이 있다.	Mit dieser Maßnahme soll weniger Essen weggeworfen werden.	The aim of this policy is to reduce food waste.	음식을	3	비용을	시간을
+L12.U07	여론 조사란 표본을 통해 전체 의견을 추정하는 것을 말한다.	Bei einer Meinungsumfrage schließt man von einer Stichprobe auf die Ansichten der gesamten Bevölkerung.	An opinion poll uses a sample to estimate the views of the whole population.	표본을	2	언론을	중계를
+L12.U08	그는 한 사건을 계기로 사회 운동에 뛰어들게 되었다.	Ein bestimmtes Ereignis veranlasste ihn, sich in einer sozialen Bewegung zu engagieren.	A particular event led him to get involved in a social movement.	사회	4	종교	환경
+L12.U09	주인공은 가난할망정 비굴하게 살지는 않겠다고 다짐한다.	Die Hauptfigur schwört sich, auch in Armut ein Leben in Würde zu führen.	The protagonist resolves that, poor as they may be, they will not live without dignity.	가난할망정	1	미숙할망정	어릴망정
+L12.U10	이 작품은 시대의 고통을 외면하지 않았다는 점에서 의미가 있다.	Das Werk ist bedeutsam, weil es sich dem Leid seiner Zeit gestellt hat.	The work is significant because it confronted the suffering of its time.	고통을	3	기술을	유행을
+L12.U11	자네, 어디 가는가?	Wohin gehst du?	Where are you going?	어디	1	언제	왜

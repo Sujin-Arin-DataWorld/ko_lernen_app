@@ -46,7 +46,8 @@ def editorial_rows(name):
 # Casting for these new workbook scenes. Only the Korean utterance enters TTS.
 VOICES = {"소피": "female", "아린": "female", "마리아": "female", "크리스티안": "male",
           "현우": "male", "직원": "male", "상담원": "male", "담당자": "female",
-          "안내 방송": "female", "낭독": "female"}
+          "안내 방송": "female", "안내 직원": "male", "의사": "female",
+          "주민": "female", "상대역": "male", "낭독": "female"}
 
 
 def audio(text, speaker="낭독", pause=500):
@@ -89,13 +90,9 @@ def alternatives(uid, model, alternatives_ko):
 
 
 def response_choices(uid, sample, row):
-    incorrect = []
-    for name in ("a", "b"):
-        detail = row[f"detail_{name}"]
-        if sample.count(detail) != 1:
-            raise ValueError(f"{uid}: review changed manuscript detail {detail!r}")
-        incorrect.append(sample.replace(detail, row[f"alternative_{name}"], 1))
-    return alternatives(uid, sample, incorrect)
+    if row["answer"] != sample:
+        raise ValueError(f"{uid}: review options against the changed model answer")
+    return alternatives(uid, sample, [row["wrong_a"], row["wrong_b"]])
 
 
 def display_text(text):
@@ -130,26 +127,32 @@ def first_regular_items():
 def regular_items(unit, row):
     uid = unit["id"]
     if uid == "L01.U01":
-        return first_regular_items()
+        recall, transfer = first_regular_items()
+        # All four badges form a balanced name-by-job grid in this first lesson.
+        if row["answer"] != recall["modelKo"] or not set((row["wrong_a"], row["wrong_b"])) <= set(recall["choices"]):
+            raise ValueError("Check the first-meeting badges against the manuscript")
+        return [recall, transfer]
     source = unit["missionSourceKo"]
     recall = unit["missionChecks"]["comprehension"]
     production = unit["missionChecks"]["production"]
     listening = recall["skill"] == "listening"
     stimulus = "" if listening else display_text(source)
     clips = {"audio": spoken_turns(uid, source)} if listening else {}
+    production_clips = clips
+    if "sourceAudioTurns" in production:
+        selected = [clips["audio"][index] for index in production["sourceAudioTurns"]]
+        production_clips = {"audio": selected} if selected else {}
     model = recall["sampleAnswerKo"]
     # The manuscript asks an open question. Here the learner selects a reply to it.
-    stem = tr("다음 과제에 맞는 답을 고르세요.", "Welche Antwort passt zur folgenden Aufgabe?",
-              "Which response answers the following question or task?")
     prompt = {lang: re.sub(r"^(대본을 가리고 들으세요\. |Hör zu, ohne das Skript mitzulesen\. |Listen without looking at the script\. )",
                            "", text) for lang, text in recall["prompt"].items()}
     return [
-        item(uid + ".recall", "choice", recall["skill"], joined(stem, prompt),
+        item(uid + ".recall", "choice", recall["skill"], {**prompt, **recall.get("choicePrompt", {})},
              stimulus, model, recall["feedback"], **response_choices(uid, model, row), **clips),
         item(uid + ".transfer", "selfCheck", production["skill"], production["prompt"],
              # L06.U02 explicitly asks learners to recall the sequence without subtitles.
              "" if uid == "L06.U02" else stimulus, production["sampleAnswerKo"],
-             production["feedback"], **clips),
+             production["feedback"], **production_clips),
     ]
 
 
@@ -319,7 +322,7 @@ def intro_gate(gate):
     for section in gate["sections"]:
         for task in section["items"]:
             uid, prompt, feedback = task["id"], section["prompt"], section["feedback"]
-            rule = {"criteriaKo": [section["criteriaKo"]]}
+            rule = {"criteriaKo": [section["criteriaKo"]], "criteria": section["criteria"]}
             kind = section["kind"]
             if kind == "dictation":
                 model = task["answerKo"]
@@ -343,17 +346,48 @@ def intro_gate(gate):
     return result
 
 
+def partner_exchange(task):
+    """Keep the learner's role card visible and reveal one partner turn at a time."""
+    if "partnerTurns" in task:
+        return display_text(task["sourceKo"]), [
+            audio(line["textKo"], line["speaker"]) for line in task["partnerTurns"]]
+    card, turns = [], []
+    for line in display_text(task["sourceKo"]).splitlines():
+        label, separator, utterance = line.partition(": ")
+        speaker = {"손님이 주문한 뒤, 직원": "직원", "직원(첫 질문)": "직원",
+                   "직원(손님 답변 후)": "직원", "소피의 다음 말": "소피",
+                   "청중의 질문": "주민"}.get(label, label)
+        if separator and speaker in VOICES:
+            turns.append(audio(utterance.strip("“”"), speaker))
+        else:
+            card.append(line)
+    return "\n".join(card), turns
+
+
 def reviewed_items(tasks):
     result = []
     for task in tasks:
         uid, skill, source = task["id"], task["skill"], task["sourceKo"]
-        listening = skill == "listening"
+        listening = skill == "listening" or task.get("sourceMode") == "listening"
         fixed_price = uid == "L01.G02"
+        stimulus = "" if listening else display_text(source)
+        media = {}
+        if listening:
+            media["audio"] = spoken_turns(uid, source)
+        elif skill == "speaking":
+            stimulus, turns = partner_exchange(task)
+            if turns:
+                media["partnerAudio"] = turns
+                if uid == "L12.G02":
+                    media["learnerOpens"] = True
+        if skill == "speaking" or uid == "L07.G03":
+            media["responseMode"] = "recorded"
         result.append(item(uid, "dictation" if fixed_price else "selfCheck", skill, task["prompt"],
-                           "" if listening else display_text(source), task["sampleAnswerKo"],
-                           task["feedback"], criteriaKo=task["criteriaKo"],
-                           **({"accepted": ["2500원", "2,500원", "2500 원", "2,500 원"]} if fixed_price else {}),
-                           **({"audio": spoken_turns(uid, source)} if listening else {})))
+                           stimulus, task["sampleAnswerKo"],
+                           task["feedback"], criteriaKo=task["criteriaKo"], criteria=task["criteria"],
+                           **({"accepted": [amount + suffix for amount in ("2500", "2,500", "2.500")
+                                            for suffix in ("원", " 원")]} if fixed_price else {}),
+                           **media))
     return result
 
 
@@ -415,7 +449,13 @@ def build():
                 out["lesson"], out["lessonAudio"] = regular_lesson(unit, instruction)
                 out["sentenceGame"] = unit_sentences(unit)
                 out["clozeGame"] = unit_cloze(uid, out["sentenceGame"])
-                out["items"] = regular_items(unit, None if uid == "L01.U01" else distractors.pop(uid))
+                for sentence in out["sentenceGame"]:
+                    target = sentence["targetKo"]
+                    for lang, gloss_key in (("ko", None), ("de", "promptDe"), ("en", "promptEn")):
+                        if target not in out["lesson"][lang]:
+                            example = target if not gloss_key else target + "\n" + sentence[gloss_key]
+                            out["lesson"][lang] += "\n\n" + example
+                out["items"] = regular_items(unit, distractors.pop(uid))
                 for review in reviewed_items(t for t in level.get("cumulativeReviews", [])
                                              if t["unitAfter"] == uid):
                     review["role"] = "review"
@@ -432,6 +472,14 @@ def build():
     if instructions or distractors:
         raise ValueError("An authored unit has no matching curriculum unit")
     attach_intro_reading(intro, levels)
+    copy = read_json(LESSONS / "practice_item_copy.json")
+    for level in levels:
+        for owner in [*level["units"], level["gate"]]:
+            for task in owner["items"]:
+                for field, texts in copy.pop(task["id"], {}).items():
+                    task[field].update(texts)
+    if copy:
+        raise ValueError(f"Unmatched practice instructions: {list(copy)}")
     return {"schemaVersion": 1, "levels": levels}
 
 

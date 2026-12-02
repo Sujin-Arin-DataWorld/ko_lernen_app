@@ -1,5 +1,6 @@
 """Build sentence tiles from examples explicitly taught in the selected lesson."""
 import csv
+import json
 import re
 from functools import lru_cache
 from pathlib import Path
@@ -38,23 +39,35 @@ def unit_sentences(unit):
     result = [sentence("expression", row["ko"], row["de"], row["en"])]
     for ref in unit.get("w1ExampleReferences", []):
         example = ref["example"]
+        adapted = adaptations().get(f"{uid}.satz.{ref['vocabId']}")
+        if adapted:
+            if adapted["sourceKo"] != example["ko"]:
+                raise ValueError(f"{uid}: W1 source changed, review the course adaptation")
+            example = adapted
         result.append(sentence(ref["vocabId"], example["ko"], example["de"], example["en"]))
     return result
 
 
+@lru_cache(maxsize=1)
+def adaptations():
+    path = Path(__file__).resolve().parents[1] / "docs/curriculum/level_canon/lessons/game_example_adaptations.json"
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
 def unit_cloze(uid, sentences):
-    """Reconstruct the unit's own example, drawing every tile from taught text."""
+    """Choose a plausible gap completion using the published bilingual cue."""
     taught = sentences[0]
-    answer = glosses()[uid]["gap"]
+    row = glosses()[uid]
+    answer = row["gap"]
     target = taught["targetKo"]
-    blank, count = re.subn(r"(?<!\w)" + re.escape(answer) + r"(?!\w)", "＿＿＿", target)
-    if count != 1:
-        raise ValueError(f"{uid}: select one unambiguous gap in the example")
-    bank = list(dict.fromkeys(token for line in sentences
-                              for token in re.findall(r"[가-힣0-9]+", line["targetKo"])
-                              if token != answer))
-    if not bank:
-        raise ValueError(f"{uid}: no other taught tiles for the word bank")
+    tokens = list(re.finditer(r"[가-힣0-9]+", target))
+    slot = tokens[int(row["token_index"])]
+    if slot.group() != answer:
+        raise ValueError(f"{uid}: gap no longer matches the taught sentence")
+    blank = target[:slot.start()] + "＿＿＿" + target[slot.end():]
+    bank = [row["wrong_a"], row["wrong_b"]]
+    if len(set([answer, *bank])) != 3:
+        raise ValueError(f"{uid}: gap choices must be distinct")
     return [dict(id=uid + ".cloze.expression", level=taught["level"], sentenceKo=blank,
                  answer=answer, fullKo=target, de=taught["promptDe"], en=taught["promptEn"],
-                 distractors=bank[:3])]
+                 distractors=bank)]

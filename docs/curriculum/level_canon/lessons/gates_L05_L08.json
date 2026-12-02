@@ -20,6 +20,18 @@
           "ko": "친구에게는 ‘미룰까?’처럼 선택을 열어 두고, 직원에게는 어느 예약인지 밝힌 뒤 가능한지 물어요. 두 사람에게 말한 새 시간이 같은지 확인하세요.",
           "de": "Lass Sophie mitentscheiden. Nenne dem Atelier den bestehenden Termin und frag nach der Möglichkeit. Prüfe, ob du beiden dieselbe neue Uhrzeit genannt hast.",
           "en": "Leave Sophie a choice. Identify the existing booking for the employee and ask if the change is possible. Check that you gave both people the same new time."
+        },
+        "criteria": {
+          "de": [
+            "Sprich mit Sophie und dem Personal über dieselbe Freitagsreservierung. Schlage beiden fünf Uhr als neue Uhrzeit vor.",
+            "Mach Sophie den Vorschlag im vertrauten 반말. Frag das Personal im höflichen 해요체, ob die Änderung möglich ist.",
+            "Setze nicht voraus, dass das Personal die Reservierung schon geändert hat."
+          ],
+          "en": [
+            "Talk to Sophie and the staff about the same Friday reservation. Propose five o’clock as the new time to both.",
+            "Use informal 반말 to make the suggestion to Sophie. Use polite 해요체 to ask the staff whether the change is possible.",
+            "Leave it open whether the staff can make the change."
+          ]
         }
       },
       {
@@ -29,7 +41,7 @@
         "prompt": {
           "ko": "직원이 하는 두 말에 차례로 답하세요. 교환 이유와 원하는 상품을 말하고 조건에 맞는지 확인한 뒤, 운동화를 받은 날을 알려 주세요.",
           "de": "Antworte der Reihe nach auf beide Äußerungen. Erkläre den Umtauschgrund und die gewünschte Größe, kläre die Bedingung und nenne dann den Tag der Lieferung.",
-          "en": "Respond to each of the employee’s two turns. Explain the reason and the size you want, check the exchange condition, then say when the shoes arrived."
+          "en": "Answer the employee’s two questions in order. Say why you want an exchange and which size you need. Explain where you tried the shoes on and ask if you can exchange them. Then say when they arrived."
         },
         "sampleAnswerKo": "첫 답: 인터넷으로 산 운동화가 작아서 한 치수 큰 걸로 바꾸려고요. 집 안에서만 신어 봤는데 교환할 수 있을까요?\n두 번째 답: 어제 받았어요.",
         "criteriaKo": [
@@ -41,6 +53,18 @@
           "ko": "한 치수 큰 상품을 요청하고 어디에서 신었는지 말해요. 두 번째 질문은 신은 날이 아니라 받은 날을 묻고 있어요.",
           "de": "Bitte um eine Nummer größer und sag, wo du die Schuhe anprobiert hast. Die zweite Frage bezieht sich auf den Liefertag.",
           "en": "Request one size up and say where you tried the shoes on. The follow-up question is about the day they arrived."
+        },
+        "criteria": {
+          "de": [
+            "Sag, dass die Sportschuhe zu klein sind und dass du sie eine Nummer größer möchtest.",
+            "Erwähne, dass du sie draußen nicht getragen hast, und frag höflich, ob du sie umtauschen kannst.",
+            "Antworte auf die Rückfrage, dass du die Schuhe gestern bekommen hast."
+          ],
+          "en": [
+            "Explain that the sneakers are too small and that you want a pair one size up.",
+            "Say that you haven’t worn them outside, and ask politely whether you can exchange them.",
+            "When the employee asks a follow-up question, say that you received the shoes yesterday."
+          ]
         }
       },
       {
@@ -48,9 +72,9 @@
         "skill": "writing",
         "sourceKo": "동네 사진 산책 참가 안내 · 토요일 오전 아홉 시부터 한 시간 동안 동네를 걸으며 마음에 드는 곳 한 장을 찍습니다. 신청서에 참가자 이름, 참가할 시간, 찍고 싶은 모습을 적어 주세요.",
         "prompt": {
-          "ko": "안내를 읽고 세 칸으로 된 신청서를 작성하세요. 참가 시간은 안내에 맞추고, 찍고 싶은 모습은 자유롭게 정하세요.",
-          "de": "Füll nach der Ankündigung die drei Felder im Anmeldeformular aus. Übernimm die passende Zeit und wähle selbst ein Fotomotiv.",
-          "en": "Use the notice to fill out the three fields in the registration form. Match the event time and choose a scene you’d like to photograph."
+          "ko": "안내를 읽고 신청서에 들어갈 세 가지를 한 답에 적으세요. 참가 시간은 안내에 맞추고, 찍고 싶은 모습은 자유롭게 정하세요.",
+          "de": "Lies die Ankündigung und schreib die drei Angaben für die Anmeldung in das Antwortfeld. Übernimm die passende Zeit. Das Fotomotiv kannst du selbst wählen.",
+          "en": "Read the announcement and enter the three parts of the registration in one answer. Use the time from the announcement and choose your own photo subject."
         },
         "sampleAnswerKo": "이름: 아린\n참가 시간: 토요일 오전 9시부터 10시까지\n찍고 싶은 모습: 아침에 가게 문을 여는 사람들",
         "criteriaKo": [
@@ -62,6 +86,18 @@
           "ko": "이름과 촬영 대상은 바꿔도 돼요. 시간은 토요일 오전 아홉 시부터 열 시까지예요.",
           "de": "Name und Motiv kannst du frei wählen. Der Fotospaziergang findet am Samstag von neun bis zehn Uhr morgens statt.",
           "en": "You can choose your own name and subject. The walk is on Saturday from nine to ten in the morning."
+        },
+        "criteria": {
+          "de": [
+            "Schreib deinen Namen, die Zeit deiner Teilnahme und dein Wunschmotiv auf.",
+            "Plane für Samstagmorgen eine Stunde ab neun Uhr ein.",
+            "Nenne ein konkretes Motiv, das du beim Spaziergang durch das Viertel fotografieren möchtest."
+          ],
+          "en": [
+            "Give your name, the time you’ll attend, and what you’d like to photograph.",
+            "Give the time as one hour starting at 9 a.m. on Saturday.",
+            "Name a specific subject you’d like to photograph on the neighborhood walk."
+          ]
         }
       },
       {
@@ -75,7 +111,7 @@
         },
         "sampleAnswerKo": "가게 앞에서 꽃에 물을 주는 모습을 찍었어요. 처음엔 사진을 부탁하기가 어려웠어요. 그래도 가게 주인이 웃으며 “그럼요!” 하셔서 마음이 놓였어요. 다음에는 서로 찍은 사진을 보면서 이야기할 시간이 있었으면 좋겠어요.",
         "criteriaKo": [
-          "실제로 참가한 시점에서 촬영 대상과 한 장면을 과거형으로 돌아본다.",
+          "사진 산책에 참여한 사람의 입장에서 촬영 대상과 한 장면을 과거형으로 돌아본다. 가상으로 참여한 이야기여도 된다.",
           "장면에 연결되는 소감을 말한다.",
           "다음 모임에 관한 바람을 소감과 구분한다."
         ],
@@ -83,6 +119,18 @@
           "ko": "‘좋았어요’ 뒤에 어떤 장면에서 그렇게 느꼈는지 붙여 보세요. 다음번 바람은 ‘-으면 좋겠어요’처럼 표현할 수 있어요.",
           "de": "Mach das Gefühl an einem konkreten Moment fest. Einen Wunsch fürs nächste Mal kannst du mit -으면 좋겠어요 ausdrücken.",
           "en": "Tie the feeling to a particular moment. You can use -으면 좋겠어요 for a wish about next time."
+        },
+        "criteria": {
+          "de": [
+            "Stell dir vor, du warst dabei. Erzähle in der Vergangenheit, was du fotografiert hast und an welche Szene du dich erinnerst.",
+            "Beschreibe deinen Eindruck und beziehe ihn auf diese Szene.",
+            "Unterscheide den Rückblick von deinem Wunsch für das nächste Treffen."
+          ],
+          "en": [
+            "Write as if you attended. Use the past tense to describe what you photographed and one moment from the walk.",
+            "Connect how you felt to that particular moment.",
+            "Separate your thoughts about the walk from your wish for the next meeting."
+          ]
         }
       }
     ],
@@ -109,6 +157,18 @@
           "ko": "‘부드러워지면’은 다음 장면으로 넘어갈 신호예요. 마지막에는 두부를 어디에 올리는지까지 들려주세요.",
           "de": "Die weiche Zwiebel ist das Signal für den nächsten Schritt. Sag am Schluss auch, worauf der Tofu kommt.",
           "en": "The onion softening is the cue for the next step. Tell viewers what to put the tofu on at the end."
+        },
+        "criteria": {
+          "de": [
+            "Erkläre die Schritte in der richtigen Reihenfolge: Zwiebel schneiden, in Öl anbraten, Tofu und Würzsauce dazugeben und mischen, dann alles auf dem Reis anrichten.",
+            "Schalte auf niedrige Hitze, wenn die Zwiebel weich geworden ist.",
+            "Sprich so, dass man mitkochen kann. Verbinde die Schritte mit Ausdrücken für die Reihenfolge oder den Zweck."
+          ],
+          "en": [
+            "Give the steps in order: chop the onion, sauté it in oil, add and mix in the tofu and seasoning, then serve over rice.",
+            "Turn the heat down to low when the onion is soft.",
+            "Give instructions that viewers can follow as they cook. Use expressions that show the order or purpose of a step."
+          ]
         }
       },
       {
@@ -117,9 +177,9 @@
         "skill": "speaking",
         "sourceKo": "낭독 대본 · 공연 안내 전화의 세 발화\n안내 직원: 토요일 공연은 세 시에 시작해요. 표를 찾으려면 입구로 오세요.\n소피: 우리 두 시 반에 입구에서 만나자.\n현우: 공연이 끝난 뒤에도 사진을 찍을 수 있어요?",
         "prompt": {
-          "ko": "대본을 가리고 세 사람의 말을 들으세요. 통화를 못 들은 마리아에게 시작 시간, 직원의 안내, 소피의 제안과 현우의 질문을 인용해서 전하세요. 서로 다른 인용 형식을 세 가지 이상 쓰세요.",
-          "de": "Decke den Text ab und hör den drei Personen zu. Gib Maria die Anfangszeit, die Anweisung, Sophies Vorschlag und Hyeonus Frage in indirekter Rede weiter. Verwende mindestens drei verschiedene koreanische Zitierformen.",
-          "en": "Cover the transcript and listen to all three speakers. Report the start time, the employee’s instruction, Sophie’s suggestion and Hyeonu’s question to Maria. Use at least three different Korean forms of reported speech."
+          "ko": "세 사람의 대화를 들으세요. 통화를 못 들은 마리아에게 시작 시간, 직원의 안내, 소피의 제안과 현우의 질문을 인용해서 전하세요. 서로 다른 인용 형식을 세 가지 이상 쓰세요.",
+          "de": "Hör den drei Personen zu. Gib Maria die Anfangszeit, die Anweisung des Personals, Sophies Vorschlag und Hyeonus Frage in indirekter Rede weiter. Verwende mindestens drei verschiedene koreanische Zitierformen.",
+          "en": "Listen to all three speakers. Tell Maria the start time, the employee’s instruction, Sophie’s suggestion, and Hyeonu’s question. Use at least three different Korean forms of reported speech."
         },
         "sampleAnswerKo": "안내 직원이 토요일 공연은 세 시에 시작한다고 했어요. 표를 찾으려면 입구로 오라고 했어요. 소피는 두 시 반에 입구에서 만나자고 했어요. 현우는 공연이 끝난 뒤에도 사진을 찍을 수 있냐고 물었어요.",
         "criteriaKo": [
@@ -131,6 +191,18 @@
           "ko": "정보에는 ‘-다고’, 지시에는 ‘-라고’, 제안에는 ‘-자고’, 질문에는 ‘-냐고’가 어울려요. 사진을 찍을 수 있는지는 통화에 답이 없어요.",
           "de": "Ordne Mitteilung, Anweisung, Vorschlag und Frage den passenden Formen zu, etwa -다고, -라고, -자고 und -냐고. Die Fotofrage bleibt unbeantwortet.",
           "en": "Match the statement, instruction, suggestion and question to forms such as -다고, -라고, -자고 and -냐고. The photography question remains unanswered."
+        },
+        "criteria": {
+          "de": [
+            "Unterscheide den Veranstaltungsbeginn um drei Uhr vom Treffen am Eingang um halb drei.",
+            "Verwende mindestens drei verschiedene koreanische Formen der indirekten Rede korrekt. Zur Auswahl stehen Mitteilung, Anweisung, Vorschlag und Frage.",
+            "Ordne die Äußerungen dem Personal, Sophie und Hyeonu richtig zu. Lass offen, ob Fotografieren erlaubt ist."
+          ],
+          "en": [
+            "Distinguish the three o’clock start from the meeting at the entrance at two thirty.",
+            "Use at least three different Korean forms of reported speech correctly. Choose from statements, instructions, suggestions, and questions.",
+            "Attribute each remark to the employee, Sophie, or Hyeonu as appropriate. Leave the question about taking photos unanswered."
+          ]
         }
       },
       {
@@ -140,7 +212,7 @@
         "prompt": {
           "ko": "소피의 첫 고민을 듣고 한 가지 방법을 제안하세요. 시간을 맞출 수 없다는 두 번째 말에 답하며 혼자서도 가능한 대안을 주세요.",
           "de": "Hör Sophies Sorge und schlage eine Möglichkeit vor. Reagiere dann auf das Terminproblem und biete eine Alternative an, die sie allein ausprobieren kann.",
-          "en": "Hear Sophie out and suggest one way to practise. Then respond to the scheduling problem with an alternative she can try on her own."
+          "en": "Listen to Sophie’s concern and suggest one way to practice. When she explains the scheduling problem, offer an alternative she can try on her own."
         },
         "sampleAnswerKo": "첫 답: 동생이 자면 큰 소리로 연습하긴 어렵겠다. 낮에 밖에서 나랑 한 번 연습해 보는 게 어때?\n두 번째 답: 그럼 낮에 산책할 때 혼자 짧게 녹음해 봐. 산책하고 나서 녹음을 다시 듣고 고칠 부분을 적어 봐.",
         "criteriaKo": [
@@ -152,6 +224,18 @@
           "ko": "두 번째 방법은 소피가 혼자 쓸 수 있어야 해요. 둘이 만나는 시간을 다시 제안하면 두 번째 고민은 그대로 남아요.",
           "de": "Der zweite Vorschlag muss ohne gemeinsame Verabredung funktionieren. Ein anderer Treffzeitpunkt löst die zweite Schwierigkeit nicht.",
           "en": "The second suggestion needs to work without meeting up. Another time for the two of you to meet leaves the scheduling problem unresolved."
+        },
+        "criteria": {
+          "de": [
+            "Geh darauf ein, dass Sophie zu Hause abends kaum laut üben kann.",
+            "Dein erster Vorschlag soll ihr konkret beim Üben für die Präsentation helfen.",
+            "Dein zweiter Vorschlag muss ohne gemeinsamen Termin auskommen und darf kein lautes Üben am späten Abend erfordern."
+          ],
+          "en": [
+            "Acknowledge that practicing out loud at home is difficult for Sophie in the evening.",
+            "Your first suggestion should give her a practical way to rehearse her presentation.",
+            "The second suggestion must work without coordinating schedules or practicing loudly late at night."
+          ]
         }
       },
       {
@@ -173,6 +257,18 @@
           "ko": "어느 쪽 무릎이 부었는지, 언제 아픈지 말해요. ‘내리다가’는 다친 시점을 활동과 연결해 줘요.",
           "de": "Sag, welches Knie geschwollen ist und bei welcher Bewegung es wehtut. Mit 내리다가 erklärst du, dass der Sturz beim Absteigen passiert ist.",
           "en": "Say which knee is swollen and which movement hurts. 내리다가 shows that the fall happened as you got off the bike."
+        },
+        "criteria": {
+          "de": [
+            "Erkläre, dass du gestern Nachmittag beim Absteigen vom Fahrrad gestürzt bist und dir das rechte Knie verletzt hast.",
+            "Vergleiche gestern und heute: Gestern konntest du gehen. Heute ist das Knie etwas geschwollen und tut beim Treppabgehen weh.",
+            "Beschreibe den Hergang und deine Beschwerden so, dass die behandelnde Person dir folgen kann."
+          ],
+          "en": [
+            "Explain that you fell while getting off your bike yesterday afternoon and hurt your right knee.",
+            "Compare yesterday and today. Yesterday you could walk. Today your knee is slightly swollen and hurts when you go down stairs.",
+            "Describe what happened and how you feel in a way your doctor can understand."
+          ]
         }
       }
     ],
@@ -199,6 +295,18 @@
           "ko": "‘바람에 안내판이 넘어졌다’는 확인했어요. ‘안내판 때문에 참가자가 길을 잘못 들었다’는 확인되지 않았어요. 행사 시작 시각을 결과에 포함하세요.",
           "de": "Der Wind als Ursache für das umgestürzte Schild ist belegt. Ob deshalb drei Personen zum falschen Gebäude gingen, ist offen. Nenne zum Schluss den tatsächlichen Veranstaltungsbeginn.",
           "en": "The wind caused the sign to fall. Whether the sign sent three people to the wrong building is unknown. Include the actual start time in the outcome."
+        },
+        "criteria": {
+          "de": [
+            "Nenne die belegte Ursache: Der starke Wind hat das Schild umgeworfen.",
+            "Gib die Ereignisse der Reihe nach wieder: Drei Teilnehmende gehen zum anderen Gebäude, das Schild wird gefunden und aufgestellt, die drei kommen an und die Veranstaltung beginnt pünktlich.",
+            "Mach deutlich, dass der Grund für ihren Weg zum anderen Gebäude ungeklärt blieb."
+          ],
+          "en": [
+            "State the confirmed cause: strong wind knocked the sign over.",
+            "Give the events in order: three participants went to another building, the fallen sign was found and put back up, the participants arrived, and the event started on time.",
+            "Make it clear that nobody established why the three participants went to the other building."
+          ]
         }
       },
       {
@@ -220,6 +328,18 @@
           "ko": "두 방에서 직접 들은 소리는 ‘-더군요’로 회상할 수 있어요. 작업자의 태도는 공개 의사를 물은 행동에 기대어 설명하면 설득력이 생겨요. 약 2분 동안 청중에게 말하듯 이어 보세요.",
           "de": "Erinnere mit -더군요 an die Klänge in beiden Räumen. Begründe deine Einschätzung etwa mit der erfragten Zustimmung. Sprich rund zwei Minuten zusammenhängend für dein Publikum.",
           "en": "Recall the sounds in the two rooms with a form like -더군요. Ground your view of the person in an action such as seeking consent. Build a connected talk of about two minutes."
+        },
+        "criteria": {
+          "de": [
+            "Stell die Person in etwa zwei Minuten vor. Beschreibe, was sie zu welchem Zweck geleistet hat, erkläre deine Bewunderung und runde den Vortrag ab.",
+            "Stütze dich auf zwei Szenen der Ausstellung. Unterscheide eigene Beobachtungen von Informationen aus der Ausstellung oder von der Person, die die Aufnahmen gemacht hat.",
+            "Begründe deine Einschätzung des Charakters oder der Werte mit einer Begebenheit. Lass offen, was der beobachtete Gast dachte."
+          ],
+          "en": [
+            "In about two minutes, introduce the person, describe a specific achievement and its purpose, explain why you admire it, and bring your talk to a close.",
+            "Use two scenes from the exhibit as evidence. Separate what you observed from what you learned from the exhibit notes or the person who made the recordings.",
+            "Connect your interpretation of the person’s character or values to a specific incident. Avoid presenting a visitor’s private thoughts as fact."
+          ]
         }
       },
       {
@@ -227,9 +347,9 @@
         "skill": "listening",
         "sourceKo": "크리스티안: 그 새 빵집은 아침 일곱 시에 문을 연대요. 소피 씨는 주말에 줄이 길다던데요.\n마리아: 오늘도 한 시간 기다린다면서요?\n크리스티안: 오늘 줄은 저도 못 봤어요. 소피 씨는 지난 토요일에 이십 분쯤 기다렸대요.",
         "prompt": {
-          "ko": "대본을 가리고 들으세요. 크리스티안이 전한 개점 시간과 소피가 직접 기다린 시간을 말하세요. 마리아가 확인하려는 내용 중 끝까지 확인되지 않은 것은 무엇인가요?",
-          "de": "Decke den Text ab und hör zu. Welche Öffnungszeit nennt Christian vom Hörensagen, und wie lange hat Sophie selbst gewartet? Welche Nachfrage von Maria bleibt ungeklärt?",
-          "en": "Cover the transcript and listen. What opening time does Christian report, and how long did Sophie actually wait? Which point Maria asks about remains unconfirmed?"
+          "ko": "대화를 듣고 소리 내어 답하세요. 크리스티안이 전한 개점 시간과 소피가 직접 기다린 시간은 무엇인가요? 마리아가 확인하려는 내용 중 끝까지 확인되지 않은 것은 무엇인가요?",
+          "de": "Hör das Gespräch an und antworte laut. Welche Öffnungszeit nennt Christian vom Hörensagen? Wie lange hat Sophie selbst gewartet, und was erfährt Maria auf ihre Nachfrage nicht?",
+          "en": "Listen to the conversation and answer aloud. What opening time did Christian hear about? How long did Sophie actually wait, and what question of Maria’s is still unanswered?"
         },
         "sampleAnswerKo": "크리스티안은 빵집이 아침 일곱 시에 문을 연다고 들었어요. 소피는 지난 토요일에 이십 분쯤 기다렸다고 했어요. 오늘 얼마나 기다리는지는 아직 몰라요.",
         "criteriaKo": [
@@ -241,6 +361,18 @@
           "ko": "‘연대요’와 ‘기다렸대요’는 전해 들은 말이에요. ‘한 시간 기다린다면서요?’는 사실을 확인하려는 질문이고 답은 나오지 않았어요.",
           "de": "연대요 und 기다렸대요 geben Gehörtes wieder. 한 시간 기다린다면서요? fragt nach einer Auskunft, die das Gespräch nicht bestätigt.",
           "en": "연대요 and 기다렸대요 report what someone said. 한 시간 기다린다면서요? asks for confirmation that the conversation never supplies."
+        },
+        "criteria": {
+          "de": [
+            "Mach deutlich, dass Christian von der Öffnung um sieben Uhr morgens nur gehört hat.",
+            "Sophie hat letzten Samstag etwa zwanzig Minuten gewartet.",
+            "Die Stunde Wartezeit heute wird nur in einer Rückfrage erwähnt. Ob sie stimmt, bleibt offen."
+          ],
+          "en": [
+            "Identify the 7 a.m. opening as something Christian heard from someone else.",
+            "Identify Sophie’s own wait as about twenty minutes last Saturday.",
+            "Treat the one-hour wait today as a question someone wanted to check. It wasn’t confirmed."
+          ]
         }
       }
     ],
@@ -253,9 +385,9 @@
         "skill": "listening",
         "sourceKo": "수업용 가상 지역 뉴스 낭독 대본\n오늘 새벽 많은 비가 내리면서 솔개천 물이 불어났습니다. 아침 여섯 시부터 강변 산책로 양쪽 입구가 모두 폐쇄됐습니다. 주민센터는 산책로에 들어가지 말고 솔개교 위 도로를 이용해 달라고 안내했습니다. 아침 여덟 시 현재 다리 위 도로는 정상 통행 중입니다. 직원들이 물이 빠지기를 기다리고 있으며 산책로를 다시 열 시각은 아직 발표되지 않았습니다.",
         "prompt": {
-          "ko": "대본을 가리고 뉴스를 들으세요. 원인, 폐쇄된 곳과 시각, 주민이 이용할 길, 아직 알 수 없는 점을 담아 방송 내용을 짧게 요약하세요.",
-          "de": "Decke den Text ab und hör die Nachrichten. Fasse Ursache, Ort und Beginn der Sperrung, den offenen Weg für die Bevölkerung und die noch fehlende Information kurz zusammen.",
-          "en": "Cover the transcript and listen to the news. Briefly summarize the cause, where and when the closure began, the route residents can use and what remains unknown."
+          "ko": "뉴스를 듣고 원인, 폐쇄된 곳과 시각, 주민이 이용할 길, 아직 알 수 없는 점을 담아 짧게 요약하세요.",
+          "de": "Hör dir die Nachricht an. Fasse kurz zusammen, warum welcher Weg seit wann gesperrt ist, welche Strecke offen bleibt und was noch nicht bekannt ist.",
+          "en": "Listen to the news report. Briefly summarize why the closure happened, where and when it started, which route residents can use, and what is still unknown."
         },
         "sampleAnswerKo": "새벽에 내린 비로 솔개천 물이 불어 아침 여섯 시부터 산책로 양쪽 입구가 폐쇄됐습니다. 주민센터는 솔개교 위 도로를 이용해 달라고 했습니다. 산책로를 다시 열 시간은 아직 발표되지 않았습니다.",
         "criteriaKo": [
@@ -267,6 +399,18 @@
           "ko": "여섯 시는 산책로를 닫은 시각이고 여덟 시는 도로 상태를 확인한 시각이에요. 둘 중 어느 것도 재개 시각은 아니에요.",
           "de": "Sechs Uhr bezeichnet den Beginn der Sperrung. Acht Uhr ist der Stand der Meldung zur offenen Straße. Eine Wiederöffnung des Uferwegs wurde noch nicht angekündigt.",
           "en": "Six is when the closure started. Eight is when the road was reported open. Neither time is a reopening time for the path."
+        },
+        "criteria": {
+          "de": [
+            "Erkläre, dass der Pegel nach dem Starkregen stieg und der Uferweg deshalb gesperrt wurde.",
+            "Beide Eingänge zum Weg sind seit sechs Uhr gesperrt. Die Straße über die Brücke bleibt offen.",
+            "Sag, dass noch keine Uhrzeit für die Wiederöffnung bekannt gegeben wurde."
+          ],
+          "en": [
+            "Explain that heavy rain raised the water level and led to the path closure.",
+            "Distinguish the two trail entrances closed since six o’clock from the road across the bridge, which is open.",
+            "Say that no reopening time has been announced."
+          ]
         }
       },
       {
@@ -286,8 +430,20 @@
         ],
         "feedback": {
           "ko": "동료가 듣고 그대로 준비할 수 있게 사람과 시간을 연결해요. 목요일 정오는 방 변경을 확인하는 때이고, 오후 세 시는 함께 점검할 때예요.",
-          "de": "Nenne zu jeder Aufgabe die zuständige Person und den Termin. Donnerstagmittag ist die Frist für einen Raumwechsel. Der gemeinsame Rundgang ist für 15 Uhr geplant.",
-          "en": "Match each task to a person and time. Noon on Thursday is the deadline for a room change. Three in the afternoon is the planned walkthrough."
+          "de": "Ordne Aufgaben und Termine den richtigen Personen zu. Falls sich die Raumaufteilung bis Donnerstagmittag ändert, müssen Karte und Termin für den Rundgang angepasst werden. Der Rundgang ist zunächst für 15 Uhr geplant.",
+          "en": "Match each task and deadline to the right person. If room assignments change by noon Thursday, the map and walkthrough time need to change. The walkthrough is currently set for 3 p.m."
+        },
+        "criteria": {
+          "de": [
+            "Erkläre den Zusammenhang: Beim letzten Mal fragten Gäste nach dem Weg. Diesmal soll es am Eingang einen Plan und an den Türen Hinweisschilder geben.",
+            "Sophie erstellt den Plan bis Mittwoch, Maria die Hinweise bis Donnerstagvormittag. Am Donnerstag um 15 Uhr prüfen alle drei den Weg gemeinsam.",
+            "Sag deinen Kolleginnen und Kollegen, dass ihr die Karte korrigiert und eine neue Zeit für den Rundgang vereinbart, falls sich die Raumaufteilung bis Donnerstagmittag ändert."
+          ],
+          "en": [
+            "Connect the questions about directions last time to the plan for this event: a map at the entrance and signs on the room doors.",
+            "Sophie prepares the map by Wednesday, Maria prepares the signs by Thursday morning, and all three check the route together at 3 p.m. on Thursday.",
+            "Tell your coworkers that if the room assignments change by noon Thursday, you’ll update the map and reschedule the walkthrough."
+          ]
         }
       },
       {
@@ -309,6 +465,18 @@
           "ko": "표시등이 꺼지는 현상을 그대로 적고 고장의 원인은 단정하지 않아요. 수리·교환 가능 여부와 발송 주소를 모두 물었는지 확인하세요.",
           "de": "Beschreibe das Erlöschen der Leuchte, ohne eine Ursache zu behaupten. Frag sowohl nach Reparatur oder Umtausch als auch nach der gegebenenfalls nötigen Einsendeadresse.",
           "en": "Describe the indicator going out without claiming to know the cause. Ask both about repair or exchange and about the mailing address if a return is needed."
+        },
+        "criteria": {
+          "de": [
+            "Verwende Betreff, Anrede und Grußformel. Bleib beim Beschreiben und Bitten im formellen Stil.",
+            "Erwähne den Kauf letzte Woche, das Problem seit gestern und dass der Kabeltausch nicht geholfen hat.",
+            "Frag höflich, ob eine Reparatur oder ein Umtausch möglich ist, und gegebenenfalls nach der Einsendeadresse."
+          ],
+          "en": [
+            "Include a subject line, greeting, and closing. Keep a formal tone in both the description and your request.",
+            "Mention that you bought the speaker last week, the problem started yesterday, and changing the cable didn’t fix it.",
+            "Ask politely whether a repair or exchange is possible and where to send the speaker if necessary."
+          ]
         }
       }
     ],

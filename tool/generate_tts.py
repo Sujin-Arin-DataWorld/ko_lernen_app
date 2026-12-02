@@ -848,7 +848,8 @@ def collect_course_study_pairs(course, first_syllable):
                 text = sentence["targetKo"]
                 pairs.add((auto_voice(text), text))
         for item in items:
-            for line in (*item.get("audio", []), *item.get("modelAudio", [])):
+            for line in (*item.get("audio", []), *item.get("modelAudio", []),
+                         *item.get("partnerAudio", [])):
                 pairs.add((line["voice"], line["textKo"]))
     return sorted(pairs)
 

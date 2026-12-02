@@ -10,9 +10,9 @@
       },
       "sampleAnswerKo": "삼 층에 있어요.",
       "feedback": {
-        "ko": "‘서점’ 앞의 3을 읽어 보세요. ‘삼 층’이나 ‘3층’도 맞아요.",
-        "de": "Vor 서점 steht die 3. 삼 층 und 3층 passen beide.",
-        "en": "Look for the 3 before 서점. Accept 삼 층 or 3층."
+        "ko": "‘서점’ 앞에는 3이 있어요. 말로는 ‘삼 층’, 글로는 ‘3층’처럼 짧게 답할 수도 있어요.",
+        "de": "Vor 서점 steht die 3. Mündlich reicht 삼 층, schriftlich auch 3층.",
+        "en": "The 3 before 서점 gives the floor. In conversation, 삼 층 is enough. In writing, 3층 also works."
       }
     },
     "production": {
@@ -57,7 +57,7 @@
       "feedback": {
         "ko": "자기 이야기로 바꿔도 돼요. 지금 하는 일과 주말 계획을 구별해 보세요.",
         "de": "Eigene Angaben passen. Mach deutlich, was du jetzt machst und was du vorhast.",
-        "en": "Use your own details. Make it clear what you do now and what you plan to do."
+        "en": "You can use your own details. Make it clear what you do now and what you plan to do this weekend."
       }
     }
   },
@@ -75,6 +75,9 @@
         "ko": "꽃과 케이크 중에서 고르고, 글에 나온 아린의 취향을 이유로 들어요.",
         "de": "Wähle zwischen Blumen und Kuchen und begründe deine Wahl mit Arins Vorlieben.",
         "en": "Choose flowers or cake and use Arin’s preferences to explain why."
+      },
+      "choicePrompt": {
+        "ko": "아린에게 꽃과 케이크 중 어느 선물이 더 잘 맞나요? 글에 나오는 이유는 무엇인가요?"
       }
     },
     "production": {
@@ -106,20 +109,25 @@
         "ko": "‘가 봤어요’는 경험이고 ‘가려고 해요’는 계획이에요.",
         "de": "가 봤어요 bezeichnet eine Erfahrung, 가려고 해요 einen Plan.",
         "en": "가 봤어요 describes experience. 가려고 해요 expresses a plan."
+      },
+      "choicePrompt": {
+        "ko": "부산과 경주 중 현우가 이미 가 본 곳은 어디인가요? 다음에 가려는 곳은 어디인가요?",
+        "de": "Welche Stadt hat Hyeonu schon besucht, 부산 oder 경주? Welche möchte er als Nächstes besuchen?",
+        "en": "Which city has Hyeonu already visited, 부산 or 경주? Which one does he plan to visit next?"
       }
     },
     "production": {
       "skill": "speaking",
       "prompt": {
         "ko": "여행에서 가 본 곳 한 곳과 다음에 가고 싶은 곳 한 곳을 현우에게 소개하세요. 가상의 여행이어도 돼요.",
-        "de": "Erzähl Hyeonu von einem Ort, an dem du warst, und einem Ziel für die nächste Reise. Du kannst Orte erfinden.",
-        "en": "Tell Hyeonu one place you’ve visited and one you’d like to visit next. An imaginary trip is fine."
+        "de": "Erzähl Hyeonu von einem Ort, den du besucht hast, und einem Ort, den du als Nächstes besuchen möchtest. Du kannst dir die Reisen auch ausdenken.",
+        "en": "Tell Hyeonu about a place you’ve visited and a place you’d like to visit next. You can make up the trips."
       },
       "sampleAnswerKo": "서울에 가 본 적이 있어요. 다음에는 제주도에 가려고 해요.",
       "feedback": {
         "ko": "어느 곳이 경험이고 어느 곳이 다음 여행지인지 들리도록 말해 보세요.",
         "de": "Mach hörbar, welcher Ort zu einer Erfahrung und welcher zu deinem Plan gehört.",
-        "en": "Make it clear which place belongs to your experience and which to your plan."
+        "en": "Make it clear which place you’ve already visited and where you’d like to go next."
       }
     }
   },
@@ -137,14 +145,19 @@
         "ko": "걷는 장소만 말하면 이유가 빠져요. 걷기 전과 후의 마음을 비교하세요.",
         "de": "Der Ort allein erklärt den Grund noch nicht. Vergleiche seine Stimmung vor und nach dem Spaziergang.",
         "en": "The location alone doesn’t explain why. Compare his mood before and after the walk."
+      },
+      "choicePrompt": {
+        "ko": "현우는 왜 수요일 저녁을 비워 두나요? 산책 전후에 마음이 어떻게 달라지나요?",
+        "de": "Warum hält Hyeonu sich den Mittwochabend frei? Wie fühlt er sich vor und nach dem Spaziergang?",
+        "en": "Why does Hyeonu keep Wednesday evening free? How does he feel before and after his walk?"
       }
     },
     "production": {
       "skill": "speaking",
       "prompt": {
         "ko": "친구에게 쉬는 날에 즐기는 활동을 소개하고 그 활동을 하고 나면 무엇이 달라지는지 말하세요.",
-        "de": "Erzähl von einer Freizeitbeschäftigung und davon, was sich danach für dich ändert.",
-        "en": "Tell a friend about something you do in your free time and what changes for you afterward."
+        "de": "Erzähl einem Freund oder einer Freundin, was du an einem freien Tag gern machst und was sich danach für dich ändert.",
+        "en": "Tell a friend about something you enjoy doing on a day off and what changes for you afterward."
       },
       "sampleAnswerKo": "저는 쉬는 날에 기타를 쳐요. 좋아하는 곡을 치고 나면 마음이 편해져요.",
       "feedback": {
@@ -167,15 +180,15 @@
       "feedback": {
         "ko": "양파의 상태와 불을 줄이는 목적을 모두 짚으세요.",
         "de": "Nenne den Zustand der Zwiebeln und den Grund für die geringere Hitze.",
-        "en": "Identify the state of the onions and the reason for lowering the heat."
+        "en": "Check how you can tell the onions are ready for the soy sauce and why you lower the heat afterward."
       }
     },
     "production": {
       "skill": "speaking",
       "prompt": {
         "ko": "친구가 간장부터 부으려고 해요. 자막을 보지 않고 순서와 주의할 점을 알려 주세요.",
-        "de": "Jemand möchte die Sojasoße zuerst hineingießen. Erkläre ohne Untertitel die Reihenfolge und worauf man achten muss.",
-        "en": "A friend is about to add the soy sauce first. Without looking at the captions, explain the order and what to watch out for."
+        "de": "Ein Freund oder eine Freundin will zuerst die Sojasoße in die Pfanne gießen. Erkläre ohne die Untertitel, in welcher Reihenfolge die Zutaten hineinkommen und worauf man achten muss.",
+        "en": "Your friend is about to pour in the soy sauce first. Without looking at the subtitles, explain the order of the steps and what to watch out for."
       },
       "sampleAnswerKo": "먼저 양파를 볶아. 부드러워지면 간장을 넣고, 타지 않도록 불을 줄여.",
       "feedback": {
@@ -199,6 +212,11 @@
         "ko": "성격을 설명할 때 근거가 된 장면도 짚으세요.",
         "de": "Beziehe dich beim Beschreiben der Eigenschaft auf eine konkrete Handlung.",
         "en": "Point to a specific action when describing the trait."
+      },
+      "choicePrompt": {
+        "ko": "소피가 말을 적게 했다는 것은 관찰이고, 배려심이 있다는 것은 해석이에요. 어떤 행동이 그 해석을 뒷받침하나요?",
+        "de": "Beobachtet wurde, dass Sophie wenig sprach. Dass sie rücksichtsvoll war, ist eine Deutung. Welches Verhalten spricht dafür?",
+        "en": "Sophie didn’t say much. That’s an observation. What did she do that supports the idea that she was considerate?"
       }
     },
     "production": {
@@ -206,13 +224,13 @@
       "prompt": {
         "ko": "다른 팀원에게 소피의 첫인상과 지금의 인상을 설명하세요. 두 인상이 달라진 이유를 행동 한 가지로 뒷받침하세요.",
         "de": "Beschreibe einem Teammitglied deinen ersten und deinen jetzigen Eindruck von Sophie. Begründe den Unterschied mit einer Handlung.",
-        "en": "Tell a teammate your first and current impressions of Sophie. Explain the difference with one action."
+        "en": "Tell a teammate about your first impression of Sophie and how you see her now. What did she do that changed your impression?"
       },
       "sampleAnswerKo": "처음에는 조용해 보였어요. 그런데 자기 메모를 건네는 걸 보고 다른 사람을 잘 살피는 사람이라는 생각이 들었어요.",
       "feedback": {
         "ko": "첫인상은 ‘보였다’처럼 표현하고 나중 판단에는 행동을 근거로 들어 보세요.",
         "de": "Kennzeichne den ersten Eindruck als Eindruck und stütze die spätere Einschätzung auf eine Handlung.",
-        "en": "Mark the first impression as an impression and ground the later judgment in an action."
+        "en": "Use a phrase like 보였다 to show that your first impression was just that. Support your later judgment with something Sophie did."
       }
     }
   },
@@ -230,6 +248,9 @@
         "ko": "중요하게 여기는 것과 조정할 수 있는 것을 나누어 설명하세요.",
         "de": "Trenne das persönliche Anliegen von der verhandelbaren Bedingung.",
         "en": "Separate the underlying value from the condition that can be adjusted."
+      },
+      "choicePrompt": {
+        "en": "What matters to Arin, and under what condition would Arin consider the job farther away?"
       }
     },
     "production": {
@@ -268,7 +289,7 @@
       "prompt": {
         "ko": "진로 모임에 글을 쓰세요. 자신의 선택 기준을 밝히고, 설문 결과와 개인 경험을 서로 다른 근거로 사용하세요. 경험은 가상이어도 돼요.",
         "de": "Schreib für die Berufsorientierungsgruppe. Nenne dein Kriterium und nutze Umfrage und persönliche Erfahrung als unterschiedliche Belege. Ein erfundenes Beispiel ist möglich.",
-        "en": "Write to the careers group. Give your criterion and use the survey and a personal experience as distinct evidence. The experience may be fictional."
+        "en": "Write a post for the career group explaining what matters to you when choosing a job. Use the survey and a personal experience as different kinds of evidence. You may invent the experience."
       },
       "sampleAnswerKo": "저는 처음 맡는 일이라면 피드백을 받을 기회를 우선하겠습니다. 실습 때 선배의 조언으로 같은 실수를 줄인 경험이 있기 때문입니다. 설명회 설문에서도 20명 중 12명이 배울 기회를 골랐지만, 참석자의 관심이 결과에 영향을 주었을 수 있습니다.",
       "feedback": {
@@ -323,6 +344,11 @@
         "ko": "유형에서 능력을 추정한 과정과 ‘즐긴다’에서 ‘잘한다’를 추정하는 과정을 각각 검토하세요.",
         "de": "Prüfe beide Schlüsse: vom Typ zur Fähigkeit und von der Freude an einer Aufgabe zur Leistung.",
         "en": "Examine both inferences: from type to ability and from enjoyment to performance."
+      },
+      "choicePrompt": {
+        "ko": "회의 발언은 어떤 점을 당연하게 여기고 있나요? 현우의 답변은 그중 무엇을 반박하며 무엇까지는 입증하지 못하나요?",
+        "de": "Welche unausgesprochene Annahme steckt in der Äußerung? Was entkräftet Hyeonus Antwort, und was belegt sie noch nicht?",
+        "en": "What assumption does the speaker make? What does Hyeonu’s answer challenge, and what does it still not establish?"
       }
     },
     "production": {
@@ -330,7 +356,7 @@
       "prompt": {
         "ko": "회의록에 남길 대안을 쓰세요. 역할 배정에 필요한 근거를 제시하고 개인 진술과 검증된 평가를 구별하세요.",
         "de": "Formuliere einen Vorschlag für das Protokoll. Nenne eine Grundlage für die Rollenvergabe und unterscheide Selbstauskunft von überprüftem Feedback.",
-        "en": "Propose an alternative for the minutes. Give a basis for assigning the role and distinguish self-report from verified feedback."
+        "en": "Suggest a different way to choose the presenter for the group to record in its minutes. Say what evidence should guide that choice, distinguishing self-reports from verified feedback."
       },
       "sampleAnswerKo": "성격 유형만으로 발표자를 배제하는 것은 근거가 약하다. 현우가 준비한 발표를 즐긴다는 의사는 기록하되 역량 평가와 섞지 말자. 희망자에게 같은 준비 시간을 주고 짧은 시연을 본 뒤 역할을 정하는 편이 타당하다.",
       "feedback": {
@@ -351,9 +377,14 @@
       },
       "sampleAnswerKo": "현우에게는 날짜를 바꿔 달라는 간접 요청이었다. 아린은 개인 사정을 알리는 말로 이해해서 일정을 유지했다.",
       "feedback": {
-        "ko": "바란 행동과 실제로 한 행동을 각각 짚으세요. 두 해석을 자기 말로 대비하면 돼요.",
-        "de": "Benenne die erhoffte Reaktion und das tatsächliche Verhalten. Du kannst beide Deutungen in eigenen Worten gegenüberstellen.",
-        "en": "Identify the expected response and what actually happened. Contrast the interpretations in your own words."
+        "ko": "현우가 바란 행동과 아린이 실제로 한 행동을 비교해 보세요. 현우는 날짜 변경을 부탁했고 아린은 사정을 알리는 말로 들었어요.",
+        "de": "Vergleiche, was Hyeonu erreichen wollte, mit dem, was Arin tat. Hyeonu bat indirekt um ein anderes Datum. Arin verstand den Satz als Auskunft über seine Situation.",
+        "en": "Compare the action Hyeonu hoped for with what Arin actually did. Hyeonu was indirectly asking for a change of date. Arin understood the remark as an explanation of his situation."
+      },
+      "choicePrompt": {
+        "ko": "같은 말을 두 사람이 각각 어떻게 받아들였나요? 두 해석을 뒷받침하는 단서가 모두 들어 있는 답을 고르세요.",
+        "de": "Wie verstanden die beiden dieselbe Äußerung? Welche Antwort erklärt beide Deutungen und stützt sie mit Hinweisen aus dem Text?",
+        "en": "How did the two people understand the same remark? Which answer explains both interpretations and gives evidence for each?"
       }
     },
     "production": {
@@ -385,6 +416,9 @@
         "ko": "제1항의 현행 방식, 제2항의 양측 의견과 미결 사항, 부기의 조사 공백을 각각 찾아보세요. 상인의 요구를 확정한 규정으로 읽지 않도록 해요.",
         "de": "Unterscheide die bestehende Regel in Abschnitt 1, die Positionen und die offene Frage in Abschnitt 2 sowie die Forschungslücke in der Anmerkung. Die Forderung der Händler ist noch kein Beschluss.",
         "en": "Distinguish current practice in section 1, the positions and open question in section 2, and the missing evidence in the note. The merchants’ request has yet to be adopted."
+      },
+      "choicePrompt": {
+        "en": "What is already happening, and which disclosure rule is still under consideration? What concerns does each side raise? Which effect hasn’t been measured, according to the note?"
       }
     },
     "production": {
@@ -416,6 +450,11 @@
         "ko": "응답에 실제로 나온 이유와 조사에서 빠질 수 있는 사람을 함께 짚으세요.",
         "de": "Nenne einen tatsächlich genannten Grund und eine Gruppe, deren Erfahrungen fehlen könnten.",
         "en": "Identify a reported reason and a group whose experience may be missing."
+      },
+      "choicePrompt": {
+        "ko": "제목의 원인 해석과 주민이 응답한 이유는 어떻게 다른가요? 조사 대상 때문에 생기는 한계를 함께 짚은 답은 무엇인가요?",
+        "de": "Wie unterscheidet sich die Erklärung der Überschrift von den Gründen, die Befragte nennen? Welche Antwort benennt auch eine Grenze der Stichprobe?",
+        "en": "How does the headline’s explanation differ from the reasons residents gave? Which answer also identifies a limitation of the sample?"
       }
     },
     "production": {
@@ -444,9 +483,9 @@
       },
       "sampleAnswerKo": "잔반이 평균 15g 줄었다. 메뉴도 바뀌어 감소분 전체를 접시 탓으로 돌릴 수 없다. 대기 시간이 실제로 늘었는지도 측정하지 않았다.",
       "feedback": {
-        "ko": "한 끼에 접시에 남은 음식이 평균 15g 줄었어요. 자기 말로 풀 때도 무엇을 쟀는지 밝혀 주세요. 메뉴도 바뀌었고, 줄이 길어졌다는 의견은 있었지만 대기 시간은 재지 않았어요.",
-        "de": "Pro Mahlzeit blieben im Schnitt 15 g weniger auf dem Teller. Benenne auch in eigenen Worten genau, was gemessen wurde. Der Speiseplan änderte sich ebenfalls. Es gab eine Rückmeldung zu längeren Schlangen. Messwerte zur Wartezeit fehlen.",
-        "en": "On average, 15 g less food was left on the plate per meal. Keep that measure clear when you put it in your own words. The menu also changed. The council received feedback about longer lines. The trial did not measure waiting times."
+        "ko": "잰 것은 한 끼에 접시에 남은 음식의 무게예요. 평균 15g 줄었지만 메뉴도 바뀌었어요. 줄이 길어졌다는 의견은 있었고 대기 시간은 재지 않았어요.",
+        "de": "Gemessen wurde, wie viel Essen pro Mahlzeit auf dem Teller blieb. Es waren durchschnittlich 15 g weniger, aber auch der Speiseplan hatte sich geändert. Es gab Beschwerden über längere Schlangen, die Wartezeit wurde nicht gemessen.",
+        "en": "The measurement was the weight of food left on the plate per meal. The average fell by 15 g, but the menu also changed. Some people reported longer lines. No one measured the wait time."
       }
     },
     "production": {

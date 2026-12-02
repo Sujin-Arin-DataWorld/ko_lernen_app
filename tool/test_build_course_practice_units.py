@@ -128,6 +128,40 @@ class CoursePracticeAuthoringTest(unittest.TestCase):
             for voice, text in pairs:
                 self.assertIn(generate_tts.cache_sha1(voice, text), allowed[voice], (voice, text))
 
+    def test_unit_games_use_taught_words_and_examples(self):
+        words = practice.read_json(practice.DATA / "course_practice_words.json")
+        evidence = practice.LESSONS.parent / "validation/game_words.tsv"
+        with evidence.open(encoding="utf-8", newline="") as stream:
+            rows = list(csv.DictReader(stream, delimiter="\t"))
+        self.assertEqual([(r["unit_id"], r["ko"]) for r in rows],
+                         [(uid, w["ko"]) for uid, cards in words.items() for w in cards])
+        for r in rows:
+            uid = r["unit_id"]
+            unit = self.units[uid]
+            for lang in ("de", "en"):
+                field = r[f"source_{lang}_ui"]
+                if field == "lesson." + lang:
+                    source = unit["lesson"][lang]
+                else:
+                    role, key, *index = field.removeprefix(uid + ".").split(".")
+                    task = next(t for t in unit["items"] if t["role"] == role)
+                    source = task[key][int(index[0])]["textKo"] if key == "audio" else task[key]
+                quote = r[f"quote_{lang}_ui"]
+                self.assertIn(quote, source, (uid, r["ko"], lang))
+                self.assertIn(r["attested_form"], quote, (uid, r["ko"]))
+        for uid in words:
+            unit = self.units[uid]
+            for example in unit["sentenceGame"]:
+                for lang in ("ko", "de", "en"):
+                    self.assertIn(example["targetKo"], unit["lesson"][lang], uid)
+
+    def test_gate_rubrics_are_available_in_both_ui_languages(self):
+        for task in self.items:
+            if task.get("criteriaKo"):
+                for lang in ("de", "en"):
+                    self.assertEqual(len(task["criteria"][lang]), len(task["criteriaKo"]), task["id"])
+                    self.assertTrue(all(task["criteria"][lang]))
+
 
 if __name__ == "__main__":
     unittest.main()
