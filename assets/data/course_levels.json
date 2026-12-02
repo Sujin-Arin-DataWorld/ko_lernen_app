@@ -253,11 +253,8 @@
             "KP01:grammar:03",
             "KP01:reading:01",
             "KP01:listening:01",
-            "KP01:writing:01",
-            "KP01:speaking:01",
             "KP01:listening:02",
             "KP01:writing:02",
-            "KP01:speaking:02",
             "KP01:production:01",
             "KP01:production:03"
           ],
@@ -347,6 +344,7 @@
           "taskIds": [
             "KP01:grammar:02",
             "KP01:grammar:04",
+            "KP01:writing:01",
             "KP01:production:02",
             "KP01:production:04"
           ],
@@ -1148,7 +1146,7 @@
             "G1:-으세요"
           ],
           "taskIds": [
-            "KP01:reading:02",
+            "KP01:speaking:01",
             "KP01:listening:03",
             "KP02:grammar:02",
             "KP02:production:02",
@@ -2083,6 +2081,7 @@
             "G1:-지 못하다"
           ],
           "taskIds": [
+            "KP01:speaking:02",
             "KP02:grammar:09",
             "KP02:speaking:01",
             "KP02:production:09",
@@ -3676,6 +3675,7 @@
             "G2:-지 말다"
           ],
           "taskIds": [
+            "KP01:reading:02",
             "KP05:grammar:08",
             "KP05:reading:01",
             "KP05:reading:03",

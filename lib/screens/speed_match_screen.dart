@@ -22,6 +22,7 @@ import '../widgets/sori/chip.dart';
 import '../widgets/sori/chrome_row.dart';
 import '../widgets/sori/empty_state.dart';
 import '../widgets/sori/game_reward.dart';
+import '../widgets/course_game_result.dart';
 import '../widgets/sori/level_filter_bar.dart';
 import '../widgets/sori/mascot.dart';
 import '../widgets/sori/sori_icon.dart';
@@ -40,6 +41,7 @@ class SpeedMatchScreen extends StatefulWidget {
   /// Optional notebook subset; library play loads the curated vocabulary set.
   final List<Vocab>? _items;
   final VocabDeckSource? source;
+  final bool courseWordPractice;
   List<Vocab>? get items => source?.vocabulary ?? _items;
 
   /// Optional deterministic seam. Production keeps [DataLoader.loadVocab].
@@ -49,6 +51,7 @@ class SpeedMatchScreen extends StatefulWidget {
     super.key,
     List<Vocab>? items,
     this.source,
+    this.courseWordPractice = false,
     this.vocabLoader,
   }) : assert(items == null || source == null),
        _items = items;
@@ -410,7 +413,7 @@ class _SpeedMatchScreenState extends State<SpeedMatchScreen>
     final generation = _roundGeneration;
     final judgment = ++_presentation;
     final firstMiss = !_missedKorean.contains(selectedKorean);
-    if (firstMiss) {
+    if (firstMiss && !widget.courseWordPractice) {
       final attempt = SrsReviewAttempt(id: selectedKorean, gotIt: correct);
       final progress = correct
           ? null
@@ -515,6 +518,10 @@ class _SpeedMatchScreenState extends State<SpeedMatchScreen>
     _running = false;
 
     HapticService.heavyImpact();
+    if (widget.courseWordPractice) {
+      setState(() => _outcome = const GameOutcome(xpGained: 0));
+      return;
+    }
     final outcome = await saveGameResult(
       gameId: 'speed_match',
       xp: _score * 3,
@@ -819,6 +826,9 @@ class _SpeedMatchScreenState extends State<SpeedMatchScreen>
   }
 
   Widget _buildDone(AppL10n t, int generation) {
+    if (widget.courseWordPractice) {
+      return CourseGameResult(score: t.speedMatchScore(_score));
+    }
     return SoriStudyFrame(
       onLeave: _retireStudy,
       automaticallyImplyLeading: false,

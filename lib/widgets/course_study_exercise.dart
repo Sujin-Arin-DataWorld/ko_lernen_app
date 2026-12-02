@@ -1,0 +1,444 @@
+import 'dart:async';
+
+import 'package:flutter/material.dart';
+import 'package:unorm_dart/unorm_dart.dart' as unorm;
+
+import '../l10n/generated/app_localizations.dart';
+import '../models/course_study_catalog.dart';
+import '../services/course_study_progress.dart';
+import '../services/tts_service.dart';
+import 'sori/tts_unavailable_banner.dart';
+
+typedef CourseStudySpeak = Future<bool> Function(
+  CourseStudyAudio line,
+  bool slow,
+);
+
+Future<bool> speakCourseStudyLine(CourseStudyAudio line, bool slow) =>
+    TtsService.speak(
+      line.textKo,
+      voice: line.voice,
+      rateMultiplier: slow ? 0.65 : 1,
+      completionTimeout: Duration(
+        seconds: (30 + line.textKo.runes.length * 2).clamp(30, 900),
+      ),
+    );
+
+class CourseStudyAudioButtons extends StatefulWidget {
+  const CourseStudyAudioButtons({
+    super.key,
+    required this.lines,
+    this.clipLabel,
+    this.onHeard,
+    this.speak = speakCourseStudyLine,
+  });
+
+  final List<CourseStudyAudio> lines;
+  final String? clipLabel;
+  final VoidCallback? onHeard;
+  final CourseStudySpeak speak;
+
+  @override
+  State<CourseStudyAudioButtons> createState() =>
+      _CourseStudyAudioButtonsState();
+}
+
+class _CourseStudyAudioButtonsState extends State<CourseStudyAudioButtons>
+    with WidgetsBindingObserver {
+  bool _playing = false;
+  bool _failed = false;
+  int _playback = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addObserver(this);
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final visible = ModalRoute.isCurrentOf(context) ?? true;
+    if (_playing && !visible) {
+      _stop();
+    }
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state != AppLifecycleState.resumed && _playing) {
+      _stop();
+    }
+  }
+
+  void _stop() {
+    _playback++;
+    setState(() => _playing = false);
+    unawaited(TtsService.stop());
+  }
+
+  Future<void> _play(bool slow) async {
+    final playback = ++_playback;
+    setState(() {
+      _playing = true;
+      _failed = false;
+    });
+    bool heard = true;
+    try {
+      for (var index = 0; index < widget.lines.length; index++) {
+        final line = widget.lines[index];
+        if (!await widget.speak(line, slow)) {
+          heard = false;
+          break;
+        }
+        if (!mounted || playback != _playback) {
+          return;
+        }
+        if (line.pauseMs > 0 && index < widget.lines.length - 1) {
+          await Future<void>.delayed(Duration(milliseconds: line.pauseMs));
+        }
+        if (!mounted || playback != _playback) {
+          return;
+        }
+      }
+    } catch (_) {
+      heard = false;
+    }
+    if (!mounted || playback != _playback) {
+      return;
+    }
+    setState(() {
+      _failed = !heard;
+      _playing = false;
+    });
+    if (heard) {
+      widget.onHeard?.call();
+    }
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    _playback++;
+    if (_playing) {
+      unawaited(TtsService.stop());
+    }
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final t = AppL10n.of(context);
+    final unavailable = TtsService.unavailable.value;
+    final label = _playing
+        ? t.courseStudyStopAudio
+        : _failed
+        ? t.courseStudyRetrySound
+        : t.btnHoeren;
+    final icon = _playing
+        ? Icons.stop_circle_outlined
+        : Icons.volume_up_outlined;
+    if (widget.clipLabel case final String clip) {
+      return IconButton(
+        tooltip: '$label · $clip',
+        icon: Icon(_failed ? Icons.refresh : icon),
+        onPressed: _playing ? _stop : () => _play(false),
+      );
+    }
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Wrap(
+          spacing: 8,
+          runSpacing: 4,
+          children: [
+            OutlinedButton.icon(
+              onPressed: _playing ? _stop : () => _play(false),
+              icon: Icon(icon),
+              label: Text(label),
+            ),
+            TextButton.icon(
+              onPressed: _playing ? null : () => _play(true),
+              icon: const Icon(Icons.slow_motion_video),
+              label: Text(t.diktatListenSlow),
+            ),
+          ],
+        ),
+        if (_failed)
+          Semantics(
+            liveRegion: true,
+            child: Text(
+              unavailable == null
+                  ? t.ttsUnavailableAudio
+                  : TtsUnavailableBanner.messageFor(t, unavailable),
+            ),
+          ),
+      ],
+    );
+  }
+}
+
+enum _AnswerPage { answer, compare, incorrect, review, correct }
+
+class CourseStudyExercise extends StatefulWidget {
+  const CourseStudyExercise({
+    super.key,
+    required this.item,
+    required this.onRecord,
+    required this.onNext,
+    this.reviewLesson,
+    this.resumeIncorrect = false,
+    this.allowNextAfterReview = false,
+    this.speak = speakCourseStudyLine,
+  });
+
+  final CourseStudyItem item;
+  final Future<bool> Function(CourseStudyOutcome) onRecord;
+  final VoidCallback onNext;
+  final String? reviewLesson;
+  final bool resumeIncorrect;
+  final bool allowNextAfterReview;
+  final CourseStudySpeak speak;
+
+  @override
+  State<CourseStudyExercise> createState() => _CourseStudyExerciseState();
+}
+
+class _CourseStudyExerciseState extends State<CourseStudyExercise> {
+  final _text = TextEditingController();
+  int? _choice;
+  bool _heard = false;
+  bool _saving = false;
+  late _AnswerPage _page = widget.resumeIncorrect
+      ? _AnswerPage.incorrect
+      : _AnswerPage.answer;
+
+  @override
+  void dispose() {
+    _text.dispose();
+    super.dispose();
+  }
+
+  void _retry() {
+    setState(() {
+      _choice = null;
+      _heard = false;
+      _text.clear();
+      _page = _AnswerPage.answer;
+    });
+  }
+
+  Future<void> _record(CourseStudyOutcome outcome) async {
+    if (_saving) {
+      return;
+    }
+    setState(() => _saving = true);
+    final saved = await widget.onRecord(outcome);
+    if (!mounted) {
+      return;
+    }
+    setState(() {
+      _saving = false;
+      if (saved) {
+        _page = outcome == CourseStudyOutcome.incorrect
+            ? _AnswerPage.incorrect
+            : _AnswerPage.correct;
+      }
+    });
+  }
+
+  void _submit() {
+    FocusScope.of(context).unfocus();
+    final item = widget.item;
+    if (item.kind == 'selfCheck') {
+      setState(() => _page = _AnswerPage.compare);
+      return;
+    }
+    final correct = item.kind == 'choice'
+        ? _choice == item.answerIndex
+        : item.accepted.any(
+            (value) => _normalize(value) == _normalize(_text.text),
+          );
+    unawaited(
+      _record(
+        correct ? CourseStudyOutcome.correct : CourseStudyOutcome.incorrect,
+      ),
+    );
+  }
+
+  String _normalize(String value) =>
+      unorm.nfc(value).trim().replaceAll(RegExp(r'\s+'), ' ');
+
+  @override
+  Widget build(BuildContext context) {
+    final t = AppL10n.of(context);
+    final item = widget.item;
+    final lang = Localizations.localeOf(context).languageCode;
+    final listening = item.audio.isNotEmpty;
+    final spoken =
+        item.kind == 'selfCheck' &&
+        (item.responseMode == 'spoken' ||
+            (item.responseMode == null &&
+                (item.skill == 'speaking' || item.id == 'L00.G.sign1')));
+    final byHand =
+        item.kind == 'selfCheck' && item.responseMode == 'handwritten';
+    final feedback = item.feedback.pick(lang);
+    final dialogue = item.audio.map((turn) => turn.speaker).toSet().length > 1;
+    final theme = Theme.of(context).textTheme;
+    final responding = _page == _AnswerPage.answer;
+    final showModel =
+        _page == _AnswerPage.compare ||
+        _page == _AnswerPage.review ||
+        _page == _AnswerPage.correct;
+    final canAnswer =
+        (!listening || _heard) &&
+        (item.kind == 'choice'
+            ? _choice != null
+            : spoken || byHand || _text.text.trim().isNotEmpty);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Text(item.prompt.pick(lang), style: theme.titleLarge),
+        if (!listening && item.sourceKo.isNotEmpty) ...[
+          const SizedBox(height: 12),
+          Text(t.courseStudySource, style: theme.labelLarge),
+          SelectableText(item.sourceKo, style: theme.titleMedium),
+        ],
+        const SizedBox(height: 16),
+        if (listening && responding) ...[
+          Text(t.courseStudyListenFirst),
+          CourseStudyAudioButtons(
+            lines: item.audio,
+            speak: widget.speak,
+            onHeard: () => setState(() => _heard = true),
+          ),
+          const SizedBox(height: 8),
+        ],
+        if (responding) ...[
+          if (item.kind == 'choice')
+            for (final (index, label) in item.choices.indexed)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 6),
+                child: Semantics(
+                  selected: _choice == index,
+                  child: OutlinedButton(
+                    style: OutlinedButton.styleFrom(
+                      alignment: Alignment.centerLeft,
+                      backgroundColor: _choice == index
+                          ? Theme.of(context).colorScheme.secondaryContainer
+                          : null,
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 14,
+                        vertical: 12,
+                      ),
+                    ),
+                    onPressed: _saving || listening && !_heard
+                        ? null
+                        : () => setState(() => _choice = index),
+                    child: Text(label),
+                  ),
+                ),
+              )
+          else if (!spoken && !byHand)
+            TextField(
+              controller: _text,
+              enabled: !_saving && (!listening || _heard),
+              minLines: 1,
+              maxLines: 6,
+              decoration: InputDecoration(
+                labelText: t.courseStudyAnswer,
+                border: const OutlineInputBorder(),
+              ),
+              onChanged: (_) => setState(() {}),
+            ),
+          const SizedBox(height: 12),
+          FilledButton(
+            onPressed: canAnswer && !_saving ? _submit : null,
+            child: Text(
+              spoken
+                  ? t.courseStudySpoken
+                  : item.kind == 'selfCheck'
+                  ? t.courseStudyCompare
+                  : t.btnSubmit,
+            ),
+          ),
+        ],
+        if (_page == _AnswerPage.incorrect) ...[
+          Semantics(
+            liveRegion: true,
+            child: Text(t.vocabPackRecallIncorrect, style: theme.titleMedium),
+          ),
+          const SizedBox(height: 12),
+          FilledButton(
+            onPressed: () => setState(() => _page = _AnswerPage.review),
+            child: Text(t.courseStudyReview),
+          ),
+        ],
+        if (showModel) ...[
+          if (_page == _AnswerPage.correct && item.kind != 'selfCheck')
+            Semantics(
+              liveRegion: true,
+              child: Text(t.questCorrect, style: theme.titleMedium),
+            ),
+          if (_page == _AnswerPage.compare) Text(t.courseStudySelfNote),
+          if (_text.text.trim().isNotEmpty && _page == _AnswerPage.compare) ...[
+            const SizedBox(height: 12),
+            Text(t.courseStudyAnswer, style: theme.labelLarge),
+            SelectableText(_text.text.trim()),
+          ],
+          if (_page == _AnswerPage.review && widget.reviewLesson != null) ...[
+            Text(t.courseStudyReviewTitle, style: theme.titleMedium),
+            SelectableText(widget.reviewLesson!),
+          ],
+          if (item.modelKo.isNotEmpty) ...[
+            const SizedBox(height: 12),
+            Text(t.courseStudyModel, style: theme.labelLarge),
+            SelectableText(item.modelKo, style: theme.titleMedium),
+          ],
+          if (listening) ...[
+            const SizedBox(height: 12),
+            Text(t.courseStudyTranscript, style: theme.labelLarge),
+            SelectableText(
+              item.audio
+                  .map(
+                    (line) => dialogue && line.speaker.isNotEmpty
+                        ? '${line.speaker} · ${line.textKo}'
+                        : line.textKo,
+                  )
+                  .join('\n'),
+            ),
+            CourseStudyAudioButtons(lines: item.audio, speak: widget.speak),
+          ] else if (item.modelAudio.isNotEmpty)
+            CourseStudyAudioButtons(
+              lines: item.modelAudio,
+              speak: widget.speak,
+            ),
+          if (feedback.isNotEmpty) ...[
+            const SizedBox(height: 12),
+            Text(feedback),
+          ],
+          if (item.criteriaKo.isNotEmpty)
+            for (final criterion in item.criteriaKo) Text('• $criterion'),
+          const SizedBox(height: 16),
+          if (_page == _AnswerPage.review) ...[
+            FilledButton(onPressed: _retry, child: Text(t.courseStudyReturn)),
+            if (widget.allowNextAfterReview)
+              TextButton(onPressed: widget.onNext, child: Text(t.btnNext)),
+          ] else if (_page == _AnswerPage.compare) ...[
+            FilledButton(
+              onPressed: _saving
+                  ? null
+                  : () => _record(CourseStudyOutcome.selfChecked),
+              child: Text(t.courseStudySelfChecked),
+            ),
+            TextButton(
+              onPressed: _saving ? null : _retry,
+              child: Text(t.btnRetry),
+            ),
+          ] else
+            FilledButton(onPressed: widget.onNext, child: Text(t.btnNext)),
+        ],
+      ],
+    );
+  }
+}

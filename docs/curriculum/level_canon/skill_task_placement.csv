@@ -1,13 +1,13 @@
 task_id,content_hash,unit_id,task_title_ko,disposition
 KP01:reading:01,a00c81806c080a480deba5e8eb23810676b5aaad7082bf6f6f696104f0895e8c,L01.U01,교실 표지 읽기,review_mission
 KP01:listening:01,d597498062d346a8e85f3a0348e8c2cef4bece6ff2bc6375f9ce8104758057db,L01.U01,소개 듣기,review_mission
-KP01:writing:01,04dc99063c515a64012a94e14ea8eb7368b5102f972d3852ac5811bb3421b423,L01.U01,등록 서식 쓰기,review_mission
-KP01:speaking:01,65603d14721371dda9c8ee6129feb8e18654d1ea259fd1f5e438617da7503da9,L01.U01,소개하고 다시 묻기,review_mission
-KP01:reading:02,07f46c33a51cf74b8156f3ab67ce5e235f97239257c8942000c3878a164cbb4d,L01.U10,교실과 도서관 표지,review_mission
+KP01:writing:01,04dc99063c515a64012a94e14ea8eb7368b5102f972d3852ac5811bb3421b423,L01.U02,등록 서식 쓰기,review_mission
+KP01:speaking:01,65603d14721371dda9c8ee6129feb8e18654d1ea259fd1f5e438617da7503da9,L01.U10,소개하고 다시 묻기,review_mission
+KP01:reading:02,07f46c33a51cf74b8156f3ab67ce5e235f97239257c8942000c3878a164cbb4d,L04.U04,교실과 도서관 표지,review_mission
 KP01:listening:02,b1e5d3e3dae90084e61f72b6f1e16daeb2c341ceb1800b109edf024ba85c7e2d,L01.U01,달·딸·탈과 이름의 끝소리,adapt_scene
 KP01:writing:02,c6a9a37aa6a8545d9f8e859937514b6abc1dc820f5fc3a86c05164db804ce2f0,L01.U01,필수·선택·모르는 정보,adapt_scene
 KP01:listening:03,00473837f556b6ea7ed7e432b2bb932d275d5606ac6c038849b65ac862a33574,L01.U10,첫 만남에서 다시 묻고 확인하기,review_mission
-KP01:speaking:02,9dcd454e30a38b5c92d6e8330044b6ae5d4307fc477ef0f6192c91acfda61fa1,L01.U01,이름 소리와 소개 대화,review_mission
+KP01:speaking:02,9dcd454e30a38b5c92d6e8330044b6ae5d4307fc477ef0f6192c91acfda61fa1,L02.U07,이름 소리와 소개 대화,review_mission
 KP02:listening:01,dc01421708e1c7e4d96d97003cfdf6030647e54296a1c18d76c08406afbc3427,L01.U09,출발과 도착 안내 듣기,review_mission
 KP02:reading:01,8a4fb730f5c98097f0ffe1d304bc5b6be87e0edd5730bfe32f467c85b089c7bb,L01.U09,시간표로 방문 시간 정하기,review_mission
 KP02:writing:01,ecfc1dd32a06dbed077838c91ed8db9d3a73e4e36ae3f6375a319b704462ed9e,L01.U09,위치와 도착 시각 문자,review_mission

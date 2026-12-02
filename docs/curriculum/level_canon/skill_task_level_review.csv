@@ -1,13 +1,13 @@
 ﻿task_id,unit_id,disposition,lexical,grammar,later_half
 KP01:reading:01,L01.U01,review_mission,,practice.name.option | 나 (A2) | 유나,
 KP01:listening:01,L01.U01,review_mission,practice.source | 지수 (G5) | 안녕하세요. 저는 미나예요. 저는 학생이에요. 지수는 제 동생이에요.,practice.name.option | 나 (A2) | 미나,
-KP01:writing:01,L01.U01,review_mission,practice.source | 가상 (G6) | 가상 인물 카드,practice.source | 나 (A2) | 이름: 미나,
-KP01:speaking:01,L01.U01,review_mission,practice.source | 상대 (G4) | 상대의 이름을 못 들었어요.,practice.source | 나 (A2) | 연습용 이름: 미나,practice.source | 들었어요 (G1:-었- → L02.U01) | 상대의 이름을 못 들었어요.
-KP01:reading:02,L01.U10,review_mission,practice.source | 가능 (G3) | 가능: 물 마시기,practice.permission.prompt | 는 것 (A2) | 할 수 있는 것은?,
+KP01:writing:01,L01.U02,review_mission,practice.source | 가상 (G6) | 가상 인물 카드,practice.source | 나 (A2) | 이름: 미나,
+KP01:speaking:01,L01.U10,review_mission,practice.source | 상대 (G4) | 상대의 이름을 못 들었어요.,practice.source | 나 (A2) | 연습용 이름: 미나,practice.source | 들었어요 (G1:-었- → L02.U01) | 상대의 이름을 못 들었어요.
+KP01:reading:02,L04.U04,review_mission,practice.source | 가능 (G3) | 가능: 물 마시기,,
 KP01:listening:02,L01.U01,adapt_scene,practice.sounds.prompt | 낱말 (G5) | 처음 세 낱말을 들은 순서대로 고르세요.,,
 KP01:writing:02,L01.U01,adapt_scene,practice.source | 등록 (G3) | 학교 등록 서식,,
 KP01:listening:03,L01.U10,review_mission,practice.source | 도움 (G2) | 친구: 감사합니다. 도움이 됐어요.,"practice.source | 나 (A2) | 친구: 네, 미나 씨. 저는 현우예요. 저 사람은 누구예요?",practice.source | 됐어요 (G1:-었- → L02.U01) | 친구: 감사합니다. 도움이 됐어요.
-KP01:speaking:02,L01.U01,review_mission,practice.source | 가상 (G6) | 가상 인물: 지민 / 학생. 가족: 동생은 의사. 처음 만난 반 친구에게 해요체로 자기와 가족을 소개해요.,practice.source | 에 대한 (B1) | 이름을 다시 묻는 말부터 확인·감사·사과에 대한 응답까지 말해 보세요. 교실 안내가 도움이 됐다고도 전하세요.,practice.source | 들었어요 (G1:-었- → L02.U01) | 친구의 이름을 못 들었어요.
+KP01:speaking:02,L02.U07,review_mission,practice.source | 가상 (G6) | 가상 인물: 지민 / 학생. 가족: 동생은 의사. 처음 만난 반 친구에게 해요체로 자기와 가족을 소개해요.,practice.source | 에 대한 (B1) | 이름을 다시 묻는 말부터 확인·감사·사과에 대한 응답까지 말해 보세요. 교실 안내가 도움이 됐다고도 전하세요.,
 KP02:listening:01,L01.U09,review_mission,practice.start.prompt | 시각 (G3) | 출발 시각은 언제예요?,practice.start.feedback | 나 (A2) | 출발 시각은 아홉 시입니다. 끝나는 시각과 구별해요.,
 KP02:reading:01,L01.U09,review_mission,practice.visit.prompt | 시각 (G3) | 수업과 겹치지 않고 도서관이 열린 시각은?,practice.visit.feedback | 어 있 (A2) | 14:00에는 도서관이 열려 있고 수업이 없어요.,practice.source | G1:-어서 → L02.U07 | 학교와 도서관 사이: 걸어서 5분
 KP02:writing:01,L01.U09,review_mission,practice.source | 가상 (G6) | 가상 상황,,

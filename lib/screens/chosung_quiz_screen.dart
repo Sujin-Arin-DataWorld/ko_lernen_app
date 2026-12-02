@@ -2,9 +2,13 @@ import '../services/haptic_service.dart';
 import '../widgets/sori/game_result_recovery.dart';
 import '../widgets/sori/study_evidence_recovery.dart';
 import '../widgets/sori/game_reward.dart';
+import '../widgets/course_game_result.dart';
 import '../models/sori_stage_progression.dart';
+
 import 'dart:math';
+
 import 'package:flutter/material.dart';
+
 import '../models/vocab.dart';
 import '../models/feedback_completion.dart';
 import '../models/learner_level.dart';
@@ -92,6 +96,7 @@ class ChosungQuizScreen extends StatefulWidget {
     super.key,
     List<Vocab>? deck,
     this.source,
+    this.courseWordPractice = false,
     this.vocabLoader,
   }) : assert(deck == null || source == null),
        _deck = deck;
@@ -99,6 +104,7 @@ class ChosungQuizScreen extends StatefulWidget {
   /// Optional notebook / pack subset. Production library play leaves this null.
   final List<Vocab>? _deck;
   final VocabDeckSource? source;
+  final bool courseWordPractice;
   List<Vocab>? get deck => source?.chosung ?? _deck;
 
   /// Optional deterministic seam. Production keeps [DataLoader.loadVocab].
@@ -201,7 +207,9 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
-    _level = learnerLevelDisplayForStoredCode(Storage.userLevelCode);
+    _level = widget.courseWordPractice && widget.deck?.isNotEmpty == true
+        ? widget.deck!.first.level.toUpperCase()
+        : learnerLevelDisplayForStoredCode(Storage.userLevelCode);
     _load();
     scheduleCoach();
     Analytics.gameStarted(gameType: 'chosung', level: _level);
@@ -439,7 +447,7 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
     final durationMs = _captureDurationMs();
     final judgment = ++_presentation;
     final attempt = SrsReviewAttempt(id: card.korean, gotIt: ok);
-    if (!await saveStudyEvidence(attempt.save)) {
+    if (!widget.courseWordPractice && !await saveStudyEvidence(attempt.save)) {
       return;
     }
     if (!mounted ||
@@ -464,7 +472,9 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
     // Persistenz + Haptik
     if (ok) {
       SoundService.correct();
-      Storage.incChosungCorrect();
+      if (!widget.courseWordPractice) {
+        Storage.incChosungCorrect();
+      }
       _combo++;
       if (_combo >= 3) {
         SoundService.combo();
@@ -476,7 +486,9 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
       }
     } else {
       SoundService.wrong();
-      Storage.incChosungWrong();
+      if (!widget.courseWordPractice) {
+        Storage.incChosungWrong();
+      }
       _combo = 0;
     }
     // 정답은 짧게(700ms) — 이미 맞은 걸 아는데 1.4s 대기는 체감상 "느리다".
@@ -499,7 +511,7 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
     final durationMs = _captureDurationMs();
     final judgment = ++_presentation;
     final attempt = SrsReviewAttempt(id: card.korean, gotIt: false);
-    if (!await saveStudyEvidence(attempt.save)) {
+    if (!widget.courseWordPractice && !await saveStudyEvidence(attempt.save)) {
       return;
     }
     if (!mounted ||
@@ -515,7 +527,9 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
     HapticService.selectionClick();
     // 2.9 잔여 — 스킵도 정답 공개이므로 동일하게 1회 자동으로 읽는다.
     SoriSpeech.speak(card.korean);
-    Storage.incChosungWrong();
+    if (!widget.courseWordPractice) {
+      Storage.incChosungWrong();
+    }
     _combo = 0;
     Future.delayed(const Duration(milliseconds: 1000), () => _next(judgment));
   }
@@ -543,6 +557,9 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
       _ctrl.clear();
       _questionStart = null;
       // 라운드 종료 — XP 보상 + 개인 최고기록(정확도%).
+      if (widget.courseWordPractice) {
+        return;
+      }
       final accuracy = _roundCorrect / _roundSize;
       final xp = _roundCorrect * 4;
       final outcome = await saveGameResult(
@@ -696,6 +713,9 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
 
   @override
   Widget build(BuildContext context) {
+    if (widget.courseWordPractice && _roundComplete) {
+      return CourseGameResult(score: AppL10n.of(context).quizScore(_roundCorrect, _roundSize));
+    }
     final presentation = _presentation;
     final title = AppL10n.of(context).gameChosungTitle;
     final recovery =
@@ -786,7 +806,9 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
                   // ── 레벨 선택 ──────────────────────────────────────────
                   SoriChromeRow(
                     key: _levelRowKey,
-                    onFilterTap: () => _showLevelFilter(t, presentation),
+                    onFilterTap: widget.courseWordPractice
+                        ? null
+                        : () => _showLevelFilter(t, presentation),
                     filterKey: const Key('chosung-level-selector'),
                     filterSemanticLabel: t.filterLevel,
                     meta: Semantics(
@@ -1138,11 +1160,8 @@ class _Stat extends StatelessWidget {
       ),
       child: Text(
         label,
-        style: SoriTextTheme.of(context).caption.copyWith(
-          color: color,
-          fontWeight: FontWeight.w700,
-          fontSize: 13,
-        ),
+        style: SoriTextTheme.of(context).caption
+            .copyWith(color: color, fontWeight: FontWeight.w700, fontSize: 13),
       ),
     );
   }
@@ -1282,9 +1301,8 @@ class _QuizCard extends StatelessWidget {
                         const SizedBox(height: 4),
                         Text(
                           translation,
-                          style: SoriTextTheme.of(
-                            context,
-                          ).caption.copyWith(fontSize: 14, color: s.textMuted),
+                          style: SoriTextTheme.of(context).caption
+                              .copyWith(fontSize: 14, color: s.textMuted),
                         ),
                       ],
                     ),

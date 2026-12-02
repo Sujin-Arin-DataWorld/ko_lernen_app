@@ -1134,6 +1134,22 @@ class ReviewedVocabOwnerLedgerTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "duplicate reviewed vocab owner"):
             acl._load_reviewed_vocab_owner_ids(self.root, self.vocab_rows)
 
+    def test_contextual_decision_requires_its_reviewed_word_and_example(self):
+        decision = {
+            "id": "vocab_b1_test",
+            "currentLevel": "b1",
+            "packId": "b1_test",
+            "decision": "keep_current",
+            "korean": "확인하다",
+            "reviewedExampleKo": "내용을 확인해요.",
+        }
+        self._write([decision])
+        row = dict(self.vocab_rows[0], korean="확인하다", example_korean="내용을 확인해요.")
+        self.assertIn("vocab_b1_test", acl._load_reviewed_vocab_owner_ids(self.root, [row]))
+        for field in ("korean", "example_korean"):
+            with self.subTest(field=field), self.assertRaisesRegex(ValueError, "exercise changed"):
+                acl._load_reviewed_vocab_owner_ids(self.root, [dict(row, **{field: "수정"})])
+
     def test_stale_live_level_fails_closed(self):
         self._write([
             {
@@ -1275,8 +1291,10 @@ class LiveRatchetTest(unittest.TestCase):
     # 2026-11-26: 153 ledger decisions - 7 now accepted_relevel - 4 맥락 B2
     # owners (vocab_b2_0011/0279/0287/0555) that the lexicon now grades at
     # level, so they are no longer over2 and drop out of reviewed_owner.
-    REVIEWED_OWNER_EXPECTED = 142
-    REVIEWED_OWNER_DECISIONS_EXPECTED = 153
+    # Three W1 revisions have independently checked, example-specific B2
+    # placements. The raw estimate for 더치페이 remains unknown.
+    REVIEWED_OWNER_EXPECTED = 145
+    REVIEWED_OWNER_DECISIONS_EXPECTED = 156
     # 2026-10-05 Stage C-1: coverage is now measured for all six NIKL
     # grades. These are lower-only missing caps and upper-only at-level
     # floors. A content change must not make a grade less represented merely
@@ -1389,6 +1407,15 @@ class LiveRatchetTest(unittest.TestCase):
             len(ledger["decisions"]),
             self.REVIEWED_OWNER_DECISIONS_EXPECTED,
         )
+        with (REPO / "tool" / "content_level_suspects.csv").open(
+            encoding="utf-8-sig", newline=""
+        ) as stream:
+            rows = {r["id"]: r for r in csv.DictReader(stream) if r["kind"] == "vocab"}
+        for ident, raw_grade in {
+            "vocab_b2_0480": "", "vocab_b2_0551": "c2", "vocab_b2_0603": "c2"
+        }.items():
+            self.assertEqual(rows[ident]["estimate"], raw_grade)
+            self.assertIn("reviewed_owner", rows[ident]["blocked_by"])
 
     def test_pack_top10_entries_have_expected_shape(self):
         # R4b item 2a: n_high renamed to n_hm (high+medium), n_low added.

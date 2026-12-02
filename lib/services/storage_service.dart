@@ -21,6 +21,7 @@ import 'diagnostics_service.dart';
 import 'account/cloud_write_session.dart';
 import 'catalog_history_lease.dart';
 import 'catalog_recommendations.dart';
+import 'course_study_progress.dart';
 import '../models/learner_level.dart';
 import '../models/personal_room.dart';
 import 'local_data_lifetime.dart';
@@ -8788,6 +8789,8 @@ class Storage {
             pendingPractice,
           if (_dataMigrationMutation case final migration?) migration,
           PrivacyChoiceStorage.drain(),
+          if (CourseStudyProgressStore.nativeWrite case final studyWrite?)
+            studyWrite,
           if (_packProgressMutationCount > 0) _packProgressMutation,
           if (PackCompletionStorage.hasNativeWrites)
             PackCompletionStorage.drainNative(),

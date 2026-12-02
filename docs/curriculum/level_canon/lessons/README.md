@@ -40,4 +40,7 @@ python docs/curriculum/level_canon/build_unit_vocab_allocation.py
 python docs/curriculum/level_canon/build_intro_catalog.py
 python tool/build_course_levels.py
 python tool/build_course_workbooks.py
+python tool/build_course_practice_units.py
 ```
+
+앱 수업의 단원별 문법 안내와 예문 선택은 `practice_instruction.psv`에서, 이해 문제의 오답은 `recall_distractors.psv`에서 편집한다. 각 오답은 원고 응답의 지정된 단서를 바꾼다. 원고가 바뀌어 단서가 맞지 않으면 생성기가 해당 단원을 알려 준다. 표현 과제에는 원고의 열린 응답과 피드백을 사용한다. [코스 음성 제작 계획](../COURSE_AUDIO.md)

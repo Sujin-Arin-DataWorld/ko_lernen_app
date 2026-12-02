@@ -367,6 +367,12 @@ def _load_reviewed_vocab_owner_ids(
             )
         if row.get("packId") != live_row.get("pack_id"):
             raise ValueError(f"reviewed vocab owner {ident!r} packId is stale")
+        # A contextual exercise may change even while its ID and pack survive.
+        if "reviewedExampleKo" in row and (
+            row.get("korean") != live_row.get("korean")
+            or row["reviewedExampleKo"] != live_row.get("example_korean")
+        ):
+            raise ValueError(f"reviewed vocab owner {ident!r} exercise changed")
         seen.add(ident)
         reviewed.add(ident)
     return frozenset(reviewed)
@@ -846,6 +852,11 @@ def grade_vocab(corpus: Corpus) -> List[Item]:
             elif ident in corpus.reviewed_vocab_owner_ids:
                 bucket = "reviewed_owner"
                 reason = f"reviewed_owner raw_estimate={estimate or ''}"
+        elif bucket == "unknown" and ident in corpus.reviewed_vocab_owner_ids:
+            # The activity has an editorial placement. Its dictionary grade
+            # stays unknown in the raw matrix, token totals and suspect CSV.
+            bucket = "reviewed_owner"
+            reason = "reviewed_owner raw_estimate=unknown"
 
         # R4 item 7: number/proper-noun tokens are never a lexicon gap --
         # exclude them from unknown_count the same way sentence_profile()

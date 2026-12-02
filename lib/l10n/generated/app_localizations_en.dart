@@ -13237,4 +13237,135 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get hangulStartReplayLesson => 'Repeat lesson';
+
+  @override
+  String get courseStudyTitle => 'Korean course';
+
+  @override
+  String get courseStudyBrowse => 'Explore all levels';
+
+  @override
+  String get courseStudyFreeNote =>
+      'Try any unit here. Your place in the course stays saved.';
+
+  @override
+  String get courseStudyGames => 'Practise what you’ve learned';
+
+  @override
+  String get courseStudyGamesEmpty =>
+      'Read the lesson in your current unit first. Then you can practise it here.';
+
+  @override
+  String get courseStudyLegacy => 'Original learning path';
+
+  @override
+  String get courseStudyStory => 'How Hangeul began';
+
+  @override
+  String get courseStudyAssemble => 'Your first syllable';
+
+  @override
+  String get courseStudyRecall => 'From memory';
+
+  @override
+  String get courseStudyTransfer => 'Try it in a new situation';
+
+  @override
+  String get courseStudyGate => 'Level checkpoint';
+
+  @override
+  String get courseStudyGateDone => 'Level checkpoint complete';
+
+  @override
+  String get courseStudyCompare => 'Compare with the example';
+
+  @override
+  String get courseStudySpoken => 'I’ve answered aloud';
+
+  @override
+  String get courseStudySelfChecked => 'I’ve compared my answer';
+
+  @override
+  String get courseStudySelfNote =>
+      'Compare your response with the example and the criteria. You judge how closely your answer fits.';
+
+  @override
+  String get courseStudyModel => 'Model answer';
+
+  @override
+  String get courseStudyAnswer => 'Your answer';
+
+  @override
+  String get courseStudyReview => 'Review the explanation';
+
+  @override
+  String get courseStudyReturn => 'Back to the exercise';
+
+  @override
+  String get courseStudyReviewTitle => 'Take another look';
+
+  @override
+  String get courseStudyStartExercise => 'Start the exercises';
+
+  @override
+  String get courseStudyStartNext => 'Continue the course';
+
+  @override
+  String get courseStudyFinished => 'You’ve worked through every level.';
+
+  @override
+  String get courseStudyTranscript => 'Transcript';
+
+  @override
+  String get courseStudyListenFirst =>
+      'Listen to the recording before answering.';
+
+  @override
+  String get courseStudyLegacyPractice =>
+      'Practised on your previous learning path';
+
+  @override
+  String get courseStudyAssembleHint => 'Tap the two letters in order.';
+
+  @override
+  String get courseStudyCheckpointRetry => 'Retry the remaining exercises';
+
+  @override
+  String courseStudyCount(int current, int total) {
+    return 'Exercise $current of $total';
+  }
+
+  @override
+  String get courseStudySource => 'Korean text';
+
+  @override
+  String get courseStudyExamples => 'Examples';
+
+  @override
+  String get courseStudySavedReview => 'Unit complete';
+
+  @override
+  String get courseStudyRetrySound => 'Retry the recording';
+
+  @override
+  String get courseStudyCompletedPractice => 'Practice complete';
+
+  @override
+  String get courseStudyCheckpointsScope =>
+      'Compare your own open responses with a model. These responses are self-assessed.';
+
+  @override
+  String get courseStudyStopAudio => 'Stop playback';
+
+  @override
+  String get courseStudyBuildSentence => 'Build sentences from this lesson';
+
+  @override
+  String get courseReadFirst => 'Read the word aloud on your own first.';
+
+  @override
+  String get courseReadModelFirst => 'Listen first, then say the word aloud.';
+
+  @override
+  String get courseCheckReading => 'Check the pronunciation';
 }
