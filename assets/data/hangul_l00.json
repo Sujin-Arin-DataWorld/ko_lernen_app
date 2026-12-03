@@ -45,10 +45,22 @@
           "ㅏ"
         ],
         "prompt": {
-          "ko": "ㅁ 오른쪽에 ㅏ를 놓아요. 마. 소리를 듣고 한 번 말해 보세요.",
-          "de": "Setz ㅏ rechts neben ㅁ. Zusammen ergibt das 마. Hör zu und sprich die Silbe nach.",
-          "en": "Put ㅏ to the right of ㅁ. Together they make 마. Listen and try saying it."
-        }
+          "ko": "먼저 ㅁ을 눌러요",
+          "de": "Tippe zuerst auf ㅁ",
+          "en": "Tap ㅁ first"
+        },
+        "afterPlacement": [
+          {
+            "ko": "ㅁ 오른쪽에 ㅏ를 놓아요",
+            "de": "Setz ㅏ rechts neben ㅁ",
+            "en": "Put ㅏ to the right of ㅁ"
+          },
+          {
+            "ko": "두 글자를 모으면 마가 돼요. 소리를 듣고 따라 말해 보세요.",
+            "de": "Zusammen ergibt das 마. Hör zu und sprich die Silbe nach.",
+            "en": "Together they make 마. Listen and say the syllable."
+          }
+        ]
       }
     ]
   },

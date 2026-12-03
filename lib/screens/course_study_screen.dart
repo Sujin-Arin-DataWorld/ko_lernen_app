@@ -449,7 +449,8 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
             speak: widget.speak,
           ),
           CourseAllocatedVocabulary(unit: unit),
-          if (unit.objectivePractice.isNotEmpty) CourseObjectivePractice(unit: unit, speak: widget.speak),
+          if (unit.objectivePractice.isNotEmpty)
+            CourseObjectivePractice(unit: unit, speak: widget.speak),
           const SizedBox(height: Spacing.content),
           SoriButton.filled(
             onTap: _saving ? null : _startUnit,
@@ -731,7 +732,9 @@ class _StoryAssemblyState extends State<_StoryAssembly> {
         Text(t.courseStudyAssemble, style: style.h1),
         const SizedBox(height: Spacing.md),
         Text(
-          story.assembly.pick(Localizations.localeOf(context).languageCode),
+          story
+              .assemblyPrompt(_placed)
+              .pick(Localizations.localeOf(context).languageCode),
           style: style.body,
         ),
         const SizedBox(height: Spacing.content),

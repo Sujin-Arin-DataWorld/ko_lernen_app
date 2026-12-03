@@ -106,7 +106,7 @@ final _engines =
       ),
       (
         name: 'particle',
-        hasSpeed: true,
+        hasSpeed: false,
         revealHintEn: 'Use 는 after a vowel.',
         build: (complete, next, allowDontKnow) => ParticlePopQuest(
           data: const {
@@ -951,8 +951,14 @@ void main() {
           viewport: _viewports[2],
         );
         final replay = find.bySemanticsLabel(t.questReplayAudio);
+        expect(replay, findsNothing);
+        expect(_particleSlot(tester).duration, Duration.zero);
+        _expectAnimatedBoundaryContrast(_particleSlot(tester));
+        await _tapPointerOwned(tester, find.bySemanticsLabel('는'));
+        _expectLiveRegion(tester, '저는 학생이에요.');
         _expectButton(tester, replay, enabled: true, minHeight: 48);
         _expectSemanticsHides(tester, replay, const ['저는 학생이에요']);
+        expect(find.byType(TtsSpeedControl), findsOneWidget);
         expect(
           tester
               .widget<SoriButton>(
@@ -965,11 +971,6 @@ void main() {
               .variant,
           SoriButtonVariant.outlined,
         );
-        expect(_particleSlot(tester).duration, Duration.zero);
-        _expectAnimatedBoundaryContrast(_particleSlot(tester));
-        await _tapPointerOwned(tester, find.bySemanticsLabel('는'));
-        _expectLiveRegion(tester, '저는 학생이에요.');
-
         final sentence = _engines.singleWhere(
           (engine) => engine.name == 'sentence',
         );
@@ -1295,14 +1296,15 @@ void main() {
       );
       await _tapPointerOwned(tester, find.byKey(const ValueKey('answer-1')));
       await _tapPointerOwned(tester, find.byKey(const ValueKey('answer-2')));
-      // Advance the wrong flash, the success animation, and its final delay.
-      for (var i = 0; i < 3; i++) {
-        await tester.pump(const Duration(milliseconds: 210));
-      }
+      await tester.pumpAndSettle(const Duration(milliseconds: 50));
+      await tester.pump(const Duration(milliseconds: 210));
       expect(tester.takeException(), isNull);
       expect(results.single.passed, isTrue);
       expect(results.single.firstTry, isFalse);
       expect(speech.spoken, ['롤러코스터에 타고 싶어.']);
+      final replay = lookupAppL10n(const Locale('en')).questReplayAudio;
+      await _tapPointerOwned(tester, find.widgetWithText(SoriButton, replay));
+      expect(speech.spoken, ['롤러코스터에 타고 싶어.', '롤러코스터에 타고 싶어.']);
     });
 
     testWidgets('particlePop은 2회 오답(탭 2회) 공개 직후 완성 문장을 1회 읽는다', (tester) async {
@@ -1327,11 +1329,18 @@ void main() {
       expect(stub.spoken, isEmpty, reason: '진입 시 무음');
 
       final wrong = find.byKey(const ValueKey('answer-1'));
+      final replay = find.widgetWithText(
+        SoriButton,
+        lookupAppL10n(const Locale('de')).questReplayAudio,
+      );
       await _tapPointerOwned(tester, wrong);
       expect(stub.spoken, isEmpty, reason: '1회 오답만으로는 아직 결과가 공개되지 않는다');
+      expect(replay, findsNothing);
       await _tapPointerOwned(tester, wrong);
 
       expect(stub.spoken, ['저는 학생이에요.']);
+      await _tapPointerOwned(tester, replay);
+      expect(stub.spoken, ['저는 학생이에요.', '저는 학생이에요.']);
     });
 
     testWidgets('particlePop은 audioEnabled=false면 답 공개 후에도 읽지 않는다', (
@@ -1360,6 +1369,14 @@ void main() {
       await _tapPointerOwned(tester, find.byKey(const ValueKey('answer-0')));
 
       expect(stub.spoken, isEmpty);
+      expect(
+        find.widgetWithText(
+          SoriButton,
+          lookupAppL10n(const Locale('de')).questReplayAudio,
+        ),
+        findsNothing,
+      );
+      expect(find.byType(TtsSpeedControl), findsNothing);
     });
 
     testWidgets(

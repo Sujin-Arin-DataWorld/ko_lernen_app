@@ -8821,9 +8821,9 @@
       "dialog": [
         {
           "speaker": "user",
-          "ko": "다음 주 화요일 나 늦어. 준 학원 끝나는 시간 당신 괜찮아?",
-          "de": "Nächsten Dienstag wird's bei mir spät. Kannst du Jun abholen, wenn sein Kurs vorbei ist?",
-          "en": "I'm going to be late next Tuesday. Can you pick Jun up when his course finishes?"
+          "ko": "다음 주 화요일엔 내가 늦어. 학원 수업이 끝나면 준이를 데리러 가 줄래?",
+          "de": "Nächsten Dienstag wird's bei mir spät. Kannst du Jun abholen, wenn sein Kurs zu Ende ist?",
+          "en": "I'll be late next Tuesday. Could you pick Jun up when his after-school class ends?"
         },
         {
           "speaker": "minho",
@@ -8871,8 +8871,8 @@
                 "en": "I can do Tuesday. But my meeting runs late Thursday."
               },
               {
-                "de": "Nächsten Dienstag wird's bei mir spät. Kannst du Jun abholen, wenn sein Kurs vorbei ist?",
-                "en": "I'm going to be late next Tuesday. Can you pick Jun up when his course finishes?"
+                "de": "Nächsten Dienstag wird's bei mir spät. Kannst du Jun abholen, wenn sein Kurs zu Ende ist?",
+                "en": "I'll be late next Tuesday. Could you pick Jun up when his after-school class ends?"
               },
               {
                 "de": "Dann übernehme ich Donnerstagabend. Und Jun soll auch erst mal seinen eigenen Plan checken.",
@@ -8900,7 +8900,7 @@
                 "ko": "맞아. 나 혼자 가족 캘린더 역할 하긴 싫어."
               },
               {
-                "ko": "다음 주 화요일 나 늦어. 준 학원 끝나는 시간 당신 괜찮아?"
+                "ko": "다음 주 화요일엔 내가 늦어. 학원 수업이 끝나면 준이를 데리러 가 줄래?"
               },
               {
                 "ko": "그럼 목요일 저녁은 내가 맡을게. 준도 자기 일정 먼저 확인하라고 하고."

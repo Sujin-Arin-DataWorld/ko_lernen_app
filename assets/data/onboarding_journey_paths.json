@@ -223,9 +223,9 @@
       "de": "Bedingungen & Verantwortung",
       "en": "Conditions & responsibility",
       "example": {
-        "ko": "나는 이번에는 끝까지 확인할 테다. 기관의 승인 여부는 아직 모른다.",
-        "de": "Diesmal werde ich der Sache bis zum Ende nachgehen. Ob die Institution zustimmt, weiß ich noch nicht.",
-        "en": "This time I will check it through to the end. I don’t yet know whether the institution will approve."
+        "ko": "이번엔 내가 끝까지 확인할 거야.",
+        "de": "Diesmal prüfe ich das bis zum Ende.",
+        "en": "This time I’ll check it all the way through."
       }
     },
     {
@@ -243,9 +243,9 @@
       "de": "Den passenden Ton finden",
       "en": "Find the appropriate tone",
       "example": {
-        "ko": "[연극 대사: 보호자가 아이에게] 먼저 들어가거라.",
-        "de": "[Theaterdialog: Eine Betreuungsperson zu einem Kind] Geh schon einmal hinein.",
-        "en": "[Stage dialogue: a guardian to a child] Go on inside first."
+        "ko": "먼저 들어가.",
+        "de": "Geh schon mal rein.",
+        "en": "Go on in first."
       }
     }
   ],
@@ -275,9 +275,9 @@
       "de": "Verantwortung aushandeln",
       "en": "Negotiate accountability",
       "example": {
-        "ko": "이제 와서 후회한들 이미 버린 자료가 돌아오겠습니까?",
-        "de": "Bringt spätere Reue etwa die bereits entsorgten Unterlagen zurück?",
-        "en": "Will regretting it now bring back material that has already been discarded?"
+        "ko": "아무리 바빠도 확인 없이 단정하면 안 돼요.",
+        "de": "Auch wenn man viel zu tun hat, sollte man nichts behaupten, ohne es zu prüfen.",
+        "en": "However busy you are, you shouldn’t assert something without checking it."
       }
     },
     {
@@ -292,12 +292,12 @@
     },
     {
       "id": "KP29",
-      "de": "Literarische Stimmen gestalten",
-      "en": "Shape literary voices",
+      "de": "Literarische Stimmen deuten",
+      "en": "Interpret literary voices",
       "example": {
-        "ko": "언젠가는 이 차이를 이해하리라. 이것은 화자의 기대다.",
-        "de": "Eines Tages werde ich diesen Unterschied verstehen. Das ist die Erwartung der sprechenden Person.",
-        "en": "One day I shall understand this difference. This is the speaker’s expectation."
+        "ko": "언젠가는 이 차이를 이해할 수 있을 거야.",
+        "de": "Irgendwann werde ich diesen Unterschied verstehen können.",
+        "en": "One day I’ll be able to understand this difference."
       }
     },
     {
@@ -305,9 +305,9 @@
       "de": "Sprechstile gezielt wechseln",
       "en": "Shift speech styles precisely",
       "example": {
-        "ko": "[반말 합의 친구] 소식을 듣거들랑 나에게도 알려 줘.",
-        "de": "[Freunde, die sich auf informelle Sprache geeinigt haben] Wenn du etwas hörst, sag mir auch Bescheid.",
-        "en": "[Friends who have agreed to use informal speech] If you hear any news, let me know too."
+        "ko": "소식 들으면 나한테도 알려 줘.",
+        "de": "Sag mir auch Bescheid, wenn du etwas hörst.",
+        "en": "If you hear any news, let me know too."
       }
     }
   ],

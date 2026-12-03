@@ -42,6 +42,14 @@ NATIVE_USAGE_REGISTRY = (
     "trilingual_native_usage_registry_20261006.json"
 )
 FUTURE_LOCALIZATION_BATCH_FLOOR = 39
+# The December 3 edit changed only the German and English summary of this
+# merged arc. Pin both complete records to preserve the original batch review.
+CULTURE_ARC_REVISIONS = {
+    "culture_in_everyday_use": (
+        "33a063ab060b75b810e3006d670f4b8e907267df1f1337910571176210204d2f",
+        "46bcc5ba886555e0d014bfff091524fce5bb525fbdb22effc286058695aacc5a",
+    ),
+}
 DEFAULT_MANIFEST = Path("tools/content_factory/drafts/batch_04_manifest.json")
 REVIEW_HEADER = ["id", "level", "ko", "de", "en", "field_notes", "상태", "jin_memo"]
 APPROVED = frozenset(("approved", "ok"))
@@ -602,6 +610,7 @@ def _stage_listening(root: Path, data: Path, manifest: dict[str, Any],
     tool_path = str(ROOT / 'tool')
     if tool_path not in sys.path:
         sys.path.append(tool_path)
+    from author_listening_lessons import apply_listening_revisions, listening_revisions
     from validate_listening_lessons import validate_records
 
     draft = _read_json(_under_root(root, manifest['listeningDraft']))
@@ -622,7 +631,9 @@ def _stage_listening(root: Path, data: Path, manifest: dict[str, Any],
     if overlap:
         if overlap != new_ids or manifest.get('status') != 'merged':
             raise ScenarioIntegrationError('listening draft duplicates a live ID')
-        if any(live_by_id[l['id']] != l for l in additions):
+        corrections = listening_revisions()
+        if any(live_by_id[lesson['id']] != apply_listening_revisions(lesson, corrections)
+               for lesson in additions):
             raise ScenarioIntegrationError('merged listening lesson differs from its reviewed draft')
     else:
         if manifest.get('status') == 'merged':
@@ -860,10 +871,21 @@ def _stage_culture_story_arcs(
             raise ScenarioIntegrationError(
                 "culture-story-arcs draft duplicates a live arc"
             )
-        if any(live_by_id[item["arcId"]] != item for item in additions):
-            raise ScenarioIntegrationError(
-                "merged culture-story arc no longer matches its reviewed draft"
-            )
+        for item in additions:
+            arc_id = item["arcId"]
+            published = live_by_id[arc_id]
+            revision = CULTURE_ARC_REVISIONS.get(arc_id)
+            if revision is None:
+                matches = item == published
+            else:
+                matches = (
+                    course_content_revisions.fingerprint(item),
+                    course_content_revisions.fingerprint(published),
+                ) == revision
+            if not matches:
+                raise ScenarioIntegrationError(
+                    f"merged culture-story arc {arc_id} no longer matches its reviewed draft"
+                )
         return True
     if manifest.get("status") == "merged":
         raise ScenarioIntegrationError(

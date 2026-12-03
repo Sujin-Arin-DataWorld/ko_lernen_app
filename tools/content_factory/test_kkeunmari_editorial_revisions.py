@@ -35,6 +35,14 @@ class KkeunmariEditorialTest(unittest.TestCase):
         for row in eligible:
             self.assertTrue(row['german'].strip() and row['english'].strip(), row['word'])
 
+    def test_address_glosses_preserve_context_in_both_languages(self):
+        copies = noun_glosses()
+        for word, de, en in [('당신', 'Eheleuten', 'spouses'), ('자네', 'Älteren', 'older'),
+                             ('마마', 'Hof', 'court'), ('각하', 'protokollarisch', 'official')]:
+            self.assertIn(de, copies[word]['german'])
+            self.assertIn(en, copies[word]['english'])
+            self.assertTrue(apply_review([{'word': word}])[0]['learnerInitiated'])
+
     def test_quarantine_does_not_remove_independent_dictionary_evidence(self):
         nouns = json.loads((ROOT / 'assets/data/kkeunmari_nouns.json').read_text())['words']
         self.assertIn('우리', nouns)

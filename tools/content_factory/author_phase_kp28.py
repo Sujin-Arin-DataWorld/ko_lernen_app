@@ -13,7 +13,7 @@ def kp28():
       ('G6:-자면2',loc('누군가가 권유할 경우라는 인용 조건입니다. 권유의 내용과 아직 제시 여부가 미정인 조건을 함께 보존해요.','A condition about someone making a suggestion. Preserve both its content and the fact that it has not necessarily been made.','Eine Bedingung für den Fall eines Vorschlags. Erhalte dessen Inhalt und dass er noch nicht tatsächlich gemacht sein muss.'),('민서가 함께 검토하자면 어떻게 답하겠어요? 아직 그런 권유는 없었어요.','민서가 함께 검토하자고 권할 경우의 반응','민서가 이미 검토를 명령함'),('지수가 내일 만나자면 일정을 확인할게요. 아직 제안은 안 했어요.','지수가 내일 만나자고 할 경우 확인','내일 만남 이미 확정')),
       ('G6:-던가1',loc('상대가 직접 경험한 과거를 돌아보며 묻습니다. 답이 나오기 전에는 그 상태를 확정하지 않아요.','Ask about the listener’s past direct experience; do not assert the state before their answer.','Frage nach eigener vergangener Erfahrung des Gegenübers; stelle den Zustand vor der Antwort nicht als Tatsache dar.'),('직접 가 보니 그곳은 조용하던가요? 저는 가 보지 않았어요.','방문한 상대의 경험에 관한 질문','질문자가 직접 조용함 확인'),('직접 읽어 보니 설명은 자세하던가요? 저는 아직 못 읽었어요.','읽은 상대에게 자세함을 질문','질문자가 자세함을 검증 완료')),
       ('G6:-는다던가1',loc('이 항목의 지시 인용 변형 하라던가는 전달된 명령의 내용을 기억에서 확인하는 질문입니다. 사실 진술이나 새 명령과 구별해요.','The instruction-reporting variant 하라던가 here asks for recall of a reported command, not a fact or a new order.','Die Anweisungsvariante 하라던가 fragt hier nach dem erinnerten Inhalt eines berichteten Befehls, nicht nach einer Tatsache oder einem neuen Befehl.'),('자료를 누구에게 제출하라던가요? 전달받은 지시의 수신자를 묻습니다.','전달된 제출 지시의 수신자 확인','자료가 이미 제출됐다고 확정'),('요약을 어디에 올리라던가요? 전해 들은 지시를 확인합니다.','전달된 게시 지시의 장소 확인','지금 화자가 새 게시 명령')),
-      ('G6:-던2',loc('서로 반말하는 친밀한 관계에서 상대의 과거 경험을 되물어요. 회고 관형형이나 선택의 든과 구별합니다.','Ask about past experience in an agreed close casual relationship; distinguish an attributive recollection form or alternative 든.','Frage in vereinbart vertrauter Beziehung nach vergangener Erfahrung; unterscheide attributives 던 und alternatives 든.'),('[반말에 합의한 친구] 그 사람이 어제 뭐라고 하던?','상대가 들은 어제 말을 친밀하게 질문','화자가 어제 발언을 확정 보고'),('[반말에 합의한 친구] 직접 가 보니 사람은 많던?','상대의 방문 경험을 친밀하게 질문','질문자가 인원 수를 직접 검증')),
+      ('G6:-던2',loc('작품 속 인물이 상대의 경험을 되묻는 말끝이에요. 오늘 친구에게는 “어제 뭐라고 했어?”처럼 물어요.','The character asks about someone else’s past experience. With a friend today, you could ask “어제 뭐라고 했어?”','Die Figur erkundigt sich nach einem Erlebnis. Unter Freunden passt heute etwa die Frage „어제 뭐라고 했어?“'),('[작품 속 대사] 그 사람이 어제 뭐라고 하던?','상대가 들은 어제 말을 친밀하게 질문','화자가 어제 발언을 확정 보고'),('[작품 속 대사] 직접 가 보니 사람은 많던?','상대의 방문 경험을 친밀하게 질문','질문자가 인원 수를 직접 검증')),
       ('G6:-으래서야',loc('전달된 요구의 타당성을 반문합니다. 요구를 정당화하거나 그대로 새로 명령하는 말로 읽지 않아요.','Challenge the validity of a reported demand, without endorsing or reissuing it.','Stelle die Angemessenheit einer berichteten Forderung infrage, ohne sie zu rechtfertigen oder neu zu erteilen.'),('확인할 시간도 없이 결정하래서야 되겠습니까?','확인 시간 없는 결정 요구에 이의','즉시 결정하라는 새 명령'),('출처도 모른 채 동의하래서야 되겠습니까?','미상 출처 상태의 동의 요구에 이의','출처 무관하게 동의 의무 승인')),
       ('G3:이라고1',loc('명칭을 인용하는 표지입니다. 같은 표기의 평가적 용례와 달리 이 문맥에는 폄하 근거가 없습니다.','Quote a label. Unlike evaluative uses with the same spelling, this context provides no grounds for disparagement.','Zitiere eine Bezeichnung. Anders als gleich geschriebene wertende Verwendungen bietet dieser Kontext keinen Beleg für Abwertung.'),('작성자는 이를 잠정 결론이라고 불렀다. 그 명칭을 그대로 옮긴다.','작성자 명칭 인용','잠정 결론을 반드시 조롱'),('진행자는 이 문서를 검토 메모라고 소개했다. 명칭만 기록한다.','진행자의 문서 명칭 인용','문서를 가치 없다고 폄하')),
     ]
@@ -51,8 +51,8 @@ def kp28():
 {first}: 고맙습니다. 이 표는 잠정 결론이라고 이름 붙였어요. 정확도가 검증됐다는 뜻은 아니에요.
 장면 B. 다른 상황에서 같은 말. {second}: 시간깨나 들였네요. 그런데 확인한 항목이 없어요. 이 말은 칭찬이 아니에요. 대답이라고는 한마디뿐이었고요.
 {first}: 제 노력을 낮추는 말로 들려 불편했어요. 실제로 부족하다고 보는 항목을 설명해 주시겠어요?
-{second}: 확인 항목과 설명이 빠졌다는 뜻이었습니다. 당신의 모든 능력을 판단하려는 말은 아니었어요. 아까 도움이라고 내민 것이 오히려 짐이 되었다고 말한 것도 제안의 효과에 관한 평가였습니다.
-중재자: 확인된 항목이 있는 A와 없는 B를 같은 사건으로 합치지 않겠습니다. 발언권을 다시 {first}에게 드리겠습니다. 그 걱정을랑 잠시 잊어 두시되 확인 약속은 유지하자는 문장은 걱정만 화제로 한정합니다. 새 의무를 만들지는 않습니다. {day}은 재확인 제안 날짜이며 합의된 참석 일정은 아직 없습니다.'''
+{second}: 확인 항목과 설명이 빠졌다는 뜻이었습니다. 그 일 하나로 실력까지 판단하려던 건 아니었어요. 아까 도움이라고 내민 것이 오히려 짐이 되었다고 말한 것도 제안의 효과에 관한 평가였습니다.
+중재자: 확인된 항목이 있는 A와 없는 B를 같은 사건으로 합치지 않겠습니다. 발언권을 다시 {first}에게 드리겠습니다. 지금은 그 걱정을 잠시 내려놓고, 확인은 약속대로 하자는 뜻이에요. {day}은 재확인 제안 날짜이며 합의된 참석 일정은 아직 없습니다.'''
     def listen(args):
         return packet(interview(args),[
           choice('command',loc('첫 질문에서 확인하는 것은?','What does the first question check?','Was prüft die erste Frage?'),['전달된 지시의 제출 수신자','이미 완료된 제출의 성공 여부'],h),
@@ -87,8 +87,8 @@ def kp28():
         name,first,second,count,day=args
         return f'''[같은 가상 인물의 문학적 재서술: 말의 무게]
 {first}는 표의 모서리에 손을 얹었다. 책이라면 밤을 새워서라도 읽는 사람이었지만, 오늘 표에 관해서는 그 성향만으로 정확도를 말할 수 없었다. {second}가 “시간깨나 들였네”라고 말했다. 그 문장 뒤에는 아직 감사도 항의도 없었다. {first}는 언중유골인가 생각했지만, 그 생각은 청자의 추측이었다.
-두 사람은 서로 반말하기로 합의한 가까운 성인 친구였다. “그 사람이 어제 뭐라고 하던?” {first}가 물었다. {second}는 어제 들은 문장을 정확히 기억하지 못한다고 답했다. 말을 기억하지 못한다는 응답이 원래 발언이 없었다는 증거는 아니다. “대답이라고는 한마디뿐이네”라는 말은 응답이 짧다는 평가였다. 한마디가 있었다는 사실까지 지워서는 안 된다.
-“그 걱정을랑 잠시 잊어 둬. 확인 약속은 그대로야.” {second}가 말을 이었다. 화제 한정은 걱정에 걸렸고 확인 약속을 취소하지 않았다. 이 표시적인 말투를 모든 동료에게 쓰는 평범한 업무 언어라고 권할 수는 없다. {first}는 “말꼬리를 잡으려는 게 아니라, 누구 말인지 확인하고 싶어”라고 응답했다. 호칭 선택과 청자 대우는 대인 거리를 바꾸지만 없는 출처를 만들 수는 없다.
+두 사람은 오래된 친구였다. “그 사람이 어제 뭐라고 했어?” {first}가 물었다. {second}는 어제 들은 문장을 정확히 기억하지 못한다고 답했다. 말을 기억하지 못한다는 응답이 원래 발언이 없었다는 증거는 아니다. “대답이라고는 한마디뿐이네”라는 말은 응답이 짧다는 평가였다. 한마디가 있었다는 사실까지 지워서는 안 된다.
+“그 걱정은 잠깐 내려놔. 확인 약속은 그대로야.” {second}가 말을 이었다. 화제 한정은 걱정에 걸렸고 확인 약속을 취소하지 않았다.  {first}는 “말꼬리를 잡으려는 게 아니라, 누구 말인지 확인하고 싶어”라고 응답했다. 호칭 선택과 청자 대우는 대인 거리를 바꾸지만 없는 출처를 만들 수는 없다.
 “그 사람이 함께 검토하자면 그때 답하자.” {second}가 말머리를 돌렸다. 누가 아직 하지 않은 권유를 할 경우라는 조건이 남았다. 두 사람은 질문을 더 듣기로 했지만 참석 날짜나 역할을 정하지 않았다. 서술자는 그들의 모든 속마음을 알린 것이 아니라 드러난 말과 {first}의 일부 생각을 서술했다.
 [기사와 대비]
 기사의 잠정 결론이라는 명칭과 문학의 책이라면이라는 성향 묘사는 서로 다른 정보다. 성향을 붙였다고 정확도가 검증되거나 기사에 없는 성격 결함이 사실이 되지는 않는다. 닫히지 않은 깨나의 해석과 원래 지시자의 미상 상태를 남겨 두는 것이 이 재서술의 범위다.'''
@@ -114,6 +114,11 @@ def kp28():
       'Mediate the close friends’ agreed casual exchange, clarify politely with a colleague and give a formal public briefing with points, grounds and limits. Separate discomfort at 시간깨나 from established intent; ask what is missing and return the floor. Distinguish instruction recipient, original source and the condition of a suggestion not yet made. Keep a challenge to a rushed decision from becoming a new order; leave unknown answers for checking. Summarise agreement, disagreement and open roles. In Korean explain to a colleague with another first language errors that turn a quoted label into disparagement and one brief reply into no reply. Compare evidence for literal and ironic readings, record and replay, and revise pauses or intonation changing force or choice. Meaning, prosody and inner intent remain unscored.',
       'Vermittle den vereinbart informellen Austausch vertrauter Freunde, kläre höflich mit einer weiteren Person und gib öffentlich eine förmliche Zusammenfassung mit Kernpunkten, Belegen und Grenzen. Trenne Unbehagen über 시간깨나 von belegter Absicht; frage nach dem Fehlenden und gib das Wort zurück. Trenne Anweisungsempfänger, ursprüngliche Quelle und Bedingung eines noch nicht gemachten Vorschlags. Mache den Einwand gegen eine überstürzte Entscheidung nicht zum neuen Befehl; lasse unbekannte Antworten zur Prüfung offen. Fasse Einigung, Dissens und offene Rollen zusammen. Erkläre einer Person anderer Erstsprache auf Koreanisch Fehler, die Zitatbenennung zur Abwertung und eine knappe Antwort zur Nichtantwort machen. Vergleiche Belege wörtlicher und ironischer Lesart, nimm auf, höre zu und verbessere Pausen oder Intonation, die Nachdruck oder Wahlfreiheit ändern. Inhalt, Prosodie und innere Absicht bleiben unbewertet.')
     tasks.append(task('KP28','speaking:01','speaking',loc('인용을 확인하고 발언권을 돌려주는 중개','Clarify reports and return the floor','Berichtete Rede klären und das Wort zurückgeben'),speech,packet(interview(p)+'\n'+literary(p),[]),packet(interview(a)+'\n'+literary(a),[])))
+    revisions = {'grammar:09': 3, 'listening:01': 2, 'reading:02': 2, 'writing:01': 2, 'speaking:01': 2}
+    for item in tasks:
+        suffix = item['id'].split(':', 1)[1]
+        if suffix in revisions:
+            item['contentRevision'] = revisions[suffix]
     return tasks
 
 

@@ -59,12 +59,23 @@ void main() {
       for (final key in cues.keys) {
         expect(courseScenarioTask(catalog.unit(key)!)!.skill, 'speaking');
       }
-      final advanced = catalog.levels
-          .skip(9)
-          .expand((l) => l.units)
-          .expand((unit) => unit.objectivePractice)
-          .toList();
-      expect(advanced, hasLength(11));
+      final units = catalog.levels.skip(9).expand((level) => level.units);
+      final advanced = units.expand((unit) => unit.objectivePractice).toList();
+      Set<String> authoredIds(String filename) {
+        final source = data('docs/curriculum/level_canon/lessons/$filename');
+        return {
+          for (final unit in units)
+            for (final row in (source[unit.id] as List? ?? const []))
+              row['id'] as String,
+        };
+      }
+
+      final originalIds = authoredIds('goal_practice_advanced.json');
+      expect(originalIds, hasLength(11));
+      expect(
+        advanced.map((item) => item.id),
+        unorderedEquals({...originalIds, ...authoredIds('goal_practice_national.json')}),
+      );
       for (final item in advanced) {
         spoken.addAll(item.audio);
       }

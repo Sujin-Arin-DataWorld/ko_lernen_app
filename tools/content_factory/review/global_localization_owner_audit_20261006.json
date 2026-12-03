@@ -12,14 +12,14 @@
       "vocab_example": 2968,
       "vocab_lexeme": 2968
     },
-    "structuralPassCount": 7523,
-    "needsCorrectionCount": 183,
+    "structuralPassCount": 7522,
+    "needsCorrectionCount": 184,
     "topicMappedCount": 7706,
     "manualTopicReviewCount": 0,
     "issueCounts": {
-      "example_de_owner_drift": 132,
-      "example_en_owner_drift": 129,
-      "example_ko_owner_drift": 91
+      "example_de_owner_drift": 136,
+      "example_en_owner_drift": 133,
+      "example_ko_owner_drift": 92
     },
     "reviewFlagCounts": {},
     "resolvedAuditNoteCounts": {
@@ -11182,7 +11182,9 @@
       "canonicalTopicId": "education_study",
       "nativeUsageCoverageStatus": "topic_profile_deep_pass_complete",
       "structuralIssues": [
-        "example_ko_owner_drift"
+        "example_ko_owner_drift",
+        "example_en_owner_drift",
+        "example_de_owner_drift"
       ],
       "reviewFlags": [],
       "resolvedAuditNotes": [
@@ -21882,7 +21884,9 @@
       "canonicalTopicId": "society_current_affairs",
       "nativeUsageCoverageStatus": "topic_profile_deep_pass_complete",
       "structuralIssues": [
-        "example_ko_owner_drift"
+        "example_ko_owner_drift",
+        "example_en_owner_drift",
+        "example_de_owner_drift"
       ],
       "reviewFlags": [],
       "resolvedAuditNotes": [],
@@ -27447,10 +27451,14 @@
       "de": "Nehmen Sie das Schmerzmittel zweimal täglich.",
       "canonicalTopicId": "health_body",
       "nativeUsageCoverageStatus": "topic_profile_deep_pass_complete",
-      "structuralIssues": [],
+      "structuralIssues": [
+        "example_ko_owner_drift",
+        "example_en_owner_drift",
+        "example_de_owner_drift"
+      ],
       "reviewFlags": [],
       "resolvedAuditNotes": [],
-      "structuralQaStatus": "structural_pass",
+      "structuralQaStatus": "needs_correction",
       "corpusQaStatus": "pending_native_usage_qa",
       "modelDirectKoReviewStatus": "not_reviewed",
       "modelDirectKoReviewDecision": null,
@@ -114625,7 +114633,9 @@
       "canonicalTopicId": "numbers_time_dates",
       "nativeUsageCoverageStatus": "topic_profile_deep_pass_complete",
       "structuralIssues": [
-        "example_ko_owner_drift"
+        "example_ko_owner_drift",
+        "example_en_owner_drift",
+        "example_de_owner_drift"
       ],
       "reviewFlags": [],
       "resolvedAuditNotes": [],

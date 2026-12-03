@@ -155,7 +155,7 @@ KP23:speaking:01,f9f9f4ae8b5dab9756c0909e492a84a8b56fe6bd6cde3307b1fd94642e1426c
 KP24:listening:01,ef7a37f0567a058ea6b12dc84c8f8fb07524db06d6e91a3fc9f7992bc7450dde,L10.U07,같은 감탄의 다른 문맥,review_mission
 KP24:listening:02,08c75de082184a9274a02360b83053bf572113659872a6f408d54d269e7070f7,L10.U07,문맥·서술자·문체의 효과 강연,review_mission
 KP24:reading:01,d8234ee1e4d3d5db3a5327f50e7dfac5d8a5b001f379c9a78dc54a317c845034,L10.U07,문학의 여백과 번역이 더한 확신,review_mission
-KP24:writing:01,cb010e0caa512428f58f74c708b88ed32d8b84a2e53ffb0c896289f61cb65472,L10.U07,친밀한 성찰·공개 성찰·비평,review_mission
+KP24:writing:01,92199b86557571a69e25d7ab72653fa8da5cd8b57ccf713d662dff0ac728a65d,L10.U07,친밀한 성찰·공개 성찰·비평,review_mission
 KP24:speaking:01,bb53cc055a0d2ed63f4fe4a4419bd9e759678fb3e26c7c0aa23974c4635d0598,L10.U08,비꼼으로 들린 말을 수리하고 문체 바꾸기,review_mission
 KP25:listening:01,b1e514b3db4ddfd38c5fd417df0f3f502f059a5ad040eb09c19037312aabb036,L11.U10,정의·필요조건·단서 복원,adapt_scene
 KP25:reading:01,042da449cdb493da423f2ffa1736cebfb138f5341bb46cbf889aadba131f29c2,L11.U10,학습용 약정과 요약의 적용 범위,adapt_scene
@@ -166,26 +166,26 @@ KP26:listening:01,9fdb1310719b7e3832b63ae60bcca86cb70076fb65ca3b26ddfe6bc8e59732
 KP26:reading:01,4234a80b32c5e00c9798917cd3159de1c874322d3b9a8156515d904bd5cbc050,L12.U09,회고 순서·사건 순서·두 비평,review_mission
 KP26:reading:02,31e28a662aed5a98ccf8b297e7e02be1af203e4c8801272a3fd359323b335ef8,L12.U10,문화 기사의 관찰·인용·해석,review_mission
 KP26:writing:01,5e751f58cc69db77445fcf56a2e3e84118eaac304724a9718e72b87977444c50,L12.U10,문체를 바꾸며 사건을 보존하는 비평,review_mission
-KP26:speaking:01,6ffb5cab272dec1b67f912ec6dccf5ceb573cc7b1be74dfa2a4c3204e8360339,L12.U09,두 해석과 두 낭독을 비교하는 대화,review_mission
+KP26:speaking:01,f72bdf674f690ca31020cd3646e57259ad8857ac43d5249543edd4eb28568659,L12.U09,두 해석을 비교하고 친구에게 설명하기,review_mission
 KP27:listening:01,67787106ad390a96233ed6ef350bdf04dfab642b5a4c52248c2fba7b2824a625,L11.U06,결의·질책·실제 수락 조건의 회의,adapt_scene
 KP27:listening:02,417b067fa39df5c85328aa00850d11844d95a71f69fb9a965a3ead81cd5ba94c,L11.U06,양보의 강도와 협의 절차 강연,adapt_scene
 KP27:reading:01,68fb89bb8437ba55a81c31bc16579c7a56ce0dc60c46001a5cd27e55242dd7c2,L11.U06,양보·반론·실행 유보의 두 논설,adapt_scene
 KP27:writing:01,ab23ecb39f1ea1c19b51fcbbdf5151104ac1dbc907bef96a7247859d220fc2e1,L11.U06,극단 조건의 원칙과 실행 한계 논증,adapt_scene
 KP27:speaking:01,1806639753ab182b0c4229eeaba44eec899dcd6a376935d261794efbb481e8dd,L11.U06,거절 이유를 구별하는 중재 회의,adapt_scene
-KP28:listening:01,4e01b102447f272c3f18f5d719d896c46c3a50d262a4b94f96c5e3e9f34b1ec6,L12.U07,인용된 지시와 두 가지 반문,review_mission
+KP28:listening:01,462e5b26a8fb1efc940571cc36d452dbbe3d4b8ed22b675e37a67d0ff90e0c2f,L12.U07,인용된 지시와 두 가지 반문,review_mission
 KP28:reading:01,2537808c316e87a25fdb25e342673b046e8f452cffb77365110b4a8c88d917d3,L12.U07,명칭·평가·중첩 출처의 기사,review_mission
-KP28:reading:02,34626241bdd6b61181569ee3110e3a8d1e8b467a3307125b8093222b1a8b5e75,L12.U09,같은 인물의 문학적 명명과 여백,review_mission
-KP28:writing:01,38bd302d62f82de26d4cf74305fc36a20f3e95b26e8c533cf6d2377416628612,L12.U07,모호한 인용을 풀어 쓰는 회의 기록,review_mission
-KP28:speaking:01,bceabecf1ee179979b54bf6f0a641c03437b97de9a4faf828da2e8842f91fa46,L12.U08,인용을 확인하고 발언권을 돌려주는 중개,review_mission
+KP28:reading:02,1bd33bf5e63e5c9d4e438ad4b9ccecd5fad0efb89598e10d33fe19a62303cf46,L12.U09,같은 인물의 문학적 명명과 여백,review_mission
+KP28:writing:01,f5c6f71a4287528996b3d25b89da3b8e00d087587bb9edd17dd8563636beb74a,L12.U07,모호한 인용을 풀어 쓰는 회의 기록,review_mission
+KP28:speaking:01,71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb,L12.U08,인용을 확인하고 발언권을 돌려주는 중개,review_mission
 KP29:listening:01,54ba060b180f76124288339b1c5f2a86de60ec1ab64866b15f48ae48ec554f6c,L12.U09,독백·예측 인용·질책의 목소리,review_mission
 KP29:listening:02,b6e0e00be04945d0f60b809270bcd75bacb81317ff0e5cada5fb6c42602ed884,L12.U10,학술 질문과 독백 질문의 응답 비교,review_mission
 KP29:reading:01,69263d3ee6e29e775b7b9dd89a668a3a774b0d8eb37e80ae2ed5cf64654ead90,L12.U09,사전 설명과 실제 문학 용례의 거리,review_mission
 KP29:reading:02,8a319f4c9a489fec4d4625d40271765b7887ffca18939640e4f29c7a4d6f13fc,L12.U10,상반된 전문 해석과 대중 비평의 과잉,review_mission
 KP29:writing:01,e7c2ac360d3aff8cdf0221460d2087096281b01e1999bed79ddacada2d76c505,L12.U10,전문 글·수사 논설·대중 비평,review_mission
-KP29:speaking:01,5855ae56afd5192ed822a09fe1fafdb8d01098faec6fc8455ba0868d88146605,L12.U10,판단 유보와 청중에 맞는 목소리,review_mission
-KP30:listening:01,b5798165257e44245e220115eff5581d056d6bb1e8a858da1e9b6fb4f3c70e8b,L12.U11,시대극·세대 간 대화·공개 안내,review_mission
+KP29:speaking:01,5249e3951deb49af5297e782df497d44d6d0adc0ab50f053b023d2f8b34b380b,L12.U10,판단 유보와 청중에 맞는 목소리,review_mission
+KP30:listening:01,522c5669cdd8d22fe38f3c1e5526e47ea49ef45e35ac5402f7b9501e2848c1fd,L12.U11,시대극·세대 간 대화·공개 안내,review_mission
 KP30:listening:02,984b253c8116b7569f1bcc379a3f571ad7ae617ef4305180bd2cce095789165f,L12.U11,말투·권한·출처를 구별하는 강연,review_mission
-KP30:reading:01,6254b9bbcbe474cf11c2a9a38881ded7c52474bc86c882458f48860add70c74b,L12.U11,문학 대화의 거리와 화행,review_mission
+KP30:reading:01,d11231ba7a7c319c9c9ac7ce98e97742895a2e70376d5fb97c3f7ca03dfcf4d5,L12.U11,문학 대화의 거리와 화행,review_mission
 KP30:reading:02,2c2886bb2721bc2f45964b0f19c0d430176c03934f3ffd2240c818d78e1b8803,L12.U11,약정·안내·발표의 같은 명제,adapt_scene
-KP30:writing:01,4e15e957a6cd777dfc23dd586cfc18ce2bacfa2f87e04eafe475188ab91e2b3d,L12.U11,비평·보고·발표와 C2 자기 감사,review_mission
-KP30:speaking:01,10ecf60145517a0caa0093d92cb63883df256a64a625d9ffd12630faaa161dc4,L12.U11,가까운 사람·새 동료·공개 청중 사이의 전환,review_mission
+KP30:writing:01,9c69d3f2ba8208c9d3cee6aa61850c0f89bb7dd836244af4f4748d61ed3eafc3,L12.U11,비평·보고·발표와 C2 자기 감사,review_mission
+KP30:speaking:01,30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab,L12.U11,가까운 사람·새 동료·공개 청중 사이의 전환,review_mission

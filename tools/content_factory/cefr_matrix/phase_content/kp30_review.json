@@ -3,20 +3,20 @@
   "reviews": [
     {
       "taskId": "KP30:grammar:01",
-      "sha256": "81900422bd45351583af938d1356fba029f8d50a99db3a3601b677e3711f1df1",
+      "sha256": "b93bcfd84e9208cb0b3f55c70991cbd9e955ef00356c6f4f2914fc55e1b1b414",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: 거들랑1 conditional familiar request/proposal, agreedcasualpeers, event notalreadyconfirmed. Practice-only study sample, receptive use only."
+      "note": "2026-12-03. 작품 인용의 종결형을 수용 과제로 명시했다. 일상 대안과 KO/EN/DE 설명, 조건·배경을 구분하는 연습 및 평가 선택지를 대조했다."
     },
     {
       "taskId": "KP30:production:01",
-      "sha256": "91284ff1a4c968674498d8a77754166cf0f0263cbedd548d8ff76c431dc8b33b",
+      "sha256": "cd855f95656419de7a268045ff9af0eea7187c65699010780162159f0d6e400b",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -25,24 +25,11 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 거들랑1 conditional familiar request/proposal, agreedcasualpeers, event notalreadyconfirmed. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 시간 나면 같이 확인하자."
     },
     {
       "taskId": "KP30:grammar:02",
-      "sha256": "f1d48fcdfe262c7db647e6a82d3f4077cd7cb9d3f663d4f2ae3a8d1d10f49788",
-      "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
-      "checks": [
-        "KO",
-        "EN",
-        "DE",
-        "answer-rubric"
-      ],
-      "note": "KO/EN/DE checked: 거들랑2 sentencefinal knownbackground based on priorhearing/reading, notconditionalfuture. Practice-only study sample, receptive use only."
-    },
-    {
-      "taskId": "KP30:production:02",
-      "sha256": "c301924b7fae235b59cac0285ef78a7d6454da865093f26b21ce8391ede71ee0",
+      "sha256": "ffd21d88f2667e8bbbeaa6592e0e0d9e9c2491c2b18dbc87b5ab768735fd96fb",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -51,7 +38,20 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 거들랑2 sentencefinal knownbackground based on priorhearing/reading, notconditionalfuture. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 인용의 종결형을 수용 과제로 명시했다. 일상 대안과 KO/EN/DE 설명, 조건·배경을 구분하는 연습 및 평가 선택지를 대조했다."
+    },
+    {
+      "taskId": "KP30:production:02",
+      "sha256": "4e096c12a38cc32f541347fa5e9d77161d8443a11bd4d3e65101e12c15796603",
+      "status": "MODEL_QA_PASS",
+      "reviewer": "Codex",
+      "checks": [
+        "KO",
+        "EN",
+        "DE",
+        "answer-rubric"
+      ],
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 나도 그 기록을 읽어 봤거든."
     },
     {
       "taskId": "KP30:grammar:03",
@@ -68,7 +68,7 @@
     },
     {
       "taskId": "KP30:production:03",
-      "sha256": "795b65312870fabba48b9551cf7e66d36ac92df074e5ac15354015ff460bb4aa",
+      "sha256": "7b6c1ed4010dba6e91a881a893a8016181b3671fd69a957348df45166c2586e6",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -77,7 +77,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 네1 hage declarative in explicitlyfictionalsenior-apprenticeroles, firstpersonunderstanding/custodyresolve nottaskimposedonother; distinguishnewinfone. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 그 자료는 제가 보관할게요."
     },
     {
       "taskId": "KP30:grammar:04",
@@ -94,7 +94,7 @@
     },
     {
       "taskId": "KP30:production:04",
-      "sha256": "cf6d7fa657c1a5118bfe0e1fe95a625822a1c01179d63fea722ac29015348bd3",
+      "sha256": "1bc61e68806dede9459ea8379aa9270c11cb396d8d7409b51d07dfe346bae9a0",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -103,7 +103,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 나2 hage question inassignedplayroles, opinion/readingstatus queriednotasserted, agealone nolicense. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 이 자료 읽어 보셨어요?"
     },
     {
       "taskId": "KP30:grammar:05",
@@ -120,7 +120,7 @@
     },
     {
       "taskId": "KP30:production:05",
-      "sha256": "58934b4272c2e9aac8ada0449fb94f1bdc0174c4b6f1a542661de4956d8d00bc",
+      "sha256": "ed5f987d2f07978605cda1af73ba5a02aac3f80861b748386522582853be379c",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -129,7 +129,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 게3 hage reading/checkinstruction inboundedplay, noapproval/copypermission/assignedfinalresponsibility. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 이 항목부터 확인해 주세요."
     },
     {
       "taskId": "KP30:grammar:06",
@@ -146,7 +146,7 @@
     },
     {
       "taskId": "KP30:production:06",
-      "sha256": "74619ff75bed741c8b6e2e0ae711cac06edfea1f058edff0e62dd3c7f86f2dfc",
+      "sha256": "87f8e3f67e676b334cc4e4ae533918105943d0ac68baf68f7bc6e4570b97204a",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -155,7 +155,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 게4 attentioncall 이것보게/여보게 identifieschangedorder/missingname, notordertochange/delete. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 잠깐만요, 이름이 빠졌어요."
     },
     {
       "taskId": "KP30:grammar:07",
@@ -172,7 +172,7 @@
     },
     {
       "taskId": "KP30:production:07",
-      "sha256": "29682bddafb5b9ee2f0e22954448215343be04233768d92007e47e30dc0d56e2",
+      "sha256": "1a4f2677b0ae7da2e8dbb0e8d14c2f8b404ed5cec304e119cbb468107ca08ff7",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -181,7 +181,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 는구만 markedexclamation aboutcomplexity/understanding, nofixedage/gender/rank inferred. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 이제 내용을 이해하는구나."
     },
     {
       "taskId": "KP30:grammar:08",
@@ -198,7 +198,7 @@
     },
     {
       "taskId": "KP30:production:08",
-      "sha256": "f02ec21a73655f5d3a9a9ec9e1fdc7ccd3cb0cb9fc677cfcf01e674512095860",
+      "sha256": "41600cb162d4200a3e159ab02efe68979e3e0a2c94c4135deb643c3435daa9e7",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -207,7 +207,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 는구먼 noticedmutualunderstanding/manyrecords, nofullagreement/allrecordsreviewed, nofixedpolitenessladderversus구만. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 생각보다 기록이 많네요."
     },
     {
       "taskId": "KP30:grammar:09",
@@ -224,7 +224,7 @@
     },
     {
       "taskId": "KP30:production:09",
-      "sha256": "b556fee06e4f602b3bd28073e060b5f071c2f79cf284f3a0d0ff44746b9f47f9",
+      "sha256": "aaf3c94918f0c15ddcfd724255305891f4a4e4b787bc83cf9607a91d346ba8fc",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -233,7 +233,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 소 haostatements infictionalequalarchivistroles preserve nonagreement/unreadpolarity, notauthority. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 저는 그 자료를 아직 안 읽었어요."
     },
     {
       "taskId": "KP30:grammar:10",
@@ -250,7 +250,7 @@
     },
     {
       "taskId": "KP30:production:10",
-      "sha256": "90d97ea0019c85c672ffe853f6ceddc39be210560bbba3c8acc49e3067f930df",
+      "sha256": "9f800f56ea66e9727c498dd9430a426f5b9e055a57c6d708f329659cf99648ce",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -259,7 +259,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 으오 consonantstem읽/받hao instructions inplay, noextracopypermission orreceipt-as-agreement. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 이 쪽지를 먼저 받아 주세요."
     },
     {
       "taskId": "KP30:grammar:11",
@@ -276,7 +276,7 @@
     },
     {
       "taskId": "KP30:production:11",
-      "sha256": "95333a55a76c513ec821b7fcc26666c562c38d89628c4a3f67faff59f0c491d2",
+      "sha256": "b20532b77399d77f75880f677301956c6324a60a6e5900e0b2acb54831152450",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -285,7 +285,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 구려2 actioninvitation enter/rest inplay, notobservationofcompletedentry/rest. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 잠깐 쉬었다 가세요."
     },
     {
       "taskId": "KP30:grammar:12",
@@ -302,7 +302,7 @@
     },
     {
       "taskId": "KP30:production:12",
-      "sha256": "3262ca3a077e0e93d6742be15e6edb307a195cd2911cde38850f7894362b9c6e",
+      "sha256": "124fcd81b445aea48c1b7f1da0069140b3920721ae0e8d6774e5a2d935eb68a7",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -311,7 +311,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 는구려 exclamationofunderstanding/lengthening inplay, notcommandtounderstand/prolong. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 생각보다 이야기가 길어지네요."
     },
     {
       "taskId": "KP30:grammar:13",
@@ -328,7 +328,7 @@
     },
     {
       "taskId": "KP30:production:13",
-      "sha256": "2db633664d0569fd1ea86a8bc70c75a1b2e66d22aa8e4ee4832f1c530493d552",
+      "sha256": "6e52c680cb4f730dfd9e4fc14c12bee357d13ae940a0b1c8befd514638496353",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -337,7 +337,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 그려 hagesofteningappendage inplay, understandingnotagreement/approval. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 무슨 뜻인지 알겠어요."
     },
     {
       "taskId": "KP30:grammar:14",
@@ -419,16 +419,16 @@
     },
     {
       "taskId": "KP30:listening:01",
-      "sha256": "b5798165257e44245e220115eff5581d056d6bb1e8a858da1e9b6fb4f3c70e8b",
+      "sha256": "522c5669cdd8d22fe38f3c1e5526e47ea49ef45e35ac5402f7b9501e2848c1fd",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: fiveactualscenes,6Wednesdayclassroom versus9Fridaymeetingroom. Hage senior-apprentice andhao equalarchivists explicitlyfictionalrolecontracts; modernintergenerationalpeers mutuallyhaeyo, casualadultfriendsbyagreement, formalpublicannouncement. Nohistoricalauthenticity/agegenderfixedvoiceclaim. Instruction/attention/invitation/exclamation distinguished; permittedlocalviewing excludescopying inallscenes. Conditional/background거들랑, thirdpersonhonorification+hearsaypreserved. Seven requiredcontext/act/scope/honorific/modern/condition/unknowncriteria. Hage/haorecognitiononly objectives, grammarPonlyboundedquotedplaylines."
+      "note": "2026-12-03. 작품 인용의 관계와 화행, 현대 화자의 발화 및 과제 지시를 KO/EN/DE로 검토했다. 연습·평가에 주어진 장면과 응답 기준을 대조했다."
     },
     {
       "taskId": "KP30:listening:02",
@@ -445,16 +445,16 @@
     },
     {
       "taskId": "KP30:reading:01",
-      "sha256": "6254b9bbcbe474cf11c2a9a38881ded7c52474bc86c882458f48860add70c74b",
+      "sha256": "d11231ba7a7c319c9c9ac7ce98e97742895a2e70376d5fb97c3f7ca03dfcf4d5",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: actualscenesplusoriginalmultiparagraphstoryandcritique. Traineefeelsreduceddistance, counterpartinnerstateunknown. Nonagreementcoexistswithhospitality; noera/agefabrication. Writtenplainpermissionnotcasualaddress. Criteria-basedstrength andlimitedviewpointweakness. Four requiredperspective/acts/written/limitscriteria."
+      "note": "2026-12-03. 작품 인용의 관계와 화행, 현대 화자의 발화 및 과제 지시를 KO/EN/DE로 검토했다. 연습·평가에 주어진 장면과 응답 기준을 대조했다."
     },
     {
       "taskId": "KP30:reading:02",
@@ -471,29 +471,29 @@
     },
     {
       "taskId": "KP30:writing:01",
-      "sha256": "4e15e957a6cd777dfc23dd586cfc18ce2bacfa2f87e04eafe475188ab91e2b3d",
+      "sha256": "9c69d3f2ba8208c9d3cee6aa61850c0f89bb7dd836244af4f4748d61ed3eafc3",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: sixrequiredactualfullresponses,critique/report/presentationscript pluslearner-selectedC2original/revision/audittable. Preservecount/location/rights/duties/exception/hearsay/unknownactor, functionandunderstanding/agreement/permission distinctions. ExplicitownKP25-30selectionandbefore/aftergroundedreasons, honorification/address/titlesseparate, uncertaintyretained. Freewritingmeaning/styleunscored, noC2certification. EN/DE sequence and range punctuation reviewed: commas or ASCII range separator preserve the original meaning; KO source and assessment unchanged."
+      "note": "2026-12-03. 작품 인용의 관계와 화행, 현대 화자의 발화 및 과제 지시를 KO/EN/DE로 검토했다. 연습·평가에 주어진 장면과 응답 기준을 대조했다."
     },
     {
       "taskId": "KP30:speaking:01",
-      "sha256": "10ecf60145517a0caa0093d92cb63883df256a64a625d9ffd12630faaa161dc4",
+      "sha256": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored."
+      "note": "2026-12-03. 작품 인용의 관계와 화행, 현대 화자의 발화 및 과제 지시를 KO/EN/DE로 검토했다. 연습·평가에 주어진 장면과 응답 기준을 대조했다."
     }
   ]
 }

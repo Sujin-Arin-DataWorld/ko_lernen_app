@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceHash": "17f18fa23099fa4b0ef01e0b3835b95ef7a5771d8d88bd06ff0e5c0d5025d2e2",
+  "sourceHash": "587593c56ea46d857dce7a46990449ccb28ea226b28784b6cc7f94eff8b6131b",
   "links": [
     {
       "objectiveId": "KP01:objective:grammar/G1:이다:R",
@@ -4052,12 +4052,12 @@
       "objectiveId": "KP08:objective:grammar/G2:에게로:P",
       "taskId": "KP08:production:03",
       "sourceHash": "daa87fde7a7bb9c4e0397ab920410887100bd6076585c69abc1f180d8d0f8659",
-      "taskHash": "f2e0746984a08bfa6ee3acbb551862fe94d3cf266f0e577361fdaf593a7220ef",
+      "taskHash": "2972b463266b109a2168a98db3a1f0da2c1ab932462d7ce3602ba14a14090879",
       "criterionIds": [
         "sentence"
       ],
-      "reviewer": "Astra",
-      "rationaleKo": "조건에서 문장을 직접 구성하는 별도 연습·평가와 의미 대비를 검수했다: moving actor and destination person retain roles. 자유 의미 전체 숙달은 미검증이다. 도움말은 연습 예문만 제공하는 개정판 2로 다시 검수했다."
+      "reviewer": "Codex",
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP08:objective:grammar/G2:에게서:P",
@@ -10924,12 +10924,12 @@
       "objectiveId": "KP17:objective:grammar/G4:-어라1:P",
       "taskId": "KP17:production:01",
       "sourceHash": "68bfdabb8480302667ff744fc6c282c3be5cdbb808bb8295f6668ac5fff03cd0",
-      "taskHash": "ed6454f1261952aed56752f7561acd74fcf8b7f3759e4965a6a693517bcf1f15",
+      "taskHash": "c2e3b5514fc75dd90af89088ca05da005b9beaa904ecbcfe27b30cac74f8abc8",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: Direct 어라 imperative only in explicit fictional teacher/student scene; quoted line is not actor’s new instruction or general peer register. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP17:objective:grammar/G4:-는대2:P",
@@ -10957,12 +10957,12 @@
       "objectiveId": "KP17:objective:grammar/G4:-게5:P",
       "taskId": "KP17:production:04",
       "sourceHash": "f01aaee73ddb7bfad72c038c151eaa40ef3e9c0aa466d0ad7c34b3dd9d4d6036",
-      "taskHash": "c780d605384fd3cb6c3577a852cfbb0aab75cac6c89e28560e0a0973b548d4f3",
+      "taskHash": "fb5a9aabc104b68ff78f4b3fb4f3cfd5cb21b60762c63a62183df5b5feb2e21c",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: Final 게? asks action intent in agreed casual friendship, not command or causative construction. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP17:objective:grammar/G4:-나3:P",
@@ -11657,12 +11657,12 @@
       "objectiveId": "KP18:objective:grammar/G4:-거니와:P",
       "taskId": "KP18:production:02",
       "sourceHash": "cb715d20134462696283e95e6896824a94eb96baf370c06a67e6d8b4b1badec4",
-      "taskHash": "bca91debdbbbd4ff1c3fa63cdcb8cee7fca6605009d27b65081b06d30eb81bac",
+      "taskHash": "3becfcb858f5e14bb23e0990359984d2cd7cdf725933f3e1f7324c5d12bf0aaf",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 거니와 adds an independent property or argument, not an automatic causal relation. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP18:objective:grammar/G4:에 의하여:P",
@@ -14414,23 +14414,23 @@
       "objectiveId": "KP22:objective:grammar/G5:-을 테다:P",
       "taskId": "KP22:production:01",
       "sourceHash": "5a6d453b176045579bbba9f71e0abefbbe5ef740fd4955bc22bcb6ddb48dc305",
-      "taskHash": "701ae54bbfcfa96c2990723436fd500ce6e0c6019f995c4af9505aa4b7235610",
+      "taskHash": "c864262eff68ed39fce587a55ea645ece755e2c997dcd8b73a6005746b9fd42d",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 을 테다 personal firm resolve in monologue, no institutional assurance or command to other staff. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP22:objective:grammar/G5:-을 테면:P",
       "taskId": "KP22:production:02",
       "sourceHash": "0de886f9f9d6449fd5d1c29ccc8c257828bfbc0cd42c0b0c9f9731f726af4635",
-      "taskHash": "dfa2f544c36d5a41db3c7bd65435bfebef83f1c6690130af8677c37288ad043f",
+      "taskHash": "26797b6f7a40e6c84b0a8e3412cee2b3f9bf6040df6ccb2d2751d7e0033ee2dd",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 을 테면 intention conditional with explicit choice; potentially challenging register acknowledged and polite recast provided in core. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP22:objective:grammar/G5:-을 테지만:P",
@@ -15023,12 +15023,12 @@
       "objectiveId": "KP23:objective:grammar/G5:-는다니1:P",
       "taskId": "KP23:production:02",
       "sourceHash": "91d7f856b3df66e188eda8f15e5f9944622478b2ff61623481748b3973eef149",
-      "taskHash": "89a582dc198f832089ed218fab2caae55ecb38b723a24ed35e6cc96bb6194af1",
+      "taskHash": "fb592e5a489b4f717700308a33308816b922ce45e856976e934b238338969354",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 는다니1 inventory command-content-question variant 으라니: close-peer question asks missing recipient/object, not new order or 다니1 surprise; core gives polite recast. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP23:objective:grammar/G5:-자기에:P",
@@ -15056,12 +15056,12 @@
       "objectiveId": "KP23:objective:grammar/G5:-데:P",
       "taskId": "KP23:production:05",
       "sourceHash": "4dc464ec5c5215f8821a72895c5298546f52db3b9980af1ccfef9b9bedf25635",
-      "taskHash": "777227a18ff628d2678b9417733058d0f6f704c815ed9e15f1806fc80044232d",
+      "taskHash": "14147d1f662fb9e0b872e8750b8813327e8abbc61b4dcdef8fbdcd013e194eaf",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 데/데요 recollected direct visit/listening distinct from hearsay 대/대요; less-common register acknowledged and paraphrased 더라고요. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP23:objective:grammar/G5:-다니1:P",
@@ -15223,39 +15223,39 @@
       "objectiveId": "KP24:objective:writing/core:P",
       "taskId": "KP24:writing:01",
       "sourceHash": "4dc5df35b49640084427b16d345bf23933d1f87ce47560590aa7039daf38c93b",
-      "taskHash": "cb010e0caa512428f58f74c708b88ed32d8b84a2e53ffb0c896289f61cb65472",
+      "taskHash": "92199b86557571a69e25d7ab72653fa8da5cd8b57ccf713d662dff0ac728a65d",
       "criterionIds": [
         "friend",
         "public",
         "criticism"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE: three required complete texts, intimate reflection, public reflection with sentence-level distance notes, and critical argument with strongest objection/alternative reading. Preserve actual agreed relationship, third-person honorification, hearsay, unresolved responsibility and distinction among narrator/character/critic. Correct added certainty without asserting opposite intention; source-bound revision, no decorative hedging substitute. Meaning/style effects unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP24:objective:writing/additional/1:P",
       "taskId": "KP24:writing:01",
       "sourceHash": "c677658a943980ff0f2b5a22820fcdfaf6e1b3cb3a113355cd4e103b9f74b1b6",
-      "taskHash": "cb010e0caa512428f58f74c708b88ed32d8b84a2e53ffb0c896289f61cb65472",
+      "taskHash": "92199b86557571a69e25d7ab72653fa8da5cd8b57ccf713d662dff0ac728a65d",
       "criterionIds": [
         "friend",
         "public",
         "criticism"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE: three required complete texts, intimate reflection, public reflection with sentence-level distance notes, and critical argument with strongest objection/alternative reading. Preserve actual agreed relationship, third-person honorification, hearsay, unresolved responsibility and distinction among narrator/character/critic. Correct added certainty without asserting opposite intention; source-bound revision, no decorative hedging substitute. Meaning/style effects unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP24:objective:writing/genre/essay_opinion_argumentative:P",
       "taskId": "KP24:writing:01",
       "sourceHash": "c7dbed5282bca9f96baec2fae1d14858de5a4ba4d49c686f31deae911ce7f12f",
-      "taskHash": "cb010e0caa512428f58f74c708b88ed32d8b84a2e53ffb0c896289f61cb65472",
+      "taskHash": "92199b86557571a69e25d7ab72653fa8da5cd8b57ccf713d662dff0ac728a65d",
       "criterionIds": [
         "friend",
         "public",
         "criticism"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE: three required complete texts, intimate reflection, public reflection with sentence-level distance notes, and critical argument with strongest objection/alternative reading. Preserve actual agreed relationship, third-person honorification, hearsay, unresolved responsibility and distinction among narrator/character/critic. Correct added certainty without asserting opposite intention; source-bound revision, no decorative hedging substitute. Meaning/style effects unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
@@ -15279,13 +15279,13 @@
       "objectiveId": "KP24:objective:functions/analyse_framing_implicature_presupposition:P",
       "taskId": "KP24:writing:01",
       "sourceHash": "bf12d62cf3d8c7b7974e933fc8c1be6a148b5208e2b27a705417af8a0957a00b",
-      "taskHash": "cb010e0caa512428f58f74c708b88ed32d8b84a2e53ffb0c896289f61cb65472",
+      "taskHash": "92199b86557571a69e25d7ab72653fa8da5cd8b57ccf713d662dff0ac728a65d",
       "criterionIds": [
         "friend",
         "public",
         "criticism"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE: three required complete texts, intimate reflection, public reflection with sentence-level distance notes, and critical argument with strongest objection/alternative reading. Preserve actual agreed relationship, third-person honorification, hearsay, unresolved responsibility and distinction among narrator/character/critic. Correct added certainty without asserting opposite intention; source-bound revision, no decorative hedging substitute. Meaning/style effects unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
@@ -15334,13 +15334,13 @@
       "objectiveId": "KP24:objective:functions/express_certainty_doubt_hedging:P",
       "taskId": "KP24:writing:01",
       "sourceHash": "9dec082ce2981587c5c5621b5aab64a8c6b4307415d2a39a396fcaed1bc6e41c",
-      "taskHash": "cb010e0caa512428f58f74c708b88ed32d8b84a2e53ffb0c896289f61cb65472",
+      "taskHash": "92199b86557571a69e25d7ab72653fa8da5cd8b57ccf713d662dff0ac728a65d",
       "criterionIds": [
         "friend",
         "public",
         "criticism"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE: three required complete texts, intimate reflection, public reflection with sentence-level distance notes, and critical argument with strongest objection/alternative reading. Preserve actual agreed relationship, third-person honorification, hearsay, unresolved responsibility and distinction among narrator/character/critic. Correct added certainty without asserting opposite intention; source-bound revision, no decorative hedging substitute. Meaning/style effects unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
@@ -15364,13 +15364,13 @@
       "objectiveId": "KP24:objective:functions/evaluate_assess_critique:P",
       "taskId": "KP24:writing:01",
       "sourceHash": "fd74abb2d53e57f1f94897323b03301da7b9ae9d5a5bc13ae40fcdbcb4bbc7d8",
-      "taskHash": "cb010e0caa512428f58f74c708b88ed32d8b84a2e53ffb0c896289f61cb65472",
+      "taskHash": "92199b86557571a69e25d7ab72653fa8da5cd8b57ccf713d662dff0ac728a65d",
       "criterionIds": [
         "friend",
         "public",
         "criticism"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE: three required complete texts, intimate reflection, public reflection with sentence-level distance notes, and critical argument with strongest objection/alternative reading. Preserve actual agreed relationship, third-person honorification, hearsay, unresolved responsibility and distinction among narrator/character/critic. Correct added certainty without asserting opposite intention; source-bound revision, no decorative hedging substitute. Meaning/style effects unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
@@ -15394,13 +15394,13 @@
       "objectiveId": "KP24:objective:vocabDomains/arts_history_memory_lexis:P",
       "taskId": "KP24:writing:01",
       "sourceHash": "648f62a4bc3d420527e1679a3ecde720fa6899c6568ea1a82ca5ddf194defc5c",
-      "taskHash": "cb010e0caa512428f58f74c708b88ed32d8b84a2e53ffb0c896289f61cb65472",
+      "taskHash": "92199b86557571a69e25d7ab72653fa8da5cd8b57ccf713d662dff0ac728a65d",
       "criterionIds": [
         "friend",
         "public",
         "criticism"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE: three required complete texts, intimate reflection, public reflection with sentence-level distance notes, and critical argument with strongest objection/alternative reading. Preserve actual agreed relationship, third-person honorification, hearsay, unresolved responsibility and distinction among narrator/character/critic. Correct added certainty without asserting opposite intention; source-bound revision, no decorative hedging substitute. Meaning/style effects unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
@@ -15420,13 +15420,13 @@
       "objectiveId": "KP24:objective:vocabDomains/language_metalanguage:P",
       "taskId": "KP24:writing:01",
       "sourceHash": "5108bed5ec546a57a544f812315e612695e8e51cbc9f440a8d047c6475eac8e6",
-      "taskHash": "cb010e0caa512428f58f74c708b88ed32d8b84a2e53ffb0c896289f61cb65472",
+      "taskHash": "92199b86557571a69e25d7ab72653fa8da5cd8b57ccf713d662dff0ac728a65d",
       "criterionIds": [
         "friend",
         "public",
         "criticism"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE: three required complete texts, intimate reflection, public reflection with sentence-level distance notes, and critical argument with strongest objection/alternative reading. Preserve actual agreed relationship, third-person honorification, hearsay, unresolved responsibility and distinction among narrator/character/critic. Correct added certainty without asserting opposite intention; source-bound revision, no decorative hedging substitute. Meaning/style effects unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
@@ -15674,23 +15674,23 @@
       "objectiveId": "KP24:objective:grammar/G5:-거라:P",
       "taskId": "KP24:production:01",
       "sourceHash": "9ab209e36e6676ab5a0a2b8490340d6a90cbe5fb071566b9f7bf315562382946",
-      "taskHash": "b81339e55df26af91fa4f756acd44467faa27899c96d6352f02850d6326d0a8b",
+      "taskHash": "c1dcdf676d541559e4829ff991726b775513dc6b2210f975b44ef21028b1b222",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 거라 imperative limited to explicitly fictional guardian-child stage lines, never default polite command to equal adults. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP24:objective:grammar/G5:-고말고:P",
       "taskId": "KP24:production:02",
       "sourceHash": "87eeaec5414bab192f2d39acd5d4d56ec47e834cb24139d5de3da1972602c7e2",
-      "taskHash": "c315ac5fd1dae3c067bca1db745273cff947f87044898a21416a2b95c0b8a723",
+      "taskHash": "2c3023dc2eafea1930f61c333efb5fb9231090a65ae1e66a7abca145802e1b1e",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 고말고 emphatic understanding/knowledge of effort, scope excludes taking over work or approving every outcome. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP24:objective:grammar/G5:-네2:P",
@@ -16396,12 +16396,12 @@
       "objectiveId": "KP25:objective:grammar/G6:-건대:P",
       "taskId": "KP25:production:07",
       "sourceHash": "7b8ae78f05dec97c6b19770455f1c575222fa976fe78818c6b5cc9b665a426c2",
-      "taskHash": "e08738692c4d02e662932164779a141d2c36803acbb6e3316e2c0f4994161484",
+      "taskHash": "0183f8982dfc6dca094005bca56cce06413a9d1019a5f7a81e57d038cc889f82",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: Written speaker wish or assessment, not committee decision/court ruling. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP25:objective:grammar/G2:-기:P",
@@ -16509,18 +16509,18 @@
       "objectiveId": "KP26:objective:speaking/core:P",
       "taskId": "KP26:speaking:01",
       "sourceHash": "9100f666d2c7e3879c6b3bb90e550d9e39344dd439ad11f28013a6c4bf1af788",
-      "taskHash": "6ffb5cab272dec1b67f912ec6dccf5ceb573cc7b1be74dfa2a4c3204e8360339",
+      "taskHash": "f72bdf674f690ca31020cd3646e57259ad8857ac43d5249543edd4eb28568659",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreed casual/intimate peer discussion versus polite additional reader; fair competing readings, evaluative force and source bounds. Record/replay same paragraph restrained and expressive, log actual audible pauses/focus and text support, do not infer actual anger or mandatory L1 intonation. Korean mediation frequent-to-always and completion-to-regret errors. Free stance/prosody unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP26:objective:speaking/additional/1:P",
       "taskId": "KP26:speaking:01",
       "sourceHash": "ffd7e7b014ba110a51d510f00d3ce52ccef591bd54efbb3f8c72051a94d98ba5",
-      "taskHash": "6ffb5cab272dec1b67f912ec6dccf5ceb573cc7b1be74dfa2a4c3204e8360339",
+      "taskHash": "f72bdf674f690ca31020cd3646e57259ad8857ac43d5249543edd4eb28568659",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreed casual/intimate peer discussion versus polite additional reader; fair competing readings, evaluative force and source bounds. Record/replay same paragraph restrained and expressive, log actual audible pauses/focus and text support, do not infer actual anger or mandatory L1 intonation. Korean mediation frequent-to-always and completion-to-regret errors. Free stance/prosody unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
@@ -16705,9 +16705,9 @@
       "objectiveId": "KP26:objective:vocabDomains/fixed_expressions_collocations:P",
       "taskId": "KP26:speaking:01",
       "sourceHash": "af9e5ed6a113ee3ed2be170b8ddeff6c9a5ef3f0d931d6259af4dc21badcccb5",
-      "taskHash": "6ffb5cab272dec1b67f912ec6dccf5ceb573cc7b1be74dfa2a4c3204e8360339",
+      "taskHash": "f72bdf674f690ca31020cd3646e57259ad8857ac43d5249543edd4eb28568659",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreed casual/intimate peer discussion versus polite additional reader; fair competing readings, evaluative force and source bounds. Record/replay same paragraph restrained and expressive, log actual audible pauses/focus and text support, do not infer actual anger or mandatory L1 intonation. Korean mediation frequent-to-always and completion-to-regret errors. Free stance/prosody unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
@@ -16758,9 +16758,9 @@
       "objectiveId": "KP26:objective:phonology/0:P",
       "taskId": "KP26:speaking:01",
       "sourceHash": "a4279c6a481831f34ec4e779f1454b9d7d8da9049ea0676be4e7f850597a8c95",
-      "taskHash": "6ffb5cab272dec1b67f912ec6dccf5ceb573cc7b1be74dfa2a4c3204e8360339",
+      "taskHash": "f72bdf674f690ca31020cd3646e57259ad8857ac43d5249543edd4eb28568659",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreed casual/intimate peer discussion versus polite additional reader; fair competing readings, evaluative force and source bounds. Record/replay same paragraph restrained and expressive, log actual audible pauses/focus and text support, do not infer actual anger or mandatory L1 intonation. Korean mediation frequent-to-always and completion-to-regret errors. Free stance/prosody unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
@@ -16783,36 +16783,36 @@
       "objectiveId": "KP26:objective:phonology/1:P",
       "taskId": "KP26:speaking:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "6ffb5cab272dec1b67f912ec6dccf5ceb573cc7b1be74dfa2a4c3204e8360339",
+      "taskHash": "f72bdf674f690ca31020cd3646e57259ad8857ac43d5249543edd4eb28568659",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreed casual/intimate peer discussion versus polite additional reader; fair competing readings, evaluative force and source bounds. Record/replay same paragraph restrained and expressive, log actual audible pauses/focus and text support, do not infer actual anger or mandatory L1 intonation. Korean mediation frequent-to-always and completion-to-regret errors. Free stance/prosody unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP26:objective:register/haeyo_polite:P",
       "taskId": "KP26:speaking:01",
       "sourceHash": "d199effca4d4d387ca31537fe5a27cf89e76e0371af804fa87bd1baabc48d919",
-      "taskHash": "6ffb5cab272dec1b67f912ec6dccf5ceb573cc7b1be74dfa2a4c3204e8360339",
+      "taskHash": "f72bdf674f690ca31020cd3646e57259ad8857ac43d5249543edd4eb28568659",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreed casual/intimate peer discussion versus polite additional reader; fair competing readings, evaluative force and source bounds. Record/replay same paragraph restrained and expressive, log actual audible pauses/focus and text support, do not infer actual anger or mandatory L1 intonation. Korean mediation frequent-to-always and completion-to-regret errors. Free stance/prosody unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP26:objective:register/banmal_casual:P",
       "taskId": "KP26:speaking:01",
       "sourceHash": "d199effca4d4d387ca31537fe5a27cf89e76e0371af804fa87bd1baabc48d919",
-      "taskHash": "6ffb5cab272dec1b67f912ec6dccf5ceb573cc7b1be74dfa2a4c3204e8360339",
+      "taskHash": "f72bdf674f690ca31020cd3646e57259ad8857ac43d5249543edd4eb28568659",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreed casual/intimate peer discussion versus polite additional reader; fair competing readings, evaluative force and source bounds. Record/replay same paragraph restrained and expressive, log actual audible pauses/focus and text support, do not infer actual anger or mandatory L1 intonation. Korean mediation frequent-to-always and completion-to-regret errors. Free stance/prosody unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP26:objective:register/intimate:P",
       "taskId": "KP26:speaking:01",
       "sourceHash": "d199effca4d4d387ca31537fe5a27cf89e76e0371af804fa87bd1baabc48d919",
-      "taskHash": "6ffb5cab272dec1b67f912ec6dccf5ceb573cc7b1be74dfa2a4c3204e8360339",
+      "taskHash": "f72bdf674f690ca31020cd3646e57259ad8857ac43d5249543edd4eb28568659",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreed casual/intimate peer discussion versus polite additional reader; fair competing readings, evaluative force and source bounds. Record/replay same paragraph restrained and expressive, log actual audible pauses/focus and text support, do not infer actual anger or mandatory L1 intonation. Korean mediation frequent-to-always and completion-to-regret errors. Free stance/prosody unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
@@ -16920,23 +16920,23 @@
       "objectiveId": "KP26:objective:grammar/G6:마는:P",
       "taskId": "KP26:production:01",
       "sourceHash": "593d2a4f0e2db4247ddd74c26939eced4346fd55ef9fbec55a56c32035ad297b",
-      "taskHash": "1567d6019af56f0cbb4eabe30fcc06b8ee600a192bfe4d32431d02d22493a22f",
+      "taskHash": "c008ac7adfc14716845eade0de7f98b830152cfbec57b47f678b412157815134",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 마는 particle concedes positive intent/heard explanation with contrary method judgement/remaining doubt; first proposition not negated. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP26:objective:grammar/G6:-건만:P",
       "taskId": "KP26:production:02",
       "sourceHash": "a8525ae249bf4b1d48aa46daea352d124ffff1af323e4a295dd094ebb9fb9ef2",
-      "taskHash": "46e95d9a3689a75d4c98df7114d49173cc814856c429d7d7b94a36144abe8c88",
+      "taskHash": "a86b54d5dcdbc652e88d8271c719512fac7e60ae5075a2764c9f852db591486f",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 건만 literary counterexpectation waiting without arrivals/repeated reading without clarity; no invented deliberate betrayal. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP26:objective:grammar/G6:-어 치우다:P",
@@ -16986,12 +16986,12 @@
       "objectiveId": "KP26:objective:grammar/G6:-노라면:P",
       "taskId": "KP26:production:07",
       "sourceHash": "343cb9c19b7b251b7466db6af523d08a42187b76defe53f5b7e3f7d42e130d45",
-      "taskHash": "5a07ccd3e375e1cd7c5d0ac1fe3582899a0d0580ded65009549e856c87febcbf",
+      "taskHash": "9da781f6edc67a6f7229edd8773b6eea320773f85735d145833d6f53fd1d5f68",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 노라면 literary ongoing walking/reading evokes memory, not command or present physical sound playback. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP26:objective:grammar/G4:-어 버리다:P",
@@ -17554,12 +17554,12 @@
       "objectiveId": "KP27:objective:grammar/G6:-기로서니:P",
       "taskId": "KP27:production:04",
       "sourceHash": "6bc1c2542ff258992b341a3c593350e22dcfcbe0bdd294c12ccebec49a22ac1e",
-      "taskHash": "09836e18195de86223c1ad78ff027a5a04df61cec837a1bb33deed591df85eaa",
+      "taskHash": "eecc6960330172d83aa0d54a71ecca5c0087115e2c22daf0728da9bed043673a",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 기로서니 conceded busyness/cost does not justify unverified assertion/omitted consent; marked quoted reproach and peer repair. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP27:objective:grammar/G6:-는다고1:P",
@@ -17598,23 +17598,23 @@
       "objectiveId": "KP27:objective:grammar/G6:-으려도:P",
       "taskId": "KP27:production:08",
       "sourceHash": "03530df6fad41dc2b064253abb30e31758c44cba6f277f0377f9871b66036e14",
-      "taskHash": "12a7eb70fd10c0eabec01df172e29c9a79df86e7434d3233bb18f74212cfd057",
+      "taskHash": "fab67f49e3112d46136017d3d97cbe671632ac6ab94d9da37aa96d14b5d0ffb4",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 으려도 intended explanation/check blocked by denied opportunity/original access, not voluntary refusal or successful check. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP27:objective:grammar/G6:-을라치면:P",
       "taskId": "KP27:production:09",
       "sourceHash": "f36c8776fe49c2a2675244e193ba030def8a693a0fa6bc0fb51a0220c24f9675",
-      "taskHash": "d523f79d328cacba1aeaa4409631b911c0e0f1fd2ec9ccbabe753ad0def02344",
+      "taskHash": "308c6fca7dad187531887308cf61f4b3c87c92efc44bc0b158c38b7dd54ecadd",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 을라치면 narrated-day recurrent interruption at attempted start; no universal future claim or answered questions. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP27:objective:grammar/G6:-을 바에:P",
@@ -17642,7 +17642,7 @@
       "objectiveId": "KP28:objective:listening/core:R",
       "taskId": "KP28:listening:01",
       "sourceHash": "cf5cbcc58765fd5ae57a2582e9094ffa3c3e48aa9afa26d231d04ebacf4cc6a5",
-      "taskHash": "4e01b102447f272c3f18f5d719d896c46c3a50d262a4b94f96c5e3e9f34b1ec6",
+      "taskHash": "462e5b26a8fb1efc940571cc36d452dbbe3d4b8ed22b675e37a67d0ff90e0c2f",
       "criterionIds": [
         "command",
         "source",
@@ -17652,14 +17652,14 @@
         "irony",
         "scope"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: equal-adult interview and separate A/B scenes. Minseo/Junho6Thursday versusJisu/Doha9Saturday, correctparticles; recipient data coordinator differs from unknown original command author. Suggestion conditional not issued yet, noattendancepromise. Genuine experience question bounded to respondent visit; reported rushed-demand challenge confirmed by next turns. A thankscheckeditems B explicitnonpraise noitems, not sameevent. Listenerdiscomfort separate from explainedlimitedspeakerintent, floorreturned. Seven required command/source/condition/experience/challenge/context/scope criteria. Actual emotionalprosody unverified. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:listening/additional/1:R",
       "taskId": "KP28:listening:01",
       "sourceHash": "7ead04714285a14587ad190ff967b9e82c36f201f21db1be24621eaf4838d44a",
-      "taskHash": "4e01b102447f272c3f18f5d719d896c46c3a50d262a4b94f96c5e3e9f34b1ec6",
+      "taskHash": "462e5b26a8fb1efc940571cc36d452dbbe3d4b8ed22b675e37a67d0ff90e0c2f",
       "criterionIds": [
         "command",
         "source",
@@ -17669,7 +17669,7 @@
         "irony",
         "scope"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: equal-adult interview and separate A/B scenes. Minseo/Junho6Thursday versusJisu/Doha9Saturday, correctparticles; recipient data coordinator differs from unknown original command author. Suggestion conditional not issued yet, noattendancepromise. Genuine experience question bounded to respondent visit; reported rushed-demand challenge confirmed by next turns. A thankscheckeditems B explicitnonpraise noitems, not sameevent. Listenerdiscomfort separate from explainedlimitedspeakerintent, floorreturned. Seven required command/source/condition/experience/challenge/context/scope criteria. Actual emotionalprosody unverified. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
@@ -17691,7 +17691,7 @@
       "objectiveId": "KP28:objective:reading/additional/1:R",
       "taskId": "KP28:reading:02",
       "sourceHash": "f6ac271e94587adb5a9e1d04bc245543ee0b0810eae378edf813a827e27046f6",
-      "taskHash": "34626241bdd6b61181569ee3110e3a8d1e8b467a3307125b8093222b1a8b5e75",
+      "taskHash": "1bd33bf5e63e5c9d4e438ad4b9ccecd5fad0efb89598e10d33fe19a62303cf46",
       "criterionIds": [
         "open",
         "memory",
@@ -17699,7 +17699,7 @@
         "topic",
         "portrait"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: separate original literary portrayal of same fictionalnamedpeople; mutualcasualagreement, uncontextualised깨나 remainsopen, listener 언중유골 thoughtnotomniscientfact. Memoryfailure notutteranceabsence, onebriefreplynotzero, topicworry excludescheckpromise, readingdisposition notaccuracy. Limited narrator perspective and unknown source maintained. Five required open/memory/minimum/topic/portrait criteria. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
@@ -17721,7 +17721,7 @@
       "objectiveId": "KP28:objective:reading/genre/literary_text:R",
       "taskId": "KP28:reading:02",
       "sourceHash": "efc35303bf1776974106c3fdf04a5810e792d29b0da83574fe87365b2507c15f",
-      "taskHash": "34626241bdd6b61181569ee3110e3a8d1e8b467a3307125b8093222b1a8b5e75",
+      "taskHash": "1bd33bf5e63e5c9d4e438ad4b9ccecd5fad0efb89598e10d33fe19a62303cf46",
       "criterionIds": [
         "open",
         "memory",
@@ -17729,74 +17729,74 @@
         "topic",
         "portrait"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: separate original literary portrayal of same fictionalnamedpeople; mutualcasualagreement, uncontextualised깨나 remainsopen, listener 언중유골 thoughtnotomniscientfact. Memoryfailure notutteranceabsence, onebriefreplynotzero, topicworry excludescheckpromise, readingdisposition notaccuracy. Limited narrator perspective and unknown source maintained. Five required open/memory/minimum/topic/portrait criteria. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:speaking/core:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "d67a22f5de4d68e055af685dece6cc04e2fce4167068e672fdbf9d8d257b4b43",
-      "taskHash": "bceabecf1ee179979b54bf6f0a641c03437b97de9a4faf828da2e8842f91fa46",
+      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:speaking/additional/1:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "8dfad45c46135decb5172590bf15942db390996075446fd49ccc36a12a18d038",
-      "taskHash": "bceabecf1ee179979b54bf6f0a641c03437b97de9a4faf828da2e8842f91fa46",
+      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:speaking/genre/presentation_briefing_talk:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "5605df7231fc0cafd0a001143e4e23a6cc5a1269530c29a91ba401be8b5dbdb2",
-      "taskHash": "bceabecf1ee179979b54bf6f0a641c03437b97de9a4faf828da2e8842f91fa46",
+      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:speaking/genre/meeting_formal_discussion:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "db00f6eb63d2ba66dcabd6c69198c648faf5b90d8ce06c717b5a8d3b2cc7deb5",
-      "taskHash": "bceabecf1ee179979b54bf6f0a641c03437b97de9a4faf828da2e8842f91fa46",
+      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:writing/core:P",
       "taskId": "KP28:writing:01",
       "sourceHash": "e28b1d07bb68a0bb1295dce72d8b942044af018b11e2eaf692b2f684c254f488",
-      "taskHash": "38bd302d62f82de26d4cf74305fc36a20f3e95b26e8c533cf6d2377416628612",
+      "taskHash": "f5c6f71a4287528996b3d25b89da3b8e00d087587bb9edd17dd8563636beb74a",
       "criterionIds": [
         "minutes",
         "clarification"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: two full required meetingnotes/nestedsourceclarification responses. Separate A/Bcontexts, literal/evaluation/discomfort/explainedintent, disagreements/openroles. Recipientquestion notcompletedsubmission, conditional jointlyreview suggestionplusresponse schedulecheck retained, precisewho/where/whichquestions withoutinventedanswers. Compare news/literary naming and ironicambiguity, source-based revision. Meaning/mediation unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:writing/additional/1:P",
       "taskId": "KP28:writing:01",
       "sourceHash": "abb8f467237e06492f735153a34b41f496a6d116c345e1fddec3c309eb535b2d",
-      "taskHash": "38bd302d62f82de26d4cf74305fc36a20f3e95b26e8c533cf6d2377416628612",
+      "taskHash": "f5c6f71a4287528996b3d25b89da3b8e00d087587bb9edd17dd8563636beb74a",
       "criterionIds": [
         "minutes",
         "clarification"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: two full required meetingnotes/nestedsourceclarification responses. Separate A/Bcontexts, literal/evaluation/discomfort/explainedintent, disagreements/openroles. Recipientquestion notcompletedsubmission, conditional jointlyreview suggestionplusresponse schedulecheck retained, precisewho/where/whichquestions withoutinventedanswers. Compare news/literary naming and ironicambiguity, source-based revision. Meaning/mediation unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:functions/analyse_framing_implicature_presupposition:R",
       "taskId": "KP28:reading:02",
       "sourceHash": "255359bc808cf4d3f52c5103234f579e54c9dc029c55c50e7940e22a4ae61676",
-      "taskHash": "34626241bdd6b61181569ee3110e3a8d1e8b467a3307125b8093222b1a8b5e75",
+      "taskHash": "1bd33bf5e63e5c9d4e438ad4b9ccecd5fad0efb89598e10d33fe19a62303cf46",
       "criterionIds": [
         "open",
         "memory",
@@ -17804,26 +17804,26 @@
         "topic",
         "portrait"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: separate original literary portrayal of same fictionalnamedpeople; mutualcasualagreement, uncontextualised깨나 remainsopen, listener 언중유골 thoughtnotomniscientfact. Memoryfailure notutteranceabsence, onebriefreplynotzero, topicworry excludescheckpromise, readingdisposition notaccuracy. Limited narrator perspective and unknown source maintained. Five required open/memory/minimum/topic/portrait criteria. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:functions/analyse_framing_implicature_presupposition:P",
       "taskId": "KP28:writing:01",
       "sourceHash": "255359bc808cf4d3f52c5103234f579e54c9dc029c55c50e7940e22a4ae61676",
-      "taskHash": "38bd302d62f82de26d4cf74305fc36a20f3e95b26e8c533cf6d2377416628612",
+      "taskHash": "f5c6f71a4287528996b3d25b89da3b8e00d087587bb9edd17dd8563636beb74a",
       "criterionIds": [
         "minutes",
         "clarification"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: two full required meetingnotes/nestedsourceclarification responses. Separate A/Bcontexts, literal/evaluation/discomfort/explainedintent, disagreements/openroles. Recipientquestion notcompletedsubmission, conditional jointlyreview suggestionplusresponse schedulecheck retained, precisewho/where/whichquestions withoutinventedanswers. Compare news/literary naming and ironicambiguity, source-based revision. Meaning/mediation unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:functions/mediate_between_parties:R",
       "taskId": "KP28:listening:01",
       "sourceHash": "114b5af9aa99d44631a0b77b83c61f06ed8b70fe67a65a3ebbfd7b890551209b",
-      "taskHash": "4e01b102447f272c3f18f5d719d896c46c3a50d262a4b94f96c5e3e9f34b1ec6",
+      "taskHash": "462e5b26a8fb1efc940571cc36d452dbbe3d4b8ed22b675e37a67d0ff90e0c2f",
       "criterionIds": [
         "command",
         "source",
@@ -17833,23 +17833,23 @@
         "irony",
         "scope"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: equal-adult interview and separate A/B scenes. Minseo/Junho6Thursday versusJisu/Doha9Saturday, correctparticles; recipient data coordinator differs from unknown original command author. Suggestion conditional not issued yet, noattendancepromise. Genuine experience question bounded to respondent visit; reported rushed-demand challenge confirmed by next turns. A thankscheckeditems B explicitnonpraise noitems, not sameevent. Listenerdiscomfort separate from explainedlimitedspeakerintent, floorreturned. Seven required command/source/condition/experience/challenge/context/scope criteria. Actual emotionalprosody unverified. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:functions/mediate_between_parties:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "114b5af9aa99d44631a0b77b83c61f06ed8b70fe67a65a3ebbfd7b890551209b",
-      "taskHash": "bceabecf1ee179979b54bf6f0a641c03437b97de9a4faf828da2e8842f91fa46",
+      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:functions/manage_turns_interrupt_hold_floor:R",
       "taskId": "KP28:listening:01",
       "sourceHash": "136ef1c35d52877b5d721ac314aea026051903225f2fa7024162af62c1c53539",
-      "taskHash": "4e01b102447f272c3f18f5d719d896c46c3a50d262a4b94f96c5e3e9f34b1ec6",
+      "taskHash": "462e5b26a8fb1efc940571cc36d452dbbe3d4b8ed22b675e37a67d0ff90e0c2f",
       "criterionIds": [
         "command",
         "source",
@@ -17859,16 +17859,16 @@
         "irony",
         "scope"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: equal-adult interview and separate A/B scenes. Minseo/Junho6Thursday versusJisu/Doha9Saturday, correctparticles; recipient data coordinator differs from unknown original command author. Suggestion conditional not issued yet, noattendancepromise. Genuine experience question bounded to respondent visit; reported rushed-demand challenge confirmed by next turns. A thankscheckeditems B explicitnonpraise noitems, not sameevent. Listenerdiscomfort separate from explainedlimitedspeakerintent, floorreturned. Seven required command/source/condition/experience/challenge/context/scope criteria. Actual emotionalprosody unverified. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:functions/manage_turns_interrupt_hold_floor:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "136ef1c35d52877b5d721ac314aea026051903225f2fa7024162af62c1c53539",
-      "taskHash": "bceabecf1ee179979b54bf6f0a641c03437b97de9a4faf828da2e8842f91fa46",
+      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
@@ -17890,19 +17890,19 @@
       "objectiveId": "KP28:objective:vocabDomains/language_metalanguage:P",
       "taskId": "KP28:writing:01",
       "sourceHash": "5962d16b08ec13ea1ab6f3448c9592678c5638b51f52e05d62e6e7aa77c19c90",
-      "taskHash": "38bd302d62f82de26d4cf74305fc36a20f3e95b26e8c533cf6d2377416628612",
+      "taskHash": "f5c6f71a4287528996b3d25b89da3b8e00d087587bb9edd17dd8563636beb74a",
       "criterionIds": [
         "minutes",
         "clarification"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: two full required meetingnotes/nestedsourceclarification responses. Separate A/Bcontexts, literal/evaluation/discomfort/explainedintent, disagreements/openroles. Recipientquestion notcompletedsubmission, conditional jointlyreview suggestionplusresponse schedulecheck retained, precisewho/where/whichquestions withoutinventedanswers. Compare news/literary naming and ironicambiguity, source-based revision. Meaning/mediation unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:vocabDomains/etiquette_honorific_lexis:R",
       "taskId": "KP28:reading:02",
       "sourceHash": "8f3811fb67f694503a289d3dda7a9f2e0d1d8e58ba9c78e923fec9e1bad28c09",
-      "taskHash": "34626241bdd6b61181569ee3110e3a8d1e8b467a3307125b8093222b1a8b5e75",
+      "taskHash": "1bd33bf5e63e5c9d4e438ad4b9ccecd5fad0efb89598e10d33fe19a62303cf46",
       "criterionIds": [
         "open",
         "memory",
@@ -17910,23 +17910,23 @@
         "topic",
         "portrait"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: separate original literary portrayal of same fictionalnamedpeople; mutualcasualagreement, uncontextualised깨나 remainsopen, listener 언중유골 thoughtnotomniscientfact. Memoryfailure notutteranceabsence, onebriefreplynotzero, topicworry excludescheckpromise, readingdisposition notaccuracy. Limited narrator perspective and unknown source maintained. Five required open/memory/minimum/topic/portrait criteria. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:vocabDomains/etiquette_honorific_lexis:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "8f3811fb67f694503a289d3dda7a9f2e0d1d8e58ba9c78e923fec9e1bad28c09",
-      "taskHash": "bceabecf1ee179979b54bf6f0a641c03437b97de9a4faf828da2e8842f91fa46",
+      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:vocabDomains/fixed_expressions_collocations:R",
       "taskId": "KP28:reading:02",
       "sourceHash": "af38ee755f2c6c49fd0dcc00addbaccda16c2a5431e358e6b9c8289da4fba3e8",
-      "taskHash": "34626241bdd6b61181569ee3110e3a8d1e8b467a3307125b8093222b1a8b5e75",
+      "taskHash": "1bd33bf5e63e5c9d4e438ad4b9ccecd5fad0efb89598e10d33fe19a62303cf46",
       "criterionIds": [
         "open",
         "memory",
@@ -17934,23 +17934,23 @@
         "topic",
         "portrait"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: separate original literary portrayal of same fictionalnamedpeople; mutualcasualagreement, uncontextualised깨나 remainsopen, listener 언중유골 thoughtnotomniscientfact. Memoryfailure notutteranceabsence, onebriefreplynotzero, topicworry excludescheckpromise, readingdisposition notaccuracy. Limited narrator perspective and unknown source maintained. Five required open/memory/minimum/topic/portrait criteria. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:vocabDomains/fixed_expressions_collocations:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "af38ee755f2c6c49fd0dcc00addbaccda16c2a5431e358e6b9c8289da4fba3e8",
-      "taskHash": "bceabecf1ee179979b54bf6f0a641c03437b97de9a4faf828da2e8842f91fa46",
+      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:phonology/0:R",
       "taskId": "KP28:listening:01",
       "sourceHash": "8ab4e1750be5e949a0cf20d4fe3e3b1bf74d7e47da3ff9d21345b09b67727084",
-      "taskHash": "4e01b102447f272c3f18f5d719d896c46c3a50d262a4b94f96c5e3e9f34b1ec6",
+      "taskHash": "462e5b26a8fb1efc940571cc36d452dbbe3d4b8ed22b675e37a67d0ff90e0c2f",
       "criterionIds": [
         "command",
         "source",
@@ -17960,23 +17960,23 @@
         "irony",
         "scope"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: equal-adult interview and separate A/B scenes. Minseo/Junho6Thursday versusJisu/Doha9Saturday, correctparticles; recipient data coordinator differs from unknown original command author. Suggestion conditional not issued yet, noattendancepromise. Genuine experience question bounded to respondent visit; reported rushed-demand challenge confirmed by next turns. A thankscheckeditems B explicitnonpraise noitems, not sameevent. Listenerdiscomfort separate from explainedlimitedspeakerintent, floorreturned. Seven required command/source/condition/experience/challenge/context/scope criteria. Actual emotionalprosody unverified. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:phonology/0:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "8ab4e1750be5e949a0cf20d4fe3e3b1bf74d7e47da3ff9d21345b09b67727084",
-      "taskHash": "bceabecf1ee179979b54bf6f0a641c03437b97de9a4faf828da2e8842f91fa46",
+      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:phonology/1:R",
       "taskId": "KP28:listening:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "4e01b102447f272c3f18f5d719d896c46c3a50d262a4b94f96c5e3e9f34b1ec6",
+      "taskHash": "462e5b26a8fb1efc940571cc36d452dbbe3d4b8ed22b675e37a67d0ff90e0c2f",
       "criterionIds": [
         "command",
         "source",
@@ -17986,43 +17986,43 @@
         "irony",
         "scope"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: equal-adult interview and separate A/B scenes. Minseo/Junho6Thursday versusJisu/Doha9Saturday, correctparticles; recipient data coordinator differs from unknown original command author. Suggestion conditional not issued yet, noattendancepromise. Genuine experience question bounded to respondent visit; reported rushed-demand challenge confirmed by next turns. A thankscheckeditems B explicitnonpraise noitems, not sameevent. Listenerdiscomfort separate from explainedlimitedspeakerintent, floorreturned. Seven required command/source/condition/experience/challenge/context/scope criteria. Actual emotionalprosody unverified. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:phonology/1:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "bceabecf1ee179979b54bf6f0a641c03437b97de9a4faf828da2e8842f91fa46",
+      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:register/haeyo_polite:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "920344aa07b66437829362ad7e0414331abd61794d4da66508afd492b1e16636",
-      "taskHash": "bceabecf1ee179979b54bf6f0a641c03437b97de9a4faf828da2e8842f91fa46",
+      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:register/banmal_casual:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "920344aa07b66437829362ad7e0414331abd61794d4da66508afd492b1e16636",
-      "taskHash": "bceabecf1ee179979b54bf6f0a641c03437b97de9a4faf828da2e8842f91fa46",
+      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP28:objective:register/hapsyo_formal_business:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "920344aa07b66437829362ad7e0414331abd61794d4da66508afd492b1e16636",
-      "taskHash": "bceabecf1ee179979b54bf6f0a641c03437b97de9a4faf828da2e8842f91fa46",
+      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
@@ -18117,11 +18117,11 @@
       "objectiveId": "KP28:objective:grammar/G6:-던2:R",
       "taskId": "KP28:grammar:09",
       "sourceHash": "fc998fde7b2f7d489bb89395e0eb5060f9351468b9f69023a0b79ce7ca0178b3",
-      "taskHash": "293462bb9c796dbf22d3f4e80027d250b55748e869f8fa436f16eb4e4020c275",
+      "taskHash": "95f8029e3e358c2c35907a7313498d6d21823004c48b59720d0d952fb6307206",
       "criterionIds": [
         "meaning"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: 던2 sentence-final past experience inquiry between explicitly mutually casual friends, not attributive 던/alternative 든. Practice-only study sample, receptive use only. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
@@ -18172,23 +18172,23 @@
       "objectiveId": "KP28:objective:grammar/G6:깨나:P",
       "taskId": "KP28:production:03",
       "sourceHash": "9f02416b1e1472831e16c6048519716899308a5d4dfda770b0689a15358494ca",
-      "taskHash": "ab0a9e16ec1f1c65dd4730f5b61157eaa6a0569993c78f372571707804bfd7ad",
+      "taskHash": "447f74e64885d31bd7e47a8494867b6966053a7f7b866ecdff2007bf0ea48191",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 깨나 substantial time with explicit helpful thanks versus explicit non-praise; no automatic sarcasm or zero time. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP28:objective:grammar/G6:을랑:P",
       "taskId": "KP28:production:04",
       "sourceHash": "d6f9456e01c528f2bf688d91d9c71e622702e25f65f39d2b34f24ecfd8ce9dc1",
-      "taskHash": "7318aee7020c9ed538829d074e208306ed647c01d7a0bf9a5ec835fc0ae40e43",
+      "taskHash": "3a177eb5eb8bda1724ed1f87b0716c604d99239877099fac34b07d8c0c5e8c1e",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 을랑 marked topic-limited injunction worry/schedule only, check promise/cost decision distinct; not everyday default. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP28:objective:grammar/G6:이라면:P",
@@ -18205,12 +18205,12 @@
       "objectiveId": "KP28:objective:grammar/G6:-자면2:P",
       "taskId": "KP28:production:06",
       "sourceHash": "9bae2768f82a5d15003c7882204fac52a67f93317210d7c311029f422154374b",
-      "taskHash": "df17b5a08fba57964d1e95316017b25f1aa0e53044c602d6c54182ed0a242315",
+      "taskHash": "7f3b83d82c3fa51675ad78c668e2f126af54bfe32f93faad9c5a7bf3036cf54c",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 자면2 named person hypothetically suggests joint review/next-day meeting; suggestion has not yet occurred, no appointment promise. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP28:objective:grammar/G6:-던가1:P",
@@ -18238,12 +18238,12 @@
       "objectiveId": "KP28:objective:grammar/G6:-던2:P",
       "taskId": "KP28:production:09",
       "sourceHash": "fc998fde7b2f7d489bb89395e0eb5060f9351468b9f69023a0b79ce7ca0178b3",
-      "taskHash": "c1de0a4dac977c4e1c08607793201cc08741f5f0e4bee09510f4236fce15eda1",
+      "taskHash": "4a95038ee5a81b80312fa482c76b8d9edc2f90d10342d2e1e19fa8b69475eae7",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 던2 sentence-final past experience inquiry between explicitly mutually casual friends, not attributive 던/alternative 든. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "원문의 뜻을 지정된 상대와 상황에 맞게 현대 한국어로 바꾸는 기준과 실제 연습·평가의 대체 답안을 비교했다."
     },
     {
       "objectiveId": "KP28:objective:grammar/G6:-으래서야:P",
@@ -18361,7 +18361,7 @@
       "objectiveId": "KP29:objective:speaking/core:P",
       "taskId": "KP29:speaking:01",
       "sourceHash": "e66515cdb93e834ae228fc64952f4f2bacdd5c03f2962b72cbf893d8de862eaf",
-      "taskHash": "5855ae56afd5192ed822a09fe1fafdb8d01098faec6fc8455ba0868d88146605",
+      "taskHash": "5249e3951deb49af5297e782df497d44d6d0adc0ab50f053b023d2f8b34b380b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: formalpubliccomparison andpolitenonspecialistexplanation, reasonsforwithholding withouttotaldenial/presumedassent. Recordreplay genrebased으리오/는가/으니 withfollowup notuniversal risingintonation/blame. Fictionalreproach notdefaultpeertone. Koreanmediation quotedprediction→guarantee andselfquestion→listenerduty errors; unscoredmeaning/prosody. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -18370,7 +18370,7 @@
       "objectiveId": "KP29:objective:speaking/additional/1:P",
       "taskId": "KP29:speaking:01",
       "sourceHash": "6f1b2e0a3d5bbfe1f5b7af46a9c0b0ed372190e27c91d50770c0a2773b0b391d",
-      "taskHash": "5855ae56afd5192ed822a09fe1fafdb8d01098faec6fc8455ba0868d88146605",
+      "taskHash": "5249e3951deb49af5297e782df497d44d6d0adc0ab50f053b023d2f8b34b380b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: formalpubliccomparison andpolitenonspecialistexplanation, reasonsforwithholding withouttotaldenial/presumedassent. Recordreplay genrebased으리오/는가/으니 withfollowup notuniversal risingintonation/blame. Fictionalreproach notdefaultpeertone. Koreanmediation quotedprediction→guarantee andselfquestion→listenerduty errors; unscoredmeaning/prosody. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -18473,7 +18473,7 @@
       "objectiveId": "KP29:objective:functions/express_certainty_doubt_hedging:P",
       "taskId": "KP29:speaking:01",
       "sourceHash": "dbd16da7ecf21b91288ba7201e49d018c9de488d1afa3ad1840f259d420d2260",
-      "taskHash": "5855ae56afd5192ed822a09fe1fafdb8d01098faec6fc8455ba0868d88146605",
+      "taskHash": "5249e3951deb49af5297e782df497d44d6d0adc0ab50f053b023d2f8b34b380b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: formalpubliccomparison andpolitenonspecialistexplanation, reasonsforwithholding withouttotaldenial/presumedassent. Recordreplay genrebased으리오/는가/으니 withfollowup notuniversal risingintonation/blame. Fictionalreproach notdefaultpeertone. Koreanmediation quotedprediction→guarantee andselfquestion→listenerduty errors; unscoredmeaning/prosody. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -18637,7 +18637,7 @@
       "objectiveId": "KP29:objective:vocabDomains/fixed_expressions_collocations:P",
       "taskId": "KP29:speaking:01",
       "sourceHash": "e503568af236de445bcde91683997a92c06a5b7e2d19d3a1996eb5a0e367270c",
-      "taskHash": "5855ae56afd5192ed822a09fe1fafdb8d01098faec6fc8455ba0868d88146605",
+      "taskHash": "5249e3951deb49af5297e782df497d44d6d0adc0ab50f053b023d2f8b34b380b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: formalpubliccomparison andpolitenonspecialistexplanation, reasonsforwithholding withouttotaldenial/presumedassent. Recordreplay genrebased으리오/는가/으니 withfollowup notuniversal risingintonation/blame. Fictionalreproach notdefaultpeertone. Koreanmediation quotedprediction→guarantee andselfquestion→listenerduty errors; unscoredmeaning/prosody. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -18662,7 +18662,7 @@
       "objectiveId": "KP29:objective:phonology/0:P",
       "taskId": "KP29:speaking:01",
       "sourceHash": "936b4b01cca13e48c7320adae1aabd441dd243b32ce25ada9e3650245ab5253b",
-      "taskHash": "5855ae56afd5192ed822a09fe1fafdb8d01098faec6fc8455ba0868d88146605",
+      "taskHash": "5249e3951deb49af5297e782df497d44d6d0adc0ab50f053b023d2f8b34b380b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: formalpubliccomparison andpolitenonspecialistexplanation, reasonsforwithholding withouttotaldenial/presumedassent. Recordreplay genrebased으리오/는가/으니 withfollowup notuniversal risingintonation/blame. Fictionalreproach notdefaultpeertone. Koreanmediation quotedprediction→guarantee andselfquestion→listenerduty errors; unscoredmeaning/prosody. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -18685,7 +18685,7 @@
       "objectiveId": "KP29:objective:phonology/1:P",
       "taskId": "KP29:speaking:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "5855ae56afd5192ed822a09fe1fafdb8d01098faec6fc8455ba0868d88146605",
+      "taskHash": "5249e3951deb49af5297e782df497d44d6d0adc0ab50f053b023d2f8b34b380b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: formalpubliccomparison andpolitenonspecialistexplanation, reasonsforwithholding withouttotaldenial/presumedassent. Recordreplay genrebased으리오/는가/으니 withfollowup notuniversal risingintonation/blame. Fictionalreproach notdefaultpeertone. Koreanmediation quotedprediction→guarantee andselfquestion→listenerduty errors; unscoredmeaning/prosody. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -18707,7 +18707,7 @@
       "objectiveId": "KP29:objective:register/hapsyo_formal_business:P",
       "taskId": "KP29:speaking:01",
       "sourceHash": "ab2c85e5b94e3ffda84d6af9f66d4fb1e3d237aa3de0359b4ed1dd6e4fe207ea",
-      "taskHash": "5855ae56afd5192ed822a09fe1fafdb8d01098faec6fc8455ba0868d88146605",
+      "taskHash": "5249e3951deb49af5297e782df497d44d6d0adc0ab50f053b023d2f8b34b380b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: formalpubliccomparison andpolitenonspecialistexplanation, reasonsforwithholding withouttotaldenial/presumedassent. Recordreplay genrebased으리오/는가/으니 withfollowup notuniversal risingintonation/blame. Fictionalreproach notdefaultpeertone. Koreanmediation quotedprediction→guarantee andselfquestion→listenerduty errors; unscoredmeaning/prosody. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -18716,7 +18716,7 @@
       "objectiveId": "KP29:objective:register/haeyo_polite:P",
       "taskId": "KP29:speaking:01",
       "sourceHash": "ab2c85e5b94e3ffda84d6af9f66d4fb1e3d237aa3de0359b4ed1dd6e4fe207ea",
-      "taskHash": "5855ae56afd5192ed822a09fe1fafdb8d01098faec6fc8455ba0868d88146605",
+      "taskHash": "5249e3951deb49af5297e782df497d44d6d0adc0ab50f053b023d2f8b34b380b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: formalpubliccomparison andpolitenonspecialistexplanation, reasonsforwithholding withouttotaldenial/presumedassent. Recordreplay genrebased으리오/는가/으니 withfollowup notuniversal risingintonation/blame. Fictionalreproach notdefaultpeertone. Koreanmediation quotedprediction→guarantee andselfquestion→listenerduty errors; unscoredmeaning/prosody. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -18835,100 +18835,100 @@
       "objectiveId": "KP29:objective:grammar/G6:-으리라:P",
       "taskId": "KP29:production:01",
       "sourceHash": "546b2d67be1d909e14edfbed72d7f6889b47b9e593b619ddb5db8df4ff2b08bb",
-      "taskHash": "e5b4a41e057f326966f6c9685ddca908a30dd376783aad24e8715b0a516f4899",
+      "taskHash": "4871a885c1c925053442cdbb82620eef5decd014723dd2a56a11b1ee3167f277",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 으리라 speaker futureexpectation/selfresolve, not accomplished verification or command to others. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP29:objective:grammar/G6:-으리오:P",
       "taskId": "KP29:production:02",
       "sourceHash": "b4e42cbd852e31f2cd5df2e9e0ef69fcc428a74a6475793e119d21ce65f0c61d",
-      "taskHash": "d9039a99121a564fe16c6b53c34b5d72076eb65ec6633246ac9248f3bd0874ee",
+      "taskHash": "6095bbc2b995ed0f5895ca4361f3923a4449f05db17fe71f6ebb3f32be681ce7",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 으리오 explicitly selfdirected rhetorical difficultknowing versus cannot-not-know; polarity respected, not name-list request. Dictionary79283 permits spoken selftalk, not literature-only. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP29:objective:grammar/G6:-으련마는:P",
       "taskId": "KP29:production:03",
       "sourceHash": "ef8a05f3d8dcbd413d42d2dc7a9f49c2a1d253d4c60ab3e66784d5fb5b68965e",
-      "taskHash": "8bcae1a0cdb556e882a66e90d819d0c651d5919dc815260ba58a373717aedb58",
+      "taskHash": "2f4b9753ebf04ddba05990b3a2a2d6e4071e8b2393816678ee9f7311aa0d8fea",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 으련마는 plausible arrival/understanding contrasted with actual leaving/bookclosing; expectedresult remainsunknown. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP29:objective:grammar/G6:-으리라고:P",
       "taskId": "KP29:production:04",
       "sourceHash": "cc6216ce21c9c3aca02a2898c591768855c28c36f02f6556cec31f7f42e4df91",
-      "taskHash": "e38fea8881c8acc68f75ced55c2162aacb3ae3e2f9231749925b778b6a21e777",
+      "taskHash": "468c9243a441a7d6a0f220d1213764dd0edbe07c601d1fb6d5a56b21d7b6b0e2",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 으리라고 character futurebelief/report, narrator notguarantor; unconfirmed discovery/preservation. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP29:objective:grammar/G6:-으리라는:P",
       "taskId": "KP29:production:05",
       "sourceHash": "169797bc564c1ff3d8cf58bc647c6790093d3c0efa17d95322fe2d9f9dbbc3a9",
-      "taskHash": "976f148bc08eb87b4c0b9de03340978c56a931e7f506eb5e4287a145cacd0431",
+      "taskHash": "c8dd40cc389dd2969ffb28b4013112744abcafe87c978fb99f03f2809751398e",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 으리라는 quoted forecast modifies unsupported expectation/unverified unanimous-assent assumption, not truth endorsement. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP29:objective:grammar/G6:-던가2:P",
       "taskId": "KP29:production:06",
       "sourceHash": "babf2e50ff283e2753b331712055ae2f7f79a22e8d077715105b949f24c3e8ad",
-      "taskHash": "c5fe6cd4a40665ef7d757ef9f549a066151d8152c67c75211b34f0ae59154ca4",
+      "taskHash": "5bfb267e989ad07d0d6e0c146c75b626fedb2536e6424e5125e4ba54f62d1f6f",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 던가2 explicit selfmemory search location/utterance, no listenerduty or inference noevent occurred. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP29:objective:grammar/G6:-는가2:P",
       "taskId": "KP29:production:07",
       "sourceHash": "2ffe262d29a938886f843af4ad337fbd9b58b9c018e7406bf44440796e1dd0ff",
-      "taskHash": "d7512ba6e1c3944b2a9a4e687c744730e5fd46a114fcf01a5bcdfe80576358e3",
+      "taskHash": "b81d4ef85da926b87e2307bfa92433803d0fb7f62c3bdd635711ebe10c43ec4b",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 는가2 rhetorical problem of sufficientgrounds/judgementcriteria with following argument; no general everyquestion-is-rhetorical claim. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP29:objective:grammar/G6:-라2:P",
       "taskId": "KP29:production:08",
       "sourceHash": "3bf53dd4ac5b54219ce29e35f5558880cff0e784663d5e688ed21e68a8b7c7e1",
-      "taskHash": "66c6191fa8bd3400face17ea92477369068ed2743b64e550df23529d0eefb933",
+      "taskHash": "7f8e498286e41c256e2b1f2d1378e866de833a12f4a74ccd7f364bc669e11510",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 라2 archaicdeclarative past/pending fact, not same-spelled imperative. Officialdictionary79275 checked. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP29:objective:grammar/G6:-으니4:P",
       "taskId": "KP29:production:09",
       "sourceHash": "6571c0bf78314ab8f46fdae3df25428d31971a4360236476666dfa4020706ff5",
-      "taskHash": "e8805a37e6487bd1b99ca209f48dfa27a3519569f1b249e52cd97e3ae8a90846",
+      "taskHash": "fbc400ff3d29c951665f6949ba4613173f17c05c368959fc4d137b468b36b8b8",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 으니4 officialdictionary80851 basic familiarquestion, thisfictionalpeerplay explicitlymarks behavioralreproach in followup. No fixeddiagnosis/blame meaning or recommendation to peers. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP29:objective:grammar/G5:-는 듯하다:P",
@@ -18945,7 +18945,7 @@
       "objectiveId": "KP30:objective:listening/core:R",
       "taskId": "KP30:listening:01",
       "sourceHash": "0135d27595a47ae687d0dd2a753f5b1793ed7c3745b4c15e80845699cbed3991",
-      "taskHash": "b5798165257e44245e220115eff5581d056d6bb1e8a858da1e9b6fb4f3c70e8b",
+      "taskHash": "522c5669cdd8d22fe38f3c1e5526e47ea49ef45e35ac5402f7b9501e2848c1fd",
       "criterionIds": [
         "relationship",
         "acts",
@@ -18955,14 +18955,14 @@
         "condition",
         "unknown"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: fiveactualscenes,6Wednesdayclassroom versus9Fridaymeetingroom. Hage senior-apprentice andhao equalarchivists explicitlyfictionalrolecontracts; modernintergenerationalpeers mutuallyhaeyo, casualadultfriendsbyagreement, formalpublicannouncement. Nohistoricalauthenticity/agegenderfixedvoiceclaim. Instruction/attention/invitation/exclamation distinguished; permittedlocalviewing excludescopying inallscenes. Conditional/background거들랑, thirdpersonhonorification+hearsaypreserved. Seven requiredcontext/act/scope/honorific/modern/condition/unknowncriteria. Hage/haorecognitiononly objectives, grammarPonlyboundedquotedplaylines. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:listening/additional/1:R",
       "taskId": "KP30:listening:01",
       "sourceHash": "1d3fec430eff5559849f6c56b4eb5df9514e9479fd982a91b221a8b15895198a",
-      "taskHash": "b5798165257e44245e220115eff5581d056d6bb1e8a858da1e9b6fb4f3c70e8b",
+      "taskHash": "522c5669cdd8d22fe38f3c1e5526e47ea49ef45e35ac5402f7b9501e2848c1fd",
       "criterionIds": [
         "relationship",
         "acts",
@@ -18972,13 +18972,13 @@
         "condition",
         "unknown"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: fiveactualscenes,6Wednesdayclassroom versus9Fridaymeetingroom. Hage senior-apprentice andhao equalarchivists explicitlyfictionalrolecontracts; modernintergenerationalpeers mutuallyhaeyo, casualadultfriendsbyagreement, formalpublicannouncement. Nohistoricalauthenticity/agegenderfixedvoiceclaim. Instruction/attention/invitation/exclamation distinguished; permittedlocalviewing excludescopying inallscenes. Conditional/background거들랑, thirdpersonhonorification+hearsaypreserved. Seven requiredcontext/act/scope/honorific/modern/condition/unknowncriteria. Hage/haorecognitiononly objectives, grammarPonlyboundedquotedplaylines. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:listening/genre/lecture_speech_monologue:R",
       "taskId": "KP30:listening:02",
-      "sourceHash": "36c5de7a25133d3be5442867511af554e5394b1b72f3195a462cdbdd1058682e",
+      "sourceHash": "0ba69b2684c7154cdca8642faad274a19d3ae72b48c6e474ce826d25d2986c9f",
       "taskHash": "984b253c8116b7569f1bcc379a3f571ad7ae617ef4305180bd2cce095789165f",
       "criterionIds": [
         "structure",
@@ -18986,7 +18986,7 @@
         "genre",
         "agreement"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: separate longlecture relation/act→haocontrasts→proposition/genre→honorification/source. Readingvsattention게, imperative구려2vsexclamation는구려, hage네vsnoticed네요; genresameproposition doesnotcreateequallegalauthority. Understandingnotpermission, datehearsayunknown. Fourrequiredstructure/attention/genre/agreementcriteria; prosodyandgenerationalvoice notcertified. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
@@ -19024,21 +19024,21 @@
     {
       "objectiveId": "KP30:objective:reading/genre/literary_text:R",
       "taskId": "KP30:reading:01",
-      "sourceHash": "fcfa3cddcf2ff3eb79db49e148deddc9a5c543651dcb94d31f3d1c3b5f2bca44",
-      "taskHash": "6254b9bbcbe474cf11c2a9a38881ded7c52474bc86c882458f48860add70c74b",
+      "sourceHash": "bc7e07cbb04910f81194e92f508c4a0f6334d175f1b25023dbd536e2a89b525c",
+      "taskHash": "d11231ba7a7c319c9c9ac7ce98e97742895a2e70376d5fb97c3f7ca03dfcf4d5",
       "criterionIds": [
         "distance",
         "acts",
         "written",
         "limit"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: actualscenesplusoriginalmultiparagraphstoryandcritique. Traineefeelsreduceddistance, counterpartinnerstateunknown. Nonagreementcoexistswithhospitality; noera/agefabrication. Writtenplainpermissionnotcasualaddress. Criteria-basedstrength andlimitedviewpointweakness. Four requiredperspective/acts/written/limitscriteria. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:reading/genre/contract_terms_legal_text:R",
       "taskId": "KP30:reading:02",
-      "sourceHash": "38cb7adb82bc950b6de916b937612d14f106837667b125227074bd24c15cf0f0",
+      "sourceHash": "90ffee90b737e2f702244b2c9acf27d3c0a5e3fdbe7e8a572a3292a95f29b424",
       "taskHash": "2c2886bb2721bc2f45964b0f19c0d430176c03934f3ffd2240c818d78e1b8803",
       "criterionIds": [
         "scope",
@@ -19048,41 +19048,41 @@
         "hearsay",
         "genre"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: separate fictionaltermswithapprovedusers,6/9items designatedroom, nooriginalremoval/copying. Exceptiononlyseparateissuedpermissiondocumentwithinitem/methodscope, noneprovided. Guideresponsiblestatecheckonly, finalapprovalactorunknown; teacherattendancehearsaynotcontractguarantee. Contemporarynotice/formalscript/specialistcomparison andfourmeaning-changingbadrewritecontrasts. Sixrequiredscope/exception/current/responsibility/hearsay/genrecriteria. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:speaking/core:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "38f6dbd66ecd9895764e4ec560848532ed0d9b202d178acedfca999d501281f7",
-      "taskHash": "10ecf60145517a0caa0093d92cb63883df256a64a625d9ffd12630faaa161dc4",
+      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:speaking/additional/1:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "b67d3d232c938f1b254240fa499c72c8eff4c8e747befd8690a8c6b7b10e6acb",
-      "taskHash": "10ecf60145517a0caa0093d92cb63883df256a64a625d9ffd12630faaa161dc4",
+      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:speaking/genre/presentation_briefing_talk:P",
       "taskId": "KP30:speaking:01",
-      "sourceHash": "f403903245083b51d0839e267f93a486210876f715cd50f74d1bdc86978bb2d8",
-      "taskHash": "10ecf60145517a0caa0093d92cb63883df256a64a625d9ffd12630faaa161dc4",
+      "sourceHash": "63db4e8b93685586f6c04ca0af13918aa55ff17ee519c9453a8fc98a45e50edb",
+      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:writing/core:P",
       "taskId": "KP30:writing:01",
       "sourceHash": "6091d4f74278214ac6aba41ec3a590635be1b67b88af2649b2ff3045b0ad4096",
-      "taskHash": "4e15e957a6cd777dfc23dd586cfc18ce2bacfa2f87e04eafe475188ab91e2b3d",
+      "taskHash": "9c69d3f2ba8208c9d3cee6aa61850c0f89bb7dd836244af4f4748d61ed3eafc3",
       "criterionIds": [
         "critique",
         "report",
@@ -19091,14 +19091,14 @@
         "revision",
         "audit"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: sixrequiredactualfullresponses,critique/report/presentationscript pluslearner-selectedC2original/revision/audittable. Preservecount/location/rights/duties/exception/hearsay/unknownactor, functionandunderstanding/agreement/permission distinctions. ExplicitownKP25-30selectionandbefore/aftergroundedreasons, honorification/address/titlesseparate, uncertaintyretained. Freewritingmeaning/styleunscored, noC2certification. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:writing/additional/1:P",
       "taskId": "KP30:writing:01",
       "sourceHash": "30804fd224abb6ae0c12ecbd0f331e0adb599805c6c60707c3f1e25b27c73c89",
-      "taskHash": "4e15e957a6cd777dfc23dd586cfc18ce2bacfa2f87e04eafe475188ab91e2b3d",
+      "taskHash": "9c69d3f2ba8208c9d3cee6aa61850c0f89bb7dd836244af4f4748d61ed3eafc3",
       "criterionIds": [
         "critique",
         "report",
@@ -19107,14 +19107,14 @@
         "revision",
         "audit"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: sixrequiredactualfullresponses,critique/report/presentationscript pluslearner-selectedC2original/revision/audittable. Preservecount/location/rights/duties/exception/hearsay/unknownactor, functionandunderstanding/agreement/permission distinctions. ExplicitownKP25-30selectionandbefore/aftergroundedreasons, honorification/address/titlesseparate, uncertaintyretained. Freewritingmeaning/styleunscored, noC2certification. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:writing/genre/review_critique_text:P",
       "taskId": "KP30:writing:01",
-      "sourceHash": "a7642d34a8c0cf7aa24a9fb4ccedaf8450e01ee10f3c63d8854685265e54a1ba",
-      "taskHash": "4e15e957a6cd777dfc23dd586cfc18ce2bacfa2f87e04eafe475188ab91e2b3d",
+      "sourceHash": "def44381a46c037801097ddda6c0de20d57a32c9d38cbe16d9d3f7388ad59906",
+      "taskHash": "9c69d3f2ba8208c9d3cee6aa61850c0f89bb7dd836244af4f4748d61ed3eafc3",
       "criterionIds": [
         "critique",
         "report",
@@ -19123,14 +19123,14 @@
         "revision",
         "audit"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: sixrequiredactualfullresponses,critique/report/presentationscript pluslearner-selectedC2original/revision/audittable. Preservecount/location/rights/duties/exception/hearsay/unknownactor, functionandunderstanding/agreement/permission distinctions. ExplicitownKP25-30selectionandbefore/aftergroundedreasons, honorification/address/titlesseparate, uncertaintyretained. Freewritingmeaning/styleunscored, noC2certification. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:writing/genre/report_proposal_official:P",
       "taskId": "KP30:writing:01",
-      "sourceHash": "0a1ff0346e2f59d0a2a5e4aa54cc05651ab0f719e6ce1c533451402e53a52b32",
-      "taskHash": "4e15e957a6cd777dfc23dd586cfc18ce2bacfa2f87e04eafe475188ab91e2b3d",
+      "sourceHash": "cfa8c5d60b09b2c7101235f390e775fbbbd52a684a1285a3305267220915023c",
+      "taskHash": "9c69d3f2ba8208c9d3cee6aa61850c0f89bb7dd836244af4f4748d61ed3eafc3",
       "criterionIds": [
         "critique",
         "report",
@@ -19139,13 +19139,13 @@
         "revision",
         "audit"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: sixrequiredactualfullresponses,critique/report/presentationscript pluslearner-selectedC2original/revision/audittable. Preservecount/location/rights/duties/exception/hearsay/unknownactor, functionandunderstanding/agreement/permission distinctions. ExplicitownKP25-30selectionandbefore/aftergroundedreasons, honorification/address/titlesseparate, uncertaintyretained. Freewritingmeaning/styleunscored, noC2certification. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:functions/adjust_register_speech_style:R",
       "taskId": "KP30:listening:02",
-      "sourceHash": "6795b10d79f9a7dd4f57ac8ad571608e16505692e1f4f99893a5ed3d9e523720",
+      "sourceHash": "7f659b52e0e815f524038a5cc776643150c7a492a1e49bc009fb60d54f6e77ef",
       "taskHash": "984b253c8116b7569f1bcc379a3f571ad7ae617ef4305180bd2cce095789165f",
       "criterionIds": [
         "structure",
@@ -19153,22 +19153,22 @@
         "genre",
         "agreement"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: separate longlecture relation/act→haocontrasts→proposition/genre→honorification/source. Readingvsattention게, imperative구려2vsexclamation는구려, hage네vsnoticed네요; genresameproposition doesnotcreateequallegalauthority. Understandingnotpermission, datehearsayunknown. Fourrequiredstructure/attention/genre/agreementcriteria; prosodyandgenerationalvoice notcertified. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:functions/adjust_register_speech_style:P",
       "taskId": "KP30:speaking:01",
-      "sourceHash": "6795b10d79f9a7dd4f57ac8ad571608e16505692e1f4f99893a5ed3d9e523720",
-      "taskHash": "10ecf60145517a0caa0093d92cb63883df256a64a625d9ffd12630faaa161dc4",
+      "sourceHash": "7f659b52e0e815f524038a5cc776643150c7a492a1e49bc009fb60d54f6e77ef",
+      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:functions/mediate_between_parties:R",
       "taskId": "KP30:reading:02",
-      "sourceHash": "4f2c292c9e8cfafc415193136d77791e0e4c2d38b22305d40a09c61352206032",
+      "sourceHash": "1a48b23d781f23a89884088a53b3f5aeb875ae4647d1384b31e103281d049f04",
       "taskHash": "2c2886bb2721bc2f45964b0f19c0d430176c03934f3ffd2240c818d78e1b8803",
       "criterionIds": [
         "scope",
@@ -19178,22 +19178,22 @@
         "hearsay",
         "genre"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: separate fictionaltermswithapprovedusers,6/9items designatedroom, nooriginalremoval/copying. Exceptiononlyseparateissuedpermissiondocumentwithinitem/methodscope, noneprovided. Guideresponsiblestatecheckonly, finalapprovalactorunknown; teacherattendancehearsaynotcontractguarantee. Contemporarynotice/formalscript/specialistcomparison andfourmeaning-changingbadrewritecontrasts. Sixrequiredscope/exception/current/responsibility/hearsay/genrecriteria. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:functions/mediate_between_parties:P",
       "taskId": "KP30:speaking:01",
-      "sourceHash": "4f2c292c9e8cfafc415193136d77791e0e4c2d38b22305d40a09c61352206032",
-      "taskHash": "10ecf60145517a0caa0093d92cb63883df256a64a625d9ffd12630faaa161dc4",
+      "sourceHash": "1a48b23d781f23a89884088a53b3f5aeb875ae4647d1384b31e103281d049f04",
+      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:functions/summarise_reconstruct:R",
       "taskId": "KP30:reading:02",
-      "sourceHash": "dd79cf0d1d5dbbc84af56f53901cd16ea2d3ef7915c525d7a7444860fe948585",
+      "sourceHash": "0b3d43ad6d6b9c81446031d9351315752505abd29256bcd9ab70eec16403df04",
       "taskHash": "2c2886bb2721bc2f45964b0f19c0d430176c03934f3ffd2240c818d78e1b8803",
       "criterionIds": [
         "scope",
@@ -19203,14 +19203,14 @@
         "hearsay",
         "genre"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: separate fictionaltermswithapprovedusers,6/9items designatedroom, nooriginalremoval/copying. Exceptiononlyseparateissuedpermissiondocumentwithinitem/methodscope, noneprovided. Guideresponsiblestatecheckonly, finalapprovalactorunknown; teacherattendancehearsaynotcontractguarantee. Contemporarynotice/formalscript/specialistcomparison andfourmeaning-changingbadrewritecontrasts. Sixrequiredscope/exception/current/responsibility/hearsay/genrecriteria. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:functions/summarise_reconstruct:P",
       "taskId": "KP30:writing:01",
-      "sourceHash": "dd79cf0d1d5dbbc84af56f53901cd16ea2d3ef7915c525d7a7444860fe948585",
-      "taskHash": "4e15e957a6cd777dfc23dd586cfc18ce2bacfa2f87e04eafe475188ab91e2b3d",
+      "sourceHash": "0b3d43ad6d6b9c81446031d9351315752505abd29256bcd9ab70eec16403df04",
+      "taskHash": "9c69d3f2ba8208c9d3cee6aa61850c0f89bb7dd836244af4f4748d61ed3eafc3",
       "criterionIds": [
         "critique",
         "report",
@@ -19219,13 +19219,13 @@
         "revision",
         "audit"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: sixrequiredactualfullresponses,critique/report/presentationscript pluslearner-selectedC2original/revision/audittable. Preservecount/location/rights/duties/exception/hearsay/unknownactor, functionandunderstanding/agreement/permission distinctions. ExplicitownKP25-30selectionandbefore/aftergroundedreasons, honorification/address/titlesseparate, uncertaintyretained. Freewritingmeaning/styleunscored, noC2certification. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:functions/compare_contrast_alternatives:R",
       "taskId": "KP30:reading:02",
-      "sourceHash": "c3027ab9f223b21d861edb3967999cab3ccd82e43546bf5fe2ac56f477d91f0a",
+      "sourceHash": "04506589f6ebead5196a25489a3a1843c661fe4e8b2abb002d5bcca9fb9f1295",
       "taskHash": "2c2886bb2721bc2f45964b0f19c0d430176c03934f3ffd2240c818d78e1b8803",
       "criterionIds": [
         "scope",
@@ -19235,14 +19235,14 @@
         "hearsay",
         "genre"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: separate fictionaltermswithapprovedusers,6/9items designatedroom, nooriginalremoval/copying. Exceptiononlyseparateissuedpermissiondocumentwithinitem/methodscope, noneprovided. Guideresponsiblestatecheckonly, finalapprovalactorunknown; teacherattendancehearsaynotcontractguarantee. Contemporarynotice/formalscript/specialistcomparison andfourmeaning-changingbadrewritecontrasts. Sixrequiredscope/exception/current/responsibility/hearsay/genrecriteria. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:functions/compare_contrast_alternatives:P",
       "taskId": "KP30:writing:01",
-      "sourceHash": "c3027ab9f223b21d861edb3967999cab3ccd82e43546bf5fe2ac56f477d91f0a",
-      "taskHash": "4e15e957a6cd777dfc23dd586cfc18ce2bacfa2f87e04eafe475188ab91e2b3d",
+      "sourceHash": "04506589f6ebead5196a25489a3a1843c661fe4e8b2abb002d5bcca9fb9f1295",
+      "taskHash": "9c69d3f2ba8208c9d3cee6aa61850c0f89bb7dd836244af4f4748d61ed3eafc3",
       "criterionIds": [
         "critique",
         "report",
@@ -19251,13 +19251,13 @@
         "revision",
         "audit"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: sixrequiredactualfullresponses,critique/report/presentationscript pluslearner-selectedC2original/revision/audittable. Preservecount/location/rights/duties/exception/hearsay/unknownactor, functionandunderstanding/agreement/permission distinctions. ExplicitownKP25-30selectionandbefore/aftergroundedreasons, honorification/address/titlesseparate, uncertaintyretained. Freewritingmeaning/styleunscored, noC2certification. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:vocabDomains/etiquette_honorific_lexis:R",
       "taskId": "KP30:listening:02",
-      "sourceHash": "90a852b5c5c26db6cb711aa56ec3030a307db9e869fa7f724a3624f3c0338e3e",
+      "sourceHash": "5e55de67ee75f2fa681c5b8f26fe1fa4309fabac7e54f066ca740084dc6d7f03",
       "taskHash": "984b253c8116b7569f1bcc379a3f571ad7ae617ef4305180bd2cce095789165f",
       "criterionIds": [
         "structure",
@@ -19265,37 +19265,37 @@
         "genre",
         "agreement"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: separate longlecture relation/act→haocontrasts→proposition/genre→honorification/source. Readingvsattention게, imperative구려2vsexclamation는구려, hage네vsnoticed네요; genresameproposition doesnotcreateequallegalauthority. Understandingnotpermission, datehearsayunknown. Fourrequiredstructure/attention/genre/agreementcriteria; prosodyandgenerationalvoice notcertified. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:vocabDomains/etiquette_honorific_lexis:P",
       "taskId": "KP30:speaking:01",
-      "sourceHash": "90a852b5c5c26db6cb711aa56ec3030a307db9e869fa7f724a3624f3c0338e3e",
-      "taskHash": "10ecf60145517a0caa0093d92cb63883df256a64a625d9ffd12630faaa161dc4",
+      "sourceHash": "5e55de67ee75f2fa681c5b8f26fe1fa4309fabac7e54f066ca740084dc6d7f03",
+      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:vocabDomains/language_metalanguage:R",
       "taskId": "KP30:reading:01",
-      "sourceHash": "caf3d294e8193f7fa3815932171eb539624351d1cf2616f9bb84a1ae647fa36b",
-      "taskHash": "6254b9bbcbe474cf11c2a9a38881ded7c52474bc86c882458f48860add70c74b",
+      "sourceHash": "cc72d5fe8f838dd940766da01ff219a3e06f6f5d46fe2bcf551a40fa68d25fc0",
+      "taskHash": "d11231ba7a7c319c9c9ac7ce98e97742895a2e70376d5fb97c3f7ca03dfcf4d5",
       "criterionIds": [
         "distance",
         "acts",
         "written",
         "limit"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: actualscenesplusoriginalmultiparagraphstoryandcritique. Traineefeelsreduceddistance, counterpartinnerstateunknown. Nonagreementcoexistswithhospitality; noera/agefabrication. Writtenplainpermissionnotcasualaddress. Criteria-basedstrength andlimitedviewpointweakness. Four requiredperspective/acts/written/limitscriteria. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:vocabDomains/language_metalanguage:P",
       "taskId": "KP30:writing:01",
-      "sourceHash": "caf3d294e8193f7fa3815932171eb539624351d1cf2616f9bb84a1ae647fa36b",
-      "taskHash": "4e15e957a6cd777dfc23dd586cfc18ce2bacfa2f87e04eafe475188ab91e2b3d",
+      "sourceHash": "cc72d5fe8f838dd940766da01ff219a3e06f6f5d46fe2bcf551a40fa68d25fc0",
+      "taskHash": "9c69d3f2ba8208c9d3cee6aa61850c0f89bb7dd836244af4f4748d61ed3eafc3",
       "criterionIds": [
         "critique",
         "report",
@@ -19304,13 +19304,13 @@
         "revision",
         "audit"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: sixrequiredactualfullresponses,critique/report/presentationscript pluslearner-selectedC2original/revision/audittable. Preservecount/location/rights/duties/exception/hearsay/unknownactor, functionandunderstanding/agreement/permission distinctions. ExplicitownKP25-30selectionandbefore/aftergroundedreasons, honorification/address/titlesseparate, uncertaintyretained. Freewritingmeaning/styleunscored, noC2certification. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:vocabDomains/fixed_expressions_collocations:R",
       "taskId": "KP30:listening:02",
-      "sourceHash": "7402ffabf2d894914268e7c0f0c4bb2198fba2224202ea7724422ad57fc431e6",
+      "sourceHash": "edd26a12c6094502e7711f37f45bf8afe8183b14a4849ae0472c50b4005563a3",
       "taskHash": "984b253c8116b7569f1bcc379a3f571ad7ae617ef4305180bd2cce095789165f",
       "criterionIds": [
         "structure",
@@ -19318,23 +19318,23 @@
         "genre",
         "agreement"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: separate longlecture relation/act→haocontrasts→proposition/genre→honorification/source. Readingvsattention게, imperative구려2vsexclamation는구려, hage네vsnoticed네요; genresameproposition doesnotcreateequallegalauthority. Understandingnotpermission, datehearsayunknown. Fourrequiredstructure/attention/genre/agreementcriteria; prosodyandgenerationalvoice notcertified. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:vocabDomains/fixed_expressions_collocations:P",
       "taskId": "KP30:speaking:01",
-      "sourceHash": "7402ffabf2d894914268e7c0f0c4bb2198fba2224202ea7724422ad57fc431e6",
-      "taskHash": "10ecf60145517a0caa0093d92cb63883df256a64a625d9ffd12630faaa161dc4",
+      "sourceHash": "edd26a12c6094502e7711f37f45bf8afe8183b14a4849ae0472c50b4005563a3",
+      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:phonology/0:R",
       "taskId": "KP30:listening:01",
       "sourceHash": "0dc39e0ecd5b5c3b42d0a44ba2f3d78598e20ac172bc388f45d9c3ec3be7260c",
-      "taskHash": "b5798165257e44245e220115eff5581d056d6bb1e8a858da1e9b6fb4f3c70e8b",
+      "taskHash": "522c5669cdd8d22fe38f3c1e5526e47ea49ef45e35ac5402f7b9501e2848c1fd",
       "criterionIds": [
         "relationship",
         "acts",
@@ -19344,16 +19344,16 @@
         "condition",
         "unknown"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: fiveactualscenes,6Wednesdayclassroom versus9Fridaymeetingroom. Hage senior-apprentice andhao equalarchivists explicitlyfictionalrolecontracts; modernintergenerationalpeers mutuallyhaeyo, casualadultfriendsbyagreement, formalpublicannouncement. Nohistoricalauthenticity/agegenderfixedvoiceclaim. Instruction/attention/invitation/exclamation distinguished; permittedlocalviewing excludescopying inallscenes. Conditional/background거들랑, thirdpersonhonorification+hearsaypreserved. Seven requiredcontext/act/scope/honorific/modern/condition/unknowncriteria. Hage/haorecognitiononly objectives, grammarPonlyboundedquotedplaylines. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:phonology/0:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "0dc39e0ecd5b5c3b42d0a44ba2f3d78598e20ac172bc388f45d9c3ec3be7260c",
-      "taskHash": "10ecf60145517a0caa0093d92cb63883df256a64a625d9ffd12630faaa161dc4",
+      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
@@ -19374,16 +19374,16 @@
       "objectiveId": "KP30:objective:phonology/1:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "10ecf60145517a0caa0093d92cb63883df256a64a625d9ffd12630faaa161dc4",
+      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:register/hage_familiar:R",
       "taskId": "KP30:listening:01",
       "sourceHash": "c8326fcbad4d1b3391d0aa6ddce2e94b4f3c711d4c1a9fbe644415726271ef8d",
-      "taskHash": "b5798165257e44245e220115eff5581d056d6bb1e8a858da1e9b6fb4f3c70e8b",
+      "taskHash": "522c5669cdd8d22fe38f3c1e5526e47ea49ef45e35ac5402f7b9501e2848c1fd",
       "criterionIds": [
         "relationship",
         "acts",
@@ -19393,14 +19393,14 @@
         "condition",
         "unknown"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: fiveactualscenes,6Wednesdayclassroom versus9Fridaymeetingroom. Hage senior-apprentice andhao equalarchivists explicitlyfictionalrolecontracts; modernintergenerationalpeers mutuallyhaeyo, casualadultfriendsbyagreement, formalpublicannouncement. Nohistoricalauthenticity/agegenderfixedvoiceclaim. Instruction/attention/invitation/exclamation distinguished; permittedlocalviewing excludescopying inallscenes. Conditional/background거들랑, thirdpersonhonorification+hearsaypreserved. Seven requiredcontext/act/scope/honorific/modern/condition/unknowncriteria. Hage/haorecognitiononly objectives, grammarPonlyboundedquotedplaylines. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:register/hao_semiformal:R",
       "taskId": "KP30:listening:01",
       "sourceHash": "c8326fcbad4d1b3391d0aa6ddce2e94b4f3c711d4c1a9fbe644415726271ef8d",
-      "taskHash": "b5798165257e44245e220115eff5581d056d6bb1e8a858da1e9b6fb4f3c70e8b",
+      "taskHash": "522c5669cdd8d22fe38f3c1e5526e47ea49ef45e35ac5402f7b9501e2848c1fd",
       "criterionIds": [
         "relationship",
         "acts",
@@ -19410,50 +19410,50 @@
         "condition",
         "unknown"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: fiveactualscenes,6Wednesdayclassroom versus9Fridaymeetingroom. Hage senior-apprentice andhao equalarchivists explicitlyfictionalrolecontracts; modernintergenerationalpeers mutuallyhaeyo, casualadultfriendsbyagreement, formalpublicannouncement. Nohistoricalauthenticity/agegenderfixedvoiceclaim. Instruction/attention/invitation/exclamation distinguished; permittedlocalviewing excludescopying inallscenes. Conditional/background거들랑, thirdpersonhonorification+hearsaypreserved. Seven requiredcontext/act/scope/honorific/modern/condition/unknowncriteria. Hage/haorecognitiononly objectives, grammarPonlyboundedquotedplaylines. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:register/haeyo_polite:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "c8326fcbad4d1b3391d0aa6ddce2e94b4f3c711d4c1a9fbe644415726271ef8d",
-      "taskHash": "10ecf60145517a0caa0093d92cb63883df256a64a625d9ffd12630faaa161dc4",
+      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:register/hapsyo_formal_business:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "c8326fcbad4d1b3391d0aa6ddce2e94b4f3c711d4c1a9fbe644415726271ef8d",
-      "taskHash": "10ecf60145517a0caa0093d92cb63883df256a64a625d9ffd12630faaa161dc4",
+      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:register/banmal_casual:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "c8326fcbad4d1b3391d0aa6ddce2e94b4f3c711d4c1a9fbe644415726271ef8d",
-      "taskHash": "10ecf60145517a0caa0093d92cb63883df256a64a625d9ffd12630faaa161dc4",
+      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:register/intimate:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "c8326fcbad4d1b3391d0aa6ddce2e94b4f3c711d4c1a9fbe644415726271ef8d",
-      "taskHash": "10ecf60145517a0caa0093d92cb63883df256a64a625d9ffd12630faaa161dc4",
+      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
       "criterionIds": [],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:register/written_plain_haeche:P",
       "taskId": "KP30:writing:01",
       "sourceHash": "c8326fcbad4d1b3391d0aa6ddce2e94b4f3c711d4c1a9fbe644415726271ef8d",
-      "taskHash": "4e15e957a6cd777dfc23dd586cfc18ce2bacfa2f87e04eafe475188ab91e2b3d",
+      "taskHash": "9c69d3f2ba8208c9d3cee6aa61850c0f89bb7dd836244af4f4748d61ed3eafc3",
       "criterionIds": [
         "critique",
         "report",
@@ -19462,29 +19462,29 @@
         "revision",
         "audit"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: sixrequiredactualfullresponses,critique/report/presentationscript pluslearner-selectedC2original/revision/audittable. Preservecount/location/rights/duties/exception/hearsay/unknownactor, functionandunderstanding/agreement/permission distinctions. ExplicitownKP25-30selectionandbefore/aftergroundedreasons, honorification/address/titlesseparate, uncertaintyretained. Freewritingmeaning/styleunscored, noC2certification. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:grammar/G6:-거들랑1:R",
       "taskId": "KP30:grammar:01",
       "sourceHash": "d97248a174600ab27c30e3270cb8e5678091317acd623ae024096d046f74ee57",
-      "taskHash": "81900422bd45351583af938d1356fba029f8d50a99db3a3601b677e3711f1df1",
+      "taskHash": "b93bcfd84e9208cb0b3f55c70991cbd9e955ef00356c6f4f2914fc55e1b1b414",
       "criterionIds": [
         "meaning"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: 거들랑1 conditional familiar request/proposal, agreedcasualpeers, event notalreadyconfirmed. Practice-only study sample, receptive use only. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
       "objectiveId": "KP30:objective:grammar/G6:-거들랑2:R",
       "taskId": "KP30:grammar:02",
       "sourceHash": "62ee8ea6012bca9f487471974e384c471f77a87c00131a918822853478d7810c",
-      "taskHash": "f1d48fcdfe262c7db647e6a82d3f4077cd7cb9d3f663d4f2ae3a8d1d10f49788",
+      "taskHash": "ffd21d88f2667e8bbbeaa6592e0e0d9e9c2491c2b18dbc87b5ab768735fd96fb",
       "criterionIds": [
         "meaning"
       ],
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: 거들랑2 sentencefinal knownbackground based on priorhearing/reading, notconditionalfuture. Practice-only study sample, receptive use only. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
     },
     {
@@ -19645,144 +19645,144 @@
       "objectiveId": "KP30:objective:grammar/G6:-거들랑1:P",
       "taskId": "KP30:production:01",
       "sourceHash": "d97248a174600ab27c30e3270cb8e5678091317acd623ae024096d046f74ee57",
-      "taskHash": "91284ff1a4c968674498d8a77754166cf0f0263cbedd548d8ff76c431dc8b33b",
+      "taskHash": "cd855f95656419de7a268045ff9af0eea7187c65699010780162159f0d6e400b",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 거들랑1 conditional familiar request/proposal, agreedcasualpeers, event notalreadyconfirmed. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP30:objective:grammar/G6:-거들랑2:P",
       "taskId": "KP30:production:02",
       "sourceHash": "62ee8ea6012bca9f487471974e384c471f77a87c00131a918822853478d7810c",
-      "taskHash": "c301924b7fae235b59cac0285ef78a7d6454da865093f26b21ce8391ede71ee0",
+      "taskHash": "4e096c12a38cc32f541347fa5e9d77161d8443a11bd4d3e65101e12c15796603",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 거들랑2 sentencefinal knownbackground based on priorhearing/reading, notconditionalfuture. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP30:objective:grammar/G6:-네1:P",
       "taskId": "KP30:production:03",
       "sourceHash": "1e1ddc8fd2708db7204606a1e03675deaf169e7cc03ee4036878dbc769c967b8",
-      "taskHash": "795b65312870fabba48b9551cf7e66d36ac92df074e5ac15354015ff460bb4aa",
+      "taskHash": "7b6c1ed4010dba6e91a881a893a8016181b3671fd69a957348df45166c2586e6",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 네1 hage declarative in explicitlyfictionalsenior-apprenticeroles, firstpersonunderstanding/custodyresolve nottaskimposedonother; distinguishnewinfone. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP30:objective:grammar/G6:-나2:P",
       "taskId": "KP30:production:04",
       "sourceHash": "e8f023a38f43548eee078f8a467d7d2b0a02bc4f118408fd2fdcb1e1a9e4f931",
-      "taskHash": "cf6d7fa657c1a5118bfe0e1fe95a625822a1c01179d63fea722ac29015348bd3",
+      "taskHash": "1bc61e68806dede9459ea8379aa9270c11cb396d8d7409b51d07dfe346bae9a0",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 나2 hage question inassignedplayroles, opinion/readingstatus queriednotasserted, agealone nolicense. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP30:objective:grammar/G6:-게3:P",
       "taskId": "KP30:production:05",
       "sourceHash": "734e3a803130c7ca9cd2853a1ef0d272c64cf592d9b4fdb8db75161e265648c8",
-      "taskHash": "58934b4272c2e9aac8ada0449fb94f1bdc0174c4b6f1a542661de4956d8d00bc",
+      "taskHash": "ed5f987d2f07978605cda1af73ba5a02aac3f80861b748386522582853be379c",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 게3 hage reading/checkinstruction inboundedplay, noapproval/copypermission/assignedfinalresponsibility. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP30:objective:grammar/G6:-게4:P",
       "taskId": "KP30:production:06",
       "sourceHash": "6656aa257a8cdb68a9957f451cdb4b5c24c384a20db33bd948cd9d98344f6fd2",
-      "taskHash": "74619ff75bed741c8b6e2e0ae711cac06edfea1f058edff0e62dd3c7f86f2dfc",
+      "taskHash": "87f8e3f67e676b334cc4e4ae533918105943d0ac68baf68f7bc6e4570b97204a",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 게4 attentioncall 이것보게/여보게 identifieschangedorder/missingname, notordertochange/delete. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP30:objective:grammar/G6:-는구만:P",
       "taskId": "KP30:production:07",
       "sourceHash": "92b0c9bf4ae7a1c30c39701d36e823ef80128ea01e0b8ccad224df076d522614",
-      "taskHash": "29682bddafb5b9ee2f0e22954448215343be04233768d92007e47e30dc0d56e2",
+      "taskHash": "1a4f2677b0ae7da2e8dbb0e8d14c2f8b404ed5cec304e119cbb468107ca08ff7",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 는구만 markedexclamation aboutcomplexity/understanding, nofixedage/gender/rank inferred. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP30:objective:grammar/G6:-는구먼:P",
       "taskId": "KP30:production:08",
       "sourceHash": "68ae1cef87a9710331dcafbe3c38ef5b59003cd0af017cb858bc75fdccdcf5e1",
-      "taskHash": "f02ec21a73655f5d3a9a9ec9e1fdc7ccd3cb0cb9fc677cfcf01e674512095860",
+      "taskHash": "41600cb162d4200a3e159ab02efe68979e3e0a2c94c4135deb643c3435daa9e7",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 는구먼 noticedmutualunderstanding/manyrecords, nofullagreement/allrecordsreviewed, nofixedpolitenessladderversus구만. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP30:objective:grammar/G6:-소:P",
       "taskId": "KP30:production:09",
       "sourceHash": "d8116b650c5c1cb2ce9a3317a688dc19e36fed414d2b7b75ceb5d3a0b3f361d3",
-      "taskHash": "b556fee06e4f602b3bd28073e060b5f071c2f79cf284f3a0d0ff44746b9f47f9",
+      "taskHash": "aaf3c94918f0c15ddcfd724255305891f4a4e4b787bc83cf9607a91d346ba8fc",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 소 haostatements infictionalequalarchivistroles preserve nonagreement/unreadpolarity, notauthority. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP30:objective:grammar/G6:-으오:P",
       "taskId": "KP30:production:10",
       "sourceHash": "d87f8fef7a4d9896260033575f6e985d3f3b06ee4b8b6ae1f8f359c4fda21f49",
-      "taskHash": "90d97ea0019c85c672ffe853f6ceddc39be210560bbba3c8acc49e3067f930df",
+      "taskHash": "9f800f56ea66e9727c498dd9430a426f5b9e055a57c6d708f329659cf99648ce",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 으오 consonantstem읽/받hao instructions inplay, noextracopypermission orreceipt-as-agreement. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP30:objective:grammar/G6:-구려2:P",
       "taskId": "KP30:production:11",
       "sourceHash": "bdb0ba9b2ca692c43c9ce595d91b35b9feefdbf42c45c971a1acc843711e0238",
-      "taskHash": "95333a55a76c513ec821b7fcc26666c562c38d89628c4a3f67faff59f0c491d2",
+      "taskHash": "b20532b77399d77f75880f677301956c6324a60a6e5900e0b2acb54831152450",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 구려2 actioninvitation enter/rest inplay, notobservationofcompletedentry/rest. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP30:objective:grammar/G6:-는구려:P",
       "taskId": "KP30:production:12",
       "sourceHash": "a498110b9cc41ac4ed42099eacc3463f0218715deea92d053454d52643ee6fa7",
-      "taskHash": "3262ca3a077e0e93d6742be15e6edb307a195cd2911cde38850f7894362b9c6e",
+      "taskHash": "124fcd81b445aea48c1b7f1da0069140b3920721ae0e8d6774e5a2d935eb68a7",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 는구려 exclamationofunderstanding/lengthening inplay, notcommandtounderstand/prolong. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP30:objective:grammar/G6:-그려:P",
       "taskId": "KP30:production:13",
       "sourceHash": "ac5d9926f82cbd8e2547fccaf53137608dcc07acdeec585628ced3b5ac17a014",
-      "taskHash": "2db633664d0569fd1ea86a8bc70c75a1b2e66d22aa8e4ee4832f1c530493d552",
+      "taskHash": "6e52c680cb4f730dfd9e4fc14c12bee357d13ae940a0b1c8befd514638496353",
       "criterionIds": [
         "sentence"
       ],
       "reviewer": "Codex",
-      "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE bounded production checked: 그려 hagesofteningappendage inplay, understandingnotagreement/approval. Held-out conditions and critical contrast, unknown alternate wording unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
+      "rationaleKo": "과제에 제시된 작품 속 표현의 뜻을 해석하고, 지정된 현대 상황에 맞게 한국어 한 문장으로 바꿔 쓴다. 두 자료의 허용 답안이 이러한 전환을 평가한다."
     },
     {
       "objectiveId": "KP30:objective:grammar/G2:-네:P",

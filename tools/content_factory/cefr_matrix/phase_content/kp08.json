@@ -3073,75 +3073,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "에게로 문장 만들기",
-        "en": "에게로: write a sentence",
-        "de": "에게로: einen Satz bilden"
+        "ko": "에게로 · 오늘 쓰는 말로 바꾸기",
+        "en": "에게로 · Rephrase in modern Korean",
+        "de": "에게로 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "에게로는 사람을 향한 이동 방향이에요. 그 사람에게서 온다는 출처와 구별해요.",
-        "en": "에게로 marks movement toward a person, not movement from that person.",
-        "de": "에게로 bezeichnet Bewegung auf eine Person zu, nicht von ihr weg."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "아이가 엄마에게로 갔어요."
+        "아이가 엄마한테 갔어요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "이동 주체: 아이 / 향하는 사람: 엄마 / 가다 / 에게로 / 과거 해요체",
+        "sourceKo": "비교할 표현: “아이가 엄마에게로 갔어요.”\n어느 쪽으로 갔는지 친구에게 해요체로 알려 주세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "아이가 엄마에게로 갔어요."
+              "아이가 엄마한테 갔어요.",
+              "아이가 엄마 쪽으로 갔어요."
             ],
             "rejectedAnswers": [
-              "엄마가 아이에게로 갔어요."
+              "아이가 엄마한테서 왔어요."
             ],
             "explanation": {
-              "ko": "예: 아이가 엄마에게로 갔어요. 의미가 다른 예: 엄마가 아이에게로 갔어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 아이가 엄마에게로 갔어요. Meaning or register error: 엄마가 아이에게로 갔어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 아이가 엄마에게로 갔어요. Fehler bei Bedeutung oder Register: 엄마가 아이에게로 갔어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “아이가 엄마한테 갔어요.”",
+              "en": "One possible answer is “아이가 엄마한테 갔어요.”",
+              "de": "Eine mögliche Antwort lautet „아이가 엄마한테 갔어요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "이동 주체: 민수 / 향하는 사람: 친구 / 가다 / 에게로 / 과거 해요체",
+        "sourceKo": "비교할 표현: “민수가 친구에게로 갔어요.”\n어느 쪽으로 갔는지 친구에게 해요체로 알려 주세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "민수가 친구에게로 갔어요."
+              "민수는 친구한테 갔어요.",
+              "민수가 친구 쪽으로 갔어요."
             ],
             "rejectedAnswers": [
-              "친구가 민수에게로 갔어요."
+              "친구가 민수한테 왔어요."
             ],
             "explanation": {
-              "ko": "예: 민수가 친구에게로 갔어요. 의미가 다른 예: 친구가 민수에게로 갔어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 민수가 친구에게로 갔어요. Meaning or register error: 친구가 민수에게로 갔어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 민수가 친구에게로 갔어요. Fehler bei Bedeutung oder Register: 친구가 민수에게로 갔어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “민수는 친구한테 갔어요.”",
+              "en": "One possible answer is “민수는 친구한테 갔어요.”",
+              "de": "Eine mögliche Antwort lautet „민수는 친구한테 갔어요.“"
             }
           }
         ]

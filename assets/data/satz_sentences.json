@@ -19541,9 +19541,9 @@
     {
       "id": "satz_a1_0291",
       "level": "a1",
-      "targetKo": "조심히 가세요.",
-      "promptDe": "Kommen Sie gut an.",
-      "promptEn": "Take care on your way.",
+      "targetKo": "집에 조심히 가세요.",
+      "promptDe": "Kommen Sie gut nach Hause.",
+      "promptEn": "Get home safely.",
       "distractors": [
         "안녕하세요",
         "감사합니다"
@@ -34707,28 +34707,28 @@
       "id": "satz_a1_0719",
       "sourceVocabId": "vocab_a1_0804",
       "vocabKo": "어디",
-      "targetKo": "화장실은 어디예요?",
+      "targetKo": "가까운 화장실은 어디예요?",
       "distractors": [
-        "내예요",
-        "제예요"
+        "약국은",
+        "언제예요"
       ],
       "level": "a1",
-      "promptDe": "Wo ist die Toilette?",
-      "promptEn": "Where is the bathroom?",
+      "promptDe": "Wo ist die nächste Toilette?",
+      "promptEn": "Where is the nearest restroom?",
       "courseUnitId": "a1_08_clarify_repair"
     },
     {
       "id": "satz_a1_0720",
       "sourceVocabId": "vocab_a1_0805",
       "vocabKo": "언제",
-      "targetKo": "생일이 언제예요?",
+      "targetKo": "생일 파티는 언제예요?",
       "distractors": [
-        "내예요",
-        "무엇이에요"
+        "공연은",
+        "어디예요"
       ],
       "level": "a1",
-      "promptDe": "Wann haben Sie Geburtstag?",
-      "promptEn": "When is your birthday?",
+      "promptDe": "Wann ist die Geburtstagsfeier?",
+      "promptEn": "When is the birthday party?",
       "courseUnitId": "a1_08_clarify_repair"
     },
     {

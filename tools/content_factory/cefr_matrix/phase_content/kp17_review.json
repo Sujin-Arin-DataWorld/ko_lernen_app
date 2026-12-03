@@ -16,7 +16,7 @@
     },
     {
       "taskId": "KP17:production:01",
-      "sha256": "ed6454f1261952aed56752f7561acd74fcf8b7f3759e4965a6a693517bcf1f15",
+      "sha256": "c2e3b5514fc75dd90af89088ca05da005b9beaa904ecbcfe27b30cac74f8abc8",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -25,7 +25,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Direct 어라 imperative only in explicit fictional teacher/student scene; quoted line is not actor’s new instruction or general peer register. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품·기사·대화의 표현을 읽고, 주어진 현대 상황에 맞게 의미를 보존해 바꾸는 답안 2개를 연습·평가별로 확인했다."
     },
     {
       "taskId": "KP17:grammar:02",
@@ -94,7 +94,7 @@
     },
     {
       "taskId": "KP17:production:04",
-      "sha256": "c780d605384fd3cb6c3577a852cfbb0aab75cac6c89e28560e0a0973b548d4f3",
+      "sha256": "fb5a9aabc104b68ff78f4b3fb4f3cfd5cb21b60762c63a62183df5b5feb2e21c",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -103,7 +103,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Final 게? asks action intent in agreed casual friendship, not command or causative construction. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품·기사·대화의 표현을 읽고, 주어진 현대 상황에 맞게 의미를 보존해 바꾸는 답안 2개를 연습·평가별로 확인했다."
     },
     {
       "taskId": "KP17:grammar:05",

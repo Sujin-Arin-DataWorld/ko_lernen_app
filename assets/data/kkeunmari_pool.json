@@ -16,7 +16,7 @@
       "ledger": "tools/content_factory/review/kkeunmari_editorial_revisions_20261002.json",
       "reviewedRuntimeEntries": 220,
       "quarantinedEntries": 66,
-      "englishCoverage": "Complete for all 1,843 eligible offline noun prompts reviewed in December 2026.",
+      "englishCoverage": "Complete for all 1,843 entries in the offline noun pool reviewed in December 2026, including learner-initiated words.",
       "humanApprovalClaim": false,
       "nounGlosses": "tools/content_factory/review/kkeunmari_noun_glosses.tsv"
     }
@@ -127,10 +127,12 @@
       "first": "당",
       "last": "신",
       "level": "A1",
-      "german": "du",
+      "german": "du (unter Eheleuten; gegenüber Fremden kann es schroff klingen)",
       "topic": "",
       "next_count": 20,
-      "is_dead_end": false
+      "is_dead_end": false,
+      "english": "you (between spouses; can sound confrontational with strangers)",
+      "learnerInitiated": true
     },
     {
       "word": "하고",
@@ -608,10 +610,12 @@
       "first": "자",
       "last": "네",
       "level": "A1",
-      "german": "Du",
+      "german": "du (besonders von Älteren zu Jüngeren oder unter alten Freunden)",
       "topic": "",
       "next_count": 1,
-      "is_dead_end": false
+      "is_dead_end": false,
+      "english": "you (especially from an older speaker to a younger adult or between old friends)",
+      "learnerInitiated": true
     },
     {
       "word": "사실",
@@ -921,10 +925,12 @@
       "first": "여",
       "last": "보",
       "level": "A1",
-      "german": "Liebling",
+      "german": "Schatz (Anrede unter Eheleuten)",
       "topic": "",
       "next_count": 30,
-      "is_dead_end": false
+      "is_dead_end": false,
+      "english": "darling (used to address a spouse)",
+      "learnerInitiated": true
     },
     {
       "word": "조금",
@@ -2877,7 +2883,8 @@
       "topic": "",
       "next_count": 29,
       "is_dead_end": false,
-      "english": "Your Majesty (historical address to a monarch)"
+      "english": "Your Majesty (historical address to a monarch)",
+      "learnerInitiated": true
     },
     {
       "word": "발사",
@@ -3027,11 +3034,12 @@
       "first": "폐",
       "last": "하",
       "level": "A1",
-      "german": "Eure Majestät",
+      "german": "Eure Majestät (Anrede für Monarchen)",
       "topic": "",
       "next_count": 29,
       "is_dead_end": false,
-      "english": "Your Majesty"
+      "english": "Your Majesty (address to a monarch)",
+      "learnerInitiated": true
     },
     {
       "word": "인생",
@@ -5442,11 +5450,12 @@
       "first": "각",
       "last": "하",
       "level": "A1",
-      "german": "Exzellenz (förmliche Anrede)",
+      "german": "Exzellenz (protokollarische Anrede für hohe Amtsträger)",
       "topic": "",
       "next_count": 29,
       "is_dead_end": false,
-      "english": "Your Excellency"
+      "english": "Your Excellency (formal address for a high-ranking official)",
+      "learnerInitiated": true
     },
     {
       "word": "차고",
@@ -8717,10 +8726,12 @@
       "first": "니",
       "last": "들",
       "level": "A1",
-      "german": "Ihr",
+      "german": "ihr (umgangssprachlich, sehr vertraut)",
       "topic": "",
       "next_count": 0,
-      "is_dead_end": true
+      "is_dead_end": true,
+      "english": "you all (very informal, familiar)",
+      "learnerInitiated": true
     },
     {
       "word": "치킨",
@@ -9318,10 +9329,12 @@
       "first": "애",
       "last": "비",
       "level": "A1",
-      "german": "Abby",
+      "german": "Vater (familiär, je nach Sprecher auch abwertend)",
       "topic": "",
       "next_count": 19,
-      "is_dead_end": false
+      "is_dead_end": false,
+      "english": "father (familiar; can sound disparaging depending on the speaker)",
+      "learnerInitiated": true
     },
     {
       "word": "감고",
@@ -13110,11 +13123,12 @@
       "first": "동",
       "last": "무",
       "level": "A1",
-      "german": "Kamerad",
+      "german": "Gefährte oder Gefährtin; in Nordkorea auch als Anrede",
       "topic": "",
       "next_count": 14,
       "is_dead_end": false,
-      "english": "companion or comrade"
+      "english": "companion; also used as a form of address in North Korea",
+      "learnerInitiated": true
     },
     {
       "word": "의학",
@@ -13349,7 +13363,8 @@
       "topic": "",
       "next_count": 6,
       "is_dead_end": false,
-      "english": "wife (familiar, can sound dismissive)"
+      "english": "wife (familiar, can sound dismissive)",
+      "learnerInitiated": true
     },
     {
       "word": "감기",
@@ -14652,7 +14667,8 @@
       "topic": "",
       "next_count": 0,
       "is_dead_end": true,
-      "english": "lady of the house (historical honorific)"
+      "english": "lady of the house (historical honorific)",
+      "learnerInitiated": true
     },
     {
       "word": "윌리엄스",
@@ -18089,11 +18105,12 @@
       "first": "마",
       "last": "마",
       "level": "A2",
-      "german": "Majestät",
+      "german": "Eure Hoheit (historische Anrede am koreanischen Hof)",
       "topic": "",
       "next_count": 35,
       "is_dead_end": false,
-      "english": "historical form of address for royalty"
+      "english": "Your Highness (historical address at the Korean royal court)",
+      "learnerInitiated": true
     },
     {
       "word": "모임",
@@ -18777,11 +18794,11 @@
       "first": "어",
       "last": "신",
       "level": "A2",
-      "german": "Senioren",
+      "german": "älterer Mensch (respektvolle Bezeichnung oder Anrede)",
       "topic": "",
       "next_count": 20,
       "is_dead_end": false,
-      "english": "older person (respectful)"
+      "english": "older person (respectful reference or address)"
     },
     {
       "word": "가려",
@@ -22316,7 +22333,8 @@
       "topic": "",
       "next_count": 0,
       "is_dead_end": true,
-      "english": "young lady (historical form of address)"
+      "english": "young lady (historical form of address)",
+      "learnerInitiated": true
     },
     {
       "word": "압박",

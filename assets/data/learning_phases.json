@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "sourceSha256": "b61c70b52e7f773c76336c5ab65638ca4c1af2d39fcf2f26f6793d06333a64d9",
+  "sourceSha256": "cc562eb5b5b61221726c88fd432f3c33e1e3bfe2f0003870679564e85f099829",
   "coverage": "phase_tasks_partial",
   "phases": [
     {
@@ -1768,9 +1768,9 @@
         "de": "Sprechstile nach Beziehung, Generation und Situation wechseln"
       },
       "goal": {
-        "ko": "하게체·하오체·현대 일상체의 관계적 의미를 해석하고 상황에 맞는 현대 표현으로 바꾸거나 제한된 역할극에서 의도적으로 사용한다.",
-        "en": "Interpret the relational meanings of hage, hao and modern everyday styles, adapting them to modern contexts or using them deliberately in bounded role-play.",
-        "de": "Die Beziehungsbedeutung von Hage-, Hao- und heutigen Alltagsstilen deuten und sie zeitgemäß umformulieren oder in begrenzten Rollenspielen gezielt einsetzen."
+        "ko": "작품 속 하게체와 하오체에서 인물 관계와 말의 의도를 읽고, 같은 뜻을 오늘의 친구·동료·청중에게 어울리는 말로 전한다.",
+        "en": "Interpret relationships and intentions in fictional hage and hao dialogue, then convey the same meaning to friends, colleagues and audiences in present-day Korean.",
+        "de": "Beziehungen und Absichten in literarischen Hage- und Hao-Dialogen deuten und denselben Sinn im heutigen Koreanisch für Freunde, Kollegen und Publikum ausdrücken."
       },
       "practiceFocus": {
         "ko": "서로 다른 기억과 관계의 관점을 조정하기",
@@ -1824,6 +1824,6 @@
       "taskCoverage": "partial"
     }
   ],
-  "phaseTaskSourceSha256": "595a070ac324db3d60e00fcdfd3bad87dec22713dd01d9f146b500c6bf173bbc",
+  "phaseTaskSourceSha256": "2e472b1d73ffb9f4b67b08f764e598b32cf74f7ac3facd4376326ce7ef59fb5e",
   "stepsSourceSha256": "ae3f334270ef3daad66126ed1e5d19fb8532c7d590000fd57ade825cccd9a9e4"
 }

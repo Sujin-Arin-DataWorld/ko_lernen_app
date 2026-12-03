@@ -1,12 +1,12 @@
 """KP30 marked historical-role registers and modern meaning-preserving transfer."""
-from phase_task_authoring import choice, free_text, grammar_task, loc, packet, task, write_source
+from phase_task_authoring import choice, free_text, grammar_task, loc, packet, register_recasts, task, write_source
 from author_phase_a1_production import production
 
 
 def kp30():
     rows=[
-      ('G6:-거들랑1',loc('친밀한 말에서 조건을 붙여 부탁해요. 조건이 이미 성립했다고 단정하지 않아요.','Attach a condition to a familiar request without assuming it is fulfilled.','Verbinde eine vertraute Bitte mit einer Bedingung, ohne deren Erfüllung vorauszusetzen.'),('[반말 합의 친구] 소식을 듣거들랑 나에게도 알려 줘.','소식을 들을 경우 알림 부탁','이미 소식을 들었다는 확정'),('[반말 합의 친구] 시간이 나거들랑 같이 확인하자.','시간이 날 경우 공동 확인 제안','반드시 지금 확인하라는 명령')),
-      ('G6:-거들랑2',loc('상대가 모르던 배경을 친밀하게 보태는 종결 용례예요. 조건 연결과 구별합니다.','Add background the listener may not know in a familiar sentence-final use, distinct from a conditional connective.','Ergänze vertraulich möglicherweise unbekannten Hintergrund am Satzende, anders als bei der Bedingungsverknüpfung.'),('[반말 합의 친구] 나도 그 사정은 잘 알거들랑. 어제 직접 들었어.','화자의 앎을 배경으로 제시','앞으로 알게 되면이라는 조건'),('[반말 합의 친구] 나도 그 기록을 읽었거들랑. 그래서 질문하는 거야.','이미 읽은 경험을 배경으로 제시','아직 읽지 않았다고 진술')),
+      ('G6:-거들랑1',loc('작품 속 부탁에 붙은 조건을 읽어요. 오늘 친구에게는 “소식 들으면 나한테도 알려 줘.”처럼 말해요.','Identify the condition in this fictional line. With a friend today, you could say “소식 들으면 나한테도 알려 줘.”','Erkenne die Bedingung in der literarischen Bitte. Unter Freunden passt heute etwa „소식 들으면 나한테도 알려 줘.“'),('[작품 속 대사] 소식을 듣거들랑 나에게도 알려 줘.','소식을 들을 경우 알림 부탁','이미 소식을 들었다는 확정'),('[작품 속 대사] 시간이 나거들랑 같이 확인하자.','시간이 날 경우 공동 확인 제안','반드시 지금 확인하라는 명령')),
+      ('G6:-거들랑2',loc('작품 속 인물이 이미 아는 사정을 덧붙여요. 오늘 친구에게는 “나도 그 사정은 잘 알거든.”처럼 말해요.','The character offers background at the end of the sentence. With a friend today, you could say “나도 그 사정은 잘 알거든.”','Die Figur erklärt am Satzende einen Hintergrund. Unter Freunden passt heute etwa „나도 그 사정은 잘 알거든.“'),('[작품 속 대사] 나도 그 사정은 잘 알거들랑. 어제 직접 들었어.','화자의 앎을 배경으로 제시','앞으로 알게 되면이라는 조건'),('[작품 속 대사] 나도 그 기록을 읽었거들랑. 그래서 질문하는 거야.','이미 읽은 경험을 배경으로 제시','아직 읽지 않았다고 진술')),
       ('G6:-네1',loc('이 역할극의 하게체 평서형입니다. 관계·주변 말과 함께 읽으며 새 정보 감탄 네와 표기만으로 합치지 않아요.','A hage declarative in this role-play. Read its relationship and surrounding speech, not merely the spelling shared with exclamatory 네.','Ein Hage-Aussagesatz im Rollenspiel. Beachte Beziehung und Umgebung statt nur die gleiche Schreibung wie beim Ausruf 네.'),('[극중 선임 기록관→견습 기록관, 하게체 관계 설정] 나는 그 설명을 이해하겠네.','극중 하게체 이해 진술','처음 본 비를 감탄하는 해요체'),('[같은 극중 관계] 그 자료는 내가 보관하겠네.','극중 화자의 보관 의지 진술','견습에게 보관 의무 전가')),
       ('G6:-나2',loc('설정된 하게체 관계에서 정보나 생각을 묻습니다. 나이가 많다는 이유만으로 누구에게나 쓰지 않아요.','Ask for information or views within the specified hage relationship, not automatically on grounds of age.','Frage innerhalb der festgelegten Hage-Beziehung nach Information oder Meinung, nicht automatisch aufgrund des Alters.'),('[극중 선임→견습] 자네는 어떻게 생각하나?','상대 생각을 묻는 하게체 질문','상대 동의를 이미 확정'),('[극중 선임→견습] 자네는 이 자료를 읽었나?','상대 독서 여부 질문','읽었다는 사실 보고')),
       ('G6:-게3',loc('극중 하게체 명령입니다. 읽기 지시를 승인·복제 권한으로 넓히지 않으며 현대 동료에게는 상황에 맞게 다시 표현해요.','A hage instruction in the play. Do not extend reading into approval or copying authority; recast for a contemporary peer.','Eine Hage-Anweisung im Stück. Erweitere Lesen nicht zu Genehmigungs- oder Kopierbefugnis und formuliere für heutige Kollegen um.'),('[극중 선임→견습] 이 자료부터 읽어 보게. 승인 여부는 별도일세.','읽기 지시, 승인 별도','읽으면 승인까지 완료'),('[극중 선임→견습] 이 항목부터 확인하게. 담당 결정은 아직 없네.','항목 확인 지시, 담당 미결','확인 지시로 담당 확정')),
@@ -23,25 +23,80 @@ def kp30():
       ('G1:-으시-',loc('청자와 반말·해요체로 말하더라도 제삼자 높임을 따로 유지합니다. 높임과 출처·확신도 별개예요.','Maintain third-person subject honorification independently of casual or polite address. Honorification is also separate from source and certainty.','Erhalte die Subjekthonorifikation für Dritte unabhängig von vertrauter oder höflicher Anrede. Auch Quelle und Gewissheit bleiben davon getrennt.'),('[반말 합의 친구] 선생님이 오셨어. 내가 직접 뵈었어.','친구에게 반말, 선생님 높임과 직접 경험','친구에게 반말이므로 선생님 높임도 없음'),('[새 동료에게] 선생님이 기다리신다고 들었어요. 직접 확인한 것은 아니에요.','해요체와 제삼자 높임, 전언 유지','직접 기다림을 확인한 사실')),
     ]
     tasks=[grammar_task('KP30',i,*r) for i,r in enumerate(rows,1)]
-    prod=[
-      ('G6:-거들랑1',('반말 합의 친구 / 소식 듣게 되면 내게도 알림 부탁 / 듣거들랑','소식을 듣거들랑 나에게도 알려 줘.','이미 소식을 들었으니 지금 보고해.'),('반말 합의 친구 / 시간 나면 같이 확인 제안 / 나거들랑','시간이 나거들랑 같이 확인하자.','반드시 지금 확인해.')),
-      ('G6:-거들랑2',('반말 합의 친구 / 나도 그 사정 잘 앎 배경 / 알거들랑','나도 그 사정은 잘 알거들랑.','앞으로 그 사정을 알게 되면 말할게.'),('반말 합의 친구 / 나도 그 기록 읽은 경험 배경 / 읽었거들랑','나도 그 기록을 읽었거들랑.','그 기록을 아직 읽지 않았어.')),
-      ('G6:-네1',('극중 선임→견습 대사 재현만 / 나 그 설명 이해 / 이해하겠네','나는 그 설명을 이해하겠네.','상대는 그 설명에 반드시 동의해야 한다.'),('극중 선임→견습 대사 재현만 / 그 자료 내가 보관 의지 / 보관하겠네','그 자료는 내가 보관하겠네.','그 자료는 자네가 반드시 보관해야 하네.')),
-      ('G6:-나2',('극중 선임→견습 대사만 / 자네 생각 묻기 / 생각하나','자네는 어떻게 생각하나?','자네는 이미 동의했네.'),('극중 선임→견습 대사만 / 자네 이 자료 읽었는지 / 읽었나','자네는 이 자료를 읽었나?','자네는 이 자료를 읽었네.')),
-      ('G6:-게3',('극중 선임→견습 대사만 / 이 자료 먼저 읽기 지시 / 읽어 보게','이 자료부터 읽어 보게.','이 자료의 사용을 승인하네.'),('극중 선임→견습 대사만 / 이 항목 먼저 확인 지시 / 확인하게','이 항목부터 확인하게.','자네를 최종 담당자로 정하네.')),
-      ('G6:-게4',('극중 선임→견습 주의 환기 / 이것 보게 / 순서 바뀜','이것 보게, 순서가 바뀌었네.','이 순서를 지금 바꾸게.'),('극중 선임→견습 주의 환기 / 여보게 / 이름 빠짐','여보게, 이름이 빠졌네.','그 이름을 지금 삭제하게.')),
-      ('G6:-는구만',('극중 표시적 감탄 대사만 / 생각보다 일 복잡 / 복잡하구만','생각보다 일이 복잡하구만.','이 일이 앞으로 반드시 복잡해져야 하네.'),('극중 표시적 감탄 대사만 / 이제 내용 이해 / 이해하는구만','이제 내용을 이해하는구만.','지금 반드시 내용을 이해하게.')),
-      ('G6:-는구먼',('극중 감탄 대사만 / 이제 서로 뜻 통함 / 통하는구먼','이제야 서로 뜻이 통하는구먼.','모든 실행안에 동의가 끝났네.'),('극중 감탄 대사만 / 생각보다 기록 많음 / 많구먼','생각보다 기록이 많구먼.','모든 기록 검토를 끝냈네.')),
-      ('G6:-소',('극중 동등한 기록관 둘 하오체 대사만 / 나 그 의견 동의 안 함 / 않소','나는 그 의견에 동의하지 않소.','나는 그 의견에 동의하오.'),('극중 동등한 기록관 둘 하오체 대사만 / 나 그 자료 아직 안 읽음 / 않았소','나는 그 자료를 아직 읽지 않았소.','나는 그 자료를 모두 읽었소.')),
-      ('G6:-으오',('극중 하오체 읽기 지시 대사만 / 이 책 먼저 읽다 / 읽으오','이 책을 먼저 읽으오.','이 책을 복제해도 좋소.'),('극중 하오체 받기 지시 대사만 / 이 쪽지 먼저 받다 / 받으오','이 쪽지를 먼저 받으오.','이 쪽지를 받았으니 동의가 확정되었소.')),
-      ('G6:-구려2',('극중 하오체 권유 대사만 / 날 추움 / 어서 들어오다 / 들어오구려','날이 추우니 어서 들어오구려.','이미 안으로 들어왔구려.'),('극중 하오체 권유 대사만 / 잠시 쉬어 가다 / 가구려','잠시 쉬어 가구려.','이미 쉼이 끝났구려.')),
-      ('G6:-는구려',('극중 하오체 감탄 대사만 / 이제 까닭 알게 됨 / 알겠구려','이제야 까닭을 알겠구려.','지금 그 까닭을 알아내시오.'),('극중 하오체 감탄 대사만 / 생각보다 이야기 길어짐 / 길어지는구려','생각보다 이야기가 길어지는구려.','이야기를 더 길게 하시오.')),
-      ('G6:-그려',('극중 하게체 부드러운 언급 대사만 / 오늘 이야기 길어짐 / 길어졌네그려','오늘은 이야기가 길어졌네그려.','새 시행안을 승인하네.'),('극중 하게체 부드러운 언급 대사만 / 자네 뜻 이해 / 알겠네그려','자네 뜻은 알겠네그려.','자네 안에 전면 동의하네.')),
-      ('G2:-네',('현대 해요체 새로 본 비 감탄 / 밖에 비 오다 / 오네요','밖에 비가 오네요.','비가 오도록 하세요.'),('현대 해요체 열린 문 새로 봄 감탄 / 문 열려 있다 / 있네요','문이 열려 있네요.','제가 문을 열었어요.')),
-      ('G5:-네2',('반말 합의 친구에게 고요함 평가 / 이렇게 조용할 수가 없다 / 없네','이렇게 조용할 수가 없네!','여기는 전혀 조용하지 않네.'),('반말 합의 친구에게 꼼꼼함 긍정 평가 / 생각보다 꼼꼼하다 / 하네','생각보다 꼼꼼하네!','생각보다 전혀 꼼꼼하지 않네.')),
-      ('G1:-으시-',('반말 합의 친구에게 제삼자 선생님 높임 / 오셨음 / 내가 직접 뵘','선생님이 오셨어. 내가 직접 뵈었어.','선생님이 오신다고 들었지만 직접 보지는 못했어.'),('새 동료 해요체 / 선생님 기다린다는 전언 높임 / 직접 확인 아님','선생님이 기다리신다고 들었어요. 직접 확인한 것은 아니에요.','선생님이 기다리시는 것을 직접 확인했어요.')),
+    recasts = [
+        ('G6:-거들랑1', '친한 친구에게 조건을 붙여 부탁하거나 제안하세요. 평소 쓰는 반말로 쓰세요.',
+         ('소식을 듣거들랑 나에게도 알려 줘.',
+          ('소식 들으면 나한테도 알려 줘.', '소식 들으면 나한테도 말해 줘.'), '지금 당장 나한테 알려 줘.'),
+         ('시간이 나거들랑 같이 확인하자.',
+          ('시간 나면 같이 확인하자.', '시간 되면 같이 확인해 보자.'), '지금 당장 같이 확인해야 해.')),
+        ('G6:-거들랑2', '친구에게 이미 알고 있는 사정을 설명하는 장면이에요. 평소 쓰는 반말로 쓰세요.',
+         ('나도 그 사정은 잘 알거들랑.',
+          ('나도 그 사정은 잘 알거든.', '나도 무슨 사정인지 잘 알아.'), '나는 그 사정을 아직 몰라.'),
+         ('나도 그 기록을 읽었거들랑.',
+          ('나도 그 기록을 읽어 봤거든.', '나도 그 기록을 읽었거든.'), '난 아직 그 기록을 안 읽었어.')),
+        ('G6:-네1', '오늘 처음 함께 일하는 동료에게 자신의 생각이나 의사를 해요체로 전하세요.',
+         ('나는 그 설명을 이해하겠네.',
+          ('무슨 말인지 알겠어요.', '설명하신 내용은 이해했어요.'), '그 설명은 전혀 이해하지 못했어요.'),
+         ('그 자료는 내가 보관하겠네.',
+          ('그 자료는 제가 보관할게요.', '그 자료는 제가 보관해 둘게요.'), '그 자료는 직접 보관하세요.')),
+        ('G6:-나2', '처음 만난 동료에게 의견이나 읽어 본 경험을 물어보세요. 해요체로 쓰세요.',
+         ('자네는 어떻게 생각하나?',
+          ('어떻게 생각하세요?', '어떻게 생각하시는지 궁금해요.'), '이미 동의하셨어요.'),
+         ('자네는 이 자료를 읽었나?',
+          ('이 자료 읽어 보셨어요?', '이 자료를 읽으셨어요?'), '이 자료를 꼭 읽어 주세요.')),
+        ('G6:-게3', '함께 일하는 동료에게 먼저 해 달라는 일을 해요체로 부탁하세요.',
+         ('이 자료부터 읽어 보게.',
+          ('이 자료부터 읽어 주세요.', '이 자료부터 읽어 봐 주세요.'), '이 자료를 쓰셔도 돼요.'),
+         ('이 항목부터 확인하게.',
+          ('이 항목부터 확인해 주세요.', '먼저 이 항목을 확인해 주세요.'), '이 항목은 이미 확인했어요.')),
+        ('G6:-게4', '동료의 주의를 끌고 방금 눈에 띈 점을 해요체로 알려 주세요.',
+         ('이것 보게, 순서가 바뀌었네.',
+          ('여기 보세요, 순서가 바뀌었어요.', '잠깐만요, 순서가 바뀌었네요.'), '지금 순서를 바꿔 주세요.'),
+         ('여보게, 이름이 빠졌네.',
+          ('잠깐만요, 이름이 빠졌어요.', '여기 보세요, 이름이 빠졌네요.'), '이 이름을 빼 주세요.')),
+        ('G6:-는구만', '대사의 ‘-구만’은 ‘-구먼’의 비표준 구어형이에요. 같은 감탄을 오늘 친구에게 할 법한 반말로 표현하세요.',
+         ('생각보다 일이 복잡하구만.',
+          ('일이 생각보다 복잡하네.', '생각보다 일이 복잡하구나.'), '생각보다 일이 단순하네.'),
+         ('이제 내용을 이해하는구만.',
+          ('이제 내용을 이해하는구나.', '이제 무슨 말인지 알겠구나.'), '지금 이 내용을 이해해야 해.')),
+        ('G6:-는구먼', '새롭게 깨달은 점을 동료에게 해요체로 전하세요.',
+         ('이제야 서로 뜻이 통하는구먼.',
+          ('이제야 서로 말이 통하네요.', '이제야 서로 무슨 뜻인지 알겠네요.'), '모든 제안에 동의해요.'),
+         ('생각보다 기록이 많구먼.',
+          ('생각보다 기록이 많네요.', '기록이 생각했던 것보다 많네요.'), '기록을 다 읽었어요.')),
+        ('G6:-소', '동료에게 자신의 입장이나 상황을 해요체로 말하세요.',
+         ('나는 그 의견에 동의하지 않소.',
+          ('저는 그 의견에 동의하지 않아요.', '그 의견에는 동의하기 어려워요.'), '저도 그 의견에 동의해요.'),
+         ('나는 그 자료를 아직 읽지 않았소.',
+          ('저는 그 자료를 아직 안 읽었어요.', '그 자료는 아직 읽어 보지 않았어요.'), '그 자료를 다 읽었어요.')),
+        ('G6:-으오', '동료에게 무엇을 먼저 해 달라고 요청하는지 해요체로 쓰세요.',
+         ('이 책을 먼저 읽으오.',
+          ('이 책을 먼저 읽어 주세요.', '이 책부터 읽어 주세요.'), '이 책을 복사해 주세요.'),
+         ('이 쪽지를 먼저 받으오.',
+          ('이 쪽지를 먼저 받아 주세요.', '먼저 이 쪽지를 받아 주세요.'), '먼저 쪽지에 답을 써 주세요.')),
+        ('G6:-구려2', '손님을 맞으며 해요체로 따뜻하게 권해 보세요.',
+         ('날이 추우니 어서 들어오구려.',
+          ('날이 추우니까 어서 들어오세요.', '밖이 추우니 얼른 들어오세요.'), '이미 안에 들어오셨네요.'),
+         ('잠시 쉬어 가구려.',
+          ('잠깐 쉬었다 가세요.', '잠시 쉬고 가세요.'), '벌써 쉬고 가셨네요.')),
+        ('G6:-는구려', '동료와 이야기하면서 새로 알게 된 사실을 해요체로 표현하세요.',
+         ('이제야 까닭을 알겠구려.',
+          ('이제야 이유를 알겠네요.', '이제야 왜 그랬는지 알겠어요.'), '지금 그 이유를 알아내 주세요.'),
+         ('생각보다 이야기가 길어지는구려.',
+          ('생각보다 이야기가 길어지네요.', '얘기가 생각보다 길어지네요.'), '이야기를 더 길게 해 주세요.')),
+        ('G6:-그려', '동료에게 대화를 돌아보며 부드럽게 한마디 건네세요. 해요체로 쓰세요.',
+         ('오늘은 이야기가 길어졌네그려.',
+          ('오늘은 얘기가 좀 길어졌네요.', '오늘 이야기가 길어졌네요.'), '오늘 말씀하신 안을 승인할게요.'),
+         ('자네 뜻은 알겠네그려.',
+          ('무슨 뜻인지 알겠어요.', '어떤 뜻으로 하신 말씀인지 알겠어요.'), '말씀하신 안에 전적으로 동의해요.')),
     ]
-    tasks+=production('KP30',tasks,prod)
+    tasks += register_recasts('KP30', recasts)
+    prod=[
+      ('G2:-네',('현대 해요체 새로 본 비 감탄 / 밖에 비 오다 / 오네요',('밖에 비가 오네요.', '밖에 지금 비가 오네요.'),'비가 오도록 하세요.'),('현대 해요체 열린 문 새로 봄 감탄 / 문 열려 있다 / 있네요',('문이 열려 있네요.', '문은 열려 있네요.'),'제가 문을 열었어요.')),
+      ('G5:-네2',('반말 합의 친구에게 고요함 평가 / 이렇게 조용할 수가 없다 / 없네',('이렇게 조용할 수가 없네!', '이렇게까지 조용할 수가 없네!'),'여기는 전혀 조용하지 않네.'),('반말 합의 친구에게 꼼꼼함 긍정 평가 / 생각보다 꼼꼼하다 / 하네',('생각보다 꼼꼼하네!', '생각했던 것보다 꼼꼼하네!'),'생각보다 전혀 꼼꼼하지 않네.')),
+      ('G1:-으시-',('반말 합의 친구에게 제삼자 선생님 높임 / 오셨음 / 내가 직접 뵘',('선생님이 오셨어. 내가 직접 뵈었어.', '선생님이 오셨어. 내가 직접 뵀어.'),'선생님이 오신다고 들었지만 직접 보지는 못했어.'),('새 동료 해요체 / 선생님 기다린다는 전언 높임 / 직접 확인 아님',('선생님이 기다리신다고 들었어요. 직접 확인한 것은 아니에요.', '선생님께서 기다리신다고 들었어요. 직접 확인한 건 아니에요.'),'선생님이 기다리시는 것을 직접 확인했어요.')),
+    ]
+    tasks += production('KP30', tasks, prod, start_index=14, revision=2)
     h=loc('관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.','Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.','Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis.')
     p=('가람문헌관',6,'수요일','교실')
     a=('솔빛기록관',9,'금요일','회의실')
@@ -61,9 +116,9 @@ def kp30():
 장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.
 동료 하나: 선생님이 {day}에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 {count}개는 {room}에서 볼 수 있어요. 복제는 허용되지 않아요.
 동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.
-장면 넷. 반말에 합의한 가까운 성인 친구 둘.
-친구 하나: 소식을 듣거들랑 나에게도 알려 줘. 나도 그 사정은 잘 알거들랑. 어제 설명을 들었어.
-친구 둘: 생각보다 일이 복잡하구만. 일부러 고른 말투이지 내 나이나 성별을 표시하려는 게 아니야. 이제야 서로 뜻이 통하는구먼.
+장면 넷. 가까운 친구 둘이 소식을 주고받는다.
+친구 하나: 소식 들으면 나한테도 알려 줘. 나도 그 사정은 잘 알거든. 어제 설명을 들었어.
+친구 둘: 일이 생각보다 복잡하네. 이제야 무슨 말인지 알겠어.
 친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.
 장면 다섯. 같은 내용의 공개 안내.
 발표자: 자료 {count}개는 지정된 {room}에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 {day} 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.'''
@@ -74,7 +129,7 @@ def kp30():
           choice('proposition',loc('장면들에서 유지되는 범위는?','Which scope remains across scenes?','Welcher Umfang bleibt über die Szenen erhalten?'),['지정 공간 열람 가능, 복제 불가','공손한 문체이면 복제 허용'],h),
           choice('honorific',loc('친구에게 선생님 소식을 전할 때는?','How is teacher information conveyed to a friend?','Wie wird Freunden die Lehrpersoneninformation vermittelt?'),['반말 안에서도 제삼자 높임과 전언 유지','반말이므로 높임과 전언 모두 삭제'],h),
           choice('modern',loc('세대가 다른 현대 동료의 말투 근거는?','What determines the modern colleagues’ style?','Worauf beruht der Stil heutiger Kollegen verschiedener Generationen?'),['서로 해요체로 말하기로 한 관계','연령만으로 한쪽 하게체 의무'],h),
-          choice('condition',loc('두 거들랑 용례의 차이는?','How do the two 거들랑 uses differ?','Wie unterscheiden sich die beiden 거들랑-Verwendungen?'),['소식 들을 경우의 조건 / 이미 아는 배경','둘 다 이미 소식을 들었다는 확정'],h),
+          choice('condition',loc('친구가 ‘들으면’과 ‘알거든’으로 각각 전한 뜻은?','What do 들으면 and 알거든 each convey in the conversation between friends?','Was drücken 들으면 und 알거든 im Gespräch unter Freunden jeweils aus?'),['소식 들을 경우의 조건 / 이미 아는 배경','둘 다 이미 소식을 들었다는 확정'],h),
           choice('unknown',loc('공개 안내에서 미확인 정보는?','What remains unconfirmed in the notice?','Was bleibt in der Ansage unbestätigt?'),['선생님의 실제 참석','제시된 자료 수와 열람 장소'],h),
         ],'audio')
     tasks.append(task('KP30','listening:01','listening',loc('시대극·세대 간 대화·공개 안내','Period drama, intergenerational dialogue and public notice','Historisches Spiel, Generationengespräch und öffentliche Ansage'),h,listen(p),listen(a)))
@@ -146,11 +201,17 @@ def kp30():
           free_text('audit',loc('문체·의미 감사표와 남은 해석','Style and meaning audit with open readings','Stil- und Bedeutungsprüfung mit offenen Lesarten'),rubric),
         ],'form')
     tasks.append(task('KP30','writing:01','writing',loc('비평·보고·발표와 C2 자기 감사','Critique, report, presentation and C2 self-audit','Kritik, Bericht, Vortrag und C2-Selbstprüfung'),rubric,writing(p),writing(a)))
-    speech=loc('같은 내용을 반말 합의한 가까운 사람, 처음 만난 동료, 공개 청중에게 친밀체·해요체·합쇼체로 각각 전하고 선택 이유를 설명하세요. 선생님 높임과 전언은 따로 유지합니다. 옛 대사를 듣고 현대 해요체로 지시·주의 환기·권유·감탄을 나누어 재구성합니다. 하게체·하오체를 쓴다면 명시된 극중 역할 대사로만 한정하고 나이·성별 흉내를 기준으로 삼지 않아요. 이해와 허가를 혼동한 두 참여자를 중개해 열람 범위·복제 예외·미상 승인자를 설명합니다. 공개 발표는 요점·근거·한계 순으로 하고 모르는 질문은 확인 과제로 남기세요. 모어가 다른 동료에게 한국어로 높임을 참석 보증으로, 문체 권위를 승인 권한으로 바꾼 오류를 짚습니다. 녹음·재생 후 선택권과 화행이 달라진 휴지·종결을 고쳐 다시 말하세요. 발음과 의미·문체 숙달은 별개이며 자유 의미·억양은 미채점입니다.',
-      'Convey identical content casually to an agreed close contact, politely to a new colleague and formally to an audience, explaining choices. Preserve teacher honorification and hearsay separately. Listen to older lines and recast instructions, attention calls, invitations and exclamations in modern polite style. Any hage/hao production is limited to assigned dramatic lines; age or gender imitation is no criterion. Mediate confusion between understanding and permission through inspection scope, copying exceptions and unknown approvers. Present points, grounds and limits and leave unknown questions for checking. In Korean explain to a colleague with another first language errors turning honorification into guaranteed attendance and stylistic authority into approval powers. Record, replay and revise pauses/endings that alter choice or speech act. Pronunciation is separate from meaning/register mastery; free meaning and prosody remain unscored.',
-      'Vermittle identischen Inhalt vertraulich an eine Person mit vereinbartem informellem Register, höflich an neue Kollegen und förmlich an ein Publikum und begründe die Wahl. Erhalte Lehrpersonen-Honorifikation und Hörensagen getrennt. Höre ältere Zeilen und übertrage Anweisungen, Aufmerksamkeitsrufe, Einladungen und Ausrufe in modernen höflichen Stil. Eigene Hage/Hao-Formen bleiben auf zugewiesene Bühnenzeilen begrenzt; Alters- oder Geschlechtsimitation ist kein Kriterium. Vermittle bei Verwechslung von Verstehen und Erlaubnis anhand von Einsichtsumfang, Kopierausnahme und unbekannten Zuständigen. Präsentiere Kernpunkte, Belege und Grenzen und lasse unbekannte Fragen zur Klärung offen. Erkläre einer Person anderer Erstsprache auf Koreanisch Fehler, die Honorifikation zur Teilnahmegarantie und stilistische Autorität zur Genehmigungsbefugnis machen. Nimm auf, höre zu und korrigiere Pausen oder Endungen mit veränderter Wahlfreiheit oder Sprechhandlung. Aussprache ist von Bedeutung und Registerbeherrschung getrennt; freier Inhalt und Prosodie bleiben unbewertet.')
+    speech=loc('같은 내용을 반말 합의한 가까운 사람, 처음 만난 동료, 공개 청중에게 친밀체·해요체·합쇼체로 각각 전하고 선택 이유를 설명하세요. 선생님 높임과 전언은 따로 유지합니다. 옛 대사를 듣고 현대 해요체로 지시·주의 환기·권유·감탄을 나누어 재구성합니다. 극중 대사에서 느낀 거리감이 지금 표현에서 어떻게 달라지는지도 설명하세요. 이해와 허가를 혼동한 두 참여자를 중개해 열람 범위·복제 예외·미상 승인자를 설명합니다. 공개 발표는 요점·근거·한계 순으로 하고 모르는 질문은 확인 과제로 남기세요. 모어가 다른 동료에게 한국어로 높임을 참석 보증으로, 문체 권위를 승인 권한으로 바꾼 오류를 짚습니다. 녹음·재생 후 선택권과 화행이 달라진 휴지·종결을 고쳐 다시 말하세요. 발음과 의미·문체 숙달은 별개이며 자유 의미·억양은 미채점입니다.',
+      'Convey identical content casually to an agreed close contact, politely to a new colleague and formally to an audience, explaining choices. Preserve teacher honorification and hearsay separately. Listen to older lines and recast instructions, attention calls, invitations and exclamations in modern polite style. Explain how the social distance in the dramatic line changes in your modern version. Mediate confusion between understanding and permission through inspection scope, copying exceptions and unknown approvers. Present points, grounds and limits and leave unknown questions for checking. In Korean explain to a colleague with another first language errors turning honorification into guaranteed attendance and stylistic authority into approval powers. Record, replay and revise pauses/endings that alter choice or speech act. Pronunciation is separate from meaning/register mastery; free meaning and prosody remain unscored.',
+      'Vermittle identischen Inhalt vertraulich an eine Person mit vereinbartem informellem Register, höflich an neue Kollegen und förmlich an ein Publikum und begründe die Wahl. Erhalte Lehrpersonen-Honorifikation und Hörensagen getrennt. Höre ältere Zeilen und übertrage Anweisungen, Aufmerksamkeitsrufe, Einladungen und Ausrufe in modernen höflichen Stil. Erkläre, wie sich die soziale Distanz des Bühnendialogs in deiner heutigen Fassung verändert. Vermittle bei Verwechslung von Verstehen und Erlaubnis anhand von Einsichtsumfang, Kopierausnahme und unbekannten Zuständigen. Präsentiere Kernpunkte, Belege und Grenzen und lasse unbekannte Fragen zur Klärung offen. Erkläre einer Person anderer Erstsprache auf Koreanisch Fehler, die Honorifikation zur Teilnahmegarantie und stilistische Autorität zur Genehmigungsbefugnis machen. Nimm auf, höre zu und korrigiere Pausen oder Endungen mit veränderter Wahlfreiheit oder Sprechhandlung. Aussprache ist von Bedeutung und Registerbeherrschung getrennt; freier Inhalt und Prosodie bleiben unbewertet.')
     tasks.append(task('KP30','speaking:01','speaking',loc('가까운 사람·새 동료·공개 청중 사이의 전환','Switch between close contact, new colleague and audience','Zwischen vertrauter Person, neuen Kollegen und Publikum wechseln'),speech,packet(scenes(p)+'\n'+documents(p),[]),packet(scenes(a)+'\n'+documents(a),[])))
 
+    revisions = {'grammar:01': 3, 'grammar:02': 3, 'listening:01': 2, 'reading:01': 2,
+                 'writing:01': 3, 'speaking:01': 2}
+    for item in tasks:
+        suffix = item['id'].split(':', 1)[1]
+        if suffix in revisions:
+            item['contentRevision'] = revisions[suffix]
     return tasks
 
 

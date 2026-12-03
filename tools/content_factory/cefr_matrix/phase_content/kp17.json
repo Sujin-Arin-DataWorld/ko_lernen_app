@@ -1261,77 +1261,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-어라1 문장 만들기",
-        "en": "-어라1: write a sentence",
-        "de": "-어라1: einen Satz bilden"
+        "ko": "-어라1 · 오늘 쓰는 말로 바꾸기",
+        "en": "-어라1 · Rephrase in modern Korean",
+        "de": "-어라1 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "직접 명령형이에요. 이 과제에서는 교사가 학생에게 지시하는 가상 극 대사로 읽어요. 대사를 인용한 사람의 새 명령이나 동료에게 쓸 기본 말투로 바꾸지 않아요.",
-        "en": "This is a direct imperative, here a fictional teacher’s line to a student. Quoting it is not issuing a new command, and it is not the default style for colleagues.",
-        "de": "Dies ist ein direkter Imperativ, hier die fiktive Theaterzeile einer Lehrkraft an ein lernendes Gegenüber. Zitieren ist kein neuer Befehl und nicht die übliche Anrede unter Gleichgestellten."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "먼저 자료를 읽어라."
+        "먼저 자료를 읽어 주세요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "가상 극 대사 속 교사의 직접 명령 / 먼저 자료를 읽다 / -어라",
+        "sourceKo": "비교할 표현: “먼저 자료를 읽어라.”\n극중 선생님이 지시한 내용을 오늘 수업에서 학생들에게 안내하세요. 해요체로 쓰세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "먼저 자료를 읽어라.",
-              "자료를 먼저 읽어라."
+              "먼저 자료를 읽어 주세요.",
+              "자료부터 읽어 보세요."
             ],
             "rejectedAnswers": [
-              "자료를 읽어도 된다고 허락했다."
+              "제가 먼저 자료를 읽을게요."
             ],
             "explanation": {
-              "ko": "예: 먼저 자료를 읽어라. 의미가 다른 예: 자료를 읽어도 된다고 허락했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 먼저 자료를 읽어라. Meaning or register error: 자료를 읽어도 된다고 허락했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 먼저 자료를 읽어라. Fehler bei Bedeutung oder Register: 자료를 읽어도 된다고 허락했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “먼저 자료를 읽어 주세요.”",
+              "en": "One possible answer is “먼저 자료를 읽어 주세요.”",
+              "de": "Eine mögliche Antwort lautet „먼저 자료를 읽어 주세요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "가상 극 대사 속 교사의 직접 명령 / 확인한 내용을 적다 / -어라",
+        "sourceKo": "비교할 표현: “확인한 내용을 적어라.”\n극중 선생님이 지시한 내용을 오늘 수업에서 학생들에게 안내하세요. 해요체로 쓰세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "확인한 내용을 적어라.",
-              "네가 확인한 내용을 적어라."
+              "확인한 내용을 적어 주세요.",
+              "확인한 내용을 써 주세요."
             ],
             "rejectedAnswers": [
-              "확인한 내용을 적을 필요가 없다."
+              "제가 확인한 내용을 적을게요."
             ],
             "explanation": {
-              "ko": "예: 확인한 내용을 적어라. 의미가 다른 예: 확인한 내용을 적을 필요가 없다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 확인한 내용을 적어라. Meaning or register error: 확인한 내용을 적을 필요가 없다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 확인한 내용을 적어라. Fehler bei Bedeutung oder Register: 확인한 내용을 적을 필요가 없다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “확인한 내용을 적어 주세요.”",
+              "en": "One possible answer is “확인한 내용을 적어 주세요.”",
+              "de": "Eine mögliche Antwort lautet „확인한 내용을 적어 주세요.“"
             }
           }
         ]
@@ -1519,77 +1519,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-게5 문장 만들기",
-        "en": "-게5: write a sentence",
-        "de": "-게5: einen Satz bilden"
+        "ko": "-게5 · 오늘 쓰는 말로 바꾸기",
+        "en": "-게5 · Rephrase in modern Korean",
+        "de": "-게5 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "합의된 반말 관계에서 상대 행동의 의도를 물어요. 장소를 정해 주는 명령이나 -게 하다 사동과 구별해요. 공식 문의에는 상황에 맞는 높임 표현을 써요.",
-        "en": "Ask about someone’s intended action in an agreed casual relationship. This is neither an instruction assigning a destination nor causative -게 하다. Adapt the style for formal enquiries.",
-        "de": "Frage in einer vereinbarten vertraulichen Beziehung nach der Handlungsabsicht. Das ist weder eine Zielanweisung noch das Kausativ -게 하다. Passe die Anrede bei förmlichen Anfragen an."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "이 짐을 어디로 가져가게?"
+        "이 짐 어디로 가져가려고?"
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "합의된 반말 친구의 의도 질문 / 이 짐을 어디로 가져가다 / -게?",
+        "sourceKo": "비교할 표현: “이 짐을 어디로 가져가게?”\n친한 친구에게 어디로 가려는지, 누구에게 보여 주려는지 반말로 물어보세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 짐을 어디로 가져가게?",
-              "어디로 이 짐을 가져가게?"
+              "이 짐 어디로 가져가려고?",
+              "이 짐은 어디로 가져갈 거야?"
             ],
             "rejectedAnswers": [
-              "이 짐을 그곳으로 반드시 가져가라."
+              "이 짐은 꼭 집으로 가져가."
             ],
             "explanation": {
-              "ko": "예: 이 짐을 어디로 가져가게? 의미가 다른 예: 이 짐을 그곳으로 반드시 가져가라. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이 짐을 어디로 가져가게? Meaning or register error: 이 짐을 그곳으로 반드시 가져가라. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이 짐을 어디로 가져가게? Fehler bei Bedeutung oder Register: 이 짐을 그곳으로 반드시 가져가라. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “이 짐 어디로 가져가려고?”",
+              "en": "One possible answer is “이 짐 어디로 가져가려고?”",
+              "de": "Eine mögliche Antwort lautet „이 짐 어디로 가져가려고?“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "합의된 반말 친구의 의도 질문 / 그 자료를 누구에게 보여 주다 / -게?",
+        "sourceKo": "비교할 표현: “그 자료를 누구에게 보여 주게?”\n친한 친구에게 어디로 가려는지, 누구에게 보여 주려는지 반말로 물어보세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그 자료를 누구에게 보여 주게?",
-              "누구에게 그 자료를 보여 주게?"
+              "그 자료 누구한테 보여 주려고?",
+              "그 자료를 누구한테 보여 줄 거야?"
             ],
             "rejectedAnswers": [
-              "그 자료를 모두에게 공개하라."
+              "그 자료는 나한테만 보여 줘."
             ],
             "explanation": {
-              "ko": "예: 그 자료를 누구에게 보여 주게? 의미가 다른 예: 그 자료를 모두에게 공개하라. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그 자료를 누구에게 보여 주게? Meaning or register error: 그 자료를 모두에게 공개하라. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그 자료를 누구에게 보여 주게? Fehler bei Bedeutung oder Register: 그 자료를 모두에게 공개하라. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “그 자료 누구한테 보여 주려고?”",
+              "en": "One possible answer is “그 자료 누구한테 보여 주려고?”",
+              "de": "Eine mögliche Antwort lautet „그 자료 누구한테 보여 주려고?“"
             }
           }
         ]

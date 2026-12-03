@@ -302,16 +302,16 @@
     },
     {
       "taskId": "KP08:production:03",
-      "sha256": "f2e0746984a08bfa6ee3acbb551862fe94d3cf266f0e577361fdaf593a7220ef",
+      "sha256": "2972b463266b109a2168a98db3a1f0da2c1ab932462d7ce3602ba14a14090879",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: moving actor and destination person retain roles. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "2026-12-03. 작품·기사·대화의 표현을 읽고, 주어진 현대 상황에 맞게 의미를 보존해 바꾸는 답안 2개를 연습·평가별로 확인했다."
     },
     {
       "taskId": "KP08:production:04",

@@ -7038,21 +7038,20 @@
       "mappingEvidence": {
         "reason": "topic_score_margin_too_small",
         "scores": {
-          "numbers_time_dates": 7,
+          "numbers_time_dates": 5,
           "politics_law_institutions": 6,
-          "language_learning_communication_repair": 2
+          "science_research_evidence": 2
         },
         "hits": {
           "numbers_time_dates": [
             "context:날짜",
-            "pack:time",
             "pack:date"
           ],
           "politics_law_institutions": [
             "title:소멸시효"
           ],
-          "language_learning_communication_repair": [
-            "pack:clarify"
+          "science_research_evidence": [
+            "pack:evidence"
           ]
         }
       },
@@ -147182,13 +147181,20 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "topic_score_margin_too_small",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "topic_score_margin_too_small",
+        "scores": {
+          "house_home": 2
+        },
+        "hits": {
+          "house_home": [
+            "pack:home"
+          ]
+        }
       },
       "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "unmappedReason": "topic_score_margin_too_small"
     },
     {
       "kind": "satz",

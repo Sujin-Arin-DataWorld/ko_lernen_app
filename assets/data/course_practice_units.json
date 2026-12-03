@@ -12294,7 +12294,7 @@
               "kind": "selfCheck",
               "skill": "writing",
               "prompt": {
-                "ko": "당신은 아린의 친한 친구예요. 세 시는 좋지만 도서관 앞에서 기다리기는 추워요. 장소를 바꾸자고 반말로 답장을 써 보세요.",
+                "ko": "아린과는 반말을 쓰는 친한 사이예요. 세 시는 좋지만 도서관 앞에서 기다리기는 추워요. 장소를 바꾸자고 반말로 답장을 써 보세요.",
                 "de": "Du und Arin seid eng befreundet. Drei Uhr passt, aber vor der Bibliothek ist es zum Warten zu kalt. Schlag Arin im vertrauten 반말 einen anderen Treffpunkt vor.",
                 "en": "You and Arin are close friends. Three works, but it’s too cold to wait outside the library. Text Arin in casual Korean and suggest another spot."
               },
@@ -13028,7 +13028,7 @@
               "de": "Du möchtest denselben Termin von vier auf fünf Uhr verschieben. Mach Sophie im vertrauten 반말 einen Vorschlag. Stell dir vor, sie stimmt zu, und frag dann beim Atelier im höflichen 해요체 nach.",
               "en": "You want to change the same booking from four to five. Suggest the change to Sophie in casual Korean. Assume she agrees, then ask the studio employee if it is possible, using polite 해요체."
             },
-            "sourceKo": "금요일에 친구 소피와 도자기 수업을 듣기로 했다. 둘은 평소 반말을 쓴다. 두 사람 이름으로 예약한 시간은 오후 네 시다. 당신은 그날 다섯 시부터 갈 수 있다. 소피에게 먼저 물어본 뒤, 소피가 괜찮다고 하면 공방 직원에게 전화한다.",
+            "sourceKo": "금요일에 친구 소피와 도자기 수업을 듣기로 했다. 둘은 평소 반말을 쓴다. 두 사람 이름으로 예약한 시간은 오후 네 시다. 나는 그날 다섯 시부터 갈 수 있다. 소피에게 먼저 물어본 뒤, 소피가 괜찮다고 하면 공방 직원에게 전화한다.",
             "modelKo": "소피에게: 소피야, 나 금요일에 다섯 시부터 갈 수 있어. 우리 수업 다섯 시로 미룰까?\n직원에게: 안녕하세요. 금요일 오후 네 시에 두 명 예약했는데요. 혹시 다섯 시로 바꿀 수 있을까요?",
             "feedback": {
               "ko": "친구에게는 ‘미룰까?’처럼 선택을 열어 두고, 직원에게는 어느 예약인지 밝힌 뒤 가능한지 물어요. 두 사람에게 말한 새 시간이 같은지 확인하세요.",
@@ -15620,7 +15620,7 @@
               "kind": "selfCheck",
               "skill": "speaking",
               "prompt": {
-                "ko": "당신에게 생긴 습관 하나를 친구에게 이야기하세요. 처음에는 왜 시작했고 반복한 결과 생활이 어떻게 달라졌나요?",
+                "ko": "새로 생긴 습관 하나를 친구에게 이야기해 보세요. 처음에는 왜 시작했고 반복한 결과 생활이 어떻게 달라졌나요?",
                 "de": "Erzähl jemandem aus deinem Freundeskreis von einer Gewohnheit. Was war der ursprüngliche Anlass und wie hat die Wiederholung deinen Alltag verändert?",
                 "en": "Tell a friend about a habit you developed. Why did it start, and how has repeating it changed your day?"
               },
@@ -25066,10 +25066,10 @@
               "de": "수업용 창작 사극 장면",
               "en": "수업용 창작 사극 장면"
             },
-            "자네": {
-              "form": "자네가",
-              "de": "스승: 자네가 이걸 여기까지 지고 왔는가?",
-              "en": "스승: 자네가 이걸 여기까지 지고 왔는가?"
+            "제자": {
+              "form": "제자가",
+              "de": "먼 길을 다녀온 제자가 스승에게 낡은 장부를 건넨다.",
+              "en": "먼 길을 다녀온 제자가 스승에게 낡은 장부를 건넨다."
             },
             "종이": {
               "form": "종이는",
@@ -25125,15 +25125,15 @@
             "문어체"
           ],
           "extensionWords": [
-            "자네",
-            "그대",
+            "제자",
+            "자료",
             "하소서체",
             "고어"
           ],
           "usageNote": {
-            "ko": "오시오와 오세요는 모두 오라는 말이에요. 옛 말끝을 바꿀 때도 누가 누구에게 묻고, 권하고, 보고하는지 살려요.",
-            "de": "오시오 und das heutige 오세요 fordern beide zum Herkommen auf. Erhalte beim Umschreiben die Beziehung und die jeweilige Handlung, etwa Frage, Einladung oder Bericht.",
-            "en": "오시오 and modern 오세요 both ask someone to come. When recasting a line, preserve the relationship and its function as a question, invitation or report."
+            "ko": "사극 속 스승은 제자에게 짐을 직접 가져왔는지 물어요. 오늘날 직장에서 동료에게 자료를 직접 가져왔는지 물을 때는 이름이나 호칭을 생략하고 존댓말로 물을 수 있어요.",
+            "de": "Im historischen Drama fragt der Lehrer, ob sein Schüler die Last selbst hergetragen hat. Heute kannst du im Büro höflich nach den mitgebrachten Unterlagen fragen, ohne dein Gegenüber ausdrücklich anzureden.",
+            "en": "In the historical drama, the teacher asks whether his pupil carried the load himself. In an office today, you can politely ask a colleague about the documents they brought without addressing them by name or title."
           },
           "title": {
             "ko": "옛 문체와 현대어 (한글소리 추가)",
@@ -25141,9 +25141,9 @@
             "en": "Recasting older dialogue in modern Korean"
           },
           "lesson": {
-            "ko": "이리 오시오. → 이리 오세요.\n\n오시오와 오세요는 모두 오라는 말이에요. 옛 말끝을 바꿀 때도 누가 누구에게 묻고, 권하고, 보고하는지 살려요.\n\n자네, 어디 가는가?",
-            "de": "이리 오시오. → 이리 오세요.\n\n오시오 und das heutige 오세요 fordern beide zum Herkommen auf. Erhalte beim Umschreiben die Beziehung und die jeweilige Handlung, etwa Frage, Einladung oder Bericht.\n\n자네, 어디 가는가?\nWohin gehst du?",
-            "en": "이리 오시오. → 이리 오세요.\n\n오시오 and modern 오세요 both ask someone to come. When recasting a line, preserve the relationship and its function as a question, invitation or report.\n\n자네, 어디 가는가?\nWhere are you going?"
+            "ko": "이리 오시오. → 이리 오세요.\n\n사극 속 스승은 제자에게 짐을 직접 가져왔는지 물어요. 오늘날 직장에서 동료에게 자료를 직접 가져왔는지 물을 때는 이름이나 호칭을 생략하고 존댓말로 물을 수 있어요.\n\n그 자료, 직접 가져오셨어요?",
+            "de": "이리 오시오. → 이리 오세요.\n\nIm historischen Drama fragt der Lehrer, ob sein Schüler die Last selbst hergetragen hat. Heute kannst du im Büro höflich nach den mitgebrachten Unterlagen fragen, ohne dein Gegenüber ausdrücklich anzureden.\n\n그 자료, 직접 가져오셨어요?\nHaben Sie die Unterlagen selbst mitgebracht?",
+            "en": "이리 오시오. → 이리 오세요.\n\nIn the historical drama, the teacher asks whether his pupil carried the load himself. In an office today, you can politely ask a colleague about the documents they brought without addressing them by name or title.\n\n그 자료, 직접 가져오셨어요?\nDid you bring those documents yourself?"
           },
           "lessonAudio": [
             {
@@ -25163,25 +25163,28 @@
             {
               "id": "L12.U11.satz.expression",
               "level": "c2",
-              "targetKo": "자네, 어디 가는가?",
-              "promptDe": "Wohin gehst du?",
-              "promptEn": "Where are you going?",
+              "targetKo": "그 자료, 직접 가져오셨어요?",
+              "promptDe": "Haben Sie die Unterlagen selbst mitgebracht?",
+              "promptEn": "Did you bring those documents yourself?",
               "distractors": [],
-              "vocabKo": ""
+              "vocabKo": "",
+              "acceptedOrders": [
+                "직접 그 자료 가져오셨어요?"
+              ]
             }
           ],
           "clozeGame": [
             {
               "id": "L12.U11.cloze.expression",
               "level": "c2",
-              "sentenceKo": "자네, ＿＿＿ 가는가?",
-              "answer": "어디",
-              "fullKo": "자네, 어디 가는가?",
-              "de": "Wohin gehst du?",
-              "en": "Where are you going?",
+              "sentenceKo": "그 자료, 직접 ＿＿＿?",
+              "answer": "가져오셨어요",
+              "fullKo": "그 자료, 직접 가져오셨어요?",
+              "de": "Haben Sie die Unterlagen selbst mitgebracht?",
+              "en": "Did you bring those documents yourself?",
               "distractors": [
-                "언제",
-                "왜"
+                "가져가실래요",
+                "보내드릴까요"
               ]
             }
           ],
@@ -25319,9 +25322,9 @@
             "kind": "selfCheck",
             "skill": "writing",
             "prompt": {
-              "ko": "이 장면을 오늘날의 한국어 대사로 고쳐 쓰세요. 회상하여 묻기, 조건이 붙은 지시, 수사적 물음, 새로 알아차림, 혼잣말의 다짐을 살리세요. 마지막에 옛 표현 하나와 선택한 현대 표현의 기능을 짧게 설명하세요.",
-              "de": "Übertrage die Szene in heutige koreanische Dialogsprache. Erhalte die Frage nach einer Erinnerung, die bedingte Anweisung, die rhetorische Frage, die neue Erkenntnis und den Vorsatz im Selbstgespräch. Erkläre abschließend kurz die Funktion eines alten Ausdrucks und deiner modernen Entsprechung.",
-              "en": "Rewrite the dialogue in present-day Korean. Preserve the request to recall, the conditional instruction, the rhetorical question, the new realization and the private resolve. Briefly explain the function of one historical form and your modern rendering."
+              "ko": "사극 속 이 장면을 오늘날의 한국어 대사로 고쳐 쓰세요. 회상하여 묻기, 조건이 붙은 지시, 수사적 물음, 새로 알아차림, 혼잣말의 다짐을 살리세요. 마지막에 옛 표현 하나와 선택한 현대 표현의 기능을 짧게 설명하세요.",
+              "de": "Übertrage diese Szene aus einem historischen Drama in heutige koreanische Dialogsprache. Erhalte die Frage nach einer Erinnerung, die bedingte Anweisung, die rhetorische Frage, die neue Erkenntnis und den Vorsatz im Selbstgespräch. Erkläre abschließend kurz die Funktion eines alten Ausdrucks und deiner modernen Entsprechung.",
+              "en": "Rewrite this scene from a historical drama in present-day Korean. Preserve the request to recall, the conditional instruction, the rhetorical question, the new realization and the private resolve. Briefly explain the function of one historical form and your modern rendering."
             },
             "sourceKo": "오래된 책을 옮기는 날, 스승이 제자에게 말한다.\n스승: “자네, 어제 물이 어디까지 찼던가? 책을 윗방으로 옮기게. 비가 그치거들랑 창을 열어 두게.”\n제자: “물이 문턱까지 찼소. 소중한 책을 어찌 여기에 두고 가리오?”\n스승: “벌써 첫 권을 옮겨 놓았구려.”\n제자가 나머지 짐을 가지러 자리를 뜬다. 스승은 혼잣말로 “내 여기 남아 끝까지 지키리라” 한다.",
             "modelKo": "스승: “어제 물이 어디까지 찼는지 기억나요? 책을 윗방으로 옮겨 주세요. 비가 그치면 창문을 열어 두고요.”\n제자: “문턱까지 찼어요. 이렇게 소중한 책을 어떻게 여기 두고 가겠어요?”\n스승: “벌써 첫 권은 옮겨 놓았네요.”\n스승의 혼잣말: “난 여기 남아서 끝까지 지킬 거야.”\n‘어찌 … 가리오?’는 방법을 묻는 말이라기보다 그럴 수 없다는 뜻을 강하게 드러내요. 그래서 현대 대사도 ‘어떻게 … 가겠어요?’라고 옮겼어요.",

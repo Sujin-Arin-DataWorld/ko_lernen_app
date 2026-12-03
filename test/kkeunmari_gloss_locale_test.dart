@@ -2,6 +2,28 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:ko_lernen_app/services/kkeunmari_engine.dart';
 
 void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+
+  test('bundled address terms follow the noun and speaker rules in play', () async {
+    final pool = await KkeunmariEngine.load();
+    for (final pronoun in ['당신', '자네', '니들']) {
+      expect(KkeunmariEngine.findExact(pronoun), isNull, reason: pronoun);
+    }
+    for (final title in ['각하', '동무', '마누라', '마님', '마마', '아씨', '전하', '폐하']) {
+      final word = KkeunmariEngine.findExact(title)!;
+      final (_, reason, accepted) = KkeunmariEngine.validateUserWord(title, word.first, {});
+      expect(reason, 'ok');
+      expect(accepted, same(word));
+      expect(word.meaning('en'), isNotEmpty);
+      expect(word.meaning('de'), isNotEmpty);
+      // Isolating this onset makes even the full-pool fallback deterministic.
+      final others = {for (final other in pool) if (other != word) other.word};
+      expect(KkeunmariEngine.pickTigerNext(word.first, others), isNull, reason: title);
+      expect(KkeunmariEngine.hasChain([word]), isFalse);
+      expect(() => KkeunmariEngine.pickStart(source: [word]), throwsStateError);
+    }
+  });
+
   test(
     'reviewed word uses the selected UI language, including locale variants',
     () {

@@ -16,7 +16,7 @@
     },
     {
       "taskId": "KP26:production:01",
-      "sha256": "1567d6019af56f0cbb4eabe30fcc06b8ee600a192bfe4d32431d02d22493a22f",
+      "sha256": "c008ac7adfc14716845eade0de7f98b830152cfbec57b47f678b412157815134",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -25,7 +25,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 마는 particle concedes positive intent/heard explanation with contrary method judgement/remaining doubt; first proposition not negated. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품·기사·대화의 표현을 읽고, 주어진 현대 상황에 맞게 의미를 보존해 바꾸는 답안 2개를 연습·평가별로 확인했다."
     },
     {
       "taskId": "KP26:grammar:02",
@@ -42,7 +42,7 @@
     },
     {
       "taskId": "KP26:production:02",
-      "sha256": "46e95d9a3689a75d4c98df7114d49173cc814856c429d7d7b94a36144abe8c88",
+      "sha256": "a86b54d5dcdbc652e88d8271c719512fac7e60ae5075a2764c9f852db591486f",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -51,7 +51,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 건만 literary counterexpectation waiting without arrivals/repeated reading without clarity; no invented deliberate betrayal. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품·기사·대화의 표현을 읽고, 주어진 현대 상황에 맞게 의미를 보존해 바꾸는 답안 2개를 연습·평가별로 확인했다."
     },
     {
       "taskId": "KP26:grammar:03",
@@ -172,7 +172,7 @@
     },
     {
       "taskId": "KP26:production:07",
-      "sha256": "5a07ccd3e375e1cd7c5d0ac1fe3582899a0d0580ded65009549e856c87febcbf",
+      "sha256": "9da781f6edc67a6f7229edd8773b6eea320773f85735d145833d6f53fd1d5f68",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -181,7 +181,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 노라면 literary ongoing walking/reading evokes memory, not command or present physical sound playback. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품·기사·대화의 표현을 읽고, 주어진 현대 상황에 맞게 의미를 보존해 바꾸는 답안 2개를 연습·평가별로 확인했다."
     },
     {
       "taskId": "KP26:grammar:08",
@@ -263,16 +263,16 @@
     },
     {
       "taskId": "KP26:speaking:01",
-      "sha256": "6ffb5cab272dec1b67f912ec6dccf5ceb573cc7b1be74dfa2a4c3204e8360339",
+      "sha256": "f72bdf674f690ca31020cd3646e57259ad8857ac43d5249543edd4eb28568659",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: agreed casual/intimate peer discussion versus polite additional reader; fair competing readings, evaluative force and source bounds. Record/replay same paragraph restrained and expressive, log actual audible pauses/focus and text support, do not infer actual anger or mandatory L1 intonation. Korean mediation frequent-to-always and completion-to-regret errors. Free stance/prosody unscored."
+      "note": "2026-12-03. 연습과 평가의 현대 대화, 자료에 인용된 말, 화자 의도 및 KO/EN/DE 응답 지시를 대조했다."
     }
   ]
 }

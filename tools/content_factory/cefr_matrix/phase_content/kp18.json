@@ -1923,77 +1923,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-거니와 문장 만들기",
-        "en": "-거니와: write a sentence",
-        "de": "-거니와: einen Satz bilden"
+        "ko": "-거니와 · 오늘 쓰는 말로 바꾸기",
+        "en": "-거니와 · Rephrase in modern Korean",
+        "de": "-거니와 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "앞 사실을 인정하면서 다른 논거를 추가해요. 간단함과 비용이 각각의 장점이며 서로의 원인이라는 뜻은 아니에요.",
-        "en": "Acknowledge one fact and add another reason. Simplicity and low cost are separate benefits, not necessarily causes of each other.",
-        "de": "Erkenne einen Fakt an und ergänze einen weiteren Grund. Einfachheit und geringe Kosten sind getrennte Vorteile, nicht zwingend gegenseitige Ursachen."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "이 방법은 비용이 적게 들거니와 사용도 쉬워요."
+        "이 방법은 비용이 적게 들고 쓰기도 쉬워요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "두 장점을 추가 / 이 방법은 비용이 적게 들다 + 사용도 쉽다 / -거니와, 해요체",
+        "sourceKo": "비교할 표현: “이 방법은 비용이 적게 들거니와 사용도 쉬워요.”\n두 가지 특징을 하나도 빠뜨리지 않고 동료에게 해요체로 소개하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 방법은 비용이 적게 들거니와 사용도 쉬워요.",
-              "이 방법은 비용이 적게 들거니와 사용하기도 쉬워요."
+              "이 방법은 비용이 적게 들고 쓰기도 쉬워요.",
+              "이 방법은 돈도 적게 들고 사용하기도 편해요."
             ],
             "rejectedAnswers": [
-              "비용이 적게 들어서 반드시 사용이 쉬워요."
+              "이 방법은 비용이 많이 들지만 쓰기는 쉬워요."
             ],
             "explanation": {
-              "ko": "예: 이 방법은 비용이 적게 들거니와 사용도 쉬워요. 의미가 다른 예: 비용이 적게 들어서 반드시 사용이 쉬워요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이 방법은 비용이 적게 들거니와 사용도 쉬워요. Meaning or register error: 비용이 적게 들어서 반드시 사용이 쉬워요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이 방법은 비용이 적게 들거니와 사용도 쉬워요. Fehler bei Bedeutung oder Register: 비용이 적게 들어서 반드시 사용이 쉬워요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “이 방법은 비용이 적게 들고 쓰기도 쉬워요.”",
+              "en": "One possible answer is “이 방법은 비용이 적게 들고 쓰기도 쉬워요.”",
+              "de": "Eine mögliche Antwort lautet „이 방법은 비용이 적게 들고 쓰기도 쉬워요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "두 문제를 추가 / 이 자료는 오래되다 + 출처도 불분명하다 / -거니와, 해요체",
+        "sourceKo": "비교할 표현: “이 자료는 오래되었거니와 출처도 불분명해요.”\n두 가지 특징을 하나도 빠뜨리지 않고 동료에게 해요체로 소개하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 자료는 오래되었거니와 출처도 불분명해요.",
-              "이 자료는 오래됐거니와 출처도 불분명해요."
+              "이 자료는 오래됐고 출처도 불분명해요.",
+              "이 자료는 나온 지 오래됐고 어디서 나온 건지도 확실하지 않아요."
             ],
             "rejectedAnswers": [
-              "오래되었다는 이유만으로 출처가 거짓임을 증명했어요."
+              "이 자료는 오래됐지만 출처는 확실해요."
             ],
             "explanation": {
-              "ko": "예: 이 자료는 오래되었거니와 출처도 불분명해요. 의미가 다른 예: 오래되었다는 이유만으로 출처가 거짓임을 증명했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이 자료는 오래되었거니와 출처도 불분명해요. Meaning or register error: 오래되었다는 이유만으로 출처가 거짓임을 증명했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이 자료는 오래되었거니와 출처도 불분명해요. Fehler bei Bedeutung oder Register: 오래되었다는 이유만으로 출처가 거짓임을 증명했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “이 자료는 오래됐고 출처도 불분명해요.”",
+              "en": "One possible answer is “이 자료는 오래됐고 출처도 불분명해요.”",
+              "de": "Eine mögliche Antwort lautet „이 자료는 오래됐고 출처도 불분명해요.“"
             }
           }
         ]

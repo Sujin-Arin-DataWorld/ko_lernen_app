@@ -4902,7 +4902,7 @@
               "status": "manuscript",
               "skill": "writing",
               "prompt": {
-                "ko": "당신은 아린의 친한 친구예요. 세 시는 좋지만 도서관 앞에서 기다리기는 추워요. 장소를 바꾸자고 반말로 답장을 써 보세요.",
+                "ko": "아린과는 반말을 쓰는 친한 사이예요. 세 시는 좋지만 도서관 앞에서 기다리기는 추워요. 장소를 바꾸자고 반말로 답장을 써 보세요.",
                 "de": "Du und Arin seid eng befreundet. Drei Uhr passt, aber vor der Bibliothek ist es zum Warten zu kalt. Schlag Arin im vertrauten 반말 einen anderen Treffpunkt vor.",
                 "en": "You and Arin are close friends. Three works, but it’s too cold to wait outside the library. Text Arin in casual Korean and suggest another spot."
               },
@@ -5384,7 +5384,7 @@
           {
             "id": "L05.G01",
             "skill": "speaking",
-            "sourceKo": "금요일에 친구 소피와 도자기 수업을 듣기로 했다. 둘은 평소 반말을 쓴다. 두 사람 이름으로 예약한 시간은 오후 네 시다. 당신은 그날 다섯 시부터 갈 수 있다. 소피에게 먼저 물어본 뒤, 소피가 괜찮다고 하면 공방 직원에게 전화한다.",
+            "sourceKo": "금요일에 친구 소피와 도자기 수업을 듣기로 했다. 둘은 평소 반말을 쓴다. 두 사람 이름으로 예약한 시간은 오후 네 시다. 나는 그날 다섯 시부터 갈 수 있다. 소피에게 먼저 물어본 뒤, 소피가 괜찮다고 하면 공방 직원에게 전화한다.",
             "prompt": {
               "ko": "같은 예약을 네 시에서 다섯 시로 바꾸려고 해요. 소피에게 반말로 제안하고, 소피가 동의했다고 생각하고 직원에게 해요체로 가능한지 물으세요.",
               "de": "Du möchtest denselben Termin von vier auf fünf Uhr verschieben. Mach Sophie im vertrauten 반말 einen Vorschlag. Stell dir vor, sie stimmt zu, und frag dann beim Atelier im höflichen 해요체 nach.",
@@ -7232,7 +7232,7 @@
               "status": "manuscript",
               "skill": "speaking",
               "prompt": {
-                "ko": "당신에게 생긴 습관 하나를 친구에게 이야기하세요. 처음에는 왜 시작했고 반복한 결과 생활이 어떻게 달라졌나요?",
+                "ko": "새로 생긴 습관 하나를 친구에게 이야기해 보세요. 처음에는 왜 시작했고 반복한 결과 생활이 어떻게 달라졌나요?",
                 "de": "Erzähl jemandem aus deinem Freundeskreis von einer Gewohnheit. Was war der ursprüngliche Anlass und wie hat die Wiederholung deinen Alltag verändert?",
                 "en": "Tell a friend about a habit you developed. Why did it start, and how has repeating it changed your day?"
               },
@@ -13777,8 +13777,8 @@
               "textKo": "주제[예술(문학)·전문 분야(언어학)] · 기능[수정하기, 설명하기] · 텍스트[사극 대사, 옛 소설]"
             },
             {
-              "labelKo": "핵심 표현(이해)",
-              "textKo": "자네, 어디 가는가? → 너 어디 가? / 이리 오시오. → 이리 오세요. / 내 반드시 돌아오리라. → 저는 반드시 돌아올 거예요. / 비가 오거들랑 쉬어 가게. → 비가 오면 쉬었다 가."
+              "labelKo": "핵심 표현(옛 대사 이해와 현대 대화)",
+              "textKo": "그 자료, 직접 가져오셨어요? / 이리 오시오. → 이리 오세요. / 내 반드시 돌아오리라. → 저는 반드시 돌아올 거예요. / 비가 오거들랑 쉬어 가게. → 비가 오면 쉬었다 가."
             },
             {
               "labelKo": "핵심 어휘",
@@ -13786,7 +13786,7 @@
             },
             {
               "labelKo": "확장 어휘",
-              "textKo": "자네, 그대, 하소서체, 고어"
+              "textKo": "제자, 자료, 하소서체, 고어"
             },
             {
               "labelKo": "문법",
@@ -13794,7 +13794,7 @@
             },
             {
               "labelKo": "보충 예문",
-              "textKo": "-나2: 자네 어디 가나? / -는구려: 참 잘하는구려. / -는구만: 이제야 오는구만. / -는구먼: 벌써 끝났구먼. / -던2: 그 사람 어디 가던? / -라2: 어서 가라.(문어 명령) / -으니4: 이것이 무엇이니?(옛) / -으리라고: 그가 오리라고 믿었다. / -으리라는: 봄이 오리라는 희망 / -으래서야: 그렇게 하래서야 되겠는가."
+              "textKo": "-나2: 극 중 스승이 제자에게 묻는다. “어디 가나?” / -는구려: 참 잘하는구려. / -는구만: 이제야 오는구만. / -는구먼: 벌써 끝났구먼. / -던2: 그 사람 어디 가던? / -라2: 어서 가라.(문어 명령) / -으니4: 이것이 무엇이니?(옛) / -으리라고: 그가 오리라고 믿었다. / -으리라는: 봄이 오리라는 희망 / -으래서야: 그렇게 하래서야 되겠는가."
             },
             {
               "labelKo": "용법 예문",
@@ -13966,9 +13966,9 @@
             "skill": "writing",
             "sourceKo": "[수업용 창작 사극 장면 · 옛 문체는 이해용] 오래된 책을 옮기는 날, 스승이 제자에게 말한다.\n스승: “자네, 어제 물이 어디까지 찼던가? 책을 윗방으로 옮기게. 비가 그치거들랑 창을 열어 두게.”\n제자: “물이 문턱까지 찼소. 소중한 책을 어찌 여기에 두고 가리오?”\n스승: “벌써 첫 권을 옮겨 놓았구려.”\n제자가 나머지 짐을 가지러 자리를 뜬다. 스승은 혼잣말로 “내 여기 남아 끝까지 지키리라” 한다.",
             "prompt": {
-              "ko": "이 장면을 오늘날의 한국어 대사로 고쳐 쓰세요. 회상하여 묻기, 조건이 붙은 지시, 수사적 물음, 새로 알아차림, 혼잣말의 다짐을 살리세요. 마지막에 옛 표현 하나와 선택한 현대 표현의 기능을 짧게 설명하세요.",
-              "de": "Übertrage die Szene in heutige koreanische Dialogsprache. Erhalte die Frage nach einer Erinnerung, die bedingte Anweisung, die rhetorische Frage, die neue Erkenntnis und den Vorsatz im Selbstgespräch. Erkläre abschließend kurz die Funktion eines alten Ausdrucks und deiner modernen Entsprechung.",
-              "en": "Rewrite the dialogue in present-day Korean. Preserve the request to recall, the conditional instruction, the rhetorical question, the new realization and the private resolve. Briefly explain the function of one historical form and your modern rendering."
+              "ko": "사극 속 이 장면을 오늘날의 한국어 대사로 고쳐 쓰세요. 회상하여 묻기, 조건이 붙은 지시, 수사적 물음, 새로 알아차림, 혼잣말의 다짐을 살리세요. 마지막에 옛 표현 하나와 선택한 현대 표현의 기능을 짧게 설명하세요.",
+              "de": "Übertrage diese Szene aus einem historischen Drama in heutige koreanische Dialogsprache. Erhalte die Frage nach einer Erinnerung, die bedingte Anweisung, die rhetorische Frage, die neue Erkenntnis und den Vorsatz im Selbstgespräch. Erkläre abschließend kurz die Funktion eines alten Ausdrucks und deiner modernen Entsprechung.",
+              "en": "Rewrite this scene from a historical drama in present-day Korean. Preserve the request to recall, the conditional instruction, the rhetorical question, the new realization and the private resolve. Briefly explain the function of one historical form and your modern rendering."
             },
             "sampleAnswerKo": "스승: “어제 물이 어디까지 찼는지 기억나요? 책을 윗방으로 옮겨 주세요. 비가 그치면 창문을 열어 두고요.”\n제자: “문턱까지 찼어요. 이렇게 소중한 책을 어떻게 여기 두고 가겠어요?”\n스승: “벌써 첫 권은 옮겨 놓았네요.”\n스승의 혼잣말: “난 여기 남아서 끝까지 지킬 거야.”\n‘어찌 … 가리오?’는 방법을 묻는 말이라기보다 그럴 수 없다는 뜻을 강하게 드러내요. 그래서 현대 대사도 ‘어떻게 … 가겠어요?’라고 옮겼어요.",
             "criteriaKo": [

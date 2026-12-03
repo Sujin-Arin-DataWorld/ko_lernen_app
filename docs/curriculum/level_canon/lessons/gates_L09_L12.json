@@ -422,9 +422,9 @@
         "skill": "writing",
         "sourceKo": "[수업용 창작 사극 장면 · 옛 문체는 이해용] 오래된 책을 옮기는 날, 스승이 제자에게 말한다.\n스승: “자네, 어제 물이 어디까지 찼던가? 책을 윗방으로 옮기게. 비가 그치거들랑 창을 열어 두게.”\n제자: “물이 문턱까지 찼소. 소중한 책을 어찌 여기에 두고 가리오?”\n스승: “벌써 첫 권을 옮겨 놓았구려.”\n제자가 나머지 짐을 가지러 자리를 뜬다. 스승은 혼잣말로 “내 여기 남아 끝까지 지키리라” 한다.",
         "prompt": {
-          "ko": "이 장면을 오늘날의 한국어 대사로 고쳐 쓰세요. 회상하여 묻기, 조건이 붙은 지시, 수사적 물음, 새로 알아차림, 혼잣말의 다짐을 살리세요. 마지막에 옛 표현 하나와 선택한 현대 표현의 기능을 짧게 설명하세요.",
-          "de": "Übertrage die Szene in heutige koreanische Dialogsprache. Erhalte die Frage nach einer Erinnerung, die bedingte Anweisung, die rhetorische Frage, die neue Erkenntnis und den Vorsatz im Selbstgespräch. Erkläre abschließend kurz die Funktion eines alten Ausdrucks und deiner modernen Entsprechung.",
-          "en": "Rewrite the dialogue in present-day Korean. Preserve the request to recall, the conditional instruction, the rhetorical question, the new realization and the private resolve. Briefly explain the function of one historical form and your modern rendering."
+          "ko": "사극 속 이 장면을 오늘날의 한국어 대사로 고쳐 쓰세요. 회상하여 묻기, 조건이 붙은 지시, 수사적 물음, 새로 알아차림, 혼잣말의 다짐을 살리세요. 마지막에 옛 표현 하나와 선택한 현대 표현의 기능을 짧게 설명하세요.",
+          "de": "Übertrage diese Szene aus einem historischen Drama in heutige koreanische Dialogsprache. Erhalte die Frage nach einer Erinnerung, die bedingte Anweisung, die rhetorische Frage, die neue Erkenntnis und den Vorsatz im Selbstgespräch. Erkläre abschließend kurz die Funktion eines alten Ausdrucks und deiner modernen Entsprechung.",
+          "en": "Rewrite this scene from a historical drama in present-day Korean. Preserve the request to recall, the conditional instruction, the rhetorical question, the new realization and the private resolve. Briefly explain the function of one historical form and your modern rendering."
         },
         "sampleAnswerKo": "스승: “어제 물이 어디까지 찼는지 기억나요? 책을 윗방으로 옮겨 주세요. 비가 그치면 창문을 열어 두고요.”\n제자: “문턱까지 찼어요. 이렇게 소중한 책을 어떻게 여기 두고 가겠어요?”\n스승: “벌써 첫 권은 옮겨 놓았네요.”\n스승의 혼잣말: “난 여기 남아서 끝까지 지킬 거야.”\n‘어찌 … 가리오?’는 방법을 묻는 말이라기보다 그럴 수 없다는 뜻을 강하게 드러내요. 그래서 현대 대사도 ‘어떻게 … 가겠어요?’라고 옮겼어요.",
         "criteriaKo": [

@@ -42,7 +42,7 @@
     },
     {
       "taskId": "KP23:production:02",
-      "sha256": "89a582dc198f832089ed218fab2caae55ecb38b723a24ed35e6cc96bb6194af1",
+      "sha256": "fb592e5a489b4f717700308a33308816b922ce45e856976e934b238338969354",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -51,7 +51,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 는다니1 inventory command-content-question variant 으라니: close-peer question asks missing recipient/object, not new order or 다니1 surprise; core gives polite recast. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품·기사·대화의 표현을 읽고, 주어진 현대 상황에 맞게 의미를 보존해 바꾸는 답안 2개를 연습·평가별로 확인했다."
     },
     {
       "taskId": "KP23:grammar:03",
@@ -120,7 +120,7 @@
     },
     {
       "taskId": "KP23:production:05",
-      "sha256": "777227a18ff628d2678b9417733058d0f6f704c815ed9e15f1806fc80044232d",
+      "sha256": "14147d1f662fb9e0b872e8750b8813327e8abbc61b4dcdef8fbdcd013e194eaf",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -129,7 +129,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 데/데요 recollected direct visit/listening distinct from hearsay 대/대요; less-common register acknowledged and paraphrased 더라고요. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품·기사·대화의 표현을 읽고, 주어진 현대 상황에 맞게 의미를 보존해 바꾸는 답안 2개를 연습·평가별로 확인했다."
     },
     {
       "taskId": "KP23:grammar:06",

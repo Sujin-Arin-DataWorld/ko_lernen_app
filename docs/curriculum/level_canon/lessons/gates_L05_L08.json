@@ -4,7 +4,7 @@
       {
         "id": "L05.G01",
         "skill": "speaking",
-        "sourceKo": "금요일에 친구 소피와 도자기 수업을 듣기로 했다. 둘은 평소 반말을 쓴다. 두 사람 이름으로 예약한 시간은 오후 네 시다. 당신은 그날 다섯 시부터 갈 수 있다. 소피에게 먼저 물어본 뒤, 소피가 괜찮다고 하면 공방 직원에게 전화한다.",
+        "sourceKo": "금요일에 친구 소피와 도자기 수업을 듣기로 했다. 둘은 평소 반말을 쓴다. 두 사람 이름으로 예약한 시간은 오후 네 시다. 나는 그날 다섯 시부터 갈 수 있다. 소피에게 먼저 물어본 뒤, 소피가 괜찮다고 하면 공방 직원에게 전화한다.",
         "prompt": {
           "ko": "같은 예약을 네 시에서 다섯 시로 바꾸려고 해요. 소피에게 반말로 제안하고, 소피가 동의했다고 생각하고 직원에게 해요체로 가능한지 물으세요.",
           "de": "Du möchtest denselben Termin von vier auf fünf Uhr verschieben. Mach Sophie im vertrauten 반말 einen Vorschlag. Stell dir vor, sie stimmt zu, und frag dann beim Atelier im höflichen 해요체 nach.",

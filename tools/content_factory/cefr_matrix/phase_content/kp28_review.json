@@ -68,7 +68,7 @@
     },
     {
       "taskId": "KP28:production:03",
-      "sha256": "ab0a9e16ec1f1c65dd4730f5b61157eaa6a0569993c78f372571707804bfd7ad",
+      "sha256": "447f74e64885d31bd7e47a8494867b6966053a7f7b866ecdff2007bf0ea48191",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -77,7 +77,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 깨나 substantial time with explicit helpful thanks versus explicit non-praise; no automatic sarcasm or zero time. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품·기사·대화의 표현을 읽고, 주어진 현대 상황에 맞게 의미를 보존해 바꾸는 답안 2개를 연습·평가별로 확인했다."
     },
     {
       "taskId": "KP28:grammar:04",
@@ -94,7 +94,7 @@
     },
     {
       "taskId": "KP28:production:04",
-      "sha256": "7318aee7020c9ed538829d074e208306ed647c01d7a0bf9a5ec835fc0ae40e43",
+      "sha256": "3a177eb5eb8bda1724ed1f87b0716c604d99239877099fac34b07d8c0c5e8c1e",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -103,7 +103,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 을랑 marked topic-limited injunction worry/schedule only, check promise/cost decision distinct; not everyday default. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품·기사·대화의 표현을 읽고, 주어진 현대 상황에 맞게 의미를 보존해 바꾸는 답안 2개를 연습·평가별로 확인했다."
     },
     {
       "taskId": "KP28:grammar:05",
@@ -146,7 +146,7 @@
     },
     {
       "taskId": "KP28:production:06",
-      "sha256": "df17b5a08fba57964d1e95316017b25f1aa0e53044c602d6c54182ed0a242315",
+      "sha256": "7f3b83d82c3fa51675ad78c668e2f126af54bfe32f93faad9c5a7bf3036cf54c",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -155,7 +155,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 자면2 named person hypothetically suggests joint review/next-day meeting; suggestion has not yet occurred, no appointment promise. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품·기사·대화의 표현을 읽고, 주어진 현대 상황에 맞게 의미를 보존해 바꾸는 답안 2개를 연습·평가별로 확인했다."
     },
     {
       "taskId": "KP28:grammar:07",
@@ -211,20 +211,7 @@
     },
     {
       "taskId": "KP28:grammar:09",
-      "sha256": "293462bb9c796dbf22d3f4e80027d250b55748e869f8fa436f16eb4e4020c275",
-      "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
-      "checks": [
-        "KO",
-        "EN",
-        "DE",
-        "answer-rubric"
-      ],
-      "note": "KO/EN/DE checked: 던2 sentence-final past experience inquiry between explicitly mutually casual friends, not attributive 던/alternative 든. Practice-only study sample, receptive use only."
-    },
-    {
-      "taskId": "KP28:production:09",
-      "sha256": "c1de0a4dac977c4e1c08607793201cc08741f5f0e4bee09510f4236fce15eda1",
+      "sha256": "95f8029e3e358c2c35907a7313498d6d21823004c48b59720d0d952fb6307206",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -233,7 +220,20 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 던2 sentence-final past experience inquiry between explicitly mutually casual friends, not attributive 던/alternative 든. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 연습과 평가의 현대 대화, 자료에 인용된 말, 화자 의도 및 KO/EN/DE 응답 지시를 대조했다."
+    },
+    {
+      "taskId": "KP28:production:09",
+      "sha256": "4a95038ee5a81b80312fa482c76b8d9edc2f90d10342d2e1e19fa8b69475eae7",
+      "status": "MODEL_QA_PASS",
+      "reviewer": "Codex",
+      "checks": [
+        "KO",
+        "EN",
+        "DE",
+        "answer-rubric"
+      ],
+      "note": "2026-12-03. 작품·기사·대화의 표현을 읽고, 주어진 현대 상황에 맞게 의미를 보존해 바꾸는 답안 2개를 연습·평가별로 확인했다."
     },
     {
       "taskId": "KP28:grammar:10",
@@ -289,16 +289,16 @@
     },
     {
       "taskId": "KP28:listening:01",
-      "sha256": "4e01b102447f272c3f18f5d719d896c46c3a50d262a4b94f96c5e3e9f34b1ec6",
+      "sha256": "462e5b26a8fb1efc940571cc36d452dbbe3d4b8ed22b675e37a67d0ff90e0c2f",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: equal-adult interview and separate A/B scenes. Minseo/Junho6Thursday versusJisu/Doha9Saturday, correctparticles; recipient data coordinator differs from unknown original command author. Suggestion conditional not issued yet, noattendancepromise. Genuine experience question bounded to respondent visit; reported rushed-demand challenge confirmed by next turns. A thankscheckeditems B explicitnonpraise noitems, not sameevent. Listenerdiscomfort separate from explainedlimitedspeakerintent, floorreturned. Seven required command/source/condition/experience/challenge/context/scope criteria. Actual emotionalprosody unverified."
+      "note": "2026-12-03. 연습과 평가의 현대 대화, 자료에 인용된 말, 화자 의도 및 KO/EN/DE 응답 지시를 대조했다."
     },
     {
       "taskId": "KP28:reading:01",
@@ -315,42 +315,42 @@
     },
     {
       "taskId": "KP28:reading:02",
-      "sha256": "34626241bdd6b61181569ee3110e3a8d1e8b467a3307125b8093222b1a8b5e75",
+      "sha256": "1bd33bf5e63e5c9d4e438ad4b9ccecd5fad0efb89598e10d33fe19a62303cf46",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: separate original literary portrayal of same fictionalnamedpeople; mutualcasualagreement, uncontextualised깨나 remainsopen, listener 언중유골 thoughtnotomniscientfact. Memoryfailure notutteranceabsence, onebriefreplynotzero, topicworry excludescheckpromise, readingdisposition notaccuracy. Limited narrator perspective and unknown source maintained. Five required open/memory/minimum/topic/portrait criteria."
+      "note": "2026-12-03. 연습과 평가의 현대 대화, 자료에 인용된 말, 화자 의도 및 KO/EN/DE 응답 지시를 대조했다."
     },
     {
       "taskId": "KP28:writing:01",
-      "sha256": "38bd302d62f82de26d4cf74305fc36a20f3e95b26e8c533cf6d2377416628612",
+      "sha256": "f5c6f71a4287528996b3d25b89da3b8e00d087587bb9edd17dd8563636beb74a",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: two full required meetingnotes/nestedsourceclarification responses. Separate A/Bcontexts, literal/evaluation/discomfort/explainedintent, disagreements/openroles. Recipientquestion notcompletedsubmission, conditional jointlyreview suggestionplusresponse schedulecheck retained, precisewho/where/whichquestions withoutinventedanswers. Compare news/literary naming and ironicambiguity, source-based revision. Meaning/mediation unscored."
+      "note": "2026-12-03. 연습과 평가의 현대 대화, 자료에 인용된 말, 화자 의도 및 KO/EN/DE 응답 지시를 대조했다."
     },
     {
       "taskId": "KP28:speaking:01",
-      "sha256": "bceabecf1ee179979b54bf6f0a641c03437b97de9a4faf828da2e8842f91fa46",
+      "sha256": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored."
+      "note": "2026-12-03. 연습과 평가의 현대 대화, 자료에 인용된 말, 화자 의도 및 KO/EN/DE 응답 지시를 대조했다."
     }
   ]
 }

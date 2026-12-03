@@ -331,9 +331,10 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
       _prefix + _suffix,
     );
     final s = SoriSurfaces.of(context);
+    final canReplay = _showExplanation && widget.audioEnabled;
 
     return QuestLayout(
-      showTtsSpeed: true,
+      showTtsSpeed: canReplay,
       action: ScenarioQuestAction(
         // 지시서 4.11 — _onAccept가 즉시 판정하므로 별도 확인 버튼이 없다
         // (hoerverstehen_quest.dart와 동일한 계약).
@@ -368,17 +369,17 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
             ),
             child: _buildSentenceRow(s),
           ),
-          const SizedBox(height: 16),
-
-          // TTS-Button für vollständige Satz
-          Center(
-            child: SoriButton.outlined(
-              label: t.questReplayAudio,
-              semanticLabel: t.questReplayAudio,
-              icon: Icons.volume_up_rounded,
-              onTap: () => SoriSpeech.speak(_fullSentence),
+          if (canReplay) ...[
+            const SizedBox(height: 16),
+            Center(
+              child: SoriButton.outlined(
+                label: t.questReplayAudio,
+                semanticLabel: t.questReplayAudio,
+                icon: Icons.volume_up_rounded,
+                onTap: () => SoriSpeech.speak(_fullSentence),
+              ),
             ),
-          ),
+          ],
           const SizedBox(height: SoriGaps.questionToOptions),
 
           // Partikel-Chips

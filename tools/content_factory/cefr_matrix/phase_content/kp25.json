@@ -1297,77 +1297,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-건대 문장 만들기",
-        "en": "-건대: write a sentence",
-        "de": "-건대: einen Satz bilden"
+        "ko": "-건대 · 오늘 쓰는 말로 바꾸기",
+        "en": "-건대 · Rephrase in modern Korean",
+        "de": "-건대 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "문어적 틀로 바람이나 판단을 밝힙니다. 화자의 바람을 확정 결정이나 타인의 의무로 바꾸지 않아요.",
-        "en": "Frame a wish or judgement in a literary written form. Do not turn a wish into a decision or another person’s duty.",
-        "de": "Rahme einen Wunsch oder ein Urteil in gehobener Schriftsprache. Mache einen Wunsch nicht zum Beschluss oder zur Pflicht anderer."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "내가 바라건대 검토가 여기서 멈추지 않았으면 한다."
+        "검토가 여기서 멈추지 않기를 바란다."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "나의 검토 지속 희망 / 내가 바라건대 / -았으면 한다",
+        "sourceKo": "비교할 표현: “내가 바라건대 검토가 여기서 멈추지 않았으면 한다.”\n글쓴이의 바람이나 판단을 오늘 쓰는 짧은 검토 의견으로 바꾸세요. 문장 끝은 ‘-다’로 쓰세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "내가 바라건대 검토가 여기서 멈추지 않았으면 한다.",
-              "내가 바라건대 여기서 검토가 멈추지 않았으면 한다."
+              "검토가 여기서 멈추지 않기를 바란다.",
+              "여기서 검토를 멈추지 않았으면 한다."
             ],
             "rejectedAnswers": [
-              "위원회는 검토를 지속하기로 의결했다."
+              "검토는 여기서 끝내야 한다."
             ],
             "explanation": {
-              "ko": "예: 내가 바라건대 검토가 여기서 멈추지 않았으면 한다. 의미가 다른 예: 위원회는 검토를 지속하기로 의결했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 내가 바라건대 검토가 여기서 멈추지 않았으면 한다. Meaning or register error: 위원회는 검토를 지속하기로 의결했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 내가 바라건대 검토가 여기서 멈추지 않았으면 한다. Fehler bei Bedeutung oder Register: 위원회는 검토를 지속하기로 의결했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “검토가 여기서 멈추지 않기를 바란다.”",
+              "en": "One possible answer is “검토가 여기서 멈추지 않기를 바란다.”",
+              "de": "Eine mögliche Antwort lautet „검토가 여기서 멈추지 않기를 바란다.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "나의 요약 단서 누락 판단 / 내가 보건대",
+        "sourceKo": "비교할 표현: “내가 보건대 이 요약에는 단서가 빠져 있다.”\n글쓴이의 바람이나 판단을 오늘 쓰는 짧은 검토 의견으로 바꾸세요. 문장 끝은 ‘-다’로 쓰세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "내가 보건대 이 요약에는 단서가 빠져 있다.",
-              "내가 보건대 이 요약에는 단서가 누락되어 있다."
+              "내가 보기에는 이 요약에 단서가 빠져 있다.",
+              "내가 보기엔 이 요약에서 단서 하나가 빠졌다."
             ],
             "rejectedAnswers": [
-              "법원은 이 요약의 무효를 선고했다."
+              "이 요약에는 필요한 단서가 다 들어 있다."
             ],
             "explanation": {
-              "ko": "예: 내가 보건대 이 요약에는 단서가 빠져 있다. 의미가 다른 예: 법원은 이 요약의 무효를 선고했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 내가 보건대 이 요약에는 단서가 빠져 있다. Meaning or register error: 법원은 이 요약의 무효를 선고했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 내가 보건대 이 요약에는 단서가 빠져 있다. Fehler bei Bedeutung oder Register: 법원은 이 요약의 무효를 선고했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “내가 보기에는 이 요약에 단서가 빠져 있다.”",
+              "en": "One possible answer is “내가 보기에는 이 요약에 단서가 빠져 있다.”",
+              "de": "Eine mögliche Antwort lautet „내가 보기에는 이 요약에 단서가 빠져 있다.“"
             }
           }
         ]

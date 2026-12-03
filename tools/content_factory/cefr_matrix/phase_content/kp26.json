@@ -781,77 +781,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "마는 문장 만들기",
-        "en": "마는: write a sentence",
-        "de": "마는: einen Satz bilden"
+        "ko": "마는 · 오늘 쓰는 말로 바꾸기",
+        "en": "마는 · Rephrase in modern Korean",
+        "de": "마는 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "앞 진술을 인정한 채 어긋나는 평가를 덧붙이는 조사예요. 앞 내용 전체를 부정하지 않아요.",
-        "en": "This particle adds a contrary evaluation while conceding the first statement, without negating it entirely.",
-        "de": "Diese Partikel ergänzt eine gegenläufige Bewertung bei zugestandener erster Aussage, ohne sie vollständig zu verneinen."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "뜻은 좋다마는 방법에는 동의하기 어렵다."
+        "취지는 좋지만 방법에는 동의하기 어려워요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "뜻은 긍정 / 방법 동의 유보 / 좋다마는",
+        "sourceKo": "비교할 표현: “뜻은 좋다마는 방법에는 동의하기 어렵다.”\n양보하는 부분과 남은 문제를 구별해 동료에게 해요체로 전하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "뜻은 좋다마는 방법에는 동의하기 어렵다.",
-              "뜻은 좋다마는 그 방법에는 동의하기 어렵다."
+              "취지는 좋지만 방법에는 동의하기 어려워요.",
+              "뜻은 좋지만 방법에는 동의하기 어려워요."
             ],
             "rejectedAnswers": [
-              "뜻도 방법도 모두 잘못되었다."
+              "취지도 방법도 모두 마음에 들어요."
             ],
             "explanation": {
-              "ko": "예: 뜻은 좋다마는 방법에는 동의하기 어렵다. 의미가 다른 예: 뜻도 방법도 모두 잘못되었다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 뜻은 좋다마는 방법에는 동의하기 어렵다. Meaning or register error: 뜻도 방법도 모두 잘못되었다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 뜻은 좋다마는 방법에는 동의하기 어렵다. Fehler bei Bedeutung oder Register: 뜻도 방법도 모두 잘못되었다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “취지는 좋지만 방법에는 동의하기 어려워요.”",
+              "en": "One possible answer is “취지는 좋지만 방법에는 동의하기 어려워요.”",
+              "de": "Eine mögliche Antwort lautet „취지는 좋지만 방법에는 동의하기 어려워요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "설명 청취 사실 / 의문 남음 / 들었다마는",
+        "sourceKo": "비교할 표현: “설명은 들었다마는 의문은 남아 있다.”\n양보하는 부분과 남은 문제를 구별해 동료에게 해요체로 전하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "설명은 들었다마는 의문은 남아 있다.",
-              "설명을 들었다마는 의문은 여전히 남아 있다."
+              "설명은 들었지만 아직 궁금한 점이 있어요.",
+              "설명을 듣고도 의문이 남아요."
             ],
             "rejectedAnswers": [
-              "설명은 듣지 못했다."
+              "설명을 듣고 궁금한 게 다 풀렸어요."
             ],
             "explanation": {
-              "ko": "예: 설명은 들었다마는 의문은 남아 있다. 의미가 다른 예: 설명은 듣지 못했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 설명은 들었다마는 의문은 남아 있다. Meaning or register error: 설명은 듣지 못했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 설명은 들었다마는 의문은 남아 있다. Fehler bei Bedeutung oder Register: 설명은 듣지 못했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “설명은 들었지만 아직 궁금한 점이 있어요.”",
+              "en": "One possible answer is “설명은 들었지만 아직 궁금한 점이 있어요.”",
+              "de": "Eine mögliche Antwort lautet „설명은 들었지만 아직 궁금한 점이 있어요.“"
             }
           }
         ]
@@ -867,77 +867,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-건만 문장 만들기",
-        "en": "-건만: write a sentence",
-        "de": "-건만: einen Satz bilden"
+        "ko": "-건만 · 오늘 쓰는 말로 바꾸기",
+        "en": "-건만 · Rephrase in modern Korean",
+        "de": "-건만 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "기대와 현실의 어긋남을 문학적으로 드러내요. 결과의 원인이나 다른 인물의 의도까지 말하지는 않아요.",
-        "en": "Express a literary mismatch of expectation and outcome, without establishing causes or another character’s intent.",
-        "de": "Zeige literarisch die Abweichung zwischen Erwartung und Ergebnis, ohne Ursache oder Figurenabsicht festzustellen."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "밤새 기다렸건만 아무도 오지 않았다."
+        "밤새 기다렸는데 아무도 안 왔어요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "밤새 기다림 / 아무도 안 옴 / 기다렸건만",
+        "sourceKo": "비교할 표현: “밤새 기다렸건만 아무도 오지 않았다.”\n이야기에서 기대와 달랐던 점을 해요체로 들려주세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "밤새 기다렸건만 아무도 오지 않았다.",
-              "밤새도록 기다렸건만 아무도 오지 않았다."
+              "밤새 기다렸는데 아무도 안 왔어요.",
+              "밤새 기다렸지만 아무도 오지 않았어요."
             ],
             "rejectedAnswers": [
-              "밤새 기다렸더니 모두 왔다."
+              "밤새 기다린 끝에 누군가 왔어요."
             ],
             "explanation": {
-              "ko": "예: 밤새 기다렸건만 아무도 오지 않았다. 의미가 다른 예: 밤새 기다렸더니 모두 왔다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 밤새 기다렸건만 아무도 오지 않았다. Meaning or register error: 밤새 기다렸더니 모두 왔다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 밤새 기다렸건만 아무도 오지 않았다. Fehler bei Bedeutung oder Register: 밤새 기다렸더니 모두 왔다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “밤새 기다렸는데 아무도 안 왔어요.”",
+              "en": "One possible answer is “밤새 기다렸는데 아무도 안 왔어요.”",
+              "de": "Eine mögliche Antwort lautet „밤새 기다렸는데 아무도 안 왔어요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "여러 번 읽음 / 뜻 여전히 모호 / 읽었건만",
+        "sourceKo": "비교할 표현: “여러 번 읽었건만 뜻은 여전히 모호했다.”\n이야기에서 기대와 달랐던 점을 해요체로 들려주세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "여러 번 읽었건만 뜻은 여전히 모호했다.",
-              "여러 번 읽었건만 여전히 뜻이 모호했다."
+              "여러 번 읽었는데도 무슨 뜻인지 잘 모르겠어요.",
+              "몇 번이나 읽었지만 뜻은 여전히 모호했어요."
             ],
             "rejectedAnswers": [
-              "여러 번 읽어 뜻이 명확해졌다."
+              "여러 번 읽고 뜻을 확실히 알았어요."
             ],
             "explanation": {
-              "ko": "예: 여러 번 읽었건만 뜻은 여전히 모호했다. 의미가 다른 예: 여러 번 읽어 뜻이 명확해졌다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 여러 번 읽었건만 뜻은 여전히 모호했다. Meaning or register error: 여러 번 읽어 뜻이 명확해졌다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 여러 번 읽었건만 뜻은 여전히 모호했다. Fehler bei Bedeutung oder Register: 여러 번 읽어 뜻이 명확해졌다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “여러 번 읽었는데도 무슨 뜻인지 잘 모르겠어요.”",
+              "en": "One possible answer is “여러 번 읽었는데도 무슨 뜻인지 잘 모르겠어요.”",
+              "de": "Eine mögliche Antwort lautet „여러 번 읽었는데도 무슨 뜻인지 잘 모르겠어요.“"
             }
           }
         ]
@@ -1297,77 +1297,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-노라면 문장 만들기",
-        "en": "-노라면: write a sentence",
-        "de": "-노라면: einen Satz bilden"
+        "ko": "-노라면 · 오늘 쓰는 말로 바꾸기",
+        "en": "-노라면 · Rephrase in modern Korean",
+        "de": "-노라면 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "행동이 이어지는 가운데 생기는 경험을 서술해요. 문학적 회고 형식이며 명령이나 완료 보고가 아닙니다.",
-        "en": "Describe an experience arising during a continuing action, in literary recollection, not a command or completion report.",
-        "de": "Beschreibe literarisch eine Erfahrung während fortgesetzten Handelns, keinen Befehl oder Abschlussbericht."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "옛길을 걷노라면 잊었던 장면이 떠오른다."
+        "옛길을 걷다 보면 잊고 있던 장면이 떠올라요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "옛길 걷는 중 잊었던 장면 환기 / 걷노라면",
+        "sourceKo": "비교할 표현: “옛길을 걷노라면 잊었던 장면이 떠오른다.”\n화자가 무엇을 하다가 어떤 기억을 떠올리는지 오늘 쓰는 해요체로 들려주세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "옛길을 걷노라면 잊었던 장면이 떠오른다.",
-              "옛길을 걷노라면 잊고 있던 장면이 떠오른다."
+              "옛길을 걷다 보면 잊고 있던 장면이 떠올라요.",
+              "예전에 다니던 길을 걷다 보면 잊었던 장면이 생각나요."
             ],
             "rejectedAnswers": [
-              "옛길을 반드시 걸어야 한다."
+              "옛길을 걸을 때마다 그 장면을 잊어요."
             ],
             "explanation": {
-              "ko": "예: 옛길을 걷노라면 잊었던 장면이 떠오른다. 의미가 다른 예: 옛길을 반드시 걸어야 한다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 옛길을 걷노라면 잊었던 장면이 떠오른다. Meaning or register error: 옛길을 반드시 걸어야 한다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 옛길을 걷노라면 잊었던 장면이 떠오른다. Fehler bei Bedeutung oder Register: 옛길을 반드시 걸어야 한다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “옛길을 걷다 보면 잊고 있던 장면이 떠올라요.”",
+              "en": "One possible answer is “옛길을 걷다 보면 잊고 있던 장면이 떠올라요.”",
+              "de": "Eine mögliche Antwort lautet „옛길을 걷다 보면 잊고 있던 장면이 떠올라요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "낡은 기록 읽는 중 그날 소리 환기 / 읽노라면",
+        "sourceKo": "비교할 표현: “낡은 기록을 읽노라면 그날의 소리가 떠오른다.”\n화자가 무엇을 하다가 어떤 기억을 떠올리는지 오늘 쓰는 해요체로 들려주세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "낡은 기록을 읽노라면 그날의 소리가 떠오른다.",
-              "낡은 기록을 읽노라면 그날의 소리가 다시 떠오른다."
+              "오래된 기록을 읽다 보면 그날 들었던 소리가 떠올라요.",
+              "낡은 기록을 읽다 보면 그날의 소리가 생각나요."
             ],
             "rejectedAnswers": [
-              "그날의 소리가 현재 실제로 재생되고 있다."
+              "오래된 기록을 읽으면 그날의 소리를 다 잊어요."
             ],
             "explanation": {
-              "ko": "예: 낡은 기록을 읽노라면 그날의 소리가 떠오른다. 의미가 다른 예: 그날의 소리가 현재 실제로 재생되고 있다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 낡은 기록을 읽노라면 그날의 소리가 떠오른다. Meaning or register error: 그날의 소리가 현재 실제로 재생되고 있다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 낡은 기록을 읽노라면 그날의 소리가 떠오른다. Fehler bei Bedeutung oder Register: 그날의 소리가 현재 실제로 재생되고 있다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “오래된 기록을 읽다 보면 그날 들었던 소리가 떠올라요.”",
+              "en": "One possible answer is “오래된 기록을 읽다 보면 그날 들었던 소리가 떠올라요.”",
+              "de": "Eine mögliche Antwort lautet „오래된 기록을 읽다 보면 그날 들었던 소리가 떠올라요.“"
             }
           }
         ]
@@ -2553,17 +2553,17 @@
       "requirementKeys": [],
       "skill": "speaking",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
-        "ko": "두 해석과 두 낭독을 비교하는 대화",
-        "en": "Discuss two readings and two deliveries",
-        "de": "Zwei Lesarten und Vortragsweisen besprechen"
+        "ko": "두 해석을 비교하고 친구에게 설명하기",
+        "en": "Compare two interpretations and explain the passage to a friend",
+        "de": "Zwei Lesarten vergleichen und die Passage im Gespräch erklären"
       },
       "teaching": {
-        "ko": "반말에 합의한 가까운 독자에게 두 비평을 공정하게 소개하고 네 해석의 기준과 구절을 설명하세요. 다른 독자에게는 같은 내용을 해요체로 바꾸되 사건·시간·출처는 유지합니다. 불편한 평가 표현을 인물 전체나 작가의 속마음 판단으로 넓히지 말고 상대에게 다른 읽기를 확인할 기회를 주세요. 같은 단락을 절제된 낭독과 표현적 낭독으로 각각 녹음하고 재생해 실제 들린 휴지·강조와 텍스트의 근거를 나란히 메모합니다. 듣지 못한 감정은 미상이고 표현적 목소리도 실제 분노를 증명하지 않아요. 모어가 다른 동료에게 한국어로 일쑤를 항상으로 바꾸는 오류와 버리다를 무조건 후회로 옮기는 오류를 짚으세요. 원래 화행과 의미 단위를 지켜 다시 말합니다. 자유 해석·낭독 효과는 미채점입니다.",
-        "en": "Fairly present both critiques to a close reader with whom casual speech is agreed, giving criteria and passages for your reading. Recast politely for another reader without changing events, time or attribution. Do not extend an uncomfortable evaluation into judgement of the whole character or author’s mind; invite a different reading. Record restrained and expressive readings of the same paragraph, replay and note actually heard pauses and emphasis alongside textual evidence. Unheard emotions remain unknown and expressive delivery does not prove real anger. Explain in Korean to a colleague with another first language why frequent does not mean always and 버리다 does not always mean regret. Rephrase preserving speech act and meaning units. Interpretation and reading effects remain unscored.",
-        "de": "Stelle einer vertrauten Person mit vereinbartem informellem Register beide Kritiken fair vor und begründe deine Lesart mit Kriterien und Textstellen. Formuliere für weitere Leser höflich um, ohne Ereignisse, Zeit und Quellen zu verändern. Erweitere unangenehme Wertungen nicht zum Urteil über die ganze Figur oder den Geist des Autors; ermögliche andere Lesarten. Nimm denselben Absatz zurückhaltend und ausdrucksvoll auf, höre ihn an und notiere tatsächlich gehörte Pausen und Betonung neben Textbelegen. Ungehörte Gefühle bleiben offen; ausdrucksvoller Vortrag beweist keinen wirklichen Ärger. Erkläre einer Person anderer Erstsprache auf Koreanisch, warum häufig nicht immer und 버리다 nicht stets Reue bedeutet. Formuliere mit erhaltenem Sprechakt und Sinneinheiten erneut. Deutung und Vortragswirkung bleiben unbewertet."
+        "ko": "반말에 합의한 가까운 독자에게 두 비평을 공정하게 소개하고 네 해석의 기준과 구절을 설명하세요. 다른 독자에게는 같은 내용을 해요체로 바꾸되 사건·시간·출처는 유지합니다. 불편한 평가 표현을 인물 전체나 작가의 속마음 판단으로 넓히지 말고 상대에게 다른 읽기를 확인할 기회를 주세요. 같은 대목을 친구에게 오늘 쓰는 말로 설명해 보세요. 어디에 힘을 주고 쉬었는지 녹음을 다시 듣고, 그 말투를 고른 근거를 원문에서 찾아보세요. 듣지 못한 감정은 미상이고 표현적 목소리도 실제 분노를 증명하지 않아요. 모어가 다른 동료에게 한국어로 일쑤를 항상으로 바꾸는 오류와 버리다를 무조건 후회로 옮기는 오류를 짚으세요. 원래 화행과 의미 단위를 지켜 다시 말합니다. 자유 해석·낭독 효과는 미채점입니다.",
+        "en": "Fairly present both critiques to a close reader with whom casual speech is agreed, giving criteria and passages for your reading. Recast politely for another reader without changing events, time or attribution. Do not extend an uncomfortable evaluation into judgement of the whole character or author’s mind; invite a different reading. Explain the passage to a friend in present-day Korean. Listen to your pauses and emphasis, then find words in the original that support your choice of tone. Unheard emotions remain unknown and expressive delivery does not prove real anger. Explain in Korean to a colleague with another first language why frequent does not mean always and 버리다 does not always mean regret. Rephrase preserving speech act and meaning units. Interpretation and reading effects remain unscored.",
+        "de": "Stelle einer vertrauten Person mit vereinbartem informellem Register beide Kritiken fair vor und begründe deine Lesart mit Kriterien und Textstellen. Formuliere für weitere Leser höflich um, ohne Ereignisse, Zeit und Quellen zu verändern. Erweitere unangenehme Wertungen nicht zum Urteil über die ganze Figur oder den Geist des Autors; ermögliche andere Lesarten. Erkläre die Passage einer befreundeten Person auf heutigem Koreanisch. Höre auf Pausen und Betonung in deiner Aufnahme und begründe deinen Ton anhand der Textstelle. Ungehörte Gefühle bleiben offen; ausdrucksvoller Vortrag beweist keinen wirklichen Ärger. Erkläre einer Person anderer Erstsprache auf Koreanisch, warum häufig nicht immer und 버리다 nicht stets Reue bedeutet. Formuliere mit erhaltenem Sprechakt und Sinneinheiten erneut. Deutung und Vortragswirkung bleiben unbewertet."
       },
       "examplesKo": [],
       "minimumScore": 1,

@@ -12,11 +12,13 @@ LEDGER = ROOT / 'tools/content_factory/review/kkeunmari_editorial_revisions_2026
 NOUN_GLOSSES = ROOT / 'tools/content_factory/review/kkeunmari_noun_glosses.tsv'
 
 # Retain dictionary recognition and glosses when a learner chooses these terms.
-# The speaking character should not introduce slurs or sexual/violent terms
-# in an unrelated random turn.
+# Random character turns lack the setting needed for historical titles,
+# socially marked forms of address, and sensitive terms.
 LEARNER_INITIATED = {
     '강간', '계집', '난쟁이', '살인', '살해', '섹스', '아가리', '암살', '염병',
     '인디언', '자살', '창녀',
+    '각하', '니들', '당신', '동무', '마누라', '마님', '마마', '아씨', '애비', '여보',
+    '자네', '전하', '폐하',
 }
 
 # Subtitle frequency counts common grammatical fragments, not these rare

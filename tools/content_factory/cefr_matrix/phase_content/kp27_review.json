@@ -94,7 +94,7 @@
     },
     {
       "taskId": "KP27:production:04",
-      "sha256": "09836e18195de86223c1ad78ff027a5a04df61cec837a1bb33deed591df85eaa",
+      "sha256": "eecc6960330172d83aa0d54a71ecca5c0087115e2c22daf0728da9bed043673a",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -103,7 +103,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 기로서니 conceded busyness/cost does not justify unverified assertion/omitted consent; marked quoted reproach and peer repair. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품·기사·대화의 표현을 읽고, 주어진 현대 상황에 맞게 의미를 보존해 바꾸는 답안 2개를 연습·평가별로 확인했다."
     },
     {
       "taskId": "KP27:grammar:05",
@@ -198,7 +198,7 @@
     },
     {
       "taskId": "KP27:production:08",
-      "sha256": "12a7eb70fd10c0eabec01df172e29c9a79df86e7434d3233bb18f74212cfd057",
+      "sha256": "fab67f49e3112d46136017d3d97cbe671632ac6ab94d9da37aa96d14b5d0ffb4",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -207,7 +207,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 으려도 intended explanation/check blocked by denied opportunity/original access, not voluntary refusal or successful check. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품·기사·대화의 표현을 읽고, 주어진 현대 상황에 맞게 의미를 보존해 바꾸는 답안 2개를 연습·평가별로 확인했다."
     },
     {
       "taskId": "KP27:grammar:09",
@@ -224,7 +224,7 @@
     },
     {
       "taskId": "KP27:production:09",
-      "sha256": "d523f79d328cacba1aeaa4409631b911c0e0f1fd2ec9ccbabe753ad0def02344",
+      "sha256": "308c6fca7dad187531887308cf61f4b3c87c92efc44bc0b158c38b7dd54ecadd",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -233,7 +233,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 을라치면 narrated-day recurrent interruption at attempted start; no universal future claim or answered questions. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품·기사·대화의 표현을 읽고, 주어진 현대 상황에 맞게 의미를 보존해 바꾸는 답안 2개를 연습·평가별로 확인했다."
     },
     {
       "taskId": "KP27:grammar:10",

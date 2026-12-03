@@ -211,6 +211,29 @@ class CoursePracticeAuthoringTest(unittest.TestCase):
             for voice, text in pairs:
                 self.assertIn(generate_tts.cache_sha1(voice, text), allowed[voice], (voice, text))
 
+    def test_historical_dialogue_is_read_and_the_games_practise_modern_speech(self):
+        unit = self.units["L12.U11"]
+        recall = next(task for task in unit["items"] if task["role"] == "recall")
+        self.assertIn("수업용 창작 사극 장면", recall["sourceKo"])
+        self.assertIn("스승: 자네가", recall["sourceKo"])
+        sentence, = unit["sentenceGame"]
+        cloze, = unit["clozeGame"]
+        self.assertEqual(sentence["targetKo"], "그 자료, 직접 가져오셨어요?")
+        self.assertEqual(cloze["sentenceKo"], "그 자료, 직접 ＿＿＿?")
+        self.assertEqual(cloze["answer"], "가져오셨어요")
+        self.assertEqual(cloze["de"], "Haben Sie die Unterlagen selbst mitgebracht?")
+        self.assertEqual(cloze["en"], "Did you bring those documents yourself?")
+        self.assertEqual(set(cloze["distractors"]), {"가져가실래요", "보내드릴까요"})
+        words = practice.read_json(practice.DATA / "course_practice_words.json")
+        self.assertTrue({"자네", "그대"}.isdisjoint(card["ko"] for card in words["L12.U11"]))
+        self.assertIn("제자", unit["wordExamples"])
+        for uid, other in self.units.items():
+            for game in other.get("sentenceGame", []):
+                self.assertNotRegex(game["targetKo"], r"(?<![가-힣])(?:자네|자넨)", uid)
+            for game in other.get("clozeGame", []):
+                for option in [game["answer"], *game["distractors"]]:
+                    self.assertNotRegex(option, r"^(?:자네|자넨)", uid)
+
     def test_unit_games_use_taught_words_and_examples(self):
         words = practice.read_json(practice.DATA / "course_practice_words.json")
         evidence = practice.LESSONS.parent / "validation/game_words.tsv"

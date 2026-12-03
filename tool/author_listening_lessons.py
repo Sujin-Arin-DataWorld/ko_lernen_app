@@ -3,7 +3,9 @@
 Run from any directory. No network, TTS generation, or source-corpus mutation.
 Advanced rows: scenario | evidence line | three KO/DE/EN options (correct first).
 """
+import copy
 import csv
+import hashlib
 import json
 from pathlib import Path
 from difflib import SequenceMatcher
@@ -435,8 +437,31 @@ def contrast_explanation(evidence, options):
     )
 
 
+def listening_revisions():
+    path = Path(__file__).with_name('listening_supplement_revisions.json')
+    return json.loads(path.read_text(encoding='utf-8'))
+
+
+def apply_listening_revisions(lesson, corrections):
+    """Update published prompts and choices while retaining their reviewed sources."""
+    lesson = copy.deepcopy(lesson)
+    for question in lesson['questions']:
+        revision = corrections.pop(question['id'], None)
+        if revision is None:
+            continue
+        source = json.dumps(question, ensure_ascii=False, sort_keys=True, separators=(',', ':'))
+        if hashlib.sha256(source.encode()).hexdigest() != revision['sourceSha256']:
+            raise ValueError(f"Listening manuscript changed: {question['id']}")
+        if 'prompt' in revision:
+            question['prompt'] = revision['prompt']
+        for index, replacement in revision.get('options', {}).items():
+            question['options'][int(index)] = replacement
+    return lesson
+
+
 def reviewed_supplements():
-    """Reuse exact authored lessons only from promoted, approved batches."""
+    """Publish corrections separately from the retained promotion manuscripts."""
+    corrections = listening_revisions()
     result = {}
     for path in sorted((ROOT / 'tools/content_factory/drafts').glob('batch_*_manifest.json')):
         manifest = json.loads(path.read_text(encoding='utf-8'))
@@ -452,7 +477,9 @@ def reviewed_supplements():
             sid, = lesson['contentIds']
             assert sid not in result, f'Duplicate supplement: {sid}'
             assert lesson['id'] == f'listening.{lesson["level"]}.{sid}'
-            result[sid] = lesson
+            result[sid] = apply_listening_revisions(lesson, corrections)
+    if corrections:
+        raise ValueError(f"Listening revisions without questions: {sorted(corrections)}")
     return result
 
 

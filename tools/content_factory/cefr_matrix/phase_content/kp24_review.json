@@ -16,7 +16,7 @@
     },
     {
       "taskId": "KP24:production:01",
-      "sha256": "b81339e55df26af91fa4f756acd44467faa27899c96d6352f02850d6326d0a8b",
+      "sha256": "c1dcdf676d541559e4829ff991726b775513dc6b2210f975b44ef21028b1b222",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -25,7 +25,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 거라 imperative limited to explicitly fictional guardian-child stage lines, never default polite command to equal adults. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품·기사·대화의 표현을 읽고, 주어진 현대 상황에 맞게 의미를 보존해 바꾸는 답안 2개를 연습·평가별로 확인했다."
     },
     {
       "taskId": "KP24:grammar:02",
@@ -42,7 +42,7 @@
     },
     {
       "taskId": "KP24:production:02",
-      "sha256": "c315ac5fd1dae3c067bca1db745273cff947f87044898a21416a2b95c0b8a723",
+      "sha256": "2c3023dc2eafea1930f61c333efb5fb9231090a65ae1e66a7abca145802e1b1e",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -51,7 +51,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 고말고 emphatic understanding/knowledge of effort, scope excludes taking over work or approving every outcome. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품·기사·대화의 표현을 읽고, 주어진 현대 상황에 맞게 의미를 보존해 바꾸는 답안 2개를 연습·평가별로 확인했다."
     },
     {
       "taskId": "KP24:grammar:03",
@@ -354,16 +354,16 @@
     },
     {
       "taskId": "KP24:writing:01",
-      "sha256": "cb010e0caa512428f58f74c708b88ed32d8b84a2e53ffb0c896289f61cb65472",
+      "sha256": "92199b86557571a69e25d7ab72653fa8da5cd8b57ccf713d662dff0ac728a65d",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE: three required complete texts, intimate reflection, public reflection with sentence-level distance notes, and critical argument with strongest objection/alternative reading. Preserve actual agreed relationship, third-person honorification, hearsay, unresolved responsibility and distinction among narrator/character/critic. Correct added certainty without asserting opposite intention; source-bound revision, no decorative hedging substitute. Meaning/style effects unscored."
+      "note": "2026-12-03. 연습과 평가의 현대 대화, 자료에 인용된 말, 화자 의도 및 KO/EN/DE 응답 지시를 대조했다."
     },
     {
       "taskId": "KP24:speaking:01",

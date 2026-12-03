@@ -867,77 +867,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-는다니1 문장 만들기",
-        "en": "-는다니1: write a sentence",
-        "de": "-는다니1: einen Satz bilden"
+        "ko": "-는다니1 · 오늘 쓰는 말로 바꾸기",
+        "en": "-는다니1 · Rephrase in modern Korean",
+        "de": "-는다니1 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "여기서는 전달된 지시의 내용을 묻는 -으라니 변이예요. 친한 동료 사이에서 누구에게·무엇을과 함께 지시의 빈칸을 확인해요. 자신이 새 명령을 내리거나 들은 말에 감탄하는 용례와 구별합니다.",
-        "en": "Here the -으라니 variant asks about a reported instruction. Among close peers, who or what asks for missing content. Distinguish issuing your own command and reacting with surprise.",
-        "de": "Hier fragt die Variante -으라니 nach dem Inhalt einer übermittelten Anweisung. Unter vertrauten Gleichgestellten klärt wer oder was eine Lücke. Unterscheide eigene Befehle und überraschte Reaktionen."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "담당자가 자료를 누구에게 제출하라니?"
+        "담당자가 자료를 누구한테 내라고 했어?"
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "친한 동료가 전해 들은 지시에서 자료를 받을 사람 묻기 / 담당자 / 자료 / 누구에게 / 제출하라니?",
+        "sourceKo": "비교할 표현: “담당자가 자료를 누구에게 제출하라니?”\n전해 들은 지시에서 빠진 정보를 친한 동료에게 반말로 물어보세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "담당자가 자료를 누구에게 제출하라니?",
-              "담당자가 누구에게 자료를 제출하라니?"
+              "담당자가 자료를 누구한테 내라고 했어?",
+              "담당자가 자료를 누구에게 제출하라고 했어?"
             ],
             "rejectedAnswers": [
-              "자료를 지금 제출해."
+              "담당자가 자료를 다 냈어."
             ],
             "explanation": {
-              "ko": "예: 담당자가 자료를 누구에게 제출하라니? 의미가 다른 예: 자료를 지금 제출해. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 담당자가 자료를 누구에게 제출하라니? Meaning or register error: 자료를 지금 제출해. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 담당자가 자료를 누구에게 제출하라니? Fehler bei Bedeutung oder Register: 자료를 지금 제출해. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “담당자가 자료를 누구한테 내라고 했어?”",
+              "en": "One possible answer is “담당자가 자료를 누구한테 내라고 했어?”",
+              "de": "Eine mögliche Antwort lautet „담당자가 자료를 누구한테 내라고 했어?“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "친한 동료에게 전해진 지시의 준비물 묻기 / 진행자 / 내일까지 / 무엇을 / 준비하라니?",
+        "sourceKo": "비교할 표현: “진행자가 내일까지 무엇을 준비하라니?”\n전해 들은 지시에서 빠진 정보를 친한 동료에게 반말로 물어보세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "진행자가 내일까지 무엇을 준비하라니?",
-              "진행자가 무엇을 내일까지 준비하라니?"
+              "진행자가 내일까지 뭘 준비하라고 했어?",
+              "진행자가 내일까지 무엇을 준비하라고 했어?"
             ],
             "rejectedAnswers": [
-              "준비가 이미 끝났어."
+              "진행자가 내일까지 준비를 다 해 준대."
             ],
             "explanation": {
-              "ko": "예: 진행자가 내일까지 무엇을 준비하라니? 의미가 다른 예: 준비가 이미 끝났어. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 진행자가 내일까지 무엇을 준비하라니? Meaning or register error: 준비가 이미 끝났어. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 진행자가 내일까지 무엇을 준비하라니? Fehler bei Bedeutung oder Register: 준비가 이미 끝났어. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “진행자가 내일까지 뭘 준비하라고 했어?”",
+              "en": "One possible answer is “진행자가 내일까지 뭘 준비하라고 했어?”",
+              "de": "Eine mögliche Antwort lautet „진행자가 내일까지 뭘 준비하라고 했어?“"
             }
           }
         ]
@@ -1125,77 +1125,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-데 문장 만들기",
-        "en": "-데: write a sentence",
-        "de": "-데: einen Satz bilden"
+        "ko": "-데 · 오늘 쓰는 말로 바꾸기",
+        "en": "-데 · Rephrase in modern Korean",
+        "de": "-데 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "직접 경험한 과거를 회상하는 종결 -데·-데요예요. 다른 사람에게 들었다는 -대·-대요와 한 글자 차이지만 출처가 달라요. 이 말투를 읽고 더 널리 쓰는 -더라고요로도 풀어 말해요.",
-        "en": "Sentence-final -데/-데요 recalls direct past experience. The similar-looking hearsay -대/-대요 has a different source. Recognise this register and also paraphrase with common -더라고요.",
-        "de": "Das Satzende -데/-데요 erinnert an eigenes vergangenes Erleben. Das ähnlich geschriebene Hörensagen -대/-대요 hat eine andere Quelle. Erkenne diese Sprechweise und formuliere auch mit gebräuchlichem -더라고요 um."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "어제 직접 가 보니 전시실이 꽤 조용하데요."
+        "어제 가 보니까 전시실이 꽤 조용하더라고요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "직접 방문 회상 / 어제 직접 가 보다 / 전시실 꽤 조용하다 / -데요",
+        "sourceKo": "비교할 표현: “어제 직접 가 보니 전시실이 꽤 조용하데요.”\n직접 보고 들은 인상을 동료에게 해요체로 이야기하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "어제 직접 가 보니 전시실이 꽤 조용하데요.",
-              "어제 직접 가 보니 전시실은 꽤 조용하데요."
+              "어제 가 보니까 전시실이 꽤 조용하더라고요.",
+              "어제 직접 가 봤는데 전시실이 꽤 조용했어요."
             ],
             "rejectedAnswers": [
-              "전시실이 조용하다고 전해 들었어요."
+              "전시실이 꽤 조용하다고 들었어요."
             ],
             "explanation": {
-              "ko": "예: 어제 직접 가 보니 전시실이 꽤 조용하데요. 의미가 다른 예: 전시실이 조용하다고 전해 들었어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 어제 직접 가 보니 전시실이 꽤 조용하데요. Meaning or register error: 전시실이 조용하다고 전해 들었어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 어제 직접 가 보니 전시실이 꽤 조용하데요. Fehler bei Bedeutung oder Register: 전시실이 조용하다고 전해 들었어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “어제 가 보니까 전시실이 꽤 조용하더라고요.”",
+              "en": "One possible answer is “어제 가 보니까 전시실이 꽤 조용하더라고요.”",
+              "de": "Eine mögliche Antwort lautet „어제 가 보니까 전시실이 꽤 조용하더라고요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "직접 청취 회상 / 어제 직접 들어 보다 / 설명 또렷하다 / -데요",
+        "sourceKo": "비교할 표현: “어제 직접 들어 보니 설명이 또렷하데요.”\n직접 보고 들은 인상을 동료에게 해요체로 이야기하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "어제 직접 들어 보니 설명이 또렷하데요.",
-              "어제 직접 들어 보니 설명은 또렷하데요."
+              "어제 직접 들어 보니까 설명이 또렷하더라고요.",
+              "어제 직접 들었는데 설명이 또렷했어요."
             ],
             "rejectedAnswers": [
-              "설명이 또렷하다고 전해 들었어요."
+              "설명이 또렷하다는 얘기를 들었어요."
             ],
             "explanation": {
-              "ko": "예: 어제 직접 들어 보니 설명이 또렷하데요. 의미가 다른 예: 설명이 또렷하다고 전해 들었어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 어제 직접 들어 보니 설명이 또렷하데요. Meaning or register error: 설명이 또렷하다고 전해 들었어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 어제 직접 들어 보니 설명이 또렷하데요. Fehler bei Bedeutung oder Register: 설명이 또렷하다고 전해 들었어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “어제 직접 들어 보니까 설명이 또렷하더라고요.”",
+              "en": "One possible answer is “어제 직접 들어 보니까 설명이 또렷하더라고요.”",
+              "de": "Eine mögliche Antwort lautet „어제 직접 들어 보니까 설명이 또렷하더라고요.“"
             }
           }
         ]

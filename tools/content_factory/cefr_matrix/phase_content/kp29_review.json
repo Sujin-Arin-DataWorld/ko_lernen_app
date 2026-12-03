@@ -16,7 +16,7 @@
     },
     {
       "taskId": "KP29:production:01",
-      "sha256": "e5b4a41e057f326966f6c9685ddca908a30dd376783aad24e8715b0a516f4899",
+      "sha256": "4871a885c1c925053442cdbb82620eef5decd014723dd2a56a11b1ee3167f277",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -25,7 +25,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 으리라 speaker futureexpectation/selfresolve, not accomplished verification or command to others. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 이 기록은 내가 끝까지 지킬게."
     },
     {
       "taskId": "KP29:grammar:02",
@@ -42,7 +42,7 @@
     },
     {
       "taskId": "KP29:production:02",
-      "sha256": "d9039a99121a564fe16c6b53c34b5d72076eb65ec6633246ac9248f3bd0874ee",
+      "sha256": "6095bbc2b995ed0f5895ca4361f3923a4449f05db17fe71f6ebb3f32be681ce7",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -51,7 +51,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 으리오 explicitly selfdirected rhetorical difficultknowing versus cannot-not-know; polarity respected, not name-list request. Dictionary79283 permits spoken selftalk, not literature-only. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 내가 이 사정을 왜 모르겠어?"
     },
     {
       "taskId": "KP29:grammar:03",
@@ -68,7 +68,7 @@
     },
     {
       "taskId": "KP29:production:03",
-      "sha256": "8bcae1a0cdb556e882a66e90d819d0c651d5919dc815260ba58a373717aedb58",
+      "sha256": "2f4b9753ebf04ddba05990b3a2a2d6e4071e8b2393816678ee9f7311aa0d8fea",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -77,7 +77,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 으련마는 plausible arrival/understanding contrasted with actual leaving/bookclosing; expectedresult remainsunknown. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 다시 읽으면 뜻을 알 수도 있었는데 그 사람은 책을 덮었어요."
     },
     {
       "taskId": "KP29:grammar:04",
@@ -94,7 +94,7 @@
     },
     {
       "taskId": "KP29:production:04",
-      "sha256": "e38fea8881c8acc68f75ced55c2162aacb3ae3e2f9231749925b778b6a21e777",
+      "sha256": "468c9243a441a7d6a0f220d1213764dd0edbe07c601d1fb6d5a56b21d7b6b0e2",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -103,7 +103,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 으리라고 character futurebelief/report, narrator notguarantor; unconfirmed discovery/preservation. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 그 사람은 기록이 남을 거라고 말했어요."
     },
     {
       "taskId": "KP29:grammar:05",
@@ -120,7 +120,7 @@
     },
     {
       "taskId": "KP29:production:05",
-      "sha256": "976f148bc08eb87b4c0b9de03340978c56a931e7f506eb5e4287a145cacd0431",
+      "sha256": "c8dd40cc389dd2969ffb28b4013112744abcafe87c978fb99f03f2809751398e",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -129,7 +129,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 으리라는 quoted forecast modifies unsupported expectation/unverified unanimous-assent assumption, not truth endorsement. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 모두가 동의할 거라는 가정부터 살펴봐야 해요."
     },
     {
       "taskId": "KP29:grammar:06",
@@ -146,7 +146,7 @@
     },
     {
       "taskId": "KP29:production:06",
-      "sha256": "c5fe6cd4a40665ef7d757ef9f549a066151d8152c67c75211b34f0ae59154ca4",
+      "sha256": "5bfb267e989ad07d0d6e0c146c75b626fedb2536e6424e5125e4ba54f62d1f6f",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -155,7 +155,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 던가2 explicit selfmemory search location/utterance, no listenerduty or inference noevent occurred. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 내가 그때 뭐라고 했더라?"
     },
     {
       "taskId": "KP29:grammar:07",
@@ -172,7 +172,7 @@
     },
     {
       "taskId": "KP29:production:07",
-      "sha256": "d7512ba6e1c3944b2a9a4e687c744730e5fd46a114fcf01a5bcdfe80576358e3",
+      "sha256": "b81d4ef85da926b87e2307bfa92433803d0fb7f62c3bdd635711ebe10c43ec4b",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -181,7 +181,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 는가2 rhetorical problem of sufficientgrounds/judgementcriteria with following argument; no general everyquestion-is-rhetorical claim. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 우리는 뭘 근거로 판단하나요?"
     },
     {
       "taskId": "KP29:grammar:08",
@@ -198,7 +198,7 @@
     },
     {
       "taskId": "KP29:production:08",
-      "sha256": "66c6191fa8bd3400face17ea92477369068ed2743b64e550df23529d0eefb933",
+      "sha256": "7f8e498286e41c256e2b1f2d1378e866de833a12f4a74ccd7f364bc669e11510",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -207,7 +207,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 라2 archaicdeclarative past/pending fact, not same-spelled imperative. Officialdictionary79275 checked. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 그건 아직 정해지지 않았어요."
     },
     {
       "taskId": "KP29:grammar:09",
@@ -224,7 +224,7 @@
     },
     {
       "taskId": "KP29:production:09",
-      "sha256": "e8805a37e6487bd1b99ca209f48dfa27a3519569f1b249e52cd97e3ae8a90846",
+      "sha256": "fbc400ff3d29c951665f6949ba4613173f17c05c368959fc4d137b468b36b8b8",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -233,7 +233,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 으니4 officialdictionary80851 basic familiarquestion, thisfictionalpeerplay explicitlymarks behavioralreproach in followup. No fixeddiagnosis/blame meaning or recommendation to peers. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 문장을 읽고 지정된 상대에게 오늘 쓰는 한국어로 옮긴다. KO/EN/DE 지시와 두 자료의 답안·의미가 달라진 오답·평가 예시를 대조했다. 평가 예: 확인도 안 해 보고 왜 그렇게 말이 많아?"
     },
     {
       "taskId": "KP29:grammar:10",
@@ -328,7 +328,7 @@
     },
     {
       "taskId": "KP29:speaking:01",
-      "sha256": "5855ae56afd5192ed822a09fe1fafdb8d01098faec6fc8455ba0868d88146605",
+      "sha256": "5249e3951deb49af5297e782df497d44d6d0adc0ab50f053b023d2f8b34b380b",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -337,7 +337,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: formalpubliccomparison andpolitenonspecialistexplanation, reasonsforwithholding withouttotaldenial/presumedassent. Recordreplay genrebased으리오/는가/으니 withfollowup notuniversal risingintonation/blame. Fictionalreproach notdefaultpeertone. Koreanmediation quotedprediction→guarantee andselfquestion→listenerduty errors; unscoredmeaning/prosody. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "2026-12-03. 작품 인용의 관계와 화행, 현대 화자의 발화 및 과제 지시를 KO/EN/DE로 검토했다. 연습·평가에 주어진 장면과 응답 기준을 대조했다."
     }
   ]
 }
