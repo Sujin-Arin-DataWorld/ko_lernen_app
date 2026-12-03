@@ -1272,6 +1272,39 @@ void main() {
       expect(stub.spoken, ['저는 학생이에요.']);
     });
 
+    testWidgets('particlePop keeps a correct retry during the wrong-answer flash', (
+      tester,
+    ) async {
+      final speech = stubSoriSpeech();
+      final results = <QuestResult>[];
+      await _pumpQuest(
+        tester,
+        ParticlePopQuest(
+          data: const {
+            'prefix': '롤러코스터',
+            'suffix': ' 타고 싶어.',
+            'options': ['를', '을', '에'],
+            'correctIndex': 0,
+            'acceptedIndices': [2],
+          },
+          onComplete: results.add,
+        ),
+        locale: const Locale('en'),
+        viewport: _viewports[2],
+        disableAnimations: false,
+      );
+      await _tapPointerOwned(tester, find.byKey(const ValueKey('answer-1')));
+      await _tapPointerOwned(tester, find.byKey(const ValueKey('answer-2')));
+      // Advance the wrong flash, the success animation, and its final delay.
+      for (var i = 0; i < 3; i++) {
+        await tester.pump(const Duration(milliseconds: 210));
+      }
+      expect(tester.takeException(), isNull);
+      expect(results.single.passed, isTrue);
+      expect(results.single.firstTry, isFalse);
+      expect(speech.spoken, ['롤러코스터에 타고 싶어.']);
+    });
+
     testWidgets('particlePop은 2회 오답(탭 2회) 공개 직후 완성 문장을 1회 읽는다', (tester) async {
       final stub = stubSoriSpeech();
       await _pumpQuest(
@@ -1362,10 +1395,7 @@ void main() {
         await _tapPointerOwned(tester, wrong);
         await tester.pump(const Duration(milliseconds: 250));
 
-        // 2회차 오답(소진) — 첫 200ms 플래시 지연은 흘려보낸다(그 안의
-        // `setState`는 mounted 가드가 없는 별개의 기존 결함이라 disposed
-        // 상태로 통과시키면 이 테스트가 다른 이유로 실패한다 — PR2 리뷰
-        // Minor 참고, 범위 밖). 그 다음 이어지는 "정답 공개" 200ms 지연
+        // 2회차 오답(소진) — 첫 200ms 플래시 지연을 흘린 뒤 "정답 공개" 200ms 지연
         // (`await Future<void>.delayed(200ms)`, particle_pop_quest.dart 참고)
         // 도중에 위젯을 화면에서 치운다. mounted 가드가 없으면 다음 화면에서
         // SoriSpeech.speak(_fullSentence)가 새로 시작해 버린다.

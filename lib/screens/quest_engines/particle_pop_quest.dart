@@ -101,7 +101,7 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
   }
 
   Future<void> _onAccept(int idx) async {
-    if (_completed) return;
+    if (_completed || _tries >= 2) return;
 
     HapticService.selectionClick();
     setState(() {
@@ -135,36 +135,38 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
         _completed = true;
         _passed = true;
         _lastWrong = null;
+        _wrongFlash = false;
       });
       if (!instant) {
         await _scaleCtrl.forward();
         await _scaleCtrl.reverse();
         await Future<void>.delayed(const Duration(milliseconds: 200));
       }
-      if (mounted) setState(() => _showExplanation = true);
+      if (!mounted) return;
+      setState(() => _showExplanation = true);
       // 답 공개 후 정답 문장 1회 읽기(Fable 룰링, Fix round 1) — _fullSentence는
       // tool/generate_tts.py collect()의 particlePop 전용 브랜치가 모든
       // particlePop 퀘스트에 대해 무조건 수집하므로 canonical corpus에
       // 있음이 보장된다(STEP 0 확인).
-      if (mounted && widget.audioEnabled) {
+      if (widget.audioEnabled) {
         SoriSpeech.speak(_fullSentence);
       }
       _report(true);
     } else {
       SoundService.wrong();
-      _tries++;
+      final attempt = ++_tries;
       setState(() {
         _lastWrong = idx;
         _wrongFlash = !instant;
       });
       if (!instant) {
         await Future<void>.delayed(const Duration(milliseconds: 200));
-        if (mounted) {
-          setState(() => _wrongFlash = false);
-        }
+        // A later tap or reveal owns the slot while this flash is pending.
+        if (!mounted || _completed || attempt != _tries) return;
+        setState(() => _wrongFlash = false);
       }
 
-      if (_tries >= 2) {
+      if (attempt >= 2) {
         setState(() {
           _droppedIndex = _correctIndex;
           _completed = true;
@@ -173,12 +175,13 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
         if (!instant) {
           await Future<void>.delayed(const Duration(milliseconds: 200));
         }
-        if (mounted) setState(() => _showExplanation = true);
-        if (mounted && widget.audioEnabled) {
+        if (!mounted) return;
+        setState(() => _showExplanation = true);
+        if (widget.audioEnabled) {
           SoriSpeech.speak(_fullSentence);
         }
         _report(false);
-      } else if (mounted) {
+      } else {
         setState(() => _droppedIndex = null);
       }
     }
