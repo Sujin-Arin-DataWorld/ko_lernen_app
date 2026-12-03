@@ -6,7 +6,9 @@ import 'decoration_reward_service.dart';
 import 'gye_service.dart';
 import 'gye_member_quest_service.dart';
 import 'storage_service.dart';
+
 import 'dart:async' show unawaited;
+
 import 'diagnostics_service.dart';
 
 /// Phase 4 (stately-rising-jongga) — Quest-Progress Computation.
@@ -101,13 +103,12 @@ class QuestTracker {
     List<QuestProgress> progresses,
   ) async {
     for (final p in progresses) {
-      if (p.completed && p.completedAtIso == null) {
+      if (p.completed && p.completionVerified && p.completedAtIso == null) {
         // p.completedAtIso == null 은 "방금 도달" 의미 (computeAll 의 mark 참고)
         // 완료 marker 보다 보상 상자를 먼저 기록한다. 두 저장 사이에 앱이 꺼져도
         // 다음 실행에서 아직 완료되지 않은 퀘스트가 다시 계산되고, 이미 저장된
         // 상자를 확인한 뒤 marker 만 마무리한다. 같은 퀘스트의 보상 중복도 막는다.
-        await DecorationRewardService.ensurePendingBoxForQuest(p.questId);
-        await Storage.markQuestCompleted(p.questId);
+        if (!await DecorationRewardService.completeQuest(p.questId)) continue;
         // 2픽: 방금 완료한 퀘스트를 계 피드에 broadcast (축하 유도) — best-effort.
         // 보상 상자·완료 마커는 위에서 이미 로컬에 기록됐으므로, 소셜 계층이
         // 없거나(오프라인·미로그인) 실패해도 학습 보상은 유실되지 않는다.
@@ -146,7 +147,7 @@ class QuestTracker {
   /// persist 한다. 공부만으로도(퀘스트 화면 안 열어도) 학습자가 획득한 보자기가
   /// 생산된다. best-effort — 자체 오류를 삼켜 UI 호출자(홈·사랑방)가 무조건
   /// await 할 수 있다. 멱등: [persistNewCompletions] 는 처음 도달한 퀘스트만
-  /// 처리하고 [DecorationRewardService.ensurePendingBoxForQuest] 는 중복을
+  /// 처리하고 [DecorationRewardService.completeQuest] 는 중복을
   /// 거부하므로 여러 화면에서 불러도 이중 지급 없음.
   static Future<void> syncEarnedRewards() async {
     try {

@@ -16,6 +16,16 @@ void main() {
     await Storage.init();
   });
 
+  test('trying a Bojagi object in the room cannot claim or place it', () {
+    const room = PersonalRoomSurface.sarangbang;
+    const slug = 'decoration_seoan';
+    final preview = RoomLayoutService.previewDecoration(room, slug);
+    expect(preview[room]!.single.assetId, slug);
+    expect(RoomLayoutService.load().layouts[room] ?? [], isEmpty);
+    expect(Storage.roomLayoutsV3Raw, isNull);
+    expect(Storage.ownedDecor, isNot(contains(slug)));
+  });
+
   test(
     'adapts v2 in memory without writing until the first real edit',
     () async {

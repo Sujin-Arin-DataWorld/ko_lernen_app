@@ -8,6 +8,9 @@ import 'package:url_launcher/link.dart';
 
 import '../l10n/generated/app_localizations.dart';
 import '../models/cultural_glossary.dart';
+import '../models/personal_room.dart';
+import '../services/room_layout_service.dart';
+import '../widgets/sori/personal_room_scene.dart';
 import '../services/decoration_reward_service.dart';
 import '../services/haptic_service.dart';
 import '../services/learning_journey.dart';
@@ -592,6 +595,57 @@ class _CandidateCard extends StatelessWidget {
                   ),
                 ),
               ),
+              if (showUnfinishedHanok)
+                IconButton(
+                  key: ValueKey('room-preview-$slug'),
+                  tooltip: '${t.dancheongPreview} · $name',
+                  icon: const Icon(Icons.visibility_outlined),
+                  onPressed: () {
+                    const surface = PersonalRoomSurface.sarangbang;
+                    final layouts = RoomLayoutService.previewDecoration(
+                      surface,
+                      slug,
+                    );
+                    showModalBottomSheet<void>(
+                      context: context,
+                      useSafeArea: true,
+                      isScrollControlled: true,
+                      builder: (context) => SafeArea(
+                        child: FractionallySizedBox(
+                          heightFactor: .78,
+                          child: Padding(
+                            padding: const EdgeInsets.all(16),
+                            child: Column(
+                              children: [
+                                Text(
+                                  name,
+                                  style: Theme.of(context).textTheme.titleLarge,
+                                ),
+                                const SizedBox(height: 8),
+                                Expanded(
+                                  child: Center(
+                                    child: PersonalRoomScene(
+                                      surface: surface,
+                                      layouts: layouts,
+                                      interactive: false,
+                                    ),
+                                  ),
+                                ),
+                                TextButton(
+                                  onPressed: () => Navigator.pop(context),
+                                  child: Text(
+                                    MaterialLocalizations.of(context)
+                                        .closeButtonLabel,
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                        ),
+                      ),
+                    );
+                  },
+                ),
               if (showCulturalHelp)
                 Padding(
                   padding: const EdgeInsetsDirectional.only(end: Spacing.sm),

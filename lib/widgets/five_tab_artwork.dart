@@ -27,6 +27,7 @@ class FiveTabArtwork extends StatefulWidget {
     required this.onTabSelected,
     required this.onAction,
     this.values = const {},
+    this.dailyTasks,
     this.continueKey,
     this.onReady,
   }) : assert(tabIndex >= 0 && tabIndex < 5);
@@ -35,6 +36,7 @@ class FiveTabArtwork extends StatefulWidget {
   final ValueChanged<int> onTabSelected;
   final ValueChanged<String> onAction;
   final Map<String, String> values;
+  final Widget? dailyTasks;
   final Key? continueKey;
   final VoidCallback? onReady;
 
@@ -482,9 +484,27 @@ class _FiveTabArtworkState extends State<FiveTabArtwork>
                             ),
                           ),
                           for (final zone in scene.actions)
-                            if (menu == null ||
-                                !view.target(zone).overlaps(menu))
+                            if (!_replacedReward(zone) &&
+                                (menu == null ||
+                                    !view.target(zone).overlaps(menu)))
                               _control(zone, view, library, english),
+                          if (widget.dailyTasks != null && view.rewards != null)
+                            Positioned(
+                              left: math.max(
+                                12,
+                                view.rewards!.hits['knot']!.left,
+                              ),
+                              right: math.max(
+                                12,
+                                view.size.width -
+                                    view.rewards!.hits['chime']!.right,
+                              ),
+                              top: view.rewards!.hits['dailyQuests']!.bottom,
+                              bottom: view.railHeight + 16,
+                              child: SingleChildScrollView(
+                                child: widget.dailyTasks,
+                              ),
+                            ),
                           if (view.roomSign case final Rect sign)
                             _control(
                               scene.actions.firstWhere((z) => z.id == 'room'),
@@ -534,6 +554,8 @@ class _FiveTabArtworkState extends State<FiveTabArtwork>
     final gyeMember = (int.tryParse(values['gyeCount'] ?? '') ?? 0) > 0;
     final name = switch (z.id) {
       'chime' => english ? 'Wind chime' : 'Windspiel',
+      'collection' when values['openableGifts'] == '0' =>
+        english ? 'Hanok quests' : 'Hanok-Aufgaben',
       'collection' when english => 'Collection chest · Unwrap gift',
       'gye' when gyeMember => english ? 'Open group' : 'Gruppe öffnen',
       _ => library.label(z, english),
@@ -549,7 +571,7 @@ class _FiveTabArtworkState extends State<FiveTabArtwork>
       'gye' => values['gyeName'],
       'level' => _selectedLevel(values),
       'dailyQuests' when values['dailyDone'] != null =>
-        "${values['dailyDone']}/3",
+        "${values['dailyDone']}/${values['dailyTotal'] ?? 3}",
       'knot' when values['wordChainWins'] != null =>
         '${values['wordChainWins']}/${values['wordChainTarget'] ?? '10'}',
       'chime' => _windState(values, english),
@@ -618,6 +640,10 @@ class _FiveTabArtworkState extends State<FiveTabArtwork>
     );
   }
 
+  bool _replacedReward(_Zone z) =>
+      widget.dailyTasks != null &&
+      const {'creditedAmount', 'openAmount', 'knot', 'chime'}.contains(z.id);
+
   Widget _accessible(_Scene scene, _ArtLibrary lib, bool english) {
     final heading = lib.labels['nav-${widget.tabIndex}']![english ? 1 : 0];
     return ColoredBox(
@@ -637,7 +663,10 @@ class _FiveTabArtworkState extends State<FiveTabArtwork>
               ),
             ),
           ),
-          for (final zone in scene.actions.where((z) => z.tab == null)) ...[
+          if (widget.dailyTasks != null) widget.dailyTasks!,
+          for (final zone in scene.actions.where(
+            (z) => z.tab == null && !_replacedReward(z),
+          )) ...[
             Padding(
               key: widget.tabIndex == 0 && zone.id == 'continue'
                   ? widget.continueKey

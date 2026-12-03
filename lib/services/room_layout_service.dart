@@ -532,6 +532,31 @@ class RoomLayoutService {
     return target.length < maxItemsPerRoom && total < maxItemsTotal;
   }
 
+  /// Non-persisting try-on, using the same canvas coordinates as placement.
+  static RoomLayouts previewDecoration(
+    PersonalRoomSurface surface,
+    String slug,
+  ) {
+    final layouts = load().layouts;
+    final target = layouts[surface] ?? const <RoomLayoutItem>[];
+    return {
+      ...layouts,
+      surface: [
+        ...target,
+        if (!target.any(
+          (item) =>
+              item.kind == RoomAssetKind.decoration && item.assetId == slug,
+        ))
+          _newItem(
+            RoomAssetKind.decoration,
+            slug,
+            'preview:$slug',
+            target.length,
+          ),
+      ],
+    };
+  }
+
   static RoomLayoutItem _newItem(
     RoomAssetKind kind,
     String assetId,

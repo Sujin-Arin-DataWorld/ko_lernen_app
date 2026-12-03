@@ -121,8 +121,11 @@ class _FiveTabPaint extends StatelessWidget {
     if (key == 'dailyDone') {
       final count = int.tryParse(values[key] ?? '');
       if (count == null) return null;
-      final n = count.clamp(0, 3);
-      final text = l.id.endsWith('diamonds') ? '◆' * n + '◇' * (3 - n) : '$n/3';
+      final total = (int.tryParse(values['dailyTotal'] ?? '') ?? 3).clamp(1, 3);
+      final n = count.clamp(0, total);
+      final text = l.id.endsWith('diamonds')
+          ? '◆' * n + '◇' * (total - n)
+          : '$n/$total';
       return _rewardLine(l, text);
     }
     if (key == 'questStatus') {
@@ -353,6 +356,7 @@ class _FiveTabPaint extends StatelessWidget {
           ]
         : scene.layers;
     for (final l in ordered) {
+      if (values['liveTasks'] == 'true' && l.id.startsWith('reward-')) continue;
       // The shared green artwork extends behind safe areas in _FiveTabSafeSurface.
       if (l.id == 'green-background') continue;
       if (playing && hidden.contains(l.id)) continue;
@@ -415,9 +419,10 @@ class _FiveTabPaint extends StatelessWidget {
       if (l.id == 'rewards-paper-chest') {
         final sheet = (view as _SceneViewport).rewards!;
         final shift = sheet.hookOffset;
-        if (shift.distance > .01) {
-          // The source paper includes the hanging peg. Move its actual pixels
-          // with the wind chime, using adjacent blank hanji to cover its old seat.
+        final liveTasks = values['liveTasks'] == 'true';
+        if (liveTasks || shift.distance > .01) {
+          // The backing sheet includes a peg for the fixed wind chime.
+          // Clear it when the live list places its own reward illustration.
           const peg = Rect.fromLTWH(376.5, 831, 17, 21);
           final original = sheet.paperRect(peg);
           layers.add(
@@ -428,6 +433,7 @@ class _FiveTabPaint extends StatelessWidget {
               'reward-hook-repair',
             ),
           );
+          if (liveTasks) continue;
           layers.add(
             _paperPatch(l, peg, sheet.artwork(peg).shift(shift), 'reward-hook'),
           );

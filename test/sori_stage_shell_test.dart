@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:ko_lernen_app/services/sound_service.dart';
 import 'package:ko_lernen_app/models/quest.dart';
+import 'package:ko_lernen_app/models/yeopjeon_wallet.dart';
 import 'package:ko_lernen_app/models/course_mastery.dart';
 import 'package:ko_lernen_app/models/course_study_catalog.dart';
 import 'package:ko_lernen_app/screens/course_study_screen.dart';
@@ -782,6 +783,12 @@ void main() {
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.resetPhysicalSize);
       addTearDown(tester.view.resetDevicePixelRatio);
+      // Production creates the validated wallet before opening the shell.
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setString(
+        Storage.yeopjeonWalletPreferenceKey,
+        YeopjeonWallet.grandfather(sarangchaeStage: 0, b2Stage: 0).encode(),
+      );
       final opened = <RouteSettings>[];
       final nav = GlobalKey<NavigatorState>();
       await tester.pumpWidget(

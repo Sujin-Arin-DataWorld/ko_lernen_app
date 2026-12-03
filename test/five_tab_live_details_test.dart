@@ -86,7 +86,8 @@ void main() {
         },
       );
       final today = FiveTabRewardProgress.from(wallet, [wins], '2026-12-02');
-      expect(today.values['dailyDone'], '1');
+      expect(today.first, isTrue);
+      expect(today.values, isNot(contains('dailyDone')));
       expect(today.values['wordChainWins'], '6');
       expect(today.second, isFalse);
       expect(

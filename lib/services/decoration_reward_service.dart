@@ -186,6 +186,17 @@ class DecorationRewardService {
   static Future<void> ensurePendingBoxForQuest(String questId) =>
       ensurePendingBox(questId);
 
+  /// Serialize the permanent courtyard entitlement with its one-time indoor
+  /// gift. A delayed result from another tab may arrive after the gift was opened.
+  static Future<bool> completeQuest(String id) => _serialize(() async {
+    if (!kQuestById.containsKey(id) || Storage.hasQuestCompleted(id)) {
+      return false;
+    }
+    await _ensurePendingBox(id);
+    await Storage.markQuestCompleted(id);
+    return true;
+  });
+
   static Future<void> _ensurePendingBox(String sourceId) async {
     if (!isRewardSource(sourceId)) {
       return;
@@ -364,6 +375,12 @@ class DecorationRewardService {
       return DecorationRewardRecoveryResult.conflict;
     }
     if (_startsWith(current, journal.pendingBefore)) {
+      // A restart may occur after the gift was enqueued but before the
+      // permanent quest marker was committed. Confirm it before consuming.
+      if (kQuestById.containsKey(journal.sourceQuestId) &&
+          !Storage.hasQuestCompleted(journal.sourceQuestId)) {
+        await Storage.markQuestCompleted(journal.sourceQuestId);
+      }
       final suffix = current.sublist(journal.pendingBefore.length);
       if (journal.kind == _RewardClaimKind.decoration) {
         await Storage.addOwnedDecor(journal.decorationSlug!);

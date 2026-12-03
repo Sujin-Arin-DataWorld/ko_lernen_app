@@ -8,8 +8,10 @@ import '../../models/quest.dart';
 import '../../models/yeopjeon_wallet.dart';
 import '../../services/quest_tracker.dart';
 import '../../services/storage_service.dart';
+import '../../services/decoration_reward_service.dart';
 import '../../services/yeopjeon_wallet_notifier.dart';
 import '../../widgets/five_tab_artwork.dart';
+import 'daily_aufgaben.dart';
 
 /// A daily grant, a completed quest and a collected decoration have distinct
 /// records. Opening or expanding the ledger only reads those records.
@@ -31,15 +33,6 @@ class FiveTabRewardProgress {
   final bool? second;
   final QuestProgress? wind;
 
-  int? get doneCount {
-    if (first == null || second == null || wind == null) return null;
-    return [
-      first,
-      second,
-      wind!.completed,
-    ].where((done) => done == true).length;
-  }
-
   Map<String, String> get values => {
     if (first != null) 'firstUnitCredited': '$first',
     if (second != null) 'secondUnitCredited': '$second',
@@ -48,7 +41,6 @@ class FiveTabRewardProgress {
       'wordChainTarget': '${wind!.target}',
       'wordChainDone': '${wind!.completed}',
     },
-    if (doneCount case final count?) 'dailyDone': '$count',
   };
 }
 
@@ -84,6 +76,7 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
   };
   late bool _hanok = widget.initialHanok;
   late Future<List<QuestProgress>> _quests = QuestTracker.computeAll();
+  late Future<DailyAufgaben> _daily = DailyAufgaben.load();
   Timer? _midnight;
   bool _opening = false;
 
@@ -110,7 +103,10 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
 
   void _refresh() {
     if (!mounted) return;
-    setState(() => _quests = QuestTracker.computeAll());
+    setState(() {
+      _quests = QuestTracker.computeAll();
+      _daily = DailyAufgaben.load();
+    });
     unawaited(widget.wallet?.refresh());
     _scheduleMidnight();
   }
@@ -128,11 +124,11 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
     super.dispose();
   }
 
-  Future<void> _open(String route) async {
+  Future<void> _open(String route, [Object? arguments]) async {
     if (_opening) return;
     _opening = true;
     try {
-      await Navigator.pushNamed(context, route);
+      await Navigator.pushNamed(context, route, arguments: arguments);
       _refresh();
     } finally {
       _opening = false;
@@ -160,29 +156,6 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
       child: LayoutBuilder(
         builder: (context, bounds) {
           final scale = bounds.maxWidth / 507.64;
-          Widget originalLabel(
-            String image,
-            String meaning,
-            double w,
-            double h,
-          ) => Align(
-            alignment: Alignment.centerLeft,
-            child: SizedBox(
-              width: w * scale,
-              height: h * scale,
-              child: ColorFiltered(
-                colorFilter: const ColorFilter.mode(
-                  Color(0xffffdf9d),
-                  BlendMode.srcIn,
-                ),
-                child: FiveTabDetailIllustration(
-                  assetId: image,
-                  fit: BoxFit.fill,
-                  semanticLabel: meaning,
-                ),
-              ),
-            ),
-          );
           return FutureBuilder<List<QuestProgress>>(
             future: _quests,
             initialData: widget.initialQuests,
@@ -197,51 +170,7 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
                 Storage.todayIso(),
               );
               final pending = Storage.pendingBoxes.toSet();
-              final owned = Storage.ownedDecor.toSet();
-              Widget grant(
-                bool? credited,
-                String label,
-                String image,
-                int amount,
-              ) {
-                final state = switch (credited) {
-                  true => t.fiveTabsCredited,
-                  false => t.fiveTabsPending,
-                  null => '—',
-                };
-                return ListTile(
-                  key: ValueKey('five-tab-grant-$amount'),
-                  minTileHeight: 82 * scale,
-                  title: lettering
-                      ? originalLabel(image, label, 247, 60)
-                      : Text(label),
-                  subtitle: Text(state),
-                  trailing: Semantics(
-                    label: '+$amount',
-                    child: SizedBox(
-                      width: 96 * scale,
-                      child: Row(
-                        children: [
-                          SizedBox.square(
-                            dimension: 30 * scale,
-                            child: const FiveTabDetailIllustration(
-                              assetId: 'p1-tabs-4-ledger-graphics-coin',
-                            ),
-                          ),
-                          const SizedBox(width: 4),
-                          Expanded(
-                            child: FiveTabDetailIllustration(
-                              assetId: 'p1-tabs-4-ledger-graphics-plus$amount',
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
-                  ),
-                );
-              }
-
-              Widget quest(String id, {bool daily = false}) {
+              Widget quest(String id) {
                 final definition = kQuestById[id]!;
                 final q = quests[id];
                 final known = q != null && q.completionVerified;
@@ -263,27 +192,18 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
                   ),
                 );
                 return ExpansionTile(
-                  key: PageStorageKey(
-                    daily ? 'five-tab-daily-quest-$id' : 'five-tab-quest-$id',
-                  ),
-                  initiallyExpanded: !daily && id == 'q_punggyeong',
+                  key: PageStorageKey('five-tab-quest-$id'),
+                  initiallyExpanded: id == 'q_punggyeong',
                   minTileHeight: 87 * scale,
                   trailing: illustration,
-                  title: daily && lettering
-                      ? originalLabel(
-                          'word-belohnungen-quest-wortkette',
-                          t.soriStageActivityTitle('kkeunmari'),
-                          144,
-                          45,
-                        )
-                      : Text(
-                          daily ? t.soriStageActivityTitle('kkeunmari') : name,
-                          style: TextStyle(
-                            fontFamily: 'MaruBuri',
-                            fontWeight: FontWeight.w600,
-                            fontSize: (25 * scale).clamp(16, 29).toDouble(),
-                          ),
-                        ),
+                  title: Text(
+                    name,
+                    style: TextStyle(
+                      fontFamily: 'MaruBuri',
+                      fontWeight: FontWeight.w600,
+                      fontSize: (25 * scale).clamp(16, 29).toDouble(),
+                    ),
+                  ),
                   subtitle: Text(
                     '$value · $state',
                     style: TextStyle(
@@ -298,11 +218,11 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
                           ? definition.description.de
                           : definition.description.en,
                     ),
-                    if (owned.contains(definition.decorationSlug))
+                    if (Storage.hasQuestCompleted(id))
                       ListTile(
                         leading: const Icon(Icons.check_circle_outline),
                         title: Text(t.fiveTabsOwned),
-                        onTap: () => _open('/sarangbang/furnish'),
+                        onTap: () => _open('/hanok'),
                       ),
                     if (pending.contains(id))
                       ListTile(
@@ -369,78 +289,75 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
                   SizedBox(height: 18 * scale),
                   if (_hanok)
                     for (final id in _illustrations.keys) quest(id)
-                  else ...[
-                    Container(
-                      constraints: BoxConstraints(minHeight: 78 * scale),
-                      alignment: Alignment.center,
-                      decoration: BoxDecoration(
-                        border: Border.all(color: const Color(0xffaf9463)),
-                        borderRadius: BorderRadius.circular(5),
-                      ),
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 14,
-                        vertical: 8,
-                      ),
-                      child: Semantics(
-                        label:
-                            '${t.fiveTabsDailyTasks} · ${progress.doneCount ?? '—'} / 3',
-                        child: ExcludeSemantics(
-                          child: Wrap(
-                            alignment: WrapAlignment.spaceBetween,
-                            spacing: 12,
-                            runSpacing: 4,
-                            children: [
-                              Text(
-                                [
-                                      progress.first,
-                                      progress.second,
-                                      progress.wind?.completed,
-                                    ]
-                                    .map(
-                                      (done) => switch (done) {
-                                        true => '◆',
-                                        false => '◇',
-                                        null => '·',
-                                      },
-                                    )
-                                    .join(' '),
-                              ),
-                              Text(
-                                '${progress.doneCount ?? '—'} / 3',
-                                style: const TextStyle(
-                                  fontWeight: FontWeight.w700,
+                  else
+                    FutureBuilder<DailyAufgaben>(
+                      future: _daily,
+                      builder: (context, snap) {
+                        final daily =
+                            snap.connectionState == ConnectionState.done
+                            ? snap.data
+                            : null;
+                        final wallet = widget.wallet?.value.wallet;
+                        if (snap.hasError || wallet == null) {
+                          return TextButton(
+                            onPressed: _refresh,
+                            child: Text(t.loadErrorTryAgain),
+                          );
+                        }
+                        if (daily == null) {
+                          return const Center(
+                            child: CircularProgressIndicator.adaptive(),
+                          );
+                        }
+                        return ColoredBox(
+                          color: const Color(0xfff8e6c6),
+                          child: Padding(
+                            padding: const EdgeInsets.all(12),
+                            child: Column(
+                              children: [
+                                Text(
+                                  '${daily.done(wallet)} / ${daily.total(wallet)}',
+                                  semanticsLabel:
+                                      '${t.fiveTabsDailyTasks} · ${daily.done(wallet)} / ${daily.total(wallet)}',
+                                  style: const TextStyle(
+                                    fontFamily: 'FiveNumber',
+                                    fontSize: 20,
+                                    color: Color(0xff235344),
+                                  ),
                                 ),
-                              ),
-                            ],
+                                DailyAufgabenRows(
+                                  daily: daily,
+                                  wallet: wallet,
+                                  pending:
+                                      DecorationRewardService.openableBoxCount(
+                                        pending: pending,
+                                      ),
+                                  wins: progress.wind?.current,
+                                  target: progress.wind?.target ?? 10,
+                                  open: _open,
+                                ),
+                              ],
+                            ),
                           ),
-                        ),
-                      ),
+                        );
+                      },
                     ),
-                    grant(
-                      progress.first,
-                      t.fiveTabsFirstUnit,
-                      'word-belohnungen-quest-erste-neue-einheit',
-                      20,
-                    ),
-                    grant(
-                      progress.second,
-                      t.fiveTabsSecondUnit,
-                      'word-belohnungen-quest-zweite-neue-einheit',
-                      10,
-                    ),
-                    quest('q_punggyeong', daily: true),
-                  ],
                   const Divider(),
                   ListTile(
                     title: Text(t.questsTitle),
                     trailing: const Icon(Icons.chevron_right),
                     onTap: () => _open('/quests'),
                   ),
-                  ListTile(
-                    title: Text(t.soriStageOpenBojagi),
-                    trailing: const Icon(Icons.chevron_right),
-                    onTap: () => _open('/bojagi'),
-                  ),
+                  if (_hanok &&
+                      DecorationRewardService.openableBoxCount(
+                            pending: pending,
+                          ) >
+                          0)
+                    ListTile(
+                      title: Text(t.soriStageOpenBojagi),
+                      trailing: const Icon(Icons.chevron_right),
+                      onTap: () => _open('/bojagi'),
+                    ),
                   if (_hanok)
                     ListTile(
                       title: Text(t.soriStageHanokStamps),

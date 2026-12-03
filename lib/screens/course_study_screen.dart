@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../l10n/generated/app_localizations.dart';
 import '../models/course_study_catalog.dart';
 import '../services/course_study_progress.dart';
+import '../services/yeopjeon_service.dart';
 import '../widgets/course_cloze_game_button.dart';
 import '../widgets/course_reading_cards.dart';
 import '../widgets/course_sentence_game_button.dart';
@@ -240,11 +241,22 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
       }
       return true;
     }
-    return _save(
+    final wasFinished = !_isGate && _progress!.studied(_unit!.id);
+    final saved = await _save(
       () => _isGate
           ? _store.recordGateItem(_catalog!, _level!.id, item.id, outcome)
           : _store.recordCheck(_catalog!, _unit!.id, item.id, outcome),
     );
+    if (saved &&
+        !_isGate &&
+        !wasFinished &&
+        _progress!.studied(_unit!.id) &&
+        _store.isCurrent) {
+      // The completed unit is already durable. Recovery retries the same
+      // receipt at startup if the wallet is temporarily unavailable.
+      await YeopjeonService.recoverConfirmedLearningRewards();
+    }
+    return saved;
   }
 
   void _next() {
@@ -449,7 +461,8 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
             speak: widget.speak,
           ),
           CourseAllocatedVocabulary(unit: unit),
-          if (unit.objectivePractice.isNotEmpty) CourseObjectivePractice(unit: unit, speak: widget.speak),
+          if (unit.objectivePractice.isNotEmpty)
+            CourseObjectivePractice(unit: unit, speak: widget.speak),
           const SizedBox(height: Spacing.content),
           SoriButton.filled(
             onTap: _saving ? null : _startUnit,

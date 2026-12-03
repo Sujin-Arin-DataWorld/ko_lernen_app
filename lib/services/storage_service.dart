@@ -225,6 +225,7 @@ class _XpRewardLedger {
     this.ordinaryDay,
     this.dailyChallenge,
     this.kkeunmariWins,
+    this.lastWordChainWinDay,
   });
 
   static const int schemaVersion = 1;
@@ -235,6 +236,7 @@ class _XpRewardLedger {
   final _OrdinaryXpDay? ordinaryDay;
   final _DailyChallengeState? dailyChallenge;
   final int? kkeunmariWins;
+  final String? lastWordChainWinDay;
 
   factory _XpRewardLedger.decode(String raw) {
     final value = jsonDecode(raw);
@@ -266,12 +268,18 @@ class _XpRewardLedger {
       }
       scenarios[entry.key] = _ScenarioRewardClaim.fromJson(entry.value);
     }
+    final winDay = value['lastWordChainWinDay'];
+    if (winDay != null &&
+        (winDay is! String || !Storage._isCanonicalStudyLogDate(winDay))) {
+      throw const FormatException('Invalid word chain receipt date.');
+    }
     final wins = value['kkeunmariWins'];
     if (value.containsKey('kkeunmariWins') && (wins is! int || wins < 0)) {
       throw const FormatException('Invalid kkeunmari win count.');
     }
     return _XpRewardLedger(
       kkeunmariWins: wins as int?,
+      lastWordChainWinDay: value['lastWordChainWinDay'] as String?,
       totalXp: value['totalXp'] as int,
       claims: Map.unmodifiable(claims),
       scenarioClaims: Map.unmodifiable(scenarios),
@@ -301,6 +309,8 @@ class _XpRewardLedger {
       if (ordinaryDay != null) 'ordinaryDay': ordinaryDay!.toJson(),
       if (dailyChallenge != null) 'dailyChallenge': dailyChallenge!.toJson(),
       if (kkeunmariWins != null) 'kkeunmariWins': kkeunmariWins,
+      if (lastWordChainWinDay != null)
+        'lastWordChainWinDay': lastWordChainWinDay,
     });
   }
 
@@ -311,6 +321,7 @@ class _XpRewardLedger {
     _OrdinaryXpDay? ordinaryDay,
     _DailyChallengeState? dailyChallenge,
     int? kkeunmariWins,
+    String? lastWordChainWinDay,
   }) => _XpRewardLedger(
     totalXp: totalXp ?? this.totalXp,
     claims: Map.unmodifiable(claims ?? this.claims),
@@ -318,6 +329,7 @@ class _XpRewardLedger {
     ordinaryDay: ordinaryDay ?? this.ordinaryDay,
     dailyChallenge: dailyChallenge ?? this.dailyChallenge,
     kkeunmariWins: kkeunmariWins ?? this.kkeunmariWins,
+    lastWordChainWinDay: lastWordChainWinDay ?? this.lastWordChainWinDay,
   );
 }
 
@@ -7505,13 +7517,23 @@ class Storage {
         daily = _DailyChallengeState(last, streak < 1 ? 1 : streak);
       }
     }
-    final updated = _ordinaryXpAfter(
-      ledger,
-      earnedXp,
-      attempt._earnedOn,
-      daily: daily,
-      wins: wins,
-    );
+    final updated =
+        _ordinaryXpAfter(
+          ledger,
+          earnedXp,
+          attempt._earnedOn,
+          daily: daily,
+          wins: wins,
+        ).copyWith(
+          lastWordChainWinDay:
+              attempt.kkeunmariWin &&
+                  attempt._earnedOn.compareTo(
+                        ledger.lastWordChainWinDay ?? '',
+                      ) >
+                      0
+              ? attempt._earnedOn
+              : null,
+        );
     attempt._earnedXp = earnedXp;
     final pending = _PendingOrdinaryXpWrite(
       attempt: attempt,
@@ -8609,6 +8631,8 @@ class Storage {
   //
   // Wird in `kkeunmari_screen._endGame()` inkrementiert bei Sieg
   // (tigerStuck / deadEnd). Quest `q_punggyeong` braucht ≥ 10.
+  static String? get lastWordChainWinDay =>
+      _readXpRewardLedger(strict: true)?.lastWordChainWinDay;
   static int get kkeunmariWins =>
       _readXpRewardLedger(strict: false)?.kkeunmariWins ??
       _i('kl_kkeunmari_wins');

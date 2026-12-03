@@ -2,6 +2,10 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:ko_lernen_app/services/yeopjeon_service.dart';
+
+import 'support/hanok_competence_fixture.dart';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ko_lernen_app/models/course_mastery.dart';
 import 'package:ko_lernen_app/models/course_practice_context.dart';
@@ -106,6 +110,87 @@ void main() {
     }
     return state;
   }
+
+  test(
+    'workbook receipts pay the earned day once across restart and replay',
+    () async {
+      await store.completeStory(catalog);
+      expect(await store.confirmedRewardSources(), isEmpty);
+      await study(first);
+      await study(second);
+      await study('L00.U03');
+      final day = Storage.todayIsoFor(clock.toLocal());
+      final tomorrow = clock.add(const Duration(days: 1));
+      final next = CourseStudyProgressStore(clock: () => tomorrow);
+      final sources = await next.confirmedRewardSources();
+      expect(
+        sources.keys,
+        unorderedEquals(['unit:$first', 'unit:$second', 'unit:L00.U03']),
+      );
+      Future<YeopjeonTransactionResult> settle() =>
+          YeopjeonService.recoverConfirmedLearningRewards(
+            evidenceScanner: next.confirmedRewardSources,
+            competenceLoader: () async => hanokCompetenceFixture(),
+            clock: () => tomorrow,
+          );
+      final payments = await Future.wait([settle(), settle()]);
+      expect(payments.map((p) => p.amount), unorderedEquals([30, 0]));
+      final wallet = payments.last.wallet!;
+      expect(wallet.claims['daily:$day:first'], 20);
+      expect(wallet.claims['daily:$day:second'], 10);
+      expect(
+        wallet.claims.keys.where((id) => id.startsWith('daily:')),
+        hasLength(2),
+      );
+      await next.recordGame(catalog, 'L00.U03', correct: true);
+      expect((await settle()).amount, 0);
+      expect(await next.confirmedRewardSources(), sources);
+    },
+  );
+
+  test(
+    'old workbook records give navigation without a retroactive award',
+    () async {
+      await store.completeStory(catalog);
+      await study(first);
+      final pref = await SharedPreferences.getInstance();
+      const key = 'kl_course_study_progress_v1_local';
+      final json = jsonDecode(pref.getString(key)!) as Map;
+      (json['units'][first] as Map).remove('firstFinishedAt');
+      await pref.setString(key, jsonEncode(json));
+      expect((await store.load(catalog)).studied(first), isTrue);
+      await study(first);
+      expect(await store.confirmedRewardSources(), isEmpty);
+    },
+  );
+
+  test(
+    'daily practice stays assigned through browsing and resets on the next day',
+    () async {
+      final initial = (await store.loadDailyPlan(catalog)).dailyPlan!;
+      expect(initial.practice, 'wordChain');
+      expect(initial.unitSlots, 2);
+      await store.completeStory(catalog);
+      await study(first);
+      expect((await store.loadDailyPlan(catalog)).dailyPlan, initial);
+      clock = clock.add(const Duration(days: 1));
+      expect((await store.loadDailyPlan(catalog)).dailyPlan!.practice, first);
+      await study(second);
+      final plan = await store.loadDailyPlan(catalog);
+      expect(plan.gameUnitIds, contains(first));
+      expect(plan.practicedToday(first), false);
+      await store.recordGame(catalog, first, correct: true, free: true);
+      expect((await store.load(catalog)).practicedToday(first), false);
+      expect(
+        (await store.recordGame(
+          catalog,
+          first,
+          correct: true,
+        )).practicedToday(first),
+        true,
+      );
+    },
+  );
 
   test('preserves each legacy source without converting practice to course mastery', () {
     final oldUnits =

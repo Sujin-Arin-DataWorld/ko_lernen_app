@@ -1,8 +1,10 @@
 import 'dart:convert';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:shared_preferences_platform_interface/shared_preferences_platform_interface.dart';
 import 'package:ko_lernen_app/services/storage_service.dart';
+
 import 'support/reward_preferences_platform.dart';
 
 void main() {
@@ -51,13 +53,11 @@ void main() {
           scenarioId: 'win-preserve',
           earnedXp: 4,
         );
-        final ledger =
-            jsonDecode(
-                  platform.values[Storage.listeningRewardLedgerPreferenceKey]
-                      as String,
-                )
-                as Map;
+        final ledger = jsonDecode(
+          platform.values[Storage.listeningRewardLedgerPreferenceKey] as String,
+        ) as Map;
         expect(ledger['kkeunmariWins'], 8);
+        expect(Storage.lastWordChainWinDay, Storage.todayIso());
         expect(ledger['listeningClaims'], contains('win-preserve'));
         expect(ledger, contains('dailyChallenge'));
         Storage.resetForTesting();

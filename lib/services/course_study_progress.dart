@@ -27,6 +27,8 @@ class _StudyRecord {
   bool finished = false;
   bool reviewError = false;
   DateTime? nextReview;
+  DateTime? firstFinishedAt;
+  String? practiceDay;
   final answers = <String, _Response>{};
 
   _StudyRecord();
@@ -35,6 +37,10 @@ class _StudyRecord {
     : introduced = json['introduced'] as bool,
       finished = json['finished'] as bool,
       reviewError = json['reviewError'] as bool,
+      firstFinishedAt = DateTime.tryParse(
+        json['firstFinishedAt'] as String? ?? '',
+      ),
+      practiceDay = json['practiceDay'] as String?,
       nextReview = json['nextReview'] == null
           ? null
           : DateTime.parse(json['nextReview'] as String) {
@@ -50,6 +56,9 @@ class _StudyRecord {
   Map<String, Object?> toJson() => {
     'introduced': introduced,
     'finished': finished,
+    if (firstFinishedAt != null)
+      'firstFinishedAt': firstFinishedAt!.toUtc().toIso8601String(),
+    if (practiceDay != null) 'practiceDay': practiceDay,
     'reviewError': reviewError,
     'nextReview': nextReview?.toUtc().toIso8601String(),
     'answers': {
@@ -58,6 +67,10 @@ class _StudyRecord {
     },
   };
 }
+
+/// Frozen when today's tasks are first needed. The referenced unit is stable
+/// even after a later lesson becomes the current workbook recommendation.
+typedef WorkbookDailyPlan = ({String day, int unitSlots, String practice});
 
 class CourseStudyProgress {
   CourseStudyProgress._(this._catalog, this.legacy, this._now, this._startLevel)
@@ -71,10 +84,48 @@ class CourseStudyProgress {
   final _units = <String, _StudyRecord>{};
   final _gates = <String, _StudyRecord>{};
   bool _storyCompleted = false;
+  WorkbookDailyPlan? _daily;
+  String get _day => Storage.todayIsoFor(_now.toLocal());
+  WorkbookDailyPlan? get dailyPlan => _daily?.day == _day ? _daily : null;
+  bool practicedToday(String id) => _units[id]?.practiceDay == _day;
+
+  void _planToday() {
+    if (dailyPlan != null) return;
+    final stage = _currentStage;
+    final earned = _units.values
+        .where(
+          (r) =>
+              r.firstFinishedAt != null &&
+              Storage.todayIsoFor(r.firstFinishedAt!.toLocal()) == _day,
+        )
+        .length;
+    final remaining = stage == null
+        ? 0
+        : _catalog.levels
+              .where((l) => l.id.compareTo(stage.id) >= 0)
+              .expand((l) => l.units)
+              .where((u) => !studied(u.id))
+              .length;
+    final practice = gameUnitIds
+        .where(
+          (id) =>
+              _catalog.unit(id)!.items.any((item) => item.kind != 'selfCheck'),
+        )
+        .firstOrNull;
+    _daily = (
+      day: _day,
+      unitSlots: (earned + remaining).clamp(0, 2),
+      practice:
+          practice ??
+          (Storage.kkeunmariWins < 10 || Storage.lastWordChainWinDay == _day
+              ? 'wordChain'
+              : 'dailyChallenge'),
+    );
+  }
 
   bool get storyCompleted => _storyCompleted;
   bool introduced(String unitId) => _units[unitId]?.introduced ?? false;
-  // Finishing a workbook may include self-checks. It grants navigation only.
+  // Workbook study is independent of the legacy mastery and construction graph.
   bool studied(String unitId) => _units[unitId]?.finished ?? false;
   bool gateReviewed(String stageId) => _gates[stageId]?.finished ?? false;
   CourseStudyOutcome? check(String unitId, String itemId) =>
@@ -146,6 +197,7 @@ class CourseStudyProgress {
       if (current != null && introduced(current)) current,
       if (latestStudied != null) latestStudied,
       ...due,
+      if (dailyPlan?.practice case final String id when introduced(id)) id,
     }.toList(growable: false);
   }
 
@@ -189,6 +241,19 @@ class CourseStudyProgress {
       throw const FormatException('Unsupported study progress version');
     }
     _storyCompleted = json['storyCompleted'] as bool;
+    if (json['dailyPlan'] case {
+      'day': final String day,
+      'slots': final int slots,
+      'practice': final String practice,
+    }) {
+      if (slots >= 0 &&
+          slots <= 2 &&
+          (practice == 'wordChain' ||
+              practice == 'dailyChallenge' ||
+              _catalog.unit(practice) != null)) {
+        _daily = (day: day, unitSlots: slots, practice: practice);
+      }
+    }
     void readRecords(String key, Map<String, _StudyRecord> target) {
       for (final e in (json[key] as Map<String, dynamic>).entries) {
         target[e.key] = _StudyRecord.fromJson(e.value as Map<String, dynamic>);
@@ -202,6 +267,12 @@ class CourseStudyProgress {
   String _encode() => jsonEncode({
     'version': 1,
     'storyCompleted': _storyCompleted,
+    if (_daily case final plan?)
+      'dailyPlan': {
+        'day': plan.day,
+        'slots': plan.unitSlots,
+        'practice': plan.practice,
+      },
     'units': {for (final e in _units.entries) e.key: e.value.toJson()},
     'gates': {for (final e in _gates.entries) e.key: e.value.toJson()},
   });
@@ -366,6 +437,48 @@ final class CourseStudyProgressStore {
   Future<CourseStudyProgress> load(CourseStudyCatalog catalog) =>
       _access(catalog);
 
+  Future<CourseStudyProgress> loadDailyPlan(CourseStudyCatalog catalog) =>
+      _access(catalog, (state) => state._planToday());
+
+  /// This read runs inside the wallet queue. Read the confirmed workbook
+  /// document directly, without invoking the mastery/wallet reconciliation.
+  Future<Map<String, DateTime>> confirmedRewardSources() async {
+    _assertCurrent();
+    final prefs = await SharedPreferences.getInstance();
+    await _nativeWrite;
+    _assertCurrent();
+    final key = _key;
+    final raw = _unconfirmed.contains(key)
+        ? (await readLegacyPreferencesNativeSnapshot(
+                SharedPreferencesStorePlatform.instance,
+              ))[key]
+              as String?
+        : prefs.getString(key);
+    _assertCurrent();
+    if (raw == null) return {};
+    final json = jsonDecode(raw) as Map<String, dynamic>;
+    if (json['version'] != 1) {
+      throw const FormatException('Unknown workbook schema');
+    }
+    final catalog = await CourseStudyCatalog.load();
+    _assertCurrent();
+    final units = json['units'] as Map<String, dynamic>;
+    final result = <String, DateTime>{};
+    for (final entry in units.entries) {
+      final record = _StudyRecord.fromJson(entry.value as Map<String, dynamic>);
+      final unit = catalog.unit(entry.key);
+      if (record.introduced &&
+          record.finished &&
+          record.firstFinishedAt != null &&
+          unit != null &&
+          unit.items.any((i) => i.kind != 'selfCheck') &&
+          unit.items.every((i) => record.answers.containsKey(i.id))) {
+        result['unit:${entry.key}'] = record.firstFinishedAt!;
+      }
+    }
+    return result;
+  }
+
   String get _startKey => '${_key}_start';
 
   Future<bool> hasChosenStartingLevel(LearnerLevel level) async {
@@ -416,6 +529,7 @@ final class CourseStudyProgressStore {
               (unitId.startsWith('L00.') && !state.storyCompleted)) {
             throw StateError('Lesson is not available for study');
           }
+          state._planToday();
           (state._units[unitId] ??= _StudyRecord()).introduced = true;
         });
 
@@ -450,6 +564,7 @@ final class CourseStudyProgressStore {
           if (unit == null || record == null || !record.introduced) {
             throw StateError('Study the lesson before attempting its checks');
           }
+          state._planToday();
           final item = unit.items.firstWhere((item) => item.id == itemId);
           _record(record, item, outcome);
           if (outcome == CourseStudyOutcome.incorrect) {
@@ -463,6 +578,9 @@ final class CourseStudyProgressStore {
                 ),
               )) {
             record.finished = true;
+            if (unit.items.any((i) => i.kind != 'selfCheck')) {
+              record.firstFinishedAt = state._now;
+            }
             record.nextReview = state._now.add(_reviewInterval);
           }
         });
@@ -512,12 +630,14 @@ final class CourseStudyProgressStore {
   }) => free
       ? load(catalog)
       : _access(catalog, (state) {
+          state._planToday();
           if (!state.gameUnitIds.contains(unitId)) {
             return;
           }
           final record = state._units[unitId]!;
           record.reviewError = !correct;
           if (correct) {
+            record.practiceDay = state._day;
             record.nextReview = state._now.add(_reviewInterval);
           }
         });

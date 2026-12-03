@@ -25,6 +25,7 @@ import '../../services/learning_focus.dart';
 import '../../services/mission_recommender.dart';
 import '../../services/room_layout_service.dart';
 import '../../services/storage_service.dart';
+import '../../services/decoration_reward_service.dart';
 import '../../services/today_learning_snapshot.dart';
 import '../../services/vocab_pack_service.dart';
 import '../../widgets/five_tab_artwork.dart';
@@ -39,6 +40,7 @@ import '../../widgets/sori/yeopjeon_wallet_card.dart';
 import '../hangul_start_screen.dart';
 import 'five_tab_lesson_detail.dart';
 import 'five_tab_reward_ledger.dart';
+import 'daily_aufgaben.dart';
 import 'previously_learned_phrase.dart';
 import 'sori_stage_catalog_screen.dart';
 import 'sori_stage_hanok_screen.dart';
@@ -76,6 +78,11 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
   late Future<PreviouslyLearnedPhrase?> _history;
   Future<({int count, String? name})?>? _groups;
   bool _opening = false;
+  Future<DailyAufgaben>? _daily;
+  void _reloadDaily() {
+    if (widget.tabIndex == 4) _daily = DailyAufgaben.load();
+  }
+
   String _day = Storage.todayIso();
   Timer? _midnight;
 
@@ -95,7 +102,10 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
     if (refreshed || (widget.tabIndex == 0 && oldWidget.tabIndex != 0)) {
       _history = PreviouslyLearnedPhrase.load();
     }
-    if (refreshed) _groups = null;
+    if (refreshed) {
+      _groups = null;
+      _reloadDaily();
+    }
     if (widget.tabIndex == 3) _groups ??= _readMembership();
     if (oldWidget.tabIndex != widget.tabIndex) _scheduleDayChange();
   }
@@ -104,6 +114,7 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
     _midnight?.cancel();
     _day = Storage.todayIso();
     if (widget.tabIndex != 4) return;
+    _reloadDaily();
     final now = DateTime.now();
     _midnight = Timer(
       DateTime(now.year, now.month, now.day + 1).difference(now),
@@ -222,7 +233,8 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
       }
       switch (action) {
         case 'continue':
-          if (focus?.today.showHangulA11 == true &&
+          if (focus?.today.pick is! WorkbookPick &&
+              focus?.today.showHangulA11 == true &&
               focus?.brief?.hasStarted != true) {
             await openHangulStartA11(context);
           } else if (focus != null && focus.ready) {
@@ -261,7 +273,9 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
           final selected = await Navigator.pushNamed<int>(
             context,
             '/course/globe',
-            arguments: _courseLevel(focus),
+            arguments: focus?.today.pick is WorkbookPick
+                ? (focus!.today.pick as WorkbookPick).stageId
+                : _courseLevel(focus),
           );
           if (mounted && selected != null) widget.onSelect(selected);
         case 'hanok':
@@ -304,7 +318,15 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
         case 'rewards':
           await _showLedger(hanok: false);
         case 'collection':
-          await Navigator.pushNamed(context, '/bojagi');
+          if (DecorationRewardService.openableBoxCount() > 0) {
+            await Navigator.pushNamed(context, '/bojagi');
+          } else {
+            await _showLedger(hanok: true);
+          }
+          if (mounted) {
+            widget.onRefresh();
+            setState(_reloadDaily);
+          }
         case 'practice:cards':
         case 'practice:pairs':
         case 'practice:typing':
@@ -678,10 +700,13 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
       _day,
     );
     final a11 =
-        focus?.today.showHangulA11 == true && focus?.brief?.hasStarted != true;
+        pick is! WorkbookPick &&
+        focus?.today.showHangulA11 == true &&
+        focus?.brief?.hasStarted != true;
     final title = a11
         ? t.hangulStartA11CardTitle
         : switch (pick) {
+            WorkbookPick(:final title) => title.pick(lang),
             CoursePick(:final unit) => unit.title.pick(lang),
             HangulIntroPick(:final start) =>
               start?.nextLesson?.title.pick(lang) ?? t.todayFirstSyllable,
@@ -696,6 +721,7 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
     final number = a11
         ? null
         : switch (pick) {
+            WorkbookPick(:final unitNumber) => unitNumber,
             CoursePick(:final missionNumber) => missionNumber,
             HangulIntroPick(:final start) => start?.nextLesson?.order,
             _ => null,
@@ -718,48 +744,108 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
                 (account.providers.isDurable
                     ? AuthService.current?.displayName
                     : null);
-            return FiveTabArtwork(
-              tabIndex: widget.tabIndex,
-              continueKey: widget.continueKey,
-              onReady: widget.onReady,
-              onTabSelected: widget.onSelect,
-              onAction: (action) => unawaited(_action(action, phrase)),
-              values: {
-                if (profileName != null) 'profileName': profileName,
-                'selectedLevel': SoriLevelFilterBar.resolveStartLevel()
-                    .toUpperCase(),
-                if (wallet != null) 'coins': '${wallet.balance}',
-                if (title != null) 'unitTitle': title,
-                if (number != null)
-                  'unitNumber': number.toString().padLeft(2, '0'),
-                if (a11)
-                  'unitLevel': 'A1.1'
-                else if (pick is CoursePick)
-                  'unitLevel': pick.unit.level.toUpperCase()
-                else if (pick is PackPick)
-                  'unitLevel': pick.pack.level.toUpperCase()
-                else if (pick is ScenarioPick)
-                  'unitLevel': pick.level.display,
-                'previous': phrase?.text.ko ?? '',
-                if (memberships != null) 'gyeCount': '${memberships.count}',
-                if (memberships?.name case final name?) 'gyeName': name,
-                if (widget.snapshot case final snap?) ...{
-                  'bojagiCount': '${snap.pendingBojagiCount}',
-                  if (wallet == null && !snap.walletUnavailable) ...{
-                    'ownedSarangchaeStage': '${snap.ownedSarangchaeStage}',
-                    'ownedB2Stage': '${snap.ownedB2Stage}',
+            Widget artwork(DailyAufgaben? daily, {bool failed = false}) =>
+                FiveTabArtwork(
+                  tabIndex: widget.tabIndex,
+                  dailyTasks: widget.tabIndex != 4
+                      ? null
+                      : daily == null || wallet == null
+                      ? (failed || wallet == null
+                            ? TextButton(
+                                onPressed: () {
+                                  widget.onRefresh();
+                                  setState(_reloadDaily);
+                                },
+                                child: Text(t.loadErrorTryAgain),
+                              )
+                            : const Center(
+                                child: CircularProgressIndicator.adaptive(),
+                              ))
+                      : DailyAufgabenRows(
+                          daily: daily,
+                          wallet: wallet,
+                          pending: DecorationRewardService.openableBoxCount(),
+                          wins: rewards.wind?.current,
+                          target: rewards.wind?.target ?? 10,
+                          open: (route, args) async {
+                            if (_opening) return;
+                            _opening = true;
+                            try {
+                              await Navigator.pushNamed(
+                                context,
+                                route,
+                                arguments: args,
+                              );
+                            } finally {
+                              _opening = false;
+                              if (mounted) {
+                                widget.onRefresh();
+                                setState(_reloadDaily);
+                              }
+                            }
+                          },
+                        ),
+                  continueKey: widget.continueKey,
+                  onReady: widget.onReady,
+                  onTabSelected: widget.onSelect,
+                  onAction: (action) => unawaited(_action(action, phrase)),
+                  values: {
+                    if (profileName != null) 'profileName': profileName,
+                    'selectedLevel': SoriLevelFilterBar.resolveStartLevel()
+                        .toUpperCase(),
+                    if (wallet != null) 'coins': '${wallet.balance}',
+                    if (title != null) 'unitTitle': title,
+                    if (number != null)
+                      'unitNumber': number.toString().padLeft(2, '0'),
+                    if (pick is WorkbookPick && pick.sublevel != null)
+                      'unitLevel': pick.sublevel!
+                    else if (a11)
+                      'unitLevel': 'A1.1'
+                    else if (pick is CoursePick)
+                      'unitLevel': pick.unit.level.toUpperCase()
+                    else if (pick is PackPick)
+                      'unitLevel': pick.pack.level.toUpperCase()
+                    else if (pick is ScenarioPick)
+                      'unitLevel': pick.level.display,
+                    'previous': phrase?.text.ko ?? '',
+                    if (memberships != null) 'gyeCount': '${memberships.count}',
+                    if (memberships?.name case final name?) 'gyeName': name,
+                    if (widget.snapshot case final snap?) ...{
+                      'bojagiCount': '${snap.pendingBojagiCount}',
+                      if (wallet == null && !snap.walletUnavailable) ...{
+                        'ownedSarangchaeStage': '${snap.ownedSarangchaeStage}',
+                        'ownedB2Stage': '${snap.ownedB2Stage}',
+                      },
+                      'ownsWindChime':
+                          '${Storage.hasQuestCompleted('q_punggyeong')}',
+                      'pendingWindChime':
+                          '${Storage.pendingBoxes.contains('q_punggyeong')}',
+                    },
+                    if (wallet != null) ...{
+                      'ownedSarangchaeStage': '${wallet.sarangchaeOwnedStage}',
+                      'ownedB2Stage': '${wallet.b2OwnedStage}',
+                    },
+                    ...rewards.values,
+                    if (widget.tabIndex == 4) ...{
+                      'liveTasks': 'true',
+                      'openableGifts':
+                          '${DecorationRewardService.openableBoxCount()}',
+                    },
+                    if (daily != null && wallet != null) ...{
+                      'dailyDone': '${daily.done(wallet)}',
+                      'dailyTotal': '${daily.total(wallet)}',
+                    },
                   },
-                  'ownsWindChime':
-                      '${Storage.ownedDecor.contains('decoration_punggyeong')}',
-                  'pendingWindChime':
-                      '${Storage.pendingBoxes.contains('q_punggyeong')}',
-                },
-                if (wallet != null) ...{
-                  'ownedSarangchaeStage': '${wallet.sarangchaeOwnedStage}',
-                  'ownedB2Stage': '${wallet.b2OwnedStage}',
-                },
-                ...rewards.values,
-              },
+                );
+            if (widget.tabIndex != 4) return artwork(null);
+            return FutureBuilder<DailyAufgaben>(
+              future: _daily,
+              builder: (context, result) => artwork(
+                result.connectionState == ConnectionState.done
+                    ? result.data
+                    : null,
+                failed: result.hasError,
+              ),
             );
           },
         );
