@@ -141,6 +141,8 @@ flutter:
 
   assets:
     - assets/spielprofil/
+    - assets/profile/
+    - assets/five_tabs/art/
     - assets/illustrations/ildu_r16_support/construction/left/
     - assets/illustrations/ildu_r16_support/construction/shrine/
     - assets/illustrations/ildu_r16_support/lessons/

@@ -8940,6 +8940,36 @@ abstract class AppL10n {
   /// **'Profil'**
   String get profileTitle;
 
+  /// No description provided for @profileMenuGoal.
+  ///
+  /// In de, this message translates to:
+  /// **'Lernziel'**
+  String get profileMenuGoal;
+
+  /// No description provided for @profileMenuLevel.
+  ///
+  /// In de, this message translates to:
+  /// **'Startniveau ändern'**
+  String get profileMenuLevel;
+
+  /// No description provided for @profileMenuStats.
+  ///
+  /// In de, this message translates to:
+  /// **'Lernstatistik'**
+  String get profileMenuStats;
+
+  /// No description provided for @profileMenuAccount.
+  ///
+  /// In de, this message translates to:
+  /// **'Konto & Gruppe'**
+  String get profileMenuAccount;
+
+  /// No description provided for @profileNavRewards.
+  ///
+  /// In de, this message translates to:
+  /// **'Belohnungen'**
+  String get profileNavRewards;
+
   /// No description provided for @profileGuestName.
   ///
   /// In de, this message translates to:

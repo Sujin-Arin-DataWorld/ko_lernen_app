@@ -5135,6 +5135,21 @@ class AppL10nEn extends AppL10n {
   String get profileTitle => 'Profile';
 
   @override
+  String get profileMenuGoal => 'Learning goal';
+
+  @override
+  String get profileMenuLevel => 'Change starting level';
+
+  @override
+  String get profileMenuStats => 'Learning stats';
+
+  @override
+  String get profileMenuAccount => 'Account & group';
+
+  @override
+  String get profileNavRewards => 'Rewards';
+
+  @override
   String get profileGuestName => 'Guest';
 
   @override
