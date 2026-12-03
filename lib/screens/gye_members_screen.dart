@@ -268,12 +268,6 @@ Future<void> _showProfileCard(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               _ProfileStat(
-                icon: Icons.military_tech_outlined,
-                color: SoriColors.gold,
-                label: t.gyeProfileLevel(m.level),
-              ),
-              const SizedBox(width: Spacing.lg),
-              _ProfileStat(
                 icon: Icons.local_fire_department_outlined,
                 color: SoriColors.tiger,
                 label: t.gyeProfileStreak(m.streakDays),

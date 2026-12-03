@@ -772,7 +772,6 @@ class _ProfileScreenState extends State<ProfileScreen>
           _ProfileSectionLabel(label: t.profileProgressSection),
           _StatsRow(
             streak: Storage.streakDays,
-            level: Storage.xpLevel,
             words: Storage.vokCorrect,
           ),
           const SizedBox(height: Spacing.md),
@@ -1101,14 +1100,9 @@ class _ProfileSettingTile extends StatelessWidget {
 }
 
 class _StatsRow extends StatelessWidget {
-  const _StatsRow({
-    required this.streak,
-    required this.level,
-    required this.words,
-  });
+  const _StatsRow({required this.streak, required this.words});
 
   final int streak;
-  final int level;
   final int words;
 
   @override
@@ -1122,15 +1116,6 @@ class _StatsRow extends StatelessWidget {
             value: '$streak',
             label: t.profileStatStreak,
             color: SoriColors.tiger,
-          ),
-        ),
-        const SizedBox(width: 12),
-        Expanded(
-          child: _StatTile(
-            icon: Icons.star_rounded,
-            value: '$level',
-            label: t.profileStatLevel,
-            color: SoriColors.gold,
           ),
         ),
         const SizedBox(width: 12),

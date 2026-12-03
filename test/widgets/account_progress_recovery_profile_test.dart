@@ -57,7 +57,7 @@ void main() {
   });
 
   testWidgets(
-    'Profile recovery displays committed streak, XP level, and vocabulary without reopening',
+    'Profile recovery refreshes streak and vocabulary and preserves XP for statistics',
     (tester) async {
       final operations = _RecoveryOperations();
       addTearDown(operations.pending.dispose);
@@ -339,9 +339,10 @@ void _expectStats(
   required int level,
   required int words,
 }) {
+  expect(find.text(_t.profileStatLevel), findsNothing);
+  expect(Storage.xpLevel, level);
   final expected = <String, int>{
     _t.profileStatStreak: streak,
-    _t.profileStatLevel: level,
     _t.profileStatWords: words,
   };
   for (final entry in expected.entries) {

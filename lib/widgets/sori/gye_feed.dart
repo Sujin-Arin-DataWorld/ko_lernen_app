@@ -135,7 +135,15 @@ class GyeFeed extends StatelessWidget {
 
   String _message(AppL10n t, GyeFeedEvent e) => switch (e.type) {
     GyeFeedType.packCleared => t.gyeFeedPackCleared(e.actorNickname),
-    GyeFeedType.questCompleted => t.gyeFeedQuest(e.actorNickname),
+    GyeFeedType.questCompleted => switch (e.payload['questId']) {
+      String id when id.startsWith('workbook:') => t.gyeFeedCheckpoint(
+        e.actorNickname,
+      ),
+      String id when id.startsWith('construction:') => t.gyeFeedConstruction(
+        e.actorNickname,
+      ),
+      _ => t.gyeFeedQuest(e.actorNickname),
+    },
     GyeFeedType.levelUp => t.gyeFeedLevelUp(e.actorNickname),
     // Keep the trusted goal-achieved event, but do not surface a winner or a
     // score-like comparison in the shared courtyard landing feed.

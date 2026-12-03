@@ -10,6 +10,7 @@ import 'package:ko_lernen_app/l10n/generated/app_localizations.dart';
 import 'package:ko_lernen_app/models/yeopjeon_wallet.dart';
 import 'package:ko_lernen_app/screens/sori_stage/daily_aufgaben.dart';
 import 'package:ko_lernen_app/widgets/five_tab_artwork.dart';
+import 'package:ko_lernen_app/widgets/sori/word_chain_knots.dart';
 
 import 'support/sori_stage_pump.dart';
 
@@ -58,6 +59,94 @@ void main() {
     }
     await rootBundle.loadString('assets/five_tabs/scenes.json');
   });
+  testWidgets(
+    'a seventh win fills only the seventh loop and its glint settles',
+    (tester) async {
+      final wins = ValueNotifier<int>(6);
+      addTearDown(wins.dispose);
+      await tester.pumpWidget(
+        MaterialApp(
+          home: ValueListenableBuilder<int>(
+            valueListenable: wins,
+            builder: (_, count, _) => WordChainKnots(wins: count, target: 10),
+          ),
+        ),
+      );
+      Finder knots(String asset) => find.byWidgetPredicate(
+        (w) =>
+            w is Image &&
+            w.image is AssetImage &&
+            (w.image as AssetImage).assetName.endsWith('/$asset.webp'),
+      );
+      expect(knots('reward-knot'), findsNWidgets(6));
+      expect(find.byType(ColorFiltered), findsNothing);
+      wins.value = 7;
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 270));
+      expect(knots('reward-knot'), findsNWidgets(7));
+      expect(knots('reward-open-silk'), findsNWidgets(3));
+      expect(
+        find.descendant(
+          of: find.byType(ColorFiltered),
+          matching: knots('reward-knot'),
+        ),
+        findsOneWidget,
+      );
+      await tester.pump(const Duration(milliseconds: 280));
+      expect(find.byType(ColorFiltered), findsNothing);
+    },
+  );
+  for (final reduced in [false, true]) {
+    testWidgets('tag turns on a real gift only, reduced motion=$reduced', (
+      tester,
+    ) async {
+      final gifts = ValueNotifier<int>(0);
+      addTearDown(gifts.dispose);
+      await tester.pumpWidget(
+        MaterialApp(
+          locale: const Locale('de'),
+          supportedLocales: AppL10n.supportedLocales,
+          localizationsDelegates: AppL10n.localizationsDelegates,
+          home: MediaQuery(
+            data: MediaQueryData(disableAnimations: reduced),
+            child: ValueListenableBuilder<int>(
+              valueListenable: gifts,
+              builder: (_, count, _) => FiveTabArtwork(
+                tabIndex: 4,
+                values: {
+                  'openableGifts': '$count',
+                  'dailyDone': '3',
+                  'dailyTotal': '3',
+                },
+                onAction: (_) {},
+                onTabSelected: (_) {},
+              ),
+            ),
+          ),
+        ),
+      );
+      final empty = find.byKey(const ValueKey('gift-tag-quests'));
+      final ready = find.byKey(const ValueKey('gift-tag-ready-original'));
+      await pumpUntilFound(tester, empty);
+      expect(empty, findsOneWidget);
+      gifts.value = 1;
+      await tester.pump();
+      if (!reduced) {
+        expect(empty, findsOneWidget);
+        await tester.pump(const Duration(milliseconds: 220));
+        expect(find.byKey(const ValueKey('gift-tag-ready')), findsOneWidget);
+        await tester.pump(const Duration(milliseconds: 160));
+      }
+      expect(ready, findsOneWidget);
+      gifts.value = 2;
+      await tester.pump();
+      expect(ready, findsOneWidget);
+      gifts.value = 0;
+      await tester.pump();
+      expect(empty, findsOneWidget);
+      await tester.pumpWidget(const SizedBox.shrink());
+    });
+  }
   for (final (n, practice, gifts) in [
     (0, false, 0),
     (1, false, 0),
@@ -121,6 +210,12 @@ void main() {
         expect(second, n == 1 ? findsOneWidget : findsNothing);
         expect(play, practice ? findsNothing : findsOneWidget);
         expect(gift, gifts > 0 ? findsOneWidget : findsNothing);
+        expect(
+          find.byKey(
+            ValueKey(gifts > 0 ? 'gift-tag-ready-original' : 'gift-tag-quests'),
+          ),
+          findsOneWidget,
+        );
         expect(
           find.text('Alles geschafft!'),
           practice && n == 2 ? findsOneWidget : findsNothing,

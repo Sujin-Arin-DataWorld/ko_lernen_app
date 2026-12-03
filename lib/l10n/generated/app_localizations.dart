@@ -3637,6 +3637,18 @@ abstract class AppL10n {
   /// **'{name} hat eine Quest abgeschlossen'**
   String gyeFeedQuest(Object name);
 
+  /// No description provided for @gyeFeedCheckpoint.
+  ///
+  /// In de, this message translates to:
+  /// **'{name} hat einen Stufenrückblick abgeschlossen'**
+  String gyeFeedCheckpoint(Object name);
+
+  /// No description provided for @gyeFeedConstruction.
+  ///
+  /// In de, this message translates to:
+  /// **'{name} hat einen Bauabschnitt im Hanok fertiggestellt'**
+  String gyeFeedConstruction(Object name);
+
   /// No description provided for @gyeFeedLevelUp.
   ///
   /// In de, this message translates to:
@@ -4206,6 +4218,12 @@ abstract class AppL10n {
   /// In de, this message translates to:
   /// **'Bündel öffnen'**
   String get questsOpenGiftCta;
+
+  /// No description provided for @fiveTabsUnwrapGift.
+  ///
+  /// In de, this message translates to:
+  /// **'Geschenk auspacken'**
+  String get fiveTabsUnwrapGift;
 
   /// No description provided for @homeBojagiTitle.
   ///
@@ -5998,7 +6016,7 @@ abstract class AppL10n {
   /// No description provided for @statsXpTitle.
   ///
   /// In de, this message translates to:
-  /// **'Szenario-Fortschritt'**
+  /// **'Lernpunkte (XP)'**
   String get statsXpTitle;
 
   /// No description provided for @statsXp.

@@ -44,6 +44,50 @@ void main() {
     },
   );
 
+  testWidgets(
+    'feed distinguishes workbook and building milestones from quests and historical XP',
+    (tester) async {
+      final t = await AppL10n.delegate.load(const Locale('de'));
+      final events = [
+        for (final id in [
+          'workbook:L01',
+          'construction:sarangchae:2',
+          'q_punggyeong',
+        ])
+          GyeFeedEvent(
+            id: id,
+            type: GyeFeedType.questCompleted,
+            actorUid: 'm',
+            actorNickname: 'Mina',
+            payload: {'questId': id},
+          ),
+        const GyeFeedEvent(
+          id: 'old',
+          type: GyeFeedType.levelUp,
+          actorUid: 'm',
+          actorNickname: 'Mina',
+        ),
+      ];
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: AppTheme.light,
+          locale: const Locale('de'),
+          supportedLocales: AppL10n.supportedLocales,
+          localizationsDelegates: AppL10n.localizationsDelegates,
+          home: Scaffold(body: GyeFeed(events: events)),
+        ),
+      );
+      for (final label in [
+        t.gyeFeedCheckpoint('Mina'),
+        t.gyeFeedConstruction('Mina'),
+        t.gyeFeedQuest('Mina'),
+        t.gyeFeedLevelUp('Mina'),
+      ]) {
+        expect(find.text(label), findsOneWidget);
+      }
+    },
+  );
+
   testWidgets('feed stickers share localized, memory-bounded rendering', (
     tester,
   ) async {

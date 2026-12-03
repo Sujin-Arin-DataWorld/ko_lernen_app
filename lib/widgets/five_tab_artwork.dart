@@ -14,6 +14,7 @@ part 'five_tab_illustration_contour.dart';
 part 'five_tab_touch_layout.dart';
 part 'five_tab_rewards_layout.dart';
 part 'five_tab_layers.dart';
+part 'five_tab_gift_tag.dart';
 part 'five_tab_controls.dart';
 part 'five_tab_detail.dart';
 part 'five_tab_levels.dart';
@@ -556,6 +557,8 @@ class _FiveTabArtworkState extends State<FiveTabArtwork>
       'chime' => english ? 'Wind chime' : 'Windspiel',
       'collection' when values['openableGifts'] == '0' =>
         english ? 'Hanok quests' : 'Hanok-Aufgaben',
+      'collection' when values.containsKey('openableGifts') =>
+        english ? 'Unwrap gift' : 'Geschenk auspacken',
       'collection' when english => 'Collection chest · Unwrap gift',
       'gye' when gyeMember => english ? 'Open group' : 'Gruppe öffnen',
       _ => library.label(z, english),

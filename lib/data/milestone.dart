@@ -51,7 +51,7 @@ const Map<MilestoneType, List<int>> milestoneThresholds = {
 /// 마일스톤들을 값 오름차순으로. celebrated에 든 id는 제외.
 List<Milestone> newlyReachedMilestones({
   required int streak,
-  required int level,
+  int? level,
   required int vocab,
   required Set<String> celebrated,
 }) {
@@ -66,7 +66,7 @@ List<Milestone> newlyReachedMilestones({
   }
 
   check(MilestoneType.streak, streak);
-  check(MilestoneType.level, level);
+  if (level != null) check(MilestoneType.level, level);
   check(MilestoneType.vocab, vocab);
   return out;
 }

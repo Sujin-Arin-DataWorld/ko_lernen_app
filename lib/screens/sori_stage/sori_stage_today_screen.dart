@@ -320,7 +320,6 @@ class _SoriStageTodayScreenState extends State<SoriStageTodayScreen> {
     }
     final newly = newlyReachedMilestones(
       streak: Storage.streakDays,
-      level: Storage.xpLevel,
       vocab: Storage.vokSeenIds.length,
       celebrated: Storage.celebratedMilestones.toSet(),
     );
@@ -329,7 +328,6 @@ class _SoriStageTodayScreenState extends State<SoriStageTodayScreen> {
     }
     const priority = <MilestoneType, int>{
       MilestoneType.streak: 3,
-      MilestoneType.level: 2,
       MilestoneType.vocab: 1,
     };
     final top = newly.reduce((a, b) {

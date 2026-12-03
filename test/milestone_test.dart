@@ -6,6 +6,12 @@ import 'package:ko_lernen_app/services/decoration_reward_service.dart';
 import 'package:ko_lernen_app/services/storage_service.dart';
 
 void main() {
+  test('Today awards activity milestones without XP level gifts', () {
+    final reached = newlyReachedMilestones(streak: 7, vocab: 0, celebrated: {});
+    expect(reached.any((m) => m.type == MilestoneType.streak), isTrue);
+    expect(reached.any((m) => m.type == MilestoneType.level), isFalse);
+  });
+
   group('newlyReachedMilestones (순수)', () {
     test('임계값 이상 + 미축하만 반환(값 오름차순)', () {
       final r = newlyReachedMilestones(
@@ -83,8 +89,7 @@ void main() {
       for (final entry in milestoneThresholds.entries) {
         for (final th in entry.value) {
           final id = Milestone(entry.key, th).id;
-          final source =
-              '${DecorationRewardService.kMilestoneSourcePrefix}$id';
+          final source = '${DecorationRewardService.kMilestoneSourcePrefix}$id';
           expect(
             DecorationRewardService.isRewardSource(source),
             isTrue,

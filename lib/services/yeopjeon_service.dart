@@ -7,6 +7,7 @@ import '../models/yeopjeon_wallet.dart';
 import 'course_mastery_service.dart';
 import 'course_study_progress.dart';
 import 'curriculum_catalog.dart';
+import 'gye_service.dart';
 import 'hanok_competence_projection_service.dart';
 import 'local_data_lifetime.dart';
 import 'storage_service.dart';
@@ -388,6 +389,10 @@ abstract final class YeopjeonService {
         b2OwnedStage: building == YeopjeonBuilding.b2 ? owned + 1 : null,
       );
       await _write(candidate, preferences, lifetime.assertCurrent);
+      lifetime.assertCurrent();
+      GyeService.celebrateMilestone(
+        'construction:${building.name}:${owned + 1}',
+      );
       return YeopjeonTransactionResult(
         status: YeopjeonTransactionStatus.built,
         amount: -YeopjeonWallet.nextConstructionCost,

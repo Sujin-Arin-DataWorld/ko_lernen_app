@@ -1,3 +1,5 @@
+import '../../widgets/sori/word_chain_knots.dart';
+
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -213,6 +215,8 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
                   childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
                   expandedCrossAxisAlignment: CrossAxisAlignment.start,
                   children: [
+                    if (id == 'q_punggyeong' && known && q.target > 0)
+                      WordChainKnots(wins: q.current, target: q.target),
                     Text(
                       german
                           ? definition.description.de
@@ -227,7 +231,7 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
                     if (pending.contains(id))
                       ListTile(
                         leading: const Icon(Icons.card_giftcard),
-                        title: Text(t.questsOpenGiftCta),
+                        title: Text(t.fiveTabsUnwrapGift),
                         onTap: () => _open('/bojagi'),
                       ),
                   ],

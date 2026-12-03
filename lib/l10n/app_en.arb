@@ -1041,6 +1041,18 @@
       "name": {}
     }
   },
+  "gyeFeedCheckpoint": "{name} completed a stage review",
+  "@gyeFeedCheckpoint": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "gyeFeedConstruction": "{name} finished a stage of Hanok construction",
+  "@gyeFeedConstruction": {
+    "placeholders": {
+      "name": {}
+    }
+  },
   "gyeFeedLevelUp": "{name} leveled up",
   "@gyeFeedLevelUp": {
     "placeholders": {
@@ -1212,6 +1224,7 @@
   "questsSeasonalBadge": "Season",
   "questsCompletionCelebration": "New decoration for your room unlocked!",
   "questsOpenGiftCta": "Open the bundle",
+  "fiveTabsUnwrapGift": "Unwrap gift",
   "homeBojagiTitle": "A gift is waiting",
   "homeBojagiBody": "{count, plural, one{One bundle is waiting. Open it and furnish your room.} other{{count} bundles are waiting. Open them and furnish your room.}}",
   "dojangDecorHintBody": "Your collected Dancheong stamps are now decorating pieces too. Place them freely in your Sarangbang; they remain visible in the stamp book.",
@@ -1668,7 +1681,7 @@
   "particlePopExplanation": "After consonant: 은/이/을 · After vowel: 는/가/를",
   "settingsUserLevel": "My level",
   "settingsUserLevelChange": "Change level",
-  "statsXpTitle": "Scenario progress",
+  "statsXpTitle": "Learning points (XP)",
   "statsXp": "XP",
   "statsLevelLabel": "Level {n}",
   "@statsLevelLabel": {

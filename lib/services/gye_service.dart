@@ -10,7 +10,9 @@ import 'account/cloud_write_session.dart';
 import 'age_gate_service.dart';
 import 'auth_service.dart';
 import 'storage_service.dart';
+
 import 'dart:async' show unawaited;
+
 import 'diagnostics_service.dart';
 
 class GyeLeaveMembership {
@@ -1095,11 +1097,13 @@ class GyeService {
   /// best-effort: 한 계 실패해도 나머지 진행. 계 없으면 no-op.
   static Future<void> broadcastFeed(
     GyeFeedType type,
-    Map<String, dynamic> payload,
-  ) async {
+    Map<String, dynamic> payload, {
+    String? milestoneKey,
+  }) async {
     final uid = AuthService.current?.uid;
+    if (uid == null) return;
     final db = _db;
-    if (uid == null || db == null) {
+    if (db == null) {
       return;
     }
     final session = _readySnapshot(cloudWriteSessionController, uid);
@@ -1115,17 +1119,24 @@ class GyeService {
           cloudWriteSessionController,
           uid,
           () async {
-            await ref
-                .collection('feed')
-                .add(
-                  GyeFeedEvent(
-                    id: '',
-                    type: type,
-                    actorUid: uid,
-                    actorNickname: nickname,
-                    payload: payload,
-                  ).toCreateJson(),
-                );
+            final feed = ref.collection('feed');
+            final data = GyeFeedEvent(
+              id: '',
+              type: type,
+              actorUid: uid,
+              actorNickname: nickname,
+              payload: payload,
+            ).toCreateJson();
+            if (milestoneKey == null) {
+              await feed.add(data);
+            } else {
+              final target = feed.doc('${uid}_$milestoneKey');
+              await db.runTransaction((transaction) async {
+                if (!(await transaction.get(target)).exists) {
+                  transaction.set(target, data);
+                }
+              });
+            }
           },
           snapshot: session,
         );
@@ -1145,14 +1156,19 @@ class GyeService {
     }
   }
 
-  /// 레벨이 올랐으면 계 피드에 levelUp broadcast (lastGyeLevel 비교로 중복 방지).
-  /// 순환(storage→gye) 회피 위해 storage가 아닌 여기서 pull — persist 등에서 호출.
-  static Future<void> syncLevelUp() async {
-    final cur = Storage.xpLevel;
-    if (cur > Storage.lastGyeLevel) {
-      await broadcastFeed(GyeFeedType.levelUp, {'level': cur});
-      await Storage.setLastGyeLevel(cur);
-    }
+  /// Announce only a committed local checkpoint. Social delivery is best effort.
+  static void celebrateMilestone(String key) {
+    unawaited(
+      broadcastFeed(GyeFeedType.questCompleted, {
+        'questId': key,
+      }, milestoneKey: key).catchError(
+        (Object error, StackTrace stack) => DiagnosticsService.reportSwallowed(
+          'gye_service.milestone',
+          error,
+          stack,
+        ),
+      ),
+    );
   }
 
   /// 내 멤버 문서에 level/streak denormalize (프로필 카드용, best-effort).

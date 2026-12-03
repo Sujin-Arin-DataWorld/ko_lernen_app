@@ -2061,6 +2061,16 @@ class AppL10nEn extends AppL10n {
   }
 
   @override
+  String gyeFeedCheckpoint(Object name) {
+    return '$name completed a stage review';
+  }
+
+  @override
+  String gyeFeedConstruction(Object name) {
+    return '$name finished a stage of Hanok construction';
+  }
+
+  @override
   String gyeFeedLevelUp(Object name) {
     return '$name leveled up';
   }
@@ -2413,6 +2423,9 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get questsOpenGiftCta => 'Open the bundle';
+
+  @override
+  String get fiveTabsUnwrapGift => 'Unwrap gift';
 
   @override
   String get homeBojagiTitle => 'A gift is waiting';
@@ -3424,7 +3437,7 @@ class AppL10nEn extends AppL10n {
   String get settingsUserLevelChange => 'Change level';
 
   @override
-  String get statsXpTitle => 'Scenario progress';
+  String get statsXpTitle => 'Learning points (XP)';
 
   @override
   String get statsXp => 'XP';

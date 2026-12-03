@@ -378,6 +378,18 @@ class _FiveTabPaint extends StatelessWidget {
             ),
           ),
         );
+      } else if (l.id == 'rewards-hd-chest' &&
+          values.containsKey('openableGifts')) {
+        layers.add(
+          _place(
+            l,
+            child: _RewardChestFace(
+              library: library,
+              ready: (int.tryParse(values['openableGifts']!) ?? 0) > 0,
+              english: english,
+            ),
+          ),
+        );
       } else if (l.id == 'hanok-hanoktitle' &&
           (int.tryParse(values['ownedSarangchaeStage'] ?? '') ?? 0) > 0) {
         layers.add(

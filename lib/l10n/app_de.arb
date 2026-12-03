@@ -1050,6 +1050,18 @@
       "name": {}
     }
   },
+  "gyeFeedCheckpoint": "{name} hat einen Stufenrückblick abgeschlossen",
+  "@gyeFeedCheckpoint": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "gyeFeedConstruction": "{name} hat einen Bauabschnitt im Hanok fertiggestellt",
+  "@gyeFeedConstruction": {
+    "placeholders": {
+      "name": {}
+    }
+  },
   "gyeFeedLevelUp": "{name} ist aufgestiegen",
   "@gyeFeedLevelUp": {
     "placeholders": {
@@ -1221,6 +1233,7 @@
   "questsSeasonalBadge": "Saison",
   "questsCompletionCelebration": "Neue Dekoration für deine Stube freigeschaltet!",
   "questsOpenGiftCta": "Bündel öffnen",
+  "fiveTabsUnwrapGift": "Geschenk auspacken",
   "homeBojagiTitle": "Ein Geschenk wartet",
   "homeBojagiBody": "{count, plural, one{Ein Bündel wartet. Öffne es und richte deine Stube ein.} other{{count} Bündel warten. Öffne sie und richte deine Stube ein.}}",
   "@homeBojagiBody": {
@@ -1684,7 +1697,7 @@
   "particlePopExplanation": "Nach Konsonant: 은/이/을 · Nach Vokal: 는/가/를",
   "settingsUserLevel": "Mein Level",
   "settingsUserLevelChange": "Level ändern",
-  "statsXpTitle": "Szenario-Fortschritt",
+  "statsXpTitle": "Lernpunkte (XP)",
   "statsXp": "XP",
   "statsLevelLabel": "Level {n}",
   "@statsLevelLabel": {

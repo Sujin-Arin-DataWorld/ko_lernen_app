@@ -6,6 +6,7 @@ import '../../models/yeopjeon_wallet.dart';
 import '../../services/course_activity_scope.dart';
 import '../../services/course_study_progress.dart';
 import '../../services/storage_service.dart';
+import '../../widgets/sori/word_chain_knots.dart';
 
 class DailyAufgaben {
   const DailyAufgaben(this.plan, this.unit, this.practiceDone);
@@ -215,17 +216,7 @@ class DailyAufgabenRows extends StatelessWidget {
                     ),
                     const SizedBox(width: 8),
                     Expanded(
-                      child: Row(
-                        children: [
-                          for (var i = 0; i < target; i++)
-                            Expanded(
-                              child: _art(
-                                i < n ? 'reward-knot' : 'reward-open-silk',
-                                height: 20,
-                              ),
-                            ),
-                        ],
-                      ),
+                      child: WordChainKnots(wins: n, target: target),
                     ),
                   ],
                 ),
@@ -258,7 +249,7 @@ class DailyAufgabenRows extends StatelessWidget {
       content.add(
         row(
           'five-tab-pending-gift',
-          t.questsOpenGiftCta,
+          t.fiveTabsUnwrapGift,
           '$pending',
           () => open('/bojagi', null),
           trailing: Text('×$pending', style: textStyle),

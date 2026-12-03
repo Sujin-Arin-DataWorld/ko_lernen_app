@@ -1,4 +1,6 @@
 import '../data/canonical_companion_art.dart';
+import '../data/quest_catalog.dart';
+import '../widgets/sori/word_chain_knots.dart';
 import '../services/haptic_service.dart';
 import '../widgets/sori/game_reward.dart';
 import '../services/learning_journey.dart';
@@ -104,6 +106,7 @@ class _KkeunmariScreenState extends State<KkeunmariScreen>
   bool _newBest = false; // diese Runde = längste Kette aller Zeiten?
   LearningAttempt? _learningAttempt;
   int? _persistedXp;
+  int? _windChimeWins;
   bool _dictionaryChecking = false;
   bool _dictionaryUnavailable = false;
   int _roundGeneration = 0;
@@ -400,6 +403,7 @@ class _KkeunmariScreenState extends State<KkeunmariScreen>
       _newBest = false;
       _learningAttempt = null;
       _persistedXp = null;
+      _windChimeWins = null;
       _dictionaryChecking = false;
       _dictionaryUnavailable = false;
       _errorMsg = '';
@@ -758,6 +762,8 @@ class _KkeunmariScreenState extends State<KkeunmariScreen>
       return;
     }
     final didWin = reason == _End.tigerStuck || reason == _End.deadEnd;
+    final previousWins = Storage.kkeunmariWins;
+    final seekingWindChime = !Storage.hasQuestCompleted('q_punggyeong');
     final outcome = await saveGameResult(
       gameId: 'kkeunmari',
       xp: (_chain.length * 10).clamp(20, 500),
@@ -773,6 +779,14 @@ class _KkeunmariScreenState extends State<KkeunmariScreen>
     _newBest = outcome.isNewBest;
     _learningAttempt = outcome.attempt;
     _persistedXp = outcome.xpGained;
+    final wins = Storage.kkeunmariWins;
+    final target = kQuestById['q_punggyeong']!.target;
+    if (didWin &&
+        seekingWindChime &&
+        wins > previousWins &&
+        previousWins < target) {
+      _windChimeWins = wins.clamp(0, target);
+    }
     if (_isVisible) {
       HapticService.heavyImpact();
     }
@@ -1013,6 +1027,7 @@ class _KkeunmariScreenState extends State<KkeunmariScreen>
                   chainLength: _chain.length,
                   xpEarned: _persistedXp ?? 0,
                   rewardReady: _persistedXp != null,
+                  windChimeWins: _windChimeWins,
                   isNewBest: _newBest,
                   feedbackCompletion: _feedbackCompletion.current,
                   onAgain: () {
@@ -1106,7 +1121,10 @@ class _ResultCard extends StatelessWidget {
   final VoidCallback onAgain;
   final VoidCallback onHome;
 
+  final int? windChimeWins;
+
   const _ResultCard({
+    required this.windChimeWins,
     this.learningAttempt,
     required this.end,
     required this.chainLength,
@@ -1123,6 +1141,10 @@ class _ResultCard extends StatelessWidget {
     final t = AppL10n.of(context);
     final s = SoriSurfaces.of(context);
     final feedbackScope = ContentFeedbackControllerScope.maybeOf(context);
+    final windChime = kQuestById['q_punggyeong']!;
+    final windName = Localizations.localeOf(context).languageCode == 'de'
+        ? windChime.name.de
+        : windChime.name.en;
     final won = end == _End.tigerStuck || end == _End.deadEnd;
     final color = won ? SoriColors.success : SoriColors.warning;
     final reasonLabel = switch (end) {
@@ -1189,6 +1211,15 @@ class _ResultCard extends StatelessWidget {
                   ),
               ],
             ),
+            if (windChimeWins case final int wins) ...[
+              const SizedBox(height: Spacing.sm),
+              Text('$windName · $wins/${windChime.target}'),
+              WordChainKnots(
+                wins: wins,
+                target: windChime.target,
+                justEarned: true,
+              ),
+            ],
             if (rewardReady && isNewBest) ...[
               const SizedBox(height: Spacing.sm),
               LearningRewardPresentation(

@@ -128,19 +128,6 @@ class QuestTracker {
         }
       }
     }
-    // 2픽: 레벨업도 계 피드에 동기화 (순환 회피 — 여기서 pull) — best-effort.
-    try {
-      await GyeService.syncLevelUp();
-    } catch (error, stackTrace) {
-      // 소셜 동기화는 로컬 보상 루프에 필수가 아님.
-      unawaited(
-        DiagnosticsService.reportSwallowed(
-          'quest_tracker.persist_completions_sync_level_up',
-          error,
-          stackTrace,
-        ),
-      );
-    }
   }
 
   /// 화면-비의존 보상 동기화: 퀘스트를 재계산하고 처음 target 도달한 완료만

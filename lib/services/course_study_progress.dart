@@ -12,6 +12,7 @@ import 'account/cloud_write_session.dart';
 import 'catalog_history_lease.dart';
 import 'course_progress_service.dart';
 import 'course_study_legacy.dart';
+import 'gye_service.dart';
 import 'hangul_start_progress.dart';
 import 'legacy_preferences_native_snapshot.dart';
 import 'storage_service.dart';
@@ -609,18 +610,22 @@ final class CourseStudyProgressStore {
     CourseStudyCatalog catalog,
     String stageId, {
     bool free = false,
-  }) => free
-      ? load(catalog)
-      : _access(catalog, (state) {
-          if (state.gateReviewed(stageId)) {
-            return;
-          }
-          if (state.currentGateId != stageId ||
-              !state.gateReadyToFinish(stageId)) {
-            throw StateError('The stage gate still has outstanding checks');
-          }
-          state._gates[stageId]!.finished = true;
-        });
+  }) async {
+    if (free) return load(catalog);
+    var completed = false;
+    final progress = await _access(catalog, (state) {
+      if (state.gateReviewed(stageId)) return;
+      if (state.currentGateId != stageId || !state.gateReadyToFinish(stageId)) {
+        throw StateError('The stage gate still has outstanding checks');
+      }
+      state._gates[stageId]!.finished = true;
+      completed = true;
+    });
+    if (completed && isCurrent) {
+      GyeService.celebrateMilestone('workbook:$stageId');
+    }
+    return progress;
+  }
 
   Future<CourseStudyProgress> recordGame(
     CourseStudyCatalog catalog,
