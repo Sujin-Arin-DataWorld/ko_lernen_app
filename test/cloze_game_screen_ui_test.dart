@@ -67,6 +67,36 @@ void main() {
   });
 
   for (final locale in const [Locale('de'), Locale('en')]) {
+    testWidgets('a workbook meaning scrolls with the question and its choices '
+        'in ${locale.languageCode}', (tester) async {
+      _configureView(tester, const Size(320, 640));
+      await tester.pumpWidget(
+        _host(
+          locale: locale,
+          textScale: 2,
+          child: const ClozeGameScreen(
+            items: [_item],
+            courseSentencePractice: true,
+          ),
+        ),
+      );
+      await _pumpUntilVisible(tester, find.byType(ClozePromptCard));
+      final meaning = find.byWidgetPredicate(
+        (w) =>
+            w is Text &&
+            w.textSpan?.toPlainText() == _item.meaning(locale.languageCode),
+      );
+      final choice = find.text(_item.answer);
+      expect(
+        Scrollable.of(tester.element(meaning)),
+        same(Scrollable.of(tester.element(choice))),
+      );
+      await tester.ensureVisible(meaning);
+      expect(meaning.hitTestable(), findsOneWidget);
+      await tester.ensureVisible(choice);
+      expect(choice.hitTestable(), findsOneWidget);
+    });
+
     for (final viewport in const <({Size size, double textScale})>[
       (size: Size(320, 640), textScale: 2),
       (size: Size(360, 400), textScale: 1),

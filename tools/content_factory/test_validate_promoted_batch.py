@@ -116,6 +116,31 @@ class PromotedBatchValidationTest(unittest.TestCase):
         return root
 
 
+
+class CourseContentRevisionTest(unittest.TestCase):
+    def test_exact_live_successors_keep_original_commit_and_review_gates(self):
+        revisions = promoted.course_content_revisions
+        self.assertGreater(revisions.verify_snapshot(root=REPO_ROOT), 0)
+        receipt = json.loads((REPO_ROOT / revisions.LEDGER_PATH).read_text(encoding="utf-8"))
+        self.assertEqual(receipt["predecessorGitCommit"], revisions.BASE_COMMIT)
+        self.assertFalse(receipt["humanApprovalClaim"])
+        self.assertEqual(receipt["humanReviewStatus"], "required_before_native-quality-claim")
+        self.assertEqual(receipt["reviewStatus"], "MODEL_REVIEW_ONLY")
+
+    def test_changed_answer_and_rewritten_predecessor_fail(self):
+        revisions = promoted.course_content_revisions
+        entries = revisions.read(REPO_ROOT)
+        item = next(item for (kind, _), item in entries.items() if kind == "satz")
+        live = next(row for row in promoted._json(REPO_ROOT / item["source"])["items"]
+                    if row["id"] == item["id"])
+        key = ("satz", item["id"])
+        with self.assertRaisesRegex(ValueError, "afterSha256"):
+            revisions.predecessor("satz", {**live, "targetKo": "다른 답이에요."}, entries)
+        changed = {**item, "beforeSha256": item["afterSha256"]}
+        with self.assertRaisesRegex(ValueError, "beforeSha256"):
+            revisions.predecessor("satz", live, {key: changed})
+
+
 class RelevelNormalizedLiveTest(unittest.TestCase):
     """Task T2.9a: validate_promoted_batch must tolerate a live/draft
     difference confined to level/pack_id (vocab) or level (cloze/satz/

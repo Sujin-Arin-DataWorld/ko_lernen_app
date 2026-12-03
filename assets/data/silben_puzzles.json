@@ -15,7 +15,7 @@
       "answer": "어제",
       "german": "gestern",
       "exampleKo": "◯◯ 어디 갔어요?",
-      "exampleDe": "Wo bist du gestern hingegangen?",
+      "exampleDe": "Wohin sind Sie gestern gegangen?",
       "english": "yesterday",
       "exampleEn": "Where did you go yesterday?"
      },
@@ -126,9 +126,9 @@
       "answer": "먹다",
       "german": "essen",
       "exampleKo": "밥을 먹어요.",
-      "exampleDe": "Ich esse.",
+      "exampleDe": "Ich esse Reis.",
       "english": "to eat",
-      "exampleEn": "I'm eating."
+      "exampleEn": "I'm eating rice."
      },
      {
       "dir": "v",
@@ -197,7 +197,7 @@
       "col": 0,
       "answer": "아니요",
       "german": "Nein",
-      "exampleKo": "◯◯◯, 저는 안 가요.",
+      "exampleKo": "◯◯◯, 안 가요.",
       "exampleDe": "Nein, ich gehe nicht.",
       "english": "No",
       "exampleEn": "No, I'm not going."
@@ -287,7 +287,7 @@
       "row": 0,
       "col": 2,
       "answer": "학생",
-      "german": "Student/Schüler",
+      "german": "Student/in, Schüler/in",
       "exampleKo": "저는 ◯◯이에요.",
       "exampleDe": "Ich bin Student.",
       "english": "student / pupil",
@@ -311,7 +311,7 @@
       "answer": "여기",
       "german": "hier",
       "exampleKo": "◯◯ 앉으세요.",
-      "exampleDe": "Setzen Sie sich bitte hier hin.",
+      "exampleDe": "Bitte setzen Sie sich hierhin.",
       "english": "here",
       "exampleEn": "Please sit here."
      }
@@ -372,7 +372,7 @@
       "col": 1,
       "answer": "아니요",
       "german": "Nein",
-      "exampleKo": "◯◯◯, 저는 안 가요.",
+      "exampleKo": "◯◯◯, 안 가요.",
       "exampleDe": "Nein, ich gehe nicht.",
       "english": "No",
       "exampleEn": "No, I'm not going."
@@ -454,9 +454,9 @@
       "answer": "서다",
       "german": "stehen",
       "exampleKo": "여기 잠깐 서 있어요.",
-      "exampleDe": "Bleiben Sie hier bitte kurz stehen.",
+      "exampleDe": "Ich stehe kurz hier.",
       "english": "to stand",
-      "exampleEn": "Please stay here a moment."
+      "exampleEn": "Please stand here for a moment."
      },
      {
       "dir": "v",
@@ -501,7 +501,7 @@
       "row": 1,
       "col": 1,
       "answer": "빨간색",
-      "german": "rot",
+      "german": "Rot",
       "exampleKo": "저는 ◯◯◯을 제일 좋아해요.",
       "exampleDe": "Ich mag Rot am liebsten.",
       "english": "red",
@@ -563,10 +563,10 @@
       "row": 0,
       "col": 2,
       "answer": "아버지",
-      "german": "Vater (formell)",
+      "german": "Vater (neutrale, respektvolle Bezeichnung)",
       "exampleKo": "◯◯◯가 집에 있어요.",
       "exampleDe": "Mein Vater ist zu Hause.",
-      "english": "father (formal)",
+      "english": "father (neutral, respectful term)",
       "exampleEn": "My father is at home."
      },
      {
@@ -575,7 +575,7 @@
       "col": 2,
       "answer": "아니요",
       "german": "Nein",
-      "exampleKo": "◯◯◯, 저는 안 가요.",
+      "exampleKo": "◯◯◯, 안 가요.",
       "exampleDe": "Nein, ich gehe nicht.",
       "english": "No",
       "exampleEn": "No, I'm not going."
@@ -596,10 +596,10 @@
       "row": 1,
       "col": 0,
       "answer": "어머니",
-      "german": "Mutter (formell)",
+      "german": "Mutter (neutrale, respektvolle Bezeichnung)",
       "exampleKo": "◯◯◯한테 전화해요.",
       "exampleDe": "Ich rufe meine Mutter an.",
-      "english": "mother (formal)",
+      "english": "mother (neutral, respectful term)",
       "exampleEn": "I call my mother."
      }
     ],
@@ -688,10 +688,10 @@
       "row": 0,
       "col": 0,
       "answer": "아버지",
-      "german": "Vater (formell)",
+      "german": "Vater (neutrale, respektvolle Bezeichnung)",
       "exampleKo": "◯◯◯가 집에 있어요.",
       "exampleDe": "Mein Vater ist zu Hause.",
-      "english": "father (formal)",
+      "english": "father (neutral, respectful term)",
       "exampleEn": "My father is at home."
      },
      {
@@ -700,7 +700,7 @@
       "col": 0,
       "answer": "아빠",
       "german": "Papa (informell)",
-      "exampleKo": "◯◯ 사랑해요.",
+      "exampleKo": "◯◯, 사랑해요.",
       "exampleDe": "Ich liebe dich, Papa.",
       "english": "dad (informal)",
       "exampleEn": "I love you, Dad."
@@ -741,10 +741,10 @@
       "col": 1,
       "answer": "일요일",
       "german": "Sonntag",
-      "exampleKo": "◯◯◯에는 늦잠 자요.",
-      "exampleDe": "Sonntags schlafe ich aus.",
+      "exampleKo": "◯◯◯에 가족을 만나요.",
+      "exampleDe": "Am Sonntag treffe ich meine Familie.",
       "english": "Sunday",
-      "exampleEn": "I sleep in on Sundays."
+      "exampleEn": "I see my family on Sunday."
      },
      {
       "dir": "v",
@@ -763,10 +763,10 @@
       "col": 3,
       "answer": "매일",
       "german": "jeden Tag / täglich",
-      "exampleKo": "저는 ◯◯ 아침 운동해요.",
-      "exampleDe": "Ich mache jeden Morgen Sport.",
+      "exampleKo": "저는 ◯◯ 학교에 가요.",
+      "exampleDe": "Ich gehe jeden Tag zur Schule.",
       "english": "every day / daily",
-      "exampleEn": "I exercise every morning."
+      "exampleEn": "I go to school every day."
      },
      {
       "dir": "h",
@@ -775,9 +775,9 @@
       "answer": "서다",
       "german": "stehen",
       "exampleKo": "여기 잠깐 서 있어요.",
-      "exampleDe": "Bleiben Sie hier bitte kurz stehen.",
+      "exampleDe": "Ich stehe kurz hier.",
       "english": "to stand",
-      "exampleEn": "Please stay here a moment."
+      "exampleEn": "Please stand here for a moment."
      }
     ],
     "pool": [
@@ -804,16 +804,16 @@
       "col": 0,
       "answer": "사이",
       "german": "Verhältnis / dazwischen",
-      "exampleKo": "우리 ◯◯는 좋아요.",
-      "exampleDe": "Wir verstehen uns gut.",
+      "exampleKo": "친구와 ◯◯가 좋아요.",
+      "exampleDe": "Ich verstehe mich gut mit meinem Freund.",
       "english": "relationship / between",
-      "exampleEn": "We get along well."
+      "exampleEn": "I get along well with my friend."
      },
      {
       "dir": "v",
       "row": 0,
       "col": 1,
-      "answer": "화이팅",
+      "answer": "파이팅",
       "german": "Du schaffst das! / Viel Erfolg!",
       "exampleKo": "우리 팀 ◯◯◯!",
       "exampleDe": "Auf geht's, unser Team!",
@@ -824,20 +824,20 @@
       "dir": "h",
       "row": 0,
       "col": 1,
-      "answer": "화장실",
-      "german": "Toilette / Badezimmer",
-      "exampleKo": "◯◯◯이 어디예요?",
-      "exampleDe": "Wo ist die Toilette?",
-      "english": "toilet / bathroom",
-      "exampleEn": "Where is the bathroom?"
+      "answer": "파란색",
+      "german": "Blau",
+      "exampleKo": "이 가방은 ◯◯◯이에요.",
+      "exampleDe": "Diese Tasche ist blau.",
+      "english": "blue",
+      "exampleEn": "This bag is blue."
      }
     ],
     "pool": [
      "작",
-     "실",
-     "장",
+     "색",
      "란",
-     "화",
+     "빛",
+     "파",
      "팅",
      "노",
      "사",
@@ -917,7 +917,7 @@
       "answer": "귀엽다",
       "german": "niedlich / süß",
       "exampleKo": "강아지가 귀여워요.",
-      "exampleDe": "Der Hund ist süß.",
+      "exampleDe": "Der Welpe ist süß.",
       "english": "cute",
       "exampleEn": "The puppy is cute."
      },
@@ -927,7 +927,7 @@
       "col": 0,
       "answer": "자주",
       "german": "oft",
-      "exampleKo": "저는 커피를 ◯◯ 마셔요.",
+      "exampleKo": "커피를 ◯◯ 마셔요.",
       "exampleDe": "Ich trinke oft Kaffee.",
       "english": "often",
       "exampleEn": "I drink coffee often."
@@ -977,7 +977,7 @@
       "col": 0,
       "answer": "엄마",
       "german": "Mama (informell)",
-      "exampleKo": "◯◯ 어디 있어요?",
+      "exampleKo": "◯◯, 어디 있어요?",
       "exampleDe": "Wo bist du, Mama?",
       "english": "mom (informal)",
       "exampleEn": "Where are you, Mom?"
@@ -1154,10 +1154,10 @@
       "col": 0,
       "answer": "상사",
       "german": "Vorgesetzte/r",
-      "exampleKo": "저희 ◯◯ 분은 좀 까다로우세요.",
-      "exampleDe": "Unser Vorgesetzter ist ein bisschen anspruchsvoll.",
+      "exampleKo": "저희 ◯◯분은 좀 까다로우세요.",
+      "exampleDe": "Meine Führungskraft ist etwas anspruchsvoll.",
       "english": "superior / supervisor",
-      "exampleEn": "Our supervisor is a bit picky."
+      "exampleEn": "My supervisor is a little demanding."
      }
     ],
     "pool": [
@@ -1204,10 +1204,10 @@
       "col": 0,
       "answer": "열쇠",
       "german": "Schlüssel",
-      "exampleKo": "◯◯를 잃어버렸어요.",
-      "exampleDe": "Ich habe den Schlüssel verloren.",
+      "exampleKo": "집 ◯◯를 잃어버렸어요.",
+      "exampleDe": "Ich habe meinen Hausschlüssel verloren.",
       "english": "key",
-      "exampleEn": "I lost the key."
+      "exampleEn": "I lost my house key."
      },
      {
       "dir": "h",
@@ -1255,7 +1255,7 @@
       "col": 2,
       "answer": "유학생",
       "german": "Auslandsstudent",
-      "exampleKo": "우리 학교에 ◯◯◯이 많아요.",
+      "exampleKo": "우리 대학교에 ◯◯◯이 많아요.",
       "exampleDe": "An unserer Hochschule gibt es viele internationale Studierende.",
       "english": "international student",
       "exampleEn": "There are many international students at our university."
@@ -1317,10 +1317,10 @@
       "col": 1,
       "answer": "열쇠",
       "german": "Schlüssel",
-      "exampleKo": "◯◯를 잃어버렸어요.",
-      "exampleDe": "Ich habe den Schlüssel verloren.",
+      "exampleKo": "집 ◯◯를 잃어버렸어요.",
+      "exampleDe": "Ich habe meinen Hausschlüssel verloren.",
       "english": "key",
-      "exampleEn": "I lost the key."
+      "exampleEn": "I lost my house key."
      }
     ],
     "pool": [
@@ -1378,8 +1378,8 @@
       "col": 2,
       "answer": "전화",
       "german": "Telefon / Anruf",
-      "exampleKo": "아까 부재중 ◯◯ 왔어요.",
-      "exampleDe": "Vorhin gab es einen verpassten Anruf.",
+      "exampleKo": "아까 부재중 ◯◯가 한 통 있었어요.",
+      "exampleDe": "Vorhin hatte ich einen verpassten Anruf.",
       "english": "phone / call",
       "exampleEn": "There was a missed call earlier."
      }
@@ -1407,7 +1407,7 @@
       "row": 1,
       "col": 0,
       "answer": "주황색",
-      "german": "orange",
+      "german": "Orange",
       "exampleKo": "가을엔 ◯◯◯이 예뻐요.",
       "exampleDe": "Im Herbst sieht Orange schön aus.",
       "english": "orange",
@@ -1443,7 +1443,7 @@
      "황",
      "공",
      "깔",
-     "조",
+     "집",
      "주"
     ]
    },
@@ -1459,9 +1459,9 @@
       "answer": "대학교",
       "german": "Universität",
       "exampleKo": "누나는 ◯◯◯에 다녀요.",
-      "exampleDe": "Meine Schwester geht zur Universität.",
+      "exampleDe": "Meine ältere Schwester geht zur Universität. (Ein Mann spricht.)",
       "english": "university",
-      "exampleEn": "My sister attends university."
+      "exampleEn": "My older sister attends university. (A man is speaking.)"
      },
      {
       "dir": "v",
@@ -1469,8 +1469,8 @@
       "col": 2,
       "answer": "교수",
       "german": "Professor",
-      "exampleKo": "◯◯님 수업이 재미있어요.",
-      "exampleDe": "Die Vorlesung des Professors ist interessant.",
+      "exampleKo": "◯◯님 강의가 재미있어요.",
+      "exampleDe": "Die Vorlesung vom Professor ist interessant.",
       "english": "professor",
       "exampleEn": "The professor's lecture is interesting."
      },
@@ -1532,10 +1532,10 @@
       "col": 2,
       "answer": "점원",
       "german": "Verkäufer/in",
-      "exampleKo": "◯◯분이 진짜 친절했어요.",
-      "exampleDe": "Der Verkäufer war wirklich freundlich.",
+      "exampleKo": "오늘 ◯◯이 제 사이즈를 찾아줬어요.",
+      "exampleDe": "Heute hat mir der Verkäufer meine Größe herausgesucht.",
       "english": "shop assistant / clerk",
-      "exampleEn": "The clerk was really friendly."
+      "exampleEn": "The shop assistant found my size today."
      },
      {
       "dir": "v",
@@ -1543,10 +1543,10 @@
       "col": 1,
       "answer": "사장",
       "german": "Chef / Firmeninhaber",
-      "exampleKo": "◯◯님이 진짜 좋으신 분이세요.",
-      "exampleDe": "Unser Chef ist wirklich ein guter Mensch.",
+      "exampleKo": "◯◯님이 새 근무 시간을 설명해 주셨어요.",
+      "exampleDe": "Der Chef hat mir die neuen Arbeitszeiten erklärt.",
       "english": "boss / company owner",
-      "exampleEn": "The boss is a really good person."
+      "exampleEn": "The boss explained the new work hours to me."
      },
      {
       "dir": "h",
@@ -1583,19 +1583,19 @@
       "answer": "닫히다",
       "german": "sich schließen",
       "exampleKo": "바람에 창문이 닫혔어요.",
-      "exampleDe": "Der Wind hat das Fenster zugedrückt.",
-      "english": "to be closed",
-      "exampleEn": "The wind blew the window shut."
+      "exampleDe": "Das Fenster ging im Wind zu.",
+      "english": "to close (of a door or window)",
+      "exampleEn": "The window blew shut in the wind."
      },
      {
       "dir": "v",
       "row": 2,
       "col": 2,
       "answer": "걸리다",
-      "german": "hängen (dauern)",
+      "german": "hängen (z. B. ein Bild an der Wand)",
       "exampleKo": "벽에 그림이 걸려 있어요.",
       "exampleDe": "An der Wand hängt ein Bild.",
-      "english": "to hang",
+      "english": "to hang (e.g. a picture on a wall)",
       "exampleEn": "A picture hangs on the wall."
      },
      {
@@ -1695,10 +1695,10 @@
       "row": 1,
       "col": 0,
       "answer": "세우다",
-      "german": "aufstellen (parken)",
+      "german": "(ein Auto) abstellen",
       "exampleKo": "차를 여기에 세워 주세요.",
       "exampleDe": "Stellen Sie das Auto bitte hier ab.",
-      "english": "to park",
+      "english": "to park (a car)",
       "exampleEn": "Please park the car here."
      },
      {
@@ -1706,10 +1706,10 @@
       "row": 0,
       "col": 2,
       "answer": "신다",
-      "german": "anziehen (Schuhe)",
+      "german": "Schuhe oder Socken anziehen",
       "exampleKo": "운동화를 신고 뛰어요.",
       "exampleDe": "Ich laufe in Turnschuhen.",
-      "english": "to wear (feet)",
+      "english": "to put on or wear shoes or socks",
       "exampleEn": "I run wearing sneakers."
      },
      {
@@ -1730,9 +1730,9 @@
       "answer": "월세",
       "german": "Monatsmiete",
       "exampleKo": "이 동네 ◯◯가 좀 비싸요.",
-      "exampleDe": "Die Monatsmiete in dieser Gegend ist etwas teuer.",
+      "exampleDe": "Die Monatsmiete in dieser Gegend ist etwas hoch.",
       "english": "monthly rent",
-      "exampleEn": "The monthly rent in this area is a bit expensive."
+      "exampleEn": "The monthly rent in this neighborhood is a bit high."
      }
     ],
     "pool": [
@@ -1769,9 +1769,9 @@
       "row": 0,
       "col": 2,
       "answer": "분홍색",
-      "german": "rosa",
-      "exampleKo": "저 ◯◯◯ 진짜 잘 어울리네요.",
-      "exampleDe": "Das Rosa steht dir echt gut.",
+      "german": "Rosa",
+      "exampleKo": "◯◯◯이 정말 잘 어울리네요.",
+      "exampleDe": "Das Rosa steht Ihnen wirklich gut.",
       "english": "pink",
       "exampleEn": "That pink really suits you."
      },
@@ -1780,7 +1780,7 @@
       "row": 2,
       "col": 0,
       "answer": "보라색",
-      "german": "lila / violett",
+      "german": "Lila / Violett",
       "exampleKo": "◯◯◯ 옷은 잘 안 입어요.",
       "exampleDe": "Lila Sachen trage ich eher selten.",
       "english": "purple / violet",
@@ -1884,10 +1884,10 @@
       "row": 0,
       "col": 0,
       "answer": "병원",
-      "german": "Arzt / Klinik",
+      "german": "Krankenhaus / Klinik",
       "exampleKo": "감기가 심해서 ◯◯에 다녀왔어요.",
       "exampleDe": "Die Erkältung war so schlimm, ich war beim Arzt.",
-      "english": "doctor's / clinic",
+      "english": "hospital / clinic",
       "exampleEn": "My cold was so bad I went to the doctor."
      },
      {
@@ -1895,11 +1895,11 @@
       "row": 1,
       "col": 2,
       "answer": "스타킹",
-      "german": "Strumpfhose",
+      "german": "Strümpfe / Strumpfhose",
       "exampleKo": "◯◯◯에 구멍이 났어요.",
       "exampleDe": "Meine Strumpfhose hat ein Loch.",
-      "english": "stockings",
-      "exampleEn": "My stockings have a hole."
+      "english": "stockings / tights",
+      "exampleEn": "My tights have a hole in them."
      }
     ],
     "pool": [
@@ -1925,7 +1925,7 @@
       "col": 0,
       "answer": "집주인",
       "german": "Vermieter",
-      "exampleKo": "◯◯◯ 아저씨한테 연락해 볼게요.",
+      "exampleKo": "◯◯◯에게 연락해 볼게요.",
       "exampleDe": "Ich versuche mal, den Vermieter zu erreichen.",
       "english": "landlord",
       "exampleEn": "I'll try getting in touch with the landlord."
@@ -1936,10 +1936,10 @@
       "col": 1,
       "answer": "주인",
       "german": "Besitzer",
-      "exampleKo": "가게 ◯◯이 친절해요.",
-      "exampleDe": "Der Ladenbesitzer ist freundlich.",
+      "exampleKo": "가게 ◯◯이 친절하게 인사해요.",
+      "exampleDe": "Der Ladenbesitzer begrüßt mich freundlich.",
       "english": "owner",
-      "exampleEn": "The shop owner is friendly."
+      "exampleEn": "The shop owner greets me kindly."
      },
      {
       "dir": "v",
@@ -1948,7 +1948,7 @@
       "answer": "할인",
       "german": "Rabatt / Ermäßigung",
       "exampleKo": "학생 ◯◯ 되나요?",
-      "exampleDe": "Gibt es Studentenrabatt?",
+      "exampleDe": "Gibt es einen Rabatt für Schüler oder Studierende?",
       "english": "discount",
       "exampleEn": "Is there a student discount?"
      }
@@ -1986,7 +1986,7 @@
       "col": 3,
       "answer": "춥다",
       "german": "kalt (sein)",
-      "exampleKo": "밖에 날씨가 많이 추워요.",
+      "exampleKo": "밖이 많이 추워요.",
       "exampleDe": "Draußen ist es sehr kalt.",
       "english": "to be cold (weather)",
       "exampleEn": "It's very cold outside."
@@ -1997,10 +1997,10 @@
       "col": 1,
       "answer": "가수",
       "german": "Sänger",
-      "exampleKo": "저 ◯◯는 노래를 정말 잘해요.",
-      "exampleDe": "Dieser Sänger singt wirklich gut.",
+      "exampleKo": "저 ◯◯ 노래가 정말 좋아요.",
+      "exampleDe": "Die Lieder von diesem Sänger gefallen mir sehr.",
       "english": "singer",
-      "exampleEn": "That singer sings really well."
+      "exampleEn": "I really like that singer's songs."
      },
      {
       "dir": "h",
@@ -2008,8 +2008,8 @@
       "col": 0,
       "answer": "교수",
       "german": "Professor",
-      "exampleKo": "◯◯님 수업이 재미있어요.",
-      "exampleDe": "Die Vorlesung des Professors ist interessant.",
+      "exampleKo": "◯◯님 강의가 재미있어요.",
+      "exampleDe": "Die Vorlesung vom Professor ist interessant.",
       "english": "professor",
       "exampleEn": "The professor's lecture is interesting."
      }
@@ -2060,7 +2060,7 @@
       "answer": "만들다",
       "german": "machen / herstellen",
       "exampleKo": "친구 생일에 케이크를 만들었어요.",
-      "exampleDe": "Ich habe zum Geburtstag meines Freundes einen Kuchen gemacht.",
+      "exampleDe": "Für einen Geburtstag im Freundeskreis habe ich einen Kuchen gebacken.",
       "english": "to make",
       "exampleEn": "I made a cake for my friend's birthday."
      }
@@ -2110,10 +2110,10 @@
       "col": 0,
       "answer": "지구",
       "german": "Erde",
-      "exampleKo": "◯◯는 둥글어요.",
-      "exampleDe": "Die Erde ist rund.",
+      "exampleKo": "이 글은 ◯◯의 평균 기온이 높아지는 원인을 여러 관점에서 설명한다.",
+      "exampleDe": "Der Text erklärt aus verschiedenen Blickwinkeln, warum die Durchschnittstemperatur der Erde steigt.",
       "english": "Earth",
-      "exampleEn": "The Earth is round."
+      "exampleEn": "The article looks at the reasons for the rise in Earth's average temperature from several perspectives."
      }
     ],
     "pool": [
@@ -2158,10 +2158,10 @@
       "row": 1,
       "col": 2,
       "answer": "걸리다",
-      "german": "hängen (dauern)",
+      "german": "hängen (z. B. ein Bild an der Wand)",
       "exampleKo": "벽에 그림이 걸려 있어요.",
       "exampleDe": "An der Wand hängt ein Bild.",
-      "english": "to hang",
+      "english": "to hang (e.g. a picture on a wall)",
       "exampleEn": "A picture hangs on the wall."
      },
      {
@@ -2223,10 +2223,10 @@
       "col": 0,
       "answer": "느리다",
       "german": "langsam sein",
-      "exampleKo": "오늘따라 인터넷이 좀 느리네요.",
-      "exampleDe": "Heute ist das Internet irgendwie langsam.",
+      "exampleKo": "오늘은 인터넷이 좀 느리네요.",
+      "exampleDe": "Heute ist das Internet ein bisschen langsam.",
       "english": "to be slow",
-      "exampleEn": "The internet is somehow slow today."
+      "exampleEn": "The internet is a bit slow today."
      }
     ],
     "pool": [
@@ -2254,10 +2254,10 @@
       "col": 1,
       "answer": "결국",
       "german": "schließlich / letztendlich",
-      "exampleKo": "◯◯ 오늘도 야근이네요.",
-      "exampleDe": "Am Ende mache ich heute also doch wieder Überstunden.",
+      "exampleKo": "일찍 가려고 했는데 ◯◯ 오늘도 야근이에요.",
+      "exampleDe": "Ich wollte früh gehen, aber am Ende mache ich heute auch wieder Überstunden.",
       "english": "in the end / eventually",
-      "exampleEn": "In the end, I'm working overtime again today."
+      "exampleEn": "I was trying to leave early, but I'm working overtime again today after all."
      },
      {
       "dir": "v",
@@ -2265,10 +2265,10 @@
       "col": 1,
       "answer": "결혼식",
       "german": "Hochzeit",
-      "exampleKo": "주말에 ◯◯◯에 가요.",
-      "exampleDe": "Am Wochenende gehe ich zu einer Hochzeit.",
+      "exampleKo": "주말에 친구 ◯◯◯에 가려고 새 옷을 샀어요.",
+      "exampleDe": "Ich habe mir etwas Neues zum Anziehen gekauft, weil ich am Wochenende zur Hochzeit eines Freundes gehe.",
       "english": "wedding",
-      "exampleEn": "I am going to a wedding this weekend."
+      "exampleEn": "I bought new clothes because I am going to a friend's wedding this weekend."
      },
      {
       "dir": "h",
@@ -2287,10 +2287,10 @@
       "col": 2,
       "answer": "우체국",
       "german": "Post",
-      "exampleKo": "◯◯◯에서 소포를 보냈어요.",
-      "exampleDe": "Ich habe bei der Post ein Paket verschickt.",
+      "exampleKo": "◯◯◯에 가서 소포를 보내야 하는데 시간이 없어요.",
+      "exampleDe": "Ich muss bei der Post ein Paket aufgeben, habe aber keine Zeit.",
       "english": "post office",
-      "exampleEn": "I sent a package at the post office."
+      "exampleEn": "I have to go to the post office and send a package, but I don't have time."
      }
     ],
     "pool": [
@@ -2327,11 +2327,11 @@
       "row": 0,
       "col": 1,
       "answer": "공연장",
-      "german": "Konzerthalle",
-      "exampleKo": "◯◯◯ 입구가 복잡해요.",
-      "exampleDe": "Der Eingang der Konzerthalle ist voll.",
-      "english": "concert hall",
-      "exampleEn": "The concert hall entrance is crowded."
+      "german": "Veranstaltungsort für Aufführungen",
+      "exampleKo": "◯◯◯ 입구에 사람이 많아서 들어가기 힘들었어요.",
+      "exampleDe": "Am Eingang zum Veranstaltungssaal standen so viele Menschen, dass man nur schwer hineinkam.",
+      "english": "performance venue",
+      "exampleEn": "The entrance to the performance venue was so crowded that it was hard to get in."
      },
      {
       "dir": "h",
@@ -2339,10 +2339,10 @@
       "col": 1,
       "answer": "공연",
       "german": "Aufführung",
-      "exampleKo": "주말에 ◯◯을 보러 가요.",
-      "exampleDe": "Am Wochenende gehe ich zu einer Aufführung.",
+      "exampleKo": "친구가 표를 구해 줘서 주말에 ◯◯을 보러 가요.",
+      "exampleDe": "Ein Freund hat Karten besorgt, deshalb gehe ich am Wochenende zu einer Aufführung.",
       "english": "performance",
-      "exampleEn": "I am going to see a performance this weekend."
+      "exampleEn": "A friend got me tickets, so I'm going to see a show this weekend."
      },
      {
       "dir": "v",
@@ -2350,10 +2350,10 @@
       "col": 0,
       "answer": "문학",
       "german": "Literatur",
-      "exampleKo": "한국 ◯◯에 관심이 있어요.",
-      "exampleDe": "Ich interessiere mich für koreanische Literatur.",
+      "exampleKo": "한국 ◯◯에 관심이 생겨서 책을 읽기 시작했어요.",
+      "exampleDe": "Ich habe Interesse an koreanischer Literatur bekommen und angefangen, Bücher zu lesen.",
       "english": "literature",
-      "exampleEn": "I am interested in Korean literature."
+      "exampleEn": "I got interested in Korean literature and started reading books."
      }
     ],
     "pool": [
@@ -2390,21 +2390,21 @@
       "col": 1,
       "answer": "비상구",
       "german": "Notausgang",
-      "exampleKo": "◯◯◯는 어디에 있어요?",
-      "exampleDe": "Wo ist der Notausgang?",
+      "exampleKo": "◯◯◯가 어디에 있는지 미리 확인해 두세요.",
+      "exampleDe": "Prüfen Sie bitte vorher, wo sich der Notausgang befindet.",
       "english": "emergency exit",
-      "exampleEn": "Where is the emergency exit?"
+      "exampleEn": "Please check ahead of time where the emergency exit is."
      },
      {
       "dir": "h",
       "row": 2,
       "col": 1,
       "answer": "상가",
-      "german": "Einkaufszeile",
-      "exampleKo": "집 근처에 ◯◯가 있어요.",
-      "exampleDe": "In der Nähe meiner Wohnung gibt es eine Einkaufszeile.",
-      "english": "shopping street",
-      "exampleEn": "There is a shopping street near my home."
+      "german": "Ladenkomplex / Geschäftsviertel",
+      "exampleKo": "이 ◯◯ 건물에서 필요한 물건을 대부분 살 수 있어요.",
+      "exampleDe": "In diesem Geschäftsgebäude bekommt man fast alles, was man braucht.",
+      "english": "shopping complex or commercial district",
+      "exampleEn": "You can buy most of what you need in this shopping complex."
      },
      {
       "dir": "v",
@@ -2412,10 +2412,10 @@
       "col": 0,
       "answer": "외식",
       "german": "Essengehen",
-      "exampleKo": "오늘은 가족과 ◯◯을 해요.",
-      "exampleDe": "Heute gehen wir mit der Familie essen.",
+      "exampleKo": "오늘은 가족과 ◯◯하기로 해서 식당을 예약했어요.",
+      "exampleDe": "Wir essen heute mit der Familie auswärts, also habe ich einen Tisch reserviert.",
       "english": "eating out",
-      "exampleEn": "We are eating out with the family today."
+      "exampleEn": "We decided to eat out with the family today, so I booked a table."
      }
     ],
     "pool": [
@@ -2441,10 +2441,10 @@
       "col": 0,
       "answer": "처방전",
       "german": "Rezept",
-      "exampleKo": "의사가 ◯◯◯을 써 줬어요.",
-      "exampleDe": "Der Arzt hat mir ein Rezept ausgestellt.",
+      "exampleKo": "진찰을 받은 후에 의사가 ◯◯◯을 써 줬어요.",
+      "exampleDe": "Nach der Untersuchung hat mir der Arzt ein Rezept ausgestellt.",
       "english": "prescription",
-      "exampleEn": "The doctor wrote me a prescription."
+      "exampleEn": "After the exam, the doctor wrote me a prescription."
      },
      {
       "dir": "v",
@@ -2452,10 +2452,10 @@
       "col": 1,
       "answer": "책방",
       "german": "Buchladen",
-      "exampleKo": "동네 ◯◯에서 책을 샀어요.",
-      "exampleDe": "Ich habe im Buchladen im Viertel ein Buch gekauft.",
+      "exampleKo": "동네 ◯◯에서 산 책을 아직 다 못 읽었어요.",
+      "exampleDe": "Das Buch aus dem Buchladen im Viertel habe ich noch nicht ganz gelesen.",
       "english": "bookstore",
-      "exampleEn": "I bought a book at the local bookstore."
+      "exampleEn": "I haven't finished the book I bought at the local bookstore yet."
      },
      {
       "dir": "v",
@@ -2463,10 +2463,10 @@
       "col": 2,
       "answer": "전통",
       "german": "Tradition",
-      "exampleKo": "이 마을은 ◯◯을 지켜요.",
-      "exampleDe": "Dieses Dorf bewahrt seine Tradition.",
+      "exampleKo": "이 마을은 오랫동안 ◯◯을 지켜 왔어요.",
+      "exampleDe": "Dieses Dorf bewahrt seine Tradition seit langer Zeit.",
       "english": "tradition",
-      "exampleEn": "This village keeps its tradition."
+      "exampleEn": "This village has kept its traditions for a long time."
      },
      {
       "dir": "h",
@@ -2525,10 +2525,10 @@
       "col": 0,
       "answer": "감기약",
       "german": "Erkältungsmedizin",
-      "exampleKo": "약국에서 ◯◯◯을 샀어요.",
-      "exampleDe": "Ich habe in der Apotheke Erkältungsmedizin gekauft.",
+      "exampleKo": "열이 나서 약국에서 ◯◯◯을 샀어요.",
+      "exampleDe": "Ich hatte Fieber und habe in der Apotheke Erkältungsmittel gekauft.",
       "english": "cold medicine",
-      "exampleEn": "I bought cold medicine at the pharmacy."
+      "exampleEn": "I had a fever, so I bought cold medicine at the pharmacy."
      },
      {
       "dir": "v",
@@ -2537,9 +2537,9 @@
       "answer": "기쁨",
       "german": "Freude",
       "exampleKo": "합격 소식은 큰 ◯◯이었어요.",
-      "exampleDe": "Die Nachricht vom Bestehen war eine große Freude.",
+      "exampleDe": "Ich habe mich sehr über die Nachricht gefreut, dass ich bestanden hatte.",
       "english": "joy",
-      "exampleEn": "The news of passing was a great joy."
+      "exampleEn": "I was delighted to hear I'd passed."
      }
     ],
     "pool": [
@@ -2577,21 +2577,21 @@
       "col": 2,
       "answer": "집들이",
       "german": "Einweihungsfeier",
-      "exampleKo": "토요일에 ◯◯◯를 해요.",
-      "exampleDe": "Am Samstag machen wir eine Einweihungsfeier.",
+      "exampleKo": "새집으로 이사해서 토요일에 ◯◯◯를 해요.",
+      "exampleDe": "Wir sind umgezogen und machen am Samstag eine Einweihungsfeier.",
       "english": "housewarming party",
-      "exampleEn": "We are having a housewarming party on Saturday."
+      "exampleEn": "We moved, so we are having a housewarming party on Saturday."
      },
      {
       "dir": "h",
       "row": 0,
       "col": 0,
       "answer": "하숙집",
-      "german": "Studentenpension",
-      "exampleKo": "대학교 근처 ◯◯◯에 살아요.",
-      "exampleDe": "Ich wohne in einer Studentenpension nahe der Uni.",
+      "german": "Pension mit Verpflegung",
+      "exampleKo": "제가 지내는 ◯◯◯은 식사를 제공해서 끼니 걱정이 없어요.",
+      "exampleDe": "In meiner Pension gibt es Verpflegung, deshalb muss ich mir um die Mahlzeiten keine Gedanken machen.",
       "english": "boarding house",
-      "exampleEn": "I live in a boarding house near the university."
+      "exampleEn": "My boarding house provides meals, so I don't have to worry about what to eat."
      }
     ],
     "pool": [
@@ -2618,7 +2618,7 @@
       "answer": "안내문",
       "german": "Hinweisblatt",
       "exampleKo": "입구에 ◯◯◯이 붙어 있어요.",
-      "exampleDe": "Am Eingang hängt ein Hinweisblatt.",
+      "exampleDe": "Am Eingang hängt ein Aushang.",
       "english": "notice",
       "exampleEn": "A notice is posted at the entrance."
      },
@@ -2640,7 +2640,7 @@
       "answer": "안약",
       "german": "Augentropfen",
       "exampleKo": "눈이 건조해서 ◯◯을 넣어요.",
-      "exampleDe": "Meine Augen sind trocken und ich benutze Augentropfen.",
+      "exampleDe": "Weil meine Augen trocken sind, nehme ich Augentropfen.",
       "english": "eye drops",
       "exampleEn": "My eyes are dry so I use eye drops."
      },
@@ -2649,11 +2649,11 @@
       "row": 2,
       "col": 0,
       "answer": "두통약",
-      "german": "Kopfschmerztablette",
-      "exampleKo": "◯◯◯ 있어요?",
-      "exampleDe": "Haben Sie Kopfschmerztabletten?",
+      "german": "Mittel gegen Kopfschmerzen",
+      "exampleKo": "머리가 너무 아픈데 ◯◯◯ 있어요?",
+      "exampleDe": "Haben Sie ein Mittel gegen Kopfschmerzen?",
       "english": "headache medicine",
-      "exampleEn": "Do you have headache medicine?"
+      "exampleEn": "My head hurts so much. Do you have any headache medicine?"
      }
     ],
     "pool": [
@@ -2691,7 +2691,7 @@
       "col": 1,
       "answer": "댓글",
       "german": "Kommentar (online)",
-      "exampleKo": "제 ◯◯에 답장 달아 주셔서 감사해요.",
+      "exampleKo": "제 ◯◯에 답글을 달아 주셔서 감사해요.",
       "exampleDe": "Danke, dass Sie auf meinen Kommentar geantwortet haben.",
       "english": "comment (online)",
       "exampleEn": "Thanks for replying to my comment."
@@ -2741,8 +2741,8 @@
       "col": 1,
       "answer": "관계",
       "german": "Beziehung / Verhältnis",
-      "exampleKo": "사람 ◯◯가 제일 어려운 것 같아요.",
-      "exampleDe": "Zwischenmenschliche Beziehungen sind wohl das Schwierigste.",
+      "exampleKo": "사람 사이의 ◯◯가 제일 어려운 것 같아요.",
+      "exampleDe": "Die Beziehungen zu anderen Menschen sind wohl das Schwierigste.",
       "english": "relationship",
       "exampleEn": "I think relationships with people are the hardest thing."
      },
@@ -2752,10 +2752,10 @@
       "col": 1,
       "answer": "관심",
       "german": "Interesse",
-      "exampleKo": "역사에 ◯◯이 많아요.",
-      "exampleDe": "Ich habe großes Interesse an Geschichte.",
+      "exampleKo": "역사에 ◯◯이 많아서 박물관에 자주 가요.",
+      "exampleDe": "Ich interessiere mich sehr für Geschichte, deshalb gehe ich oft ins Museum.",
       "english": "interest",
-      "exampleEn": "I am very interested in history."
+      "exampleEn": "I'm very interested in history, so I often go to museums."
      }
     ],
     "pool": [
@@ -2790,10 +2790,10 @@
       "col": 1,
       "answer": "고치다",
       "german": "reparieren",
-      "exampleKo": "컴퓨터를 고쳐야 해요.",
-      "exampleDe": "Der Computer muss repariert werden.",
+      "exampleKo": "컴퓨터가 고장 나서 서비스 센터에서 고쳐야 해요.",
+      "exampleDe": "Mein Computer ist kaputtgegangen, deshalb muss ich ihn im Service-Center reparieren lassen.",
       "english": "to fix",
-      "exampleEn": "The computer needs to be fixed."
+      "exampleEn": "My computer broke down, so I need to get it fixed at the service center."
      },
      {
       "dir": "h",
@@ -2843,10 +2843,10 @@
       "col": 2,
       "answer": "심하다",
       "german": "schlimm",
-      "exampleKo": "감기가 심해요.",
-      "exampleDe": "Die Erkältung ist schlimm.",
+      "exampleKo": "감기가 심해서 오늘은 회사에 못 가요.",
+      "exampleDe": "Meine Erkältung ist so schlimm, dass ich heute nicht zur Arbeit kann.",
       "english": "severe",
-      "exampleEn": "The cold is severe."
+      "exampleEn": "My cold is so bad that I can't go to work today."
      },
      {
       "dir": "v",
@@ -2854,10 +2854,10 @@
       "col": 4,
       "answer": "줍다",
       "german": "aufheben",
-      "exampleKo": "길에서 지갑을 주웠어요.",
-      "exampleDe": "Ich habe auf der Straße einen Geldbeutel aufgehoben.",
+      "exampleKo": "길에서 지갑을 주워서 경찰서에 가져다줬어요.",
+      "exampleDe": "Ich habe auf der Straße eine Geldbörse aufgehoben und sie zur Polizei gebracht.",
       "english": "to pick up",
-      "exampleEn": "I picked up a wallet on the street."
+      "exampleEn": "I picked up a wallet on the street and took it to the police station."
      },
      {
       "dir": "v",
@@ -2865,10 +2865,10 @@
       "col": 2,
       "answer": "관심",
       "german": "Interesse",
-      "exampleKo": "역사에 ◯◯이 많아요.",
-      "exampleDe": "Ich habe großes Interesse an Geschichte.",
+      "exampleKo": "역사에 ◯◯이 많아서 박물관에 자주 가요.",
+      "exampleDe": "Ich interessiere mich sehr für Geschichte, deshalb gehe ich oft ins Museum.",
       "english": "interest",
-      "exampleEn": "I am very interested in history."
+      "exampleEn": "I'm very interested in history, so I often go to museums."
      },
      {
       "dir": "h",
@@ -2876,10 +2876,10 @@
       "col": 0,
       "answer": "미술관",
       "german": "Kunstmuseum",
-      "exampleKo": "◯◯◯이 어디에 있어요?",
-      "exampleDe": "Wo ist das Kunstmuseum?",
+      "exampleKo": "◯◯◯에 가려면 어느 역에서 내려야 해요?",
+      "exampleDe": "An welcher Station muss ich aussteigen, um zum Kunstmuseum zu kommen?",
       "english": "art museum",
-      "exampleEn": "Where is the art museum?"
+      "exampleEn": "Which station should I get off at to go to the art museum?"
      }
     ],
     "pool": [
@@ -2952,7 +2952,7 @@
      "의",
      "정",
      "고",
-     "문",
+     "집",
      "부",
      "서"
     ]
@@ -2979,21 +2979,21 @@
       "col": 3,
       "answer": "성격",
       "german": "Charakter",
-      "exampleKo": "제 여동생은 ◯◯이 밝아요.",
-      "exampleDe": "Meine kleine Schwester hat einen fröhlichen Charakter.",
+      "exampleKo": "제 여동생은 ◯◯이 밝아서 친구가 많아요.",
+      "exampleDe": "Meine kleine Schwester hat einen fröhlichen Charakter, deshalb hat sie viele Freunde.",
       "english": "personality",
-      "exampleEn": "My younger sister has a cheerful personality."
+      "exampleEn": "My younger sister has a cheerful personality, so she has lots of friends."
      },
      {
       "dir": "v",
       "row": 0,
       "col": 1,
       "answer": "상가",
-      "german": "Einkaufszeile",
-      "exampleKo": "집 근처에 ◯◯가 있어요.",
-      "exampleDe": "In der Nähe meiner Wohnung gibt es eine Einkaufszeile.",
-      "english": "shopping street",
-      "exampleEn": "There is a shopping street near my home."
+      "german": "Ladenkomplex / Geschäftsviertel",
+      "exampleKo": "이 ◯◯ 건물에서 필요한 물건을 대부분 살 수 있어요.",
+      "exampleDe": "In diesem Geschäftsgebäude bekommt man fast alles, was man braucht.",
+      "english": "shopping complex or commercial district",
+      "exampleEn": "You can buy most of what you need in this shopping complex."
      },
      {
       "dir": "h",
@@ -3030,10 +3030,10 @@
       "col": 2,
       "answer": "기간",
       "german": "Zeitraum",
-      "exampleKo": "시험 ◯◯에는 바빠요.",
-      "exampleDe": "In der Prüfungszeit bin ich beschäftigt.",
+      "exampleKo": "시험 ◯◯이라서 요즘 도서관에서 늦게까지 공부해요.",
+      "exampleDe": "Es ist Prüfungszeit, deshalb lerne ich in letzter Zeit bis spät in der Bibliothek.",
       "english": "period",
-      "exampleEn": "I am busy during exam period."
+      "exampleEn": "It's exam period, so lately I've been studying at the library until late."
      },
      {
       "dir": "v",
@@ -3041,21 +3041,21 @@
       "col": 2,
       "answer": "감기약",
       "german": "Erkältungsmedizin",
-      "exampleKo": "약국에서 ◯◯◯을 샀어요.",
-      "exampleDe": "Ich habe in der Apotheke Erkältungsmedizin gekauft.",
+      "exampleKo": "열이 나서 약국에서 ◯◯◯을 샀어요.",
+      "exampleDe": "Ich hatte Fieber und habe in der Apotheke Erkältungsmittel gekauft.",
       "english": "cold medicine",
-      "exampleEn": "I bought cold medicine at the pharmacy."
+      "exampleEn": "I had a fever, so I bought cold medicine at the pharmacy."
      },
      {
       "dir": "h",
       "row": 2,
       "col": 0,
       "answer": "두통약",
-      "german": "Kopfschmerztablette",
-      "exampleKo": "◯◯◯ 있어요?",
-      "exampleDe": "Haben Sie Kopfschmerztabletten?",
+      "german": "Mittel gegen Kopfschmerzen",
+      "exampleKo": "머리가 너무 아픈데 ◯◯◯ 있어요?",
+      "exampleDe": "Haben Sie ein Mittel gegen Kopfschmerzen?",
       "english": "headache medicine",
-      "exampleEn": "Do you have headache medicine?"
+      "exampleEn": "My head hurts so much. Do you have any headache medicine?"
      },
      {
       "dir": "h",
@@ -3126,10 +3126,10 @@
       "col": 2,
       "answer": "송별회",
       "german": "Abschiedsfeier",
-      "exampleKo": "부장님 ◯◯◯가 금요일이에요.",
-      "exampleDe": "Die Abschiedsfeier des Abteilungsleiters ist am Freitag.",
+      "exampleKo": "부장님 ◯◯◯가 금요일이라서 모두 선물을 준비했어요.",
+      "exampleDe": "Die Abschiedsfeier für unseren Abteilungsleiter ist am Freitag, deshalb haben alle ein Geschenk vorbereitet.",
       "english": "farewell party",
-      "exampleEn": "The manager's farewell party is on Friday."
+      "exampleEn": "Since the department head's farewell party is on Friday, everyone prepared a gift."
      }
     ],
     "pool": [
@@ -3167,10 +3167,10 @@
       "col": 1,
       "answer": "회비",
       "german": "Mitgliedsbeitrag",
-      "exampleKo": "모임 ◯◯는 만 원이에요.",
-      "exampleDe": "Der Beitrag für das Treffen beträgt 10.000 Won.",
+      "exampleKo": "모임 ◯◯는 만 원인데 현금으로 내야 해요.",
+      "exampleDe": "Der Beitrag für das Treffen beträgt 10.000 Won, und man muss bar zahlen.",
       "english": "membership fee",
-      "exampleEn": "The meeting fee is 10000 won."
+      "exampleEn": "The group fee is 10,000 won, and you have to pay in cash."
      },
      {
       "dir": "v",
@@ -3178,10 +3178,10 @@
       "col": 0,
       "answer": "갑자기",
       "german": "plötzlich",
-      "exampleKo": "◯◯◯ 비가 쏟아졌어요.",
-      "exampleDe": "Plötzlich hat es angefangen zu schütten.",
+      "exampleKo": "우산이 없는데 ◯◯◯ 비가 쏟아졌어요.",
+      "exampleDe": "Ich hatte keinen Schirm, als es plötzlich zu schütten anfing.",
       "english": "suddenly",
-      "exampleEn": "Suddenly it started pouring."
+      "exampleEn": "I didn't have an umbrella, and suddenly it started pouring."
      },
      {
       "dir": "h",
@@ -3189,10 +3189,10 @@
       "col": 1,
       "answer": "비상구",
       "german": "Notausgang",
-      "exampleKo": "◯◯◯는 어디에 있어요?",
-      "exampleDe": "Wo ist der Notausgang?",
+      "exampleKo": "◯◯◯가 어디에 있는지 미리 확인해 두세요.",
+      "exampleDe": "Prüfen Sie bitte vorher, wo sich der Notausgang befindet.",
       "english": "emergency exit",
-      "exampleEn": "Where is the emergency exit?"
+      "exampleEn": "Please check ahead of time where the emergency exit is."
      }
     ],
     "pool": [
@@ -3219,10 +3219,10 @@
       "col": 0,
       "answer": "모으다",
       "german": "sammeln",
-      "exampleKo": "취미로 우표를 모아요.",
-      "exampleDe": "Als Hobby sammle ich Briefmarken.",
+      "exampleKo": "우표를 모으면서 세계 여러 나라에 대해 알게 됐어요.",
+      "exampleDe": "Beim Briefmarkensammeln habe ich viel über verschiedene Länder erfahren.",
       "english": "to collect",
-      "exampleEn": "I collect stamps as a hobby."
+      "exampleEn": "Collecting stamps taught me about many countries around the world."
      },
      {
       "dir": "v",
@@ -3241,10 +3241,10 @@
       "col": 0,
       "answer": "모임",
       "german": "Treffen",
-      "exampleKo": "오늘 저녁에 ◯◯이 있어요.",
-      "exampleDe": "Heute Abend habe ich ein Treffen.",
+      "exampleKo": "오늘 저녁에 ◯◯이 있어서 일찍 퇴근해야 해요.",
+      "exampleDe": "Heute Abend habe ich ein Treffen, deshalb muss ich früher Feierabend machen.",
       "english": "gathering",
-      "exampleEn": "I have a gathering this evening."
+      "exampleEn": "I have a get-together this evening, so I need to leave work early."
      },
      {
       "dir": "h",
@@ -3252,10 +3252,10 @@
       "col": 1,
       "answer": "주사",
       "german": "Spritze",
-      "exampleKo": "◯◯를 맞았어요.",
-      "exampleDe": "Ich habe eine Spritze bekommen.",
+      "exampleKo": "감기가 심해서 병원에서 ◯◯를 맞았어요.",
+      "exampleDe": "Meine Erkältung war schlimm, deshalb bekam ich beim Arzt eine Spritze.",
       "english": "injection",
-      "exampleEn": "I got an injection."
+      "exampleEn": "My cold was bad, so I got a shot at the doctor's."
      }
     ],
     "pool": [
@@ -3283,9 +3283,9 @@
       "answer": "외로움",
       "german": "Einsamkeit",
       "exampleKo": "혼자 살면 가끔 ◯◯◯을 느껴요.",
-      "exampleDe": "Beim Alleinleben fühlt man manchmal Einsamkeit.",
+      "exampleDe": "Wenn ich allein lebe, fühle ich mich manchmal einsam.",
       "english": "loneliness",
-      "exampleEn": "Living alone you sometimes feel loneliness."
+      "exampleEn": "When I live alone, I sometimes feel lonely."
      },
      {
       "dir": "v",
@@ -3293,10 +3293,10 @@
       "col": 1,
       "answer": "외식",
       "german": "Essengehen",
-      "exampleKo": "오늘은 가족과 ◯◯을 해요.",
-      "exampleDe": "Heute gehen wir mit der Familie essen.",
+      "exampleKo": "오늘은 가족과 ◯◯하기로 해서 식당을 예약했어요.",
+      "exampleDe": "Wir essen heute mit der Familie auswärts, also habe ich einen Tisch reserviert.",
       "english": "eating out",
-      "exampleEn": "We are eating out with the family today."
+      "exampleEn": "We decided to eat out with the family today, so I booked a table."
      },
      {
       "dir": "h",
@@ -3392,10 +3392,10 @@
       "col": 1,
       "answer": "관심",
       "german": "Interesse",
-      "exampleKo": "역사에 ◯◯이 많아요.",
-      "exampleDe": "Ich habe großes Interesse an Geschichte.",
+      "exampleKo": "역사에 ◯◯이 많아서 박물관에 자주 가요.",
+      "exampleDe": "Ich interessiere mich sehr für Geschichte, deshalb gehe ich oft ins Museum.",
       "english": "interest",
-      "exampleEn": "I am very interested in history."
+      "exampleEn": "I'm very interested in history, so I often go to museums."
      },
      {
       "dir": "h",
@@ -3403,10 +3403,10 @@
       "col": 1,
       "answer": "심하다",
       "german": "schlimm",
-      "exampleKo": "감기가 심해요.",
-      "exampleDe": "Die Erkältung ist schlimm.",
+      "exampleKo": "감기가 심해서 오늘은 회사에 못 가요.",
+      "exampleDe": "Meine Erkältung ist so schlimm, dass ich heute nicht zur Arbeit kann.",
       "english": "severe",
-      "exampleEn": "The cold is severe."
+      "exampleEn": "My cold is so bad that I can't go to work today."
      },
      {
       "dir": "v",
@@ -3414,10 +3414,10 @@
       "col": 3,
       "answer": "깎다",
       "german": "schälen",
-      "exampleKo": "사과를 깎아서 먹었어요.",
-      "exampleDe": "Ich habe den Apfel geschält und gegessen.",
+      "exampleKo": "할머니가 사과를 깎아 주셔서 맛있게 먹었어요.",
+      "exampleDe": "Meine Oma hat mir einen Apfel geschält, den ich mit Appetit gegessen habe.",
       "english": "to peel",
-      "exampleEn": "I peeled the apple and ate it."
+      "exampleEn": "My grandma peeled an apple for me, and I enjoyed eating it."
      }
     ],
     "pool": [
@@ -3445,10 +3445,10 @@
       "col": 1,
       "answer": "모이다",
       "german": "sich versammeln",
-      "exampleKo": "주말에 가족이 다 모여요.",
-      "exampleDe": "Am Wochenende kommt die ganze Familie zusammen.",
+      "exampleKo": "개발 계획을 논의하려고 이해관계가 다른 주민들이 한자리에 모였어요.",
+      "exampleDe": "Anwohner mit unterschiedlichen Interessen kamen zusammen, um über den Bebauungsplan zu sprechen.",
       "english": "to gather",
-      "exampleEn": "The whole family gathers on weekends."
+      "exampleEn": "Residents with differing interests came together to discuss the development plan."
      },
      {
       "dir": "v",
@@ -3456,10 +3456,10 @@
       "col": 2,
       "answer": "쌍둥이",
       "german": "Zwillinge",
-      "exampleKo": "제 동생들은 ◯◯◯예요.",
-      "exampleDe": "Meine jüngeren Geschwister sind Zwillinge.",
+      "exampleKo": "◯◯◯라도 관심사와 성격이 얼마든지 다를 수 있어요.",
+      "exampleDe": "Auch Zwillinge können ganz unterschiedliche Interessen und Persönlichkeiten haben.",
       "english": "twins",
-      "exampleEn": "My younger siblings are twins."
+      "exampleEn": "Even twins can have very different interests and personalities."
      },
      {
       "dir": "v",
@@ -3467,10 +3467,10 @@
       "col": 1,
       "answer": "모음",
       "german": "Vokal",
-      "exampleKo": "◯◯부터 배웠어요.",
-      "exampleDe": "Ich habe zuerst die Vokale gelernt.",
+      "exampleKo": "◯◯을 정확하게 발음하려면 혀와 입술의 위치를 함께 살펴봐야 해요.",
+      "exampleDe": "Wer Vokale richtig aussprechen will, muss auf die Stellung von Zunge und Lippen achten.",
       "english": "vowel",
-      "exampleEn": "I learned the vowels first."
+      "exampleEn": "To pronounce vowels accurately, pay attention to the position of your tongue and lips."
      },
      {
       "dir": "h",
@@ -3478,10 +3478,10 @@
       "col": 0,
       "answer": "자음",
       "german": "Konsonant",
-      "exampleKo": "한글에는 ◯◯이 열아홉 개 있어요.",
-      "exampleDe": "Hangul hat neunzehn Konsonanten.",
+      "exampleKo": "한글은 기본 ◯◯ 열네 개와 된소리 ◯◯ 다섯 개를 사용해요.",
+      "exampleDe": "Hangul verwendet vierzehn Grundkonsonantenzeichen und fünf Zeichen für gespannte Konsonanten.",
       "english": "consonant",
-      "exampleEn": "Hangul has nineteen consonants."
+      "exampleEn": "Hangul uses fourteen basic consonant letters and five letters for tense consonants."
      }
     ],
     "pool": [
@@ -3508,10 +3508,10 @@
       "col": 0,
       "answer": "말리다",
       "german": "trocknen",
-      "exampleKo": "머리를 말리고 나갈게요.",
-      "exampleDe": "Ich trockne mir die Haare und gehe dann los.",
+      "exampleKo": "곰팡이가 생기지 않도록 세탁물을 충분히 말리고 나서 정리해요.",
+      "exampleDe": "Damit sich kein Schimmel bildet, lasse ich die Wäsche ganz trocknen, bevor ich sie wegräume.",
       "english": "to dry",
-      "exampleEn": "I will dry my hair and then leave."
+      "exampleEn": "To prevent mold, I dry the laundry completely before putting it away."
      },
      {
       "dir": "v",
@@ -3519,10 +3519,10 @@
       "col": 2,
       "answer": "섞이다",
       "german": "sich vermischen",
-      "exampleKo": "물과 기름은 잘 안 섞여요.",
-      "exampleDe": "Wasser und Öl vermischen sich nicht gut.",
-      "english": "to be mixed",
-      "exampleEn": "Water and oil do not mix well."
+      "exampleKo": "빗물이 오수와 섞이면 하천으로 그대로 흘러가지 않도록 처리해야 해요.",
+      "exampleDe": "Vermischt sich Regenwasser mit Abwasser, muss es aufbereitet werden, damit es nicht ungeklärt in den Fluss gelangt.",
+      "english": "to mix / to get mixed",
+      "exampleEn": "If rainwater mixes with sewage, it must be treated so it doesn't flow untreated into the river."
      },
      {
       "dir": "v",
@@ -3531,9 +3531,9 @@
       "answer": "말씀",
       "german": "Worte (ehrerbietig)",
       "exampleKo": "선생님 ◯◯ 잘 들었어요.",
-      "exampleDe": "Ich habe Ihre Worte aufmerksam gehört.",
+      "exampleDe": "Ich habe dem Lehrer gut zugehört.",
       "english": "words (honorific)",
-      "exampleEn": "I listened carefully to your words."
+      "exampleEn": "I listened carefully to what you said."
      },
      {
       "dir": "h",
@@ -3541,10 +3541,10 @@
       "col": 2,
       "answer": "이론",
       "german": "Theorie",
-      "exampleKo": "◯◯과 실제는 좀 다르더라고요.",
-      "exampleDe": "Theorie und Praxis sind eben doch etwas verschieden.",
+      "exampleKo": "이 ◯◯은 개인의 선택뿐 아니라 제도가 행동에 미치는 영향도 설명한다.",
+      "exampleDe": "Diese Theorie erklärt neben individuellen Entscheidungen auch den Einfluss von Institutionen auf das Verhalten.",
       "english": "theory",
-      "exampleEn": "Theory and practice turned out to be a bit different."
+      "exampleEn": "The theory explains individual choices and also shows how institutions influence behavior."
      }
     ],
     "pool": [
@@ -3570,11 +3570,11 @@
       "row": 0,
       "col": 1,
       "answer": "동창",
-      "german": "Schulfreund",
-      "exampleKo": "어제 고등학교 ◯◯을 만났어요.",
-      "exampleDe": "Gestern habe ich einen alten Schulfreund getroffen.",
-      "english": "schoolmate",
-      "exampleEn": "I met a high school classmate yesterday."
+      "german": "ehemalige Mitschülerin / ehemaliger Mitschüler",
+      "exampleKo": "오랜만에 만난 고등학교 ◯◯과 각자 달라진 진로에 관해 이야기했어요.",
+      "exampleDe": "Gestern habe ich jemanden aus meiner früheren Schule getroffen.",
+      "english": "former schoolmate",
+      "exampleEn": "I caught up with a former high school classmate and we talked about how our career plans had changed."
      },
      {
       "dir": "v",
@@ -3582,10 +3582,10 @@
       "col": 1,
       "answer": "동사",
       "german": "Verb",
-      "exampleKo": "◯◯는 문장 끝에 와요.",
-      "exampleDe": "Das Verb steht am Satzende.",
+      "exampleKo": "한국어에서 ◯◯는 보통 절의 끝에 와요.",
+      "exampleDe": "Im Koreanischen steht das Verb meist am Ende des Teilsatzes.",
       "english": "verb",
-      "exampleEn": "The verb comes at the end of the sentence."
+      "exampleEn": "In Korean, the verb usually comes at the end of a clause."
      },
      {
       "dir": "h",
@@ -3593,10 +3593,10 @@
       "col": 0,
       "answer": "명사",
       "german": "Substantiv",
-      "exampleKo": "이 단어는 ◯◯예요.",
-      "exampleDe": "Dieses Wort ist ein Substantiv.",
+      "exampleKo": "같은 어근을 쓰더라도 ◯◯와 동사의 형태가 달라질 수 있어요.",
+      "exampleDe": "Auch wenn sie denselben Wortstamm haben, können Substantiv und Verb unterschiedliche Formen haben.",
       "english": "noun",
-      "exampleEn": "This word is a noun."
+      "exampleEn": "Nouns and verbs can have different forms even when they share the same root."
      }
     ],
     "pool": [
@@ -3620,21 +3620,21 @@
       "col": 0,
       "answer": "생산성",
       "german": "Produktivität",
-      "exampleKo": "재택근무 이후로 ◯◯◯이 오히려 올랐어요.",
-      "exampleDe": "Seit dem Homeoffice ist die Produktivität sogar gestiegen.",
+      "exampleKo": "재택근무가 ◯◯◯에 미친 영향은 직무와 평가 방식에 따라 달라질 수 있다.",
+      "exampleDe": "Die Auswirkungen von Homeoffice auf die Produktivität können je nach Tätigkeit und Bewertungsverfahren unterschiedlich ausfallen.",
       "english": "productivity",
-      "exampleEn": "Since working from home, productivity has actually gone up."
+      "exampleEn": "The effect of working from home on productivity may vary by job and assessment method."
      },
      {
       "dir": "v",
       "row": 0,
       "col": 2,
       "answer": "성함",
-      "german": "Name (ehrerbietig)",
-      "exampleKo": "◯◯이 어떻게 되세요?",
-      "exampleDe": "Wie heißen Sie?",
+      "german": "Name (höfliche Form)",
+      "exampleKo": "예약 내역을 확인해야 해서 ◯◯을 한 번만 더 말씀해 주시겠어요?",
+      "exampleDe": "Könnten Sie mir bitte noch einmal Ihren Namen nennen, damit ich Ihre Reservierung prüfen kann?",
       "english": "name (honorific)",
-      "exampleEn": "May I ask your name?"
+      "exampleEn": "Could you repeat your name so I can look up your reservation?"
      },
      {
       "dir": "v",
@@ -3670,10 +3670,10 @@
       "col": 2,
       "answer": "담다",
       "german": "hineintun",
-      "exampleKo": "과일을 바구니에 담았어요.",
-      "exampleDe": "Ich habe das Obst in den Korb getan.",
+      "exampleKo": "깨지기 쉬운 물건은 완충재로 감싼 뒤 상자에 담으세요.",
+      "exampleDe": "Wickeln Sie zerbrechliche Gegenstände in Polstermaterial ein, bevor Sie sie in den Karton legen.",
       "english": "to put in",
-      "exampleEn": "I put the fruit in the basket."
+      "exampleEn": "Wrap fragile items in protective material before putting them in the box."
      },
      {
       "dir": "v",
@@ -3681,21 +3681,21 @@
       "col": 3,
       "answer": "전하다",
       "german": "übermitteln",
-      "exampleKo": "가족에게 안부를 전해 주세요.",
-      "exampleDe": "Richten Sie Ihrer Familie Grüße aus.",
+      "exampleKo": "제가 직접 연락드리지 못해 죄송하다고 가족분들께 전해 주세요.",
+      "exampleDe": "Richten Sie Ihrer Familie bitte aus, dass es mir leid tut, dass ich mich nicht persönlich melden konnte.",
       "english": "to convey",
-      "exampleEn": "Please give my regards to your family."
+      "exampleEn": "Please tell your family I'm sorry I wasn't able to get in touch myself."
      },
      {
       "dir": "v",
       "row": 2,
       "col": 2,
       "answer": "담그다",
-      "german": "einlegen",
-      "exampleKo": "가을에 김치를 담가요.",
-      "exampleDe": "Im Herbst legen wir Kimchi ein.",
-      "english": "to pickle",
-      "exampleEn": "We make kimchi in autumn."
+      "german": "einlegen (z. B. Gemüse für Kimchi)",
+      "exampleKo": "김치를 담글 때는 배추의 크기에 따라 소금에 절이는 시간을 조절해요.",
+      "exampleDe": "Im Herbst machen wir Kimchi.",
+      "english": "to pickle (e.g. vegetables for kimchi)",
+      "exampleEn": "When making kimchi, adjust the salting time based on the size of the cabbages."
      },
      {
       "dir": "h",
@@ -3703,10 +3703,10 @@
       "col": 0,
       "answer": "말리다",
       "german": "trocknen",
-      "exampleKo": "머리를 말리고 나갈게요.",
-      "exampleDe": "Ich trockne mir die Haare und gehe dann los.",
+      "exampleKo": "곰팡이가 생기지 않도록 세탁물을 충분히 말리고 나서 정리해요.",
+      "exampleDe": "Damit sich kein Schimmel bildet, lasse ich die Wäsche ganz trocknen, bevor ich sie wegräume.",
       "english": "to dry",
-      "exampleEn": "I will dry my hair and then leave."
+      "exampleEn": "To prevent mold, I dry the laundry completely before putting it away."
      }
     ],
     "pool": [
@@ -3734,21 +3734,21 @@
       "col": 0,
       "answer": "인기",
       "german": "Beliebtheit",
-      "exampleKo": "이 가수는 ◯◯가 많아요.",
-      "exampleDe": "Dieser Sänger ist sehr beliebt.",
+      "exampleKo": "이 가수는 젊은 사람들에게 ◯◯가 많아요.",
+      "exampleDe": "Dieser Sänger ist bei jungen Leuten sehr beliebt.",
       "english": "popularity",
-      "exampleEn": "This singer is very popular."
+      "exampleEn": "This singer is very popular with young people."
      },
      {
       "dir": "v",
       "row": 0,
       "col": 0,
       "answer": "애인",
-      "german": "Partner",
-      "exampleKo": "◯◯과 영화를 봤어요.",
-      "exampleDe": "Ich habe mit meinem Partner einen Film gesehen.",
+      "german": "Partnerin / Partner (Liebesbeziehung)",
+      "exampleKo": "◯◯과 함께 살기로 했지만 생활비를 어떻게 나눌지는 정하지 않았어요.",
+      "exampleDe": "Wir haben beschlossen, zusammenzuziehen. Wie wir uns die Lebenshaltungskosten teilen, steht noch nicht fest.",
       "english": "romantic partner",
-      "exampleEn": "I watched a movie with my partner."
+      "exampleEn": "My partner and I have decided to move in together, but we haven't decided how to split our living expenses."
      },
      {
       "dir": "v",
@@ -3756,10 +3756,10 @@
       "col": 1,
       "answer": "기계",
       "german": "Maschine",
-      "exampleKo": "이 ◯◯는 사용법이 간단해요.",
-      "exampleDe": "Diese Maschine ist einfach zu bedienen.",
+      "exampleKo": "이 ◯◯는 조작이 간단하지만 고장이 나면 수리비가 많이 들어요.",
+      "exampleDe": "Die Maschine ist leicht zu bedienen, aber wenn sie kaputtgeht, wird die Reparatur teuer.",
       "english": "machine",
-      "exampleEn": "This machine is easy to use."
+      "exampleEn": "This machine is easy to operate but expensive to repair if it breaks down."
      },
      {
       "dir": "h",
@@ -3796,10 +3796,10 @@
       "col": 0,
       "answer": "음력",
       "german": "Mondkalender",
-      "exampleKo": "설날은 ◯◯ 1월 1일이에요.",
-      "exampleDe": "Seollal fällt auf den ersten Tag des ersten Monats im Mondkalender.",
+      "exampleKo": "설날 날짜는 ◯◯을 기준으로 해서 양력으로는 해마다 달라져요.",
+      "exampleDe": "Seollal richtet sich nach dem Mondkalender und fällt im gregorianischen Kalender jedes Jahr auf ein anderes Datum.",
       "english": "lunar calendar",
-      "exampleEn": "Seollal falls on the first day of the first lunar month."
+      "exampleEn": "Seollal follows the lunar calendar, so its date on the Gregorian calendar changes from year to year."
      },
      {
       "dir": "v",
@@ -3807,10 +3807,10 @@
       "col": 1,
       "answer": "경쟁력",
       "german": "Wettbewerbsfähigkeit",
-      "exampleKo": "우리 팀은 ◯◯◯이 확실해요.",
-      "exampleDe": "Unser Team ist eindeutig wettbewerbsfähig.",
+      "exampleKo": "보고서는 가격뿐 아니라 서비스 품질도 기업의 ◯◯◯에 영향을 준다고 설명한다.",
+      "exampleDe": "Der Bericht erläutert, dass neben dem Preis auch die Servicequalität die Wettbewerbsfähigkeit eines Unternehmens beeinflusst.",
       "english": "competitiveness",
-      "exampleEn": "Our team is definitely competitive."
+      "exampleEn": "The report explains that both price and service quality affect a company's competitiveness."
      },
      {
       "dir": "h",
@@ -3819,9 +3819,9 @@
       "answer": "경우",
       "german": "Fall",
       "exampleKo": "비가 올 ◯◯에는 취소돼요.",
-      "exampleDe": "Im Fall von Regen wird es abgesagt.",
+      "exampleDe": "Falls es regnet, wird es abgesagt.",
       "english": "case",
-      "exampleEn": "In case of rain it is canceled."
+      "exampleEn": "If it rains, it gets canceled."
      }
     ],
     "pool": [
@@ -3846,10 +3846,10 @@
       "col": 2,
       "answer": "인권",
       "german": "Menschenrechte",
-      "exampleKo": "◯◯은 절대 양보할 수 없는 가치예요.",
-      "exampleDe": "Menschenrechte sind ein Wert, bei dem es keine Kompromisse geben darf.",
+      "exampleKo": "보고서는 공공 안전을 위한 조치에서도 ◯◯에 미치는 영향을 검토해야 한다고 강조한다.",
+      "exampleDe": "Der Bericht betont, dass auch Maßnahmen für die öffentliche Sicherheit auf ihre Auswirkungen auf Menschenrechte geprüft werden sollten.",
       "english": "human rights",
-      "exampleEn": "Human rights are a value we can never compromise on."
+      "exampleEn": "The report emphasizes that measures for public safety should also be examined for their effects on human rights."
      },
      {
       "dir": "v",
@@ -3857,10 +3857,10 @@
       "col": 2,
       "answer": "인기",
       "german": "Beliebtheit",
-      "exampleKo": "이 가수는 ◯◯가 많아요.",
-      "exampleDe": "Dieser Sänger ist sehr beliebt.",
+      "exampleKo": "이 가수는 젊은 사람들에게 ◯◯가 많아요.",
+      "exampleDe": "Dieser Sänger ist bei jungen Leuten sehr beliebt.",
       "english": "popularity",
-      "exampleEn": "This singer is very popular."
+      "exampleEn": "This singer is very popular with young people."
      },
      {
       "dir": "h",
@@ -3868,10 +3868,10 @@
       "col": 0,
       "answer": "가습기",
       "german": "Luftbefeuchter",
-      "exampleKo": "방에 ◯◯◯를 켰어요.",
-      "exampleDe": "Ich habe den Luftbefeuchter im Zimmer angemacht.",
+      "exampleKo": "실내 공기가 건조해서 습도를 유지하려고 ◯◯◯를 켰어요.",
+      "exampleDe": "Die Raumluft war trocken, deshalb habe ich den Luftbefeuchter eingeschaltet, um die Feuchtigkeit zu halten.",
       "english": "humidifier",
-      "exampleEn": "I turned on the humidifier in the room."
+      "exampleEn": "The indoor air was dry, so I turned on the humidifier to keep the humidity up."
      },
      {
       "dir": "v",
@@ -3879,10 +3879,10 @@
       "col": 1,
       "answer": "습도",
       "german": "Luftfeuchtigkeit",
-      "exampleKo": "여름에는 ◯◯가 높아요.",
-      "exampleDe": "Im Sommer ist die Luftfeuchtigkeit hoch.",
+      "exampleKo": "장마철에는 실내 ◯◯가 높아져 벽에 곰팡이가 생기기 쉬워요.",
+      "exampleDe": "In der Regenzeit steigt die Luftfeuchtigkeit in Innenräumen, sodass sich leichter Schimmel an den Wänden bildet.",
       "english": "humidity",
-      "exampleEn": "Humidity is high in summer."
+      "exampleEn": "Indoor humidity rises during the rainy season, making it easier for mold to grow on the walls."
      }
     ],
     "pool": [
@@ -3908,10 +3908,10 @@
       "col": 1,
       "answer": "관객",
       "german": "Zuschauer",
-      "exampleKo": "공연장에 ◯◯이 가득해요.",
-      "exampleDe": "Die Halle ist voller Zuschauer.",
+      "exampleKo": "공연이 끝난 뒤에도 ◯◯은 자리에서 일어나 한참 동안 박수를 보냈어요.",
+      "exampleDe": "Auch nach dem Ende der Aufführung standen die Zuschauer noch eine ganze Weile und applaudierten.",
       "english": "audience",
-      "exampleEn": "The hall is full of spectators."
+      "exampleEn": "After the performance ended, the audience rose to their feet and kept applauding for quite a while."
      },
      {
       "dir": "v",
@@ -3919,10 +3919,10 @@
       "col": 1,
       "answer": "관점",
       "german": "Standpunkt / Perspektive",
-      "exampleKo": "이 문제는 다양한 ◯◯에서 봐야 해요.",
-      "exampleDe": "Man muss dieses Problem aus verschiedenen Perspektiven betrachten.",
+      "exampleKo": "이 보고서는 주거 문제를 세입자와 임대인의 ◯◯에서 각각 살펴본다.",
+      "exampleDe": "Der Bericht beleuchtet die Wohnungsprobleme aus Sicht von Mietern und Vermietern.",
       "english": "viewpoint / perspective",
-      "exampleEn": "You have to look at this issue from different perspectives."
+      "exampleEn": "The report examines housing issues from the perspectives of both tenants and landlords."
      },
      {
       "dir": "h",
@@ -3930,10 +3930,10 @@
       "col": 0,
       "answer": "약점",
       "german": "Schwäche",
-      "exampleKo": "◯◯은 오히려 인정하는 게 나아요.",
-      "exampleDe": "Seine Schwächen gibt man besser offen zu.",
+      "exampleKo": "면접에서는 ◯◯을 숨기기보다 어떻게 보완하고 있는지 설명하는 게 나아요.",
+      "exampleDe": "Im Bewerbungsgespräch erklärt man besser, wie man an seinen Schwächen arbeitet, statt sie zu verbergen.",
       "english": "weakness",
-      "exampleEn": "It's actually better to admit your weaknesses."
+      "exampleEn": "In an interview, it's better to explain how you're working on your weaknesses than to hide them."
      }
     ],
     "pool": [
@@ -3957,10 +3957,10 @@
       "col": 1,
       "answer": "주의",
       "german": "Vorsicht",
-      "exampleKo": "계단에서는 ◯◯가 필요해요.",
-      "exampleDe": "Auf der Treppe ist Vorsicht nötig.",
+      "exampleKo": "바닥이 젖어 미끄러우니 계단을 이용할 때는 각별히 ◯◯가 필요해요.",
+      "exampleDe": "Da der Boden nass und rutschig ist, ist auf der Treppe besondere Vorsicht geboten.",
       "english": "caution",
-      "exampleEn": "Caution is needed on the stairs."
+      "exampleEn": "The floor is wet and slippery, so take extra care when using the stairs."
      },
      {
       "dir": "v",
@@ -3979,10 +3979,10 @@
       "col": 0,
       "answer": "전제",
       "german": "Voraussetzung / Prämisse",
-      "exampleKo": "이 ◯◯ 자체가 잘못됐다고 생각해요.",
-      "exampleDe": "Ich denke, diese Voraussetzung ist an sich schon falsch.",
+      "exampleKo": "이 계산은 물가가 일정하게 유지된다는 ◯◯에 기반한다.",
+      "exampleDe": "Diese Berechnung beruht auf der Annahme, dass das Preisniveau konstant bleibt.",
       "english": "premise / precondition",
-      "exampleEn": "I think the premise itself is wrong."
+      "exampleEn": "This calculation is based on the premise that prices remain constant."
      },
      {
       "dir": "v",
@@ -4018,10 +4018,10 @@
       "col": 0,
       "answer": "현대",
       "german": "Gegenwart",
-      "exampleKo": "◯◯ 사회는 변화가 빨라요.",
-      "exampleDe": "Die moderne Gesellschaft verändert sich schnell.",
+      "exampleKo": "◯◯ 사회에서는 기술이 빠르게 바뀌면서 일하는 방식도 달라지고 있어요.",
+      "exampleDe": "In der modernen Gesellschaft verändern sich mit dem raschen technischen Fortschritt auch die Arbeitsweisen.",
       "english": "modern times",
-      "exampleEn": "Modern society changes fast."
+      "exampleEn": "In modern society, rapid technological change is also changing the way we work."
      },
      {
       "dir": "v",
@@ -4029,10 +4029,10 @@
       "col": 0,
       "answer": "현대인",
       "german": "moderner Mensch",
-      "exampleKo": "◯◯◯은 스트레스가 많아요.",
-      "exampleDe": "Moderne Menschen haben viel Stress.",
+      "exampleKo": "이 에세이는 ◯◯◯이 겪는 시간 부족을 노동과 이동의 관점에서 살펴본다.",
+      "exampleDe": "Der Essay betrachtet den Zeitmangel im heutigen Alltag aus der Perspektive von Arbeit und Mobilität.",
       "english": "modern person",
-      "exampleEn": "Modern people have a lot of stress."
+      "exampleEn": "The essay examines why people today are short on time, looking at work and the time they spend getting around."
      },
      {
       "dir": "h",
@@ -4040,10 +4040,10 @@
       "col": 0,
       "answer": "인기",
       "german": "Beliebtheit",
-      "exampleKo": "이 가수는 ◯◯가 많아요.",
-      "exampleDe": "Dieser Sänger ist sehr beliebt.",
+      "exampleKo": "이 가수는 젊은 사람들에게 ◯◯가 많아요.",
+      "exampleDe": "Dieser Sänger ist bei jungen Leuten sehr beliebt.",
       "english": "popularity",
-      "exampleEn": "This singer is very popular."
+      "exampleEn": "This singer is very popular with young people."
      },
      {
       "dir": "v",
@@ -4051,10 +4051,10 @@
       "col": 1,
       "answer": "기계",
       "german": "Maschine",
-      "exampleKo": "이 ◯◯는 사용법이 간단해요.",
-      "exampleDe": "Diese Maschine ist einfach zu bedienen.",
+      "exampleKo": "이 ◯◯는 조작이 간단하지만 고장이 나면 수리비가 많이 들어요.",
+      "exampleDe": "Die Maschine ist leicht zu bedienen, aber wenn sie kaputtgeht, wird die Reparatur teuer.",
       "english": "machine",
-      "exampleEn": "This machine is easy to use."
+      "exampleEn": "This machine is easy to operate but expensive to repair if it breaks down."
      }
     ],
     "pool": [
@@ -4079,11 +4079,11 @@
       "row": 2,
       "col": 0,
       "answer": "온난화",
-      "german": "Erwärmung",
-      "exampleKo": "지구 ◯◯◯가 생각보다 심각해요.",
-      "exampleDe": "Die globale Erwärmung ist schlimmer, als man denkt.",
-      "english": "global warming",
-      "exampleEn": "Global warming is more serious than you'd think."
+      "german": "Erwärmung (des Klimas)",
+      "exampleKo": "지구 ◯◯◯의 영향을 분석할 때는 기온뿐 아니라 강수량의 변화도 살펴야 한다.",
+      "exampleDe": "Bei der Analyse der Auswirkungen der globalen Erwärmung sollten neben der Temperatur auch Veränderungen der Niederschläge betrachtet werden.",
+      "english": "warming (of the climate)",
+      "exampleEn": "Analyzing the effects of global warming requires examining changes in precipitation as well as temperature."
      },
      {
       "dir": "v",
@@ -4091,10 +4091,10 @@
       "col": 2,
       "answer": "양극화",
       "german": "Polarisierung / Spaltung",
-      "exampleKo": "빈부 ◯◯◯가 점점 심해지고 있어요.",
-      "exampleDe": "Die Polarisierung zwischen Arm und Reich wird immer schlimmer.",
+      "exampleKo": "소득 ◯◯◯를 살펴볼 때는 평균 소득과 집단 간 격차를 구분해야 한다.",
+      "exampleDe": "Wer sich mit der Polarisierung der Einkommen befasst, muss zwischen dem Durchschnittseinkommen und den Einkommensunterschieden zwischen den Gruppen unterscheiden.",
       "english": "polarization",
-      "exampleEn": "The polarization between rich and poor keeps getting worse."
+      "exampleEn": "Examining income polarization requires distinguishing average income from gaps between groups."
      },
      {
       "dir": "v",
@@ -4102,21 +4102,21 @@
       "col": 0,
       "answer": "온도",
       "german": "Temperatur",
-      "exampleKo": "방 ◯◯가 너무 높아요.",
-      "exampleDe": "Die Zimmertemperatur ist zu hoch.",
+      "exampleKo": "실내 ◯◯가 너무 높으면 집중력이 떨어질 수 있어요.",
+      "exampleDe": "Eine zu hohe Raumtemperatur kann die Konzentration beeinträchtigen.",
       "english": "temperature",
-      "exampleEn": "The room temperature is too high."
+      "exampleEn": "A room that's too warm can make it harder to concentrate."
      },
      {
       "dir": "h",
       "row": 0,
       "col": 1,
       "answer": "태양광",
-      "german": "Solarenergie",
-      "exampleKo": "◯◯◯ 발전이 계속 늘고 있어요.",
-      "exampleDe": "Die Solarstromerzeugung nimmt weiter zu.",
-      "english": "solar power",
-      "exampleEn": "Solar power generation keeps increasing."
+      "german": "Sonnenlicht",
+      "exampleKo": "◯◯◯ 발전 시설의 설치를 검토하며 예상 발전량과 유지 비용을 비교했다.",
+      "exampleDe": "Bei der Prüfung einer Solaranlage wurden die erwartete Stromerzeugung und die Wartungskosten verglichen.",
+      "english": "sunlight",
+      "exampleEn": "Expected electricity generation and maintenance costs were compared when considering the installation of a solar power system."
      }
     ],
     "pool": [
@@ -4144,10 +4144,10 @@
       "col": 1,
       "answer": "자료",
       "german": "Material",
-      "exampleKo": "발표 ◯◯를 준비했어요.",
-      "exampleDe": "Ich habe die Präsentationsunterlagen vorbereitet.",
+      "exampleKo": "발표 ◯◯에는 조사 결과를 한눈에 볼 수 있도록 그래프를 넣었어요.",
+      "exampleDe": "Ich habe Diagramme in die Präsentationsunterlagen aufgenommen, damit die Ergebnisse auf einen Blick erkennbar sind.",
       "english": "material",
-      "exampleEn": "I prepared the presentation materials."
+      "exampleEn": "I added charts to the presentation materials so the results would be clear at a glance."
      },
      {
       "dir": "v",
@@ -4155,10 +4155,10 @@
       "col": 1,
       "answer": "투자",
       "german": "Investition",
-      "exampleKo": "이 분야는 ◯◯ 가치가 충분해요.",
-      "exampleDe": "Dieser Bereich ist eine Investition auf jeden Fall wert.",
+      "exampleKo": "장기 ◯◯를 결정하기 전에 예상 수익과 손실 가능성을 함께 검토했다.",
+      "exampleDe": "Vor einer langfristigen Investition wurden die erwartete Rendite und mögliche Verluste gemeinsam geprüft.",
       "english": "investment",
-      "exampleEn": "This field is definitely worth investing in."
+      "exampleEn": "Expected returns and potential losses were examined together before deciding on a long-term investment."
      },
      {
       "dir": "h",
@@ -4166,10 +4166,10 @@
       "col": 0,
       "answer": "봉투",
       "german": "Umschlag",
-      "exampleKo": "편지를 ◯◯에 넣었어요.",
-      "exampleDe": "Ich habe den Brief in den Umschlag gesteckt.",
+      "exampleKo": "서류가 구겨지지 않도록 두꺼운 ◯◯에 담아서 보내 주세요.",
+      "exampleDe": "Bitte schicken Sie die Unterlagen in einem festen Umschlag, damit sie nicht zerknittern.",
       "english": "envelope",
-      "exampleEn": "I put the letter in the envelope."
+      "exampleEn": "Please send the documents in a sturdy envelope so they don't get crumpled."
      }
     ],
     "pool": [
@@ -4193,21 +4193,21 @@
       "col": 0,
       "answer": "진정한",
       "german": "wahr / echt",
-      "exampleKo": "◯◯◯ 친구는 힘들 때 알아봐요.",
-      "exampleDe": "Wahre Freunde erkennt man in schweren Zeiten.",
+      "exampleKo": "힘들 때 누가 ◯◯◯ 친구인지 알 수 있어요.",
+      "exampleDe": "Wahre Freunde stehen zu einem, auch wenn man ihnen von seinen Schwierigkeiten erzählt.",
       "english": "true / genuine",
-      "exampleEn": "You know who your true friends are when times get tough."
+      "exampleEn": "A true friend stands by you even when you open up about your struggles."
      },
      {
       "dir": "v",
       "row": 0,
       "col": 1,
       "answer": "정하다",
-      "german": "festlegen",
-      "exampleKo": "약속 시간을 정합시다.",
-      "exampleDe": "Legen wir die Uhrzeit fest.",
-      "english": "to decide",
-      "exampleEn": "Let us set the meeting time."
+      "german": "festlegen; bestimmen",
+      "exampleKo": "참석자 일정을 모두 확인한 뒤에 회의 날짜를 정합시다.",
+      "exampleDe": "Legen wir den Sitzungstermin fest, sobald wir wissen, wann alle Zeit haben.",
+      "english": "to decide; to set",
+      "exampleEn": "Let's set the meeting date after checking everyone's availability."
      },
      {
       "dir": "h",
@@ -4215,10 +4215,10 @@
       "col": 0,
       "answer": "닮다",
       "german": "ähneln",
-      "exampleKo": "저는 아버지를 닮았어요.",
-      "exampleDe": "Ich ähnele meinem Vater.",
+      "exampleKo": "외모는 아버지를 닮았지만 성격은 어머니와 더 비슷해요.",
+      "exampleDe": "Äußerlich komme ich nach meinem Vater, vom Charakter her bin ich eher wie meine Mutter.",
       "english": "to resemble",
-      "exampleEn": "I resemble my father."
+      "exampleEn": "I look like my father, but my personality is more like my mother's."
      }
     ],
     "pool": [
@@ -4243,11 +4243,11 @@
       "row": 1,
       "col": 1,
       "answer": "고지서",
-      "german": "Gebührenbescheid",
-      "exampleKo": "전기 요금 ◯◯◯가 왔어요.",
-      "exampleDe": "Die Stromrechnung ist gekommen.",
-      "english": "bill notice",
-      "exampleEn": "The electricity bill has arrived."
+      "german": "Zahlungsaufforderung / Gebührenbescheid",
+      "exampleKo": "◯◯◯에 적힌 금액이 예상보다 커서 사용 내역을 확인했어요.",
+      "exampleDe": "Der Betrag auf der Rechnung war höher als erwartet, deshalb habe ich die Verbrauchsdaten überprüft.",
+      "english": "bill or payment notice",
+      "exampleEn": "The amount on the bill was higher than expected, so I checked my usage records."
      },
      {
       "dir": "v",
@@ -4255,10 +4255,10 @@
       "col": 3,
       "answer": "서랍",
       "german": "Schublade",
-      "exampleKo": "◯◯에 열쇠가 있어요.",
-      "exampleDe": "Der Schlüssel ist in der Schublade.",
+      "exampleKo": "공용 ◯◯에는 다른 사람이 써도 되는 물건만 넣어 주세요.",
+      "exampleDe": "Bitte legen Sie in die gemeinsame Schublade nur Dinge, die auch andere benutzen dürfen.",
       "english": "drawer",
-      "exampleEn": "The key is in the drawer."
+      "exampleEn": "Please put only items that others may use in the shared drawer."
      },
      {
       "dir": "v",
@@ -4266,10 +4266,10 @@
       "col": 1,
       "answer": "사고",
       "german": "Unfall",
-      "exampleKo": "어제 길에서 ◯◯가 났어요.",
-      "exampleDe": "Gestern gab es auf der Straße einen Unfall.",
+      "exampleKo": "교차로에서 ◯◯가 나서 차량 통행이 일시적으로 제한됐어요.",
+      "exampleDe": "Wegen eines Unfalls an der Kreuzung wurde der Verkehr vorübergehend eingeschränkt.",
       "english": "accident",
-      "exampleEn": "There was an accident on the road yesterday."
+      "exampleEn": "A crash at the intersection led to temporary traffic restrictions."
      },
      {
       "dir": "h",
@@ -4277,10 +4277,10 @@
       "col": 0,
       "answer": "부사",
       "german": "Adverb",
-      "exampleKo": "◯◯는 동사를 꾸며요.",
-      "exampleDe": "Adverbien beschreiben das Verb.",
+      "exampleKo": "◯◯는 동사나 형용사 등을 꾸며요.",
+      "exampleDe": "Adverbien können unter anderem Verben und Adjektive näher bestimmen.",
       "english": "adverb",
-      "exampleEn": "Adverbs modify the verb."
+      "exampleEn": "Adverbs can modify verbs and adjectives, among other things."
      }
     ],
     "pool": [
@@ -4306,10 +4306,10 @@
       "col": 0,
       "answer": "생태계",
       "german": "Ökosystem",
-      "exampleKo": "◯◯◯ 보호는 우리 모두의 몫이에요.",
-      "exampleDe": "Der Schutz des Ökosystems ist Aufgabe von uns allen.",
+      "exampleKo": "하천 개발 계획을 검토하면서 ◯◯◯에 미칠 영향을 함께 조사했다.",
+      "exampleDe": "Bei der Prüfung des Flussentwicklungsplans wurden auch die Auswirkungen auf das Ökosystem untersucht.",
       "english": "ecosystem",
-      "exampleEn": "Protecting the ecosystem is on all of us."
+      "exampleEn": "The potential impact on the ecosystem was also investigated during the review of the river development plan."
      },
      {
       "dir": "v",
@@ -4317,10 +4317,10 @@
       "col": 2,
       "answer": "계약",
       "german": "Vertrag",
-      "exampleKo": "◯◯서 다시 한번 확인해 주세요.",
-      "exampleDe": "Prüfen Sie den Vertrag bitte noch einmal.",
+      "exampleKo": "◯◯을 체결하기 전에 위약금 조항을 다시 한번 확인해 주세요.",
+      "exampleDe": "Bitte prüfen Sie vor Vertragsabschluss noch einmal die Klausel zur Vertragsstrafe.",
       "english": "contract",
-      "exampleEn": "Please check the contract one more time."
+      "exampleEn": "Please review the penalty clause again before entering into the contract."
      },
      {
       "dir": "h",
@@ -4328,10 +4328,10 @@
       "col": 2,
       "answer": "약점",
       "german": "Schwäche",
-      "exampleKo": "◯◯은 오히려 인정하는 게 나아요.",
-      "exampleDe": "Seine Schwächen gibt man besser offen zu.",
+      "exampleKo": "면접에서는 ◯◯을 숨기기보다 어떻게 보완하고 있는지 설명하는 게 나아요.",
+      "exampleDe": "Im Bewerbungsgespräch erklärt man besser, wie man an seinen Schwächen arbeitet, statt sie zu verbergen.",
       "english": "weakness",
-      "exampleEn": "It's actually better to admit your weaknesses."
+      "exampleEn": "In an interview, it's better to explain how you're working on your weaknesses than to hide them."
      },
      {
       "dir": "v",
@@ -4368,10 +4368,10 @@
       "col": 0,
       "answer": "자신감",
       "german": "Selbstvertrauen",
-      "exampleKo": "요즘 조금씩 ◯◯◯이 붙고 있어요.",
-      "exampleDe": "In letzter Zeit gewinne ich langsam an Selbstvertrauen.",
+      "exampleKo": "회의에서 의견을 설명할 기회가 늘면서 조금씩 ◯◯◯이 붙고 있어요.",
+      "exampleDe": "Seit ich in Sitzungen öfter meine Sicht erläutern kann, gewinne ich nach und nach an Selbstvertrauen.",
       "english": "self-confidence",
-      "exampleEn": "I'm slowly building confidence these days."
+      "exampleEn": "I'm gradually gaining confidence as I get more chances to explain my views in meetings."
      },
      {
       "dir": "v",
@@ -4389,11 +4389,11 @@
       "row": 1,
       "col": 0,
       "answer": "자격증",
-      "german": "Zertifikat / Qualifikation",
-      "exampleKo": "이 분야는 ◯◯◯이 꼭 필요해요.",
-      "exampleDe": "In diesem Bereich braucht man unbedingt ein Zertifikat.",
-      "english": "certificate / qualification",
-      "exampleEn": "You definitely need a certification in this field."
+      "german": "Zertifikat / Qualifikationsnachweis",
+      "exampleKo": "실무 경험이 있어도 이 분야에서 일하려면 ◯◯◯을 따야 해요.",
+      "exampleDe": "Auch mit Berufserfahrung muss man für die Arbeit in diesem Bereich ein entsprechendes Zertifikat erwerben.",
+      "english": "certificate / credential",
+      "exampleEn": "Even with practical experience, you need to get certified to work in this field."
      }
     ],
     "pool": [
@@ -4419,10 +4419,10 @@
       "col": 0,
       "answer": "친환경",
       "german": "umweltfreundlich",
-      "exampleKo": "요즘은 ◯◯◯ 제품이 많이 나와요.",
-      "exampleDe": "Heutzutage kommen viele umweltfreundliche Produkte auf den Markt.",
+      "exampleKo": "◯◯◯ 제품을 고를 때는 포장재의 재활용 가능성도 살펴봐야 해요.",
+      "exampleDe": "Bei der Wahl umweltfreundlicher Produkte sollte man auch darauf achten, ob die Verpackung recycelbar ist.",
       "english": "eco-friendly",
-      "exampleEn": "There are a lot of eco-friendly products coming out these days."
+      "exampleEn": "When choosing eco-friendly products, you should also check whether the packaging is recyclable."
      },
      {
       "dir": "v",
@@ -4430,21 +4430,21 @@
       "col": 0,
       "answer": "친척",
       "german": "Verwandte",
-      "exampleKo": "명절에 ◯◯들이 모여요.",
-      "exampleDe": "An Feiertagen kommen die Verwandten zusammen.",
+      "exampleKo": "명절이 되면 멀리 사는 ◯◯들도 다 모여요.",
+      "exampleDe": "Zu den Feiertagen kommen auch die Verwandten, die weit weg wohnen, alle zusammen.",
       "english": "relatives",
-      "exampleEn": "Relatives gather on holidays."
+      "exampleEn": "On holidays, even relatives who live far away all get together."
      },
      {
       "dir": "v",
       "row": 0,
       "col": 2,
       "answer": "야경",
-      "german": "Nachtansicht",
-      "exampleKo": "서울의 ◯◯이 아름다워요.",
-      "exampleDe": "Die nächtliche Skyline von Seoul ist wunderschön.",
-      "english": "night view",
-      "exampleEn": "Seoul's night view is beautiful."
+      "german": "nächtlicher Anblick / Lichterpanorama bei Nacht",
+      "exampleKo": "날씨가 맑으면 전망대에서 강 건너편의 ◯◯까지 볼 수 있어요.",
+      "exampleDe": "Bei klarem Wetter sieht man von der Aussichtsplattform sogar die nächtliche Landschaft auf der anderen Flussseite.",
+      "english": "nighttime scenery / view at night",
+      "exampleEn": "In clear weather you can even see the night view across the river from the observation deck."
      }
     ],
     "pool": [
@@ -4469,10 +4469,10 @@
       "col": 1,
       "answer": "협업",
       "german": "Zusammenarbeit",
-      "exampleKo": "다른 회사와의 ◯◯도 검토 중이에요.",
-      "exampleDe": "Wir prüfen auch eine Zusammenarbeit mit anderen Firmen.",
+      "exampleKo": "공동 개발에 필요한 비용을 따져 보고 외부 업체와의 ◯◯도 검토 중이에요.",
+      "exampleDe": "Wir prüfen die Kosten einer gemeinsamen Entwicklung und erwägen auch eine Zusammenarbeit mit externen Firmen.",
       "english": "collaboration",
-      "exampleEn": "We're also looking into collaborating with other companies."
+      "exampleEn": "We're assessing the cost of joint development and also considering working with outside firms."
      },
      {
       "dir": "v",
@@ -4480,10 +4480,10 @@
       "col": 1,
       "answer": "협상",
       "german": "Verhandlung",
-      "exampleKo": "이번 ◯◯이 생각보다 잘 풀렸어요.",
-      "exampleDe": "Die Verhandlung ist besser gelaufen als gedacht.",
+      "exampleKo": "양측이 핵심 조건을 먼저 조율해서 이번 ◯◯이 예상보다 순조로웠어요.",
+      "exampleDe": "Weil beide Seiten zuerst die wichtigsten Bedingungen abgestimmt haben, liefen die Verhandlungen besser als erwartet.",
       "english": "negotiation",
-      "exampleEn": "The negotiation went better than expected."
+      "exampleEn": "The negotiations went more smoothly than expected because both sides talked through the key terms first."
      },
      {
       "dir": "h",
@@ -4491,10 +4491,10 @@
       "col": 0,
       "answer": "현상",
       "german": "Phänomen / Erscheinung",
-      "exampleKo": "이건 요즘 사회에서 흔한 ◯◯이에요.",
-      "exampleDe": "Das ist heutzutage ein häufiges Phänomen in unserer Gesellschaft.",
+      "exampleKo": "온라인에서 같은 의견이 반복되는 ◯◯을 플랫폼의 추천 방식과 연결해 분석했다.",
+      "exampleDe": "Die wiederholte Verbreitung gleicher Meinungen im Netz wurde im Zusammenhang mit dem Empfehlungssystem der Plattform analysiert.",
       "english": "phenomenon",
-      "exampleEn": "That's a common phenomenon in society these days."
+      "exampleEn": "The repeated appearance of the same opinions online was analyzed in relation to the platform's recommendation system."
      },
      {
       "dir": "v",
@@ -4502,10 +4502,10 @@
       "col": 0,
       "answer": "현대인",
       "german": "moderner Mensch",
-      "exampleKo": "◯◯◯은 스트레스가 많아요.",
-      "exampleDe": "Moderne Menschen haben viel Stress.",
+      "exampleKo": "이 에세이는 ◯◯◯이 겪는 시간 부족을 노동과 이동의 관점에서 살펴본다.",
+      "exampleDe": "Der Essay betrachtet den Zeitmangel im heutigen Alltag aus der Perspektive von Arbeit und Mobilität.",
       "english": "modern person",
-      "exampleEn": "Modern people have a lot of stress."
+      "exampleEn": "The essay examines why people today are short on time, looking at work and the time they spend getting around."
      }
     ],
     "pool": [
@@ -4531,10 +4531,10 @@
       "col": 0,
       "answer": "내용",
       "german": "Inhalt",
-      "exampleKo": "책 ◯◯이 어려워요.",
-      "exampleDe": "Der Inhalt des Buches ist schwierig.",
+      "exampleKo": "책 ◯◯이 어려워서 모르는 단어를 사전에서 찾아 가며 읽어요.",
+      "exampleDe": "Der Inhalt des Buches ist schwer, deshalb schlage ich beim Lesen im Wörterbuch nach.",
       "english": "content",
-      "exampleEn": "The content of the book is difficult."
+      "exampleEn": "The book's content is hard, so I use a dictionary while reading."
      },
      {
       "dir": "v",
@@ -4542,10 +4542,10 @@
       "col": 1,
       "answer": "재활용",
       "german": "Recycling",
-      "exampleKo": "저희 집에서는 ◯◯◯ 철저히 해요.",
-      "exampleDe": "Bei uns zu Hause recyceln wir ganz konsequent.",
+      "exampleKo": "◯◯◯ 품목은 버리기 전에 음식물이 묻어 있지 않은지 확인해요.",
+      "exampleDe": "Bevor wir etwas zum Recycling geben, schauen wir nach, ob Essensreste daran haften.",
       "english": "recycling",
-      "exampleEn": "We're really strict about recycling at home."
+      "exampleEn": "Before we put something in the recycling, we check it for food residue."
      },
      {
       "dir": "h",
@@ -4553,10 +4553,10 @@
       "col": 0,
       "answer": "잠재력",
       "german": "Potenzial",
-      "exampleKo": "이 팀의 ◯◯◯이 무궁무진해요.",
-      "exampleDe": "Das Potenzial dieses Teams ist grenzenlos.",
+      "exampleKo": "이 팀은 경험이 부족하지만 서로 다른 역량을 갖춰 ◯◯◯이 커요.",
+      "exampleDe": "Das Team hat noch wenig Erfahrung, aber aufgrund seiner unterschiedlichen Stärken hat es viel Potenzial.",
       "english": "potential",
-      "exampleEn": "This team's potential is limitless."
+      "exampleEn": "The team lacks experience, but its range of skills gives it a lot of potential."
      }
     ],
     "pool": [
@@ -4595,21 +4595,21 @@
       "col": 2,
       "answer": "과부하",
       "german": "Überlastung",
-      "exampleKo": "행사 직전에 ◯◯◯가 한쪽으로 몰립니다.",
-      "exampleDe": "Kurz vor dem Event ballt sich die Überlastung auf einer Seite.",
+      "exampleKo": "행사 직전에 일이 한 팀에 몰리면서 ◯◯◯가 생겼습니다.",
+      "exampleDe": "Kurz vor der Veranstaltung landete zu viel Arbeit bei einem Team, das dadurch überlastet war.",
       "english": "overload",
-      "exampleEn": "Just before an event the overload piles onto one side."
+      "exampleEn": "Just before the event, too much work fell to one team, leaving it overloaded."
      },
      {
       "dir": "h",
       "row": 0,
       "col": 0,
       "answer": "역효과",
-      "german": "unerwünschter Effekt",
-      "exampleKo": "게임 이용이 밤에 몰리는 ◯◯◯가 나타났는지 확인해야 합니다.",
-      "exampleDe": "Wir müssen prüfen, ob sich das Spielen als unerwünschter Effekt in die Nacht verlagert hat.",
-      "english": "unintended effect",
-      "exampleEn": "We need to check whether gaming shifted into the night as an unintended effect."
+      "german": "kontraproduktive Wirkung",
+      "exampleKo": "야간 게임을 줄이려던 조치가 오히려 밤에 게임을 더 하게 만드는 ◯◯◯를 냈습니다.",
+      "exampleDe": "Die Maßnahme sollte das Spielen in der Nacht einschränken, bewirkte aber das Gegenteil.",
+      "english": "counterproductive effect",
+      "exampleEn": "The measure was meant to reduce nighttime gaming, but it backfired and people played more at night."
      },
      {
       "dir": "v",
@@ -4617,10 +4617,10 @@
       "col": 4,
       "answer": "인용",
       "german": "Zitat",
-      "exampleKo": "◯◯할 때는 출처를 함께 밝힙니다.",
-      "exampleDe": "Beim Zitieren geben wir die Quelle an.",
+      "exampleKo": "보고서에서 전문가의 발언을 ◯◯할 때는 출처와 발언 당시의 맥락을 함께 밝혀야 합니다.",
+      "exampleDe": "Wer in einem Bericht eine Fachperson zitiert, muss die Quelle und den Kontext der Äußerung angeben.",
       "english": "citation",
-      "exampleEn": "When we cite, we name the source."
+      "exampleEn": "When quoting an expert in a report, we need to give both the source and the context of the remark."
      }
     ],
     "pool": [
@@ -4648,10 +4648,10 @@
       "col": 0,
       "answer": "완화",
       "german": "Lockerung",
-      "exampleKo": "◯◯ 이후 이용시간이 어떻게 달라졌는지 봅니다.",
-      "exampleDe": "Wir sehen uns an, wie sich die Spielzeit nach der Lockerung verändert hat.",
+      "exampleKo": "이용 제한 ◯◯ 이후 게임 이용 시간이 어떻게 달라졌는지 평일과 주말을 나눠 살펴봅니다.",
+      "exampleDe": "Wir untersuchen getrennt nach Werktagen und Wochenenden, wie sich die Spielzeit nach der Lockerung der Beschränkungen verändert hat.",
       "english": "easing",
-      "exampleEn": "We look at how play time changed after the easing."
+      "exampleEn": "We look at weekdays and weekends separately to see how gaming time changed after the restrictions were eased."
      },
      {
       "dir": "v",
@@ -4659,10 +4659,10 @@
       "col": 1,
       "answer": "일반화",
       "german": "Verallgemeinerung",
-      "exampleKo": "성급한 ◯◯◯는 오해를 만듭니다.",
-      "exampleDe": "Eine vorschnelle Verallgemeinerung erzeugt Missverständnisse.",
-      "english": "generalisation",
-      "exampleEn": "A hasty generalisation creates misunderstandings."
+      "exampleKo": "일부 지역의 사례만 전체 집단에 적용하는 성급한 ◯◯◯는 조사 결과의 신뢰도를 떨어뜨립니다.",
+      "exampleDe": "Eine vorschnelle Verallgemeinerung von Fällen aus wenigen Regionen auf die gesamte Gruppe mindert die Glaubwürdigkeit der Untersuchungsergebnisse.",
+      "english": "generalization",
+      "exampleEn": "A hasty generalization from cases in a few regions to the entire group undermines the credibility of the findings."
      },
      {
       "dir": "v",
@@ -4670,10 +4670,10 @@
       "col": 0,
       "answer": "완충",
       "german": "Puffer",
-      "exampleKo": "차단 전에 ◯◯ 단계를 하나 두면 오해가 줄어듭니다.",
-      "exampleDe": "Eine Pufferstufe vor der Sperrung verringert Missverständnisse.",
+      "exampleKo": "즉시 차단 대신 경고라는 ◯◯ 단계를 두는 방안의 효과를 검토했다.",
+      "exampleDe": "Es wurde geprüft, wie wirksam es wäre, zunächst eine Warnung als Zwischenstufe vorzusehen, statt sofort zu sperren.",
       "english": "buffer",
-      "exampleEn": "One buffer step before blocking cuts down misunderstandings."
+      "exampleEn": "The review examined how effective a warning would be as an intermediate step in place of an immediate block."
      }
     ],
     "pool": [
@@ -4698,10 +4698,10 @@
       "col": 1,
       "answer": "자발성",
       "german": "Freiwilligkeit",
-      "exampleKo": "◯◯◯을 이유로 부담을 늘리면 안 됩니다.",
-      "exampleDe": "Mit Freiwilligkeit zu begründen, dass die Last steigt, geht nicht.",
+      "exampleKo": "참여의 ◯◯◯을 이유로 작업량 증가를 당연하게 여겨서는 안 된다.",
+      "exampleDe": "Die Freiwilligkeit der Teilnahme darf nicht dazu dienen, einen steigenden Arbeitsumfang als selbstverständlich hinzunehmen.",
       "english": "voluntariness",
-      "exampleEn": "Voluntariness is no reason to raise the load."
+      "exampleEn": "The voluntary nature of participation should not be used to take an increasing workload for granted."
      },
      {
       "dir": "v",
@@ -4709,10 +4709,10 @@
       "col": 3,
       "answer": "성과물",
       "german": "Arbeitsergebnis",
-      "exampleKo": "◯◯◯의 권리를 누가 갖는지 정해 두지 않았습니다.",
-      "exampleDe": "Wem die Rechte am Arbeitsergebnis gehören, wurde nie festgelegt.",
+      "exampleKo": "공동으로 만든 ◯◯◯의 권리를 누가 갖는지 정해 두지 않아 배포 일정이 늦어졌습니다.",
+      "exampleDe": "Die Veröffentlichung verzögerte sich, weil nicht geklärt war, wem die Rechte an der gemeinsam erstellten Arbeit zustehen.",
       "english": "output",
-      "exampleEn": "Who owns the rights to the output was never settled."
+      "exampleEn": "The release was delayed because ownership of the rights to the work created together had not been settled."
      },
      {
       "dir": "v",
@@ -4720,10 +4720,10 @@
       "col": 1,
       "answer": "타자화",
       "german": "Othering",
-      "exampleKo": "◯◯◯가 농담 속에 섞여 있어서 바로 지적하기 어려웠어요.",
-      "exampleDe": "Das Othering steckte in einem Witz, deshalb war es schwer, es sofort anzusprechen.",
+      "exampleKo": "이 에세이는 이주민을 늘 '외부인'으로 부르는 표현에서 ◯◯◯의 문제를 찾는다.",
+      "exampleDe": "Der Essay sieht ein Problem des Othering darin, Zugewanderte stets als „Außenstehende“ zu bezeichnen.",
       "english": "othering",
-      "exampleEn": "The othering was woven into a joke, so it was hard to call it out right away."
+      "exampleEn": "The essay identifies othering in language that consistently labels migrants as “outsiders.”"
      },
      {
       "dir": "h",
@@ -4731,10 +4731,10 @@
       "col": 0,
       "answer": "완화",
       "german": "Lockerung",
-      "exampleKo": "◯◯ 이후 이용시간이 어떻게 달라졌는지 봅니다.",
-      "exampleDe": "Wir sehen uns an, wie sich die Spielzeit nach der Lockerung verändert hat.",
+      "exampleKo": "이용 제한 ◯◯ 이후 게임 이용 시간이 어떻게 달라졌는지 평일과 주말을 나눠 살펴봅니다.",
+      "exampleDe": "Wir untersuchen getrennt nach Werktagen und Wochenenden, wie sich die Spielzeit nach der Lockerung der Beschränkungen verändert hat.",
       "english": "easing",
-      "exampleEn": "We look at how play time changed after the easing."
+      "exampleEn": "We look at weekdays and weekends separately to see how gaming time changed after the restrictions were eased."
      }
     ],
     "pool": [
@@ -4761,11 +4761,11 @@
       "row": 2,
       "col": 0,
       "answer": "지속성",
-      "german": "Nachhaltigkeit",
-      "exampleKo": "◯◯◯을 기준으로 삼으면 일의 양부터 줄여야 합니다.",
-      "exampleDe": "Nimmt man Nachhaltigkeit als Maßstab, muss zuerst die Menge sinken.",
-      "english": "sustainability",
-      "exampleEn": "With sustainability as the standard, the amount of work has to fall first."
+      "german": "Beständigkeit / Kontinuität",
+      "exampleKo": "활동의 ◯◯◯을 확보하려면 참여자의 여력에 맞춰 작업량을 조정해야 한다.",
+      "exampleDe": "Damit die Aktivität langfristig fortgeführt werden kann, muss der Arbeitsumfang an die Kapazitäten der Beteiligten angepasst werden.",
+      "english": "continuity / persistence",
+      "exampleEn": "Sustaining the activity requires adjusting the workload to participants' available capacity."
      },
      {
       "dir": "v",
@@ -4773,10 +4773,10 @@
       "col": 0,
       "answer": "지표",
       "german": "Kennzahl",
-      "exampleKo": "◯◯를 하나만 쓰면 그림이 좁아집니다.",
-      "exampleDe": "Wird nur eine Kennzahl verwendet, wird das Bild eng.",
+      "exampleKo": "수면 시간이라는 ◯◯ 하나만으로 정책의 전체 효과를 평가하기는 어렵다.",
+      "exampleDe": "Die Gesamtwirkung einer Maßnahme lässt sich kaum anhand eines einzigen Indikators wie der Schlafdauer beurteilen.",
       "english": "indicator",
-      "exampleEn": "Using a single indicator narrows the picture."
+      "exampleEn": "It is difficult to assess a policy's overall effects using a single indicator such as sleep duration."
      },
      {
       "dir": "v",
@@ -4784,10 +4784,10 @@
       "col": 2,
       "answer": "재현성",
       "german": "Reproduzierbarkeit",
-      "exampleKo": "◯◯◯이 확인되기 전에는 결과가 잠정적입니다.",
-      "exampleDe": "Vor bestätigter Reproduzierbarkeit bleibt das Ergebnis vorläufig.",
+      "exampleKo": "연구팀은 같은 자료와 절차로 결과가 다시 나오는지 확인해 분석의 ◯◯◯을 평가했다.",
+      "exampleDe": "Das Forschungsteam prüfte die Reproduzierbarkeit der Analyse, indem es mit denselben Daten und demselben Verfahren versuchte, zum gleichen Ergebnis zu gelangen.",
       "english": "reproducibility",
-      "exampleEn": "Until reproducibility is confirmed the result stays provisional."
+      "exampleEn": "The team assessed the reproducibility of the analysis by checking whether the same data and procedure yielded the same results."
      }
     ],
     "pool": [
@@ -4813,21 +4813,21 @@
       "col": 2,
       "answer": "인과",
       "german": "Kausalität",
-      "exampleKo": "◯◯를 말하려면 시간 순서가 분명해야 합니다.",
-      "exampleDe": "Für Kausalität muss die zeitliche Reihenfolge klar sein.",
+      "exampleKo": "◯◯를 주장하려면 원인으로 지목한 사건이 결과보다 먼저 일어났는지 확인해야 한다.",
+      "exampleDe": "Wer einen Kausalzusammenhang behauptet, muss prüfen, ob das als Ursache angeführte Ereignis vor dem beobachteten Ergebnis eingetreten ist.",
       "english": "causation",
-      "exampleEn": "Claiming causation needs a clear order in time."
+      "exampleEn": "A claim of causation requires checking that the event identified as the cause occurred before the outcome."
      },
      {
       "dir": "v",
       "row": 0,
       "col": 3,
       "answer": "역효과",
-      "german": "unerwünschter Effekt",
-      "exampleKo": "게임 이용이 밤에 몰리는 ◯◯◯가 나타났는지 확인해야 합니다.",
-      "exampleDe": "Wir müssen prüfen, ob sich das Spielen als unerwünschter Effekt in die Nacht verlagert hat.",
-      "english": "unintended effect",
-      "exampleEn": "We need to check whether gaming shifted into the night as an unintended effect."
+      "german": "kontraproduktive Wirkung",
+      "exampleKo": "야간 게임을 줄이려던 조치가 오히려 밤에 게임을 더 하게 만드는 ◯◯◯를 냈습니다.",
+      "exampleDe": "Die Maßnahme sollte das Spielen in der Nacht einschränken, bewirkte aber das Gegenteil.",
+      "english": "counterproductive effect",
+      "exampleEn": "The measure was meant to reduce nighttime gaming, but it backfired and people played more at night."
      },
      {
       "dir": "v",
@@ -4835,10 +4835,10 @@
       "col": 2,
       "answer": "인용",
       "german": "Zitat",
-      "exampleKo": "◯◯할 때는 출처를 함께 밝힙니다.",
-      "exampleDe": "Beim Zitieren geben wir die Quelle an.",
+      "exampleKo": "보고서에서 전문가의 발언을 ◯◯할 때는 출처와 발언 당시의 맥락을 함께 밝혀야 합니다.",
+      "exampleDe": "Wer in einem Bericht eine Fachperson zitiert, muss die Quelle und den Kontext der Äußerung angeben.",
       "english": "citation",
-      "exampleEn": "When we cite, we name the source."
+      "exampleEn": "When quoting an expert in a report, we need to give both the source and the context of the remark."
      },
      {
       "dir": "h",
@@ -4876,10 +4876,10 @@
       "col": 0,
       "answer": "동원",
       "german": "Mobilisierung",
-      "exampleKo": "투표 기간의 ◯◯이 끝나면 사람들이 사라집니다.",
-      "exampleDe": "Endet die Mobilisierung der Abstimmungsphase, verschwinden die Leute.",
-      "english": "mobilisation",
-      "exampleEn": "When the voting-period mobilisation ends, people disappear."
+      "exampleKo": "투표 기간의 ◯◯에만 의존하면 이후에도 참여가 이어질지는 알기 어렵다.",
+      "exampleDe": "Wer sich allein auf die Mobilisierung während der Abstimmungsphase verlässt, kann schwer einschätzen, ob die Beteiligung danach anhält.",
+      "english": "mobilization",
+      "exampleEn": "Relying only on mobilization during the voting period makes it difficult to tell whether participation will continue afterward."
      },
      {
       "dir": "v",
@@ -4887,10 +4887,10 @@
       "col": 1,
       "answer": "신원",
       "german": "Identität",
-      "exampleKo": "◯◯ 확인을 강제하면 쓰기 어려워하는 사람이 생깁니다.",
-      "exampleDe": "Erzwungene Identitätsprüfung schreckt manche von der Nutzung ab.",
+      "exampleKo": "◯◯ 확인을 의무화하면 이용을 포기하는 사람이 생길 수 있다.",
+      "exampleDe": "Eine verpflichtende Identitätsprüfung kann dazu führen, dass manche Menschen auf die Nutzung verzichten.",
       "english": "identity",
-      "exampleEn": "Forcing identity checks makes the app hard to use for some people."
+      "exampleEn": "Making identity verification mandatory may cause some people to stop using the service."
      },
      {
       "dir": "h",
@@ -4925,10 +4925,10 @@
       "col": 0,
       "answer": "경위",
       "german": "Hergang",
-      "exampleKo": "신고서에 ◯◯를 시간 순서로 적게 합니다.",
-      "exampleDe": "Im Meldeformular soll der Hergang in zeitlicher Reihenfolge stehen.",
+      "exampleKo": "신고서에는 사건의 ◯◯를 시간 순서대로 적고 직접 본 사실과 전해 들은 내용을 구분하도록 합니다.",
+      "exampleDe": "Im Meldeformular soll der Hergang chronologisch geschildert werden. Eigene Beobachtungen sind dabei von Angaben aus zweiter Hand zu trennen.",
       "english": "sequence of events",
-      "exampleEn": "The report form asks for the sequence of events in time order."
+      "exampleEn": "The report form asks for a chronological account that distinguishes what the person saw firsthand from what they heard from others."
      },
      {
       "dir": "v",
@@ -4936,21 +4936,21 @@
       "col": 0,
       "answer": "경계",
       "german": "Grenze",
-      "exampleKo": "서로의 ◯◯를 먼저 말해 두면 갈등이 줄어듭니다.",
-      "exampleDe": "Werden die eigenen Grenzen vorab benannt, sinkt das Konfliktrisiko.",
+      "exampleKo": "공동 작업 전에 연락 가능 시간 등 서로의 ◯◯를 확인하면 갈등을 줄일 수 있다.",
+      "exampleDe": "Konflikte lassen sich eher vermeiden, wenn vor der Zusammenarbeit persönliche Grenzen besprochen werden, etwa wann man erreichbar ist.",
       "english": "boundary",
-      "exampleEn": "Naming each other's boundaries early lowers conflict."
+      "exampleEn": "Discussing personal boundaries before working together, including when people are available, can help prevent conflict."
      },
      {
       "dir": "v",
       "row": 0,
       "col": 1,
       "answer": "수위",
-      "german": "Grad",
-      "exampleKo": "표현의 ◯◯를 단계로 나눠 두면 판단이 빨라집니다.",
-      "exampleDe": "Wird der Grad einer Äußerung in Stufen geteilt, geht die Entscheidung schneller.",
-      "english": "severity level",
-      "exampleEn": "Splitting the severity level of a message into tiers speeds up the call."
+      "german": "Intensität (einer Äußerung)",
+      "exampleKo": "표현의 ◯◯를 판단할 때는 단어 자체뿐 아니라 발화의 맥락도 고려해야 한다.",
+      "exampleDe": "Wenn wir Äußerungen nach ihrer Schärfe einstufen, können wir schneller entscheiden.",
+      "english": "level of intensity (of an expression)",
+      "exampleEn": "Classifying expressions by their intensity helps us make decisions faster."
      }
     ],
     "pool": [
@@ -4974,10 +4974,10 @@
       "col": 0,
       "answer": "실효성",
       "german": "Wirksamkeit",
-      "exampleKo": "◯◯◯을 따지려면 비교 집단이 필요합니다.",
-      "exampleDe": "Um die Wirksamkeit zu beurteilen, braucht es eine Vergleichsgruppe.",
+      "exampleKo": "새 규제의 ◯◯◯을 평가하려면 시행 후의 변화가 비교 집단에서도 나타났는지 확인해야 합니다.",
+      "exampleDe": "Um die Wirksamkeit der neuen Regelung zu beurteilen, müssen wir prüfen, ob die Veränderungen nach ihrer Einführung auch in der Vergleichsgruppe auftraten.",
       "english": "effectiveness",
-      "exampleEn": "Judging effectiveness requires a comparison group."
+      "exampleEn": "To evaluate the new regulation's effectiveness, we need to check whether the same changes occurred in the comparison group after it took effect."
      },
      {
       "dir": "v",
@@ -4985,10 +4985,10 @@
       "col": 2,
       "answer": "성과물",
       "german": "Arbeitsergebnis",
-      "exampleKo": "◯◯◯의 권리를 누가 갖는지 정해 두지 않았습니다.",
-      "exampleDe": "Wem die Rechte am Arbeitsergebnis gehören, wurde nie festgelegt.",
+      "exampleKo": "공동으로 만든 ◯◯◯의 권리를 누가 갖는지 정해 두지 않아 배포 일정이 늦어졌습니다.",
+      "exampleDe": "Die Veröffentlichung verzögerte sich, weil nicht geklärt war, wem die Rechte an der gemeinsam erstellten Arbeit zustehen.",
       "english": "output",
-      "exampleEn": "Who owns the rights to the output was never settled."
+      "exampleEn": "The release was delayed because ownership of the rights to the work created together had not been settled."
      },
      {
       "dir": "h",
@@ -4996,10 +4996,10 @@
       "col": 2,
       "answer": "과장",
       "german": "Übertreibung",
-      "exampleKo": "제목의 ◯◯이 본문 내용과 어긋납니다.",
-      "exampleDe": "Die Übertreibung im Titel passt nicht zum Text.",
+      "exampleKo": "편집진은 연구가 보여 준 상관관계를 인과관계로 단정한 제목의 ◯◯을 지적했다.",
+      "exampleDe": "Die Redaktion kritisierte die Übertreibung in der Überschrift, die aus dem in der Studie beobachteten Zusammenhang vorschnell eine Ursache ableitete.",
       "english": "exaggeration",
-      "exampleEn": "The headline's exaggeration doesn't match the body."
+      "exampleEn": "The editors pointed out that the headline exaggerated the findings by presenting the observed correlation as causation."
      }
     ],
     "pool": [
@@ -5025,10 +5025,10 @@
       "col": 1,
       "answer": "임계치",
       "german": "Schwellenwert",
-      "exampleKo": "◯◯◯를 낮추면 억울한 정지가 늘어납니다.",
-      "exampleDe": "Wird der Schwellenwert gesenkt, häufen sich ungerechte Sperren.",
+      "exampleKo": "자동 차단의 ◯◯◯를 낮추면 정상적인 표현까지 차단될 가능성이 커질 수 있다.",
+      "exampleDe": "Ein niedrigerer Schwellenwert für automatische Sperren kann das Risiko erhöhen, dass auch unproblematische Äußerungen blockiert werden.",
       "english": "threshold",
-      "exampleEn": "Lowering the threshold multiplies unfair suspensions."
+      "exampleEn": "Lowering the threshold for automatic blocking may increase the risk of blocking harmless expressions as well."
      },
      {
       "dir": "v",
@@ -5036,10 +5036,10 @@
       "col": 1,
       "answer": "위임",
       "german": "Delegation",
-      "exampleKo": "◯◯ 없이 한 사람이 계정을 다 맡고 있습니다.",
-      "exampleDe": "Ohne Delegation betreut eine Person alle Konten.",
+      "exampleKo": "업무 ◯◯이 이루어지지 않아 한 사람이 모든 계정을 관리하고 있다.",
+      "exampleDe": "Da keine Aufgaben delegiert wurden, verwaltet eine Person sämtliche Konten.",
       "english": "delegation",
-      "exampleEn": "With no delegation one person runs every account."
+      "exampleEn": "No tasks have been delegated, so one person manages all the accounts."
      },
      {
       "dir": "h",
@@ -5047,10 +5047,10 @@
       "col": 0,
       "answer": "경위",
       "german": "Hergang",
-      "exampleKo": "신고서에 ◯◯를 시간 순서로 적게 합니다.",
-      "exampleDe": "Im Meldeformular soll der Hergang in zeitlicher Reihenfolge stehen.",
+      "exampleKo": "신고서에는 사건의 ◯◯를 시간 순서대로 적고 직접 본 사실과 전해 들은 내용을 구분하도록 합니다.",
+      "exampleDe": "Im Meldeformular soll der Hergang chronologisch geschildert werden. Eigene Beobachtungen sind dabei von Angaben aus zweiter Hand zu trennen.",
       "english": "sequence of events",
-      "exampleEn": "The report form asks for the sequence of events in time order."
+      "exampleEn": "The report form asks for a chronological account that distinguishes what the person saw firsthand from what they heard from others."
      }
     ],
     "pool": [
@@ -5074,11 +5074,11 @@
       "row": 0,
       "col": 2,
       "answer": "자율",
-      "german": "Selbstregulierung",
-      "exampleKo": "◯◯에 맡기는 방안도 같은 기준으로 재 봅니다.",
-      "exampleDe": "Auch der Weg über Selbstregulierung wird am selben Maßstab gemessen.",
-      "english": "self-regulation",
-      "exampleEn": "The self-regulation option is measured by the same standard."
+      "german": "Selbstbestimmung / Selbstregulierung",
+      "exampleKo": "이용 시간 관리를 개인의 ◯◯에 맡기는 방안도 규제안과 같은 기준으로 평가해야 한다.",
+      "exampleDe": "Auch der Vorschlag, die Kontrolle der Nutzungsdauer den Einzelnen zu überlassen, muss nach denselben Kriterien wie der Regulierungsvorschlag bewertet werden.",
+      "english": "autonomy / self-regulation",
+      "exampleEn": "The proposal to let individuals manage their own usage time must be evaluated by the same criteria as the proposed regulation."
      },
      {
       "dir": "v",
@@ -5086,10 +5086,10 @@
       "col": 2,
       "answer": "자발성",
       "german": "Freiwilligkeit",
-      "exampleKo": "◯◯◯을 이유로 부담을 늘리면 안 됩니다.",
-      "exampleDe": "Mit Freiwilligkeit zu begründen, dass die Last steigt, geht nicht.",
+      "exampleKo": "참여의 ◯◯◯을 이유로 작업량 증가를 당연하게 여겨서는 안 된다.",
+      "exampleDe": "Die Freiwilligkeit der Teilnahme darf nicht dazu dienen, einen steigenden Arbeitsumfang als selbstverständlich hinzunehmen.",
       "english": "voluntariness",
-      "exampleEn": "Voluntariness is no reason to raise the load."
+      "exampleEn": "The voluntary nature of participation should not be used to take an increasing workload for granted."
      },
      {
       "dir": "h",
@@ -5097,10 +5097,10 @@
       "col": 0,
       "answer": "실효성",
       "german": "Wirksamkeit",
-      "exampleKo": "◯◯◯을 따지려면 비교 집단이 필요합니다.",
-      "exampleDe": "Um die Wirksamkeit zu beurteilen, braucht es eine Vergleichsgruppe.",
+      "exampleKo": "새 규제의 ◯◯◯을 평가하려면 시행 후의 변화가 비교 집단에서도 나타났는지 확인해야 합니다.",
+      "exampleDe": "Um die Wirksamkeit der neuen Regelung zu beurteilen, müssen wir prüfen, ob die Veränderungen nach ihrer Einführung auch in der Vergleichsgruppe auftraten.",
       "english": "effectiveness",
-      "exampleEn": "Judging effectiveness requires a comparison group."
+      "exampleEn": "To evaluate the new regulation's effectiveness, we need to check whether the same changes occurred in the comparison group after it took effect."
      }
     ],
     "pool": [
@@ -5125,11 +5125,11 @@
       "row": 1,
       "col": 1,
       "answer": "반박",
-      "german": "Einwand",
-      "exampleKo": "제조사의 ◯◯에도 표본 문제는 남습니다.",
-      "exampleDe": "Trotz des Einwands des Herstellers bleibt das Stichprobenproblem.",
+      "german": "Widerlegung / Gegenargument",
+      "exampleKo": "제조사가 조사 결과를 ◯◯했지만 특정 연령대에 표본이 집중됐다는 문제는 해소되지 않았습니다.",
+      "exampleDe": "Trotz des Gegenarguments des Herstellers bleibt das Problem mit der Stichprobe bestehen.",
       "english": "rebuttal",
-      "exampleEn": "Even after the maker's rebuttal the sampling problem remains."
+      "exampleEn": "The manufacturer challenged the findings, but the overrepresentation of one age group in the sample remained an issue."
      },
      {
       "dir": "v",
@@ -5137,10 +5137,10 @@
       "col": 1,
       "answer": "일반화",
       "german": "Verallgemeinerung",
-      "exampleKo": "성급한 ◯◯◯는 오해를 만듭니다.",
-      "exampleDe": "Eine vorschnelle Verallgemeinerung erzeugt Missverständnisse.",
-      "english": "generalisation",
-      "exampleEn": "A hasty generalisation creates misunderstandings."
+      "exampleKo": "일부 지역의 사례만 전체 집단에 적용하는 성급한 ◯◯◯는 조사 결과의 신뢰도를 떨어뜨립니다.",
+      "exampleDe": "Eine vorschnelle Verallgemeinerung von Fällen aus wenigen Regionen auf die gesamte Gruppe mindert die Glaubwürdigkeit der Untersuchungsergebnisse.",
+      "english": "generalization",
+      "exampleEn": "A hasty generalization from cases in a few regions to the entire group undermines the credibility of the findings."
      },
      {
       "dir": "h",
@@ -5148,10 +5148,10 @@
       "col": 0,
       "answer": "완화",
       "german": "Lockerung",
-      "exampleKo": "◯◯ 이후 이용시간이 어떻게 달라졌는지 봅니다.",
-      "exampleDe": "Wir sehen uns an, wie sich die Spielzeit nach der Lockerung verändert hat.",
+      "exampleKo": "이용 제한 ◯◯ 이후 게임 이용 시간이 어떻게 달라졌는지 평일과 주말을 나눠 살펴봅니다.",
+      "exampleDe": "Wir untersuchen getrennt nach Werktagen und Wochenenden, wie sich die Spielzeit nach der Lockerung der Beschränkungen verändert hat.",
       "english": "easing",
-      "exampleEn": "We look at how play time changed after the easing."
+      "exampleEn": "We look at weekdays and weekends separately to see how gaming time changed after the restrictions were eased."
      }
     ],
     "pool": [
@@ -5176,32 +5176,32 @@
       "col": 2,
       "answer": "위임",
       "german": "Delegation",
-      "exampleKo": "◯◯ 없이 한 사람이 계정을 다 맡고 있습니다.",
-      "exampleDe": "Ohne Delegation betreut eine Person alle Konten.",
+      "exampleKo": "업무 ◯◯이 이루어지지 않아 한 사람이 모든 계정을 관리하고 있다.",
+      "exampleDe": "Da keine Aufgaben delegiert wurden, verwaltet eine Person sämtliche Konten.",
       "english": "delegation",
-      "exampleEn": "With no delegation one person runs every account."
+      "exampleEn": "No tasks have been delegated, so one person manages all the accounts."
      },
      {
       "dir": "v",
       "row": 0,
       "col": 2,
       "answer": "수위",
-      "german": "Grad",
-      "exampleKo": "표현의 ◯◯를 단계로 나눠 두면 판단이 빨라집니다.",
-      "exampleDe": "Wird der Grad einer Äußerung in Stufen geteilt, geht die Entscheidung schneller.",
-      "english": "severity level",
-      "exampleEn": "Splitting the severity level of a message into tiers speeds up the call."
+      "german": "Intensität (einer Äußerung)",
+      "exampleKo": "표현의 ◯◯를 판단할 때는 단어 자체뿐 아니라 발화의 맥락도 고려해야 한다.",
+      "exampleDe": "Wenn wir Äußerungen nach ihrer Schärfe einstufen, können wir schneller entscheiden.",
+      "english": "level of intensity (of an expression)",
+      "exampleEn": "Classifying expressions by their intensity helps us make decisions faster."
      },
      {
       "dir": "h",
       "row": 0,
       "col": 0,
       "answer": "무보수",
-      "german": "unbezahlte Arbeit",
-      "exampleKo": "번역은 오래전부터 ◯◯◯로 돌아갔습니다.",
-      "exampleDe": "Die Übersetzung lief seit Langem als unbezahlte Arbeit.",
-      "english": "unpaid work",
-      "exampleEn": "Translation has long run as unpaid work."
+      "german": "ohne Vergütung",
+      "exampleKo": "번역자들은 오래전부터 ◯◯◯로 일해 왔습니다.",
+      "exampleDe": "Die Übersetzenden arbeiten schon seit Langem ohne Vergütung.",
+      "english": "without pay",
+      "exampleEn": "The translators have been working without pay for a long time."
      },
      {
       "dir": "v",
@@ -5209,10 +5209,10 @@
       "col": 3,
       "answer": "임계치",
       "german": "Schwellenwert",
-      "exampleKo": "◯◯◯를 낮추면 억울한 정지가 늘어납니다.",
-      "exampleDe": "Wird der Schwellenwert gesenkt, häufen sich ungerechte Sperren.",
+      "exampleKo": "자동 차단의 ◯◯◯를 낮추면 정상적인 표현까지 차단될 가능성이 커질 수 있다.",
+      "exampleDe": "Ein niedrigerer Schwellenwert für automatische Sperren kann das Risiko erhöhen, dass auch unproblematische Äußerungen blockiert werden.",
       "english": "threshold",
-      "exampleEn": "Lowering the threshold multiplies unfair suspensions."
+      "exampleEn": "Lowering the threshold for automatic blocking may increase the risk of blocking harmless expressions as well."
      }
     ],
     "pool": [
@@ -5239,21 +5239,21 @@
       "col": 0,
       "answer": "인과",
       "german": "Kausalität",
-      "exampleKo": "◯◯를 말하려면 시간 순서가 분명해야 합니다.",
-      "exampleDe": "Für Kausalität muss die zeitliche Reihenfolge klar sein.",
+      "exampleKo": "◯◯를 주장하려면 원인으로 지목한 사건이 결과보다 먼저 일어났는지 확인해야 한다.",
+      "exampleDe": "Wer einen Kausalzusammenhang behauptet, muss prüfen, ob das als Ursache angeführte Ereignis vor dem beobachteten Ergebnis eingetreten ist.",
       "english": "causation",
-      "exampleEn": "Claiming causation needs a clear order in time."
+      "exampleEn": "A claim of causation requires checking that the event identified as the cause occurred before the outcome."
      },
      {
       "dir": "v",
       "row": 0,
       "col": 1,
       "answer": "역효과",
-      "german": "unerwünschter Effekt",
-      "exampleKo": "게임 이용이 밤에 몰리는 ◯◯◯가 나타났는지 확인해야 합니다.",
-      "exampleDe": "Wir müssen prüfen, ob sich das Spielen als unerwünschter Effekt in die Nacht verlagert hat.",
-      "english": "unintended effect",
-      "exampleEn": "We need to check whether gaming shifted into the night as an unintended effect."
+      "german": "kontraproduktive Wirkung",
+      "exampleKo": "야간 게임을 줄이려던 조치가 오히려 밤에 게임을 더 하게 만드는 ◯◯◯를 냈습니다.",
+      "exampleDe": "Die Maßnahme sollte das Spielen in der Nacht einschränken, bewirkte aber das Gegenteil.",
+      "english": "counterproductive effect",
+      "exampleEn": "The measure was meant to reduce nighttime gaming, but it backfired and people played more at night."
      },
      {
       "dir": "v",
@@ -5261,10 +5261,10 @@
       "col": 0,
       "answer": "인용",
       "german": "Zitat",
-      "exampleKo": "◯◯할 때는 출처를 함께 밝힙니다.",
-      "exampleDe": "Beim Zitieren geben wir die Quelle an.",
+      "exampleKo": "보고서에서 전문가의 발언을 ◯◯할 때는 출처와 발언 당시의 맥락을 함께 밝혀야 합니다.",
+      "exampleDe": "Wer in einem Bericht eine Fachperson zitiert, muss die Quelle und den Kontext der Äußerung angeben.",
       "english": "citation",
-      "exampleEn": "When we cite, we name the source."
+      "exampleEn": "When quoting an expert in a report, we need to give both the source and the context of the remark."
      }
     ],
     "pool": [
@@ -5289,10 +5289,10 @@
       "col": 1,
       "answer": "신원",
       "german": "Identität",
-      "exampleKo": "◯◯ 확인을 강제하면 쓰기 어려워하는 사람이 생깁니다.",
-      "exampleDe": "Erzwungene Identitätsprüfung schreckt manche von der Nutzung ab.",
+      "exampleKo": "◯◯ 확인을 의무화하면 이용을 포기하는 사람이 생길 수 있다.",
+      "exampleDe": "Eine verpflichtende Identitätsprüfung kann dazu führen, dass manche Menschen auf die Nutzung verzichten.",
       "english": "identity",
-      "exampleEn": "Forcing identity checks makes the app hard to use for some people."
+      "exampleEn": "Making identity verification mandatory may cause some people to stop using the service."
      },
      {
       "dir": "v",
@@ -5300,10 +5300,10 @@
       "col": 2,
       "answer": "동원",
       "german": "Mobilisierung",
-      "exampleKo": "투표 기간의 ◯◯이 끝나면 사람들이 사라집니다.",
-      "exampleDe": "Endet die Mobilisierung der Abstimmungsphase, verschwinden die Leute.",
-      "english": "mobilisation",
-      "exampleEn": "When the voting-period mobilisation ends, people disappear."
+      "exampleKo": "투표 기간의 ◯◯에만 의존하면 이후에도 참여가 이어질지는 알기 어렵다.",
+      "exampleDe": "Wer sich allein auf die Mobilisierung während der Abstimmungsphase verlässt, kann schwer einschätzen, ob die Beteiligung danach anhält.",
+      "english": "mobilization",
+      "exampleEn": "Relying only on mobilization during the voting period makes it difficult to tell whether participation will continue afterward."
      },
      {
       "dir": "v",
@@ -5350,10 +5350,10 @@
       "col": 0,
       "answer": "과부하",
       "german": "Überlastung",
-      "exampleKo": "행사 직전에 ◯◯◯가 한쪽으로 몰립니다.",
-      "exampleDe": "Kurz vor dem Event ballt sich die Überlastung auf einer Seite.",
+      "exampleKo": "행사 직전에 일이 한 팀에 몰리면서 ◯◯◯가 생겼습니다.",
+      "exampleDe": "Kurz vor der Veranstaltung landete zu viel Arbeit bei einem Team, das dadurch überlastet war.",
       "english": "overload",
-      "exampleEn": "Just before an event the overload piles onto one side."
+      "exampleEn": "Just before the event, too much work fell to one team, leaving it overloaded."
      },
      {
       "dir": "v",
@@ -5372,10 +5372,10 @@
       "col": 0,
       "answer": "인과",
       "german": "Kausalität",
-      "exampleKo": "◯◯를 말하려면 시간 순서가 분명해야 합니다.",
-      "exampleDe": "Für Kausalität muss die zeitliche Reihenfolge klar sein.",
+      "exampleKo": "◯◯를 주장하려면 원인으로 지목한 사건이 결과보다 먼저 일어났는지 확인해야 한다.",
+      "exampleDe": "Wer einen Kausalzusammenhang behauptet, muss prüfen, ob das als Ursache angeführte Ereignis vor dem beobachteten Ergebnis eingetreten ist.",
       "english": "causation",
-      "exampleEn": "Claiming causation needs a clear order in time."
+      "exampleEn": "A claim of causation requires checking that the event identified as the cause occurred before the outcome."
      }
     ],
     "pool": [
@@ -5401,10 +5401,10 @@
       "col": 1,
       "answer": "타자화",
       "german": "Othering",
-      "exampleKo": "◯◯◯가 농담 속에 섞여 있어서 바로 지적하기 어려웠어요.",
-      "exampleDe": "Das Othering steckte in einem Witz, deshalb war es schwer, es sofort anzusprechen.",
+      "exampleKo": "이 에세이는 이주민을 늘 '외부인'으로 부르는 표현에서 ◯◯◯의 문제를 찾는다.",
+      "exampleDe": "Der Essay sieht ein Problem des Othering darin, Zugewanderte stets als „Außenstehende“ zu bezeichnen.",
       "english": "othering",
-      "exampleEn": "The othering was woven into a joke, so it was hard to call it out right away."
+      "exampleEn": "The essay identifies othering in language that consistently labels migrants as “outsiders.”"
      },
      {
       "dir": "v",
@@ -5412,10 +5412,10 @@
       "col": 2,
       "answer": "자발성",
       "german": "Freiwilligkeit",
-      "exampleKo": "◯◯◯을 이유로 부담을 늘리면 안 됩니다.",
-      "exampleDe": "Mit Freiwilligkeit zu begründen, dass die Last steigt, geht nicht.",
+      "exampleKo": "참여의 ◯◯◯을 이유로 작업량 증가를 당연하게 여겨서는 안 된다.",
+      "exampleDe": "Die Freiwilligkeit der Teilnahme darf nicht dazu dienen, einen steigenden Arbeitsumfang als selbstverständlich hinzunehmen.",
       "english": "voluntariness",
-      "exampleEn": "Voluntariness is no reason to raise the load."
+      "exampleEn": "The voluntary nature of participation should not be used to take an increasing workload for granted."
      },
      {
       "dir": "v",
@@ -5423,21 +5423,21 @@
       "col": 3,
       "answer": "일반화",
       "german": "Verallgemeinerung",
-      "exampleKo": "성급한 ◯◯◯는 오해를 만듭니다.",
-      "exampleDe": "Eine vorschnelle Verallgemeinerung erzeugt Missverständnisse.",
-      "english": "generalisation",
-      "exampleEn": "A hasty generalisation creates misunderstandings."
+      "exampleKo": "일부 지역의 사례만 전체 집단에 적용하는 성급한 ◯◯◯는 조사 결과의 신뢰도를 떨어뜨립니다.",
+      "exampleDe": "Eine vorschnelle Verallgemeinerung von Fällen aus wenigen Regionen auf die gesamte Gruppe mindert die Glaubwürdigkeit der Untersuchungsergebnisse.",
+      "english": "generalization",
+      "exampleEn": "A hasty generalization from cases in a few regions to the entire group undermines the credibility of the findings."
      },
      {
       "dir": "h",
       "row": 4,
       "col": 0,
       "answer": "지속성",
-      "german": "Nachhaltigkeit",
-      "exampleKo": "◯◯◯을 기준으로 삼으면 일의 양부터 줄여야 합니다.",
-      "exampleDe": "Nimmt man Nachhaltigkeit als Maßstab, muss zuerst die Menge sinken.",
-      "english": "sustainability",
-      "exampleEn": "With sustainability as the standard, the amount of work has to fall first."
+      "german": "Beständigkeit / Kontinuität",
+      "exampleKo": "활동의 ◯◯◯을 확보하려면 참여자의 여력에 맞춰 작업량을 조정해야 한다.",
+      "exampleDe": "Damit die Aktivität langfristig fortgeführt werden kann, muss der Arbeitsumfang an die Kapazitäten der Beteiligten angepasst werden.",
+      "english": "continuity / persistence",
+      "exampleEn": "Sustaining the activity requires adjusting the workload to participants' available capacity."
      }
     ],
     "pool": [
@@ -5488,10 +5488,10 @@
       "col": 1,
       "answer": "신원",
       "german": "Identität",
-      "exampleKo": "◯◯ 확인을 강제하면 쓰기 어려워하는 사람이 생깁니다.",
-      "exampleDe": "Erzwungene Identitätsprüfung schreckt manche von der Nutzung ab.",
+      "exampleKo": "◯◯ 확인을 의무화하면 이용을 포기하는 사람이 생길 수 있다.",
+      "exampleDe": "Eine verpflichtende Identitätsprüfung kann dazu führen, dass manche Menschen auf die Nutzung verzichten.",
       "english": "identity",
-      "exampleEn": "Forcing identity checks makes the app hard to use for some people."
+      "exampleEn": "Making identity verification mandatory may cause some people to stop using the service."
      }
     ],
     "pool": [
@@ -5515,21 +5515,21 @@
       "col": 2,
       "answer": "지표",
       "german": "Kennzahl",
-      "exampleKo": "◯◯를 하나만 쓰면 그림이 좁아집니다.",
-      "exampleDe": "Wird nur eine Kennzahl verwendet, wird das Bild eng.",
+      "exampleKo": "수면 시간이라는 ◯◯ 하나만으로 정책의 전체 효과를 평가하기는 어렵다.",
+      "exampleDe": "Die Gesamtwirkung einer Maßnahme lässt sich kaum anhand eines einzigen Indikators wie der Schlafdauer beurteilen.",
       "english": "indicator",
-      "exampleEn": "Using a single indicator narrows the picture."
+      "exampleEn": "It is difficult to assess a policy's overall effects using a single indicator such as sleep duration."
      },
      {
       "dir": "v",
       "row": 0,
       "col": 2,
       "answer": "지속성",
-      "german": "Nachhaltigkeit",
-      "exampleKo": "◯◯◯을 기준으로 삼으면 일의 양부터 줄여야 합니다.",
-      "exampleDe": "Nimmt man Nachhaltigkeit als Maßstab, muss zuerst die Menge sinken.",
-      "english": "sustainability",
-      "exampleEn": "With sustainability as the standard, the amount of work has to fall first."
+      "german": "Beständigkeit / Kontinuität",
+      "exampleKo": "활동의 ◯◯◯을 확보하려면 참여자의 여력에 맞춰 작업량을 조정해야 한다.",
+      "exampleDe": "Damit die Aktivität langfristig fortgeführt werden kann, muss der Arbeitsumfang an die Kapazitäten der Beteiligten angepasst werden.",
+      "english": "continuity / persistence",
+      "exampleEn": "Sustaining the activity requires adjusting the workload to participants' available capacity."
      },
      {
       "dir": "h",
@@ -5537,10 +5537,10 @@
       "col": 0,
       "answer": "실효성",
       "german": "Wirksamkeit",
-      "exampleKo": "◯◯◯을 따지려면 비교 집단이 필요합니다.",
-      "exampleDe": "Um die Wirksamkeit zu beurteilen, braucht es eine Vergleichsgruppe.",
+      "exampleKo": "새 규제의 ◯◯◯을 평가하려면 시행 후의 변화가 비교 집단에서도 나타났는지 확인해야 합니다.",
+      "exampleDe": "Um die Wirksamkeit der neuen Regelung zu beurteilen, müssen wir prüfen, ob die Veränderungen nach ihrer Einführung auch in der Vergleichsgruppe auftraten.",
       "english": "effectiveness",
-      "exampleEn": "Judging effectiveness requires a comparison group."
+      "exampleEn": "To evaluate the new regulation's effectiveness, we need to check whether the same changes occurred in the comparison group after it took effect."
      }
     ],
     "pool": [
@@ -5566,10 +5566,10 @@
       "col": 0,
       "answer": "재현성",
       "german": "Reproduzierbarkeit",
-      "exampleKo": "◯◯◯이 확인되기 전에는 결과가 잠정적입니다.",
-      "exampleDe": "Vor bestätigter Reproduzierbarkeit bleibt das Ergebnis vorläufig.",
+      "exampleKo": "연구팀은 같은 자료와 절차로 결과가 다시 나오는지 확인해 분석의 ◯◯◯을 평가했다.",
+      "exampleDe": "Das Forschungsteam prüfte die Reproduzierbarkeit der Analyse, indem es mit denselben Daten und demselben Verfahren versuchte, zum gleichen Ergebnis zu gelangen.",
       "english": "reproducibility",
-      "exampleEn": "Until reproducibility is confirmed the result stays provisional."
+      "exampleEn": "The team assessed the reproducibility of the analysis by checking whether the same data and procedure yielded the same results."
      },
      {
       "dir": "v",
@@ -5577,10 +5577,10 @@
       "col": 2,
       "answer": "성과물",
       "german": "Arbeitsergebnis",
-      "exampleKo": "◯◯◯의 권리를 누가 갖는지 정해 두지 않았습니다.",
-      "exampleDe": "Wem die Rechte am Arbeitsergebnis gehören, wurde nie festgelegt.",
+      "exampleKo": "공동으로 만든 ◯◯◯의 권리를 누가 갖는지 정해 두지 않아 배포 일정이 늦어졌습니다.",
+      "exampleDe": "Die Veröffentlichung verzögerte sich, weil nicht geklärt war, wem die Rechte an der gemeinsam erstellten Arbeit zustehen.",
       "english": "output",
-      "exampleEn": "Who owns the rights to the output was never settled."
+      "exampleEn": "The release was delayed because ownership of the rights to the work created together had not been settled."
      },
      {
       "dir": "h",
@@ -5588,10 +5588,10 @@
       "col": 2,
       "answer": "과부하",
       "german": "Überlastung",
-      "exampleKo": "행사 직전에 ◯◯◯가 한쪽으로 몰립니다.",
-      "exampleDe": "Kurz vor dem Event ballt sich die Überlastung auf einer Seite.",
+      "exampleKo": "행사 직전에 일이 한 팀에 몰리면서 ◯◯◯가 생겼습니다.",
+      "exampleDe": "Kurz vor der Veranstaltung landete zu viel Arbeit bei einem Team, das dadurch überlastet war.",
       "english": "overload",
-      "exampleEn": "Just before an event the overload piles onto one side."
+      "exampleEn": "Just before the event, too much work fell to one team, leaving it overloaded."
      }
     ],
     "pool": [
@@ -5617,22 +5617,22 @@
       "row": 0,
       "col": 0,
       "answer": "무보수",
-      "german": "unbezahlte Arbeit",
-      "exampleKo": "번역은 오래전부터 ◯◯◯로 돌아갔습니다.",
-      "exampleDe": "Die Übersetzung lief seit Langem als unbezahlte Arbeit.",
-      "english": "unpaid work",
-      "exampleEn": "Translation has long run as unpaid work."
+      "german": "ohne Vergütung",
+      "exampleKo": "번역자들은 오래전부터 ◯◯◯로 일해 왔습니다.",
+      "exampleDe": "Die Übersetzenden arbeiten schon seit Langem ohne Vergütung.",
+      "english": "without pay",
+      "exampleEn": "The translators have been working without pay for a long time."
      },
      {
       "dir": "v",
       "row": 0,
       "col": 2,
       "answer": "수위",
-      "german": "Grad",
-      "exampleKo": "표현의 ◯◯를 단계로 나눠 두면 판단이 빨라집니다.",
-      "exampleDe": "Wird der Grad einer Äußerung in Stufen geteilt, geht die Entscheidung schneller.",
-      "english": "severity level",
-      "exampleEn": "Splitting the severity level of a message into tiers speeds up the call."
+      "german": "Intensität (einer Äußerung)",
+      "exampleKo": "표현의 ◯◯를 판단할 때는 단어 자체뿐 아니라 발화의 맥락도 고려해야 한다.",
+      "exampleDe": "Wenn wir Äußerungen nach ihrer Schärfe einstufen, können wir schneller entscheiden.",
+      "english": "level of intensity (of an expression)",
+      "exampleEn": "Classifying expressions by their intensity helps us make decisions faster."
      },
      {
       "dir": "h",
@@ -5640,10 +5640,10 @@
       "col": 2,
       "answer": "위임",
       "german": "Delegation",
-      "exampleKo": "◯◯ 없이 한 사람이 계정을 다 맡고 있습니다.",
-      "exampleDe": "Ohne Delegation betreut eine Person alle Konten.",
+      "exampleKo": "업무 ◯◯이 이루어지지 않아 한 사람이 모든 계정을 관리하고 있다.",
+      "exampleDe": "Da keine Aufgaben delegiert wurden, verwaltet eine Person sämtliche Konten.",
       "english": "delegation",
-      "exampleEn": "With no delegation one person runs every account."
+      "exampleEn": "No tasks have been delegated, so one person manages all the accounts."
      }
     ],
     "pool": [
@@ -5670,10 +5670,10 @@
       "col": 0,
       "answer": "정당화",
       "german": "Rechtfertigung",
-      "exampleKo": "규모를 근거로 삼는 ◯◯◯는 오래가지 못합니다.",
-      "exampleDe": "Eine Rechtfertigung über die schiere Größe hält nicht lange.",
+      "exampleKo": "다수의 지지를 근거로 삼는 ◯◯◯는 주장 자체의 타당성을 입증하지 못한다.",
+      "exampleDe": "Eine Rechtfertigung durch die Zustimmung einer Mehrheit belegt nicht, dass die Behauptung selbst stichhaltig ist.",
       "english": "justification",
-      "exampleEn": "Justification by sheer numbers doesn't last."
+      "exampleEn": "A justification based on sheer scale will not hold up for long."
      },
      {
       "dir": "v",
@@ -5681,21 +5681,21 @@
       "col": 2,
       "answer": "발화",
       "german": "Äußerung",
-      "exampleKo": "같은 ◯◯라도 누가 했느냐로 무게가 달라집니다.",
-      "exampleDe": "Dieselbe Äußerung wiegt je nach sprechender Person anders.",
+      "exampleKo": "대화 분석은 같은 ◯◯도 상사가 했는지 동료가 했는지에 따라 요청이나 압박으로 받아들여질 수 있다고 설명한다.",
+      "exampleDe": "Die Gesprächsanalyse zeigt, dass dieselbe Äußerung je nachdem, ob sie von einer vorgesetzten oder gleichgestellten Person stammt, als Bitte oder als Druck verstanden werden kann.",
       "english": "utterance",
-      "exampleEn": "The same utterance carries different weight depending on who said it."
+      "exampleEn": "Conversation analysis shows that the same utterance may sound like a request or pressure depending on whether it comes from a supervisor or a coworker."
      },
      {
       "dir": "v",
       "row": 0,
       "col": 0,
       "answer": "단정",
-      "german": "kategorisches Urteil",
-      "exampleKo": "한 장면만 보고 ◯◯을 내리기는 이릅니다.",
-      "exampleDe": "Nach nur einer Szene ein kategorisches Urteil zu fällen, ist verfrüht.",
-      "english": "flat assertion",
-      "exampleEn": "A flat assertion after a single scene is premature."
+      "german": "endgültiges Urteil",
+      "exampleKo": "한 장면만 보고 ◯◯하기는 이릅니다.",
+      "exampleDe": "Bevor man sich anhand einer einzigen Szene ein festes Urteil über den Charakter einer Figur bildet, muss man auch ihr späteres Verhalten betrachten.",
+      "english": "categorical judgment",
+      "exampleEn": "Before drawing a firm conclusion about a character's personality from a single scene, it is necessary to consider how they behave later on."
      }
     ],
     "pool": [
@@ -5719,11 +5719,11 @@
       "row": 1,
       "col": 0,
       "answer": "화자",
-      "german": "Erzählstimme",
-      "exampleKo": "◯◯가 누구인지에 따라 같은 장면이 달라집니다.",
-      "exampleDe": "Je nach Erzählstimme sieht dieselbe Szene anders aus.",
-      "english": "narrator",
-      "exampleEn": "Depending on the narrator the same scene looks different."
+      "german": "sprechende Person / Erzählstimme",
+      "exampleKo": "문학 평론은 ◯◯가 바뀔 때 같은 사건의 책임이 누구에게 있는지에 대한 독자의 판단도 달라진다고 분석한다.",
+      "exampleDe": "Die Literaturkritik zeigt, dass ein Wechsel der Erzählstimme auch das Urteil der Lesenden darüber verändert, wer für dasselbe Ereignis verantwortlich ist.",
+      "english": "speaker / narrator",
+      "exampleEn": "The literary analysis finds that a shift in the narrator also changes how readers assign responsibility for the same event."
      },
      {
       "dir": "v",
@@ -5731,10 +5731,10 @@
       "col": 1,
       "answer": "자의적",
       "german": "willkürlich",
-      "exampleKo": "◯◯◯인 판단이 끼어들 여지를 줄여야 합니다.",
-      "exampleDe": "Der Spielraum für willkürliche Entscheidungen muss kleiner werden.",
+      "exampleKo": "평가 기준을 공개하면 담당자의 ◯◯◯인 판단이 결과에 미치는 영향을 줄일 수 있다.",
+      "exampleDe": "Die Offenlegung der Bewertungskriterien kann den Einfluss willkürlicher Entscheidungen einzelner Prüfender auf das Ergebnis verringern.",
       "english": "arbitrary",
-      "exampleEn": "The room for arbitrary decisions has to shrink."
+      "exampleEn": "Publishing the assessment criteria can reduce the influence of arbitrary judgments by individual reviewers on the outcome."
      },
      {
       "dir": "v",
@@ -5742,10 +5742,10 @@
       "col": 0,
       "answer": "발화",
       "german": "Äußerung",
-      "exampleKo": "같은 ◯◯라도 누가 했느냐로 무게가 달라집니다.",
-      "exampleDe": "Dieselbe Äußerung wiegt je nach sprechender Person anders.",
+      "exampleKo": "대화 분석은 같은 ◯◯도 상사가 했는지 동료가 했는지에 따라 요청이나 압박으로 받아들여질 수 있다고 설명한다.",
+      "exampleDe": "Die Gesprächsanalyse zeigt, dass dieselbe Äußerung je nachdem, ob sie von einer vorgesetzten oder gleichgestellten Person stammt, als Bitte oder als Druck verstanden werden kann.",
       "english": "utterance",
-      "exampleEn": "The same utterance carries different weight depending on who said it."
+      "exampleEn": "Conversation analysis shows that the same utterance may sound like a request or pressure depending on whether it comes from a supervisor or a coworker."
      },
      {
       "dir": "h",
@@ -5753,10 +5753,10 @@
       "col": 1,
       "answer": "적발",
       "german": "Aufdeckung",
-      "exampleKo": "◯◯ 기준이 공개되지 않아 다툼이 생깁니다.",
-      "exampleDe": "Weil die Kriterien der Aufdeckung nicht offenliegen, entsteht Streit.",
+      "exampleKo": "규정 위반 ◯◯에 사용한 기준이 불분명하면 제재의 타당성을 둘러싼 다툼이 생길 수 있다.",
+      "exampleDe": "Sind die Kriterien zur Feststellung eines Regelverstoßes unklar, kann Streit über die Angemessenheit der Sanktion entstehen.",
       "english": "detection",
-      "exampleEn": "Because the detection criteria aren't published, disputes arise."
+      "exampleEn": "Unclear criteria for detecting rule violations may lead to disputes over whether a sanction is justified."
      }
     ],
     "pool": [
@@ -5782,21 +5782,21 @@
       "col": 0,
       "answer": "이상화",
       "german": "Idealisierung",
-      "exampleKo": "초반의 ◯◯◯가 나중 판단을 어렵게 합니다.",
-      "exampleDe": "Die frühe Idealisierung erschwert das spätere Urteil.",
-      "english": "idealisation",
-      "exampleEn": "Early idealisation makes later judgement harder."
+      "exampleKo": "초반의 ◯◯◯는 인물의 모순이 드러날수록 그를 완벽한 사람으로 기억하던 서술자의 시각을 의심하게 한다.",
+      "exampleDe": "Mit jedem Widerspruch im Verhalten der Figur lässt die anfängliche Idealisierung stärker an der Erzählstimme zweifeln, in deren Erinnerung die Figur vollkommen war.",
+      "english": "idealization",
+      "exampleEn": "The initial idealization invites readers to question the narrator's memory of the character as perfect as the contradictions in the character's behavior come to light."
      },
      {
       "dir": "v",
       "row": 0,
       "col": 2,
       "answer": "화자",
-      "german": "Erzählstimme",
-      "exampleKo": "◯◯가 누구인지에 따라 같은 장면이 달라집니다.",
-      "exampleDe": "Je nach Erzählstimme sieht dieselbe Szene anders aus.",
-      "english": "narrator",
-      "exampleEn": "Depending on the narrator the same scene looks different."
+      "german": "sprechende Person / Erzählstimme",
+      "exampleKo": "문학 평론은 ◯◯가 바뀔 때 같은 사건의 책임이 누구에게 있는지에 대한 독자의 판단도 달라진다고 분석한다.",
+      "exampleDe": "Die Literaturkritik zeigt, dass ein Wechsel der Erzählstimme auch das Urteil der Lesenden darüber verändert, wer für dasselbe Ereignis verantwortlich ist.",
+      "english": "speaker / narrator",
+      "exampleEn": "The literary analysis finds that a shift in the narrator also changes how readers assign responsibility for the same event."
      },
      {
       "dir": "h",
@@ -5804,10 +5804,10 @@
       "col": 2,
       "answer": "자의적",
       "german": "willkürlich",
-      "exampleKo": "◯◯◯인 판단이 끼어들 여지를 줄여야 합니다.",
-      "exampleDe": "Der Spielraum für willkürliche Entscheidungen muss kleiner werden.",
+      "exampleKo": "평가 기준을 공개하면 담당자의 ◯◯◯인 판단이 결과에 미치는 영향을 줄일 수 있다.",
+      "exampleDe": "Die Offenlegung der Bewertungskriterien kann den Einfluss willkürlicher Entscheidungen einzelner Prüfender auf das Ergebnis verringern.",
       "english": "arbitrary",
-      "exampleEn": "The room for arbitrary decisions has to shrink."
+      "exampleEn": "Publishing the assessment criteria can reduce the influence of arbitrary judgments by individual reviewers on the outcome."
      }
     ],
     "pool": [
@@ -5832,11 +5832,11 @@
       "row": 1,
       "col": 1,
       "answer": "재검토",
-      "german": "Neuprüfung",
-      "exampleKo": "같은 시스템이 ◯◯◯를 맡으면 형식에 불과합니다.",
-      "exampleDe": "Prüft dasselbe System erneut, bleibt es eine Formalie.",
-      "english": "re-review",
-      "exampleEn": "If the same system handles the re-review, it is only a formality."
+      "german": "Überprüfung",
+      "exampleKo": "◯◯◯가 기존 점수를 반복해서 확인하는 데 그친다면 실질적인 오류 교정은 어렵다.",
+      "exampleDe": "Beschränkt sich eine Nachprüfung auf die Bestätigung des bisherigen Punktwerts, werden Fehler kaum tatsächlich korrigiert.",
+      "english": "reconsideration / further review",
+      "exampleEn": "If the same system carries out the review again, it is only a formality."
      },
      {
       "dir": "v",
@@ -5855,10 +5855,10 @@
       "col": 0,
       "answer": "구제",
       "german": "Abhilfe",
-      "exampleKo": "◯◯ 절차가 접수 확인에 그치면 실효가 없습니다.",
-      "exampleDe": "Bleibt das Abhilfeverfahren bei einer Eingangsbestätigung, wirkt es nicht.",
+      "exampleKo": "◯◯ 절차가 접수 확인에 그친다면 잘못된 요금을 바로잡는 데 도움이 되지 않는다.",
+      "exampleDe": "Beschränkt sich das Abhilfeverfahren auf eine Eingangsbestätigung, hilft es nicht bei der Korrektur einer falschen Rechnung.",
       "english": "remedy",
-      "exampleEn": "If the remedy process stops at an acknowledgement, it has no effect."
+      "exampleEn": "If the redress process stops at acknowledging receipt, it does not help correct an inaccurate bill."
      }
     ],
     "pool": [
@@ -5883,10 +5883,10 @@
       "col": 0,
       "answer": "재구성",
       "german": "Rekonstruktion",
-      "exampleKo": "기억의 ◯◯◯은 감정 상태를 따라갑니다.",
-      "exampleDe": "Die Rekonstruktion der Erinnerung folgt der Gefühlslage.",
+      "exampleKo": "회고록에서 기억의 ◯◯◯은 당시 사건과 현재의 감정이 만나는 과정으로 나타난다.",
+      "exampleDe": "In den Memoiren erscheint die Rekonstruktion von Erinnerungen als ein Prozess, in dem vergangene Ereignisse und heutige Gefühle aufeinandertreffen.",
       "english": "reconstruction",
-      "exampleEn": "Reconstruction of memory follows one's emotional state."
+      "exampleEn": "In the memoir, the reconstruction of memory appears as a process where past events meet present feelings."
      },
      {
       "dir": "v",
@@ -5894,10 +5894,10 @@
       "col": 2,
       "answer": "일관성",
       "german": "Konsistenz",
-      "exampleKo": "같은 행위에 다른 결과가 나오면 ◯◯◯이 깨집니다.",
-      "exampleDe": "Führt dieselbe Handlung zu anderen Ergebnissen, bricht die Konsistenz.",
+      "exampleKo": "같은 위반에 서로 다른 제재가 내려진다면 기준 적용의 ◯◯◯을 점검해야 한다.",
+      "exampleDe": "Wenn dieselbe Handlung zu unterschiedlichen Ergebnissen führt, sind die Entscheidungen inkonsistent.",
       "english": "consistency",
-      "exampleEn": "If the same act yields different outcomes, consistency breaks."
+      "exampleEn": "If the same action leads to different outcomes, the decisions are inconsistent."
      },
      {
       "dir": "v",
@@ -5905,10 +5905,10 @@
       "col": 1,
       "answer": "구제",
       "german": "Abhilfe",
-      "exampleKo": "◯◯ 절차가 접수 확인에 그치면 실효가 없습니다.",
-      "exampleDe": "Bleibt das Abhilfeverfahren bei einer Eingangsbestätigung, wirkt es nicht.",
+      "exampleKo": "◯◯ 절차가 접수 확인에 그친다면 잘못된 요금을 바로잡는 데 도움이 되지 않는다.",
+      "exampleDe": "Beschränkt sich das Abhilfeverfahren auf eine Eingangsbestätigung, hilft es nicht bei der Korrektur einer falschen Rechnung.",
       "english": "remedy",
-      "exampleEn": "If the remedy process stops at an acknowledgement, it has no effect."
+      "exampleEn": "If the redress process stops at acknowledging receipt, it does not help correct an inaccurate bill."
      },
      {
       "dir": "v",
@@ -5946,32 +5946,32 @@
       "col": 0,
       "answer": "오작동",
       "german": "Fehlfunktion",
-      "exampleKo": "검침기 ◯◯◯으로 요금이 세 배 청구됐습니다.",
-      "exampleDe": "Wegen einer Fehlfunktion des Zählers wurde der dreifache Betrag berechnet.",
+      "exampleKo": "검침기 ◯◯◯으로 평소 요금의 세 배가 청구되어 이용자가 재검토를 요청했다.",
+      "exampleDe": "Wegen einer Fehlfunktion des Zählers wurde das Dreifache des üblichen Betrags berechnet, woraufhin die betroffene Person eine Überprüfung beantragte.",
       "english": "malfunction",
-      "exampleEn": "A meter malfunction billed three times the amount."
+      "exampleEn": "Because the meter malfunctioned, I was billed three times the usual amount."
      },
      {
       "dir": "v",
       "row": 0,
       "col": 0,
       "answer": "오탐",
-      "german": "Fehlalarm",
-      "exampleKo": "◯◯이 났을 때 되돌리는 절차가 없습니다.",
-      "exampleDe": "Für den Fall eines Fehlalarms fehlt ein Verfahren zur Rücknahme.",
+      "german": "Fehlalarm / falsch positives Ergebnis",
+      "exampleKo": "자동 선별의 ◯◯으로 게시물이 차단된 경우를 위해 재검토 절차를 마련했다.",
+      "exampleDe": "Für Fälle, in denen der automatische Filter einen Beitrag fälschlich blockiert hat, wurde ein Überprüfungsverfahren eingerichtet.",
       "english": "false positive",
-      "exampleEn": "There is no procedure to reverse a false positive."
+      "exampleEn": "A review process was established for posts blocked by false positives in automated filtering."
      },
      {
       "dir": "v",
       "row": 0,
       "col": 2,
       "answer": "동조",
-      "german": "Mitgehen",
-      "exampleKo": "반박이 없는 자리에서는 ◯◯가 의견처럼 보입니다.",
-      "exampleDe": "Wo kein Widerspruch fällt, sieht Mitgehen wie eine Meinung aus.",
-      "english": "going along",
-      "exampleEn": "Where nothing is contested, going along looks like an opinion."
+      "german": "Zustimmung zu einer Ansicht oder Handlung",
+      "exampleKo": "반대 의견을 내기 어려운 상황에서 나타난 ◯◯를 실제 합의와 구분해야 한다.",
+      "exampleDe": "Wenn niemand widerspricht, kann bloße Zustimmung wie eine eigene Meinung wirken.",
+      "english": "agreement with a view or course of action",
+      "exampleEn": "When nobody objects, going along with others can look like having an opinion of your own."
      }
     ],
     "pool": [
@@ -5996,10 +5996,10 @@
       "col": 0,
       "answer": "개연성",
       "german": "Plausibilität",
-      "exampleKo": "이야기의 ◯◯◯과 사실 여부는 다른 문제입니다.",
-      "exampleDe": "Die Plausibilität der Geschichte und ihre Faktenlage sind zweierlei.",
+      "exampleKo": "소설 속 우연한 재회는 앞서 제시된 두 인물의 동선 덕분에 ◯◯◯을 얻는다.",
+      "exampleDe": "Das zufällige Wiedersehen im Roman gewinnt an Plausibilität, weil die Wege der beiden Figuren zuvor nachvollziehbar dargestellt wurden.",
       "english": "plausibility",
-      "exampleEn": "The plausibility of a story and whether it is true are separate questions."
+      "exampleEn": "The chance reunion in the novel becomes plausible because the two characters’ movements were established earlier."
      },
      {
       "dir": "v",
@@ -6007,10 +6007,10 @@
       "col": 2,
       "answer": "재구성",
       "german": "Rekonstruktion",
-      "exampleKo": "기억의 ◯◯◯은 감정 상태를 따라갑니다.",
-      "exampleDe": "Die Rekonstruktion der Erinnerung folgt der Gefühlslage.",
+      "exampleKo": "회고록에서 기억의 ◯◯◯은 당시 사건과 현재의 감정이 만나는 과정으로 나타난다.",
+      "exampleDe": "In den Memoiren erscheint die Rekonstruktion von Erinnerungen als ein Prozess, in dem vergangene Ereignisse und heutige Gefühle aufeinandertreffen.",
       "english": "reconstruction",
-      "exampleEn": "Reconstruction of memory follows one's emotional state."
+      "exampleEn": "In the memoir, the reconstruction of memory appears as a process where past events meet present feelings."
      },
      {
       "dir": "h",
@@ -6018,10 +6018,10 @@
       "col": 2,
       "answer": "재명명",
       "german": "Umbenennung",
-      "exampleKo": "◯◯◯이 부담을 덜어 주면 누구의 부담인지 물어요.",
-      "exampleDe": "Mildert die Umbenennung die Last, frage ich, wessen Last das war.",
+      "exampleKo": "해고를 인력 조정으로 바꾸어 부르는 ◯◯◯은 일자리를 잃는 사람의 경험을 가릴 수 있다.",
+      "exampleDe": "Die Umbenennung von Entlassungen in Personalanpassungen kann die Erfahrungen der Menschen verdecken, die ihre Stelle verlieren.",
       "english": "renaming",
-      "exampleEn": "If renaming lightens a burden, I ask whose burden it was."
+      "exampleEn": "Relabeling dismissals as workforce adjustments can obscure the experience of people losing their jobs."
      }
     ],
     "pool": [
@@ -6047,11 +6047,11 @@
       "row": 0,
       "col": 0,
       "answer": "해제",
-      "german": "Aufhebung",
-      "exampleKo": "◯◯ 조건을 미리 적어야 예측이 가능합니다.",
-      "exampleDe": "Die Bedingungen der Aufhebung müssen vorab feststehen, damit es vorhersehbar bleibt.",
-      "english": "lifting",
-      "exampleEn": "The conditions for lifting have to be written in advance to stay predictable."
+      "german": "Aufhebung einer Maßnahme",
+      "exampleKo": "계정 정지 ◯◯ 조건을 미리 안내하면 이용자가 필요한 조치를 이해할 수 있다.",
+      "exampleDe": "Vorab mitgeteilte Bedingungen für die Aufhebung einer Kontosperre helfen Nutzenden, die nötigen Schritte zu verstehen.",
+      "english": "lifting of a measure",
+      "exampleEn": "Explaining the conditions for lifting an account suspension in advance helps users understand the required steps."
      },
      {
       "dir": "v",
@@ -6069,11 +6069,11 @@
       "row": 1,
       "col": 1,
       "answer": "재검토",
-      "german": "Neuprüfung",
-      "exampleKo": "같은 시스템이 ◯◯◯를 맡으면 형식에 불과합니다.",
-      "exampleDe": "Prüft dasselbe System erneut, bleibt es eine Formalie.",
-      "english": "re-review",
-      "exampleEn": "If the same system handles the re-review, it is only a formality."
+      "german": "Überprüfung",
+      "exampleKo": "◯◯◯가 기존 점수를 반복해서 확인하는 데 그친다면 실질적인 오류 교정은 어렵다.",
+      "exampleDe": "Beschränkt sich eine Nachprüfung auf die Bestätigung des bisherigen Punktwerts, werden Fehler kaum tatsächlich korrigiert.",
+      "english": "reconsideration / further review",
+      "exampleEn": "If the same system carries out the review again, it is only a formality."
      }
     ],
     "pool": [
@@ -6098,10 +6098,10 @@
       "col": 0,
       "answer": "시정",
       "german": "Behebung",
-      "exampleKo": "◯◯ 기한을 정하지 않으면 재발을 막지 못합니다.",
-      "exampleDe": "Ohne Frist zur Behebung lässt sich eine Wiederholung nicht verhindern.",
+      "exampleKo": "◯◯ 요구에는 고쳐야 할 내용과 이행 기한을 구체적으로 적었다.",
+      "exampleDe": "Die Aufforderung zur Behebung benannte konkret, was korrigiert werden soll und bis wann.",
       "english": "correction",
-      "exampleEn": "With no deadline for correction, recurrence isn't prevented."
+      "exampleEn": "The request for corrective action specified what needed to be fixed and by when."
      },
      {
       "dir": "v",
@@ -6109,10 +6109,10 @@
       "col": 1,
       "answer": "정당화",
       "german": "Rechtfertigung",
-      "exampleKo": "규모를 근거로 삼는 ◯◯◯는 오래가지 못합니다.",
-      "exampleDe": "Eine Rechtfertigung über die schiere Größe hält nicht lange.",
+      "exampleKo": "다수의 지지를 근거로 삼는 ◯◯◯는 주장 자체의 타당성을 입증하지 못한다.",
+      "exampleDe": "Eine Rechtfertigung durch die Zustimmung einer Mehrheit belegt nicht, dass die Behauptung selbst stichhaltig ist.",
       "english": "justification",
-      "exampleEn": "Justification by sheer numbers doesn't last."
+      "exampleEn": "A justification based on sheer scale will not hold up for long."
      },
      {
       "dir": "h",
@@ -6120,10 +6120,10 @@
       "col": 0,
       "answer": "미화",
       "german": "Beschönigung",
-      "exampleKo": "지난 관계의 ◯◯는 다음 선택을 흐립니다.",
-      "exampleDe": "Die Beschönigung der alten Beziehung trübt die nächste Wahl.",
-      "english": "glossing over",
-      "exampleEn": "Glossing over the past relationship clouds the next choice."
+      "exampleKo": "회고록의 ◯◯는 과거 관계의 갈등과 책임을 흐릴 수 있다.",
+      "exampleDe": "Eine Beschönigung im Rückblick kann Konflikte und Verantwortung in früheren Beziehungen verschleiern.",
+      "english": "portraying something in an overly favorable light",
+      "exampleEn": "Glossing over the past in a memoir can obscure conflict and responsibility in past relationships."
      }
     ],
     "pool": [
@@ -6148,10 +6148,10 @@
       "col": 0,
       "answer": "누적",
       "german": "Kumulierung",
-      "exampleKo": "경미한 위반의 ◯◯을 중대한 위반과 같이 다룹니다.",
-      "exampleDe": "Die Kumulierung leichter Verstöße wird wie ein schwerer behandelt.",
+      "exampleKo": "경미한 위반이 ◯◯됐다는 사실만으로 중대한 위반과 같은 제재를 정당화할 수 있는지는 별도로 따져야 한다.",
+      "exampleDe": "Ob allein die Häufung geringfügiger Verstöße dieselbe Sanktion wie bei einem schweren Verstoß rechtfertigt, muss gesondert geprüft werden.",
       "english": "accumulation",
-      "exampleEn": "The accumulation of minor breaches is treated like a serious one."
+      "exampleEn": "It must be assessed separately whether the accumulation of minor violations alone justifies the same sanction as a serious violation."
      },
      {
       "dir": "v",
@@ -6159,10 +6159,10 @@
       "col": 1,
       "answer": "적발",
       "german": "Aufdeckung",
-      "exampleKo": "◯◯ 기준이 공개되지 않아 다툼이 생깁니다.",
-      "exampleDe": "Weil die Kriterien der Aufdeckung nicht offenliegen, entsteht Streit.",
+      "exampleKo": "규정 위반 ◯◯에 사용한 기준이 불분명하면 제재의 타당성을 둘러싼 다툼이 생길 수 있다.",
+      "exampleDe": "Sind die Kriterien zur Feststellung eines Regelverstoßes unklar, kann Streit über die Angemessenheit der Sanktion entstehen.",
       "english": "detection",
-      "exampleEn": "Because the detection criteria aren't published, disputes arise."
+      "exampleEn": "Unclear criteria for detecting rule violations may lead to disputes over whether a sanction is justified."
      },
      {
       "dir": "h",
@@ -6170,10 +6170,10 @@
       "col": 1,
       "answer": "발화",
       "german": "Äußerung",
-      "exampleKo": "같은 ◯◯라도 누가 했느냐로 무게가 달라집니다.",
-      "exampleDe": "Dieselbe Äußerung wiegt je nach sprechender Person anders.",
+      "exampleKo": "대화 분석은 같은 ◯◯도 상사가 했는지 동료가 했는지에 따라 요청이나 압박으로 받아들여질 수 있다고 설명한다.",
+      "exampleDe": "Die Gesprächsanalyse zeigt, dass dieselbe Äußerung je nachdem, ob sie von einer vorgesetzten oder gleichgestellten Person stammt, als Bitte oder als Druck verstanden werden kann.",
       "english": "utterance",
-      "exampleEn": "The same utterance carries different weight depending on who said it."
+      "exampleEn": "Conversation analysis shows that the same utterance may sound like a request or pressure depending on whether it comes from a supervisor or a coworker."
      }
     ],
     "pool": [
@@ -6197,21 +6197,21 @@
       "col": 0,
       "answer": "형식적",
       "german": "bloß formal",
-      "exampleKo": "◯◯◯인 이의 창구는 신뢰를 깎습니다.",
-      "exampleDe": "Ein bloß formaler Beschwerdeweg kostet Vertrauen.",
+      "exampleKo": "이의 창구가 ◯◯◯ 절차에 그치면 이용자가 오류를 바로잡기 어렵다.",
+      "exampleDe": "Ist das Beschwerdeverfahren bloße Formsache, können Nutzende Fehler nur schwer korrigieren lassen.",
       "english": "merely formal",
-      "exampleEn": "A merely formal appeals desk costs trust."
+      "exampleEn": "If the appeal process is merely a formality, users may struggle to get errors corrected."
      },
      {
       "dir": "v",
       "row": 0,
       "col": 0,
       "answer": "전형",
-      "german": "Typus / Stereotyp",
-      "exampleKo": "사람을 하나의 ◯◯에 가두면 그 사람의 복잡성이 사라집니다.",
-      "exampleDe": "Wenn wir einen Menschen in einen einzigen Typus pressen, geht seine Vielschichtigkeit verloren.",
-      "english": "type / stereotype",
-      "exampleEn": "When we force people into a single type, we lose their complexity."
+      "german": "typisches Beispiel / Inbegriff",
+      "exampleKo": "이 건물은 그 시대 건축 양식의 ◯◯을 보여 줍니다.",
+      "exampleDe": "Dieses Gebäude ist ein typisches Beispiel für den Baustil jener Zeit.",
+      "english": "typical example / epitome",
+      "exampleEn": "This building is a typical example of the architectural style of its time."
      },
      {
       "dir": "v",
@@ -6219,10 +6219,10 @@
       "col": 2,
       "answer": "적발",
       "german": "Aufdeckung",
-      "exampleKo": "◯◯ 기준이 공개되지 않아 다툼이 생깁니다.",
-      "exampleDe": "Weil die Kriterien der Aufdeckung nicht offenliegen, entsteht Streit.",
+      "exampleKo": "규정 위반 ◯◯에 사용한 기준이 불분명하면 제재의 타당성을 둘러싼 다툼이 생길 수 있다.",
+      "exampleDe": "Sind die Kriterien zur Feststellung eines Regelverstoßes unklar, kann Streit über die Angemessenheit der Sanktion entstehen.",
       "english": "detection",
-      "exampleEn": "Because the detection criteria aren't published, disputes arise."
+      "exampleEn": "Unclear criteria for detecting rule violations may lead to disputes over whether a sanction is justified."
      }
     ],
     "pool": [
@@ -6233,7 +6233,7 @@
      "전",
      "시",
      "형",
-     "유"
+     "집"
     ]
    },
    {
@@ -6246,11 +6246,11 @@
       "row": 2,
       "col": 0,
       "answer": "소명",
-      "german": "Stellungnahme",
-      "exampleKo": "◯◯ 기회를 주지 않은 결정은 다시 봐야 합니다.",
-      "exampleDe": "Eine Entscheidung ohne Gelegenheit zur Stellungnahme muss neu geprüft werden.",
-      "english": "statement of grounds",
-      "exampleEn": "A decision that allowed no statement of grounds has to be reviewed again."
+      "german": "Darlegung des eigenen Standpunkts",
+      "exampleKo": "이용자에게 ◯◯ 기회를 주지 않고 내린 결정은 근거를 다시 검토할 필요가 있다.",
+      "exampleDe": "Wurde entschieden, ohne der betroffenen Person Gelegenheit zur Stellungnahme zu geben, sind die Entscheidungsgründe erneut zu prüfen.",
+      "english": "explanation of one’s case",
+      "exampleEn": "A decision reached without giving the person a chance to explain their case should be reviewed."
      },
      {
       "dir": "v",
@@ -6258,10 +6258,10 @@
       "col": 0,
       "answer": "소급",
       "german": "Rückwirkung",
-      "exampleKo": "새 기준을 ◯◯ 적용하면 신뢰가 무너집니다.",
-      "exampleDe": "Wird der neue Maßstab mit Rückwirkung angewandt, bricht das Vertrauen.",
+      "exampleKo": "새 제재 기준의 ◯◯ 적용을 논할 때는 이전에 안내한 규칙과의 차이를 고려해야 한다.",
+      "exampleDe": "Wird eine rückwirkende Anwendung neuer Sanktionskriterien erwogen, müssen die Unterschiede zu den zuvor mitgeteilten Regeln berücksichtigt werden.",
       "english": "retroactivity",
-      "exampleEn": "Applying the new standard with retroactivity breaks trust."
+      "exampleEn": "Applying the new standard retroactively undermines trust."
      },
      {
       "dir": "v",
@@ -6269,10 +6269,10 @@
       "col": 1,
       "answer": "재명명",
       "german": "Umbenennung",
-      "exampleKo": "◯◯◯이 부담을 덜어 주면 누구의 부담인지 물어요.",
-      "exampleDe": "Mildert die Umbenennung die Last, frage ich, wessen Last das war.",
+      "exampleKo": "해고를 인력 조정으로 바꾸어 부르는 ◯◯◯은 일자리를 잃는 사람의 경험을 가릴 수 있다.",
+      "exampleDe": "Die Umbenennung von Entlassungen in Personalanpassungen kann die Erfahrungen der Menschen verdecken, die ihre Stelle verlieren.",
       "english": "renaming",
-      "exampleEn": "If renaming lightens a burden, I ask whose burden it was."
+      "exampleEn": "Relabeling dismissals as workforce adjustments can obscure the experience of people losing their jobs."
      }
     ],
     "pool": [
@@ -6297,10 +6297,10 @@
       "col": 1,
       "answer": "잣대",
       "german": "Maßstab",
-      "exampleKo": "안팎에 다른 ◯◯를 대면 설득력이 사라집니다.",
-      "exampleDe": "Wer nach innen und außen verschiedene Maßstäbe anlegt, verliert an Überzeugungskraft.",
+      "exampleKo": "논설은 같은 행위를 내부자에게는 실수, 외부자에게는 위반으로 보는 이중 ◯◯를 비판했다.",
+      "exampleDe": "Der Kommentar kritisierte den doppelten Maßstab, dieselbe Handlung bei Personen aus den eigenen Reihen als Fehler, bei Außenstehenden aber als Verstoß zu bewerten.",
       "english": "yardstick",
-      "exampleEn": "Applying different yardsticks inside and outside destroys credibility."
+      "exampleEn": "The editorial criticized a double standard that treats the same act as a mistake when committed by insiders and as a violation when committed by outsiders."
      },
      {
       "dir": "v",
@@ -6308,10 +6308,10 @@
       "col": 2,
       "answer": "대표성",
       "german": "Repräsentativität",
-      "exampleKo": "한 단체의 발언을 모든 이주민의 의견으로 읽기 전에 ◯◯◯을 물어야 합니다.",
-      "exampleDe": "Bevor die Aussage eines Verbands als Meinung aller Zugewanderten gilt, muss seine Repräsentativität geprüft werden.",
+      "exampleKo": "한 단체가 이주민 전체를 대변한다고 보기 전에 누구의 의견이 반영됐는지 따져 ◯◯◯을 평가해야 합니다.",
+      "exampleDe": "Bevor man annimmt, dass ein Verband für alle Zugewanderten spricht, muss geprüft werden, wessen Ansichten er tatsächlich vertritt.",
       "english": "representativeness",
-      "exampleEn": "Before treating one association's statement as the view of all migrants, its representativeness must be examined."
+      "exampleEn": "Before assuming an association speaks for all migrants, we need to assess whose views it actually represents."
      },
      {
       "dir": "h",
@@ -6319,10 +6319,10 @@
       "col": 0,
       "answer": "일관성",
       "german": "Konsistenz",
-      "exampleKo": "같은 행위에 다른 결과가 나오면 ◯◯◯이 깨집니다.",
-      "exampleDe": "Führt dieselbe Handlung zu anderen Ergebnissen, bricht die Konsistenz.",
+      "exampleKo": "같은 위반에 서로 다른 제재가 내려진다면 기준 적용의 ◯◯◯을 점검해야 한다.",
+      "exampleDe": "Wenn dieselbe Handlung zu unterschiedlichen Ergebnissen führt, sind die Entscheidungen inkonsistent.",
       "english": "consistency",
-      "exampleEn": "If the same act yields different outcomes, consistency breaks."
+      "exampleEn": "If the same action leads to different outcomes, the decisions are inconsistent."
      }
     ],
     "pool": [
@@ -6348,21 +6348,21 @@
       "col": 0,
       "answer": "형식적",
       "german": "bloß formal",
-      "exampleKo": "◯◯◯인 이의 창구는 신뢰를 깎습니다.",
-      "exampleDe": "Ein bloß formaler Beschwerdeweg kostet Vertrauen.",
+      "exampleKo": "이의 창구가 ◯◯◯ 절차에 그치면 이용자가 오류를 바로잡기 어렵다.",
+      "exampleDe": "Ist das Beschwerdeverfahren bloße Formsache, können Nutzende Fehler nur schwer korrigieren lassen.",
       "english": "merely formal",
-      "exampleEn": "A merely formal appeals desk costs trust."
+      "exampleEn": "If the appeal process is merely a formality, users may struggle to get errors corrected."
      },
      {
       "dir": "v",
       "row": 1,
       "col": 0,
       "answer": "전형",
-      "german": "Typus / Stereotyp",
-      "exampleKo": "사람을 하나의 ◯◯에 가두면 그 사람의 복잡성이 사라집니다.",
-      "exampleDe": "Wenn wir einen Menschen in einen einzigen Typus pressen, geht seine Vielschichtigkeit verloren.",
-      "english": "type / stereotype",
-      "exampleEn": "When we force people into a single type, we lose their complexity."
+      "german": "typisches Beispiel / Inbegriff",
+      "exampleKo": "이 건물은 그 시대 건축 양식의 ◯◯을 보여 줍니다.",
+      "exampleDe": "Dieses Gebäude ist ein typisches Beispiel für den Baustil jener Zeit.",
+      "english": "typical example / epitome",
+      "exampleEn": "This building is a typical example of the architectural style of its time."
      },
      {
       "dir": "v",
@@ -6370,21 +6370,21 @@
       "col": 2,
       "answer": "자의적",
       "german": "willkürlich",
-      "exampleKo": "◯◯◯인 판단이 끼어들 여지를 줄여야 합니다.",
-      "exampleDe": "Der Spielraum für willkürliche Entscheidungen muss kleiner werden.",
+      "exampleKo": "평가 기준을 공개하면 담당자의 ◯◯◯인 판단이 결과에 미치는 영향을 줄일 수 있다.",
+      "exampleDe": "Die Offenlegung der Bewertungskriterien kann den Einfluss willkürlicher Entscheidungen einzelner Prüfender auf das Ergebnis verringern.",
       "english": "arbitrary",
-      "exampleEn": "The room for arbitrary decisions has to shrink."
+      "exampleEn": "Publishing the assessment criteria can reduce the influence of arbitrary judgments by individual reviewers on the outcome."
      },
      {
       "dir": "h",
       "row": 0,
       "col": 1,
       "answer": "화자",
-      "german": "Erzählstimme",
-      "exampleKo": "◯◯가 누구인지에 따라 같은 장면이 달라집니다.",
-      "exampleDe": "Je nach Erzählstimme sieht dieselbe Szene anders aus.",
-      "english": "narrator",
-      "exampleEn": "Depending on the narrator the same scene looks different."
+      "german": "sprechende Person / Erzählstimme",
+      "exampleKo": "문학 평론은 ◯◯가 바뀔 때 같은 사건의 책임이 누구에게 있는지에 대한 독자의 판단도 달라진다고 분석한다.",
+      "exampleDe": "Die Literaturkritik zeigt, dass ein Wechsel der Erzählstimme auch das Urteil der Lesenden darüber verändert, wer für dasselbe Ereignis verantwortlich ist.",
+      "english": "speaker / narrator",
+      "exampleEn": "The literary analysis finds that a shift in the narrator also changes how readers assign responsibility for the same event."
      }
     ],
     "pool": [
@@ -6411,21 +6411,21 @@
       "col": 2,
       "answer": "소급",
       "german": "Rückwirkung",
-      "exampleKo": "새 기준을 ◯◯ 적용하면 신뢰가 무너집니다.",
-      "exampleDe": "Wird der neue Maßstab mit Rückwirkung angewandt, bricht das Vertrauen.",
+      "exampleKo": "새 제재 기준의 ◯◯ 적용을 논할 때는 이전에 안내한 규칙과의 차이를 고려해야 한다.",
+      "exampleDe": "Wird eine rückwirkende Anwendung neuer Sanktionskriterien erwogen, müssen die Unterschiede zu den zuvor mitgeteilten Regeln berücksichtigt werden.",
       "english": "retroactivity",
-      "exampleEn": "Applying the new standard with retroactivity breaks trust."
+      "exampleEn": "Applying the new standard retroactively undermines trust."
      },
      {
       "dir": "v",
       "row": 0,
       "col": 2,
       "answer": "소명",
-      "german": "Stellungnahme",
-      "exampleKo": "◯◯ 기회를 주지 않은 결정은 다시 봐야 합니다.",
-      "exampleDe": "Eine Entscheidung ohne Gelegenheit zur Stellungnahme muss neu geprüft werden.",
-      "english": "statement of grounds",
-      "exampleEn": "A decision that allowed no statement of grounds has to be reviewed again."
+      "german": "Darlegung des eigenen Standpunkts",
+      "exampleKo": "이용자에게 ◯◯ 기회를 주지 않고 내린 결정은 근거를 다시 검토할 필요가 있다.",
+      "exampleDe": "Wurde entschieden, ohne der betroffenen Person Gelegenheit zur Stellungnahme zu geben, sind die Entscheidungsgründe erneut zu prüfen.",
+      "english": "explanation of one’s case",
+      "exampleEn": "A decision reached without giving the person a chance to explain their case should be reviewed."
      },
      {
       "dir": "h",
@@ -6433,10 +6433,10 @@
       "col": 0,
       "answer": "재명명",
       "german": "Umbenennung",
-      "exampleKo": "◯◯◯이 부담을 덜어 주면 누구의 부담인지 물어요.",
-      "exampleDe": "Mildert die Umbenennung die Last, frage ich, wessen Last das war.",
+      "exampleKo": "해고를 인력 조정으로 바꾸어 부르는 ◯◯◯은 일자리를 잃는 사람의 경험을 가릴 수 있다.",
+      "exampleDe": "Die Umbenennung von Entlassungen in Personalanpassungen kann die Erfahrungen der Menschen verdecken, die ihre Stelle verlieren.",
       "english": "renaming",
-      "exampleEn": "If renaming lightens a burden, I ask whose burden it was."
+      "exampleEn": "Relabeling dismissals as workforce adjustments can obscure the experience of people losing their jobs."
      },
      {
       "dir": "v",
@@ -6444,10 +6444,10 @@
       "col": 0,
       "answer": "재구성",
       "german": "Rekonstruktion",
-      "exampleKo": "기억의 ◯◯◯은 감정 상태를 따라갑니다.",
-      "exampleDe": "Die Rekonstruktion der Erinnerung folgt der Gefühlslage.",
+      "exampleKo": "회고록에서 기억의 ◯◯◯은 당시 사건과 현재의 감정이 만나는 과정으로 나타난다.",
+      "exampleDe": "In den Memoiren erscheint die Rekonstruktion von Erinnerungen als ein Prozess, in dem vergangene Ereignisse und heutige Gefühle aufeinandertreffen.",
       "english": "reconstruction",
-      "exampleEn": "Reconstruction of memory follows one's emotional state."
+      "exampleEn": "In the memoir, the reconstruction of memory appears as a process where past events meet present feelings."
      }
     ],
     "pool": [
@@ -6474,10 +6474,10 @@
       "col": 0,
       "answer": "누적",
       "german": "Kumulierung",
-      "exampleKo": "경미한 위반의 ◯◯을 중대한 위반과 같이 다룹니다.",
-      "exampleDe": "Die Kumulierung leichter Verstöße wird wie ein schwerer behandelt.",
+      "exampleKo": "경미한 위반이 ◯◯됐다는 사실만으로 중대한 위반과 같은 제재를 정당화할 수 있는지는 별도로 따져야 한다.",
+      "exampleDe": "Ob allein die Häufung geringfügiger Verstöße dieselbe Sanktion wie bei einem schweren Verstoß rechtfertigt, muss gesondert geprüft werden.",
       "english": "accumulation",
-      "exampleEn": "The accumulation of minor breaches is treated like a serious one."
+      "exampleEn": "It must be assessed separately whether the accumulation of minor violations alone justifies the same sanction as a serious violation."
      },
      {
       "dir": "v",
@@ -6485,21 +6485,21 @@
       "col": 1,
       "answer": "형식적",
       "german": "bloß formal",
-      "exampleKo": "◯◯◯인 이의 창구는 신뢰를 깎습니다.",
-      "exampleDe": "Ein bloß formaler Beschwerdeweg kostet Vertrauen.",
+      "exampleKo": "이의 창구가 ◯◯◯ 절차에 그치면 이용자가 오류를 바로잡기 어렵다.",
+      "exampleDe": "Ist das Beschwerdeverfahren bloße Formsache, können Nutzende Fehler nur schwer korrigieren lassen.",
       "english": "merely formal",
-      "exampleEn": "A merely formal appeals desk costs trust."
+      "exampleEn": "If the appeal process is merely a formality, users may struggle to get errors corrected."
      },
      {
       "dir": "h",
       "row": 0,
       "col": 0,
       "answer": "전형",
-      "german": "Typus / Stereotyp",
-      "exampleKo": "사람을 하나의 ◯◯에 가두면 그 사람의 복잡성이 사라집니다.",
-      "exampleDe": "Wenn wir einen Menschen in einen einzigen Typus pressen, geht seine Vielschichtigkeit verloren.",
-      "english": "type / stereotype",
-      "exampleEn": "When we force people into a single type, we lose their complexity."
+      "german": "typisches Beispiel / Inbegriff",
+      "exampleKo": "이 건물은 그 시대 건축 양식의 ◯◯을 보여 줍니다.",
+      "exampleDe": "Dieses Gebäude ist ein typisches Beispiel für den Baustil jener Zeit.",
+      "english": "typical example / epitome",
+      "exampleEn": "This building is a typical example of the architectural style of its time."
      }
     ],
     "pool": [
@@ -6524,10 +6524,10 @@
       "col": 0,
       "answer": "이상화",
       "german": "Idealisierung",
-      "exampleKo": "초반의 ◯◯◯가 나중 판단을 어렵게 합니다.",
-      "exampleDe": "Die frühe Idealisierung erschwert das spätere Urteil.",
-      "english": "idealisation",
-      "exampleEn": "Early idealisation makes later judgement harder."
+      "exampleKo": "초반의 ◯◯◯는 인물의 모순이 드러날수록 그를 완벽한 사람으로 기억하던 서술자의 시각을 의심하게 한다.",
+      "exampleDe": "Mit jedem Widerspruch im Verhalten der Figur lässt die anfängliche Idealisierung stärker an der Erzählstimme zweifeln, in deren Erinnerung die Figur vollkommen war.",
+      "english": "idealization",
+      "exampleEn": "The initial idealization invites readers to question the narrator's memory of the character as perfect as the contradictions in the character's behavior come to light."
      },
      {
       "dir": "v",
@@ -6535,21 +6535,21 @@
       "col": 2,
       "answer": "정당화",
       "german": "Rechtfertigung",
-      "exampleKo": "규모를 근거로 삼는 ◯◯◯는 오래가지 못합니다.",
-      "exampleDe": "Eine Rechtfertigung über die schiere Größe hält nicht lange.",
+      "exampleKo": "다수의 지지를 근거로 삼는 ◯◯◯는 주장 자체의 타당성을 입증하지 못한다.",
+      "exampleDe": "Eine Rechtfertigung durch die Zustimmung einer Mehrheit belegt nicht, dass die Behauptung selbst stichhaltig ist.",
       "english": "justification",
-      "exampleEn": "Justification by sheer numbers doesn't last."
+      "exampleEn": "A justification based on sheer scale will not hold up for long."
      },
      {
       "dir": "h",
       "row": 0,
       "col": 1,
       "answer": "단정",
-      "german": "kategorisches Urteil",
-      "exampleKo": "한 장면만 보고 ◯◯을 내리기는 이릅니다.",
-      "exampleDe": "Nach nur einer Szene ein kategorisches Urteil zu fällen, ist verfrüht.",
-      "english": "flat assertion",
-      "exampleEn": "A flat assertion after a single scene is premature."
+      "german": "endgültiges Urteil",
+      "exampleKo": "한 장면만 보고 ◯◯하기는 이릅니다.",
+      "exampleDe": "Bevor man sich anhand einer einzigen Szene ein festes Urteil über den Charakter einer Figur bildet, muss man auch ihr späteres Verhalten betrachten.",
+      "english": "categorical judgment",
+      "exampleEn": "Before drawing a firm conclusion about a character's personality from a single scene, it is necessary to consider how they behave later on."
      }
     ],
     "pool": [
@@ -6575,10 +6575,10 @@
       "col": 0,
       "answer": "대표성",
       "german": "Repräsentativität",
-      "exampleKo": "한 단체의 발언을 모든 이주민의 의견으로 읽기 전에 ◯◯◯을 물어야 합니다.",
-      "exampleDe": "Bevor die Aussage eines Verbands als Meinung aller Zugewanderten gilt, muss seine Repräsentativität geprüft werden.",
+      "exampleKo": "한 단체가 이주민 전체를 대변한다고 보기 전에 누구의 의견이 반영됐는지 따져 ◯◯◯을 평가해야 합니다.",
+      "exampleDe": "Bevor man annimmt, dass ein Verband für alle Zugewanderten spricht, muss geprüft werden, wessen Ansichten er tatsächlich vertritt.",
       "english": "representativeness",
-      "exampleEn": "Before treating one association's statement as the view of all migrants, its representativeness must be examined."
+      "exampleEn": "Before assuming an association speaks for all migrants, we need to assess whose views it actually represents."
      },
      {
       "dir": "v",
@@ -6586,10 +6586,10 @@
       "col": 2,
       "answer": "개연성",
       "german": "Plausibilität",
-      "exampleKo": "이야기의 ◯◯◯과 사실 여부는 다른 문제입니다.",
-      "exampleDe": "Die Plausibilität der Geschichte und ihre Faktenlage sind zweierlei.",
+      "exampleKo": "소설 속 우연한 재회는 앞서 제시된 두 인물의 동선 덕분에 ◯◯◯을 얻는다.",
+      "exampleDe": "Das zufällige Wiedersehen im Roman gewinnt an Plausibilität, weil die Wege der beiden Figuren zuvor nachvollziehbar dargestellt wurden.",
       "english": "plausibility",
-      "exampleEn": "The plausibility of a story and whether it is true are separate questions."
+      "exampleEn": "The chance reunion in the novel becomes plausible because the two characters’ movements were established earlier."
      },
      {
       "dir": "v",
@@ -6597,10 +6597,10 @@
       "col": 0,
       "answer": "잣대",
       "german": "Maßstab",
-      "exampleKo": "안팎에 다른 ◯◯를 대면 설득력이 사라집니다.",
-      "exampleDe": "Wer nach innen und außen verschiedene Maßstäbe anlegt, verliert an Überzeugungskraft.",
+      "exampleKo": "논설은 같은 행위를 내부자에게는 실수, 외부자에게는 위반으로 보는 이중 ◯◯를 비판했다.",
+      "exampleDe": "Der Kommentar kritisierte den doppelten Maßstab, dieselbe Handlung bei Personen aus den eigenen Reihen als Fehler, bei Außenstehenden aber als Verstoß zu bewerten.",
       "english": "yardstick",
-      "exampleEn": "Applying different yardsticks inside and outside destroys credibility."
+      "exampleEn": "The editorial criticized a double standard that treats the same act as a mistake when committed by insiders and as a violation when committed by outsiders."
      }
     ],
     "pool": [
@@ -6626,10 +6626,10 @@
       "col": 2,
       "answer": "재량",
       "german": "Ermessen",
-      "exampleKo": "운영자 ◯◯이 넓을수록 기준을 더 적어야 합니다.",
-      "exampleDe": "Je weiter das Ermessen der Betreibenden reicht, desto mehr Kriterien braucht es.",
+      "exampleKo": "운영자에게 넓은 ◯◯을 주는 규정일수록 판단 기준과 이의 절차를 명확히 해야 한다.",
+      "exampleDe": "Je mehr Ermessen eine Regel den Betreibenden einräumt, desto klarer müssen die Entscheidungskriterien und Einspruchsverfahren sein.",
       "english": "discretion",
-      "exampleEn": "The wider the operator's discretion, the more criteria have to be written down."
+      "exampleEn": "Rules that grant operators broad discretion need especially clear decision criteria and appeal procedures."
      },
      {
       "dir": "v",
@@ -6637,10 +6637,10 @@
       "col": 2,
       "answer": "재구성",
       "german": "Rekonstruktion",
-      "exampleKo": "기억의 ◯◯◯은 감정 상태를 따라갑니다.",
-      "exampleDe": "Die Rekonstruktion der Erinnerung folgt der Gefühlslage.",
+      "exampleKo": "회고록에서 기억의 ◯◯◯은 당시 사건과 현재의 감정이 만나는 과정으로 나타난다.",
+      "exampleDe": "In den Memoiren erscheint die Rekonstruktion von Erinnerungen als ein Prozess, in dem vergangene Ereignisse und heutige Gefühle aufeinandertreffen.",
       "english": "reconstruction",
-      "exampleEn": "Reconstruction of memory follows one's emotional state."
+      "exampleEn": "In the memoir, the reconstruction of memory appears as a process where past events meet present feelings."
      },
      {
       "dir": "h",
@@ -6648,10 +6648,10 @@
       "col": 0,
       "answer": "대표성",
       "german": "Repräsentativität",
-      "exampleKo": "한 단체의 발언을 모든 이주민의 의견으로 읽기 전에 ◯◯◯을 물어야 합니다.",
-      "exampleDe": "Bevor die Aussage eines Verbands als Meinung aller Zugewanderten gilt, muss seine Repräsentativität geprüft werden.",
+      "exampleKo": "한 단체가 이주민 전체를 대변한다고 보기 전에 누구의 의견이 반영됐는지 따져 ◯◯◯을 평가해야 합니다.",
+      "exampleDe": "Bevor man annimmt, dass ein Verband für alle Zugewanderten spricht, muss geprüft werden, wessen Ansichten er tatsächlich vertritt.",
       "english": "representativeness",
-      "exampleEn": "Before treating one association's statement as the view of all migrants, its representativeness must be examined."
+      "exampleEn": "Before assuming an association speaks for all migrants, we need to assess whose views it actually represents."
      }
     ],
     "pool": [
@@ -6677,10 +6677,10 @@
       "col": 0,
       "answer": "함의",
       "german": "Implikation",
-      "exampleKo": "짧은 문장의 ◯◯를 두고 며칠씩 다툽니다.",
-      "exampleDe": "Über die Implikation eines kurzen Satzes wird tagelang gestritten.",
+      "exampleKo": "같은 문장의 ◯◯도 앞뒤 발화와 말한 사람의 위치에 따라 달라질 수 있다.",
+      "exampleDe": "Was derselbe Satz impliziert, kann sich je nach Gesprächsverlauf und sozialer Stellung der sprechenden Person ändern.",
       "english": "implication",
-      "exampleEn": "The implication of one short sentence is argued over for days."
+      "exampleEn": "What the same sentence implies can vary with the surrounding remarks and the speaker's social position."
      },
      {
       "dir": "v",
@@ -6688,10 +6688,10 @@
       "col": 1,
       "answer": "자의적",
       "german": "willkürlich",
-      "exampleKo": "◯◯◯인 판단이 끼어들 여지를 줄여야 합니다.",
-      "exampleDe": "Der Spielraum für willkürliche Entscheidungen muss kleiner werden.",
+      "exampleKo": "평가 기준을 공개하면 담당자의 ◯◯◯인 판단이 결과에 미치는 영향을 줄일 수 있다.",
+      "exampleDe": "Die Offenlegung der Bewertungskriterien kann den Einfluss willkürlicher Entscheidungen einzelner Prüfender auf das Ergebnis verringern.",
       "english": "arbitrary",
-      "exampleEn": "The room for arbitrary decisions has to shrink."
+      "exampleEn": "Publishing the assessment criteria can reduce the influence of arbitrary judgments by individual reviewers on the outcome."
      },
      {
       "dir": "h",
@@ -6699,10 +6699,10 @@
       "col": 1,
       "answer": "적발",
       "german": "Aufdeckung",
-      "exampleKo": "◯◯ 기준이 공개되지 않아 다툼이 생깁니다.",
-      "exampleDe": "Weil die Kriterien der Aufdeckung nicht offenliegen, entsteht Streit.",
+      "exampleKo": "규정 위반 ◯◯에 사용한 기준이 불분명하면 제재의 타당성을 둘러싼 다툼이 생길 수 있다.",
+      "exampleDe": "Sind die Kriterien zur Feststellung eines Regelverstoßes unklar, kann Streit über die Angemessenheit der Sanktion entstehen.",
       "english": "detection",
-      "exampleEn": "Because the detection criteria aren't published, disputes arise."
+      "exampleEn": "Unclear criteria for detecting rule violations may lead to disputes over whether a sanction is justified."
      },
      {
       "dir": "v",
@@ -6710,10 +6710,10 @@
       "col": 2,
       "answer": "발화",
       "german": "Äußerung",
-      "exampleKo": "같은 ◯◯라도 누가 했느냐로 무게가 달라집니다.",
-      "exampleDe": "Dieselbe Äußerung wiegt je nach sprechender Person anders.",
+      "exampleKo": "대화 분석은 같은 ◯◯도 상사가 했는지 동료가 했는지에 따라 요청이나 압박으로 받아들여질 수 있다고 설명한다.",
+      "exampleDe": "Die Gesprächsanalyse zeigt, dass dieselbe Äußerung je nachdem, ob sie von einer vorgesetzten oder gleichgestellten Person stammt, als Bitte oder als Druck verstanden werden kann.",
       "english": "utterance",
-      "exampleEn": "The same utterance carries different weight depending on who said it."
+      "exampleEn": "Conversation analysis shows that the same utterance may sound like a request or pressure depending on whether it comes from a supervisor or a coworker."
      }
     ],
     "pool": [

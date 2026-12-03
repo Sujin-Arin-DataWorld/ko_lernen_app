@@ -5,6 +5,7 @@ from collections import Counter
 
 from tool import build_course_practice_units as practice
 from tool import generate_tts
+from tool.verify_course_level_fit import skill_links
 
 
 class CoursePracticeAuthoringTest(unittest.TestCase):
@@ -17,6 +18,49 @@ class CoursePracticeAuthoringTest(unittest.TestCase):
         cls.gates = {level["id"]: level["gate"]["items"] for level in cls.catalog["levels"]}
         cls.items = [t for u in cls.units.values() for t in u["items"]]
         cls.items.extend(t for gate in cls.gates.values() for t in gate)
+
+    def test_national_standard_repair_points_to_published_actions_and_existing_audio(self):
+        practice_by_unit = practice.read_json(practice.LESSONS / "goal_practice_national.json")
+        additional = {task["id"] for tasks in practice_by_unit.values() for task in tasks}
+        source_turns = set()
+        for unit in self.units.values():
+            sources = [*unit["lessonAudio"]]
+            for task in unit["items"] + unit.get("objectivePractice", []):
+                if task["id"] not in additional:
+                    sources.extend(task.get("audio", []))
+            source_turns.update((line["voice"], line["textKo"]) for line in sources)
+        for gate in self.gates.values():
+            for task in gate:
+                source_turns.update((line["voice"], line["textKo"]) for line in task.get("audio", []))
+        for uid, tasks in practice_by_unit.items():
+            for task in tasks:
+                with self.subTest(activity=task["id"]):
+                    self.assertIn(task, self.units[uid]["objectivePractice"])
+                    self.assertEqual(task["kind"], "selfCheck")
+                    self.assertTrue(task["modelKo"].strip())
+                    for locale in ("ko", "de", "en"):
+                        self.assertTrue(task["prompt"][locale].strip())
+                        self.assertTrue(task["feedback"][locale].strip())
+                    if task["skill"] == "listening":
+                        self.assertTrue(task["audio"])
+                        self.assertFalse(task["sourceKo"])
+                    if task["skill"] == "speaking":
+                        self.assertEqual(task["responseMode"], "recorded")
+                    for line in task.get("audio", []):
+                        self.assertIn((line["voice"], line["textKo"]), source_turns)
+        links = {(r["standard"], r["unit"]): r["primary_skill_items"].split()
+                 for r in skill_links(self.units)}
+        ledger = practice.LESSONS.parent / "validation/national_standard_repair.tsv"
+        with ledger.open(encoding="utf-8", newline="") as stream:
+            rows = list(csv.DictReader(stream, delimiter="\t"))
+        self.assertEqual(len({r["standard_id"] for r in rows}), 51)
+        mapped = set()
+        for row in rows:
+            self.assertTrue(row["remaining_condition_ko"].strip())
+            for uid, aid in zip(row["unit_id"].split(), row["activity_id"].split(), strict=True):
+                self.assertIn(aid, links[row["standard_id"], uid])
+                mapped.add(aid)
+        self.assertTrue(additional <= mapped)
 
     def test_asset_is_current_and_preserves_canonical_order(self):
         self.assertEqual(self.catalog, practice.build())
@@ -108,6 +152,17 @@ class CoursePracticeAuthoringTest(unittest.TestCase):
         self.assertIn(floor["modelKo"], floor["accepted"])
         self.assertEqual(set(floor["accepted"]), {"3층", "3 층"})
 
+    def test_only_reviewed_orders_reach_the_published_course_sentences(self):
+        with (practice.LESSONS / "sentence_game_orders.tsv").open(encoding="utf-8", newline="") as stream:
+            expected = {(r["id"], r["target_ko"], r["alternative_ko"])
+                        for r in csv.DictReader(stream, delimiter="\t")}
+        published = {(s["id"], s["targetKo"], alternative)
+                     for unit in self.units.values() for s in unit.get("sentenceGame", [])
+                     for alternative in s.get("acceptedOrders", [])}
+        self.assertEqual(published, expected)
+        self.assertIn(("L01.U05.satz.expression", "지갑이 어디에 있어요?", "어디에 지갑이 있어요?"), published)
+        self.assertFalse(any(sid == "L05.U04.satz.expression" for sid, _, _ in published))
+
     def test_script_directions_and_dictation_keys_never_become_visible_stimuli(self):
         for task in self.items:
             with self.subTest(id=task["id"]):
@@ -155,6 +210,29 @@ class CoursePracticeAuthoringTest(unittest.TestCase):
             allowed = {voice: set(hashes) for voice, hashes in voices.items()}
             for voice, text in pairs:
                 self.assertIn(generate_tts.cache_sha1(voice, text), allowed[voice], (voice, text))
+
+    def test_historical_dialogue_is_read_and_the_games_practise_modern_speech(self):
+        unit = self.units["L12.U11"]
+        recall = next(task for task in unit["items"] if task["role"] == "recall")
+        self.assertIn("수업용 창작 사극 장면", recall["sourceKo"])
+        self.assertIn("스승: 자네가", recall["sourceKo"])
+        sentence, = unit["sentenceGame"]
+        cloze, = unit["clozeGame"]
+        self.assertEqual(sentence["targetKo"], "그 자료, 직접 가져오셨어요?")
+        self.assertEqual(cloze["sentenceKo"], "그 자료, 직접 ＿＿＿?")
+        self.assertEqual(cloze["answer"], "가져오셨어요")
+        self.assertEqual(cloze["de"], "Haben Sie die Unterlagen selbst mitgebracht?")
+        self.assertEqual(cloze["en"], "Did you bring those documents yourself?")
+        self.assertEqual(set(cloze["distractors"]), {"가져가실래요", "보내드릴까요"})
+        words = practice.read_json(practice.DATA / "course_practice_words.json")
+        self.assertTrue({"자네", "그대"}.isdisjoint(card["ko"] for card in words["L12.U11"]))
+        self.assertIn("제자", unit["wordExamples"])
+        for uid, other in self.units.items():
+            for game in other.get("sentenceGame", []):
+                self.assertNotRegex(game["targetKo"], r"(?<![가-힣])(?:자네|자넨)", uid)
+            for game in other.get("clozeGame", []):
+                for option in [game["answer"], *game["distractors"]]:
+                    self.assertNotRegex(option, r"^(?:자네|자넨)", uid)
 
     def test_unit_games_use_taught_words_and_examples(self):
         words = practice.read_json(practice.DATA / "course_practice_words.json")

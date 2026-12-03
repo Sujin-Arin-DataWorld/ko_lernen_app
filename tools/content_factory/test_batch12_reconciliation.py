@@ -37,23 +37,34 @@ class Batch12ReconciliationTest(unittest.TestCase):
 
     def test_missing_information_does_not_assert_absence_of_remedy_or_deadline(self):
         remedy = self.phrases["smalltalk_c2_0026"]["followUp"]
-        self.assertIn("판단하기", remedy["ko"])
-        self.assertIn("beurteilen", remedy["de"])
-        self.assertIn("judge", remedy["en"])
-        deadline = self.phrases["smalltalk_c2_0027"]["followUp"]
-        self.assertIn("기한을 모르면", deadline["ko"])
-        self.assertIn("Frist nicht kennt", deadline["de"])
-        self.assertIn("don't know the deadline", deadline["en"])
+        self.assertIn("이의가 받아들여진 사례도 있는지", remedy["ko"])
+        self.assertIn("ob Einsprüche tatsächlich schon Erfolg hatten", remedy["de"])
+        self.assertIn("whether any appeals have actually succeeded", remedy["en"])
+        account = self.phrases["smalltalk_c2_0027"]
+        deadline = account["safeAlternativeQuestions"][0]
+        self.assertIn("기한은 안내받으셨어요?", deadline["ko"])
+        self.assertIn("Frist für den Einspruch genannt?", deadline["de"])
+        self.assertIn("told a deadline for appealing?", deadline["en"])
+        follow = account["followUp"]
+        self.assertIn("어떤 행동을", follow["ko"])
+        self.assertIn("welches Verhalten", follow["de"])
+        self.assertIn("which action", follow["en"])
 
-    def test_copy_keeps_emphasis_worry_and_close_friend_address(self):
+    def test_copy_keeps_emphasis_workload_and_close_friend_address(self):
         sample = self.phrases["smalltalk_c1_0025"]
         self.assertNotIn("영상 주장은", sample["ko"])
         self.assertNotIn("weitreichend", sample["reply"]["de"])
         self.assertNotIn("sweeping", sample["reply"]["en"])
         workload = self.phrases["smalltalk_c1_0029"]
         self.assertIn("wechseln sich", workload["de"])
-        self.assertIn("Sorgen", workload["followUp"]["de"])
-        self.assertIn("worried", workload["followUp"]["en"])
+        revision = next(row for row in promoted._json(ROOT / editorial.BRANCH_SUCCESSOR_REF)["entries"]
+                        if row["id"] == workload["id"])
+        self.assertIn("Sorgen", revision["before"]["followUp"]["de"])
+        self.assertIn("worried", revision["before"]["followUp"]["en"])
+        self.assertEqual(workload["followUp"], revision["after"]["followUp"])
+        self.assertIn("두 분이서", workload["followUp"]["ko"])
+        self.assertIn("nur zu zweit", workload["followUp"]["de"])
+        self.assertIn("just the two of you", workload["followUp"]["en"])
         friend = self.phrases["smalltalk_c2_0029"]
         self.assertEqual("close_friend", friend["relationshipContext"])
         self.assertIn("deiner Meinung nach", friend["de"])
@@ -78,6 +89,7 @@ class Batch12ReconciliationTest(unittest.TestCase):
         manifest = promoted._json(MANIFEST)
         levels = relevel_ledger.load_ledger(ROOT / "tools/content_factory/relevel_ledger.json")
         revisions = promoted._copy_revisions(root=ROOT, manifest_path=MANIFEST)
+        entries = promoted.course_content_revisions.read(ROOT)
         paths = {"smalltalk": ("assets/data/smalltalk.json", "phrases"),
                  "cloze": ("assets/data/cloze.json", "items"),
                  "satz": ("assets/data/satz_sentences.json", "items")}
@@ -90,7 +102,8 @@ class Batch12ReconciliationTest(unittest.TestCase):
             path, key = paths[kind]
             draft = next(r for r in promoted._json(ROOT / artifact["draft"])[key] if r["id"] == ident)
             live = next(r for r in promoted._json(ROOT / path)[key] if r["id"] == ident)
-            compared = promoted._relevel_normalized_live(kind, ident, live, draft, levels)
+            previous = promoted.course_content_revisions.predecessor(kind, live, entries)
+            compared = promoted._relevel_normalized_live(kind, ident, previous, draft, levels)
             with self.subTest(id=ident):
                 self.assertEqual(item["beforeSha256"], promoted._fingerprint(draft))
                 entry = editorial.revisions().get(ident) if kind == "smalltalk" else None
@@ -122,8 +135,9 @@ class Batch12ReconciliationTest(unittest.TestCase):
         satz = next(r for r in promoted._json(ROOT / "assets/data/satz_sentences.json")["items"] if r["id"] == "satz_c2_0221")
         with (ROOT / "assets/data/korean_vocab.csv").open(encoding="utf-8-sig", newline="") as stream:
             vocab = next(r for r in csv.DictReader(stream) if r["id"] == "vocab_c2_0215")
-        self.assertEqual("비난", cloze["answer"])
-        self.assertEqual(cloze["answer"], satz["vocabKo"])
+        self.assertEqual("비난", vocab["korean"])
+        self.assertEqual(vocab["korean"], satz["vocabKo"])
+        self.assertEqual(vocab["korean"] + "이", cloze["answer"])
         for c, s, v in (("fullKo", "targetKo", "example_korean"),
                         ("de", "promptDe", "example_german"), ("en", "promptEn", "example_english")):
             self.assertEqual(cloze[c], satz[s])

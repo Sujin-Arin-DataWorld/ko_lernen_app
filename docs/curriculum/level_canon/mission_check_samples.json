@@ -6,7 +6,7 @@
       "prompt": {
         "ko": "한국어 책은 몇 층에 있어요?",
         "de": "Welche Etage ist auf dem Schild für das Koreanischbuch angegeben?",
-        "en": "Which floor is the Korean book on?"
+        "en": "Which floor is the Korean textbook on?"
       },
       "sampleAnswerKo": "삼 층에 있어요.",
       "feedback": {
@@ -407,18 +407,20 @@
     "comprehension": {
       "skill": "reading",
       "prompt": {
-        "ko": "운영안에서 이미 시행하는 것과 검토 중인 것을 가르세요. 상인과 운영사는 각각 무엇을 우려하며, 부기에서 측정하지 않았다고 밝힌 영향은 무엇인가요?",
-        "de": "Was gilt laut Entwurf schon, was ist noch offen? Welche Bedenken haben Händler und Betreiber jeweils, und welche Auswirkung wurde laut Anmerkung noch nicht untersucht?",
-        "en": "What is already in place under the draft, and what is still under discussion? What does each side fear, and which effect does the note say has yet to be measured?"
+        "ko": "현행 방침과 아직 검토 중인 조치를 가르세요. 상인과 운영사는 각각 무엇을 우려하나요? 부기에 따르면 이용자의 어떤 행동을 아직 조사하지 않았나요?",
+        "de": "Was gilt bereits, und was wird noch geprüft? Welche Bedenken haben Händler und Betreiber? Welches Verhalten der Nutzer wurde laut Anmerkung noch nicht untersucht?",
+        "en": "Which policy is in effect, and what is still under review? What concerns does each side raise? According to the note, what user behavior has yet to be studied?"
       },
-      "sampleAnswerKo": "자체 상품의 우선 노출은 현행 방식이고, 순위 근거의 공개 범위는 검토 중이다. 상인은 순위가 불투명한 점을, 운영사는 순위가 조작될 가능성을 우려한다. 노출 순서가 이용자의 구매 선택을 얼마나 바꾸는지는 조사하지 않았다.",
+      "sampleAnswerKo": "자체 상품의 우선 노출은 현행 방식이고, 순위 근거의 공개 범위는 검토 중이다. 상인은 순위가 불투명한 점을, 운영사는 순위가 조작될 가능성을 우려한다. 이용자가 두 상품을 어떻게 비교하는지는 아직 조사하지 않았다.",
       "feedback": {
         "ko": "제1항의 현행 방식, 제2항의 양측 의견과 미결 사항, 부기의 조사 공백을 각각 찾아보세요. 상인의 요구를 확정한 규정으로 읽지 않도록 해요.",
         "de": "Unterscheide die bestehende Regel in Abschnitt 1, die Positionen und die offene Frage in Abschnitt 2 sowie die Forschungslücke in der Anmerkung. Die Forderung der Händler ist noch kein Beschluss.",
         "en": "Distinguish current practice in section 1, the positions and open question in section 2, and the missing evidence in the note. The merchants’ request has yet to be adopted."
       },
       "choicePrompt": {
-        "en": "What is already happening, and which disclosure rule is still under consideration? What concerns does each side raise? Which effect hasn’t been measured, according to the note?"
+        "ko": "현행 방침과 아직 검토 중인 조치를 가르세요. 상인과 운영사는 각각 무엇을 우려하나요? 부기에 따르면 이용자의 어떤 행동을 아직 조사하지 않았나요?",
+        "de": "Was gilt bereits, und was wird noch geprüft? Welche Bedenken haben Händler und Betreiber? Welches Verhalten der Nutzer wurde laut Anmerkung noch nicht untersucht?",
+        "en": "Which policy is in effect, and what is still under review? What concerns does each side raise? According to the note, what user behavior has yet to be studied?"
       }
     },
     "production": {

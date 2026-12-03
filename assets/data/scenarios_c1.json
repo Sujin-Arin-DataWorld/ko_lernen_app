@@ -201,7 +201,8 @@
               "퇴근 뒤 메시지가 오면 급한 건지 내일 봐도 되는 건지 모르겠어요.",
               "시차가 있는 팀과 일해서 발송 시간을 제한하기는 어렵습니다.",
               "퇴근 후에 연락을 보내는 것과 바로 답해야 한다고 기대하는 것은 구분할 필요가 있어요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -406,7 +407,8 @@
               "기술 설명을 길게 넣으면 지원자가 더 혼란스러울 수 있어요.",
               "모델 구조를 전부 공개하지 않더라도 무엇이 평가되고 누가 최종 판단하는지는 알려야 합니다.",
               "표정과 목소리도 평가하는지 묻는 지원자가 많습니다."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -611,7 +613,8 @@
               "자동 자막은 짧고 읽기 쉬워졌는데 무엇이 문제야?",
               "원문은 ‘주민들한테 들었는데 그런 것 같아요’라고 했어요.",
               "자막은 ‘그렇습니다’로 끝나 있네."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -827,7 +830,8 @@
               "이름과 이메일을 받지 않으니 익명 설문이라고 안내해도 되겠죠?",
               "이 조합이면 이름을 받지 않아도 누군지 짐작할 수 있습니다.",
               "직급과 근속연수는 분석에 필요한 정보인데 어떻게 하죠?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -905,7 +909,7 @@
           "korean": "최초 게시 계정과 원본 파일, 촬영 시점을 확인 중이라는 상태까지입니다.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Gesichert ist nur, dass wir Erstveröffentlichung, Originaldatei und Aufnahmezeit prüfen.",
+            "de": "Bislang steht nur fest, dass wir prüfen, welches Konto den Inhalt zuerst veröffentlicht hat, wie die Originaldatei aussieht und wann die Aufnahme entstand.",
             "en": "Only that we're checking the first posting account, original file, and recording date."
           }
         }
@@ -963,7 +967,7 @@
         {
           "speaker": "user",
           "ko": "최초 게시 계정과 원본 파일, 촬영 시점을 확인 중이라는 상태까지입니다.",
-          "de": "Gesichert ist nur, dass wir Erstveröffentlichung, Originaldatei und Aufnahmezeit prüfen.",
+          "de": "Bislang steht nur fest, dass wir prüfen, welches Konto den Inhalt zuerst veröffentlicht hat, wie die Originaldatei aussieht und wann die Aufnahme entstand.",
           "en": "Only that we're checking the first posting account, original file, and recording date."
         }
       ],
@@ -1026,13 +1030,14 @@
           "data": {
             "targetKo": "최초 게시 계정과 원본 파일, 촬영 시점을 확인 중이라는 상태까지입니다.",
             "audioKo": "최초 게시 계정과 원본 파일, 촬영 시점을 확인 중이라는 상태까지입니다.",
-            "promptDe": "Gesichert ist nur, dass wir Erstveröffentlichung, Originaldatei und Aufnahmezeit prüfen.",
+            "promptDe": "Bislang steht nur fest, dass wir prüfen, welches Konto den Inhalt zuerst veröffentlicht hat, wie die Originaldatei aussieht und wann die Aufnahme entstand.",
             "promptEn": "Only that we're checking the first posting account, original file, and recording date.",
             "distractors": [
               "영상이 이미 크게 퍼졌으니 발언 내용을 중심으로 기사를 내죠.",
               "영상이 퍼지고 있다는 사실과 영상 내용이 사실이라는 판단은 분리해야 합니다.",
               "그렇다고 아무 기사도 내지 않으면 오히려 소문만 커질 수 있어요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1238,7 +1243,8 @@
               "‘빠른 배달’ 배지는 고객이 가게를 빨리 고르게 하고 주문도 늘렸습니다.",
               "그 시간 안에 가려다 인도로 올라오는 오토바이를 자주 봤어요.",
               "안전 문제를 개인의 주의만으로 설명하면 배달 시간을 압박하는 구조가 보이지 않습니다."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1443,7 +1449,8 @@
               "팬들이 자발적으로 올린 번역이니 공식 자막에 일부 활용해도 되지 않을까요?",
               "자발적으로 참여했다는 이유로 번역 노동이 보이지 않아도 되는 것은 아닙니다.",
               "실명을 공개하고 싶지 않은 사람도 있을 텐데요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1649,7 +1656,8 @@
               "홍보 이후 방문객과 카드 매출이 모두 늘었습니다.",
               "매출은 늘었지만 옆 가게는 임대료를 못 견디고 지난달에 나갔어요.",
               "사람이 많이 찾게 된 성과와 오래 있던 가게가 밀려나는 문제는 동시에 일어날 수 있습니다."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1728,8 +1736,8 @@
           "korean": "운영 시간을 늘리고 경사로가 있는 곳을 먼저 알려 주는 게 더 도움이 됩니다.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Längere Öffnungszeiten und klare Hinweise auf barrierefreie Orte würden mir mehr helfen.",
-            "en": "Longer hours and clear directions to accessible locations would help more."
+            "de": "Längere Öffnungszeiten würden mehr helfen. Nennen Sie uns bitte zuerst die Standorte mit Rampe.",
+            "en": "Longer hours would help more. Please tell us first which locations have ramps."
           }
         }
       ],
@@ -1786,8 +1794,8 @@
         {
           "speaker": "resident",
           "ko": "운영 시간을 늘리고 경사로가 있는 곳을 먼저 알려 주는 게 더 도움이 됩니다.",
-          "de": "Längere Öffnungszeiten und klare Hinweise auf barrierefreie Orte würden mir mehr helfen.",
-          "en": "Longer hours and clear directions to accessible locations would help more."
+          "de": "Längere Öffnungszeiten würden mehr helfen. Nennen Sie uns bitte zuerst die Standorte mit Rampe.",
+          "en": "Longer hours would help more. Please tell us first which locations have ramps."
         }
       ],
       "quests": [
@@ -1855,7 +1863,8 @@
               "이 지역은 기준보다 많은 폭염 쉼터를 운영하고 있습니다.",
               "가까운 곳은 계단뿐이고, 경사로가 있는 곳은 제가 갈 때 이미 닫혀요.",
               "쉼터가 있다는 것과 실제로 이용할 수 있다는 것은 같은 말이 아닙니다."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1933,7 +1942,7 @@
           "korean": "좋습니다. 평균 시간뿐 아니라 주문 포기율이 줄어드는지도 보겠습니다.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Gut. Dann messen wir neben der Wartezeit auch, ob weniger Bestellungen abgebrochen werden.",
+            "de": "Gut. Wir prüfen, ob neben der durchschnittlichen Wartezeit auch die Abbruchquote bei Bestellungen sinkt.",
             "en": "Good. We'll measure whether abandonment falls, not just average wait time."
           }
         }
@@ -1991,7 +2000,7 @@
         {
           "speaker": "user",
           "ko": "좋습니다. 평균 시간뿐 아니라 주문 포기율이 줄어드는지도 보겠습니다.",
-          "de": "Gut. Dann messen wir neben der Wartezeit auch, ob weniger Bestellungen abgebrochen werden.",
+          "de": "Gut. Wir prüfen, ob neben der durchschnittlichen Wartezeit auch die Abbruchquote bei Bestellungen sinkt.",
           "en": "Good. We'll measure whether abandonment falls, not just average wait time."
         }
       ],
@@ -2054,13 +2063,14 @@
           "data": {
             "targetKo": "좋습니다. 평균 시간뿐 아니라 주문 포기율이 줄어드는지도 보겠습니다.",
             "audioKo": "좋습니다. 평균 시간뿐 아니라 주문 포기율이 줄어드는지도 보겠습니다.",
-            "promptDe": "Gut. Dann messen wir neben der Wartezeit auch, ob weniger Bestellungen abgebrochen werden.",
+            "promptDe": "Gut. Wir prüfen, ob neben der durchschnittlichen Wartezeit auch die Abbruchquote bei Bestellungen sinkt.",
             "promptEn": "Good. We'll measure whether abandonment falls, not just average wait time.",
             "distractors": [
               "무인 주문 전환 뒤 평균 대기 시간이 2분 줄었습니다.",
               "평균 대기 시간이 줄었어도 주문을 포기한 사람이 늘었다면 효율이 모두에게 좋아진 것은 아닙니다.",
               "도움 요청이 늘어난 건 초기 적응 문제일 수도 있어요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2265,7 +2275,8 @@
               "설명문은 짧아야 해서 이 도구가 생활을 편리하게 했다는 점만 남겼습니다.",
               "발전의 상징이라는 설명만 남기면 그 과정에서 밀려난 사람들의 경험이 보이지 않습니다.",
               "모든 구술 기록을 본문에 넣을 공간은 없습니다."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2471,7 +2482,8 @@
               "야간 영업 이후 매출과 고용이 늘어 영업시간을 줄이기는 어렵습니다.",
               "혜택은 넓게 생기는데 귀가 소음과 쓰레기는 저희 골목에 몰립니다.",
               "영업시간만 줄이면 소음이 다른 골목으로 이동할 가능성도 있습니다."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2549,8 +2561,8 @@
           "korean": "좋아요. 원문 공개와 별개로 검토 상태를 먼저 보여 주는 방안도 넣죠.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Gut. Dann prüfen wir auch eine Statusanzeige, unabhängig von der späteren Freigabe des Textes.",
-            "en": "Good. Let's include a review-status notice separate from whether the full post is restored."
+            "de": "Gut. Nehmen wir auch den Vorschlag auf, zuerst den Prüfstatus anzuzeigen, unabhängig davon, ob der ursprüngliche Beitrag wieder sichtbar wird.",
+            "en": "Good. Let's also include the option of showing the review status first, whether or not the original post is restored."
           }
         }
       ],
@@ -2607,8 +2619,8 @@
         {
           "speaker": "user",
           "ko": "좋아요. 원문 공개와 별개로 검토 상태를 먼저 보여 주는 방안도 넣죠.",
-          "de": "Gut. Dann prüfen wir auch eine Statusanzeige, unabhängig von der späteren Freigabe des Textes.",
-          "en": "Good. Let's include a review-status notice separate from whether the full post is restored."
+          "de": "Gut. Nehmen wir auch den Vorschlag auf, zuerst den Prüfstatus anzuzeigen, unabhängig davon, ob der ursprüngliche Beitrag wieder sichtbar wird.",
+          "en": "Good. Let's also include the option of showing the review status first, whether or not the original post is restored."
         }
       ],
       "quests": [
@@ -2670,13 +2682,14 @@
           "data": {
             "targetKo": "좋아요. 원문 공개와 별개로 검토 상태를 먼저 보여 주는 방안도 넣죠.",
             "audioKo": "좋아요. 원문 공개와 별개로 검토 상태를 먼저 보여 주는 방안도 넣죠.",
-            "promptDe": "Gut. Dann prüfen wir auch eine Statusanzeige, unabhängig von der späteren Freigabe des Textes.",
-            "promptEn": "Good. Let's include a review-status notice separate from whether the full post is restored.",
+            "promptDe": "Gut. Nehmen wir auch den Vorschlag auf, zuerst den Prüfstatus anzuzeigen, unabhängig davon, ob der ursprüngliche Beitrag wieder sichtbar wird.",
+            "promptEn": "Good. Let's also include the option of showing the review status first, whether or not the original post is restored.",
             "distractors": [
               "표현이 거칠었던 건 인정하지만 계좌와 피해 방식까지 전부 가려졌어요.",
               "필터가 필요한 이유와 잘못 숨겨졌을 때 다시 볼 수 있는 길은 함께 마련돼야 합니다.",
               "모든 글을 사람이 보면 처리 속도가 너무 느려지지 않나요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2755,7 +2768,7 @@
           "korean": "어떤 집단의 응답이 비어 있는지도 결과와 함께 공개해 주세요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Bitte weisen Sie bei den Ergebnissen auch aus, welche Gruppen kaum vertreten sind.",
+            "de": "Bitte veröffentlichen Sie zusammen mit den Ergebnissen auch, aus welchen Gruppen gar keine Antworten eingegangen sind.",
             "en": "Please publish which groups are missing alongside the results."
           }
         }
@@ -2813,7 +2826,7 @@
         {
           "speaker": "resident",
           "ko": "어떤 집단의 응답이 비어 있는지도 결과와 함께 공개해 주세요.",
-          "de": "Bitte weisen Sie bei den Ergebnissen auch aus, welche Gruppen kaum vertreten sind.",
+          "de": "Bitte veröffentlichen Sie zusammen mit den Ergebnissen auch, aus welchen Gruppen gar keine Antworten eingegangen sind.",
           "en": "Please publish which groups are missing alongside the results."
         }
       ],
@@ -2882,7 +2895,8 @@
               "설문 응답이 천 건을 넘어서 참여는 충분했다고 보고 있습니다.",
               "응답 수가 많다는 사실만으로 지역 전체의 의견을 대표한다고 보기는 어렵습니다.",
               "저희 건물에서는 설문이 있다는 걸 모르는 세입자도 많았어요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2960,7 +2974,7 @@
           "korean": "좋아요. 제목을 바꾸고 발표 끝에 다른 지역과의 비교가 필요하다고 밝히죠.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Gut. Wir ändern den Titel und nennen am Ende den Bedarf an Vergleichen mit anderen Vierteln.",
+            "de": "Gut. Wir ändern den Titel und weisen am Ende darauf hin, dass ein Vergleich mit anderen Gebieten nötig ist.",
             "en": "Good. Let's change the title and state that comparison with other areas is needed."
           }
         }
@@ -3018,7 +3032,7 @@
         {
           "speaker": "professor",
           "ko": "좋아요. 제목을 바꾸고 발표 끝에 다른 지역과의 비교가 필요하다고 밝히죠.",
-          "de": "Gut. Wir ändern den Titel und nennen am Ende den Bedarf an Vergleichen mit anderen Vierteln.",
+          "de": "Gut. Wir ändern den Titel und weisen am Ende darauf hin, dass ein Vergleich mit anderen Gebieten nötig ist.",
           "en": "Good. Let's change the title and state that comparison with other areas is needed."
         }
       ],
@@ -3087,7 +3101,8 @@
               "‘도시 청년의 주거 인식이 바뀌었다’는 제목이 관심을 끌기는 합니다.",
               "하지만 이 자료로 도시 전체의 변화를 말하기에는 범위가 좁습니다.",
               "제목을 너무 좁히면 연구의 의미가 약해 보이지 않을까요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3293,7 +3308,8 @@
               "수업 시작 전에 휴대폰을 모두 걷으면 집중 문제가 줄어들 겁니다.",
               "저는 혈당을 확인하는 앱을 써서 휴대폰이 필요해요.",
               "집중을 높이겠다는 목적은 타당하지만 일괄 수거가 유일한 방법인지는 따져 봐야 합니다."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3498,7 +3514,8 @@
               "젊은 관객에게 닿으려면 도입부를 줄이고 후렴을 더 강하게 만들면 어떨까요?",
               "새롭게 해석하는 건 가능하지만 원래 형식처럼 보이게 하면 오해가 생길 수 있어요.",
               "영상 안에서 설명을 길게 하면 흐름이 끊길 것 같아요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3704,7 +3721,8 @@
               "시안 반응이 좋아서 이 이미지를 최종 캠페인에도 쓰고 싶습니다.",
               "특정 작가의 최근 작품과 너무 비슷하다는 의견이 있습니다.",
               "사용한 도구의 학습 데이터와 상업 이용 조건을 팀에서 확인했나요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3910,7 +3928,8 @@
               "업무표를 보면 세 사람의 산출물 수는 거의 같습니다.",
               "산출물만 보면 비슷하지만 조정 업무는 계속 한 사람에게 몰렸어요.",
               "회의록과 일정 확인은 표에 없어서 저도 얼마나 많은지 몰랐어요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -4115,7 +4134,8 @@
               "조건을 줄이면 정확성이 떨어질 수 있어서 원문을 유지해야 합니다.",
               "조건을 삭제하자는 게 아니라 사용자가 판단하는 순서대로 다시 보여 주자는 뜻입니다.",
               "예를 들면 어떤 흐름인가요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -4315,7 +4335,9 @@
             "distractors": [
               "크리스마스 마켓이",
               "운행을"
-            ]
+            ],
+            "audioKo": "그 정도의 동기는 다음 약속을 잡기에 충분하지.",
+            "matchRecordingOrder": true
           }
         },
         {
@@ -4503,7 +4525,7 @@
             "audioKo": "불확실한 수치를 확정된 것처럼 보여줄 바에야 범위로 제시하는 게 낫습니다.",
             "options": [
               {
-                "de": "Bevor wir unsichere Zahlen als endgültig zeigen, stellen wir sie besser als Spanne dar.",
+                "de": "Statt unsichere Zahlen als endgültig darzustellen, sollten wir lieber eine Spanne angeben.",
                 "en": "Rather than show uncertain figures as if they were final, it's better to present a range."
               },
               {
@@ -4555,7 +4577,9 @@
             "distractors": [
               "예측치",
               "고객사"
-            ]
+            ],
+            "audioKo": "네, 표본 크기도 같이 밝혀서 근거를 분명히 하겠습니다.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -4731,8 +4755,8 @@
             "audioKo": "부장님이 승인하지 않는 한 전체 폴더는 열어 드릴 수 없습니다.",
             "options": [
               {
-                "de": "Solange der Abteilungsleiter nicht zustimmt, kann ich Ihnen den ganzen Ordner nicht öffnen.",
-                "en": "Unless the department head approves it, I can't open the whole folder for you."
+                "de": "Solange der Abteilungsleiter nicht zustimmt, kann ich Ihnen keinen Zugriff auf den gesamten Ordner geben.",
+                "en": "Unless the department head approves it, I can't grant you access to the entire folder."
               },
               {
                 "de": "Für die Vorbereitung der Kampagne brauche ich Zugriff auf den Vertragsordner.",
@@ -4783,7 +4807,9 @@
             "distractors": [
               "접근",
               "계약서"
-            ]
+            ],
+            "audioKo": "네. 가능하면 오후까지 검토 결과를 따로 보내 드리겠습니다.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -4909,8 +4935,8 @@
         {
           "speaker": "user",
           "ko": "화난 고객을 진정시키느라 회의 시간을 넘긴 나머지 다른 업무가 밀린 적도 많습니다.",
-          "de": "Weil Gespräche mit verärgerten Kunden oft länger dauern als geplant, ist andere Arbeit schon öfter liegen geblieben.",
-          "en": "I've often had other work pile up because dealing with angry customers took longer than planned."
+          "de": "Weil ich verärgerte Kunden beruhigen musste, habe ich oft die Besprechungszeit überschritten und andere Aufgaben sind liegen geblieben.",
+          "en": "I've often run past the allotted meeting time calming upset customers, leaving other work to pile up."
         },
         {
           "speaker": "manager",
@@ -5003,7 +5029,9 @@
             "distractors": [
               "실적표",
               "평가표"
-            ]
+            ],
+            "audioKo": "항의 응대 건수만이라도 따로 기록하면 좋겠습니다.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -5198,20 +5226,20 @@
           "id": "quest_c1_w10_conflict_interest_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Diese Bewerberin hat zwar wenig Erfahrung, aber die Qualität ihrer letzten Publikation ist hoch.",
-            "promptEn": "This applicant has little experience, while the quality of her recent paper is high.",
+            "promptDe": "Ja, das sehe ich genauso. Bei den übrigen vier Bewerbungen möchte ich aber weiter mitwirken.",
+            "promptEn": "Yes, I agree. But I'd still like to take part in the other four.",
             "options": [
               {
-                "ko": "이 지원자는 경력은 짧은 한편 최근 발표한 논문의 질은 높습니다."
+                "ko": "네, 저도 같은 생각입니다. 다만 나머지 네 건은 계속 참여하고 싶습니다."
               },
               {
                 "ko": "시작하기 전에 말씀드릴 게 있습니다."
               },
               {
-                "ko": "네, 말씀하세요."
+                "ko": "지원자 중 한 명이 예전에 같이 연구했던 후배입니다."
               },
               {
-                "ko": "그 부분은 기록해 두고 다른 위원들과 같이 논의하겠습니다."
+                "ko": "네, 그 지원자 관련 자료에서는 빠지고 나머지 네 건은 같은 기준으로 검토하겠습니다."
               }
             ],
             "correctIndex": 0
@@ -5227,7 +5255,9 @@
             "distractors": [
               "지원자",
               "심사"
-            ]
+            ],
+            "audioKo": "네, 저도 같은 생각입니다. 다만 나머지 네 건은 계속 참여하고 싶습니다.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -5429,20 +5459,20 @@
           "id": "quest_c1_w10_clinical_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Auch wenn man dieses Ergebnis berücksichtigt, kann man sich wohl nicht ganz beruhigt fühlen.",
-            "promptEn": "Even taking that result into account, it's probably not quite reassuring.",
+            "promptDe": "Ich möchte auch vorab wissen, wie das Verfahren aussieht, falls ich die Teilnahme später beenden möchte.",
+            "promptEn": "I would also like to know in advance what the process is if I later want to stop participating.",
             "options": [
               {
-                "ko": "그 결과를 감안하더라도 안심할 수 있는 건 아니겠죠."
+                "ko": "참여를 시작한 뒤 그만두고 싶을 때의 절차도 미리 알고 싶습니다."
               },
               {
-                "ko": "부작용은 어느 정도로 알려져 있나요?"
+                "ko": "참여를 결정하기 전에 알려진 위험과 아직 불확실한 점을 확인하고 싶습니다."
               },
               {
-                "ko": "맞습니다. 장기 부작용은 아직 다 파악되지 않았습니다."
+                "ko": "참여하지 않을 경우의 진료 선택지도 제 담당 의료진과 확인할 수 있을까요?"
               },
               {
-                "ko": "네, 기존 치료법도 그대로 선택하실 수 있습니다."
+                "ko": "이 연구는 새로운 약물의 효과를 확인하는 임상시험입니다."
               }
             ],
             "correctIndex": 0
@@ -5458,7 +5488,9 @@
             "distractors": [
               "불확실한",
               "연구 기준"
-            ]
+            ],
+            "audioKo": "중단과 이후 진료에 관한 절차는 동의 설명서에 적혀 있습니다.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -5686,7 +5718,9 @@
             "distractors": [
               "응답자",
               "연령대"
-            ]
+            ],
+            "audioKo": "한계를 먼저 밝히고 나서 결과를 제시하는 순서가 낫겠습니다.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -5855,7 +5889,7 @@
             "options": [
               {
                 "de": "Die Struktur des Berichts und die Begründungen sind gut ausgearbeitet.",
-                "en": "Given that this is your very first report done solo, this turned out quite well."
+                "en": "The report is well structured and its supporting reasoning is clear."
               },
               {
                 "de": "Hätten Sie kurz Zeit, uns gemeinsam einen Bericht anzusehen?",
@@ -5877,8 +5911,8 @@
           "id": "quest_c1_w10_facework_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Fehler muss man ansprechen, bevor man weitermacht, aber das heißt nicht, dass ich weniger von Ihren Fähigkeiten halte.",
-            "promptEn": "Mistakes need to be addressed before moving on, but that doesn't mean I think less of your ability.",
+            "promptDe": "Wenn wir nur diese Zahl korrekt abgleichen, wird der gesamte Bericht verlässlicher.",
+            "promptEn": "If we verify this one figure accurately, the whole report will be more reliable.",
             "options": [
               {
                 "ko": "이 수치만 정확히 맞추면 보고서 전체의 신뢰도가 높아집니다."
@@ -5906,7 +5940,9 @@
             "distractors": [
               "보고서",
               "수치"
-            ]
+            ],
+            "audioKo": "다음 제출 전에는 표의 원자료를 한 번 더 대조해 보세요. 필요하면 제가 같이 보겠습니다.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -6052,7 +6088,7 @@
           "speaker": "user",
           "ko": "서운했다는 말, 이제라도 해 줘서 고마워.",
           "de": "Danke, dass du mir wenigstens jetzt sagst, dass du enttäuscht warst.",
-          "en": "Thanks for telling me now, even if it took a while."
+          "en": "Thanks for telling me you felt hurt, even if it's only now."
         },
         {
           "speaker": "hyuna",
@@ -6093,8 +6129,8 @@
             "audioKo": "이번엔 내가 서운한 소리를 듣는 한이 있어도 솔직하게 다 말할게.",
             "options": [
               {
-                "de": "Diesmal sage ich alles ehrlich, selbst wenn ich dafür hören muss, dass du enttäuscht bist.",
-                "en": "This time I'll say everything honestly, even if it means hearing that you're upset with me."
+                "de": "Diesmal sage ich alles ehrlich, auch wenn ich mir dafür etwas anhören muss.",
+                "en": "This time I'm going to be honest, even if I have to hear some hard things in return."
               },
               {
                 "de": "Lange nicht gesehen. In letzter Zeit haben wir uns kaum gemeldet.",
@@ -6102,7 +6138,7 @@
               },
               {
                 "de": "Du bist doch immer beschäftigt. Ich verstehe das schon, aber manchmal bin ich trotzdem enttäuscht.",
-                "en": "You're always busy. I get it, but sometimes it still makes me a little hurt."
+                "en": "You're always busy. I get it, but sometimes I still feel hurt."
               },
               {
                 "de": "Und weißt du, dass ich in letzter Zeit jedes Mal das Essen bezahlt habe?",
@@ -6116,7 +6152,7 @@
           "id": "quest_c1_w10_friends_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Gut, dann sage ich auch ehrlich: Mir geht es finanziell gerade etwas knapp.",
+            "promptDe": "Gut, dann sage ich auch ehrlich: Finanziell ist es bei mir gerade etwas eng.",
             "promptEn": "Okay, then I'll be honest too. Money's been a bit tight for me lately.",
             "options": [
               {
@@ -6145,7 +6181,9 @@
             "distractors": [
               "밥값",
               "형편"
-            ]
+            ],
+            "audioKo": "우리가 이렇게 솔직하게 얘기한 적이 없었다고 해도 과언이 아니야.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -6284,7 +6322,7 @@
         {
           "speaker": "user",
           "ko": "응, 애정이 있으니까 그런 것도 괜찮다고 생각한 것 같아.",
-          "de": "Ja, ich glaube, die Person dachte, das sei okay, weil sie den Künstler so gern mag.",
+          "de": "Ja, ich glaube, der Fan fand das in Ordnung, weil er die Person so gern mag.",
           "en": "Yeah, I think they figured it was okay because they're such a big fan."
         },
         {
@@ -6315,7 +6353,7 @@
           "speaker": "hyuna",
           "ko": "좋아. 팬으로서 좋아하는 마음과 상대의 사생활은 별개라고 말해 봐.",
           "de": "Gut. Sag einfach, dass die eigene Zuneigung als Fan und die Privatsphäre der anderen Person zwei verschiedene Dinge sind.",
-          "en": "Good. Just say that being a fan and respecting someone's privacy are two separate things."
+          "en": "Right. Try saying that liking someone as a fan is one thing and their private life is another."
         },
         {
           "speaker": "user",
@@ -6332,20 +6370,20 @@
             "audioKo": "친밀하다고 느낀다고 해서 사생활까지 볼 권리가 생기는 건 아니야. 그건 선을 넘는 일이야.",
             "options": [
               {
-                "de": "Wenn man sich auf die Nähe beruft und dabei sogar Privates verlangt, ist das keine Zuneigung mehr, sondern ein Übergriff.",
-                "en": "Leaning on that closeness to demand even private moments isn't affection anymore, it's an intrusion."
+                "de": "Nur weil man sich jemandem nahe fühlt, entsteht kein Recht auf dessen Privatleben. Das überschreitet eine Grenze.",
+                "en": "Feeling close to someone does not create a right to see their private life. That crosses a boundary."
               },
               {
                 "de": "Hast du das Video gesehen? Sogar Privates wurde gefilmt und verbreitet.",
                 "en": "Did you see this video? Even private moments got filmed and spread around."
               },
               {
-                "de": "Ja, ich glaube, sie dachte, das sei okay, weil sie ihn so gern mag.",
-                "en": "Yeah, I think she figured it was fine because she likes him so much."
+                "de": "Ja, ich glaube, der Fan fand das in Ordnung, weil er die Person so gern mag.",
+                "en": "Yeah, I think they figured it was okay because they're such a big fan."
               },
               {
                 "de": "Gut. Sag einfach, dass die eigene Zuneigung als Fan und die Privatsphäre der anderen Person zwei verschiedene Dinge sind.",
-                "en": "Good. Just say that being a fan and respecting someone's privacy are two separate things."
+                "en": "Right. Try saying that liking someone as a fan is one thing and their private life is another."
               }
             ],
             "correctIndex": 0
@@ -6384,7 +6422,9 @@
             "distractors": [
               "침해",
               "이슈"
-            ]
+            ],
+            "audioKo": "좋아. 팬으로서 좋아하는 마음과 상대의 사생활은 별개라고 말해 봐.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -6496,8 +6536,8 @@
         {
           "speaker": "user",
           "ko": "네. 그리고 공연자 얼굴과 관객이 보이는 부분은 사용 범위를 다시 확인해 주세요.",
-          "de": "Ja. Und bitte prüft noch einmal, welche Ausschnitte mit Gesichtern von Auftretenden oder Publikum verwendet werden dürfen.",
-          "en": "Yes. And please recheck which sections showing performers' or audience members' faces may be used."
+          "de": "Ja. Prüft bitte noch einmal, in welchem Umfang ihr Aufnahmen verwenden dürft, auf denen Gesichter der Auftretenden oder Personen aus dem Publikum zu sehen sind.",
+          "en": "Yes. Please check again how you may use any footage that shows performers' faces or people in the audience."
         },
         {
           "speaker": "daniel",
@@ -6589,7 +6629,8 @@
               "모두 원래 동작으로",
               "설명은 생략하고",
               "관객 얼굴도 그대로"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],

@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:math';
+
 import 'package:flutter/services.dart' show rootBundle;
 
 import '../models/scenario.dart';
@@ -25,6 +26,7 @@ class KkeunmariWord {
   final String topic;
   final int nextCount;
   final bool isDeadEnd;
+  final bool learnerInitiated;
 
   const KkeunmariWord({
     required this.word,
@@ -36,6 +38,7 @@ class KkeunmariWord {
     required this.topic,
     required this.nextCount,
     required this.isDeadEnd,
+    this.learnerInitiated = false,
   });
 
   factory KkeunmariWord.fromJson(Map<String, dynamic> j) => KkeunmariWord(
@@ -48,6 +51,7 @@ class KkeunmariWord {
     topic: (j['topic'] as String?) ?? '',
     nextCount: (j['next_count'] as num?)?.toInt() ?? 0,
     isDeadEnd: (j['is_dead_end'] as bool?) ?? false,
+    learnerInitiated: j['learnerInitiated'] == true,
   );
 
   String meaning(String languageCode) =>
@@ -140,7 +144,7 @@ class KkeunmariEngine {
     String? requiredFirst,
   }) {
     return source.where((word) {
-      if (usedWords.contains(word.word)) {
+      if (word.learnerInitiated || usedWords.contains(word.word)) {
         return false;
       }
       return requiredFirst == null || word.first == requiredFirst;
@@ -190,8 +194,11 @@ class KkeunmariEngine {
     return candidates.where((word) => (liveCounts[word] ?? 0) >= 1).toList();
   }
 
-  static bool hasChain(List<KkeunmariWord> source) =>
-      source.any((word) => _liveNextCount(word, source, const <String>{}) > 0);
+  static bool hasChain(List<KkeunmariWord> source) => source.any(
+    (word) =>
+        !word.learnerInitiated &&
+        _liveNextCount(word, source, const <String>{}) > 0,
+  );
 
   /// "안전한" 시작 단어 — 현재 살아 있는 후보 집합 안에 후속 단어가 있는 것을 우선.
   ///
@@ -224,6 +231,7 @@ class KkeunmariEngine {
     final choices = allLive.isNotEmpty
         ? allLive
         : (scopedCandidates.isNotEmpty ? scopedCandidates : allCandidates);
+    if (choices.isEmpty) throw StateError('No eligible character opening');
     return choices[_rng.nextInt(choices.length)];
   }
 

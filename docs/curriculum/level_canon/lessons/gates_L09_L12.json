@@ -266,7 +266,7 @@
           "de": "Schreib einen argumentativen Text mit rund 800 koreanischen Schriftzeichen darüber, unter welchen Bedingungen die Erläuterung der Auftragsvergabe ausgeweitet werden soll. Beurteile Belege und Grenzen, formuliere einen fairen Einwand und antworte darauf. Nenne zum Schluss Zuständigkeit und Prüfkriterien.",
           "en": "Write an argument of about 800 Korean characters about when the platform should expand its explanations of delivery assignments. State your position, evaluate the evidence and its limits, present a fair objection, and respond to it. Conclude with who would put your proposal into practice and how you would evaluate it."
         },
-        "sampleAnswerKo": "배달을 기다리는 사람이 배정 이유를 묻는 것은 남보다 먼저 배정받게 해 달라는 요구와 다르다. 나는 배정 이유 안내를 확대하되, 자신에 관한 기록의 오류를 바로잡을 통로와 함께 도입해야 한다고 본다. 기존 화면에서는 기다리라는 말밖에 들을 수 없었다. 시험 화면에서는 거리와 대기 시간이 고려됐음을 알게 됐다. 배정 결과가 예상과 다르다면 등록된 위치에 오류가 있을 가능성도 떠올릴 수 있게 됐다.\n하지만 현우의 말처럼 오류를 발견하고도 알릴 곳이 없다면, 화면은 문제를 보여 주고 해결은 당사자에게 미루는 결과가 될 수 있다. 그렇다고 이 한 사례로 배정 오류가 흔하다거나 설명을 자세히 할수록 배정이 공정해진다고 단정할 수는 없다. 시험에 몇 명이 참여했는지조차 알려지지 않았다.\n운영팀의 우려도 가볍게 볼 일이 아니다. 왜 다른 사람이 주문을 받았는지 전부 설명하자면 그 사람이 어디서 얼마나 기다렸는지까지 드러날 수 있다. 그렇지만 개인의 기록을 확인하는 데 다른 사람의 경로가 반드시 필요한 것은 아니다. 운영팀은 개인 화면에 본인에게 적용한 항목과 기록 시각만 표시하고, 위치가 틀리면 당사자가 정정을 요청할 수 있게 해야 한다. 답을 줄 때도 다른 사람과의 순위가 아니라 어떤 기록을 다시 살폈으며 무엇을 고쳤는지를 알려 주면 된다.\n처음부터 전 지역에 적용할 필요는 없다. 한 구역에서 시범 운영한 뒤 운영팀은 접수부터 답변까지 걸린 시간, 실제 정정 건수, 다른 사람의 정보가 보였다는 신고를 함께 검토하자. 정정 건수가 적어도 오류가 없다는 뜻은 아니다. 요청 방법을 찾기 어려웠던 사람이 있는지도 물어야 확대 여부를 판단할 수 있다.",
+        "sampleAnswerKo": "다음 주문 배정을 기다리는 배달원이 배정 이유를 묻는 것은 남보다 먼저 배정받게 해 달라는 요구와 다르다. 나는 배정 이유 안내를 확대하되, 자신에 관한 기록의 오류를 바로잡을 통로와 함께 도입해야 한다고 본다. 기존 화면에서는 기다리라는 말밖에 들을 수 없었다. 시험 화면에서는 거리와 대기 시간이 고려됐음을 알게 됐다. 배정 결과가 예상과 다르다면 등록된 위치에 오류가 있을 가능성도 떠올릴 수 있게 됐다.\n하지만 현우의 말처럼 오류를 발견하고도 알릴 곳이 없다면, 화면은 문제를 보여 주고 해결은 당사자에게 미루는 결과가 될 수 있다. 그렇다고 이 한 사례로 배정 오류가 흔하다거나 설명을 자세히 할수록 배정이 공정해진다고 단정할 수는 없다. 시험에 몇 명이 참여했는지조차 알려지지 않았다.\n운영팀의 우려도 가볍게 볼 일이 아니다. 왜 다른 사람이 주문을 받았는지 전부 설명하자면 그 사람이 어디서 얼마나 기다렸는지까지 드러날 수 있다. 그렇지만 개인의 기록을 확인하는 데 다른 사람의 경로가 반드시 필요한 것은 아니다. 운영팀은 개인 화면에 본인에게 적용한 항목과 기록 시각만 표시하고, 위치가 틀리면 당사자가 정정을 요청할 수 있게 해야 한다. 답을 줄 때도 다른 사람과의 순위가 아니라 어떤 기록을 다시 살폈으며 무엇을 고쳤는지를 알려 주면 된다.\n처음부터 전 지역에 적용할 필요는 없다. 한 구역에서 시범 운영한 뒤 운영팀은 접수부터 답변까지 걸린 시간, 실제 정정 건수, 다른 사람의 정보가 보였다는 신고를 함께 검토하자. 정정 건수가 적어도 오류가 없다는 뜻은 아니다. 요청 방법을 찾기 어려웠던 사람이 있는지도 물어야 확대 여부를 판단할 수 있다.",
         "criteriaKo": [
           "약 800자 안에서 입장·근거·반론·재반박·조건부 결론을 논리적으로 연결한다.",
           "당사자 경험은 인정하되 빈도가 확인되지 않은 점과 다른 사람의 정보 노출 우려를 구분한다.",
@@ -295,22 +295,22 @@
         "skill": "speaking",
         "sourceKo": "[수업용 창작 · 5분 토론] 동네 기록관이 주민 인터뷰의 음성 원본을 전시할지 논의한다. 인터뷰에 응한 세 사람은 글로 발췌하는 데 동의했다. 그중 한 명은 목소리를 공개하지 말아 달라고 했다. 나머지 두 사람의 음성 공개 의사는 확인하지 않았다. 방문객은 목소리에서 망설임과 웃음을 들을 수 있다는 의견을 냈다.",
         "prompt": {
-          "ko": "약 5분 길이의 토론을 연습하세요. 입장을 세우고 상대 주장에 관해 질문하세요. 다음 발언을 듣고 그 내용을 반영해 자료에 근거한 반론과 재질문에 답하세요. 마지막에 합의할 조건과 남은 쟁점을 정리하세요.",
-          "de": "Übe eine Diskussion von etwa fünf Minuten. Begründe deine Position und stelle eine Rückfrage zur Gegenposition. Hör dir den nächsten Beitrag an und geh darauf ein. Antworte anhand des Materials auf Einwand und Nachfrage. Fasse zum Schluss mögliche Bedingungen für eine Einigung und den offenen Punkt zusammen.",
-          "en": "Practice a discussion lasting about five minutes. State your position and ask a question about the opposing view. Listen to the next turn and use it in your response. Use the material to address the objection and follow-up question. End with conditions for agreement and an issue that is still open."
+          "ko": "녹음된 상대 발언을 듣고 약 5분 길이의 모의 토론을 하세요. 입장을 밝히고 확인하고 싶은 점을 물으세요. 이어지는 녹음에서 제시한 조건·반론·질문에 자료를 들어 답하세요. 마지막에 합의할 수 있는 조건과 열린 쟁점을 정리하세요.",
+          "de": "Übe eine etwa fünfminütige Diskussion mit vorab aufgenommenen Beiträgen. Begründe deine Position und formuliere eine Rückfrage. Reagiere mit Belegen auf die Bedingungen, Einwände und Fragen der Aufnahme. Nenne zum Schluss mögliche Bedingungen für eine Einigung und einen offenen Punkt.",
+          "en": "Practice a five-minute discussion with recorded turns. State your position and pose a clarifying question. Use evidence to respond to the conditions, objections and questions raised in the recording. End with possible terms of agreement and an open issue."
         },
-        "sampleAnswerKo": "입론 — 저는 목소리에 담긴 정보를 전시할 가치가 있다고 봅니다. 웃기 전 망설이는 소리는 글 한 줄로 옮기기 어려우니까요. 다만 글을 발췌해도 좋다는 답이 자기 목소리를 그대로 틀어도 좋다는 답은 아닙니다. 저는 당사자가 들려주기로 고른 부분부터 공개하자는 입장입니다.\n질문 — 목소리를 살리고 싶다는 말씀에 공감해요. 지금 예산으로 당사자가 들을 대목을 직접 확인하고 결정할 시간은 낼 수 있을까요? [상대의 답을 듣는다.] 재확인은 가능하지만 편집 시간은 많지 않다는 말씀이군요. 그렇다면 긴 인터뷰를 우리가 먼저 잘게 편집하기보다 공개 후보를 한 곳씩만 골라 본인에게 들려주면 어떨까요? 앞뒤를 잘라 뜻이 달라지지는 않았는지도 그때 함께 확인하면 좋겠습니다.\n첫 반론에 대한 답 — 말씀하신 것처럼 아무것도 볼 수 없다면 방문객에게도 손해겠지요. 하지만 세 분 모두 글 발췌에는 동의했습니다. 지금 허락받은 글은 먼저 전시할 수 있습니다. ‘이 대목에서 한참 뒤에 대답했다’는 설명도 기록에 실제로 있고 당사자가 그 설명을 확인한다면 글 옆에 붙일 수 있겠지요. 없는 웃음이나 마음을 대신 지어내지는 말아야 합니다. 목소리를 공개하지 말라고 한 분께 다시 허락을 요구하는 방식으로 일정을 앞당기는 것은 어떨까요? 저는 그 방법에는 동의하기 어렵습니다. 이미 밝힌 뜻을 존중하고, 나머지 두 분에게만 선택지를 안내하는 편이 낫겠습니다.\n재질문에 대한 답 — 전시 중에도 마음이 바뀔 수 있다는 지적은 중요합니다. 허락받는 순간에 이야기가 끝나는 건 아니니까요. 공개할 대목, 공개 장소와 기간, 중간에 내리고 싶을 때 연락할 곳을 미리 알려 드립시다. 운영자가 연락을 받으면 우선 해당 대목의 재생을 멈추고, 글 발췌까지 내리기를 원하는지 따로 확인하면 됩니다. 음성을 내리면 글도 당연히 내리는 것이라고 우리가 결정해서는 안 됩니다.\n정리 — 정리하면, 들을 수 있는 전시의 가치에는 두 사람 다 동의합니다. 글은 허락받은 범위에서 먼저 공개하고, 음성은 선택한 사람의 확인을 받은 대목부터 재생하자는 데까지는 합의할 수 있겠습니까? 남은 문제는 담당자가 제한된 시간 안에 어느 대목부터 검토하느냐입니다. 그 순서와 중단 요청을 받을 연락처를 다음 회의에서 정하면 좋겠습니다.",
+        "sampleAnswerKo": "입론 — 저는 목소리에 담긴 정보를 전시할 가치가 있다고 봅니다. 웃기 전 망설이는 소리는 글 한 줄로 옮기기 어려우니까요. 다만 글을 발췌해도 좋다는 답이 자기 목소리를 그대로 틀어도 좋다는 답은 아닙니다. 저는 당사자가 들려주기로 고른 부분부터 공개하자는 입장입니다.\n질문 — 목소리를 살리고 싶다는 말씀에 공감해요. 지금 예산으로 당사자가 들을 대목을 직접 확인하고 결정할 시간은 낼 수 있을까요? [다음 녹음을 듣는다.] 재확인은 가능하지만 편집 시간은 많지 않다는 말씀이군요. 그렇다면 긴 인터뷰를 우리가 먼저 잘게 편집하기보다 공개 후보를 한 곳씩만 골라 본인에게 들려주면 어떨까요? 앞뒤를 잘라 뜻이 달라지지는 않았는지도 그때 함께 확인하면 좋겠습니다.\n첫 반론에 대한 답 — 말씀하신 것처럼 아무것도 볼 수 없다면 방문객에게도 손해겠지요. 하지만 세 분 모두 글 발췌에는 동의했습니다. 지금 허락받은 글은 먼저 전시할 수 있습니다. ‘이 대목에서 한참 뒤에 대답했다’는 설명도 기록에 실제로 있고 당사자가 그 설명을 확인한다면 글 옆에 붙일 수 있겠지요. 없는 웃음이나 마음을 대신 지어내지는 말아야 합니다. 목소리를 공개하지 말라고 한 분께 다시 허락을 요구하는 방식으로 일정을 앞당기는 것은 어떨까요? 저는 그 방법에는 동의하기 어렵습니다. 이미 밝힌 뜻을 존중하고, 나머지 두 분에게만 선택지를 안내하는 편이 낫겠습니다.\n재질문에 대한 답 — 전시 중에도 마음이 바뀔 수 있다는 지적은 중요합니다. 허락받는 순간에 이야기가 끝나는 건 아니니까요. 공개할 대목, 공개 장소와 기간, 중간에 내리고 싶을 때 연락할 곳을 미리 알려 드립시다. 운영자가 연락을 받으면 우선 해당 대목의 재생을 멈추고, 글 발췌까지 내리기를 원하는지 따로 확인하면 됩니다. 음성을 내리면 글도 당연히 내리는 것이라고 우리가 결정해서는 안 됩니다.\n정리 — 정리하면, 들을 수 있는 전시의 가치에는 두 사람 다 동의합니다. 글은 허락받은 범위에서 먼저 공개하고, 음성은 선택한 사람의 확인을 받은 대목부터 재생하자는 데까지는 합의할 수 있겠습니까? 남은 문제는 담당자가 제한된 시간 안에 어느 대목부터 검토하느냐입니다. 그 순서와 중단 요청을 받을 연락처를 다음 회의에서 정하면 좋겠습니다.",
         "criteriaKo": [
-          "약 5분 동안 상대와 입론, 실제 질문·응답, 반론·재반박, 정리를 주고받는다.",
+          "녹음된 발언 사이에 입론, 확인 질문, 반론에 대한 답, 정리를 말한다.",
           "세 사람 모두가 동의한 글 발췌, 한 사람이 거부한 음성 공개, 나머지 두 사람이 아직 의사를 밝히지 않은 음성 공개를 구별한다. 상대가 실제로 제기한 논점을 정확히 반영한다.",
-          "상대 답을 반영해 조건을 조정하고 구체적 합의점과 열린 쟁점을 제시한다."
+          "녹음이 제시한 조건을 고려해 자신의 제안을 조정하고 가능한 합의점과 열린 쟁점을 짚는다."
         ],
         "feedback": {
           "ko": "상대 발언을 끝까지 들은 다음 그 내용을 자기 답에 반영하세요. 약 5분은 상대 발화와 내 응답을 모두 포함한 시간이에요. 글로 인용할 때와 음성을 공개할 때의 동의를 구별하세요.",
           "de": "Hör dir jeden Beitrag zu Ende an und greife ihn in deiner Antwort auf. Die etwa fünf Minuten umfassen beide Seiten des Gesprächs. Unterscheide die Zustimmung zu Textauszügen von der Freigabe der Stimme.",
           "en": "Listen to each full turn and respond to what the other speaker actually said. The five minutes include both sides of the discussion. Distinguish consent to quote text from permission to publish someone’s voice."
         },
-        "partnerScriptKo": "0:00~1:00 두 사람이 짧은 입론을 나눈다. 상대역: “목소리를 들어야 글에서 빠진 마음까지 느낄 수 있어요.”\n1:00~2:00 학습자가 질문하고 상대역이 대답한다. 상대역의 입장: 예산상 편집 시간은 제한되어 있지만 공개 전 재확인은 가능하다.\n2:00~3:15 상대역의 반론: “동의를 받을 때까지 자료를 모두 묶어 두면 이번 전시에서는 무엇을 들려주죠?”\n3:15~4:15 상대역의 재질문: “동의를 받은 뒤 전시 중에 마음이 바뀌면요?”\n4:15~5:00 양측이 합의점과 남은 이견을 확인한다. 진행자는 학습자의 질문에 맞춰 표현을 바꾸고 정해진 사실을 유지한다.",
+        "partnerScriptKo": "녹음 상대역의 순서: 입론 → 편집 시간과 재확인 가능성 → 이번 전시의 자료 → 동의 철회 → 정리. 학습자가 낸 질문에 대한 실제 응답과 협상은 교사 또는 동료와 별도로 연습한다.",
         "partnerTurns": [
           {
             "speaker": "상대역",
@@ -335,14 +335,14 @@
         ],
         "criteria": {
           "de": [
-            "Tauscht in etwa fünf Minuten eure Standpunkte aus, stellt und beantwortet echte Rückfragen, reagiert auf Einwände und fasst das Gespräch zusammen.",
+            "Formuliere zwischen den aufgenommenen Beiträgen deine Position, eine Rückfrage, eine Erwiderung und eine Zusammenfassung.",
             "Alle drei haben Textauszügen zugestimmt. Eine Person hat die Freigabe ihrer Stimme abgelehnt, die beiden anderen haben dazu noch nichts gesagt. Gib das Argument deines Gegenübers zutreffend wieder.",
-            "Passe die Bedingungen an die Antwort deines Gegenübers an. Benenne einen konkreten möglichen Konsens und eine offene Frage."
+            "Berücksichtige die in der Aufnahme genannten Bedingungen und benenne eine mögliche Einigung sowie eine offene Frage."
           ],
           "en": [
-            "In about five minutes, exchange opening positions, ask and answer each other’s questions, respond to objections, and sum up the discussion.",
+            "Between recorded turns, give an opening position, pose a clarifying question, respond to an objection and sum up.",
             "All three agreed to written excerpts. One declined to share their voice, and the other two haven’t given their position on audio. Address the point your partner actually made.",
-            "Adjust your conditions in response to your partner. Identify a specific point of agreement and an issue that remains open."
+            "Adjust your proposal to the conditions in the recording. Identify possible common ground and an open question."
           ]
         }
       }
@@ -406,7 +406,7 @@
         },
         "criteria": {
           "de": [
-            "Erkläre den Begriff ohne Fachsprache: Welchen Anteil aller tatsächlich vorkommenden Ortsnamen findet das System? Behalte diese Bezugsgröße bei.",
+            "Erkläre den Begriff ohne Fachsprache: Welchen Anteil aller tatsächlichen Nennungen von Ortsnamen findet das System? Behalte diese Bezugsgröße bei.",
             "Belege mit den tatsächlichen Zahlen, wie viele echte Treffer die Verfahren finden und wie viele falsche Markierungen hinzukommen.",
             "Knüpfe deine Antwort an das Suchziel des Gastes. Übertrage das Ergebnis nicht ungeprüft auf andere Stimmen oder Aufnahmen."
           ],
@@ -422,9 +422,9 @@
         "skill": "writing",
         "sourceKo": "[수업용 창작 사극 장면 · 옛 문체는 이해용] 오래된 책을 옮기는 날, 스승이 제자에게 말한다.\n스승: “자네, 어제 물이 어디까지 찼던가? 책을 윗방으로 옮기게. 비가 그치거들랑 창을 열어 두게.”\n제자: “물이 문턱까지 찼소. 소중한 책을 어찌 여기에 두고 가리오?”\n스승: “벌써 첫 권을 옮겨 놓았구려.”\n제자가 나머지 짐을 가지러 자리를 뜬다. 스승은 혼잣말로 “내 여기 남아 끝까지 지키리라” 한다.",
         "prompt": {
-          "ko": "이 장면을 오늘날의 한국어 대사로 고쳐 쓰세요. 회상하여 묻기, 조건이 붙은 지시, 수사적 물음, 새로 알아차림, 혼잣말의 다짐을 살리세요. 마지막에 옛 표현 하나와 선택한 현대 표현의 기능을 짧게 설명하세요.",
-          "de": "Übertrage die Szene in heutige koreanische Dialogsprache. Erhalte die Frage nach einer Erinnerung, die bedingte Anweisung, die rhetorische Frage, die neue Erkenntnis und den Vorsatz im Selbstgespräch. Erkläre abschließend kurz die Funktion eines alten Ausdrucks und deiner modernen Entsprechung.",
-          "en": "Rewrite the dialogue in present-day Korean. Preserve the request to recall, the conditional instruction, the rhetorical question, the new realization and the private resolve. Briefly explain the function of one historical form and your modern rendering."
+          "ko": "사극 속 이 장면을 오늘날의 한국어 대사로 고쳐 쓰세요. 회상하여 묻기, 조건이 붙은 지시, 수사적 물음, 새로 알아차림, 혼잣말의 다짐을 살리세요. 마지막에 옛 표현 하나와 선택한 현대 표현의 기능을 짧게 설명하세요.",
+          "de": "Übertrage diese Szene aus einem historischen Drama in heutige koreanische Dialogsprache. Erhalte die Frage nach einer Erinnerung, die bedingte Anweisung, die rhetorische Frage, die neue Erkenntnis und den Vorsatz im Selbstgespräch. Erkläre abschließend kurz die Funktion eines alten Ausdrucks und deiner modernen Entsprechung.",
+          "en": "Rewrite this scene from a historical drama in present-day Korean. Preserve the request to recall, the conditional instruction, the rhetorical question, the new realization and the private resolve. Briefly explain the function of one historical form and your modern rendering."
         },
         "sampleAnswerKo": "스승: “어제 물이 어디까지 찼는지 기억나요? 책을 윗방으로 옮겨 주세요. 비가 그치면 창문을 열어 두고요.”\n제자: “문턱까지 찼어요. 이렇게 소중한 책을 어떻게 여기 두고 가겠어요?”\n스승: “벌써 첫 권은 옮겨 놓았네요.”\n스승의 혼잣말: “난 여기 남아서 끝까지 지킬 거야.”\n‘어찌 … 가리오?’는 방법을 묻는 말이라기보다 그럴 수 없다는 뜻을 강하게 드러내요. 그래서 현대 대사도 ‘어떻게 … 가겠어요?’라고 옮겼어요.",
         "criteriaKo": [

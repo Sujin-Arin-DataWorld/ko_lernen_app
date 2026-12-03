@@ -1069,7 +1069,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-다4 문장 만들기",
@@ -1101,7 +1101,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 연구는 두 지역의 기록을 비교한다."
+              "이 연구는 두 지역의 기록을 비교한다.",
+              "이 연구에서는 두 지역의 기록을 비교한다."
             ],
             "rejectedAnswers": [
               "두 지역을 비교해라."
@@ -1129,7 +1130,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이번 분석은 중복 응답을 제외한다."
+              "이번 분석은 중복 응답을 제외한다.",
+              "이번 분석에서는 중복 응답을 제외한다."
             ],
             "rejectedAnswers": [
               "중복 응답을 제외합니까?"
@@ -1153,7 +1155,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-기에 앞서(서) 문장 만들기",
@@ -1185,7 +1187,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "자료를 공개하기에 앞서 이용 조건을 확인했다."
+              "자료를 공개하기에 앞서 이용 조건을 확인했다.",
+              "자료를 공개하기에 앞서 이용 조건부터 확인했다."
             ],
             "rejectedAnswers": [
               "자료를 공개한 뒤에 이용 조건을 확인했다."
@@ -1213,7 +1216,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "결론을 내리기에 앞서 빠진 기록을 검토한다."
+              "결론을 내리기에 앞서 빠진 기록을 검토한다.",
+              "결론을 내리기에 앞서 누락된 기록을 검토한다."
             ],
             "rejectedAnswers": [
               "결론을 내린 뒤 누락 검토를 생략한다."
@@ -1237,7 +1241,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는 가운데 문장 만들기",
@@ -1269,7 +1273,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "논의가 계속되는 가운데 새 자료가 공개됐다."
+              "논의가 계속되는 가운데 새 자료가 공개됐다.",
+              "논의가 계속되는 가운데 새 자료가 공개되었다."
             ],
             "rejectedAnswers": [
               "논의가 끝난 뒤에야 자료가 공개됐다."
@@ -1297,7 +1302,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "점검이 진행되는 가운데 일부 장비가 교체됐다."
+              "점검이 진행되는 가운데 일부 장비가 교체됐다.",
+              "점검이 진행되는 가운데 일부 장비가 교체되었다."
             ],
             "rejectedAnswers": [
               "모든 점검과 장비 교체가 완료됐다."
@@ -1321,7 +1327,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는 동시에 문장 만들기",
@@ -1353,7 +1359,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 장치는 기록을 남기는 동시에 접근을 제한한다."
+              "이 장치는 기록을 남기는 동시에 접근을 제한한다.",
+              "이 장치는 기록을 남기는 동시에 접근도 제한한다."
             ],
             "rejectedAnswers": [
               "기록을 중단해야만 접근을 제한한다."
@@ -1381,7 +1388,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "연구팀은 오류를 찾는 동시에 분류 기준을 기록했다."
+              "연구팀은 오류를 찾는 동시에 분류 기준을 기록했다.",
+              "연구팀은 오류를 찾는 동시에 분류 기준도 기록했다."
             ],
             "rejectedAnswers": [
               "오류를 모두 찾은 뒤에만 기준 기록을 시작했다."
@@ -1405,7 +1413,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-은 채로 문장 만들기",
@@ -1437,7 +1445,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "원인을 확인하지 못한 채 회의가 끝났다."
+              "원인을 확인하지 못한 채 회의가 끝났다.",
+              "원인을 아직 확인하지 못한 채 회의가 끝났다."
             ],
             "rejectedAnswers": [
               "원인을 확인한 뒤 회의가 끝났다."
@@ -1465,7 +1474,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "장비를 켠 채로 설정을 점검했다."
+              "장비를 켠 채로 설정을 점검했다.",
+              "장비를 켜 둔 채로 설정을 점검했다."
             ],
             "rejectedAnswers": [
               "장비를 끈 뒤 설정을 점검했다."
@@ -1489,7 +1499,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-고는 문장 만들기",
@@ -1521,7 +1531,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "연구원은 표를 읽고는 잠시 말을 멈췄다."
+              "연구원은 표를 읽고는 잠시 말을 멈췄다.",
+              "연구원은 표를 읽고는 잠시 동안 말을 멈췄다."
             ],
             "rejectedAnswers": [
               "연구원은 표를 읽기 전부터 계속 말하지 않았다."
@@ -1549,7 +1560,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "담당자는 기록을 확인하고는 설명을 고쳤다."
+              "담당자는 기록을 확인하고는 설명을 고쳤다.",
+              "담당자는 기록을 확인하고는 설명을 수정했다."
             ],
             "rejectedAnswers": [
               "담당자는 기록 확인 전에 설명 수정을 마쳤다."
@@ -1573,7 +1585,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-기가 바쁘게 문장 만들기",
@@ -1605,7 +1617,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "발표가 끝나기가 바쁘게 질문이 이어졌다."
+              "발표가 끝나기가 바쁘게 질문이 이어졌다.",
+              "발표가 끝나기가 바쁘게 질문이 뒤따랐다."
             ],
             "rejectedAnswers": [
               "질문이 끝난 뒤 발표를 시작했다."
@@ -1633,7 +1646,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "자료가 도착하기가 바쁘게 연구팀이 검토를 시작했다."
+              "자료가 도착하기가 바쁘게 연구팀이 검토를 시작했다.",
+              "자료가 도착하기가 바쁘게 연구팀은 검토를 시작했다."
             ],
             "rejectedAnswers": [
               "자료 도착 전에 검토를 마쳤다."
@@ -1657,7 +1671,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-었던 문장 만들기",
@@ -1689,7 +1703,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "작년에 폐쇄됐던 공간을 이번 달에 다시 열었다."
+              "작년에 폐쇄됐던 공간을 이번 달에 다시 열었다.",
+              "작년에 폐쇄되었던 공간을 이번 달에 다시 열었다."
             ],
             "rejectedAnswers": [
               "그 공간은 지금도 계속 폐쇄돼 있다."
@@ -1717,7 +1732,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "한때 주목받았던 제안을 다시 검토했다."
+              "한때 주목받았던 제안을 다시 검토했다.",
+              "한때 주목받았던 제안을 재검토했다."
             ],
             "rejectedAnswers": [
               "그 제안을 이미 최종 승인했다."
@@ -1741,7 +1757,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "에 관하여 문장 만들기",
@@ -1773,7 +1789,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "자료의 이용 조건에 관하여 설명하겠습니다."
+              "자료의 이용 조건에 관하여 설명하겠습니다.",
+              "자료 이용 조건에 관하여 설명하겠습니다."
             ],
             "rejectedAnswers": [
               "자료의 무제한 이용을 승인하겠습니다."
@@ -1801,7 +1818,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "기록의 보존 기간에 관하여 질문을 받았다."
+              "기록의 보존 기간에 관하여 질문을 받았다.",
+              "기록 보존 기간에 관하여 질문을 받았다."
             ],
             "rejectedAnswers": [
               "기록 삭제를 마쳤다."
@@ -1825,7 +1843,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-어 내다 문장 만들기",
@@ -1857,7 +1875,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "연구팀은 여러 번 대조한 끝에 중복 기록을 찾아냈다."
+              "연구팀은 여러 번 대조한 끝에 중복 기록을 찾아냈다.",
+              "연구팀은 여러 차례 대조한 끝에 중복 기록을 찾아냈다."
             ],
             "rejectedAnswers": [
               "연구팀은 중복 기록을 찾을 계획이다."
@@ -1885,7 +1904,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "동료들은 긴 논의 끝에 공동 초안을 만들어 냈다."
+              "동료들은 긴 논의 끝에 공동 초안을 만들어 냈다.",
+              "동료들은 오랜 논의 끝에 공동 초안을 만들어 냈다."
             ],
             "rejectedAnswers": [
               "동료들은 초안을 최종 규정으로 승인했다."
@@ -1909,7 +1929,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-어 있다 문장 만들기",
@@ -1941,7 +1961,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "실험이 끝난 뒤에도 문이 닫혀 있었다."
+              "실험이 끝난 뒤에도 문이 닫혀 있었다.",
+              "실험이 끝난 뒤에도 문은 닫혀 있었다."
             ],
             "rejectedAnswers": [
               "실험이 끝난 뒤에 문을 닫고 있었다."
@@ -1969,7 +1990,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "점검이 끝난 뒤에도 화면이 켜져 있었다."
+              "점검이 끝난 뒤에도 화면이 켜져 있었다.",
+              "점검이 끝난 뒤에도 화면은 켜져 있었다."
             ],
             "rejectedAnswers": [
               "점검이 끝난 뒤 화면을 켜고 있었다."
@@ -2735,7 +2757,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "명사화 뒤의 책임 주체 확인",
@@ -2826,7 +2848,7 @@
               },
               {
                 "id": "0",
-                "text": "누가 어떤 작업을 했는지 명사화가 가림"
+                "text": "작업명은 있지만 각 작업의 담당자가 드러나지 않음"
               }
             ],
             "acceptedAnswers": [
@@ -2972,7 +2994,7 @@
               },
               {
                 "id": "0",
-                "text": "누가 어떤 작업을 했는지 명사화가 가림"
+                "text": "작업명은 있지만 각 작업의 담당자가 드러나지 않음"
               }
             ],
             "acceptedAnswers": [

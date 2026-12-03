@@ -2,6 +2,7 @@
 import csv
 import json
 import re
+from collections import Counter
 from functools import lru_cache
 from pathlib import Path
 
@@ -16,6 +17,22 @@ def glosses():
     if len(indexed) != len(rows):
         raise ValueError("Duplicate unit in sentence game glosses")
     return indexed
+
+
+@lru_cache(maxsize=1)
+def reviewed_orders():
+    path = (Path(__file__).resolve().parents[1] / "docs/curriculum/level_canon"
+            / "lessons/sentence_game_orders.tsv")
+    orders = {}
+    with path.open(encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream, delimiter="\t"):
+            target, alternative = row["target_ko"], row["alternative_ko"]
+            target_tiles = Counter(word.strip(".,!?…") for word in target.split())
+            alternate_tiles = Counter(word.strip(".,!?…") for word in alternative.split())
+            if target == alternative or target_tiles != alternate_tiles:
+                raise ValueError(f"{row['id']}: alternative must rearrange the same tiles")
+            orders.setdefault(row["id"], []).append((target, alternative))
+    return orders
 
 
 def unit_sentences(unit):
@@ -34,8 +51,14 @@ def unit_sentences(unit):
             raise ValueError(f"{uid}: incomplete playable sentence")
         if re.search(r"[→\[\]]", ko):
             raise ValueError(f"{uid}: editorial annotation in sentence")
-        return dict(id=f"{uid}.satz.{key}", level=level, targetKo=ko,
-                    promptDe=de, promptEn=en, distractors=[], vocabKo="")
+        sid = f"{uid}.satz.{key}"
+        result = dict(id=sid, level=level, targetKo=ko,
+                      promptDe=de, promptEn=en, distractors=[], vocabKo="")
+        if orders := reviewed_orders().get(sid):
+            if any(target != ko for target, _ in orders):
+                raise ValueError(f"{sid}: review alternative orders after changing the taught sentence")
+            result["acceptedOrders"] = [alternative for _, alternative in orders]
+        return result
     result = [sentence("expression", row["ko"], row["de"], row["en"])]
     for ref in unit.get("w1ExampleReferences", []):
         example = ref["example"]

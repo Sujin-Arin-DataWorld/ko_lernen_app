@@ -2,6 +2,7 @@ import '../data/canonical_companion_art.dart';
 import '../services/haptic_service.dart';
 import '../widgets/sori/game_result_recovery.dart';
 import '../widgets/sori/study_evidence_recovery.dart';
+
 import 'dart:async';
 import 'dart:math';
 
@@ -12,6 +13,7 @@ import '../models/feedback_completion.dart';
 import '../models/vocab.dart';
 import '../services/analytics_service.dart';
 import '../services/data_loader.dart';
+import '../services/quiz_distractor_service.dart';
 import '../services/vocab_deck_source.dart';
 import '../services/sound_service.dart';
 import '../services/storage_service.dart';
@@ -95,6 +97,7 @@ class _SpeedMatchScreenState extends State<SpeedMatchScreen>
   bool _lifecyclePaused = false;
   int _slotCount = _regularSlots;
   int? _pendingSlotCount;
+  String _boardLanguage = '';
   int _loadGeneration = 0;
   int _roundGeneration = 0;
   int _presentation = 0;
@@ -147,7 +150,8 @@ class _SpeedMatchScreenState extends State<SpeedMatchScreen>
       viewportHeight: MediaQuery.sizeOf(context).height,
       textScaleFactor: scaler.scale(16) / 16,
     );
-    if (_slotCount == nextSlotCount) {
+    final language = Localizations.localeOf(context).languageCode;
+    if (_slotCount == nextSlotCount && language == _boardLanguage) {
       _pendingSlotCount = null;
       return;
     }
@@ -162,6 +166,7 @@ class _SpeedMatchScreenState extends State<SpeedMatchScreen>
     }
     if (_loading) {
       _slotCount = nextSlotCount;
+      _boardLanguage = language;
       return;
     }
 
@@ -174,9 +179,18 @@ class _SpeedMatchScreenState extends State<SpeedMatchScreen>
     while (_active.length > _slotCount) {
       _pool.add(_active.removeLast());
     }
-    while (_active.length < _slotCount && _pool.isNotEmpty) {
-      _active.add(_pool.removeLast());
-    }
+    _boardLanguage = Localizations.localeOf(context).languageCode;
+    final filters = <bool Function(DistractorCandidate)>[];
+    _active.removeWhere((word) {
+      final candidate = _asChoice(word);
+      if (filters.every((allows) => allows(candidate))) {
+        filters.add(translationContrastFor(candidate));
+        return false;
+      }
+      _pool.add(word);
+      return true;
+    });
+    _fillSlots();
     _presentation++;
     _selLeftKo = null;
     _wrongRightKo = null;
@@ -185,7 +199,7 @@ class _SpeedMatchScreenState extends State<SpeedMatchScreen>
 
   void _applyPendingSlotCount() {
     final pending = _pendingSlotCount;
-    if (pending != null && pending != _slotCount) {
+    if (pending != null) {
       _applySlotCount(pending);
     } else {
       _pendingSlotCount = null;
@@ -273,6 +287,23 @@ class _SpeedMatchScreenState extends State<SpeedMatchScreen>
     return _all.where((v) => v.level.toLowerCase() == _level).toList();
   }
 
+  DistractorCandidate _asChoice(Vocab word) => DistractorCandidate(
+    id: word.korean,
+    translation: word.translationFor(_boardLanguage),
+    pack: word.packId,
+  );
+
+  void _fillSlots() {
+    final filters = _active.map(_asChoice).map(translationContrastFor).toList();
+    for (var i = _pool.length - 1; i >= 0 && _active.length < _slotCount; i--) {
+      final candidate = _asChoice(_pool[i]);
+      if (filters.every((allows) => allows(candidate))) {
+        _active.add(_pool.removeAt(i));
+        filters.add(translationContrastFor(candidate));
+      }
+    }
+  }
+
   void _startRound({int? expectedGeneration}) {
     if (!_acceptsInput ||
         (expectedGeneration != null &&
@@ -288,9 +319,8 @@ class _SpeedMatchScreenState extends State<SpeedMatchScreen>
       ..clear()
       ..addAll(pool);
     _active.clear();
-    for (var i = 0; i < _slotCount && _pool.isNotEmpty; i++) {
-      _active.add(_pool.removeLast());
-    }
+    _boardLanguage = Localizations.localeOf(context).languageCode;
+    _fillSlots();
     _missedKorean.clear();
     setState(() {
       _score = 0;
@@ -452,9 +482,7 @@ class _SpeedMatchScreenState extends State<SpeedMatchScreen>
         SoundService.correct();
       }
       _active.removeWhere((v) => v.korean == right.korean);
-      if (_pool.isNotEmpty) {
-        _active.add(_pool.removeLast());
-      }
+      _fillSlots();
       setState(() {
         _selLeftKo = null;
         _wrongRightKo = null;

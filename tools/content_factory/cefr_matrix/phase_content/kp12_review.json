@@ -94,16 +94,16 @@
     },
     {
       "taskId": "KP12:production:04",
-      "sha256": "7a97317dca3534ed1c152111b89189c4daedda2cded6e46bf2a28238c090f6c6",
+      "sha256": "69471a0d22641454f86ae2469785651a08516f3425730940ecbf270d63125e36",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded response checked: Speaker recognised necessity and future resolve, not shifted obligation or completed action. Distinct prompts and no assessment answer in own study examples; unknown variants unscored."
+      "note": "KO/EN/DE bounded response checked: Speaker recognised necessity and future resolve, not shifted obligation or completed action. Distinct prompts and no assessment answer in own study examples; unknown variants unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP12:grammar:05",
@@ -120,16 +120,16 @@
     },
     {
       "taskId": "KP12:production:05",
-      "sha256": "f718c06ae4d5fb9beddce5291fe7e3c4b684c07634ecf5e106f66b19f89556a6",
+      "sha256": "90eb19278729413d120ae0ffb48db81fc398789266d1eb8f3c14b953fcc840a1",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded response checked: Condition to realise intention, not permission created by intention. Distinct prompts and no assessment answer in own study examples; unknown variants unscored."
+      "note": "KO/EN/DE bounded response checked: Condition to realise intention, not permission created by intention. Distinct prompts and no assessment answer in own study examples; unknown variants unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP12:grammar:06",
@@ -146,16 +146,16 @@
     },
     {
       "taskId": "KP12:production:06",
-      "sha256": "6a99b05bbeefe90a10453517b5364c4ec66b3fefa865809811185a3eaec65814",
+      "sha256": "39c8bc42a5d7a9926e5444a0b889e73b7470869b0e6a3e4212c5e5f53cb78ace",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded response checked: Purpose/intended outcome; changed time or closed door does not prove full participation/comprehension. Distinct prompts and no assessment answer in own study examples; unknown variants unscored."
+      "note": "KO/EN/DE bounded response checked: Purpose/intended outcome; changed time or closed door does not prove full participation/comprehension. Distinct prompts and no assessment answer in own study examples; unknown variants unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP12:grammar:07",
@@ -224,16 +224,16 @@
     },
     {
       "taskId": "KP12:production:09",
-      "sha256": "7a3186e5ac2b45a96fbe65ce9cdcdc0afbd20d1ee4432800bc1dbd0704d101a9",
+      "sha256": "243d2bff26097a5fcaab999a50ddae4328e3729b034ef5712a9378b5fe78a787",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded response checked: Benefactive honours recipient; speaker is actor in these examples, not claimed universally for the form. Actor/recipient remain distinct. Distinct prompts and no assessment answer in own study examples; unknown variants unscored."
+      "note": "KO/EN/DE bounded response checked: Benefactive honours recipient; speaker is actor in these examples, not claimed universally for the form. Actor/recipient remain distinct. Distinct prompts and no assessment answer in own study examples; unknown variants unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP12:grammar:10",

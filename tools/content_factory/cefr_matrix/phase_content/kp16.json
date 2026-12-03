@@ -1165,7 +1165,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는다면1 문장 만들기",
@@ -1197,7 +1197,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "아직 미정인 지원이 늘어난다면 더 많은 사람이 참여할 수 있어요."
+              "아직 미정인 지원이 늘어난다면 더 많은 사람이 참여할 수 있어요.",
+              "아직 미정인 지원이 늘어난다면 더 많은 사람들이 참여할 수 있어요."
             ],
             "rejectedAnswers": [
               "지원 증가와 전원 참여가 이미 확정됐어요."
@@ -1225,7 +1226,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "방이 하나 더 있다면 따로 모일 수 있어요."
+              "방이 하나 더 있다면 따로 모일 수 있어요.",
+              "방이 하나 더 있다면 따로 모이는 것도 가능해요."
             ],
             "rejectedAnswers": [
               "추가 방이 이미 예약돼 있어요."
@@ -1249,7 +1251,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "만 같아도 문장 만들기",
@@ -1281,7 +1283,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "지난번만 같아도 충분히 만족하겠어요."
+              "지난번만 같아도 충분히 만족하겠어요.",
+              "지난번만 같아도 저는 충분히 만족하겠어요."
             ],
             "rejectedAnswers": [
               "지난번보다 반드시 두 배 좋아야 만족하겠어요."
@@ -1309,7 +1312,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 예시만 같아도 도움이 되겠어요."
+              "이 예시만 같아도 도움이 되겠어요.",
+              "이 예시만 같아도 제게 도움이 되겠어요."
             ],
             "rejectedAnswers": [
               "이번 결과는 이미 예시와 같아요."
@@ -1333,7 +1337,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-더라도 문장 만들기",
@@ -1365,7 +1369,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "시간이 더 걸리더라도 정확히 확인하겠습니다."
+              "시간이 더 걸리더라도 정확히 확인하겠습니다.",
+              "시간이 더 걸리더라도 정확하게 확인하겠습니다."
             ],
             "rejectedAnswers": [
               "시간이 더 걸리면 확인을 생략하겠습니다."
@@ -1393,7 +1398,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "비용이 줄더라도 안전 확인은 생략하지 않겠습니다."
+              "비용이 줄더라도 안전 확인은 생략하지 않겠습니다.",
+              "비용이 줄더라도 안전 확인을 생략하지는 않겠습니다."
             ],
             "rejectedAnswers": [
               "비용이 줄면 안전 확인을 생략하겠습니다."
@@ -1417,7 +1423,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-을래야 문장 만들기",
@@ -1449,7 +1455,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "시간이 없어서 도우려야 도울 수가 없었어요."
+              "시간이 없어서 도우려야 도울 수가 없었어요.",
+              "시간이 없어서 도우려야 도울 수 없었어요."
             ],
             "rejectedAnswers": [
               "시간이 충분해서 이미 도움을 마쳤어요."
@@ -1477,7 +1484,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "화면이 꺼져서 읽으려야 읽을 수가 없었어요."
+              "화면이 꺼져서 읽으려야 읽을 수가 없었어요.",
+              "화면이 꺼져서 읽으려야 읽을 수 없었어요."
             ],
             "rejectedAnswers": [
               "화면을 모두 읽고 확인했어요."
@@ -1501,7 +1509,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-든지2 문장 만들기",
@@ -1533,7 +1541,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "메일을 보내든지 직접 전화해 주세요."
+              "메일을 보내든지 직접 전화해 주세요.",
+              "메일을 보내든지 아니면 직접 전화해 주세요."
             ],
             "rejectedAnswers": [
               "메일도 보내고 전화도 반드시 해 주세요."
@@ -1561,7 +1570,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "여기서 기다리든지 내일 다시 와 주세요."
+              "여기서 기다리든지 내일 다시 와 주세요.",
+              "여기서 기다리든지 아니면 내일 다시 와 주세요."
             ],
             "rejectedAnswers": [
               "여기서 기다리고 내일도 반드시 다시 와 주세요."
@@ -1585,7 +1595,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "이든 문장 만들기",
@@ -1617,7 +1627,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "어떤 방식이든 먼저 이야기해 봅시다."
+              "어떤 방식이든 먼저 이야기해 봅시다.",
+              "어떤 방식이든 우선 이야기해 봅시다."
             ],
             "rejectedAnswers": [
               "방식을 고르면 논의 없이 바로 시행합시다."
@@ -1645,7 +1656,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "어느 장소이든 출입 조건은 확인해야 합니다."
+              "어느 장소이든 출입 조건은 확인해야 합니다.",
+              "어느 장소든 출입 조건은 확인해야 합니다."
             ],
             "rejectedAnswers": [
               "장소를 정하면 출입 조건을 모두 면제합니다."
@@ -1669,7 +1681,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "이나마 문장 만들기",
@@ -1701,7 +1713,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "작은 도움이나마 보태고 싶어요."
+              "작은 도움이나마 보태고 싶어요.",
+              "작은 도움이나마 저도 보태고 싶어요."
             ],
             "rejectedAnswers": [
               "필요한 지원 전체를 이미 제공했어요."
@@ -1729,7 +1742,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "짧은 시간이나마 의견을 나눌 수 있어 다행이에요."
+              "짧은 시간이나마 의견을 나눌 수 있어 다행이에요.",
+              "짧은 시간이나마 의견을 나눌 수 있어서 다행이에요."
             ],
             "rejectedAnswers": [
               "무제한으로 이야기할 시간을 보장해요."
@@ -1753,7 +1767,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "이라도 문장 만들기",
@@ -1785,7 +1799,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "오늘이 어렵다면 내일이라도 괜찮아요."
+              "오늘이 어렵다면 내일이라도 괜찮아요.",
+              "오늘이 어렵다면 저는 내일이라도 괜찮아요."
             ],
             "rejectedAnswers": [
               "상대가 내일로 이미 확정했어요."
@@ -1813,7 +1828,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "원본이 없다면 사본이라도 먼저 볼게요."
+              "원본이 없다면 사본이라도 먼저 볼게요.",
+              "원본이 없다면 사본이라도 우선 볼게요."
             ],
             "rejectedAnswers": [
               "사본은 원본과 같은 효력이 확정됐어요."
@@ -1837,7 +1853,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "이면 문장 만들기",
@@ -1869,7 +1885,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "주말이면 이곳은 사람들로 붐벼요."
+              "주말이면 이곳은 사람들로 붐벼요.",
+              "주말이면 이곳이 사람들로 붐벼요."
             ],
             "rejectedAnswers": [
               "오늘은 반드시 주말이에요."
@@ -1897,7 +1914,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "방학이면 이 방을 찾는 학생이 많아요."
+              "방학이면 이 방을 찾는 학생이 많아요.",
+              "방학이면 이 방을 찾는 학생들이 많아요."
             ],
             "rejectedAnswers": [
               "모든 학생이 모든 방학에 반드시 방문해요."
@@ -1921,7 +1939,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "치고 문장 만들기",
@@ -1934,13 +1952,13 @@
         "de": "Bewerte ein Ergebnis anhand der Erwartung an seine Kategorie. Gut für einen ersten Versuch bedeutet nicht das Beste unter allen Werken."
       },
       "examplesKo": [
-        "처음 만든 것치고 꽤 잘했어요."
+        "처음 만든 것치고 꽤 잘 만들었어요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "범주 기대와 비교 / 처음 만든 것 + 치고 / 꽤 잘하다 / 과거 해요체",
+        "sourceKo": "범주 기대와 비교 / 처음 만든 것 + 치고 / 꽤 잘 만들다 / 과거 해요체",
         "questions": [
           {
             "id": "sentence",
@@ -1953,15 +1971,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "처음 만든 것치고 꽤 잘했어요."
+              "처음 만든 것치고 꽤 잘 만들었어요.",
+              "처음 만든 것치고는 꽤 잘했어요."
             ],
             "rejectedAnswers": [
               "모든 전문가의 작품보다 우수해요."
             ],
             "explanation": {
-              "ko": "예: 처음 만든 것치고 꽤 잘했어요. 의미가 다른 예: 모든 전문가의 작품보다 우수해요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 처음 만든 것치고 꽤 잘했어요. Meaning or register error: 모든 전문가의 작품보다 우수해요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 처음 만든 것치고 꽤 잘했어요. Fehler bei Bedeutung oder Register: 모든 전문가의 작품보다 우수해요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 처음 만든 것치고 꽤 잘 만들었어요. 의미가 다른 예: 모든 전문가의 작품보다 우수해요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
+              "en": "Example: 처음 만든 것치고 꽤 잘 만들었어요. Meaning or register error: 모든 전문가의 작품보다 우수해요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
+              "de": "Beispiel: 처음 만든 것치고 꽤 잘 만들었어요. Fehler bei Bedeutung oder Register: 모든 전문가의 작품보다 우수해요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
             }
           }
         ]
@@ -1981,7 +2000,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "짧은 안내문치고 내용이 자세해요."
+              "짧은 안내문치고 내용이 자세해요.",
+              "짧은 안내문치고는 내용이 자세해요."
             ],
             "rejectedAnswers": [
               "필요한 모든 정보가 빠짐없이 있어요."
@@ -2005,7 +2025,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는 한 문장 만들기",
@@ -2037,7 +2057,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "자료가 부족한 한 단정할 수 없습니다."
+              "자료가 부족한 한 단정할 수 없습니다.",
+              "자료가 부족한 한 단정할 수는 없습니다."
             ],
             "rejectedAnswers": [
               "자료가 충분해져도 영원히 단정할 수 없습니다."
@@ -2065,7 +2086,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "허가가 없는 한 외부에 전달할 수 없습니다."
+              "허가가 없는 한 외부에 전달할 수 없습니다.",
+              "허가가 없는 한 외부에 전달할 수는 없습니다."
             ],
             "rejectedAnswers": [
               "허가만 받으면 모든 자료를 무제한 공개할 수 있습니다."
@@ -2089,7 +2111,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는다거나2 문장 만들기",
@@ -2121,7 +2143,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "직접 만난다거나 전화로 이야기하는 방법이 있어요."
+              "직접 만난다거나 전화로 이야기하는 방법이 있어요.",
+              "직접 만난다거나 전화로 이야기를 나누는 방법이 있어요."
             ],
             "rejectedAnswers": [
               "두 방법을 이미 모두 실행했어요."
@@ -2149,7 +2172,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "요약을 쓴다거나 표로 정리하는 방법을 생각해 보세요."
+              "요약을 쓴다거나 표로 정리하는 방법을 생각해 보세요.",
+              "요약을 쓴다거나 표로 정리하는 방법도 생각해 보세요."
             ],
             "rejectedAnswers": [
               "요약과 표는 모두 반드시 제출해야 합니다."
@@ -2171,7 +2195,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "정원·시간·공개 조건의 협의",
@@ -2188,7 +2212,7 @@
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "audio",
-        "sourceKo": "가상 준비 모임의 협의입니다. 두 사람은 동등한 동료이며 장소를 최종 승인할 권한은 없습니다.\n가: 현재 금요일에 쓸 수 있는 방은 하나이고 정원은 스무명이에요. 저는 시간 약속을 지키는 것이 중요해요.\n나: 저는 더 많은 사람이 의견을 나누는 것이 중요해요. 방이 하나 더 있다면 두 모임으로 나눌 수 있겠지만 지금 추가 방은 없어요.\n가: 시간이 더 걸리더라도 안전 확인은 생략하지 않을게요. 정원을 지키는 한 이 방을 신청하는 데는 동의할 수 있어요.\n나: 작은 모임이나마 먼저 열면 도움이 되겠어요. 금요일이 어렵다면 월요일이라도 검토해 볼 수 있어요. 다만 그날 방이 있는지는 아직 몰라요.\n가: 직접 만난다거나 온라인으로 의견을 듣는 방법도 있겠네요. 어느 방식이든 기록 공개는 별도 동의가 필요해요.\n나: 맞아요. 요약만 공개하더라도 동의는 받아야 해요. 동의가 없는 한 공개할 수 없어요. 제가 장소 담당자에게 메일을 보내든지 전화해서 가능한 시간을 확인할게요. 지금 장소나 공개를 확정한 것은 아니에요.",
+        "sourceKo": "가상 준비 모임의 협의입니다. 두 사람은 동등한 동료이며 장소를 최종 승인할 권한은 없습니다.\n가: 현재 금요일에 쓸 수 있는 방은 하나이고 정원은 스무 명이에요. 저는 시간 약속을 지키는 것이 중요해요.\n나: 저는 더 많은 사람이 의견을 나누는 것이 중요해요. 방이 하나 더 있다면 두 모임으로 나눌 수 있겠지만 지금 추가 방은 없어요.\n가: 시간이 더 걸리더라도 안전 확인은 생략하지 않을게요. 정원을 지키는 한 이 방을 신청하는 데는 동의할 수 있어요.\n나: 작은 모임이나마 먼저 열면 도움이 되겠어요. 금요일이 어렵다면 월요일이라도 검토해 볼 수 있어요. 다만 그날 방이 있는지는 아직 몰라요.\n가: 직접 만난다거나 온라인으로 의견을 듣는 방법도 있겠네요. 어느 방식이든 기록 공개는 별도 동의가 필요해요.\n나: 맞아요. 요약만 공개하더라도 동의는 받아야 해요. 동의가 없는 한 공개할 수 없어요. 제가 장소 담당자에게 메일을 보내든지 전화해서 가능한 시간을 확인할게요. 지금 장소나 공개를 확정한 것은 아니에요.",
         "questions": [
           {
             "id": "counterfactual",
@@ -2390,7 +2414,7 @@
       },
       "assessment": {
         "sourceKind": "audio",
-        "sourceKo": "가상 준비 모임의 협의입니다. 두 사람은 동등한 동료이며 장소를 최종 승인할 권한은 없습니다.\n가: 현재 화요일에 쓸 수 있는 방은 하나이고 정원은 열다섯명이에요. 저는 시간 약속을 지키는 것이 중요해요.\n나: 저는 더 많은 사람이 의견을 나누는 것이 중요해요. 방이 하나 더 있다면 두 모임으로 나눌 수 있겠지만 지금 추가 방은 없어요.\n가: 시간이 더 걸리더라도 안전 확인은 생략하지 않을게요. 정원을 지키는 한 이 방을 신청하는 데는 동의할 수 있어요.\n나: 작은 모임이나마 먼저 열면 도움이 되겠어요. 화요일이 어렵다면 목요일이라도 검토해 볼 수 있어요. 다만 그날 방이 있는지는 아직 몰라요.\n가: 직접 만난다거나 온라인으로 의견을 듣는 방법도 있겠네요. 어느 방식이든 기록 공개는 별도 동의가 필요해요.\n나: 맞아요. 요약만 공개하더라도 동의는 받아야 해요. 동의가 없는 한 공개할 수 없어요. 제가 장소 담당자에게 메일을 보내든지 전화해서 가능한 시간을 확인할게요. 지금 장소나 공개를 확정한 것은 아니에요.",
+        "sourceKo": "가상 준비 모임의 협의입니다. 두 사람은 동등한 동료이며 장소를 최종 승인할 권한은 없습니다.\n가: 현재 화요일에 쓸 수 있는 방은 하나이고 정원은 열다섯 명이에요. 저는 시간 약속을 지키는 것이 중요해요.\n나: 저는 더 많은 사람이 의견을 나누는 것이 중요해요. 방이 하나 더 있다면 두 모임으로 나눌 수 있겠지만 지금 추가 방은 없어요.\n가: 시간이 더 걸리더라도 안전 확인은 생략하지 않을게요. 정원을 지키는 한 이 방을 신청하는 데는 동의할 수 있어요.\n나: 작은 모임이나마 먼저 열면 도움이 되겠어요. 화요일이 어렵다면 목요일이라도 검토해 볼 수 있어요. 다만 그날 방이 있는지는 아직 몰라요.\n가: 직접 만난다거나 온라인으로 의견을 듣는 방법도 있겠네요. 어느 방식이든 기록 공개는 별도 동의가 필요해요.\n나: 맞아요. 요약만 공개하더라도 동의는 받아야 해요. 동의가 없는 한 공개할 수 없어요. 제가 장소 담당자에게 메일을 보내든지 전화해서 가능한 시간을 확인할게요. 지금 장소나 공개를 확정한 것은 아니에요.",
         "questions": [
           {
             "id": "counterfactual",
