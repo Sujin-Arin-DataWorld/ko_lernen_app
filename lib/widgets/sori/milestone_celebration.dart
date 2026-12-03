@@ -9,6 +9,7 @@ import 'button.dart';
 import 'celebration.dart';
 import 'character_clip.dart';
 import 'content_feedback_card.dart';
+import 'level_seal_celebration.dart';
 import 'mascot.dart';
 import 'mascot_preference.dart';
 import 'sheet.dart';
@@ -22,6 +23,37 @@ Future<void> showMilestoneCelebration(
   Milestone milestone, {
   required ContentFeedbackContext feedbackContext,
 }) async {
+  if (milestone.type == MilestoneType.level &&
+      (milestone.value == 5 || milestone.value == 10)) {
+    final feedback = ContentFeedbackControllerScope.maybeOf(context);
+    SoundService.levelUp();
+    final requestedFeedback = await Navigator.of(context, rootNavigator: true)
+        .push<bool>(
+          PageRouteBuilder<bool>(
+            transitionDuration: const Duration(milliseconds: 260),
+            reverseTransitionDuration: const Duration(milliseconds: 165),
+            pageBuilder: (_, __, ___) => LevelSealCelebration(
+              level: milestone.value,
+              allowFeedback: feedback?.featureGate.isEnabled ?? false,
+            ),
+            transitionsBuilder: (ctx, animation, secondary, child) =>
+                MediaQuery.disableAnimationsOf(ctx) || Storage.reducedMotion
+                ? child
+                : FadeTransition(opacity: animation, child: child),
+          ),
+        );
+    if (requestedFeedback == true && feedback != null && context.mounted) {
+      await showSoriSheet<void>(
+        context: context,
+        builder: (_) => ContentFeedbackCard(
+          feedbackContext: feedbackContext,
+          featureGate: feedback.featureGate,
+          submitFeedback: feedback.submitFeedback,
+        ),
+      );
+    }
+    return;
+  }
   SoriCelebration.burst(context);
   if (milestone.type == MilestoneType.level) {
     SoundService.levelUp();

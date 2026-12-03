@@ -135,6 +135,8 @@ void main() {
       await _pumpUntilMilestoneIsStored(tester, expectedCount: 2);
 
       expect(Storage.celebratedMilestones.toSet(), {'streak_3', 'level_5'});
+      await tester.tap(find.byKey(const Key('milestone-seal-feedback')));
+      await tester.pumpAndSettle();
       expect(find.byType(ContentFeedbackCard), findsOneWidget);
       expect(
         tester
@@ -263,7 +265,11 @@ Future<void> _pumpUntilMilestoneIsStored(
   for (var attempt = 0; attempt < 30; attempt++) {
     await tester.pump(const Duration(milliseconds: 100));
     if (Storage.celebratedMilestones.length == expectedCount &&
-        find.byType(ContentFeedbackCard).evaluate().isNotEmpty) {
+        (find.byType(ContentFeedbackCard).evaluate().isNotEmpty ||
+            find
+                .byKey(const Key('milestone-seal-close'))
+                .evaluate()
+                .isNotEmpty)) {
       return;
     }
   }
