@@ -69,6 +69,11 @@ class SpielprofilGateway {
     return user == null || user.isAnonymous ? null : user.uid;
   }
 
+  String? get anonymousUid {
+    final user = AuthService.current;
+    return user != null && user.isAnonymous ? user.uid : null;
+  }
+
   bool get phoneVerified =>
       memberUid != null &&
       (AuthService.current?.phoneNumber?.isNotEmpty ?? false);

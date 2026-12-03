@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import '../widgets/sori/section_header.dart';
 import '../widgets/sori/tokens.dart';
 import '../widgets/sori/mascot_preference.dart';
+import '../widgets/sori/profile_hopae.dart';
 import '../widgets/sori/card.dart';
 import '../widgets/sori/dialog.dart';
 import '../widgets/sori/button.dart';
@@ -25,6 +26,7 @@ import '../services/course_progress_service.dart';
 import '../services/gye_service.dart';
 import '../services/learning_data_export_service.dart';
 import '../data/learner_motivation.dart';
+import '../features/spielprofil/spielprofil_draft.dart';
 import '../models/gye.dart';
 import '../models/scenario.dart';
 import '../widgets/sori/motivation_sheet.dart';
@@ -478,7 +480,12 @@ class _ProfileScreenState extends State<ProfileScreen>
     final providers = account.providers;
     final linked = providers.isDurable;
     final providerLabel = _providerLabel(t, providers);
-    final name = account.displayName;
+    final chosenName = widget.previewMode
+        ? null
+        : SpielprofilDraft.completedNameFor(account);
+    final name =
+        chosenName ??
+        (linked ? (account.displayName ?? providerLabel) : t.profileGuestName);
     final motivation =
         (widget.previewMotivation ??
                 learnerMotivationFromId(Storage.motivation))
@@ -515,12 +522,25 @@ class _ProfileScreenState extends State<ProfileScreen>
                 final copy = Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
-                      t.profileJourneyTitle(
-                        linked ? (name ?? providerLabel) : t.profileGuestName,
+                    if (chosenName != null)
+                      Semantics(
+                        container: true,
+                        header: true,
+                        excludeSemantics: true,
+                        label: t.profileJourneyTitle(chosenName),
+                        child: ConstrainedBox(
+                          constraints: const BoxConstraints(
+                            maxWidth: 320,
+                            maxHeight: 104,
+                          ),
+                          child: ProfileHopae(name: chosenName),
+                        ),
+                      )
+                    else
+                      Text(
+                        t.profileJourneyTitle(name),
+                        style: SoriTextTheme.of(context).h2,
                       ),
-                      style: SoriTextTheme.of(context).h2,
-                    ),
                     const SizedBox(height: Spacing.xs),
                     Text(
                       '${t.profileJourneySummary(_levelLabel(t), motivation?.label(t) ?? t.profileLearningGoalNotSet)} · '
@@ -707,7 +727,7 @@ class _ProfileScreenState extends State<ProfileScreen>
                 operations: _accountOperations,
                 builder: (context, linkAvailable) => linked
                     ? _ConnectedCard(
-                        name: name ?? providerLabel,
+                        name: account.displayName ?? providerLabel,
                         onConnectGoogle: providers.isGoogleLinked
                             ? null
                             : () => _connectWith(AccountLinkProvider.google),

@@ -1,4 +1,5 @@
 import 'dart:async';
+
 import 'package:ko_lernen_app/services/sound_service.dart';
 import 'package:ko_lernen_app/models/quest.dart';
 import 'package:ko_lernen_app/models/course_mastery.dart';
@@ -17,14 +18,22 @@ import 'package:ko_lernen_app/screens/first_voice_success_screen.dart';
 import 'package:ko_lernen_app/screens/sori_stage/sori_stage_reward_receipt_sheet.dart';
 import 'package:ko_lernen_app/widgets/sori/game_reward.dart';
 import 'package:ko_lernen_app/widgets/sori/route_observer.dart';
+
 import 'support/sori_stage_pump.dart';
+
 import 'package:ko_lernen_app/services/learning_journey.dart';
 import 'package:ko_lernen_app/services/today_learning_snapshot.dart';
 import 'package:ko_lernen_app/models/sori_stage_progression.dart';
 import 'package:ko_lernen_app/models/hanok_competence.dart';
 import 'package:ko_lernen_app/widgets/sori/learning_focus.dart';
-import 'package:ko_lernen_app/widgets/sori/today_learning_card.dart';
+import 'package:ko_lernen_app/widgets/five_tab_artwork.dart';
+import 'package:ko_lernen_app/features/dancheong/dancheong_screens.dart';
+import 'package:ko_lernen_app/features/spielprofil/spielprofil_draft.dart';
+import 'package:ko_lernen_app/services/local_data_lifetime.dart';
+import 'package:ko_lernen_app/widgets/sori/profile_hopae.dart';
+import 'package:ko_lernen_app/screens/sori_stage/sori_stage_five_tabs.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ko_lernen_app/l10n/generated/app_localizations.dart';
 import 'package:ko_lernen_app/screens/app_shell.dart';
@@ -35,7 +44,10 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'support/real_fonts.dart';
 
 void main() {
-  setUpAll(() => loadSoriRealFonts(materialIcons: true));
+  setUpAll(() async {
+    await loadSoriRealFonts(materialIcons: true);
+    await rootBundle.loadString('assets/five_tabs/scenes.json');
+  });
   setUp(() async {
     LearningJourneyObserver.shared.cancel();
     CourseProgressService.shared.resetForTesting();
@@ -108,8 +120,7 @@ void main() {
               contentLinks: [link],
             ),
             isTrue,
-            reason:
-                'An empty fallback would incorrectly count this persisted historical success.',
+            reason: 'An empty fallback would incorrectly count this persisted historical success.',
           );
         }
         final events = <String>[];
@@ -159,7 +170,7 @@ void main() {
           ),
         );
         await pumpSoriStage(tester);
-        final caller = tester.element(find.byType(SoriLearningFocus).first);
+        final caller = tester.element(find.byType(SoriStageFiveTabs));
         final scope = LearningFocusScope.maybeOf(caller)!;
         final returned = scope.open(
           caller,
@@ -191,8 +202,7 @@ void main() {
           expect(
             written,
             isTrue,
-            reason:
-                'The queued course write must settle after the pre-attempt read.',
+            reason: 'The queued course write must settle after the pre-attempt read.',
           );
           expect(writeError, isNull);
         }
@@ -263,7 +273,7 @@ void main() {
         ),
       );
       await tester.pump();
-      final context = tester.element(find.byType(SoriLearningFocus).first);
+      final context = tester.element(find.byType(SoriStageFiveTabs));
       final scope = LearningFocusScope.maybeOf(context)!;
       final first = scope.open(
         context,
@@ -363,8 +373,17 @@ void main() {
         ),
       );
       await pumpSoriStage(tester);
-      final caller = tester.element(find.byType(SoriLearningFocus).first);
-      final scope = LearningFocusScope.maybeOf(caller)!;
+      final shell = tester.element(find.byType(SoriStageFiveTabs));
+      final scope = LearningFocusScope.maybeOf(shell)!;
+      final transient = OverlayEntry(
+        builder: (_) =>
+            const SizedBox(key: ValueKey('transient-launch-control')),
+      );
+      Overlay.of(shell).insert(transient);
+      await tester.pump();
+      final caller = tester.element(
+        find.byKey(const ValueKey('transient-launch-control')),
+      );
       expect(scope.notifier!.value!.ready, isTrue);
       expect(aggregate.isCompleted, isFalse);
       final returned = scope.open(
@@ -387,6 +406,8 @@ void main() {
       expect(scope.notifier!.generation, generation);
       expect(LearningJourneyObserver.shared.active, same(journey));
       aggregate.complete(snapshot);
+      transient.remove();
+      transient.dispose();
       await pumpSoriStage(tester);
       expect(caller.mounted, isFalse);
       // The real persistence boundary awards XP; no native row presents it.
@@ -512,7 +533,7 @@ void main() {
         ),
       );
       await pumpSoriStage(tester);
-      final caller = tester.element(find.byType(TodayLearningCard).first);
+      final caller = tester.element(find.byType(SoriStageFiveTabs));
       final scope = LearningFocusScope.maybeOf(caller)!;
       expect(scope.notifier!.value!.ready, isTrue);
       final returned = scope.open(
@@ -584,9 +605,11 @@ void main() {
       );
       await pumpUntilFound(
         tester,
-        find.byKey(const ValueKey('learning-focus-start')),
+        find.byWidgetPredicate(
+          (w) => w is FiveTabArtwork && w.values['unitLevel'] == 'A1',
+        ),
       );
-      final caller = tester.element(find.byType(SoriLearningFocus).first);
+      final caller = tester.element(find.byType(SoriStageFiveTabs));
       final controller = LearningFocusScope.maybeOf(caller)!.notifier!;
       expect(controller.value?.brief?.unit.level, 'a1');
       final oldDestination = controller.value!.destination;
@@ -631,7 +654,9 @@ void main() {
       await pumpSoriStage(tester);
       await pumpUntilFound(
         tester,
-        find.byKey(const ValueKey('learning-focus-start')),
+        find.byWidgetPredicate(
+          (w) => w is FiveTabArtwork && w.values['unitLevel'] == 'A2',
+        ),
       );
       await pumpSoriStage(tester);
       expect(controller.value?.brief?.unit.level, 'a2');
@@ -670,15 +695,19 @@ void main() {
         expectedArgs.courseContext.contentKind,
       );
       expect(controller.value!.destination, isNot(oldDestination));
-      await tester.tap(find.text('Learn').last);
       await pumpUntilFound(
         tester,
-        find.byKey(const ValueKey('c5-course-start')),
+        find.byKey(const ValueKey('five-tab-nav-1')),
+      );
+      await tester.tap(find.byKey(const ValueKey('five-tab-nav-1')));
+      await pumpUntilFound(
+        tester,
+        find.byKey(const ValueKey('five-tab-action-continue')),
       );
       await pumpSoriStage(tester);
       expect(controller.value?.brief?.unit.id, expected!.brief!.unit.id);
       final learnContext = tester.element(
-        find.byKey(const ValueKey('c5-course-start')),
+        find.byKey(const ValueKey('five-tab-action-continue')),
       );
       expect(
         LearningFocusScope.maybeOf(learnContext)!.notifier,
@@ -698,17 +727,28 @@ void main() {
     addTearDown(tester.view.resetPhysicalSize);
     addTearDown(tester.view.resetDevicePixelRatio);
 
+    await const SpielprofilDraft(
+      name: 'Christian',
+      step: SpielprofilStep.complete,
+    ).save(LocalDataLifetime.capture());
     await tester.pumpWidget(_app(const AppShell()));
-    await tester.pump();
+    await pumpUntilFound(tester, find.byKey(const ValueKey('five-tab-nav-0')));
 
     expect(find.byType(SoriStageShell), findsOneWidget);
-    for (final label in const ['Today', 'Learn', 'Games', 'Hanok', 'Gye']) {
-      expect(find.text(label), findsWidgets, reason: label);
+    expect(
+      tester.widget<ProfileHopae>(find.byType(ProfileHopae)).name,
+      'Christian',
+    );
+    for (var index = 0; index < 5; index++) {
+      expect(find.byKey(ValueKey('five-tab-nav-$index')), findsOneWidget);
     }
-    expect(find.byTooltip('Profile'), findsOneWidget);
+    expect(
+      find.byKey(const ValueKey('five-tab-action-profile')),
+      findsOneWidget,
+    );
   });
 
-  testWidgets('720dp shell uses a rail and keeps all touch targets at 48dp', (
+  testWidgets('720dp shell keeps all artwork navigation targets at 48dp', (
     tester,
   ) async {
     tester.view.physicalSize = const Size(720, 1000);
@@ -717,13 +757,149 @@ void main() {
     addTearDown(tester.view.resetDevicePixelRatio);
 
     await tester.pumpWidget(_app(const AppShell()));
-    await tester.pump();
+    await pumpUntilFound(tester, find.byKey(const ValueKey('five-tab-nav-0')));
 
-    expect(find.byType(NavigationRail), findsOneWidget);
-    final profile = tester.getSize(find.byTooltip('Profile'));
+    for (var index = 0; index < 5; index++) {
+      final size = tester.getSize(find.byKey(ValueKey('five-tab-nav-$index')));
+      expect(size.shortestSide, greaterThanOrEqualTo(48));
+    }
+    final profile = tester.getSize(
+      find.byKey(const ValueKey('five-tab-action-profile')),
+    );
     expect(profile.width, greaterThanOrEqualTo(48));
     expect(profile.height, greaterThanOrEqualTo(48));
   });
+
+  testWidgets(
+    'Hanok sections keep Gye, artwork and physical Back on their real routes',
+    (tester) async {
+      tester.view.physicalSize = const Size(390, 844);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.resetPhysicalSize);
+      addTearDown(tester.view.resetDevicePixelRatio);
+      final opened = <RouteSettings>[];
+      final nav = GlobalKey<NavigatorState>();
+      await tester.pumpWidget(
+        MaterialApp(
+          navigatorKey: nav,
+          locale: const Locale('en'),
+          supportedLocales: AppL10n.supportedLocales,
+          localizationsDelegates: AppL10n.localizationsDelegates,
+          builder: (context, child) => MediaQuery(
+            data: MediaQuery.of(context).copyWith(disableAnimations: true),
+            child: child!,
+          ),
+          home: const AppShell(),
+          onGenerateRoute: (settings) {
+            opened.add(settings);
+            return MaterialPageRoute<void>(
+              settings: settings,
+              builder: (_) =>
+                  Scaffold(appBar: AppBar(), body: Text(settings.name!)),
+            );
+          },
+        ),
+      );
+      Future<void> tap(String id) async {
+        final target = find.byKey(ValueKey(id));
+        await pumpUntilFound(tester, target);
+        await tester.tap(target);
+        await pumpSoriStage(tester);
+      }
+
+      await tap('five-tab-nav-3');
+      await tap('five-tab-action-sectionGye');
+      await tap('five-tab-action-gye');
+      expect(opened.last.name, '/gye/hub');
+      nav.currentState!.pop();
+      await pumpSoriStage(tester);
+      expect(find.byKey(const ValueKey('five-tab-action-gye')), findsOneWidget);
+      await tester.binding.handlePopRoute();
+      await pumpSoriStage(tester);
+      expect(
+        find.byKey(const ValueKey('five-tab-action-room')),
+        findsOneWidget,
+      );
+      await tap('five-tab-action-sectionDancheong');
+      await tap('five-tab-action-dancheongArtworks');
+      expect(opened.last.name, '/dancheong-studio');
+      expect(
+        (opened.last.arguments! as DancheongStudioArgs).tab,
+        DancheongStudioTab.artwork,
+      );
+      nav.currentState!.pop();
+      await pumpSoriStage(tester);
+      await tap('five-tab-nav-4');
+      await tap('five-tab-action-dailyQuests');
+      await pumpUntilFound(
+        tester,
+        find.byKey(const ValueKey('five-tab-grant-20')),
+      );
+      expect(find.byKey(const ValueKey('five-tab-grant-20')), findsOneWidget);
+      expect(Storage.pendingBoxes, isEmpty);
+      await tap('five-tab-hanok-quests');
+      expect(
+        find.byKey(const PageStorageKey('five-tab-quest-q_punggyeong')),
+        findsOneWidget,
+      );
+      await tap('five-tab-detail-nav-0');
+      expect(
+        tester.widget<FiveTabArtwork>(find.byType(FiveTabArtwork)).tabIndex,
+        0,
+      );
+      expect(Storage.pendingBoxes, isEmpty);
+      expect(Storage.xp, 0);
+      await tester.pumpWidget(const SizedBox.shrink());
+    },
+  );
+
+  testWidgets(
+    'Learn and Games share the confirmed CEFR filter and preserve course, rewards and personal study',
+    (tester) async {
+      tester.view.physicalSize = const Size(390, 844);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.resetDevicePixelRatio);
+      addTearDown(tester.view.resetPhysicalSize);
+      await tester.runAsync(() async {
+        await CourseProgressService.shared.initializeForPlacement('a1');
+        await Storage.addCompletedScenario('mart_grocery');
+        await Storage.setPendingBoxes(['q_punggyeong']);
+      });
+      final before = Storage.courseMasterySnapshotRawJson;
+      final xp = Storage.xp;
+      await tester.pumpWidget(_app(const AppShell()));
+      Future<void> tap(Finder finder) async {
+        await pumpUntilFound(tester, finder);
+        await tester.ensureVisible(finder);
+        await tester.tap(finder);
+        await pumpSoriStage(tester);
+      }
+
+      await tap(find.byKey(const ValueKey('five-tab-nav-1')));
+      final badge = find.byKey(const ValueKey('five-tab-action-level'));
+      final choice = find.byKey(const ValueKey('five-tab-level-B2'));
+      await tap(badge);
+      await tap(choice);
+      await tap(find.text('Cancel'));
+      expect(Storage.browseLevelCode, isNot('b2'));
+      await tap(badge);
+      await tap(choice);
+      await tap(find.text('Apply'));
+      expect(Storage.browseLevelCode, 'b2');
+      await tap(find.byKey(const ValueKey('five-tab-nav-2')));
+      final art = tester.widget<FiveTabArtwork>(find.byType(FiveTabArtwork));
+      expect(art.values['selectedLevel'], 'B2');
+      await tap(badge);
+      await tester.binding.handlePopRoute();
+      await pumpSoriStage(tester);
+      expect(choice, findsNothing);
+      expect(Storage.courseMasterySnapshotRawJson, before);
+      expect(Storage.completedScenarios, contains('mart_grocery'));
+      expect(Storage.pendingBoxes, ['q_punggyeong']);
+      expect(Storage.xp, xp);
+      await tester.pumpWidget(const SizedBox.shrink());
+    },
+  );
 
   testWidgets('tutorial replay returns the new shell to Today', (tester) async {
     tester.view.physicalSize = const Size(390, 844);
@@ -732,18 +908,18 @@ void main() {
     addTearDown(tester.view.resetDevicePixelRatio);
 
     await tester.pumpWidget(_app(const AppShell()));
-    await tester.pump();
-    await tester.tap(find.byTooltip('Games').last);
+    await pumpUntilFound(tester, find.byKey(const ValueKey('five-tab-nav-0')));
+    await tester.tap(find.byKey(const ValueKey('five-tab-nav-2')));
     await tester.pump();
     expect(
-      tester.widget<NavigationBar>(find.byType(NavigationBar)).selectedIndex,
+      tester.widget<FiveTabArtwork>(find.byType(FiveTabArtwork)).tabIndex,
       2,
     );
 
     AppShell.replayHomeTour.value++;
     await tester.pump();
     expect(
-      tester.widget<NavigationBar>(find.byType(NavigationBar)).selectedIndex,
+      tester.widget<FiveTabArtwork>(find.byType(FiveTabArtwork)).tabIndex,
       0,
     );
   });
@@ -757,13 +933,13 @@ void main() {
     addTearDown(tester.view.resetDevicePixelRatio);
 
     await tester.pumpWidget(_app(const AppShell()));
-    await tester.pump();
+    await pumpUntilFound(tester, find.byKey(const ValueKey('five-tab-nav-0')));
 
     AppShell.openStageTab(2);
     await tester.pump();
 
     expect(
-      tester.widget<NavigationBar>(find.byType(NavigationBar)).selectedIndex,
+      tester.widget<FiveTabArtwork>(find.byType(FiveTabArtwork)).tabIndex,
       2,
     );
     expect(

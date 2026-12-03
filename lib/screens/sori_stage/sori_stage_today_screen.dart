@@ -81,6 +81,7 @@ class SoriStageTodayScreen extends StatefulWidget {
     this.active = true,
     this.forceStaticHero = false,
     this.onOpenGames,
+    this.shellBuilder,
   });
 
   final Future<SoriStageProgressionSnapshot> Function()? loadSnapshot;
@@ -97,9 +98,8 @@ class SoriStageTodayScreen extends StatefulWidget {
   /// golden fixtures remain read-only. Milestone ownership tests can opt in.
   final bool? enableMilestoneCelebrations;
 
-  /// The shell keeps Today mounted in an IndexedStack. Presentation side
-  /// effects (tour and milestone sheet) are admitted only while this tab is
-  /// visible.
+  /// The shell keeps the Today snapshot owner mounted across tab changes.
+  /// Tours and the milestone sheet are admitted while Today is visible.
   final bool active;
 
   /// Keeps the mascot frame deterministic in pixel tests.
@@ -107,6 +107,18 @@ class SoriStageTodayScreen extends StatefulWidget {
 
   /// Switches the existing shell tab without creating another game owner.
   final VoidCallback? onOpenGames;
+
+  /// The root artwork shares this screen's snapshot, first-visit tour and
+  /// milestone presenter. Standalone Today and its details retain their layout.
+  final Widget Function(
+    BuildContext context,
+    SoriStageProgressionSnapshot? snapshot,
+    GlobalKey missionKey,
+    VoidCallback? showDetails,
+    VoidCallback refresh,
+    VoidCallback onArtworkReady,
+  )?
+  shellBuilder;
 
   @override
   State<SoriStageTodayScreen> createState() => _SoriStageTodayScreenState();
@@ -146,7 +158,8 @@ class _SoriStageTodayScreenState extends State<SoriStageTodayScreen> {
     if (oldWidget.active != widget.active) {
       _presentationGeneration++;
     }
-    if (widget.active && (becameActive || loaderChanged)) {
+    if ((widget.active && becameActive) ||
+        (loaderChanged && (widget.active || widget.shellBuilder != null))) {
       // Re-entering Today is also its freshness boundary. This both avoids a
       // hidden-tab presentation and reflects rewards/progress earned elsewhere.
       _todayUnavailable = null;
@@ -594,6 +607,25 @@ class _SoriStageTodayScreenState extends State<SoriStageTodayScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final shellBuilder = widget.shellBuilder;
+    if (shellBuilder != null) {
+      return FutureBuilder<SoriStageProgressionSnapshot>(
+        future: _future,
+        builder: (context, result) {
+          final data = result.connectionState == ConnectionState.done
+              ? result.data
+              : null;
+          return shellBuilder(
+            context,
+            data,
+            _missionTourKey,
+            data == null ? null : () => _showDetails(data),
+            _reload,
+            () => _scheduleHomeTour(requireUnseen: true),
+          );
+        },
+      );
+    }
     final t = AppL10n.of(context);
     return Scaffold(
       body: CStageBackground(

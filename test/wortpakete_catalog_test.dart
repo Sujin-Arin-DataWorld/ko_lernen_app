@@ -366,8 +366,7 @@ Future<void> _warmCaptureAssets(WidgetTester tester) async {
   final paths = <String>[
     'assets/illustrations/concept_c/material_atlas.png',
     'design_assets/hoeren/home-c-v1.png',
-    for (final name in ['today', 'learn', 'games', 'hanok', 'gye'])
-      'assets/icons/navigation/$name.png',
+    for (var i = 0; i < 5; i++) 'assets/five_tabs/art/nav-symbol-$i.webp',
     for (final name in [
       'topic-fan',
       'topic-cup',

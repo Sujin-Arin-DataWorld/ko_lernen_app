@@ -8641,6 +8641,57 @@ class AppL10nDe extends AppL10n {
   String get soriStageNavGye => 'Gye';
 
   @override
+  String get soriStageNavRewards => 'Belohnungen';
+
+  @override
+  String get fiveTabsPrevious => 'Bisher gelernt';
+
+  @override
+  String get fiveTabsPreviousEmpty =>
+      'Dein erster geübter Ausdruck erscheint hier.';
+
+  @override
+  String get fiveTabsDailyTasks => 'Lernaufgaben';
+
+  @override
+  String get fiveTabsHanokTasks => 'Hanok-Aufgaben';
+
+  @override
+  String get fiveTabsOwned => 'In deiner Sammlung';
+
+  @override
+  String get fiveTabsExample => 'Übungsbeispiel';
+
+  @override
+  String get fiveTabsHearingQuestion => 'Was hörst du?';
+
+  @override
+  String get fiveTabsAllScenarios => 'Alle Szenarien';
+
+  @override
+  String get fiveTabsAllListening => 'Alle Hörübungen';
+
+  @override
+  String get fiveTabsFirstUnit => 'Erste neue Einheit';
+
+  @override
+  String get fiveTabsSecondUnit => 'Zweite neue Einheit';
+
+  @override
+  String get fiveTabsCredited => 'Gutgeschrieben';
+
+  @override
+  String get fiveTabsPending => 'Noch offen';
+
+  @override
+  String get fiveTabsChoosePack => 'Wortpaket wählen';
+
+  @override
+  String fiveTabsNeedWords(int count) {
+    return 'Für diese Übung brauchst du ein Paket mit mindestens $count Wörtern.';
+  }
+
+  @override
   String get soriStageProfileTooltip => 'Profil';
 
   @override
