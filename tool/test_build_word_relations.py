@@ -8,6 +8,8 @@ import unittest
 from unittest import mock
 
 from tool import build_word_relations as builder
+from tools.content_factory import promote_batch_19_loader_coverage as batch19
+from tools.content_factory import promote_batch_20_full_surface as batch20
 
 
 class WordRelationPreservationTests(unittest.TestCase):
@@ -20,11 +22,31 @@ class WordRelationPreservationTests(unittest.TestCase):
     def test_full_live_payload_is_preserved_including_all_48_promoted_clusters(self):
         result = builder.build_payload(self.vocab, self.live)
         self.assertEqual(result, self.live)
-        self.assertEqual(len(result['clusters']), 114)
+        self.assertEqual(len(result['clusters']), 116)
         promoted = [c for c in result['clusters']
                     if c['id'].startswith(('rel_batch19_', 'rel_batch20_'))]
         self.assertEqual(len(promoted), 48)
         self.assertEqual(builder.OUT.read_bytes(), self.live_bytes)
+
+    def test_promoted_sources_reproduce_every_live_relation_with_later_vocab_present(self):
+        _, older = batch19.add_media_and_relations(builder.ROOT, {"vocabPackUnitMap": {}})
+        newer = batch20.relation_records(batch20.vocab_records())
+        live = {c["id"]: c for c in self.live["clusters"] if c["id"].startswith("rel_batch")}
+        self.assertEqual({c["id"]: c for c in [*older, *newer]}, live)
+
+    def test_contexts_are_bilingual_and_do_not_reveal_answers(self):
+        for cluster in self.live["clusters"]:
+            for word in cluster["synonyms"] + cluster["antonyms"]:
+                for language in ("De", "En"):
+                    hint = word["quizSense" + language]
+                    self.assertTrue(hint.strip(), (cluster["id"], language))
+                    self.assertNotIn(word["ko"], hint, (cluster["id"], language))
+        by_word = {c["sourceKo"]: c for c in self.live["clusters"]}
+        self.assertEqual([w["ko"] for w in by_word["좋다"]["antonyms"]], ["나쁘다"])
+        self.assertEqual(by_word["항상"]["antonyms"], [])
+        self.assertIn("가끔", {w["ko"] for w in by_word["항상"]["related"]})
+        self.assertEqual(by_word["좀"]["sourceVocabId"], "vocab_a1_0484")
+        self.assertEqual(by_word["언니"]["sourceVocabId"], "vocab_a1_0039")
 
     def test_future_promotions_and_top_level_metadata_are_preserved(self):
         existing = deepcopy(self.live)

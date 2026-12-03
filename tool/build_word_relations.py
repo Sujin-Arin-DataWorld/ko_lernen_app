@@ -24,6 +24,9 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools" / "content_factory"))
+from word_relation_context import apply_reviewed_context
+
 VOCAB = ROOT / "assets" / "data" / "korean_vocab.csv"
 OUT = ROOT / "assets" / "data" / "word_relations.json"
 
@@ -3064,7 +3067,7 @@ def enrich(clusters: list[dict[str, object]]) -> list[dict[str, object]]:
             if isinstance(current, list) and current:
                 continue
             cluster[key] = items
-    return clusters
+    return apply_reviewed_context(clusters, include_new_seeds=True)
 
 
 def validate_clusters(clusters: list[dict[str, object]]) -> None:
@@ -3087,9 +3090,11 @@ def validate_clusters(clusters: list[dict[str, object]]) -> None:
             for item in record[field]:
                 require_strings(item, ("ko", "de", "en"))
                 optional = (("exampleKo", "exampleDe", "exampleEn") if field == "expressions"
-                            else ("nuanceDe", "nuanceEn", "vocabId"))
+                            else ("nuanceDe", "nuanceEn", "vocabId", "quizSenseDe", "quizSenseEn"))
                 if any(key in item and not isinstance(item[key], str) for key in optional):
                     raise ValueError(f"{record['id']}: malformed {field} metadata")
+                if "quizSenseDe" in item or "quizSenseEn" in item:
+                    require_strings(item, ("quizSenseDe", "quizSenseEn"))
     for field, label in (("id", "cluster ids"), ("sourceKo", "source words")):
         values = [c[field] for c in clusters]
         if len(values) != len(set(values)):

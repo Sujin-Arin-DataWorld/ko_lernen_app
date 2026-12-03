@@ -10,9 +10,9 @@
         "en": "목표 means something you aim to achieve or a state you want to reach; a goal can also be defined as a specific number or action."
       },
       "situation": {
-        "ko": "회사나 개인 계획에서 이번 분기, 이번 해에 이루고 싶은 것을 말할 때 쓴다.",
-        "de": "Man benutzt es, wenn man sagt, was man dieses Quartal oder dieses Jahr in der Arbeit oder im Privatleben erreichen will.",
-        "en": "You use it when stating what you want to achieve this quarter or this year, at work or in your personal life."
+        "ko": "면접에서는 “올해 목표는 무엇인가요?”라고 물을 수 있어요. 친구에게 “올해 뭐 해 보고 싶어?”라고 하면 아직 정하지 않은 바람까지 이야기할 수 있어요.",
+        "de": "Im Bewerbungsgespräch fragt 올해 목표는 무엇인가요? nach einem Ziel. Unter Freunden lässt 올해 뭐 해 보고 싶어? („Was würdest du dieses Jahr gern ausprobieren?“) auch ungefähre Wünsche zu.",
+        "en": "At an interview, 올해 목표는 무엇인가요? asks about a goal. With a friend, 올해 뭐 해 보고 싶어? (“What would you like to try this year?”) also leaves room for wishes."
       },
       "patterns": [
         {
@@ -37,9 +37,9 @@
         {
           "headword": "목적",
           "vocabId": null,
-          "ko": "목적은 행동의 이유나 의도이고, 목표는 그 이유로 도달하려는 구체적 결과다.",
-          "de": "목적 ist der Grund oder die Absicht hinter einer Handlung, 목표 ist das konkrete Ergebnis, das man damit erreichen will.",
-          "en": "목적 is the reason or intention behind an action, while 목표 is the concrete result you aim to reach because of it."
+          "ko": "목적은 무엇을 위해 하는지, 목표는 무엇을 이루려는지에 초점을 둔다. 둘 다 이루고자 하는 일을 가리킬 수 있다.",
+          "de": "목적 fragt eher nach dem Zweck, 목표 nach dem angestrebten Ziel. Beide können bezeichnen, was man erreichen möchte.",
+          "en": "목적 emphasizes the purpose of an action and 목표 its target. Both can refer to what someone hopes to achieve."
         }
       ],
       "register": "neutral",
@@ -67,9 +67,9 @@
         "en": "결국 introduces the eventual outcome of a process or passage of time; the outcome can be positive or negative."
       },
       "situation": {
-        "ko": "기대했던 것과 다르게 일이 흘러갔을 때, 그 결과를 담담하게 말할 때 쓴다.",
-        "de": "Man benutzt es, wenn man nüchtern beschreibt, dass etwas anders gelaufen ist als erhofft.",
-        "en": "You use it to calmly state an outcome that turned out differently from what was hoped."
+        "ko": "“결국 버스 탔어”는 이것저것 따져 보고 버스를 탔다는 말이에요. 같은 자리에서 “드디어 버스 탔어!”라고 하면 한참 기다렸다는 느낌이 나요.",
+        "de": "결국 버스 탔어 heißt „Am Ende bin ich mit dem Bus gefahren“. 드디어 버스 탔어! passt, wenn du endlich einsteigen konntest.",
+        "en": "결국 버스 탔어 means “I ended up taking the bus.” 드디어 버스 탔어! sounds like you finally managed to get on."
       },
       "patterns": [
         {
@@ -124,9 +124,9 @@
         "en": "드디어 highlights something finally happening after waiting or preparation. It often expresses joy or relief, but can also appear with unexpected outcomes or irony."
       },
       "situation": {
-        "ko": "오랜 준비나 기다림 끝에 원하던 결과가 나왔을 때, 기쁨을 나누며 쓴다.",
-        "de": "Man benutzt es, wenn man nach langer Vorbereitung oder Wartezeit das gewünschte Ergebnis feiert.",
-        "en": "You use it to share happiness when a desired result finally arrives after a long wait or preparation."
+        "ko": "오래 기다린 친구에게 “드디어 왔네!”라고 할 수 있어요. 반가운 말인지 늦었다는 타박인지는 표정과 말투에 달려 있어요.",
+        "de": "드디어 왔네! („Da bist du ja endlich!“) kann eine herzliche Begrüßung oder ein Vorwurf wegen der Verspätung sein. Achte auf Ton und Gesichtsausdruck.",
+        "en": "드디어 왔네! (“You're finally here!”) can welcome a friend or chide them for being late. Listen to the tone and look at their expression."
       },
       "patterns": [
         {
@@ -176,14 +176,14 @@
       "id": "vocab_b1_0072",
       "level": "B1",
       "nuance": {
-        "ko": "일정은 날짜와 시간이 구체적으로 정해진 계획을 가리키며, 순서와 기한이 중요하다.",
-        "de": "일정 bezeichnet einen Plan mit konkret festgelegten Terminen, bei dem Reihenfolge und Fristen wichtig sind.",
-        "en": "일정 refers to a plan with specific dates and times set, where order and deadlines matter."
+        "ko": "일정은 어떤 일을 언제 할지 정했거나 정하려는 계획이다. 하루의 약속 하나부터 여러 날의 행사 계획까지 가리킬 수 있다.",
+        "de": "일정 ist ein Zeitplan oder Termin. Er kann bereits feststehen oder noch abgestimmt werden.",
+        "en": "일정 is a schedule or appointment. It may already be set or still under discussion."
       },
       "situation": {
-        "ko": "회의나 여행, 프로젝트에서 언제 무엇을 할지 물어보거나 조정할 때 쓴다.",
-        "de": "Man benutzt es, wenn man bei Meetings, Reisen oder Projekten fragt oder abstimmt, wann was passiert.",
-        "en": "You use it when asking about or coordinating when things happen in meetings, trips, or projects."
+        "ko": "회의에서는 “다음 주 일정 괜찮으세요?”라고 물어요. 친구에게 “다음 주 언제 돼?”라고 하면 만날 수 있는 시간을 물어요. ‘돼’는 ‘되어’를 줄인 표준 표기예요.",
+        "de": "다음 주 일정 괜찮으세요? fragt höflich, ob der Terminplan passt. Unter Freunden fragt 다음 주 언제 돼?, wann jemand Zeit hat. 돼 ist die korrekte Kurzform von 되어.",
+        "en": "다음 주 일정 괜찮으세요? politely checks whether the schedule works. Between friends, 다음 주 언제 돼? asks when someone is free. 돼 is the standard contracted spelling of 되어."
       },
       "patterns": [
         {
@@ -208,9 +208,9 @@
         {
           "headword": "계획",
           "vocabId": "vocab_a2_0496",
-          "ko": "계획은 하려는 의도나 방향을 뜻하고, 일정은 그 계획을 날짜와 시간으로 구체화한 것이다.",
-          "de": "계획 ist die Absicht oder Richtung, 일정 ist diese Absicht mit konkreten Terminen und Zeiten.",
-          "en": "계획 is the intention or direction, while 일정 turns that intention into concrete dates and times."
+          "ko": "계획은 무엇을 어떻게 할지 세우는 것이고, 일정은 그중 언제 무엇을 할지에 초점을 둔다.",
+          "de": "계획 ist ein Plan dafür, was man wie tun will. Bei 일정 steht im Vordergrund, wann etwas stattfindet.",
+          "en": "계획 is a plan for what to do and how. 일정 focuses on when things happen."
         }
       ],
       "register": "neutral",
@@ -238,9 +238,9 @@
         "en": "지불 is a relatively formal term for paying. 결제 focuses on processing or settling a payment, not just the payment method; cash payment is also 현금 결제."
       },
       "situation": {
-        "ko": "계약서나 안내문, 공식적인 문의에서 돈을 내야 하는 의무나 방식을 말할 때 쓴다.",
-        "de": "Man findet es in Verträgen, Hinweisen oder offiziellen Anfragen, wenn es um die Zahlungspflicht oder Zahlungsweise geht.",
-        "en": "You find it in contracts, notices, or official inquiries when referring to the obligation or method of paying."
+        "ko": "영수증에는 ‘지불 금액’이라고 적혀 있어도 계산대에서는 “카드로 낼게요”라고 할 수 있어요. 친구에게 “내가 낼게”라고 하면 자기가 돈을 내겠다는 뜻이에요.",
+        "de": "Auf dem Beleg kann 지불 금액 („gezahlter Betrag“) stehen. An der Kasse passt 카드로 낼게요 („Ich zahle mit Karte“), unter Freunden 내가 낼게 („Ich zahle“).",
+        "en": "A receipt might say 지불 금액 (“amount paid”). At the till, 카드로 낼게요 means “I'll pay by card.” To a friend, 내가 낼게 offers to pay."
       },
       "patterns": [
         {
@@ -295,9 +295,9 @@
         "en": "송별회 is a general term for a gathering held for someone who is leaving."
       },
       "situation": {
-        "ko": "동료나 친구가 이직, 유학, 이사 등으로 떠날 때 마지막으로 모이는 자리를 안내할 때 쓴다.",
-        "de": "Man benutzt es, wenn man ein letztes Treffen ankündigt, weil ein Kollege oder Freund den Job wechselt, ins Ausland geht oder umzieht.",
-        "en": "You use it when announcing a final get-together because a colleague or friend is changing jobs, studying abroad, or moving."
+        "ko": "“금요일에 송별회가 있어요”는 모임의 성격을 밝혀요. 떠나는 동료에게 “가기 전에 다 같이 밥 한번 먹어요”라고 제안해도 같은 자리를 마련할 수 있어요.",
+        "de": "금요일에 송별회가 있어요 kündigt eine Abschiedsfeier an. Mit 가기 전에 다 같이 밥 한번 먹어요 lädst du jemanden vor dem Abschied zu einem gemeinsamen Essen ein.",
+        "en": "금요일에 송별회가 있어요 announces a farewell gathering. 가기 전에 다 같이 밥 한번 먹어요 invites the person leaving to have a meal with everyone."
       },
       "patterns": [
         {
@@ -347,14 +347,14 @@
       "id": "vocab_b1_0230",
       "level": "B1",
       "nuance": {
-        "ko": "똑같다는 같다보다 강조된 표현으로, 차이가 전혀 없이 완전히 동일하다는 느낌을 준다.",
-        "de": "똑같다 ist eine verstärkte Form von 같다 und betont, dass es überhaupt keinen Unterschied gibt, alles ist völlig identisch.",
-        "en": "똑같다 is an intensified form of 같다 and emphasizes that there is absolutely no difference, everything is completely identical."
+        "ko": "‘똑같다’는 비교하는 점에서 차이가 없다고 강조한다. ‘우리 키가 똑같아’에서는 키를 비교한다.",
+        "de": "똑같다 betont die Übereinstimmung in dem Punkt, um den es geht. In 우리 키가 똑같아 haben beide dieselbe Körpergröße.",
+        "en": "똑같다 emphasizes sameness in the respect being compared. 우리 키가 똑같아 means the two people are the same height."
       },
       "situation": {
-        "ko": "두 사람이나 물건을 비교하면서 놀라울 정도로 똑같다는 것을 강조하고 싶을 때 쓴다.",
-        "de": "Man benutzt es, wenn man beim Vergleich zweier Personen oder Dinge betonen will, wie erstaunlich identisch sie sind.",
-        "en": "You use it when comparing two people or things and want to emphasize how strikingly identical they are."
+        "ko": "친구가 산 컵을 보고 “내 거랑 진짜 똑같아!”라고 하면 같은 모양 등을 강조해요. “내 거인 것 같아”는 그 컵이 내 것인지 짐작하는 말이에요.",
+        "de": "내 거랑 진짜 똑같아! heißt beim Anblick einer Tasse „Die sieht wirklich genauso aus wie meine!“ 내 거인 것 같아 heißt dagegen „Ich glaube, das ist meine“.",
+        "en": "About a cup, 내 거랑 진짜 똑같아! means “It's exactly like mine!” 내 거인 것 같아 means “I think that one is mine.”"
       },
       "patterns": [
         {
@@ -409,9 +409,9 @@
         "en": "퇴거하다 is a formal term for leaving or vacating a place where one lived or stayed. It is common in contractual or legal contexts, but does not necessarily mean forced eviction."
       },
       "situation": {
-        "ko": "임대 계약 종료나 재개발 등 공식적인 절차에서 언제까지 나가야 하는지 안내할 때 쓴다.",
-        "de": "Man benutzt es bei offiziellen Vorgängen wie Mietvertragsende oder Sanierung, um mitzuteilen, bis wann man ausziehen muss.",
-        "en": "You use it in official processes like a lease ending or redevelopment to state by when someone must move out."
+        "ko": "안내문에는 ‘퇴거 예정일’이라고 쓸 수 있어요. 집주인에게 날짜를 알려 줄 때는 “이달 말에 방을 뺄게요”라고 해도 자연스러워요.",
+        "de": "Auf einem Formular kann 퇴거 예정일 („voraussichtlicher Auszugstermin“) stehen. Dem Vermieter kannst du sagen 이달 말에 방을 뺄게요 („Ich ziehe Ende des Monats aus“).",
+        "en": "A form may ask for the 퇴거 예정일 (“planned move-out date”). To the landlord you can say 이달 말에 방을 뺄게요 (“I'll move out at the end of the month”)."
       },
       "patterns": [
         {
@@ -466,9 +466,9 @@
         "en": "맡다 means taking responsibility for a task or role. The task may be volunteered for or assigned by someone else."
       },
       "situation": {
-        "ko": "회의나 행사에서 누가 특정 역할을 책임지고 맡을지 정할 때 쓴다.",
-        "de": "Man benutzt es, wenn bei einem Meeting oder einer Veranstaltung festgelegt wird, wer eine bestimmte Aufgabe verantwortlich übernimmt.",
-        "en": "You use it when deciding who will take responsible charge of a specific role at a meeting or event."
+        "ko": "행사에서 “제가 통역을 맡았어요”라고 하면 맡은 역할을 소개해요. 외국어가 통하지 않는 친구 옆에서 “내가 통역해 줄게”라고 하면 지금 도와주겠다는 뜻이에요.",
+        "de": "제가 통역을 맡았어요 stellt deine Rolle bei einer Veranstaltung vor. Mit 내가 통역해 줄게 bietest du einem Freund an, für ihn zu dolmetschen.",
+        "en": "제가 통역을 맡았어요 introduces your role as the interpreter at an event. 내가 통역해 줄게 offers to interpret for a friend on the spot."
       },
       "patterns": [
         {
@@ -523,9 +523,9 @@
         "en": "정산 means calculating and reconciling income, expenses, or amounts due to finalize an account. It covers shared costs as well as business or personal expenses."
       },
       "situation": {
-        "ko": "룸메이트나 팀원끼리 공과금이나 비용을 나눠 낸 뒤 최종 금액을 맞출 때 쓴다.",
-        "de": "Man benutzt es, wenn Mitbewohner oder Teammitglieder nach geteilten Kosten am Ende den genauen Betrag abgleichen.",
-        "en": "You use it when roommates or teammates who split costs settle the final exact amount at the end."
+        "ko": "같이 사는 친구에게 “이번 달 전기 요금 나눠 내자”라고 하면 비용을 나누자는 뜻이에요. 이미 낸 돈까지 따져 각자 몫을 맞출 때는 “공과금 정산하자”가 어울려요.",
+        "de": "이번 달 전기 요금 나눠 내자 schlägt vor, die Stromrechnung zu teilen. Mit 공과금 정산하자 könnt ihr auch bereits gezahlte Beträge untereinander abrechnen.",
+        "en": "이번 달 전기 요금 나눠 내자 suggests splitting the electricity bill. 공과금 정산하자 can include working out who owes whom for bills already paid."
       },
       "patterns": [
         {
@@ -575,14 +575,14 @@
       "id": "vocab_b1_0438",
       "level": "B1",
       "nuance": {
-        "ko": "담임 선생님은 한 반을 책임지고 지속적으로 관리하는 특정 선생님을 가리키는 구체적인 말이다.",
-        "de": "담임 선생님 bezeichnet konkret die eine Lehrkraft, die dauerhaft für eine bestimmte Klasse verantwortlich ist.",
-        "en": "담임 선생님 specifically refers to the one teacher who is continuously responsible for a particular class."
+        "ko": "담임 선생님은 학교에서 한 반을 맡아 학생들을 지도하는 선생님이다.",
+        "de": "담임 선생님 ist eine Lehrkraft, die für eine Schulklasse zuständig ist.",
+        "en": "담임 선생님 is a homeroom teacher responsible for a class at school."
       },
       "situation": {
-        "ko": "학부모 상담이나 학교 행사에서 그 반을 맡은 특정 선생님을 콕 집어 말할 때 쓴다.",
-        "de": "Man benutzt es bei Elterngesprächen oder Schulveranstaltungen, um genau die Lehrkraft dieser Klasse zu meinen.",
-        "en": "You use it at parent conferences or school events to specifically refer to the teacher in charge of that class."
+        "ko": "친구에게 “우리 담임 선생님이 그러셨어”라고 소개해요. 그분을 직접 부를 때는 “선생님, 질문 있어요”라고 하면 돼요.",
+        "de": "Mit 우리 담임 선생님이 그러셨어 erzählst du, was deine Klassenlehrkraft gesagt hat. Direkt ansprechen kannst du sie mit 선생님, 질문 있어요 („Ich habe eine Frage“).",
+        "en": "우리 담임 선생님이 그러셨어 tells a friend that your class teacher said so. To address that teacher directly, say 선생님, 질문 있어요 (“I have a question”)."
       },
       "patterns": [
         {
@@ -607,9 +607,9 @@
         {
           "headword": "선생님",
           "vocabId": "vocab_a1_0014",
-          "ko": "선생님은 가르치는 사람을 두루 가리키는 일반적인 말이고, 담임 선생님은 그중에서도 한 반을 책임지는 특정 선생님을 가리킨다.",
-          "de": "선생님 ist das allgemeine Wort für eine unterrichtende Person, 담임 선생님 meint speziell die eine Lehrkraft, die für eine Klasse verantwortlich ist.",
-          "en": "선생님 is the general word for a teacher, while 담임 선생님 specifically refers to the one teacher responsible for a class."
+          "ko": "학교에서 ‘선생님’은 여러 선생님에게 쓸 수 있는 호칭이다. ‘우리 담임 선생님’은 우리 반을 맡은 선생님을 가리킨다.",
+          "de": "In der Schule kann man verschiedene Lehrkräfte mit 선생님 ansprechen. 우리 담임 선생님 meint die Lehrkraft, die für die eigene Klasse zuständig ist.",
+          "en": "At school, 선생님 can address different teachers. 우리 담임 선생님 refers to a teacher responsible for your own class."
         }
       ],
       "register": "formal",
@@ -637,9 +637,9 @@
         "en": "협조 means helping or contributing to a task. It often appears in formal notices or work requests, but does not mean only the request itself."
       },
       "situation": {
-        "ko": "공지문이나 업무 메일에서 상대에게 정해진 절차를 따라 달라고 정중히 부탁할 때 쓴다.",
-        "de": "Man findet es in Ankündigungen oder Arbeits-E-Mails, wenn man höflich bittet, ein festgelegtes Verfahren einzuhalten.",
-        "en": "You find it in notices or work emails when politely asking someone to follow a set procedure."
+        "ko": "안내문의 ‘협조 부탁드립니다’만으로는 할 일이 뚜렷하지 않을 수 있어요. 문 앞에서는 “지나갈 수 있게 문 좀 잡아 주시겠어요?”처럼 원하는 행동을 말해요.",
+        "de": "협조 부탁드립니다 bittet allgemein um Mithilfe. An der Tür sagt 지나갈 수 있게 문 좀 잡아 주시겠어요? genau, was helfen würde („Würden Sie mir die Tür aufhalten?“).",
+        "en": "협조 부탁드립니다 asks for cooperation in general. 지나갈 수 있게 문 좀 잡아 주시겠어요? asks for a particular action (“Would you hold the door so I can get through?”)."
       },
       "patterns": [
         {
@@ -694,9 +694,9 @@
         "en": "덜 relatively indicates less than a certain baseline, without stating an exact amount."
       },
       "situation": {
-        "ko": "이전 상태나 다른 사람의 기준과 비교해서 더 적게 원하거나 상태가 약함을 말할 때 쓴다.",
-        "de": "Man benutzt es, wenn man im Vergleich zu einem früheren Zustand oder einem anderen Maßstab etwas Geringeres möchte oder beschreibt.",
-        "en": "You use it when, compared to a previous state or someone else's standard, you want less of something or describe a weaker state."
+        "ko": "“덜 맵게 해 주세요”는 평소보다 맵지 않게 해 달라는 말이에요. “조금 매워요”는 먹어 보고 맵기가 어느 정도인지 말해요.",
+        "de": "덜 맵게 해 주세요 bestellt das Gericht weniger scharf als üblich. 조금 매워요 beschreibt nach dem Probieren, dass es ein bisschen scharf ist.",
+        "en": "덜 맵게 해 주세요 asks for the dish less spicy than usual. 조금 매워요 means “It's a little spicy” and describes it after tasting it."
       },
       "patterns": [
         {
@@ -751,9 +751,9 @@
         "en": "게으르다 is a blunt, everyday word for being unwilling to move or work."
       },
       "situation": {
-        "ko": "자신의 게으름을 가볍게 말할 수 있지만, 다른 사람에게 게으르다고 하면 비난이나 상처가 될 수 있으므로 관계와 상황을 살펴 쓴다.",
-        "de": "Über die eigene Faulheit kann man scherzhaft sprechen. Andere als 게으르다 zu bezeichnen, kann jedoch vorwurfsvoll oder verletzend wirken; Beziehung und Situation sind zu beachten.",
-        "en": "It can be used lightly about your own laziness, but calling someone else 게으르다 can sound critical or hurtful; consider the relationship and situation."
+        "ko": "“너는 게을러”라고 하면 상대의 성격을 판단하는 말이 돼요. 친구와 밀린 일을 의논할 때는 “이거 아직 못 했어?”처럼 실제 행동을 물을 수 있어요.",
+        "de": "너는 게을러 („Du bist faul“) beurteilt die Person. 이거 아직 못 했어? fragt einen Freund, ob er zu dieser konkreten Aufgabe noch nicht gekommen ist.",
+        "en": "너는 게을러 (“You're lazy”) judges the person. 이거 아직 못 했어? asks a friend whether they haven't managed to do this particular task yet."
       },
       "patterns": [
         {
@@ -808,9 +808,9 @@
         "en": "궁금하다 is a psychological adjective that expresses the inner state of wanting to know something, even without directly asking."
       },
       "situation": {
-        "ko": "결과나 소식을 아직 몰라서 궁금한 마음을 부드럽게 드러낼 때, 직접적인 질문 대신 자주 쓴다.",
-        "de": "Man benutzt es oft anstelle einer direkten Frage, um sanft auszudrücken, dass man ein Ergebnis oder eine Neuigkeit noch nicht kennt und neugierig ist.",
-        "en": "You often use it instead of a direct question, to gently reveal that you don't yet know a result or piece of news and are curious."
+        "ko": "직접 묻기 전에 “하나 궁금한 게 있는데요”라고 말을 꺼낼 수 있어요. “하나 물어봐도 될까요?”는 질문해도 되는지 상대에게 먼저 물어요.",
+        "de": "하나 궁금한 게 있는데요 leitet etwas ein, das dich interessiert. 하나 물어봐도 될까요? bittet ausdrücklich um Erlaubnis, eine Frage zu stellen.",
+        "en": "하나 궁금한 게 있는데요 introduces something you're curious about. 하나 물어봐도 될까요? explicitly asks permission to ask a question."
       },
       "patterns": [
         {
@@ -865,9 +865,9 @@
         "en": "미루다 is the general verb for pushing a task off to later, sometimes carrying a hint of a bad habit."
       },
       "situation": {
-        "ko": "회의나 약속, 숙제 등을 다른 사정 때문에 나중으로 늦출 때 자주 쓴다.",
-        "de": "Man benutzt es oft, wenn man Meetings, Verabredungen oder Hausaufgaben wegen anderer Umstände auf später verschiebt.",
-        "en": "You often use it when postponing meetings, appointments, or homework to later due to other circumstances."
+        "ko": "안내문에는 ‘회의가 연기되었습니다’라고 적어요. 동료에게 “회의를 한 시간만 미룰 수 있을까요?”라고 하면 시간을 바꿔 달라는 제안이에요.",
+        "de": "회의가 연기되었습니다 teilt eine bereits beschlossene Verschiebung mit. 회의를 한 시간만 미룰 수 있을까요? schlägt vor, die Sitzung um eine Stunde zu verschieben.",
+        "en": "회의가 연기되었습니다 announces that a meeting has been postponed. 회의를 한 시간만 미룰 수 있을까요? asks whether it could be moved back an hour."
       },
       "patterns": [
         {
@@ -922,9 +922,9 @@
         "en": "고치다 is an everyday word covering not just fixing broken objects but also correcting bad habits or mistakes in a text."
       },
       "situation": {
-        "ko": "전자기기나 물건이 고장 났을 때, 또는 글이나 습관을 바로잡을 때 두루 쓴다.",
-        "de": "Man benutzt es breit, wenn ein Gerät kaputt ist, oder wenn man einen Text oder eine Angewohnheit korrigiert.",
-        "en": "You use it broadly when a device is broken, or when correcting a piece of writing or a habit."
+        "ko": "“자전거 고치러 가요”는 자전거를 수리하러 간다는 말이에요. “문장 좀 고쳐 줄래?”에서는 친구에게 글을 다듬어 달라고 부탁해요. 이때 ‘수리하다’는 어울리지 않아요.",
+        "de": "In 자전거 고치러 가요 geht es um eine Reparatur. 문장 좀 고쳐 줄래? bittet einen Freund um eine sprachliche Korrektur. Dafür passt 수리하다 nicht.",
+        "en": "자전거 고치러 가요 is about getting a bicycle fixed. 문장 좀 고쳐 줄래? asks a friend to edit a sentence. 수리하다 would sound out of place there."
       },
       "patterns": [
         {
@@ -979,9 +979,9 @@
         "en": "소개하다 means introducing people to one another or presenting the features and content of something. This is often a first introduction, but need not be."
       },
       "situation": {
-        "ko": "모임이나 회사에서 새 사람을 서로에게 알리거나, 장소나 물건을 처음 알려줄 때 쓴다.",
-        "de": "Man benutzt es bei Treffen oder in der Firma, um eine neue Person bekannt zu machen, oder um einen Ort oder ein Produkt erstmals vorzustellen.",
-        "en": "You use it at gatherings or work to introduce a new person, or to present a place or item for the first time."
+        "ko": "“새로 온 분 소개할게요”라고 하면 그 사람을 처음 만나게 해 줘요. “이분을 추천해요”라고 하면 일이나 역할에 적합하다는 판단까지 전해요.",
+        "de": "새로 온 분 소개할게요 stellt die neu hinzugekommene Person vor. 이분을 추천해요 empfiehlt sie für eine Aufgabe oder Rolle.",
+        "en": "새로 온 분 소개할게요 introduces someone new. 이분을 추천해요 recommends the person for a task or role."
       },
       "patterns": [
         {
@@ -1036,9 +1036,9 @@
         "en": "제안하다 means putting forward an idea or approach for discussion. Who benefits depends on the proposal and situation."
       },
       "situation": {
-        "ko": "회의나 대화에서 새로운 방법이나 계획을 함께 검토해 보자고 꺼낼 때 쓴다.",
-        "de": "Man benutzt es in Meetings oder Gesprächen, wenn man eine neue Methode oder einen Plan zur gemeinsamen Prüfung vorschlägt.",
-        "en": "You use it in meetings or conversations when bringing up a new method or plan for joint consideration."
+        "ko": "“우리 창가에 앉을까?”는 둘이 할 일을 제안해요. “창문 좀 닫아 줄래?”는 친구에게 특정 행동을 부탁해요.",
+        "de": "Mit 우리 창가에 앉을까? („Wollen wir am Fenster sitzen?“) schlägst du etwas für euch beide vor. 창문 좀 닫아 줄래? bittet den anderen, das Fenster zu schließen.",
+        "en": "우리 창가에 앉을까? (“Shall we sit by the window?”) proposes something to do together. 창문 좀 닫아 줄래? asks the other person to close it."
       },
       "patterns": [
         {
@@ -1093,9 +1093,9 @@
         "en": "약속하다 broadly covers both making an appointment for a time and firmly promising to keep a commitment in the future."
       },
       "situation": {
-        "ko": "다시 만날 시간을 정하거나, 앞으로의 행동을 반드시 지키겠다고 다짐할 때 쓴다.",
-        "de": "Man benutzt es, wenn man einen Termin zum Wiedersehen festlegt oder fest verspricht, sich künftig an etwas zu halten.",
-        "en": "You use it when setting a time to meet again, or firmly vowing to follow through on future behavior."
+        "ko": "“꼭 갈게”라고 친구에게 말하면 약속이 될 수 있어요. 혼자 “이번에는 꼭 가야지”라고 하면 내 다짐을 말하는 거예요.",
+        "de": "꼭 갈게 kann gegenüber einem Freund ein Versprechen sein. Sagst du dir selbst 이번에는 꼭 가야지, ist es ein persönlicher Vorsatz.",
+        "en": "꼭 갈게 can be a promise to a friend. 이번에는 꼭 가야지, said to yourself, expresses your own resolve."
       },
       "patterns": [
         {
@@ -1150,9 +1150,9 @@
         "en": "사원 refers to someone who works for a company and can also be a rank title, depending on the company."
       },
       "situation": {
-        "ko": "회사 소개나 신입 사원 채용처럼 회사 구성원을 이야기할 때 쓴다.",
-        "de": "Das Wort kommt etwa bei Firmenvorstellungen oder der Suche nach neuen Beschäftigten vor.",
-        "en": "The word is used when discussing company staff, for example in company introductions or recruitment."
+        "ko": "“저희 회사 직원이에요”는 회사에서 일한다는 소개예요. 직급을 묻는 자리에서 “사원이에요”라고 하면 그 회사의 직급을 가리킬 수도 있어요.",
+        "de": "저희 회사 직원이에요 stellt jemanden als Mitarbeiter vor. Auf die Frage nach der Position kann 사원이에요 eine bestimmte Stufe in der Firmenhierarchie nennen.",
+        "en": "저희 회사 직원이에요 says someone works for the company. In answer to a question about rank, 사원이에요 can name a particular grade in that company."
       },
       "patterns": [
         {
@@ -1207,9 +1207,9 @@
         "en": "축제 refers to a set occasion when people come together to celebrate and enjoy themselves; it often follows a topic word, as in 벚꽃 축제 (cherry blossom festival) or 영화 축제 (film festival)."
       },
       "situation": {
-        "ko": "동네, 학교, 지역에서 정기적으로 여는 즐거운 행사를 이야기할 때 쓴다.",
-        "de": "Man benutzt es, wenn man über ein regelmäßig stattfindendes, fröhliches Ereignis im Viertel, in der Schule oder Region spricht.",
-        "en": "You use it when talking about a joyful event regularly held in a neighborhood, school, or region."
+        "ko": "“이번 주말에 축제 가자”라고 하면 구경하거나 즐길 거리가 있는 자리를 떠올려요. “학교 행사가 있어”는 설명회나 기념식에도 쓸 수 있어요.",
+        "de": "이번 주말에 축제 가자 lädt zu einem Fest ein. 학교 행사가 있어 sagt nur, dass die Schule eine Veranstaltung hat. Das kann auch ein Infoabend sein.",
+        "en": "이번 주말에 축제 가자 is an invitation to a festival. 학교 행사가 있어 just means there's a school event, which could also be an information session."
       },
       "patterns": [
         {
@@ -1264,9 +1264,9 @@
         "en": "무제한 means being able to keep using a plan or service with no set limit; it shows up often in ads and product descriptions."
       },
       "situation": {
-        "ko": "휴대폰 요금제, 뷔페, 구독 서비스처럼 정해진 횟수나 양이 없다고 알릴 때 쓴다.",
-        "de": "Man benutzt es bei Handytarifen, Buffets oder Abos, wenn es keine festgelegte Menge oder Anzahl gibt.",
-        "en": "You use it for phone plans, buffets, or subscriptions to say there is no fixed amount or number."
+        "ko": "상품에 ‘데이터 무제한’이라고 쓰여 있으면 데이터 사용량에 관한 말이에요. 속도가 궁금하면 “계속 같은 속도로 쓸 수 있어요?”라고 따로 물어요.",
+        "de": "데이터 무제한 bezieht sich bei einem Tarif auf die Datenmenge. Mit 계속 같은 속도로 쓸 수 있어요? fragst du, ob das Tempo gleich bleibt.",
+        "en": "데이터 무제한 describes the amount of data in a plan. 계속 같은 속도로 쓸 수 있어요? specifically asks whether the speed stays the same."
       },
       "patterns": [
         {
@@ -1321,9 +1321,9 @@
         "en": "마감하다 means bringing business, applications, or work to a close and is often used when discussing a closing time or deadline."
       },
       "situation": {
-        "ko": "가게 영업, 서류 접수, 신청처럼 정해진 마감 시간이 있는 일을 끝낼 때 쓴다.",
-        "de": "Man benutzt es, wenn etwas mit einer festen Frist abgeschlossen wird, z. B. Ladenöffnungszeiten oder Bewerbungen.",
-        "en": "You use it when something with a set deadline is being closed, like shop hours or an application period."
+        "ko": "“오늘 주문 마감했어요”라고 해도 가게에 손님이 남아 있을 수 있어요. “가게 문 닫았어요”는 영업을 끝냈다는 말로도 써요.",
+        "de": "오늘 주문 마감했어요 heißt, dass heute keine Bestellungen mehr angenommen werden. 가게 문 닫았어요 kann heißen, dass das Geschäft für heute geschlossen ist.",
+        "en": "오늘 주문 마감했어요 means they're taking no more orders today. 가게 문 닫았어요 can mean the shop has closed for the day."
       },
       "patterns": [
         {
@@ -1378,9 +1378,9 @@
         "en": "사회 refers to a community in which people live together and to its structures and relationships."
       },
       "situation": {
-        "ko": "뉴스, 교육, 토론처럼 사람들 전체와 관련된 문제나 구조를 이야기할 때 쓴다.",
-        "de": "Man benutzt es in Nachrichten, Bildung oder Diskussionen, wenn es um Probleme oder Strukturen geht, die alle betreffen.",
-        "en": "You use it in news, education, or discussions when talking about issues or structures affecting people as a whole."
+        "ko": "“사회가 달라졌어”라고 하면 제도나 생활 방식까지 달라졌다는 뜻이 될 수 있어요. “사람들 생각이 달라졌어”라면 바뀐 것이 생각이라고 짚어 줘요.",
+        "de": "사회가 달라졌어 kann auch Institutionen oder Lebensweisen meinen. 사람들 생각이 달라졌어 lässt ausdrücklich die Ansichten der Menschen als verändert erkennen.",
+        "en": "사회가 달라졌어 can cover institutions or ways of living. 사람들 생각이 달라졌어 specifically says people's views have changed."
       },
       "patterns": [
         {
@@ -1435,9 +1435,9 @@
         "en": "해결 refers to solving a problem, resolving a conflict, or dealing with a difficulty."
       },
       "situation": {
-        "ko": "문제, 갈등, 어려움처럼 해결이 필요한 상황을 이야기할 때 쓴다.",
-        "de": "Man benutzt es, wenn man über Probleme, Konflikte oder Schwierigkeiten spricht, die gelöst werden müssen.",
-        "en": "You use it when talking about problems, conflicts, or difficulties that need to be resolved."
+        "ko": "접속이 안 되던 앱이 다시 열리면 “이제 돼요!”라고 해도 문제가 해결됐다는 말이 돼요. 퀴즈에서 “답을 찾았어요”는 정답을 알아냈다는 말이에요.",
+        "de": "Funktioniert eine App wieder, meldet 이제 돼요! („Jetzt geht’s!“) die Lösung des Problems. Beim Quiz sagt 답을 찾았어요, dass du die Antwort gefunden hast.",
+        "en": "When an app works again, 이제 돼요! (“It works now!”) signals that the problem is solved. In a quiz, 답을 찾았어요 means you found the answer."
       },
       "patterns": [
         {
@@ -1487,14 +1487,14 @@
       "id": "vocab_b1_0010",
       "level": "B1",
       "nuance": {
-        "ko": "정치는 국가나 사회를 운영하는 공적인 활동을 가리키는 말이며, 일상 대화에서는 조심스럽게 쓴다.",
-        "de": "정치 bezeichnet die öffentlichen Angelegenheiten, mit denen ein Staat oder eine Gesellschaft geführt wird; im Alltag spricht man eher vorsichtig darüber.",
-        "en": "정치 names the public business of governing a country or society; in casual conversation, people tend to bring it up cautiously."
+        "ko": "정치는 나라를 운영하고 공적인 문제를 논의하고 결정하는 활동을 가리킨다. 친구끼리 선거 이야기를 할 때도 ‘정치 얘기’라고 할 수 있다.",
+        "de": "정치 bezeichnet Politik, etwa das Regieren oder das Aushandeln öffentlicher Entscheidungen. Auch ein Gespräch unter Freunden über Wahlen kann 정치 얘기 heißen.",
+        "en": "정치 means politics, including governing and making decisions on public issues. Friends talking about elections can call their conversation 정치 얘기."
       },
       "situation": {
-        "ko": "뉴스나 토론에서 국가 운영과 관련된 주제를 이야기할 때 쓴다.",
-        "de": "Man benutzt es in Nachrichten oder Diskussionen, wenn es um Themen der Staatsführung geht.",
-        "en": "You use it in news or discussions when talking about topics related to running the country."
+        "ko": "“요즘 정치 얘기 많이 해?”는 선거나 정책에 관한 대화를 넓게 가리켜요. “정부가 발표했어”에서는 발표한 기관이 정부예요.",
+        "de": "요즘 정치 얘기 많이 해? fragt allgemein nach Gesprächen über Politik. 정부가 발표했어 benennt die Regierung als diejenige, die etwas bekannt gegeben hat.",
+        "en": "요즘 정치 얘기 많이 해? asks broadly about talking politics. 정부가 발표했어 names the government as the body that made an announcement."
       },
       "patterns": [
         {
@@ -1549,9 +1549,9 @@
         "en": "경제 refers to the production, distribution, and consumption of goods and services or to economic conditions."
       },
       "situation": {
-        "ko": "뉴스나 일상 대화에서 물가, 시장, 나라 전체의 형편을 이야기할 때 쓴다.",
-        "de": "Man benutzt es in Nachrichten oder Alltagsgesprächen, wenn es um Preise, den Markt oder die Lage des Landes geht.",
-        "en": "You use it in news or everyday talk when discussing prices, the market, or the country's overall situation."
+        "ko": "친구가 “요즘 장 보기가 겁나”라고 하면 자기 살림에서 물가 부담을 느낀다는 뜻일 수 있어요. 그 말만으로 나라 경제 전체에 대한 판단까지 한 것은 아니에요.",
+        "de": "요즘 장 보기가 겁나 kann die Belastung durch hohe Einkaufspreise ausdrücken. 지금 경제 상황이 어때요? fragt dagegen nach der allgemeinen Wirtschaftslage.",
+        "en": "요즘 장 보기가 겁나 can express how daunting grocery prices feel. 지금 경제 상황이 어때요? asks about the wider economic situation."
       },
       "patterns": [
         {
@@ -1606,9 +1606,9 @@
         "en": "과정 refers to the stages or course of something from its beginning toward an outcome."
       },
       "situation": {
-        "ko": "일이나 공부가 진행되는 동안의 단계나 경험을 이야기할 때 쓴다.",
-        "de": "Man benutzt es, wenn man über die Schritte oder Erfahrungen spricht, während eine Aufgabe oder ein Studium läuft.",
-        "en": "You use it when talking about the stages or experiences while a task or study is underway."
+        "ko": "“만드는 과정이 재밌었어”는 만들어 가는 경험을 말해요. “신청은 어떻게 하면 돼요?”는 내가 따라야 할 절차를 묻는 말이에요.",
+        "de": "만드는 과정이 재밌었어 beschreibt das Erlebnis des Herstellens. 신청은 어떻게 하면 돼요? fragt nach den Schritten für die Anmeldung.",
+        "en": "만드는 과정이 재밌었어 describes the experience of making something. 신청은 어떻게 하면 돼요? asks what steps to follow to sign up."
       },
       "patterns": [
         {
@@ -1658,14 +1658,14 @@
       "id": "vocab_b1_0019",
       "level": "B1",
       "nuance": {
-        "ko": "상황은 어떤 일이 벌어지고 있는 형편이나 조건을 가리키며, 상황이 좋다/나쁘다, 상황을 보다처럼 평가 표현과 자주 결합한다.",
-        "de": "상황 bezeichnet die Umstände oder Bedingungen, unter denen etwas gerade geschieht; es verbindet sich oft mit Bewertungen wie 상황이 좋다/나쁘다 (die Lage ist gut/schlecht) oder 상황을 보다 (die Lage beobachten).",
-        "en": "상황 refers to the circumstances or conditions under which something is happening; it often combines with evaluative expressions like 상황이 좋다/나쁘다 (the situation is good/bad) or 상황을 보다 (to watch the situation)."
+        "ko": "상황은 어떤 일을 둘러싼 형편이나 조건이다. ‘당시 상황’은 그때의 형편을, ‘만약의 상황’은 생길 수 있는 일을 가리킨다.",
+        "de": "상황 bezeichnet die Umstände einer Sache. 당시 상황 meint die damalige Lage, 만약의 상황 eine mögliche Situation.",
+        "en": "상황 means the circumstances of an event. 당시 상황 refers to the situation at the time, and 만약의 상황 to a possible scenario."
       },
       "situation": {
-        "ko": "지금 벌어지는 일이나 분위기를 전체적으로 설명할 때 쓴다.",
-        "de": "Man benutzt es, um die aktuelle Lage oder Stimmung insgesamt zu beschreiben.",
-        "en": "You use it to describe the current state of affairs or atmosphere as a whole."
+        "ko": "동료에게 “지금 상황이 어때요?”라고 하면 현재 무슨 일이 벌어지는지 물어요. “이런 경우에는 어떡해요?”라고 하면 그런 일이 생겼을 때의 대처를 물어요.",
+        "de": "지금 상황이 어때요? fragt nach der aktuellen Lage. 이런 경우에는 어떡해요? fragt, was man in so einem Fall tun soll.",
+        "en": "지금 상황이 어때요? asks how things stand now. 이런 경우에는 어떡해요? asks what to do in that kind of case."
       },
       "patterns": [
         {
@@ -1720,9 +1720,9 @@
         "en": "원인 means a factor that brings something about; feelings or judgments can also be causes."
       },
       "situation": {
-        "ko": "사고나 갈등 등이 왜 생겼는지 살펴보거나 설명할 때 쓴다.",
-        "de": "Man verwendet es, um zu untersuchen oder zu erklären, wie etwa ein Unfall oder Konflikt entstanden ist.",
-        "en": "It is used to investigate or explain why something such as an accident or conflict occurred."
+        "ko": "“고장 원인을 찾았어요”는 무엇 때문에 고장이 났는지 알아냈다는 말이에요. 약속에 늦은 친구에게는 “무슨 일 있었어?”라고 사정을 물을 수 있어요.",
+        "de": "고장 원인을 찾았어요 nennt das Ergebnis einer Fehlersuche. Mit 무슨 일 있었어? fragst du einen verspäteten Freund, ob etwas passiert ist.",
+        "en": "고장 원인을 찾았어요 reports finding the cause of a fault. 무슨 일 있었어? asks a friend who's late whether something happened."
       },
       "patterns": [
         {
@@ -1777,9 +1777,9 @@
         "en": "의견 refers to a view or judgment on a topic, in meetings as well as everyday conversation."
       },
       "situation": {
-        "ko": "계획을 함께 정하거나 주제에 대한 각자의 생각을 물을 때 쓴다.",
-        "de": "Man verwendet es, wenn man gemeinsam plant oder nach Ansichten zu einem Thema fragt.",
-        "en": "It is used when making plans together or asking for views on a topic."
+        "ko": "회의에서는 “이 안에 대해 의견 있으세요?”라고 물어요. 친한 사이에서는 “넌 어떻게 생각해?”라고 할 수 있고, 처음 만난 사람에게는 “어떻게 생각하세요?”라고 해요.",
+        "de": "이 안에 대해 의견 있으세요? lädt im Meeting zu Stellungnahmen ein. 넌 어떻게 생각해? passt unter Freunden. Beim ersten Kennenlernen passt 어떻게 생각하세요? ohne 너.",
+        "en": "이 안에 대해 의견 있으세요? invites views on a proposal at a meeting. 넌 어떻게 생각해? works between friends. With someone new, 어떻게 생각하세요? leaves out 너."
       },
       "patterns": [
         {
@@ -1834,9 +1834,9 @@
         "en": "조건 can refer to requirements, terms of an agreement, or the circumstances surrounding an activity."
       },
       "situation": {
-        "ko": "계약, 채용, 조건부 제안처럼 미리 정해진 요구 사항을 설명할 때 쓴다.",
-        "de": "Man benutzt es bei Verträgen, Bewerbungen oder bedingten Angeboten, wenn man vorab festgelegte Anforderungen erklärt.",
-        "en": "You use it for contracts, hiring, or conditional offers to explain requirements set in advance."
+        "ko": "“어떤 조건이면 가능해요?”는 될 수 있는 요건을 물어요. 상대가 “금요일이면 돼요”라고 답하면 금요일이라는 조건을 제시한 거예요.",
+        "de": "어떤 조건이면 가능해요? fragt, unter welchen Bedingungen es geht. 금요일이면 돼요 sagt, dass Freitag passen würde.",
+        "en": "어떤 조건이면 가능해요? asks what would make something possible. 금요일이면 돼요 says Friday would work."
       },
       "patterns": [
         {
@@ -1891,9 +1891,9 @@
         "en": "정보 refers to the known content itself, regardless of what form it takes."
       },
       "situation": {
-        "ko": "인터넷 검색, 안내, 뉴스처럼 어떤 주제에 대한 내용을 알려주거나 찾을 때 쓴다.",
-        "de": "Man benutzt es bei Internetsuchen, Auskünften oder Nachrichten, wenn man Inhalte zu einem Thema mitteilt oder sucht.",
-        "en": "You use it for internet searches, guidance, or news when sharing or looking for content on a topic."
+        "ko": "“행사 몇 시에 시작해?”에는 시작 시간을 알려 주면 돼요. “행사 자료 좀 보내 줄래?”라면 일정표나 안내 파일 같은 자료를 보내 달라는 부탁이에요.",
+        "de": "Auf 행사 몇 시에 시작해? reicht eine Uhrzeit als Information. 행사 자료 좀 보내 줄래? bittet um Unterlagen, etwa ein Programm oder eine Datei.",
+        "en": "A start time answers 행사 몇 시에 시작해? 행사 자료 좀 보내 줄래? asks for material such as a programme or a file."
       },
       "patterns": [
         {
@@ -1948,9 +1948,9 @@
         "en": "Here 발전하다 means to improve, as a skill can. In 갈등이 분쟁으로 발전했다 it means that a conflict developed into a dispute."
       },
       "situation": {
-        "ko": "실력, 기술, 사회처럼 어떤 대상이 더 나은 상태로 나아갈 때 쓴다.",
-        "de": "Man benutzt es, wenn Fähigkeiten, Technik oder die Gesellschaft sich zu einem besseren Zustand hin entwickeln.",
-        "en": "You use it when skills, technology, or society are moving toward a better state."
+        "ko": "“기술이 많이 발전했어”는 기술이 전보다 나아졌다는 말이에요. 친구의 연주를 칭찬할 때는 “실력 많이 늘었다!”라고도 해요.",
+        "de": "기술이 많이 발전했어 beschreibt Fortschritt in der Technik. 실력 많이 늘었다! lobt die Fortschritte eines Freundes, etwa beim Musizieren.",
+        "en": "기술이 많이 발전했어 describes advances in technology. 실력 많이 늘었다! tells a friend their skills have really improved, for instance on an instrument."
       },
       "patterns": [
         {
@@ -2005,9 +2005,9 @@
         "en": "참여하다 means taking part in an activity; the form and degree of involvement depend on context."
       },
       "situation": {
-        "ko": "행사나 프로젝트에 함께할 사람을 찾거나 참여 경험을 이야기할 때 쓴다.",
-        "de": "Man verwendet es, um Mitwirkende für Veranstaltungen oder Projekte zu suchen oder von der Teilnahme zu erzählen.",
-        "en": "It is used to invite people to join events or projects or to discuss participation experiences."
+        "ko": "“토론에 참여했어”라고 하면 토론 활동에 함께했다는 뜻이에요. “회의에는 갔는데 듣기만 했어”는 자리에 있었지만 발언하지 않았다는 말이에요.",
+        "de": "토론에 참여했어 sagt, dass du an der Diskussion mitgewirkt hast. 회의에는 갔는데 듣기만 했어 sagt ausdrücklich, dass du beim Treffen nur zugehört hast.",
+        "en": "토론에 참여했어 says you took part in the discussion. 회의에는 갔는데 듣기만 했어 says you attended the meeting and just listened."
       },
       "patterns": [
         {
@@ -2062,9 +2062,9 @@
         "en": "극복하다 means overcoming a difficulty or limitation or getting past its effects."
       },
       "situation": {
-        "ko": "질병, 슬럼프, 두려움처럼 오래 걸리는 어려움을 이겨 냈다고 말할 때 쓴다.",
-        "de": "Man benutzt es, wenn man sagt, dass man eine langwierige Schwierigkeit wie Krankheit, eine Krise oder Angst überwunden hat.",
-        "en": "You use it to say you overcame a long-lasting difficulty, like illness, a slump, or fear."
+        "ko": "“발표할 때 덜 떨려”는 긴장이 줄었다는 말이에요. “발표 공포를 극복했어”라고 하면 두려움을 이겨 냈다는 더 강한 뜻이 돼요.",
+        "de": "발표할 때 덜 떨려 heißt „Bei Vorträgen bin ich weniger nervös“. Mit 발표 공포를 극복했어 sagst du, dass du diese Angst überwunden hast.",
+        "en": "발표할 때 덜 떨려 means “I'm less nervous giving presentations.” 발표 공포를 극복했어 makes the stronger claim that you've overcome the fear."
       },
       "patterns": [
         {
@@ -2119,9 +2119,9 @@
         "en": "인정하다 can mean acknowledging a fact, admitting a mistake, or recognizing ability and value."
       },
       "situation": {
-        "ko": "실수나 잘못을 스스로 밝히거나 상대의 말이 맞다고 할 때 쓴다.",
-        "de": "Man benutzt es, wenn man selbst einen Fehler zugibt oder bestätigt, dass jemand anderes recht hat.",
-        "en": "You use it when admitting your own mistake or acknowledging that someone else is right."
+        "ko": "“그건 내가 잘못했어”라고 하면 자기 잘못을 인정하는 거예요. “알겠어”만으로는 잘못을 인정하는지, 말을 알아들었는지 분명하지 않을 수 있어요.",
+        "de": "그건 내가 잘못했어 räumt den eigenen Fehler ein. 알겠어 kann auch einfach heißen, dass man verstanden hat, was gesagt wurde.",
+        "en": "그건 내가 잘못했어 acknowledges your own mistake. 알겠어 alone can simply mean you've understood what's been said."
       },
       "patterns": [
         {
@@ -2176,9 +2176,9 @@
         "en": "따라서 is a connective adverb that introduces a result or conclusion based on what came before."
       },
       "situation": {
-        "ko": "설명이나 보고에서 앞서 말한 이유에 이어 결론을 제시할 때 쓴다.",
-        "de": "Man verwendet es, um in einer Erklärung oder einem Bericht aus einem genannten Grund eine Schlussfolgerung zu ziehen.",
-        "en": "It is used in explanations or reports to draw a conclusion from a reason already stated."
+        "ko": "보고서에 “따라서 일정을 조정했다”라고 쓸 수 있어요. 동료에게 이야기할 때는 “비가 왔어요. 그래서 하루 미뤘어요”처럼 이유와 결과를 이어요.",
+        "de": "따라서 leitet in einem Bericht eine Folgerung ein. 그래서 verbindet Grund und Folge im Gespräch, etwa in 비가 왔어요. 그래서 하루 미뤘어요 („Es regnete, also haben wir es um einen Tag verschoben“).",
+        "en": "따라서 can introduce a conclusion in a report. In 비가 왔어요. 그래서 하루 미뤘어요, 그래서 links the reason and the result (“It rained, so we put it off a day”)."
       },
       "patterns": [
         {
@@ -2203,9 +2203,9 @@
         {
           "headword": "그래서",
           "vocabId": null,
-          "ko": "‘따라서’와 ‘그래서’는 모두 이유에 결과를 잇는다. ‘따라서’는 논리적인 설명에 자주 쓰인다. 쉬는 날과 알람을 연결한 대화에서는 일부러 논리적으로 따지는 말투처럼 들린다.",
-          "de": "Beide Ausdrücke verbinden Grund und Folge. 따라서 ist in logischen Erklärungen üblich. Im Beispiel mit dem Wecker wirkt es im lockeren Gespräch bewusst förmlich.",
-          "en": "Both expressions link a reason to a result. 따라서 is common in logical explanations. In the example about the alarm, it gives the casual remark a deliberately formal tone."
+          "ko": "‘따라서’는 앞의 내용을 근거로 결론을 이끌어 낼 때 잘 어울린다. ‘그래서’는 이유와 결과를 이을 때 쓰며, 친구에게 일어난 일을 들려줄 때도 자연스럽다.",
+          "de": "따라서 leitet gut eine begründete Schlussfolgerung ein. 그래서 verbindet einen Grund mit seiner Folge und passt auch, wenn man Freunden von etwas erzählt.",
+          "en": "따라서 fits a reasoned conclusion. 그래서 connects a reason with its result and also works when telling a friend what happened."
         }
       ],
       "register": "written",
@@ -2218,9 +2218,9 @@
         },
         {
           "register": "casual",
-          "ko": "내일은 쉬는 날이야. 따라서 알람도 필요 없어.",
-          "de": "Morgen ist frei. Also brauche ich auch keinen Wecker.",
-          "en": "Tomorrow’s a day off. So I don’t need an alarm either."
+          "ko": "내일은 쉬는 날이야. 그래서 알람 안 맞춰도 돼.",
+          "de": "Morgen ist frei. Deshalb brauche ich mir keinen Wecker zu stellen.",
+          "en": "Tomorrow’s a day off. So I don’t need to set an alarm."
         }
       ]
     },
@@ -2233,9 +2233,9 @@
         "en": "반면 contrasts two points and is common in explanatory writing or speech."
       },
       "situation": {
-        "ko": "두 가지를 비교하면서 장단점이나 차이를 격식 있게 설명할 때 쓴다.",
-        "de": "Man benutzt es, wenn man zwei Dinge vergleicht und formell Vor- und Nachteile oder Unterschiede erklärt.",
-        "en": "You use it when comparing two things and formally explaining their pros, cons, or differences."
+        "ko": "두 집을 비교할 때 “여기는 넓은 반면 역에서 멀어요”라고 해요. 친구에게는 “여긴 넓어. 근데 역에서 좀 멀어”라고 할 수 있어요. ‘근데’는 이 대화에서 ‘그런데’처럼 다른 면을 꺼내요.",
+        "de": "여기는 넓은 반면 역에서 멀어요 stellt Größe und Entfernung gegenüber. Unter Freunden geht auch 여긴 넓어. 근데 역에서 좀 멀어 („Es ist geräumig. Aber etwas weit vom Bahnhof“). 근데 greift hier wie 그런데 den anderen Aspekt auf.",
+        "en": "여기는 넓은 반면 역에서 멀어요 contrasts space with distance. With a friend, 여긴 넓어. 근데 역에서 좀 멀어 means “It's roomy. But it's a bit far from the station.” Here 근데, like 그런데, introduces the other side."
       },
       "patterns": [
         {
@@ -2290,9 +2290,9 @@
         "en": "영상 can mean an image on a screen; here it refers to video content, such as on YouTube."
       },
       "situation": {
-        "ko": "유튜브, 소셜 미디어, 뉴스처럼 움직이는 영상 콘텐츠를 이야기할 때 쓴다.",
-        "de": "Man benutzt es bei YouTube, sozialen Medien oder Nachrichten, wenn es um bewegte Videoinhalte geht.",
-        "en": "You use it for YouTube, social media, or news when talking about moving video content."
+        "ko": "“그 장면 영상으로 찍었어?”는 움직임이 담긴 기록을 묻는 말이에요. “사진 찍었어?”라면 한 장의 정지 사진도 답이 돼요.",
+        "de": "그 장면 영상으로 찍었어? fragt nach einer Videoaufnahme der Szene. Auf 사진 찍었어? reicht auch ein einzelnes Foto.",
+        "en": "그 장면 영상으로 찍었어? asks whether you recorded the scene on video. A still photo can answer 사진 찍었어?"
       },
       "patterns": [
         {
@@ -2342,14 +2342,14 @@
       "id": "vocab_b1_0064",
       "level": "B1",
       "nuance": {
-        "ko": "검색하다는 인터넷이나 프로그램의 검색 기능을 이용해 정보를 찾는 것을 가리키며, 인터넷에서 검색하다, 검색창처럼 온라인 활동에서 자주 쓴다.",
-        "de": "검색하다 bezeichnet, mithilfe der Suchfunktion des Internets oder eines Programms nach Informationen zu suchen; man benutzt es oft im Zusammenhang mit Online-Aktivitäten, etwa 인터넷에서 검색하다 (im Internet suchen).",
-        "en": "검색하다 refers to using the search function of the internet or a program to look for information; it is often used in the context of online activity, as in 인터넷에서 검색하다 (to search online)."
+        "ko": "여기서 ‘검색하다’는 검색 기능으로 정보를 찾는다는 뜻이다. 공항에서 짐을 검색한다고 하면 짐을 검사한다는 뜻이다.",
+        "de": "Hier bedeutet 검색하다, mit einer Suchfunktion Informationen zu suchen. Am Flughafen kann 짐을 검색하다 auch die Kontrolle des Gepäcks meinen.",
+        "en": "Here 검색하다 means looking up information with a search tool. At an airport, 짐을 검색하다 can also mean screening luggage."
       },
       "situation": {
-        "ko": "인터넷, 앱, 데이터베이스에서 정보를 찾을 때 쓴다.",
-        "de": "Man benutzt es, wenn man im Internet, in Apps oder Datenbanken nach Informationen sucht.",
-        "en": "You use it when looking for information on the internet, in apps, or in a database."
+        "ko": "“지도 앱에서 이름을 검색해 봐”는 이름을 입력해서 찾으라는 말이에요. “열쇠 좀 찾아봐”처럼 방 안을 살필 때는 보통 ‘찾다’를 써요.",
+        "de": "지도 앱에서 이름을 검색해 봐 fordert zur Suche nach einem Namen in der Karten-App auf. Für die Suche im Zimmer passt 열쇠 좀 찾아봐 („Schau mal nach dem Schlüssel“).",
+        "en": "지도 앱에서 이름을 검색해 봐 means look up a name in a map app. For a physical search in a room, say 열쇠 좀 찾아봐 (“Have a look for the key”)."
       },
       "patterns": [
         {
@@ -2374,9 +2374,9 @@
         {
           "headword": "찾다",
           "vocabId": "vocab_a2_0050",
-          "ko": "검색하다는 인터넷 같은 데이터 안에서 정보를 체계적으로 찾는다는 뜻이고, 찾다는 물건이든 정보든 대상을 가리지 않는 훨씬 일반적인 말이다.",
-          "de": "검색하다 heißt, gezielt in Daten wie dem Internet zu suchen, 찾다 ist das allgemeine Wort für Suchen jeder Art.",
-          "en": "검색하다 means systematically searching within data like the internet, while 찾다 is the general word for searching for anything."
+          "ko": "‘제목을 검색하다’는 제목을 검색어로 찾는 일이다. ‘찾다’는 자료를 찾거나 방에서 열쇠를 찾는 데도 쓴다.",
+          "de": "제목을 검색하다 heißt, nach einem Titel zu suchen, indem man ihn als Suchbegriff verwendet. 찾다 passt auch bei der Suche nach Unterlagen oder einem Schlüssel im Zimmer.",
+          "en": "제목을 검색하다 means using a title as a search term. 찾다 also works for looking for documents or a key in your room."
         }
       ],
       "register": "neutral",
@@ -2404,9 +2404,9 @@
         "en": "다운로드 refers to getting a file or app from the internet onto one's own device; in spoken Korean it is often shortened to 다운받다."
       },
       "situation": {
-        "ko": "앱, 파일, 음악을 내 기기로 받을 때 쓴다.",
-        "de": "Man benutzt es, wenn man eine App, eine Datei oder Musik auf das eigene Gerät holt.",
-        "en": "You use it when getting an app, a file, or music onto your own device."
+        "ko": "파일을 내 기기로 받는 버튼에 ‘다운로드’나 ‘내려받기’가 보여요. 단체 대화방에서 “파일 받았어?”는 파일이 왔는지만 묻는 말일 수도 있어 저장 여부는 따로 확인해요.",
+        "de": "다운로드 und 내려받기 laden eine Datei auf dein Gerät. Im Gruppenchat kann 파일 받았어? nur „Hast du die Datei bekommen?“ bedeuten. Ob sie gespeichert ist, bleibt offen.",
+        "en": "다운로드 and 내려받기 bring a file onto your device. In a group chat, 파일 받았어? may just ask whether it arrived, without establishing that it was saved."
       },
       "patterns": [
         {
@@ -2461,9 +2461,9 @@
         "en": "협력하다 means working together and contributing to a shared task."
       },
       "situation": {
-        "ko": "사람이나 부서, 기관이 함께 일을 해 나가는 상황에서 쓴다.",
-        "de": "Man verwendet es, wenn Menschen, Abteilungen oder Institutionen gemeinsam an etwas arbeiten.",
-        "en": "It is used when people, departments, or institutions work on something together."
+        "ko": "두 팀이 일을 나누어 끝냈다면 “두 팀이 협력했어요”라고 해요. 동료에게 함께하자고 말을 꺼낼 때는 “이거 같이 해 볼까요?”라고 할 수 있어요.",
+        "de": "두 팀이 협력했어요 beschreibt die Zusammenarbeit zweier Teams. Mit 이거 같이 해 볼까요? schlägst du einer Kollegin oder einem Kollegen konkret vor, etwas gemeinsam zu versuchen.",
+        "en": "두 팀이 협력했어요 describes two teams working together. 이거 같이 해 볼까요? invites a colleague to try something together."
       },
       "patterns": [
         {
@@ -2513,14 +2513,14 @@
       "id": "vocab_b1_0069",
       "level": "B1",
       "nuance": {
-        "ko": "보고하다는 맡은 일의 중간 상황이나 결과를 상사나 담당 부서에 문서나 말로 전달하는 것을 가리키며, 회사 업무에서 자주 쓴다.",
-        "de": "보고하다 bedeutet, den Zwischenstand oder das Ergebnis einer eigenen Aufgabe der zuständigen Stelle mündlich oder schriftlich mitzuteilen; man benutzt es oft im Berufsalltag.",
-        "en": "보고하다 refers to conveying the progress or result of one's own task to a supervisor or department, in speech or in writing; it comes up often in office work."
+        "ko": "보고하다는 진행 상황이나 결과 등을 알릴 상대에게 말이나 글로 전하는 것이다. 팀장에게 경과를 보고하거나 회의 참석자들에게 결과를 보고할 수 있다.",
+        "de": "보고하다 heißt, mündlich oder schriftlich über den Stand oder das Ergebnis einer Sache zu berichten, etwa der Teamleitung oder den Anwesenden einer Sitzung.",
+        "en": "보고하다 means reporting progress or results in speech or writing, for example to a team lead or to people attending a meeting."
       },
       "situation": {
-        "ko": "직장에서 상사나 팀에게 진행 상황을 공식적으로 전달할 때 쓴다.",
-        "de": "Man benutzt es im Beruf, wenn man Vorgesetzten oder dem Team formell den Stand einer Sache mitteilt.",
-        "en": "You use it at work when formally telling a boss or team the status of something."
+        "ko": "“팀장님께 보고했어요”는 업무상 정해진 상대에게 경과나 결과를 전했다는 뜻이에요. 같은 소식을 친구에게 전했다면 “친구한테도 얘기했어”가 어울려요.",
+        "de": "팀장님께 보고했어요 meint einen Bericht an die Teamleitung. Für dieselbe Nachricht an einen Freund passt 친구한테도 얘기했어 („Ich hab’s meinem Freund auch erzählt“).",
+        "en": "팀장님께 보고했어요 means you reported the matter to the team lead. 친구한테도 얘기했어 means you also told a friend about it."
       },
       "patterns": [
         {
@@ -2575,9 +2575,9 @@
         "en": "진행하다 means moving work forward or conducting a meeting or event."
       },
       "situation": {
-        "ko": "프로젝트의 흐름을 설명하거나 회의와 행사의 운영을 이야기할 때 쓴다.",
-        "de": "Man verwendet es, um den Verlauf eines Projekts oder die Durchführung eines Termins zu beschreiben.",
-        "en": "It is used to describe a project’s progress or the running of a meeting or event."
+        "ko": "“제가 회의를 진행할게요”라고 하면 회의를 이끌겠다는 뜻이에요. “회의 시작할까요?”는 지금 시작하자고 제안하는 말이에요.",
+        "de": "제가 회의를 진행할게요 bietet an, die Sitzung zu leiten. 회의 시작할까요? schlägt vor, mit der Sitzung anzufangen.",
+        "en": "제가 회의를 진행할게요 offers to lead the meeting. 회의 시작할까요? suggests starting the meeting now."
       },
       "patterns": [
         {
@@ -2632,9 +2632,9 @@
         "en": "동의하다 means sharing a view or consenting to a proposal or request."
       },
       "situation": {
-        "ko": "상대의 말이나 의견에 같은 생각이라고 말할 때 쓴다.",
-        "de": "Man benutzt es, wenn man sagt, dass man derselben Meinung ist wie eine andere Person.",
-        "en": "You use it to say you share the same view as what someone else said."
+        "ko": "제안에 “저도 같은 생각이에요”라고 하면 의견에 동의하는 거예요. 설명을 듣고 “네, 알겠어요”라고 하면 이해했다는 말일 수 있어요.",
+        "de": "저도 같은 생각이에요 drückt Zustimmung zu einer Ansicht aus. Mit 네, 알겠어요 kann man auch lediglich bestätigen, dass man eine Erklärung verstanden hat.",
+        "en": "저도 같은 생각이에요 expresses agreement with a view. 네, 알겠어요 can simply acknowledge that you've understood an explanation."
       },
       "patterns": [
         {
@@ -2689,9 +2689,9 @@
         "en": "휴식 means stopping or reducing activity to rest physically and mentally. It can be brief or extended, depending on context."
       },
       "situation": {
-        "ko": "일이나 공부 중간에 잠깐 쉬는 시간을 말할 때 쓴다.",
-        "de": "Man benutzt es, wenn man von einer kurzen Pause während der Arbeit oder des Lernens spricht.",
-        "en": "You use it when talking about a short break in the middle of work or study."
+        "ko": "“잠깐 쉬었다 할까요?”는 하던 일을 잠시 멈추자는 제안이에요. “다음 주에 휴가예요”는 일하지 않기로 한 기간을 말해요.",
+        "de": "잠깐 쉬었다 할까요? schlägt eine kurze Pause vor. 다음 주에 휴가예요 sagt, dass man nächste Woche Urlaub hat.",
+        "en": "잠깐 쉬었다 할까요? suggests a short break from what you're doing. 다음 주에 휴가예요 says you'll be on leave next week."
       },
       "patterns": [
         {
@@ -2741,14 +2741,14 @@
       "id": "vocab_b1_0082",
       "level": "B1",
       "nuance": {
-        "ko": "취향은 이유를 딱히 설명하지 않아도 자연스럽게 끌리는 개인의 성향을 편하게 부르는 말이다.",
-        "de": "취향 ist ein zwangloses Wort für eine persönliche Neigung, zu der man sich einfach hingezogen fühlt, ohne den Grund erklären zu müssen.",
-        "en": "취향 is a casual word for a personal inclination one is naturally drawn to, without needing to explain why."
+        "ko": "취향은 사람이 좋아하고 마음이 가는 것이다. 음식이나 음악처럼 어떤 것을 좋아하는지 이야기할 때 쓴다.",
+        "de": "취향 bezeichnet den persönlichen Geschmack, etwa beim Essen oder in der Musik.",
+        "en": "취향 means personal taste, for example in food or music."
       },
       "situation": {
-        "ko": "음식, 음악, 스타일처럼 개인의 좋고 싫음을 일상적으로 이야기할 때 쓴다.",
-        "de": "Man benutzt es im Alltag, wenn man über persönliche Vorlieben bei Essen, Musik oder Stil spricht.",
-        "en": "You use it in everyday talk about personal likes and dislikes in food, music, or style."
+        "ko": "친구가 추천한 영화에 “내 취향은 아니야”라고 하면 내 선호를 말해요. “재미없는 영화야”라고 하면 영화 자체를 평가하는 느낌이 더 강해요.",
+        "de": "내 취향은 아니야 heißt bei einem Filmtipp „Ist nicht so mein Geschmack“. Mit 재미없는 영화야 („Der Film ist langweilig“) urteilst du über den Film selbst.",
+        "en": "About a friend's film recommendation, 내 취향은 아니야 says “It's not my thing.” 재미없는 영화야 more directly judges the film as boring."
       },
       "patterns": [
         {
@@ -2803,9 +2803,9 @@
         "en": "변화 means a change in state, appearance, or characteristics, which can be large or small."
       },
       "situation": {
-        "ko": "생활, 계획, 관계에서 이전과 달라진 부분을 이야기할 때 쓴다.",
-        "de": "Man benutzt es, wenn man über Änderungen im Leben, in Plänen oder Beziehungen spricht.",
-        "en": "You use it when talking about parts of life, plans, or relationships that have become different."
+        "ko": "“이 거리 많이 변했네”는 전과 달라진 모습을 보고 하는 말이에요. 음악 축제 때문에 상점이 늘었다고 설명할 때는 축제가 거리에 미친 ‘영향’도 이야기하는 거예요.",
+        "de": "이 거리 많이 변했네 bemerkt eine Veränderung der Straße. Erklärst du, dass wegen eines Festivals mehr Läden eröffnet haben, beschreibst du auch dessen 영향 („Einfluss“).",
+        "en": "이 거리 많이 변했네 notices that the street has changed. Saying that a festival brought more shops to the street also describes its 영향 (“influence”)."
       },
       "patterns": [
         {
@@ -2860,9 +2860,9 @@
         "en": "영향 refers to one thing acting on another and causing a change there; it is often used with 주다/받다 (to give/receive) or 미치다 (to exert), as in 영향을 미치다 (to have an effect)."
       },
       "situation": {
-        "ko": "결정, 사건, 환경이 다른 대상에 힘을 미치는 관계를 설명할 때 쓴다.",
-        "de": "Man benutzt es, wenn man erklärt, wie eine Entscheidung, ein Ereignis oder die Umwelt auf etwas anderes einwirkt.",
-        "en": "You use it when explaining how a decision, event, or environment exerts force on something else."
+        "ko": "“비 때문에 길이 막혔어”는 일상에서 원인과 영향을 한꺼번에 말해요. ‘영향이 있었다’는 말만으로는 얼마나 막혔는지까지 알 수 없어요.",
+        "de": "비 때문에 길이 막혔어 nennt Regen und Stau in einem Satz. 영향이 있었다 bedeutet nur „Es hatte Auswirkungen“ und sagt noch nichts über das Ausmaß.",
+        "en": "비 때문에 길이 막혔어 connects rain to a traffic jam in one sentence. 영향이 있었다 (“It had an effect”) leaves the size of that effect open."
       },
       "patterns": [
         {
@@ -2917,9 +2917,9 @@
         "en": "차이 refers to the point where two compared things differ; it is often used with 있다/없다 (to exist/not exist) or 나다 (to arise), as in 차이가 나다 (to show a difference)."
       },
       "situation": {
-        "ko": "두 대상을 비교하면서 서로 다른 부분을 짚어 말할 때 쓴다.",
-        "de": "Man benutzt es, wenn man zwei Dinge vergleicht und auf ihre unterschiedlichen Teile hinweist.",
-        "en": "You use it when comparing two things and pointing out where they differ."
+        "ko": "두 요금제 앞에서 “뭐가 달라요?”라고 물으면 차이를 설명해 달라는 뜻이에요. “얼마나 차이 나요?”는 가격처럼 비교할 기준을 이미 알고 있을 때 쓸 수 있어요.",
+        "de": "Bei zwei Tarifen bittet 뭐가 달라요? um die Unterschiede. 얼마나 차이 나요? fragt nach deren Größe, etwa wenn klar ist, dass es um den Preis geht.",
+        "en": "Comparing two plans, 뭐가 달라요? asks how they differ. 얼마나 차이 나요? asks how big the difference is when a measure such as price is already clear."
       },
       "patterns": [
         {
@@ -2969,14 +2969,14 @@
       "id": "vocab_b1_0087",
       "level": "B1",
       "nuance": {
-        "ko": "공통점은 서로 다른 두 대상이 함께 가지고 있는 부분을 가리키며, 사람이나 의견을 비교할 때 자주 쓴다.",
-        "de": "공통점 bezeichnet das, was zwei unterschiedliche Dinge gemeinsam haben; man benutzt es oft, wenn man Personen oder Meinungen vergleicht.",
-        "en": "공통점 refers to what two different things have in common; it is often used when comparing people or opinions."
+        "ko": "공통점은 둘 이상의 대상이 함께 지닌 특징이다. 여러 사람의 취향이나 여러 의견을 비교할 때도 쓴다.",
+        "de": "Ein 공통점 ist eine Gemeinsamkeit von zwei oder mehr Dingen, Personen oder Ansichten.",
+        "en": "A 공통점 is a feature shared by two or more things, people or views."
       },
       "situation": {
-        "ko": "두 사람이나 대상을 비교하면서 비슷한 부분을 찾을 때 쓴다.",
-        "de": "Man benutzt es, wenn man zwei Personen oder Dinge vergleicht und ähnliche Punkte findet.",
-        "en": "You use it when comparing two people or things and finding similar points."
+        "ko": "“우리 둘 다 아침형이네”는 공통점을 발견한 말이에요. “나는 아침형인데 넌 저녁형이구나”는 같은 기준에서 차이점을 짚어요.",
+        "de": "Mit 우리 둘 다 아침형이네 („Wir sind beide Frühaufsteher“) benennst du eine Gemeinsamkeit. 나는 아침형인데 넌 저녁형이구나 benennt einen Unterschied beim selben Merkmal.",
+        "en": "우리 둘 다 아침형이네 (“We're both morning people”) points out a similarity. 나는 아침형인데 넌 저녁형이구나 contrasts the two people on the same dimension."
       },
       "patterns": [
         {
@@ -3001,9 +3001,9 @@
         {
           "headword": "차이점",
           "vocabId": null,
-          "ko": "공통점은 두 대상이 서로 같이 가지고 있는 부분이고, 차이점은 반대로 서로 다른 부분을 가리킨다.",
-          "de": "공통점 ist das Gemeinsame zweier Dinge, 차이점 ist im Gegensatz dazu das Unterscheidende.",
-          "en": "공통점 is what two things share, while 차이점 is, by contrast, what sets them apart."
+          "ko": "공통점은 비교하는 대상이 함께 지닌 점이고, 차이점은 서로 다른 점이다.",
+          "de": "공통점 sind Gemeinsamkeiten, 차이점 Unterschiede zwischen den verglichenen Dingen.",
+          "en": "공통점 are shared features, and 차이점 are differences between the things being compared."
         }
       ],
       "register": "neutral",
@@ -3031,9 +3031,9 @@
         "en": "신경 쓰다 means paying attention to or caring about something or someone. 신경 쓰지 마세요 can reassure someone: Please don't worry about it. With 신경을 쓰다 you actively pay attention. 신경이 쓰이다 here describes something that keeps bothering you."
       },
       "situation": {
-        "ko": "작은 부분까지 신경 쓰며 챙기거나, 반대로 괜찮으니 신경 쓰지 말라고 할 때 쓴다.",
-        "de": "Man benutzt es, wenn man sich um kleine Details kümmert, oder umgekehrt sagt, man solle sich keine Sorgen machen.",
-        "en": "You use it when paying close attention to small details, or conversely telling someone not to worry."
+        "ko": "친구가 작은 실수를 사과할 때 “괜찮아, 신경 쓰지 마”는 안심시키는 말이에요. “그 말이 자꾸 신경 쓰여”는 내가 그 일을 자꾸 마음에 두고 있다는 뜻이에요.",
+        "de": "괜찮아, 신경 쓰지 마 beruhigt einen Freund nach einem kleinen Fehler. 그 말이 자꾸 신경 쓰여 heißt, dass dich eine Äußerung immer wieder beschäftigt.",
+        "en": "괜찮아, 신경 쓰지 마 reassures a friend about a small mistake. 그 말이 자꾸 신경 쓰여 says a remark keeps bothering you."
       },
       "patterns": [
         {
@@ -3058,9 +3058,9 @@
         {
           "headword": "걱정하다",
           "vocabId": "vocab_a2_0057",
-          "ko": "신경 쓰다는 어떤 일에 계속 주의를 기울이며 마음을 쓴다는 뜻이고, 걱정하다는 나쁜 일이 생길까 봐 불안해하는 감정에 더 초점이 있다.",
-          "de": "신경 쓰다 meint, einer Sache ständig Aufmerksamkeit zu widmen, 걱정하다 betont die Angst vor etwas Schlimmem.",
-          "en": "신경 쓰다 means giving continuous attention to something, while 걱정하다 focuses more on the anxious feeling behind it."
+          "ko": "신경 쓰다는 어떤 일에 주의를 기울이거나 마음을 쓰는 것이다. 걱정하다는 좋지 않은 일이 생길까 마음을 졸이는 데 초점을 둔다.",
+          "de": "신경 쓰다 heißt unter anderem, auf etwas zu achten oder sich darum zu kümmern. 걱정하다 betont die Sorge, dass etwas Schlimmes passieren könnte.",
+          "en": "신경 쓰다 can mean paying attention to something or taking care over it. 걱정하다 emphasizes worrying that something might go wrong."
         }
       ],
       "register": "casual",
@@ -3088,9 +3088,9 @@
         "en": "문학 is art that expresses life, thoughts, or feelings through language and includes both written and orally transmitted works."
       },
       "situation": {
-        "ko": "책이나 글쓰기를 예술 전체의 관점에서 이야기할 때 쓴다.",
-        "de": "Man benutzt es, wenn man über Bücher oder Schreiben aus der Perspektive der Kunst insgesamt spricht.",
-        "en": "You use it when talking about books or writing from the perspective of art as a whole."
+        "ko": "“요즘 무슨 책 읽어?”에는 소설 제목으로 답할 수 있어요. “문학을 공부해요”는 소설뿐 아니라 시나 희곡 등도 포함할 수 있는 분야를 말해요.",
+        "de": "Auf 요즘 무슨 책 읽어? kannst du mit einem Romantitel antworten. 문학을 공부해요 nennt ein Fach, zu dem neben Romanen auch Lyrik und Theaterstücke gehören können.",
+        "en": "A novel title can answer 요즘 무슨 책 읽어? 문학을 공부해요 names a field that can include poetry and plays as well as novels."
       },
       "patterns": [
         {
@@ -3145,9 +3145,9 @@
         "en": "전통 refers to a culture or way of doing things passed down over generations within a society; it appears often in writing about holidays or local festivals."
       },
       "situation": {
-        "ko": "명절, 축제, 지역 문화처럼 오래 이어진 방식을 이야기할 때 쓴다.",
-        "de": "Man benutzt es bei Feiertagen, Festen oder regionaler Kultur, wenn man über lange Zeit weitergegebene Weisen spricht.",
-        "en": "You use it for holidays, festivals, or regional culture when talking about long-standing ways of doing things."
+        "ko": "“우리 집은 명절에 같이 만두를 빚어”는 그 가족이 이어 온 일을 말해요. 다른 집에서도 꼭 같은 방식으로 한다고 넓혀 말할 필요는 없어요.",
+        "de": "우리 집은 명절에 같이 만두를 빚어 erzählt, dass die eigene Familie an Feiertagen gemeinsam Mandu macht. Andere Familien können es anders halten.",
+        "en": "우리 집은 명절에 같이 만두를 빚어 describes one family's tradition of making dumplings together for the holidays. Other families may celebrate differently."
       },
       "patterns": [
         {
@@ -3202,9 +3202,9 @@
         "en": "공과금 is a collective term for public charges and fees; in household spending it often refers to bills such as electricity or water."
       },
       "situation": {
-        "ko": "매달 전기, 수도, 가스 요금을 낼 때 이야기한다.",
-        "de": "Man spricht davon, wenn man monatlich Strom-, Wasser- und Gasrechnungen bezahlt.",
-        "en": "You talk about it when paying monthly electricity, water, and gas bills."
+        "ko": "방을 보러 가서 “전기 요금은 따로 내요?”라고 물으면 관리비에 포함되는지 구체적으로 확인할 수 있어요. 공과금과 관리비의 구성이 집마다 같다고 가정하지 않아요.",
+        "de": "Bei einer Besichtigung fragt 전기 요금은 따로 내요? konkret, ob der Strom extra bezahlt wird. Was in den 관리비 enthalten ist, hängt von der Wohnung ab.",
+        "en": "When viewing a flat, 전기 요금은 따로 내요? asks whether electricity is billed separately. What the 관리비 covers can vary from one place to another."
       },
       "patterns": [
         {
@@ -3259,9 +3259,9 @@
         "en": "벌금 can broadly mean a monetary penalty for breaking rules; in a criminal-law context it means a criminal fine."
       },
       "situation": {
-        "ko": "법원 판결이나 규칙 위반에 따른 금전적 벌을 이야기할 때 문맥을 구분해서 쓴다.",
-        "de": "Man unterscheidet den Kontext, wenn es um Gerichtsurteile oder Geldzahlungen wegen Regelverstößen geht.",
-        "en": "Context matters when discussing court judgments or monetary penalties for breaking rules."
+        "ko": "친구끼리 “우리 모임은 지각하면 벌금 천 원이야”라고 할 때가 있어요. 여기서 ‘벌금’은 모임이 정한 돈이에요. 공식 고지서의 금액은 거기에 적힌 명칭으로 확인해요.",
+        "de": "In 우리 모임은 지각하면 벌금 천 원이야 ist 벌금 ein Betrag, den die Gruppe für Zuspätkommen vereinbart hat. Bei einem amtlichen Bescheid zählt die Bezeichnung auf dem Dokument.",
+        "en": "In 우리 모임은 지각하면 벌금 천 원이야, 벌금 is a sum the group agreed to charge for lateness. On an official notice, read the term printed on the document."
       },
       "patterns": [
         {
@@ -3316,9 +3316,9 @@
         "en": "생활비 refers to living expenses, including costs such as rent and food."
       },
       "situation": {
-        "ko": "한 달 예산을 세우거나 지출을 전체적으로 이야기할 때 쓴다.",
-        "de": "Man benutzt es, wenn man ein Monatsbudget aufstellt oder allgemein über Ausgaben spricht.",
-        "en": "You use it when setting a monthly budget or talking about expenses as a whole."
+        "ko": "“이번 달 생활비가 많이 들었어”에는 집세나 교통비도 들어갈 수 있어요. “밥값이 많이 들었어”라고 하면 먹는 데 든 돈으로 범위가 좁아져요.",
+        "de": "이번 달 생활비가 많이 들었어 kann auch Miete und Fahrtkosten umfassen. 밥값이 많이 들었어 grenzt die Aussage auf Ausgaben fürs Essen ein.",
+        "en": "이번 달 생활비가 많이 들었어 can include rent and transport. 밥값이 많이 들었어 narrows it down to spending on food."
       },
       "patterns": [
         {
@@ -3368,14 +3368,14 @@
       "id": "vocab_b1_0135",
       "level": "B1",
       "nuance": {
-        "ko": "식비는 여러 지출 항목 중에서도 먹는 데만 쓴 돈을 콕 집어 계산할 때 쓰는 구체적인 말이다.",
-        "de": "식비 ist ein konkretes Wort, mit dem man unter mehreren Ausgabenposten gezielt nur das für Essen ausgegebene Geld berechnet.",
-        "en": "식비 is a specific word used to single out, among several expense categories, just the money spent on food."
+        "ko": "식비는 먹는 데 드는 돈이다. 이미 쓴 식비를 계산하거나 다음 달 식비를 미리 정할 수 있다.",
+        "de": "식비 sind Kosten für Essen. Man kann damit bisherige Ausgaben oder das geplante Budget für nächsten Monat meinen.",
+        "en": "식비 means food costs. It can refer to what you have spent or what you are budgeting for next month."
       },
       "situation": {
-        "ko": "장을 보거나 외식할 때 쓴 돈만 따로 계산할 때 쓴다.",
-        "de": "Man benutzt es, wenn man nur die Ausgaben für Einkaufen oder Essengehen separat berechnet.",
-        "en": "You use it when calculating just the money spent on groceries or eating out separately."
+        "ko": "가계부에서는 한 달 치를 ‘식비’로 묶어요. 친구와 방금 먹은 점심 값을 나눌 때는 “밥값 얼마씩 내면 돼?”라고 해요.",
+        "de": "Im Haushaltsbuch kann 식비 die Essensausgaben eines Monats bündeln. 밥값 얼마씩 내면 돼? fragt nach dem Anteil am gerade gegessenen Essen.",
+        "en": "In a budget, 식비 can cover a month's food spending. 밥값 얼마씩 내면 돼? asks how much each person should pay for the meal you just had."
       },
       "patterns": [
         {
@@ -3430,9 +3430,9 @@
         "en": "예금 means depositing money with a financial institution or the deposited funds; withdrawal conditions vary by product."
       },
       "situation": {
-        "ko": "은행에 돈을 맡겨 놓은 상태를 일반적으로 이야기할 때 쓴다.",
-        "de": "Man benutzt es allgemein, wenn man über Geld spricht, das man bei der Bank hinterlegt hat.",
-        "en": "You use it generally when talking about money you have deposited at the bank."
+        "ko": "은행에서 “돈을 한 번에 넣어 둘 건데요”라고 하면 목돈을 맡기려는 상황을 설명해요. 매달 나누어 돈을 넣는 상품을 찾는다면 “매달 조금씩 넣고 싶어요”라고 말할 수 있어요.",
+        "de": "Bei der Bank erklärt 돈을 한 번에 넣어 둘 건데요, dass du einen Betrag auf einmal anlegen möchtest. 매달 조금씩 넣고 싶어요 fragt nach einer Möglichkeit für kleinere monatliche Einzahlungen.",
+        "en": "At a bank, 돈을 한 번에 넣어 둘 건데요 explains that you have a lump sum to deposit. 매달 조금씩 넣고 싶어요 says you'd like to put a smaller amount aside every month."
       },
       "patterns": [
         {
@@ -3487,9 +3487,9 @@
         "en": "거스름돈 refers to the remaining amount returned after paying more than the price; it is often used with 받다 (to receive) or 드리다 (to give), as in 거스름돈을 받다 (to receive change)."
       },
       "situation": {
-        "ko": "계산 후에 돈을 돌려받는 상황을 구체적으로 말할 때 쓴다.",
-        "de": "Man benutzt es konkret, wenn man nach dem Bezahlen Geld zurückbekommt.",
-        "en": "You use it specifically when receiving money back after paying."
+        "ko": "계산 뒤 “거스름돈 여기 있어요”는 낸 돈에서 물건값을 뺀 나머지를 돌려주는 말이에요. “잔돈 있으세요?”는 아직 계산하기 전에도 작은 단위의 돈이 있는지 물을 수 있어요.",
+        "de": "거스름돈 여기 있어요 begleitet die Rückgabe des Wechselgelds. 잔돈 있으세요? kann auch vor dem Bezahlen nach Kleingeld oder kleinen Scheinen fragen.",
+        "en": "거스름돈 여기 있어요 accompanies giving someone their change. 잔돈 있으세요? can ask for small change or small notes before anyone has paid."
       },
       "patterns": [
         {
@@ -3544,9 +3544,9 @@
         "en": "신용카드 is a credit card used to pay within a limit and settle the amount later."
       },
       "situation": {
-        "ko": "결제 수단을 고르거나 카드 종류를 구분해서 말할 때 쓴다.",
-        "de": "Man benutzt es, wenn man eine Zahlungsmethode wählt oder Kartentypen unterscheidet.",
-        "en": "You use it when choosing a payment method or distinguishing types of cards."
+        "ko": "“카드 돼요?”는 카드로 낼 수 있는지 묻는 말이에요. 신용카드인지 체크카드인지가 중요할 때는 “체크카드도 되나요?”처럼 종류를 밝혀요.",
+        "de": "카드 돼요? fragt allgemein, ob Kartenzahlung möglich ist. Kommt es auf die Art der Karte an, fragt 체크카드도 되나요? ausdrücklich nach einer Debitkarte.",
+        "en": "카드 돼요? asks whether cards are accepted. If the distinction matters, 체크카드도 되나요? asks specifically about a debit card."
       },
       "patterns": [
         {
@@ -3601,9 +3601,9 @@
         "en": "대중교통 means transportation available to the public, such as buses or subways. Sharing a vehicle with several people does not by itself make it public transportation."
       },
       "situation": {
-        "ko": "출퇴근이나 이동 방법을 이야기할 때 쓴다.",
-        "de": "Man benutzt es, wenn man über den Arbeitsweg oder Fortbewegungsmittel spricht.",
-        "en": "You use it when talking about commuting or ways of getting around."
+        "ko": "“대중교통으로 오세요”는 버스나 지하철 같은 수단을 두루 가리켜요. 만나기로 한 친구에게는 “난 지하철 타고 갈게”라고 실제로 탈 것을 말해요.",
+        "de": "대중교통으로 오세요 empfiehlt öffentliche Verkehrsmittel allgemein. Mit 난 지하철 타고 갈게 sagst du einem Freund, dass du die U-Bahn nimmst.",
+        "en": "대중교통으로 오세요 recommends public transport generally. 난 지하철 타고 갈게 tells a friend that you'll take the subway."
       },
       "patterns": [
         {
@@ -3658,9 +3658,9 @@
         "en": "처방전 is a prescription issued after a consultation, specifying medication and its use for dispensing the prescribed medicine."
       },
       "situation": {
-        "ko": "병원 진료 후 약국에서 약을 받기 위해 필요한 서류를 말할 때 쓴다.",
-        "de": "Man benutzt es, wenn man über das Dokument spricht, das man nach einem Arztbesuch braucht, um in der Apotheke Medikamente zu bekommen.",
-        "en": "You use it when talking about the document needed at a pharmacy after seeing a doctor."
+        "ko": "약국에서 “처방전 가져왔어요”라고 하면 약을 조제할 때 쓰는 서류를 내미는 말이에요. 학교나 회사에 낼 서류의 이름은 받을 곳에 따로 확인해요.",
+        "de": "In der Apotheke begleitest du mit 처방전 가져왔어요 die Übergabe eines Rezepts. Für ein Dokument, das Schule oder Arbeitgeber verlangen, erfragst du den genauen Namen dort.",
+        "en": "At a pharmacy, 처방전 가져왔어요 accompanies handing over a prescription. For paperwork requested by a school or employer, check the exact name with the organisation."
       },
       "patterns": [
         {
@@ -3715,9 +3715,9 @@
         "en": "두통약 is an everyday term for medicine used to relieve a headache."
       },
       "situation": {
-        "ko": "약국에서 두통에 쓸 약을 묻거나 두통약을 이야기할 때 쓴다.",
-        "de": "Man verwendet es etwa in der Apotheke, wenn man nach einem Mittel gegen Kopfschmerzen fragt.",
-        "en": "It is used, for example, at a pharmacy when asking about medicine for a headache."
+        "ko": "약국에서 “머리가 아파요”라고 하면 먼저 증상을 말하는 거예요. “두통약 있나요?”는 두통에 쓰는 약을 묻고, ‘진통제’는 다른 부위의 통증에도 쓰는 더 넓은 말이에요.",
+        "de": "머리가 아파요 beschreibt in der Apotheke das Symptom. 두통약 있나요? fragt nach einem Mittel gegen Kopfschmerzen. 진통제 ist der allgemeinere Ausdruck für Schmerzmittel.",
+        "en": "머리가 아파요 describes a symptom at the pharmacy. 두통약 있나요? asks for headache medicine. 진통제 is the broader term for a pain reliever."
       },
       "patterns": [
         {
@@ -3742,9 +3742,9 @@
         {
           "headword": "진통제",
           "vocabId": "vocab_b1_0160",
-          "ko": "두통약은 머리가 아플 때 먹는 약을 구체적으로 가리키고, 진통제는 머리든 다른 부위든 통증 전체에 쓰는 더 넓은 말이다.",
-          "de": "두통약 bezeichnet ein Mittel gegen Kopfschmerzen, 진통제 ist der allgemeinere Begriff für Schmerzmittel.",
-          "en": "두통약 specifically means headache medicine, while 진통제 is the broader word for painkillers in general."
+          "ko": "‘두통약’은 두통에 쓰는 약을 가리킨다. ‘진통제’는 통증을 줄이는 약을 넓게 부르는 말이어서 이 말만으로 어느 부위가 아픈지는 알 수 없다.",
+          "de": "두통약 ist ein Mittel gegen Kopfschmerzen. 진통제 ist ein allgemeiner Ausdruck für Schmerzmittel und sagt allein nichts über die schmerzende Körperstelle aus.",
+          "en": "두통약 means medicine for a headache. 진통제 is a general word for pain medicine and does not specify which part of the body hurts."
         }
       ],
       "register": "casual",
@@ -3772,9 +3772,9 @@
         "en": "진통제 means a painkiller; how it works and is used varies by medicine."
       },
       "situation": {
-        "ko": "몸의 여러 부위 통증에 먹는 약을 병원이나 약국에서 설명할 때 쓴다.",
-        "de": "Man benutzt es im Krankenhaus oder in der Apotheke, wenn man Medikamente gegen Schmerzen an verschiedenen Körperstellen erklärt.",
-        "en": "You use it at a hospital or pharmacy when explaining medicine for pain in various parts of the body."
+        "ko": "“진통제 먹었어요”라고만 하면 어디가 아팠는지는 알 수 없어요. 대화에서 필요하다면 “이가 아파서요”라고 이유를 덧붙일 수 있어요.",
+        "de": "진통제 먹었어요 sagt, dass jemand ein Schmerzmittel genommen hat. Erst ein Zusatz wie 이가 아파서요 („wegen Zahnschmerzen“) nennt den Anlass.",
+        "en": "진통제 먹었어요 says someone took a pain reliever. 이가 아파서요 (“because my tooth hurt”) adds the reason if it matters in the conversation."
       },
       "patterns": [
         {
@@ -3829,9 +3829,9 @@
         "en": "승진 is a promotion at work, for example in a company or a public agency. It occurs in 승진하다, 승진 시험 and 승진 발표."
       },
       "situation": {
-        "ko": "직장에서 직급이 올라가는 소식을 축하하거나 알릴 때 쓴다.",
-        "de": "Man benutzt es, wenn man einen Aufstieg im Beruf mitteilt oder dazu gratuliert.",
-        "en": "You use it when announcing or congratulating someone on a rise in rank at work."
+        "ko": "“이번에 팀장 됐어요”는 새 역할을 알리는 말이에요. 그것이 그 회사에서 승진인지 단순한 보직 변경인지는 직책 이름만으로 알 수 없어요.",
+        "de": "이번에 팀장 됐어요 nennt die neue Aufgabe als Teamleitung. Aus der Bezeichnung allein geht nicht hervor, ob die Firma das als 승진, also als Beförderung, einstuft.",
+        "en": "이번에 팀장 됐어요 announces a new role as team lead. The title alone doesn't establish whether that company classifies it as a 승진, a promotion."
       },
       "patterns": [
         {
@@ -3886,9 +3886,9 @@
         "en": "업무 is a relatively formal term for tasks carried out at work or in an institution."
       },
       "situation": {
-        "ko": "직장에서 맡은 일이나 업무량을 공식적으로 이야기할 때 쓴다.",
-        "de": "Man benutzt es im Beruf, wenn man formell über die eigenen Aufgaben oder das Arbeitspensum spricht.",
-        "en": "You use it at work when formally discussing one's tasks or workload."
+        "ko": "회사에서 “제 담당 업무예요”라고 하면 맡은 직무를 말해요. “지금 일이 좀 있어요”라고만 하면 회사 일인지 개인적인 볼일인지는 문맥에 따라 달라져요.",
+        "de": "제 담당 업무예요 bezeichnet eine berufliche Zuständigkeit. 지금 일이 좀 있어요 lässt offen, ob gerade Arbeit oder etwas Privates ansteht.",
+        "en": "제 담당 업무예요 identifies a work responsibility. 지금 일이 좀 있어요 leaves it open whether the speaker has work or a personal matter to attend to."
       },
       "patterns": [
         {
@@ -3913,9 +3913,9 @@
         {
           "headword": "일",
           "vocabId": "vocab_a1_0130",
-          "ko": "업무는 직장에서 맡아서 처리해야 하는 일을 공식적으로 가리키고, 일은 직장 안팎을 가리지 않는 훨씬 넓고 일상적인 말이다.",
-          "de": "업무 ist formell die Aufgabe im Beruf, 일 ist das allgemeine Wort für Arbeit jeder Art.",
-          "en": "업무 formally means tasks at work, while 일 is the general everyday word for work of any kind."
+          "ko": "업무는 직장이나 기관에서 맡아서 하는 일이다. ‘일’은 그 업무에도, 집에서 하는 일이나 개인적인 볼일에도 쓸 수 있다.",
+          "de": "업무 meint berufliche oder dienstliche Aufgaben. 일 kann sich darauf beziehen, aber auch auf Hausarbeit oder persönliche Erledigungen.",
+          "en": "업무 means work duties. 일 can mean those duties, household work, or personal errands."
         }
       ],
       "register": "formal",
@@ -3938,14 +3938,14 @@
       "id": "vocab_b1_0169",
       "level": "B1",
       "nuance": {
-        "ko": "근무하다는 회사나 기관에 소속되어 맡은 업무를 하는 것을 가리키며, 이력서나 공문처럼 격식을 차린 문맥에서 주로 쓴다.",
-        "de": "근무하다 bezeichnet, bei einer Firma oder Institution angestellt zu sein und die eigenen Aufgaben zu erledigen; man benutzt es hauptsächlich in förmlichen Kontexten wie Lebensläufen oder offiziellen Schreiben.",
-        "en": "근무하다 refers to being employed at a company or institution and carrying out one's duties there; it is mainly used in formal contexts like résumés or official documents."
+        "ko": "근무하다는 직장이나 기관에서 맡은 일을 한다는 뜻이다. 직장을 소개하거나 동료에게 근무하는 날을 물을 때 쓴다.",
+        "de": "근무하다 bedeutet, beruflich oder dienstlich tätig zu sein. Man kann damit den Arbeitsplatz nennen oder nach einem Diensttag fragen.",
+        "en": "근무하다 means working at a workplace or being on duty. Use it to say where you work or ask which day a colleague is working."
       },
       "situation": {
-        "ko": "회사나 직장에서 격식을 갖춰 근무 형태나 시간을 말할 때 쓴다.",
-        "de": "Man benutzt es im Beruf, wenn man formell über die Arbeitsform oder -zeit spricht.",
-        "en": "You use it at work when formally describing the type or hours of employment."
+        "ko": "근무표를 보며 “금요일에 근무하세요?”라고 물을 수 있어요. 친구에게 “금요일에 일해?”라고 하면 같은 날 일하는지를 더 편한 말투로 물어요.",
+        "de": "Beim Blick auf den Dienstplan fragt 금요일에 근무하세요? höflich nach dem Freitag. Unter Freunden reicht 금요일에 일해? („Arbeitest du am Freitag?“).",
+        "en": "Looking at a rota, 금요일에 근무하세요? politely asks about a Friday shift. 금요일에 일해? asks a friend the same thing casually."
       },
       "patterns": [
         {
@@ -4000,9 +4000,9 @@
         "en": "보고서 is a document presenting findings, progress, or results."
       },
       "situation": {
-        "ko": "회사나 학교, 연구 기관 등에서 조사 내용이나 결과를 문서로 전달할 때 쓴다.",
-        "de": "Man verwendet es etwa in Firmen, Schulen und Forschungseinrichtungen für schriftliche Berichte über Erkenntnisse oder Ergebnisse.",
-        "en": "It is used in settings such as companies, schools, and research institutions to report findings or results in writing."
+        "ko": "“보고서 다 썼어요?”는 결과 등을 정리한 문서를 묻는 말이에요. 대학에서 “리포트 다 썼어?”라고 하면 수업 과제를 가리킬 수 있어요.",
+        "de": "보고서 다 썼어요? fragt etwa nach einem fertig verfassten Bericht. An der Uni kann 리포트 다 썼어? eine schriftliche Studienaufgabe meinen.",
+        "en": "보고서 다 썼어요? can ask about a written report. At university, 리포트 다 썼어? can refer to an assignment for a class."
       },
       "patterns": [
         {
@@ -4057,9 +4057,9 @@
         "en": "서명하다 means signing a document by hand or electronically; its purpose may be consent, confirmation of receipt, or another context-specific function."
       },
       "situation": {
-        "ko": "계약서, 동의서처럼 이름을 정식으로 써야 하는 상황에서 쓴다.",
-        "de": "Man benutzt es in Situationen, in denen man formell seinen Namen auf Verträge oder Einwilligungen schreiben muss.",
-        "en": "You use it in situations requiring your name formally on contracts or consent forms."
+        "ko": "서류의 ‘서명란’ 옆에서 직원이 “여기에 사인해 주세요”라고 할 수 있어요. 공연 뒤 “사인해 주세요”는 같은 말로 연예인의 사인을 부탁하는 상황이에요.",
+        "de": "Neben dem 서명란 bedeutet 여기에 사인해 주세요 „Bitte unterschreiben Sie hier“. Nach einem Konzert bittet 사인해 주세요 dagegen um ein Autogramm.",
+        "en": "Next to a 서명란, 여기에 사인해 주세요 means “Please sign here.” After a performance, 사인해 주세요 can instead ask for an autograph."
       },
       "patterns": [
         {
@@ -4084,9 +4084,9 @@
         {
           "headword": "사인하다",
           "vocabId": null,
-          "ko": "서명하다는 계약서나 공식 문서에 이름을 정식으로 쓴다는 말이고, 사인하다는 유명인 사인처럼 캐주얼한 상황에도 널리 쓰는 외래어다.",
-          "de": "서명하다 ist das formelle Wort fürs Unterschreiben von Verträgen, 사인하다 wird auch in lockeren Situationen benutzt.",
-          "en": "서명하다 is the formal word for signing contracts, while 사인하다 is also widely used in casual situations."
+          "ko": "서명하다와 사인하다는 모두 서류에 이름을 쓰는 데 쓸 수 있다. 유명인에게 기념으로 이름을 써 달라고 할 때도 ‘사인해 주세요’라고 한다.",
+          "de": "서명하다 und 사인하다 können beide das Unterschreiben eines Dokuments meinen. 사인해 주세요 kann auch die Bitte um ein Autogramm sein.",
+          "en": "서명하다 and 사인하다 can both mean signing a document. 사인해 주세요 can also be a request for an autograph."
         }
       ],
       "register": "formal",
@@ -4114,9 +4114,9 @@
         "en": "모집하다 means gathering people or submissions through a widely announced invitation; conditions and numbers may be set in advance."
       },
       "situation": {
-        "ko": "채용 공고를 내서 지원자를 받는 과정을 말할 때 쓴다.",
-        "de": "Man benutzt es, wenn man von der Ausschreibung einer Stelle und dem Sammeln von Bewerbungen spricht.",
-        "en": "You use it when talking about posting a job opening and collecting applications."
+        "ko": "“같이 뛸 사람 구해요”는 달리기 모임에 참여할 사람을 찾는 말이에요. 공지에는 ‘회원 모집’이라고 쓸 수 있어요. 돈을 받고 일할 사람을 고용하는 상황과는 달라요.",
+        "de": "같이 뛸 사람 구해요 sucht Leute zum gemeinsamen Laufen. Im Aushang kann dafür 회원 모집 stehen. 채용 meint die Einstellung für eine Arbeitsstelle.",
+        "en": "같이 뛸 사람 구해요 looks for people to run with. A notice might say 회원 모집. 채용 refers to hiring someone for a job."
       },
       "patterns": [
         {
@@ -4141,9 +4141,9 @@
         {
           "headword": "채용하다",
           "vocabId": null,
-          "ko": "모집하다는 지원을 받는다고 널리 알려 지원자를 모은다는 뜻이고, 채용하다는 그중 뽑아서 실제로 직원으로 들인다는 뜻이다.",
-          "de": "모집하다 bedeutet, Bewerber durch Bekanntmachung zu sammeln, 채용하다 heißt, jemanden davon tatsächlich einzustellen.",
-          "en": "모집하다 means gathering applicants through announcement, while 채용하다 means actually hiring someone from among them."
+          "ko": "모집하다는 함께할 사람이나 지원자를 모으는 일이고, 채용하다는 사람을 직원으로 뽑는 일이다. 모집한 자원봉사자가 직원이 되는 것은 아니다.",
+          "de": "모집하다 heißt, Teilnehmende oder Bewerber zu suchen. 채용하다 heißt, jemanden einzustellen. Ein Aufruf an Freiwillige ist zum Beispiel 모집.",
+          "en": "모집하다 means recruiting participants or applicants. 채용하다 means hiring someone as an employee. A call for volunteers is an example of 모집."
         }
       ],
       "register": "neutral",
@@ -4171,9 +4171,9 @@
         "en": "회비 is money members contribute to a group’s activities; payment frequency varies by group."
       },
       "situation": {
-        "ko": "동호회나 모임에서 정기적으로 걷는 돈을 안내할 때 쓴다.",
-        "de": "Man benutzt es, wenn man in einem Verein oder einer Gruppe über regelmäßig eingesammeltes Geld informiert.",
-        "en": "You use it when informing members of a club or group about regularly collected money."
+        "ko": "“이번 달 회비 냈어?”는 모임의 회원으로서 내는 돈을 물어요. “이번 대회 참가비 얼마야?”는 그 대회에 참가할 때 드는 돈을 물어요.",
+        "de": "이번 달 회비 냈어? fragt nach dem Mitgliedsbeitrag für diesen Monat. 이번 대회 참가비 얼마야? fragt nach der Teilnahmegebühr für genau diesen Wettbewerb.",
+        "en": "이번 달 회비 냈어? asks about this month's membership dues. 이번 대회 참가비 얼마야? asks about the entry fee for a particular competition."
       },
       "patterns": [
         {
@@ -4228,9 +4228,9 @@
         "en": "참석하다 means attending a meeting or event, including online."
       },
       "situation": {
-        "ko": "회의나 행사, 모임에 함께할지 말하거나 참석 여부를 확인할 때 쓴다. 직접 가거나 온라인으로 참석하는 경우 모두 가능하다.",
-        "de": "Man verwendet es, um die Teilnahme an einer Besprechung, Veranstaltung oder einem Treffen zu besprechen. Die Anwesenheit kann vor Ort oder online sein.",
-        "en": "It is used to discuss or confirm attendance at a meeting, event, or gathering, either in person or online."
+        "ko": "초대받고 “네, 참석할게요”라고 하면 그 자리에 가겠다는 뜻이에요. 친구의 생일 모임이라면 “응, 나도 갈게!”라고 해도 충분해요.",
+        "de": "네, 참석할게요 sagt die Teilnahme an einer Veranstaltung zu. Zur Geburtstagsfeier eines Freundes klingt auch 응, 나도 갈게! („Ja, ich komme auch!“) passend.",
+        "en": "네, 참석할게요 confirms you'll attend. At a friend's birthday invitation, 응, 나도 갈게! (“Yeah, I'll come too!”) works naturally."
       },
       "patterns": [
         {
@@ -4285,9 +4285,9 @@
         "en": "외식 refers to paying to eat a meal at a restaurant rather than at home; it is also used as the verb 외식하다 and appears in compounds like 외식비 (dining-out expenses) or 외식 문화 (dining-out culture)."
       },
       "situation": {
-        "ko": "가족이나 친구와 함께 식당에서 밥을 먹기로 할 때 쓴다.",
-        "de": "Man benutzt es, wenn man mit Familie oder Freunden beschließt, in einem Restaurant zu essen.",
-        "en": "You use it when deciding with family or friends to eat at a restaurant."
+        "ko": "“오늘은 나가서 먹자”는 밖에서 먹자는 제안이에요. “오늘은 시켜 먹자”는 음식을 주문하자는 말이라 집에서 먹을 수도 있어요.",
+        "de": "오늘은 나가서 먹자 schlägt vor, auswärts zu essen. 오늘은 시켜 먹자 schlägt eine Bestellung vor, die man auch zu Hause essen kann.",
+        "en": "오늘은 나가서 먹자 suggests eating out. 오늘은 시켜 먹자 suggests ordering food, which you might eat at home."
       },
       "patterns": [
         {
@@ -4342,9 +4342,9 @@
         "en": "어휘 refers collectively to the vocabulary of a language, field, or person."
       },
       "situation": {
-        "ko": "외국어 공부에서 단어 실력을 전체적으로 이야기할 때 쓴다.",
-        "de": "Man benutzt es beim Fremdsprachenlernen, wenn man allgemein über den Wortschatz spricht.",
-        "en": "You use it in language study when talking about vocabulary skill as a whole."
+        "ko": "“어휘를 늘리고 싶어요”는 아는 말의 범위를 넓히고 싶다는 뜻이에요. 딱 한 표현을 가리키며 “이 단어 무슨 뜻이에요?”라고 물을 수 있어요.",
+        "de": "어휘를 늘리고 싶어요 bezieht sich auf den ganzen Wortschatz. Zeigst du auf ein einzelnes Wort, passt 이 단어 무슨 뜻이에요? („Was heißt dieses Wort?“).",
+        "en": "어휘를 늘리고 싶어요 refers to expanding your vocabulary. Pointing at one word, you can ask 이 단어 무슨 뜻이에요? (“What does this word mean?”)."
       },
       "patterns": [
         {
@@ -4399,9 +4399,9 @@
         "en": "번역하다 means transferring content from one language to another, commonly in texts or subtitles."
       },
       "situation": {
-        "ko": "글이나 문서, 자막 등의 내용을 다른 언어로 옮기는 작업을 말할 때 쓴다. 작업에 걸리는 시간 자체가 번역과 통역의 구분 기준은 아니다.",
-        "de": "Man verwendet es beim Übertragen von Texten, Dokumenten oder Untertiteln in eine andere Sprache. Die Bearbeitungsdauer unterscheidet Übersetzen nicht vom Dolmetschen.",
-        "en": "It is used for translating texts, documents, or subtitles into another language. The time taken is not what distinguishes translation from interpreting."
+        "ko": "“이 안내문 영어로 옮겨 줄래?”는 친구에게 글을 번역해 달라는 부탁이에요. 바로 앞에서 오가는 말을 다른 언어로 전해 달라는 부탁이라면 ‘통역’이 어울려요.",
+        "de": "이 안내문 영어로 옮겨 줄래? bittet einen Freund, einen schriftlichen Hinweis ins Englische zu übersetzen. Bei einem laufenden Gespräch heißt die Aufgabe 통역, Dolmetschen.",
+        "en": "이 안내문 영어로 옮겨 줄래? asks a friend to translate a written notice into English. Relaying a live conversation is 통역, interpreting."
       },
       "patterns": [
         {
@@ -4456,9 +4456,9 @@
         "en": "통역 means interpreting spoken or signed communication, for example simultaneously or consecutively."
       },
       "situation": {
-        "ko": "회의, 병원, 여행처럼 말로 바로 소통해야 하는 상황에서 쓴다.",
-        "de": "Man benutzt es in Situationen wie Besprechungen, beim Arzt oder auf Reisen, in denen man sofort mündlich kommunizieren muss.",
-        "en": "You use it in situations like meetings, hospitals, or travel where you need to communicate verbally right away."
+        "ko": "“지금 하신 말씀 좀 통역해 주실래요?”는 방금 들은 말을 옮겨 달라는 부탁이에요. 번역한 문서를 보내 달라는 뜻이라면 “번역본 보내 주실래요?”라고 해요.",
+        "de": "지금 하신 말씀 좀 통역해 주실래요? bittet um Verdolmetschung des gerade Gesagten. 번역본 보내 주실래요? bittet darum, die schriftliche Übersetzung zu schicken.",
+        "en": "지금 하신 말씀 좀 통역해 주실래요? asks someone to interpret what was just said. 번역본 보내 주실래요? asks for a copy of the translated text."
       },
       "patterns": [
         {
@@ -4508,14 +4508,14 @@
       "id": "vocab_b1_0209",
       "level": "B1",
       "nuance": {
-        "ko": "심각하다는 어떤 상태가 가볍게 넘길 수 없을 만큼 크고 나쁘다는 것을 강조한다.",
-        "de": "심각하다 betont, dass ein Zustand so groß und schlimm ist, dass man ihn nicht auf die leichte Schulter nehmen kann.",
-        "en": "심각하다 emphasizes that a state is so serious and bad that it cannot be taken lightly."
+        "ko": "‘문제가 심각하다’는 그냥 넘기기 어려울 만큼 문제의 정도가 크다는 뜻이다. ‘심각한 표정’은 무겁고 진지해 보이는 얼굴을 말한다.",
+        "de": "Bei 문제가 심각하다 wiegt ein Problem schwer. 심각한 표정 beschreibt einen ernsten, angespannten Gesichtsausdruck.",
+        "en": "문제가 심각하다 describes a serious problem. 심각한 표정 describes a grave or serious expression."
       },
       "situation": {
-        "ko": "문제, 사고, 병처럼 상태가 나쁜 정도를 강조할 때 쓴다.",
-        "de": "Man benutzt es, um zu betonen, wie schlimm ein Problem, Unfall oder eine Krankheit ist.",
-        "en": "You use it to emphasize how bad a problem, accident, or illness is."
+        "ko": "“상황이 심각해”는 문제가 크다는 평가예요. “나 지금 진지해”는 농담이 아니라 진심으로 말한다는 뜻이라 상황이 위급하다는 말과는 달라요.",
+        "de": "상황이 심각해 stuft die Lage als ernst ein. 나 지금 진지해 („Ich meine das ernst“) beschreibt die Haltung des Sprechers.",
+        "en": "상황이 심각해 calls the situation serious. 나 지금 진지해 (“I'm being serious”) describes the speaker's attitude."
       },
       "patterns": [
         {
@@ -4565,14 +4565,14 @@
       "id": "vocab_b1_0212",
       "level": "B1",
       "nuance": {
-        "ko": "맡기다는 자신이 직접 하지 않고 다른 사람 손에 넘겨서 처리를 부탁하는 것을 가리키며, 가방이나 아이를 맡기다처럼 구체적인 대상과 함께 자주 쓴다.",
-        "de": "맡기다 bedeutet, etwas nicht selbst zu erledigen, sondern es in die Hände einer anderen Person zu geben und um die Erledigung zu bitten; man benutzt es oft mit konkreten Objekten, etwa 가방을 맡기다 (eine Tasche abgeben) oder 아이를 맡기다 (ein Kind in Obhut geben).",
-        "en": "맡기다 refers to not doing something oneself but putting it into someone else's hands and asking them to take care of it; it is often used with concrete objects, as in 가방을 맡기다 (to check a bag) or 아이를 맡기다 (to leave a child in someone's care)."
+        "ko": "맡기다는 물건을 보관해 달라고 주거나, 사람을 돌보거나 일을 처리할 책임을 다른 쪽에 주는 것이다.",
+        "de": "맡기다 bedeutet, etwas zur Aufbewahrung abzugeben, jemanden in die Obhut einer anderen Person zu geben oder eine Aufgabe zu übertragen.",
+        "en": "맡기다 means leaving something for safekeeping, entrusting someone to another’s care, or assigning a task."
       },
       "situation": {
-        "ko": "짐을 보관소에 맡기거나, 일을 다른 사람에게 넘길 때 쓴다.",
-        "de": "Man benutzt es, wenn man Gepäck bei einer Aufbewahrung abgibt oder eine Aufgabe an jemand anderen weitergibt.",
-        "en": "You use it when leaving luggage at storage or handing a task over to someone else."
+        "ko": "친구에게 “가방 좀 맡아 줄래?” 하고 부탁하면 친구가 가방을 보관해요. 보관소에서 “가방을 맡겨도 돼요?” 하고 물으면 내가 가방을 맡기는 쪽이에요.",
+        "de": "Bei „가방 좀 맡아 줄래?“ soll die andere Person auf die Tasche aufpassen. Bei „가방을 맡겨도 돼요?“ fragst du an der Gepäckaufbewahrung, ob du deine Tasche abgeben kannst.",
+        "en": "With “가방 좀 맡아 줄래?” you ask a friend to look after your bag. With “가방을 맡겨도 돼요?” you ask at a luggage counter whether you can leave your bag there."
       },
       "patterns": [
         {
@@ -4597,9 +4597,9 @@
         {
           "headword": "맡다",
           "vocabId": null,
-          "ko": "맡기다는 물건이나 일을 다른 쪽에 넘겨서 대신 처리하게 한다는 뜻이고, 맡다는 반대로 그것을 자기 쪽에서 받아 책임진다는 뜻이다.",
-          "de": "맡기다 heißt, etwas an jemand anderen zu übergeben, 맡다 ist das Gegenteil, es selbst zu übernehmen.",
-          "en": "맡기다 means handing something to someone else, while 맡다 means taking responsibility for it oneself."
+          "ko": "가방을 맡기는 사람은 가방을 건네고, 가방을 맡는 사람은 받아서 보관한다. 같은 일을 서로 다른 쪽에서 말한다.",
+          "de": "Wer die Tasche abgibt, benutzt 맡기다. Wer sie zur Aufbewahrung annimmt, benutzt 맡다. Beide beschreiben denselben Vorgang aus ihrer jeweiligen Sicht.",
+          "en": "The person leaving a bag uses 맡기다. The person accepting it for safekeeping uses 맡다. They describe the same handover from different sides."
         }
       ],
       "register": "neutral",
@@ -4627,9 +4627,9 @@
         "en": "치우다 means moving things away or putting them in order to clear or tidy a space."
       },
       "situation": {
-        "ko": "방이나 책상 위에 흩어진 물건을 정리할 때 쓴다.",
-        "de": "Man benutzt es, wenn man verstreute Gegenstände im Zimmer oder auf dem Schreibtisch aufräumt.",
-        "en": "You use it when tidying up items scattered around a room or desk."
+        "ko": "식탁에서 “컵 좀 치워 줄래?” 하면 컵을 다른 곳에 옮겨 달라는 뜻이에요. “컵 좀 닦아 줄래?” 하면 컵을 깨끗하게 닦아 달라는 뜻이에요.",
+        "de": "Am Esstisch bittet „컵 좀 치워 줄래?“ darum, den Becher wegzuräumen. Bei „컵 좀 닦아 줄래?“ soll er gesäubert werden.",
+        "en": "At the table, “컵 좀 치워 줄래?” asks someone to clear the cup away. “컵 좀 닦아 줄래?” asks them to clean it."
       },
       "patterns": [
         {
@@ -4663,9 +4663,9 @@
       "examples": [
         {
           "register": "formal",
-          "ko": "회의 후에는 사용한 자리를 정리해 주십시오.",
-          "de": "Bitte räumen Sie nach der Sitzung Ihren Platz auf.",
-          "en": "Please clear your place after the meeting."
+          "ko": "회의가 끝나면 사용한 컵을 치워 주시기 바랍니다.",
+          "de": "Bitte räumen Sie nach der Sitzung die benutzten Tassen weg.",
+          "en": "Please clear away the used cups after the meeting."
         },
         {
           "register": "casual",
@@ -4679,14 +4679,14 @@
       "id": "vocab_b1_0237",
       "level": "B1",
       "nuance": {
-        "ko": "순간은 시간의 흐름 속에서 아주 짧게 지나가는 하나의 지점을 가리킨다.",
-        "de": "순간 bezeichnet einen einzelnen, sehr kurzen Zeitpunkt im Fluss der Zeit.",
-        "en": "순간 means a very brief moment or point in time."
+        "ko": "순간은 아주 짧은 시간이나 어떤 일이 일어나는 바로 그때를 가리킨다.",
+        "de": "순간 kann einen sehr kurzen Zeitraum oder genau den Zeitpunkt eines Ereignisses bezeichnen.",
+        "en": "순간 can mean a very short span of time or the very moment something happens."
       },
       "situation": {
-        "ko": "특별히 기억에 남는 한 장면을 짧게 짚어 말할 때 쓴다.",
-        "de": "Man benutzt es, wenn man einen kurzen, besonders erinnerten Augenblick hervorhebt.",
-        "en": "You use it when pointing to a brief, especially memorable moment."
+        "ko": "“그 순간엔 말이 안 나왔어.” 하면 소식을 들은 바로 그때를 짚어요. “잠깐 말이 안 나왔어.” 하면 말문이 막혀 있던 짧은 시간을 말해요.",
+        "de": "„그 순간엔 말이 안 나왔어.“ bezeichnet genau den Augenblick, in dem man etwas erfuhr. „잠깐 말이 안 나왔어.“ beschreibt, wie kurz einem die Worte fehlten.",
+        "en": "“그 순간엔 말이 안 나왔어.” singles out the moment you heard the news. “잠깐 말이 안 나왔어.” describes the brief spell when you were lost for words."
       },
       "patterns": [
         {
@@ -4711,18 +4711,18 @@
         {
           "headword": "세월",
           "vocabId": "vocab_b1_0240",
-          "ko": "순간은 매우 짧게 지나가는 한 시점을 가리키고, 세월은 그와 반대로 아주 길게 흘러가는 시간의 흐름 전체를 가리킨다.",
-          "de": "순간 ist ein sehr kurzer Augenblick, 세월 ist der gesamte, lange verstreichende Zeitfluss.",
-          "en": "순간 is a very brief moment, while 세월 is the whole long flow of time."
+          "ko": "‘그 순간’은 특정한 때를 짚는다. ‘흐르는 세월’은 지나가는 날들에 초점을 둔다.",
+          "de": "그 순간 bezeichnet einen bestimmten Augenblick. Bei 흐르는 세월 steht das Vergehen der Zeit im Vordergrund.",
+          "en": "그 순간 singles out a particular moment. 흐르는 세월 emphasizes the passing of time."
         }
       ],
       "register": "neutral",
       "examples": [
         {
           "register": "formal",
-          "ko": "그 발표 순간을 아직도 생생히 기억합니다.",
-          "de": "Ich erinnere mich noch lebhaft an den Moment dieser Präsentation.",
-          "en": "I still vividly remember the moment of that presentation."
+          "ko": "결과를 발표하는 순간을 아직도 생생히 기억합니다.",
+          "de": "Ich erinnere mich noch genau an den Augenblick, als das Ergebnis bekannt gegeben wurde.",
+          "en": "I still vividly remember the moment the result was announced."
         },
         {
           "register": "casual",
@@ -4741,9 +4741,9 @@
         "en": "세월 refers to passing time or days gone by and is often used when looking back on life."
       },
       "situation": {
-        "ko": "오랜 시간이 지나면서 느껴지는 감회를 이야기할 때 쓴다.",
-        "de": "Man benutzt es, wenn man über die Gefühle spricht, die man beim Vergehen langer Zeit empfindet.",
-        "en": "You use it when talking about the feelings that come with a long stretch of time passing."
+        "ko": "오랜만에 친구를 만나 “세월 참 빠르다.” 하고 지난날을 돌아볼 수 있어요. “벌써 한 시간이 지났네.” 하고 말하면 오늘 흐른 시간을 구체적으로 짚어요.",
+        "de": "Beim Wiedersehen blickt „세월 참 빠르다.“ auf die vergangenen Jahre zurück. „벌써 한 시간이 지났네.“ bezieht sich auf eine konkrete Stunde am heutigen Tag.",
+        "en": "At a reunion, “세월 참 빠르다.” looks back on the passing years. “벌써 한 시간이 지났네.” refers to one particular hour that has just passed."
       },
       "patterns": [
         {
@@ -4798,9 +4798,9 @@
         "en": "경우 refers to one concrete instance in which a certain condition or fact holds true; it is often used in if-then statements, as in N의 경우 (in the case of N) or 이런 경우 (in such a case)."
       },
       "situation": {
-        "ko": "특정 조건이 생겼을 때 어떻게 되는지 가정해서 설명할 때 쓴다.",
-        "de": "Man benutzt es, wenn man hypothetisch erklärt, was in einem bestimmten Fall passiert.",
-        "en": "You use it when hypothetically explaining what happens in a certain case."
+        "ko": "행사 안내문에는 “비가 올 경우 실내에서 진행합니다.” 하고 적을 수 있어요. 친구에게 “비 오면 안에서 해요.” 하고 알려 줘도 비가 올 때만 장소가 바뀐다는 조건은 같아요.",
+        "de": "„비가 올 경우 실내에서 진행합니다.“ passt in einen Veranstaltungshinweis. Mit „비 오면 안에서 해요.“ erklärst du einem Freund dieselbe Bedingung im Gespräch.",
+        "en": "“비가 올 경우 실내에서 진행합니다.” suits an event notice. “비 오면 안에서 해요.” gives a friend the same condition in conversation."
       },
       "patterns": [
         {
@@ -4855,9 +4855,9 @@
         "en": "주제 refers to the central content that a conversation or piece of writing revolves around; it is often used with 정하다 (to set) or 다루다 (to deal with), as in 주제를 정하다 (to set a topic)."
       },
       "situation": {
-        "ko": "회의, 발표, 글쓰기에서 다룰 중심 내용을 정할 때 쓴다.",
-        "de": "Man benutzt es, wenn man in Besprechungen, Präsentationen oder beim Schreiben das zentrale Thema festlegt.",
-        "en": "You use it in meetings, presentations, or writing when deciding on the central content to cover."
+        "ko": "“오늘 발표 주제는 도시의 새예요.” 하면 발표에서 무엇을 다루는지 알 수 있어요. “발표 제목은 ‘지붕 위의 이웃’이에요.” 하면 그 발표에 붙인 이름을 알 수 있어요.",
+        "de": "„오늘 발표 주제는 도시의 새예요.“ nennt das Thema des Vortrags. „발표 제목은 ‘지붕 위의 이웃’이에요.“ nennt den Titel, den der Vortrag trägt.",
+        "en": "“오늘 발표 주제는 도시의 새예요.” tells you what the talk is about. “발표 제목은 ‘지붕 위의 이웃’이에요.” gives the name chosen for that talk."
       },
       "patterns": [
         {
@@ -4912,9 +4912,9 @@
         "en": "연장하다 means extending a period, duration, or length, such as a contract, loan period, or cable. It does not necessarily mean creating more breathing room."
       },
       "situation": {
-        "ko": "계약, 비자, 마감처럼 정해진 기한을 더 늘릴 때 쓴다.",
-        "de": "Man benutzt es, wenn eine festgelegte Frist wie Vertrag, Visum oder Abgabetermin verlängert wird.",
-        "en": "You use it when a set deadline like a contract, visa, or due date is being extended."
+        "ko": "도서관에서 “대출 기간을 연장할 수 있어요?” 하면 빌릴 수 있는 기간을 늘리는지 물어요. “반납일을 미룰 수 있어요?” 하면 책을 돌려줄 날짜를 뒤로 옮길 수 있는지 물어요.",
+        "de": "In der Bibliothek fragt „대출 기간을 연장할 수 있어요?“ nach einer längeren Leihfrist. „반납일을 미룰 수 있어요?“ rückt das spätere Rückgabedatum in den Vordergrund.",
+        "en": "At the library, “대출 기간을 연장할 수 있어요?” asks to extend the loan period. “반납일을 미룰 수 있어요?” focuses on moving the return date back."
       },
       "patterns": [
         {
@@ -4969,9 +4969,9 @@
         "en": "부동산 means real estate, such as houses or land. In everyday conversation about finding a home, it can also be short for 부동산 중개소, a real estate agency."
       },
       "situation": {
-        "ko": "이사나 집을 구할 때 중개소를 찾아가는 상황에서 쓴다.",
-        "de": "Man benutzt es, wenn man beim Umzug oder der Wohnungssuche ein Maklerbüro aufsucht.",
-        "en": "You use it when visiting a real estate agency while moving or looking for a place."
+        "ko": "집을 알아보며 “집 앞 부동산에 들렀어.” 하면 동네 중개사무소를 다녀온 거예요. “부동산 가격이 올랐어.”에서 부동산은 가격이 오른 집이나 땅이에요.",
+        "de": "In „집 앞 부동산에 들렀어.“ ist mit 부동산 das Maklerbüro gemeint. In „부동산 가격이 올랐어.“ geht es um die Preise von Immobilien.",
+        "en": "In “집 앞 부동산에 들렀어.”, 부동산 means the local estate agency. In “부동산 가격이 올랐어.” it means the property whose price has risen."
       },
       "patterns": [
         {
@@ -5026,9 +5026,9 @@
         "en": "협조하다 means helping with a task or responding to a request; 협조 부탁드립니다 is often used in notices to ask for cooperation."
       },
       "situation": {
-        "ko": "일정 변경이나 공지처럼 누군가의 요청에 맞춰서 도와 달라고 할 때 쓴다.",
-        "de": "Man benutzt es, wenn man um Mitwirkung bei einer Bitte wie einer Terminänderung oder Ankündigung bittet.",
-        "en": "You use it when asking someone to cooperate with a request, like a schedule change or notice."
+        "ko": "“분리배출에 협조해 주세요.”는 여러 사람에게 참여를 부탁하는 안내예요. 현장에서 “병은 이쪽에 놓아 주세요.” 하고 말하면 지금 무엇을 하면 좋을지 바로 알 수 있어요.",
+        "de": "„분리배출에 협조해 주세요.“ bittet alle um Mithilfe bei der Mülltrennung. Vor Ort sagt „병은 이쪽에 놓아 주세요.“ konkret, wohin die Flaschen gehören.",
+        "en": "“분리배출에 협조해 주세요.” asks everyone to help with sorting waste. At the bins, “병은 이쪽에 놓아 주세요.” tells someone exactly where to put the bottles."
       },
       "patterns": [
         {
@@ -5083,9 +5083,9 @@
         "en": "막내 refers to the youngest sibling or group member; whether it sounds affectionate depends on the relationship and context."
       },
       "situation": {
-        "ko": "가족 안에서 형제자매의 순서를 설명하거나 애정 어린 별명처럼 부를 때 쓴다.",
-        "de": "Man benutzt es, wenn man die Geschwisterreihenfolge in der Familie erklärt oder liebevoll jemanden so nennt.",
-        "en": "You use it when explaining sibling order in a family, or affectionately referring to someone that way."
+        "ko": "“제가 팀 막내예요.” 하면 팀에서 나이가 가장 어리다는 뜻일 수 있어요. “제가 팀에 제일 늦게 들어왔어요.”는 들어온 순서를 분명히 밝혀요. 나이와 입사 순서는 다를 수 있어요.",
+        "de": "„제가 팀 막내예요.“ kann heißen, dass man im Team am jüngsten ist. „제가 팀에 제일 늦게 들어왔어요.“ sagt eindeutig, wer zuletzt dazukam. Das muss nicht dieselbe Person sein.",
+        "en": "“제가 팀 막내예요.” can mean you are the youngest on the team. “제가 팀에 제일 늦게 들어왔어요.” specifies that you joined last. Those need not be the same person."
       },
       "patterns": [
         {
@@ -5140,9 +5140,9 @@
         "en": "별명 is an additional name besides a person’s actual name; whether it feels affectionate, playful, or hurtful depends on context."
       },
       "situation": {
-        "ko": "친구나 온라인 활동, 유명인 이야기 등에서 본명 외의 이름을 말할 때 쓴다.",
-        "de": "Man verwendet es für zusätzliche Namen etwa im Freundeskreis, online oder bei bekannten Personen.",
-        "en": "It is used for additional names among friends, online, or when discussing public figures."
+        "ko": "“친구들이 날 ‘토끼’라고 불러.”처럼 주변 사람이 평소 불러 주는 이름은 별명이에요. “게임 닉네임은 ‘밤토끼’야.”는 게임 안에서 쓰는 이름이에요. 둘은 서로 다를 수 있어요.",
+        "de": "„친구들이 날 ‘토끼’라고 불러.“ nennt einen Spitznamen, den Freunde benutzen. „게임 닉네임은 ‘밤토끼’야.“ nennt den Namen im Spiel. Beides kann verschieden sein.",
+        "en": "“친구들이 날 ‘토끼’라고 불러.” gives a nickname used by friends. “게임 닉네임은 ‘밤토끼’야.” gives a screen name used in a game. The two can differ."
       },
       "patterns": [
         {
@@ -5197,9 +5197,9 @@
         "en": "야근 refers to evening or nighttime work, often when a workday continues late."
       },
       "situation": {
-        "ko": "밤에 일하는 일정이나 늦게까지 이어진 근무를 이야기할 때 쓴다.",
-        "de": "Man verwendet es für Arbeit am Abend oder in der Nacht und für Arbeitstage, die spät enden.",
-        "en": "It is used to discuss nighttime work or work continuing late."
+        "ko": "“오늘 야근해.” 하면 보통 퇴근할 시간을 넘겨 저녁까지 일한다는 뜻이에요. “오늘은 야간 근무야.”는 오늘 맡은 근무 시간이 밤이라는 뜻일 수 있어요.",
+        "de": "„오늘 야근해.“ heißt im Büro meist, dass die Arbeit über den üblichen Feierabend hinausgeht. „오늘은 야간 근무야.“ kann eine regulär eingeteilte Nachtschicht bezeichnen.",
+        "en": "In an office, “오늘 야근해.” usually means working into the evening beyond your normal hours. “오늘은 야간 근무야.” can refer to a scheduled night shift."
       },
       "patterns": [
         {
@@ -5254,9 +5254,9 @@
         "en": "Here, 취하다 means becoming or being intoxicated by alcohol."
       },
       "situation": {
-        "ko": "회식이나 술자리에서 취기가 오르는 상태를 이야기할 때 쓴다.",
-        "de": "Man benutzt es bei Firmenfeiern oder Trinkrunden, wenn man über den Zustand des Betrunkenwerdens spricht.",
-        "en": "You use it at work dinners or drinking gatherings when talking about the state of getting drunk."
+        "ko": "“한 잔 마셨어.”는 술을 마신 양을 말해요. “조금 취했어.”는 술기운을 느끼는 상태를 말해요. 한 잔 마셨다는 말만으로 얼마나 취했는지는 알 수 없어요.",
+        "de": "„한 잔 마셨어.“ gibt an, wie viel jemand getrunken hat. „조금 취했어.“ beschreibt die spürbare Wirkung. Ein Glas sagt noch nichts Sicheres über den Zustand aus.",
+        "en": "“한 잔 마셨어.” tells you how much someone drank. “조금 취했어.” describes feeling the effects. One glass alone does not tell you how affected they are."
       },
       "patterns": [
         {
@@ -5311,9 +5311,9 @@
         "en": "이성 친구 refers to a friend of another sex or gender; whether a romantic relationship is meant depends on context."
       },
       "situation": {
-        "ko": "친구 관계를 성별과 관련해 설명할 때 쓰지만, 연애 여부를 이 말만으로 단정하지 않는다.",
-        "de": "Man verwendet es bei geschlechtsbezogenen Beschreibungen einer Freundschaft, ohne damit allein eine Liebesbeziehung festzulegen.",
-        "en": "It is used when describing a friendship in terms of gender, without the expression alone establishing a romantic relationship."
+        "ko": "친구의 성별이 중요하지 않으면 “학교 때부터 알던 친구야.”로 충분해요. “지금 사귀는 사람이야.”는 연인 관계를 분명히 해요. ‘이성 친구’라는 말만으로는 둘이 사귀는지 알 수 없어요.",
+        "de": "„학교 때부터 알던 친구야.“ reicht, wenn das Geschlecht der befreundeten Person keine Rolle spielt. „지금 사귀는 사람이야.“ bezeichnet ausdrücklich eine Beziehung. 이성 친구 allein belegt keine Partnerschaft.",
+        "en": "“학교 때부터 알던 친구야.” works when the friend’s gender is beside the point. “지금 사귀는 사람이야.” explicitly describes a partner. 이성 친구 alone does not establish that the two are dating."
       },
       "patterns": [
         {
@@ -5368,9 +5368,9 @@
         "en": "오해 풀기 means clarifying a misunderstanding, including factual confusion unrelated to feelings or intentions."
       },
       "situation": {
-        "ko": "오해가 생긴 뒤에 대화로 그것을 바로잡는 상황을 말할 때 쓴다.",
-        "de": "Man benutzt es, wenn man über das Klären eines entstandenen Missverständnisses im Gespräch spricht.",
-        "en": "You use it when talking about clearing up a misunderstanding through conversation after it has arisen."
+        "ko": "“그런 뜻으로 한 말은 아니야.”는 다르게 전해진 뜻을 바로잡는 말이에요. “미안해. 내가 말을 세게 했어.”는 상처를 준 말투에 대해 사과하는 말이에요. 필요하면 둘 다 말할 수 있어요.",
+        "de": "„그런 뜻으로 한 말은 아니야.“ klärt, wie die Aussage gemeint war. Mit „미안해. 내가 말을 세게 했어.“ entschuldigst du dich für den schroffen Ton. Beides kann im selben Gespräch nötig sein.",
+        "en": "“그런 뜻으로 한 말은 아니야.” clarifies what you meant. “미안해. 내가 말을 세게 했어.” apologises for speaking sharply. One conversation may call for both."
       },
       "patterns": [
         {
@@ -5395,9 +5395,9 @@
         {
           "headword": "오해",
           "vocabId": "vocab_b1_0488",
-          "ko": "오해 풀기는 생겨난 오해를 대화로 확인하고 바로잡는 과정 전체를 가리키고, 오해는 그 바로잡아야 할 잘못된 생각 자체를 가리킨다.",
-          "de": "오해 풀기 ist der ganze Prozess des Klärens, 오해 ist das falsche Verständnis selbst.",
-          "en": "오해 풀기 is the whole process of clarifying, while 오해 is the mistaken idea itself."
+          "ko": "‘오해’는 잘못 이해한 것이고, ‘오해 풀기’는 그 잘못된 이해를 바로잡는 일이다. 변경 내용을 글로 설명해서도 오해를 풀 수 있다.",
+          "de": "오해 ist ein Missverständnis. 오해 풀기 bedeutet, es zu klären, etwa indem man eine Änderung schriftlich erklärt.",
+          "en": "오해 is a misunderstanding. 오해 풀기 means clearing it up, for example by explaining a change in writing."
         }
       ],
       "register": "neutral",
@@ -5420,14 +5420,14 @@
       "id": "vocab_b1_0337",
       "level": "B1",
       "nuance": {
-        "ko": "이 표현은 뒤섞여 있던 마음속 느낌들을 시간을 두고 정리하고 가라앉히는 과정을 가리킨다.",
-        "de": "감정 정리 bezeichnet den Prozess, durcheinandergeratene Gefühle mit der Zeit zu sortieren und zu beruhigen.",
-        "en": "This refers to taking time to work through a jumble of inner feelings until they settle down."
+        "ko": "감정 정리는 자신이 무엇을 느끼는지 돌아보고 마음을 추스르는 일이다. ‘시간이 필요해’라고 하면 아직 마음이 가라앉지 않았을 수도 있다.",
+        "de": "Bei 감정 정리 versucht man, die eigenen Gefühle zu ordnen. Wer 시간이 필요해 sagt, kann noch mitten in diesem Prozess sein.",
+        "en": "감정 정리 means working through one's feelings. Someone who says 시간이 필요해 may still be trying to sort them out."
       },
       "situation": {
-        "ko": "긴장되거나 복잡했던 마음을 시간을 두고 가라앉힐 때 쓴다.",
-        "de": "Man benutzt es, wenn man sich Zeit nimmt, um ein angespanntes oder verworrenes Gefühl zu beruhigen.",
-        "en": "You use it when taking time to settle a nervous or mixed-up feeling."
+        "ko": "“지금은 마음이 복잡해. 조금 있다 얘기하자.”는 감정을 정리할 시간을 달라는 말이에요. “이제 마음이 좀 가라앉았어.”는 아까보다 진정됐다는 뜻이에요. 고민이 다 해결됐다는 말까지 담고 있지는 않아요.",
+        "de": "„지금은 마음이 복잡해. 조금 있다 얘기하자.“ bittet um Zeit, um die eigenen Gefühle zu ordnen. „이제 마음이 좀 가라앉았어.“ beschreibt, dass man sich beruhigt hat. Die eigentliche Frage kann noch offen sein.",
+        "en": "“지금은 마음이 복잡해. 조금 있다 얘기하자.” asks for time to sort through your feelings. “이제 마음이 좀 가라앉았어.” says you feel calmer. The underlying issue can still be open."
       },
       "patterns": [
         {
@@ -5452,9 +5452,9 @@
         {
           "headword": "감정",
           "vocabId": "vocab_b1_0487",
-          "ko": "감정 정리는 마음속에 뒤섞인 여러 감정을 스스로 가라앉히고 다시 정리하는 과정을 가리키고, 감정은 그렇게 정리해야 할 마음속 느낌 자체를 가리킨다.",
-          "de": "감정 정리 ist der Prozess des Ordnens gemischter Gefühle, 감정 ist das Gefühl selbst.",
-          "en": "감정 정리 is the process of sorting out mixed feelings, while 감정 is the feeling itself."
+          "ko": "감정은 기쁨이나 서운함처럼 느끼는 마음이다. 감정 정리는 그런 마음을 돌아보고 정리하는 일이다.",
+          "de": "감정 ist ein Gefühl wie Freude oder Enttäuschung. 감정 정리 bedeutet, solche Gefühle für sich zu ordnen.",
+          "en": "감정 is a feeling such as joy or disappointment. 감정 정리 means sorting through such feelings."
         }
       ],
       "register": "neutral",
@@ -5482,9 +5482,9 @@
         "en": "읽음 표시 is an app indicator that a message was opened or read; it does not establish a reply or actual reaction."
       },
       "situation": {
-        "ko": "단체 채팅방에서 메시지를 읽었는지 확인할 때 쓴다.",
-        "de": "Man benutzt es in Gruppenchats, wenn man prüft, ob eine Nachricht gelesen wurde.",
-        "en": "You use it in group chats when checking whether a message has been read."
+        "ko": "“읽음 표시가 떴어.”는 앱에 메시지를 읽었다는 표시가 생겼다는 뜻이에요. “답장이 왔어.”는 상대가 실제로 대답을 보냈다는 뜻이에요.",
+        "de": "„읽음 표시가 떴어.“ beschreibt die Lesemarkierung in der App. „답장이 왔어.“ bedeutet, dass tatsächlich eine Antwort eingegangen ist.",
+        "en": "“읽음 표시가 떴어.” describes the app’s read indicator. “답장이 왔어.” means a reply has actually arrived."
       },
       "patterns": [
         {
@@ -5518,9 +5518,9 @@
       "examples": [
         {
           "register": "formal",
-          "ko": "읽음 표시가 뜬 뒤에는 답장을 부탁드립니다.",
-          "de": "Sobald die Gelesen-Markierung erscheint, bitte ich um eine Antwort.",
-          "en": "Once the read receipt shows, please send a reply."
+          "ko": "읽음 표시가 있어도 답변이 왔는지는 따로 확인해 주세요.",
+          "de": "Bitte prüfen Sie auch bei einer Lesebestätigung gesondert, ob eine Antwort eingegangen ist.",
+          "en": "Even if you see a read receipt, please check separately whether a reply has arrived."
         },
         {
           "register": "casual",
@@ -5539,9 +5539,9 @@
         "en": "입주민 means residents of a residential building or complex and is used in management notices or conversations about neighbors."
       },
       "situation": {
-        "ko": "아파트 관리 규칙이나 시설 이용 안내처럼 건물 거주자만을 가리킬 때 쓴다.",
-        "de": "Man benutzt es bei Hausordnungen oder Hinweisen zur Nutzung von Einrichtungen, wenn nur die Bewohner des Gebäudes gemeint sind.",
-        "en": "You use it in building rules or facility notices when referring only to residents of that specific building."
+        "ko": "“입주민만 이용할 수 있어요.”에서 기준은 그 건물에 사는지예요. “집주인에게 물어볼게요.”에 나오는 집주인은 집을 소유한 사람이어서 다른 곳에 살 수도 있어요.",
+        "de": "Bei „입주민만 이용할 수 있어요.“ zählt, wer in dem Gebäude wohnt. „집주인에게 물어볼게요.“ bezieht sich auf die Person, der die Wohnung gehört und die auch anderswo wohnen kann.",
+        "en": "“입주민만 이용할 수 있어요.” concerns people who live in the building. In “집주인에게 물어볼게요.”, the owner might live somewhere else."
       },
       "patterns": [
         {
@@ -5566,9 +5566,9 @@
         {
           "headword": "주민",
           "vocabId": null,
-          "ko": "입주민은 아파트나 건물에 실제로 살고 있는 사람을 공식적으로 가리키고, 주민은 어떤 지역에 사는 사람을 가리키는 훨씬 넓은 말이다.",
-          "de": "입주민 sind formell die tatsächlichen Bewohner eines Gebäudes, 주민 ist das allgemeine Wort für Bewohner einer Gegend.",
-          "en": "입주민 formally are the actual residents of a building, while 주민 is the general word for residents of an area."
+          "ko": "입주민은 해당 주거 건물이나 단지에 사는 사람이고, 주민은 특정 지역에 사는 사람이다. 아파트 입주민은 그 지역의 주민이기도 하다.",
+          "de": "입주민 wohnen in dem betreffenden Wohnhaus oder der Wohnanlage. 주민 sind die Menschen, die in einem bestimmten Gebiet wohnen. Eine Person kann beides sein.",
+          "en": "입주민 live in the particular residential building or complex. 주민 are residents of a given area. Someone can be both."
         }
       ],
       "register": "formal",
@@ -5596,9 +5596,9 @@
         "en": "분실물 refers to a lost item; the word does not say why it was lost."
       },
       "situation": {
-        "ko": "지하철, 버스, 공공장소에서 물건을 잃어버렸을 때 문의하며 쓴다.",
-        "de": "Man benutzt es, wenn man in U-Bahn, Bus oder öffentlichen Orten nach einem verlorenen Gegenstand fragt.",
-        "en": "You use it when inquiring about a lost item on the subway, bus, or in public places."
+        "ko": "역에서 “분실물 보관함은 어디예요?” 하고 물으면 잃어버린 물건을 보관하는 곳을 찾아요. “여기서 지갑을 잃어버렸어요.” 하면 내가 어떤 물건을 잃었는지 바로 알릴 수 있어요.",
+        "de": "Am Bahnhof fragt „분실물 보관함은 어디예요?“ nach der Aufbewahrung für Fundsachen. „여기서 지갑을 잃어버렸어요.“ sagt direkt, welchen Gegenstand du selbst verloren hast.",
+        "en": "At a station, “분실물 보관함은 어디예요?” asks where lost property is kept. “여기서 지갑을 잃어버렸어요.” states which item you lost yourself."
       },
       "patterns": [
         {
@@ -5653,9 +5653,9 @@
         "en": "수신 확인 checks whether a message was received, through a delivery or read status or a reply, depending on the feature."
       },
       "situation": {
-        "ko": "업무 메일을 보낸 뒤 상대가 받았는지 확인할 때 쓴다.",
-        "de": "Man benutzt es, wenn man nach dem Versenden einer dienstlichen E-Mail prüft, ob sie angekommen ist.",
-        "en": "You use it after sending a work email to check whether it arrived."
+        "ko": "업무 메시지에서 “자료 받으셨어요?”는 자료가 상대에게 도착했는지 확인해요. “자료 검토하셨어요?”는 내용을 살펴봤는지까지 물어요.",
+        "de": "In einer beruflichen Nachricht prüft „자료 받으셨어요?“ den Empfang. „자료 검토하셨어요?“ fragt zusätzlich, ob die Unterlagen bereits durchgesehen wurden.",
+        "en": "In a work message, “자료 받으셨어요?” checks receipt. “자료 검토하셨어요?” asks whether the person has reviewed the material."
       },
       "patterns": [
         {
@@ -5710,9 +5710,9 @@
         "en": "생활 리듬 refers to the timing pattern of daily activities such as sleeping, waking, and eating."
       },
       "situation": {
-        "ko": "룸메이트나 가족과 생활 패턴이 달라서 맞춰야 할 때 쓴다.",
-        "de": "Man benutzt es, wenn man den Alltagsrhythmus mit Mitbewohnern oder Familie abstimmen muss, weil er unterschiedlich ist.",
-        "en": "You use it when needing to adjust to a roommate's or family member's different daily rhythm."
+        "ko": "“요즘 생활 리듬이 바뀌었어.”는 잠자고 먹고 활동하는 하루의 흐름을 넓게 말해요. “요즘 일찍 자.”는 그중 잠드는 습관 하나만 짚어요.",
+        "de": "„요즘 생활 리듬이 바뀌었어.“ beschreibt einen veränderten Tagesrhythmus insgesamt. „요즘 일찍 자.“ nennt nur eine Gewohnheit, das frühere Zubettgehen.",
+        "en": "“요즘 생활 리듬이 바뀌었어.” describes a change to the overall rhythm of your day. “요즘 일찍 자.” singles out one habit, going to bed earlier."
       },
       "patterns": [
         {
@@ -5767,9 +5767,9 @@
         "en": "사고 접수 means reporting an accident to the responsible organization or that organization receiving and recording the report."
       },
       "situation": {
-        "ko": "경찰이나 보험사, 서비스 센터 등에서 사고 내용을 받아 처리할 때 쓴다.",
-        "de": "Man verwendet es etwa bei Polizei, Versicherung oder Servicezentren für die Aufnahme einer Unfallmeldung.",
-        "en": "It is used when police, insurers, or service centers receive accident reports."
+        "ko": "“사고를 접수했어요.” 하면 사고 내용을 담당하는 곳에 알리거나 그곳에서 기록했다는 뜻이에요. “수리가 끝났어요.”라고 하면 수리까지 마쳤다는 뜻이에요.",
+        "de": "„사고를 접수했어요.“ heißt, dass der Vorfall gemeldet oder aufgenommen wurde. Erst „수리가 끝났어요.“ bestätigt, dass die Reparatur abgeschlossen ist.",
+        "en": "“사고를 접수했어요.” says the incident was reported or logged. “수리가 끝났어요.” confirms that the repair itself is finished."
       },
       "patterns": [
         {
@@ -5824,9 +5824,9 @@
         "en": "진단서 refers to the document in which a doctor records the outcome of a medical exam in writing; it is used for submitting to other institutions, such as insurance claims or sick-leave requests."
       },
       "situation": {
-        "ko": "보험 청구나 병가 신청처럼 병의 상태를 증명해야 할 때 쓴다.",
-        "de": "Man benutzt es, wenn man den Krankheitszustand nachweisen muss, etwa bei Versicherungsanträgen oder Krankschreibungen.",
-        "en": "You use it when needing to prove a medical condition, such as for insurance claims or sick leave."
+        "ko": "“진단서 발급받을 수 있을까요?”는 진단 내용이 담긴 서류를 요청해요. “진료를 받았다는 확인서가 필요해요.”는 진료를 받은 사실을 확인하고 싶다는 말이에요. 제출처가 어떤 서류를 원하는지 먼저 물어볼 수 있어요.",
+        "de": "Mit „진단서 발급받을 수 있을까요?“ bittest du um ein Dokument über die Diagnose. „진료를 받았다는 확인서가 필요해요.“ fragt nach einem Nachweis des Arztbesuchs. Welche Bescheinigung verlangt wird, lässt sich bei der empfangenden Stelle klären.",
+        "en": "“진단서 발급받을 수 있을까요?” asks for a document stating the diagnosis. “진료를 받았다는 확인서가 필요해요.” asks for proof of the visit. You can check with the recipient about which document they need."
       },
       "patterns": [
         {
@@ -5881,9 +5881,9 @@
         "en": "상담 시간 refers to consultation hours or the time spent in a consultation."
       },
       "situation": {
-        "ko": "학교나 병원, 서비스 센터 등에서 상담 일정을 잡거나 소요 시간을 물을 때 쓴다.",
-        "de": "Man verwendet es etwa bei Schule, Praxis oder Servicezentrum, um eine Beratung zu vereinbaren oder nach ihrer Dauer zu fragen.",
-        "en": "It is used at places such as schools, clinics, or service centers to arrange a consultation or ask how long it takes."
+        "ko": "“상담은 몇 시에 받을 수 있어요?”는 상담 가능한 시각을 물어요. “상담은 얼마나 걸려요?”는 한 번 상담하는 데 걸리는 시간을 물어요.",
+        "de": "„상담은 몇 시에 받을 수 있어요?“ fragt nach einer möglichen Uhrzeit für das Gespräch. „상담은 얼마나 걸려요?“ fragt nach der Dauer eines Termins.",
+        "en": "“상담은 몇 시에 받을 수 있어요?” asks what time a consultation is available. “상담은 얼마나 걸려요?” asks how long one appointment takes."
       },
       "patterns": [
         {
@@ -5938,9 +5938,9 @@
         "en": "학습 태도 refers to attitude and behavior toward learning and can be assessed separately from grades."
       },
       "situation": {
-        "ko": "학부모 상담이나 성적표에서 아이가 공부에 임하는 자세를 이야기할 때 쓴다.",
-        "de": "Man benutzt es bei Elterngesprächen oder auf dem Zeugnis, wenn man über die Lernhaltung eines Kindes spricht.",
-        "en": "You use it in parent-teacher meetings or report cards when discussing a child's attitude toward studying."
+        "ko": "학부모 상담에서 “모르는 게 있으면 먼저 질문해요.”는 배우는 과정에서 보이는 학습 태도를 설명해요. “시험 점수가 올랐어요.”는 평가 결과가 어떻게 바뀌었는지 말해요.",
+        "de": "In einem Elterngespräch beschreibt „모르는 게 있으면 먼저 질문해요.“ das Lernverhalten. „시험 점수가 올랐어요.“ berichtet von einem veränderten Prüfungsergebnis.",
+        "en": "At a parent-teacher meeting, “모르는 게 있으면 먼저 질문해요.” describes learning behaviour. “시험 점수가 올랐어요.” reports a change in test results."
       },
       "patterns": [
         {
@@ -5995,9 +5995,9 @@
         "en": "재방문 means visiting a place again, for example returning to a shop or for a service inspection."
       },
       "situation": {
-        "ko": "가게를 다시 찾거나 방문 일정을 한 번 더 잡을 때 쓴다.",
-        "de": "Man verwendet es, wenn man ein Geschäft erneut besucht oder einen weiteren Besuch vereinbart.",
-        "en": "It is used when returning to a shop or arranging another visit."
+        "ko": "손님이 “다음 주에 다시 올게요.” 하면 자기가 다시 오겠다는 뜻이에요. 직원이 “재방문 일정을 잡을까요?” 하면 다시 방문할 날짜를 정할지 물어요.",
+        "de": "Mit „다음 주에 다시 올게요.“ kündigt ein Gast an, wiederzukommen. Mit „재방문 일정을 잡을까요?“ fragt das Personal, ob ein weiterer Besuch vereinbart werden soll.",
+        "en": "With “다음 주에 다시 올게요.”, a visitor says they will come back. With “재방문 일정을 잡을까요?”, a staff member asks about arranging another visit."
       },
       "patterns": [
         {
@@ -6052,9 +6052,9 @@
         "en": "일정 변경 means changing planned dates, times, or sequences, for example in travel or meetings."
       },
       "situation": {
-        "ko": "태풍이나 사정으로 정해진 여행이나 약속을 바꿔야 할 때 쓴다.",
-        "de": "Man benutzt es, wenn ein bereits geplanter Termin wie eine Reise wegen eines Taifuns oder anderer Umstände geändert werden muss.",
-        "en": "You use it when a planned trip or appointment must be changed due to a typhoon or other circumstances."
+        "ko": "“약속을 금요일로 옮길까?”는 약속을 유지하면서 날짜를 바꾸자는 제안이에요. “이번 약속은 취소할까?”는 이번 약속 자체를 없앨지 물어요.",
+        "de": "„약속을 금요일로 옮길까?“ schlägt vor, den Termin auf Freitag zu verlegen. „이번 약속은 취소할까?“ fragt, ob der Termin ganz abgesagt werden soll.",
+        "en": "“약속을 금요일로 옮길까?” proposes moving the appointment to Friday. “이번 약속은 취소할까?” asks about cancelling it altogether."
       },
       "patterns": [
         {
@@ -6079,9 +6079,9 @@
         {
           "headword": "일정",
           "vocabId": "vocab_b1_0072",
-          "ko": "일정 변경은 이미 정해진 날짜나 시간을 다른 것으로 바꾸는 것을 가리키고, 일정은 그 대상이 되는 계획된 날짜나 시간 자체를 가리킨다.",
-          "de": "일정 변경 ist das Ändern eines bereits geplanten Termins, 일정 ist der geplante Termin selbst.",
-          "en": "일정 변경 is changing an already-planned date, while 일정 is the planned date itself."
+          "ko": "일정은 날짜나 시간, 예정된 순서 등을 말한다. 일정 변경은 그중 하나라도 원래 계획과 다르게 바꾸는 일이다.",
+          "de": "일정 ist der Zeitplan oder Ablauf. Bei 일정 변경 wird daran etwas geändert, etwa ein Datum, eine Uhrzeit oder die Reihenfolge.",
+          "en": "일정 is a schedule or planned sequence. 일정 변경 means changing part of it, such as a date, a time, or the order of events."
         }
       ],
       "register": "neutral",
@@ -6109,9 +6109,9 @@
         "en": "연결편 refers to the onward service one transfers to on the way to a destination."
       },
       "situation": {
-        "ko": "비행기나 기차를 갈아타야 하는 여행 일정을 이야기할 때 쓴다.",
-        "de": "Man benutzt es, wenn man über eine Reise mit Umstieg bei Flugzeug oder Zug spricht.",
-        "en": "You use it when talking about a travel itinerary that requires transferring flights or trains."
+        "ko": "첫 열차에서 내려 “부산 가는 연결편은 어디서 타요?” 하고 물으면 다음에 탈 차를 찾아요. “이 차가 부산까지 바로 가요?”는 지금 차로 갈아타지 않고 갈 수 있는지 물어요.",
+        "de": "Nach dem Aussteigen fragt „부산 가는 연결편은 어디서 타요?“ nach dem Anschluss nach Busan. „이 차가 부산까지 바로 가요?“ fragt, ob der jetzige Zug ohne Umsteigen bis dorthin fährt.",
+        "en": "After leaving the first train, “부산 가는 연결편은 어디서 타요?” asks about the connection to Busan. “이 차가 부산까지 바로 가요?” asks if the current train goes all the way without a change."
       },
       "patterns": [
         {
@@ -6136,9 +6136,9 @@
         {
           "headword": "직항",
           "vocabId": null,
-          "ko": "연결편은 목적지까지 가기 위해 중간에 갈아타야 하는 다음 편을 가리키고, 직항은 중간에 갈아타지 않고 바로 가는 편을 가리킨다.",
-          "de": "연결편 ist der Anschlusszug oder Anschlussflug, in den man unterwegs umsteigt. 직항 bezeichnet einen Direktflug.",
-          "en": "연결편 is the connecting service you change to along the way. 직항 refers to a direct flight."
+          "ko": "연결편은 도중에 갈아타는 다음 기차나 비행기 등을 가리킨다. 하늘길에서 ‘직항으로 가요’라고 하면 비행기를 갈아타지 않고 간다는 뜻이다.",
+          "de": "연결편 ist die Verbindung, in die man unterwegs umsteigt, etwa der Anschlusszug oder Anschlussflug. Bei Flugreisen bedeutet 직항으로 가요, dass man ohne Flugzeugwechsel reist.",
+          "en": "연결편 is the onward connection, such as a connecting train or flight. When talking about flights, 직항으로 가요 means traveling without changing planes."
         }
       ],
       "register": "neutral",
@@ -6166,9 +6166,9 @@
         "en": "변경 수수료 refers to the extra cost charged when an already-confirmed booking is altered afterward; it comes up often when changing flight tickets or accommodation."
       },
       "situation": {
-        "ko": "항공권이나 예약을 바꿀 때 추가로 드는 비용을 안내할 때 쓴다.",
-        "de": "Man benutzt es, wenn man über die zusätzlichen Kosten beim Ändern eines Flugtickets oder einer Buchung informiert.",
-        "en": "You use it when informing about the extra cost of changing a flight ticket or reservation."
+        "ko": "매표소에서 “날짜를 바꾸면 수수료가 있어요?”는 예약 변경에 붙는 비용을 물어요. “새 표가 얼마나 더 비싸요?”는 표값 차이를 물어요. 두 금액은 따로 안내될 수 있어요.",
+        "de": "Am Schalter fragt „날짜를 바꾸면 수수료가 있어요?“ nach einer Umbuchungsgebühr. „새 표가 얼마나 더 비싸요?“ fragt nach dem Preisunterschied der Tickets. Die Beträge können getrennt ausgewiesen sein.",
+        "en": "At the ticket counter, “날짜를 바꾸면 수수료가 있어요?” asks about a change fee. “새 표가 얼마나 더 비싸요?” asks about the difference in fares. They may be listed separately."
       },
       "patterns": [
         {
@@ -6193,9 +6193,9 @@
         {
           "headword": "위약금",
           "vocabId": "vocab_a2_0369",
-          "ko": "변경 수수료는 예약 일정이나 내용을 바꿀 때 추가로 내는 돈이고, 위약금은 아예 계약을 지키지 못하거나 취소할 때 물어야 하는 돈이다.",
-          "de": "변경 수수료 ist die Gebühr für eine Änderung, 위약금 ist die Strafe für den Vertragsbruch oder die Stornierung.",
-          "en": "변경 수수료 is the fee for a change, while 위약금 is the penalty for breaking or canceling a contract."
+          "ko": "예약 내용을 바꿀 때 붙는 비용을 ‘변경 수수료’라고 한다. ‘위약금’은 계약에서 정한 약속을 어겼을 때 내기로 한 돈이다. 어떤 비용이 붙는지는 예약 조건에 따라 다르다.",
+          "de": "변경 수수료 ist eine Gebühr für eine Buchungsänderung. 위약금 ist eine vereinbarte Zahlung bei Nichteinhaltung von Vertragsbedingungen. Ob Kosten anfallen, hängt von den Buchungsbedingungen ab.",
+          "en": "변경 수수료 is a fee for changing a booking. 위약금 is an agreed payment for failing to meet a contract term. Which charges apply depends on the booking conditions."
         }
       ],
       "register": "neutral",
@@ -6223,9 +6223,9 @@
         "en": "의견을 조율하다 means working through differing views to find common ground or narrow differences."
       },
       "situation": {
-        "ko": "회의에서 서로 다른 의견을 하나로 맞춰 갈 때 쓴다.",
-        "de": "Man benutzt es, wenn man in einer Besprechung unterschiedliche Meinungen zusammenführt.",
-        "en": "You use it when bringing different opinions together in a meeting."
+        "ko": "회의에서 “두 의견을 어떻게 맞춰 볼까요?”는 서로 다른 의견을 조율해 보자는 제안이에요. “그 안으로 결정할까요?”는 이제 한 안으로 정할지 물어요.",
+        "de": "In einer Sitzung schlägt „두 의견을 어떻게 맞춰 볼까요?“ vor, zwei Standpunkte in Einklang zu bringen. „그 안으로 결정할까요?“ fragt, ob man sich schon auf einen Vorschlag festlegen soll.",
+        "en": "In a meeting, “두 의견을 어떻게 맞춰 볼까요?” proposes reconciling two views. “그 안으로 결정할까요?” asks whether to settle on one proposal."
       },
       "patterns": [
         {
@@ -6280,9 +6280,9 @@
         "en": "방을 구하다 can mean looking for or securing a room or home. 구하고 있어요 describes the search, while 구했어요 can describe having found a place."
       },
       "situation": {
-        "ko": "새 직장이나 학교 근처에서 살 곳을 알아볼 때 쓴다.",
-        "de": "Man benutzt es, wenn man in der Nähe eines neuen Arbeitsplatzes oder einer Schule nach einer Unterkunft sucht.",
-        "en": "You use it when looking for a place to live near a new job or school."
+        "ko": "“학교 근처에서 방을 구하고 있어요.”는 학교 근처에서 살 방을 알아본다는 뜻이에요. 숙소에서 “오늘 묵을 방이 있나요?” 하고 물으면 오늘 하루 쓸 방을 찾는 거예요.",
+        "de": "„학교 근처에서 방을 구하고 있어요.“ beschreibt die Suche nach Wohnraum in der Nähe der Schule. In einer Unterkunft fragt „오늘 묵을 방이 있나요?“ nach einem Zimmer für heute Nacht.",
+        "en": "“학교 근처에서 방을 구하고 있어요.” is about finding a place to live near school. At a hotel, “오늘 묵을 방이 있나요?” asks for a room for tonight."
       },
       "patterns": [
         {
@@ -6337,9 +6337,9 @@
         "en": "지원 자격 refers to eligibility to apply; the notice specifies criteria such as education and experience and when they must be met."
       },
       "situation": {
-        "ko": "채용 공고에서 지원하기 위해 필요한 조건을 안내할 때 쓴다.",
-        "de": "Man benutzt es in Stellenanzeigen, wenn man die für eine Bewerbung nötigen Voraussetzungen erklärt.",
-        "en": "You use it in job postings when explaining the qualifications needed to apply."
+        "ko": "“경력이 없어도 지원할 수 있나요?”는 지금 지원 자격이 있는지 물어요. “합격하면 언제 출근하나요?”는 합격한 뒤의 출근 날짜를 물어요.",
+        "de": "„경력이 없어도 지원할 수 있나요?“ fragt, ob man sich ohne Berufserfahrung bewerben darf. „합격하면 언제 출근하나요?“ fragt nach dem Arbeitsbeginn für den Fall einer Zusage.",
+        "en": "“경력이 없어도 지원할 수 있나요?” asks whether someone without experience is eligible to apply. “합격하면 언제 출근하나요?” asks about the start date if they are hired."
       },
       "patterns": [
         {
@@ -6364,18 +6364,18 @@
         {
           "headword": "조건",
           "vocabId": "vocab_b1_0025",
-          "ko": "지원 자격은 지원하기 위해 미리 갖춰야 하는 학력이나 경력 조건을 가리키고, 조건은 그런 요구 사항을 가리키는 훨씬 일반적인 말이다.",
-          "de": "지원 자격 ist die konkrete Voraussetzung für eine Bewerbung, 조건 ist das allgemeine Wort für Anforderungen.",
-          "en": "지원 자격 is the specific requirement for applying, while 조건 is the general word for requirements."
+          "ko": "지원 자격은 누가 지원할 수 있는지를 정하는 요건이다. 조건은 더 넓은 말이다. ‘근무 조건’처럼 지원한 뒤의 근무 환경을 가리킬 수도 있다.",
+          "de": "지원 자격 legt fest, wer sich bewerben kann. 조건 ist weiter gefasst. In 근무 조건 geht es um die Arbeitsbedingungen einer Stelle.",
+          "en": "지원 자격 specifies who is eligible to apply. 조건 has a wider scope. In 근무 조건, it refers to the terms of a job."
         }
       ],
       "register": "formal",
       "examples": [
         {
           "register": "written",
-          "ko": "지원 자격에 해당하지 않으시면 지원이 제한됩니다.",
-          "de": "Wenn Sie die Bewerbungsvoraussetzungen nicht erfüllen, ist eine Bewerbung nicht möglich.",
-          "en": "If you do not meet the eligibility requirements, you may not apply."
+          "ko": "지원하시기 전에 공고에서 지원 자격을 확인해 주세요.",
+          "de": "Bitte prüfen Sie vor Ihrer Bewerbung die Voraussetzungen in der Ausschreibung.",
+          "en": "Please check the eligibility requirements in the notice before applying."
         },
         {
           "register": "casual",
@@ -6389,14 +6389,14 @@
       "id": "vocab_b1_0471",
       "level": "B1",
       "nuance": {
-        "ko": "이 표현은 취업 면접을 보기로 잡아 둔 특정 날짜와 시각을 뜻하며, 잡다·조율하다·변경하다와 자주 어울려 쓰인다.",
-        "de": "Dieser Ausdruck bezeichnet das konkrete Datum und die Uhrzeit, die für ein Vorstellungsgespräch festgelegt wurden; er wird oft mit 잡다 (festlegen), 조율하다 (abstimmen) oder 변경하다 (ändern) kombiniert.",
-        "en": "This expression refers to the specific date and time set for a job interview; it is often combined with 잡다 (to set), 조율하다 (to coordinate), or 변경하다 (to change)."
+        "ko": "면접 일정은 채용이나 입학 등에서 면접을 언제 진행할지 정한 계획이다. 여러 사람의 면접을 며칠에 나누어 진행하는 일정도 있다.",
+        "de": "면접 일정 ist ein Termin oder Zeitplan für Bewerbungsgespräche, etwa bei der Einstellung oder bei der Aufnahme an einer Hochschule. Er kann mehrere Tage umfassen.",
+        "en": "면접 일정 is an interview appointment or schedule, for example for a job or admission to a school. It can cover several days."
       },
       "situation": {
-        "ko": "채용 과정에서 면접 날짜나 시간을 확인하고 조율할 때 쓴다.",
-        "de": "Man benutzt es im Bewerbungsprozess, wenn man Datum oder Uhrzeit eines Vorstellungsgesprächs prüft oder abstimmt.",
-        "en": "You use it during the hiring process when confirming or coordinating the interview date or time."
+        "ko": "“면접은 언제예요?”는 면접 날짜나 시작 시각을 물어요. “면접은 몇 분쯤 걸려요?”는 한 번 면접을 보는 데 얼마나 걸리는지 물어요.",
+        "de": "„면접은 언제예요?“ fragt nach Datum oder Beginn des Vorstellungsgesprächs. „면접은 몇 분쯤 걸려요?“ fragt, wie lange es ungefähr dauert.",
+        "en": "“면접은 언제예요?” asks for the date or start time of the interview. “면접은 몇 분쯤 걸려요?” asks how long it is expected to last."
       },
       "patterns": [
         {
@@ -6421,18 +6421,18 @@
         {
           "headword": "일정",
           "vocabId": "vocab_b1_0072",
-          "ko": "면접 일정은 면접을 보기로 정해진 날짜와 시간을 가리키고, 일정은 그 대상을 가리지 않는 계획된 시간 전반을 가리키는 넓은 말이다.",
-          "de": "면접 일정 ist der konkrete Termin fürs Vorstellungsgespräch, 일정 ist das allgemeine Wort für geplante Zeit.",
-          "en": "면접 일정 is the specific interview appointment, while 일정 is the general word for planned time."
+          "ko": "‘면접 일정’은 면접의 날짜나 진행 계획이다. ‘일정’은 여행이나 행사 등 다른 계획에도 쓴다.",
+          "de": "면접 일정 ist ein Termin oder Ablaufplan für Interviews. 일정 kann auch der Zeitplan einer Reise oder Veranstaltung sein.",
+          "en": "면접 일정 is the date or schedule for interviews. 일정 can also refer to the schedule for a trip or an event."
         }
       ],
       "register": "neutral",
       "examples": [
         {
           "register": "written",
-          "ko": "면접 일정은 다음 주 화요일 오후로 안내드립니다.",
-          "de": "Der Vorstellungstermin ist nächsten Dienstagnachmittag.",
-          "en": "We would like to inform you that the interview is scheduled for next Tuesday afternoon."
+          "ko": "면접은 다음 주 화요일 오후에 진행합니다. 자세한 일정은 메일로 보내 드리겠습니다.",
+          "de": "Das Gespräch findet nächsten Dienstagnachmittag statt. Den genauen Zeitplan schicken wir Ihnen per E-Mail.",
+          "en": "The interview will take place next Tuesday afternoon. We’ll email you the detailed schedule."
         },
         {
           "register": "casual",
@@ -6451,9 +6451,9 @@
         "en": "근무 조건 refers to the terms and circumstances of employment, such as pay, hours, and leave."
       },
       "situation": {
-        "ko": "취업이나 이직을 앞두고 급여, 휴가 등 일하는 환경을 물어볼 때 쓴다.",
-        "de": "Man benutzt es vor einem Jobantritt oder Jobwechsel, wenn man nach Gehalt, Urlaub und anderen Arbeitsbedingungen fragt.",
-        "en": "You use it before starting or changing a job, when asking about pay, leave, and other work conditions."
+        "ko": "면접에서 “근무 시간과 급여는 어떻게 되나요?”는 근무 조건을 확인해요. “주로 어떤 일을 맡게 되나요?”는 입사하면 실제로 맡을 업무가 무엇인지 물어요.",
+        "de": "Im Vorstellungsgespräch fragt „근무 시간과 급여는 어떻게 되나요?“ nach Arbeitsbedingungen. „주로 어떤 일을 맡게 되나요?“ fragt nach den konkreten Aufgaben der Stelle.",
+        "en": "At a job interview, “근무 시간과 급여는 어떻게 되나요?” asks about working conditions. “주로 어떤 일을 맡게 되나요?” asks which duties the job involves."
       },
       "patterns": [
         {
@@ -6508,9 +6508,9 @@
         "en": "서류를 제출하다 means submitting documents to an organization or responsible person; any deadline is set separately for the situation."
       },
       "situation": {
-        "ko": "채용, 신청, 계약처럼 필요한 문서를 정해진 곳에 낼 때 쓴다.",
-        "de": "Man benutzt es bei Bewerbungen, Anträgen oder Verträgen, wenn benötigte Unterlagen eingereicht werden.",
-        "en": "You use it for hiring, applications, or contracts when submitting required documents."
+        "ko": "“신청 서류는 어디에 내면 돼요?”에서 ‘내다’는 작성한 서류를 담당자에게 건넨다는 뜻이에요. “신청서는 어디서 받아요?”는 작성할 양식을 어디서 받을지 묻는 말이에요.",
+        "de": "Bei „신청 서류는 어디에 내면 돼요?“ möchte man ausgefüllte Unterlagen abgeben. Bei „신청서는 어디서 받아요?“ möchte man das Antragsformular erst bekommen.",
+        "en": "In “신청 서류는 어디에 내면 돼요?” you want to hand in completed documents. In “신청서는 어디서 받아요?” you want to get the form to fill in."
       },
       "patterns": [
         {
@@ -6535,9 +6535,9 @@
         {
           "headword": "내다",
           "vocabId": null,
-          "ko": "서류를 제출하다는 필요한 문서를 정해진 곳에 정식으로 낸다는 뜻이고, 내다는 서류뿐 아니라 다양한 것을 건네는 훨씬 넓은 일상적인 말이다.",
-          "de": "서류를 제출하다 ist das formelle Einreichen von Unterlagen, 내다 ist das allgemeine Alltagswort fürs Geben oder Abgeben.",
-          "en": "서류를 제출하다 is formally submitting documents, while 내다 is the general everyday word for handing anything over."
+          "ko": "‘서류를 제출하다’와 ‘서류를 내다’는 모두 서류를 담당자나 기관에 보내거나 건네는 일이다. ‘내다’는 ‘숙제를 내다’, ‘회비를 내다’처럼 다른 대상과도 쓰인다.",
+          "de": "서류를 제출하다 und 서류를 내다 bedeuten beide, Unterlagen einzureichen. 내다 passt auch zu Hausaufgaben (숙제를 내다) und Mitgliedsbeiträgen (회비를 내다).",
+          "en": "서류를 제출하다 and 서류를 내다 both mean submitting documents. 내다 also works with homework (숙제를 내다) and membership dues (회비를 내다)."
         }
       ],
       "register": "formal",
@@ -6560,14 +6560,14 @@
       "id": "vocab_b1_0478",
       "level": "B1",
       "nuance": {
-        "ko": "유연 근무는 직원이 정해진 범위 안에서 근무 시간이나 장소를 스스로 조절하는 제도를 가리키며, 채용 공고와 사내 규정에 자주 등장하는 용어다.",
-        "de": "유연 근무 bezeichnet eine Arbeitsform, bei der Mitarbeitende Arbeitszeit oder -ort innerhalb eines festgelegten Rahmens selbst anpassen können; der Begriff steht typischerweise in Stellenanzeigen und Firmenrichtlinien.",
-        "en": "유연 근무 names a system where employees adjust their own working hours or location within a set range; the term shows up often in job postings and company policies."
+        "ko": "유연 근무는 일하는 시간이나 장소 등을 조정하는 근무 방식이다. 출퇴근 시각을 바꿀 수 있는지, 집에서 일할 수 있는지는 회사에서 운영하는 방식에 따라 다르다.",
+        "de": "Bei 유연 근무 lassen sich Arbeitszeiten oder Arbeitsort flexibel gestalten. Ob sich der Arbeitsbeginn verschieben lässt oder Arbeit von zu Hause möglich ist, hängt vom jeweiligen Modell ab.",
+        "en": "유연 근무 means flexible arrangements for work hours or location. Changing your start time and working from home are possibilities that depend on the arrangement."
       },
       "situation": {
-        "ko": "면접이나 계약에서 출퇴근 시간이나 장소를 조정할 수 있는지 물을 때 쓴다.",
-        "de": "Man benutzt es bei Vorstellungsgesprächen oder Verträgen, wenn man fragt, ob Arbeitszeit oder -ort angepasst werden können.",
-        "en": "You use it in interviews or contracts when asking whether hours or location can be adjusted."
+        "ko": "“출근 시간을 앞뒤로 조정할 수 있나요?”는 근무 시간의 유연성을, “집에서 일할 수 있나요?”는 근무 장소를 물어요. 회사가 유연 근무를 안내하면 어떤 방식인지 구체적으로 확인할 수 있어요.",
+        "de": "„출근 시간을 앞뒤로 조정할 수 있나요?“ fragt nach flexiblen Anfangszeiten, „집에서 일할 수 있나요?“ nach Arbeit von zu Hause. Nennt eine Firma flexible Arbeit, lohnt sich die Frage nach der konkreten Regelung.",
+        "en": "“출근 시간을 앞뒤로 조정할 수 있나요?” asks about flexible start times. “집에서 일할 수 있나요?” asks about working from home. If a company offers flexible working, asking which arrangement it means clarifies the offer."
       },
       "patterns": [
         {
@@ -6622,9 +6622,9 @@
         "en": "부담 means costs or responsibilities one must bear, as well as the pressure or difficulty they create."
       },
       "situation": {
-        "ko": "누군가에게 무리한 요청이 아니라고 안심시키거나, 책임감이 크다고 말할 때 쓴다.",
-        "de": "Man benutzt es, um jemanden zu beruhigen, dass eine Bitte nicht zu viel verlangt, oder um eine große Verantwortung zu beschreiben.",
-        "en": "You use it to reassure someone that a request isn't too much, or to describe a heavy sense of responsibility."
+        "ko": "“혼자 다 맡기엔 부담돼요.”에서는 혼자 감당할 일이 많아요. “비용이 좀 부담돼요.”에서는 지출이 걱정이에요. 같은 ‘부담’도 무엇을 감당해야 하는지 달라요.",
+        "de": "In „혼자 다 맡기엔 부담돼요.“ ist die Verantwortung für eine Person zu viel. In „비용이 좀 부담돼요.“ belastet der Preis. 부담 benennt je nach Kontext eine andere Art von Belastung.",
+        "en": "In “혼자 다 맡기엔 부담돼요.” the responsibility feels like too much for one person. In “비용이 좀 부담돼요.” the cost is the concern. 부담 can describe either type of burden."
       },
       "patterns": [
         {
@@ -6679,9 +6679,9 @@
         "en": "격려하다 means encouraging someone through words or actions that give courage or motivation."
       },
       "situation": {
-        "ko": "힘들어하는 사람에게 따뜻한 말을 건네며 힘을 줄 때 쓴다.",
-        "de": "Man benutzt es, wenn man jemandem, der es schwer hat, mit warmen Worten Kraft gibt.",
-        "en": "You use it when giving someone who is struggling warm, encouraging words."
+        "ko": "“천천히 해도 돼. 계속해 봐.”는 상대가 계속할 수 있게 힘을 주는 격려예요. “오늘 설명 정말 좋았어.”는 이미 잘한 일을 짚는 칭찬이에요. 칭찬이 격려가 될 때도 있어요.",
+        "de": "„천천히 해도 돼. 계속해 봐.“ macht Mut, weiterzumachen. „오늘 설명 정말 좋았어.“ lobt eine bereits gelungene Erklärung. Ein Lob kann zugleich ermutigen.",
+        "en": "“천천히 해도 돼. 계속해 봐.” encourages someone to keep trying. “오늘 설명 정말 좋았어.” praises an explanation they already gave. Praise can also be encouraging."
       },
       "patterns": [
         {
@@ -6736,9 +6736,9 @@
         "en": "감정 refers to feelings such as joy, sadness, or anger."
       },
       "situation": {
-        "ko": "마음속에 있는 느낌을 표현하거나 상담에서 이야기할 때 쓴다.",
-        "de": "Man benutzt es, um innere Gefühle auszudrücken oder in einem Gespräch darüber zu sprechen.",
-        "en": "You use it to express inner feelings or talk about them in a conversation."
+        "ko": "“그때는 서운했어.”는 그 일 때문에 느낀 감정을 구체적으로 말해요. “오늘은 기분이 좋아.”는 오늘 전반적인 기분을 말해요. 두 말의 쓰임은 겹치기도 해요.",
+        "de": "„그때는 서운했어.“ benennt ein bestimmtes Gefühl bei einem Ereignis. „오늘은 기분이 좋아.“ beschreibt die heutige Stimmung. Die Verwendungsbereiche überschneiden sich.",
+        "en": "“그때는 서운했어.” names a particular feeling about an event. “오늘은 기분이 좋아.” describes today’s overall mood. The words overlap in some contexts."
       },
       "patterns": [
         {
@@ -6793,9 +6793,9 @@
         "en": "오해 refers to misunderstanding words, actions, or facts."
       },
       "situation": {
-        "ko": "서로 뜻이 다르게 전달되어 갈등이 생겼을 때 그 원인을 짚어 말할 때 쓴다.",
-        "de": "Man benutzt es, wenn man den Grund für einen Konflikt benennt, der durch unterschiedliche Auffassungen entstanden ist.",
-        "en": "You use it when pointing out the cause of a conflict that arose from things being understood differently."
+        "ko": "“내가 날짜를 잘못 알았어.”는 날짜를 잘못 이해한 경우예요. “내가 일부러 안 온 줄 알았구나.”는 상대가 내 의도를 오해한 경우예요. 무엇을 다르게 이해했는지 말하면 오해의 내용을 알 수 있어요.",
+        "de": "In „내가 날짜를 잘못 알았어.“ wurde ein Datum falsch verstanden. In „내가 일부러 안 온 줄 알았구나.“ hat jemand die Absicht hinter dem Fernbleiben missverstanden. Der Kontext zeigt, worin das Missverständnis liegt.",
+        "en": "In “내가 날짜를 잘못 알았어.” someone misunderstood a date. In “내가 일부러 안 온 줄 알았구나.” someone misread the intention behind an absence. The context shows what was misunderstood."
       },
       "patterns": [
         {
@@ -6820,9 +6820,9 @@
         {
           "headword": "오해 풀기",
           "vocabId": "vocab_b1_0335",
-          "ko": "오해는 상대의 말이나 행동을 실제와 다르게 잘못 이해한 상태를 가리키고, 오해 풀기는 그 잘못된 이해를 대화로 바로잡는 과정을 가리킨다.",
-          "de": "오해 ist der Zustand des Missverstehens, 오해 풀기 ist der Prozess der Klärung durch Gespräch.",
-          "en": "오해 is the state of misunderstanding, while 오해 풀기 is the process of clearing it up through conversation."
+          "ko": "오해는 말이나 상황을 잘못 이해한 것이고, 오해 풀기는 그 이해를 바로잡는 일이다. 약속 문자를 다시 읽고 날짜를 확인하는 것만으로도 오해가 풀릴 수 있다.",
+          "de": "오해 ist ein Missverständnis. 오해 풀기 ist seine Klärung. Manchmal reicht es, den Termin in einer Nachricht nachzulesen.",
+          "en": "오해 is a misunderstanding. 오해 풀기 means clearing it up. Sometimes checking the date in a message is enough."
         }
       ],
       "register": "neutral",

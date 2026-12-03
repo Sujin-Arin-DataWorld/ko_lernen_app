@@ -16,7 +16,9 @@
           "en": "Hi / Bye (informal)",
           "nuanceDe": "Informelle Begrüßung oder Verabschiedung in vertrauten Beziehungen. Bei Unbekannten und in förmlichen Situationen ist 안녕하세요 angemessener.",
           "nuanceEn": "An informal greeting or goodbye in close relationships. Use 안녕하세요 with strangers and in formal situations.",
-          "vocabId": "vocab_a1_0002"
+          "vocabId": "vocab_a1_0002",
+          "quizSenseDe": "Du triffst eine enge Freundin und begrüßt sie beim Ankommen.",
+          "quizSenseEn": "You greet a close friend as she arrives."
         }
       ],
       "antonyms": [],
@@ -61,9 +63,11 @@
           "ko": "고마워요",
           "de": "Danke (höflich-informell)",
           "en": "Thank you (polite informal)",
-          "nuanceDe": "Höflich und weniger förmlich als 감사합니다. Passt oft auch im Alltag mit Personen, die du nicht gut kennst; der Umgangston entscheidet.",
-          "nuanceEn": "Polite and less formal than 감사합니다. It can also suit everyday exchanges with people you do not know well, depending on the tone of the interaction.",
-          "vocabId": "vocab_a1_0004"
+          "nuanceDe": "감사합니다 passt etwa zu einer Person am Schalter. 고마워요 ist ebenfalls höflich und klingt persönlicher. Unter engen Freunden, die 반말 sprechen, passt 고마워.",
+          "nuanceEn": "감사합니다 works at a service counter. 고마워요 is also polite and can sound more personal. Close friends who use casual speech can say 고마워.",
+          "vocabId": "vocab_a1_0004",
+          "quizSenseDe": "Jemand hält dir die Tür auf. Du bedankst dich freundlich im Alltag.",
+          "quizSenseEn": "Someone holds the door for you. You thank them in an everyday exchange."
         }
       ],
       "antonyms": [],
@@ -85,6 +89,14 @@
           "exampleKo": "길을 알려 주셔서 감사합니다.",
           "exampleDe": "Danke, dass Sie mir den Weg erklärt haben.",
           "exampleEn": "Thank you for showing me the way."
+        },
+        {
+          "ko": "도와줘서 고마워",
+          "de": "Danke für deine Hilfe (vertraut)",
+          "en": "Thanks for helping (casual)",
+          "exampleKo": "친구가 짐을 들어 줬어요. 도와줘서 고마워!",
+          "exampleDe": "Ein Freund hat mir das Gepäck getragen. Danke für deine Hilfe!",
+          "exampleEn": "A friend carried my bag for me. Thanks for helping!"
         }
       ]
     },
@@ -100,9 +112,11 @@
           "ko": "미안해요",
           "de": "Es tut mir leid",
           "en": "I'm sorry",
-          "nuanceDe": "Eine höfliche, weniger förmliche Entschuldigung. 죄송합니다 zeigt mehr Respekt und passt besonders in förmlichen Situationen.",
-          "nuanceEn": "A polite, less formal apology. 죄송합니다 conveys greater deference and is especially useful in formal situations.",
-          "vocabId": "vocab_a1_0006"
+          "nuanceDe": "죄송합니다 drückt etwa gegenüber einer Kundin besondere Rücksicht aus. 미안해요 passt in ein persönlicheres höfliches Gespräch. Unter engen Freunden ist 미안해 möglich.",
+          "nuanceEn": "죄송합니다 shows particular deference, for instance to a customer. 미안해요 suits a more personal, polite exchange. Close friends may say 미안해.",
+          "vocabId": "vocab_a1_0006",
+          "quizSenseDe": "Du kommst zu spät und entschuldigst dich in einem persönlichen Gespräch.",
+          "quizSenseEn": "You are late and apologise in a personal conversation."
         }
       ],
       "antonyms": [],
@@ -124,6 +138,14 @@
           "exampleKo": "버스가 막혀서 늦었습니다. 죄송합니다.",
           "exampleDe": "Der Bus steckte fest, deshalb komme ich zu spät. Entschuldigung.",
           "exampleEn": "The bus was stuck, so I'm late. I'm sorry."
+        },
+        {
+          "ko": "늦어서 미안해",
+          "de": "Tut mir leid, dass ich zu spät bin (vertraut)",
+          "en": "Sorry I’m late (casual)",
+          "exampleKo": "친구가 기다리고 있었어요. 늦어서 미안해. 많이 기다렸어?",
+          "exampleDe": "Eine Freundin hat auf mich gewartet. Tut mir leid, dass ich zu spät bin. Wartest du schon lange?",
+          "exampleEn": "A friend was waiting for me. Sorry I’m late. Have you been waiting long?"
         }
       ]
     },
@@ -139,9 +161,11 @@
           "ko": "문제없어요",
           "de": "kein Problem",
           "en": "there is no problem",
-          "nuanceDe": "Zur Beruhigung, wenn etwas in Ordnung ist.",
-          "nuanceEn": "Used to reassure someone that things are okay.",
-          "vocabId": "vocab_a1_0397"
+          "nuanceDe": "Nach einem kleinen Unfall beruhigt 괜찮아요. Auf 토요일 어때요? sagt 네, 괜찮아요 zu. Auf 더 드릴까요? lehnt 아니요, 괜찮아요 das Angebot freundlich ab.",
+          "nuanceEn": "After a minor accident, 괜찮아요 reassures. In reply to 토요일 어때요?, 네, 괜찮아요 accepts the time. After 더 드릴까요?, 아니요, 괜찮아요 politely declines the offer.",
+          "vocabId": "vocab_a1_0397",
+          "quizSenseDe": "Nach einem kleinen Missgeschick fragt jemand besorgt, ob alles in Ordnung ist.",
+          "quizSenseEn": "After a minor mishap, someone is worried and checks on you."
         }
       ],
       "antonyms": [],
@@ -171,6 +195,22 @@
           "exampleKo": "가방을 떨어뜨렸지만 괜찮아요. 걱정 마세요.",
           "exampleDe": "Die Tasche ist gefallen, aber es ist okay. Mach dir keine Sorgen.",
           "exampleEn": "The bag fell, but it's okay. Don't worry."
+        },
+        {
+          "ko": "아니요, 괜찮아요",
+          "de": "Nein, danke",
+          "en": "No, thanks",
+          "exampleKo": "차 더 드릴까요? 아니요, 괜찮아요. 잘 마셨어요.",
+          "exampleDe": "Möchten Sie noch Tee? Nein, danke. Der Tee hat mir geschmeckt.",
+          "exampleEn": "Would you like more tea? No, thanks. I enjoyed it."
+        },
+        {
+          "ko": "네, 괜찮아요",
+          "de": "Ja, das passt",
+          "en": "Yes, that works",
+          "exampleKo": "세 시에 만날까요? 네, 괜찮아요.",
+          "exampleDe": "Treffen wir uns um drei? Ja, das passt.",
+          "exampleEn": "Shall we meet at three? Yes, that works."
         }
       ]
     },
@@ -186,9 +226,11 @@
           "ko": "예",
           "de": "ja (förmlich)",
           "en": "yes (formal)",
-          "nuanceDe": "In der Schule und vor Älteren. 네 ist der Alltagsstandard.",
-          "nuanceEn": "At school and with older people. 네 is the everyday standard.",
-          "vocabId": ""
+          "nuanceDe": "예 und 네 können beide eine Frage bejahen oder zeigen, dass man zuhört. Auch Erwachsene verwenden beide im Alltag. Der Ton und die Situation entscheiden.",
+          "nuanceEn": "예 and 네 can answer yes or acknowledge what someone has said. Adults use both in everyday conversation. The choice depends on tone and setting.",
+          "vocabId": "",
+          "quizSenseDe": "Jemand fragt, ob dieser Bus zum Bahnhof fährt. Du beantwortest die Frage.",
+          "quizSenseEn": "Someone asks whether this bus goes to the station. You answer the question."
         }
       ],
       "antonyms": [
@@ -196,9 +238,11 @@
           "ko": "아니요",
           "de": "Nein",
           "en": "No",
-          "nuanceDe": "Klare Absage. 네 bestätigt, 아니요 lehnt ab.",
-          "nuanceEn": "A clear no. 네 agrees, 아니요 refuses.",
-          "vocabId": "vocab_a1_0009"
+          "nuanceDe": "Auf eine positiv formulierte Ja-Nein-Frage bestätigt 네 den Inhalt und 아니요 verneint ihn. Bei negativen Fragen hilft ein vollständiger Satz.",
+          "nuanceEn": "With a positive yes-or-no question, 네 affirms it and 아니요 denies it. For a negative question, a full reply helps avoid confusion.",
+          "vocabId": "vocab_a1_0009",
+          "quizSenseDe": "Jemand fragt, ob dieser Bus zum Bahnhof fährt. Du beantwortest die Frage.",
+          "quizSenseEn": "Someone asks whether this bus goes to the station. You answer the question."
         }
       ],
       "related": [
@@ -216,8 +260,8 @@
           "ko": "네, 맞아요",
           "de": "Ja, genau",
           "en": "Yes, that's right",
-          "exampleKo": "이게 네 가방이에요? 네, 맞아요.",
-          "exampleDe": "Ist das deine Tasche? Ja, genau.",
+          "exampleKo": "이 가방이 손님 거예요? 네, 맞아요.",
+          "exampleDe": "Gehört Ihnen diese Tasche? Ja, genau.",
           "exampleEn": "Is this your bag? Yes, that's right."
         }
       ]
@@ -236,7 +280,9 @@
           "en": "dad",
           "nuanceDe": "Vertraute Bezeichnung für den eigenen Vater, auch unter Erwachsenen. 아버지 ist förmlicher und passt eher in offizielle Texte.",
           "nuanceEn": "A familiar word for your own father, also used by adults. 아버지 is more formal and more suitable for official writing.",
-          "vocabId": "vocab_a1_0034"
+          "vocabId": "vocab_a1_0034",
+          "quizSenseDe": "Du sprichst zu Hause vertraut über deinen eigenen Vater.",
+          "quizSenseEn": "You are talking informally at home about your own father."
         }
       ],
       "antonyms": [],
@@ -288,7 +334,9 @@
           "en": "mom",
           "nuanceDe": "In der Familie ist 엄마 auch bei Erwachsenen gebräuchlich. 어머니 klingt neutraler oder respektvoller.",
           "nuanceEn": "Adults also use 엄마 within the family. 어머니 is a more neutral or respectful term.",
-          "vocabId": "vocab_a1_0035"
+          "vocabId": "vocab_a1_0035",
+          "quizSenseDe": "Du sprichst zu Hause vertraut über deine eigene Mutter.",
+          "quizSenseEn": "You are talking informally at home about your own mother."
         }
       ],
       "antonyms": [],
@@ -333,7 +381,9 @@
           "en": "older brother (honorific)",
           "nuanceDe": "Ein Mann kann seinen älteren Bruder respektvoll 형님 nennen. Die Anrede kann auch in einer vertrauten Beziehung Respekt ausdrücken.",
           "nuanceEn": "A man may address his older brother respectfully as 형님. It can express respect within a close relationship.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Ein Mann spricht seinen älteren Bruder in der Familie respektvoll an.",
+          "quizSenseEn": "A man addresses his older brother respectfully within the family."
         }
       ],
       "antonyms": [],
@@ -391,7 +441,9 @@
           "en": "friend (literary)",
           "nuanceDe": "In Texten und Reden. Im Café bleibt 친구 natürlicher.",
           "nuanceEn": "In writing and speeches. In a café, 친구 stays more natural.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "In einer Festrede beschreibst du eine langjährige Freundschaft in literarischem Ton.",
+          "quizSenseEn": "In a speech, you describe a long friendship in literary language."
         }
       ],
       "antonyms": [],
@@ -438,7 +490,9 @@
           "en": "very large / huge",
           "nuanceDe": "Stärker als 크다. Für etwas, das deutlich größer wirkt.",
           "nuanceEn": "Stronger than 크다. For something that looks clearly huge.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Du vergleichst die Größe zweier Koffer.",
+          "quizSenseEn": "You compare the sizes of two suitcases."
         }
       ],
       "antonyms": [
@@ -448,7 +502,9 @@
           "en": "small",
           "nuanceDe": "Das direkte Gegenteil bei Größe.",
           "nuanceEn": "The direct opposite for size.",
-          "vocabId": "vocab_a1_0117"
+          "vocabId": "vocab_a1_0117",
+          "quizSenseDe": "Du vergleichst die Größe zweier Koffer.",
+          "quizSenseEn": "You compare the sizes of two suitcases."
         }
       ],
       "related": [
@@ -463,12 +519,12 @@
       ],
       "expressions": [
         {
-          "ko": "큰일 나다",
-          "de": "in große Schwierigkeiten geraten",
-          "en": "to get into big trouble",
-          "exampleKo": "열쇠를 집에 두고 와서 큰일 났어요.",
-          "exampleDe": "Ich habe den Schlüssel zu Hause gelassen. Jetzt sitze ich in der Patsche.",
-          "exampleEn": "I left my keys at home. Now I'm in big trouble."
+          "ko": "가방이 크다",
+          "de": "groß sein (Tasche)",
+          "en": "for a bag to be big",
+          "exampleKo": "이 가방은 너무 커요. 작은 가방으로 볼게요.",
+          "exampleDe": "Diese Tasche ist zu groß. Ich schaue mir eine kleinere an.",
+          "exampleEn": "This bag is too big. I'll look at a smaller one."
         }
       ]
     },
@@ -486,7 +542,9 @@
           "en": "tiny / very small",
           "nuanceDe": "Betont die geringe Größe; kann liebevoll klingen, muss aber nicht niedlich gemeint sein.",
           "nuanceEn": "Emphasizes small size; it can sound affectionate without necessarily implying cuteness.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Du vergleichst die Größe zweier Läden.",
+          "quizSenseEn": "You compare the sizes of two shops."
         }
       ],
       "antonyms": [
@@ -496,7 +554,9 @@
           "en": "big",
           "nuanceDe": "Das direkte Gegenteil bei Größe.",
           "nuanceEn": "The direct opposite for size.",
-          "vocabId": "vocab_a1_0116"
+          "vocabId": "vocab_a1_0116",
+          "quizSenseDe": "Du vergleichst die Größe zweier Läden.",
+          "quizSenseEn": "You compare the sizes of two shops."
         }
       ],
       "related": [
@@ -537,17 +597,21 @@
           "en": "okay / quite good",
           "nuanceDe": "In einer Bewertung kann 괜찮다 bedeuten, dass etwas in Ordnung ist. 좋다 drückt oft stärkere Zustimmung aus.",
           "nuanceEn": "In an evaluation, 괜찮다 can mean that something is okay. 좋다 often expresses stronger approval.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Du beurteilst die Qualität einer Sache.",
+          "quizSenseEn": "You are judging the quality of an item."
         }
       ],
       "antonyms": [
         {
-          "ko": "싫다",
-          "de": "nicht mögen / unangenehm finden",
-          "en": "to dislike / to find unpleasant",
-          "nuanceDe": "Bei Vorlieben stehen sich 커피가 좋아요 und 커피가 싫어요 gegenüber. Für die Qualität einer Sache ist 나쁘다 ein häufiger Gegensatz zu 좋다.",
-          "nuanceEn": "For preferences, compare 커피가 좋아요 with 커피가 싫어요. When judging quality, 나쁘다 is a common opposite of 좋다.",
-          "vocabId": ""
+          "ko": "나쁘다",
+          "de": "schlecht sein",
+          "en": "to be bad",
+          "nuanceDe": "품질이 좋아요 und 품질이 나빠요 bewerten die Qualität. Bei einer Vorliebe kannst du dagegen 커피가 좋아요 oder 커피가 싫어요 sagen.",
+          "nuanceEn": "품질이 좋아요 and 품질이 나빠요 judge quality. To express a preference, you can say 커피가 좋아요 or 커피가 싫어요.",
+          "vocabId": "vocab_a1_0749",
+          "quizSenseDe": "Du beurteilst die Qualität einer Sache.",
+          "quizSenseEn": "You are judging the quality of an item."
         }
       ],
       "related": [
@@ -568,6 +632,14 @@
           "exampleKo": "같이 걸어서 가요. 좋은 생각이에요.",
           "exampleDe": "Lass uns zu Fuß gehen. Das ist eine gute Idee.",
           "exampleEn": "Let's walk there. That's a good idea."
+        },
+        {
+          "ko": "품질이 좋다",
+          "de": "von guter Qualität sein",
+          "en": "to be of good quality",
+          "exampleKo": "이 가방은 품질이 좋아요. 매일 써도 튼튼해요.",
+          "exampleDe": "Diese Tasche hat eine gute Qualität. Sie hält auch bei täglicher Nutzung.",
+          "exampleEn": "This bag is well made. It holds up even with daily use."
         }
       ]
     },
@@ -585,7 +657,9 @@
           "en": "to fetch a high price / to be worth a lot",
           "nuanceDe": "Betont einen beachtlichen Preis oder Wert. Anders als 비싸다 kann es auch den Wert eines Gegenstands loben.",
           "nuanceEn": "Emphasizes a substantial price or value. Unlike 비싸다, it can also express appreciation of an item’s value.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Ihr sprecht im Laden über den Preis eines Mantels.",
+          "quizSenseEn": "In a shop, you discuss the price of a coat."
         }
       ],
       "antonyms": [
@@ -595,7 +669,9 @@
           "en": "cheap / inexpensive",
           "nuanceDe": "Der Preisgegensatz zu 비싸다.",
           "nuanceEn": "The price opposite of 비싸다.",
-          "vocabId": "vocab_a1_0120"
+          "vocabId": "vocab_a1_0120",
+          "quizSenseDe": "Ihr sprecht im Laden über den Preis eines Mantels.",
+          "quizSenseEn": "In a shop, you discuss the price of a coat."
         }
       ],
       "related": [
@@ -636,7 +712,9 @@
           "en": "inexpensive / reasonably priced",
           "nuanceDe": "Etwas förmlicher; betont einen günstigen Preis, ohne die negative Qualitätsbewertung anzudeuten, die 싸다 je nach Kontext haben kann.",
           "nuanceEn": "Somewhat more formal; emphasizes a low price without the suggestion of poor quality that 싸다 can carry in context.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Du vergleichst auf dem Markt die Preise.",
+          "quizSenseEn": "You compare prices at the market."
         }
       ],
       "antonyms": [
@@ -646,7 +724,9 @@
           "en": "expensive",
           "nuanceDe": "Der Preisgegensatz zu 싸다.",
           "nuanceEn": "The price opposite of 싸다.",
-          "vocabId": "vocab_a1_0119"
+          "vocabId": "vocab_a1_0119",
+          "quizSenseDe": "Du vergleichst auf dem Markt die Preise.",
+          "quizSenseEn": "You compare prices at the market."
         }
       ],
       "related": [
@@ -687,7 +767,9 @@
           "en": "to taste good",
           "nuanceDe": "Etwas lockerer. 맛있다 bleibt die neutrale Form.",
           "nuanceEn": "A bit looser. 맛있다 stays the neutral form.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Du probierst eine Suppe und beschreibst ihren Geschmack.",
+          "quizSenseEn": "You try a soup and describe how it tastes."
         }
       ],
       "antonyms": [
@@ -697,7 +779,9 @@
           "en": "to taste bad",
           "nuanceDe": "Das direkte Gegenteil beim Essen.",
           "nuanceEn": "The direct opposite for food.",
-          "vocabId": "vocab_a1_0209"
+          "vocabId": "vocab_a1_0209",
+          "quizSenseDe": "Du probierst eine Suppe und beschreibst ihren Geschmack.",
+          "quizSenseEn": "You try a soup and describe how it tastes."
         }
       ],
       "related": [
@@ -738,7 +822,9 @@
           "en": "to be still / calm",
           "nuanceDe": "고요하다 beschreibt eine stille, ruhige Atmosphäre. Mit 조용히 해 주세요 bittet man jemanden, leise zu sein.",
           "nuanceEn": "고요하다 describes a still, peaceful atmosphere. 조용히 해 주세요 asks someone to be quiet.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Du beschreibst die Atmosphäre an einem See ohne Verkehrslärm.",
+          "quizSenseEn": "You describe the atmosphere by a lake with no traffic noise."
         }
       ],
       "antonyms": [
@@ -748,7 +834,9 @@
           "en": "loud / noisy",
           "nuanceDe": "Das Gegenteil von ruhig.",
           "nuanceEn": "The opposite of quiet.",
-          "vocabId": "vocab_a1_0124"
+          "vocabId": "vocab_a1_0124",
+          "quizSenseDe": "Du beschreibst die Atmosphäre an einem See ohne Verkehrslärm.",
+          "quizSenseEn": "You describe the atmosphere by a lake with no traffic noise."
         }
       ],
       "related": [
@@ -786,7 +874,9 @@
           "en": "to be noisy and bustling",
           "nuanceDe": "Viele Stimmen auf einmal. 시끄럽다 kann schon ein Lautsprecher sein.",
           "nuanceEn": "Many voices at once. 시끄럽다 can already be one speaker.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Auf dem Markt rufen viele Menschen durcheinander.",
+          "quizSenseEn": "Many people are calling out at once in a market."
         }
       ],
       "antonyms": [
@@ -796,7 +886,9 @@
           "en": "quiet",
           "nuanceDe": "Das Gegenteil von laut.",
           "nuanceEn": "The opposite of loud.",
-          "vocabId": "vocab_a1_0123"
+          "vocabId": "vocab_a1_0123",
+          "quizSenseDe": "Auf dem Markt rufen viele Menschen durcheinander.",
+          "quizSenseEn": "Many people are calling out at once in a market."
         }
       ],
       "related": [
@@ -832,9 +924,11 @@
           "ko": "힘들다",
           "de": "anstrengend sein",
           "en": "to be hard / tiring",
-          "nuanceDe": "Betont Anstrengung oder Belastung, körperlich wie seelisch. 어렵다 bezeichnet eine Schwierigkeit, etwa beim Verstehen oder Ausführen einer Aufgabe.",
-          "nuanceEn": "Emphasizes physical or emotional effort or strain. 어렵다 describes difficulty, for example in understanding or carrying out a task.",
-          "vocabId": ""
+          "nuanceDe": "Beide Wörter können eine anstrengende Aufgabe beschreiben. Als Antwort auf eine Einladung lässt 이번 주는 좀 어려워요 oft eine Absage erkennen. Der Gesprächsanlass entscheidet.",
+          "nuanceEn": "Both words can describe a demanding task. In reply to an invitation, 이번 주는 좀 어려워요 can signal that this week will not work. The meaning depends on what was asked.",
+          "vocabId": "",
+          "quizSenseDe": "Ihr vergleicht zwei Aufgaben, für die ihr unterschiedlich viel Mühe braucht.",
+          "quizSenseEn": "You compare two tasks that take different amounts of effort."
         }
       ],
       "antonyms": [
@@ -844,7 +938,9 @@
           "en": "easy",
           "nuanceDe": "Das Gegenteil von schwierig.",
           "nuanceEn": "The opposite of difficult.",
-          "vocabId": "vocab_a1_0126"
+          "vocabId": "vocab_a1_0126",
+          "quizSenseDe": "Ihr vergleicht zwei Aufgaben, für die ihr unterschiedlich viel Mühe braucht.",
+          "quizSenseEn": "You compare two tasks that take different amounts of effort."
         }
       ],
       "related": [
@@ -865,6 +961,14 @@
           "exampleKo": "처음에는 한국어가 어려워요. 그래도 매일 조금 해요.",
           "exampleDe": "Am Anfang ist Koreanisch schwierig. Trotzdem mache ich jeden Tag ein bisschen.",
           "exampleEn": "At first Korean is difficult. Still, I do a little every day."
+        },
+        {
+          "ko": "이번 주는 좀 어려워요",
+          "de": "Diese Woche passt es leider schlecht",
+          "en": "This week is a bit tricky for me",
+          "exampleKo": "이번 주에 만날까요? 이번 주는 좀 어려워요. 다음 주는 어때요?",
+          "exampleDe": "Hast du diese Woche Zeit für ein Treffen? Diese Woche passt es leider schlecht. Wie wäre es nächste Woche?",
+          "exampleEn": "Shall we meet this week? This week is a bit tricky for me. How about next week?"
         }
       ],
       "relatedQuizExclusions": [
@@ -886,7 +990,9 @@
           "en": "simple / straightforward",
           "nuanceDe": "Wenig Schritte oder Bestandteile, unkompliziert. Eine einfache Struktur ist nicht automatisch leicht auszuführen.",
           "nuanceEn": "Few steps or parts; uncomplicated. A simple structure is not necessarily easy to carry out.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Du beurteilst eine Anleitung mit wenigen, leicht verständlichen Schritten.",
+          "quizSenseEn": "You assess a set of instructions with a few easy-to-follow steps."
         }
       ],
       "antonyms": [
@@ -896,7 +1002,9 @@
           "en": "difficult",
           "nuanceDe": "Das Gegenteil von leicht.",
           "nuanceEn": "The opposite of easy.",
-          "vocabId": "vocab_a1_0125"
+          "vocabId": "vocab_a1_0125",
+          "quizSenseDe": "Du beurteilst eine Anleitung mit wenigen, leicht verständlichen Schritten.",
+          "quizSenseEn": "You assess a set of instructions with a few easy-to-follow steps."
         }
       ],
       "related": [
@@ -937,7 +1045,9 @@
           "en": "to be elongated",
           "nuanceDe": "Die Form ist gestreckt. 길다 misst einfach die Länge.",
           "nuanceEn": "The shape is stretched. 길다 just measures length.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Du vergleichst die Form zweier schmaler Gegenstände.",
+          "quizSenseEn": "You compare the shapes of two narrow objects."
         }
       ],
       "antonyms": [
@@ -947,7 +1057,9 @@
           "en": "short",
           "nuanceDe": "Gegenteil bei Zeit, Haar oder Weg.",
           "nuanceEn": "Opposite for time, hair, or a path.",
-          "vocabId": "vocab_a1_0129"
+          "vocabId": "vocab_a1_0129",
+          "quizSenseDe": "Du vergleichst die Länge zweier Wege.",
+          "quizSenseEn": "You compare the lengths of two paths."
         }
       ],
       "related": [
@@ -985,7 +1097,9 @@
           "en": "to be fairly short",
           "nuanceDe": "Betont, dass etwas ziemlich kurz ist, etwa eine Nachricht oder ein Text. 짧다 ist die allgemeinere Grundform.",
           "nuanceEn": "Emphasizes that something is fairly short, such as a message or text. 짧다 is the more general form.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Du sprichst über die Länge einer Nachricht.",
+          "quizSenseEn": "You are talking about the length of a message."
         }
       ],
       "antonyms": [
@@ -995,7 +1109,9 @@
           "en": "long",
           "nuanceDe": "Gegenteil bei Zeit, Haar oder Weg.",
           "nuanceEn": "Opposite for time, hair, or a path.",
-          "vocabId": "vocab_a1_0128"
+          "vocabId": "vocab_a1_0128",
+          "quizSenseDe": "Du sprichst über die Länge einer Nachricht.",
+          "quizSenseEn": "You are talking about the length of a message."
         }
       ],
       "related": [
@@ -1036,7 +1152,9 @@
           "en": "to move / to transfer",
           "nuanceDe": "Bezeichnet das Wechseln von einem Ort zu einem anderen, auch bei Fahrzeugen oder Gegenständen. Förmlicher als 가다.",
           "nuanceEn": "Means moving from one place to another, including vehicles or objects. More formal than 가다.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Du sprichst über den Weg von hier zu einem anderen Ort.",
+          "quizSenseEn": "You are talking about the journey from here to another place."
         }
       ],
       "antonyms": [
@@ -1046,7 +1164,9 @@
           "en": "to come",
           "nuanceDe": "Richtung zum Sprecher. 가다 geht weg, 오다 kommt her.",
           "nuanceEn": "Direction toward the speaker. 가다 goes away, 오다 comes here.",
-          "vocabId": "vocab_a1_0088"
+          "vocabId": "vocab_a1_0088",
+          "quizSenseDe": "Du sprichst über den Weg von hier zu einem anderen Ort.",
+          "quizSenseEn": "You are talking about the journey from here to another place."
         }
       ],
       "related": [
@@ -1084,7 +1204,9 @@
           "en": "to come by / to visit",
           "nuanceDe": "찾아오다 kann einen gezielten Besuch bezeichnen. 오다 beschreibt allgemeiner eine Bewegung zum Sprecher oder zum genannten Ort.",
           "nuanceEn": "찾아오다 can describe coming to visit someone. 오다 more generally describes movement toward the speaker or a place of reference.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Du bist zu Hause. Eine Freundin ist auf dem Weg zu dir.",
+          "quizSenseEn": "You are at home. A friend is on her way to see you."
         }
       ],
       "antonyms": [
@@ -1094,7 +1216,9 @@
           "en": "to go",
           "nuanceDe": "Richtung weg vom Sprecher.",
           "nuanceEn": "Direction away from the speaker.",
-          "vocabId": "vocab_a1_0087"
+          "vocabId": "vocab_a1_0087",
+          "quizSenseDe": "Ihr beschreibt dieselbe Strecke von hier aus in zwei Richtungen.",
+          "quizSenseEn": "From where you are, you describe travelling the same route in opposite directions."
         }
       ],
       "related": [
@@ -1135,7 +1259,9 @@
           "en": "to eat (honorific)",
           "nuanceDe": "Mit 드시다 zeigt man der Person, die isst, Respekt. Für das eigene Essen verwendet man gewöhnlich 먹다.",
           "nuanceEn": "Use 드시다 to show respect for the person who eats. When speaking about your own eating, normally use 먹다.",
-          "vocabId": "vocab_b2_0202"
+          "vocabId": "vocab_b2_0202",
+          "quizSenseDe": "Du fragst eine ältere Person höflich nach ihrer Mahlzeit.",
+          "quizSenseEn": "You respectfully ask an older person about their meal."
         }
       ],
       "antonyms": [],
@@ -1182,7 +1308,9 @@
           "en": "to exist",
           "nuanceDe": "존재하다 betont, dass etwas existiert. 있다 kann auch angeben, wo etwas ist oder was jemand hat.",
           "nuanceEn": "존재하다 emphasizes that something exists. 있다 can also say where something is or what someone has.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Es geht darum, ob es auf einer Insel eine bestimmte Tierart gibt.",
+          "quizSenseEn": "You are discussing whether a species can be found on an island."
         }
       ],
       "antonyms": [
@@ -1192,7 +1320,9 @@
           "en": "to not have / to not be there",
           "nuanceDe": "Existenz oder Besitz verneinen.",
           "nuanceEn": "Denies existence or possession.",
-          "vocabId": "vocab_a1_0092"
+          "vocabId": "vocab_a1_0092",
+          "quizSenseDe": "Es geht darum, ob es auf einer Insel eine bestimmte Tierart gibt.",
+          "quizSenseEn": "You are discussing whether a species can be found on an island."
         }
       ],
       "related": [
@@ -1225,12 +1355,13 @@
       "level": "A1",
       "synonyms": [
         {
-          "ko": "결여되다",
-          "de": "fehlen / mangeln",
-          "en": "to be lacking",
-          "nuanceDe": "Etwas Nötiges ist nicht da. 없다 ist der Alltagssatz.",
-          "nuanceEn": "Something needed is not there. 없다 is the everyday sentence.",
-          "vocabId": ""
+          "ko": "존재하지 않다",
+          "de": "nicht existieren",
+          "en": "to not exist",
+          "nuanceDe": "Ein Bericht kann sagen, dass etwas überhaupt nicht existiert. Im Alltag reicht 출구가 없어요, wenn es keinen Ausgang gibt.",
+          "nuanceEn": "A report can say something does not exist at all. In conversation, 출구가 없어요 is enough to say there is no exit.",
+          "quizSenseDe": "Ihr prüft auf einem Plan, ob es dort einen Ausgang gibt.",
+          "quizSenseEn": "You check a map to see whether there is an exit there."
         }
       ],
       "antonyms": [
@@ -1240,7 +1371,9 @@
           "en": "to be / to have",
           "nuanceDe": "Existenz oder Besitz bejahen.",
           "nuanceEn": "Affirms existence or possession.",
-          "vocabId": "vocab_a1_0091"
+          "vocabId": "vocab_a1_0091",
+          "quizSenseDe": "Ihr prüft auf einem Plan, ob es dort einen Ausgang gibt.",
+          "quizSenseEn": "You check a map to see whether there is an exit there."
         }
       ],
       "related": [
@@ -1277,12 +1410,13 @@
       "level": "A1",
       "synonyms": [
         {
-          "ko": "아끼다",
-          "de": "schätzen / liebhaben",
-          "en": "to cherish / to care about",
-          "nuanceDe": "Hier: jemanden oder etwas wertschätzen und sorgsam behandeln. Kein allgemeiner Ersatz für 좋아하다 bei Essen oder Hobbys.",
-          "nuanceEn": "Here: valuing and taking care of someone or something. Not a general substitute for 좋아하다 when talking about food or hobbies.",
-          "vocabId": ""
+          "ko": "마음에 들어 하다",
+          "de": "Gefallen an etwas finden",
+          "en": "to be pleased with something",
+          "nuanceDe": "친구가 선물을 마음에 들어 해요 beschreibt, wie das Geschenk beim Freund ankommt. Über den eigenen Geschmack kannst du 이 선물이 마음에 들어요 sagen.",
+          "nuanceEn": "친구가 선물을 마음에 들어 해요 describes a friend's reaction to a gift. For your own reaction, you can say 이 선물이 마음에 들어요.",
+          "quizSenseDe": "Du beschreibst, wie einem Freund ein Geschenk gefällt.",
+          "quizSenseEn": "You describe how a friend feels about a gift."
         }
       ],
       "antonyms": [
@@ -1292,7 +1426,9 @@
           "en": "to dislike",
           "nuanceDe": "Das aktive Gegenteil von mögen.",
           "nuanceEn": "The active opposite of liking.",
-          "vocabId": "vocab_a1_0100"
+          "vocabId": "vocab_a1_0100",
+          "quizSenseDe": "Du beschreibst, wie einem Freund ein Geschenk gefällt.",
+          "quizSenseEn": "You describe how a friend feels about a gift."
         }
       ],
       "related": [
@@ -1325,12 +1461,13 @@
       "level": "A1",
       "synonyms": [
         {
-          "ko": "미워하다",
-          "de": "nicht leiden können",
-          "en": "to dislike / to resent",
-          "nuanceDe": "Stärker und persönlicher als 싫어하다.",
-          "nuanceEn": "Stronger and more personal than 싫어하다.",
-          "vocabId": ""
+          "ko": "좋아하지 않다",
+          "de": "nicht mögen",
+          "en": "to not like",
+          "nuanceDe": "커피를 좋아하지 않아요 lässt auch eine milde Abneigung zu. 커피를 싫어해요 drückt sie deutlicher aus.",
+          "nuanceEn": "커피를 좋아하지 않아요 can express a mild dislike. 커피를 싫어해요 states it more strongly.",
+          "quizSenseDe": "Du sprichst darüber, wie jemand ein bestimmtes Essen findet.",
+          "quizSenseEn": "You are talking about how someone feels about a particular food."
         }
       ],
       "antonyms": [
@@ -1340,7 +1477,9 @@
           "en": "to like",
           "nuanceDe": "Das aktive Gegenteil von ablehnen.",
           "nuanceEn": "The active opposite of disliking.",
-          "vocabId": "vocab_a1_0099"
+          "vocabId": "vocab_a1_0099",
+          "quizSenseDe": "Ihr vergleicht gegensätzliche Reaktionen auf dasselbe Essen.",
+          "quizSenseEn": "You compare opposite reactions to the same food."
         }
       ],
       "related": [
@@ -1378,7 +1517,9 @@
           "en": "to understand",
           "nuanceDe": "이해하다 betont das Verstehen einer Bedeutung oder eines Zusammenhangs. 알다 kann sich auch auf eine bekannte Tatsache beziehen.",
           "nuanceEn": "이해하다 emphasizes understanding a meaning or connection. 알다 can also refer to knowing a fact.",
-          "vocabId": "vocab_a2_0047"
+          "vocabId": "vocab_a2_0047",
+          "quizSenseDe": "Ihr besprecht, ob jemand die Bedeutung eines Ausdrucks kennt.",
+          "quizSenseEn": "You discuss whether someone knows what an expression means."
         }
       ],
       "antonyms": [
@@ -1388,7 +1529,9 @@
           "en": "to not know",
           "nuanceDe": "Das direkte Gegenteil von wissen.",
           "nuanceEn": "The direct opposite of knowing.",
-          "vocabId": "vocab_a1_0106"
+          "vocabId": "vocab_a1_0106",
+          "quizSenseDe": "Ihr besprecht, ob jemand die Bedeutung eines Ausdrucks kennt.",
+          "quizSenseEn": "You discuss whether someone knows what an expression means."
         }
       ],
       "related": [
@@ -1426,7 +1569,9 @@
           "en": "to not know",
           "nuanceDe": "Dieselbe Lücke, nur als verneintes 알다.",
           "nuanceEn": "The same gap, just as negated 알다.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Jemand fragt dich nach der Bedeutung eines Wortes.",
+          "quizSenseEn": "Someone asks you what a word means."
         }
       ],
       "antonyms": [
@@ -1436,7 +1581,9 @@
           "en": "to know",
           "nuanceDe": "Das direkte Gegenteil von nicht wissen.",
           "nuanceEn": "The direct opposite of not knowing.",
-          "vocabId": "vocab_a1_0105"
+          "vocabId": "vocab_a1_0105",
+          "quizSenseDe": "Jemand fragt dich nach der Bedeutung eines Wortes.",
+          "quizSenseEn": "Someone asks you what a word means."
         }
       ],
       "related": [
@@ -1478,7 +1625,9 @@
           "en": "to give (humble)",
           "nuanceDe": "Bescheidene Form von 주다, die der empfangenden Person Respekt zeigt. Zu vertrauten Freunden ist meist 주다 passend.",
           "nuanceEn": "A humble form of 주다 that shows respect for the recipient. 주다 usually suits close friends.",
-          "vocabId": "vocab_b2_0198"
+          "vocabId": "vocab_b2_0198",
+          "quizSenseDe": "Du reichst deiner Lehrerin ein Geschenk. Achte auf ihre Rolle.",
+          "quizSenseEn": "You hand your teacher a gift. Consider her role in the exchange."
         }
       ],
       "antonyms": [
@@ -1488,7 +1637,9 @@
           "en": "to receive / to get",
           "nuanceDe": "Die Gegenrichtung von geben.",
           "nuanceEn": "The opposite direction of giving.",
-          "vocabId": "vocab_a1_0108"
+          "vocabId": "vocab_a1_0108",
+          "quizSenseDe": "Derselbe Geschenkaustausch aus den Blickwinkeln beider Beteiligten.",
+          "quizSenseEn": "Consider the same gift exchange from each participant's point of view."
         }
       ],
       "related": [
@@ -1528,9 +1679,11 @@
           "ko": "얻다",
           "de": "bekommen / erlangen",
           "en": "to obtain / to get",
-          "nuanceDe": "Betont, dass man etwas erlangt, etwa Wissen oder eine Gelegenheit. 받다 betont das Empfangen, auch von Nachrichten oder Hilfe.",
-          "nuanceEn": "Emphasizes obtaining something, such as knowledge or an opportunity. 받다 emphasizes receiving, including messages or help.",
-          "vocabId": ""
+          "nuanceDe": "도움을 받았어요 betont die Hilfe, die man von jemandem bekommt. 도움을 얻었어요 lenkt den Blick darauf, dass man die Hilfe erlangt hat.",
+          "nuanceEn": "도움을 받았어요 focuses on receiving help from someone. 도움을 얻었어요 focuses on obtaining the help.",
+          "vocabId": "",
+          "quizSenseDe": "Ein Kollege bekommt Hilfe von einer anderen Person.",
+          "quizSenseEn": "A colleague gets help from someone else."
         }
       ],
       "antonyms": [
@@ -1540,7 +1693,9 @@
           "en": "to give",
           "nuanceDe": "Die Gegenrichtung von bekommen.",
           "nuanceEn": "The opposite direction of receiving.",
-          "vocabId": "vocab_a1_0107"
+          "vocabId": "vocab_a1_0107",
+          "quizSenseDe": "Bei derselben Übergabe beschreibst du, was die andere Person tut.",
+          "quizSenseEn": "In the same exchange, you describe what the other person does."
         }
       ],
       "related": [
@@ -1582,7 +1737,9 @@
           "en": "to talk / to tell",
           "nuanceDe": "Für Gespräche und Erzählungen, aber auch für eine kurze Mitteilung. Nicht automatisch länger oder freundlicher als 말하다.",
           "nuanceEn": "Used for conversations and stories, but also for a brief remark. It does not automatically mean speaking longer or more gently than 말하다.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Beim Abendessen erzählt jemand von seinem Tag.",
+          "quizSenseEn": "Someone talks about their day over dinner."
         }
       ],
       "antonyms": [],
@@ -1624,7 +1781,9 @@
           "en": "today (written)",
           "nuanceDe": "Aushang und Behörde. Im Gespräch bleibt 오늘.",
           "nuanceEn": "Notices and offices. In speech, keep 오늘.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Du liest in einer förmlichen Mitteilung, an welchem Tag das Büro schließt.",
+          "quizSenseEn": "You read a formal notice saying which day the office will close."
         }
       ],
       "antonyms": [],
@@ -1670,12 +1829,13 @@
       "level": "A1",
       "synonyms": [
         {
-          "ko": "명일",
-          "de": "morgen (schriftlich)",
-          "en": "tomorrow (written)",
-          "nuanceDe": "Formeller Kalender. Im Chat bleibt 내일.",
-          "nuanceEn": "A more formal calendar. In chat, keep 내일.",
-          "vocabId": ""
+          "ko": "하루 뒤",
+          "de": "einen Tag später",
+          "en": "one day later",
+          "nuanceDe": "Vom heutigen Tag aus meinen beide denselben Tag. 하루 뒤 kann sich auch auf einen Zeitpunkt in der Vergangenheit beziehen.",
+          "nuanceEn": "From today, both point to the same day. 하루 뒤 can also be measured from a point in the past.",
+          "quizSenseDe": "Ihr plant vom heutigen Tag aus, wann ihr euch trefft.",
+          "quizSenseEn": "You use today as the reference point to arrange a meeting."
         }
       ],
       "antonyms": [],
@@ -1720,12 +1880,13 @@
       "level": "A1",
       "synonyms": [
         {
-          "ko": "작일",
-          "de": "gestern (schriftlich)",
-          "en": "yesterday (written)",
-          "nuanceDe": "Selten und förmlich. Im Gespräch bleibt 어제.",
-          "nuanceEn": "Rare and formal. In speech, keep 어제.",
-          "vocabId": ""
+          "ko": "어저께",
+          "de": "gestern",
+          "en": "yesterday",
+          "nuanceDe": "어저께 뭐 했어요? und 어제 뭐 했어요? fragen nach demselben Tag. Beide passen in ein Gespräch.",
+          "nuanceEn": "어저께 뭐 했어요? and 어제 뭐 했어요? ask about the same day. Both work in conversation.",
+          "quizSenseDe": "Du erzählst beim Frühstück vom Vortag.",
+          "quizSenseEn": "Over breakfast, you talk about the previous day."
         }
       ],
       "antonyms": [],
@@ -1776,7 +1937,9 @@
           "en": "quickly",
           "nuanceDe": "Die Adverbform zu 빠르다. 빨리 ist kürzer und gesprochener.",
           "nuanceEn": "The adverb form of 빠르다. 빨리 is shorter and more spoken.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Du beschreibst, wie schnell jemand zur Haltestelle läuft.",
+          "quizSenseEn": "You describe how fast someone walks to the bus stop."
         }
       ],
       "antonyms": [
@@ -1786,7 +1949,9 @@
           "en": "slowly",
           "nuanceDe": "Das Gegenteil von schnell.",
           "nuanceEn": "The opposite of quickly.",
-          "vocabId": "vocab_a1_0203"
+          "vocabId": "vocab_a1_0203",
+          "quizSenseDe": "Du beschreibst, wie schnell jemand zur Haltestelle läuft.",
+          "quizSenseEn": "You describe how fast someone walks to the bus stop."
         }
       ],
       "related": [
@@ -1824,7 +1989,9 @@
           "en": "slowly",
           "nuanceDe": "Tempo. 천천히 bittet oft um Vorsicht, nicht nur um Zeit.",
           "nuanceEn": "Pace. 천천히 often asks for care, not only time.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Ihr vergleicht euer Tempo beim Gehen.",
+          "quizSenseEn": "You compare your walking speeds."
         }
       ],
       "antonyms": [
@@ -1834,7 +2001,9 @@
           "en": "quickly",
           "nuanceDe": "Das Gegenteil von langsam.",
           "nuanceEn": "The opposite of slowly.",
-          "vocabId": "vocab_a1_0086"
+          "vocabId": "vocab_a1_0086",
+          "quizSenseDe": "Ihr vergleicht euer Tempo beim Gehen.",
+          "quizSenseEn": "You compare your walking speeds."
         }
       ],
       "related": [
@@ -1872,19 +2041,12 @@
           "en": "always / at any time",
           "nuanceDe": "Sehr nah. 항상 klingt ein wenig fester und regelmäßiger.",
           "nuanceEn": "Very close. 항상 sounds a bit more fixed and regular.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Jemand beschreibt eine Gewohnheit und sagt, wie oft sie vorkommt.",
+          "quizSenseEn": "Someone describes a habit and says how often it happens."
         }
       ],
-      "antonyms": [
-        {
-          "ko": "가끔",
-          "de": "manchmal",
-          "en": "sometimes",
-          "nuanceDe": "Selten statt immer.",
-          "nuanceEn": "Sometimes instead of always.",
-          "vocabId": "vocab_a1_0085"
-        }
-      ],
+      "antonyms": [],
       "related": [
         {
           "ko": "자주",
@@ -1893,6 +2055,14 @@
           "nuanceDe": "Zwischen immer und manchmal.",
           "nuanceEn": "Between always and sometimes.",
           "vocabId": "vocab_a1_0206"
+        },
+        {
+          "ko": "가끔",
+          "de": "manchmal",
+          "en": "sometimes",
+          "nuanceDe": "항상, 자주 und 가끔 unterscheiden Häufigkeiten. 가끔 liegt zwischen nie und oft.",
+          "nuanceEn": "항상, 자주 and 가끔 describe different frequencies. 가끔 lies between never and often.",
+          "vocabId": "vocab_a1_0085"
         }
       ],
       "expressions": [
@@ -1920,7 +2090,9 @@
           "en": "house (honorific)",
           "nuanceDe": "Respektvolle Bezeichnung für das Zuhause einer anderen Person, nicht nur bei älteren Menschen. Für das eigene Zuhause meist 집.",
           "nuanceEn": "A respectful word for another person’s home, not limited to older people. Usually use 집 for your own home.",
-          "vocabId": "vocab_b2_0197"
+          "vocabId": "vocab_b2_0197",
+          "quizSenseDe": "Du fragst eine andere Person höflich nach ihrem Zuhause.",
+          "quizSenseEn": "You politely ask another person about their home."
         }
       ],
       "antonyms": [],
@@ -1967,7 +2139,9 @@
           "en": "a meal",
           "nuanceDe": "식사 bezeichnet eine Mahlzeit oder das Essen als Tätigkeit und klingt oft förmlicher. 밥 kann auch gekochten Reis bezeichnen.",
           "nuanceEn": "식사 refers to a meal or the act of eating and often sounds more formal. 밥 can also mean cooked rice.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Ihr verabredet euch zum Essen und sprecht über die ganze Mahlzeit.",
+          "quizSenseEn": "You are arranging to eat together and are talking about the whole meal."
         }
       ],
       "antonyms": [],
@@ -2001,12 +2175,13 @@
       "level": "A1",
       "synonyms": [
         {
-          "ko": "학습자",
-          "de": "Lernende / Lernender",
-          "en": "learner",
-          "nuanceDe": "학습자 sind Menschen, die etwas lernen. 학생 bezeichnet meist jemanden, der eine Schule oder Hochschule besucht.",
-          "nuanceEn": "A 학습자 is someone who is learning. 학생 usually refers to someone enrolled in a school or university.",
-          "vocabId": ""
+          "ko": "재학생",
+          "de": "an einer Schule oder Hochschule derzeit eingeschriebene Person",
+          "en": "currently enrolled student",
+          "nuanceDe": "Im Schulbüro betont 재학생 die aktuelle Einschreibung. Sich vorzustellen mit 저는 학생이에요 klingt im Alltag natürlicher. 학습자 schließt auch Menschen ein, die außerhalb einer Schule lernen.",
+          "nuanceEn": "At a school office, 재학생 stresses current enrolment. 저는 학생이에요 is the more natural everyday introduction. 학습자 can also refer to someone learning outside a school.",
+          "quizSenseDe": "Im Schulbüro geht es darum, wer derzeit an dieser Schule angemeldet ist.",
+          "quizSenseEn": "At a school office, the question is who is currently enrolled there."
         }
       ],
       "antonyms": [],
@@ -2057,17 +2232,20 @@
           "en": "to be glad / enjoyable",
           "nuanceDe": "Betont Freude an einem Erlebnis oder einer Tätigkeit. 행복하다 bezeichnet Glück oder Zufriedenheit; beides kann kurz oder länger anhalten.",
           "nuanceEn": "Emphasizes enjoyment of an experience or activity. 행복하다 describes happiness or contentment; either feeling can be brief or lasting.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Du erzählst, wie du dich bei einem Wiedersehen fühlst.",
+          "quizSenseEn": "You describe how you feel at a reunion."
         }
       ],
       "antonyms": [
         {
-          "ko": "슬프다",
-          "de": "traurig sein",
-          "en": "to be sad",
-          "nuanceDe": "Das Gefühlgegenteil von glücklich.",
-          "nuanceEn": "The feeling opposite of happy.",
-          "vocabId": "vocab_a2_0064"
+          "ko": "불행하다",
+          "de": "unglücklich sein",
+          "en": "to be unhappy",
+          "nuanceDe": "Beide Wörter können eine Lebenssituation bewerten. Eine traurige Nachricht allein macht ein Leben noch nicht unglücklich.",
+          "nuanceEn": "Both words can describe how someone feels about life. Feeling sad at a piece of news alone does not make a person unhappy with life.",
+          "quizSenseDe": "Ihr vergleicht, wie zufrieden zwei Menschen mit ihrem Leben sind.",
+          "quizSenseEn": "You compare how two people feel about their lives."
         }
       ],
       "related": [
@@ -2105,17 +2283,21 @@
           "en": "to be down / gloomy",
           "nuanceDe": "Beschreibt eine gedrückte Stimmung; 슬프다 betont Traurigkeit. Im Alltag ist 우울하다 für sich genommen keine medizinische Diagnose.",
           "nuanceEn": "Describes a low mood, while 슬프다 emphasizes sadness. In everyday speech, 우울하다 by itself is not a medical diagnosis.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Nach einer enttäuschenden Nachricht beschreibst du deine gedrückte Stimmung.",
+          "quizSenseEn": "After disappointing news, you describe feeling low."
         }
       ],
       "antonyms": [
         {
-          "ko": "행복하다",
-          "de": "glücklich sein",
-          "en": "to be happy",
-          "nuanceDe": "Das Gefühlgegenteil von traurig.",
-          "nuanceEn": "The feeling opposite of sad.",
-          "vocabId": "vocab_a2_0063"
+          "ko": "기쁘다",
+          "de": "sich freuen",
+          "en": "to feel glad",
+          "nuanceDe": "소식을 듣고 슬펐어요 und 소식을 듣고 기뻤어요 beschreiben gegensätzliche Reaktionen auf eine Nachricht.",
+          "nuanceEn": "소식을 듣고 슬펐어요 and 소식을 듣고 기뻤어요 describe opposite reactions to news.",
+          "vocabId": "vocab_a2_0116",
+          "quizSenseDe": "Nach einer enttäuschenden Nachricht beschreibst du deine gedrückte Stimmung.",
+          "quizSenseEn": "After disappointing news, you describe feeling low."
         }
       ],
       "related": [
@@ -2156,7 +2338,9 @@
           "en": "to be swamped",
           "nuanceDe": "정신없다 betont, dass gerade so viel passiert, dass die Konzentration schwerfällt. Auch ein gut organisierter Tag kann 바쁘다 sein.",
           "nuanceEn": "정신없다 suggests that so much is happening that it is hard to concentrate. An orderly day can also be 바쁘다.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Heute haben sich mehrere Aufgaben gleichzeitig angesammelt.",
+          "quizSenseEn": "Several tasks have piled up at the same time today."
         }
       ],
       "antonyms": [
@@ -2166,7 +2350,9 @@
           "en": "to be free / not busy",
           "nuanceDe": "Zeit haben. Das Gegenteil von voller Termine.",
           "nuanceEn": "Having time. The opposite of a full calendar.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Heute haben sich mehrere Aufgaben gleichzeitig angesammelt.",
+          "quizSenseEn": "Several tasks have piled up at the same time today."
         }
       ],
       "related": [
@@ -2207,7 +2393,9 @@
           "en": "to study",
           "nuanceDe": "Betont die Beschäftigung mit einem Lernstoff. 배우다 betont den Erwerb von Wissen oder Fähigkeiten, auch über längere Zeit.",
           "nuanceEn": "Emphasizes studying a subject. 배우다 emphasizes acquiring knowledge or skills, including over a longer period.",
-          "vocabId": "vocab_a2_0039"
+          "vocabId": "vocab_a2_0039",
+          "quizSenseDe": "Im Sprachkurs übst du ein Thema und eignest dir neue Kenntnisse an.",
+          "quizSenseEn": "In a language class, you practise a topic and gain new knowledge."
         }
       ],
       "antonyms": [
@@ -2217,7 +2405,9 @@
           "en": "to teach",
           "nuanceDe": "Die Gegenrichtung: jemand gibt Wissen, jemand nimmt es auf.",
           "nuanceEn": "The opposite direction: someone gives knowledge, someone takes it in.",
-          "vocabId": "vocab_a2_0049"
+          "vocabId": "vocab_a2_0049",
+          "quizSenseDe": "Dieselbe Unterrichtsstunde aus der Sicht der Lehrkraft und der Lernenden.",
+          "quizSenseEn": "Consider a lesson from the viewpoints of a teacher and a learner."
         }
       ],
       "related": [
@@ -2260,7 +2450,9 @@
           "en": "alone / by oneself",
           "nuanceDe": "Etwas schriftlicher. 혼자 ist der Alltagsatz.",
           "nuanceEn": "A bit more written. 혼자 is the everyday sentence.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Jemand fragt, ob dich auf der Reise eine andere Person begleitet.",
+          "quizSenseEn": "Someone asks if anyone else is going on the trip with you."
         }
       ],
       "antonyms": [
@@ -2270,7 +2462,9 @@
           "en": "together",
           "nuanceDe": "Nicht allein, sondern mit jemandem.",
           "nuanceEn": "Not alone, but with someone.",
-          "vocabId": "vocab_a2_0085"
+          "vocabId": "vocab_a2_0085",
+          "quizSenseDe": "Jemand fragt, ob dich auf der Reise eine andere Person begleitet.",
+          "quizSenseEn": "Someone asks if anyone else is going on the trip with you."
         }
       ],
       "related": [
@@ -2308,7 +2502,9 @@
           "en": "together",
           "nuanceDe": "Etwas förmlicher als 같이, aber dieselbe Richtung.",
           "nuanceEn": "A bit more formal than 같이, but the same direction.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Ihr besprecht, wer mit zum Essen geht.",
+          "quizSenseEn": "You discuss who is joining you for a meal."
         }
       ],
       "antonyms": [
@@ -2318,7 +2514,9 @@
           "en": "alone",
           "nuanceDe": "Ohne die andere Person.",
           "nuanceEn": "Without the other person.",
-          "vocabId": "vocab_a2_0084"
+          "vocabId": "vocab_a2_0084",
+          "quizSenseDe": "Ihr besprecht, wer mit zum Essen geht.",
+          "quizSenseEn": "You discuss who is joining you for a meal."
         }
       ],
       "related": [
@@ -2356,7 +2554,9 @@
           "en": "to be worn out",
           "nuanceDe": "Nach großer Anstrengung. 피곤하다 kann eine leichtere Müdigkeit bezeichnen.",
           "nuanceEn": "Used after exertion. 피곤하다 can describe milder tiredness.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Nach einer langen Schicht beschreibst du, wie sich dein Körper anfühlt.",
+          "quizSenseEn": "After a long shift, you describe how your body feels."
         }
       ],
       "antonyms": [
@@ -2364,9 +2564,11 @@
           "ko": "개운하다",
           "de": "ausgeschlafen / frisch sein",
           "en": "to feel refreshed",
-          "nuanceDe": "Der Körper ist wieder klar. Das Gegenstück zu 피곤하다.",
-          "nuanceEn": "The body is clear again. The counterpart to 피곤하다.",
-          "vocabId": ""
+          "nuanceDe": "Nach dem Schlaf kann sich der Körper 개운하다 anfühlen. Es beschreibt, wie erholt oder frisch man sich fühlt.",
+          "nuanceEn": "After sleep, 개운하다 can describe feeling refreshed. The contrast is about how rested the body feels.",
+          "vocabId": "",
+          "quizSenseDe": "Nach einer Nachtruhe vergleicht ihr, wie erholt ihr euch fühlt.",
+          "quizSenseEn": "After a night's sleep, you compare how rested you feel."
         }
       ],
       "related": [
@@ -2415,7 +2617,9 @@
           "en": "to be painful",
           "nuanceDe": "Betont starkes körperliches oder seelisches Leiden. Auch 아프다 kann je nach Kontext körperlichen oder seelischen Schmerz beschreiben.",
           "nuanceEn": "Emphasizes intense physical or emotional suffering. 아프다 can also describe physical or emotional pain, depending on context.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Jemand beschreibt starke körperliche Schmerzen nach einer Verletzung.",
+          "quizSenseEn": "Someone describes intense physical pain after an injury."
         }
       ],
       "antonyms": [
@@ -2423,9 +2627,11 @@
           "ko": "건강하다",
           "de": "gesund sein",
           "en": "to be healthy",
-          "nuanceDe": "Der Körperzustand gegenüber Krankheit oder Schmerz.",
-          "nuanceEn": "The body state opposite illness or pain.",
-          "vocabId": "vocab_a2_0068"
+          "nuanceDe": "건강해요 beschreibt den allgemeinen Gesundheitszustand. Für einen einzelnen Schmerz passt zum Beispiel 이제 머리가 안 아파요.",
+          "nuanceEn": "건강해요 describes general health. To say that a particular pain has gone, try 이제 머리가 안 아파요.",
+          "vocabId": "vocab_a2_0068",
+          "quizSenseDe": "Ihr sprecht über den allgemeinen Gesundheitszustand nach einer Krankheit.",
+          "quizSenseEn": "You discuss someone's general health after an illness."
         }
       ],
       "related": [
@@ -2461,12 +2667,13 @@
       "level": "B1",
       "synonyms": [
         {
-          "ko": "이루다",
-          "de": "erreichen / verwirklichen",
-          "en": "to achieve / to realize",
-          "nuanceDe": "성공하다 betont das Gelingen. 이루다 betont, dass ein Ziel wirklich wird.",
-          "nuanceEn": "성공하다 stresses succeeding. 이루다 stresses making a goal real.",
-          "vocabId": "vocab_b2_0182"
+          "ko": "해내다",
+          "de": "etwas schaffen",
+          "en": "to pull something off",
+          "nuanceDe": "수리에 성공했어요 betont den Erfolg. 어려운 수리를 해냈어요 hebt hervor, dass jemand die Reparatur geschafft hat. Das Objekt von 해내다 steht mit 을/를.",
+          "nuanceEn": "수리에 성공했어요 focuses on success and 어려운 수리를 해냈어요 on getting a difficult repair done. The object of 해내다 takes 을/를.",
+          "quizSenseDe": "Ihr sprecht über den Ausgang eines schwierigen Vorhabens.",
+          "quizSenseEn": "You discuss the outcome of a difficult undertaking."
         }
       ],
       "antonyms": [
@@ -2476,7 +2683,9 @@
           "en": "to fail",
           "nuanceDe": "Das klare Gegenstück: der Versuch geht nicht auf.",
           "nuanceEn": "The clear opposite: the attempt does not work out.",
-          "vocabId": "vocab_b1_0038"
+          "vocabId": "vocab_b1_0038",
+          "quizSenseDe": "Ihr sprecht über den Ausgang eines schwierigen Vorhabens.",
+          "quizSenseEn": "You discuss the outcome of a difficult undertaking."
         }
       ],
       "related": [
@@ -2518,7 +2727,9 @@
           "en": "to be hard to follow",
           "nuanceDe": "Schwer zu verstehen, etwa ein Text oder Gedankengang. 복잡하다 beschreibt viele verknüpfte Teile und kann auch eine unübersichtliche Lage bezeichnen.",
           "nuanceEn": "Hard to understand, for example a text or line of reasoning. 복잡하다 describes many interconnected parts and can also describe a confusing situation.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Ein Text enthält viele miteinander verknüpfte Gedankenschritte.",
+          "quizSenseEn": "A text contains many interconnected steps in an argument."
         }
       ],
       "antonyms": [
@@ -2528,7 +2739,9 @@
           "en": "to be simple",
           "nuanceDe": "Wenig Teile, wenig Umwege.",
           "nuanceEn": "Few parts, few detours.",
-          "vocabId": "vocab_b1_0047"
+          "vocabId": "vocab_b1_0047",
+          "quizSenseDe": "Ein Text enthält viele miteinander verknüpfte Gedankenschritte.",
+          "quizSenseEn": "A text contains many interconnected steps in an argument."
         }
       ],
       "related": [
@@ -2569,7 +2782,9 @@
           "en": "to be proactive",
           "nuanceDe": "Betont selbstständiges Handeln, statt nur auf Anweisungen zu reagieren. 적극적이다 betont entschlossenes oder engagiertes Mitwirken.",
           "nuanceEn": "Emphasizes acting on your own initiative rather than only responding to instructions. 적극적이다 emphasizes determined or engaged participation.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "In einem Teamgespräch bringt jemand von sich aus Vorschläge ein.",
+          "quizSenseEn": "Someone offers suggestions on their own initiative in a team meeting."
         }
       ],
       "antonyms": [
@@ -2579,7 +2794,9 @@
           "en": "to be reserved / passive",
           "nuanceDe": "Man hält sich zurück, statt den ersten Schritt zu tun.",
           "nuanceEn": "You hold back instead of taking the first step.",
-          "vocabId": "vocab_b1_0097"
+          "vocabId": "vocab_b1_0097",
+          "quizSenseDe": "In einem Teamgespräch bringt jemand von sich aus Vorschläge ein.",
+          "quizSenseEn": "Someone offers suggestions on their own initiative in a team meeting."
         }
       ],
       "related": [
@@ -2620,7 +2837,9 @@
           "en": "to be bright / well-lit",
           "nuanceDe": "Oft Licht und offene Räume. 밝다 kann auch eine Stimmung sein.",
           "nuanceEn": "Often light and open rooms. 밝다 can also be a mood.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Du vergleichst das Licht in zwei Zimmern.",
+          "quizSenseEn": "You compare the light in two rooms."
         }
       ],
       "antonyms": [
@@ -2630,7 +2849,9 @@
           "en": "to be dark",
           "nuanceDe": "Wenig Licht. Auch eine schwere Stimmung.",
           "nuanceEn": "Little light. Also a heavy mood.",
-          "vocabId": "vocab_b1_0235"
+          "vocabId": "vocab_b1_0235",
+          "quizSenseDe": "Du vergleichst das Licht in zwei Zimmern.",
+          "quizSenseEn": "You compare the light in two rooms."
         }
       ],
       "related": [
@@ -2663,12 +2884,13 @@
       "level": "B1",
       "synonyms": [
         {
-          "ko": "소중하다",
-          "de": "wertvoll / wichtig sein",
-          "en": "to be precious / valued",
-          "nuanceDe": "소중하다 drückt aus, dass jemand oder etwas einem viel bedeutet. 중요하다 kann auch die sachliche Bedeutung meinen.",
-          "nuanceEn": "소중하다 describes someone or something you treasure. 중요하다 can also refer to practical importance.",
-          "vocabId": ""
+          "ko": "중대하다",
+          "de": "schwerwiegend sein",
+          "en": "to be of great consequence",
+          "nuanceDe": "중대한 결정 hebt das Gewicht einer Entscheidung hervor. 중요하다 passt auch bei Alltagsfragen mit kleineren Folgen.",
+          "nuanceEn": "중대한 결정 stresses the weight of a decision. 중요하다 can also describe everyday matters with smaller consequences.",
+          "quizSenseDe": "Ihr beurteilt eine Entscheidung nach ihren möglichen Folgen.",
+          "quizSenseEn": "You judge a decision by its possible consequences."
         }
       ],
       "antonyms": [
@@ -2678,7 +2900,9 @@
           "en": "to be minor / trivial",
           "nuanceDe": "Klein genug, dass man es oft weglässt.",
           "nuanceEn": "Small enough that people often skip it.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Ihr beurteilt eine Entscheidung nach ihren möglichen Folgen.",
+          "quizSenseEn": "You judge a decision by its possible consequences."
         }
       ],
       "related": [
@@ -2716,7 +2940,9 @@
           "en": "to be in favor",
           "nuanceDe": "Oft bei einer Abstimmung. 동의하다 kann auch nur zustimmen.",
           "nuanceEn": "Often in a vote. 동의하다 can also just mean agreeing.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Ihr besprecht eure Haltung zu einem konkreten Vorschlag.",
+          "quizSenseEn": "You discuss your position on a specific proposal."
         }
       ],
       "antonyms": [
@@ -2726,7 +2952,9 @@
           "en": "to oppose",
           "nuanceDe": "Man stellt sich gegen den Vorschlag.",
           "nuanceEn": "You stand against the proposal.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Ihr besprecht eure Haltung zu einem konkreten Vorschlag.",
+          "quizSenseEn": "You discuss your position on a specific proposal."
         }
       ],
       "related": [
@@ -2764,7 +2992,9 @@
           "en": "to pass / to get through",
           "nuanceDe": "Ein Filter, eine Prüfung, eine Kontrolle. 합격하다 ist oft die Prüfung selbst.",
           "nuanceEn": "A filter, a test, a check. 합격하다 is often the exam itself.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Die Ergebnisse einer Aufnahmeprüfung liegen vor.",
+          "quizSenseEn": "The results of an entrance exam are out."
         }
       ],
       "antonyms": [
@@ -2774,7 +3004,9 @@
           "en": "to fail (an exam)",
           "nuanceDe": "Die Prüfung ist nicht geschafft.",
           "nuanceEn": "The exam is not passed.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Die Ergebnisse einer Aufnahmeprüfung liegen vor.",
+          "quizSenseEn": "The results of an entrance exam are out."
         }
       ],
       "related": [
@@ -2816,7 +3048,9 @@
           "en": "to be conscientious",
           "nuanceDe": "성실하다 betont Gewissenhaftigkeit und Zuverlässigkeit. 부지런하다 hebt hervor, dass jemand fleißig und ausdauernd arbeitet.",
           "nuanceEn": "성실하다 emphasizes being conscientious and reliable. 부지런하다 emphasizes sustained, diligent effort.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Jemand arbeitet jeden Tag zuverlässig an seinen Aufgaben.",
+          "quizSenseEn": "Someone works steadily on their tasks every day."
         }
       ],
       "antonyms": [
@@ -2826,7 +3060,9 @@
           "en": "to be lazy",
           "nuanceDe": "Man schiebt auf oder bleibt liegen.",
           "nuanceEn": "You put things off or stay put.",
-          "vocabId": "vocab_b1_0094"
+          "vocabId": "vocab_b1_0094",
+          "quizSenseDe": "Jemand arbeitet jeden Tag zuverlässig an seinen Aufgaben.",
+          "quizSenseEn": "Someone works steadily on their tasks every day."
         }
       ],
       "related": [
@@ -2868,7 +3104,9 @@
           "en": "to be conceptual",
           "nuanceDe": "관념적이다 betont die Ausrichtung an Ideen und Vorstellungen. 추상적이다 beschreibt etwas ohne konkrete Einzelheiten.",
           "nuanceEn": "관념적이다 emphasizes a focus on ideas or concepts. 추상적이다 describes something without concrete details.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Eine Erklärung bleibt bei allgemeinen Ideen.",
+          "quizSenseEn": "An explanation stays at the level of general ideas."
         }
       ],
       "antonyms": [
@@ -2878,7 +3116,9 @@
           "en": "to be concrete",
           "nuanceDe": "Nennt bestimmte Einzelheiten oder Beispiele; muss nicht etwas körperlich Greifbares sein.",
           "nuanceEn": "Gives specific details or examples; it need not refer to something physically tangible.",
-          "vocabId": "vocab_b2_0030"
+          "vocabId": "vocab_b2_0030",
+          "quizSenseDe": "Eine Erklärung bleibt bei allgemeinen Ideen.",
+          "quizSenseEn": "An explanation stays at the level of general ideas."
         }
       ],
       "related": [
@@ -2916,7 +3156,9 @@
           "en": "to be plain / obvious",
           "nuanceDe": "Man sieht es sofort. 명확하다 klingt etwas förmlicher.",
           "nuanceEn": "You see it at once. 명확하다 sounds a bit more formal.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Du beurteilst, wie verständlich eine Anweisung formuliert ist.",
+          "quizSenseEn": "You judge how clearly an instruction is worded."
         }
       ],
       "antonyms": [
@@ -2926,7 +3168,9 @@
           "en": "to be vague / unclear",
           "nuanceDe": "Die Grenze bleibt weich. Man weiß nicht genau, was gemeint ist.",
           "nuanceEn": "The edge stays soft. You are not sure what is meant.",
-          "vocabId": "vocab_b2_0071"
+          "vocabId": "vocab_b2_0071",
+          "quizSenseDe": "Du beurteilst, wie verständlich eine Anweisung formuliert ist.",
+          "quizSenseEn": "You judge how clearly an instruction is worded."
         }
       ],
       "related": [
@@ -2959,12 +3203,13 @@
       "level": "B2",
       "synonyms": [
         {
-          "ko": "무사하다",
-          "de": "unversehrt / in Sicherheit sein",
-          "en": "to be unharmed / safe",
-          "nuanceDe": "Nichts ist passiert. 안전하다 beschreibt oft den Zustand eines Orts.",
-          "nuanceEn": "Nothing happened. 안전하다 often describes the state of a place.",
-          "vocabId": ""
+          "ko": "위험이 없다",
+          "de": "ungefährlich sein",
+          "en": "to pose no danger",
+          "nuanceDe": "이 길은 안전해요 bewertet den Weg. 무사히 도착했어요 sagt rückblickend, wie die Fahrt ausgegangen ist.",
+          "nuanceEn": "이 길은 안전해요 assesses the route. 무사히 도착했어요 looks back at how the journey turned out.",
+          "quizSenseDe": "Ihr beurteilt das Unfallrisiko auf einem Weg.",
+          "quizSenseEn": "You assess the risk of an accident on a route."
         }
       ],
       "antonyms": [
@@ -2974,7 +3219,9 @@
           "en": "to be dangerous",
           "nuanceDe": "Beschreibt eine Situation mit einem Risiko.",
           "nuanceEn": "Describes a situation involving risk.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Ihr beurteilt das Unfallrisiko auf einem Weg.",
+          "quizSenseEn": "You assess the risk of an accident on a route."
         }
       ],
       "related": [
@@ -3015,12 +3262,13 @@
       "level": "B2",
       "synonyms": [
         {
-          "ko": "막다",
-          "de": "untersagen / blockieren",
-          "en": "to block / to stop",
-          "nuanceDe": "Alltagssprache. 금지하다 steht oft auf Schildern.",
-          "nuanceEn": "Everyday speech. 금지하다 often sits on signs.",
-          "vocabId": ""
+          "ko": "못 하게 하다",
+          "de": "jemandem etwas untersagen",
+          "en": "to forbid someone to do something",
+          "nuanceDe": "규칙으로 못 하게 했어요 beschreibt ein Verbot. 길을 막았어요 kann auch bedeuten, dass jemand den Weg versperrt hat.",
+          "nuanceEn": "규칙으로 못 하게 했어요 describes a prohibition. 길을 막았어요 can describe someone physically blocking a path.",
+          "quizSenseDe": "Die Hausordnung regelt, ob Besucher das Gebäude betreten dürfen.",
+          "quizSenseEn": "House rules govern whether visitors may enter the building."
         }
       ],
       "antonyms": [
@@ -3030,7 +3278,9 @@
           "en": "to allow",
           "nuanceDe": "Man gibt die Erlaubnis, die 금지하다 nimmt.",
           "nuanceEn": "You give the permission that 금지하다 takes away.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Die Hausordnung regelt, ob Besucher das Gebäude betreten dürfen.",
+          "quizSenseEn": "House rules govern whether visitors may enter the building."
         }
       ],
       "related": [
@@ -3068,7 +3318,9 @@
           "en": "to be fitting",
           "nuanceDe": "Etwas wärmer und alltäglicher als 적절하다.",
           "nuanceEn": "A bit warmer and more everyday than 적절하다.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Ihr beurteilt, wie gut eine Wortwahl zur Situation passt.",
+          "quizSenseEn": "You judge how well a choice of words fits the situation."
         }
       ],
       "antonyms": [
@@ -3078,7 +3330,9 @@
           "en": "to be inappropriate",
           "nuanceDe": "Falscher Ton, falscher Ort, falscher Moment.",
           "nuanceEn": "Wrong tone, wrong place, wrong moment.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Ihr beurteilt, wie gut eine Wortwahl zur Situation passt.",
+          "quizSenseEn": "You judge how well a choice of words fits the situation."
         }
       ],
       "related": [
@@ -3116,7 +3370,9 @@
           "en": "to be parched",
           "nuanceDe": "Stärker und bildlicher. 건조하다 ist der Alltags- und Wetterwortschatz.",
           "nuanceEn": "Stronger and more pictorial. 건조하다 is the everyday and weather word.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Nach Wochen ohne Regen beschreibst du den Boden.",
+          "quizSenseEn": "You describe the soil after weeks without rain."
         }
       ],
       "antonyms": [
@@ -3124,9 +3380,11 @@
           "ko": "습하다",
           "de": "feucht sein",
           "en": "to be humid / damp",
-          "nuanceDe": "Luft oder Stoff hält Wasser.",
-          "nuanceEn": "Air or cloth holds water.",
-          "vocabId": ""
+          "nuanceDe": "Beim Wetter beschreibt 습하다 hohe Luftfeuchtigkeit. Bei einer nassen Oberfläche hört man auch 축축하다.",
+          "nuanceEn": "In a weather report, 습하다 describes humid air. For a damp surface you may also hear 축축하다.",
+          "vocabId": "",
+          "quizSenseDe": "Beim Wetterbericht geht es um die Luftfeuchtigkeit.",
+          "quizSenseEn": "The weather report describes the humidity of the air."
         }
       ],
       "related": [
@@ -3162,19 +3420,22 @@
           "ko": "끊다",
           "de": "kündigen / abbrechen",
           "en": "to cut off / to cancel",
-          "nuanceDe": "Alltag: Handy, Abo, Gespräch. 해지하다 ist der Vertragston.",
-          "nuanceEn": "Everyday: phone, subscription, a talk. 해지하다 is contract tone.",
-          "vocabId": ""
+          "nuanceDe": "구독을 끊었어요 kann ein Abo beenden. 헬스장을 한 달 끊었어요 bedeutet dagegen, dass jemand einen Monat im Fitnessstudio gebucht hat. Beim Anbieter ist 구독을 해지하고 싶어요 eindeutig.",
+          "nuanceEn": "구독을 끊었어요 can mean ending a subscription. By contrast, 헬스장을 한 달 끊었어요 means paying for a month at a gym. 구독을 해지하고 싶어요 is clear when speaking to the provider.",
+          "vocabId": "",
+          "quizSenseDe": "Du besprichst mit dem Anbieter, was mit deinem Abo geschehen soll.",
+          "quizSenseEn": "You discuss with the provider what to do about your subscription."
         }
       ],
       "antonyms": [
         {
-          "ko": "갱신하다",
-          "de": "erneuern",
-          "en": "to renew",
-          "nuanceDe": "Man verlängert, statt zu beenden.",
-          "nuanceEn": "You extend instead of ending.",
-          "vocabId": "vocab_b2_0207"
+          "ko": "유지하다",
+          "de": "beibehalten",
+          "en": "to keep in place",
+          "nuanceDe": "Bei einem laufenden Vertrag ist die Entscheidung zwischen Beenden und Beibehalten gemeint. 갱신하다 bezeichnet die Erneuerung für eine weitere Laufzeit.",
+          "nuanceEn": "For a current contract, the choice is between ending it and keeping it in place. 갱신하다 refers to renewing it for another term.",
+          "quizSenseDe": "Du besprichst mit dem Anbieter, was mit deinem Abo geschehen soll.",
+          "quizSenseEn": "You discuss with the provider what to do about your subscription."
         }
       ],
       "related": [
@@ -3185,6 +3446,14 @@
           "nuanceDe": "Eine Vereinbarung mit festgelegten Rechten und Pflichten; nicht zwingend ein Papierdokument.",
           "nuanceEn": "An agreement setting out rights and obligations; not necessarily a paper document.",
           "vocabId": "vocab_b2_0034"
+        },
+        {
+          "ko": "갱신하다",
+          "de": "verlängern / erneuern",
+          "en": "to renew",
+          "nuanceDe": "갱신하다 bedeutet, einen Vertrag für eine weitere Laufzeit zu erneuern.",
+          "nuanceEn": "갱신하다 means renewing a contract for another term.",
+          "vocabId": "vocab_b2_0207"
         }
       ],
       "expressions": [
@@ -3212,17 +3481,20 @@
           "en": "to be composed",
           "nuanceDe": "Man bleibt klar. 태연하다 kann auch heißen: man zeigt nichts.",
           "nuanceEn": "You stay clear. 태연하다 can also mean you show nothing.",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Du beschreibst, wie jemand vor anderen auf eine Überraschung reagiert.",
+          "quizSenseEn": "You describe someone's visible reaction to a surprise."
         }
       ],
       "antonyms": [
         {
-          "ko": "심란하다",
-          "de": "aufgewühlt sein",
-          "en": "to be unsettled",
-          "nuanceDe": "Innen ist Unruhe, auch wenn man still sitzt.",
-          "nuanceEn": "There is unrest inside, even if you sit still.",
-          "vocabId": "vocab_b2_0412"
+          "ko": "당황하다",
+          "de": "aus der Fassung geraten",
+          "en": "to be flustered",
+          "nuanceDe": "태연한 표정 zeigt nach außen Ruhe. 당황한 표정 lässt erkennen, dass die Person aus der Fassung geraten ist.",
+          "nuanceEn": "태연한 표정 describes a calm expression. 당황한 표정 shows that the person looks flustered.",
+          "quizSenseDe": "Du beschreibst, wie jemand vor anderen auf eine Überraschung reagiert.",
+          "quizSenseEn": "You describe someone's visible reaction to a surprise."
         }
       ],
       "related": [
@@ -3257,7 +3529,9 @@
         {
           "ko": "값을 치르다",
           "de": "bezahlen",
-          "en": "pay"
+          "en": "pay",
+          "quizSenseDe": "Im Restaurant schließt du die Bestellung an der Kasse ab.",
+          "quizSenseEn": "You finish your order at the till in a restaurant."
         }
       ],
       "antonyms": [],
@@ -3282,15 +3556,25 @@
       "level": "A1",
       "synonyms": [
         {
-          "ko": "배송비",
-          "de": "Lieferkosten",
+          "ko": "배달 요금",
+          "de": "Liefergebühr",
           "en": "delivery charge",
-          "nuanceDe": "배송비 eher für den Versand von Waren oder Paketen; 배달비 etwa für eine Essenslieferung. Die Begriffe überschneiden sich je nach Angebot.",
-          "nuanceEn": "배송비 is often used for shipping goods or parcels; 배달비 for deliveries such as food. The terms can overlap depending on the service."
+          "nuanceDe": "Bei einer Essensbestellung ist 배달비 der übliche kurze Ausdruck. Auf einer Abrechnung kann dafür 배달 요금 stehen. 배송비 begegnet dir auch beim Paketversand.",
+          "nuanceEn": "배달비 is a common short form when ordering a meal. An itemised bill can call it 배달 요금. 배송비 is also used for shipping parcels.",
+          "quizSenseDe": "Beim Bestellen von Essen siehst du einen eigenen Betrag für den Weg zur Haustür.",
+          "quizSenseEn": "When ordering a meal, you see a separate charge for bringing it to your door."
         }
       ],
       "antonyms": [],
-      "related": [],
+      "related": [
+        {
+          "ko": "배송비",
+          "de": "Versandkosten",
+          "en": "shipping charge",
+          "nuanceDe": "배송비 begegnet dir etwa beim Versand eines Pakets. Bei einer bestellten Mahlzeit hörst du häufig 배달비.",
+          "nuanceEn": "배송비 is used for shipping, for example a parcel. For a meal delivery you will often hear 배달비."
+        }
+      ],
       "expressions": [
         {
           "ko": "배달비",
@@ -3313,7 +3597,9 @@
         {
           "ko": "주소가 맞는지 확인하다",
           "de": "prüfen, ob die Adresse stimmt",
-          "en": "to check whether the address is correct"
+          "en": "to check whether the address is correct",
+          "quizSenseDe": "Bevor du die Bestellung abschickst, siehst du dir die Lieferadresse an.",
+          "quizSenseEn": "Before submitting the order, you look over the delivery address."
         }
       ],
       "antonyms": [],
@@ -3340,7 +3626,9 @@
         {
           "ko": "도착 시각",
           "de": "Ankunftszeit",
-          "en": "arrival time"
+          "en": "arrival time",
+          "quizSenseDe": "Der Fahrplan nennt eine Uhrzeit für das Ende der Fahrt.",
+          "quizSenseEn": "The timetable gives a clock time for the end of the journey."
         }
       ],
       "antonyms": [],
@@ -3367,7 +3655,9 @@
         {
           "ko": "만날 시간을 정하다",
           "de": "eine Zeit zum Treffen vereinbaren",
-          "en": "arrange a time to meet"
+          "en": "arrange a time to meet",
+          "quizSenseDe": "Ihr wollt euch treffen und öffnet eure Kalender.",
+          "quizSenseEn": "You want to meet and open your calendars."
         }
       ],
       "antonyms": [],
@@ -3394,7 +3684,9 @@
         {
           "ko": "계획을 변경하다",
           "de": "den Plan ändern",
-          "en": "change the plan"
+          "en": "change the plan",
+          "quizSenseDe": "Wegen des Regens müsst ihr den geplanten Ausflug verlegen.",
+          "quizSenseEn": "Rain means you need to reschedule a planned outing."
         }
       ],
       "antonyms": [],
@@ -3421,7 +3713,11 @@
         {
           "ko": "시간이 괜찮다",
           "de": "Zeit haben",
-          "en": "be free"
+          "en": "be free",
+          "nuanceDe": "Auf 토요일에 시간 돼요? kannst du 네, 오후엔 괜찮아요 sagen. 벌써 열 시가 됐어요 bezeichnet dagegen eine erreichte Uhrzeit.",
+          "nuanceEn": "You can answer 토요일에 시간 돼요? with 네, 오후엔 괜찮아요. 벌써 열 시가 됐어요 means that it has already turned ten.",
+          "quizSenseDe": "Eine Freundin fragt, ob dir der Samstagnachmittag passt.",
+          "quizSenseEn": "A friend asks whether Saturday afternoon works for you."
         }
       ],
       "antonyms": [],
@@ -3448,7 +3744,9 @@
         {
           "ko": "약속 장소를 정하다",
           "de": "einen Treffpunkt festlegen",
-          "en": "choose a meeting place"
+          "en": "choose a meeting place",
+          "quizSenseDe": "Die Uhrzeit steht fest. Jetzt besprecht ihr, wo ihr euch seht.",
+          "quizSenseEn": "The time is set. Now you discuss where to meet."
         }
       ],
       "antonyms": [],
@@ -3475,7 +3773,9 @@
         {
           "ko": "상황을 설명하다",
           "de": "die Situation erklären",
-          "en": "explain the situation"
+          "en": "explain the situation",
+          "quizSenseDe": "Eine Kollegin fragt nach den Gründen für eine Verspätung.",
+          "quizSenseEn": "A colleague asks about the reasons for a delay."
         }
       ],
       "antonyms": [],
@@ -3502,7 +3802,11 @@
         {
           "ko": "의견을 맞추다",
           "de": "Positionen abstimmen",
-          "en": "align views"
+          "en": "align views",
+          "nuanceDe": "조율하다 betont das Aushandeln einer tragfähigen Lösung. Die Beteiligten können weiterhin verschiedene Ansichten haben.",
+          "nuanceEn": "조율하다 stresses working towards an acceptable position. The people involved may still hold different views.",
+          "quizSenseDe": "Mehrere Beteiligte suchen nach einer gemeinsamen Position.",
+          "quizSenseEn": "Several people are working towards a common position."
         }
       ],
       "antonyms": [],
@@ -3529,7 +3833,9 @@
         {
           "ko": "다른 방법을 찾다",
           "de": "eine andere Lösung suchen",
-          "en": "look for another option"
+          "en": "look for another option",
+          "quizSenseDe": "Plan A ist zu teuer für euer Budget.",
+          "quizSenseEn": "Plan A is beyond your budget."
         }
       ],
       "antonyms": [],
@@ -3556,7 +3862,9 @@
         {
           "ko": "사전에 알려 주다",
           "de": "vorab Bescheid geben",
-          "en": "give notice in advance"
+          "en": "give notice in advance",
+          "quizSenseDe": "Bei einer Terminänderung kommt es darauf an, wann die Nachricht ankommt.",
+          "quizSenseEn": "When an appointment changes, it matters when the message reaches people."
         }
       ],
       "antonyms": [],
@@ -3583,7 +3891,11 @@
         {
           "ko": "인원 부족",
           "de": "Personalmangel",
-          "en": "staff shortage"
+          "en": "staff shortage",
+          "nuanceDe": "인원 부족 kann sich auch auf eine Freizeitgruppe beziehen. Am Arbeitsplatz bezeichnen beide Ausdrücke zu wenige verfügbare Kräfte.",
+          "nuanceEn": "인원 부족 can also describe a recreational group being short of people. At work, both terms can describe having too few people available.",
+          "quizSenseDe": "Im Dienstplan bleiben Schichten unbesetzt.",
+          "quizSenseEn": "Some shifts are unfilled on the duty roster."
         }
       ],
       "antonyms": [],
@@ -3610,7 +3922,9 @@
         {
           "ko": "지역 맥락에 맞추기",
           "de": "Anpassung an den lokalen Kontext",
-          "en": "adapting to the local context"
+          "en": "adapting to the local context",
+          "quizSenseDe": "Ein Unternehmen passt seine App an die Gewohnheiten seiner Kundschaft vor Ort an.",
+          "quizSenseEn": "A company adapts its app to the habits of its customers in a new market."
         }
       ],
       "antonyms": [],
@@ -3637,7 +3951,9 @@
         {
           "ko": "팬이 만든 번역",
           "de": "von Fans erstellte Übersetzung",
-          "en": "fan-made translation"
+          "en": "fan-made translation",
+          "quizSenseDe": "Eine Fangruppe erstellt Untertitel für ein Interview.",
+          "quizSenseEn": "Members of a fan community are subtitling an interview."
         }
       ],
       "antonyms": [],
@@ -3664,7 +3980,9 @@
         {
           "ko": "참여 형태",
           "de": "Form der Beteiligung",
-          "en": "form of participation"
+          "en": "form of participation",
+          "quizSenseDe": "Ihr vergleicht Kommentare im Netz mit der Teilnahme an Veranstaltungen.",
+          "quizSenseEn": "You compare online comments with participation at events."
         }
       ],
       "antonyms": [],
@@ -3694,7 +4012,9 @@
           "en": "absence of needed care",
           "nuanceDe": "",
           "nuanceEn": "",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Zwischen Schulschluss und Feierabend ist niemand für das Kind da.",
+          "quizSenseEn": "No one is available to look after the child between the end of school and the end of the workday."
         }
       ],
       "antonyms": [],
@@ -3721,7 +4041,9 @@
         {
           "ko": "추천의 쏠림",
           "de": "Verzerrung in Empfehlungen",
-          "en": "skew in recommendations"
+          "en": "skew in recommendations",
+          "quizSenseDe": "Der Feed zeigt bestimmte Perspektiven auffällig oft.",
+          "quizSenseEn": "A feed shows certain viewpoints unusually often."
         }
       ],
       "antonyms": [],
@@ -3748,10 +4070,22 @@
         {
           "ko": "보수 없는 노동",
           "de": "Arbeit ohne Bezahlung",
-          "en": "work without pay"
+          "en": "work without pay",
+          "quizSenseDe": "Ihr vergleicht zwei Tätigkeiten nach ihrer Bezahlung.",
+          "quizSenseEn": "You compare two kinds of work in terms of remuneration."
         }
       ],
-      "antonyms": [],
+      "antonyms": [
+        {
+          "ko": "유급 노동",
+          "de": "bezahlte Arbeit",
+          "en": "paid work",
+          "nuanceDe": "Die Unterscheidung richtet sich nach der Bezahlung für die Arbeit. Auch unbezahlte Arbeit kostet Zeit.",
+          "nuanceEn": "The distinction is whether the work is paid. Unpaid work takes time too.",
+          "quizSenseDe": "Ihr vergleicht zwei Tätigkeiten nach ihrer Bezahlung.",
+          "quizSenseEn": "You compare two kinds of work in terms of remuneration."
+        }
+      ],
       "related": [],
       "expressions": [
         {
@@ -3775,7 +4109,9 @@
         {
           "ko": "문맥을 살린 번역",
           "de": "kontextgerechte Übersetzung",
-          "en": "context-sensitive translation"
+          "en": "context-sensitive translation",
+          "quizSenseDe": "Ein Wortspiel lässt sich erst mit Hintergrundwissen verständlich übertragen.",
+          "quizSenseEn": "An audience needs background knowledge to understand a translated pun."
         }
       ],
       "antonyms": [],
@@ -3802,7 +4138,11 @@
         {
           "ko": "서로 다른 범주를 섞기",
           "de": "Vermischung verschiedener Kategorien",
-          "en": "mixing distinct categories"
+          "en": "mixing distinct categories",
+          "nuanceDe": "세대를 섞어 앉혔어요 beschreibt nur eine Mischung. 범주 혼동 setzt voraus, dass die Unterscheidung der Kategorien für den Schluss wichtig war.",
+          "nuanceEn": "세대를 섞어 앉혔어요 merely describes mixing age groups. 범주 혼동 means that distinguishing the categories mattered to the reasoning.",
+          "quizSenseDe": "In einer Debatte werden Gruppen trotz unterschiedlicher Rechte gleichgesetzt.",
+          "quizSenseEn": "In a debate, groups with different rights are treated as the same category."
         }
       ],
       "antonyms": [],
@@ -3827,11 +4167,13 @@
       "level": "C2",
       "synonyms": [
         {
-          "ko": "문화의 진정성",
-          "de": "Authentizität einer Kultur",
-          "en": "the authenticity of a culture",
-          "nuanceDe": "Authentizität ist eine Bewertung, deren Kriterien umstritten sein können; kein Beweis für einen einzigen unveränderlichen Ursprung.",
-          "nuanceEn": "Authenticity is a judgment whose criteria can be contested, not proof of a single unchanging origin."
+          "ko": "문화의 모습을 얼마나 진솔하게 담아냈는지",
+          "de": "wie glaubwürdig eine Kultur dargestellt wird",
+          "en": "how faithfully a culture is portrayed",
+          "nuanceDe": "Bei einer Darstellung können Betroffene und Publikum unterschiedliche Maßstäbe anlegen. Das ist eine mögliche Lesart von 진정성.",
+          "nuanceEn": "Community members and audiences may use different criteria to judge a portrayal. This is one sense of 진정성.",
+          "quizSenseDe": "Ihr besprecht, nach welchen Maßstäben ein Film eine Gemeinschaft glaubwürdig darstellt.",
+          "quizSenseEn": "You discuss the criteria for judging how credibly a film portrays a community."
         }
       ],
       "antonyms": [],
@@ -3858,7 +4200,9 @@
         {
           "ko": "참여 자격을 가르는 담론",
           "de": "Diskurs, der die Teilnahmeberechtigung festlegt oder begrenzt",
-          "en": "discourse that polices participation"
+          "en": "discourse that polices participation",
+          "quizSenseDe": "In einer Fangruppe wird darüber gestritten, wer als echter Fan gilt.",
+          "quizSenseEn": "A fan community debates who counts as a real fan."
         }
       ],
       "antonyms": [],
@@ -3888,7 +4232,9 @@
           "en": "power a platform exercises over its environment",
           "nuanceDe": "",
           "nuanceEn": "",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Ihr untersucht, wer Sichtbarkeit und Erlöse auf einer Plattform steuert.",
+          "quizSenseEn": "You examine who controls visibility and revenue on a platform."
         }
       ],
       "antonyms": [],
@@ -3915,7 +4261,9 @@
         {
           "ko": "우체국이 있는 곳",
           "de": "Standort des Postamts",
-          "en": "where the post office is"
+          "en": "where the post office is",
+          "quizSenseDe": "Du fragst am Bahnhof nach dem Weg zum Postschalter.",
+          "quizSenseEn": "At the station you ask for directions to the post office."
         }
       ],
       "antonyms": [],
@@ -3943,9 +4291,11 @@
           "ko": "지하철 정거장",
           "de": "Haltestelle der U-Bahn",
           "en": "subway stop",
-          "nuanceDe": "",
-          "nuanceEn": "",
-          "vocabId": ""
+          "nuanceDe": "지하철역 ist die übliche kurze Form, wenn du nach dem Weg fragst. Bei 전철역 kann die Strecke auch oberirdisch verlaufen.",
+          "nuanceEn": "지하철역 is the usual short form when asking directions. 전철역 can refer to a station on an above-ground rail line too.",
+          "vocabId": "",
+          "quizSenseDe": "Du suchst den Ort, an dem du in die U-Bahn einsteigen kannst.",
+          "quizSenseEn": "You are looking for the place where you can board the subway."
         }
       ],
       "antonyms": [],
@@ -3983,7 +4333,9 @@
           "en": "checking the receipt",
           "nuanceDe": "",
           "nuanceEn": "",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Nach dem Bezahlen kontrollierst du den Betrag auf dem Beleg.",
+          "quizSenseEn": "After paying, you check the amount on the receipt."
         }
       ],
       "antonyms": [],
@@ -4016,7 +4368,9 @@
         {
           "ko": "차례",
           "de": "Reihenfolge",
-          "en": "one's turn"
+          "en": "one's turn",
+          "quizSenseDe": "Du wartest in einer Schlange und fragst, wann du drankommst.",
+          "quizSenseEn": "You are waiting in line and ask when it will be your turn."
         }
       ],
       "antonyms": [],
@@ -4043,7 +4397,9 @@
         {
           "ko": "미리 내는 돈",
           "de": "vorab gezahlter Betrag",
-          "en": "money paid in advance"
+          "en": "money paid in advance",
+          "quizSenseDe": "Vor Vertragsbeginn fragt jemand nach einer Zahlung.",
+          "quizSenseEn": "Before a contract starts, someone asks about a payment."
         }
       ],
       "antonyms": [],
@@ -4070,7 +4426,9 @@
         {
           "ko": "계약서 복사본",
           "de": "Kopie des Vertrags",
-          "en": "contract copy"
+          "en": "contract copy",
+          "quizSenseDe": "Ihr besprecht, welche Fassung eines unterschriebenen Dokuments jemand erhält.",
+          "quizSenseEn": "You discuss which version of a signed document someone receives."
         }
       ],
       "antonyms": [],
@@ -4100,7 +4458,9 @@
           "en": "itemized statement of public charges and utility bills",
           "nuanceDe": "",
           "nuanceEn": "",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Du prüfst die einzelnen Posten für Strom und Gas.",
+          "quizSenseEn": "You check the itemised charges for electricity and gas."
         }
       ],
       "antonyms": [],
@@ -4134,9 +4494,11 @@
           "ko": "방을 둘러보다",
           "de": "ein Zimmer besichtigen",
           "en": "to look around a room",
-          "nuanceDe": "",
-          "nuanceEn": "",
-          "vocabId": ""
+          "nuanceDe": "Bei der Wohnungssuche kann 방을 보다 die Besichtigung eines einzelnen Zimmers oder einer angebotenen Wohnung meinen. 방을 둘러보다 betont das Umsehen vor Ort.",
+          "nuanceEn": "When looking for housing, 방을 보다 can mean viewing a room or a place to live. 방을 둘러보다 stresses looking around in person.",
+          "vocabId": "",
+          "quizSenseDe": "Du besichtigst vor der Miete eine Unterkunft.",
+          "quizSenseEn": "You visit a place to live before deciding whether to rent it."
         }
       ],
       "antonyms": [],
@@ -4163,7 +4525,9 @@
         {
           "ko": "구인 안내",
           "de": "Stellenausschreibung",
-          "en": "vacancy notice"
+          "en": "vacancy notice",
+          "quizSenseDe": "Eine Firma veröffentlicht eine freie Stelle mit den Anforderungen.",
+          "quizSenseEn": "A company publishes a vacancy and its requirements."
         }
       ],
       "antonyms": [],
@@ -4193,7 +4557,9 @@
           "en": "scheduled interview date and time",
           "nuanceDe": "",
           "nuanceEn": "",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Du fragst, wann das Bewerbungsgespräch stattfindet.",
+          "quizSenseEn": "You ask when a job interview will take place."
         }
       ],
       "antonyms": [],
@@ -4218,9 +4584,13 @@
       "level": "B1",
       "synonyms": [
         {
-          "ko": "머물 수 있는 자격",
-          "de": "Berechtigung zum Aufenthalt",
-          "en": "permission to stay"
+          "ko": "그 나라에 머물도록 허가된 신분",
+          "de": "rechtlicher Aufenthaltsstatus in einem Land",
+          "en": "legal status permitting a stay in a country",
+          "nuanceDe": "Hier geht es um die behördliche Kategorie. Der Zweck eines Aufenthalts kann bestimmen, welche Tätigkeiten erlaubt sind.",
+          "nuanceEn": "This refers to an official status. The purpose of a stay may affect which activities are permitted.",
+          "quizSenseDe": "Bei einer Behörde geht es um den erlaubten Aufenthalt im Land.",
+          "quizSenseEn": "At a government office, you discuss permission to stay in the country."
         }
       ],
       "antonyms": [],
@@ -4245,9 +4615,13 @@
       "level": "B1",
       "synonyms": [
         {
-          "ko": "업무 넘겨주기",
-          "de": "Übergabe von Aufgaben",
-          "en": "transfer of duties"
+          "ko": "업무를 넘겨주고 넘겨받는 일",
+          "de": "Übergabe und Übernahme von Aufgaben",
+          "en": "handing over and taking on duties",
+          "nuanceDe": "인계 bezeichnet die Übergabe, 인수 die Übernahme. Bei der Urlaubsvertretung wirken beide Seiten mit.",
+          "nuanceEn": "인계 is the outgoing handover and 인수 the incoming takeover. Both people take part when arranging holiday cover.",
+          "quizSenseDe": "Vor dem Urlaub besprechen zwei Kolleginnen Aufgaben und Zuständigkeiten.",
+          "quizSenseEn": "Before a holiday, two colleagues go over tasks and responsibilities."
         }
       ],
       "antonyms": [],
@@ -4272,9 +4646,13 @@
       "level": "B2",
       "synonyms": [
         {
-          "ko": "주택 관련 비용",
-          "de": "Kosten des Wohnens",
-          "en": "costs related to housing"
+          "ko": "사는 집에 드는 비용",
+          "de": "Kosten fürs Wohnen",
+          "en": "cost of housing",
+          "nuanceDe": "Für einen Haushalt zählen dazu zum Beispiel Miete und laufende Wohnkosten. Eine Immobilienfirma kann auch andere Ausgaben rund um Häuser haben.",
+          "nuanceEn": "For a household, examples include rent and running housing costs. A property company can have other building-related expenses.",
+          "quizSenseDe": "Ein Haushalt rechnet aus, wie viel vom Einkommen für das Wohnen draufgeht.",
+          "quizSenseEn": "A household works out how much of its income goes towards housing."
         }
       ],
       "antonyms": [],
@@ -4299,12 +4677,26 @@
       "level": "B2",
       "synonyms": [
         {
-          "ko": "가격 오름",
-          "de": "steigende Preise",
-          "en": "rising prices"
+          "ko": "전반적으로 물가가 오르는 것",
+          "de": "Anstieg des allgemeinen Preisniveaus",
+          "en": "a rise in the general price level",
+          "nuanceDe": "비빔밥값이 올랐어요 betrifft den Preis eines Gerichts. 요즘 물가가 올랐어요 beschreibt eine breitere Preisentwicklung.",
+          "nuanceEn": "비빔밥값이 올랐어요 refers to one dish getting more expensive. 요즘 물가가 올랐어요 describes a broader price trend.",
+          "quizSenseDe": "Ihr vergleicht das allgemeine Preisniveau über zwei Zeiträume.",
+          "quizSenseEn": "You compare the general price level across two periods."
         }
       ],
-      "antonyms": [],
+      "antonyms": [
+        {
+          "ko": "물가 하락",
+          "de": "Rückgang des allgemeinen Preisniveaus",
+          "en": "a fall in the general price level",
+          "nuanceDe": "Bei 물가 하락 sinkt das Preisniveau. Eine sinkende Inflationsrate kann weiterhin steigende Preise bedeuten.",
+          "nuanceEn": "With 물가 하락 the price level falls. A falling inflation rate can still mean prices are rising.",
+          "quizSenseDe": "Ihr vergleicht das allgemeine Preisniveau über zwei Zeiträume.",
+          "quizSenseEn": "You compare the general price level across two periods."
+        }
+      ],
       "related": [],
       "expressions": [
         {
@@ -4328,10 +4720,24 @@
         {
           "ko": "물량 부족",
           "de": "zu geringes Angebot",
-          "en": "insufficient supply"
+          "en": "insufficient supply",
+          "nuanceDe": "Bei Waren kann 물량 부족 einen Mengenmangel bezeichnen. 공급 부족 bezieht das Angebot auf den Bedarf und kann auch Dienstleistungen betreffen.",
+          "nuanceEn": "For goods, 물량 부족 can mean a shortage in quantity. 공급 부족 relates supply to demand and can also apply to services.",
+          "quizSenseDe": "Auf einem Markt vergleicht ihr die verfügbare Menge mit der Nachfrage.",
+          "quizSenseEn": "In a market, you compare the available quantity with demand."
         }
       ],
-      "antonyms": [],
+      "antonyms": [
+        {
+          "ko": "공급 과잉",
+          "de": "Überangebot",
+          "en": "excess supply",
+          "nuanceDe": "Beide beziehen sich auf das Verhältnis zwischen Angebot und Nachfrage auf demselben Markt.",
+          "nuanceEn": "Both compare supply with demand in the same market.",
+          "quizSenseDe": "Auf einem Markt vergleicht ihr die verfügbare Menge mit der Nachfrage.",
+          "quizSenseEn": "In a market, you compare the available quantity with demand."
+        }
+      ],
       "related": [],
       "expressions": [
         {
@@ -4355,7 +4761,9 @@
         {
           "ko": "인력 부족",
           "de": "Personalmangel",
-          "en": "staff shortage"
+          "en": "staff shortage",
+          "quizSenseDe": "In einer Region lassen sich offene Stellen nicht besetzen.",
+          "quizSenseEn": "Vacancies in a region are going unfilled."
         }
       ],
       "antonyms": [],
@@ -4385,7 +4793,9 @@
           "en": "duty to make operations transparent",
           "nuanceDe": "",
           "nuanceEn": "",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Ein Betreiber soll offenlegen, nach welchen Regeln er Entscheidungen trifft.",
+          "quizSenseEn": "An operator is required to disclose the rules behind its decisions."
         }
       ],
       "antonyms": [],
@@ -4415,7 +4825,9 @@
           "en": "systematic skew in an algorithm",
           "nuanceDe": "",
           "nuanceEn": "",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Bei wiederholten Tests werden bestimmte Gruppen systematisch benachteiligt.",
+          "quizSenseEn": "Repeated tests show some groups are systematically disadvantaged."
         }
       ],
       "antonyms": [],
@@ -4445,7 +4857,9 @@
           "en": "extent to which data represent the whole population",
           "nuanceDe": "",
           "nuanceEn": "",
-          "vocabId": ""
+          "vocabId": "",
+          "quizSenseDe": "Ihr prüft, welche Gruppen in einer Erhebung berücksichtigt wurden.",
+          "quizSenseEn": "You check which groups a survey covered."
         }
       ],
       "antonyms": [],
@@ -4472,7 +4886,11 @@
         {
           "ko": "번역 작업",
           "de": "Übersetzungsarbeit",
-          "en": "translation work"
+          "en": "translation work",
+          "nuanceDe": "번역 작업 benennt die Tätigkeit. 번역 노동 lenkt den Blick zusätzlich auf Arbeitszeit, Aufwand und mögliche Bezahlung.",
+          "nuanceEn": "번역 작업 names the task. 번역 노동 also draws attention to time, effort and possible pay.",
+          "quizSenseDe": "Ihr besprecht Zeitaufwand und Arbeitsbedingungen beim Übersetzen.",
+          "quizSenseEn": "You discuss the time and working conditions involved in translation."
         }
       ],
       "antonyms": [],
@@ -4499,7 +4917,9 @@
         {
           "ko": "인구 구성",
           "de": "Zusammensetzung der Bevölkerung",
-          "en": "population composition"
+          "en": "population composition",
+          "quizSenseDe": "Ihr vergleicht die Altersgruppen innerhalb einer Bevölkerung.",
+          "quizSenseEn": "You compare age groups within a population."
         }
       ],
       "antonyms": [],
@@ -4526,7 +4946,11 @@
         {
           "ko": "정책의 영향",
           "de": "Auswirkung einer Maßnahme",
-          "en": "impact of a policy"
+          "en": "impact of a policy",
+          "nuanceDe": "효과 richtet den Blick auf das, was die Maßnahme bewirkt hat. 영향 kann auch mittelbare, weiter reichende Folgen bezeichnen.",
+          "nuanceEn": "효과 focuses on what the measure brought about. 영향 can also include wider, indirect consequences.",
+          "quizSenseDe": "Ihr untersucht, welche Veränderung auf eine bestimmte Maßnahme zurückgeht.",
+          "quizSenseEn": "You examine which change can be attributed to a particular policy."
         }
       ],
       "antonyms": [],
@@ -4553,7 +4977,9 @@
         {
           "ko": "책임지는 사람이나 기관",
           "de": "verantwortliche Person oder Institution",
-          "en": "person or institution responsible"
+          "en": "person or institution responsible",
+          "quizSenseDe": "Nach einer automatisierten Entscheidung soll geklärt werden, wer dafür einsteht.",
+          "quizSenseEn": "After an automated decision, people want to know who is accountable."
         }
       ],
       "antonyms": [],
@@ -4578,9 +5004,13 @@
       "level": "C2",
       "synonyms": [
         {
-          "ko": "기계가 내린 제재",
-          "de": "maschinell verhängte Sanktion",
-          "en": "machine-imposed penalty"
+          "ko": "정해진 기준에 따라 자동으로 부과되는 제재",
+          "de": "automatisch nach festgelegten Kriterien verhängte Sanktion",
+          "en": "a sanction applied automatically under preset criteria",
+          "nuanceDe": "Die Regel kann von Menschen festgelegt worden sein. 자동 beschreibt, wie die Sanktion im Einzelfall ausgelöst wird.",
+          "nuanceEn": "People may have set the rule. 자동 describes how the sanction is triggered in an individual case.",
+          "quizSenseDe": "Eine Plattform wendet eine gespeicherte Regel auf einen gemeldeten Beitrag an.",
+          "quizSenseEn": "A platform applies a stored rule to a reported post."
         }
       ],
       "antonyms": [],
@@ -4593,6 +5023,102 @@
           "exampleKo": "자동 제재는 근거와 재검토 경로를 동시에 제시해야 합니다.",
           "exampleDe": "Eine automatische Sanktion muss zugleich Begründung und Überprüfungsweg nennen.",
           "exampleEn": "An automated sanction must provide both grounds and a review path."
+        }
+      ]
+    },
+    {
+      "id": "rel_a1_0043",
+      "sourceKo": "좀",
+      "sourceVocabId": "vocab_a1_0484",
+      "sourceDe": "ein bisschen, bitte",
+      "sourceEn": "a bit, please",
+      "level": "A1",
+      "synonyms": [
+        {
+          "ko": "조금",
+          "de": "ein wenig",
+          "en": "a little",
+          "nuanceDe": "Bei Mengen wie 소금 좀 und 소금 조금 passen beide. Bei 창문 좀 열어 주세요 kann 좀 die Bitte abmildern. 조금 열어 주세요 bittet eher darum, das Fenster einen Spalt zu öffnen.",
+          "nuanceEn": "For quantities such as 소금 좀 and 소금 조금, either works. In 창문 좀 열어 주세요, 좀 can soften the request. 조금 열어 주세요 is more likely to mean opening the window a little.",
+          "vocabId": "vocab_a2_0082",
+          "quizSenseDe": "Beim Kochen sprichst du über die Menge Salz in der Suppe.",
+          "quizSenseEn": "While cooking, you discuss how much salt goes into the soup."
+        }
+      ],
+      "antonyms": [],
+      "related": [],
+      "expressions": [
+        {
+          "ko": "소금을 좀 넣다",
+          "de": "etwas Salz dazugeben",
+          "en": "to add a little salt",
+          "exampleKo": "국에 소금을 좀 넣었어요.",
+          "exampleDe": "Ich habe etwas Salz in die Suppe gegeben.",
+          "exampleEn": "I added a little salt to the soup."
+        },
+        {
+          "ko": "창문 좀 열어 주세요",
+          "de": "Könnten Sie bitte das Fenster öffnen?",
+          "en": "Could you open the window, please?",
+          "exampleKo": "여기 좀 덥네요. 창문 좀 열어 주세요.",
+          "exampleDe": "Hier ist es etwas warm. Könnten Sie bitte das Fenster öffnen?",
+          "exampleEn": "It's a little warm in here. Could you open the window, please?"
+        },
+        {
+          "ko": "오늘은 좀 어려워요",
+          "de": "Heute passt es leider schlecht",
+          "en": "Today is a little tricky for me",
+          "exampleKo": "오늘 같이 갈래요? 오늘은 좀 어려워요. 내일은 어때요?",
+          "exampleDe": "Hast du Lust, heute mitzukommen? Heute passt es leider schlecht. Wie wäre es morgen?",
+          "exampleEn": "Would you like to come along today? Today is a little tricky for me. How about tomorrow?"
+        }
+      ]
+    },
+    {
+      "id": "rel_a1_0044",
+      "sourceKo": "언니",
+      "sourceVocabId": "vocab_a1_0039",
+      "sourceDe": "ältere Schwester (Sicht der Frau)",
+      "sourceEn": "older sister (for a female)",
+      "level": "A1",
+      "synonyms": [
+        {
+          "ko": "친언니",
+          "de": "die eigene leibliche ältere Schwester",
+          "en": "one's biological older sister",
+          "nuanceDe": "친언니 macht die Verwandtschaft ausdrücklich. In einer vertrauten Gruppe kann eine jüngere Frau auch eine ältere Mitspielerin 이름 + 언니 nennen, wenn diese Anrede zwischen ihnen üblich ist. Beim ersten Ansprechen einer Unbekannten passt 저기요.",
+          "nuanceEn": "친언니 makes the family relationship explicit. In a close group, a younger woman may use an older teammate's given name plus 언니 if that is how they address each other. 저기요 works when first getting a stranger's attention.",
+          "quizSenseDe": "Eine Frau stellt ihre eigene ältere Schwester vor und betont die familiäre Beziehung.",
+          "quizSenseEn": "A woman introduces her own older sister and wants to make the family relationship explicit."
+        }
+      ],
+      "antonyms": [],
+      "related": [
+        {
+          "ko": "누나",
+          "de": "ältere Schwester (aus der Sicht eines Bruders)",
+          "en": "older sister (from a brother's viewpoint)",
+          "nuanceDe": "Ein jüngerer Bruder nennt seine ältere Schwester 누나, eine jüngere Schwester sagt 언니.",
+          "nuanceEn": "A younger brother calls his older sister 누나. A younger sister uses 언니.",
+          "vocabId": "vocab_a1_0038"
+        }
+      ],
+      "expressions": [
+        {
+          "ko": "우리 언니",
+          "de": "meine ältere Schwester",
+          "en": "my older sister",
+          "exampleKo": "우리 언니는 저보다 두 살 많아요.",
+          "exampleDe": "Meine ältere Schwester ist zwei Jahre älter als ich.",
+          "exampleEn": "My older sister is two years older than me."
+        },
+        {
+          "ko": "수진 언니",
+          "de": "Sujin (vertraute Anrede an eine ältere Frau)",
+          "en": "Sujin (familiar address for an older woman)",
+          "exampleKo": "수진 언니, 오늘도 같이 연습해요!",
+          "exampleDe": "Sujin, lass uns heute wieder zusammen trainieren!",
+          "exampleEn": "Sujin, let's practise together again today!"
         }
       ]
     }
