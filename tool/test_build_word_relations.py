@@ -68,6 +68,12 @@ class WordRelationPreservationTests(unittest.TestCase):
                     self.assertEqual(len(options), len(set(options)), key)
                     self.assertTrue(set(options) <= known.keys(), key)
                     self.assertTrue(set(options).isdisjoint(known[c["sourceKo"]] | set(key)), key)
+                    answer_length = sum(ch.isalnum() for ch in word["ko"])
+                    if answer_length >= 5:
+                        lengths = [sum(ch.isalnum() for ch in option) for option in options]
+                        comparable = sum(0.7 * answer_length <= size <= 1.5 * answer_length
+                                         for size in lengths)
+                        self.assertGreaterEqual(comparable, 2, key)
                     reviewed[key] = set(options)
         self.assertEqual(len(reviewed), 168)
         self.assertNotIn("배송비", reviewed["배달비", "배달 요금"])
