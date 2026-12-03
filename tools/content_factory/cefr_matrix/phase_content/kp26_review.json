@@ -16,16 +16,16 @@
     },
     {
       "taskId": "KP26:production:01",
-      "sha256": "7d029aec0863b72f35b15b6017a76fced68edfbaccceb111172ef21779bccd29",
+      "sha256": "1567d6019af56f0cbb4eabe30fcc06b8ee600a192bfe4d32431d02d22493a22f",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 마는 particle concedes positive intent/heard explanation with contrary method judgement/remaining doubt; first proposition not negated. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 마는 particle concedes positive intent/heard explanation with contrary method judgement/remaining doubt; first proposition not negated. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP26:grammar:02",
@@ -42,16 +42,16 @@
     },
     {
       "taskId": "KP26:production:02",
-      "sha256": "f8dabe0a92ef20b979f35fc2e5c2d46bfa620bc2a159f5ba1cc6e7501abaad00",
+      "sha256": "46e95d9a3689a75d4c98df7114d49173cc814856c429d7d7b94a36144abe8c88",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 건만 literary counterexpectation waiting without arrivals/repeated reading without clarity; no invented deliberate betrayal. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 건만 literary counterexpectation waiting without arrivals/repeated reading without clarity; no invented deliberate betrayal. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP26:grammar:03",
@@ -68,16 +68,16 @@
     },
     {
       "taskId": "KP26:production:03",
-      "sha256": "d58f59caba9048819171c2a124f3e282fda66247ce15a6e11cf884b85b927ae8",
+      "sha256": "a904854d721f59e3bf3939fb9d5bb6ea79690832af85756d856d70f9b4cff2fd",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 어 치우다 decisive completion of tidying/cleaning, no automatic regret; explicit no-regret statement kept. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 어 치우다 decisive completion of tidying/cleaning, no automatic regret; explicit no-regret statement kept. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP26:grammar:04",
@@ -94,16 +94,16 @@
     },
     {
       "taskId": "KP26:production:04",
-      "sha256": "35b76d35cbf4d3eac73f4be06a1af11394882a9643025d86e6ed94f9b6cb21df",
+      "sha256": "a1244c508beed72a7f0ba926279e09527294bcc8324169472430233f43f9bf27",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 기 일쑤이다 frequent undesirable pattern with explicit exceptions, current date omission not entailed. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 기 일쑤이다 frequent undesirable pattern with explicit exceptions, current date omission not entailed. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP26:grammar:05",
@@ -120,16 +120,16 @@
     },
     {
       "taskId": "KP26:production:05",
-      "sha256": "8c93a4f2a899b8b2ed47c0eea7946d47b046437307388c662db7d0724e3dcb60",
+      "sha256": "a947ecfff82431554094099e6417f31f2014863843303068e17bf2c291becf71",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 기 짝이 없다 strong narrator evaluation of conduct/empty chair, not legal adjudication or a chair experiencing emotion. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 기 짝이 없다 strong narrator evaluation of conduct/empty chair, not legal adjudication or a chair experiencing emotion. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP26:grammar:06",
@@ -146,16 +146,16 @@
     },
     {
       "taskId": "KP26:production:06",
-      "sha256": "a5e701adb6525f2cf895c3ea11723d4ee7058de64b18847d5d6f6a0da273d3ba",
+      "sha256": "90127cbfec3c2180b03d93d8bcf72ec5247a3f324f8eb732bb97f7931ecb98be",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 디1 literary adjectival intensity 깊디깊은/길디긴, not exact event count/duration/length. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 디1 literary adjectival intensity 깊디깊은/길디긴, not exact event count/duration/length. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP26:grammar:07",
@@ -172,16 +172,16 @@
     },
     {
       "taskId": "KP26:production:07",
-      "sha256": "78dd472d35719fd134dc85b480a622bda8e30a2aec7de243bb8b9c198f6f650f",
+      "sha256": "5a07ccd3e375e1cd7c5d0ac1fe3582899a0d0580ded65009549e856c87febcbf",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 노라면 literary ongoing walking/reading evokes memory, not command or present physical sound playback. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 노라면 literary ongoing walking/reading evokes memory, not command or present physical sound playback. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP26:grammar:08",
@@ -198,16 +198,16 @@
     },
     {
       "taskId": "KP26:production:08",
-      "sha256": "819f3d4e08bac15345bfb29949eb5957a8f6fc3c4647c221124b1211a50e51f9",
+      "sha256": "0b0d4f8a43e99855edfc88070ebf06fe24d51e29f350a031c5d4776b31e63d46",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 어 버리다 completed tearing/deletion with explicitly subsequent regret/relief; emotion not mechanically inferred from ending. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 어 버리다 completed tearing/deletion with explicitly subsequent regret/relief; emotion not mechanically inferred from ending. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP26:listening:01",

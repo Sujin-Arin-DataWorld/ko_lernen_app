@@ -46,14 +46,14 @@
     {
       "ko": "맛있다",
       "kind": "culture",
-      "de": "„Masisseo!“ heißt „Lecker!“. Den Ausruf hörst du oft in Mukbang- und Koch-Shows.",
-      "en": "“Masisseo!” means “Delicious!” You will often hear it in mukbang and cooking shows."
+      "de": "Die Wörterbuchform ist 맛있다. In vertrautem Ton ruft man 맛있어! (masisseo, „Lecker!“), etwa in einer Kochsendung.",
+      "en": "The dictionary form is 맛있다. In familiar speech, 맛있어! (masisseo) means “Delicious!” You might hear it on a cooking show."
     },
     {
       "ko": "빨리",
       "kind": "culture",
-      "de": "„Ppalli-ppalli“ heißt „schnell, schnell“. Der Ausdruck wird oft mit dem schnellen Alltagstempo in Korea verbunden.",
-      "en": "“Ppalli-ppalli” means “hurry, hurry.” The phrase is often associated with Korea's fast pace of life."
+      "de": "빨리빨리 heißt „schnell, schnell“. Unter Freunden kann es spielerisch klingen, bei einer Aufforderung an eine fremde Person auch ungeduldig.",
+      "en": "빨리빨리 means “hurry, hurry.” Among friends it can sound playful. Directed at a stranger, it can sound impatient."
     },
     {
       "ko": "김치",
@@ -94,8 +94,8 @@
     {
       "ko": "라면",
       "kind": "culture",
-      "de": "Instant-Ramyeon ist in Korea sehr beliebt und wird oft direkt aus dem Topf gegessen.",
-      "en": "Instant ramyeon is very popular in Korea and is often eaten straight from the pot."
+      "de": "라면 sind Nudeln, die man zum Beispiel als schnelle Mahlzeit zubereitet. Manche essen sie aus dem Topf, andere servieren sie in einer Schüssel.",
+      "en": "라면 are noodles people may prepare for a quick meal. Some eat them from the pot, and others serve them in a bowl."
     },
     {
       "ko": "지하철",
@@ -112,8 +112,8 @@
     {
       "ko": "시험",
       "kind": "culture",
-      "de": "Beim Suneung, der koreanischen Hochschulaufnahmeprüfung, werden während des Englisch-Hörtests Starts und Landungen vorübergehend ausgesetzt. Die Einschränkung betrifft diesen Prüfungsteil, nicht die gesamte Prüfung.",
-      "en": "During the English listening section of the Suneung, Korea’s college entrance exam, takeoffs and landings are temporarily suspended. This restriction applies to that section, not the entire exam."
+      "de": "Beim Suneung im November 2024 wurden während des Englisch-Hörtests reguläre Starts und Landungen kurz ausgesetzt. Für Notfälle und dringende Flüge galt eine Ausnahme.",
+      "en": "During the English listening section of the November 2024 Suneung college entrance exam, regular takeoffs and landings were briefly suspended. Emergency and other urgent flights were exempt."
     },
     {
       "ko": "안녕",
@@ -160,8 +160,8 @@
     {
       "ko": "집",
       "kind": "culture",
-      "de": "Zu Hause zieht man die Schuhe aus. Viele Wohnungen haben Ondol, eine Fußbodenheizung, und der Boden wird oft zum Sitzen genutzt.",
-      "en": "At home, people take off their shoes. Many homes have ondol, an underfloor heating system, and the floor is often used for sitting."
+      "de": "In vielen koreanischen Haushalten bleiben Straßenschuhe im Eingangsbereich. Beim ersten Besuch kannst du fragen, wo du sie abstellen sollst. 온돌 bezeichnet eine Fußbodenheizung.",
+      "en": "In many Korean homes, outdoor shoes are left at the entrance. On a first visit, you can ask where to put yours. 온돌 refers to underfloor heating."
     },
     {
       "ko": "친구",
@@ -190,8 +190,8 @@
     {
       "ko": "보증금",
       "kind": "culture",
-      "de": "Koreanische Mietangebote nennen Kaution und Monatsmiete häufig getrennt. Beträge, Rückzahlung und Nebenkosten gehören in den Vertrag.",
-      "en": "Korean rental listings often separate the deposit from monthly rent. Put the amounts, refund terms, and extra fees in the contract."
+      "de": "보증금 ist hier die Mietkaution. In koreanischen Wohnungsanzeigen stehen Kaution und Monatsmiete oft getrennt. Höhe, Rückzahlung und Nebenkosten hängen vom jeweiligen Mietvertrag ab.",
+      "en": "Here 보증금 means the rental deposit. Korean rental listings often show the deposit and monthly rent separately. Deposit amounts, return terms and additional charges vary by rental agreement."
     },
     {
       "ko": "수습 기간",
@@ -208,7 +208,7 @@
     {
       "ko": "번역 노동",
       "kind": "culture",
-      "de": "Fan-?bersetzungen helfen, koreanische Kultur einem gr??eren Publikum zug?nglich zu machen, k?nnen aber mit unbezahlter Arbeit verbunden sein. Bei Projekten sollten Einwilligung, Nennung, Kontext und Verg?tung gekl?rt werden.",
+      "de": "Fan-Übersetzungen können koreanische Kultur einem größeren Publikum zugänglich machen. Manche Projekte beruhen auf unbezahlter Arbeit. Einwilligung, Namensnennung, Kontext und Vergütung sollten vorab geklärt werden.",
       "en": "Fan translations help Korean culture reach wider audiences, but they may involve unpaid labor. Projects should clarify consent, credit, context, and compensation."
     },
     {

@@ -39,7 +39,9 @@ def assessment(item, number):
     return parts
 
 
-def regular(level):
+def regular(level, standard_practice=None):
+    if standard_practice is None:
+        standard_practice = read_json(CANON / "lessons" / "goal_practice_national.json")
     out = [f"# {level['display']} 수업 원고", "[전체 교재](../README.md)",
            "듣기에서는 진행자가 접힌 대본을 읽어 준다. 학습자가 먼저 답한 뒤 피드백을 연다. "
            "열린 과제에서는 맥락에 맞는 다른 응답도 가능하다.",
@@ -77,8 +79,18 @@ def regular(level):
             out.extend([f"### 1 · {SKILLS[c['skill']]}", copy(c["prompt"]),
                         stimulus(unit["missionSourceKo"], c["skill"] == "listening"),
                         answer(c["sampleAnswerKo"], c["feedback"]),
-                        f"### 2 · {SKILLS[p['skill']]}", copy(p["prompt"]),
-                        answer(p["sampleAnswerKo"], p["feedback"])])
+                        f"### 2 · {SKILLS[p['skill']]}", copy(p["prompt"])])
+            if "sourceKo" in p:
+                out.append(stimulus(p["sourceKo"]))
+            out.append(answer(p["sampleAnswerKo"], p["feedback"]))
+        for item in standard_practice.get(unit["id"], []):
+            out.extend([f"### 표준 성취기준 보충 연습 · {SKILLS[item['skill']]}", copy(item["prompt"])])
+            if item.get("audio"):
+                script = "\n".join(f"{line['speaker']}: {line['textKo']}" for line in item["audio"])
+                out.append(stimulus(script, listen=True))
+            if item["sourceKo"]:
+                out.append(stimulus(item["sourceKo"]))
+            out.append(answer(item["modelKo"], item["feedback"]))
         for review in level["cumulativeReviews"]:
             if review["unitAfter"] == unit["id"]:
                 out.append("### 누적 복습")
@@ -169,9 +181,10 @@ def main():
     intro = read_json(ASSETS / "hangul_l00.json")
     if not args.check:
         BOOKS.mkdir(exist_ok=True)
+    standard_practice = read_json(CANON / "lessons" / "goal_practice_national.json")
     for level in levels:
         path = BOOKS / (level["id"] + ".md")
-        parts = introductory(intro, level) if level["id"] == "L00" else regular(level)
+        parts = introductory(intro, level) if level["id"] == "L00" else regular(level, standard_practice)
         expected = "\n\n".join(parts) + "\n"
         if args.check:
             if not path.is_file() or path.read_text(encoding="utf-8") != expected:

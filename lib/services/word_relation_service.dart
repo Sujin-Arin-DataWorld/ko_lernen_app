@@ -147,9 +147,13 @@ class WordRelationService {
             kind: WordRelationKind.related,
             cluster: cluster,
             answerKo: answer.ko,
-            promptDe: cluster.sourceKo,
-            promptEn: cluster.sourceKo,
-            blocked: {cluster.sourceKo, ...?knownRelations[cluster.sourceKo]},
+            promptDe: answer.de,
+            promptEn: answer.en,
+            blocked: {
+              cluster.sourceKo,
+              ...?knownRelations[cluster.sourceKo],
+              ...cluster.relatedQuizExclusions,
+            },
           ),
         );
       }
@@ -268,14 +272,14 @@ class WordRelationService {
     ]..shuffle(rng);
     final distractors = [...sameKind];
     if (distractors.length < 3) {
-      final extras = <String>[
+      final extras = <String>{
         for (final words in pool.values)
           for (final word in words)
             if (!seed.blocked.contains(word) &&
                 word != seed.answerKo &&
                 !distractors.contains(word))
               word,
-      ]..shuffle(rng);
+      }.toList()..shuffle(rng);
       distractors.addAll(extras);
     }
     if (distractors.length < 3) {

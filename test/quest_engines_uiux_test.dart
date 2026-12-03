@@ -1400,8 +1400,8 @@ void main() {
             viewport: _viewports[2],
           );
 
-          final tile0 = find.byKey(const ValueKey('answer-0'));
-          final tile1 = find.byKey(const ValueKey('answer-1'));
+          final tile0 = find.byType(SoriAnswerTile).first;
+          final tile1 = find.byType(SoriAnswerTile).at(1);
           expect(tile0, findsOneWidget);
           expect(tile1, findsOneWidget);
 
@@ -1436,7 +1436,7 @@ void main() {
           viewport: _viewports[2],
         );
 
-        final tile0 = find.byKey(const ValueKey('answer-0'));
+        final tile0 = find.byType(SoriAnswerTile).first;
         expect(tile0, findsOneWidget);
 
         // 4개 엔진 모두 `content` Column에서 옵션 목록 바로 앞에

@@ -2255,7 +2255,7 @@
       "requirementKeys": [],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "필수·선택·모르는 정보",
@@ -2333,7 +2333,8 @@
             "options": [],
             "acceptedAnswers": [
               "전화번호가 뭐예요?",
-              "죄송해요. 전화번호가 뭐예요?"
+              "죄송해요. 전화번호가 뭐예요?",
+              "전화번호를 알려 주시겠어요?"
             ],
             "rejectedAnswers": [
               "전화번호는 몰라도 괜찮아요."
@@ -2409,7 +2410,8 @@
             "options": [],
             "acceptedAnswers": [
               "이메일 주소가 뭐예요?",
-              "죄송해요. 이메일 주소가 뭐예요?"
+              "죄송해요. 이메일 주소가 뭐예요?",
+              "이메일 주소를 알려 주시겠어요?"
             ],
             "rejectedAnswers": [
               "이메일은 몰라도 괜찮아요."
@@ -2431,7 +2433,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 4,
+      "contentRevision": 5,
       "rubricVersion": 1,
       "title": {
         "ko": "첫 만남에서 다시 묻고 확인하기",
@@ -2454,9 +2456,9 @@
             "id": "repair",
             "kind": "choice",
             "prompt": {
-              "ko": "친구가 다시 물은 것은?",
-              "en": "What did the classmate ask to hear again?",
-              "de": "Was wollte die andere Person noch einmal hören?"
+              "ko": "처음에 다시 말해 달라고 한 정보는 무엇이에요?",
+              "en": "Which piece of information did the listener first ask to hear again?",
+              "de": "Welche Information sollte zuerst wiederholt werden?"
             },
             "required": true,
             "options": [
@@ -2628,9 +2630,9 @@
             "id": "repair",
             "kind": "choice",
             "prompt": {
-              "ko": "친구가 다시 물은 것은?",
-              "en": "What did the classmate ask to hear again?",
-              "de": "Was wollte die andere Person noch einmal hören?"
+              "ko": "처음에 다시 말해 달라고 한 정보는 무엇이에요?",
+              "en": "Which piece of information did the listener first ask to hear again?",
+              "de": "Welche Information sollte zuerst wiederholt werden?"
             },
             "required": true,
             "options": [
@@ -2839,7 +2841,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "이다 문장 만들기",
@@ -2871,7 +2873,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "미나는 의사예요."
+              "미나는 의사예요.",
+              "미나가 의사예요."
             ],
             "rejectedAnswers": [
               "미나는 의사가 아니에요."
@@ -2899,7 +2902,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "준호는 학생이에요."
+              "준호는 학생이에요.",
+              "준호가 학생이에요."
             ],
             "rejectedAnswers": [
               "준호는 선생님이에요."
@@ -2923,7 +2927,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "이 아니다 문장 만들기",
@@ -2955,7 +2959,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "저는 학생이 아니에요."
+              "저는 학생이 아니에요.",
+              "전 학생이 아니에요."
             ],
             "rejectedAnswers": [
               "저는 학생이에요."
@@ -2983,7 +2988,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "저는 의사가 아니에요."
+              "저는 의사가 아니에요.",
+              "제가 의사가 아니에요."
             ],
             "rejectedAnswers": [
               "저는 의사예요."
@@ -3259,7 +3265,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 3,
+      "contentRevision": 4,
       "rubricVersion": 1,
       "title": {
         "ko": "의 문장 만들기",
@@ -3291,7 +3297,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이것은 지아의 가방이에요."
+              "이것은 지아의 가방이에요.",
+              "이건 지아의 가방이에요."
             ],
             "rejectedAnswers": [
               "이것은 제 가방이에요."
@@ -3319,7 +3326,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이것은 현우의 공책이에요."
+              "이것은 현우의 공책이에요.",
+              "이건 현우의 공책이에요."
             ],
             "rejectedAnswers": [
               "이것은 제 공책이에요."
@@ -3343,7 +3351,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "과/와 문장 만들기",
@@ -3375,7 +3383,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "책과 연필이 있어요."
+              "책과 연필이 있어요.",
+              "연필과 책이 있어요."
             ],
             "rejectedAnswers": [
               "책만 있어요."
@@ -3403,7 +3412,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "사과와 빵이 있어요."
+              "사과와 빵이 있어요.",
+              "빵과 사과가 있어요."
             ],
             "rejectedAnswers": [
               "사과만 있어요."
@@ -3511,7 +3521,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "하고 문장 만들기",
@@ -3543,7 +3553,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "빵하고 물이 있어요."
+              "빵하고 물이 있어요.",
+              "물하고 빵이 있어요."
             ],
             "rejectedAnswers": [
               "빵만 있어요."
@@ -3571,7 +3582,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "공책하고 연필이 있어요."
+              "공책하고 연필이 있어요.",
+              "연필하고 공책이 있어요."
             ],
             "rejectedAnswers": [
               "공책만 있어요."
@@ -3595,7 +3607,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-아/어요 문장 만들기",
@@ -3627,7 +3639,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "물이 차가워요."
+              "물이 차가워요.",
+              "물은 차가워요."
             ],
             "rejectedAnswers": [
               "물이 차갑다."
@@ -3655,7 +3668,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "방이 조용해요."
+              "방이 조용해요.",
+              "방은 조용해요."
             ],
             "rejectedAnswers": [
               "방이 조용하다."
@@ -3679,7 +3693,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-습니다/ㅂ니다 문장 만들기",
@@ -3711,7 +3725,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "저는 학생입니다."
+              "저는 학생입니다.",
+              "학생입니다."
             ],
             "rejectedAnswers": [
               "저는 학생입니까?"
@@ -3739,7 +3754,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "저는 의사입니다."
+              "저는 의사입니다.",
+              "의사입니다."
             ],
             "rejectedAnswers": [
               "저는 의사입니까?"

@@ -625,6 +625,7 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
     final lang = Localizations.localeOf(context).languageCode;
     final item = _round[_idx];
     final options = item.options(_roundId * 100 + _idx);
+    final instruction = _workbook ? t.courseClozeMeaningInstruction : t.clozeInstruction;
     final revealed = _picked != null;
     final promptCard = ClozePromptCard(
       item: item,
@@ -674,7 +675,7 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
                           crossAxisAlignment: CrossAxisAlignment.stretch,
                           children: [
                             Text(
-                              t.clozeInstruction,
+                              instruction,
                               style: SoriTextTheme.of(context).meta
                                   .copyWith(color: s.textMuted),
                             ),
@@ -694,7 +695,7 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
                 children: [
                   if (widget.items == null) _levelChrome(t, presentation),
                   Text(
-                    t.clozeInstruction,
+                    instruction,
                     style: SoriTextTheme.of(context).meta
                         .copyWith(color: s.textMuted),
                   ),

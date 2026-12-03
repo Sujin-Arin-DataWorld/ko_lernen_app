@@ -2901,7 +2901,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-음 문장 만들기",
@@ -2926,14 +2926,15 @@
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "지정된 게시문 말끝으로 안내 한 줄을 쓰세요.",
+              "en": "Write a one-line notice using the specified ending.",
+              "de": "Schreibe einen kurzen Hinweis mit der vorgegebenen Endung."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "오늘은 수업이 없음."
+              "오늘은 수업이 없음.",
+              "오늘 수업이 없음."
             ],
             "rejectedAnswers": [
               "오늘은 수업이 있음."
@@ -2954,14 +2955,15 @@
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "지정된 게시문 말끝으로 안내 한 줄을 쓰세요.",
+              "en": "Write a one-line notice using the specified ending.",
+              "de": "Schreibe einen kurzen Hinweis mit der vorgegebenen Endung."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "내일은 모임이 없음."
+              "내일은 모임이 없음.",
+              "내일 모임이 없음."
             ],
             "rejectedAnswers": [
               "내일은 모임이 있음."
@@ -2985,7 +2987,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "께 문장 만들기",
@@ -3017,7 +3019,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "선생님께 편지를 썼어요."
+              "선생님께 편지를 썼어요.",
+              "편지를 선생님께 썼어요."
             ],
             "rejectedAnswers": [
               "선생님께서 편지를 쓰셨어요."
@@ -3045,7 +3048,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "할머니께 선물을 보냈어요."
+              "할머니께 선물을 보냈어요.",
+              "선물을 할머니께 보냈어요."
             ],
             "rejectedAnswers": [
               "할머니께서 선물을 보내셨어요."
@@ -3489,7 +3493,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-네 문장 만들기",
@@ -3521,7 +3525,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "여기가 정말 조용하네요."
+              "여기가 정말 조용하네요.",
+              "여기는 정말 조용하네요."
             ],
             "rejectedAnswers": [
               "여기를 조용하게 하세요."
@@ -3549,7 +3554,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "오늘 정말 춥네요."
+              "오늘 정말 춥네요.",
+              "오늘은 정말 춥네요."
             ],
             "rejectedAnswers": [
               "오늘 춥지 않네요."
@@ -3741,7 +3747,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-지 문장 만들기",
@@ -3773,7 +3779,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "내일 우리 만나지?"
+              "내일 우리 만나지?",
+              "우리 내일 만나지?"
             ],
             "rejectedAnswers": [
               "내일 우리 만나지 말자."
@@ -3801,7 +3808,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "오늘 우리 같이 공부하지?"
+              "오늘 우리 같이 공부하지?",
+              "우리 오늘 같이 공부하지?"
             ],
             "rejectedAnswers": [
               "오늘 우리 같이 공부하지 말자."
@@ -3909,7 +3917,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-을 것1 문장 만들기",
@@ -3934,14 +3942,15 @@
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "지정된 게시문 말끝으로 안내 한 줄을 쓰세요.",
+              "en": "Write a one-line notice using the specified ending.",
+              "de": "Schreibe einen kurzen Hinweis mit der vorgegebenen Endung."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "신청서를 금요일까지 낼 것."
+              "신청서를 금요일까지 낼 것.",
+              "금요일까지 신청서를 낼 것."
             ],
             "rejectedAnswers": [
               "신청서를 금요일까지 낼 것 같음."
@@ -3962,9 +3971,9 @@
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "지정된 게시문 말끝으로 안내 한 줄을 쓰세요.",
+              "en": "Write a one-line notice using the specified ending.",
+              "de": "Schreibe einen kurzen Hinweis mit der vorgegebenen Endung."
             },
             "required": true,
             "options": [],

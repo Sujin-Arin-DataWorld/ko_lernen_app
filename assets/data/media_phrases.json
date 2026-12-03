@@ -11,7 +11,7 @@
       "source_type": "song",
       "source_style": "K-Pop 위로 발라드",
       "grammar_ids": [
-        "grammar_a1_feeling_adj"
+        "grammar_a1_also_particle"
       ],
       "vocab_ids": [],
       "courseUnitId": "a1_12_daily_negation",
@@ -40,17 +40,17 @@
       "level": "A1",
       "korean": "내 말 들어 주세요.",
       "romanization": "nae mal deureo juseyo",
-      "german": "Bitte hör mir zu.",
+      "german": "Bitte hören Sie mir zu.",
       "english": "Please listen to me.",
       "source_type": "song",
       "source_style": "K-Pop 감성",
       "grammar_ids": [
-        "grammar_a1_please_do"
+        "grammar_a1_service_request"
       ],
       "vocab_ids": [],
       "courseUnitId": "a1_08_clarify_repair",
       "conceptIds": [],
-      "context_de": "Jemanden bitten, zuzuhören",
+      "context_de": "Jemanden höflich bitten, zuzuhören",
       "context_en": "Asking someone to listen"
     },
     {
@@ -62,9 +62,7 @@
       "english": "Let's go together",
       "source_type": "song",
       "source_style": "K-Pop 댄스",
-      "grammar_ids": [
-        "grammar_a1_shall_we"
-      ],
+      "grammar_ids": [],
       "vocab_ids": [],
       "courseUnitId": "a1_06_transport_directions",
       "conceptIds": [],
@@ -81,7 +79,7 @@
       "source_type": "song",
       "source_style": "K-Pop 위로곡",
       "grammar_ids": [
-        "grammar_a1_feeling_adj"
+        "grammar_a1_polite_prohibition"
       ],
       "vocab_ids": [],
       "courseUnitId": "a1_12_daily_negation",
@@ -99,7 +97,7 @@
       "source_type": "song",
       "source_style": "K-Pop 그리움",
       "grammar_ids": [
-        "grammar_a1_want_to"
+        "grammar_a1_want"
       ],
       "vocab_ids": [],
       "courseUnitId": "a1_12_daily_negation",
@@ -152,8 +150,8 @@
       "vocab_ids": [],
       "courseUnitId": "a1_01_greetings_hangul",
       "conceptIds": [],
-      "context_de": "Typisch koreanische Begrüßung — zeigt Fürsorge",
-      "context_en": "Typical Korean greeting — shows care"
+      "context_de": "Unter Vertrauten eine Frage nach der Mahlzeit oder ein fürsorglicher Gruß.",
+      "context_en": "Among people who know each other, a question about a meal or a greeting that shows care."
     },
     {
       "id": "media_010",
@@ -180,9 +178,7 @@
       "english": "Where are you going?",
       "source_type": "drama",
       "source_style": "K-Drama 일상 대화",
-      "grammar_ids": [
-        "grammar_a1_where_is"
-      ],
+      "grammar_ids": [],
       "vocab_ids": [],
       "courseUnitId": "a1_06_transport_directions",
       "conceptIds": [],
@@ -280,9 +276,7 @@
       "english": "The weather is nice today",
       "source_type": "drama",
       "source_style": "K-Drama 일상",
-      "grammar_ids": [
-        "grammar_a1_weather_come"
-      ],
+      "grammar_ids": [],
       "vocab_ids": [],
       "courseUnitId": "a1_09_home_daily_life",
       "conceptIds": [],
@@ -299,7 +293,7 @@
       "source_type": "drama",
       "source_style": "K-Drama 연애",
       "grammar_ids": [
-        "grammar_a1_want_to"
+        "grammar_a1_want"
       ],
       "vocab_ids": [],
       "courseUnitId": "a1_04_order_request_object",
@@ -316,9 +310,7 @@
       "english": "Thanks, really",
       "source_type": "drama",
       "source_style": "K-Drama 우정",
-      "grammar_ids": [
-        "grammar_a1_really_question"
-      ],
+      "grammar_ids": [],
       "vocab_ids": [],
       "courseUnitId": "a1_01_greetings_hangul",
       "conceptIds": [],
@@ -334,9 +326,7 @@
       "english": "I'm really happy right now",
       "source_type": "song",
       "source_style": "K-Pop 행복",
-      "grammar_ids": [
-        "grammar_a1_feeling_adj"
-      ],
+      "grammar_ids": [],
       "vocab_ids": [],
       "courseUnitId": "a1_12_daily_negation",
       "conceptIds": [],
@@ -353,7 +343,7 @@
       "source_type": "song",
       "source_style": "K-Pop 사랑",
       "grammar_ids": [
-        "grammar_a2_if_when"
+        "grammar_a2_prohibition"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_03_chat_relationships",
@@ -371,7 +361,7 @@
       "source_type": "song",
       "source_style": "K-Pop 극복",
       "grammar_ids": [
-        "grammar_a2_can_cannot"
+        "grammar_a2_ability"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_04_feelings_health",
@@ -436,9 +426,7 @@
       "english": "Sorry, it was my fault",
       "source_type": "drama",
       "source_style": "K-Drama 갈등 해결",
-      "grammar_ids": [
-        "grammar_a2_banmal_base"
-      ],
+      "grammar_ids": [],
       "vocab_ids": [],
       "courseUnitId": "a2_03_chat_relationships",
       "conceptIds": [],
@@ -487,7 +475,7 @@
       "source_type": "drama",
       "source_style": "K-Drama 직장",
       "grammar_ids": [
-        "grammar_a2_banmal_base"
+        "grammar_a2_irregular_eu"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_06_study_work",
@@ -505,8 +493,8 @@
       "source_type": "drama",
       "source_style": "K-Drama 먹방",
       "grammar_ids": [
-        "grammar_a2_because_nikka",
-        "grammar_a2_experience"
+        "grammar_a2_cause_nikka",
+        "grammar_a2_try_experience"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_05_delivery_services",
@@ -523,9 +511,7 @@
       "english": "We don't have secrets between us",
       "source_type": "drama",
       "source_style": "K-Drama 우정/연애",
-      "grammar_ids": [
-        "grammar_a2_reminder"
-      ],
+      "grammar_ids": [],
       "vocab_ids": [],
       "courseUnitId": "a2_03_chat_relationships",
       "conceptIds": [],
@@ -542,7 +528,7 @@
       "source_type": "song",
       "source_style": "K-Pop 신나는",
       "grammar_ids": [
-        "grammar_a2_if_when"
+        "grammar_a2_conditional"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_02_plans_proposals",
@@ -555,7 +541,7 @@
       "level": "A2",
       "korean": "언젠가 꼭 만나자",
       "romanization": "eonjenga kkok mannaja",
-      "german": "Wir müssen uns unbedingt mal wiedersehen!",
+      "german": "Wir sollten uns irgendwann unbedingt treffen!",
       "english": "Let's meet someday for sure",
       "source_type": "song",
       "source_style": "K-Pop 그리움",
@@ -563,7 +549,7 @@
       "vocab_ids": [],
       "courseUnitId": "a2_02_plans_proposals",
       "conceptIds": [],
-      "context_de": "Einem Fernfreund Wiedersehen versprechen",
+      "context_de": "Einem weit entfernt lebenden Freund ein Treffen in Aussicht stellen",
       "context_en": "Promising a long-distance friend to meet"
     },
     {
@@ -575,9 +561,7 @@
       "english": "Oppa, I'm hungry",
       "source_type": "drama",
       "source_style": "K-Drama 가족/친밀한 대화",
-      "grammar_ids": [
-        "grammar_a2_banmal_base"
-      ],
+      "grammar_ids": [],
       "vocab_ids": [],
       "courseUnitId": "a2_03_chat_relationships",
       "conceptIds": [],
@@ -594,7 +578,7 @@
       "source_type": "drama",
       "source_style": "K-Drama 갈등",
       "grammar_ids": [
-        "grammar_a2_reminder"
+        "grammar_b1_indirect_command"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_03_chat_relationships",
@@ -612,7 +596,7 @@
       "source_type": "drama",
       "source_style": "K-Drama 학교",
       "grammar_ids": [
-        "grammar_a2_background_reason"
+        "grammar_b1_explanatory_reason"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_06_study_work",
@@ -630,7 +614,8 @@
       "source_type": "drama",
       "source_style": "K-Drama 데이트",
       "grammar_ids": [
-        "grammar_a2_wanna"
+        "grammar_a1_motion_purpose",
+        "grammar_a2_preference_question"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_02_plans_proposals",
@@ -648,7 +633,7 @@
       "source_type": "drama",
       "source_style": "K-Drama 먹방",
       "grammar_ids": [
-        "grammar_a2_confirmation_tag"
+        "grammar_a2_tag_confirmation"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_05_delivery_services",
@@ -666,7 +651,7 @@
       "source_type": "drama",
       "source_style": "K-Drama 일상",
       "grammar_ids": [
-        "grammar_a2_progressive_form"
+        "grammar_a2_progressive"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_03_chat_relationships",
@@ -684,7 +669,7 @@
       "source_type": "song",
       "source_style": "K-Pop 감성 발라드",
       "grammar_ids": [
-        "grammar_a2_if_when"
+        "grammar_a2_conditional"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_04_feelings_health",
@@ -711,8 +696,8 @@
     {
       "id": "media_042",
       "level": "A1",
-      "korean": "다 잘 될 거야",
-      "romanization": "da jal dwel geoya",
+      "korean": "다 잘될 거야",
+      "romanization": "da jaldwel geoya",
       "german": "Alles wird gut",
       "english": "Everything will be fine",
       "source_type": "song",
@@ -734,13 +719,13 @@
       "source_type": "drama",
       "source_style": "K-Drama 일상",
       "grammar_ids": [
-        "grammar_a1_want_to"
+        "grammar_a1_want"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_02_plans_proposals",
       "conceptIds": [],
       "context_de": "Nach der Arbeit Gelüste äußern",
-      "context_en": "Craving after work"
+      "context_en": "Craving fried chicken and beer after work"
     },
     {
       "id": "media_044",
@@ -755,8 +740,8 @@
       "vocab_ids": [],
       "courseUnitId": "a2_02_plans_proposals",
       "conceptIds": [],
-      "context_de": "Beim gemeinsamen Anstoßen",
-      "context_en": "Toasting together"
+      "context_de": "Beim gemeinsamen Anstoßen gilt der Trinkspruch hier der versammelten Runde.",
+      "context_en": "Here the group is toasting everyone present."
     },
     {
       "id": "media_045",
@@ -767,9 +752,7 @@
       "english": "What have you been up to lately?",
       "source_type": "drama",
       "source_style": "K-Drama 재회",
-      "grammar_ids": [
-        "grammar_a2_progressive_form"
-      ],
+      "grammar_ids": [],
       "vocab_ids": [],
       "courseUnitId": "a2_03_chat_relationships",
       "conceptIds": [],
@@ -811,20 +794,20 @@
     {
       "id": "media_048",
       "level": "A2",
-      "korean": "한잔 할래?",
-      "romanization": "hanjan hallae?",
+      "korean": "한잔할래?",
+      "romanization": "hanjanhallae?",
       "german": "Lust auf einen Drink?",
       "english": "Want a drink?",
       "source_type": "drama",
       "source_style": "K-Drama 회식/연애",
       "grammar_ids": [
-        "grammar_a2_wanna"
+        "grammar_a2_preference_question"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_02_plans_proposals",
       "conceptIds": [],
-      "context_de": "Jemanden locker zum Trinken einladen",
-      "context_en": "Casually inviting someone for drinks"
+      "context_de": "Unter Erwachsenen eine lockere Einladung auf einen Drink. Eine mögliche Antwort ist 오늘은 안 마실래 (Heute möchte ich nichts trinken).",
+      "context_en": "A casual invitation for a drink between adults. One possible reply is 오늘은 안 마실래 (I’d rather not drink today)."
     },
     {
       "id": "media_049",
@@ -884,7 +867,7 @@
       "source_type": "song",
       "source_style": "K-Pop 설렘",
       "grammar_ids": [
-        "grammar_a2_if_when"
+        "grammar_a2_conditional"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_03_chat_relationships",
@@ -902,7 +885,7 @@
       "source_type": "drama",
       "source_style": "K-Drama 이별 후",
       "grammar_ids": [
-        "grammar_a2_banmal_base"
+        "grammar_a1_also_particle"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_03_chat_relationships",
@@ -952,7 +935,8 @@
       "source_type": "song",
       "source_style": "힙합 리얼",
       "grammar_ids": [
-        "grammar_a2_if_when"
+        "grammar_a2_conditional",
+        "grammar_b1_even_if_light"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_04_feelings_health",
@@ -1001,9 +985,7 @@
       "english": "Oh really? Awesome!",
       "source_type": "drama",
       "source_style": "K-Drama 리액션",
-      "grammar_ids": [
-        "grammar_a1_really_question"
-      ],
+      "grammar_ids": [],
       "vocab_ids": [],
       "courseUnitId": "a1_08_clarify_repair",
       "conceptIds": [],
@@ -1020,7 +1002,7 @@
       "source_type": "drama",
       "source_style": "K-Drama 부러움",
       "grammar_ids": [
-        "grammar_a2_if_when"
+        "grammar_b1_wish"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_04_feelings_health",
@@ -1054,7 +1036,7 @@
       "source_type": "song",
       "source_style": "K-Pop 팬 감성",
       "grammar_ids": [
-        "grammar_a2_if_when"
+        "grammar_a2_conditional"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_04_feelings_health",
@@ -1072,13 +1054,13 @@
       "source_type": "drama",
       "source_style": "K-Drama 명절",
       "grammar_ids": [
-        "grammar_a2_banmal_base"
+        "grammar_a1_short_negation"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_01_haeyo_transition",
       "conceptIds": [],
-      "context_de": "Typische Frage vor den Feiertagen",
-      "context_en": "Typical question before holidays"
+      "context_de": "Eine vertraute Person fragt vor Chuseok nach Reiseplänen. Eine mögliche Antwort ist 이번에는 집에 있을 거야 (Diesmal bleibe ich zu Hause).",
+      "context_en": "Someone familiar asks about travel plans before Chuseok. One possible reply is 이번에는 집에 있을 거야 (I’ll stay home this time)."
     },
     {
       "id": "media_064",
@@ -1109,8 +1091,8 @@
       "vocab_ids": [],
       "courseUnitId": "a2_04_feelings_health",
       "conceptIds": [],
-      "context_de": "Einem Arzt oder Freund von Schlafproblemen erzählen",
-      "context_en": "Telling a doctor or friend about sleep problems"
+      "context_de": "Einer vertrauten Person von Schlafproblemen erzählen. In der Sprechstunde passt 요즘 잠을 잘 못 자요.",
+      "context_en": "Telling a close friend about sleep problems. At an appointment, 요즘 잠을 잘 못 자요 uses polite speech."
     },
     {
       "id": "media_066",
@@ -1163,14 +1145,14 @@
     {
       "id": "media_069",
       "level": "A2",
-      "korean": "SNS 이름 물어봐도 돼요?",
-      "romanization": "SNS ireum mureobwaedo dwaeyo?",
-      "german": "Darf ich nach Ihrem Namen in den sozialen Medien fragen?",
-      "english": "May I ask for your name on social media?",
+      "korean": "SNS 아이디를 물어봐도 돼요?",
+      "romanization": "SNS aidireul mureobwado dwaeyo?",
+      "german": "Darf ich nach Ihrem Benutzernamen in den sozialen Medien fragen?",
+      "english": "May I ask for your social media username?",
       "source_type": "drama",
       "source_style": "K-Drama 연애/소개팅",
       "grammar_ids": [
-        "grammar_a2_can_cannot"
+        "grammar_a2_permission"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_03_chat_relationships",
@@ -1188,7 +1170,7 @@
       "source_type": "drama",
       "source_style": "K-Drama 카페/직장",
       "grammar_ids": [
-        "grammar_a1_exist_have"
+        "grammar_b1_honorific_si"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_05_delivery_services",
@@ -1232,19 +1214,19 @@
       "id": "media_073",
       "level": "A2",
       "korean": "오늘 뭐 먹을까? 배달 시킬까?",
-      "romanization": "oneul mwo meogeulkka? baedal sikkilkka?",
+      "romanization": "oneul mwo meogeulkka? baedal sikilkka?",
       "german": "Was essen wir heute? Sollen wir bestellen?",
       "english": "What should we eat today? Should we order delivery?",
       "source_type": "drama",
       "source_style": "K-Drama 일상",
       "grammar_ids": [
-        "grammar_a1_shall_we"
+        "grammar_a2_polite_proposal"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_05_delivery_services",
       "conceptIds": [],
-      "context_de": "Typische Alltagsentscheidung in Korea",
-      "context_en": "Typical everyday decision in Korea"
+      "context_de": "Gemeinsam entscheiden, was man essen möchte.",
+      "context_en": "Deciding together what to eat."
     },
     {
       "id": "media_074",
@@ -1256,7 +1238,7 @@
       "source_type": "drama",
       "source_style": "K-Drama 우정",
       "grammar_ids": [
-        "grammar_a2_confirmation_tag"
+        "grammar_a2_promise"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_03_chat_relationships",
@@ -1273,9 +1255,7 @@
       "english": "This song is good",
       "source_type": "song",
       "source_style": "K-Pop 일상 감상",
-      "grammar_ids": [
-        "grammar_a1_feeling_adj"
-      ],
+      "grammar_ids": [],
       "vocab_ids": [],
       "courseUnitId": "a1_12_daily_negation",
       "conceptIds": [],
@@ -1292,7 +1272,7 @@
       "source_type": "drama",
       "source_style": "K-Drama 회식",
       "grammar_ids": [
-        "grammar_a1_shall_we"
+        "grammar_a2_polite_proposal"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_02_plans_proposals",
@@ -1310,13 +1290,14 @@
       "source_type": "drama",
       "source_style": "메타 — K-Drama 팬 공감",
       "grammar_ids": [
-        "grammar_a2_because_nikka"
+        "grammar_a2_cause_nikka",
+        "grammar_a1_want"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_01_haeyo_transition",
       "conceptIds": [],
-      "context_de": "Den eigenen Lerngrund teilen — relatabel für die Zielgruppe",
-      "context_en": "Sharing your reason for learning — relatable for the audience"
+      "context_de": "Ein Fan erzählt, wie das Interesse an Koreanisch entstanden ist.",
+      "context_en": "A fan explains what got them interested in learning Korean."
     },
     {
       "id": "media_078",
@@ -1360,7 +1341,7 @@
       "source_type": "drama",
       "source_style": "K-Drama 일상",
       "grammar_ids": [
-        "grammar_a2_wanna"
+        "grammar_a2_preference_question"
       ],
       "vocab_ids": [],
       "courseUnitId": "a2_08_home_money",
@@ -1515,7 +1496,7 @@
     {
       "id": "media_089",
       "level": "B2",
-      "korean": "회사는 지원자에게 사람의 재검토를 요청할 방법을 알려 줬습니다.",
+      "korean": "회사는 지원자들이 어떻게 담당자에게 재검토를 요청할 수 있는지 안내했습니다.",
       "romanization": "",
       "german": "Das Unternehmen erklärte den Bewerbenden, wie sie eine menschliche Nachprüfung beantragen können.",
       "english": "The company told applicants how to request human review.",
@@ -1643,8 +1624,8 @@
       "level": "B2",
       "korean": "조회수가 같아도 댓글과 행사 참여 방식은 지역마다 다를 수 있습니다.",
       "romanization": "",
-      "german": "Bei gleichen Aufrufzahlen kann sich die Form der Beteiligung je nach Region unterscheiden.",
-      "english": "Even with the same view counts, the form of participation can vary by region.",
+      "german": "Auch bei gleichen Aufrufzahlen können sich die Art der Kommentare und die Beteiligung an Veranstaltungen von Region zu Region unterscheiden.",
+      "english": "Even when view counts are the same, how people comment and take part in events can vary by region.",
       "source_type": "original",
       "source_style": "시사 토론",
       "grammar_ids": [],
@@ -1695,10 +1676,10 @@
     {
       "id": "media_099",
       "level": "C1",
-      "korean": "일자리 수요와 지역의 정착 역량을 같은 계획에서 검토해야 합니다.",
+      "korean": "인력 수요와 지역의 정착 지원 역량을 같은 계획에서 검토해야 합니다.",
       "romanization": "",
-      "german": "Arbeitskräftenachfrage und regionale Aufnahmekapazität müssen im selben Plan geprüft werden.",
-      "english": "Labor demand and local settlement capacity need to be considered in the same plan.",
+      "german": "Der Personalbedarf und die Möglichkeiten der Region, Zugezogene beim Ankommen zu unterstützen, müssen gemeinsam geplant werden.",
+      "english": "The plan needs to consider both demand for workers and the region’s ability to support people settling there.",
       "source_type": "original",
       "source_style": "다큐멘터리",
       "grammar_ids": [],
@@ -1806,7 +1787,7 @@
       "korean": "결과가 빨라도 설명과 이의 제기가 막혀 있으면 절차의 정당성이 약합니다.",
       "romanization": "",
       "german": "Auch wenn ein Ergebnis schnell vorliegt, ist die Legitimität des Verfahrens geschwächt, wenn Erklärungen und Widerspruchsmöglichkeiten versperrt sind.",
-      "english": "Even a quick result has weak procedural legitimacy if explanations and opportunities to appeal are blocked.",
+      "english": "Even if it delivers a quick result, the process lacks legitimacy when explanations and opportunities to appeal are blocked.",
       "source_type": "original",
       "source_style": "인터뷰",
       "grammar_ids": [],
@@ -2310,7 +2291,7 @@
       "korean": "자동화된 판단 뒤에도 책임 있는 담당자에게 질문할 수 있어야 합니다.",
       "romanization": "",
       "german": "Auch nach einer automatisierten Entscheidung muss eine verantwortliche Person ansprechbar sein.",
-      "english": "People should still be able to question an accountable person after an automated decision.",
+      "english": "People should still be able to ask the person responsible for an explanation after an automated decision.",
       "source_type": "original",
       "source_style": "기술·문화 팟캐스트",
       "grammar_ids": [],

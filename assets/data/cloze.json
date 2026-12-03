@@ -16,9 +16,9 @@
     {
       "id": "cloze_a1_0001",
       "level": "a1",
-      "sentenceKo": "＿＿＿ 틀려요.",
+      "sentenceKo": "＿＿＿, 틀려요.",
       "answer": "아니요",
-      "fullKo": "아니요 틀려요.",
+      "fullKo": "아니요, 틀려요.",
       "de": "Nein, das ist falsch.",
       "en": "No, that's wrong.",
       "distractors": [
@@ -46,15 +46,15 @@
     {
       "id": "cloze_a1_0003",
       "level": "a1",
-      "sentenceKo": "＿＿＿가 몇 살이에요?",
+      "sentenceKo": "여기에 ＿＿＿를 써요.",
       "answer": "나이",
-      "fullKo": "나이가 몇 살이에요?",
-      "de": "Wie alt bist du?",
-      "en": "How old are you?",
+      "fullKo": "여기에 나이를 써요.",
+      "de": "Hier trage ich mein Alter ein.",
+      "en": "I write my age here.",
       "distractors": [
-        "거기",
-        "아버지",
-        "여자친구"
+        "주소",
+        "전화번호",
+        "키"
       ],
       "topic": "Person"
     },
@@ -91,15 +91,15 @@
     {
       "id": "cloze_a1_0006",
       "level": "a1",
-      "sentenceKo": "＿＿＿ 감사합니다.",
+      "sentenceKo": "＿＿＿, 감사합니다.",
       "answer": "선생님",
-      "fullKo": "선생님 감사합니다.",
-      "de": "Danke schön.",
-      "en": "Thank you.",
+      "fullKo": "선생님, 감사합니다.",
+      "de": "Vielen Dank! (zu einer Lehrkraft)",
+      "en": "Thank you! (to a teacher)",
       "distractors": [
-        "여섯",
-        "옆",
-        "형"
+        "친구야",
+        "할아버지",
+        "이모"
       ],
       "topic": "Person"
     },
@@ -112,9 +112,9 @@
       "de": "Das ist mein Freund.",
       "en": "This is my friend.",
       "distractors": [
-        "돕다",
-        "마시다",
-        "한테"
+        "이모",
+        "누나",
+        "동료"
       ],
       "topic": "Beziehungen"
     },
@@ -127,9 +127,9 @@
       "de": "Ich habe einen Freund.",
       "en": "I have a boyfriend.",
       "distractors": [
-        "알다",
-        "팔다",
-        "한테"
+        "이모",
+        "누나",
+        "언니"
       ],
       "topic": "Beziehungen"
     },
@@ -142,9 +142,9 @@
       "de": "Ich habe eine Freundin.",
       "en": "I have a girlfriend.",
       "distractors": [
-        "돕다",
-        "빌리다",
-        "와"
+        "이모",
+        "고모",
+        "누나"
       ],
       "topic": "Beziehungen"
     },
@@ -202,9 +202,9 @@
       "de": "Haben Sie ein Handy?",
       "en": "Do you have a phone?",
       "distractors": [
-        "타다",
-        "마시다",
-        "으로"
+        "공책",
+        "연필",
+        "지갑"
       ],
       "topic": "Technologie"
     },
@@ -259,7 +259,7 @@
       "sentenceKo": "＿＿＿ 어디 갔어요?",
       "answer": "어제",
       "fullKo": "어제 어디 갔어요?",
-      "de": "Wo waren Sie gestern?",
+      "de": "Wohin sind Sie gestern gegangen?",
       "en": "Where did you go yesterday?",
       "distractors": [
         "내일",
@@ -277,9 +277,9 @@
       "de": "Mein Vater ist zu Hause.",
       "en": "My father is at home.",
       "distractors": [
-        "오다",
-        "모르다",
-        "과"
+        "이모",
+        "고모",
+        "누나"
       ],
       "topic": "Familie"
     },
@@ -292,18 +292,18 @@
       "de": "Ich rufe meine Mutter an.",
       "en": "I call my mother.",
       "distractors": [
-        "아래",
-        "빨간색",
-        "엄마"
+        "이모",
+        "삼촌",
+        "친구"
       ],
       "topic": "Familie"
     },
     {
       "id": "cloze_a1_0020",
       "level": "a1",
-      "sentenceKo": "＿＿＿ 사랑해요.",
+      "sentenceKo": "＿＿＿, 사랑해요.",
       "answer": "아빠",
-      "fullKo": "아빠 사랑해요.",
+      "fullKo": "아빠, 사랑해요.",
       "de": "Ich liebe dich, Papa.",
       "en": "I love you, Dad.",
       "distractors": [
@@ -316,15 +316,15 @@
     {
       "id": "cloze_a1_0021",
       "level": "a1",
-      "sentenceKo": "＿＿＿ 어디 있어요?",
+      "sentenceKo": "＿＿＿, 어디 있어요?",
       "answer": "엄마",
-      "fullKo": "엄마 어디 있어요?",
+      "fullKo": "엄마, 어디 있어요?",
       "de": "Wo bist du, Mama?",
       "en": "Where are you, Mom?",
       "distractors": [
-        "모르다",
-        "쓰다",
-        "와"
+        "아빠",
+        "선생님",
+        "이모"
       ],
       "topic": "Familie"
     },
@@ -337,9 +337,9 @@
       "de": "Mein älterer Bruder ist toll.",
       "en": "My older brother is cool.",
       "distractors": [
-        "가다",
-        "오다",
-        "에서"
+        "언니",
+        "아빠",
+        "누나"
       ],
       "topic": "Familie"
     },
@@ -472,9 +472,9 @@
       "de": "Ich mag Rot.",
       "en": "I like red.",
       "distractors": [
-        "모르다",
-        "가다",
-        "에게"
+        "초록색",
+        "노란색",
+        "검은색"
       ],
       "topic": "Farben"
     },
@@ -577,9 +577,9 @@
       "de": "Magst du Fisch?",
       "en": "Do you like fish?",
       "distractors": [
-        "다니다",
-        "고르다",
-        "한테"
+        "빵",
+        "콩",
+        "볶음밥"
       ],
       "topic": "Essen & Trinken"
     },
@@ -607,9 +607,9 @@
       "de": "Das Obst ist lecker.",
       "en": "The fruit is delicious.",
       "distractors": [
-        "끝나다",
-        "고르다",
-        "에서"
+        "밥",
+        "국",
+        "빵"
       ],
       "topic": "Essen & Trinken"
     },
@@ -967,9 +967,9 @@
       "de": "Welche Jahreszeit magst du?",
       "en": "Which season do you like?",
       "distractors": [
-        "먹다",
-        "돕다",
-        "와"
+        "색깔",
+        "음식",
+        "운동"
       ],
       "topic": "Wetter"
     },
@@ -997,9 +997,9 @@
       "de": "Das Herbstlaub ist schön.",
       "en": "The autumn leaves are beautiful.",
       "distractors": [
-        "알다",
-        "타다",
-        "과"
+        "여름",
+        "봄",
+        "겨울"
       ],
       "topic": "Wetter"
     },
@@ -1024,8 +1024,8 @@
       "sentenceKo": "＿＿＿에 가요.",
       "answer": "병원",
       "fullKo": "병원에 가요.",
-      "de": "Ich geh zum Arzt.",
-      "en": "I'm going to the doctor.",
+      "de": "Ich gehe ins Krankenhaus.",
+      "en": "I'm going to the hospital.",
       "distractors": [
         "중학생",
         "비행기",
@@ -1084,7 +1084,7 @@
       "sentenceKo": "＿＿＿을 가요.",
       "answer": "여행",
       "fullKo": "여행을 가요.",
-      "de": "Ich fahre in den Urlaub.",
+      "de": "Ich mache eine Reise.",
       "en": "I'm going on a trip.",
       "distractors": [
         "지갑",
@@ -1162,9 +1162,9 @@
       "de": "Morgen habe ich eine Prüfung.",
       "en": "I have an exam tomorrow.",
       "distractors": [
-        "자다",
-        "모르다",
-        "와"
+        "수업",
+        "약속",
+        "모임"
       ],
       "topic": "Bildung"
     },
@@ -1192,9 +1192,9 @@
       "de": "Meine Noten sind gut.",
       "en": "My grades are good.",
       "distractors": [
-        "읽다",
-        "오다",
-        "에게"
+        "출석률",
+        "기억력",
+        "집중력"
       ],
       "topic": "Bildung"
     },
@@ -1222,9 +1222,9 @@
       "de": "Ich habe ein Meeting.",
       "en": "I have a meeting.",
       "distractors": [
-        "먹다",
-        "보다",
-        "한테"
+        "발표",
+        "축제",
+        "파티"
       ],
       "topic": "Beruf"
     },
@@ -1342,9 +1342,9 @@
       "de": "Ich habe keine Geldbörse.",
       "en": "I don't have a wallet.",
       "distractors": [
-        "고르다",
-        "입다",
-        "으로"
+        "책",
+        "옷",
+        "연필"
       ],
       "topic": "Alltag"
     },
@@ -1372,9 +1372,9 @@
       "de": "Hast du einen Regenschirm?",
       "en": "Do you have an umbrella?",
       "distractors": [
-        "빌리다",
-        "읽다",
-        "에게"
+        "수건",
+        "장갑",
+        "물병"
       ],
       "topic": "Wetter"
     },
@@ -1387,9 +1387,9 @@
       "de": "Wie viel kostet das?",
       "en": "How much is this?",
       "distractors": [
-        "먹다",
-        "쓰다",
-        "와"
+        "누구 거",
+        "어느 나라 화폐",
+        "무슨 재료"
       ],
       "topic": "Einkaufen"
     },
@@ -1402,9 +1402,9 @@
       "de": "Gibt es einen Rabatt?",
       "en": "Is there a discount?",
       "distractors": [
-        "오다",
-        "읽다",
-        "에게"
+        "적립금",
+        "예약금",
+        "보증금"
       ],
       "topic": "Einkaufen"
     },
@@ -1447,9 +1447,9 @@
       "de": "Das ist wirklich lecker!",
       "en": "It's really delicious!",
       "distractors": [
-        "읽다",
-        "가다",
-        "에게"
+        "가끔",
+        "예전보다",
+        "의외로"
       ],
       "topic": "Alltag"
     },
@@ -1462,9 +1462,9 @@
       "de": "Es ist zu heiß.",
       "en": "It's too hot.",
       "distractors": [
-        "끝나다",
-        "알다",
-        "과"
+        "덜",
+        "조금",
+        "아직도"
       ],
       "topic": "Alltag"
     },
@@ -1477,9 +1477,9 @@
       "de": "Noch ein bisschen mehr bitte.",
       "en": "A little more, please.",
       "distractors": [
-        "자다",
-        "팔다",
-        "에서"
+        "많이",
+        "훨씬",
+        "두 배로"
       ],
       "topic": "Alltag"
     },
@@ -1492,9 +1492,9 @@
       "de": "Ich habe viel gegessen.",
       "en": "I ate a lot.",
       "distractors": [
-        "가다",
-        "고르다",
-        "한테"
+        "조금",
+        "천천히",
+        "일찍"
       ],
       "topic": "Alltag"
     },
@@ -1507,9 +1507,9 @@
       "de": "Ich wohne alleine.",
       "en": "I live alone.",
       "distractors": [
-        "입다",
-        "읽다",
-        "랑"
+        "함께",
+        "가끔",
+        "멀리"
       ],
       "topic": "Alltag"
     },
@@ -1522,9 +1522,9 @@
       "de": "Lass uns zusammen gehen.",
       "en": "Let's go together.",
       "distractors": [
-        "다니다",
-        "알다",
-        "과"
+        "먼저",
+        "따로",
+        "나중에"
       ],
       "topic": "Alltag"
     },
@@ -1627,9 +1627,9 @@
       "de": "Gibt es eine gute Methode?",
       "en": "Is there a good way?",
       "distractors": [
-        "먹다",
-        "빌리다",
-        "와"
+        "조건",
+        "규칙",
+        "비용"
       ],
       "topic": "Alltag"
     },
@@ -1642,9 +1642,9 @@
       "de": "Gibt es ein Problem?",
       "en": "Is there a problem?",
       "distractors": [
-        "빌리다",
-        "끝나다",
-        "랑"
+        "변화",
+        "기회",
+        "회의"
       ],
       "topic": "Alltag"
     },
@@ -1657,9 +1657,9 @@
       "de": "Interessierst du dich für Politik?",
       "en": "Are you interested in politics?",
       "distractors": [
-        "빌리다",
-        "쓰다",
-        "과"
+        "운동",
+        "요리",
+        "역사"
       ],
       "topic": "Gesellschaft"
     },
@@ -1669,7 +1669,7 @@
       "sentenceKo": "＿＿＿가 어려워요.",
       "answer": "경제",
       "fullKo": "경제가 어려워요.",
-      "de": "Die Wirtschaft ist schwierig.",
+      "de": "Die Wirtschaft steckt in Schwierigkeiten.",
       "en": "The economy is struggling.",
       "distractors": [
         "스트레스",
@@ -1756,15 +1756,15 @@
     {
       "id": "cloze_b1_0016",
       "level": "b1",
-      "sentenceKo": "좋은 ＿＿＿예요.",
-      "answer": "기회",
+      "sentenceKo": "좋은 ＿＿＿.",
+      "answer": "기회예요",
       "fullKo": "좋은 기회예요.",
       "de": "Das ist eine gute Gelegenheit.",
       "en": "This is a good opportunity.",
       "distractors": [
-        "자다",
-        "다니다",
-        "으로"
+        "소식이에요",
+        "경험이에요",
+        "제안이에요"
       ],
       "topic": "Motivation"
     },
@@ -1822,9 +1822,9 @@
       "de": "Das Ergebnis ist gut.",
       "en": "The result is good.",
       "distractors": [
-        "끝나다",
-        "입다",
-        "랑"
+        "속도",
+        "날씨",
+        "기회"
       ],
       "topic": "Alltag"
     },
@@ -1912,9 +1912,9 @@
       "de": "Letztendlich hat es geklappt.",
       "en": "In the end, it worked out.",
       "distractors": [
-        "오다",
-        "가다",
-        "과"
+        "뜻밖에도",
+        "단번에",
+        "손쉽게"
       ],
       "topic": "Alltag"
     },
@@ -1927,9 +1927,9 @@
       "de": "Es hat mir eher geholfen.",
       "en": "It helped me, if anything.",
       "distractors": [
-        "팔다",
-        "읽다",
-        "한테"
+        "가끔",
+        "나중에",
+        "조금씩"
       ],
       "topic": "Alltag"
     },
@@ -1942,9 +1942,9 @@
       "de": "Außerdem ist es auch lecker.",
       "en": "On top of that, it's tasty too.",
       "distractors": [
-        "먹다",
-        "가다",
-        "랑"
+        "그래서",
+        "반대로",
+        "하지만"
       ],
       "topic": "Alltag"
     },
@@ -1957,9 +1957,9 @@
       "de": "Daher muss man vorsichtig sein.",
       "en": "Therefore, one must be careful.",
       "distractors": [
-        "쓰다",
-        "읽다",
-        "와"
+        "그렇지만",
+        "예를 들어",
+        "반대로"
       ],
       "topic": "Alltag"
     },
@@ -1972,9 +1972,9 @@
       "de": "Ich mag besonders koreanisches Essen.",
       "en": "I especially like Korean food.",
       "distractors": [
-        "오다",
-        "다니다",
-        "한테"
+        "가끔",
+        "여전히",
+        "요즘"
       ],
       "topic": "Alltag"
     },
@@ -1987,9 +1987,9 @@
       "de": "Es hat plötzlich geregnet.",
       "en": "It suddenly started to rain.",
       "distractors": [
-        "고르다",
-        "모르다",
-        "에게"
+        "계속",
+        "다시",
+        "밤새"
       ],
       "topic": "Alltag"
     },
@@ -2002,24 +2002,24 @@
       "de": "Es ist endlich vorbei!",
       "en": "It's finally over!",
       "distractors": [
-        "고르다",
-        "읽다",
-        "에게"
+        "이미",
+        "갑자기",
+        "금방"
       ],
       "topic": "Alltag"
     },
     {
       "id": "cloze_b1_0033",
       "level": "b1",
-      "sentenceKo": "좋은 ＿＿＿ 비싸요.",
-      "answer": "반면",
+      "sentenceKo": "＿＿＿ 비싸요.",
+      "answer": "좋은 반면",
       "fullKo": "좋은 반면 비싸요.",
       "de": "Es ist gut, aber teuer.",
       "en": "It's good but expensive.",
       "distractors": [
-        "모르다",
-        "끝나다",
-        "와"
+        "품질이 좋아서",
+        "물량이 적어서",
+        "요즘 들어"
       ],
       "topic": "Alltag"
     },
@@ -2047,9 +2047,9 @@
       "de": "Es gibt verschiedene Standpunkte.",
       "en": "There are various viewpoints.",
       "distractors": [
-        "팔다",
-        "타다",
-        "에게"
+        "경험",
+        "약속",
+        "기준"
       ],
       "topic": "Denken"
     },
@@ -2122,9 +2122,9 @@
       "de": "Es gibt keinen Beweis.",
       "en": "There is no evidence.",
       "distractors": [
-        "돕다",
-        "모르다",
-        "과"
+        "목표",
+        "허가",
+        "서류"
       ],
       "topic": "Denken"
     },
@@ -2317,9 +2317,9 @@
       "de": "Ich habe keine Zeit.",
       "en": "I have no time.",
       "distractors": [
-        "끝나다",
-        "빌리다",
-        "에서"
+        "연필",
+        "수건",
+        "현금"
       ],
       "topic": "Zeit"
     },
@@ -2377,9 +2377,9 @@
       "de": "Mittwoch passt mir gut.",
       "en": "Wednesday works for me.",
       "distractors": [
-        "타다",
-        "고르다",
-        "과"
+        "목요일",
+        "토요일",
+        "일요일"
       ],
       "topic": "Zeit"
     },
@@ -2482,24 +2482,24 @@
       "de": "Entschuldigung, einen Moment bitte.",
       "en": "Excuse me, just a moment.",
       "distractors": [
-        "끝나다",
-        "팔다",
-        "와"
+        "반갑습니다",
+        "축하합니다",
+        "감사합니다"
       ],
       "topic": "Höflichkeit"
     },
     {
       "id": "cloze_a1_0078",
       "level": "a1",
-      "sentenceKo": "한국어 ＿＿＿!",
-      "answer": "화이팅",
-      "fullKo": "한국어 화이팅!",
-      "de": "Koreanisch, auf geht's!",
-      "en": "Korean, let's go!",
+      "sentenceKo": "한국어 공부, ＿＿＿!",
+      "answer": "파이팅",
+      "fullKo": "한국어 공부, 파이팅!",
+      "de": "Viel Erfolg beim Koreanischlernen!",
+      "en": "You can do it! Keep practicing Korean!",
       "distractors": [
-        "죄송합니다",
-        "안녕",
-        "잠시만요"
+        "반가워요",
+        "미안해요",
+        "잘 자요"
       ],
       "topic": "Motivation"
     },
@@ -2527,9 +2527,9 @@
       "de": "Ich verstehe mich gut mit meinem Freund.",
       "en": "I get along well with my friend.",
       "distractors": [
-        "빌리다",
-        "읽다",
-        "으로"
+        "취미",
+        "분위기",
+        "취지"
       ],
       "topic": "Beziehungen"
     },
@@ -2542,9 +2542,9 @@
       "de": "Gehen Sie nach links.",
       "en": "Go to the left.",
       "distractors": [
-        "고르다",
-        "먹다",
-        "과"
+        "오른쪽",
+        "동쪽",
+        "북쪽"
       ],
       "topic": "Position"
     },
@@ -2572,9 +2572,9 @@
       "de": "Lass uns zusammen gehen.",
       "en": "Let's go together.",
       "distractors": [
-        "보다",
-        "읽다",
-        "랑"
+        "선생님과",
+        "두 사람만",
+        "가족끼리"
       ],
       "topic": "Person"
     },
@@ -2602,9 +2602,9 @@
       "de": "Das da bitte.",
       "en": "That one, please.",
       "distractors": [
-        "고르다",
-        "팔다",
-        "과"
+        "이거",
+        "저거",
+        "두 개"
       ],
       "topic": "Alltag"
     },
@@ -2617,9 +2617,9 @@
       "de": "Was ist das dort?",
       "en": "What's that over there?",
       "distractors": [
-        "끝나다",
-        "먹다",
-        "으로"
+        "이거",
+        "그거",
+        "이게"
       ],
       "topic": "Alltag"
     },
@@ -2629,7 +2629,7 @@
       "sentenceKo": "＿＿＿ 앉으세요.",
       "answer": "여기",
       "fullKo": "여기 앉으세요.",
-      "de": "Setzen Sie sich bitte hier hin.",
+      "de": "Bitte setzen Sie sich hierhin.",
       "en": "Please sit here.",
       "distractors": [
         "초",
@@ -2677,9 +2677,9 @@
       "de": "Gibt es auch andere Farben?",
       "en": "Are there other colors too?",
       "distractors": [
-        "가다",
-        "자다",
-        "와"
+        "검은",
+        "붉은",
+        "푸른"
       ],
       "topic": "Beschreibung"
     },
@@ -2692,9 +2692,9 @@
       "de": "Wir gehen zur gleichen Schule.",
       "en": "We go to the same school.",
       "distractors": [
-        "다니다",
-        "자다",
-        "에서"
+        "작은",
+        "넓은",
+        "붉은"
       ],
       "topic": "Beschreibung"
     },
@@ -2707,9 +2707,9 @@
       "de": "Alle Leute mögen es.",
       "en": "Everyone likes it.",
       "distractors": [
-        "알다",
-        "돕다",
-        "랑"
+        "몇몇",
+        "일부",
+        "다른"
       ],
       "topic": "Menge"
     },
@@ -2797,9 +2797,9 @@
       "de": "Ich mag es nicht besonders.",
       "en": "I don't really like it.",
       "distractors": [
-        "모르다",
-        "다니다",
-        "한테"
+        "아직",
+        "이제",
+        "거의"
       ],
       "topic": "Alltag"
     },
@@ -2812,9 +2812,9 @@
       "de": "Das ist echt lecker!",
       "en": "It's really delicious!",
       "distractors": [
-        "자다",
-        "가다",
-        "에게"
+        "가끔",
+        "의외로",
+        "예전보다"
       ],
       "topic": "Alltag"
     },
@@ -2872,9 +2872,9 @@
       "de": "Gibt es auch andere Farben?",
       "en": "Are there other colors too?",
       "distractors": [
-        "가다",
-        "타다",
-        "으로"
+        "냄새",
+        "크기",
+        "무게"
       ],
       "topic": "Einkaufen"
     },
@@ -2932,9 +2932,9 @@
       "de": "Gehen Sie geradeaus.",
       "en": "Go straight ahead.",
       "distractors": [
-        "보다",
-        "자다",
-        "와"
+        "천천히",
+        "돌아서",
+        "뒤로"
       ],
       "topic": "Verkehr"
     },
@@ -3022,9 +3022,9 @@
       "de": "Morgen habe ich ein Vorstellungsgespräch.",
       "en": "I have a job interview tomorrow.",
       "distractors": [
-        "읽다",
-        "팔다",
-        "과"
+        "수업",
+        "시험",
+        "약속"
       ],
       "topic": "Beruf"
     },
@@ -3037,9 +3037,9 @@
       "de": "Rosa ist hübsch.",
       "en": "Pink is pretty.",
       "distractors": [
-        "자다",
-        "모르다",
-        "과"
+        "파란색",
+        "검은색",
+        "노란색"
       ],
       "topic": "Farben"
     },
@@ -3052,9 +3052,9 @@
       "de": "Ich mag Lila.",
       "en": "I like purple.",
       "distractors": [
-        "알다",
-        "보다",
-        "에게"
+        "연두색",
+        "검은색",
+        "하얀색"
       ],
       "topic": "Farben"
     },
@@ -3067,9 +3067,9 @@
       "de": "Die braune Tasche ist schön.",
       "en": "The brown bag is nice.",
       "distractors": [
-        "입다",
-        "다니다",
-        "으로"
+        "흰색",
+        "검은색",
+        "분홍색"
       ],
       "topic": "Farben"
     },
@@ -3136,15 +3136,15 @@
     {
       "id": "cloze_b1_0036",
       "level": "b1",
-      "sentenceKo": "＿＿＿를 눌렀어요.",
-      "answer": "좋아요",
+      "sentenceKo": "＿＿＿ 눌렀어요.",
+      "answer": "좋아요를",
       "fullKo": "좋아요를 눌렀어요.",
       "de": "Ich habe ein Like gegeben.",
       "en": "I hit Like.",
       "distractors": [
-        "가다",
-        "끝나다",
-        "에서"
+        "공유를",
+        "취소를",
+        "미리 보기를"
       ],
       "topic": "Technologie"
     },
@@ -3382,9 +3382,9 @@
       "de": "Es gibt eine Möglichkeit.",
       "en": "There is a possibility.",
       "distractors": [
-        "빌리다",
-        "가다",
-        "랑"
+        "자격증",
+        "계획",
+        "경험"
       ],
       "topic": "Denken"
     },
@@ -3742,9 +3742,9 @@
       "de": "Welche Zertifikate haben Sie?",
       "en": "What certificates do you have?",
       "distractors": [
-        "빌리다",
-        "끝나다",
-        "와"
+        "여권",
+        "학생증",
+        "회원증"
       ],
       "topic": "Beruf"
     },
@@ -3832,9 +3832,9 @@
       "de": "Was studierst du?",
       "en": "What's your major?",
       "distractors": [
-        "쓰다",
-        "보다",
-        "와"
+        "성함",
+        "학번",
+        "별명"
       ],
       "topic": "Bildung"
     },
@@ -3859,8 +3859,8 @@
       "sentenceKo": "＿＿＿을 발표했어요.",
       "answer": "논문",
       "fullKo": "논문을 발표했어요.",
-      "de": "Ich habe einen Aufsatz veröffentlicht.",
-      "en": "I published a paper.",
+      "de": "Ich habe eine wissenschaftliche Arbeit vorgestellt.",
+      "en": "I presented a research paper.",
       "distractors": [
         "경쟁력",
         "활동",
@@ -4027,9 +4027,9 @@
       "de": "Ich habe die Kaution bezahlt.",
       "en": "I paid the deposit.",
       "distractors": [
-        "고르다",
-        "마시다",
-        "한테"
+        "위약금",
+        "축하금",
+        "잔금"
       ],
       "topic": "Wohnen"
     },
@@ -4102,9 +4102,9 @@
       "de": "Gibt es eine Gebühr?",
       "en": "Is there a fee?",
       "distractors": [
-        "오다",
-        "자다",
-        "한테"
+        "할인 행사",
+        "보증 제도",
+        "유료 강좌"
       ],
       "topic": "Geld"
     },
@@ -4282,9 +4282,9 @@
       "de": "Ich kaufe oft umweltfreundliche Produkte.",
       "en": "I often buy eco-friendly products.",
       "distractors": [
-        "객관적이다",
-        "주관적이다",
-        "진정한"
+        "수입",
+        "고가",
+        "일회용"
       ],
       "topic": "Umwelt"
     },
@@ -4502,10 +4502,10 @@
       "id": "cloze_b2_0059",
       "level": "b2",
       "sentenceKo": "중도에 계약을 ＿＿＿ 위약금이 발생할 수 있어요.",
-      "answer": "해지하려면",
-      "fullKo": "중도에 계약을 해지하려면 위약금이 발생할 수 있어요.",
-      "de": "Wenn Sie den Vertrag vorzeitig kündigen, kann eine Vertragsstrafe anfallen.",
-      "en": "If you terminate the contract early, a penalty may apply.",
+      "answer": "해지하면",
+      "fullKo": "중도에 계약을 해지하면 위약금이 발생할 수 있어요.",
+      "de": "Bei vorzeitiger Kündigung des Vertrags kann eine Vertragsstrafe anfallen.",
+      "en": "Ending the contract early may incur a cancellation fee.",
       "distractors": [
         "갱신하려면",
         "위반하려면",
@@ -4627,9 +4627,9 @@
       "de": "In der Vereinbarung haben wir die Pflichten und Fristen beider Seiten klar festgehalten.",
       "en": "We clearly set out both sides' responsibilities and deadlines in the written agreement.",
       "distractors": [
-        "계약",
-        "조항",
-        "민원"
+        "초대장",
+        "진료 기록",
+        "영수증"
       ],
       "topic": "Formelle Vereinbarungen"
     },
@@ -4867,9 +4867,9 @@
       "de": "Wenn ein Produktmangel bestätigt wird, informieren wir Sie unverzüglich über das Umtauschverfahren.",
       "en": "If a product defect is confirmed, we will promptly explain the exchange procedure.",
       "distractors": [
-        "손상",
-        "불편",
-        "내용증명"
+        "가격",
+        "제조일",
+        "보관 기간"
       ],
       "topic": "Formelle Beschwerde & Abhilfe"
     },
@@ -4897,9 +4897,9 @@
       "de": "Wir werden die Probleme im Verfahren beheben, damit sich dasselbe Problem nicht wiederholt.",
       "en": "We'll fix the procedural issues to prevent the same problem from happening again.",
       "distractors": [
-        "보완하겠습니다",
-        "처리하겠습니다",
-        "접수하겠습니다"
+        "숨기겠습니다",
+        "미루겠습니다",
+        "반복하겠습니다"
       ],
       "topic": "Formelle Beschwerde & Abhilfe"
     },
@@ -5032,9 +5032,9 @@
       "de": "Beide Seiten gaben etwas nach und einigten sich auf eine realistische Lösung.",
       "en": "Both sides gave a little and reached a realistic compromise.",
       "distractors": [
-        "설명했어요",
-        "결정했어요",
-        "반대했어요"
+        "반대했어요",
+        "항의했어요",
+        "결별했어요"
       ],
       "topic": "Entscheidungen & Perspektiven"
     },
@@ -5497,9 +5497,9 @@
       "de": "Auch ein Ausdruck, der einmal in Mode war, kann mit der Zeit aus dem allgemeinen Sprachgebrauch verschwinden.",
       "en": "Even a once-popular expression can fall out of common use over time.",
       "distractors": [
-        "사용되지",
-        "정리되지",
-        "설명되지"
+        "기록되지",
+        "번역되지",
+        "분석되지"
       ],
       "topic": "Sprache & Gesellschaft"
     },
@@ -5731,15 +5731,15 @@
     {
       "id": "cloze_b2_0129",
       "level": "b2",
-      "sentenceKo": "회의가 끝나기 전에 담당자와 ＿＿＿.",
-      "answer": "후속 조치를 정해 두죠",
-      "fullKo": "회의가 끝나기 전에 담당자와 후속 조치를 정해 두죠.",
-      "de": "Legen wir vor Ende der Besprechung fest, wer zuständig ist und was als Nächstes passiert.",
-      "en": "Before the meeting ends, let's decide who is responsible and what happens next.",
+      "sentenceKo": "회의가 끝나기 전에 ＿＿＿ 정하고 담당자도 정해 두죠.",
+      "answer": "후속 조치를",
+      "fullKo": "회의가 끝나기 전에 후속 조치를 정하고 담당자도 정해 두죠.",
+      "de": "Legen wir vor Ende der Sitzung die nächsten Schritte und die Verantwortlichen fest.",
+      "en": "Before the meeting ends, let’s agree on follow-up actions and who will be responsible.",
       "distractors": [
-        "안건을 다시 읽어 보죠",
-        "결론을 다음 달로 미루죠",
-        "회의록을 지워 두죠"
+        "휴가 기간을",
+        "예산 상한을",
+        "채용 일정을"
       ],
       "topic": "Teamarbeit & Feedback"
     },
@@ -6157,9 +6157,9 @@
       "de": "Nur weil sich zwei Werte gemeinsam verändern, darf eine Korrelation nicht als Ursache und Wirkung gedeutet werden.",
       "en": "We should not interpret correlation as causation simply because two figures move together.",
       "distractors": [
-        "습하다",
-        "전달하다",
-        "제출하다"
+        "단위가 같다고 단정해도 됩니다",
+        "측정 시점을 바꿔서는 안 됩니다",
+        "기록을 보관해서는 안 됩니다"
       ],
       "topic": "Forschung & Evidenz"
     },
@@ -6196,15 +6196,15 @@
     {
       "id": "cloze_c1_0019",
       "level": "c1",
-      "sentenceKo": "그래프의 세로축 범위를 임의로 조정하면 ＿＿＿ 수 있습니다.",
-      "answer": "수치를 부풀려 보이게 할",
-      "fullKo": "그래프의 세로축 범위를 임의로 조정하면 수치를 부풀려 보이게 할 수 있습니다.",
-      "de": "Wer die Grenzen der senkrechten Achse willkürlich verschiebt, kann die Veränderung im Diagramm größer erscheinen lassen, als sie tatsächlich ist.",
-      "en": "Arbitrarily changing the range of the vertical axis can make the change look larger than it actually is.",
+      "sentenceKo": "보고서의 수치를 ＿＿＿ 말고 실제 집계 결과를 제시하세요.",
+      "answer": "부풀리지",
+      "fullKo": "보고서의 수치를 부풀리지 말고 실제 집계 결과를 제시하세요.",
+      "de": "Geben Sie die tatsächlichen Ergebnisse an, ohne die Zahlen im Bericht aufzublähen.",
+      "en": "Report the actual totals without inflating the figures in the report.",
       "distractors": [
-        "자료를 더 쉽게 읽게 할",
-        "변화를 정확히 비교할",
-        "전체 기간을 고르게 보여 줄"
+        "확인하지",
+        "인용하지",
+        "보관하지"
       ],
       "topic": "Forschung & Evidenz"
     },
@@ -8056,9 +8056,9 @@
       "de": "Darf ich mich zuerst vorstellen?",
       "en": "Let me introduce myself first.",
       "distractors": [
-        "보다",
-        "돕다",
-        "랑"
+        "질문드리겠습니다",
+        "떠나겠습니다",
+        "확인하겠습니다"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -8071,9 +8071,9 @@
       "de": "Zuerst habe ich meine Oma respektvoll begrüßt.",
       "en": "I greeted my grandmother respectfully first.",
       "distractors": [
-        "보다",
-        "오다",
-        "에게"
+        "전화드렸어요",
+        "여쭤봤어요",
+        "찾아뵀어요"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -8191,9 +8191,9 @@
       "de": "Entschuldigen Sie, wie alt sind Sie?",
       "en": "Excuse me, how old are you?",
       "distractors": [
-        "돕다",
-        "빌리다",
-        "와"
+        "어디 사세요",
+        "성함이 어떻게 되세요",
+        "언제 오셨어요"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -8206,9 +8206,9 @@
       "de": "Ich hoffe, wir kommen von jetzt an gut miteinander aus.",
       "en": "I hope we get along well from now on.",
       "distractors": [
-        "가다",
-        "먹다",
-        "에서"
+        "먼저 연락드립니다",
+        "자주 찾아뵙겠습니다",
+        "자료를 보내 드립니다"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -8275,15 +8275,15 @@
     {
       "id": "cloze_a1_0115",
       "level": "b1",
-      "sentenceKo": "큰돈 말고 ＿＿＿이면 충분해요.",
-      "answer": "작은 정성",
+      "sentenceKo": "큰돈 말고 ＿＿＿ 충분해요.",
+      "answer": "작은 정성이면",
       "fullKo": "큰돈 말고 작은 정성이면 충분해요.",
       "de": "Kein teures Geschenk, eine kleine Aufmerksamkeit reicht.",
       "en": "Not something expensive; a small gesture is enough.",
       "distractors": [
-        "끝나다",
-        "타다",
-        "한테"
+        "전화 한 통이면",
+        "손편지 한 장이면",
+        "사진 한 장이면"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -8581,9 +8581,9 @@
       "de": "Ich habe die Benimmregeln für den Besuch kurz überprüft.",
       "en": "I briefly checked the etiquette for visiting.",
       "distractors": [
-        "모르다",
-        "가다",
-        "에게"
+        "방문 일정",
+        "기념품 목록",
+        "모임 비용"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -8980,15 +8980,15 @@
     {
       "id": "cloze_a1_0162",
       "level": "a2",
-      "sentenceKo": "＿＿＿가 만두처럼 커졌어요.",
-      "answer": "송편 빚다",
-      "fullKo": "송편 빚다가 만두처럼 커졌어요.",
-      "de": "Beim Formen wurden meine Songpyeon so groß wie Teigtaschen.",
-      "en": "As I shaped the songpyeon, mine got as big as dumplings.",
+      "sentenceKo": "송편을 크게 ＿＿＿. 만두만큼 커요.",
+      "answer": "빚었어요",
+      "fullKo": "송편을 크게 빚었어요. 만두만큼 커요.",
+      "de": "Ich habe große Songpyeon geformt. Sie sind so groß wie Mandu.",
+      "en": "I shaped large songpyeon. They are as big as dumplings.",
       "distractors": [
-        "읽다",
-        "먹다",
-        "에게"
+        "잘랐어요",
+        "샀어요",
+        "그렸어요"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -9040,15 +9040,15 @@
     {
       "id": "cloze_a1_0166",
       "level": "a2",
-      "sentenceKo": "＿＿＿는 김이 올라서 부엌이 뿌예졌어요.",
-      "answer": "송편 찌",
-      "fullKo": "송편 찌는 김이 올라서 부엌이 뿌예졌어요.",
-      "de": "Der Dampf der Songpyeon machte die Küche ganz neblig.",
-      "en": "Steam from the songpyeon left the kitchen hazy.",
+      "sentenceKo": "송편을 ＿＿＿ 김이 올라와 부엌이 뿌예졌어요.",
+      "answer": "찌는 동안",
+      "fullKo": "송편을 찌는 동안 김이 올라와 부엌이 뿌예졌어요.",
+      "de": "Beim Dämpfen der Songpyeon füllte sich die Küche mit Dampf.",
+      "en": "While I steamed the songpyeon, the kitchen filled with steam.",
       "distractors": [
-        "기차",
-        "차림표",
-        "옷걸이"
+        "세는 동안",
+        "포장한 뒤",
+        "나눠 준 뒤"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -9178,8 +9178,8 @@
       "sentenceKo": "＿＿＿이 게임을 하자고 해서 현우가 말렸어요.",
       "answer": "시동생",
       "fullKo": "시동생이 게임을 하자고 해서 현우가 말렸어요.",
-      "de": "Der jüngere Schwager wollte spielen, aber Hyunwoo hielt ihn zurück.",
-      "en": "The younger brother wanted to play a game, but Hyunwoo stopped him.",
+      "de": "Der jüngere Bruder meines Mannes schlug ein Spiel vor, aber Hyunwoo riet davon ab.",
+      "en": "My husband's younger brother suggested playing a game, but Hyunwoo talked him out of it.",
       "distractors": [
         "현관",
         "호칭",
@@ -9251,10 +9251,10 @@
       "id": "cloze_a1_0180",
       "level": "b1",
       "sentenceKo": "저분은 남편의 ＿＿＿이에요. 악수를 해도 될까요?",
-      "answer": "동생",
-      "fullKo": "저분은 남편의 동생이에요. 악수를 해도 될까요?",
-      "de": "Das ist der jüngere Bruder meines Mannes. Darf ich ihm die Hand geben?",
-      "en": "That is my husband's younger brother. Is it okay to shake his hand?",
+      "answer": "남동생",
+      "fullKo": "저분은 남편의 남동생이에요. 악수를 해도 될까요?",
+      "de": "Das ist der jüngere Bruder meines Mannes. Kann ich ihm die Hand geben?",
+      "en": "That's my husband's younger brother. May I shake his hand?",
       "distractors": [
         "처남",
         "매형",
@@ -9313,8 +9313,8 @@
       "sentenceKo": "＿＿＿은 인터넷에 올리지 마세요.",
       "answer": "인증샷",
       "fullKo": "인증샷은 인터넷에 올리지 마세요.",
-      "de": "Bitte stellen Sie das Foto nicht ins Internet.",
-      "en": "Please don't post the photo online.",
+      "de": "Bitte posten Sie das Foto, das Ihren Besuch dokumentiert, nicht im Internet.",
+      "en": "Please don't post the photo documenting your visit online.",
       "distractors": [
         "설날",
         "설빔",
@@ -9361,9 +9361,9 @@
       "de": "Beim Rausgehen habe ich mich mit „Ich mache mich dann auf den Weg!“ verabschiedet.",
       "en": "As I left, I said, “I'll be heading out now!”",
       "distractors": [
-        "보다",
-        "돕다",
-        "한테"
+        "먼저 들어가겠습니다",
+        "내일 오겠습니다",
+        "잠시 기다리겠습니다"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -9376,9 +9376,9 @@
       "de": "Nach dem Essen habe ich mich mit „Danke, es hat geschmeckt!“ bedankt.",
       "en": "After the meal, I said, “Thank you for the meal.”",
       "distractors": [
-        "인사드리겠습니다",
-        "자다",
-        "마시다"
+        "잘 먹겠습니다",
+        "다녀오겠습니다",
+        "다녀왔습니다"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -9406,9 +9406,9 @@
       "de": "An der Tür sagte ich, ich melde mich, und winkte.",
       "en": "At the door I said I'd be in touch and waved.",
       "distractors": [
-        "팔다",
-        "다니다",
-        "한테"
+        "기다려 주세요",
+        "먼저 가세요",
+        "조심히 오세요"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -9481,9 +9481,9 @@
       "de": "Meine Eindrücke vom Besuch habe ich kurz in einem Brief aufgeschrieben.",
       "en": "I briefly wrote my impressions of the visit in a letter.",
       "distractors": [
-        "모르다",
-        "타다",
-        "랑"
+        "방문 일정",
+        "준비물 목록",
+        "교통편"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -9496,9 +9496,9 @@
       "de": "Woher kommen Sie? Aus Berlin in Deutschland.",
       "en": "Where are you from? Berlin, Germany.",
       "distractors": [
-        "알다",
-        "빌리다",
-        "과"
+        "어디로 가세요",
+        "얼마나 머무세요",
+        "누구와 오셨어요"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -9865,15 +9865,15 @@
     {
       "id": "cloze_a2_0101",
       "level": "a2",
-      "sentenceKo": "＿＿＿으로는 깨가 든 게 제일 좋아요.",
-      "answer": "송편 맛",
-      "fullKo": "송편 맛으로는 깨가 든 게 제일 좋아요.",
-      "de": "Von den Songpyeon-Sorten mag ich die mit Sesamfüllung am liebsten.",
-      "en": "Of the songpyeon varieties, I like the sesame-filled ones best.",
+      "sentenceKo": "송편은 ＿＿＿가 든 게 제일 좋아요.",
+      "answer": "깨소",
+      "fullKo": "송편은 깨소가 든 게 제일 좋아요.",
+      "de": "Am liebsten mag ich Songpyeon mit Sesamfüllung.",
+      "en": "I like songpyeon with sesame filling best.",
       "distractors": [
-        "잠옷",
-        "존댓말 버릇",
-        "근력"
+        "팥소",
+        "밤소",
+        "콩소"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -10051,9 +10051,9 @@
       "de": "Hyunwoo hat zu mir gehalten, und das hat mir Sicherheit gegeben.",
       "en": "Hyunwoo took my side, and that made me feel supported.",
       "distractors": [
-        "자다",
-        "먹다",
-        "랑"
+        "짐을",
+        "잔을",
+        "봉투를"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -10120,15 +10120,15 @@
     {
       "id": "cloze_a2_0118",
       "level": "b1",
-      "sentenceKo": "＿＿＿을 현우가 못 보면 그냥 웃어요.",
-      "answer": "통역 눈짓",
-      "fullKo": "통역 눈짓을 현우가 못 보면 그냥 웃어요.",
-      "de": "Versteht Hyunwoo meinen Blick nicht, lache ich einfach.",
-      "en": "If Hyunwoo doesn't get the look, I just laugh.",
+      "sentenceKo": "통역해 달라는 제 ＿＿＿을 현우가 놓치면 저는 그냥 웃어요.",
+      "answer": "눈짓",
+      "fullKo": "통역해 달라는 제 눈짓을 현우가 놓치면 저는 그냥 웃어요.",
+      "de": "Wenn Hyunwoo meinen Blick übersieht, mit dem ich ihn ums Dolmetschen bitte, lächle ich einfach.",
+      "en": "If Hyunwoo misses my look asking him to interpret, I just smile.",
       "distractors": [
-        "동물원",
-        "일곱",
-        "바람"
+        "요청",
+        "부탁",
+        "질문"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -10195,15 +10195,15 @@
     {
       "id": "cloze_a2_0123",
       "level": "b1",
-      "sentenceKo": "＿＿＿를 하자 동생이 더 좋아했어요.",
-      "answer": "반말 실수",
-      "fullKo": "반말 실수를 하자 동생이 더 좋아했어요.",
-      "de": "Als mir versehentlich ein Du herausrutschte, freute sich meine kleine Schwester noch mehr.",
-      "en": "After I slipped into casual speech, my younger sister was even happier about it.",
+      "sentenceKo": "실수로 ＿＿＿ 동생은 오히려 좋아했어요.",
+      "answer": "반말을 썼는데",
+      "fullKo": "실수로 반말을 썼는데 동생은 오히려 좋아했어요.",
+      "de": "Ich habe aus Versehen informell gesprochen, aber mein jüngeres Geschwister fand das sogar gut.",
+      "en": "I accidentally used informal speech, but my younger sibling actually liked it.",
       "distractors": [
-        "아직 어색해요",
-        "어디서 오셨어요",
-        "언제 왔어요"
+        "말을 멈췄는데",
+        "존댓말을 썼는데",
+        "말을 돌렸는데"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -10735,11 +10735,11 @@
     {
       "id": "cloze_a2_0159",
       "level": "a2",
-      "sentenceKo": "서울에 도착해서 ＿＿＿를 드렸어요.",
+      "sentenceKo": "서울에 도착해서 할머니께 잘 지내시는지 ＿＿＿를 드렸어요.",
       "answer": "안부 전화",
-      "fullKo": "서울에 도착해서 안부 전화를 드렸어요.",
-      "de": "Nach der Ankunft in Seoul rief ich an, um Bescheid zu geben.",
-      "en": "After arriving in Seoul, I called to let them know.",
+      "fullKo": "서울에 도착해서 할머니께 잘 지내시는지 안부 전화를 드렸어요.",
+      "de": "Nach meiner Ankunft in Seoul rief ich meine Großmutter an, um zu fragen, wie es ihr geht.",
+      "en": "After arriving in Seoul, I called my grandmother to see how she was doing.",
       "distractors": [
         "슬리퍼",
         "교과서",
@@ -10891,9 +10891,9 @@
       "de": "Hyunwoo half mit einem Blick, den Ton anzupassen.",
       "en": "Hyunwoo helped me match the speech style with a look.",
       "distractors": [
-        "마시다",
-        "오다",
-        "에서"
+        "자리 정하기",
+        "음료 고르기",
+        "시간 정하기"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -11035,15 +11035,15 @@
     {
       "id": "cloze_b1_0091",
       "level": "b1",
-      "sentenceKo": "직접 거절 대신 ＿＿＿를 현우가 먼저 했어요.",
-      "answer": "돌려 말하기",
-      "fullKo": "직접 거절 대신 돌려 말하기를 현우가 먼저 했어요.",
-      "de": "Statt direkt abzulehnen, hat Hyunwoo es zuerst durch die Blume gesagt.",
-      "en": "Instead of a direct no, Hyunwoo spoke indirectly first.",
+      "sentenceKo": "현우는 바로 거절하지 않고 먼저 ＿＿＿.",
+      "answer": "돌려 말했어요",
+      "fullKo": "현우는 바로 거절하지 않고 먼저 돌려 말했어요.",
+      "de": "Hyunwoo hat sich erst indirekt ausgedrückt, statt sofort abzusagen.",
+      "en": "Hyunwoo spoke indirectly at first instead of refusing outright.",
       "distractors": [
-        "그대로 옮기다",
-        "나가기 금지",
-        "눈치 보다"
+        "수락했어요",
+        "떠났어요",
+        "다시 읽었어요"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -11080,15 +11080,15 @@
     {
       "id": "cloze_b1_0094",
       "level": "b1",
-      "sentenceKo": "＿＿＿을 정하니 현우도 한결 편해졌어요.",
-      "answer": "솔직한 선",
-      "fullKo": "솔직한 선을 정하니 현우도 한결 편해졌어요.",
-      "de": "Eine ehrliche Grenze zu ziehen nahm auch Hyunwoo den Druck.",
-      "en": "Drawing an honest line took the pressure off Hyunwoo too.",
+      "sentenceKo": "제가 어디까지 편한지 ＿＿＿ 말하니 현우도 한결 편해졌어요.",
+      "answer": "솔직히",
+      "fullKo": "제가 어디까지 편한지 솔직히 말하니 현우도 한결 편해졌어요.",
+      "de": "Als ich offen sagte, womit ich mich wohlfühle, war auch Hyunwoo entspannter.",
+      "en": "When I spoke honestly about what I was comfortable with, Hyunwoo felt more at ease too.",
       "distractors": [
-        "관심",
-        "결혼식",
-        "근로계약"
+        "몰래",
+        "뒤늦게",
+        "작게"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -11281,9 +11281,9 @@
       "de": "Damit ich in der neuen Stelle auf Dauer gut zurechtkomme, möchte ich zuerst die Arbeitsbedingungen klären.",
       "en": "To settle into the new job, I want to check the working conditions first.",
       "distractors": [
-        "팔다",
-        "돕다",
-        "랑"
+        "혼자",
+        "임시로",
+        "가까이"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -11485,15 +11485,15 @@
     {
       "id": "cloze_b1_0121",
       "level": "b1",
-      "sentenceKo": "＿＿＿르니 현우가 두 손으로 하라고 알려 줬어요.",
-      "answer": "잔을 따",
-      "fullKo": "잔을 따르니 현우가 두 손으로 하라고 알려 줬어요.",
-      "de": "Beim Einschenken sagte mir Hyunwoo, ich solle es mit beiden Händen machen.",
-      "en": "When I poured the drink, Hyunwoo told me to use both hands.",
+      "sentenceKo": "잔에 ＿＿＿ 현우가 두 손으로 따르는 방법을 보여 줬어요.",
+      "answer": "술을 따르자",
+      "fullKo": "잔에 술을 따르자 현우가 두 손으로 따르는 방법을 보여 줬어요.",
+      "de": "Als ich das Glas füllte, zeigte mir Hyunwoo, wie man mit beiden Händen einschenkt.",
+      "en": "When I poured a drink into the glass, Hyunwoo showed me how to pour with both hands.",
       "distractors": [
-        "귀걸이",
-        "택시",
-        "열차"
+        "물을 비우자",
+        "잔을 씻자",
+        "주문을 받자"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -11725,15 +11725,15 @@
     {
       "id": "cloze_b1_0137",
       "level": "b1",
-      "sentenceKo": "아침에 ＿＿＿를 하자 룸메이트는 괜찮다며 웃었어요.",
-      "answer": "코골이 사과",
-      "fullKo": "아침에 코골이 사과를 하자 룸메이트는 괜찮다며 웃었어요.",
-      "de": "Als ich mich morgens fürs Schnarchen entschuldigte, lachte mein Mitbewohner und sagte, es sei schon gut.",
-      "en": "When I apologized for snoring in the morning, my roommate laughed and said it was fine.",
+      "sentenceKo": "아침에 ＿＿＿ 미안하다고 했더니 룸메이트는 괜찮다며 웃었어요.",
+      "answer": "코를 골아서",
+      "fullKo": "아침에 코를 골아서 미안하다고 했더니 룸메이트는 괜찮다며 웃었어요.",
+      "de": "Am Morgen entschuldigte ich mich fürs Schnarchen. Mein Zimmernachbar lachte und sagte, das mache nichts.",
+      "en": "In the morning I apologized for snoring. My roommate laughed and said it was fine.",
       "distractors": [
-        "읽음 표시",
-        "팔로워",
-        "교차로"
+        "문을 열어 놓아서",
+        "늦게 돌아와서",
+        "불을 켜 놓아서"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -11875,15 +11875,15 @@
     {
       "id": "cloze_b1_0147",
       "level": "b1",
-      "sentenceKo": "호칭 ＿＿＿는 다음 날 전화로 했어요.",
-      "answer": "오해 풀기",
-      "fullKo": "호칭 오해 풀기는 다음 날 전화로 했어요.",
-      "de": "Das Missverständnis um die Anrede klärten wir am nächsten Tag am Telefon.",
-      "en": "We cleared the address-term misunderstanding by phone the next day.",
+      "sentenceKo": "호칭 때문에 생긴 ＿＿＿는 다음 날 전화로 풀었어요.",
+      "answer": "오해",
+      "fullKo": "호칭 때문에 생긴 오해는 다음 날 전화로 풀었어요.",
+      "de": "Das Missverständnis über die Anrede habe ich am nächsten Tag am Telefon geklärt.",
+      "en": "I cleared up the misunderstanding about the form of address by phone the next day.",
       "distractors": [
-        "전체",
-        "부스",
-        "지폐"
+        "수수께끼",
+        "암호",
+        "문제"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -11935,30 +11935,30 @@
     {
       "id": "cloze_b1_0151",
       "level": "b1",
-      "sentenceKo": "＿＿＿을 현우가 해 주니 덜 아팠어요.",
-      "answer": "잔소리 해석",
-      "fullKo": "잔소리 해석을 현우가 해 주니 덜 아팠어요.",
-      "de": "Hyunwoo ordnete die Nörgelei für mich ein, das tat weniger weh.",
-      "en": "Hyunwoo put the nagging in context, and it stung less.",
+      "sentenceKo": "그 말은 ＿＿＿ 한 말이라고 현우가 설명해 주니 덜 속상했어요.",
+      "answer": "걱정해서",
+      "fullKo": "그 말은 걱정해서 한 말이라고 현우가 설명해 주니 덜 속상했어요.",
+      "de": "Hyunwoo erklärte mir, dass die Bemerkung aus Sorge kam. Danach war ich weniger gekränkt.",
+      "en": "Hyunwoo explained that the remark came from concern. I felt less hurt afterward.",
       "distractors": [
-        "오른쪽",
-        "양말",
-        "초콜릿"
+        "화가 나서",
+        "바빠서",
+        "길을 잃어서"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
     {
       "id": "cloze_b1_0152",
       "level": "b1",
-      "sentenceKo": "＿＿＿을 적어 두니 다음 방문이 덜 무서웠어요.",
-      "answer": "칭찬 기억",
-      "fullKo": "칭찬 기억을 적어 두니 다음 방문이 덜 무서웠어요.",
-      "de": "Die Komplimente aufzuschreiben nahm dem nächsten Besuch den Schrecken.",
-      "en": "Writing down the compliments made the next visit less frightening.",
+      "sentenceKo": "그날 들은 ＿＿＿을 적어 두니 다음 방문이 덜 두려웠어요.",
+      "answer": "칭찬",
+      "fullKo": "그날 들은 칭찬을 적어 두니 다음 방문이 덜 두려웠어요.",
+      "de": "Ich schrieb das Lob von diesem Tag auf. Danach hatte ich weniger Angst vor dem nächsten Besuch.",
+      "en": "Writing down the praise I had heard that day made me less anxious about my next visit.",
       "distractors": [
-        "체류 기간",
-        "우체국",
-        "연락"
+        "소문",
+        "거절",
+        "명령"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -11980,15 +11980,15 @@
     {
       "id": "cloze_b1_0154",
       "level": "b1",
-      "sentenceKo": "＿＿＿를 빠뜨릴 뻔해서 급히 보냈어요.",
-      "answer": "선물 감사",
-      "fullKo": "선물 감사를 빠뜨릴 뻔해서 급히 보냈어요.",
-      "de": "Das Danke fürs Geschenk hätte ich fast vergessen und schickte es eilig.",
-      "en": "I almost forgot to say thanks for the gift and sent it in a hurry.",
+      "sentenceKo": "선물을 받고 ＿＿＿를 잊을 뻔해서 바로 메시지를 보냈어요.",
+      "answer": "감사 인사",
+      "fullKo": "선물을 받고 감사 인사를 잊을 뻔해서 바로 메시지를 보냈어요.",
+      "de": "Fast hätte ich vergessen, mich für das Geschenk zu bedanken. Ich schrieb sofort eine Nachricht.",
+      "en": "I nearly forgot to thank them for the gift, so I sent a message right away.",
       "distractors": [
-        "취업 비자",
-        "입장료",
-        "평소"
+        "메시지 주소",
+        "모임 날짜",
+        "친구 생일 파티"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -12115,15 +12115,15 @@
     {
       "id": "cloze_b1_0163",
       "level": "b1",
-      "sentenceKo": "＿＿＿을 유지하니 이모가 좋아하셨어요.",
-      "answer": "존댓말 채팅",
-      "fullKo": "존댓말 채팅을 유지하니 이모가 좋아하셨어요.",
-      "de": "Dass ich im Chat höflich blieb, gefiel der Tante.",
-      "en": "The aunt liked that I stayed polite in the chat.",
+      "sentenceKo": "단체 채팅에서도 계속 ＿＿＿을 쓰니 이모가 좋아하셨어요.",
+      "answer": "존댓말",
+      "fullKo": "단체 채팅에서도 계속 존댓말을 쓰니 이모가 좋아하셨어요.",
+      "de": "Meine Tante freute sich, dass ich auch im Gruppenchat weiterhin höfliche Sprachformen benutzte.",
+      "en": "My aunt liked that I kept using polite speech in the group chat too.",
       "distractors": [
-        "창구직원",
-        "선납금",
-        "기술"
+        "반말",
+        "줄임말",
+        "옛말"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -12190,15 +12190,15 @@
     {
       "id": "cloze_b1_0168",
       "level": "b1",
-      "sentenceKo": "＿＿＿을 하루씩 나누는 표가 필요했어요.",
-      "answer": "양쪽 집",
-      "fullKo": "양쪽 집을 하루씩 나누는 표가 필요했어요.",
-      "de": "Für beide Elternhäuser brauchten wir einen Tagesplan.",
-      "en": "We needed a chart dividing the days between both families' homes.",
+      "sentenceKo": "양가에서 ＿＿＿ 보낼 수 있게 일정을 표로 정리했어요.",
+      "answer": "하루씩",
+      "fullKo": "양가에서 하루씩 보낼 수 있게 일정을 표로 정리했어요.",
+      "de": "Ich habe den Zeitplan in eine Tabelle eingetragen, damit wir bei beiden Familien je einen Tag verbringen können.",
+      "en": "I put our schedule in a table so we could spend one day with each family.",
       "distractors": [
-        "부모 허락",
-        "의견",
-        "조건"
+        "이틀씩",
+        "사흘씩",
+        "나흘씩"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -12340,15 +12340,15 @@
     {
       "id": "cloze_b1_0178",
       "level": "b1",
-      "sentenceKo": "＿＿＿를 하니 양쪽 잔소리가 줄었어요.",
-      "answer": "일정표 공유",
-      "fullKo": "일정표 공유를 하니 양쪽 잔소리가 줄었어요.",
-      "de": "Seit wir den Plan teilen, wird auf beiden Seiten weniger genörgelt.",
-      "en": "Since we share the schedule, there is less nagging on both sides.",
+      "sentenceKo": "양가에 ＿＿＿를 보내니 일정을 두고 잔소리를 듣는 일이 줄었어요.",
+      "answer": "일정표",
+      "fullKo": "양가에 일정표를 보내니 일정을 두고 잔소리를 듣는 일이 줄었어요.",
+      "de": "Seit ich beiden Familien den Zeitplan geschickt habe, höre ich weniger Vorhaltungen wegen der Termine.",
+      "en": "Since I sent both families the schedule, I've heard fewer complaints about the dates.",
       "distractors": [
-        "직장 분위기",
-        "스탬프",
-        "인수인계"
+        "안내서",
+        "성적표",
+        "견적서"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -12373,8 +12373,8 @@
       "sentenceKo": "주말에 ＿＿＿에 가요.",
       "answer": "시댁",
       "fullKo": "주말에 시댁에 가요.",
-      "de": "Am Wochenende fahre ich zu meinen Schwiegereltern.",
-      "en": "I'm going to my in-laws' place on the weekend.",
+      "de": "Am Wochenende besuche ich die Familie meines Mannes.",
+      "en": "I'm visiting my husband's family this weekend.",
       "distractors": [
         "사과",
         "우유",
@@ -12388,8 +12388,8 @@
       "sentenceKo": "설날에 ＿＿＿에 갔어요.",
       "answer": "처가",
       "fullKo": "설날에 처가에 갔어요.",
-      "de": "An Seollal bin ich zu meinen Schwiegereltern gefahren.",
-      "en": "I visited my in-laws for Seollal.",
+      "de": "An Seollal besuchte ich die Familie meiner Frau.",
+      "en": "I visited my wife's family at Seollal.",
       "distractors": [
         "책",
         "의자",
@@ -12421,9 +12421,9 @@
       "de": "Meine Schwiegermutter nannte es Liebe zum Schwiegersohn. Wie sehr sie mich umsorgte, war mir etwas zu viel.",
       "en": "My mother-in-law said taking care of me was how she showed affection for her son-in-law. It felt like a little too much.",
       "distractors": [
-        "도와주셔서",
-        "대접해주셔서",
-        "알려주셔서"
+        "꾸짖으셔서",
+        "재촉하셔서",
+        "무시하셔서"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -12616,9 +12616,9 @@
       "de": "Ich habe die Feiertagstermine mit meinem Mann abgestimmt, damit wir beide Familien besuchen konnten.",
       "en": "My husband and I coordinated the holiday schedule so we could visit both families.",
       "distractors": [
-        "상의를 했어요",
-        "계획을 세웠어요",
-        "날짜를 정했어요"
+        "음식을 주문했어요",
+        "비용을 정산했어요",
+        "숙소를 청소했어요"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -12796,9 +12796,9 @@
       "de": "Wenn ich jemanden aus der Familie falsch angesprochen habe, hat mein Mann mich sofort korrigiert.",
       "en": "Whenever I used the wrong form of address for a relative, my husband corrected me right away.",
       "distractors": [
-        "알려줬어요",
         "웃어줬어요",
-        "넘어갔어요"
+        "넘어갔어요",
+        "기다렸어요"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -13066,9 +13066,9 @@
       "de": "Beim Familientreffen kam die ganze Familie meines Mannes zum Abendessen zusammen.",
       "en": "At the family gathering, my husband's relatives all got together for dinner.",
       "distractors": [
-        "둘러앉아서",
-        "줄을 서서",
-        "나뉘어서"
+        "흩어져서",
+        "떠나서",
+        "번갈아서"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -13360,15 +13360,15 @@
     {
       "id": "cloze_b2_0236",
       "level": "b2",
-      "sentenceKo": "뜨거운 ＿＿＿는 아이들이 없는 쪽으로 돌아가며 했어요.",
-      "answer": "음식 나르기",
-      "fullKo": "뜨거운 음식 나르기는 아이들이 없는 쪽으로 돌아가며 했어요.",
-      "de": "Beim Tragen der heißen Speisen sind wir den Weg gegangen, auf dem keine Kinder standen.",
-      "en": "When carrying the hot dishes, we went around the area where the children were.",
+      "sentenceKo": "뜨거운 음식을 나를 때는 아이들이 없는 쪽으로 ＿＿＿.",
+      "answer": "돌아갔어요",
+      "fullKo": "뜨거운 음식을 나를 때는 아이들이 없는 쪽으로 돌아갔어요.",
+      "de": "Beim Tragen des heißen Essens nahm ich einen Umweg, wo keine Kinder waren.",
+      "en": "When carrying the hot food, I took a route away from the children.",
       "distractors": [
-        "호칭 공개",
-        "글귀",
-        "복지"
+        "멈췄어요",
+        "앉았어요",
+        "넘어졌어요"
       ],
       "topic": "Partnerschaft & koreanische Familie"
     },
@@ -14605,15 +14605,15 @@
     {
       "id": "cloze_a1_0201",
       "level": "a1",
-      "sentenceKo": "＿＿＿가 삼 킬로그램이에요.",
+      "sentenceKo": "이 소포의 ＿＿＿가 삼 킬로그램이에요.",
       "answer": "무게",
-      "fullKo": "무게가 삼 킬로그램이에요.",
-      "de": "Es wiegt drei Kilogramm.",
-      "en": "It weighs three kilograms.",
+      "fullKo": "이 소포의 무게가 삼 킬로그램이에요.",
+      "de": "Dieses Paket wiegt drei Kilogramm.",
+      "en": "This package weighs three kilograms.",
       "distractors": [
-        "우표",
-        "소포",
-        "편지"
+        "부피",
+        "높이",
+        "길이"
       ],
       "topic": "Postamt"
     },
@@ -14761,9 +14761,9 @@
       "de": "Bitte schreiben Sie mir die Einnahmezeiten auf.",
       "en": "Please write down the dosing times for me.",
       "distractors": [
-        "보다",
-        "팔다",
-        "에서"
+        "복용량",
+        "약 이름",
+        "병원 이름"
       ],
       "topic": "Apotheke"
     },
@@ -14791,9 +14791,9 @@
       "de": "Wo ist das Fieberthermometer?",
       "en": "Where is the thermometer?",
       "distractors": [
-        "입다",
-        "끝나다",
-        "으로"
+        "소독제",
+        "연고",
+        "붕대"
       ],
       "topic": "Apotheke"
     },
@@ -14845,15 +14845,15 @@
     {
       "id": "cloze_a1_0217",
       "level": "a2",
-      "sentenceKo": "이 약이 ＿＿＿ 약인지 약사에게 물어봤어요.",
-      "answer": "무처방",
-      "fullKo": "이 약이 무처방 약인지 약사에게 물어봤어요.",
-      "de": "Ich fragte in der Apotheke, ob dieses Mittel rezeptfrei ist.",
-      "en": "I asked the pharmacist whether this medicine is available without a prescription.",
+      "sentenceKo": "이 약은 ＿＿＿ 살 수 있는지 약사에게 물어봤어요.",
+      "answer": "처방전 없이",
+      "fullKo": "이 약은 처방전 없이 살 수 있는지 약사에게 물어봤어요.",
+      "de": "Ich habe in der Apotheke gefragt, ob ich dieses Medikament ohne Rezept kaufen kann.",
+      "en": "I asked the pharmacist whether I could buy this medicine without a prescription.",
       "distractors": [
-        "바람",
-        "땅콩",
-        "국"
+        "배달로만",
+        "예약해야",
+        "현금으로만"
       ],
       "topic": "Apotheke"
     },
@@ -14926,9 +14926,9 @@
       "de": "Der Treffpunkt ist vor dem Bahnhof.",
       "en": "The meeting place is in front of the station.",
       "distractors": [
-        "다니다",
-        "팔다",
-        "에서"
+        "보관 장소",
+        "안내소",
+        "대기 의자"
       ],
       "topic": "Wochenendzusage"
     },
@@ -14953,8 +14953,8 @@
       "sentenceKo": "늦기 전에 저한테 ＿＿＿.",
       "answer": "미리 연락하세요",
       "fullKo": "늦기 전에 저한테 미리 연락하세요.",
-      "de": "Bitte melde dich vorher bei mir, bevor du zu spät kommst.",
-      "en": "Contact me in advance before you're late.",
+      "de": "Melden Sie sich bitte bei mir, bevor es zu spät ist.",
+      "en": "Please get in touch with me before it's too late.",
       "distractors": [
         "미리 준비하세요",
         "미리 출발하세요",
@@ -14971,9 +14971,9 @@
       "de": "Morgen spreche ich mit einem Freund die Uhrzeit ab.",
       "en": "Tomorrow I coordinate the time with a friend.",
       "distractors": [
-        "먹다",
-        "다니다",
-        "한테"
+        "미뤄요",
+        "기록해요",
+        "줄여요"
       ],
       "topic": "Wochenendzusage"
     },
@@ -14986,9 +14986,9 @@
       "de": "Danke für heute. Bis zum nächsten Mal.",
       "en": "Thanks for today. See you next time.",
       "distractors": [
-        "입다",
-        "다니다",
-        "에서"
+        "내일 전화해요",
+        "지금은 안 돼요",
+        "먼저 갈게요"
       ],
       "topic": "Wochenendzusage"
     },
@@ -15001,9 +15001,9 @@
       "de": "Ich komme gleich.",
       "en": "I'll come right away.",
       "distractors": [
-        "쓰다",
-        "알다",
-        "으로"
+        "잠시 쉴게요",
+        "나중에 갈게요",
+        "내일 올게요"
       ],
       "topic": "Wochenendzusage"
     },
@@ -15016,9 +15016,9 @@
       "de": "Hast du Pläne fürs Wochenende?",
       "en": "Do you have plans for the weekend?",
       "distractors": [
-        "다니다",
-        "자다",
-        "에서"
+        "수업",
+        "약속",
+        "모임"
       ],
       "topic": "Wochenendzusage"
     },
@@ -15046,9 +15046,9 @@
       "de": "Abends gehen wir zusammen am Hangang spazieren.",
       "en": "In the evening we walk together along the Hangang.",
       "distractors": [
-        "보다",
-        "다니다",
-        "한테"
+        "잠깐 쉬어요",
+        "여기 앉아요",
+        "먼저 가세요"
       ],
       "topic": "Wochenendzusage"
     },
@@ -15073,7 +15073,7 @@
       "sentenceKo": "＿＿＿을 두 번 눌렀어요.",
       "answer": "초인종",
       "fullKo": "초인종을 두 번 눌렀어요.",
-      "de": "Ich habe zweimal an der Klingel gedrückt.",
+      "de": "Ich habe zweimal auf die Türklingel gedrückt.",
       "en": "I pressed the doorbell twice.",
       "distractors": [
         "이웃집",
@@ -15115,11 +15115,11 @@
     {
       "id": "cloze_a1_0235",
       "level": "b1",
-      "sentenceKo": "저희 ＿＿＿는 다섯 층이에요.",
+      "sentenceKo": "저희 건물은 다섯 층이에요. 건물마다 ＿＿＿가 달라요.",
       "answer": "층수",
-      "fullKo": "저희 층수는 다섯 층이에요.",
-      "de": "Wir wohnen im fünften Stock.",
-      "en": "We're on the fifth floor.",
+      "fullKo": "저희 건물은 다섯 층이에요. 건물마다 층수가 달라요.",
+      "de": "Unser Gebäude hat fünf Stockwerke. Die Zahl der Stockwerke ist von Gebäude zu Gebäude verschieden.",
+      "en": "Our building has five floors. The number of floors varies from building to building.",
       "distractors": [
         "복도",
         "교통카드",
@@ -15145,15 +15145,15 @@
     {
       "id": "cloze_a1_0237",
       "level": "b1",
-      "sentenceKo": "＿＿＿에 이름을 새로 붙였어요.",
+      "sentenceKo": "문에 새 ＿＿＿를 달았어요.",
       "answer": "문패",
-      "fullKo": "문패에 이름을 새로 붙였어요.",
-      "de": "Ich habe ein neues Namensschild an die Tür geklebt.",
+      "fullKo": "문에 새 문패를 달았어요.",
+      "de": "Ich habe ein neues Namensschild an der Tür angebracht.",
       "en": "I put a new nameplate on the door.",
       "distractors": [
-        "초인종",
-        "복도",
-        "이웃집"
+        "안내표",
+        "스티커",
+        "잠금장치"
       ],
       "topic": "Nachbarschaft"
     },
@@ -15211,9 +15211,9 @@
       "de": "Ich habe den Aushang gelesen, morgen wird der Aufzug repariert.",
       "en": "I read the notice, and the elevator is getting fixed tomorrow.",
       "distractors": [
-        "마시다",
-        "타다",
-        "와"
+        "안내 방송 대본",
+        "규칙집",
+        "입장권"
       ],
       "topic": "Nachbarschaft"
     },
@@ -15235,15 +15235,15 @@
     {
       "id": "cloze_a1_0243",
       "level": "b1",
-      "sentenceKo": "엘리베이터에서 ＿＿＿를 나누면 기분이 좋아져요.",
-      "answer": "이웃 인사",
-      "fullKo": "엘리베이터에서 이웃 인사를 나누면 기분이 좋아져요.",
-      "de": "Ein Gruß an die Nachbarn im Aufzug macht gute Laune.",
-      "en": "Exchanging greetings with neighbors in the elevator puts me in a good mood.",
+      "sentenceKo": "엘리베이터에서 이웃과 ＿＿＿ 기분이 좋아져요.",
+      "answer": "인사를 나누면",
+      "fullKo": "엘리베이터에서 이웃과 인사를 나누면 기분이 좋아져요.",
+      "de": "Es freut mich, meine Nachbarn im Aufzug zu begrüßen.",
+      "en": "I feel happy when I exchange greetings with my neighbors in the elevator.",
       "distractors": [
-        "트리트먼트",
-        "오",
-        "지우개"
+        "자리를 바꾸면",
+        "순서를 정하면",
+        "시간을 재면"
       ],
       "topic": "Nachbarschaft"
     },
@@ -15421,9 +15421,9 @@
       "de": "Der Unterricht fängt gleich an. Seid ihr bereit?",
       "en": "Class is about to start. Are you ready?",
       "distractors": [
-        "타다",
-        "읽다",
-        "랑"
+        "피곤한가요",
+        "기다리나요",
+        "처음인가요"
       ],
       "topic": "Schultasche"
     },
@@ -15571,9 +15571,9 @@
       "de": "Wenn die Ansage kommt, stehe ich auf.",
       "en": "When the arrival announcement comes, I stand up.",
       "distractors": [
-        "팔다",
-        "보다",
-        "에게"
+        "광고",
+        "노래",
+        "비상 신호"
       ],
       "topic": "U-Bahnkarte"
     },
@@ -15601,9 +15601,9 @@
       "de": "Die Ausstiegstür ist rechts.",
       "en": "The exit door is on the right.",
       "distractors": [
-        "돕다",
-        "쓰다",
-        "에게"
+        "보관함",
+        "화장실 쪽",
+        "탈의실"
       ],
       "topic": "U-Bahnkarte"
     },
@@ -15703,8 +15703,8 @@
       "sentenceKo": "봄에는 ＿＿＿가 커서 겉옷이 필요해요.",
       "answer": "일교차",
       "fullKo": "봄에는 일교차가 커서 겉옷이 필요해요.",
-      "de": "Im Frühling ist der Tag-Nacht-Unterschied groß, also brauche ich eine Jacke.",
-      "en": "In spring the day-to-night swing is big, so I need a jacket.",
+      "de": "Im Frühling ist der Temperaturunterschied zwischen Tag und Nacht groß, deshalb brauche ich eine Jacke.",
+      "en": "In spring the difference between daytime and nighttime temperatures is large, so I need a jacket.",
       "distractors": [
         "미세먼지",
         "일기예보",
@@ -15721,9 +15721,9 @@
       "de": "Heute ist es wirklich schwül.",
       "en": "It's really humid today.",
       "distractors": [
-        "제출해요",
-        "졸업해요",
-        "입어요"
+        "건조해요",
+        "맑아요",
+        "따뜻해요"
       ],
       "topic": "Wetterschicht"
     },
@@ -15736,9 +15736,9 @@
       "de": "Weil es am Morgen kühl war, habe ich mir einen Schal umgelegt.",
       "en": "Because the morning was chilly, I put on a scarf.",
       "distractors": [
-        "제출해서",
-        "졸업해서",
-        "마셔서"
+        "따뜻해서",
+        "습해서",
+        "더워서"
       ],
       "topic": "Wetterschicht"
     },
@@ -15796,9 +15796,9 @@
       "de": "Es tut mir wirklich leid, dass ich zu spät gekommen bin.",
       "en": "I'm really sorry that I came late.",
       "distractors": [
-        "끝나다",
-        "마시다",
-        "과"
+        "반가워요",
+        "축하해요",
+        "기대돼요"
       ],
       "topic": "Entschuldigung"
     },
@@ -15811,9 +15811,9 @@
       "de": "Andrea, vielen Dank!",
       "en": "Andrea, thank you so much!",
       "distractors": [
-        "쓰다",
-        "타다",
-        "에게"
+        "괜찮아요",
+        "기다려요",
+        "축하해요"
       ],
       "topic": "Entschuldigung"
     },
@@ -15871,9 +15871,9 @@
       "de": "Wenn du einen Fehler machst, ist das kein Problem.",
       "en": "If you make a mistake, no problem.",
       "distractors": [
-        "먹다",
-        "자다",
-        "랑"
+        "조금 어려워요",
+        "아직 몰라요",
+        "시간이 필요해요"
       ],
       "topic": "Entschuldigung"
     },
@@ -15886,9 +15886,9 @@
       "de": "Nein, ich danke dir!",
       "en": "No, it's me who should thank you!",
       "distractors": [
-        "먹다",
-        "읽다",
-        "에서"
+        "제가 할게요",
+        "먼저 가세요",
+        "잠시만요"
       ],
       "topic": "Entschuldigung"
     },
@@ -15901,9 +15901,9 @@
       "de": "Einen Moment bitte.",
       "en": "Just a moment, please.",
       "distractors": [
-        "끝나다",
-        "알다",
-        "과"
+        "괜찮아요",
+        "어서 오세요",
+        "다녀왔어요"
       ],
       "topic": "Entschuldigung"
     },
@@ -15916,9 +15916,9 @@
       "de": "Ich habe es nicht richtig gehört. Sagen Sie es bitte noch einmal.",
       "en": "I didn't catch that. Please say it again.",
       "distractors": [
-        "알다",
-        "타다",
-        "과"
+        "크게 웃어 주세요",
+        "잠시 기다려 주세요",
+        "먼저 들어가세요"
       ],
       "topic": "Entschuldigung"
     },
@@ -15946,9 +15946,9 @@
       "de": "Vielen Dank.",
       "en": "Thank you so much.",
       "distractors": [
-        "보다",
-        "읽다",
-        "와"
+        "다시 올게요",
+        "괜찮아요",
+        "반가워요"
       ],
       "topic": "Entschuldigung"
     },
@@ -15961,9 +15961,9 @@
       "de": "Es tut mir sehr leid, dass ich zu spät bin.",
       "en": "I'm very sorry I'm late.",
       "distractors": [
-        "돕다",
-        "알다",
-        "에게"
+        "먼저 갈게요",
+        "기대할게요",
+        "반가워요"
       ],
       "topic": "Entschuldigung"
     },
@@ -16006,9 +16006,9 @@
       "de": "Am Wochenende ist das Datenvolumen unbegrenzt, also schaue ich ohne Sorge Videos.",
       "en": "Data is unlimited on weekends, so I watch videos without worrying.",
       "distractors": [
-        "모르다",
-        "끝나다",
-        "과"
+        "한정판",
+        "일회용",
+        "선불"
       ],
       "topic": "Handytarif"
     },
@@ -16075,11 +16075,11 @@
     {
       "id": "cloze_a2_0179",
       "level": "b1",
-      "sentenceKo": "이번 달 ＿＿＿가 평소보다 높아요.",
+      "sentenceKo": "이번 달 ＿＿＿에 나온 금액이 평소보다 높아요.",
       "answer": "청구서",
-      "fullKo": "이번 달 청구서가 평소보다 높아요.",
-      "de": "Die Rechnung diesen Monat ist höher als sonst.",
-      "en": "This month's bill is higher than usual.",
+      "fullKo": "이번 달 청구서에 나온 금액이 평소보다 높아요.",
+      "de": "Der Betrag auf der Rechnung ist diesen Monat höher als sonst.",
+      "en": "The amount on this month's bill is higher than usual.",
       "distractors": [
         "요금제",
         "다이어트",
@@ -16135,15 +16135,15 @@
     {
       "id": "cloze_a2_0183",
       "level": "b1",
-      "sentenceKo": "부족하면 ＿＿＿을 추가로 사요.",
-      "answer": "데이터 충전",
-      "fullKo": "부족하면 데이터 충전을 추가로 사요.",
-      "de": "Wenn es nicht reicht, kaufe ich eine Datenaufladung dazu.",
-      "en": "If it is not enough, I buy a data top-up.",
+      "sentenceKo": "데이터가 부족하면 추가로 ＿＿＿.",
+      "answer": "충전해요",
+      "fullKo": "데이터가 부족하면 추가로 충전해요.",
+      "de": "Wenn mein Datenvolumen nicht reicht, buche ich zusätzliches Volumen.",
+      "en": "If I run low on mobile data, I buy a top-up.",
       "distractors": [
-        "기간",
-        "조건",
-        "가능성"
+        "저장해요",
+        "초기화해요",
+        "반납해요"
       ],
       "topic": "Handytarif"
     },
@@ -16291,9 +16291,9 @@
       "de": "Der Schalterschluss ist um vier, deshalb habe ich mich beeilt.",
       "en": "The counter closes at four, so I hurried.",
       "distractors": [
-        "쓰다",
-        "자다",
-        "랑"
+        "첫 상담",
+        "점심시간",
+        "방문 일정"
       ],
       "topic": "Bankschalter"
     },
@@ -16741,9 +16741,9 @@
       "de": "Die Biotüte kommt nur in die vorgesehene Tonne.",
       "en": "Food-waste bags go only in the designated bin.",
       "distractors": [
-        "끝나다",
-        "다니다",
-        "와"
+        "장바구니",
+        "선물 상자",
+        "우편 봉투"
       ],
       "topic": "Hausordnung"
     },
@@ -16810,26 +16810,26 @@
     {
       "id": "cloze_a2_0228",
       "level": "b1",
-      "sentenceKo": "소파는 ＿＿＿로 신청해야 해요.",
-      "answer": "대형폐기",
-      "fullKo": "소파는 대형폐기로 신청해야 해요.",
-      "de": "Das Sofa muss als Sperrmüll angemeldet werden.",
-      "en": "The sofa must be booked as bulk waste.",
+      "sentenceKo": "소파를 버리려면 ＿＿＿로 배출 신고를 해야 해요.",
+      "answer": "대형 폐기물",
+      "fullKo": "소파를 버리려면 대형 폐기물로 배출 신고를 해야 해요.",
+      "de": "Hier muss man ein Sofa zur Sperrmüllabholung anmelden, wenn man es entsorgen möchte.",
+      "en": "Here, you need to register a sofa for bulky waste collection before disposing of it.",
       "distractors": [
-        "청구서",
-        "벨트",
-        "구"
+        "재활용 종이",
+        "음식물 쓰레기",
+        "폐건전지"
       ],
       "topic": "Hausordnung"
     },
     {
       "id": "cloze_a2_0229",
       "level": "b1",
-      "sentenceKo": "밤에 경비 ＿＿＿이 두 번 돌아요.",
+      "sentenceKo": "밤에는 경비원이 두 번 ＿＿＿을 돌아요.",
       "answer": "순찰",
-      "fullKo": "밤에 경비 순찰이 두 번 돌아요.",
-      "de": "Nachts macht der Wachdienst zwei Rundgänge.",
-      "en": "At night security does two patrols.",
+      "fullKo": "밤에는 경비원이 두 번 순찰을 돌아요.",
+      "de": "Nachts macht der Sicherheitsdienst zwei Kontrollgänge.",
+      "en": "The security guard makes two rounds at night.",
       "distractors": [
         "입주민",
         "영상",
@@ -16960,11 +16960,11 @@
     {
       "id": "cloze_a2_0238",
       "level": "b1",
-      "sentenceKo": "일주일에 십오 시간을 일하면 ＿＿＿이 나와요.",
+      "sentenceKo": "급여 명세서에 ＿＿＿이 따로 적혀 있어요.",
       "answer": "주휴수당",
-      "fullKo": "일주일에 십오 시간을 일하면 주휴수당이 나와요.",
-      "de": "Bei fünfzehn Stunden pro Woche gibt es Wochenruhegeld.",
-      "en": "If you work fifteen hours a week, you get weekly rest pay.",
+      "fullKo": "급여 명세서에 주휴수당이 따로 적혀 있어요.",
+      "de": "Auf meiner Lohnabrechnung ist die Vergütung für den bezahlten wöchentlichen Ruhetag separat aufgeführt.",
+      "en": "My payslip lists pay for the weekly paid rest day separately.",
       "distractors": [
         "시급",
         "야간수당",
@@ -17035,15 +17035,15 @@
     {
       "id": "cloze_a2_0243",
       "level": "b1",
-      "sentenceKo": "＿＿＿를 문자로 받았어요.",
-      "answer": "시급 명세서",
-      "fullKo": "시급 명세서를 문자로 받았어요.",
-      "de": "Ich habe den Lohnzettel per Nachricht bekommen.",
-      "en": "I received the wage slip by text.",
+      "sentenceKo": "시급과 근무 시간이 적힌 ＿＿＿를 문자로 받았어요.",
+      "answer": "급여 명세서",
+      "fullKo": "시급과 근무 시간이 적힌 급여 명세서를 문자로 받았어요.",
+      "de": "Die Lohnabrechnung mit meinem Stundenlohn und meinen Arbeitsstunden kam per SMS.",
+      "en": "I received a text with my payslip showing my hourly rate and hours worked.",
       "distractors": [
-        "입다",
-        "오다",
-        "와"
+        "예약 확인서",
+        "진료비 명세서",
+        "이용 안내서"
       ],
       "topic": "Nebenjob"
     },
@@ -17083,8 +17083,8 @@
       "sentenceKo": "지갑은 ＿＿＿에 삼 일 동안 있어요.",
       "answer": "보관함",
       "fullKo": "지갑은 보관함에 삼 일 동안 있어요.",
-      "de": "Die Geldbörse bleibt drei Tage in der Aufbewahrung.",
-      "en": "The wallet stays at the holding desk for three days.",
+      "de": "Das Portemonnaie bleibt drei Tage im Schließfach.",
+      "en": "The wallet will be in the locker for three days.",
       "distractors": [
         "갈색",
         "컵",
@@ -17276,14 +17276,14 @@
       "id": "cloze_a2_0259",
       "level": "b1",
       "sentenceKo": "인기 부스에서는 오전부터 사람들이 ＿＿＿.",
-      "answer": "줄서요",
-      "fullKo": "인기 부스에서는 오전부터 사람들이 줄서요.",
-      "de": "An beliebten Ständen stehen schon am Vormittag viele Leute an.",
-      "en": "At popular booths, lots of people queue from the morning.",
+      "answer": "줄을 서요",
+      "fullKo": "인기 부스에서는 오전부터 사람들이 줄을 서요.",
+      "de": "An beliebten Ständen stehen die Leute schon vormittags Schlange.",
+      "en": "People start lining up at popular booths in the morning.",
       "distractors": [
-        "습해요",
-        "녹아요",
-        "식어요"
+        "청소를 해요",
+        "불을 켜요",
+        "상자를 열어요"
       ],
       "topic": "Feststand"
     },
@@ -17305,15 +17305,15 @@
     {
       "id": "cloze_a2_0261",
       "level": "b1",
-      "sentenceKo": "＿＿＿은 한 사람당 한 개만 드릴 수 있어요.",
-      "answer": "무료시식",
-      "fullKo": "무료시식은 한 사람당 한 개만 드릴 수 있어요.",
-      "de": "Pro Person können wir nur eine Kostprobe geben.",
-      "en": "We can only give one free sample per person.",
+      "sentenceKo": "＿＿＿ 음식은 한 사람에게 하나씩만 드려요.",
+      "answer": "무료 시식용",
+      "fullKo": "무료 시식용 음식은 한 사람에게 하나씩만 드려요.",
+      "de": "Wir geben jeder Person eine kostenlose Kostprobe.",
+      "en": "We give each person one free sample.",
       "distractors": [
-        "휴식",
-        "분리배출",
-        "감기약"
+        "배달용",
+        "전시용",
+        "촬영용"
       ],
       "topic": "Feststand"
     },
@@ -17335,11 +17335,11 @@
     {
       "id": "cloze_a2_0263",
       "level": "b1",
-      "sentenceKo": "다섯 개 ＿＿＿를 모으면 차를 받아요.",
+      "sentenceKo": "＿＿＿ 다섯 개를 모으면 차를 받아요.",
       "answer": "스탬프",
-      "fullKo": "다섯 개 스탬프를 모으면 차를 받아요.",
+      "fullKo": "스탬프 다섯 개를 모으면 차를 받아요.",
       "de": "Mit fünf Stempeln bekommt man einen Tee.",
-      "en": "If you collect five stamps, you get tea.",
+      "en": "Collect five stamps to get a cup of tea.",
       "distractors": [
         "축제",
         "부스",
@@ -17533,8 +17533,8 @@
       "sentenceKo": "답장이 없어서 ＿＿＿을 짧게 보냈어요.",
       "answer": "후속 메일",
       "fullKo": "답장이 없어서 후속 메일을 짧게 보냈어요.",
-      "de": "Weil keine Antwort kam, habe ich eine kurze Folgmail geschickt.",
-      "en": "No reply came, so I sent a short follow-up mail.",
+      "de": "Da keine Antwort kam, schrieb ich eine kurze Folge-E-Mail.",
+      "en": "I sent a short follow-up email because I hadn't received a reply.",
       "distractors": [
         "우편함",
         "여권",
@@ -17560,15 +17560,15 @@
     {
       "id": "cloze_b1_0190",
       "level": "b1",
-      "sentenceKo": "＿＿＿으로 시간을 배려한다고 썼어요.",
-      "answer": "공손한 맺음",
-      "fullKo": "공손한 맺음으로 시간을 배려한다고 썼어요.",
-      "de": "Im höflichen Schluss habe ich geschrieben, dass ich die Zeit respektiere.",
-      "en": "In the polite closing I wrote that I respect their time.",
+      "sentenceKo": "상대가 시간을 내 준 데 감사하며 메일을 ＿＿＿ 마무리했어요.",
+      "answer": "공손하게",
+      "fullKo": "상대가 시간을 내 준 데 감사하며 메일을 공손하게 마무리했어요.",
+      "de": "Zum höflichen Abschluss der E-Mail bedankte ich mich für die Zeit meines Gegenübers.",
+      "en": "I closed the email politely by thanking the recipient for their time.",
       "distractors": [
-        "입다",
-        "보다",
-        "랑"
+        "다급하게",
+        "무뚝뚝하게",
+        "익명으로"
       ],
       "topic": "Dienstmail"
     },
@@ -17650,15 +17650,15 @@
     {
       "id": "cloze_b1_0196",
       "level": "b1",
-      "sentenceKo": "밤늦게 오면 ＿＿＿을 보내요.",
-      "answer": "손님 사전 알림",
-      "fullKo": "밤늦게 오면 손님 사전 알림을 보내요.",
-      "de": "Wenn Gäste spät kommen, schicke ich eine Gästeankündigung.",
-      "en": "If guests come late, I send a guest notice.",
+      "sentenceKo": "밤늦게 손님이 올 예정이면 ＿＿＿ 동거인에게 알려요.",
+      "answer": "미리",
+      "fullKo": "밤늦게 손님이 올 예정이면 미리 동거인에게 알려요.",
+      "de": "Wenn ich spät abends Besuch erwarte, gebe ich meiner Wohngemeinschaft vorher Bescheid.",
+      "en": "If I'm expecting a guest late at night, I let my housemates know in advance.",
       "distractors": [
-        "공용 선반",
-        "청소 당번",
-        "공과금 정산"
+        "나중에",
+        "몰래",
+        "대신"
       ],
       "topic": "WG-Gespräch"
     },
@@ -17686,9 +17686,9 @@
       "de": "Die Reihenfolge fürs Wäschewaschen habe ich als Tabelle aufgehängt.",
       "en": "I put up a chart of the laundry order.",
       "distractors": [
-        "보다",
-        "마시다",
-        "랑"
+        "당번 제도",
+        "식사 메뉴",
+        "방 배치"
       ],
       "topic": "WG-Gespräch"
     },
@@ -17710,15 +17710,15 @@
     {
       "id": "cloze_b1_0200",
       "level": "b1",
-      "sentenceKo": "밤에는 ＿＿＿을 더 조용히 해요.",
-      "answer": "문 닫힘",
-      "fullKo": "밤에는 문 닫힘을 더 조용히 해요.",
-      "de": "Nachts mache ich das Türschließen leiser.",
-      "en": "At night I close the door more quietly.",
+      "sentenceKo": "밤에는 문을 ＿＿＿ 닫아요.",
+      "answer": "살며시",
+      "fullKo": "밤에는 문을 살며시 닫아요.",
+      "de": "Nachts schließe ich die Tür leise.",
+      "en": "At night I close the door quietly.",
       "distractors": [
-        "공용 선반",
-        "청소 당번",
-        "공과금 정산"
+        "세게",
+        "급히",
+        "번갈아"
       ],
       "topic": "WG-Gespräch"
     },
@@ -17776,9 +17776,9 @@
       "de": "Die Schadensmeldung habe ich noch am Nachmittag gemacht.",
       "en": "I filed the claim the same afternoon.",
       "distractors": [
-        "다니다",
-        "먹다",
-        "와"
+        "계약 검토",
+        "상담 취소",
+        "주소지 조사"
       ],
       "topic": "Versicherungsfall"
     },
@@ -17833,8 +17833,8 @@
       "sentenceKo": "＿＿＿이 언제 입금되는지 물었어요.",
       "answer": "보험금",
       "fullKo": "보험금이 언제 입금되는지 물었어요.",
-      "de": "Ich habe gefragt, wann die Versicherungssumme eingeht.",
-      "en": "I asked when the payout will be deposited.",
+      "de": "Ich habe gefragt, wann die Versicherungsleistung überwiesen wird.",
+      "en": "I asked when the insurance payout would be transferred.",
       "distractors": [
         "자기부담금",
         "보관기간",
@@ -17863,12 +17863,12 @@
       "sentenceKo": "＿＿＿가 하나 빠져서 보완했어요.",
       "answer": "청구 서류",
       "fullKo": "청구 서류가 하나 빠져서 보완했어요.",
-      "de": "Eine der Antragsunterlagen fehlte, deshalb habe ich nachgereicht.",
-      "en": "One claim document was missing, so I supplemented it.",
+      "de": "Eines der Antragsdokumente fehlte. Ich habe es nachgereicht.",
+      "en": "One of the documents for the claim was missing, so I supplied it.",
       "distractors": [
-        "먹다",
-        "돕다",
-        "으로"
+        "안내 자료",
+        "계좌 정보",
+        "참고 자료"
       ],
       "topic": "Versicherungsfall"
     },
@@ -17911,9 +17911,9 @@
       "de": "Den Hergang habe ich in zeitlicher Reihenfolge geschrieben.",
       "en": "I wrote the incident account in time order.",
       "distractors": [
-        "자다",
-        "고르다",
-        "와"
+        "수리 절차",
+        "보상 사례",
+        "준비 단계"
       ],
       "topic": "Versicherungsfall"
     },
@@ -18070,15 +18070,15 @@
     {
       "id": "cloze_b1_0224",
       "level": "b2",
-      "sentenceKo": "현장에서는 ＿＿＿를 카드로만 할 수 있다고 안내받았어요.",
-      "answer": "수수료 납부",
+      "sentenceKo": "현장에서는 ＿＿＿ 카드로만 할 수 있다고 안내받았어요.",
+      "answer": "수수료 납부를",
       "fullKo": "현장에서는 수수료 납부를 카드로만 할 수 있다고 안내받았어요.",
       "de": "Mir wurde gesagt, dass die Gebühren vor Ort nur mit Karte bezahlt werden können.",
       "en": "I was told that the fees could only be paid by card in person.",
       "distractors": [
-        "다니다",
-        "돕다",
-        "과"
+        "서비스 이용료를",
+        "상담 비용을",
+        "배송료를"
       ],
       "topic": "Amtgang"
     },
@@ -18191,14 +18191,14 @@
       "id": "cloze_b1_0232",
       "level": "b1",
       "sentenceKo": "다음 조를 위해 ＿＿＿를 남겼어요.",
-      "answer": "인수 메모",
-      "fullKo": "다음 조를 위해 인수 메모를 남겼어요.",
-      "de": "Für die nächste Gruppe habe ich eine Übergabenotiz hinterlassen.",
-      "en": "I left a handover note for the next team.",
+      "answer": "인계 메모",
+      "fullKo": "다음 조를 위해 인계 메모를 남겼어요.",
+      "de": "Ich hinterließ eine Übergabenotiz für die nächste Schicht.",
+      "en": "I left a handover note for the next shift.",
       "distractors": [
-        "우표",
-        "목도리",
-        "주사"
+        "주문서",
+        "출석부",
+        "세금 고지서"
       ],
       "topic": "Ehrenamtsschicht"
     },
@@ -18268,8 +18268,8 @@
       "sentenceKo": "＿＿＿보다 십 분 일찍 도착해요.",
       "answer": "교대 시간",
       "fullKo": "교대 시간보다 십 분 일찍 도착해요.",
-      "de": "Ich komme zehn Minuten vor der Ablösezeit.",
-      "en": "I arrive ten minutes before relief time.",
+      "de": "Ich komme zehn Minuten vor dem Schichtwechsel an.",
+      "en": "I arrive ten minutes before the shift change.",
       "distractors": [
         "봉사 시간",
         "배정표",
@@ -18328,8 +18328,8 @@
       "sentenceKo": "＿＿＿에 준비물을 적어 보내요.",
       "answer": "알림장",
       "fullKo": "알림장에 준비물을 적어 보내요.",
-      "de": "Ins Mitteilungsheft schreibe ich, was mitzubringen ist.",
-      "en": "I list what to bring in the home note.",
+      "de": "Ich schreibe ins Mitteilungsheft, was mitgebracht werden soll, und gebe es mit.",
+      "en": "I send the school communication notebook home with a list of things to bring.",
       "distractors": [
         "학부모 면담",
         "상담 시간",
@@ -18358,8 +18358,8 @@
       "sentenceKo": "＿＿＿는 좋아졌지만 숙제 속도가 느려요.",
       "answer": "학습 태도",
       "fullKo": "학습 태도는 좋아졌지만 숙제 속도가 느려요.",
-      "de": "Die Lernhaltung ist besser, aber die Hausaufgaben dauern länger.",
-      "en": "The study attitude improved, but homework is slower.",
+      "de": "Die Einstellung zum Lernen hat sich verbessert, aber die Hausaufgaben dauern lange.",
+      "en": "Their attitude to studying has improved, but they still work slowly on homework.",
       "distractors": [
         "하나",
         "차",
@@ -18385,26 +18385,26 @@
     {
       "id": "cloze_b1_0245",
       "level": "b1",
-      "sentenceKo": "＿＿＿에 현장학습 날짜가 있어요.",
-      "answer": "가정 통신",
-      "fullKo": "가정 통신에 현장학습 날짜가 있어요.",
-      "de": "Im Elternbrief steht das Datum des Ausflugs.",
-      "en": "The school letter has the field-trip date.",
+      "sentenceKo": "＿＿＿에 현장 학습 날짜가 적혀 있어요.",
+      "answer": "가정통신문",
+      "fullKo": "가정통신문에 현장 학습 날짜가 적혀 있어요.",
+      "de": "Im Elternbrief steht das Datum des Schulausflugs.",
+      "en": "The school notice to families gives the date of the field trip.",
       "distractors": [
-        "사과",
-        "커피",
-        "모자"
+        "성적표",
+        "주문서",
+        "이력서"
       ],
       "topic": "Elterngespräch"
     },
     {
       "id": "cloze_b1_0246",
       "level": "b1",
-      "sentenceKo": "＿＿＿은 조용히 뒤쪽에 앉아요.",
+      "sentenceKo": "＿＿＿ 때는 교실 뒤쪽에 조용히 앉아요.",
       "answer": "참관 수업",
-      "fullKo": "참관 수업은 조용히 뒤쪽에 앉아요.",
-      "de": "Bei der Hospitation sitze ich hinten und bleibe still.",
-      "en": "During class observation I sit quietly at the back.",
+      "fullKo": "참관 수업 때는 교실 뒤쪽에 조용히 앉아요.",
+      "de": "Beim Unterrichtsbesuch sitze ich ruhig hinten im Klassenzimmer.",
+      "en": "When I observe a class, I sit quietly at the back of the classroom.",
       "distractors": [
         "학부모 면담",
         "알림장",
@@ -18526,9 +18526,9 @@
       "de": "Die Vor-Ort-Reparatur sei nur vormittags möglich.",
       "en": "They said on-site repair is only possible in the morning.",
       "distractors": [
-        "돕다",
-        "쓰다",
-        "에서"
+        "서류 배부",
+        "전화 안내",
+        "택배 수거"
       ],
       "topic": "Reparaturwortschatz"
     },
@@ -18646,9 +18646,9 @@
       "de": "Ich habe geprüft, ob auf dem Reparaturbeleg das ausgetauschte Teil aufgeführt ist.",
       "en": "I checked whether the repair receipt listed the replaced part.",
       "distractors": [
-        "알다",
-        "자다",
-        "에서"
+        "계약서",
+        "영수증",
+        "설명서"
       ],
       "topic": "Reparaturwortschatz"
     },
@@ -18730,15 +18730,15 @@
     {
       "id": "cloze_b1_0268",
       "level": "b1",
-      "sentenceKo": "＿＿＿이 되는지 저녁에 답변을 줄 거예요.",
-      "answer": "숙소 이월",
-      "fullKo": "숙소 이월이 되는지 저녁에 답변을 줄 거예요.",
-      "de": "Ob eine Übernachtungsverschiebung möglich ist, sagen sie am Abend.",
-      "en": "They will say this evening whether a stay shift is possible.",
+      "sentenceKo": "＿＿＿을 다음 날짜로 옮길 수 있는지 저녁에 답해 주기로 했어요.",
+      "answer": "숙소 예약",
+      "fullKo": "숙소 예약을 다음 날짜로 옮길 수 있는지 저녁에 답해 주기로 했어요.",
+      "de": "Man wollte mir am Abend mitteilen, ob sich die Unterkunftsbuchung verschieben lässt.",
+      "en": "They said they'd let me know in the evening whether I could move my accommodation booking to a later date.",
       "distractors": [
-        "회원권",
-        "하숙집",
-        "위약금"
+        "진찰 일정",
+        "입학 면접",
+        "방문 일정"
       ],
       "topic": "Reiseänderung"
     },
@@ -18826,9 +18826,9 @@
       "de": "Die Umbuchungsgebühr habe ich sofort mit Karte gezahlt.",
       "en": "I paid the change fee by card immediately.",
       "distractors": [
-        "고르다",
-        "빌리다",
-        "와"
+        "상담비",
+        "예약비",
+        "교통비"
       ],
       "topic": "Reiseänderung"
     },
@@ -18883,8 +18883,8 @@
       "sentenceKo": "다음 분기에 진척을 확인할 수 있는 항목을 ＿＿＿로 정했어요.",
       "answer": "개선 과제",
       "fullKo": "다음 분기에 진척을 확인할 수 있는 항목을 개선 과제로 정했어요.",
-      "de": "Wir haben Maßnahmen ausgewählt, deren Fortschritt sich im nächsten Quartal überprüfen lässt.",
-      "en": "We chose improvement initiatives we could track over the next quarter.",
+      "de": "Als Verbesserungsaufgabe wählten wir einen Punkt, bei dem wir im nächsten Quartal den Fortschritt prüfen können.",
+      "en": "We chose an item whose progress we can assess next quarter as an improvement task.",
       "distractors": [
         "비행기",
         "화이트보드",
@@ -18991,9 +18991,9 @@
       "de": "Im Verbesserungsplan habe ich die nötigen Schulungen und den Zeitplan für die Unterstützung festgehalten.",
       "en": "The improvement plan included the training needed and the schedule for support.",
       "distractors": [
-        "성과 면담",
-        "목표 대비",
-        "개선 과제"
+        "수료증",
+        "영수증",
+        "납품 확인서"
       ],
       "topic": "Beurteilung"
     },
@@ -19108,8 +19108,8 @@
       "sentenceKo": "나중에 촬영 시점을 확인할 수 있도록 날짜가 보이는 ＿＿＿을 찍었어요.",
       "answer": "증거 사진",
       "fullKo": "나중에 촬영 시점을 확인할 수 있도록 날짜가 보이는 증거 사진을 찍었어요.",
-      "de": "Ich habe das Beweisfoto so aufgenommen, dass das Datum zu sehen ist und ich später nachvollziehen kann, wann es entstanden ist.",
-      "en": "I took the photo with the date visible so I could check later when it was taken.",
+      "de": "Ich machte ein Beweisfoto mit sichtbarem Datum, damit sich der Aufnahmezeitpunkt später prüfen lässt.",
+      "en": "I took a photo with the date visible so we could verify when it was taken.",
       "distractors": [
         "내용증명",
         "검사 장면",
@@ -19231,9 +19231,9 @@
       "de": "Der Ausschnitt wurde mit der vollständigen Aufnahme verglichen, um zu prüfen, ob der selektive Schnitt die Bedeutung der Aussage verändert hatte.",
       "en": "The clip was compared with the full recording to check whether selective editing had changed the meaning of the remark.",
       "distractors": [
-        "사실 확인",
-        "맥락 생략",
-        "논점 전환"
+        "음량 조절",
+        "음원 복원",
+        "자막 번역"
       ],
       "topic": "Medienkompetenz"
     },
@@ -19246,9 +19246,9 @@
       "de": "Um Werbung von redaktionellen Artikeln zu unterscheiden, wurde nach einer Sponsoring-Kennzeichnung gesucht.",
       "en": "To tell advertising from an editorial article, we checked for a sponsorship label.",
       "distractors": [
-        "읽다",
-        "마시다",
-        "랑"
+        "광고 문구",
+        "날짜",
+        "회사 로고"
       ],
       "topic": "Medienkompetenz"
     },
@@ -19666,9 +19666,9 @@
       "de": "Wir haben die Diskussion auf fünfzehn Minuten begrenzt und vor Ablauf die nächsten Schritte festgelegt.",
       "en": "We set a fifteen-minute time limit for the discussion and decided on the next steps before it ended.",
       "distractors": [
-        "핵심 조건",
-        "발언 순번",
-        "협상 기한"
+        "휴식 시간",
+        "준비 시간",
+        "발표 시간"
       ],
       "topic": "Teamverhandlung"
     },
@@ -20281,9 +20281,9 @@
       "de": "Die Quellenliste enthielt alle im Haupttext zitierten Materialien.",
       "en": "The list of sources included everything cited in the main text.",
       "distractors": [
-        "입다",
-        "빌리다",
-        "랑"
+        "참석자 명단",
+        "가격표",
+        "시간표"
       ],
       "topic": "Kurzreferat"
     },
@@ -23323,7 +23323,7 @@
       "sentenceKo": "제조사가 조사 결과를 ＿＿＿했지만 특정 연령대에 표본이 집중됐다는 문제는 해소되지 않았습니다.",
       "answer": "반박",
       "fullKo": "제조사가 조사 결과를 반박했지만 특정 연령대에 표본이 집중됐다는 문제는 해소되지 않았습니다.",
-      "de": "Der Hersteller wies die Untersuchungsergebnisse zurück. Das Problem, dass eine bestimmte Altersgruppe in der Stichprobe überrepräsentiert war, blieb jedoch bestehen.",
+      "de": "Trotz des Gegenarguments des Herstellers bleibt das Problem mit der Stichprobe bestehen.",
       "en": "The manufacturer challenged the findings, but the overrepresentation of one age group in the sample remained an issue.",
       "distractors": [
         "검증",
@@ -23455,11 +23455,11 @@
     {
       "id": "cloze_c1_0192",
       "level": "c1",
-      "sentenceKo": "게임 이용이 밤에 몰리는 ＿＿＿가 나타났는지 확인해야 합니다.",
+      "sentenceKo": "야간 게임을 줄이려던 조치가 오히려 밤에 게임을 더 하게 만드는 ＿＿＿를 냈습니다.",
       "answer": "역효과",
-      "fullKo": "게임 이용이 밤에 몰리는 역효과가 나타났는지 확인해야 합니다.",
-      "de": "Wir müssen prüfen, ob die Regelung insofern kontraproduktiv war, als sich das Spielen verstärkt in die Nacht verlagerte.",
-      "en": "We need to check whether the regulation backfired by concentrating gaming activity at night.",
+      "fullKo": "야간 게임을 줄이려던 조치가 오히려 밤에 게임을 더 하게 만드는 역효과를 냈습니다.",
+      "de": "Die Maßnahme sollte das Spielen in der Nacht einschränken, bewirkte aber das Gegenteil.",
+      "en": "The measure was meant to reduce nighttime gaming, but it backfired and people played more at night.",
       "distractors": [
         "우회",
         "완화",
@@ -23530,11 +23530,11 @@
     {
       "id": "cloze_c1_0197",
       "level": "c1",
-      "sentenceKo": "팬 자막 팀은 ＿＿＿로 작업하고 있으며 번역과 검수에 든 시간을 기록하기 시작했다.",
+      "sentenceKo": "번역자들은 오래전부터 ＿＿＿로 일해 왔습니다.",
       "answer": "무보수",
-      "fullKo": "팬 자막 팀은 무보수로 작업하고 있으며 번역과 검수에 든 시간을 기록하기 시작했다.",
-      "de": "Das Team für Fanuntertitel arbeitet unbezahlt und hat begonnen, die Zeit für Übersetzung und Prüfung zu erfassen.",
-      "en": "The fan subtitling team works without pay and has started recording time spent on translation and review.",
+      "fullKo": "번역자들은 오래전부터 무보수로 일해 왔습니다.",
+      "de": "Die Übersetzenden arbeiten schon seit Langem ohne Vergütung.",
+      "en": "The translators have been working without pay for a long time.",
       "distractors": [
         "업무",
         "교수",
@@ -23620,11 +23620,11 @@
     {
       "id": "cloze_c1_0203",
       "level": "c1",
-      "sentenceKo": "행사 직전 문의가 폭주하면서 소수 운영진에게 업무가 몰려 ＿＿＿가 걸렸다.",
+      "sentenceKo": "행사 직전에 일이 한 팀에 몰리면서 ＿＿＿가 생겼습니다.",
       "answer": "과부하",
-      "fullKo": "행사 직전 문의가 폭주하면서 소수 운영진에게 업무가 몰려 과부하가 걸렸다.",
-      "de": "Kurz vor der Veranstaltung gingen so viele Anfragen ein, dass einige wenige im Organisationsteam überlastet waren.",
-      "en": "Just before the event, a flood of inquiries overwhelmed a handful of organizers.",
+      "fullKo": "행사 직전에 일이 한 팀에 몰리면서 과부하가 생겼습니다.",
+      "de": "Kurz vor der Veranstaltung landete zu viel Arbeit bei einem Team, das dadurch überlastet war.",
+      "en": "Just before the event, too much work fell to one team, leaving it overloaded.",
       "distractors": [
         "착취",
         "출처",
@@ -23788,8 +23788,8 @@
       "sentenceKo": "표현의 ＿＿＿를 판단할 때는 단어 자체뿐 아니라 발화의 맥락도 고려해야 한다.",
       "answer": "수위",
       "fullKo": "표현의 수위를 판단할 때는 단어 자체뿐 아니라 발화의 맥락도 고려해야 한다.",
-      "de": "Bei der Beurteilung der Schärfe einer Äußerung sollte neben den Wörtern selbst auch ihr Kontext berücksichtigt werden.",
-      "en": "Assessing the severity of language requires considering the context of the utterance as well as the words themselves.",
+      "de": "Wenn wir Äußerungen nach ihrer Schärfe einstufen, können wir schneller entscheiden.",
+      "en": "Classifying expressions by their intensity helps us make decisions faster.",
       "distractors": [
         "경위",
         "임계치",
@@ -23894,7 +23894,7 @@
       "answer": "오작동",
       "fullKo": "검침기 오작동으로 평소 요금의 세 배가 청구되어 이용자가 재검토를 요청했다.",
       "de": "Wegen einer Fehlfunktion des Zählers wurde das Dreifache des üblichen Betrags berechnet, woraufhin die betroffene Person eine Überprüfung beantragte.",
-      "en": "A meter malfunction resulted in a bill three times the usual amount, prompting the user to request a review.",
+      "en": "Because the meter malfunctioned, I was billed three times the usual amount.",
       "distractors": [
         "읽씹",
         "비용",
@@ -23911,9 +23911,9 @@
       "de": "Beschränkt sich das Abhilfeverfahren auf eine Eingangsbestätigung, hilft es nicht bei der Korrektur einer falschen Rechnung.",
       "en": "If the redress process stops at acknowledging receipt, it does not help correct an inaccurate bill.",
       "distractors": [
-        "소명",
-        "시정",
-        "재검토"
+        "승진",
+        "가입",
+        "채용"
       ],
       "topic": "Automatisierung & Rechtsweg"
     },
@@ -23924,7 +23924,7 @@
       "answer": "소명",
       "fullKo": "이용자에게 소명 기회를 주지 않고 내린 결정은 근거를 다시 검토할 필요가 있다.",
       "de": "Wurde entschieden, ohne der betroffenen Person Gelegenheit zur Stellungnahme zu geben, sind die Entscheidungsgründe erneut zu prüfen.",
-      "en": "The grounds for a decision made without allowing the user to explain their case need to be reviewed.",
+      "en": "A decision reached without giving the person a chance to explain their case should be reviewed.",
       "distractors": [
         "통보",
         "입증",
@@ -23954,7 +23954,7 @@
       "answer": "재검토",
       "fullKo": "재검토가 기존 점수를 반복해서 확인하는 데 그친다면 실질적인 오류 교정은 어렵다.",
       "de": "Beschränkt sich eine Nachprüfung auf die Bestätigung des bisherigen Punktwerts, werden Fehler kaum tatsächlich korrigiert.",
-      "en": "If a review only checks the existing score over again, it is hard to correct errors in practice.",
+      "en": "If the same system carries out the review again, it is only a formality.",
       "distractors": [
         "구제",
         "동조",
@@ -24148,8 +24148,8 @@
       "sentenceKo": "같은 위반에 서로 다른 제재가 내려진다면 기준 적용의 ＿＿＿을 점검해야 한다.",
       "answer": "일관성",
       "fullKo": "같은 위반에 서로 다른 제재가 내려진다면 기준 적용의 일관성을 점검해야 한다.",
-      "de": "Wenn derselbe Verstoß zu unterschiedlichen Sanktionen führt, muss geprüft werden, ob die Kriterien einheitlich angewendet werden.",
-      "en": "If the same violation leads to different sanctions, the consistency of how the criteria are applied needs to be examined.",
+      "de": "Wenn dieselbe Handlung zu unterschiedlichen Ergebnissen führt, sind die Entscheidungen inkonsistent.",
+      "en": "If the same action leads to different outcomes, the decisions are inconsistent.",
       "distractors": [
         "재량",
         "재구성",
@@ -24209,7 +24209,7 @@
       "answer": "소급",
       "fullKo": "새 제재 기준의 소급 적용을 논할 때는 이전에 안내한 규칙과의 차이를 고려해야 한다.",
       "de": "Wird eine rückwirkende Anwendung neuer Sanktionskriterien erwogen, müssen die Unterschiede zu den zuvor mitgeteilten Regeln berücksichtigt werden.",
-      "en": "When considering retroactive application of new sanction criteria, it is necessary to account for differences from the rules previously communicated.",
+      "en": "Applying the new standard retroactively undermines trust.",
       "distractors": [
         "누적",
         "해제",
@@ -24283,12 +24283,12 @@
       "sentenceKo": "회고록의 ＿＿＿는 과거 관계의 갈등과 책임을 흐릴 수 있다.",
       "answer": "미화",
       "fullKo": "회고록의 미화는 과거 관계의 갈등과 책임을 흐릴 수 있다.",
-      "de": "Beschönigungen in Memoiren können Konflikte und Verantwortung in vergangenen Beziehungen verdecken.",
-      "en": "Idealizing the past in a memoir can obscure conflict and responsibility in earlier relationships.",
+      "de": "Eine Beschönigung im Rückblick kann Konflikte und Verantwortung in früheren Beziehungen verschleiern.",
+      "en": "Glossing over the past in a memoir can obscure conflict and responsibility in past relationships.",
       "distractors": [
-        "이상화",
-        "우세",
-        "잣대"
+        "구성 순서",
+        "출간 시기",
+        "표지"
       ],
       "topic": "Narrativ & Perspektive"
     },
@@ -24340,11 +24340,11 @@
     {
       "id": "cloze_c2_0203",
       "level": "c2",
-      "sentenceKo": "평론은 주인공을 희생자라는 ＿＿＿으로만 읽으면 그가 내린 선택의 모순을 놓치게 된다고 지적한다.",
+      "sentenceKo": "이 건물은 그 시대 건축 양식의 ＿＿＿을 보여 줍니다.",
       "answer": "전형",
-      "fullKo": "평론은 주인공을 희생자라는 전형으로만 읽으면 그가 내린 선택의 모순을 놓치게 된다고 지적한다.",
-      "de": "Die Kritik weist darauf hin, dass eine Lesart der Hauptfigur allein als Opferfigur die Widersprüche in ihren Entscheidungen übersieht.",
-      "en": "The review argues that reading the protagonist solely as a victim archetype obscures the contradictions in the choices they make.",
+      "fullKo": "이 건물은 그 시대 건축 양식의 전형을 보여 줍니다.",
+      "de": "Dieses Gebäude ist ein typisches Beispiel für den Baustil jener Zeit.",
+      "en": "This building is a typical example of the architectural style of its time.",
       "distractors": [
         "통념",
         "낙인",
@@ -24415,9 +24415,9 @@
     {
       "id": "cloze_c2_0208",
       "level": "c2",
-      "sentenceKo": "한 장면만으로 인물의 성격을 ＿＿＿하기보다 이후의 행동까지 살펴 판단해야 한다.",
+      "sentenceKo": "한 장면만 보고 ＿＿＿하기는 이릅니다.",
       "answer": "단정",
-      "fullKo": "한 장면만으로 인물의 성격을 단정하기보다 이후의 행동까지 살펴 판단해야 한다.",
+      "fullKo": "한 장면만 보고 단정하기는 이릅니다.",
       "de": "Bevor man sich anhand einer einzigen Szene ein festes Urteil über den Charakter einer Figur bildet, muss man auch ihr späteres Verhalten betrachten.",
       "en": "Before drawing a firm conclusion about a character's personality from a single scene, it is necessary to consider how they behave later on.",
       "distractors": [
@@ -24494,7 +24494,7 @@
       "answer": "정당화",
       "fullKo": "다수의 지지를 근거로 삼는 정당화는 주장 자체의 타당성을 입증하지 못한다.",
       "de": "Eine Rechtfertigung durch die Zustimmung einer Mehrheit belegt nicht, dass die Behauptung selbst stichhaltig ist.",
-      "en": "Justification based on majority support does not establish the validity of the claim itself.",
+      "en": "A justification based on sheer scale will not hold up for long.",
       "distractors": [
         "함의",
         "미화",
@@ -24523,8 +24523,8 @@
       "sentenceKo": "반대 의견을 내기 어려운 상황에서 나타난 ＿＿＿를 실제 합의와 구분해야 한다.",
       "answer": "동조",
       "fullKo": "반대 의견을 내기 어려운 상황에서 나타난 동조를 실제 합의와 구분해야 한다.",
-      "de": "Wenn Widerspruch schwerfällt, muss man zwischen Anpassung an die vorherrschende Meinung und tatsächlichem Konsens unterscheiden.",
-      "en": "Conformity in a situation where dissent is difficult must be distinguished from genuine agreement.",
+      "de": "Wenn niemand widerspricht, kann bloße Zustimmung wie eine eigene Meinung wirken.",
+      "en": "When nobody objects, going along with others can look like having an opinion of your own.",
       "distractors": [
         "우세",
         "위계",
@@ -24742,9 +24742,9 @@
       "de": "Da die Lebenslagen verschieden sind, kann die nötige Unterstützung nicht identisch sein.",
       "en": "Because situations differ, the support needed cannot be identical.",
       "distractors": [
-        "다른 대신",
-        "다르다고 해서",
-        "다르다는 점에서"
+        "같더라도",
+        "비슷한데도",
+        "같을 때마다"
       ],
       "topic": "Gesellschaft",
       "sourceSeedId": "seed_batch17_b2_migration_demography",
@@ -24805,9 +24805,9 @@
       "de": "Das Programm wird insofern zugänglicher, als auch Neulinge teilnehmen können.",
       "en": "The program becomes more accessible in that newcomers can participate too.",
       "distractors": [
-        "있기에",
-        "있다고 해서",
-        "있는 대신"
+        "없는데도",
+        "없을 때마다",
+        "없더라도"
       ],
       "topic": "Lesen & Reaktionen",
       "sourceSeedId": "seed_batch17_b2_k_culture",
@@ -25120,9 +25120,9 @@
       "de": "Bezahlbares Wohnen ist als Zustand definiert, der den Grundbedarf nicht verdrängt.",
       "en": "Affordable housing is defined as a condition that does not crowd out basic needs.",
       "distractors": [
-        "마시다",
-        "고르다",
-        "와"
+        "계약이라 함은",
+        "임대료라 함은",
+        "시설이라 함은"
       ],
       "topic": "Framinganalyse",
       "sourceSeedId": "seed_batch17_c2_housing",
@@ -25219,15 +25219,15 @@
     {
       "id": "cloze_c2_0226",
       "level": "c2",
-      "sentenceKo": "사람의 검토자는 자동 결과를 ＿＿＿를 기록해야 합니다.",
-      "answer": "뒤집은 근거",
-      "fullKo": "사람의 검토자는 자동 결과를 뒤집은 근거를 기록해야 합니다.",
-      "de": "Menschliche Prüfende müssen die Begründung für eine Abweichung vom automatischen Ergebnis dokumentieren.",
-      "en": "Human reviewers must record why they overrode an automated result.",
+      "sentenceKo": "사람이 직접 검토해 자동 판정 결과를 뒤집었다면 ＿＿＿ 기록해야 합니다.",
+      "answer": "그 근거를",
+      "fullKo": "사람이 직접 검토해 자동 판정 결과를 뒤집었다면 그 근거를 기록해야 합니다.",
+      "de": "Wenn jemand eine automatische Entscheidung bei der Prüfung aufhebt, muss die Begründung dokumentiert werden.",
+      "en": "When a human reviewer overturns an automated decision, they must record their reasons.",
       "distractors": [
-        "휴게소",
-        "제산제",
-        "물고기"
+        "휴게 시간을",
+        "구매 비용을",
+        "채용 일정을"
       ],
       "topic": "Technikethik & Verantwortung",
       "sourceSeedId": "seed_batch17_c2_work_ai",
@@ -25689,8 +25689,8 @@
       "sentenceKo": "제도를 바꾸기 전에 지원자와 채용 담당자를 모두 ＿＿＿로 참여시켜야 한다.",
       "answer": "이해관계자",
       "fullKo": "제도를 바꾸기 전에 지원자와 채용 담당자를 모두 이해관계자로 참여시켜야 한다.",
-      "de": "Vor einer Änderung des Verfahrens sollten sowohl Bewerbende als auch Personalverantwortliche als Betroffene einbezogen werden.",
-      "en": "Before changing the system, applicants and hiring staff should both be involved as stakeholders.",
+      "de": "Vor der Änderung des Verfahrens müssen sowohl Bewerbende als auch Personalverantwortliche als Beteiligte mit eigenen Interessen einbezogen werden.",
+      "en": "Before changing the system, both applicants and hiring managers must be involved as stakeholders.",
       "distractors": [
         "복지",
         "시어머니",
@@ -26162,8 +26162,8 @@
       "en": "A guest leaves. Goodbye!",
       "distractors": [
         "안녕히 계세요",
-        "다녀오세요",
-        "어서 오세요"
+        "어서 오세요",
+        "처음 뵙겠습니다"
       ],
       "courseUnitId": "a1_01_greetings_hangul",
       "sourceSeedId": "seed_batch19_a1_01_greetings_hangul"
@@ -26257,11 +26257,11 @@
       "id": "cloze_a1_0302",
       "level": "a1",
       "topic": "자기소개",
-      "fullKo": "저는 한국어 학생이에요.",
+      "fullKo": "저는 한국어를 배우는 학생이에요.",
       "answer": "학생",
-      "sentenceKo": "저는 한국어 ＿＿＿이에요.",
-      "de": "Ich bin Koreanischlernende.",
-      "en": "I am a Korean learner.",
+      "sentenceKo": "저는 한국어를 배우는 ＿＿＿이에요.",
+      "de": "Ich bin Schüler und lerne Koreanisch. (Auch eine Schülerin kann das sagen.)",
+      "en": "I'm a student learning Korean.",
       "distractors": [
         "선생님",
         "목요일",
@@ -26331,9 +26331,9 @@
       "de": "Ich bin Student.",
       "en": "I'm a student.",
       "distractors": [
-        "알다",
-        "모르다",
-        "랑"
+        "친구는",
+        "동생은",
+        "이분은"
       ],
       "courseUnitId": "a1_03_topic_subject_particles",
       "sourceSeedId": "seed_batch19_a1_03_topic_subject_particles"
@@ -26348,9 +26348,9 @@
       "de": "Mein Freund arbeitet in einer Firma.",
       "en": "My friend is an office worker.",
       "distractors": [
-        "오다",
-        "타다",
-        "랑"
+        "제 어머니는",
+        "선생님은",
+        "제 누나는"
       ],
       "courseUnitId": "a1_03_topic_subject_particles",
       "sourceSeedId": "seed_batch19_a1_03_topic_subject_particles"
@@ -26365,9 +26365,9 @@
       "de": "Heute ist Montag.",
       "en": "Today is Monday.",
       "distractors": [
-        "타다",
-        "끝나다",
-        "에게"
+        "내일은",
+        "어제는",
+        "모레는"
       ],
       "courseUnitId": "a1_03_topic_subject_particles",
       "sourceSeedId": "seed_batch19_a1_03_topic_subject_particles"
@@ -26382,9 +26382,9 @@
       "de": "Mein Nachname ist Park.",
       "en": "My family name is Park.",
       "distractors": [
-        "읽다",
-        "가다",
-        "으로"
+        "제 이름은",
+        "제 별명은",
+        "친구 성은"
       ],
       "courseUnitId": "a1_03_topic_subject_particles",
       "sourceSeedId": "seed_batch19_a1_03_topic_subject_particles"
@@ -26416,9 +26416,9 @@
       "de": "Ich bin Sujin.",
       "en": "I'm Sujin.",
       "distractors": [
-        "팔다",
-        "마시다",
-        "에게"
+        "저분이",
+        "동생이",
+        "친구가"
       ],
       "courseUnitId": "a1_03_topic_subject_particles",
       "sourceSeedId": "seed_batch19_a1_03_topic_subject_particles"
@@ -26433,9 +26433,9 @@
       "de": "Es regnet.",
       "en": "It is raining.",
       "distractors": [
-        "비는",
-        "비를",
-        "비와"
+        "눈이",
+        "바람이",
+        "우박이"
       ],
       "courseUnitId": "a1_03_topic_subject_particles",
       "sourceSeedId": "seed_batch19_a1_03_topic_subject_particles"
@@ -26450,9 +26450,9 @@
       "de": "Das Buch liegt auf dem Schreibtisch.",
       "en": "The book is on the desk.",
       "distractors": [
-        "읽다",
-        "먹다",
-        "에서"
+        "열쇠가",
+        "가방이",
+        "컵이"
       ],
       "courseUnitId": "a1_03_topic_subject_particles",
       "sourceSeedId": "seed_batch19_a1_03_topic_subject_particles"
@@ -26467,9 +26467,9 @@
       "de": "Kaffee mag ich, aber Tee trinke ich nicht.",
       "en": "I like coffee, but I don't drink tea.",
       "distractors": [
-        "절하는",
-        "다니다",
-        "먹다"
+        "우유는",
+        "주스는",
+        "물은"
       ],
       "courseUnitId": "a1_03_topic_subject_particles",
       "sourceSeedId": "seed_batch19_a1_03_topic_subject_particles"
@@ -26484,9 +26484,9 @@
       "de": "Diese Person ist die neue Lehrerin.",
       "en": "This person is the new teacher.",
       "distractors": [
-        "이분은",
-        "이분을",
-        "이분도"
+        "그곳이",
+        "이것을",
+        "그분에게"
       ],
       "courseUnitId": "a1_03_topic_subject_particles",
       "sourceSeedId": "seed_batch19_a1_03_topic_subject_particles"
@@ -26501,9 +26501,9 @@
       "de": "Entschuldigung, bitte sagen Sie es noch einmal.",
       "en": "Sorry, please say that again.",
       "distractors": [
-        "보다",
-        "팔다",
-        "에서"
+        "천천히",
+        "크게",
+        "짧게"
       ],
       "courseUnitId": "a1_08_clarify_repair",
       "sourceSeedId": "seed_batch19_a1_08_clarify_repair"
@@ -26603,9 +26603,9 @@
       "de": "Soll ich hier warten?",
       "en": "Shall I wait here?",
       "distractors": [
-        "고르다",
-        "오다",
-        "랑"
+        "밖에서",
+        "건너편에서",
+        "집에서"
       ],
       "courseUnitId": "a1_08_clarify_repair",
       "sourceSeedId": "seed_batch19_a1_08_clarify_repair"
@@ -26688,9 +26688,9 @@
       "de": "Bitte geben Sie mir den Kassenbon.",
       "en": "Please give me the receipt.",
       "distractors": [
-        "오다",
-        "다니다",
-        "와"
+        "물병",
+        "볼펜",
+        "수건"
       ],
       "courseUnitId": "a1_14_payment_delivery",
       "sourceSeedId": "seed_batch19_a1_14_payment_delivery"
@@ -26773,9 +26773,9 @@
       "de": "Bitte sagen Sie die Bestellnummer noch einmal.",
       "en": "Please say the order number again.",
       "distractors": [
-        "고르다",
-        "팔다",
-        "와"
+        "주소",
+        "날짜",
+        "메뉴"
       ],
       "courseUnitId": "a1_14_payment_delivery",
       "sourceSeedId": "seed_batch19_a1_14_payment_delivery"
@@ -26971,15 +26971,15 @@
       "id": "cloze_a1_0344",
       "level": "a1",
       "topic": "생활 종합",
-      "fullKo": "시험 전에 친구가 말해요. 화이팅!",
-      "answer": "화이팅",
+      "fullKo": "시험 전에 친구가 말해요. 파이팅!",
+      "answer": "파이팅",
       "sentenceKo": "시험 전에 친구가 말해요. ＿＿＿!",
-      "de": "Vor der Prüfung sagt mir ein Freund: Fighting!",
-      "en": "Before the test, a friend says to me: Fighting!",
+      "de": "Vor der Prüfung sagt mein Freund: „Du schaffst das!“",
+      "en": "Before the exam, my friend says, “You can do it!”",
       "distractors": [
-        "안녕",
-        "축하해",
-        "괜찮아"
+        "실례합니다",
+        "잘 자요",
+        "어서 오세요"
       ],
       "courseUnitId": "a1_16_survival_capstone",
       "sourceSeedId": "seed_batch19_a1_16_survival_capstone"
@@ -27158,15 +27158,15 @@
       "id": "cloze_a1_0345",
       "level": "a1",
       "topic": "도시 생활",
-      "fullKo": "우체국 위치는 역 앞이에요.",
+      "fullKo": "지도에서 우체국 위치를 찾아요.",
       "answer": "우체국 위치",
-      "sentenceKo": "＿＿＿는 역 앞이에요.",
-      "de": "Das Postamt liegt vor dem Bahnhof.",
-      "en": "The post office is in front of the station.",
+      "sentenceKo": "지도에서 ＿＿＿를 찾아요.",
+      "de": "Ich suche die Post auf der Karte.",
+      "en": "I look for the location of the post office on the map.",
       "distractors": [
-        "하나",
-        "누나",
-        "여기"
+        "버스 정류소",
+        "학교 주소",
+        "집 주소"
       ],
       "courseUnitId": "a1_06_transport_directions",
       "sourceSeedId": "seed_batch20_a1_city_services_2026"
@@ -27464,15 +27464,15 @@
       "id": "cloze_b2_0386",
       "level": "b2",
       "topic": "주거비와 사회 통합",
-      "fullKo": "주거비가 소득에서 차지하는 비중을 따로 살펴봤습니다.",
+      "fullKo": "임대료와 관리비를 합친 주거비가 소득에서 차지하는 비중을 살펴봤습니다.",
       "answer": "주거비",
-      "sentenceKo": "＿＿＿가 소득에서 차지하는 비중을 따로 살펴봤습니다.",
-      "de": "Wir haben den Anteil der Wohnkosten am Einkommen gesondert betrachtet.",
-      "en": "We examined the share of income spent on housing separately.",
+      "sentenceKo": "임대료와 관리비를 합친 ＿＿＿가 소득에서 차지하는 비중을 살펴봤습니다.",
+      "de": "Wir haben untersucht, welchen Anteil die Wohnkosten einschließlich Miete und Nebenkosten am Einkommen ausmachen.",
+      "en": "We examined how much of household income goes toward housing costs, including rent and service charges.",
       "distractors": [
-        "임대료",
-        "양극화",
-        "예의"
+        "교통비",
+        "식비",
+        "교육비"
       ],
       "courseUnitId": "b2_02_professional_opinion",
       "sourceSeedId": "seed_batch20_b2_housing_migration_2026"
@@ -27840,9 +27840,9 @@
       "de": "Koreanisch ist schwer, aber es macht Spaß.",
       "en": "Korean is hard, but it's fun.",
       "distractors": [
-        "끝나다",
-        "자다",
-        "에게"
+        "요리",
+        "스키",
+        "피아노"
       ],
       "courseUnitId": "a1_02_self_intro_identity"
     },
@@ -28576,9 +28576,9 @@
       "de": "Ich esse Fisch am liebsten gegrillt.",
       "en": "I like fish best grilled.",
       "distractors": [
-        "피곤하는",
-        "끼는",
-        "나가는"
+        "삶아",
+        "쪄",
+        "튀겨"
       ],
       "courseUnitId": "a2_05_delivery_services"
     },
@@ -29056,9 +29056,9 @@
       "de": "Wir haben konkrete Fälle verglichen, um herauszufinden, welche Faktoren über Erfolg oder Misserfolg eines Projekts entscheiden.",
       "en": "We compared real cases to identify the factors that determine whether a project succeeds or fails.",
       "distractors": [
-        "끝나다",
-        "읽다",
-        "에게"
+        "절차",
+        "이유",
+        "변화"
       ],
       "courseUnitId": "b2_02_professional_opinion"
     },
@@ -29300,9 +29300,9 @@
       "de": "Ich mag Mandarinen.",
       "en": "I like tangerines.",
       "distractors": [
-        "자다",
-        "빌리다",
-        "에서"
+        "딸기를",
+        "포도를",
+        "사과를"
       ],
       "topic": "Essen & Trinken",
       "sourceVocabId": "vocab_a1_0464",
@@ -29317,9 +29317,9 @@
       "de": "Ich mag Bananen.",
       "en": "I like bananas.",
       "distractors": [
-        "보다",
-        "모르다",
-        "와"
+        "포도",
+        "사과",
+        "딸기"
       ],
       "topic": "Essen & Trinken",
       "sourceVocabId": "vocab_a1_0465",
@@ -29351,9 +29351,9 @@
       "de": "Wir treffen uns übermorgen wieder.",
       "en": "Let's meet again the day after tomorrow.",
       "distractors": [
-        "입다",
-        "돕다",
-        "랑"
+        "내일",
+        "오늘",
+        "다음 주에"
       ],
       "topic": "Zeit",
       "sourceVocabId": "vocab_a1_0467",
@@ -29368,9 +29368,9 @@
       "de": "Vorgestern bin ich nicht zur Schule gegangen.",
       "en": "I didn't go to school the day before yesterday.",
       "distractors": [
-        "끝나다",
-        "타다",
-        "으로"
+        "어제",
+        "오늘",
+        "지난주에"
       ],
       "topic": "Zeit",
       "sourceVocabId": "vocab_a1_0468",
@@ -29453,9 +29453,9 @@
       "de": "In meiner Familie sind wir zu dritt.",
       "en": "There are three people in my family.",
       "distractors": [
-        "먹다",
-        "휴대폰",
-        "에게"
+        "두 명이에요",
+        "네 명이에요",
+        "다섯 명이에요"
       ],
       "topic": "Menge",
       "sourceVocabId": "vocab_a1_0473",
@@ -29470,9 +29470,9 @@
       "de": "Aus welchem Land kommen Sie?",
       "en": "Which country are you from?",
       "distractors": [
-        "가다",
-        "먹다",
-        "랑"
+        "몇",
+        "그",
+        "다른"
       ],
       "topic": "Menge",
       "sourceVocabId": "vocab_a1_0474",
@@ -29487,9 +29487,9 @@
       "de": "Ich gehe später zur Schule.",
       "en": "I'll go to school later.",
       "distractors": [
-        "가다",
-        "읽다",
-        "랑"
+        "내일",
+        "아침마다",
+        "먼저"
       ],
       "topic": "Zeit",
       "sourceVocabId": "vocab_a1_0475",
@@ -29504,9 +29504,9 @@
       "de": "Ich gehe jetzt sofort.",
       "en": "I'm going right now.",
       "distractors": [
-        "팔다",
-        "쓰다",
-        "으로"
+        "나중에",
+        "천천히",
+        "내일"
       ],
       "topic": "Zeit",
       "sourceVocabId": "vocab_a1_0476",
@@ -29521,9 +29521,9 @@
       "de": "Ich trinke morgens meistens Kaffee.",
       "en": "I usually drink coffee in the morning.",
       "distractors": [
-        "오다",
-        "마시다",
-        "한테"
+        "가끔",
+        "아주 드물게",
+        "언제나"
       ],
       "topic": "Zeit",
       "sourceVocabId": "vocab_a1_0477",
@@ -29538,9 +29538,9 @@
       "de": "Herzlich willkommen in unserem Geschäft!",
       "en": "Welcome to our shop!",
       "distractors": [
-        "자다",
-        "타다",
-        "에서"
+        "또",
+        "나중에",
+        "혼자"
       ],
       "topic": "Zeit",
       "sourceVocabId": "vocab_a1_0478",
@@ -29555,9 +29555,9 @@
       "de": "Ja, verstanden.",
       "en": "Yes, understood.",
       "distractors": [
-        "오다",
-        "쓰다",
-        "에서"
+        "모르겠습니다",
+        "잊었습니다",
+        "기다리겠습니다"
       ],
       "topic": "Höflichkeit",
       "sourceVocabId": "vocab_a1_0479",
@@ -29572,9 +29572,9 @@
       "de": "Na ja, ich weiß es auch nicht.",
       "en": "Well... I don't know either.",
       "distractors": [
-        "오다",
-        "마시다",
-        "에서"
+        "물론이죠",
+        "잠시만요",
+        "아니요"
       ],
       "topic": "Höflichkeit",
       "sourceVocabId": "vocab_a1_0480",
@@ -29589,9 +29589,9 @@
       "de": "Wow, diese Tasche ist wirklich hübsch!",
       "en": "Wow, this bag is really pretty!",
       "distractors": [
-        "읽다",
-        "타다",
-        "한테"
+        "커요",
+        "무거워요",
+        "비싸요"
       ],
       "topic": "Höflichkeit",
       "sourceVocabId": "vocab_a1_0481",
@@ -29606,9 +29606,9 @@
       "de": "Hm, ich weiß es nicht genau.",
       "en": "Hmm, I don't really know.",
       "distractors": [
-        "자다",
-        "팔다",
-        "으로"
+        "기억해요",
+        "들었어요",
+        "보았어요"
       ],
       "topic": "Höflichkeit",
       "sourceVocabId": "vocab_a1_0482",
@@ -29657,9 +29657,9 @@
       "de": "Kommen Sie morgen unbedingt.",
       "en": "Please be sure to come tomorrow.",
       "distractors": [
-        "고르다",
-        "빌리다",
-        "한테"
+        "쉬세요",
+        "먼저 가세요",
+        "다시 전화하세요"
       ],
       "topic": "Alltag",
       "sourceVocabId": "vocab_a1_0485",
@@ -29674,9 +29674,9 @@
       "de": "Lass uns zusammen gehen.",
       "en": "Let's go together.",
       "distractors": [
-        "고르다",
-        "가다",
-        "에서"
+        "따로",
+        "먼저",
+        "천천히"
       ],
       "topic": "Alltag",
       "sourceVocabId": "vocab_a1_0486",
@@ -29753,15 +29753,15 @@
     {
       "id": "cloze_a1_0425",
       "level": "a1",
-      "sentenceKo": "현우는 ＿＿＿를 잘해요.",
-      "answer": "인사",
-      "fullKo": "현우는 인사를 잘해요.",
+      "sentenceKo": "현우는 공손하게 ＿＿＿ 해요.",
+      "answer": "인사를",
+      "fullKo": "현우는 공손하게 인사를 해요.",
       "de": "Hyunwoo grüßt höflich.",
       "en": "Hyunwoo greets people politely.",
       "distractors": [
-        "고기",
-        "감사합니다",
-        "뒤"
+        "질문을",
+        "대답을",
+        "부탁을"
       ],
       "topic": "Höflichkeit",
       "sourceVocabId": "vocab_a1_0491",
@@ -29793,9 +29793,9 @@
       "de": "Hallo? Ist da Hyunwoo?",
       "en": "Hello? Is this Hyunwoo?",
       "distractors": [
-        "끝나다",
-        "쓰다",
-        "과"
+        "누구세요",
+        "들리세요",
+        "괜찮으세요"
       ],
       "topic": "Begrüßung",
       "sourceVocabId": "vocab_a1_0493",
@@ -29827,9 +29827,9 @@
       "de": "Heute hatte ich einen Hut auf.",
       "en": "Today I wore a hat.",
       "distractors": [
-        "읽다",
-        "다니다",
-        "과"
+        "우비",
+        "머리띠",
+        "보호대"
       ],
       "topic": "Alltag",
       "sourceVocabId": "vocab_a1_0495",
@@ -29878,9 +29878,9 @@
       "de": "Mein Opa liest Zeitung.",
       "en": "My grandfather reads the newspaper.",
       "distractors": [
-        "쓰다",
-        "오다",
-        "한테"
+        "할머니",
+        "누나",
+        "이모"
       ],
       "topic": "Familie",
       "sourceVocabId": "vocab_a1_0498",
@@ -29946,9 +29946,9 @@
       "de": "Orangensaft ist lecker.",
       "en": "Orange juice is delicious.",
       "distractors": [
-        "고르다",
-        "알다",
-        "와"
+        "젤리",
+        "차",
+        "퓌레"
       ],
       "topic": "Essen & Trinken",
       "sourceVocabId": "vocab_a1_0502",
@@ -29963,9 +29963,9 @@
       "de": "Ich treffe tagsüber einen Freund.",
       "en": "I meet a friend during the day.",
       "distractors": [
-        "보다",
-        "끝나다",
-        "한테"
+        "밤에",
+        "아침에",
+        "저녁에"
       ],
       "topic": "Zeit",
       "sourceVocabId": "vocab_a1_0503",
@@ -30014,9 +30014,9 @@
       "de": "Meine Tochter ist fünf Jahre alt.",
       "en": "My daughter is five years old.",
       "distractors": [
-        "모르다",
-        "다니다",
-        "와"
+        "아들은",
+        "조카는",
+        "동생은"
       ],
       "topic": "Familie",
       "sourceVocabId": "vocab_a1_0506",
@@ -30065,9 +30065,9 @@
       "de": "Ich habe ein Buch dabei.",
       "en": "I have a book with me.",
       "distractors": [
-        "싸고",
-        "타고",
-        "타다"
+        "읽고",
+        "빌리고",
+        "찾고"
       ],
       "topic": "Alltag",
       "sourceVocabId": "vocab_a1_0509",
@@ -30450,15 +30450,15 @@
     {
       "id": "cloze_a1_0466",
       "level": "a1",
-      "sentenceKo": "수진 씨, ＿＿＿에 다시 만나요, 맞아요?",
+      "sentenceKo": "수진 씨, 우리 ＿＿＿에 다시 봐요.",
       "answer": "사월",
-      "fullKo": "수진 씨, 사월에 다시 만나요, 맞아요?",
-      "de": "Sujin, wir treffen uns im April wieder, oder?",
-      "en": "Sujin, we're meeting again in April, right?",
+      "fullKo": "수진 씨, 우리 사월에 다시 봐요.",
+      "de": "Sujin, sehen wir uns im April wieder!",
+      "en": "Sujin, let’s meet again in April.",
       "distractors": [
-        "등산",
-        "산책",
-        "모르다"
+        "오월",
+        "삼월",
+        "시월"
       ],
       "topic": "Zeit",
       "sourceVocabId": "vocab_a1_0532",
@@ -30640,12 +30640,12 @@
       "sentenceKo": "＿＿＿에 친구가 있어요.",
       "answer": "영국",
       "fullKo": "영국에 친구가 있어요.",
-      "de": "Ich habe einen Freund in England.",
+      "de": "In Großbritannien lebt jemand, mit dem ich befreundet bin.",
       "en": "I have a friend in the UK.",
       "distractors": [
-        "등산",
-        "산책",
-        "주로"
+        "독일",
+        "프랑스",
+        "일본"
       ],
       "topic": "Geographie",
       "sourceVocabId": "vocab_a1_0543",
@@ -31425,9 +31425,9 @@
       "de": "Ich mache den Fernseher an.",
       "en": "I turn on the TV.",
       "distractors": [
-        "가다",
-        "오다",
-        "읽다"
+        "꺼요",
+        "닦아요",
+        "고쳐요"
       ],
       "topic": "Alltag",
       "sourceVocabId": "vocab_a1_0589",
@@ -31442,9 +31442,9 @@
       "de": "Ich mache das Licht aus.",
       "en": "I turn off the light.",
       "distractors": [
-        "타다",
-        "쓰다",
-        "자다"
+        "켜요",
+        "밝혀요",
+        "살펴요"
       ],
       "topic": "Alltag",
       "sourceVocabId": "vocab_a1_0590",
@@ -31459,9 +31459,9 @@
       "de": "Das Baby lacht viel.",
       "en": "The baby laughs a lot.",
       "distractors": [
-        "입다",
-        "알다",
-        "모르다"
+        "울어요",
+        "먹어요",
+        "놀아요"
       ],
       "topic": "Alltag",
       "sourceVocabId": "vocab_a1_0591",
@@ -31643,12 +31643,12 @@
       "sentenceKo": "수진 씨, 이거 제 ＿＿＿ 맞아요?",
       "answer": "학생증",
       "fullKo": "수진 씨, 이거 제 학생증 맞아요?",
-      "de": "Sujin, ist das mein Studentenausweis, oder?",
-      "en": "Sujin, is this my student ID, right?",
+      "de": "Sujin, ist das mein Studentenausweis?",
+      "en": "Sujin, is this my student ID?",
       "distractors": [
-        "이번",
-        "지난달",
-        "좀"
+        "여권",
+        "운전면허증",
+        "회원증"
       ],
       "topic": "Bildung",
       "sourceVocabId": "vocab_a1_0602",
@@ -31861,15 +31861,15 @@
     {
       "id": "cloze_a1_0549",
       "level": "a1",
-      "sentenceKo": "가게가 이 ＿＿＿ 있어요.",
-      "answer": "층에",
+      "sentenceKo": "가게가 ＿＿＿ 있어요.",
+      "answer": "이 층에",
       "fullKo": "가게가 이 층에 있어요.",
       "de": "Der Laden ist auf dieser Etage.",
       "en": "The shop is on this floor.",
       "distractors": [
-        "고양이에",
-        "표에",
-        "끄다에"
+        "지하에",
+        "옥상에",
+        "건너편에"
       ],
       "topic": "도시 생활",
       "sourceVocabId": "vocab_a1_0615",
@@ -32014,15 +32014,15 @@
     {
       "id": "cloze_a1_0558",
       "level": "a1",
-      "sentenceKo": "우리는 ＿＿＿에 만났어요.",
-      "answer": "지난해",
+      "sentenceKo": "우리는 ＿＿＿ 만났어요.",
+      "answer": "지난해에",
       "fullKo": "우리는 지난해에 만났어요.",
-      "de": "Wir haben uns letztes Jahr kennengelernt.",
+      "de": "Wir haben uns letztes Jahr getroffen.",
       "en": "We met last year.",
       "distractors": [
-        "볼펜",
-        "수첩",
-        "꼭"
+        "올해 초에",
+        "이번 주에",
+        "오늘 아침에"
       ],
       "topic": "Zeit",
       "sourceVocabId": "vocab_a1_0624",
@@ -32122,9 +32122,9 @@
       "de": "Ich gieße die Blumen.",
       "en": "I water the flowers.",
       "distractors": [
-        "여권에",
-        "사무실에",
-        "보다에"
+        "나무에",
+        "잔디에",
+        "채소에"
       ],
       "topic": "Natur",
       "sourceVocabId": "vocab_a1_0630",
@@ -32153,12 +32153,12 @@
       "sentenceKo": "주말에 ＿＿＿ 올라가요.",
       "answer": "산에",
       "fullKo": "주말에 산에 올라가요.",
-      "de": "Am Wochenende gehe ich in die Berge.",
+      "de": "Am Wochenende steige ich auf einen Berg.",
       "en": "On weekends I hike up a mountain.",
       "distractors": [
-        "동안에",
-        "학생증에",
-        "타다에"
+        "옥상에",
+        "전망대에",
+        "언덕에"
       ],
       "topic": "Natur",
       "sourceVocabId": "vocab_a1_0632",
@@ -32272,12 +32272,12 @@
       "sentenceKo": "저 ＿＿＿는 제 친구예요.",
       "answer": "여자",
       "fullKo": "저 여자는 제 친구예요.",
-      "de": "Diese Frau ist eine Freundin von mir.",
+      "de": "Die Frau dort ist mit mir befreundet.",
       "en": "That woman is my friend.",
       "distractors": [
-        "감사",
-        "소개",
-        "팔다"
+        "남자",
+        "아이",
+        "아기"
       ],
       "topic": "Person",
       "sourceVocabId": "vocab_a1_0639",
@@ -32496,9 +32496,9 @@
       "de": "Entschuldigung, der Bus hatte Verspätung.",
       "en": "Sorry, the bus was late.",
       "distractors": [
-        "쓰다",
-        "읽다",
-        "팔다"
+        "멈췄어요",
+        "떠났어요",
+        "도착했어요"
       ],
       "topic": "Zeit",
       "sourceVocabId": "vocab_a1_0652",
@@ -32513,9 +32513,9 @@
       "de": "Ich frage den Lehrer noch einmal.",
       "en": "I ask the teacher again.",
       "distractors": [
-        "팔다",
-        "고르다",
-        "빌리다"
+        "말해요",
+        "전화해요",
+        "배워요"
       ],
       "topic": "Kommunikation",
       "sourceVocabId": "vocab_a1_0653",
@@ -32530,9 +32530,9 @@
       "de": "Ist meine Antwort richtig?",
       "en": "Is my answer right?",
       "distractors": [
-        "타다",
-        "쓰다",
-        "자다"
+        "달라요",
+        "짧아요",
+        "길어요"
       ],
       "topic": "Kommunikation",
       "sourceVocabId": "vocab_a1_0654",
@@ -32779,15 +32779,15 @@
     {
       "id": "cloze_a1_0603",
       "level": "a1",
-      "sentenceKo": "동생이 한국 ＿＿＿ 봐요.",
+      "sentenceKo": "여동생이 한국 ＿＿＿ 봐요.",
       "answer": "드라마를",
-      "fullKo": "동생이 한국 드라마를 봐요.",
+      "fullKo": "여동생이 한국 드라마를 봐요.",
       "de": "Meine kleine Schwester schaut koreanische Serien.",
       "en": "My little sister watches Korean dramas.",
       "distractors": [
-        "부탁을",
-        "태권도를",
-        "파티를"
+        "뉴스를",
+        "영화를",
+        "예능을"
       ],
       "topic": "Freizeit",
       "sourceVocabId": "vocab_a1_0669",
@@ -33051,15 +33051,15 @@
     {
       "id": "cloze_a1_0619",
       "level": "a1",
-      "sentenceKo": "동생은 ＿＿＿ 커요.",
+      "sentenceKo": "남동생은 ＿＿＿ 커요.",
       "answer": "키가",
-      "fullKo": "동생은 키가 커요.",
+      "fullKo": "남동생은 키가 커요.",
       "de": "Mein kleiner Bruder ist groß.",
       "en": "My younger brother is tall.",
       "distractors": [
-        "시작이",
-        "이야기가",
-        "잡채가"
+        "손이",
+        "발이",
+        "목소리가"
       ],
       "topic": "Körper",
       "sourceVocabId": "vocab_a1_0685",
@@ -33102,15 +33102,15 @@
     {
       "id": "cloze_a1_0622",
       "level": "a1",
-      "sentenceKo": "더워요. ＿＿＿ 마실까요?",
+      "sentenceKo": "더워요. 시원한 ＿＿＿ 마실까요?",
       "answer": "음료수",
-      "fullKo": "더워요. 음료수 마실까요?",
-      "de": "Sollen wir etwas trinken?",
-      "en": "Shall we have something to drink?",
+      "fullKo": "더워요. 시원한 음료수 마실까요?",
+      "de": "Es ist heiß. Wollen wir ein kühles Getränk trinken?",
+      "en": "It's hot. Shall we have a cool drink?",
       "distractors": [
-        "시작",
-        "이야기",
-        "선물"
+        "국",
+        "죽",
+        "수프"
       ],
       "topic": "Essen & Trinken",
       "sourceVocabId": "vocab_a1_0688",
@@ -33156,12 +33156,12 @@
       "sentenceKo": "이번 ＿＿＿ 언제예요?",
       "answer": "방학이",
       "fullKo": "이번 방학이 언제예요?",
-      "de": "Wann sind die Ferien dieses Mal?",
-      "en": "When is the vacation this time?",
+      "de": "Wann sind diesmal die Schulferien?",
+      "en": "When is the school break this time?",
       "distractors": [
-        "피아노가",
-        "사진이",
-        "감기가"
+        "시험이",
+        "수업이",
+        "축제가"
       ],
       "topic": "Bildung",
       "sourceVocabId": "vocab_a1_0691",
@@ -33357,15 +33357,15 @@
     {
       "id": "cloze_a1_0637",
       "level": "a1",
-      "sentenceKo": "이＿＿＿ 사람이 많아요.",
-      "answer": "곳에",
+      "sentenceKo": "＿＿＿ 사람이 많아요.",
+      "answer": "이곳에",
       "fullKo": "이곳에 사람이 많아요.",
       "de": "Hier sind viele Leute.",
       "en": "There are a lot of people here.",
       "distractors": [
-        "병원에",
-        "학교에",
-        "공원에"
+        "건너편에",
+        "밖에",
+        "저쪽에"
       ],
       "topic": "Position",
       "sourceVocabId": "vocab_a1_0703",
@@ -33392,14 +33392,14 @@
       "id": "cloze_a1_0639",
       "level": "a1",
       "sentenceKo": "제 ＿＿＿ 아홉 살이에요.",
-      "answer": "동생은",
-      "fullKo": "제 동생은 아홉 살이에요.",
+      "answer": "남동생은",
+      "fullKo": "제 남동생은 아홉 살이에요.",
       "de": "Mein kleiner Bruder ist neun Jahre alt.",
       "en": "My little brother is nine years old.",
       "distractors": [
         "형은",
         "삼촌은",
-        "시작은"
+        "동생 친구는"
       ],
       "topic": "Familie",
       "sourceVocabId": "vocab_a1_0705",
@@ -33442,15 +33442,15 @@
     {
       "id": "cloze_a1_0642",
       "level": "a1",
-      "sentenceKo": "동생한테 ＿＿＿ 줘요.",
+      "sentenceKo": "남동생한테 ＿＿＿ 줘요.",
       "answer": "선물을",
-      "fullKo": "동생한테 선물을 줘요.",
+      "fullKo": "남동생한테 선물을 줘요.",
       "de": "Ich schenke meinem kleinen Bruder etwas.",
       "en": "I give my little brother a gift.",
       "distractors": [
-        "준비를",
-        "생활을",
-        "요리를"
+        "용돈을",
+        "편지를",
+        "열쇠를"
       ],
       "topic": "Familie",
       "sourceVocabId": "vocab_a1_0708",
@@ -33510,15 +33510,15 @@
     {
       "id": "cloze_a1_0646",
       "level": "a1",
-      "sentenceKo": "지금 몇 ＿＿＿?",
-      "answer": "월이에요",
+      "sentenceKo": "지금 ＿＿＿?",
+      "answer": "몇 월이에요",
       "fullKo": "지금 몇 월이에요?",
-      "de": "Welcher Monat ist jetzt?",
+      "de": "Welchen Monat haben wir gerade?",
       "en": "What month is it now?",
       "distractors": [
-        "태권도예요",
-        "파티예요",
-        "초대예요"
+        "무슨 요일이에요",
+        "몇 시예요",
+        "며칠이에요"
       ],
       "topic": "Zeit",
       "sourceVocabId": "vocab_a1_0712",
@@ -33635,9 +33635,9 @@
       "de": "Christian, wollen wir zusammen was machen?",
       "en": "Christian, want to hang out?",
       "distractors": [
-        "가다",
-        "보다",
-        "사다"
+        "쉴까요",
+        "걸을까요",
+        "일할까요"
       ],
       "topic": "Freizeit",
       "sourceVocabId": "vocab_a1_0719",
@@ -33890,9 +33890,9 @@
       "de": "Das Kind weint viel.",
       "en": "The child cries a lot.",
       "distractors": [
-        "쓰다",
-        "읽다",
-        "입다"
+        "웃어요",
+        "놀아요",
+        "먹어요"
       ],
       "topic": "Familie",
       "sourceVocabId": "vocab_a1_0734",
@@ -33941,9 +33941,9 @@
       "de": "Wie geht es Ihnen zurzeit?",
       "en": "How have you been these days?",
       "distractors": [
-        "오다",
-        "자다",
-        "타다"
+        "자요",
+        "먹어요",
+        "걸어요"
       ],
       "topic": "Kommunikation",
       "sourceVocabId": "vocab_a1_0737",
@@ -34026,9 +34026,9 @@
       "de": "Wir tanzen zusammen.",
       "en": "We dance together.",
       "distractors": [
-        "팔다",
-        "가다",
-        "보다"
+        "걸어요",
+        "노래해요",
+        "일해요"
       ],
       "topic": "Freizeit",
       "sourceVocabId": "vocab_a1_0742",
@@ -34060,9 +34060,9 @@
       "de": "Sujin, vielen Dank.",
       "en": "Sujin, thank you so much.",
       "distractors": [
-        "많다",
-        "무겁다",
-        "바쁘다"
+        "반가워요",
+        "미안해요",
+        "걱정돼요"
       ],
       "topic": "Kommunikation",
       "sourceVocabId": "vocab_a1_0744",
@@ -34315,9 +34315,9 @@
       "de": "Ich bin kein Student.",
       "en": "I'm not a student.",
       "distractors": [
-        "비싸다",
-        "쉽다",
-        "작다"
+        "됐어요",
+        "맞아요",
+        "될 거예요"
       ],
       "topic": "Bildung",
       "sourceVocabId": "vocab_a1_0759",
@@ -34670,9 +34670,9 @@
       "sentenceKo": "저는 배가 아파요. ＿＿＿ 집에 가요.",
       "answer": "그래서",
       "distractors": [
-        "가다",
-        "먹다",
-        "에서"
+        "하지만",
+        "게다가",
+        "예를 들면"
       ],
       "level": "a1",
       "topic": "Gesundheit",
@@ -34687,9 +34687,9 @@
       "sentenceKo": "시간이 없어요. ＿＿＿ 빨리 가요.",
       "answer": "그러니까",
       "distractors": [
-        "오다",
-        "보다",
-        "에게"
+        "그래도",
+        "게다가",
+        "반면에"
       ],
       "level": "a1",
       "topic": "Alltag",
@@ -34704,9 +34704,9 @@
       "sentenceKo": "민호 씨, 배가 고파요? ＿＿＿ 같이 밥을 먹어요.",
       "answer": "그러면",
       "distractors": [
-        "읽다",
-        "쓰다",
-        "한테"
+        "그런데도",
+        "반면에",
+        "왜냐하면"
       ],
       "level": "a1",
       "topic": "Essen & Trinken",
@@ -34721,9 +34721,9 @@
       "sentenceKo": "이 가방이 예뻐요. ＿＿＿ 너무 비싸요.",
       "answer": "그런데",
       "distractors": [
-        "모르다",
-        "돕다",
-        "와"
+        "그래서",
+        "게다가",
+        "예를 들면"
       ],
       "level": "a1",
       "topic": "Einkaufen",
@@ -34738,9 +34738,9 @@
       "sentenceKo": "레나 씨, 오늘 바빠요? ＿＿＿ 내일 만나요.",
       "answer": "그럼",
       "distractors": [
-        "타다",
-        "알다",
-        "으로"
+        "그래도",
+        "반대로",
+        "게다가"
       ],
       "level": "a1",
       "topic": "Alltag",
@@ -34755,9 +34755,9 @@
       "sentenceKo": "이 음식이 매워요. ＿＿＿ 맛있어요.",
       "answer": "그렇지만",
       "distractors": [
-        "팔다",
-        "고르다",
-        "과"
+        "그래서",
+        "게다가",
+        "예를 들면"
       ],
       "level": "a1",
       "topic": "Essen & Trinken",
@@ -34772,9 +34772,9 @@
       "sentenceKo": "저는 아침에 빵을 먹어요. ＿＿＿ 커피를 마셔요.",
       "answer": "그리고",
       "distractors": [
-        "빌리다",
-        "끝나다",
-        "랑"
+        "하지만",
+        "그럼에도",
+        "반대로"
       ],
       "level": "a1",
       "topic": "Essen & Trinken",
@@ -34854,17 +34854,17 @@
       "id": "cloze_a1_0725",
       "sourceVocabId": "vocab_a1_0791",
       "fullKo": "선생님, 안녕히 가세요!",
-      "sentenceKo": "선생님, ＿＿＿ 가세요!",
-      "answer": "안녕히",
+      "sentenceKo": "선생님, ＿＿＿!",
+      "answer": "안녕히 가세요",
       "distractors": [
-        "아주",
-        "가장",
-        "참"
+        "어서 오세요",
+        "안녕히 주무세요",
+        "다녀왔어요"
       ],
       "level": "a1",
       "topic": "Begrüßung",
-      "de": "Auf Wiedersehen!",
-      "en": "Goodbye, teacher!",
+      "de": "Auf Wiedersehen! (zu einer Lehrkraft)",
+      "en": "Goodbye! (to a teacher)",
       "courseUnitId": "a1_13_register_switching"
     },
     {
@@ -34959,9 +34959,9 @@
       "sentenceKo": "저는 피곤해요. ＿＿＿ 숙제를 해요.",
       "answer": "하지만",
       "distractors": [
-        "입다",
-        "다니다",
-        "자다"
+        "그래서",
+        "게다가",
+        "예를 들면"
       ],
       "level": "a1",
       "topic": "Bildung",
@@ -34993,9 +34993,9 @@
       "sentenceKo": "＿＿＿ 안 비싸요.",
       "answer": "그것은",
       "distractors": [
-        "언제는",
-        "무엇은",
-        "어디는"
+        "이것은",
+        "저것은",
+        "그 둘은"
       ],
       "level": "a1",
       "topic": "Einkaufen",
@@ -35010,9 +35010,9 @@
       "sentenceKo": "이 지하철은 ＿＿＿ 안 가요.",
       "answer": "그쪽으로",
       "distractors": [
-        "언제로",
-        "무엇으로",
-        "저것으로"
+        "이쪽으로",
+        "시청으로",
+        "공항으로"
       ],
       "level": "a1",
       "topic": "Verkehr",
@@ -35112,9 +35112,9 @@
       "sentenceKo": "＿＿＿ 제 우산이에요.",
       "answer": "이것은",
       "distractors": [
-        "그는",
-        "어디는",
-        "무엇은"
+        "그것은",
+        "저것은",
+        "저 두 개는"
       ],
       "level": "a1",
       "topic": "Alltag",
@@ -35129,9 +35129,9 @@
       "sentenceKo": "손님, ＿＿＿ 오세요.",
       "answer": "이쪽으로",
       "distractors": [
-        "언제로",
-        "무엇으로",
-        "저것으로"
+        "저쪽으로",
+        "안으로",
+        "밖으로"
       ],
       "level": "a1",
       "topic": "Alltag",
@@ -35146,9 +35146,9 @@
       "sentenceKo": "＿＿＿ 제 우산이 아니에요.",
       "answer": "저것은",
       "distractors": [
-        "언제는",
-        "어디는",
-        "그는"
+        "이것은",
+        "그것은",
+        "저 두 개는"
       ],
       "level": "a1",
       "topic": "Alltag",
@@ -35312,13 +35312,13 @@
     {
       "id": "cloze_a1_0752",
       "sourceVocabId": "vocab_a1_0818",
-      "fullKo": "제 동생은 세 살이에요.",
-      "sentenceKo": "제 동생은 ＿＿＿.",
+      "fullKo": "제 남동생은 세 살이에요.",
+      "sentenceKo": "제 남동생은 ＿＿＿.",
       "answer": "세 살이에요",
       "distractors": [
-        "세 명이에요",
-        "세 권이에요",
-        "세 번이에요"
+        "두 살이에요",
+        "네 살이에요",
+        "일곱 살이에요"
       ],
       "level": "a1",
       "topic": "Familie",
@@ -35384,9 +35384,9 @@
       "sentenceKo": "이게 ＿＿＿이에요?",
       "answer": "무슨 음식",
       "distractors": [
-        "가다 음식",
-        "먹다 음식",
-        "오다 음식"
+        "무슨 동물",
+        "무슨 과일",
+        "무슨 약"
       ],
       "level": "a1",
       "topic": "Essen & Trinken",
@@ -35397,13 +35397,13 @@
     {
       "id": "cloze_a1_0757",
       "sourceVocabId": "vocab_a1_0823",
-      "fullKo": "어떤 음식 좋아해요?",
+      "fullKo": "어떤 음식을 좋아해요?",
       "sentenceKo": "＿＿＿ 좋아해요?",
-      "answer": "어떤 음식",
+      "answer": "어떤 음식을",
       "distractors": [
-        "가다 사람",
-        "먹다 사람",
-        "보다 사람"
+        "어떤 운동을",
+        "어떤 음악을",
+        "어떤 색을"
       ],
       "level": "a1",
       "topic": "Alltag",
@@ -35435,9 +35435,9 @@
       "sentenceKo": "아버지는 ＿＿＿ 살이세요.",
       "answer": "마흔",
       "distractors": [
-        "마흔 명이에요",
-        "마흔 권이에요",
-        "마흔 번이에요"
+        "서른",
+        "쉰",
+        "예순"
       ],
       "level": "a1",
       "topic": "Familie",
@@ -35503,9 +35503,9 @@
       "sentenceKo": "할머니는 ＿＿＿ 살이세요.",
       "answer": "아흔",
       "distractors": [
-        "아흔 명이에요",
-        "아흔 권이에요",
-        "아흔 번이에요"
+        "일흔",
+        "여든",
+        "예순"
       ],
       "level": "a1",
       "topic": "Familie",
@@ -35520,9 +35520,9 @@
       "sentenceKo": "할아버지는 ＿＿＿ 살이세요.",
       "answer": "여든",
       "distractors": [
-        "여든 명이에요",
-        "여든 권이에요",
-        "여든 번이에요"
+        "아흔",
+        "일흔",
+        "예순"
       ],
       "level": "a1",
       "topic": "Familie",
@@ -35537,9 +35537,9 @@
       "sentenceKo": "선생님은 ＿＿＿ 살이세요.",
       "answer": "일흔",
       "distractors": [
-        "일흔 명이에요",
-        "일흔 권이에요",
-        "일흔 번이에요"
+        "서른",
+        "마흔",
+        "쉰"
       ],
       "level": "a1",
       "topic": "Bildung",
@@ -35554,9 +35554,9 @@
       "sentenceKo": "이 가방은 ＿＿＿.",
       "answer": "제 거예요",
       "distractors": [
-        "그것 가방이에요",
-        "무엇 가방이에요",
-        "저것 가방이에요"
+        "친구 거예요",
+        "동생 거예요",
+        "엄마 거예요"
       ],
       "level": "a1",
       "topic": "Alltag",
@@ -35571,9 +35571,9 @@
       "sentenceKo": "지금 ＿＿＿.",
       "answer": "수업 중이에요",
       "distractors": [
-        "회의 번이에요",
-        "회의 권이에요",
-        "회의 살이에요"
+        "회의 중이에요",
+        "이동 중이에요",
+        "휴식 중이에요"
       ],
       "level": "a1",
       "topic": "Beruf",
@@ -35601,17 +35601,17 @@
     {
       "id": "cloze_a1_0769",
       "sourceVocabId": "vocab_a1_0835",
-      "fullKo": "제 동생은 올해 스물이에요.",
-      "sentenceKo": "제 동생은 올해 ＿＿＿.",
+      "fullKo": "제 남동생은 올해 스물이에요.",
+      "sentenceKo": "제 남동생은 올해 ＿＿＿.",
       "answer": "스물이에요",
       "distractors": [
-        "가방이에요",
-        "이름이에요",
-        "우산이에요"
+        "열아홉이에요",
+        "스물하나예요",
+        "서른이에요"
       ],
       "level": "a1",
       "topic": "Zahlen",
-      "de": "Mein kleiner Bruder wird dieses Jahr zwanzig.",
+      "de": "Mein jüngerer Bruder ist dieses Jahr zwanzig.",
       "en": "My little brother is twenty this year.",
       "courseUnitId": "a1_16_survival_capstone"
     },
@@ -35639,9 +35639,9 @@
       "sentenceKo": "우리 이따 만날까? ＿＿＿.",
       "answer": "그래, 좋아",
       "distractors": [
-        "가다, 좋아",
-        "먹다, 좋아",
-        "오다, 좋아"
+        "미안, 오늘은 안 돼",
+        "아니, 다음에 보자",
+        "글쎄, 아직 모르겠어"
       ],
       "level": "a1",
       "topic": "Freizeit",
@@ -35656,9 +35656,9 @@
       "sentenceKo": "미안해요! ＿＿＿.",
       "answer": "아, 괜찮아요",
       "distractors": [
-        "가다, 괜찮아요",
-        "먹다, 괜찮아요",
-        "오다, 괜찮아요"
+        "네, 많이 속상해요",
+        "다음에는 조심해 주세요",
+        "지금은 이야기하기 힘들어요"
       ],
       "level": "a1",
       "topic": "Alltag",
@@ -35687,12 +35687,12 @@
       "id": "cloze_a1_0774",
       "sourceVocabId": "vocab_a1_0840",
       "fullKo": "이 아파트는 일억 원이에요.",
-      "sentenceKo": "이 아파트는 일＿＿＿.",
-      "answer": "억 원이에요",
+      "sentenceKo": "이 아파트는 ＿＿＿.",
+      "answer": "일억 원이에요",
       "distractors": [
-        "억 마리예요",
-        "억 권이에요",
-        "억 살이에요"
+        "천만 원이에요",
+        "이억 원이에요",
+        "십억 원이에요"
       ],
       "level": "a1",
       "topic": "Zahlen",
@@ -35894,9 +35894,9 @@
       "sentenceKo": "크리스티안 씨, 무슨 ＿＿＿ 있어요? 얘기해도 돼요.",
       "answer": "걱정",
       "distractors": [
-        "쓰다",
-        "먹다",
-        "에게"
+        "계획",
+        "약속",
+        "문제"
       ],
       "level": "a2",
       "topic": "Gefühle",
@@ -35928,9 +35928,9 @@
       "sentenceKo": "수진아, ＿＿＿ 말고 얘기 좀 해 줘.",
       "answer": "화내지",
       "distractors": [
-        "가다",
-        "돕다",
-        "에게"
+        "걱정하지",
+        "기다리지",
+        "망설이지"
       ],
       "level": "a2",
       "topic": "Gefühle",
@@ -35962,9 +35962,9 @@
       "sentenceKo": "합격 소식에 부모님이 정말 ＿＿＿.",
       "answer": "기뻐하셨어요",
       "distractors": [
-        "오다",
-        "팔다",
-        "랑"
+        "걱정하셨어요",
+        "놀라셨어요",
+        "슬퍼하셨어요"
       ],
       "level": "a2",
       "topic": "Gefühle",
@@ -35979,9 +35979,9 @@
       "sentenceKo": "강아지가 아파서 아이가 많이 ＿＿＿.",
       "answer": "슬퍼했어요",
       "distractors": [
-        "가다",
-        "고르다",
-        "에게"
+        "좋아했어요",
+        "놀랐어요",
+        "화냈어요"
       ],
       "level": "a2",
       "topic": "Gefühle",
@@ -36472,14 +36472,14 @@
       "sentenceKo": "오늘 저녁에 ＿＿＿ 오시기로 했어요.",
       "answer": "고모도",
       "distractors": [
-        "의자도",
-        "책도",
-        "우유도"
+        "이모도",
+        "외삼촌도",
+        "사촌도"
       ],
       "level": "a2",
       "topic": "Partnerschaft & koreanische Familie",
       "de": "Heute Abend kommt auch meine Tante (väterlicherseits) dazu.",
-      "en": "My aunt is also coming to dinner tonight.",
+      "en": "My father's sister is coming over this evening too.",
       "courseUnitId": "a2_03_chat_relationships"
     },
     {
@@ -36506,14 +36506,14 @@
       "sentenceKo": "설날에는 ＿＿＿ 댁에도 가요.",
       "answer": "이모",
       "distractors": [
-        "지도",
-        "그림",
-        "일기"
+        "고모",
+        "삼촌",
+        "친구"
       ],
       "level": "a2",
       "topic": "Partnerschaft & koreanische Familie",
       "de": "An Seollal besuchen wir auch das Haus meiner Tante (mütterlicherseits).",
-      "en": "On Seollal, we also visit my aunt's house.",
+      "en": "At Seollal we also visit my mother's sister at her home.",
       "courseUnitId": "a2_03_chat_relationships"
     },
     {
@@ -36591,9 +36591,9 @@
       "sentenceKo": "회의실을 미리 ＿＿＿ 놓을게요.",
       "answer": "잡아",
       "distractors": [
-        "보다",
-        "알다",
-        "에게"
+        "비워",
+        "정리해",
+        "꾸며"
       ],
       "level": "a2",
       "topic": "약속과 일정",
@@ -36710,9 +36710,9 @@
       "sentenceKo": "다니엘 씨, ＿＿＿ 보냈는데 확인했어요?",
       "answer": "메시지",
       "distractors": [
-        "읽다",
-        "먹다",
-        "한테"
+        "사진",
+        "편지",
+        "문서"
       ],
       "level": "a2",
       "topic": "Kommunikation",
@@ -36761,9 +36761,9 @@
       "sentenceKo": "＿＿＿ 좀 남겨 주시겠어요?",
       "answer": "연락처",
       "distractors": [
-        "타다",
-        "모르다",
-        "와"
+        "주소",
+        "성함",
+        "예약 번호"
       ],
       "level": "a2",
       "topic": "Kommunikation",
@@ -36997,11 +36997,11 @@
       "sourceVocabId": "vocab_c2_0253",
       "level": "c2",
       "topic": "Argumentation und Verfahrensgestaltung",
-      "fullKo": "원고 제출은 논문 심사의 필요조건이지만, 그것만으로 게재가 보장되지는 않는다.",
+      "fullKo": "원고 제출은 논문 심사를 받기 위한 필요조건이지만, 제출만으로 심사가 시작되는 것은 아니다.",
       "answer": "필요조건",
-      "sentenceKo": "원고 제출은 논문 심사의 ＿＿＿이지만, 그것만으로 게재가 보장되지는 않는다.",
-      "de": "Die Einreichung eines Manuskripts ist eine notwendige Bedingung für die Begutachtung einer wissenschaftlichen Arbeit, garantiert aber noch keine Veröffentlichung.",
-      "en": "Submitting a manuscript is a necessary condition for peer review, but it does not guarantee publication.",
+      "sentenceKo": "원고 제출은 논문 심사를 받기 위한 ＿＿＿이지만, 제출만으로 심사가 시작되는 것은 아니다.",
+      "de": "Ein Manuskript einzureichen ist eine notwendige Bedingung für die Begutachtung. Die Einreichung allein setzt die Begutachtung aber noch nicht in Gang.",
+      "en": "Submitting the manuscript is a necessary condition for peer review, but submission alone does not start the review process.",
       "distractors": [
         "충분조건",
         "논리적 귀결",
@@ -37764,14 +37764,14 @@
       "sentenceKo": "마야 씨, 저는 ＿＿＿ 별로 안 써요.",
       "answer": "화장품을",
       "distractors": [
-        "유치원을",
-        "이마를",
-        "발가락을"
+        "향수를",
+        "세제를",
+        "약을"
       ],
       "level": "a2",
       "topic": "Kleidung",
       "de": "Maya, ich benutze nicht besonders viel Kosmetik.",
-      "en": "Maya, I don't use much cosmetics.",
+      "en": "Maya, I don't use many cosmetics.",
       "courseUnitId": "a2_05_delivery_services"
     },
     {
@@ -38376,14 +38376,14 @@
       "sentenceKo": "엄마, 나 1학년 교실 벽에 그림 ＿＿＿!",
       "answer": "붙였어",
       "distractors": [
-        "앉았어",
-        "울었어",
-        "웃었어"
+        "그렸어",
+        "걸었어",
+        "기대 놨어"
       ],
       "level": "a2",
       "topic": "Alltag",
-      "de": "Mama, ich habe in unserem Klassenzimmer ein Bild an die Wand geklebt!",
-      "en": "Mom, I stuck a picture on our classroom wall!",
+      "de": "Mama, ich habe im Klassenzimmer der ersten Klasse ein Bild an die Wand geklebt!",
+      "en": "Mom, I stuck a picture on the wall of the first-grade classroom!",
       "courseUnitId": "a2_01_haeyo_transition"
     },
     {
@@ -39073,14 +39073,14 @@
       "sentenceKo": "새로 온 ＿＿＿ 일을 가르쳐 줬어요.",
       "answer": "후배에게",
       "distractors": [
-        "육교에게",
-        "지하도에게",
-        "사거리에게"
+        "선배에게",
+        "상사에게",
+        "고객에게"
       ],
       "level": "a2",
       "topic": "Beruf",
-      "de": "Ich habe dem neuen jüngeren Kollegen die Arbeit gezeigt.",
-      "en": "I taught the new junior colleague the work.",
+      "de": "Ich habe der neuen Person in unserem Team gezeigt, wie die Arbeit geht.",
+      "en": "I showed the new member of our team how to do the job.",
       "courseUnitId": "a2_06_study_work"
     },
     {
@@ -39256,18 +39256,18 @@
     {
       "id": "cloze_a2_0496",
       "sourceVocabId": "vocab_a2_0689",
-      "fullKo": "우리 크리스티안, 이 자리에 앉아요.",
-      "sentenceKo": "우리 크리스티안, 이 ＿＿＿ 앉아요.",
+      "fullKo": "크리스티안 씨, 이 자리에 앉아요.",
+      "sentenceKo": "크리스티안 씨, 이 ＿＿＿ 앉아요.",
       "answer": "자리에",
       "distractors": [
-        "농담에",
-        "취직에",
-        "출퇴근에"
+        "의자 밑에",
+        "계단에",
+        "바닥에"
       ],
       "level": "a2",
       "topic": "Freizeit",
-      "de": "Christian, mein Junge, setz dich hier auf diesen Platz.",
-      "en": "Christian, dear, sit here in this seat.",
+      "de": "Christian, setzen Sie sich auf diesen Platz.",
+      "en": "Christian, please sit in this seat.",
       "courseUnitId": "a2_02_plans_proposals"
     },
     {
@@ -40480,13 +40480,13 @@
     {
       "id": "cloze_a2_0568",
       "sourceVocabId": "vocab_a2_0761",
-      "fullKo": "마야 씨, 제 동생은 축구 선수예요.",
-      "sentenceKo": "마야 씨, 제 동생은 축구 ＿＿＿.",
+      "fullKo": "마야 씨, 제 남동생은 축구 선수예요.",
+      "sentenceKo": "마야 씨, 제 남동생은 축구 ＿＿＿.",
       "answer": "선수예요",
       "distractors": [
-        "의자예요",
-        "우유예요",
-        "바다예요"
+        "코치예요",
+        "심판이에요",
+        "팬이에요"
       ],
       "de": "Maya, mein jüngerer Bruder ist Fußballspieler.",
       "en": "Maya, my younger brother is a soccer player.",
@@ -40556,7 +40556,7 @@
         "교실에서",
         "병원에서"
       ],
-      "de": "Am Wochenende war ich mit einem Freund in der Innenstadt im Kino.",
+      "de": "Am Wochenende habe ich mir mit jemandem aus meinem Freundeskreis in der Innenstadt einen Film angesehen.",
       "en": "On the weekend, I watched a movie downtown with a friend.",
       "level": "a2",
       "topic": "Alltag",
@@ -40871,16 +40871,16 @@
     {
       "id": "cloze_a2_0591",
       "sourceVocabId": "vocab_a2_0784",
-      "fullKo": "아침마다 닭이 울어서 일찍 일어나요.",
-      "sentenceKo": "아침마다 ＿＿＿ 울어서 일찍 일어나요.",
-      "answer": "닭이",
+      "fullKo": "아침마다 닭 우는 소리에 일찍 일어나요.",
+      "sentenceKo": "아침마다 ＿＿＿ 소리에 일찍 일어나요.",
+      "answer": "닭 우는",
       "distractors": [
-        "책이",
-        "물이",
-        "옷이"
+        "강아지 짖는",
+        "아기 웃는",
+        "고양이 우는"
       ],
-      "de": "Jeden Morgen kräht der Hahn, deshalb stehe ich früh auf.",
-      "en": "The rooster crows every morning, so I get up early.",
+      "de": "Das Krähen weckt mich jeden Morgen früh.",
+      "en": "The sound of a rooster crowing wakes me up early every morning.",
       "level": "a2",
       "topic": "Natur & Draußen",
       "courseUnitId": "a2_03_chat_relationships"
@@ -41891,16 +41891,16 @@
     {
       "id": "cloze_b1_0296",
       "sourceVocabId": "vocab_b1_0494",
-      "fullKo": "한국어 단어 중에는 한자로 된 말이 많아요.",
-      "sentenceKo": "한국어 단어 중에는 ＿＿＿ 된 말이 많아요.",
-      "answer": "한자로",
+      "fullKo": "한국어 어휘에는 한자어가 많아요.",
+      "sentenceKo": "한국어 어휘에는 ＿＿＿ 많아요.",
+      "answer": "한자어가",
       "distractors": [
-        "숫자로",
-        "모자로",
-        "의자로"
+        "프랑스어에서 온 말이",
+        "약어가",
+        "숫자가"
       ],
-      "de": "Viele koreanische Wörter gehen auf chinesische Schriftzeichen zurück.",
-      "en": "Many Korean words come from Chinese characters.",
+      "de": "Im koreanischen Wortschatz gibt es viele Wörter chinesischen Ursprungs.",
+      "en": "Korean vocabulary includes many words of Chinese origin.",
       "level": "b1",
       "topic": "Sprache & Ausdruck",
       "courseUnitId": "b1_02_indirect_speech"
@@ -42469,16 +42469,16 @@
     {
       "id": "cloze_b1_0330",
       "sourceVocabId": "vocab_b1_0528",
-      "fullKo": "어릴 때 동생이랑 싸워서 엄마한테 많이 혼났어요.",
-      "sentenceKo": "어릴 때 동생이랑 싸워서 엄마한테 많이 ＿＿＿.",
+      "fullKo": "어릴 때 남동생이랑 싸워서 엄마한테 많이 혼났어요.",
+      "sentenceKo": "어릴 때 남동생이랑 싸워서 엄마한테 많이 ＿＿＿.",
       "answer": "혼났어요",
       "distractors": [
         "만났어요",
         "끝났어요",
         "일어났어요"
       ],
-      "de": "Als Kind hat mich meine Mutter oft ausgeschimpft, weil ich mich mit meinem Bruder gestritten habe.",
-      "en": "As a kid, I often got scolded by my mom for fighting with my brother.",
+      "de": "Als Kind hat mich meine Mutter oft ausgeschimpft, weil ich mich mit meinem jüngeren Bruder gestritten habe.",
+      "en": "As a child, my mom often scolded me for fighting with my younger brother.",
       "level": "b1",
       "topic": "Beziehungen",
       "courseUnitId": "b1_04_relationships"
@@ -42486,8 +42486,8 @@
     {
       "id": "cloze_b1_0331",
       "sourceVocabId": "vocab_b1_0529",
-      "fullKo": "동생은 제가 해외에서 공부하는 걸 많이 부러워해요.",
-      "sentenceKo": "동생은 제가 해외에서 공부하는 걸 많이 ＿＿＿.",
+      "fullKo": "남동생은 제가 해외에서 공부하는 걸 많이 부러워해요.",
+      "sentenceKo": "남동생은 제가 해외에서 공부하는 걸 많이 ＿＿＿.",
       "answer": "부러워해요",
       "distractors": [
         "무서워해요",
@@ -42503,13 +42503,13 @@
     {
       "id": "cloze_b1_0332",
       "sourceVocabId": "vocab_b1_0530",
-      "fullKo": "손님이 음식이 늦게 나왔다고 불만을 이야기했어요.",
-      "sentenceKo": "손님이 음식이 늦게 나왔다고 ＿＿＿ 이야기했어요.",
+      "fullKo": "손님이 음식이 늦게 나왔다고 불만을 표시했어요.",
+      "sentenceKo": "손님이 음식이 늦게 나왔다고 ＿＿＿ 표시했어요.",
       "answer": "불만을",
       "distractors": [
-        "이름을",
-        "선물을",
-        "약속을"
+        "만족감을",
+        "감사 인사를",
+        "기대감을"
       ],
       "de": "Ein Gast hat sich beschwert, dass das Essen zu spät kam.",
       "en": "A customer complained that the food came out late.",
@@ -42694,11 +42694,11 @@
       "sentenceKo": "어제 계단에서 넘어져서 ＿＿＿ 다쳤어요.",
       "answer": "발목을",
       "distractors": [
-        "가방을",
-        "책상을",
-        "창문을"
+        "손목을",
+        "어깨를",
+        "무릎을"
       ],
-      "de": "Ich bin gestern die Treppe hinuntergefallen und habe mir den Knöchel verletzt.",
+      "de": "Gestern bin ich auf der Treppe gestürzt und habe mir den Knöchel verletzt.",
       "en": "I fell on the stairs yesterday and hurt my ankle.",
       "level": "b1",
       "topic": "Krankenhaus & Apotheke",
@@ -42711,11 +42711,11 @@
       "sentenceKo": "요즘 일이 많아서 ＿＿＿ 났어요.",
       "answer": "몸살이",
       "distractors": [
-        "시험이",
-        "약속이",
-        "수업이"
+        "두통이",
+        "열이",
+        "기침이"
       ],
-      "de": "Ich hatte zurzeit so viel Arbeit, dass ich jetzt Gliederschmerzen habe.",
+      "de": "Ich hatte in letzter Zeit so viel Arbeit, dass mir jetzt der ganze Körper wehtut.",
       "en": "I've had so much work lately that I've got body aches.",
       "level": "b1",
       "topic": "Krankenhaus & Apotheke",
@@ -42809,8 +42809,8 @@
     {
       "id": "cloze_b1_0350",
       "sourceVocabId": "vocab_b1_0548",
-      "fullKo": "동생 방이 너무 지저분해서 같이 청소했어요.",
-      "sentenceKo": "동생 방이 너무 ＿＿＿ 같이 청소했어요.",
+      "fullKo": "남동생 방이 너무 지저분해서 같이 청소했어요.",
+      "sentenceKo": "남동생 방이 너무 ＿＿＿ 같이 청소했어요.",
       "answer": "지저분해서",
       "distractors": [
         "따뜻해서",
@@ -43629,9 +43629,9 @@
       "sentenceKo": "기초 과학의 성과는 의료와 산업 분야에 폭넓게 ＿＿＿.",
       "answer": "응용된다",
       "distractors": [
-        "채용된다",
-        "도시화된다",
-        "해명된다"
+        "폐기된다",
+        "비판받는다",
+        "재검토된다"
       ],
       "de": "Die Erkenntnisse der Grundlagenforschung werden in Medizin und Industrie breit angewendet.",
       "en": "Findings from basic science are widely applied in medicine and industry.",

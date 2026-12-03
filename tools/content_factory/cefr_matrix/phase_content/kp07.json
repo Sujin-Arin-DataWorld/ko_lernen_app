@@ -1667,7 +1667,7 @@
       "requirementKeys": [],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "오해를 바로잡는 일정 메시지",
@@ -1684,7 +1684,7 @@
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "동료에게 해요체로 정정 메시지를 써요. 확정 정보와 추정을 구분해요.\n배경: 교실이 잠겨 있어요\n추정이며 미확인: 수업이 다른 방에 있는 것 같아요\n아직 동의받지 않은 제안: 안내 데스크에서 확인할까요\n내가 하겠다고 정한 다음 행동: 제가 선생님께 물어볼게요",
+        "sourceKo": "동료에게 해요체로 정정 메시지를 써요. 확정 정보와 추정을 구분해요.\n배경: 교실이 잠겨 있어요\n추정이며 미확인: 수업을 다른 교실에서 하는 것 같아요\n아직 동의받지 않은 제안: 안내 데스크에서 확인할까요\n내가 하겠다고 정한 다음 행동: 제가 선생님께 물어볼게요",
         "questions": [
           {
             "id": "background",
@@ -1719,7 +1719,7 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "수업이 다른 방에 있는 것 같아요. 아직 확인하지 못했어요."
+              "수업을 다른 교실에서 하는 것 같아요. 아직 확인하지 못했어요."
             ],
             "rejectedAnswers": [
               "수업이 다른 방에 있는 것이 확실해요."
@@ -1763,7 +1763,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "제가 선생님께 물어볼게요."
+              "제가 선생님께 물어볼게요.",
+              "선생님께 제가 물어볼게요."
             ],
             "rejectedAnswers": [
               "확인은 상대가 할 거예요."
@@ -1857,7 +1858,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "제가 담당자에게 전화할게요."
+              "제가 담당자에게 전화할게요.",
+              "담당자에게 제가 전화할게요."
             ],
             "rejectedAnswers": [
               "확인은 상대가 할 거예요."
@@ -3079,7 +3081,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-을게 문장 만들기",
@@ -3139,7 +3141,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "제가 내일 연락할게요."
+              "제가 내일 연락할게요.",
+              "내일 제가 연락할게요."
             ],
             "rejectedAnswers": [
               "동료가 내일 연락할게요."
@@ -3331,7 +3334,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-게 되다 문장 만들기",
@@ -3363,7 +3366,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "다음 달부터 부산에서 일하게 됐어요."
+              "다음 달부터 부산에서 일하게 됐어요.",
+              "다음 달부터 부산에서 일하게 되었어요."
             ],
             "rejectedAnswers": [
               "제가 원해서 부산 근무를 선택했어요."
@@ -3391,7 +3395,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "다음 주부터 저녁에 공부하게 됐어요."
+              "다음 주부터 저녁에 공부하게 됐어요.",
+              "다음 주부터 저녁에 공부하게 되었어요."
             ],
             "rejectedAnswers": [
               "제가 원해서 저녁 수업을 선택했어요."
@@ -3499,7 +3504,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-어서 문장 만들기",
@@ -3531,7 +3536,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "길이 막혀서 늦어요. 미안해요."
+              "길이 막혀서 늦어요. 미안해요.",
+              "길이 막혀서 늦었어요. 미안해요."
             ],
             "rejectedAnswers": [
               "늦어서 길이 막혀요. 미안해요."
@@ -3559,7 +3565,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "버스를 놓쳐서 늦어요. 미안해요."
+              "버스를 놓쳐서 늦어요. 미안해요.",
+              "버스를 놓쳐서 늦었어요. 미안해요."
             ],
             "rejectedAnswers": [
               "늦어서 버스를 놓쳐요. 미안해요."

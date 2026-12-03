@@ -124,6 +124,7 @@ class ScenarioBatchTransactionTest(unittest.TestCase):
             shutil.copytree(repository / "assets/data", root / "assets/data")
             evidence_paths = [
                 relative_manifest,
+                integration.course_content_revisions.LEDGER_PATH,
                 Path("functions/analyze_korean_text/grammar_patterns.json"),
                 Path("tools/content_factory/content_audit_manifest.json"),
                 Path("tools/content_factory/review/promoted_copy_revisions_20260822.json"),

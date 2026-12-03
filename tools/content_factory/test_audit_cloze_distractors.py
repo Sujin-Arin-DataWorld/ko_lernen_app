@@ -68,6 +68,16 @@ class D1BatchimClassTests(unittest.TestCase):
         self.assertEqual(required, "vowel")
         self.assertNotEqual(R.batchim_class("남편", kind), required)
 
+    def test_ro_accepts_vowel_and_rieul_but_rejects_other_consonants(self):
+        item = dict(id="cloze_test_ro", level="a2", sentenceKo="＿＿＿로 분류해요.",
+                    answer="폐기물", distractors=["유리", "고철", "종잇장"])
+        self.assertEqual(audit_item(item, VOCAB)["d1_bad"], ["종잇장"])
+
+    def test_rewritten_legacy_item_checks_its_current_noun_options(self):
+        item = dict(id="cloze_a1_0007", level="a1", sentenceKo="＿＿＿가 있어요.",
+                    answer="친구", distractors=["사과", "날씨", "남편"])
+        self.assertEqual(audit_item(item, VOCAB)["d1_bad"], ["남편"])
+
     def test_passes_when_batchim_class_matches(self):
         kind, required = R.detect_required_class("제 ＿＿＿가 있어요.", "친구")
         self.assertEqual(R.batchim_class("친구", kind), required)

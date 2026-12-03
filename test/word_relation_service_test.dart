@@ -62,6 +62,29 @@ void main() {
     }
   });
 
+  test('reviewed plausible associations cannot be marked wrong', () async {
+    final clusters = await WordRelationService.load();
+    final items = WordRelationService.buildQuiz(
+      clusters: clusters,
+      random: Random(4),
+      cap: 1000,
+    );
+    final byId = {for (final cluster in clusters) cluster.id: cluster};
+    final related = items.where((q) => q.kind == WordRelationKind.related);
+    expect(related.length, clusters.where((c) => c.related.isNotEmpty).length);
+    expect(byId['rel_a1_0007']!.relatedQuizExclusions, contains('가족'));
+    for (final q in related) {
+      final c = byId[q.clusterId]!;
+      expect(q.options.toSet(), hasLength(4));
+      expect(
+        q.options.toSet().intersection(c.relatedQuizExclusions.toSet()),
+        isEmpty,
+      );
+      expect(q.promptGloss('en'), c.related.first.en);
+      expect(q.promptGloss('de'), c.related.first.de);
+    }
+  });
+
   test('learnedKorean unions pack seen and SRS Korean keys', () async {
     Storage.resetForTesting();
     SharedPreferences.setMockInitialValues({});

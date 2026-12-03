@@ -23,6 +23,7 @@ import tempfile
 import time
 from typing import Any
 
+import course_content_revisions
 import scenario_store
 from shelf_assignment import SHELF_BY_ID
 from validate_content import ContentValidator, LOWER_LEVELS
@@ -883,6 +884,9 @@ def integrate(*, root: Path = ROOT, manifest_path: Path = DEFAULT_MANIFEST, appl
     )
     revisions = _copy_revisions(root=root, manifest_path=manifest_path)
     batch_revisions = _batch_field_revisions(root=root)
+    course_revisions = (
+        course_content_revisions.read(root) if manifest.get("status") == "merged" else {}
+    )
     used_revisions: set[tuple[str, str]] = set()
     with tempfile.TemporaryDirectory(prefix="scenario-batch-integration-") as directory:
         stage = Path(directory) / "repo"
@@ -942,7 +946,13 @@ def integrate(*, root: Path = ROOT, manifest_path: Path = DEFAULT_MANIFEST, appl
                         raise ScenarioIntegrationError(f"{kind} draft duplicates a live ID")
                     for item in shard_records:
                         ident = str(item["id"])
-                        live_projection = without_migration_fields(live_by_id[ident])
+                        try:
+                            previous = course_content_revisions.predecessor(
+                                kind, live_by_id[ident], course_revisions
+                            )
+                        except ValueError as error:
+                            raise ScenarioIntegrationError(str(error)) from error
+                        live_projection = without_migration_fields(previous)
                         draft_projection = without_migration_fields(item)
                         if live_projection == draft_projection:
                             continue

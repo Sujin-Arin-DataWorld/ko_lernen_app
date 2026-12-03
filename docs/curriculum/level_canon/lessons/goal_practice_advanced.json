@@ -149,9 +149,9 @@
       "kind": "selfCheck",
       "skill": "listening",
       "prompt": {
-        "ko": "두 화자의 말 빠르기와 말투에 귀 기울이세요. 소피가 아쉽다고 한 일과 후회하지 않는 일을 나누고, 크리스티안이 돌아오는 길에 자기 질문을 어떻게 다시 보았는지 쓰세요.",
-        "de": "Achte darauf, wie schnell die beiden sprechen und in welchem Ton. Was bedauert Sophie, und wozu steht sie? Wie beurteilt Christian auf dem Rückweg seine eigene Frage?",
-        "en": "Listen to how fast each person speaks and the tone they use. Distinguish Sophie’s regret from the decision she stands by. How does Christian reconsider his question on the way back?"
+        "ko": "인터뷰와 크리스티안의 마지막 혼잣말을 들으세요. 소피가 아쉽다고 한 일과 후회하지 않는 일을 나누고, 크리스티안이 돌아오는 길에 자기 질문을 어떻게 다시 보았는지 쓰세요.",
+        "de": "Hör das Interview und Christians Rückblick an. Was bedauert Sophie, und wozu steht sie? Wie beurteilt Christian auf dem Rückweg seine eigene Frage?",
+        "en": "Listen to the interview and Christian’s closing reflection. Distinguish Sophie’s regret from the decision she stands by. How does Christian reconsider his question on the way back?"
       },
       "sourceKo": "",
       "modelKo": "소피는 여행할 줄 알았는데 첫 달엔 거의 잠만 잤다고 했다. 크리스티안은 퇴사를 후회하는지 물었지만, 소피는 쉰 결정에는 만족했다. 아쉬운 건 그만두기 전에 일을 나눌 수 있는지 묻지 않은 점이었다. 돌아오는 길에 크리스티안은 퇴사를 후회하는지만 물은 자기 질문이 너무 좁았다고 생각했다.",

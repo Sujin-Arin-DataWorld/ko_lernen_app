@@ -101,7 +101,8 @@
         "ko": "‘학교’ 뒤에 ‘에’를 붙여 목적지를 보여 주세요. 이어서 현우의 목적지도 물으세요.",
         "de": "에 nach 학교 gibt dein Ziel an. Frag anschließend auch Hyeonu nach dem Ziel.",
         "en": "에 after 학교 marks your destination. Then ask where Hyeonu is going."
-      }
+      },
+      "sourceKo": "현우의 메시지: 어디에 가요?"
     }
   },
   "L01.U05": {
@@ -169,7 +170,8 @@
         "ko": "‘커피 한 잔 주세요. 사과 주스 세 잔 주세요’처럼 나눠도 돼요. ‘잔’ 앞에서는 ‘한’, ‘세’를 써요.",
         "de": "Zwei einzelne Bestellsätze passen auch. Vor 잔 werden 하나 und 셋 zu 한 und 세.",
         "en": "You can order the drinks in two sentences. Before 잔, use 한 for one and 세 for three."
-      }
+      },
+      "sourceKo": "내가 주문할 음료\n커피　한 잔\n사과 주스　세 잔"
     }
   },
   "L01.U08": {
@@ -338,7 +340,8 @@
         "ko": "가족 호칭과 행동을 맞춰 주세요. ‘할아버지께서는 집에 계세요’처럼 ‘께서’를 써도 돼요.",
         "de": "Ordne jeder Person die richtige Angabe zu. 할아버지께서는 집에 계세요 geht ebenfalls, mit 께서 für den Großvater.",
         "en": "Match each person with the right detail. 할아버지께서는 집에 계세요 also works, using 께서 for the grandfather."
-      }
+      },
+      "sourceKo": "가족 소개 카드\n할아버지　지금 집\n어머니　운동하러 가는 중"
     }
   },
   "L02.U04": {
@@ -472,7 +475,8 @@
         "ko": "‘미안해요. 다리가 아파서 못 갔어요’도 좋아요. 스스로 안 간 것이 아니라 아파서 갈 수 없었다는 뜻을 전하세요.",
         "de": "미안해요. 다리가 아파서 못 갔어요 passt auch. Mit 못 wird klar, dass du wegen der Schmerzen nicht mitgehen konntest.",
         "en": "미안해요. 다리가 아파서 못 갔어요 works too. 못 shows that the pain kept you from going."
-      }
+      },
+      "sourceKo": "어제의 약속　현우와 산책\n못 간 이유　다리 통증"
     }
   },
   "L02.U08": {

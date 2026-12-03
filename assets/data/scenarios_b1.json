@@ -200,7 +200,8 @@
               "레나, 나 예전 파일을 고쳤어.",
               "공유 문서가 아니었어?",
               "응. 어제 내려받아서 몰랐어."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -405,7 +406,8 @@
               "요약에는 행사가 5월 12일이라고 되어 있는데 원문은 21일이에요.",
               "제가 AI 요약만 보고 원문을 다시 확인하지 않았어요.",
               "다른 날짜와 이름도 같이 확인해야겠어요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -610,7 +612,8 @@
               "죄송한데, 그건 종이류가 아닌 것 같아요.",
               "종이인 줄 알고 여기 넣었어요.",
               "안쪽이 코팅돼 있어서 이 건물에서는 일반 쓰레기로 버려요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -815,7 +818,8 @@
               "제가 준비하려던 게 부담스러웠어요?",
               "아니요. 축하가 싫었던 건 아니에요.",
               "사람이 많은 자리가 조금 피곤하거든요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -861,7 +865,7 @@
           "korean": "시간보다 나한테 먼저 말하지 않은 게 서운했어.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Nicht die Uhrzeit stört mich, sondern dass du mich vorher nicht gefragt hast.",
+            "de": "Mich hat weniger die Uhrzeit gestört als die Tatsache, dass du es mir nicht vorher gesagt hast.",
             "en": "I'm not upset about the time. I'm upset that you didn't tell me first."
           }
         },
@@ -927,7 +931,7 @@
         {
           "speaker": "lena",
           "ko": "시간보다 나한테 먼저 말하지 않은 게 서운했어.",
-          "de": "Nicht die Uhrzeit stört mich, sondern dass du mich vorher nicht gefragt hast.",
+          "de": "Mich hat weniger die Uhrzeit gestört als die Tatsache, dass du es mir nicht vorher gesagt hast.",
           "en": "I'm not upset about the time. I'm upset that you didn't tell me first."
         },
         {
@@ -963,7 +967,7 @@
             "audioKo": "시간보다 나한테 먼저 말하지 않은 게 서운했어.",
             "options": [
               {
-                "de": "Nicht die Uhrzeit stört mich, sondern dass du mich vorher nicht gefragt hast.",
+                "de": "Mich hat weniger die Uhrzeit gestört als die Tatsache, dass du es mir nicht vorher gesagt hast.",
                 "en": "I'm not upset about the time. I'm upset that you didn't tell me first."
               },
               {
@@ -1020,7 +1024,8 @@
               "작업이 늦어져서 오후 표로 바꿨어.",
               "시간보다 나한테 먼저 말하지 않은 게 서운했어.",
               "빨리 해결하려고 혼자 바꿨는데, 미안해."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1225,7 +1230,8 @@
               "축제 봉사 담당입니다. 무슨 일이세요?",
               "수업 시간이 바뀌는 바람에 그 시간에는 못 갈 것 같아요.",
               "토요일 두 시 안내 부스 맞으시죠?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1430,7 +1436,8 @@
               "큰일 났어요. 회사 인스타그램 계정에 제 개인 스토리를 올렸어요.",
               "지금은 삭제했어요?",
               "네. 개인 계정으로 들어간 줄 알았어요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1635,7 +1642,8 @@
               "아까 친구가 우리 데이트하냐고 물어서 좀 당황했어요.",
               "저도요. 갑자기 어색해졌네요.",
               "오늘은 그냥 커피 약속이었죠?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1654,9 +1662,9 @@
         "en": "Receiving the wrong delivery order"
       },
       "intro": {
-        "ko": "비빔밥을 주문했는데 다른 집의 국수가 왔어요.",
-        "de": "Statt deines Bibimbap wurde eine Nudelbestellung aus einem anderen Restaurant geliefert.",
-        "en": "Instead of your bibimbap, you received noodles from another restaurant."
+        "ko": "비빔밥을 주문했는데 다른 주문에 들어갈 국수가 왔어요.",
+        "de": "Du hast Bibimbap bestellt, aber Nudeln aus einer anderen Bestellung bekommen.",
+        "en": "You ordered bibimbap but received noodles from someone else's order."
       },
       "courseUnitId": "b1_05_complaint_resolution",
       "playerCharacterId": "sujin",
@@ -1840,7 +1848,8 @@
               "고객센터입니다. 어떤 문제가 있으세요?",
               "제가 주문한 메뉴가 아니라 다른 음식이 왔어요.",
               "주문 내역에는 비빔밥으로 나오네요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2045,7 +2054,8 @@
               "바람이 너무 세서 배가 취소됐대.",
               "그럼 오늘 섬에는 못 가겠네.",
               "비 오는 날에도 괜찮은 곳을 찾아볼까?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2250,7 +2260,8 @@
               "세 시 KTX는 다 매진이야.",
               "네 시 버스는 자리가 있어.",
               "버스는 바로 탈 수 있지만 도착하면 더 피곤할 것 같아."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2455,7 +2466,8 @@
               "네, 무슨 일이세요?",
               "늦은 시간에 죄송해요. 음악 소리가 방까지 들려서요.",
               "아, 그렇게 큰 줄 몰랐어요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2660,7 +2672,8 @@
               "죄송한데, 줄이 길어서 넘어질 뻔했어요.",
               "아, 죄송해요. 사람이 오는 걸 못 봤어요.",
               "저도 너무 빨리 달렸네요. 강아지는 괜찮아요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2865,7 +2878,8 @@
               "웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여.",
               "‘기다리다 늙겠다’가 직원한테 하는 말처럼 읽혀.",
               "사실은 우리가 메뉴를 오래 못 고른 걸 말한 거였어."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3070,7 +3084,8 @@
               "다니엘, 아까부터 계속 절뚝거리는데 괜찮아?",
               "무릎이 좀 아파. 대회가 얼마 안 남아서 쉬기가 불안해.",
               "아픈데 기록 훈련을 계속하면 더 오래 쉴 수도 있어."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3281,7 +3296,8 @@
               "잠깐만요. 글에는 이 흠집이 없었는데요.",
               "작아서 사진에는 안 나온 것 같아요.",
               "사진을 찍는 데 문제는 없나요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3343,7 +3359,7 @@
           "korean": "전면 금지보다 시험해 보는 편이 낫겠네요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Ein Test ist besser als ein sofortiges Verbot.",
+            "de": "Ein Versuch wäre besser als ein vollständiges Verbot.",
             "en": "A trial sounds better than an outright ban."
           }
         },
@@ -3405,7 +3421,7 @@
         {
           "speaker": "andrea",
           "ko": "전면 금지보다 시험해 보는 편이 낫겠네요.",
-          "de": "Ein Test ist besser als ein sofortiges Verbot.",
+          "de": "Ein Versuch wäre besser als ein vollständiges Verbot.",
           "en": "A trial sounds better than an outright ban."
         },
         {
@@ -3441,7 +3457,7 @@
                 "en": "How about using our own cups at internal meetings to start?"
               },
               {
-                "de": "Ein Test ist besser als ein sofortiges Verbot.",
+                "de": "Ein Versuch wäre besser als ein vollständiges Verbot.",
                 "en": "A trial sounds better than an outright ban."
               }
             ],
@@ -3486,7 +3502,8 @@
               "회의가 끝날 때마다 일회용 컵이 너무 많이 남아요.",
               "외부 손님이 있을 때는 컵이 필요할 수도 있어요.",
               "그럼 내부 회의부터 개인 컵을 써 보면 어때요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3691,7 +3708,8 @@
               "레나, 우리 이제 말 놓을까?",
               "좋아요. 그런데 갑자기 바꾸면 조금 어색할 것 같아요.",
               "그럼 오늘부터 조금씩 해 보자."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3907,7 +3925,8 @@
               "고객센터입니다. 무엇을 확인해 드릴까요?",
               "지난주에 해지 완료 화면을 봤는데 이번 달 요금이 결제됐어요.",
               "해지한 날짜가 화면에 남아 있나요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -4112,7 +4131,8 @@
               "다른 팀에서 시간이 바뀔 수도 있다고 연락이 왔어요.",
               "그럼 캘린더부터 바꿀까요?",
               "아직 확정된 건 아니에요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -4317,7 +4337,8 @@
               "마야, ‘오늘 안에 가능하실까요?’만 보내면 조금 재촉하는 것처럼 들려요.",
               "일정을 확인하려던 건데 재촉처럼 보였군요.",
               "왜 필요한지 쓰고, 어렵다면 언제 가능한지도 물어봐요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -4525,7 +4546,9 @@
             "distractors": [
               "안전바를",
               "목이"
-            ]
+            ],
+            "audioKo": "생각했던 것보다 훨씬 재미있었어.",
+            "matchRecordingOrder": true
           }
         },
         {
@@ -4759,7 +4782,9 @@
             "distractors": [
               "세탁기가",
               "출장비"
-            ]
+            ],
+            "audioKo": "알겠어요. 그럼 내일 오후로 예약해 주세요.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -4952,8 +4977,8 @@
           "id": "quest_b1_w10_bill_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Könnten Sie dann den Preis für eine Tasse stornieren?",
-            "promptEn": "Could you cancel the price for one cup, then?",
+            "promptDe": "Könnten Sie den Betrag für den zweiten Kaffee bitte stornieren?",
+            "promptEn": "Could you refund the extra charge, then?",
             "options": [
               {
                 "ko": "그럼 한 잔 값은 취소해 주실 수 있을까요?"
@@ -4981,7 +5006,9 @@
             "distractors": [
               "영수증을",
               "아메리카노"
-            ]
+            ],
+            "audioKo": "네, 바로 환불해 드릴게요. 카드 다시 넣어 주시겠어요?",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -5214,20 +5241,22 @@
             "distractors": [
               "계약서",
               "마감일은"
-            ]
+            ],
+            "audioKo": "알겠어요. 필요한 서류를 확인한 뒤에 제출할게요.",
+            "matchRecordingOrder": true
           }
         }
       ],
       "culturalNote": {
         "title": {
-          "ko": "외국인등록증과 주민센터",
-          "de": "Ausländerregistrierung und Bürgerbüro",
-          "en": "Foreign resident registration and the community center"
+          "ko": "주소 변경을 문의할 때",
+          "de": "Eine Adressänderung ansprechen",
+          "en": "Asking about a change of address"
         },
         "body": {
-          "ko": "한국에서 외국인등록증 정보가 바뀌면 관할 기관에 새 주소를 신고해야 하는데, 서류를 못 챙겼을 때 스캔본을 우편이나 이메일로 나중에 보내는 것도 흔히 허용돼요.",
-          "de": "Wenn sich Angaben im Ausländerregistrierungsausweis ändern, muss man der zuständigen Behörde die neue Adresse melden; fehlt ein Dokument, wird oft erlaubt, eine gescannte Kopie später per Post oder E-Mail nachzureichen.",
-          "en": "When information on a foreign resident registration card changes, you must report the new address to the responsible office; if a document is missing, it's often allowed to send a scanned copy later by mail or email."
+          "ko": "주소 변경을 문의하는 사람이 필요한 서류와 제출 방법, 마감일을 물어요. 직원은 이 세 가지를 확인한 뒤 안내하겠다고 해요.",
+          "de": "Beim Melden einer neuen Adresse geht es hier um drei Fragen. Welche Unterlagen werden gebraucht, wie reicht man sie ein und bis wann? Die Person am Schalter will das prüfen.",
+          "en": "The person asking about a change of address wants to know which documents are needed, how to submit them and by when. The staff member offers to check all three points."
         }
       },
       "xpReward": 122
@@ -5447,7 +5476,9 @@
             "distractors": [
               "혼자",
               "지쳐서"
-            ]
+            ],
+            "audioKo": "그럼 다행이다. 그래도 다음 주말에는 같이 시간을 보냈으면 좋겠어.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -5458,9 +5489,9 @@
           "en": "Alone time and dating"
         },
         "body": {
-          "ko": "한국에서는 커플이 거의 매일 연락하거나 자주 만나야 한다는 기대가 있는 편이라, 혼자 있고 싶다는 말을 조심스럽게 꺼내는 경우가 많아요.",
-          "de": "In Korea gibt es oft die Erwartung, dass Paare sich fast täglich melden oder häufig treffen, deshalb sprechen viele das Bedürfnis nach Zeit für sich vorsichtig an.",
-          "en": "In Korea, there's often an expectation that couples stay in touch or meet nearly every day, so people tend to bring up wanting alone time carefully."
+          "ko": "연락하거나 만나는 횟수는 사람마다 다를 수 있어요. 두 사람은 이번 주말에 혼자 쉬고 싶다는 마음과 다음 주말에 같이 있고 싶다는 마음을 서로 이야기해요.",
+          "de": "Wie oft man einander sehen oder sich melden möchte, ist individuell. Die beiden sprechen darüber, dass eine Person dieses Wochenende Ruhe braucht und die andere das nächste Wochenende gern gemeinsam verbringen möchte.",
+          "en": "People differ in how often they want to see each other or stay in touch. The two partners talk about wanting some time alone this weekend and spending the following weekend together."
         }
       },
       "xpReward": 130
@@ -5573,8 +5604,8 @@
         {
           "speaker": "user",
           "ko": "안녕하세요, 실손보험 청구 때문에 전화했는데요.",
-          "de": "Hallo, ich rufe an, weil ich eine Erstattung über meine Krankenversicherung beantragen möchte.",
-          "en": "Hi, I'm calling to ask about filing a medical insurance claim."
+          "de": "Guten Tag, ich rufe wegen der Erstattung meiner tatsächlichen Behandlungskosten durch meine private Zusatzversicherung an.",
+          "en": "Hello, I'm calling about an insurance claim for reimbursement of my out-of-pocket medical expenses."
         },
         {
           "speaker": "clerk",
@@ -5679,20 +5710,22 @@
             "distractors": [
               "진단서랑",
               "청구"
-            ]
+            ],
+            "audioKo": "처리하는 데 얼마나 걸려요?",
+            "matchRecordingOrder": true
           }
         }
       ],
       "culturalNote": {
         "title": {
-          "ko": "실손보험이란",
-          "de": "Was ist eine private Zusatzversicherung ('silson')?",
-          "en": "What is 'silson' supplementary insurance?"
+          "ko": "검사비가 보장되는지 물을 때",
+          "de": "Nach der Kostenübernahme fragen",
+          "en": "Asking whether a test is covered"
         },
         "body": {
-          "ko": "한국에서는 국민건강보험과 별도로 개인이 실손보험에 가입해서 병원비 중 건강보험이 못 채우는 부분을 보장받는 경우가 많아요.",
-          "de": "In Korea schließen viele Menschen zusätzlich zur gesetzlichen Krankenversicherung eine private Zusatzversicherung ab, die den Teil der Arztkosten abdeckt, den die gesetzliche Versicherung nicht übernimmt.",
-          "en": "In Korea, many people also take out private supplementary insurance alongside national health insurance to cover the portion of medical costs the public insurance doesn't."
+          "ko": "이 장면의 가입자는 자신이 받은 검사가 실손보험의 보장 대상인지 물어요. 상담원은 가입한 보험의 내용과 어떤 검사를 받았는지 먼저 확인해요.",
+          "de": "Hier geht es um eine private Krankenversicherung, die laut Vertrag bestimmte selbst getragene Kosten erstatten kann. Vor einer Auskunft prüft die Beratung den Tarif und die Untersuchung.",
+          "en": "The caller asks whether a test is covered by their private medical insurance. Before answering, the representative checks the policy and the test the caller received."
         }
       },
       "xpReward": 126
@@ -5883,8 +5916,8 @@
           "id": "quest_b1_w10_incident_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Danke. Aber ich sollte wohl etwas Desinfektionsmittel auf die Wunde tun.",
-            "promptEn": "Thanks. But I should probably put some antiseptic on the wound.",
+            "promptDe": "Danke. Aber ich sollte in der Apotheke fragen, wie ich die Wunde am besten versorge.",
+            "promptEn": "Thanks. But I should ask at the pharmacy how best to care for the scrape.",
             "options": [
               {
                 "ko": "감사해요. 그런데 약국에서 상처를 어떻게 처리하면 좋을지 물어봐야 할 것 같아요."
@@ -5912,20 +5945,22 @@
             "distractors": [
               "약국이",
               "상처에"
-            ]
+            ],
+            "audioKo": "네, 그게 좋겠어요. 여기 제 번호예요.",
+            "matchRecordingOrder": true
           }
         }
       ],
       "culturalNote": {
         "title": {
-          "ko": "가벼운 접촉 사고와 번호 교환",
-          "de": "Kleinere Unfälle und Nummernaustausch",
-          "en": "Minor accidents and exchanging numbers"
+          "ko": "사고 뒤 도움을 제안할 때",
+          "de": "Nach einem Unfall Hilfe anbieten",
+          "en": "Offering help after an accident"
         },
         "body": {
-          "ko": "한국에서는 아주 가벼운 접촉 사고는 경찰을 부르기보다 그 자리에서 연락처를 교환하고 상황을 지켜보는 경우가 흔해요. 약국에서도 상처 소독 정도는 바로 처치받을 수 있어요.",
-          "de": "Bei sehr leichten Kollisionen tauscht man in Korea oft direkt vor Ort Kontaktdaten aus, statt die Polizei zu rufen, und beobachtet die Situation. In Apotheken kann man kleinere Wunden auch gleich versorgen lassen.",
-          "en": "For very minor collisions in Korea, people often just exchange contact information on the spot instead of calling the police, and keep an eye on things. Pharmacies can also treat small wounds right away."
+          "ko": "한 사람이 팔을 긁힌 뒤 두 사람은 서로 연락처를 주고받기로 해요. 다친 사람은 상처에 대해 약국에 물어보려 하고, 상대는 같이 갈지 물어요.",
+          "de": "Nachdem sich eine Person den Arm aufgeschürft hat, vereinbaren die beiden, ihre Kontaktdaten auszutauschen. Die verletzte Person möchte in der Apotheke nachfragen. Die andere bietet an mitzukommen.",
+          "en": "After one person scrapes their arm, the two agree to exchange contact details. The injured person wants to ask about the scrape at a pharmacy, and the other offers to go along."
         }
       },
       "xpReward": 124
@@ -6000,7 +6035,7 @@
         {
           "korean": "수수료",
           "note": {
-            "ko": "서비스를 받을 때 내는 작은 비용",
+            "ko": "서비스를 이용하거나 일을 처리할 때 내는 비용",
             "de": "Gebühr",
             "en": "fee"
           }
@@ -6093,8 +6128,8 @@
             "audioKo": "그러시군요. 해지 가능 시점은 계약 내용을 확인한 뒤 안내해 드릴게요.",
             "options": [
               {
-                "de": "Ach so. Die Kündigung müssen Sie mindestens einen Monat im Voraus beantragen.",
-                "en": "I see. You need to apply for the cancellation at least a month in advance."
+                "de": "Ich prüfe erst die Vertragsbedingungen und sage Ihnen dann, ab wann eine Kündigung möglich ist.",
+                "en": "I'll check the contract terms first and let you know when cancellation is possible."
               },
               {
                 "de": "Die Kündigung ist sofort möglich.",
@@ -6145,20 +6180,25 @@
             "distractors": [
               "헬스장",
               "위약금"
-            ]
+            ],
+            "acceptedOrders": [
+              "확인해 보고 정확한 금액을 문자로 알려 드릴게요."
+            ],
+            "audioKo": "확인해 보고 문자로 정확한 금액을 알려 드릴게요.",
+            "matchRecordingOrder": true
           }
         }
       ],
       "culturalNote": {
         "title": {
-          "ko": "헬스장 계약 해지 규정",
-          "de": "Kündigungsregeln bei Fitnessstudio-Verträgen",
-          "en": "Gym contract cancellation rules"
+          "ko": "해지 시점과 수수료 묻기",
+          "de": "Nach Kündigungstermin und Gebühren fragen",
+          "en": "Asking about cancellation timing and fees"
         },
         "body": {
-          "ko": "한국의 헬스장은 보통 해지 최소 한 달 전에 알려야 하고, 남은 기간에 비례해 적은 수수료를 뗀 뒤 나머지 금액을 환불해 주는 경우가 많아요.",
-          "de": "Fitnessstudios in Korea verlangen meist eine Kündigung mindestens einen Monat im Voraus und erstatten den Restbetrag oft abzüglich einer kleinen, anteiligen Gebühr.",
-          "en": "Gyms in Korea usually require at least a month's notice to cancel, and often refund the remaining amount minus a small fee proportional to the time left."
+          "ko": "회원은 회원권을 언제 해지할 수 있는지, 수수료가 있다면 얼마인지 물어요. 직원은 계약 내용을 확인한 뒤 정확한 금액을 알려 주겠다고 해요.",
+          "de": "Das Mitglied fragt, wann es kündigen kann und wie hoch eine mögliche Gebühr wäre. Die Person am Empfang will den Vertrag prüfen und den genauen Betrag mitteilen.",
+          "en": "The member asks when they can cancel and how much any fee would be. The employee offers to check the contract and let them know the exact amount."
         }
       },
       "xpReward": 129
@@ -6296,8 +6336,8 @@
         {
           "speaker": "user",
           "ko": "미리 문자라도 자세히 보냈어야 했는데. 정말 미안해.",
-          "de": "Ich hätte dir wenigstens vorher schreiben und kurz erklären sollen, was los ist. Es tut mir wirklich leid.",
-          "en": "I should've at least texted you beforehand and explained what was going on. I'm really sorry."
+          "de": "Ich hätte dir wenigstens vorher in einer Nachricht genauer erklären sollen, was los ist. Es tut mir wirklich leid.",
+          "en": "I should've at least texted you beforehand and explained in detail what was going on. I'm really sorry."
         },
         {
           "speaker": "hyuna",
@@ -6378,7 +6418,9 @@
             "distractors": [
               "사정이",
               "문자라도"
-            ]
+            ],
+            "audioKo": "좋아. 그럼 이걸로 화해한 거다?",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -6600,20 +6642,22 @@
             "distractors": [
               "매진",
               "취소표"
-            ]
+            ],
+            "audioKo": "맞아. 이번엔 응원봉 색깔도 맞춰서 준비하자.",
+            "matchRecordingOrder": true
           }
         }
       ],
       "culturalNote": {
         "title": {
-          "ko": "티켓팅과 팬 매너",
-          "de": "'Ticketing' und Fan-Etikette",
-          "en": "'Ticketing' and fan etiquette"
+          "ko": "취소표와 응원법",
+          "de": "Zurückgegebene Karten und Fanrufe",
+          "en": "Returned tickets and fan chants"
         },
         "body": {
-          "ko": "한국 콘서트 티켓팅은 정해진 시간에 순식간에 매진되는 경우가 많아서 다들 미리 연습해서 접속해요. 정가보다 비싼 암표를 사지 않고 응원법을 맞추는 것도 중요한 팬 매너로 여겨져요.",
-          "de": "Bei koreanischen Konzert-Ticketverkäufen ('Ticketing') sind Tickets oft innerhalb von Sekunden zur festgelegten Zeit ausverkauft, weshalb viele vorher üben. Es gilt als wichtige Fan-Etikette, keine überteuerten Schwarzmarkt-Tickets zu kaufen und die Jubel-Choreografie mitzumachen.",
-          "en": "Korean concert 'ticketing' often sells out within seconds at the scheduled time, so people practice beforehand. It's considered important fan etiquette not to buy overpriced scalped tickets and to join in the coordinated fan chants."
+          "ko": "두 친구는 표가 매진되자 취소표를 기다리기로 해요. 두 사람에게 응원법을 함께 연습하는 일은 공연을 즐기는 방법 중 하나예요.",
+          "de": "Als die Karten ausverkauft sind, wollen die beiden auf zurückgegebene Tickets warten. Für sie gehört es zum Spaß am Konzert, die Fanrufe gemeinsam zu üben.",
+          "en": "When the tickets sell out, the friends decide to wait for returned tickets. For them, practicing the fan chants together is one way of enjoying the concert."
         }
       },
       "xpReward": 127
@@ -6824,7 +6868,8 @@
               "이전 버전이",
               "열 분 뒤로",
               "참석자에게"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -6930,8 +6975,8 @@
         {
           "speaker": "dongsun",
           "ko": "그게 좋겠어요. 예쁘다고 다 제 작품이라고 하면 곤란하잖아요. 하하.",
-          "de": "Das ist besser. Nur weil etwas hübsch ist, kann ich es ja nicht gleich als mein eigenes Werk ausgeben. Haha.",
-          "en": "That's better. I can't call everything my own work just because it's pretty. Haha."
+          "de": "Das ist besser. Nur weil etwas hübsch ist, sollte es ja nicht gleich als mein Werk bezeichnet werden. Haha.",
+          "en": "That's better. It would be awkward if people called something my work just because it's pretty. Haha."
         },
         {
           "speaker": "user",
@@ -7017,7 +7062,8 @@
               "손님 얼굴은",
               "직접 만든",
               "다음 주에"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -7203,7 +7249,8 @@
               "제 기억에는",
               "모든 사람이",
               "사진만 보면"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -7396,7 +7443,8 @@
               "마당에서만",
               "콘센트 없이",
               "다음 주에"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -7582,7 +7630,8 @@
               "아마 다음에",
               "그냥 아무거나",
               "확인 없이"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -7768,7 +7817,8 @@
               "아마 다음에",
               "그냥 아무거나",
               "확인 없이"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -7954,7 +8004,8 @@
               "아마 다음에",
               "그냥 아무거나",
               "확인 없이"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -8140,7 +8191,8 @@
               "아마 다음에",
               "그냥 아무거나",
               "확인 없이"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -8326,7 +8378,8 @@
               "아마 다음에",
               "그냥 아무거나",
               "확인 없이"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -8512,7 +8565,8 @@
               "아마 다음에",
               "그냥 아무거나",
               "확인 없이"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -8692,7 +8746,8 @@
               "아마 다음에",
               "그냥 아무거나",
               "확인 없이"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -8872,7 +8927,8 @@
               "아마 다음에",
               "그냥 아무거나",
               "확인 없이"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -9052,7 +9108,8 @@
               "아마 다음에",
               "그냥 아무거나",
               "확인 없이"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -9232,7 +9289,8 @@
               "아마 다음에",
               "그냥 아무거나",
               "확인 없이"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -9412,7 +9470,8 @@
               "아마 다음에",
               "그냥 아무거나",
               "확인 없이"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -9592,7 +9651,8 @@
               "아마 다음에",
               "그냥 아무거나",
               "확인 없이"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],

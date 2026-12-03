@@ -1168,14 +1168,14 @@
               "en": "Lena, please stand here."
             },
             {
-              "ko": "레나, 여기 서.",
-              "de": "Lena, stell dich hierhin.",
-              "en": "Lena, stand here."
-            },
-            {
               "ko": "네, 마야 옆에 서세요.",
               "de": "Ja, neben Maya.",
               "en": "Yes, next to Maya."
+            },
+            {
+              "ko": "네. 여기요?",
+              "de": "Ja. Hier?",
+              "en": "Okay. Here?"
             }
           ],
           "correctIndex": 0
@@ -1341,8 +1341,8 @@
           "skill": "sentence",
           "prompt": {
             "ko": "들은 대사의 어절을 같은 순서로 놓으세요.",
-            "de": "Ordne die Wörter genau wie in der Aufnahme. Bedeutung: Ja, im Moment höre ich fast nur dieses Lied.",
-            "en": "Put the words in the same order as the recording. Meaning: Yes, that's almost all I listen to these days."
+            "de": "Ordne die Wörter genau wie in der Aufnahme. Bedeutung: Ja, zurzeit höre ich nur dieses Lied.",
+            "en": "Put the words in the same order as the recording. Meaning: Yes, that's the only song I listen to these days."
           },
           "explanation": {
             "ko": "이 과제는 들은 어순을 재현해요: “네, 요즘 그 노래만 들어요.”. 뜻이 비슷한 다른 문장을 만드는 과제는 아니에요.",
@@ -1367,8 +1367,8 @@
           },
           "explanation": {
             "ko": "과제의 목적은 “새 노래가 좋아서 요즘 그 노래만 듣는다고 답하세요.”예요. 원문 응답 “네, 요즘 그 노래만 들어요.”가 이 목적을 이뤄요. “아니요, 그 노래는 아직 못 들었어요.”와 “네, 그런데 요즘은 그 노래를 안 들어요.”는 요청한 행동·사실·조건 중 하나를 바꿔요. 다른 상황에서도 모두 틀린 말이라는 뜻은 아니에요.",
-            "de": "Das Ziel lautet: Sage, dass du das neue Lied magst und gerade nur dieses hörst. Die Quelläußerung „네, 요즘 그 노래만 들어요.“ (Ja, im Moment höre ich fast nur dieses Lied.) erfüllt es. „Nein, das Lied habe ich noch nicht gehört.“ und „Ja, aber im Moment höre ich das Lied nicht.“ ändern eine verlangte Handlung, Tatsache oder Bedingung. In anderen Situationen können solche Antworten durchaus passen.",
-            "en": "The goal is: Say you like the new song and have been listening only to it lately. The source response “네, 요즘 그 노래만 들어요.” (Yes, that's almost all I listen to these days.) fulfills it. “No, I have not heard that song yet.” and “Yes, but I do not listen to it lately.” change a requested action, fact, or condition. Such replies may be valid in other situations."
+            "de": "Das Ziel lautet: Sage, dass du das neue Lied magst und gerade nur dieses hörst. Die Quelläußerung „네, 요즘 그 노래만 들어요.“ (Ja, zurzeit höre ich nur dieses Lied.) erfüllt es. „Nein, das Lied habe ich noch nicht gehört.“ und „Ja, aber im Moment höre ich das Lied nicht.“ ändern eine verlangte Handlung, Tatsache oder Bedingung. In anderen Situationen können solche Antworten durchaus passen.",
+            "en": "The goal is: Say you like the new song and have been listening only to it lately. The source response “네, 요즘 그 노래만 들어요.” (Yes, that's the only song I listen to these days.) fulfills it. “No, I have not heard that song yet.” and “Yes, but I do not listen to it lately.” change a requested action, fact, or condition. Such replies may be valid in other situations."
           },
           "sourceIds": [
             "favorite_korean_music"
@@ -1378,8 +1378,8 @@
           "options": [
             {
               "ko": "네, 요즘 그 노래만 들어요.",
-              "de": "Ja, im Moment höre ich fast nur dieses Lied.",
-              "en": "Yes, that's almost all I listen to these days."
+              "de": "Ja, zurzeit höre ich nur dieses Lied.",
+              "en": "Yes, that's the only song I listen to these days."
             },
             {
               "ko": "아니요, 그 노래는 아직 못 들었어요.",
@@ -3222,12 +3222,12 @@
           "skill": "response",
           "prompt": {
             "ko": "상대의 말: “우리 앞에 탈까, 뒤에 탈까?” 과제: 더 무서울 것 같다는 이유로 앞자리를 고르세요. 이 목적에 맞는 응답을 고르세요.",
-            "de": "Dein Gegenüber sagt: „우리 앞에 탈까, 뒤에 탈까?“ (Wollen wir vorne oder hinten sitzen?). Aufgabe: Wähle vorn, weil es dort vermutlich aufregender ist. Welche Antwort erfüllt dieses Ziel?",
+            "de": "Dein Gegenüber sagt: „우리 앞에 탈까, 뒤에 탈까?“ (Wollen wir vorne oder hinten sitzen?). Aufgabe: Wähle einen Platz vorne, weil es dort vermutlich gruseliger ist. Welche Antwort erfüllt dieses Ziel?",
             "en": "The other person says: “우리 앞에 탈까, 뒤에 탈까?” (Should we sit in the front or the back?). Task: Choose the front because it seems scarier. Which response fulfills this goal?"
           },
           "explanation": {
             "ko": "과제의 목적은 “더 무서울 것 같다는 이유로 앞자리를 고르세요.”예요. 원문 응답 “앞에 타자. 더 무서울 것 같아.”가 이 목적을 이뤄요. “뒤에 타자. 안 무서울 것 같아.”와 “앞에 타자. 무조건 하나도 안 무서워.”는 요청한 행동·사실·조건 중 하나를 바꿔요. 다른 상황에서도 모두 틀린 말이라는 뜻은 아니에요.",
-            "de": "Das Ziel lautet: Wähle vorn, weil es dort vermutlich aufregender ist. Die Quelläußerung „앞에 타자. 더 무서울 것 같아.“ (Setzen wir uns nach vorne. Das ist bestimmt gruseliger.) erfüllt es. „Nehmen wir hinten, da ist es wohl nicht so gruselig.“ und „Nehmen wir vorn, da ist es garantiert überhaupt nicht gruselig.“ ändern eine verlangte Handlung, Tatsache oder Bedingung. In anderen Situationen können solche Antworten durchaus passen.",
+            "de": "Das Ziel lautet: Wähle einen Platz vorne, weil es dort vermutlich gruseliger ist. Die Quelläußerung „앞에 타자. 더 무서울 것 같아.“ (Setzen wir uns nach vorne. Das ist bestimmt gruseliger.) erfüllt es. „Nehmen wir hinten, da ist es wohl nicht so gruselig.“ und „Nehmen wir vorn, da ist es garantiert überhaupt nicht gruselig.“ ändern eine verlangte Handlung, Tatsache oder Bedingung. In anderen Situationen können solche Antworten durchaus passen.",
             "en": "The goal is: Choose the front because it seems scarier. The source response “앞에 타자. 더 무서울 것 같아.” (Let's sit in front. I think it'll be scarier.) fulfills it. “Let's sit at the back; it seems less scary.” and “Let's sit at the front; it is guaranteed not to be scary at all.” change a requested action, fact, or condition. Such replies may be valid in other situations."
           },
           "sourceIds": [
@@ -4353,7 +4353,7 @@
       },
       "intro": {
         "ko": "마야와 함께 굿즈 가게에서 좋아하는 가수와 앨범을 구경해요.",
-        "de": "Du gehst mit Maya in einen Fan-Shop und schaut euch Alben eures Lieblingssängers an.",
+        "de": "Du gehst mit Maya in einen Fan-Shop und ihr schaut euch Alben eures Lieblingssängers an.",
         "en": "You browse a K-pop goods shop with Maya and talk about your favorite singer's albums."
       },
       "contentIds": [
@@ -4371,7 +4371,7 @@
           },
           "explanation": {
             "ko": "“크리스티안, 여기 봐요! 이 앨범 예쁘죠?”라는 말이 근거예요. 상황은 “마야와 함께 굿즈 가게에서 좋아하는 가수와 앨범을 구경해요.”예요. 다른 두 선택지는 물건, 원인, 목적이나 일어난 순서를 바꿨으므로 이 대화와 맞지 않아요.",
-            "de": "Ein Beleg ist „크리스티안, 여기 봐요! 이 앨범 예쁘죠?“ (Christian, schau mal! Dieses Album ist schön, oder?). Dazu passt: Du gehst mit Maya in einen Fan-Shop und schaut euch Alben eures Lieblingssängers an. Die anderen Optionen verändern Gegenstand, Ursache, Absicht oder zeitlichen Ablauf und passen deshalb nicht zum Gespräch.",
+            "de": "Ein Beleg ist „크리스티안, 여기 봐요! 이 앨범 예쁘죠?“ (Christian, schau mal! Dieses Album ist schön, oder?). Dazu passt: Du gehst mit Maya in einen Fan-Shop und ihr schaut euch Alben eures Lieblingssängers an. Die anderen Optionen verändern Gegenstand, Ursache, Absicht oder zeitlichen Ablauf und passen deshalb nicht zum Gespräch.",
             "en": "One supporting line is “크리스티안, 여기 봐요! 이 앨범 예쁘죠?” (Christian, look! This album is pretty, right?). The matching situation is: You browse a K-pop goods shop with Maya and talk about your favorite singer's albums. The other options change the object, cause, purpose, or sequence and therefore do not match the conversation."
           },
           "sourceIds": [
@@ -4381,7 +4381,7 @@
           "options": [
             {
               "ko": "마야와 함께 굿즈 가게에서 좋아하는 가수와 앨범을 구경해요.",
-              "de": "Du gehst mit Maya in einen Fan-Shop und schaut euch Alben eures Lieblingssängers an.",
+              "de": "Du gehst mit Maya in einen Fan-Shop und ihr schaut euch Alben eures Lieblingssängers an.",
               "en": "You browse a K-pop goods shop with Maya and talk about your favorite singer's albums."
             },
             {
@@ -4772,7 +4772,7 @@
           "skill": "response",
           "prompt": {
             "ko": "상대의 말: “큰 사이즈는 이 색이 없어요.” 과제: 큰 사이즈에 원래 색이 없으므로 검은색 교환을 선택하세요. 이 목적에 맞는 응답을 고르세요.",
-            "de": "Dein Gegenüber sagt: „큰 사이즈는 이 색이 없어요.“ (In der größeren Größe ist diese Farbe ausverkauft.). Aufgabe: Wähle Schwarz, weil die größere Größe nicht in der bisherigen Farbe verfügbar ist. Welche Antwort erfüllt dieses Ziel?",
+            "de": "Dein Gegenüber sagt: „큰 사이즈는 이 색이 없어요.“ (In der größeren Größe haben wir diese Farbe nicht.). Aufgabe: Wähle Schwarz, weil die größere Größe nicht in der bisherigen Farbe verfügbar ist. Welche Antwort erfüllt dieses Ziel?",
             "en": "The other person says: “큰 사이즈는 이 색이 없어요.” (We don't have this color in the larger size.). Task: Choose black because the larger size is unavailable in the original color. Which response fulfills this goal?"
           },
           "explanation": {
@@ -5547,12 +5547,12 @@
           "skill": "response",
           "prompt": {
             "ko": "상대의 말: “관리실이 열려 있으면 물어보자.” 과제: 관리실에 혼자 가기 어려우므로 동행을 부탁하세요. 이 목적에 맞는 응답을 고르세요.",
-            "de": "Dein Gegenüber sagt: „관리실이 열려 있으면 물어보자.“ (Wenn das Büro noch offen ist, fragen wir dort.). Aufgabe: Bitte um Begleitung, weil du ungern allein zur Verwaltung gehst. Welche Antwort erfüllt dieses Ziel?",
+            "de": "Dein Gegenüber sagt: „관리실이 열려 있으면 물어보자.“ (Wenn das Büro noch offen ist, fragen wir dort.). Aufgabe: Bitte um Begleitung, weil es dir schwerfällt, allein zur Verwaltung zu gehen. Welche Antwort erfüllt dieses Ziel?",
             "en": "The other person says: “관리실이 열려 있으면 물어보자.” (If the office is open, let's ask there.). Task: Ask for company because going to the management office alone is difficult. Which response fulfills this goal?"
           },
           "explanation": {
             "ko": "과제의 목적은 “관리실에 혼자 가기 어려우므로 동행을 부탁하세요.”예요. 원문 응답 “혼자 가기 좀 어려워. 같이 가 줄래?”가 이 목적을 이뤄요. “혼자 갈 테니까 따라오지 마.”와 “열쇠가 가방에 있으니까 갈 필요 없어.”는 요청한 행동·사실·조건 중 하나를 바꿔요. 다른 상황에서도 모두 틀린 말이라는 뜻은 아니에요.",
-            "de": "Das Ziel lautet: Bitte um Begleitung, weil du ungern allein zur Verwaltung gehst. Die Quelläußerung „혼자 가기 좀 어려워. 같이 가 줄래?“ (Allein ist es etwas schwierig. Kommst du mit?) erfüllt es. „Ich gehe allein, komm nicht mit.“ und „Der Schlüssel ist in der Tasche, wir müssen nicht gehen.“ ändern eine verlangte Handlung, Tatsache oder Bedingung. In anderen Situationen können solche Antworten durchaus passen.",
+            "de": "Das Ziel lautet: Bitte um Begleitung, weil es dir schwerfällt, allein zur Verwaltung zu gehen. Die Quelläußerung „혼자 가기 좀 어려워. 같이 가 줄래?“ (Allein ist es etwas schwierig. Kommst du mit?) erfüllt es. „Ich gehe allein, komm nicht mit.“ und „Der Schlüssel ist in der Tasche, wir müssen nicht gehen.“ ändern eine verlangte Handlung, Tatsache oder Bedingung. In anderen Situationen können solche Antworten durchaus passen.",
             "en": "The goal is: Ask for company because going to the management office alone is difficult. The source response “혼자 가기 좀 어려워. 같이 가 줄래?” (It's a little hard to go alone. Will you come with me?) fulfills it. “I will go alone; do not come with me.” and “The key is in the bag, so we do not need to go.” change a requested action, fact, or condition. Such replies may be valid in other situations."
           },
           "sourceIds": [
@@ -8182,12 +8182,12 @@
           "skill": "response",
           "prompt": {
             "ko": "상대의 말: “이 건물은 월요일하고 목요일에 하시면 돼요.” 과제: 요일을 확인한 뒤 종이 상자를 둘 곳을 물으세요. 이 목적에 맞는 응답을 고르세요.",
-            "de": "Dein Gegenüber sagt: „이 건물은 월요일하고 목요일에 하시면 돼요.“ (In diesem Gebäude können Sie das montags und donnerstags machen.). Aufgabe: Frage nach dem Termin nach dem Ablageort für Kartons. Welche Antwort erfüllt dieses Ziel?",
+            "de": "Dein Gegenüber sagt: „이 건물은 월요일하고 목요일에 하시면 돼요.“ (In diesem Gebäude können Sie das montags und donnerstags machen.). Aufgabe: Nachdem die Wochentage geklärt sind, fragst du, wo du die Kartons abstellen kannst. Welche Antwort erfüllt dieses Ziel?",
             "en": "The other person says: “이 건물은 월요일하고 목요일에 하시면 돼요.” (In this building, you can do it on Mondays and Thursdays.). Task: After confirming the days, ask where to put cardboard boxes. Which response fulfills this goal?"
           },
           "explanation": {
             "ko": "과제의 목적은 “요일을 확인한 뒤 종이 상자를 둘 곳을 물으세요.”예요. 원문 응답 “아, 그렇군요. 종이 상자는 어디에 놓아요?”가 이 목적을 이뤄요. “그럼 화요일에 버리면 되겠네요.”와 “종이 상자는 어디서 살 수 있어요?”는 요청한 행동·사실·조건 중 하나를 바꿔요. 다른 상황에서도 모두 틀린 말이라는 뜻은 아니에요.",
-            "de": "Das Ziel lautet: Frage nach dem Termin nach dem Ablageort für Kartons. Die Quelläußerung „아, 그렇군요. 종이 상자는 어디에 놓아요?“ (Ah, verstehe. Wo lege ich Kartons hin?) erfüllt es. „Dann kann ich es am Dienstag wegwerfen.“ und „Wo kann ich Kartons kaufen?“ ändern eine verlangte Handlung, Tatsache oder Bedingung. In anderen Situationen können solche Antworten durchaus passen.",
+            "de": "Das Ziel lautet: Nachdem die Wochentage geklärt sind, fragst du, wo du die Kartons abstellen kannst. Die Quelläußerung „아, 그렇군요. 종이 상자는 어디에 놓아요?“ (Ah, verstehe. Wo lege ich Kartons hin?) erfüllt es. „Dann kann ich es am Dienstag wegwerfen.“ und „Wo kann ich Kartons kaufen?“ ändern eine verlangte Handlung, Tatsache oder Bedingung. In anderen Situationen können solche Antworten durchaus passen.",
             "en": "The goal is: After confirming the days, ask where to put cardboard boxes. The source response “아, 그렇군요. 종이 상자는 어디에 놓아요?” (Ah, I see. Where do I put cardboard boxes?) fulfills it. “Then I can dispose of it on Tuesday.” and “Where can I buy cardboard boxes?” change a requested action, fact, or condition. Such replies may be valid in other situations."
           },
           "sourceIds": [
@@ -9833,7 +9833,7 @@
           },
           "explanation": {
             "ko": "들은 말은 “시간보다 나한테 먼저 말하지 않은 게 서운했어.”예요. 다른 선택지는 이 장면의 다른 대사로, 지금 들은 말과 내용이나 화행이 달라요.",
-            "de": "Zu hören ist „시간보다 나한테 먼저 말하지 않은 게 서운했어.“: Nicht die Uhrzeit stört mich, sondern dass du mich vorher nicht gefragt hast. Die anderen Optionen geben andere Äußerungen dieser Szene wieder, mit anderem Inhalt oder anderer Gesprächsfunktion.",
+            "de": "Zu hören ist „시간보다 나한테 먼저 말하지 않은 게 서운했어.“: Mich hat weniger die Uhrzeit gestört als die Tatsache, dass du es mir nicht vorher gesagt hast. Die anderen Optionen geben andere Äußerungen dieser Szene wieder, mit anderem Inhalt oder anderer Gesprächsfunktion.",
             "en": "The line is “시간보다 나한테 먼저 말하지 않은 게 서운했어.”: I'm not upset about the time. I'm upset that you didn't tell me first. The other options represent different turns in this scene, with different content or conversational functions."
           },
           "sourceIds": [
@@ -9844,7 +9844,7 @@
           "options": [
             {
               "ko": "시간보다 나한테 먼저 말하지 않은 게 서운했어.",
-              "de": "Nicht die Uhrzeit stört mich, sondern dass du mich vorher nicht gefragt hast.",
+              "de": "Mich hat weniger die Uhrzeit gestört als die Tatsache, dass du es mir nicht vorher gesagt hast.",
               "en": "I'm not upset about the time. I'm upset that you didn't tell me first."
             },
             {
@@ -10397,9 +10397,9 @@
         "en": "Receiving the wrong delivery order"
       },
       "intro": {
-        "ko": "비빔밥을 주문했는데 다른 집의 국수가 왔어요.",
-        "de": "Statt deines Bibimbap wurde eine Nudelbestellung aus einem anderen Restaurant geliefert.",
-        "en": "Instead of your bibimbap, you received noodles from another restaurant."
+        "ko": "비빔밥을 주문했는데 다른 주문에 들어갈 국수가 왔어요.",
+        "de": "Du hast Bibimbap bestellt, aber Nudeln aus einer anderen Bestellung bekommen.",
+        "en": "You ordered bibimbap but received noodles from someone else's order."
       },
       "contentIds": [
         "food_delivery_wrong_order"
@@ -10415,9 +10415,9 @@
             "en": "Which situation matches the whole conversation?"
           },
           "explanation": {
-            "ko": "“제가 주문한 메뉴가 아니라 다른 음식이 왔어요.”라는 말이 근거예요. 상황은 “비빔밥을 주문했는데 다른 집의 국수가 왔어요.”예요. 다른 두 선택지는 물건, 원인, 목적이나 일어난 순서를 바꿨으므로 이 대화와 맞지 않아요.",
-            "de": "Ein Beleg ist „제가 주문한 메뉴가 아니라 다른 음식이 왔어요.“ (Es wurde nicht mein Gericht geliefert, sondern eine andere Bestellung.). Dazu passt: Statt deines Bibimbap wurde eine Nudelbestellung aus einem anderen Restaurant geliefert. Die anderen Optionen verändern Gegenstand, Ursache, Absicht oder zeitlichen Ablauf und passen deshalb nicht zum Gespräch.",
-            "en": "One supporting line is “제가 주문한 메뉴가 아니라 다른 음식이 왔어요.” (I received someone else's food instead of what I ordered.). The matching situation is: Instead of your bibimbap, you received noodles from another restaurant. The other options change the object, cause, purpose, or sequence and therefore do not match the conversation."
+            "ko": "“제가 주문한 메뉴가 아니라 다른 음식이 왔어요.”라는 말이 근거예요. 상황은 “비빔밥을 주문했는데 다른 주문에 들어갈 국수가 왔어요.”예요. 다른 두 선택지는 물건, 원인, 목적이나 일어난 순서를 바꿨으므로 이 대화와 맞지 않아요.",
+            "de": "Ein Beleg ist „제가 주문한 메뉴가 아니라 다른 음식이 왔어요.“ (Es wurde nicht mein Gericht geliefert, sondern eine andere Bestellung.). Dazu passt: Du hast Bibimbap bestellt, aber Nudeln aus einer anderen Bestellung bekommen. Die anderen Optionen verändern Gegenstand, Ursache, Absicht oder zeitlichen Ablauf und passen deshalb nicht zum Gespräch.",
+            "en": "One supporting line is “제가 주문한 메뉴가 아니라 다른 음식이 왔어요.” (I received someone else's food instead of what I ordered.). The matching situation is: You ordered bibimbap but received noodles from someone else's order. The other options change the object, cause, purpose, or sequence and therefore do not match the conversation."
           },
           "sourceIds": [
             "food_delivery_wrong_order"
@@ -10425,9 +10425,9 @@
           "evidenceKo": "제가 주문한 메뉴가 아니라 다른 음식이 왔어요.",
           "options": [
             {
-              "ko": "비빔밥을 주문했는데 다른 집의 국수가 왔어요.",
-              "de": "Statt deines Bibimbap wurde eine Nudelbestellung aus einem anderen Restaurant geliefert.",
-              "en": "Instead of your bibimbap, you received noodles from another restaurant."
+              "ko": "비빔밥을 주문했는데 다른 주문에 들어갈 국수가 왔어요.",
+              "de": "Du hast Bibimbap bestellt, aber Nudeln aus einer anderen Bestellung bekommen.",
+              "en": "You ordered bibimbap but received noodles from someone else's order."
             },
             {
               "ko": "주문한 비빔밥은 맞지만 양이 적어서 추가 주문해요.",
@@ -12986,14 +12986,14 @@
           "type": "choice",
           "skill": "response",
           "prompt": {
-            "ko": "상대의 말: “마감일도 함께 확인해 드릴게요.” 과제: 빠뜨린 사본을 오늘 스캔해 이메일로 보내겠다고 하세요. 이 목적에 맞는 응답을 고르세요.",
-            "de": "Dein Gegenüber sagt: „마감일도 함께 확인해 드릴게요.“ (Ich prüfe auch die Frist für Sie.). Aufgabe: Sage, dass du die fehlende Kopie heute scannst und per Mail schickst. Welche Antwort erfüllt dieses Ziel?",
-            "en": "The other person says: “마감일도 함께 확인해 드릴게요.” (I'll check the deadline for you as well.). Task: Say you will scan the missing copy and email it today. Which response fulfills this goal?"
+            "ko": "상대의 말: “마감일도 함께 확인해 드릴게요.” 과제: 필요한 서류를 확인한 뒤 제출하겠다고 하세요. 이 목적에 맞는 응답을 고르세요.",
+            "de": "Dein Gegenüber sagt: „마감일도 함께 확인해 드릴게요.“ (Ich prüfe auch die Frist für Sie.). Aufgabe: Sage, dass du die benötigten Unterlagen prüfst und anschließend einreichst. Welche Antwort erfüllt dieses Ziel?",
+            "en": "The other person says: “마감일도 함께 확인해 드릴게요.” (I'll check the deadline for you as well.). Task: Say you will check which documents are needed and then submit them. Which response fulfills this goal?"
           },
           "explanation": {
-            "ko": "과제의 목적은 “빠뜨린 사본을 오늘 스캔해 이메일로 보내겠다고 하세요.”예요. 원문 응답 “알겠어요. 필요한 서류를 확인한 뒤에 제출할게요.”가 이 목적을 이뤄요. “마감이 지나고 다음 달에 보낼게요.”와 “계약서 사본은 필요 없으니까 안 보낼게요.”는 요청한 행동·사실·조건 중 하나를 바꿔요. 다른 상황에서도 모두 틀린 말이라는 뜻은 아니에요.",
-            "de": "Das Ziel lautet: Sage, dass du die fehlende Kopie heute scannst und per Mail schickst. Die Quelläußerung „알겠어요. 필요한 서류를 확인한 뒤에 제출할게요.“ (Verstanden. Ich reiche es ein, nachdem ich die erforderlichen Unterlagen geprüft habe.) erfüllt es. „Ich sende sie nächsten Monat nach der Frist.“ und „Die Vertragskopie ist unnötig, ich sende sie nicht.“ ändern eine verlangte Handlung, Tatsache oder Bedingung. In anderen Situationen können solche Antworten durchaus passen.",
-            "en": "The goal is: Say you will scan the missing copy and email it today. The source response “알겠어요. 필요한 서류를 확인한 뒤에 제출할게요.” (Got it. I'll submit it after I confirm the required documents.) fulfills it. “I will send it next month after the deadline.” and “The contract copy is unnecessary, so I will not send it.” change a requested action, fact, or condition. Such replies may be valid in other situations."
+            "ko": "과제의 목적은 “필요한 서류를 확인한 뒤 제출하겠다고 하세요.”예요. 원문 응답 “알겠어요. 필요한 서류를 확인한 뒤에 제출할게요.”가 이 목적을 이뤄요. “마감이 지나고 다음 달에 보낼게요.”와 “계약서 사본은 필요 없으니까 안 보낼게요.”는 요청한 행동·사실·조건 중 하나를 바꿔요. 다른 상황에서도 모두 틀린 말이라는 뜻은 아니에요.",
+            "de": "Das Ziel lautet: Sage, dass du die benötigten Unterlagen prüfst und anschließend einreichst. Die Quelläußerung „알겠어요. 필요한 서류를 확인한 뒤에 제출할게요.“ (Verstanden. Ich reiche es ein, nachdem ich die erforderlichen Unterlagen geprüft habe.) erfüllt es. „Ich sende sie nächsten Monat nach der Frist.“ und „Die Vertragskopie ist unnötig, ich sende sie nicht.“ ändern eine verlangte Handlung, Tatsache oder Bedingung. In anderen Situationen können solche Antworten durchaus passen.",
+            "en": "The goal is: Say you will check which documents are needed and then submit them. The source response “알겠어요. 필요한 서류를 확인한 뒤에 제출할게요.” (Got it. I'll submit it after I confirm the required documents.) fulfills it. “I will send it next month after the deadline.” and “The contract copy is unnecessary, so I will not send it.” change a requested action, fact, or condition. Such replies may be valid in other situations."
           },
           "sourceIds": [
             "b1_w10_form"
@@ -13762,8 +13762,8 @@
           "skill": "response",
           "prompt": {
             "ko": "상대의 말: “미리 문자라도 자세히 보냈어야 했는데. 정말 미안해.” 과제: 사정을 듣고 이해했다며 사과를 받아들이세요. 이 목적에 맞는 응답을 고르세요.",
-            "de": "Dein Gegenüber sagt: „미리 문자라도 자세히 보냈어야 했는데. 정말 미안해.“ (Ich hätte dir wenigstens vorher schreiben und kurz erklären sollen, was los ist. Es tut mir wirklich leid.). Aufgabe: Nimm nach der Erklärung die Entschuldigung an. Welche Antwort erfüllt dieses Ziel?",
-            "en": "The other person says: “미리 문자라도 자세히 보냈어야 했는데. 정말 미안해.” (I should've at least texted you beforehand and explained what was going on. I'm really sorry.). Task: Accept the apology after hearing the explanation. Which response fulfills this goal?"
+            "de": "Dein Gegenüber sagt: „미리 문자라도 자세히 보냈어야 했는데. 정말 미안해.“ (Ich hätte dir wenigstens vorher in einer Nachricht genauer erklären sollen, was los ist. Es tut mir wirklich leid.). Aufgabe: Nimm nach der Erklärung die Entschuldigung an. Welche Antwort erfüllt dieses Ziel?",
+            "en": "The other person says: “미리 문자라도 자세히 보냈어야 했는데. 정말 미안해.” (I should've at least texted you beforehand and explained in detail what was going on. I'm really sorry.). Task: Accept the apology after hearing the explanation. Which response fulfills this goal?"
           },
           "explanation": {
             "ko": "과제의 목적은 “사정을 듣고 이해했다며 사과를 받아들이세요.”예요. 원문 응답 “괜찮아. 사정이 있었다니까 이해가 돼.”가 이 목적을 이뤄요. “사정이 없었다니까 아직 이해가 안 돼.”와 “회사 일이 있어도 무조건 일부러 취소한 거야.”는 요청한 행동·사실·조건 중 하나를 바꿔요. 다른 상황에서도 모두 틀린 말이라는 뜻은 아니에요.",
@@ -14651,8 +14651,8 @@
             },
             {
               "ko": "문제가 생겼을 때 바로 알릴 연락 창구도 필요해요.",
-              "de": "Wir brauchen auch eine Kontaktstelle, die während der Veranstaltung erreichbar ist.",
-              "en": "We also need a contact point for problems during the event."
+              "de": "Wir brauchen auch eine Anlaufstelle, bei der wir Probleme sofort melden können.",
+              "en": "We also need a contact who can be notified as soon as a problem arises."
             },
             {
               "ko": "처음부터 여러 차례 열기보다 주말 하루만 시험해 볼 수 있습니다.",
@@ -16907,24 +16907,24 @@
             "en": "Which interpretation preserves the conditions and intentions in the conversation?"
           },
           "explanation": {
-            "ko": "근거는 “그 경우 보상 여부와 변경 가능 여부를 바로 말씀드리기는 어렵지만, 두 예약을 함께 확인해 볼 수 있어요.”예요. 따라서 “보상 확답과 좌석 변경 확인은 별개로 진행할 수 있어요.”가 맞아요. “같은 앱에서 샀으므로 보상이 이미 확정됐어요.”와 “보상을 확답할 수 없으면 좌석 변경도 확인하지 않아요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „그 경우 보상 여부와 변경 가능 여부를 바로 말씀드리기는 어렵지만, 두 예약을 함께 확인해 볼 수 있어요.“ (In diesem Fall kann ich weder eine Erstattung noch eine Umbuchung sofort zusagen, aber ich kann beide Buchungen gemeinsam prüfen.). Daraus folgt: Eine Entschädigungszusage und die Prüfung einer Umbuchung sind getrennte Schritte. Die Alternativen „Der Kauf in derselben App garantiert bereits Entschädigung.“ und „Ohne Entschädigungszusage wird auch keine Umbuchung geprüft.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
-            "en": "The evidence is “그 경우 보상 여부와 변경 가능 여부를 바로 말씀드리기는 어렵지만, 두 예약을 함께 확인해 볼 수 있어요.” (In that case, I can't confirm compensation or a change right away, but I can check both bookings together.). This supports: Confirming compensation and checking a seat change are separate steps. The alternatives “Buying through the same app already guarantees compensation.” and “Without confirmed compensation, a seat change will not be checked either.” change the distinction or condition in the dialogue."
+            "ko": "근거는 “먼저 탈 수 있는 다음 열차가 있는지 확인해 주세요.”예요. 따라서 “보상 여부와 별도로 다음 열차로 예약을 바꿀 수 있는지 확인해요.”가 맞아요. “보상이 확정돼야 다음 열차로 바꿀 수 있는지 확인해요.”와 “보상을 확답할 수 없으면 좌석 변경도 확인하지 않아요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
+            "de": "Der Beleg lautet: „먼저 탈 수 있는 다음 열차가 있는지 확인해 주세요.“ (Bitte prüfen Sie zuerst, welchen späteren Zug ich nehmen könnte.). Daraus folgt: Unabhängig von der Entschädigung wird geprüft, ob auf den nächsten Zug umgebucht werden kann. Die Alternativen „Die Umbuchung auf den nächsten Zug wird erst geprüft, wenn die Entschädigung feststeht.“ und „Ohne Entschädigungszusage wird auch keine Umbuchung geprüft.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "en": "The evidence is “먼저 탈 수 있는 다음 열차가 있는지 확인해 주세요.” (Please first check which later train I could take.). This supports: They can check whether the booking can be moved to the next train while compensation remains undecided. The alternatives “They will check for a change to the next train only after compensation is confirmed.” and “Without confirmed compensation, a seat change will not be checked either.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
             "train_delay_connection"
           ],
-          "evidenceKo": "그 경우 보상 여부와 변경 가능 여부를 바로 말씀드리기는 어렵지만, 두 예약을 함께 확인해 볼 수 있어요.",
+          "evidenceKo": "먼저 탈 수 있는 다음 열차가 있는지 확인해 주세요.",
           "options": [
             {
-              "ko": "보상 확답과 좌석 변경 확인은 별개로 진행할 수 있어요.",
-              "de": "Eine Entschädigungszusage und die Prüfung einer Umbuchung sind getrennte Schritte.",
-              "en": "Confirming compensation and checking a seat change are separate steps."
+              "ko": "보상 여부와 별도로 다음 열차로 예약을 바꿀 수 있는지 확인해요.",
+              "de": "Unabhängig von der Entschädigung wird geprüft, ob auf den nächsten Zug umgebucht werden kann.",
+              "en": "They can check whether the booking can be moved to the next train while compensation remains undecided."
             },
             {
-              "ko": "같은 앱에서 샀으므로 보상이 이미 확정됐어요.",
-              "de": "Der Kauf in derselben App garantiert bereits Entschädigung.",
-              "en": "Buying through the same app already guarantees compensation."
+              "ko": "보상이 확정돼야 다음 열차로 바꿀 수 있는지 확인해요.",
+              "de": "Die Umbuchung auf den nächsten Zug wird erst geprüft, wenn die Entschädigung feststeht.",
+              "en": "They will check for a change to the next train only after compensation is confirmed."
             },
             {
               "ko": "보상을 확답할 수 없으면 좌석 변경도 확인하지 않아요.",
@@ -16998,29 +16998,29 @@
           "type": "choice",
           "skill": "response",
           "prompt": {
-            "ko": "대화를 들은 사람이 “같은 앱에서 샀으므로 보상이 이미 확정됐어요.”라고 정리했다고 해 보세요. 원래 대화의 조건과 의도를 지키며 바로잡는 응답은 무엇인가요?",
-            "de": "Stell dir vor, jemand fasst das Gespräch so zusammen: „Der Kauf in derselben App garantiert bereits Entschädigung.“ Welche Antwort korrigiert das und wahrt die ursprünglichen Bedingungen und Absichten?",
-            "en": "Imagine someone summarizes the conversation as follows: “Buying through the same app already guarantees compensation.” Which response corrects this while preserving the original conditions and intentions?"
+            "ko": "대화를 들은 사람이 “보상이 확정돼야 다음 열차로 바꿀 수 있는지 확인해요.”라고 정리했다고 해 보세요. 원래 대화의 조건과 의도를 지키며 바로잡는 응답은 무엇인가요?",
+            "de": "Stell dir vor, jemand fasst das Gespräch so zusammen: „Die Umbuchung auf den nächsten Zug wird erst geprüft, wenn die Entschädigung feststeht.“ Welche Antwort korrigiert das und wahrt die ursprünglichen Bedingungen und Absichten?",
+            "en": "Imagine someone summarizes the conversation as follows: “They will check for a change to the next train only after compensation is confirmed.” Which response corrects this while preserving the original conditions and intentions?"
           },
           "explanation": {
-            "ko": "근거는 “그 경우 보상 여부와 변경 가능 여부를 바로 말씀드리기는 어렵지만, 두 예약을 함께 확인해 볼 수 있어요.”예요. 따라서 “보상 확답과 좌석 변경 확인은 별개로 진행할 수 있어요.”가 맞아요. “같은 앱에서 샀으므로 보상이 이미 확정됐어요.”와 “보상을 확답할 수 없으면 좌석 변경도 확인하지 않아요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „그 경우 보상 여부와 변경 가능 여부를 바로 말씀드리기는 어렵지만, 두 예약을 함께 확인해 볼 수 있어요.“ (In diesem Fall kann ich weder eine Erstattung noch eine Umbuchung sofort zusagen, aber ich kann beide Buchungen gemeinsam prüfen.). Daraus folgt: Eine Entschädigungszusage und die Prüfung einer Umbuchung sind getrennte Schritte. Die Alternativen „Der Kauf in derselben App garantiert bereits Entschädigung.“ und „Ohne Entschädigungszusage wird auch keine Umbuchung geprüft.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
-            "en": "The evidence is “그 경우 보상 여부와 변경 가능 여부를 바로 말씀드리기는 어렵지만, 두 예약을 함께 확인해 볼 수 있어요.” (In that case, I can't confirm compensation or a change right away, but I can check both bookings together.). This supports: Confirming compensation and checking a seat change are separate steps. The alternatives “Buying through the same app already guarantees compensation.” and “Without confirmed compensation, a seat change will not be checked either.” change the distinction or condition in the dialogue."
+            "ko": "근거는 “먼저 탈 수 있는 다음 열차가 있는지 확인해 주세요.”예요. 따라서 “보상 여부와 별도로 다음 열차로 예약을 바꿀 수 있는지 확인해요.”가 맞아요. “보상이 확정돼야 다음 열차로 바꿀 수 있는지 확인해요.”와 “보상을 확답할 수 없으면 좌석 변경도 확인하지 않아요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
+            "de": "Der Beleg lautet: „먼저 탈 수 있는 다음 열차가 있는지 확인해 주세요.“ (Bitte prüfen Sie zuerst, welchen späteren Zug ich nehmen könnte.). Daraus folgt: Unabhängig von der Entschädigung wird geprüft, ob auf den nächsten Zug umgebucht werden kann. Die Alternativen „Die Umbuchung auf den nächsten Zug wird erst geprüft, wenn die Entschädigung feststeht.“ und „Ohne Entschädigungszusage wird auch keine Umbuchung geprüft.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "en": "The evidence is “먼저 탈 수 있는 다음 열차가 있는지 확인해 주세요.” (Please first check which later train I could take.). This supports: They can check whether the booking can be moved to the next train while compensation remains undecided. The alternatives “They will check for a change to the next train only after compensation is confirmed.” and “Without confirmed compensation, a seat change will not be checked either.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
             "train_delay_connection"
           ],
-          "evidenceKo": "그 경우 보상 여부와 변경 가능 여부를 바로 말씀드리기는 어렵지만, 두 예약을 함께 확인해 볼 수 있어요.",
+          "evidenceKo": "먼저 탈 수 있는 다음 열차가 있는지 확인해 주세요.",
           "options": [
             {
-              "ko": "보상 확답과 좌석 변경 확인은 별개로 진행할 수 있어요.",
-              "de": "Eine Entschädigungszusage und die Prüfung einer Umbuchung sind getrennte Schritte.",
-              "en": "Confirming compensation and checking a seat change are separate steps."
+              "ko": "보상 여부와 별도로 다음 열차로 예약을 바꿀 수 있는지 확인해요.",
+              "de": "Unabhängig von der Entschädigung wird geprüft, ob auf den nächsten Zug umgebucht werden kann.",
+              "en": "They can check whether the booking can be moved to the next train while compensation remains undecided."
             },
             {
-              "ko": "같은 앱에서 샀으므로 보상이 이미 확정됐어요.",
-              "de": "Der Kauf in derselben App garantiert bereits Entschädigung.",
-              "en": "Buying through the same app already guarantees compensation."
+              "ko": "보상이 확정돼야 다음 열차로 바꿀 수 있는지 확인해요.",
+              "de": "Die Umbuchung auf den nächsten Zug wird erst geprüft, wenn die Entschädigung feststeht.",
+              "en": "They will check for a change to the next train only after compensation is confirmed."
             },
             {
               "ko": "보상을 확답할 수 없으면 좌석 변경도 확인하지 않아요.",
@@ -17370,8 +17370,8 @@
           },
           "explanation": {
             "ko": "근거는 “그럼 일정은 그대로 두고, 수정은 세 번으로 제한하는 조건에서 단가를 백사십만 원으로 조정할 수 있을까요?”예요. 따라서 “일정은 유지하고 수정 횟수와 단가를 함께 조정해요.”가 맞아요. “단가를 지키기 위해 둘째 날 촬영을 반나절로 줄이기로 확정해요.”와 “원래 단가를 받는 대신 수정 횟수를 무제한으로 유지해요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „그럼 일정은 그대로 두고, 수정은 세 번으로 제한하는 조건에서 단가를 백사십만 원으로 조정할 수 있을까요?“ (Dann würden wir den Zeitplan beibehalten, die Korrekturen auf drei begrenzen und das Honorar auf 1,4 Millionen Won anpassen. Wäre das möglich?). Daraus folgt: Der Zeitplan bleibt; Korrekturzahl und Honorar werden angepasst. Die Alternativen „Zur Beibehaltung des Honorars wird der zweite Drehtag verbindlich verkürzt.“ und „Für das ursprüngliche Honorar bleiben Korrekturen unbegrenzt.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
-            "en": "The evidence is “그럼 일정은 그대로 두고, 수정은 세 번으로 제한하는 조건에서 단가를 백사십만 원으로 조정할 수 있을까요?” (Then could we keep the schedule, limit revisions to three rounds, and adjust the fee to 1.4 million won?). This supports: The schedule stays while the revision limit and fee are adjusted. The alternatives “They finalize shortening the second day to preserve the fee.” and “They keep unlimited revisions in exchange for the original fee.” change the distinction or condition in the dialogue."
+            "de": "Der Beleg lautet: „그럼 일정은 그대로 두고, 수정은 세 번으로 제한하는 조건에서 단가를 백사십만 원으로 조정할 수 있을까요?“ (Dann würden wir den Zeitplan beibehalten, die Korrekturen auf drei begrenzen und das Honorar auf 1,4 Millionen Won anpassen. Wäre das möglich?). Daraus folgt: Der Zeitplan bleibt; Korrekturzahl und Honorar werden angepasst. Die Alternativen „Um das Honorar beizubehalten, wird der zweite Drehtag verbindlich auf einen halben Tag gekürzt.“ und „Für das ursprüngliche Honorar bleiben Korrekturen unbegrenzt.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "en": "The evidence is “그럼 일정은 그대로 두고, 수정은 세 번으로 제한하는 조건에서 단가를 백사십만 원으로 조정할 수 있을까요?” (Then could we keep the schedule, limit revisions to three rounds, and adjust the fee to 1.4 million won?). This supports: The schedule stays while the revision limit and fee are adjusted. The alternatives “They agree to cut the second day of shooting to half a day to keep the fee unchanged.” and “They keep unlimited revisions in exchange for the original fee.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
             "b2_w10_negotiate"
@@ -17385,8 +17385,8 @@
             },
             {
               "ko": "단가를 지키기 위해 둘째 날 촬영을 반나절로 줄이기로 확정해요.",
-              "de": "Zur Beibehaltung des Honorars wird der zweite Drehtag verbindlich verkürzt.",
-              "en": "They finalize shortening the second day to preserve the fee."
+              "de": "Um das Honorar beizubehalten, wird der zweite Drehtag verbindlich auf einen halben Tag gekürzt.",
+              "en": "They agree to cut the second day of shooting to half a day to keep the fee unchanged."
             },
             {
               "ko": "원래 단가를 받는 대신 수정 횟수를 무제한으로 유지해요.",
@@ -17461,13 +17461,13 @@
           "skill": "response",
           "prompt": {
             "ko": "대화를 들은 사람이 “단가를 지키기 위해 둘째 날 촬영을 반나절로 줄이기로 확정해요.”라고 정리했다고 해 보세요. 원래 대화의 조건과 의도를 지키며 바로잡는 응답은 무엇인가요?",
-            "de": "Stell dir vor, jemand fasst das Gespräch so zusammen: „Zur Beibehaltung des Honorars wird der zweite Drehtag verbindlich verkürzt.“ Welche Antwort korrigiert das und wahrt die ursprünglichen Bedingungen und Absichten?",
-            "en": "Imagine someone summarizes the conversation as follows: “They finalize shortening the second day to preserve the fee.” Which response corrects this while preserving the original conditions and intentions?"
+            "de": "Stell dir vor, jemand fasst das Gespräch so zusammen: „Um das Honorar beizubehalten, wird der zweite Drehtag verbindlich auf einen halben Tag gekürzt.“ Welche Antwort korrigiert das und wahrt die ursprünglichen Bedingungen und Absichten?",
+            "en": "Imagine someone summarizes the conversation as follows: “They agree to cut the second day of shooting to half a day to keep the fee unchanged.” Which response corrects this while preserving the original conditions and intentions?"
           },
           "explanation": {
             "ko": "근거는 “그럼 일정은 그대로 두고, 수정은 세 번으로 제한하는 조건에서 단가를 백사십만 원으로 조정할 수 있을까요?”예요. 따라서 “일정은 유지하고 수정 횟수와 단가를 함께 조정해요.”가 맞아요. “단가를 지키기 위해 둘째 날 촬영을 반나절로 줄이기로 확정해요.”와 “원래 단가를 받는 대신 수정 횟수를 무제한으로 유지해요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „그럼 일정은 그대로 두고, 수정은 세 번으로 제한하는 조건에서 단가를 백사십만 원으로 조정할 수 있을까요?“ (Dann würden wir den Zeitplan beibehalten, die Korrekturen auf drei begrenzen und das Honorar auf 1,4 Millionen Won anpassen. Wäre das möglich?). Daraus folgt: Der Zeitplan bleibt; Korrekturzahl und Honorar werden angepasst. Die Alternativen „Zur Beibehaltung des Honorars wird der zweite Drehtag verbindlich verkürzt.“ und „Für das ursprüngliche Honorar bleiben Korrekturen unbegrenzt.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
-            "en": "The evidence is “그럼 일정은 그대로 두고, 수정은 세 번으로 제한하는 조건에서 단가를 백사십만 원으로 조정할 수 있을까요?” (Then could we keep the schedule, limit revisions to three rounds, and adjust the fee to 1.4 million won?). This supports: The schedule stays while the revision limit and fee are adjusted. The alternatives “They finalize shortening the second day to preserve the fee.” and “They keep unlimited revisions in exchange for the original fee.” change the distinction or condition in the dialogue."
+            "de": "Der Beleg lautet: „그럼 일정은 그대로 두고, 수정은 세 번으로 제한하는 조건에서 단가를 백사십만 원으로 조정할 수 있을까요?“ (Dann würden wir den Zeitplan beibehalten, die Korrekturen auf drei begrenzen und das Honorar auf 1,4 Millionen Won anpassen. Wäre das möglich?). Daraus folgt: Der Zeitplan bleibt; Korrekturzahl und Honorar werden angepasst. Die Alternativen „Um das Honorar beizubehalten, wird der zweite Drehtag verbindlich auf einen halben Tag gekürzt.“ und „Für das ursprüngliche Honorar bleiben Korrekturen unbegrenzt.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "en": "The evidence is “그럼 일정은 그대로 두고, 수정은 세 번으로 제한하는 조건에서 단가를 백사십만 원으로 조정할 수 있을까요?” (Then could we keep the schedule, limit revisions to three rounds, and adjust the fee to 1.4 million won?). This supports: The schedule stays while the revision limit and fee are adjusted. The alternatives “They agree to cut the second day of shooting to half a day to keep the fee unchanged.” and “They keep unlimited revisions in exchange for the original fee.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
             "b2_w10_negotiate"
@@ -17481,8 +17481,8 @@
             },
             {
               "ko": "단가를 지키기 위해 둘째 날 촬영을 반나절로 줄이기로 확정해요.",
-              "de": "Zur Beibehaltung des Honorars wird der zweite Drehtag verbindlich verkürzt.",
-              "en": "They finalize shortening the second day to preserve the fee."
+              "de": "Um das Honorar beizubehalten, wird der zweite Drehtag verbindlich auf einen halben Tag gekürzt.",
+              "en": "They agree to cut the second day of shooting to half a day to keep the fee unchanged."
             },
             {
               "ko": "원래 단가를 받는 대신 수정 횟수를 무제한으로 유지해요.",
@@ -17523,9 +17523,9 @@
             "en": "Which interpretation preserves the conditions and intentions in the conversation?"
           },
           "explanation": {
-            "ko": "근거는 “네. 결과 안내문에 적힌 방법과 기한을 확인하시고, 사진을 포함해 문의해 보세요.”예요. 따라서 “한 번 기각됐어도 사진과 통화 내용을 담아 다시 검토를 요청해요.”가 맞아요. “한 번 기각됐으므로 다른 부서에 검토를 요청할 방법도 없어요.”와 “사진을 보냈으므로 이 통화에서 과태료 취소가 확정됐어요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „네. 결과 안내문에 적힌 방법과 기한을 확인하시고, 사진을 포함해 문의해 보세요.“ (Ja. Prüfen Sie den in der Mitteilung genannten Weg und die Frist und fügen Sie die Fotos Ihrer Anfrage bei.). Daraus folgt: Trotz Ablehnung wird mit Foto und Gesprächsinhalt eine erneute Prüfung beantragt. Die Alternativen „Nach einer Ablehnung gibt es keinen Weg zur Prüfung durch eine andere Stelle.“ und „Das Foto hat in diesem Gespräch die Aufhebung des Bußgelds bewirkt.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
-            "en": "The evidence is “네. 결과 안내문에 적힌 방법과 기한을 확인하시고, 사진을 포함해 문의해 보세요.” (Yes. Check the method and deadline stated in the decision notice, and include the photos when you contact the office.). This supports: Despite the rejection, they seek another review with the photo and call details. The alternatives “After one rejection, no route to review by another department exists.” and “Sending the photo has secured cancellation of the fine in this call.” change the distinction or condition in the dialogue."
+            "ko": "근거는 “네. 결과 안내문에 적힌 방법과 기한을 확인하시고, 사진을 포함해 문의해 보세요.”예요. 따라서 “결과 안내문의 기한과 절차를 확인하고 사진을 첨부해 담당 기관에 문의해요.”가 맞아요. “한 번 기각됐으므로 다른 부서에 검토를 요청할 방법도 없어요.”와 “사진을 보냈으므로 이 통화에서 과태료 취소가 확정됐어요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
+            "de": "Der Beleg lautet: „네. 결과 안내문에 적힌 방법과 기한을 확인하시고, 사진을 포함해 문의해 보세요.“ (Ja. Prüfen Sie den in der Mitteilung genannten Weg und die Frist und fügen Sie die Fotos Ihrer Anfrage bei.). Daraus folgt: Die Person prüft im Bescheid Frist und Verfahren und fragt mit dem Foto bei der zuständigen Stelle nach. Die Alternativen „Nach einer Ablehnung gibt es keinen Weg zur Prüfung durch eine andere Stelle.“ und „Das Foto hat in diesem Gespräch die Aufhebung des Bußgelds bewirkt.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "en": "The evidence is “네. 결과 안내문에 적힌 방법과 기한을 확인하시고, 사진을 포함해 문의해 보세요.” (Yes. Check the method and deadline stated in the decision notice, and include the photos when you contact the office.). This supports: The caller will check the deadline and procedure in the notice and contact the responsible agency with the photo. The alternatives “After one rejection, no route to review by another department exists.” and “Sending the photo has secured cancellation of the fine in this call.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
             "b2_w10_notice"
@@ -17533,9 +17533,9 @@
           "evidenceKo": "네. 결과 안내문에 적힌 방법과 기한을 확인하시고, 사진을 포함해 문의해 보세요.",
           "options": [
             {
-              "ko": "한 번 기각됐어도 사진과 통화 내용을 담아 다시 검토를 요청해요.",
-              "de": "Trotz Ablehnung wird mit Foto und Gesprächsinhalt eine erneute Prüfung beantragt.",
-              "en": "Despite the rejection, they seek another review with the photo and call details."
+              "ko": "결과 안내문의 기한과 절차를 확인하고 사진을 첨부해 담당 기관에 문의해요.",
+              "de": "Die Person prüft im Bescheid Frist und Verfahren und fragt mit dem Foto bei der zuständigen Stelle nach.",
+              "en": "The caller will check the deadline and procedure in the notice and contact the responsible agency with the photo."
             },
             {
               "ko": "한 번 기각됐으므로 다른 부서에 검토를 요청할 방법도 없어요.",
@@ -17619,9 +17619,9 @@
             "en": "Imagine someone summarizes the conversation as follows: “After one rejection, no route to review by another department exists.” Which response corrects this while preserving the original conditions and intentions?"
           },
           "explanation": {
-            "ko": "근거는 “네. 결과 안내문에 적힌 방법과 기한을 확인하시고, 사진을 포함해 문의해 보세요.”예요. 따라서 “한 번 기각됐어도 사진과 통화 내용을 담아 다시 검토를 요청해요.”가 맞아요. “한 번 기각됐으므로 다른 부서에 검토를 요청할 방법도 없어요.”와 “사진을 보냈으므로 이 통화에서 과태료 취소가 확정됐어요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „네. 결과 안내문에 적힌 방법과 기한을 확인하시고, 사진을 포함해 문의해 보세요.“ (Ja. Prüfen Sie den in der Mitteilung genannten Weg und die Frist und fügen Sie die Fotos Ihrer Anfrage bei.). Daraus folgt: Trotz Ablehnung wird mit Foto und Gesprächsinhalt eine erneute Prüfung beantragt. Die Alternativen „Nach einer Ablehnung gibt es keinen Weg zur Prüfung durch eine andere Stelle.“ und „Das Foto hat in diesem Gespräch die Aufhebung des Bußgelds bewirkt.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
-            "en": "The evidence is “네. 결과 안내문에 적힌 방법과 기한을 확인하시고, 사진을 포함해 문의해 보세요.” (Yes. Check the method and deadline stated in the decision notice, and include the photos when you contact the office.). This supports: Despite the rejection, they seek another review with the photo and call details. The alternatives “After one rejection, no route to review by another department exists.” and “Sending the photo has secured cancellation of the fine in this call.” change the distinction or condition in the dialogue."
+            "ko": "근거는 “네. 결과 안내문에 적힌 방법과 기한을 확인하시고, 사진을 포함해 문의해 보세요.”예요. 따라서 “결과 안내문의 기한과 절차를 확인하고 사진을 첨부해 담당 기관에 문의해요.”가 맞아요. “한 번 기각됐으므로 다른 부서에 검토를 요청할 방법도 없어요.”와 “사진을 보냈으므로 이 통화에서 과태료 취소가 확정됐어요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
+            "de": "Der Beleg lautet: „네. 결과 안내문에 적힌 방법과 기한을 확인하시고, 사진을 포함해 문의해 보세요.“ (Ja. Prüfen Sie den in der Mitteilung genannten Weg und die Frist und fügen Sie die Fotos Ihrer Anfrage bei.). Daraus folgt: Die Person prüft im Bescheid Frist und Verfahren und fragt mit dem Foto bei der zuständigen Stelle nach. Die Alternativen „Nach einer Ablehnung gibt es keinen Weg zur Prüfung durch eine andere Stelle.“ und „Das Foto hat in diesem Gespräch die Aufhebung des Bußgelds bewirkt.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "en": "The evidence is “네. 결과 안내문에 적힌 방법과 기한을 확인하시고, 사진을 포함해 문의해 보세요.” (Yes. Check the method and deadline stated in the decision notice, and include the photos when you contact the office.). This supports: The caller will check the deadline and procedure in the notice and contact the responsible agency with the photo. The alternatives “After one rejection, no route to review by another department exists.” and “Sending the photo has secured cancellation of the fine in this call.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
             "b2_w10_notice"
@@ -17629,9 +17629,9 @@
           "evidenceKo": "네. 결과 안내문에 적힌 방법과 기한을 확인하시고, 사진을 포함해 문의해 보세요.",
           "options": [
             {
-              "ko": "한 번 기각됐어도 사진과 통화 내용을 담아 다시 검토를 요청해요.",
-              "de": "Trotz Ablehnung wird mit Foto und Gesprächsinhalt eine erneute Prüfung beantragt.",
-              "en": "Despite the rejection, they seek another review with the photo and call details."
+              "ko": "결과 안내문의 기한과 절차를 확인하고 사진을 첨부해 담당 기관에 문의해요.",
+              "de": "Die Person prüft im Bescheid Frist und Verfahren und fragt mit dem Foto bei der zuständigen Stelle nach.",
+              "en": "The caller will check the deadline and procedure in the notice and contact the responsible agency with the photo."
             },
             {
               "ko": "한 번 기각됐으므로 다른 부서에 검토를 요청할 방법도 없어요.",
@@ -17831,29 +17831,29 @@
             "en": "Which interpretation preserves the conditions and intentions in the conversation?"
           },
           "explanation": {
-            "ko": "근거는 “확인된 방법을 들은 뒤에 결정하고 싶습니다.”예요. 따라서 “효과가 늦게 나타나는 것과 효과가 없는 것을 구분해요.”가 맞아요. “효과가 늦으면 그 약은 듣지 않는다고 결론 내려요.”와 “덜 졸린 약은 어떤 부작용도 없다고 확인했어요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „확인된 방법을 들은 뒤에 결정하고 싶습니다.“ (Ich möchte entscheiden, nachdem ich erfahren habe, welche Möglichkeiten tatsächlich infrage kommen.). Daraus folgt: Ein späterer Wirkungseintritt wird von fehlender Wirkung unterschieden. Die Alternativen „Spätere Wirkung wird als völlige Wirkungslosigkeit verstanden.“ und „Für das weniger müde machende Mittel wurde jede Nebenwirkung ausgeschlossen.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
-            "en": "The evidence is “확인된 방법을 들은 뒤에 결정하고 싶습니다.” (I'd like to decide after I hear what options are actually available.). This supports: A slower onset is distinguished from having no effect. The alternatives “A slower onset is taken to mean the medicine does not work.” and “The less drowsy medicine was confirmed to have no side effects at all.” change the distinction or condition in the dialogue."
+            "ko": "근거는 “가능한 복용 방법이나 대체 약이 있는지 처방의와 확인해 보겠습니다. 확인하기 전까지는 처방대로 복용해 주세요.”예요. 따라서 “복용 방법이나 대체 약을 결정하기 전에 처방의와 확인해요.”가 맞아요. “처방의가 이미 대체 약을 승인했어요.”와 “환자가 복용 시간을 이미 바꿨어요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
+            "de": "Der Beleg lautet: „가능한 복용 방법이나 대체 약이 있는지 처방의와 확인해 보겠습니다. 확인하기 전까지는 처방대로 복용해 주세요.“ (Ich kläre mit der verschreibenden Praxis, ob eine andere Einnahmeweise oder ein Ersatzmedikament möglich ist. Bis das geklärt ist, nehmen Sie das Medikament bitte wie verordnet ein.). Daraus folgt: Vor einer Änderung der Einnahme oder des Medikaments wird bei der verschreibenden Ärztin oder dem verschreibenden Arzt nachgefragt. Die Alternativen „Die verschreibende Person hat das Ersatzmittel bereits bestätigt.“ und „Die Person hat die Einnahmezeit bereits geändert.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "en": "The evidence is “가능한 복용 방법이나 대체 약이 있는지 처방의와 확인해 보겠습니다. 확인하기 전까지는 처방대로 복용해 주세요.” (I'll check with the prescribing clinician whether there's another way to take it or an alternative medicine. Until that's clarified, please take it as prescribed.). This supports: They will check with the prescriber before changing how the medicine is taken or switching medicines. The alternatives “The prescriber has already approved a different medicine.” and “The patient has already changed when they take the medicine.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
             "b2_w10_health"
           ],
-          "evidenceKo": "확인된 방법을 들은 뒤에 결정하고 싶습니다.",
+          "evidenceKo": "가능한 복용 방법이나 대체 약이 있는지 처방의와 확인해 보겠습니다. 확인하기 전까지는 처방대로 복용해 주세요.",
           "options": [
             {
-              "ko": "효과가 늦게 나타나는 것과 효과가 없는 것을 구분해요.",
-              "de": "Ein späterer Wirkungseintritt wird von fehlender Wirkung unterschieden.",
-              "en": "A slower onset is distinguished from having no effect."
+              "ko": "복용 방법이나 대체 약을 결정하기 전에 처방의와 확인해요.",
+              "de": "Vor einer Änderung der Einnahme oder des Medikaments wird bei der verschreibenden Ärztin oder dem verschreibenden Arzt nachgefragt.",
+              "en": "They will check with the prescriber before changing how the medicine is taken or switching medicines."
             },
             {
-              "ko": "효과가 늦으면 그 약은 듣지 않는다고 결론 내려요.",
-              "de": "Spätere Wirkung wird als völlige Wirkungslosigkeit verstanden.",
-              "en": "A slower onset is taken to mean the medicine does not work."
+              "ko": "처방의가 이미 대체 약을 승인했어요.",
+              "de": "Die verschreibende Person hat das Ersatzmittel bereits bestätigt.",
+              "en": "The prescriber has already approved a different medicine."
             },
             {
-              "ko": "덜 졸린 약은 어떤 부작용도 없다고 확인했어요.",
-              "de": "Für das weniger müde machende Mittel wurde jede Nebenwirkung ausgeschlossen.",
-              "en": "The less drowsy medicine was confirmed to have no side effects at all."
+              "ko": "환자가 복용 시간을 이미 바꿨어요.",
+              "de": "Die Person hat die Einnahmezeit bereits geändert.",
+              "en": "The patient has already changed when they take the medicine."
             }
           ],
           "correctIndex": 0
@@ -17922,34 +17922,34 @@
           "type": "choice",
           "skill": "response",
           "prompt": {
-            "ko": "대화를 들은 사람이 “효과가 늦으면 그 약은 듣지 않는다고 결론 내려요.”라고 정리했다고 해 보세요. 원래 대화의 조건과 의도를 지키며 바로잡는 응답은 무엇인가요?",
-            "de": "Stell dir vor, jemand fasst das Gespräch so zusammen: „Spätere Wirkung wird als völlige Wirkungslosigkeit verstanden.“ Welche Antwort korrigiert das und wahrt die ursprünglichen Bedingungen und Absichten?",
-            "en": "Imagine someone summarizes the conversation as follows: “A slower onset is taken to mean the medicine does not work.” Which response corrects this while preserving the original conditions and intentions?"
+            "ko": "대화를 들은 사람이 “처방의가 이미 대체 약을 승인했어요.”라고 정리했다고 해 보세요. 원래 대화의 조건과 의도를 지키며 바로잡는 응답은 무엇인가요?",
+            "de": "Stell dir vor, jemand fasst das Gespräch so zusammen: „Die verschreibende Person hat das Ersatzmittel bereits bestätigt.“ Welche Antwort korrigiert das und wahrt die ursprünglichen Bedingungen und Absichten?",
+            "en": "Imagine someone summarizes the conversation as follows: “The prescriber has already approved a different medicine.” Which response corrects this while preserving the original conditions and intentions?"
           },
           "explanation": {
-            "ko": "근거는 “확인된 방법을 들은 뒤에 결정하고 싶습니다.”예요. 따라서 “효과가 늦게 나타나는 것과 효과가 없는 것을 구분해요.”가 맞아요. “효과가 늦으면 그 약은 듣지 않는다고 결론 내려요.”와 “덜 졸린 약은 어떤 부작용도 없다고 확인했어요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „확인된 방법을 들은 뒤에 결정하고 싶습니다.“ (Ich möchte entscheiden, nachdem ich erfahren habe, welche Möglichkeiten tatsächlich infrage kommen.). Daraus folgt: Ein späterer Wirkungseintritt wird von fehlender Wirkung unterschieden. Die Alternativen „Spätere Wirkung wird als völlige Wirkungslosigkeit verstanden.“ und „Für das weniger müde machende Mittel wurde jede Nebenwirkung ausgeschlossen.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
-            "en": "The evidence is “확인된 방법을 들은 뒤에 결정하고 싶습니다.” (I'd like to decide after I hear what options are actually available.). This supports: A slower onset is distinguished from having no effect. The alternatives “A slower onset is taken to mean the medicine does not work.” and “The less drowsy medicine was confirmed to have no side effects at all.” change the distinction or condition in the dialogue."
+            "ko": "근거는 “가능한 복용 방법이나 대체 약이 있는지 처방의와 확인해 보겠습니다. 확인하기 전까지는 처방대로 복용해 주세요.”예요. 따라서 “복용 방법이나 대체 약을 결정하기 전에 처방의와 확인해요.”가 맞아요. “처방의가 이미 대체 약을 승인했어요.”와 “환자가 복용 시간을 이미 바꿨어요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
+            "de": "Der Beleg lautet: „가능한 복용 방법이나 대체 약이 있는지 처방의와 확인해 보겠습니다. 확인하기 전까지는 처방대로 복용해 주세요.“ (Ich kläre mit der verschreibenden Praxis, ob eine andere Einnahmeweise oder ein Ersatzmedikament möglich ist. Bis das geklärt ist, nehmen Sie das Medikament bitte wie verordnet ein.). Daraus folgt: Vor einer Änderung der Einnahme oder des Medikaments wird bei der verschreibenden Ärztin oder dem verschreibenden Arzt nachgefragt. Die Alternativen „Die verschreibende Person hat das Ersatzmittel bereits bestätigt.“ und „Die Person hat die Einnahmezeit bereits geändert.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "en": "The evidence is “가능한 복용 방법이나 대체 약이 있는지 처방의와 확인해 보겠습니다. 확인하기 전까지는 처방대로 복용해 주세요.” (I'll check with the prescribing clinician whether there's another way to take it or an alternative medicine. Until that's clarified, please take it as prescribed.). This supports: They will check with the prescriber before changing how the medicine is taken or switching medicines. The alternatives “The prescriber has already approved a different medicine.” and “The patient has already changed when they take the medicine.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
             "b2_w10_health"
           ],
-          "evidenceKo": "확인된 방법을 들은 뒤에 결정하고 싶습니다.",
+          "evidenceKo": "가능한 복용 방법이나 대체 약이 있는지 처방의와 확인해 보겠습니다. 확인하기 전까지는 처방대로 복용해 주세요.",
           "options": [
             {
-              "ko": "효과가 늦게 나타나는 것과 효과가 없는 것을 구분해요.",
-              "de": "Ein späterer Wirkungseintritt wird von fehlender Wirkung unterschieden.",
-              "en": "A slower onset is distinguished from having no effect."
+              "ko": "복용 방법이나 대체 약을 결정하기 전에 처방의와 확인해요.",
+              "de": "Vor einer Änderung der Einnahme oder des Medikaments wird bei der verschreibenden Ärztin oder dem verschreibenden Arzt nachgefragt.",
+              "en": "They will check with the prescriber before changing how the medicine is taken or switching medicines."
             },
             {
-              "ko": "효과가 늦으면 그 약은 듣지 않는다고 결론 내려요.",
-              "de": "Spätere Wirkung wird als völlige Wirkungslosigkeit verstanden.",
-              "en": "A slower onset is taken to mean the medicine does not work."
+              "ko": "처방의가 이미 대체 약을 승인했어요.",
+              "de": "Die verschreibende Person hat das Ersatzmittel bereits bestätigt.",
+              "en": "The prescriber has already approved a different medicine."
             },
             {
-              "ko": "덜 졸린 약은 어떤 부작용도 없다고 확인했어요.",
-              "de": "Für das weniger müde machende Mittel wurde jede Nebenwirkung ausgeschlossen.",
-              "en": "The less drowsy medicine was confirmed to have no side effects at all."
+              "ko": "환자가 복용 시간을 이미 바꿨어요.",
+              "de": "Die Person hat die Einnahmezeit bereits geändert.",
+              "en": "The patient has already changed when they take the medicine."
             }
           ],
           "correctIndex": 0
@@ -18293,9 +18293,9 @@
             "en": "Which interpretation preserves the conditions and intentions in the conversation?"
           },
           "explanation": {
-            "ko": "근거는 “신청 시기와 필요한 서류는 체류 자격과 현재 상황에 따라 달라질 수 있어요. 여권과 현재 체류 정보를 먼저 확인해 볼게요.”예요. 따라서 “이 장면에서는 신청 시작 시점과 최종 접수 기한을 구분해요.”가 맞아요. “만료일 전이면 아무 때나 준비 없이 자동 연장돼요.”와 “만료일 네 달 전에 반드시 접수를 끝내야 한다고 해요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „신청 시기와 필요한 서류는 체류 자격과 현재 상황에 따라 달라질 수 있어요. 여권과 현재 체류 정보를 먼저 확인해 볼게요.“ (Antragszeitpunkt und Unterlagen können je nach Aufenthaltsstatus und aktueller Situation unterschiedlich sein. Wir sehen uns zuerst Ihren Pass und Ihre aktuellen Aufenthaltsdaten an.). Daraus folgt: In dieser Szene werden frühester Antragstermin und späteste Einreichung unterschieden. Die Alternativen „Vor Ablauf erfolgt die Verlängerung ohne Vorbereitung automatisch.“ und „Der Antrag muss genau vier Monate vor Ablauf vollständig eingereicht sein.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
-            "en": "The evidence is “신청 시기와 필요한 서류는 체류 자격과 현재 상황에 따라 달라질 수 있어요. 여권과 현재 체류 정보를 먼저 확인해 볼게요.” (The timing and documents can vary by residence status and current situation. Let's first check your passport and current residence-status details.). This supports: This scene distinguishes when applications open from the submission deadline. The alternatives “Before expiry, extension is automatic without preparation.” and “They say submission must be completed four months before expiry.” change the distinction or condition in the dialogue."
+            "ko": "근거는 “신청 시기와 필요한 서류는 체류 자격과 현재 상황에 따라 달라질 수 있어요. 여권과 현재 체류 정보를 먼저 확인해 볼게요.”예요. 따라서 “체류 자격과 상황에 맞는 신청 시기와 서류를 확인해요.”가 맞아요. “체류 자격과 관계없이 신청 기한과 서류가 모두 같다고 해요.”와 “담당자가 이미 필요한 서류를 모두 받았어요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
+            "de": "Der Beleg lautet: „신청 시기와 필요한 서류는 체류 자격과 현재 상황에 따라 달라질 수 있어요. 여권과 현재 체류 정보를 먼저 확인해 볼게요.“ (Antragszeitpunkt und Unterlagen können je nach Aufenthaltsstatus und aktueller Situation unterschiedlich sein. Wir sehen uns zuerst Ihren Pass und Ihre aktuellen Aufenthaltsdaten an.). Daraus folgt: Der passende Antragszeitpunkt und die Unterlagen werden anhand des Aufenthaltsstatus und der persönlichen Situation geklärt. Die Alternativen „Frist und Unterlagen seien für jeden Aufenthaltsstatus gleich.“ und „Die zuständige Stelle hat bereits alle erforderlichen Unterlagen erhalten.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "en": "The evidence is “신청 시기와 필요한 서류는 체류 자격과 현재 상황에 따라 달라질 수 있어요. 여권과 현재 체류 정보를 먼저 확인해 볼게요.” (The timing and documents can vary by residence status and current situation. Let's first check your passport and current residence-status details.). This supports: They will check the application timing and documents for the person's status and circumstances. The alternatives “The deadline and documents are said to be the same for every residence status.” and “The office has already received all the required documents.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
             "b2_w10_authorities"
@@ -18303,19 +18303,19 @@
           "evidenceKo": "신청 시기와 필요한 서류는 체류 자격과 현재 상황에 따라 달라질 수 있어요. 여권과 현재 체류 정보를 먼저 확인해 볼게요.",
           "options": [
             {
-              "ko": "이 장면에서는 신청 시작 시점과 최종 접수 기한을 구분해요.",
-              "de": "In dieser Szene werden frühester Antragstermin und späteste Einreichung unterschieden.",
-              "en": "This scene distinguishes when applications open from the submission deadline."
+              "ko": "체류 자격과 상황에 맞는 신청 시기와 서류를 확인해요.",
+              "de": "Der passende Antragszeitpunkt und die Unterlagen werden anhand des Aufenthaltsstatus und der persönlichen Situation geklärt.",
+              "en": "They will check the application timing and documents for the person's status and circumstances."
             },
             {
-              "ko": "만료일 전이면 아무 때나 준비 없이 자동 연장돼요.",
-              "de": "Vor Ablauf erfolgt die Verlängerung ohne Vorbereitung automatisch.",
-              "en": "Before expiry, extension is automatic without preparation."
+              "ko": "체류 자격과 관계없이 신청 기한과 서류가 모두 같다고 해요.",
+              "de": "Frist und Unterlagen seien für jeden Aufenthaltsstatus gleich.",
+              "en": "The deadline and documents are said to be the same for every residence status."
             },
             {
-              "ko": "만료일 네 달 전에 반드시 접수를 끝내야 한다고 해요.",
-              "de": "Der Antrag muss genau vier Monate vor Ablauf vollständig eingereicht sein.",
-              "en": "They say submission must be completed four months before expiry."
+              "ko": "담당자가 이미 필요한 서류를 모두 받았어요.",
+              "de": "Die zuständige Stelle hat bereits alle erforderlichen Unterlagen erhalten.",
+              "en": "The office has already received all the required documents."
             }
           ],
           "correctIndex": 0
@@ -18384,14 +18384,14 @@
           "type": "choice",
           "skill": "response",
           "prompt": {
-            "ko": "대화를 들은 사람이 “만료일 전이면 아무 때나 준비 없이 자동 연장돼요.”라고 정리했다고 해 보세요. 원래 대화의 조건과 의도를 지키며 바로잡는 응답은 무엇인가요?",
-            "de": "Stell dir vor, jemand fasst das Gespräch so zusammen: „Vor Ablauf erfolgt die Verlängerung ohne Vorbereitung automatisch.“ Welche Antwort korrigiert das und wahrt die ursprünglichen Bedingungen und Absichten?",
-            "en": "Imagine someone summarizes the conversation as follows: “Before expiry, extension is automatic without preparation.” Which response corrects this while preserving the original conditions and intentions?"
+            "ko": "대화를 들은 사람이 “체류 자격과 관계없이 신청 기한과 서류가 모두 같다고 해요.”라고 정리했다고 해 보세요. 원래 대화의 조건과 의도를 지키며 바로잡는 응답은 무엇인가요?",
+            "de": "Stell dir vor, jemand fasst das Gespräch so zusammen: „Frist und Unterlagen seien für jeden Aufenthaltsstatus gleich.“ Welche Antwort korrigiert das und wahrt die ursprünglichen Bedingungen und Absichten?",
+            "en": "Imagine someone summarizes the conversation as follows: “The deadline and documents are said to be the same for every residence status.” Which response corrects this while preserving the original conditions and intentions?"
           },
           "explanation": {
-            "ko": "근거는 “신청 시기와 필요한 서류는 체류 자격과 현재 상황에 따라 달라질 수 있어요. 여권과 현재 체류 정보를 먼저 확인해 볼게요.”예요. 따라서 “이 장면에서는 신청 시작 시점과 최종 접수 기한을 구분해요.”가 맞아요. “만료일 전이면 아무 때나 준비 없이 자동 연장돼요.”와 “만료일 네 달 전에 반드시 접수를 끝내야 한다고 해요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „신청 시기와 필요한 서류는 체류 자격과 현재 상황에 따라 달라질 수 있어요. 여권과 현재 체류 정보를 먼저 확인해 볼게요.“ (Antragszeitpunkt und Unterlagen können je nach Aufenthaltsstatus und aktueller Situation unterschiedlich sein. Wir sehen uns zuerst Ihren Pass und Ihre aktuellen Aufenthaltsdaten an.). Daraus folgt: In dieser Szene werden frühester Antragstermin und späteste Einreichung unterschieden. Die Alternativen „Vor Ablauf erfolgt die Verlängerung ohne Vorbereitung automatisch.“ und „Der Antrag muss genau vier Monate vor Ablauf vollständig eingereicht sein.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
-            "en": "The evidence is “신청 시기와 필요한 서류는 체류 자격과 현재 상황에 따라 달라질 수 있어요. 여권과 현재 체류 정보를 먼저 확인해 볼게요.” (The timing and documents can vary by residence status and current situation. Let's first check your passport and current residence-status details.). This supports: This scene distinguishes when applications open from the submission deadline. The alternatives “Before expiry, extension is automatic without preparation.” and “They say submission must be completed four months before expiry.” change the distinction or condition in the dialogue."
+            "ko": "근거는 “신청 시기와 필요한 서류는 체류 자격과 현재 상황에 따라 달라질 수 있어요. 여권과 현재 체류 정보를 먼저 확인해 볼게요.”예요. 따라서 “체류 자격과 상황에 맞는 신청 시기와 서류를 확인해요.”가 맞아요. “체류 자격과 관계없이 신청 기한과 서류가 모두 같다고 해요.”와 “담당자가 이미 필요한 서류를 모두 받았어요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
+            "de": "Der Beleg lautet: „신청 시기와 필요한 서류는 체류 자격과 현재 상황에 따라 달라질 수 있어요. 여권과 현재 체류 정보를 먼저 확인해 볼게요.“ (Antragszeitpunkt und Unterlagen können je nach Aufenthaltsstatus und aktueller Situation unterschiedlich sein. Wir sehen uns zuerst Ihren Pass und Ihre aktuellen Aufenthaltsdaten an.). Daraus folgt: Der passende Antragszeitpunkt und die Unterlagen werden anhand des Aufenthaltsstatus und der persönlichen Situation geklärt. Die Alternativen „Frist und Unterlagen seien für jeden Aufenthaltsstatus gleich.“ und „Die zuständige Stelle hat bereits alle erforderlichen Unterlagen erhalten.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "en": "The evidence is “신청 시기와 필요한 서류는 체류 자격과 현재 상황에 따라 달라질 수 있어요. 여권과 현재 체류 정보를 먼저 확인해 볼게요.” (The timing and documents can vary by residence status and current situation. Let's first check your passport and current residence-status details.). This supports: They will check the application timing and documents for the person's status and circumstances. The alternatives “The deadline and documents are said to be the same for every residence status.” and “The office has already received all the required documents.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
             "b2_w10_authorities"
@@ -18399,19 +18399,19 @@
           "evidenceKo": "신청 시기와 필요한 서류는 체류 자격과 현재 상황에 따라 달라질 수 있어요. 여권과 현재 체류 정보를 먼저 확인해 볼게요.",
           "options": [
             {
-              "ko": "이 장면에서는 신청 시작 시점과 최종 접수 기한을 구분해요.",
-              "de": "In dieser Szene werden frühester Antragstermin und späteste Einreichung unterschieden.",
-              "en": "This scene distinguishes when applications open from the submission deadline."
+              "ko": "체류 자격과 상황에 맞는 신청 시기와 서류를 확인해요.",
+              "de": "Der passende Antragszeitpunkt und die Unterlagen werden anhand des Aufenthaltsstatus und der persönlichen Situation geklärt.",
+              "en": "They will check the application timing and documents for the person's status and circumstances."
             },
             {
-              "ko": "만료일 전이면 아무 때나 준비 없이 자동 연장돼요.",
-              "de": "Vor Ablauf erfolgt die Verlängerung ohne Vorbereitung automatisch.",
-              "en": "Before expiry, extension is automatic without preparation."
+              "ko": "체류 자격과 관계없이 신청 기한과 서류가 모두 같다고 해요.",
+              "de": "Frist und Unterlagen seien für jeden Aufenthaltsstatus gleich.",
+              "en": "The deadline and documents are said to be the same for every residence status."
             },
             {
-              "ko": "만료일 네 달 전에 반드시 접수를 끝내야 한다고 해요.",
-              "de": "Der Antrag muss genau vier Monate vor Ablauf vollständig eingereicht sein.",
-              "en": "They say submission must be completed four months before expiry."
+              "ko": "담당자가 이미 필요한 서류를 모두 받았어요.",
+              "de": "Die zuständige Stelle hat bereits alle erforderlichen Unterlagen erhalten.",
+              "en": "The office has already received all the required documents."
             }
           ],
           "correctIndex": 0
@@ -19596,7 +19596,7 @@
           "skill": "sentence",
           "prompt": {
             "ko": "들은 대사의 어절을 같은 순서로 놓으세요.",
-            "de": "Ordne die Wörter genau wie in der Aufnahme. Bedeutung: Gesichert ist nur, dass wir Erstveröffentlichung, Originaldatei und Aufnahmezeit prüfen.",
+            "de": "Ordne die Wörter genau wie in der Aufnahme. Bedeutung: Bislang steht nur fest, dass wir prüfen, welches Konto den Inhalt zuerst veröffentlicht hat, wie die Originaldatei aussieht und wann die Aufnahme entstand.",
             "en": "Put the words in the same order as the recording. Meaning: Only that we're checking the first posting account, original file, and recording date."
           },
           "explanation": {
@@ -20366,7 +20366,7 @@
           "skill": "sentence",
           "prompt": {
             "ko": "들은 대사의 어절을 같은 순서로 놓으세요.",
-            "de": "Ordne die Wörter genau wie in der Aufnahme. Bedeutung: Gut. Dann messen wir neben der Wartezeit auch, ob weniger Bestellungen abgebrochen werden.",
+            "de": "Ordne die Wörter genau wie in der Aufnahme. Bedeutung: Gut. Wir prüfen, ob neben der durchschnittlichen Wartezeit auch die Abbruchquote bei Bestellungen sinkt.",
             "en": "Put the words in the same order as the recording. Meaning: Good. We'll measure whether abandonment falls, not just average wait time."
           },
           "explanation": {
@@ -21066,7 +21066,7 @@
           },
           "explanation": {
             "ko": "근거는 “‘특정 지역 청년 세입자의 경험’이라고 쓰면 자료가 실제로 보여 주는 긴장이 드러납니다.”예요. 따라서 “제목의 범위를 실제 자료가 뒷받침하는 범위에 맞춰야 해요.”가 맞아요. “넓은 제목을 쓰면 좁은 표본의 한계도 사라져요.”와 “연구의 의미를 지키려면 지역 제한을 숨겨야 해요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „‘특정 지역 청년 세입자의 경험’이라고 쓰면 자료가 실제로 보여 주는 긴장이 드러납니다.“ („Erfahrungen junger Mieter in einem bestimmten Viertel“ zeigt die tatsächliche Spannung im Material.). Daraus folgt: Die Reichweite des Titels muss zu den tatsächlich erhobenen Daten passen. Die Alternativen „Ein weiter gefasster Titel hebt die Grenzen der kleinen Stichprobe auf.“ und „Um die Bedeutung der Studie zu bewahren, muss die regionale Begrenzung verschwiegen werden.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "de": "Der Beleg lautet: „‘특정 지역 청년 세입자의 경험’이라고 쓰면 자료가 실제로 보여 주는 긴장이 드러납니다.“ („Erfahrungen junger Mieter in einem bestimmten Viertel“ zeigt die tatsächliche Spannung im Material.). Daraus folgt: Die Reichweite des Titels muss zu den tatsächlich erhobenen Daten passen. Die Alternativen „Ein weiter gefasster Titel hebt die Grenzen der eng umrissenen Stichprobe auf.“ und „Um die Bedeutung der Studie zu bewahren, muss die regionale Begrenzung verschwiegen werden.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
             "en": "The evidence is “‘특정 지역 청년 세입자의 경험’이라고 쓰면 자료가 실제로 보여 주는 긴장이 드러납니다.” ('Experiences of young tenants in one neighborhood' shows the tension the data actually captures.). This supports: The title's scope should match what the data actually support. The alternatives “A broader title removes the limitations of the narrow sample.” and “Preserving the study's importance requires hiding its geographic limits.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
@@ -21081,7 +21081,7 @@
             },
             {
               "ko": "넓은 제목을 쓰면 좁은 표본의 한계도 사라져요.",
-              "de": "Ein weiter gefasster Titel hebt die Grenzen der kleinen Stichprobe auf.",
+              "de": "Ein weiter gefasster Titel hebt die Grenzen der eng umrissenen Stichprobe auf.",
               "en": "A broader title removes the limitations of the narrow sample."
             },
             {
@@ -21157,12 +21157,12 @@
           "skill": "response",
           "prompt": {
             "ko": "대화를 들은 사람이 “넓은 제목을 쓰면 좁은 표본의 한계도 사라져요.”라고 정리했다고 해 보세요. 원래 대화의 조건과 의도를 지키며 바로잡는 응답은 무엇인가요?",
-            "de": "Stell dir vor, jemand fasst das Gespräch so zusammen: „Ein weiter gefasster Titel hebt die Grenzen der kleinen Stichprobe auf.“ Welche Antwort korrigiert das und wahrt die ursprünglichen Bedingungen und Absichten?",
+            "de": "Stell dir vor, jemand fasst das Gespräch so zusammen: „Ein weiter gefasster Titel hebt die Grenzen der eng umrissenen Stichprobe auf.“ Welche Antwort korrigiert das und wahrt die ursprünglichen Bedingungen und Absichten?",
             "en": "Imagine someone summarizes the conversation as follows: “A broader title removes the limitations of the narrow sample.” Which response corrects this while preserving the original conditions and intentions?"
           },
           "explanation": {
             "ko": "근거는 “‘특정 지역 청년 세입자의 경험’이라고 쓰면 자료가 실제로 보여 주는 긴장이 드러납니다.”예요. 따라서 “제목의 범위를 실제 자료가 뒷받침하는 범위에 맞춰야 해요.”가 맞아요. “넓은 제목을 쓰면 좁은 표본의 한계도 사라져요.”와 “연구의 의미를 지키려면 지역 제한을 숨겨야 해요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „‘특정 지역 청년 세입자의 경험’이라고 쓰면 자료가 실제로 보여 주는 긴장이 드러납니다.“ („Erfahrungen junger Mieter in einem bestimmten Viertel“ zeigt die tatsächliche Spannung im Material.). Daraus folgt: Die Reichweite des Titels muss zu den tatsächlich erhobenen Daten passen. Die Alternativen „Ein weiter gefasster Titel hebt die Grenzen der kleinen Stichprobe auf.“ und „Um die Bedeutung der Studie zu bewahren, muss die regionale Begrenzung verschwiegen werden.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "de": "Der Beleg lautet: „‘특정 지역 청년 세입자의 경험’이라고 쓰면 자료가 실제로 보여 주는 긴장이 드러납니다.“ („Erfahrungen junger Mieter in einem bestimmten Viertel“ zeigt die tatsächliche Spannung im Material.). Daraus folgt: Die Reichweite des Titels muss zu den tatsächlich erhobenen Daten passen. Die Alternativen „Ein weiter gefasster Titel hebt die Grenzen der eng umrissenen Stichprobe auf.“ und „Um die Bedeutung der Studie zu bewahren, muss die regionale Begrenzung verschwiegen werden.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
             "en": "The evidence is “‘특정 지역 청년 세입자의 경험’이라고 쓰면 자료가 실제로 보여 주는 긴장이 드러납니다.” ('Experiences of young tenants in one neighborhood' shows the tension the data actually captures.). This supports: The title's scope should match what the data actually support. The alternatives “A broader title removes the limitations of the narrow sample.” and “Preserving the study's importance requires hiding its geographic limits.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
@@ -21177,7 +21177,7 @@
             },
             {
               "ko": "넓은 제목을 쓰면 좁은 표본의 한계도 사라져요.",
-              "de": "Ein weiter gefasster Titel hebt die Grenzen der kleinen Stichprobe auf.",
+              "de": "Ein weiter gefasster Titel hebt die Grenzen der eng umrissenen Stichprobe auf.",
               "en": "A broader title removes the limitations of the narrow sample."
             },
             {
@@ -22489,8 +22489,8 @@
           },
           "explanation": {
             "ko": "들은 말은 “화난 고객을 진정시키느라 회의 시간을 넘긴 나머지 다른 업무가 밀린 적도 많습니다.”예요. 다른 선택지는 이 장면의 다른 대사로, 지금 들은 말과 내용이나 화행이 달라요.",
-            "de": "Zu hören ist „화난 고객을 진정시키느라 회의 시간을 넘긴 나머지 다른 업무가 밀린 적도 많습니다.“: Weil Gespräche mit verärgerten Kunden oft länger dauern als geplant, ist andere Arbeit schon öfter liegen geblieben. Die anderen Optionen geben andere Äußerungen dieser Szene wieder, mit anderem Inhalt oder anderer Gesprächsfunktion.",
-            "en": "The line is “화난 고객을 진정시키느라 회의 시간을 넘긴 나머지 다른 업무가 밀린 적도 많습니다.”: I've often had other work pile up because dealing with angry customers took longer than planned. The other options represent different turns in this scene, with different content or conversational functions."
+            "de": "Zu hören ist „화난 고객을 진정시키느라 회의 시간을 넘긴 나머지 다른 업무가 밀린 적도 많습니다.“: Weil ich verärgerte Kunden beruhigen musste, habe ich oft die Besprechungszeit überschritten und andere Aufgaben sind liegen geblieben. Die anderen Optionen geben andere Äußerungen dieser Szene wieder, mit anderem Inhalt oder anderer Gesprächsfunktion.",
+            "en": "The line is “화난 고객을 진정시키느라 회의 시간을 넘긴 나머지 다른 업무가 밀린 적도 많습니다.”: I've often run past the allotted meeting time calming upset customers, leaving other work to pile up. The other options represent different turns in this scene, with different content or conversational functions."
           },
           "sourceIds": [
             "c1_w10_labor"
@@ -22500,8 +22500,8 @@
           "options": [
             {
               "ko": "화난 고객을 진정시키느라 회의 시간을 넘긴 나머지 다른 업무가 밀린 적도 많습니다.",
-              "de": "Weil Gespräche mit verärgerten Kunden oft länger dauern als geplant, ist andere Arbeit schon öfter liegen geblieben.",
-              "en": "I've often had other work pile up because dealing with angry customers took longer than planned."
+              "de": "Weil ich verärgerte Kunden beruhigen musste, habe ich oft die Besprechungszeit überschritten und andere Aufgaben sind liegen geblieben.",
+              "en": "I've often run past the allotted meeting time calming upset customers, leaving other work to pile up."
             },
             {
               "ko": "좋은 생각입니다. 다음 달부터 항목을 하나 추가하겠습니다.",
@@ -22606,7 +22606,7 @@
           },
           "explanation": {
             "ko": "근거는 “네, 저도 같은 생각입니다. 다만 나머지 네 건은 계속 참여하고 싶습니다.”예요. 따라서 “이해관계가 있는 한 건에서는 빠지고 나머지 심사에는 참여해요.”가 맞아요. “후배가 지원했으므로 다섯 건 모두 심사할 수 없어요.”와 “관계를 밝혔으므로 그 후배 심사에도 계속 참여해요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „네, 저도 같은 생각입니다. 다만 나머지 네 건은 계속 참여하고 싶습니다.“ (Ja, das sehe ich genauso. Bei den übrigen vier Bewerbungen möchte ich aber weiter mitwirken.). Daraus folgt: Bei dem betroffenen Fall erfolgt ein Rückzug; die übrigen Fälle werden weiter mitgeprüft. Die Alternativen „Wegen der früheren Zusammenarbeit darf keiner der fünf Fälle mehr geprüft werden.“ und „Nach Offenlegung der Beziehung wird auch der betroffene Fall weiter mitbewertet.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "de": "Der Beleg lautet: „네, 저도 같은 생각입니다. 다만 나머지 네 건은 계속 참여하고 싶습니다.“ (Ja, das sehe ich genauso. Bei den übrigen vier Bewerbungen möchte ich aber weiter mitwirken.). Daraus folgt: Bei dem betroffenen Fall erfolgt ein Rückzug; die übrigen Fälle werden weiter mitgeprüft. Die Alternativen „Wegen der früheren Zusammenarbeit darf die betreffende Person keinen der fünf Fälle mehr prüfen.“ und „Nach Offenlegung der Beziehung wird auch der betroffene Fall weiter mitbewertet.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
             "en": "The evidence is “네, 저도 같은 생각입니다. 다만 나머지 네 건은 계속 참여하고 싶습니다.” (Yes, I agree. But I'd still like to take part in the other four.). This supports: The reviewer withdraws from the affected case while continuing with the others. The alternatives “The past connection means the reviewer cannot assess any of the five cases.” and “Disclosing the relationship means continuing to assess the connected applicant too.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
@@ -22621,7 +22621,7 @@
             },
             {
               "ko": "후배가 지원했으므로 다섯 건 모두 심사할 수 없어요.",
-              "de": "Wegen der früheren Zusammenarbeit darf keiner der fünf Fälle mehr geprüft werden.",
+              "de": "Wegen der früheren Zusammenarbeit darf die betreffende Person keinen der fünf Fälle mehr prüfen.",
               "en": "The past connection means the reviewer cannot assess any of the five cases."
             },
             {
@@ -22697,12 +22697,12 @@
           "skill": "response",
           "prompt": {
             "ko": "대화를 들은 사람이 “후배가 지원했으므로 다섯 건 모두 심사할 수 없어요.”라고 정리했다고 해 보세요. 원래 대화의 조건과 의도를 지키며 바로잡는 응답은 무엇인가요?",
-            "de": "Stell dir vor, jemand fasst das Gespräch so zusammen: „Wegen der früheren Zusammenarbeit darf keiner der fünf Fälle mehr geprüft werden.“ Welche Antwort korrigiert das und wahrt die ursprünglichen Bedingungen und Absichten?",
+            "de": "Stell dir vor, jemand fasst das Gespräch so zusammen: „Wegen der früheren Zusammenarbeit darf die betreffende Person keinen der fünf Fälle mehr prüfen.“ Welche Antwort korrigiert das und wahrt die ursprünglichen Bedingungen und Absichten?",
             "en": "Imagine someone summarizes the conversation as follows: “The past connection means the reviewer cannot assess any of the five cases.” Which response corrects this while preserving the original conditions and intentions?"
           },
           "explanation": {
             "ko": "근거는 “네, 저도 같은 생각입니다. 다만 나머지 네 건은 계속 참여하고 싶습니다.”예요. 따라서 “이해관계가 있는 한 건에서는 빠지고 나머지 심사에는 참여해요.”가 맞아요. “후배가 지원했으므로 다섯 건 모두 심사할 수 없어요.”와 “관계를 밝혔으므로 그 후배 심사에도 계속 참여해요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „네, 저도 같은 생각입니다. 다만 나머지 네 건은 계속 참여하고 싶습니다.“ (Ja, das sehe ich genauso. Bei den übrigen vier Bewerbungen möchte ich aber weiter mitwirken.). Daraus folgt: Bei dem betroffenen Fall erfolgt ein Rückzug; die übrigen Fälle werden weiter mitgeprüft. Die Alternativen „Wegen der früheren Zusammenarbeit darf keiner der fünf Fälle mehr geprüft werden.“ und „Nach Offenlegung der Beziehung wird auch der betroffene Fall weiter mitbewertet.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "de": "Der Beleg lautet: „네, 저도 같은 생각입니다. 다만 나머지 네 건은 계속 참여하고 싶습니다.“ (Ja, das sehe ich genauso. Bei den übrigen vier Bewerbungen möchte ich aber weiter mitwirken.). Daraus folgt: Bei dem betroffenen Fall erfolgt ein Rückzug; die übrigen Fälle werden weiter mitgeprüft. Die Alternativen „Wegen der früheren Zusammenarbeit darf die betreffende Person keinen der fünf Fälle mehr prüfen.“ und „Nach Offenlegung der Beziehung wird auch der betroffene Fall weiter mitbewertet.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
             "en": "The evidence is “네, 저도 같은 생각입니다. 다만 나머지 네 건은 계속 참여하고 싶습니다.” (Yes, I agree. But I'd still like to take part in the other four.). This supports: The reviewer withdraws from the affected case while continuing with the others. The alternatives “The past connection means the reviewer cannot assess any of the five cases.” and “Disclosing the relationship means continuing to assess the connected applicant too.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
@@ -22717,7 +22717,7 @@
             },
             {
               "ko": "후배가 지원했으므로 다섯 건 모두 심사할 수 없어요.",
-              "de": "Wegen der früheren Zusammenarbeit darf keiner der fünf Fälle mehr geprüft werden.",
+              "de": "Wegen der früheren Zusammenarbeit darf die betreffende Person keinen der fünf Fälle mehr prüfen.",
               "en": "The past connection means the reviewer cannot assess any of the five cases."
             },
             {
@@ -22759,29 +22759,29 @@
             "en": "Which interpretation preserves the conditions and intentions in the conversation?"
           },
           "explanation": {
-            "ko": "근거는 “네. 가능한 선택지는 현재 건강 상태와 연구 기준을 함께 봐야 합니다. 담당 의료진에게 문의할 방법을 안내해 드리겠습니다.”예요. 따라서 “초기 부작용 정보만으로 장기 안전성을 확정할 수 없어요.”가 맞아요. “초기 부작용이 가벼우므로 장기 부작용도 모두 알려졌어요.”와 “연구를 거절하면 기존 치료도 선택할 수 없어요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „네. 가능한 선택지는 현재 건강 상태와 연구 기준을 함께 봐야 합니다. 담당 의료진에게 문의할 방법을 안내해 드리겠습니다.“ (Ja. Welche Optionen möglich sind, hängt von Ihrem aktuellen Gesundheitszustand und den Studienkriterien ab. Ich erkläre Ihnen, wie Sie Ihr Behandlungsteam dazu erreichen können.). Daraus folgt: Frühe Angaben zu Nebenwirkungen belegen noch keine langfristige Sicherheit. Die Alternativen „Weil frühe Nebenwirkungen mild sind, sind auch alle Langzeitfolgen bekannt.“ und „Bei Ablehnung der Studie steht auch die bisherige Behandlung nicht mehr offen.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
-            "en": "The evidence is “네. 가능한 선택지는 현재 건강 상태와 연구 기준을 함께 봐야 합니다. 담당 의료진에게 문의할 방법을 안내해 드리겠습니다.” (Yes. Which options are possible depends on your current health and the study criteria. I'll explain how to contact your care team about them.). This supports: Early side-effect findings do not establish long-term safety. The alternatives “Mild early side effects mean all long-term effects are known.” and “Declining the study removes the option of existing treatment.” change the distinction or condition in the dialogue."
+            "ko": "근거는 “알려진 위험과 아직 확인되지 않은 점은 동의 설명서와 함께 안내해 드릴 수 있습니다. 다만 개인에게 어떤 영향이 있을지는 단정할 수 없습니다.”예요. 따라서 “알려진 위험을 설명해도 개인에게 미칠 영향은 단정할 수 없어요.”가 맞아요. “설명서를 보면 개인에게 어떤 영향이 있을지 확실히 알 수 있어요.”와 “참여를 시작해야 중단 절차를 물어볼 수 있어요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
+            "de": "Der Beleg lautet: „알려진 위험과 아직 확인되지 않은 점은 동의 설명서와 함께 안내해 드릴 수 있습니다. 다만 개인에게 어떤 영향이 있을지는 단정할 수 없습니다.“ (Bekannte Risiken und noch ungeklärte Punkte können wir anhand der Einwilligungsunterlagen besprechen. Welche Auswirkungen die Teilnahme für Sie persönlich hat, lässt sich jedoch nicht sicher vorhersagen.). Daraus folgt: Die bekannten Risiken lassen sich erläutern. Wie sich die Teilnahme im Einzelfall auswirkt, steht jedoch nicht fest. Die Alternativen „Aus der Information geht sicher hervor, wie sich die Teilnahme im Einzelfall auswirkt.“ und „Nach dem Ausstiegsverfahren kann man sich erst nach Beginn der Teilnahme erkundigen.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "en": "The evidence is “알려진 위험과 아직 확인되지 않은 점은 동의 설명서와 함께 안내해 드릴 수 있습니다. 다만 개인에게 어떤 영향이 있을지는 단정할 수 없습니다.” (We can discuss known risks and unresolved questions using the consent materials. We cannot, however, predict with certainty what taking part will mean for you personally.). This supports: Known risks can be explained, but the effect on an individual participant is uncertain. The alternatives “The information sheet establishes exactly how participation will affect each individual.” and “Participants can ask about withdrawal procedures only after joining.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
             "c1_w10_clinical"
           ],
-          "evidenceKo": "네. 가능한 선택지는 현재 건강 상태와 연구 기준을 함께 봐야 합니다. 담당 의료진에게 문의할 방법을 안내해 드리겠습니다.",
+          "evidenceKo": "알려진 위험과 아직 확인되지 않은 점은 동의 설명서와 함께 안내해 드릴 수 있습니다. 다만 개인에게 어떤 영향이 있을지는 단정할 수 없습니다.",
           "options": [
             {
-              "ko": "초기 부작용 정보만으로 장기 안전성을 확정할 수 없어요.",
-              "de": "Frühe Angaben zu Nebenwirkungen belegen noch keine langfristige Sicherheit.",
-              "en": "Early side-effect findings do not establish long-term safety."
+              "ko": "알려진 위험을 설명해도 개인에게 미칠 영향은 단정할 수 없어요.",
+              "de": "Die bekannten Risiken lassen sich erläutern. Wie sich die Teilnahme im Einzelfall auswirkt, steht jedoch nicht fest.",
+              "en": "Known risks can be explained, but the effect on an individual participant is uncertain."
             },
             {
-              "ko": "초기 부작용이 가벼우므로 장기 부작용도 모두 알려졌어요.",
-              "de": "Weil frühe Nebenwirkungen mild sind, sind auch alle Langzeitfolgen bekannt.",
-              "en": "Mild early side effects mean all long-term effects are known."
+              "ko": "설명서를 보면 개인에게 어떤 영향이 있을지 확실히 알 수 있어요.",
+              "de": "Aus der Information geht sicher hervor, wie sich die Teilnahme im Einzelfall auswirkt.",
+              "en": "The information sheet establishes exactly how participation will affect each individual."
             },
             {
-              "ko": "연구를 거절하면 기존 치료도 선택할 수 없어요.",
-              "de": "Bei Ablehnung der Studie steht auch die bisherige Behandlung nicht mehr offen.",
-              "en": "Declining the study removes the option of existing treatment."
+              "ko": "참여를 시작해야 중단 절차를 물어볼 수 있어요.",
+              "de": "Nach dem Ausstiegsverfahren kann man sich erst nach Beginn der Teilnahme erkundigen.",
+              "en": "Participants can ask about withdrawal procedures only after joining."
             }
           ],
           "correctIndex": 0
@@ -22850,34 +22850,34 @@
           "type": "choice",
           "skill": "response",
           "prompt": {
-            "ko": "대화를 들은 사람이 “초기 부작용이 가벼우므로 장기 부작용도 모두 알려졌어요.”라고 정리했다고 해 보세요. 원래 대화의 조건과 의도를 지키며 바로잡는 응답은 무엇인가요?",
-            "de": "Stell dir vor, jemand fasst das Gespräch so zusammen: „Weil frühe Nebenwirkungen mild sind, sind auch alle Langzeitfolgen bekannt.“ Welche Antwort korrigiert das und wahrt die ursprünglichen Bedingungen und Absichten?",
-            "en": "Imagine someone summarizes the conversation as follows: “Mild early side effects mean all long-term effects are known.” Which response corrects this while preserving the original conditions and intentions?"
+            "ko": "대화를 들은 사람이 “설명서를 보면 개인에게 어떤 영향이 있을지 확실히 알 수 있어요.”라고 정리했다고 해 보세요. 원래 대화의 조건과 의도를 지키며 바로잡는 응답은 무엇인가요?",
+            "de": "Stell dir vor, jemand fasst das Gespräch so zusammen: „Aus der Information geht sicher hervor, wie sich die Teilnahme im Einzelfall auswirkt.“ Welche Antwort korrigiert das und wahrt die ursprünglichen Bedingungen und Absichten?",
+            "en": "Imagine someone summarizes the conversation as follows: “The information sheet establishes exactly how participation will affect each individual.” Which response corrects this while preserving the original conditions and intentions?"
           },
           "explanation": {
-            "ko": "근거는 “네. 가능한 선택지는 현재 건강 상태와 연구 기준을 함께 봐야 합니다. 담당 의료진에게 문의할 방법을 안내해 드리겠습니다.”예요. 따라서 “초기 부작용 정보만으로 장기 안전성을 확정할 수 없어요.”가 맞아요. “초기 부작용이 가벼우므로 장기 부작용도 모두 알려졌어요.”와 “연구를 거절하면 기존 치료도 선택할 수 없어요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „네. 가능한 선택지는 현재 건강 상태와 연구 기준을 함께 봐야 합니다. 담당 의료진에게 문의할 방법을 안내해 드리겠습니다.“ (Ja. Welche Optionen möglich sind, hängt von Ihrem aktuellen Gesundheitszustand und den Studienkriterien ab. Ich erkläre Ihnen, wie Sie Ihr Behandlungsteam dazu erreichen können.). Daraus folgt: Frühe Angaben zu Nebenwirkungen belegen noch keine langfristige Sicherheit. Die Alternativen „Weil frühe Nebenwirkungen mild sind, sind auch alle Langzeitfolgen bekannt.“ und „Bei Ablehnung der Studie steht auch die bisherige Behandlung nicht mehr offen.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
-            "en": "The evidence is “네. 가능한 선택지는 현재 건강 상태와 연구 기준을 함께 봐야 합니다. 담당 의료진에게 문의할 방법을 안내해 드리겠습니다.” (Yes. Which options are possible depends on your current health and the study criteria. I'll explain how to contact your care team about them.). This supports: Early side-effect findings do not establish long-term safety. The alternatives “Mild early side effects mean all long-term effects are known.” and “Declining the study removes the option of existing treatment.” change the distinction or condition in the dialogue."
+            "ko": "근거는 “알려진 위험과 아직 확인되지 않은 점은 동의 설명서와 함께 안내해 드릴 수 있습니다. 다만 개인에게 어떤 영향이 있을지는 단정할 수 없습니다.”예요. 따라서 “알려진 위험을 설명해도 개인에게 미칠 영향은 단정할 수 없어요.”가 맞아요. “설명서를 보면 개인에게 어떤 영향이 있을지 확실히 알 수 있어요.”와 “참여를 시작해야 중단 절차를 물어볼 수 있어요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
+            "de": "Der Beleg lautet: „알려진 위험과 아직 확인되지 않은 점은 동의 설명서와 함께 안내해 드릴 수 있습니다. 다만 개인에게 어떤 영향이 있을지는 단정할 수 없습니다.“ (Bekannte Risiken und noch ungeklärte Punkte können wir anhand der Einwilligungsunterlagen besprechen. Welche Auswirkungen die Teilnahme für Sie persönlich hat, lässt sich jedoch nicht sicher vorhersagen.). Daraus folgt: Die bekannten Risiken lassen sich erläutern. Wie sich die Teilnahme im Einzelfall auswirkt, steht jedoch nicht fest. Die Alternativen „Aus der Information geht sicher hervor, wie sich die Teilnahme im Einzelfall auswirkt.“ und „Nach dem Ausstiegsverfahren kann man sich erst nach Beginn der Teilnahme erkundigen.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "en": "The evidence is “알려진 위험과 아직 확인되지 않은 점은 동의 설명서와 함께 안내해 드릴 수 있습니다. 다만 개인에게 어떤 영향이 있을지는 단정할 수 없습니다.” (We can discuss known risks and unresolved questions using the consent materials. We cannot, however, predict with certainty what taking part will mean for you personally.). This supports: Known risks can be explained, but the effect on an individual participant is uncertain. The alternatives “The information sheet establishes exactly how participation will affect each individual.” and “Participants can ask about withdrawal procedures only after joining.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
             "c1_w10_clinical"
           ],
-          "evidenceKo": "네. 가능한 선택지는 현재 건강 상태와 연구 기준을 함께 봐야 합니다. 담당 의료진에게 문의할 방법을 안내해 드리겠습니다.",
+          "evidenceKo": "알려진 위험과 아직 확인되지 않은 점은 동의 설명서와 함께 안내해 드릴 수 있습니다. 다만 개인에게 어떤 영향이 있을지는 단정할 수 없습니다.",
           "options": [
             {
-              "ko": "초기 부작용 정보만으로 장기 안전성을 확정할 수 없어요.",
-              "de": "Frühe Angaben zu Nebenwirkungen belegen noch keine langfristige Sicherheit.",
-              "en": "Early side-effect findings do not establish long-term safety."
+              "ko": "알려진 위험을 설명해도 개인에게 미칠 영향은 단정할 수 없어요.",
+              "de": "Die bekannten Risiken lassen sich erläutern. Wie sich die Teilnahme im Einzelfall auswirkt, steht jedoch nicht fest.",
+              "en": "Known risks can be explained, but the effect on an individual participant is uncertain."
             },
             {
-              "ko": "초기 부작용이 가벼우므로 장기 부작용도 모두 알려졌어요.",
-              "de": "Weil frühe Nebenwirkungen mild sind, sind auch alle Langzeitfolgen bekannt.",
-              "en": "Mild early side effects mean all long-term effects are known."
+              "ko": "설명서를 보면 개인에게 어떤 영향이 있을지 확실히 알 수 있어요.",
+              "de": "Aus der Information geht sicher hervor, wie sich die Teilnahme im Einzelfall auswirkt.",
+              "en": "The information sheet establishes exactly how participation will affect each individual."
             },
             {
-              "ko": "연구를 거절하면 기존 치료도 선택할 수 없어요.",
-              "de": "Bei Ablehnung der Studie steht auch die bisherige Behandlung nicht mehr offen.",
-              "en": "Declining the study removes the option of existing treatment."
+              "ko": "참여를 시작해야 중단 절차를 물어볼 수 있어요.",
+              "de": "Nach dem Ausstiegsverfahren kann man sich erst nach Beginn der Teilnahme erkundigen.",
+              "en": "Participants can ask about withdrawal procedures only after joining."
             }
           ],
           "correctIndex": 0
@@ -25277,7 +25277,7 @@
             },
             {
               "ko": "세대라는 구분이 설명력을 갖는 부분은 있지만 자산과 소득의 차이까지 대신 설명하지는 못합니다.",
-              "de": "Die Generationenkategorie erklärt einen Teil des Konflikts, ersetzt aber nicht die Unterschiede bei Vermögen und Einkommen.",
+              "de": "Die Einteilung nach Generationen erklärt einen Teil des Konflikts, erfasst aber die Unterschiede bei Vermögen und Einkommen nicht.",
               "en": "Generational categories explain part of the conflict, but cannot stand in for differences in wealth and income."
             },
             {
@@ -25294,8 +25294,8 @@
           "skill": "sentence",
           "prompt": {
             "ko": "들은 대사의 어절을 같은 순서로 놓으세요.",
-            "de": "Ordne die Wörter genau wie in der Aufnahme. Bedeutung: Wir können das Alter beibehalten, aber Vermögenshöhe, laufendes Einkommen und Eigennutzung mitzeigen.",
-            "en": "Put the words in the same order as the recording. Meaning: Keep age, but also show asset size, current income, and whether the home is owner-occupied."
+            "de": "Ordne die Wörter genau wie in der Aufnahme. Bedeutung: Wenn wir das Alter weiterhin angeben und zusätzlich Vermögen, laufendes Einkommen und Eigennutzung ausweisen, werden auch die Grenzen dieser Betrachtungsweise deutlich.",
+            "en": "Put the words in the same order as the recording. Meaning: Keeping age in the comparison while also showing assets, current income and owner-occupancy reveals the limits of that framing."
           },
           "explanation": {
             "ko": "이 과제는 들은 어순을 재현해요: “연령은 유지하되 자산 규모, 현재 소득, 실거주 여부를 함께 보여 주면 프레임의 한계도 드러납니다.”. 뜻이 비슷한 다른 문장을 만드는 과제는 아니에요.",
@@ -25415,8 +25415,8 @@
           },
           "explanation": {
             "ko": "들은 말은 “초기 연구에서 위험이 절반으로 줄었다고 설명하면 핵심이 잘 전달될 겁니다.”예요. 다른 선택지는 이 장면의 다른 대사로, 지금 들은 말과 내용이나 화행이 달라요.",
-            "de": "Zu hören ist „초기 연구에서 위험이 절반으로 줄었다고 설명하면 핵심이 잘 전달될 겁니다.“: Wenn wir sagen, das Risiko habe sich in der ersten Studie halbiert, ist der Nutzen leicht verständlich. Die anderen Optionen geben andere Äußerungen dieser Szene wieder, mit anderem Inhalt oder anderer Gesprächsfunktion.",
-            "en": "The line is “초기 연구에서 위험이 절반으로 줄었다고 설명하면 핵심이 잘 전달될 겁니다.”: Saying the early study cut risk in half would communicate the benefit clearly. The other options represent different turns in this scene, with different content or conversational functions."
+            "de": "Zu hören ist „초기 연구에서 위험이 절반으로 줄었다고 설명하면 핵심이 잘 전달될 겁니다.“: Wenn wir erklären, dass sich das Risiko in der frühen Studie halbiert hat, wird die Kernaussage deutlich. Die anderen Optionen geben andere Äußerungen dieser Szene wieder, mit anderem Inhalt oder anderer Gesprächsfunktion.",
+            "en": "The line is “초기 연구에서 위험이 절반으로 줄었다고 설명하면 핵심이 잘 전달될 겁니다.”: Saying that the risk was halved in the early study would get the main point across. The other options represent different turns in this scene, with different content or conversational functions."
           },
           "sourceIds": [
             "medical_uncertainty_consent"
@@ -25426,8 +25426,8 @@
           "options": [
             {
               "ko": "초기 연구에서 위험이 절반으로 줄었다고 설명하면 핵심이 잘 전달될 겁니다.",
-              "de": "Wenn wir sagen, das Risiko habe sich in der ersten Studie halbiert, ist der Nutzen leicht verständlich.",
-              "en": "Saying the early study cut risk in half would communicate the benefit clearly."
+              "de": "Wenn wir erklären, dass sich das Risiko in der frühen Studie halbiert hat, wird die Kernaussage deutlich.",
+              "en": "Saying that the risk was halved in the early study would get the main point across."
             },
             {
               "ko": "효과가 있을 가능성과 아직 모르는 범위를 같은 무게로 설명해야 합니다.",
@@ -27533,9 +27533,9 @@
             "en": "Which interpretation preserves the conditions and intentions in the conversation?"
           },
           "explanation": {
-            "ko": "근거는 “네. 청구의 종류와 손해 및 상대방을 안 시점 등을 확인해야 판단할 수 있습니다.”예요. 따라서 “이 대화에서는 알게 된 시점과 그 증거가 예외 검토의 핵심이에요.”가 맞아요. “사고 날짜만으로 예외 가능성까지 모두 배제돼요.”와 “몰랐다고 말하면 날짜를 입증할 서류는 필요 없어요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „네. 청구의 종류와 손해 및 상대방을 안 시점 등을 확인해야 판단할 수 있습니다.“ (Ja. Wir müssen unter anderem klären, um welchen Anspruch es geht und wann Sie vom Schaden und der verantwortlichen Person erfahren haben.). Daraus folgt: In diesem Gespräch sind der Zeitpunkt der Kenntnis und sein Nachweis für die Ausnahmeprüfung entscheidend. Die Alternativen „Das Unfalldatum allein schließt jede Ausnahme aus.“ und „Die Aussage, nichts gewusst zu haben, ersetzt jeden Datumsnachweis.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
-            "en": "The evidence is “네. 청구의 종류와 손해 및 상대방을 안 시점 등을 확인해야 판단할 수 있습니다.” (Yes. We need to establish the type of claim and when you learned of the harm and the responsible party before assessing it.). This supports: In this dialogue, when the facts became known and proof of that date matter to reviewing the exception. The alternatives “The accident date alone rules out every exception.” and “Saying the facts were unknown removes the need for dated evidence.” change the distinction or condition in the dialogue."
+            "ko": "근거는 “네. 청구의 종류와 손해 및 상대방을 안 시점 등을 확인해야 판단할 수 있습니다.”예요. 따라서 “청구 종류와 손해 및 상대방을 안 시점에 관한 자료가 있어야 판단할 수 있어요.”가 맞아요. “사고 날짜만으로 예외 가능성까지 모두 배제돼요.”와 “몰랐다고 말하면 날짜를 입증할 서류는 필요 없어요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
+            "de": "Der Beleg lautet: „네. 청구의 종류와 손해 및 상대방을 안 시점 등을 확인해야 판단할 수 있습니다.“ (Ja. Wir müssen unter anderem klären, um welchen Anspruch es geht und wann Sie vom Schaden und der verantwortlichen Person erfahren haben.). Daraus folgt: Für die Beurteilung braucht man die Art des Anspruchs und Angaben dazu, wann der Schaden und die Gegenseite bekannt wurden. Die Alternativen „Das Unfalldatum allein schließt jede Ausnahme aus.“ und „Die Aussage, nichts gewusst zu haben, ersetzt jeden Datumsnachweis.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "en": "The evidence is “네. 청구의 종류와 손해 및 상대방을 안 시점 등을 확인해야 판단할 수 있습니다.” (Yes. We need to establish the type of claim and when you learned of the harm and the responsible party before assessing it.). This supports: Assessing the claim requires its type and evidence of when the loss and the other party became known. The alternatives “The accident date alone rules out every exception.” and “Saying the facts were unknown removes the need for dated evidence.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
             "c2_w10_limitation"
@@ -27543,9 +27543,9 @@
           "evidenceKo": "네. 청구의 종류와 손해 및 상대방을 안 시점 등을 확인해야 판단할 수 있습니다.",
           "options": [
             {
-              "ko": "이 대화에서는 알게 된 시점과 그 증거가 예외 검토의 핵심이에요.",
-              "de": "In diesem Gespräch sind der Zeitpunkt der Kenntnis und sein Nachweis für die Ausnahmeprüfung entscheidend.",
-              "en": "In this dialogue, when the facts became known and proof of that date matter to reviewing the exception."
+              "ko": "청구 종류와 손해 및 상대방을 안 시점에 관한 자료가 있어야 판단할 수 있어요.",
+              "de": "Für die Beurteilung braucht man die Art des Anspruchs und Angaben dazu, wann der Schaden und die Gegenseite bekannt wurden.",
+              "en": "Assessing the claim requires its type and evidence of when the loss and the other party became known."
             },
             {
               "ko": "사고 날짜만으로 예외 가능성까지 모두 배제돼요.",
@@ -27629,9 +27629,9 @@
             "en": "Imagine someone summarizes the conversation as follows: “The accident date alone rules out every exception.” Which response corrects this while preserving the original conditions and intentions?"
           },
           "explanation": {
-            "ko": "근거는 “네. 청구의 종류와 손해 및 상대방을 안 시점 등을 확인해야 판단할 수 있습니다.”예요. 따라서 “이 대화에서는 알게 된 시점과 그 증거가 예외 검토의 핵심이에요.”가 맞아요. “사고 날짜만으로 예외 가능성까지 모두 배제돼요.”와 “몰랐다고 말하면 날짜를 입증할 서류는 필요 없어요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „네. 청구의 종류와 손해 및 상대방을 안 시점 등을 확인해야 판단할 수 있습니다.“ (Ja. Wir müssen unter anderem klären, um welchen Anspruch es geht und wann Sie vom Schaden und der verantwortlichen Person erfahren haben.). Daraus folgt: In diesem Gespräch sind der Zeitpunkt der Kenntnis und sein Nachweis für die Ausnahmeprüfung entscheidend. Die Alternativen „Das Unfalldatum allein schließt jede Ausnahme aus.“ und „Die Aussage, nichts gewusst zu haben, ersetzt jeden Datumsnachweis.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
-            "en": "The evidence is “네. 청구의 종류와 손해 및 상대방을 안 시점 등을 확인해야 판단할 수 있습니다.” (Yes. We need to establish the type of claim and when you learned of the harm and the responsible party before assessing it.). This supports: In this dialogue, when the facts became known and proof of that date matter to reviewing the exception. The alternatives “The accident date alone rules out every exception.” and “Saying the facts were unknown removes the need for dated evidence.” change the distinction or condition in the dialogue."
+            "ko": "근거는 “네. 청구의 종류와 손해 및 상대방을 안 시점 등을 확인해야 판단할 수 있습니다.”예요. 따라서 “청구 종류와 손해 및 상대방을 안 시점에 관한 자료가 있어야 판단할 수 있어요.”가 맞아요. “사고 날짜만으로 예외 가능성까지 모두 배제돼요.”와 “몰랐다고 말하면 날짜를 입증할 서류는 필요 없어요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
+            "de": "Der Beleg lautet: „네. 청구의 종류와 손해 및 상대방을 안 시점 등을 확인해야 판단할 수 있습니다.“ (Ja. Wir müssen unter anderem klären, um welchen Anspruch es geht und wann Sie vom Schaden und der verantwortlichen Person erfahren haben.). Daraus folgt: Für die Beurteilung braucht man die Art des Anspruchs und Angaben dazu, wann der Schaden und die Gegenseite bekannt wurden. Die Alternativen „Das Unfalldatum allein schließt jede Ausnahme aus.“ und „Die Aussage, nichts gewusst zu haben, ersetzt jeden Datumsnachweis.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "en": "The evidence is “네. 청구의 종류와 손해 및 상대방을 안 시점 등을 확인해야 판단할 수 있습니다.” (Yes. We need to establish the type of claim and when you learned of the harm and the responsible party before assessing it.). This supports: Assessing the claim requires its type and evidence of when the loss and the other party became known. The alternatives “The accident date alone rules out every exception.” and “Saying the facts were unknown removes the need for dated evidence.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
             "c2_w10_limitation"
@@ -27639,9 +27639,9 @@
           "evidenceKo": "네. 청구의 종류와 손해 및 상대방을 안 시점 등을 확인해야 판단할 수 있습니다.",
           "options": [
             {
-              "ko": "이 대화에서는 알게 된 시점과 그 증거가 예외 검토의 핵심이에요.",
-              "de": "In diesem Gespräch sind der Zeitpunkt der Kenntnis und sein Nachweis für die Ausnahmeprüfung entscheidend.",
-              "en": "In this dialogue, when the facts became known and proof of that date matter to reviewing the exception."
+              "ko": "청구 종류와 손해 및 상대방을 안 시점에 관한 자료가 있어야 판단할 수 있어요.",
+              "de": "Für die Beurteilung braucht man die Art des Anspruchs und Angaben dazu, wann der Schaden und die Gegenseite bekannt wurden.",
+              "en": "Assessing the claim requires its type and evidence of when the loss and the other party became known."
             },
             {
               "ko": "사고 날짜만으로 예외 가능성까지 모두 배제돼요.",
@@ -27687,9 +27687,9 @@
             "en": "Which interpretation preserves the conditions and intentions in the conversation?"
           },
           "explanation": {
-            "ko": "근거는 “저는 시설 관리 담당자입니다. 먼저 배관의 관리 주체를 확인하겠습니다.”예요. 따라서 “경계만 따지기보다 배관 소유를 확인해 담당을 찾으려 해요.”가 맞아요. “행정 구역이 정해지면 배관 소유를 확인할 필요가 없어요.”와 “두 부서가 거절했으므로 더는 담당을 확인하지 않아요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „저는 시설 관리 담당자입니다. 먼저 배관의 관리 주체를 확인하겠습니다.“ (Ich bin für die Anlagenverwaltung zuständig. Ich prüfe zuerst, wer die Leitung verwaltet.). Daraus folgt: Statt nur Gebietsgrenzen zu diskutieren, wird die Zuständigkeit über das Eigentum an der Leitung geklärt. Die Alternativen „Bei bekannter Gebietsgrenze muss das Eigentum an der Leitung nicht geprüft werden.“ und „Nach zwei Ablehnungen wird die Zuständigkeit nicht weiter geklärt.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
-            "en": "The evidence is “저는 시설 관리 담당자입니다. 먼저 배관의 관리 주체를 확인하겠습니다.” (I'm responsible for facilities management. I'll first check who manages the pipe.). This supports: They seek to establish responsibility by checking pipe ownership rather than only district boundaries. The alternatives “Knowing the district boundary removes the need to check pipe ownership.” and “After two refusals, responsibility will no longer be investigated.” change the distinction or condition in the dialogue."
+            "ko": "근거는 “저는 시설 관리 담당자입니다. 먼저 배관의 관리 주체를 확인하겠습니다.”예요. 따라서 “구역 경계만 보지 않고 어느 기관이 배관을 관리하는지 확인해요.”가 맞아요. “구역 경계만 알면 배관 관리 주체는 확인하지 않아도 돼요.”와 “두 부서가 거절했으므로 더는 담당을 확인하지 않아요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
+            "de": "Der Beleg lautet: „저는 시설 관리 담당자입니다. 먼저 배관의 관리 주체를 확인하겠습니다.“ (Ich bin für die Anlagenverwaltung zuständig. Ich prüfe zuerst, wer die Leitung verwaltet.). Daraus folgt: Neben der Gebietsgrenze wird geprüft, welche Stelle die Leitung betreut. Die Alternativen „Wenn die Gebietsgrenze bekannt ist, muss die für die Leitung zuständige Stelle nicht geprüft werden.“ und „Nach zwei Ablehnungen wird die Zuständigkeit nicht weiter geklärt.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "en": "The evidence is “저는 시설 관리 담당자입니다. 먼저 배관의 관리 주체를 확인하겠습니다.” (I'm responsible for facilities management. I'll first check who manages the pipe.). This supports: They will check which agency manages the pipe as well as considering the district boundary. The alternatives “Knowing the district boundary makes it unnecessary to check who manages the pipe.” and “After two refusals, responsibility will no longer be investigated.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
             "c2_w10_jurisdiction"
@@ -27697,14 +27697,14 @@
           "evidenceKo": "저는 시설 관리 담당자입니다. 먼저 배관의 관리 주체를 확인하겠습니다.",
           "options": [
             {
-              "ko": "경계만 따지기보다 배관 소유를 확인해 담당을 찾으려 해요.",
-              "de": "Statt nur Gebietsgrenzen zu diskutieren, wird die Zuständigkeit über das Eigentum an der Leitung geklärt.",
-              "en": "They seek to establish responsibility by checking pipe ownership rather than only district boundaries."
+              "ko": "구역 경계만 보지 않고 어느 기관이 배관을 관리하는지 확인해요.",
+              "de": "Neben der Gebietsgrenze wird geprüft, welche Stelle die Leitung betreut.",
+              "en": "They will check which agency manages the pipe as well as considering the district boundary."
             },
             {
-              "ko": "행정 구역이 정해지면 배관 소유를 확인할 필요가 없어요.",
-              "de": "Bei bekannter Gebietsgrenze muss das Eigentum an der Leitung nicht geprüft werden.",
-              "en": "Knowing the district boundary removes the need to check pipe ownership."
+              "ko": "구역 경계만 알면 배관 관리 주체는 확인하지 않아도 돼요.",
+              "de": "Wenn die Gebietsgrenze bekannt ist, muss die für die Leitung zuständige Stelle nicht geprüft werden.",
+              "en": "Knowing the district boundary makes it unnecessary to check who manages the pipe."
             },
             {
               "ko": "두 부서가 거절했으므로 더는 담당을 확인하지 않아요.",
@@ -27778,14 +27778,14 @@
           "type": "choice",
           "skill": "response",
           "prompt": {
-            "ko": "대화를 들은 사람이 “행정 구역이 정해지면 배관 소유를 확인할 필요가 없어요.”라고 정리했다고 해 보세요. 원래 대화의 조건과 의도를 지키며 바로잡는 응답은 무엇인가요?",
-            "de": "Stell dir vor, jemand fasst das Gespräch so zusammen: „Bei bekannter Gebietsgrenze muss das Eigentum an der Leitung nicht geprüft werden.“ Welche Antwort korrigiert das und wahrt die ursprünglichen Bedingungen und Absichten?",
-            "en": "Imagine someone summarizes the conversation as follows: “Knowing the district boundary removes the need to check pipe ownership.” Which response corrects this while preserving the original conditions and intentions?"
+            "ko": "대화를 들은 사람이 “구역 경계만 알면 배관 관리 주체는 확인하지 않아도 돼요.”라고 정리했다고 해 보세요. 원래 대화의 조건과 의도를 지키며 바로잡는 응답은 무엇인가요?",
+            "de": "Stell dir vor, jemand fasst das Gespräch so zusammen: „Wenn die Gebietsgrenze bekannt ist, muss die für die Leitung zuständige Stelle nicht geprüft werden.“ Welche Antwort korrigiert das und wahrt die ursprünglichen Bedingungen und Absichten?",
+            "en": "Imagine someone summarizes the conversation as follows: “Knowing the district boundary makes it unnecessary to check who manages the pipe.” Which response corrects this while preserving the original conditions and intentions?"
           },
           "explanation": {
-            "ko": "근거는 “저는 시설 관리 담당자입니다. 먼저 배관의 관리 주체를 확인하겠습니다.”예요. 따라서 “경계만 따지기보다 배관 소유를 확인해 담당을 찾으려 해요.”가 맞아요. “행정 구역이 정해지면 배관 소유를 확인할 필요가 없어요.”와 “두 부서가 거절했으므로 더는 담당을 확인하지 않아요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „저는 시설 관리 담당자입니다. 먼저 배관의 관리 주체를 확인하겠습니다.“ (Ich bin für die Anlagenverwaltung zuständig. Ich prüfe zuerst, wer die Leitung verwaltet.). Daraus folgt: Statt nur Gebietsgrenzen zu diskutieren, wird die Zuständigkeit über das Eigentum an der Leitung geklärt. Die Alternativen „Bei bekannter Gebietsgrenze muss das Eigentum an der Leitung nicht geprüft werden.“ und „Nach zwei Ablehnungen wird die Zuständigkeit nicht weiter geklärt.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
-            "en": "The evidence is “저는 시설 관리 담당자입니다. 먼저 배관의 관리 주체를 확인하겠습니다.” (I'm responsible for facilities management. I'll first check who manages the pipe.). This supports: They seek to establish responsibility by checking pipe ownership rather than only district boundaries. The alternatives “Knowing the district boundary removes the need to check pipe ownership.” and “After two refusals, responsibility will no longer be investigated.” change the distinction or condition in the dialogue."
+            "ko": "근거는 “저는 시설 관리 담당자입니다. 먼저 배관의 관리 주체를 확인하겠습니다.”예요. 따라서 “구역 경계만 보지 않고 어느 기관이 배관을 관리하는지 확인해요.”가 맞아요. “구역 경계만 알면 배관 관리 주체는 확인하지 않아도 돼요.”와 “두 부서가 거절했으므로 더는 담당을 확인하지 않아요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
+            "de": "Der Beleg lautet: „저는 시설 관리 담당자입니다. 먼저 배관의 관리 주체를 확인하겠습니다.“ (Ich bin für die Anlagenverwaltung zuständig. Ich prüfe zuerst, wer die Leitung verwaltet.). Daraus folgt: Neben der Gebietsgrenze wird geprüft, welche Stelle die Leitung betreut. Die Alternativen „Wenn die Gebietsgrenze bekannt ist, muss die für die Leitung zuständige Stelle nicht geprüft werden.“ und „Nach zwei Ablehnungen wird die Zuständigkeit nicht weiter geklärt.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "en": "The evidence is “저는 시설 관리 담당자입니다. 먼저 배관의 관리 주체를 확인하겠습니다.” (I'm responsible for facilities management. I'll first check who manages the pipe.). This supports: They will check which agency manages the pipe as well as considering the district boundary. The alternatives “Knowing the district boundary makes it unnecessary to check who manages the pipe.” and “After two refusals, responsibility will no longer be investigated.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
             "c2_w10_jurisdiction"
@@ -27793,14 +27793,14 @@
           "evidenceKo": "저는 시설 관리 담당자입니다. 먼저 배관의 관리 주체를 확인하겠습니다.",
           "options": [
             {
-              "ko": "경계만 따지기보다 배관 소유를 확인해 담당을 찾으려 해요.",
-              "de": "Statt nur Gebietsgrenzen zu diskutieren, wird die Zuständigkeit über das Eigentum an der Leitung geklärt.",
-              "en": "They seek to establish responsibility by checking pipe ownership rather than only district boundaries."
+              "ko": "구역 경계만 보지 않고 어느 기관이 배관을 관리하는지 확인해요.",
+              "de": "Neben der Gebietsgrenze wird geprüft, welche Stelle die Leitung betreut.",
+              "en": "They will check which agency manages the pipe as well as considering the district boundary."
             },
             {
-              "ko": "행정 구역이 정해지면 배관 소유를 확인할 필요가 없어요.",
-              "de": "Bei bekannter Gebietsgrenze muss das Eigentum an der Leitung nicht geprüft werden.",
-              "en": "Knowing the district boundary removes the need to check pipe ownership."
+              "ko": "구역 경계만 알면 배관 관리 주체는 확인하지 않아도 돼요.",
+              "de": "Wenn die Gebietsgrenze bekannt ist, muss die für die Leitung zuständige Stelle nicht geprüft werden.",
+              "en": "Knowing the district boundary makes it unnecessary to check who manages the pipe."
             },
             {
               "ko": "두 부서가 거절했으므로 더는 담당을 확인하지 않아요.",
@@ -27900,8 +27900,8 @@
             },
             {
               "ko": "우리가 처음에 공동 대표를 전제로 시작했는데 그 부분을 놓쳤네.",
-              "de": "Wir sind doch ursprünglich als gleichberechtigte Mitgründer gestartet. Da haben wir etwas aus den Augen verloren.",
-              "en": "We started on the premise of being equal co-founders, and we overlooked exactly that part."
+              "de": "Wir sind doch mit dem Gedanken gestartet, das Unternehmen gemeinsam zu leiten. Das haben wir aus den Augen verloren.",
+              "en": "We started from the premise that we'd lead the company together, and that's exactly what we've overlooked."
             }
           ],
           "correctIndex": 0
@@ -27995,9 +27995,9 @@
             "en": "Which interpretation preserves the conditions and intentions in the conversation?"
           },
           "explanation": {
-            "ko": "근거는 “판정 실수였습니다. 규정과 판매 내역을 다시 확인해 정지 여부를 판단하겠습니다.”예요. 따라서 “이 장면에서는 상업 이용에 대한 판정 실수를 인정하고 조치를 바꿔요.”가 맞아요. “팬덤 규모가 작아서 계정 정지 기준이 적용되지 않아요.”와 “상업적 판매도 경고만으로 충분하다는 판정을 유지해요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „판정 실수였습니다. 규정과 판매 내역을 다시 확인해 정지 여부를 판단하겠습니다.“ (Das war ein Fehler bei der Prüfung. Wir sehen uns die Regeln und die Verkaufsbelege erneut an, bevor wir über eine Sperrung entscheiden.). Daraus folgt: In dieser Szene wird ein Fehlurteil zur kommerziellen Nutzung eingeräumt und die Maßnahme geändert. Die Alternativen „Wegen der kleinen Fangemeinde gilt die Sperrregel nicht.“ und „Die Entscheidung bleibt bestehen, dass auch beim Verkauf eine Warnung genügt.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
-            "en": "The evidence is “판정 실수였습니다. 규정과 판매 내역을 다시 확인해 정지 여부를 판단하겠습니다.” (We made a mistake in the review. We'll check the rules and sales records again before deciding whether to suspend the account.). This supports: In this scene, a mistaken ruling about commercial use is acknowledged and the action is changed. The alternatives “The small fandom means the suspension rule does not apply.” and “The ruling that a warning is sufficient even for sales remains unchanged.” change the distinction or condition in the dialogue."
+            "ko": "근거는 “판정 실수였습니다. 규정과 판매 내역을 다시 확인해 정지 여부를 판단하겠습니다.”예요. 따라서 “기존 판정의 오류를 인정하고 규정과 판매 내역을 확인한 뒤 정지 여부를 결정해요.”가 맞아요. “팬덤 규모가 작아서 계정 정지 기준이 적용되지 않아요.”와 “상업적 판매도 경고만으로 충분하다는 판정을 유지해요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
+            "de": "Der Beleg lautet: „판정 실수였습니다. 규정과 판매 내역을 다시 확인해 정지 여부를 판단하겠습니다.“ (Das war ein Fehler bei der Prüfung. Wir sehen uns die Regeln und die Verkaufsbelege erneut an, bevor wir über eine Sperrung entscheiden.). Daraus folgt: Das frühere Fehlurteil wird eingeräumt. Vor der Entscheidung über eine Sperre werden Regeln und Verkaufsverlauf geprüft. Die Alternativen „Wegen der kleinen Fangemeinde gilt die Sperrregel nicht.“ und „Die Entscheidung bleibt bestehen, dass auch beim Verkauf eine Warnung genügt.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "en": "The evidence is “판정 실수였습니다. 규정과 판매 내역을 다시 확인해 정지 여부를 판단하겠습니다.” (We made a mistake in the review. We'll check the rules and sales records again before deciding whether to suspend the account.). This supports: They acknowledge the earlier error and will check the rules and sales records before deciding whether to suspend the account. The alternatives “The small fandom means the suspension rule does not apply.” and “The ruling that a warning is sufficient even for sales remains unchanged.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
             "c2_w10_fandom"
@@ -28005,9 +28005,9 @@
           "evidenceKo": "판정 실수였습니다. 규정과 판매 내역을 다시 확인해 정지 여부를 판단하겠습니다.",
           "options": [
             {
-              "ko": "이 장면에서는 상업 이용에 대한 판정 실수를 인정하고 조치를 바꿔요.",
-              "de": "In dieser Szene wird ein Fehlurteil zur kommerziellen Nutzung eingeräumt und die Maßnahme geändert.",
-              "en": "In this scene, a mistaken ruling about commercial use is acknowledged and the action is changed."
+              "ko": "기존 판정의 오류를 인정하고 규정과 판매 내역을 확인한 뒤 정지 여부를 결정해요.",
+              "de": "Das frühere Fehlurteil wird eingeräumt. Vor der Entscheidung über eine Sperre werden Regeln und Verkaufsverlauf geprüft.",
+              "en": "They acknowledge the earlier error and will check the rules and sales records before deciding whether to suspend the account."
             },
             {
               "ko": "팬덤 규모가 작아서 계정 정지 기준이 적용되지 않아요.",
@@ -28091,9 +28091,9 @@
             "en": "Imagine someone summarizes the conversation as follows: “The small fandom means the suspension rule does not apply.” Which response corrects this while preserving the original conditions and intentions?"
           },
           "explanation": {
-            "ko": "근거는 “판정 실수였습니다. 규정과 판매 내역을 다시 확인해 정지 여부를 판단하겠습니다.”예요. 따라서 “이 장면에서는 상업 이용에 대한 판정 실수를 인정하고 조치를 바꿔요.”가 맞아요. “팬덤 규모가 작아서 계정 정지 기준이 적용되지 않아요.”와 “상업적 판매도 경고만으로 충분하다는 판정을 유지해요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „판정 실수였습니다. 규정과 판매 내역을 다시 확인해 정지 여부를 판단하겠습니다.“ (Das war ein Fehler bei der Prüfung. Wir sehen uns die Regeln und die Verkaufsbelege erneut an, bevor wir über eine Sperrung entscheiden.). Daraus folgt: In dieser Szene wird ein Fehlurteil zur kommerziellen Nutzung eingeräumt und die Maßnahme geändert. Die Alternativen „Wegen der kleinen Fangemeinde gilt die Sperrregel nicht.“ und „Die Entscheidung bleibt bestehen, dass auch beim Verkauf eine Warnung genügt.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
-            "en": "The evidence is “판정 실수였습니다. 규정과 판매 내역을 다시 확인해 정지 여부를 판단하겠습니다.” (We made a mistake in the review. We'll check the rules and sales records again before deciding whether to suspend the account.). This supports: In this scene, a mistaken ruling about commercial use is acknowledged and the action is changed. The alternatives “The small fandom means the suspension rule does not apply.” and “The ruling that a warning is sufficient even for sales remains unchanged.” change the distinction or condition in the dialogue."
+            "ko": "근거는 “판정 실수였습니다. 규정과 판매 내역을 다시 확인해 정지 여부를 판단하겠습니다.”예요. 따라서 “기존 판정의 오류를 인정하고 규정과 판매 내역을 확인한 뒤 정지 여부를 결정해요.”가 맞아요. “팬덤 규모가 작아서 계정 정지 기준이 적용되지 않아요.”와 “상업적 판매도 경고만으로 충분하다는 판정을 유지해요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
+            "de": "Der Beleg lautet: „판정 실수였습니다. 규정과 판매 내역을 다시 확인해 정지 여부를 판단하겠습니다.“ (Das war ein Fehler bei der Prüfung. Wir sehen uns die Regeln und die Verkaufsbelege erneut an, bevor wir über eine Sperrung entscheiden.). Daraus folgt: Das frühere Fehlurteil wird eingeräumt. Vor der Entscheidung über eine Sperre werden Regeln und Verkaufsverlauf geprüft. Die Alternativen „Wegen der kleinen Fangemeinde gilt die Sperrregel nicht.“ und „Die Entscheidung bleibt bestehen, dass auch beim Verkauf eine Warnung genügt.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "en": "The evidence is “판정 실수였습니다. 규정과 판매 내역을 다시 확인해 정지 여부를 판단하겠습니다.” (We made a mistake in the review. We'll check the rules and sales records again before deciding whether to suspend the account.). This supports: They acknowledge the earlier error and will check the rules and sales records before deciding whether to suspend the account. The alternatives “The small fandom means the suspension rule does not apply.” and “The ruling that a warning is sufficient even for sales remains unchanged.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
             "c2_w10_fandom"
@@ -28101,9 +28101,9 @@
           "evidenceKo": "판정 실수였습니다. 규정과 판매 내역을 다시 확인해 정지 여부를 판단하겠습니다.",
           "options": [
             {
-              "ko": "이 장면에서는 상업 이용에 대한 판정 실수를 인정하고 조치를 바꿔요.",
-              "de": "In dieser Szene wird ein Fehlurteil zur kommerziellen Nutzung eingeräumt und die Maßnahme geändert.",
-              "en": "In this scene, a mistaken ruling about commercial use is acknowledged and the action is changed."
+              "ko": "기존 판정의 오류를 인정하고 규정과 판매 내역을 확인한 뒤 정지 여부를 결정해요.",
+              "de": "Das frühere Fehlurteil wird eingeräumt. Vor der Entscheidung über eine Sperre werden Regeln und Verkaufsverlauf geprüft.",
+              "en": "They acknowledge the earlier error and will check the rules and sales records before deciding whether to suspend the account."
             },
             {
               "ko": "팬덤 규모가 작아서 계정 정지 기준이 적용되지 않아요.",
@@ -28149,9 +28149,9 @@
             "en": "Which interpretation preserves the conditions and intentions in the conversation?"
           },
           "explanation": {
-            "ko": "근거는 “그 우려는 타당합니다. 범위를 한정하는 이유와 예외가 되는 경우도 공개하고, 답변되지 않은 질문은 기록으로 남기겠습니다.”예요. 따라서 “이의 제기 범위를 한정하되, 그 이유·예외·미답 질문도 함께 공개하겠다는 뜻이에요.”가 맞아요. “적용 기준만 공개하고 예외나 미답 질문은 남기지 않겠다는 뜻이에요.”와 “추가 자료는 어떤 경우에도 결정에 영향을 줄 수 없다는 뜻이에요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „그 우려는 타당합니다. 범위를 한정하는 이유와 예외가 되는 경우도 공개하고, 답변되지 않은 질문은 기록으로 남기겠습니다.“ (Diese Sorge ist berechtigt. Wir werden auch offenlegen, warum der Bereich begrenzt wird und welche Ausnahmen es gibt, und unbeantwortete Fragen dokumentieren.). Daraus folgt: Der Einspruchsrahmen wird begrenzt, aber Gründe, Ausnahmen und offene Fragen werden ebenfalls offengelegt. Die Alternativen „Nur die Kriterien werden offengelegt; Ausnahmen und unbeantwortete Fragen werden nicht festgehalten.“ und „Zusätzliche Unterlagen können die Entscheidung in keinem Fall beeinflussen.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
-            "en": "The evidence is “그 우려는 타당합니다. 범위를 한정하는 이유와 예외가 되는 경우도 공개하고, 답변되지 않은 질문은 기록으로 남기겠습니다.” (That concern is valid. We will also disclose why the scope is limited and what counts as an exception, and keep unanswered questions on record.). This supports: The appeal scope is limited, but the reasons, exceptions, and unanswered questions will also be made public. The alternatives “Only the criteria will be disclosed; exceptions and unanswered questions will not be recorded.” and “Additional material cannot affect the decision in any case.” change the distinction or condition in the dialogue."
+            "ko": "근거는 “그 우려는 타당합니다. 범위를 한정하는 이유와 예외가 되는 경우도 공개하고, 답변되지 않은 질문은 기록으로 남기겠습니다.”예요. 따라서 “범위를 한정하는 이유와 예외를 공개하고, 답하지 못한 질문은 기록해요.”가 맞아요. “적용 기준만 공개하고 예외나 미답 질문은 남기지 않겠다는 뜻이에요.”와 “추가 자료는 어떤 경우에도 결정에 영향을 줄 수 없다는 뜻이에요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
+            "de": "Der Beleg lautet: „그 우려는 타당합니다. 범위를 한정하는 이유와 예외가 되는 경우도 공개하고, 답변되지 않은 질문은 기록으로 남기겠습니다.“ (Diese Sorge ist berechtigt. Wir werden auch offenlegen, warum der Bereich begrenzt wird und welche Ausnahmen es gibt, und unbeantwortete Fragen dokumentieren.). Daraus folgt: Die Gründe für die Begrenzung und mögliche Ausnahmen werden veröffentlicht. Unbeantwortete Fragen werden protokolliert. Die Alternativen „Nur die Kriterien werden offengelegt; Ausnahmen und unbeantwortete Fragen werden nicht festgehalten.“ und „Zusätzliche Unterlagen können die Entscheidung in keinem Fall beeinflussen.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "en": "The evidence is “그 우려는 타당합니다. 범위를 한정하는 이유와 예외가 되는 경우도 공개하고, 답변되지 않은 질문은 기록으로 남기겠습니다.” (That concern is valid. We will also disclose why the scope is limited and what counts as an exception, and keep unanswered questions on record.). This supports: The reasons for the limit and any exceptions will be published, and unanswered questions will be recorded. The alternatives “Only the criteria will be disclosed; exceptions and unanswered questions will not be recorded.” and “Additional material cannot affect the decision in any case.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
             "c2_public_redress_briefing_2026"
@@ -28159,9 +28159,9 @@
           "evidenceKo": "그 우려는 타당합니다. 범위를 한정하는 이유와 예외가 되는 경우도 공개하고, 답변되지 않은 질문은 기록으로 남기겠습니다.",
           "options": [
             {
-              "ko": "이의 제기 범위를 한정하되, 그 이유·예외·미답 질문도 함께 공개하겠다는 뜻이에요.",
-              "de": "Der Einspruchsrahmen wird begrenzt, aber Gründe, Ausnahmen und offene Fragen werden ebenfalls offengelegt.",
-              "en": "The appeal scope is limited, but the reasons, exceptions, and unanswered questions will also be made public."
+              "ko": "범위를 한정하는 이유와 예외를 공개하고, 답하지 못한 질문은 기록해요.",
+              "de": "Die Gründe für die Begrenzung und mögliche Ausnahmen werden veröffentlicht. Unbeantwortete Fragen werden protokolliert.",
+              "en": "The reasons for the limit and any exceptions will be published, and unanswered questions will be recorded."
             },
             {
               "ko": "적용 기준만 공개하고 예외나 미답 질문은 남기지 않겠다는 뜻이에요.",
@@ -28187,8 +28187,8 @@
           },
           "explanation": {
             "ko": "들은 말은 “말씀하신 취지는 결과 자체만이 아니라, 이의 제기의 기준이 보이지 않는다는 뜻으로 이해했습니다.”예요. 다른 선택지는 이 장면의 다른 대사로, 지금 들은 말과 내용이나 화행이 달라요.",
-            "de": "Zu hören ist „말씀하신 취지는 결과 자체만이 아니라, 이의 제기의 기준이 보이지 않는다는 뜻으로 이해했습니다.“: Ich verstehe Ihr Anliegen so, dass nicht nur das Ergebnis selbst, sondern auch die Kriterien für einen Einspruch nicht erkennbar sind. Die anderen Optionen geben andere Äußerungen dieser Szene wieder, mit anderem Inhalt oder anderer Gesprächsfunktion.",
-            "en": "The line is “말씀하신 취지는 결과 자체만이 아니라, 이의 제기의 기준이 보이지 않는다는 뜻으로 이해했습니다.”: I understand your concern to be that not only the result itself, but also the criteria for an appeal, are not visible. The other options represent different turns in this scene, with different content or conversational functions."
+            "de": "Zu hören ist „말씀하신 취지는 결과 자체만이 아니라, 이의 제기의 기준이 보이지 않는다는 뜻으로 이해했습니다.“: Ich verstehe Ihr Anliegen so: Es geht Ihnen neben dem Ergebnis darum, dass die Kriterien für einen Einspruch unklar sind. Die anderen Optionen geben andere Äußerungen dieser Szene wieder, mit anderem Inhalt oder anderer Gesprächsfunktion.",
+            "en": "The line is “말씀하신 취지는 결과 자체만이 아니라, 이의 제기의 기준이 보이지 않는다는 뜻으로 이해했습니다.”: I understand that your concern goes beyond the result itself. The criteria for challenging it are unclear. The other options represent different turns in this scene, with different content or conversational functions."
           },
           "sourceIds": [
             "c2_public_redress_briefing_2026"
@@ -28198,8 +28198,8 @@
           "options": [
             {
               "ko": "말씀하신 취지는 결과 자체만이 아니라, 이의 제기의 기준이 보이지 않는다는 뜻으로 이해했습니다.",
-              "de": "Ich verstehe Ihr Anliegen so, dass nicht nur das Ergebnis selbst, sondern auch die Kriterien für einen Einspruch nicht erkennbar sind.",
-              "en": "I understand your concern to be that not only the result itself, but also the criteria for an appeal, are not visible."
+              "de": "Ich verstehe Ihr Anliegen so: Es geht Ihnen neben dem Ergebnis darum, dass die Kriterien für einen Einspruch unklar sind.",
+              "en": "I understand that your concern goes beyond the result itself. The criteria for challenging it are unclear."
             },
             {
               "ko": "따라서 통지에는 적용된 기준, 이의 사유, 그리고 추가 확인이 가능한 범위를 함께 적겠습니다.",
@@ -28245,9 +28245,9 @@
             "en": "Imagine someone summarizes the conversation as follows: “Only the criteria will be disclosed; exceptions and unanswered questions will not be recorded.” Which response corrects this while preserving the original conditions and intentions?"
           },
           "explanation": {
-            "ko": "근거는 “그 우려는 타당합니다. 범위를 한정하는 이유와 예외가 되는 경우도 공개하고, 답변되지 않은 질문은 기록으로 남기겠습니다.”예요. 따라서 “이의 제기 범위를 한정하되, 그 이유·예외·미답 질문도 함께 공개하겠다는 뜻이에요.”가 맞아요. “적용 기준만 공개하고 예외나 미답 질문은 남기지 않겠다는 뜻이에요.”와 “추가 자료는 어떤 경우에도 결정에 영향을 줄 수 없다는 뜻이에요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
-            "de": "Der Beleg lautet: „그 우려는 타당합니다. 범위를 한정하는 이유와 예외가 되는 경우도 공개하고, 답변되지 않은 질문은 기록으로 남기겠습니다.“ (Diese Sorge ist berechtigt. Wir werden auch offenlegen, warum der Bereich begrenzt wird und welche Ausnahmen es gibt, und unbeantwortete Fragen dokumentieren.). Daraus folgt: Der Einspruchsrahmen wird begrenzt, aber Gründe, Ausnahmen und offene Fragen werden ebenfalls offengelegt. Die Alternativen „Nur die Kriterien werden offengelegt; Ausnahmen und unbeantwortete Fragen werden nicht festgehalten.“ und „Zusätzliche Unterlagen können die Entscheidung in keinem Fall beeinflussen.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
-            "en": "The evidence is “그 우려는 타당합니다. 범위를 한정하는 이유와 예외가 되는 경우도 공개하고, 답변되지 않은 질문은 기록으로 남기겠습니다.” (That concern is valid. We will also disclose why the scope is limited and what counts as an exception, and keep unanswered questions on record.). This supports: The appeal scope is limited, but the reasons, exceptions, and unanswered questions will also be made public. The alternatives “Only the criteria will be disclosed; exceptions and unanswered questions will not be recorded.” and “Additional material cannot affect the decision in any case.” change the distinction or condition in the dialogue."
+            "ko": "근거는 “그 우려는 타당합니다. 범위를 한정하는 이유와 예외가 되는 경우도 공개하고, 답변되지 않은 질문은 기록으로 남기겠습니다.”예요. 따라서 “범위를 한정하는 이유와 예외를 공개하고, 답하지 못한 질문은 기록해요.”가 맞아요. “적용 기준만 공개하고 예외나 미답 질문은 남기지 않겠다는 뜻이에요.”와 “추가 자료는 어떤 경우에도 결정에 영향을 줄 수 없다는 뜻이에요.”는 이 대화의 구분이나 조건을 바꾼 해석이에요.",
+            "de": "Der Beleg lautet: „그 우려는 타당합니다. 범위를 한정하는 이유와 예외가 되는 경우도 공개하고, 답변되지 않은 질문은 기록으로 남기겠습니다.“ (Diese Sorge ist berechtigt. Wir werden auch offenlegen, warum der Bereich begrenzt wird und welche Ausnahmen es gibt, und unbeantwortete Fragen dokumentieren.). Daraus folgt: Die Gründe für die Begrenzung und mögliche Ausnahmen werden veröffentlicht. Unbeantwortete Fragen werden protokolliert. Die Alternativen „Nur die Kriterien werden offengelegt; Ausnahmen und unbeantwortete Fragen werden nicht festgehalten.“ und „Zusätzliche Unterlagen können die Entscheidung in keinem Fall beeinflussen.“ verändern die Unterscheidung oder Bedingung im Gespräch.",
+            "en": "The evidence is “그 우려는 타당합니다. 범위를 한정하는 이유와 예외가 되는 경우도 공개하고, 답변되지 않은 질문은 기록으로 남기겠습니다.” (That concern is valid. We will also disclose why the scope is limited and what counts as an exception, and keep unanswered questions on record.). This supports: The reasons for the limit and any exceptions will be published, and unanswered questions will be recorded. The alternatives “Only the criteria will be disclosed; exceptions and unanswered questions will not be recorded.” and “Additional material cannot affect the decision in any case.” change the distinction or condition in the dialogue."
           },
           "sourceIds": [
             "c2_public_redress_briefing_2026"
@@ -28255,9 +28255,9 @@
           "evidenceKo": "그 우려는 타당합니다. 범위를 한정하는 이유와 예외가 되는 경우도 공개하고, 답변되지 않은 질문은 기록으로 남기겠습니다.",
           "options": [
             {
-              "ko": "이의 제기 범위를 한정하되, 그 이유·예외·미답 질문도 함께 공개하겠다는 뜻이에요.",
-              "de": "Der Einspruchsrahmen wird begrenzt, aber Gründe, Ausnahmen und offene Fragen werden ebenfalls offengelegt.",
-              "en": "The appeal scope is limited, but the reasons, exceptions, and unanswered questions will also be made public."
+              "ko": "범위를 한정하는 이유와 예외를 공개하고, 답하지 못한 질문은 기록해요.",
+              "de": "Die Gründe für die Begrenzung und mögliche Ausnahmen werden veröffentlicht. Unbeantwortete Fragen werden protokolliert.",
+              "en": "The reasons for the limit and any exceptions will be published, and unanswered questions will be recorded."
             },
             {
               "ko": "적용 기준만 공개하고 예외나 미답 질문은 남기지 않겠다는 뜻이에요.",
@@ -29088,9 +29088,9 @@
           },
           "options": [
             {
-              "ko": "학교에서 수원화성을 소개할 사진의 순서와 사진을 가져온 곳을 확인해요.",
-              "de": "Sie prüfen die Reihenfolge der Fotos und woher die Bilder stammen, bevor Jun Hwaseong in der Schule vorstellt.",
-              "en": "They check the photo order and where the images came from before Jun introduces Hwaseong at school."
+              "ko": "오늘은 사진 순서를 정하고 연도와 출처는 나중에 확인해요.",
+              "de": "Heute legen sie die Reihenfolge der Fotos fest. Jahresangaben und Quellen prüfen sie später.",
+              "en": "Today they decide the order of the photos. They will check dates and sources later."
             },
             {
               "ko": "게임 시간을 한 시간 늦춰요.",
@@ -29564,8 +29564,8 @@
             },
             {
               "ko": "보자기를 빌린 사람을 찾아요.",
-              "de": "Sie suchen die Person, von der sie das Bojagi geliehen haben.",
-              "en": "They look for the person they borrowed the bojagi from."
+              "de": "Sie suchen die Person, die das Bojagi ausgeliehen hat und zurückgeben soll.",
+              "en": "They are looking for the person who borrowed the bojagi."
             }
           ],
           "correctIndex": 0
@@ -29639,9 +29639,9 @@
           "audioKo": "와, 집들이 선물을 보자기에 싸니까 훨씬 고급스러워 보이네.",
           "evidenceKo": "그치? 종이로 포장했을 때랑 느낌이 좀 다르지?",
           "prompt": {
-            "ko": "상대의 말에 가장 자연스럽게 이어지는 응답은 무엇인가요?",
-            "de": "Welche Antwort passt am natürlichsten zur Aussage?",
-            "en": "Which response follows most naturally?"
+            "ko": "보자기 포장을 종이 포장과 비교해 맞장구쳐 보세요.",
+            "de": "Stimme zu und vergleiche die Verpackung mit Geschenkpapier.",
+            "en": "Agree and compare the wrapping with gift paper."
           },
           "explanation": {
             "ko": "“그치? 종이로 포장했을 때랑 느낌이 좀 다르지?”라는 응답이 대화의 목적에 가장 잘 맞아요.",
@@ -29949,9 +29949,9 @@
           "audioKo": "그럼 이 파란색은 어때? 현아가 이런 색 좋아하잖아.",
           "evidenceKo": "좋아. 나는 이걸로 할래. 이름도 넣을까?",
           "prompt": {
-            "ko": "상대의 말에 가장 자연스럽게 이어지는 응답은 무엇인가요?",
-            "de": "Welche Antwort passt am natürlichsten zur Aussage?",
-            "en": "Which response follows most naturally?"
+            "ko": "권한 부채를 고르고 이름도 넣을지 물어보세요.",
+            "de": "Nimm den empfohlenen Fächer und frag nach einer Namensbeschriftung.",
+            "en": "Choose the suggested fan and ask about adding a name."
           },
           "explanation": {
             "ko": "“좋아. 나는 이걸로 할래. 이름도 넣을까?”라는 응답이 대화의 목적에 가장 잘 맞아요.",
@@ -30259,9 +30259,9 @@
           "audioKo": "그럼 다음에 또 다른 데서 공연 있으면 같이 보러 갈래요?",
           "evidenceKo": "완전 좋아요. 제 친구 중에 국악 하는 친구 있는데, 그 친구한테도 같이 가자고 해볼까요?",
           "prompt": {
-            "ko": "상대가 다음 공연도 같이 보자고 했어요. 가장 자연스러운 응답은 무엇인가요?",
-            "de": "Die andere Person schlägt vor, auch die nächste Aufführung gemeinsam zu sehen. Welche Antwort passt am besten?",
-            "en": "The other person suggests seeing another performance together. Which response fits best?"
+            "ko": "공연 제안을 받아들이고 국악을 하는 친구도 초대할지 물어보세요.",
+            "de": "Nimm die Einladung an und frag, ob jemand aus deinem Freundeskreis mitkommen soll, der traditionelle koreanische Musik macht.",
+            "en": "Accept the invitation and ask about inviting a friend who plays traditional Korean music."
           },
           "explanation": {
             "ko": "“완전 좋아요. 제 친구 중에 국악 하는 친구 있는데, 그 친구한테도 같이 가자고 해볼까요?”라는 응답이 다음 약속을 자연스럽게 이어 가요.",
@@ -30271,13 +30271,13 @@
           "options": [
             {
               "ko": "완전 좋아요. 제 친구 중에 국악 하는 친구 있는데, 그 친구한테도 같이 가자고 해볼까요?",
-              "de": "Sehr gern. Ich habe eine Freundin, die Gugak macht. Sollen wir sie auch fragen, ob sie mitkommen möchte?",
-              "en": "I'd love that. I have a friend who does traditional Korean music. Should we ask her to come with us too?"
+              "de": "Sehr gern. Jemand aus meinem Freundeskreis macht traditionelle koreanische Musik. Wollen wir diese Person auch einladen?",
+              "en": "I'd love that. A friend of mine plays traditional Korean music. Shall we invite them too?"
             },
             {
-              "ko": "어? 농악도 알아요? 와, 다니엘 진짜 한국 사람 다 됐네요.",
-              "de": "Oh, Sie kennen sogar Nongak? Wow, Daniel, Sie sind ja schon fast ein richtiger Koreaner.",
-              "en": "Oh, you even know nongak? Wow, Daniel, you're practically Korean now."
+              "ko": "맞아요, 농악이에요. 다니엘은 이런 공연을 자주 보셨나 봐요.",
+              "de": "Ja, das war Nongak. Daniel, Sie haben solche Aufführungen wohl schon öfter gesehen.",
+              "en": "Yes, that was nongak. Daniel, it sounds like you've seen performances like this before."
             },
             {
               "ko": "좋죠. 그러면 제가 공연 있는지 인터넷에서 한번 찾아볼게요!",

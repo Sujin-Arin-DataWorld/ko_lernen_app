@@ -11,6 +11,21 @@ import 'package:ko_lernen_app/widgets/sori/chosung_hint.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
+  test('alternative spellings must fit the actual displayed slots', () {
+    expect(buildChosungHintPlan('쇠고기', HintMode.chosung).fits('소고기'), isTrue);
+    // Neither beef spelling has batchim. Even the vowel preference therefore
+    // downgrades to consonants so that the answer is not revealed.
+    expect(
+      buildChosungHintPlan('쇠고기', HintMode.chosungVowel).fits('소고기'),
+      isTrue,
+    );
+    expect(buildChosungHintPlan('화나다', HintMode.chosung).fits('화낸다'), isFalse);
+    expect(
+      buildChosungHintPlan('반복', HintMode.chosungVowel).fits('번복'),
+      isFalse,
+    );
+    expect(buildChosungHintPlan('그거', HintMode.chosung).fits('그것'), isFalse);
+  });
 
   // 전 음절 무받침 = 초성+모음 힌트가 곧 정답인 단어들.
   // '더'는 Jin이 실기기에서 잡은 실제 사례(A1, "mehr").
@@ -50,10 +65,10 @@ void main() {
       final plan = buildChosungHintPlan('한국', HintMode.chosungVowel);
       final syllables = plan.units.whereType<ChosungHintSyllable>().toList();
       expect(syllables.length, 2);
-      expect(
-        syllables.map((s) => (s.chosung, s.jungsung, s.jongsung)),
-        [('ㅎ', 'ㅏ', 'ㄴ'), ('ㄱ', 'ㅜ', 'ㄱ')],
-      );
+      expect(syllables.map((s) => (s.chosung, s.jungsung, s.jongsung)), [
+        ('ㅎ', 'ㅏ', 'ㄴ'),
+        ('ㄱ', 'ㅜ', 'ㄱ'),
+      ]);
       expect(syllables.every((s) => s.hasJongsung), isTrue);
     });
 

@@ -1069,7 +1069,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는다 문장 만들기",
@@ -1101,7 +1101,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "나는 지금 옛 사진을 본다."
+              "나는 지금 옛 사진을 본다.",
+              "지금 나는 옛 사진을 본다."
             ],
             "rejectedAnswers": [
               "옛 사진을 같이 보자."
@@ -1129,7 +1130,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "나는 이제 집에 간다."
+              "나는 이제 집에 간다.",
+              "이제 나는 집에 간다."
             ],
             "rejectedAnswers": [
               "집에 같이 가자."
@@ -1153,7 +1155,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-니2 문장 만들기",
@@ -1185,7 +1187,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그때 어디에 살았니?"
+              "그때 어디에 살았니?",
+              "그때 어디 살았니?"
             ],
             "rejectedAnswers": [
               "그때 거기에 살았으니."
@@ -1213,7 +1216,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "요즘 무엇을 준비하니?"
+              "요즘 무엇을 준비하니?",
+              "요즘 뭘 준비하니?"
             ],
             "rejectedAnswers": [
               "요즘 그것을 준비하자."
@@ -1237,7 +1241,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-자3 문장 만들기",
@@ -1269,7 +1273,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "옛 사진을 같이 보자."
+              "옛 사진을 같이 보자.",
+              "같이 옛 사진을 보자."
             ],
             "rejectedAnswers": [
               "옛 사진을 혼자 봐."
@@ -1489,7 +1494,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-던데2 문장 만들기",
@@ -1521,7 +1526,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그 식당 음식이 정말 맛있던데요!"
+              "그 식당 음식이 정말 맛있던데요!",
+              "그 식당 음식은 정말 맛있던데요!"
             ],
             "rejectedAnswers": [
               "그 식당 음식이 맛있다는 소문만 들었어요."
@@ -1549,7 +1555,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그 공연이 정말 멋있던데요!"
+              "그 공연이 정말 멋있던데요!",
+              "그 공연은 정말 멋있던데요!"
             ],
             "rejectedAnswers": [
               "그 공연이 멋있다는 소문만 들었어요."
@@ -1657,7 +1664,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "요1 문장 만들기",
@@ -1682,9 +1689,9 @@
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "조건에 맞게 ‘요’를 붙여 짧게 대답하세요.",
+              "en": "Give a short, polite reply ending in 요.",
+              "de": "Antworte kurz und höflich mit 요."
             },
             "required": true,
             "options": [],
@@ -1710,9 +1717,9 @@
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "조건에 맞게 ‘요’를 붙여 짧게 대답하세요.",
+              "en": "Give a short, polite reply ending in 요.",
+              "de": "Antworte kurz und höflich mit 요."
             },
             "required": true,
             "options": [],
@@ -1741,7 +1748,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-었었- 문장 만들기",
@@ -1773,7 +1780,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "예전에는 이 동네에 살았었어요."
+              "예전에는 이 동네에 살았었어요.",
+              "예전엔 이 동네에 살았었어요."
             ],
             "rejectedAnswers": [
               "지금도 이 동네에 살아요."
@@ -1801,7 +1809,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "예전에는 주말마다 수영했었어요."
+              "예전에는 주말마다 수영했었어요.",
+              "예전엔 주말마다 수영했었어요."
             ],
             "rejectedAnswers": [
               "지금도 주말마다 수영해요."

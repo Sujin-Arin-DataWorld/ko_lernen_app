@@ -42,16 +42,16 @@
     },
     {
       "taskId": "KP14:production:02",
-      "sha256": "d791da0aa645410032a0df9e26e80abddf83fab643ef3c484815a7ac48cdc27d",
+      "sha256": "5b31e3f41bdd4753b390fb76411e6c69a0a48f851b62dccb868d4facb9271c58",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Previously explained reference with 듯이; retain checking condition/source, not omission or guaranteed identical result. Held-out conditions and critical rejection; unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Previously explained reference with 듯이; retain checking condition/source, not omission or guaranteed identical result. Held-out conditions and critical rejection; unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP14:grammar:03",
@@ -146,16 +146,16 @@
     },
     {
       "taskId": "KP14:production:06",
-      "sha256": "a8ac460ca86c9b68f9556c0e87b740064591e81731202eedf3c4e32b08994990",
+      "sha256": "c054ef5e169d1bd72032087a9d37b93908b5badae9bd4a9fff960913ce32795b",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Means 으로써 with questionnaire/conversation, not role; wrong 서 form expressly rejected. Held-out conditions and critical rejection; unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Means 으로써 with questionnaire/conversation, not role; wrong 서 form expressly rejected. Held-out conditions and critical rejection; unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP14:grammar:07",
@@ -224,16 +224,16 @@
     },
     {
       "taskId": "KP14:production:09",
-      "sha256": "25b0534957967c30417ffd08dc98f16ac8f0531af844c0edf8c6a7a3b2c32626",
+      "sha256": "831dbc0aabb402ef152e878dac365834df0469250afd6372ddf3b173fdcf01e0",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Comparison of respondent counts, preserves reference period and count versus rate/denominator distinction. Held-out conditions and critical rejection; unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Comparison of respondent counts, preserves reference period and count versus rate/denominator distinction. Held-out conditions and critical rejection; unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP14:grammar:10",
@@ -250,29 +250,29 @@
     },
     {
       "taskId": "KP14:production:10",
-      "sha256": "2d0bccc6da7a8d47d8982e7ede54b95973e59837a3c3f3448098065990846c04",
+      "sha256": "d77ed947b4b91db0cd8f1e80a690c578c1525f452e0d30884a33fcc434055707",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Co-variation in supplied data, not mere simultaneity or causal experiment; direction preserved. Held-out conditions and critical rejection; unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Co-variation in supplied data, not mere simultaneity or causal experiment; direction preserved. Held-out conditions and critical rejection; unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP14:listening:01",
-      "sha256": "f8e71b06fee3581d0354b9eb58a5aff4662290a70539a1418cbba070bb6cc06a",
+      "sha256": "1fc590f2b92963bbdbca6a3fbda5a8404fc93da7a9e26a39066566160a39b5ff",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "Fictional data briefing: participation=submitted survey, visit excluded; role as survey staff versus questionnaire means; response counts with absent visitor denominator; time/satisfaction co-variation versus same-day sign installation; uncontrolled confounds; review request not implementation commitment. Seven required criteria."
+      "note": "Fictional data briefing: participation=submitted survey, visit excluded; role as survey staff versus questionnaire means; response counts with absent visitor denominator; time/satisfaction co-variation versus same-day sign installation; uncontrolled confounds; review request not implementation commitment. Seven required criteria. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP14:reading:01",

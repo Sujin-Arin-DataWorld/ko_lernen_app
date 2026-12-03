@@ -12119,15 +12119,15 @@
             },
             {
               "ko": "즐겨 듣는 음악 장르가 있으세요?",
-              "de": "Haben Sie ein Lieblingsgenre bei Musik?",
-              "en": "Do you have a favorite music genre?"
+              "de": "Gibt es ein Musikgenre, das Sie gern hören?",
+              "en": "Is there a genre of music you enjoy listening to?"
             }
           ],
           "correctIndex": 2,
           "explanation": {
             "ko": "이 표현의 내용은 “즐겨 듣는 음악 장르가 있으세요?”입니다. 시간, 대상, 질문인지 진술인지까지 함께 확인하세요.",
-            "de": "Gemeint ist: Haben Sie ein Lieblingsgenre bei Musik? Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
-            "en": "The meaning is: Do you have a favorite music genre? Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
+            "de": "Gemeint ist: Gibt es ein Musikgenre, das Sie gern hören? Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
+            "en": "The meaning is: Is there a genre of music you enjoy listening to? Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
           },
           "sourceIds": [
             "smalltalk_b1_0007"
@@ -12147,8 +12147,8 @@
           "options": [
             {
               "ko": "즐겨 듣는 음악 장르가 있으세요?",
-              "de": "Haben Sie ein Lieblingsgenre bei Musik?",
-              "en": "Do you have a favorite music genre?"
+              "de": "Gibt es ein Musikgenre, das Sie gern hören?",
+              "en": "Is there a genre of music you enjoy listening to?"
             },
             {
               "ko": "콘서트 가 본 적 있어요?",
@@ -12202,8 +12202,8 @@
           "correctIndex": 1,
           "explanation": {
             "ko": "“즐겨 듣는 음악 장르가 있으세요?” — 즐겨 듣는 음악 장르가 있는지 정중하게 물어봐요.",
-            "de": "„즐겨 듣는 음악 장르가 있으세요?“ bedeutet: Haben Sie ein Lieblingsgenre bei Musik?",
-            "en": "“즐겨 듣는 음악 장르가 있으세요?” means: Do you have a favorite music genre?"
+            "de": "„즐겨 듣는 음악 장르가 있으세요?“ bedeutet: Gibt es ein Musikgenre, das Sie gern hören?",
+            "en": "“즐겨 듣는 음악 장르가 있으세요?” means: Is there a genre of music you enjoy listening to?"
           },
           "sourceIds": [
             "smalltalk_b1_0007",
@@ -22661,7 +22661,7 @@
             },
             {
               "ko": "밖에서는 저를 어떻게 소개하시는 게 편하세요?",
-              "de": "Wie stellen Sie mich draußen am liebsten vor?",
+              "de": "Wie möchten Sie mich anderen vorstellen, wenn wir unterwegs sind?",
               "en": "How would you prefer to introduce me when we're out?"
             }
           ],
@@ -22727,7 +22727,7 @@
           "options": [
             {
               "ko": "밖에서는 저를 어떻게 소개하시는 게 편하세요?",
-              "de": "Wie stellen Sie mich draußen am liebsten vor?",
+              "de": "Wie möchten Sie mich anderen vorstellen, wenn wir unterwegs sind?",
               "en": "How would you prefer to introduce me when we're out?"
             },
             {
@@ -23085,7 +23085,7 @@
           "options": [
             {
               "ko": "밖에서는 저를 어떻게 소개하시는 게 편하세요?",
-              "de": "Wie stellen Sie mich draußen am liebsten vor?",
+              "de": "Wie möchten Sie mich anderen vorstellen, wenn wir unterwegs sind?",
               "en": "How would you prefer to introduce me when we're out?"
             },
             {
@@ -23166,7 +23166,7 @@
             },
             {
               "ko": "밖에서는 저를 어떻게 소개하시는 게 편하세요?",
-              "de": "Wie stellen Sie mich draußen am liebsten vor?",
+              "de": "Wie möchten Sie mich anderen vorstellen, wenn wir unterwegs sind?",
               "en": "How would you prefer to introduce me when we're out?"
             },
             {
@@ -23388,14 +23388,14 @@
             },
             {
               "ko": "밖에서는 저를 어떻게 소개하시는 게 편하세요?",
-              "de": "Wie stellen Sie mich draußen am liebsten vor?",
+              "de": "Wie möchten Sie mich anderen vorstellen, wenn wir unterwegs sind?",
               "en": "How would you prefer to introduce me when we're out?"
             }
           ],
           "correctIndex": 2,
           "explanation": {
             "ko": "이 표현의 내용은 “밖에서는 저를 어떻게 소개하시는 게 편하세요?”입니다. 시간, 대상, 질문인지 진술인지까지 함께 확인하세요.",
-            "de": "Gemeint ist: Wie stellen Sie mich draußen am liebsten vor? Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
+            "de": "Gemeint ist: Wie möchten Sie mich anderen vorstellen, wenn wir unterwegs sind? Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
             "en": "The meaning is: How would you prefer to introduce me when we're out? Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
           },
           "sourceIds": [
@@ -24093,8 +24093,8 @@
             },
             {
               "ko": "집중호우 경보가 모든 주민에게 같은 방식으로 전달됐나요?",
-              "de": "Wurde die Starkregenwarnung allen Einwohnern auf dieselbe Weise zugänglich gemacht?",
-              "en": "Was the heavy-rain warning made accessible to all residents in the same way?"
+              "de": "Wurde die Starkregenwarnung allen Einwohnern auf dieselbe Weise übermittelt?",
+              "en": "Was the heavy-rain warning communicated to all residents in the same way?"
             },
             {
               "ko": "혼잡 대책이 주민의 이동권을 제한하지 않는지도 검토했나요?",
@@ -24136,15 +24136,15 @@
             },
             {
               "ko": "집중호우 경보가 모든 주민에게 같은 방식으로 전달됐나요?",
-              "de": "Wurde die Starkregenwarnung allen Einwohnern auf dieselbe Weise zugänglich gemacht?",
-              "en": "Was the heavy-rain warning made accessible to all residents in the same way?"
+              "de": "Wurde die Starkregenwarnung allen Einwohnern auf dieselbe Weise übermittelt?",
+              "en": "Was the heavy-rain warning communicated to all residents in the same way?"
             }
           ],
           "correctIndex": 2,
           "explanation": {
             "ko": "이 표현의 내용은 “집중호우 경보가 모든 주민에게 같은 방식으로 전달됐나요?”입니다. 시간, 대상, 질문인지 진술인지까지 함께 확인하세요.",
-            "de": "Gemeint ist: Wurde die Starkregenwarnung allen Einwohnern auf dieselbe Weise zugänglich gemacht? Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
-            "en": "The meaning is: Was the heavy-rain warning made accessible to all residents in the same way? Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
+            "de": "Gemeint ist: Wurde die Starkregenwarnung allen Einwohnern auf dieselbe Weise übermittelt? Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
+            "en": "The meaning is: Was the heavy-rain warning communicated to all residents in the same way? Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
           },
           "sourceIds": [
             "smalltalk_c1_0046"
@@ -24310,9 +24310,9 @@
               "en": "번아웃 설문에서 업무량과 통제감을 따로 물었나요?"
             },
             {
-              "ko": "번아웃 설문에서 업무량과 통제감을 하나의 항목으로 묶어 물었나요?",
-              "de": "번아웃 설문에서 업무량과 통제감을 하나의 항목으로 묶어 물었나요?",
-              "en": "번아웃 설문에서 업무량과 통제감을 하나의 항목으로 묶어 물었나요?"
+              "ko": "번아웃 설문을 지난해와 같은 달에 실시했나요?",
+              "de": "번아웃 설문을 지난해와 같은 달에 실시했나요?",
+              "en": "번아웃 설문을 지난해와 같은 달에 실시했나요?"
             }
           ],
           "correctIndex": 1,
@@ -24500,7 +24500,7 @@
             {
               "ko": "외식 물가 지수에 배달비와 최소 주문 금액도 포함됐나요?",
               "de": "Enthält der Preisindex für Restaurantessen auch Liefergebühren und Mindestbestellwerte?",
-              "en": "Does the eating-out price index include delivery fees and minimum orders?"
+              "en": "Does the eating-out price index include delivery fees and minimum order amounts?"
             },
             {
               "ko": "지역 음식의 ‘전통성’을 누가 정의했는지 자료에 나와 있나요?",
@@ -24517,7 +24517,7 @@
           "explanation": {
             "ko": "이 표현의 내용은 “외식 물가 지수에 배달비와 최소 주문 금액도 포함됐나요?”입니다. 시간, 대상, 질문인지 진술인지까지 함께 확인하세요.",
             "de": "Gemeint ist: Enthält der Preisindex für Restaurantessen auch Liefergebühren und Mindestbestellwerte? Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
-            "en": "The meaning is: Does the eating-out price index include delivery fees and minimum orders? Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
+            "en": "The meaning is: Does the eating-out price index include delivery fees and minimum order amounts? Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
           },
           "sourceIds": [
             "smalltalk_c1_0051"
@@ -24538,7 +24538,7 @@
             {
               "ko": "외식 물가 지수에 배달비와 최소 주문 금액도 포함됐나요?",
               "de": "Enthält der Preisindex für Restaurantessen auch Liefergebühren und Mindestbestellwerte?",
-              "en": "Does the eating-out price index include delivery fees and minimum orders?"
+              "en": "Does the eating-out price index include delivery fees and minimum order amounts?"
             },
             {
               "ko": "할인 안내에 기준 가격을 어떻게 정했는지 나와 있나요?",
@@ -24593,7 +24593,7 @@
           "explanation": {
             "ko": "“외식 물가 지수에 배달비와 최소 주문 금액도 포함됐나요?” — 외식 물가 통계에 배달비와 최소 주문 금액도 들어갔는지 물어봐요.",
             "de": "„외식 물가 지수에 배달비와 최소 주문 금액도 포함됐나요?“ bedeutet: Enthält der Preisindex für Restaurantessen auch Liefergebühren und Mindestbestellwerte?",
-            "en": "“외식 물가 지수에 배달비와 최소 주문 금액도 포함됐나요?” means: Does the eating-out price index include delivery fees and minimum orders?"
+            "en": "“외식 물가 지수에 배달비와 최소 주문 금액도 포함됐나요?” means: Does the eating-out price index include delivery fees and minimum order amounts?"
           },
           "sourceIds": [
             "smalltalk_c1_0051",
@@ -26186,7 +26186,7 @@
       },
       "intro": {
         "ko": "연구 결과가 가설을 지지하는지, 자료가 아직 부족한지 판단을 구해요. 이어지는 표현도 함께 익혀 보세요.",
-        "de": "Du wägest ab, ob ein Ergebnis die Hypothese stützt oder die Daten noch nicht ausreichen. Lerne auch die weiteren Ausdrücke dieser Lektion kennen.",
+        "de": "Du fragst, ob ein Ergebnis die Hypothese stützt oder die Daten dafür noch nicht ausreichen. Lerne auch die weiteren Ausdrücke dieser Lektion kennen.",
         "en": "You ask whether a result supports the hypothesis or the evidence is still insufficient. Explore the other expressions in this lesson too."
       },
       "contentIds": [
@@ -26315,7 +26315,7 @@
           "skill": "situation",
           "prompt": {
             "ko": "연구 결과가 가설을 지지하는지, 자료가 아직 부족한지 판단을 구해요.\n이 뜻을 가장 정확히 전하는 표현은 무엇인가요?",
-            "de": "Du wägest ab, ob ein Ergebnis die Hypothese stützt oder die Daten noch nicht ausreichen.\nWelche Äußerung drückt genau diese Absicht aus?",
+            "de": "Du fragst, ob ein Ergebnis die Hypothese stützt oder die Daten dafür noch nicht ausreichen.\nWelche Äußerung drückt genau diese Absicht aus?",
             "en": "You ask whether a result supports the hypothesis or the evidence is still insufficient.\nWhich expression conveys this precise intention?"
           },
           "options": [
@@ -26580,7 +26580,7 @@
       },
       "intro": {
         "ko": "설치비는 낮지만 유지비는 높은 장비를 선택해도 될지 물어봐요. 이어지는 표현도 함께 익혀 보세요.",
-        "de": "Du wägest ein Gerät mit niedrigen Installationskosten und hohen laufenden Kosten ab. Lerne auch die weiteren Ausdrücke dieser Lektion kennen.",
+        "de": "Du fragst, ob ihr ein Gerät mit niedrigen Installationskosten, aber hohen Wartungskosten wählen solltet. Lerne auch die weiteren Ausdrücke dieser Lektion kennen.",
         "en": "You ask whether to choose equipment with low installation costs but high maintenance costs. Explore the other expressions in this lesson too."
       },
       "contentIds": [
@@ -26631,7 +26631,7 @@
           "skill": "situation",
           "prompt": {
             "ko": "설치비는 낮지만 유지비는 높은 장비를 선택해도 될지 물어봐요.\n이 뜻을 가장 정확히 전하는 표현은 무엇인가요?",
-            "de": "Du wägest ein Gerät mit niedrigen Installationskosten und hohen laufenden Kosten ab.\nWelche Äußerung drückt genau diese Absicht aus?",
+            "de": "Du fragst, ob ihr ein Gerät mit niedrigen Installationskosten, aber hohen Wartungskosten wählen solltet.\nWelche Äußerung drückt genau diese Absicht aus?",
             "en": "You ask whether to choose equipment with low installation costs but high maintenance costs.\nWhich expression conveys this precise intention?"
           },
           "options": [
@@ -26677,7 +26677,7 @@
       },
       "intro": {
         "ko": "AI 도입 뒤 처리 속도 외에 누가 더 자주 배제되는지도 확인했는지 물어봐요. 이어지는 표현도 함께 익혀 보세요.",
-        "de": "Du fragst, ob nach der KI-Einführung neben der Geschwindigkeit auch häufigere Ausschlüsse geprüft wurden. Lerne auch die weiteren Ausdrücke dieser Lektion kennen.",
+        "de": "Du fragst, ob nach der Einführung der KI neben der Geschwindigkeit auch geprüft wurde, wer häufiger ausgeschlossen wird. Lerne auch die weiteren Ausdrücke dieser Lektion kennen.",
         "en": "You ask whether the evaluation of AI checked who gets left out more often, as well as speed. Explore the other expressions in this lesson too."
       },
       "contentIds": [
@@ -26806,7 +26806,7 @@
           "skill": "situation",
           "prompt": {
             "ko": "AI 도입 뒤 처리 속도 외에 누가 더 자주 배제되는지도 확인했는지 물어봐요.\n이 뜻을 가장 정확히 전하는 표현은 무엇인가요?",
-            "de": "Du fragst, ob nach der KI-Einführung neben der Geschwindigkeit auch häufigere Ausschlüsse geprüft wurden.\nWelche Äußerung drückt genau diese Absicht aus?",
+            "de": "Du fragst, ob nach der Einführung der KI neben der Geschwindigkeit auch geprüft wurde, wer häufiger ausgeschlossen wird.\nWelche Äußerung drückt genau diese Absicht aus?",
             "en": "You ask whether the evaluation of AI checked who gets left out more often, as well as speed.\nWhich expression conveys this precise intention?"
           },
           "options": [
@@ -29600,7 +29600,7 @@
       },
       "intro": {
         "ko": "기후 적응을 성공이라고 부를 때 어떤 손실을 정상으로 간주하는지 물어봐요. 이어지는 표현도 함께 익혀 보세요.",
-        "de": "Du hinterfragst, welche Verluste bei erfolgreicher Klimaanpassung als normal gelten. Lerne auch die weiteren Ausdrücke dieser Lektion kennen.",
+        "de": "Du fragst, welche Verluste als normal gelten, wenn Klimaanpassung als erfolgreich bezeichnet wird. Lerne auch die weiteren Ausdrücke dieser Lektion kennen.",
         "en": "You ask which losses are treated as normal when climate adaptation is called successful. Explore the other expressions in this lesson too."
       },
       "contentIds": [
@@ -29690,7 +29690,7 @@
           "skill": "situation",
           "prompt": {
             "ko": "기후 적응을 성공이라고 부를 때 어떤 손실을 정상으로 간주하는지 물어봐요.\n이 뜻을 가장 정확히 전하는 표현은 무엇인가요?",
-            "de": "Du hinterfragst, welche Verluste bei erfolgreicher Klimaanpassung als normal gelten.\nWelche Äußerung drückt genau diese Absicht aus?",
+            "de": "Du fragst, welche Verluste als normal gelten, wenn Klimaanpassung als erfolgreich bezeichnet wird.\nWelche Äußerung drückt genau diese Absicht aus?",
             "en": "You ask which losses are treated as normal when climate adaptation is called successful.\nWhich expression conveys this precise intention?"
           },
           "options": [
@@ -29793,9 +29793,9 @@
           },
           "options": [
             {
-              "ko": "상대의 마음을 이해하면 그 선택에도 동의하게 되는 걸까요?",
-              "de": "상대의 마음을 이해하면 그 선택에도 동의하게 되는 걸까요?",
-              "en": "상대의 마음을 이해하면 그 선택에도 동의하게 되는 걸까요?"
+              "ko": "상대의 선택이 바뀐 이유를 언제 알게 됐나요?",
+              "de": "상대의 선택이 바뀐 이유를 언제 알게 됐나요?",
+              "en": "상대의 선택이 바뀐 이유를 언제 알게 됐나요?"
             },
             {
               "ko": "상대의 선택에 동의하지 않는 이유를 어떻게 설명하면 좋을까요?",
@@ -30134,7 +30134,7 @@
             {
               "ko": "외식 물가 지수에 배달비와 최소 주문 금액도 포함됐나요?",
               "de": "Enthält der Preisindex für Restaurantessen auch Liefergebühren und Mindestbestellwerte?",
-              "en": "Does the eating-out price index include delivery fees and minimum orders?"
+              "en": "Does the eating-out price index include delivery fees and minimum order amounts?"
             },
             {
               "ko": "‘합리적 가격’은 누구의 소득과 시간 비용을 전제로 하나요?",
@@ -31155,8 +31155,8 @@
             },
             {
               "ko": "질문이 찬성과 반대만 요구할 때 어떤 관점이 사라질 수 있을까요?",
-              "de": "Welche Perspektiven verschwinden, wenn eine Frage nur Zustimmung oder Ablehnung zulässt?",
-              "en": "What perspectives can disappear when a question allows only yes or no?"
+              "de": "Welche Perspektiven können verloren gehen, wenn eine Frage nur Zustimmung oder Ablehnung zulässt?",
+              "en": "Which perspectives might be lost when a question allows only support or opposition?"
             },
             {
               "ko": "짧은 영상에 나온 한 문장만으로 발언자의 뜻을 판단해도 될까요?",
@@ -31188,8 +31188,8 @@
           "options": [
             {
               "ko": "질문이 찬성과 반대만 요구할 때 어떤 관점이 사라질 수 있을까요?",
-              "de": "Welche Perspektiven verschwinden, wenn eine Frage nur Zustimmung oder Ablehnung zulässt?",
-              "en": "What perspectives can disappear when a question allows only yes or no?"
+              "de": "Welche Perspektiven können verloren gehen, wenn eine Frage nur Zustimmung oder Ablehnung zulässt?",
+              "en": "Which perspectives might be lost when a question allows only support or opposition?"
             },
             {
               "ko": "자동 제재에 이의 제기 경로가 실제로 열려 있나요?",
@@ -31205,8 +31205,8 @@
           "correctIndex": 0,
           "explanation": {
             "ko": "이 표현의 내용은 “질문이 찬성과 반대만 요구할 때 어떤 관점이 사라질 수 있을까요?”입니다. 시간, 대상, 질문인지 진술인지까지 함께 확인하세요.",
-            "de": "Gemeint ist: Welche Perspektiven verschwinden, wenn eine Frage nur Zustimmung oder Ablehnung zulässt? Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
-            "en": "The meaning is: What perspectives can disappear when a question allows only yes or no? Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
+            "de": "Gemeint ist: Welche Perspektiven können verloren gehen, wenn eine Frage nur Zustimmung oder Ablehnung zulässt? Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
+            "en": "The meaning is: Which perspectives might be lost when a question allows only support or opposition? Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
           },
           "sourceIds": [
             "smalltalk_c2_0012"
@@ -31226,8 +31226,8 @@
           "options": [
             {
               "ko": "질문이 찬성과 반대만 요구할 때 어떤 관점이 사라질 수 있을까요?",
-              "de": "Welche Perspektiven verschwinden, wenn eine Frage nur Zustimmung oder Ablehnung zulässt?",
-              "en": "What perspectives can disappear when a question allows only yes or no?"
+              "de": "Welche Perspektiven können verloren gehen, wenn eine Frage nur Zustimmung oder Ablehnung zulässt?",
+              "en": "Which perspectives might be lost when a question allows only support or opposition?"
             },
             {
               "ko": "자동 제재에 이의 제기 경로가 실제로 열려 있나요?",
@@ -32702,7 +32702,7 @@
             {
               "ko": "결정을 내리는 사람과 그 결정을 말로 옮기는 사람이 다른 것 같은데, 어떻게 보세요?",
               "de": "Wer entscheidet und wer die Entscheidung ausspricht, scheint mir nicht dieselbe Person zu sein. Wie sehen Sie das?",
-              "en": "Who decides and who voices the decision seem to be different people. How do you see it?"
+              "en": "The person who makes the decision seems to be different from the one who announces it. How do you see it?"
             },
             {
               "ko": "돌봄을 가족 책임으로 규정하는 순간 공공 책임은 어떻게 바뀌나요?",
@@ -34210,12 +34210,12 @@
           "options": [
             {
               "ko": "이의 신청을 하려면 먼저 어떤 자료가 필요한지 안내받을 수 있을까요?",
-              "de": "Könnte ich zunächst erfahren welche Unterlagen ich für einen Einspruch brauche?",
+              "de": "Könnte ich zunächst erfahren, welche Unterlagen ich für einen Einspruch brauche?",
               "en": "Could I first be told what materials I need for an appeal?"
             },
             {
               "ko": "추가 자료를 내도 같은 기준으로 판단한다면 재검토의 범위는 어디까지인가요?",
-              "de": "Wie weit reicht die Überprüfung wenn trotz zusätzlicher Unterlagen nach denselben Kriterien entschieden wird?",
+              "de": "Wie weit reicht die Überprüfung, wenn trotz zusätzlicher Unterlagen nach denselben Kriterien entschieden wird?",
               "en": "How far does the review extend if the same criteria are used even after additional materials are submitted?"
             },
             {
@@ -34248,7 +34248,7 @@
           "options": [
             {
               "ko": "통지문에 적힌 기준이 제 경우에도 적용되는지 확인하고 싶습니다.",
-              "de": "Ich möchte prüfen ob die in der Mitteilung genannten Kriterien auch in meinem Fall gelten.",
+              "de": "Ich möchte prüfen, ob die in der Mitteilung genannten Kriterien auch in meinem Fall gelten.",
               "en": "I would like to check whether the criteria stated in the notice also apply in my case."
             },
             {
@@ -34258,7 +34258,7 @@
             },
             {
               "ko": "예외가 있다면 단서만 짧게 말하기보다 어디에 적용되는지 함께 알려 주시면 좋겠습니다.",
-              "de": "Wenn es Ausnahmen gibt wäre es hilfreich nicht nur den Vorbehalt kurz zu nennen sondern auch zu erklären wo er gilt.",
+              "de": "Wenn es Ausnahmen gibt, wäre es hilfreich, nicht nur den Vorbehalt kurz zu nennen, sondern auch zu erklären, wo er gilt.",
               "en": "If there are exceptions, it would help to explain where they apply rather than only mention the caveat briefly."
             }
           ],
@@ -34354,19 +34354,19 @@
             },
             {
               "ko": "추가 자료를 내도 같은 기준으로 판단한다면 재검토의 범위는 어디까지인가요?",
-              "de": "Wie weit reicht die Überprüfung wenn trotz zusätzlicher Unterlagen nach denselben Kriterien entschieden wird?",
+              "de": "Wie weit reicht die Überprüfung, wenn trotz zusätzlicher Unterlagen nach denselben Kriterien entschieden wird?",
               "en": "How far does the review extend if the same criteria are used even after additional materials are submitted?"
             },
             {
               "ko": "이의 신청을 하려면 먼저 어떤 자료가 필요한지 안내받을 수 있을까요?",
-              "de": "Könnte ich zunächst erfahren welche Unterlagen ich für einen Einspruch brauche?",
+              "de": "Könnte ich zunächst erfahren, welche Unterlagen ich für einen Einspruch brauche?",
               "en": "Could I first be told what materials I need for an appeal?"
             }
           ],
           "correctIndex": 2,
           "explanation": {
             "ko": "이 표현의 내용은 “이의 신청을 하려면 먼저 어떤 자료가 필요한지 안내받을 수 있을까요?”입니다. 시간, 대상, 질문인지 진술인지까지 함께 확인하세요.",
-            "de": "Gemeint ist: Könnte ich zunächst erfahren welche Unterlagen ich für einen Einspruch brauche? Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
+            "de": "Gemeint ist: Könnte ich zunächst erfahren, welche Unterlagen ich für einen Einspruch brauche? Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
             "en": "The meaning is: Could I first be told what materials I need for an appeal? Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
           },
           "sourceIds": [
@@ -34387,12 +34387,12 @@
           "options": [
             {
               "ko": "예외가 있다면 단서만 짧게 말하기보다 어디에 적용되는지 함께 알려 주시면 좋겠습니다.",
-              "de": "Wenn es Ausnahmen gibt wäre es hilfreich nicht nur den Vorbehalt kurz zu nennen sondern auch zu erklären wo er gilt.",
+              "de": "Wenn es Ausnahmen gibt, wäre es hilfreich, nicht nur den Vorbehalt kurz zu nennen, sondern auch zu erklären, wo er gilt.",
               "en": "If there are exceptions, it would help to explain where they apply rather than only mention the caveat briefly."
             },
             {
               "ko": "통지문에 적힌 기준이 제 경우에도 적용되는지 확인하고 싶습니다.",
-              "de": "Ich möchte prüfen ob die in der Mitteilung genannten Kriterien auch in meinem Fall gelten.",
+              "de": "Ich möchte prüfen, ob die in der Mitteilung genannten Kriterien auch in meinem Fall gelten.",
               "en": "I would like to check whether the criteria stated in the notice also apply in my case."
             },
             {
@@ -34404,7 +34404,7 @@
           "correctIndex": 1,
           "explanation": {
             "ko": "이 표현의 내용은 “통지문에 적힌 기준이 제 경우에도 적용되는지 확인하고 싶습니다.”입니다. 시간, 대상, 질문인지 진술인지까지 함께 확인하세요.",
-            "de": "Gemeint ist: Ich möchte prüfen ob die in der Mitteilung genannten Kriterien auch in meinem Fall gelten. Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
+            "de": "Gemeint ist: Ich möchte prüfen, ob die in der Mitteilung genannten Kriterien auch in meinem Fall gelten. Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
             "en": "The meaning is: I would like to check whether the criteria stated in the notice also apply in my case. Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
           },
           "sourceIds": [
@@ -34425,7 +34425,7 @@
           "options": [
             {
               "ko": "추가 자료를 내도 같은 기준으로 판단한다면 재검토의 범위는 어디까지인가요?",
-              "de": "Wie weit reicht die Überprüfung wenn trotz zusätzlicher Unterlagen nach denselben Kriterien entschieden wird?",
+              "de": "Wie weit reicht die Überprüfung, wenn trotz zusätzlicher Unterlagen nach denselben Kriterien entschieden wird?",
               "en": "How far does the review extend if the same criteria are used even after additional materials are submitted?"
             },
             {
@@ -34435,14 +34435,14 @@
             },
             {
               "ko": "이의 신청을 하려면 먼저 어떤 자료가 필요한지 안내받을 수 있을까요?",
-              "de": "Könnte ich zunächst erfahren welche Unterlagen ich für einen Einspruch brauche?",
+              "de": "Könnte ich zunächst erfahren, welche Unterlagen ich für einen Einspruch brauche?",
               "en": "Could I first be told what materials I need for an appeal?"
             }
           ],
           "correctIndex": 0,
           "explanation": {
             "ko": "이 표현의 내용은 “추가 자료를 내도 같은 기준으로 판단한다면 재검토의 범위는 어디까지인가요?”입니다. 시간, 대상, 질문인지 진술인지까지 함께 확인하세요.",
-            "de": "Gemeint ist: Wie weit reicht die Überprüfung wenn trotz zusätzlicher Unterlagen nach denselben Kriterien entschieden wird? Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
+            "de": "Gemeint ist: Wie weit reicht die Überprüfung, wenn trotz zusätzlicher Unterlagen nach denselben Kriterien entschieden wird? Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
             "en": "The meaning is: How far does the review extend if the same criteria are used even after additional materials are submitted? Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
           },
           "sourceIds": [
@@ -34463,7 +34463,7 @@
           "options": [
             {
               "ko": "통지문에 적힌 기준이 제 경우에도 적용되는지 확인하고 싶습니다.",
-              "de": "Ich möchte prüfen ob die in der Mitteilung genannten Kriterien auch in meinem Fall gelten.",
+              "de": "Ich möchte prüfen, ob die in der Mitteilung genannten Kriterien auch in meinem Fall gelten.",
               "en": "I would like to check whether the criteria stated in the notice also apply in my case."
             },
             {
@@ -34473,14 +34473,14 @@
             },
             {
               "ko": "예외가 있다면 단서만 짧게 말하기보다 어디에 적용되는지 함께 알려 주시면 좋겠습니다.",
-              "de": "Wenn es Ausnahmen gibt wäre es hilfreich nicht nur den Vorbehalt kurz zu nennen sondern auch zu erklären wo er gilt.",
+              "de": "Wenn es Ausnahmen gibt, wäre es hilfreich, nicht nur den Vorbehalt kurz zu nennen, sondern auch zu erklären, wo er gilt.",
               "en": "If there are exceptions, it would help to explain where they apply rather than only mention the caveat briefly."
             }
           ],
           "correctIndex": 2,
           "explanation": {
             "ko": "이 표현의 내용은 “예외가 있다면 단서만 짧게 말하기보다 어디에 적용되는지 함께 알려 주시면 좋겠습니다.”입니다. 시간, 대상, 질문인지 진술인지까지 함께 확인하세요.",
-            "de": "Gemeint ist: Wenn es Ausnahmen gibt wäre es hilfreich nicht nur den Vorbehalt kurz zu nennen sondern auch zu erklären wo er gilt. Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
+            "de": "Gemeint ist: Wenn es Ausnahmen gibt, wäre es hilfreich, nicht nur den Vorbehalt kurz zu nennen, sondern auch zu erklären, wo er gilt. Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
             "en": "The meaning is: If there are exceptions, it would help to explain where they apply rather than only mention the caveat briefly. Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
           },
           "sourceIds": [
@@ -34518,7 +34518,7 @@
           "correctIndex": 2,
           "explanation": {
             "ko": "“이의 신청을 하려면 먼저 어떤 자료가 필요한지 안내받을 수 있을까요?” — 이의 신청을 준비하며 전화로 문의해요. 먼저 어떤 자료가 필요한지 안내를 요청해요.",
-            "de": "„이의 신청을 하려면 먼저 어떤 자료가 필요한지 안내받을 수 있을까요?“ bedeutet: Könnte ich zunächst erfahren welche Unterlagen ich für einen Einspruch brauche?",
+            "de": "„이의 신청을 하려면 먼저 어떤 자료가 필요한지 안내받을 수 있을까요?“ bedeutet: Könnte ich zunächst erfahren, welche Unterlagen ich für einen Einspruch brauche?",
             "en": "“이의 신청을 하려면 먼저 어떤 자료가 필요한지 안내받을 수 있을까요?” means: Could I first be told what materials I need for an appeal?"
           },
           "sourceIds": [
@@ -34712,14 +34712,14 @@
             {
               "ko": "결정을 내리는 사람과 그 결정을 말로 옮기는 사람이 다른 것 같은데, 어떻게 보세요?",
               "de": "Wer entscheidet und wer die Entscheidung ausspricht, scheint mir nicht dieselbe Person zu sein. Wie sehen Sie das?",
-              "en": "Who decides and who voices the decision seem to be different people. How do you see it?"
+              "en": "The person who makes the decision seems to be different from the one who announces it. How do you see it?"
             }
           ],
           "correctIndex": 2,
           "explanation": {
             "ko": "이 표현의 내용은 “결정을 내리는 사람과 그 결정을 말로 옮기는 사람이 다른 것 같은데, 어떻게 보세요?”입니다. 시간, 대상, 질문인지 진술인지까지 함께 확인하세요.",
             "de": "Gemeint ist: Wer entscheidet und wer die Entscheidung ausspricht, scheint mir nicht dieselbe Person zu sein. Wie sehen Sie das? Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
-            "en": "The meaning is: Who decides and who voices the decision seem to be different people. How do you see it? Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
+            "en": "The meaning is: The person who makes the decision seems to be different from the one who announces it. How do you see it? Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
           },
           "sourceIds": [
             "smalltalk_c2_0019"
@@ -34795,7 +34795,7 @@
           "explanation": {
             "ko": "“결정을 내리는 사람과 그 결정을 말로 옮기는 사람이 다른 것 같은데, 어떻게 보세요?” — 결정하는 사람과 그 결정을 말로 전하는 사람이 다른 것 같다고 의견을 구해요.",
             "de": "„결정을 내리는 사람과 그 결정을 말로 옮기는 사람이 다른 것 같은데, 어떻게 보세요?“ bedeutet: Wer entscheidet und wer die Entscheidung ausspricht, scheint mir nicht dieselbe Person zu sein. Wie sehen Sie das?",
-            "en": "“결정을 내리는 사람과 그 결정을 말로 옮기는 사람이 다른 것 같은데, 어떻게 보세요?” means: Who decides and who voices the decision seem to be different people. How do you see it?"
+            "en": "“결정을 내리는 사람과 그 결정을 말로 옮기는 사람이 다른 것 같은데, 어떻게 보세요?” means: The person who makes the decision seems to be different from the one who announces it. How do you see it?"
           },
           "sourceIds": [
             "smalltalk_c2_0019",
@@ -34844,7 +34844,7 @@
             {
               "ko": "결정을 내리는 사람과 그 결정을 말로 옮기는 사람이 다른 것 같은데, 어떻게 보세요?",
               "de": "Wer entscheidet und wer die Entscheidung ausspricht, scheint mir nicht dieselbe Person zu sein. Wie sehen Sie das?",
-              "en": "Who decides and who voices the decision seem to be different people. How do you see it?"
+              "en": "The person who makes the decision seems to be different from the one who announces it. How do you see it?"
             },
             {
               "ko": "말로만 정한 건 시간이 지나면 서로 다르게 기억하더라고요.",
@@ -34882,7 +34882,7 @@
             {
               "ko": "결정을 내리는 사람과 그 결정을 말로 옮기는 사람이 다른 것 같은데, 어떻게 보세요?",
               "de": "Wer entscheidet und wer die Entscheidung ausspricht, scheint mir nicht dieselbe Person zu sein. Wie sehen Sie das?",
-              "en": "Who decides and who voices the decision seem to be different people. How do you see it?"
+              "en": "The person who makes the decision seems to be different from the one who announces it. How do you see it?"
             },
             {
               "ko": "이 집 이야기에 저도 한 줄쯤은 쓰는 사람이고 싶어요.",

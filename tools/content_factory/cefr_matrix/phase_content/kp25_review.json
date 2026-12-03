@@ -16,16 +16,16 @@
     },
     {
       "taskId": "KP25:production:01",
-      "sha256": "92df3ae9e583370ff148b7d6e42a915050fa0cfd593ac6067dd9ebf3567f2c9e",
+      "sha256": "7da05545eeabb9ffba2d4821a7c2b96c44d583ad495fec7369f41c29b109e899",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Quoted proposition modifies claim/explanation, explicitly unverified/error-free and unsupported cost-half claims remain claims. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Quoted proposition modifies claim/explanation, explicitly unverified/error-free and unsupported cost-half claims remain claims. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP25:grammar:02",
@@ -42,16 +42,16 @@
     },
     {
       "taskId": "KP25:production:02",
-      "sha256": "77a9ee390d00d5e7a8d27aaaca02b18906e31da79e400b4de53c1c3015934050",
+      "sha256": "662f9302581e285fdcc6f4eb33b2e4a5814cd043b93a04ab5f4762458fba0698",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Only registered applicant/designated reviewer necessary conditions; additional review/training remain, not sufficient approval. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Only registered applicant/designated reviewer necessary conditions; additional review/training remain, not sufficient approval. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP25:grammar:03",
@@ -68,16 +68,16 @@
     },
     {
       "taskId": "KP25:production:03",
-      "sha256": "a98ea487f5c6a3caa51819830bbf2a83956261a00095429aa65c67b0e6152341",
+      "sha256": "4959032d3fdea8768d804d53c6796bb61ad3188643ccda4412b9431490669848",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Public summary excludes identifiers; copy provision excludes original removal. Main permission and limiting proviso both preserved. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Public summary excludes identifiers; copy provision excludes original removal. Main permission and limiting proviso both preserved. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP25:grammar:04",
@@ -94,16 +94,16 @@
     },
     {
       "taskId": "KP25:production:04",
-      "sha256": "ca36c38602f00a3fc5bac7f8608d83909317fcdb46e8827e1f1f4aa3d481dc95",
+      "sha256": "588300dba22000da6a0a274af7229a13b6f32a6a013ab83c3d701e71ec62af50",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Only named major/affiliation category disregarded; registration/training requirement retained. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Only named major/affiliation category disregarded; registration/training requirement retained. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP25:grammar:05",
@@ -120,16 +120,16 @@
     },
     {
       "taskId": "KP25:production:05",
-      "sha256": "8fb4874126ac86576947fbc2fd1e5b9b925e0e68527dd7608925b77d07a024b2",
+      "sha256": "9a8bb07288fc923390ac6c619d1c8fd02b64d677cc743f1033152f2ac7800203",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Already differing definitions/missing evidence is judgement premise, not hypothetical universal rule. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Already differing definitions/missing evidence is judgement premise, not hypothetical universal rule. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP25:grammar:06",
@@ -146,16 +146,16 @@
     },
     {
       "taskId": "KP25:production:06",
-      "sha256": "164207035c6d3e7725a691812d65ad70c7f1bc63eab9e8ed9f25473d1c37cee3",
+      "sha256": "d18b6ed335e7cf8320a9386ddca3bc035de97c3667b96cd748d06f67f2c07408",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Proportional clarity/scope-check judgement from shared use/large impact, no new institutional power. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Proportional clarity/scope-check judgement from shared use/large impact, no new institutional power. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP25:grammar:07",
@@ -172,16 +172,16 @@
     },
     {
       "taskId": "KP25:production:07",
-      "sha256": "5be81349ebbf94c6ba32aa1e543422e66a42651426ffe619bce331fde29cb6ba",
+      "sha256": "e08738692c4d02e662932164779a141d2c36803acbb6e3316e2c0f4994161484",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Written speaker wish or assessment, not committee decision/court ruling. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Written speaker wish or assessment, not committee decision/court ruling. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP25:grammar:08",
@@ -198,16 +198,16 @@
     },
     {
       "taskId": "KP25:production:08",
-      "sha256": "8264beed6255a64f9272873c51111abfaa5cdc3ccf1e6c8f0d8e159998c817f0",
+      "sha256": "d4e0998b4608113e3a70a1da4a6f8aabbdf9023825b55c8b732c1d3ad5831d3f",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Nominalised action confirms records-team date check or research-team reproduction goal, approval/distribution actor unknown. Goal not successful reproduction. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Nominalised action confirms records-team date check or research-team reproduction goal, approval/distribution actor unknown. Goal not successful reproduction. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP25:listening:01",

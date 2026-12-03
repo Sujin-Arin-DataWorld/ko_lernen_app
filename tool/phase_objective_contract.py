@@ -6,9 +6,8 @@ contract, not a claim that a task proves an entire language skill.
 import hashlib
 import json
 
-# Current binding reviewers. Astra wrote the original bindings; Claude
-# re-reviews bindings whose task text it re-authored (2026-11-24 onward).
-REVIEWERS = frozenset({'Astra', 'Claude'})
+# Reviewers recorded in the content-addressed editorial ledgers.
+REVIEWERS = frozenset({'Astra', 'Claude', 'Codex'})
 
 
 def digest(value):

@@ -5036,13 +5036,42 @@
       "recordId": "KP28:grammar:07",
       "jsonPointer": "/tasks/6/practice/sourceKo",
       "sourceLevel": "C2",
-      "quote": "직접 가 보니 그곳은 조용하던가요? 저는 가 보지 않았어요.",
-      "contextSha256": "e0a6022d9a5e68a68438d881734544073c5f456ed81933c5e382c654d1a186cb",
+      "quote": "직접 가 보니 그곳은 조용하던가요?",
+      "contextSha256": "50844e67799607431b04fb4655d8a0576cd81baab60fcc801f56e2200e641e38",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "직접 방문한 상대의 경험을 묻고 질문자는 방문하지 않았음을 명시한다. 신규 Phase 자료의 수용 용례이며 기존 콘텐츠 재사용이나 산출 숙달 근거로 소급하지 않는다."
+      "rationaleKo": "직접 방문한 상대의 경험을 묻고 질문자는 방문하지 않았음을 명시한다. 신규 Phase 자료의 수용 용례이며 기존 콘텐츠 재사용이나 산출 숙달 근거로 소급하지 않는다.",
+      "originalReview": {
+        "phaseId": "KP28",
+        "grammarKey": "G6:-던가1",
+        "sourcePath": "tools/content_factory/cefr_matrix/phase_content/kp28.json",
+        "recordId": "KP28:grammar:07",
+        "jsonPointer": "/tasks/6/practice/sourceKo",
+        "sourceLevel": "C2",
+        "quote": "직접 가 보니 그곳은 조용하던가요? 저는 가 보지 않았어요.",
+        "contextSha256": "e0a6022d9a5e68a68438d881734544073c5f456ed81933c5e382c654d1a186cb",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "직접 방문한 상대의 경험을 묻고 질문자는 방문하지 않았음을 명시한다. 신규 Phase 자료의 수용 용례이며 기존 콘텐츠 재사용이나 산출 숙달 근거로 소급하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Codex",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-03",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "e0a6022d9a5e68a68438d881734544073c5f456ed81933c5e382c654d1a186cb",
+        "originalReviewSha256": "78ae982118d156ac164f4ef14177878a5e7cdc929617e2bd3b3a61731117f887",
+        "contextSha256": "50844e67799607431b04fb4655d8a0576cd81baab60fcc801f56e2200e641e38",
+        "quote": "직접 가 보니 그곳은 조용하던가요?"
+      }
     },
     {
       "phaseId": "KP28",

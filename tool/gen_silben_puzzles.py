@@ -40,6 +40,10 @@ MAX_WORD_USES = 3  # 레벨 내 단어 재사용 상한
 DISTRACTORS = 3
 SEED = 20260811
 
+# A spare syllable must not complete an equally plausible translation when all
+# crossings are fixed (색조, 보고문, 유형). This only affects distractor tiles.
+AMBIGUOUS_SPARES = {"색깔": "조", "보고서": "문", "전형": "유"}
+
 
 def is_pure_hangul(w):
     return 2 <= len(w) <= 3 and all("가" <= c <= "힣" for c in w)
@@ -101,6 +105,12 @@ def refresh_existing_copy(existing_levels, by_level):
                 source = by_answer.get(word["answer"]) or all_sources.get(
                     word["answer"]
                 )
+                # These standalone nouns remain in approved grids after the
+                # vocabulary course expanded their headwords to phrases.
+                if source is None and word["answer"] in {"신고", "제재"}:
+                    if all(word.get(k) for k in ("german", "english", "exampleKo", "exampleDe", "exampleEn")):
+                        refreshed_words.append(dict(word))
+                        continue
                 if source is None:
                     raise ValueError(
                         f"{level}:{puzzle.get('id')}: missing source {word['answer']!r}"
@@ -302,6 +312,17 @@ def main():
         out["levels"][level] = puzzles
         print(f"{level}: {len(puzzles)} Rätsel "
               f"(단어 재사용 max {max(usage.values()) if usage else 0})")
+
+    for puzzles in out["levels"].values():
+        for puzzle in puzzles:
+            answers = [word["answer"] for word in puzzle["words"]]
+            forbidden = {AMBIGUOUS_SPARES[a] for a in answers if a in AMBIGUOUS_SPARES}
+            needed = set("".join(answers))
+            for i, tile in enumerate(puzzle["pool"]):
+                if tile in forbidden and tile not in needed:
+                    puzzle["pool"][i] = next(
+                        c for c in "집빛숲길꽃봄꿈별" if c not in puzzle["pool"] and c not in forbidden
+                    )
 
     if "--write" in sys.argv:
         with open(OUT, "w", encoding="utf-8", newline="") as f:

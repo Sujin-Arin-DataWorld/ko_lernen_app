@@ -1549,7 +1549,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-거들랑1 문장 만들기",
@@ -1581,7 +1581,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "소식을 듣거들랑 나에게도 알려 줘."
+              "소식을 듣거들랑 나에게도 알려 줘.",
+              "소식을 듣거들랑 내게도 알려 줘."
             ],
             "rejectedAnswers": [
               "이미 소식을 들었으니 지금 보고해."
@@ -1609,7 +1610,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "시간이 나거들랑 같이 확인하자."
+              "시간이 나거들랑 같이 확인하자.",
+              "시간이 나거들랑 함께 확인하자."
             ],
             "rejectedAnswers": [
               "반드시 지금 확인해."
@@ -1633,7 +1635,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-거들랑2 문장 만들기",
@@ -1665,7 +1667,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "나도 그 사정은 잘 알거들랑."
+              "나도 그 사정은 잘 알거들랑.",
+              "그 사정은 나도 잘 알거들랑."
             ],
             "rejectedAnswers": [
               "앞으로 그 사정을 알게 되면 말할게."
@@ -1693,7 +1696,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "나도 그 기록을 읽었거들랑."
+              "나도 그 기록을 읽었거들랑.",
+              "그 기록은 나도 읽었거들랑."
             ],
             "rejectedAnswers": [
               "그 기록을 아직 읽지 않았어."
@@ -1717,7 +1721,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-네1 문장 만들기",
@@ -1749,7 +1753,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "나는 그 설명을 이해하겠네."
+              "나는 그 설명을 이해하겠네.",
+              "그 설명은 나도 이해하겠네."
             ],
             "rejectedAnswers": [
               "상대는 그 설명에 반드시 동의해야 한다."
@@ -1777,7 +1782,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그 자료는 내가 보관하겠네."
+              "그 자료는 내가 보관하겠네.",
+              "내가 그 자료를 보관하겠네."
             ],
             "rejectedAnswers": [
               "그 자료는 자네가 반드시 보관해야 하네."
@@ -1801,7 +1807,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-나2 문장 만들기",
@@ -1833,7 +1839,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "자네는 어떻게 생각하나?"
+              "자네는 어떻게 생각하나?",
+              "자넨 어떻게 생각하나?"
             ],
             "rejectedAnswers": [
               "자네는 이미 동의했네."
@@ -1861,7 +1868,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "자네는 이 자료를 읽었나?"
+              "자네는 이 자료를 읽었나?",
+              "이 자료는 자네가 읽었나?"
             ],
             "rejectedAnswers": [
               "자네는 이 자료를 읽었네."
@@ -1885,7 +1893,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-게3 문장 만들기",
@@ -1917,7 +1925,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 자료부터 읽어 보게."
+              "이 자료부터 읽어 보게.",
+              "이 자료를 먼저 읽어 보게."
             ],
             "rejectedAnswers": [
               "이 자료의 사용을 승인하네."
@@ -1945,7 +1954,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 항목부터 확인하게."
+              "이 항목부터 확인하게.",
+              "먼저 이 항목을 확인하게."
             ],
             "rejectedAnswers": [
               "자네를 최종 담당자로 정하네."
@@ -1969,7 +1979,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-게4 문장 만들기",
@@ -2001,7 +2011,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이것 보게, 순서가 바뀌었네."
+              "이것 보게, 순서가 바뀌었네.",
+              "이것 보게, 순서가 달라졌네."
             ],
             "rejectedAnswers": [
               "이 순서를 지금 바꾸게."
@@ -2029,7 +2040,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "여보게, 이름이 빠졌네."
+              "여보게, 이름이 빠졌네.",
+              "여보게, 이름이 누락됐네."
             ],
             "rejectedAnswers": [
               "그 이름을 지금 삭제하게."
@@ -2053,7 +2065,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는구만 문장 만들기",
@@ -2061,18 +2073,18 @@
         "de": "-는구만: einen Satz bilden"
       },
       "teaching": {
-        "ko": "알게 된 사실에 감탄하는 표시적 구어예요. 말끝만으로 화자의 세대·성별·직위를 정하지 않습니다.",
-        "en": "A marked spoken exclamation on noticing something. The ending alone identifies no generation, gender or role.",
-        "de": "Ein markierter mündlicher Ausruf beim Bemerken. Das Satzende bestimmt weder Generation noch Geschlecht oder Rolle."
+        "ko": "새롭게 깨달았을 때 쓰는 감탄형의 표준 표기는 -구먼이에요. 대사에서는 비표준 구어형 -구만도 들을 수 있어요. 말끝만으로 나이·성별·지위를 알 수는 없어요.",
+        "en": "The standard written ending for this exclamation of discovery is -구먼. Dialogue can also use the nonstandard spoken form -구만. The ending does not identify age, gender or status.",
+        "de": "Die Standardform des Ausrufs beim Erkennen lautet -구먼. In gesprochener Rede hört man auch die nicht standardsprachliche Variante -구만. Die Endung legt Alter, Geschlecht oder Stellung nicht fest."
       },
       "examplesKo": [
-        "생각보다 일이 복잡하구만."
+        "생각보다 일이 복잡하구먼."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "극중 표시적 감탄 대사만 / 생각보다 일 복잡 / 복잡하구만",
+        "sourceKo": "극중 인물이 예상보다 복잡한 일을 보고 감탄한다. 감탄 종결형 -구먼을 써 보세요.",
         "questions": [
           {
             "id": "sentence",
@@ -2085,22 +2097,25 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "생각보다 일이 복잡하구만."
+              "생각보다 일이 복잡하구먼.",
+              "생각했던 것보다 일이 복잡하구먼.",
+              "생각보다 일이 복잡하구만.",
+              "생각했던 것보다 일이 복잡하구만."
             ],
             "rejectedAnswers": [
               "이 일이 앞으로 반드시 복잡해져야 하네."
             ],
             "explanation": {
-              "ko": "예: 생각보다 일이 복잡하구만. 의미가 다른 예: 이 일이 앞으로 반드시 복잡해져야 하네. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 생각보다 일이 복잡하구만. Meaning or register error: 이 일이 앞으로 반드시 복잡해져야 하네. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 생각보다 일이 복잡하구만. Fehler bei Bedeutung oder Register: 이 일이 앞으로 반드시 복잡해져야 하네. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 생각보다 일이 복잡하구먼. 의미가 다른 예: 이 일이 앞으로 반드시 복잡해져야 하네. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
+              "en": "Example: 생각보다 일이 복잡하구먼. Meaning or register error: 이 일이 앞으로 반드시 복잡해져야 하네. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
+              "de": "Beispiel: 생각보다 일이 복잡하구먼. Fehler bei Bedeutung oder Register: 이 일이 앞으로 반드시 복잡해져야 하네. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "극중 표시적 감탄 대사만 / 이제 내용 이해 / 이해하는구만",
+        "sourceKo": "극중 인물이 이제 내용을 이해했음을 깨닫고 감탄한다. 동사에 -는구먼을 써 보세요.",
         "questions": [
           {
             "id": "sentence",
@@ -2113,15 +2128,18 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이제 내용을 이해하는구만."
+              "이제 내용을 이해하는구먼.",
+              "이제 그 내용을 이해하는구먼.",
+              "이제 내용을 이해하는구만.",
+              "이제 그 내용을 이해하는구만."
             ],
             "rejectedAnswers": [
               "지금 반드시 내용을 이해하게."
             ],
             "explanation": {
-              "ko": "예: 이제 내용을 이해하는구만. 의미가 다른 예: 지금 반드시 내용을 이해하게. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이제 내용을 이해하는구만. Meaning or register error: 지금 반드시 내용을 이해하게. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이제 내용을 이해하는구만. Fehler bei Bedeutung oder Register: 지금 반드시 내용을 이해하게. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이제 내용을 이해하는구먼. 의미가 다른 예: 지금 반드시 내용을 이해하게. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
+              "en": "Example: 이제 내용을 이해하는구먼. Meaning or register error: 지금 반드시 내용을 이해하게. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
+              "de": "Beispiel: 이제 내용을 이해하는구먼. Fehler bei Bedeutung oder Register: 지금 반드시 내용을 이해하게. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
             }
           }
         ]
@@ -2137,7 +2155,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는구먼 문장 만들기",
@@ -2169,7 +2187,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이제야 서로 뜻이 통하는구먼."
+              "이제야 서로 뜻이 통하는구먼.",
+              "이제야 서로의 뜻이 통하는구먼."
             ],
             "rejectedAnswers": [
               "모든 실행안에 동의가 끝났네."
@@ -2197,7 +2216,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "생각보다 기록이 많구먼."
+              "생각보다 기록이 많구먼.",
+              "생각했던 것보다 기록이 많구먼."
             ],
             "rejectedAnswers": [
               "모든 기록 검토를 끝냈네."
@@ -2221,7 +2241,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-소 문장 만들기",
@@ -2253,7 +2273,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "나는 그 의견에 동의하지 않소."
+              "나는 그 의견에 동의하지 않소.",
+              "나는 그 의견에는 동의하지 않소."
             ],
             "rejectedAnswers": [
               "나는 그 의견에 동의하오."
@@ -2281,7 +2302,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "나는 그 자료를 아직 읽지 않았소."
+              "나는 그 자료를 아직 읽지 않았소.",
+              "나는 아직 그 자료를 읽지 않았소."
             ],
             "rejectedAnswers": [
               "나는 그 자료를 모두 읽었소."
@@ -2305,7 +2327,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-으오 문장 만들기",
@@ -2337,7 +2359,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 책을 먼저 읽으오."
+              "이 책을 먼저 읽으오.",
+              "먼저 이 책을 읽으오."
             ],
             "rejectedAnswers": [
               "이 책을 복제해도 좋소."
@@ -2365,7 +2388,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 쪽지를 먼저 받으오."
+              "이 쪽지를 먼저 받으오.",
+              "먼저 이 쪽지를 받으오."
             ],
             "rejectedAnswers": [
               "이 쪽지를 받았으니 동의가 확정되었소."
@@ -2389,7 +2413,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-구려2 문장 만들기",
@@ -2421,7 +2445,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "날이 추우니 어서 들어오구려."
+              "날이 추우니 어서 들어오구려.",
+              "날씨가 추우니 어서 들어오구려."
             ],
             "rejectedAnswers": [
               "이미 안으로 들어왔구려."
@@ -2449,7 +2474,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "잠시 쉬어 가구려."
+              "잠시 쉬어 가구려.",
+              "잠깐 쉬어 가구려."
             ],
             "rejectedAnswers": [
               "이미 쉼이 끝났구려."
@@ -2473,7 +2499,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는구려 문장 만들기",
@@ -2505,7 +2531,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이제야 까닭을 알겠구려."
+              "이제야 까닭을 알겠구려.",
+              "이제야 그 까닭을 알겠구려."
             ],
             "rejectedAnswers": [
               "지금 그 까닭을 알아내시오."
@@ -2533,7 +2560,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "생각보다 이야기가 길어지는구려."
+              "생각보다 이야기가 길어지는구려.",
+              "생각했던 것보다 이야기가 길어지는구려."
             ],
             "rejectedAnswers": [
               "이야기를 더 길게 하시오."
@@ -2557,7 +2585,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-그려 문장 만들기",
@@ -2589,7 +2617,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "오늘은 이야기가 길어졌네그려."
+              "오늘은 이야기가 길어졌네그려.",
+              "오늘 이야기는 길어졌네그려."
             ],
             "rejectedAnswers": [
               "새 시행안을 승인하네."
@@ -2617,7 +2646,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "자네 뜻은 알겠네그려."
+              "자네 뜻은 알겠네그려.",
+              "자네의 뜻은 알겠네그려."
             ],
             "rejectedAnswers": [
               "자네 안에 전면 동의하네."
@@ -2641,7 +2671,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-네 문장 만들기",
@@ -2673,7 +2703,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "밖에 비가 오네요."
+              "밖에 비가 오네요.",
+              "밖에 지금 비가 오네요."
             ],
             "rejectedAnswers": [
               "비가 오도록 하세요."
@@ -2701,7 +2732,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "문이 열려 있네요."
+              "문이 열려 있네요.",
+              "문은 열려 있네요."
             ],
             "rejectedAnswers": [
               "제가 문을 열었어요."
@@ -2725,7 +2757,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-네2 문장 만들기",
@@ -2757,7 +2789,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이렇게 조용할 수가 없네!"
+              "이렇게 조용할 수가 없네!",
+              "이렇게까지 조용할 수가 없네!"
             ],
             "rejectedAnswers": [
               "여기는 전혀 조용하지 않네."
@@ -2785,7 +2818,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "생각보다 꼼꼼하네!"
+              "생각보다 꼼꼼하네!",
+              "생각했던 것보다 꼼꼼하네!"
             ],
             "rejectedAnswers": [
               "생각보다 전혀 꼼꼼하지 않네."
@@ -2809,7 +2843,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-으시- 문장 만들기",
@@ -2841,7 +2875,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "선생님이 오셨어. 내가 직접 뵈었어."
+              "선생님이 오셨어. 내가 직접 뵈었어.",
+              "선생님이 오셨어. 내가 직접 뵀어."
             ],
             "rejectedAnswers": [
               "선생님이 오신다고 들었지만 직접 보지는 못했어."
@@ -2869,7 +2904,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "선생님이 기다리신다고 들었어요. 직접 확인한 것은 아니에요."
+              "선생님이 기다리신다고 들었어요. 직접 확인한 것은 아니에요.",
+              "선생님께서 기다리신다고 들었어요. 직접 확인한 건 아니에요."
             ],
             "rejectedAnswers": [
               "선생님이 기다리시는 것을 직접 확인했어요."

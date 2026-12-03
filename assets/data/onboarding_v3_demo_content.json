@@ -524,7 +524,7 @@
         },
         {
           "ko": "어감",
-          "de": "Klangwirkung",
+          "de": "Beiklang eines Wortes",
           "en": "connotation"
         }
       ]
@@ -595,11 +595,11 @@
       "cloze": {
         "id": "cloze_c1_0066",
         "level": "c1",
-        "sentenceKo": "＿＿＿을 전통으로만 설명하면 대화가 멈췄어요.",
+        "sentenceKo": "이 보고서는 명절 가사 노동의 ＿＿＿이 어떻게 유지되는지 인터뷰를 통해 살펴본다.",
         "answer": "성별 분업",
-        "fullKo": "성별 분업을 전통으로만 설명하면 대화가 멈췄어요.",
-        "de": "Die geschlechtliche Arbeitsteilung nur als Tradition zu erklären stoppte das Gespräch.",
-        "en": "Explaining the gendered division of labor as only tradition stopped talk.",
+        "fullKo": "이 보고서는 명절 가사 노동의 성별 분업이 어떻게 유지되는지 인터뷰를 통해 살펴본다.",
+        "de": "Der Bericht untersucht anhand von Interviews, wie die geschlechtsspezifische Arbeitsteilung im Haushalt an Feiertagen fortbesteht.",
+        "en": "The report uses interviews to examine how the gendered division of domestic labor during holidays is maintained.",
         "distractors": [
           "돌봄 부담",
           "보이지 않는 일",
@@ -661,9 +661,9 @@
     "C2": {
       "phaseId": "KP25",
       "course": {
-        "ko": "오차가 모두 사라진다는 주장은 아직 검증되지 않았다.",
-        "de": "Die Behauptung, sämtliche Messabweichungen würden verschwinden, wurde noch nicht überprüft.",
-        "en": "The claim that all measurement errors will disappear has not yet been verified."
+        "ko": "이 규정에 따르면 신청자는 결정에 이의를 제기할 수 있다.",
+        "de": "Nach dieser Regelung können Antragstellende der Entscheidung widersprechen.",
+        "en": "Under this rule, applicants may challenge the decision."
       },
       "smalltalk": {
         "id": "smalltalk_c2_0001",

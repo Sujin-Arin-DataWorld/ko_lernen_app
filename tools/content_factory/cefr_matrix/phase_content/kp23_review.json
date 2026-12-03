@@ -16,16 +16,16 @@
     },
     {
       "taskId": "KP23:production:01",
-      "sha256": "9ee46ec67a3ba32803409f8d6abf958552042c36cac953532af6685653f72491",
+      "sha256": "ae403cc0cf0e190810840a7f90ae76592f97cc2758c71013f21029fb49e52867",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 는다기에 third-party statement gives speaker reason for sending/checking; no independent verification implied. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 는다기에 third-party statement gives speaker reason for sending/checking; no independent verification implied. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP23:grammar:02",
@@ -42,16 +42,16 @@
     },
     {
       "taskId": "KP23:production:02",
-      "sha256": "ca02f21ced7696da51e122479daffbc519ac0ea9f08a253a8dc8c9b3db1a5e0e",
+      "sha256": "89a582dc198f832089ed218fab2caae55ecb38b723a24ed35e6cc96bb6194af1",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 는다니1 inventory command-content-question variant 으라니: close-peer question asks missing recipient/object, not new order or 다니1 surprise; core gives polite recast. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 는다니1 inventory command-content-question variant 으라니: close-peer question asks missing recipient/object, not new order or 다니1 surprise; core gives polite recast. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP23:grammar:03",
@@ -68,16 +68,16 @@
     },
     {
       "taskId": "KP23:production:03",
-      "sha256": "6db6562207e774b4c9c3e0f2e38d16c48953b667545f44cce462264f2885a5b7",
+      "sha256": "573e8c1c9c2236da0e5285702b4e71f3596d1847b57ca8af60c771d812b8a884",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 자기에 reported joint review/comparison proposal motivates speaker attendance/preparation, not command or reversed actor. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 자기에 reported joint review/comparison proposal motivates speaker attendance/preparation, not command or reversed actor. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP23:grammar:04",
@@ -94,16 +94,16 @@
     },
     {
       "taskId": "KP23:production:04",
-      "sha256": "a6a3dce624f5cf3c19c8b71a982b778cc4454776b576403cf20e3a34062f593b",
+      "sha256": "eacbcaebacf10473bd2ed1d224e306b3f274a4817e608822584f261a3f0a11e3",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 더라고 direct comparison/reading of two tables/manuscript establishes only inspected difference, not hearsay. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 더라고 direct comparison/reading of two tables/manuscript establishes only inspected difference, not hearsay. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP23:grammar:05",
@@ -120,16 +120,16 @@
     },
     {
       "taskId": "KP23:production:05",
-      "sha256": "623fb4dc43880f7558b6dae38f169930a3396ddd25f9ff1724723a7b66d6f540",
+      "sha256": "777227a18ff628d2678b9417733058d0f6f704c815ed9e15f1806fc80044232d",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 데/데요 recollected direct visit/listening distinct from hearsay 대/대요; less-common register acknowledged and paraphrased 더라고요. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 데/데요 recollected direct visit/listening distinct from hearsay 대/대요; less-common register acknowledged and paraphrased 더라고요. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP23:grammar:06",
@@ -146,16 +146,16 @@
     },
     {
       "taskId": "KP23:production:06",
-      "sha256": "597296d5a0297de80305c8a18234afbb812635ac504a42b6e674c31ca0df5c15",
+      "sha256": "9b49b92a074ea64c626b75bc28f7ac5b4b72b73db9261998d69921a5289aba09",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 다니1 exclamatory reaction to reported workload/completion, not personal full inspection or missing-content question. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 다니1 exclamatory reaction to reported workload/completion, not personal full inspection or missing-content question. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP23:grammar:07",
@@ -172,16 +172,16 @@
     },
     {
       "taskId": "KP23:production:07",
-      "sha256": "7113255d498e919b6ac85c4fb0567938ef189c49808ede531f844d19ff216ea8",
+      "sha256": "9b940c988bfa4df011643cc963b22e8a098c931199c1757af48f4283f65bd6d9",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 는다는 것이 intended assistance/clarity versus increased work/confusion, not achieved benefit or malicious initial intention. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 는다는 것이 intended assistance/clarity versus increased work/confusion, not achieved benefit or malicious initial intention. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP23:grammar:08",
@@ -198,42 +198,42 @@
     },
     {
       "taskId": "KP23:production:08",
-      "sha256": "ca90d20fbacd4bcc71b93ddd95b56f39f36847fcdd1be14eb4d6ecba84495a25",
+      "sha256": "bb7a1be6e7d8ff96675086501c255cfdd34a1ecdbdac90c8775ca26bd3376ff4",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 를 가지고 statement/article as judgement grounds, insufficient for intention/agreement certainty, not physical carrying. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 를 가지고 statement/article as judgement grounds, insufficient for intention/agreement certainty, not physical carrying. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP23:listening:01",
-      "sha256": "3ab98d4690ef8015815d51de7eabea518db11a9a273f3d340173bc39dee97217",
+      "sha256": "84cd68a764425414649834e98dd54961d1f3b10b236e2e525f95380f2bc84767",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE: three distinct fictional recordings8Monday versus11Tuesday, origin→middle→last chain; last heard middle only. Original orders internal upload and asking committee about external permission, not external publication. Same-source repetition not independent approval; anonymous confirmation origin/identity explicitly unknown. Operations internal-sharing versus exhibition public-audience definitions distinct. Missing account/access list requires checking. Six mandatory chain/act/independence/definition criteria. Corrected inflected origin name before review."
+      "note": "KO/EN/DE: three distinct fictional recordings8Monday versus11Tuesday, origin→middle→last chain; last heard middle only. Original orders internal upload and asking committee about external permission, not external publication. Same-source repetition not independent approval; anonymous confirmation origin/identity explicitly unknown. Operations internal-sharing versus exhibition public-audience definitions distinct. Missing account/access list requires checking. Six mandatory chain/act/independence/definition criteria. Corrected inflected origin name before review. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP23:listening:02",
-      "sha256": "a0b8217eb34fe7f1a401dbd44af944f52b3f49aa9804efa752f59841f46366c3",
+      "sha256": "d293e5cc672aa8dda8878d51bad775a208deedab606f4b9e66b05b9d23f50015",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE: separate extended lecture source chain→speech act→term scope→correction limits. Repeated origin not new evidence, personal relay promise not approval power, admiration not full inspection. Unverified permission does not entail permanent prohibition. Three mandatory discourse/evidential contrasts."
+      "note": "KO/EN/DE: separate extended lecture source chain→speech act→term scope→correction limits. Repeated origin not new evidence, personal relay promise not approval power, admiration not full inspection. Unverified permission does not entail permanent prohibition. Three mandatory discourse/evidential contrasts. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP23:reading:01",

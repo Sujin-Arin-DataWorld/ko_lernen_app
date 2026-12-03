@@ -1,4 +1,5 @@
 import '../../services/haptic_service.dart';
+
 import 'package:flutter/material.dart';
 
 import '../../l10n/generated/app_localizations.dart';
@@ -11,6 +12,7 @@ import 'quest_content.dart';
 import 'quest_flow.dart';
 import 'quest_layout.dart';
 import 'quest_models.dart';
+import 'quest_text.dart';
 
 /// Partikel-Pop Quest: Partikel per Drag & Drop in den Slot ziehen.
 ///
@@ -56,6 +58,10 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
   String get _suffix => (widget.data['suffix'] as String?) ?? '';
   int get _correctIndex => (widget.data['correctIndex'] as num?)?.toInt() ?? 0;
 
+  bool _isAccepted(int index) =>
+      index == _correctIndex ||
+      (widget.data['acceptedIndices'] as List? ?? const []).contains(index);
+
   List<String> get _options {
     final raw = widget.data['options'] as List? ?? const [];
     return raw.cast<String>();
@@ -73,7 +79,7 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
   }
 
   String get _fullSentence =>
-      '$_prefix${_options.isNotEmpty ? _options[_correctIndex] : ''}$_suffix';
+      '$_prefix${_options.isNotEmpty ? _options[_passed ? _droppedIndex! : _correctIndex] : ''}$_suffix';
 
   @override
   void initState() {
@@ -119,7 +125,7 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
     final idx = _droppedIndex;
     if (_completed || idx == null) return;
 
-    final isCorrect = idx == _correctIndex;
+    final isCorrect = _isAccepted(idx);
 
     final instant = MediaQuery.disableAnimationsOf(context);
     if (isCorrect) {
@@ -194,7 +200,7 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
 
   Widget _buildSlot(AppL10n t, SoriSurfaces s) {
     final hasValue = _droppedIndex != null;
-    final isCorrect = hasValue && _droppedIndex == _correctIndex;
+    final isCorrect = hasValue && _isAccepted(_droppedIndex!);
 
     Color slotColor;
     if (!hasValue) {
@@ -301,7 +307,7 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
   }
 
   SoriAnswerState _answerState(int index) {
-    if (_completed && index == _correctIndex) return SoriAnswerState.correct;
+    if (_completed && index == _droppedIndex) return SoriAnswerState.correct;
     if (_lastWrong == index) return SoriAnswerState.wrong;
     if (_droppedIndex == index) return SoriAnswerState.selected;
     return SoriAnswerState.idle;
@@ -317,6 +323,10 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
     }
     final t = AppL10n.of(context);
     final langCode = Localizations.localeOf(context).languageCode;
+    final orderedOptions = questDisplayOrder(
+      _options.length,
+      _prefix + _suffix,
+    );
     final s = SoriSurfaces.of(context);
 
     return QuestLayout(
@@ -339,9 +349,8 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
           // Hinweis
           Text(
             t.particlePopHint,
-            style: SoriTextTheme.of(
-              context,
-            ).bodySmall.copyWith(color: s.textMuted),
+            style: SoriTextTheme.of(context).bodySmall
+                .copyWith(color: s.textMuted),
             textAlign: TextAlign.center,
           ),
           const SizedBox(height: 20),
@@ -370,14 +379,14 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
           const SizedBox(height: SoriGaps.questionToOptions),
 
           // Partikel-Chips
-          for (final entry in _options.asMap().entries) ...[
+          for (final (position, index) in orderedOptions.indexed) ...[
             SoriAnswerTile(
-              key: ValueKey('answer-${entry.key}'),
-              label: entry.value,
-              index: entry.key,
-              state: _answerState(entry.key),
-              selected: _droppedIndex == entry.key,
-              onTap: _completed ? null : () => _onAccept(entry.key),
+              key: ValueKey('answer-$index'),
+              label: _options[index],
+              index: position,
+              state: _answerState(index),
+              selected: _droppedIndex == index,
+              onTap: _completed ? null : () => _onAccept(index),
               compact: true,
             ),
             const SizedBox(height: SoriGaps.optionGap),

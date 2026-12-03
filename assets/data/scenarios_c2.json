@@ -207,7 +207,8 @@
               "영상 업로드 오류가 있었는데 결과에는 점수만 나오고 설명은 없었습니다.",
               "모든 탈락 사례를 다시 심사하면 채용 일정과 비용을 감당하기 어렵습니다.",
               "그렇다고 오류 가능성을 다툴 통로가 전혀 없어도 된다는 결론은 나오지 않습니다."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -419,7 +420,8 @@
               "통지에는 ‘기준 미충족’이라고만 쓰여 있어서 어떤 자료가 문제인지 알 수 없었습니다.",
               "자동 선별 덕분에 처리 기간이 크게 줄어든 것은 사실입니다.",
               "처리 속도가 빨라졌다는 성과가 잘못 거절된 사람의 구제 책임을 없애지는 않습니다."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -498,8 +500,8 @@
           "korean": "보상 절차 때문에 원인 조사가 늦어지지도 않았으면 합니다.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Die Ursachenklärung sollte aber auch nicht die Entschädigung verzögern.",
-            "en": "I also don't want the investigation to delay compensation."
+            "de": "Ich hoffe auch, dass das Entschädigungsverfahren die Ermittlung der Ursache nicht verzögert.",
+            "en": "I also hope the compensation process won't delay the investigation into the cause."
           }
         }
       ],
@@ -556,8 +558,8 @@
         {
           "speaker": "resident",
           "ko": "보상 절차 때문에 원인 조사가 늦어지지도 않았으면 합니다.",
-          "de": "Die Ursachenklärung sollte aber auch nicht die Entschädigung verzögern.",
-          "en": "I also don't want the investigation to delay compensation."
+          "de": "Ich hoffe auch, dass das Entschädigungsverfahren die Ermittlung der Ursache nicht verzögert.",
+          "en": "I also hope the compensation process won't delay the investigation into the cause."
         },
         {
           "speaker": "user",
@@ -631,7 +633,8 @@
               "가게 입장에서는 로봇 회사든 운영 업체든 한 곳에서 빨리 보상받고 싶습니다.",
               "현장 배치 담당자의 판단 실수로 정리하면 책임자가 명확해집니다.",
               "피해 구제 창구를 하나로 두는 것과 원인 책임을 한 주체에게 몰아주는 것은 다른 문제입니다."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -836,7 +839,8 @@
               "‘이 앱이 건강을 개선한다’고 써야 독자가 연구 의미를 바로 이해합니다.",
               "함께 나타났다는 결과를 앱이 개선했다는 원인 주장으로 바꾸면 연구 범위를 넘어섭니다.",
               "제목에 모든 방법론을 넣을 수는 없잖아요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1042,7 +1046,8 @@
               "중앙 경보가 늦게 내려와 현장에서는 판단할 정보가 부족했습니다.",
               "그런데 경보가 온 뒤에도 대피 안내는 한참 나오지 않았습니다.",
               "경보가 늦은 문제와 경보 이후 대피 결정이 지연된 문제를 한 책임으로 뭉뚱그릴 수는 없습니다."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1247,7 +1252,8 @@
               "모델마다 침수 지도가 달라서 어느 결과를 기준으로 삼아야 할지 모르겠습니다.",
               "예측 범위가 다르다는 사실이 아무 결정도 하지 말아야 한다는 뜻은 아닙니다.",
               "가장 큰 침수 범위를 기준으로 하면 과잉 투자가 될 가능성도 있습니다."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1452,7 +1458,8 @@
               "등록 시스템에서는 제 이름을 ‘June’으로 바꾸면 검색이 쉽다고 합니다.",
               "평소에도 그 이름으로 불리길 원하세요?",
               "아니요. 본문에는 ‘준희’를 쓰고, 발음이 어려우면 도움말만 붙이고 싶어요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1657,7 +1664,8 @@
               "재난 중 생수 가격이 급등하지 않도록 즉시 상한을 두어야 합니다.",
               "가격만 묶어 두면 필요한 곳에 물건이 도착하지 않는 역효과가 생길 수 있습니다.",
               "그렇다고 급등을 그대로 두면 구매력이 낮은 사람이 먼저 배제됩니다."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1862,7 +1870,8 @@
               "숫자 하나가 틀렸으니 전체 주장에 ‘거짓’ 라벨을 붙이는 편이 명확합니다.",
               "검증 가능한 사실과 정책에 대한 가치 판단을 같은 거짓 라벨로 묶어서는 안 됩니다.",
               "라벨을 세분화하면 이용자가 결론을 이해하기 어려워질 수 있습니다."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2067,7 +2076,8 @@
               "가족 사진 밑에 ‘모두가 기다리던 새 출발’이라고 쓰려고 했어요.",
               "그런데 이모는 그때 친구와 집을 한꺼번에 잃었다고 했죠?",
               "네. 우리에게 좋은 일이었다고 쓰면 이모의 기억을 틀렸다고 만드는 것 같아요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2279,7 +2289,8 @@
               "영상 덕분에 가게 매출이 늘었다는 연락을 받아서 처음에는 좋은 일이라고만 생각했습니다.",
               "하지만 영상에 나온 돌계단은 사유지인데 사람들이 사진을 찍으러 계속 들어옵니다.",
               "숨은 명소라는 표현이 장소를 발견해야 할 대상으로 만들면서 실제 생활 공간이라는 점을 가렸어요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2325,7 +2336,7 @@
           "korean": "세대라는 구분이 설명력을 갖는 부분은 있지만 자산과 소득의 차이까지 대신 설명하지는 못합니다.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Die Generationenkategorie erklärt einen Teil des Konflikts, ersetzt aber nicht die Unterschiede bei Vermögen und Einkommen.",
+            "de": "Die Einteilung nach Generationen erklärt einen Teil des Konflikts, erfasst aber die Unterschiede bei Vermögen und Einkommen nicht.",
             "en": "Generational categories explain part of the conflict, but cannot stand in for differences in wealth and income."
           }
         },
@@ -2357,8 +2368,8 @@
           "korean": "연령은 유지하되 자산 규모, 현재 소득, 실거주 여부를 함께 보여 주면 프레임의 한계도 드러납니다.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Wir können das Alter beibehalten, aber Vermögenshöhe, laufendes Einkommen und Eigennutzung mitzeigen.",
-            "en": "Keep age, but also show asset size, current income, and whether the home is owner-occupied."
+            "de": "Wenn wir das Alter weiterhin angeben und zusätzlich Vermögen, laufendes Einkommen und Eigennutzung ausweisen, werden auch die Grenzen dieser Betrachtungsweise deutlich.",
+            "en": "Keeping age in the comparison while also showing assets, current income and owner-occupancy reveals the limits of that framing."
           }
         }
       ],
@@ -2391,7 +2402,7 @@
         {
           "speaker": "user",
           "ko": "세대라는 구분이 설명력을 갖는 부분은 있지만 자산과 소득의 차이까지 대신 설명하지는 못합니다.",
-          "de": "Die Generationenkategorie erklärt einen Teil des Konflikts, ersetzt aber nicht die Unterschiede bei Vermögen und Einkommen.",
+          "de": "Die Einteilung nach Generationen erklärt einen Teil des Konflikts, erfasst aber die Unterschiede bei Vermögen und Einkommen nicht.",
           "en": "Generational categories explain part of the conflict, but cannot stand in for differences in wealth and income."
         },
         {
@@ -2415,8 +2426,8 @@
         {
           "speaker": "user",
           "ko": "연령은 유지하되 자산 규모, 현재 소득, 실거주 여부를 함께 보여 주면 프레임의 한계도 드러납니다.",
-          "de": "Wir können das Alter beibehalten, aber Vermögenshöhe, laufendes Einkommen und Eigennutzung mitzeigen.",
-          "en": "Keep age, but also show asset size, current income, and whether the home is owner-occupied."
+          "de": "Wenn wir das Alter weiterhin angeben und zusätzlich Vermögen, laufendes Einkommen und Eigennutzung ausweisen, werden auch die Grenzen dieser Betrachtungsweise deutlich.",
+          "en": "Keeping age in the comparison while also showing assets, current income and owner-occupancy reveals the limits of that framing."
         }
       ],
       "quests": [
@@ -2431,7 +2442,7 @@
                 "en": "Today's debate will focus on young people who do not own homes and older homeowners."
               },
               {
-                "de": "Die Generationenkategorie erklärt einen Teil des Konflikts, ersetzt aber nicht die Unterschiede bei Vermögen und Einkommen.",
+                "de": "Die Einteilung nach Generationen erklärt einen Teil des Konflikts, erfasst aber die Unterschiede bei Vermögen und Einkommen nicht.",
                 "en": "Generational categories explain part of the conflict, but cannot stand in for differences in wealth and income."
               },
               {
@@ -2450,7 +2461,7 @@
           "id": "quest_housing_tax_intergenerational_02",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Die Generationenkategorie erklärt einen Teil des Konflikts, ersetzt aber nicht die Unterschiede bei Vermögen und Einkommen.",
+            "promptDe": "Die Einteilung nach Generationen erklärt einen Teil des Konflikts, erfasst aber die Unterschiede bei Vermögen und Einkommen nicht.",
             "promptEn": "Generational categories explain part of the conflict, but cannot stand in for differences in wealth and income.",
             "options": [
               {
@@ -2478,13 +2489,14 @@
           "data": {
             "targetKo": "연령은 유지하되 자산 규모, 현재 소득, 실거주 여부를 함께 보여 주면 프레임의 한계도 드러납니다.",
             "audioKo": "연령은 유지하되 자산 규모, 현재 소득, 실거주 여부를 함께 보여 주면 프레임의 한계도 드러납니다.",
-            "promptDe": "Wir können das Alter beibehalten, aber Vermögenshöhe, laufendes Einkommen und Eigennutzung mitzeigen.",
-            "promptEn": "Keep age, but also show asset size, current income, and whether the home is owner-occupied.",
+            "promptDe": "Wenn wir das Alter weiterhin angeben und zusätzlich Vermögen, laufendes Einkommen und Eigennutzung ausweisen, werden auch die Grenzen dieser Betrachtungsweise deutlich.",
+            "promptEn": "Keeping age in the comparison while also showing assets, current income and owner-occupancy reveals the limits of that framing.",
             "distractors": [
               "오늘 토론은 집을 소유하지 않은 청년과 주택을 소유한 노년층의 갈등을 중심으로 보겠습니다.",
               "세대라는 구분이 설명력을 갖는 부분은 있지만 자산과 소득의 차이까지 대신 설명하지는 못합니다.",
               "그래도 시청자가 이해하기에는 세대 구도가 가장 분명하지 않나요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2522,8 +2534,8 @@
           "korean": "초기 연구에서 위험이 절반으로 줄었다고 설명하면 핵심이 잘 전달될 겁니다.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Wenn wir sagen, das Risiko habe sich in der ersten Studie halbiert, ist der Nutzen leicht verständlich.",
-            "en": "Saying the early study cut risk in half would communicate the benefit clearly."
+            "de": "Wenn wir erklären, dass sich das Risiko in der frühen Studie halbiert hat, wird die Kernaussage deutlich.",
+            "en": "Saying that the risk was halved in the early study would get the main point across."
           }
         },
         {
@@ -2590,8 +2602,8 @@
         {
           "speaker": "researcher",
           "ko": "초기 연구에서 위험이 절반으로 줄었다고 설명하면 핵심이 잘 전달될 겁니다.",
-          "de": "Wenn wir sagen, das Risiko habe sich in der ersten Studie halbiert, ist der Nutzen leicht verständlich.",
-          "en": "Saying the early study cut risk in half would communicate the benefit clearly."
+          "de": "Wenn wir erklären, dass sich das Risiko in der frühen Studie halbiert hat, wird die Kernaussage deutlich.",
+          "en": "Saying that the risk was halved in the early study would get the main point across."
         },
         {
           "speaker": "user",
@@ -2632,8 +2644,8 @@
             "audioKo": "초기 연구에서 위험이 절반으로 줄었다고 설명하면 핵심이 잘 전달될 겁니다.",
             "options": [
               {
-                "de": "Wenn wir sagen, das Risiko habe sich in der ersten Studie halbiert, ist der Nutzen leicht verständlich.",
-                "en": "Saying the early study cut risk in half would communicate the benefit clearly."
+                "de": "Wenn wir erklären, dass sich das Risiko in der frühen Studie halbiert hat, wird die Kernaussage deutlich.",
+                "en": "Saying that the risk was halved in the early study would get the main point across."
               },
               {
                 "de": "Die mögliche Wirkung und das Ausmaß unseres Nichtwissens müssen gleichgewichtig erklärt werden.",
@@ -2689,7 +2701,8 @@
               "초기 연구에서 위험이 절반으로 줄었다고 설명하면 핵심이 잘 전달될 겁니다.",
               "효과가 있을 가능성과 아직 모르는 범위를 같은 무게로 설명해야 합니다.",
               "불확실성을 너무 강조하면 참여를 막는 방향으로 기울지 않을까요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2895,7 +2908,8 @@
               "아직 개인 책임자를 확정하지 못했으니 ‘자료 유출이 발생했다’고 쓰는 게 안전합니다.",
               "하지만 무엇을 했고 무엇을 하지 않았는지도 전부 빠져 있습니다.",
               "행위자를 확정할 수 없다는 것과 기관이 아무 행동 주체도 아닌 것처럼 쓰는 것은 다릅니다."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3100,7 +3114,8 @@
               "‘세금 낭비를 막기 위한 규제에 찬성하십니까?’면 목적과 쟁점이 한눈에 들어옵니다.",
               "질문 안에 이미 낭비라는 평가를 넣으면 응답은 정책보다 그 전제에 반응할 수 있습니다.",
               "그 단어를 빼면 왜 규제가 제안됐는지 맥락이 사라집니다."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3155,7 +3170,7 @@
           "korean": "불편이 발생했다는 사실만으로 표현의 자유를 광범위하게 제한할 근거가 곧바로 생기는 것은 아닙니다.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Dass Beeinträchtigungen entstanden sind, rechtfertigt nicht automatisch weitreichende Einschränkungen der Meinungs- und Versammlungsfreiheit.",
+            "de": "Dass Beeinträchtigungen entstanden sind, rechtfertigt nicht automatisch weitreichende Einschränkungen der Meinungsfreiheit.",
             "en": "The fact that disruption occurred does not automatically justify broad restrictions on freedom of expression."
           }
         },
@@ -3219,7 +3234,7 @@
         {
           "speaker": "user",
           "ko": "불편이 발생했다는 사실만으로 표현의 자유를 광범위하게 제한할 근거가 곧바로 생기는 것은 아닙니다.",
-          "de": "Dass Beeinträchtigungen entstanden sind, rechtfertigt nicht automatisch weitreichende Einschränkungen der Meinungs- und Versammlungsfreiheit.",
+          "de": "Dass Beeinträchtigungen entstanden sind, rechtfertigt nicht automatisch weitreichende Einschränkungen der Meinungsfreiheit.",
           "en": "The fact that disruption occurred does not automatically justify broad restrictions on freedom of expression."
         },
         {
@@ -3263,7 +3278,7 @@
                 "en": "I'm concerned not only about commuters but also emergency access."
               },
               {
-                "de": "Dass Beeinträchtigungen entstanden sind, rechtfertigt nicht automatisch weitreichende Einschränkungen der Meinungs- und Versammlungsfreiheit.",
+                "de": "Dass Beeinträchtigungen entstanden sind, rechtfertigt nicht automatisch weitreichende Einschränkungen der Meinungsfreiheit.",
                 "en": "The fact that disruption occurred does not automatically justify broad restrictions on freedom of expression."
               },
               {
@@ -3278,7 +3293,7 @@
           "id": "quest_protest_order_and_rights_02",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Dass Beeinträchtigungen entstanden sind, rechtfertigt nicht automatisch weitreichende Einschränkungen der Meinungs- und Versammlungsfreiheit.",
+            "promptDe": "Dass Beeinträchtigungen entstanden sind, rechtfertigt nicht automatisch weitreichende Einschränkungen der Meinungsfreiheit.",
             "promptEn": "The fact that disruption occurred does not automatically justify broad restrictions on freedom of expression.",
             "options": [
               {
@@ -3312,7 +3327,8 @@
               "지난 집회 때 도로가 오래 막혔으니 앞으로는 도심 집회를 더 엄격하게 제한해야 합니다.",
               "출근길뿐 아니라 응급 차량 통행도 늦어질까 걱정됩니다.",
               "불편이 발생했다는 사실만으로 표현의 자유를 광범위하게 제한할 근거가 곧바로 생기는 것은 아닙니다."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3523,7 +3539,8 @@
               "아까 친구들 앞에서 첫눈에 반했다고 말한 거, 저는 조금 불편했어요.",
               "그냥 이야기를 짧고 재미있게 하려고 한 말이었어요.",
               "저한테는 처음보다 그 뒤에 천천히 믿게 된 시간이 더 중요해요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3602,8 +3619,8 @@
           "korean": "측정 방식과 표본 구성 차이를 후속 연구의 가설로 명시합시다.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Dann benennen wir Messverfahren und Stichprobenzusammensetzung als Hypothesen für die Folgestudie.",
-            "en": "Let's name measurement and sample composition as hypotheses for follow-up research."
+            "de": "Halten wir für die Folgestudie die Hypothese fest, dass Unterschiede bei den Messmethoden und der Zusammensetzung der Stichproben eine Rolle gespielt haben.",
+            "en": "Let's state the hypothesis for follow-up research that differences in measurement methods and sample composition played a role."
           }
         }
       ],
@@ -3660,8 +3677,8 @@
         {
           "speaker": "professor",
           "ko": "측정 방식과 표본 구성 차이를 후속 연구의 가설로 명시합시다.",
-          "de": "Dann benennen wir Messverfahren und Stichprobenzusammensetzung als Hypothesen für die Folgestudie.",
-          "en": "Let's name measurement and sample composition as hypotheses for follow-up research."
+          "de": "Halten wir für die Folgestudie die Hypothese fest, dass Unterschiede bei den Messmethoden und der Zusammensetzung der Stichproben eine Rolle gespielt haben.",
+          "en": "Let's state the hypothesis for follow-up research that differences in measurement methods and sample composition played a role."
         }
       ],
       "quests": [
@@ -3729,7 +3746,8 @@
               "같은 절차를 썼는데 효과가 없었으니 원 연구는 틀렸다고 발표해야 합니다.",
               "반대로 이번 표본에만 특수한 문제가 있었다고 넘기는 것도 설득력이 없습니다.",
               "재현되지 않았다는 결과는 중요하지만 그것만으로 원 연구의 모든 주장이 거짓이라고 결론 내릴 수는 없습니다."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3934,7 +3952,8 @@
               "영어 자막에서는 우리를 계속 ‘we residents’로 통일했어. 더 자연스럽지 않아?",
               "여기서 우리는 앞 문장의 주민 전체와 같은 범위가 아니야.",
               "이 문장에서는 누구를 가리키는 거야?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -4150,7 +4169,8 @@
               "허위 신청을 줄이려면 첫 화면부터 처벌 가능성을 강하게 알려야 합니다.",
               "위반 가능성을 알리는 것과 신청자 전체를 의심하는 문체는 구분해야 합니다.",
               "경고를 부드럽게 만들면 책임을 가볍게 받아들이지 않을까요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -4358,7 +4378,9 @@
             "distractors": [
               "해방감을",
               "기다림이"
-            ]
+            ],
+            "audioKo": "불편한 순간까지 같이 웃어서 좋은 날이었나 봐.",
+            "matchRecordingOrder": true
           }
         },
         {
@@ -4592,7 +4614,9 @@
             "distractors": [
               "등기부",
               "화재로"
-            ]
+            ],
+            "audioKo": "아무리 자료가 부족하다 한들, 남아 있는 세금 고지서나 당시 행정 기록은 찾아볼 수 있습니다.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -4669,7 +4693,7 @@
         {
           "korean": "성년후견",
           "note": {
-            "ko": "판단 능력이 부족한 성인을 법원이 도와주는 제도",
+            "ko": "스스로 사무를 처리하기 어려운 상태가 지속되는 성인에 대해 가정법원이 본인의 의사를 고려하여 개시를 결정하는 후견 제도",
             "de": "Erwachsenenbetreuung",
             "en": "adult guardianship"
           }
@@ -4709,7 +4733,7 @@
           "speaker": "official",
           "ko": "이 초안은 예금 인출과 이체를 전제로 작성돼 있습니다.",
           "de": "Dieser Entwurf ist auf Abhebungen und Überweisungen ausgelegt.",
-          "en": "This draft is intended for withdrawals and transfers only."
+          "en": "This draft was drawn up with withdrawals and transfers in mind."
         },
         {
           "speaker": "user",
@@ -4814,20 +4838,22 @@
             "distractors": [
               "위임장은",
               "성년후견"
-            ]
+            ],
+            "audioKo": "오늘은 이 범위에 필요한 서류와 본인 확인 절차를 안내해 드리겠습니다.",
+            "matchRecordingOrder": true
           }
         }
       ],
       "culturalNote": {
         "title": {
-          "ko": "위임장과 성년후견제도",
-          "de": "Vollmacht und das koreanische Betreuungssystem",
-          "en": "Power of attorney and Korea's adult guardianship system"
+          "ko": "위임 범위와 어머니의 의사",
+          "de": "Umfang der Vollmacht und Wille der Mutter",
+          "en": "The scope of the authorization and the mother’s wishes"
         },
         "body": {
-          "ko": "한국에서는 통장 관리 같은 제한된 위임장과, 판단 능력이 크게 떨어졌을 때 법원이 관여하는 성년후견제도가 별도로 구분돼 있어서, 위임장 하나로 모든 결정을 대신할 수는 없어요.",
-          "de": "In Korea unterscheidet man klar zwischen einer begrenzten Vollmacht, etwa für die Kontoverwaltung, und dem gerichtlich begleiteten Betreuungssystem für Fälle stark eingeschränkter Entscheidungsfähigkeit; eine einzelne Vollmacht deckt nicht automatisch alle Entscheidungen ab.",
-          "en": "Korea keeps a limited power of attorney, such as for account management, clearly separate from the court-supervised adult guardianship system used when someone's decision-making capacity is severely reduced, so a single power of attorney doesn't automatically cover every decision."
+          "ko": "은행 직원은 초안에 어떤 거래가 포함되는지 설명해요. 권한 범위를 바꾸려면 어머니 본인의 뜻을 다시 확인하고 필요한 절차를 은행에 문의하기로 해요.",
+          "de": "Die Person bei der Bank erklärt, welche Geschäfte der Entwurf umfasst. Soll sich der Umfang ändern, wollen die Beteiligten die Mutter selbst nach ihrem Willen fragen und das weitere Vorgehen mit der Bank klären.",
+          "en": "The bank representative explains which transactions the draft covers. If its scope changes, the people involved plan to confirm the mother’s own wishes and ask the bank about the next steps."
         }
       },
       "xpReward": 150
@@ -5047,7 +5073,9 @@
             "distractors": [
               "평균은",
               "비율만"
-            ]
+            ],
+            "audioKo": "그렇다면 야간에도 셔틀을 운행할 수 있는지 검토해 보겠습니다.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -5269,7 +5297,9 @@
             "distractors": [
               "사과가",
               "책임을"
-            ]
+            ],
+            "audioKo": "그리고 왜 그때 그렇게 됐는지 밝히고, 다시 같은 일이 일어나지 않게 무엇을 바꿀지도 확인해야겠지.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -5491,7 +5521,9 @@
             "distractors": [
               "작품의",
               "관람객"
-            ]
+            ],
+            "audioKo": "그럼 문구 대신 짧은 작가 노트 정도는 어때요?",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -5521,7 +5553,7 @@
         "official"
       ],
       "relationshipContext": "claimant_and_official",
-      "intent": "clarify_why_a_claim_is_time_barred_and_seek_an_exception",
+      "intent": "ask_what_evidence_is_needed_to_assess_a_claim_deadline",
       "shelf": "c2_limitation",
       "backdrop": "office",
       "vocab": [
@@ -5536,7 +5568,7 @@
         {
           "korean": "소멸시효",
           "note": {
-            "ko": "정해진 기간이 지나면 권리가 없어지는 제도",
+            "ko": "권리를 일정 기간 행사하지 않았을 때 그 권리의 소멸에 관한 법적 효과가 생길 수 있는 제도",
             "de": "Verjährung",
             "en": "statute of limitations"
           }
@@ -5713,20 +5745,22 @@
             "distractors": [
               "소멸시효가",
               "진단서에"
-            ]
+            ],
+            "audioKo": "다른 기록도 함께 찾아볼게요.",
+            "matchRecordingOrder": true
           }
         }
       ],
       "culturalNote": {
         "title": {
-          "ko": "소멸시효의 기산일 예외",
-          "de": "Der Beginn der Verjährungsfrist als Ausnahme",
-          "en": "The exception for when the limitation period starts"
+          "ko": "청구 기한을 판단할 때 확인할 자료",
+          "de": "Unterlagen und Angaben zur Klärung einer Anspruchsfrist",
+          "en": "Evidence for assessing a claim deadline"
         },
         "body": {
-          "ko": "한국 민법에서는 원칙적으로 사고 발생일부터 소멸시효를 계산하지만, 피해 사실을 나중에 알게 된 경우에는 그 사실을 안 날부터 다시 기간을 계산해 주는 예외가 있어요.",
-          "de": "Im koreanischen Zivilrecht beginnt die Verjährungsfrist grundsätzlich mit dem Ereignis, doch wenn der Schaden erst später bekannt wird, läuft die Frist ausnahmsweise erst ab dem Zeitpunkt der Kenntnis.",
-          "en": "Under Korean civil law, the limitation period generally starts on the date of the incident, but if the harm is discovered later, there's an exception that starts the period from the date it was discovered."
+          "ko": "상담자는 사고 날짜만으로 청구 가능성을 단정하지 않아요. 청구의 종류, 손해와 상대방을 알게 된 때, 당시의 기록을 함께 확인하자는 장면이에요.",
+          "de": "Die Beratung zieht aus dem Unfalltag allein noch keinen Schluss. Im Gespräch geht es um die Art des Anspruchs, vorhandene Unterlagen und die Frage, wann der Schaden und die verantwortliche Person bekannt wurden.",
+          "en": "The adviser draws no conclusion from the accident date alone. They discuss the type of claim, the available records and when the injured person learned of the harm and the responsible party."
         }
       },
       "xpReward": 150
@@ -5947,7 +5981,9 @@
             "distractors": [
               "하수구는",
               "행정 구역과"
-            ]
+            ],
+            "audioKo": "네. 오늘 안에 확인할 수 있는 범위를 살펴본 뒤, 결과와 다음 절차를 안내드리겠습니다.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -6075,8 +6111,8 @@
         {
           "speaker": "user",
           "ko": "우리가 처음에 공동 대표를 전제로 시작했는데 그 부분을 놓쳤네.",
-          "de": "Wir sind doch ursprünglich als gleichberechtigte Mitgründer gestartet. Da haben wir etwas aus den Augen verloren.",
-          "en": "We started on the premise of being equal co-founders, and we overlooked exactly that part."
+          "de": "Wir sind doch mit dem Gedanken gestartet, das Unternehmen gemeinsam zu leiten. Das haben wir aus den Augen verloren.",
+          "en": "We started from the premise that we'd lead the company together, and that's exactly what we've overlooked."
         },
         {
           "speaker": "daniel",
@@ -6140,8 +6176,8 @@
           "id": "quest_c2_w10_friends_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Wir sind ja ursprünglich unter der Voraussetzung gleichberechtigter Gründer gestartet, und genau das haben wir übersehen.",
-            "promptEn": "We started on the premise of being equal co-founders, and we overlooked exactly that part.",
+            "promptDe": "Wir sind doch mit dem Gedanken gestartet, das Unternehmen gemeinsam zu leiten. Das haben wir aus den Augen verloren.",
+            "promptEn": "We started from the premise that we'd lead the company together, and that's exactly what we've overlooked.",
             "options": [
               {
                 "ko": "우리가 처음에 공동 대표를 전제로 시작했는데 그 부분을 놓쳤네."
@@ -6164,12 +6200,14 @@
           "type": "satzBauen",
           "data": {
             "targetKo": "함께 만든 작품의 크레딧부터 네 기여가 제대로 보이도록 바로잡을게. 그건 진심이야.",
-            "promptDe": "Ich werde deinen Namen auch beim nächsten Projekt groß mit reinnehmen. Das meine ich ernst.",
-            "promptEn": "I'll put your name prominently on the next project too. I mean that sincerely.",
+            "promptDe": "Bei unseren gemeinsamen Arbeiten werde ich zuerst die Namensnennung so ändern, dass dein Beitrag sichtbar wird. Das meine ich ernst.",
+            "promptEn": "I'll start by fixing the credits on the work we made together so your contribution is clear. I mean that.",
             "distractors": [
               "지분을",
               "변호사한테"
-            ]
+            ],
+            "audioKo": "함께 만든 작품의 크레딧부터 네 기여가 제대로 보이도록 바로잡을게. 그건 진심이야.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -6206,9 +6244,9 @@
         {
           "korean": "2차 창작",
           "note": {
-            "ko": "원작을 바탕으로 팬이 새로 만든 작품",
-            "de": "Fanwerk",
-            "en": "fan-made work"
+            "ko": "기존 작품을 바탕으로 새로운 해석이나 내용을 더해 만든 창작물",
+            "de": "auf einem bestehenden Werk beruhendes neues Werk, hier ein Fanwerk",
+            "en": "a new work based on an existing one, here a fan work"
           }
         },
         {
@@ -6391,20 +6429,22 @@
             "distractors": [
               "계정을",
               "경고만으로"
-            ]
+            ],
+            "audioKo": "판정 실수였습니다. 규정과 판매 내역을 다시 확인해 정지 여부를 판단하겠습니다.",
+            "matchRecordingOrder": true
           }
         }
       ],
       "culturalNote": {
         "title": {
-          "ko": "2차 창작과 비상업 원칙",
-          "de": "Fanwerke und das Prinzip der Nicht-Kommerzialität",
-          "en": "Fan works and the non-commercial principle"
+          "ko": "팬 창작물 판매에 관한 신고",
+          "de": "Eine Meldung zum Verkauf eines Fanwerks",
+          "en": "Reporting the sale of fan work"
         },
         "body": {
-          "ko": "한국 팬덤 문화에서는 2차 창작을 대체로 허용하되 비상업적 공유를 전제로 하는 경우가 많아서, 유료 판매로 넘어가면 원작자나 다른 팬 창작자의 항의를 받기 쉬워요.",
-          "de": "In der koreanischen Fankultur wird Fanwerk meist toleriert, solange es nicht kommerziell geteilt wird. Sobald es verkauft wird, kommt es leicht zu Beschwerden von Originalschöpfern oder anderen Fan-Autoren.",
-          "en": "Korean fan culture generally tolerates fan works on the premise that they stay non-commercial, so once something moves to paid sales, it easily draws objections from original creators or other fan creators."
+          "ko": "이 커뮤니티는 다른 사람이 만든 작품을 허락 없이 판매했다는 신고를 다뤄요. 운영자는 판매 내역과 커뮤니티 규정을 확인한 뒤 조치 여부를 판단하겠다고 해요.",
+          "de": "In dieser Community wurde gemeldet, dass jemand ein fremdes Werk ohne Erlaubnis verkauft hat. Die Moderation will die Verkaufsbelege und die Regeln der Community prüfen, bevor sie über Maßnahmen entscheidet.",
+          "en": "Someone reports that another person’s work was sold without permission. The moderator says they will check the sales records and community rules before deciding whether to act."
         }
       },
       "xpReward": 150
@@ -6523,8 +6563,8 @@
         {
           "speaker": "user",
           "ko": "말씀하신 취지는 결과 자체만이 아니라, 이의 제기의 기준이 보이지 않는다는 뜻으로 이해했습니다.",
-          "de": "Ich verstehe Ihr Anliegen so, dass nicht nur das Ergebnis selbst, sondern auch die Kriterien für einen Einspruch nicht erkennbar sind.",
-          "en": "I understand your concern to be that not only the result itself, but also the criteria for an appeal, are not visible."
+          "de": "Ich verstehe Ihr Anliegen so: Es geht Ihnen neben dem Ergebnis darum, dass die Kriterien für einen Einspruch unklar sind.",
+          "en": "I understand that your concern goes beyond the result itself. The criteria for challenging it are unclear."
         },
         {
           "speaker": "resident",
@@ -6565,8 +6605,8 @@
             "audioKo": "말씀하신 취지는 결과 자체만이 아니라, 이의 제기의 기준이 보이지 않는다는 뜻으로 이해했습니다.",
             "options": [
               {
-                "de": "Ich verstehe Ihr Anliegen so, dass nicht nur das Ergebnis selbst, sondern auch die Kriterien für einen Einspruch nicht erkennbar sind.",
-                "en": "I understand your concern to be that not only the result itself, but also the criteria for an appeal, are not visible."
+                "de": "Ich verstehe Ihr Anliegen so: Es geht Ihnen neben dem Ergebnis darum, dass die Kriterien für einen Einspruch unklar sind.",
+                "en": "I understand that your concern goes beyond the result itself. The criteria for challenging it are unclear."
               },
               {
                 "de": "Ich nehme die Fragen jeweils einzeln entgegen.",
@@ -6622,7 +6662,8 @@
               "추가 자료가",
               "같은 기준으로",
               "한 번에 하나씩"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],

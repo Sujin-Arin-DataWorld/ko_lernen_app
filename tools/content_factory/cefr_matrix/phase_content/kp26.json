@@ -781,7 +781,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "마는 문장 만들기",
@@ -813,7 +813,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "뜻은 좋다마는 방법에는 동의하기 어렵다."
+              "뜻은 좋다마는 방법에는 동의하기 어렵다.",
+              "뜻은 좋다마는 그 방법에는 동의하기 어렵다."
             ],
             "rejectedAnswers": [
               "뜻도 방법도 모두 잘못되었다."
@@ -841,7 +842,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "설명은 들었다마는 의문은 남아 있다."
+              "설명은 들었다마는 의문은 남아 있다.",
+              "설명을 들었다마는 의문은 여전히 남아 있다."
             ],
             "rejectedAnswers": [
               "설명은 듣지 못했다."
@@ -865,7 +867,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-건만 문장 만들기",
@@ -897,7 +899,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "밤새 기다렸건만 아무도 오지 않았다."
+              "밤새 기다렸건만 아무도 오지 않았다.",
+              "밤새도록 기다렸건만 아무도 오지 않았다."
             ],
             "rejectedAnswers": [
               "밤새 기다렸더니 모두 왔다."
@@ -925,7 +928,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "여러 번 읽었건만 뜻은 여전히 모호했다."
+              "여러 번 읽었건만 뜻은 여전히 모호했다.",
+              "여러 번 읽었건만 여전히 뜻이 모호했다."
             ],
             "rejectedAnswers": [
               "여러 번 읽어 뜻이 명확해졌다."
@@ -949,7 +953,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-어 치우다 문장 만들기",
@@ -981,7 +985,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그는 남은 정리를 한꺼번에 해 치웠다."
+              "그는 남은 정리를 한꺼번에 해 치웠다.",
+              "그는 남은 정리를 한꺼번에 다 해 치웠다."
             ],
             "rejectedAnswers": [
               "그는 남은 정리를 아직 끝내지 못했다."
@@ -1009,7 +1014,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그는 쌓인 상자를 모두 치워 버리고 청소까지 해 치웠다."
+              "그는 쌓인 상자를 모두 치워 버리고 청소까지 해 치웠다.",
+              "그는 쌓인 상자를 전부 치우고 청소까지 해 치웠다."
             ],
             "rejectedAnswers": [
               "그는 상자를 그대로 두고 청소도 하지 않았다."
@@ -1033,7 +1039,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-기 일쑤이다 문장 만들기",
@@ -1065,7 +1071,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "맥락을 빼면 뜻을 오해하기 일쑤이다. 그렇지 않은 때도 있다."
+              "맥락을 빼면 뜻을 오해하기 일쑤이다. 그렇지 않은 때도 있다.",
+              "맥락을 생략하면 뜻을 오해하기 일쑤이다. 물론 예외도 있다."
             ],
             "rejectedAnswers": [
               "맥락을 빼면 누구나 항상 오해한다."
@@ -1093,7 +1100,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "급히 쓰면 날짜를 빠뜨리기 일쑤이다. 이번에는 적었다."
+              "급히 쓰면 날짜를 빠뜨리기 일쑤이다. 이번에는 적었다.",
+              "급히 쓰면 날짜를 빠뜨리기 일쑤이다. 하지만 이번에는 날짜를 적었다."
             ],
             "rejectedAnswers": [
               "이번에도 날짜를 빠뜨렸다."
@@ -1117,7 +1125,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-기 짝이 없다 문장 만들기",
@@ -1149,7 +1157,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "확인도 없이 단정한 태도는 무책임하기 짝이 없다고 화자는 적었다."
+              "확인도 없이 단정한 태도는 무책임하기 짝이 없다고 화자는 적었다.",
+              "화자는 확인 없이 단정한 태도가 무책임하기 짝이 없다고 적었다."
             ],
             "rejectedAnswers": [
               "법원은 그 태도의 위법성을 확정했다."
@@ -1177,7 +1186,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "화자는 빈 의자가 쓸쓸하기 짝이 없었다고 썼다."
+              "화자는 빈 의자가 쓸쓸하기 짝이 없었다고 썼다.",
+              "빈 의자가 쓸쓸하기 짝이 없었다고 화자는 썼다."
             ],
             "rejectedAnswers": [
               "빈 의자가 실제로 슬픔을 느꼈다."
@@ -1201,7 +1211,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-디1 문장 만들기",
@@ -1233,7 +1243,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "깊디깊은 침묵이 방 안에 내려앉았다."
+              "깊디깊은 침묵이 방 안에 내려앉았다.",
+              "방 안에 깊디깊은 침묵이 내려앉았다."
             ],
             "rejectedAnswers": [
               "침묵이 정확히 두 번 발생했다."
@@ -1261,7 +1272,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "길디긴 복도가 눈앞에 놓여 있었다."
+              "길디긴 복도가 눈앞에 놓여 있었다.",
+              "눈앞에 길디긴 복도가 놓여 있었다."
             ],
             "rejectedAnswers": [
               "복도의 길이는 정확히 이 미터였다."
@@ -1285,7 +1297,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-노라면 문장 만들기",
@@ -1317,7 +1329,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "옛길을 걷노라면 잊었던 장면이 떠오른다."
+              "옛길을 걷노라면 잊었던 장면이 떠오른다.",
+              "옛길을 걷노라면 잊고 있던 장면이 떠오른다."
             ],
             "rejectedAnswers": [
               "옛길을 반드시 걸어야 한다."
@@ -1345,7 +1358,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "낡은 기록을 읽노라면 그날의 소리가 떠오른다."
+              "낡은 기록을 읽노라면 그날의 소리가 떠오른다.",
+              "낡은 기록을 읽노라면 그날의 소리가 다시 떠오른다."
             ],
             "rejectedAnswers": [
               "그날의 소리가 현재 실제로 재생되고 있다."
@@ -1369,7 +1383,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-어 버리다 문장 만들기",
@@ -1401,7 +1415,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "편지를 찢어 버렸다. 화자는 그 일을 후회한다고 말했다."
+              "편지를 찢어 버렸다. 화자는 그 일을 후회한다고 말했다.",
+              "편지를 찢어 버렸다. 화자는 그것을 후회한다고 말했다."
             ],
             "rejectedAnswers": [
               "편지를 찢었지만 화자는 후회하지 않는다고 말했다."
@@ -1429,7 +1444,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "초안을 지워 버렸다. 화자는 홀가분했다고 말했다."
+              "초안을 지워 버렸다. 화자는 홀가분했다고 말했다.",
+              "초안을 지워 버렸다. 그러고 나니 홀가분했다고 화자가 말했다."
             ],
             "rejectedAnswers": [
               "초안을 아직 지우지 않았다."

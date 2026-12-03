@@ -23,6 +23,7 @@ Vocab _word(String packId, int n, {bool boss = false, String prefix = 'GER'}) =>
       korean: '$packId단어$n',
       romanization: 'r$n',
       german: '$prefix-$packId-$n',
+      english: 'EN-$packId-$n',
       level: 'A1',
       posDe: 'Nomen',
       exampleKorean: '',
@@ -43,6 +44,7 @@ void main() {
     await Storage.setTutVocabPackSeen();
     await Storage.setTutPackQuizSeen();
     await Storage.setTutPackBossSeen();
+    await Storage.setTutWordbookSeen();
   });
 
   testWidgets('quiz choices come only from the current pack', (tester) async {
@@ -64,20 +66,20 @@ void main() {
       ],
     );
 
-    await tester.pumpWidget(
-      MaterialApp(
-        debugShowCheckedModeBanner: false,
-        theme: AppTheme.light,
-        locale: const Locale('de'),
-        supportedLocales: AppL10n.supportedLocales,
-        localizationsDelegates: AppL10n.localizationsDelegates,
-        home: VocabPackScreen(
-          packId: pack.id,
-          packLoader: (_) async => pack,
-          siblingPacksLoader: (_) async => [pack, sibling],
-        ),
-      ),
+    final game = VocabPackScreen(
+      packId: pack.id,
+      packLoader: (_) async => pack,
+      siblingPacksLoader: (_) async => [pack, sibling],
     );
+    Widget host(String language) => MaterialApp(
+      debugShowCheckedModeBanner: false,
+      theme: AppTheme.light,
+      locale: Locale(language),
+      supportedLocales: AppL10n.supportedLocales,
+      localizationsDelegates: AppL10n.localizationsDelegates,
+      home: game,
+    );
+    await tester.pumpWidget(host('de'));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 300));
 
@@ -106,6 +108,23 @@ void main() {
             '단어들이 보기로 나와야 한다',
       );
     }
+    await tester.pumpWidget(host('en'));
+    await tester.pump();
+    final english = tester
+        .widgetList<QuizChoice>(find.byType(QuizChoice))
+        .toList();
+    expect(english, hasLength(4));
+    expect(english.every((choice) => choice.text.startsWith('EN-')), isTrue);
+    final answer = english.singleWhere((choice) => choice.isCorrect);
+    answer.onSelected!();
+    await tester.pump();
+    expect(
+      tester
+          .widgetList<QuizChoice>(find.byType(QuizChoice))
+          .singleWhere((choice) => choice.isSelected)
+          .isCorrect,
+      isTrue,
+    );
     expect(tester.takeException(), isNull);
   });
 }

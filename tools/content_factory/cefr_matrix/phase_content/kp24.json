@@ -1165,7 +1165,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-거라 문장 만들기",
@@ -1197,7 +1197,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "먼저 들어가거라."
+              "먼저 들어가거라.",
+              "네가 먼저 들어가거라."
             ],
             "rejectedAnswers": [
               "제가 먼저 들어가겠습니다."
@@ -1225,7 +1226,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "여기 앉거라."
+              "여기 앉거라.",
+              "여기에 앉거라."
             ],
             "rejectedAnswers": [
               "제가 여기 앉겠습니다."
@@ -1249,7 +1251,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-고말고 문장 만들기",
@@ -1281,7 +1283,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그 사정은 이해하고말고요."
+              "그 사정은 이해하고말고요.",
+              "그 사정이야 이해하고말고요."
             ],
             "rejectedAnswers": [
               "그 일을 대신 맡겠습니다."
@@ -1309,7 +1312,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "수고한 건 알고말고요."
+              "수고한 건 알고말고요.",
+              "수고한 건 제가 알고말고요."
             ],
             "rejectedAnswers": [
               "모든 결과를 승인합니다."
@@ -1333,7 +1337,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-네2 문장 만들기",
@@ -1365,7 +1369,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "생각보다 꼼꼼하게 준비했네."
+              "생각보다 꼼꼼하게 준비했네.",
+              "생각했던 것보다 꼼꼼하게 준비했네."
             ],
             "rejectedAnswers": [
               "전혀 준비하지 않았네."
@@ -1393,7 +1398,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "또 일정을 바꿨네."
+              "또 일정을 바꿨네.",
+              "일정을 또 바꿨네."
             ],
             "rejectedAnswers": [
               "일정이 그대로네."
@@ -1417,7 +1423,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는걸 문장 만들기",
@@ -1449,7 +1455,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "직접 해 보니 생각보다 어려운걸."
+              "직접 해 보니 생각보다 어려운걸.",
+              "직접 해 보니까 생각보다 어려운걸."
             ],
             "rejectedAnswers": [
               "직접 해 보니 생각대로 쉬운걸."
@@ -1477,7 +1484,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "안쪽에는 아직 남아 있는걸."
+              "안쪽에는 아직 남아 있는걸.",
+              "안쪽에는 자리가 아직 남아 있는걸."
             ],
             "rejectedAnswers": [
               "안쪽에도 전혀 자리가 없는걸."
@@ -1501,7 +1509,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-으려고2 문장 만들기",
@@ -1533,7 +1541,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그 많은 일을 혼자 다 하려고?"
+              "그 많은 일을 혼자 다 하려고?",
+              "그 많은 일을 다 혼자 하려고?"
             ],
             "rejectedAnswers": [
               "그 많은 일을 반드시 혼자 다 해."
@@ -1561,7 +1570,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "지금 혼자 출발하려고?"
+              "지금 혼자 출발하려고?",
+              "혼자 지금 출발하려고?"
             ],
             "rejectedAnswers": [
               "지금 혼자 출발하지 마."
@@ -1585,7 +1595,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-게 생겼다 문장 만들기",
@@ -1617,7 +1627,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이대로라면 약속을 못 지키게 생겼어요."
+              "이대로라면 약속을 못 지키게 생겼어요.",
+              "이대로라면 약속을 지키지 못하게 생겼어요."
             ],
             "rejectedAnswers": [
               "약속을 이미 어겼어요."
@@ -1645,7 +1656,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "비가 계속 오면 행사를 미루게 생겼어요."
+              "비가 계속 오면 행사를 미루게 생겼어요.",
+              "계속 비가 오면 행사를 미루게 생겼어요."
             ],
             "rejectedAnswers": [
               "행사를 이미 미뤘어요."
@@ -1669,7 +1681,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는 척하다 문장 만들기",
@@ -1701,7 +1713,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그는 내용을 이미 알았지만 모르는 척했다."
+              "그는 내용을 이미 알았지만 모르는 척했다.",
+              "그는 이미 내용을 알았지만 모르는 척했다."
             ],
             "rejectedAnswers": [
               "그는 내용을 전혀 몰랐다."
@@ -1729,7 +1742,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그는 지루했지만 흥미롭게 듣는 척했다."
+              "그는 지루했지만 흥미롭게 듣는 척했다.",
+              "그는 지루했지만 흥미로운 듯 귀를 기울이는 척했다."
             ],
             "rejectedAnswers": [
               "그는 실제로 깊은 흥미를 느꼈다."
@@ -1753,7 +1767,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-기만 하다 문장 만들기",
@@ -1785,7 +1799,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "논의가 반복되기만 하고 결정은 나지 않았다."
+              "논의가 반복되기만 하고 결정은 나지 않았다.",
+              "논의는 반복되기만 하고 결정은 나지 않았다."
             ],
             "rejectedAnswers": [
               "논의가 반복된 뒤 결정이 났다."
@@ -1813,7 +1828,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "설명을 듣기만 했고 동의한다는 말은 하지 않았다."
+              "설명을 듣기만 했고 동의한다는 말은 하지 않았다.",
+              "설명을 듣기만 했고 동의한다는 말은 없었다."
             ],
             "rejectedAnswers": [
               "설명을 듣고 동의한다고 말했다."
@@ -1837,7 +1853,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "따라 문장 만들기",
@@ -1869,7 +1885,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "오늘따라 말이 잘 안 나오네요."
+              "오늘따라 말이 잘 안 나오네요.",
+              "오늘따라 말이 잘 나오지 않네요."
             ],
             "rejectedAnswers": [
               "항상 말이 잘 안 나오네요."
@@ -1897,7 +1914,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그날따라 질문이 많았어요."
+              "그날따라 질문이 많았어요.",
+              "그날따라 질문이 참 많았어요."
             ],
             "rejectedAnswers": [
               "항상 질문이 많았어요."
@@ -1921,7 +1939,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "이라든가 문장 만들기",
@@ -1953,7 +1971,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "문서라든가 녹음처럼 확인할 수 있는 자료가 필요해요."
+              "문서라든가 녹음처럼 확인할 수 있는 자료가 필요해요.",
+              "문서라든가 녹음이라든가, 확인에 쓸 수 있는 자료가 필요해요."
             ],
             "rejectedAnswers": [
               "문서와 녹음을 반드시 모두 내야 해요."
@@ -1981,7 +2000,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "회의록이라든가 메모로 확인해 볼까요?"
+              "회의록이라든가 메모로 확인해 볼까요?",
+              "회의록이라든가 메모 같은 자료로 확인해 볼까요?"
             ],
             "rejectedAnswers": [
               "회의록과 메모 이외의 자료는 금지예요."
@@ -2005,7 +2025,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-길래 문장 만들기",
@@ -2037,7 +2057,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "아무도 답하지 않길래 다시 물었어요."
+              "아무도 답하지 않길래 다시 물었어요.",
+              "아무도 대답하지 않길래 다시 질문했어요."
             ],
             "rejectedAnswers": [
               "아무도 답하지 않아서 거절 의도를 확정했어요."
@@ -2065,7 +2086,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "표정이 굳어 있길래 괜찮은지 물었어요."
+              "표정이 굳어 있길래 괜찮은지 물었어요.",
+              "표정이 굳어 있길래 괜찮으신지 물었어요."
             ],
             "rejectedAnswers": [
               "표정만으로 적대감을 확정했어요."
@@ -2089,7 +2111,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-으시- 문장 만들기",
@@ -2121,7 +2143,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "선생님은 내일 오신대."
+              "선생님은 내일 오신대.",
+              "내일 선생님이 오신대."
             ],
             "rejectedAnswers": [
               "선생님은 내일 온대."
@@ -2149,7 +2172,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "선생님은 회의실에서 기다리신대."
+              "선생님은 회의실에서 기다리신대.",
+              "선생님이 회의실에서 기다리신대."
             ],
             "rejectedAnswers": [
               "선생님은 회의실에서 기다린대."

@@ -199,7 +199,7 @@
 
 **Jin 판정:**
 
-## `vocab_b1_0159` -- 두통약 (Kopfschmerztablette)
+## `vocab_b1_0159` -- 두통약 (Mittel gegen Kopfschmerzen)
 
 - 레벨: B1 / register: casual
 - 뉘앙스:
@@ -212,14 +212,14 @@
   - EN: It is used, for example, at a pharmacy when asking about medicine for a headache.
 - 패턴:
     - KO: 두통약이 있다/필요하다
-    - DE: Kopfschmerztabletten haben / brauchen
+    - DE: ein Mittel gegen Kopfschmerzen haben / brauchen
     - EN: to have / need headache medicine
 - 연어:
     - KO: 두통약을 먹다
-    - DE: eine Kopfschmerztablette nehmen
+    - DE: ein Mittel gegen Kopfschmerzen einnehmen
     - EN: to take headache medicine
     - KO: 두통약을 사다
-    - DE: Kopfschmerztabletten kaufen
+    - DE: ein Mittel gegen Kopfschmerzen kaufen
     - EN: to buy headache medicine
 - 대조어:
   - 진통제 [vocabId: vocab_b1_0160]
@@ -256,7 +256,7 @@
 - 연어:
     - KO: 가족 외식
     - DE: Familienessen außer Haus
-    - EN: family dinner out
+    - EN: a meal out with the family
     - KO: 외식 메뉴를 정하다
     - DE: entscheiden, was man auswärts essen möchte
     - EN: to decide what to eat when dining out
@@ -277,7 +277,7 @@
 
 **Jin 판정:**
 
-## `vocab_b1_0257` -- 부동산 (Immobilienbüro)
+## `vocab_b1_0257` -- 부동산 (Immobilien; hier: Immobilienbüro)
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
@@ -339,10 +339,10 @@
     - DE: einen Unfall online melden
     - EN: to report an accident online
 - 대조어:
-  - 신고 [vocabId: vocab_c1_0214]
-    - KO: 사고 접수는 사고 내용을 받아 기록하는 처리 단계에, 신고는 사고나 사건 등을 담당 기관에 알리는 행위에 초점을 둔다.
-    - DE: 사고 접수 betont die Aufnahme einer Unfallmeldung, 신고 das Melden eines Unfalls oder anderen Vorfalls bei einer zuständigen Stelle.
-    - EN: 사고 접수 focuses on receiving and recording an accident report, while 신고 focuses on reporting an accident or other incident to the responsible organization.
+  - 신고 [vocabId: null]
+    - KO: ‘신고’는 사고 사실을 알리는 일이다. ‘사고 접수’는 사고 내용을 등록하는 일로, 고객이 ‘사고를 접수했어요’라고 하거나 직원이 ‘사고를 접수해 드렸어요’라고 말할 수 있다.
+    - DE: 신고 bedeutet, einen Vorfall zu melden. 사고 접수 bezeichnet das Registrieren einer Unfallmeldung. Der Kunde kann damit das Einreichen meinen, die Mitarbeiterin das Aufnehmen der Meldung.
+    - EN: 신고 means reporting an incident. 사고 접수 refers to registering the report. A customer can use it for submitting the report and a staff member for taking it.
 - 예문 2개:
   - [formal]
     - KO: 사고 접수는 앱을 통해 바로 하실 수 있습니다.

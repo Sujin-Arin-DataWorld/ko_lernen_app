@@ -154,7 +154,7 @@
           "시청자가 따라 할 수 있는 안내 말투와 순서나 목적을 나타내는 연결 표현을 쓴다."
         ],
         "feedback": {
-          "ko": "‘부드러워지면’은 다음 장면으로 넘어갈 신호예요. 마지막에는 두부를 어디에 올리는지까지 들려주세요.",
+          "ko": "‘부드러워지면’은 다음 장면으로 넘어갈 신호예요. 마지막에는 두부를 어디에 올리는지까지 써 주세요.",
           "de": "Die weiche Zwiebel ist das Signal für den nächsten Schritt. Sag am Schluss auch, worauf der Tofu kommt.",
           "en": "The onion softening is the cue for the next step. Tell viewers what to put the tofu on at the end."
         },
@@ -162,7 +162,7 @@
           "de": [
             "Erkläre die Schritte in der richtigen Reihenfolge: Zwiebel schneiden, in Öl anbraten, Tofu und Würzsauce dazugeben und mischen, dann alles auf dem Reis anrichten.",
             "Schalte auf niedrige Hitze, wenn die Zwiebel weich geworden ist.",
-            "Sprich so, dass man mitkochen kann. Verbinde die Schritte mit Ausdrücken für die Reihenfolge oder den Zweck."
+            "Formuliere die Anweisungen so, dass man beim Kochen mitmachen kann. Verbinde die Schritte mit Ausdrücken für die Reihenfolge oder den Zweck."
           ],
           "en": [
             "Give the steps in order: chop the onion, sauté it in oil, add and mix in the tofu and seasoning, then serve over rice.",
@@ -347,14 +347,14 @@
         "skill": "listening",
         "sourceKo": "크리스티안: 그 새 빵집은 아침 일곱 시에 문을 연대요. 소피 씨는 주말에 줄이 길다던데요.\n마리아: 오늘도 한 시간 기다린다면서요?\n크리스티안: 오늘 줄은 저도 못 봤어요. 소피 씨는 지난 토요일에 이십 분쯤 기다렸대요.",
         "prompt": {
-          "ko": "대화를 듣고 소리 내어 답하세요. 크리스티안이 전한 개점 시간과 소피가 직접 기다린 시간은 무엇인가요? 마리아가 확인하려는 내용 중 끝까지 확인되지 않은 것은 무엇인가요?",
-          "de": "Hör das Gespräch an und antworte laut. Welche Öffnungszeit nennt Christian vom Hörensagen? Wie lange hat Sophie selbst gewartet, und was erfährt Maria auf ihre Nachfrage nicht?",
-          "en": "Listen to the conversation and answer aloud. What opening time did Christian hear about? How long did Sophie actually wait, and what question of Maria’s is still unanswered?"
+          "ko": "대화를 듣고 소리 내어 답하세요. 크리스티안은 빵집의 개점 시간과 소피가 지난 토요일 기다린 시간에 대해 뭐라고 전하나요? 마리아의 질문 중 어느 부분이 확인되지 않았나요?",
+          "de": "Hör das Gespräch an und antworte laut. Welche Öffnungszeit und welche Wartezeit von Sophie am letzten Samstag gibt Christian wieder? Was bleibt nach Marias Rückfrage offen?",
+          "en": "Listen and answer aloud. What does Christian report about the opening time and Sophie’s wait last Saturday? What remains unconfirmed after Maria’s question?"
         },
-        "sampleAnswerKo": "크리스티안은 빵집이 아침 일곱 시에 문을 연다고 들었어요. 소피는 지난 토요일에 이십 분쯤 기다렸다고 했어요. 오늘 얼마나 기다리는지는 아직 몰라요.",
+        "sampleAnswerKo": "크리스티안은 빵집이 아침 일곱 시에 문을 연다고 들었어요. 크리스티안 말로는 소피가 지난 토요일에 이십 분쯤 기다렸대요. 오늘 얼마나 기다리는지는 아직 몰라요.",
         "criteriaKo": [
           "오전 일곱 시에 문을 연다는 말을 크리스티안이 들은 소식으로 파악한다.",
-          "소피의 경험은 지난 토요일 약 이십 분이라고 답한다.",
+          "소피가 지난 토요일 약 이십 분 기다렸다는 내용을 크리스티안의 전언으로 답한다.",
           "오늘 한 시간 대기는 확인 질문으로 구분하고 사실로 받아들이지 않는다."
         ],
         "feedback": {
@@ -365,12 +365,12 @@
         "criteria": {
           "de": [
             "Mach deutlich, dass Christian von der Öffnung um sieben Uhr morgens nur gehört hat.",
-            "Sophie hat letzten Samstag etwa zwanzig Minuten gewartet.",
+            "Gib Christians Bericht wieder, wonach Sophie letzten Samstag etwa zwanzig Minuten gewartet hat.",
             "Die Stunde Wartezeit heute wird nur in einer Rückfrage erwähnt. Ob sie stimmt, bleibt offen."
           ],
           "en": [
             "Identify the 7 a.m. opening as something Christian heard from someone else.",
-            "Identify Sophie’s own wait as about twenty minutes last Saturday.",
+            "Report Christian’s account that Sophie waited about twenty minutes last Saturday.",
             "Treat the one-hour wait today as a question someone wanted to check. It wasn’t confirmed."
           ]
         }

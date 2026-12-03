@@ -280,6 +280,10 @@ def ending_signatures(word: str) -> set[str]:
     answer/distractor pair using each side's OWN batchim-correct allomorph
     still shares a signature."""
     sigs = {suf for suf in ENDING_SUFFIXES if word.endswith(suf) and len(word) > len(suf)}
+    if word.endswith("니다") and len(word) >= 3 and jong_index(word[-3]) == 17:
+        sigs.add("ㅂ니다")
+    if word.endswith(("아서", "어서", "해서", "와서", "켜서")):
+        sigs.add("아/어서")
     return sigs | {ALLOMORPH_PAIRS[suf] for suf in sigs if suf in ALLOMORPH_PAIRS}
 
 
@@ -376,7 +380,13 @@ CLOSED_ADV_WORDS = frozenset({
     "제발", "과연", "전혀", "별로", "무조건", "확실히", "이미", "벌써",
     "곧", "매우", "너무", "조금", "많이", "훨씬", "점점", "서로", "각자",
     "따로", "계속", "일단", "우선", "결국", "왜냐하면", "그래서", "그러나",
-    "하지만", "그런데", "그리고",
+    "하지만", "그런데", "그리고", "따라서", "그렇지만", "그럼", "그러면",
+    "그러니까", "그러나", "그래도", "반대로", "반면에", "그런데도", "게다가",
+    "그럼에도", "예를 들면", "예를 들어", "여전히", "요즘", "언제나",
+    "밤새", "나중에", "먼저", "아침마다", "크게", "짧게", "의외로",
+    "예전보다", "뜻밖에도", "손쉽게", "단번에", "조금씩", "몰래",
+    "가까이", "임시로", "뒤로", "돌아서", "두 배로",
+    "아주 드물게",
 })
 CLOSED_PRONOUNS = frozenset({
     "저", "제", "저는", "제가", "우리", "저희", "이것", "그것", "저것",
@@ -404,6 +414,12 @@ def coarse_pos(word: str, vocab: VocabIndex) -> str:
     if word.endswith("적") and len(word) >= 2:
         return "VERBADJ"
     return "NOUN"
+
+
+def uses_legacy_waiver(cloze_id, distractors):
+    """Only legacy sets made entirely of bare forms use the historical rule."""
+    return ((cloze_id in PREDICATE_SLOT_WAIVER or cloze_id in OPEN_SLOT_WAIVER)
+            and all(waived_distractor_ok(word, cloze_id) for word in distractors))
 
 
 def check_d3_pos_form(
@@ -473,12 +489,20 @@ def check_d3_pos_form(
     if a_sig == "다" and answer in vocab.by_word and vocab.pos_of(answer) == "Nomen":
         a_sig = None
 
-    if cloze_id is not None and cloze_id in PREDICATE_SLOT_WAIVER:
-        bad = [d for d in distractors if not waived_distractor_ok(d, cloze_id)]
-        return bad, False, a_pos
-    if cloze_id is not None and cloze_id in OPEN_SLOT_WAIVER:
-        bad = [d for d in distractors if not waived_distractor_ok(d, cloze_id)]
-        return bad, False, a_pos
+    if a_pos == "Adverb" and sum(
+        word in CLOSED_ADV_WORDS or vocab.pos_of(word) == "Adverb"
+        for word in distractors
+    ) >= 2:
+        return [], False, a_pos
+    if answer == "다른" and sum(
+        word in {"같은", "새로운", "밝은", "어두운", "검은", "붉은", "푸른"}
+        for word in distractors
+    ) >= 2:
+        return [], False, a_pos
+    if a_pos == "Nomen" and sum(vocab.pos_of(word) == "Nomen" for word in distractors) >= 2:
+        return [], False, a_pos
+    if uses_legacy_waiver(cloze_id, distractors):
+        return [], False, a_pos
     if cloze_id is not None and cloze_id in MIXED_TIER_IDS:
         # 2 Tier-A (same-ending, semantically clashing) distractors + 1
         # OPEN_SLOT_WAIVER word (Fable's "mixed composition... when only

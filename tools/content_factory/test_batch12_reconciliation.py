@@ -40,10 +40,15 @@ class Batch12ReconciliationTest(unittest.TestCase):
         self.assertIn("판단하기", remedy["ko"])
         self.assertIn("beurteilen", remedy["de"])
         self.assertIn("judge", remedy["en"])
-        deadline = self.phrases["smalltalk_c2_0027"]["followUp"]
-        self.assertIn("기한을 모르면", deadline["ko"])
-        self.assertIn("Frist nicht kennt", deadline["de"])
-        self.assertIn("don't know the deadline", deadline["en"])
+        account = self.phrases["smalltalk_c2_0027"]
+        deadline = account["safeAlternativeQuestions"][0]
+        self.assertIn("기한은 안내받으셨어요?", deadline["ko"])
+        self.assertIn("Frist für den Einspruch genannt?", deadline["de"])
+        self.assertIn("told a deadline for appealing?", deadline["en"])
+        follow = account["followUp"]
+        self.assertIn("어떤 행동을", follow["ko"])
+        self.assertIn("welches Verhalten", follow["de"])
+        self.assertIn("which action", follow["en"])
 
     def test_copy_keeps_emphasis_worry_and_close_friend_address(self):
         sample = self.phrases["smalltalk_c1_0025"]
@@ -78,6 +83,7 @@ class Batch12ReconciliationTest(unittest.TestCase):
         manifest = promoted._json(MANIFEST)
         levels = relevel_ledger.load_ledger(ROOT / "tools/content_factory/relevel_ledger.json")
         revisions = promoted._copy_revisions(root=ROOT, manifest_path=MANIFEST)
+        entries = promoted.course_content_revisions.read(ROOT)
         paths = {"smalltalk": ("assets/data/smalltalk.json", "phrases"),
                  "cloze": ("assets/data/cloze.json", "items"),
                  "satz": ("assets/data/satz_sentences.json", "items")}
@@ -90,7 +96,8 @@ class Batch12ReconciliationTest(unittest.TestCase):
             path, key = paths[kind]
             draft = next(r for r in promoted._json(ROOT / artifact["draft"])[key] if r["id"] == ident)
             live = next(r for r in promoted._json(ROOT / path)[key] if r["id"] == ident)
-            compared = promoted._relevel_normalized_live(kind, ident, live, draft, levels)
+            previous = promoted.course_content_revisions.predecessor(kind, live, entries)
+            compared = promoted._relevel_normalized_live(kind, ident, previous, draft, levels)
             with self.subTest(id=ident):
                 self.assertEqual(item["beforeSha256"], promoted._fingerprint(draft))
                 entry = editorial.revisions().get(ident) if kind == "smalltalk" else None

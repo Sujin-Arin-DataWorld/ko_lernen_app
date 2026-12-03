@@ -752,7 +752,7 @@
     {
       "id": "pronunciation_c2_0010",
       "level": "c2",
-      "ko": "사람의 검토자는 자동 결과를 뒤집은 근거를 기록해야 합니다.",
+      "ko": "검토 담당자는 자동 판정 결과를 뒤집은 근거를 기록해야 합니다.",
       "de": "Menschliche Prüfende müssen die Begründung für eine Abweichung vom automatischen Ergebnis dokumentieren.",
       "en": "Human reviewers must record why they overrode an automated result.",
       "focus": "관형절과 목적어의 경계",
@@ -879,9 +879,9 @@
       "ko": "제 모국어는 독일어예요.",
       "de": "Meine Muttersprache ist Deutsch.",
       "en": "My first language is German.",
-      "focus": "모국어는의 모음 연결",
-      "focusDe": "Auf die flüssigen Vokalübergänge in 모국어는 achten.",
-      "focusEn": "Keep the vowel transitions in 모국어는 smooth.",
+      "focus": "‘모국어’는 [모구거]로 이어 읽어요. ‘국’의 받침 ㄱ을 다음 음절의 첫소리로 내요.",
+      "focusDe": "Sprich 모국어 als [모구거]. Das ㄱ am Ende von 국 bildet den Anfang der nächsten Silbe.",
+      "focusEn": "Pronounce 모국어 as [모구거]. The final ㄱ of 국 starts the next syllable.",
       "sourceSeedId": "seed_batch19_a1_coverage"
     },
     {
@@ -1066,9 +1066,9 @@
       "ko": "선납금이 필요한지 계약 전에 물어봤어요.",
       "de": "Vor Vertragsabschluss habe ich gefragt, ob eine Vorauszahlung nötig ist.",
       "en": "I asked whether an advance payment was required before signing.",
-      "focus": "주거 복합 명사와 해요체 질문 억양",
-      "focusDe": "Das zusammengesetzte Nomen zum Wohnen deutlich aussprechen und die Fragemelodie im höflichen 해요-Stil beachten.",
-      "focusEn": "Articulate the housing compound and use the question intonation of polite 해요 speech.",
+      "focus": "‘필요한지’까지가 질문의 내용이에요. 문장 끝 ‘물어봤어요’는 이미 물었다는 사실을 전하듯 읽어요.",
+      "focusDe": "필요한지 gehört zur indirekten Frage. Schließe 물어봤어요 wie eine Aussage darüber ab, was du gefragt hast.",
+      "focusEn": "필요한지 belongs to the embedded question. End 물어봤어요 as a statement reporting what you asked.",
       "sourceSeedId": "seed_batch20_a2_housing_search_2026"
     },
     {
@@ -1077,9 +1077,9 @@
       "ko": "공과금 내역에서 전기와 가스 요금을 확인해요.",
       "de": "In der Aufstellung der Nebenkosten prüfe ich die Strom- und Gaskosten.",
       "en": "I check the electricity and gas charges in the utility-bill breakdown.",
-      "focus": "주거 복합 명사와 해요체 질문 억양",
-      "focusDe": "Das zusammengesetzte Nomen zum Wohnen deutlich aussprechen und die Fragemelodie im höflichen 해요-Stil beachten.",
-      "focusEn": "Articulate the housing compound and use the question intonation of polite 해요 speech.",
+      "focus": "‘공과금 내역에서’ 뒤를 가볍게 나누고, ‘전기와 가스 요금’을 한 묶음으로 이어 말해요.",
+      "focusDe": "Setze nach 공과금 내역에서 eine kurze Sprechgrenze. Lies 전기와 가스 요금 als zusammengehörige Aufzählung.",
+      "focusEn": "Make a slight break after 공과금 내역에서. Read 전기와 가스 요금 as one list within the statement.",
       "sourceSeedId": "seed_batch20_a2_housing_search_2026"
     },
     {

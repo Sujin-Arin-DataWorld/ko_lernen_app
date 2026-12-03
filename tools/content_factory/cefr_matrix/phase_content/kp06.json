@@ -781,7 +781,7 @@
       ],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-은 지2",
@@ -794,13 +794,13 @@
         "de": "-(으)ㄴ 지 misst die seit einem Ereignis oder Beginn vergangene Zeit, keine ununterbrochene Tätigkeit."
       },
       "examplesKo": [
-        "수영을 배운 지 두 달 됐어요."
+        "수영을 배우기 시작한 지 두 달 됐어요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "text",
-        "sourceKo": "수영을 배운 지 두 달 됐어요.",
+        "sourceKo": "수영을 배우기 시작한 지 두 달 됐어요.",
         "questions": [
           {
             "id": "meaning",
@@ -814,7 +814,7 @@
             "options": [
               {
                 "id": "1",
-                "text": "두 달 동안 잠도 안 자고 수영했어요."
+                "text": "두 달 전에 수영 강습을 마쳤다는 뜻이에요."
               },
               {
                 "id": "0",
@@ -3065,7 +3065,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-는 것 문장 만들기",
@@ -3097,7 +3097,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "사진을 찍는 것을 좋아해요."
+              "사진을 찍는 것을 좋아해요.",
+              "사진을 찍는 걸 좋아해요."
             ],
             "rejectedAnswers": [
               "사진을 찍는 사람을 좋아해요."
@@ -3125,7 +3126,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "혼자 걷는 것을 좋아해요."
+              "혼자 걷는 것을 좋아해요.",
+              "혼자 걷는 걸 좋아해요."
             ],
             "rejectedAnswers": [
               "혼자 걷는 사람을 좋아해요."
@@ -3401,7 +3403,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-은 지2 문장 만들기",
@@ -3433,7 +3435,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "수영을 배운 지 두 달 됐어요."
+              "수영을 배운 지 두 달 됐어요.",
+              "수영을 배우기 시작한 지 두 달이 됐어요."
             ],
             "rejectedAnswers": [
               "수영을 배우는 데 두 달 걸렸어요."
@@ -3461,7 +3464,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "모임에 가입한 지 일 년 됐어요."
+              "모임에 가입한 지 일 년 됐어요.",
+              "모임에 가입한 지 일 년이 됐어요."
             ],
             "rejectedAnswers": [
               "모임에 가입하는 데 일 년 걸렸어요."
@@ -3569,7 +3573,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-어 보다 문장 만들기",
@@ -3601,7 +3605,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "빵을 만들어 봤어요."
+              "빵을 만들어 봤어요.",
+              "처음으로 빵을 만들어 봤어요."
             ],
             "rejectedAnswers": [
               "빵을 만드는 것을 봤어요."
@@ -3629,7 +3634,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "한복을 입어 봤어요."
+              "한복을 입어 봤어요.",
+              "처음으로 한복을 입어 봤어요."
             ],
             "rejectedAnswers": [
               "한복을 입는 것을 봤어요."
@@ -3653,7 +3659,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-으면서 문장 만들기",
@@ -3685,7 +3691,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "음악을 들으면서 요리해요."
+              "음악을 들으면서 요리해요.",
+              "요리하면서 음악을 들어요."
             ],
             "rejectedAnswers": [
               "음악을 들은 후에 요리해요."
@@ -3713,7 +3720,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "차를 마시면서 책을 읽어요."
+              "차를 마시면서 책을 읽어요.",
+              "책을 읽으면서 차를 마셔요."
             ],
             "rejectedAnswers": [
               "차를 마신 후에 책을 읽어요."
