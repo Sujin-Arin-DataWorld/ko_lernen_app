@@ -19,6 +19,7 @@ import '../models/hanok_competence.dart';
 import '../models/hanok_stage.dart';
 import '../models/scenario.dart';
 import '../models/scenario_can_do_result.dart';
+import '../motion/transitions.dart';
 import '../services/course_activity_reporter.dart';
 import '../services/course_mastery_service.dart';
 import '../services/course_mission_navigation.dart';
@@ -35,6 +36,7 @@ import '../services/storage_service.dart';
 import '../services/tts_service.dart';
 import '../widgets/app_error.dart';
 import '../widgets/app_loading.dart';
+import '../widgets/course_activity_detail.dart';
 import '../widgets/sori/scenario_c.dart';
 import '../widgets/sori/badge.dart';
 import '../widgets/sori/window_class.dart';
@@ -2484,6 +2486,29 @@ class _ScenarioPlayerScreenState extends State<ScenarioPlayerScreen>
 
   // ─── Bottom Button ─────────────────────────────────────────────────────────
 
+  void _repeatScenario() {
+    final scenario = _scenario!;
+    final workbook = context
+        .findAncestorWidgetOfExactType<CourseActivityDetail>();
+    if (workbook == null) {
+      Navigator.of(
+        context,
+      ).pushReplacementNamed('/scenario', arguments: scenario.id);
+    } else if (workbook.lease.isCurrent) {
+      Navigator.of(context).pushReplacement(
+        SoriTransitions.page<void>(
+          (_) => workbook.withChild(
+            ScenarioPlayerScreen(
+              scenarioId: scenario.id,
+              levelHint: scenario.level,
+            ),
+          ),
+          settings: RouteSettings(name: '/scenario', arguments: scenario.id),
+        ),
+      );
+    }
+  }
+
   Widget _buildBottomBar(AppL10n t) {
     if (_isResultStage) {
       final score = _resultScore(_scenario!);
@@ -2501,10 +2526,7 @@ class _ScenarioPlayerScreenState extends State<ScenarioPlayerScreen>
                     minHeight: 48,
                     semanticLabel: t.scenarioSavedRepeat,
                     onTap: widget.previewFixture == null
-                        ? () => Navigator.of(context).pushReplacementNamed(
-                            '/scenario',
-                            arguments: _scenario!.id,
-                          )
+                        ? _repeatScenario
                         : widget.previewFixture!.onRepeat,
                     child: Text(
                       t.scenarioSavedRepeat,

@@ -66,7 +66,10 @@ double _safeWordConfidence(Object? value) {
 }
 
 class ExtractedWord {
+  static String _voice(Object? value) => value == 'female' || value == 'male' ? value as String : 'auto';
+
   final String korean;
+  final String audioVoice;
   final String romanization;
   final String posDe; // 'Nomen' / 'Verb' / 'Adjektiv' / ...
   final String translationDe;
@@ -97,6 +100,7 @@ class ExtractedWord {
 
   const ExtractedWord({
     required this.korean,
+    this.audioVoice = 'auto',
     required this.romanization,
     required this.posDe,
     required this.translationDe,
@@ -212,8 +216,11 @@ class ExtractedWord {
     String exampleLanguage = '',
     String definitionKo = '',
     String imagePath = '',
+    String sourceUnitId = '',
+    String audioVoice = 'auto',
   }) => ExtractedWord(
     korean: _safeWordKorean(korean),
+    audioVoice: _voice(audioVoice),
     romanization: _safeWordMeaning(romanization),
     posDe: _safeWordMeaning(posDe),
     translationDe: _safeWordMeaning(translationDe),
@@ -227,11 +234,13 @@ class ExtractedWord {
         : _bookLanguage(exampleLanguage),
     definitionKo: _safeWordDefinition(definitionKo),
     imagePath: imagePath,
+    sourceUnitId: _safeSupportedText(sourceUnitId),
     savedToPackId: null,
   );
 
   Map<String, dynamic> toLocalJson() => {
     'korean': korean,
+    if (audioVoice != 'auto') 'audioVoice': audioVoice,
     'romanization': romanization,
     'posDe': posDe,
     'translationDe': translationDe,
@@ -254,6 +263,7 @@ class ExtractedWord {
 
   Map<String, dynamic> toPortableJson() => {
     'korean': korean,
+    if (audioVoice != 'auto') 'audioVoice': audioVoice,
     'romanization': romanization,
     'posDe': posDe,
     'translationDe': translationDe,
@@ -277,6 +287,7 @@ class ExtractedWord {
 
   factory ExtractedWord.fromLocalJson(Map<String, dynamic> j) => ExtractedWord(
     korean: _safeWordKorean(j['korean']),
+    audioVoice: _voice(j['audioVoice']),
     romanization: _safeWordMeaning(j['romanization']),
     posDe: _safeWordMeaning(j['posDe']),
     translationDe: _safeWordMeaning(j['translationDe']),
@@ -303,6 +314,7 @@ class ExtractedWord {
   factory ExtractedWord.fromPortableJson(Map<String, dynamic> j) =>
       ExtractedWord(
         korean: _safeWordKorean(j['korean']),
+    audioVoice: _voice(j['audioVoice']),
         romanization: _safeWordMeaning(j['romanization']),
         posDe: _safeWordMeaning(j['posDe']),
         translationDe: _safeWordMeaning(j['translationDe']),
@@ -350,6 +362,7 @@ class ExtractedWord {
     definitionKo: definitionKo,
     imagePath: imagePath,
     sourceUnitId: sourceUnitId,
+    audioVoice: audioVoice,
     savedToPackId: clearSaved ? null : (savedToPackId ?? this.savedToPackId),
     source: source ?? this.source,
     confidence: confidence ?? this.confidence,
@@ -385,6 +398,7 @@ class ExtractedWord {
     definitionKo: _safeWordDefinition(definitionKo ?? this.definitionKo),
     imagePath: clearImage ? '' : (imagePath ?? this.imagePath),
     sourceUnitId: sourceUnitId,
+    audioVoice: audioVoice,
     savedToPackId: savedToPackId,
     source: source,
     confidence: confidence,

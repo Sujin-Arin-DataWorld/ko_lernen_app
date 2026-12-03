@@ -2563,7 +2563,7 @@
   "profileLearningGoalNotSet": "Choose what brings you to Korean",
   "profileLearningStartPoint": "My starting point",
   "profileLearningStartPointConfirmTitle": "Change starting point?",
-  "profileLearningStartPointConfirmBody": "This resets your current learning path progress, completed units, practice evidence, and scene checks. Saved vocabulary and account data remain intact.",
+  "profileLearningStartPointConfirmBody": "Your next lesson will come from the level you choose. You keep your completed lessons, practice results and saved vocabulary.",
   "profileLearningStartPointConfirmCancel": "Cancel",
   "profileLearningStartPointConfirmAction": "Change and reset learning path progress",
   "profileLearningStartPointChangeFailed": "The starting point could not be changed. Try again.",
@@ -4615,7 +4615,7 @@
   "onboardingV2ConfirmationChange": "Choose another study buddy",
   "settingsLearningLevelsSection": "Learning levels",
   "settingsCourseStartTitle": "Learning path starting point",
-  "settingsCourseStartDescription": "Changes where your sequential learning path begins. Choosing again replaces the current sequential learning path; it never marks earlier units as mastered or awards XP or rewards.",
+  "settingsCourseStartDescription": "Choose the level where you want to continue learning. Your completed lessons and practice results stay in your record.",
   "settingsBrowseLevelTitle": "Browse content level",
   "settingsBrowseLevelDescription": "Filters libraries and scenarios only. It does not move your learning path progress.",
   "settingsRecheckLevelTitle": "Recheck my level",
@@ -4626,7 +4626,7 @@
   "settingsGuideTitle": "Open the Hangul Sori guide",
   "settingsGuideDescription": "Review learning, games, saved items, rewards, your book, and important settings at any time.",
   "settingsCourseStartConfirmTitle": "Change learning path starting point?",
-  "settingsCourseStartConfirmDescription": "Your sequential learning path will restart at {level}, replacing its current learning path progress. Other practice records, XP, rewards, and collections stay unchanged; earlier units are not marked complete.",
+  "settingsCourseStartConfirmDescription": "Continue your learning path at {level}? Your completed lessons, practice results and rewards carry over.",
   "@settingsCourseStartConfirmDescription": {
     "placeholders": {
       "level": {
@@ -6088,6 +6088,12 @@
     }
   },
   "courseStudyTitle": "Korean learning path",
+  "courseScenarioToday": "Today’s scenario",
+  "courseActivityFree": "Free practice",
+  "courseActivityEmpty": "This activity needs more material from the lessons you’ve studied.",
+  "courseObjectivePractice": "Practise the learning goal",
+  "courseCoreWords": "Core vocabulary",
+  "courseAdditionalWords": "Additional vocabulary",
   "courseStudyBrowse": "Explore all levels",
   "courseStudyFreeNote": "Try any unit here. We’ll save your place on the learning path.",
   "courseStudyGames": "Practise what you’ve learned",

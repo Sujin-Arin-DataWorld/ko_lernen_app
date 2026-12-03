@@ -232,7 +232,7 @@ class CustomPackService {
   }
 
   /// True when [korean] is already in the quick-save pack.
-  static bool containsKorean(String korean) {
+  static bool containsKorean(String korean, {String sourceUnitId = ''}) {
     final needle = VocabHeadwordAliases.storageKey(korean.trim());
     if (needle.isEmpty) {
       return false;
@@ -242,7 +242,8 @@ class CustomPackService {
       return false;
     }
     return pack.words.any(
-      (word) => VocabHeadwordAliases.storageKey(word.korean.trim()) == needle,
+      (word) => VocabHeadwordAliases.storageKey(word.korean.trim()) == needle &&
+          (sourceUnitId.isEmpty || word.sourceUnitId == sourceUnitId),
     );
   }
 
@@ -319,7 +320,8 @@ class CustomPackService {
         if (pack.words.any(
           (w) =>
               VocabHeadwordAliases.storageKey(w.korean) ==
-              VocabHeadwordAliases.storageKey(word.korean),
+              VocabHeadwordAliases.storageKey(word.korean) &&
+              (word.sourceUnitId.isEmpty || w.sourceUnitId == word.sourceUnitId),
         )) {
           return WordbookAddResult.alreadyExists;
         }

@@ -5198,7 +5198,7 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get profileLearningStartPointConfirmBody =>
-      'This resets your current learning path progress, completed units, practice evidence, and scene checks. Saved vocabulary and account data remain intact.';
+      'Your next lesson will come from the level you choose. You keep your completed lessons, practice results and saved vocabulary.';
 
   @override
   String get profileLearningStartPointConfirmCancel => 'Cancel';
@@ -9952,7 +9952,7 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get settingsCourseStartDescription =>
-      'Changes where your sequential learning path begins. Choosing again replaces the current sequential learning path; it never marks earlier units as mastered or awards XP or rewards.';
+      'Choose the level where you want to continue learning. Your completed lessons and practice results stay in your record.';
 
   @override
   String get settingsBrowseLevelTitle => 'Browse content level';
@@ -9991,7 +9991,7 @@ class AppL10nEn extends AppL10n {
 
   @override
   String settingsCourseStartConfirmDescription(String level) {
-    return 'Your sequential learning path will restart at $level, replacing its current learning path progress. Other practice records, XP, rewards, and collections stay unchanged; earlier units are not marked complete.';
+    return 'Continue your learning path at $level? Your completed lessons, practice results and rewards carry over.';
   }
 
   @override
@@ -13240,6 +13240,25 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get courseStudyTitle => 'Korean learning path';
+
+  @override
+  String get courseScenarioToday => 'Today’s scenario';
+
+  @override
+  String get courseActivityFree => 'Free practice';
+
+  @override
+  String get courseActivityEmpty =>
+      'This activity needs more material from the lessons you’ve studied.';
+
+  @override
+  String get courseObjectivePractice => 'Practise the learning goal';
+
+  @override
+  String get courseCoreWords => 'Core vocabulary';
+
+  @override
+  String get courseAdditionalWords => 'Additional vocabulary';
 
   @override
   String get courseStudyBrowse => 'Explore all levels';

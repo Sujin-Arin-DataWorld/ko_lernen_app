@@ -1,6 +1,7 @@
 import '../data/canonical_companion_art.dart';
 import '../widgets/sori/game_result_recovery.dart';
 import '../widgets/sori/study_evidence_recovery.dart';
+
 import 'dart:math';
 import 'dart:async';
 
@@ -37,7 +38,13 @@ class DailyChallengeScreen extends StatefulWidget {
   /// Optional test fixture; production uses the curated daily selection.
   final List<ClozeItem>? items;
 
-  const DailyChallengeScreen({super.key, this.items});
+  final bool courseArcade;
+
+  const DailyChallengeScreen({
+    super.key,
+    this.items,
+    this.courseArcade = false,
+  });
 
   /// Tages-Seed: lokale Tage seit Epoche → deterministisch. Lokal (nicht UTC),
   /// damit Puzzle-Tag und Streak-Tag (Storage nutzt lokales Datum) niemals
@@ -141,7 +148,13 @@ class _DailyChallengeScreenState extends State<DailyChallengeScreen>
       return;
     }
     final round = DailyChallengeScreen.pickDaily(
-      DailyChallengeScreen.capToLevel(all, Storage.placementLevelCode, _count),
+      widget.courseArcade
+          ? all
+          : DailyChallengeScreen.capToLevel(
+              all,
+              Storage.placementLevelCode,
+              _count,
+            ),
       DailyChallengeScreen.dailySeed(DateTime.now()),
       _count,
     );
@@ -172,7 +185,7 @@ class _DailyChallengeScreenState extends State<DailyChallengeScreen>
     // `n / 10 richtig` 카운터가 의미를 잃는다.
     final firstTry = !_retried;
     final judgment = ++_presentation;
-    if (firstTry) {
+    if (firstTry && !widget.courseArcade) {
       // SRS uses Korean headwords, so keep the existing word's review history.
       final attempt = SrsReviewAttempt(
         id: _vocabFor(item)?.korean ?? item.answer,
@@ -351,9 +364,8 @@ class _DailyChallengeScreenState extends State<DailyChallengeScreen>
                         Expanded(
                           child: Text(
                             t.dailyAlreadyDone,
-                            style: SoriTextTheme.of(
-                              context,
-                            ).bodySmall.copyWith(color: s.text),
+                            style: SoriTextTheme.of(context).bodySmall
+                                .copyWith(color: s.text),
                           ),
                         ),
                       ],
@@ -368,29 +380,29 @@ class _DailyChallengeScreenState extends State<DailyChallengeScreen>
                 Expanded(
                   child: Text(
                     t.clozeInstruction,
-                    style: SoriTextTheme.of(
-                      context,
-                    ).meta.copyWith(color: s.textMuted),
+                    style: SoriTextTheme.of(context).meta
+                        .copyWith(color: s.textMuted),
                   ),
                 ),
-                AddToWordbookButton(
-                  key: ValueKey('daily-save-${item.id}'),
-                  compact: true,
-                  coachEnabled: false,
-                  korean: reviewedWord?.korean ?? item.fullKo,
-                  translationDe: reviewedWord?.german ?? item.de,
-                  translationEn: reviewedWord?.english ?? item.en,
-                  romanization: reviewedWord?.romanization ?? '',
-                  posDe: reviewedWord?.posDe ?? '',
-                  exampleKorean: reviewedWord?.exampleKorean ?? '',
-                  exampleDe: reviewedWord?.exampleGerman ?? '',
-                  exampleEn: reviewedWord?.exampleEnglish ?? '',
-                  itemType: reviewedWord == null
-                      ? StudyLibraryItemType.sentence
-                      : null,
-                  itemId: reviewedWord == null ? item.id : null,
-                  source: 'daily_challenge',
-                ),
+                if (!widget.courseArcade || item.accepts(_picked ?? ''))
+                  AddToWordbookButton(
+                    key: ValueKey('daily-save-${item.id}'),
+                    compact: true,
+                    coachEnabled: false,
+                    korean: reviewedWord?.korean ?? item.fullKo,
+                    translationDe: reviewedWord?.german ?? item.de,
+                    translationEn: reviewedWord?.english ?? item.en,
+                    romanization: reviewedWord?.romanization ?? '',
+                    posDe: reviewedWord?.posDe ?? '',
+                    exampleKorean: reviewedWord?.exampleKorean ?? '',
+                    exampleDe: reviewedWord?.exampleGerman ?? '',
+                    exampleEn: reviewedWord?.exampleEnglish ?? '',
+                    itemType: reviewedWord == null
+                        ? StudyLibraryItemType.sentence
+                        : null,
+                    itemId: reviewedWord == null ? item.id : null,
+                    source: 'daily_challenge',
+                  ),
               ],
             ),
             const SizedBox(height: Spacing.md),
@@ -402,6 +414,8 @@ class _DailyChallengeScreenState extends State<DailyChallengeScreen>
                   lang: lang,
                   gloss: reviewedWord?.translationFor(lang),
                   picked: _picked,
+                  allowAnswerAudio:
+                      !widget.courseArcade || item.accepts(_picked ?? ''),
                   pickedWrong: _picked != null && !item.accepts(_picked!),
                 ),
               ),

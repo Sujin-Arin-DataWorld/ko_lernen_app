@@ -45,6 +45,7 @@ class SoriContentFeed extends StatefulWidget {
     this.liked = false,
     this.bookmarked = false,
     this.bookmarkKey,
+    this.bookmarkUnitId = '',
     this.showLike = true,
     this.showBookmark = true,
     this.showShare = true,
@@ -92,6 +93,7 @@ class SoriContentFeed extends StatefulWidget {
   /// 담김 여부를 스스로 판정할 한국어 키. 주면 [bookmarked] 없이도
   /// 저장소 변경에 맞춰 아이콘이 채워진다 — 화면이 setState 를 잊어도 된다.
   final String? bookmarkKey;
+  final String bookmarkUnitId;
   final bool showLike;
   final bool showBookmark;
   final bool showShare;
@@ -429,6 +431,7 @@ class _SoriContentFeedState extends State<SoriContentFeed>
             liked: widget.liked,
             bookmarked: widget.bookmarked,
             bookmarkKey: widget.bookmarkKey,
+            bookmarkUnitId: widget.bookmarkUnitId,
             showFlip: widget.showFlip,
             showShare: widget.showShare,
             showLike: widget.showLike,
@@ -461,6 +464,7 @@ class SoriContentActions extends StatelessWidget {
     this.liked = false,
     this.bookmarked = false,
     this.bookmarkKey,
+    this.bookmarkUnitId = '',
     this.showFlip = true,
     this.showShare = true,
     this.showLike = true,
@@ -488,6 +492,7 @@ class SoriContentActions extends StatelessWidget {
   /// 담김 여부를 스스로 판정할 한국어 키. 주면 [bookmarked] 없이도
   /// 저장소 변경에 맞춰 아이콘이 채워진다 — 화면이 setState 를 잊어도 된다.
   final String? bookmarkKey;
+  final String bookmarkUnitId;
   final bool showFlip;
   final bool showShare;
   final bool showLike;
@@ -546,7 +551,7 @@ class SoriContentActions extends StatelessWidget {
                     final key = bookmarkKey;
                     final saved =
                         bookmarked ||
-                        (key != null && CustomPackService.containsKorean(key));
+                        (key != null && CustomPackService.containsKorean(key, sourceUnitId: bookmarkUnitId));
                     final t = AppL10n.of(context);
                     return _Stamp(
                       name: 'save',

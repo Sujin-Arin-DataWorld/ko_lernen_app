@@ -4,8 +4,13 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ko_lernen_app/models/course_mastery.dart';
+import 'package:ko_lernen_app/models/course_practice_context.dart';
+import 'package:ko_lernen_app/models/curriculum.dart';
+import 'package:ko_lernen_app/models/learner_level.dart';
 import 'package:ko_lernen_app/models/course_study_catalog.dart';
 import 'package:ko_lernen_app/services/course_progress_service.dart';
+import 'package:ko_lernen_app/services/course_activity_scope.dart';
+import 'package:ko_lernen_app/services/curriculum_catalog.dart';
 import 'package:ko_lernen_app/services/course_study_legacy.dart';
 import 'package:ko_lernen_app/services/course_study_progress.dart';
 import 'package:ko_lernen_app/services/hangul_start_progress.dart';
@@ -19,6 +24,7 @@ import 'package:shared_preferences_platform_interface/shared_preferences_platfor
 class _UncertainPreferences extends SharedPreferencesStorePlatform {
   final values = <String, Object>{};
   bool rejectNext = false;
+  String? rejectKey;
   bool canRead = true;
   Completer<void>? writeAdmitted;
   Completer<void>? releaseWrite;
@@ -45,6 +51,10 @@ class _UncertainPreferences extends SharedPreferencesStorePlatform {
 
   @override
   Future<bool> setValue(String valueType, String key, Object value) async {
+    if (rejectKey != null && key.endsWith(rejectKey!)) {
+      rejectKey = null;
+      return false;
+    }
     if (key.contains('kl_course_study_progress_') && releaseWrite != null) {
       writeAdmitted!.complete();
       await releaseWrite!.future;
@@ -199,6 +209,108 @@ void main() {
       expect(unmatched.gameUnitIds, isEmpty);
     },
   );
+
+  test('explicit workbook starts preserve studied units, attempts, and browse level', () async {
+    final oldCourse = CourseProgressService.shared;
+    oldCourse.resetForTesting();
+    await oldCourse.initializeForPlacement('a1');
+    final graph = await CurriculumCatalog.load();
+    final vocab = graph
+        .linksForCourseUnit('a1_01_greetings_hangul')
+        .firstWhere((link) => link.contentKind == CurriculumContentKind.vocab);
+    await oldCourse.recordContentAttempt(
+      vocab.contentKind,
+      vocab.contentId,
+      true,
+      courseContext: CoursePracticeContext.fromLink(vocab),
+      score: .70,
+    );
+    final oldEvidence = (await oldCourse.readForDisplay())!.evidence;
+    expect(oldEvidence, isNotEmpty);
+    await Storage.setBrowseLevelCode('c2');
+    await store.completeStory(catalog);
+    await study(first);
+    await store.introduce(catalog, second);
+    final recall = catalog.unit(second)!.items.first;
+    await store.recordCheck(catalog, second, recall.id, _success(recall));
+    final prefs = await SharedPreferences.getInstance();
+    final prior = prefs.getString('kl_course_study_progress_v1_local');
+    for (final (placement, expected) in const [
+      (LearnerLevel.a2, 'L03.U01'),
+      (LearnerLevel.b1, 'L05.U01'),
+      (LearnerLevel.b2, 'L07.U01'),
+      (LearnerLevel.c1, 'L09.U01'),
+      (LearnerLevel.c2, 'L11.U01'),
+      (LearnerLevel.a1, 'L00.U02'),
+    ]) {
+      await store.changeStartingLevel(placement);
+      final state = await CourseStudyProgressStore().load(catalog);
+      expect(state.currentUnitId, expected);
+      expect(state.gateReviewed('L00'), isFalse);
+      expect(state.check(second, recall.id), _success(recall));
+      expect(state.studied(first), isTrue);
+      expect(state.studied(second), isFalse);
+      final scope = CourseActivityScope.fromProgress(catalog, state, {});
+      expect(scope.units.map((unit) => unit.id).toSet(), {
+        first,
+        if (placement == LearnerLevel.a1) second,
+      });
+      expect(Storage.browseLevelCode, 'c2');
+      expect(prefs.getString('kl_course_study_progress_v1_local'), prior);
+      final restored = (await oldCourse.readForDisplay())!;
+      expect(
+        restored.evidence.map((e) => e.toJson()),
+        oldEvidence.map((e) => e.toJson()),
+      );
+    }
+    await HangulStartProgressStore().pass();
+    expect((await store.load(catalog)).currentUnitId, 'L01.U01');
+  });
+
+  test(
+    'a new learner returning from A2 to A1 can start the Hunminjeongeum story',
+    () async {
+      CourseProgressService.shared.resetForTesting();
+      await Storage.setBrowseLevelCode('c2');
+      expect((await store.load(catalog)).currentUnitId, first);
+      await CourseProgressService.shared.initializeForPlacement('a2');
+      expect((await store.load(catalog)).currentUnitId, first);
+      expect(await store.hasChosenStartingLevel(LearnerLevel.a2), isFalse);
+      await store.changeStartingLevel(LearnerLevel.a2);
+      expect(await store.hasChosenStartingLevel(LearnerLevel.a2), isTrue);
+      final higher = await store.load(catalog);
+      expect(higher.currentUnitId, 'L03.U01');
+      expect(higher.storyCompleted, isFalse);
+      expect(higher.gameUnitIds, isEmpty);
+      await store.changeStartingLevel(LearnerLevel.a1);
+      final beginner = await store.load(catalog);
+      expect(beginner.currentUnitId, first);
+      expect(beginner.storyCompleted, isFalse);
+      expect(beginner.gameUnitIds, isEmpty);
+    },
+  );
+
+  test('a failed placement commit restores both the previous workbook start and library filter', () async {
+    final original = SharedPreferencesStorePlatform.instance;
+    final native = _UncertainPreferences();
+    SharedPreferencesStorePlatform.instance = native;
+    addTearDown(() => SharedPreferencesStorePlatform.instance = original);
+    CourseProgressService.shared.resetForTesting();
+    await store.changeStartingLevel(LearnerLevel.a2, syncBrowseLevel: true);
+    native.rejectKey = Storage.courseMasterySnapshotPreferenceKey;
+    await expectLater(
+      store.changeStartingLevel(LearnerLevel.b2, syncBrowseLevel: true),
+      throwsA(isA<PreferenceWriteException>()),
+    );
+    final restored = await store.load(catalog);
+    expect(restored.currentUnitId, 'L03.U01');
+    expect(Storage.dedicatedCoursePlacementLevelCode, 'a2');
+    expect(Storage.browseLevelCode, 'a2');
+    expect(restored.gameUnitIds, isEmpty);
+    await store.changeStartingLevel(LearnerLevel.b2);
+    expect((await store.load(catalog)).currentUnitId, 'L07.U01');
+    expect(Storage.browseLevelCode, 'a2');
+  });
 
   test(
     'free study, games and future gates cannot alter the ordered course',

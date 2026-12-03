@@ -832,6 +832,15 @@ def collect_context_dialog_pairs(data, character_voices):
     return sorted(pairs)
 
 
+def course_conversation_audio(roleplay, cues):
+    """Actual partner turns used by the workbook scenario player."""
+    for line in roleplay["partnerAudio"]:
+        yield roleplay["id"], line
+    for uid, cue in cues.items():
+        for line in cue.get("audio", []):
+            yield uid + ".scenario", line
+
+
 def collect_course_study_pairs(course, first_syllable):
     """Exact Korean heard in the course player, including the Satz bauen game."""
     pairs = {(auto_voice(first_syllable), first_syllable)}
@@ -839,6 +848,10 @@ def collect_course_study_pairs(course, first_syllable):
         items = list(level["gate"]["items"])
         for unit in level["units"]:
             items.extend(unit["items"])
+            items.extend(unit.get("objectivePractice", []))
+            for evidence in unit.get("wordExamples", {}).values():
+                if phrase := evidence.get("phrase"):
+                    pairs.add((auto_voice(phrase), phrase))
             for line in unit["lessonAudio"]:
                 pairs.add((line["voice"], line["textKo"]))
             for reading in unit.get("reading", []):
@@ -1202,9 +1215,13 @@ def collect():
         _load_json("assets/data/hangul_l00.json")["introduction"]["firstSyllable"],
     ):
         texts[pair] = None
+    for _, line in course_conversation_audio(_load_json("assets/data/course_intro_roleplay.json"),
+                                             _load_json("assets/data/course_scenario_cues.json")):
+        texts[(line["voice"], line["textKo"])] = None
     for words in _load_json("assets/data/course_practice_words.json").values():
         for word in words:
-            add_auto(word["ko"])
+            text = word["ko"]
+            texts[(word.get("voice") or auto_voice(text), text)] = None
     return list(texts.keys())
 
 

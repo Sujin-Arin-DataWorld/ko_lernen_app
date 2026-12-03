@@ -117,6 +117,7 @@ class ClozePromptCard extends StatelessWidget {
 
   /// [picked] 가 오답인가 — 빈칸을 danger 색으로 그린다.
   final bool pickedWrong;
+  final bool allowAnswerAudio;
 
   const ClozePromptCard({
     super.key,
@@ -125,6 +126,7 @@ class ClozePromptCard extends StatelessWidget {
     required this.gloss,
     this.picked,
     this.pickedWrong = false,
+    this.allowAnswerAudio = true,
   });
 
   @override
@@ -204,7 +206,7 @@ class ClozePromptCard extends StatelessWidget {
         // 문장) 재생 버튼이므로, 공개 상태에서만 렌더한다. 예약해 둔 상단
         // 패딩(위 Padding.fromLTRB)은 인디케이터 유무와 무관하게 그대로 —
         // 등장 시 레이아웃이 흔들리지 않는다.
-        if (picked != null)
+        if (picked != null && allowAnswerAudio)
           Positioned(
             top: Spacing.sm,
             left: Spacing.sm,

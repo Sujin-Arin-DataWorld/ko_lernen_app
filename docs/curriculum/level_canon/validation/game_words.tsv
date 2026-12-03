@@ -1,4 +1,35 @@
 unit_id	ko	attested_form	source_en_ui	quote_en_ui	source_de_ui	quote_de_ui
+L00.U01	아이	아이	reading	아이	reading	아이
+L00.U02	나무	나무	reading	나무	reading	나무
+L00.U02	거미	거미	reading	거미	reading	거미
+L00.U02	모기	모기	reading	모기	reading	모기
+L00.U02	가수	가수	reading	가수	reading	가수
+L00.U03	바다	바다	reading	바다	reading	바다
+L00.U03	기차	기차	reading	기차	reading	기차
+L00.U03	포도	포도	reading	포도	reading	포도
+L00.U03	피아노	피아노	reading	피아노	reading	피아노
+L00.U04	우유	우유	reading	우유	reading	우유
+L00.U04	여우	여우	reading	여우	reading	여우
+L00.U04	야구	야구	reading	야구	reading	야구
+L00.U04	시계	시계	reading	시계	reading	시계
+L00.U05	과자	과자	reading	과자	reading	과자
+L00.U05	가위	가위	reading	가위	reading	가위
+L00.U05	귀	귀	reading	귀	reading	귀
+L00.U05	의자	의자	reading	의자	reading	의자
+L00.U06	까치	까치	reading	까치	reading	까치
+L00.U06	토끼	토끼	reading	토끼	reading	토끼
+L00.U06	어깨	어깨	reading	어깨	reading	어깨
+L00.U06	꼬리	꼬리	reading	꼬리	reading	꼬리
+L00.U07	한글	한글	reading	한글	reading	한글
+L00.U07	한국	한국	reading	한국	reading	한국
+L00.U07	책	책	reading	책	reading	책
+L00.U07	물	물	reading	물	reading	물
+L00.U08	한국어	한국어	reading	한국어	reading	한국어
+L00.U08	음악	음악	reading	음악	reading	음악
+L00.U09	약국	약국	reading	약국	reading	약국
+L00.U09	지하철	지하철	reading	지하철	reading	지하철
+L00.U09	화장실	화장실	reading	화장실	reading	화장실
+L00.U09	출구	출구	reading	출구	reading	출구
 L01.U01	이름	이름이	L01.U01.transfer.modelKo	이름이 뭐예요?	L01.U01.transfer.modelKo	이름이 뭐예요?
 L01.U01	학생	학생	lesson.en	학생 (student)	lesson.de	학생이에요.
 L01.U01	의사	의사	L01.U01.transfer.sourceKo	아린 · 한국 · 의사	L01.U01.transfer.sourceKo	아린 · 한국 · 의사

@@ -7181,6 +7181,16 @@ class Storage {
     },
   );
 
+  /// Confirms a possibly interrupted placement write for this workbook owner.
+  static Future<String?> readWorkbookStartLevel(
+    SharedPreferences preferences,
+    String key,
+  ) async {
+    final store = _SharedPreferenceStringStore(preferences);
+    await _refreshUnknownStringKeys(store, [key]);
+    return _StringPreferenceState.read(store, key).value;
+  }
+
   /// Replaces the canonical course graph and its scalar compatibility mirrors
   /// as one recoverable local operation.
   ///
@@ -7193,6 +7203,7 @@ class Storage {
     required String canonicalSnapshotJson,
     required String? placementLevelCode,
     String? browseLevelCode,
+    String? workbookStartKey,
     required String? currentCourseUnitId,
     required bool mirrorLegacyUserLevel,
     PreferenceStringStore? preferences,
@@ -7228,6 +7239,7 @@ class Storage {
         if (mirrorLegacyUserLevel && placement != null)
           'kl_user_level': placement,
         if (browse != null) browseLevelPreferenceKey: browse,
+        if (workbookStartKey != null) workbookStartKey: placement,
         courseUnitPreferenceKey: unit,
         // The validated graph is the commit marker and must remain last.
         courseMasterySnapshotPreferenceKey: canonicalSnapshotJson,

@@ -1,7 +1,10 @@
 import 'dart:async';
+
 import 'package:ko_lernen_app/services/sound_service.dart';
 import 'package:ko_lernen_app/models/quest.dart';
 import 'package:ko_lernen_app/models/course_mastery.dart';
+import 'package:ko_lernen_app/models/course_study_catalog.dart';
+import 'package:ko_lernen_app/screens/course_study_screen.dart';
 import 'package:ko_lernen_app/models/course_mission_brief.dart';
 import 'package:ko_lernen_app/models/course_practice_context.dart';
 import 'package:ko_lernen_app/services/onboarding_companion_service.dart';
@@ -10,14 +13,16 @@ import 'package:ko_lernen_app/services/course_attempt_companion.dart';
 import 'package:ko_lernen_app/services/course_progress_service.dart';
 import 'package:ko_lernen_app/services/curriculum_catalog.dart';
 import 'package:ko_lernen_app/services/learning_focus.dart';
-import 'package:ko_lernen_app/services/course_mission_navigation.dart';
+import 'package:ko_lernen_app/services/mission_recommender.dart';
 import 'package:ko_lernen_app/services/auth_service.dart';
 import 'package:ko_lernen_app/screens/settings_screen.dart';
 import 'package:ko_lernen_app/screens/first_voice_success_screen.dart';
 import 'package:ko_lernen_app/screens/sori_stage/sori_stage_reward_receipt_sheet.dart';
 import 'package:ko_lernen_app/widgets/sori/game_reward.dart';
 import 'package:ko_lernen_app/widgets/sori/route_observer.dart';
+
 import 'support/sori_stage_pump.dart';
+
 import 'package:ko_lernen_app/services/learning_journey.dart';
 import 'package:ko_lernen_app/services/today_learning_snapshot.dart';
 import 'package:ko_lernen_app/models/sori_stage_progression.dart';
@@ -33,9 +38,15 @@ import 'package:ko_lernen_app/services/storage_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'support/real_fonts.dart';
+import 'support/sori_speech_stubs.dart';
 
 void main() {
-  setUpAll(() => loadSoriRealFonts(materialIcons: true));
+  setUpAll(() async {
+    await loadSoriRealFonts(materialIcons: true);
+    // Today and the reward receipt read the same bundled workbook. Load it
+    // before any single widget test owns the asset bundle's cached future.
+    await CourseStudyCatalog.load();
+  });
   setUp(() async {
     LearningJourneyObserver.shared.cancel();
     CourseProgressService.shared.resetForTesting();
@@ -108,8 +119,7 @@ void main() {
               contentLinks: [link],
             ),
             isTrue,
-            reason:
-                'An empty fallback would incorrectly count this persisted historical success.',
+            reason: 'An empty fallback would incorrectly count this persisted historical success.',
           );
         }
         final events = <String>[];
@@ -191,8 +201,7 @@ void main() {
           expect(
             written,
             isTrue,
-            reason:
-                'The queued course write must settle after the pre-attempt read.',
+            reason: 'The queued course write must settle after the pre-attempt read.',
           );
           expect(writeError, isNull);
         }
@@ -521,6 +530,7 @@ void main() {
         activityId: 'grammar',
       );
       await pumpUntilFound(tester, find.text('owned activity'));
+      expect(find.text('owned activity'), findsOneWidget);
       final journey = LearningJourneyObserver.shared.active!;
       final link = ContentLink(
         id: 'assess-grammar',
@@ -548,12 +558,16 @@ void main() {
         after: CourseMasterySnapshot(evidence: [evidence]),
       );
       nav.currentState!.pop();
+      // The return waits for optional reward measurements, each bounded by
+      // five seconds. Let those timers run on the widget test's clock.
+      await pumpSoriStage(tester, settle: const Duration(seconds: 5));
       await pumpUntilFound(tester, find.byType(FirstVoiceSuccessScreen));
+      expect(find.byType(FirstVoiceSuccessScreen), findsOneWidget);
       nav.currentState!.pop();
       await pumpSoriStage(tester);
       expect(find.byType(FirstVoiceSuccessScreen), findsNothing);
-      await returned;
       expect(scope.notifier!.launching, isFalse);
+      await returned;
       await tester.pumpWidget(const SizedBox());
     },
   );
@@ -564,11 +578,14 @@ void main() {
       final nav = GlobalKey<NavigatorState>();
       final replay = ValueNotifier(0);
       addTearDown(replay.dispose);
-      // Preload actual curriculum and initialize the canonical course, as setup does.
-      await tester.runAsync(() async {
+      stubSoriSpeech();
+      final t = lookupAppL10n(const Locale('en'));
+      final prefs = await SharedPreferences.getInstance();
+      final catalog = (await tester.runAsync(() async {
         await CurriculumCatalog.load();
         await CourseProgressService.shared.initializeForPlacement('a1');
-      });
+        return CourseStudyCatalog.load();
+      }))!;
       await tester.pumpWidget(
         MaterialApp(
           navigatorKey: nav,
@@ -580,6 +597,7 @@ void main() {
           supportedLocales: AppL10n.supportedLocales,
           localizationsDelegates: AppL10n.localizationsDelegates,
           home: SoriStageShell(replayHomeTour: replay),
+          routes: {'/course/study': (_) => const CourseStudyScreen()},
         ),
       );
       await pumpUntilFound(
@@ -588,8 +606,18 @@ void main() {
       );
       final caller = tester.element(find.byType(SoriLearningFocus).first);
       final controller = LearningFocusScope.maybeOf(caller)!.notifier!;
-      expect(controller.value?.brief?.unit.level, 'a1');
-      final oldDestination = controller.value!.destination;
+      WorkbookPick currentPick() =>
+          controller.value!.today.pick as WorkbookPick;
+      expect(currentPick().id, 'L00.U01');
+      expect(controller.value!.destination!.route, '/course/study');
+      final todayStart = find.byKey(const ValueKey('learning-focus-start'));
+      await tester.ensureVisible(todayStart);
+      await tester.tap(todayStart);
+      final story = find.text(catalog.story.recall.en);
+      await pumpUntilFound(tester, story);
+      expect(story, findsOneWidget);
+      nav.currentState!.pop();
+      await pumpSoriStage(tester);
       nav.currentState!.push(
         MaterialPageRoute<void>(
           builder: (_) => const SettingsScreen(
@@ -603,7 +631,6 @@ void main() {
         ),
       );
       await pumpSoriStage(tester);
-      final t = lookupAppL10n(const Locale('en'));
       final start = find.text(t.settingsCourseStartTitle);
       await tester.scrollUntilVisible(
         start,
@@ -634,55 +661,36 @@ void main() {
         find.byKey(const ValueKey('learning-focus-start')),
       );
       await pumpSoriStage(tester);
-      expect(controller.value?.brief?.unit.level, 'a2');
-      LearningFocus? expected;
-      unawaited(LearningFocus.load().then((value) => expected = value));
-      for (var frame = 0; frame < 100 && expected == null; frame++) {
-        await tester.runAsync(
-          () => Future<void>.delayed(const Duration(milliseconds: 10)),
-        );
-        await tester.pump();
-      }
-      expect(expected, isNotNull);
-      expect(
-        controller.value!.destination!.route,
-        expected!.destination!.route,
-      );
-      final actualArgs =
-          controller.value!.destination!.arguments as VocabPackRouteArguments;
-      final expectedArgs =
-          expected!.destination!.arguments as VocabPackRouteArguments;
-      expect(actualArgs.packId, expectedArgs.packId);
-      expect(
-        actualArgs.courseContext.courseUnitId,
-        expectedArgs.courseContext.courseUnitId,
-      );
-      expect(
-        actualArgs.courseContext.contentLinkId,
-        expectedArgs.courseContext.contentLinkId,
-      );
-      expect(
-        actualArgs.courseContext.initialContentId,
-        expectedArgs.courseContext.initialContentId,
-      );
-      expect(
-        actualArgs.courseContext.contentKind,
-        expectedArgs.courseContext.contentKind,
-      );
-      expect(controller.value!.destination, isNot(oldDestination));
+      final unit = catalog.unit('L03.U01')!;
+      expect(currentPick().id, unit.id);
+      expect(currentPick().title.en, unit.title.en);
+      expect(controller.value!.destination!.route, '/course/study');
+      expect(prefs.getString('kl_course_study_progress_v1_local'), isNull);
       await tester.tap(find.text('Learn').last);
       await pumpUntilFound(
         tester,
         find.byKey(const ValueKey('c5-course-start')),
       );
       await pumpSoriStage(tester);
-      expect(controller.value?.brief?.unit.id, expected!.brief!.unit.id);
       final learnContext = tester.element(
         find.byKey(const ValueKey('c5-course-start')),
       );
       expect(
         LearningFocusScope.maybeOf(learnContext)!.notifier,
         same(controller),
+      );
+      final learnStart = find.byKey(const ValueKey('c5-course-start'));
+      await tester.ensureVisible(learnStart);
+      await tester.tap(learnStart);
+      final lesson = find.descendant(
+        of: find.byType(CourseStudyScreen),
+        matching: find.text(unit.title.en),
+      );
+      await pumpUntilFound(tester, lesson);
+      expect(lesson, findsOneWidget);
+      expect(
+        ModalRoute.of(tester.element(lesson))!.settings.name,
+        '/course/study',
       );
       await tester.pumpWidget(const SizedBox());
     },

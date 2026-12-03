@@ -9051,7 +9051,7 @@ abstract class AppL10n {
   /// No description provided for @profileLearningStartPointConfirmBody.
   ///
   /// In de, this message translates to:
-  /// **'Dabei werden dein bisheriger Lernpfad-Fortschritt, abgeschlossene Einheiten, Übungsnachweise und Szenen-Checks zurückgesetzt. Gespeicherte Vokabeln und Kontodaten bleiben erhalten.'**
+  /// **'Deine nächste Lektion richtet sich nach der gewählten Stufe. Deine abgeschlossenen Lektionen, Übungsergebnisse und gespeicherten Vokabeln bleiben erhalten.'**
   String get profileLearningStartPointConfirmBody;
 
   /// No description provided for @profileLearningStartPointConfirmCancel.
@@ -16989,7 +16989,7 @@ abstract class AppL10n {
   /// No description provided for @settingsCourseStartDescription.
   ///
   /// In de, this message translates to:
-  /// **'Legt fest, wo dein fortlaufender Lernpfad beginnt. Eine neue Wahl ersetzt den aktuellen Lernpfad; frühere Einheiten gelten dadurch weder als beherrscht noch erhältst du XP oder Belohnungen.'**
+  /// **'Wähle die Stufe, auf der du weiterlernen möchtest. Deine abgeschlossenen Lektionen und Übungsergebnisse bleiben gespeichert.'**
   String get settingsCourseStartDescription;
 
   /// No description provided for @settingsBrowseLevelTitle.
@@ -17055,7 +17055,7 @@ abstract class AppL10n {
   /// No description provided for @settingsCourseStartConfirmDescription.
   ///
   /// In de, this message translates to:
-  /// **'Dein fortlaufender Lernpfad startet bei {level} neu und ersetzt den bisherigen Lernpfad-Fortschritt. Andere Übungsdaten, XP, Belohnungen und Sammlungen bleiben erhalten; frühere Einheiten gelten nicht als abgeschlossen.'**
+  /// **'Möchtest du auf Stufe {level} weiterlernen? Deine abgeschlossenen Lektionen, Übungsergebnisse und Belohnungen bleiben erhalten.'**
   String settingsCourseStartConfirmDescription(String level);
 
   /// No description provided for @settingsCourseStartConfirmAction.
@@ -22523,6 +22523,42 @@ abstract class AppL10n {
   /// In de, this message translates to:
   /// **'Lernpfad Koreanisch'**
   String get courseStudyTitle;
+
+  /// No description provided for @courseScenarioToday.
+  ///
+  /// In de, this message translates to:
+  /// **'Szene des Tages'**
+  String get courseScenarioToday;
+
+  /// No description provided for @courseActivityFree.
+  ///
+  /// In de, this message translates to:
+  /// **'Frei üben'**
+  String get courseActivityFree;
+
+  /// No description provided for @courseActivityEmpty.
+  ///
+  /// In de, this message translates to:
+  /// **'Für diese Aktivität brauchst du mehr Material aus deinen Einheiten.'**
+  String get courseActivityEmpty;
+
+  /// No description provided for @courseObjectivePractice.
+  ///
+  /// In de, this message translates to:
+  /// **'Übungen zum Lernziel'**
+  String get courseObjectivePractice;
+
+  /// No description provided for @courseCoreWords.
+  ///
+  /// In de, this message translates to:
+  /// **'Grundwortschatz'**
+  String get courseCoreWords;
+
+  /// No description provided for @courseAdditionalWords.
+  ///
+  /// In de, this message translates to:
+  /// **'Erweiterter Wortschatz'**
+  String get courseAdditionalWords;
 
   /// No description provided for @courseStudyBrowse.
   ///

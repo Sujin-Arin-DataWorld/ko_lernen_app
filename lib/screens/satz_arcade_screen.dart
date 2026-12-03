@@ -1,6 +1,7 @@
 import '../data/canonical_companion_art.dart';
 import '../widgets/sori/game_result_recovery.dart';
 import '../widgets/sori/study_evidence_recovery.dart';
+
 import 'package:flutter/material.dart';
 
 import '../l10n/generated/app_localizations.dart';
@@ -32,6 +33,7 @@ import 'quest_engines/satz_bauen_quest.dart';
 class SatzArcadeScreen extends StatefulWidget {
   /// Optional test fixture; production loads the curated sentence set.
   final List<SatzSentence>? items;
+  final bool courseArcade;
 
   /// A mission passes its ID so sentence practice cannot accidentally draw a
   /// future-level library item and turn it into course evidence.
@@ -41,6 +43,7 @@ class SatzArcadeScreen extends StatefulWidget {
   const SatzArcadeScreen({
     super.key,
     this.items,
+    this.courseArcade = false,
     this.courseUnitId,
     this.courseContext,
   });
@@ -120,10 +123,12 @@ class _SatzArcadeScreenState extends State<SatzArcadeScreen>
         : requestedContext;
     setState(() {
       _all = scoped;
-      _linkedCourseSentenceIds = catalog?.contentLinks
-          .where((link) => link.contentKind == CurriculumContentKind.satz)
-          .map((link) => link.contentId)
-          .toSet();
+      _linkedCourseSentenceIds = widget.courseArcade
+          ? const <String>{}
+          : catalog?.contentLinks
+                .where((link) => link.contentKind == CurriculumContentKind.satz)
+                .map((link) => link.contentId)
+                .toSet();
       _level = catalog == null && widget.items == null ? start : null;
       _missionContext = missionContext;
       _loading = false;

@@ -65,7 +65,7 @@ def direction(text, sites):
     return 1.0, None
 
 
-def usages(course, intro, words):
+def usages(course, intro, words, roleplay, scenario_cues):
     result = {}
 
     def add(voice, text, uid):
@@ -85,13 +85,19 @@ def usages(course, intro, words):
                 text = sentence["targetKo"]
                 add(tts.auto_voice(text), text, sentence["id"])
             items.extend(unit["items"])
+            items.extend(unit.get("objectivePractice", []))
+            for evidence in unit.get("wordExamples", {}).values():
+                if phrase := evidence.get("phrase"):
+                    add(tts.auto_voice(phrase), phrase, unit["id"] + ".word_web")
         for task in items:
             for line in (*task.get("audio", []), *task.get("modelAudio", []),
                          *task.get("partnerAudio", [])):
                 add(line["voice"], line["textKo"], task["id"])
+    for uid, line in tts.course_conversation_audio(roleplay, scenario_cues):
+        add(line["voice"], line["textKo"], uid)
     for uid, cards in words.items():
         for card in cards:
-            add(tts.auto_voice(card["ko"]), card["ko"], uid + ".word")
+            add(card.get("voice") or tts.auto_voice(card["ko"]), card["ko"], uid + ".word")
     return result
 
 
@@ -237,7 +243,8 @@ def main():
     args.out.mkdir(parents=True, exist_ok=True)
     data = Path(tts.ROOT) / "assets/data"
     sites = usages(load(data / "course_practice_units.json"), load(data / "hangul_l00.json"),
-                   load(data / "course_practice_words.json"))
+                   load(data / "course_practice_words.json"), load(data / "course_intro_roleplay.json"),
+                   load(data / "course_scenario_cues.json"))
     if args.action == "verify-all":
         rows = [{"voice": v, "text": text, "cachePath": tts.cache_relative_path(v, text)}
                 for v, text in sites]

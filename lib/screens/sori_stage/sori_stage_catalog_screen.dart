@@ -9,8 +9,10 @@ import '../../data/sori_activity_catalog.dart';
 import '../../l10n/generated/app_localizations.dart';
 import '../../models/sori_stage_progression.dart';
 import '../../motion/transitions.dart';
+import '../../models/silben_puzzle.dart';
 import '../../services/account/cloud_write_session.dart';
 import '../../services/catalog_history_lease.dart';
+import '../../services/course_activity_scope.dart';
 import '../../services/sori_stage_progression_service.dart';
 import '../../services/sori_stage_reward_receipt_service.dart';
 import '../../services/storage_service.dart';
@@ -283,6 +285,7 @@ class _SoriStageCatalogScreenState extends State<SoriStageCatalogScreen> {
               child: SoriFreeLearningScreen(
                 loadSnapshot: _load,
                 onOpen: (source, item) => _start(item, sourceContext: source),
+                onOpenFree: (source, item) => _start(item, sourceContext: source, free: true),
               ),
             ),
           ),
@@ -300,7 +303,10 @@ class _SoriStageCatalogScreenState extends State<SoriStageCatalogScreen> {
   Future<void> _start(
     ActivityCatalogEntry entry, {
     BuildContext? sourceContext,
+    bool free = false,
   }) async {
+    final arguments = courseActivityRoutes.contains(entry.route) && entry.arguments == null
+        ? (free ? CourseActivityMode.free : CourseActivityMode.guided) : entry.arguments;
     final source = sourceContext ?? context;
     if (_opening) {
       return;
@@ -313,7 +319,7 @@ class _SoriStageCatalogScreenState extends State<SoriStageCatalogScreen> {
       // learning/reward snapshot is still loading or has failed.
       if (entry.id == 'book_capture') {
         await Navigator.of(source)
-            .pushNamed<void>(entry.route, arguments: entry.arguments);
+            .pushNamed<void>(entry.route, arguments: arguments);
         await Storage.recordCatalogActivity(entry.id, lease: lease);
         return;
       }
@@ -323,7 +329,7 @@ class _SoriStageCatalogScreenState extends State<SoriStageCatalogScreen> {
           source,
           TodayLearningDestination(
             route: entry.route,
-            arguments: entry.arguments,
+            arguments: arguments,
           ),
           activityId: entry.id,
         );
@@ -337,7 +343,7 @@ class _SoriStageCatalogScreenState extends State<SoriStageCatalogScreen> {
             return;
           }
           final returned = Navigator.of(source)
-              .pushNamed(entry.route, arguments: entry.arguments);
+              .pushNamed(entry.route, arguments: arguments);
           unawaited(Storage.recordCatalogActivity(entry.id, lease: lease));
           await returned;
         },
@@ -370,6 +376,7 @@ class _SoriStageCatalogScreenState extends State<SoriStageCatalogScreen> {
       entry: entry,
       progress: progress,
       onStart: () => _start(entry),
+      onFreeStart: courseActivityRoutes.contains(entry.route) ? () => _start(entry, free: true) : null,
     );
     return SoriCatalogCard(
       key: ValueKey('catalog-card-${entry.id}'),
@@ -429,6 +436,7 @@ class _SoriStageCatalogScreenState extends State<SoriStageCatalogScreen> {
           entry: entry,
           progress: progress,
           onStart: () => _start(entry),
+          onFreeStart: courseActivityRoutes.contains(entry.route) ? () => _start(entry, free: true) : null,
         );
       } else {
         _start(entry);
@@ -537,6 +545,7 @@ class _SoriStageCatalogScreenState extends State<SoriStageCatalogScreen> {
           entry: item,
           progress: data?.activityProgress[item.id],
           onStart: () => _start(item),
+          onFreeStart: courseActivityRoutes.contains(item.route) ? () => _start(item, free: true) : null,
         );
       } else {
         _start(item);
@@ -997,7 +1006,7 @@ String? catalogActivityStatus(
   final bestKeys = <String, List<String>>{
     'daily_game': ['daily'],
     'chosung': ['chosung'],
-    'syllable_cross': ['skz_a1', 'skz_a2', 'skz_b1', 'skz_b2'],
+    'syllable_cross': ['skz_a1', 'skz_a2', 'skz_b1', 'skz_b2', ...SilbenPuzzle.courseBestIds],
     'cloze': ['cloze'],
     'speed_match': ['speed_match'],
     'sentence_arcade': ['satz_arcade'],

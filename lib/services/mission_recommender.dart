@@ -23,6 +23,20 @@ final class HangulIntroPick extends MissionPick {
   final HangulStartHome? start;
 }
 
+/// The current textbook lesson or checkpoint, resolved by workbook progress.
+final class WorkbookPick extends MissionPick {
+  const WorkbookPick({
+    required this.id,
+    required this.title,
+    required this.checkpoint,
+    required this.started,
+  });
+  final String id;
+  final CurriculumText title;
+  final bool checkpoint;
+  final bool started;
+}
+
 final class CoursePick extends MissionPick {
   final CourseUnit unit;
 
@@ -70,6 +84,7 @@ MissionPick? recommendMission({
   required int dueCount,
   required ({String id, LearnerLevel level})? scenario,
   required bool scenarioCompleted,
+  bool scenarioFromStudiedUnit = false,
   required LearnerLevel userLevel,
   int reviewThreshold = 10,
 }) {
@@ -142,7 +157,9 @@ MissionPick? recommendMission({
   }
   // ④ 시나리오 — R-REC 레벨 가드(H-6).
   final sc = scenario;
-  if (sc != null && !scenarioCompleted && sc.level.index <= userLevel.index) {
+  if (sc != null &&
+      !scenarioCompleted &&
+      (scenarioFromStudiedUnit || sc.level.index <= userLevel.index)) {
     return ScenarioPick(scenarioId: sc.id, level: sc.level);
   }
   return null;

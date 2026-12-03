@@ -80,7 +80,9 @@ def skill_links(units):
     for code, assignments in MAP.items():
         for n, refs in enumerate(assignments, 1):
             for uid in refs.split():
-                matches = [t["id"] for t in units[uid]["items"] if t["skill"] == SKILLS[code[0]]]
+                unit = units[uid]
+                exercises = [*unit["items"], *unit.get("objectivePractice", [])]
+                matches = [t["id"] for t in exercises if t["skill"] == SKILLS[code[0]]]
                 rows.append(dict(standard=f"{code}-{n}", unit=uid, primary_skill_items=" ".join(matches)))
     return rows
 

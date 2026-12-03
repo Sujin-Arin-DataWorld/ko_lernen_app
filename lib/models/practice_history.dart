@@ -1,5 +1,7 @@
 import 'dart:convert';
+
 import 'learner_level.dart';
+import 'silben_puzzle.dart';
 
 enum PracticeKind { smalltalk, silben }
 
@@ -53,20 +55,20 @@ class PracticeSource {
         .firstOrNull;
     final level = json['level'];
     final revision = json['revision'];
+    final id = _id(json['id']);
+    final introductoryPuzzle =
+        level == 'pre-a1' &&
+        kind == PracticeKind.silben &&
+        id.startsWith(SilbenPuzzle.courseIdPrefix);
     if (kind == null ||
         level is! String ||
-        LearnerLevel.fromCode(level)?.code != level ||
+        (!introductoryPuzzle && LearnerLevel.fromCode(level)?.code != level) ||
         revision is! int ||
         revision < 1 ||
         revision > 10000) {
       throw const FormatException('Invalid practice source.');
     }
-    return PracticeSource(
-      kind: kind,
-      id: _id(json['id']),
-      level: level,
-      revision: revision,
-    );
+    return PracticeSource(kind: kind, id: id, level: level, revision: revision);
   }
 }
 

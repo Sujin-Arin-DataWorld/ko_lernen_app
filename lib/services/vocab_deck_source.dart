@@ -10,9 +10,11 @@ class VocabDeckSource {
   VocabDeckSource({
     required this.packId,
     required Iterable<ExtractedWord> words,
+    this.voices = const {},
   }) : words = List<ExtractedWord>.unmodifiable(words);
 
   final String packId;
+  final Map<String, String> voices;
   final List<ExtractedWord> words;
 
   late final List<Vocab> vocabulary = CustomPackCorpusResolver.notebookVocab(

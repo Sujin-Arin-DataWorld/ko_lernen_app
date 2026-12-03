@@ -22,6 +22,7 @@ Future<void> showSoriActivitySheet(
   required ActivityCatalogEntry entry,
   required SoriActivityProgress? progress,
   required VoidCallback onStart,
+  VoidCallback? onFreeStart,
 }) {
   final isLocked = isActivityLocked(entry, progress);
 
@@ -32,6 +33,7 @@ Future<void> showSoriActivitySheet(
       progress: progress,
       isLocked: isLocked,
       onStart: onStart,
+      onFreeStart: onFreeStart,
     ),
   );
 }
@@ -42,12 +44,14 @@ class _ActivitySheetContent extends StatelessWidget {
     required this.progress,
     required this.isLocked,
     required this.onStart,
+    this.onFreeStart,
   });
 
   final ActivityCatalogEntry entry;
   final SoriActivityProgress? progress;
   final bool isLocked;
   final VoidCallback onStart;
+  final VoidCallback? onFreeStart;
 
   @override
   Widget build(BuildContext context) {
@@ -210,6 +214,14 @@ class _ActivitySheetContent extends StatelessWidget {
                   },
           ),
         ),
+        if (!isLocked && onFreeStart != null)
+          SoriButton.ghost(
+            label: t.courseActivityFree,
+            onTap: () {
+              Navigator.of(context).pop();
+              onFreeStart!();
+            },
+          ),
         const SizedBox(height: Spacing.lg),
       ],
     );

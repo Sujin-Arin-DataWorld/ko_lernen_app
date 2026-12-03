@@ -1,8 +1,10 @@
 import '../data/canonical_companion_art.dart';
+
 import 'dart:async';
 
 import '../widgets/sori/game_result_recovery.dart';
 import '../widgets/sori/study_evidence_recovery.dart';
+
 import 'package:flutter/material.dart';
 
 import '../data/cloze_topic_groups.dart';
@@ -51,6 +53,7 @@ class ClozeGameScreen extends StatefulWidget {
 
   /// Workbook tiles may be inflected fragments, unsuitable as SRS headwords.
   final bool courseSentencePractice;
+  final bool courseArcade;
 
   /// When opened from a course mission, only graph-linked items are drawn.
   /// Library entry keeps the existing all-level behavior.
@@ -61,6 +64,7 @@ class ClozeGameScreen extends StatefulWidget {
     super.key,
     this.items,
     this.courseSentencePractice = false,
+    this.courseArcade = false,
     this.courseUnitId,
     this.courseContext,
   });
@@ -103,6 +107,8 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
   final FeedbackCompletionSlot _feedbackCompletion = FeedbackCompletionSlot();
 
   bool get _acceptsInput => studyEvidenceAcceptsInput && gameResultAcceptsInput;
+
+  bool get _workbook => widget.courseSentencePractice || widget.courseArcade;
 
   Vocab? _vocabFor(ClozeItem item) =>
       item.resolveVocab(byId: _vocabById, byKorean: _vocabByKo);
@@ -245,7 +251,7 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
       _feedbackCompletion.reset();
       resetGameResult();
     });
-    if (_round.isNotEmpty) {
+    if (_round.isNotEmpty && !_workbook) {
       unawaited(SoriSpeech.speak(_round.first.fullKo));
     }
   }
@@ -406,7 +412,7 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
     // 되어 `n / 10 richtig` 카운터가 의미를 잃는다.
     final firstTry = !_retried;
     final judgment = ++_presentation;
-    if (firstTry && !widget.courseSentencePractice) {
+    if (firstTry && !_workbook) {
       // SRS uses Korean headwords, so keep the existing word's review history.
       final srsAttempt = SrsReviewAttempt(
         id: _vocabFor(item)?.korean ?? item.answer,
@@ -446,13 +452,11 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
         _score++;
       }
     });
-    // 답 공개 직후(정/오답 무관) 완성 문장을 읽고, 재생이 끝난 뒤에만
-    // 다음 상태로 옮긴다. 문제를 표시하는 순간에도 같은 문장이 자동 재생돼
-    // 학습자가 먼저 듣고 고를 수 있다.
-    // 카드 좌상단 인디케이터(cloze_prompt.dart)·탭 재생은 같은
-    // item.fullKo 텍스트를 쓰므로 SoriSpeech 의 텍스트별 in-flight
-    // dedupe 로 인디케이터 탭=정지 계약이 그대로 성립한다.
-    final speech = SoriSpeech.speak(item.fullKo);
+    // A workbook retry still has to recall the tile. Reveal its target audio
+    // only after it has been solved. Free listening rounds keep their audio cue.
+    final speech = !_workbook || ok
+        ? SoriSpeech.speak(item.fullKo)
+        : Future.value(false);
 
     if (ok) {
       SoundService.correct();
@@ -471,7 +475,7 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
       });
       if (_idx >= _round.length) {
         _finish(_presentation);
-      } else {
+      } else if (!_workbook) {
         unawaited(SoriSpeech.speak(_round[_idx].fullKo));
       }
       return;
@@ -627,9 +631,10 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
       lang: lang,
       gloss: _vocabFor(item)?.translationFor(lang),
       picked: _picked,
+      allowAnswerAudio: !_workbook || item.accepts(_picked ?? ''),
       pickedWrong: _picked != null && !item.accepts(_picked!),
     );
-    final prompt = revealed
+    final prompt = revealed && (!_workbook || item.accepts(_picked!))
         ? SoriSpeakable(text: item.fullKo, child: promptCard)
         : promptCard;
     final choices = ClozeOptionsList(
@@ -670,9 +675,8 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
                           children: [
                             Text(
                               t.clozeInstruction,
-                              style: SoriTextTheme.of(
-                                context,
-                              ).meta.copyWith(color: s.textMuted),
+                              style: SoriTextTheme.of(context).meta
+                                  .copyWith(color: s.textMuted),
                             ),
                             const SizedBox(height: Spacing.md),
                             prompt,
@@ -691,9 +695,8 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
                   if (widget.items == null) _levelChrome(t, presentation),
                   Text(
                     t.clozeInstruction,
-                    style: SoriTextTheme.of(
-                      context,
-                    ).meta.copyWith(color: s.textMuted),
+                    style: SoriTextTheme.of(context).meta
+                        .copyWith(color: s.textMuted),
                   ),
                   const SizedBox(height: Spacing.md),
                   Flexible(
@@ -828,9 +831,8 @@ class _ClozeGroupChoice extends StatelessWidget {
                             const SizedBox(height: 2),
                             Text(
                               description,
-                              style: SoriTextTheme.of(
-                                context,
-                              ).meta.copyWith(color: s.textMuted),
+                              style: SoriTextTheme.of(context).meta
+                                  .copyWith(color: s.textMuted),
                             ),
                           ],
                         ],
