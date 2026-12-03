@@ -123,10 +123,11 @@ void main() {
         final original = courseWordExpressions(
           unit,
           words,
-        ).singleWhere((c) => c.sourceKo == ko);
+        ).where((c) => c.sourceKo == ko).singleOrNull;
+        final attested = original?.expressions ?? const <WordExpression>[];
         expect(
-          match.expressions.map((e) => e.ko),
-          original.expressions.map((e) => e.ko),
+          match.expressions.map((e) => (e.ko, e.de, e.en)),
+          attested.map((e) => (e.ko, e.de, e.en)),
         );
         final otherSense = WordRelationCluster(
           id: source.id,
@@ -135,14 +136,29 @@ void main() {
           level: source.level,
           sourceDe: 'andere Bedeutung',
           sourceEn: 'different meaning',
-          synonyms: source.synonyms,
+          synonyms: const [
+            WordNeighbor(
+              ko: '다른 뜻',
+              de: 'andere Bedeutung',
+              en: 'different sense',
+            ),
+          ],
         );
         final rejected = courseWordExpressions(
           unit,
           words,
           canonical: [otherSense],
-        ).singleWhere((c) => c.sourceKo == ko);
-        expect(rejected.synonyms, isEmpty);
+        ).where((c) => c.sourceKo == ko).singleOrNull;
+        if (original == null) {
+          expect(rejected, isNull);
+        } else {
+          expect(rejected, isNotNull);
+          expect(rejected!.synonyms, isEmpty);
+          expect(
+            rejected.expressions.map((e) => (e.ko, e.de, e.en)),
+            attested.map((e) => (e.ko, e.de, e.en)),
+          );
+        }
       }
     },
   );
