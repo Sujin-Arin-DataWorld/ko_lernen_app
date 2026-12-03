@@ -26,6 +26,7 @@ def apply_reviewed_context(clusters, *, include_new_seeds=False):
             word = next((w for w in cluster[kind] if w["ko"] == context[kind]), None)
             if word is None:
                 raise ValueError(f"{cluster['id']}: reviewed {kind} target changed")
+            word["quizDistractorsKo"] = context["quizDistractorsKo"][word["ko"]]
             for language in ("De", "En"):
                 hint = context["quizSense" + language]
                 if kind == "antonyms":

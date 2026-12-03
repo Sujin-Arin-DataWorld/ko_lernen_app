@@ -3095,6 +3095,15 @@ def validate_clusters(clusters: list[dict[str, object]]) -> None:
                     raise ValueError(f"{record['id']}: malformed {field} metadata")
                 if "quizSenseDe" in item or "quizSenseEn" in item:
                     require_strings(item, ("quizSenseDe", "quizSenseEn"))
+                if "quizDistractorsKo" in item:
+                    options = item["quizDistractorsKo"]
+                    if (
+                        not isinstance(options, list) or len(options) < 3
+                        or any(not isinstance(w, str) or not w or w != w.strip() for w in options)
+                        or len(options) != len(set(options))
+                        or item["ko"] in options or record["sourceKo"] in options
+                    ):
+                        raise ValueError(f"{record['id']}: invalid Korean quiz distractors")
     for field, label in (("id", "cluster ids"), ("sourceKo", "source words")):
         values = [c[field] for c in clusters]
         if len(values) != len(set(values)):

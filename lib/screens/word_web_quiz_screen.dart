@@ -280,7 +280,8 @@ class _WordWebQuizScreenState extends State<WordWebQuizScreen> {
             ),
           ),
         ),
-        if (cur.kind == WordRelationKind.related) ...[
+        if (cur.kind != WordRelationKind.expression &&
+            cur.promptGloss(lang) != cur.sourceKo) ...[
           const SizedBox(height: 8),
           Text(
             cur.promptGloss(lang),

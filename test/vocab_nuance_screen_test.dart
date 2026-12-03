@@ -1,6 +1,7 @@
 import 'dart:ui' show SemanticsAction, Tristate;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -11,6 +12,7 @@ import 'package:ko_lernen_app/screens/vocab_nuance_screen.dart';
 import 'package:ko_lernen_app/services/custom_pack_service.dart';
 import 'package:ko_lernen_app/services/storage_service.dart';
 import 'package:ko_lernen_app/services/vocab_nuance_service.dart';
+import 'package:ko_lernen_app/services/word_relation_service.dart';
 import 'package:ko_lernen_app/theme.dart';
 import 'package:ko_lernen_app/widgets/sori/button.dart';
 import 'package:ko_lernen_app/widgets/sori/quiz_choice.dart';
@@ -30,6 +32,7 @@ const _viewports = <({Size size, double textScale})>[
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
+  setUpAll(() => WordRelationService.loadFromBundle(rootBundle));
 
   setUp(() async {
     Storage.resetForTesting();
@@ -308,16 +311,14 @@ void main() {
             missingTitle: 'Paket nicht gefunden',
             missingBody: 'Möglicherweise wurde es gelöscht.',
             emptyTitle: 'Noch kein Vergleich',
-            emptyBody:
-                'Fotografiere oder importiere Wörter, die nah beieinanderliegen. Hanja zeigt dann die andere Nuance oder die förmlichere Stufe.',
+            emptyBody: 'Fotografiere oder importiere Wörter, die nah beieinanderliegen. Hanja zeigt dann die andere Nuance oder die förmlichere Stufe.',
           ),
           (
             locale: Locale('en'),
             missingTitle: 'Pack not found',
             missingBody: 'It may have been deleted.',
             emptyTitle: 'No comparison yet',
-            emptyBody:
-                'Photograph or import words that sit close together. Hanja then shows the other nuance or the more formal level.',
+            emptyBody: 'Photograph or import words that sit close together. Hanja then shows the other nuance or the more formal level.',
           ),
         ];
 
@@ -574,6 +575,7 @@ String _optionLabel(
       return option.meaning.isEmpty
           ? option.korean
           : '${option.korean}  ${option.meaning}';
+    case VocabNuanceQuestionKind.relation:
     case VocabNuanceQuestionKind.register:
       return option.korean;
   }

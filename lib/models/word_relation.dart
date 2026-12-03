@@ -3,6 +3,9 @@ class WordNeighbor {
   final String ko;
   final String de;
   final String en;
+  final List<String>? quizDistractorsKo;
+  final String quizSenseDe;
+  final String quizSenseEn;
   final String nuanceDe;
   final String nuanceEn;
   final String vocabId;
@@ -11,6 +14,9 @@ class WordNeighbor {
     required this.ko,
     required this.de,
     required this.en,
+    this.quizDistractorsKo,
+    this.quizSenseDe = '',
+    this.quizSenseEn = '',
     this.nuanceDe = '',
     this.nuanceEn = '',
     this.vocabId = '',
@@ -22,6 +28,13 @@ class WordNeighbor {
       ko: read('ko'),
       de: read('de'),
       en: read('en'),
+      quizDistractorsKo: json.containsKey('quizDistractorsKo')
+          ? (json['quizDistractorsKo'] is List
+              ? (json['quizDistractorsKo'] as List).whereType<String>().map((s) => s.trim()).toList()
+              : const [])
+          : null,
+      quizSenseDe: read('quizSenseDe'),
+      quizSenseEn: read('quizSenseEn'),
       nuanceDe: read('nuanceDe'),
       nuanceEn: read('nuanceEn'),
       vocabId: read('vocabId'),

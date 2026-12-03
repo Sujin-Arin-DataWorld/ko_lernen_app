@@ -48,6 +48,42 @@ class WordRelationPreservationTests(unittest.TestCase):
         self.assertEqual(by_word["좀"]["sourceVocabId"], "vocab_a1_0484")
         self.assertEqual(by_word["언니"]["sourceVocabId"], "vocab_a1_0039")
 
+    def test_reviewed_distractors_are_existing_surfaces_outside_each_relation(self):
+        clusters = self.live["clusters"]
+        kinds = ("synonyms", "antonyms", "related", "expressions")
+        known = {}
+        for c in clusters:
+            for kind in kinds:
+                for word in c[kind]:
+                    known.setdefault(c["sourceKo"], set()).add(word["ko"])
+                    known.setdefault(word["ko"], set()).add(c["sourceKo"])
+
+        reviewed = {}
+        for c in clusters:
+            for kind in ("synonyms", "antonyms"):
+                for word in c[kind]:
+                    options = word["quizDistractorsKo"]
+                    key = (c["sourceKo"], word["ko"])
+                    self.assertGreaterEqual(len(options), 3, key)
+                    self.assertEqual(len(options), len(set(options)), key)
+                    self.assertTrue(set(options) <= known.keys(), key)
+                    self.assertTrue(set(options).isdisjoint(known[c["sourceKo"]] | set(key)), key)
+                    reviewed[key] = set(options)
+        self.assertEqual(len(reviewed), 168)
+        self.assertNotIn("배송비", reviewed["배달비", "배달 요금"])
+        self.assertNotIn("대안을 찾다", reviewed["의견을 조율하다", "의견을 맞추다"])
+        self.assertNotIn("의견을 조율하다", reviewed["대안을 찾다", "다른 방법을 찾다"])
+        self.assertNotIn("슬프다", reviewed["행복하다", "불행하다"])
+        self.assertNotIn("우울하다", reviewed["슬프다", "기쁘다"])
+
+    def test_optional_distractors_reject_duplicates_blank_targets_and_short_lists(self):
+        for bad in (["형", "형", "어머니"], ["", "형", "어머니"], ["형", "어머니"],
+                    ["안녕", "형", "어머니"], ["안녕하세요", "형", "어머니"]):
+            cluster = deepcopy(self.live["clusters"][0])
+            cluster["synonyms"][0]["quizDistractorsKo"] = bad
+            with self.subTest(bad=bad), self.assertRaisesRegex(ValueError, "distractors"):
+                builder.validate_clusters([cluster])
+
     def test_future_promotions_and_top_level_metadata_are_preserved(self):
         existing = deepcopy(self.live)
         future = deepcopy(existing['clusters'][-1])

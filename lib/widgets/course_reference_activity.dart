@@ -12,6 +12,7 @@ import '../screens/course_study_screen.dart';
 import '../screens/review_session_screen.dart';
 import '../screens/word_web_screen.dart';
 import '../services/course_activity_scope.dart';
+import '../services/word_relation_service.dart';
 import 'course_cloze_game_button.dart';
 import 'course_reading_cards.dart';
 import 'course_study_exercise.dart';
@@ -45,6 +46,21 @@ class CourseReferenceActivity extends StatelessWidget {
         scope.progress.currentUnitId == 'L00.U01') {
       return const CourseStudyScreen();
     }
+    if (route == '/word_web') {
+      return FutureBuilder<List<WordRelationCluster>>(
+        future: WordRelationService.loadFromBundle(
+          DefaultAssetBundle.of(context),
+        ),
+        builder: (context, snapshot) =>
+            snapshot.connectionState == ConnectionState.done
+            ? _shelf(context, snapshot.data ?? const [])
+            : const Center(child: CircularProgressIndicator()),
+      );
+    }
+    return _shelf(context, const []);
+  }
+
+  Widget _shelf(BuildContext context, List<WordRelationCluster> canonical) {
     final title = localCopy(context, activityForRoute(route)!.title);
     final lang = Localizations.localeOf(context).languageCode;
     return CourseActivityUnitShelf(
@@ -64,7 +80,7 @@ class CourseReferenceActivity extends StatelessWidget {
         }
         final words = scope.wordsByUnit[unit.id]!;
         final clusters = route == '/word_web'
-            ? courseWordExpressions(unit, words)
+            ? courseWordExpressions(unit, words, canonical: canonical)
             : const <WordRelationCluster>[];
         return SoriStudyFrame(
           title: name,
@@ -149,8 +165,9 @@ class CourseReferenceActivity extends StatelessWidget {
 /// Only phrases containing an attested form of the word enter its expression deck.
 List<WordRelationCluster> courseWordExpressions(
   CourseStudyUnit unit,
-  List<Vocab> words,
-) {
+  List<Vocab> words, {
+  List<WordRelationCluster> canonical = const [],
+}) {
   final clusters = <WordRelationCluster>[];
   for (final word in words) {
     final forms = {
@@ -176,7 +193,14 @@ List<WordRelationCluster> courseWordExpressions(
             en: example.promptEn,
           ),
     ];
-    if (expressions.isNotEmpty) {
+    final match = canonical
+        .where(
+          (cluster) =>
+              cluster.sourceKo == word.korean &&
+              _sameCourseSense(word, cluster),
+        )
+        .singleOrNull;
+    if (expressions.isNotEmpty || match != null) {
       clusters.add(
         WordRelationCluster(
           id: word.id,
@@ -185,10 +209,61 @@ List<WordRelationCluster> courseWordExpressions(
           sourceDe: word.german,
           sourceEn: word.english,
           level: word.level,
+          synonyms: match?.synonyms ?? const [],
+          antonyms: match?.antonyms ?? const [],
+          related: match?.related ?? const [],
+          relatedQuizExclusions: match?.relatedQuizExclusions ?? const [],
           expressions: expressions,
         ),
       );
     }
   }
   return clusters;
+}
+
+// The workbook has its own IDs. Korean spelling alone cannot identify a sense.
+bool _sameCourseSense(Vocab word, WordRelationCluster cluster) {
+  if (word.german.isNotEmpty &&
+      word.english.isNotEmpty &&
+      word.german.trim().toLowerCase() ==
+          cluster.sourceDe.trim().toLowerCase() &&
+      word.english.trim().toLowerCase() ==
+          cluster.sourceEn.trim().toLowerCase()) {
+    return true;
+  }
+  // These workbook glosses paraphrase the dictionary. Recheck the link if
+  // either source changes its translation.
+  return const {
+    (
+      'L01.U01.학생',
+      'vocab_a1_0013',
+      'Schüler/-in oder Student/-in',
+      'student',
+      'Student/in, Schüler/in',
+      'student / pupil',
+    ),
+    (
+      'L02.U01.친구',
+      'vocab_a1_0015',
+      'Freund oder Freundin',
+      'friend',
+      'Freund/Freundin',
+      'friend',
+    ),
+    (
+      'L04.U03.조용하다',
+      'vocab_a1_0123',
+      'ruhig sein',
+      'to be quiet',
+      'leise / ruhig',
+      'quiet',
+    ),
+  }.contains((
+    word.id,
+    cluster.sourceVocabId,
+    word.german,
+    word.english,
+    cluster.sourceDe,
+    cluster.sourceEn,
+  ));
 }

@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'dart:math';
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/services.dart' show rootBundle;
+import 'package:flutter/services.dart' show AssetBundle, rootBundle;
 
 import '../data/vocab_headword_aliases.dart';
 import '../models/course_mastery.dart';
@@ -45,6 +45,9 @@ class WordRelationService {
     }
     return parsed;
   }
+
+  static Future<List<WordRelationCluster>> loadFromBundle(AssetBundle bundle) =>
+      bundle.loadStructuredData(assetPath, (raw) async => parseClusters(raw));
 
   static List<WordRelationCluster> parseClusters(String raw) {
     final decoded = json.decode(raw);
@@ -106,39 +109,46 @@ class WordRelationService {
     List<WordRelationCluster>? distractorClusters,
     Random? random,
     int cap = quizCap,
+    Set<String>? notebookOptions,
   }) {
     final rng = random ?? Random();
     final candidates = <_QuizSeed>[];
-    final knownRelations = _knownRelations([
-      ...clusters,
-      ...?distractorClusters,
-    ]);
+    final corpus = [...clusters, ...?distractorClusters];
+    final knownRelations = _knownRelations(corpus);
+    final alternatives = _alternativeAnswers(corpus);
     for (final cluster in clusters) {
-      if (cluster.synonyms.isNotEmpty) {
-        final answer = cluster.synonyms.first;
-        candidates.add(
-          _QuizSeed(
-            kind: WordRelationKind.synonym,
-            cluster: cluster,
-            answerKo: answer.ko,
-            promptDe: cluster.sourceKo,
-            promptEn: cluster.sourceKo,
-            blocked: {cluster.sourceKo, ...cluster.synonyms.map((n) => n.ko)},
-          ),
-        );
-      }
-      if (cluster.antonyms.isNotEmpty) {
-        final answer = cluster.antonyms.first;
-        candidates.add(
-          _QuizSeed(
-            kind: WordRelationKind.antonym,
-            cluster: cluster,
-            answerKo: answer.ko,
-            promptDe: cluster.sourceKo,
-            promptEn: cluster.sourceKo,
-            blocked: {cluster.sourceKo, ...cluster.antonyms.map((n) => n.ko)},
-          ),
-        );
+      for (final (kind, neighbors) in [
+        (WordRelationKind.synonym, cluster.synonyms),
+        (WordRelationKind.antonym, cluster.antonyms),
+      ]) {
+        for (final answer in neighbors) {
+          if (answer.quizSenseDe.isEmpty != answer.quizSenseEn.isEmpty ||
+              answer.quizSenseDe.contains(answer.ko) ||
+              answer.quizSenseEn.contains(answer.ko)) {
+            continue;
+          }
+          candidates.add(
+            _QuizSeed(
+              kind: kind,
+              // Only legacy rows without either authored field draw random distractors.
+              reviewedDistractors: answer.quizDistractorsKo ??
+                  (answer.quizSenseDe.isNotEmpty ? const [] : null),
+              cluster: cluster,
+              answerKo: answer.ko,
+              promptDe: answer.quizSenseDe.isEmpty
+                  ? cluster.sourceKo
+                  : answer.quizSenseDe,
+              promptEn: answer.quizSenseEn.isEmpty
+                  ? cluster.sourceKo
+                  : answer.quizSenseEn,
+              blocked: {
+                cluster.sourceKo,
+                ...?knownRelations[cluster.sourceKo],
+                ...?alternatives[answer.ko],
+              },
+            ),
+          );
+        }
       }
       if (cluster.related.isNotEmpty) {
         final answer = cluster.related.first;
@@ -153,6 +163,7 @@ class WordRelationService {
               cluster.sourceKo,
               ...?knownRelations[cluster.sourceKo],
               ...cluster.relatedQuizExclusions,
+              ...?alternatives[answer.ko],
             },
           ),
         );
@@ -169,6 +180,7 @@ class WordRelationService {
             blocked: {
               cluster.sourceKo,
               ...cluster.expressions.map((n) => n.ko),
+              ...?alternatives[answer.ko],
             },
           ),
         );
@@ -197,8 +209,12 @@ class WordRelationService {
       if (items.length >= cap) {
         break;
       }
-      final options = _optionsFor(seed, poolByKind, rng);
-      if (options.length < 4) {
+      final options = seed.reviewedDistractors != null
+          ? _reviewedOptions(seed, notebookOptions, rng)
+          : notebookOptions == null
+          ? _optionsFor(seed, poolByKind, rng)
+          : const <String>[];
+      if (options.isEmpty) {
         continue;
       }
       items.add(
@@ -246,6 +262,49 @@ class WordRelationService {
     return relations;
   }
 
+  // A second translation of the answer or an explicitly linked near-synonym
+  // is a poor wrong option, even when it came from another cluster.
+  static Map<String, Set<String>> _alternativeAnswers(
+    Iterable<WordRelationCluster> clusters,
+  ) {
+    final byGloss = <(String, String), Set<String>>{};
+    final alternatives = <String, Set<String>>{};
+    void index(String ko, String de, String en) {
+      for (final (language, gloss) in [('de', de), ('en', en)]) {
+        for (final part in gloss.toLowerCase().split(RegExp(r'[,;/]'))) {
+          final key = part.trim();
+          if (key.isNotEmpty) {
+            byGloss.putIfAbsent((language, key), () => {}).add(ko);
+          }
+        }
+      }
+    }
+
+    for (final cluster in clusters) {
+      index(cluster.sourceKo, cluster.sourceDe, cluster.sourceEn);
+      for (final word in [
+        ...cluster.synonyms,
+        ...cluster.antonyms,
+        ...cluster.related,
+      ]) {
+        index(word.ko, word.de, word.en);
+      }
+      for (final phrase in cluster.expressions) {
+        index(phrase.ko, phrase.de, phrase.en);
+      }
+      for (final synonym in cluster.synonyms) {
+        alternatives.putIfAbsent(cluster.sourceKo, () => {}).add(synonym.ko);
+        alternatives.putIfAbsent(synonym.ko, () => {}).add(cluster.sourceKo);
+      }
+    }
+    for (final words in byGloss.values.where((words) => words.length > 1)) {
+      for (final word in words) {
+        alternatives.putIfAbsent(word, () => {}).addAll(words);
+      }
+    }
+    return alternatives;
+  }
+
   static void _addPool(
     Map<WordRelationKind, List<String>> pool,
     WordRelationKind kind,
@@ -259,6 +318,16 @@ class WordRelationService {
       }
       list.add(trimmed);
     }
+  }
+
+  static List<String> _reviewedOptions(_QuizSeed seed, Set<String>? notebookOptions, Random rng) {
+    final reviewed = seed.reviewedDistractors!.where((ko) =>
+        ko.isNotEmpty && ko != seed.answerKo && !seed.blocked.contains(ko)).toSet();
+    if (reviewed.length < 3) return const [];
+    if (notebookOptions != null && !notebookOptions.contains(seed.answerKo)) return const [];
+    final choices = (notebookOptions == null ? reviewed : reviewed.intersection(notebookOptions)).toList()..shuffle(rng);
+    if (choices.isEmpty) return const [];
+    return [seed.answerKo, ...choices.take(notebookOptions == null ? 3 : 1)]..shuffle(rng);
   }
 
   static List<String> _optionsFor(
@@ -450,6 +519,7 @@ class _QuizSeed {
     required this.promptDe,
     required this.promptEn,
     required this.blocked,
+    this.reviewedDistractors,
   });
 
   final WordRelationKind kind;
@@ -458,4 +528,5 @@ class _QuizSeed {
   final String promptDe;
   final String promptEn;
   final Set<String> blocked;
+  final List<String>? reviewedDistractors;
 }

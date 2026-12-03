@@ -109,7 +109,14 @@
       "sourceKo": "안녕하세요",
       "quizSenseDe": "Du triffst eine enge Freundin und begrüßt sie beim Ankommen.",
       "quizSenseEn": "You greet a close friend as she arrives.",
-      "synonyms": "안녕"
+      "synonyms": "안녕",
+      "quizDistractorsKo": {
+        "안녕": [
+          "미안해요",
+          "네",
+          "고마워요"
+        ]
+      }
     },
     "rel_a1_0002": {
       "sourceKo": "감사합니다",
@@ -145,7 +152,14 @@
       },
       "quizSenseDe": "Jemand hält dir die Tür auf. Du bedankst dich freundlich im Alltag.",
       "quizSenseEn": "Someone holds the door for you. You thank them in an everyday exchange.",
-      "synonyms": "고마워요"
+      "synonyms": "고마워요",
+      "quizDistractorsKo": {
+        "고마워요": [
+          "미안해요",
+          "안녕",
+          "알겠어요"
+        ]
+      }
     },
     "rel_a1_0003": {
       "sourceKo": "죄송합니다",
@@ -181,7 +195,14 @@
       },
       "quizSenseDe": "Du kommst zu spät und entschuldigst dich in einem persönlichen Gespräch.",
       "quizSenseEn": "You are late and apologise in a personal conversation.",
-      "synonyms": "미안해요"
+      "synonyms": "미안해요",
+      "quizDistractorsKo": {
+        "미안해요": [
+          "고마워요",
+          "알겠어요",
+          "안녕히 가세요"
+        ]
+      }
     },
     "rel_a1_0004": {
       "sourceKo": "괜찮아요",
@@ -225,7 +246,14 @@
       },
       "quizSenseDe": "Nach einem kleinen Missgeschick fragt jemand besorgt, ob alles in Ordnung ist.",
       "quizSenseEn": "After a minor mishap, someone is worried and checks on you.",
-      "synonyms": "문제없어요"
+      "synonyms": "문제없어요",
+      "quizDistractorsKo": {
+        "문제없어요": [
+          "고마워요",
+          "미안해요",
+          "안녕히 가세요"
+        ]
+      }
     },
     "rel_a1_0005": {
       "sourceKo": "네",
@@ -264,31 +292,71 @@
       "quizSenseDe": "Jemand fragt, ob dieser Bus zum Bahnhof fährt. Du beantwortest die Frage.",
       "quizSenseEn": "Someone asks whether this bus goes to the station. You answer the question.",
       "synonyms": "예",
-      "antonyms": "아니요"
+      "antonyms": "아니요",
+      "quizDistractorsKo": {
+        "예": [
+          "고마워요",
+          "미안해요",
+          "안녕"
+        ],
+        "아니요": [
+          "안녕",
+          "미안해요",
+          "고마워요"
+        ]
+      }
     },
     "rel_a1_0006": {
       "sourceKo": "아버지",
       "quizSenseDe": "Du sprichst zu Hause vertraut über deinen eigenen Vater.",
       "quizSenseEn": "You are talking informally at home about your own father.",
-      "synonyms": "아빠"
+      "synonyms": "아빠",
+      "quizDistractorsKo": {
+        "아빠": [
+          "형",
+          "누나",
+          "선생님"
+        ]
+      }
     },
     "rel_a1_0007": {
       "sourceKo": "어머니",
       "quizSenseDe": "Du sprichst zu Hause vertraut über deine eigene Mutter.",
       "quizSenseEn": "You are talking informally at home about your own mother.",
-      "synonyms": "엄마"
+      "synonyms": "엄마",
+      "quizDistractorsKo": {
+        "엄마": [
+          "언니",
+          "아빠",
+          "선생님"
+        ]
+      }
     },
     "rel_a1_0008": {
       "sourceKo": "형",
       "quizSenseDe": "Ein Mann spricht seinen älteren Bruder in der Familie respektvoll an.",
       "quizSenseEn": "A man addresses his older brother respectfully within the family.",
-      "synonyms": "형님"
+      "synonyms": "형님",
+      "quizDistractorsKo": {
+        "형님": [
+          "아버지",
+          "친구",
+          "선생님"
+        ]
+      }
     },
     "rel_a1_0009": {
       "sourceKo": "친구",
       "quizSenseDe": "In einer Festrede beschreibst du eine langjährige Freundschaft in literarischem Ton.",
       "quizSenseEn": "In a speech, you describe a long friendship in literary language.",
-      "synonyms": "벗"
+      "synonyms": "벗",
+      "quizDistractorsKo": {
+        "벗": [
+          "형",
+          "선생님",
+          "학생"
+        ]
+      }
     },
     "rel_a1_0010": {
       "sourceKo": "크다",
@@ -307,14 +375,38 @@
       "quizSenseDe": "Du vergleichst die Größe zweier Koffer.",
       "quizSenseEn": "You compare the sizes of two suitcases.",
       "synonyms": "커다랗다",
-      "antonyms": "작다"
+      "antonyms": "작다",
+      "quizDistractorsKo": {
+        "커다랗다": [
+          "길쭉하다",
+          "비싸다",
+          "저렴하다"
+        ],
+        "작다": [
+          "짧다",
+          "싸다",
+          "밝다"
+        ]
+      }
     },
     "rel_a1_0011": {
       "sourceKo": "작다",
       "quizSenseDe": "Du vergleichst die Größe zweier Läden.",
       "quizSenseEn": "You compare the sizes of two shops.",
       "synonyms": "조그맣다",
-      "antonyms": "크다"
+      "antonyms": "크다",
+      "quizDistractorsKo": {
+        "조그맣다": [
+          "짧다",
+          "싸다",
+          "조용하다"
+        ],
+        "크다": [
+          "길다",
+          "비싸다",
+          "시끄럽다"
+        ]
+      }
     },
     "rel_a1_0012": {
       "sourceKo": "좋다",
@@ -351,42 +443,114 @@
       "quizSenseDe": "Du beurteilst die Qualität einer Sache.",
       "quizSenseEn": "You are judging the quality of an item.",
       "synonyms": "괜찮다",
-      "antonyms": "나쁘다"
+      "antonyms": "나쁘다",
+      "quizDistractorsKo": {
+        "괜찮다": [
+          "비싸다",
+          "작다",
+          "밝다"
+        ],
+        "나쁘다": [
+          "싸다",
+          "어둡다",
+          "크다"
+        ]
+      }
     },
     "rel_a1_0013": {
       "sourceKo": "비싸다",
       "quizSenseDe": "Ihr sprecht im Laden über den Preis eines Mantels.",
       "quizSenseEn": "In a shop, you discuss the price of a coat.",
       "synonyms": "값이 나가다",
-      "antonyms": "싸다"
+      "antonyms": "싸다",
+      "quizDistractorsKo": {
+        "값이 나가다": [
+          "마음에 들어 하다",
+          "커다랗다",
+          "길쭉하다"
+        ],
+        "싸다": [
+          "작다",
+          "짧다",
+          "어둡다"
+        ]
+      }
     },
     "rel_a1_0014": {
       "sourceKo": "싸다",
       "quizSenseDe": "Du vergleichst auf dem Markt die Preise.",
       "quizSenseEn": "You compare prices at the market.",
       "synonyms": "저렴하다",
-      "antonyms": "비싸다"
+      "antonyms": "비싸다",
+      "quizDistractorsKo": {
+        "저렴하다": [
+          "조그맣다",
+          "짤막하다",
+          "맛없다"
+        ],
+        "비싸다": [
+          "크다",
+          "밝다",
+          "맛있다"
+        ]
+      }
     },
     "rel_a1_0015": {
       "sourceKo": "맛있다",
       "quizSenseDe": "Du probierst eine Suppe und beschreibst ihren Geschmack.",
       "quizSenseEn": "You try a soup and describe how it tastes.",
       "synonyms": "맛나다",
-      "antonyms": "맛없다"
+      "antonyms": "맛없다",
+      "quizDistractorsKo": {
+        "맛나다": [
+          "비싸다",
+          "건조하다",
+          "싸다"
+        ],
+        "맛없다": [
+          "비싸다",
+          "저렴하다",
+          "아프다"
+        ]
+      }
     },
     "rel_a1_0016": {
       "sourceKo": "조용하다",
       "quizSenseDe": "Du beschreibst die Atmosphäre an einem See ohne Verkehrslärm.",
       "quizSenseEn": "You describe the atmosphere by a lake with no traffic noise.",
       "synonyms": "고요하다",
-      "antonyms": "시끄럽다"
+      "antonyms": "시끄럽다",
+      "quizDistractorsKo": {
+        "고요하다": [
+          "어둡다",
+          "밝다",
+          "건조하다"
+        ],
+        "시끄럽다": [
+          "밝다",
+          "복잡하다",
+          "건조하다"
+        ]
+      }
     },
     "rel_a1_0017": {
       "sourceKo": "시끄럽다",
       "quizSenseDe": "Auf dem Markt rufen viele Menschen durcheinander.",
       "quizSenseEn": "Many people are calling out at once in a market.",
       "synonyms": "떠들썩하다",
-      "antonyms": "조용하다"
+      "antonyms": "조용하다",
+      "quizDistractorsKo": {
+        "떠들썩하다": [
+          "복잡하다",
+          "고통스럽다",
+          "건조하다"
+        ],
+        "조용하다": [
+          "한가하다",
+          "작다",
+          "어둡다"
+        ]
+      }
     },
     "rel_a1_0018": {
       "sourceKo": "어렵다",
@@ -423,14 +587,38 @@
       "quizSenseDe": "Ihr vergleicht zwei Aufgaben, für die ihr unterschiedlich viel Mühe braucht.",
       "quizSenseEn": "You compare two tasks that take different amounts of effort.",
       "synonyms": "힘들다",
-      "antonyms": "쉽다"
+      "antonyms": "쉽다",
+      "quizDistractorsKo": {
+        "힘들다": [
+          "길다",
+          "바쁘다",
+          "중요하다"
+        ],
+        "쉽다": [
+          "짧다",
+          "사소하다",
+          "밝다"
+        ]
+      }
     },
     "rel_a1_0019": {
       "sourceKo": "쉽다",
       "quizSenseDe": "Du beurteilst eine Anleitung mit wenigen, leicht verständlichen Schritten.",
       "quizSenseEn": "You assess a set of instructions with a few easy-to-follow steps.",
       "synonyms": "간단하다",
-      "antonyms": "어렵다"
+      "antonyms": "어렵다",
+      "quizDistractorsKo": {
+        "간단하다": [
+          "짧다",
+          "빠르다",
+          "중요하다"
+        ],
+        "어렵다": [
+          "길다",
+          "느리다",
+          "중요하다"
+        ]
+      }
     },
     "rel_a1_0020": {
       "sourceKo": "길다",
@@ -439,21 +627,57 @@
       "synonyms": "길쭉하다",
       "antonyms": "짧다",
       "antonymSenseDe": "Du vergleichst die Länge zweier Wege.",
-      "antonymSenseEn": "You compare the lengths of two paths."
+      "antonymSenseEn": "You compare the lengths of two paths.",
+      "quizDistractorsKo": {
+        "길쭉하다": [
+          "커다랗다",
+          "작다",
+          "밝다"
+        ],
+        "짧다": [
+          "작다",
+          "싸다",
+          "한가하다"
+        ]
+      }
     },
     "rel_a1_0021": {
       "sourceKo": "짧다",
       "quizSenseDe": "Du sprichst über die Länge einer Nachricht.",
       "quizSenseEn": "You are talking about the length of a message.",
       "synonyms": "짤막하다",
-      "antonyms": "길다"
+      "antonyms": "길다",
+      "quizDistractorsKo": {
+        "짤막하다": [
+          "싸다",
+          "조용하다",
+          "빠르다"
+        ],
+        "길다": [
+          "비싸다",
+          "느리다",
+          "크다"
+        ]
+      }
     },
     "rel_a1_0022": {
       "sourceKo": "가다",
       "quizSenseDe": "Du sprichst über den Weg von hier zu einem anderen Ort.",
       "quizSenseEn": "You are talking about the journey from here to another place.",
       "synonyms": "이동하다",
-      "antonyms": "오다"
+      "antonyms": "오다",
+      "quizDistractorsKo": {
+        "이동하다": [
+          "결제하다",
+          "공부하다",
+          "묻다"
+        ],
+        "오다": [
+          "쉬다",
+          "말하다",
+          "묻다"
+        ]
+      }
     },
     "rel_a1_0023": {
       "sourceKo": "오다",
@@ -462,20 +686,51 @@
       "synonyms": "찾아오다",
       "antonyms": "가다",
       "antonymSenseDe": "Ihr beschreibt dieselbe Strecke von hier aus in zwei Richtungen.",
-      "antonymSenseEn": "From where you are, you describe travelling the same route in opposite directions."
+      "antonymSenseEn": "From where you are, you describe travelling the same route in opposite directions.",
+      "quizDistractorsKo": {
+        "찾아오다": [
+          "말하다",
+          "참여하다",
+          "쉬다"
+        ],
+        "가다": [
+          "알다",
+          "주다",
+          "쉬다"
+        ]
+      }
     },
     "rel_a1_0024": {
       "sourceKo": "먹다",
       "quizSenseDe": "Du fragst eine ältere Person höflich nach ihrer Mahlzeit.",
       "quizSenseEn": "You respectfully ask an older person about their meal.",
-      "synonyms": "드시다"
+      "synonyms": "드시다",
+      "quizDistractorsKo": {
+        "드시다": [
+          "드리다",
+          "받다",
+          "주다"
+        ]
+      }
     },
     "rel_a1_0025": {
       "sourceKo": "있다",
       "quizSenseDe": "Es geht darum, ob es auf einer Insel eine bestimmte Tierart gibt.",
       "quizSenseEn": "You are discussing whether a species can be found on an island.",
       "synonyms": "존재하다",
-      "antonyms": "없다"
+      "antonyms": "없다",
+      "quizDistractorsKo": {
+        "존재하다": [
+          "이동하다",
+          "참여하다",
+          "먹다"
+        ],
+        "없다": [
+          "들어오다",
+          "주다",
+          "말하다"
+        ]
+      }
     },
     "rel_a1_0026": {
       "sourceKo": "없다",
@@ -493,7 +748,19 @@
       "quizSenseDe": "Ihr prüft auf einem Plan, ob es dort einen Ausgang gibt.",
       "quizSenseEn": "You check a map to see whether there is an exit there.",
       "synonyms": "존재하지 않다",
-      "antonyms": "있다"
+      "antonyms": "있다",
+      "quizDistractorsKo": {
+        "존재하지 않다": [
+          "좋아하지 않다",
+          "알지 못하다",
+          "들어오다"
+        ],
+        "있다": [
+          "가다",
+          "오다",
+          "말하다"
+        ]
+      }
     },
     "rel_a1_0027": {
       "sourceKo": "좋아하다",
@@ -511,7 +778,19 @@
       "quizSenseDe": "Du beschreibst, wie einem Freund ein Geschenk gefällt.",
       "quizSenseEn": "You describe how a friend feels about a gift.",
       "synonyms": "마음에 들어 하다",
-      "antonyms": "싫어하다"
+      "antonyms": "싫어하다",
+      "quizDistractorsKo": {
+        "마음에 들어 하다": [
+          "친구랑 만나다",
+          "어머니께 전화하다",
+          "값을 치르다"
+        ],
+        "싫어하다": [
+          "기억하다",
+          "참여하다",
+          "묻다"
+        ]
+      }
     },
     "rel_a1_0028": {
       "sourceKo": "싫어하다",
@@ -531,21 +810,57 @@
       "synonyms": "좋아하지 않다",
       "antonyms": "좋아하다",
       "antonymSenseDe": "Ihr vergleicht gegensätzliche Reaktionen auf dasselbe Essen.",
-      "antonymSenseEn": "You compare opposite reactions to the same food."
+      "antonymSenseEn": "You compare opposite reactions to the same food.",
+      "quizDistractorsKo": {
+        "좋아하지 않다": [
+          "존재하지 않다",
+          "알지 못하다",
+          "결제하다"
+        ],
+        "좋아하다": [
+          "기억하다",
+          "참여하다",
+          "먹다"
+        ]
+      }
     },
     "rel_a1_0029": {
       "sourceKo": "알다",
       "quizSenseDe": "Ihr besprecht, ob jemand die Bedeutung eines Ausdrucks kennt.",
       "quizSenseEn": "You discuss whether someone knows what an expression means.",
       "synonyms": "이해하다",
-      "antonyms": "모르다"
+      "antonyms": "모르다",
+      "quizDistractorsKo": {
+        "이해하다": [
+          "묻다",
+          "참여하다",
+          "배우다"
+        ],
+        "모르다": [
+          "묻다",
+          "듣다",
+          "말하다"
+        ]
+      }
     },
     "rel_a1_0030": {
       "sourceKo": "모르다",
       "quizSenseDe": "Jemand fragt dich nach der Bedeutung eines Wortes.",
       "quizSenseEn": "Someone asks you what a word means.",
       "synonyms": "알지 못하다",
-      "antonyms": "알다"
+      "antonyms": "알다",
+      "quizDistractorsKo": {
+        "알지 못하다": [
+          "존재하지 않다",
+          "사전에 알려 주다",
+          "듣다"
+        ],
+        "알다": [
+          "듣다",
+          "말하다",
+          "가르치다"
+        ]
+      }
     },
     "rel_a1_0031": {
       "sourceKo": "주다",
@@ -554,7 +869,19 @@
       "synonyms": "드리다",
       "antonyms": "받다",
       "antonymSenseDe": "Derselbe Geschenkaustausch aus den Blickwinkeln beider Beteiligten.",
-      "antonymSenseEn": "Consider the same gift exchange from each participant's point of view."
+      "antonymSenseEn": "Consider the same gift exchange from each participant's point of view.",
+      "quizDistractorsKo": {
+        "드리다": [
+          "드시다",
+          "말하다",
+          "듣다"
+        ],
+        "받다": [
+          "알다",
+          "묻다",
+          "찾아오다"
+        ]
+      }
     },
     "rel_a1_0032": {
       "sourceKo": "받다",
@@ -575,19 +902,45 @@
       "synonyms": "얻다",
       "antonyms": "주다",
       "antonymSenseDe": "Bei derselben Übergabe beschreibst du, was die andere Person tut.",
-      "antonymSenseEn": "In the same exchange, you describe what the other person does."
+      "antonymSenseEn": "In the same exchange, you describe what the other person does.",
+      "quizDistractorsKo": {
+        "얻다": [
+          "묻다",
+          "듣다",
+          "가다"
+        ],
+        "주다": [
+          "기억하다",
+          "가다",
+          "쉬다"
+        ]
+      }
     },
     "rel_a1_0033": {
       "sourceKo": "말하다",
       "quizSenseDe": "Beim Abendessen erzählt jemand von seinem Tag.",
       "quizSenseEn": "Someone talks about their day over dinner.",
-      "synonyms": "이야기하다"
+      "synonyms": "이야기하다",
+      "quizDistractorsKo": {
+        "이야기하다": [
+          "마음에 들어 하다",
+          "이해하다",
+          "알다"
+        ]
+      }
     },
     "rel_a1_0034": {
       "sourceKo": "오늘",
       "quizSenseDe": "Du liest in einer förmlichen Mitteilung, an welchem Tag das Büro schließt.",
       "quizSenseEn": "You read a formal notice saying which day the office will close.",
-      "synonyms": "금일"
+      "synonyms": "금일",
+      "quizDistractorsKo": {
+        "금일": [
+          "모레",
+          "그제",
+          "어저께"
+        ]
+      }
     },
     "rel_a1_0035": {
       "sourceKo": "내일",
@@ -604,7 +957,14 @@
       },
       "quizSenseDe": "Ihr plant vom heutigen Tag aus, wann ihr euch trefft.",
       "quizSenseEn": "You use today as the reference point to arrange a meeting.",
-      "synonyms": "하루 뒤"
+      "synonyms": "하루 뒤",
+      "quizDistractorsKo": {
+        "하루 뒤": [
+          "어저께",
+          "그제",
+          "금일"
+        ]
+      }
     },
     "rel_a1_0036": {
       "sourceKo": "어제",
@@ -621,21 +981,52 @@
       },
       "quizSenseDe": "Du erzählst beim Frühstück vom Vortag.",
       "quizSenseEn": "Over breakfast, you talk about the previous day.",
-      "synonyms": "어저께"
+      "synonyms": "어저께",
+      "quizDistractorsKo": {
+        "어저께": [
+          "내일",
+          "모레",
+          "하루 뒤"
+        ]
+      }
     },
     "rel_a1_0037": {
       "sourceKo": "빨리",
       "quizSenseDe": "Du beschreibst, wie schnell jemand zur Haltestelle läuft.",
       "quizSenseEn": "You describe how fast someone walks to the bus stop.",
       "synonyms": "빠르게",
-      "antonyms": "천천히"
+      "antonyms": "천천히",
+      "quizDistractorsKo": {
+        "빠르게": [
+          "언제나",
+          "같이",
+          "혼자"
+        ],
+        "천천히": [
+          "혼자",
+          "언제나",
+          "자주"
+        ]
+      }
     },
     "rel_a1_0038": {
       "sourceKo": "천천히",
       "quizSenseDe": "Ihr vergleicht euer Tempo beim Gehen.",
       "quizSenseEn": "You compare your walking speeds.",
       "synonyms": "느리게",
-      "antonyms": "빨리"
+      "antonyms": "빨리",
+      "quizDistractorsKo": {
+        "느리게": [
+          "혼자",
+          "언제나",
+          "가끔"
+        ],
+        "빨리": [
+          "자주",
+          "같이",
+          "혼자"
+        ]
+      }
     },
     "rel_a1_0039": {
       "sourceKo": "항상",
@@ -662,19 +1053,40 @@
       },
       "quizSenseDe": "Jemand beschreibt eine Gewohnheit und sagt, wie oft sie vorkommt.",
       "quizSenseEn": "Someone describes a habit and says how often it happens.",
-      "synonyms": "언제나"
+      "synonyms": "언제나",
+      "quizDistractorsKo": {
+        "언제나": [
+          "빨리",
+          "천천히",
+          "혼자"
+        ]
+      }
     },
     "rel_a1_0040": {
       "sourceKo": "집",
       "quizSenseDe": "Du fragst eine andere Person höflich nach ihrem Zuhause.",
       "quizSenseEn": "You politely ask another person about their home.",
-      "synonyms": "댁"
+      "synonyms": "댁",
+      "quizDistractorsKo": {
+        "댁": [
+          "도서관",
+          "병원",
+          "지하철역"
+        ]
+      }
     },
     "rel_a1_0041": {
       "sourceKo": "밥",
       "quizSenseDe": "Ihr verabredet euch zum Essen und sprecht über die ganze Mahlzeit.",
       "quizSenseEn": "You are arranging to eat together and are talking about the whole meal.",
-      "synonyms": "식사"
+      "synonyms": "식사",
+      "quizDistractorsKo": {
+        "식사": [
+          "돈",
+          "선물",
+          "시간"
+        ]
+      }
     },
     "rel_a1_0042": {
       "sourceKo": "학생",
@@ -691,7 +1103,14 @@
       },
       "quizSenseDe": "Im Schulbüro geht es darum, wer derzeit an dieser Schule angemeldet ist.",
       "quizSenseEn": "At a school office, the question is who is currently enrolled there.",
-      "synonyms": "재학생"
+      "synonyms": "재학생",
+      "quizDistractorsKo": {
+        "재학생": [
+          "친구",
+          "친언니",
+          "아빠"
+        ]
+      }
     },
     "rel_a2_0001": {
       "sourceKo": "행복하다",
@@ -711,7 +1130,19 @@
       "synonyms": "즐겁다",
       "antonyms": "불행하다",
       "antonymSenseDe": "Ihr vergleicht, wie zufrieden zwei Menschen mit ihrem Leben sind.",
-      "antonymSenseEn": "You compare how two people feel about their lives."
+      "antonymSenseEn": "You compare how two people feel about their lives.",
+      "quizDistractorsKo": {
+        "즐겁다": [
+          "한가하다",
+          "건강하다",
+          "바쁘다"
+        ],
+        "불행하다": [
+          "피곤하다",
+          "바쁘다",
+          "조용하다"
+        ]
+      }
     },
     "rel_a2_0002": {
       "sourceKo": "슬프다",
@@ -730,14 +1161,38 @@
       "quizSenseDe": "Nach einer enttäuschenden Nachricht beschreibst du deine gedrückte Stimmung.",
       "quizSenseEn": "After disappointing news, you describe feeling low.",
       "synonyms": "우울하다",
-      "antonyms": "기쁘다"
+      "antonyms": "기쁘다",
+      "quizDistractorsKo": {
+        "우울하다": [
+          "피곤하다",
+          "조용하다",
+          "당황하다"
+        ],
+        "기쁘다": [
+          "침착하다",
+          "태연하다",
+          "바쁘다"
+        ]
+      }
     },
     "rel_a2_0003": {
       "sourceKo": "바쁘다",
       "quizSenseDe": "Heute haben sich mehrere Aufgaben gleichzeitig angesammelt.",
       "quizSenseEn": "Several tasks have piled up at the same time today.",
       "synonyms": "정신없다",
-      "antonyms": "한가하다"
+      "antonyms": "한가하다",
+      "quizDistractorsKo": {
+        "정신없다": [
+          "피곤하다",
+          "어렵다",
+          "복잡하다"
+        ],
+        "한가하다": [
+          "조용하다",
+          "쉽다",
+          "건강하다"
+        ]
+      }
     },
     "rel_a2_0004": {
       "sourceKo": "배우다",
@@ -746,21 +1201,57 @@
       "synonyms": "공부하다",
       "antonyms": "가르치다",
       "antonymSenseDe": "Dieselbe Unterrichtsstunde aus der Sicht der Lehrkraft und der Lernenden.",
-      "antonymSenseEn": "Consider a lesson from the viewpoints of a teacher and a learner."
+      "antonymSenseEn": "Consider a lesson from the viewpoints of a teacher and a learner.",
+      "quizDistractorsKo": {
+        "공부하다": [
+          "이야기하다",
+          "기억하다",
+          "가다"
+        ],
+        "가르치다": [
+          "묻다",
+          "듣다",
+          "기억하다"
+        ]
+      }
     },
     "rel_a2_0005": {
       "sourceKo": "혼자",
       "quizSenseDe": "Jemand fragt, ob dich auf der Reise eine andere Person begleitet.",
       "quizSenseEn": "Someone asks if anyone else is going on the trip with you.",
       "synonyms": "홀로",
-      "antonyms": "같이"
+      "antonyms": "같이",
+      "quizDistractorsKo": {
+        "홀로": [
+          "천천히",
+          "가끔",
+          "항상"
+        ],
+        "같이": [
+          "빨리",
+          "자주",
+          "언제나"
+        ]
+      }
     },
     "rel_a2_0006": {
       "sourceKo": "같이",
       "quizSenseDe": "Ihr besprecht, wer mit zum Essen geht.",
       "quizSenseEn": "You discuss who is joining you for a meal.",
       "synonyms": "함께",
-      "antonyms": "혼자"
+      "antonyms": "혼자",
+      "quizDistractorsKo": {
+        "함께": [
+          "자주",
+          "천천히",
+          "빨리"
+        ],
+        "혼자": [
+          "가끔",
+          "언제나",
+          "느리게"
+        ]
+      }
     },
     "rel_a2_0007": {
       "sourceKo": "피곤하다",
@@ -781,7 +1272,19 @@
       "synonyms": "지치다",
       "antonyms": "개운하다",
       "antonymSenseDe": "Nach einer Nachtruhe vergleicht ihr, wie erholt ihr euch fühlt.",
-      "antonymSenseEn": "After a night's sleep, you compare how rested you feel."
+      "antonymSenseEn": "After a night's sleep, you compare how rested you feel.",
+      "quizDistractorsKo": {
+        "지치다": [
+          "바쁘다",
+          "슬프다",
+          "조용하다"
+        ],
+        "개운하다": [
+          "태연하다",
+          "한가하다",
+          "밝다"
+        ]
+      }
     },
     "rel_a2_0008": {
       "sourceKo": "아프다",
@@ -802,7 +1305,19 @@
       "synonyms": "고통스럽다",
       "antonyms": "건강하다",
       "antonymSenseDe": "Ihr sprecht über den allgemeinen Gesundheitszustand nach einer Krankheit.",
-      "antonymSenseEn": "You discuss someone's general health after an illness."
+      "antonymSenseEn": "You discuss someone's general health after an illness.",
+      "quizDistractorsKo": {
+        "고통스럽다": [
+          "피곤하다",
+          "우울하다",
+          "떠들썩하다"
+        ],
+        "건강하다": [
+          "한가하다",
+          "조용하다",
+          "태연하다"
+        ]
+      }
     },
     "rel_b1_0001": {
       "sourceKo": "성공하다",
@@ -820,28 +1335,76 @@
       "quizSenseDe": "Ihr sprecht über den Ausgang eines schwierigen Vorhabens.",
       "quizSenseEn": "You discuss the outcome of a difficult undertaking.",
       "synonyms": "해내다",
-      "antonyms": "실패하다"
+      "antonyms": "실패하다",
+      "quizDistractorsKo": {
+        "해내다": [
+          "가르치다",
+          "참여하다",
+          "동의하다"
+        ],
+        "실패하다": [
+          "대안을 찾다",
+          "반대하다",
+          "묻다"
+        ]
+      }
     },
     "rel_b1_0002": {
       "sourceKo": "복잡하다",
       "quizSenseDe": "Ein Text enthält viele miteinander verknüpfte Gedankenschritte.",
       "quizSenseEn": "A text contains many interconnected steps in an argument.",
       "synonyms": "난해하다",
-      "antonyms": "단순하다"
+      "antonyms": "단순하다",
+      "quizDistractorsKo": {
+        "난해하다": [
+          "길다",
+          "중요하다",
+          "건조하다"
+        ],
+        "단순하다": [
+          "짧다",
+          "중대하다",
+          "적절하다"
+        ]
+      }
     },
     "rel_b1_0003": {
       "sourceKo": "적극적이다",
       "quizSenseDe": "In einem Teamgespräch bringt jemand von sich aus Vorschläge ein.",
       "quizSenseEn": "Someone offers suggestions on their own initiative in a team meeting.",
       "synonyms": "능동적이다",
-      "antonyms": "소극적이다"
+      "antonyms": "소극적이다",
+      "quizDistractorsKo": {
+        "능동적이다": [
+          "성실하다",
+          "구체적이다",
+          "태연하다"
+        ],
+        "소극적이다": [
+          "한가하다",
+          "관념적이다",
+          "조용하다"
+        ]
+      }
     },
     "rel_b1_0004": {
       "sourceKo": "밝다",
       "quizSenseDe": "Du vergleichst das Licht in zwei Zimmern.",
       "quizSenseEn": "You compare the light in two rooms.",
       "synonyms": "환하다",
-      "antonyms": "어둡다"
+      "antonyms": "어둡다",
+      "quizDistractorsKo": {
+        "환하다": [
+          "조용하다",
+          "크다",
+          "건조하다"
+        ],
+        "어둡다": [
+          "습하다",
+          "작다",
+          "시끄럽다"
+        ]
+      }
     },
     "rel_b1_0005": {
       "sourceKo": "중요하다",
@@ -859,42 +1422,114 @@
       "quizSenseDe": "Ihr beurteilt eine Entscheidung nach ihren möglichen Folgen.",
       "quizSenseEn": "You judge a decision by its possible consequences.",
       "synonyms": "중대하다",
-      "antonyms": "사소하다"
+      "antonyms": "사소하다",
+      "quizDistractorsKo": {
+        "중대하다": [
+          "복잡하다",
+          "명확하다",
+          "적절하다"
+        ],
+        "사소하다": [
+          "단순하다",
+          "쉽다",
+          "짧다"
+        ]
+      }
     },
     "rel_b1_0006": {
       "sourceKo": "동의하다",
       "quizSenseDe": "Ihr besprecht eure Haltung zu einem konkreten Vorschlag.",
       "quizSenseEn": "You discuss your position on a specific proposal.",
       "synonyms": "찬성하다",
-      "antonyms": "반대하다"
+      "antonyms": "반대하다",
+      "quizDistractorsKo": {
+        "찬성하다": [
+          "미리 알리다",
+          "참여하다",
+          "가르치다"
+        ],
+        "반대하다": [
+          "금지하다",
+          "허용하다",
+          "묻다"
+        ]
+      }
     },
     "rel_b1_0007": {
       "sourceKo": "합격하다",
       "quizSenseDe": "Die Ergebnisse einer Aufnahmeprüfung liegen vor.",
       "quizSenseEn": "The results of an entrance exam are out.",
       "synonyms": "통과하다",
-      "antonyms": "떨어지다"
+      "antonyms": "떨어지다",
+      "quizDistractorsKo": {
+        "통과하다": [
+          "참여하다",
+          "공부하다",
+          "배우다"
+        ],
+        "떨어지다": [
+          "참여하다",
+          "배우다",
+          "공부하다"
+        ]
+      }
     },
     "rel_b1_0008": {
       "sourceKo": "부지런하다",
       "quizSenseDe": "Jemand arbeitet jeden Tag zuverlässig an seinen Aufgaben.",
       "quizSenseEn": "Someone works steadily on their tasks every day.",
       "synonyms": "성실하다",
-      "antonyms": "게으르다"
+      "antonyms": "게으르다",
+      "quizDistractorsKo": {
+        "성실하다": [
+          "적극적이다",
+          "침착하다",
+          "바쁘다"
+        ],
+        "게으르다": [
+          "한가하다",
+          "조용하다",
+          "피곤하다"
+        ]
+      }
     },
     "rel_b2_0001": {
       "sourceKo": "추상적이다",
       "quizSenseDe": "Eine Erklärung bleibt bei allgemeinen Ideen.",
       "quizSenseEn": "An explanation stays at the level of general ideas.",
       "synonyms": "관념적이다",
-      "antonyms": "구체적이다"
+      "antonyms": "구체적이다",
+      "quizDistractorsKo": {
+        "관념적이다": [
+          "복잡하다",
+          "적극적이다",
+          "건조하다"
+        ],
+        "구체적이다": [
+          "능동적이다",
+          "적절하다",
+          "짧다"
+        ]
+      }
     },
     "rel_b2_0002": {
       "sourceKo": "명확하다",
       "quizSenseDe": "Du beurteilst, wie verständlich eine Anweisung formuliert ist.",
       "quizSenseEn": "You judge how clearly an instruction is worded.",
       "synonyms": "분명하다",
-      "antonyms": "모호하다"
+      "antonyms": "모호하다",
+      "quizDistractorsKo": {
+        "분명하다": [
+          "짧다",
+          "중요하다",
+          "적절하다"
+        ],
+        "모호하다": [
+          "중대하다",
+          "길다",
+          "건조하다"
+        ]
+      }
     },
     "rel_b2_0003": {
       "sourceKo": "안전하다",
@@ -912,7 +1547,19 @@
       "quizSenseDe": "Ihr beurteilt das Unfallrisiko auf einem Weg.",
       "quizSenseEn": "You assess the risk of an accident on a route.",
       "synonyms": "위험이 없다",
-      "antonyms": "위험하다"
+      "antonyms": "위험하다",
+      "quizDistractorsKo": {
+        "위험이 없다": [
+          "조용하다",
+          "길쭉하다",
+          "고통스럽다"
+        ],
+        "위험하다": [
+          "시끄럽다",
+          "길다",
+          "복잡하다"
+        ]
+      }
     },
     "rel_b2_0004": {
       "sourceKo": "금지하다",
@@ -930,14 +1577,38 @@
       "quizSenseDe": "Die Hausordnung regelt, ob Besucher das Gebäude betreten dürfen.",
       "quizSenseEn": "House rules govern whether visitors may enter the building.",
       "synonyms": "못 하게 하다",
-      "antonyms": "허용하다"
+      "antonyms": "허용하다",
+      "quizDistractorsKo": {
+        "못 하게 하다": [
+          "반대하다",
+          "미리 알리다",
+          "묻다"
+        ],
+        "허용하다": [
+          "동의하다",
+          "사정을 설명하다",
+          "참여하다"
+        ]
+      }
     },
     "rel_b2_0005": {
       "sourceKo": "적절하다",
       "quizSenseDe": "Ihr beurteilt, wie gut eine Wortwahl zur Situation passt.",
       "quizSenseEn": "You judge how well a choice of words fits the situation.",
       "synonyms": "알맞다",
-      "antonyms": "부적절하다"
+      "antonyms": "부적절하다",
+      "quizDistractorsKo": {
+        "알맞다": [
+          "중요하다",
+          "명확하다",
+          "쉽다"
+        ],
+        "부적절하다": [
+          "모호하다",
+          "구체적이다",
+          "사소하다"
+        ]
+      }
     },
     "rel_b2_0006": {
       "sourceKo": "건조하다",
@@ -958,7 +1629,19 @@
       "synonyms": "메마르다",
       "antonyms": "습하다",
       "antonymSenseDe": "Beim Wetterbericht geht es um die Luftfeuchtigkeit.",
-      "antonymSenseEn": "The weather report describes the humidity of the air."
+      "antonymSenseEn": "The weather report describes the humidity of the air.",
+      "quizDistractorsKo": {
+        "메마르다": [
+          "어둡다",
+          "커다랗다",
+          "조그맣다"
+        ],
+        "습하다": [
+          "밝다",
+          "조용하다",
+          "어둡다"
+        ]
+      }
     },
     "rel_b2_0007": {
       "sourceKo": "해지하다",
@@ -1004,7 +1687,19 @@
       "quizSenseDe": "Du besprichst mit dem Anbieter, was mit deinem Abo geschehen soll.",
       "quizSenseEn": "You discuss with the provider what to do about your subscription.",
       "synonyms": "끊다",
-      "antonyms": "유지하다"
+      "antonyms": "유지하다",
+      "quizDistractorsKo": {
+        "끊다": [
+          "결제하다",
+          "동의하다",
+          "받다"
+        ],
+        "유지하다": [
+          "결제하다",
+          "사정을 설명하다",
+          "값을 치르다"
+        ]
+      }
     },
     "rel_b2_0008": {
       "sourceKo": "태연하다",
@@ -1022,7 +1717,19 @@
       "quizSenseDe": "Du beschreibst, wie jemand vor anderen auf eine Überraschung reagiert.",
       "quizSenseEn": "You describe someone's visible reaction to a surprise.",
       "synonyms": "침착하다",
-      "antonyms": "당황하다"
+      "antonyms": "당황하다",
+      "quizDistractorsKo": {
+        "침착하다": [
+          "한가하다",
+          "소극적이다",
+          "성실하다"
+        ],
+        "당황하다": [
+          "우울하다",
+          "피곤하다",
+          "반대하다"
+        ]
+      }
     },
     "rel_batch19_a1_01": {
       "sourceKo": "결제하다",
@@ -1040,7 +1747,14 @@
       },
       "quizSenseDe": "Im Restaurant schließt du die Bestellung an der Kasse ab.",
       "quizSenseEn": "You finish your order at the till in a restaurant.",
-      "synonyms": "값을 치르다"
+      "synonyms": "값을 치르다",
+      "quizDistractorsKo": {
+        "값을 치르다": [
+          "주소를 확인하다",
+          "영수증을 확인하다",
+          "받다"
+        ]
+      }
     },
     "rel_batch19_a1_02": {
       "sourceKo": "배달비",
@@ -1066,31 +1780,66 @@
       },
       "quizSenseDe": "Beim Bestellen von Essen siehst du einen eigenen Betrag für den Weg zur Haustür.",
       "quizSenseEn": "When ordering a meal, you see a separate charge for bringing it to your door.",
-      "synonyms": "배달 요금"
+      "synonyms": "배달 요금",
+      "quizDistractorsKo": {
+        "배달 요금": [
+          "선납금",
+          "주거비",
+          "공과금 내역"
+        ]
+      }
     },
     "rel_batch19_a1_03": {
       "sourceKo": "주소를 확인하다",
       "quizSenseDe": "Bevor du die Bestellung abschickst, siehst du dir die Lieferadresse an.",
       "quizSenseEn": "Before submitting the order, you look over the delivery address.",
-      "synonyms": "주소가 맞는지 확인하다"
+      "synonyms": "주소가 맞는지 확인하다",
+      "quizDistractorsKo": {
+        "주소가 맞는지 확인하다": [
+          "영수증을 확인하다",
+          "약속 장소를 정하다",
+          "값을 치르다"
+        ]
+      }
     },
     "rel_batch19_a1_04": {
       "sourceKo": "도착 시간",
       "quizSenseDe": "Der Fahrplan nennt eine Uhrzeit für das Ende der Fahrt.",
       "quizSenseEn": "The timetable gives a clock time for the end of the journey.",
-      "synonyms": "도착 시각"
+      "synonyms": "도착 시각",
+      "quizDistractorsKo": {
+        "도착 시각": [
+          "면접 일정",
+          "우체국 위치",
+          "순서"
+        ]
+      }
     },
     "rel_batch19_a2_01": {
       "sourceKo": "약속을 잡다",
       "quizSenseDe": "Ihr wollt euch treffen und öffnet eure Kalender.",
       "quizSenseEn": "You want to meet and open your calendars.",
-      "synonyms": "만날 시간을 정하다"
+      "synonyms": "만날 시간을 정하다",
+      "quizDistractorsKo": {
+        "만날 시간을 정하다": [
+          "미리 알리다",
+          "영수증을 확인하다",
+          "사정을 설명하다"
+        ]
+      }
     },
     "rel_batch19_a2_02": {
       "sourceKo": "일정을 바꾸다",
       "quizSenseDe": "Wegen des Regens müsst ihr den geplanten Ausflug verlegen.",
       "quizSenseEn": "Rain means you need to reschedule a planned outing.",
-      "synonyms": "계획을 변경하다"
+      "synonyms": "계획을 변경하다",
+      "quizDistractorsKo": {
+        "계획을 변경하다": [
+          "미리 알리다",
+          "만날 곳을 정하다",
+          "사정을 설명하다"
+        ]
+      }
     },
     "rel_batch19_a2_03": {
       "sourceKo": "시간이 되다",
@@ -1107,19 +1856,40 @@
       },
       "quizSenseDe": "Eine Freundin fragt, ob dir der Samstagnachmittag passt.",
       "quizSenseEn": "A friend asks whether Saturday afternoon works for you.",
-      "synonyms": "시간이 괜찮다"
+      "synonyms": "시간이 괜찮다",
+      "quizDistractorsKo": {
+        "시간이 괜찮다": [
+          "약속을 잡다",
+          "일정을 바꾸다",
+          "만날 곳을 정하다"
+        ]
+      }
     },
     "rel_batch19_a2_04": {
       "sourceKo": "만날 곳을 정하다",
       "quizSenseDe": "Die Uhrzeit steht fest. Jetzt besprecht ihr, wo ihr euch seht.",
       "quizSenseEn": "The time is set. Now you discuss where to meet.",
-      "synonyms": "약속 장소를 정하다"
+      "synonyms": "약속 장소를 정하다",
+      "quizDistractorsKo": {
+        "약속 장소를 정하다": [
+          "만날 시간을 정하다",
+          "의견을 조율하다",
+          "주소를 확인하다"
+        ]
+      }
     },
     "rel_batch19_b1_01": {
       "sourceKo": "사정을 설명하다",
       "quizSenseDe": "Eine Kollegin fragt nach den Gründen für eine Verspätung.",
       "quizSenseEn": "A colleague asks about the reasons for a delay.",
-      "synonyms": "상황을 설명하다"
+      "synonyms": "상황을 설명하다",
+      "quizDistractorsKo": {
+        "상황을 설명하다": [
+          "의견을 조율하다",
+          "대안을 찾다",
+          "일정을 바꾸다"
+        ]
+      }
     },
     "rel_batch19_b1_02": {
       "sourceKo": "의견을 조율하다",
@@ -1136,19 +1906,40 @@
       },
       "quizSenseDe": "Mehrere Beteiligte suchen nach einer gemeinsamen Position.",
       "quizSenseEn": "Several people are working towards a common position.",
-      "synonyms": "의견을 맞추다"
+      "synonyms": "의견을 맞추다",
+      "quizDistractorsKo": {
+        "의견을 맞추다": [
+          "사정을 설명하다",
+          "주소를 확인하다",
+          "미리 알리다"
+        ]
+      }
     },
     "rel_batch19_b1_03": {
       "sourceKo": "대안을 찾다",
       "quizSenseDe": "Plan A ist zu teuer für euer Budget.",
       "quizSenseEn": "Plan A is beyond your budget.",
-      "synonyms": "다른 방법을 찾다"
+      "synonyms": "다른 방법을 찾다",
+      "quizDistractorsKo": {
+        "다른 방법을 찾다": [
+          "값을 치르다",
+          "미리 알리다",
+          "사정을 설명하다"
+        ]
+      }
     },
     "rel_batch19_b1_04": {
       "sourceKo": "미리 알리다",
       "quizSenseDe": "Bei einer Terminänderung kommt es darauf an, wann die Nachricht ankommt.",
       "quizSenseEn": "When an appointment changes, it matters when the message reaches people.",
-      "synonyms": "사전에 알려 주다"
+      "synonyms": "사전에 알려 주다",
+      "quizDistractorsKo": {
+        "사전에 알려 주다": [
+          "일정을 바꾸다",
+          "대안을 찾다",
+          "만날 곳을 정하다"
+        ]
+      }
     },
     "rel_batch19_b2_01": {
       "sourceKo": "인력 부족",
@@ -1165,7 +1956,14 @@
       },
       "quizSenseDe": "Im Dienstplan bleiben Schichten unbesetzt.",
       "quizSenseEn": "Some shifts are unfilled on the duty roster.",
-      "synonyms": "인원 부족"
+      "synonyms": "인원 부족",
+      "quizDistractorsKo": {
+        "인원 부족": [
+          "공급 과잉",
+          "주거비",
+          "무급 노동"
+        ]
+      }
     },
     "rel_batch19_b2_02": {
       "sourceKo": "현지화",
@@ -1183,7 +1981,14 @@
       },
       "quizSenseDe": "Ein Unternehmen passt seine App an die Gewohnheiten seiner Kundschaft vor Ort an.",
       "quizSenseEn": "A company adapts its app to the habits of its customers in a new market.",
-      "synonyms": "지역 맥락에 맞추기"
+      "synonyms": "지역 맥락에 맞추기",
+      "quizDistractorsKo": {
+        "지역 맥락에 맞추기": [
+          "서로 다른 범주를 섞기",
+          "영수증 살펴보기",
+          "팬이 만든 번역"
+        ]
+      }
     },
     "rel_batch19_b2_03": {
       "sourceKo": "팬 번역",
@@ -1201,7 +2006,14 @@
       },
       "quizSenseDe": "Eine Fangruppe erstellt Untertitel für ein Interview.",
       "quizSenseEn": "Members of a fan community are subtitling an interview.",
-      "synonyms": "팬이 만든 번역"
+      "synonyms": "팬이 만든 번역",
+      "quizDistractorsKo": {
+        "팬이 만든 번역": [
+          "문맥을 살린 번역",
+          "보수 없는 노동",
+          "참여 형태"
+        ]
+      }
     },
     "rel_batch19_b2_04": {
       "sourceKo": "참여 방식",
@@ -1219,7 +2031,14 @@
       },
       "quizSenseDe": "Ihr vergleicht Kommentare im Netz mit der Teilnahme an Veranstaltungen.",
       "quizSenseEn": "You compare online comments with participation at events.",
-      "synonyms": "참여 형태"
+      "synonyms": "참여 형태",
+      "quizDistractorsKo": {
+        "참여 형태": [
+          "플랫폼 권력",
+          "인구 구조",
+          "문화적 진정성"
+        ]
+      }
     },
     "rel_batch19_c1_01": {
       "sourceKo": "돌봄 공백",
@@ -1247,7 +2066,14 @@
       },
       "quizSenseDe": "Zwischen Schulschluss und Feierabend ist niemand für das Kind da.",
       "quizSenseEn": "No one is available to look after the child between the end of school and the end of the workday.",
-      "synonyms": "필요한 돌봄의 부재"
+      "synonyms": "필요한 돌봄의 부재",
+      "quizDistractorsKo": {
+        "필요한 돌봄의 부재": [
+          "문맥을 살린 번역",
+          "알고리즘의 체계적 치우침",
+          "자료가 전체를 대변하는 정도"
+        ]
+      }
     },
     "rel_batch19_c1_02": {
       "sourceKo": "추천 편향",
@@ -1265,7 +2091,14 @@
       },
       "quizSenseDe": "Der Feed zeigt bestimmte Perspektiven auffällig oft.",
       "quizSenseEn": "A feed shows certain viewpoints unusually often.",
-      "synonyms": "추천의 쏠림"
+      "synonyms": "추천의 쏠림",
+      "quizDistractorsKo": {
+        "추천의 쏠림": [
+          "데이터 대표성",
+          "플랫폼 권력",
+          "참여 방식"
+        ]
+      }
     },
     "rel_batch19_c1_03": {
       "sourceKo": "무급 노동",
@@ -1293,13 +2126,32 @@
       "quizSenseDe": "Ihr vergleicht zwei Tätigkeiten nach ihrer Bezahlung.",
       "quizSenseEn": "You compare two kinds of work in terms of remuneration.",
       "synonyms": "보수 없는 노동",
-      "antonyms": "유급 노동"
+      "antonyms": "유급 노동",
+      "quizDistractorsKo": {
+        "보수 없는 노동": [
+          "업무 인수인계",
+          "채용 공고",
+          "노동력 부족"
+        ],
+        "유급 노동": [
+          "채용 공고",
+          "업무 인수인계",
+          "인력 부족"
+        ]
+      }
     },
     "rel_batch19_c1_04": {
       "sourceKo": "맥락 번역",
       "quizSenseDe": "Ein Wortspiel lässt sich erst mit Hintergrundwissen verständlich übertragen.",
       "quizSenseEn": "An audience needs background knowledge to understand a translated pun.",
-      "synonyms": "문맥을 살린 번역"
+      "synonyms": "문맥을 살린 번역",
+      "quizDistractorsKo": {
+        "문맥을 살린 번역": [
+          "팬이 만든 번역",
+          "필요한 돌봄의 부재",
+          "플랫폼의 지배력"
+        ]
+      }
     },
     "rel_batch19_c2_01": {
       "sourceKo": "범주 혼동",
@@ -1326,7 +2178,14 @@
       },
       "quizSenseDe": "In einer Debatte werden Gruppen trotz unterschiedlicher Rechte gleichgesetzt.",
       "quizSenseEn": "In a debate, groups with different rights are treated as the same category.",
-      "synonyms": "서로 다른 범주를 섞기"
+      "synonyms": "서로 다른 범주를 섞기",
+      "quizDistractorsKo": {
+        "서로 다른 범주를 섞기": [
+          "지역 맥락에 맞추기",
+          "영수증 살펴보기",
+          "참여 자격을 가르는 담론"
+        ]
+      }
     },
     "rel_batch19_c2_02": {
       "sourceKo": "문화적 진정성",
@@ -1353,13 +2212,27 @@
       },
       "quizSenseDe": "Ihr besprecht, nach welchen Maßstäben ein Film eine Gemeinschaft glaubwürdig darstellt.",
       "quizSenseEn": "You discuss the criteria for judging how credibly a film portrays a community.",
-      "synonyms": "문화의 모습을 얼마나 진솔하게 담아냈는지"
+      "synonyms": "문화의 모습을 얼마나 진솔하게 담아냈는지",
+      "quizDistractorsKo": {
+        "문화의 모습을 얼마나 진솔하게 담아냈는지": [
+          "정해진 기준에 따라 자동으로 부과되는 제재",
+          "그 나라에 머물도록 허가된 신분",
+          "자료가 전체를 대변하는 정도"
+        ]
+      }
     },
     "rel_batch19_c2_03": {
       "sourceKo": "문지기 담론",
       "quizSenseDe": "In einer Fangruppe wird darüber gestritten, wer als echter Fan gilt.",
       "quizSenseEn": "A fan community debates who counts as a real fan.",
-      "synonyms": "참여 자격을 가르는 담론"
+      "synonyms": "참여 자격을 가르는 담론",
+      "quizDistractorsKo": {
+        "참여 자격을 가르는 담론": [
+          "그 나라에 머물도록 허가된 신분",
+          "책임지는 사람이나 기관",
+          "운영을 투명하게 밝힐 의무"
+        ]
+      }
     },
     "rel_batch19_c2_04": {
       "sourceKo": "플랫폼 권력",
@@ -1387,7 +2260,14 @@
       },
       "quizSenseDe": "Ihr untersucht, wer Sichtbarkeit und Erlöse auf einer Plattform steuert.",
       "quizSenseEn": "You examine who controls visibility and revenue on a platform.",
-      "synonyms": "플랫폼의 지배력"
+      "synonyms": "플랫폼의 지배력",
+      "quizDistractorsKo": {
+        "플랫폼의 지배력": [
+          "추천의 쏠림",
+          "자료가 전체를 대변하는 정도",
+          "필요한 돌봄의 부재"
+        ]
+      }
     },
     "rel_batch20_a1_01": {
       "sourceKo": "우체국 위치",
@@ -1405,7 +2285,14 @@
       },
       "quizSenseDe": "Du fragst am Bahnhof nach dem Weg zum Postschalter.",
       "quizSenseEn": "At the station you ask for directions to the post office.",
-      "synonyms": "우체국이 있는 곳"
+      "synonyms": "우체국이 있는 곳",
+      "quizDistractorsKo": {
+        "우체국이 있는 곳": [
+          "도착 시각",
+          "사는 집에 드는 비용",
+          "지하철 정거장"
+        ]
+      }
     },
     "rel_batch20_a1_02": {
       "sourceKo": "지하철역",
@@ -1432,7 +2319,14 @@
       },
       "quizSenseDe": "Du suchst den Ort, an dem du in die U-Bahn einsteigen kannst.",
       "quizSenseEn": "You are looking for the place where you can board the subway.",
-      "synonyms": "지하철 정거장"
+      "synonyms": "지하철 정거장",
+      "quizDistractorsKo": {
+        "지하철 정거장": [
+          "우체국이 있는 곳",
+          "면접 예정 일시",
+          "도서관"
+        ]
+      }
     },
     "rel_batch20_a1_03": {
       "sourceKo": "영수증 확인",
@@ -1467,13 +2361,27 @@
       },
       "quizSenseDe": "Nach dem Bezahlen kontrollierst du den Betrag auf dem Beleg.",
       "quizSenseEn": "After paying, you check the amount on the receipt.",
-      "synonyms": "영수증 살펴보기"
+      "synonyms": "영수증 살펴보기",
+      "quizDistractorsKo": {
+        "영수증 살펴보기": [
+          "주소를 확인하다",
+          "결제하다",
+          "공과금 내역"
+        ]
+      }
     },
     "rel_batch20_a1_04": {
       "sourceKo": "순서",
       "quizSenseDe": "Du wartest in einer Schlange und fragst, wann du drankommst.",
       "quizSenseEn": "You are waiting in line and ask when it will be your turn.",
-      "synonyms": "차례"
+      "synonyms": "차례",
+      "quizDistractorsKo": {
+        "차례": [
+          "시간",
+          "상황",
+          "도착 시각"
+        ]
+      }
     },
     "rel_batch20_a2_01": {
       "sourceKo": "선납금",
@@ -1482,7 +2390,14 @@
       },
       "quizSenseDe": "Vor Vertragsbeginn fragt jemand nach einer Zahlung.",
       "quizSenseEn": "Before a contract starts, someone asks about a payment.",
-      "synonyms": "미리 내는 돈"
+      "synonyms": "미리 내는 돈",
+      "quizDistractorsKo": {
+        "미리 내는 돈": [
+          "배달 요금",
+          "공과금 명세",
+          "영수증 확인"
+        ]
+      }
     },
     "rel_batch20_a2_02": {
       "sourceKo": "계약서 사본",
@@ -1491,7 +2406,14 @@
       },
       "quizSenseDe": "Ihr besprecht, welche Fassung eines unterschriebenen Dokuments jemand erhält.",
       "quizSenseEn": "You discuss which version of a signed document someone receives.",
-      "synonyms": "계약서 복사본"
+      "synonyms": "계약서 복사본",
+      "quizDistractorsKo": {
+        "계약서 복사본": [
+          "공과금 명세",
+          "면접 예정 일시",
+          "채용 공고"
+        ]
+      }
     },
     "rel_batch20_a2_03": {
       "sourceKo": "공과금 내역",
@@ -1517,7 +2439,14 @@
       },
       "quizSenseDe": "Du prüfst die einzelnen Posten für Strom und Gas.",
       "quizSenseEn": "You check the itemised charges for electricity and gas.",
-      "synonyms": "공과금 명세"
+      "synonyms": "공과금 명세",
+      "quizDistractorsKo": {
+        "공과금 명세": [
+          "미리 내는 돈",
+          "계약서 사본",
+          "주거비"
+        ]
+      }
     },
     "rel_batch20_a2_04": {
       "sourceKo": "방을 보다",
@@ -1536,13 +2465,27 @@
       },
       "quizSenseDe": "Du besichtigst vor der Miete eine Unterkunft.",
       "quizSenseEn": "You visit a place to live before deciding whether to rent it.",
-      "synonyms": "방을 둘러보다"
+      "synonyms": "방을 둘러보다",
+      "quizDistractorsKo": {
+        "방을 둘러보다": [
+          "계약을 해지하다",
+          "주소를 확인하다",
+          "결제하다"
+        ]
+      }
     },
     "rel_batch20_b1_01": {
       "sourceKo": "채용 공고",
       "quizSenseDe": "Eine Firma veröffentlicht eine freie Stelle mit den Anforderungen.",
       "quizSenseEn": "A company publishes a vacancy and its requirements.",
-      "synonyms": "구인 안내"
+      "synonyms": "구인 안내",
+      "quizDistractorsKo": {
+        "구인 안내": [
+          "면접 일정",
+          "업무 인수인계",
+          "체류 자격"
+        ]
+      }
     },
     "rel_batch20_b1_02": {
       "sourceKo": "면접 일정",
@@ -1560,7 +2503,14 @@
       },
       "quizSenseDe": "Du fragst, wann das Bewerbungsgespräch stattfindet.",
       "quizSenseEn": "You ask when a job interview will take place.",
-      "synonyms": "면접 예정 일시"
+      "synonyms": "면접 예정 일시",
+      "quizDistractorsKo": {
+        "면접 예정 일시": [
+          "업무 인수인계",
+          "계약서 복사본",
+          "채용 공고"
+        ]
+      }
     },
     "rel_batch20_b1_03": {
       "sourceKo": "체류 자격",
@@ -1587,7 +2537,14 @@
       },
       "quizSenseDe": "Bei einer Behörde geht es um den erlaubten Aufenthalt im Land.",
       "quizSenseEn": "At a government office, you discuss permission to stay in the country.",
-      "synonyms": "그 나라에 머물도록 허가된 신분"
+      "synonyms": "그 나라에 머물도록 허가된 신분",
+      "quizDistractorsKo": {
+        "그 나라에 머물도록 허가된 신분": [
+          "책임지는 사람이나 기관",
+          "참여 자격을 가르는 담론",
+          "정해진 기준에 따라 자동으로 부과되는 제재"
+        ]
+      }
     },
     "rel_batch20_b1_04": {
       "sourceKo": "업무 인수인계",
@@ -1604,7 +2561,14 @@
       },
       "quizSenseDe": "Vor dem Urlaub besprechen zwei Kolleginnen Aufgaben und Zuständigkeiten.",
       "quizSenseEn": "Before a holiday, two colleagues go over tasks and responsibilities.",
-      "synonyms": "업무를 넘겨주고 넘겨받는 일"
+      "synonyms": "업무를 넘겨주고 넘겨받는 일",
+      "quizDistractorsKo": {
+        "업무를 넘겨주고 넘겨받는 일": [
+          "자료가 전체를 대변하는 정도",
+          "그 나라에 머물도록 허가된 신분",
+          "운영을 투명하게 밝힐 의무"
+        ]
+      }
     },
     "rel_batch20_b2_01": {
       "sourceKo": "주거비",
@@ -1621,7 +2585,14 @@
       },
       "quizSenseDe": "Ein Haushalt rechnet aus, wie viel vom Einkommen für das Wohnen draufgeht.",
       "quizSenseEn": "A household works out how much of its income goes towards housing.",
-      "synonyms": "사는 집에 드는 비용"
+      "synonyms": "사는 집에 드는 비용",
+      "quizDistractorsKo": {
+        "사는 집에 드는 비용": [
+          "필요한 돌봄의 부재",
+          "그 나라에 머물도록 허가된 신분",
+          "플랫폼의 지배력"
+        ]
+      }
     },
     "rel_batch20_b2_02": {
       "sourceKo": "물가 상승",
@@ -1649,7 +2620,19 @@
       "quizSenseDe": "Ihr vergleicht das allgemeine Preisniveau über zwei Zeiträume.",
       "quizSenseEn": "You compare the general price level across two periods.",
       "synonyms": "전반적으로 물가가 오르는 것",
-      "antonyms": "물가 하락"
+      "antonyms": "물가 하락",
+      "quizDistractorsKo": {
+        "전반적으로 물가가 오르는 것": [
+          "업무를 넘겨주고 넘겨받는 일",
+          "자료가 전체를 대변하는 정도",
+          "그 나라에 머물도록 허가된 신분"
+        ],
+        "물가 하락": [
+          "공급 과잉",
+          "무급 노동",
+          "인력 부족"
+        ]
+      }
     },
     "rel_batch20_b2_03": {
       "sourceKo": "공급 부족",
@@ -1676,13 +2659,32 @@
       "quizSenseDe": "Auf einem Markt vergleicht ihr die verfügbare Menge mit der Nachfrage.",
       "quizSenseEn": "In a market, you compare the available quantity with demand.",
       "synonyms": "물량 부족",
-      "antonyms": "공급 과잉"
+      "antonyms": "공급 과잉",
+      "quizDistractorsKo": {
+        "물량 부족": [
+          "물가 상승",
+          "주거비",
+          "돌봄 공백"
+        ],
+        "공급 과잉": [
+          "물가 하락",
+          "노동력 부족",
+          "인구 구성"
+        ]
+      }
     },
     "rel_batch20_b2_04": {
       "sourceKo": "노동력 부족",
       "quizSenseDe": "In einer Region lassen sich offene Stellen nicht besetzen.",
       "quizSenseEn": "Vacancies in a region are going unfilled.",
-      "synonyms": "인력 부족"
+      "synonyms": "인력 부족",
+      "quizDistractorsKo": {
+        "인력 부족": [
+          "채용 공고",
+          "무급 노동",
+          "공급 과잉"
+        ]
+      }
     },
     "rel_batch20_c1_01": {
       "sourceKo": "투명성 의무",
@@ -1700,7 +2702,14 @@
       },
       "quizSenseDe": "Ein Betreiber soll offenlegen, nach welchen Regeln er Entscheidungen trifft.",
       "quizSenseEn": "An operator is required to disclose the rules behind its decisions.",
-      "synonyms": "운영을 투명하게 밝힐 의무"
+      "synonyms": "운영을 투명하게 밝힐 의무",
+      "quizDistractorsKo": {
+        "운영을 투명하게 밝힐 의무": [
+          "참여 자격을 가르는 담론",
+          "자료가 전체를 대변하는 정도",
+          "그 나라에 머물도록 허가된 신분"
+        ]
+      }
     },
     "rel_batch20_c1_02": {
       "sourceKo": "알고리즘 편향",
@@ -1718,7 +2727,14 @@
       },
       "quizSenseDe": "Bei wiederholten Tests werden bestimmte Gruppen systematisch benachteiligt.",
       "quizSenseEn": "Repeated tests show some groups are systematically disadvantaged.",
-      "synonyms": "알고리즘의 체계적 치우침"
+      "synonyms": "알고리즘의 체계적 치우침",
+      "quizDistractorsKo": {
+        "알고리즘의 체계적 치우침": [
+          "자료가 전체를 대변하는 정도",
+          "필요한 돌봄의 부재",
+          "책임지는 사람이나 기관"
+        ]
+      }
     },
     "rel_batch20_c1_03": {
       "sourceKo": "데이터 대표성",
@@ -1736,7 +2752,14 @@
       },
       "quizSenseDe": "Ihr prüft, welche Gruppen in einer Erhebung berücksichtigt wurden.",
       "quizSenseEn": "You check which groups a survey covered.",
-      "synonyms": "자료가 전체를 대변하는 정도"
+      "synonyms": "자료가 전체를 대변하는 정도",
+      "quizDistractorsKo": {
+        "자료가 전체를 대변하는 정도": [
+          "업무를 넘겨주고 넘겨받는 일",
+          "참여 자격을 가르는 담론",
+          "문화의 모습을 얼마나 진솔하게 담아냈는지"
+        ]
+      }
     },
     "rel_batch20_c1_04": {
       "sourceKo": "번역 노동",
@@ -1753,13 +2776,27 @@
       },
       "quizSenseDe": "Ihr besprecht Zeitaufwand und Arbeitsbedingungen beim Übersetzen.",
       "quizSenseEn": "You discuss the time and working conditions involved in translation.",
-      "synonyms": "번역 작업"
+      "synonyms": "번역 작업",
+      "quizDistractorsKo": {
+        "번역 작업": [
+          "현지화",
+          "무급 노동",
+          "참여 방식"
+        ]
+      }
     },
     "rel_batch20_c2_01": {
       "sourceKo": "인구 구조",
       "quizSenseDe": "Ihr vergleicht die Altersgruppen innerhalb einer Bevölkerung.",
       "quizSenseEn": "You compare age groups within a population.",
-      "synonyms": "인구 구성"
+      "synonyms": "인구 구성",
+      "quizDistractorsKo": {
+        "인구 구성": [
+          "노동력 부족",
+          "주거비",
+          "정책 효과"
+        ]
+      }
     },
     "rel_batch20_c2_02": {
       "sourceKo": "정책 효과",
@@ -1787,7 +2824,14 @@
       },
       "quizSenseDe": "Ihr untersucht, welche Veränderung auf eine bestimmte Maßnahme zurückgeht.",
       "quizSenseEn": "You examine which change can be attributed to a particular policy.",
-      "synonyms": "정책의 영향"
+      "synonyms": "정책의 영향",
+      "quizDistractorsKo": {
+        "정책의 영향": [
+          "책임 주체",
+          "인구 구성",
+          "투명성 의무"
+        ]
+      }
     },
     "rel_batch20_c2_03": {
       "sourceKo": "책임 주체",
@@ -1796,7 +2840,14 @@
       },
       "quizSenseDe": "Nach einer automatisierten Entscheidung soll geklärt werden, wer dafür einsteht.",
       "quizSenseEn": "After an automated decision, people want to know who is accountable.",
-      "synonyms": "책임지는 사람이나 기관"
+      "synonyms": "책임지는 사람이나 기관",
+      "quizDistractorsKo": {
+        "책임지는 사람이나 기관": [
+          "그 나라에 머물도록 허가된 신분",
+          "참여 자격을 가르는 담론",
+          "운영을 투명하게 밝힐 의무"
+        ]
+      }
     },
     "rel_batch20_c2_04": {
       "sourceKo": "자동 제재",
@@ -1813,19 +2864,40 @@
       },
       "quizSenseDe": "Eine Plattform wendet eine gespeicherte Regel auf einen gemeldeten Beitrag an.",
       "quizSenseEn": "A platform applies a stored rule to a reported post.",
-      "synonyms": "정해진 기준에 따라 자동으로 부과되는 제재"
+      "synonyms": "정해진 기준에 따라 자동으로 부과되는 제재",
+      "quizDistractorsKo": {
+        "정해진 기준에 따라 자동으로 부과되는 제재": [
+          "문화의 모습을 얼마나 진솔하게 담아냈는지",
+          "그 나라에 머물도록 허가된 신분",
+          "운영을 투명하게 밝힐 의무"
+        ]
+      }
     },
     "rel_a1_0043": {
       "sourceKo": "좀",
       "quizSenseDe": "Beim Kochen sprichst du über die Menge Salz in der Suppe.",
       "quizSenseEn": "While cooking, you discuss how much salt goes into the soup.",
-      "synonyms": "조금"
+      "synonyms": "조금",
+      "quizDistractorsKo": {
+        "조금": [
+          "자주",
+          "빨리",
+          "천천히"
+        ]
+      }
     },
     "rel_a1_0044": {
       "sourceKo": "언니",
       "quizSenseDe": "Eine Frau stellt ihre eigene ältere Schwester vor und betont die familiäre Beziehung.",
       "quizSenseEn": "A woman introduces her own older sister and wants to make the family relationship explicit.",
-      "synonyms": "친언니"
+      "synonyms": "친언니",
+      "quizDistractorsKo": {
+        "친언니": [
+          "엄마",
+          "아버지",
+          "선생님"
+        ]
+      }
     }
   }
 }

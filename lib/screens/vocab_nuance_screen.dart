@@ -1,8 +1,13 @@
 import '../data/canonical_companion_art.dart';
+import '../motion/transitions.dart';
+import 'word_web_study_screen.dart';
+
 import 'package:flutter/material.dart';
 
 import '../l10n/generated/app_localizations.dart';
 import '../models/book_page.dart';
+import '../models/word_relation.dart';
+import '../services/word_relation_service.dart';
 import '../services/custom_pack_service.dart';
 import '../services/sound_service.dart';
 import '../services/vocab_nuance_service.dart';
@@ -16,39 +21,35 @@ import '../widgets/sori/tokens.dart';
 /// Playful comparison of synonyms, register, and Hanja roots using only
 /// the words already in the learner's notebook pack.
 class VocabNuanceScreen extends StatefulWidget {
-  const VocabNuanceScreen({super.key, required this.packId, this.words});
+  const VocabNuanceScreen({
+    super.key,
+    required this.packId,
+    this.words,
+    this.canonical,
+  });
 
   final String packId;
   final List<ExtractedWord>? words;
+  final List<WordRelationCluster>? canonical;
 
   @override
   State<VocabNuanceScreen> createState() => _VocabNuanceScreenState();
 }
 
 class _VocabNuanceScreenState extends State<VocabNuanceScreen> {
-  late final List<VocabNuanceQuestion> _questions;
   int _index = 0;
   int _score = 0;
   String? _picked;
+  late final List<ExtractedWord> _source;
 
   @override
-  void didChangeDependencies() {
-    super.didChangeDependencies();
-    if (_questionsReady) {
-      return;
-    }
-    final pack = CustomPackService.getById(widget.packId);
-    final language = Localizations.localeOf(context).languageCode == 'en'
-        ? 'en'
-        : 'de';
-    final source = widget.words ?? pack?.words ?? const <ExtractedWord>[];
-    _questions = source.isEmpty
-        ? const <VocabNuanceQuestion>[]
-        : VocabNuanceService.questionsFor(source, language: language);
-    _questionsReady = true;
+  void initState() {
+    super.initState();
+    _source =
+        widget.words ??
+        CustomPackService.getById(widget.packId)?.words ??
+        const [];
   }
-
-  bool _questionsReady = false;
 
   void _pick(VocabNuanceQuestion question, String korean) {
     if (_picked != null) {
@@ -88,6 +89,7 @@ class _VocabNuanceScreenState extends State<VocabNuanceScreen> {
           return option.korean;
         }
         return '${option.korean}  ${option.meaning}';
+      case VocabNuanceQuestionKind.relation:
       case VocabNuanceQuestionKind.register:
         return option.korean;
     }
@@ -95,6 +97,20 @@ class _VocabNuanceScreenState extends State<VocabNuanceScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final canonical = widget.canonical;
+    if (canonical != null) return _buildQuiz(context, canonical);
+    return FutureBuilder<List<WordRelationCluster>>(
+      future: WordRelationService.loadFromBundle(
+        DefaultAssetBundle.of(context),
+      ),
+      builder: (context, snapshot) =>
+          snapshot.connectionState == ConnectionState.done
+          ? _buildQuiz(context, snapshot.data ?? const [])
+          : const Center(child: CircularProgressIndicator()),
+    );
+  }
+
+  Widget _buildQuiz(BuildContext context, List<WordRelationCluster> canonical) {
     final t = AppL10n.of(context);
     final language = Localizations.localeOf(context).languageCode == 'en'
         ? 'en'
@@ -113,7 +129,25 @@ class _VocabNuanceScreenState extends State<VocabNuanceScreen> {
         ),
       );
     }
-    if (_questions.isEmpty) {
+    final questions = VocabNuanceService.questionsFor(
+      _source,
+      language: language,
+      canonical: canonical,
+    );
+    if (questions.isEmpty) {
+      final study = VocabNuanceService.studyClustersFor(_source, canonical);
+      if (study.length == 1) return WordWebStudyScreen(cluster: study.single);
+      if (study.isNotEmpty) {
+        return SoriStudyFrame(title: t.wordWebTitle, child: ListView(children: [
+          for (final cluster in study) ListTile(
+            title: Text(cluster.sourceKo),
+            subtitle: Text(cluster.sourceGloss(language)),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.push(context,
+                SoriTransitions.page<void>((_) => WordWebStudyScreen(cluster: cluster))),
+          ),
+        ]));
+      }
       return SoriStudyFrame(
         title: t.vocabNotebookNuanceTitle,
         child: Center(
@@ -126,8 +160,8 @@ class _VocabNuanceScreenState extends State<VocabNuanceScreen> {
         ),
       );
     }
-    if (_index >= _questions.length) {
-      final scoreLabel = t.quizScore(_score, _questions.length);
+    if (_index >= questions.length) {
+      final scoreLabel = t.quizScore(_score, questions.length);
       return SoriStudyFrame(
         title: t.vocabNotebookNuanceTitle,
         child: SoriAdaptiveStudyBody(
@@ -174,11 +208,11 @@ class _VocabNuanceScreenState extends State<VocabNuanceScreen> {
       );
     }
 
-    final question = _questions[_index];
+    final question = questions[_index];
     return SoriStudyFrame(
       title: t.vocabNotebookNuanceTitle,
       homeEscape: SoriHomeEscape(confirmWhen: _index > 0 || _picked != null),
-      eyebrow: '${_index + 1} / ${_questions.length}',
+      eyebrow: '${_index + 1} / ${questions.length}',
       child: SingleChildScrollView(
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
