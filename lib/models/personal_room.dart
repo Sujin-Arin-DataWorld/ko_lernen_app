@@ -22,5 +22,11 @@ enum PersonalRoomSurface {
 /// One room's slot id → decoration slug placement.
 typedef RoomPlacement = Map<String, String>;
 
+/// A navigation hint for an already-owned piece. It never writes ownership.
+class RoomRewardFocus {
+  const RoomRewardFocus(this.decorationSlug);
+  final String decorationSlug;
+}
+
 /// Every local private-room placement, grouped by its surface.
 typedef RoomPlacements = Map<PersonalRoomSurface, RoomPlacement>;

@@ -2289,7 +2289,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "에게 문장 만들기",
@@ -2321,7 +2321,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "친구에게 책을 줘요."
+              "친구에게 책을 줘요.",
+              "책을 친구에게 줘요."
             ],
             "rejectedAnswers": [
               "친구에게서 책을 받아요."
@@ -2349,7 +2350,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "동생에게 연필을 줘요."
+              "동생에게 연필을 줘요.",
+              "연필을 동생에게 줘요."
             ],
             "rejectedAnswers": [
               "동생에게서 연필을 받아요."
@@ -2457,7 +2459,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-으러 문장 만들기",
@@ -2489,7 +2491,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "책을 빌리러 도서관에 가요."
+              "책을 빌리러 도서관에 가요.",
+              "도서관에 책을 빌리러 가요."
             ],
             "rejectedAnswers": [
               "도서관을 빌리러 책에 가요."
@@ -2517,7 +2520,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "빵을 사러 가게에 가요."
+              "빵을 사러 가게에 가요.",
+              "가게에 빵을 사러 가요."
             ],
             "rejectedAnswers": [
               "가게를 사러 빵에 가요."
@@ -2877,7 +2881,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-겠- 문장 만들기",
@@ -2909,7 +2913,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "제가 내일 전화하겠습니다."
+              "제가 내일 전화하겠습니다.",
+              "내일 제가 전화하겠습니다."
             ],
             "rejectedAnswers": [
               "제가 내일 전화했어요."
@@ -2937,7 +2942,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "제가 내일 준비하겠습니다."
+              "제가 내일 준비하겠습니다.",
+              "내일 제가 준비하겠습니다."
             ],
             "rejectedAnswers": [
               "제가 내일 준비했어요."
@@ -2961,7 +2967,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 3,
+      "contentRevision": 4,
       "rubricVersion": 1,
       "title": {
         "ko": "-으세요 문장 만들기",
@@ -2993,7 +2999,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "여기에 앉으세요."
+              "여기에 앉으세요.",
+              "여기 앉으세요."
             ],
             "rejectedAnswers": [
               "여기에 앉아."
@@ -3129,7 +3136,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 3,
+      "contentRevision": 4,
       "rubricVersion": 1,
       "title": {
         "ko": "-을까 문장 만들기",
@@ -3161,7 +3168,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "같이 점심을 먹을까요?"
+              "같이 점심을 먹을까요?",
+              "점심을 같이 먹을까요?"
             ],
             "rejectedAnswers": [
               "같이 점심을 먹어야 돼요."
@@ -3213,7 +3221,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-읍시다 문장 만들기",
@@ -3245,7 +3253,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "여기에서 쉽시다."
+              "여기에서 쉽시다.",
+              "여기서 쉽시다."
             ],
             "rejectedAnswers": [
               "여기에서 쉬십시오."

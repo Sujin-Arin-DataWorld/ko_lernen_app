@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import '../services/learning_journey.dart';
+
 import 'package:flutter/material.dart';
 
 import '../l10n/generated/app_localizations.dart';
@@ -279,6 +280,15 @@ class _WordWebQuizScreenState extends State<WordWebQuizScreen> {
             ),
           ),
         ),
+        if (cur.kind != WordRelationKind.expression &&
+            cur.promptGloss(lang) != cur.sourceKo) ...[
+          const SizedBox(height: 8),
+          Text(
+            cur.promptGloss(lang),
+            textAlign: TextAlign.center,
+            style: NuancenC.heading,
+          ),
+        ],
         Center(
           child: Image.asset(
             NuancenC.knot,

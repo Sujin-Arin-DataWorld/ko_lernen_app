@@ -1037,12 +1037,13 @@ def collect():
             elif qtype == "particlePop":
                 options = data.get("options") or []
                 idx = int(data.get("correctIndex") or 0)
-                if 0 <= idx < len(options):
-                    add_auto(
-                        (data.get("prefix") or "")
-                        + options[idx]
-                        + (data.get("suffix") or "")
-                    )
+                for accepted in [idx, *data.get("acceptedIndices", [])]:
+                    if 0 <= accepted < len(options):
+                        add_auto(
+                            (data.get("prefix") or "")
+                            + options[accepted]
+                            + (data.get("suffix") or "")
+                        )
             elif qtype == "luecken":
                 sentence = data.get("sentence") or ""
                 options = data.get("options") or []

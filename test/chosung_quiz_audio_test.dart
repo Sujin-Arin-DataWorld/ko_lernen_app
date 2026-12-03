@@ -38,7 +38,7 @@ void main() {
     expect(find.byType(SoriSpeakable), findsOneWidget);
   }
 
-  Widget host() => MaterialApp(
+  Widget host({String korean = '사과', String german = 'Apfel'}) => MaterialApp(
     theme: AppTheme.light,
     locale: const Locale('de'),
     supportedLocales: AppL10n.supportedLocales,
@@ -47,10 +47,10 @@ void main() {
       deck: <Vocab>[
         Vocab(
           id: 'cq-1',
-          korean: '사과',
+          korean: korean,
           voice: 'female',
           romanization: 'sagwa',
-          german: 'Apfel',
+          german: german,
           english: 'apple',
           level: 'A1',
           posDe: 'Nomen',
@@ -61,6 +61,20 @@ void main() {
       ],
     ),
   );
+
+  testWidgets('accepts the other beef spelling when the slots are identical', (
+    tester,
+  ) async {
+    await tester.pumpWidget(host(korean: '쇠고기', german: 'Rindfleisch'));
+    await tester.pump();
+    await tester.enterText(find.byType(TextField), '소고기');
+    await tester.testTextInput.receiveAction(TextInputAction.done);
+    await waitForAnswerReveal(tester);
+    final t = AppL10n.of(tester.element(find.byType(ChosungQuizScreen)));
+    expect(find.text(t.chosungAnswerLabel('쇠고기')), findsNothing);
+    expect(find.text('쇠고기'), findsOneWidget);
+    await tester.pump(const Duration(seconds: 1));
+  });
 
   testWidgets('정답 전(waiting)에는 정답 단어를 재생할 수단이 없다', (tester) async {
     await tester.pumpWidget(host());

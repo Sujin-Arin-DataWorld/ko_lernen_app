@@ -16,6 +16,8 @@ import 'services/learning_journey.dart';
 import 'screens/phase_task_screen.dart';
 import 'screens/course_scenario_screen.dart';
 import 'services/course_activity_scope.dart';
+import 'services/course_study_progress.dart';
+import 'models/personal_room.dart';
 import 'services/review_deck_service.dart';
 import 'widgets/course_activity_entry.dart';
 
@@ -193,6 +195,15 @@ Future<void> _startProductionApplication(
   // the splash screen's adaptive wait: min 600ms, cap 1500ms — and
   // MascotPreference.load() below) need this done first.
   await Storage.init();
+  try {
+    await CourseStudyProgressStore().recoverCheckpointRewards();
+  } catch (error, stack) {
+    unawaited(DiagnosticsService.reportSwallowed(
+      'course_study.bootstrap_reward',
+      StateError(error.runtimeType.toString()),
+      stack,
+    ));
+  }
   // Preserve existing construction ownership before the learner starts.
   try {
     await YeopjeonService.loadCurrent();
@@ -1449,7 +1460,11 @@ class _KoLernenAppState extends State<KoLernenApp> with WidgetsBindingObserver {
               );
             case '/sarangbang/furnish':
               return SoriTransitions.page(
-                (_) => const SarangbangFurnishScreen(),
+                (_) => SarangbangFurnishScreen(
+                  rewardFocus: settings.arguments is RoomRewardFocus
+                      ? settings.arguments as RoomRewardFocus
+                      : null,
+                ),
                 settings: settings,
               );
             case '/bojagi':

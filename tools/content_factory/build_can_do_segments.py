@@ -1976,6 +1976,7 @@ DERIVED_SOURCE_VOCAB_OVERRIDES = {
     "cloze_a1_0738": "vocab_a1_0804",  # 어디
 }
 DERIVED_SOURCE_ANSWER_OVERRIDES = {
+    "cloze_a1_0578": ("감사", "감사해요"),
     "cloze_a1_0738": ("어디", "어디예요"),
 }
 
@@ -4503,6 +4504,9 @@ def _validate_smalltalk_review_history(
                 smalltalk_editorial_revisions.SUCCESSOR_REF,
                 smalltalk_editorial_revisions.LCP_SUCCESSOR_REF,
                 smalltalk_editorial_revisions.GLOBAL_LOCALIZATION_SUCCESSOR_REF,
+                smalltalk_editorial_revisions.AUDIT_SUCCESSOR_REF,
+                smalltalk_editorial_revisions.SEMANTIC_SUCCESSOR_REF,
+                smalltalk_editorial_revisions.BRANCH_SUCCESSOR_REF,
             }:
                 raise ValueError(f"smalltalk {phrase_id!r} copy revision ledger is invalid")
             previous_fingerprint = decision.get("previousPhraseFingerprintSha256")
@@ -4529,7 +4533,10 @@ def _validate_smalltalk_review_history(
                     smalltalk_editorial_revisions.LEDGER_REF,
                     smalltalk_editorial_revisions.SUCCESSOR_REF,
                     smalltalk_editorial_revisions.LCP_SUCCESSOR_REF,
-                smalltalk_editorial_revisions.GLOBAL_LOCALIZATION_SUCCESSOR_REF,
+                    smalltalk_editorial_revisions.GLOBAL_LOCALIZATION_SUCCESSOR_REF,
+                    smalltalk_editorial_revisions.AUDIT_SUCCESSOR_REF,
+                    smalltalk_editorial_revisions.SEMANTIC_SUCCESSOR_REF,
+                    smalltalk_editorial_revisions.BRANCH_SUCCESSOR_REF,
                 }:
                     raise ValueError(
                         f"smalltalk {phrase_id!r} translation correction changed "

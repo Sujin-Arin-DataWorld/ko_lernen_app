@@ -14,6 +14,7 @@ import 'package:ko_lernen_app/services/storage_service.dart';
 import 'package:ko_lernen_app/services/tts_service.dart';
 import 'package:ko_lernen_app/widgets/course_spoken_response.dart';
 import 'package:ko_lernen_app/widgets/sori/button.dart';
+import 'package:ko_lernen_app/widgets/sori/quiz_choice.dart';
 import 'package:ko_lernen_app/widgets/sori/speakable.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -71,9 +72,10 @@ void main() {
     WidgetTester tester,
     Widget screen, {
     String language = 'en',
+    Size viewport = const Size(393, 852),
   }) async {
     tester.view.devicePixelRatio = 1;
-    tester.view.physicalSize = const Size(393, 852);
+    tester.view.physicalSize = viewport;
     addTearDown(tester.view.resetDevicePixelRatio);
     addTearDown(tester.view.resetPhysicalSize);
     await tester.pumpWidget(
@@ -321,18 +323,146 @@ void main() {
     },
   );
 
+  for (final (language, stage, unitIndex, taskId) in [
+    ('de', 'L04', 1, 'L04.U02.depth.invite-supplies'),
+    ('en', 'L12', 6, 'L12.U07.depth.poll-headline'),
+  ]) {
+    testWidgets('$taskId in $language plays both cues before scoring', (
+      tester,
+    ) async {
+      final scope = await introduced(stage, unitIndex: unitIndex);
+      final unit = scope.units.first;
+      final labels = await AppL10n.delegate.load(Locale(language));
+      final item = courseListeningTasks(unit)
+          .singleWhere((task) => task.id == taskId);
+      final heard = <CourseStudyAudio>[];
+      await render(
+        tester,
+        CourseListeningScreen(
+          scope: scope,
+          speak: (line, _) async {
+            heard.add(line);
+            return true;
+          },
+        ),
+        language: language,
+        viewport: const Size(320, 640),
+      );
+      await tap(tester, find.byKey(ValueKey(unit.id)));
+      if (courseListeningTasks(unit).length > 1) {
+        await tap(tester, find.text(labels.courseStudyGames));
+        await tap(tester, find.byKey(ValueKey(taskId)));
+      } else {
+        await tap(tester, find.text(labels.courseStudyStartExercise));
+      }
+      expect(find.text(item.prompt.pick(language)), findsOneWidget);
+      expect(find.text(item.audio.first.textKo), findsNothing);
+      final answer = find.text(item.choices[item.answerIndex!]);
+      final option = find.ancestor(
+        of: answer,
+        matching: find.byType(QuizChoice),
+      );
+      expect(tester.widget<QuizChoice>(option).onSelected, isNull);
+      expect(
+        tester
+            .widget<SoriButton>(
+              find.widgetWithText(SoriButton, labels.btnSubmit),
+            )
+            .onTap,
+        isNull,
+      );
+      await tap(tester, find.widgetWithText(SoriButton, labels.btnHoeren));
+      await tester.pump(Duration(milliseconds: item.audio.first.pauseMs));
+      await tester.pumpAndSettle();
+      expect(heard, item.audio);
+      await tap(tester, answer);
+      await tap(tester, find.text(labels.btnSubmit));
+      expect(find.text(labels.questCorrect), findsOneWidget);
+      expect(find.text(item.feedback.pick(language)), findsOneWidget);
+    });
+  }
+
   testWidgets(
-    'units without a listening quiz use their taught sentence for dictation',
+    'L03.U01 presents its listening task before taught-sentence dictation',
     (tester) async {
       final scope = await introduced('L03');
       final unit = scope.units.single;
       final speech = stubSoriSpeech();
-      expect(unit.items.where((item) => item.skill == 'listening'), isEmpty);
-      await render(tester, CourseListeningScreen(scope: scope));
+      final item = courseListeningTasks(unit).single;
+      expect(item.id, 'L03.U01.listening.phase2');
+      final heard = <CourseStudyAudio>[];
+      await render(
+        tester,
+        CourseListeningScreen(
+          scope: scope,
+          speak: (line, _) async {
+            heard.add(line);
+            return true;
+          },
+        ),
+      );
       await tap(tester, find.byKey(ValueKey(unit.id)));
       await tap(tester, find.text(t.courseStudyStartExercise));
+      expect(find.text(item.prompt.en), findsOneWidget);
+      expect(find.text(t.courseStudyTranscript), findsNothing);
+      await tap(tester, find.text(t.btnHoeren));
+      for (final line in item.audio) {
+        await tester.pump(Duration(milliseconds: line.pauseMs));
+      }
+      await tester.pumpAndSettle();
+      expect(heard, item.audio);
+      await tap(tester, find.text(item.choices[item.answerIndex!]));
+      await tap(tester, find.text(t.btnSubmit));
+      expect(find.text(t.questCorrect), findsOneWidget);
+      await tap(tester, find.text(t.btnNext));
       expect(find.text(t.diktatInstruction), findsOneWidget);
       expect(speech.spoken, [unit.sentenceGame.first.targetKo]);
+    },
+  );
+
+  testWidgets(
+    'L12.U08 keeps the evidence and criteria hidden until comparison',
+    (tester) async {
+      final scope = await introduced('L12', unitIndex: 7);
+      final unit = scope.units.first;
+      final labels = await AppL10n.delegate.load(const Locale('de'));
+      final item = courseListeningTasks(unit).single;
+      expect(item.id, 'L12.U08.listening.phase2');
+      final heard = <CourseStudyAudio>[];
+      await render(
+        tester,
+        CourseListeningScreen(
+          scope: scope,
+          speak: (line, _) async {
+            heard.add(line);
+            return true;
+          },
+        ),
+        language: 'de',
+      );
+      await tap(tester, find.byKey(ValueKey(unit.id)));
+      await tap(tester, find.text(labels.courseStudyStartExercise));
+      final response = find.byType(TextField);
+      expect(tester.widget<TextField>(response).enabled, isFalse);
+      expect(find.text(labels.courseStudyTranscript), findsNothing);
+      final criterion = find.text('• ${item.criteriaFor('de').first}');
+      expect(criterion, findsNothing);
+
+      await tap(tester, find.widgetWithText(SoriButton, labels.btnHoeren));
+      for (final line in item.audio) {
+        await tester.pump(Duration(milliseconds: line.pauseMs));
+      }
+      await tester.pumpAndSettle();
+      expect(heard, item.audio);
+      expect(tester.widget<TextField>(response).enabled, isTrue);
+      await tester.enterText(response, '마리아가 야학을 제안했어요.');
+      await tester.pumpAndSettle();
+      await tap(
+        tester,
+        find.widgetWithText(SoriButton, labels.courseStudyCompare),
+      );
+      expect(find.text(labels.courseStudyTranscript), findsOneWidget);
+      expect(criterion, findsOneWidget);
     },
   );
 
@@ -376,11 +506,10 @@ void main() {
     for (final level in catalog.levels) {
       for (final unit in level.units) {
         expect(unit.lessonAudio, isNotEmpty, reason: unit.id);
-        final hasQuiz = unit.items.any(
-          (item) => item.skill == 'listening' && item.audio.isNotEmpty,
-        );
         expect(
-          hasQuiz || unit.sentenceGame.isNotEmpty,
+          courseListeningTasks(
+            unit,
+          ).any((item) => item.skill == 'listening' && item.audio.isNotEmpty),
           isTrue,
           reason: unit.id,
         );

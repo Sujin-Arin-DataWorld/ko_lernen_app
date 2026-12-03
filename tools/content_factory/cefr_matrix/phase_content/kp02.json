@@ -13,7 +13,7 @@
       ],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "에",
@@ -46,7 +46,7 @@
             "options": [
               {
                 "id": "1",
-                "text": "가는 시각은 학교예요."
+                "text": "가는 시각은 세 시예요."
               },
               {
                 "id": "0",
@@ -84,7 +84,7 @@
               },
               {
                 "id": "1",
-                "text": "네 시가 목적지예요."
+                "text": "학교가 목적지예요."
               }
             ],
             "acceptedAnswers": [
@@ -397,7 +397,7 @@
       ],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "으로",
@@ -430,7 +430,7 @@
             "options": [
               {
                 "id": "1",
-                "text": "이동 수단은 학교예요."
+                "text": "이동 수단은 지하철이에요."
               },
               {
                 "id": "0",
@@ -468,7 +468,7 @@
               },
               {
                 "id": "1",
-                "text": "도서관이라는 버스를 타요."
+                "text": "버스를 타요."
               }
             ],
             "acceptedAnswers": [
@@ -1675,7 +1675,7 @@
       "requirementKeys": [],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "위치와 도착 시각 문자",
@@ -1731,7 +1731,8 @@
             "options": [],
             "acceptedAnswers": [
               "세 시에 학교에 도착해요.",
-              "학교에 세 시에 도착해요."
+              "학교에 세 시에 도착해요.",
+              "학교에는 세 시에 도착할 예정이에요."
             ],
             "rejectedAnswers": [
               "네 시에 학교에 도착해요."
@@ -1785,7 +1786,8 @@
             "options": [],
             "acceptedAnswers": [
               "다섯 시에 학교에 도착해요.",
-              "학교에 다섯 시에 도착해요."
+              "학교에 다섯 시에 도착해요.",
+              "학교에는 다섯 시에 도착할 예정이에요."
             ],
             "rejectedAnswers": [
               "여섯 시에 학교에 도착해요."
@@ -3185,7 +3187,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-었- 문장 만들기",
@@ -3217,7 +3219,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "어제 집에서 쉬었어요."
+              "어제 집에서 쉬었어요.",
+              "집에서 어제 쉬었어요."
             ],
             "rejectedAnswers": [
               "내일 집에서 쉬어요."
@@ -3245,7 +3248,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "어제 학교에서 공부했어요."
+              "어제 학교에서 공부했어요.",
+              "학교에서 어제 공부했어요."
             ],
             "rejectedAnswers": [
               "내일 학교에서 공부해요."
@@ -3353,7 +3357,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-지 않다 문장 만들기",
@@ -3385,7 +3389,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "오늘은 커피를 마시지 않아요."
+              "오늘은 커피를 마시지 않아요.",
+              "오늘 커피를 마시지 않아요."
             ],
             "rejectedAnswers": [
               "오늘은 커피를 마셔요."
@@ -3413,7 +3418,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "오늘은 일하지 않아요."
+              "오늘은 일하지 않아요.",
+              "오늘 일하지 않아요."
             ],
             "rejectedAnswers": [
               "오늘은 일해요."

@@ -6,7 +6,7 @@
       "prompt": {
         "ko": "한국어 책은 몇 층에 있어요?",
         "de": "Welche Etage ist auf dem Schild für das Koreanischbuch angegeben?",
-        "en": "Which floor is the Korean book on?"
+        "en": "Which floor is the Korean textbook on?"
       },
       "sampleAnswerKo": "삼 층에 있어요.",
       "feedback": {
@@ -358,11 +358,11 @@
         "de": "Formuliere einen Vorschlag für das Protokoll. Nenne eine Grundlage für die Rollenvergabe und unterscheide Selbstauskunft von überprüftem Feedback.",
         "en": "Suggest a different way to choose the presenter for the group to record in its minutes. Say what evidence should guide that choice, distinguishing self-reports from verified feedback."
       },
-      "sampleAnswerKo": "성격 유형만으로 발표자를 배제하는 것은 근거가 약하다. 현우가 준비한 발표를 즐긴다는 의사는 기록하되 역량 평가와 섞지 말자. 희망자에게 같은 준비 시간을 주고 짧은 시연을 본 뒤 역할을 정하는 편이 타당하다.",
+      "sampleAnswerKo": "성격 유형만으로 발표자를 배제하는 것은 근거가 약하다. 현우가 준비한 발표는 즐긴다고 한 말은 기록하되, 실제 발표 역량을 평가한 결과와 구분하자. 희망자에게 같은 준비 시간을 주고 짧은 시연을 본 뒤 역할을 정하는 편이 타당하다.",
       "feedback": {
-        "ko": "당사자 의사와 능력의 근거를 따로 적고, 실제 적용할 배정 기준을 제시하세요.",
-        "de": "Halte Wunsch und Leistungsbeleg auseinander und formuliere ein anwendbares Auswahlkriterium.",
-        "en": "Separate preference from evidence of performance and give a workable selection criterion."
+        "ko": "현우가 말한 경험과 실제 발표를 평가한 결과를 구별했나요? 역할을 정할 때 확인할 근거도 적으세요.",
+        "de": "Trenn Hyeonus eigene Schilderung von einer Beurteilung einer tatsächlichen Präsentation. Nenn auch eine Grundlage für die Rollenvergabe.",
+        "en": "Distinguish Hyeonu’s account of his experience from an assessment of an actual presentation. Say what evidence you would use to assign the role."
       }
     }
   },
@@ -394,7 +394,7 @@
         "de": "Erkläre der nächsten Gesprächsleitung in eigenen Worten, was eine indirekte Bitte ist. Zeige daran, wie beide Deutungen zustande kamen, und formuliere eine Rückfrage, die niemandem einen Vorwurf macht.",
         "en": "Explain to the next facilitator, in your own words, what an indirect request is. Use your definition to account for both readings and suggest a question that checks the speaker’s intent without blaming either person."
       },
-      "sampleAnswerKo": "간접 요청이란 원하는 행동을 바로 말하지 않고 상대가 상황에서 알아듣도록 하는 말이다. 현우는 그날 참석하기 어렵다고 말하면 날짜를 바꿔 달라는 뜻이 전해지리라 생각했다. 아린에게는 그가 자기 사정만 알린 것으로 들렸다. 다음에는 “날짜를 바꾸면 참석할 수 있다는 말씀이세요?” 하고 물어보면 두 가능성을 모두 열어 둘 수 있다.",
+      "sampleAnswerKo": "간접 요청이란 원하는 행동을 직접 말하지 않고 상대가 맥락을 통해 알아차리도록 하는 표현이다. 현우는 그날 참석하기 어렵다고 말하면 날짜를 바꿔 달라는 뜻이 전해지리라 생각했다. 아린에게는 그가 자기 사정만 알린 것으로 들렸다. 다음에는 “날짜를 바꾸면 참석할 수 있다는 말씀이세요?” 하고 물어보면 두 가능성을 모두 열어 둘 수 있다.",
       "feedback": {
         "ko": "정의에서 말로 밝힌 내용과 추론할 행동을 나누고, 두 사람의 실제 말에 적용하세요. 확인 질문은 상대가 다른 뜻이었다고 답할 여지를 남겨야 해요.",
         "de": "Unterscheide in deiner Definition das Gesagte von der erbetenen Handlung. Beziehe beides auf den Wortwechsel und lass mit deiner Rückfrage Raum für eine andere Absicht.",
@@ -407,18 +407,20 @@
     "comprehension": {
       "skill": "reading",
       "prompt": {
-        "ko": "운영안에서 이미 시행하는 것과 검토 중인 것을 가르세요. 상인과 운영사는 각각 무엇을 우려하며, 부기에서 측정하지 않았다고 밝힌 영향은 무엇인가요?",
-        "de": "Was gilt laut Entwurf schon, was ist noch offen? Welche Bedenken haben Händler und Betreiber jeweils, und welche Auswirkung wurde laut Anmerkung noch nicht untersucht?",
-        "en": "What is already in place under the draft, and what is still under discussion? What does each side fear, and which effect does the note say has yet to be measured?"
+        "ko": "현행 방침과 아직 검토 중인 조치를 가르세요. 상인과 운영사는 각각 무엇을 우려하나요? 부기에 따르면 이용자의 어떤 행동을 아직 조사하지 않았나요?",
+        "de": "Was gilt bereits, und was wird noch geprüft? Welche Bedenken haben Händler und Betreiber? Welches Verhalten der Nutzer wurde laut Anmerkung noch nicht untersucht?",
+        "en": "Which policy is in effect, and what is still under review? What concerns does each side raise? According to the note, what user behavior has yet to be studied?"
       },
-      "sampleAnswerKo": "자체 상품의 우선 노출은 현행 방식이고, 순위 근거의 공개 범위는 검토 중이다. 상인은 순위가 불투명한 점을, 운영사는 순위가 조작될 가능성을 우려한다. 노출 순서가 이용자의 구매 선택을 얼마나 바꾸는지는 조사하지 않았다.",
+      "sampleAnswerKo": "자체 상품의 우선 노출은 현행 방식이고, 순위 근거의 공개 범위는 검토 중이다. 상인은 순위가 불투명한 점을, 운영사는 순위가 조작될 가능성을 우려한다. 이용자가 두 상품을 어떻게 비교하는지는 아직 조사하지 않았다.",
       "feedback": {
         "ko": "제1항의 현행 방식, 제2항의 양측 의견과 미결 사항, 부기의 조사 공백을 각각 찾아보세요. 상인의 요구를 확정한 규정으로 읽지 않도록 해요.",
         "de": "Unterscheide die bestehende Regel in Abschnitt 1, die Positionen und die offene Frage in Abschnitt 2 sowie die Forschungslücke in der Anmerkung. Die Forderung der Händler ist noch kein Beschluss.",
         "en": "Distinguish current practice in section 1, the positions and open question in section 2, and the missing evidence in the note. The merchants’ request has yet to be adopted."
       },
       "choicePrompt": {
-        "en": "What is already happening, and which disclosure rule is still under consideration? What concerns does each side raise? Which effect hasn’t been measured, according to the note?"
+        "ko": "현행 방침과 아직 검토 중인 조치를 가르세요. 상인과 운영사는 각각 무엇을 우려하나요? 부기에 따르면 이용자의 어떤 행동을 아직 조사하지 않았나요?",
+        "de": "Was gilt bereits, und was wird noch geprüft? Welche Bedenken haben Händler und Betreiber? Welches Verhalten der Nutzer wurde laut Anmerkung noch nicht untersucht?",
+        "en": "Which policy is in effect, and what is still under review? What concerns does each side raise? According to the note, what user behavior has yet to be studied?"
       }
     },
     "production": {
@@ -464,7 +466,7 @@
         "de": "Formuliere eine neue Überschrift und begründe sie gegenüber der Redaktion. Grenze die Aussage ein und benenne eine Gruppe für eine weitere Befragung.",
         "en": "Rewrite the headline and explain your choice to the editor. Limit the claim to the evidence and name a group to consult next."
       },
-      "sampleAnswerKo": "‘모임에 못 가는 이유, 시간과 교통도 걸림돌’이 적절하다. 방문자 응답만으로 고립의 원인을 확정할 수 없다. 다음에는 야간 근무자와 이동이 어려운 주민의 경험도 들어볼 필요가 있다.",
+      "sampleAnswerKo": "‘도서관 방문자 중 모임에 참여하지 않는 응답자, 교통편 부족과 늦은 퇴근을 이유로 꼽아’라고 쓰겠습니다. 이 응답만으로 주민이 고립되는 원인을 단정할 수는 없습니다. 다음에는 도서관에 오지 않는 주민에게도 모임에 참여하는지 물어보겠습니다. 예를 들어 야간 근무자에게는 모임 시간에 맞출 수 있는지도 묻겠습니다.",
       "feedback": {
         "ko": "도서관 방문자의 응답에서 모임에 못 간 이유를 찾으세요. 그 응답만으로 주민이 고립돼 있다거나 그 원인이 개인의 성향이라고 말할 수 있을까요? 제목과 본문에 조사 범위를 밝히고, 누구의 경험을 더 들을지 쓰세요.",
         "de": "Warum konnten die befragten Bibliotheksbesucher nicht teilnehmen? Belegen ihre Antworten soziale Isolation oder einen Zusammenhang mit der Persönlichkeit? Mach in Überschrift und Text deutlich, wen die Umfrage erfasst hat, und nenne weitere Personen, die du befragen würdest.",

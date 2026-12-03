@@ -287,10 +287,10 @@
       ],
       "criteria": {
         "de": [
-          "Lies 입구 verständlich und zeig oder sag, dass du nach links gehst. Du kannst in jeder Sprache antworten. Das gespannte [꾸] in [입꾸] ist hier freiwillig."
+          "Lies 입구 verständlich und zeig oder sag, dass du nach links gehst. Du kannst in jeder Sprache antworten. 입구 wird [입꾸] ausgesprochen. Für diese Einstiegsaufgabe zählt auch eine verständliche Lesung ohne gespanntes [꾸]."
         ],
         "en": [
-          "Read 입구 clearly and indicate left. You can point or answer in any language. The tense [꾸] in [입꾸] is optional."
+          "Read 입구 clearly and indicate left. You can point or answer in any language. 입구 is pronounced [입꾸]. For this introductory task you still get credit for a clear reading without the tense [꾸]."
         ]
       }
     },
@@ -311,7 +311,7 @@
         {
           "id": "L00.G.name1",
           "displayKo": "이름 __________________",
-          "sampleAnswerKo": "예시 이름 Maria를 마리아라고 발음하는 학습자 → 마리아. 학습자 자신이 선택한 이름으로 답한다."
+          "sampleAnswerKo": "마리아"
         }
       ],
       "criteria": {

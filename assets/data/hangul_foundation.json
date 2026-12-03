@@ -41,7 +41,7 @@
       "title": {"ko": "ㅗ·ㅜ", "de": "ㅗ und ㅜ", "en": "ㅗ and ㅜ"},
       "newJamo": ["ㅗ", "ㅜ"], "newFinals": [],
       "teach": [
-        {"target": "오", "explain": {"ko": "가로로 긴 모음은 ㅇ 아래에 써요. ㅗ는 입술을 둥글게 해요.", "de": "Waagerechte Vokale stehen unter ㅇ. Bei ㅗ rundest du die Lippen: o wie in „Ofen“.", "en": "Horizontal vowels go under ㅇ. For ㅗ round your lips: o as in “more”."}},
+        {"target": "오", "explain": {"ko": "가로로 긴 모음은 ㅇ 아래에 써요. ㅗ는 입술을 둥글게 해요.", "de": "Waagerechte Vokale stehen unter ㅇ. Bei ㅗ rundest du die Lippen: o wie in „Ofen“.", "en": "Horizontal vowels go under ㅇ. Round your lips for ㅗ and listen to 오."}},
         {"target": "우", "explain": {"ko": "ㅜ는 입술을 앞으로 내밀어요.", "de": "Bei ㅜ schiebst du die Lippen nach vorn: u wie in „gut“.", "en": "For ㅜ push your lips forward: oo as in “food”."}}
       ],
       "build": ["오", "우"],
@@ -128,9 +128,9 @@
       "title": {"ko": "가·카·까", "de": "Weich, behaucht, gespannt: 가 카 까", "en": "Soft, aspirated, tense: 가 카 까"},
       "newJamo": ["ㅋ", "ㄲ"], "newFinals": [],
       "teach": [
-        {"target": "가", "explain": {"ko": "ㄱ: 부드러운 소리.", "de": "ㄱ: weich, ohne Luftstoß.", "en": "ㄱ: soft, no puff of air."}},
+        {"target": "가", "explain": {"ko": "가의 ㄱ은 평음이에요. 가·카·까를 들어 보고 첫소리와 뒤따르는 모음 소리를 함께 비교해요.", "de": "Das ㄱ in 가 ist der ungespannte Laut. Hör dir 가, 카 und 까 an und vergleiche den Anfangslaut und den folgenden Vokal.", "en": "The ㄱ in 가 is the plain consonant. Listen to 가, 카 and 까, comparing both the initial consonant and the vowel that follows."}},
         {"target": "카", "explain": {"ko": "ㅋ: 숨이 세게 나와요. 입 앞에 손을 대 보세요.", "de": "ㅋ: mit Luftstoß wie k in „Kuh“. Halte die Hand vor den Mund.", "en": "ㅋ: with a puff of air like k in “key”. Hold your hand in front of your mouth."}},
-        {"target": "까", "explain": {"ko": "ㄲ: 목에 힘을 주고 숨은 거의 안 나와요.", "de": "ㄲ: gespannt, fast ohne Luft, wie k in „Skala“.", "en": "ㄲ: tense, almost no air, like k in “sky”."}}
+        {"target": "까", "explain": {"ko": "ㄲ: 목에 힘을 주고 숨은 거의 안 나와요.", "de": "ㄲ ist gespannt. Bei 까 spürst du vor dem Mund weniger Luft als bei 카.", "en": "ㄲ is tense. When you say 까, you feel less air on your hand than when you say 카."}}
       ],
       "build": ["카", "꼬"],
       "listen": [{"audio": "카", "options": ["가", "카", "까"]}, {"audio": "까", "options": ["가", "카", "까"]}, {"audio": "가", "options": ["가", "카", "까"]}],
@@ -191,7 +191,7 @@
       "teach": [
         {"target": "산", "explain": {"ko": "아래에 오는 자음을 받침이라고 해요. ㄴ 받침은 'n' 소리예요.", "de": "Ein Konsonant unten heißt Batchim. ㄴ unten klingt wie n.", "en": "A consonant at the bottom is called batchim. ㄴ at the bottom sounds like n."}},
         {"target": "감", "explain": {"ko": "ㅁ 받침은 입술을 닫고 끝나요.", "de": "ㅁ unten: Lippen schließen, m.", "en": "ㅁ at the bottom: close your lips, m."}},
-        {"target": "강", "explain": {"ko": "ㅇ은 위에서는 소리가 없지만 받침에서는 'ng' 소리예요.", "de": "ㅇ ist oben stumm, unten klingt es wie ng in „lang“.", "en": "ㅇ is silent on top but sounds like ng in “sing” at the bottom."}},
+        {"target": "강", "explain": {"ko": "ㅇ은 음절 첫자리에서는 소리가 없어요. 받침 ㅇ은 강의 끝에서처럼 소리가 나요.", "de": "Am Silbenanfang ist ㅇ stumm. Am Silbenende klingt es wie ng in „lang“.", "en": "At the start of a syllable, ㅇ is silent. At the end it sounds like ng in “sing”."}},
         {"target": "말", "explain": {"ko": "ㄹ 받침은 맑은 'l' 소리예요.", "de": "ㄹ unten klingt wie ein helles l.", "en": "ㄹ at the bottom sounds like a clear l."}}
       ],
       "build": ["반", "숨", "공", "길"],
@@ -217,7 +217,7 @@
       "title": {"ko": "이어 읽기와 인사", "de": "Verbinden und erste Grüße", "en": "Linking and first greetings"},
       "newJamo": [], "newFinals": [],
       "teach": [
-        {"target": "문이", "explain": {"ko": "뒤에 모음이 오면 받침이 다음 글자로 넘어가요: 문이 [무니].", "de": "Folgt ein Vokal, rutscht der Schlusslaut in die nächste Silbe: 문이 klingt [무니].", "en": "Before a vowel the final moves into the next syllable: 문이 sounds [무니]."}},
+        {"target": "문이", "explain": {"ko": "받침 ㄴ 뒤에 모음으로 시작하는 조사 ‘이’가 붙으면 ㄴ이 다음 음절 첫소리로 이어져요. ‘문이’는 [무니]예요.", "de": "Folgt auf den Endkonsonanten ㄴ die mit einem Vokal beginnende Partikel 이, hörst du ㄴ am Anfang der nächsten Silbe. 문이 klingt [무니].", "en": "When the vowel-initial particle 이 follows final ㄴ, the ㄴ is pronounced at the start of the next syllable. 문이 sounds like [무니]."}},
         {"target": "밥이", "explain": {"ko": "밥이 [바비].", "de": "밥이 klingt [바비].", "en": "밥이 sounds [바비]."}}
       ],
       "reading": [{"text": "문이", "sound": "무니"}, {"text": "밥이", "sound": "바비"}, {"text": "옷이", "sound": "오시"}, {"text": "집에", "sound": "지베"}],
@@ -230,7 +230,7 @@
         {"ko": "네", "de": "Ja", "en": "Yes"},
         {"ko": "아니요", "de": "Nein", "en": "No"},
         {"ko": "안녕히 가세요", "de": "Auf Wiedersehen (zu jemandem, der geht)", "en": "Goodbye (to someone leaving)"},
-        {"ko": "다시 말해 주세요", "de": "Bitte noch einmal", "en": "Please say it again"}
+        {"ko": "다시 말해 주세요", "de": "Bitte sagen Sie das noch einmal.", "en": "Please say it again"}
       ],
       "listen": [{"audio": "안녕하세요", "options": ["안녕하세요", "감사합니다"]}, {"audio": "고마워요", "options": ["고마워요", "미안해요"]}, {"audio": "아니요", "options": ["네", "아니요"]}],
       "check": [{"audio": "감사합니다", "options": ["감사합니다", "안녕하세요"]}, {"audio": "다시 말해 주세요", "options": ["다시 말해 주세요", "안녕히 가세요"]}, {"audio": "네", "options": ["네", "아니요"]}]

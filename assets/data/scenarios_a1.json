@@ -202,7 +202,8 @@
               "안녕하세요. 여권 주세요.",
               "네, 여기 있어요.",
               "한국은 처음이세요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -407,7 +408,8 @@
               "봉투 필요하세요?",
               "아니요, 괜찮아요.",
               "빵 두 개 맞으세요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -612,7 +614,8 @@
               "이 빵 계산해 주세요.",
               "저기요, 여기 줄 서 있는데요.",
               "아, 죄송합니다. 줄 서 계신지 몰랐어요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -828,7 +831,8 @@
               "죄송해요. 잔을 깼어요.",
               "괜찮아요. 잠깐만요, 위험해요.",
               "괜찮아요? 안 다쳤어요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1035,7 +1039,8 @@
               "주문하시겠어요?",
               "떡볶이 하나 주세요.",
               "많이 매워요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1240,7 +1245,8 @@
               "딸기 케이크 있어요?",
               "죄송해요. 오늘은 없어요.",
               "그럼 푸딩은 있어요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1445,7 +1451,8 @@
               "시청은 몇 번 출구예요?",
               "13번 출구예요.",
               "3번 출구요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1609,8 +1616,8 @@
                 "en": "Yes, next to Maya."
               },
               {
-                "de": "Lena, stell dich hierhin.",
-                "en": "Lena, stand here."
+                "de": "Lena, stellen Sie sich bitte nach hinten.",
+                "en": "Lena, please stand at the back."
               }
             ],
             "correctIndex": 0
@@ -1657,7 +1664,8 @@
               "레나, 여기 서세요.",
               "네. 여기요?",
               "네, 마야 옆에 서세요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1746,8 +1754,8 @@
           "korean": "네, 요즘 그 노래만 들어요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Ja, im Moment höre ich fast nur dieses Lied.",
-            "en": "Yes, that's almost all I listen to these days."
+            "de": "Ja, zurzeit höre ich nur dieses Lied.",
+            "en": "Yes, that's the only song I listen to these days."
           }
         }
       ],
@@ -1804,8 +1812,8 @@
         {
           "speaker": "user",
           "ko": "네, 요즘 그 노래만 들어요.",
-          "de": "Ja, im Moment höre ich fast nur dieses Lied.",
-          "en": "Yes, that's almost all I listen to these days."
+          "de": "Ja, zurzeit höre ich nur dieses Lied.",
+          "en": "Yes, that's the only song I listen to these days."
         }
       ],
       "quests": [
@@ -1867,13 +1875,14 @@
           "data": {
             "targetKo": "네, 요즘 그 노래만 들어요.",
             "audioKo": "네, 요즘 그 노래만 들어요.",
-            "promptDe": "Ja, im Moment höre ich fast nur dieses Lied.",
-            "promptEn": "Yes, that's almost all I listen to these days.",
+            "promptDe": "Ja, zurzeit höre ich nur dieses Lied.",
+            "promptEn": "Yes, that's the only song I listen to these days.",
             "distractors": [
               "한국 음악도 좋아해요?",
               "네, 아주 좋아해요.",
               "어떤 가수 좋아해요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2090,7 +2099,8 @@
               "안녕하세요. 오늘 첫 수업이에요?",
               "네, 첫 수업이에요.",
               "어디에서 왔어요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2295,7 +2305,8 @@
               "교통카드 어디 있어?",
               "책 아래에 있어.",
               "여기 없어."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2504,7 +2515,8 @@
               "안녕하세요. 저는 수진이에요.",
               "안녕하세요. 저는 크리스티안이에요.",
               "어디에서 왔어요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2715,7 +2727,8 @@
               "우리 숙제 같이 해요.",
               "카카오톡으로 연락할까요?",
               "네, 좋아요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2920,7 +2933,8 @@
               "한국에 언제 왔어요?",
               "두 달 전에 왔어요.",
               "한국 생활은 어때요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3127,7 +3141,8 @@
               "저기요. 두부는 어디에 있어요?",
               "저쪽 냉장고 옆에 있어요.",
               "이거 두부예요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3332,7 +3347,8 @@
               "오늘 몇 시에 만나요?",
               "일곱 시에 만나요.",
               "여섯 시 아니에요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3537,7 +3553,8 @@
               "앗, 죄송합니다.",
               "괜찮아요.",
               "발 괜찮으세요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3753,7 +3770,8 @@
               "몇 시에 나가?",
               "열 시에 나가자.",
               "물하고 우유 사자."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3958,7 +3976,8 @@
               "이 근처 맞으시죠?",
               "네. 여기 세워 주세요.",
               "정문 앞은 차가 많아요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -4163,7 +4182,8 @@
               "비 와요?",
               "네, 많이 와요.",
               "저는 우산이 없어요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -4371,7 +4391,9 @@
             "distractors": [
               "사진을",
               "뒷자리가"
-            ]
+            ],
+            "audioKo": "기다리면서 츄러스 먹을까?",
+            "matchRecordingOrder": true
           }
         },
         {
@@ -4404,8 +4426,11 @@
               "로"
             ],
             "correctIndex": 0,
-            "explanationDe": "롤러코스터 endet auf Vokal, deshalb steht das Objektpartikel 를.",
-            "explanationEn": "롤러코스터 ends in a vowel, so it takes the object particle 를."
+            "explanationDe": "Mit 를 ist die Achterbahn das Objekt von 타다. Mit 에 bezeichnet sie das Fahrgeschäft, in das man einsteigt.",
+            "explanationEn": "With 를, the roller coaster is the object of 타다. With 에, it is the ride you get on.",
+            "acceptedIndices": [
+              4
+            ]
           }
         }
       ],
@@ -4653,7 +4678,9 @@
               "가방",
               "트렁크",
               "를"
-            ]
+            ],
+            "audioKo": "어서 오세요. 성함이 어떻게 되세요?",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -4844,7 +4871,7 @@
             "audioKo": "따뜻한 걸로 드릴까요, 아이스로 드릴까요?",
             "options": [
               {
-                "de": "Möchten Sie ihn warm oder als Eiskaffee?",
+                "de": "Möchten Sie Ihren Americano heiß oder auf Eis?",
                 "en": "Would you like it hot or iced?"
               },
               {
@@ -4901,7 +4928,9 @@
               "아이스",
               "포장",
               "를"
-            ]
+            ],
+            "audioKo": "다 해서 만 천 원이에요.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -5080,8 +5109,8 @@
                 "en": "Sorry, I didn't quite catch that."
               },
               {
-                "de": "Okay. Nehmen Sie es morgens, mittags und abends.",
-                "en": "Okay. Take it in the morning, at noon, and in the evening."
+                "de": "Vor oder nach dem Essen?",
+                "en": "Before or after meals?"
               },
               {
                 "de": "Nehmen Sie es nach dem Essen.",
@@ -5129,7 +5158,9 @@
               "식사 전에",
               "아침",
               "좀"
-            ]
+            ],
+            "audioKo": "식사 후에 드세요.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -5350,7 +5381,12 @@
               "어머니에게",
               "편하게",
               "을"
-            ]
+            ],
+            "acceptedOrders": [
+              "괜찮아. 여기서 신발은 벗어."
+            ],
+            "audioKo": "괜찮아. 신발은 여기서 벗어.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -5601,7 +5637,9 @@
               "번호",
               "세 시",
               "를"
-            ]
+            ],
+            "audioKo": "이만 오천 원이에요.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -5841,7 +5879,9 @@
               "여덟 시",
               "자리가",
               "를"
-            ]
+            ],
+            "audioKo": "두 명이에요.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -6069,7 +6109,9 @@
               "간판",
               "쭉",
               "로"
-            ]
+            ],
+            "audioKo": "아니요, 저건 편의점이에요. 은행은 편의점 앞에 있어요.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -6090,7 +6132,7 @@
       },
       "intro": {
         "ko": "마야와 함께 굿즈 가게에서 좋아하는 가수와 앨범을 구경해요.",
-        "de": "Du gehst mit Maya in einen Fan-Shop und schaut euch Alben eures Lieblingssängers an.",
+        "de": "Du gehst mit Maya in einen Fan-Shop und ihr schaut euch Alben eures Lieblingssängers an.",
         "en": "You browse a K-pop goods shop with Maya and talk about your favorite singer's albums."
       },
       "courseUnitId": "a1_11_titles_relationships",
@@ -6297,7 +6339,9 @@
               "가수",
               "앨범",
               "를"
-            ]
+            ],
+            "audioKo": "포토카드도 있어요. 배지도 있어요. 볼까요?",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -6522,7 +6566,8 @@
               "카카오톡으로",
               "숙제도",
               "먼저"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],

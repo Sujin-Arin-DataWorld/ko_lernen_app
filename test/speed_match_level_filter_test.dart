@@ -45,6 +45,44 @@ void main() {
     ...levelVocabs('c1', 6),
   ];
 
+  testWidgets(
+    'duplicate displayed meanings never share a board and can refill it',
+    (tester) async {
+      final deck = [
+        for (final (word, gloss) in [
+          ('변화', 'change'),
+          ('거스름돈', 'change'),
+          ('집', 'house'),
+        ])
+          Vocab(
+            korean: word,
+            german: gloss,
+            english: gloss,
+            romanization: '',
+            level: 'A1',
+            posDe: '',
+            exampleKorean: '',
+            exampleGerman: '',
+            topic: '',
+          ),
+      ];
+      await tester.pumpWidget(
+        _wrap(SpeedMatchScreen(items: deck, courseWordPractice: true)),
+      );
+      await tester.pump();
+      expect(find.text('change'), findsOneWidget);
+      expect(find.text('house'), findsOneWidget);
+      final first = find.text('변화').evaluate().isEmpty ? '거스름돈' : '변화';
+      await tester.tap(find.text(first));
+      await tester.pump();
+      await tester.tap(find.text('change'));
+      await tester.pump();
+      expect(find.text(first), findsNothing);
+      expect(find.text('change'), findsOneWidget);
+      expect(find.text('house'), findsOneWidget);
+    },
+  );
+
   testWidgets('default pool serves only the resolved start level (A1)', (
     tester,
   ) async {

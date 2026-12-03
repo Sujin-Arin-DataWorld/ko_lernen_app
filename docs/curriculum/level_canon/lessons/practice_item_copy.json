@@ -96,7 +96,7 @@
   },
   "L00.U06.4": {
     "feedback": {
-      "de": "Die beiden ㄱ und ein einziges ㅏ bilden zusammen den Silbenblock 까."
+      "de": "Die beiden ㄱ und ein einziges ㅏ rechts davon bilden den Silbenblock 까."
     }
   },
   "L00.R06.1": {
@@ -128,7 +128,7 @@
   },
   "L00.U07.transfer": {
     "prompt": {
-      "ko": "세 글자가 모여 어떤 몸의 부분을 나타내나요? 맞는 칸을 고르고 소리 내어 읽으세요.",
+      "ko": "세 자모를 한 칸에 모아 쓰면 어떤 낱말이 되나요? 몸의 한 부분을 가리키는 말을 고르고 소리 내어 읽으세요.",
       "de": "Welchen Körperteil bezeichnet das Wort aus diesen drei Buchstaben? Wähle den passenden Silbenblock und lies ihn laut.",
       "en": "Which body part do these three letters spell? Choose the matching block and read it aloud."
     }
@@ -189,7 +189,7 @@
   },
   "L00.U09.1": {
     "prompt": {
-      "ko": "복도에 붙일 출구 표지를 만드세요. 구와 출을 알맞은 순서로 종이에 써 보세요.",
+      "ko": "복도 밖으로 나가는 곳을 알리는 표지를 만드세요. 구와 출을 알맞은 순서로 종이에 써 보세요.",
       "de": "Schreib ein Ausgangsschild für den Flur. Schreib 구 und 출 in der richtigen Reihenfolge auf Papier.",
       "en": "Make an exit sign for the hallway. Write 구 and 출 in the correct order on paper."
     }

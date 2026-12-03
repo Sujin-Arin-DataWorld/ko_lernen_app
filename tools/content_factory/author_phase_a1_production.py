@@ -1,6 +1,7 @@
 """Authored A1 sentence production; no publication approvals are written here."""
 import json
-from phase_task_authoring import FOLDER, loc, packet, sentence, task, write_source
+from phase_task_authoring import FOLDER, loc, packet, register_recasts, sentence, task, write_source
+from phase_register_recasts import REGISTER_RECASTS
 
 # Each row specifies facts, an acceptable realization and a meaning-changing
 # error. These are bounded sentence exercises, not free-language assessment.
@@ -62,14 +63,26 @@ ROWS = {
 }
 
 
-def production(phase_id, sources, rows=None, *, revision=1):
+def production(phase_id, sources, rows=None, *, revision=1, start_index=1):
     recognition = {t['requirementKeys'][0]: t for t in sources
                    if ':grammar:' in t['id']}
     result = []
-    for index, (key, practice, assessment) in enumerate(rows if rows is not None else ROWS[phase_id], 1):
+    for index, (key, practice, assessment) in enumerate(rows if rows is not None else ROWS[phase_id], start_index):
+        recast = REGISTER_RECASTS.get(f'{phase_id}:production:{index:02}')
+        if recast:
+            audience, modern_practice, modern_assessment = recast
+            original_practice = practice[1]
+            original_assessment = assessment[1]
+            result.extend(register_recasts(phase_id, [
+                (key, audience, (original_practice, *modern_practice),
+                 (original_assessment, *modern_assessment))
+            ], start_index=index, source_label='비교할 표현'))
+            continue
         lesson = recognition[key]
         def make(row):
-            facts, answer, error = row
+            facts, possible_answers, error = row
+            answers = [possible_answers] if isinstance(possible_answers, str) else list(possible_answers)
+            answer = answers[0]
             explanation = loc(
                 f'예: {answer} 의미가 다른 예: {error} 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.',
                 f'Example: {answer} Meaning or register error: {error} Preserve the given facts, relationships and register. Other valid wording may remain unscored.',
@@ -78,13 +91,13 @@ def production(phase_id, sources, rows=None, *, revision=1):
                 '조건에 맞는 완전한 문장을 쓰세요.',
                 'Write a complete sentence that meets the given conditions.',
                 'Schreibe einen vollständigen Satz, der die Vorgaben erfüllt.'),
-                [answer], [error], explanation)], 'form')
+                answers, [error], explanation)], 'form')
         authored = task(phase_id, f'production:{index:02}', 'writing',
             loc(f'{lesson["title"]["ko"]} 문장 만들기',
                 f'{lesson["title"]["en"]}: write a sentence',
                 f'{lesson["title"]["de"]}: einen Satz bilden'),
             lesson['teaching'], make(practice), make(assessment), keys=[key],
-            examples=[practice[1]], minimum=1)
+            examples=[practice[1] if isinstance(practice[1], str) else practice[1][0]], minimum=1)
         authored['contentRevision'] = revision
         result.append(authored)
     return result

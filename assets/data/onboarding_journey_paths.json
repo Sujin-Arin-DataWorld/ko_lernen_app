@@ -25,9 +25,9 @@
       "de": "Bestellen & sich verabreden",
       "en": "Order & make plans",
       "example": {
-        "ko": "민수가 유나에게 책을 줘요.",
-        "de": "Minsu gibt Yuna ein Buch.",
-        "en": "Minsu gives Yuna a book."
+        "ko": "내일 두 시에 카페에서 만날까요?",
+        "de": "Wollen wir uns morgen um zwei im Café treffen?",
+        "en": "Shall we meet at the café tomorrow at two?"
       }
     },
     {
@@ -35,9 +35,9 @@
       "de": "Nachfragen & höflich reagieren",
       "en": "Ask again & respond politely",
       "example": {
-        "ko": "비가 와서 집에 있어요.",
-        "de": "Ich bin zu Hause, weil es regnet.",
-        "en": "I am at home because it is raining."
+        "ko": "죄송하지만, 다시 말씀해 주시겠어요?",
+        "de": "Entschuldigung, könnten Sie das bitte wiederholen?",
+        "en": "Excuse me, could you say that again?"
       }
     }
   ],
@@ -57,9 +57,9 @@
       "de": "Erfahrungen & Gefühle erklären",
       "en": "Explain experiences & feelings",
       "example": {
-        "ko": "지금 노래하는 사람이 소라예요.",
-        "de": "Die Person, die gerade singt, ist Sora.",
-        "en": "The person singing right now is Sora."
+        "ko": "처음 혼자 여행했을 때 무척 설렜어요.",
+        "de": "Als ich zum ersten Mal allein verreist bin, war ich sehr aufgeregt.",
+        "en": "I was excited the first time I traveled alone."
       }
     },
     {
@@ -109,9 +109,9 @@
       "de": "Alternativen begründen",
       "en": "Give reasons for alternatives",
       "example": {
-        "ko": "저도 친구만큼 연습했어요.",
-        "de": "Ich habe auch so viel geübt wie mein Freund.",
-        "en": "I practised as much as my friend, too."
+        "ko": "버스보다 지하철이 빠르니까 지하철로 가는 게 어때요?",
+        "de": "Die U-Bahn ist schneller als der Bus. Wie wäre es, wenn wir sie nehmen?",
+        "en": "The subway is faster than the bus. How about taking it?"
       }
     },
     {
@@ -171,9 +171,9 @@
       "de": "Missverständnisse klären",
       "en": "Clear up misunderstandings",
       "example": {
-        "ko": "극본에서 교사가 학생에게: 먼저 자료를 읽어라.",
-        "de": "Im Drehbuch sagt eine Lehrkraft zu einem Schüler: Lies zuerst die Unterlagen.",
-        "en": "In a script, a teacher tells a student: Read the material first."
+        "ko": "제가 말한 건 취소하자는 게 아니라 날짜를 옮기자는 뜻이었어요.",
+        "de": "Ich wollte nur den Termin verschieben, als ich das sagte. Eine Absage hatte ich nicht gemeint.",
+        "en": "I meant that we should reschedule. I wasn’t suggesting we cancel."
       }
     },
     {
@@ -223,9 +223,9 @@
       "de": "Bedingungen & Verantwortung",
       "en": "Conditions & responsibility",
       "example": {
-        "ko": "나는 이번에는 끝까지 확인할 테다. 기관의 승인 여부는 아직 모른다.",
-        "de": "Diesmal werde ich der Sache bis zum Ende nachgehen. Ob die Institution zustimmt, weiß ich noch nicht.",
-        "en": "This time I will check it through to the end. I don’t yet know whether the institution will approve."
+        "ko": "이번엔 내가 끝까지 확인할 거야.",
+        "de": "Diesmal prüfe ich das bis zum Ende.",
+        "en": "This time I’ll check it all the way through."
       }
     },
     {
@@ -243,9 +243,9 @@
       "de": "Den passenden Ton finden",
       "en": "Find the appropriate tone",
       "example": {
-        "ko": "[연극 대사: 보호자가 아이에게] 먼저 들어가거라.",
-        "de": "[Theaterdialog: Eine Betreuungsperson zu einem Kind] Geh schon einmal hinein.",
-        "en": "[Stage dialogue: a guardian to a child] Go on inside first."
+        "ko": "먼저 들어가.",
+        "de": "Geh schon mal rein.",
+        "en": "Go on in first."
       }
     }
   ],
@@ -255,9 +255,9 @@
       "de": "Rechte & Verfahren deuten",
       "en": "Interpret rights & procedures",
       "example": {
-        "ko": "오차가 모두 사라진다는 주장은 아직 검증되지 않았다.",
-        "de": "Die Behauptung, sämtliche Messabweichungen würden verschwinden, wurde noch nicht überprüft.",
-        "en": "The claim that all measurement errors will disappear has not yet been verified."
+        "ko": "이 규정에 따르면 신청자는 결정에 이의를 제기할 수 있다.",
+        "de": "Nach dieser Regelung können Antragstellende der Entscheidung widersprechen.",
+        "en": "Under this rule, applicants may challenge the decision."
       }
     },
     {
@@ -265,9 +265,9 @@
       "de": "Erinnerungen & Perspektiven",
       "en": "Memories & perspectives",
       "example": {
-        "ko": "뜻은 좋다마는 방법에는 동의하기 어렵다.",
-        "de": "Die Absicht ist gut, doch der Methode kann ich nur schwer zustimmen.",
-        "en": "The intention is good, but I find it difficult to agree with the method."
+        "ko": "그때는 침묵을 동의로 여겼지만, 돌이켜 보면 망설임이었을지도 모른다.",
+        "de": "Damals hielt ich das Schweigen für Zustimmung. Rückblickend war es vielleicht Zögern.",
+        "en": "At the time I took the silence as agreement. Looking back, it may have been hesitation."
       }
     },
     {
@@ -275,9 +275,9 @@
       "de": "Verantwortung aushandeln",
       "en": "Negotiate accountability",
       "example": {
-        "ko": "이제 와서 후회한들 이미 버린 자료가 돌아오겠습니까?",
-        "de": "Bringt spätere Reue etwa die bereits entsorgten Unterlagen zurück?",
-        "en": "Will regretting it now bring back material that has already been discarded?"
+        "ko": "아무리 바빠도 확인 없이 단정하면 안 돼요.",
+        "de": "Auch wenn man viel zu tun hat, sollte man nichts behaupten, ohne es zu prüfen.",
+        "en": "However busy you are, you shouldn’t assert something without checking it."
       }
     },
     {
@@ -292,12 +292,12 @@
     },
     {
       "id": "KP29",
-      "de": "Literarische Stimmen gestalten",
-      "en": "Shape literary voices",
+      "de": "Literarische Stimmen deuten",
+      "en": "Interpret literary voices",
       "example": {
-        "ko": "언젠가는 이 차이를 이해하리라. 이것은 화자의 기대다.",
-        "de": "Eines Tages werde ich diesen Unterschied verstehen. Das ist die Erwartung der sprechenden Person.",
-        "en": "One day I shall understand this difference. This is the speaker’s expectation."
+        "ko": "언젠가는 이 차이를 이해할 수 있을 거야.",
+        "de": "Irgendwann werde ich diesen Unterschied verstehen können.",
+        "en": "One day I’ll be able to understand this difference."
       }
     },
     {
@@ -305,9 +305,9 @@
       "de": "Sprechstile gezielt wechseln",
       "en": "Shift speech styles precisely",
       "example": {
-        "ko": "[반말 합의 친구] 소식을 듣거들랑 나에게도 알려 줘.",
-        "de": "[Freunde, die sich auf informelle Sprache geeinigt haben] Wenn du etwas hörst, sag mir auch Bescheid.",
-        "en": "[Friends who have agreed to use informal speech] If you hear any news, let me know too."
+        "ko": "소식 들으면 나한테도 알려 줘.",
+        "de": "Sag mir auch Bescheid, wenn du etwas hörst.",
+        "en": "If you hear any news, let me know too."
       }
     }
   ],
