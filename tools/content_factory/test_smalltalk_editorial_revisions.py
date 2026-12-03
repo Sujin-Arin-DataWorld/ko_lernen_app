@@ -3,9 +3,11 @@ import copy
 import hashlib
 import json
 from pathlib import Path
+import sys
 import tempfile
 import unittest
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import smalltalk_editorial_revisions as editorial
 from enrich_smalltalk_metadata import enrich_phrase
 import build_smalltalk
@@ -15,6 +17,20 @@ from data.theme_park_date_records import RECORDS
 class SmalltalkEditorialRevisionsTest(unittest.TestCase):
     def setUp(self):
         self.entry = copy.deepcopy(editorial.revisions()['smalltalk_a1_0081'])
+
+    def test_december_branch_edits_survive_source_rebuilds(self):
+        source = json.loads((editorial.ROOT / 'assets/data/smalltalk.json').read_text(encoding='utf-8'))
+        live = {row['id']: row for row in source['phrases']}
+        ledger = json.loads((editorial.ROOT / editorial.BRANCH_SUCCESSOR_REF).read_text(encoding='utf-8'))
+        self.assertEqual(len(ledger['entries']), 19)
+        self.assertEqual(sum(len(row['fields']) for row in ledger['entries']), 36)
+        for row in ledger['entries']:
+            with self.subTest(ident=row['id']):
+                self.assertEqual(live[row['id']], row['after'])
+                self.assertEqual(editorial.revise_authored_phrase(copy.deepcopy(row['before'])), row['after'])
+                metadata = editorial.copy_revision_metadata(row['after'])
+                self.assertEqual(metadata['copyRevisionLedger'], editorial.BRANCH_SUCCESSOR_REF)
+                self.assertEqual(metadata['previousPhraseFingerprintSha256'], row['beforeSha256'])
 
     def test_exact_successor_keeps_historical_overlay_and_rejects_unrecorded_copy(self):
         entry = self.entry

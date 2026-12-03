@@ -4349,7 +4349,9 @@
               "는 대신",
               "고 나서"
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "promptDe": "Das Portemonnaie ist weg. Ergänze den Satz so, dass die beiden zuerst danach suchen wollen, auch wenn sie dadurch ihren Platz in der Schlange verlieren.",
+            "promptEn": "The wallet is missing. Complete the sentence to say they want to look for it first, even if they lose their place in line."
           }
         },
         {
@@ -5091,8 +5093,8 @@
           "type": "satzBauen",
           "data": {
             "targetKo": "그럼 책임자분과 이야기할 수 있을까요? 급한 일정이라서요.",
-            "promptDe": "Könnte ich dann mit einer verantwortlichen Person sprechen? Es ist ein dringender Termin.",
-            "promptEn": "Could I speak with the person in charge, then? It's an urgent schedule.",
+            "promptDe": "Könnte ich dann mit einer verantwortlichen Person sprechen? Ich habe einen dringenden Termin.",
+            "promptEn": "Could I speak with the person in charge? I have an urgent commitment.",
             "distractors": [
               "결항됐습니다",
               "옵션이"
@@ -5507,8 +5509,8 @@
             "audioKo": "맞아. 특히 화상 회의가 있을 때는 갑자기 오시면 곤란할 뿐만 아니라 좀 당황스러워.",
             "options": [
               {
-                "de": "Genau. Besonders wenn ich eine Videokonferenz habe, ist es nicht nur schwierig, wenn sie plötzlich kommen, sondern auch ziemlich peinlich.",
-                "en": "Exactly. Especially when I have a video conference, it's not only awkward if they come suddenly, but also kind of embarrassing."
+                "de": "Genau. Besonders wenn ich eine Videokonferenz habe, ist es nicht nur unpraktisch, wenn sie plötzlich kommen, sondern auch ziemlich unangenehm.",
+                "en": "Exactly. Especially when I'm on a video call, a surprise visit isn't just inconvenient. It really throws me off."
               },
               {
                 "de": "Ach, wirklich? Mir ist das gar nicht so aufgefallen.",

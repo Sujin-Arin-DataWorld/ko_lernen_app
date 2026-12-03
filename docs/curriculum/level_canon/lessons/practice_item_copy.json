@@ -128,7 +128,7 @@
   },
   "L00.U07.transfer": {
     "prompt": {
-      "ko": "세 글자가 모여 어떤 몸의 부분을 나타내나요? 맞는 칸을 고르고 소리 내어 읽으세요.",
+      "ko": "세 자모를 한 칸에 모아 쓰면 어떤 낱말이 되나요? 몸의 한 부분을 가리키는 말을 고르고 소리 내어 읽으세요.",
       "de": "Welchen Körperteil bezeichnet das Wort aus diesen drei Buchstaben? Wähle den passenden Silbenblock und lies ihn laut.",
       "en": "Which body part do these three letters spell? Choose the matching block and read it aloud."
     }

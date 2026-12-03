@@ -1817,7 +1817,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "자료 설명의 정의·자격·수단",
@@ -1952,9 +1952,9 @@
             "id": "relation",
             "kind": "choice",
             "prompt": {
-              "ko": "정도 간 변화 관계로 제시한 것은?",
-              "en": "Which statement describes co-variation?",
-              "de": "Welche Aussage beschreibt einen Zusammenhang zwischen Ausprägungen?"
+              "ko": "표에서 이용 시간과 만족 점수는 어떤 관계였나요?",
+              "en": "What relationship did the table show between time spent and satisfaction scores?",
+              "de": "Welchen Zusammenhang zeigte die Tabelle zwischen Nutzungsdauer und Zufriedenheitswerten?"
             },
             "required": true,
             "options": [
@@ -2036,7 +2036,7 @@
       },
       "assessment": {
         "sourceKind": "audio",
-        "sourceKo": "가상 자료 설명입니다. 저는 새봄교육관의 조사 담당자로서 표의 기준을 설명하겠습니다. 여기서 참여란 설문 제출을 뜻하며, 단순 방문은 포함하지 않습니다. 설문으로써 의견을 모았고 이름은 받지 않았습니다. 지난 조사에서는 서른 명, 이번에는 마흔명이 응답했습니다. 전체 방문자 수는 기록하지 않아 응답률은 계산할 수 없습니다. 표 안에서는 이용 시간이 길수록 만족 점수가 높았지만, 다른 조건은 통제하지 않았으므로 이용 시간이 만족의 원인이라고 확정할 수 없습니다. 같은 날 새 안내판을 설치했다는 사실은 별도의 사건입니다. 앞에서 설명했듯이 숫자를 비교할 때 정의가 같은지 먼저 확인해야 합니다. 다음에는 방문자 수를 따로 셀 수 있는지 검토해 주시겠습니까? 지금 실행을 확정해 달라는 요청은 아닙니다.",
+        "sourceKo": "가상 자료 설명입니다. 저는 새봄교육관의 조사 담당자로서 표의 기준을 설명하겠습니다. 여기서 참여란 설문 제출을 뜻하며, 단순 방문은 포함하지 않습니다. 설문으로써 의견을 모았고 이름은 받지 않았습니다. 지난 조사에서는 서른 명, 이번에는 마흔 명이 응답했습니다. 전체 방문자 수는 기록하지 않아 응답률은 계산할 수 없습니다. 표 안에서는 이용 시간이 길수록 만족 점수가 높았지만, 다른 조건은 통제하지 않았으므로 이용 시간이 만족의 원인이라고 확정할 수 없습니다. 같은 날 새 안내판을 설치했다는 사실은 별도의 사건입니다. 앞에서 설명했듯이 숫자를 비교할 때 정의가 같은지 먼저 확인해야 합니다. 다음에는 방문자 수를 따로 셀 수 있는지 검토해 주시겠습니까? 지금 실행을 확정해 달라는 요청은 아닙니다.",
         "questions": [
           {
             "id": "definition",
@@ -2154,9 +2154,9 @@
             "id": "relation",
             "kind": "choice",
             "prompt": {
-              "ko": "정도 간 변화 관계로 제시한 것은?",
-              "en": "Which statement describes co-variation?",
-              "de": "Welche Aussage beschreibt einen Zusammenhang zwischen Ausprägungen?"
+              "ko": "표에서 이용 시간과 만족 점수는 어떤 관계였나요?",
+              "en": "What relationship did the table show between time spent and satisfaction scores?",
+              "de": "Welchen Zusammenhang zeigte die Tabelle zwischen Nutzungsdauer und Zufriedenheitswerten?"
             },
             "required": true,
             "options": [

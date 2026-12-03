@@ -2651,8 +2651,8 @@
       "id": "satz_b1_0066",
       "level": "b1",
       "targetKo": "담당자가 부재중이라 제가 대신 업무를 맡기로 했어요.",
-      "promptDe": "Da die zuständige Person nicht da war, habe ich die Aufgaben stellvertretend übernommen.",
-      "promptEn": "Since the person in charge was unavailable, I took over the duties temporarily.",
+      "promptDe": "Da die zuständige Person nicht da war, habe ich beschlossen, sie zu vertreten.",
+      "promptEn": "Since the person in charge was away, I decided to cover for them.",
       "distractors": [
         "연락드릴",
         "예정이에요"
@@ -4130,7 +4130,7 @@
       "id": "satz_c2_0020",
       "level": "c2",
       "targetKo": "결말을 확정하지 않아 두 인물의 선택을 다르게 볼 여지를 두었습니다.",
-      "promptDe": "Weil das Ende offenbleibt, lässt sich die Entscheidung der beiden Figuren unterschiedlich deuten.",
+      "promptDe": "Weil das Ende offenbleibt, lassen sich die Entscheidungen der beiden Figuren unterschiedlich deuten.",
       "promptEn": "By leaving the ending unresolved, the story allows the two characters' choices to be read in different ways.",
       "distractors": [
         "결말을 하나로 확정해",
@@ -5465,14 +5465,21 @@
     {
       "id": "satz_a1_0064",
       "level": "a1",
-      "targetKo": "문 앞에서 숨을 고르고 인사드리겠습니다.",
-      "promptDe": "Vor der Tür atme ich einmal durch und begrüße sie dann.",
-      "promptEn": "I'll catch my breath at the door before greeting them.",
+      "targetKo": "제가 먼저 선생님께 인사드리겠습니다.",
+      "promptDe": "Ich werde die Lehrkraft zuerst begrüßen.",
+      "promptEn": "I’ll greet the teacher first.",
       "distractors": [
         "버스에서",
         "벌이라"
       ],
-      "vocabKo": "인사드리겠습니다"
+      "vocabKo": "인사드리겠습니다",
+      "acceptedOrders": [
+        "선생님께 제가 먼저 인사드리겠습니다.",
+        "제가 선생님께 먼저 인사드리겠습니다.",
+        "먼저 제가 선생님께 인사드리겠습니다.",
+        "선생님께 먼저 제가 인사드리겠습니다.",
+        "먼저 선생님께 제가 인사드리겠습니다."
+      ]
     },
     {
       "id": "satz_a1_0065",
@@ -5561,14 +5568,17 @@
     {
       "id": "satz_a1_0072",
       "level": "a1",
-      "targetKo": "성함을 묻기 전에 수진 씨가 저를 봤어요.",
-      "promptDe": "Bevor ich nach dem Namen fragte, sah mich Sujin an.",
-      "promptEn": "Before I asked their name, Sujin looked at me.",
+      "targetKo": "손님께 성함을 물었어요.",
+      "promptDe": "Ich habe den Gast nach seinem Namen gefragt.",
+      "promptEn": "I asked the guest their name.",
       "distractors": [
         "다녀요",
         "마셔요"
       ],
-      "vocabKo": "성함을 묻다"
+      "vocabKo": "성함을 묻다",
+      "acceptedOrders": [
+        "성함을 손님께 물었어요."
+      ]
     },
     {
       "id": "satz_a1_0073",
@@ -5898,8 +5908,8 @@
       "id": "satz_a1_0100",
       "level": "a1",
       "targetKo": "할머니, 진지 드세요.",
-      "promptDe": "Oma, iss bitte etwas.",
-      "promptEn": "Grandma, please eat.",
+      "promptDe": "Oma, iss bitte dein Essen.",
+      "promptEn": "Grandma, please have your meal.",
       "distractors": [
         "발이",
         "종이에"
@@ -5933,9 +5943,9 @@
     {
       "id": "satz_a1_0103",
       "level": "a1",
-      "targetKo": "“더 드세요”라는 말을 세 번 듣고 수저를 다시 들었어요.",
-      "promptDe": "Nachdem ich dreimal zum Nachnehmen ermuntert worden war, nahm ich mein Besteck wieder in die Hand.",
-      "promptEn": "After being encouraged three times to have some more, I picked up my utensils again.",
+      "targetKo": "할머니, 잡채 좀 더 드세요.",
+      "promptDe": "Oma, nimm noch etwas Japchae.",
+      "promptEn": "Grandma, please have some more japchae.",
       "distractors": [
         "뭐라고",
         "미소를"
@@ -5969,9 +5979,9 @@
     {
       "id": "satz_a1_0106",
       "level": "a1",
-      "targetKo": "우리 집에서는 그 식당보다 반찬을 더 많이 내요.",
-      "promptDe": "Bei uns zu Hause servieren wir mehr Beilagen als in dem Restaurant.",
-      "promptEn": "At home we serve more side dishes than that restaurant does.",
+      "targetKo": "저는 집밥을 좋아해요.",
+      "promptDe": "Ich mag selbst gekochtes Essen.",
+      "promptEn": "I like home-cooked food.",
       "distractors": [
         "연습하고",
         "열고"
@@ -6065,14 +6075,17 @@
     {
       "id": "satz_a1_0114",
       "level": "a1",
-      "targetKo": "떡국 한 그릇을 비우니까 나이 농담이 나왔어요.",
-      "promptDe": "Kaum war die Schüssel Tteokguk leer, kamen die Witze über mein Alter.",
-      "promptEn": "As soon as I finished the bowl of tteokguk, the age jokes started.",
+      "targetKo": "아침에 떡국을 먹었어요.",
+      "promptDe": "Morgens habe ich Reiskuchensuppe gegessen.",
+      "promptEn": "I had rice cake soup in the morning.",
       "distractors": [
         "거실에서",
         "건강식품은"
       ],
-      "vocabKo": "떡국"
+      "vocabKo": "떡국",
+      "acceptedOrders": [
+        "떡국을 아침에 먹었어요."
+      ]
     },
     {
       "id": "satz_a1_0115",
@@ -6101,9 +6114,9 @@
     {
       "id": "satz_a1_0117",
       "level": "a1",
-      "targetKo": "문 앞에서 새해 복 많이 받으세요 하고 세 번 연습했어요.",
-      "promptDe": "Vor der Tür übte ich den Neujahrsgruß dreimal.",
-      "promptEn": "At the door I practiced the New Year greeting three times.",
+      "targetKo": "할머니, 새해 복 많이 받으세요!",
+      "promptDe": "Oma, frohes neues Jahr!",
+      "promptEn": "Grandma, Happy New Year!",
       "distractors": [
         "햇과일을",
         "했는데도"
@@ -6113,26 +6126,32 @@
     {
       "id": "satz_a1_0118",
       "level": "a1",
-      "targetKo": "설날에는 친척들이 모여 어른들에게 절을 하는 풍습이 있어요.",
-      "promptDe": "An Seollal kommen Verwandte zusammen und verbeugen sich traditionell vor den Älteren.",
-      "promptEn": "At Seollal, relatives get together and traditionally bow to the elders.",
+      "targetKo": "아이가 할머니께 절을 해요.",
+      "promptDe": "Das Kind verbeugt sich vor seiner Großmutter.",
+      "promptEn": "The child bows to their grandmother.",
       "distractors": [
         "이미",
         "이야기를"
       ],
-      "vocabKo": "절하다"
+      "vocabKo": "절하다",
+      "acceptedOrders": [
+        "할머니께 아이가 절을 해요."
+      ]
     },
     {
       "id": "satz_a1_0119",
       "level": "a1",
-      "targetKo": "어른들께 세배 드리고 일어나니 무릎이 저렸어요.",
-      "promptDe": "Als ich nach der Neujahrsverbeugung vor den Älteren aufstand, kribbelten meine Knie.",
-      "promptEn": "My knees tingled as I stood up after doing the New Year's bow for my elders.",
+      "targetKo": "새해에 할아버지께 세배를 드렸어요.",
+      "promptDe": "Zum neuen Jahr habe ich mich vor meinem Großvater verbeugt.",
+      "promptEn": "I gave my grandfather a New Year’s bow.",
       "distractors": [
         "이야기를",
         "인사가"
       ],
-      "vocabKo": "세배 드리다"
+      "vocabKo": "세배 드리다",
+      "acceptedOrders": [
+        "할아버지께 새해에 세배를 드렸어요."
+      ]
     },
     {
       "id": "satz_a1_0120",
@@ -6149,9 +6168,9 @@
     {
       "id": "satz_a1_0121",
       "level": "a1",
-      "targetKo": "차례상 앞에서는 사진을 찍지 않아요.",
-      "promptDe": "Vor dem Ahnentisch macht man keine Fotos.",
-      "promptEn": "In front of the ancestral table, you don't take pictures.",
+      "targetKo": "우리 집 차례상에 사과를 놓았어요.",
+      "promptDe": "Ich habe Äpfel auf den Tisch für die Ahnenfeier bei uns zu Hause gelegt.",
+      "promptEn": "I put apples on the table for our family’s ancestral rite.",
       "distractors": [
         "한번",
         "씻으세요"
@@ -6917,9 +6936,9 @@
     {
       "id": "satz_a2_0064",
       "level": "a2",
-      "targetKo": "송편은 깨소가 든 게 제일 좋아요.",
-      "promptDe": "Am liebsten mag ich Songpyeon mit Sesamfüllung.",
-      "promptEn": "I like songpyeon with sesame filling best.",
+      "targetKo": "저는 깨소가 든 송편 맛을 제일 좋아해요.",
+      "promptDe": "Am liebsten mag ich den Geschmack von Songpyeon mit Sesamfüllung.",
+      "promptEn": "I like the taste of sesame-filled songpyeon best.",
       "distractors": [
         "냄새가",
         "냄새를"
@@ -7860,7 +7879,7 @@
         "현우도",
         "호출은"
       ],
-      "vocabKo": "돌려 말하기"
+      "vocabKo": "돌려 말하다"
     },
     {
       "id": "satz_b1_0088",
@@ -7896,7 +7915,7 @@
         "한숨을",
         "할머니가"
       ],
-      "vocabKo": "솔직한 선"
+      "vocabKo": "솔직히 말하다"
     },
     {
       "id": "satz_b1_0091",
@@ -8220,7 +8239,7 @@
         "인사로",
         "인사에"
       ],
-      "vocabKo": "잔을 따르다"
+      "vocabKo": "술을 따르다"
     },
     {
       "id": "satz_b1_0118",
@@ -8412,7 +8431,7 @@
         "끄기는",
         "끄덕이셨어요"
       ],
-      "vocabKo": "코골이 사과"
+      "vocabKo": "코를 골다"
     },
     {
       "id": "satz_b1_0134",
@@ -8525,14 +8544,14 @@
     {
       "id": "satz_b1_0143",
       "level": "b1",
-      "targetKo": "호칭 때문에 생긴 오해는 다음 날 전화로 풀었어요.",
-      "promptDe": "Das Missverständnis über die Anrede habe ich am nächsten Tag am Telefon geklärt.",
-      "promptEn": "I cleared up the misunderstanding about the form of address by phone the next day.",
+      "targetKo": "다음 날 전화해서 호칭 때문에 생긴 오해를 풀었어요.",
+      "promptDe": "Am nächsten Tag habe ich angerufen und das Missverständnis über die Anrede geklärt.",
+      "promptEn": "I called the next day and cleared up the misunderstanding about how to address them.",
       "distractors": [
         "올리기",
         "올해는"
       ],
-      "vocabKo": "오해 풀기"
+      "vocabKo": "오해를 풀다"
     },
     {
       "id": "satz_b1_0144",
@@ -8573,14 +8592,14 @@
     {
       "id": "satz_b1_0147",
       "level": "b1",
-      "targetKo": "그 말은 걱정해서 한 말이라고 현우가 설명해 주니 덜 속상했어요.",
-      "promptDe": "Hyunwoo erklärte mir, dass die Bemerkung aus Sorge kam. Danach war ich weniger gekränkt.",
-      "promptEn": "Hyunwoo explained that the remark came from concern. I felt less hurt afterward.",
+      "targetKo": "처음엔 잔소리인 줄 알았는데, 현우는 걱정해서 하는 말이라고 했어요.",
+      "promptDe": "Erst klang es für mich nach Nörgelei. Hyunwoo sagte aber, er habe das aus Sorge gesagt.",
+      "promptEn": "At first I thought Hyunwoo was nagging, but he said he'd said it out of concern.",
       "distractors": [
         "가요를",
         "가져왔어요"
       ],
-      "vocabKo": "잔소리 해석"
+      "vocabKo": "걱정해서 하는 말"
     },
     {
       "id": "satz_b1_0148",
@@ -8592,7 +8611,7 @@
         "정리를",
         "정하니"
       ],
-      "vocabKo": "칭찬 기억"
+      "vocabKo": "칭찬을 적어 두다"
     },
     {
       "id": "satz_b1_0149",
@@ -8777,7 +8796,7 @@
     {
       "id": "satz_b1_0164",
       "level": "b1",
-      "targetKo": "양가에서 하루씩 보낼 수 있게 일정을 표로 정리했어요.",
+      "targetKo": "양쪽 집에서 하루씩 지낼 수 있게 일정을 표로 정리했어요.",
       "promptDe": "Ich habe den Zeitplan in eine Tabelle eingetragen, damit wir bei beiden Familien je einen Tag verbringen können.",
       "promptEn": "I put our schedule in a table so we could spend one day with each family.",
       "distractors": [
@@ -8904,7 +8923,7 @@
         "적혀",
         "전에"
       ],
-      "vocabKo": "일정표 공유"
+      "vocabKo": "일정표를 보내다"
     },
     {
       "id": "satz_b1_0175",
@@ -9540,8 +9559,8 @@
       "id": "satz_b2_0207",
       "level": "b2",
       "targetKo": "부조 액수를 정하기 전에 남편과 이번 달 지출을 확인했어요.",
-      "promptDe": "Bevor wir die Höhe des Geldbeitrags für den Anlass festgelegt haben, habe ich mit meinem Mann die Ausgaben dieses Monats geprüft.",
-      "promptEn": "Before deciding how much to contribute for the occasion, I checked this month's expenses with my husband.",
+      "promptDe": "Bevor wir festlegten, wie viel Geld wir der Familie zu diesem Anlass schenken würden, ging ich mit meinem Mann unsere Ausgaben für diesen Monat durch.",
+      "promptEn": "Before deciding how much money to give the family for the occasion, I went over this month's expenses with my husband.",
       "distractors": [
         "규모는",
         "규칙이"
@@ -9719,14 +9738,14 @@
     {
       "id": "satz_b2_0222",
       "level": "b2",
-      "targetKo": "뜨거운 음식을 나를 때는 아이들이 없는 쪽으로 돌아갔어요.",
-      "promptDe": "Beim Tragen des heißen Essens nahm ich einen Umweg, wo keine Kinder waren.",
-      "promptEn": "When carrying the hot food, I took a route away from the children.",
+      "targetKo": "뜨거운 음식을 나르면서 아이들이 없는 쪽으로 돌아갔어요.",
+      "promptDe": "Beim Tragen des heißen Essens nahm ich einen Umweg, um nicht an den Kindern vorbeizumüssen.",
+      "promptEn": "While carrying the hot food, I took a detour to avoid passing the children.",
       "distractors": [
         "있어요",
         "있었어요"
       ],
-      "vocabKo": "음식 나르기"
+      "vocabKo": "음식을 나르다"
     },
     {
       "id": "satz_b2_0223",
@@ -10435,7 +10454,7 @@
       "level": "c2",
       "targetKo": "권한의 출처를 나이나 혈연으로만 설명하면 다른 구성원의 참여를 제한할 수 있다.",
       "promptDe": "Wer Autorität allein mit Alter oder Blutsverwandtschaft begründet, kann die Beteiligung anderer Mitglieder einschränken.",
-      "promptEn": "Grounding authority solely in age or blood ties can restrict other members' participation.",
+      "promptEn": "Explaining the source of authority solely in terms of age or blood ties can restrict other family members’ participation.",
       "distractors": [
         "남기기로",
         "남아서"
@@ -10591,7 +10610,7 @@
       "level": "c2",
       "targetKo": "주인공이 보여 준 호명의 거부는 자신을 가족 역할로만 부르는 데 대한 저항으로 읽힌다.",
       "promptDe": "Die Weigerung der Hauptfigur, diese Anrede anzunehmen, lässt sich als Widerstand dagegen lesen, auf eine Familienrolle reduziert zu werden.",
-      "promptEn": "The protagonist's refusal of the address can be read as resistance to being defined solely by a family role.",
+      "promptEn": "The protagonist's refusal to accept that form of address can be read as resistance to being called solely by their family role.",
       "distractors": [
         "하지",
         "혈연으로만"
@@ -10920,7 +10939,7 @@
         "연고",
         "마스크"
       ],
-      "vocabKo": "무처방"
+      "vocabKo": "처방전 없이"
     },
     {
       "id": "satz_a1_0182",
@@ -11945,14 +11964,14 @@
     {
       "id": "satz_a2_0146",
       "level": "b1",
-      "targetKo": "데이터가 부족하면 추가로 충전해요.",
-      "promptDe": "Wenn mein Datenvolumen nicht reicht, buche ich zusätzliches Volumen.",
-      "promptEn": "If I run low on mobile data, I buy a top-up.",
+      "targetKo": "여행을 앞두고 앱에서 휴대폰 데이터를 충전해요.",
+      "promptDe": "Vor der Reise lade ich in der App mein mobiles Datenvolumen auf.",
+      "promptEn": "Before the trip, I top up my mobile data in the app.",
       "distractors": [
         "요금제",
         "데이터량"
       ],
-      "vocabKo": "데이터 충전"
+      "vocabKo": "데이터를 충전하다"
     },
     {
       "id": "satz_a2_0147",
@@ -12078,7 +12097,7 @@
       "id": "satz_a2_0157",
       "level": "b1",
       "targetKo": "입금 확인 문자가 아직 안 왔어요.",
-      "promptDe": "Die SMS mit der Eingangsbestätigung ist noch nicht gekommen.",
+      "promptDe": "Die SMS zur Bestätigung des Zahlungseingangs ist noch nicht gekommen.",
       "promptEn": "The deposit confirmation text has not arrived yet.",
       "distractors": [
         "이체하다",
@@ -12492,7 +12511,7 @@
         "관리사무소",
         "입주민"
       ],
-      "vocabKo": "대형폐기"
+      "vocabKo": "대형 폐기물"
     },
     {
       "id": "satz_a2_0192",
@@ -12864,7 +12883,7 @@
         "축제",
         "체험하다"
       ],
-      "vocabKo": "줄서다"
+      "vocabKo": "줄을 서다"
     },
     {
       "id": "satz_a2_0223",
@@ -12888,7 +12907,7 @@
         "축제",
         "부스"
       ],
-      "vocabKo": "무료시식"
+      "vocabKo": "무료 시식"
     },
     {
       "id": "satz_a2_0225",
@@ -13092,7 +13111,7 @@
         "참조",
         "숨은참조"
       ],
-      "vocabKo": "공손한 맺음"
+      "vocabKo": "공손하게 마무리하다"
     },
     {
       "id": "satz_b1_0187",
@@ -13157,14 +13176,14 @@
     {
       "id": "satz_b1_0192",
       "level": "b1",
-      "targetKo": "밤늦게 손님이 올 예정이면 미리 동거인에게 알려요.",
-      "promptDe": "Wenn ich spät abends Besuch erwarte, gebe ich meiner Wohngemeinschaft vorher Bescheid.",
-      "promptEn": "If I'm expecting a guest late at night, I let my housemates know in advance.",
+      "targetKo": "밤늦게 손님이 올 때는 같이 사는 사람에게 미리 말해 두는 게 좋아요.",
+      "promptDe": "Wenn man spät abends Besuch erwartet, sollte man seinen Mitbewohnern vorher Bescheid sagen.",
+      "promptEn": "If you're expecting a guest late at night, it's a good idea to tell your housemates in advance.",
       "distractors": [
         "공용 선반",
         "청소 당번"
       ],
-      "vocabKo": "손님 사전 알림"
+      "vocabKo": "미리 말해 두다"
     },
     {
       "id": "satz_b1_0193",
@@ -13205,14 +13224,14 @@
     {
       "id": "satz_b1_0196",
       "level": "b1",
-      "targetKo": "밤에는 문을 살며시 닫아요.",
+      "targetKo": "밤에는 살며시 문을 닫아요.",
       "promptDe": "Nachts schließe ich die Tür leise.",
       "promptEn": "At night I close the door quietly.",
       "distractors": [
         "공용 선반",
         "청소 당번"
       ],
-      "vocabKo": "문 닫힘"
+      "vocabKo": "문을 닫다"
     },
     {
       "id": "satz_b1_0197",
@@ -13596,7 +13615,7 @@
         "봉사 시간",
         "배정표"
       ],
-      "vocabKo": "인수 메모"
+      "vocabKo": "인계 메모"
     },
     {
       "id": "satz_b1_0229",
@@ -13752,7 +13771,7 @@
         "학부모 면담",
         "알림장"
       ],
-      "vocabKo": "가정 통신"
+      "vocabKo": "가정통신문"
     },
     {
       "id": "satz_b1_0242",
@@ -14021,14 +14040,14 @@
     {
       "id": "satz_b1_0264",
       "level": "b1",
-      "targetKo": "숙소 예약을 다음 날짜로 옮길 수 있는지 저녁에 답해 주기로 했어요.",
-      "promptDe": "Man wollte mir am Abend mitteilen, ob sich die Unterkunftsbuchung verschieben lässt.",
-      "promptEn": "They said they'd let me know in the evening whether I could move my accommodation booking to a later date.",
+      "targetKo": "숙소 예약을 변경해서 하루 늦게 묵을 수 있는지 물어봤어요.",
+      "promptDe": "Ich habe gefragt, ob ich die Unterkunft umbuchen kann, um einen Tag später dort zu übernachten.",
+      "promptEn": "I asked whether I could change my booking to stay at the accommodation a day later.",
       "distractors": [
         "일정 변경",
         "환불 규정"
       ],
-      "vocabKo": "숙소 이월"
+      "vocabKo": "숙소 예약을 변경하다"
     },
     {
       "id": "satz_b1_0265",
@@ -17412,7 +17431,7 @@
       "id": "satz_c2_0161",
       "level": "c2",
       "targetKo": "보존 예외를 적용할 때는 남겨 두는 자료와 보존 이유를 구체적으로 밝혀야 한다.",
-      "promptDe": "Bei einer Ausnahme von der Löschung muss konkret angegeben werden, welche Daten aufbewahrt werden und warum.",
+      "promptDe": "Werden Daten ausnahmsweise aufbewahrt, muss konkret angegeben werden, welche Daten behalten werden und warum.",
       "promptEn": "When a retention exception applies, the data being kept and the reasons for retaining it must be specified.",
       "distractors": [
         "동의 철회",
@@ -17826,7 +17845,10 @@
         "안녕하세요",
         "안녕"
       ],
-      "vocabKo": "매일"
+      "vocabKo": "매일",
+      "acceptedOrders": [
+        "매일 아침 저는 운동해요."
+      ]
     },
     {
       "id": "satz_a1_0277",
@@ -19637,14 +19659,14 @@
     {
       "id": "satz_a1_0299",
       "level": "a1",
-      "targetKo": "우리 팀 화이팅!",
+      "targetKo": "우리 팀 파이팅!",
       "promptDe": "Auf geht's, unser Team!",
       "promptEn": "Let's go, team!",
       "distractors": [
         "안녕하세요",
         "안녕"
       ],
-      "vocabKo": "화이팅"
+      "vocabKo": "파이팅"
     },
     {
       "id": "satz_a1_0300",
@@ -25846,7 +25868,7 @@
       "level": "c2",
       "targetKo": "검침기 오작동으로 평소 요금의 세 배가 청구되어 이용자가 재검토를 요청했다.",
       "promptDe": "Wegen einer Fehlfunktion des Zählers wurde das Dreifache des üblichen Betrags berechnet, woraufhin die betroffene Person eine Überprüfung beantragte.",
-      "promptEn": "Because the meter malfunctioned, I was billed three times the usual amount.",
+      "promptEn": "When a faulty meter resulted in a bill three times higher than usual, the customer requested a review.",
       "distractors": [
         "구제를",
         "처분이"
@@ -25894,7 +25916,7 @@
       "level": "c2",
       "targetKo": "재검토가 기존 점수를 반복해서 확인하는 데 그친다면 실질적인 오류 교정은 어렵다.",
       "promptDe": "Beschränkt sich eine Nachprüfung auf die Bestätigung des bisherigen Punktwerts, werden Fehler kaum tatsächlich korrigiert.",
-      "promptEn": "If the same system carries out the review again, it is only a formality.",
+      "promptEn": "If a review merely confirms the existing score, it is unlikely to correct errors in practice.",
       "distractors": [
         "통보를",
         "유예가"
@@ -26049,8 +26071,8 @@
       "id": "satz_c2_0192",
       "level": "c2",
       "targetKo": "같은 위반에 서로 다른 제재가 내려진다면 기준 적용의 일관성을 점검해야 한다.",
-      "promptDe": "Wenn dieselbe Handlung zu unterschiedlichen Ergebnissen führt, sind die Entscheidungen inkonsistent.",
-      "promptEn": "If the same action leads to different outcomes, the decisions are inconsistent.",
+      "promptDe": "Werden für denselben Verstoß unterschiedliche Sanktionen verhängt, muss geprüft werden, ob die Kriterien einheitlich angewandt werden.",
+      "promptEn": "If the same violation draws different sanctions, we need to check whether the criteria are being applied consistently.",
       "distractors": [
         "적발이",
         "항변을"
@@ -26098,7 +26120,7 @@
       "level": "c2",
       "targetKo": "새 제재 기준의 소급 적용을 논할 때는 이전에 안내한 규칙과의 차이를 고려해야 한다.",
       "promptDe": "Wird eine rückwirkende Anwendung neuer Sanktionskriterien erwogen, müssen die Unterschiede zu den zuvor mitgeteilten Regeln berücksichtigt werden.",
-      "promptEn": "Applying the new standard retroactively undermines trust.",
+      "promptEn": "When considering whether to apply new sanction criteria retroactively, we need to consider how they differ from the rules previously announced.",
       "distractors": [
         "항변이",
         "오탐을"
@@ -26265,8 +26287,8 @@
       "id": "satz_c2_0210",
       "level": "c2",
       "targetKo": "한 장면만 보고 단정하기는 이릅니다.",
-      "promptDe": "Bevor man sich anhand einer einzigen Szene ein festes Urteil über den Charakter einer Figur bildet, muss man auch ihr späteres Verhalten betrachten.",
-      "promptEn": "Before drawing a firm conclusion about a character's personality from a single scene, it is necessary to consider how they behave later on.",
+      "promptDe": "Nach einer einzigen Szene ist es noch zu früh für ein abschließendes Urteil.",
+      "promptEn": "It is too soon to draw a firm conclusion from a single scene.",
       "distractors": [
         "각색이",
         "재구성을"
@@ -26326,7 +26348,7 @@
       "level": "c2",
       "targetKo": "다수의 지지를 근거로 삼는 정당화는 주장 자체의 타당성을 입증하지 못한다.",
       "promptDe": "Eine Rechtfertigung durch die Zustimmung einer Mehrheit belegt nicht, dass die Behauptung selbst stichhaltig ist.",
-      "promptEn": "A justification based on sheer scale will not hold up for long.",
+      "promptEn": "A justification based on majority support does not establish that the claim itself is valid.",
       "distractors": [
         "배제가",
         "잣대를"
@@ -26349,8 +26371,8 @@
       "id": "satz_c2_0217",
       "level": "c2",
       "targetKo": "반대 의견을 내기 어려운 상황에서 나타난 동조를 실제 합의와 구분해야 한다.",
-      "promptDe": "Wenn niemand widerspricht, kann bloße Zustimmung wie eine eigene Meinung wirken.",
-      "promptEn": "When nobody objects, going along with others can look like having an opinion of your own.",
+      "promptDe": "Fällt es schwer, Widerspruch zu äußern, muss man zwischen bloßer Anpassung und tatsächlicher Einigkeit unterscheiden.",
+      "promptEn": "When people find it hard to voice an objection, their conformity needs to be distinguished from genuine agreement.",
       "distractors": [
         "담론이",
         "호명을"
@@ -28212,7 +28234,7 @@
     {
       "id": "satz_a1_0333",
       "level": "a1",
-      "targetKo": "결제 뒤에 영수증 확인을 해요.",
+      "targetKo": "결제 후에 영수증을 확인해요.",
       "promptDe": "Nach der Zahlung prüfe ich den Kassenbon.",
       "promptEn": "I check the receipt after paying.",
       "vocabKo": "영수증 확인",
@@ -28742,9 +28764,9 @@
     {
       "id": "satz_a1_0341",
       "level": "a1",
-      "targetKo": "한국 사람이 정말 친절해요.",
-      "promptDe": "Die Menschen in Korea sind wirklich freundlich.",
-      "promptEn": "People in Korea are really friendly.",
+      "targetKo": "이 사람은 정말 친절해요.",
+      "promptDe": "Diese Person ist wirklich freundlich.",
+      "promptEn": "This person is really kind.",
       "vocabKo": "사람",
       "distractors": [
         "학교",
@@ -29185,7 +29207,10 @@
         "락커",
         "인분"
       ],
-      "courseUnitId": "a2_06_study_work"
+      "courseUnitId": "a2_06_study_work",
+      "acceptedOrders": [
+        "지금 저는 대학교 2학년이에요."
+      ]
     },
     {
       "id": "satz_a2_0470",
@@ -31706,7 +31731,7 @@
       "level": "a1",
       "targetKo": "볼펜으로 이름을 써요.",
       "promptDe": "Ich schreibe meinen Namen mit dem Kugelschreiber.",
-      "promptEn": "I write my name with the pen.",
+      "promptEn": "I write my name with a ballpoint pen.",
       "distractors": [
         "기숙사",
         "사무실"
@@ -32899,7 +32924,14 @@
       ],
       "vocabKo": "피아노",
       "sourceVocabId": "vocab_a1_0676",
-      "courseUnitId": "a1_11_titles_relationships"
+      "courseUnitId": "a1_11_titles_relationships",
+      "acceptedOrders": [
+        "매일 저는 피아노를 쳐요.",
+        "저는 피아노를 매일 쳐요.",
+        "피아노를 저는 매일 쳐요.",
+        "피아노를 매일 저는 쳐요.",
+        "매일 피아노를 저는 쳐요."
+      ]
     },
     {
       "id": "satz_a1_0592",
@@ -33011,7 +33043,10 @@
       ],
       "vocabKo": "운동",
       "sourceVocabId": "vocab_a1_0684",
-      "courseUnitId": "a1_04_order_request_object"
+      "courseUnitId": "a1_04_order_request_object",
+      "acceptedOrders": [
+        "매일 저는 운동해요."
+      ]
     },
     {
       "id": "satz_a1_0600",
@@ -33221,7 +33256,11 @@
       ],
       "vocabKo": "시작",
       "sourceVocabId": "vocab_a1_0699",
-      "courseUnitId": "a1_15_first_class_work"
+      "courseUnitId": "a1_15_first_class_work",
+      "acceptedOrders": [
+        "지금 저는 일을 시작해요.",
+        "저는 일을 지금 시작해요."
+      ]
     },
     {
       "id": "satz_a1_0615",
@@ -33249,7 +33288,11 @@
       ],
       "vocabKo": "글",
       "sourceVocabId": "vocab_a1_0701",
-      "courseUnitId": "a1_15_first_class_work"
+      "courseUnitId": "a1_15_first_class_work",
+      "acceptedOrders": [
+        "매일 저는 글을 써요.",
+        "저는 글을 매일 써요."
+      ]
     },
     {
       "id": "satz_a1_0617",
@@ -34177,7 +34220,10 @@
       ],
       "vocabKo": "한가하다",
       "sourceVocabId": "vocab_a1_0766",
-      "courseUnitId": "a1_09_home_daily_life"
+      "courseUnitId": "a1_09_home_daily_life",
+      "acceptedOrders": [
+        "오늘 저는 한가해요."
+      ]
     },
     {
       "id": "satz_a1_0682",
@@ -34463,7 +34509,11 @@
       "level": "a1",
       "promptDe": "Am Morgen esse ich Brot. Und ich trinke Kaffee.",
       "promptEn": "In the morning I eat bread. And I drink coffee.",
-      "courseUnitId": "a1_13_register_switching"
+      "courseUnitId": "a1_13_register_switching",
+      "acceptedOrders": [
+        "아침에 저는 빵을 먹어요. 그리고 커피를 마셔요.",
+        "저는 빵을 아침에 먹어요. 그리고 커피를 마셔요."
+      ]
     },
     {
       "id": "satz_a1_0702",
@@ -35987,8 +36037,8 @@
         "지갑으로"
       ],
       "level": "a2",
-      "promptDe": "Von hier sind es drei Stationen mit der U-Bahn.",
-      "promptEn": "It's three stops from here by subway.",
+      "promptDe": "Von hier sind es drei Stationen mit der elektrischen Stadtbahn.",
+      "promptEn": "It’s three stops from here by electric train.",
       "courseUnitId": "a2_07_travel_repair"
     },
     {

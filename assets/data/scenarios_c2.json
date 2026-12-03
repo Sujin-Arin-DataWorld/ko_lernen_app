@@ -460,7 +460,7 @@
           "korean": "가게 입장에서는 로봇 회사든 운영 업체든 한 곳에서 빨리 보상받고 싶습니다.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Für unser Geschäft möchte ich schnell eine Entschädigung erhalten, unabhängig davon, welches Unternehmen intern verantwortlich ist.",
+            "de": "Für unser Geschäft zählt, dass wir rasch von einer einzigen Stelle entschädigt werden, ob das nun der Roboterhersteller oder der Betreiber ist.",
             "en": "As the shop owner, I want prompt compensation from one place, regardless of who is responsible internally."
           }
         },
@@ -528,7 +528,7 @@
         {
           "speaker": "resident",
           "ko": "가게 입장에서는 로봇 회사든 운영 업체든 한 곳에서 빨리 보상받고 싶습니다.",
-          "de": "Für unser Geschäft möchte ich schnell eine Entschädigung erhalten, unabhängig davon, welches Unternehmen intern verantwortlich ist.",
+          "de": "Für unser Geschäft zählt, dass wir rasch von einer einzigen Stelle entschädigt werden, ob das nun der Roboterhersteller oder der Betreiber ist.",
           "en": "As the shop owner, I want prompt compensation from one place, regardless of who is responsible internally."
         },
         {
@@ -576,7 +576,7 @@
             "audioKo": "가게 입장에서는 로봇 회사든 운영 업체든 한 곳에서 빨리 보상받고 싶습니다.",
             "options": [
               {
-                "de": "Für unser Geschäft möchte ich schnell eine Entschädigung erhalten, unabhängig davon, welches Unternehmen intern verantwortlich ist.",
+                "de": "Für unser Geschäft zählt, dass wir rasch von einer einzigen Stelle entschädigt werden, ob das nun der Roboterhersteller oder der Betreiber ist.",
                 "en": "As the shop owner, I want prompt compensation from one place, regardless of who is responsible internally."
               },
               {
@@ -2773,7 +2773,7 @@
           "korean": "‘기관은 유출을 확인했고 접근을 차단했다’처럼 확인된 조치는 능동태로 쓰면 됩니다.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Bestätigte Handlungen können aktiv stehen: „Die Institution bestätigte den Vorfall und sperrte den Zugang.“",
+            "de": "Bestätigte Handlungen lassen sich im Aktiv formulieren, etwa so: „Die Institution hat das Datenleck bestätigt und den Zugang gesperrt.“",
             "en": "State confirmed actions actively: 'The institution confirmed the leak and blocked access.'"
           }
         },
@@ -2833,7 +2833,7 @@
         {
           "speaker": "user",
           "ko": "‘기관은 유출을 확인했고 접근을 차단했다’처럼 확인된 조치는 능동태로 쓰면 됩니다.",
-          "de": "Bestätigte Handlungen können aktiv stehen: „Die Institution bestätigte den Vorfall und sperrte den Zugang.“",
+          "de": "Bestätigte Handlungen lassen sich im Aktiv formulieren, etwa so: „Die Institution hat das Datenleck bestätigt und den Zugang gesperrt.“",
           "en": "State confirmed actions actively: 'The institution confirmed the leak and blocked access.'"
         },
         {
@@ -2902,7 +2902,7 @@
           "data": {
             "targetKo": "‘기관은 유출을 확인했고 접근을 차단했다’처럼 확인된 조치는 능동태로 쓰면 됩니다.",
             "audioKo": "‘기관은 유출을 확인했고 접근을 차단했다’처럼 확인된 조치는 능동태로 쓰면 됩니다.",
-            "promptDe": "Bestätigte Handlungen können aktiv stehen: „Die Institution bestätigte den Vorfall und sperrte den Zugang.“",
+            "promptDe": "Bestätigte Handlungen lassen sich im Aktiv formulieren, etwa so: „Die Institution hat das Datenleck bestätigt und den Zugang gesperrt.“",
             "promptEn": "State confirmed actions actively: 'The institution confirmed the leak and blocked access.'",
             "distractors": [
               "아직 개인 책임자를 확정하지 못했으니 ‘자료 유출이 발생했다’고 쓰는 게 안전합니다.",
@@ -4329,8 +4329,8 @@
             "concept_c2_relationship_narratives"
           ],
           "data": {
-            "promptDe": "Hier ist überall Lachen.",
-            "promptEn": "This place is full of laughter.",
+            "promptDe": "Hier hört man doch überall Leute lachen.",
+            "promptEn": "You can hear people laughing everywhere here, can’t you?",
             "options": [
               {
                 "ko": "여기는 웃음이 가득하잖아."
@@ -5470,19 +5470,19 @@
             "options": [
               {
                 "de": "Ich finde, die Bedeutung eines Werks umfasst nicht nur meine Absicht, sondern auch den Prozess, den das Publikum mitgestaltet.",
-                "en": "I think the meaning of a work includes not just my intention but also the process the audience builds."
+                "en": "I think the meaning of a work includes not just my intention, but also the way the audience participates in creating that meaning."
               },
               {
-                "de": "Die Bedeutung des Werks ist bereits vollständig festgelegt.",
-                "en": "The meaning of the work is already completely fixed."
+                "de": "Ich glaube, das ist keine Fehldeutung, sondern eine offene Interpretation.",
+                "en": "I don't think that's a misreading. I think it's an open interpretation."
               },
               {
-                "de": "Das Publikum darf das Werk gar nicht interpretieren.",
-                "en": "The audience isn't allowed to interpret the work at all."
+                "de": "Trotzdem könnte die gesellschaftliche Botschaft ohne Erklärung überhaupt nicht ankommen.",
+                "en": "Even so, without an explanation the social message might not come across at all."
               },
               {
-                "de": "Meine Absicht spielt für die Bedeutung keine Rolle.",
-                "en": "My intention plays no role in the meaning at all."
+                "de": "Ich finde, man kann diese Absicht nicht auf eine einzige Kennzahl zur Besucherbeteiligung reduzieren.",
+                "en": "I don't think that intent can be reduced to a single visitor-engagement number."
               }
             ],
             "correctIndex": 0
@@ -5657,8 +5657,8 @@
         {
           "speaker": "official",
           "ko": "네. 청구의 종류와 손해 및 상대방을 안 시점 등을 확인해야 판단할 수 있습니다.",
-          "de": "Ja. Wir müssen unter anderem klären, um welchen Anspruch es geht und wann Sie vom Schaden und der verantwortlichen Person erfahren haben.",
-          "en": "Yes. We need to establish the type of claim and when you learned of the harm and the responsible party before assessing it."
+          "de": "Ja. Dafür müssen wir unter anderem klären, um welche Art von Anspruch es geht und wann Sie vom Schaden und von der Identität der Gegenseite erfahren haben.",
+          "en": "Yes. Before we can assess it, we need to establish what kind of claim it is and when you learned of the harm and the identity of the other party, among other things."
         },
         {
           "speaker": "user",
@@ -5669,8 +5669,8 @@
         {
           "speaker": "official",
           "ko": "진단서가 남아 있었기에 망정이지, 당시 상태를 확인할 자료가 없을 뻔했네요.",
-          "de": "Gut, dass Sie es aufgehoben haben. Sonst hätten wir womöglich keinen Beleg für Ihren damaligen Zustand.",
-          "en": "It's fortunate you kept it; otherwise we might have had no record of your condition at the time."
+          "de": "Gut, dass das ärztliche Attest noch da ist. Sonst hätten wir womöglich keinen Beleg dafür, wie es Ihnen damals ging.",
+          "en": "It's a good thing the medical certificate is still available. Otherwise, we might have had no record of your condition at the time."
         },
         {
           "speaker": "user",
@@ -5693,20 +5693,20 @@
             "audioKo": "네. 청구의 종류와 손해 및 상대방을 안 시점 등을 확인해야 판단할 수 있습니다.",
             "options": [
               {
-                "de": "Ja. Wir müssen unter anderem klären, um welchen Anspruch es geht und wann Sie vom Schaden und der verantwortlichen Person erfahren haben.",
-                "en": "Yes. We need to establish the type of claim and when you learned of the harm and the responsible party before assessing it."
+                "de": "Ja. Dafür müssen wir unter anderem klären, um welche Art von Anspruch es geht und wann Sie vom Schaden und von der Identität der Gegenseite erfahren haben.",
+                "en": "Yes. Before we can assess it, we need to establish what kind of claim it is and when you learned of the harm and the identity of the other party, among other things."
               },
               {
-                "de": "Nein, für diesen Fall gibt es keine Ausnahme.",
-                "en": "No, there's no exception for this case."
+                "de": "Allein weil der Unfall drei Jahre zurückliegt, lässt sich nicht sagen, dass der Anspruch verjährt ist.",
+                "en": "We can't conclude that the claim is time-barred simply because the accident was three years ago."
               },
               {
-                "de": "Die Frist beginnt immer erst nach zehn Jahren.",
-                "en": "The period always starts only after ten years."
+                "de": "Ich habe an dem Tag ein ärztliches Attest bekommen. Könnte es helfen, die damaligen Umstände zu belegen?",
+                "en": "I got a medical certificate that day. Could it help establish what happened then?"
               },
               {
-                "de": "Der Anspruch kann niemals mehr geltend gemacht werden.",
-                "en": "The claim can never be asserted again."
+                "de": "Sammeln Sie die Unterlagen und lassen Sie die Möglichkeit eines Anspruchs rechtlich prüfen.",
+                "en": "Gather the records and ask a legal professional to assess whether you can bring the claim."
               }
             ],
             "correctIndex": 0
@@ -5716,8 +5716,8 @@
           "id": "quest_c2_w10_limitation_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Gut, dass Sie das Attest aufgehoben haben. Sonst hätten wir womöglich keinen Beleg für Ihren damaligen Zustand.",
-            "promptEn": "It's fortunate you kept the certificate; otherwise we might have had no record of your condition at the time.",
+            "promptDe": "Gut, dass das ärztliche Attest noch da ist. Sonst hätten wir womöglich keinen Beleg dafür, wie es Ihnen damals ging.",
+            "promptEn": "It's a good thing the medical certificate is still available. Otherwise, we might have had no record of your condition at the time.",
             "options": [
               {
                 "ko": "진단서가 남아 있었기에 망정이지, 당시 상태를 확인할 자료가 없을 뻔했네요."
@@ -6401,7 +6401,7 @@
           "type": "uebersetzen",
           "data": {
             "promptDe": "Bei der Prüfung hat sich gezeigt, dass es bei einer Warnmeldung geblieben ist.",
-            "promptEn": "On checking, it turned out things stopped at sending a warning message.",
+            "promptEn": "When I checked, I found that only a warning message had been sent.",
             "options": [
               {
                 "ko": "확인해 보니 경고 메시지를 보내는 데 그친 상태였습니다."

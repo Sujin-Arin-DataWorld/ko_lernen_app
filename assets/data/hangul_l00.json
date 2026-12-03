@@ -2222,7 +2222,7 @@
           {
             "id": "L00.G.name1",
             "displayKo": "이름 __________________",
-            "sampleAnswerKo": "예시 이름 Maria를 마리아라고 발음하는 학습자 → 마리아. 학습자 자신이 선택한 이름으로 답한다."
+            "sampleAnswerKo": "마리아"
           }
         ],
         "criteria": {

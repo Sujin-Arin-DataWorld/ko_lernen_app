@@ -4871,7 +4871,7 @@
             "audioKo": "따뜻한 걸로 드릴까요, 아이스로 드릴까요?",
             "options": [
               {
-                "de": "Möchten Sie ihn warm oder als Eiskaffee?",
+                "de": "Möchten Sie Ihren Americano heiß oder auf Eis?",
                 "en": "Would you like it hot or iced?"
               },
               {
@@ -5109,8 +5109,8 @@
                 "en": "Sorry, I didn't quite catch that."
               },
               {
-                "de": "Okay. Nehmen Sie es morgens, mittags und abends.",
-                "en": "Okay. Take it in the morning, at noon, and in the evening."
+                "de": "Vor oder nach dem Essen?",
+                "en": "Before or after meals?"
               },
               {
                 "de": "Nehmen Sie es nach dem Essen.",

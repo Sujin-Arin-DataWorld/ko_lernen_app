@@ -6,7 +6,7 @@ KP01:speaking:01,65603d14721371dda9c8ee6129feb8e18654d1ea259fd1f5e438617da7503da
 KP01:reading:02,07f46c33a51cf74b8156f3ab67ce5e235f97239257c8942000c3878a164cbb4d,L04.U04,교실과 도서관 표지,review_mission
 KP01:listening:02,b1e5d3e3dae90084e61f72b6f1e16daeb2c341ceb1800b109edf024ba85c7e2d,L01.U01,달·딸·탈과 이름의 끝소리,adapt_scene
 KP01:writing:02,8d3ab559f9e055fdf66db4078b65825933a1d737445b53c92c02a8986e89a1ab,L01.U01,필수·선택·모르는 정보,adapt_scene
-KP01:listening:03,628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1,L01.U10,첫 만남에서 다시 묻고 확인하기,review_mission
+KP01:listening:03,0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e,L01.U10,첫 만남에서 다시 묻고 확인하기,review_mission
 KP01:speaking:02,9dcd454e30a38b5c92d6e8330044b6ae5d4307fc477ef0f6192c91acfda61fa1,L02.U07,이름 소리와 소개 대화,review_mission
 KP02:listening:01,dc01421708e1c7e4d96d97003cfdf6030647e54296a1c18d76c08406afbc3427,L01.U09,출발과 도착 안내 듣기,review_mission
 KP02:reading:01,8a4fb730f5c98097f0ffe1d304bc5b6be87e0edd5730bfe32f467c85b089c7bb,L01.U09,시간표로 방문 시간 정하기,review_mission
@@ -106,7 +106,7 @@ KP13:reading:02,d7ca94cd6df49fc792d1531ddf1239fc33c0792ee7c9286b904fa5cb18bf5f28
 KP13:writing:01,15e5b93f2d64403d304c1427e619f792574ff4955a3600c17fc7553addda85d5,L06.U04,두 출처 요약과 확인 절차 설명,review_mission
 KP13:speaking:01,b2d201f952f1f5b72eddfb13e460dff3cca9ce114aa3c501f1cd45686c818e46,L06.U04,출처와 확신을 보존해 전달,review_mission
 KP13:speaking:02,8dd68a552219289880c892432a5caed0bd9ca4d8d3070764500ab84534c021b1,L06.U04,출처별 소식을 청중에게 요약 발표,review_mission
-KP14:listening:01,1fc590f2b92963bbdbca6a3fbda5a8404fc93da7a9e26a39066566160a39b5ff,L08.U04,자료 설명의 정의·자격·수단,review_mission
+KP14:listening:01,935aacea2ba969c54149aa5c76ad82a252910e631c2cd5ad13368b576e7b81f9,L08.U04,자료 설명의 정의·자격·수단,review_mission
 KP14:reading:01,da66cb945dd2cb97be35e99bcb8137286b84f18e3789b150c48a72d75943babf,L08.U04,보고서의 표와 실행 조건,review_mission
 KP14:reading:02,64708ef1ef26de382fc9a160c7eed164363a315d8ebe42b84ac895ef75157b9d,L08.U04,약관의 정의·예외·책임,adapt_scene
 KP14:writing:01,03b527e56adcbc7f920d0068197c56232ca3ecacf40d46b8f4f595095cc37e24,L08.U04,자료를 정의하고 제안하는 보고서,review_mission
@@ -115,7 +115,7 @@ KP15:listening:01,97c3a4bf02779976772283201522ab829be5b67925153f57ffe395002945a8
 KP15:reading:01,a3674f369eddc52aa0420b1004dfad41751d808ccf5a32b9d2c384d6556693e5,L07.U05,기사와 보고서의 주장 대조,review_mission
 KP15:writing:01,2a75dd79bb4aebe69b8064b6bf643bff16d619444f50671b36f8157ba68978c0,L08.U04,같은 사실의 보고서와 격식 이메일,review_mission
 KP15:speaking:01,479729f52133b98a3797bb757a2acf6424e9c0a09dc4844a79fdf9eb7a952c0a,L07.U05,영향과 미확인 책임을 구분해 보고,review_mission
-KP16:listening:01,7de5cfffe133ef1a4b4dbe68b0e1c873ca6b2c96972dffbfa7333c2aadb5051e,L08.U04,정원·시간·공개 조건의 협의,review_mission
+KP16:listening:01,e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f,L08.U04,정원·시간·공개 조건의 협의,review_mission
 KP16:reading:01,b409c5a2aa720e3e178a2d1999d0850b5769a1aad16bcede1889e77f3e2245cd,L08.U04,약관의 제한과 의견문의 양보,adapt_scene
 KP16:writing:01,6111a5b913394af6539ea81b44a06a69ea6ac5065420ae4f8ff365b7fc48c546,L08.U04,조건을 바꿔도 모순 없는 의견문,adapt_scene
 KP16:speaking:01,222ad896512a93af92ee04421e9baf1d3c6d972c25b9a15b45fd7b4ca388e05e,L08.U04,상충하는 조건의 협의와 회의 정리,review_mission

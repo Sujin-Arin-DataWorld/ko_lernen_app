@@ -54,5 +54,13 @@
         "en": "Yes, that was nongak. Daniel, it sounds like you've seen performances like this before."
       }
     }
+  },
+  "listening.b2.b2_maya_daniel_pansori_promo_clip.response": {
+    "sourceSha256": "b138e76c2e6cfb9e4b63a1310f06b34caf47ac898efaf654ea98bbf44f489a78",
+    "prompt": {
+      "ko": "다음 판소리 공연에도 가자는 제안을 받아들이고, 그때는 추임새도 직접 해 보겠다고 하세요.",
+      "de": "Nimm die Einladung zur nächsten Pansori-Aufführung an und sage, dass du dann selbst einen ermunternden Zuruf ausprobieren möchtest.",
+      "en": "Accept the invitation to the next pansori performance and say you want to try calling out encouragement yourself."
+    }
   }
 }

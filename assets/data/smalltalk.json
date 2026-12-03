@@ -442,7 +442,7 @@
       "followUp": {
         "turnKind": "reaction",
         "ko": "많이 바쁘시군요. 잠깐 쉬었다 하세요.",
-        "de": "Sie haben wirklich viel zu tun. Machen Sie zwischendurch eine kurze Pause.",
+        "de": "Du hast wirklich viel zu tun. Gönn dir zwischendurch eine kurze Pause.",
         "en": "You really do have a lot on. Take a short break when you can."
       }
     },
@@ -741,7 +741,7 @@
       "followUp": {
         "turnKind": "reaction",
         "ko": "맛있는 커피로 시작하셨네요.",
-        "de": "Sie haben den Tag also mit einem guten Kaffee begonnen.",
+        "de": "Du hast den Tag also mit einem guten Kaffee begonnen.",
         "en": "So you started the day with a good coffee."
       }
     },
@@ -861,7 +861,7 @@
       "en": "There's been nothing good to watch lately. Got any recommendations?",
       "reply": {
         "ko": "잔잔한 드라마를 좋아하시면 ‘나의 해방일지’는 어때요?",
-        "de": "Wenn Sie ruhige Serien mögen, wie wäre es mit „My Liberation Notes“?",
+        "de": "Wenn du ruhige Serien magst, wie wäre es mit „My Liberation Notes“?",
         "en": "If you like quiet dramas, how about My Liberation Notes?"
       },
       "relationshipContext": "peer",
@@ -2129,7 +2129,7 @@
       "followUp": {
         "turnKind": "reaction",
         "ko": "저도 한번 볼게요.",
-        "de": "Ich schaue es mir auch mal an.",
+        "de": "Den schaue ich mir auch mal an.",
         "en": "I'll give it a watch, too."
       }
     },
@@ -2923,7 +2923,7 @@
       "en": "Who's your bias (favorite member)?",
       "reply": {
         "ko": "저는 메인보컬이 최애예요.",
-        "de": "Mir gefällt die Hauptstimme der Gruppe am besten.",
+        "de": "Mein Bias ist die Person, die in der Gruppe den Hauptgesang übernimmt.",
         "en": "My bias is the main vocalist."
       },
       "relationshipContext": "peer",
@@ -4204,7 +4204,7 @@
         {
           "turnKind": "question",
           "ko": "교통카드를 충전할 수 있는 곳이 어디예요?",
-          "de": "Wo kann ich meine Fahrkarte aufladen?",
+          "de": "Wo kann ich Guthaben auf meine Nahverkehrskarte laden?",
           "en": "Where can I top up my transit card?"
         }
       ],
@@ -4629,7 +4629,7 @@
         {
           "turnKind": "question",
           "ko": "환불할 수 있어요?",
-          "de": "Kann ich es zurückgeben?",
+          "de": "Kann ich mein Geld zurückbekommen?",
           "en": "Can I get a refund?"
         }
       ],
@@ -5312,7 +5312,7 @@
       "kind": "question",
       "ko": "삼계탕하고 비빔밥 주세요.",
       "de": "Einmal Samgyetang und einmal Bibimbap bitte.",
-      "en": "We'll have samgyetang and bibimbap please.",
+      "en": "Samgyetang and bibimbap, please.",
       "relationshipContext": "service",
       "safeAlternativeQuestions": [
         {
@@ -6669,9 +6669,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "두 곳을 비교하면 빠진 맥락도 보일 수 있겠네요.",
-        "de": "Im Vergleich könnte auch der fehlende Kontext sichtbar werden.",
-        "en": "Comparing two sources may reveal missing context."
+        "ko": "그럼 저도 공유하기 전에 원문에서 날짜와 앞뒤 내용을 확인해 볼게요.",
+        "de": "Dann schaue ich mir vor dem Teilen auch das Datum und den Zusammenhang im Original an.",
+        "en": "Then before I share it, I’ll check the date and context in the original too."
       }
     },
     {
@@ -6874,7 +6874,7 @@
         "turnKind": "reaction",
         "ko": "사용자 눈높이에서 보면 붙일 자리가 달라질 수 있겠어요.",
         "de": "Aus Sicht der Nutzer könnte sich ein besserer Platz ergeben.",
-        "en": "Looking at it from the user's path may reveal a better location."
+        "en": "Seeing it from the perspective of someone walking past might help us find a better spot for the sign."
       }
     },
     {
@@ -6953,8 +6953,8 @@
         {
           "turnKind": "question",
           "ko": "대신 다음 주에 검토만 도울 수 있다고 제안할까요?",
-          "de": "Sollen wir anbieten, nächste Woche nur bei der Prüfung zu helfen?",
-          "en": "Could you offer just to help with reviewing it next week instead?"
+          "de": "Soll ich stattdessen anbieten, nächste Woche bei der Durchsicht zu helfen?",
+          "en": "Should I offer to help just with the review next week instead?"
         }
       ],
       "followUp": {
@@ -8286,9 +8286,9 @@
         }
       ],
       "followUp": {
-        "ko": "편한 곳을 알려 주시면 거기에 놓을게요.",
-        "de": "Sagen Sie mir einfach, wo er stehen soll, dann stelle ich ihn dort ab.",
-        "en": "Just let me know where you'd like it and I'll put it there.",
+        "ko": "네, 식탁에 놓을게요.",
+        "de": "Gut, ich stelle ihn auf den Esstisch.",
+        "en": "Okay, I'll put it on the dining table.",
         "turnKind": "reaction"
       }
     },
@@ -8976,9 +8976,9 @@
         }
       ],
       "followUp": {
-        "ko": "오늘 아침은 좀 쌀쌀하네요.",
-        "de": "Heute Morgen ist es etwas kühl.",
-        "en": "It's a little chilly this morning.",
+        "ko": "네, 감사합니다. 잘 먹겠습니다.",
+        "de": "Sehr gern, danke für das Frühstück.",
+        "en": "I'd love to. Thank you for breakfast.",
         "turnKind": "reaction"
       }
     },
@@ -10326,9 +10326,9 @@
         }
       ],
       "followUp": {
-        "ko": "이름을 불러 달라는 제 뜻부터 이야기해 봐야겠네요.",
-        "de": "Dann sollte ich zuerst sagen, dass ich mit meinem Namen angesprochen werden möchte.",
-        "en": "Then I should start by saying that I would like to be addressed by my name.",
+        "ko": "그렇게 불러 주시면, 가족 안에서 제 이름도 함께 기억될 것 같아요.",
+        "de": "Wenn Sie mich so ansprechen, bleibt der Familie, glaube ich, auch mein Name im Gedächtnis.",
+        "en": "If you call me by my name, I think that's something the family will remember about me, too.",
         "turnKind": "reaction"
       }
     },
@@ -10817,9 +10817,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그 숫자가 없으면 실제로 구제가 되는지 판단하기 어렵죠.",
-        "de": "Ohne diese Zahl lässt sich schwer beurteilen, ob tatsächlich Abhilfe geschaffen wird.",
-        "en": "Without that figure, it's hard to judge whether people actually get redress."
+        "ko": "실제로 이의가 받아들여진 사례도 있는지 봐야겠네요.",
+        "de": "Dann sollten wir uns ansehen, ob Einsprüche tatsächlich schon Erfolg hatten.",
+        "en": "Then we should look at whether any appeals have actually succeeded."
       }
     },
     {
@@ -10952,9 +10952,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그때가 제일 몰릴 텐데 걱정이네요.",
-        "de": "Gerade dann dürfte am meisten Arbeit anfallen. Das macht mir Sorgen.",
-        "en": "That's probably when the workload is heaviest, so I'm worried."
+        "ko": "두 분이서 맡으시면 컴백 때 일이 몰려서 힘드시겠어요.",
+        "de": "Wenn ihr nur zu zweit seid, habt ihr bei einem Comeback bestimmt alle Hände voll zu tun.",
+        "en": "With just the two of you, you must have your hands full when the group makes a comeback."
       }
     },
     {
@@ -10975,9 +10975,9 @@
         }
       ],
       "followUp": {
-        "ko": "시험 기간에 감당할 수 있는지도 함께 봐야겠네요.",
-        "de": "Dann sollten wir auch prüfen, ob das Pensum während der Prüfungszeit zu schaffen ist.",
-        "en": "Then we should also check whether the workload is manageable during exams.",
+        "ko": "그럼 한 주에 무리 없이 맡을 수 있는 양부터 정해 봐야겠네요.",
+        "de": "Dann sollten wir zuerst festlegen, wie viel wir pro Woche gut schaffen.",
+        "en": "Then we should first agree on how much work we can comfortably take on each week.",
         "turnKind": "reaction"
       }
     },
@@ -11082,9 +11082,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "한 명한테라도 알려 두면 확실히 낫죠.",
-        "de": "Auch nur eine Person zu informieren hilft spürbar.",
-        "en": "Telling even one person clearly helps."
+        "ko": "익숙한 장소로 정하면 첫 만남이 좀 더 편하겠네요.",
+        "de": "An einem vertrauten Ort fühlst du dich beim ersten Treffen wohl etwas wohler.",
+        "en": "Picking somewhere familiar might make a first meeting feel a little easier."
       }
     },
     {
@@ -13720,7 +13720,7 @@
       "reply": {
         "ko": "여기서는 같은 도로와 시간대에서 사람이 운전할 때의 사고율과 비교했어요.",
         "de": "Hier wurde mit der Unfallrate menschlicher Fahrer auf denselben Straßen zu denselben Tageszeiten verglichen.",
-        "en": "Here the comparison was with crashes involving human drivers on the same roads at the same times of day."
+        "en": "Here we compared the crash rate with the rate for human drivers on the same roads at the same times of day."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -14511,7 +14511,7 @@
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
         {
-          "ko": "주거와 교육에 참여할 수 있는 조건도 지표에 들어가나요?",
+          "ko": "주거를 확보하고 교육에 참여할 수 있는 조건도 지표에 들어가나요?",
           "de": "Berücksichtigen die Kennzahlen auch den Zugang zu Wohnen und Bildung?",
           "en": "Do the measures include access to housing and education too?",
           "turnKind": "question"
@@ -15031,9 +15031,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "발도 좀 쉬자.",
-        "de": "Dann können sich unsere Füße auch kurz erholen.",
-        "en": "Let's give our feet a rest too."
+        "ko": "앉으니까 발이 좀 편하다.",
+        "de": "Im Sitzen geht es meinen Füßen schon besser.",
+        "en": "My feet feel better now that we're sitting."
       },
       "reply": {
         "ko": "응, 잠깐 앉자.",
@@ -15653,9 +15653,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "아니, 너무 웃기게 나와서 나는 안 뽑고 싶어.",
-        "de": "Nein, ich sehe darauf so komisch aus, dass ich es lieber nicht ausdrucken möchte.",
-        "en": "No, I look so funny that I don't want a print."
+        "ko": "표정이 그대로 찍혀서 볼 때마다 웃음이 나겠다.",
+        "de": "Das Foto hat genau unsere Gesichter in dem Moment erwischt. Bestimmt muss ich jedes Mal lachen, wenn ich es sehe.",
+        "en": "It caught our faces just as they were. I bet I’ll laugh every time I look at it."
       }
     },
     {
@@ -15918,9 +15918,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "오늘은 스트레스와 목소리를 맞바꾼 셈이네.",
-        "de": "Dann hast du heute wohl Stress gegen Stimme eingetauscht.",
-        "en": "I guess you traded your stress for your voice today."
+        "ko": "스트레스는 날렸는데 목소리까지 날아갔네.",
+        "de": "Den Stress bist du los, aber deine Stimme offenbar auch.",
+        "en": "Sounds like you lost the stress and your voice along with it."
       }
     },
     {
@@ -16139,9 +16139,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "나는 첫 번째 내리막에서 소리 지를 때였어.",
-        "de": "Bei mir war es der Schrei beim ersten Gefälle.",
-        "en": "For me, it was screaming on the first drop."
+        "ko": "나도 첫 번째 내리막에서 소리 지르고 나니까 속이 시원했어.",
+        "de": "Mir ging es genauso. Nach dem Schrei bei der ersten Abfahrt fühlte ich mich richtig befreit.",
+        "en": "Same here. Screaming on that first drop felt like such a release."
       }
     },
     {

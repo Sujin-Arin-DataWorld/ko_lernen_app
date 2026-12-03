@@ -411,13 +411,6 @@
       },
       "humanApprovalClaim": false
     },
-    "vocab_a1_0212": {
-      "rules": [
-        "R8"
-      ],
-      "textSha256": "31c8889be4b83341c183c60e3d17b34cdefd38e8b2355489c7e88ff5c61076ee",
-      "reason": "Darf ich mich zuerst vorstellen? is the German conventional introduction formula. Korean and English announce the same self-introduction; the punctuation difference does not create a separate permission authority."
-    },
     "vocab_a1_0249": {
       "rules": [
         "R4"
@@ -1027,24 +1020,6 @@
       "reviewedBy": "Codex",
       "reviewedOn": "2026-12-03"
     },
-    "vocab_a2_0294": {
-      "rules": [
-        "R3"
-      ],
-      "textSha256": "b8ecf18bf30e8c9a5f69012e3011c8b0d67b7111c22a47877478a0cd699a85b4",
-      "reason": "The speaker compares flavours of songpyeon and says which filling they like best.",
-      "reviewedBy": "Codex",
-      "reviewedOn": "2026-12-03"
-    },
-    "vocab_a1_0329": {
-      "rules": [
-        "R3"
-      ],
-      "textSha256": "a43332c3b34352375ac1d4dbe1eec6a81b37d8e49bc3e17f3e0a9780825a2b54",
-      "reason": "처방전 없이 expresses the target meaning in natural Korean. The speaker asks a pharmacist about a particular medicine.",
-      "reviewedBy": "Codex",
-      "reviewedOn": "2026-12-03"
-    },
     "vocab_a1_0386": {
       "rules": [
         "R4"
@@ -1087,6 +1062,15 @@
       ],
       "textSha256": "c871f40a9d8bb4a0e2c16a76b583ecd42294b427bd983e78bf8df760af6bd792",
       "reason": "The German version gives city center, friend, movie and weekend. Gender-neutral wording uses more words.",
+      "reviewedBy": "Codex",
+      "reviewedOn": "2026-12-03"
+    },
+    "vocab_a1_0593": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "ed1df2ca8ca43544e381c39d874128a953c673b58c31ecec9d02a47b6a114763",
+      "reason": "The instrumental particle in 볼펜으로 is expressed by with a ballpoint pen. English also supplies the subject and a possessive for 이름을. Both translations describe writing one’s name with a pen.",
       "reviewedBy": "Codex",
       "reviewedOn": "2026-12-03"
     }

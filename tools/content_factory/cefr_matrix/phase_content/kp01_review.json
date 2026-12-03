@@ -406,7 +406,7 @@
     },
     {
       "taskId": "KP01:listening:03",
-      "sha256": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+      "sha256": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -415,7 +415,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "연습 대화의 모음 끝 직업 의사에 예요를 적용해 의사예요로 수정했다. 회사원이에요 및 인물·관계·방 번호·정답과 KO/EN/DE 안내는 직접 재확인했다. 2026-11-24 Claude 재검수(KO/EN/DE·정답 기준 대조, 원 검수 Astra): 교재 이름 민수→캐스트 현우, 조사·말끝 오류와 상황 어색함 수정, 정답·오답 판정 불변. 2026-11-25 Claude 재검수(KO/EN/DE·정답 기준 대조, 원 검수 Astra): 같은 반 학습자 호칭 동료→반 친구/친구(KP02·KP03과 통일), 정답·오답 판정 불변. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "연습 대화의 모음 끝 직업 의사에 예요를 적용해 의사예요로 수정했다. 회사원이에요 및 인물·관계·방 번호·정답과 KO/EN/DE 안내는 직접 재확인했다. 2026-11-24 Claude 재검수(KO/EN/DE·정답 기준 대조, 원 검수 Astra): 교재 이름 민수→캐스트 현우, 조사·말끝 오류와 상황 어색함 수정, 정답·오답 판정 불변. 2026-11-25 Claude 재검수(KO/EN/DE·정답 기준 대조, 원 검수 Astra): 같은 반 학습자 호칭 동료→반 친구/친구(KP02·KP03과 통일), 정답·오답 판정 불변. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-03 Codex: 교실 재확인 두 문항의 오답을 발화된 방 번호와 구별할 수 있는 실제 형식의 번호로 교체했다."
     },
     {
       "taskId": "KP01:speaking:02",

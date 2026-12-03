@@ -62,6 +62,7 @@ audits on its own.
 from __future__ import annotations
 
 import csv
+import re
 from collections import defaultdict
 from pathlib import Path
 from typing import Iterable, Optional
@@ -420,6 +421,25 @@ def uses_legacy_waiver(cloze_id, distractors):
     """Only legacy sets made entirely of bare forms use the historical rule."""
     return ((cloze_id in PREDICATE_SLOT_WAIVER or cloze_id in OPEN_SLOT_WAIVER)
             and all(waived_distractor_ok(word, cloze_id) for word in distractors))
+
+
+_NOUN_PARTICLE_AFTER_BLANK = re.compile(
+    r"＿＿＿(?:에서|에게|한테|으로|부터|까지|마다|처럼|보다|[은는이가을를과와의에도로])(?=\s|$|[.,?!])"
+)
+
+
+def dictionary_predicates_in_noun_slot(sentence, answer, distractors, vocab):
+    if not _NOUN_PARTICLE_AFTER_BLANK.search(sentence):
+        return []
+    # In 사양하다 + 가 the last two syllables form the connective -다가.
+    if answer.endswith("다") and vocab.pos_of(answer) != "Nomen":
+        return []
+    misplaced = []
+    for option in distractors:
+        parts_of_speech = {r["pos_de"] for r in vocab.by_word.get(option, [])}
+        if option.endswith("다") and parts_of_speech and parts_of_speech <= {"Verb", "Adjektiv"}:
+            misplaced.append(option)
+    return misplaced
 
 
 def check_d3_pos_form(

@@ -2910,7 +2910,7 @@
               "kind": "choice",
               "skill": "reading",
               "prompt": {
-                "ko": "세 글자가 모여 어떤 몸의 부분을 나타내나요? 맞는 칸을 고르고 소리 내어 읽으세요.",
+                "ko": "세 자모를 한 칸에 모아 쓰면 어떤 낱말이 되나요? 몸의 한 부분을 가리키는 말을 고르고 소리 내어 읽으세요.",
                 "de": "Welchen Körperteil bezeichnet das Wort aus diesen drei Buchstaben? Wähle den passenden Silbenblock und lies ihn laut.",
                 "en": "Which body part do these three letters spell? Choose the matching block and read it aloud."
               },
@@ -5175,7 +5175,7 @@
               "en": "Say the name you want to use, then write it in Hangul on a paper name tag. Point to the name you wrote and read it aloud again."
             },
             "sourceKo": "이름 __________________",
-            "modelKo": "예시 이름 Maria를 마리아라고 발음하는 학습자 → 마리아. 학습자 자신이 선택한 이름으로 답한다.",
+            "modelKo": "마리아",
             "feedback": {
               "ko": "이름을 천천히 말하고 음절마다 한 칸을 짚어 보세요. 평소 부르는 소리와 맞는지 확인하세요.",
               "de": "Sprich den Namen langsam und zeig für jede Silbe auf einen Block. Passt das zur Aussprache, die du verwendest?",
@@ -5688,7 +5688,7 @@
           "lesson": {
             "ko": "책을 읽어요.\n\n‘책을 읽어요’에서 책은 읽는 대상이에요. 받침으로 끝나는 말 뒤에는 ‘을’을, 모음으로 끝나는 말 뒤에는 ‘를’을 붙여요. ‘커피를 마셔요’처럼요.\n\n지금 뭐 해요?\n\n영화를 봐요.",
             "de": "책을 읽어요.\n\nIn 책을 읽어요 liest jemand ein Buch. Den Gegenstand der Handlung markiert nach einem Endkonsonanten 을, nach einem Vokal 를 wie in 커피를 마셔요.\n\n지금 뭐 해요?\nWas machst du gerade?\n\n영화를 봐요.\nIch schaue einen Film.",
-            "en": "책을 읽어요.\n\nIn 책을 읽어요 someone reads a book. Mark the object with 을 after a final consonant and 를 after a vowel, as in 커피를 마셔요.\n\n지금 뭐 해요?\nWhat are you doing right now?\n\n영화를 봐요.\nI watch a movie."
+            "en": "책을 읽어요.\n\nIn 책을 읽어요 someone reads a book. Mark the object with 을 after a final consonant and 를 after a vowel, as in 커피를 마셔요.\n\n지금 뭐 해요?\nWhat are you doing right now?\n\n영화를 봐요.\nI’m watching a movie."
           },
           "lessonAudio": [
             {
@@ -5713,7 +5713,7 @@
               "level": "a1",
               "targetKo": "영화를 봐요.",
               "promptDe": "Ich schaue einen Film.",
-              "promptEn": "I watch a movie.",
+              "promptEn": "I’m watching a movie.",
               "distractors": [],
               "vocabKo": ""
             }
@@ -6894,7 +6894,7 @@
           "lesson": {
             "ko": "수업이 아홉 시부터 열두 시까지예요.\n\n부터는 시작, 까지는 끝을 나타내요. 아홉 시부터 열두 시까지는 아홉 시에 시작해서 열두 시에 끝나는 시간이에요.\n\n오늘 무슨 요일이에요?",
             "de": "수업이 아홉 시부터 열두 시까지예요.\n\n부터 markiert den Anfang, 까지 das Ende. 아홉 시부터 열두 시까지 bedeutet „von neun bis zwölf Uhr“.\n\n오늘 무슨 요일이에요?\nWelcher Wochentag ist heute?",
-            "en": "수업이 아홉 시부터 열두 시까지예요.\n\n부터 marks a start and 까지 an end. 아홉 시부터 열두 시까지 means “from nine to twelve.”\n\n오늘 무슨 요일이에요?\nWhat day of the week is it?"
+            "en": "수업이 아홉 시부터 열두 시까지예요.\n\n부터 marks a start and 까지 an end. 아홉 시부터 열두 시까지 means “from nine to twelve.”\n\n오늘 무슨 요일이에요?\nWhat day of the week is it today?"
           },
           "lessonAudio": [
             {
@@ -6910,7 +6910,7 @@
               "level": "a1",
               "targetKo": "오늘 무슨 요일이에요?",
               "promptDe": "Welcher Wochentag ist heute?",
-              "promptEn": "What day of the week is it?",
+              "promptEn": "What day of the week is it today?",
               "distractors": [],
               "vocabKo": ""
             }
@@ -6923,7 +6923,7 @@
               "answer": "오늘",
               "fullKo": "오늘 무슨 요일이에요?",
               "de": "Welcher Wochentag ist heute?",
-              "en": "What day of the week is it?",
+              "en": "What day of the week is it today?",
               "distractors": [
                 "내일",
                 "어제"
@@ -12189,7 +12189,7 @@
                 "en": "Propose the new time first to a friend and then to a teacher. Add a reply in each role and record both short dialogues."
               },
               "sourceKo": "소피: 아린아, 내일 두 시에 도서관 앞에서 보는 거 맞지?\n아린: 응. 그런데 두 시에는 못 갈 것 같아. 세 시는 어때?\n소피: 좋아. 장소는 그대로 하자.",
-              "modelKo": "친구: 소피야, 내일 세 시에 도서관 앞에서 볼까? / 응, 좋아. 거기서 봐.\n선생님께: 선생님, 내일 세 시에 도서관 앞에서 뵐 수 있을까요? / 네, 그때 봐요.",
+              "modelKo": "친구: 소피야, 내일 두 시 말고 세 시에 도서관 앞에서 볼까? / 응, 좋아. 거기서 봐.\n선생님께: 선생님, 내일 두 시로 약속했는데 세 시에 도서관 앞에서 뵐 수 있을까요? / 네, 그때 봐요.",
               "feedback": {
                 "ko": "녹음을 다시 듣고 지시에서 요구한 내용을 청자가 알아들을 수 있는지 확인하세요. 예시는 가능한 답 하나예요.",
                 "de": "Hör deine Aufnahme an. Kann jemand beim Zuhören die geforderten Punkte erkennen? Das Beispiel zeigt eine Möglichkeit.",
@@ -13795,7 +13795,7 @@
           },
           "lesson": {
             "ko": "친구가 같이 팝업 스토어에 가자고 했어요.\n\n-다고 해요로 들은 소식을 전하고, -자고 했어요로 함께하자는 제안을 전해요. 누가 무엇을 제안했는지 밝혀 주세요.\n\n그 가수가 다음 달에 서울에서 공연한다고 해요.",
-            "de": "친구가 같이 팝업 스토어에 가자고 했어요.\n\n-다고 해요 gibt eine Nachricht weiter. -자고 했어요 gibt den Vorschlag wieder, etwas gemeinsam zu tun. Nenne die Person, von der er stammt.\n\n그 가수가 다음 달에 서울에서 공연한다고 해요.\nIch habe gehört, dass die Person, die singt, nächsten Monat in Seoul auftritt.",
+            "de": "친구가 같이 팝업 스토어에 가자고 했어요.\n\n-다고 해요 gibt eine Nachricht weiter. -자고 했어요 gibt den Vorschlag wieder, etwas gemeinsam zu tun. Nenne die Person, von der er stammt.\n\n그 가수가 다음 달에 서울에서 공연한다고 해요.\nIch habe gehört, dass der Sänger oder die Sängerin nächsten Monat in Seoul auftritt.",
             "en": "친구가 같이 팝업 스토어에 가자고 했어요.\n\n-다고 해요 passes on a report. -자고 했어요 reports a suggestion to do something together. Say who made it.\n\n그 가수가 다음 달에 서울에서 공연한다고 해요.\nI hear that singer is performing in Seoul next month."
           },
           "lessonAudio": [
@@ -13811,12 +13811,13 @@
               "id": "L06.U04.satz.expression",
               "level": "b1",
               "targetKo": "그 가수가 다음 달에 서울에서 공연한다고 해요.",
-              "promptDe": "Ich habe gehört, dass die Person, die singt, nächsten Monat in Seoul auftritt.",
+              "promptDe": "Ich habe gehört, dass der Sänger oder die Sängerin nächsten Monat in Seoul auftritt.",
               "promptEn": "I hear that singer is performing in Seoul next month.",
               "distractors": [],
               "vocabKo": "",
               "acceptedOrders": [
-                "다음 달에 그 가수가 서울에서 공연한다고 해요."
+                "다음 달에 그 가수가 서울에서 공연한다고 해요.",
+                "그 가수가 서울에서 다음 달에 공연한다고 해요."
               ]
             }
           ],
@@ -13827,7 +13828,7 @@
               "sentenceKo": "그 가수가 다음 달에 ＿＿＿ 공연한다고 해요.",
               "answer": "서울에서",
               "fullKo": "그 가수가 다음 달에 서울에서 공연한다고 해요.",
-              "de": "Ich habe gehört, dass die Person, die singt, nächsten Monat in Seoul auftritt.",
+              "de": "Ich habe gehört, dass der Sänger oder die Sängerin nächsten Monat in Seoul auftritt.",
               "en": "I hear that singer is performing in Seoul next month.",
               "distractors": [
                 "부산에서",
@@ -14292,7 +14293,7 @@
                 "en": "Record advice for Hyeonu using a condition and a reason. If you have a listener, hide the screen and compare the proposal and reason they heard."
               },
               "sourceKo": "고민 게시판 · 현우\n한국어 모임에서 내가 말할 때마다 한 친구가 문장을 끝까지 고쳐 줘요. 도움은 되는데 요즘엔 입을 열기가 어려워요. 이제 모임을 그만둘까요?",
-              "modelKo": "친구가 말을 끝낼 때까지 기다려 주면 좋겠다고 해 봐요. 틀릴 때마다 고치면 말하기가 더 어려워지니까요.",
+              "modelKo": "친구에게 “내가 말을 다 한 다음에 고쳐 줄래?” 하고 부탁해 보세요. 말을 끝내기도 전에 자꾸 고치면 입을 열기가 더 어려워지니까요.",
               "feedback": {
                 "ko": "녹음을 다시 듣고 지시에서 요구한 내용을 청자가 알아들을 수 있는지 확인하세요. 예시는 가능한 답 하나예요.",
                 "de": "Hör deine Aufnahme an. Kann jemand beim Zuhören die geforderten Punkte erkennen? Das Beispiel zeigt eine Möglichkeit.",
@@ -14350,7 +14351,8 @@
               "distractors": [],
               "vocabKo": "",
               "acceptedOrders": [
-                "한번 한국으로 여행을 가 보지 그래요?"
+                "한번 한국으로 여행을 가 보지 그래요?",
+                "한국으로 한번 여행을 가 보지 그래요?"
               ]
             }
           ],
@@ -14832,7 +14834,7 @@
                 "en": "Read the column. State the main proposal and the writer’s purpose separately. Support the purpose with an example from the text."
               },
               "sourceKo": "소피의 모임 칼럼\n지난주 모임에서 한 분이 사진을 올린 뒤에야 사진 속 친구에게 괜찮은지 물었다. 친구는 불편해 보였지만 분위기를 깨뜨릴까 봐 아무 말도 못 했다고 한다. 나는 아무리 바쁘더라도 올리기 전에 먼저 물어보기로 했다.",
-              "modelKo": "사진을 올리고 나서 물으면 거절하기 어려운 사람이 있으니 올리기 전에 당사자에게 물어보자는 글이다. 친구가 불편했어도 아무 말도 못 했다는 사례가 제안의 이유다.",
+              "modelKo": "글쓴이는 사진을 올리기 전에 당사자에게 먼저 물어보자고 제안한다. 이미 사진이 올라가면 싫어도 거절하기 어렵다는 걸 모임 사람들에게 알리고 싶어서다. 사진 속 친구도 분위기를 깨뜨릴까 봐 아무 말도 못 했다고 한다.",
               "feedback": {
                 "ko": "원문에서 판단의 근거가 된 표현을 찾아 예시와 대조하세요. 같은 근거를 자기 말로 설명해도 돼요.",
                 "de": "Finde die Belege im Text und vergleiche sie mit dem Beispiel. Du kannst dieselben Belege in eigenen Worten erklären.",
@@ -14995,7 +14997,7 @@
                 "en": "Classify the texts as explanation, argument and short narrative. State the limitation in ①, the reason in ② and a feeling you infer from the last scene in ③."
               },
               "sourceKo": "① 연습 기록은 발표할 때마다 어디서 말을 멈췄는지 적는 표다. 기록을 쌓으면 긴장하는 부분을 찾을 수 있지만, 듣는 사람이 어땠는지는 알기 어렵다.\n② 발표 뒤에는 서로 잘 들린 문장을 한 줄씩 적어 주자. 말한 사람의 기록만으로는 청중의 경험을 알 수 없기 때문이다.\n③ 첫날엔 맨 앞 의자만 바라보았다. 오늘은 고개를 들었다. 맨 뒤에서, 누군가 웃으며 고개를 끄덕였다.",
-              "modelKo": "①은 기록표의 기능과 한계를 설명한다. ②는 청중이 바로 피드백을 쓰자고 제안하고 이유를 든다. ③은 화자의 시선이 넓어지는 장면으로 긴장이 풀린 변화를 보여 준다.",
+              "modelKo": "①은 설명이다. 기록표에서는 내가 멈춘 곳을 찾을 수 있지만 청중에게 어떻게 들렸는지는 알기 어렵다. ②는 주장이다. 발표자 혼자 쓴 기록에는 청중의 경험이 빠지니, 청중도 잘 들린 문장을 한 줄씩 적자는 것이다. ③은 짧은 이야기다. 앞 의자만 보던 화자가 고개를 들어 맨 뒤 사람의 미소까지 알아본 데서 긴장이 조금 풀렸다고 짐작했다.",
               "feedback": {
                 "ko": "원문에서 판단의 근거가 된 표현을 찾아 예시와 대조하세요. 같은 근거를 자기 말로 설명해도 돼요.",
                 "de": "Finde die Belege im Text und vergleiche sie mit dem Beispiel. Du kannst dieselben Belege in eigenen Worten erklären.",
@@ -15558,7 +15560,10 @@
               "promptDe": "Früher habe ich die Wäsche nach dem Abnehmen einfach auf einen Stuhl gestapelt.",
               "promptEn": "I used to take the laundry down and just pile it on a chair.",
               "distractors": [],
-              "vocabKo": ""
+              "vocabKo": "",
+              "acceptedOrders": [
+                "예전에는 빨래를 걷으면 그냥 의자에 쌓아 뒀어."
+              ]
             }
           ],
           "clozeGame": [
@@ -16889,7 +16894,10 @@
               "promptDe": "Auch nach der Neuinstallation der App kann ich mich nicht anmelden.",
               "promptEn": "Even after reinstalling the app, I still can’t log in.",
               "distractors": [],
-              "vocabKo": ""
+              "vocabKo": "",
+              "acceptedOrders": [
+                "다시 앱을 설치하고도 로그인이 안 돼요."
+              ]
             }
           ],
           "clozeGame": [
@@ -17586,7 +17594,10 @@
               "promptDe": "Laut der Umfrage bei der Infoveranstaltung legten zwölf der zwanzig Befragten mehr Wert auf Lernmöglichkeiten als auf das Gehalt.",
               "promptEn": "According to the survey at the information session, twelve of the twenty respondents gave learning opportunities priority over salary.",
               "distractors": [],
-              "vocabKo": ""
+              "vocabKo": "",
+              "acceptedOrders": [
+                "설명회 설문에 따르면 응답자 스무 명 중 열두 명이 배울 기회를 연봉보다 우선했다."
+              ]
             }
           ],
           "clozeGame": [
@@ -18959,7 +18970,8 @@
               "distractors": [],
               "vocabKo": "",
               "acceptedOrders": [
-                "버려진 재료로 작가는 새로운 형태를 만들어 냈다."
+                "버려진 재료로 작가는 새로운 형태를 만들어 냈다.",
+                "작가는 새로운 형태를 버려진 재료로 만들어 냈다."
               ]
             }
           ],
@@ -19412,15 +19424,15 @@
                 "en": "What usage pattern underlies the promise to save two months’ fees? Test it against Hyeonu’s records and Maria’s account."
               },
               "sourceKo": "가계부 모임 게시판\n현우: ‘일 년치를 한꺼번에 내면 한 달씩 낼 때보다 두 달치 싸다’는 문구를 보고 결제했어요. 그런데 제 가계부를 보니 그 서비스를 실제로 쓴 달은 지난 일 년 중 넉 달이더라고요.\n마리아: 저는 매달 써요. 둘 다 같은 광고를 봤어도 아낄 수 있는 금액은 다르겠네요.\n현우가 함께 올린 가계부 메모: 연간 이용권 결제. 지난 일 년에 이용한 달은 2월, 3월, 7월, 9월.",
-              "modelKo": "비교 기준은 열두 달 내내 월 결제하는 경우다. 넉 달만 쓸 현우는 월 결제가 싸고, 매달 쓰는 마리아에게는 광고의 절약액이 맞을 수 있다.",
+              "modelKo": "열두 달 내내 월 결제할 때와 비교한 광고다. 현우는 작년에 쓴 넉 달만 결제했다면 더 쌌다. 매달 쓰는 마리아에게는 광고의 절약액이 맞을 수 있다.",
               "feedback": {
                 "ko": "같은 서비스를 같은 조건으로 비교한다는 전제에서 생각하세요. 광고가 모든 이용자의 실제 지출을 줄인다고 말할 근거는 없어요.",
                 "de": "Vergleiche denselben Dienst zu sonst gleichen Konditionen. Eine tatsächliche Ersparnis für alle lässt sich daraus nicht ableiten.",
                 "en": "Compare the same service on the same terms. The ad doesn’t show that everyone would see actual savings."
               },
               "choices": [
-                "두 달치 절약은 1년 동안 실제로 사용한 달만 골라 결제한 경우와의 비교다. 따라서 넉 달만 쓸 현우도 매달 쓰는 마리아와 같은 금액을 아낄 수 있다.",
-                "비교 기준은 열두 달 내내 월 결제하는 경우다. 넉 달만 쓸 현우는 월 결제가 싸고, 매달 쓰는 마리아에게는 광고의 절약액이 맞을 수 있다.",
+                "두 달치 절약은 1년 동안 실제로 사용한 달만 골라 결제한 경우와의 비교다. 따라서 지난해 넉 달만 쓴 현우도 매달 쓰는 마리아와 같은 금액을 아낄 수 있다.",
+                "열두 달 내내 월 결제할 때와 비교한 광고다. 현우는 작년에 쓴 넉 달만 결제했다면 더 쌌다. 매달 쓰는 마리아에게는 광고의 절약액이 맞을 수 있다.",
                 "두 달치 절약은 열두 달 내내 월 결제할 때와 비교한 값이다. 넉 달만 이용한 현우에게는 연간권이 더 싸고, 매달 쓰는 마리아에게는 월 단위 결제가 더 싸다."
               ],
               "answerIndex": 1,
@@ -20573,14 +20585,14 @@
                 "en": "How did Sophie spend her first month after quitting? Which part of her account helps explain why Christian came to see his question as too narrow?"
               },
               "sourceKo": "",
-              "modelKo": "소피는 여행할 줄 알았는데 첫 달엔 거의 잠만 잤다고 했다. 크리스티안은 퇴사를 후회하는지 물었지만, 소피는 쉰 결정에는 만족했다. 아쉬운 건 그만두기 전에 일을 나눌 수 있는지 묻지 않은 점이었다.",
+              "modelKo": "여행할 줄 알았는데 첫 달엔 거의 잠만 잤다고 했다. 쉰 결정은 잘했다고 본다. 아쉬운 건 그만두기 전 업무 분담을 논의해 보지 않은 점이다.",
               "feedback": {
                 "ko": "첫 달에 하려고 했던 일과 실제로 한 일을 가르세요. 진행자의 첫 질문을 소피의 마지막 대답과 나란히 놓으면 그가 생각을 바꾼 이유가 들려요.",
                 "de": "Unterscheide für den ersten Monat Erwartung und Wirklichkeit. Vergleiche Christians erste Frage mit Sophies letzter Antwort. Was hat er anfangs übersehen?",
                 "en": "Separate what Sophie expected to do that first month from what she actually did. Compare Christian’s first question with her final answer. What had he overlooked?"
               },
               "choices": [
-                "소피는 여행할 줄 알았는데 첫 달엔 거의 잠만 잤다고 했다. 크리스티안은 퇴사를 후회하는지 물었지만, 소피는 쉰 결정에는 만족했다. 아쉬운 건 그만두기 전에 일을 나눌 수 있는지 묻지 않은 점이었다.",
+                "여행할 줄 알았는데 첫 달엔 거의 잠만 잤다고 했다. 쉰 결정은 잘했다고 본다. 아쉬운 건 그만두기 전 업무 분담을 논의해 보지 않은 점이다.",
                 "여행부터 갈 줄 알았던 소피는 첫 달에 곧바로 여행을 떠났다. 쉬었다는 선택은 만족스럽고, 그만두기 전 업무 분담을 논의하지 않은 점만 아쉬웠다.",
                 "소피는 첫 달에 잠을 많이 잤다. 업무를 나눌 방법을 이미 제안해 봤는데도 퇴사한 것이 아쉬워 결국 쉬기로 한 결정 자체를 후회했다."
               ],
@@ -20903,7 +20915,10 @@
               "promptDe": "Steht in der Ankündigung nur „Nachweis fürs heutige Training“, könnte man denken, man müsse ein Foto posten.",
               "promptEn": "If the notice just says “proof you finished today’s workout,” people might think they have to post a photo.",
               "distractors": [],
-              "vocabKo": ""
+              "vocabKo": "",
+              "acceptedOrders": [
+                "‘오운완 인증’이라고만 쓰다가는 꼭 사진을 올려야 한다는 오해를 살 수도 있다."
+              ]
             }
           ],
           "clozeGame": [
@@ -21246,7 +21261,7 @@
                 "en": "How many degrees did the temperature drop in each cup? Which answer separates the measurements from what would still need to be checked to explain them?"
               },
               "sourceKo": "생활 과학 교실 실험 노트(가상 관찰값)\n같은 방에 같은 모양의 컵 두 개를 두고 같은 양의 따뜻한 물을 부었다. 처음 온도는 둘 다 60도였다. 15분 뒤 뚜껑을 덮은 컵은 52도, 열린 컵은 46도였다. 물이 줄어든 양과 컵 바깥의 온도는 재지 않았다.",
-              "modelKo": "덮은 컵은 8도, 열린 컵은 14도 내려 이 조건에서는 덮은 쪽이 덜 식었다. 물의 양을 재지 않아 증발량 차이는 알 수 없다.",
+              "modelKo": "덮은 컵은 8도, 열린 컵은 14도 내려 이 조건에서는 덮은 쪽이 덜 식었다. 각 컵에서 줄어든 물의 양을 재지 않아 증발량 차이는 알 수 없다.",
               "feedback": {
                 "ko": "마지막 온도와 하락 폭은 달라요. 두 측정값만으로 열이 빠져나간 경로별 몫을 나눌 수는 없어요.",
                 "de": "Endtemperatur und Temperaturabfall sind verschieden. Aus den zwei Werten lassen sich die einzelnen Wege des Wärmeverlusts nicht beziffern.",
@@ -21255,7 +21270,7 @@
               "choices": [
                 "덮은 컵은 14도, 열린 컵은 8도 내려가 덮은 쪽이 더 빨리 식었다. 물이 줄어든 양을 따로 재지 않아 증발의 몫은 알 수 없다.",
                 "덮은 컵은 8도, 열린 컵은 14도 내려가 덮은 쪽이 덜 식었다. 물이 줄어든 양도 따로 쟀으므로 6도 차이가 전부 증발 때문이라고 확인할 수 있다.",
-                "덮은 컵은 8도, 열린 컵은 14도 내려 이 조건에서는 덮은 쪽이 덜 식었다. 물의 양을 재지 않아 증발량 차이는 알 수 없다."
+                "덮은 컵은 8도, 열린 컵은 14도 내려 이 조건에서는 덮은 쪽이 덜 식었다. 각 컵에서 줄어든 물의 양을 재지 않아 증발량 차이는 알 수 없다."
               ],
               "answerIndex": 2,
               "role": "recall"
@@ -21671,7 +21686,7 @@
           },
           "lesson": {
             "ko": "공부를 할라치면 꼭 알림이 울린다.\n\n-을라치면은 어떤 일을 막 하려는 순간 되풀이되는 상황을 그려요. 미루기 직전에 무엇을 하며 거기서 어떤 보상을 얻는지 보세요.\n\n억지로 할 바에야 차라리 계획을 다시 세우는 게 낫다.",
-            "de": "공부를 할라치면 꼭 알림이 울린다.\n\n-을라치면 schildert hier, was sich beim Ansetzen zu einer Tätigkeit wiederholt. Suche die unmittelbare Belohnung des Ausweichens.\n\n억지로 할 바에야 차라리 계획을 다시 세우는 게 낫다.\nStatt sich dazu zu zwingen, sollte man den Plan lieber noch einmal überdenken.",
+            "de": "공부를 할라치면 꼭 알림이 울린다.\n\n-을라치면 schildert hier, was sich beim Ansetzen zu einer Tätigkeit wiederholt. Suche die unmittelbare Belohnung des Ausweichens.\n\n억지로 할 바에야 차라리 계획을 다시 세우는 게 낫다.\nStatt dich dazu zu zwingen, solltest du deinen Plan lieber neu aufstellen.",
             "en": "공부를 할라치면 꼭 알림이 울린다.\n\n-을라치면 describes what repeatedly happens just as someone starts a task. Look for an immediate reward that keeps the avoidance going.\n\n억지로 할 바에야 차라리 계획을 다시 세우는 게 낫다.\nIf it means forcing yourself to do it, you’d be better off revising your plan."
           },
           "lessonAudio": [
@@ -21687,7 +21702,7 @@
               "id": "L11.U02.satz.expression",
               "level": "c2",
               "targetKo": "억지로 할 바에야 차라리 계획을 다시 세우는 게 낫다.",
-              "promptDe": "Statt sich dazu zu zwingen, sollte man den Plan lieber noch einmal überdenken.",
+              "promptDe": "Statt dich dazu zu zwingen, solltest du deinen Plan lieber neu aufstellen.",
               "promptEn": "If it means forcing yourself to do it, you’d be better off revising your plan.",
               "distractors": [],
               "vocabKo": ""
@@ -21697,14 +21712,14 @@
             {
               "id": "L11.U02.cloze.expression",
               "level": "c2",
-              "sentenceKo": "억지로 할 바에야 차라리 ＿＿＿ 다시 세우는 게 낫다.",
-              "answer": "계획을",
+              "sentenceKo": "＿＿＿ 할 바에야 차라리 계획을 다시 세우는 게 낫다.",
+              "answer": "억지로",
               "fullKo": "억지로 할 바에야 차라리 계획을 다시 세우는 게 낫다.",
-              "de": "Statt sich dazu zu zwingen, sollte man den Plan lieber noch einmal überdenken.",
+              "de": "Statt dich dazu zu zwingen, solltest du deinen Plan lieber neu aufstellen.",
               "en": "If it means forcing yourself to do it, you’d be better off revising your plan.",
               "distractors": [
-                "예산을",
-                "일정을"
+                "기꺼이",
+                "즐겁게"
               ]
             }
           ],
@@ -21978,7 +21993,7 @@
                 "en": "Listen to the interview on automated allocation. Distinguish the question the average can answer from the unresolved individual case, then suggest a review step."
               },
               "sourceKo": "",
-              "modelKo": "전체 평균은 배정 뒤의 대기 시간 변화를 요약하지만 특정인의 대기가 길어진 이유는 밝히지 않는다. 개인별 배정 기록을 열람하고 오류를 정정할 절차가 있는지 확인해야 한다.",
+              "modelKo": "평균 대기 시간이 짧아졌다는 말은 전체의 변화를 요약하지만 특정인의 대기가 길어진 이유는 밝히지 않는다. 개인별 배정 기록을 열람하고 오류를 정정할 절차가 있는지 확인해야 한다.",
               "feedback": {
                 "ko": "다시 듣고 답의 각 부분을 뒷받침하는 말을 찾아보세요. 표현이 달라도 근거가 일치하면 돼요.",
                 "de": "Hör noch einmal hin. Welche Stelle stützt jeweils deine Antwort? Du kannst sie anders formulieren.",
@@ -22631,7 +22646,7 @@
                 "en": "Why do the sources describe different beginnings? Which answer reconciles both accounts and identifies something the evidence can’t settle?"
               },
               "sourceKo": "가상의 동네 생활사 자료: 오래된 시장의 이전\n개장 당시 소식지에는 “예정대로 새 시장의 문을 열었다”고만 적혀 있다. 훗날 인터뷰에서 당시 상인이던 마리아는 “문은 열었건만 단골에게 새 자리를 알리는 데 한참 걸렸다”고 말했다. 다른 상인의 증언이나 그달 매출 기록은 남아 있지 않다.",
-              "modelKo": "소식지는 개장일을, 마리아는 단골이 돌아온 때를 기준으로 삼았다. 문을 열어도 거래가 이어지기까지 시간이 걸린다. 다른 상인도 그랬는지는 모른다.",
+              "modelKo": "소식지는 예정일에 문을 열었다고 전한다. 마리아는 단골에게 새 자리를 알리는 데 시간이 걸렸다고 했다. 다른 가게의 사정은 알 수 없다.",
               "feedback": {
                 "ko": "두 기록을 곧바로 참과 거짓으로 나누지 마세요. 작성 시점과 기록한 대상이 어떻게 다른지 보세요.",
                 "de": "Entscheide nicht vorschnell, welche Quelle „wahr“ ist. Vergleiche Zeitpunkt und Gegenstand der Aussagen.",
@@ -22639,8 +22654,8 @@
               },
               "choices": [
                 "개장 소식지는 단골이 모두 새 점포를 찾아온 때를 시작으로 삼고, 마리아는 공식 행사 날짜를 돌아본다. 다른 상인들의 매출이 얼마나 변했는지는 확인하기 어렵다.",
-                "소식지는 개장일을, 상인의 회고는 단골이 새 점포를 찾은 때를 말하므로 둘은 양립한다. 한 사람의 회고로 다른 모든 점포에서도 같은 기간 거래가 끊겼음을 확인할 수 있다.",
-                "소식지는 개장일을, 마리아는 단골이 돌아온 때를 기준으로 삼았다. 문을 열어도 거래가 이어지기까지 시간이 걸린다. 다른 상인도 그랬는지는 모른다."
+                "소식지는 개장일을, 상인의 회고는 단골에게 새 자리를 알리는 과정을 말하므로 둘은 양립한다. 한 사람의 회고로 다른 모든 점포에서도 같은 기간 거래가 끊겼음을 확인할 수 있다.",
+                "소식지는 예정일에 문을 열었다고 전한다. 마리아는 단골에게 새 자리를 알리는 데 시간이 걸렸다고 했다. 다른 가게의 사정은 알 수 없다."
               ],
               "answerIndex": 2,
               "role": "recall"
@@ -22655,7 +22670,7 @@
                 "en": "Write a label for the local archive. Attribute the contemporary record and later testimony, interpret the move and identify a missing perspective."
               },
               "sourceKo": "가상의 동네 생활사 자료: 오래된 시장의 이전\n개장 당시 소식지에는 “예정대로 새 시장의 문을 열었다”고만 적혀 있다. 훗날 인터뷰에서 당시 상인이던 마리아는 “문은 열었건만 단골에게 새 자리를 알리는 데 한참 걸렸다”고 말했다. 다른 상인의 증언이나 그달 매출 기록은 남아 있지 않다.",
-              "modelKo": "개장 당시 소식지가 남긴 문장은 예정일에 문을 열었다는 한 줄뿐이다. 훗날 상인 마리아는 문은 열었건만 단골이 자리를 찾기까지 시간이 걸렸다고 회고했다. 시장의 이전은 날짜 하나로 끝난 일이 아니었다. 다만 단골과 다른 가게의 경험은 두 기록만으로 들을 수 없다.",
+              "modelKo": "개장 당시 소식지가 남긴 문장은 예정일에 문을 열었다는 한 줄뿐이다. 훗날 상인 마리아는 문은 열었건만 단골에게 새 자리를 알리는 데 한참 걸렸다고 회고했다. 시장의 이전은 날짜 하나로 끝난 일이 아니었다. 다만 단골과 다른 가게의 경험은 두 기록만으로 들을 수 없다.",
               "feedback": {
                 "ko": "전시 문구의 해석을 자료의 말로 돌리지 마세요. 기록과 증언에 각각 무엇을 근거로 했는지 추적할 수 있어야 해요.",
                 "de": "Die Deutung der Ausstellung sollte als solche erkennbar bleiben. Mach nachvollziehbar, was jeweils aus Bericht und Erinnerung stammt.",
@@ -22777,10 +22792,13 @@
               "id": "L11.U08.satz.expression",
               "level": "c2",
               "targetKo": "다음 모임에서도 국적을 막론하고 누구나 익숙한 채소를 가져와 함께 김밥을 싸 보면 어떨까요?",
-              "promptDe": "Wie wäre es, wenn beim nächsten Treffen alle unabhängig von ihrer Nationalität Gemüse mitbringen, das sie von zu Hause kennen, und gemeinsam Gimbap rollen?",
+              "promptDe": "Wie wäre es, wenn beim nächsten Treffen alle unabhängig von ihrer Nationalität Gemüse mitbringen, das sie kennen, und wir gemeinsam Gimbap rollen?",
               "promptEn": "How about inviting everyone at the next gathering, regardless of nationality, to bring vegetables they know and roll gimbap together?",
               "distractors": [],
-              "vocabKo": ""
+              "vocabKo": "",
+              "acceptedOrders": [
+                "다음 모임에서도 국적을 막론하고 누구나 익숙한 채소를 가져와 김밥을 함께 싸 보면 어떨까요?"
+              ]
             }
           ],
           "clozeGame": [
@@ -22790,7 +22808,7 @@
               "sentenceKo": "다음 모임에서도 국적을 막론하고 누구나 익숙한 ＿＿＿ 가져와 함께 김밥을 싸 보면 어떨까요?",
               "answer": "채소를",
               "fullKo": "다음 모임에서도 국적을 막론하고 누구나 익숙한 채소를 가져와 함께 김밥을 싸 보면 어떨까요?",
-              "de": "Wie wäre es, wenn beim nächsten Treffen alle unabhängig von ihrer Nationalität Gemüse mitbringen, das sie von zu Hause kennen, und gemeinsam Gimbap rollen?",
+              "de": "Wie wäre es, wenn beim nächsten Treffen alle unabhängig von ihrer Nationalität Gemüse mitbringen, das sie kennen, und wir gemeinsam Gimbap rollen?",
               "en": "How about inviting everyone at the next gathering, regardless of nationality, to bring vegetables they know and roll gimbap together?",
               "distractors": [
                 "과일을",
@@ -22924,7 +22942,7 @@
                 "en": "With a partner, debate different credit policies. Each person proposes one, checks their understanding of an objection, hears the reply and revises one condition. On your own, record a response to an anticipated objection."
               },
               "sourceKo": "창작 모임의 가상 공모 요강 초안\n‘최종 이미지를 제출한 사람 이름만 전시한다.’ 아린이 소피에게 공개된 밑그림을 바탕으로 작업해도 되는지 물었다. 소피는 좋다고 답하고 밑그림을 건넸다. 아린은 그 선을 바탕으로 AI가 낸 여러 장을 골라 다시 채색했다. 두 사람은 전시에 밑그림을 어떻게 표시할지는 의논하지 않았다.",
-              "modelKo": "저는 밑그림과 최종 선택을 각각 표기하자는 입장입니다. / 표기가 길어지면 관람객이 읽지 않지 않을까요? / 길이가 문제라는 말씀이군요. 작가 이름을 나란히 쓰고 작업 단계는 별도 설명에 적으면 어떨까요? 그렇게 하면 공개 전에 두 사람의 확인을 받을 수 있을까요?",
+              "modelKo": "가: 저는 밑그림과 최종 선택을 누가 맡았는지 작품 옆에 쓰자는 입장입니다. / 나: 저는 두 사람의 이름만 쓰고 싶어요. 설명이 길면 관람객이 그냥 지나가지 않을까요? / 가: 기여를 밝히는 것보다 설명의 길이가 걱정이시라는 말씀이죠? / 나: 네. 자세한 과정은 궁금한 사람이 따로 볼 수 있으면 좋겠어요. / 가: 그러면 작품 옆에는 두 이름과 맡은 일을 한 줄만 쓰고, 작업 과정은 별도 안내에 실읍시다. / 나: 좋아요. 이름만 쓰자는 제 안도 그렇게 바꾸겠습니다. 그 한 줄은 전시 전에 두 사람이 함께 확인하면 어떨까요?",
               "feedback": {
                 "ko": "녹음을 다시 듣고 지시에서 요구한 내용을 청자가 알아들을 수 있는지 확인하세요. 예시는 가능한 답 하나예요.",
                 "de": "Hör deine Aufnahme an. Kann jemand beim Zuhören die geforderten Punkte erkennen? Das Beispiel zeigt eine Möglichkeit.",
@@ -23124,7 +23142,8 @@
               "distractors": [],
               "vocabKo": "",
               "acceptedOrders": [
-                "우리는 말하자면 편리함과 정보를 맞바꾸고 있는 셈이다."
+                "우리는 말하자면 편리함과 정보를 맞바꾸고 있는 셈이다.",
+                "말하자면 우리는 정보를 편리함과 맞바꾸고 있는 셈이다."
               ]
             }
           ],
@@ -23538,8 +23557,8 @@
           "wordExamples": {
             "호칭": {
               "form": "호칭",
-              "de": "호칭 변화만으로 누가 얼마나 자유롭게 반대하게 됐는지, 결정 권한이 실제로 나뉘었는지는 확정하기 어렵다.",
-              "en": "호칭 변화만으로 누가 얼마나 자유롭게 반대하게 됐는지, 결정 권한이 실제로 나뉘었는지는 확정하기 어렵다."
+              "de": "호칭이 바뀐 뒤 다른 사람도 자유롭게 반대하게 됐는지, 결정 권한이 나뉘었는지는 더 살펴야 한다.",
+              "en": "호칭이 바뀐 뒤 다른 사람도 자유롭게 반대하게 됐는지, 결정 권한이 나뉘었는지는 더 살펴야 한다."
             },
             "직함": {
               "form": "직함",
@@ -23548,8 +23567,8 @@
             },
             "이견": {
               "form": "이견을",
-              "de": "아린의 예는 이름에 ‘님’을 붙인 채 이견을 정중히 말할 수 있었음을 보여 준다.",
-              "en": "아린의 예는 이름에 ‘님’을 붙인 채 이견을 정중히 말할 수 있었음을 보여 준다."
+              "de": "‘현우 님’이라고 부르며 이견을 낸 사례는 있지만, 최종안은 전처럼 현우가 확인했다.",
+              "en": "‘현우 님’이라고 부르며 이견을 낸 사례는 있지만, 최종안은 전처럼 현우가 확인했다."
             }
           },
           "objectivePractice": [
@@ -23596,7 +23615,7 @@
                 "en": "Write a cultural observation note on this group’s change of address terms. Connect both experiences with language and authority, a limitation and a follow-up question. Keep your conclusions specific to this group."
               },
               "sourceKo": "",
-              "modelKo": "이 모임은 직함을 이름과 ‘님’으로 바꾸었다. 아린의 사례에서는 이견을 표현할 여지가 넓어진 반면, 현우의 말에서는 최종 확인 권한의 분포가 달라졌는지 불분명하다. 호칭 변화와 의사결정 절차를 구분해 관찰해야 한다. 다음 두 회의에서 제안자와 최종 확인자를 기록하되 참가자 개인의 동의를 먼저 구하자. 실제로 더 다양한 사람이 제안하고 결정에 참여하게 되었는가?",
+              "modelKo": "이 모임은 직함을 이름과 ‘님’으로 바꾸었다. 아린은 새 호칭을 쓰면서 이견을 냈다고 한다. 현우는 최종안이 전처럼 자기 확인을 거쳤다고 했다. 이 사례만으로 다른 사람도 예전보다 자유롭게 말하는지는 알 수 없다. 호칭 변화와 의사결정 절차를 구분해 관찰해야 한다. 다음 두 회의에서 제안자와 최종 확인자를 기록하되 참가자 개인의 동의를 먼저 구하자. 실제로 더 다양한 사람이 제안하고 결정에 참여하게 되었는가?",
               "feedback": {
                 "ko": "글을 다시 읽으며 지시에서 요구한 내용과 연결 표현을 짚어 보세요. 예시와 다른 관점이나 표현도 가능해요.",
                 "de": "Lies deinen Text noch einmal. Markiere die geforderten Inhalte und ihre Verknüpfungen. Auch andere Perspektiven und Formulierungen sind möglich.",
@@ -23636,9 +23655,9 @@
             "코드 전환"
           ],
           "usageNote": {
-            "ko": "-라고 다 … 것은 아니다는 집단 전체에 대한 결론을 제한해요. 상대를 부르는 말과 실제 결정을 내리는 권한은 서로 다른 근거로 살펴요. ‘주어를 높인다’는 말은 그 주어가 가리키는 사람을 높여 말한다는 뜻이에요. ‘선생님께서 오셨어요’에서 높이는 사람은 선생님이에요.",
-            "de": "-라고 다 … 것은 아니다 begrenzt eine Aussage über eine ganze Gruppe. Für die Anrede und die tatsächliche Entscheidungskompetenz brauchst du unterschiedliche Belege. Mit 주어를 높이다 ist die Person gemeint, die das Subjekt bezeichnet. In 선생님께서 오셨어요 gilt der Respekt der Lehrperson.",
-            "en": "-라고 다 … 것은 아니다 limits a general claim. Forms of address and actual decision-making authority call for different evidence. 주어를 높이다 means showing respect to the person the subject refers to. In 선생님께서 오셨어요 the person honored is the teacher."
+            "ko": "-라고 다 … 것은 아니다는 집단 전체에 대한 결론을 제한해요. 상대를 부르는 말과 실제 결정을 내리는 권한은 서로 다른 근거로 살펴요. 주체 높임은 주어가 가리키는 사람을 높여 말하는 방식이에요. ‘선생님께서 오셨어요’에서 높이는 사람은 선생님이에요.",
+            "de": "-라고 다 … 것은 아니다 begrenzt eine Aussage über eine ganze Gruppe. Für die Anrede und die tatsächliche Entscheidungskompetenz brauchst du unterschiedliche Belege. Bei 주체 높임 gilt der Respekt der Person, die das Subjekt bezeichnet. In 선생님께서 오셨어요 gilt der Respekt der Lehrperson.",
+            "en": "-라고 다 … 것은 아니다 limits a general claim. Forms of address and actual decision-making authority call for different evidence. In 주체 높임, the speaker shows respect to the person the subject refers to. In 선생님께서 오셨어요 the person honored is the teacher."
           },
           "title": {
             "ko": "말 속의 사회",
@@ -23646,9 +23665,9 @@
             "en": "Forms of address and decision-making"
           },
           "lesson": {
-            "ko": "선배라고 다 반말을 해도 되는 것은 아니다.\n\n-라고 다 … 것은 아니다는 집단 전체에 대한 결론을 제한해요. 상대를 부르는 말과 실제 결정을 내리는 권한은 서로 다른 근거로 살펴요. ‘주어를 높인다’는 말은 그 주어가 가리키는 사람을 높여 말한다는 뜻이에요. ‘선생님께서 오셨어요’에서 높이는 사람은 선생님이에요.\n\n한국어 높임법에는 듣는 사람을 높이는 상대 높임, 주어를 높이는 주체 높임, 행위가 미치는 대상을 높이는 객체 높임이 있다.",
-            "de": "선배라고 다 반말을 해도 되는 것은 아니다.\n\n-라고 다 … 것은 아니다 begrenzt eine Aussage über eine ganze Gruppe. Für die Anrede und die tatsächliche Entscheidungskompetenz brauchst du unterschiedliche Belege. Mit 주어를 높이다 ist die Person gemeint, die das Subjekt bezeichnet. In 선생님께서 오셨어요 gilt der Respekt der Lehrperson.\n\n한국어 높임법에는 듣는 사람을 높이는 상대 높임, 주어를 높이는 주체 높임, 행위가 미치는 대상을 높이는 객체 높임이 있다.\nIm Koreanischen kann sich die sprachliche Höflichkeit auf das Gegenüber, auf die mit dem Subjekt bezeichnete Person oder auf die Person beziehen, auf die eine Handlung gerichtet ist.",
-            "en": "선배라고 다 반말을 해도 되는 것은 아니다.\n\n-라고 다 … 것은 아니다 limits a general claim. Forms of address and actual decision-making authority call for different evidence. 주어를 높이다 means showing respect to the person the subject refers to. In 선생님께서 오셨어요 the person honored is the teacher.\n\n한국어 높임법에는 듣는 사람을 높이는 상대 높임, 주어를 높이는 주체 높임, 행위가 미치는 대상을 높이는 객체 높임이 있다.\nIn Korean, honorifics can show respect to the listener, to the person the subject refers to, or to the person towards whom an action is directed."
+            "ko": "선배라고 다 반말을 해도 되는 것은 아니다.\n\n-라고 다 … 것은 아니다는 집단 전체에 대한 결론을 제한해요. 상대를 부르는 말과 실제 결정을 내리는 권한은 서로 다른 근거로 살펴요. 주체 높임은 주어가 가리키는 사람을 높여 말하는 방식이에요. ‘선생님께서 오셨어요’에서 높이는 사람은 선생님이에요.\n\n한국어 높임법에는 듣는 사람을 높이는 상대 높임, 주어가 가리키는 사람을 높이는 주체 높임, 행위가 미치는 대상을 높이는 객체 높임이 있다.",
+            "de": "선배라고 다 반말을 해도 되는 것은 아니다.\n\n-라고 다 … 것은 아니다 begrenzt eine Aussage über eine ganze Gruppe. Für die Anrede und die tatsächliche Entscheidungskompetenz brauchst du unterschiedliche Belege. Bei 주체 높임 gilt der Respekt der Person, die das Subjekt bezeichnet. In 선생님께서 오셨어요 gilt der Respekt der Lehrperson.\n\n한국어 높임법에는 듣는 사람을 높이는 상대 높임, 주어가 가리키는 사람을 높이는 주체 높임, 행위가 미치는 대상을 높이는 객체 높임이 있다.\nIm Koreanischen kann sich die sprachliche Höflichkeit auf das Gegenüber, auf die mit dem Subjekt bezeichnete Person oder auf die Person beziehen, auf die eine Handlung gerichtet ist.",
+            "en": "선배라고 다 반말을 해도 되는 것은 아니다.\n\n-라고 다 … 것은 아니다 limits a general claim. Forms of address and actual decision-making authority call for different evidence. In 주체 높임, the speaker shows respect to the person the subject refers to. In 선생님께서 오셨어요 the person honored is the teacher.\n\n한국어 높임법에는 듣는 사람을 높이는 상대 높임, 주어가 가리키는 사람을 높이는 주체 높임, 행위가 미치는 대상을 높이는 객체 높임이 있다.\nIn Korean, honorifics can show respect to the listener, to the person the subject refers to, or to the person towards whom an action is directed."
           },
           "lessonAudio": [
             {
@@ -23662,7 +23681,7 @@
             {
               "id": "L12.U02.satz.expression",
               "level": "c2",
-              "targetKo": "한국어 높임법에는 듣는 사람을 높이는 상대 높임, 주어를 높이는 주체 높임, 행위가 미치는 대상을 높이는 객체 높임이 있다.",
+              "targetKo": "한국어 높임법에는 듣는 사람을 높이는 상대 높임, 주어가 가리키는 사람을 높이는 주체 높임, 행위가 미치는 대상을 높이는 객체 높임이 있다.",
               "promptDe": "Im Koreanischen kann sich die sprachliche Höflichkeit auf das Gegenüber, auf die mit dem Subjekt bezeichnete Person oder auf die Person beziehen, auf die eine Handlung gerichtet ist.",
               "promptEn": "In Korean, honorifics can show respect to the listener, to the person the subject refers to, or to the person towards whom an action is directed.",
               "distractors": [],
@@ -23673,14 +23692,14 @@
             {
               "id": "L12.U02.cloze.expression",
               "level": "c2",
-              "sentenceKo": "한국어 높임법에는 듣는 사람을 높이는 상대 높임, ＿＿＿ 높이는 주체 높임, 행위가 미치는 대상을 높이는 객체 높임이 있다.",
-              "answer": "주어를",
-              "fullKo": "한국어 높임법에는 듣는 사람을 높이는 상대 높임, 주어를 높이는 주체 높임, 행위가 미치는 대상을 높이는 객체 높임이 있다.",
+              "sentenceKo": "한국어 높임법에는 듣는 사람을 높이는 상대 높임, ＿＿＿ 가리키는 사람을 높이는 주체 높임, 행위가 미치는 대상을 높이는 객체 높임이 있다.",
+              "answer": "주어가",
+              "fullKo": "한국어 높임법에는 듣는 사람을 높이는 상대 높임, 주어가 가리키는 사람을 높이는 주체 높임, 행위가 미치는 대상을 높이는 객체 높임이 있다.",
               "de": "Im Koreanischen kann sich die sprachliche Höflichkeit auf das Gegenüber, auf die mit dem Subjekt bezeichnete Person oder auf die Person beziehen, auf die eine Handlung gerichtet ist.",
               "en": "In Korean, honorifics can show respect to the listener, to the person the subject refers to, or to the person towards whom an action is directed.",
               "distractors": [
-                "목적어를",
-                "청자를"
+                "목적어가",
+                "청자가"
               ]
             }
           ],
@@ -23695,7 +23714,7 @@
                 "en": "Which aspects of the relationship do Arin and Hyeonu focus on? What can be inferred from the new form of address, and what needs further observation?"
               },
               "sourceKo": "",
-              "modelKo": "아린의 예는 이름에 ‘님’을 붙인 채 이견을 정중히 말할 수 있었음을 보여 준다. 현우는 최종 확인 권한이 그대로였다고 지적한다. 호칭 변화만으로 누가 얼마나 자유롭게 반대하게 됐는지, 결정 권한이 실제로 나뉘었는지는 확정하기 어렵다.",
+              "modelKo": "‘현우 님’이라고 부르며 이견을 낸 사례는 있지만, 최종안은 전처럼 현우가 확인했다. 호칭이 바뀐 뒤 다른 사람도 자유롭게 반대하게 됐는지, 결정 권한이 나뉘었는지는 더 살펴야 한다.",
               "feedback": {
                 "ko": "인용된 한 발언, 다른 이들의 평가, 확인 절차를 각각 나누어 보세요. 호칭을 관계 전체의 증거로 삼으면 결론이 너무 커져요.",
                 "de": "Unterscheide die zitierte Äußerung, die Einschätzung anderer und den Freigabeweg. Die Anrede belegt nicht die gesamte Beziehung.",
@@ -23704,7 +23723,7 @@
               "choices": [
                 "아린은 이름에 ‘님’을 붙이면서 이견을 낼 수 있었다고 본다. 현우도 최종안에 대한 확인 권한이 이미 모두에게 나뉘었다고 했다. 반대 의견이 얼마나 자유로워졌는지는 별도 관찰이 필요하다.",
                 "아린은 이견을 말했고 현우는 최종 확인을 계속 맡았다. 이 한 번의 이견 제기만으로 호칭을 바꾼 뒤 모든 참여자가 동등한 발언 기회를 얻었다는 점까지 확정할 수 있다.",
-                "아린의 예는 이름에 ‘님’을 붙인 채 이견을 정중히 말할 수 있었음을 보여 준다. 현우는 최종 확인 권한이 그대로였다고 지적한다. 호칭 변화만으로 누가 얼마나 자유롭게 반대하게 됐는지, 결정 권한이 실제로 나뉘었는지는 확정하기 어렵다."
+                "‘현우 님’이라고 부르며 이견을 낸 사례는 있지만, 최종안은 전처럼 현우가 확인했다. 호칭이 바뀐 뒤 다른 사람도 자유롭게 반대하게 됐는지, 결정 권한이 나뉘었는지는 더 살펴야 한다."
               ],
               "answerIndex": 2,
               "audio": [
@@ -23811,7 +23830,7 @@
           },
           "lesson": {
             "ko": "조금 비쌀망정 믿을 수 있는 판매자를 고르겠다.\n\n-을망정은 한 가지 불리한 점을 감수해도 뒤의 선택을 하겠다는 뜻이에요. 분쟁을 중재할 때는 관찰한 표시와 판매자의 설명에 각각 출처를 붙여요.\n\n무엇을 사느냐는 무엇을 믿느냐에 달려 있다.",
-            "de": "조금 비쌀망정 믿을 수 있는 판매자를 고르겠다.\n\n-을망정 nimmt einen Nachteil für die folgende Entscheidung in Kauf. Nenne in einem Streitfall getrennt die sichtbare Anzeige und die Darstellung des Verkäufers.\n\n무엇을 사느냐는 무엇을 믿느냐에 달려 있다.\nWas man kauft, hängt davon ab, wem oder was man vertraut.",
+            "de": "조금 비쌀망정 믿을 수 있는 판매자를 고르겠다.\n\n-을망정 nimmt einen Nachteil für die folgende Entscheidung in Kauf. Nenne in einem Streitfall getrennt die sichtbare Anzeige und die Darstellung des Verkäufers.\n\n무엇을 사느냐는 무엇을 믿느냐에 달려 있다.\nWas man kauft, hängt davon ab, worauf man vertraut.",
             "en": "조금 비쌀망정 믿을 수 있는 판매자를 고르겠다.\n\n-을망정 accepts a disadvantage for the choice that follows. In mediating a dispute, attribute the visible listing and the seller’s account separately.\n\n무엇을 사느냐는 무엇을 믿느냐에 달려 있다.\nWhat you buy depends on what you trust."
           },
           "lessonAudio": [
@@ -23827,7 +23846,7 @@
               "id": "L12.U03.satz.expression",
               "level": "c2",
               "targetKo": "무엇을 사느냐는 무엇을 믿느냐에 달려 있다.",
-              "promptDe": "Was man kauft, hängt davon ab, wem oder was man vertraut.",
+              "promptDe": "Was man kauft, hängt davon ab, worauf man vertraut.",
               "promptEn": "What you buy depends on what you trust.",
               "distractors": [],
               "vocabKo": ""
@@ -23840,7 +23859,7 @@
               "sentenceKo": "무엇을 사느냐는 무엇을 ＿＿＿ 달려 있다.",
               "answer": "믿느냐에",
               "fullKo": "무엇을 사느냐는 무엇을 믿느냐에 달려 있다.",
-              "de": "Was man kauft, hängt davon ab, wem oder was man vertraut.",
+              "de": "Was man kauft, hängt davon ab, worauf man vertraut.",
               "en": "What you buy depends on what you trust.",
               "distractors": [
                 "먹느냐에",
@@ -23945,7 +23964,7 @@
                 "en": "Listen to the platform interview as evidence for a regulatory discussion. In a hearing note, distinguish the scope of disclosure from the concern behind the follow-up question."
               },
               "sourceKo": "",
-              "modelKo": "운영자는 전체 평균을 공개하지만 개인별 배정 이유는 공개하지 않는다고 답했다. 당사자의 반문은 평균이 틀렸다는 지적보다 예외를 설명하고 오류를 고칠 통로가 없다는 문제 제기다.",
+              "modelKo": "운영자는 전체 평균을 공개하지만 개인별 배정 이유는 공개하지 않는다고 답했다. 당사자는 평균이 짧아진 점을 인정한다. 다만 자기 대기가 길어진 이유를 묻거나 기록을 고칠 길이 없다면 그 평균이 무슨 소용인지 되묻는다. 그런 통로가 실제로 있는지는 확인되지 않았다.",
               "feedback": {
                 "ko": "다시 듣고 답의 각 부분을 뒷받침하는 말을 찾아보세요. 표현이 달라도 근거가 일치하면 돼요.",
                 "de": "Hör noch einmal hin. Welche Stelle stützt jeweils deine Antwort? Du kannst sie anders formulieren.",
@@ -24613,14 +24632,14 @@
             {
               "id": "L12.U08.cloze.expression",
               "level": "c2",
-              "sentenceKo": "그는 한 사건을 계기로 ＿＿＿ 운동에 뛰어들게 되었다.",
-              "answer": "사회",
+              "sentenceKo": "그는 한 사건을 ＿＿＿ 사회 운동에 뛰어들게 되었다.",
+              "answer": "계기로",
               "fullKo": "그는 한 사건을 계기로 사회 운동에 뛰어들게 되었다.",
               "de": "Ein bestimmtes Ereignis veranlasste ihn, sich in einer sozialen Bewegung zu engagieren.",
               "en": "A particular event led him to get involved in a social movement.",
               "distractors": [
-                "종교",
-                "환경"
+                "앞두고",
+                "핑계로"
               ]
             }
           ],
@@ -24781,7 +24800,7 @@
                 "en": "What does Arin do personally, and what is left to the wind? Which clues in the final two sentences invite doubt about Arin’s words?"
               },
               "sourceKo": "창작 단편 〈분필〉의 한 장면\n학교가 문을 닫던 날, 아린은 칠판에서 제 이름을 먼저 지웠다. 옆에 남은 이름 하나를 두고 한참 서 있다가 분필을 창틀에 눕혔다. “바람이 지워 주겠지.” 문을 나서는 손바닥이 하얬다. 바람은 창문 너머에서만 불었다.",
-              "modelKo": "자기 이름은 지웠지만 다른 이름은 남겨 두고 바람이 지울 거라고 했다. 손에는 직접 지운 흔적이 남고 바람은 창문 밖에 있어 남은 이름을 지울 수 있을지 의문이 든다. 맡긴다는 말에서 오히려 남겨 두고 싶은 마음이 읽힌다.",
+              "modelKo": "자기 이름만 직접 지우고 다른 이름은 바람에 맡겼다. 하얀 손과 창밖에서만 부는 바람을 보면, 그 이름은 남겨 두고 싶었던 듯하다.",
               "feedback": {
                 "ko": "남은 이름이 누구 것인지는 나오지 않아요. 아린의 행동과 마지막 장면이 보기의 해석을 뒷받침하는지 살펴보세요. 직접 감상을 쓸 때는 같은 장면을 다르게 읽어도 돼요.",
                 "de": "Wem der andere Name gehört, bleibt offen. Prüfe, welche der angebotenen Deutungen zu Arins Handlung und dem Schlussbild passt. Wenn du selbst über die Szene schreibst, kannst du auch eine andere Lesart begründen.",
@@ -24790,7 +24809,7 @@
               "choices": [
                 "아린은 자기 이름을 남겨 두고 다른 이름만 지웠다. 창밖의 바람과 하얀 손은 직접 지우지 않은 자기 이름을 지키고 싶은 마음으로 읽힌다.",
                 "자기 이름만 지운 뒤 다른 이름은 바람에 맡겼다. 마지막 장면에서 바람이 교실 안 칠판까지 불어와 남은 이름을 실제로 지운 모습이 그 말을 확인해 준다.",
-                "자기 이름은 지웠지만 다른 이름은 남겨 두고 바람이 지울 거라고 했다. 손에는 직접 지운 흔적이 남고 바람은 창문 밖에 있어 남은 이름을 지울 수 있을지 의문이 든다. 맡긴다는 말에서 오히려 남겨 두고 싶은 마음이 읽힌다."
+                "자기 이름만 직접 지우고 다른 이름은 바람에 맡겼다. 하얀 손과 창밖에서만 부는 바람을 보면, 그 이름은 남겨 두고 싶었던 듯하다."
               ],
               "answerIndex": 2,
               "role": "recall"
@@ -24877,7 +24896,7 @@
                 "en": "Write a paragraph for a film journal. Connect technical terms such as viewpoint, framing or cut to specific moments. Develop your reading with one contrast and one rhetorical question."
               },
               "sourceKo": "창작 단편 영화 〈유리문〉의 장면 기록\n처음에 카메라는 닫힌 가게 안에서 유리문을 두드리는 소리를 들려준다. 두드리는 사람의 얼굴은 보이지 않는다. 마지막에는 거리에 서 있던 아린 쪽으로 카메라가 옮겨 가지만, 문이 열리는 순간 화면이 꺼진다. 아린이 들고 있던 종이에 적힌 글씨는 끝내 보이지 않는다.",
-              "modelKo": "문은 열리지만 해답은 닫힌다. 첫 장면의 프레이밍은 문밖 인물의 얼굴을 배제하고 두드림만 안쪽으로 들인다. 마지막의 시점 이동은 그 소리를 방해가 아닌 기다림으로 다시 듣게 한다. 그렇다면 관객은 정말 아린을 보게 된 것일까? 종이의 글씨 직전에 끊기는 컷은 아린의 사정을 미해결 상태로 남긴다.",
+              "modelKo": "문은 열리지만 해답은 닫힌다. 첫 장면의 프레이밍은 문밖 인물의 얼굴을 배제하고 두드림만 안쪽으로 들인다. 마지막의 시점 이동은 그 소리를 방해가 아닌 기다림으로 다시 듣게 한다. 그렇다면 관객은 정말 아린을 보게 된 것일까? 문이 열리는 순간 화면을 끊는 컷은 아린의 사정을 끝내 밝혀 주지 않는다.",
               "feedback": {
                 "ko": "글을 다시 읽으며 지시에서 요구한 내용과 연결 표현을 짚어 보세요. 예시와 다른 관점이나 표현도 가능해요.",
                 "de": "Lies deinen Text noch einmal. Markiere die geforderten Inhalte und ihre Verknüpfungen. Auch andere Perspektiven und Formulierungen sind möglich.",
@@ -25196,7 +25215,7 @@
               "prompt": {
                 "ko": "스승의 첫 발화 중 무엇이 질문이고 무엇이 권유인가요? 스승은 마지막에 무엇을 새로 깨달았고 제자는 어떤 사실을 보고했나요?",
                 "de": "Die erste Äußerung der Lehrperson enthält eine Frage und eine Einladung. Welche sind es? Was erkennt die Lehrperson am Ende, und welche Tatsache berichtet der Schüler?",
-                "en": "What does the teacher ask, and what does the teacher tell the pupil to do? What does the teacher realize at the end, and what fact does the pupil report?"
+                "en": "What does the teacher ask first, and what does the teacher then invite the pupil to do? What does the teacher realize at the end, and what fact does the pupil report?"
               },
               "sourceKo": "수업용 창작 사극 장면\n먼 길을 다녀온 제자가 스승에게 낡은 장부를 건넨다.\n스승: 자네가 이걸 여기까지 지고 왔는가? 거기 앉게.\n제자: 오는 길에 비를 만났으나 글씨는 남아 있습니다, 스승님.\n스승: 종이는 젖었으되 말은 남았구려.",
               "modelKo": "스승은 장부를 직접 지고 왔는지 묻고 앉으라고 한다. 제자는 비를 만났어도 글씨는 남았다고 한다. 스승은 젖은 종이에도 말은 남았음을 깨닫는다.",

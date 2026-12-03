@@ -866,7 +866,7 @@
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Mich hat weniger die Uhrzeit gestört als die Tatsache, dass du es mir nicht vorher gesagt hast.",
-            "en": "I'm not upset about the time. I'm upset that you didn't tell me first."
+            "en": "What hurt me more than the change of time was that you didn't talk to me first."
           }
         },
         {
@@ -886,11 +886,11 @@
           }
         },
         {
-          "korean": "원래 표를 취소하기 전에 가능한 시간을 다시 보자.",
+          "korean": "표를 다시 바꾸기 전에 둘 다 가능한 시간부터 보자.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Bevor ich die ursprünglichen Tickets storniere, schauen wir noch einmal nach einer Zeit, die für uns beide passt.",
-            "en": "Before I cancel the original tickets, let's check what time works for both of us."
+            "de": "Bevor wir noch einmal umbuchen, schauen wir erst, wann wir beide können.",
+            "en": "Before we change the tickets again, let's see what time works for both of us."
           }
         },
         {
@@ -932,7 +932,7 @@
           "speaker": "lena",
           "ko": "시간보다 나한테 먼저 말하지 않은 게 서운했어.",
           "de": "Mich hat weniger die Uhrzeit gestört als die Tatsache, dass du es mir nicht vorher gesagt hast.",
-          "en": "I'm not upset about the time. I'm upset that you didn't tell me first."
+          "en": "What hurt me more than the change of time was that you didn't talk to me first."
         },
         {
           "speaker": "user",
@@ -948,9 +948,9 @@
         },
         {
           "speaker": "user",
-          "ko": "원래 표를 취소하기 전에 가능한 시간을 다시 보자.",
-          "de": "Bevor ich die ursprünglichen Tickets storniere, schauen wir noch einmal nach einer Zeit, die für uns beide passt.",
-          "en": "Before I cancel the original tickets, let's check what time works for both of us."
+          "ko": "표를 다시 바꾸기 전에 둘 다 가능한 시간부터 보자.",
+          "de": "Bevor wir noch einmal umbuchen, schauen wir erst, wann wir beide können.",
+          "en": "Before we change the tickets again, let's see what time works for both of us."
         },
         {
           "speaker": "lena",
@@ -968,7 +968,7 @@
             "options": [
               {
                 "de": "Mich hat weniger die Uhrzeit gestört als die Tatsache, dass du es mir nicht vorher gesagt hast.",
-                "en": "I'm not upset about the time. I'm upset that you didn't tell me first."
+                "en": "What hurt me more than the change of time was that you didn't talk to me first."
               },
               {
                 "de": "Die Arbeit dauert länger, deshalb habe ich auf den Nachmittagszug umgebucht.",
@@ -1016,10 +1016,10 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "원래 표를 취소하기 전에 가능한 시간을 다시 보자.",
-            "audioKo": "원래 표를 취소하기 전에 가능한 시간을 다시 보자.",
-            "promptDe": "Bevor ich die ursprünglichen Tickets storniere, schauen wir noch einmal nach einer Zeit, die für uns beide passt.",
-            "promptEn": "Before I cancel the original tickets, let's check what time works for both of us.",
+            "targetKo": "표를 다시 바꾸기 전에 둘 다 가능한 시간부터 보자.",
+            "audioKo": "표를 다시 바꾸기 전에 둘 다 가능한 시간부터 보자.",
+            "promptDe": "Bevor wir noch einmal umbuchen, schauen wir erst, wann wir beide können.",
+            "promptEn": "Before we change the tickets again, let's see what time works for both of us.",
             "distractors": [
               "작업이 늦어져서 오후 표로 바꿨어.",
               "시간보다 나한테 먼저 말하지 않은 게 서운했어.",
@@ -4528,9 +4528,11 @@
               "줄은",
               "수는",
               "때는",
-              "지는"
+              "만큼은"
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "promptDe": "Die Bahn hat sich zweimal gedreht. Damit hatte die Person vorher nicht gerechnet. Ergänze den Satz.",
+            "promptEn": "The ride went around twice. The speaker hadn’t expected that. Complete the sentence."
           }
         },
         {
@@ -6216,7 +6218,7 @@
       },
       "intro": {
         "ko": "수진이 갑자기 약속을 취소해서 서운했던 현아에게 사정을 설명합니다.",
-        "de": "Sujin erklärt Hyuna, die verletzt war, weil sie plötzlich einen Termin abgesagt hatte, was passiert ist.",
+        "de": "Sujin hat das Treffen kurzfristig abgesagt. Jetzt erklärt sie Hyuna, die sich dadurch verletzt fühlte, was passiert ist.",
         "en": "Sujin explains to Hyuna, who felt hurt after a plan was suddenly cancelled, what actually happened."
       },
       "courseUnitId": "b1_04_relationships",
@@ -6792,7 +6794,7 @@
         },
         {
           "speaker": "user",
-          "ko": "먼저 수정된 일정표를 공유하고, 발표는 열 분 뒤로 미루면 좋겠습니다.",
+          "ko": "먼저 수정된 일정표를 공유하고, 발표는 십 분 뒤로 미루면 좋겠습니다.",
           "de": "Ich würde zuerst den korrigierten Zeitplan teilen und die Präsentation um zehn Minuten verschieben.",
           "en": "I suggest sharing the corrected schedule first and moving the presentation back by ten minutes."
         },
@@ -6838,7 +6840,7 @@
             "promptEn": "I suggest sharing the corrected schedule first and moving the presentation back by ten minutes.",
             "options": [
               {
-                "ko": "먼저 수정된 일정표를 공유하고, 발표는 열 분 뒤로 미루면 좋겠습니다."
+                "ko": "먼저 수정된 일정표를 공유하고, 발표는 십 분 뒤로 미루면 좋겠습니다."
               },
               {
                 "ko": "그럼 오늘 발표 순서에 영향이 있나요?"
@@ -6866,7 +6868,7 @@
             "promptEn": "It is not a major change, but without a review it may be hard to answer questions right away.",
             "distractors": [
               "이전 버전이",
-              "열 분 뒤로",
+              "십 분 뒤로",
               "참석자에게"
             ],
             "matchRecordingOrder": true
@@ -8853,7 +8855,7 @@
           "speaker": "minho",
           "ko": "알겠어. 오늘은 준까지 불러서 셋이 정리하자.",
           "de": "Verstanden. Dann holen wir Jun heute dazu und sortieren es zu dritt.",
-          "en": "Got it. Let's get Jun and sort it out together tonight."
+          "en": "Got it. Let's get Jun and sort it out together today."
         }
       ],
       "quests": [
@@ -8922,7 +8924,7 @@
             "targetKo": "알겠어. 오늘은 준까지 불러서 셋이 정리하자.",
             "audioKo": "알겠어. 오늘은 준까지 불러서 셋이 정리하자.",
             "promptDe": "Verstanden. Dann holen wir Jun heute dazu und sortieren es zu dritt.",
-            "promptEn": "Got it. Let's get Jun and sort it out together tonight.",
+            "promptEn": "Got it. Let's get Jun and sort it out together today.",
             "distractors": [
               "아마 다음에",
               "그냥 아무거나",

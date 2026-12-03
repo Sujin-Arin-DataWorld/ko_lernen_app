@@ -1,5 +1,7 @@
 import 'dart:convert';
+import 'dart:io';
 
+import 'package:csv/csv.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ko_lernen_app/data/vocab_headword_aliases.dart';
 import 'package:ko_lernen_app/models/book_page.dart';
@@ -25,6 +27,31 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     await Storage.init();
   });
+
+  test(
+    'every recorded rename resolves to its exact word and saved key',
+    () async {
+      final vocab = await DataLoader.loadVocab();
+      final byId = {for (final word in vocab) word.id: word.korean};
+      final source = await File(
+        'docs/data/naturalness_v2/W1_headword_continuity.csv',
+      ).readAsString();
+      final rows = const CsvToListConverter(
+        eol: '\n',
+        shouldParseNumbers: false,
+      ).convert(source.replaceAll('\r\n', '\n'));
+      final id = rows.first.indexOf('id');
+      final oldKey = rows.first.indexOf('old_storage_key');
+      final current = rows.first.indexOf('new_headword');
+      for (final row in rows.skip(1)) {
+        final oldWord = row[oldKey] as String;
+        final currentWord = row[current] as String;
+        expect(byId[row[id]], currentWord, reason: row[id] as String);
+        expect(VocabHeadwordAliases.currentSurface(oldWord), currentWord);
+        expect(VocabHeadwordAliases.storageKey(currentWord), oldWord);
+      }
+    },
+  );
 
   test(
     'an old backup keeps scheduling, history and mistakes on the same key',

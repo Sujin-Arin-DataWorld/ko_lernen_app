@@ -68,6 +68,10 @@ def audit_item(it: dict, vocab: R.VocabIndex) -> dict:
         answer, distractors, vocab, cloze_id=cloze_id
     )
 
+    for option in R.dictionary_predicates_in_noun_slot(sentence, answer, distractors, vocab):
+        if option not in d3_bad:
+            d3_bad.append(option)
+
     d4_bad = R.check_d4_activity_noun(sentence, distractors, vocab)
 
     d5_open_slot = R.is_open_noun_slot(sentence, answer)

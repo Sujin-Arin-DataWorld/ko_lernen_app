@@ -27,32 +27,32 @@
           "type": "choice",
           "skill": "meaning",
           "prompt": {
-            "ko": "“날씨 좋네요.”\n이 말의 전체 뜻과 맞는 것을 고르세요.",
-            "de": "„날씨 좋네요.“\nWelche Bedeutung gibt die ganze Äußerung wieder?",
-            "en": "“날씨 좋네요.”\nWhich meaning matches the whole utterance?"
+            "ko": "“날씨 좋네요.”\n밖에서 함께 하늘을 보며 한 말이에요. 무엇을 하고 있나요?",
+            "de": "“날씨 좋네요.”\nZwei Personen schauen draußen in den Himmel. Was macht die Person mit dieser Bemerkung?",
+            "en": "“날씨 좋네요.”\nTwo people are outside looking at the sky. What is the speaker doing?"
           },
           "options": [
             {
-              "ko": "오늘 좀 덥네요.",
-              "de": "Heute ist es etwas heiß.",
-              "en": "It's a bit hot today."
+              "ko": "오늘 날씨가 어떨지 물어요.",
+              "de": "Sie fragt, wie das Wetter heute wird.",
+              "en": "They ask what the weather will be like today."
             },
             {
-              "ko": "밖에 비 오네요.",
-              "de": "Es regnet.",
-              "en": "It's raining."
+              "ko": "어제 날씨가 좋았다고 이야기해요.",
+              "de": "Sie erzählt, dass das Wetter gestern schön war.",
+              "en": "They say the weather was nice yesterday."
             },
             {
-              "ko": "날씨 좋네요.",
-              "de": "Schönes Wetter, oder?",
-              "en": "Nice weather, huh?"
+              "ko": "지금 날씨가 좋다는 느낌을 나눠요.",
+              "de": "Sie sagt, wie schön sie das Wetter gerade findet.",
+              "en": "They share how nice they find the weather right now."
             }
           ],
           "correctIndex": 2,
           "explanation": {
-            "ko": "이 표현의 내용은 “날씨 좋네요.”입니다. 시간, 대상, 질문인지 진술인지까지 함께 확인하세요.",
-            "de": "Gemeint ist: Schönes Wetter, oder? Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
-            "en": "The meaning is: Nice weather, huh? Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
+            "ko": "‘좋네요’는 지금 보고 느낀 것을 말해요. 예보를 묻거나 어제를 떠올리는 말이 아니에요.",
+            "de": "Mit 좋네요 äußert die Person einen aktuellen Eindruck. Sie fragt weder nach der Vorhersage noch spricht sie über gestern.",
+            "en": "좋네요 expresses a present impression. The speaker neither asks for a forecast nor talks about yesterday."
           },
           "sourceIds": [
             "smalltalk_a1_0001"
@@ -488,7 +488,7 @@
             {
               "ko": "삼계탕하고 비빔밥 주세요.",
               "de": "Einmal Samgyetang und einmal Bibimbap bitte.",
-              "en": "We'll have samgyetang and bibimbap please."
+              "en": "Samgyetang and bibimbap, please."
             },
             {
               "ko": "이거 진짜 맛있어요.",
@@ -526,7 +526,7 @@
             {
               "ko": "삼계탕하고 비빔밥 주세요.",
               "de": "Einmal Samgyetang und einmal Bibimbap bitte.",
-              "en": "We'll have samgyetang and bibimbap please."
+              "en": "Samgyetang and bibimbap, please."
             },
             {
               "ko": "아, 진짜 배고파요.",
@@ -612,14 +612,14 @@
             {
               "ko": "삼계탕하고 비빔밥 주세요.",
               "de": "Einmal Samgyetang und einmal Bibimbap bitte.",
-              "en": "We'll have samgyetang and bibimbap please."
+              "en": "Samgyetang and bibimbap, please."
             }
           ],
           "correctIndex": 2,
           "explanation": {
             "ko": "이 표현의 내용은 “삼계탕하고 비빔밥 주세요.”입니다. 시간, 대상, 질문인지 진술인지까지 함께 확인하세요.",
             "de": "Gemeint ist: Einmal Samgyetang und einmal Bibimbap bitte. Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
-            "en": "The meaning is: We'll have samgyetang and bibimbap please. Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
+            "en": "The meaning is: Samgyetang and bibimbap, please. Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
           },
           "sourceIds": [
             "smalltalk_a1_0064"
@@ -4864,32 +4864,32 @@
           "type": "choice",
           "skill": "meaning",
           "prompt": {
-            "ko": "“설거지는 제가 할게요.”\n이 말의 전체 뜻과 맞는 것을 고르세요.",
-            "de": "„설거지는 제가 할게요.“\nWelche Bedeutung gibt die ganze Äußerung wieder?",
-            "en": "“설거지는 제가 할게요.”\nWhich meaning matches the whole utterance?"
+            "ko": "“설거지는 제가 할게요.”\n식사 뒤 이 말을 한 사람은 무엇을 하나요?",
+            "de": "“설거지는 제가 할게요.”\nWas tut die Person mit diesem Satz nach dem Essen?",
+            "en": "“설거지는 제가 할게요.”\nWhat is the speaker doing by saying this after the meal?"
           },
           "options": [
             {
-              "ko": "설거지는 제가 할게요.",
-              "de": "Den Abwasch mache ich.",
-              "en": "I'll do the dishes."
+              "ko": "자기가 설거지를 맡겠다고 해요.",
+              "de": "Sie bietet an, den Abwasch zu übernehmen.",
+              "en": "They offer to do the dishes."
             },
             {
-              "ko": "차례 때는 제가 뒤에 서 있을게요.",
-              "de": "Beim Ahnenritual stelle ich mich nach hinten.",
-              "en": "During the ancestral rite I'll stand at the back."
+              "ko": "상대에게 설거지를 부탁해요.",
+              "de": "Sie bittet ihr Gegenüber, den Abwasch zu machen.",
+              "en": "They ask the other person to do the dishes."
             },
             {
-              "ko": "단체 사진 찍을 때 저는 옆에 설게요.",
-              "de": "Beim Gruppenfoto stelle ich mich an den Rand.",
-              "en": "I'll stand off to the side for the group photo."
+              "ko": "설거지를 다 했다고 알려요.",
+              "de": "Sie sagt, dass sie schon abgewaschen hat.",
+              "en": "They say they have already done the dishes."
             }
           ],
           "correctIndex": 0,
           "explanation": {
-            "ko": "이 표현의 내용은 “설거지는 제가 할게요.”입니다. 시간, 대상, 질문인지 진술인지까지 함께 확인하세요.",
-            "de": "Gemeint ist: Den Abwasch mache ich. Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
-            "en": "The meaning is: I'll do the dishes. Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
+            "ko": "‘제가 할게요’는 내가 하겠다고 나서는 말이에요. 부탁도, 끝난 일을 알리는 말도 아니에요.",
+            "de": "제가 할게요 heißt, dass die Person die Aufgabe selbst übernimmt. Sie bittet niemanden darum und meldet auch keinen Abschluss.",
+            "en": "제가 할게요 means the speaker volunteers to do it. They neither ask someone else nor report that it is done."
           },
           "sourceIds": [
             "smalltalk_a1_0072"
@@ -6184,32 +6184,32 @@
           "type": "choice",
           "skill": "meaning",
           "prompt": {
-            "ko": "“이번 주말에 같이 산책할까요?”\n이 말의 전체 뜻과 맞는 것을 고르세요.",
-            "de": "„이번 주말에 같이 산책할까요?“\nWelche Bedeutung gibt die ganze Äußerung wieder?",
-            "en": "“이번 주말에 같이 산책할까요?”\nWhich meaning matches the whole utterance?"
+            "ko": "“이번 주말에 같이 산책할까요?”\n주말 이야기를 하다가 이 말을 했어요. 어떤 대답을 기다리나요?",
+            "de": "“이번 주말에 같이 산책할까요?”\nIm Gespräch über das Wochenende fällt dieser Satz. Worauf möchte die Person eine Antwort?",
+            "en": "“이번 주말에 같이 산책할까요?”\nThe weekend comes up in conversation. What does the speaker want an answer to?"
           },
           "options": [
             {
-              "ko": "이번 주말에 같이 산책할까요?",
-              "de": "Wollen wir dieses Wochenende zusammen spazieren gehen?",
-              "en": "Shall we go for a walk together this weekend?"
+              "ko": "상대도 함께 산책하고 싶은지요.",
+              "de": "Ob ihr Gegenüber mit ihr spazieren gehen möchte.",
+              "en": "Whether the other person would like to go for a walk together."
             },
             {
-              "ko": "토요일 오후에 시간이 되면 만날까요?",
-              "de": "Sollen wir uns am Samstagnachmittag treffen, wenn du Zeit hast?",
-              "en": "Shall we meet Saturday afternoon if you're free?"
+              "ko": "상대가 주말마다 어디서 산책하는지요.",
+              "de": "Wo ihr Gegenüber am Wochenende gewöhnlich spazieren geht.",
+              "en": "Where the other person usually takes walks on weekends."
             },
             {
-              "ko": "토요일 오전에 시장 갈 건데 같이 가실래요?",
-              "de": "Ich gehe Samstagvormittag auf den Markt. Kommen Sie mit?",
-              "en": "I'm going to the market on Saturday morning. Would you like to come?"
+              "ko": "상대가 지난 주말에도 함께 걸었는지요.",
+              "de": "Ob ihr Gegenüber letztes Wochenende auch dabei war.",
+              "en": "Whether the other person joined the walk last weekend."
             }
           ],
           "correctIndex": 0,
           "explanation": {
-            "ko": "이 표현의 내용은 “이번 주말에 같이 산책할까요?”입니다. 시간, 대상, 질문인지 진술인지까지 함께 확인하세요.",
-            "de": "Gemeint ist: Wollen wir dieses Wochenende zusammen spazieren gehen? Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
-            "en": "The meaning is: Shall we go for a walk together this weekend? Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
+            "ko": "‘이번 주말에 같이 … 할까요?’는 앞으로 함께 할 일을 제안해요. 습관이나 지난 일을 묻는 말과 구별하세요.",
+            "de": "이번 주말에 같이 … 할까요? ist ein Vorschlag für das kommende Wochenende. Gewohnheiten oder vergangene Spaziergänge stehen nicht zur Debatte.",
+            "en": "이번 주말에 같이 … 할까요? proposes doing something together this coming weekend. It does not ask about habits or a past walk."
           },
           "sourceIds": [
             "smalltalk_a2_0003"
@@ -14833,32 +14833,32 @@
           "type": "choice",
           "skill": "meaning",
           "prompt": {
-            "ko": "“담당자분이 부재중이신데, 대신 확인해 주실 수 있나요?”\n이 말의 전체 뜻과 맞는 것을 고르세요.",
-            "de": "„담당자분이 부재중이신데, 대신 확인해 주실 수 있나요?“\nWelche Bedeutung gibt die ganze Äußerung wieder?",
-            "en": "“담당자분이 부재중이신데, 대신 확인해 주실 수 있나요?”\nWhich meaning matches the whole utterance?"
+            "ko": "“담당자분이 부재중이신데, 대신 확인해 주실 수 있나요?”\n담당자가 자리를 비운 상황에서 상대에게 어떤 일을 부탁하나요?",
+            "de": "“담당자분이 부재중이신데, 대신 확인해 주실 수 있나요?”\nWas soll das Gegenüber tun, solange die zuständige Person nicht da ist?",
+            "en": "“담당자분이 부재중이신데, 대신 확인해 주실 수 있나요?”\nWhat is the listener asked to do while the person in charge is away?"
           },
           "options": [
             {
-              "ko": "참석 여부를 오늘 안에 회신해 주실 수 있을까요?",
-              "de": "Könnten Sie uns bitte noch heute mitteilen, ob Sie teilnehmen?",
-              "en": "Could you please let us know by today whether you will attend?"
+              "ko": "담당자가 언제 돌아오는지 확인해 달라고 해요.",
+              "de": "Es soll nachsehen, wann die zuständige Person wieder da ist.",
+              "en": "Find out when the person in charge will return."
             },
             {
-              "ko": "지금 통화 괜찮으세요, 아니면 나중에 다시 연락드릴까요?",
-              "de": "Passt ein Anruf gerade, oder soll ich mich später noch einmal melden?",
-              "en": "Is now a good time to talk, or should I contact you again later?"
+              "ko": "담당자가 돌아오면 확인해 달라고 전해 달래요.",
+              "de": "Es soll die Bitte bei der Rückkehr an die zuständige Person weitergeben.",
+              "en": "Pass on a request to check it once the person returns."
             },
             {
-              "ko": "담당자분이 부재중이신데, 대신 확인해 주실 수 있나요?",
-              "de": "Die zuständige Person ist nicht da. Könnten Sie das bitte stellvertretend prüfen?",
-              "en": "The person in charge is away. Could you check this on their behalf?"
+              "ko": "담당자 대신 내용을 확인해 달라고 해요.",
+              "de": "Es soll die Sache stellvertretend prüfen.",
+              "en": "Check the matter on the absent person’s behalf."
             }
           ],
           "correctIndex": 2,
           "explanation": {
-            "ko": "이 표현의 내용은 “담당자분이 부재중이신데, 대신 확인해 주실 수 있나요?”입니다. 시간, 대상, 질문인지 진술인지까지 함께 확인하세요.",
-            "de": "Gemeint ist: Die zuständige Person ist nicht da. Könnten Sie das bitte stellvertretend prüfen? Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
-            "en": "The meaning is: The person in charge is away. Could you check this on their behalf? Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
+            "ko": "‘대신’은 지금 상대에게 확인을 맡긴다는 단서예요. 돌아올 시간이나 전할 메시지를 묻지 않아요.",
+            "de": "대신 zeigt, dass das Gegenüber die Prüfung übernehmen soll. Weder die Rückkehrzeit noch das Überbringen einer Nachricht ist gefragt.",
+            "en": "대신 asks the listener to step in. The speaker does not ask about a return time or request that a message be passed on."
           },
           "sourceIds": [
             "smalltalk_b1_0049"
@@ -14909,32 +14909,32 @@
           "type": "choice",
           "skill": "meaning",
           "prompt": {
-            "ko": "“참석 여부를 오늘 안에 회신해 주실 수 있을까요?”\n이 말의 전체 뜻과 맞는 것을 고르세요.",
-            "de": "„참석 여부를 오늘 안에 회신해 주실 수 있을까요?“\nWelche Bedeutung gibt die ganze Äußerung wieder?",
-            "en": "“참석 여부를 오늘 안에 회신해 주실 수 있을까요?”\nWhich meaning matches the whole utterance?"
+            "ko": "“참석 여부를 오늘 안에 회신해 주실 수 있을까요?”\n오늘 안에 해야 하는 일은 무엇인가요?",
+            "de": "“참석 여부를 오늘 안에 회신해 주실 수 있을까요?”\nWas soll noch heute geschehen?",
+            "en": "“참석 여부를 오늘 안에 회신해 주실 수 있을까요?”\nWhat needs to happen by the end of today?"
           },
           "options": [
             {
-              "ko": "참석 여부를 오늘 안에 회신해 주실 수 있을까요?",
-              "de": "Könnten Sie uns bitte noch heute mitteilen, ob Sie teilnehmen?",
-              "en": "Could you please let us know by today whether you will attend?"
+              "ko": "참석할지 답장을 보내는 일이에요.",
+              "de": "Eine Rückmeldung geben, ob man teilnimmt.",
+              "en": "Send a reply saying whether one will attend."
             },
             {
-              "ko": "담당자분이 부재중이신데, 대신 확인해 주실 수 있나요?",
-              "de": "Die zuständige Person ist nicht da. Könnten Sie das bitte stellvertretend prüfen?",
-              "en": "The person in charge is away. Could you check this on their behalf?"
+              "ko": "행사에 직접 참석하는 일이에요.",
+              "de": "Selbst an der Veranstaltung teilnehmen.",
+              "en": "Attend the event in person."
             },
             {
-              "ko": "지금 통화 괜찮으세요, 아니면 나중에 다시 연락드릴까요?",
-              "de": "Passt ein Anruf gerade, oder soll ich mich später noch einmal melden?",
-              "en": "Is now a good time to talk, or should I contact you again later?"
+              "ko": "행사가 오늘 열리는지 확인하는 일이에요.",
+              "de": "Nachsehen, ob die Veranstaltung heute stattfindet.",
+              "en": "Check whether the event is taking place today."
             }
           ],
           "correctIndex": 0,
           "explanation": {
-            "ko": "이 표현의 내용은 “참석 여부를 오늘 안에 회신해 주실 수 있을까요?”입니다. 시간, 대상, 질문인지 진술인지까지 함께 확인하세요.",
-            "de": "Gemeint ist: Könnten Sie uns bitte noch heute mitteilen, ob Sie teilnehmen? Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
-            "en": "The meaning is: Could you please let us know by today whether you will attend? Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
+            "ko": "‘오늘 안에’는 ‘회신해 주실 수 있을까요?’에 붙어요. 행사 날짜는 이 말에 나오지 않아요.",
+            "de": "오늘 안에 bezieht sich auf die erbetene Rückmeldung. Wann die Veranstaltung stattfindet, bleibt offen.",
+            "en": "오늘 안에 sets the deadline for the reply. The date of the event is left open."
           },
           "sourceIds": [
             "smalltalk_b1_0051"
@@ -15388,9 +15388,9 @@
         "en": "Speaking for yourself and checking etiquette"
       },
       "intro": {
-        "ko": "현우가 계속 통역해 줘요. 내가 직접 말할 기회가 줄어들까 걱정돼요. 이어지는 표현도 함께 익혀 보세요.",
-        "de": "Hyunwoo dolmetscht ständig. Du sorgst dich um deine eigenen Gelegenheiten zu sprechen. Lerne auch die weiteren Ausdrücke dieser Lektion kennen.",
-        "en": "Hyunwoo keeps interpreting. You wonder whether this will leave you fewer chances to speak for yourself. Explore the other expressions in this lesson too."
+        "ko": "현우가 계속 통역해 줘요. 이러다 내가 직접 말할 기회가 없어질까 걱정돼요. 이어지는 표현도 함께 익혀 보세요.",
+        "de": "Hyunwoo dolmetscht immer wieder für dich. Du fragst dich, ob du so überhaupt noch selbst zu Wort kommst. Lerne auch die weiteren Ausdrücke dieser Lektion kennen.",
+        "en": "Hyunwoo keeps interpreting for you. You wonder whether you will still get a chance to speak for yourself. Explore the other expressions in this lesson too."
       },
       "contentIds": [
         "smalltalk_b1_0059",
@@ -15556,9 +15556,9 @@
           "type": "choice",
           "skill": "situation",
           "prompt": {
-            "ko": "현우가 계속 통역해 줘요. 내가 직접 말할 기회가 줄어들까 걱정돼요.\n이 뜻을 가장 정확히 전하는 표현은 무엇인가요?",
-            "de": "Hyunwoo dolmetscht ständig. Du sorgst dich um deine eigenen Gelegenheiten zu sprechen.\nWelche Äußerung drückt genau diese Absicht aus?",
-            "en": "Hyunwoo keeps interpreting. You wonder whether this will leave you fewer chances to speak for yourself.\nWhich expression conveys this precise intention?"
+            "ko": "현우가 계속 통역해 줘요. 이러다 내가 직접 말할 기회가 없어질까 걱정돼요.\n이 뜻을 가장 정확히 전하는 표현은 무엇인가요?",
+            "de": "Hyunwoo dolmetscht immer wieder für dich. Du fragst dich, ob du so überhaupt noch selbst zu Wort kommst.\nWelche Äußerung drückt genau diese Absicht aus?",
+            "en": "Hyunwoo keeps interpreting for you. You wonder whether you will still get a chance to speak for yourself.\nWhich expression conveys this precise intention?"
           },
           "options": [
             {
@@ -15579,7 +15579,7 @@
           ],
           "correctIndex": 2,
           "explanation": {
-            "ko": "“현우가 계속 통역하면 제가 직접 말할 기회가 없어질까요?” — 현우가 계속 통역해 줘요. 내가 직접 말할 기회가 줄어들까 걱정돼요.",
+            "ko": "“현우가 계속 통역하면 제가 직접 말할 기회가 없어질까요?” — 현우가 계속 통역해 줘요. 이러다 내가 직접 말할 기회가 없어질까 걱정돼요.",
             "de": "„현우가 계속 통역하면 제가 직접 말할 기회가 없어질까요?“ bedeutet: Wenn Hyunwoo dauernd dolmetscht, komme ich dann überhaupt selbst zu Wort?",
             "en": "“현우가 계속 통역하면 제가 직접 말할 기회가 없어질까요?” means: If Hyunwoo keeps interpreting, will I ever get to speak for myself?"
           },
@@ -17511,32 +17511,32 @@
           "type": "choice",
           "skill": "meaning",
           "prompt": {
-            "ko": "“요즘 출근길이 너무 막혀서 평소보다 일찍 나서게 되더라고요.”\n이 말의 전체 뜻과 맞는 것을 고르세요.",
-            "de": "„요즘 출근길이 너무 막혀서 평소보다 일찍 나서게 되더라고요.“\nWelche Bedeutung gibt die ganze Äußerung wieder?",
-            "en": "“요즘 출근길이 너무 막혀서 평소보다 일찍 나서게 되더라고요.”\nWhich meaning matches the whole utterance?"
+            "ko": "“요즘 출근길이 너무 막혀서 평소보다 일찍 나서게 되더라고요.”\n교통 체증 때문에 일찍 나서는 사람에 관해 무엇을 알 수 있나요?",
+            "de": "“요즘 출근길이 너무 막혀서 평소보다 일찍 나서게 되더라고요.”\nWas sagt die Person über das frühere Losgehen wegen des Staus?",
+            "en": "“요즘 출근길이 너무 막혀서 평소보다 일찍 나서게 되더라고요.”\nWhat does the speaker say about leaving earlier because of the traffic?"
           },
           "options": [
             {
-              "ko": "결단을 내리기 전에 이 선택이 누구에게 어떤 영향을 주는지 되돌아보고 있어요.",
-              "de": "Bevor ich mich entscheide, denke ich darüber nach, wen diese Wahl wie betrifft.",
-              "en": "Before I decide, I am reflecting on who this choice will affect and how."
+              "ko": "길이 막히기 전에 나서면 얼마나 걸릴지 물어요.",
+              "de": "Sie fragt, wie lange sie vor Beginn des Staus brauchen würde.",
+              "en": "They ask how long the trip would take if they left before traffic built up."
             },
             {
-              "ko": "요즘 출근길이 너무 막혀서 평소보다 일찍 나서게 되더라고요.",
-              "de": "Auf dem Weg zur Arbeit gibt es zurzeit so viel Stau, dass ich mich früher als sonst auf den Weg mache.",
-              "en": "There's been so much traffic on my way to work lately that I leave earlier than usual."
+              "ko": "자신이 요즘 평소보다 일찍 나서게 됐다고 돌아봐요.",
+              "de": "Ihr ist aufgefallen, dass sie inzwischen früher als sonst losgeht.",
+              "en": "They have noticed that they now leave earlier than they used to."
             },
             {
-              "ko": "퇴근하고 나면 아무것도 하기 싫어지더라고요.",
-              "de": "Nach Feierabend hab ich zu gar nichts mehr Lust.",
-              "en": "After work I just don't feel like doing anything."
+              "ko": "상대에게 내일부터 출근 시간을 앞당기라고 권해요.",
+              "de": "Sie rät ihrem Gegenüber, ab morgen früher loszugehen.",
+              "en": "They advise the listener to start leaving earlier tomorrow."
             }
           ],
           "correctIndex": 1,
           "explanation": {
-            "ko": "이 표현의 내용은 “요즘 출근길이 너무 막혀서 평소보다 일찍 나서게 되더라고요.”입니다. 시간, 대상, 질문인지 진술인지까지 함께 확인하세요.",
-            "de": "Gemeint ist: Auf dem Weg zur Arbeit gibt es zurzeit so viel Stau, dass ich mich früher als sonst auf den Weg mache. Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
-            "en": "The meaning is: There's been so much traffic on my way to work lately that I leave earlier than usual. Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
+            "ko": "‘-게 되더라고요’는 달라진 자기 습관을 돌아보는 말이에요. 상대를 위한 조언이나 소요 시간에 관한 질문이 아니에요.",
+            "de": "Mit -게 되더라고요 beschreibt die Person eine Veränderung, die sie an sich bemerkt hat. Sie gibt keinen Rat und fragt nicht nach der Fahrzeit.",
+            "en": "With -게 되더라고요 the speaker looks back on a change in their own routine. They neither advise the listener nor ask about travel time."
           },
           "sourceIds": [
             "smalltalk_b2_0005"
@@ -23512,32 +23512,32 @@
           "type": "choice",
           "skill": "meaning",
           "prompt": {
-            "ko": "“나는 유령의 집에 가고 싶었는데, 네가 무서운 걸 보면 소름이 돋아서 싫다고 했잖아. 그래서 결국 못 갔지.”\n이 말의 전체 뜻과 맞는 것을 고르세요.",
-            "de": "„나는 유령의 집에 가고 싶었는데, 네가 무서운 걸 보면 소름이 돋아서 싫다고 했잖아. 그래서 결국 못 갔지.“\nWelche Bedeutung gibt die ganze Äußerung wieder?",
-            "en": "“나는 유령의 집에 가고 싶었는데, 네가 무서운 걸 보면 소름이 돋아서 싫다고 했잖아. 그래서 결국 못 갔지.”\nWhich meaning matches the whole utterance?"
+            "ko": "“나는 유령의 집에 가고 싶었는데, 네가 무서운 걸 보면 소름이 돋아서 싫다고 했잖아. 그래서 결국 못 갔지.”\n유령의 집에 가지 않은 이유를 말할 때 ‘했잖아’는 어떤 역할을 하나요?",
+            "de": "“나는 유령의 집에 가고 싶었는데, 네가 무서운 걸 보면 소름이 돋아서 싫다고 했잖아. 그래서 결국 못 갔지.”\nWelche Rolle spielt 했잖아 in der Erklärung, warum die beiden nicht ins Geisterhaus gingen?",
+            "en": "“나는 유령의 집에 가고 싶었는데, 네가 무서운 걸 보면 소름이 돋아서 싫다고 했잖아. 그래서 결국 못 갔지.”\nWhat does 했잖아 contribute to the explanation for skipping the haunted house?"
           },
           "options": [
             {
-              "ko": "안녕하세요. 제가 방금 전까지 밖에서 커피를 마셨는데, 혹시 갈색 지갑이 분실물로 들어온 게 있나요? 지갑이 없어져서요.",
-              "de": "Guten Tag. Ich habe bis eben draußen Kaffee getrunken. Ist vielleicht ein braunes Portemonnaie bei Ihnen als Fundsache abgegeben worden? Ich kann meines nicht finden.",
-              "en": "Hello. I was drinking coffee outside until just now. Has a brown wallet perhaps been handed in here? I can't find mine."
+              "ko": "상대의 마음을 다른 사람에게 전해 들었다고 해요.",
+              "de": "Es kennzeichnet die Vorliebe als Information von einer dritten Person.",
+              "en": "It presents the listener’s preference as something learned from a third person."
             },
             {
-              "ko": "나는 유령의 집에 가고 싶었는데, 네가 무서운 걸 보면 소름이 돋아서 싫다고 했잖아. 그래서 결국 못 갔지.",
-              "de": "Ich wollte ins Geisterhaus, aber du hast ja gesagt, dass du von gruseligen Sachen Gänsehaut bekommst und nicht hineingehen willst. Deshalb sind wir am Ende nicht gegangen.",
-              "en": "I wanted to go into the haunted house, but you said scary things give you goosebumps and you didn't want to go. So we ended up skipping it."
+              "ko": "상대가 전에 밝힌 마음을 다시 떠올리게 해요.",
+              "de": "Es erinnert das Gegenüber daran, was es zuvor selbst gesagt hat.",
+              "en": "It reminds the listener of the preference they expressed earlier."
             },
             {
-              "ko": "맞아. 오늘 소리를 마음껏 질렀더니 스트레스가 다 풀린 것 같아. 그런데 목은 아파.",
-              "de": "Stimmt. Heute konnte ich nach Herzenslust schreien, und jetzt fühlt es sich an, als wäre der ganze Stress weg. Aber mein Hals tut weh.",
-              "en": "Exactly. I screamed as much as I wanted today, and it feels like all my stress is gone. But my throat hurts."
+              "ko": "상대가 지금도 같은 생각인지 처음으로 물어요.",
+              "de": "Es fragt erstmals, ob das Gegenüber im Moment noch so empfindet.",
+              "en": "It asks for the first time whether the listener still feels that way."
             }
           ],
           "correctIndex": 1,
           "explanation": {
-            "ko": "이 표현의 내용은 “나는 유령의 집에 가고 싶었는데, 네가 무서운 걸 보면 소름이 돋아서 싫다고 했잖아. 그래서 결국 못 갔지.”입니다. 시간, 대상, 질문인지 진술인지까지 함께 확인하세요.",
-            "de": "Gemeint ist: Ich wollte ins Geisterhaus, aber du hast ja gesagt, dass du von gruseligen Sachen Gänsehaut bekommst und nicht hineingehen willst. Deshalb sind wir am Ende nicht gegangen. Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
-            "en": "The meaning is: I wanted to go into the haunted house, but you said scary things give you goosebumps and you didn't want to go. So we ended up skipping it. Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
+            "ko": "‘네가 … 싫다고 했잖아’는 상대가 직접 한 말을 함께 아는 이유로 꺼내요. 새로운 질문이나 다른 사람의 전언과는 달라요.",
+            "de": "Mit 네가 … 싫다고 했잖아 greift die Person auf eine frühere Aussage des Gegenübers zurück, die beide kennen. Sie fragt nicht neu und beruft sich nicht auf Dritte.",
+            "en": "네가 … 싫다고 했잖아 brings up the listener’s earlier words as a reason both people know. It neither asks anew nor cites a third party."
           },
           "sourceIds": [
             "smalltalk_b2_0119"
@@ -23767,32 +23767,32 @@
           "type": "choice",
           "skill": "meaning",
           "prompt": {
-            "ko": "“아직 들어온 분실물은 없는데요. 공원 안내 데스크에 한번 문의해 보시겠어요?”\n이 말의 전체 뜻과 맞는 것을 고르세요.",
-            "de": "„아직 들어온 분실물은 없는데요. 공원 안내 데스크에 한번 문의해 보시겠어요?“\nWelche Bedeutung gibt die ganze Äußerung wieder?",
-            "en": "“아직 들어온 분실물은 없는데요. 공원 안내 데스크에 한번 문의해 보시겠어요?”\nWhich meaning matches the whole utterance?"
+            "ko": "“아직 들어온 분실물은 없는데요. 공원 안내 데스크에 한번 문의해 보시겠어요?”\n‘아직’과 뒤의 제안을 함께 보면 분실물에 관해 무엇을 알 수 있나요?",
+            "de": "“아직 들어온 분실물은 없는데요. 공원 안내 데스크에 한번 문의해 보시겠어요?”\nWas lässt sich aus 아직 und dem anschließenden Vorschlag über die Fundsache schließen?",
+            "en": "“아직 들어온 분실물은 없는데요. 공원 안내 데스크에 한번 문의해 보시겠어요?”\nWhat do 아직 and the suggestion that follows tell us about the lost item?"
           },
           "options": [
             {
-              "ko": "앞이 더 무서울 것 같기는 한데, 대신 시야는 더 좋지 않을까?",
-              "de": "Vorne ist es wahrscheinlich gruseliger, aber dafür hat man doch eine bessere Sicht, oder?",
-              "en": "The front probably feels scarier, but wouldn't the view be better?"
+              "ko": "공원 안내 데스크가 물건을 받았으니 거기서 찾아가면 돼요.",
+              "de": "Die Parkinformation hat die Sache erhalten und man kann sie dort abholen.",
+              "en": "The park information desk has received the item and it is ready to collect there."
             },
             {
-              "ko": "생각보다 훨씬 무서웠어. 다리가 후들거리고 조금 어지럽네. 나 벌써 늙었나 봐. 그래도 한 번 더 탈까?",
-              "de": "Das war viel gruseliger als gedacht. Meine Knie zittern, und mir ist ein bisschen schwindelig. Bin ich etwa schon alt? Wollen wir trotzdem noch einmal fahren?",
-              "en": "That was way scarier than I expected. My legs are shaking, and I'm a little dizzy. Am I getting old already? Want to ride it again anyway?"
+              "ko": "안내 데스크에 물어본 결과 공원 어디에도 물건이 없었어요.",
+              "de": "Die Nachfrage bei der Parkinformation hat ergeben, dass der Gegenstand im ganzen Park nicht aufgetaucht ist.",
+              "en": "An inquiry with the information desk established that the item has not turned up anywhere in the park."
             },
             {
-              "ko": "아직 들어온 분실물은 없는데요. 공원 안내 데스크에 한번 문의해 보시겠어요?",
-              "de": "Bei uns wurde bisher nichts abgegeben. Möchten Sie einmal bei der Information des Parks nachfragen?",
-              "en": "Nothing has been turned in here yet. Would you like to ask at the park information desk?"
+              "ko": "여기에는 지금까지 들어오지 않았고, 안내 데스크에 물어볼 수 있어요.",
+              "de": "Hier wurde bisher nichts abgegeben. An der Parkinformation kann man noch nachfragen.",
+              "en": "Nothing has been handed in here so far. The visitor can still ask at the park information desk."
             }
           ],
           "correctIndex": 2,
           "explanation": {
-            "ko": "이 표현의 내용은 “아직 들어온 분실물은 없는데요. 공원 안내 데스크에 한번 문의해 보시겠어요?”입니다. 시간, 대상, 질문인지 진술인지까지 함께 확인하세요.",
-            "de": "Gemeint ist: Bei uns wurde bisher nichts abgegeben. Möchten Sie einmal bei der Information des Parks nachfragen? Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
-            "en": "The meaning is: Nothing has been turned in here yet. Would you like to ask at the park information desk? Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
+            "ko": "‘아직 … 없는데요’는 현재 이곳의 상황이고 ‘문의해 보시겠어요?’는 다음 행동의 제안이에요. 안내 데스크가 이미 확인했거나 물건을 받았다는 말은 없어요.",
+            "de": "아직 … 없는데요 beschreibt den Stand hier vor Ort. 문의해 보시겠어요? schlägt eine Nachfrage vor. Die Information hat die Sache weder nachweislich erhalten noch bereits nachgesehen.",
+            "en": "아직 … 없는데요 gives the current status here. 문의해 보시겠어요? suggests trying another desk. There is no report that the desk has already checked or received the item."
           },
           "sourceIds": [
             "smalltalk_b2_0124"
@@ -27345,7 +27345,7 @@
       },
       "intro": {
         "ko": "조회수가 높아도 추천 화면에 오래 나왔을 수 있으니 선호와 구분해야 한다고 말해요. 이어지는 표현도 함께 익혀 보세요.",
-        "de": "Du weist darauf hin, dass viele Aufrufe auch durch lange Empfehlungseinblendungen entstehen können. Lerne auch die weiteren Ausdrücke dieser Lektion kennen.",
+        "de": "Du weist darauf hin, dass ein Beitrag oft aufgerufen werden kann, weil er lange unter den Empfehlungen zu sehen war. Die vielen Aufrufe allein verraten also wenig über die Vorlieben des Publikums. Lerne auch die weiteren Ausdrücke dieser Lektion kennen.",
         "en": "You point out that high views may result from prolonged recommendation exposure and should be distinguished from preference. Explore the other expressions in this lesson too."
       },
       "contentIds": [
@@ -27474,7 +27474,7 @@
           "skill": "situation",
           "prompt": {
             "ko": "조회수가 높아도 추천 화면에 오래 나왔을 수 있으니 선호와 구분해야 한다고 말해요.\n이 뜻을 가장 정확히 전하는 표현은 무엇인가요?",
-            "de": "Du weist darauf hin, dass viele Aufrufe auch durch lange Empfehlungseinblendungen entstehen können.\nWelche Äußerung drückt genau diese Absicht aus?",
+            "de": "Du weist darauf hin, dass ein Beitrag oft aufgerufen werden kann, weil er lange unter den Empfehlungen zu sehen war. Die vielen Aufrufe allein verraten also wenig über die Vorlieben des Publikums.\nWelche Äußerung drückt genau diese Absicht aus?",
             "en": "You point out that high views may result from prolonged recommendation exposure and should be distinguished from preference.\nWhich expression conveys this precise intention?"
           },
           "options": [
@@ -31581,7 +31581,7 @@
       },
       "intro": {
         "ko": "관광지 수용력을 정의할 때 주민 생활권까지 포함했는지 확인해요. 이어지는 표현도 함께 익혀 보세요.",
-        "de": "Du fragst, ob bei touristischer Tragfähigkeit auch der Lebensraum der Anwohner berücksichtigt wurde. Lerne auch die weiteren Ausdrücke dieser Lektion kennen.",
+        "de": "Du fragst, ob bei der Definition der touristischen Belastungsgrenze auch der Lebensraum der Anwohner und ihr Recht darauf berücksichtigt wurden. Lerne auch die weiteren Ausdrücke dieser Lektion kennen.",
         "en": "You check whether tourism capacity was defined to include residents' living space and rights. Explore the other expressions in this lesson too."
       },
       "contentIds": [
@@ -31671,7 +31671,7 @@
           "skill": "situation",
           "prompt": {
             "ko": "관광지 수용력을 정의할 때 주민 생활권까지 포함했는지 확인해요.\n이 뜻을 가장 정확히 전하는 표현은 무엇인가요?",
-            "de": "Du fragst, ob bei touristischer Tragfähigkeit auch der Lebensraum der Anwohner berücksichtigt wurde.\nWelche Äußerung drückt genau diese Absicht aus?",
+            "de": "Du fragst, ob bei der Definition der touristischen Belastungsgrenze auch der Lebensraum der Anwohner und ihr Recht darauf berücksichtigt wurden.\nWelche Äußerung drückt genau diese Absicht aus?",
             "en": "You check whether tourism capacity was defined to include residents' living space and rights.\nWhich expression conveys this precise intention?"
           },
           "options": [
@@ -33368,7 +33368,7 @@
       },
       "intro": {
         "ko": "잠재력이라는 기준에 평가자와 닮은 사람을 선호하는 편향이 숨어 있을 수 있다고 질문해요. 이어지는 표현도 함께 익혀 보세요.",
-        "de": "Du hinterfragst, ob das Kriterium Potenzial eine Vorliebe für den Bewertenden ähnliche Personen verdeckt. Lerne auch die weiteren Ausdrücke dieser Lektion kennen.",
+        "de": "Du fragst, ob sich hinter dem Kriterium „Potenzial“ eine Vorliebe für Bewerbende verbirgt, die den Bewertenden ähneln. Lerne auch die weiteren Ausdrücke dieser Lektion kennen.",
         "en": "You question whether the criterion of potential hides a preference for people similar to the evaluator. Explore the other expressions in this lesson too."
       },
       "contentIds": [
@@ -33458,7 +33458,7 @@
           "skill": "situation",
           "prompt": {
             "ko": "잠재력이라는 기준에 평가자와 닮은 사람을 선호하는 편향이 숨어 있을 수 있다고 질문해요.\n이 뜻을 가장 정확히 전하는 표현은 무엇인가요?",
-            "de": "Du hinterfragst, ob das Kriterium Potenzial eine Vorliebe für den Bewertenden ähnliche Personen verdeckt.\nWelche Äußerung drückt genau diese Absicht aus?",
+            "de": "Du fragst, ob sich hinter dem Kriterium „Potenzial“ eine Vorliebe für Bewerbende verbirgt, die den Bewertenden ähneln.\nWelche Äußerung drückt genau diese Absicht aus?",
             "en": "You question whether the criterion of potential hides a preference for people similar to the evaluator.\nWhich expression conveys this precise intention?"
           },
           "options": [
@@ -33779,7 +33779,7 @@
       },
       "intro": {
         "ko": "진료 우선순위 알고리즘의 오류에 대해 병원과 공급자 중 누가 책임지는지 물어봐요. 이어지는 표현도 함께 익혀 보세요.",
-        "de": "Du fragst, ob das Krankenhaus oder der Anbieter für Fehler im Triage-Algorithmus verantwortlich ist. Lerne auch die weiteren Ausdrücke dieser Lektion kennen.",
+        "de": "Du fragst, ob das Krankenhaus oder der Anbieter für Fehler in einem Algorithmus verantwortlich ist, der die Reihenfolge der Behandlung bestimmt. Lerne auch die weiteren Ausdrücke dieser Lektion kennen.",
         "en": "You ask whether the hospital or supplier is accountable for errors in an algorithm that prioritizes care. Explore the other expressions in this lesson too."
       },
       "contentIds": [
@@ -33869,7 +33869,7 @@
           "skill": "situation",
           "prompt": {
             "ko": "진료 우선순위 알고리즘의 오류에 대해 병원과 공급자 중 누가 책임지는지 물어봐요.\n이 뜻을 가장 정확히 전하는 표현은 무엇인가요?",
-            "de": "Du fragst, ob das Krankenhaus oder der Anbieter für Fehler im Triage-Algorithmus verantwortlich ist.\nWelche Äußerung drückt genau diese Absicht aus?",
+            "de": "Du fragst, ob das Krankenhaus oder der Anbieter für Fehler in einem Algorithmus verantwortlich ist, der die Reihenfolge der Behandlung bestimmt.\nWelche Äußerung drückt genau diese Absicht aus?",
             "en": "You ask whether the hospital or supplier is accountable for errors in an algorithm that prioritizes care.\nWhich expression conveys this precise intention?"
           },
           "options": [
