@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 
 import '../../l10n/generated/app_localizations.dart';
 import '../../services/storage_service.dart';
+import 'intro_tokens.dart' show IntroFonts;
 import 'level_seal_art.dart';
 
 /// Frame 72 is the first frame with the stone outside the approved 60 fps shot.
@@ -231,7 +232,7 @@ class _LevelSealCelebrationState extends State<LevelSealCelebration>
                           Text(
                             total,
                             style: TextStyle(
-                              fontFamily: 'Lora',
+                              fontFamily: IntroFonts.serif,
                               fontSize: 51 * s,
                               height: 1.04,
                               fontWeight: FontWeight.w700,
@@ -241,7 +242,7 @@ class _LevelSealCelebrationState extends State<LevelSealCelebration>
                           Text(
                             next,
                             style: TextStyle(
-                              fontFamily: 'Lora',
+                              fontFamily: IntroFonts.serif,
                               fontSize: 22 * s,
                               height: 1.32,
                               color: const Color(0xff2e5144),

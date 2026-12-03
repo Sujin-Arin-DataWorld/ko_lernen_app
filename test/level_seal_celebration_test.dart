@@ -15,15 +15,43 @@ import 'package:ko_lernen_app/widgets/sori/milestone_celebration.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class _SealBundle extends CachingAssetBundle {
+  final paths = <String>{};
+
   @override
-  Future<ByteData> load(String key) =>
-      SynchronousFuture(ByteData.sublistView(File(key).readAsBytesSync()));
+  Future<ByteData> load(String key) {
+    paths.add(key);
+    return SynchronousFuture(ByteData.sublistView(File(key).readAsBytesSync()));
+  }
+
   @override
-  Future<String> loadString(String key, {bool cache = true}) =>
-      SynchronousFuture(File(key).readAsStringSync());
+  Future<String> loadString(String key, {bool cache = true}) {
+    paths.add(key);
+    return SynchronousFuture(File(key).readAsStringSync());
+  }
 }
 
 void main() {
+  testWidgets('the two localized seals use every bundled illustration', (
+    tester,
+  ) async {
+    final bundle = _SealBundle();
+    await tester.runAsync(() async {
+      for (final level in [5, 10]) {
+        for (final lang in ['de', 'en']) {
+          final art = await LevelSealArt.load(bundle, level, lang);
+          art.dispose();
+        }
+      }
+    });
+    final files = Directory('assets/illustrations/milestones')
+        .listSync()
+        .whereType<File>();
+    expect(
+      bundle.paths,
+      files.map((f) => f.path.replaceAll('\\', '/')).toSet(),
+    );
+  });
+
   for (final (level, reduce) in [(5, false), (10, true)]) {
     testWidgets(
       'level $level returns to the same route one second after the seal leaves',

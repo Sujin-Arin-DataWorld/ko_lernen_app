@@ -163,9 +163,10 @@ void main() {
     // +2: approved Dokkaebi introduction and its separately owned flame frame.
     // +7: approved game materials, measured art metrics and presentation views.
     // +2: culture-stories entry card and scenario culture card (#449).
-    expect(actual, hasLength(200));
+    // Level-up seal artwork and its accessible celebration route.
+    expect(actual, hasLength(202));
     expect(actual.toSet(), hasLength(actual.length));
-    expect(listed, hasLength(200));
+    expect(listed, hasLength(202));
     expect(listed.toSet(), hasLength(listed.length));
 
     actual.sort();
