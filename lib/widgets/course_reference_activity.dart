@@ -13,6 +13,7 @@ import '../screens/review_session_screen.dart';
 import '../screens/word_web_screen.dart';
 import '../services/course_activity_scope.dart';
 import '../services/word_relation_service.dart';
+import 'app_loading.dart';
 import 'course_cloze_game_button.dart';
 import 'course_reading_cards.dart';
 import 'course_study_exercise.dart';
@@ -54,7 +55,7 @@ class CourseReferenceActivity extends StatelessWidget {
         builder: (context, snapshot) =>
             snapshot.connectionState == ConnectionState.done
             ? _shelf(context, snapshot.data ?? const [])
-            : const Center(child: CircularProgressIndicator()),
+            : const AppLoading(),
       );
     }
     return _shelf(context, const []);

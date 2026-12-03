@@ -11,6 +11,7 @@ import '../services/word_relation_service.dart';
 import '../services/custom_pack_service.dart';
 import '../services/sound_service.dart';
 import '../services/vocab_nuance_service.dart';
+import '../widgets/app_loading.dart';
 import '../widgets/sori/button.dart';
 import '../widgets/sori/card.dart';
 import '../widgets/sori/empty_state.dart';
@@ -40,6 +41,7 @@ class _VocabNuanceScreenState extends State<VocabNuanceScreen> {
   int _index = 0;
   int _score = 0;
   String? _picked;
+  List<WordRelationCluster>? _roundCanonical;
   late final List<ExtractedWord> _source;
 
   @override
@@ -51,7 +53,11 @@ class _VocabNuanceScreenState extends State<VocabNuanceScreen> {
         const [];
   }
 
-  void _pick(VocabNuanceQuestion question, String korean) {
+  void _pick(
+    VocabNuanceQuestion question,
+    String korean,
+    List<WordRelationCluster> canonical,
+  ) {
     if (_picked != null) {
       return;
     }
@@ -62,6 +68,8 @@ class _VocabNuanceScreenState extends State<VocabNuanceScreen> {
       SoundService.wrong();
     }
     setState(() {
+      // New catalog data must not replace a question the learner has answered.
+      _roundCanonical ??= canonical;
       _picked = korean;
       if (correct) {
         _score++;
@@ -98,19 +106,24 @@ class _VocabNuanceScreenState extends State<VocabNuanceScreen> {
   @override
   Widget build(BuildContext context) {
     final canonical = widget.canonical;
-    if (canonical != null) return _buildQuiz(context, canonical);
+    if (canonical != null) return _buildQuiz(context, _roundCanonical ?? canonical);
     return FutureBuilder<List<WordRelationCluster>>(
       future: WordRelationService.loadFromBundle(
         DefaultAssetBundle.of(context),
       ),
-      builder: (context, snapshot) =>
-          snapshot.connectionState == ConnectionState.done
-          ? _buildQuiz(context, snapshot.data ?? const [])
-          : const Center(child: CircularProgressIndicator()),
+      builder: (context, snapshot) => _buildQuiz(
+        context,
+        _roundCanonical ?? snapshot.data ?? const [],
+        loading: _roundCanonical == null && snapshot.connectionState != ConnectionState.done,
+      ),
     );
   }
 
-  Widget _buildQuiz(BuildContext context, List<WordRelationCluster> canonical) {
+  Widget _buildQuiz(
+    BuildContext context,
+    List<WordRelationCluster> canonical, {
+    bool loading = false,
+  }) {
     final t = AppL10n.of(context);
     final language = Localizations.localeOf(context).languageCode == 'en'
         ? 'en'
@@ -135,6 +148,7 @@ class _VocabNuanceScreenState extends State<VocabNuanceScreen> {
       canonical: canonical,
     );
     if (questions.isEmpty) {
+      if (loading && _source.isNotEmpty) return const AppLoading();
       final study = VocabNuanceService.studyClustersFor(_source, canonical);
       if (study.length == 1) return WordWebStudyScreen(cluster: study.single);
       if (study.isNotEmpty) {
@@ -199,6 +213,7 @@ class _VocabNuanceScreenState extends State<VocabNuanceScreen> {
                     _index = 0;
                     _score = 0;
                     _picked = null;
+                    _roundCanonical = null;
                   }),
                 ),
               ],
@@ -239,7 +254,7 @@ class _VocabNuanceScreenState extends State<VocabNuanceScreen> {
                   idleBorderColor: SoriColors.primary,
                   semanticTapEnabled: true,
                   onSelected: _picked == null
-                      ? () => _pick(question, option.korean)
+                      ? () => _pick(question, option.korean, canonical)
                       : null,
                 ),
               );

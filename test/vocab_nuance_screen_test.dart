@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:ui' show SemanticsAction, Tristate;
 
 import 'package:flutter/material.dart';
@@ -39,6 +40,66 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     await Storage.init();
   });
+
+  testWidgets(
+    'a slow relation catalog preserves an answered local Hanja question',
+    (tester) async {
+      addTearDown(tester.view.resetPhysicalSize);
+      addTearDown(tester.view.resetDevicePixelRatio);
+      final words = [
+        ..._words,
+        ExtractedWord.manual(
+          korean: '좀',
+          translationDe: 'ein bisschen',
+          translationEn: 'a bit',
+        ),
+        ExtractedWord.manual(
+          korean: '조금',
+          translationDe: 'ein wenig',
+          translationEn: 'a little',
+        ),
+        ExtractedWord.manual(
+          korean: '천천히',
+          translationDe: 'langsam',
+          translationEn: 'slowly',
+        ),
+      ];
+      await CustomPackService.save(_pack(words: words));
+      final delayed = _DelayedRelationsBundle();
+      final raw = await tester.runAsync(
+        () => rootBundle.loadString(WordRelationService.assetPath),
+      );
+      final enriched = VocabNuanceService.questionsFor(
+        words,
+        language: 'en',
+        canonical: WordRelationService.parseClusters(raw!),
+      );
+      expect(enriched.first.kind, VocabNuanceQuestionKind.relation);
+      await _pumpNuance(
+        tester,
+        key: const ValueKey('pending-relations'),
+        locale: const Locale('en'),
+        size: const Size(390, 844),
+        textScale: 1,
+        bundle: delayed,
+      );
+      final first = VocabNuanceService.questionsFor(
+        words,
+        language: 'en',
+      ).first;
+      expect(first.kind, VocabNuanceQuestionKind.register);
+      expect(find.text(first.promptEn), findsOneWidget);
+      final choice = find.widgetWithText(QuizChoice, first.correctKorean);
+      await _makeHitTestable(tester, choice);
+      await tester.tap(choice);
+      await tester.pump();
+      delayed.relations.complete(raw);
+      await tester.pumpAndSettle();
+      expect(find.text(first.promptEn), findsOneWidget);
+      expect(find.text(first.explanationEn), findsOneWidget);
+      expect(find.text(enriched.first.promptEn), findsNothing);
+    },
+  );
 
   testWidgets('DE and EN question feedback reflows across the locked matrix', (
     tester,
@@ -589,6 +650,7 @@ Future<void> _pumpNuance(
   required double textScale,
   String packId = _packId,
   List<ExtractedWord>? words,
+  AssetBundle? bundle,
   bool disableAnimations = true,
 }) async {
   tester.view.physicalSize = size;
@@ -606,12 +668,26 @@ Future<void> _pumpNuance(
           disableAnimations: disableAnimations,
           textScaler: TextScaler.linear(textScale),
         ),
-        child: child!,
+        child: bundle == null
+            ? child!
+            : DefaultAssetBundle(bundle: bundle, child: child!),
       ),
       home: VocabNuanceScreen(key: key, packId: packId, words: words),
     ),
   );
   await tester.pump();
+}
+
+class _DelayedRelationsBundle extends CachingAssetBundle {
+  final relations = Completer<String>();
+  @override
+  Future<ByteData> load(String key) => rootBundle.load(key);
+
+  @override
+  Future<String> loadString(String key, {bool cache = true}) =>
+      key == WordRelationService.assetPath
+      ? relations.future
+      : rootBundle.loadString(key, cache: cache);
 }
 
 Future<void> _makeHitTestable(WidgetTester tester, Finder target) async {

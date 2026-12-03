@@ -105,9 +105,16 @@ class _VocabNotebookPracticeScreenState
           ),
           builder: (context, snapshot) {
             final canonical = snapshot.data ?? const <WordRelationCluster>[];
-            final playable = snapshot.connectionState == ConnectionState.done &&
-                (VocabNuanceService.studyClustersFor(pack.words, canonical).isNotEmpty ||
-                 VocabNuanceService.questionsFor(pack.words, language: language, canonical: canonical).isNotEmpty);
+            final playable =
+                VocabNuanceService.studyClustersFor(
+                  pack.words,
+                  canonical,
+                ).isNotEmpty ||
+                VocabNuanceService.questionsFor(
+                  pack.words,
+                  language: language,
+                  canonical: canonical,
+                ).isNotEmpty;
             return SoriButton.outlined(
               label: t.vocabNotebookNuanceCta,
               fullWidth: true,

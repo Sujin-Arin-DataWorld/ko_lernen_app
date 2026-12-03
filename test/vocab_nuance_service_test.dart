@@ -111,6 +111,15 @@ void main() {
       ),
     ];
     final pair = [_w('좀', 'ein bisschen'), _w('조금', 'ein wenig')];
+    expect(VocabNuanceService.studyClustersFor(pair, corpus), [corpus.first]);
+    expect(VocabNuanceService.studyClustersFor([pair.first], corpus), isEmpty);
+    expect(
+      VocabNuanceService.studyClustersFor([
+        pair.first,
+        _w('학교', 'Schule'),
+      ], corpus),
+      isEmpty,
+    );
     final notebooks = VocabNuanceService.questionsFor([
       ...pair,
       _w('학교', 'Schule'),

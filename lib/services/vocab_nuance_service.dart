@@ -113,15 +113,23 @@ class VocabNuanceService {
     return clusters;
   }
 
-  static List<WordRelationCluster> studyClustersFor(Iterable<ExtractedWord> words, List<WordRelationCluster> canonical) {
+  static List<WordRelationCluster> studyClustersFor(
+    Iterable<ExtractedWord> words,
+    List<WordRelationCluster> canonical,
+  ) {
     final notebook = {for (final word in words) word.korean: word};
     bool matches(String ko, String de, String en) {
       final word = notebook[ko];
       return word != null && _matchesGloss(word, de, en);
     }
-    return canonical.where((cluster) =>
-        matches(cluster.sourceKo, cluster.sourceDe, cluster.sourceEn) ||
-        [...cluster.synonyms, ...cluster.antonyms, ...cluster.related].any((n) => matches(n.ko, n.de, n.en))).toList();
+    return [
+      for (final cluster in canonical)
+        if (matches(cluster.sourceKo, cluster.sourceDe, cluster.sourceEn) &&
+            [...cluster.synonyms, ...cluster.antonyms].any(
+              (neighbor) => matches(neighbor.ko, neighbor.de, neighbor.en),
+            ))
+          cluster,
+    ];
   }
 
   static List<VocabNuanceQuestion> questionsFor(
