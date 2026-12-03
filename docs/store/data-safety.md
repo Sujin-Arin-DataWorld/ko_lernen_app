@@ -41,6 +41,12 @@ and production consoles.
   only when notifications are enabled. Server token cleanup is retryable.
 - Gye is an optional community feature behind a local year-only self-attested
   age gate. It is not verified identity or verified age.
+- Contact discovery is optional on Android and iOS. A verified account can
+  grant Contacts access and request a match. The app sends phone-number
+  digests to Firebase for that request and keeps address-book names on the
+  device. A separate setting controls whether other learners can find the
+  account. When enabled, the server stores a keyed lookup digest of the
+  account's verified phone number. Disabling discoverability removes that entry.
 - Camera/gallery images remain in app-managed local storage. ML Kit OCR runs
   on-device. Portable Firestore/shared payloads strip book thumbnails and word
   image references. User-requested analysis transmits OCR-extracted/corrected
@@ -53,8 +59,8 @@ and production consoles.
   entered TTS text can be sent to the configured function and Google Cloud
   Text-to-Speech; generated audio can be cached in Firebase Storage.
 - Android explicitly removes `AD_ID`, AdServices Ad ID, `READ_MEDIA_IMAGES`,
-  and `READ_EXTERNAL_STORAGE`. There is no active ad SDK. The app does not
-  request location, contacts, or microphone permission.
+  and `READ_EXTERNAL_STORAGE`. There is no active ad SDK. Android
+  `READ_CONTACTS` and iOS Contacts access are requested for contact discovery.
 - Network processing uses HTTPS/TLS. The repository does not prove that every
   connection uses TLS 1.3.
 
@@ -68,7 +74,9 @@ provider exception or a configured integration must be checked.
 | Play data type | Collected off-device? | Optional or required | Ephemeral? | Purpose(s) in release code | Shared? / review note |
 |---|---:|---|---:|---|---|
 | Personal info — Email address | Yes, when supplied by Google/Apple sign-in | Optional account link; required within cloud-account feature | No | Account management; cloud backup | Provisional No for provider/service processing; verify live provider configuration and contracts |
-| Personal info — Name / display name | Yes, when supplied by Google/Apple sign-in | Optional account link | No | Account profile/UI | Provisional No; verify provider configuration |
+| Personal info — Name / display name | Yes, when supplied by Google/Apple/Facebook sign-in | Optional account link | No | Account profile/UI | Provisional No; verify provider configuration |
+| Personal info — Phone number | Yes, for Firebase SMS verification | Required within the profile phone-verification flow | No | Account verification; optional contact discovery | Verify signed build and live SMS configuration |
+| Contacts | Phone-number digests are sent when a user requests contact discovery | Optional | Request digests are used for matching. A separate opt-in stores an account-linked lookup digest of the verified phone number | App functionality | Verify the Contacts declaration, processor treatment, and the published disclosure before enabling contact discovery |
 | User IDs — Firebase UID and provider association | Yes | Anonymous UID is automatic after cloud startup; durable provider link is optional | No | Authentication; account management; Gye/sharing/push ownership; durable cloud-backup key | Provisional No for provider/service processing; verify live provider configuration and contracts |
 | Financial info — Purchase history / transaction state | No in the current app | — | — | No purchase or subscription flow | Do not carry forward this declaration solely because an older release or retired provider project may retain historical transaction records |
 | App activity — Learning progress, game/SRS/streak data | Yes only after Google/Apple durable link | Optional cloud-backup feature; required within backup/sync | No | App functionality; account sync/restore | Provisional No; Firebase service-provider/configuration review required |
@@ -82,7 +90,7 @@ provider exception or a configured integration must be checked.
 | Photos and videos — book/word photos | **No** in current app/server payloads | Local optional feature | Local only | On-device OCR and local customization | Not uploaded; do not declare broad photo collection solely because the system picker/camera is used |
 | Audio files / voice recordings | No | — | — | App does not record the user | Text can be sent for TTS; that is text processing, not collection of a user audio recording |
 | Advertising ID | No | — | — | No ads/tracking | Android manifest removes `AD_ID` and AdServices Ad ID |
-| Location, contacts, calendar, health, microphone, browsing history | No repository evidence of collection | — | — | — | Re-check the signed build and newly added SDKs before submission |
+| Location, calendar, health, browsing history | No repository evidence of collection | — | — | — | Re-check the signed build and newly added SDKs before submission |
 
 ### Play form-level answers to review
 
@@ -92,8 +100,8 @@ provider exception or a configured integration must be checked.
   `https://hangul-sori.com/account-deletion` provides instructions and an
   email fallback. Confirm the signed build and public page before submitting
   this answer.
-- **Account creation:** Firebase creates an anonymous account automatically; the
-  account can later be linked to Google or Apple.
+- **Account creation:** Firebase creates an anonymous account automatically.
+  A user can link it to Google, Apple, or Facebook when the provider is configured.
 - **Deletion scope:** After the protected backend and signed app are deployed
   and verified, the designed in-app flow covers known Firestore account data,
   Firebase Authentication, local app data/media/cache, push transition, and a
@@ -116,6 +124,7 @@ to a billing provider because no purchase SDK is present.
 |---|---|---|
 | Contact Info — Email Address | Google/Apple sign-in when supplied | App functionality; account management |
 | Contact Info — Name | Provider display name when supplied | App functionality |
+| Contact Info — Phone Number | Firebase SMS verification and optional discoverability | App functionality; account management |
 | Identifiers — User ID | Firebase UID and provider association | App functionality; account management; developer analytics as applicable |
 | User Content — Other User Content | Durable cloud-backup text/custom learning content; Gye UGC; shared packs; requested OCR/text processing | App functionality; moderation |
 | Usage Data — Product Interaction | Learning backup when linked; Analytics only after opt-in | App functionality; analytics |
@@ -127,13 +136,14 @@ to a billing provider because no purchase SDK is present.
 | Identifiers — Device ID | Firebase installation/SDK identifiers and FCM token behavior must be checked against the exact signed SDK versions and live configuration |
 | Diagnostics — Crash Data / Performance Data | Crashlytics is opt-in, but current Firebase Apple disclosure and project configuration determine the final linked/not-linked answer |
 | Usage Data — Product Interaction | Analytics is opt-in; verify whether current Firebase configuration links it to any account/user identifier |
+| Contacts | Phone-number digests are sent with an authenticated request when a user chooses contact discovery. Review Apple's collection and retention definitions against the production function and privacy disclosure. |
 
 ### Not collected by the app as an off-device Apple category
 
 - Photos/Videos: book and word images stay on-device and are stripped from
   portable payloads.
 - Audio Data: the app does not record user audio.
-- Precise or coarse location, contacts, health/fitness, browsing history, and
+- Precise or coarse location, health/fitness, browsing history, and
   advertising identifier: no release-code collection identified.
 
 ### Tracking

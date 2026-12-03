@@ -140,7 +140,8 @@ android {
         applicationId = "com.sujinarin.ko_lernen_app"
         // The App Secret belongs only in Firebase / Meta. Both values here are public client identifiers.
         val facebookId = providers.gradleProperty("FACEBOOK_APP_ID")
-            .orElse(providers.environmentVariable("FACEBOOK_APP_ID")).orElse("0").get()
+            .orElse(providers.environmentVariable("FACEBOOK_APP_ID"))
+            .orNull?.takeIf { it.isNotBlank() } ?: "0"
         val facebookToken = providers.gradleProperty("FACEBOOK_CLIENT_TOKEN")
             .orElse(providers.environmentVariable("FACEBOOK_CLIENT_TOKEN")).orElse("").get()
         resValue("string", "facebook_app_id", facebookId)
