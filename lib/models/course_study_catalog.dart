@@ -169,6 +169,7 @@ class CourseStudyItem {
       responseMode = json['responseMode'] as String?,
       skill = json['skill'] as String,
       sourceKo = json['sourceKo'] as String,
+      sourceImage = json['sourceImage'] as String?,
       modelKo = json['modelKo'] as String,
       prompt = CurriculumText.fromJson(json['prompt'] as Map<String, dynamic>),
       feedback = CurriculumText.fromJson(
@@ -192,6 +193,7 @@ class CourseStudyItem {
   final String? responseMode;
   final String skill;
   final String sourceKo;
+  final String? sourceImage;
   final String modelKo;
   final CurriculumText prompt;
   final CurriculumText feedback;

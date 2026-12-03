@@ -7180,8 +7180,8 @@
             "concept_a2_work_study"
           ],
           "data": {
-            "promptDe": "Ich habe die Angabe online gesehen und will sie deshalb noch einmal in einer offiziellen Quelle prüfen.",
-            "promptEn": "I saw it online, so I'm going to check it again in an official source.",
+            "promptDe": "Noch nicht. Ich habe es im Internet gesehen. Ich prüfe die Informationen zu Hwaseong noch einmal.",
+            "promptEn": "Not yet. I saw it online. I'll check the Hwaseong information again.",
             "options": [
               {
                 "ko": "아직요. 인터넷에서 봤어요. 수원화성 안내를 다시 확인할게요."

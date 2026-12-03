@@ -24,6 +24,18 @@ DistractorCandidate _c(
 void main() {
   final target = _c('하다', 'machen', pos: 'Verb', level: 'A1');
 
+  test('keeps overlapping everyday meanings off the same matching board', () {
+    final pairs = [
+      (_c('전철', 'electric train', pack: 'travel'), _c('지하철', 'subway')),
+      (_c('교차로', 'intersection', pack: 'travel'), _c('사거리', 'crossroads')),
+      (_c('단톡방', 'group chat', pack: 'chat'), _c('가족 단톡', 'family chat')),
+    ];
+    for (final (word, other) in pairs) {
+      expect(translationContrastFor(word)(other), isFalse);
+      expect(translationContrastFor(word)(_c('승강장', 'platform')), isTrue);
+    }
+  });
+
   test('excludes synonyms and intersecting glosses in either order', () {
     final help = _c('돕다', 'to help', pack: 'practice');
     final favor = _c(

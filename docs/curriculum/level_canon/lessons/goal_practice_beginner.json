@@ -107,9 +107,9 @@
       "role": "objective",
       "skill": "speaking",
       "prompt": {
-        "ko": "각 자음에 ㅏ를 붙인다고 생각하고 왼쪽부터 한 음절씩 소리 내세요. 첫소리 ㅇ은 소리가 없어요.",
-        "de": "Setz in Gedanken ㅏ hinter jeden Konsonanten. Lies die Silben von links nach rechts laut. Am Silbenanfang bleibt ㅇ stumm.",
-        "en": "Imagine pairing each consonant with ㅏ. Say the resulting syllables from left to right. Initial ㅇ is silent."
+        "ko": "각 자음에 ㅏ를 붙인다고 생각하고 왼쪽부터 한 음절씩 소리 내세요.",
+        "de": "Setz in Gedanken ㅏ hinter jeden Konsonanten. Lies die Silben von links nach rechts laut.",
+        "en": "Imagine pairing each consonant with ㅏ. Say the resulting syllables from left to right."
       },
       "sourceKo": "ㅊ  ㅆ  ㅋ  ㄸ  ㄷ  ㅃ  ㅎ  ㅉ  ㄲ",
       "modelKo": "차 싸 카 따 다 빠 하 짜 까",
@@ -480,7 +480,7 @@
         "de": "Jemand plant einen Besuch in Korea. Nenn die Jahreszeit und das heutige Wetter. Sag anhand der Notiz, welches Wetter du morgen erwartest.",
         "en": "A friend is planning to come to Korea. Say what season it is and what the weather is like today. Use the note to predict tomorrow’s weather."
       },
-      "sourceKo": "계절   겨울\n오늘   춥고 바람이 붊\n내일   눈이 올 가능성이 큼",
+      "sourceKo": "계절   겨울\n오늘   춥고 바람이 붊\n내일 예보   눈",
       "modelKo": "지금은 겨울이에요. 오늘은 춥고 바람이 불어요. 내일은 눈이 오겠어요.",
       "feedback": {
         "ko": "겨울이라는 계절, 오늘 느끼는 날씨, 내일의 예상을 구별했나요? 내일 일은 눈이 오겠어요처럼 말할 수 있어요.",
@@ -501,8 +501,8 @@
         "de": "Du überlegst, was du heute anziehen sollst. Beschreib die Vor- und Nachteile beider Kleidungsstücke. Was spricht für und gegen die Farbe des Mantels? Sag dann, welches Kleidungsstück du wählst.",
         "en": "You’re deciding what to wear today. Tell a friend what you like about each piece and what could be a problem. Say what’s good about the coat’s color and what makes it less practical. Then choose what to wear."
       },
-      "sourceKo": "흰 코트   따뜻해요 / 흰색이 예뻐요 / 조금만 더러워져도 보여요.\n파란 점퍼   가벼워요 / 얇아요.",
-      "modelKo": "흰 코트는 따뜻해요. 흰색이 예쁘지만 조금만 더러워져도 보여요. 파란 점퍼는 가볍지만 얇아요. 오늘은 추워서 코트를 입을래요.",
+      "sourceKo": "흰 코트   따뜻해요 / 흰색이 예뻐요 / 때가 잘 보여요.\n파란 점퍼   가벼워요 / 얇아요.",
+      "modelKo": "흰 코트는 따뜻해요. 흰색은 예쁘지만 때가 잘 보여요. 파란 점퍼는 가볍지만 얇아요. 오늘은 추워서 코트를 입어요.",
       "feedback": {
         "ko": "흰색은 예쁘지만 때가 잘 보여요. 파란 점퍼는 가볍지만 얇아요. 색과 옷에 관해 무엇이 좋고 무엇이 아쉬운지 구별했나요?",
         "de": "Dir gefällt das Weiß, aber auf Weiß sieht man den Schmutz schnell. Die blaue Jacke ist leicht, aber dünn. Hast du sowohl die Farbe als auch die Kleidungsstücke verglichen?",
@@ -565,8 +565,8 @@
       "role": "objective",
       "skill": "speaking",
       "prompt": {
-        "ko": "학교 행사에서 지난 학기 선생님을 만났어요. 학생과 선생님 역할을 번갈아 안부를 주고받으세요. 학생은 합니다체로 인사하고 선생님의 질문에도 답하세요.",
-        "de": "Bei einer Schulveranstaltung triffst du deine Lehrkraft vom letzten Semester wieder. Spiel beide Rollen. Begrüße die Lehrkraft als Schüler oder Schülerin im formellen Stil. Frag, wie es ihr seit dem letzten Semester ergangen ist, und beantworte ihre Gegenfrage.",
+        "ko": "학교 행사에서 지난 학기 선생님을 만났어요. 학생과 선생님 역할을 번갈아 안부를 주고받으세요. 학생은 합니다체로 인사하고 먼저 안부를 물으세요. 선생님이 되물으면 자기 안부도 전하세요.",
+        "de": "Bei einer Schulveranstaltung triffst du deine Lehrkraft vom letzten Semester wieder. Spiel beide Rollen. Begrüße die Lehrkraft als Schüler oder Schülerin im formellen Stil (합니다체). Frag, wie es ihr seit dem letzten Semester ergangen ist, und beantworte ihre Gegenfrage.",
         "en": "At a school event you meet your teacher from last semester. Play both roles. As the student, greet the teacher using 합니다체, the formal polite speech style, ask how they’ve been, and answer their question in return."
       },
       "sourceKo": "지난 학기 한국어 수업 · 오늘 학교 행사에서 선생님과 다시 만남",

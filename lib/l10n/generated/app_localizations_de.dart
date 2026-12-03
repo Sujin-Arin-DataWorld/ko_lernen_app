@@ -12553,6 +12553,10 @@ class AppL10nDe extends AppL10n {
       'Wähle ein Stück für dein Zimmer. Die anderen Stücke können in einer späteren Schatztruhe wiederkommen.';
 
   @override
+  String get rewardChestCoinsSaved =>
+      'Diese Yeopjeon sind bereits sicher in deinem Guthaben.';
+
+  @override
   String get najeonChestEmptyTitle => 'Keine Schatztruhe wartet';
 
   @override

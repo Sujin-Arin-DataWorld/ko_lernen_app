@@ -15,8 +15,8 @@
   },
   "summary": {
     "trackedItemCount": 21587,
-    "mappedItemCount": 19010,
-    "explicitUnmappedItemCount": 2577,
+    "mappedItemCount": 19008,
+    "explicitUnmappedItemCount": 2579,
     "unparsedDraftSourceCount": 83,
     "byKind": {
       "canonical_scenario_brief": {
@@ -46,8 +46,8 @@
       },
       "satz": {
         "total": 7565,
-        "mapped": 6948,
-        "explicitUnmapped": 617
+        "mapped": 6946,
+        "explicitUnmapped": 619
       },
       "scenario": {
         "total": 920,
@@ -89,7 +89,7 @@
       "services_public_admin": 492,
       "communication_phone_digital": 336,
       "weather_nature_climate": 523,
-      "feelings_character": 764,
+      "feelings_character": 762,
       "social_etiquette_customs": 487,
       "language_learning_communication_repair": 240,
       "money_finance_contracts": 318,
@@ -91208,14 +91208,19 @@
       "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 2,
+        "score": 10,
+        "runnerUpScore": 6,
         "hits": {
-          "technology_digital_ai": [
-            "title:데이터"
+          "travel_accommodation": [
+            "title:여행"
           ],
-          "shopping_consumption": [
-            "pack:buy"
+          "technology_digital_ai": [
+            "title:데이터",
+            "pack:data",
+            "pack:app"
+          ],
+          "science_research_evidence": [
+            "pack:data"
           ]
         }
       },
@@ -100711,11 +100716,12 @@
       "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
+        "score": 8,
         "runnerUpScore": 0,
         "hits": {
           "money_finance_contracts": [
-            "title:요금"
+            "title:요금",
+            "pack:bill"
           ]
         }
       },
@@ -130852,7 +130858,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "돌려 말하기"
+        "vocabKo": "돌려 말하다"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -130900,7 +130906,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "솔직한 선"
+        "vocabKo": "솔직히 말하다"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -131332,7 +131338,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "잔을 따르다"
+        "vocabKo": "술을 따르다"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -131588,7 +131594,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "코골이 사과"
+        "vocabKo": "코를 골다"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -131748,7 +131754,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "오해 풀기"
+        "vocabKo": "오해를 풀다"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -131812,7 +131818,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "잔소리 해석"
+        "vocabKo": "걱정해서 하는 말"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -131828,7 +131834,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "칭찬 기억"
+        "vocabKo": "칭찬을 적어 두다"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -132244,7 +132250,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "일정표 공유"
+        "vocabKo": "일정표를 보내다"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -133332,7 +133338,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "음식 나르기"
+        "vocabKo": "음식을 나르다"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -134916,7 +134922,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "무처방"
+        "vocabKo": "처방전 없이"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -136369,7 +136375,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "데이터 충전"
+        "vocabKo": "데이터를 충전하다"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -137153,7 +137159,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "대형폐기"
+        "vocabKo": "대형 폐기물"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -137709,7 +137715,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "줄서다"
+        "vocabKo": "줄을 서다"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -137741,7 +137747,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "무료시식"
+        "vocabKo": "무료 시식"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -138150,7 +138156,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "손님 사전 알림"
+        "vocabKo": "미리 말해 두다"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -138214,7 +138220,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "문 닫힘"
+        "vocabKo": "문을 닫다"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -138726,7 +138732,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "인수 메모"
+        "vocabKo": "인계 메모"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -138934,7 +138940,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "가정 통신"
+        "vocabKo": "가정통신문"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -139302,7 +139308,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "숙소 이월"
+        "vocabKo": "숙소 예약을 변경하다"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -147324,7 +147330,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "화이팅"
+        "vocabKo": "파이팅"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -156028,11 +156034,12 @@
       "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
+        "score": 8,
         "runnerUpScore": 0,
         "hits": {
           "money_finance_contracts": [
-            "title:요금"
+            "title:요금",
+            "pack:bill"
           ]
         }
       },
@@ -333174,17 +333181,17 @@
       "itemId": "satz_a1_0203",
       "sourcePath": "tools/content_factory/drafts/c2_batch08_satz_unused_live.json",
       "approvalState": "draft_or_review_artifact",
-      "canonicalTopicId": "feelings_character",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "draft_vocab_topic_inheritance",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "draft_vocab_topic_inheritance",
-        "sourceVocabId": "",
-        "vocabKo": "화이팅"
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "satz",
@@ -364726,17 +364733,17 @@
       "itemId": "satz_a1_0299",
       "sourcePath": "tools/content_factory/drafts/c2_batch10_satz_unused_live.json",
       "approvalState": "draft_or_review_artifact",
-      "canonicalTopicId": "feelings_character",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "draft_vocab_topic_inheritance",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "draft_vocab_topic_inheritance",
-        "sourceVocabId": "",
-        "vocabKo": "화이팅"
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "satz",

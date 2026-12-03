@@ -130,7 +130,7 @@
       "teach": [
         {"target": "가", "explain": {"ko": "가의 ㄱ은 평음이에요. 가·카·까를 들어 보고 첫소리와 뒤따르는 모음 소리를 함께 비교해요.", "de": "Das ㄱ in 가 ist der ungespannte Laut. Hör dir 가, 카 und 까 an und vergleiche den Anfangslaut und den folgenden Vokal.", "en": "The ㄱ in 가 is the plain consonant. Listen to 가, 카 and 까, comparing both the initial consonant and the vowel that follows."}},
         {"target": "카", "explain": {"ko": "ㅋ: 숨이 세게 나와요. 입 앞에 손을 대 보세요.", "de": "ㅋ: mit Luftstoß wie k in „Kuh“. Halte die Hand vor den Mund.", "en": "ㅋ: with a puff of air like k in “key”. Hold your hand in front of your mouth."}},
-        {"target": "까", "explain": {"ko": "ㄲ: 목에 힘을 주고 숨은 거의 안 나와요.", "de": "ㄲ: gespannt, fast ohne Luft, wie k in „Skala“.", "en": "ㄲ: tense, almost no air, like k in “sky”."}}
+        {"target": "까", "explain": {"ko": "ㄲ: 목에 힘을 주고 숨은 거의 안 나와요.", "de": "ㄲ ist gespannt. Bei 까 spürst du vor dem Mund weniger Luft als bei 카.", "en": "ㄲ is tense. When you say 까, you feel less air on your hand than when you say 카."}}
       ],
       "build": ["카", "꼬"],
       "listen": [{"audio": "카", "options": ["가", "카", "까"]}, {"audio": "까", "options": ["가", "카", "까"]}, {"audio": "가", "options": ["가", "카", "까"]}],
@@ -191,7 +191,7 @@
       "teach": [
         {"target": "산", "explain": {"ko": "아래에 오는 자음을 받침이라고 해요. ㄴ 받침은 'n' 소리예요.", "de": "Ein Konsonant unten heißt Batchim. ㄴ unten klingt wie n.", "en": "A consonant at the bottom is called batchim. ㄴ at the bottom sounds like n."}},
         {"target": "감", "explain": {"ko": "ㅁ 받침은 입술을 닫고 끝나요.", "de": "ㅁ unten: Lippen schließen, m.", "en": "ㅁ at the bottom: close your lips, m."}},
-        {"target": "강", "explain": {"ko": "ㅇ은 위에서는 소리가 없지만 받침에서는 'ng' 소리예요.", "de": "ㅇ ist oben stumm, unten klingt es wie ng in „lang“.", "en": "ㅇ is silent on top but sounds like ng in “sing” at the bottom."}},
+        {"target": "강", "explain": {"ko": "ㅇ은 음절 첫자리에서는 소리가 없어요. 받침 ㅇ은 강의 끝에서처럼 소리가 나요.", "de": "Am Silbenanfang ist ㅇ stumm. Am Silbenende klingt es wie ng in „lang“.", "en": "At the start of a syllable, ㅇ is silent. At the end it sounds like ng in “sing”."}},
         {"target": "말", "explain": {"ko": "ㄹ 받침은 맑은 'l' 소리예요.", "de": "ㄹ unten klingt wie ein helles l.", "en": "ㄹ at the bottom sounds like a clear l."}}
       ],
       "build": ["반", "숨", "공", "길"],

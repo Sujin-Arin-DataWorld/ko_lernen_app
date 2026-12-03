@@ -60,6 +60,23 @@ VOCAB = FakeVocab([
 ])
 
 
+class FixedParticleSlotTests(unittest.TestCase):
+    def test_contracted_copula_requires_a_vowel_final_option(self):
+        item = dict(id="cloze_test_copula", level="b2", sentenceKo="자료 부족이 ＿＿＿여서 보류했어요.",
+                    answer="보류 사유", distractors=["수정 내역", "철회 이유", "승인 근거"])
+        self.assertEqual(audit_item(item, VOCAB)["d1_bad"], ["수정 내역"])
+
+    def test_dictionary_verb_cannot_fill_a_noun_slot_before_a_particle(self):
+        item = dict(id="cloze_a2_0187", level="a2", sentenceKo="＿＿＿를 뽑고 기다려요.",
+                    answer="대기번호", distractors=["가다", "안내서", "거래 명세서"])
+        self.assertIn("가다", audit_item(item, VOCAB)["d3_bad"])
+
+    def test_daga_connective_can_follow_dictionary_style_blank(self):
+        item = dict(id="cloze_test_daga", level="b1", sentenceKo="처음에는 ＿＿＿가 멈췄어요.",
+                    answer="가다", distractors=["걷다", "뛰다", "달리다"])
+        self.assertEqual(audit_item(item, VOCAB)["d3_bad"], [])
+
+
 class D1BatchimClassTests(unittest.TestCase):
     def test_flags_batchim_mismatch_before_alternating_particle(self):
         # 친구 has no batchim -> needs "가" (vowel-final class); 남편 has

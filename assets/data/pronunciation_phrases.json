@@ -1022,9 +1022,9 @@
       "ko": "회의에서 서로 다른 의견을 조율했어요.",
       "de": "In der Besprechung haben wir die unterschiedlichen Standpunkte aufeinander abgestimmt.",
       "en": "We reconciled differing views during the meeting.",
-      "focus": "의견을 조율하다의 모음 연결",
-      "focusDe": "In 의견을 조율하다 auf die flüssigen Übergänge zu den Vokalen achten.",
-      "focusEn": "Keep the transitions into vowels smooth in 의견을 조율하다.",
+      "focus": "‘의견을’에서 받침 ㄴ을 뒤의 ‘을’로 이어 읽어요.",
+      "focusDe": "Verbinde das ㄴ am Ende von 의견 mit der folgenden Partikel 을.",
+      "focusEn": "Link the final ㄴ of 의견 to the following particle 을.",
       "sourceSeedId": "seed_batch19_b1_coverage"
     },
     {
@@ -1088,9 +1088,9 @@
       "ko": "채용 공고에서 근무 시간과 업무를 확인했어요.",
       "de": "In der Stellenanzeige habe ich Arbeitszeit und Aufgaben geprüft.",
       "en": "I checked the hours and duties in the job posting.",
-      "focus": "업무 복합 명사의 경계와 완곡한 문장 끝",
-      "focusDe": "Die Teile des zusammengesetzten Arbeitsbegriffs klar gliedern und den Satz sanft abschließen.",
-      "focusEn": "Articulate the parts of the workplace compound and end the sentence gently.",
+      "focus": "‘근무 시간과 업무’를 한 묶음으로 읽어요. 두 가지 모두 확인했다는 말이에요.",
+      "focusDe": "Lies 근무 시간과 업무 als eine Gruppe. Beides wurde in der Anzeige geprüft.",
+      "focusEn": "Read 근무 시간과 업무 as one group. The speaker checked both things in the posting.",
       "sourceSeedId": "seed_batch20_b1_work_entry_2026"
     },
     {
@@ -1099,9 +1099,9 @@
       "ko": "담당자에게 업무와 체류 자격의 관계를 문의했어요.",
       "de": "Ich habe die zuständige Person gefragt, wie die Tätigkeit mit meinem Aufenthaltsstatus zusammenhängt.",
       "en": "I asked the person in charge how the job relates to my residence status.",
-      "focus": "업무 복합 명사의 경계와 완곡한 문장 끝",
-      "focusDe": "Die Teile des zusammengesetzten Arbeitsbegriffs klar gliedern und den Satz sanft abschließen.",
-      "focusEn": "Articulate the parts of the workplace compound and end the sentence gently.",
+      "focus": "‘업무와 체류 자격의 관계’를 이어 읽어요. 무엇을 문의했는지가 한 번에 들려요.",
+      "focusDe": "Lies 업무와 체류 자격의 관계 als eine Gruppe. So hört man, wonach gefragt wurde.",
+      "focusEn": "Keep 업무와 체류 자격의 관계 together so the listener can hear what the question was about.",
       "sourceSeedId": "seed_batch20_b1_work_entry_2026"
     },
     {
@@ -1110,9 +1110,9 @@
       "ko": "주거비가 소득에서 차지하는 비중을 따로 살펴봤습니다.",
       "de": "Wir haben den Anteil der Wohnkosten am Einkommen gesondert betrachtet.",
       "en": "We examined the share of income spent on housing separately.",
-      "focus": "공식 설명에서 기준과 대조를 묶는 호흡",
-      "focusDe": "Kriterien und Gegenüberstellung in der formellen Erklärung zu Sprechgruppen verbinden.",
-      "focusEn": "Use phrasing to group the criteria and the contrast in the formal explanation.",
+      "focus": "‘주거비가 소득에서 차지하는 비중’을 함께 읽고, ‘따로’에 힘을 주어 무엇을 구분해 보았는지 드러내요.",
+      "focusDe": "Halte 주거비가 소득에서 차지하는 비중 zusammen. Mit Betonung auf 따로 zeigst du, was gesondert betrachtet wurde.",
+      "focusEn": "Keep 주거비가 소득에서 차지하는 비중 together. Stress 따로 to show what was examined separately.",
       "sourceSeedId": "seed_batch20_b2_housing_migration_2026"
     },
     {
@@ -1121,9 +1121,9 @@
       "ko": "공급 부족만으로 지역별 임대료 차이를 모두 설명하기는 어렵습니다.",
       "de": "Alle regionalen Mietunterschiede lassen sich nicht allein mit Angebotsmangel erklären.",
       "en": "Supply shortage alone cannot explain every regional difference in rent.",
-      "focus": "공식 설명에서 기준과 대조를 묶는 호흡",
-      "focusDe": "Kriterien und Gegenüberstellung in der formellen Erklärung zu Sprechgruppen verbinden.",
-      "focusEn": "Use phrasing to group the criteria and the contrast in the formal explanation.",
+      "focus": "‘공급 부족만으로’에서 ‘만’을 살려 읽어요. 공급 부족 하나로는 설명이 충분하지 않다는 뜻이에요.",
+      "focusDe": "Hebe 만 in 공급 부족만으로 hervor. Wohnungsmangel allein reicht als Erklärung nicht aus.",
+      "focusEn": "Bring out 만 in 공급 부족만으로. A housing shortage alone does not explain the difference.",
       "sourceSeedId": "seed_batch20_b2_housing_migration_2026"
     },
     {
@@ -1132,9 +1132,9 @@
       "ko": "투명성 의무가 실제 이용자의 이해로 이어지는지 점검해야 합니다.",
       "de": "Es ist zu prüfen, ob die Transparenzpflicht tatsächlich zum Verständnis der Nutzenden beiträgt.",
       "en": "We need to check whether the transparency obligation actually helps users understand.",
-      "focus": "추상 명사 연쇄와 근거 제한 표현의 강세",
-      "focusDe": "Die Folge abstrakter Nomen klar sprechen und die Einschränkung der Beleglage betonen.",
-      "focusEn": "Articulate the sequence of abstract nouns and stress the words that qualify the evidence.",
+      "focus": "‘이해로 이어지는지’를 이어 읽고 ‘점검해야 합니다’로 마무리해요. 이해가 실제로 늘었는지는 열린 질문이에요.",
+      "focusDe": "Lies 이해로 이어지는지 zusammen und schließe mit 점검해야 합니다. Ob die Pflicht tatsächlich zum Verständnis beiträgt, ist noch zu prüfen.",
+      "focusEn": "Keep 이해로 이어지는지 together and finish with 점검해야 합니다. Whether the obligation helps users understand still needs checking.",
       "sourceSeedId": "seed_batch20_c1_ai_culture_labor_2026"
     },
     {
@@ -1143,9 +1143,9 @@
       "ko": "데이터 대표성이 낮으면 전체 집단에 대한 결론을 제한해야 합니다.",
       "de": "Bei geringer Repräsentativität der Daten müssen Aussagen über die Gesamtgruppe begrenzt werden.",
       "en": "When data representativeness is low, claims about the whole population must be limited.",
-      "focus": "추상 명사 연쇄와 근거 제한 표현의 강세",
-      "focusDe": "Die Folge abstrakter Nomen klar sprechen und die Einschränkung der Beleglage betonen.",
-      "focusEn": "Articulate the sequence of abstract nouns and stress the words that qualify the evidence.",
+      "focus": "‘대표성이 낮으면’ 뒤에서 조건을 가볍게 나누고, 결론의 범위에 해당하는 ‘전체 집단’을 살려 읽어요.",
+      "focusDe": "Setze nach 대표성이 낮으면 leicht ab. Hebe 전체 집단 hervor, um den Geltungsbereich der Schlussfolgerung zu zeigen.",
+      "focusEn": "Make a small break after 대표성이 낮으면. Bring out 전체 집단 to show whom the conclusion concerns.",
       "sourceSeedId": "seed_batch20_c1_ai_culture_labor_2026"
     },
     {
@@ -1154,9 +1154,9 @@
       "ko": "인구 구조의 변화는 출생뿐 아니라 이동과 기대수명을 함께 봐야 해석할 수 있습니다.",
       "de": "Veränderungen der Bevölkerungsstruktur lassen sich nur unter Einbezug von Geburten, Migration und Lebenserwartung deuten.",
       "en": "Changes in population structure require considering births, migration, and life expectancy together.",
-      "focus": "제도 용어 연쇄와 전제·책임 구분의 문장 억양",
-      "focusDe": "Die institutionellen Fachbegriffe klar sprechen und Prämisse und Verantwortlichkeit durch die Satzmelodie trennen.",
-      "focusEn": "Articulate the sequence of institutional terms and use intonation to distinguish the premise from the responsibility.",
+      "focus": "‘출생뿐 아니라’ 다음에 ‘이동과 기대수명’을 이어 주세요. 셋을 함께 봐야 한다는 말이에요.",
+      "focusDe": "Verbinde 출생뿐 아니라 mit 이동과 기대수명. Der Satz fordert dazu auf, alle drei Faktoren gemeinsam zu betrachten.",
+      "focusEn": "Connect 출생뿐 아니라 to 이동과 기대수명. The speaker says to consider all three factors together.",
       "sourceSeedId": "seed_batch20_c2_demography_accountability_2026"
     },
     {
@@ -1165,9 +1165,9 @@
       "ko": "자동화가 개입해도 설계와 운영의 책임 주체를 분리해 기록해야 합니다.",
       "de": "Auch bei Automatisierung müssen die verantwortlichen Stellen für Entwicklung und Betrieb getrennt dokumentiert werden.",
       "en": "Even with automation, the responsible actors for design and operation must be documented separately.",
-      "focus": "제도 용어 연쇄와 전제·책임 구분의 문장 억양",
-      "focusDe": "Die institutionellen Fachbegriffe klar sprechen und Prämisse und Verantwortlichkeit durch die Satzmelodie trennen.",
-      "focusEn": "Articulate the sequence of institutional terms and use intonation to distinguish the premise from the responsibility.",
+      "focus": "‘자동화가 개입해도’ 뒤에서 잠깐 쉬고 ‘설계와 운영’을 짝지어 읽어요. 두 책임 주체를 구분하자는 말이에요.",
+      "focusDe": "Setze nach 자동화가 개입해도 kurz ab. Lies 설계와 운영 als Paar, damit die beiden Verantwortungsbereiche hörbar werden.",
+      "focusEn": "Pause briefly after 자동화가 개입해도. Read 설계와 운영 as a pair so listeners can hear the two areas of responsibility.",
       "sourceSeedId": "seed_batch20_c2_demography_accountability_2026"
     }
   ]

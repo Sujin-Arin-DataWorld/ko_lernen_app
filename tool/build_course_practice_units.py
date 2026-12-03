@@ -368,6 +368,17 @@ def reviewed_items(tasks):
     result = []
     for task in tasks:
         uid, skill, source = task["id"], task["skill"], task["sourceKo"]
+        if "choices" in task:
+            choices = task["choices"]
+            answer = task["sampleAnswerKo"]
+            if (not isinstance(choices, list) or len(choices) < 2
+                    or not all(isinstance(choice, str) and choice.strip() for choice in choices)
+                    or len(set(choices)) != len(choices) or answer not in choices):
+                raise ValueError(f"{uid}: expected distinct choices including the reviewed answer")
+            result.append(item(uid, "choice", skill, task["prompt"], display_text(source), answer,
+                               task["feedback"], choices=choices, answerIndex=choices.index(answer),
+                               criteriaKo=task["criteriaKo"], criteria=task["criteria"]))
+            continue
         listening = skill == "listening" or task.get("sourceMode") == "listening"
         fixed_price = uid == "L01.G02"
         stimulus = "" if listening else display_text(source)

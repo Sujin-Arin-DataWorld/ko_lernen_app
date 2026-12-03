@@ -21306,6 +21306,12 @@ abstract class AppL10n {
   /// **'Wähle ein Stück für dein Zimmer. Die anderen Stücke können in einer späteren Schatztruhe wiederkommen.'**
   String get najeonChestPickBody;
 
+  /// No description provided for @rewardChestCoinsSaved.
+  ///
+  /// In de, this message translates to:
+  /// **'Diese Yeopjeon sind bereits sicher in deinem Guthaben.'**
+  String get rewardChestCoinsSaved;
+
   /// No description provided for @najeonChestEmptyTitle.
   ///
   /// In de, this message translates to:

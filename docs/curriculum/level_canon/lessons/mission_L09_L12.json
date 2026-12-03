@@ -285,7 +285,7 @@
         "de": "Von welcher Nutzung geht das Versprechen aus, zwei Monatsbeiträge zu sparen? Prüfe es an Hyeonus Aufzeichnungen und Marias Aussage.",
         "en": "What usage pattern underlies the promise to save two months’ fees? Test it against Hyeonu’s records and Maria’s account."
       },
-      "sampleAnswerKo": "비교 기준은 열두 달 내내 월 결제하는 경우다. 넉 달만 쓸 현우는 월 결제가 싸고, 매달 쓰는 마리아에게는 광고의 절약액이 맞을 수 있다.",
+      "sampleAnswerKo": "열두 달 내내 월 결제할 때와 비교한 광고다. 현우는 작년에 쓴 넉 달만 결제했다면 더 쌌다. 매달 쓰는 마리아에게는 광고의 절약액이 맞을 수 있다.",
       "feedback": {
         "ko": "같은 서비스를 같은 조건으로 비교한다는 전제에서 생각하세요. 광고가 모든 이용자의 실제 지출을 줄인다고 말할 근거는 없어요.",
         "de": "Vergleiche denselben Dienst zu sonst gleichen Konditionen. Eine tatsächliche Ersparnis für alle lässt sich daraus nicht ableiten.",
@@ -439,7 +439,7 @@
         "de": "Stell dir vor, du sprichst einen Beitrag für den Familienrundbrief ein. Erzähl von der veränderten Feier und unterscheide Arins Bericht von deiner eigenen Deutung des Rituals.",
         "en": "Imagine recording a piece for the family newsletter. Describe the changes to the first-birthday celebration and distinguish Arin’s account from your own interpretation."
       },
-      "sampleAnswerKo": "아린 씨 댁에서는 잔치 장소는 말할 것도 없고 멀리 사는 친척께 인사하는 방법도 달라졌습니다. 그래도 식사 전 아이를 소개하는 순서는 남겼다고 해요. 저는 그 순서에 아이를 함께 맞아 주자는 뜻이 담겼다고 느꼈습니다.",
+      "sampleAnswerKo": "아린 씨 댁에서는 돌잔치 때 식당을 빌리는 대신 집에서 국수를 먹고 먼 친척께는 영상으로 인사드렸다고 해요. 그래도 식사 전 어른들께 아이를 소개하는 순서는 남겼대요. 저는 그 순서에 아이를 함께 맞아 주자는 뜻이 담겼다고 느꼈습니다.",
       "feedback": {
         "ko": "무엇을 들었고 무엇을 해석했는지 말끝으로 구별해 보세요. 모든 집안의 풍습으로 확대하지 않아도 돼요.",
         "de": "Markiere sprachlich, was Arin erzählt hat und was deine Deutung ist. Bleib beim Beispiel dieser Familie.",
@@ -456,7 +456,7 @@
         "de": "Wie verbrachte Sophie den ersten Monat nach ihrer Kündigung? Erkläre anhand ihrer Antwort, weshalb Christian seine eigene Frage am Ende zu eng fand.",
         "en": "How did Sophie spend her first month after quitting? Use her answer to explain why Christian thought his question was too narrow by the end."
       },
-      "sampleAnswerKo": "소피는 여행할 줄 알았는데 첫 달엔 거의 잠만 잤다고 했다. 크리스티안은 퇴사를 후회하는지 물었지만, 소피는 쉰 결정에는 만족했다. 아쉬운 건 그만두기 전에 일을 나눌 수 있는지 묻지 않은 점이었다.",
+      "sampleAnswerKo": "여행할 줄 알았는데 첫 달엔 거의 잠만 잤다고 했다. 쉰 결정은 잘했다고 본다. 아쉬운 건 그만두기 전 업무 분담을 논의해 보지 않은 점이다.",
       "feedback": {
         "ko": "첫 달에 하려고 했던 일과 실제로 한 일을 가르세요. 진행자의 첫 질문을 소피의 마지막 대답과 나란히 놓으면 그가 생각을 바꾼 이유가 들려요.",
         "de": "Unterscheide für den ersten Monat Erwartung und Wirklichkeit. Vergleiche Christians erste Frage mit Sophies letzter Antwort. Was hat er anfangs übersehen?",
@@ -473,7 +473,7 @@
         "de": "Stell dir vor, du hinterlässt eine Sprachnachricht, und sprich sie laut. Was würdest du wieder so machen, welche Möglichkeit hast du übersehen und was würdest du nächstes Mal tun? Die Erfahrung darf erfunden sein.",
         "en": "Imagine leaving a voice message and say it aloud. What decision would you make again, what option did you miss, and what would you do next time? The experience can be real or made up."
       },
-      "sampleAnswerKo": "저는 야간 강좌를 한 학기 쉬기로 한 건 잘했다고 봐요. 너무 지쳤는데도 수업 시간에는 괜찮은 척했거든요. 다만 주말 반이 있는지 먼저 물어볼걸 싶어요. 다음에는 그만두기 전에 시간표부터 의논해 볼 거예요.",
+      "sampleAnswerKo": "저는 야간 강좌를 한 학기 쉬기로 한 건 잘했다고 봐요. 너무 지쳤는데도 수업 시간에는 괜찮은 척했거든요. 다만 주말 반이 있는지 먼저 물어볼걸 그랬어요. 다음에는 그만두기 전에 시간표부터 의논해 볼 거예요.",
       "feedback": {
         "ko": "결정을 전부 실패로 돌릴 필요는 없어요. 지금도 납득하는 부분과 바꾸고 싶은 행동이 함께 들리게 말하세요.",
         "de": "Dein Rückblick darf gemischt ausfallen. Mach hörbar, wozu du stehst und was du künftig anders machen würdest.",
@@ -588,7 +588,7 @@
         "de": "Vergleiche, um wie viele Grad das Wasser abkühlte. Trenne den beobachteten Befund von der Frage, was man zur Erklärung noch prüfen müsste.",
         "en": "Compare the temperature drops. Separate the observation from what else would need checking to explain how it happened."
       },
-      "sampleAnswerKo": "덮은 컵은 8도, 열린 컵은 14도 내려 이 조건에서는 덮은 쪽이 덜 식었다. 물의 양을 재지 않아 증발량 차이는 알 수 없다.",
+      "sampleAnswerKo": "덮은 컵은 8도, 열린 컵은 14도 내려 이 조건에서는 덮은 쪽이 덜 식었다. 각 컵에서 줄어든 물의 양을 재지 않아 증발량 차이는 알 수 없다.",
       "feedback": {
         "ko": "마지막 온도와 하락 폭은 달라요. 두 측정값만으로 열이 빠져나간 경로별 몫을 나눌 수는 없어요.",
         "de": "Endtemperatur und Temperaturabfall sind verschieden. Aus den zwei Werten lassen sich die einzelnen Wege des Wärmeverlusts nicht beziffern.",
@@ -789,7 +789,7 @@
         "de": "Warum meinen die beiden Quellen mit dem „Anfang“ Unterschiedliches? Gib eine Lesart, bei der beide stimmen können, und benenne eine offene Frage.",
         "en": "Why do the sources describe different senses of a “beginning”? Give a reading compatible with both and identify a question the evidence cannot settle."
       },
-      "sampleAnswerKo": "소식지는 개장일을, 마리아는 단골이 돌아온 때를 기준으로 삼았다. 문을 열어도 거래가 이어지기까지 시간이 걸린다. 다른 상인도 그랬는지는 모른다.",
+      "sampleAnswerKo": "소식지는 예정일에 문을 열었다고 전한다. 마리아는 단골에게 새 자리를 알리는 데 시간이 걸렸다고 했다. 다른 가게의 사정은 알 수 없다.",
       "feedback": {
         "ko": "두 기록을 곧바로 참과 거짓으로 나누지 마세요. 작성 시점과 기록한 대상이 어떻게 다른지 보세요.",
         "de": "Entscheide nicht vorschnell, welche Quelle „wahr“ ist. Vergleiche Zeitpunkt und Gegenstand der Aussagen.",
@@ -808,7 +808,7 @@
         "de": "Verfasse einen Ausstellungstext fürs Stadtteilarchiv. Ordne die Aussagen ihren Quellen zu, deute den Umzug und benenne eine fehlende Perspektive.",
         "en": "Write a label for the local archive. Attribute the contemporary record and later testimony, interpret the move and identify a missing perspective."
       },
-      "sampleAnswerKo": "개장 당시 소식지가 남긴 문장은 예정일에 문을 열었다는 한 줄뿐이다. 훗날 상인 마리아는 문은 열었건만 단골이 자리를 찾기까지 시간이 걸렸다고 회고했다. 시장의 이전은 날짜 하나로 끝난 일이 아니었다. 다만 단골과 다른 가게의 경험은 두 기록만으로 들을 수 없다.",
+      "sampleAnswerKo": "개장 당시 소식지가 남긴 문장은 예정일에 문을 열었다는 한 줄뿐이다. 훗날 상인 마리아는 문은 열었건만 단골에게 새 자리를 알리는 데 한참 걸렸다고 회고했다. 시장의 이전은 날짜 하나로 끝난 일이 아니었다. 다만 단골과 다른 가게의 경험은 두 기록만으로 들을 수 없다.",
       "feedback": {
         "ko": "전시 문구의 해석을 자료의 말로 돌리지 마세요. 기록과 증언에 각각 무엇을 근거로 했는지 추적할 수 있어야 해요.",
         "de": "Die Deutung der Ausstellung sollte als solche erkennbar bleiben. Mach nachvollziehbar, was jeweils aus Bericht und Erinnerung stammt.",
@@ -929,7 +929,7 @@
         "de": "Auf welche unterschiedlichen Seiten der Beziehung achten Arin und Hyeonu? Was lässt sich aus der neuen Anrede ableiten und wofür bräuchtest du weitere Beobachtungen?",
         "en": "Which aspects of the relationship do Arin and Hyeonu focus on? What can be inferred from the new form of address, and what needs further observation?"
       },
-      "sampleAnswerKo": "아린의 예는 이름에 ‘님’을 붙인 채 이견을 정중히 말할 수 있었음을 보여 준다. 현우는 최종 확인 권한이 그대로였다고 지적한다. 호칭 변화만으로 누가 얼마나 자유롭게 반대하게 됐는지, 결정 권한이 실제로 나뉘었는지는 확정하기 어렵다.",
+      "sampleAnswerKo": "‘현우 님’이라고 부르며 이견을 낸 사례는 있지만, 최종안은 전처럼 현우가 확인했다. 호칭이 바뀐 뒤 다른 사람도 자유롭게 반대하게 됐는지, 결정 권한이 나뉘었는지는 더 살펴야 한다.",
       "feedback": {
         "ko": "인용된 한 발언, 다른 이들의 평가, 확인 절차를 각각 나누어 보세요. 호칭을 관계 전체의 증거로 삼으면 결론이 너무 커져요.",
         "de": "Unterscheide die zitierte Äußerung, die Einschätzung anderer und den Freigabeweg. Die Anrede belegt nicht die gesamte Beziehung.",
@@ -1065,11 +1065,11 @@
         "de": "Was tut Arin selbst und was überlässt Arin dem Wind? Welche Hinweise in den letzten beiden Sätzen lassen die Äußerung fraglich erscheinen?",
         "en": "What does Arin do personally, and what is left to the wind? Which clues in the final two sentences invite doubt about Arin’s words?"
       },
-      "sampleAnswerKo": "자기 이름은 지웠지만 다른 이름은 남겨 두고 바람이 지울 거라고 했다. 손에는 직접 지운 흔적이 남고 바람은 창문 밖에 있어 남은 이름을 지울 수 있을지 의문이 든다. 맡긴다는 말에서 오히려 남겨 두고 싶은 마음이 읽힌다.",
+      "sampleAnswerKo": "아린은 자기 이름만 직접 지우고 다른 이름은 바람에 맡겼다. 손바닥은 하얗고 바람은 창문 너머에서만 불었다. 남은 이름이 지워졌는지는 알 수 없다.",
       "feedback": {
-        "ko": "남은 이름이 누구 것인지는 나오지 않아요. 아린의 행동과 마지막 장면이 보기의 해석을 뒷받침하는지 살펴보세요. 직접 감상을 쓸 때는 같은 장면을 다르게 읽어도 돼요.",
-        "de": "Wem der andere Name gehört, bleibt offen. Prüfe, welche der angebotenen Deutungen zu Arins Handlung und dem Schlussbild passt. Wenn du selbst über die Szene schreibst, kannst du auch eine andere Lesart begründen.",
-        "en": "The story never says whose name remains. Check which of the offered interpretations fits Arin’s action and the final image. In your own writing, you can argue for a different reading of the scene."
+        "ko": "아린이 직접 지운 이름, 하얀 손바닥, 바람이 분 곳을 원문과 대조하세요. 이름을 남겨 두고 싶었는지는 열린 감상에서 근거를 들어 이야기할 수 있어요.",
+        "de": "Vergleiche mit dem Text, welchen Namen Arin wegwischt, wie die Handfläche aussieht und wo der Wind weht. Was Arin sich wünscht, kannst du in deiner eigenen Deutung begründen.",
+        "en": "Check which name Arin erases, what the palm looks like and where the wind blows. In your own reading, you can explain what you think Arin wanted and why."
       }
     },
     "production": {
@@ -1140,7 +1140,8 @@
       },
       "choicePrompt": {
         "ko": "스승의 첫 발화 중 무엇이 질문이고 무엇이 권유인가요? 스승은 마지막에 무엇을 새로 깨달았고 제자는 어떤 사실을 보고했나요?",
-        "de": "Die erste Äußerung der Lehrperson enthält eine Frage und eine Einladung. Welche sind es? Was erkennt die Lehrperson am Ende, und welche Tatsache berichtet der Schüler?"
+        "de": "Die erste Äußerung der Lehrperson enthält eine Frage und eine Einladung. Welche sind es? Was erkennt die Lehrperson am Ende, und welche Tatsache berichtet der Schüler?",
+        "en": "What does the teacher ask first, and what does the teacher then invite the pupil to do? What does the teacher realize at the end, and what fact does the pupil report?"
       }
     },
     "production": {

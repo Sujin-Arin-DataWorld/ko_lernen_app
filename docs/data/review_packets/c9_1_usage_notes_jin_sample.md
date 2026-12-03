@@ -17,11 +17,11 @@
   - EN: “제가 팀 막내예요.” can mean you are the youngest on the team. “제가 팀에 제일 늦게 들어왔어요.” specifies that you joined last. Those need not be the same person.
 - 패턴:
     - KO: N네 막내
-    - DE: das Nesthäkchen der Familie N
+    - DE: das jüngste Kind in der Familie von N
     - EN: the youngest child in N’s family
 - 연어:
     - KO: 우리 집 막내
-    - DE: unser Nesthäkchen
+    - DE: das jüngste Kind in unserer Familie
     - EN: the youngest in our family
     - KO: 막내로 태어나다
     - DE: als Jüngstes geboren werden
@@ -34,11 +34,11 @@
 - 예문 2개:
   - [formal]
     - KO: 저희 집 막내는 이제 대학생이 되었습니다.
-    - DE: Unser jüngstes Kind studiert jetzt an der Universität.
+    - DE: Bei uns studiert das jüngste Familienmitglied jetzt an der Uni.
     - EN: Our youngest has now become a university student.
   - [casual]
     - KO: 막내는 항상 제일 늦게 일어나요.
-    - DE: Das Nesthäkchen wacht immer als Letztes auf.
+    - DE: Das jüngste Kind wacht immer zuletzt auf.
     - EN: The youngest always wakes up last.
 
 **Jin 판정:**
@@ -116,8 +116,8 @@
     - EN: Last year, three schools participated in the joint study.
   - [casual]
     - KO: 이번 봉사 활동에 같이 참여할래?
-    - DE: Machst du bei dieser Freiwilligenarbeit mit?
-    - EN: Want to join in on this volunteer activity together?
+    - DE: Hast du Lust, bei dieser Aktion zusammen mit mir ehrenamtlich mitzuhelfen?
+    - EN: Want to volunteer with me?
 
 **Jin 판정:**
 
@@ -269,7 +269,7 @@
   - [formal]
     - KO: 오늘 저녁은 팀원들과 외식을 하기로 했습니다.
     - DE: Heute Abend gehen wir mit dem Team auswärts essen.
-    - EN: This evening we've decided to eat out with the team.
+    - EN: We've decided to go out for dinner with the team tonight.
   - [casual]
     - KO: 이번 주에는 벌써 세 번이나 외식했어요.
     - DE: Diese Woche war ich schon dreimal auswärts essen.

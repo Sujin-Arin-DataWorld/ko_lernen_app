@@ -352,8 +352,8 @@
     },
     {
       "ko": "오전",
-      "de": "Vormittag",
-      "en": "morning (a.m.)"
+      "de": "Vormittag (bei Uhrzeiten: 0 bis vor 12 Uhr)",
+      "en": "morning (a.m. in clock times)"
     }
   ],
   "L01.U10": [
@@ -432,7 +432,7 @@
     },
     {
       "ko": "오후",
-      "de": "Nachmittag; bei Uhrzeiten: nach 12 Uhr mittags",
+      "de": "Nachmittag (bei Uhrzeiten: 12 bis vor 24 Uhr)",
       "en": "afternoon; p.m. in clock times"
     },
     {
@@ -1668,7 +1668,7 @@
   "L11.U07": [
     {
       "ko": "증언",
-      "de": "Zeugenaussage",
+      "de": "Aussage einer Zeitzeugin oder eines Zeitzeugen",
       "en": "testimony"
     },
     {

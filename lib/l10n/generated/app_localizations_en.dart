@@ -12495,6 +12495,10 @@ class AppL10nEn extends AppL10n {
       'Choose one piece for your room. The other pieces can appear in a later treasure chest.';
 
   @override
+  String get rewardChestCoinsSaved =>
+      'These yeopjeon are already saved in your balance.';
+
+  @override
   String get najeonChestEmptyTitle => 'No treasure chest waiting';
 
   @override

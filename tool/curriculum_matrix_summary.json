@@ -4453,7 +4453,7 @@
           {
             "objectiveId": "KP01:objective:listening/genre/dialogue_face_to_face:R",
             "taskId": "KP01:listening:03",
-            "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+            "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
             "materialIds": [
               "KP01:listening:03/practice/material",
               "KP01:listening:03/assessment/material"
@@ -4518,7 +4518,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP01",
             "taskId": "KP01:listening:03",
-            "contentHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+            "contentHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
             "kind": "published_route_contract_not_device_result"
           },
           {

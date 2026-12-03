@@ -96,9 +96,20 @@ class CourseGameActivity extends StatelessWidget {
             ? unavailable
             : ChosungQuizScreen(deck: deck, courseArcade: true);
       case '/kkeunmari':
+        final stageId = scope.units.first.id.split('.').first;
+        final stageWords = {
+          for (final unit in scope.units)
+            if (unit.id.startsWith('$stageId.'))
+              for (final word in scope.wordsByUnit[unit.id] ?? const <Vocab>[])
+                word.korean,
+        };
         return words.length < 2
             ? unavailable
-            : _CourseWordChain(words: words, route: route);
+            : _CourseWordChain(
+                words: words,
+                stageWords: stageWords,
+                route: route,
+              );
       case '/wordle':
         final puzzles = courseArcadeCrosswords(words);
         if (puzzles.isEmpty) {
@@ -127,8 +138,13 @@ class CourseGameActivity extends StatelessWidget {
 }
 
 class _CourseWordChain extends StatefulWidget {
-  const _CourseWordChain({required this.words, required this.route});
+  const _CourseWordChain({
+    required this.words,
+    required this.stageWords,
+    required this.route,
+  });
   final List<Vocab> words;
+  final Set<String> stageWords;
   final String route;
 
   @override
@@ -172,6 +188,7 @@ class _CourseWordChainState extends State<_CourseWordChain> {
                 source: source,
                 poolLoader: () async => pool,
                 courseArcade: true,
+                preferredOpeningWords: widget.stageWords,
               )
             : CourseActivityUnavailable(route: widget.route);
       },

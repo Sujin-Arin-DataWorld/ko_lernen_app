@@ -116,6 +116,18 @@
           "네",
           "고마워요"
         ]
+      },
+      "reviewedFields": {
+        "expressions": [
+          {
+            "ko": "안녕하세요, 처음 뵙겠습니다",
+            "de": "Guten Tag, schön, Sie kennenzulernen",
+            "en": "Hello, nice to meet you",
+            "exampleKo": "안녕하세요, 처음 뵙겠습니다. 저는 수진이에요.",
+            "exampleDe": "Guten Tag, schön, Sie kennenzulernen. Ich bin Sujin.",
+            "exampleEn": "Hello, nice to meet you. I'm Sujin."
+          }
+        ]
       }
     },
     "rel_a1_0002": {
@@ -223,8 +235,8 @@
             "de": "Schon gut, mach dir keine Sorgen",
             "en": "It's okay, don't worry",
             "exampleKo": "가방을 떨어뜨렸지만 괜찮아요. 걱정 마세요.",
-            "exampleDe": "Die Tasche ist gefallen, aber es ist okay. Mach dir keine Sorgen.",
-            "exampleEn": "The bag fell, but it's okay. Don't worry."
+            "exampleDe": "Mir ist die Tasche runtergefallen, aber alles ist in Ordnung. Mach dir keine Sorgen.",
+            "exampleEn": "I dropped my bag, but everything's okay. Don't worry."
           },
           {
             "ko": "아니요, 괜찮아요",
@@ -1099,6 +1111,34 @@
             "nuanceDe": "Im Schulbüro betont 재학생 die aktuelle Einschreibung. Sich vorzustellen mit 저는 학생이에요 klingt im Alltag natürlicher. 학습자 schließt auch Menschen ein, die außerhalb einer Schule lernen.",
             "nuanceEn": "At a school office, 재학생 stresses current enrolment. 저는 학생이에요 is the more natural everyday introduction. 학습자 can also refer to someone learning outside a school."
           }
+        ],
+        "expressions": [
+          {
+            "ko": "학생이에요",
+            "de": "Ich gehe zur Schule / Ich studiere",
+            "en": "I'm a student",
+            "exampleKo": "안녕하세요. 저는 학생이에요. 한국어를 배워요.",
+            "exampleDe": "Hallo. Ich gehe zur Schule und lerne Koreanisch. (An der Hochschule: Ich studiere und lerne Koreanisch.)",
+            "exampleEn": "Hello. I'm a student. I'm learning Korean."
+          }
+        ],
+        "related": [
+          {
+            "ko": "선생님",
+            "de": "Lehrer/in",
+            "en": "teacher",
+            "nuanceDe": "Die Person, die den Schüler unterrichtet.",
+            "nuanceEn": "The person who teaches the student.",
+            "vocabId": "vocab_a1_0014"
+          },
+          {
+            "ko": "학교",
+            "de": "Schule",
+            "en": "school",
+            "nuanceDe": "Hier ist 학교 die Schule, die jemand als Schüler oder Schülerin besucht.",
+            "nuanceEn": "Here 학교 is the school that a pupil attends.",
+            "vocabId": "vocab_a1_0020"
+          }
         ]
       },
       "quizSenseDe": "Im Schulbüro geht es darum, wer derzeit an dieser Schule angemeldet ist.",
@@ -1251,6 +1291,18 @@
           "언제나",
           "느리게"
         ]
+      },
+      "reviewedFields": {
+        "related": [
+          {
+            "ko": "동행",
+            "de": "Begleitung auf einem Weg oder einer Reise",
+            "en": "traveling together",
+            "nuanceDe": "Zwei Menschen sind gemeinsam unterwegs.",
+            "nuanceEn": "Two people are making a journey together.",
+            "vocabId": ""
+          }
+        ]
       }
     },
     "rel_a2_0007": {
@@ -1297,6 +1349,16 @@
             "nuanceDe": "건강해요 beschreibt den allgemeinen Gesundheitszustand. Für einen einzelnen Schmerz passt zum Beispiel 이제 머리가 안 아파요.",
             "nuanceEn": "건강해요 describes general health. To say that a particular pain has gone, try 이제 머리가 안 아파요.",
             "vocabId": "vocab_a2_0068"
+          }
+        ],
+        "expressions": [
+          {
+            "ko": "머리가 아파요",
+            "de": "Ich habe Kopfschmerzen",
+            "en": "I have a headache",
+            "exampleKo": "잠을 못 자서 머리가 아파요.",
+            "exampleDe": "Ich habe kaum geschlafen, deshalb tut mir der Kopf weh.",
+            "exampleEn": "I didn't sleep well, so I have a headache."
           }
         ]
       },
@@ -1351,8 +1413,8 @@
     },
     "rel_b1_0002": {
       "sourceKo": "복잡하다",
-      "quizSenseDe": "Ein Text enthält viele miteinander verknüpfte Gedankenschritte.",
-      "quizSenseEn": "A text contains many interconnected steps in an argument.",
+      "quizSenseDe": "Ein Text verknüpft so viele Gedankenschritte, dass du der Argumentation kaum folgen kannst.",
+      "quizSenseEn": "A text links so many steps that you struggle to follow its argument.",
       "synonyms": "난해하다",
       "antonyms": "단순하다",
       "quizDistractorsKo": {
@@ -1608,6 +1670,18 @@
           "구체적이다",
           "사소하다"
         ]
+      },
+      "reviewedFields": {
+        "expressions": [
+          {
+            "ko": "적절하게 말하다",
+            "de": "angemessen sprechen",
+            "en": "to speak appropriately",
+            "exampleKo": "그 자리에서는 적절하게 말해야 해요.",
+            "exampleDe": "In dieser Situation muss man seine Worte passend wählen.",
+            "exampleEn": "In that setting you have to speak appropriately."
+          }
+        ]
       }
     },
     "rel_b2_0006": {
@@ -1743,6 +1817,15 @@
             "exampleDe": "Ich bezahle mit Karte.",
             "exampleEn": "I'll pay by card."
           }
+        ],
+        "synonyms": [
+          {
+            "ko": "값을 치르다",
+            "de": "bezahlen",
+            "en": "pay",
+            "nuanceDe": "An der Kasse passt beides. 결제하다 bezeichnet den Zahlungsvorgang. 값을 치르다 sagt, dass man für etwas bezahlt.",
+            "nuanceEn": "At the till, both fit. 결제하다 describes making a payment. 값을 치르다 says that you pay the price of something."
+          }
         ]
       },
       "quizSenseDe": "Im Restaurant schließt du die Bestellung an der Kasse ab.",
@@ -1783,9 +1866,9 @@
       "synonyms": "배달 요금",
       "quizDistractorsKo": {
         "배달 요금": [
-          "선납금",
-          "주거비",
-          "공과금 내역"
+          "도착 시간",
+          "작은 가게",
+          "선물"
         ]
       }
     },
@@ -1800,6 +1883,27 @@
           "약속 장소를 정하다",
           "값을 치르다"
         ]
+      },
+      "reviewedFields": {
+        "expressions": [
+          {
+            "ko": "주소가 맞는지 보다",
+            "de": "nachsehen, ob die Adresse stimmt",
+            "en": "check whether the address is right",
+            "exampleKo": "주문 전에 주소를 확인해요.",
+            "exampleDe": "Vor der Bestellung prüfe ich die Adresse.",
+            "exampleEn": "I check the address before ordering."
+          }
+        ],
+        "synonyms": [
+          {
+            "ko": "주소가 맞는지 확인하다",
+            "de": "prüfen, ob die Adresse stimmt",
+            "en": "to check whether the address is correct",
+            "nuanceDe": "Die längere Form sagt genau, was du prüfst, etwa ob die Hausnummer stimmt.",
+            "nuanceEn": "The longer form says exactly what you check, for instance whether the house number is right."
+          }
+        ]
       }
     },
     "rel_batch19_a1_04": {
@@ -1809,9 +1913,30 @@
       "synonyms": "도착 시각",
       "quizDistractorsKo": {
         "도착 시각": [
-          "면접 일정",
+          "지하철역",
           "우체국 위치",
           "순서"
+        ]
+      },
+      "reviewedFields": {
+        "expressions": [
+          {
+            "ko": "여섯 시에 도착",
+            "de": "Ankunft um sechs Uhr",
+            "en": "arrival at six",
+            "exampleKo": "도착 시간은 여섯 시예요.",
+            "exampleDe": "Die Ankunftszeit ist sechs Uhr.",
+            "exampleEn": "The arrival time is six o'clock."
+          }
+        ],
+        "synonyms": [
+          {
+            "ko": "도착 시각",
+            "de": "Ankunftszeit",
+            "en": "arrival time",
+            "nuanceDe": "Im Fahrplan ist 18 Uhr eine 도착 시각. 두 시간 („zwei Stunden“) wäre die Fahrtdauer.",
+            "nuanceEn": "On a timetable, 6 pm is a 도착 시각. 두 시간 (“two hours”) would be the length of the journey."
+          }
         ]
       }
     },
@@ -1826,6 +1951,17 @@
           "영수증을 확인하다",
           "사정을 설명하다"
         ]
+      },
+      "reviewedFields": {
+        "synonyms": [
+          {
+            "ko": "만날 시간을 정하다",
+            "de": "eine Zeit zum Treffen vereinbaren",
+            "en": "arrange a time to meet",
+            "nuanceDe": "Mit 약속을 잡다 verabredet ihr euch. 만날 시간을 정하다 hebt hervor, dass ihr die Zeit festlegt.",
+            "nuanceEn": "약속을 잡다 means arranging to meet. 만날 시간을 정하다 focuses on agreeing when to meet."
+          }
+        ]
       }
     },
     "rel_batch19_a2_02": {
@@ -1838,6 +1974,17 @@
           "미리 알리다",
           "만날 곳을 정하다",
           "사정을 설명하다"
+        ]
+      },
+      "reviewedFields": {
+        "synonyms": [
+          {
+            "ko": "계획을 변경하다",
+            "de": "den Plan ändern",
+            "en": "change the plan",
+            "nuanceDe": "Bei einem Ausflug kann beides passen. 일정 betrifft den Zeitplan, während 계획 auch das Ziel oder die Aktivität umfassen kann.",
+            "nuanceEn": "Both can apply to an outing. 일정 concerns the schedule. 계획 can also cover the destination or activity."
+          }
         ]
       }
     },
@@ -1873,8 +2020,19 @@
       "quizDistractorsKo": {
         "약속 장소를 정하다": [
           "만날 시간을 정하다",
-          "의견을 조율하다",
-          "주소를 확인하다"
+          "주소를 확인하다",
+          "영수증을 확인하다"
+        ]
+      },
+      "reviewedFields": {
+        "synonyms": [
+          {
+            "ko": "약속 장소를 정하다",
+            "de": "einen Treffpunkt festlegen",
+            "en": "choose a meeting place",
+            "nuanceDe": "Die Uhrzeit kann schon feststehen. Jetzt einigt ihr euch auf einen Treffpunkt, etwa vor dem Kino.",
+            "nuanceEn": "The time may already be fixed. Now you agree on a place to meet, such as outside the cinema."
+          }
         ]
       }
     },
@@ -1888,6 +2046,17 @@
           "의견을 조율하다",
           "대안을 찾다",
           "일정을 바꾸다"
+        ]
+      },
+      "reviewedFields": {
+        "synonyms": [
+          {
+            "ko": "상황을 설명하다",
+            "de": "die Situation erklären",
+            "en": "explain the situation",
+            "nuanceDe": "사정 rückt die Umstände in den Vordergrund, etwa warum jemand zu spät kommt. 상황 kann auch die Lage insgesamt meinen.",
+            "nuanceEn": "사정 foregrounds the circumstances, such as why somebody is late. 상황 can describe the situation as a whole."
+          }
         ]
       }
     },
@@ -1926,6 +2095,17 @@
           "미리 알리다",
           "사정을 설명하다"
         ]
+      },
+      "reviewedFields": {
+        "synonyms": [
+          {
+            "ko": "다른 방법을 찾다",
+            "de": "eine andere Lösung suchen",
+            "en": "look for another option",
+            "nuanceDe": "Ist der erste Vorschlag zu teuer, sucht ihr mit 대안 eine Alternative. 다른 방법 kann auch einen anderen Weg zum selben Ziel meinen.",
+            "nuanceEn": "If the first proposal is too expensive, 대안 is an alternative. 다른 방법 can also mean a different way of reaching the same goal."
+          }
+        ]
       }
     },
     "rel_batch19_b1_04": {
@@ -1939,6 +2119,17 @@
           "대안을 찾다",
           "만날 곳을 정하다"
         ]
+      },
+      "reviewedFields": {
+        "synonyms": [
+          {
+            "ko": "사전에 알려 주다",
+            "de": "vorab Bescheid geben",
+            "en": "give notice in advance",
+            "nuanceDe": "Beides heißt, dass die Nachricht rechtzeitig vorher kommt. 사전에 passt auch gut in eine schriftliche Bitte.",
+            "nuanceEn": "Both mean telling someone beforehand. 사전에 also fits a written request."
+          }
+        ]
       }
     },
     "rel_batch19_b2_01": {
@@ -1951,6 +2142,16 @@
             "en": "staff shortage",
             "nuanceDe": "인원 부족 kann sich auch auf eine Freizeitgruppe beziehen. Am Arbeitsplatz bezeichnen beide Ausdrücke zu wenige verfügbare Kräfte.",
             "nuanceEn": "인원 부족 can also describe a recreational group being short of people. At work, both terms can describe having too few people available."
+          }
+        ],
+        "expressions": [
+          {
+            "ko": "인력 부족을 해결하는 방법",
+            "de": "Möglichkeiten, den Personalmangel zu beheben",
+            "en": "ways to address a staff shortage",
+            "exampleKo": "인력 부족을 해결하려면 채용뿐 아니라 오래 일할 조건도 마련해야 합니다.",
+            "exampleDe": "Gegen den Personalmangel helfen Neueinstellungen und Arbeitsbedingungen, unter denen die Beschäftigten lange bleiben können.",
+            "exampleEn": "Addressing a labor shortage requires conditions for people to stay, not recruitment alone."
           }
         ]
       },
@@ -1977,6 +2178,15 @@
             "exampleDe": "Lokalisierung umfasst nicht nur Übersetzung, sondern auch Erklärungen für den jeweiligen lokalen Kontext.",
             "exampleEn": "Localization includes explaining content for the local context, not just translating it."
           }
+        ],
+        "synonyms": [
+          {
+            "ko": "지역 맥락에 맞추기",
+            "de": "Anpassung an den lokalen Kontext",
+            "en": "adapting to the local context",
+            "nuanceDe": "Bei einer App kann 현지화 auch Datumsformate oder die Anrede betreffen. Nur die Wörter zu übersetzen reicht dafür manchmal nicht aus.",
+            "nuanceEn": "Localising an app can involve date formats or forms of address. Translating its words alone may leave those details untouched."
+          }
         ]
       },
       "quizSenseDe": "Ein Unternehmen passt seine App an die Gewohnheiten seiner Kundschaft vor Ort an.",
@@ -1984,9 +2194,9 @@
       "synonyms": "지역 맥락에 맞추기",
       "quizDistractorsKo": {
         "지역 맥락에 맞추기": [
-          "서로 다른 범주를 섞기",
           "영수증 살펴보기",
-          "팬이 만든 번역"
+          "팬이 만든 번역",
+          "인력 부족을 해결하는 방법"
         ]
       }
     },
@@ -2001,6 +2211,15 @@
             "exampleKo": "팬 번역을 쓸 때는 만든 사람의 이름과 수정 책임을 분명히 해야 합니다.",
             "exampleDe": "Bei Fanübersetzungen müssen der Name der übersetzenden Person und die Verantwortung für Korrekturen klar sein.",
             "exampleEn": "When using a fan translation, the translator's name and responsibility for corrections need to be made clear."
+          }
+        ],
+        "synonyms": [
+          {
+            "ko": "팬이 만든 번역",
+            "de": "von Fans erstellte Übersetzung",
+            "en": "fan-made translation",
+            "nuanceDe": "팬 benennt hier, wer übersetzt hat. Ob die Übersetzung bezahlt oder offiziell freigegeben wurde, sagt der Ausdruck allein nicht.",
+            "nuanceEn": "팬 identifies who did the translating. The expression alone does not say whether the work was paid or officially authorised."
           }
         ]
       },
@@ -2020,12 +2239,21 @@
       "reviewedFields": {
         "expressions": [
           {
-            "ko": "참여 방식",
+            "ko": "댓글이나 행사로 참여하는 방식",
+            "de": "Beteiligung durch Kommentare oder Veranstaltungsbesuche",
+            "en": "ways of participating through comments or events",
+            "exampleKo": "조회수가 같아도 댓글과 행사 참여 방식은 지역마다 다를 수 있습니다.",
+            "exampleDe": "Auch bei gleichen Aufrufzahlen kann es sich je nach Region unterscheiden, wie Menschen kommentieren und an Veranstaltungen teilnehmen.",
+            "exampleEn": "Even with the same view counts, how people comment and take part in events can vary by region."
+          }
+        ],
+        "synonyms": [
+          {
+            "ko": "참여 형태",
             "de": "Form der Beteiligung",
             "en": "form of participation",
-            "exampleKo": "조회수가 같아도 댓글과 행사 참여 방식은 지역마다 다를 수 있습니다.",
-            "exampleDe": "Bei gleichen Aufrufzahlen kann sich die Form der Beteiligung je nach Region unterscheiden.",
-            "exampleEn": "Even with the same view counts, the form of participation can vary by region."
+            "nuanceDe": "Hier geht es um das Wie der Beteiligung, etwa einen Kommentar schreiben oder eine Veranstaltung besuchen. Die Zahl der Teilnehmenden ist eine andere Frage.",
+            "nuanceEn": "This concerns how people take part, such as leaving a comment or attending an event. The number of participants is a separate question."
           }
         ]
       },
@@ -2034,9 +2262,9 @@
       "synonyms": "참여 형태",
       "quizDistractorsKo": {
         "참여 형태": [
-          "플랫폼 권력",
-          "인구 구조",
-          "문화적 진정성"
+          "물가 상승",
+          "현지화",
+          "인력 부족"
         ]
       }
     },
@@ -2048,8 +2276,8 @@
             "ko": "필요한 돌봄의 부재",
             "de": "Fehlen notwendiger Betreuung",
             "en": "absence of needed care",
-            "nuanceDe": "",
-            "nuanceEn": "",
+            "nuanceDe": "공백 kann eine zeitliche Lücke bezeichnen, etwa wenn die Schule endet, bevor jemand das Kind abholen kann. Betreuungsangebote können zu anderen Zeiten bestehen.",
+            "nuanceEn": "공백 can be a gap in time, such as the interval between school ending and someone being available to collect a child. Care may be available at other times.",
             "vocabId": ""
           }
         ],
@@ -2087,6 +2315,15 @@
             "exampleDe": "Bei starker Empfehlungsverzerrung spiegeln Aufrufzahlen eher die Sichtbarkeitsstruktur als tatsächliche Vorlieben.",
             "exampleEn": "With strong recommendation bias, view counts reflect the exposure system more than actual preference."
           }
+        ],
+        "synonyms": [
+          {
+            "ko": "추천의 쏠림",
+            "de": "Verzerrung in Empfehlungen",
+            "en": "skew in recommendations",
+            "nuanceDe": "Ein Feed kann bestimmte Sichtweisen immer wieder bevorzugen. Ein einzelner unpassender Vorschlag belegt für sich noch keine solche Tendenz.",
+            "nuanceEn": "A feed may repeatedly favour particular viewpoints. One unsuitable suggestion alone does not establish a pattern."
+          }
         ]
       },
       "quizSenseDe": "Der Feed zeigt bestimmte Perspektiven auffällig oft.",
@@ -2121,6 +2358,15 @@
             "exampleDe": "Bleiben Fanuntertitel ausschließlich unbezahlte Arbeit, leiden Qualität und Nachhaltigkeit zugleich.",
             "exampleEn": "When fan subtitles remain unpaid labor, both quality and sustainability suffer."
           }
+        ],
+        "synonyms": [
+          {
+            "ko": "보수 없는 노동",
+            "de": "Arbeit ohne Bezahlung",
+            "en": "work without pay",
+            "nuanceDe": "무급 bezieht sich auf die Bezahlung. Die Arbeit kann sowohl freiwillig als auch unter Druck übernommen worden sein.",
+            "nuanceEn": "무급 describes the lack of pay. The work may have been taken on voluntarily or under pressure."
+          }
         ]
       },
       "quizSenseDe": "Ihr vergleicht zwei Tätigkeiten nach ihrer Bezahlung.",
@@ -2150,6 +2396,17 @@
           "팬이 만든 번역",
           "필요한 돌봄의 부재",
           "플랫폼의 지배력"
+        ]
+      },
+      "reviewedFields": {
+        "synonyms": [
+          {
+            "ko": "문맥을 살린 번역",
+            "de": "kontextgerechte Übersetzung",
+            "en": "context-sensitive translation",
+            "nuanceDe": "Bei einem Wortspiel kann eine knappe Erklärung seine Wirkung vermitteln. Ob sie hilft, hängt davon ab, was das Publikum bereits weiß.",
+            "nuanceEn": "For a pun, a short explanation may help convey its effect. Whether it helps depends on what the audience already knows."
+          }
         ]
       }
     },
@@ -2232,6 +2489,17 @@
           "책임지는 사람이나 기관",
           "운영을 투명하게 밝힐 의무"
         ]
+      },
+      "reviewedFields": {
+        "synonyms": [
+          {
+            "ko": "참여 자격을 가르는 담론",
+            "de": "Diskurs, der die Teilnahmeberechtigung festlegt oder begrenzt",
+            "en": "discourse that polices participation",
+            "nuanceDe": "문지기 ist hier bildlich gemeint. Wer festlegt, was ein „echter Fan“ sei, zieht eine Grenze der Zugehörigkeit.",
+            "nuanceEn": "문지기 is figurative here. Defining who counts as a “real fan” draws a line around who belongs."
+          }
+        ]
       }
     },
     "rel_batch19_c2_04": {
@@ -2242,8 +2510,8 @@
             "ko": "플랫폼의 지배력",
             "de": "Macht einer Plattform über ihr Umfeld",
             "en": "power a platform exercises over its environment",
-            "nuanceDe": "",
-            "nuanceEn": "",
+            "nuanceDe": "Gemeint ist etwa die Möglichkeit einer Plattform, Reichweite oder Einnahmen anderer zu steuern. Die Zahl ihrer Nutzenden allein beschreibt diese Macht nicht.",
+            "nuanceEn": "This includes a platform's ability to shape other people's visibility or income. Its user count alone does not describe that power.",
             "vocabId": ""
           }
         ],
@@ -2281,16 +2549,25 @@
             "exampleDe": "Am Bahnhof habe ich gefragt, wo die Post ist.",
             "exampleEn": "At the station I asked where the post office was."
           }
+        ],
+        "synonyms": [
+          {
+            "ko": "우체국이 있는 곳",
+            "de": "Standort des Postamts",
+            "en": "where the post office is",
+            "nuanceDe": "우체국 위치 eignet sich als kurze Überschrift. Nach dem Weg fragst du zum Beispiel mit 우체국이 어디예요?",
+            "nuanceEn": "우체국 위치 works as a short heading. To ask for directions, you can say 우체국이 어디예요?"
+          }
         ]
       },
-      "quizSenseDe": "Du fragst am Bahnhof nach dem Weg zum Postschalter.",
+      "quizSenseDe": "Du fragst am Bahnhof nach dem Weg zur Post.",
       "quizSenseEn": "At the station you ask for directions to the post office.",
       "synonyms": "우체국이 있는 곳",
       "quizDistractorsKo": {
         "우체국이 있는 곳": [
-          "도착 시각",
-          "사는 집에 드는 비용",
-          "지하철 정거장"
+          "여섯 시에 도착",
+          "다섯 번째 차례",
+          "지하철역까지 가는 길"
         ]
       }
     },
@@ -2315,6 +2592,16 @@
             "nuanceDe": "전철 kann auch oberirdisch fahren. Deshalb ist 전철역 weiter gefasst als 지하철역.",
             "nuanceEn": "전철 can also run above ground, so 전철역 is broader than 지하철역."
           }
+        ],
+        "expressions": [
+          {
+            "ko": "지하철역까지 가는 길",
+            "de": "der Weg zur U-Bahn-Station",
+            "en": "the way to the subway station",
+            "exampleKo": "지하철역까지 걸어가요.",
+            "exampleDe": "Ich gehe zu Fuß bis zur U-Bahn-Station.",
+            "exampleEn": "I walk to the subway station."
+          }
         ]
       },
       "quizSenseDe": "Du suchst den Ort, an dem du in die U-Bahn einsteigen kannst.",
@@ -2323,8 +2610,8 @@
       "quizDistractorsKo": {
         "지하철 정거장": [
           "우체국이 있는 곳",
-          "면접 예정 일시",
-          "도서관"
+          "다섯 번째 차례",
+          "작은 가게"
         ]
       }
     },
@@ -2336,8 +2623,8 @@
             "ko": "영수증 살펴보기",
             "de": "den Kassenbon prüfen",
             "en": "checking the receipt",
-            "nuanceDe": "",
-            "nuanceEn": "",
+            "nuanceDe": "Du schaust dir den Beleg an, etwa um den Betrag zu prüfen. Ob du ihn auf Papier oder auf dem Handy liest, spielt dabei keine Rolle.",
+            "nuanceEn": "You look over the receipt, for example to check the total. It can be on paper or on your phone.",
             "vocabId": ""
           }
         ],
@@ -2345,7 +2632,9 @@
           {
             "ko": "구매 내역 보기",
             "de": "Kaufübersicht ansehen",
-            "en": "viewing purchase details"
+            "en": "viewing purchase details",
+            "nuanceDe": "Die Kaufübersicht kann mehrere Einkäufe zeigen. 영수증 확인 kann sich dagegen auf den Beleg für einen einzelnen Einkauf beziehen.",
+            "nuanceEn": "A purchase history may list several transactions. 영수증 확인 can refer to checking the receipt for just one purchase."
           }
         ],
         "expressions": [
@@ -2364,9 +2653,9 @@
       "synonyms": "영수증 살펴보기",
       "quizDistractorsKo": {
         "영수증 살펴보기": [
-          "주소를 확인하다",
-          "결제하다",
-          "공과금 내역"
+          "주소가 맞는지 보다",
+          "어머니께 전화하다",
+          "값을 치르다"
         ]
       }
     },
@@ -2381,12 +2670,42 @@
           "상황",
           "도착 시각"
         ]
+      },
+      "reviewedFields": {
+        "expressions": [
+          {
+            "ko": "다섯 번째 차례",
+            "de": "der fünfte Platz in der Reihenfolge",
+            "en": "the fifth turn",
+            "exampleKo": "제 순서는 다섯 번째예요.",
+            "exampleDe": "Ich bin an fünfter Stelle an der Reihe.",
+            "exampleEn": "I'm fifth in line."
+          }
+        ],
+        "synonyms": [
+          {
+            "ko": "차례",
+            "de": "der eigene Platz in der Reihenfolge / die Reihe",
+            "en": "one's turn",
+            "nuanceDe": "In der Warteschlange fragst du mit 제 차례예요?, ob du an der Reihe bist. 순서 kann auch die Reihenfolge aller Wartenden meinen.",
+            "nuanceEn": "In a queue, 제 차례예요? asks whether it is your turn. 순서 can also mean the order of everyone in the queue."
+          }
+        ]
       }
     },
     "rel_batch20_a2_01": {
       "sourceKo": "선납금",
       "reviewedFields": {
-        "level": "B1"
+        "level": "B1",
+        "synonyms": [
+          {
+            "ko": "미리 내는 돈",
+            "de": "vorab gezahlter Betrag",
+            "en": "money paid in advance",
+            "nuanceDe": "선납금 bezeichnet Geld, das im Voraus gezahlt wird. Ob es den ganzen Preis oder nur einen Teil deckt, hängt von der Vereinbarung ab.",
+            "nuanceEn": "선납금 is money paid ahead of time. Whether it covers the full price or part of it depends on the agreement."
+          }
+        ]
       },
       "quizSenseDe": "Vor Vertragsbeginn fragt jemand nach einer Zahlung.",
       "quizSenseEn": "Before a contract starts, someone asks about a payment.",
@@ -2402,7 +2721,26 @@
     "rel_batch20_a2_02": {
       "sourceKo": "계약서 사본",
       "reviewedFields": {
-        "level": "B1"
+        "level": "B1",
+        "expressions": [
+          {
+            "ko": "서명한 계약서의 사본",
+            "de": "Kopie des unterschriebenen Vertrags",
+            "en": "copy of the signed contract",
+            "exampleKo": "서명한 뒤에 계약서 사본을 받아요.",
+            "exampleDe": "Nach der Unterschrift erhalte ich eine Vertragskopie.",
+            "exampleEn": "I receive a copy of the contract after signing."
+          }
+        ],
+        "synonyms": [
+          {
+            "ko": "계약서 복사본",
+            "de": "Kopie des Vertrags",
+            "en": "contract copy",
+            "nuanceDe": "사본 ist die übliche Bezeichnung für die Kopie eines Dokuments. Wer das unterschriebene Original hat, geht daraus nicht hervor.",
+            "nuanceEn": "사본 is the usual term for a copy of a document. It does not say who has the signed original."
+          }
+        ]
       },
       "quizSenseDe": "Ihr besprecht, welche Fassung eines unterschriebenen Dokuments jemand erhält.",
       "quizSenseEn": "You discuss which version of a signed document someone receives.",
@@ -2424,8 +2762,8 @@
             "ko": "공과금 명세",
             "de": "Aufstellung der öffentlichen Abgaben und Versorgungskosten",
             "en": "itemized statement of public charges and utility bills",
-            "nuanceDe": "",
-            "nuanceEn": "",
+            "nuanceDe": "내역 und 명세 bezeichnen einzelne Posten, etwa die Kosten für Strom und Gas. Eine Gesamtsumme allein zeigt diese Aufschlüsselung nicht.",
+            "nuanceEn": "내역 and 명세 describe individual items, such as electricity and gas charges. A total alone does not give that breakdown.",
             "vocabId": ""
           }
         ],
@@ -2433,7 +2771,19 @@
           {
             "ko": "전기·가스 비용 목록",
             "de": "Aufstellung von Strom- und Gaskosten",
-            "en": "list of electricity and gas charges"
+            "en": "list of electricity and gas charges",
+            "nuanceDe": "Diese Liste nennt zwei mögliche Posten. Welche weiteren Gebühren zu den 공과금 zählen, hängt von der jeweiligen Abrechnung ab.",
+            "nuanceEn": "This list names two possible items. What other charges are included in 공과금 depends on the bill."
+          }
+        ],
+        "expressions": [
+          {
+            "ko": "전기와 가스 요금을 적은 내역",
+            "de": "Aufstellung der Strom- und Gaskosten",
+            "en": "itemised electricity and gas charges",
+            "exampleKo": "공과금 내역에서 전기와 가스 요금을 확인해요.",
+            "exampleDe": "In der Aufstellung der Nebenkosten prüfe ich die Strom- und Gaskosten.",
+            "exampleEn": "I check the electricity and gas charges in the utility-bill breakdown."
           }
         ]
       },
@@ -2485,6 +2835,27 @@
           "업무 인수인계",
           "체류 자격"
         ]
+      },
+      "reviewedFields": {
+        "expressions": [
+          {
+            "ko": "새 직원을 뽑는다는 공고",
+            "de": "Anzeige für die Einstellung neuer Mitarbeitender",
+            "en": "a notice advertising jobs for new staff",
+            "exampleKo": "채용 공고에서 근무 시간과 업무를 확인했어요.",
+            "exampleDe": "In der Stellenanzeige habe ich Arbeitszeit und Aufgaben geprüft.",
+            "exampleEn": "I checked the hours and duties in the job posting."
+          }
+        ],
+        "synonyms": [
+          {
+            "ko": "구인 안내",
+            "de": "Stellenausschreibung",
+            "en": "vacancy notice",
+            "nuanceDe": "채용 공고 ist eine veröffentlichte Stellenausschreibung. Der etwas allgemeinere Ausdruck 구인 안내 informiert darüber, dass Arbeitskräfte gesucht werden.",
+            "nuanceEn": "채용 공고 is a published job posting. 구인 안내 is a broader description of information about a search for workers."
+          }
+        ]
       }
     },
     "rel_batch20_b1_02": {
@@ -2495,9 +2866,19 @@
             "ko": "면접 예정 일시",
             "de": "geplanter Termin für ein Vorstellungsgespräch",
             "en": "scheduled interview date and time",
-            "nuanceDe": "",
-            "nuanceEn": "",
+            "nuanceDe": "일시 bezeichnet Datum und Uhrzeit. 면접 일정 kann außerdem den Ablauf mehrerer Vorstellungsgespräche umfassen.",
+            "nuanceEn": "일시 means the date and time. 면접 일정 may also cover the schedule for several interviews.",
             "vocabId": ""
+          }
+        ],
+        "expressions": [
+          {
+            "ko": "변경된 면접 날짜와 시간",
+            "de": "geändertes Datum und neue Uhrzeit des Vorstellungsgesprächs",
+            "en": "the rescheduled interview date and time",
+            "exampleKo": "면접 일정이 바뀌어서 새 시간을 확인했어요.",
+            "exampleDe": "Der Vorstellungstermin hat sich geändert, deshalb habe ich noch einmal nach der Uhrzeit geschaut.",
+            "exampleEn": "The interview was rescheduled, so I checked the new time."
           }
         ]
       },
@@ -2540,9 +2921,9 @@
       "synonyms": "그 나라에 머물도록 허가된 신분",
       "quizDistractorsKo": {
         "그 나라에 머물도록 허가된 신분": [
-          "책임지는 사람이나 기관",
-          "참여 자격을 가르는 담론",
-          "정해진 기준에 따라 자동으로 부과되는 제재"
+          "변경된 면접 날짜와 시간",
+          "업무를 넘겨주고 넘겨받는 일",
+          "새 직원을 뽑는다는 공고"
         ]
       }
     },
@@ -2564,9 +2945,9 @@
       "synonyms": "업무를 넘겨주고 넘겨받는 일",
       "quizDistractorsKo": {
         "업무를 넘겨주고 넘겨받는 일": [
-          "자료가 전체를 대변하는 정도",
           "그 나라에 머물도록 허가된 신분",
-          "운영을 투명하게 밝힐 의무"
+          "변경된 면접 날짜와 시간",
+          "전기와 가스 요금을 적은 내역"
         ]
       }
     },
@@ -2581,6 +2962,16 @@
             "nuanceDe": "Für einen Haushalt zählen dazu zum Beispiel Miete und laufende Wohnkosten. Eine Immobilienfirma kann auch andere Ausgaben rund um Häuser haben.",
             "nuanceEn": "For a household, examples include rent and running housing costs. A property company can have other building-related expenses."
           }
+        ],
+        "expressions": [
+          {
+            "ko": "소득에서 주거비가 차지하는 비중",
+            "de": "Anteil der Wohnkosten am Einkommen",
+            "en": "share of income spent on housing",
+            "exampleKo": "주거비가 소득에서 차지하는 비중을 따로 살펴봤습니다.",
+            "exampleDe": "Wir haben den Anteil der Wohnkosten am Einkommen gesondert betrachtet.",
+            "exampleEn": "We examined the share of income spent on housing separately."
+          }
         ]
       },
       "quizSenseDe": "Ein Haushalt rechnet aus, wie viel vom Einkommen für das Wohnen draufgeht.",
@@ -2588,9 +2979,9 @@
       "synonyms": "사는 집에 드는 비용",
       "quizDistractorsKo": {
         "사는 집에 드는 비용": [
-          "필요한 돌봄의 부재",
-          "그 나라에 머물도록 허가된 신분",
-          "플랫폼의 지배력"
+          "전기와 가스 요금을 적은 내역",
+          "서명한 계약서의 사본",
+          "인력 부족을 해결하는 방법"
         ]
       }
     },
@@ -2615,6 +3006,16 @@
             "nuanceDe": "Bei 물가 하락 sinkt das Preisniveau. Eine sinkende Inflationsrate kann weiterhin steigende Preise bedeuten.",
             "nuanceEn": "With 물가 하락 the price level falls. A falling inflation rate can still mean prices are rising."
           }
+        ],
+        "expressions": [
+          {
+            "ko": "물가 상승으로 인한 부담",
+            "de": "Belastung durch steigende Preise",
+            "en": "burden of rising prices",
+            "exampleKo": "물가 상승이 모든 가구에 같은 부담을 주는 것은 아닙니다.",
+            "exampleDe": "Preissteigerungen belasten nicht alle Haushalte gleich.",
+            "exampleEn": "Price inflation does not burden every household equally."
+          }
         ]
       },
       "quizSenseDe": "Ihr vergleicht das allgemeine Preisniveau über zwei Zeiträume.",
@@ -2623,9 +3024,9 @@
       "antonyms": "물가 하락",
       "quizDistractorsKo": {
         "전반적으로 물가가 오르는 것": [
-          "업무를 넘겨주고 넘겨받는 일",
-          "자료가 전체를 대변하는 정도",
-          "그 나라에 머물도록 허가된 신분"
+          "인력 부족을 해결하는 방법",
+          "소득에서 주거비가 차지하는 비중",
+          "댓글이나 행사로 참여하는 방식"
         ],
         "물가 하락": [
           "공급 과잉",
@@ -2684,6 +3085,17 @@
           "무급 노동",
           "공급 과잉"
         ]
+      },
+      "reviewedFields": {
+        "synonyms": [
+          {
+            "ko": "인력 부족",
+            "de": "Personalmangel",
+            "en": "staff shortage",
+            "nuanceDe": "Bei unbesetzten Stellen passt beides. 노동력 부족 kann eine ganze Region betreffen, 인력 부족 auch die Besetzung einer einzelnen Schicht.",
+            "nuanceEn": "Both fit when jobs remain unfilled. 노동력 부족 may describe a shortage across a region, while 인력 부족 can concern staffing on a single shift."
+          }
+        ]
       }
     },
     "rel_batch20_c1_01": {
@@ -2694,8 +3106,8 @@
             "ko": "운영을 투명하게 밝힐 의무",
             "de": "Pflicht, die eigene Arbeitsweise transparent zu machen",
             "en": "duty to make operations transparent",
-            "nuanceDe": "",
-            "nuanceEn": "",
+            "nuanceDe": "의무 bedeutet, dass eine Offenlegung verlangt wird. Eine freiwillige Erklärung kann ebenfalls transparent sein, begründet aber für sich keine Pflicht.",
+            "nuanceEn": "의무 means disclosure is required. A voluntary explanation can be transparent without itself establishing an obligation.",
             "vocabId": ""
           }
         ]
@@ -2719,8 +3131,8 @@
             "ko": "알고리즘의 체계적 치우침",
             "de": "systematische Verzerrung durch einen Algorithmus",
             "en": "systematic skew in an algorithm",
-            "nuanceDe": "",
-            "nuanceEn": "",
+            "nuanceDe": "편향 meint eine systematische Tendenz, etwa wenn eine Gruppe wiederholt schlechter abschneidet. Ein einzelner falscher Wert ist zunächst ein Fehler.",
+            "nuanceEn": "편향 is a systematic tendency, for example repeated disadvantage for one group. An isolated incorrect value is an error in the first instance.",
             "vocabId": ""
           }
         ]
@@ -2744,8 +3156,8 @@
             "ko": "자료가 전체를 대변하는 정도",
             "de": "Grad, in dem Daten die Grundgesamtheit abbilden",
             "en": "extent to which data represent the whole population",
-            "nuanceDe": "",
-            "nuanceEn": "",
+            "nuanceDe": "Es geht darum, wie gut die erfassten Gruppen die interessierende Bevölkerung abbilden. Auch in einer großen Stichprobe kann eine Gruppe fehlen.",
+            "nuanceEn": "This is how well the groups in the data reflect the population of interest. A group can be missing even from a large sample.",
             "vocabId": ""
           }
         ]
@@ -2796,6 +3208,17 @@
           "주거비",
           "정책 효과"
         ]
+      },
+      "reviewedFields": {
+        "synonyms": [
+          {
+            "ko": "인구 구성",
+            "de": "Zusammensetzung der Bevölkerung",
+            "en": "population composition",
+            "nuanceDe": "구성 beschreibt, aus welchen Gruppen eine Bevölkerung besteht. 구조 kann darüber hinaus das Verhältnis dieser Gruppen zueinander betonen.",
+            "nuanceEn": "구성 describes which groups make up a population. 구조 can additionally emphasise the relative size or relationship of those groups."
+          }
+        ]
       }
     },
     "rel_batch20_c2_02": {
@@ -2836,7 +3259,16 @@
     "rel_batch20_c2_03": {
       "sourceKo": "책임 주체",
       "reviewedFields": {
-        "sourceDe": "verantwortliche Person oder Stelle"
+        "sourceDe": "verantwortliche Person oder Stelle",
+        "synonyms": [
+          {
+            "ko": "책임지는 사람이나 기관",
+            "de": "verantwortliche Person oder Institution",
+            "en": "person or institution responsible",
+            "nuanceDe": "주체 bezeichnet hier, wer für eine Entscheidung einsteht. Das kann je nach Aufgabe eine Person oder eine Institution sein.",
+            "nuanceEn": "주체 identifies who is accountable for a decision. Depending on the task, this may be a person or an institution."
+          }
+        ]
       },
       "quizSenseDe": "Nach einer automatisierten Entscheidung soll geklärt werden, wer dafür einsteht.",
       "quizSenseEn": "After an automated decision, people want to know who is accountable.",

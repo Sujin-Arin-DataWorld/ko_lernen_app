@@ -2266,7 +2266,7 @@
       "objectiveId": "KP01:objective:listening/genre/dialogue_face_to_face:R",
       "taskId": "KP01:listening:03",
       "sourceHash": "11bb85b088f49dc281f45f13fc76cd51e1e1bbd7e91cb153e153b46dc97113c4",
-      "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+      "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
       "criterionIds": [
         "repair",
         "relationship",
@@ -2317,7 +2317,7 @@
       "objectiveId": "KP01:objective:functions/greet_introduce_self:R",
       "taskId": "KP01:listening:03",
       "sourceHash": "acabb8f5ad645d18f762b94185b377eb29b95b46493f9142868b502a06c25ccb",
-      "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+      "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
       "criterionIds": [
         "repair",
         "relationship",
@@ -2342,7 +2342,7 @@
       "objectiveId": "KP01:objective:functions/ask_give_personal_information:R",
       "taskId": "KP01:listening:03",
       "sourceHash": "35e040edb1893ddb3981f485aa56f7edde16c8869ef1f9086c94c08c36e76d4a",
-      "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+      "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
       "criterionIds": [
         "repair",
         "relationship",
@@ -2367,7 +2367,7 @@
       "objectiveId": "KP01:objective:functions/ask_for_information_confirm:R",
       "taskId": "KP01:listening:03",
       "sourceHash": "3564148c09b6a81889844a613d862b66c951d548dfea0485f367a69bc0bba2ab",
-      "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+      "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
       "criterionIds": [
         "repair",
         "relationship",
@@ -2392,7 +2392,7 @@
       "objectiveId": "KP01:objective:functions/thank_apologise_respond:R",
       "taskId": "KP01:listening:03",
       "sourceHash": "cafd66154560487818b5d0456a9ddab48a4cf0be81f3e22f3988296161943cb0",
-      "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+      "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
       "criterionIds": [
         "repair",
         "relationship",
@@ -2417,7 +2417,7 @@
       "objectiveId": "KP01:objective:functions/clarify_repair_ask_to_repeat:R",
       "taskId": "KP01:listening:03",
       "sourceHash": "3f828208b5e437fb84441a6195f8be334582e5254aa9956f2865e206a51bd59c",
-      "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+      "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
       "criterionIds": [
         "repair",
         "relationship",
@@ -2442,7 +2442,7 @@
       "objectiveId": "KP01:objective:vocabDomains/family_kinship_address_terms:R",
       "taskId": "KP01:listening:03",
       "sourceHash": "7185a6cced48c3cea26a3b5cd2644e39aa299d3d673ea63631146e20003b1637",
-      "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+      "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
       "criterionIds": [
         "repair",
         "relationship",
@@ -2467,7 +2467,7 @@
       "objectiveId": "KP01:objective:vocabDomains/professions_workplace:R",
       "taskId": "KP01:listening:03",
       "sourceHash": "33b68b8a14d64d4073ee2e48cb816af9b120503af040ff056a5b116e4db37c5b",
-      "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+      "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
       "criterionIds": [
         "repair",
         "relationship",
@@ -2514,7 +2514,7 @@
       "objectiveId": "KP01:objective:vocabDomains/etiquette_honorific_lexis:R",
       "taskId": "KP01:listening:03",
       "sourceHash": "bf323415e7ae4f1cc85ac0dada4d7c5e65044f367bf620de2fd786c4f1ea44fd",
-      "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+      "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
       "criterionIds": [
         "repair",
         "relationship",
@@ -2539,7 +2539,7 @@
       "objectiveId": "KP01:objective:vocabDomains/fixed_expressions_collocations:R",
       "taskId": "KP01:listening:03",
       "sourceHash": "2d7132127a2f863d4de817a25673d547c7de143343449f9c83de22922a26b94a",
-      "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+      "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
       "criterionIds": [
         "repair",
         "relationship",
@@ -2585,7 +2585,7 @@
       "objectiveId": "KP01:objective:phonology/1:R",
       "taskId": "KP01:listening:03",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+      "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
       "criterionIds": [
         "repair",
         "relationship",
@@ -8524,7 +8524,7 @@
       "objectiveId": "KP14:objective:listening/core:R",
       "taskId": "KP14:listening:01",
       "sourceHash": "1ab4b8675e4c3046c713917ca3bfb18856c5a4154c00be8202740831c01c6977",
-      "taskHash": "1fc590f2b92963bbdbca6a3fbda5a8404fc93da7a9e26a39066566160a39b5ff",
+      "taskHash": "935aacea2ba969c54149aa5c76ad82a252910e631c2cd5ad13368b576e7b81f9",
       "criterionIds": [
         "definition",
         "role",
@@ -8701,7 +8701,7 @@
       "objectiveId": "KP14:objective:functions/request_ask_someone_to_do:R",
       "taskId": "KP14:listening:01",
       "sourceHash": "52d29582471bf38ca9c1a52534a32b3350ed2a582a26d97016a4b392977d6848",
-      "taskHash": "1fc590f2b92963bbdbca6a3fbda5a8404fc93da7a9e26a39066566160a39b5ff",
+      "taskHash": "935aacea2ba969c54149aa5c76ad82a252910e631c2cd5ad13368b576e7b81f9",
       "criterionIds": [
         "definition",
         "role",
@@ -8805,7 +8805,7 @@
       "objectiveId": "KP14:objective:phonology/0:R",
       "taskId": "KP14:listening:01",
       "sourceHash": "32140b7a2737d144cf56d1f2e5bae891bde2f80ddf524791f4cf9a1c7c3308c7",
-      "taskHash": "1fc590f2b92963bbdbca6a3fbda5a8404fc93da7a9e26a39066566160a39b5ff",
+      "taskHash": "935aacea2ba969c54149aa5c76ad82a252910e631c2cd5ad13368b576e7b81f9",
       "criterionIds": [
         "definition",
         "role",
@@ -8831,7 +8831,7 @@
       "objectiveId": "KP14:objective:phonology/1:R",
       "taskId": "KP14:listening:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "1fc590f2b92963bbdbca6a3fbda5a8404fc93da7a9e26a39066566160a39b5ff",
+      "taskHash": "935aacea2ba969c54149aa5c76ad82a252910e631c2cd5ad13368b576e7b81f9",
       "criterionIds": [
         "definition",
         "role",
@@ -9796,7 +9796,7 @@
       "objectiveId": "KP16:objective:listening/core:R",
       "taskId": "KP16:listening:01",
       "sourceHash": "827fb86c9ff53171b5a9945109ee8b3cedc2878266c88379711e15c1b96e6e19",
-      "taskHash": "7de5cfffe133ef1a4b4dbe68b0e1c873ca6b2c96972dffbfa7333c2aadb5051e",
+      "taskHash": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
       "criterionIds": [
         "counterfactual",
         "condition",
@@ -9901,7 +9901,7 @@
       "objectiveId": "KP16:objective:functions/negotiate_compromise_conditions:R",
       "taskId": "KP16:listening:01",
       "sourceHash": "64fb90712789df6c44196c8691b82168828a57a975f8986b6bb3c629241b0c25",
-      "taskHash": "7de5cfffe133ef1a4b4dbe68b0e1c873ca6b2c96972dffbfa7333c2aadb5051e",
+      "taskHash": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
       "criterionIds": [
         "counterfactual",
         "condition",
@@ -9927,7 +9927,7 @@
       "objectiveId": "KP16:objective:functions/refuse_set_boundaries:R",
       "taskId": "KP16:listening:01",
       "sourceHash": "c9190d850b138a0199af2a2aa1cbf9b7da16f08642832fab6b96a589ac20789c",
-      "taskHash": "7de5cfffe133ef1a4b4dbe68b0e1c873ca6b2c96972dffbfa7333c2aadb5051e",
+      "taskHash": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
       "criterionIds": [
         "counterfactual",
         "condition",
@@ -10061,7 +10061,7 @@
       "objectiveId": "KP16:objective:vocabDomains/fixed_expressions_collocations:R",
       "taskId": "KP16:listening:01",
       "sourceHash": "2a6bcef9e3bbc229139f853e2fafaba377d86571703bcaee48b7236a2a6601b3",
-      "taskHash": "7de5cfffe133ef1a4b4dbe68b0e1c873ca6b2c96972dffbfa7333c2aadb5051e",
+      "taskHash": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
       "criterionIds": [
         "counterfactual",
         "condition",
@@ -10087,7 +10087,7 @@
       "objectiveId": "KP16:objective:phonology/0:R",
       "taskId": "KP16:listening:01",
       "sourceHash": "39f92af22e1e1af55e28a9a3528266d3fe2473f064f438316eca84dd53c31518",
-      "taskHash": "7de5cfffe133ef1a4b4dbe68b0e1c873ca6b2c96972dffbfa7333c2aadb5051e",
+      "taskHash": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
       "criterionIds": [
         "counterfactual",
         "condition",
@@ -10113,7 +10113,7 @@
       "objectiveId": "KP16:objective:phonology/1:R",
       "taskId": "KP16:listening:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "7de5cfffe133ef1a4b4dbe68b0e1c873ca6b2c96972dffbfa7333c2aadb5051e",
+      "taskHash": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
       "criterionIds": [
         "counterfactual",
         "condition",

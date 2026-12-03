@@ -64,11 +64,13 @@ class KkeunmariScreen extends StatefulWidget {
     this.source,
     this.courseWordPractice = false,
     this.courseArcade = false,
+    this.preferredOpeningWords = const {},
   }) : assert(!courseWordPractice || source != null);
 
   final VocabDeckSource? source;
   final bool courseWordPractice;
   final bool courseArcade;
+  final Set<String> preferredOpeningWords;
 
   /// Optional deterministic seam. Production keeps [KkeunmariEngine.load].
   final Future<List<KkeunmariWord>> Function()? poolLoader;
@@ -387,7 +389,10 @@ class _KkeunmariScreenState extends State<KkeunmariScreen>
       setState(() => _loading = false);
       return;
     }
-    final start = KkeunmariEngine.pickStart(source: _pool);
+    final start = KkeunmariEngine.pickStart(
+      source: _pool,
+      preferredWords: widget.preferredOpeningWords,
+    );
     setState(() {
       _chain = [start];
       _used

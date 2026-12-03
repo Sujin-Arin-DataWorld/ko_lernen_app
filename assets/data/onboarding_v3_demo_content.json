@@ -211,8 +211,8 @@
         "sentenceKo": "＿＿＿에 다녀요.",
         "answer": "회사",
         "fullKo": "회사에 다녀요.",
-        "de": "Ich gehe zur Arbeit.",
-        "en": "I go to work.",
+        "de": "Ich arbeite bei einer Firma.",
+        "en": "I work for a company.",
         "distractors": [
           "젓가락",
           "냉장고",
@@ -545,8 +545,8 @@
         },
         "prompt": {
           "ko": "새 안내 방식이 실제로 접근성을 높였는지 어떻게 확인할까요?",
-          "de": "Wie prüfen wir, ob die neue Information tatsächlich barriereärmer ist?",
-          "en": "How can we check whether the new information actually improved accessibility?",
+          "de": "Wie können wir prüfen, ob die neue Art, Informationen zu vermitteln, die Zugänglichkeit tatsächlich verbessert hat?",
+          "en": "How can we check whether the new way of providing information actually improved accessibility?",
           "speaker": "other"
         },
         "reply": {
@@ -674,8 +674,8 @@
         },
         "prompt": {
           "ko": "다수안이 채택돼도 소수 의견을 회의록에 남겨야 할까요?",
-          "de": "Sollten Minderheitspositionen im Protokoll bleiben, auch wenn die Mehrheit entscheidet?",
-          "en": "Should minority views remain in the minutes even when the majority decides?",
+          "de": "Sollten Minderheitspositionen im Protokoll stehen, auch wenn der Vorschlag der Mehrheit angenommen wird?",
+          "en": "Should we record minority views in the minutes even if the majority's proposal is adopted?",
           "speaker": "other"
         },
         "reply": {

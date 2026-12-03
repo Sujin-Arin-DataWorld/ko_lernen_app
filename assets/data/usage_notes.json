@@ -219,7 +219,7 @@
           "register": "formal",
           "ko": "다음 주 회의 일정을 오늘 중으로 공유해 주시겠어요?",
           "de": "Könnten Sie den Besprechungstermin für nächste Woche noch heute mitteilen?",
-          "en": "Could you share next week's meeting schedule sometime today?"
+          "en": "Could you share next week's meeting schedule by the end of today?"
         },
         {
           "register": "casual",
@@ -395,7 +395,7 @@
         {
           "register": "casual",
           "ko": "우리 둘이 입은 옷이 완전 똑같아서 웃었어.",
-          "de": "Wir haben gelacht, weil unsere Kleidung total identisch war.",
+          "de": "Wir mussten lachen, weil wir genau das Gleiche anhatten.",
           "en": "We laughed because we were wearing exactly the same clothes."
         }
       ]
@@ -503,7 +503,7 @@
         {
           "register": "formal",
           "ko": "이번 화상 회의 통역을 제가 맡겠습니다.",
-          "de": "Ich übernehme das Dolmetschen für diese Videokonferenz.",
+          "de": "Ich dolmetsche bei dieser Videokonferenz.",
           "en": "I will take on the interpreting for this video conference."
         },
         {
@@ -560,8 +560,8 @@
         {
           "register": "written",
           "ko": "이번 달 공과금 정산 내역을 메일로 보내 드리겠습니다.",
-          "de": "Ich schicke Ihnen die Abrechnung der Nebenkosten für diesen Monat per Mail.",
-          "en": "I will send you this month's utility settlement details by email."
+          "de": "Ich schicke Ihnen die Nebenkostenabrechnung für diesen Monat per E-Mail.",
+          "en": "I'll email you this month's breakdown of the utility bills."
         },
         {
           "register": "casual",
@@ -690,7 +690,7 @@
       "level": "B1",
       "nuance": {
         "ko": "덜은 원래 기준보다 적은 정도를 나타내는 상대적인 말이고, 정확한 양을 말하지는 않는다.",
-        "de": "덜 zeigt relativ an, dass etwas weniger ist als ein Ausgangspunkt, ohne eine genaue Menge zu nennen.",
+        "de": "덜 bedeutet „weniger“ als bei einem Vergleichswert, etwa weniger scharf als sonst. Eine genaue Menge gibt das Wort nicht an.",
         "en": "덜 relatively indicates less than a certain baseline, without stating an exact amount."
       },
       "situation": {
@@ -804,7 +804,7 @@
       "level": "B1",
       "nuance": {
         "ko": "궁금하다는 직접 묻지 않고도 알고 싶은 마음 상태 자체를 표현하는 심리 형용사다.",
-        "de": "궁금하다 ist ein psychologisches Adjektiv, das den inneren Zustand ausdrückt, etwas wissen zu wollen, auch ohne direkt zu fragen.",
+        "de": "궁금하다 beschreibt, dass man etwas gern wissen möchte. Man kann neugierig sein, ohne die Frage auszusprechen.",
         "en": "궁금하다 is a psychological adjective that expresses the inner state of wanting to know something, even without directly asking."
       },
       "situation": {
@@ -1706,7 +1706,7 @@
         {
           "register": "casual",
           "ko": "친구한테 지금 상황을 문자로 짧게 설명했어요.",
-          "de": "Ich habe die aktuelle Situation einer befreundeten Person kurz per SMS erklärt.",
+          "de": "Ich habe jemandem aus meinem Freundeskreis kurz per Nachricht erklärt, was gerade los ist.",
           "en": "I briefly explained the current situation to my friend by text."
         }
       ]
@@ -1878,7 +1878,7 @@
           "register": "casual",
           "ko": "이 아르바이트는 조건이 저랑 잘 맞아요.",
           "de": "Die Bedingungen bei diesem Nebenjob passen gut zu mir.",
-          "en": "This part-time job's conditions suit me well."
+          "en": "The terms of this part-time job suit me."
         }
       ]
     },
@@ -1929,12 +1929,12 @@
           "register": "formal",
           "ko": "관련 정보는 홈페이지에서 확인하실 수 있습니다.",
           "de": "Weitere Informationen finden Sie auf der Website.",
-          "en": "You can check related information on the website."
+          "en": "You can find information about this on our website."
         },
         {
           "register": "casual",
           "ko": "친구가 이사 관련 정보를 저한테 다 알려줬어요.",
-          "de": "Eine befreundete Person hat mir alle Informationen zum Umzug gegeben.",
+          "de": "Die ganzen Infos zum Umzug habe ich von jemandem aus meinem Freundeskreis bekommen.",
           "en": "My friend gave me all the information about moving."
         }
       ]
@@ -2048,8 +2048,8 @@
         {
           "register": "casual",
           "ko": "이번 봉사 활동에 같이 참여할래?",
-          "de": "Machst du bei dieser Freiwilligenarbeit mit?",
-          "en": "Want to join in on this volunteer activity together?"
+          "de": "Hast du Lust, bei dieser Aktion zusammen mit mir ehrenamtlich mitzuhelfen?",
+          "en": "Want to volunteer with me?"
         }
       ]
     },
@@ -2163,7 +2163,7 @@
           "register": "casual",
           "ko": "네가 요리를 잘한다는 건 나도 인정해.",
           "de": "Dass du gut kochen kannst, muss ich auch zugeben.",
-          "en": "I agree that you're good at cooking."
+          "en": "I'll give you that: you're a good cook."
         }
       ]
     },
@@ -2675,7 +2675,7 @@
         {
           "register": "casual",
           "ko": "친구 계획이 좋아서 바로 동의했어요.",
-          "de": "Der Plan einer befreundeten Person war gut, deshalb habe ich sofort zugestimmt.",
+          "de": "Der Plan kam aus meinem Freundeskreis. Ich fand ihn gut und habe gleich zugestimmt.",
           "en": "My friend's plan was good, so I agreed right away."
         }
       ]
@@ -2733,7 +2733,7 @@
           "register": "casual",
           "ko": "주말에는 그냥 집에서 푹 휴식을 취했어요.",
           "de": "Am Wochenende habe ich mich einfach zu Hause richtig erholt.",
-          "en": "On the weekend, I just rested properly at home."
+          "en": "I just stayed home and got plenty of rest over the weekend."
         }
       ]
     },
@@ -4323,7 +4323,7 @@
           "register": "formal",
           "ko": "오늘 저녁은 팀원들과 외식을 하기로 했습니다.",
           "de": "Heute Abend gehen wir mit dem Team auswärts essen.",
-          "en": "This evening we've decided to eat out with the team."
+          "en": "We've decided to go out for dinner with the team tonight."
         },
         {
           "register": "casual",
@@ -4379,7 +4379,7 @@
         {
           "register": "formal",
           "ko": "이 교재는 실생활 어휘를 중심으로 구성되어 있습니다.",
-          "de": "Dieses Lehrbuch ist um alltagsnahen Wortschatz herum aufgebaut.",
+          "de": "Das Lehrbuch vermittelt vor allem Wortschatz für den Alltag.",
           "en": "This textbook is organized around everyday vocabulary."
         },
         {
@@ -4464,14 +4464,14 @@
         {
           "ko": "통역을 하다/맡다",
           "de": "dolmetschen / das Dolmetschen übernehmen",
-          "en": "to interpret"
+          "en": "to interpret / take on the interpreting"
         }
       ],
       "collocations": [
         {
           "ko": "통역을 부탁하다",
           "de": "um Dolmetschen bitten",
-          "en": "to ask for interpretation"
+          "en": "to ask someone to interpret"
         },
         {
           "ko": "동시통역",
@@ -4779,7 +4779,7 @@
           "register": "formal",
           "ko": "돌이켜 보면 참 많은 세월이 흘렀습니다.",
           "de": "Wenn ich zurückblicke, sind wirklich viele Jahre vergangen.",
-          "en": "Looking back, a great many years have truly gone by."
+          "en": "Looking back, I realise how many years have passed."
         },
         {
           "register": "casual",
@@ -5090,14 +5090,14 @@
       "patterns": [
         {
           "ko": "N네 막내",
-          "de": "das Nesthäkchen der Familie N",
+          "de": "das jüngste Kind in der Familie von N",
           "en": "the youngest child in N’s family"
         }
       ],
       "collocations": [
         {
           "ko": "우리 집 막내",
-          "de": "unser Nesthäkchen",
+          "de": "das jüngste Kind in unserer Familie",
           "en": "the youngest in our family"
         },
         {
@@ -5120,13 +5120,13 @@
         {
           "register": "formal",
           "ko": "저희 집 막내는 이제 대학생이 되었습니다.",
-          "de": "Unser jüngstes Kind studiert jetzt an der Universität.",
+          "de": "Bei uns studiert das jüngste Familienmitglied jetzt an der Uni.",
           "en": "Our youngest has now become a university student."
         },
         {
           "register": "casual",
           "ko": "막내는 항상 제일 늦게 일어나요.",
-          "de": "Das Nesthäkchen wacht immer als Letztes auf.",
+          "de": "Das jüngste Kind wacht immer zuletzt auf.",
           "en": "The youngest always wakes up last."
         }
       ]
@@ -5240,7 +5240,7 @@
         {
           "register": "casual",
           "ko": "오늘은 야근 안 해서 저녁 약속에 갈 수 있어요.",
-          "de": "Heute muss ich nicht bis in den Abend arbeiten und kann zu meiner Abendverabredung gehen.",
+          "de": "Heute muss ich nicht länger arbeiten und kann zu meiner Verabredung am Abend gehen.",
           "en": "I’m not working late today, so I can make my evening plans."
         }
       ]
@@ -5363,9 +5363,9 @@
       "id": "vocab_b1_0335",
       "level": "B1",
       "nuance": {
-        "ko": "오해 풀기는 잘못 이해한 내용을 확인하고 바로잡는 일을 가리키며, 감정이나 의도와 관계없는 사실 확인에도 쓸 수 있다.",
-        "de": "오해 풀기 bedeutet, ein Missverständnis zu klären, auch wenn es nur um Fakten und nicht um Gefühle oder Absichten geht.",
-        "en": "오해 풀기 means clarifying a misunderstanding, including factual confusion unrelated to feelings or intentions."
+        "ko": "‘오해를 풀다’는 서로 다르게 이해한 점을 확인하고 바로잡는다는 뜻이에요. 감정이나 의도뿐 아니라 사실을 잘못 이해했을 때도 써요.",
+        "de": "오해를 풀다 heißt, ein Missverständnis zu klären. Dabei kann es um Gefühle, Absichten oder auch um Fakten gehen.",
+        "en": "오해를 풀다 means to clear up a misunderstanding. It can concern feelings, intentions or facts."
       },
       "situation": {
         "ko": "“그런 뜻으로 한 말은 아니야.”는 다르게 전해진 뜻을 바로잡는 말이에요. “미안해. 내가 말을 세게 했어.”는 상처를 준 말투에 대해 사과하는 말이에요. 필요하면 둘 다 말할 수 있어요.",
@@ -5395,9 +5395,9 @@
         {
           "headword": "오해",
           "vocabId": "vocab_b1_0488",
-          "ko": "‘오해’는 잘못 이해한 것이고, ‘오해 풀기’는 그 잘못된 이해를 바로잡는 일이다. 변경 내용을 글로 설명해서도 오해를 풀 수 있다.",
-          "de": "오해 ist ein Missverständnis. 오해 풀기 bedeutet, es zu klären, etwa indem man eine Änderung schriftlich erklärt.",
-          "en": "오해 is a misunderstanding. 오해 풀기 means clearing it up, for example by explaining a change in writing."
+          "ko": "‘오해’는 잘못 이해한 것이고, ‘오해를 풀다’는 그 잘못된 이해를 바로잡는 행동이에요. 변경 내용을 글로 설명해서도 오해를 풀 수 있어요.",
+          "de": "오해 ist ein Missverständnis. 오해를 풀다 bedeutet, es zu klären, etwa indem man eine Änderung schriftlich erklärt.",
+          "en": "오해 is a misunderstanding. 오해를 풀다 means clearing it up, for example by explaining a change in writing."
         }
       ],
       "register": "neutral",
@@ -5469,7 +5469,7 @@
           "register": "casual",
           "ko": "혼자 산책하면서 감정 정리를 좀 했어요.",
           "de": "Bei einem Spaziergang allein habe ich meine Gefühle ein bisschen sortiert.",
-          "en": "I did a bit of sorting through my feelings while walking alone."
+          "en": "I went for a walk on my own and sorted through my feelings a bit."
         }
       ]
     },
@@ -5525,7 +5525,7 @@
         {
           "register": "casual",
           "ko": "읽음 표시만 뜨고 답장이 한참 없었어요.",
-          "de": "Nur der Gelesen-Haken erschien, aber es kam lange keine Antwort.",
+          "de": "Die Nachricht wurde als gelesen angezeigt, aber eine Antwort kam lange nicht.",
           "en": "Only the read receipt appeared, and there was no reply for a long time."
         }
       ]
@@ -5576,7 +5576,7 @@
         {
           "register": "written",
           "ko": "입주민 회의는 관리 사무소에서 열릴 예정입니다.",
-          "de": "Die Bewohnerversammlung findet voraussichtlich im Verwaltungsbüro statt.",
+          "de": "Die Bewohnerversammlung ist im Büro der Hausverwaltung geplant.",
           "en": "The residents’ meeting is scheduled to be held in the management office."
         },
         {
@@ -5639,7 +5639,7 @@
         {
           "register": "casual",
           "ko": "버스에서 분실물을 하나 주웠어요.",
-          "de": "Ich habe im Bus eine Fundsache aufgehoben.",
+          "de": "Ich habe im Bus etwas aufgehoben, das jemand verloren hatte.",
           "en": "I picked up a lost item on the bus."
         }
       ]
@@ -5691,13 +5691,13 @@
           "register": "formal",
           "ko": "메일 수신 확인이 오면 다시 연락드리겠습니다.",
           "de": "Sobald die Empfangsbestätigung der E-Mail kommt, melde ich mich wieder.",
-          "en": "Once I get the email acknowledgment of receipt, I will contact you again."
+          "en": "I'll be in touch again once I have confirmation that the email arrived."
         },
         {
           "register": "casual",
           "ko": "메일 수신 확인이 안 와서 조금 걱정돼요.",
           "de": "Ich bin etwas besorgt, weil die Empfangsbestätigung der E-Mail noch nicht gekommen ist.",
-          "en": "I'm a bit worried because the email acknowledgment of receipt hasn't come yet."
+          "en": "I'm a bit worried because I still haven't had confirmation that the email arrived."
         }
       ]
     },
@@ -5861,14 +5861,14 @@
         {
           "register": "formal",
           "ko": "보험 청구를 위해 진단서가 필요합니다.",
-          "de": "Für die Geltendmachung des Versicherungsanspruchs wird ein Attest benötigt.",
+          "de": "Für den Antrag bei der Versicherung ist ein ärztliches Attest nötig.",
           "en": "A medical note is needed for the insurance claim."
         },
         {
           "register": "casual",
           "ko": "회사에 낼 진단서를 오늘 발급받았어요.",
           "de": "Ich habe heute das Attest für die Firma ausstellen lassen.",
-          "en": "I got the medical note issued today to submit to my company."
+          "en": "I got a doctor's note today to give to my employer."
         }
       ]
     },
@@ -6152,7 +6152,7 @@
         {
           "register": "casual",
           "ko": "이번 여행은 연결편 없이 직항으로 가요.",
-          "de": "Diese Reise geht direkt, ohne Anschlussflug.",
+          "de": "Diesmal geht es per Direktflug ans Ziel, ganz ohne Umstieg.",
           "en": "This trip is direct, without a connecting flight."
         }
       ]
@@ -6237,7 +6237,7 @@
       "collocations": [
         {
           "ko": "서로 의견을 조율하다",
-          "de": "sich gegenseitig abstimmen",
+          "de": "die eigenen Standpunkte aufeinander abstimmen",
           "en": "to reconcile views with each other"
         },
         {
@@ -6266,7 +6266,7 @@
         {
           "register": "casual",
           "ko": "메일로 몇 번 주고받으면서 의견을 조율했어요.",
-          "de": "Wir haben unsere Meinungen nach ein paar E-Mails abgestimmt.",
+          "de": "Wir haben ein paar E-Mails ausgetauscht und uns dabei aufeinander abgestimmt.",
           "en": "We worked through our differences over several emails."
         }
       ]
@@ -6603,7 +6603,7 @@
           "register": "formal",
           "ko": "저희 회사는 유연 근무 제도를 운영하고 있습니다.",
           "de": "Unsere Firma bietet flexible Arbeitsmodelle an.",
-          "en": "Our company operates a flexible work system."
+          "en": "Our company offers flexible working arrangements."
         },
         {
           "register": "casual",
@@ -6722,7 +6722,7 @@
         {
           "register": "casual",
           "ko": "발표 전에 동료들이 저를 많이 격려해 줬어요.",
-          "de": "Vor der Präsentation haben mich meine Kollegen sehr ermutigt.",
+          "de": "Vor der Präsentation haben mir meine Kolleginnen und Kollegen viel Mut gemacht.",
           "en": "Before the presentation, my colleagues encouraged me a lot."
         }
       ]
@@ -6831,13 +6831,13 @@
           "register": "formal",
           "ko": "이번 일은 서로 간의 오해에서 비롯된 것 같습니다.",
           "de": "Diese Angelegenheit scheint aus einem gegenseitigen Missverständnis entstanden zu sein.",
-          "en": "This matter seems to have stemmed from a mutual misunderstanding."
+          "en": "It looks as though this started with a misunderstanding between us."
         },
         {
           "register": "casual",
           "ko": "제 말투 때문에 작은 오해가 생겼어요.",
           "de": "Wegen meiner Ausdrucksweise ist ein kleines Missverständnis entstanden.",
-          "en": "A small misunderstanding arose because of how I spoke."
+          "en": "My tone caused a slight misunderstanding."
         }
       ]
     }

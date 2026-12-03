@@ -292,40 +292,38 @@ class ClozeOptionsList extends StatelessWidget {
           revealed: revealed,
           onSelected: revealed ? null : () => onPick(opt),
         );
+        final content = Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: useGrid
+              ? [
+                  for (var row = 0; row < 2; row++)
+                    Padding(
+                      padding: const EdgeInsets.symmetric(vertical: Spacing.xs),
+                      child: Row(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Expanded(child: choice(options[row * 2])),
+                          const SizedBox(width: Spacing.sm * 2),
+                          Expanded(child: choice(options[row * 2 + 1])),
+                        ],
+                      ),
+                    ),
+                ]
+              : [
+                  for (final opt in options)
+                    Padding(
+                      padding: const EdgeInsets.symmetric(vertical: Spacing.xs),
+                      child: choice(opt),
+                    ),
+                ],
+        );
+        if (!constraints.hasBoundedHeight) {
+          return content;
+        }
         return SingleChildScrollView(
           child: ConstrainedBox(
             constraints: BoxConstraints(minHeight: constraints.maxHeight),
-            child: IntrinsicHeight(
-              child: Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: useGrid
-                    ? [
-                        for (var row = 0; row < 2; row++)
-                          Padding(
-                            padding: const EdgeInsets.symmetric(
-                              vertical: Spacing.xs,
-                            ),
-                            child: Row(
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                Expanded(child: choice(options[row * 2])),
-                                const SizedBox(width: Spacing.sm * 2),
-                                Expanded(child: choice(options[row * 2 + 1])),
-                              ],
-                            ),
-                          ),
-                      ]
-                    : [
-                        for (final opt in options)
-                          Padding(
-                            padding: const EdgeInsets.symmetric(
-                              vertical: Spacing.xs,
-                            ),
-                            child: choice(opt),
-                          ),
-                      ],
-              ),
-            ),
+            child: IntrinsicHeight(child: content),
           ),
         );
       },

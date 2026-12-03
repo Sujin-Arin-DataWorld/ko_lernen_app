@@ -5762,6 +5762,7 @@
   "najeonChestOpenHint": "Tap the chest to open it.",
   "najeonChestOpen": "Open chest",
   "najeonChestPickBody": "Choose one piece for your room. The other pieces can appear in a later treasure chest.",
+  "rewardChestCoinsSaved": "These yeopjeon are already saved in your balance.",
   "najeonChestEmptyTitle": "No treasure chest waiting",
   "najeonChestEmptyBody": "Finish a quest to receive a treasure chest.",
   "najeonChestAllOwnedBody": "You already own all three pieces from this treasure chest.",

@@ -2561,8 +2561,8 @@
           "korean": "좋아요. 원문 공개와 별개로 검토 상태를 먼저 보여 주는 방안도 넣죠.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Gut. Dann prüfen wir auch eine Statusanzeige, unabhängig von der späteren Freigabe des Textes.",
-            "en": "Good. Let's include a review-status notice separate from whether the full post is restored."
+            "de": "Gut. Nehmen wir auch den Vorschlag auf, zuerst den Prüfstatus anzuzeigen, unabhängig davon, ob der ursprüngliche Beitrag wieder sichtbar wird.",
+            "en": "Good. Let's also include the option of showing the review status first, whether or not the original post is restored."
           }
         }
       ],
@@ -2619,8 +2619,8 @@
         {
           "speaker": "user",
           "ko": "좋아요. 원문 공개와 별개로 검토 상태를 먼저 보여 주는 방안도 넣죠.",
-          "de": "Gut. Dann prüfen wir auch eine Statusanzeige, unabhängig von der späteren Freigabe des Textes.",
-          "en": "Good. Let's include a review-status notice separate from whether the full post is restored."
+          "de": "Gut. Nehmen wir auch den Vorschlag auf, zuerst den Prüfstatus anzuzeigen, unabhängig davon, ob der ursprüngliche Beitrag wieder sichtbar wird.",
+          "en": "Good. Let's also include the option of showing the review status first, whether or not the original post is restored."
         }
       ],
       "quests": [
@@ -2682,8 +2682,8 @@
           "data": {
             "targetKo": "좋아요. 원문 공개와 별개로 검토 상태를 먼저 보여 주는 방안도 넣죠.",
             "audioKo": "좋아요. 원문 공개와 별개로 검토 상태를 먼저 보여 주는 방안도 넣죠.",
-            "promptDe": "Gut. Dann prüfen wir auch eine Statusanzeige, unabhängig von der späteren Freigabe des Textes.",
-            "promptEn": "Good. Let's include a review-status notice separate from whether the full post is restored.",
+            "promptDe": "Gut. Nehmen wir auch den Vorschlag auf, zuerst den Prüfstatus anzuzeigen, unabhängig davon, ob der ursprüngliche Beitrag wieder sichtbar wird.",
+            "promptEn": "Good. Let's also include the option of showing the review status first, whether or not the original post is restored.",
             "distractors": [
               "표현이 거칠었던 건 인정하지만 계좌와 피해 방식까지 전부 가려졌어요.",
               "필터가 필요한 이유와 잘못 숨겨졌을 때 다시 볼 수 있는 길은 함께 마련돼야 합니다.",
@@ -4525,7 +4525,7 @@
             "audioKo": "불확실한 수치를 확정된 것처럼 보여줄 바에야 범위로 제시하는 게 낫습니다.",
             "options": [
               {
-                "de": "Bevor wir unsichere Zahlen als endgültig zeigen, stellen wir sie besser als Spanne dar.",
+                "de": "Statt unsichere Zahlen als endgültig darzustellen, sollten wir lieber eine Spanne angeben.",
                 "en": "Rather than show uncertain figures as if they were final, it's better to present a range."
               },
               {
@@ -4755,8 +4755,8 @@
             "audioKo": "부장님이 승인하지 않는 한 전체 폴더는 열어 드릴 수 없습니다.",
             "options": [
               {
-                "de": "Solange der Abteilungsleiter nicht zustimmt, kann ich Ihnen den ganzen Ordner nicht öffnen.",
-                "en": "Unless the department head approves it, I can't open the whole folder for you."
+                "de": "Solange der Abteilungsleiter nicht zustimmt, kann ich Ihnen keinen Zugriff auf den gesamten Ordner geben.",
+                "en": "Unless the department head approves it, I can't grant you access to the entire folder."
               },
               {
                 "de": "Für die Vorbereitung der Kampagne brauche ich Zugriff auf den Vertragsordner.",
@@ -6088,7 +6088,7 @@
           "speaker": "user",
           "ko": "서운했다는 말, 이제라도 해 줘서 고마워.",
           "de": "Danke, dass du mir wenigstens jetzt sagst, dass du enttäuscht warst.",
-          "en": "Thanks for telling me now, even if it took a while."
+          "en": "Thanks for telling me you felt hurt, even if it's only now."
         },
         {
           "speaker": "hyuna",
@@ -6129,8 +6129,8 @@
             "audioKo": "이번엔 내가 서운한 소리를 듣는 한이 있어도 솔직하게 다 말할게.",
             "options": [
               {
-                "de": "Diesmal sage ich alles ehrlich, selbst wenn ich dafür hören muss, dass du enttäuscht bist.",
-                "en": "This time I'll say everything honestly, even if it means hearing that you're upset with me."
+                "de": "Diesmal sage ich alles ehrlich, auch wenn ich mir dafür etwas anhören muss.",
+                "en": "This time I'm going to be honest, even if I have to hear some hard things in return."
               },
               {
                 "de": "Lange nicht gesehen. In letzter Zeit haben wir uns kaum gemeldet.",
@@ -6138,7 +6138,7 @@
               },
               {
                 "de": "Du bist doch immer beschäftigt. Ich verstehe das schon, aber manchmal bin ich trotzdem enttäuscht.",
-                "en": "You're always busy. I get it, but sometimes it still makes me a little hurt."
+                "en": "You're always busy. I get it, but sometimes I still feel hurt."
               },
               {
                 "de": "Und weißt du, dass ich in letzter Zeit jedes Mal das Essen bezahlt habe?",
@@ -6152,7 +6152,7 @@
           "id": "quest_c1_w10_friends_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Gut, dann sage ich auch ehrlich: Mir geht es finanziell gerade etwas knapp.",
+            "promptDe": "Gut, dann sage ich auch ehrlich: Finanziell ist es bei mir gerade etwas eng.",
             "promptEn": "Okay, then I'll be honest too. Money's been a bit tight for me lately.",
             "options": [
               {
@@ -6322,7 +6322,7 @@
         {
           "speaker": "user",
           "ko": "응, 애정이 있으니까 그런 것도 괜찮다고 생각한 것 같아.",
-          "de": "Ja, ich glaube, die Person dachte, das sei okay, weil sie den Künstler so gern mag.",
+          "de": "Ja, ich glaube, der Fan fand das in Ordnung, weil er die Person so gern mag.",
           "en": "Yeah, I think they figured it was okay because they're such a big fan."
         },
         {
@@ -6353,7 +6353,7 @@
           "speaker": "hyuna",
           "ko": "좋아. 팬으로서 좋아하는 마음과 상대의 사생활은 별개라고 말해 봐.",
           "de": "Gut. Sag einfach, dass die eigene Zuneigung als Fan und die Privatsphäre der anderen Person zwei verschiedene Dinge sind.",
-          "en": "Good. Just say that being a fan and respecting someone's privacy are two separate things."
+          "en": "Right. Try saying that liking someone as a fan is one thing and their private life is another."
         },
         {
           "speaker": "user",
@@ -6370,20 +6370,20 @@
             "audioKo": "친밀하다고 느낀다고 해서 사생활까지 볼 권리가 생기는 건 아니야. 그건 선을 넘는 일이야.",
             "options": [
               {
-                "de": "Auch wenn man sich nahesteht, hat man kein Recht, Privates einzufordern. Damit überschreitet man eine Grenze.",
-                "en": "Being close to someone doesn't give you the right to demand access to their private life. That crosses a line."
+                "de": "Nur weil man sich jemandem nahe fühlt, entsteht kein Recht auf dessen Privatleben. Das überschreitet eine Grenze.",
+                "en": "Feeling close to someone does not create a right to see their private life. That crosses a boundary."
               },
               {
                 "de": "Hast du das Video gesehen? Sogar Privates wurde gefilmt und verbreitet.",
                 "en": "Did you see this video? Even private moments got filmed and spread around."
               },
               {
-                "de": "Ja, ich glaube, sie dachte, das sei okay, weil sie ihn so gern mag.",
-                "en": "Yeah, I think she figured it was fine because she likes him so much."
+                "de": "Ja, ich glaube, der Fan fand das in Ordnung, weil er die Person so gern mag.",
+                "en": "Yeah, I think they figured it was okay because they're such a big fan."
               },
               {
                 "de": "Gut. Sag einfach, dass die eigene Zuneigung als Fan und die Privatsphäre der anderen Person zwei verschiedene Dinge sind.",
-                "en": "Good. Just say that being a fan and respecting someone's privacy are two separate things."
+                "en": "Right. Try saying that liking someone as a fan is one thing and their private life is another."
               }
             ],
             "correctIndex": 0

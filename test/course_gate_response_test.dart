@@ -27,17 +27,22 @@ void main() {
   final data = jsonDecode(
     File(CourseStudyCatalog.assetPath).readAsStringSync(),
   );
-  final gates = {
+  final exercises = {
     for (final level in data['levels'])
       for (final row in level['gate']['items'])
         row['id']: CourseStudyItem.fromJson(row),
+    for (final level in data['levels'])
+      for (final unit in level['units'])
+        for (final row in unit['objectivePractice'] ?? [])
+          if (row['responseMode'] == 'recorded')
+            row['id']: CourseStudyItem.fromJson(row),
   };
   for (final lang in ['de', 'en']) {
     testWidgets('$lang identifies each L06.G02 speaker during playback', (
       tester,
     ) async {
       final t = await AppL10n.delegate.load(Locale(lang));
-      final item = gates['L06.G02']!;
+      final item = exercises['L06.G02']!;
       late Completer<bool> utterance;
       final heard = <CourseStudyAudio>[];
       await tester.pumpWidget(
@@ -86,12 +91,16 @@ void main() {
       'L09.G01',
       'L11.G03',
       'L12.G02',
+      'L04.U02.depth.invite-two-turns',
+      'L04.U06.depth.lost-bag-two-turns',
+      'L12.U04.depth.ranking-hearing',
+      'L12.U07.depth.poll-editor',
     ]) {
       testWidgets(
         '$lang $id requires heard input and a recorded reply per turn',
         (tester) async {
           final t = await AppL10n.delegate.load(Locale(lang));
-          final item = gates[id]!;
+          final item = exercises[id]!;
           late _Recorder recorder;
           final heard = <String>[];
           final outcomes = <String>[];
@@ -128,6 +137,14 @@ void main() {
           }
 
           final turns = item.partnerAudio.length + (item.learnerOpens ? 1 : 0);
+          if (id == 'L04.U06.depth.lost-bag-two-turns' ||
+              id == 'L12.U04.depth.ranking-hearing') {
+            expect(turns, 2);
+            expect(
+              item.partnerAudio.last.textKo,
+              isNot(item.partnerAudio.first.textKo),
+            );
+          }
           for (var turn = 0; turn < (turns == 0 ? 1 : turns); turn++) {
             expect(find.byType(TextField), findsNothing);
             final advance = turn + 1 < turns ? t.btnNext : t.courseStudyCompare;
@@ -206,7 +223,7 @@ void main() {
           home: Scaffold(
             body: SingleChildScrollView(
               child: CourseStudyExercise(
-                item: gates['L01.G02']!,
+                item: exercises['L01.G02']!,
                 onNext: () {},
                 speak: (_, _) async => true,
                 onRecord: (outcome) async {

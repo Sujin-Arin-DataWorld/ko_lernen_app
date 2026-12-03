@@ -315,7 +315,7 @@
     },
     {
       "taskId": "KP16:listening:01",
-      "sha256": "7de5cfffe133ef1a4b4dbe68b0e1c873ca6b2c96972dffbfa7333c2aadb5051e",
+      "sha256": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -324,7 +324,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE: equal peers without approval power, actual single room/capacity versus absent extra-room hypothesis; safety retained despite delay; capacity-conditioned application support; fallback date vacancy unknown; individual record/summary consent persists; contact method choice and final agreement boundary. Seven required critical distinctions. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE: equal peers without approval power, actual single room/capacity versus absent extra-room hypothesis; safety retained despite delay; capacity-conditioned application support; fallback date vacancy unknown; individual record/summary consent persists; contact method choice and final agreement boundary. Seven required critical distinctions. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-03 Codex: 평가 지문의 수 관형사와 단위 명사 사이를 띄었다."
     },
     {
       "taskId": "KP16:reading:01",

@@ -34,9 +34,9 @@
       "sourceKo": "책 / 책이에요.",
       "modelKo": "책은 [책], 책이에요는 [채기에요]처럼 읽어요. 받침 ㄱ을 다음 음절 첫소리로 이어 읽어요.",
       "feedback": {
-        "ko": "원문에서 판단의 근거가 된 표현을 찾아 예시와 대조하세요. 같은 근거를 자기 말로 설명해도 돼요.",
-        "de": "Finde die Belege im Text und vergleiche sie mit dem Beispiel. Du kannst dieselben Belege in eigenen Worten erklären.",
-        "en": "Locate your evidence in the text and compare it with the example. You can explain the same evidence in your own words."
+        "ko": "책과 책이에요를 차례로 읽어 보세요. 책이에요에서는 둘째 음절 첫소리로 ㄱ이 들리나요?",
+        "de": "Lies erst 책 und dann 책이에요 laut. Hörst du bei 책이에요 das ㄱ am Anfang der zweiten Silbe?",
+        "en": "Read 책 and then 책이에요 aloud. In 책이에요, can you hear ㄱ at the start of the second syllable?"
       }
     },
     {
@@ -52,9 +52,9 @@
       "sourceKo": "ㅊ + ㅐ + ㄱ / ㅇ + ㅣ / ㅇ + ㅔ / ㅇ + ㅛ",
       "modelKo": "책이에요.",
       "feedback": {
-        "ko": "글을 다시 읽으며 지시에서 요구한 내용과 연결 표현을 짚어 보세요. 예시와 다른 관점이나 표현도 가능해요.",
-        "de": "Lies deinen Text noch einmal. Markiere die geforderten Inhalte und ihre Verknüpfungen. Auch andere Perspektiven und Formulierungen sind möglich.",
-        "en": "Reread your text. Identify the requested points and the words connecting them. Other perspectives and wording are possible."
+        "ko": "네 묶음이 차례로 책·이·에·요가 됐나요? 네 글자를 붙여 “책이에요.”라고 써요.",
+        "de": "Ergeben die vier Gruppen der Reihe nach 책, 이, 에 und 요? Schreib sie als einen Satz zusammen: 책이에요.",
+        "en": "Do the four groups give you 책, 이, 에 and 요 in that order? Write them together as a sentence: 책이에요."
       }
     }
   ],
@@ -72,9 +72,9 @@
       "sourceKo": "마리아: 아린 생일이 내일이에요. 아린은 꽃을 좋아해요. 케이크는 먹지 않아요. 선물은 뭐가 좋을까요?",
       "modelKo": "아린은 꽃을 좋아해요. 그래서 꽃을 살 거예요.",
       "feedback": {
-        "ko": "글을 다시 읽으며 지시에서 요구한 내용과 연결 표현을 짚어 보세요. 예시와 다른 관점이나 표현도 가능해요.",
-        "de": "Lies deinen Text noch einmal. Markiere die geforderten Inhalte und ihre Verknüpfungen. Auch andere Perspektiven und Formulierungen sind möglich.",
-        "en": "Reread your text. Identify the requested points and the words connecting them. Other perspectives and wording are possible."
+        "ko": "첫 문장에는 아린이 꽃을 좋아한다는 사실을 써요. 다음 문장에는 내가 고른 선물을 써요.",
+        "de": "Schreib im ersten Satz, dass Arin Blumen mag. Im zweiten sagst du, welches Geschenk du aussuchst.",
+        "en": "In the first sentence, say that Arin likes flowers. In the next, say which present you choose."
       }
     }
   ],
@@ -157,7 +157,7 @@
         "en": "Propose the new time first to a friend and then to a teacher. Add a reply in each role and record both short dialogues."
       },
       "sourceKo": "소피: 아린아, 내일 두 시에 도서관 앞에서 보는 거 맞지?\n아린: 응. 그런데 두 시에는 못 갈 것 같아. 세 시는 어때?\n소피: 좋아. 장소는 그대로 하자.",
-      "modelKo": "친구: 소피야, 내일 세 시에 도서관 앞에서 볼까? / 응, 좋아. 거기서 봐.\n선생님께: 선생님, 내일 세 시에 도서관 앞에서 뵐 수 있을까요? / 네, 그때 봐요.",
+      "modelKo": "친구: 소피야, 내일 두 시 말고 세 시에 도서관 앞에서 볼까? / 응, 좋아. 거기서 봐.\n선생님께: 선생님, 내일 두 시로 약속했는데 세 시에 도서관 앞에서 뵐 수 있을까요? / 네, 그때 봐요.",
       "feedback": {
         "ko": "녹음을 다시 듣고 지시에서 요구한 내용을 청자가 알아들을 수 있는지 확인하세요. 예시는 가능한 답 하나예요.",
         "de": "Hör deine Aufnahme an. Kann jemand beim Zuhören die geforderten Punkte erkennen? Das Beispiel zeigt eine Möglichkeit.",
@@ -178,7 +178,7 @@
         "en": "Write about both market visits. Distinguish the observed result from a possible reason and link clauses, for example with -았/었더니 and -아서/어서 그런지."
       },
       "sourceKo": "첫날: 시장 입구에서 오래 기다림 / 다음 날: 아침 일찍 도착, 날이 흐림, 줄이 없음",
-      "modelKo": "첫날에는 시장에 들어가려고 한참 기다렸다. 다음 날 아침 일찍 갔더니 줄이 없어서 바로 들어갈 수 있었다. 날씨가 흐려서 그런지 사람도 별로 없었다.",
+      "modelKo": "첫날에는 시장에 들어가려고 한참 기다렸다. 다음 날 아침 일찍 갔더니 바로 들어갈 수 있었다. 날씨가 흐려서 그런지 줄이 없었다.",
       "feedback": {
         "ko": "글을 다시 읽으며 지시에서 요구한 내용과 연결 표현을 짚어 보세요. 예시와 다른 관점이나 표현도 가능해요.",
         "de": "Lies deinen Text noch einmal. Markiere die geforderten Inhalte und ihre Verknüpfungen. Auch andere Perspektiven und Formulierungen sind möglich.",
@@ -238,7 +238,7 @@
         "en": "Record advice for Hyeonu using a condition and a reason. If you have a listener, hide the screen and compare the proposal and reason they heard."
       },
       "sourceKo": "고민 게시판 · 현우\n한국어 모임에서 내가 말할 때마다 한 친구가 문장을 끝까지 고쳐 줘요. 도움은 되는데 요즘엔 입을 열기가 어려워요. 이제 모임을 그만둘까요?",
-      "modelKo": "친구가 말을 끝낼 때까지 기다려 주면 좋겠다고 해 봐요. 틀릴 때마다 고치면 말하기가 더 어려워지니까요.",
+      "modelKo": "친구에게 “내가 말을 다 한 다음에 고쳐 줄래?” 하고 부탁해 보세요. 말을 끝내기도 전에 자꾸 고치면 입을 열기가 더 어려워지니까요.",
       "feedback": {
         "ko": "녹음을 다시 듣고 지시에서 요구한 내용을 청자가 알아들을 수 있는지 확인하세요. 예시는 가능한 답 하나예요.",
         "de": "Hör deine Aufnahme an. Kann jemand beim Zuhören die geforderten Punkte erkennen? Das Beispiel zeigt eine Möglichkeit.",
@@ -261,9 +261,9 @@
       "sourceKo": "소피는 모임에서 말수가 적었다. 발표 자료가 사라지자 소피는 당황한 팀원에게 자기 메모를 건넸다. 발표가 끝날 때까지 옆자리에 남았다.",
       "modelKo": "처음에는 조용해 보였어요. 그런데 자기 메모를 건네는 걸 보고 다른 사람을 잘 살피는 사람이라는 생각이 들었어요.",
       "feedback": {
-        "ko": "녹음을 다시 듣고 지시에서 요구한 내용을 청자가 알아들을 수 있는지 확인하세요. 예시는 가능한 답 하나예요.",
-        "de": "Hör deine Aufnahme an. Kann jemand beim Zuhören die geforderten Punkte erkennen? Das Beispiel zeigt eine Möglichkeit.",
-        "en": "Play back your recording. Could a listener pick out the requested points? The example is one possible response."
+        "ko": "녹음을 들어 보세요. ‘그런데’ 앞에서 첫인상과 다음 이야기가 구분되나요? 메모를 건넨 행동과 그걸 보고 든 생각이 모두 들리나요?",
+        "de": "Hör deine Aufnahme an. Hört man vor 그런데, wo dein erster Eindruck endet? Nenn die Übergabe der Notiz und was du daraus geschlossen hast.",
+        "en": "Listen to your recording. Can you hear where your first impression ends before 그런데? Mention the person handing over the note and what you inferred from it."
       },
       "responseMode": "recorded"
     }
@@ -280,7 +280,7 @@
         "en": "Read the column. State the main proposal and the writer’s purpose separately. Support the purpose with an example from the text."
       },
       "sourceKo": "소피의 모임 칼럼\n지난주 모임에서 한 분이 사진을 올린 뒤에야 사진 속 친구에게 괜찮은지 물었다. 친구는 불편해 보였지만 분위기를 깨뜨릴까 봐 아무 말도 못 했다고 한다. 나는 아무리 바쁘더라도 올리기 전에 먼저 물어보기로 했다.",
-      "modelKo": "사진을 올리고 나서 물으면 거절하기 어려운 사람이 있으니 올리기 전에 당사자에게 물어보자는 글이다. 친구가 불편했어도 아무 말도 못 했다는 사례가 제안의 이유다.",
+      "modelKo": "글쓴이는 사진을 올리기 전에 당사자에게 먼저 물어보자고 제안한다. 이미 사진이 올라가면 싫어도 거절하기 어렵다는 걸 모임 사람들에게 알리고 싶어서다. 사진 속 친구도 분위기를 깨뜨릴까 봐 아무 말도 못 했다고 한다.",
       "feedback": {
         "ko": "원문에서 판단의 근거가 된 표현을 찾아 예시와 대조하세요. 같은 근거를 자기 말로 설명해도 돼요.",
         "de": "Finde die Belege im Text und vergleiche sie mit dem Beispiel. Du kannst dieselben Belege in eigenen Worten erklären.",
@@ -300,7 +300,7 @@
         "en": "Classify the texts as explanation, argument and short narrative. State the limitation in ①, the reason in ② and a feeling you infer from the last scene in ③."
       },
       "sourceKo": "① 연습 기록은 발표할 때마다 어디서 말을 멈췄는지 적는 표다. 기록을 쌓으면 긴장하는 부분을 찾을 수 있지만, 듣는 사람이 어땠는지는 알기 어렵다.\n② 발표 뒤에는 서로 잘 들린 문장을 한 줄씩 적어 주자. 말한 사람의 기록만으로는 청중의 경험을 알 수 없기 때문이다.\n③ 첫날엔 맨 앞 의자만 바라보았다. 오늘은 고개를 들었다. 맨 뒤에서, 누군가 웃으며 고개를 끄덕였다.",
-      "modelKo": "①은 기록표의 기능과 한계를 설명한다. ②는 청중이 바로 피드백을 쓰자고 제안하고 이유를 든다. ③은 화자의 시선이 넓어지는 장면으로 긴장이 풀린 변화를 보여 준다.",
+      "modelKo": "①은 설명이다. 기록표에서는 내가 멈춘 곳을 찾을 수 있지만 청중에게 어떻게 들렸는지는 알기 어렵다. ②는 주장이다. 발표자 혼자 쓴 기록에는 청중의 경험이 빠지니, 청중도 잘 들린 문장을 한 줄씩 적자는 것이다. ③은 짧은 이야기다. 앞 의자만 보던 화자가 고개를 들어 맨 뒤 사람의 미소까지 알아본 데서 긴장이 조금 풀렸다고 짐작했다.",
       "feedback": {
         "ko": "원문에서 판단의 근거가 된 표현을 찾아 예시와 대조하세요. 같은 근거를 자기 말로 설명해도 돼요.",
         "de": "Finde die Belege im Text und vergleiche sie mit dem Beispiel. Du kannst dieselben Belege in eigenen Worten erklären.",
@@ -417,7 +417,7 @@
         "en": "Give the team lead an oral progress report and proposed schedule change. Then tell a close colleague the same news and record the exchange with a reply."
       },
       "sourceKo": "목요일: 질문 3개 준비 예정 / 추가 요청: 2개 / 새 제안: 금요일 오전까지 5개",
-      "modelKo": "팀장님, 질문 세 개를 목요일까지 드리기로 했습니다. 두 개가 추가돼서 금요일 오전까지 다섯 개를 드려도 되겠습니까? / 응, 질문이 두 개 늘었어. 금요일 아침까지 준비해도 될까? / 그래, 그때 같이 보자.",
+      "modelKo": "팀장님, 질문 세 개를 목요일까지 드리기로 했습니다. 두 개가 추가돼서 금요일 오전까지 다섯 개를 드려도 되겠습니까? / 응, 질문이 두 개 늘었어. 금요일 오전까지 준비해도 될까? / 그래, 그때 같이 보자.",
       "feedback": {
         "ko": "녹음을 다시 듣고 지시에서 요구한 내용을 청자가 알아들을 수 있는지 확인하세요. 예시는 가능한 답 하나예요.",
         "de": "Hör deine Aufnahme an. Kann jemand beim Zuhören die geforderten Punkte erkennen? Das Beispiel zeigt eine Möglichkeit.",
@@ -484,9 +484,9 @@
       "sourceKo": "아린의 기록\n예전에는 회의가 끝나면 녹음을 처음부터 들으며 회의록을 썼다. 지금은 동료들의 동의를 얻고 인공 지능으로 초안을 만든다. 작성 시간은 한 시간에서 이십 분으로 줄었다. 다만 사람 이름을 틀리게 적는 경우가 있어 녹음과 대조하는 일은 여전히 아린이 한다.",
       "modelKo": "예전에는 녹음을 처음부터 들었지만 지금은 동료의 동의를 얻어 인공 지능으로 초안을 만든다. 작성 시간은 한 시간에서 이십 분으로 줄었다. 다만 이름을 잘못 적을 수 있으므로 마지막에는 녹음과 대조한다.",
       "feedback": {
-        "ko": "글을 다시 읽으며 지시에서 요구한 내용과 연결 표현을 짚어 보세요. 예시와 다른 관점이나 표현도 가능해요.",
-        "de": "Lies deinen Text noch einmal. Markiere die geforderten Inhalte und ihre Verknüpfungen. Auch andere Perspektiven und Formulierungen sind möglich.",
-        "en": "Reread your text. Identify the requested points and the words connecting them. Other perspectives and wording are possible."
+        "ko": "동의를 얻은 뒤 초안을 만드는 순서가 드러나나요? 시간 차이와 이름을 원래 녹음과 대조하는 이유도 적었나요?",
+        "de": "Wird klar, dass die Zustimmung vor dem KI-Entwurf kommt? Nenn den Zeitunterschied und erklär, warum die Namen mit der Aufnahme abgeglichen werden.",
+        "en": "Does the writer get consent before making the AI draft? Give the time difference and explain why the names are checked against the recording."
       }
     }
   ],
@@ -544,9 +544,9 @@
       "sourceKo": "",
       "modelKo": "현우는 수요일에 모두 모이는 데 무조건 반대하는 게 아니라 장비 설명이 어렵다는 제약을 알린다. 마지막 화자는 장비를 처음 쓰는 주에만 요일을 바꾸자고 묻는다. “장비를 처음 쓰는 주만”의 ‘만’이 변경 범위를 한정한다.",
       "feedback": {
-        "ko": "다시 듣고 답의 각 부분을 뒷받침하는 말을 찾아보세요. 표현이 달라도 근거가 일치하면 돼요.",
-        "de": "Hör noch einmal hin. Welche Stelle stützt jeweils deine Antwort? Du kannst sie anders formulieren.",
-        "en": "Listen again and identify the words supporting each part of your answer. Your wording can differ."
+        "ko": "마지막의 “요일을 바꿀까요?”를 다시 들어 보세요. ‘만’이 어느 주를 가리키나요? ‘-ㄹ까요?’는 결정한 일을 알리는 말인가요, 의견을 묻는 말인가요?",
+        "de": "Hör dir 요일을 바꿀까요? noch einmal an. Auf welche Woche bezieht sich 만? Kündigt die Sprecherin mit -ㄹ까요? eine Entscheidung an oder fragt sie nach der Meinung der anderen?",
+        "en": "Listen again to 요일을 바꿀까요? Which week does 만 refer to? With -ㄹ까요?, is the speaker announcing a decision or asking what the others think?"
       },
       "audio": [
         {
@@ -580,11 +580,11 @@
         "en": "Record a briefing for a teammate who missed the meeting. Use workplace terminology and phrase it so the regular schedule and the exception are easy to hear."
       },
       "sourceKo": "",
-      "modelKo": "신규 직원의 장비 교육은 담당자의 현장 일정과 맞춰야 합니다. 평소에는 수요일 출근을 유지하되, 처음 사용하는 주에는 기종과 담당자의 일정을 확인해 교육일을 조정하겠습니다.",
+      "modelKo": "신입 직원들이 질문하기 쉽도록 평소에는 수요일에 함께 출근하자는 제안이 나왔습니다. 현우 씨가 수요일에는 현장에 나가므로, 장비를 처음 쓰는 주에만 요일을 바꿔 보자는 의견입니다. 새 요일은 아직 정하지 않았습니다.",
       "feedback": {
-        "ko": "녹음을 다시 듣고 지시에서 요구한 내용을 청자가 알아들을 수 있는지 확인하세요. 예시는 가능한 답 하나예요.",
-        "de": "Hör deine Aufnahme an. Kann jemand beim Zuhören die geforderten Punkte erkennen? Das Beispiel zeigt eine Möglichkeit.",
-        "en": "Play back your recording. Could a listener pick out the requested points? The example is one possible response."
+        "ko": "평소 수요일 출근도 제안이에요. 장비를 처음 쓰는 주에만 다른 요일을 검토한다는 뜻이 들리나요?",
+        "de": "Auch der gemeinsame Mittwoch ist ein Vorschlag. Wird hörbar, dass nur für die erste Woche mit dem Gerät ein anderer Tag erwogen wird?",
+        "en": "Meeting on Wednesdays is itself a proposal. Can the listener tell that a different day is being considered only for the first week using the equipment?"
       },
       "audio": [
         {
@@ -621,9 +621,9 @@
       "sourceKo": "",
       "modelKo": "신규 직원 장비 교육 일정 협의\n수요일 공동 출근은 신입 직원의 질문 기회를 늘리기 위한 제안이다. 다만 해당 요일에는 장비 담당자가 현장에 나간다. 장비를 처음 사용하는 주에 한하여 출근 요일을 조정하자는 의견이 나왔다. 변경할 요일은 아직 확정되지 않았다.",
       "feedback": {
-        "ko": "글을 다시 읽으며 지시에서 요구한 내용과 연결 표현을 짚어 보세요. 예시와 다른 관점이나 표현도 가능해요.",
-        "de": "Lies deinen Text noch einmal. Markiere die geforderten Inhalte und ihre Verknüpfungen. Auch andere Perspektiven und Formulierungen sind möglich.",
-        "en": "Reread your text. Identify the requested points and the words connecting them. Other perspectives and wording are possible."
+        "ko": "수요일 외근은 일정상의 제약이에요. 교육 요일 변경은 제안이에요. 이미 날짜를 정한 것처럼 쓰지는 않았나요?",
+        "de": "Der Außentermin am Mittwoch steht fest. Für die Schulung wurde ein anderer Wochentag vorgeschlagen. Lässt dein Protokoll den Termin noch offen?",
+        "en": "Wednesday’s field assignment is a scheduling constraint. Moving the training is a proposal. Do your minutes leave the new date open?"
       },
       "audio": [
         {
@@ -679,7 +679,7 @@
         "en": "Identify the definition, quotation, elaboration and analysis in the paragraph. Explain how the final analysis limits what the quotation establishes."
       },
       "sourceKo": "후기란 개인이 겪은 변화를 적은 글이다. 구매자는 “차를 마신 뒤 아침 피로가 줄었다”고 썼다. 다시 말해 차를 마신 시점 뒤에 변화를 느꼈다는 뜻이다. 그런데 그 주에 야근도 그만두었으므로 이 기록만으로 차가 원인이었다고 단정할 수 없다.",
-      "modelKo": "첫 문장은 후기를 정의하고, 둘째는 구매자의 말을 인용한다. 셋째는 시간 순서를 풀어 설명한다. 마지막은 야근의 변화라는 다른 원인을 분석하여 인용으로 뒷받침할 수 있는 범위를 제한한다.",
+      "modelKo": "첫 문장은 후기를 정의하고, 둘째는 구매자의 말을 인용한다. 셋째는 시간 순서를 풀어 설명한다. 마지막 문장은 야근을 그만둔 일도 영향을 주었을 가능성을 든다. 인용한 후기만으로는 피로가 줄어든 원인이 차였다고 단정할 수 없다.",
       "feedback": {
         "ko": "원문에서 판단의 근거가 된 표현을 찾아 예시와 대조하세요. 같은 근거를 자기 말로 설명해도 돼요.",
         "de": "Finde die Belege im Text und vergleiche sie mit dem Beispiel. Du kannst dieselben Belege in eigenen Worten erklären.",
@@ -699,7 +699,7 @@
         "en": "Listen to a factual feature about a neighborhood space. Trace how past and present, then regulars and newcomers, are juxtaposed. How does the final proposal follow from the example?"
       },
       "sourceKo": "",
-      "modelKo": "바뀐 간판과 남은 번호표를 대비한 뒤 익숙한 주민과 처음 온 사람의 경험을 대조한다. 끝에서는 선반 그림을 붙여 새 방문자가 혼자 공구를 찾는지 관찰하자고 한다.",
+      "modelKo": "바뀐 간판을 보여 준 다음, 예전에 맡긴 옷을 찾을 때 쓰던 번호표로 지금은 빌린 공구의 번호를 알려 준다고 설명한다. 번호표가 반가운 주민도 있지만, 처음 온 사람은 번호표를 보고도 선반을 찾지 못했다. 그래서 번호 옆에 선반 그림을 붙인 뒤 처음 온 사람이 혼자 공구를 찾는지 살펴보자는 제안으로 끝난다.",
       "feedback": {
         "ko": "다시 듣고 답의 각 부분을 뒷받침하는 말을 찾아보세요. 표현이 달라도 근거가 일치하면 돼요.",
         "de": "Hör noch einmal hin. Welche Stelle stützt jeweils deine Antwort? Du kannst sie anders formulieren.",
@@ -768,7 +768,7 @@
         "en": "Write a consumer education note. Define a cost term, contrast the advertisement’s basis of comparison with the usage record and derive a recommendation."
       },
       "sourceKo": "가계부 모임 게시판\n현우: ‘일 년치를 한꺼번에 내면 한 달씩 낼 때보다 두 달치 싸다’는 문구를 보고 결제했어요. 그런데 제 가계부를 보니 그 서비스를 실제로 쓴 달은 지난 일 년 중 넉 달이더라고요.\n마리아: 저는 매달 써요. 둘 다 같은 광고를 봤어도 아낄 수 있는 금액은 다르겠네요.\n현우가 함께 올린 가계부 메모: 연간 이용권 결제. 지난 일 년에 이용한 달은 2월, 3월, 7월, 9월.",
-      "modelKo": "연간 결제의 표시 가격과 실제 비용\n표시 절감액이란 서비스를 열두 달 모두 쓸 때 월별 결제보다 적게 내는 금액이다. 현우 씨는 지난 열두 달 중 넉 달만 이용했다. 따라서 사용한 달에만 결제하는 경우와 연간 결제액을 비교해야 한다. 다음 결제 전에는 필요한 달 수부터 적어 보자.",
+      "modelKo": "연간 결제의 표시 가격과 실제 비용\n광고의 절감액은 월 요금을 열두 번 냈을 때와 연간권을 샀을 때의 차액인 두 달치 요금이다. 현우 씨는 지난 열두 달 중 넉 달만 이용했다. 따라서 사용한 달에만 결제하는 경우와 연간 결제액을 비교해야 한다. 다음 결제 전에는 필요한 달 수부터 적어 보자.",
       "feedback": {
         "ko": "글을 다시 읽으며 지시에서 요구한 내용과 연결 표현을 짚어 보세요. 예시와 다른 관점이나 표현도 가능해요.",
         "de": "Lies deinen Text noch einmal. Markiere die geforderten Inhalte und ihre Verknüpfungen. Auch andere Perspektiven und Formulierungen sind möglich.",
@@ -869,7 +869,7 @@
         "en": "Listen to the interview on automated allocation. Distinguish the question the average can answer from the unresolved individual case, then suggest a review step."
       },
       "sourceKo": "",
-      "modelKo": "전체 평균은 배정 뒤의 대기 시간 변화를 요약하지만 특정인의 대기가 길어진 이유는 밝히지 않는다. 개인별 배정 기록을 열람하고 오류를 정정할 절차가 있는지 확인해야 한다.",
+      "modelKo": "평균 대기 시간이 짧아졌다는 말은 전체의 변화를 요약하지만 특정인의 대기가 길어진 이유는 밝히지 않는다. 개인별 배정 기록을 열람하고 오류를 정정할 절차가 있는지 확인해야 한다.",
       "feedback": {
         "ko": "다시 듣고 답의 각 부분을 뒷받침하는 말을 찾아보세요. 표현이 달라도 근거가 일치하면 돼요.",
         "de": "Hör noch einmal hin. Welche Stelle stützt jeweils deine Antwort? Du kannst sie anders formulieren.",
@@ -948,7 +948,7 @@
         "en": "Listen to the observations about another community facility. Connect the counterexample, revised conclusion and proposed test. Infer one thing the test alone cannot establish."
       },
       "sourceKo": "",
-      "modelKo": "번호표를 아는 주민에게는 예전 방식이 편하지만 첫 방문자는 선반을 찾지 못했다. 화자는 표를 없애자고 하지 않고 선반 그림을 붙인 뒤 설명 없이 찾는지 관찰하자고 한다. 이는 표시의 이해 가능성을 시험하지만 모든 주민의 접근성을 입증하지는 않는다.",
+      "modelKo": "일부 주민은 예전 번호표가 반가웠지만, 처음 온 사람은 번호표를 보고도 어느 선반으로 가야 할지 몰랐다. 화자는 표를 없애자고 하지 않고 선반 그림을 붙인 뒤 설명 없이 찾는지 관찰하자고 한다. 이는 표시의 이해 가능성을 시험하지만 모든 주민의 접근성을 입증하지는 않는다.",
       "feedback": {
         "ko": "다시 듣고 답의 각 부분을 뒷받침하는 말을 찾아보세요. 표현이 달라도 근거가 일치하면 돼요.",
         "de": "Hör noch einmal hin. Welche Stelle stützt jeweils deine Antwort? Du kannst sie anders formulieren.",
@@ -976,7 +976,7 @@
         "en": "With a partner, debate different credit policies. Each person proposes one, checks their understanding of an objection, hears the reply and revises one condition. On your own, record a response to an anticipated objection."
       },
       "sourceKo": "창작 모임의 가상 공모 요강 초안\n‘최종 이미지를 제출한 사람 이름만 전시한다.’ 아린이 소피에게 공개된 밑그림을 바탕으로 작업해도 되는지 물었다. 소피는 좋다고 답하고 밑그림을 건넸다. 아린은 그 선을 바탕으로 AI가 낸 여러 장을 골라 다시 채색했다. 두 사람은 전시에 밑그림을 어떻게 표시할지는 의논하지 않았다.",
-      "modelKo": "저는 밑그림과 최종 선택을 각각 표기하자는 입장입니다. / 표기가 길어지면 관람객이 읽지 않지 않을까요? / 길이가 문제라는 말씀이군요. 작가 이름을 나란히 쓰고 작업 단계는 별도 설명에 적으면 어떨까요? 그렇게 하면 공개 전에 두 사람의 확인을 받을 수 있을까요?",
+      "modelKo": "가: 저는 밑그림과 최종 선택을 누가 맡았는지 작품 옆에 쓰자는 입장입니다. / 나: 저는 두 사람의 이름만 쓰고 싶어요. 설명이 길면 관람객이 그냥 지나가지 않을까요? / 가: 기여를 밝히는 것보다 설명의 길이가 걱정이시라는 말씀이죠? / 나: 네. 자세한 과정은 궁금한 사람이 따로 볼 수 있으면 좋겠어요. / 가: 그러면 작품 옆에는 두 이름과 맡은 일을 한 줄만 쓰고, 작업 과정은 별도 안내에 실읍시다. / 나: 이름만 쓰면 누가 밑그림을 그리고 누가 골라 채색했는지 알기 어렵다는 말씀이죠? / 가: 네. 그 차이를 짧게라도 밝히자는 거예요. / 나: 그렇다면 이름만 쓰자는 제 안을 바꿔 맡은 일도 한 줄에 적겠습니다. 그 한 줄은 전시 전에 두 사람이 함께 확인하면 어떨까요?",
       "feedback": {
         "ko": "녹음을 다시 듣고 지시에서 요구한 내용을 청자가 알아들을 수 있는지 확인하세요. 예시는 가능한 답 하나예요.",
         "de": "Hör deine Aufnahme an. Kann jemand beim Zuhören die geforderten Punkte erkennen? Das Beispiel zeigt eine Möglichkeit.",
@@ -997,7 +997,7 @@
         "en": "Write a cultural observation note on this group’s change of address terms. Connect both experiences with language and authority, a limitation and a follow-up question. Keep your conclusions specific to this group."
       },
       "sourceKo": "",
-      "modelKo": "이 모임은 직함을 이름과 ‘님’으로 바꾸었다. 아린의 사례에서는 이견을 표현할 여지가 넓어진 반면, 현우의 말에서는 최종 확인 권한의 분포가 달라졌는지 불분명하다. 호칭 변화와 의사결정 절차를 구분해 관찰해야 한다. 다음 두 회의에서 제안자와 최종 확인자를 기록하되 참가자 개인의 동의를 먼저 구하자. 실제로 더 다양한 사람이 제안하고 결정에 참여하게 되었는가?",
+      "modelKo": "이 모임은 직함을 이름과 ‘님’으로 바꾸었다. 아린은 새 호칭을 쓰면서 이견을 냈다고 한다. 현우는 최종안이 전처럼 자기 확인을 거쳤다고 했다. 이 사례만으로 다른 사람도 예전보다 자유롭게 말하는지는 알 수 없다. 호칭 변화와 의사결정 절차를 구분해 관찰해야 한다. 다음 두 회의에서 제안자와 최종 확인자를 기록하되 참가자 개인의 동의를 먼저 구하자. 실제로 더 다양한 사람이 제안하고 결정에 참여하게 되었는가?",
       "feedback": {
         "ko": "글을 다시 읽으며 지시에서 요구한 내용과 연결 표현을 짚어 보세요. 예시와 다른 관점이나 표현도 가능해요.",
         "de": "Lies deinen Text noch einmal. Markiere die geforderten Inhalte und ihre Verknüpfungen. Auch andere Perspektiven und Formulierungen sind möglich.",
@@ -1031,7 +1031,7 @@
         "en": "Listen to the platform interview as evidence for a regulatory discussion. In a hearing note, distinguish the scope of disclosure from the concern behind the follow-up question."
       },
       "sourceKo": "",
-      "modelKo": "운영자는 전체 평균을 공개하지만 개인별 배정 이유는 공개하지 않는다고 답했다. 당사자의 반문은 평균이 틀렸다는 지적보다 예외를 설명하고 오류를 고칠 통로가 없다는 문제 제기다.",
+      "modelKo": "운영자는 전체 평균을 공개하지만 개인별 배정 이유는 공개하지 않는다고 답했다. 당사자는 평균이 짧아진 점을 인정한다. 다만 자기 대기가 길어진 이유를 묻거나 기록을 고칠 길이 없다면 그 평균이 무슨 소용인지 되묻는다. 그런 통로가 실제로 있는지는 확인되지 않았다.",
       "feedback": {
         "ko": "다시 듣고 답의 각 부분을 뒷받침하는 말을 찾아보세요. 표현이 달라도 근거가 일치하면 돼요.",
         "de": "Hör noch einmal hin. Welche Stelle stützt jeweils deine Antwort? Du kannst sie anders formulieren.",
@@ -1110,11 +1110,11 @@
         "en": "Record a short critical commentary using two terms from framing, viewpoint and cut. Adjust emphasis and pace to distinguish a claim from an open question. Listen back for the contrast you intended."
       },
       "sourceKo": "창작 단편 영화 〈유리문〉의 장면 기록\n처음에 카메라는 닫힌 가게 안에서 유리문을 두드리는 소리를 들려준다. 두드리는 사람의 얼굴은 보이지 않는다. 마지막에는 거리에 서 있던 아린 쪽으로 카메라가 옮겨 가지만, 문이 열리는 순간 화면이 꺼진다. 아린이 들고 있던 종이에 적힌 글씨는 끝내 보이지 않는다.",
-      "modelKo": "처음의 프레이밍은 문밖의 인물을 배제합니다. 그러나 시점의 역전은 그 배제가 관객 자신의 판단이기도 했음을 드러냅니다. 문이 열릴 때의 컷은 해결일까요, 아니면 판단의 유예일까요?",
+      "modelKo": "처음 프레이밍은 문밖에서 유리문을 두드리는 사람의 얼굴을 보여 주지 않습니다. 문이 열리는 순간의 컷은 우리가 아린의 행동을 어떻게 해석하게 할까요?",
       "feedback": {
-        "ko": "녹음을 다시 듣고 지시에서 요구한 내용을 청자가 알아들을 수 있는지 확인하세요. 예시는 가능한 답 하나예요.",
-        "de": "Hör deine Aufnahme an. Kann jemand beim Zuhören die geforderten Punkte erkennen? Das Beispiel zeigt eine Möglichkeit.",
-        "en": "Play back your recording. Could a listener pick out the requested points? The example is one possible response."
+        "ko": "녹음을 다시 들어 보세요. 고른 두 용어가 장면에 맞나요? 어느 대목에서 설명이 질문으로 바뀌나요? 강조나 속도에서 그 차이가 들리나요?",
+        "de": "Hör deine Aufnahme an. Passen die beiden gewählten Begriffe zur Szene? Wo wird aus der Erklärung eine Frage, und hört man das an Betonung oder Tempo?",
+        "en": "Play back your recording. Do your two terms fit the scene? Where does the explanation turn into a question, and can you hear the change in stress or pace?"
       },
       "responseMode": "recorded"
     },
@@ -1129,7 +1129,7 @@
         "en": "Write a paragraph for a film journal. Connect technical terms such as viewpoint, framing or cut to specific moments. Develop your reading with one contrast and one rhetorical question."
       },
       "sourceKo": "창작 단편 영화 〈유리문〉의 장면 기록\n처음에 카메라는 닫힌 가게 안에서 유리문을 두드리는 소리를 들려준다. 두드리는 사람의 얼굴은 보이지 않는다. 마지막에는 거리에 서 있던 아린 쪽으로 카메라가 옮겨 가지만, 문이 열리는 순간 화면이 꺼진다. 아린이 들고 있던 종이에 적힌 글씨는 끝내 보이지 않는다.",
-      "modelKo": "문은 열리지만 해답은 닫힌다. 첫 장면의 프레이밍은 문밖 인물의 얼굴을 배제하고 두드림만 안쪽으로 들인다. 마지막의 시점 이동은 그 소리를 방해가 아닌 기다림으로 다시 듣게 한다. 그렇다면 관객은 정말 아린을 보게 된 것일까? 종이의 글씨 직전에 끊기는 컷은 아린의 사정을 미해결 상태로 남긴다.",
+      "modelKo": "문은 열리지만 해답은 닫힌다. 첫 장면의 프레이밍은 문밖 인물의 얼굴을 배제하고 두드림만 안쪽으로 들인다. 마지막의 시점 이동은 그 소리를 방해가 아닌 기다림으로 다시 듣게 한다. 그렇다면 관객은 정말 아린을 보게 된 것일까? 문이 열리는 순간 화면을 끊는 컷은 아린의 사정을 끝내 밝혀 주지 않는다.",
       "feedback": {
         "ko": "글을 다시 읽으며 지시에서 요구한 내용과 연결 표현을 짚어 보세요. 예시와 다른 관점이나 표현도 가능해요.",
         "de": "Lies deinen Text noch einmal. Markiere die geforderten Inhalte und ihre Verknüpfungen. Auch andere Perspektiven und Formulierungen sind möglich.",
@@ -1149,7 +1149,7 @@
         "en": "Listen to the older and modern expressions, then the factual commentary. Compare the endings. For one question in the commentary, explain how a pause or pitch movement you actually heard influenced your interpretation."
       },
       "sourceKo": "",
-      "modelKo": "첫 자료의 “이리 오시오”와 “이리 오세요”는 같은 요청을 서로 다른 종결형으로 전달한다. 해설에서는 질문을 던진 뒤 첫 방문객 사례로 답한다. 두 자료의 속도나 음높이 차이는 실제로 들은 구간을 근거로 기술한다.",
+      "modelKo": "“이리 오시오”는 하오체이고 “이리 오세요”는 해요체다. 둘 다 상대를 부르지만, 이 자료에서 앞말은 옛 장면의 격식을, 뒷말은 일상에서 듣는 공손한 권유를 떠올리게 했다. 해설의 “그렇다고 누구나 쉽게 쓸까요?”는 번호표가 반가운 주민 이야기에서 첫 방문객의 경험으로 넘어가는 질문이다. 가령 ‘누구나’가 두드러져 들렸다면, 일부 주민의 경험을 모두에게 적용해도 되는지 되묻는 말로 해석할 수 있다.",
       "feedback": {
         "ko": "다시 듣고 답의 각 부분을 뒷받침하는 말을 찾아보세요. 표현이 달라도 근거가 일치하면 돼요.",
         "de": "Hör noch einmal hin. Welche Stelle stützt jeweils deine Antwort? Du kannst sie anders formulieren.",

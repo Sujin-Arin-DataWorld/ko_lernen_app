@@ -2601,7 +2601,7 @@
               },
               {
                 "id": "1",
-                "text": "수업은 201시에 시작"
+                "text": "수업 교실은 210호"
               }
             ],
             "acceptedAnswers": [
@@ -2771,7 +2771,7 @@
             "options": [
               {
                 "id": "1",
-                "text": "수업은 302시에 시작"
+                "text": "수업 교실은 320호"
               },
               {
                 "id": "0",
@@ -2845,7 +2845,7 @@
           }
         ]
       },
-      "contentHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1"
+      "contentHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e"
     },
     {
       "id": "KP01:speaking:02",
@@ -48867,7 +48867,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "자료 설명의 정의·자격·수단",
@@ -49002,9 +49002,9 @@
             "id": "relation",
             "kind": "choice",
             "prompt": {
-              "ko": "정도 간 변화 관계로 제시한 것은?",
-              "en": "Which statement describes co-variation?",
-              "de": "Welche Aussage beschreibt einen Zusammenhang zwischen Ausprägungen?"
+              "ko": "표에서 이용 시간과 만족 점수는 어떤 관계였나요?",
+              "en": "What relationship did the table show between time spent and satisfaction scores?",
+              "de": "Welchen Zusammenhang zeigte die Tabelle zwischen Nutzungsdauer und Zufriedenheitswerten?"
             },
             "required": true,
             "options": [
@@ -49086,7 +49086,7 @@
       },
       "assessment": {
         "sourceKind": "audio",
-        "sourceKo": "가상 자료 설명입니다. 저는 새봄교육관의 조사 담당자로서 표의 기준을 설명하겠습니다. 여기서 참여란 설문 제출을 뜻하며, 단순 방문은 포함하지 않습니다. 설문으로써 의견을 모았고 이름은 받지 않았습니다. 지난 조사에서는 서른 명, 이번에는 마흔명이 응답했습니다. 전체 방문자 수는 기록하지 않아 응답률은 계산할 수 없습니다. 표 안에서는 이용 시간이 길수록 만족 점수가 높았지만, 다른 조건은 통제하지 않았으므로 이용 시간이 만족의 원인이라고 확정할 수 없습니다. 같은 날 새 안내판을 설치했다는 사실은 별도의 사건입니다. 앞에서 설명했듯이 숫자를 비교할 때 정의가 같은지 먼저 확인해야 합니다. 다음에는 방문자 수를 따로 셀 수 있는지 검토해 주시겠습니까? 지금 실행을 확정해 달라는 요청은 아닙니다.",
+        "sourceKo": "가상 자료 설명입니다. 저는 새봄교육관의 조사 담당자로서 표의 기준을 설명하겠습니다. 여기서 참여란 설문 제출을 뜻하며, 단순 방문은 포함하지 않습니다. 설문으로써 의견을 모았고 이름은 받지 않았습니다. 지난 조사에서는 서른 명, 이번에는 마흔 명이 응답했습니다. 전체 방문자 수는 기록하지 않아 응답률은 계산할 수 없습니다. 표 안에서는 이용 시간이 길수록 만족 점수가 높았지만, 다른 조건은 통제하지 않았으므로 이용 시간이 만족의 원인이라고 확정할 수 없습니다. 같은 날 새 안내판을 설치했다는 사실은 별도의 사건입니다. 앞에서 설명했듯이 숫자를 비교할 때 정의가 같은지 먼저 확인해야 합니다. 다음에는 방문자 수를 따로 셀 수 있는지 검토해 주시겠습니까? 지금 실행을 확정해 달라는 요청은 아닙니다.",
         "questions": [
           {
             "id": "definition",
@@ -49204,9 +49204,9 @@
             "id": "relation",
             "kind": "choice",
             "prompt": {
-              "ko": "정도 간 변화 관계로 제시한 것은?",
-              "en": "Which statement describes co-variation?",
-              "de": "Welche Aussage beschreibt einen Zusammenhang zwischen Ausprägungen?"
+              "ko": "표에서 이용 시간과 만족 점수는 어떤 관계였나요?",
+              "en": "What relationship did the table show between time spent and satisfaction scores?",
+              "de": "Welchen Zusammenhang zeigte die Tabelle zwischen Nutzungsdauer und Zufriedenheitswerten?"
             },
             "required": true,
             "options": [
@@ -49286,7 +49286,7 @@
           }
         ]
       },
-      "contentHash": "1fc590f2b92963bbdbca6a3fbda5a8404fc93da7a9e26a39066566160a39b5ff"
+      "contentHash": "935aacea2ba969c54149aa5c76ad82a252910e631c2cd5ad13368b576e7b81f9"
     },
     {
       "id": "KP14:reading:01",
@@ -56085,7 +56085,7 @@
       },
       "assessment": {
         "sourceKind": "audio",
-        "sourceKo": "가상 준비 모임의 협의입니다. 두 사람은 동등한 동료이며 장소를 최종 승인할 권한은 없습니다.\n가: 현재 화요일에 쓸 수 있는 방은 하나이고 정원은 열다섯명이에요. 저는 시간 약속을 지키는 것이 중요해요.\n나: 저는 더 많은 사람이 의견을 나누는 것이 중요해요. 방이 하나 더 있다면 두 모임으로 나눌 수 있겠지만 지금 추가 방은 없어요.\n가: 시간이 더 걸리더라도 안전 확인은 생략하지 않을게요. 정원을 지키는 한 이 방을 신청하는 데는 동의할 수 있어요.\n나: 작은 모임이나마 먼저 열면 도움이 되겠어요. 화요일이 어렵다면 목요일이라도 검토해 볼 수 있어요. 다만 그날 방이 있는지는 아직 몰라요.\n가: 직접 만난다거나 온라인으로 의견을 듣는 방법도 있겠네요. 어느 방식이든 기록 공개는 별도 동의가 필요해요.\n나: 맞아요. 요약만 공개하더라도 동의는 받아야 해요. 동의가 없는 한 공개할 수 없어요. 제가 장소 담당자에게 메일을 보내든지 전화해서 가능한 시간을 확인할게요. 지금 장소나 공개를 확정한 것은 아니에요.",
+        "sourceKo": "가상 준비 모임의 협의입니다. 두 사람은 동등한 동료이며 장소를 최종 승인할 권한은 없습니다.\n가: 현재 화요일에 쓸 수 있는 방은 하나이고 정원은 열다섯 명이에요. 저는 시간 약속을 지키는 것이 중요해요.\n나: 저는 더 많은 사람이 의견을 나누는 것이 중요해요. 방이 하나 더 있다면 두 모임으로 나눌 수 있겠지만 지금 추가 방은 없어요.\n가: 시간이 더 걸리더라도 안전 확인은 생략하지 않을게요. 정원을 지키는 한 이 방을 신청하는 데는 동의할 수 있어요.\n나: 작은 모임이나마 먼저 열면 도움이 되겠어요. 화요일이 어렵다면 목요일이라도 검토해 볼 수 있어요. 다만 그날 방이 있는지는 아직 몰라요.\n가: 직접 만난다거나 온라인으로 의견을 듣는 방법도 있겠네요. 어느 방식이든 기록 공개는 별도 동의가 필요해요.\n나: 맞아요. 요약만 공개하더라도 동의는 받아야 해요. 동의가 없는 한 공개할 수 없어요. 제가 장소 담당자에게 메일을 보내든지 전화해서 가능한 시간을 확인할게요. 지금 장소나 공개를 확정한 것은 아니에요.",
         "questions": [
           {
             "id": "counterfactual",
@@ -56285,7 +56285,7 @@
           }
         ]
       },
-      "contentHash": "7de5cfffe133ef1a4b4dbe68b0e1c873ca6b2c96972dffbfa7333c2aadb5051e"
+      "contentHash": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f"
     },
     {
       "id": "KP16:reading:01",
@@ -102530,7 +102530,7 @@
       "bindings": [
         {
           "taskId": "KP01:listening:03",
-          "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+          "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
           "materialIds": [
             "KP01:listening:03/practice/material",
             "KP01:listening:03/assessment/material"
@@ -102746,7 +102746,7 @@
       "bindings": [
         {
           "taskId": "KP01:listening:03",
-          "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+          "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
           "materialIds": [
             "KP01:listening:03/practice/material",
             "KP01:listening:03/assessment/material"
@@ -102803,7 +102803,7 @@
       "bindings": [
         {
           "taskId": "KP01:listening:03",
-          "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+          "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
           "materialIds": [
             "KP01:listening:03/practice/material",
             "KP01:listening:03/assessment/material"
@@ -102860,7 +102860,7 @@
       "bindings": [
         {
           "taskId": "KP01:listening:03",
-          "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+          "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
           "materialIds": [
             "KP01:listening:03/practice/material",
             "KP01:listening:03/assessment/material"
@@ -102917,7 +102917,7 @@
       "bindings": [
         {
           "taskId": "KP01:listening:03",
-          "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+          "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
           "materialIds": [
             "KP01:listening:03/practice/material",
             "KP01:listening:03/assessment/material"
@@ -102974,7 +102974,7 @@
       "bindings": [
         {
           "taskId": "KP01:listening:03",
-          "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+          "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
           "materialIds": [
             "KP01:listening:03/practice/material",
             "KP01:listening:03/assessment/material"
@@ -103031,7 +103031,7 @@
       "bindings": [
         {
           "taskId": "KP01:listening:03",
-          "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+          "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
           "materialIds": [
             "KP01:listening:03/practice/material",
             "KP01:listening:03/assessment/material"
@@ -103088,7 +103088,7 @@
       "bindings": [
         {
           "taskId": "KP01:listening:03",
-          "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+          "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
           "materialIds": [
             "KP01:listening:03/practice/material",
             "KP01:listening:03/assessment/material"
@@ -103199,7 +103199,7 @@
       "bindings": [
         {
           "taskId": "KP01:listening:03",
-          "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+          "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
           "materialIds": [
             "KP01:listening:03/practice/material",
             "KP01:listening:03/assessment/material"
@@ -103256,7 +103256,7 @@
       "bindings": [
         {
           "taskId": "KP01:listening:03",
-          "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+          "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
           "materialIds": [
             "KP01:listening:03/practice/material",
             "KP01:listening:03/assessment/material"
@@ -103366,7 +103366,7 @@
       "bindings": [
         {
           "taskId": "KP01:listening:03",
-          "taskHash": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+          "taskHash": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
           "materialIds": [
             "KP01:listening:03/practice/material",
             "KP01:listening:03/assessment/material"
@@ -122762,7 +122762,7 @@
       "bindings": [
         {
           "taskId": "KP14:listening:01",
-          "taskHash": "1fc590f2b92963bbdbca6a3fbda5a8404fc93da7a9e26a39066566160a39b5ff",
+          "taskHash": "935aacea2ba969c54149aa5c76ad82a252910e631c2cd5ad13368b576e7b81f9",
           "materialIds": [
             "KP14:listening:01/practice/material",
             "KP14:listening:01/assessment/material"
@@ -123163,7 +123163,7 @@
       "bindings": [
         {
           "taskId": "KP14:listening:01",
-          "taskHash": "1fc590f2b92963bbdbca6a3fbda5a8404fc93da7a9e26a39066566160a39b5ff",
+          "taskHash": "935aacea2ba969c54149aa5c76ad82a252910e631c2cd5ad13368b576e7b81f9",
           "materialIds": [
             "KP14:listening:01/practice/material",
             "KP14:listening:01/assessment/material"
@@ -123395,7 +123395,7 @@
       "bindings": [
         {
           "taskId": "KP14:listening:01",
-          "taskHash": "1fc590f2b92963bbdbca6a3fbda5a8404fc93da7a9e26a39066566160a39b5ff",
+          "taskHash": "935aacea2ba969c54149aa5c76ad82a252910e631c2cd5ad13368b576e7b81f9",
           "materialIds": [
             "KP14:listening:01/practice/material",
             "KP14:listening:01/assessment/material"
@@ -123453,7 +123453,7 @@
       "bindings": [
         {
           "taskId": "KP14:listening:01",
-          "taskHash": "1fc590f2b92963bbdbca6a3fbda5a8404fc93da7a9e26a39066566160a39b5ff",
+          "taskHash": "935aacea2ba969c54149aa5c76ad82a252910e631c2cd5ad13368b576e7b81f9",
           "materialIds": [
             "KP14:listening:01/practice/material",
             "KP14:listening:01/assessment/material"
@@ -125838,7 +125838,7 @@
       "bindings": [
         {
           "taskId": "KP16:listening:01",
-          "taskHash": "7de5cfffe133ef1a4b4dbe68b0e1c873ca6b2c96972dffbfa7333c2aadb5051e",
+          "taskHash": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
           "materialIds": [
             "KP16:listening:01/practice/material",
             "KP16:listening:01/assessment/material"
@@ -126071,7 +126071,7 @@
       "bindings": [
         {
           "taskId": "KP16:listening:01",
-          "taskHash": "7de5cfffe133ef1a4b4dbe68b0e1c873ca6b2c96972dffbfa7333c2aadb5051e",
+          "taskHash": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
           "materialIds": [
             "KP16:listening:01/practice/material",
             "KP16:listening:01/assessment/material"
@@ -126129,7 +126129,7 @@
       "bindings": [
         {
           "taskId": "KP16:listening:01",
-          "taskHash": "7de5cfffe133ef1a4b4dbe68b0e1c873ca6b2c96972dffbfa7333c2aadb5051e",
+          "taskHash": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
           "materialIds": [
             "KP16:listening:01/practice/material",
             "KP16:listening:01/assessment/material"
@@ -126423,7 +126423,7 @@
       "bindings": [
         {
           "taskId": "KP16:listening:01",
-          "taskHash": "7de5cfffe133ef1a4b4dbe68b0e1c873ca6b2c96972dffbfa7333c2aadb5051e",
+          "taskHash": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
           "materialIds": [
             "KP16:listening:01/practice/material",
             "KP16:listening:01/assessment/material"
@@ -126481,7 +126481,7 @@
       "bindings": [
         {
           "taskId": "KP16:listening:01",
-          "taskHash": "7de5cfffe133ef1a4b4dbe68b0e1c873ca6b2c96972dffbfa7333c2aadb5051e",
+          "taskHash": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
           "materialIds": [
             "KP16:listening:01/practice/material",
             "KP16:listening:01/assessment/material"
@@ -126539,7 +126539,7 @@
       "bindings": [
         {
           "taskId": "KP16:listening:01",
-          "taskHash": "7de5cfffe133ef1a4b4dbe68b0e1c873ca6b2c96972dffbfa7333c2aadb5051e",
+          "taskHash": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
           "materialIds": [
             "KP16:listening:01/practice/material",
             "KP16:listening:01/assessment/material"
@@ -148397,7 +148397,7 @@
         "KP01:reading:02": "07f46c33a51cf74b8156f3ab67ce5e235f97239257c8942000c3878a164cbb4d",
         "KP01:listening:02": "b1e5d3e3dae90084e61f72b6f1e16daeb2c341ceb1800b109edf024ba85c7e2d",
         "KP01:writing:02": "8d3ab559f9e055fdf66db4078b65825933a1d737445b53c92c02a8986e89a1ab",
-        "KP01:listening:03": "628e296b861bfecb756536831b55f0f91cf2f4117c3a98adbcafb0d7efb9deb1",
+        "KP01:listening:03": "0776d7da45ab0103024f775c1931aaa9afc38b016ba32982ada6b4158649d35e",
         "KP01:speaking:02": "9dcd454e30a38b5c92d6e8330044b6ae5d4307fc477ef0f6192c91acfda61fa1",
         "KP01:production:01": "b837fb5c97f9008a0c24b03ab3e17f7a002bf3ca34426bd40dfe93b1861772b5",
         "KP01:production:02": "09e8788e23053e86338ebce087375cf9564c58ea643585f3abc5fb6c3243cbe5",
@@ -148412,7 +148412,7 @@
         "KP01:production:11": "c79528be582c9937c8df3e47d64cd1c5963b3adc301345056ff6107a6282c3a8",
         "KP01:production:12": "49f6f0ed0bf263b8e40c621603a19b93a9b033f07b26a597f92e10a9b7f052a5"
       },
-      "contentHash": "fde825bda108f72d01a4e02490600117bf69f10ed3c2776daec2db30017abc3c"
+      "contentHash": "ca0dc7ef1bb2b1f6787f7f279b6c0e67310ee4fb86eacc184771d04d0edc8ee7"
     },
     {
       "phaseId": "KP02",
@@ -148924,13 +148924,13 @@
         "KP14:production:08": "bff754b8bdfdf822cbadbaa5d382332ae773b8f24bc372fc9f6f61a47b9b0ee3",
         "KP14:production:09": "831dbc0aabb402ef152e878dac365834df0469250afd6372ddf3b173fdcf01e0",
         "KP14:production:10": "d77ed947b4b91db0cd8f1e80a690c578c1525f452e0d30884a33fcc434055707",
-        "KP14:listening:01": "1fc590f2b92963bbdbca6a3fbda5a8404fc93da7a9e26a39066566160a39b5ff",
+        "KP14:listening:01": "935aacea2ba969c54149aa5c76ad82a252910e631c2cd5ad13368b576e7b81f9",
         "KP14:reading:01": "da66cb945dd2cb97be35e99bcb8137286b84f18e3789b150c48a72d75943babf",
         "KP14:reading:02": "64708ef1ef26de382fc9a160c7eed164363a315d8ebe42b84ac895ef75157b9d",
         "KP14:writing:01": "03b527e56adcbc7f920d0068197c56232ca3ecacf40d46b8f4f595095cc37e24",
         "KP14:speaking:01": "c02fb7b148c7407dfc87de1ff3a5e1a0b6fcab78f2c81cf1ed2b89ed731de874"
       },
-      "contentHash": "a73f8e054b91be2fa26af2c3c3cddaeead57b70ed9b4072df19a0ad9c62935b7"
+      "contentHash": "13d8038b3c41348e69766652caa3d7ebdefee652008461720838006b84f13209"
     },
     {
       "phaseId": "KP15",
@@ -149001,12 +149001,12 @@
         "KP16:production:10": "098e743ff8b3bacfc9a37adc946595ae4ea59e459d18e9907e1cff5d218406e8",
         "KP16:production:11": "2b12bdde50d485db7bd93374581ff23287ec8e7822aa9e9e41a3dd77c80d0ee0",
         "KP16:production:12": "850cd4ffccfc5d7e8b02079e518238bd73ec155ccc6c04ebb68d2d2ed99cb7e7",
-        "KP16:listening:01": "7de5cfffe133ef1a4b4dbe68b0e1c873ca6b2c96972dffbfa7333c2aadb5051e",
+        "KP16:listening:01": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
         "KP16:reading:01": "b409c5a2aa720e3e178a2d1999d0850b5769a1aad16bcede1889e77f3e2245cd",
         "KP16:writing:01": "6111a5b913394af6539ea81b44a06a69ea6ac5065420ae4f8ff365b7fc48c546",
         "KP16:speaking:01": "222ad896512a93af92ee04421e9baf1d3c6d972c25b9a15b45fd7b4ca388e05e"
       },
-      "contentHash": "557d1a07f5ffab56b23f26c319595faa36b52d22db450b50b6cb34110578942e"
+      "contentHash": "e54b00c5b3822da892764ff497a4ddb501eb8158833af01b904220d60522e4b0"
     },
     {
       "phaseId": "KP17",

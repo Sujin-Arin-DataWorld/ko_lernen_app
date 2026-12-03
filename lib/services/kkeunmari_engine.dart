@@ -179,19 +179,17 @@ class KkeunmariEngine {
   static List<KkeunmariWord> _prioritizedLiveCandidates(
     List<KkeunmariWord> candidates,
     Iterable<KkeunmariWord> source,
-    Set<String> usedWords,
-  ) {
+    Set<String> usedWords, {
+    Set<String> preferredWords = const {},
+  }) {
     final liveCounts = <KkeunmariWord, int>{
       for (final word in candidates)
         word: _liveNextCount(word, source, usedWords),
     };
-    final safe = candidates
-        .where((word) => (liveCounts[word] ?? 0) >= 2)
-        .toList();
-    if (safe.isNotEmpty) {
-      return safe;
-    }
-    return candidates.where((word) => (liveCounts[word] ?? 0) >= 1).toList();
+    final live = candidates.where((word) => liveCounts[word]! >= 1).toList();
+    final preferred = _preferredOpenings(live, source, preferredWords);
+    final safe = preferred.where((word) => liveCounts[word]! >= 2).toList();
+    return safe.isEmpty ? preferred : safe;
   }
 
   static bool hasChain(List<KkeunmariWord> source) => source.any(
@@ -199,6 +197,29 @@ class KkeunmariEngine {
         !word.learnerInitiated &&
         _liveNextCount(word, source, const <String>{}) > 0,
   );
+
+  /// Prefer a recent course word as the opening, or as a possible first reply.
+  /// Keep the full cumulative pool available for the learner and later turns.
+  static List<KkeunmariWord> _preferredOpenings(
+    List<KkeunmariWord> candidates,
+    Iterable<KkeunmariWord> source,
+    Set<String> preferredWords,
+  ) {
+    if (preferredWords.isEmpty) return candidates;
+    final preferredStarts = candidates
+        .where((word) => preferredWords.contains(word.word))
+        .toList();
+    if (preferredStarts.isNotEmpty) return preferredStarts;
+    final preferredReplies = source.where(
+      (word) => preferredWords.contains(word.word),
+    );
+    final startsWithPreferredReply = candidates
+        .where((word) => _liveNextCount(word, preferredReplies, const {}) > 0)
+        .toList();
+    return startsWithPreferredReply.isEmpty
+        ? candidates
+        : startsWithPreferredReply;
+  }
 
   /// "안전한" 시작 단어 — 현재 살아 있는 후보 집합 안에 후속 단어가 있는 것을 우선.
   ///
@@ -208,6 +229,7 @@ class KkeunmariEngine {
   static KkeunmariWord pickStart({
     LearnerLevel? maxLevel,
     List<KkeunmariWord>? source,
+    Set<String> preferredWords = const {},
   }) {
     final allowed = source ?? pool;
     final usedWords = <String>{};
@@ -217,6 +239,7 @@ class KkeunmariEngine {
       scopedCandidates,
       scoped,
       usedWords,
+      preferredWords: preferredWords,
     );
     if (scopedLive.isNotEmpty) {
       return scopedLive[_rng.nextInt(scopedLive.length)];
@@ -227,6 +250,7 @@ class KkeunmariEngine {
       allCandidates,
       allowed,
       usedWords,
+      preferredWords: preferredWords,
     );
     final choices = allLive.isNotEmpty
         ? allLive
