@@ -22,7 +22,7 @@ import '../services/account/account_ui_operations.dart';
 import '../services/account/cloud_backup_deletion.dart';
 import '../services/account/cloud_write_session.dart';
 import '../services/storage_service.dart';
-import '../services/course_progress_service.dart';
+import '../services/course_study_progress.dart';
 import '../services/gye_service.dart';
 import '../services/learning_data_export_service.dart';
 import '../data/learner_motivation.dart';
@@ -287,6 +287,7 @@ class _ProfileScreenState extends State<ProfileScreen>
     }
     final t = AppL10n.of(context);
     final current = _learningStartPoint;
+    final workbook = CourseStudyProgressStore();
     final selected = await showSoriDialog<LearnerLevel>(
       context: context,
       builder: (dialogContext) => SoriSimpleDialog(
@@ -313,10 +314,13 @@ class _ProfileScreenState extends State<ProfileScreen>
         ],
       ),
     );
-    if (selected == null || selected == current) {
+    if (selected == null || !mounted || !workbook.isCurrent) {
       return;
     }
-    if (!mounted) return;
+    if (selected == current && await workbook.hasChosenStartingLevel(selected)) {
+      return;
+    }
+    if (!mounted || !workbook.isCurrent) return;
     final confirmed = await showSoriDialog<bool>(
       context: context,
       builder: (dialogContext) => SoriDialog(
@@ -340,10 +344,7 @@ class _ProfileScreenState extends State<ProfileScreen>
       if (initializePlacement != null) {
         await initializePlacement(selected.code, syncBrowseLevel: false);
       } else {
-        await CourseProgressService.shared.initializeForPlacement(
-          selected.code,
-          syncBrowseLevel: false,
-        );
+        await workbook.changeStartingLevel(selected);
       }
     } catch (error, stackTrace) {
       debugPrint('Profile start-point change failed: $error\n$stackTrace');

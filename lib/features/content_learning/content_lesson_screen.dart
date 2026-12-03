@@ -19,7 +19,9 @@ import 'package:flutter/material.dart';
 
 import '../../l10n/generated/app_localizations.dart';
 import '../../motion/transitions.dart';
+import '../../screens/smalltalk_context_screen.dart';
 import '../../widgets/app_loading.dart';
+import '../../widgets/course_activity_detail.dart';
 import '../../models/scenario.dart';
 import '../../models/smalltalk.dart';
 import '../../models/smalltalk_context_case.dart';
@@ -1113,6 +1115,11 @@ class _ContentLessonScreenState extends State<ContentLessonScreen>
   }, completing: _isListening);
   Future<void> _replace(ContentLesson lesson, {bool review = false}) =>
       _run(() async {
+        final workbook = context
+            .findAncestorWidgetOfExactType<CourseActivityDetail>();
+        if (workbook != null && !workbook.lease.isCurrent) {
+          return;
+        }
         if (review) {
           await ContentLearningService.beginReview(
             lesson,
@@ -1122,21 +1129,47 @@ class _ContentLessonScreenState extends State<ContentLessonScreen>
           await ContentLearningService.startLesson(lesson, widget.scope);
         }
         _lifetime.assertCurrent();
-        if (!mounted) {
+        if (!mounted || (workbook != null && !workbook.lease.isCurrent)) {
           return;
         }
+        final next = ContentLessonScreen(
+          lesson: lesson,
+          scope: widget.scope,
+          reviewQueue: review ? widget.reviewQueue : const [],
+          mistakesOnly: widget.mistakesOnly,
+        );
         await Navigator.of(context).pushReplacement(
           SoriTransitions.page<void>(
-            (_) => ContentLessonScreen(
-              lesson: lesson,
-              scope: widget.scope,
-              reviewQueue: review ? widget.reviewQueue : const [],
-              mistakesOnly: widget.mistakesOnly,
-            ),
+            (_) => workbook?.withChild(next) ?? next,
             settings: const RouteSettings(name: '/content/lesson'),
           ),
         );
       });
+
+  void _openContext(SmalltalkContextCase contextCase) {
+    final request = SmalltalkContextRequest(
+      caseId: contextCase.id,
+      level: contextCase.level,
+    );
+    final workbook = context
+        .findAncestorWidgetOfExactType<CourseActivityDetail>();
+    if (workbook == null) {
+      Navigator.pushNamed(context, '/smalltalk/context', arguments: request);
+    } else if (workbook.lease.isCurrent) {
+      Navigator.push(
+        context,
+        SoriTransitions.page<void>(
+          (_) => workbook.withChild(
+            SmalltalkContextScreen(
+              request: request,
+              loadCases: () async => [contextCase],
+            ),
+          ),
+          settings: RouteSettings(name: '/smalltalk/context', arguments: request),
+        ),
+      );
+    }
+  }
 
   Widget _coachIntro(AppL10n t) {
     if (_isListening) {
@@ -1401,15 +1434,7 @@ class _ContentLessonScreenState extends State<ContentLessonScreen>
               key: const ValueKey('smalltalk-linked-context'),
               label: t.practiceToneTitle,
               fullWidth: true,
-              onTap: _busy
-                  ? null
-                  : () => Navigator.of(context).pushNamed(
-                      '/smalltalk/context',
-                      arguments: SmalltalkContextRequest(
-                        caseId: contextCase.id,
-                        level: contextCase.level,
-                      ),
-                    ),
+              onTap: _busy ? null : () => _openContext(contextCase),
             ),
           ],
         ],

@@ -77,9 +77,24 @@ class CourseStudyUnit {
       lesson = CurriculumText.fromJson(json['lesson'] as Map<String, dynamic>),
       lessonAudio = _rows(json['lessonAudio'], CourseStudyAudio.fromJson),
       reading = _rows(json['reading'], CourseStudyReading.fromJson),
+      wordExamples = (json['wordExamples'] as Map<String, dynamic>? ?? const {})
+          .map(
+            (word, labels) =>
+                MapEntry(word, Map<String, String>.from(labels as Map)),
+          ),
+      coreWords = _strings(json['coreWords']),
+      extensionWords = _strings(json['extensionWords']),
+      newLetters = _strings(json['newLetters']),
+      usageNote = json['usageNote'] == null
+          ? null
+          : CurriculumText.fromJson(json['usageNote'] as Map<String, dynamic>),
       sentenceGame = _rows(json['sentenceGame'], SatzSentence.fromJson),
       clozeGame = _rows(json['clozeGame'], ClozeItem.fromJson),
       legacyTaskIds = _strings(json['legacyTaskIds']),
+      objectivePractice = _rows(
+        json['objectivePractice'],
+        CourseStudyItem.fromJson,
+      ),
       items = _rows(json['items'], CourseStudyItem.fromJson);
 
   final String id;
@@ -87,9 +102,15 @@ class CourseStudyUnit {
   final CurriculumText lesson;
   final List<CourseStudyAudio> lessonAudio;
   final List<CourseStudyReading> reading;
+  final Map<String, Map<String, String>> wordExamples;
+  final List<String> coreWords;
+  final List<String> extensionWords;
+  final List<String> newLetters;
+  final CurriculumText? usageNote;
   final List<SatzSentence> sentenceGame;
   final List<ClozeItem> clozeGame;
   final List<String> legacyTaskIds;
+  final List<CourseStudyItem> objectivePractice;
   final List<CourseStudyItem> items;
 }
 
@@ -121,6 +142,7 @@ class CourseStudyAudio {
     this.speaker = '',
     this.voice = 'auto',
     this.pauseMs = 0,
+    this.rateMultiplier = 1,
   });
 
   factory CourseStudyAudio.fromJson(Map<String, dynamic> json) =>
@@ -129,12 +151,14 @@ class CourseStudyAudio {
         speaker: json['speaker'] as String? ?? '',
         voice: json['voice'] as String? ?? 'auto',
         pauseMs: json['pauseMs'] as int? ?? 0,
+        rateMultiplier: (json['rateMultiplier'] as num?)?.toDouble() ?? 1,
       );
 
   final String textKo;
   final String speaker;
   final String voice;
   final int pauseMs;
+  final double rateMultiplier;
 }
 
 class CourseStudyItem {

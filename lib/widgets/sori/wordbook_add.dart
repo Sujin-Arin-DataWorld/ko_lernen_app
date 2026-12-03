@@ -35,6 +35,8 @@ Future<WordbookAddResult> addToWordbook(
   String exampleDe = '',
   String exampleEn = '',
   String definitionKo = '',
+  String sourceUnitId = '',
+  String audioVoice = 'auto',
   String source = 'manual',
 }) {
   final t = AppL10n.of(context);
@@ -53,6 +55,8 @@ Future<WordbookAddResult> addToWordbook(
     exampleDe: exampleDe,
     exampleEn: exampleEn,
     definitionKo: definitionKo,
+    sourceUnitId: sourceUnitId,
+    audioVoice: audioVoice,
     source: source,
   );
 }
@@ -70,6 +74,8 @@ Future<WordbookAddResult> _addToWordbook({
   required String exampleDe,
   required String exampleEn,
   String exampleLanguage = '',
+  String sourceUnitId = '',
+  String audioVoice = 'auto',
   required String definitionKo,
   required String source,
 }) async {
@@ -87,6 +93,8 @@ Future<WordbookAddResult> _addToWordbook({
       exampleEn: exampleEn.trim(),
       exampleLanguage: exampleLanguage,
       definitionKo: definitionKo.trim(),
+      sourceUnitId: sourceUnitId,
+      audioVoice: audioVoice,
     ),
   );
 
@@ -213,6 +221,7 @@ class AddToWordbookButton extends StatefulWidget {
   /// [itemType]이 non-null일 때만 쓰인다. null이면 [korean]으로 대체한다.
   final String? itemId;
   final String? sourceUnitId;
+  final String audioVoice;
   final String? source;
 
   /// compact 아이콘 버튼의 접근성 이름/툴팁 override. null이면 기존과
@@ -238,6 +247,7 @@ class AddToWordbookButton extends StatefulWidget {
     this.itemType,
     this.itemId,
     this.sourceUnitId,
+    this.audioVoice = 'auto',
     this.source,
     this.semanticLabel,
   });
@@ -348,6 +358,8 @@ class _AddToWordbookButtonState extends State<AddToWordbookButton> {
       exampleKorean: widget.exampleKorean,
       exampleDe: widget.exampleDe,
       exampleEn: widget.exampleEn,
+      audioVoice: widget.audioVoice,
+      sourceUnitId: widget.source == 'course_word' ? widget.sourceUnitId ?? '' : '',
       source: widget.source ?? 'manual',
     );
   }
@@ -360,7 +372,8 @@ class _AddToWordbookButtonState extends State<AddToWordbookButton> {
     return ValueListenableBuilder<int>(
       valueListenable: CustomPackService.revision,
       builder: (context, _, __) {
-        final saved = CustomPackService.containsKorean(widget.korean);
+        final saved = CustomPackService.containsKorean(widget.korean,
+          sourceUnitId: widget.source == 'course_word' ? widget.sourceUnitId ?? '' : '');
         final icon = saved
             ? Icons.bookmark_rounded
             : Icons.bookmark_add_outlined;

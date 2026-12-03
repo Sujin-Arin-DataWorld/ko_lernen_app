@@ -329,6 +329,7 @@ listed dependency.
 | `/gye/hub` | `GyeTabScreen` / Custom | Retain approved compact landing | membership stream/chooser | R/D Gye landing | H / 2C |
 | `/gye` | `GyeScreen` / mixed | Preserve nested/member state; standard outer chrome | feed, promise, dedication | R/D Gye screen | H / 4C |
 | `/gye/members` | `GyeMembersScreen` / Std | Shared moderation form/dialog patterns | member roles/report service | D Gye members | H / 4C |
+| `/course/scenario` | `CourseScenarioScreen` / Study | Rehearse the introduced workbook situation | scoped unit ID, local response and replay | course_conversation_screens_test | H / 3C |
 | `/course/study` | `CourseStudyScreen` / Study | Resume the guided lesson or level checkpoint | per-account unit progress, checkpoint results and answer outcomes | course_study_screen_test, course_study_progress_test | H / 3C |
 | `/course/practice` | `CourseStudyScreen` / Study | Open practice for an eligible unit or show the practice library | unlocked units and practice outcomes | course_study_screen_test, course_unit_games_test | H / 3C |
 | `/course/free-practice` | `CourseStudyScreen` / Study | Browse and try any unit | optional practice keeps the learner’s guided position | course_study_screen_test, course_study_progress_test | H / 3C |
@@ -354,6 +355,7 @@ not disappear from phase review.
 | `ContentLearningLayout` | shared finite-step study body | Fill the actual viewport; balance body and bottom actions; scroll natural content at large text scales | DE/EN phone and landscape/portrait tablet geometry; 320x640 at 200% | 3C |
 | `SoriStageTodayScreen` | approved custom tab + golden | Preserve Today v2; shared chrome/state checks only | R/G/D Today | 2B |
 | `SoriStageCatalogScreen` | approved custom tab | Preserve 4:3 catalog and reward flow | R/D catalog | 2B |
+| `CourseListeningScreen`, `CoursePronunciationScreen`, `CourseSmalltalkScreen` | Unit-scoped activities | Choose a studied unit, practise its listening, speaking and response tasks | course_audio_activities_test, course_conversation_screens_test | Lernen |
 | `SoriFreeLearningScreen` | Lernen tool shelf | Opens the existing activities with the catalog owner and the existing browse-level preference | C5 catalog and activity routes | Lernen C |
 | `C5CatalogOverview` | Catalog-owned native C overview | Parent owns typed launch, lock/details, history and catalog toggle; overview binds native labels and 48dp actions without a new route or progress writer | C5 kernel/catalog capture and route regression | C5 native 2026-10-30 |
 | `SoriStageGyeScreen` | safe viewport + embedded Gye | Preserve chooser/membership behavior | R/D Gye | 2C |

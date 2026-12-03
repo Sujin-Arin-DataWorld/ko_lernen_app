@@ -63,10 +63,12 @@ class KkeunmariScreen extends StatefulWidget {
     this.dictionaryValidator,
     this.source,
     this.courseWordPractice = false,
+    this.courseArcade = false,
   }) : assert(!courseWordPractice || source != null);
 
   final VocabDeckSource? source;
   final bool courseWordPractice;
+  final bool courseArcade;
 
   /// Optional deterministic seam. Production keeps [KkeunmariEngine.load].
   final Future<List<KkeunmariWord>> Function()? poolLoader;
@@ -291,11 +293,13 @@ class _KkeunmariScreenState extends State<KkeunmariScreen>
     _ownsSpeech = true;
     final request = ++_speechRequest;
     unawaited(
-      SoriSpeech.speak(word).whenComplete(() {
-        if (request == _speechRequest) {
-          _ownsSpeech = false;
-        }
-      }),
+      SoriSpeech.speak(word, voice: widget.source?.voices[word]).whenComplete(
+        () {
+          if (request == _speechRequest) {
+            _ownsSpeech = false;
+          }
+        },
+      ),
     );
   }
 
@@ -362,8 +366,8 @@ class _KkeunmariScreenState extends State<KkeunmariScreen>
     }
     // M1: Vokabel-Keys laden → nur Kkeunmari-Wörter, die echte Vokabeln sind,
     // speisen das SRS (best-effort; Spiel läuft auch ohne).
-    if (widget.source == null &&
-        widget.poolLoader == null &&
+    if ((widget.courseArcade ||
+            (widget.source == null && widget.poolLoader == null)) &&
         _vocabKeys.isEmpty) {
       try {
         final vocab = await DataLoader.loadVocab();
@@ -951,6 +955,8 @@ class _KkeunmariScreenState extends State<KkeunmariScreen>
                     statusMessage: _errorMsg,
                     selectionHint: widget.source == null
                         ? null
+                        : widget.courseArcade
+                        ? t.courseStudyGames
                         : t.kkeunmariSelectionHint,
                     lastWordKey: _lastWordCardKey,
                     timerKey: _timerRowKey,
@@ -992,7 +998,11 @@ class _KkeunmariScreenState extends State<KkeunmariScreen>
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 if (widget.source != null) ...[
-                  Text(t.kkeunmariSelectionHint),
+                  Text(
+                    widget.courseArcade
+                        ? t.courseStudyGames
+                        : t.kkeunmariSelectionHint,
+                  ),
                   const SizedBox(height: Spacing.md),
                 ],
                 _ChainStrip(chain: _chain),

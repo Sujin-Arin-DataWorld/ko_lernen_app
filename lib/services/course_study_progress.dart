@@ -1,11 +1,13 @@
 import 'dart:convert';
 
 import 'package:crypto/crypto.dart';
+import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:shared_preferences_platform_interface/shared_preferences_platform_interface.dart';
 
 import '../models/course_mastery.dart';
 import '../models/course_study_catalog.dart';
+import '../models/learner_level.dart';
 import 'account/cloud_write_session.dart';
 import 'catalog_history_lease.dart';
 import 'course_progress_service.dart';
@@ -58,12 +60,13 @@ class _StudyRecord {
 }
 
 class CourseStudyProgress {
-  CourseStudyProgress._(this._catalog, this.legacy, this._now)
+  CourseStudyProgress._(this._catalog, this.legacy, this._now, this._startLevel)
     : _legacyPractice = legacy.relatedPractice(_catalog);
 
   final CourseStudyCatalog _catalog;
   final CourseStudyLegacy legacy;
   final DateTime _now;
+  final LearnerLevel? _startLevel;
   final Map<String, Set<String>> _legacyPractice;
   final _units = <String, _StudyRecord>{};
   final _gates = <String, _StudyRecord>{};
@@ -87,8 +90,12 @@ class CourseStudyProgress {
       Set.unmodifiable(_legacyPractice[unitId] ?? const <String>{});
 
   CourseStudyLevel? get _currentStage {
+    final start = _startLevel;
+    final firstStage = start == null || start == LearnerLevel.a1
+        ? (legacy.canStartAtL01 ? 'L01' : 'L00')
+        : 'L${(start.rank * 2 + 1).toString().padLeft(2, '0')}';
     for (final level in _catalog.levels) {
-      if (level.id == 'L00' && legacy.canStartAtL01) {
+      if (level.id.compareTo(firstStage) < 0) {
         continue;
       }
       if (!gateReviewed(level.id)) {
@@ -204,6 +211,8 @@ class CourseStudyProgress {
 /// The legacy, cloud-reconciled mastery graph remains the authority for its own
 /// evidence; it is projected on read and is never rewritten by this store.
 final class CourseStudyProgressStore {
+  static final _activityChanges = ValueNotifier<int>(0);
+  static ValueListenable<int> get activityChanges => _activityChanges;
   CourseStudyProgressStore({
     CatalogHistoryLease? lease,
     DateTime Function()? clock,
@@ -281,7 +290,15 @@ final class CourseStudyProgressStore {
       final prefs = await SharedPreferences.getInstance();
       final legacy = await _legacy();
       _assertCurrent();
-      final state = CourseStudyProgress._(catalog, legacy, _clock().toUtc());
+      final selected = await Storage.readWorkbookStartLevel(prefs, _startKey);
+      final state = CourseStudyProgress._(
+        catalog,
+        legacy,
+        _clock().toUtc(),
+        selected == legacy.course?.placementLevel
+            ? LearnerLevel.fromCode(selected)
+            : null,
+      );
       final key = _key;
       final raw = _unconfirmed.contains(key)
           ? (await readLegacyPreferencesNativeSnapshot(
@@ -294,6 +311,9 @@ final class CourseStudyProgressStore {
         state._read(raw);
       }
       if (change != null) {
+        final current = state.currentUnitId;
+        final introduced = current != null && state.introduced(current);
+        final story = state.storyCompleted;
         final before = state._encode();
         change(state);
         final after = state._encode();
@@ -318,6 +338,11 @@ final class CourseStudyProgressStore {
             _nativeWrite = null;
           }
           _assertCurrent();
+          if (current != state.currentUnitId ||
+              story != state.storyCompleted ||
+              (current != null && introduced != state.introduced(current))) {
+            _activityChanges.value++;
+          }
         }
       }
       return state;
@@ -340,6 +365,35 @@ final class CourseStudyProgressStore {
 
   Future<CourseStudyProgress> load(CourseStudyCatalog catalog) =>
       _access(catalog);
+
+  String get _startKey => '${_key}_start';
+
+  Future<bool> hasChosenStartingLevel(LearnerLevel level) async {
+    _assertCurrent();
+    final prefs = await SharedPreferences.getInstance();
+    final explicit = await Storage.readWorkbookStartLevel(prefs, _startKey);
+    _assertCurrent();
+    return explicit == level.code &&
+        Storage.dedicatedCoursePlacementLevelCode == level.code;
+  }
+
+  /// Settings and Profile explicitly move the path. Onboarding placement,
+  /// previous CEFR records and independent library filters grant no such move.
+  Future<void> changeStartingLevel(
+    LearnerLevel level, {
+    bool syncBrowseLevel = false,
+  }) async {
+    _assertCurrent();
+    await CourseProgressService.shared.initializeForPlacement(
+      level.code,
+      syncBrowseLevel: syncBrowseLevel,
+      preserveHistory: true,
+      workbookStartKey: _startKey,
+      assertCurrentWrite: _assertCurrent,
+    );
+    _assertCurrent();
+    _activityChanges.value++;
+  }
 
   Future<CourseStudyProgress> completeStory(
     CourseStudyCatalog catalog, {

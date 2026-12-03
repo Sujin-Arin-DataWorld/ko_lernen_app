@@ -197,7 +197,7 @@ class _CustomPackTypingScreenState extends State<CustomPackTypingScreen>
     if (speaker != null) {
       speaker(word.korean);
     } else {
-      TtsService.speak(word.korean);
+      TtsService.speak(word.korean, voice: word.audioVoice);
     }
   }
 

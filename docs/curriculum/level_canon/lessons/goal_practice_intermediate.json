@@ -1,0 +1,312 @@
+{
+  "L05.U03": [
+    {
+      "id": "L05.U03.objective1",
+      "kind": "selfCheck",
+      "skill": "speaking",
+      "role": "objective",
+      "prompt": {
+        "ko": "친구의 제안을 듣고 답하세요. 반말로 다른 시간을 제안하고, 만날 장소는 그대로인지 확인하세요.",
+        "de": "Hör dir den Vorschlag an. Schlag im vertrauten 반말 eine andere Uhrzeit vor und frag, ob der Treffpunkt gleich bleibt.",
+        "en": "Listen to your friend. Use casual Korean to suggest another time and check whether you’re still meeting in the same place."
+      },
+      "sourceKo": "약속 장소는 도서관 앞이에요. 세 시에는 수업이 아직 안 끝나요.",
+      "modelKo": "세 시는 수업 때문에 좀 어려워. 네 시에 보자. 도서관 앞에서 만나는 거 맞지?",
+      "feedback": {
+        "ko": "친구가 말한 세 시에 반응했나요? “네 시 어때?”처럼 시간을 바꾸고 “도서관 앞이지?”처럼 장소도 확인하면 돼요.",
+        "de": "Geh auf drei Uhr ein. Frag zum Beispiel „네 시 어때?“ und vergewissere dich mit „도서관 앞이지?“, dass ihr euch weiter vor der Bibliothek trefft.",
+        "en": "Respond to the suggestion of three o’clock. You can suggest a different time with 네 시 어때? 도서관 앞이지? checks the original meeting place."
+      },
+      "responseMode": "recorded",
+      "partnerAudio": [
+        {
+          "textKo": "그럼 세 시에 만나자.",
+          "speaker": "친구",
+          "voice": "female",
+          "pauseMs": 500
+        }
+      ]
+    }
+  ],
+  "L05.U04": [
+    {
+      "id": "L05.U04.objective1",
+      "kind": "selfCheck",
+      "skill": "speaking",
+      "role": "objective",
+      "prompt": {
+        "ko": "같이 사는 친구가 어떤 일을 맡을지 들어 보세요. 남은 일 중 하나는 내가 하겠다고 하고, 다른 하나는 친구에게 부탁하세요.",
+        "de": "Hör zu, welche Aufgabe die andere Person in eurer WG übernimmt. Übernimm selbst eine der übrigen Aufgaben und bitte die andere Person, die zweite Aufgabe zu übernehmen.",
+        "en": "Listen to what your roommate offers to do. Take one of the remaining jobs yourself and ask your roommate to do the other."
+      },
+      "sourceKo": "저녁에 해야 할 일: 설거지, 빨래 널기, 쓰레기 버리기",
+      "modelKo": "고마워. 그럼 빨래는 내가 널어 놓을게. 쓰레기도 좀 버려 줄래?",
+      "feedback": {
+        "ko": "설거지는 친구가 맡았어요. 남은 두 일을 같은 사람에게 다 맡기지 말고, 내가 할 일과 부탁할 일을 구별해 보세요.",
+        "de": "Das Spülen ist schon übernommen. Sag, welche der beiden übrigen Aufgaben du selbst machst, und bitte die andere Person, die zweite Aufgabe zu übernehmen.",
+        "en": "Your roommate has already offered to wash the dishes. Make clear which of the other jobs you’ll do and which you’re asking your roommate to do."
+      },
+      "responseMode": "recorded",
+      "partnerAudio": [
+        {
+          "textKo": "설거지는 내가 해 놓을게.",
+          "speaker": "친구",
+          "voice": "female",
+          "pauseMs": 500
+        }
+      ]
+    }
+  ],
+  "L05.U06": [
+    {
+      "id": "L05.U06.objective1",
+      "kind": "selfCheck",
+      "skill": "writing",
+      "role": "objective",
+      "prompt": {
+        "ko": "고객이 되어 답장을 쓰세요. 교환 대신 어떻게 처리하고 싶은지 밝히고, 원래 상자를 버린 상황에서 가능한 방법을 물으세요.",
+        "de": "Antworte als Kundin oder Kunde. Sag, was du jetzt anstelle eines Umtauschs möchtest, und frag nach einer Lösung, weil du den ursprünglichen Karton schon entsorgt hast.",
+        "en": "Reply as the customer. Say what you’d like to do instead of exchanging the shirt. You’ve thrown away the original box, so ask how you can send it back."
+      },
+      "sourceKo": "고객: 셔츠가 작아서 한 치수 큰 걸로 바꾸고 싶어요. 사흘 전에 받았고 가격표도 달려 있어요.\n판매자: 큰 치수는 다 팔렸어요. 반품하시면 환불해 드릴 수 있어요. 셔츠가 들어 있던 상자가 아직 있나요?",
+      "modelKo": "그럼 반품하고 환불받고 싶어요. 받았을 때 상자는 버렸는데 다른 상자에 넣어 보내도 될까요?",
+      "feedback": {
+        "ko": "큰 치수는 품절이에요. 환불을 원한다고 밝히고, 다른 포장으로 반품해도 되는지 판매자에게 확인하세요.",
+        "de": "Die größere Größe ist ausverkauft. Bitte um Erstattung und kläre mit dem Händler, ob du das Hemd in einem anderen Karton zurückschicken kannst.",
+        "en": "The larger size is sold out. Ask for a refund and check with the seller whether a different box is acceptable."
+      }
+    }
+  ],
+  "L05.U07": [
+    {
+      "id": "L05.U07.objective1",
+      "kind": "selfCheck",
+      "skill": "speaking",
+      "role": "objective",
+      "prompt": {
+        "ko": "다른 참가자들에게 짧은 음성 메시지를 남기세요. 무엇을 해냈는지, 어땠는지, 다음번에는 무엇을 바라는지 말하세요.",
+        "de": "Nimm eine kurze Nachricht für die Gruppe auf. Was hast du geschafft, wie ging es dir dabei und was wünschst du dir fürs nächste Mal?",
+        "en": "Record a short message for the other participants. Tell them what you managed to do, how it felt, and what you hope for next time."
+      },
+      "sourceKo": "걷기 챌린지 마지막 날이에요. 신청할 때 정한 목표를 떠올려 보세요.",
+      "modelKo": "사흘 동안 아침마다 걸었어요. 일찍 일어나기가 힘들기는 했지만 마지막 날엔 뿌듯했어요. 다음에는 집 앞 공원에서 같이 걸었으면 좋겠어요.",
+      "feedback": {
+        "ko": "걸은 날수 같은 결과, 내 느낌, 다음번 바람이 각각 들리는지 녹음을 다시 확인하세요.",
+        "de": "Hör dir deine Aufnahme an. Hört man, was du geschafft hast, wie es dir dabei ging und was du dir fürs nächste Mal wünschst?",
+        "en": "Listen back. Can you hear an achievement, a feeling about it, and a wish for next time?"
+      },
+      "responseMode": "recorded"
+    },
+    {
+      "id": "L05.U07.objective2",
+      "kind": "selfCheck",
+      "skill": "reading",
+      "role": "objective",
+      "prompt": {
+        "ko": "기록으로 확인할 수 있는 내용 두 가지와 참가자의 평가 한 가지를 구별해 적으세요. 각각 어느 글에서 읽었나요?",
+        "de": "Nenne zwei nachprüfbare Angaben und ein persönliches Urteil. Schreib dazu, ob sie aus der Meldung, der Ankündigung oder dem Erfahrungsbericht stammen.",
+        "en": "Identify two details that can be checked and one participant’s opinion. Name the source of each: the news report, the notice, or the review."
+      },
+      "sourceKo": "동네 소식 기사: 토요일 아침 주민 열두 명이 걷기 행사에 참가했다.\n행사 공지: 다음 모임은 일요일 오전 아홉 시에 시작합니다.\n참가자 후기: 코스가 짧아서 처음 걷는 사람에게 딱 좋았어요.",
+      "modelKo": "기사에는 토요일에 열두 명이 참가했다고 나와요. 다음 모임이 일요일 아홉 시라는 건 공지에 나온 일정이에요. 처음 걷는 사람에게 딱 좋다는 말은 후기를 쓴 사람의 평가예요.",
+      "feedback": {
+        "ko": "지난 행사 인원과 공지된 다음 일정은 기록에서 확인할 수 있어요. 누구에게 딱 좋은 코스인지는 참가자가 내린 판단이에요.",
+        "de": "Die Zahl der Teilnehmenden steht im Bericht, der angekündigte Termin in der Mitteilung. Für wen der Weg ideal ist, beurteilt die Person, die den Erfahrungsbericht geschrieben hat.",
+        "en": "The report gives an attendance figure. The notice gives a scheduled time. Calling the route ideal for beginners is the reviewer’s judgment."
+      }
+    }
+  ],
+  "L06.U01": [
+    {
+      "id": "L06.U01.objective1",
+      "role": "objective",
+      "kind": "selfCheck",
+      "skill": "speaking",
+      "responseMode": "recorded",
+      "prompt": {
+        "ko": "소피의 고민을 듣고 반말로 답하세요. 소피가 하고 싶은 일과 걱정하는 점을 짚은 뒤, 부담을 줄여 시작할 방법을 하나 제안하세요.",
+        "de": "Hör dir Sophies Sorge an und antworte im vertrauten 반말. Greif ihren Wunsch und ihre Befürchtung auf und schlag einen überschaubaren ersten Schritt vor.",
+        "en": "Listen to Sophie and reply in casual Korean. Acknowledge what she wants to do and what worries her, then suggest a manageable first step."
+      },
+      "sourceKo": "",
+      "modelKo": "그림을 가르쳐 보고 싶은데 수업 내내 한국어로 설명할 자신이 없는 거구나. 처음엔 아이 한 명이랑 해 보는 게 어때? 네가 먼저 그려서 보여 주면 설명도 조금 덜 해도 되잖아.",
+      "feedback": {
+        "ko": "원하는 일은 그림을 가르치는 것이고, 걱정은 수업 내내 한국어로 설명하는 거예요. 아이 수를 줄이거나 그림으로 먼저 보여 주는 등 그 부담을 덜어 주는 제안을 했나요?",
+        "de": "Sophie möchte Zeichnen unterrichten. Sie sorgt sich darum, die ganze Stunde auf Koreanisch erklären zu müssen. Passt dein Vorschlag dazu, etwa mit weniger Kindern anzufangen oder etwas vorzuzeichnen?",
+        "en": "Sophie wants to teach drawing. She’s worried about explaining everything in Korean for a whole lesson. Does your suggestion address that concern, for example by starting with fewer children or showing them how to draw something first?"
+      },
+      "partnerAudio": [
+        {
+          "textKo": "나 한국어로 동네 아이들한테 그림을 가르쳐 보고 싶어. 근데 수업 내내 한국어로 설명할 자신이 없어.",
+          "speaker": "소피",
+          "voice": "female",
+          "pauseMs": 500
+        }
+      ]
+    }
+  ],
+  "L06.U02": [
+    {
+      "id": "L06.U02.objective1",
+      "kind": "selfCheck",
+      "skill": "reading",
+      "role": "objective",
+      "prompt": {
+        "ko": "각 글의 요지를 한 문장씩 쓰세요. 설명에서는 순서가 중요한 까닭을, 안내에서는 바뀐 점을, 기사에서는 동네에 생긴 변화를 담으세요.",
+        "de": "Fasse jeden Text in einem Satz zusammen. Erkläre beim Rezept den Grund für die Reihenfolge, bei der Mitteilung die Änderung und bei der Meldung die Entwicklung im Viertel.",
+        "en": "Give the main point of each text in one sentence. Explain why the order matters in the recipe, what changed in the notice, and what development the news report describes."
+      },
+      "sourceKo": "요리 설명: 간장을 먼저 넣으면 양파가 익기 전에 간장이 탈 수 있다. 양파를 먼저 볶은 뒤 불을 줄이고 간장을 넣는다.\n요리 교실 안내: 이번 토요일 수업은 큰 조리실에서 합니다. 작은 조리실은 수도를 고치는 중입니다.\n동네 기사: 남은 반찬을 이웃과 나누는 가게가 지난달 초 세 곳에서 이달 초 여덟 곳으로 늘었다.",
+      "modelKo": "간장이 타지 않게 양파를 먼저 볶고, 불을 줄인 뒤 간장을 넣어요. 수도 수리 때문에 토요일 수업 장소가 큰 조리실로 바뀌었어요. 남는 반찬을 이웃과 나누는 가게가 늘었어요.",
+      "feedback": {
+        "ko": "재료 이름이나 숫자만 적으면 글의 요지를 알기 어려워요. 각각 조리 요령, 수업 장소 변경, 참여 가게 증가가 드러나야 해요.",
+        "de": "Einzelne Zutaten oder Zahlen reichen nicht. Die drei Kernaussagen betreffen das schonende Erhitzen der Sojasoße, den Raumwechsel und die wachsende Zahl beteiligter Läden.",
+        "en": "An ingredient or a number alone doesn’t state the main point. The texts explain a cooking technique, announce a change of room, and report a rise in the number of participating shops."
+      }
+    }
+  ],
+  "L06.U06": [
+    {
+      "id": "L06.U06.objective1",
+      "kind": "selfCheck",
+      "skill": "speaking",
+      "role": "objective",
+      "prompt": {
+        "ko": "나는 보통 어떻게 장을 보나요? 내 방법과 크리스티안의 방법을 비교해서 각각 좋은 점과 불편한 점을 말하세요. 같은 방법을 쓴다면 목록 없이 살 때와 비교하세요.",
+        "de": "Wie kaufst du normalerweise ein? Vergleiche deine Methode mit Christians und nenne bei beiden einen Vor- und einen Nachteil. Nutzt du selbst eine Liste, vergleiche den Einkauf mit und ohne Liste.",
+        "en": "How do you usually shop? Compare your method with Christian’s and give an advantage and a drawback for each. If you also make a list, compare shopping with and without one."
+      },
+      "sourceKo": "크리스티안은 냉장고 안을 보고 목록을 써서 장을 봤어요. 식비는 28만 원에서 24만 원으로 줄었지만 준비 시간이 더 들었어요.",
+      "modelKo": "저는 퇴근길에 그날 먹고 싶은 걸 사는 편이에요. 미리 준비할 필요는 없지만 집에 있는 것도 또 살 때가 있어요. 냉장고를 보고 목록을 쓰면 시간은 더 걸리는 반면 같은 걸 두 번 살 일이 줄어요.",
+      "feedback": {
+        "ko": "평소 내 습관이 무엇인지 먼저 밝히세요. 두 방법을 시간·비용·중복 구매처럼 구체적인 기준으로 비교했나요?",
+        "de": "Nenne zuerst deine Gewohnheit. Vergleiche dann beide Methoden an konkreten Punkten wie Zeitaufwand, Kosten oder Doppelkäufen.",
+        "en": "Start with your own habit. Compare both approaches on concrete points such as time, cost, or buying duplicates."
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L07.U05": [
+    {
+      "id": "L07.U05.objective1",
+      "kind": "selfCheck",
+      "skill": "reading",
+      "role": "objective",
+      "prompt": {
+        "ko": "기사와 칼럼에서 원인과 결과를 한 쌍씩 찾으세요. 기사에서 끝까지 원인을 밝히지 못한 일도 하나 적으세요.",
+        "de": "Nenne aus dem Bericht und der Kolumne je eine Ursache mit ihrer Folge. Bei welchem Vorfall bleibt der Grund im Bericht offen?",
+        "en": "Identify a cause and its effect in each text. Also name the event whose cause the news report leaves open."
+      },
+      "sourceKo": "행사 소식: 어제 열린 책 나눔 행사에서 접수가 십 분 늦어졌다. 비에 젖은 이름표를 다시 쓰는 데 시간이 걸렸다. 이름표가 바닥에 떨어진 경위는 확인되지 않았다.\n생활 칼럼: 접수를 기다리는 동안 가장 답답했던 건 얼마나 걸릴지 모른다는 점이었다. 내 옆에 있던 분은 소요 시간을 듣지 못해 결국 줄을 떠났다.",
+      "modelKo": "기사에서는 젖은 이름표를 다시 쓰느라 접수가 늦어졌어요. 이름표가 왜 떨어졌는지는 몰라요. 칼럼 속 참가자는 얼마나 기다려야 할지 몰라서 줄을 떠났어요.",
+      "feedback": {
+        "ko": "이름표를 다시 쓴 일은 지연의 확인된 원인이에요. 이름표가 떨어진 이유를 추측으로 채우지 마세요. 칼럼에서는 참가자가 예상 대기 시간을 듣지 못한 점과 줄을 떠난 행동을 연결하세요.",
+        "de": "Das Neuschreiben der Schilder erklärt die Verspätung. Warum sie herunterfielen, bleibt offen. In der Kolumne verlässt jemand die Schlange, weil die Person nicht erfahren hat, wie lange sie warten müsste.",
+        "en": "Rewriting the badges explains the delay. The report doesn’t say why they fell. In the column, the participant left the line because they hadn’t heard how long the wait would be."
+      }
+    }
+  ],
+  "L07.U07": [
+    {
+      "id": "L07.U07.objective1",
+      "kind": "selfCheck",
+      "skill": "speaking",
+      "role": "objective",
+      "prompt": {
+        "ko": "상대는 직접 본 일을 말하나요, 전해 들은 말을 하나요? 출처가 어디까지 확인되는지 말하고, 상대에게 직접 본 적이 있는지 물어보세요.",
+        "de": "Berichtet dein Gegenüber von einer eigenen Beobachtung oder gibt es Gehörtes weiter? Sag, was du über die Quelle weißt, und frag, ob dein Gegenüber die Schlange am Wochenende selbst gesehen hat.",
+        "en": "Is the other person describing something they saw or passing along something they heard? Say what you know about the source, then ask whether they’ve ever seen the line themselves."
+      },
+      "sourceKo": "모임에서 만난 분과 빵집에 갈지 정하는 중이에요. 상대방이 전하는 말을 들어 보세요.",
+      "modelKo": "주말에 줄이 길다는 얘기를 들으셨군요. 누가 처음 한 말인지는 아직 모르겠네요. 혹시 주말에 가서 직접 보셨어요?",
+      "feedback": {
+        "ko": "“길대요”에는 남에게서 들었다는 뜻이 담겨 있어요. 누가 처음 말했는지, 상대도 그 줄을 봤는지는 이 말만으로 알 수 없어요.",
+        "de": "길대요 kennzeichnet eine weitergegebene Aussage. Daraus geht weder hervor, von wem sie ursprünglich stammt, noch ob dein Gegenüber die Schlange auch selbst gesehen hat.",
+        "en": "길대요 marks a reported claim. It doesn’t identify the original source or tell you whether the other person has also seen the line."
+      },
+      "responseMode": "recorded",
+      "partnerAudio": [
+        {
+          "textKo": "그 빵집은 주말이면 줄이 길대요.",
+          "speaker": "모임 참가자",
+          "voice": "female",
+          "pauseMs": 500
+        }
+      ]
+    }
+  ],
+  "L08.U04": [
+    {
+      "id": "L08.U04.objective1",
+      "kind": "selfCheck",
+      "skill": "writing",
+      "role": "objective",
+      "prompt": {
+        "ko": "회의에 빠진 동료에게 인수인계 메시지를 쓰세요. 정류장 변경의 기간과 장소, 누가 언제 무엇을 하는지, 안내판에 종이를 넣은 뒤 확인할 점을 필요한 만큼 골라 전하세요.",
+        "de": "Schreib einer Person aus dem Team, die die Besprechung verpasst hat. Entnimm den drei Texten Ort und Dauer der Verlegung, die Zuständigkeiten und Fristen sowie den letzten Handgriff am Schaukasten.",
+        "en": "Write a handoff note for a coworker who missed the meeting. Explain where the bus stop will move and for how long, who will do what, and any deadlines the minutes give. Include what to check after putting the notice in the display case."
+      },
+      "sourceKo": "지역 뉴스: 토요일부터 시청 앞 정류장이 공사 때문에 한 달 동안 도서관 앞으로 옮겨진다.\n행사팀 회의록: 소피가 금요일 오후까지 참가자들에게 새 정류장을 알린다. 현우는 행사장 입구에 오는 길을 붙인다.\n안내판 사용 설명서: 종이를 넣으려면 위쪽 덮개를 연다. 종이를 끼운 뒤 덮개 양쪽이 닫혔는지 확인한다.",
+      "modelKo": "토요일부터 한 달간 시청 앞 대신 도서관 앞에서 내려야 해요. 소피 씨가 금요일 오후까지 참가자들에게 알리고, 현우 씨는 입구에 오는 길을 붙이기로 했어요. 안내판에 종이를 끼운 다음엔 위쪽 덮개 양쪽이 다 닫혔는지 확인해 주세요.",
+      "feedback": {
+        "ko": "뉴스의 기간과 장소, 회의록의 담당자와 정해진 기한, 설명서의 마지막 확인 절차를 구별하세요. 현우의 기한은 회의록에 없어요.",
+        "de": "Ort und Dauer stehen in der Meldung, Zuständigkeiten im Protokoll und der letzte Kontrollschritt in der Anleitung. Eine Frist für Hyeonu nennt das Protokoll nicht.",
+        "en": "The news report gives the location and duration, the minutes assign responsibilities, and the manual gives the final check. The minutes give no deadline for Hyeonu."
+      }
+    },
+    {
+      "id": "L08.U04.objective2",
+      "role": "objective",
+      "kind": "selfCheck",
+      "skill": "speaking",
+      "responseMode": "recorded",
+      "prompt": {
+        "ko": "소피가 되어 현우와 일정을 정하세요. 먼저 질문 수에 따라 언제까지 가능한지 두 가지 조건을 제시하세요. 현우가 선택하면 역할과 마감을 다시 확인하세요.",
+        "de": "Vereinbare als Sophie den Zeitplan mit Hyeonu. Sag zuerst, bis wann du drei Fragen und bis wann du fünf Fragen fertigstellen kannst. Bestätige nach seiner Entscheidung, wer was bis wann erledigt.",
+        "en": "As Sophie, agree on a schedule with Hyeonu. Give a deadline for each possible number of questions. After he chooses, confirm the responsibilities and the agreed deadline."
+      },
+      "sourceKo": "소피의 일정표\n설문 질문 세 개 작성: 목요일까지 가능\n설문 질문 다섯 개 작성: 금요일 오전까지 가능",
+      "modelKo": "첫 답: 세 문항이면 목요일까지 드릴 수 있어요. 다섯 문항이면 금요일 오전까지 시간이 필요해요.\n두 번째 답: 그럼 제가 질문 세 개를 목요일까지 드릴게요. 응답 정리는 현우 씨가 맡으시는 거죠?",
+      "feedback": {
+        "ko": "질문 수가 바뀌면 기한도 달라져요. 현우가 세 문항을 고른 뒤에는 목요일 마감을 확정하고, 질문 작성과 응답 정리를 누가 맡는지 확인하세요.",
+        "de": "Die Frist hängt von der Zahl der Fragen ab. Nachdem Hyeonu drei Fragen gewählt hat, bestätige Donnerstag als Termin und kläre, wer die Fragen formuliert und wer die Antworten zusammenstellt.",
+        "en": "The deadline depends on how many questions there are. Once Hyeonu chooses three, confirm Thursday and check who will draft the questions and who will compile the answers."
+      },
+      "partnerAudio": [
+        {
+          "textKo": "응답 정리는 제가 할게요. 질문은 목요일까지 받을 수 있을까요?",
+          "speaker": "현우",
+          "voice": "male",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "그럼 세 문항으로 정하죠.",
+          "speaker": "현우",
+          "voice": "male",
+          "pauseMs": 500
+        }
+      ]
+    }
+  ],
+  "L08.U05": [
+    {
+      "id": "L08.U05.objective1",
+      "kind": "selfCheck",
+      "skill": "speaking",
+      "role": "objective",
+      "prompt": {
+        "ko": "친구가 저장을 누르자마자 화면이 멈췄다고 해요. 어떤 문제인지 짚어 주고, 다시 열었을 때 글이 있는 경우와 없는 경우에 각각 어떻게 해야 하는지 설명하세요.",
+        "de": "Bei jemandem aus deinem Freundeskreis ist die App direkt nach dem Tippen auf „Speichern“ eingefroren. Beschreibe das Problem und erkläre anhand der Hilfe, was nach dem Neustart zu tun ist, je nachdem, ob der Entwurf noch da ist.",
+        "en": "Your friend says the app froze as soon as they tapped Save. Describe the problem and use the help text to explain what to do after reopening the app, both if the draft is there and if it’s missing."
+      },
+      "sourceKo": "앱 도움말: 저장 도중 화면이 멈추면 앱을 닫았다가 다시 열고 ‘임시 보관함’을 확인하세요. 글이 있으면 그 글을 열어 다시 저장하세요. 보관함에 글이 없으면 새 글을 쓰기 전에 고객센터에 문의하세요.",
+      "modelKo": "저장 버튼을 누르자마자 앱이 멈췄구나. 다시 열고 임시 보관함을 확인해 봐. 글이 있으면 열어서 다시 저장하고, 없으면 새로 쓰기 전에 고객센터에 물어봐.",
+      "feedback": {
+        "ko": "멈춘 시점과 해결 절차는 도움말에서 확인할 수 있지만 저장에 성공했는지는 아직 몰라요. 두 경우의 다음 행동을 따로 안내하세요.",
+        "de": "Zeitpunkt und empfohlene Schritte sind bekannt. Ob das Speichern geklappt hat, ist offen. Nenne für beide möglichen Fälle den passenden nächsten Schritt.",
+        "en": "You know when the app froze and what the help text recommends. You don’t yet know whether the draft was saved. Give a separate next step for each case."
+      },
+      "responseMode": "recorded"
+    }
+  ]
+}

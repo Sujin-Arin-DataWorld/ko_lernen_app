@@ -36,7 +36,7 @@ void main() {
     }
     expect(unresolved, isEmpty);
     expect(ambiguous, isEmpty);
-    expect(registered, hasLength(93));
+    expect(registered, hasLength(94));
     expect(registered.toSet(), hasLength(registered.length));
 
     final lock = File(_lockPath).readAsStringSync();
@@ -52,7 +52,7 @@ void main() {
       r'^\| `(/[^`]*)` \|',
       multiLine: true,
     ).allMatches(routeInventory).map((match) => match.group(1)!).toList();
-    expect(documented, hasLength(93));
+    expect(documented, hasLength(94));
     expect(documented.toSet(), hasLength(documented.length));
 
     registered.sort();
@@ -111,8 +111,8 @@ void main() {
       }
     }
 
-    expect(seen, hasLength(135));
-    expect(documented, hasLength(135));
+    expect(seen, hasLength(139));
+    expect(documented, hasLength(139));
     expect(seen.difference(documented), isEmpty);
     expect(documented.difference(seen), isEmpty);
   });

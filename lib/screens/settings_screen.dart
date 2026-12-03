@@ -47,6 +47,7 @@ import '../services/account/cloud_write_session.dart';
 import 'app_shell.dart';
 import '../services/cloud_sync.dart';
 import '../services/content_feedback_service.dart';
+import '../services/course_study_progress.dart';
 import '../services/course_progress_service.dart';
 import '../models/scenario.dart';
 import '../l10n/generated/app_localizations.dart';
@@ -1838,6 +1839,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
 
   Future<void> _showCourseStartDialog() async {
     final t = AppL10n.of(context);
+    final workbook = CourseStudyProgressStore();
     final current =
         LearnerLevel.fromCode(Storage.dedicatedCoursePlacementLevelCode) ??
         LearnerLevel.fromCode(Storage.userLevelCode) ??
@@ -1846,7 +1848,13 @@ class _SettingsScreenState extends State<SettingsScreen> {
       title: t.settingsCourseStartTitle,
       current: current,
     );
-    if (!mounted || picked == null || picked == current) {
+    if (!mounted || picked == null) {
+      return;
+    }
+    if (picked == current && await workbook.hasChosenStartingLevel(picked)) {
+      return;
+    }
+    if (!mounted || !workbook.isCurrent) {
       return;
     }
     final confirmed = await showSoriDialog<bool>(
@@ -1869,10 +1877,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
     if (confirmed != true) {
       return;
     }
-    await CourseProgressService.shared.initializeForPlacement(
-      picked.code,
-      syncBrowseLevel: false,
-    );
+    try {
+      await workbook.changeStartingLevel(picked);
+    } catch (_) {
+      if (mounted) {
+        soriToast(context, t.profileLearningStartPointChangeFailed);
+      }
+      return;
+    }
     if (mounted) {
       HapticService.selectionClick();
       setState(() {});
@@ -1904,8 +1916,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
       SoriTransitions.page<void>(
         (_) => PlacementDiagnosticScreen(
           onChooseLevel: (levelCode) async {
-            await CourseProgressService.shared.initializeForPlacement(
-              levelCode,
+            await CourseStudyProgressStore().changeStartingLevel(
+              LearnerLevel.fromCode(levelCode)!,
               // A diagnostic result is the one Settings action that moves both
               // the sequential course and the library filter. Commit both in
               // the course writer so a rejected preference write cannot leave

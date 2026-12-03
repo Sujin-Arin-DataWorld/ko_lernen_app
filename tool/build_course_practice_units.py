@@ -8,11 +8,11 @@ from pathlib import Path
 from zlib import crc32
 
 if __package__:
-    from .build_course_levels import reading_model_text
+    from .build_course_levels import choice_prompt, reading_model_text
     from .course_sentence_games import unit_cloze, unit_sentences
     from .generate_tts import auto_voice
 else:
-    from build_course_levels import reading_model_text
+    from build_course_levels import choice_prompt, reading_model_text
     from course_sentence_games import unit_cloze, unit_sentences
     from generate_tts import auto_voice
 
@@ -146,10 +146,8 @@ def regular_items(unit, row):
         production_clips = {"audio": selected} if selected else {}
     model = recall["sampleAnswerKo"]
     # The manuscript asks an open question. Here the learner selects a reply to it.
-    prompt = {lang: re.sub(r"^(대본을 가리고 들으세요\. |Hör zu, ohne das Skript mitzulesen\. |Listen without looking at the script\. )",
-                           "", text) for lang, text in recall["prompt"].items()}
     return [
-        item(uid + ".recall", "choice", recall["skill"], {**prompt, **recall.get("choicePrompt", {})},
+        item(uid + ".recall", "choice", recall["skill"], choice_prompt(recall),
              stimulus, model, recall["feedback"], **response_choices(uid, model, row), **clips),
         item(uid + ".transfer", "selfCheck", production["skill"], production["prompt"],
              # L06.U02 explicitly asks learners to recall the sequence without subtitles.
@@ -411,7 +409,7 @@ def attach_intro_reading(intro, levels):
                 voices.setdefault(line["textKo"], set()).add(line["voice"])
     for cards in read_json(DATA / "course_practice_words.json").values():
         for card in cards:
-            voices.setdefault(card["ko"], set()).add(auto_voice(card["ko"]))
+            voices.setdefault(card["ko"], set()).add(card.get("voice") or auto_voice(card["ko"]))
 
     for unit, manuscript in zip(levels[0]["units"], intro["units"], strict=True):
         assert unit["id"] == manuscript["id"]
@@ -432,6 +430,28 @@ def build():
     intro = read_json(DATA / "hangul_l00.json")
     instructions = editorial_rows("practice_instruction.psv")
     distractors = editorial_rows("recall_distractors.psv")
+    examples = {}
+    evidence_file = LESSONS.parent / "validation/game_words.tsv"
+    with evidence_file.open(encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream, delimiter="\t"):
+            examples.setdefault(row["unit_id"], {})[row["ko"]] = {
+                "form": row["attested_form"], "de": row["quote_de_ui"], "en": row["quote_en_ui"]}
+    objectives = {}
+    for path in sorted(LESSONS.glob("goal_practice_*.json")):
+        for unit_id, items in read_json(path).items():
+            if not items or any(
+                task["role"] != "objective" or not task["id"].startswith(unit_id + ".") for task in items
+            ):
+                raise ValueError(f"{path.name}: invalid objective tasks for {unit_id}")
+            merged = objectives.setdefault(unit_id, [])
+            merged.extend(items)
+            if len({item["id"] for item in merged}) != len(merged):
+                raise ValueError(f"{path.name}: duplicate objective task ID for {unit_id}")
+    allocations = {}
+    with (LESSONS.parent / "unit_vocab_allocation.csv").open(encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream):
+            field = {"핵심": "coreWords", "확장": "extensionWords"}[row["role"]]
+            allocations.setdefault(row["unit_id"], {}).setdefault(field, []).append(row["word"])
     levels = []
     for level in canon["levels"]:
         lid, label = level["id"], level["display"]
@@ -441,12 +461,26 @@ def build():
             uid = unit["id"]
             out = {k: unit[k] for k in ("id", "titleKo", "missionKo")}
             out["legacyTaskIds"] = unit["taskIds"]
+            out["wordExamples"] = examples.pop(uid)
+            if uid == "L01.U01":
+                # Both lines are introduced in the meeting before opening the word web.
+                for word, phrase in {
+                    "이름": tr("이름이 뭐예요?", "Wie heißen Sie?", "What’s your name?"),
+                    "학생": tr("학생이에요.", "Ich studiere.", "I’m a student."),
+                }.items():
+                    out["wordExamples"][word].update(
+                        phrase=phrase["ko"], phraseDe=phrase["de"], phraseEn=phrase["en"])
+            if uid in objectives:
+                out["objectivePractice"] = objectives.pop(uid)
             if introductory:
                 source = intro["units"][index]
                 assert source["id"] == uid
                 out.update(intro_unit(unit, source, index))
+                out["newLetters"] = source["newLetters"]
             else:
                 instruction = instructions.pop(uid)
+                out.update(allocations.pop(uid))
+                out["usageNote"] = {lang: instruction["note_" + lang] for lang in LANGUAGES}
                 out["title"] = tr(unit["titleKo"], instruction["title_de"], instruction["title_en"])
                 out["lesson"], out["lessonAudio"] = regular_lesson(unit, instruction)
                 out["sentenceGame"] = unit_sentences(unit)
@@ -471,7 +505,7 @@ def build():
             task["role"] = "gate"
         levels.append({"id": lid, "display": label, "title": title, "units": units,
                        "gate": {"id": level["gate"]["id"], "items": gate}})
-    if instructions or distractors:
+    if instructions or distractors or allocations or examples or objectives:
         raise ValueError("An authored unit has no matching curriculum unit")
     attach_intro_reading(intro, levels)
     copy = read_json(LESSONS / "practice_item_copy.json")

@@ -210,6 +210,13 @@ def check_exercise(item, skills, uid):
         raise ValueError(f"{uid}: incomplete exercise")
 
 
+def choice_prompt(check):
+    # The manuscript can override individual languages for the multiple-choice version.
+    skip = r"^(대본을 가리고 들으세요\. |Hör zu, ohne das Skript mitzulesen\. |Listen without looking at the script\. )"
+    prompt = {lang: re.sub(skip, "", text) for lang, text in check["prompt"].items()}
+    return {**prompt, **check.get("choicePrompt", {})}
+
+
 def attach_manuscripts(levels):
     samples = read_json(CANON / "mission_check_samples.json")
     new = manuscripts("mission")
@@ -236,6 +243,8 @@ def attach_manuscripts(levels):
                     item = sample[direction]
                     check_exercise(item, skills, uid)
                     checks[direction] = {"status": "manuscript", **item}
+                    if "choicePrompt" in item:
+                        checks[direction]["choicePrompt"] = choice_prompt(item)
             unit.update(missionChecks=checks, status="manuscript")
         gate = gates.pop(lid)
         if not gate["items"]:

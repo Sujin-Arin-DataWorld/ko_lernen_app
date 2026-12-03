@@ -197,12 +197,16 @@ class CourseProgressService {
     bool syncBrowseLevel = false,
     bool preserveHistory = false,
     String? expectedGeneration,
+    void Function()? assertCurrentWrite,
+    String? workbookStartKey,
   }) => _serialized(
     (service) => service.initializeForPlacement(
       levelCode,
       syncBrowseLevel: syncBrowseLevel,
       preserveHistory: preserveHistory,
       expectedGeneration: expectedGeneration,
+      assertCurrentWrite: assertCurrentWrite,
+      workbookStartKey: workbookStartKey,
     ),
   );
 

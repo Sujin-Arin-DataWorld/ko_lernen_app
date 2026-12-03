@@ -445,7 +445,7 @@ class _CustomPackQuizScreenState extends State<CustomPackQuizScreen>
             _ownsSpeech = true;
             final request = ++_speechRequest;
             unawaited(
-              TtsService.speak(word.korean).whenComplete(() {
+              TtsService.speak(word.korean, voice: word.audioVoice).whenComplete(() {
                 if (request == _speechRequest) {
                   _ownsSpeech = false;
                 }

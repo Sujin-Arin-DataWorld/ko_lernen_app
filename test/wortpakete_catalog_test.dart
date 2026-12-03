@@ -13,6 +13,7 @@ import 'package:ko_lernen_app/l10n/generated/app_localizations.dart';
 import 'package:ko_lernen_app/main.dart';
 import 'package:ko_lernen_app/models/learner_level.dart';
 import 'package:ko_lernen_app/models/pack_progress.dart';
+import 'package:ko_lernen_app/services/course_activity_scope.dart';
 import 'package:ko_lernen_app/services/course_mission_navigation.dart';
 import 'package:ko_lernen_app/screens/vocab_packs_screen.dart';
 import 'package:ko_lernen_app/screens/vocab_pack_screen.dart';
@@ -222,7 +223,7 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('production /vocab route opens the real pack player', (
+  testWidgets('production /vocab free practice opens the real pack player', (
     tester,
   ) async {
     tester.view.physicalSize = _captureSize;
@@ -250,7 +251,7 @@ void main() {
       await tester.pump(const Duration(milliseconds: 100));
     }
     final nav = tester.state<NavigatorState>(find.byType(Navigator).first);
-    nav.pushNamed('/vocab');
+    nav.pushNamed('/vocab', arguments: CourseActivityMode.free);
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 500));
     final l10n = AppL10n.of(tester.element(find.byType(VocabPacksScreen)));

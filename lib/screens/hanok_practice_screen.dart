@@ -1,12 +1,16 @@
 import 'package:flutter/material.dart';
+
 import '../widgets/practice_magic.dart';
+
 import 'package:intl/intl.dart';
+
 import '../l10n/generated/app_localizations.dart';
 import '../models/practice_history.dart';
 import '../models/smalltalk_context_case.dart';
 import '../models/silben_puzzle.dart';
 import '../models/silben_practice.dart';
 import '../services/practice_history_store.dart';
+import '../services/course_crosswords.dart';
 import '../services/smalltalk_context_catalog.dart';
 import '../services/silben_puzzle_loader.dart';
 import '../widgets/app_loading.dart';
@@ -30,6 +34,7 @@ class _HanokPracticeScreenState extends State<HanokPracticeScreen> {
   final _session = PracticeHistoryStore.session();
   List<SmalltalkContextCase> _cases = [];
   Map<String, List<SilbenPuzzle>> _puzzles = {};
+  Map<String, SilbenPuzzle> _coursePuzzles = {};
   bool _loading = true, _failed = false;
   @override
   void initState() {
@@ -51,10 +56,16 @@ class _HanokPracticeScreenState extends State<HanokPracticeScreen> {
         SilbenPuzzleLoader.load(),
       ]);
       await PracticeHistoryStore.refresh();
+      final coursePuzzles = await loadCourseCrosswordHistory(
+        PracticeHistoryStore.load().items
+            .where((item) => item.source.kind == PracticeKind.silben)
+            .map((item) => item.source.id),
+      );
       if (!mounted || !_session.isCurrent) {
         return;
       }
       setState(() {
+        _coursePuzzles = coursePuzzles;
         _cases = results[0] as List<SmalltalkContextCase>;
         _puzzles = results[1] as Map<String, List<SilbenPuzzle>>;
         _loading = false;
@@ -69,9 +80,9 @@ class _HanokPracticeScreenState extends State<HanokPracticeScreen> {
     }
   }
 
-  String _date(DateTime at) => DateFormat.yMMMd(
-    Localizations.localeOf(context).languageCode,
-  ).format(at.toLocal());
+  String _date(DateTime at) =>
+      DateFormat.yMMMd(Localizations.localeOf(context).languageCode)
+          .format(at.toLocal());
   Widget _item(PracticeItem item, AppL10n t) {
     final lang = Localizations.localeOf(context).languageCode;
     final source = item.source;
@@ -79,6 +90,7 @@ class _HanokPracticeScreenState extends State<HanokPracticeScreen> {
         .where((c) => c.id == source.id && c.revision == source.revision)
         .firstOrNull;
     final puzzle =
+        _coursePuzzles[source.id] ??
         (_puzzles[source.level.toUpperCase()] ?? const <SilbenPuzzle>[])
             .where((p) => p.id == source.id)
             .firstOrNull;
@@ -253,9 +265,9 @@ class _HanokPracticeScreenState extends State<HanokPracticeScreen> {
                       PracticeRaisedAction(
                         child: SoriButton.outlined(
                           label: t.practiceHistoryStart,
-                          onTap: () => Navigator.of(
-                            context,
-                          ).pushNamed('/smalltalk/context'),
+                          onTap: () =>
+                              Navigator.of(context)
+                                  .pushNamed('/smalltalk/context'),
                         ),
                       ),
                     ] else

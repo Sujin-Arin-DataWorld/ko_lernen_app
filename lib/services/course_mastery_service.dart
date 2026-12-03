@@ -588,7 +588,10 @@ class CourseMasteryService {
     bool syncBrowseLevel = false,
     bool preserveHistory = false,
     String? expectedGeneration,
+    void Function()? assertCurrentWrite,
+    String? workbookStartKey,
   }) async {
+    assertCurrentWrite?.call();
     _ensureCatalogUsable();
     await confirmDurableState();
     if (expectedGeneration != null &&
@@ -659,9 +662,11 @@ class CourseMasteryService {
       nextSnapshot,
       mirrorLegacyUserLevel: true,
       browseLevelCode: syncBrowseLevel ? level : null,
+      workbookStartKey: workbookStartKey,
       assertCurrentWrite: expectedGeneration == null
-          ? null
+          ? assertCurrentWrite
           : () {
+              assertCurrentWrite?.call();
               if (Storage.courseMasterySnapshotRawJson != expectedGeneration) {
                 throw const LocalReconciliationGenerationConflict();
               }
@@ -2057,6 +2062,7 @@ class CourseMasteryService {
     CourseMasterySnapshot snapshot, {
     required bool mirrorLegacyUserLevel,
     String? browseLevelCode,
+    String? workbookStartKey,
     void Function()? assertCurrentWrite,
   }) async {
     _ensureCatalogUsable();
@@ -2066,6 +2072,7 @@ class CourseMasteryService {
         canonicalSnapshotJson: jsonEncode(snapshot.toJson()),
         placementLevelCode: snapshot.placementLevel,
         browseLevelCode: browseLevelCode,
+        workbookStartKey: workbookStartKey,
         currentCourseUnitId: snapshot.currentCourseUnitId,
         mirrorLegacyUserLevel: mirrorLegacyUserLevel,
         preferences: snapshotPreferences,
