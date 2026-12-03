@@ -31944,7 +31944,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a1_city_services_2026_1",
         "sourceVocabId": "vocab_a1_0416",
-        "sourceVocabFingerprintSha256": "9fe7e826d1c169447cf45b6580ab8e351940797b44549cd5972699ae16e63141",
+        "sourceVocabFingerprintSha256": "e9b7c7f4f1b2f7af28f69aa49d5822715d62848021583247ee9f653fea05f118",
         "level": "a1",
         "canDoSegmentId": "segment_a1_06_transport_directions",
         "courseUnitId": "a1_06_transport_directions"
@@ -33253,7 +33253,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a1_months_1",
         "sourceVocabId": "vocab_a1_0532",
-        "sourceVocabFingerprintSha256": "56ee444524bfb1c59ded929b59733a343a0f1a61b0f778b3646e88ee945ed06f",
+        "sourceVocabFingerprintSha256": "c73741743f3f689740a9a3f291de3e77a89d10e0e631089bed7f640f9db9bb33",
         "level": "a1",
         "canDoSegmentId": "segment_a1_05_numbers_time",
         "courseUnitId": "a1_05_numbers_time"
@@ -40150,7 +40150,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a1_months_1",
         "sourceVocabId": "vocab_a1_0532",
-        "sourceVocabFingerprintSha256": "56ee444524bfb1c59ded929b59733a343a0f1a61b0f778b3646e88ee945ed06f",
+        "sourceVocabFingerprintSha256": "c73741743f3f689740a9a3f291de3e77a89d10e0e631089bed7f640f9db9bb33",
         "level": "a1",
         "canDoSegmentId": "segment_a1_05_numbers_time",
         "courseUnitId": "a1_05_numbers_time"
@@ -43934,7 +43934,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_partner_chuseok_basic_1",
         "sourceVocabId": "vocab_a1_0274",
-        "sourceVocabFingerprintSha256": "c7ef87df8919588981818d10d48975ee0b6cca33b6c150154ebdd3ff3156637a",
+        "sourceVocabFingerprintSha256": "2135aaae58903561f7644a6540904127661f2a0cfb667f4e743bd0665ae9c464",
         "level": "a2",
         "canDoSegmentId": "segment_a2_running_late",
         "courseUnitId": "a2_03_chat_relationships"
@@ -48972,7 +48972,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_nature_2",
         "sourceVocabId": "vocab_a2_0784",
-        "sourceVocabFingerprintSha256": "551af0c755b27766be9d1caec843d4d44fbd41744f1617010e7a5127f50882bf",
+        "sourceVocabFingerprintSha256": "72152176d72eb809fe0754d4157a749a58ef2a70e70af93ad394d68b5b5c5dba",
         "level": "a2",
         "canDoSegmentId": "segment_a2_running_late",
         "courseUnitId": "a2_03_chat_relationships"
@@ -49742,7 +49742,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_partner_chuseok_basic_1",
         "sourceVocabId": "vocab_a1_0274",
-        "sourceVocabFingerprintSha256": "c7ef87df8919588981818d10d48975ee0b6cca33b6c150154ebdd3ff3156637a",
+        "sourceVocabFingerprintSha256": "2135aaae58903561f7644a6540904127661f2a0cfb667f4e743bd0665ae9c464",
         "level": "a2",
         "canDoSegmentId": "segment_a2_running_late",
         "courseUnitId": "a2_03_chat_relationships"
@@ -57607,7 +57607,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "a2_nature_2",
         "sourceVocabId": "vocab_a2_0784",
-        "sourceVocabFingerprintSha256": "551af0c755b27766be9d1caec843d4d44fbd41744f1617010e7a5127f50882bf",
+        "sourceVocabFingerprintSha256": "72152176d72eb809fe0754d4157a749a58ef2a70e70af93ad394d68b5b5c5dba",
         "level": "a2",
         "canDoSegmentId": "segment_a2_running_late",
         "courseUnitId": "a2_03_chat_relationships"
@@ -67694,7 +67694,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b1_health_education",
         "sourceVocabId": "vocab_b1_0034",
-        "sourceVocabFingerprintSha256": "685c38525f765857cf1dc06634eebc29e8ebddf4abc527d9b089c460d0904f41",
+        "sourceVocabFingerprintSha256": "0defdfa5b738f9c156f3754170e8c21df4657efb1190e3ca0dafca1beb67d6e5",
         "level": "b1",
         "canDoSegmentId": "segment_b1_delivery_resolution",
         "courseUnitId": "b1_05_complaint_resolution"
@@ -68651,7 +68651,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b1_health_hospital_1",
         "sourceVocabId": "vocab_b1_0160",
-        "sourceVocabFingerprintSha256": "e87c9a4ebb030c6b711a0e39d22540bb7fefdc121ba95e765aa5b0759104ef26",
+        "sourceVocabFingerprintSha256": "e5733fb484eef885e9f0f1b15ae7c89db3d06c6f298adda49b27521927a7c1e4",
         "level": "b1",
         "canDoSegmentId": "segment_b1_safety_health_concern",
         "courseUnitId": "b1_05_complaint_resolution"
@@ -71357,7 +71357,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b2_collaborative_feedback_1",
         "sourceVocabId": "vocab_b2_0276",
-        "sourceVocabFingerprintSha256": "90ba364a59b53af5a5231e905b4bd914ac15c9769995e77d10376171d1dbf32a",
+        "sourceVocabFingerprintSha256": "9cba6d963915c8026e66c204ba32d466f0171da323754241072e7fcc32f4c27d",
         "level": "b2",
         "canDoSegmentId": "segment_b2_collaborative_feedback",
         "courseUnitId": "b2_02_professional_opinion"
@@ -75559,7 +75559,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b2_collaborative_feedback_1",
         "sourceVocabId": "vocab_b2_0276",
-        "sourceVocabFingerprintSha256": "90ba364a59b53af5a5231e905b4bd914ac15c9769995e77d10376171d1dbf32a",
+        "sourceVocabFingerprintSha256": "9cba6d963915c8026e66c204ba32d466f0171da323754241072e7fcc32f4c27d",
         "level": "b2",
         "canDoSegmentId": "segment_b2_collaborative_feedback",
         "courseUnitId": "b2_02_professional_opinion"
@@ -78342,7 +78342,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b2_society_1",
         "sourceVocabId": "vocab_b2_0036",
-        "sourceVocabFingerprintSha256": "0209d8686fac802153592700578d9b67d76c12ad957bda9688fb6916d4abb5b9",
+        "sourceVocabFingerprintSha256": "098387cc61a9bdc1bf94378e0586a79d0932893159a1d982cd84a5268a1e75a8",
         "level": "b2",
         "canDoSegmentId": "segment_b2_societal_evidence_argument",
         "courseUnitId": "b2_02_professional_opinion"
@@ -79387,7 +79387,7 @@
         "sourceKind": "vocabPack",
         "sourceId": "b2_thinking_verbs_1",
         "sourceVocabId": "vocab_b2_0185",
-        "sourceVocabFingerprintSha256": "38396b2f4d988348cba9e0a55b7e827e45b6f56e7bd6f876978e801ef9185a82",
+        "sourceVocabFingerprintSha256": "03e9d8146bd419bd5618f9beb242552816e5b981397516f5eb0597bfca57e142",
         "level": "b2",
         "canDoSegmentId": "segment_b2_formal_soft_reformulation",
         "courseUnitId": "b2_06_advanced_capstone"

@@ -898,7 +898,6 @@ class _VocabPackScreenState extends State<VocabPackScreen>
   /// 4지선다 옵션 생성 — 정답 + 같은 품사·레벨 우선 3 distractor
   /// (계층 폴백은 `quiz_distractor_service.dart`).
   void _prepareNextQuestion() {
-    debugPrint("PROBE prepare $_presentation");
     _presentation++;
     final cur = _currentQuiz;
     if (cur == null) return;
@@ -953,7 +952,6 @@ class _VocabPackScreenState extends State<VocabPackScreen>
   }
 
   Future<void> _selectChoice(int i, int presentation) async {
-    debugPrint("PROBE select $i p=$presentation now=$_presentation ok=$studyEvidenceAcceptsInput locked=$_choiceLocked fin=$_finishing");
     if (!studyEvidenceAcceptsInput ||
         presentation != _presentation ||
         _choiceLocked ||
@@ -1811,7 +1809,6 @@ class _VocabPackScreenState extends State<VocabPackScreen>
   }
 
   Widget _buildQuiz(AppL10n t) {
-    debugPrint("PROBE build $_presentation idx=$_selectedChoice locked=$_choiceLocked");
     final presentation = _presentation;
     final cur = _currentQuiz;
     final choices = _choices;

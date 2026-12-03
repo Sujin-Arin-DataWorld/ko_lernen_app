@@ -44,6 +44,25 @@ SEED = 20260811
 # crossings are fixed (색조, 보고문, 유형). This only affects distractor tiles.
 AMBIGUOUS_SPARES = {"색깔": "조", "보고서": "문", "전형": "유"}
 
+# Course headwords have since expanded to phrases. Keep these noun clues for
+# their existing crossword placements.
+RETAINED_NOUN_CLUES = {
+    "신고": {
+        "german": "Meldung",
+        "english": "report",
+        "exampleKo": "신고 처리 기한을 화면에 적어 두면 신뢰가 생깁니다.",
+        "exampleDe": "Steht die Bearbeitungsfrist für Meldungen auf dem Bildschirm, entsteht Vertrauen.",
+        "exampleEn": "Putting the handling deadline for reports on screen builds trust."
+    },
+    "제재": {
+        "german": "Sanktion",
+        "english": "sanction",
+        "exampleKo": "제재 근거를 사후에 붙이는 관행이 문제입니다.",
+        "exampleDe": "Problematisch ist die Praxis, die Grundlage der Sanktion nachträglich zu ergänzen.",
+        "exampleEn": "The practice of attaching the basis for a sanction after the fact is the problem."
+    }
+}
+
 
 def is_pure_hangul(w):
     return 2 <= len(w) <= 3 and all("가" <= c <= "힣" for c in w)
@@ -105,12 +124,8 @@ def refresh_existing_copy(existing_levels, by_level):
                 source = by_answer.get(word["answer"]) or all_sources.get(
                     word["answer"]
                 )
-                # These standalone nouns remain in approved grids after the
-                # vocabulary course expanded their headwords to phrases.
-                if source is None and word["answer"] in {"신고", "제재"}:
-                    if all(word.get(k) for k in ("german", "english", "exampleKo", "exampleDe", "exampleEn")):
-                        refreshed_words.append(dict(word))
-                        continue
+                if source is None:
+                    source = RETAINED_NOUN_CLUES.get(word["answer"])
                 if source is None:
                     raise ValueError(
                         f"{level}:{puzzle.get('id')}: missing source {word['answer']!r}"
@@ -119,7 +134,7 @@ def refresh_existing_copy(existing_levels, by_level):
                 refreshed_word.update(
                     german=source["german"],
                     english=source["english"],
-                    exampleKo=mask_example(source["exampleKo"], source["answer"]),
+                    exampleKo=mask_example(source["exampleKo"], word["answer"]),
                     exampleDe=source["exampleDe"],
                     exampleEn=source["exampleEn"],
                 )

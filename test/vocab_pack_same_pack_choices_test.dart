@@ -11,6 +11,7 @@ import 'package:ko_lernen_app/models/vocab.dart';
 import 'package:ko_lernen_app/models/vocab_pack.dart';
 import 'package:ko_lernen_app/screens/vocab_pack_screen.dart';
 import 'package:ko_lernen_app/services/storage_service.dart';
+import 'package:ko_lernen_app/services/curriculum_catalog.dart';
 import 'package:ko_lernen_app/theme.dart';
 import 'package:ko_lernen_app/widgets/flip_card.dart';
 import 'package:ko_lernen_app/widgets/sori/quiz_choice.dart';
@@ -79,6 +80,7 @@ void main() {
       localizationsDelegates: AppL10n.localizationsDelegates,
       home: game,
     );
+    await tester.runAsync(CurriculumCatalog.load);
     await tester.pumpWidget(host('de'));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 300));
@@ -117,7 +119,13 @@ void main() {
     expect(english.every((choice) => choice.text.startsWith('EN-')), isTrue);
     final answer = english.singleWhere((choice) => choice.isCorrect);
     answer.onSelected!();
-    await tester.pump();
+    for (var i = 0; i < 10; i++) {
+      await tester.pump(const Duration(milliseconds: 25));
+      if (tester
+          .widgetList<QuizChoice>(find.byType(QuizChoice))
+          .any((c) => c.isSelected))
+        break;
+    }
     expect(
       tester
           .widgetList<QuizChoice>(find.byType(QuizChoice))

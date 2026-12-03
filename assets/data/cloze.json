@@ -32088,9 +32088,9 @@
       "de": "Wie viele Hunde gibt es?",
       "en": "How many dogs are there?",
       "distractors": [
-        "신문이",
-        "학생증이",
-        "가다가"
+        "고양이가",
+        "토끼가",
+        "새가"
       ],
       "topic": "Natur",
       "sourceVocabId": "vocab_a1_0628",
@@ -32190,9 +32190,9 @@
       "de": "Heute regnet es.",
       "en": "It's raining today.",
       "distractors": [
-        "수영장이",
-        "운동장이",
-        "자다가"
+        "눈이",
+        "우박이",
+        "친구가"
       ],
       "topic": "Natur",
       "sourceVocabId": "vocab_a1_0634",
@@ -32207,9 +32207,9 @@
       "de": "Auf dem Berg ist ein Feuer ausgebrochen.",
       "en": "A fire broke out on the mountain.",
       "distractors": [
-        "노래방이",
-        "대사관이",
-        "입다가"
+        "산사태가",
+        "사고가",
+        "큰 소리가"
       ],
       "topic": "Natur",
       "sourceVocabId": "vocab_a1_0635",
