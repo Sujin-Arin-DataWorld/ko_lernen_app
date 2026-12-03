@@ -10,6 +10,32 @@ class AppL10nEn extends AppL10n {
   AppL10nEn([String locale = 'en']) : super(locale);
 
   @override
+  String get accountFolioTitle => 'Account & data';
+
+  @override
+  String get accountFolioLocalTitle => 'On this device';
+
+  @override
+  String get accountFolioLocalBody =>
+      'Your learning progress is saved on this device.';
+
+  @override
+  String get accountFolioApple => 'Back up with Apple';
+
+  @override
+  String get accountFolioFacebook => 'Back up with Facebook';
+
+  @override
+  String get accountFolioDiscovery => 'Discoverability';
+
+  @override
+  String get accountFolioLocalReset => 'Reset local data';
+
+  @override
+  String get accountFolioDiscoveryUnavailable =>
+      'To manage discoverability, use a supported device and a game profile with a verified phone number.';
+
+  @override
   String get spielprofilAllowLookup => 'Let people find me by my phone number';
 
   @override

@@ -1,4 +1,12 @@
 {
+  "accountFolioTitle": "Konto & Daten",
+  "accountFolioLocalTitle": "Auf diesem Gerät",
+  "accountFolioLocalBody": "Dein Lernfortschritt ist lokal gespeichert.",
+  "accountFolioApple": "Mit Apple sichern",
+  "accountFolioFacebook": "Mit Facebook sichern",
+  "accountFolioDiscovery": "Auffindbarkeit",
+  "accountFolioLocalReset": "Lokale Daten zurücksetzen",
+  "accountFolioDiscoveryUnavailable": "Die Auffindbarkeit setzt ein unterstütztes Gerät und ein Spielprofil mit bestätigter Telefonnummer voraus.",
   "spielprofilAllowLookup": "Über meine Handynummer gefunden werden",
   "spielprofilLookupDescription": "Wer deine Nummer gespeichert hat, kann dich beim Kontaktabgleich finden.",
   "spielprofilNoContactMatches": "Keine passenden Kontakte gefunden.",

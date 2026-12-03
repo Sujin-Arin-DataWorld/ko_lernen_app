@@ -97,6 +97,54 @@ abstract class AppL10n {
     Locale('en'),
   ];
 
+  /// No description provided for @accountFolioTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Konto & Daten'**
+  String get accountFolioTitle;
+
+  /// No description provided for @accountFolioLocalTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Auf diesem Gerät'**
+  String get accountFolioLocalTitle;
+
+  /// No description provided for @accountFolioLocalBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Dein Lernfortschritt ist lokal gespeichert.'**
+  String get accountFolioLocalBody;
+
+  /// No description provided for @accountFolioApple.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit Apple sichern'**
+  String get accountFolioApple;
+
+  /// No description provided for @accountFolioFacebook.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit Facebook sichern'**
+  String get accountFolioFacebook;
+
+  /// No description provided for @accountFolioDiscovery.
+  ///
+  /// In de, this message translates to:
+  /// **'Auffindbarkeit'**
+  String get accountFolioDiscovery;
+
+  /// No description provided for @accountFolioLocalReset.
+  ///
+  /// In de, this message translates to:
+  /// **'Lokale Daten zurücksetzen'**
+  String get accountFolioLocalReset;
+
+  /// No description provided for @accountFolioDiscoveryUnavailable.
+  ///
+  /// In de, this message translates to:
+  /// **'Die Auffindbarkeit setzt ein unterstütztes Gerät und ein Spielprofil mit bestätigter Telefonnummer voraus.'**
+  String get accountFolioDiscoveryUnavailable;
+
   /// No description provided for @spielprofilAllowLookup.
   ///
   /// In de, this message translates to:

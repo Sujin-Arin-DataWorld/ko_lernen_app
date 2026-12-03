@@ -53,6 +53,7 @@ import '../models/scenario.dart';
 import '../l10n/generated/app_localizations.dart';
 import '../motion/transitions.dart';
 import '../widgets/sori/account_operation_ui.dart';
+import '../widgets/sori/account_settings_folio.dart';
 import '../widgets/sori/account_progress_recovery_sheet.dart';
 import 'placement_diagnostic_screen.dart';
 import 'hanok_downloads_screen.dart';
@@ -474,7 +475,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
         await AuthService.refreshCloudBackupDeletionJournalState();
       });
     }
-    if (widget.initialFocus != null) {
+    if (widget.initialFocus != null &&
+        widget.initialFocus != SettingsInitialFocus.account) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         unawaited(_seekInitialFocus());
       });
@@ -817,6 +819,267 @@ class _SettingsScreenState extends State<SettingsScreen> {
     return t.authProviderGoogle;
   }
 
+  Widget _pendingAccountPanel() => AccountPendingOperationPanel(
+    operations: _accountOperations,
+    retryLocalDeletion: _onDeleteAccount,
+    cloudDeletionState: _cloudDataDeletionJournalState,
+    resumeCloudDeletion: _onDeleteCloudData,
+    onSwitchResolved: () async {
+      if (mounted) {
+        setState(
+          () =>
+              _backupRecoveryOutcome = AccountSwitchResolutionOutcome.completed,
+        );
+      }
+      await _revealBackupAction();
+    },
+    onCompleted: () async {
+      if (mounted) setState(() {});
+    },
+  );
+
+  List<Widget> _linkedAccountTools(
+    AppL10n t,
+    AuthProviderState providers,
+    String? displayName, {
+    bool showStatus = true,
+  }) => [
+    if (showStatus)
+      ListTile(
+        leading: const Icon(Icons.cloud_outlined, color: SoriColors.primary),
+        title: Text(
+          t.settingsCloudSignedIn(
+            displayName != null && displayName.trim().isNotEmpty
+                ? displayName
+                : _providerLabel(t, providers),
+          ),
+        ),
+        subtitle: _cloudStatus(t),
+      ),
+    AccountNewLinkGuard(
+      operations: _accountOperations,
+      builder: (context, accountActionsAvailable) => Column(
+        children: [
+          ValueListenableBuilder<CloudBackupDeletionJournalState>(
+            valueListenable: _cloudDataDeletionJournalState,
+            builder: (context, cloudDeletionState, _) => ListTile(
+              key: _backupTileKey,
+              focusNode: _backupFocusNode,
+              leading: const Icon(Icons.cloud_upload_outlined),
+              title: Text(t.settingsCloudBackupNow),
+              subtitle: Text(
+                [
+                  if (_backupRecoveryOutcome != null)
+                    accountProgressRecoveryMessage(t, _backupRecoveryOutcome!),
+                  _lastBackupAt == null
+                      ? t.settingsCloudLastBackupNever
+                      : t.settingsCloudLastBackup(
+                          _formatBackupTime(_lastBackupAt!),
+                        ),
+                ].join('\n'),
+              ),
+              onTap:
+                  (accountActionsAvailable || _needsProgressReview) &&
+                      cloudDeletionState ==
+                          CloudBackupDeletionJournalState.clear
+                  ? _onBackupTap
+                  : () => _showActionLocked(cloudDeletionState),
+            ),
+          ),
+          ValueListenableBuilder<CloudBackupDeletionJournalState>(
+            valueListenable: _cloudDataDeletionJournalState,
+            builder: (context, cloudDeletionState, _) => ListTile(
+              leading: const Icon(Icons.cloud_download_outlined),
+              title: Text(t.settingsCloudRestore),
+              onTap:
+                  accountActionsAvailable &&
+                      cloudDeletionState ==
+                          CloudBackupDeletionJournalState.clear
+                  ? _onRestoreTap
+                  : () => _showActionLocked(cloudDeletionState),
+            ),
+          ),
+          ValueListenableBuilder<CloudBackupDeletionJournalState>(
+            valueListenable: _cloudDataDeletionJournalState,
+            builder: (context, cloudDeletionState, _) => ListTile(
+              leading: const Icon(Icons.logout_rounded),
+              title: Text(t.profileSignOut),
+              onTap:
+                  accountActionsAvailable &&
+                      cloudDeletionState ==
+                          CloudBackupDeletionJournalState.clear
+                  ? _onSignOutTap
+                  : () => _showActionLocked(cloudDeletionState),
+            ),
+          ),
+        ],
+      ),
+    ),
+  ];
+
+  Widget _cloudDeleteAction(AppL10n t) => AccountNewLinkGuard(
+    operations: _accountOperations,
+    builder: (context, accountActionsAvailable) =>
+        ValueListenableBuilder<CloudBackupDeletionJournalState>(
+          valueListenable: _cloudDataDeletionJournalState,
+          builder: (context, cloudDeletionState, _) => ListTile(
+            leading: const Icon(
+              Icons.cloud_off_outlined,
+              color: SoriColors.danger,
+            ),
+            title: Text(
+              t.settingsCloudDeleteData,
+              style: SoriTextTheme.of(context).cardTitle
+                  .copyWith(color: SoriColors.danger),
+            ),
+            subtitle: Text(t.settingsCloudDeleteDataDesc),
+            // A persisted journal resumes the exact server request
+            // regardless of the account guard — the guard reports
+            // `blocked` for this very journal, which previously
+            // made its own resume unreachable (dead code).
+            onTap: cloudDeletionState == CloudBackupDeletionJournalState.pending
+                ? _confirmCloudDeleteResume
+                : accountActionsAvailable &&
+                      cloudDeletionState ==
+                          CloudBackupDeletionJournalState.clear
+                ? _confirmCloudDelete
+                : () => _showActionLocked(cloudDeletionState),
+          ),
+        ),
+  );
+
+  List<Widget> _privacyChoices(AppL10n t) => [
+    PrivacyChoiceControl(
+      purpose: PrivacyPurpose.analytics,
+      title: t.settingsAnalyticsTitle,
+      description: t.settingsAnalyticsDesc,
+      icon: Icons.insights_outlined,
+    ),
+    PrivacyChoiceControl(
+      purpose: PrivacyPurpose.crash,
+      title: t.settingsCrashTitle,
+      description: t.settingsCrashDesc,
+      icon: Icons.bug_report_outlined,
+    ),
+    PrivacyChoiceControl(
+      purpose: PrivacyPurpose.pronunciation,
+      title: t.settingsPronunciationConsentTitle,
+      description: t.settingsPronunciationConsentDesc,
+      icon: Icons.mic_none_rounded,
+    ),
+  ];
+
+  void _openAccountDetail(String title, List<Widget> choices) {
+    Navigator.of(context).push<void>(
+      SoriTransitions.page<void>(
+        (_) => SoriStandardPage(
+          appBarTitle: title,
+          maxWidth: SoriMaxWidth.form,
+          children: choices,
+        ),
+      ),
+    );
+  }
+
+  Widget _accountFolio(AppL10n t, AuthAccountSnapshot account) {
+    final providers = account.providers;
+    return AccountSettingsFolio(
+      statusTitle: providers.isDurable
+          ? t.settingsCloudSignedIn(
+              account.displayName?.trim().isNotEmpty == true
+                  ? account.displayName!
+                  : _providerLabel(t, providers),
+            )
+          : t.accountFolioLocalTitle,
+      statusBody: providers.isDurable
+          ? _cloudStatus(t)
+          : Text(t.accountFolioLocalBody),
+      pending: KeyedSubtree(
+        key: _accountSectionKey,
+        child: _pendingAccountPanel(),
+      ),
+      providers: AccountNewLinkGuard(
+        operations: _accountOperations,
+        builder: (context, admitted) =>
+            ValueListenableBuilder<CloudBackupDeletionJournalState>(
+              valueListenable: _cloudDataDeletionJournalState,
+              builder: (context, journal, _) {
+                final actions = <(AccountLinkProvider, String)>[
+                  if (!providers.isGoogleLinked)
+                    (AccountLinkProvider.google, t.settingsCloudSignInPrompt),
+                  if (!providers.isAppleLinked &&
+                      _accountOperations.appleSignInAvailable)
+                    (AccountLinkProvider.apple, t.accountFolioApple),
+                  if (!providers.isFacebookLinked &&
+                      (kIsWeb ||
+                          defaultTargetPlatform == TargetPlatform.android ||
+                          defaultTargetPlatform == TargetPlatform.iOS))
+                    (AccountLinkProvider.facebook, t.accountFolioFacebook),
+                ];
+                return Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    for (final (provider, label) in actions)
+                      AccountFolioProvider(
+                        brand: provider.name,
+                        label: label,
+                        onTap:
+                            admitted &&
+                                journal == CloudBackupDeletionJournalState.clear
+                            ? () => _linkProvider(provider)
+                            : () => _showActionLocked(journal),
+                      ),
+                  ],
+                );
+              },
+            ),
+      ),
+      accountTools: providers.isDurable
+          ? [
+              ..._linkedAccountTools(
+                t,
+                providers,
+                account.displayName,
+                showStatus: false,
+              ),
+              _cloudDeleteAction(t),
+            ]
+          : const [],
+      onPrivacy: () => _openAccountDetail(t.settingsPrivacySection, [
+        ..._privacyChoices(t),
+        ListTile(
+          title: Text(t.settingsPrivacyTitle),
+          onTap: _openPrivacyPolicy,
+        ),
+      ]),
+      onDiscoverability: () => _openAccountDetail(t.accountFolioDiscovery, [
+        SpielprofilContactSettings(
+          unavailable: ListTile(
+            title: Text(t.accountFolioDiscoveryUnavailable),
+          ),
+        ),
+      ]),
+      onReset: _confirmReset,
+      deleteAction: AccountNewLinkGuard(
+        operations: _accountOperations,
+        builder: (context, admitted) =>
+            ValueListenableBuilder<CloudBackupDeletionJournalState>(
+              valueListenable: _cloudDataDeletionJournalState,
+              builder: (context, journal, _) => AccountFolioAction(
+                key: _accountDeletionKey,
+                icon: 'delete',
+                label: t.settingsAccountDelete,
+                destructive: true,
+                onTap:
+                    admitted && journal == CloudBackupDeletionJournalState.clear
+                    ? _confirmAccountDelete
+                    : () => _showActionLocked(journal),
+              ),
+            ),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final t = AppL10n.of(context);
@@ -824,6 +1087,10 @@ class _SettingsScreenState extends State<SettingsScreen> {
     final account = widget.account ?? AuthService.accountSnapshot;
     final providers = account.providers;
     final displayName = account.displayName;
+    if (widget.initialFocus == SettingsInitialFocus.account ||
+        widget.initialFocus == SettingsInitialFocus.accountDeletion) {
+      return _accountFolio(t, account);
+    }
 
     return SoriStandardPage(
       appBarTitle: t.settingsTitle,
@@ -842,154 +1109,15 @@ class _SettingsScreenState extends State<SettingsScreen> {
           trailing: const Icon(Icons.chevron_right),
           onTap: () => Navigator.of(context).pushNamed('/profile'),
         ),
-        // ── Cloud-Backup (Firebase Auth) ──
-        KeyedSubtree(
-          key: _accountSectionKey,
-          child: _Section(label: t.settingsCloudSection),
+        ListTile(
+          leading: const Icon(Icons.manage_accounts_outlined),
+          title: Text(t.accountFolioTitle),
+          onTap: () => Navigator.of(context)
+              .pushNamed('/settings', arguments: SettingsInitialFocus.account),
         ),
-        AccountPendingOperationPanel(
-          operations: _accountOperations,
-          retryLocalDeletion: _onDeleteAccount,
-          cloudDeletionState: _cloudDataDeletionJournalState,
-          resumeCloudDeletion: _onDeleteCloudData,
-          onSwitchResolved: () async {
-            if (mounted) {
-              setState(
-                () => _backupRecoveryOutcome =
-                    AccountSwitchResolutionOutcome.completed,
-              );
-            }
-            await _revealBackupAction();
-          },
-          onCompleted: () async {
-            if (mounted) setState(() {});
-          },
-        ),
-        if (!providers.isGoogleLinked ||
-            (!providers.isAppleLinked &&
-                _accountOperations.appleSignInAvailable))
-          ValueListenableBuilder<CloudBackupDeletionJournalState>(
-            valueListenable: _cloudDataDeletionJournalState,
-            builder: (context, cloudDeletionState, _) {
-              final durableActionsAvailable =
-                  cloudDeletionState == CloudBackupDeletionJournalState.clear;
-              return AccountNewLinkGuard(
-                operations: _accountOperations,
-                builder: (context, linkAvailable) => Column(
-                  children: [
-                    if (!providers.isGoogleLinked)
-                      ListTile(
-                        leading: const Icon(
-                          Icons.cloud_outlined,
-                          color: SoriColors.primary,
-                        ),
-                        title: Text(t.settingsCloudSignInPrompt),
-                        subtitle: Text(
-                          providers.isDurable
-                              ? t.accountAdditionalProviderTitle
-                              : t.settingsCloudSignInDesc,
-                        ),
-                        onTap: linkAvailable && durableActionsAvailable
-                            ? _onGoogleTap
-                            : () => _showActionLocked(cloudDeletionState),
-                      ),
-                    if (!providers.isAppleLinked &&
-                        _accountOperations.appleSignInAvailable)
-                      ListTile(
-                        leading: const Icon(Icons.apple),
-                        title: Text(t.authAppleSignIn),
-                        subtitle: Text(
-                          providers.isDurable
-                              ? t.accountAdditionalProviderTitle
-                              : t.settingsCloudSignInDesc,
-                        ),
-                        onTap: linkAvailable && durableActionsAvailable
-                            ? _onAppleTap
-                            : () => _showActionLocked(cloudDeletionState),
-                      ),
-                  ],
-                ),
-              );
-            },
-          ),
-        if (providers.isDurable) ...[
-          ListTile(
-            leading: const Icon(
-              Icons.cloud_outlined,
-              color: SoriColors.primary,
-            ),
-            title: Text(
-              t.settingsCloudSignedIn(
-                displayName != null && displayName.trim().isNotEmpty
-                    ? displayName
-                    : _providerLabel(t, providers),
-              ),
-            ),
-            subtitle: _cloudStatus(t),
-          ),
-          AccountNewLinkGuard(
-            operations: _accountOperations,
-            builder: (context, accountActionsAvailable) => Column(
-              children: [
-                ValueListenableBuilder<CloudBackupDeletionJournalState>(
-                  valueListenable: _cloudDataDeletionJournalState,
-                  builder: (context, cloudDeletionState, _) => ListTile(
-                    key: _backupTileKey,
-                    focusNode: _backupFocusNode,
-                    leading: const Icon(Icons.cloud_upload_outlined),
-                    title: Text(t.settingsCloudBackupNow),
-                    subtitle: Text(
-                      [
-                        if (_backupRecoveryOutcome != null)
-                          accountProgressRecoveryMessage(
-                            t,
-                            _backupRecoveryOutcome!,
-                          ),
-                        _lastBackupAt == null
-                            ? t.settingsCloudLastBackupNever
-                            : t.settingsCloudLastBackup(
-                                _formatBackupTime(_lastBackupAt!),
-                              ),
-                      ].join('\n'),
-                    ),
-                    onTap:
-                        (accountActionsAvailable || _needsProgressReview) &&
-                            cloudDeletionState ==
-                                CloudBackupDeletionJournalState.clear
-                        ? _onBackupTap
-                        : () => _showActionLocked(cloudDeletionState),
-                  ),
-                ),
-                ValueListenableBuilder<CloudBackupDeletionJournalState>(
-                  valueListenable: _cloudDataDeletionJournalState,
-                  builder: (context, cloudDeletionState, _) => ListTile(
-                    leading: const Icon(Icons.cloud_download_outlined),
-                    title: Text(t.settingsCloudRestore),
-                    onTap:
-                        accountActionsAvailable &&
-                            cloudDeletionState ==
-                                CloudBackupDeletionJournalState.clear
-                        ? _onRestoreTap
-                        : () => _showActionLocked(cloudDeletionState),
-                  ),
-                ),
-                ValueListenableBuilder<CloudBackupDeletionJournalState>(
-                  valueListenable: _cloudDataDeletionJournalState,
-                  builder: (context, cloudDeletionState, _) => ListTile(
-                    leading: const Icon(Icons.logout_rounded),
-                    title: Text(t.profileSignOut),
-                    onTap:
-                        accountActionsAvailable &&
-                            cloudDeletionState ==
-                                CloudBackupDeletionJournalState.clear
-                        ? _onSignOutTap
-                        : () => _showActionLocked(cloudDeletionState),
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ],
+        _pendingAccountPanel(),
+        if (providers.isDurable)
+          ..._linkedAccountTools(t, providers, displayName),
 
         _SettingsGroupHeader(
           key: const ValueKey('settings-group-learning'),
@@ -1268,58 +1396,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
         //    DSGVO Art. 7 Abs. 3 — jederzeit widerrufbar) ──
         _Section(label: t.settingsPrivacySection),
         const SpielprofilContactSettings(),
-        PrivacyChoiceControl(
-          purpose: PrivacyPurpose.analytics,
-          title: t.settingsAnalyticsTitle,
-          description: t.settingsAnalyticsDesc,
-          icon: Icons.insights_outlined,
-        ),
-        PrivacyChoiceControl(
-          purpose: PrivacyPurpose.crash,
-          title: t.settingsCrashTitle,
-          description: t.settingsCrashDesc,
-          icon: Icons.bug_report_outlined,
-        ),
-        PrivacyChoiceControl(
-          purpose: PrivacyPurpose.pronunciation,
-          title: t.settingsPronunciationConsentTitle,
-          description: t.settingsPronunciationConsentDesc,
-          icon: Icons.mic_none_rounded,
-        ),
+        ..._privacyChoices(t),
 
-        if (providers.isDurable)
-          AccountNewLinkGuard(
-            operations: _accountOperations,
-            builder: (context, accountActionsAvailable) =>
-                ValueListenableBuilder<CloudBackupDeletionJournalState>(
-                  valueListenable: _cloudDataDeletionJournalState,
-                  builder: (context, cloudDeletionState, _) => ListTile(
-                    leading: const Icon(
-                      Icons.cloud_off_outlined,
-                      color: SoriColors.danger,
-                    ),
-                    title: Text(
-                      t.settingsCloudDeleteData,
-                      style: SoriTextTheme.of(context).cardTitle
-                          .copyWith(color: SoriColors.danger),
-                    ),
-                    subtitle: Text(t.settingsCloudDeleteDataDesc),
-                    // A persisted journal resumes the exact server request
-                    // regardless of the account guard — the guard reports
-                    // `blocked` for this very journal, which previously
-                    // made its own resume unreachable (dead code).
-                    onTap:
-                        cloudDeletionState ==
-                            CloudBackupDeletionJournalState.pending
-                        ? _confirmCloudDeleteResume
-                        : accountActionsAvailable &&
-                              cloudDeletionState ==
-                                  CloudBackupDeletionJournalState.clear
-                        ? _confirmCloudDelete
-                        : () => _showActionLocked(cloudDeletionState),
-                  ),
-                ),
-          ),
+        if (providers.isDurable) _cloudDeleteAction(t),
 
         // ── Reset ──
         _Section(label: ''),
@@ -2149,24 +2228,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
     );
   }
 
-  Future<void> _onGoogleTap() async {
+  Future<void> _linkProvider(AccountLinkProvider provider) async {
     await runConfirmedAccountLink(
       context,
       operations: _accountOperations,
-      provider: AccountLinkProvider.google,
-      additionalProvider:
-          (widget.account ?? AuthService.accountSnapshot).providers.isDurable,
-      onCompleted: () async {
-        if (mounted) setState(() {});
-      },
-    );
-  }
-
-  Future<void> _onAppleTap() async {
-    await runConfirmedAccountLink(
-      context,
-      operations: _accountOperations,
-      provider: AccountLinkProvider.apple,
+      provider: provider,
       additionalProvider:
           (widget.account ?? AuthService.accountSnapshot).providers.isDurable,
       onCompleted: () async {

@@ -10,6 +10,32 @@ class AppL10nDe extends AppL10n {
   AppL10nDe([String locale = 'de']) : super(locale);
 
   @override
+  String get accountFolioTitle => 'Konto & Daten';
+
+  @override
+  String get accountFolioLocalTitle => 'Auf diesem Gerät';
+
+  @override
+  String get accountFolioLocalBody =>
+      'Dein Lernfortschritt ist lokal gespeichert.';
+
+  @override
+  String get accountFolioApple => 'Mit Apple sichern';
+
+  @override
+  String get accountFolioFacebook => 'Mit Facebook sichern';
+
+  @override
+  String get accountFolioDiscovery => 'Auffindbarkeit';
+
+  @override
+  String get accountFolioLocalReset => 'Lokale Daten zurücksetzen';
+
+  @override
+  String get accountFolioDiscoveryUnavailable =>
+      'Die Auffindbarkeit setzt ein unterstütztes Gerät und ein Spielprofil mit bestätigter Telefonnummer voraus.';
+
+  @override
   String get spielprofilAllowLookup => 'Über meine Handynummer gefunden werden';
 
   @override

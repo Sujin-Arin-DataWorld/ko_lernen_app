@@ -172,33 +172,31 @@ void main() {
     expect(find.text(_l10n.settingsUpdateUpToDate), findsWidgets);
   });
 
-  testWidgets(
-    'iOS settings do not advertise Google Play updates',
-    (tester) async {
-      final checker = _FakeAppUpdateChecker(AppUpdateStatus.unsupported);
-      await tester.pumpWidget(
-        _wrap(
-          SettingsScreen(
-            account: _guest,
-            accountOperations: _SettingsAccountOperations(),
-            cloudDataDeletionJournalState: cloudJournalState,
-            appVersionReader: const _FixedAppVersionReader('2.0.9'),
-            appUpdateChecker: checker,
-          ),
+  testWidgets('iOS settings do not advertise Google Play updates', (
+    tester,
+  ) async {
+    final checker = _FakeAppUpdateChecker(AppUpdateStatus.unsupported);
+    await tester.pumpWidget(
+      _wrap(
+        SettingsScreen(
+          account: _guest,
+          accountOperations: _SettingsAccountOperations(),
+          cloudDataDeletionJournalState: cloudJournalState,
+          appVersionReader: const _FixedAppVersionReader('2.0.9'),
+          appUpdateChecker: checker,
         ),
-      );
-      await tester.pump();
-      await _ensureSettingsActionVisible(
-        tester,
-        find.text(_l10n.settingsVersion('2.0.9')),
-      );
-      expect(find.text(_l10n.settingsVersion('2.0.9')), findsOneWidget);
-      expect(find.text(_l10n.settingsUpdateTitle), findsNothing);
-      expect(find.text(_l10n.settingsUpdateSubtitle), findsNothing);
-      expect(checker.checkCalls, 0);
-    },
-    variant: TargetPlatformVariant.only(TargetPlatform.iOS),
-  );
+      ),
+    );
+    await tester.pump();
+    await _ensureSettingsActionVisible(
+      tester,
+      find.text(_l10n.settingsVersion('2.0.9')),
+    );
+    expect(find.text(_l10n.settingsVersion('2.0.9')), findsOneWidget);
+    expect(find.text(_l10n.settingsUpdateTitle), findsNothing);
+    expect(find.text(_l10n.settingsUpdateSubtitle), findsNothing);
+    expect(checker.checkCalls, 0);
+  }, variant: TargetPlatformVariant.only(TargetPlatform.iOS));
 
   testWidgets('available update can be postponed without starting Play', (
     tester,
@@ -249,36 +247,37 @@ void main() {
     expect(find.text(_l10n.settingsUpdateDeclined), findsOneWidget);
   });
 
-  testWidgets('check error clears busy state and opens the Play store fallback', (
-    tester,
-  ) async {
-    final opened = <String>[];
-    final checker = _FakeAppUpdateChecker(
-      AppUpdateStatus.upToDate,
-      checkError: StateError('network'),
-    );
-    final row = await pumpUpdateSettings(
-      tester,
-      checker,
-      storeOpener: (url) async => opened.add(url),
-    );
+  testWidgets(
+    'check error clears busy state and opens the Play store fallback',
+    (tester) async {
+      final opened = <String>[];
+      final checker = _FakeAppUpdateChecker(
+        AppUpdateStatus.upToDate,
+        checkError: StateError('network'),
+      );
+      final row = await pumpUpdateSettings(
+        tester,
+        checker,
+        storeOpener: (url) async => opened.add(url),
+      );
 
-    await tester.tap(row);
-    await tester.pumpAndSettle();
+      await tester.tap(row);
+      await tester.pumpAndSettle();
 
-    expect(opened, [
-      'https://play.google.com/store/apps/details?id=com.sujinarin.ko_lernen_app',
-    ]);
-    expect(find.text(_l10n.settingsUpdateUnavailable), findsWidgets);
-    final tile = find.ancestor(of: row, matching: find.byType(ListTile));
-    expect(
-      find.descendant(
-        of: tile,
-        matching: find.byType(CircularProgressIndicator),
-      ),
-      findsNothing,
-    );
-  });
+      expect(opened, [
+        'https://play.google.com/store/apps/details?id=com.sujinarin.ko_lernen_app',
+      ]);
+      expect(find.text(_l10n.settingsUpdateUnavailable), findsWidgets);
+      final tile = find.ancestor(of: row, matching: find.byType(ListTile));
+      expect(
+        find.descendant(
+          of: tile,
+          matching: find.byType(CircularProgressIndicator),
+        ),
+        findsNothing,
+      );
+    },
+  );
 
   testWidgets('failed in-app start opens the Play store fallback', (
     tester,
@@ -1099,6 +1098,7 @@ void main() {
     await tester.pumpWidget(
       _wrap(
         SettingsScreen(
+          initialFocus: SettingsInitialFocus.account,
           account: _guest,
           accountOperations: operations,
           cloudDataDeletionJournalState: cloudJournalState,
@@ -1131,6 +1131,7 @@ void main() {
       await tester.pumpWidget(
         _wrap(
           SettingsScreen(
+            initialFocus: SettingsInitialFocus.account,
             account: _guest,
             accountOperations: operations,
             cloudDataDeletionJournalState: cloudJournalState,
@@ -1148,15 +1149,6 @@ void main() {
         tester,
         find.text('Mit Google sichern'),
       );
-      final linkTile = tester.widget<ListTile>(
-        find.ancestor(
-          of: find.text('Mit Google sichern'),
-          matching: find.byType(ListTile),
-        ),
-      );
-      // The locked tile stays tappable but explains the block
-      // instead of starting provider OAuth (no dead buttons).
-      expect(linkTile.onTap, isNotNull);
       await tester.tap(find.text('Mit Google sichern'));
       await tester.pumpAndSettle();
       expect(find.byType(AlertDialog), findsOneWidget);

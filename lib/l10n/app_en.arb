@@ -1,4 +1,12 @@
 {
+  "accountFolioTitle": "Account & data",
+  "accountFolioLocalTitle": "On this device",
+  "accountFolioLocalBody": "Your learning progress is saved on this device.",
+  "accountFolioApple": "Back up with Apple",
+  "accountFolioFacebook": "Back up with Facebook",
+  "accountFolioDiscovery": "Discoverability",
+  "accountFolioLocalReset": "Reset local data",
+  "accountFolioDiscoveryUnavailable": "To manage discoverability, use a supported device and a game profile with a verified phone number.",
   "spielprofilAllowLookup": "Let people find me by my phone number",
   "spielprofilLookupDescription": "People who have saved your number can find you when they sync their contacts.",
   "spielprofilNoContactMatches": "No matching contacts found.",

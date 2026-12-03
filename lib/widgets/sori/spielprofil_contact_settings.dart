@@ -9,12 +9,17 @@ import '../../services/spielprofil_contacts.dart';
 import 'age_gate_prompt.dart';
 
 class SpielprofilContactSettings extends StatelessWidget {
-  const SpielprofilContactSettings({super.key});
+  const SpielprofilContactSettings({
+    super.key,
+    this.unavailable = const SizedBox.shrink(),
+  });
+
+  final Widget unavailable;
 
   @override
   Widget build(BuildContext context) {
     if (Firebase.apps.isEmpty || !SpielprofilContacts.supported) {
-      return const SizedBox.shrink();
+      return unavailable;
     }
     final auth = FirebaseAuth.instance;
     return StreamBuilder<User?>(
@@ -23,7 +28,7 @@ class SpielprofilContactSettings extends StatelessWidget {
       builder: (context, snapshot) {
         final user = snapshot.data;
         if (user == null || user.isAnonymous || user.phoneNumber == null) {
-          return const SizedBox.shrink();
+          return unavailable;
         }
         return _Settings(
           key: ValueKey((user.uid, user.phoneNumber)),

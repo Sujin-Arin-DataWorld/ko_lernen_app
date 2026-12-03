@@ -41,7 +41,20 @@ enum _Destination {
 
 /// The approved Lernen navigation without an active marker on the profile.
 class ProfileNavigation extends StatelessWidget {
-  const ProfileNavigation({super.key});
+  const ProfileNavigation({super.key}) : _accountSheet = false;
+  const ProfileNavigation.accountSheet({super.key}) : _accountSheet = true;
+  final bool _accountSheet;
+
+  // Visible ink bounds in the 390-wide account master, adjusted for each
+  // navigation image's transparent margins. Touch areas remain equal columns.
+  static const _accountIcons = [
+    Rect.fromLTWH(22, 10, 39, 43),
+    Rect.fromLTWH(91, 16, 53, 38),
+    Rect.fromLTWH(171, 10, 50, 48),
+    Rect.fromLTWH(248, 8, 53, 45),
+    Rect.fromLTWH(329, 11, 43, 40),
+  ];
+
   @override
   Widget build(BuildContext context) {
     final t = AppL10n.of(context);
@@ -53,33 +66,58 @@ class ProfileNavigation extends StatelessWidget {
         heightFactor: 1,
         child: SizedBox(
           width: width,
-          height: math.max(48.0, 93 * s),
+          height: math.max(48.0, _accountSheet ? 74 * width / 390 : 93 * s),
           child: DecoratedBox(
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.vertical(
-                top: Radius.circular(9.7 * s),
-              ),
-              gradient: const LinearGradient(
-                begin: Alignment.topLeft,
-                end: Alignment.bottomRight,
-                colors: [
-                  Color(0xfff8e0bc),
-                  Color(0xfffbe6c7),
-                  Color(0xfff7dfb9),
-                ],
-              ),
-            ),
+            decoration: _accountSheet
+                ? const BoxDecoration()
+                : BoxDecoration(
+                    borderRadius: BorderRadius.vertical(
+                      top: Radius.circular(9.7 * s),
+                    ),
+                    gradient: const LinearGradient(
+                      begin: Alignment.topLeft,
+                      end: Alignment.bottomRight,
+                      colors: [
+                        Color(0xfff8e0bc),
+                        Color(0xfffbe6c7),
+                        Color(0xfff7dfb9),
+                      ],
+                    ),
+                  ),
             child: Stack(
               children: [
+                if (_accountSheet)
+                  Positioned.fill(
+                    child: Image.asset(
+                      'assets/settings/account/footer.webp',
+                      fit: BoxFit.fill,
+                      excludeFromSemantics: true,
+                    ),
+                  ),
                 for (final tab in _Destination.values)
                   Positioned(
-                    left: tab.x * s,
-                    top: tab.y * s,
-                    width: tab.w * s,
-                    height: tab.h * s,
+                    left: _accountSheet
+                        ? _accountIcons[tab.index].left * width / 390
+                        : tab.x * s,
+                    top: _accountSheet
+                        ? _accountIcons[tab.index].top * width / 390
+                        : tab.y * s,
+                    width: _accountSheet
+                        ? _accountIcons[tab.index].width * width / 390
+                        : tab.w * s,
+                    height: _accountSheet
+                        ? _accountIcons[tab.index].height * width / 390
+                        : tab.h * s,
                     child: Image.asset(
-                      'assets/five_tabs/art/${tab.asset}.webp',
-                      fit: BoxFit.fill,
+                      _accountSheet
+                          ? 'assets/settings/account/${tab.asset}.webp'
+                          : 'assets/five_tabs/art/${tab.asset}.webp',
+                      fit:
+                          _accountSheet &&
+                              tab != _Destination.games &&
+                              tab != _Destination.hanok
+                          ? BoxFit.contain
+                          : BoxFit.fill,
                       filterQuality: FilterQuality.medium,
                       excludeFromSemantics: true,
                     ),
