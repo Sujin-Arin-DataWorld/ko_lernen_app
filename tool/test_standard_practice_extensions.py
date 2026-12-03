@@ -17,6 +17,7 @@ class StandardPracticeExtensionsTest(unittest.TestCase):
         cls.coverage = read_ledger('national_standard_coverage.tsv')
         cls.repair = read_ledger('national_standard_repair.tsv')
         cls.extensions = read_ledger('national_standard_extensions.tsv')
+        cls.followup = read_ledger('national_standard_partial_followup.tsv')
         cls.source = practice.read_json(practice.LESSONS / 'goal_practice_standard_extensions.json')
         catalog = practice.read_json(practice.OUTPUT)
         cls.units = {unit['id']: unit for level in catalog['levels'] for unit in level['units']}
@@ -38,13 +39,21 @@ class StandardPracticeExtensionsTest(unittest.TestCase):
                 self.assertIn(item, self.units[uid]['objectivePractice'])
                 self.assertIn(item, self.source[uid])
                 self.assertEqual(item['skill'], {'L': 'listening', 'R': 'reading', 'S': 'speaking'}[sid[0]])
-                for matrix, id_column, status_column in [
-                    (self.coverage, 'activity_ids', 'model_editorial_ko'),
-                    (self.repair, 'activity_id', 'current_practice_ko'),
-                ]:
-                    self.assertIn(aid, matrix[sid][id_column].split())
-                    self.assertEqual(matrix[sid][status_column], row['current_practice_ko'])
-                    self.assertEqual(matrix[sid]['remaining_condition_ko'], row['remaining_condition_ko'])
+                original = self.repair[sid]
+                self.assertIn(aid, original['activity_id'].split())
+                self.assertEqual(original['current_practice_ko'], row['current_practice_ko'])
+                self.assertEqual(original['remaining_condition_ko'], row['remaining_condition_ko'])
+
+                current = self.coverage[sid]
+                followup = self.followup.get(sid, {})
+                self.assertEqual(current['model_editorial_ko'],
+                                 followup.get('final_coverage_ko', row['current_practice_ko']))
+                self.assertEqual(current['remaining_condition_ko'],
+                                 followup.get('remaining_condition_ko', row['remaining_condition_ko']))
+                current_ids = current['activity_ids'].split()
+                for activity_id in [aid, *followup.get('new_activity_ids', '').split()]:
+                    self.assertIn(activity_id, current_ids)
+                    self.assertIn(activity_id, self.activities)
                 self.assertIn('일부', row['prior_13ac1acd_practice_ko'])
                 self.assertTrue(row['additional_practice_ko'].strip())
                 self.assertTrue(row['remaining_condition_ko'].strip())

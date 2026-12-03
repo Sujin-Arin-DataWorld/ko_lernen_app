@@ -13378,6 +13378,22 @@ class AppL10nEn extends AppL10n {
   String get courseStudySource => 'Korean text';
 
   @override
+  String get courseStudySilentPlay => 'Watch silent scenes';
+
+  @override
+  String get courseStudySceneDescription => 'Read the scene descriptions';
+
+  @override
+  String get courseStudyMotionPause => 'Pause';
+
+  @override
+  String get courseStudyMotionResume => 'Resume';
+
+  @override
+  String get courseStudyMotionUnavailable =>
+      'The scenes could not play. You can read their descriptions in the exercise.';
+
+  @override
   String get courseStudyExamples => 'Examples';
 
   @override

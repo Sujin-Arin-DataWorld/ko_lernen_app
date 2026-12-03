@@ -95,6 +95,10 @@ void main() {
       'L04.U06.depth.lost-bag-two-turns',
       'L12.U04.depth.ranking-hearing',
       'L12.U07.depth.poll-editor',
+      'L10.U06.transfer-extension.concert-camera-policy',
+      'L11.U09.transfer-extension.hold-audio',
+      'L11.U09.transfer-extension.play-approved-excerpt',
+      'L12.U04.transfer-extension.location-shoot-briefing',
     ]) {
       testWidgets(
         '$lang $id requires heard input and a recorded reply per turn',

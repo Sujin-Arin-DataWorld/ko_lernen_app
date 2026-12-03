@@ -22770,6 +22770,36 @@ abstract class AppL10n {
   /// **'Koreanischer Text'**
   String get courseStudySource;
 
+  /// No description provided for @courseStudySilentPlay.
+  ///
+  /// In de, this message translates to:
+  /// **'Stumme Szenen ansehen'**
+  String get courseStudySilentPlay;
+
+  /// No description provided for @courseStudySceneDescription.
+  ///
+  /// In de, this message translates to:
+  /// **'Szenenbeschreibungen lesen'**
+  String get courseStudySceneDescription;
+
+  /// No description provided for @courseStudyMotionPause.
+  ///
+  /// In de, this message translates to:
+  /// **'Pause'**
+  String get courseStudyMotionPause;
+
+  /// No description provided for @courseStudyMotionResume.
+  ///
+  /// In de, this message translates to:
+  /// **'Fortsetzen'**
+  String get courseStudyMotionResume;
+
+  /// No description provided for @courseStudyMotionUnavailable.
+  ///
+  /// In de, this message translates to:
+  /// **'Die Szenen konnten nicht abgespielt werden. Ihre Beschreibungen findest du in der Aufgabe.'**
+  String get courseStudyMotionUnavailable;
+
   /// No description provided for @courseStudyExamples.
   ///
   /// In de, this message translates to:

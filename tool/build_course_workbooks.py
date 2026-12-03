@@ -52,13 +52,20 @@ def objective_exercise(item, title):
     if image := item.get("sourceImage"):
         relative = os.path.relpath(ASSETS.parent.parent / image, BOOKS).replace(os.sep, "/")
         out.append(f"![편집용 컷 카드]({relative})")
+    if motion := item.get("sourceAnimation"):
+        relative = os.path.relpath(ASSETS.parent.parent / motion, BOOKS).replace(os.sep, "/")
+        out.append(f"[무음 장면 I·II·III 보기]({relative})")
     if item.get("audio"):
         script = "\n".join(f"{line['speaker']}: {line['textKo']}" for line in item["audio"])
         out.append(stimulus(script, listen=True))
-    for number, line in enumerate(item.get("partnerAudio", []), start=1):
+    learner_opens = item.get("learnerOpens", False)
+    if learner_opens and item.get("partnerAudio"):
+        out.append("첫 차례에는 학습자가 먼저 말한다.")
+    for number, line in enumerate(item.get("partnerAudio", []), start=2 if learner_opens else 1):
         out.append(folded(f"진행자용 상대역 · {number}차례", stimulus(line["textKo"])))
     if item["sourceKo"]:
-        out.append(stimulus(item["sourceKo"]))
+        source = stimulus(item["sourceKo"])
+        out.append(folded("장면 설명으로 풀기", source) if motion else source)
     if item.get("choices"):
         out.append("\n".join(f"{i}. {choice}" for i, choice in enumerate(item["choices"], start=1)))
     model = item["modelKo"]
@@ -68,8 +75,16 @@ def objective_exercise(item, title):
     return out
 
 
+def transfer_practice_by_unit():
+    transfers = {}
+    for path in sorted((CANON / "lessons").glob("goal_practice_transfer_*.json")):
+        for unit_id, items in read_json(path).items():
+            transfers.setdefault(unit_id, []).extend(items)
+    return transfers
+
+
 def regular(level, standard_practice=None, depth_practice=None, variants=None, listening_practice=None,
-            standard_extensions=None):
+            standard_extensions=None, transfer_practice=None):
     if standard_practice is None:
         standard_practice = read_json(CANON / "lessons" / "goal_practice_national.json")
     if depth_practice is None:
@@ -80,6 +95,8 @@ def regular(level, standard_practice=None, depth_practice=None, variants=None, l
         listening_practice = read_json(CANON / "lessons" / "goal_practice_listening_phase2.json")
     if standard_extensions is None:
         standard_extensions = read_json(CANON / "lessons" / "goal_practice_standard_extensions.json")
+    if transfer_practice is None:
+        transfer_practice = transfer_practice_by_unit()
     out = [f"# {level['display']} 수업 원고", "[전체 교재](../README.md)",
            "듣기에서는 진행자가 접힌 대본을 읽어 준다. 학습자가 먼저 답한 뒤 피드백을 연다. "
            "열린 과제에서는 맥락에 맞는 다른 응답도 가능하다.",
@@ -129,6 +146,8 @@ def regular(level, standard_practice=None, depth_practice=None, variants=None, l
             out.extend(objective_exercise(item, "단원 듣기 연습"))
         for item in standard_extensions.get(unit["id"], []):
             out.extend(objective_exercise(item, "성취기준 적용 과제"))
+        for item in transfer_practice.get(unit["id"], []):
+            out.extend(objective_exercise(item, "성취기준 후속 연습"))
         if unit["id"] in variants:
             variant = variants[unit["id"]]
             context = copy(variant)
@@ -229,12 +248,13 @@ def main():
     depth_practice = read_json(CANON / "lessons" / "goal_practice_depth.json")
     listening_practice = read_json(CANON / "lessons" / "goal_practice_listening_phase2.json")
     standard_extensions = read_json(CANON / "lessons" / "goal_practice_standard_extensions.json")
+    transfer_practice = transfer_practice_by_unit()
     variants = variant_glosses()
     for level in levels:
         path = BOOKS / (level["id"] + ".md")
         parts = (introductory(intro, level) if level["id"] == "L00"
                  else regular(level, standard_practice, depth_practice, variants, listening_practice,
-                              standard_extensions))
+                              standard_extensions, transfer_practice))
         expected = "\n\n".join(parts) + "\n"
         if args.check:
             if not path.is_file() or path.read_text(encoding="utf-8") != expected:
