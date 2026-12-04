@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// Byte-identical user originals, reaffirmed in CANONICAL_UI_20261103.json.
-/// Never replace these with generated approximations in mockups or runtime.
+/// Standalone chrome originals and the approved five-tab navigation exports.
 abstract final class ApprovedChromeAssets {
   static const cloud = 'assets/icons/chrome/cloud.png';
   static const settings = 'assets/icons/chrome/settings-gear.png';
@@ -12,6 +11,16 @@ abstract final class ApprovedChromeAssets {
   static const games = 'assets/icons/navigation/games.png';
   static const hanok = 'assets/icons/navigation/hanok.png';
   static const gye = 'assets/icons/navigation/gye.png';
+
+  /// Five-tab Lernen artwork. Standalone chrome and teaching illustrations
+  /// above keep their own approved originals.
+  static const fiveTabNavigation = [
+    'assets/five_tabs/art/nav-symbol-0.webp',
+    'assets/five_tabs/art/nav-symbol-1.webp',
+    'assets/five_tabs/art/nav-symbol-2.webp',
+    'assets/five_tabs/art/nav-symbol-3.webp',
+    'assets/five_tabs/art/nav-symbol-4.webp',
+  ];
 }
 
 /// Keeps the complete transparent original, with bounded decode memory.

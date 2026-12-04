@@ -1,4 +1,5 @@
 import '../data/canonical_companion_art.dart';
+
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 
@@ -7,7 +8,6 @@ import '../widgets/sori/card.dart';
 import '../widgets/sori/chip.dart';
 import '../widgets/sori/empty_state.dart';
 import '../widgets/sori/mascot.dart';
-import '../widgets/sori/progress.dart';
 import '../widgets/sori/screen_coach.dart';
 import '../widgets/sori/section_header.dart';
 import '../widgets/sori/spotlight_coach.dart';
@@ -65,7 +65,16 @@ class _StatsScreenState extends State<StatsScreen>
   @override
   void initState() {
     super.initState();
+    Storage.xpChanges.addListener(_refreshXp);
     scheduleCoach();
+  }
+
+  void _refreshXp() => setState(() {});
+
+  @override
+  void dispose() {
+    Storage.xpChanges.removeListener(_refreshXp);
+    super.dispose();
   }
 
   @override
@@ -186,16 +195,8 @@ class _StatsScreenState extends State<StatsScreen>
           ),
           const SizedBox(height: 16),
 
-          // ── Szenario-Fortschritt (XP/Level/Badges) ──
-          SoriSectionHeader(
-            t.statsXpTitle,
-            trailing: Text(
-              t.statsLevelLabel(Storage.xpLevel),
-              style: SoriTextTheme.of(
-                context,
-              ).label.copyWith(color: SoriColors.primary),
-            ),
-          ),
+          // Learning points and XP level
+          SoriSectionHeader(t.statsXpTitle),
           _XpCard(
             xp: Storage.xp,
             level: Storage.xpLevel,
@@ -449,6 +450,60 @@ class _StatCard extends StatelessWidget {
   }
 }
 
+class _XpLevelBar extends StatelessWidget {
+  const _XpLevelBar({super.key, required this.fraction});
+
+  final double fraction;
+
+  @override
+  Widget build(BuildContext context) {
+    Widget fill(double value) => Align(
+      alignment: AlignmentDirectional.centerStart,
+      child: FractionallySizedBox(
+        widthFactor: value,
+        heightFactor: 1,
+        child: const DecoratedBox(
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.topCenter,
+              end: Alignment.bottomCenter,
+              colors: [Color(0xFF598561), Color(0xFF205B43), Color(0xFF174232)],
+            ),
+          ),
+        ),
+      ),
+    );
+
+    return Container(
+      width: double.infinity,
+      height: 16,
+      padding: const EdgeInsets.all(2),
+      decoration: const ShapeDecoration(
+        shape: StadiumBorder(),
+        gradient: LinearGradient(
+          begin: Alignment.topCenter,
+          end: Alignment.bottomCenter,
+          colors: [Color(0xFF926027), Color(0xFFF4D28C), Color(0xFF845427)],
+        ),
+      ),
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(SoriRadius.xs),
+        child: ColoredBox(
+          color: const Color(0xFFF1DEB4),
+          child: SoriMotion.reduceMotion(context)
+              ? fill(fraction)
+              : TweenAnimationBuilder<double>(
+                  tween: Tween(begin: 0, end: fraction),
+                  duration: const Duration(milliseconds: 320),
+                  curve: Curves.easeOutCubic,
+                  builder: (_, value, _) => fill(value),
+                ),
+        ),
+      ),
+    );
+  }
+}
+
 class _XpCard extends StatelessWidget {
   final int xp;
   final int level;
@@ -484,7 +539,7 @@ class _XpCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final s = SoriSurfaces.of(context);
-    final progress = ((xp % 100) / 100.0).clamp(0.0, 1.0);
+    final pointsInLevel = Storage.xpPerLevel - toNext;
 
     return SoriCard(
       variant: SoriCardVariant.hero,
@@ -493,8 +548,11 @@ class _XpCard extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          // §E: 제목·레벨은 카드 밖 SoriSectionHeader 로 승격 — 카드는 데이터만.
-          // XP big number + scenarios chip
+          Text(
+            AppL10n.of(context).statsLevelLabel(level),
+            style: SoriTextTheme.of(context).label.copyWith(color: SoriColors.primary),
+          ),
+          const SizedBox(height: Spacing.xs),
           Row(
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
@@ -540,7 +598,14 @@ class _XpCard extends StatelessWidget {
             ],
           ),
           const SizedBox(height: 10),
-          SoriProgressBar(value: progress, thickness: 10, animated: true),
+          Semantics(
+            label: AppL10n.of(context).statsLevelLabel(level),
+            value: '$pointsInLevel / ${Storage.xpPerLevel} XP',
+            child: _XpLevelBar(
+              key: ValueKey(level),
+              fraction: pointsInLevel / Storage.xpPerLevel,
+            ),
+          ),
           const SizedBox(height: 6),
           Text(toNextLabel, style: SoriTextTheme.of(context).cardSubtitle),
           Divider(height: 22, color: s.surfaceAlt),
