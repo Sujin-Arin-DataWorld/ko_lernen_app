@@ -678,10 +678,13 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
       _day,
     );
     final a11 =
-        focus?.today.showHangulA11 == true && focus?.brief?.hasStarted != true;
+        pick is! WorkbookPick &&
+        focus?.today.showHangulA11 == true &&
+        focus?.brief?.hasStarted != true;
     final title = a11
         ? t.hangulStartA11CardTitle
         : switch (pick) {
+            WorkbookPick(:final title) => title.pick(lang),
             CoursePick(:final unit) => unit.title.pick(lang),
             HangulIntroPick(:final start) =>
               start?.nextLesson?.title.pick(lang) ?? t.todayFirstSyllable,
@@ -696,6 +699,7 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
     final number = a11
         ? null
         : switch (pick) {
+            WorkbookPick(:final unitNumber) => unitNumber,
             CoursePick(:final missionNumber) => missionNumber,
             HangulIntroPick(:final start) => start?.nextLesson?.order,
             _ => null,
@@ -732,7 +736,9 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
                 if (title != null) 'unitTitle': title,
                 if (number != null)
                   'unitNumber': number.toString().padLeft(2, '0'),
-                if (a11)
+                if (pick is WorkbookPick && pick.sublevel != null)
+                  'unitLevel': pick.sublevel!
+                else if (a11)
                   'unitLevel': 'A1.1'
                 else if (pick is CoursePick)
                   'unitLevel': pick.unit.level.toUpperCase()
