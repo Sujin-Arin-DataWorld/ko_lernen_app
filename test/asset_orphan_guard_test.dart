@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:crypto/crypto.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:ko_lernen_app/models/course_study_catalog.dart';
 
 /// 번들에 들어가는데 아무도 안 부르는 에셋을 잡는 **전 폴더** 가드.
 /// (2026-08-07 신설 — docs/ASSET_INVENTORY_2026-08-06.md §"가드 사각지대")
@@ -212,6 +213,26 @@ void main() {
   });
 
   test('번들에 들어가는 모든 에셋을 lib/ 가 부른다', () {
+    final catalog = CourseStudyCatalog.fromJson(
+      jsonDecode(File(CourseStudyCatalog.assetPath).readAsStringSync()),
+      jsonDecode(File(CourseStudyCatalog.storyPath).readAsStringSync())['introduction'],
+    );
+    final courseVisuals = {
+      for (final level in catalog.levels)
+        for (final item in [
+          ...level.gate.items,
+          for (final unit in level.units) ...[
+            ...unit.items,
+            ...unit.objectivePractice,
+          ],
+        ])
+          if (item.sourceAnimation case final String path) path,
+    };
+    for (final path in courseVisuals) {
+      expect(File(path).existsSync(), isTrue, reason: path);
+      expect(assetDirs, contains(path.substring(0, path.lastIndexOf('/') + 1)));
+    }
+
     final orphans = <String>[];
 
     for (final dir in assetDirs) {
@@ -224,6 +245,7 @@ void main() {
         if (name.startsWith('.')) continue; // .gitkeep 등
         if (testOnlyAssets.containsKey('$dir$name')) continue;
         if (dynamicAssets.containsKey('$dir$name')) continue;
+        if (courseVisuals.contains('$dir$name')) continue;
 
         final stem = name.contains('.')
             ? name.substring(0, name.lastIndexOf('.'))

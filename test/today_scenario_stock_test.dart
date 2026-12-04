@@ -59,14 +59,35 @@ void main() {
       for (final key in cues.keys) {
         expect(courseScenarioTask(catalog.unit(key)!)!.skill, 'speaking');
       }
-      final advanced = catalog.levels
-          .skip(9)
-          .expand((l) => l.units)
-          .expand((unit) => unit.objectivePractice)
-          .toList();
-      expect(advanced, hasLength(11));
+      final units = catalog.levels.skip(9).expand((level) => level.units);
+      final advanced = units.expand((unit) => unit.objectivePractice).toList();
+      const lessons = 'docs/curriculum/level_canon/lessons';
+      final goalSources = Directory(lessons).listSync().whereType<File>().where(
+        (file) =>
+            RegExp(r'^goal_practice_.*\.json$')
+                .hasMatch(file.uri.pathSegments.last),
+      );
+      Set<String> authoredIds(Map<String, dynamic> source) => {
+        for (final unit in units)
+          for (final row in (source[unit.id] as List? ?? const []))
+            row['id'] as String,
+      };
+      expect(
+        authoredIds(data('$lessons/goal_practice_advanced.json')),
+        hasLength(11),
+      );
+      expect(
+        advanced.map((item) => item.id),
+        unorderedEquals({
+          for (final file in goalSources) ...authoredIds(data(file.path)),
+        }),
+      );
       for (final item in advanced) {
-        spoken.addAll(item.audio);
+        spoken.addAll([
+          ...item.audio,
+          ...item.partnerAudio,
+          ...item.modelAudio,
+        ]);
       }
       for (final line in spoken) {
         final hash = sha1

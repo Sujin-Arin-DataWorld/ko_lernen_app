@@ -1,0 +1,57 @@
+{
+  "L01.U02": [
+    {
+      "id": "L01.U02.transfer-practice.sound-and-spelling",
+      "role": "objective",
+      "skill": "reading",
+      "kind": "choice",
+      "prompt": {
+        "ko": "두 문장을 소리 내어 읽으세요. 각 문장의 첫 낱말이 어떻게 들리는지 고르세요.",
+        "de": "Lies beide Sätze laut. In welchem Paar ist die Aussprache des ersten Wortes in beiden Sätzen richtig wiedergegeben?",
+        "en": "Read both sentences aloud. Which pair shows the pronunciation of the first word in each sentence?"
+      },
+      "sourceKo": "책이 있어요.\n컵이 있어요.",
+      "modelKo": "책이 [채기] · 컵이 [커비]",
+      "choices": [
+        "책이 [책이] · 컵이 [커비]",
+        "책이 [채기] · 컵이 [커비]",
+        "책이 [채기] · 컵이 [컵이]",
+        "책이 [책이] · 컵이 [컵이]"
+      ],
+      "answerIndex": 1,
+      "feedback": {
+        "ko": "여기서는 ‘책’의 ㄱ과 ‘컵’의 ㅂ을 뒤 음절 첫소리로 이어 읽어요. ‘책이’는 [채기], ‘컵이’는 [커비]예요. 글로 쓸 때는 책이, 컵이로 적어요.",
+        "de": "Hier hört man das ㄱ von 책 und das ㅂ von 컵 am Anfang der nächsten Silbe. 책이 klingt wie [채기], 컵이 wie [커비]. Geschrieben wird 책이 und 컵이.",
+        "en": "Here the ㄱ in 책 and the ㅂ in 컵 are heard at the start of the next syllable. 책이 sounds like [채기] and 컵이 like [커비]. Their spellings are 책이 and 컵이."
+      }
+    }
+  ],
+  "L09.U07": [
+    {
+      "id": "L09.U07.transfer-practice.silent-genres",
+      "role": "objective",
+      "skill": "reading",
+      "kind": "choice",
+      "prompt": {
+        "ko": "짧은 극영화, 관찰 다큐, 설명 영상의 예시를 보세요. I·II·III 각각에서 화면으로 확인할 수 있는 전개를 순서대로 묶은 것을 고르세요.",
+        "de": "Sieh dir die Ausschnitte aus einem Kurzspielfilm, einer beobachtenden Doku und einem Erklärfilm an. Welche Reihe beschreibt in der Reihenfolge I, II und III, was jeweils im Bild passiert?",
+        "en": "Watch examples of a short fiction film, an observational documentary and an explainer. Which option describes what the images show in scenes I, II and III, in that order?"
+      },
+      "sourceAnimation": "assets/data/course_visuals/three_silent_scenes.webp",
+      "sourceKo": "I　비가 온다. 붉은 옷을 입은 사람이 노란 우산을 들고 걷다가 문 옆에 놓고 지나간다. 문이 열리고 초록 옷을 입은 사람이 밖으로 나와 그 우산을 들고 간다.\n\nII　손잡이를 돌리지 않은 공원 급수대의 밑에서 물이 새어 고인다. 공구가 배관 연결부를 조인다. 이후에는 수도꼭지 밑에 컵을 놓고 물을 받으며, 밑에서는 물이 계속 새지 않는다.\n\nIII　같은 양쪽 받침 사이에 평평한 종이를 놓고 네모난 물건을 올리니 종이가 아래로 휜다. 그 자리에 접은 종이를 놓고 같은 물건을 올리니 접은 종이가 물건을 받친다.",
+      "modelKo": "첫 사람이 문 옆에 두고 간 우산을 다른 사람이 쓴다. / 같은 급수대를 손보기 전후로 비교한다. / 같은 물건을 올려 종이를 접었을 때 달라지는 결과를 보여 준다.",
+      "choices": [
+        "첫 사람이 다른 사람을 만나 우산을 직접 건넨다. / 같은 급수대를 손보기 전후로 비교한다. / 종이를 접기 전과 접은 뒤에 같은 결과가 나온다.",
+        "첫 사람이 문 옆에 두고 간 우산을 다른 사람이 쓴다. / 서로 다른 두 곳의 급수대를 비교한다. / 종이를 접기 전과 접은 뒤에 같은 결과가 나온다.",
+        "첫 사람이 문 옆에 두고 간 우산을 다른 사람이 쓴다. / 같은 급수대를 손보기 전후로 비교한다. / 같은 물건을 올려 종이를 접었을 때 달라지는 결과를 보여 준다.",
+        "첫 사람이 다른 사람을 만나 우산을 직접 건넨다. / 서로 다른 두 곳의 급수대를 비교한다. / 같은 물건을 올려 종이를 접었을 때 달라지는 결과를 보여 준다."
+      ],
+      "answerIndex": 2,
+      "feedback": {
+        "ko": "I에서는 우산이 먼저 남고 나중에 다른 사람이 등장해 앞 장면과 뒷장면이 이어져요. II는 같은 장소를 유지하고 수리 전후를 보여 줘요. III은 같은 물건을 같은 곳에 올려 종이 모양이 달라졌을 때의 결과를 비교해요.",
+        "de": "In I bleibt der Schirm zurück und verbindet die beiden aufeinanderfolgenden Szenen. II zeigt denselben Ort vor und nach der Reparatur. III vergleicht das Ergebnis mit demselben Gewicht, während sich die Form des Papiers ändert.",
+        "en": "In I, the umbrella is left behind and links the two scenes. II keeps the location fixed and shows it before and after the repair. III uses the same weight to compare what happens when the shape of the paper changes."
+      }
+    }
+  ]
+}
