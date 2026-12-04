@@ -4209,7 +4209,7 @@
   "fiveTabsCredited": "Gutgeschrieben",
   "fiveTabsPending": "Noch offen",
   "fiveTabsChoosePack": "Wortpaket wählen",
-  "fiveTabsNeedWords": "Für diese Übung brauchst du ein Paket mit mindestens {count} Wörtern.",
+  "fiveTabsNeedWords": "Für diese Übung brauchst du ein Paket mit {count, plural, =1{mindestens einem Wort} other{mindestens {count} Wörtern}}.",
   "@fiveTabsNeedWords": {
     "placeholders": { "count": { "type": "int" } }
   },

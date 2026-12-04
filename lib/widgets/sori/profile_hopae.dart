@@ -47,16 +47,29 @@ const _engravingFont = TextStyle(
 
 /// Draw the full name in the writing area of its own wooden nameplate.
 class ProfileHopae extends StatelessWidget {
-  const ProfileHopae({super.key, required this.name, this.size});
+  const ProfileHopae({
+    super.key,
+    required this.name,
+    this.size,
+    this.tabHeader = false,
+  });
 
   final String name;
   final HopaeSize? size;
+  final bool tabHeader;
 
   @override
   Widget build(BuildContext context) {
     final direction = Directionality.of(context);
     final plate = size ?? HopaeSize.forName(name, direction);
     final original = name == '진' && plate == HopaeSize.short;
+    final asset = tabHeader
+        ? 'assets/five_tabs/art/${original ? 'profile-hopae-jin' : switch (plate) {
+                  HopaeSize.short => 'profile-hopae-blank',
+                  HopaeSize.medium => 'profile-hopae-medium',
+                  HopaeSize.long => 'profile-hopae-long',
+                }}.webp'
+        : 'assets/profile/${original ? 'name-jin' : plate.assetSuffix}.webp';
     return FittedBox(
       fit: BoxFit.contain,
       child: SizedBox(
@@ -66,7 +79,7 @@ class ProfileHopae extends StatelessWidget {
           children: [
             Positioned.fill(
               child: Image.asset(
-                'assets/profile/${original ? 'name-jin' : plate.assetSuffix}.webp',
+                asset,
                 excludeFromSemantics: true,
                 filterQuality: FilterQuality.high,
               ),

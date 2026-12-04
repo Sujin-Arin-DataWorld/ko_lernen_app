@@ -8664,7 +8664,13 @@ class AppL10nEn extends AppL10n {
 
   @override
   String fiveTabsNeedWords(int count) {
-    return 'For this activity, choose a pack with at least $count words.';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'at least $count words',
+      one: 'at least one word',
+    );
+    return 'For this activity, choose a pack with $_temp0.';
   }
 
   @override

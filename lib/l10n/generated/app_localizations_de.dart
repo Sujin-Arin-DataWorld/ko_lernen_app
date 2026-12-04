@@ -8703,7 +8703,13 @@ class AppL10nDe extends AppL10n {
 
   @override
   String fiveTabsNeedWords(int count) {
-    return 'Für diese Übung brauchst du ein Paket mit mindestens $count Wörtern.';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'mindestens $count Wörtern',
+      one: 'mindestens einem Wort',
+    );
+    return 'Für diese Übung brauchst du ein Paket mit $_temp0.';
   }
 
   @override

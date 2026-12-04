@@ -5,6 +5,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import '../widgets/sori/pressable.dart';
+import '../widgets/sori/sheet.dart';
 import '../widgets/sori/tokens.dart';
 
 import '../widgets/sori/intro_tokens.dart';
@@ -160,31 +161,32 @@ class _CourseGlobeScreenState extends State<CourseGlobeScreen>
     final selectedStage = _level!;
     final store = _store;
     final currentGate = _progress?.currentGateId;
-    final selected = await showModalBottomSheet<String>(
+    final selected = await showSoriSheet<String>(
       context: context,
-      showDragHandle: true,
-      isScrollControlled: true,
-      useSafeArea: true,
+      scrollable: false,
       builder: (context) => FractionallySizedBox(
         heightFactor: .75,
-        child: ListView(
-          children: [
-            ListTile(
-              title: Text(t.courseStudyBrowse),
-              onTap: () => Navigator.pop(context, '/course/phases'),
-            ),
-            if (currentGate == selectedStage.id)
+        child: Material(
+          type: MaterialType.transparency,
+          child: ListView(
+            children: [
               ListTile(
-                title: Text(t.courseStudyGate),
-                onTap: () => Navigator.pop(context, '/course/study'),
+                title: Text(t.courseStudyBrowse),
+                onTap: () => Navigator.pop(context, '/course/phases'),
               ),
-            for (final stage in catalog.levels)
-              ListTile(
-                selected: stage == selectedStage,
-                title: Text(_stageName(stage, lang)),
-                onTap: () => Navigator.pop(context, stage.id),
-              ),
-          ],
+              if (currentGate == selectedStage.id)
+                ListTile(
+                  title: Text(t.courseStudyGate),
+                  onTap: () => Navigator.pop(context, '/course/study'),
+                ),
+              for (final stage in catalog.levels)
+                ListTile(
+                  selected: stage == selectedStage,
+                  title: Text(_stageName(stage, lang)),
+                  onTap: () => Navigator.pop(context, stage.id),
+                ),
+            ],
+          ),
         ),
       ),
     );
@@ -209,10 +211,9 @@ class _CourseGlobeScreenState extends State<CourseGlobeScreen>
   }
 
   Future<void> _openWallet() async {
-    await showModalBottomSheet<void>(
+    await showSoriSheet<void>(
       context: context,
-      showDragHandle: true,
-      isScrollControlled: true,
+      scrollable: false,
       builder: (_) => const SafeArea(
         child: SingleChildScrollView(child: YeopjeonWalletCard()),
       ),

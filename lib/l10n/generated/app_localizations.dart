@@ -15129,7 +15129,7 @@ abstract class AppL10n {
   /// No description provided for @fiveTabsNeedWords.
   ///
   /// In de, this message translates to:
-  /// **'Für diese Übung brauchst du ein Paket mit mindestens {count} Wörtern.'**
+  /// **'Für diese Übung brauchst du ein Paket mit {count, plural, =1{mindestens einem Wort} other{mindestens {count} Wörtern}}.'**
   String fiveTabsNeedWords(int count);
 
   /// No description provided for @soriStageProfileTooltip.

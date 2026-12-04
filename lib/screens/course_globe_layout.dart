@@ -389,7 +389,7 @@ class _GlobeLayout extends StatelessWidget {
     return LayoutBuilder(
       builder: (_, size) {
         if (MediaQuery.textScalerOf(context).scale(16) > 20 ||
-            size.maxWidth < 345 ||
+            size.maxWidth < SoriBreakpoints.narrowPhone ||
             size.maxHeight < 540) {
           return _accessibleLayout(context);
         }

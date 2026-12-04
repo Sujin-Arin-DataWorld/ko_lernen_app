@@ -407,6 +407,7 @@ class _FiveTabPaint extends StatelessWidget {
                 key: const ValueKey('five-tab-profile-hopae'),
                 name: values['profileName']!.trim(),
                 size: sceneView.hopaeSize!,
+                tabHeader: true,
               ),
             ),
           );

@@ -597,7 +597,7 @@ class _XpCard extends StatelessWidget {
               ),
             ],
           ),
-          const SizedBox(height: 10),
+          const SizedBox(height: Spacing.sm),
           Semantics(
             label: AppL10n.of(context).statsLevelLabel(level),
             value: '$pointsInLevel / ${Storage.xpPerLevel} XP',
@@ -606,7 +606,7 @@ class _XpCard extends StatelessWidget {
               fraction: pointsInLevel / Storage.xpPerLevel,
             ),
           ),
-          const SizedBox(height: 6),
+          const SizedBox(height: Spacing.xs),
           Text(toNextLabel, style: SoriTextTheme.of(context).cardSubtitle),
           Divider(height: 22, color: s.surfaceAlt),
 
