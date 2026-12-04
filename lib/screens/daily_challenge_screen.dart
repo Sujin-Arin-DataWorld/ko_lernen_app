@@ -379,7 +379,9 @@ class _DailyChallengeScreenState extends State<DailyChallengeScreen>
               children: [
                 Expanded(
                   child: Text(
-                    t.clozeInstruction,
+                    widget.courseArcade
+                        ? t.courseClozeMeaningInstruction
+                        : t.clozeInstruction,
                     style: SoriTextTheme.of(context).meta
                         .copyWith(color: s.textMuted),
                   ),

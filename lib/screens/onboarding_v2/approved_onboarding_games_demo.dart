@@ -1,11 +1,11 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
-import '../../widgets/sori/button.dart';
 
 import '../../l10n/generated/app_localizations.dart';
 import '../../models/learner_level.dart';
 import '../../services/hangul_composer.dart';
+import '../../widgets/sori/button.dart';
 import '../../widgets/sori/tokens.dart';
 import '../../widgets/sori/window_class.dart';
 import 'approved_games_preview_art.dart';
@@ -690,11 +690,7 @@ class _OnboardingGamesDemoState
 
   Widget _daily(ApprovedGamesPreviewData data, AppL10n t) {
     final item = data.daily;
-    final options = [
-      item.distractors.first,
-      item.answer,
-      ...item.distractors.skip(1),
-    ].take(4).toList();
+    final options = item.options(widget.level.index);
     final sentence = item.sentenceKo.replaceAll(
       '＿＿＿',
       _correct == true ? _picked ?? '＿＿＿' : '＿＿＿',
@@ -742,7 +738,8 @@ class _OnboardingGamesDemoState
         measure(item.meaning(_lang), 16, false, textWidth).height;
     final textNeedsMoreHeight = textHeight > availableWidth * 300 / 850;
     painter.dispose();
-    if (MediaQuery.textScalerOf(context).scale(1) > 1.4 ||
+    if (options.length != 4 ||
+        MediaQuery.textScalerOf(context).scale(1) > 1.4 ||
         optionsNeedMoreWidth ||
         textNeedsMoreHeight) {
       return Column(

@@ -101,7 +101,8 @@
         "ko": "‘학교’ 뒤에 ‘에’를 붙여 목적지를 보여 주세요. 이어서 현우의 목적지도 물으세요.",
         "de": "에 nach 학교 gibt dein Ziel an. Frag anschließend auch Hyeonu nach dem Ziel.",
         "en": "에 after 학교 marks your destination. Then ask where Hyeonu is going."
-      }
+      },
+      "sourceKo": "현우의 메시지: 어디에 가요?"
     }
   },
   "L01.U05": {
@@ -169,7 +170,8 @@
         "ko": "‘커피 한 잔 주세요. 사과 주스 세 잔 주세요’처럼 나눠도 돼요. ‘잔’ 앞에서는 ‘한’, ‘세’를 써요.",
         "de": "Zwei einzelne Bestellsätze passen auch. Vor 잔 werden 하나 und 셋 zu 한 und 세.",
         "en": "You can order the drinks in two sentences. Before 잔, use 한 for one and 세 for three."
-      }
+      },
+      "sourceKo": "내가 주문할 음료\n커피　한 잔\n사과 주스　세 잔"
     }
   },
   "L01.U08": {
@@ -333,12 +335,13 @@
         "de": "Stell dir vor, du zeigst ein Familienfoto. Stell beide Personen mit den passenden koreanischen Höflichkeitsformen vor: Der Großvater ist gerade zu Hause, die Mutter ist auf dem Weg zum Sport.",
         "en": "Imagine showing someone a family photo. Introduce both people using appropriate Korean honorifics. Your grandfather is at home, and your mother is on her way to exercise."
       },
-      "sampleAnswerKo": "할아버지는 지금 집에 계세요. 어머니는 운동하러 가세요.",
+      "sampleAnswerKo": "할아버지는 지금 집에 계세요. 어머니는 운동하러 가고 계세요.",
       "feedback": {
         "ko": "가족 호칭과 행동을 맞춰 주세요. ‘할아버지께서는 집에 계세요’처럼 ‘께서’를 써도 돼요.",
         "de": "Ordne jeder Person die richtige Angabe zu. 할아버지께서는 집에 계세요 geht ebenfalls, mit 께서 für den Großvater.",
         "en": "Match each person with the right detail. 할아버지께서는 집에 계세요 also works, using 께서 for the grandfather."
-      }
+      },
+      "sourceKo": "가족 소개 카드\n할아버지　지금 집\n어머니　운동하러 가는 중"
     }
   },
   "L02.U04": {
@@ -472,7 +475,8 @@
         "ko": "‘미안해요. 다리가 아파서 못 갔어요’도 좋아요. 스스로 안 간 것이 아니라 아파서 갈 수 없었다는 뜻을 전하세요.",
         "de": "미안해요. 다리가 아파서 못 갔어요 passt auch. Mit 못 wird klar, dass du wegen der Schmerzen nicht mitgehen konntest.",
         "en": "미안해요. 다리가 아파서 못 갔어요 works too. 못 shows that the pain kept you from going."
-      }
+      },
+      "sourceKo": "어제의 약속　현우와 산책\n못 간 이유　다리가 아팠어요"
     }
   },
   "L02.U08": {
@@ -633,9 +637,9 @@
     "production": {
       "skill": "writing",
       "prompt": {
-        "ko": "새 룸메이트와 아침에 부엌을 같이 써요. 아침을 보통 언제 먹는지, 먹기 전과 먹은 후에 뭘 하는지 짧은 메모를 쓰세요.",
-        "de": "Du teilst die Küche mit jemandem, der neu eingezogen ist. Schreib kurz, wann du gewöhnlich frühstückst und was du davor und danach machst.",
-        "en": "You share the kitchen with a new housemate. Leave a note saying when you usually eat breakfast and what you do before and after it."
+        "ko": "새 룸메이트와 아침에 부엌을 같이 써요. 아침을 보통 언제 먹는지, 먹기 전과 먹은 후에 뭘 하는지 짧은 메모를 쓰세요. 마리아의 메모나 내 일과를 써도 돼요.",
+        "de": "Du teilst die Küche mit jemandem, der neu eingezogen ist. Schreib kurz, wann du gewöhnlich frühstückst und was du davor und danach machst. Du kannst Marias Notiz oder deinen eigenen Tagesablauf verwenden.",
+        "en": "You share the kitchen with a new housemate. Leave a note saying when you usually eat breakfast and what you do before and after it. Use Maria’s note or your own routine."
       },
       "sampleAnswerKo": "아침 먹기 전에 샤워해요. 보통 일곱 시에 먹어요. 먹은 후에 설거지해요.",
       "feedback": {
@@ -710,7 +714,7 @@
         "de": "Ihr möchtet heute zu zweit um sechs essen. Ein Tisch ohne Fensterplatz ist auch in Ordnung. Bitte am Telefon um eine Reservierung und frag nach, ob der Tisch für zwei ist.",
         "en": "You’re calling to reserve a table for two at six today. You don’t need a window seat. Ask for the reservation and confirm that the table is for two."
       },
-      "sampleAnswerKo": "오늘 저녁 여섯 시로 예약해 주세요. 두 명도 앉을 수 있지요?",
+      "sampleAnswerKo": "오늘 여섯 시에 두 명 예약해도 돼요?",
       "feedback": {
         "ko": "‘오늘 여섯 시에 두 명 예약해도 돼요?’처럼 한 문장으로 두 가지를 함께 물어도 돼요.",
         "de": "오늘 여섯 시에 두 명 예약해도 돼요? klärt die Reservierung für sechs Uhr und die Personenzahl in einem Satz.",
@@ -778,7 +782,7 @@
         "de": "Schreib eine kurze Anzeige. Beschreibe deine Wunschwohnung und eine Gewohnheit, die du dir von der Person wünschst, die mit dir einzieht.",
         "en": "Write a short ad. Describe the home you want and one habit you would like a housemate to have."
       },
-      "sampleAnswerKo": "학교하고 가까운 집을 찾고 있어요. 요리한 후에 바로 설거지하는 사람과 같이 살고 싶어요.",
+      "sampleAnswerKo": "학교하고 가까운 집을 찾고 있어요. 설거지를 바로 하는 사람과 같이 살고 싶어요.",
       "feedback": {
         "ko": "‘가까운 집’, ‘설거지하는 사람’처럼 각각 무엇을 꾸미는지 분명하게 쓰세요. 집과 습관은 자유롭게 골라도 돼요.",
         "de": "In 가까운 집 und 설거지하는 사람 ist klar, was beschrieben wird. Wohnung und Gewohnheit kannst du frei wählen.",

@@ -1,4 +1,5 @@
 import '../../services/haptic_service.dart';
+
 import 'package:flutter/material.dart';
 
 import '../../l10n/generated/app_localizations.dart';
@@ -10,6 +11,7 @@ import 'quest_content.dart';
 import 'quest_flow.dart';
 import 'quest_layout.dart';
 import 'quest_models.dart';
+import 'quest_text.dart';
 
 /// Cloze quest with immediate per-tap judgment and a two-attempt resolution
 /// (지시서 4.11 — 옵션 탭 즉시 판정, 별도 확인 버튼 없음).
@@ -144,9 +146,8 @@ class _LueckenQuestState extends State<LueckenQuest> {
         : '____';
     return Text.rich(
       TextSpan(
-        style: SoriTextTheme.of(
-          context,
-        ).h2.copyWith(color: surfaces.text, height: 1.45),
+        style: SoriTextTheme.of(context).h2
+            .copyWith(color: surfaces.text, height: 1.45),
         children: [
           TextSpan(text: parts.first),
           TextSpan(
@@ -174,6 +175,11 @@ class _LueckenQuestState extends State<LueckenQuest> {
       return const SoriQuestEmptyState();
     }
     final t = AppL10n.of(context);
+    final prompt = questTranslationPrompt(
+      widget.data,
+      Localizations.localeOf(context).languageCode,
+    );
+    final orderedOptions = questDisplayOrder(_options.length, _sentence);
     return QuestLayout(
       contentAlignment: Alignment.center,
       action: ScenarioQuestAction(
@@ -190,19 +196,21 @@ class _LueckenQuestState extends State<LueckenQuest> {
       content: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
+          if (prompt.isNotEmpty)
+            Text(prompt, style: SoriTextTheme.of(context).gloss),
           Padding(
             padding: const EdgeInsets.symmetric(vertical: Spacing.md),
             child: _sentenceView(context),
           ),
           const SizedBox(height: SoriGaps.questionToOptions),
-          for (final entry in _options.asMap().entries) ...[
+          for (final (position, index) in orderedOptions.indexed) ...[
             SoriAnswerTile(
-              key: ValueKey('answer-${entry.key}'),
-              label: entry.value,
-              index: entry.key,
-              state: _stateFor(entry.key),
-              selected: _selected == entry.key,
-              onTap: _resolved == null ? () => _select(entry.key) : null,
+              key: ValueKey('answer-$index'),
+              label: _options[index],
+              index: position,
+              state: _stateFor(index),
+              selected: _selected == index,
+              onTap: _resolved == null ? () => _select(index) : null,
             ),
             const SizedBox(height: SoriGaps.optionGap),
           ],

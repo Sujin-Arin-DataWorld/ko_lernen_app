@@ -335,6 +335,38 @@
             "Use an appropriate Korean honorific for your grandmother, such as -시-. 할머니는 … 읽으세요 is also correct."
           ]
         }
+      },
+      {
+        "id": "L02.G.read-check",
+        "skill": "reading",
+        "sourceKo": "소피: 토요일 세 시에 공원에서 만날까요?\n현우: 그때는 수업이 있어요. 네 시는 어때요?\n소피: 네, 좋아요.",
+        "prompt": {
+          "ko": "두 사람은 언제 어디에서 만나요?",
+          "de": "Wann und wo treffen sich die beiden?",
+          "en": "When and where will the two meet?"
+        },
+        "choices": [
+          "토요일 세 시에 공원에서 만나요.",
+          "토요일 네 시에 공원에서 만나요.",
+          "토요일 네 시에 학교에서 만나요."
+        ],
+        "sampleAnswerKo": "토요일 네 시에 공원에서 만나요.",
+        "criteriaKo": [
+          "마지막에 정한 시간과 처음부터 정한 장소를 찾는다."
+        ],
+        "criteria": {
+          "de": [
+            "Die vereinbarte Uhrzeit und den Treffpunkt erkennen."
+          ],
+          "en": [
+            "Identify the time they agree on and their meeting place."
+          ]
+        },
+        "feedback": {
+          "ko": "세 시에는 현우가 수업을 들어요. 두 사람은 네 시에 만나기로 했어요. 장소는 공원이에요.",
+          "de": "Um drei hat Hyeonu Unterricht. Beide einigen sich auf vier. Der Treffpunkt bleibt der Park.",
+          "en": "Hyeonu has class at three. They agree on four and keep the park as their meeting place."
+        }
       }
     ],
     "reviews": []
@@ -468,6 +500,38 @@
             "Show the order from morning to evening. Use times of day or say what happens before or after another activity.",
             "Make it clear when you usually do each activity. Choose activities that fit your own workdays, school days, or days off."
           ]
+        }
+      },
+      {
+        "id": "L03.G.read-check",
+        "skill": "reading",
+        "sourceKo": "식당 직원: 다섯 시에는 안쪽에 두 분 자리가 있어요. 창가에는 여섯 시에 자리가 나요.\n소피: 여섯 시에는 기차를 타요. 지금 다섯 시니까 여기서 먹고 가요.",
+        "prompt": {
+          "ko": "소피는 지금 어떤 자리를 부탁하면 돼요?",
+          "de": "Um welchen Tisch kann Sophie jetzt bitten?",
+          "en": "Which table can Sophie ask for now?"
+        },
+        "choices": [
+          "다섯 시에 창가 자리요.",
+          "여섯 시에 안쪽 자리요.",
+          "다섯 시에 안쪽 자리요."
+        ],
+        "sampleAnswerKo": "다섯 시에 안쪽 자리요.",
+        "criteriaKo": [
+          "말한 시간에 이용할 수 있는 자리를 고른다."
+        ],
+        "criteria": {
+          "de": [
+            "Einen Tisch auswählen, der zur genannten Zeit frei ist."
+          ],
+          "en": [
+            "Choose a table available at the time given."
+          ]
+        },
+        "feedback": {
+          "ko": "지금 두 사람이 앉을 수 있는 곳은 안쪽이에요. 창가에 자리가 날 때 소피는 기차를 타요.",
+          "de": "Jetzt ist ein Tisch für zwei abseits vom Fenster frei. Wenn der Fensterplatz frei wird, nimmt Sophie den Zug.",
+          "en": "A table away from the window is free for two now. Sophie takes her train when the window table becomes available."
         }
       }
     ],
@@ -605,6 +669,38 @@
             "Give the time as 3 p.m. on Sunday and the meeting place as the park entrance.",
             "Give her a chance to say whether she can come. The invitation itself can serve as that question."
           ]
+        }
+      },
+      {
+        "id": "L04.G.read-check",
+        "skill": "reading",
+        "sourceKo": "소피: 저는 일찍 자요. 밤에 조용한 집을 찾아요. 고양이와 같이 살아요.\n가: 밤에는 조용해요. 고양이도 괜찮아요.\n나: 밤에는 조용해요. 고양이는 안 돼요.\n다: 고양이는 괜찮아요. 밤에는 음악 연습을 해요.",
+        "prompt": {
+          "ko": "소피는 어느 집에 연락하면 좋아요?",
+          "de": "Bei welchem Haushalt sollte Sophie sich melden?",
+          "en": "Which household should Sophie contact?"
+        },
+        "choices": [
+          "가예요.",
+          "나예요.",
+          "다예요."
+        ],
+        "sampleAnswerKo": "가예요.",
+        "criteriaKo": [
+          "집을 구하는 사람의 두 조건을 함께 확인한다."
+        ],
+        "criteria": {
+          "de": [
+            "Beide Bedingungen der Wohnungssuchenden berücksichtigen."
+          ],
+          "en": [
+            "Check both conditions the person needs in a home."
+          ]
+        },
+        "feedback": {
+          "ko": "소피는 밤에 조용한 집이 필요해요. 고양이도 데려가야 해요. 가는 두 조건이 다 맞아요.",
+          "de": "Sophie braucht nachts Ruhe und möchte ihre Katze mitbringen. Beides geht bei 가.",
+          "en": "Sophie needs quiet at night and wants to bring her cat. Household 가 meets both needs."
         }
       }
     ],

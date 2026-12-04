@@ -7948,8 +7948,20 @@ abstract class AppL10n {
   /// No description provided for @clozeInstruction.
   ///
   /// In de, this message translates to:
-  /// **'Wähle das fehlende Wort.'**
+  /// **'Ergänze den Satz, den du hörst. Du kannst das fehlende Wort auch mithilfe der Übersetzung wählen.'**
   String get clozeInstruction;
+
+  /// No description provided for @courseClozeMeaningInstruction.
+  ///
+  /// In de, this message translates to:
+  /// **'Wähle das fehlende Wort, das zur Übersetzung passt.'**
+  String get courseClozeMeaningInstruction;
+
+  /// No description provided for @courseUnitWordGameScope.
+  ///
+  /// In de, this message translates to:
+  /// **'Diese Spiele verwenden die Wörter dieser Einheit. In der Spielhalle können Wortketten und Kreuzworträtsel auch Wörter aus früheren Einheiten enthalten.'**
+  String get courseUnitWordGameScope;
 
   /// No description provided for @clozeEmptyBody.
   ///
@@ -11483,6 +11495,12 @@ abstract class AppL10n {
   /// In de, this message translates to:
   /// **'Tippe auf ein Szenario und übe echte Alltagssituationen. Alle Niveaus sind direkt verfügbar.'**
   String get coachScenariosBody;
+
+  /// No description provided for @questRebuildRecordingInstruction.
+  ///
+  /// In de, this message translates to:
+  /// **'Bilde den Satz aus der Aufnahme nach. Achte auf die Reihenfolge der Wörter.'**
+  String get questRebuildRecordingInstruction;
 
   /// No description provided for @questSatzBauenInstruction.
   ///
@@ -21287,6 +21305,12 @@ abstract class AppL10n {
   /// In de, this message translates to:
   /// **'Wähle ein Stück für dein Zimmer. Die anderen Stücke können in einer späteren Schatztruhe wiederkommen.'**
   String get najeonChestPickBody;
+
+  /// No description provided for @rewardChestCoinsSaved.
+  ///
+  /// In de, this message translates to:
+  /// **'Diese Yeopjeon sind bereits sicher in deinem Guthaben.'**
+  String get rewardChestCoinsSaved;
 
   /// No description provided for @najeonChestEmptyTitle.
   ///

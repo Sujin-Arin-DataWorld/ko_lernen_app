@@ -4522,7 +4522,16 @@ class AppL10nEn extends AppL10n {
   String get clozeDesc => 'The missing word in a sentence';
 
   @override
-  String get clozeInstruction => 'Choose the missing word.';
+  String get clozeInstruction =>
+      'Complete the sentence you hear. You can also use the translation to choose the missing word.';
+
+  @override
+  String get courseClozeMeaningInstruction =>
+      'Choose the missing word that matches the translation.';
+
+  @override
+  String get courseUnitWordGameScope =>
+      'These games use only this unit’s words. In the arcade, word chains and crosswords can also use words from earlier units.';
 
   @override
   String get clozeEmptyBody =>
@@ -6628,6 +6637,10 @@ class AppL10nEn extends AppL10n {
   @override
   String get coachScenariosBody =>
       'Tap a scenario to practice real everyday situations. Every level is available right away.';
+
+  @override
+  String get questRebuildRecordingInstruction =>
+      'Rebuild the sentence you hear. Listen for the word order.';
 
   @override
   String get questSatzBauenInstruction => 'Tap the words in the correct order';
@@ -12480,6 +12493,10 @@ class AppL10nEn extends AppL10n {
   @override
   String get najeonChestPickBody =>
       'Choose one piece for your room. The other pieces can appear in a later treasure chest.';
+
+  @override
+  String get rewardChestCoinsSaved =>
+      'These yeopjeon are already saved in your balance.';
 
   @override
   String get najeonChestEmptyTitle => 'No treasure chest waiting';

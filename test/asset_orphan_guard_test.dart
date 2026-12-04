@@ -26,9 +26,6 @@ void main() {
   /// 하고, 없으면 그 폴더를 렌더하는 코드가 사라졌다는 뜻이라 테스트가 깨진다.
   /// 면제 폴더를 늘릴 때는 반드시 근거 문자열을 함께 적을 것.
   const dynamicDirs = <String, String>{
-    // Both seal levels and languages load their actual atlases and titles in
-    // level_seal_celebration_test, which checks the whole directory for orphans.
-    'assets/illustrations/milestones/': r"'seal-$level-$i'",
     // IlDuR16ArtCatalog validates the content-addressed paths; ildu_r16_art_test
     // verifies every referenced image's SHA and the complete file set.
     'assets/illustrations/ildu_r16/': 'assets/illustrations/ildu_r16/',
@@ -214,8 +211,11 @@ void main() {
 
   test('번들에 들어가는 모든 에셋을 lib/ 가 부른다', () {
     final catalog = CourseStudyCatalog.fromJson(
-      jsonDecode(File(CourseStudyCatalog.assetPath).readAsStringSync()),
-      jsonDecode(File(CourseStudyCatalog.storyPath).readAsStringSync())['introduction'],
+      jsonDecode(File(CourseStudyCatalog.assetPath).readAsStringSync())
+          as Map<String, dynamic>,
+      (jsonDecode(File(CourseStudyCatalog.storyPath).readAsStringSync())
+              as Map<String, dynamic>)['introduction']
+          as Map<String, dynamic>,
     );
     final courseVisuals = {
       for (final level in catalog.levels)
@@ -226,8 +226,9 @@ void main() {
             ...unit.objectivePractice,
           ],
         ])
-          if (item.sourceAnimation case final String path) path,
+          ...[item.sourceImage, item.sourceAnimation].whereType<String>(),
     };
+    expect(libSource, contains(CourseStudyCatalog.assetPath));
     for (final path in courseVisuals) {
       expect(File(path).existsSync(), isTrue, reason: path);
       expect(assetDirs, contains(path.substring(0, path.lastIndexOf('/') + 1)));

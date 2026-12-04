@@ -65,7 +65,7 @@
           "korean": "큰 사이즈는 이 색이 없어요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "In der größeren Größe ist diese Farbe ausverkauft.",
+            "de": "In der größeren Größe haben wir diese Farbe nicht.",
             "en": "We don't have this color in the larger size."
           }
         },
@@ -125,7 +125,7 @@
         {
           "speaker": "clerk",
           "ko": "큰 사이즈는 이 색이 없어요.",
-          "de": "In der größeren Größe ist diese Farbe ausverkauft.",
+          "de": "In der größeren Größe haben wir diese Farbe nicht.",
           "en": "We don't have this color in the larger size."
         },
         {
@@ -200,7 +200,8 @@
               "무엇을 도와드릴까요?",
               "사이즈가 작아서 바꾸고 싶어요.",
               "영수증 있으세요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -417,7 +418,8 @@
               "어서 오세요.",
               "택배 찾으러 왔어요.",
               "도착 알림 보여 주세요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -622,7 +624,8 @@
               "와, 생각보다 너무 매워요.",
               "괜찮아요? 물 줄까요?",
               "물보다 밥이 있으면 좋겠어요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -827,7 +830,8 @@
               "마야, 메일에 첨부파일이 없어요.",
               "어? 다시 보냈는데요.",
               "두 번째 메일에도 없어요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1034,7 +1038,8 @@
               "한국에 온 지 얼마나 됐어요?",
               "이제 세 달 됐어요.",
               "한국 생활은 어때요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1239,7 +1244,8 @@
               "나 큰일 났어. 열쇠를 방에 두고 왔어.",
               "가방에도 없어?",
               "응, 책상 위에 있어."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1444,7 +1450,8 @@
               "큰일이야. 케이블을 안 가져왔어.",
               "기숙사에 있어?",
               "응. 책상에 두고 왔어."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1649,7 +1656,8 @@
               "갑자기 취소해서 미안해.",
               "집에 일이 생겨서 오늘은 못 갈 것 같아.",
               "알겠어. 그런데 조금 서운했어."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -1854,7 +1862,8 @@
               "이 사진 올려도 돼?",
               "이건 내 얼굴이 이상하게 나왔어.",
               "그럼 이 사진은 어때?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2070,7 +2079,8 @@
               "안녕하세요. 무엇을 도와드릴까요?",
               "발목이 아파서 오늘 수업을 못 가요.",
               "오늘 수업을 취소할까요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2275,7 +2285,8 @@
               "다니엘, 우리 막차를 놓쳤어.",
               "사진을 찍어서 시간을 못 봤네.",
               "다음 버스는 내일 아침이야."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2480,7 +2491,8 @@
               "저기요. 카드가 안 돼요.",
               "한 번 다시 찍어 보세요.",
               "다시 해도 안 돼요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2685,7 +2697,8 @@
               "네, 무슨 일이세요?",
               "제 택배가 여기 온 것 같아요.",
               "아, 문 앞에 있던 상자요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -2890,7 +2903,8 @@
               "어디가 불편하세요?",
               "어제부터 목이 아파요.",
               "기침도 조금 나요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3099,7 +3113,8 @@
               "토요일에 이 전시 보러 갈래요?",
               "토요일에는 일이 있어서 안 돼요.",
               "그럼 일요일은 어때요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3304,7 +3319,8 @@
               "지하철이 늦어서 십 분쯤 늦을 것 같아.",
               "괜찮아. 나도 아직 가는 중이야.",
               "너도 늦어?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3461,7 +3477,7 @@
                 "en": "Can we eat it now?"
               },
               {
-                "de": "Ist dieses Stück fertig?",
+                "de": "Ist diese Seite schon durch?",
                 "en": "Is this side okay?"
               },
               {
@@ -3511,7 +3527,8 @@
               "이제 먹어도 돼요?",
               "조금만 더 구워야 돼요. 여기 아직 빨개요.",
               "이쪽은 괜찮아요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3727,7 +3744,8 @@
               "기사님, 천천히 좀 가 주실 수 있을까요?",
               "아, 네. 죄송합니다.",
               "차선을 자주 바꿔서 조금 무서워요."
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -3943,7 +3961,8 @@
               "죄송한데, 여기 제 자리예요.",
               "아, 제가 좌석 번호를 잘못 봤어요.",
               "표에 몇 번이라고 되어 있어요?"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -4044,7 +4063,7 @@
           "speaker": "christian",
           "ko": "그럼 제로콜라 두 개랑 감자튀김 하나 살까?",
           "de": "Dann zwei Cola Zero und einmal Pommes?",
-          "en": "Then how about two Coke Zeros and one fries?"
+          "en": "Then shall we get two Coke Zeros and an order of fries?"
         },
         {
           "speaker": "user",
@@ -4151,7 +4170,9 @@
             "distractors": [
               "감자튀김을",
               "발바닥이"
-            ]
+            ],
+            "audioKo": "아, 저기 자리가 있다. 저기 앉을까?",
+            "matchRecordingOrder": true
           }
         },
         {
@@ -4399,14 +4420,19 @@
             "distractors": [
               "여권을",
               "체크카드도"
-            ]
+            ],
+            "acceptedOrders": [
+              "제 번호 여기 적을게요."
+            ],
+            "audioKo": "여기 제 번호 적을게요.",
+            "matchRecordingOrder": true
           }
         }
       ],
       "culturalNote": {
-        "ko": "외국인이 한국에서 계좌를 만들려면 외국인등록증과 한국 휴대폰 번호가 있어야 하는 경우가 많아요.",
-        "de": "Als Ausländer braucht man in Korea oft die Ausländerkarte und eine koreanische Handynummer, um ein Konto zu eröffnen.",
-        "en": "As a foreigner in Korea, you often need your alien registration card and a Korean phone number to open a bank account."
+        "ko": "이 은행의 직원은 여권과 필요한 서류, 연락할 번호를 확인해요. 계좌를 만들 때에는 이용할 은행에 어떤 서류가 필요한지 물어볼 수 있어요.",
+        "de": "In dieser Filiale fragt die Person am Schalter nach dem Reisepass, den benötigten Unterlagen und einer Telefonnummer. Wer ein Konto eröffnen möchte, kann bei der jeweiligen Bank nach den erforderlichen Unterlagen fragen.",
+        "en": "At this branch, the bank employee checks the passport, the required documents and a contact number. When opening an account, you can ask the bank which documents to bring."
       },
       "shelf": "a2_money",
       "backdrop": "bank"
@@ -4634,14 +4660,16 @@
             "distractors": [
               "계란을",
               "두 봉지는"
-            ]
+            ],
+            "audioKo": "네, 여기요. 사과는 하나 더 넣어 드렸어요.",
+            "matchRecordingOrder": true
           }
         }
       ],
       "culturalNote": {
-        "ko": "시장에서는 많이 사면 값을 깎아 주거나 덤으로 하나 더 주는 문화가 있어요.",
-        "de": "Auf dem Markt ist es üblich, den Preis zu senken oder eine Zugabe zu geben, wenn man viel kauft.",
-        "en": "At traditional markets, it's common to get a discount or a free extra item when you buy a lot."
+        "ko": "이 장면에서는 손님이 사과 두 봉지를 사면 조금 싸게 살 수 있는지 물어요. 상인이 값을 깎아 주고 사과 하나를 더 주는데, 이렇게 더 주는 것을 ‘덤’이라고 해요.",
+        "de": "Hier fragt die Kundschaft, ob zwei Tüten Äpfel zusammen etwas günstiger sind. Am Stand gibt es einen Preisnachlass und einen zusätzlichen Apfel. So eine kostenlose Zugabe heißt 덤.",
+        "en": "Here the shopper asks whether two bags of apples would cost a little less together. The seller lowers the price and adds an extra apple. A free extra like this is called 덤."
       },
       "shelf": "a2_buy",
       "backdrop": "market"
@@ -4875,7 +4903,9 @@
             "distractors": [
               "구석에",
               "월요일에"
-            ]
+            ],
+            "audioKo": "감사해요. 궁금한 게 있으면 또 여쭤볼게요.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -5118,14 +5148,16 @@
             "distractors": [
               "반말로만",
               "인사만"
-            ]
+            ],
+            "audioKo": "알았어. 존댓말로 인사할게.",
+            "matchRecordingOrder": true
           }
         }
       ],
       "culturalNote": {
-        "ko": "어른께 물건을 드릴 때는 두 손으로 드리고, 빈손으로 찾아가지 않는 게 예의예요.",
-        "de": "Wenn man älteren Menschen etwas gibt, reicht man es mit beiden Händen, und man kommt nicht mit leeren Händen zu Besuch.",
-        "en": "When giving something to an elder, you offer it with both hands, and it's polite not to visit empty-handed."
+        "ko": "수진은 부모님이 작은 선물을 좋아하신다고 말해요. 집을 방문하기 전에 어떤 인사나 선물이 좋을지 초대한 사람에게 물어볼 수 있어요.",
+        "de": "Sujin erzählt, dass sich ihre Eltern über ein kleines Geschenk freuen. Vor einem Besuch kann man die Person, die eingeladen hat, nach einem passenden Gruß oder Mitbringsel fragen.",
+        "en": "Sujin says her parents would enjoy a small gift. Before a visit, you can ask your host what greeting or gift might suit the occasion."
       },
       "shelf": "a2_partner",
       "backdrop": "home"
@@ -5354,12 +5386,14 @@
           ],
           "data": {
             "targetKo": "다행이에요. 수강료는 얼마예요?",
-            "promptDe": "Zum Glück. Wie viel kostet die Anmeldung?",
+            "promptDe": "Gut zu wissen. Was kostet der Kurs?",
             "promptEn": "That's good to know. How much does the class cost?",
             "distractors": [
               "매트는",
               "저녁에"
-            ]
+            ],
+            "audioKo": "다행이에요. 수강료는 얼마예요?",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -5598,7 +5632,9 @@
             "distractors": [
               "여덟 시에",
               "성함이"
-            ]
+            ],
+            "audioKo": "다니엘이에요. 혹시 늦으면 전화드릴게요.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -5771,7 +5807,7 @@
             "audioKo": "좋은데, 나 열 시까지는 집에 가야 돼.",
             "options": [
               {
-                "de": "Sounds good, but I need to be home by ten.",
+                "de": "Klingt gut, aber ich muss bis zehn zu Hause sein.",
                 "en": "Sounds good, but I need to be home by ten."
               },
               {
@@ -5829,7 +5865,9 @@
             "distractors": [
               "문자를",
               "열 시까지"
-            ]
+            ],
+            "audioKo": "수진이한테도 연락해 볼까? 근처에 있을 것 같은데.",
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -6003,7 +6041,7 @@
             "audioKo": "나는 최애 응원봉 살 거야. 색이 진짜 예뻐.",
             "options": [
               {
-                "de": "I'm getting my bias's light stick. The color is really pretty.",
+                "de": "Ich hole mir den Leuchtstab meines Lieblingsidols. Die Farbe ist echt schön.",
                 "en": "I'm getting my bias's light stick. The color is really pretty."
               },
               {
@@ -6061,14 +6099,16 @@
             "distractors": [
               "포토카드가",
               "최애가"
-            ]
+            ],
+            "audioKo": "조금만 참자. 거의 다 왔어.",
+            "matchRecordingOrder": true
           }
         }
       ],
       "culturalNote": {
-        "ko": "'최애'는 가장 좋아하는 멤버를 뜻하고, '응원봉'은 그 그룹의 공식 야광봉이에요.",
-        "de": "„Choe-ae\" bedeutet das Lieblingsmitglied, und „Eungwonbong\" ist der offizielle Leuchtstab der Gruppe.",
-        "en": "'Choe-ae' means your favorite member, and 'eungwonbong' is the group's official light stick."
+        "ko": "이 대화에서 ‘최애’는 자신이 가장 좋아하는 멤버예요. ‘응원봉’은 응원할 때 드는 막대 모양의 도구로, 가수나 그룹의 공식 응원봉도 있어요.",
+        "de": "In diesem Gespräch ist 최애 das persönliche Lieblingsmitglied. Ein 응원봉 ist ein Stab, mit dem Fans jemanden anfeuern. Es gibt auch offizielle Leuchtstäbe einzelner Gruppen oder Musikschaffender.",
+        "en": "Here 최애 means someone’s favorite member. A 응원봉 is a stick fans hold to cheer someone on. Some artists and groups have official light sticks."
       },
       "shelf": "a2_fandom",
       "backdrop": "market"
@@ -6273,7 +6313,8 @@
               "여섯 시에는",
               "역 안에서",
               "길 조심하고"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -6484,7 +6525,8 @@
             "distractors": [
               "내일",
               "아침에"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         },
         {
@@ -6515,8 +6557,8 @@
               "비빔밥"
             ],
             "correctIndex": 0,
-            "promptDe": "Welches Gericht schlägt Minho im Gespräch vor? Ergänze seine Aussage.",
-            "promptEn": "Which dish does Minho suggest in the conversation? Complete his line."
+            "promptDe": "Minho schlägt gebratenen Reis mit Kimchi vor. Wie sagt er das auf Koreanisch?",
+            "promptEn": "Minho suggests fried rice with kimchi. How does he say that in Korean?"
           }
         }
       ],
@@ -6727,7 +6769,8 @@
             "distractors": [
               "내일",
               "아침에"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         },
         {
@@ -6951,7 +6994,8 @@
             "distractors": [
               "내일",
               "아침에"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         },
         {
@@ -7136,8 +7180,8 @@
             "concept_a2_work_study"
           ],
           "data": {
-            "promptDe": "Ich habe die Angabe online gesehen und will sie deshalb noch einmal in einer offiziellen Quelle prüfen.",
-            "promptEn": "I saw it online, so I'm going to check it again in an official source.",
+            "promptDe": "Noch nicht. Ich habe es im Internet gesehen. Ich prüfe die Informationen zu Hwaseong noch einmal.",
+            "promptEn": "Not yet. I saw it online. I'll check the Hwaseong information again.",
             "options": [
               {
                 "ko": "아직요. 인터넷에서 봤어요. 수원화성 안내를 다시 확인할게요."
@@ -7170,7 +7214,8 @@
               "인터넷에서 바로",
               "친구가 말한 대로",
               "사진을 지우고"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -7356,7 +7401,8 @@
               "집들이는",
               "종이로만",
               "다음 주에"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -7542,7 +7588,8 @@
               "다음 달에",
               "장식은 많이",
               "선물 대신"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -7728,7 +7775,8 @@
               "아마 다음에",
               "그냥 아무거나",
               "확인 없이"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -7914,7 +7962,8 @@
               "아마 다음에",
               "그냥 아무거나",
               "확인 없이"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],
@@ -8100,7 +8149,8 @@
               "아마 다음에",
               "그냥 아무거나",
               "확인 없이"
-            ]
+            ],
+            "matchRecordingOrder": true
           }
         }
       ],

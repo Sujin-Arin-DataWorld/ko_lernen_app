@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:convert';
 
 import 'package:ko_lernen_app/services/sound_service.dart';
 import 'package:ko_lernen_app/models/quest.dart';
@@ -665,7 +666,12 @@ void main() {
       expect(currentPick().id, unit.id);
       expect(currentPick().title.en, unit.title.en);
       expect(controller.value!.destination!.route, '/course/study');
-      expect(prefs.getString('kl_course_study_progress_v1_local'), isNull);
+      final saved = prefs.getString('kl_course_study_progress_v1_local');
+      // Loading Today's plan may persist the plan before any study is recorded.
+      final progress = saved == null ? null : jsonDecode(saved) as Map;
+      expect(progress?['storyCompleted'] ?? false, isFalse);
+      expect(progress?['units'] ?? const {}, isEmpty);
+      expect(progress?['gates'] ?? const {}, isEmpty);
       await tester.tap(find.text('Learn').last);
       await pumpUntilFound(
         tester,

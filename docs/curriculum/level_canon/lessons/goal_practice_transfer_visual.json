@@ -26,6 +26,46 @@
       }
     }
   ],
+  "L09.U02": [
+    {
+      "id": "L09.U02.transfer-practice.classroom-intent",
+      "role": "objective",
+      "skill": "listening",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "수업에서 강사가 두 사례를 설명합니다. 학생이 처음에 원한 도움과 다음에 원한 도움은 어떻게 다른가요? 강사는 두 사례를 대비해 어떤 방식의 도움을 권하는 듯한가요? 들은 표현 하나를 근거로 적으세요.",
+        "de": "Eine Lehrkraft schildert im Unterricht zwei Fälle. Worin unterschied sich die gewünschte Hilfe? Welche Art von Hilfe scheint die Lehrkraft durch den Vergleich zu empfehlen? Belege deine Deutung mit einem gehörten Ausdruck.",
+        "en": "Listen to an instructor describe two classroom examples. How did the help the student wanted change? What kind of help does the instructor seem to recommend by contrasting the two cases? Support your reading with a phrase you heard."
+      },
+      "sourceKo": "",
+      "modelKo": "처음에는 조사를 고쳐 달라고 했다. 다음에는 두 문장을 먼저 비교하고 조사에 따라 뜻이 왜 달라지는지만 물었다. 강사는 뜻의 차이를 설명받고도 문장 선택과 그 이유는 자기 말로 말해 보는 방법을 권하는 듯하다. ‘어느 문장이 자기 뜻에 맞는지 스스로 설명했고요’가 그 근거다.",
+      "audio": [
+        {
+          "textKo": "처음에는 한 학생이 조사를 고쳐 달라고 했더니 도구가 문단 전체를 써 줬어요. 학생은 그대로 냈지만 왜 그 조사를 썼는지 설명하지 못했죠.",
+          "speaker": "강사",
+          "voice": "female",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "다음엔 자기가 쓴 두 문장을 먼저 비교하고, 조사에 따라 뜻이 왜 달라지는지만 물었어요. 수업에서는 어느 문장이 자기 뜻에 맞는지 스스로 설명했고요.",
+          "speaker": "강사",
+          "voice": "female",
+          "pauseMs": 500
+        }
+      ],
+      "feedback": {
+        "ko": "두 번째에는 조사에 따라 달라지는 뜻을 설명받고 자기 문장을 고르는 일이 중요해요. ‘왜 달라지는지만 물었어요’와 ‘스스로 설명했고요’를 다시 들어 보세요.",
+        "de": "Im zweiten Fall ging es um die Bedeutungsunterschiede und die eigene Wahl des Satzes. Hör noch einmal auf 왜 달라지는지만 물었어요 und 스스로 설명했고요.",
+        "en": "The second example focuses on the difference in meaning and the student's own choice of sentence. Listen again for 왜 달라지는지만 물었어요 and 스스로 설명했고요."
+      },
+      "criteria": {
+        "ko": ["첫 요청과 둘째 요청의 목적을 가른다.", "강사가 권하는 듯한 도움을 들은 표현으로 뒷받침한다."],
+        "de": ["Den Zweck der ersten und der zweiten Bitte unterscheiden.", "Die vermutete Empfehlung der Lehrkraft mit einem gehörten Ausdruck belegen."],
+        "en": ["Distinguish the aims of the two requests.", "Support the inferred recommendation with a phrase from the recording."]
+      },
+      "criteriaKo": ["첫 요청과 둘째 요청의 목적을 가른다.", "강사가 권하는 듯한 도움을 들은 표현으로 뒷받침한다."]
+    }
+  ],
   "L09.U07": [
     {
       "id": "L09.U07.transfer-practice.silent-genres",
@@ -52,6 +92,58 @@
         "de": "In I bleibt der Schirm zurück und verbindet die beiden aufeinanderfolgenden Szenen. II zeigt denselben Ort vor und nach der Reparatur. III vergleicht das Ergebnis mit demselben Gewicht, während sich die Form des Papiers ändert.",
         "en": "In I, the umbrella is left behind and links the two scenes. II keeps the location fixed and shows it before and after the repair. III uses the same weight to compare what happens when the shape of the paper changes."
       }
+    }
+  ],
+  "L12.U11": [
+    {
+      "id": "L12.U11.transfer-practice.research-claims",
+      "role": "objective",
+      "skill": "listening",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "지역 조사와 급식 비교에 관한 두 대화를 들으세요. 질문자가 확인받고 싶어 한 주장과, 답변자가 그 주장에 붙인 한계를 각각 적으세요. 답변에서 들은 범위나 조건 표현을 한 가지씩 인용하세요.",
+        "de": "Hör zwei Gespräche über eine lokale Befragung und einen Vergleich in der Kantine. Welche Behauptung wollte die fragende Person jeweils bestätigt haben, und wie schränkte die Antwort sie ein? Zitiere aus jeder Antwort einen Ausdruck, der den Geltungsbereich oder eine Bedingung zeigt.",
+        "en": "Listen to two exchanges about a local survey and a cafeteria comparison. For each, identify the claim the questioner wanted confirmed and the limit the reply places on it. Quote one phrase from each reply that marks scope or a condition."
+      },
+      "sourceKo": "",
+      "modelKo": "첫 질문은 주민의 성격으로 모임 불참을 설명하려 한다. 연구자는 ‘복지관을 이용하는 분만 조사했어요’라고 범위를 한정해 전체 주민의 원인을 단정할 수 없게 한다. 둘째 질문은 작은 그릇을 원인으로 보려 하지만 같은 주에 메뉴도 바뀌었다. ‘메뉴가 같을 때도 그런지’ 다시 비교해야 그릇의 영향을 판단할 수 있다.",
+      "audio": [
+        {
+          "speaker": "기자",
+          "voice": "male",
+          "textKo": "주민이 모임에 안 나오는 이유가 성격 때문이라고 봐도 될까요?",
+          "pauseMs": 500
+        },
+        {
+          "speaker": "연구자",
+          "voice": "female",
+          "textKo": "복지관을 이용하는 분만 조사했어요. 그중에는 돌봄 때문에 저녁 모임에 가기 어렵다고 답한 분이 여럿 있었습니다.",
+          "pauseMs": 500
+        },
+        {
+          "speaker": "진행자",
+          "voice": "female",
+          "textKo": "작은 그릇을 쓴 주에 남은 음식이 줄었다면, 그릇 덕분이라고 방송해도 될까요?",
+          "pauseMs": 500
+        },
+        {
+          "speaker": "급식 담당자",
+          "voice": "male",
+          "textKo": "음식은 덜 남았지만 그 주에 메뉴도 바꿨어요. 메뉴가 같을 때도 그런지 보려면 다시 비교해야죠.",
+          "pauseMs": 500
+        }
+      ],
+      "feedback": {
+        "ko": "첫 대화는 누가 조사에 포함됐는지, 둘째는 무엇을 같게 두고 비교해야 하는지가 핵심이에요. 다시 들을 때 질문자가 결론을 확인하려는 말끝과 답변자가 범위를 좁히거나 조건을 붙이는 표현을 각각 짚어 보세요.",
+        "de": "Beim ersten Gespräch zählt, wer in die Befragung einbezogen wurde. Beim zweiten kommt es darauf an, was für einen Vergleich gleich bleiben muss. Achte beim erneuten Hören darauf, wie die Fragen auf Bestätigung zielen und wie die Antworten den Geltungsbereich begrenzen.",
+        "en": "Focus on who was included in the survey and what would need to stay the same in the comparison. On replay, notice how the questions seek confirmation and how the replies narrow the scope or add a condition."
+      },
+      "criteria": {
+        "ko": ["두 질문이 확인받으려 한 주장을 각각 짚는다.", "조사 범위와 비교 조건을 들은 표현으로 각각 뒷받침한다."],
+        "de": ["Benennen, welche Behauptung jede Frage bestätigen lassen soll.", "Stichprobe und Vergleichsbedingung jeweils mit einer gehörten Formulierung belegen."],
+        "en": ["Identify the claim each questioner wants confirmed.", "Support both the survey scope and the comparison condition with phrases from the recording."]
+      },
+      "criteriaKo": ["두 질문이 확인받으려 한 주장을 각각 짚는다.", "조사 범위와 비교 조건을 들은 표현으로 각각 뒷받침한다."]
     }
   ]
 }

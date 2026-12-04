@@ -352,8 +352,8 @@
     },
     {
       "ko": "오전",
-      "de": "Vormittag",
-      "en": "morning (a.m.)"
+      "de": "Vormittag (bei Uhrzeiten: 0 bis vor 12 Uhr)",
+      "en": "morning (a.m. in clock times)"
     }
   ],
   "L01.U10": [
@@ -432,8 +432,8 @@
     },
     {
       "ko": "오후",
-      "de": "Nachmittag",
-      "en": "afternoon (p.m.)"
+      "de": "Nachmittag (bei Uhrzeiten: 12 bis vor 24 Uhr)",
+      "en": "afternoon; p.m. in clock times"
     },
     {
       "ko": "영화관",
@@ -585,7 +585,7 @@
     },
     {
       "ko": "세수",
-      "de": "sich das Gesicht waschen",
+      "de": "das Waschen des Gesichts",
       "en": "washing your face"
     },
     {
@@ -1117,8 +1117,8 @@
     },
     {
       "ko": "출근",
-      "de": "Weg zur Arbeit",
-      "en": "going to work"
+      "de": "zur Arbeit gehen",
+      "en": "going in to work"
     }
   ],
   "L08.U02": [
@@ -1253,8 +1253,8 @@
     },
     {
       "ko": "출근",
-      "de": "Weg zur Arbeit",
-      "en": "going to work"
+      "de": "zur Arbeit gehen",
+      "en": "going in to work"
     }
   ],
   "L09.U03": [
@@ -1661,14 +1661,14 @@
     },
     {
       "ko": "전력",
-      "de": "elektrische Energie",
-      "en": "electric power"
+      "de": "Strom",
+      "en": "electricity"
     }
   ],
   "L11.U07": [
     {
       "ko": "증언",
-      "de": "Zeugenaussage",
+      "de": "Aussage einer Zeitzeugin oder eines Zeitzeugen",
       "en": "testimony"
     },
     {
@@ -1910,9 +1910,9 @@
       "en": "historical drama"
     },
     {
-      "ko": "자네",
-      "de": "du (vertrauliche Anrede für eine jüngere oder unterstellte Person)",
-      "en": "you (a familiar form of address to someone younger or junior)"
+      "ko": "제자",
+      "de": "Schüler eines Lehrmeisters",
+      "en": "pupil of a master"
     },
     {
       "ko": "종이",

@@ -16,16 +16,16 @@
     },
     {
       "taskId": "KP09:production:01",
-      "sha256": "0e51a09b640e5beff209ee982279367fbb1a2cf6e31dd61e44abc34fe928afa9",
+      "sha256": "229d42c1593aa7976deb9d60db1600b951386b04463209032331563bc27cab2e",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO, EN and DE individually compared. Verb plain statement in self-talk; no imperative/promise substitution. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored."
+      "note": "KO, EN and DE individually compared. Verb plain statement in self-talk; no imperative/promise substitution. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP09:grammar:02",
@@ -42,16 +42,16 @@
     },
     {
       "taskId": "KP09:production:02",
-      "sha256": "2bb2ab619cf782ec9d6a0d92cadf84a7067cd5ab68c6ae54eabfe805ea9b43a7",
+      "sha256": "81e21cbb465e288004cea838d03459dc649000a240a75767077008352d065351",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO, EN and DE individually compared. Question-final 니 in explicitly agreed casual relationship, not causal connective. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored."
+      "note": "KO, EN and DE individually compared. Question-final 니 in explicitly agreed casual relationship, not causal connective. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP09:grammar:03",
@@ -68,16 +68,16 @@
     },
     {
       "taskId": "KP09:production:03",
-      "sha256": "cf33fd47610b484bdd9e65448f21fb5eb7cbaaf7c89dda7890d4620453811866",
+      "sha256": "9fbfabae488cde8d6dca8ddd1f97a62d8136596bf72af589da2243b551c1ab3e",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO, EN and DE individually compared. Shared proposal 자, not listener-only instruction or temporal connective. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored."
+      "note": "KO, EN and DE individually compared. Shared proposal 자, not listener-only instruction or temporal connective. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP09:grammar:04",
@@ -146,16 +146,16 @@
     },
     {
       "taskId": "KP09:production:06",
-      "sha256": "d70ed5e7cbb94ce64a9b9a432fd9ee1c08bda9d5e92e14ccae8958d1623e2a4c",
+      "sha256": "cde1c83ae7a47a702fb7f66d533e7e86829d662caf5ff553854233c23b3bf021",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO, EN and DE individually compared. Sentence-final experiential impression 던데2, direct visit/viewing specified, no hearsay. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored."
+      "note": "KO, EN and DE individually compared. Sentence-final experiential impression 던데2, direct visit/viewing specified, no hearsay. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP09:grammar:07",
@@ -198,16 +198,16 @@
     },
     {
       "taskId": "KP09:production:08",
-      "sha256": "c9db4cd2eba02e5c5c3e29e863ff44b4e54d2526e20496b27b163a72d23c46df",
+      "sha256": "3dac6d4c231a0cbaeb156c532ba24296f66a38be7abb94db3bd9922e805f70e9",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO, EN and DE individually compared. Politeness particle 요; preceding word carries person/time, not future conversion. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored."
+      "note": "KO, EN and DE individually compared. Politeness particle 요; preceding word carries person/time, not future conversion. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP09:grammar:09",
@@ -224,16 +224,16 @@
     },
     {
       "taskId": "KP09:production:09",
-      "sha256": "b0dda4ca2eef23582e2736b6dc0e14feb28ea18e689d1970b5873a15d91407ff",
+      "sha256": "0f69c923d740b734ebf0dadcf89dae4f58c6e2c52ce72c82aeec86f0455ede03",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO, EN and DE individually compared. Earlier past contrasted with explicit current situation; no automatic English past-perfect equivalence. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored."
+      "note": "KO, EN and DE individually compared. Earlier past contrasted with explicit current situation; no automatic English past-perfect equivalence. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP09:grammar:10",

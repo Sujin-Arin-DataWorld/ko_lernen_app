@@ -4540,7 +4540,16 @@ class AppL10nDe extends AppL10n {
   String get clozeDesc => 'Das fehlende Wort im Satz';
 
   @override
-  String get clozeInstruction => 'Wähle das fehlende Wort.';
+  String get clozeInstruction =>
+      'Ergänze den Satz, den du hörst. Du kannst das fehlende Wort auch mithilfe der Übersetzung wählen.';
+
+  @override
+  String get courseClozeMeaningInstruction =>
+      'Wähle das fehlende Wort, das zur Übersetzung passt.';
+
+  @override
+  String get courseUnitWordGameScope =>
+      'Diese Spiele verwenden die Wörter dieser Einheit. In der Spielhalle können Wortketten und Kreuzworträtsel auch Wörter aus früheren Einheiten enthalten.';
 
   @override
   String get clozeEmptyBody =>
@@ -6652,6 +6661,10 @@ class AppL10nDe extends AppL10n {
   @override
   String get coachScenariosBody =>
       'Tippe auf ein Szenario und übe echte Alltagssituationen. Alle Niveaus sind direkt verfügbar.';
+
+  @override
+  String get questRebuildRecordingInstruction =>
+      'Bilde den Satz aus der Aufnahme nach. Achte auf die Reihenfolge der Wörter.';
 
   @override
   String get questSatzBauenInstruction =>
@@ -12538,6 +12551,10 @@ class AppL10nDe extends AppL10n {
   @override
   String get najeonChestPickBody =>
       'Wähle ein Stück für dein Zimmer. Die anderen Stücke können in einer späteren Schatztruhe wiederkommen.';
+
+  @override
+  String get rewardChestCoinsSaved =>
+      'Diese Yeopjeon sind bereits sicher in deinem Guthaben.';
 
   @override
   String get najeonChestEmptyTitle => 'Keine Schatztruhe wartet';

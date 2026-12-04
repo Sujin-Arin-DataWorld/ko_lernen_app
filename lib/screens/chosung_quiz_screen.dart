@@ -445,7 +445,21 @@ class _ChosungQuizScreenState extends State<ChosungQuizScreen>
       return;
     }
     final card = _card;
-    final ok = ans == card.korean;
+    final language = Localizations.localeOf(context).languageCode;
+    final meaning = card.translationFor(language).trim().toLowerCase();
+    const beefSpellings = {'쇠고기', '소고기'};
+    final ok =
+        ans == card.korean ||
+        (buildChosungHintPlan(card.korean, _mode).fits(ans) &&
+            ((beefSpellings.contains(card.korean) &&
+                    beefSpellings.contains(ans)) ||
+                (meaning.isNotEmpty &&
+                    _deck.any(
+                      (v) =>
+                          v.korean == ans &&
+                          v.translationFor(language).trim().toLowerCase() ==
+                              meaning,
+                    ))));
     // Capture answer time before persistence I/O. A rejected write retries the
     // same attempt, while this immutable sample is published only once.
     final durationMs = _captureDurationMs();
