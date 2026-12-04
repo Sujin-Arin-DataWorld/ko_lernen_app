@@ -22224,6 +22224,102 @@ abstract class AppL10n {
   /// **'ㅏ ist ein Vokal. Am Silbenanfang ist ㅇ stumm.'**
   String get hangulStartFirstSyllableExplanation;
 
+  /// No description provided for @hangulStartContextWords.
+  ///
+  /// In de, this message translates to:
+  /// **'Wörter und Ausdrücke lesen'**
+  String get hangulStartContextWords;
+
+  /// No description provided for @hangulOriginsLabel.
+  ///
+  /// In de, this message translates to:
+  /// **'Hangul entdecken'**
+  String get hangulOriginsLabel;
+
+  /// No description provided for @hangulOriginsLetterTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Eine Nachricht für dich'**
+  String get hangulOriginsLetterTitle;
+
+  /// No description provided for @hangulOriginsLetterBody.
+  ///
+  /// In de, this message translates to:
+  /// **'안녕 ist ein lockeres Hallo. Koreanisch ist die Sprache. Hangul ist die Schrift.'**
+  String get hangulOriginsLetterBody;
+
+  /// No description provided for @hangulOriginsHistoryTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Warum entstand Hangul?'**
+  String get hangulOriginsHistoryTitle;
+
+  /// No description provided for @hangulOriginsHistoryBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Viele Menschen konnten chinesische Schriftzeichen nur schwer lernen. König Sejong schuf Hangul, damit mehr Menschen ihre eigenen Worte aufschreiben konnten.'**
+  String get hangulOriginsHistoryBody;
+
+  /// No description provided for @hangulOriginsHistoryDates.
+  ///
+  /// In de, this message translates to:
+  /// **'1443 fertiggestellt, 1446 als Hunminjeongeum veröffentlicht.'**
+  String get hangulOriginsHistoryDates;
+
+  /// No description provided for @hangulOriginsSoundTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Vom Laut zur Form'**
+  String get hangulOriginsSoundTitle;
+
+  /// No description provided for @hangulOriginsSoundBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Sag mmm. Deine Lippen schließen sich. Die Form von ㅁ ist dem Mund nachempfunden.'**
+  String get hangulOriginsSoundBody;
+
+  /// No description provided for @hangulOriginsVowelTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Wie ㅏ entstand'**
+  String get hangulOriginsVowelTitle;
+
+  /// No description provided for @hangulOriginsVowelBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Früher stand rechts vom senkrechten Strich ein Punkt. Heute ist es ein kurzer Strich. ㅏ klingt wie das a in Vater.'**
+  String get hangulOriginsVowelBody;
+
+  /// No description provided for @hangulOriginsBuildTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Bau eine Silbe'**
+  String get hangulOriginsBuildTitle;
+
+  /// No description provided for @hangulOriginsBuildBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Lies zuerst ㅁ links und dann ㅏ rechts. Wie klingt die Silbe?'**
+  String get hangulOriginsBuildBody;
+
+  /// No description provided for @hangulOriginsTryAgain.
+  ///
+  /// In de, this message translates to:
+  /// **'Beginne links mit m und lies dann rechts a. Versuch es noch einmal.'**
+  String get hangulOriginsTryAgain;
+
+  /// No description provided for @hangulOriginsResultTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Deine erste Silbe!'**
+  String get hangulOriginsResultTitle;
+
+  /// No description provided for @hangulOriginsResultBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Du hast 마 gelesen! Der Konsonant ㅁ und der Vokal ㅏ bilden zusammen einen Silbenblock.'**
+  String get hangulOriginsResultBody;
+
   /// No description provided for @hangulStartLessonNoun.
   ///
   /// In de, this message translates to:

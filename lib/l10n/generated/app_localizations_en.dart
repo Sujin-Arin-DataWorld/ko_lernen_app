@@ -13086,6 +13086,62 @@ class AppL10nEn extends AppL10n {
       'ㅏ is a vowel. ㅇ is silent at the start of a syllable.';
 
   @override
+  String get hangulStartContextWords => 'Read words and expressions';
+
+  @override
+  String get hangulOriginsLabel => 'Discover Hangul';
+
+  @override
+  String get hangulOriginsLetterTitle => 'A message for you';
+
+  @override
+  String get hangulOriginsLetterBody =>
+      '안녕 is a casual hello. Korean is the language. Hangul is the writing system.';
+
+  @override
+  String get hangulOriginsHistoryTitle => 'Why was Hangul created?';
+
+  @override
+  String get hangulOriginsHistoryBody =>
+      'Chinese characters were hard for many people to learn. King Sejong created Hangul so more people could put their own words in writing.';
+
+  @override
+  String get hangulOriginsHistoryDates =>
+      'Completed in 1443 and published in 1446 as Hunminjeongeum.';
+
+  @override
+  String get hangulOriginsSoundTitle => 'From sound to shape';
+
+  @override
+  String get hangulOriginsSoundBody =>
+      'Say mmm. Your lips close. The shape of ㅁ was based on the shape of the mouth.';
+
+  @override
+  String get hangulOriginsVowelTitle => 'How ㅏ took shape';
+
+  @override
+  String get hangulOriginsVowelBody =>
+      'In the older form a dot sat to the right of the vertical line. Today it is a short stroke. ㅏ sounds like the a in father.';
+
+  @override
+  String get hangulOriginsBuildTitle => 'Build a syllable';
+
+  @override
+  String get hangulOriginsBuildBody =>
+      'Read ㅁ on the left, then ㅏ on the right. How does it sound?';
+
+  @override
+  String get hangulOriginsTryAgain =>
+      'Start on the left with m, then read a on the right. Try again.';
+
+  @override
+  String get hangulOriginsResultTitle => 'Your first syllable!';
+
+  @override
+  String get hangulOriginsResultBody =>
+      'You read 마! The consonant ㅁ and the vowel ㅏ form one syllable block.';
+
+  @override
   String get hangulStartLessonNoun => 'Lesson';
 
   @override

@@ -159,7 +159,7 @@ class HangulStartPanel extends StatelessWidget {
   }
 }
 
-enum HangulStartActionKind { gold, jade, quiet, link }
+enum HangulStartActionKind { gold, celadon, jade, quiet, link }
 
 class HangulStartAction extends StatelessWidget {
   const HangulStartAction({
@@ -177,6 +177,8 @@ class HangulStartAction extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final gold = kind == HangulStartActionKind.gold;
+    final celadon = kind == HangulStartActionKind.celadon;
+    final raised = gold || celadon;
     final jade = kind == HangulStartActionKind.jade;
     final link = kind == HangulStartActionKind.link;
     final color = jade
@@ -190,7 +192,7 @@ class HangulStartAction extends StatelessWidget {
       textAlign: TextAlign.center,
       style: HangulStartStyle.body(
         context,
-        gold
+        raised
             ? 18
             : link
             ? 13
@@ -209,8 +211,10 @@ class HangulStartAction extends StatelessWidget {
         releaseDuration: HangulStartStyle.settle,
         pressCurve: HangulStartStyle.curve,
         releaseCurve: HangulStartStyle.curve,
-        surfaceDepth: gold ? 3 : 0,
-        surfaceEdgeColor: const Color(0xff7c541f),
+        surfaceDepth: raised ? 3 : 0,
+        surfaceEdgeColor: celadon
+            ? HangulStartStyle.deep
+            : const Color(0xff7c541f),
         surfaceRadius: 10,
         child: Opacity(
           opacity: onTap == null ? .65 : 1,
@@ -231,11 +235,13 @@ class HangulStartAction extends StatelessWidget {
                   : Border.all(
                       color: gold
                           ? const Color(0xff996726)
+                          : celadon
+                          ? HangulStartStyle.gold
                           : jade
                           ? HangulStartStyle.jade
                           : HangulStartStyle.seam,
                     ),
-              boxShadow: link || gold
+              boxShadow: link || raised
                   ? null
                   : [
                       BoxShadow(
@@ -250,6 +256,14 @@ class HangulStartAction extends StatelessWidget {
                       begin: Alignment.topCenter,
                       end: Alignment.bottomCenter,
                       colors: [Color(0xfff8dd96), HangulStartStyle.gold],
+                    )
+                  : celadon
+                  ? LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      colors: onTap == null
+                          ? const [Color(0xffe1ded3), Color(0xffb2b4a6)]
+                          : const [Color(0xffc8d3ae), Color(0xff91ad87)],
                     )
                   : null,
               image: gold
@@ -267,8 +281,8 @@ class HangulStartAction extends StatelessWidget {
             child: Align(
               alignment: Alignment.center,
               heightFactor: 1,
-              widthFactor: gold ? null : 1,
-              child: gold
+              widthFactor: raised ? null : 1,
+              child: raised
                   ? Row(
                       children: [
                         const SizedBox(width: Spacing.comfortable),
@@ -474,6 +488,7 @@ class HangulStartScaffold extends StatelessWidget {
     this.canLeave,
     this.bodyKey,
     this.showNavigation = true,
+    this.fullJade = false,
   });
   final String title;
   final Widget body;
@@ -485,6 +500,7 @@ class HangulStartScaffold extends StatelessWidget {
   final bool Function()? canLeave;
   final Key? bodyKey;
   final bool showNavigation;
+  final bool fullJade;
 
   @override
   Widget build(BuildContext context) {
@@ -502,15 +518,19 @@ class HangulStartScaffold extends StatelessWidget {
             child: footer,
           );
     return Scaffold(
-      backgroundColor: HangulStartStyle.paper,
+      backgroundColor: fullJade
+          ? HangulStartStyle.deep
+          : HangulStartStyle.paper,
       body: Stack(
         fit: StackFit.expand,
         children: [
-          const DecoratedBox(
+          DecoratedBox(
             decoration: BoxDecoration(
               image: DecorationImage(
-                image: AssetImage('${HangulStartStyle.art}hanji.png'),
-                opacity: .28,
+                image: AssetImage(
+                  '${HangulStartStyle.art}${fullJade ? 'jade' : 'hanji'}.png',
+                ),
+                opacity: fullJade ? .69 : .28,
                 fit: BoxFit.cover,
               ),
             ),

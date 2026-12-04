@@ -2,7 +2,9 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 
+import '../data/hangul_strokes.dart';
 import '../l10n/generated/app_localizations.dart';
+import '../models/curriculum.dart';
 import '../services/analytics_service.dart';
 import '../services/hangul_foundation_catalog.dart';
 import '../services/hangul_start_progress.dart';
@@ -16,9 +18,13 @@ import '../widgets/sori/hangul_start_material.dart';
 import '../widgets/sori/route_observer.dart';
 import '../widgets/sori/speakable.dart';
 import '../widgets/sori/tokens.dart';
+import 'daily_char_sheet.dart';
 import 'learning_phases_screen.dart';
 
 enum _View { map, lesson, lessonResult, testIntro, test, testResult }
+
+const _originsLesson = 'F01';
+const _originsPages = 6;
 
 /// Opens the real first A1 phase without changing its progress or placement.
 Future<void> openHangulStartA11(BuildContext context) async {
@@ -263,7 +269,11 @@ class _HangulStartScreenState extends State<HangulStartScreen>
   }
 
   int _items(FoundationLesson lesson, int stage) => switch (stage) {
-    1 => lesson.teach.length + (lesson.reading.isEmpty ? 0 : 1),
+    0 when lesson.id == _originsLesson => _originsPages,
+    1 =>
+      lesson.teach.length +
+          (lesson.reading.isEmpty ? 0 : 1) +
+          (_contextWords(lesson).isEmpty ? 0 : 1),
     2 => lesson.build.length,
     3 => lesson.listen.length,
     _ => 1,
@@ -396,6 +406,7 @@ class _HangulStartScreenState extends State<HangulStartScreen>
     bool speed = false,
     String keySuffix = '',
     double? spacing,
+    bool origins = false,
   }) => PopScope(
     canPop:
         !_saving &&
@@ -410,6 +421,8 @@ class _HangulStartScreenState extends State<HangulStartScreen>
       onBack: _back,
       progress: progress,
       speedControl: speed ? const _SpeedChip() : null,
+      fullJade: origins,
+      showNavigation: !origins,
       bodyKey: ValueKey('hangul-start-body-${_view.name}-$keySuffix'),
       onLeave: _stopAudio,
       canLeave: () => !_saving,
@@ -573,6 +586,10 @@ class _HangulStartScreenState extends State<HangulStartScreen>
 
   Widget _lessonScreen() {
     final lesson = _lesson!;
+    if (lesson.id == _originsLesson && _stage == 0) {
+      return _originsScreen();
+    }
+
     final listening = _stage >= 3;
     final item = _stage == 3
         ? lesson.listen[_item]
@@ -616,7 +633,143 @@ class _HangulStartScreenState extends State<HangulStartScreen>
     );
   }
 
+  Widget _originsScreen() {
+    final (heading, explanation) = switch (_item) {
+      0 => (t.hangulOriginsLetterTitle, t.hangulOriginsLetterBody),
+      1 => (t.hangulOriginsHistoryTitle, t.hangulOriginsHistoryBody),
+      2 => (t.hangulOriginsSoundTitle, t.hangulOriginsSoundBody),
+      3 => (t.hangulOriginsVowelTitle, t.hangulOriginsVowelBody),
+      4 => (t.hangulOriginsBuildTitle, t.hangulOriginsBuildBody),
+      _ => (t.hangulOriginsResultTitle, t.hangulOriginsResultBody),
+    };
+    final answering = _item == 4;
+    final last = _item == _originsPages - 1;
+    final audio = _item == 0
+        ? '안녕'
+        : last
+        ? '마'
+        : null;
+    return _frame(
+      title: t.hangulOriginsLabel,
+      progress: '${_item + 1} / $_originsPages',
+      keySuffix: 'origins-$_item',
+      origins: true,
+      children: [
+        Text(
+          heading,
+          textAlign: TextAlign.center,
+          style: HangulStartStyle.heading(
+            context,
+            HangulStartStyle.compact(context) ? 23 : 30,
+            color: HangulStartStyle.light,
+          ),
+        ),
+        _originsVisual(),
+        HangulStartPanel(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            spacing: 8,
+            children: [
+              _body(explanation),
+              if (_item == 1) _small(t.hangulOriginsHistoryDates),
+            ],
+          ),
+        ),
+        if (audio != null)
+          _listenAction(t.hangulStartListenSound, () => _listen(audio)),
+        if (answering)
+          Row(
+            spacing: 8,
+            children: [
+              for (final answer in const ['am', 'ma'])
+                Expanded(
+                  child: HangulStartTile(
+                    selected: _selected == answer,
+                    incorrect: _selected == answer && _correct == false,
+                    onTap: _saving
+                        ? null
+                        : () => setState(() {
+                            _selected = answer;
+                            _correct = null;
+                          }),
+                    child: _body(answer),
+                  ),
+                ),
+            ],
+          ),
+        if (answering && _correct == false) _notice(t.hangulOriginsTryAgain),
+      ],
+      footer: HangulStartAction(
+        kind: HangulStartActionKind.celadon,
+        label: answering
+            ? t.hangulStartCheckAnswer
+            : last
+            ? t.hangulStartBeginLesson
+            : t.hangulStartNext,
+        onTap:
+            _saving ||
+                _playing ||
+                (answering && (_selected == null || _correct == false))
+            ? null
+            : answering
+            ? _checkOrigins
+            : _advanceLesson,
+      ),
+    );
+  }
+
+  Future<void> _checkOrigins() async {
+    if (_selected == 'ma') {
+      await _advanceLesson();
+    } else {
+      setState(() => _correct = false);
+    }
+  }
+
+  Widget _originsVisual() {
+    final (asset, label) = switch (_item) {
+      0 => ('letter', '안녕'),
+      1 => ('history', null),
+      2 => ('sound', 'ㅁ'),
+      3 => ('vowel', 'ㅏ'),
+      4 => ('build', 'ㅁ + ㅏ'),
+      _ => ('result', '마'),
+    };
+    return ClipRRect(
+      borderRadius: BorderRadius.circular(12),
+      child: Image.asset(
+        '${HangulStartStyle.art}origins-$asset.jpg',
+        height: HangulStartStyle.compact(context) ? 132 : 274,
+        fit: BoxFit.contain,
+        semanticLabel: label,
+        excludeFromSemantics: label == null,
+      ),
+    );
+  }
+
+  Iterable<CurriculumText> _contextWords(FoundationLesson lesson) => lesson
+      .words
+      .where((word) => !lesson.teach.any((card) => card.target == word.ko));
+
   List<Widget> _teaching(FoundationLesson lesson) {
+    if (_item >= lesson.teach.length &&
+        !(lesson.reading.isNotEmpty && _item == lesson.teach.length)) {
+      return [
+        _title(t.hangulStartContextWords),
+        for (final word in _contextWords(lesson))
+          HangulStartPanel(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              spacing: 6,
+              children: [
+                Text(word.ko, style: HangulStartStyle.korean(29)),
+                _body(word.pick(language)),
+                _listenAction(t.hangulStartListenSound, () => _listen(word.ko)),
+              ],
+            ),
+          ),
+      ];
+    }
     if (_item == lesson.teach.length) {
       return [
         _title(t.hangulStartFinalTitle),
@@ -626,6 +779,9 @@ class _HangulStartScreenState extends State<HangulStartScreen>
     final card = lesson.teach[_item];
     final first = card.target == '아' && lesson.order == 1;
     final words = lesson.words.where((word) => word.ko == card.target);
+    final traceLetters = _item == 0
+        ? lesson.newJamo.where(hangulStrokes.containsKey).toList()
+        : const <String>[];
     return [
       _title(first ? t.todayFirstSyllable : lesson.title.pick(language)),
       _hero(
@@ -662,6 +818,24 @@ class _HangulStartScreenState extends State<HangulStartScreen>
             : card.explain.pick(language),
       ),
       for (final word in words) _body(word.pick(language)),
+      if (traceLetters.isNotEmpty) ...[
+        _body(t.hangulTraceTitle),
+        Wrap(
+          spacing: 8,
+          runSpacing: 8,
+          children: [
+            for (final letter in traceLetters)
+              HangulStartTile(
+                label: '${t.hangulTraceTitle}: $letter',
+                onTap: () {
+                  _interruptAudio();
+                  unawaited(showHangulStartTrace(context, letter));
+                },
+                child: Text(letter, style: HangulStartStyle.korean(22)),
+              ),
+          ],
+        ),
+      ],
       Center(
         child: _listenAction(
           t.hangulStartListenSound,
@@ -774,6 +948,8 @@ class _HangulStartScreenState extends State<HangulStartScreen>
             ),
             if (done || _hint) Text(target, style: HangulStartStyle.korean(34)),
             if (done || _hint) _small(romanizeKorean(target)),
+            if (done && target == '아' && _lesson?.id == _originsLesson)
+              const HangulStartArt('celadon-a', height: 84, onPaper: true),
           ],
         ),
       ),

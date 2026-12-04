@@ -55,12 +55,13 @@ void main() {
     WidgetTester tester,
     HangulStartEntry entry, {
     double scale = 1,
+    Size size = const Size(320, 640),
     Locale locale = const Locale('en'),
     Future<bool> Function(String, double?)? play,
     Widget? screen,
     RouteFactory? onGenerateRoute,
   }) async {
-    await tester.binding.setSurfaceSize(const Size(320, 640));
+    await tester.binding.setSurfaceSize(size);
     addTearDown(() => tester.binding.setSurfaceSize(null));
     final host = MaterialApp(
       debugShowCheckedModeBanner: false,
@@ -71,7 +72,7 @@ void main() {
       supportedLocales: AppL10n.supportedLocales,
       builder: (context, child) => MediaQuery(
         data: MediaQuery.of(context).copyWith(
-          size: const Size(320, 640),
+          size: size,
           textScaler: TextScaler.linear(scale),
           disableAnimations: true,
         ),
@@ -289,10 +290,81 @@ void main() {
       await render(tester, HangulStartEntry.map, scale: 2);
       expect(find.byType(HangulStartTile), findsNWidgets(14));
       await tap(tester, t.todayStartHangul);
-      expect(find.text('Lesson 1'), findsOneWidget);
-      expect(find.text('1 / 7'), findsOneWidget);
+      expect(find.text(t.hangulOriginsLabel), findsOneWidget);
+      expect(find.text('1 / 6'), findsOneWidget);
+      await tap(tester, t.hangulStartNext);
+      expect(find.text(t.hangulOriginsHistoryBody), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    },
+  );
+
+  testWidgets(
+    'opening lesson resumes before the reading check and requires the right answer',
+    (tester) async {
+      await tester.runAsync(
+        () => HangulStartProgressStore().setCursor(
+          const HangulStartCursor('F01', 0, 4),
+        ),
+      );
+      await render(tester, HangulStartEntry.resume);
+      expect(find.text('5 / 6'), findsOneWidget);
+      await tap(tester, 'am');
+      await tap(tester, t.hangulStartCheckAnswer);
+      expect(find.text(t.hangulOriginsTryAgain), findsOneWidget);
+      expect(find.text('5 / 6'), findsOneWidget);
+      await tap(tester, 'ma');
+      await tap(tester, t.hangulStartCheckAnswer);
+      expect(find.text('6 / 6'), findsOneWidget);
+      expect(find.text(t.hangulOriginsResultTitle), findsOneWidget);
+      final saved = await tester.runAsync(
+        () => HangulStartProgressStore().load(),
+      );
+      expect(saved?.cursor?.item, 5);
+      expect(saved?.completed, isEmpty);
       await tap(tester, t.hangulStartBeginLesson);
       expect(find.text(t.hangulStartFirstSyllableExplanation), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    },
+  );
+
+  testWidgets('context words and greetings render on their own teaching page', (
+    tester,
+  ) async {
+    await tester.runAsync(
+      () => HangulStartProgressStore().setCursor(
+        const HangulStartCursor('F14', 1, 3),
+      ),
+    );
+    await render(tester, HangulStartEntry.resume);
+    expect(find.text(t.hangulStartContextWords), findsOneWidget);
+    expect(find.text('안녕하세요'), findsOneWidget);
+    expect(find.text('감사합니다'), findsOneWidget);
+    expect(find.text('Thank you'), findsOneWidget);
+    await tap(tester, t.hangulStartNext);
+    expect(find.text(t.hangulStartAssemblyTitle), findsOneWidget);
+  });
+
+  testWidgets(
+    'first vowel lesson opens a course tracing sheet for a taught letter',
+    (tester) async {
+      await tester.runAsync(
+        () => HangulStartProgressStore().setCursor(
+          const HangulStartCursor('F01', 1, 0),
+        ),
+      );
+      await render(tester, HangulStartEntry.resume);
+      expect(find.text(t.hangulTraceTitle), findsOneWidget);
+      await tap(tester, 'ㅇ');
+      expect(
+        find.byKey(const Key('daily-character-stroke-guide')),
+        findsOneWidget,
+      );
+      final saved = await tester.runAsync(
+        () => HangulStartProgressStore().load(),
+      );
+      expect(saved?.cursor?.stage, 1);
+      expect(saved?.cursor?.item, 0);
+      expect(saved?.completed, isEmpty);
       expect(tester.takeException(), isNull);
     },
   );
@@ -411,6 +483,28 @@ void main() {
   );
 
   if (captureDirectory.isNotEmpty) {
+    testWidgets('capture the six native introduction screens', (tester) async {
+      final labels = await AppL10n.delegate.load(const Locale('de'));
+      await render(
+        tester,
+        HangulStartEntry.resume,
+        locale: const Locale('de'),
+        size: const Size(402, 874),
+      );
+      for (var i = 1; i <= 4; i++) {
+        await saveCapture(tester, 'origins-$i-de-402x874');
+        await tap(tester, labels.hangulStartNext);
+      }
+      await saveCapture(tester, 'origins-5-de-402x874');
+      await tap(tester, 'am');
+      await tap(tester, labels.hangulStartCheckAnswer);
+      await saveCapture(tester, 'origins-5-retry-de-402x874');
+      await tap(tester, 'ma');
+      await tap(tester, labels.hangulStartCheckAnswer);
+      await saveCapture(tester, 'origins-6-de-402x874');
+      expect(tester.takeException(), isNull);
+    });
+
     testWidgets(
       'export actual Flutter map and teaching layouts at 320 by 640',
       (tester) async {
@@ -423,7 +517,7 @@ void main() {
         );
         await saveCapture(tester, 'flutter-S2-de-320x640');
         await tap(tester, labels.todayStartHangul);
-        await tap(tester, labels.hangulStartBeginLesson);
+        await tap(tester, labels.hangulStartNext);
         await saveCapture(tester, 'flutter-S3a-de-320x640');
         expect(tester.takeException(), isNull);
       },

@@ -1,5 +1,6 @@
 import '../services/haptic_service.dart';
 import '../services/learning_journey.dart';
+
 import 'dart:async';
 import 'dart:math' as math;
 
@@ -49,6 +50,21 @@ Future<void> showDailyCharSheet(
   await showSoriSheet<void>(
     context: context,
     builder: (_) => _DailyCharSheet(character: resolvedCharacter),
+  );
+}
+
+/// Reuses the stroke guide and feedback from the course without awarding
+/// a daily calligraphy completion.
+Future<void> showHangulStartTrace(BuildContext context, String letter) async {
+  await showSoriSheet<void>(
+    context: context,
+    scrollable: false,
+    maxTextScaleFactor: 2,
+    builder: (_) => _DailyCharSheet(
+      character: letter,
+      showIntro: false,
+      coursePractice: true,
+    ),
   );
 }
 
@@ -130,11 +146,13 @@ class _DailyCharSheet extends StatefulWidget {
     this.character,
     this.showIntro = true,
     this.useFolio = false,
+    this.coursePractice = false,
   });
 
   final String? character;
   final bool showIntro;
   final bool useFolio;
+  final bool coursePractice;
 
   @override
   State<_DailyCharSheet> createState() => _DailyCharSheetState();
@@ -194,6 +212,10 @@ class _DailyCharSheetState extends State<_DailyCharSheet> {
       return;
     }
     HapticService.heavyImpact();
+    if (widget.coursePractice) {
+      Navigator.of(context).pop();
+      return;
+    }
     final today = DateTime.now();
     _feedbackCompletion.complete(
       () => FeedbackCompletion.dailyHangul(
