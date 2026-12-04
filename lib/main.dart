@@ -1192,7 +1192,12 @@ class _KoLernenAppState extends State<KoLernenApp> with WidgetsBindingObserver {
               );
             case '/profile':
               return SoriTransitions.page(
-                (_) => const ProfileScreen(),
+                (_) => const ProfileScreen(view: ProfileView.overview),
+                settings: settings,
+              );
+            case '/profile/account':
+              return SoriTransitions.page(
+                (_) => const ProfileScreen(view: ProfileView.account),
                 settings: settings,
               );
             case '/review':

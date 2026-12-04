@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import '../../services/auth_service.dart';
 import '../../services/local_data_lifetime.dart';
+import '../../services/auth_service.dart';
 import '../../services/storage_service.dart';
 
 enum SpielprofilStep { select, profile, account, contacts, phone, complete }
@@ -58,6 +59,21 @@ class SpielprofilDraft {
     } on FormatException {
       return const SpielprofilDraft();
     }
+  }
+
+  /// Completed guest records may predate account ownership. Never use a
+  /// previous account's engraved name for the current player.
+  static String? completedNameFor(AuthAccountSnapshot account) {
+    final draft = read();
+    if (draft == null || draft.step != SpielprofilStep.complete) return null;
+    final localGuest =
+        !account.providers.isDurable &&
+        (account.uid == null || account.isAnonymous);
+    final sameOwner = draft.accountUid.isEmpty
+        ? localGuest
+        : draft.accountUid == account.uid;
+    final name = draft.name.trim();
+    return sameOwner && name.isNotEmpty ? name : null;
   }
 
   static Future<void> beginIfAbsent() async {

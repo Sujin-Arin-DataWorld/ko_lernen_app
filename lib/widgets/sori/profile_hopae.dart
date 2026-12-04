@@ -6,9 +6,9 @@ import 'package:flutter/material.dart';
 // The three independently illustrated blanks have matching optical heights,
 // with a different amount of wood between the cord and the right bevel.
 enum HopaeSize {
-  short('blank', 1920 / 819),
-  medium('medium', 2173 / 664),
-  long('long', 2172 / 454);
+  short('name-blank', 1920 / 819),
+  medium('name-medium', 2173 / 664),
+  long('name-long', 2172 / 454);
 
   const HopaeSize(this.assetSuffix, this.aspectRatio);
   final String assetSuffix;
@@ -49,7 +49,6 @@ class ProfileHopae extends StatelessWidget {
 
   final String name;
   final HopaeSize? size;
-  static const _art = 'assets/five_tabs/art/profile-hopae-';
 
   @override
   Widget build(BuildContext context) {
@@ -65,9 +64,9 @@ class ProfileHopae extends StatelessWidget {
           children: [
             Positioned.fill(
               child: Image.asset(
-                '$_art${original ? 'jin' : plate.assetSuffix}.webp',
+                'assets/profile/${original ? 'name-jin' : plate.assetSuffix}.webp',
                 excludeFromSemantics: true,
-                filterQuality: FilterQuality.high,
+                filterQuality: FilterQuality.medium,
               ),
             ),
             if (name.isNotEmpty && !original)
