@@ -3424,7 +3424,7 @@ class AppL10nEn extends AppL10n {
   String get settingsUserLevelChange => 'Change level';
 
   @override
-  String get statsXpTitle => 'Scenario progress';
+  String get statsXpTitle => 'Learning points (XP)';
 
   @override
   String get statsXp => 'XP';

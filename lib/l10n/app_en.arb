@@ -1668,7 +1668,7 @@
   "particlePopExplanation": "After consonant: 은/이/을 · After vowel: 는/가/를",
   "settingsUserLevel": "My level",
   "settingsUserLevelChange": "Change level",
-  "statsXpTitle": "Scenario progress",
+  "statsXpTitle": "Learning points (XP)",
   "statsXp": "XP",
   "statsLevelLabel": "Level {n}",
   "@statsLevelLabel": {

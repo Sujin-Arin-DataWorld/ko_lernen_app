@@ -3,6 +3,8 @@ import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 
+import 'intro_tokens.dart';
+
 // The three independently illustrated blanks have matching optical heights,
 // with a different amount of wood between the cord and the right bevel.
 enum HopaeSize {
@@ -37,7 +39,7 @@ enum HopaeSize {
 }
 
 const _engravingFont = TextStyle(
-  fontFamily: 'MaruBuri',
+  fontFamily: IntroFonts.koreanDisplay,
   fontWeight: FontWeight.w700,
   fontSize: 50,
   height: 1.08,
@@ -66,7 +68,7 @@ class ProfileHopae extends StatelessWidget {
               child: Image.asset(
                 'assets/profile/${original ? 'name-jin' : plate.assetSuffix}.webp',
                 excludeFromSemantics: true,
-                filterQuality: FilterQuality.medium,
+                filterQuality: FilterQuality.high,
               ),
             ),
             if (name.isNotEmpty && !original)

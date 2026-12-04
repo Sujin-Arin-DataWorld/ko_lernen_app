@@ -3439,7 +3439,7 @@ class AppL10nDe extends AppL10n {
   String get settingsUserLevelChange => 'Level ändern';
 
   @override
-  String get statsXpTitle => 'Szenario-Fortschritt';
+  String get statsXpTitle => 'Lernpunkte (XP)';
 
   @override
   String get statsXp => 'XP';

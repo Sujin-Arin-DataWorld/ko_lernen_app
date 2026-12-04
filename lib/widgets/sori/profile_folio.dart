@@ -2,6 +2,9 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 
+import 'intro_tokens.dart';
+import 'pressable.dart';
+
 import '../../l10n/generated/app_localizations.dart';
 import 'profile_hopae.dart';
 import 'profile_navigation.dart';
@@ -162,7 +165,7 @@ class ProfileFolio extends StatelessWidget {
                           row.label,
                           style: const TextStyle(
                             color: _ink,
-                            fontFamily: 'MaruBuri',
+                            fontFamily: IntroFonts.koreanDisplay,
                           ),
                         ),
                         onTap: row.tap,
@@ -183,13 +186,9 @@ class ProfileFolio extends StatelessWidget {
               Semantics(
                 button: true,
                 label: label,
-                child: Material(
-                  color: Colors.transparent,
-                  child: InkWell(
-                    onTap: tap,
-                    splashColor: Colors.transparent,
-                    highlightColor: const Color(0x16926a38),
-                  ),
+                child: SoriPressable(
+                  onTap: tap,
+                  child: const SizedBox.expand(),
                 ),
               ),
             );
@@ -207,7 +206,7 @@ class ProfileFolio extends StatelessWidget {
                         label,
                         maxLines: 1,
                         style: TextStyle(
-                          fontFamily: 'MaruBuri',
+                          fontFamily: IntroFonts.koreanDisplay,
                           fontWeight: FontWeight.w700,
                           fontSize: (heading ? 96 : 56) * s,
                           color: heading ? const Color(0xffffe7bf) : _ink,

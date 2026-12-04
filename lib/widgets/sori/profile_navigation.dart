@@ -2,6 +2,8 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 
+import 'pressable.dart';
+
 import '../../l10n/generated/app_localizations.dart';
 import '../../models/sori_stage_progression.dart';
 import '../../screens/app_shell.dart';
@@ -27,15 +29,14 @@ enum _Destination {
 
   void open(BuildContext context) {
     final navigator = Navigator.of(context);
-    final stage = SoriStageTab.values.asNameMap()[name];
-    if (stage != null) {
-      navigator.popUntil((r) => r.isFirst);
-      AppShell.openStageTab(stage.index);
-    } else {
-      // The released shell has Gye in slot five. Open the real rewards
-      // ledger there; shells with a rewards tab take the branch above.
-      navigator.pushNamedAndRemoveUntil('/quests', (r) => r.isFirst);
-    }
+    navigator.popUntil((r) => r.isFirst);
+    AppShell.openStageTab(switch (this) {
+      today => SoriStageTab.today.index,
+      learn => SoriStageTab.learn.index,
+      games => SoriStageTab.games.index,
+      hanok => SoriStageTab.hanok.index,
+      rewards => SoriStageTab.rewards.index,
+    });
   }
 }
 
@@ -91,12 +92,9 @@ class ProfileNavigation extends StatelessWidget {
                         child: Semantics(
                           label: tab.label(t),
                           button: true,
-                          child: Material(
-                            color: Colors.transparent,
-                            child: InkWell(
-                              onTap: () => tab.open(context),
-                              child: const SizedBox.expand(),
-                            ),
+                          child: SoriPressable(
+                            onTap: () => tab.open(context),
+                            child: const SizedBox.expand(),
                           ),
                         ),
                       ),

@@ -4,6 +4,9 @@ import 'dart:math' as math;
 import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
+
+import 'sori/intro_tokens.dart';
+
 import 'package:flutter/services.dart';
 
 import 'sori/approved_chrome_assets.dart';
@@ -17,6 +20,8 @@ part 'five_tab_layers.dart';
 part 'five_tab_controls.dart';
 part 'five_tab_detail.dart';
 part 'five_tab_levels.dart';
+
+const _fiveTabHeading = 'FiveHeading';
 
 /// Native, independently positioned artwork for the five primary destinations.
 /// The shell owns progress, profile data and navigation to learning activities.
@@ -631,7 +636,7 @@ class _FiveTabArtworkState extends State<FiveTabArtwork>
             child: Text(
               heading,
               style: const TextStyle(
-                fontFamily: 'FiveHeading',
+                fontFamily: _fiveTabHeading,
                 fontSize: 24,
                 color: Color(0xff2e3125),
               ),

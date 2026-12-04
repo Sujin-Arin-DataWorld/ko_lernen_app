@@ -263,7 +263,7 @@ class _FiveTabPaint extends StatelessWidget {
           textAlign: centered ? TextAlign.center : TextAlign.left,
           style: TextStyle(
             inherit: false,
-            fontFamily: 'Lora',
+            fontFamily: IntroFonts.serif,
             fontFamilyFallback: const ['NotoSansKR'],
             fontWeight: bold ? FontWeight.w700 : FontWeight.w400,
             fontSize: size,

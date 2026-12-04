@@ -1243,6 +1243,10 @@ class Storage {
   static Future<void>? _contentLearningMutation;
   static String? _contentLearningConfirmedRaw;
   static final contentLearningChanges = ValueNotifier<int>(0);
+
+  // Invalidates readers after a confirmed XP write, recovery, or restore.
+  // The ledger (or the legacy total) remains the sole source of truth.
+  static final xpChanges = ValueNotifier<int>(0);
   static const contentLearningPreferenceKey = 'kl_content_learning_v1';
   static Future<void>? _hanokPracticeMutation;
   static String? _hanokPracticeConfirmedRaw;
@@ -1972,6 +1976,7 @@ class Storage {
     _wrongCountCache = null;
     _scenarioStarsCache = null;
     _completedScenariosCache = null;
+    xpChanges.value++;
   }
 
   // ───────── Generic helpers ─────────
@@ -2235,6 +2240,7 @@ class Storage {
     try {
       await _ssStrict(listeningRewardLedgerPreferenceKey, ledger.encode());
       _confirmedXpRewardLedger = ledger;
+      xpChanges.value++;
       // The ledger is the commit point; this older-build mirror is auxiliary.
       try {
         await _si('kl_xp', ledger.totalXp);
@@ -2268,6 +2274,7 @@ class Storage {
       }
       _pendingOrdinaryXpWrite = null;
     }
+    xpChanges.value++;
   }
 
   static Future<void> _mirrorListeningCompletion(String id) async {
@@ -7365,6 +7372,7 @@ class Storage {
     _courseMasteryCache = null;
     _confirmedXpRewardLedger = null;
     _confirmedRewardLists.clear();
+    xpChanges.value++;
   }
 
   static int get xp {
@@ -7372,8 +7380,9 @@ class Storage {
     return ledger == null ? _i('kl_xp') : _effectiveXpTotal(ledger);
   }
 
-  static int get xpLevel => (xp ~/ 100) + 1;
-  static int get xpToNext => 100 - (xp % 100);
+  static const xpPerLevel = 100;
+  static int get xpLevel => (xp ~/ xpPerLevel) + 1;
+  static int get xpToNext => xpPerLevel - (xp % xpPerLevel);
   static Future<void> setXp(int value) {
     if (value < 0) {
       throw ArgumentError.value(value, 'value', 'XP cannot be negative.');

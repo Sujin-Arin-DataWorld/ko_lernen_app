@@ -78,7 +78,7 @@ class _GlobeLayout extends StatelessWidget {
       style: TextStyle(
         color: color,
         fontSize: fontSize,
-        fontFamily: 'NotoSerif',
+        fontFamily: IntroFonts.brand,
         fontWeight: FontWeight.w700,
       ),
     ),

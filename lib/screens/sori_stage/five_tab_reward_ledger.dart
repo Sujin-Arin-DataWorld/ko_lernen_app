@@ -2,6 +2,8 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 
+import '../../widgets/sori/intro_tokens.dart';
+
 import '../../data/quest_catalog.dart';
 import '../../l10n/generated/app_localizations.dart';
 import '../../models/quest.dart';
@@ -279,7 +281,7 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
                       : Text(
                           daily ? t.soriStageActivityTitle('kkeunmari') : name,
                           style: TextStyle(
-                            fontFamily: 'MaruBuri',
+                            fontFamily: IntroFonts.koreanDisplay,
                             fontWeight: FontWeight.w600,
                             fontSize: (25 * scale).clamp(16, 29).toDouble(),
                           ),
@@ -347,7 +349,7 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
                     child: Text(
                       section ? t.fiveTabsHanokTasks : t.fiveTabsDailyTasks,
                       style: TextStyle(
-                        fontFamily: 'MaruBuri',
+                        fontFamily: IntroFonts.koreanDisplay,
                         fontSize: (21 * scale).clamp(14, 24).toDouble(),
                       ),
                       textAlign: TextAlign.center,

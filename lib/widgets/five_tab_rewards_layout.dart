@@ -19,7 +19,7 @@ class _RewardSheetLayout {
       text: TextSpan(
         text: english ? 'Wind chime' : 'Windspiel',
         style: TextStyle(
-          fontFamily: 'Lora',
+          fontFamily: IntroFonts.serif,
           fontSize: fontSize('reward-wind-label'),
           fontWeight: FontWeight.w700,
         ),

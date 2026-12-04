@@ -130,7 +130,7 @@ class FiveTabDetailSurface extends StatelessWidget {
                       title ?? '',
                       textAlign: TextAlign.center,
                       style: TextStyle(
-                        fontFamily: 'FiveHeading',
+                        fontFamily: _fiveTabHeading,
                         fontSize: 24,
                         color: paper.onSurface,
                       ),

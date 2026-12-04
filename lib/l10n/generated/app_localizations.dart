@@ -5998,7 +5998,7 @@ abstract class AppL10n {
   /// No description provided for @statsXpTitle.
   ///
   /// In de, this message translates to:
-  /// **'Szenario-Fortschritt'**
+  /// **'Lernpunkte (XP)'**
   String get statsXpTitle;
 
   /// No description provided for @statsXp.
