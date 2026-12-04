@@ -38,6 +38,7 @@
 //     `LayoutBuilder` 와 충돌 없이 채웠다.
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:ko_lernen_app/models/custom_pack.dart';
@@ -57,6 +58,7 @@ import 'package:ko_lernen_app/widgets/sori/card.dart';
 import 'package:ko_lernen_app/widgets/sori/illustrated_card.dart';
 
 import 'support/responsive_screens.dart';
+import 'support/sori_stage_pump.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -119,6 +121,12 @@ void main() {
           // only measures a loading spinner when six-shard parsing is pending.
           var screen = entry.value;
           await tester.runAsync(() async {
+            if (entry.key == 'app shell') {
+              await rootBundle.loadString('assets/five_tabs/scenes.json');
+              await rootBundle.loadString(
+                'assets/five_tabs/art/illustration-contours.json',
+              );
+            }
             await DataLoader.loadVocab();
             await ScenarioLoader.load();
             await CurriculumCatalog.load();
@@ -138,6 +146,11 @@ void main() {
           // Rebuild the queue there after the real-I/O preparation above.
           CourseProgressService.shared.resetForTesting();
           await tester.pumpWidget(wrapResponsive(screen));
+          if (entry.key == 'app shell') {
+            final navigation = find.byKey(const ValueKey('five-tab-nav-0'));
+            await pumpUntilFound(tester, navigation);
+            expect(navigation, findsOneWidget);
+          }
           // Repeating animations cannot use pumpAndSettle. The data is ready;
           // finite frames now resolve screen futures and measure actual content.
           await tester.pump();

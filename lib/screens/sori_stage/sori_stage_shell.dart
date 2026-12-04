@@ -1,5 +1,3 @@
-import '../../config/hanok_release.dart';
-import 'hanok_teaser_screen.dart';
 import '../../services/storage_service.dart';
 import '../../services/yeopjeon_wallet_notifier.dart';
 import '../../widgets/sori/top_chrome.dart';
@@ -14,6 +12,7 @@ import '../../services/learning_journey.dart';
 import '../../services/course_attempt_companion.dart';
 import '../../services/course_progress_service.dart';
 import '../../services/account/cloud_write_session.dart';
+import '../../services/local_data_lifetime.dart';
 import '../../services/today_learning_snapshot.dart';
 import '../../services/sori_stage_progression_service.dart';
 import '../../services/sori_stage_reward_receipt_service.dart';
@@ -25,13 +24,9 @@ import 'package:flutter/foundation.dart';
 
 import '../../l10n/generated/app_localizations.dart';
 import '../../models/sori_stage_progression.dart';
-import '../../widgets/sori/adaptive_navigation.dart';
-import '../../widgets/sori/approved_chrome_assets.dart';
 import '../../widgets/sori/tab_reselect.dart';
 import '../../widgets/sori/route_observer.dart';
-import 'sori_stage_catalog_screen.dart';
-import 'sori_stage_gye_screen.dart';
-import 'sori_stage_hanok_screen.dart';
+import 'sori_stage_five_tabs.dart';
 import 'sori_stage_today_screen.dart';
 
 class SoriStageShell extends StatefulWidget {
@@ -112,6 +107,7 @@ class _SoriStageShellState extends State<SoriStageShell> with RouteAware {
   }
 
   void _accountChanged() {
+    setState(() => _refreshGeneration++);
     unawaited(_wallet.refresh(clear: true));
     LearningJourneyObserver.forContext(context)?.cancel();
     _focus.lastJourneyResult = null;
@@ -273,6 +269,7 @@ class _SoriStageShellState extends State<SoriStageShell> with RouteAware {
     );
     unawaited(_focus.refresh());
     cloudWriteSessionController.changes.addListener(_accountChanged);
+    LocalDataLifetime.changes.addListener(_accountChanged);
     widget.replayHomeTour.addListener(_onReplayRequested);
     widget.requestedTab?.addListener(_onTabRequested);
     WidgetsBinding.instance.addPostFrameCallback((_) => _onTabRequested());
@@ -299,6 +296,7 @@ class _SoriStageShellState extends State<SoriStageShell> with RouteAware {
   void dispose() {
     soriRouteObserver.unsubscribe(this);
     cloudWriteSessionController.changes.removeListener(_accountChanged);
+    LocalDataLifetime.changes.removeListener(_accountChanged);
     _focus.dispose();
     _wallet.dispose();
     widget.replayHomeTour.removeListener(_onReplayRequested);
@@ -351,113 +349,33 @@ class _SoriStageShellState extends State<SoriStageShell> with RouteAware {
   }
 
   @override
-  Widget build(BuildContext context) {
-    final t = AppL10n.of(context);
-    final width = MediaQuery.sizeOf(context).width;
-    final usesRail = SoriAdaptiveNavigation.usesRailForWidth(width);
-    final navigation = SoriAdaptiveNavigation(
-      selectedIndex: _index,
-      onDestinationSelected: _select,
-      items: [
-        SoriAdaptiveNavigationItem(
-          icon: Icons.today_outlined,
-          selectedIcon: Icons.today_rounded,
-          label: t.soriStageNavToday,
-          imageAsset: ApprovedChromeAssets.today,
-        ),
-        SoriAdaptiveNavigationItem(
-          icon: Icons.school_outlined,
-          selectedIcon: Icons.school_rounded,
-          label: t.soriStageNavLearn,
-          imageAsset: ApprovedChromeAssets.learn,
-        ),
-        SoriAdaptiveNavigationItem(
-          icon: Icons.sports_esports_outlined,
-          selectedIcon: Icons.sports_esports_rounded,
-          label: t.soriStageNavGames,
-          imageAsset: ApprovedChromeAssets.games,
-        ),
-        SoriAdaptiveNavigationItem(
-          icon: Icons.home_work_outlined,
-          selectedIcon: Icons.home_work_rounded,
-          label: t.soriStageNavHanok,
-          imageAsset: ApprovedChromeAssets.hanok,
-        ),
-        SoriAdaptiveNavigationItem(
-          icon: Icons.groups_2_outlined,
-          selectedIcon: Icons.groups_2_rounded,
-          label: t.soriStageNavGye,
-          imageAsset: ApprovedChromeAssets.gye,
-        ),
-      ],
-    );
-    final screens = [
-      SoriStageTodayScreen(
-        onOpenGames: () => _select(2),
-        replayHomeTour: widget.replayHomeTour,
-        active: _index == 0,
-        refreshGeneration: _refreshGeneration,
-        loadSnapshot: widget.loadTodaySnapshot,
-      ),
-      SoriStageCatalogScreen(
-        tab: SoriStageTab.learn,
-        active: _index == 1,
-        refreshGeneration: _refreshGeneration,
-      ),
-      SoriStageCatalogScreen(
-        tab: SoriStageTab.games,
-        active: _index == 2,
-        refreshGeneration: _refreshGeneration,
-      ),
-      if (showUnfinishedHanok)
-        SoriStageHanokScreen(
-          active: _index == 3,
+  Widget build(BuildContext context) => SoriWalletScope(
+    notifier: _wallet,
+    child: LearningFocusScope(
+      controller: _focus,
+      open: _open,
+      child: Scaffold(
+        body: SoriStageTodayScreen(
+          replayHomeTour: widget.replayHomeTour,
+          active: _index == 0,
           refreshGeneration: _refreshGeneration,
-        )
-      else
-        HanokTeaserScreen(onLearn: () => _select(1)),
-      SoriStageGyeScreen(
-        onContinueSolo: () => _select(0),
-        active: _index == 4,
-        refreshGeneration: _refreshGeneration,
-      ),
-    ];
-
-    return SoriWalletScope(
-      notifier: _wallet,
-      child: LearningFocusScope(
-        controller: _focus,
-        open: _open,
-        child: Scaffold(
-          body: Row(
-            children: [
-              if (usesRail)
-                SafeArea(
-                  child: SizedBox(
-                    width: SoriAdaptiveNavigation.railWidthForWidth(width),
-                    child: navigation,
-                  ),
-                ),
-              Expanded(
-                child: IndexedStack(
-                  index: _index,
-                  children: [
-                    for (var index = 0; index < screens.length; index++)
-                      PrimaryScrollController(
-                        controller: _scrollControllers[index],
-                        child: TickerMode(
-                          enabled: _index == index,
-                          child: screens[index],
-                        ),
-                      ),
-                  ],
+          loadSnapshot: widget.loadTodaySnapshot,
+          shellBuilder: (context, data, missionKey, details, refresh, ready) =>
+              PrimaryScrollController(
+                controller: _scrollControllers[_index],
+                child: SoriStageFiveTabs(
+                  tabIndex: _index,
+                  snapshot: data,
+                  refreshGeneration: _refreshGeneration,
+                  continueKey: missionKey,
+                  onSelect: _select,
+                  onDetails: details,
+                  onRefresh: refresh,
+                  onReady: ready,
                 ),
               ),
-            ],
-          ),
-          bottomNavigationBar: usesRail ? null : navigation,
         ),
       ),
-    );
-  }
+    ),
+  );
 }

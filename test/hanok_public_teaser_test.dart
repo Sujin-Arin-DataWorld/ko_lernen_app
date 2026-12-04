@@ -8,6 +8,8 @@ void main() {
   test('private Hanok routes use the public teaser boundary', () {
     for (final route in [
       '/hanok',
+      '/hanok/overview',
+      '/hanok/sarangbang-overview',
       '/hanok/estate',
       '/hanok/construction?stage=8',
       '/hanok/anbang',
