@@ -165,7 +165,7 @@ class FiveTabDetailSurface extends StatelessWidget {
                                     ],
                                   )
                                 : null,
-                            borderRadius: BorderRadius.circular(4),
+                            borderRadius: BorderRadius.circular(SoriRadius.xxs),
                             boxShadow: const [
                               BoxShadow(
                                 color: Color(0x700c251c),
@@ -228,7 +228,7 @@ class FiveTabDetailSurface extends StatelessWidget {
                           child: DecoratedBox(
                             decoration: BoxDecoration(
                               borderRadius: BorderRadius.circular(
-                                8 * view.scale,
+                                SoriRadius.xs * view.scale,
                               ),
                               border: Border.all(
                                 color: const Color(0xffaa7c44),
@@ -335,7 +335,7 @@ class FiveTabDetailSurface extends StatelessWidget {
                                       button: true,
                                       selected: z.tab == tabIndex,
                                       label: lib.label(z, english),
-                                      child: InkWell(
+                                      child: SoriPressable(
                                         key: ValueKey(
                                           'five-tab-detail-nav-${z.tab}',
                                         ),

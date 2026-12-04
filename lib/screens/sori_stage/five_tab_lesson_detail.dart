@@ -5,6 +5,8 @@ import 'dart:math' as math;
 import 'package:crypto/crypto.dart';
 import 'package:flutter/material.dart';
 
+import '../../widgets/sori/pressable.dart';
+
 import '../../features/study_library/typed_study_bookmark_store.dart';
 import '../../l10n/generated/app_localizations.dart';
 import '../../models/scenario.dart';
@@ -316,7 +318,7 @@ class _FiveTabLessonDetailState extends State<FiveTabLessonDetail>
                   child: SizedBox(
                     width: 429.12 * scale,
                     height: (hearing ? 268.16 : 294.12) * scale,
-                    child: InkWell(
+                    child: SoriPressable(
                       onTap: _listen,
                       child: FiveTabDetailIllustration(
                         assetId: hearing
@@ -334,7 +336,7 @@ class _FiveTabLessonDetailState extends State<FiveTabLessonDetail>
                 child: Center(child: listen),
               ),
               if (!hearing) ...[
-                InkWell(
+                SoriPressable(
                   onTap: _listen,
                   child: ConstrainedBox(
                     constraints: const BoxConstraints(minHeight: 48),
@@ -342,7 +344,7 @@ class _FiveTabLessonDetailState extends State<FiveTabLessonDetail>
                   ),
                 ),
                 SizedBox(height: 19 * scale),
-                InkWell(
+                SoriPressable(
                   onTap: _listen,
                   child: ConstrainedBox(
                     constraints: const BoxConstraints(minHeight: 48),

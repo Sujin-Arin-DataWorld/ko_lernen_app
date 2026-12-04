@@ -83,7 +83,7 @@ class _LevelChoicesState extends State<_LevelChoices> {
                 color: const Color(0xffa19164),
                 width: .85 * scale,
               ),
-              borderRadius: BorderRadius.circular(9 * scale),
+              borderRadius: BorderRadius.circular(SoriRadius.c5Tile * scale),
             ),
             clipBehavior: Clip.antiAlias,
             child: SingleChildScrollView(
@@ -100,10 +100,9 @@ class _LevelChoicesState extends State<_LevelChoices> {
                         label: code,
                         excludeSemantics: true,
                         onTap: () => widget.onSelect(code),
-                        child: InkWell(
+                        child: SoriPressable(
                           key: ValueKey('five-tab-level-$code'),
                           focusNode: _nodes[index],
-                          focusColor: const Color(0x454fa88a),
                           onTap: () => widget.onSelect(code),
                           onFocusChange: (focused) {
                             final target = _nodes[index].context;

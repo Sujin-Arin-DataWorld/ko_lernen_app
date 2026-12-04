@@ -2,6 +2,9 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 
+import '../../widgets/sori/app_bar.dart';
+import '../../widgets/sori/pressable.dart';
+
 import '../../config/hanok_release.dart';
 import '../../data/sori_activity_catalog.dart';
 import '../../features/dancheong/dancheong_catalog.dart';
@@ -362,12 +365,12 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
             controller: scope.notifier!,
             open: scope.open,
             child: Scaffold(
-              appBar: AppBar(
-                title: Text(
-                  tab == SoriStageTab.learn
-                      ? t.soriStageNavLearn
-                      : t.soriStageNavGames,
-                ),
+              appBar: SoriAppBar(
+                textScale: MediaQuery.textScalerOf(context).scale(1),
+                viewportWidth: MediaQuery.sizeOf(context).width,
+                title: tab == SoriStageTab.learn
+                    ? t.soriStageNavLearn
+                    : t.soriStageNavGames,
               ),
               body: SoriStageCatalogScreen(tab: tab, initialShowAll: true),
             ),
@@ -453,7 +456,14 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
           ]),
           builder: (context, _) => owner.isCurrent
               ? build(context, (i) => Navigator.pop(detail, i))
-              : Scaffold(appBar: AppBar(), body: const SizedBox.shrink()),
+              : Scaffold(
+                  appBar: SoriAppBar(
+                    textScale: MediaQuery.textScalerOf(context).scale(1),
+                    viewportWidth: MediaQuery.sizeOf(context).width,
+                    title: '',
+                  ),
+                  body: const SizedBox.shrink(),
+                ),
         ),
         settings: RouteSettings(name: route),
       ),
@@ -589,7 +599,7 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
                       child: SizedBox(
                         width: 429.12 * scale,
                         height: 605.55 * scale,
-                        child: InkWell(
+                        child: SoriPressable(
                           onTap: () => openRoom('/sarangbang'),
                           child: Stack(
                             fit: StackFit.expand,
@@ -642,7 +652,10 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
         (context) => SoriWalletScope(
           notifier: wallet,
           child: Scaffold(
-            appBar: AppBar(
+            appBar: SoriAppBar(
+              textScale: MediaQuery.textScalerOf(context).scale(1),
+              viewportWidth: MediaQuery.sizeOf(context).width,
+              title: AppL10n.of(context).soriStageNavHanok,
               actions: [
                 TextButton(
                   onPressed: () => Navigator.pushNamed(context, '/hanok'),

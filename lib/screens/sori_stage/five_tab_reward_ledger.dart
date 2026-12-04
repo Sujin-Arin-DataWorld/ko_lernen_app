@@ -2,6 +2,8 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 
+import '../../widgets/sori/tokens.dart';
+
 import '../../widgets/sori/intro_tokens.dart';
 
 import '../../data/quest_catalog.dart';
@@ -343,7 +345,7 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
                         vertical: 6,
                       ),
                       shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(5),
+                        borderRadius: BorderRadius.circular(SoriRadius.xxs),
                       ),
                     ),
                     child: Text(
@@ -377,7 +379,7 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
                       alignment: Alignment.center,
                       decoration: BoxDecoration(
                         border: Border.all(color: const Color(0xffaf9463)),
-                        borderRadius: BorderRadius.circular(5),
+                        borderRadius: BorderRadius.circular(SoriRadius.xxs),
                       ),
                       padding: const EdgeInsets.symmetric(
                         horizontal: 14,

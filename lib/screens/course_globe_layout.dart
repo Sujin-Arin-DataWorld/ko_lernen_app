@@ -64,25 +64,25 @@ class _GlobeLayout extends StatelessWidget {
     return (o[4] - o[2]) / (o[5] - o[3]);
   }
 
-  Widget _text(
-    String title,
-    double fontSize, {
-    Color color = _ink,
-    int lines = 2,
-  }) => Center(
-    child: Text(
-      title,
-      maxLines: lines,
-      overflow: TextOverflow.ellipsis,
-      textAlign: TextAlign.center,
-      style: TextStyle(
-        color: color,
-        fontSize: fontSize,
-        fontFamily: IntroFonts.brand,
-        fontWeight: FontWeight.w700,
-      ),
-    ),
-  );
+  Widget _text(String title, double fontSize, {Color color = _ink}) =>
+      LayoutBuilder(
+        builder: (context, box) => FittedBox(
+          fit: BoxFit.scaleDown,
+          child: SizedBox(
+            width: box.maxWidth.isFinite ? box.maxWidth : null,
+            child: Text(
+              title,
+              textAlign: TextAlign.center,
+              style: TextStyle(
+                color: color,
+                fontSize: fontSize,
+                fontFamily: IntroFonts.brand,
+                fontWeight: FontWeight.w700,
+              ),
+            ),
+          ),
+        ),
+      );
 
   Widget _press(
     String key,
@@ -96,13 +96,10 @@ class _GlobeLayout extends StatelessWidget {
     selected: selected ? true : null,
     child: Material(
       type: MaterialType.transparency,
-      child: InkWell(
+      child: SoriPressable(
         key: ValueKey('globe-$key'),
         onTap: onTap,
-        excludeFromSemantics: true,
-        borderRadius: BorderRadius.circular(9),
-        focusColor: const Color(0x88748e59),
-        splashColor: const Color(0x44597e56),
+        child: const SizedBox.expand(),
       ),
     ),
   );
@@ -241,12 +238,7 @@ class _GlobeLayout extends StatelessWidget {
     if (number != null) return _art('picture-$number');
     return Padding(
       padding: EdgeInsets.symmetric(horizontal: hero ? 22 : 6),
-      child: _text(
-        _excerpt(unit),
-        hero ? 25 : 17,
-        color: _green,
-        lines: hero ? 4 : 2,
-      ),
+      child: _text(_excerpt(unit), hero ? 25 : 17, color: _green),
     );
   }
 
@@ -300,7 +292,7 @@ class _GlobeLayout extends StatelessWidget {
                 DecoratedBox(
                   decoration: BoxDecoration(
                     color: _green,
-                    borderRadius: BorderRadius.circular(3),
+                    borderRadius: BorderRadius.circular(SoriRadius.micro),
                   ),
                 ),
               ),
@@ -372,7 +364,7 @@ class _GlobeLayout extends StatelessWidget {
         DecoratedBox(
           decoration: BoxDecoration(
             color: const Color(0xff39765b),
-            borderRadius: BorderRadius.circular(2.5),
+            borderRadius: BorderRadius.circular(SoriRadius.micro),
           ),
         ),
       ),
@@ -436,7 +428,7 @@ class _GlobeLayout extends StatelessWidget {
                           color: const Color(0xffad8b4e),
                           width: 1.38,
                         ),
-                        borderRadius: BorderRadius.circular(24),
+                        borderRadius: BorderRadius.circular(SoriRadius.xl),
                       ),
                     ),
                   ),

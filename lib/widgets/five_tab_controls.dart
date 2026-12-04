@@ -122,7 +122,7 @@ class _ArtworkButtonState extends State<_ArtworkButton> {
               },
               child: DecoratedBox(
                 decoration: BoxDecoration(
-                  borderRadius: BorderRadius.circular(4),
+                  borderRadius: BorderRadius.circular(SoriRadius.xxs),
                   border: _focus
                       ? Border.all(color: const Color(0xffba8143), width: 2)
                       : null,

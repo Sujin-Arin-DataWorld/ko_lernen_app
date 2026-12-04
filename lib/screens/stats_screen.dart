@@ -487,7 +487,7 @@ class _XpLevelBar extends StatelessWidget {
         ),
       ),
       child: ClipRRect(
-        borderRadius: BorderRadius.circular(8),
+        borderRadius: BorderRadius.circular(SoriRadius.xs),
         child: ColoredBox(
           color: const Color(0xFFF1DEB4),
           child: SoriMotion.reduceMotion(context)
