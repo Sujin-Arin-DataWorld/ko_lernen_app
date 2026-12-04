@@ -1,0 +1,187 @@
+{
+  "L10.U06": [
+    {
+      "id": "L10.U06.transfer-extension.concert-camera-policy",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "responseMode": "recorded",
+      "sourceKo": "주말에 공연을 보며 쉬는 사람들이 모이는 작은 공연장입니다. 다음 달 공연의 사진 촬영 방침을 정하려고 관객 의견을 받습니다. 지난 공연에서는 무대 사진을 기념으로 남긴 사람도 있었고, 앞사람의 휴대전화 화면 때문에 무대가 잘 보이지 않았다는 사람도 있었습니다. 아직 정해진 방침은 없습니다.",
+      "prompt": {
+        "ko": "관객 대표로서 어떤 사진 촬영 방침을 제안하시겠어요? 직접 보았거나 상상한 공연의 한 장면을 떠올려, 그 방침이 누구에게 어떤 차이를 만드는지 원고 없이 말해 보세요. 이어 다른 관객의 질문을 듣고, 처음 제안과 이어지도록 즉석에서 답하세요.",
+        "de": "Welche Regel für Fotos würdest du als Stimme des Publikums vorschlagen? Stell dir einen konkreten Moment bei einem Konzert vor, das du erlebt hast oder dir ausdenkst. Sprich ohne Manuskript darüber, für wen und inwiefern deine Regel in diesem Moment einen Unterschied macht. Hör dir dann die Frage aus dem Publikum an und antworte spontan so, dass deine Antwort zu deinem Vorschlag passt.",
+        "en": "You are speaking for the audience. What rule for taking photos would you propose? Picture a moment from a concert you attended or can imagine. Without a script, explain who would be affected by your rule in that moment and how. Then listen to another audience member and answer on the spot, building on your proposal."
+      },
+      "modelKo": "저는 공연 중에는 마지막 인사를 할 때만 사진을 찍자고 제안하고 싶어요. 조용한 곡에서 가수가 마이크를 내려놓는 순간, 제 앞에서 휴대전화 세 대가 번쩍 올라왔다고 생각해 보세요. 뒤에 앉은 사람도 그 표정을 직접 볼 수 있으면 좋겠어요.\n공연이 다 끝난 뒤요? 제 생각에는 빈 무대는 찍어도 좋겠어요. 다만 가수가 객석으로 내려와 쉬고 있다면 그때는 먼저 물어보는 게 어떨까요?",
+      "feedback": {
+        "ko": "촬영에 찬성하거나 반대할 수 있어요. 첫 녹음에서는 예로 든 장면이 내 제안을 뒷받침하는지, 둘째 녹음에서는 질문에 새로 나온 상황을 받아 답했는지 들어 보세요.",
+        "de": "Für beide Positionen gibt es gute Gründe. Hör dir an, ob deine Szene den Vorschlag stützt und ob deine zweite Antwort auf die neue Situation in der Frage eingeht.\n\nEin mögliches Beispiel, sinngemäß auf Deutsch\nWährend des Konzerts würde ich Fotos nur beim Schlussapplaus zulassen. Stellen Sie sich vor, die Sängerin senkt in einem leisen Lied das Mikrofon, und vor mir schnellen drei Handys in die Höhe. Auch die Menschen hinten sollten ihren Gesichtsausdruck sehen können.\nNach dem Konzert? Die leere Bühne könnte man meiner Meinung nach fotografieren. Wenn die Sängerin aber im Saal eine Pause macht, würde ich sie vorher fragen.",
+        "en": "Either position can work. Listen for whether the scene supports your proposal and whether your second answer addresses the new situation in the question.\n\nOne possible response, translated into English\nDuring the concert, I’d suggest taking photos only when the performers take their bows. Imagine the singer lowering her microphone during a quiet song and three phones going up right in front of me. People at the back should get to see her expression too.\nAfter the concert? I think photos of the empty stage would be fine. If the singer is taking a break in the auditorium, though, how about asking her first?"
+      },
+      "criteriaKo": [
+        "한 장면을 근거로 내 제안이 누군가에게 미칠 영향을 설명했다.",
+        "둘째 답변에서 질문이 가리키는 시점을 짚고 내 의견을 이어 말했다."
+      ],
+      "criteria": {
+        "de": [
+          "Ich habe an einer Szene erklärt, wie sich mein Vorschlag auf jemanden auswirkt.",
+          "In der zweiten Antwort bin ich auf den erfragten Zeitpunkt eingegangen und habe meinen Gedanken weitergeführt."
+        ],
+        "en": [
+          "I used a scene to explain how my proposal would affect someone.",
+          "In my second turn, I addressed the time the listener asked about and carried my point forward."
+        ]
+      },
+      "learnerOpens": true,
+      "partnerAudio": [
+        {
+          "textKo": "공연이 끝난 뒤에도 사진을 찍을 수 있어요?",
+          "speaker": "현우",
+          "voice": "male",
+          "pauseMs": 500
+        }
+      ]
+    }
+  ],
+  "L11.U04": [
+    {
+      "id": "L11.U04.transfer-extension.specialist-handover",
+      "kind": "selfCheck",
+      "role": "objective",
+      "skill": "speaking",
+      "responseMode": "recorded",
+      "sourceKo": "업무 인계 메모 · 평소 작업의 일부를 자동으로 처리하던 도구를 오늘은 쓸 수 없습니다. 다른 방법으로 한 건을 시험해 볼 시간은 있고, 정식 인계는 동료가 결과를 확인한 뒤에 가능합니다.\n자기 분야의 사례를 먼저 떠올려 보세요. 연습 사례가 필요하면 이 상황을 써도 됩니다. 출판사에서 인명 색인을 만들고 있습니다. 이름을 찾아 주는 도구는 점검 중입니다. 교정지와 인물 소개는 열 수 있고, 책에는 이름이 ‘김수현’인 사람이 두 명 나옵니다.",
+      "prompt": {
+        "ko": "내 분야의 일을 처음 맡은 후배에게 음성 인계를 남기세요. 일하거나 공부하는 분야에서 실제로 맡는 작업 하나를 고르거나, 아래 출판 사례로 연습하세요. 그 작업의 평소 절차와 결과의 품질을 가르는 기준을 설명하세요. 메모의 제약이 생긴 오늘은 무엇을 한 건 시험할지, 무엇이 확인되어야 다음 사람이 일을 넘겨받을 수 있는지 말하세요. 후배가 모를 전문 용어 하나를 풀어 주세요.",
+        "de": "Hinterlass einer neuen Kollegin oder einem neuen Kollegen eine gesprochene Übergabe. Wähle eine konkrete Aufgabe aus deinem Beruf oder Studienfach oder übe mit dem geschilderten Fall aus dem Verlag. Erkläre das übliche Vorgehen und woran man die Qualität des Ergebnisses erkennt. Was würdest du unter den heutigen Bedingungen an einem einzelnen Fall erproben, und was muss die nächste Person vor der Übernahme prüfen? Erkläre dabei einen Fachbegriff für jemanden, der neu ist.",
+        "en": "Leave a spoken handover for someone new to your field. Choose a real task from your work or studies, or practise with the publishing case provided. Explain the normal procedure and what tells you the result is good enough. Given today’s constraint, what would you try on one case, and what must the next person check before taking it over? Explain one technical term for the newcomer."
+      },
+      "modelKo": "출판사에서 만드는 인명 색인은 사람 이름으로 그 사람이 나오는 쪽을 찾는 목록이에요. 평소에는 도구로 이름을 모은 다음, 편집자가 본문을 보고 같은 이름의 다른 사람이 섞였는지 확인해요. 오늘은 교정지에서 ‘김수현’이 처음 나오는 한 곳만 찾아봅시다. 그 대목의 직업을 인물 소개와 대조해 보세요. 직업만으로 둘을 가르기 어렵다면 쪽수와 주변 문장을 남겨 두세요. 다른 편집자가 같은 근거로 인물을 확인한 뒤에만 그 쪽수를 색인에 넣기로 해요.",
+      "feedback": {
+        "ko": "듣는 사람이 설명만으로 한 건을 시험하고 결과를 넘길지 보류할지 판단할 수 있을까요? 직무가 다르면 사용하는 용어와 품질 기준도 달라질 수 있어요. 자기 분야의 사례로 녹음했다면 그 분야에서 실제로 확인할 수 있는 기준이 드러나는지 들어 보세요.",
+        "de": "Könnte jemand anhand deiner Übergabe einen Fall erproben und entscheiden, ob das Ergebnis weitergegeben werden kann? Bei einem eigenen Fall zählt ein überprüfbares Qualitätsmerkmal aus deinem Fachgebiet.\n\nEin mögliches Beispiel, sinngemäß auf Deutsch\nEin Personenregister listet auf, auf welchen Seiten jemand vorkommt. Normalerweise sammelt unser Werkzeug die Namen. Dann prüft die Redaktion im Text, ob Personen mit gleichem Namen vermischt wurden. Heute nehmen wir nur die erste Stelle in der Korrekturfahne, an der Kim Suhyeon vorkommt. Gleiche den dort erwähnten Beruf mit den Personenbeschreibungen ab. Falls das nicht reicht, notiere die Seite und den Satz im Kontext. Die Seite kommt erst ins Register, wenn ein zweites Redaktionsmitglied die Person anhand derselben Hinweise zuordnen kann.",
+        "en": "Could someone use your handover to try one case and decide whether the result is ready to pass on? For a case from your own field, listen for a quality check that someone in that field could actually carry out.\n\nOne possible response, translated into English\nA name index lists the pages where a person appears. Our tool normally collects names, then an editor checks the text for different people who share a name. Today, take just the first mention of Kim Suhyeon in the proof. Compare the occupation in that passage with the profiles. If that still leaves two possibilities, record the page and the surrounding sentence. Add the page to the index only once a second editor can identify the person from the same evidence."
+      },
+      "criteriaKo": [
+        "구체적인 전문 작업과 품질 기준을 설명하고 전문 용어 하나를 풀었다.",
+        "제약이 생긴 뒤 시험할 한 건과 인계·보류를 가를 확인 방법을 제시했다."
+      ],
+      "criteria": {
+        "de": [
+          "Ich habe eine konkrete Fachaufgabe, ein Qualitätsmerkmal und die Bedeutung eines Fachbegriffs erklärt.",
+          "Ich habe einen einzelnen Versuch unter der neuen Einschränkung und eine nachvollziehbare Freigabeprüfung beschrieben."
+        ],
+        "en": [
+          "I explained a specific professional task, a quality criterion and the meaning of a technical term.",
+          "I identified one trial under the constraint and a check for deciding whether to hand it over or hold it back."
+        ]
+      }
+    }
+  ],
+  "L11.U09": [
+    {
+      "id": "L11.U09.transfer-extension.hold-audio",
+      "role": "objective",
+      "skill": "speaking",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "목소리 공개를 잠시 미루는 안으로 토론하세요. 첫 발언에서 이유를 말하고, 상대의 반론을 들은 뒤 처음 안을 지키거나 바꾸세요. 마지막에는 합의할 조건을 제안하고 아직 답이 필요한 질문을 하세요.",
+        "de": "Beginne die Diskussion mit dem Vorschlag, die Aufnahmen vorerst zurückzuhalten. Begründe ihn. Hör dir den Einwand an und verteidige oder ändere deinen Vorschlag. Schlage zum Schluss eine gemeinsame Bedingung vor und stell eine Frage, die noch offen ist.",
+        "en": "Open the discussion by proposing to hold the recordings back for now. Give your reason. Listen to the objection and defend or change your proposal. End by proposing a condition you could agree on and asking a question that is still open."
+      },
+      "sourceKo": "공동 창작 전시를 여는 날, 참여 작가 세 사람의 작업 메모와 목소리로 작품 제작 과정을 소개한다. 세 사람 모두 자기 글 발췌문을 확인하고 전시에 싣는 데 동의했다. 한 사람은 지정한 녹음 한 대목의 재생도 허락했고, 한 사람은 녹음 공개를 원하지 않는다. 나머지 한 사람은 아직 답하지 않았다. 전시 중에도 재생 목록을 바꿀 수 있다.",
+      "modelKo": "개막일에는 글부터 보여 주면 좋겠습니다. 한 분은 녹음을 공개하지 않겠다고 하셨고, 한 분은 아직 답을 안 주셨잖아요. 어떤 목소리를 왜 담았는지 설명할 준비도 필요합니다.\n아무 소리도 들을 수 없다는 말씀이군요. 그렇다면 음성을 전부 미루자는 제안을 바꾸겠습니다. 이미 허락을 받은 한 대목은 작가와 재생 구간을 다시 확인해서 틀고, 다른 두 분의 작업은 글로 소개하면 어떨까요?\n우선 본인이 확인한 대목만 틀고 나머지는 글로 소개하는 데까지 합의할 수 있을까요? 개막 전에 그 구간을 작가와 확인할 일은 누가 맡으면 좋겠습니까?",
+      "feedback": {
+        "ko": "두 번째 발언을 다시 들어 보세요. 상대의 걱정을 어떻게 받아들였고 처음 안에서 무엇을 지키거나 바꿨나요? 마지막 질문에 상대가 실제로 답할 여지가 있나요?",
+        "de": "Hör dir deinen zweiten Beitrag noch einmal an. Wie hast du auf den Einwand reagiert? Was hast du beibehalten oder geändert? Lässt deine letzte Frage dem Gegenüber Raum für eine Antwort?",
+        "en": "Listen to your second turn again. How did you address the objection, and what did you keep or change? Does your final question leave room for the other person to answer?"
+      },
+      "criteriaKo": [
+        "처음 제안의 이유를 자료에서 찾고 상대의 반론에 직접 답한다.",
+        "합의를 제안하는 말과 아직 답하지 않은 질문을 구별한다."
+      ],
+      "criteria": {
+        "ko": [
+          "처음 제안의 이유를 자료에서 찾고 상대의 반론에 직접 답한다.",
+          "합의를 제안하는 말과 아직 답하지 않은 질문을 구별한다."
+        ],
+        "de": [
+          "Den Ausgangsvorschlag mit einer Angabe aus dem Material begründen und direkt auf den Einwand eingehen.",
+          "Einen Vorschlag zur Einigung machen und eine noch offene Frage stellen."
+        ],
+        "en": [
+          "Use a detail from the notes to support the opening proposal and address the objection directly.",
+          "Propose a point of agreement and ask about an unresolved issue."
+        ]
+      },
+      "responseMode": "recorded",
+      "learnerOpens": true,
+      "partnerAudio": [
+        {
+          "textKo": "동의를 받을 때까지 자료를 모두 묶어 두면 이번 전시에서는 무엇을 들려주죠?",
+          "speaker": "상대역",
+          "voice": "male",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "지금까지 합의한 조건은 무엇이고, 어떤 쟁점이 남았나요?",
+          "speaker": "상대역",
+          "voice": "male",
+          "pauseMs": 500
+        }
+      ]
+    },
+    {
+      "id": "L11.U09.transfer-extension.play-approved-excerpt",
+      "role": "objective",
+      "skill": "speaking",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "허락받은 목소리부터 공개하는 안으로 토론하세요. 첫 발언에서 범위와 이유를 말하고, 상대의 반론을 들은 뒤 제안을 구체화하세요. 마지막에는 합의할 조건을 제안하고 아직 답이 필요한 질문을 하세요.",
+        "de": "Schlage vor, den freigegebenen Ausschnitt gleich zur Eröffnung abzuspielen. Sag, welchen Ausschnitt du meinst und warum du ihn spielen möchtest. Hör dir den Einwand an und präzisiere deinen Vorschlag. Schlage zum Schluss eine gemeinsame Bedingung vor und stell eine noch offene Frage.",
+        "en": "Open the discussion by proposing to play the approved excerpt now. Say which material that covers and why. Listen to the objection and refine your proposal. End by proposing a condition you could agree on and asking a question that is still open."
+      },
+      "sourceKo": "공동 창작 전시를 여는 날, 참여 작가 세 사람의 작업 메모와 목소리로 작품 제작 과정을 소개한다. 세 사람 모두 자기 글 발췌문을 확인하고 전시에 싣는 데 동의했다. 한 사람은 지정한 녹음 한 대목의 재생도 허락했고, 한 사람은 녹음 공개를 원하지 않는다. 나머지 한 사람은 아직 답하지 않았다. 전시 중에도 재생 목록을 바꿀 수 있다.",
+      "modelKo": "허락받은 한 대목은 개막일부터 틀었으면 합니다. 작가가 작업을 어떻게 기억하는지 목소리로도 들을 수 있으니까요. 공개하지 않겠다는 분과 아직 답을 주지 않은 분의 녹음은 빼겠습니다.\n전시가 시작된 뒤에도 생각이 바뀔 수 있다는 말씀이죠. 담당자에게 연락하면 해당 대목을 목록에서 바로 내리고, 글 발췌문을 계속 보여 줘도 될지 따로 확인하면 어떨까요?\n동의한 구간만 틀고 중단 요청을 받으면 바로 내리자는 데 동의하십니까? 담당자가 자리를 비운 날은 누구에게 연락하면 될까요?",
+      "feedback": {
+        "ko": "두 번째 발언에서 들은 우려에 구체적인 조치로 답했나요? 마지막에 제안한 조건과 질문이 이미 결정된 사실처럼 들리지는 않는지 확인하세요.",
+        "de": "Bist du im zweiten Beitrag mit einer konkreten Maßnahme auf die geäußerte Sorge eingegangen? Achte darauf, dass dein Einigungsvorschlag und deine Frage offen für eine Antwort bleiben.",
+        "en": "In your second turn, did you respond to the concern with a concrete step? Check that your proposed agreement and your last question both leave room for a reply."
+      },
+      "criteriaKo": [
+        "재생을 제안한 범위를 분명히 밝히고 들은 반론에 대응하는 조치를 제안한다.",
+        "합의를 요청한 뒤 아직 정해지지 않은 운영 조건을 묻는다."
+      ],
+      "criteria": {
+        "ko": [
+          "재생을 제안한 범위를 분명히 밝히고 들은 반론에 대응하는 조치를 제안한다.",
+          "합의를 요청한 뒤 아직 정해지지 않은 운영 조건을 묻는다."
+        ],
+        "de": [
+          "Den vorgeschlagenen Umfang erläutern und eine konkrete Antwort auf den gehörten Einwand geben.",
+          "Um Zustimmung bitten und nach einer noch offenen organisatorischen Bedingung fragen."
+        ],
+        "en": [
+          "Define what you propose to play and respond to the objection with a concrete step.",
+          "Seek agreement and ask about an arrangement that still needs a decision."
+        ]
+      },
+      "responseMode": "recorded",
+      "learnerOpens": true,
+      "partnerAudio": [
+        {
+          "textKo": "동의를 받은 뒤 전시 중에 마음이 바뀌면요?",
+          "speaker": "상대역",
+          "voice": "male",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "지금까지 합의한 조건은 무엇이고, 어떤 쟁점이 남았나요?",
+          "speaker": "상대역",
+          "voice": "male",
+          "pauseMs": 500
+        }
+      ]
+    }
+  ]
+}
