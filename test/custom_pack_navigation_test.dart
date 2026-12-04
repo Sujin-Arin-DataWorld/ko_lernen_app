@@ -78,17 +78,10 @@ void main() {
     expect(find.byType(SoriImageNavigationBar), findsNothing);
     expect(find.byType(NavigationBar), findsNothing);
     expect(tester.getRect(navigation), const Rect.fromLTWH(0, 792, 402, 82));
-    final arts = [
-      'nav_heute',
-      'nav_open_book',
-      'nav_spiele',
-      'nav_hanok',
-      'nav_gye',
-    ];
-    final widths = [56.0, 58.0, 52.0, 56.0, 56.0];
-    for (var i = 0; i < arts.length; i++) {
+    const widths = [48.0, 66.0, 64.0, 66.0, 59.0];
+    for (var i = 0; i < widths.length; i++) {
       final rect = tester.getRect(
-        find.byWidgetPredicate((w) => w is GameArtwork && w.art == arts[i]),
+        find.image(AssetImage('assets/five_tabs/art/nav-symbol-$i.webp')),
       );
       expect(rect.width, widths[i]);
       expect(rect.center.dx, 47 + i * 77);
@@ -244,7 +237,7 @@ List<String> _labels(AppL10n t) => [
   t.soriStageNavLearn,
   t.soriStageNavGames,
   t.soriStageNavHanok,
-  t.soriStageNavGye,
+  t.soriStageNavRewards,
 ];
 SoriContentFeed _feed(WidgetTester tester) =>
     tester.widget<SoriContentFeed>(find.byType(SoriContentFeed));

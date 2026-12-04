@@ -7136,12 +7136,14 @@ class Storage {
   static Future<void> setBrowseLevelCodeStrict(
     String code, {
     PreferenceStringStore? preferences,
+    void Function()? assertCurrentWrite,
   }) async {
     final normalized = _requiredLearnerLevelCode(code);
     await _ssStrict(
       browseLevelPreferenceKey,
       normalized,
       preferences: preferences,
+      assertCurrentWrite: assertCurrentWrite,
     );
   }
 

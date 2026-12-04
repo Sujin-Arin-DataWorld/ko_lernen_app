@@ -129,6 +129,7 @@ dev_dependencies:
 flutter:
   shaders:
     - shaders/dokkaebi_flame_frame.frag
+    - shaders/course_globe.frag
   # Runner deliberately uses CocoaPods only. Flutter 3.44 enables SwiftPM by
   # default on macOS; without this project-level override, Xcode Cloud sends
   # supported plugins (including audioplayers_darwin) to the removed
@@ -140,6 +141,9 @@ flutter:
   generate: true                   # für ARB Localisations
 
   assets:
+    - assets/five_tabs/scenes.json
+    - assets/five_tabs/art/
+    - assets/five_tabs/globe/
     - assets/spielprofil/
     - assets/illustrations/ildu_r16_support/construction/left/
     - assets/illustrations/ildu_r16_support/construction/shrine/
@@ -310,6 +314,36 @@ flutter:
   # OFL: Paperlogy for interface lettering; Noto Sans KR for learning copy.
   # Both families contain Korean, German and English glyphs (font bundle guard).
   fonts:
+    - family: FiveGold
+      fonts:
+        - asset: assets/five_tabs/fonts/gold.ttf
+    - family: FiveLevel
+      fonts:
+        - asset: assets/five_tabs/fonts/stufe.ttf
+    - family: FiveLesson
+      fonts:
+        - asset: assets/five_tabs/fonts/heutelektion.ttf
+    - family: FiveLearn
+      fonts:
+        - asset: assets/five_tabs/fonts/lerneninhalt.ttf
+    - family: FiveGame
+      fonts:
+        - asset: assets/five_tabs/fonts/spieleinhalt.ttf
+    - family: FiveHanokRegister
+      fonts:
+        - asset: assets/five_tabs/fonts/hanokregister.ttf
+    - family: FiveHanokAction
+      fonts:
+        - asset: assets/five_tabs/fonts/hanokaktion.ttf
+    - family: FiveQuest
+      fonts:
+        - asset: assets/five_tabs/fonts/belohnungenaufgabe.ttf
+    - family: FiveHeading
+      fonts:
+        - asset: assets/five_tabs/fonts/aufgabenkopf.ttf
+    - family: FiveNumber
+      fonts:
+        - asset: assets/five_tabs/fonts/lektionszahl.ttf
     - family: SilbenPlex
       fonts:
         - asset: assets/fonts/IBMPlexSans/IBMPlexSans-Variable.ttf
