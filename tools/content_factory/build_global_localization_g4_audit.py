@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 from collections import Counter
@@ -61,13 +62,26 @@ def embedded_korean_is_metalanguage(row: dict[str, Any], text: str) -> bool:
     return all(token in ko for token in tokens)
 
 
-def explicit_korean_surface_resolutions() -> dict[str, str]:
+def explicit_korean_surface_resolutions() -> dict[str, str | dict[str, str]]:
     payload = load_json(KOREAN_SURFACE_RESOLUTIONS)
-    return {str(k): str(v) for k, v in payload.get("items", {}).items()}
+    return {**payload["items"], **payload.get("textBoundItems", {})}
+
+
+def has_reviewed_korean_example(
+    row: dict[str, Any], explicit_resolutions: dict[str, str | dict[str, str]]
+) -> bool:
+    review = explicit_resolutions.get(str(row.get("itemId") or ""))
+    if isinstance(review, str):
+        return bool(review)
+    if not review:
+        return False
+    fields = [row[key] for key in ("ko", "en", "de")]
+    encoded = json.dumps(fields, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    return bool(review["reason"]) and hashlib.sha256(encoded).hexdigest() == review["textSha256"]
 
 
 def findings(
-    row: dict[str, Any], explicit_resolutions: dict[str, str]
+    row: dict[str, Any], explicit_resolutions: dict[str, str | dict[str, str]]
 ) -> tuple[list[str], list[str], list[str]]:
     issues: list[str] = []
     review_flags: list[str] = []
@@ -88,7 +102,7 @@ def findings(
         issues.append("placeholder_de")
 
     intentional_learning = intentional_korean_learning_surface(row)
-    explicit_korean = str(row.get("itemId") or "") in explicit_resolutions
+    explicit_korean = has_reviewed_korean_example(row, explicit_resolutions)
     if ko and en == ko:
         if intentional_learning:
             resolutions.append("intentional_korean_recognition_surface_en")

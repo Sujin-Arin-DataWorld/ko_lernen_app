@@ -39,6 +39,104 @@ class DistractorCandidate {
   });
 }
 
+// The bare Korean prompt does not specify which shared sense is intended.
+// Apply authored exclusions to bundled packs. Custom packs may define their
+// own senses, for example 달 as "moon" instead of "month".
+const _overlappingHeadwords = [
+  {'다이어트', '식단'},
+  {'돕다', '도와주다'},
+  {'처음 뵙겠습니다', '만나서 반가워요'},
+  {'천만에요', '별말씀을요'},
+  {'무엇', '뭐'},
+  {'그러면', '그럼'},
+  {'그래서', '그러니까'},
+  {'그런데', '그렇지만'},
+  {'있다', '가지다'},
+  {'생각', '의견'},
+  {'요금', '수수료'},
+  {'제시하다', '발표하다'},
+  {'청소하다', '닦다', '씻다'},
+  {'공부하다', '배우다'},
+  {'생일', '생신'},
+  {'드시다', '잡수시다'},
+  {'무슨', '어떤'},
+  {'달', '월'},
+  {'후', '나중'},
+  {'죄송합니다', '미안해요'},
+  {'감사합니다', '고마워요'},
+  {'안녕하세요', '여보세요'},
+  {'그쪽', '저쪽'},
+  {'놀다', '치다'},
+  {'굵다', '뚱뚱하다'},
+  {'번', '호'},
+  {'말씀', '말'},
+  {'핵심', '본질'},
+  {'낮', '날'},
+  {'소고기', '쇠고기'},
+  {'가격', '값'},
+  {'화이팅', '파이팅'},
+  {'메뉴', '메뉴판', '차림표'},
+  {'가져가다', '데려가다'},
+  {'가져오다', '데려오다'},
+  {'지하철', '전철'},
+  {'그거', '그것'},
+  {'저거', '저것'},
+  {'교차로', '사거리'},
+  {'온도', '기온'},
+  {'이의 제기', '불복'},
+  {'단톡방', '가족 단톡'},
+  {'봉사 확인서', '입증'},
+  {'일요일', '주일'},
+];
+
+String _normalizedLabel(String label) =>
+    label.trim().toLowerCase().replaceAll(RegExp(r'\s+'), ' ');
+
+// Separate listed meanings while preserving information such as "(for a
+// male speaker)" and commas or slashes inside such qualifiers.
+Set<String> _meanings(String label) {
+  final terms = <String>{};
+  // Keep German gender endings such as "Lehrer/in" in a single meaning.
+  label = label.replaceAllMapped(
+    RegExp(r'/(?:-?in(?:nen)?|r|e|n)(?=[ ,;/()]|$)'),
+    (match) => match[0]!.replaceFirst('/', '∕'),
+  );
+  var start = 0;
+  var depth = 0;
+  for (var i = 0; i <= label.length; i++) {
+    final ch = i < label.length ? label[i] : '';
+    if (ch.isEmpty || (depth == 0 && '/;,'.contains(ch))) {
+      final term = label.substring(start, i).trim();
+      if (term.isNotEmpty) terms.add(term);
+      start = i + 1;
+    } else if (ch == '(') {
+      depth++;
+    } else if (ch == ')' && depth > 0) {
+      depth--;
+    }
+  }
+  return terms;
+}
+
+/// Prepare the displayed target once when checking a board or candidate pool.
+bool Function(DistractorCandidate) translationContrastFor(
+  DistractorCandidate target,
+) {
+  final targetMeanings = _meanings(_normalizedLabel(target.translation));
+  final excludedHeadwords = {
+    target.id,
+    if (target.pack.isNotEmpty)
+      for (final group in _overlappingHeadwords)
+        if (group.contains(target.id)) ...group,
+  };
+  return (candidate) {
+    final label = _normalizedLabel(candidate.translation);
+    return label.isNotEmpty &&
+        !excludedHeadwords.contains(candidate.id) &&
+        !_meanings(label).any(targetMeanings.contains);
+  };
+}
+
 /// [target] 의 뜻과 함께 보여줄 오답 [count]개 (표시 언어 번역 문자열).
 ///
 /// 계층 폴백 — 위 계층부터 채우고 모자라면 아래로:
@@ -58,17 +156,7 @@ List<String> buildTranslationDistractors({
   required math.Random rng,
   int count = 3,
 }) {
-  final correct = target.translation.trim();
-  final seen = <String>{correct};
-
-  // 후보 정리: 자기 자신·정답 번역·중복 번역 제거.
-  final usable = <DistractorCandidate>[];
-  for (final c in pool) {
-    final t = c.translation.trim();
-    if (c.id == target.id || t.isEmpty || !seen.add(t)) continue;
-    usable.add(c);
-  }
-
+  final canContrast = translationContrastFor(target);
   final targetPos = target.pos.trim();
   final targetLevel = target.level.trim();
   final targetPack = target.pack.trim();
@@ -80,7 +168,8 @@ List<String> buildTranslationDistractors({
       targetPack.isNotEmpty && c.pack.trim() == targetPack;
 
   final tiers = <List<DistractorCandidate>>[[], [], [], [], [], []];
-  for (final c in usable) {
+  for (final c in pool) {
+    if (!canContrast(c)) continue;
     final int tier;
     if (samePack(c) && samePos(c)) {
       tier = 0;
@@ -99,10 +188,12 @@ List<String> buildTranslationDistractors({
   }
 
   final out = <String>[];
+  final seen = {_normalizedLabel(target.translation)};
   for (final tier in tiers) {
     if (out.length >= count) break;
     tier.shuffle(rng);
     for (final c in tier) {
+      if (!seen.add(_normalizedLabel(c.translation))) continue;
       out.add(c.translation.trim());
       if (out.length >= count) break;
     }

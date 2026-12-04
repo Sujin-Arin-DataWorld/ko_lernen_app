@@ -3,6 +3,7 @@ import '../services/learning_journey.dart';
 import 'vocab_pack_result_screen.dart';
 import '../services/pack_completion_record.dart';
 import '../widgets/sori/pack_completion_recovery_banner.dart';
+
 import 'dart:async';
 import 'dart:math' as math;
 
@@ -74,8 +75,10 @@ import '../widgets/sori/c_learning_surface.dart';
 /// 모든 단계 끝나면 결과 화면(`/vocab/result`)으로 push & replace.
 ///
 /// **Args (routes)**: `packId: String` (Navigator.pushNamed argument).
-typedef VocabPackAdvanceTimerFactory =
-    Timer Function(Duration duration, void Function() callback);
+typedef VocabPackAdvanceTimerFactory = Timer Function(
+  Duration duration,
+  void Function() callback,
+);
 
 class VocabPackScreen extends StatefulWidget {
   final String packId;
@@ -216,6 +219,8 @@ class _VocabPackScreenState extends State<VocabPackScreen>
   bool _choiceLocked = false;
   bool _hasSubmittedAssessment = false;
   int _combo = 0; // 연속 정답 (도파민 루프)
+  int _correctChoiceIndex = -1;
+  String? _choicesLanguage;
   List<String>? _choices; // per-question 4-option cache
 
   // 동일 pack 내에서 distractor 풀로 사용. pack이 너무 작으면 sibling pack 단어로 채움.
@@ -351,6 +356,19 @@ class _VocabPackScreenState extends State<VocabPackScreen>
       _stage = _Stage.learn;
       _qIdx = 0;
       unawaited(_load());
+    }
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final language = Localizations.localeOf(context).languageCode;
+    if (_choices != null &&
+        _choicesLanguage != language &&
+        !_choiceLocked &&
+        !_finishing &&
+        studyEvidenceAcceptsInput) {
+      _prepareNextQuestion();
     }
   }
 
@@ -884,7 +902,7 @@ class _VocabPackScreenState extends State<VocabPackScreen>
     final cur = _currentQuiz;
     if (cur == null) return;
     final lang = Localizations.localeOf(context).languageCode;
-    final correct = cur.translationFor(lang);
+    final correct = cur.translationFor(lang).trim();
     // pack 을 실어 보내면 ⓪·① 계층이 **이번 장에서 방금 배운 단어들**을
     // 보기로 최우선 선발한다 — "잘 지냈어요?"의 오답이 Tee/Wochenende 처럼
     // 주제부터 다른 단어면 소거법으로 바로 빠진다 (2026-08-14 Jin 제안).
@@ -912,6 +930,8 @@ class _VocabPackScreenState extends State<VocabPackScreen>
     all.shuffle(_rng);
     setState(() {
       _choices = all;
+      _choicesLanguage = lang;
+      _correctChoiceIndex = all.indexOf(correct);
       _selectedChoice = -1;
       _choiceLocked = false;
     });
@@ -941,8 +961,7 @@ class _VocabPackScreenState extends State<VocabPackScreen>
     final cur = _currentQuiz;
     final choices = _choices;
     if (cur == null || choices == null) return;
-    final lang = Localizations.localeOf(context).languageCode;
-    final isCorrect = choices[i] == cur.translationFor(lang);
+    final isCorrect = i == _correctChoiceIndex;
     setState(() {
       _selectedChoice = i;
       _choiceLocked = true;
@@ -1800,7 +1819,6 @@ class _VocabPackScreenState extends State<VocabPackScreen>
         ? _quizQuestions.length
         : _bossQuestions.length;
     final s = SoriSurfaces.of(context);
-    final lang = Localizations.localeOf(context).languageCode;
 
     return Column(
       children: [
@@ -1895,7 +1913,7 @@ class _VocabPackScreenState extends State<VocabPackScreen>
                             ),
                             child: QuizChoice(
                               text: choices[i],
-                              isCorrect: choices[i] == cur.translationFor(lang),
+                              isCorrect: i == _correctChoiceIndex,
                               isSelected: i == _selectedChoice,
                               revealed: _choiceLocked,
                               // 넉넉한 화면을 채우도록 보기 박스를 더 크게.

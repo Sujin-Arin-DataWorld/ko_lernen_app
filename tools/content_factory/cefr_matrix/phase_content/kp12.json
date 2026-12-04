@@ -1513,7 +1513,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-어야겠- 문장 만들기",
@@ -1545,7 +1545,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이번에는 제가 미리 준비해야겠어요."
+              "이번에는 제가 미리 준비해야겠어요.",
+              "제가 이번에는 미리 준비해야겠어요."
             ],
             "rejectedAnswers": [
               "이번에는 동료가 이미 준비를 끝냈어요."
@@ -1573,7 +1574,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "제가 먼저 담당자에게 확인해야겠어요."
+              "제가 먼저 담당자에게 확인해야겠어요.",
+              "제가 담당자에게 먼저 확인해야겠어요."
             ],
             "rejectedAnswers": [
               "담당자가 제 일을 대신하기로 했어요."
@@ -1597,7 +1599,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-으려면 문장 만들기",
@@ -1657,7 +1659,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "함께 발표하려면 역할을 나누어야 해요."
+              "함께 발표하려면 역할을 나누어야 해요.",
+              "함께 발표하려면 역할을 나눠야 해요."
             ],
             "rejectedAnswers": [
               "함께 발표하려면 역할을 나누면 안 돼요."
@@ -1681,7 +1684,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-도록 문장 만들기",
@@ -1713,7 +1716,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "모두 참여할 수 있도록 시간을 바꾸었어요."
+              "모두 참여할 수 있도록 시간을 바꾸었어요.",
+              "모두 참여할 수 있도록 시간을 바꿨어요."
             ],
             "rejectedAnswers": [
               "시간을 바꾸어서 모두 참석한 것이 확정됐어요."
@@ -1933,7 +1937,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-어 드리다 문장 만들기",
@@ -1965,7 +1969,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "제가 선생님께 자료를 보내 드렸어요."
+              "제가 선생님께 자료를 보내 드렸어요.",
+              "제가 자료를 선생님께 보내 드렸어요."
             ],
             "rejectedAnswers": [
               "선생님이 저에게 자료를 보내 주셨어요."
@@ -1993,7 +1998,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "제가 담당자께 일정을 알려 드렸어요."
+              "제가 담당자께 일정을 알려 드렸어요.",
+              "제가 일정을 담당자께 알려 드렸어요."
             ],
             "rejectedAnswers": [
               "담당자가 저에게 일정을 알려 주셨어요."

@@ -36,6 +36,7 @@ import '../widgets/sori/window_class.dart';
 /// outside this screen and its local placement service.
 class PersonalRoomFurnishScreen extends StatefulWidget {
   final PersonalRoomSurface surface;
+  final RoomRewardFocus? rewardFocus;
   final Future<RoomLayoutMutation> Function(
     PersonalRoomSurface surface,
     RoomAssetKind kind,
@@ -51,6 +52,7 @@ class PersonalRoomFurnishScreen extends StatefulWidget {
   const PersonalRoomFurnishScreen({
     super.key,
     required this.surface,
+    this.rewardFocus,
     this.addLayoutItem,
     this.updateLayoutItem,
   });
@@ -67,12 +69,14 @@ class _PersonalRoomFurnishScreenState extends State<PersonalRoomFurnishScreen> {
   String? _selectedId;
   RoomAssetKind _inventoryKind = RoomAssetKind.decoration;
   int _stateRevision = 0;
+  RoomRewardFocus? _rewardFocus;
 
   PersonalRoomDefinition get _room => personalRoomFor(widget.surface);
 
   @override
   void initState() {
     super.initState();
+    _rewardFocus = widget.rewardFocus;
     Analytics.hanokBuildStarted(roomType: widget.surface.name);
     _load();
   }
@@ -251,9 +255,16 @@ class _PersonalRoomFurnishScreenState extends State<PersonalRoomFurnishScreen> {
   }
 
   Future<void> _openBojagi() async {
-    await Navigator.of(context).pushNamed('/bojagi', arguments: 'furnish');
+    final focus = await Navigator.of(context)
+        .pushNamed<RoomRewardFocus>('/bojagi', arguments: 'furnish');
     if (mounted) {
-      setState(_reloadLayouts);
+      setState(() {
+        if (focus != null) {
+          _rewardFocus = focus;
+          _inventoryKind = RoomAssetKind.decoration;
+        }
+        _reloadLayouts();
+      });
     }
   }
 
@@ -401,6 +412,7 @@ class _PersonalRoomFurnishScreenState extends State<PersonalRoomFurnishScreen> {
                         surface: widget.surface,
                         kind: _inventoryKind,
                         layouts: _layouts,
+                        rewardFocus: _rewardFocus,
                         onKindChanged: (kind) =>
                             setState(() => _inventoryKind = kind),
                         onAdd: _layoutWritable ? _addItem : null,
@@ -550,6 +562,7 @@ class _RoomItemToolbar extends StatelessWidget {
 }
 
 class _RoomInventory extends StatelessWidget {
+  final RoomRewardFocus? rewardFocus;
   final PersonalRoomSurface surface;
   final RoomAssetKind kind;
   final RoomLayouts layouts;
@@ -562,6 +575,7 @@ class _RoomInventory extends StatelessWidget {
     required this.layouts,
     required this.onKindChanged,
     required this.onAdd,
+    this.rewardFocus,
   });
 
   @override
@@ -687,6 +701,10 @@ class _RoomInventory extends StatelessWidget {
         Storage.ownedDecor,
         openedVenues: {surface},
       ).toList()..sort((a, b) => decorName(t, a).compareTo(decorName(t, b)));
+      final focused = rewardFocus?.decorationSlug;
+      if (focused != null && slugs.remove(focused)) {
+        slugs.insert(0, focused);
+      }
       return [
         for (final slug in slugs)
           _RoomInventoryEntry(

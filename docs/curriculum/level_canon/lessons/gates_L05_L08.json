@@ -4,7 +4,7 @@
       {
         "id": "L05.G01",
         "skill": "speaking",
-        "sourceKo": "금요일에 친구 소피와 도자기 수업을 듣기로 했다. 둘은 평소 반말을 쓴다. 두 사람 이름으로 예약한 시간은 오후 네 시다. 당신은 그날 다섯 시부터 갈 수 있다. 소피에게 먼저 물어본 뒤, 소피가 괜찮다고 하면 공방 직원에게 전화한다.",
+        "sourceKo": "금요일에 친구 소피와 도자기 수업을 듣기로 했다. 둘은 평소 반말을 쓴다. 두 사람 이름으로 예약한 시간은 오후 네 시다. 나는 그날 다섯 시부터 갈 수 있다. 소피에게 먼저 물어본 뒤, 소피가 괜찮다고 하면 공방 직원에게 전화한다.",
         "prompt": {
           "ko": "같은 예약을 네 시에서 다섯 시로 바꾸려고 해요. 소피에게 반말로 제안하고, 소피가 동의했다고 생각하고 직원에게 해요체로 가능한지 물으세요.",
           "de": "Du möchtest denselben Termin von vier auf fünf Uhr verschieben. Mach Sophie im vertrauten 반말 einen Vorschlag. Stell dir vor, sie stimmt zu, und frag dann beim Atelier im höflichen 해요체 nach.",
@@ -132,6 +132,38 @@
             "Separate your thoughts about the walk from your wish for the next meeting."
           ]
         }
+      },
+      {
+        "id": "L05.G.read-check",
+        "skill": "reading",
+        "sourceKo": "가게 안내: 운동화는 산 날부터 일주일 안에 가져오세요. 밖에서 신은 운동화는 교환할 수 없어요. 원래 상자는 없어도 돼요.",
+        "prompt": {
+          "ko": "안내에 따라 운동화를 바꿀 수 있는 손님은 누구예요?",
+          "de": "Wer kann seine Schuhe laut Hinweis umtauschen?",
+          "en": "Whose shoes can be exchanged under the shop’s policy?"
+        },
+        "choices": [
+          "사흘 전에 샀어요. 상자는 있지만 밖에서 신었어요.",
+          "열흘 전에 샀어요. 상자도 있고 집에서만 신었어요.",
+          "사흘 전에 샀어요. 상자는 없지만 집에서만 신었어요."
+        ],
+        "sampleAnswerKo": "사흘 전에 샀어요. 상자는 없지만 집에서만 신었어요.",
+        "criteriaKo": [
+          "교환 기한·착용 조건과 선택 사항을 구별한다."
+        ],
+        "criteria": {
+          "de": [
+            "Frist und Tragebedingung von einer freiwilligen Angabe unterscheiden."
+          ],
+          "en": [
+            "Distinguish the deadline and wear condition from the optional box."
+          ]
+        },
+        "feedback": {
+          "ko": "일주일 안에 가져와야 하고 밖에서 신지 않아야 해요. 상자가 있는지는 조건이 아니에요.",
+          "de": "Die Schuhe müssen innerhalb einer Woche zurück sein und dürfen draußen noch nicht getragen worden sein. Der Karton ist keine Bedingung.",
+          "en": "The shoes must be brought back within a week and must not have been worn outdoors. The box is optional."
+        }
       }
     ],
     "reviews": []
@@ -154,7 +186,7 @@
           "시청자가 따라 할 수 있는 안내 말투와 순서나 목적을 나타내는 연결 표현을 쓴다."
         ],
         "feedback": {
-          "ko": "‘부드러워지면’은 다음 장면으로 넘어갈 신호예요. 마지막에는 두부를 어디에 올리는지까지 들려주세요.",
+          "ko": "‘부드러워지면’은 다음 장면으로 넘어갈 신호예요. 마지막에는 두부를 어디에 올리는지까지 써 주세요.",
           "de": "Die weiche Zwiebel ist das Signal für den nächsten Schritt. Sag am Schluss auch, worauf der Tofu kommt.",
           "en": "The onion softening is the cue for the next step. Tell viewers what to put the tofu on at the end."
         },
@@ -162,7 +194,7 @@
           "de": [
             "Erkläre die Schritte in der richtigen Reihenfolge: Zwiebel schneiden, in Öl anbraten, Tofu und Würzsauce dazugeben und mischen, dann alles auf dem Reis anrichten.",
             "Schalte auf niedrige Hitze, wenn die Zwiebel weich geworden ist.",
-            "Sprich so, dass man mitkochen kann. Verbinde die Schritte mit Ausdrücken für die Reihenfolge oder den Zweck."
+            "Formuliere die Anweisungen so, dass man beim Kochen mitmachen kann. Verbinde die Schritte mit Ausdrücken für die Reihenfolge oder den Zweck."
           ],
           "en": [
             "Give the steps in order: chop the onion, sauté it in oil, add and mix in the tofu and seasoning, then serve over rice.",
@@ -270,6 +302,38 @@
             "Describe what happened and how you feel in a way your doctor can understand."
           ]
         }
+      },
+      {
+        "id": "L06.G.read-check",
+        "skill": "reading",
+        "sourceKo": "현우: 공연장에 전화했는데 토요일 저녁 표는 없대. 일요일 낮 표는 아직 있대.\n아린: 그럼 일요일에 같이 가자. 소피한테 물어보고 오늘 저녁에 내가 예매할게.",
+        "prompt": {
+          "ko": "소피에게 보낼 메시지로 알맞은 것은 무엇인가요?",
+          "de": "Welche Nachricht gibt Sophie den Stand richtig wieder?",
+          "en": "Which message gives Sophie an accurate update?"
+        },
+        "choices": [
+          "공연장에는 일요일 낮 표가 있대요. 아린 씨가 같이 가자고 했어요.",
+          "공연장에는 토요일 저녁 표가 있대요. 아린 씨가 같이 가자고 했어요.",
+          "공연장에는 일요일 낮 표가 있대요. 아린 씨가 벌써 예매했다고 했어요."
+        ],
+        "sampleAnswerKo": "공연장에는 일요일 낮 표가 있대요. 아린 씨가 같이 가자고 했어요.",
+        "criteriaKo": [
+          "표에 관한 전언과 친구의 제안·예매 계획을 구별한다."
+        ],
+        "criteria": {
+          "de": [
+            "Auskunft zu den Karten, Vorschlag und Buchungsplan auseinanderhalten."
+          ],
+          "en": [
+            "Distinguish ticket availability, the invitation, and the plan to book."
+          ]
+        },
+        "feedback": {
+          "ko": "일요일 표가 남았다는 말은 공연장에서 나왔어요. 아린은 함께 가자고 했고 예매는 아직 계획이에요.",
+          "de": "Die Auskunft über die Sonntagskarten stammt vom Veranstaltungsort. Arin schlägt den gemeinsamen Besuch vor und will erst noch buchen.",
+          "en": "The venue supplied the information about Sunday tickets. Arin suggested going together and still plans to book."
+        }
       }
     ],
     "reviews": []
@@ -347,14 +411,14 @@
         "skill": "listening",
         "sourceKo": "크리스티안: 그 새 빵집은 아침 일곱 시에 문을 연대요. 소피 씨는 주말에 줄이 길다던데요.\n마리아: 오늘도 한 시간 기다린다면서요?\n크리스티안: 오늘 줄은 저도 못 봤어요. 소피 씨는 지난 토요일에 이십 분쯤 기다렸대요.",
         "prompt": {
-          "ko": "대화를 듣고 소리 내어 답하세요. 크리스티안이 전한 개점 시간과 소피가 직접 기다린 시간은 무엇인가요? 마리아가 확인하려는 내용 중 끝까지 확인되지 않은 것은 무엇인가요?",
-          "de": "Hör das Gespräch an und antworte laut. Welche Öffnungszeit nennt Christian vom Hörensagen? Wie lange hat Sophie selbst gewartet, und was erfährt Maria auf ihre Nachfrage nicht?",
-          "en": "Listen to the conversation and answer aloud. What opening time did Christian hear about? How long did Sophie actually wait, and what question of Maria’s is still unanswered?"
+          "ko": "대화를 듣고 소리 내어 답하세요. 크리스티안은 빵집의 개점 시간과 소피가 지난 토요일 기다린 시간에 대해 뭐라고 전하나요? 마리아의 질문 중 어느 부분이 확인되지 않았나요?",
+          "de": "Hör das Gespräch an und antworte laut. Welche Öffnungszeit und welche Wartezeit von Sophie am letzten Samstag gibt Christian wieder? Was bleibt nach Marias Rückfrage offen?",
+          "en": "Listen and answer aloud. What does Christian report about the opening time and Sophie’s wait last Saturday? What remains unconfirmed after Maria’s question?"
         },
-        "sampleAnswerKo": "크리스티안은 빵집이 아침 일곱 시에 문을 연다고 들었어요. 소피는 지난 토요일에 이십 분쯤 기다렸다고 했어요. 오늘 얼마나 기다리는지는 아직 몰라요.",
+        "sampleAnswerKo": "크리스티안은 빵집이 아침 일곱 시에 문을 연다고 들었어요. 크리스티안 말로는 소피가 지난 토요일에 이십 분쯤 기다렸대요. 오늘 얼마나 기다리는지는 아직 몰라요.",
         "criteriaKo": [
           "오전 일곱 시에 문을 연다는 말을 크리스티안이 들은 소식으로 파악한다.",
-          "소피의 경험은 지난 토요일 약 이십 분이라고 답한다.",
+          "소피가 지난 토요일 약 이십 분 기다렸다는 내용을 크리스티안의 전언으로 답한다.",
           "오늘 한 시간 대기는 확인 질문으로 구분하고 사실로 받아들이지 않는다."
         ],
         "feedback": {
@@ -365,14 +429,46 @@
         "criteria": {
           "de": [
             "Mach deutlich, dass Christian von der Öffnung um sieben Uhr morgens nur gehört hat.",
-            "Sophie hat letzten Samstag etwa zwanzig Minuten gewartet.",
+            "Gib Christians Bericht wieder, wonach Sophie letzten Samstag etwa zwanzig Minuten gewartet hat.",
             "Die Stunde Wartezeit heute wird nur in einer Rückfrage erwähnt. Ob sie stimmt, bleibt offen."
           ],
           "en": [
             "Identify the 7 a.m. opening as something Christian heard from someone else.",
-            "Identify Sophie’s own wait as about twenty minutes last Saturday.",
+            "Report Christian’s account that Sophie waited about twenty minutes last Saturday.",
             "Treat the one-hour wait today as a question someone wanted to check. It wasn’t confirmed."
           ]
+        }
+      },
+      {
+        "id": "L07.G.read-check",
+        "skill": "reading",
+        "sourceKo": "행사 담당자 메모: 두 시에는 안내판이 서 있었다. 두 시 십 분, 아린이 돌아왔을 때 안내판은 바닥에 있었다. 현우는 그 사이에 입구로 상자를 옮겼지만 안내판이 넘어지는 순간은 보지 못했다고 했다.",
+        "prompt": {
+          "ko": "다른 팀에 보낼 경위서에 어느 문장을 넣을 수 있나요?",
+          "de": "Welcher Satz lässt sich durch die Notiz für den Bericht an das andere Team belegen?",
+          "en": "Which sentence can the note support in a report to the other team?"
+        },
+        "choices": [
+          "현우가 상자를 옮기기 전에 안내판이 넘어졌다. 넘어진 까닭은 확인되지 않았다.",
+          "두 시에서 두 시 십 분 사이에 안내판이 넘어졌다. 넘어진 까닭은 확인되지 않았다.",
+          "현우가 상자를 옮긴 뒤에 안내판이 넘어졌다. 넘어진 까닭은 확인되지 않았다."
+        ],
+        "sampleAnswerKo": "두 시에서 두 시 십 분 사이에 안내판이 넘어졌다. 넘어진 까닭은 확인되지 않았다.",
+        "criteriaKo": [
+          "관찰로 정할 수 있는 시간 범위와 두 사건의 순서를 구별한다."
+        ],
+        "criteria": {
+          "de": [
+            "Den belegten Zeitraum von der unbekannten Reihenfolge unterscheiden."
+          ],
+          "en": [
+            "Separate the observed time window from the unknown order of events."
+          ]
+        },
+        "feedback": {
+          "ko": "두 번 본 시각 사이에 상태가 달라졌어요. 그동안 상자를 옮겼지만 어느 일이 먼저였는지는 아무도 확인하지 못했어요.",
+          "de": "Der Zustand änderte sich zwischen den beiden Beobachtungen. Die Kisten wurden in diesem Zeitraum getragen. Die Reihenfolge der beiden Ereignisse ist offen.",
+          "en": "The sign changed position between the two observations. The boxes were moved during that interval. The order of the two events is unknown."
         }
       }
     ],
@@ -477,6 +573,38 @@
             "Mention that you bought the speaker last week, the problem started yesterday, and changing the cable didn’t fix it.",
             "Ask politely whether a repair or exchange is possible and where to send the speaker if necessary."
           ]
+        }
+      },
+      {
+        "id": "L08.G.read-check",
+        "skill": "reading",
+        "sourceKo": "회의 메모: 소피가 질문 세 개를 목요일까지 보낸다. 현우가 답을 모은다.\n회의 뒤 현우의 문자: “질문 두 개를 더 넣어 주세요. 금요일까지 보내도 되는지는 제가 담당자에게 물어볼게요.”",
+        "prompt": {
+          "ko": "회의에 못 온 동료에게 전할 내용으로 알맞은 것은 무엇인가요?",
+          "de": "Welche Nachricht fasst den Stand für jemanden aus dem Team zusammen, der bei der Sitzung gefehlt hat?",
+          "en": "Which update accurately informs a colleague who missed the meeting?"
+        },
+        "choices": [
+          "질문은 세 개로 정했고 두 개를 더 넣어 달라는 요청이 왔습니다. 금요일 마감은 확인 중입니다.",
+          "질문은 다섯 개로 정했고 두 개를 더 넣어 달라는 요청이 왔습니다. 금요일 마감은 확인 중입니다.",
+          "질문은 세 개로 정했고 두 개를 더 넣어 달라는 요청이 왔습니다. 금요일 마감은 확정됐습니다."
+        ],
+        "sampleAnswerKo": "질문은 세 개로 정했고 두 개를 더 넣어 달라는 요청이 왔습니다. 금요일 마감은 확인 중입니다.",
+        "criteriaKo": [
+          "회의에서 확정된 일과 후속 요청·미확정 사항을 구분한다."
+        ],
+        "criteria": {
+          "de": [
+            "Vereinbarung, spätere Bitte und offenen Termin trennen."
+          ],
+          "en": [
+            "Distinguish the agreement, the later request, and the unconfirmed deadline."
+          ]
+        },
+        "feedback": {
+          "ko": "세 개는 회의 때 정한 수예요. 두 개는 나중에 더해 달라는 요청이고, 새 마감은 아직 담당자에게 묻기로만 했어요.",
+          "de": "Drei Fragen waren vereinbart. Zwei weitere wurden nachträglich erbeten. Die neue Frist soll erst noch erfragt werden.",
+          "en": "They agreed on three questions. Two more were requested later. The proposed deadline still needs to be checked."
         }
       }
     ],

@@ -172,16 +172,16 @@
     },
     {
       "taskId": "KP04:writing:01",
-      "sha256": "1386e148c441bf6881935234514411105785913843cd4d4ae8ad3892f4aa73f9",
+      "sha256": "b0a8ae52c1ef6d60333893b213a465722c3fd2d9ba16d3118427b0305b83edd0",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Claude",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "Reasons and cancelled time retained; alternative time/place is a question. Wrong time and added obligation explicitly rejected. 2026-11-25 Claude 재검수(KO/EN/DE·정답 기준 대조, 원 검수 Astra): 교재 이름 민수→현우·같은 반 학습자 호칭 동료→친구, 요청으로 오해되는 평서문·맞춤법(쓰여 있어요)·노랫말 순서 수정, 정답·오답 판정 불변."
+      "note": "Reasons and cancelled time retained; alternative time/place is a question. Wrong time and added obligation explicitly rejected. 2026-11-25 Claude 재검수(KO/EN/DE·정답 기준 대조, 원 검수 Astra): 교재 이름 민수→현우·같은 반 학습자 호칭 동료→친구, 요청으로 오해되는 평서문·맞춤법(쓰여 있어요)·노랫말 순서 수정, 정답·오답 판정 불변. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP04:speaking:01",
@@ -211,16 +211,16 @@
     },
     {
       "taskId": "KP04:production:01",
-      "sha256": "e94d960571454f94db0619489f866b7d07c34b44f81d4e2b33b5113744d82836",
+      "sha256": "9b69d7efdd4fc62d27820c726eb4eb3c7ce893a4113cd3347ee8cb971aa1d51d",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and independent practice/assessment reviewed: subject honorific separately from listener politeness. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and independent practice/assessment reviewed: subject honorific separately from listener politeness. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP04:production:02",
@@ -263,29 +263,29 @@
     },
     {
       "taskId": "KP04:production:05",
-      "sha256": "c06ccfccea5fe073fa9bab6d0f61beb2a7a2bc467820b7510358294378b27876",
+      "sha256": "b0d0464998e0ea208ce3b74327cf2781b49f2f98018f83d2b2108f428f1150e1",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and independent practice/assessment reviewed: contrast preserves both stated qualities. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and independent practice/assessment reviewed: contrast preserves both stated qualities. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP04:production:06",
-      "sha256": "7821f02d200b74edc222b89a878a2dcfb2f51e7ba9b77794d0928b2c253403e8",
+      "sha256": "bf015bba9c86b246601ec48af019f8979456e6c82eb70141b65d3b69dd86d625",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and independent practice/assessment reviewed: comparison direction. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and independent practice/assessment reviewed: comparison direction. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP04:production:07",
@@ -328,16 +328,16 @@
     },
     {
       "taskId": "KP04:production:10",
-      "sha256": "2da1166cee693e60d420e9685d10a1546d32ce0e4b1a3f673ac105bd703dd10c",
+      "sha256": "db49c4d7b9f0c758f1b1996308842ea3d0e191b2e17e2e81ecbb4b61690cae32",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and independent practice/assessment reviewed: requirement, not mere permission. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and independent practice/assessment reviewed: requirement, not mere permission. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP04:production:11",

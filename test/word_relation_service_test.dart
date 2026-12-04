@@ -28,8 +28,8 @@ void main() {
     final byKorean = {for (final item in vocab) item.korean: item};
 
     expect(clusters, isNotEmpty);
-    expect(clusters.length, 114);
-    expect(clusters.where((c) => c.level == 'A1'), hasLength(50));
+    expect(clusters.length, 116);
+    expect(clusters.where((c) => c.level == 'A1'), hasLength(52));
     expect(clusters.where((c) => c.level == 'A2'), hasLength(12));
     expect(clusters.where((c) => c.level == 'B1'), hasLength(20));
     expect(clusters.where((c) => c.level == 'B2'), hasLength(16));
@@ -59,6 +59,29 @@ void main() {
         reason: cluster.id,
       );
       expect(cluster.expressions, isNotEmpty, reason: cluster.id);
+    }
+  });
+
+  test('reviewed plausible associations cannot be marked wrong', () async {
+    final clusters = await WordRelationService.load();
+    final items = WordRelationService.buildQuiz(
+      clusters: clusters,
+      random: Random(4),
+      cap: 1000,
+    );
+    final byId = {for (final cluster in clusters) cluster.id: cluster};
+    final related = items.where((q) => q.kind == WordRelationKind.related);
+    expect(related.length, clusters.where((c) => c.related.isNotEmpty).length);
+    expect(byId['rel_a1_0007']!.relatedQuizExclusions, contains('가족'));
+    for (final q in related) {
+      final c = byId[q.clusterId]!;
+      expect(q.options.toSet(), hasLength(4));
+      expect(
+        q.options.toSet().intersection(c.relatedQuizExclusions.toSet()),
+        isEmpty,
+      );
+      expect(q.promptGloss('en'), c.related.first.en);
+      expect(q.promptGloss('de'), c.related.first.de);
     }
   });
 
@@ -289,6 +312,109 @@ void main() {
     },
   );
 
+  test(
+    'every authored synonym and antonym sense reaches a four-choice round',
+    () async {
+      final corpus = await WordRelationService.load();
+      for (final cluster in corpus) {
+        final quiz = WordRelationService.buildQuiz(
+          clusters: [cluster],
+          distractorClusters: corpus,
+          cap: 100,
+          random: Random(4),
+        );
+        for (final (kind, neighbors) in [
+          (WordRelationKind.synonym, cluster.synonyms),
+          (WordRelationKind.antonym, cluster.antonyms),
+        ]) {
+          for (final answer in neighbors) {
+            final item = quiz.singleWhere(
+              (q) => q.kind == kind && q.answerKo == answer.ko,
+            );
+            expect(item.promptDe, answer.quizSenseDe);
+            expect(item.promptEn, answer.quizSenseEn);
+            expect(item.options.toSet(), hasLength(4));
+            expect(item.options, contains(answer.ko));
+          }
+        }
+      }
+    },
+  );
+
+  test('a sense prompt is bilingual and cannot reveal the Korean answer', () {
+    final corpus = WordRelationService.parseClusters(_fixture);
+    WordRelationCluster source(String de, String en) =>
+        WordRelationCluster.fromJson({
+          'id': 'sense',
+          'sourceKo': '좋다',
+          'level': 'A1',
+          'antonyms': [
+            {
+              'ko': '나쁘다',
+              'de': 'schlecht',
+              'en': 'bad',
+              'quizSenseDe': de,
+              'quizSenseEn': en,
+              'quizDistractorsKo': ['교사', '물고기', '하늘'],
+            },
+          ],
+        });
+    List<WordRelationQuizItem> quiz(String de, String en) =>
+        WordRelationService.buildQuiz(
+          clusters: [source(de, en)],
+          distractorClusters: corpus,
+          random: Random(4),
+        );
+    final item = quiz('Qualität einer Sache', 'Quality of an item').single;
+    expect(item.promptGloss('en'), 'Quality of an item');
+    expect(item.promptGloss('de'), 'Qualität einer Sache');
+    expect(quiz('Qualität einer Sache', ''), isEmpty);
+    expect(quiz('Qualität einer Sache', 'Choose 나쁘다'), isEmpty);
+  });
+
+  test('a missing or unusable reviewed list cannot fall back to random answers', () {
+    final corpus = WordRelationService.parseClusters(_fixture);
+    for (final wrong in [null, [], ['뒤', '뒤', '오른쪽'], ['앞', '뒤', '왼쪽', '오른쪽']]) {
+      final source = WordRelationCluster.fromJson({
+        'id': 'direction', 'sourceKo': '앞',
+        'antonyms': [{'ko':'뒤','de':'hinten','en':'back','quizSenseDe':'Richtung','quizSenseEn':'Direction',
+          if (wrong != null) 'quizDistractorsKo': wrong}],
+      });
+      expect(WordRelationService.buildQuiz(clusters: [source], distractorClusters: corpus), isEmpty);
+    }
+  });
+
+  test(
+    'equal answer glosses and incoming alternatives stay out of distractors',
+    () {
+      WordNeighbor word(String ko, String en) =>
+          WordNeighbor(ko: ko, de: ko, en: en);
+      WordRelationCluster cluster(String ko, List<WordNeighbor> synonyms) =>
+          WordRelationCluster(
+            id: ko,
+            sourceKo: ko,
+            sourceVocabId: ko,
+            level: 'A1',
+            synonyms: synonyms,
+          );
+      final source = cluster('집', [word('주택', 'house')]);
+      final pool = [
+        cluster('가옥', [word('집', 'home')]),
+        cluster('건물', [word('가옥', 'house'), word('건축물', 'structure')]),
+        cluster('일정', [word('계획', 'plan'), word('스케줄', 'schedule')]),
+      ];
+      for (var seed = 0; seed < 10; seed++) {
+        final item = WordRelationService.buildQuiz(
+          clusters: [source],
+          distractorClusters: pool,
+          random: Random(seed),
+        ).single;
+        expect(item.options, isNot(contains('가옥')));
+        expect(item.options, contains('주택'));
+      }
+    },
+  );
+
   test('related questions respect incoming relations from the full pool', () {
     WordNeighbor neighbor(String ko) => WordNeighbor(ko: ko, de: ko, en: ko);
     WordRelationCluster cluster(String ko, List<String> related) =>
@@ -335,7 +461,13 @@ void main() {
         ...thin.expressions.map((item) => item.ko),
       };
 
-      expect(WordRelationService.buildQuiz(clusters: [thin]), isEmpty);
+      final local = WordRelationService.buildQuiz(clusters: [thin]);
+      expect(local.every((q) => q.kind == WordRelationKind.synonym || q.kind == WordRelationKind.antonym), isTrue);
+      for (final item in local) {
+        final neighbors = item.kind == WordRelationKind.synonym ? thin.synonyms : thin.antonyms;
+        final authored = neighbors.singleWhere((n) => n.ko == item.answerKo).quizDistractorsKo!;
+        expect(item.options.where((ko) => ko != item.answerKo).every(authored.contains), isTrue);
+      }
 
       final items = WordRelationService.buildQuiz(
         clusters: [thin],

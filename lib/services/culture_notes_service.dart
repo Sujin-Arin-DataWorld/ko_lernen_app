@@ -2,6 +2,8 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart' show rootBundle;
 
+import '../data/vocab_headword_aliases.dart';
+
 typedef CultureNotesLoader = Future<void> Function();
 
 /// K-Culture 연결 노트 — 단어에 붙는 문화 배경(장르/문화 수준의 검증 가능한 사실).
@@ -54,7 +56,8 @@ class CultureNotesService {
   static Map<String, CultureNote> get all => _byKo ?? const {};
 
   /// 단어에 대한 노트(없으면 null). [load] 선행 필요.
-  static CultureNote? noteFor(String korean) => _byKo?[korean.trim()];
+  static CultureNote? noteFor(String korean) =>
+      _byKo?[VocabHeadwordAliases.currentSurface(korean.trim())];
 
   /// 테스트용 리셋.
   static void resetForTesting() => _byKo = null;

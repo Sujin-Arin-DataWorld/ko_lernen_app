@@ -208,6 +208,7 @@ void main() {
     const explicitExceptions = <String, int>{
       'lib/features/guide/guide_runtime.dart': 1,
       'lib/screens/pronunciation_studio_screen.dart': 2,
+      'lib/widgets/course_visual_motion.dart': 2, // 영상 열기와 재생/정지.
     };
     for (final entry in explicitExceptions.entries) {
       expect(

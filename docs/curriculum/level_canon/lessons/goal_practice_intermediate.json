@@ -156,7 +156,7 @@
         "de": "Fasse jeden Text in einem Satz zusammen. Erkläre beim Rezept den Grund für die Reihenfolge, bei der Mitteilung die Änderung und bei der Meldung die Entwicklung im Viertel.",
         "en": "Give the main point of each text in one sentence. Explain why the order matters in the recipe, what changed in the notice, and what development the news report describes."
       },
-      "sourceKo": "요리 설명: 간장을 먼저 넣으면 양파가 익기 전에 간장이 탈 수 있다. 양파를 먼저 볶은 뒤 불을 줄이고 간장을 넣는다.\n요리 교실 안내: 이번 토요일 수업은 큰 조리실에서 합니다. 작은 조리실은 수도를 고치는 중입니다.\n동네 기사: 남은 반찬을 이웃과 나누는 가게가 지난달 초 세 곳에서 이달 초 여덟 곳으로 늘었다.",
+      "sourceKo": "다른 요리법에서 발췌한 설명: 간장을 먼저 넣으면 양파가 익기 전에 간장이 탈 수 있다. 양파를 먼저 볶은 뒤 불을 줄이고 간장을 넣는다.\n요리 교실 안내: 이번 토요일 수업은 큰 조리실에서 합니다. 작은 조리실은 수도를 고치는 중입니다.\n동네 기사: 남은 반찬을 이웃과 나누는 가게가 지난달 초 세 곳에서 이달 초 여덟 곳으로 늘었다.",
       "modelKo": "간장이 타지 않게 양파를 먼저 볶고, 불을 줄인 뒤 간장을 넣어요. 수도 수리 때문에 토요일 수업 장소가 큰 조리실로 바뀌었어요. 남는 반찬을 이웃과 나누는 가게가 늘었어요.",
       "feedback": {
         "ko": "재료 이름이나 숫자만 적으면 글의 요지를 알기 어려워요. 각각 조리 요령, 수업 장소 변경, 참여 가게 증가가 드러나야 해요.",
@@ -242,7 +242,7 @@
       "skill": "writing",
       "role": "objective",
       "prompt": {
-        "ko": "회의에 빠진 동료에게 인수인계 메시지를 쓰세요. 정류장 변경의 기간과 장소, 누가 언제 무엇을 하는지, 안내판에 종이를 넣은 뒤 확인할 점을 필요한 만큼 골라 전하세요.",
+        "ko": "회의에 빠진 동료에게 인수인계 메시지를 쓰세요. 정류장 변경의 기간과 장소, 담당자별 역할과 회의록에 나온 기한, 안내판에 종이를 넣고 확인할 점을 모두 전하세요.",
         "de": "Schreib einer Person aus dem Team, die die Besprechung verpasst hat. Entnimm den drei Texten Ort und Dauer der Verlegung, die Zuständigkeiten und Fristen sowie den letzten Handgriff am Schaukasten.",
         "en": "Write a handoff note for a coworker who missed the meeting. Explain where the bus stop will move and for how long, who will do what, and any deadlines the minutes give. Include what to check after putting the notice in the display case."
       },

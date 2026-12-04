@@ -1,7 +1,13 @@
 """Render the authoring catalogs as readable lessons with separate facilitator keys."""
 import argparse
+import os
 
-from build_course_levels import ASSETS, CANON, read_json, reading_model_text
+if __package__:
+    from .build_course_levels import ASSETS, CANON, read_json, reading_model_text
+    from .course_sentence_games import variant_glosses
+else:
+    from build_course_levels import ASSETS, CANON, read_json, reading_model_text
+    from course_sentence_games import variant_glosses
 
 BOOKS = CANON / "lessons" / "workbooks"
 SKILLS = {"reading": "읽기", "listening": "듣기", "speaking": "말하기", "writing": "쓰기",
@@ -33,13 +39,64 @@ def answer(sample, feedback, criteria=()):
 def assessment(item, number):
     parts = [f"#### {number} · {SKILLS[item['skill']]}", copy(item["prompt"]),
              stimulus(item["sourceKo"], item.get("sourceMode", item["skill"]) == "listening")]
+    if "choices" in item:
+        parts.append("\n".join(f"{i}. {choice}" for i, choice in enumerate(item["choices"], start=1)))
     if "partnerScriptKo" in item:
         parts.append(folded("진행자용 상대역 대본", stimulus(item["partnerScriptKo"])))
     parts.append(answer(item["sampleAnswerKo"], item["feedback"], item["criteriaKo"]))
     return parts
 
 
-def regular(level):
+def objective_exercise(item, title):
+    out = [f"### {title} · {SKILLS[item['skill']]}", copy(item["prompt"])]
+    if image := item.get("sourceImage"):
+        relative = os.path.relpath(ASSETS.parent.parent / image, BOOKS).replace(os.sep, "/")
+        out.append(f"![편집용 컷 카드]({relative})")
+    if motion := item.get("sourceAnimation"):
+        relative = os.path.relpath(ASSETS.parent.parent / motion, BOOKS).replace(os.sep, "/")
+        out.append(f"[무음 장면 I·II·III 보기]({relative})")
+    if item.get("audio"):
+        script = "\n".join(f"{line['speaker']}: {line['textKo']}" for line in item["audio"])
+        out.append(stimulus(script, listen=True))
+    learner_opens = item.get("learnerOpens", False)
+    if learner_opens and item.get("partnerAudio"):
+        out.append("첫 차례에는 학습자가 먼저 말한다.")
+    for number, line in enumerate(item.get("partnerAudio", []), start=2 if learner_opens else 1):
+        out.append(folded(f"진행자용 상대역 · {number}차례", stimulus(line["textKo"])))
+    if item["sourceKo"]:
+        source = stimulus(item["sourceKo"])
+        out.append(folded("장면 설명으로 풀기", source) if motion else source)
+    if item.get("choices"):
+        out.append("\n".join(f"{i}. {choice}" for i, choice in enumerate(item["choices"], start=1)))
+    model = item["modelKo"]
+    if item.get("partnerAudio"):
+        model = model.replace("\n", "<br>\n")
+    out.append(answer(model, item["feedback"], item.get("criteriaKo", [])))
+    return out
+
+
+def transfer_practice_by_unit():
+    transfers = {}
+    for path in sorted((CANON / "lessons").glob("goal_practice_transfer_*.json")):
+        for unit_id, items in read_json(path).items():
+            transfers.setdefault(unit_id, []).extend(items)
+    return transfers
+
+
+def regular(level, standard_practice=None, depth_practice=None, variants=None, listening_practice=None,
+            standard_extensions=None, transfer_practice=None):
+    if standard_practice is None:
+        standard_practice = read_json(CANON / "lessons" / "goal_practice_national.json")
+    if depth_practice is None:
+        depth_practice = read_json(CANON / "lessons" / "goal_practice_depth.json")
+    if variants is None:
+        variants = variant_glosses()
+    if listening_practice is None:
+        listening_practice = read_json(CANON / "lessons" / "goal_practice_listening_phase2.json")
+    if standard_extensions is None:
+        standard_extensions = read_json(CANON / "lessons" / "goal_practice_standard_extensions.json")
+    if transfer_practice is None:
+        transfer_practice = transfer_practice_by_unit()
     out = [f"# {level['display']} 수업 원고", "[전체 교재](../README.md)",
            "듣기에서는 진행자가 접힌 대본을 읽어 준다. 학습자가 먼저 답한 뒤 피드백을 연다. "
            "열린 과제에서는 맥락에 맞는 다른 응답도 가능하다.",
@@ -77,8 +134,26 @@ def regular(level):
             out.extend([f"### 1 · {SKILLS[c['skill']]}", copy(c["prompt"]),
                         stimulus(unit["missionSourceKo"], c["skill"] == "listening"),
                         answer(c["sampleAnswerKo"], c["feedback"]),
-                        f"### 2 · {SKILLS[p['skill']]}", copy(p["prompt"]),
-                        answer(p["sampleAnswerKo"], p["feedback"])])
+                        f"### 2 · {SKILLS[p['skill']]}", copy(p["prompt"])])
+            if "sourceKo" in p:
+                out.append(stimulus(p["sourceKo"]))
+            out.append(answer(p["sampleAnswerKo"], p["feedback"]))
+        for item in standard_practice.get(unit["id"], []):
+            out.extend(objective_exercise(item, "표준 성취기준 보충 연습"))
+        for item in depth_practice.get(unit["id"], []):
+            out.extend(objective_exercise(item, "다른 상황에서 연습하기"))
+        for item in listening_practice.get(unit["id"], []):
+            out.extend(objective_exercise(item, "단원 듣기 연습"))
+        for item in standard_extensions.get(unit["id"], []):
+            out.extend(objective_exercise(item, "성취기준 적용 과제"))
+        for item in transfer_practice.get(unit["id"], []):
+            out.extend(objective_exercise(item, "성취기준 후속 연습"))
+        if unit["id"] in variants:
+            variant = variants[unit["id"]]
+            context = copy(variant)
+            if unit["id"] == "L12.U11":
+                context = "원고의 ‘거기 앉게’를 현대의 정중한 권유로 바꾸는 예다.\n\n" + context
+            out.append(folded("Spiele에서 다시 연습하는 예문", context))
         for review in level["cumulativeReviews"]:
             if review["unitAfter"] == unit["id"]:
                 out.append("### 누적 복습")
@@ -169,9 +244,17 @@ def main():
     intro = read_json(ASSETS / "hangul_l00.json")
     if not args.check:
         BOOKS.mkdir(exist_ok=True)
+    standard_practice = read_json(CANON / "lessons" / "goal_practice_national.json")
+    depth_practice = read_json(CANON / "lessons" / "goal_practice_depth.json")
+    listening_practice = read_json(CANON / "lessons" / "goal_practice_listening_phase2.json")
+    standard_extensions = read_json(CANON / "lessons" / "goal_practice_standard_extensions.json")
+    transfer_practice = transfer_practice_by_unit()
+    variants = variant_glosses()
     for level in levels:
         path = BOOKS / (level["id"] + ".md")
-        parts = introductory(intro, level) if level["id"] == "L00" else regular(level)
+        parts = (introductory(intro, level) if level["id"] == "L00"
+                 else regular(level, standard_practice, depth_practice, variants, listening_practice,
+                              standard_extensions, transfer_practice))
         expected = "\n\n".join(parts) + "\n"
         if args.check:
             if not path.is_file() or path.read_text(encoding="utf-8") != expected:

@@ -10,6 +10,7 @@ import '../services/course_study_progress.dart';
 import '../services/pronunciation_recorder.dart';
 import '../services/tts_service.dart';
 import 'course_spoken_response.dart';
+import 'course_visual_motion.dart';
 import 'sori/button.dart';
 import 'sori/quiz_choice.dart';
 import 'sori/tokens.dart';
@@ -362,9 +363,17 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         Text(item.prompt.pick(lang), style: theme.titleLarge),
-        if (item.sourceKo.isNotEmpty) ...[
+        if (item.sourceAnimation case final String asset) ...[
+          const SizedBox(height: Spacing.md),
+          CourseVisualMotion(asset: asset, description: item.sourceKo),
+        ] else if (item.sourceKo.isNotEmpty) ...[
           const SizedBox(height: Spacing.md),
           Text(t.courseStudySource, style: theme.labelLarge),
+          if (item.sourceImage case final String asset) ...[
+            const SizedBox(height: Spacing.sm),
+            Image.asset(asset, fit: BoxFit.contain, excludeFromSemantics: true),
+            const SizedBox(height: Spacing.sm),
+          ],
           SelectableText(item.sourceKo, style: theme.titleMedium),
         ],
         const SizedBox(height: Spacing.lg),

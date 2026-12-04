@@ -224,16 +224,16 @@
     },
     {
       "taskId": "KP03:production:01",
-      "sha256": "589abe7fc4efd8408c2dc8b57fd9e91c230902e65d309eb9cd4bc3f5ce2e443c",
+      "sha256": "fbdb4ab3c35478f2db6e1fabc419632ae626207811440890ece74ae2e0413afb",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and independent practice/assessment reviewed: recipient of giving, not source of receiving. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and independent practice/assessment reviewed: recipient of giving, not source of receiving. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP03:production:02",
@@ -250,16 +250,16 @@
     },
     {
       "taskId": "KP03:production:03",
-      "sha256": "286750a0fd3974baee44b96634bf8d9b130283e49f26e712ea147276950ea106",
+      "sha256": "be03fd7d4773477d7cf8eaa1af49a6813490b2928d3ca08a5a9532107b0927b3",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and independent practice/assessment reviewed: motion purpose with correct object/destination. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and independent practice/assessment reviewed: motion purpose with correct object/destination. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP03:production:04",
@@ -315,29 +315,29 @@
     },
     {
       "taskId": "KP03:production:08",
-      "sha256": "5cc60f349d684b4bb77f935cc837acae509552f97868685d16f106593c0afa8a",
+      "sha256": "534d5b34afa6474ee26306bc37f4f9a21bf98e1636b2b2d7da7339903b387067",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and independent practice/assessment reviewed: voluntary first-person commitment, not past action. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and independent practice/assessment reviewed: voluntary first-person commitment, not past action. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP03:production:09",
-      "sha256": "a1fbdb48cde83d8568a1719c4d94b6bf5d8711b61c5ecd9b880901b19aa17c0e",
+      "sha256": "088b56e4fbdb9b11291d0f87beb6c7d18033509328eec94bd432e0c5152be3c6",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Claude",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and independent practice/assessment reviewed: polite request, not unlicensed casual command. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-11-25 Claude 재검수(KO/EN/DE·정답 기준 대조, 원 검수 Astra): 교재 이름 민수→캐스트 현우, 같은 반 학습자 호칭 동료→친구, 어색한 연결·주문 대화 자연화, 정답·오답 판정 불변."
+      "note": "KO/EN/DE and independent practice/assessment reviewed: polite request, not unlicensed casual command. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-11-25 Claude 재검수(KO/EN/DE·정답 기준 대조, 원 검수 Astra): 교재 이름 민수→캐스트 현우, 같은 반 학습자 호칭 동료→친구, 어색한 연결·주문 대화 자연화, 정답·오답 판정 불변. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP03:production:10",
@@ -354,29 +354,29 @@
     },
     {
       "taskId": "KP03:production:11",
-      "sha256": "9af05c64b7537281412cb80720d93e18c926bcd199ec3104f13260d508825eb6",
+      "sha256": "b17cdece70b79914d4b8c7a95e781449ce5f2e5e6a8b6e2e2eb1ffcbb8f3590b",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Claude",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and independent practice/assessment reviewed: open shared proposal, not obligation. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-11-25 Claude 재검수(KO/EN/DE·정답 기준 대조, 원 검수 Astra): 교재 이름 민수→캐스트 현우, 같은 반 학습자 호칭 동료→친구, 어색한 연결·주문 대화 자연화, 정답·오답 판정 불변."
+      "note": "KO/EN/DE and independent practice/assessment reviewed: open shared proposal, not obligation. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-11-25 Claude 재검수(KO/EN/DE·정답 기준 대조, 원 검수 Astra): 교재 이름 민수→캐스트 현우, 같은 반 학습자 호칭 동료→친구, 어색한 연결·주문 대화 자연화, 정답·오답 판정 불변. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP03:production:12",
-      "sha256": "b21b8f06e1ab27b1bbe121e6480e71a30bf0e5654e3ae6fefb1961b6ab8ef9c8",
+      "sha256": "206d95aec39857166fe86b9d2609b04b13116a3c23b6ab8408cfdf1a8acaacf1",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and independent practice/assessment reviewed: shared team proposal, not command only to listener. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and independent practice/assessment reviewed: shared team proposal, not command only to listener. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP03:reading:02",

@@ -442,7 +442,7 @@
       "followUp": {
         "turnKind": "reaction",
         "ko": "많이 바쁘시군요. 잠깐 쉬었다 하세요.",
-        "de": "Sie haben wirklich viel zu tun. Machen Sie zwischendurch eine kurze Pause.",
+        "de": "Du hast wirklich viel zu tun. Gönn dir zwischendurch eine kurze Pause.",
         "en": "You really do have a lot on. Take a short break when you can."
       }
     },
@@ -678,7 +678,7 @@
       "en": "Have you had coffee?",
       "reply": {
         "ko": "네, 아침에 한 잔 마셨어요.",
-        "de": "Ja, morgens eine Tasse.",
+        "de": "Ja, heute Morgen eine Tasse.",
         "en": "Yes, I had a cup this morning."
       },
       "relationshipContext": "peer",
@@ -741,7 +741,7 @@
       "followUp": {
         "turnKind": "reaction",
         "ko": "맛있는 커피로 시작하셨네요.",
-        "de": "Sie haben den Tag also mit einem guten Kaffee begonnen.",
+        "de": "Du hast den Tag also mit einem guten Kaffee begonnen.",
         "en": "So you started the day with a good coffee."
       }
     },
@@ -802,9 +802,9 @@
       "de": "Welche Serie schaust du gerade?",
       "en": "What drama are you watching these days?",
       "reply": {
-        "ko": "요즘 한국 드라마 보고 있어요.",
-        "de": "Gerade eine koreanische Serie.",
-        "en": "I'm watching a Korean drama these days."
+        "ko": "요즘은 ‘우리들의 블루스’를 봐요.",
+        "de": "Zurzeit schaue ich „Our Blues“.",
+        "en": "I'm watching Our Blues these days."
       },
       "relationshipContext": "peer",
       "safeAlternativeQuestions": [
@@ -831,9 +831,9 @@
       "de": "Gibt's gerade eine sehenswerte Serie?",
       "en": "Is there a good series to watch these days?",
       "reply": {
-        "ko": "요즘 이거 인기 많아요.",
-        "de": "Das hier ist gerade beliebt.",
-        "en": "This one's popular right now."
+        "ko": "저는 ‘응답하라 1988’을 추천해요.",
+        "de": "Ich empfehle „Reply 1988“.",
+        "en": "I recommend Reply 1988."
       },
       "relationshipContext": "peer",
       "safeAlternativeQuestions": [
@@ -860,9 +860,9 @@
       "de": "In letzter Zeit gibt's kaum etwas Gutes. Hast du vielleicht eine Empfehlung?",
       "en": "There's been nothing good to watch lately. Got any recommendations?",
       "reply": {
-        "ko": "이 드라마 한번 봐 보세요.",
-        "de": "Probier mal diese Serie.",
-        "en": "Try this drama."
+        "ko": "잔잔한 드라마를 좋아하시면 ‘나의 해방일지’는 어때요?",
+        "de": "Wenn du ruhige Serien magst, wie wäre es mit „My Liberation Notes“?",
+        "en": "If you like quiet dramas, how about My Liberation Notes?"
       },
       "relationshipContext": "peer",
       "safeAlternativeQuestions": [
@@ -939,8 +939,8 @@
       "level": "b1",
       "kind": "question",
       "ko": "즐겨 듣는 음악 장르가 있으세요?",
-      "de": "Haben Sie ein Lieblingsgenre bei Musik?",
-      "en": "Do you have a favorite music genre?",
+      "de": "Gibt es ein Musikgenre, das Sie gern hören?",
+      "en": "Is there a genre of music you enjoy listening to?",
       "reply": {
         "ko": "주로 재즈를 들어요.",
         "de": "Hauptsächlich Jazz.",
@@ -1343,9 +1343,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "네 분이시군요.",
-        "de": "Ihr seid also zu viert.",
-        "en": "So there are four of you."
+        "ko": "가족과 자주 만나요?",
+        "de": "Triffst du deine Familie oft?",
+        "en": "Do you see your family often?"
       }
     },
     {
@@ -1877,9 +1877,9 @@
       "de": "Verträgst du Scharfes gut?",
       "en": "Can you handle spicy food?",
       "reply": {
-        "ko": "네, 매운 거 좋아해요.",
-        "de": "Ja, ich mag scharfes Essen.",
-        "en": "Yes, I like spicy food."
+        "ko": "네, 매운 음식 잘 먹어요.",
+        "de": "Ja, ich vertrage scharfes Essen gut.",
+        "en": "Yes, I can handle spicy food."
       },
       "relationshipContext": "peer",
       "safeAlternativeQuestions": [
@@ -2113,9 +2113,9 @@
       "de": "Kannst du von dem, was du zuletzt gesehen hast, etwas empfehlen?",
       "en": "Anything worth recommending from what you've seen recently?",
       "reply": {
-        "ko": "이거 진짜 재밌었어요.",
-        "de": "Das war echt gut.",
-        "en": "This one was really good."
+        "ko": "최근에 본 영화 중에는 ‘리틀 포레스트’를 추천해요.",
+        "de": "Von den Filmen, die ich zuletzt gesehen habe, empfehle ich „Little Forest“.",
+        "en": "Of the films I've seen recently, I'd recommend Little Forest."
       },
       "relationshipContext": "peer",
       "safeAlternativeQuestions": [
@@ -2129,7 +2129,7 @@
       "followUp": {
         "turnKind": "reaction",
         "ko": "저도 한번 볼게요.",
-        "de": "Ich schaue es mir auch mal an.",
+        "de": "Den schaue ich mir auch mal an.",
         "en": "I'll give it a watch, too."
       }
     },
@@ -2219,9 +2219,9 @@
       "de": "Hast du ein Lied für schlechte Tage?",
       "en": "Do you have a song for when you're feeling down?",
       "reply": {
-        "ko": "네, 잔잔한 노래 들어요.",
-        "de": "Ja, ruhige Lieder.",
-        "en": "Yes, I listen to calm songs."
+        "ko": "네, 그럴 때는 아이유의 ‘밤편지’를 들어요.",
+        "de": "Ja, dann höre ich „Through the Night“ von IU.",
+        "en": "Yes, I listen to IU's Through the Night when I feel that way."
       },
       "relationshipContext": "peer",
       "safeAlternativeQuestions": [
@@ -2311,9 +2311,9 @@
       ],
       "followUp": {
         "turnKind": "question",
-        "ko": "기타 배우는 건 어때요?",
-        "de": "Wie ist es, Gitarre zu lernen?",
-        "en": "What's learning guitar like?"
+        "ko": "새로 배우는 건 재미있어요?",
+        "de": "Macht dir das Lernen Spaß?",
+        "en": "Are you enjoying learning something new?"
       }
     },
     {
@@ -2399,7 +2399,7 @@
       "reply": {
         "ko": "바다에 다녀왔어요.",
         "de": "Ans Meer.",
-        "en": "I went to the beach."
+        "en": "I went to the seaside."
       },
       "relationshipContext": "peer",
       "safeAlternativeQuestions": [
@@ -2835,9 +2835,9 @@
       "de": "Welche Idols magst du?",
       "en": "Which idols do you like?",
       "reply": {
-        "ko": "저는 이 그룹 좋아해요.",
-        "de": "Ich mag diese Gruppe.",
-        "en": "I like this group."
+        "ko": "저는 세븐틴을 좋아해요.",
+        "de": "Ich mag Seventeen.",
+        "en": "I like Seventeen."
       },
       "relationshipContext": "peer",
       "safeAlternativeQuestions": [
@@ -2893,9 +2893,9 @@
       "de": "Welche Gruppe hörst du gerade viel?",
       "en": "Which group are you listening to a lot lately?",
       "reply": {
-        "ko": "요즘 이 그룹 많이 들어요.",
-        "de": "Im Moment höre ich diese Gruppe oft.",
-        "en": "I'm listening to this group a lot."
+        "ko": "요즘은 세븐틴 노래를 많이 들어요.",
+        "de": "Zurzeit höre ich oft Seventeen.",
+        "en": "I've been listening to Seventeen a lot lately."
       },
       "relationshipContext": "peer",
       "safeAlternativeQuestions": [
@@ -2923,7 +2923,7 @@
       "en": "Who's your bias (favorite member)?",
       "reply": {
         "ko": "저는 메인보컬이 최애예요.",
-        "de": "Mein Bias ist der Hauptsänger.",
+        "de": "Mein Bias ist die Person, die in der Gruppe den Hauptgesang übernimmt.",
         "en": "My bias is the main vocalist."
       },
       "relationshipContext": "peer",
@@ -3396,7 +3396,7 @@
       "followUp": {
         "turnKind": "reaction",
         "ko": "많이 긴장하셨겠어요.",
-        "de": "Das muss sehr angespannt gewesen sein.",
+        "de": "Du musst sehr nervös gewesen sein.",
         "en": "That must have been nerve-racking."
       }
     },
@@ -4116,9 +4116,9 @@
       "safeAlternativeQuestions": [
         {
           "turnKind": "question",
-          "ko": "얼마예요?",
-          "de": "Wie viel kostet es?",
-          "en": "How much is it?"
+          "ko": "여기서 세워 주실 수 있어요?",
+          "de": "Könnten Sie hier anhalten?",
+          "en": "Could you stop here?"
         }
       ],
       "reply": {
@@ -4203,9 +4203,9 @@
       "safeAlternativeQuestions": [
         {
           "turnKind": "question",
-          "ko": "표는 어디에서 사요?",
-          "de": "Wo kauft man Tickets?",
-          "en": "Where do I buy tickets?"
+          "ko": "교통카드를 충전할 수 있는 곳이 어디예요?",
+          "de": "Wo kann ich Guthaben auf meine Nahverkehrskarte laden?",
+          "en": "Where can I top up my transit card?"
         }
       ],
       "reply": {
@@ -4348,9 +4348,9 @@
       "safeAlternativeQuestions": [
         {
           "turnKind": "question",
-          "ko": "직진해 주실 수 있어요?",
-          "de": "Können Sie bitte geradeaus fahren?",
-          "en": "Could you please go straight?"
+          "ko": "오른쪽으로 돌아 주실 수 있어요?",
+          "de": "Könnten Sie rechts abbiegen?",
+          "en": "Could you turn right?"
         }
       ],
       "reply": {
@@ -4629,7 +4629,7 @@
         {
           "turnKind": "question",
           "ko": "환불할 수 있어요?",
-          "de": "Kann ich es zurückgeben?",
+          "de": "Kann ich mein Geld zurückbekommen?",
           "en": "Can I get a refund?"
         }
       ],
@@ -4927,9 +4927,9 @@
       "safeAlternativeQuestions": [
         {
           "turnKind": "question",
-          "ko": "독일어 할 수 있는 분 있어요?",
-          "de": "Spricht jemand Deutsch?",
-          "en": "Does anyone speak German?"
+          "ko": "영어를 할 수 있는 분께 연결해 주실 수 있을까요?",
+          "de": "Könnten Sie mich mit jemandem verbinden, der Englisch spricht?",
+          "en": "Could you put me through to someone who speaks English?"
         }
       ],
       "reply": {
@@ -5004,9 +5004,9 @@
       "safeAlternativeQuestions": [
         {
           "turnKind": "question",
-          "ko": "112에 전화해 주세요.",
-          "de": "Rufen Sie bitte die 112 an.",
-          "en": "Please call 112."
+          "ko": "경찰에 전화해 주실 수 있어요?",
+          "de": "Können Sie die Polizei anrufen?",
+          "en": "Could you call the police?"
         }
       ],
       "reply": {
@@ -5033,9 +5033,9 @@
       "safeAlternativeQuestions": [
         {
           "turnKind": "question",
-          "ko": "구급차 좀 불러 주세요.",
-          "de": "Rufen Sie bitte einen Krankenwagen.",
-          "en": "Please call an ambulance."
+          "ko": "병원에 가려면 어떻게 해야 해요?",
+          "de": "Wie komme ich ins Krankenhaus?",
+          "en": "How can I get to the hospital?"
         }
       ],
       "followUp": {
@@ -5206,9 +5206,9 @@
       "safeAlternativeQuestions": [
         {
           "turnKind": "question",
-          "ko": "입장료가 있어요?",
-          "de": "Kostet der Eintritt etwas?",
-          "en": "Is there an admission fee?"
+          "ko": "사진을 찍어도 괜찮을까요?",
+          "de": "Dürfte ich ein Foto machen?",
+          "en": "Would it be okay to take a photo?"
         }
       ],
       "reply": {
@@ -5264,9 +5264,9 @@
       "safeAlternativeQuestions": [
         {
           "turnKind": "question",
-          "ko": "박물관이 어디에 있어요?",
-          "de": "Wo ist das Museum?",
-          "en": "Where is the museum?"
+          "ko": "가까운 공원이 어디예요?",
+          "de": "Wo ist der nächste Park?",
+          "en": "Where's the nearest park?"
         }
       ],
       "reply": {
@@ -5312,14 +5312,14 @@
       "kind": "question",
       "ko": "삼계탕하고 비빔밥 주세요.",
       "de": "Einmal Samgyetang und einmal Bibimbap bitte.",
-      "en": "We'll have samgyetang and bibimbap please.",
+      "en": "Samgyetang and bibimbap, please.",
       "relationshipContext": "service",
       "safeAlternativeQuestions": [
         {
           "turnKind": "question",
-          "ko": "차림표 좀 주세요.",
-          "de": "Die Speisekarte bitte.",
-          "en": "May I have a menu?"
+          "ko": "삼계탕하고 비빔밥을 주문해도 될까요?",
+          "de": "Könnte ich Samgyetang und Bibimbap bestellen?",
+          "en": "Could I order samgyetang and bibimbap?"
         }
       ],
       "reply": {
@@ -5346,9 +5346,9 @@
       "safeAlternativeQuestions": [
         {
           "turnKind": "question",
-          "ko": "안 맵게 해 주실 수 있어요?",
-          "de": "Können Sie es bitte ohne Schärfe zubereiten?",
-          "en": "Could you make it without any spice?"
+          "ko": "고추장 없이 만들어 주실 수 있어요?",
+          "de": "Könnten Sie das ohne Gochujang zubereiten?",
+          "en": "Could you make it without gochujang?"
         }
       ],
       "reply": {
@@ -5381,9 +5381,9 @@
         }
       ],
       "reply": {
-        "ko": "삼계탕이 유명해요.",
-        "de": "Das Samgyetang ist bekannt.",
-        "en": "The samgyetang is famous."
+        "ko": "여기서는 삼계탕이 제일 잘 나가요.",
+        "de": "Unser beliebtestes Gericht ist Samgyetang.",
+        "en": "Samgyetang is our most popular dish."
       },
       "followUp": {
         "turnKind": "reaction",
@@ -5864,9 +5864,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그 기준으로 업무를 나누면 더 명확할 것 같아요.",
-        "de": "Wenn wir die Aufgaben danach aufteilen, wird es wohl klarer.",
-        "en": "It will probably be clearer if we divide the tasks on that basis."
+        "ko": "급한 일부터 함께 정해 볼까요?",
+        "de": "Wollen wir gemeinsam festlegen, was am dringendsten ist?",
+        "en": "Shall we decide together which tasks are most urgent?"
       }
     },
     {
@@ -6196,9 +6196,9 @@
       "de": "Könnten Sie mir mitteilen, welche ergänzenden Maßnahmen Sie bis wann abschließen wollen?",
       "en": "Could you let me know which additional corrective measures you plan to complete and by when?",
       "reply": {
-        "ko": "다음 주 수요일까지 필요한 조치를 마치고 결과를 안내드리겠습니다.",
-        "de": "Wir schließen die erforderlichen Maßnahmen bis nächsten Mittwoch ab und informieren Sie über das Ergebnis.",
-        "en": "We will complete the necessary measures by next Wednesday and inform you of the result."
+        "ko": "다음 주 수요일까지 빠진 안내문을 다시 보내고 수신 여부도 확인하겠습니다.",
+        "de": "Bis nächsten Mittwoch schicken wir die fehlende Mitteilung erneut und prüfen, ob sie angekommen ist.",
+        "en": "By next Wednesday, we'll resend the missing notice and confirm that it was received."
       },
       "relationshipContext": "service",
       "safeAlternativeQuestions": [
@@ -6408,9 +6408,9 @@
       "de": "Konnten Sie die Autorenperspektive nachvollziehen, oder fanden Sie eine andere Deutung überzeugender?",
       "en": "Did you relate to the author's perspective, or did another interpretation seem more convincing?",
       "reply": {
-        "ko": "저는 주인공이 말하지 못한 불안에 더 공감했어요.",
-        "de": "Ich konnte stärker mit der unausgesprochenen Angst der Hauptfigur mitfühlen.",
-        "en": "I empathized more with the main character's unspoken anxiety."
+        "ko": "다른 해석이 더 설득력 있었어요. 주인공의 침묵이 무관심보다 불안에 더 가까워 보였거든요.",
+        "de": "Die andere Deutung fand ich überzeugender. Das Schweigen der Hauptfigur wirkte auf mich eher ängstlich als gleichgültig.",
+        "en": "I found the other interpretation more convincing. The main character's silence felt more like anxiety than indifference."
       },
       "relationshipContext": "classmate",
       "safeAlternativeQuestions": [
@@ -6669,9 +6669,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "두 곳을 비교하면 빠진 맥락도 보일 수 있겠네요.",
-        "de": "Im Vergleich könnte auch der fehlende Kontext sichtbar werden.",
-        "en": "Comparing two sources may reveal missing context."
+        "ko": "그럼 저도 공유하기 전에 원문에서 날짜와 앞뒤 내용을 확인해 볼게요.",
+        "de": "Dann schaue ich mir vor dem Teilen auch das Datum und den Zusammenhang im Original an.",
+        "en": "Then before I share it, I’ll check the date and context in the original too."
       }
     },
     {
@@ -6683,9 +6683,9 @@
       "de": "Obwohl ich Pause mache, schaue ich ständig aufs Handy. Wo könnte ich es hinlegen, damit es mich weniger ablenkt?",
       "en": "I keep checking my phone even while resting. Where could I put it so it distracts me less?",
       "reply": {
-        "ko": "저는 충전기를 침대에서 먼 곳에 두니까 조금 나아졌어요.",
-        "de": "Bei mir wurde es etwas besser, als ich das Ladegerät weiter weg vom Bett aufstellte.",
-        "en": "It got a little better for me when I put the charger farther from the bed."
+        "ko": "저는 쉴 때 휴대폰을 한 시간 정도 다른 방에 둬요.",
+        "de": "In meinen Pausen lege ich das Handy etwa eine Stunde lang in ein anderes Zimmer.",
+        "en": "When I take a break, I leave my phone in another room for about an hour."
       },
       "relationshipContext": "close_friend",
       "safeAlternativeQuestions": [
@@ -6874,7 +6874,7 @@
         "turnKind": "reaction",
         "ko": "사용자 눈높이에서 보면 붙일 자리가 달라질 수 있겠어요.",
         "de": "Aus Sicht der Nutzer könnte sich ein besserer Platz ergeben.",
-        "en": "Looking at it from the user's path may reveal a better location."
+        "en": "Seeing it from the perspective of someone walking past might help us find a better spot for the sign."
       }
     },
     {
@@ -6953,8 +6953,8 @@
         {
           "turnKind": "question",
           "ko": "대신 다음 주에 검토만 도울 수 있다고 제안할까요?",
-          "de": "Sollen wir anbieten, nächste Woche nur bei der Prüfung zu helfen?",
-          "en": "Could you offer just to help with reviewing it next week instead?"
+          "de": "Soll ich stattdessen anbieten, nächste Woche bei der Durchsicht zu helfen?",
+          "en": "Should I offer to help just with the review next week instead?"
         }
       ],
       "followUp": {
@@ -7524,9 +7524,9 @@
       "de": "Sollte eine Entscheidung akzeptiert werden, wenn das Ergebnis gut, das Verfahren aber unfair war?",
       "en": "Should we accept a decision when the result is good but the process was unfair?",
       "reply": {
-        "ko": "한 번의 좋은 결과가 다음 결정의 불공정한 절차를 정당화하지는 못해요.",
-        "de": "Ein gutes Ergebnis rechtfertigt kein unfaires Verfahren für künftige Entscheidungen.",
-        "en": "One good outcome does not justify an unfair process for future decisions."
+        "ko": "저라면 그대로 받아들이기 어렵겠어요. 결과가 좋더라도 이번 결정의 절차를 다시 살펴봐야죠.",
+        "de": "Ich würde sie so schwer akzeptieren können. Auch bei einem guten Ergebnis sollten wir das Verfahren dieser Entscheidung prüfen.",
+        "en": "I'd find it hard to accept as it stands. Even with a good outcome, we should review how this decision was made."
       },
       "relationshipContext": "peer",
       "safeAlternativeQuestions": [
@@ -7811,8 +7811,8 @@
       "level": "c2",
       "kind": "question",
       "ko": "질문이 찬성과 반대만 요구할 때 어떤 관점이 사라질 수 있을까요?",
-      "de": "Welche Perspektiven verschwinden, wenn eine Frage nur Zustimmung oder Ablehnung zulässt?",
-      "en": "What perspectives can disappear when a question allows only yes or no?",
+      "de": "Welche Perspektiven können verloren gehen, wenn eine Frage nur Zustimmung oder Ablehnung zulässt?",
+      "en": "Which perspectives might be lost when a question allows only support or opposition?",
       "reply": {
         "ko": "조건부 동의나 질문의 전제 자체에 대한 비판이 빠질 수 있어요.",
         "de": "Bedingte Zustimmung und Kritik an der Voraussetzung der Frage können verloren gehen.",
@@ -8288,7 +8288,7 @@
       "followUp": {
         "ko": "네, 식탁에 놓을게요.",
         "de": "Gut, ich stelle ihn auf den Esstisch.",
-        "en": "Okay, I will put it on the dining table.",
+        "en": "Okay, I'll put it on the dining table.",
         "turnKind": "reaction"
       }
     },
@@ -8466,9 +8466,9 @@
         }
       ],
       "followUp": {
-        "ko": "네, 여덟 시쯤 모이는군요.",
-        "de": "Verstehe, also gegen acht.",
-        "en": "I see, so everyone gathers around eight.",
+        "ko": "시간에 맞춰서 갈게요.",
+        "de": "Ich komme dann zur vereinbarten Zeit.",
+        "en": "I'll come at the agreed time.",
         "turnKind": "reaction"
       }
     },
@@ -8976,9 +8976,9 @@
         }
       ],
       "followUp": {
-        "ko": "네, 잘 먹겠습니다.",
-        "de": "Danke, ich freue mich aufs Frühstück.",
-        "en": "Thank you, I look forward to breakfast.",
+        "ko": "네, 감사합니다. 잘 먹겠습니다.",
+        "de": "Sehr gern, danke für das Frühstück.",
+        "en": "I'd love to. Thank you for breakfast.",
         "turnKind": "reaction"
       }
     },
@@ -9576,9 +9576,9 @@
         }
       ],
       "followUp": {
-        "ko": "그럼 제대로 읽고 답할게요.",
-        "de": "Dann lese ich es erst richtig und antworte danach.",
-        "en": "Then I'll read it properly before replying.",
+        "ko": "다음부터는 메시지를 잘 읽고 답할게요.",
+        "de": "Nächstes Mal lese ich die Nachricht aufmerksam, bevor ich antworte.",
+        "en": "Next time I'll read the message carefully before I reply.",
         "turnKind": "reaction"
       }
     },
@@ -9951,9 +9951,9 @@
       "de": "Warum brät eigentlich immer dieselbe Person die Jeon?",
       "en": "Why is it always the same person frying the holiday pancakes?",
       "reply": {
-        "ko": "듣고 보니 그러네요. 올해는 나눠 봐요.",
-        "de": "Da haben Sie recht. Dieses Jahr teilen wir es auf.",
-        "en": "You've got a point. Let's split it this year.",
+        "ko": "늘 하던 사람이 자연스럽게 또 맡았던 것 같아요. 올해는 나눠 봐요.",
+        "de": "Ich glaube, wir haben es aus Gewohnheit immer derselben Person überlassen. Teilen wir die Arbeit dieses Jahr auf.",
+        "en": "I think we've kept leaving it to the same person out of habit. Let's share the work this year.",
         "turnKind": "response"
       },
       "relationshipContext": "family",
@@ -10068,7 +10068,7 @@
       "level": "b2",
       "kind": "question",
       "ko": "밖에서는 저를 어떻게 소개하시는 게 편하세요?",
-      "de": "Wie stellen Sie mich draußen am liebsten vor?",
+      "de": "Wie möchten Sie mich anderen vorstellen, wenn wir unterwegs sind?",
       "en": "How would you prefer to introduce me when we're out?",
       "reply": {
         "ko": "이름으로 소개하는 게 제일 좋겠어요.",
@@ -10191,9 +10191,9 @@
       "de": "Wer übernimmt an Feiertagen die meiste Arbeit, wenn wir auch die weniger sichtbare Vorbereitung und Fürsorge berücksichtigen?",
       "en": "Who takes on the most work during holidays if we also include the less visible preparation and care?",
       "reply": {
-        "ko": "누가 계획하고 챙기는지까지 기록해야 실제 분담을 비교할 수 있겠죠.",
-        "de": "Erst wenn wir auch festhalten, wer plant und sich um alles kümmert, können wir die tatsächliche Arbeitsteilung vergleichen.",
-        "en": "We would need to record who does the planning and takes care of things to compare how the work is actually shared.",
+        "ko": "누가 가장 많이 맡는지는 아직 모르겠어요. 장보기와 돌봄까지 적어 봐야 비교할 수 있겠죠.",
+        "de": "Wer am meisten übernimmt, weiß ich noch nicht. Einkäufe und Betreuung müssten wir mit erfassen, um das zu vergleichen.",
+        "en": "I don't know yet who does the most. We'd need to count shopping and caregiving to compare fairly.",
         "turnKind": "response"
       },
       "relationshipContext": "family",
@@ -10249,7 +10249,7 @@
       "kind": "question",
       "ko": "결정을 내리는 사람과 그 결정을 말로 옮기는 사람이 다른 것 같은데, 어떻게 보세요?",
       "de": "Wer entscheidet und wer die Entscheidung ausspricht, scheint mir nicht dieselbe Person zu sein. Wie sehen Sie das?",
-      "en": "Who decides and who voices the decision seem to be different people. How do you see it?",
+      "en": "The person who makes the decision seems to be different from the one who announces it. How do you see it?",
       "reply": {
         "ko": "직접 결정에 참여한 사람인지, 정해진 내용을 전달하는 사람인지 구분해 볼 필요가 있겠죠.",
         "de": "Wir sollten unterscheiden, ob jemand selbst an der Entscheidung beteiligt war oder nur das Ergebnis weitergibt.",
@@ -10311,9 +10311,9 @@
       "de": "Wenn man mich nur nach meiner Rolle bezeichnet und nicht beim Namen nennt, wie werde ich dann in ein paar Jahren erinnert?",
       "en": "If I'm only ever called by my role and not my name, how will I be remembered in a few years?",
       "reply": {
-        "ko": "이름을 불러 주는 사람이 한 명은 있어야죠.",
-        "de": "Wenigstens eine Person sollte Sie beim Namen nennen.",
-        "en": "At least one person should call you by your name.",
+        "ko": "역할만 기억하고 이름은 떠올리지 못할 수도 있겠네요. 제가 먼저 이름으로 부를게요.",
+        "de": "Vielleicht erinnert man sich dann an die Rolle, aber nicht an den Namen. Ich werde Sie mit Ihrem Namen ansprechen.",
+        "en": "People might remember the role and forget the name. I'll start by calling you by your name.",
         "turnKind": "response"
       },
       "relationshipContext": "family",
@@ -10326,9 +10326,9 @@
         }
       ],
       "followUp": {
-        "ko": "이름을 불러 달라는 제 뜻부터 이야기해 봐야겠네요.",
-        "de": "Dann sollte ich zuerst sagen, dass ich mit meinem Namen angesprochen werden möchte.",
-        "en": "Then I should start by saying that I would like to be addressed by my name.",
+        "ko": "그렇게 불러 주시면, 가족 안에서 제 이름도 함께 기억될 것 같아요.",
+        "de": "Wenn Sie mich so ansprechen, bleibt der Familie, glaube ich, auch mein Name im Gedächtnis.",
+        "en": "If you call me by my name, I think that's something the family will remember about me, too.",
         "turnKind": "reaction"
       }
     },
@@ -10817,9 +10817,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그 숫자가 없으면 실제로 구제가 되는지 판단하기 어렵죠.",
-        "de": "Ohne diese Zahl lässt sich schwer beurteilen, ob tatsächlich Abhilfe geschaffen wird.",
-        "en": "Without that figure, it's hard to judge whether people actually get redress."
+        "ko": "실제로 이의가 받아들여진 사례도 있는지 봐야겠네요.",
+        "de": "Dann sollten wir uns ansehen, ob Einsprüche tatsächlich schon Erfolg hatten.",
+        "en": "Then we should look at whether any appeals have actually succeeded."
       }
     },
     {
@@ -10899,9 +10899,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "기한을 모르면 다투기가 훨씬 어렵죠.",
-        "de": "Wenn man die Frist nicht kennt, ist es deutlich schwerer, die Sperre anzufechten.",
-        "en": "If you don't know the deadline, it's much harder to challenge the suspension."
+        "ko": "어떤 행동을 문제로 봤는지도 알려 주면 좋겠네요.",
+        "de": "Es wäre hilfreich zu erfahren, welches Verhalten beanstandet wurde.",
+        "en": "It would help to know which action they considered a violation."
       }
     },
     {
@@ -10952,9 +10952,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그때가 제일 몰릴 텐데 걱정이네요.",
-        "de": "Gerade dann dürfte am meisten Arbeit anfallen. Das macht mir Sorgen.",
-        "en": "That's probably when the workload is heaviest, so I'm worried."
+        "ko": "두 분이서 맡으시면 컴백 때 일이 몰려서 힘드시겠어요.",
+        "de": "Wenn ihr nur zu zweit seid, habt ihr bei einem Comeback bestimmt alle Hände voll zu tun.",
+        "en": "With just the two of you, you must have your hands full when the group makes a comeback."
       }
     },
     {
@@ -10975,9 +10975,9 @@
         }
       ],
       "followUp": {
-        "ko": "시험 기간에 감당할 수 있는지도 함께 봐야겠네요.",
-        "de": "Dann sollten wir auch prüfen, ob das Pensum während der Prüfungszeit zu schaffen ist.",
-        "en": "Then we should also check whether the workload is manageable during exams.",
+        "ko": "그럼 한 주에 무리 없이 맡을 수 있는 양부터 정해 봐야겠네요.",
+        "de": "Dann sollten wir zuerst festlegen, wie viel wir pro Woche gut schaffen.",
+        "en": "Then we should first agree on how much work we can comfortably take on each week.",
         "turnKind": "reaction"
       }
     },
@@ -11082,9 +11082,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "한 명한테라도 알려 두면 확실히 낫죠.",
-        "de": "Auch nur eine Person zu informieren hilft spürbar.",
-        "en": "Telling even one person clearly helps."
+        "ko": "익숙한 장소로 정하면 첫 만남이 좀 더 편하겠네요.",
+        "de": "An einem vertrauten Ort fühlst du dich beim ersten Treffen wohl etwas wohler.",
+        "en": "Picking somewhere familiar might make a first meeting feel a little easier."
       }
     },
     {
@@ -11148,9 +11148,9 @@
       "de": "Wie viel kommt bei der Wohnung monatlich noch zur Kaltmiete hinzu?",
       "en": "How much do you pay each month on top of the base rent?",
       "reply": {
-        "ko": "관리비와 난방비를 합치면 생각보다 커요.",
-        "de": "Nebenkosten und Heizung zusammen sind höher als gedacht.",
-        "en": "Service charges and heating together are higher than I expected."
+        "ko": "지난달에는 관리비와 난방비를 합해 12만 원 정도 더 냈어요.",
+        "de": "Im letzten Monat habe ich für Nebenkosten und Heizung zusammen etwa 120.000 Won zusätzlich bezahlt.",
+        "en": "Last month I paid around 120,000 won extra for building fees and heating combined."
       },
       "safeAlternativeQuestions": [
         {
@@ -11383,9 +11383,9 @@
       "de": "Sind Neuverträge in der Aussage enthalten, die Durchschnittsmiete sei stabil?",
       "en": "Does the claim that average rent is stable include new leases?",
       "reply": {
-        "ko": "전체 평균이라 계약 시점별 차이는 보이지 않아요.",
-        "de": "Es ist ein Gesamtdurchschnitt; Unterschiede nach Vertragsbeginn sind nicht sichtbar.",
-        "en": "It is an overall average, so differences by lease start are hidden."
+        "ko": "신규 계약이 포함됐는지는 이 표만으로 알 수 없어요. 계약 시점별 집계가 없거든요.",
+        "de": "Aus dieser Tabelle geht nicht hervor, ob Neuverträge enthalten sind. Sie unterscheidet nicht nach Vertragsbeginn.",
+        "en": "This table doesn't say whether new contracts are included. It doesn't break down the figures by contract date."
       },
       "safeAlternativeQuestions": [
         {
@@ -11557,9 +11557,9 @@
       "de": "Wer prüft die Untertitel, die Fans aus dem Ausland erstellen, und wie oft werden sie korrigiert?",
       "en": "Who reviews the subtitles made by overseas fans, and how often are they corrected?",
       "reply": {
-        "ko": "지금은 팬 모더레이터 한 명에게 거의 다 맡기고 있어요.",
-        "de": "Derzeit bleibt fast alles an einer Person aus der Fanmoderation hängen.",
-        "en": "Right now, almost all of it falls to one fan moderator.",
+        "ko": "지금은 팬 모더레이터 한 명이 검토해요. 수정은 정기적으로 하지 않고 오류 제보가 들어올 때 해요.",
+        "de": "Im Moment prüft eine Person aus der Fanmoderation die Untertitel. Korrigiert wird bei Fehlermeldungen, ohne festen Turnus.",
+        "en": "One fan moderator reviews the subtitles. Corrections happen when someone reports an error, without a fixed schedule.",
         "turnKind": "response"
       },
       "safeAlternativeQuestions": [
@@ -11792,9 +11792,9 @@
       "de": "Wer hat in dem Vortrag festgelegt, was ein „echter Fan“ ist?",
       "en": "Who defined a 'real fan' in that talk?",
       "reply": {
-        "ko": "언어 능력과 유료 참여를 자연스럽게 기준처럼 썼어요.",
-        "de": "Sprachkenntnisse und bezahlte Teilnahme wurden wie selbstverständlich als Maßstab verwendet.",
-        "en": "It treated language ability and paid participation as if they were self-evident standards.",
+        "ko": "발표자가 그렇게 구분했어요. 언어 능력과 유료 행사 참여를 기준으로 삼았더라고요.",
+        "de": "Diese Einteilung kam von der vortragenden Person. Sie legte Sprachkenntnisse und die Teilnahme an kostenpflichtigen Veranstaltungen zugrunde.",
+        "en": "The presenter made that distinction, using language proficiency and participation in paid events as criteria.",
         "turnKind": "response"
       },
       "safeAlternativeQuestions": [
@@ -12342,12 +12342,12 @@
       "category": "weather",
       "kind": "question",
       "ko": "집중호우 경보가 모든 주민에게 같은 방식으로 전달됐나요?",
-      "de": "Wurde die Starkregenwarnung allen Einwohnern auf dieselbe Weise zugänglich gemacht?",
-      "en": "Was the heavy-rain warning made accessible to all residents in the same way?",
+      "de": "Wurde die Starkregenwarnung allen Einwohnern auf dieselbe Weise übermittelt?",
+      "en": "Was the heavy-rain warning communicated to all residents in the same way?",
       "reply": {
-        "ko": "문자 외에 쉬운 말과 여러 언어의 안내가 있었는지 확인해야 해요.",
-        "de": "Wir sollten prüfen, ob es neben SMS auch leicht verständliche und mehrsprachige Hinweise gab.",
-        "en": "We should check whether there were plain-language and multilingual notices beyond text alerts."
+        "ko": "같은 방식이었는지는 아직 확인되지 않았어요. 문자와 다국어 안내의 전달 기록을 비교해 봐야 해요.",
+        "de": "Ob alle gleich informiert wurden, ist noch ungeklärt. Wir müssen die Zustellnachweise für SMS und mehrsprachige Hinweise vergleichen.",
+        "en": "We don't yet know whether everyone was alerted the same way. We need to compare delivery records for texts and multilingual notices."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -12374,9 +12374,9 @@
       "de": "Wurden Arbeitsmenge und das Gefühl, die eigene Arbeit beeinflussen zu können, in der Burn-out-Befragung getrennt erfasst?",
       "en": "Did the burnout survey ask separately about workload and the sense of control over one’s work?",
       "reply": {
-        "ko": "총점만 보면 서로 다른 원인이 가려질 수 있어요.",
-        "de": "Ein Gesamtwert kann unterschiedliche Ursachen verdecken.",
-        "en": "A single total score can hide different causes."
+        "ko": "네, 업무량과 통제감을 별도 문항으로 물었어요. 결과표에는 총점만 나와요.",
+        "de": "Ja, es gab getrennte Fragen zur Arbeitsmenge und zum Handlungsspielraum. Die Ergebnistabelle zeigt nur den Gesamtwert.",
+        "en": "Yes, workload and sense of control were separate questions. The results table only shows the total score."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -12403,9 +12403,9 @@
       "de": "Wurde Resilienz so verwendet, dass die Verantwortung nur beim Einzelnen liegt?",
       "en": "Was resilience used in a way that places responsibility only on individuals?",
       "reply": {
-        "ko": "근무 조건과 지원 체계도 같은 분석에 넣어야 해요.",
-        "de": "Arbeitsbedingungen und Unterstützungssysteme gehören in dieselbe Analyse.",
-        "en": "Working conditions and support systems belong in the same analysis."
+        "ko": "그렇게 읽힐 여지가 있었어요. 보고서는 개인의 대처만 설명하고 근무 조건은 다루지 않았거든요.",
+        "de": "Ja, das konnte man so lesen. Der Bericht beschrieb nur die individuelle Bewältigung und ging auf die Arbeitsbedingungen nicht ein.",
+        "en": "Yes, it could be read that way. The report described only individual coping and left out working conditions."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -12461,9 +12461,9 @@
       "de": "Wessen Lebensrhythmus bildet die Wochenendnutzung öffentlicher Räume ab?",
       "en": "Whose routine is reflected in weekend use of public spaces?",
       "reply": {
-        "ko": "교대 근무자와 돌봄 노동자의 이용 조건을 따로 볼 필요가 있어요.",
-        "de": "Die Bedingungen für Schichtarbeitende und Sorgearbeitende sollten separat betrachtet werden.",
-        "en": "We need to examine conditions for shift workers and caregivers separately."
+        "ko": "주말에 외출할 수 있는 사람들의 패턴이 주로 반영돼요. 주말 근무자는 잘 드러나지 않죠.",
+        "de": "Vor allem die Gewohnheiten der Menschen, die am Wochenende ausgehen können. Wer dann arbeitet, ist kaum sichtbar.",
+        "en": "They mainly reflect people who can go out on weekends. People working weekend shifts are barely represented."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -12488,11 +12488,11 @@
       "kind": "question",
       "ko": "외식 물가 지수에 배달비와 최소 주문 금액도 포함됐나요?",
       "de": "Enthält der Preisindex für Restaurantessen auch Liefergebühren und Mindestbestellwerte?",
-      "en": "Does the eating-out price index include delivery fees and minimum orders?",
+      "en": "Does the eating-out price index include delivery fees and minimum order amounts?",
       "reply": {
-        "ko": "소비자가 실제로 내는 총액과 메뉴 가격은 다를 수 있어요.",
-        "de": "Der tatsächlich gezahlte Gesamtbetrag kann vom Menüpreis abweichen.",
-        "en": "The total people pay can differ from the menu price."
+        "ko": "이 조사에서는 메뉴 가격만 집계해서 배달비와 최소 주문 금액은 빠졌어요.",
+        "de": "In dieser Erhebung wurden nur Menüpreise erfasst. Liefergebühren und Mindestbestellwerte sind nicht enthalten.",
+        "en": "This survey counted only menu prices, so delivery fees and minimum order amounts were excluded."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -12519,9 +12519,9 @@
       "de": "Geht aus dem Material hervor, wer definiert hat, was an dem regionalen Gericht als traditionell gilt?",
       "en": "Does the material say who defined what makes the regional dish traditional?",
       "reply": {
-        "ko": "조리하는 사람과 지역 주민의 설명이 함께 있는지 봐야 해요.",
-        "de": "Wir sollten prüfen, ob sowohl Kochende als auch Anwohnende zu Wort kommen.",
-        "en": "We should check whether cooks and local residents are both represented."
+        "ko": "아니요. 자료에 정의는 있지만 누가 정했는지는 적혀 있지 않아요.",
+        "de": "Nein. Die Unterlagen enthalten eine Definition, nennen aber nicht, von wem sie stammt.",
+        "en": "No. The materials give a definition but don't say who decided on it."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -12578,9 +12578,9 @@
       "de": "Wurde die Übersetzungsarbeit internationaler Fans als Teil der Kampagnenleistung erfasst?",
       "en": "Was international fans' translation work counted as part of the campaign's results?",
       "reply": {
-        "ko": "도달률만 세지 말고 시간과 보상도 기록해야 해요.",
-        "de": "Wir dürfen nicht nur die Reichweite zählen, sondern müssen auch Zeitaufwand und Vergütung dokumentieren.",
-        "en": "We must record time and compensation as well as reach.",
+        "ko": "아니요. 이번 성과표는 조회 수만 세서 팬들의 번역 시간은 포함하지 않았어요.",
+        "de": "Nein. Diese Auswertung zählt nur Aufrufe. Die Übersetzungsstunden der Fans fehlen.",
+        "en": "No. This evaluation only counts views, so the fans' translation hours are missing.",
         "turnKind": "response"
       },
       "relationshipContext": "coworker",
@@ -12637,9 +12637,9 @@
       "de": "Wurde geprüft, ob die Maßnahmen gegen Überfüllung die Mobilität der Anwohnenden einschränken?",
       "en": "Did the review check whether crowd-control measures restrict residents' mobility?",
       "reply": {
-        "ko": "관광 동선과 생활 동선을 구분한 자료가 필요해요.",
-        "de": "Dafür braucht es getrennte Daten zu touristischen und alltäglichen Wegen.",
-        "en": "That requires separate data on tourist routes and everyday travel."
+        "ko": "아직 주민의 이동권까지는 검토하지 않았어요. 통행로가 막히는지도 살펴봐야 해요.",
+        "de": "Bisher wurde die Mobilität der Anwohner nicht geprüft. Wir müssen auch untersuchen, ob Wege versperrt werden.",
+        "en": "Residents' mobility hasn't been assessed yet. We also need to check whether routes are blocked."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -12666,9 +12666,9 @@
       "de": "Wurden Antragstellende gefragt, warum die Betreuungsleistung wenig genutzt wird?",
       "en": "Were applicants asked why the care support has low uptake?",
       "reply": {
-        "ko": "신청 자격이 없었던 것인지, 정보를 얻지 못했던 것인지 구분해야 해요.",
-        "de": "Es muss zwischen fehlender Berechtigung und fehlender Information unterschieden werden.",
-        "en": "We need to distinguish ineligibility from lack of information."
+        "ko": "아직 묻지 않았어요. 신청 자격과 안내를 이해하기 쉬웠는지부터 물어보려고 해요.",
+        "de": "Noch nicht. Wir möchten zuerst fragen, ob die Voraussetzungen und Hinweise verständlich waren.",
+        "en": "Not yet. We plan to start by asking whether the eligibility rules and instructions were clear."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -12695,9 +12695,9 @@
       "de": "Wurden in der Debatte über niedrige Geburtenzahlen auch Wohnen und Arbeitszeiten berücksichtigt?",
       "en": "Did the low-birth-rate discussion also address housing and working hours?",
       "reply": {
-        "ko": "개인의 선택만 강조하면 제도적 조건이 보이지 않아요.",
-        "de": "Wenn nur individuelle Entscheidungen betont werden, bleiben institutionelle Bedingungen unsichtbar.",
-        "en": "Focusing only on individual choices hides institutional conditions."
+        "ko": "주거비는 다뤘지만 노동 시간은 빠졌어요. 두 조건을 함께 살펴봐야겠어요.",
+        "de": "Die Wohnkosten wurden behandelt, die Arbeitszeiten aber ausgelassen. Wir sollten beides zusammen betrachten.",
+        "en": "Housing costs were discussed, but working hours were left out. We should look at both together."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -12724,9 +12724,9 @@
       "de": "An welchen Verhaltensweisen wird kulturelle Passung im Interviewbogen gemessen?",
       "en": "What behaviors does the interview rubric use to measure cultural fit?",
       "reply": {
-        "ko": "모호한 인상 대신 관찰 가능한 기준이 필요해요.",
-        "de": "Statt diffuser Eindrücke braucht es beobachtbare Kriterien.",
-        "en": "We need observable criteria rather than vague impressions."
+        "ko": "현재 평가표에는 행동 예가 없어요. 협업 중에 다른 의견을 듣는 방식처럼 관찰할 수 있는 기준부터 정해야 해요.",
+        "de": "Der aktuelle Bogen nennt kein Verhalten. Wir brauchen beobachtbare Kriterien, etwa wie jemand im Team auf andere Meinungen eingeht.",
+        "en": "The current form lists no behaviors. We need observable criteria, such as how someone responds to different views in a team."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -12753,9 +12753,9 @@
       "de": "Wurden auch die Fehlerquoten des KI-Interviews nach Gruppen veröffentlicht?",
       "en": "Were the AI interview's error rates across groups published?",
       "reply": {
-        "ko": "전체 정확도만으로는 불이익이 어디에 집중되는지 알 수 없어요.",
-        "de": "Eine Gesamtgenauigkeit zeigt nicht, wo Nachteile konzentriert sind.",
-        "en": "Overall accuracy does not show where harms are concentrated."
+        "ko": "아니요. 공개된 결과에는 전체 정확도만 있고 집단별 오류율은 없어요.",
+        "de": "Nein. Veröffentlicht wurde nur die Gesamtgenauigkeit, ohne Fehlerquoten nach Gruppen.",
+        "en": "No. Only overall accuracy was published, without error rates by group."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -12782,9 +12782,9 @@
       "de": "Lässt sich nachvollziehen, wie die automatische Vorauswahl Erwerbslücken deutet?",
       "en": "Can applicants see how automated screening interprets career gaps?",
       "reply": {
-        "ko": "지원자가 맥락을 설명하고 재검토를 요청할 통로가 필요해요.",
-        "de": "Bewerbende brauchen einen Weg, Kontext zu erklären und eine Nachprüfung zu verlangen.",
-        "en": "Applicants need a way to explain context and request review."
+        "ko": "지금 안내문만으로는 확인할 수 없어요. 경력 공백을 어떻게 반영했는지 설명을 요청해 보세요.",
+        "de": "Aus dem vorliegenden Hinweis geht das nicht hervor. Fragen Sie nach, wie Erwerbsunterbrechungen berücksichtigt wurden.",
+        "en": "The current notice doesn't explain it. Ask how the screening accounted for career gaps."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -12811,9 +12811,9 @@
       "de": "Enthalten die Durchschnittsmieten genügend Neuverträge?",
       "en": "Do the average-rent data include enough new leases?",
       "reply": {
-        "ko": "계약 시점과 지역별 표본 구성을 확인해야 해요.",
-        "de": "Vertragszeitpunkt und regionale Stichprobenzusammensetzung müssen geprüft werden.",
-        "en": "We need to check lease timing and regional sample composition."
+        "ko": "충분한지는 아직 몰라요. 신규 계약이 몇 건인지 지역별로 확인해야 해요.",
+        "de": "Das wissen wir noch nicht. Wir müssen die Zahl der Neuverträge nach Region prüfen.",
+        "en": "We don't know yet. We need to check how many new contracts were included in each region."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -12840,9 +12840,9 @@
       "de": "Wurden die Wartezeiten zwischen Terminvereinbarung und Behandlung getrennt nach Fachgebiet veröffentlicht?",
       "en": "Were the wait times from booking to treatment published separately by specialty?",
       "reply": {
-        "ko": "평균 하나로는 긴급도와 지역 차이가 가려져요.",
-        "de": "Ein einziger Durchschnitt verdeckt Dringlichkeit und regionale Unterschiede.",
-        "en": "One average hides urgency and regional differences."
+        "ko": "아니요. 공개된 표에는 전체 평균만 있고 진료과별 대기 시간은 없어요.",
+        "de": "Nein. Die veröffentlichte Tabelle enthält nur den Gesamtdurchschnitt, keine Wartezeiten nach Fachgebiet.",
+        "en": "No. The published table gives only the overall average, with no waiting times by specialty."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -12869,9 +12869,9 @@
       "de": "Wessen Zugang wird erschwert, wenn Termine nur digital vergeben werden?",
       "en": "Whose access becomes harder when appointments are digital-only?",
       "reply": {
-        "ko": "전화와 현장 지원이 필요한 집단을 확인해야 해요.",
-        "de": "Wir sollten ermitteln, wer Telefon- oder Vor-Ort-Unterstützung benötigt.",
-        "en": "We should identify who needs phone or in-person support."
+        "ko": "스마트폰을 쓰지 않거나 화면을 읽기 어려운 사람은 예약하기가 더 힘들 수 있어요.",
+        "de": "Für Menschen ohne Smartphone oder mit Schwierigkeiten beim Lesen des Bildschirms kann die Buchung schwerer werden.",
+        "en": "Booking may be harder for people who don't use smartphones or have difficulty reading the screen."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -12898,9 +12898,9 @@
       "de": "Kam die bessere Pünktlichkeit auch bei Fahrgästen mit vielen Umstiegen an?",
       "en": "Did passengers who transfer frequently notice the improvement in punctuality?",
       "reply": {
-        "ko": "노선별 평균뿐 아니라 환승을 놓친 경우도 분석해야 해요.",
-        "de": "Neben Linienmittelwerten müssen auch verpasste Anschlüsse analysiert werden.",
-        "en": "Missed connections need analysis alongside route averages.",
+        "ko": "아직 그 승객들에게 물어보지 않았어요. 환승을 놓친 횟수와 이용자 경험을 함께 확인해야 해요.",
+        "de": "Diese Fahrgäste wurden noch nicht gefragt. Wir müssen verpasste Anschlüsse und ihre Erfahrungen gemeinsam betrachten.",
+        "en": "Those passengers haven't been asked yet. We need to look at missed connections alongside their experiences.",
         "turnKind": "response"
       },
       "relationshipContext": "coworker",
@@ -12928,9 +12928,9 @@
       "de": "Sind Kriterien und Prüfstelle des Umweltsiegels offengelegt?",
       "en": "Are the criteria and verifier behind the environmental label public?",
       "reply": {
-        "ko": "문구보다 측정 범위와 갱신 주기를 확인해야 해요.",
-        "de": "Wichtiger als der Slogan sind Messumfang und Aktualisierungsrhythmus.",
-        "en": "The measurement scope and update cycle matter more than the slogan."
+        "ko": "기준은 포장에 적혀 있지만 검증 기관은 나와 있지 않아요.",
+        "de": "Die Kriterien stehen auf der Verpackung, die Prüfstelle wird dort aber nicht genannt.",
+        "en": "The criteria are printed on the package, but the verifier isn't identified."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -12957,9 +12957,9 @@
       "de": "Wird erklärt, wie der Referenzpreis für den Rabatt festgelegt wurde?",
       "en": "Does it explain how the reference price for the discount was set?",
       "reply": {
-        "ko": "비교 기간이 짧으면 할인 폭이 과장될 수 있어요.",
-        "de": "Bei einem kurzen Vergleichszeitraum kann der Rabatt übertrieben wirken.",
-        "en": "A short comparison window can exaggerate the discount."
+        "ko": "아니요. 안내에는 기준 가격만 있고 비교 기간이나 산정 방식은 적혀 있지 않아요.",
+        "de": "Nein. Genannt ist nur der Referenzpreis, ohne Vergleichszeitraum oder Berechnungsmethode.",
+        "en": "No. The notice gives the reference price but doesn't explain the comparison period or calculation."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -12986,9 +12986,9 @@
       "de": "Wird die Tarifempfehlung womöglich stärker von Verkaufsprovisionen als vom Verbrauch beeinflusst?",
       "en": "Might the plan recommendation be influenced more by sales commissions than by usage?",
       "reply": {
-        "ko": "추천 근거와 이해관계를 함께 공개해야 해요.",
-        "de": "Wir müssen die Empfehlungsgrundlage und die beteiligten Interessen gemeinsam offenlegen.",
-        "en": "We need to disclose both the basis for the recommendation and the interests involved.",
+        "ko": "수수료가 영향을 줬는지는 아직 몰라요. 추천 기준과 수수료 내역을 함께 봐야 해요.",
+        "de": "Ob die Provision eine Rolle spielte, wissen wir noch nicht. Dafür brauchen wir die Empfehlungskriterien und Provisionsangaben.",
+        "en": "We don't yet know whether commissions influenced it. We'd need the recommendation criteria and commission details.",
         "turnKind": "response"
       },
       "relationshipContext": "coworker",
@@ -13016,9 +13016,9 @@
       "de": "Wurden Aufbewahrungsdauer und Löschverfahren der Gesprächsaufzeichnung erklärt?",
       "en": "Were you told how long the call recording is kept and how it can be deleted?",
       "reply": {
-        "ko": "동의 전에 목적과 선택권을 알 수 있어야 해요.",
-        "de": "Zweck und Wahlmöglichkeiten müssen vor der Einwilligung verständlich sein.",
-        "en": "People need to be able to understand the purpose and their choices before consenting.",
+        "ko": "보관 기간은 들었지만 삭제를 신청하는 방법은 아직 안내받지 못했어요.",
+        "de": "Die Speicherdauer wurde mir genannt, aber wie ich die Löschung beantrage, wurde mir noch nicht erklärt.",
+        "en": "I was told the retention period but haven't been told how to request deletion.",
         "turnKind": "response"
       },
       "relationshipContext": "coworker",
@@ -13046,9 +13046,9 @@
       "de": "Berücksichtigt der Evakuierungsplan auch Menschen mit eingeschränkter Mobilität?",
       "en": "Does the evacuation guidance include people with limited mobility?",
       "reply": {
-        "ko": "경로뿐 아니라 지원 인력과 연락 방식도 필요해요.",
-        "de": "Neben Wegen braucht es Personal und erreichbare Kontaktwege.",
-        "en": "Routes, support staff, and accessible contact methods are all needed."
+        "ko": "대피 경로는 적혀 있지만 이동을 도와줄 사람이나 연락 방법은 안내에 없어요.",
+        "de": "Die Wege sind angegeben. Wer bei der Evakuierung hilft und wie man diese Personen erreicht, steht dort nicht.",
+        "en": "The routes are listed, but the notice doesn't say who can assist or how to reach them."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -13075,9 +13075,9 @@
       "de": "Wurden weniger Fehlalarme und das Risiko später Warnungen gemeinsam bewertet?",
       "en": "Did the evaluation weigh fewer false alarms against the risk of delayed warnings?",
       "reply": {
-        "ko": "두 오류의 피해가 같다고 가정하면 안 돼요.",
-        "de": "Die Schäden beider Fehlerarten dürfen nicht als gleich angenommen werden.",
-        "en": "We should not assume both kinds of error cause equal harm."
+        "ko": "아니요. 이번 평가에서는 오경보만 셌고 경보가 늦어질 위험은 따로 보지 않았어요.",
+        "de": "Nein. Diesmal wurden nur Fehlalarme gezählt. Das Risiko verspäteter Warnungen wurde nicht gesondert geprüft.",
+        "en": "No. This evaluation counted false alarms only and didn't separately assess the risk of delayed warnings."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -13221,9 +13221,9 @@
       "de": "Wessen Einkommen und Zeitkosten setzt ein als angemessen bezeichneter Preis voraus?",
       "en": "Whose income and time costs does a price described as reasonable assume?",
       "reply": {
-        "ko": "소비자 가격만 보면 배달 노동과 조리 노동이 지워질 수 있어요.",
-        "de": "Ein Blick nur auf Verbraucherpreise kann Liefer- und Küchenarbeit unsichtbar machen.",
-        "en": "Looking only at consumer prices can erase delivery and kitchen labor."
+        "ko": "이 계산은 구매자의 지출과 시간만 기준으로 삼았어요. 배달과 조리에 든 시간은 빠졌죠.",
+        "de": "Die Rechnung berücksichtigt nur Ausgaben und Zeit der Käufer. Liefer- und Küchenarbeit bleiben außen vor.",
+        "en": "This calculation considers only buyers' spending and time. It leaves out time spent delivering and preparing the food."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -13338,9 +13338,9 @@
       "de": "Wurde die touristische Tragfähigkeit unter Einbeziehung der Alltagsbedingungen der Anwohnenden definiert?",
       "en": "Was tourism carrying capacity defined to include the conditions of residents’ everyday lives?",
       "reply": {
-        "ko": "방문객 안전만으로 정의하면 일상 이동과 임대료 영향이 빠져요.",
-        "de": "Eine Definition nur über Besuchersicherheit lässt Alltag und Mietfolgen aus.",
-        "en": "A definition based only on visitor safety omits daily mobility and rent effects."
+        "ko": "이번 정의에는 방문객 안전만 들어 있고 주민의 일상 이동과 임대료 부담은 빠졌어요.",
+        "de": "Diese Definition umfasst nur die Besuchersicherheit. Alltagswege und Mietbelastung der Bewohner fehlen.",
+        "en": "This definition includes only visitor safety, leaving out residents' daily travel and rent burden."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -13456,9 +13456,9 @@
       "de": "Wer kann der Risikogruppen-Einstufung einer Gesundheits-App widersprechen?",
       "en": "Who can challenge a health app's high-risk classification?",
       "reply": {
-        "ko": "분류 근거와 수정 권한, 불이익 중지 절차가 필요해요.",
-        "de": "Es braucht Begründung, Korrekturbefugnis und ein Verfahren zum Aussetzen von Nachteilen.",
-        "en": "There must be reasons, correction authority, and a process to suspend adverse effects."
+        "ko": "이 안내문은 분류된 이용자 본인의 이의를 받아요. 대리인도 신청할 수 있는지는 적혀 있지 않아요.",
+        "de": "Laut diesem Hinweis können betroffene Nutzer selbst widersprechen. Ob eine Vertretung zugelassen ist, steht dort nicht.",
+        "en": "This notice allows affected users to challenge their own classification. It doesn't say whether a representative can do so."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -13485,9 +13485,9 @@
       "de": "Wessen Leiden wird bei der Bewertung der Kosteneffizienz von Präventionsmaßnahmen als Kosten erfasst?",
       "en": "Whose suffering is counted as a cost when evaluating the cost efficiency of preventive policy?",
       "reply": {
-        "ko": "평균 비용만으로는 취약 집단의 집중된 피해를 설명할 수 없어요.",
-        "de": "Durchschnittskosten erklären keine konzentrierten Schäden bei vulnerablen Gruppen.",
-        "en": "Average costs cannot explain concentrated harms among vulnerable groups."
+        "ko": "이 분석에서는 치료받은 사람의 통증만 계산했어요. 치료에 접근하지 못한 사람의 고통은 빠졌죠.",
+        "de": "Diese Analyse erfasst nur Schmerzen behandelter Personen. Das Leiden von Menschen ohne Zugang zur Behandlung bleibt unberücksichtigt.",
+        "en": "This analysis counted pain among people who received treatment. It left out suffering among those unable to access care."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -13573,9 +13573,9 @@
       "de": "Ist das Widerspruchsverfahren von der ursprünglich entscheidenden Stelle unabhängig?",
       "en": "Is the appeal process independent of the original decision-maker?",
       "reply": {
-        "ko": "같은 기준과 책임 구조라면 재검토가 형식에 그칠 수 있어요.",
-        "de": "Bei denselben Kriterien und Verantwortlichkeiten kann die Nachprüfung bloß formal bleiben.",
-        "en": "With the same criteria and accountability structure, review may be merely formal."
+        "ko": "이번 절차에서는 원 결정을 내린 부서가 재검토도 맡아요. 별도의 심사 부서는 없어요.",
+        "de": "In diesem Verfahren prüft dieselbe Abteilung ihre eigene Entscheidung. Eine unabhängige Prüfstelle gibt es hier nicht.",
+        "en": "In this procedure, the department that made the decision reviews it again. There is no independent review body here."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -13602,9 +13602,9 @@
       "de": "Die Ausgabenstruktur welcher Haushalte dient als Maßstab für eine bezahlbare Miete?",
       "en": "Whose household spending pattern defines affordable rent?",
       "reply": {
-        "ko": "돌봄비와 이동비가 빠지면 같은 소득도 다르게 보일 수 있어요.",
-        "de": "Ohne Sorge- und Mobilitätskosten kann dasselbe Einkommen ganz anders erscheinen.",
-        "en": "The same income can look very different when care and transport costs are omitted."
+        "ko": "이 계산은 자녀 없는 1인 가구의 지출을 기준으로 삼았어요. 돌봄비가 드는 가구와는 조건이 달라요.",
+        "de": "Basis dieser Rechnung sind die Ausgaben eines Einpersonenhaushalts ohne Kinder. Für Haushalte mit Betreuungskosten gelten andere Bedingungen.",
+        "en": "This calculation uses a one-person household without children as its baseline. Households with care expenses face different costs."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -13631,9 +13631,9 @@
       "de": "Wer trägt Fehlerverantwortung beim Triage-Algorithmus: Klinik oder Anbieter?",
       "en": "Who is accountable for errors in a triage algorithm: the hospital or the vendor?",
       "reply": {
-        "ko": "업무 위임과 최종 결정 권한을 구분해 기록해야 해요.",
-        "de": "Delegation und endgültige Entscheidungsbefugnis müssen getrennt dokumentiert werden.",
-        "en": "Delegation and final decision authority need separate documentation."
+        "ko": "이 사례 자료만으로는 어느 쪽이 책임지는지 알 수 없어요. 병원의 최종 결정권과 공급자의 역할부터 확인해야 해요.",
+        "de": "Aus den Fallunterlagen geht die Zuständigkeit nicht hervor. Zuerst müssen wir die Entscheidungsbefugnis der Klinik und die Rolle des Anbieters klären.",
+        "en": "The case materials don't establish who is responsible. We first need to clarify the hospital's decision authority and the supplier's role."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -13660,9 +13660,9 @@
       "de": "Kann eine Einwilligung zur Datennutzung außerhalb der Behandlung widerrufen werden, ohne auf die Behandlung verzichten zu müssen?",
       "en": "Can consent to data use for purposes beyond treatment be withdrawn without giving up treatment?",
       "reply": {
-        "ko": "거절의 불이익이 크면 동의의 자발성을 다시 봐야 해요.",
-        "de": "Bei hohen Nachteilen einer Ablehnung muss die Freiwilligkeit neu geprüft werden.",
-        "en": "If refusal carries major harm, the voluntariness of consent needs reexamination."
+        "ko": "지금 받은 설명만으로는 치료를 계속 받으면서 동의를 철회할 수 있는지 알 수 없어요. 담당자에게 절차를 확인해 볼게요.",
+        "de": "Aus dieser Auskunft geht nicht hervor, ob ein Widerruf bei fortgesetzter Behandlung möglich ist. Ich frage nach dem Verfahren.",
+        "en": "The information I received doesn't say whether I can withdraw consent while continuing treatment. I'll ask about the procedure."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -13718,9 +13718,9 @@
       "de": "Auf welchem Vergleichsmaßstab beruht die Aussage mehr Sicherheit durch autonomes Fahren?",
       "en": "What comparison standard supports the claim that autonomous driving improves safety?",
       "reply": {
-        "ko": "평균 사고율과 예외 상황의 책임을 같은 문장에 섞으면 안 돼요.",
-        "de": "Durchschnittliche Unfallrate und Verantwortung im Ausnahmefall dürfen nicht vermischt werden.",
-        "en": "Average crash rates and accountability in exceptional cases should not be conflated."
+        "ko": "여기서는 같은 도로와 시간대에서 사람이 운전할 때의 사고율과 비교했어요.",
+        "de": "Hier wurde mit der Unfallrate menschlicher Fahrer auf denselben Straßen zu denselben Tageszeiten verglichen.",
+        "en": "Here we compared the crash rate with the rate for human drivers on the same roads at the same times of day."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -13806,9 +13806,9 @@
       "de": "Wie wird eine Ausnahme zur Dauereinrichtung, wenn Notstandsbefugnisse kein Endkriterium haben?",
       "en": "How does an exception become permanent when emergency powers lack an end condition?",
       "reply": {
-        "ko": "기간뿐 아니라 연장 권한과 사후 심사도 명문화해야 해요.",
-        "de": "Neben der Dauer müssen Verlängerungsbefugnis und nachträgliche Kontrolle geregelt sein.",
-        "en": "Duration, extension authority, and retrospective review all need explicit rules."
+        "ko": "종료 기한이 없으면 별도 결정 없이 권한을 계속 행사할 수 있어서 예외가 일상이 될 수 있어요.",
+        "de": "Ohne Endtermin können die Befugnisse ohne neuen Beschluss weiter ausgeübt werden. So kann die Ausnahme zum Alltag werden.",
+        "en": "Without an end date, the powers can continue without a fresh decision, so an exception can become routine."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -13835,9 +13835,9 @@
       "de": "Wer erklärt und behebt Schäden, wenn ein automatischer Alarm falsch liegt?",
       "en": "Who explains and remedies harm when an automated alert is wrong?",
       "reply": {
-        "ko": "공급자와 운영 기관 사이의 책임 공백을 막아야 해요.",
-        "de": "Eine Verantwortungslücke zwischen Anbieter und Betreiber muss verhindert werden.",
-        "en": "There must be no accountability gap between the vendor and operating institution."
+        "ko": "이 사례에서는 운영 기관이 피해자에게 설명하고 시정을 맡아요. 공급자는 오류 원인을 조사해 전달하고요.",
+        "de": "In diesem Fall erklärt die Betreiberstelle den Fehler und sorgt für Abhilfe. Der Anbieter untersucht die Ursache und meldet das Ergebnis.",
+        "en": "In this case the operator explains the error to the people affected and provides a remedy. The supplier investigates and reports the cause."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -14301,9 +14301,9 @@
       "de": "Nach welchen Kriterien werde ich in der Probezeit bewertet?",
       "en": "What criteria are used during probation?",
       "reply": {
-        "ko": "업무 목표와 피드백 일정을 서면으로 확인해 달라고 요청해 보세요.",
-        "de": "Bitten Sie darum, Ziele und Feedbacktermine schriftlich festzuhalten.",
-        "en": "Ask for the goals and feedback schedule in writing."
+        "ko": "수습 기간에는 업무의 정확성과 마감 준수 여부를 평가해요. 기준은 서면으로도 드릴게요.",
+        "de": "In der Probezeit bewerten wir die Genauigkeit der Arbeit und die Einhaltung von Fristen. Die Kriterien bekommen Sie auch schriftlich.",
+        "en": "During probation we assess accuracy and whether deadlines are met. We'll give you the criteria in writing as well."
       },
       "relationshipContext": "peer",
       "safeAlternativeQuestions": [
@@ -14475,9 +14475,9 @@
       "de": "Konzentriert sich die Antwort auf Arbeitskräftemangel nur auf mehr Anwerbung?",
       "en": "Does the response to labor shortages focus only on more recruitment?",
       "reply": {
-        "ko": "근무 조건과 교육, 장기 정착 가능성도 평가해야 합니다.",
-        "de": "Auch Arbeitsbedingungen, Qualifizierung und langfristige Bleibeperspektiven müssen bewertet werden.",
-        "en": "Working conditions, training, and prospects for long-term settlement also need to be assessed."
+        "ko": "채용 확대가 중심이지만 교육과 근무 조건 개선도 대책에 포함돼 있습니다.",
+        "de": "Im Mittelpunkt steht die Einstellung neuer Beschäftigter. Auch Weiterbildung und bessere Arbeitsbedingungen sind Teil des Plans.",
+        "en": "Recruitment is the main focus, but the plan also includes training and better working conditions."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -14511,7 +14511,7 @@
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
         {
-          "ko": "주거와 교육에 참여할 수 있는 조건도 지표에 들어가나요?",
+          "ko": "주거를 확보하고 교육에 참여할 수 있는 조건도 지표에 들어가나요?",
           "de": "Berücksichtigen die Kennzahlen auch den Zugang zu Wohnen und Bildung?",
           "en": "Do the measures include access to housing and education too?",
           "turnKind": "question"
@@ -14591,9 +14591,9 @@
       "de": "Haben die Personen, die das System überwachen, tatsächlich Entscheidungsbefugnis?",
       "en": "Do the people overseeing the system have real decision-making authority?",
       "reply": {
-        "ko": "자동 결과를 바꾸고 이유를 기록할 권한이 있는지 확인해야 합니다.",
-        "de": "Es ist zu prüfen, ob Ergebnisse geändert und Gründe dokumentiert werden dürfen.",
-        "en": "Check whether reviewers can change the result and document why."
+        "ko": "이 사례의 감독자는 자동 결정을 바꿀 수 있지만 변경 이유를 기록해야 합니다.",
+        "de": "In diesem Fall kann die Aufsichtsperson die automatische Entscheidung ändern, muss die Gründe aber dokumentieren.",
+        "en": "In this case the supervisor can change the automated decision and must record the reasons."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -14736,9 +14736,9 @@
       "de": "Stellt der Diskurs über niedrige Geburtenraten individuelle Werte als einzige Ursache dar?",
       "en": "Does low-birth-rate discourse present individual values as the sole cause?",
       "reply": {
-        "ko": "주거, 고용, 돌봄과 성별 분업이 분석에서 빠졌는지 확인해야 합니다.",
-        "de": "Es ist zu prüfen, ob Wohnen, Arbeit, Betreuung und geschlechtliche Arbeitsteilung fehlen.",
-        "en": "Check whether housing, employment, care, and gendered labor are missing."
+        "ko": "이 글은 개인의 가치관만 원인으로 들고 주거비와 노동 시간은 다루지 않았습니다.",
+        "de": "Dieser Text nennt nur persönliche Wertvorstellungen als Ursache. Wohnkosten und Arbeitszeiten behandelt er nicht.",
+        "en": "This text cites only personal values as a cause and leaves out housing costs and working hours."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -14794,9 +14794,9 @@
       "de": "Wurde die Wirkung der Politik von bloß zeitlich zusammenfallenden Veränderungen unterschieden?",
       "en": "Did they distinguish the effect of the policy from changes that merely coincided in time?",
       "reply": {
-        "ko": "비교 집단과 다른 변화 요인을 제시해야 인과 주장을 평가할 수 있습니다.",
-        "de": "Vergleichsgruppe und andere Veränderungen sind nötig, um den Kausalschluss zu bewerten.",
-        "en": "A comparison group and other changes are needed to assess the causal claim."
+        "ko": "아직 구분하지 못했습니다. 비교 집단이 없어 같은 시기에 생긴 다른 변화의 영향을 가려내기 어렵습니다.",
+        "de": "Noch nicht. Ohne Vergleichsgruppe lässt sich der Einfluss anderer zeitgleicher Veränderungen schwer abgrenzen.",
+        "en": "Not yet. Without a comparison group, it's hard to isolate the influence of other changes at the same time."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -14823,9 +14823,9 @@
       "de": "Ist bei einer automatischen Sanktion tatsächlich ein Einspruchsweg offen?",
       "en": "Is there a real appeal path for an automated sanction?",
       "reply": {
-        "ko": "기한, 담당 기관, 필요한 자료와 집행 정지 여부를 확인해야 합니다.",
-        "de": "Frist, zuständige Stelle, erforderliche Unterlagen und aufschiebende Wirkung müssen geklärt sein.",
-        "en": "Check the deadline, responsible body, required evidence, and whether enforcement pauses."
+        "ko": "안내문에는 이의 신청 주소가 있지만 실제로 접수되는지는 아직 확인하지 못했습니다.",
+        "de": "Im Hinweis steht eine Adresse für Einsprüche. Ob Eingaben dort tatsächlich angenommen werden, konnten wir noch nicht prüfen.",
+        "en": "The notice lists an appeals address, but we haven't yet confirmed that submissions are actually accepted there."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -14852,9 +14852,9 @@
       "de": "Verschiebt der diskursive Rahmen Verantwortung auf Einzelne?",
       "en": "Does the discourse frame shift responsibility onto individuals?",
       "reply": {
-        "ko": "문제의 이름과 행위 주체, 생략된 제도 조건을 나눠 읽어야 합니다.",
-        "de": "Wir müssen die Problembezeichnung, die handelnden Akteure und die ausgelassenen institutionellen Bedingungen getrennt analysieren.",
-        "en": "We need to analyze the label given to the problem, the actors involved and the omitted institutional conditions separately."
+        "ko": "네. 이 글은 개인의 선택을 원인으로 지목하면서 제도적 조건을 생략하고 있습니다.",
+        "de": "Ja. Der Text führt die Ursache auf individuelle Entscheidungen zurück und lässt institutionelle Bedingungen aus.",
+        "en": "Yes. The text attributes the problem to individual choices and leaves out institutional conditions."
       },
       "relationshipContext": "coworker",
       "safeAlternativeQuestions": [
@@ -15031,9 +15031,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "발도 좀 쉬자.",
-        "de": "Dann können sich unsere Füße auch kurz erholen.",
-        "en": "Let's give our feet a rest too."
+        "ko": "앉으니까 발이 좀 편하다.",
+        "de": "Im Sitzen geht es meinen Füßen schon besser.",
+        "en": "My feet feel better now that we're sitting."
       },
       "reply": {
         "ko": "응, 잠깐 앉자.",
@@ -15124,7 +15124,7 @@
         "en": "Here you go."
       },
       "reply": {
-        "ko": "네, 고마워.",
+        "ko": "응, 고마워.",
         "de": "Ja, danke.",
         "en": "Yes, thanks."
       }
@@ -15653,9 +15653,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "아니, 너무 웃기게 나와서 나는 안 뽑고 싶어.",
-        "de": "Nein, ich sehe darauf so komisch aus, dass ich es lieber nicht ausdrucken möchte.",
-        "en": "No, I look so funny that I don't want a print."
+        "ko": "표정이 그대로 찍혀서 볼 때마다 웃음이 나겠다.",
+        "de": "Das Foto hat genau unsere Gesichter in dem Moment erwischt. Bestimmt muss ich jedes Mal lachen, wenn ich es sehe.",
+        "en": "It caught our faces just as they were. I bet I’ll laugh every time I look at it."
       }
     },
     {
@@ -15918,9 +15918,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "오늘은 스트레스와 목소리를 맞바꾼 셈이네.",
-        "de": "Dann hast du heute wohl Stress gegen Stimme eingetauscht.",
-        "en": "I guess you traded your stress for your voice today."
+        "ko": "스트레스는 날렸는데 목소리까지 날아갔네.",
+        "de": "Den Stress bist du los, aber deine Stimme offenbar auch.",
+        "en": "Sounds like you lost the stress and your voice along with it."
       }
     },
     {
@@ -16139,9 +16139,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "나는 첫 번째 내리막에서 소리 지를 때였어.",
-        "de": "Bei mir war es der Schrei beim ersten Gefälle.",
-        "en": "For me, it was screaming on the first drop."
+        "ko": "나도 첫 번째 내리막에서 소리 지르고 나니까 속이 시원했어.",
+        "de": "Mir ging es genauso. Nach dem Schrei bei der ersten Abfahrt fühlte ich mich richtig befreit.",
+        "en": "Same here. Screaming on that first drop felt like such a release."
       }
     },
     {
@@ -16549,11 +16549,11 @@
       "category": "phone",
       "kind": "question",
       "ko": "이의 신청을 하려면 먼저 어떤 자료가 필요한지 안내받을 수 있을까요?",
-      "de": "Könnte ich zunächst erfahren welche Unterlagen ich für einen Einspruch brauche?",
+      "de": "Könnte ich zunächst erfahren, welche Unterlagen ich für einen Einspruch brauche?",
       "en": "Could I first be told what materials I need for an appeal?",
       "reply": {
         "ko": "통지문과 판단에 영향을 줄 수 있는 자료를 함께 확인해 보겠습니다.",
-        "de": "Wir sehen uns die Mitteilung und die Unterlagen an die die Entscheidung beeinflussen könnten.",
+        "de": "Wir sehen uns gemeinsam die Mitteilung und die Unterlagen an, die die Entscheidung beeinflussen können.",
         "en": "We can look at the notice together with materials that could affect the decision."
       },
       "relationshipContext": "service",
@@ -16561,14 +16561,14 @@
         {
           "turnKind": "question",
           "ko": "어떤 경우에 추가 자료를 낼 수 있는지도 알려 주실 수 있나요?",
-          "de": "Könnten Sie mir auch sagen in welchen Fällen zusätzliche Unterlagen eingereicht werden können?",
+          "de": "Könnten Sie mir sagen, in welchen Fällen ich ergänzende Unterlagen einreichen kann?",
           "en": "Could you also tell me in which cases additional materials can be submitted?"
         }
       ],
       "followUp": {
         "turnKind": "reaction",
         "ko": "그 자료가 절차에 어떻게 쓰이는지도 함께 설명해 주세요.",
-        "de": "Bitte erläutern Sie auch wie diese Unterlagen im Verfahren verwendet werden.",
+        "de": "Bitte erläutern Sie auch, wie diese Unterlagen im Verfahren verwendet werden.",
         "en": "Please also explain how those materials are used in the process."
       }
     },
@@ -16578,7 +16578,7 @@
       "category": "phone",
       "kind": "reaction",
       "ko": "통지문에 적힌 기준이 제 경우에도 적용되는지 확인하고 싶습니다.",
-      "de": "Ich möchte prüfen ob die in der Mitteilung genannten Kriterien auch in meinem Fall gelten.",
+      "de": "Ich möchte prüfen, ob die in der Mitteilung genannten Kriterien auch in meinem Fall gelten.",
       "en": "I would like to check whether the criteria stated in the notice also apply in my case.",
       "relationshipContext": "service",
       "safeAlternativeQuestions": [
@@ -16592,7 +16592,7 @@
       "followUp": {
         "turnKind": "reaction",
         "ko": "확인할 수 없는 부분은 답변이 필요하다고 기록해 두겠습니다.",
-        "de": "Punkte die sich nicht prüfen lassen halte ich als Fragen fest die beantwortet werden müssen.",
+        "de": "Punkte, die sich nicht prüfen lassen, halte ich als Fragen fest, die beantwortet werden müssen.",
         "en": "I will record any point that cannot be checked as a question requiring an answer."
       }
     },
@@ -16602,26 +16602,26 @@
       "category": "phone",
       "kind": "question",
       "ko": "추가 자료를 내도 같은 기준으로 판단한다면 재검토의 범위는 어디까지인가요?",
-      "de": "Wie weit reicht die Überprüfung wenn trotz zusätzlicher Unterlagen nach denselben Kriterien entschieden wird?",
+      "de": "Wie weit reicht die Überprüfung, wenn trotz zusätzlicher Unterlagen nach denselben Kriterien entschieden wird?",
       "en": "How far does the review extend if the same criteria are used even after additional materials are submitted?",
       "reply": {
-        "ko": "자료가 판단에 영향을 줄 수 있는지와 기준의 설명을 요청하는지는 나누어 안내하겠습니다.",
-        "de": "Wir erläutern getrennt ob Unterlagen die Entscheidung beeinflussen können und wie eine Erklärung der Kriterien verlangt werden kann.",
-        "en": "We will explain separately whether materials can affect the decision and how to request an explanation of the criteria."
+        "ko": "같은 기준 안에서 새 자료가 사실 판단을 바꾸는지 확인할 수 있습니다. 결과 변경을 미리 약속할 수는 없습니다.",
+        "de": "Wir können prüfen, ob die neuen Unterlagen bei unveränderten Kriterien zu einer anderen Sachverhaltsbewertung führen. Ein anderes Ergebnis können wir nicht zusagen.",
+        "en": "We can check whether the new evidence changes the factual assessment under the same criteria. We cannot promise a different outcome in advance."
       },
       "relationshipContext": "service",
       "safeAlternativeQuestions": [
         {
           "turnKind": "question",
           "ko": "재검토가 결과 변경을 약속하는 절차는 아니라는 뜻인가요?",
-          "de": "Heißt das dass die Überprüfung keine Änderung des Ergebnisses verspricht?",
+          "de": "Heißt das, dass die Überprüfung keine Änderung des Ergebnisses verspricht?",
           "en": "Does that mean the review does not promise a change in the result?"
         }
       ],
       "followUp": {
         "turnKind": "reaction",
         "ko": "약속할 수 있는 범위와 확인할 수 있는 범위를 구분해 주셔서 이해가 됩니다.",
-        "de": "Die Unterscheidung zwischen dem was zugesichert und dem was geprüft werden kann hilft mir weiter.",
+        "de": "Die Unterscheidung zwischen dem, was zugesichert werden kann, und dem, was geprüft werden kann, hilft mir weiter.",
         "en": "Distinguishing what can be promised from what can be checked helps me understand."
       }
     },
@@ -16631,14 +16631,14 @@
       "category": "phone",
       "kind": "reaction",
       "ko": "예외가 있다면 단서만 짧게 말하기보다 어디에 적용되는지 함께 알려 주시면 좋겠습니다.",
-      "de": "Wenn es Ausnahmen gibt wäre es hilfreich nicht nur den Vorbehalt kurz zu nennen sondern auch zu erklären wo er gilt.",
+      "de": "Wenn es Ausnahmen gibt, wäre es hilfreich, nicht nur den Vorbehalt kurz zu nennen, sondern auch zu erklären, wo er gilt.",
       "en": "If there are exceptions, it would help to explain where they apply rather than only mention the caveat briefly.",
       "relationshipContext": "service",
       "safeAlternativeQuestions": [
         {
           "turnKind": "question",
           "ko": "그 예외가 제 이의 신청에도 해당하는지 확인할 방법이 있을까요?",
-          "de": "Gibt es eine Möglichkeit zu prüfen ob diese Ausnahme auch für meinen Einspruch gilt?",
+          "de": "Gibt es eine Möglichkeit zu prüfen, ob diese Ausnahme auch für meinen Einspruch gilt?",
           "en": "Is there a way to check whether that exception also applies to my appeal?"
         }
       ],

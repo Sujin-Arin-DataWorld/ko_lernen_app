@@ -83,7 +83,7 @@ void main() {
         expect(answerLabel.style?.fontWeight, type.label.fontWeight);
 
         final instruction = tester.widget<Text>(
-          find.text(t.questSatzBauenInstruction),
+          find.text(t.questRebuildRecordingInstruction),
         );
         expect(instruction.maxLines, isNull);
         expect(instruction.overflow, isNull);

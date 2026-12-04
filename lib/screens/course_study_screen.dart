@@ -2,7 +2,12 @@ import 'package:flutter/material.dart';
 
 import '../l10n/generated/app_localizations.dart';
 import '../models/course_study_catalog.dart';
+import '../services/course_activity_scope.dart';
 import '../services/course_study_progress.dart';
+import '../services/decoration_reward_service.dart';
+import '../services/storage_service.dart';
+import '../services/workbook_chest_coins.dart';
+import '../services/yeopjeon_service.dart';
 import '../widgets/course_cloze_game_button.dart';
 import '../widgets/course_reading_cards.dart';
 import '../widgets/course_sentence_game_button.dart';
@@ -58,6 +63,7 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
   bool _saving = false;
   bool _practiceMissed = false;
   bool _practiceChecked = false;
+  bool _hasWorkbookCoins = false;
   int _itemIndex = 0;
   bool get _optional => widget.freePractice || widget.practice;
   bool get _isGate => _unit == null;
@@ -80,7 +86,11 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
         _store = CourseStudyProgressStore();
       }
       final catalog = _catalog ?? await CourseStudyCatalog.load(bundle);
-      final progress = widget.freePractice ? null : await _store.load(catalog);
+      final progress = widget.freePractice
+          ? null
+          : widget.practice
+          ? await _store.load(catalog)
+          : await _store.loadDailyPlan(catalog);
       if (!mounted) {
         return;
       }
@@ -90,10 +100,22 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
         _loadError = false;
         _openEntry();
       });
+      if (!_optional) await _refreshChestReceipt();
     } catch (_) {
       if (mounted) {
         setState(() => _loadError = true);
       }
+    }
+  }
+
+  Future<void> _refreshChestReceipt() async {
+    try {
+      final pending = await WorkbookChestCoins.pending();
+      if (mounted && _store.isCurrent) {
+        setState(() => _hasWorkbookCoins = pending.isNotEmpty);
+      }
+    } on Object {
+      // Reward state must not prevent reopening the lesson.
     }
   }
 
@@ -240,11 +262,22 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
       }
       return true;
     }
-    return _save(
+    final unitId = _isGate ? null : _unit!.id;
+    final wasFinished = unitId != null && _progress!.studied(unitId);
+    final saved = await _save(
       () => _isGate
           ? _store.recordGateItem(_catalog!, _level!.id, item.id, outcome)
           : _store.recordCheck(_catalog!, _unit!.id, item.id, outcome),
     );
+    if (saved &&
+        unitId != null &&
+        !wasFinished &&
+        _progress!.studied(unitId) &&
+        _store.isCurrent) {
+      await YeopjeonService.recoverConfirmedLearningRewards();
+      await _refreshChestReceipt();
+    }
+    return saved;
   }
 
   void _next() {
@@ -277,12 +310,33 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
     }
   }
 
-  Future<void> _visit(String route) async {
+  Future<void> _visit(String route, {Object? arguments}) async {
     // The pushed route can change the current lesson or account.
-    await Navigator.of(context).pushNamed(route);
+    await Navigator.of(context).pushNamed(route, arguments: arguments);
     if (mounted) {
       await _load();
     }
+  }
+
+  ({String route, Object arguments})? get _dailyPractice {
+    final progress = _progress;
+    final plan = progress?.dailyPlan;
+    if (_optional || plan == null) return null;
+    return switch (plan.practice) {
+      'wordChain' when Storage.lastWordChainWinDay != plan.day => (
+        route: '/kkeunmari',
+        arguments: CourseActivityMode.free,
+      ),
+      'dailyChallenge' when Storage.dailyChallengeLastDone != plan.day => (
+        route: '/daily',
+        arguments: CourseActivityMode.free,
+      ),
+      final id
+          when progress!.gameUnitIds.contains(id) &&
+              !progress.practicedToday(id) =>
+        (route: '/course/practice', arguments: id),
+      _ => null,
+    };
   }
 
   @override
@@ -449,7 +503,8 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
             speak: widget.speak,
           ),
           CourseAllocatedVocabulary(unit: unit),
-          if (unit.objectivePractice.isNotEmpty) CourseObjectivePractice(unit: unit, speak: widget.speak),
+          if (unit.objectivePractice.isNotEmpty)
+            CourseObjectivePractice(unit: unit, speak: widget.speak),
           const SizedBox(height: Spacing.content),
           SoriButton.filled(
             onTap: _saving ? null : _startUnit,
@@ -542,6 +597,22 @@ class _CourseStudyScreenState extends State<CourseStudyScreen> {
                 ? t.hangulStartChooseLesson
                 : t.courseStudyStartNext,
           ),
+          if (_dailyPractice case final practice?)
+            SoriButton.outlined(
+              label: t.homeTodayReviewAction,
+              onTap: () =>
+                  _visit(practice.route, arguments: practice.arguments),
+            ),
+          if (!_optional &&
+              (_hasWorkbookCoins ||
+                  DecorationRewardService.openableBoxCount() > 0))
+            SoriButton.outlined(
+              label: t.najeonChestOpen,
+              onTap: () async {
+                await Navigator.of(context).pushNamed('/bojagi');
+                await _refreshChestReceipt();
+              },
+            ),
           if (!_isGate && _canPlay(_unit!)) ...[
             if (_unit!.sentenceGame.isNotEmpty) _gameButton(_unit!),
             if (_unit!.clozeGame.isNotEmpty)
@@ -731,7 +802,9 @@ class _StoryAssemblyState extends State<_StoryAssembly> {
         Text(t.courseStudyAssemble, style: style.h1),
         const SizedBox(height: Spacing.md),
         Text(
-          story.assembly.pick(Localizations.localeOf(context).languageCode),
+          story
+              .assemblyPrompt(_placed)
+              .pick(Localizations.localeOf(context).languageCode),
           style: style.body,
         ),
         const SizedBox(height: Spacing.content),

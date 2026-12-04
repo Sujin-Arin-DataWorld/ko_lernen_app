@@ -1069,7 +1069,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-은들 문장 만들기",
@@ -1101,7 +1101,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이제 와서 후회한들 이미 버린 자료가 돌아오겠습니까?"
+              "이제 와서 후회한들 이미 버린 자료가 돌아오겠습니까?",
+              "이미 버린 자료가 이제 와서 후회한들 돌아오겠습니까?"
             ],
             "rejectedAnswers": [
               "지금 후회하면 자료가 반드시 돌아옵니다."
@@ -1129,7 +1130,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "사람이 더 모인들 근거 없는 주장이 사실이 되겠습니까?"
+              "사람이 더 모인들 근거 없는 주장이 사실이 되겠습니까?",
+              "사람이 더 모인들 근거 없는 주장이 참이 되겠습니까?"
             ],
             "rejectedAnswers": [
               "사람이 많으므로 근거 없는 주장도 사실입니다."
@@ -1153,7 +1155,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-을망정 문장 만들기",
@@ -1185,7 +1187,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "손해를 볼망정 확인한 사실만 말하겠습니다."
+              "손해를 볼망정 확인한 사실만 말하겠습니다.",
+              "제가 손해를 볼망정 확인한 사실만 말하겠습니다."
             ],
             "rejectedAnswers": [
               "손해를 보더라도 모두가 제 말을 따라야 합니다."
@@ -1213,7 +1216,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "일정이 늦어질망정 동의 없이 자료를 쓰지는 않겠습니다."
+              "일정이 늦어질망정 동의 없이 자료를 쓰지는 않겠습니다.",
+              "일정이 늦어질망정 동의 없이 자료를 사용하지는 않겠습니다."
             ],
             "rejectedAnswers": [
               "일정이 늦어지면 동의 없이 자료를 쓰겠습니다."
@@ -1237,7 +1241,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는 한이 있어도 문장 만들기",
@@ -1269,7 +1273,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "시간이 더 드는 한이 있어도 근거를 확인하겠습니다."
+              "시간이 더 드는 한이 있어도 근거를 확인하겠습니다.",
+              "시간이 더 드는 한이 있어도 근거는 확인하겠습니다."
             ],
             "rejectedAnswers": [
               "모든 동료는 무제한으로 시간을 더 써야 합니다."
@@ -1297,7 +1302,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "다시 쓰는 한이 있어도 출처를 바로잡겠습니다."
+              "다시 쓰는 한이 있어도 출처를 바로잡겠습니다.",
+              "다시 쓰는 한이 있어도 출처는 바로잡겠습니다."
             ],
             "rejectedAnswers": [
               "다른 사람이 반드시 다시 써야 합니다."
@@ -1321,75 +1327,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-기로서니 문장 만들기",
-        "en": "-기로서니: write a sentence",
-        "de": "-기로서니: einen Satz bilden"
+        "ko": "-기로서니 · 오늘 쓰는 말로 바꾸기",
+        "en": "-기로서니 · Rephrase in modern Korean",
+        "de": "-기로서니 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "앞 사정을 인정해도 뒤 행동은 정당화되지 않는다는 질책이에요. 동등한 동료에게는 강도가 부담이 될 수 있어 행동 근거를 직접 설명하며 수리합니다.",
-        "en": "Reproach an action as unjustified despite conceding the circumstances. With an equal peer, repair excessive force by explaining the action and grounds directly.",
-        "de": "Weise eine Handlung trotz zugestandener Umstände als ungerechtfertigt zurück. Gegenüber Gleichgestellten repariere übermäßige Schärfe durch konkrete Handlung und Begründung."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "아무리 바쁘기로서니 확인도 없이 단정해서야 되겠습니까?"
+        "아무리 바빠도 확인 없이 단정하면 안 돼요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "인용된 질책 재현 / 아무리 바쁘다 / 미확인 단정 정당화 거절 / 바쁘기로서니",
+        "sourceKo": "비교할 표현: “아무리 바쁘기로서니 확인도 없이 단정해서야 되겠습니까?”\n인용된 질책의 뜻을 동료에게 전하세요. 상대를 몰아세우지 않으면서 지켜야 할 점을 해요체로 말하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "아무리 바쁘기로서니 확인도 없이 단정해서야 되겠습니까?"
+              "아무리 바빠도 확인 없이 단정하면 안 돼요.",
+              "바쁘더라도 단정하기 전에 확인해야 해요."
             ],
             "rejectedAnswers": [
-              "바쁘면 확인 없이 단정해도 됩니다."
+              "바쁘면 확인하지 않아도 돼요."
             ],
             "explanation": {
-              "ko": "예: 아무리 바쁘기로서니 확인도 없이 단정해서야 되겠습니까? 의미가 다른 예: 바쁘면 확인 없이 단정해도 됩니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 아무리 바쁘기로서니 확인도 없이 단정해서야 되겠습니까? Meaning or register error: 바쁘면 확인 없이 단정해도 됩니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 아무리 바쁘기로서니 확인도 없이 단정해서야 되겠습니까? Fehler bei Bedeutung oder Register: 바쁘면 확인 없이 단정해도 됩니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “아무리 바빠도 확인 없이 단정하면 안 돼요.”",
+              "en": "One possible answer is “아무리 바빠도 확인 없이 단정하면 안 돼요.”",
+              "de": "Eine mögliche Antwort lautet „아무리 바빠도 확인 없이 단정하면 안 돼요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "인용된 질책 재현 / 아무리 비용 들다 / 동의 생략 정당화 거절 / 들기로서니",
+        "sourceKo": "비교할 표현: “아무리 비용이 들기로서니 동의를 생략해서야 되겠습니까?”\n인용된 질책의 뜻을 동료에게 전하세요. 상대를 몰아세우지 않으면서 지켜야 할 점을 해요체로 말하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "아무리 비용이 들기로서니 동의를 생략해서야 되겠습니까?"
+              "비용이 많이 들어도 동의는 받아야 해요.",
+              "비용이 들더라도 동의를 생략하면 안 돼요."
             ],
             "rejectedAnswers": [
-              "비용이 들면 동의를 생략해도 됩니다."
+              "비용이 많이 들면 동의를 안 받아도 돼요."
             ],
             "explanation": {
-              "ko": "예: 아무리 비용이 들기로서니 동의를 생략해서야 되겠습니까? 의미가 다른 예: 비용이 들면 동의를 생략해도 됩니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 아무리 비용이 들기로서니 동의를 생략해서야 되겠습니까? Meaning or register error: 비용이 들면 동의를 생략해도 됩니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 아무리 비용이 들기로서니 동의를 생략해서야 되겠습니까? Fehler bei Bedeutung oder Register: 비용이 들면 동의를 생략해도 됩니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “비용이 많이 들어도 동의는 받아야 해요.”",
+              "en": "One possible answer is “비용이 많이 들어도 동의는 받아야 해요.”",
+              "de": "Eine mögliche Antwort lautet „비용이 많이 들어도 동의는 받아야 해요.“"
             }
           }
         ]
@@ -1405,7 +1413,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는다고1 문장 만들기",
@@ -1437,7 +1445,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "분위기를 풀어 준다고 한 말이 도리어 상처가 되었다."
+              "분위기를 풀어 준다고 한 말이 도리어 상처가 되었다.",
+              "분위기를 풀어 준다고 한 말이 도리어 상대에게 상처가 되었다."
             ],
             "rejectedAnswers": [
               "상처를 주려고 한 말이 계획대로 상처가 되었다."
@@ -1465,7 +1474,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "부담을 덜어 준다고 일을 대신 정한 것이 선택권을 줄였다."
+              "부담을 덜어 준다고 일을 대신 정한 것이 선택권을 줄였다.",
+              "부담을 덜어 준다고 대신 일을 정한 것이 선택권을 줄였다."
             ],
             "rejectedAnswers": [
               "선택권을 줄이려고 일을 대신 정했다."
@@ -1489,7 +1499,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-자면1 문장 만들기",
@@ -1521,7 +1531,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "차이를 제대로 설명하자면 맥락부터 살펴야 합니다."
+              "차이를 제대로 설명하자면 맥락부터 살펴야 합니다.",
+              "차이를 제대로 설명하자면 먼저 맥락을 살펴야 합니다."
             ],
             "rejectedAnswers": [
               "차이 설명을 모두 마쳤습니다."
@@ -1549,7 +1560,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "접점을 찾자면 각자의 거절 이유를 먼저 들어야 합니다."
+              "접점을 찾자면 각자의 거절 이유를 먼저 들어야 합니다.",
+              "접점을 찾자면 먼저 각자의 거절 이유를 들어야 합니다."
             ],
             "rejectedAnswers": [
               "모두의 거절 이유는 같습니다."
@@ -1573,7 +1585,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-자니3 문장 만들기",
@@ -1605,7 +1617,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그대로 두자니 문제가 커질 것 같았습니다. 아직 정하지 않았습니다."
+              "그대로 두자니 문제가 커질 것 같았습니다. 아직 정하지 않았습니다.",
+              "그대로 두자니 문제가 커질 것 같았습니다. 아직 결정하지 않았습니다."
             ],
             "rejectedAnswers": [
               "그대로 두어 문제가 이미 커졌습니다."
@@ -1633,7 +1646,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "지금 취소하자니 신청자에게 불편을 줄까 걱정됩니다."
+              "지금 취소하자니 신청자에게 불편을 줄까 걱정됩니다.",
+              "지금 취소하자니 신청자들이 불편할까 걱정됩니다."
             ],
             "rejectedAnswers": [
               "지금 취소하기로 확정했습니다."
@@ -1657,75 +1671,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-으려도 문장 만들기",
-        "en": "-으려도: write a sentence",
-        "de": "-으려도: einen Satz bilden"
+        "ko": "-으려도 · 오늘 쓰는 말로 바꾸기",
+        "en": "-으려도 · Rephrase in modern Korean",
+        "de": "-으려도 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "하려는 의도에도 장애 때문에 실행할 수 없음을 말해요. 의도 부재나 자발적 거절로 바꾸지 않아요.",
-        "en": "An obstacle prevents an intended action; do not turn this into lack of intent or voluntary refusal.",
-        "de": "Ein Hindernis verhindert beabsichtigtes Handeln; mache daraus weder fehlende Absicht noch freiwillige Weigerung."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "다시 설명하려도 발언 기회가 주어지지 않았습니다."
+        "다시 설명하려고 했는데 말할 기회가 없었어요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "재설명 의도 / 발언 기회 없음 / 설명하려도",
+        "sourceKo": "비교할 표현: “다시 설명하려도 발언 기회가 주어지지 않았습니다.”\n하려고 했던 일과 가로막은 사정을 동료에게 해요체로 설명하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "다시 설명하려도 발언 기회가 주어지지 않았습니다."
+              "다시 설명하려고 했는데 말할 기회가 없었어요.",
+              "다시 설명하고 싶었지만 발언할 기회가 없었어요."
             ],
             "rejectedAnswers": [
-              "설명할 기회가 있었지만 하기 싫었습니다."
+              "다시 설명할 기회가 있었는데 그냥 넘어갔어요."
             ],
             "explanation": {
-              "ko": "예: 다시 설명하려도 발언 기회가 주어지지 않았습니다. 의미가 다른 예: 설명할 기회가 있었지만 하기 싫었습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 다시 설명하려도 발언 기회가 주어지지 않았습니다. Meaning or register error: 설명할 기회가 있었지만 하기 싫었습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 다시 설명하려도 발언 기회가 주어지지 않았습니다. Fehler bei Bedeutung oder Register: 설명할 기회가 있었지만 하기 싫었습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “다시 설명하려고 했는데 말할 기회가 없었어요.”",
+              "en": "One possible answer is “다시 설명하려고 했는데 말할 기회가 없었어요.”",
+              "de": "Eine mögliche Antwort lautet „다시 설명하려고 했는데 말할 기회가 없었어요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "자료 확인 의도 / 원본 접근 불가 / 확인하려도",
+        "sourceKo": "비교할 표현: “자료를 확인하려도 원본에 접근할 수 없었습니다.”\n하려고 했던 일과 가로막은 사정을 동료에게 해요체로 설명하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "자료를 확인하려도 원본에 접근할 수 없었습니다."
+              "자료를 확인하려고 했는데 원본을 볼 수 없었어요.",
+              "자료를 확인하고 싶었지만 원본에 접근할 수 없었어요."
             ],
             "rejectedAnswers": [
-              "자료 원본을 모두 확인했습니다."
+              "원본을 볼 수 있었지만 자료를 확인하지 않았어요."
             ],
             "explanation": {
-              "ko": "예: 자료를 확인하려도 원본에 접근할 수 없었습니다. 의미가 다른 예: 자료 원본을 모두 확인했습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 자료를 확인하려도 원본에 접근할 수 없었습니다. Meaning or register error: 자료 원본을 모두 확인했습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 자료를 확인하려도 원본에 접근할 수 없었습니다. Fehler bei Bedeutung oder Register: 자료 원본을 모두 확인했습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “자료를 확인하려고 했는데 원본을 볼 수 없었어요.”",
+              "en": "One possible answer is “자료를 확인하려고 했는데 원본을 볼 수 없었어요.”",
+              "de": "Eine mögliche Antwort lautet „자료를 확인하려고 했는데 원본을 볼 수 없었어요.“"
             }
           }
         ]
@@ -1741,75 +1757,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-을라치면 문장 만들기",
-        "en": "-을라치면: write a sentence",
-        "de": "-을라치면: einen Satz bilden"
+        "ko": "-을라치면 · 오늘 쓰는 말로 바꾸기",
+        "en": "-을라치면 · Rephrase in modern Korean",
+        "de": "-을라치면 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "어떤 행동을 시작하려 할 때 생기는 반복적 방해를 서술해요. 서술된 장면의 경향을 모든 미래 사건으로 확대하지 않습니다.",
-        "en": "Describe recurrent interruption when an action is about to begin, without generalising the narrated pattern to all future events.",
-        "de": "Beschreibe wiederkehrende Störungen beim Handlungsansatz, ohne das erzählte Muster auf jede Zukunftssituation zu übertragen."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "그날 설명을 시작할라치면 누군가 말을 끊었습니다."
+        "그날은 설명을 시작하려고 할 때마다 누가 말을 끊었어요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "그날 설명 시작 시 반복 말 끊김 / 시작할라치면",
+        "sourceKo": "비교할 표현: “그날 설명을 시작할라치면 누군가 말을 끊었습니다.”\n시도할 때마다 생겼던 일을 동료에게 해요체로 설명하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그날 설명을 시작할라치면 누군가 말을 끊었습니다."
+              "그날은 설명을 시작하려고 할 때마다 누가 말을 끊었어요.",
+              "그날 제가 설명을 시작할 때마다 누군가 말을 끊었어요."
             ],
             "rejectedAnswers": [
-              "앞으로 모든 설명은 반드시 중단됩니다."
+              "그날은 아무도 제 말을 끊지 않았어요."
             ],
             "explanation": {
-              "ko": "예: 그날 설명을 시작할라치면 누군가 말을 끊었습니다. 의미가 다른 예: 앞으로 모든 설명은 반드시 중단됩니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그날 설명을 시작할라치면 누군가 말을 끊었습니다. Meaning or register error: 앞으로 모든 설명은 반드시 중단됩니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그날 설명을 시작할라치면 누군가 말을 끊었습니다. Fehler bei Bedeutung oder Register: 앞으로 모든 설명은 반드시 중단됩니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “그날은 설명을 시작하려고 할 때마다 누가 말을 끊었어요.”",
+              "en": "One possible answer is “그날은 설명을 시작하려고 할 때마다 누가 말을 끊었어요.”",
+              "de": "Eine mögliche Antwort lautet „그날은 설명을 시작하려고 할 때마다 누가 말을 끊었어요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "그날 질문 시도 / 시간 종료 발언 반복 / 꺼낼라치면",
+        "sourceKo": "비교할 표현: “그날 질문을 꺼낼라치면 시간이 끝났다는 말이 나왔습니다.”\n시도할 때마다 생겼던 일을 동료에게 해요체로 설명하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그날 질문을 꺼낼라치면 시간이 끝났다는 말이 나왔습니다."
+              "그날은 질문을 꺼내려고 할 때마다 시간이 다 됐다는 말이 나왔어요.",
+              "그날 제가 질문하려고 할 때마다 시간이 끝났다고 했어요."
             ],
             "rejectedAnswers": [
-              "그날 모든 질문에 충분한 답을 받았습니다."
+              "그날 질문할 시간은 충분했어요."
             ],
             "explanation": {
-              "ko": "예: 그날 질문을 꺼낼라치면 시간이 끝났다는 말이 나왔습니다. 의미가 다른 예: 그날 모든 질문에 충분한 답을 받았습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그날 질문을 꺼낼라치면 시간이 끝났다는 말이 나왔습니다. Meaning or register error: 그날 모든 질문에 충분한 답을 받았습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그날 질문을 꺼낼라치면 시간이 끝났다는 말이 나왔습니다. Fehler bei Bedeutung oder Register: 그날 모든 질문에 충분한 답을 받았습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “그날은 질문을 꺼내려고 할 때마다 시간이 다 됐다는 말이 나왔어요.”",
+              "en": "One possible answer is “그날은 질문을 꺼내려고 할 때마다 시간이 다 됐다는 말이 나왔어요.”",
+              "de": "Eine mögliche Antwort lautet „그날은 질문을 꺼내려고 할 때마다 시간이 다 됐다는 말이 나왔어요.“"
             }
           }
         ]
@@ -1825,7 +1843,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-을 바에 문장 만들기",
@@ -1857,7 +1875,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이대로 포기할 바에 차라리 다시 확인하겠습니다."
+              "이대로 포기할 바에 차라리 다시 확인하겠습니다.",
+              "그대로 포기할 바에 차라리 다시 확인하겠습니다."
             ],
             "rejectedAnswers": [
               "지금 그대로 포기하겠습니다."
@@ -1885,7 +1904,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "출처를 지울 바에 차라리 문장을 줄이겠습니다."
+              "출처를 지울 바에 차라리 문장을 줄이겠습니다.",
+              "출처를 지울 바에 차라리 문장의 길이를 줄이겠습니다."
             ],
             "rejectedAnswers": [
               "문장을 유지하고 출처를 지우겠습니다."
@@ -1909,7 +1929,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-더라도 문장 만들기",
@@ -1941,7 +1961,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "결과가 달라지더라도 확인한 근거는 공개하겠습니다. 식별 정보는 제외합니다."
+              "결과가 달라지더라도 확인한 근거는 공개하겠습니다. 식별 정보는 제외합니다.",
+              "결과가 달라지더라도 확인한 근거를 공개하겠습니다. 식별 정보는 제외합니다."
             ],
             "rejectedAnswers": [
               "결과가 달라지면 식별 정보까지 공개하겠습니다."
@@ -1969,7 +1990,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "일정이 늦어지더라도 자료 사용 동의는 확인하겠습니다."
+              "일정이 늦어지더라도 자료 사용 동의는 확인하겠습니다.",
+              "일정이 늦어지더라도 자료 사용에 대한 동의는 확인하겠습니다."
             ],
             "rejectedAnswers": [
               "일정이 늦어지면 동의 확인을 생략하겠습니다."

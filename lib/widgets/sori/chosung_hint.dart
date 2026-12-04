@@ -87,6 +87,27 @@ class ChosungHintPlan {
   /// 사용자가 고른 모드가 정답을 노출해서 강등됐는가?
   bool get wasDowngraded => requestedMode != effectiveMode;
 
+  /// Whether this spelling fits exactly the slots and letters on screen.
+  bool fits(String candidate) {
+    final runes = candidate.runes.toList();
+    if (runes.length != units.length) return false;
+    for (var i = 0; i < units.length; i++) {
+      final unit = units[i];
+      if (unit is ChosungHintLiteral) {
+        if (unit.text != String.fromCharCode(runes[i])) return false;
+      } else if (unit is ChosungHintSyllable) {
+        final parts = decomposeHangulSyllable(runes[i]);
+        if (parts == null ||
+            parts.$1 != unit.chosung ||
+            (unit.revealJungsung && parts.$2 != unit.jungsung) ||
+            parts.$3.isNotEmpty != unit.hasJongsung) {
+          return false;
+        }
+      }
+    }
+    return true;
+  }
+
   /// **이 계획대로 그리면 정답이 통째로 드러나는가?**
   ///
   /// 한글 음절이 하나도 없으면(= 보여줄 게 리터럴뿐이면) 판정 대상이 아니다.
@@ -280,9 +301,8 @@ class _Slot extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final tt = SoriTextTheme.of(context);
-    final textScaler = MediaQuery.textScalerOf(
-      context,
-    ).clamp(maxScaleFactor: 1.3);
+    final textScaler = MediaQuery.textScalerOf(context)
+        .clamp(maxScaleFactor: 1.3);
     if (filled) {
       return Container(
         width: _slotSize.width,

@@ -3,16 +3,16 @@
   "reviews": [
     {
       "taskId": "KP02:grammar:01",
-      "sha256": "786cf75573de75a83f50832127aee7ad86b8b6dc2ecafc5326956479e7a63de5",
+      "sha256": "7a97b559466189e9195f1badb0a1052b4eee8fb23dc7f22450787282c6cc80e4",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO meaning and EN/DE explanation reviewed for time/destination. Different practice/evaluation sentences; recognition only, no productive mastery claim. Astra holdout review: study examples now contain only this task’s already-reviewed practice source; assessment text and key, KO/EN/DE teaching and rubric are unchanged. Content revision advanced; prior evidence remains history."
+      "note": "KO meaning and EN/DE explanation reviewed for time/destination. Different practice/evaluation sentences; recognition only, no productive mastery claim. Astra holdout review: study examples now contain only this task’s already-reviewed practice source; assessment text and key, KO/EN/DE teaching and rubric are unchanged. Content revision advanced; prior evidence remains history. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP02:grammar:02",
@@ -55,16 +55,16 @@
     },
     {
       "taskId": "KP02:grammar:05",
-      "sha256": "ccac9d1e3e190519a975930bf06cd6befbf25669b21e3e3b3f113c33877168ec",
+      "sha256": "d4cd72c02e717df2918a4c79b20c2d4346a3ded9fce6865b11db39c4b5cc6fc0",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO meaning and EN/DE explanation reviewed for transport. Different practice/evaluation sentences; recognition only, no productive mastery claim. Astra holdout review: study examples now contain only this task’s already-reviewed practice source; assessment text and key, KO/EN/DE teaching and rubric are unchanged. Content revision advanced; prior evidence remains history."
+      "note": "KO meaning and EN/DE explanation reviewed for transport. Different practice/evaluation sentences; recognition only, no productive mastery claim. Astra holdout review: study examples now contain only this task’s already-reviewed practice source; assessment text and key, KO/EN/DE teaching and rubric are unchanged. Content revision advanced; prior evidence remains history. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP02:grammar:06",
@@ -172,16 +172,16 @@
     },
     {
       "taskId": "KP02:writing:01",
-      "sha256": "ecfc1dd32a06dbed077838c91ed8db9d3a73e4e36ae3f6375a319b704462ed9e",
+      "sha256": "6e40e0eeda8332c631db7a760a564d79f27773d43bdeb907422db5e33d795ddf",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "Checked current position 에 있어요 and arrival times three/five. Bounded alternatives only; unfamiliar wording stays unscored."
+      "note": "Checked current position 에 있어요 and arrival times three/five. Bounded alternatives only; unfamiliar wording stays unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP02:speaking:01",
@@ -302,16 +302,16 @@
     },
     {
       "taskId": "KP02:production:06",
-      "sha256": "1d334bb1a290616bb2cbbea576ea7eb110478b8b6a564a10e02dab571f994bec",
+      "sha256": "d97d8622a0bdedd5babce43662cdb320c8601c46ab4f1abd7ad27aec5e5d6d74",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and independent practice/assessment reviewed: completed yesterday, not tomorrow. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and independent practice/assessment reviewed: completed yesterday, not tomorrow. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP02:production:07",
@@ -328,16 +328,16 @@
     },
     {
       "taskId": "KP02:production:08",
-      "sha256": "948c8b8956410704abc0f7a61f08e9836b3ad916e3eac22e9e468b663d5d4a43",
+      "sha256": "18a7d9c3ac85eefe139b035b5f68f87282ca5d44e7d2bdde61fc92c934096e8f",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and independent practice/assessment reviewed: explicit negative statement. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and independent practice/assessment reviewed: explicit negative statement. Bounded sentence only; unlisted appropriate wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP02:production:09",

@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:crypto/crypto.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:ko_lernen_app/models/course_study_catalog.dart';
 
 /// 번들에 들어가는데 아무도 안 부르는 에셋을 잡는 **전 폴더** 가드.
 /// (2026-08-07 신설 — docs/ASSET_INVENTORY_2026-08-06.md §"가드 사각지대")
@@ -25,9 +26,6 @@ void main() {
   /// 하고, 없으면 그 폴더를 렌더하는 코드가 사라졌다는 뜻이라 테스트가 깨진다.
   /// 면제 폴더를 늘릴 때는 반드시 근거 문자열을 함께 적을 것.
   const dynamicDirs = <String, String>{
-    // Both seal levels and languages load their actual atlases and titles in
-    // level_seal_celebration_test, which checks the whole directory for orphans.
-    'assets/illustrations/milestones/': r"'seal-$level-$i'",
     // IlDuR16ArtCatalog validates the content-addressed paths; ildu_r16_art_test
     // verifies every referenced image's SHA and the complete file set.
     'assets/illustrations/ildu_r16/': 'assets/illustrations/ildu_r16/',
@@ -212,6 +210,30 @@ void main() {
   });
 
   test('번들에 들어가는 모든 에셋을 lib/ 가 부른다', () {
+    final catalog = CourseStudyCatalog.fromJson(
+      jsonDecode(File(CourseStudyCatalog.assetPath).readAsStringSync())
+          as Map<String, dynamic>,
+      (jsonDecode(File(CourseStudyCatalog.storyPath).readAsStringSync())
+              as Map<String, dynamic>)['introduction']
+          as Map<String, dynamic>,
+    );
+    final courseVisuals = {
+      for (final level in catalog.levels)
+        for (final item in [
+          ...level.gate.items,
+          for (final unit in level.units) ...[
+            ...unit.items,
+            ...unit.objectivePractice,
+          ],
+        ])
+          ...[item.sourceImage, item.sourceAnimation].whereType<String>(),
+    };
+    expect(libSource, contains(CourseStudyCatalog.assetPath));
+    for (final path in courseVisuals) {
+      expect(File(path).existsSync(), isTrue, reason: path);
+      expect(assetDirs, contains(path.substring(0, path.lastIndexOf('/') + 1)));
+    }
+
     final orphans = <String>[];
 
     for (final dir in assetDirs) {
@@ -224,6 +246,7 @@ void main() {
         if (name.startsWith('.')) continue; // .gitkeep 등
         if (testOnlyAssets.containsKey('$dir$name')) continue;
         if (dynamicAssets.containsKey('$dir$name')) continue;
+        if (courseVisuals.contains('$dir$name')) continue;
 
         final stem = name.contains('.')
             ? name.substring(0, name.lastIndexOf('.'))
