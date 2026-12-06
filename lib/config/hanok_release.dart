@@ -8,6 +8,8 @@ const showUnfinishedHanok = bool.fromEnvironment(
 bool isUnfinishedHanokRoute(String route) {
   final path = Uri.tryParse(route)?.path ?? route;
   return path == '/hanok' ||
+      path == '/hanok/overview' ||
+      path == '/hanok/sarangbang-overview' ||
       path == '/hanok/anbang' ||
       path == '/hanok/daecheong' ||
       path == '/hanok/construction' ||

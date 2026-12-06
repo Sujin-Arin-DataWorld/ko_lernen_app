@@ -9,6 +9,8 @@ import 'package:ko_lernen_app/screens/practice_hub_screen.dart';
 import 'package:ko_lernen_app/services/storage_service.dart';
 import 'package:ko_lernen_app/theme.dart';
 
+import 'support/sori_stage_pump.dart';
+
 void main() {
   setUp(() async {
     Storage.resetForTesting();
@@ -109,10 +111,10 @@ void main() {
       ),
     );
 
-    // Phase 4: Sori Stage shell — DE 로케일 탭 라벨 (soriStageNavLearn).
-    // 79ae4a0 직후 'Learn' 리터럴로 남아 있던 죽은 기대값 수리 (2026-08-14).
-    final t = await AppL10n.delegate.load(const Locale('de'));
-    expect(find.text(t.soriStageNavLearn), findsWidgets);
+    final tab = find.byKey(const ValueKey('five-tab-nav-1'));
+    await pumpUntilFound(tester, tab);
+    expect(tab, findsOneWidget);
+    expect(tester.getSemantics(tab).label, contains('Lernen'));
     await tester.pump(const Duration(seconds: 1));
   });
 

@@ -5,8 +5,7 @@ import 'package:ko_lernen_app/screens/app_shell.dart';
 import 'package:ko_lernen_app/services/course_progress_service.dart';
 import 'package:ko_lernen_app/services/learning_journey.dart';
 import 'package:ko_lernen_app/services/storage_service.dart';
-import 'package:ko_lernen_app/widgets/sori/approved_chrome_assets.dart';
-import 'package:ko_lernen_app/widgets/sori/settings_button.dart';
+import 'package:ko_lernen_app/widgets/five_tab_artwork.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'support/sori_stage_pump.dart';
@@ -55,30 +54,26 @@ void main() {
         ),
       );
       await pumpSoriStage(tester);
-      const tabs = ['Today', 'Learn', 'Games', 'Hanok', 'Gye'];
+      await pumpUntilFound(
+        tester,
+        find.byKey(const ValueKey('five-tab-nav-0')),
+      );
+      const tabs = ['Today', 'Learn', 'Games', 'Hanok', 'Rewards'];
       for (var index = 0; index < tabs.length; index++) {
         if (index > 0) {
-          await tester.tap(find.byTooltip(tabs[index]).last);
+          await tester.tap(find.byKey(ValueKey('five-tab-nav-$index')));
           await pumpSoriStage(tester);
         }
         expect(
-          tester
-              .widget<NavigationBar>(find.byType(NavigationBar))
-              .selectedIndex,
+          tester.widget<FiveTabArtwork>(find.byType(FiveTabArtwork)).tabIndex,
           index,
         );
-        final button = find.byType(SoriSettingsButton);
+        final button = find.byKey(const ValueKey('five-tab-action-settings'));
         expect(button, findsOneWidget, reason: tabs[index]);
-        final image = tester.widget<ApprovedChromeImage>(
-          find.descendant(
-            of: button,
-            matching: find.byType(ApprovedChromeImage),
-          ),
-        );
-        expect(image.asset, ApprovedChromeAssets.settings, reason: tabs[index]);
+        expect(button.hitTestable(), findsOneWidget);
         final size = tester.getSize(button);
-        expect(size.width, greaterThanOrEqualTo(48));
-        expect(size.height, greaterThanOrEqualTo(48));
+        expect(size.width, greaterThanOrEqualTo(48 - 1e-8));
+        expect(size.height, greaterThanOrEqualTo(48 - 1e-8));
         await tester.tap(button);
         await pumpSoriStage(tester);
         expect(find.text('settings destination'), findsOneWidget);
@@ -86,9 +81,7 @@ void main() {
         navigator.currentState!.pop();
         await pumpSoriStage(tester);
         expect(
-          tester
-              .widget<NavigationBar>(find.byType(NavigationBar))
-              .selectedIndex,
+          tester.widget<FiveTabArtwork>(find.byType(FiveTabArtwork)).tabIndex,
           index,
           reason: 'Returning from settings preserves ${tabs[index]}.',
         );

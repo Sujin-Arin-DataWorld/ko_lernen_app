@@ -36,7 +36,7 @@ void main() {
     }
     expect(unresolved, isEmpty);
     expect(ambiguous, isEmpty);
-    expect(registered, hasLength(94));
+    expect(registered, hasLength(96));
     expect(registered.toSet(), hasLength(registered.length));
 
     final lock = File(_lockPath).readAsStringSync();
@@ -52,7 +52,7 @@ void main() {
       r'^\| `(/[^`]*)` \|',
       multiLine: true,
     ).allMatches(routeInventory).map((match) => match.group(1)!).toList();
-    expect(documented, hasLength(94));
+    expect(documented, hasLength(96));
     expect(documented.toSet(), hasLength(documented.length));
 
     registered.sort();
@@ -111,8 +111,8 @@ void main() {
       }
     }
 
-    expect(seen, hasLength(139));
-    expect(documented, hasLength(139));
+    expect(seen, hasLength(140));
+    expect(documented, hasLength(140));
     expect(seen.difference(documented), isEmpty);
     expect(documented.difference(seen), isEmpty);
   });
@@ -164,9 +164,9 @@ void main() {
     // +7: approved game materials, measured art metrics and presentation views.
     // +2: culture-stories entry card and scenario culture card (#449).
     // Level-up seal artwork and its accessible celebration route.
-    expect(actual, hasLength(202));
+    expect(actual, hasLength(205));
     expect(actual.toSet(), hasLength(actual.length));
-    expect(listed, hasLength(202));
+    expect(listed, hasLength(205));
     expect(listed.toSet(), hasLength(listed.length));
 
     actual.sort();

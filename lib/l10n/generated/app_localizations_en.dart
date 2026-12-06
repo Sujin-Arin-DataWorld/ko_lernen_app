@@ -3424,7 +3424,7 @@ class AppL10nEn extends AppL10n {
   String get settingsUserLevelChange => 'Change level';
 
   @override
-  String get statsXpTitle => 'Scenario progress';
+  String get statsXpTitle => 'Learning points (XP)';
 
   @override
   String get statsXp => 'XP';
@@ -5133,6 +5133,21 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get profileTitle => 'Profile';
+
+  @override
+  String get profileMenuGoal => 'Learning goal';
+
+  @override
+  String get profileMenuLevel => 'Change starting level';
+
+  @override
+  String get profileMenuStats => 'Learning stats';
+
+  @override
+  String get profileMenuAccount => 'Account & group';
+
+  @override
+  String get profileNavRewards => 'Rewards';
 
   @override
   String get profileGuestName => 'Guest';
@@ -8600,6 +8615,57 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get soriStageNavGye => 'Gye';
+
+  @override
+  String get soriStageNavRewards => 'Rewards';
+
+  @override
+  String get fiveTabsPrevious => 'Previously learned';
+
+  @override
+  String get fiveTabsPreviousEmpty =>
+      'Your first practiced expression will appear here.';
+
+  @override
+  String get fiveTabsDailyTasks => 'Learning tasks';
+
+  @override
+  String get fiveTabsHanokTasks => 'Hanok tasks';
+
+  @override
+  String get fiveTabsOwned => 'In your collection';
+
+  @override
+  String get fiveTabsExample => 'Practice example';
+
+  @override
+  String get fiveTabsHearingQuestion => 'What do you hear?';
+
+  @override
+  String get fiveTabsAllScenarios => 'Browse scenarios';
+
+  @override
+  String get fiveTabsAllListening => 'Browse listening activities';
+
+  @override
+  String get fiveTabsFirstUnit => 'First new lesson';
+
+  @override
+  String get fiveTabsSecondUnit => 'Second new lesson';
+
+  @override
+  String get fiveTabsCredited => 'Credited';
+
+  @override
+  String get fiveTabsPending => 'Pending';
+
+  @override
+  String get fiveTabsChoosePack => 'Choose a word pack';
+
+  @override
+  String fiveTabsNeedWords(int count) {
+    return 'For this activity, choose a pack with at least $count words.';
+  }
 
   @override
   String get soriStageProfileTooltip => 'Profile';
