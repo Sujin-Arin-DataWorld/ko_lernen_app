@@ -117,6 +117,8 @@ void main() {
           .where((f) => f.path.endsWith('.dart'))
           .map((f) => f.readAsStringSync()),
       File('assets/spielprofil/layout.json').readAsStringSync(),
+      File('assets/five_tabs/scenes.json').readAsStringSync(),
+      File('assets/five_tabs/globe/atlas.json').readAsStringSync(),
       File(
         'assets/illustrations/concept_c/approved_20261018/figma-assets.json',
       ).readAsStringSync(),

@@ -1,0 +1,2064 @@
+{
+  "schema": 1,
+  "sourceRevision": "30720e48af4259f16b83f889cfb9c0c5ca34cdfd",
+  "fileKey": "UIo8goMJ4TU1VrC6uJ3iVO",
+  "pageId": "333:347",
+  "startingFrame": "339:431",
+  "responsiveLevelFrames": {
+    "320x568": { "lernen-1": "361:431", "spiele-1": "361:522" },
+    "430x932": { "lernen-1": "361:617", "spiele-1": "361:708" }
+  },
+  "deviceFrames": [
+    [
+      {
+        "id": "350:639",
+        "name": "Mobile 320 × 568 · heute"
+      },
+      {
+        "id": "350:674",
+        "name": "Mobile 320 × 568 · lernen-1"
+      },
+      {
+        "id": "350:734",
+        "name": "Mobile 320 × 568 · spiele-1"
+      },
+      {
+        "id": "350:798",
+        "name": "Mobile 320 × 568 · hanok"
+      },
+      {
+        "id": "350:834",
+        "name": "Mobile 320 × 568 · belohnungen"
+      }
+    ],
+    [
+      {
+        "id": "350:915",
+        "name": "Mobile 430 × 932 · heute"
+      },
+      {
+        "id": "350:950",
+        "name": "Mobile 430 × 932 · lernen-1"
+      },
+      {
+        "id": "350:1010",
+        "name": "Mobile 430 × 932 · spiele-1"
+      },
+      {
+        "id": "350:1074",
+        "name": "Mobile 430 × 932 · hanok"
+      },
+      {
+        "id": "350:1110",
+        "name": "Mobile 430 × 932 · belohnungen"
+      }
+    ]
+  ],
+  "referenceCanvas": {
+    "width": 540,
+    "height": 1080
+  },
+  "frames": [
+    {
+      "key": "hanok-gye",
+      "node": "335:347",
+      "illustrations": 18,
+      "hotspots": 10,
+      "prototypeLinks": 7
+    },
+    {
+      "key": "hanok-dancheong",
+      "node": "335:359",
+      "illustrations": 21,
+      "hotspots": 11,
+      "prototypeLinks": 7
+    },
+    {
+      "key": "lernen-1",
+      "node": "338:347",
+      "illustrations": 39,
+      "hotspots": 15,
+      "prototypeLinks": 9
+    },
+    {
+      "key": "lernen-2",
+      "node": "338:398",
+      "illustrations": 34,
+      "hotspots": 15,
+      "prototypeLinks": 9
+    },
+    {
+      "key": "spiele-1",
+      "node": "338:444",
+      "illustrations": 43,
+      "hotspots": 14,
+      "prototypeLinks": 6
+    },
+    {
+      "key": "hanok",
+      "node": "338:544",
+      "illustrations": 20,
+      "hotspots": 11,
+      "prototypeLinks": 9
+    },
+    {
+      "key": "belohnungen",
+      "node": "338:653",
+      "illustrations": 33,
+      "hotspots": 10,
+      "prototypeLinks": 9
+    },
+    {
+      "key": "spiele-2",
+      "node": "338:714",
+      "illustrations": 51,
+      "hotspots": 10,
+      "prototypeLinks": 6
+    },
+    {
+      "key": "rewards-ledger-1",
+      "node": "338:785",
+      "illustrations": 17,
+      "hotspots": 12,
+      "prototypeLinks": 8
+    },
+    {
+      "key": "rewards-ledger-2",
+      "node": "338:843",
+      "illustrations": 17,
+      "hotspots": 12,
+      "prototypeLinks": 9
+    },
+    {
+      "key": "rewards-ledger-3",
+      "node": "338:901",
+      "illustrations": 17,
+      "hotspots": 12,
+      "prototypeLinks": 9
+    },
+    {
+      "key": "hanok-ledger-1",
+      "node": "338:959",
+      "illustrations": 15,
+      "hotspots": 17,
+      "prototypeLinks": 10
+    },
+    {
+      "key": "hanok-ledger-2",
+      "node": "338:1034",
+      "illustrations": 14,
+      "hotspots": 16,
+      "prototypeLinks": 11
+    },
+    {
+      "key": "hanok-ledger-3",
+      "node": "338:1104",
+      "illustrations": 14,
+      "hotspots": 16,
+      "prototypeLinks": 11
+    },
+    {
+      "key": "detail-room",
+      "node": "338:1174",
+      "illustrations": 11,
+      "hotspots": 7,
+      "prototypeLinks": 6
+    },
+    {
+      "key": "detail-market",
+      "node": "338:1195",
+      "illustrations": 14,
+      "hotspots": 9,
+      "prototypeLinks": 6
+    },
+    {
+      "key": "detail-hearing",
+      "node": "338:1221",
+      "illustrations": 15,
+      "hotspots": 10,
+      "prototypeLinks": 6
+    },
+    {
+      "key": "lernpfad-globe",
+      "node": "339:347",
+      "illustrations": 28,
+      "hotspots": 10,
+      "prototypeLinks": 9
+    },
+    {
+      "key": "lernpfad-globe-2",
+      "node": "339:389",
+      "illustrations": 28,
+      "hotspots": 10,
+      "prototypeLinks": 10
+    },
+    {
+      "key": "heute",
+      "node": "339:431",
+      "illustrations": 21,
+      "hotspots": 10,
+      "prototypeLinks": 8
+    },
+    {
+      "key": "lernpfad-globe-3",
+      "node": "339:466",
+      "illustrations": 28,
+      "hotspots": 10,
+      "prototypeLinks": 8
+    },
+    {
+      "key": "lernpfad-index",
+      "node": "339:508",
+      "illustrations": 38,
+      "hotspots": 17,
+      "prototypeLinks": 10
+    },
+    {
+      "key": "lernen-1-levels",
+      "node": "347:357",
+      "illustrations": 45,
+      "hotspots": 21,
+      "prototypeLinks": 15
+    },
+    {
+      "key": "spiele-1-levels",
+      "node": "347:450",
+      "illustrations": 49,
+      "hotspots": 20,
+      "prototypeLinks": 12
+    },
+    {
+      "key": "lernen-2-levels",
+      "node": "347:547",
+      "illustrations": 40,
+      "hotspots": 21,
+      "prototypeLinks": 15
+    }
+  ],
+  "originals": [
+    {
+      "name": "Heute / title / Heute",
+      "sha256": "a7839ad8c2ba7276634e8eef9091362051d183c8f60ea464b77a1f10d2d814c1",
+      "figmaImage": "49614b880f0296852610754b2420f8cc2f2632a0",
+      "sourceNode": "333:349"
+    },
+    {
+      "name": "Heute / action / Im Laden etwas finden",
+      "sha256": "44dc41df5b70b7a72f779762a77ebf105d6da7e7a081b4b085481d3a23961bcd",
+      "figmaImage": "e7a3b4abbc77152e97c09f1e590dbebccf068785",
+      "sourceNode": "333:350"
+    },
+    {
+      "name": "Lernen / title / Lernen",
+      "sha256": "40fb11a11ae38ef4a604517f9a2dddf2d1e5f5822db5f9c823e632f4acddd984",
+      "figmaImage": "96876c4b68227d047d0d011c62a240c0878de253",
+      "sourceNode": "333:351"
+    },
+    {
+      "name": "Lernen / content / Aussprache",
+      "sha256": "9bb290967aa5396a091fbf6dafb9438107dd04a52aacf0c77ae2d9519a5e15e0",
+      "figmaImage": "67b74725cc766626c86350321cd0b609ced20857",
+      "sourceNode": "333:352"
+    },
+    {
+      "name": "Lernen / content / Wortpakete",
+      "sha256": "ebb61ad839e7d47059efa5806c5e481bc78f72076ed32f4d870b7e7c7e16a12e",
+      "figmaImage": "a52e1fd134624489cbcb5950a8ed9a757b16c1ad",
+      "sourceNode": "333:353"
+    },
+    {
+      "name": "Lernen / content / Hören",
+      "sha256": "d2fa9280c571c45ed332c567ed8a4e21228c0836bf0caac6a099325575b9c296",
+      "figmaImage": "246fae94ddca8332fc80e7d2a278ab928ffe5606",
+      "sourceNode": "333:354"
+    },
+    {
+      "name": "Lernen / content / Grammatik",
+      "sha256": "3240a8513f3d9713f01495e5099bb8bd6acb3550c8420375a0596976f92f3cee",
+      "figmaImage": "d377b3d05725b50a21611379452af4377d01f541",
+      "sourceNode": "333:355"
+    },
+    {
+      "name": "Lernen / content / Alltagsszenen",
+      "sha256": "a0d88343e761b8dc6a23f12aefcb1fa67c539a93f9a3852c1bc71154d3f49fcf",
+      "figmaImage": "35906b704b6ee4bd794c5e79e877ec2f746bba16",
+      "sourceNode": "333:356"
+    },
+    {
+      "name": "Lernen / content / Hangul",
+      "sha256": "0d73bac52c3dc1164b2b6a3d094eb392a3fbc71def36c792c87fc09f1c8072c5",
+      "figmaImage": "ab4de34c7430cb96edb669b559752d554fa647fd",
+      "sourceNode": "333:357"
+    },
+    {
+      "name": "Lernen / content / Buchstabe des Tages",
+      "sha256": "35ee391c272005027e9c1fd874b9374ece69f04d77edd5883dbbdf1cd940d447",
+      "figmaImage": "5e47a984f229e5569740331ee92d4390fde730f1",
+      "sourceNode": "333:358"
+    },
+    {
+      "name": "Lernen / content / Wiederholen",
+      "sha256": "08244a99516727f1eaecfb50d58e4077009dc82c574241a34654fd05e8b1c77a",
+      "figmaImage": "b2c5b92d7c61bfd92143aac81e7cfaae12b15953",
+      "sourceNode": "333:359"
+    },
+    {
+      "name": "Lernen / content / Meine Wörter",
+      "sha256": "482676c68eda62fa217ad2b88b94f1292a86a259805e3376ff5bf38670f9718e",
+      "figmaImage": "6ea6884cbb88bde5dda24b007a77f48ef7806a81",
+      "sourceNode": "333:360"
+    },
+    {
+      "name": "Lernen / content / Buch fotografieren",
+      "sha256": "4d221c6d19e11a0f14bed4b3b6a573599d2093c3931e48d2daaf121ce0950dea",
+      "figmaImage": "bea29c944c19866a839b52294a513ee6b7e3dda7",
+      "sourceNode": "333:361"
+    },
+    {
+      "name": "Lernen / content / Small Talk",
+      "sha256": "6934ad8fadd7b7a4ada65ef003a739bf61ef11874abc4c8ee428cf3e6322d540",
+      "figmaImage": "4fcf8968ec12cca3efd4ac8da6144da8f72d96b4",
+      "sourceNode": "333:362"
+    },
+    {
+      "name": "Lernen / content / Nuancen & Gegenteile",
+      "sha256": "cdeacdaef5c70214b30187915067b7986623d498b7d829519b90bd91fbd9bb86",
+      "figmaImage": "e90da015a1c224ad7eea5b30d8999368b8aef667",
+      "sourceNode": "333:363"
+    },
+    {
+      "name": "Spiele / content / Silben-Rätsel",
+      "sha256": "c38538ba4dfa5edce7cd4c5df4f13eb032472386b260d75b46c977c5f71ffe8a",
+      "figmaImage": "ba283256706aa7e9ae66fce0220eefd7816caf79",
+      "sourceNode": "333:364"
+    },
+    {
+      "name": "Spiele / content / Anlaut-Quiz",
+      "sha256": "70bd625ae635ebacac1dcf5154d53298473b05c4dbb45fe4e5b4f0dfb3a71019",
+      "figmaImage": "b8d3c158282e97789ccf66379c0ee758a07061be",
+      "sourceNode": "333:365"
+    },
+    {
+      "name": "Spiele / content / Lückentext",
+      "sha256": "e1ae645d0a3207ac432e76db2525a9d5eb28c29081dd4425af4e898727064e5f",
+      "figmaImage": "83372ced51c1c0e93240929bc36b87f59fc322d3",
+      "sourceNode": "333:366"
+    },
+    {
+      "name": "Spiele / content / Satz-Arcade",
+      "sha256": "508500b07d101427239a102e108420be762e682eef6c5e10d06510768ba5a835",
+      "figmaImage": "d8f116a763cea851e73e730a41aa277035f1b6c8",
+      "sourceNode": "333:367"
+    },
+    {
+      "name": "Spiele / content / Blitz-Paare",
+      "sha256": "fd8abe1feac4d7528f15762bf4dcdcafaf964d1fd9289c052631045550bfdfaa",
+      "figmaImage": "e8816cb65bf1bdf3edb08fe6c86f2a9a1c211fe1",
+      "sourceNode": "333:368"
+    },
+    {
+      "name": "Spiele / content / Wortkette",
+      "sha256": "391663edd27ea3747ed26cb83fa2e3af0a0e40abe070713104a59246677e6015",
+      "figmaImage": "c2d20f5d2cfcaa9a44c82447b7a28ace263c8606",
+      "sourceNode": "333:369"
+    },
+    {
+      "name": "Spiele / content / Tageschallenge",
+      "sha256": "fdbdd50529da94d6960e9f0f3f8acaa152cdbab1dac9b48b0b63b6fd84f603b3",
+      "figmaImage": "fe8dc31bc911ba51418c7c1d1509a5fad57af7d7",
+      "sourceNode": "333:370"
+    },
+    {
+      "name": "Spiele / content / Eigene Wörter üben",
+      "sha256": "1be0229de07881f2e87fffdf567eaf510c602d7b933aa4fe819764df8032d36d",
+      "figmaImage": "5614eeaaf6483c9662515d287f1ddc6b46ecc6c3",
+      "sourceNode": "333:371"
+    },
+    {
+      "name": "Spiele / content / Karten lernen",
+      "sha256": "c203061ea61fffd6ef614f5a0a3228281f9edf0db19a5c50851906b0150c29a4",
+      "figmaImage": "7a7cacda4d1c473c46bcfe54919409857cb89901",
+      "sourceNode": "333:372"
+    },
+    {
+      "name": "Spiele / content / Paare finden",
+      "sha256": "b8d8ed485619e05f0467327f38d99578a1833834ac34416816d1be435f6cb0d5",
+      "figmaImage": "cce436cf24e9394c780a85a07a9364a6b06b97ef",
+      "sourceNode": "333:373"
+    },
+    {
+      "name": "Spiele / content / Schreiben",
+      "sha256": "51c436de239816fa52a5c4631c24d69f9ef89e16853c082b0635954801a6b467",
+      "figmaImage": "82a98ed639a6ece488630c79bcf60256862d7969",
+      "sourceNode": "333:374"
+    },
+    {
+      "name": "Spiele / content / Quiz",
+      "sha256": "e66df4251d9ad4576c4aec7aafcd2a7721c79ce1b8c00c0ca7ef31fad5ebd078",
+      "figmaImage": "d62a55d1aa03bd3e3b5da6a705f85c8ed96b56c6",
+      "sourceNode": "333:375"
+    },
+    {
+      "name": "Hanok / title / Mein Hanok",
+      "sha256": "c789272403e6705f195a30052619200ee15b8b863e7ec3e08781783876f40c73",
+      "figmaImage": "61f88663b4051c1523cbccaa994ba7a4e9342a37",
+      "sourceNode": "333:376"
+    },
+    {
+      "name": "Hanok / title / Gye",
+      "sha256": "2e67e47666b7e4284521e9d8586bcfcaccd741e19314b2d544048bd481156aa0",
+      "figmaImage": "9d60a797be66c100ed0be8b2597a7dc23791dc3d",
+      "sourceNode": "333:377"
+    },
+    {
+      "name": "Hanok / title / Dancheong",
+      "sha256": "24cf1b992edbbe7903536960896fb72e098cc1ddfd810add5110a10c12ef89c2",
+      "figmaImage": "a68a28555337601e3a600d24eac6faba53dbc032",
+      "sourceNode": "333:378"
+    },
+    {
+      "name": "Hanok / action / Muster",
+      "sha256": "1eb2ebb8e698a2e75b929616e657ae67e553eaf2571ffe8cfc768882c2bfa49c",
+      "figmaImage": "d35f34c999b38487ed6f1aeeb68d311211f02d15",
+      "sourceNode": "333:379"
+    },
+    {
+      "name": "Hanok / action / Kunstwerke",
+      "sha256": "b2688028421785a285e1668adb73c565e3cee4e951f00468013d9c5db9ea1243",
+      "figmaImage": "dd1a7f8e61d14b4909e34132e19bdeaf8fc0f674",
+      "sourceNode": "333:380"
+    },
+    {
+      "name": "Hanok / action / Ohne Gruppe weiterlernen",
+      "sha256": "a07d7784301cc5a5fd568df17379c2caf66251fa9300a6d6311f05c428fc6a23",
+      "figmaImage": "d8cc2141af2688af0d47c329d29e077d9c631ff9",
+      "sourceNode": "333:381"
+    },
+    {
+      "name": "Lernen / level / A1",
+      "sha256": "c220f27affa19e4f911ea210f7296235cb2d5ab6d2da14c86a443c438d4c184d",
+      "figmaImage": "80ad7deb9f2994bc8c91a116a54de64cc7d29683",
+      "sourceNode": "333:382"
+    },
+    {
+      "name": "Lernen / level / A2",
+      "sha256": "2e402cd5fd681d8453dd3c8c6ced0c26ff356414e07a516411e79b024e4e3518",
+      "figmaImage": "d98e5a70ff74a73732ea8509928bb5ed6fb86fa8",
+      "sourceNode": "333:383"
+    },
+    {
+      "name": "Lernen / level / B1",
+      "sha256": "bb8e42a635d062acdbb8bf0d4927014951ec662fb67c3c63303e4775ff2d1366",
+      "figmaImage": "83d280dbe79d6c14ab318de5ee1af400d63e1b3c",
+      "sourceNode": "333:384"
+    },
+    {
+      "name": "Lernen / level / B2",
+      "sha256": "9dfdd6d943b4397e6cac35a50cda2f564a9d83e66e3acf212bb77d9b1020f172",
+      "figmaImage": "9615a536a9a70def49b7684ebcb6706d983f5137",
+      "sourceNode": "333:385"
+    },
+    {
+      "name": "Lernen / level / C1",
+      "sha256": "422b4bca424e2bdcf4e86f7d07bd52b4d7af310b61170883525ea83f3e1f3114",
+      "figmaImage": "3eaf03427bd83b96059006c0b929dae95b840ff8",
+      "sourceNode": "333:386"
+    },
+    {
+      "name": "Lernen / level / C2",
+      "sha256": "7a7c6de4c0ef0c8a3662ceefae359a428ee910e16688637c5b8ed70c74fea48f",
+      "figmaImage": "45fcffbe05ddd09798afd7463ef11570a02e7e87",
+      "sourceNode": "333:387"
+    },
+    {
+      "name": "Belohnungen / quest / Erste neue Einheit",
+      "sha256": "b7f2f24d8e56c977d59ac119880c0e3af4d33d5895cce5e2828de5feae3d908b",
+      "figmaImage": "5714a19ca0a14f533a650a4b1905cbeac0f1bb96",
+      "sourceNode": "333:388"
+    },
+    {
+      "name": "Belohnungen / quest / Zweite neue Einheit",
+      "sha256": "99cd7eb6e4a6cc19a54c0953573d701d09a6e4c3e50ee56f41262a72d8138b7e",
+      "figmaImage": "7d20f3cfaa6eebcd836e3b6627ffb4b30b24c667",
+      "sourceNode": "333:389"
+    },
+    {
+      "name": "Belohnungen / quest / Wortkette",
+      "sha256": "43214f8d3ac3da72f23ac6236b13ed6134ff29989f8fece8facbf9edbeb7e209",
+      "figmaImage": "5d1e5fa2eaaf69b332a6b1d246a7d779fe1ac3da",
+      "sourceNode": "333:390"
+    },
+    {
+      "name": "Belohnungen / amount / +20",
+      "sha256": "6a56b1543669c3e658b9d590336cc3ff2f022b1a96b024602d6d80ec5e442ce9",
+      "figmaImage": "d9cf0658017a1a61a55dfc17f05fd0cf0eaf60ad",
+      "sourceNode": "333:391"
+    },
+    {
+      "name": "Belohnungen / amount / +10",
+      "sha256": "0d4ccd1c6ec115ce101cbfb33138f448f8e2f93123e6dbf84cdba869e59eb085",
+      "figmaImage": "2757215a362ce44476d81661762411c0a0eceeec",
+      "sourceNode": "333:392"
+    },
+    {
+      "name": "Belohnungen / title / Belohnungen",
+      "sha256": "f77741d807704dd7f829645c081a4677a000f083524205e671e72a93d712b7ad",
+      "figmaImage": "85ffa2ecd3bdd72237407f708f8ae15815b0b4ff",
+      "sourceNode": "333:393"
+    },
+    {
+      "name": "Belohnungen / quest / Aufgaben",
+      "sha256": "f717fbb8bef378f7ede560f96033120381c87d990fd9dfe34dbefd1f29c1f611",
+      "figmaImage": "656f7abb7af3046e9d70a5e1d0c7aabf0c9910db",
+      "sourceNode": "333:394"
+    },
+    {
+      "name": "Hanok / action / Dein erstes Buch wartet",
+      "sha256": "3e6859f000becbb3cbf454170236c4fcb49809755b068eb99964eeb321706a13",
+      "figmaImage": "371f02d89de8569e9e70dae6d721e58cb3d6b262",
+      "sourceNode": "333:395"
+    },
+    {
+      "name": "Hanok / action / Ein Team, ein Wochenziel",
+      "sha256": "fc0a4f348df58dbc91e39d139ca2a7502f0f6397ab1397f71c1589b024a4c617",
+      "figmaImage": "33f772d42b28ed779e74c79f315382934a708c63",
+      "sourceNode": "333:396"
+    },
+    {
+      "name": "Hanok / action / Ran an die Farben!",
+      "sha256": "553522be659aeedc49807cd3070d95ba40c49c2231002b013e5dc49b797bd6b5",
+      "figmaImage": "362a70101c1b9926b85582f844539f921cca4d2b",
+      "sourceNode": "333:397"
+    },
+    {
+      "name": "Lernen / title / Lernpfad",
+      "sha256": "207b46c083cfb4bb54fb9cf14c48363e072539bb59df6527b0ee4ce2ee24fa70",
+      "figmaImage": "d1bc6ef6085fc5fe2ecdbbd7b2dd6f3a0e048609",
+      "sourceNode": "333:398"
+    },
+    {
+      "name": "Lernen / level / 03",
+      "sha256": "1aed9b92eff3e3b2fdff575f74e8c10104e57b183f74e079f16ae8aeb9562895",
+      "figmaImage": "465d2318ae85668d0819598fede63a408dd134b8",
+      "sourceNode": "333:399"
+    },
+    {
+      "name": "Gallery",
+      "sha256": "8474f0dab343b9c11410088fc53c8c4f532af4fa4a33708dfe05b91d62bb468b",
+      "figmaImage": "c1dec0f1fc57b24ecf189601617cdddbd1809564",
+      "sourceNode": "334:348"
+    },
+    {
+      "name": "Pattern",
+      "sha256": "3933c0247b17215be97c88a59c90d155b879463c980212f07bcdc9fc8c11b9b0",
+      "figmaImage": "74e27ed31b15ca359e9278db451d0df1532707ba",
+      "sourceNode": "334:349"
+    },
+    {
+      "name": "Hanok-plate",
+      "sha256": "f2b2a54dda4d29f80089b8ad70e5dba8d4dde609fbe8149ed01cb350e40355b2",
+      "figmaImage": "067384f4f3578721e5c4999d13b0ae6b2db9514e",
+      "sourceNode": "334:350"
+    },
+    {
+      "name": "Hanok-high-resolution",
+      "sha256": "d98d344e24dc6c035643d4edb57d524674f2a7af3f92dff8e9a3bd58f6ae1efb",
+      "figmaImage": "7898b04ccaa48619ac4ca0533d7e47a9eada36c5",
+      "sourceNode": "334:351"
+    },
+    {
+      "name": "Gye-plate",
+      "sha256": "1d5f54009816774397fb86292717e267da4ab05a3176a92bf08558047040ebef",
+      "figmaImage": "84e9e2850cf9dbe662066622566298bb05feb6b7",
+      "sourceNode": "334:352"
+    },
+    {
+      "name": "Gye-high-resolution",
+      "sha256": "185e5e7dca9321efa4e638cd854b3b11a672ea6e7792ef0f454f2bdc76115106",
+      "figmaImage": "769eb32ecc8335b3366bdaeb468c8b510d0c5c9c",
+      "sourceNode": "334:353"
+    },
+    {
+      "name": "Dancheong-plate",
+      "sha256": "581a598cf740a94ba5b4df3f54f45591e8650c7ba1e7a98f88698abfc84ee220",
+      "figmaImage": "e410b3965b78aa188a10b151ad910b44e27180a8",
+      "sourceNode": "334:354"
+    },
+    {
+      "name": "Dancheong-high-resolution",
+      "sha256": "bea2b4a7823d3ee59c986343f378c77f758082213572f0b77a44d8362c8ab15d",
+      "figmaImage": "8cf5c0b0d900225922ab2cd3a1aa8ea8f7d71505",
+      "sourceNode": "334:355"
+    },
+    {
+      "name": "shared-background",
+      "sha256": "3840212a1acef56bb11d4643122e7955c54a3dacf1e9d956f2bb2d320370b971",
+      "figmaImage": "8b0c9c217dbf70b8a95feb75cdba267bdb0105b7",
+      "sourceNode": "336:348"
+    },
+    {
+      "name": "shared-cloud",
+      "sha256": "c728baced6dd3bff2729bf2a28dbf62e3954ad91a04594e04dc923fbd530f6a5",
+      "figmaImage": "5e2fc2519ae9243f3b0affba8c9fb159ba7386ff",
+      "sourceNode": "336:349"
+    },
+    {
+      "name": "shared-settings-gear",
+      "sha256": "bee0e7a48115fe34c1a1a6f3fba17d022c0bd978470004ae5e92a2bf378c068d",
+      "figmaImage": "ae0718a2a0e7d9ef70dad8fbd3725db035113610",
+      "sourceNode": "336:350"
+    },
+    {
+      "name": "shared-yeopjeon-front",
+      "sha256": "c187032485925a52d6a6148fdeea11382a95648f0c37eecdfd1cd5654959f40f",
+      "figmaImage": "f05e40b4a3bcec94692bb061c604a7bdeccbb587",
+      "sourceNode": "336:351"
+    },
+    {
+      "name": "digit-1",
+      "sha256": "30987ea03ebef06bd8acab302330bd17677324260070b97f12d1d245470aa1e9",
+      "figmaImage": "1efbf1367ee6e0b9f4288bfcf8d77efe43872e50",
+      "sourceNode": "336:352"
+    },
+    {
+      "name": "digit-2",
+      "sha256": "b66ea5092cc67573f8807de6ac73473f729335471f4e7733c6115f0ba169563b",
+      "figmaImage": "91dcdc545784719e2de3e4ddb967014f49a5cb5e",
+      "sourceNode": "336:353"
+    },
+    {
+      "name": "digit-0",
+      "sha256": "f5ed5a2f3ca565bcad0d8e6e0b172cb03032af7633b435c67dc31a49fb768fc2",
+      "figmaImage": "1d06f733f403701772220f4e1651a6a611116e43",
+      "sourceNode": "336:354"
+    },
+    {
+      "name": "level-suffix-1",
+      "sha256": "79fbeafebb2f19c00af8e9a77650cf139a61997763418571fed07988bf5d8412",
+      "figmaImage": "17caa3b32a1e77273650cc891af6553f9324487f",
+      "sourceNode": "336:355"
+    },
+    {
+      "name": "lernen-book-frame",
+      "sha256": "df471bbe9540089af51ff8798adfceb8147c55171c890bbdc5449d8de3a280e0",
+      "figmaImage": "614dad052a5303b601343eb263689b8d869a9515",
+      "sourceNode": "336:356"
+    },
+    {
+      "name": "lernen-horn",
+      "sha256": "6592e35b3d0c6d409c1097e8ce4b76a6cf4e757db7d5951727fa5971ede6279a",
+      "figmaImage": "6ecfaf29fd37d9f18d9914dd652a9a7767ef2dc6",
+      "sourceNode": "336:357"
+    },
+    {
+      "name": "lernen-sound-wave",
+      "sha256": "2529023d0d2ed3ca6ad48d4df85343baa763f26685e1da88a65ebe2ebdc18d3f",
+      "figmaImage": "1a6c0c40e6c97e9bbad3ac1f936dde543c5998f1",
+      "sourceNode": "336:358"
+    },
+    {
+      "name": "lernen-word-deck",
+      "sha256": "8a7a39ebd4ffc004c6b06aec3c535d913cdfc2f6e9dec4e105ae1e25de792838",
+      "figmaImage": "eb6dd4924180824d2a66077db748a1e8aab2d047",
+      "sourceNode": "336:359"
+    },
+    {
+      "name": "lernen-word-card",
+      "sha256": "328e4a93f2267c5dad85b374209d0abb803fa81795c926d1d28944265394d95b",
+      "figmaImage": "46860d18acaa90d1f9d0c88ce5ad7c86b539e92d",
+      "sourceNode": "336:360"
+    },
+    {
+      "name": "lernen-hoeren",
+      "sha256": "37dcc7b1b4e5a7229e9defdc7f4dec3d36565913327012fc95a9e806f38f1324",
+      "figmaImage": "3ef176599108d02ef15f4e305445aad420e0661b",
+      "sourceNode": "336:361"
+    },
+    {
+      "name": "lernen-grammatik",
+      "sha256": "54b9d4897ca5ec0f58ed3cde6a29b748122e26676f1f5955cd3c2ec5686e9ec3",
+      "figmaImage": "525bf97dad630e9aa2008569f1dc803e2b35e62e",
+      "sourceNode": "336:362"
+    },
+    {
+      "name": "lernen-alltagsszenen",
+      "sha256": "ff6b54c4fef5bf6b3189e0464891b293a6b9aa6e86cc12bc60e17d9f5fa76d89",
+      "figmaImage": "0ad37d405e14f1b3477f50f794e88d3ecf0c19a8",
+      "sourceNode": "336:363"
+    },
+    {
+      "name": "lernen-hangul-board",
+      "sha256": "f29fa9244b9defb7242748cf82aed4ed6df3556382d265619f8ba68c5eec53b0",
+      "figmaImage": "b8ffc491a1a0ea921b82a6df5332d24f36fadd4d",
+      "sourceNode": "336:364"
+    },
+    {
+      "name": "lernen-hangul-giyeok",
+      "sha256": "c11c57a6d1dc7dcf9268cef67c8ba808c40863662fdb5c96b4a03ac98c82dce0",
+      "figmaImage": "5be742b48b9a4adfbcc93b65478f7edf6a6dbf47",
+      "sourceNode": "336:365"
+    },
+    {
+      "name": "lernen-sternkugel",
+      "sha256": "5350280be6aa2403abd5d684182273a1c1c72fe85521fd22f4b96d0f3646d677",
+      "figmaImage": "f1ee40b3cab5ba77180eab5eed02e0f6eb44ac5d",
+      "sourceNode": "336:366"
+    },
+    {
+      "name": "lernen-markt",
+      "sha256": "799768769ac3d330aff36d17eddc6d6f4c270e1c45b9ff8c76dc3766f684f986",
+      "figmaImage": "7a39850fae8b02362438219171909b052d2afebe",
+      "sourceNode": "336:367"
+    },
+    {
+      "name": "digit-3",
+      "sha256": "f85dec3b38da013f5a017c4a1a5dcf7ab87e4fcb1fbc62b0c4c104f8700180ae",
+      "figmaImage": "7858352633f206c7ad9268561af43e58305ece39",
+      "sourceNode": "336:368"
+    },
+    {
+      "name": "p1-art-back",
+      "sha256": "6383f3ce9d6ef8544f3f22ad8cd862fd1e01ab10191a612b4b9cd1352494838d",
+      "figmaImage": "bc61334dd05c49506680e3e93cb1eeb9221bea18",
+      "sourceNode": "336:369"
+    },
+    {
+      "name": "nav-symbol-0",
+      "sha256": "3ad772e2ac3109ec94864e3f105911094f4354c106b14001e248ed831cba5003",
+      "figmaImage": "a6e66c8ac1bf848fdb74fa1349377a4f1f5acd1c",
+      "sourceNode": "336:370"
+    },
+    {
+      "name": "nav-symbol-1",
+      "sha256": "2cf81c4ecd6d0357662139ed7fd772c490d0e0dc54b6a564e1a1405d2df4bad4",
+      "figmaImage": "bb3614e5665019a88184918ad8ed918ebe653312",
+      "sourceNode": "336:371"
+    },
+    {
+      "name": "nav-symbol-2",
+      "sha256": "08cbb228b09bbf33a1dc3df32097db96cf4a691c1a60a5162baa185bd014b76a",
+      "figmaImage": "53358f23b80448df6400aaabf32261520b46189e",
+      "sourceNode": "336:372"
+    },
+    {
+      "name": "nav-symbol-3",
+      "sha256": "c870fc2f38ad2a4dc0bc0768093bd93e592af43d7b0ecc38397b15df6bd45d21",
+      "figmaImage": "0201018291057002bfe4ded64fd8b20f2ba8cb2d",
+      "sourceNode": "336:373"
+    },
+    {
+      "name": "nav-symbol-4",
+      "sha256": "0f4f8c656e479e8320dadbae63c320c085cf474024ec15572dfd4b26c6220c98",
+      "figmaImage": "f5ff18bf337c912ef27d54f787dbcc6ea269b0a3",
+      "sourceNode": "336:374"
+    },
+    {
+      "name": "p1-tabs-1-more-0-prop",
+      "sha256": "35a0036404aa5e3ab39a71a75a8844c4b05512e67e6d464172923316a9832c63",
+      "figmaImage": "79739113613fc6299f52981c403ee8e3acf0cd3f",
+      "sourceNode": "336:375"
+    },
+    {
+      "name": "book-prop-wiederholen-rest",
+      "sha256": "ef71a0c27be84f872c602ff63795352af9f76c596d1cb266f97136c8004f7375",
+      "figmaImage": "3e50436b85e4f4fbddcd42d855c2d3a0020e17ff",
+      "sourceNode": "336:376"
+    },
+    {
+      "name": "book-prop-meine-woerter-rest",
+      "sha256": "2dbce293e8337b85c109a46b4810dc9a5c8b968d0b51797bb4ec4aee0ae8a3e4",
+      "figmaImage": "ae19980f21e8056a6430bedd637a77be48e00225",
+      "sourceNode": "336:377"
+    },
+    {
+      "name": "p1-tabs-1-more-3-prop",
+      "sha256": "565bdacbcc7705c133201cfbcf061a03d065a273cc7bbaa68fabdd6f00a787b0",
+      "figmaImage": "7fa01d77be291cb9770383fd538e2cdcfd84c2f1",
+      "sourceNode": "336:378"
+    },
+    {
+      "name": "book-prop-small-talk-rest",
+      "sha256": "a2b7e1a84f1b2ef218262ddc14947f86e80b152bd28790aa0258c104551b58ee",
+      "figmaImage": "9c52a98b20ec9be6e3166c078eac1660fb4a948d",
+      "sourceNode": "336:379"
+    },
+    {
+      "name": "p1-tabs-1-more-5-prop",
+      "sha256": "50bc54293c8f8af5e59c1c8847a07f9890866ad2224de9c78c29fd59ad2f0f7b",
+      "figmaImage": "0bdcb80d76aaf426f50cedc8a8ce5f628204a2ea",
+      "sourceNode": "336:380"
+    },
+    {
+      "name": "today-market-paper",
+      "sha256": "009b6a95cd8ebddd0f0192113047391073f216cfac98f3a5c10dc8ed27da1eaf",
+      "figmaImage": "1c693fdca8eccad221761193d10e60b998247d59",
+      "sourceNode": "336:381"
+    },
+    {
+      "name": "today-previous-paper",
+      "sha256": "a13195589df3e12200ba1ff2903b14b49d9e4ea57c84acb38d5a25a19f629f0c",
+      "figmaImage": "4c1e36822c00e1ee98c0e376d7e2decb33af1250",
+      "sourceNode": "336:382"
+    },
+    {
+      "name": "today-bookmark-silk",
+      "sha256": "1e5fa67aa4985526211e0a66248d3894b6512dc1f87e7571b049e974750c1912",
+      "figmaImage": "4543653627ade64ffc355d15b8378cc6877251a6",
+      "sourceNode": "336:383"
+    },
+    {
+      "name": "today-bookmark-digit-0",
+      "sha256": "83a261c80f47a011de66bba5604122286160f1d4ba7a142cb787b74eba0e33c1",
+      "figmaImage": "cc0ab87ca1dde22fa7944754a1d492d545678bb0",
+      "sourceNode": "336:384"
+    },
+    {
+      "name": "today-bookmark-digit-3",
+      "sha256": "4c77b3ea4dee8ff4b2d3c556b44dae3090f0387a3dca2076377d6c2f31bf0ec5",
+      "figmaImage": "2fbe6ae8dfceeb531bc99fa1678e08051e035b3a",
+      "sourceNode": "336:385"
+    },
+    {
+      "name": "weiter-gold",
+      "sha256": "755d91a087f199d16e37714a71a345dd85c24e955798671718982df47a407398",
+      "figmaImage": "e52e757c222c2fa4ad4df36d25d8bf1d684ef986",
+      "sourceNode": "336:386"
+    },
+    {
+      "name": "soban-table-empty",
+      "sha256": "db203e7a8955e1accffc40b2b1ce7d6ab88738a1257eb334f8281b68641ab775",
+      "figmaImage": "0f6111aca3b20c3f99617968e3c6b91433d24f7b",
+      "sourceNode": "336:387"
+    },
+    {
+      "name": "soban-drawer-source",
+      "sha256": "fc841b29a8cd4ad12c339c46d28dcc67839aa32c6f75d2b4b670c97c3bcd91b8",
+      "figmaImage": "eb754577b1b191055e9f7ea80e8f8619e9be9330",
+      "sourceNode": "336:388"
+    },
+    {
+      "name": "p1-navigation-images-calendar-png",
+      "sha256": "ec6bd9c18301e71fbce249100833803dbdd4368e221cbfc3644994063ba978f9",
+      "figmaImage": "e43b2c1d907f7f8545fe460a4463ddcd674e9ea2",
+      "sourceNode": "336:389"
+    },
+    {
+      "name": "soban-jade-counter-shadow-master",
+      "sha256": "9e4b868da3cc31f6a3c48f12be003cccb0bcd007e4fbab14f2489feae5078646",
+      "figmaImage": "c357cfebfabdfa4e30f3e6d695beabb3bc26319b",
+      "sourceNode": "336:390"
+    },
+    {
+      "name": "soban-jade-counter-master",
+      "sha256": "d6317a31966b3d6753dbddab641605a9f8203c554dcfd4a5acd6f6fa82011d3b",
+      "figmaImage": "9faaa32b87df6236499d6170f9dba2ab6f57a4bd",
+      "sourceNode": "336:391"
+    },
+    {
+      "name": "soban-club-shadow-master",
+      "sha256": "df69c27b164a80e70e32747b8cb59c33812b681a04bd3052422209d58d01244c",
+      "figmaImage": "580c73971b389ef9abaa8b9fa85bc48737ef8ec7",
+      "sourceNode": "336:392"
+    },
+    {
+      "name": "soban-club-master",
+      "sha256": "cb81b55ec0d75b3f6533b35cae108054e6d54f2eaa79c1b034db64506b35e388",
+      "figmaImage": "8f9b4b817abcc385f21c4e99c754d15f9f29ae9d",
+      "sourceNode": "336:393"
+    },
+    {
+      "name": "soban-vermilion-shadow-master",
+      "sha256": "bce6f6e1c8c279fbb48883308b8b7890d2808019f65195136b3d728cb01e35c9",
+      "figmaImage": "9994c58f4dfb88c6a311a48035506e43b185a5dd",
+      "sourceNode": "336:394"
+    },
+    {
+      "name": "soban-vermilion-master",
+      "sha256": "3508c8eafdbae790dd3a6f6013e3beb3564a962c584bbd4ebef841e8b435adcc",
+      "figmaImage": "a5fd1a2f1db1f8f5e98704db950af6ee51a3f7bd",
+      "sourceNode": "336:395"
+    },
+    {
+      "name": "soban-anlaut-master",
+      "sha256": "c7f5d59fe814e983689b08760d7c3cdd4579b8686281362ced9b8bb64c8d6592",
+      "figmaImage": "c645cc4e7ddebb9072c1bbadccfdf19a18901466",
+      "sourceNode": "336:396"
+    },
+    {
+      "name": "soban-socket-shadow-master",
+      "sha256": "ba7ce2d344d85f510864a17e5ba519c605d9f022ffdf7abd68fc0d1c9293048a",
+      "figmaImage": "2cb9b9b4e8d4f72eb9b98c7446b4b96fd839d011",
+      "sourceNode": "336:397"
+    },
+    {
+      "name": "soban-socket-master",
+      "sha256": "cfe871a7bab1ffa9256a55c7fe678bcc6ad4c7a9f93d3746afae9cbb5feed214",
+      "figmaImage": "aafb86d363448e081ff5daaf33145bf4d78850b9",
+      "sourceNode": "336:398"
+    },
+    {
+      "name": "soban-ticks-master",
+      "sha256": "31a6e9f4da7f63ad52c72ac6c9154c8d190ede15ea08fbc20bfd3961890e177f",
+      "figmaImage": "04265ae6e20458c9c54a36c470f7a2f3b3bf3459",
+      "sourceNode": "336:399"
+    },
+    {
+      "name": "soban-jade-face",
+      "sha256": "044d79c6fd1c390d05e78d2d6ffba4558ff61647abb6c404b213c58b36eb89b3",
+      "figmaImage": "aa460fd4bec35781dab6dfd3b06314370239fa20",
+      "sourceNode": "336:400"
+    },
+    {
+      "name": "soban-pine-start-shadow-master",
+      "sha256": "135adb57dddbf153e234d02ad819a8f0dcb05b26abf91fe3d285b931706468d3",
+      "figmaImage": "022d01917a0113674459085a1a4f693c960972a8",
+      "sourceNode": "336:402"
+    },
+    {
+      "name": "soban-pine-start-master",
+      "sha256": "b06ea0da9b8cd1d25e86996152a5cdd551cbf7be4cafe6bab30be5b3ea2e2949",
+      "figmaImage": "f7b5be6a07b5ab79e6bd39950966f96675bccb10",
+      "sourceNode": "336:403"
+    },
+    {
+      "name": "soban-pine-end-shadow-master",
+      "sha256": "2a1bd19423fc54f5f011a3aaf7ccb814a1a173d175946a309d93f068147df0d0",
+      "figmaImage": "d32d4fc2d4d44f7ed2071e2996d1b852788b87e3",
+      "sourceNode": "336:404"
+    },
+    {
+      "name": "soban-pine-end-master",
+      "sha256": "d00bbab67d40a6456f5ee6378514de2dc04d1e2677b656cb015f320b33ef37d1",
+      "figmaImage": "f3f04313cee5840911412e8f7b1f2eba91c4c16c",
+      "sourceNode": "336:405"
+    },
+    {
+      "name": "soban-jade-crane-shadow-master",
+      "sha256": "c1784bfee63b4585c980e8f2dcb01e31763ddefc22e82803419daf319d36d713",
+      "figmaImage": "1e93ed062c7f315b12c6a6fa8f34862288ed35db",
+      "sourceNode": "336:406"
+    },
+    {
+      "name": "soban-jade-crane-master",
+      "sha256": "c64bd3846c5e33ba4fde4944cc1c3a76a9ccf5ed199e8b72e6ae4d30844f13ef",
+      "figmaImage": "72b63ee9e02e254b485311e97d1435e20f02162d",
+      "sourceNode": "336:407"
+    },
+    {
+      "name": "soban-gold-crane-shadow-master",
+      "sha256": "4254f49b05ace6d418ab1164b627146d680dc1f8e9872b96426ef3858e38ad04",
+      "figmaImage": "41cecce4664047200cad4aecb5581b0afea44d1d",
+      "sourceNode": "336:408"
+    },
+    {
+      "name": "soban-gold-crane-master",
+      "sha256": "62bf041fc25816dabf27457f64466f9d653ee6104fcf15d2fe8e04c1bdd5dbad",
+      "figmaImage": "9b6895426ec77eeecac6a186c7015edfee9b09b1",
+      "sourceNode": "336:409"
+    },
+    {
+      "name": "soban-wortkette-master",
+      "sha256": "eca8e25a7f13bdb2dd33d8a5fe8bcd360dd36bd8cf60476ed145ae1d88a25d4a",
+      "figmaImage": "d5fe3e56649ce0eec78ecf5607cbf3255265c661",
+      "sourceNode": "336:410"
+    },
+    {
+      "name": "p1-tabs-2-second-arrow",
+      "sha256": "df5735e460e3afe8ff6920a1dc5229bcd8c14a83ac9313e7ebebe5c7f481cbdb",
+      "figmaImage": "33964f49c2f594c9b53000c3ca32ce73b5fc65fb",
+      "sourceNode": "336:411"
+    },
+    {
+      "name": "rewards-paper-and-chest",
+      "sha256": "c17568c7058dda938906334566cc1b7e3eb06815135a8467a8c3d6d129c85cc1",
+      "figmaImage": "51b8af61d1c7e91a46d85c93c7b768072be46119",
+      "sourceNode": "337:348"
+    },
+    {
+      "name": "p1-tabs-4-herohd",
+      "sha256": "506ef9538050e931147c4c1aa509b12b6269bc33445e062693bcdba96b999915",
+      "figmaImage": "22f4509a4031fb909a2d5eb962c0004008ba065d",
+      "sourceNode": "337:349"
+    },
+    {
+      "name": "reward-knot",
+      "sha256": "672a36a380dd8dbb450214b1591b565e467abfdd6971974c8714a0ef9d505fc2",
+      "figmaImage": "a3c28881dbb3733d18f8398477aeb53dc6da447f",
+      "sourceNode": "337:350"
+    },
+    {
+      "name": "reward-fish",
+      "sha256": "78c7bcd2a4204e7dd4f690af25685a2dcfd9cd536c9e18404db703d96a150c59",
+      "figmaImage": "53fb5c5683f7d9d92f3954303a4ebf0e3832d6d1",
+      "sourceNode": "337:351"
+    },
+    {
+      "name": "reward-bell",
+      "sha256": "7262ba7bf3544d43c41ff7adf04efc9dde0f65a883dfbfdfe9dfda541331223c",
+      "figmaImage": "74bd73f66ee6155334720a50bb927f5ce061de26",
+      "sourceNode": "337:352"
+    },
+    {
+      "name": "reward-clapper",
+      "sha256": "c34d098041b2097294de8e54890d54e38e381ae270cfc5b5a2bb02700bc06da5",
+      "figmaImage": "c3068704e8a26b1c92127268b183aefbebd51842",
+      "sourceNode": "337:353"
+    },
+    {
+      "name": "hanok-scene-hanok",
+      "sha256": "fa21f5dafb306938f40183723d71eba74a733706587f5a223898dc6baa8cb960",
+      "figmaImage": "2193e82995ec386327e0553567b026ecf8b2ebc3",
+      "sourceNode": "337:354"
+    },
+    {
+      "name": "hanok-gate-closed",
+      "sha256": "99c9ec12172108c16edf52c4f9eb6c3e39e5db7bb6c4f483ca002c801e8a34c3",
+      "figmaImage": "14d5c772923a5c145be345ad12864515858e6aef",
+      "sourceNode": "337:355"
+    },
+    {
+      "name": "p1-tabs-4-ledger-title",
+      "sha256": "dc3a29358d9c62e588ea22d2c47e1a780f736f332e3176131147153c75a28942",
+      "figmaImage": "0c23b6342e4f9f85f19121d065684479c2adc07c",
+      "sourceNode": "337:356"
+    },
+    {
+      "name": "hanok-scene-gye",
+      "sha256": "de226979b94c13205f10830d8408eed5e2e2458bd46a30512c60dad1aedbe18c",
+      "figmaImage": "45fb3c8e7018aa4574dfe15f569f363fd73ac056",
+      "sourceNode": "337:357"
+    },
+    {
+      "name": "hanok-scene-dancheong",
+      "sha256": "8301006fc009c1aedf4378364eaf2fe7176abb47e9c62182ebe27f66bb454cd1",
+      "figmaImage": "aa764d16565dfd9b71eaa117643776f41685232c",
+      "sourceNode": "337:358"
+    },
+    {
+      "name": "p1-art-green",
+      "sha256": "73b2039bc846230e7b3b4434012fe1773a6434759b39b0a1edd2bfd3868981b0",
+      "figmaImage": "d50efc2178bd3500e869db9f3c86c8d84bad2098",
+      "sourceNode": "337:359"
+    },
+    {
+      "name": "p1-art-paper",
+      "sha256": "264c2c36205a4a93a7912a6ba8cfd56172f28fd96b53c9d969d479c980af3a40",
+      "figmaImage": "426a09e3211c100c13c64a84a33f732b5841d29b",
+      "sourceNode": "337:360"
+    },
+    {
+      "name": "p1-tabs-2-second-heading",
+      "sha256": "c31b03a80fe54df80977851fab70e79d9970b07171b725c23491665e02436ebb",
+      "figmaImage": "76359bcc8b3ea0dd17ee19a0fceccd166a871472",
+      "sourceNode": "337:361"
+    },
+    {
+      "name": "p1-tabs-2-second-wordsart-example",
+      "sha256": "62825adb6f5420ef4001c9d7c1fca36d1afe830c28eabd7184f5065b8402d583",
+      "figmaImage": "e97650c5998e576fa1373228c25c2e1d72dd5161",
+      "sourceNode": "337:362"
+    },
+    {
+      "name": "spiele-mode-cards-rest",
+      "sha256": "ce9ee6b124b5f6d36258dea57bf32e7b263ff24dc0a64decdab5b4f21c63f5c1",
+      "figmaImage": "ee3caa33e2b494ca419f5f5d58280110a066d38c",
+      "sourceNode": "337:363"
+    },
+    {
+      "name": "p1-tabs-2-second-wordsart-minimum1",
+      "sha256": "9e393fc04728cab1b477335c1c1d1c1627ba4683f6ae7f2270bbfc76fa9c45f3",
+      "figmaImage": "566996bec8cf217dc21b53729728b3f000a99c95",
+      "sourceNode": "337:364"
+    },
+    {
+      "name": "spiele-mode-pairs-rest",
+      "sha256": "b416353c95d6a87c15c51a4f6e6d3d6c720826ae20b79d70856e94f51d0f7f5a",
+      "figmaImage": "c280233293b82ef44d80c1a897b22489bb8064b0",
+      "sourceNode": "337:365"
+    },
+    {
+      "name": "p1-tabs-2-second-wordsart-minimum2",
+      "sha256": "497aadf947217f9d8c44f7ac543a0566cfaf5930bf4ec4b3fd1c49cf1cf5dbe7",
+      "figmaImage": "62f296385a9bfe05ce561534f3715718d33d5f6c",
+      "sourceNode": "337:366"
+    },
+    {
+      "name": "spiele-mode-typing-rest",
+      "sha256": "58a347b0cb5a4098b0f20f36f19fa79e78478c9eab2212a77e98d91c82590a52",
+      "figmaImage": "73a21fe471b122df5f6f6af5e0e69d5a09218d00",
+      "sourceNode": "337:367"
+    },
+    {
+      "name": "spiele-mode-quiz-rest",
+      "sha256": "cf6d003314394d3491c714cb0745189546fd8b4a5b249d389e4774bfa591753a",
+      "figmaImage": "00259cb6c828b988fbf772b5111798cf0623f46a",
+      "sourceNode": "337:368"
+    },
+    {
+      "name": "p1-tabs-2-second-wordsart-minimum4",
+      "sha256": "4d3d3143f8e08855596a22d7da98b99b5ac45ba666db98c0a577ead6bee4f9aa",
+      "figmaImage": "9b117a240165d338037d6979cee1c41ba4b86e37",
+      "sourceNode": "337:369"
+    },
+    {
+      "name": "p1-tabs-4-ledger-graphics-coin",
+      "sha256": "c014d65a734094c1d8677cbf3373c8ceb38e587cc8bd6dd673ff9cf6ad5e6fe2",
+      "figmaImage": "fa26dd00bf444c6e1f2b3910ceee9bb84534c2ea",
+      "sourceNode": "337:370"
+    },
+    {
+      "name": "p1-tabs-4-ledger-graphics-plus20",
+      "sha256": "edc0182170953a8777d5c5f01d60914f844b2b368e47fc470baea6ba18e72141",
+      "figmaImage": "465621751c93d21752d941c43d85b454b0586a3c",
+      "sourceNode": "337:371"
+    },
+    {
+      "name": "p1-tabs-4-ledger-graphics-plus10",
+      "sha256": "26c301529a8275ea9c330cc888ce66b351f0d8c07532e9cb0ae39ab5822f613e",
+      "figmaImage": "9b03c093b3c842fbffaf3cfce44d6d651b58b5c2",
+      "sourceNode": "337:372"
+    },
+    {
+      "name": "p1-tabs-4-ledger-quests-5-image",
+      "sha256": "0b51bac719b36a0627048dd06cb80f462c22c05e17414ebf18098373db9f6053",
+      "figmaImage": "c034f7a36fd62ad56fb20b1916f3af1a0e9e7104",
+      "sourceNode": "337:373"
+    },
+    {
+      "name": "p1-tabs-4-ledger-quests-0-image",
+      "sha256": "7fab24eb7f7fedb0f4c89556b5c4d05c68501a864f21d54054e14cf948767703",
+      "figmaImage": "5ce32fba1587408d3d4eb3978c9d797d65db5f15",
+      "sourceNode": "337:374"
+    },
+    {
+      "name": "p1-tabs-4-ledger-quests-1-image",
+      "sha256": "ceb1903751ebe18646a53a2025bf203e9010a7a5fdb2960fea33fe20d273f996",
+      "figmaImage": "3bbd7c159a773e8a0d1eceba336d794a4c9d7184",
+      "sourceNode": "337:375"
+    },
+    {
+      "name": "p1-tabs-4-ledger-quests-2-image",
+      "sha256": "d7160fdddd6f0c241b753da0964b2289c6c0a91d827938a633e03d60c8eac24b",
+      "figmaImage": "5fa86aedd1a16054270686818594639d9b8bae3e",
+      "sourceNode": "337:376"
+    },
+    {
+      "name": "p1-tabs-4-ledger-quests-3-image",
+      "sha256": "5da91f47944cb609eca09aff2495d8be502e14da5173d8e69836d2be90ef9f5a",
+      "figmaImage": "34e22c1e01c6c1ecdba0c61db8af7b3b49df51ee",
+      "sourceNode": "337:377"
+    },
+    {
+      "name": "p1-tabs-4-ledger-quests-4-image",
+      "sha256": "8697a2aed1614a648b27ed4558078c6aedb2c52894298a404c4e902ad481933e",
+      "figmaImage": "ee5fa977743db177ac7be8e966d6b41e2bf92cb7",
+      "sourceNode": "337:378"
+    },
+    {
+      "name": "p1-art-roomtitle",
+      "sha256": "f3e12ec7f57192a5b427cddc7ef462678e67708eb34116b35bd417a2142f124f",
+      "figmaImage": "dece7d59515a7522f7e72aea809d911c98e9129a",
+      "sourceNode": "337:379"
+    },
+    {
+      "name": "p1-art-roomart",
+      "sha256": "7d8842de2a0ebc4729abe11d7d645bf4f63d443748973242d98421e249ac254f",
+      "figmaImage": "7b3aaa8ab4f59efabee1c639b939b6250d727f07",
+      "sourceNode": "337:380"
+    },
+    {
+      "name": "p1-art-heart",
+      "sha256": "00fb5361f022325f8cee926b46c7877b76decbcfa548ff19dd842be11f7a343a",
+      "figmaImage": "b9eb6847e7e93dc1050c8003340b01396fd61713",
+      "sourceNode": "337:381"
+    },
+    {
+      "name": "p1-art-markettitle",
+      "sha256": "dc1bb5838881ba9198a9b2f5c077a7809e571a6d6411fc49572bb5d8da67afbc",
+      "figmaImage": "d2b1075eab0c94e3e759105b02a205365f408dec",
+      "sourceNode": "337:382"
+    },
+    {
+      "name": "p1-art-marketart",
+      "sha256": "f7d465679f21a9402d5ffcca342b46d6a1304192380097469a13dd44619f0713",
+      "figmaImage": "919d4ceb6f6302d21adddb0ff3da26e5166b1e07",
+      "sourceNode": "337:383"
+    },
+    {
+      "name": "p1-art-marketko",
+      "sha256": "0ebb89679ce5d8c361c9693611f7979a3d850cc0c77d45009f3aa93cccc42a6d",
+      "figmaImage": "065cba11f9fb93b57135ca5cf51161eba8fa7b76",
+      "sourceNode": "337:384"
+    },
+    {
+      "name": "p1-art-marketde",
+      "sha256": "490e26c0c7838250fcb9258f9f12bde49c4b866a369345c147b586930ab24eee",
+      "figmaImage": "efe1d0ae951595e8233987074fb98e649a871b9e",
+      "sourceNode": "337:385"
+    },
+    {
+      "name": "p1-art-hearingtitle",
+      "sha256": "638b56b0bf541606702473a5a2558cfba766f84323e263a872f789ab4b038f1e",
+      "figmaImage": "c331d2e515d9cf56890b4d4fc00eb263ff917ccd",
+      "sourceNode": "337:386"
+    },
+    {
+      "name": "p1-art-hearingart",
+      "sha256": "82441761456cc56d2ea979a79ab4771cd408195bb721f4bc70ee12ab6baaf329",
+      "figmaImage": "6cf041ba4b2b16409c4824793aedea1e3d4f47c3",
+      "sourceNode": "337:387"
+    },
+    {
+      "name": "p1-art-question",
+      "sha256": "e369b4abd7f844d9c47f4b794a25a53872611fc44e9aad9bfccf0dd16992508a",
+      "figmaImage": "87e8a0c20c7feeb6e65d5e53b517d5a9f5d2e582",
+      "sourceNode": "337:388"
+    },
+    {
+      "name": "p1-art-alternative",
+      "sha256": "d5ebe2e24aba2cfe7472c0bb4d3b542831385f87cb6c5e041dfbdbe584b1aea8",
+      "figmaImage": "1cd1ed3380327679459f9290bd80b58bbd90907b",
+      "sourceNode": "337:389"
+    },
+    {
+      "name": "p1-art-hearingde",
+      "sha256": "5b9b5da3c7b0f36e052913c087a082e8630933f0ba51af6b55b1ced2d4445462",
+      "figmaImage": "d8e5d0065d516d5326d97d220a02156fe154c944",
+      "sourceNode": "337:390"
+    },
+    {
+      "name": "today-previous-original-lettering",
+      "sha256": "6b2198edf908fa7c994fc406d0f13b0ab681a799005ff413e19555bf69bfe3a7",
+      "figmaImage": "5cfcf4091467a56e97e286df82662341c9ffee08",
+      "sourceNode": "338:502"
+    },
+    {
+      "name": "globe-back",
+      "sha256": "ff5affac31597473fe394952ab1ebae270481ae8b078ff961a8dacc6c5134587",
+      "figmaImage": "ad7b8ef5388f3c5ea1f48b5f0331f581013cf1d1",
+      "sourceNode": "338:503"
+    },
+    {
+      "name": "globe-coin",
+      "sha256": "f5be0926fb63466efb49dfd24ce8fdbdebe538cb930933ef96ba326130aa1406",
+      "figmaImage": "42a46558fb5293f4747624f0ec2c85c339f5d98c",
+      "sourceNode": "338:504"
+    },
+    {
+      "name": "globe-digit-1",
+      "sha256": "a13db1590b1dff1b899762397ba8038d78c66b4faa6aea9b9d2944adeb0b4f26",
+      "figmaImage": "1893a3be5dce37da64117ff24d5e36fe663f66a3",
+      "sourceNode": "338:505"
+    },
+    {
+      "name": "globe-digit-2",
+      "sha256": "a82461d5f044ebf738f35283794a02ca669dc97355d1c674c970233365bb3edc",
+      "figmaImage": "ba70d76a4c9bae926127aff0cd7cf37f16a71639",
+      "sourceNode": "338:506"
+    },
+    {
+      "name": "globe-digit-0",
+      "sha256": "00bb78b3db75af162c3d862da6f6640bbe618fb17c045a23f84aaf0b940029ce",
+      "figmaImage": "8d91c55a84d5b7b4d8027255af7bfb08c9e5d4ca",
+      "sourceNode": "338:507"
+    },
+    {
+      "name": "globe-gear",
+      "sha256": "58c60a32bed1aa5d96343aa3f21bdab4d2c8af0e01f25a6c16e9d3416f4c7209",
+      "figmaImage": "7191085ec9b1d72f03bc87ef249c1c6fa64a0ee8",
+      "sourceNode": "338:508"
+    },
+    {
+      "name": "globe-lernpfad",
+      "sha256": "8872b9f75a472b4a280082992c797170df65ba443b0bac3d2780099c5ffb96fe",
+      "figmaImage": "4da525bf6e7cf5ce2c68254ef4ca697d240c774f",
+      "sourceNode": "338:509"
+    },
+    {
+      "name": "globe-level",
+      "sha256": "a973f827cbd9321086de4fd3f810053e2d2b3742adaad8f39a0d6a996182b76f",
+      "figmaImage": "4e0890fc59b71b9bc1f2cec83e12d0fff732a878",
+      "sourceNode": "338:510"
+    },
+    {
+      "name": "globe-suffix",
+      "sha256": "0b14f4306da4c0d6e72c6036b71276cafc15dfaee606ff5e757754e0585005d5",
+      "figmaImage": "019b0fe28a0e92739f7092e8ab9c3a723f19e35d",
+      "sourceNode": "338:511"
+    },
+    {
+      "name": "globe-paper",
+      "sha256": "d57ef91dce7f3611d0713834aeae1cbb5b4a980279f394779653b61366008203",
+      "figmaImage": "acf2bf8403e5836de9a4747577496e9a53770343",
+      "sourceNode": "338:512"
+    },
+    {
+      "name": "globe-tab-material",
+      "sha256": "e38e662a7164ae92e90f8ed22ce169a98047671f2d2b8a453c8b8ad1a9c21cb7",
+      "figmaImage": "52352ce6d40910668e5d90ee799ea4622e3e0b0b",
+      "sourceNode": "338:513"
+    },
+    {
+      "name": "globe-tab-text",
+      "sha256": "1864b0d52519720450a6ff41acef0943153b6fe0da0774d22c1535581c10c2f9",
+      "figmaImage": "704543d073af9da08bfe475a4745ecc04ff8069e",
+      "sourceNode": "338:514"
+    },
+    {
+      "name": "globe-studio",
+      "sha256": "0ebba44912049a9a3e3de94aabb979f2fe0a9aeb2aabe15474715922e44e5d12",
+      "figmaImage": "deef14d521ee713966c08dc336764ea53d47b525",
+      "sourceNode": "338:515"
+    },
+    {
+      "name": "globe-sphere-pose-1",
+      "sha256": "ddc495aec6b16b72f0b26a2f33aee14e2a9b52cd8850803cfb3c0fdb237ae446",
+      "figmaImage": "55350836be53d7f48335d9ed42673d315426f877",
+      "sourceNode": "338:516"
+    },
+    {
+      "name": "globe-brass",
+      "sha256": "5a53ffc1717678c0cc05b0d6065cac6ae10b8731396696c004cc3bbba1d61a28",
+      "figmaImage": "db1ca8f0cb0badc29a1a292f47ed4a1a0e2c75ba",
+      "sourceNode": "338:517"
+    },
+    {
+      "name": "globe-bookmark",
+      "sha256": "b33bdd12bf686f20efb005a78d3a803cee5738c2c751cc9fd1fa256d725e2bc0",
+      "figmaImage": "4b82c383b4fe98473512b39188f4de3bd25df41b",
+      "sourceNode": "338:518"
+    },
+    {
+      "name": "globe-label-01",
+      "sha256": "178630162b5b52779443606665758dcd243b87954e48cb183366654310176c08",
+      "figmaImage": "0d6a13a76d0ea738c2d3f1ecf78b6c4a89844f7c",
+      "sourceNode": "338:519"
+    },
+    {
+      "name": "globe-picture-01",
+      "sha256": "19d72109867ba9e018fe83a7c16618ccfb0e3f9889f29b64d73da1751b3998a5",
+      "figmaImage": "a737766e03dc3bcc462535fdc8f412be706459ae",
+      "sourceNode": "338:520"
+    },
+    {
+      "name": "globe-sphere-pose-2",
+      "sha256": "b7d48d9d7ee3015bebccfb878a1e5fec689fdb1da7e1ba4c4943694a10c68933",
+      "figmaImage": "aeb558b34fc5afdc86de9cf898412b11ed28834a",
+      "sourceNode": "338:521"
+    },
+    {
+      "name": "globe-hero-02",
+      "sha256": "8e9dddf7a184e8d14d1d3c492eecc1305ca15bd337482d92ea3549e44193ea0a",
+      "figmaImage": "c3eb8e4dfae104fc9cbf618b7ef12ffcd93823f8",
+      "sourceNode": "338:522"
+    },
+    {
+      "name": "globe-picture-02",
+      "sha256": "e9f6cd6a21274908dd8bdc440a4ce1807995e809f9770b9f7dd0c461a4d17108",
+      "figmaImage": "2845a7bc55ae1408c9ba312e0008af25bd6a46d7",
+      "sourceNode": "338:523"
+    },
+    {
+      "name": "globe-sphere-pose-3",
+      "sha256": "80e290303a492cb376ebf00bc1d05651c27db3a5c4a56686180bce5ae7bde4ca",
+      "figmaImage": "95441663a6b93ded49a12a1ffa5426a55ee69ca2",
+      "sourceNode": "338:524"
+    },
+    {
+      "name": "globe-digit-3",
+      "sha256": "2a99637a59149281ce773e1c9bcea4563e9d4647dd5c5370c4db3d77cb907928",
+      "figmaImage": "789c24c71059757b7deed31d3c88adb6892350e9",
+      "sourceNode": "338:525"
+    },
+    {
+      "name": "globe-hero-03",
+      "sha256": "bb8083cd402169fed91b3ae441f796de1dd66606659532bcf19bc896c60b5666",
+      "figmaImage": "787c14dfbdbfcbb70da4227ee380df813ab3086e",
+      "sourceNode": "338:526"
+    },
+    {
+      "name": "globe-picture-03",
+      "sha256": "d131d40cc39b31c586cb69a9c0d30d385961132109307d81ae7672bcbfbeb1b3",
+      "figmaImage": "b1dd4d93a6512d70938493bfb80978bfb6f0f1ea",
+      "sourceNode": "338:527"
+    },
+    {
+      "name": "globe-label-02",
+      "sha256": "fb1f6bf5891e94917913422c0a6d37c3732d443a5a869d2274f0a2ee892459ac",
+      "figmaImage": "e9f647d0a23a3984655bf9d5ac9f575dc67333f5",
+      "sourceNode": "338:528"
+    },
+    {
+      "name": "globe-label-03",
+      "sha256": "65385eca0931d6f152c11f4639d9d7f084976b8ea019cc7711148ff122402c6b",
+      "figmaImage": "113c954f2a1bfc5ad07e53dfa92dfc7d911bc1bc",
+      "sourceNode": "338:529"
+    },
+    {
+      "name": "globe-picture-04",
+      "sha256": "f7625debafe71b4f4368f3df08670f99b8ecd96382b0f197c41d207bb2301fd4",
+      "figmaImage": "9dbc18ae805a34b1f1f87d830afba37a8e06cf3d",
+      "sourceNode": "338:530"
+    },
+    {
+      "name": "globe-label-04",
+      "sha256": "6e7bc12fc14460ad3ccdc7fe9c50354106ce44df80aa35d80ce8ccd6825a6080",
+      "figmaImage": "d798333f90912fad26e61246f5965358c3b75ee2",
+      "sourceNode": "338:531"
+    },
+    {
+      "name": "globe-picture-05",
+      "sha256": "5e9cbd19b5c7e70719b6bc8ec9cca22269403ff844a223efa04b57b2d9a5bcf9",
+      "figmaImage": "c79bac516ec10388ca4b304c41fe63b750b6c634",
+      "sourceNode": "338:532"
+    },
+    {
+      "name": "globe-label-05",
+      "sha256": "46714679fd8de141a653582dd3ab23bcae0f84988ab51743efd44a0b72604816",
+      "figmaImage": "39eaa76058864267cb149819199d2553f370cb4c",
+      "sourceNode": "338:533"
+    },
+    {
+      "name": "globe-picture-06",
+      "sha256": "cef028cdb5c3bf8ee2d17ddf601335e40bd0f3e2d0580f2bf361d92e8c4535c2",
+      "figmaImage": "99513c6e77c8b6beca4799a08e24034958cf4eef",
+      "sourceNode": "338:534"
+    },
+    {
+      "name": "globe-label-06",
+      "sha256": "0e413692a0ac4e2e9d59a85c7b44a1b9cf38736fb254fe08e10e49cd0c5a3444",
+      "figmaImage": "4234824e216c649190aa5682ced77203bbac15e0",
+      "sourceNode": "338:535"
+    },
+    {
+      "name": "globe-picture-07",
+      "sha256": "e29b6949ea350b500a1c8fb38ea07393592a472aec9fedb82f957e55ed81f025",
+      "figmaImage": "144b9ca82ebdacc74e71f743259d3a81262b2982",
+      "sourceNode": "338:536"
+    },
+    {
+      "name": "globe-label-07",
+      "sha256": "77ea92d30a4b9e8620da13fb195c568107c9e74d377b02d4ec90e46cb6e4ecc5",
+      "figmaImage": "2a7adab205f22f096b797824f37fe933d2ff1040",
+      "sourceNode": "338:537"
+    },
+    {
+      "name": "globe-picture-08",
+      "sha256": "2886f550e556a4cf88c3d2604815f898861065576708bb069f28c5424c9978a9",
+      "figmaImage": "29bef1fc2b032a9513b229fc70e1e5f9d8eb75b5",
+      "sourceNode": "338:538"
+    },
+    {
+      "name": "globe-label-08",
+      "sha256": "f771394df3478cc91e1e6815e9634cec25fa1ee268c9c994115c8a2475894467",
+      "figmaImage": "a40dba8ab696ff73472e31080ebdcbcbbb1cb2a2",
+      "sourceNode": "338:539"
+    },
+    {
+      "name": "globe-picture-09",
+      "sha256": "34c881ef4e431e1e1a860257587c3ecfea08ff8465ff5da7c0b6cba17308a9fb",
+      "figmaImage": "06221585d30346ede7433338f21ac48c3b69227c",
+      "sourceNode": "338:540"
+    },
+    {
+      "name": "globe-label-09",
+      "sha256": "a349ab71ca59205ceb79892f6eefdc4864057e04a1a9162f1af971a2ec8f8086",
+      "figmaImage": "3634ff2baf53705ed11c92d282701ea301274a01",
+      "sourceNode": "338:541"
+    },
+    {
+      "name": "globe-picture-10",
+      "sha256": "6a4f92f4e8bfcfc08017d7ea1d772e6561e67356f050c3e3139dfc48485496d3",
+      "figmaImage": "780872bc4bfa8c9d152e0f41331e4da3c5c05b71",
+      "sourceNode": "338:542"
+    },
+    {
+      "name": "globe-label-10",
+      "sha256": "194b8f9220abb15df10701fc805d16c6ca0c7d34532632782205b050787aecdc",
+      "figmaImage": "245cf792dc7a2984b39b3d8220369392d46b3da2",
+      "sourceNode": "338:543"
+    },
+    {
+      "name": "p1-tabs-1-actions-0-word",
+      "sha256": "18a4d20f43ffc89d7478aaab498f78592c48dee48bf105ffe53194b579560bb9",
+      "figmaImage": "1fdba1e4d99587fce38ab2aef6f3e5a759b57015",
+      "sourceNode": "345:348"
+    },
+    {
+      "name": "p1-tabs-1-actions-1-word",
+      "sha256": "67a9143a059f6d18022a9d4fae5a168a8d10922602539d90947ae1cf29a41a96",
+      "figmaImage": "8c0ebc497c1ab8781f7cd01ea35402aa3ebcc24b",
+      "sourceNode": "345:349"
+    },
+    {
+      "name": "p1-tabs-1-actions-2-word",
+      "sha256": "cc12ec43cc150b176cdf2047aeb6cfb4a75ac0966102d82a9386da1d0bcd1e98",
+      "figmaImage": "0edbe4e285f4ce2904e1b325289e76dd89f5ad70",
+      "sourceNode": "345:350"
+    },
+    {
+      "name": "p1-tabs-1-actions-3-word",
+      "sha256": "41edeb75d9b9305c2fd9ede9c84f58e9923d2af5344caa7209c8bd18a56010ec",
+      "figmaImage": "11b9f122850aefd81f4095da6701d2615597fb08",
+      "sourceNode": "345:351"
+    },
+    {
+      "name": "p1-tabs-1-actions-4-word",
+      "sha256": "fb733849f895066ee2f8e4a68a9edd30185aa294cffa6c29f1c0435d65e5657a",
+      "figmaImage": "099d068d4ae6703b2077ff16f6b69014522baa10",
+      "sourceNode": "345:352"
+    },
+    {
+      "name": "p1-tabs-1-actions-5-word",
+      "sha256": "e1aef93c03794cd45dad2f0854b69f004eaf54df8162d65e69f411f2db2c81a0",
+      "figmaImage": "0e2caee3e45031206c048ccb57d835c1d34c5930",
+      "sourceNode": "345:353"
+    },
+    {
+      "name": "p1-tabs-1-actions-6-word",
+      "sha256": "df3f39b81494254497f18cb4161bf3cb731fb5ec536ad73159ea514daab1158e",
+      "figmaImage": "38c1555f40d1506128d388f424b7d89d9aeeecf1",
+      "sourceNode": "345:354"
+    },
+    {
+      "name": "p1-tabs-1-more-1-detailatlas",
+      "sha256": "f7fffa103886e731951c4a1a777f6f13060d95227630b0b4967d2249b9e2bd32",
+      "figmaImage": "326e780c193bb67fd2ad71e094cf283206695a9e",
+      "sourceNode": "345:355"
+    },
+    {
+      "name": "p1-tabs-1-more-2-detailatlas",
+      "sha256": "74c9d5b2070a54893433fbb0868bd30cfe0e709c927f55b6ba5a25d6e2bd4ec6",
+      "figmaImage": "ea0b9c07a6888d642c4c2efa1bbb8f7f5382fd15",
+      "sourceNode": "345:356"
+    },
+    {
+      "name": "p1-tabs-1-more-4-detailatlas",
+      "sha256": "9a594e32d69a397f52da9d7861e654f45b7788560004bc1097019e24f43bf259",
+      "figmaImage": "fb5bf7bc5cf6ec835eea87c9bd0d5f99c8d48c34",
+      "sourceNode": "345:357"
+    },
+    {
+      "name": "p1-tabs-1-more-0-word",
+      "sha256": "0f21cb7e7e6eb66e90520d30dfacca496094fe970ccf22b2746adc8285525d82",
+      "figmaImage": "6fd6162a33dc773cb5302581933d97a1448bc36f",
+      "sourceNode": "345:358"
+    },
+    {
+      "name": "p1-tabs-1-more-1-word",
+      "sha256": "ce525e1fe0927e1f9499bfe06f64e0802567836550dd72359476a2edadb5ec75",
+      "figmaImage": "df232a3b26800f8a08355d7912bede1b56948ede",
+      "sourceNode": "345:359"
+    },
+    {
+      "name": "p1-tabs-1-more-2-word",
+      "sha256": "829d87cbf05ddec6adb4855f5a6bca5012baea8a4663a8232f6abd54267bca0f",
+      "figmaImage": "bbec7432886443a673737a8db94927daef134ecc",
+      "sourceNode": "345:360"
+    },
+    {
+      "name": "p1-tabs-1-more-3-word",
+      "sha256": "33750a24edbb0e0897f622a693a4dafaf67d9c5e04c3603d04df8a327281d00a",
+      "figmaImage": "d4c64386031c289fb30319b3714b2aa92de4d623",
+      "sourceNode": "345:361"
+    },
+    {
+      "name": "p1-tabs-1-more-4-word",
+      "sha256": "cd78796de1882d43f2e572d1d5f4d83cfb86f41b58a226b35cde345d8a54d564",
+      "figmaImage": "c7d0ab896c7008e80029f8484771c6da91eb3628",
+      "sourceNode": "345:362"
+    },
+    {
+      "name": "p1-tabs-1-more-5-word",
+      "sha256": "d8ff8abd9bec735ba803463d610402ef1c6262c1bc3a169f3556cced1c1cffec",
+      "figmaImage": "6abea9ac36f66628ac0b5408adcae409e711dc36",
+      "sourceNode": "345:363"
+    },
+    {
+      "name": "p1-tabs-2-actions-0-word",
+      "sha256": "1ce3e336087a63620c5aaa7dfcae83bbbe585b2ca75f76906cae002508f92a85",
+      "figmaImage": "219e3d19a18b9d790b40dff801721ec7aa1fcfb3",
+      "sourceNode": "345:364"
+    },
+    {
+      "name": "p1-tabs-2-actions-1-word",
+      "sha256": "372fb08fc1a4489b21768eaa787beb63419692d51bc65668040359c7bbbe806a",
+      "figmaImage": "73f94c5a8a9976aa00c36d285893abaf181e1d69",
+      "sourceNode": "345:365"
+    },
+    {
+      "name": "p1-tabs-2-actions-2-word",
+      "sha256": "2bfc8721ba7e092c5f5f7e6059f241924b5c23255a21008d993145606f7bd509",
+      "figmaImage": "b7061fb5ceaee84612ded290320cf4457a3c69a3",
+      "sourceNode": "345:366"
+    },
+    {
+      "name": "p1-tabs-2-actions-3-word",
+      "sha256": "b5ffc32c45dd085740974e2662db510fb833f57b6904061af2ad0ad86b81b622",
+      "figmaImage": "938c9287c29eeed8f44d507145a06b893cd5eb23",
+      "sourceNode": "345:367"
+    },
+    {
+      "name": "p1-tabs-2-actions-4-word",
+      "sha256": "4315602af09a4047fda5842f0e0024083f4c407675952ed49e033906663016fe",
+      "figmaImage": "8b412c6e0618a6b3c60944e7a1a791a6bab17a89",
+      "sourceNode": "345:368"
+    },
+    {
+      "name": "p1-tabs-2-actions-5-word",
+      "sha256": "9f5c3e8510fe7f052ddef210250f92ac9052f2e00fffd0c2560963ff95b66561",
+      "figmaImage": "7006174e7b730d8655a0ba7a9d6f16b1527aa5b6",
+      "sourceNode": "345:369"
+    },
+    {
+      "name": "p1-tabs-2-actions-6-word",
+      "sha256": "e139093b06a187535b3c6e467bf9c1b7ca11803d59048e9bdffe4adcf26dd8df",
+      "figmaImage": "62e5cd3ef0c8c53fcd0e838f150e38820022a1b9",
+      "sourceNode": "345:370"
+    },
+    {
+      "name": "p1-tabs-2-actions-7-word",
+      "sha256": "5a033e2887e56c5de3742ea1c3cc2a58384fe48e96a166b8eb396642627ca244",
+      "figmaImage": "24e1840dc674ad527e28a264c200ad8153dfc913",
+      "sourceNode": "345:371"
+    },
+    {
+      "name": "p1-tabs-2-second-sprites-cards",
+      "sha256": "e7fb08a8fd59998a6bf0227286ac168f1dbcf137a0ede71b766ede92622f4baf",
+      "figmaImage": "35d80a0711f570e8f497aad195078feea08d30cc",
+      "sourceNode": "345:372"
+    },
+    {
+      "name": "p1-tabs-2-second-sprites-pairs",
+      "sha256": "1dc013f21bafa0608630729877ca5b33531a0ef58b3dd0ef82c2c7509fafd136",
+      "figmaImage": "f530179f2a6c4f0f899995955ddb2e9b0fa20d38",
+      "sourceNode": "345:373"
+    },
+    {
+      "name": "p1-tabs-2-second-sprites-typing",
+      "sha256": "eb2cf8f2a929e683c244782ed7814f264d727cfa2442ebaebec6a9602cc57da2",
+      "figmaImage": "1147755dc5a83812e3e4367ae9db4a8d63ab5d30",
+      "sourceNode": "345:374"
+    },
+    {
+      "name": "p1-tabs-2-second-sprites-quiz",
+      "sha256": "99a2c98ec9f0b8afe3bae6356959cb3ba928544c902d599a799dcccd9626a264",
+      "figmaImage": "40f2f0c53cf7a9a5e3a2ec928a33bb80c0f58f5c",
+      "sourceNode": "345:375"
+    },
+    {
+      "name": "p1-tabs-2-second-wordsart-cards",
+      "sha256": "a143a4ba9b8addf8364229383a1fd4d15e3e8019a03bbe51c66865a7c5706aa0",
+      "figmaImage": "6a91e1506f54e717fa349b6778c3446249a1f8f2",
+      "sourceNode": "345:376"
+    },
+    {
+      "name": "p1-tabs-2-second-wordsart-pairs",
+      "sha256": "63457b3c4193b4ccb2afba5b03a236d41f37849616f6155b07ab275061353f12",
+      "figmaImage": "cb603f5a47a0ff79d679aafccaa8603349dc6041",
+      "sourceNode": "345:377"
+    },
+    {
+      "name": "p1-tabs-2-second-wordsart-typing",
+      "sha256": "8c28d636ebadfae92f1c0faee140203eca25dccb9625341f7303f8186078fa7e",
+      "figmaImage": "c7397f2833081ce8c34f7fd81db12036e4e88fd2",
+      "sourceNode": "345:378"
+    },
+    {
+      "name": "p1-tabs-2-second-wordsart-quiz",
+      "sha256": "675ee2cff9f59503cf17a33087474706c3a3429c5db562f1d9a9f48f1410d854",
+      "figmaImage": "1361917b561cd872a59bf5728bdcb62c919568e1",
+      "sourceNode": "345:379"
+    },
+    {
+      "name": "p1-tabs-4-ledger-quests-6-image",
+      "sha256": "b7d7069d7b82484d0310f3e754c6c5aac10ff0a6d6d3124348d96d46e8fdf3ea",
+      "figmaImage": "f7a11e71e4e0289a11e31a5b40586351e36fd38c",
+      "sourceNode": "345:380"
+    },
+    {
+      "name": "p1-tabs-4-ledger-quests-7-image",
+      "sha256": "d0f0c57e9a865c4d6a8a9c2c9c4cb74020ffab592f15eb42ba0ea73288b4fc47",
+      "figmaImage": "1b913be5476e29cb91717f3277e1029fbb3d5449",
+      "sourceNode": "345:381"
+    },
+    {
+      "name": "p1-tabs-4-ledger-quests-8-image",
+      "sha256": "f8ec29ec874cb9d7a0a6428c8dc4f74eccb533d8af11647e24d2ef572cebf2a2",
+      "figmaImage": "64f4c8b398855ef578ee342c3672bbc872d48797",
+      "sourceNode": "345:382"
+    },
+    {
+      "name": "p1-tabs-4-ledger-quests-9-image",
+      "sha256": "ad5bbbbb8d37b35d60bb0d93719a9960c0c233d9ac3929896c2d7a1c88455f40",
+      "figmaImage": "55f0239a105ccec7f9acf5b76ad172b83d4d1be9",
+      "sourceNode": "345:383"
+    },
+    {
+      "name": "p1-tabs-4-ledger-quests-10-image",
+      "sha256": "ced9d1d5feaac4f75353f3729db7f0c45af91587b817c9b30c123dff8b8a11ab",
+      "figmaImage": "e35c381276b334ba590946c5ef1d0fce5a6b8d94",
+      "sourceNode": "345:384"
+    },
+    {
+      "name": "p1-tabs-4-ledger-quests-11-image",
+      "sha256": "b3b02c90bbf0f2cba97c6b3a9e1d692044d767845e3dce731f5e52bfe6419f4a",
+      "figmaImage": "006132703fd94a6e4e7916358ecb4a72419ca89c",
+      "sourceNode": "345:385"
+    },
+    {
+      "name": "p1-tabs-4-ledger-quests-12-image",
+      "sha256": "eda14a6731504a9df645934ab3f5e7a71bf7623dc7e48681999e6fea9e077fca",
+      "figmaImage": "efb88a586d2f6dac35c6e97f62168d36c64a045e",
+      "sourceNode": "345:386"
+    },
+    {
+      "name": "p1-tabs-4-ledger-quests-13-image",
+      "sha256": "b3159cab49d97fac2c3ec342824184a4e125a4a19167cb05f82cc0c3bbb8c478",
+      "figmaImage": "8dc1b2fdd72b63d50c52cd8f0822acb0281bd67c",
+      "sourceNode": "345:387"
+    },
+    {
+      "name": "p1-tabs-4-ledger-quests-14-image",
+      "sha256": "eab0940597ac2208a735fc36000cec73ead4aff3a1162333d6c85a21d4bf109e",
+      "figmaImage": "75a56ce284ce95daada85df02ae0934bf09297e6",
+      "sourceNode": "345:388"
+    },
+    {
+      "name": "p1-tabs-4-ledger-quests-15-image",
+      "sha256": "ccdd867ee94007bfa0d638aad7450f62b91e66f017f52a2d4915c73284497e93",
+      "figmaImage": "01e0ed5dd7ea59332040ce53b7d642060a0ce0d9",
+      "sourceNode": "345:389"
+    },
+    {
+      "name": "p1-tabs-4-ledger-quests-16-image",
+      "sha256": "c97359f2c9569b3e4297d4d35d8f72f9ca94524209b97507ae7e4f5c1c019bb7",
+      "figmaImage": "b8df376c3e59852dea416b92d7b29f14a7d138cd",
+      "sourceNode": "345:390"
+    },
+    {
+      "name": "p1-tabs-4-ledger-quests-17-image",
+      "sha256": "05031980f0d0b5ba90daccdce8079b332997c5fbf7e9e1125a2baf4e26d86c8c",
+      "figmaImage": "e754302efa0d61d7bb7f5d97018dd4b5c779de3a",
+      "sourceNode": "345:391"
+    },
+    {
+      "name": "p1-tabs-4-ledger-graphics-unit1",
+      "sha256": "653b9c2772e015a7233cb534ffae3cb9e15cea60641245784cc991f5fa3241c3",
+      "figmaImage": "d99ce17cecbdeafe2b9c269559e74dc2338243a4",
+      "sourceNode": "345:392"
+    },
+    {
+      "name": "p1-tabs-4-ledger-graphics-unit2",
+      "sha256": "7a6b1e0ac5dc155051498ae0d2cdca7d16aa1ada0f94ea4192ebeb6cd89a6b39",
+      "figmaImage": "f1ce6cb3c9c0c7e4bae69bb579af883428d64ff9",
+      "sourceNode": "345:393"
+    },
+    {
+      "name": "p1-tabs-4-ledger-graphics-wordchain",
+      "sha256": "518aaf6287131a5bc09cac6fa0d75288dc4d63cbffe8a7a9148c1a32bd933421",
+      "figmaImage": "6af9ff3996335f8b2192d4b036401f16622b4973",
+      "sourceNode": "345:394"
+    },
+    {
+      "name": "motion-room",
+      "sha256": "bec969bf888b174309c23922cc1300917c0c0f571afc6cc7305338994aca1df5",
+      "figmaImage": "f5a0ebac509e7c8077e3b2a816d1d054dd5c5d03",
+      "sourceNode": "345:395"
+    },
+    {
+      "name": "motion-continue",
+      "sha256": "3a1bb45a811437efa317fb67aa2e9de83df903c7b53df436044eafe01bc3745d",
+      "figmaImage": "ae7ef230810672388c04b9bacc7d5ff3bb9480f0",
+      "sourceNode": "345:396"
+    },
+    {
+      "name": "motion-listening",
+      "sha256": "7ba36fa63c562ce2af0f7d9450509e6843eb11a36cae6c586a0a921a2ad342b8",
+      "figmaImage": "1fa7badeed7bec3dfd5a8e9d4db73f59da1eb33d",
+      "sourceNode": "345:397"
+    },
+    {
+      "name": "motion-grammar",
+      "sha256": "e028b1c249a00c79b0cb335f89fdaf302cac7a34fc893b6209311652872c906d",
+      "figmaImage": "fa550b70049a19c83cdd91d00f4526b305e87d54",
+      "sourceNode": "345:398"
+    },
+    {
+      "name": "motion-scenarios",
+      "sha256": "102f20cfde9a6c14f54f320130088a4db4f5adf30fa60d25fb462825ccdce315",
+      "figmaImage": "82d2c39668efd0d0f962c87281e2dcb990aad123",
+      "sourceNode": "345:399"
+    },
+    {
+      "name": "motion-hangul",
+      "sha256": "d9ef6d2e770bebe3d336d13a4cf48c2872c1be9285f2032ef793d9f32f828433",
+      "figmaImage": "632cde28dfd4277f970609dfebaf60262b9f76e8",
+      "sourceNode": "345:400"
+    },
+    {
+      "name": "motion-learningPath",
+      "sha256": "927f7048f0a50ad146a6a35c6715b557a0df6eda66088c77f9c08791d46f8fb7",
+      "figmaImage": "3f9372b5062e828bc3ef23f277ded95a88754415",
+      "sourceNode": "345:401"
+    },
+    {
+      "name": "motion-initials",
+      "sha256": "1c524f96133ff3a6e6814188b05815ba9defa3d71defc427074d1011cc7c37b5",
+      "figmaImage": "51a889a1433376ad7bd1170eb78de1c3c8ac24cc",
+      "sourceNode": "345:402"
+    },
+    {
+      "name": "motion-wordChain",
+      "sha256": "923a51f23c8aa97e4e7ac8320c5d6d11c10bca0ff86352e35ec8921692d40c57",
+      "figmaImage": "487c32274beecc717fbe5b8526f2c02541ea7bb1",
+      "sourceNode": "345:403"
+    },
+    {
+      "name": "globe/materials/Clean instrument.png",
+      "sha256": "23dfb9a77ccb39ad50dc88350a88a5cdda03c08b52587846f31e3f4f92e14772",
+      "figmaImage": "bd352568b4540d544583eac98016c49c63683e8b",
+      "sourceNode": "346:348"
+    },
+    {
+      "name": "globe/materials/Constellation atlas.png",
+      "sha256": "753ee315b723d7a14e3a22dbda32a80eab2fd5ac45c663ded06b2a168a66164f",
+      "figmaImage": "37aa84aef0641324f885777d1fe916984ed3c0f8",
+      "sourceNode": "346:349"
+    },
+    {
+      "name": "globe/materials/Constellations in Blender.png",
+      "sha256": "867fdfd203301c08e91514d22420c7482cf3982e67e6c4f0e65c3adf053881da",
+      "figmaImage": "02cbcf26844c33dd436a4a925b7137a72c0a0a0b",
+      "sourceNode": "346:350"
+    },
+    {
+      "name": "globe/materials/Fixed studio light.png",
+      "sha256": "55ecbd31a6c94b4e354f6ecf81b37aec38ffa1079acc9a2a85d38e8cd6272384",
+      "figmaImage": "0ec3865b01f8a60289e2b74b8ad6fec9cf623c5f",
+      "sourceNode": "346:351"
+    },
+    {
+      "name": "globe/materials/Foreground brass.png",
+      "sha256": "7e36c53d88505315d10d385b72abad8a844ad8d3017fd9f052d6945e39537e4b",
+      "figmaImage": "ef534ca9bea1ad837d5b1e1f50eefa957452f3bd",
+      "sourceNode": "346:352"
+    },
+    {
+      "name": "globe/materials/Indigo star atlas.png",
+      "sha256": "6bf7a8acf4b25437eb6553deb2c8f8f32a80bc86ee2121f9039e6c7384d34ae5",
+      "figmaImage": "172cee9d5077a02659f359d2456a24a2ed49f3bc",
+      "sourceNode": "346:353"
+    },
+    {
+      "name": "globe/source/indigo.png",
+      "sha256": "d17978f4a64a808b1bac9b0635cec49ec56289baa0525ae252be16353d016e8f",
+      "figmaImage": "9d88a5539ba6994b06eef9c76d9dd0a2cfebf874",
+      "sourceNode": "346:354"
+    },
+    {
+      "name": "globe/source/instrument-study.png",
+      "sha256": "0949ad8bcacbc5cd7fc48edf87db3d5b628612912b71bbf5eff5560ea95d6198",
+      "figmaImage": "4a8af4760707db2255a0aeb6ec21599c7153fb8d",
+      "sourceNode": "346:355"
+    },
+    {
+      "name": "hanok/plates/Dancheong.png",
+      "sha256": "d8814214f0a302fb2389f52d50b69ca3e80e46cee814bd72b9d74ccf2687c1e3",
+      "figmaImage": "5b19b24dcf39e6b5f7d2cf54e158b6761caae090",
+      "sourceNode": "346:356"
+    },
+    {
+      "name": "hanok/plates/Gye.png",
+      "sha256": "c0f2ddf77fc2ca8233f3c379630b27c8e9298a37a8224bea9acf95ecdfc43737",
+      "figmaImage": "5c8449d5cc0bab625deb03bec42aeb148a6e52cf",
+      "sourceNode": "346:357"
+    },
+    {
+      "name": "hanok/plates/Mein-Hanok.png",
+      "sha256": "f9164cdda0627707c119e286621342960399fda71fcbee5021497868fce6e861",
+      "figmaImage": "ebfc673186a106a6a95f53d473c5d53fcfcfdbb6",
+      "sourceNode": "346:358"
+    },
+    {
+      "name": "heute/approved-composition-base.png",
+      "sha256": "46049a562004446cc0e1496862b44a7df8454c67cb8d86284fb2f41d6b03d4b2",
+      "figmaImage": "98931e0d487809393075a68e04371fd6951b9211",
+      "sourceNode": "346:359"
+    },
+    {
+      "name": "lernen/Book.png",
+      "sha256": "339fef3b304f19aa7f436ee9a23ab6c52f62ffc49869bf390d9eae27cddc762c",
+      "figmaImage": "e5ee4503e9ad22bff67129156c5ded05971f1d0a",
+      "sourceNode": "346:360"
+    },
+    {
+      "name": "lernen/lettering/Buch-fotografieren.png",
+      "sha256": "680dd5d2caa95d3a22004991213f2e4876c337c212f9f50181fa25ed4647c521",
+      "figmaImage": "7c1ccd1d4999203ddbccbb9d757748a442613d9c",
+      "sourceNode": "346:361"
+    },
+    {
+      "name": "lernen/lettering/Buchstabe.png",
+      "sha256": "6ce930451118e638243b0ace715b16edd574df7720a6714af898b0ff8d4efc22",
+      "figmaImage": "2882189cb272216740a0f35c4368d788d7c56fab",
+      "sourceNode": "346:362"
+    },
+    {
+      "name": "lernen/lettering/Meine-Woerter.png",
+      "sha256": "122923c416425efa911112a535d99659e1ee4600fb025499283ad52b1d4b5eb3",
+      "figmaImage": "f004591cc08235e17616858b7674e14c707101dd",
+      "sourceNode": "346:363"
+    },
+    {
+      "name": "lernen/lettering/Nuancen.png",
+      "sha256": "01c886d4053848d0e9bc97013779b9715955810e8eafec79afff681e975b4b78",
+      "figmaImage": "7baf7ed9d399aa514b01cd5f447fdf1ba8875f66",
+      "sourceNode": "346:364"
+    },
+    {
+      "name": "lernen/lettering/Small-Talk.png",
+      "sha256": "30ce9d405dca0fffbad3be52175c1843e86c3109dd5e9abe4589dce06d11b4fb",
+      "figmaImage": "9f392c60db7659474f4be4430bfbce8afd1df023",
+      "sourceNode": "346:365"
+    },
+    {
+      "name": "lernen/lettering/Wiederholen.png",
+      "sha256": "d4628b262eba3a1ac2b065b8eb3daef92193dc3b6b7f7701b49745c53be1ff64",
+      "figmaImage": "1ac09126f4580475a6d8d5f5aecb331b2d199c7f",
+      "sourceNode": "346:366"
+    },
+    {
+      "name": "shared/controls/back.png",
+      "sha256": "36d39b1f1868036ee397efea90b8b2c923119a1016da0b901161a59a376178be",
+      "figmaImage": "a77ed1a32a988e6b0cf630d68152f2389e11eaea",
+      "sourceNode": "346:367"
+    },
+    {
+      "name": "shared/controls/bookmark.png",
+      "sha256": "35c2f4eedef64fdc79e26d80b507fb3f5348c7016c85386249d5c454b3d4db91",
+      "figmaImage": "2d1ae34dbae159c56299e1547b38379a41cebac1",
+      "sourceNode": "346:368"
+    },
+    {
+      "name": "shared/controls/digit-4.png",
+      "sha256": "1019a161c89814ae80a9d32cb1853d2f4e6435fcbe638d1109bc0a84b998f4eb",
+      "figmaImage": "97fdcd55d9875bf3abcfb832c2151ac9b81bab09",
+      "sourceNode": "346:369"
+    },
+    {
+      "name": "shared/controls/digit-5.png",
+      "sha256": "b87f523c4197a6dd1ae1816b9bd125a29d2325fd72469cb43b695cbb1f0aaa1d",
+      "figmaImage": "989901bb240dad5ef7f9a625be2a38028f55b183",
+      "sourceNode": "346:370"
+    },
+    {
+      "name": "shared/controls/digit-6.png",
+      "sha256": "b7af4de7b5bd4d3e64b7c77908d4f1f205f01ef4facb5c7a0ee38ac76d0ed936",
+      "figmaImage": "0da9e7306b233ae263a3693e4f4ad9d20fbd0883",
+      "sourceNode": "346:371"
+    },
+    {
+      "name": "shared/controls/digit-7.png",
+      "sha256": "5c1ed798017de6f7e36e68e2ee2052f7b9d0a375a98033942289e512bc8454c6",
+      "figmaImage": "8dd410996cdf066bdb9818b82c86a8e7774ace69",
+      "sourceNode": "346:372"
+    },
+    {
+      "name": "shared/controls/digit-8.png",
+      "sha256": "cf0ad7745c3c34e889c1d64de3e8cead7238106911ab3905028ac434fc5492fd",
+      "figmaImage": "01cb65b5b10b4465a43cefaacb7a41b80584f449",
+      "sourceNode": "346:373"
+    },
+    {
+      "name": "shared/controls/digit-9.png",
+      "sha256": "c3ca09fd9a4a93de7738e3ce2eb870e3d0bfb1735f875455cabe01fa467d3cea",
+      "figmaImage": "f90bd9c2b80f686cc667bb41439a56215fa6ab32",
+      "sourceNode": "346:374"
+    },
+    {
+      "name": "shared/controls/digit-slash.png",
+      "sha256": "d4d9d924e520d93f21aa486c3f83d41d8c1514ba9afd198d2c1779eca6e3521b",
+      "figmaImage": "cb092576a036a5bac2de0ece23161380296aba48",
+      "sourceNode": "346:375"
+    },
+    {
+      "name": "shared/controls/tab-material.png",
+      "sha256": "12fb7ce48f0d35547738d2a9b830dd52aad0419a366ebc0493e4b4c6127d07e2",
+      "figmaImage": "1e5d25150c1289d47180f65906320cade340dc88",
+      "sourceNode": "346:376"
+    },
+    {
+      "name": "shared/controls/tab-text.png",
+      "sha256": "5a5003dcf727cc68720ed22146a4ac8262bd0076877c2b608084b4fbcea44a74",
+      "figmaImage": "adc67480e15aeb5dd182300e2f4e0457e3aa1165",
+      "sourceNode": "346:377"
+    },
+    {
+      "name": "shared/levels/Suffix-2.png",
+      "sha256": "fee347e461e4fc0f610f80c38b5c65c4eceea006708fe4d8d5c2649f3bee797a",
+      "figmaImage": "eaa08a0c75047a8c97c8d4e440f7646882ddeb45",
+      "sourceNode": "346:378"
+    },
+    {
+      "name": "shared/navigation-four.png",
+      "sha256": "da8d27525b64b94ce63b84a834d96dab796db2aafd7a463fd2e4addb94e765ea",
+      "figmaImage": "1eda09e65c2efb1e903484530e1d3b0d52d119eb",
+      "sourceNode": "346:379"
+    },
+    {
+      "name": "shared/Themenblatt.png",
+      "sha256": "2bb2d0c84bd80e4dbbe7633d32439fa20ba9546e8202a68b884f12dc03413ca3",
+      "figmaImage": "b3437a06ebaef8d63bb10128464a80cdaf4c3da0",
+      "sourceNode": "346:380"
+    },
+    {
+      "name": "shared/Weiter-green.png",
+      "sha256": "3c7cc036618f3789a53ee46843c218d2e5ca722fad74213e3d11a266fe4c6bcb",
+      "figmaImage": "24c0cb6dce7ced2f6b0b87fcbe42c5c4b009c176",
+      "sourceNode": "346:381"
+    },
+    {
+      "name": "lernen/hd/parts/grammar-green.png",
+      "sha256": "5fdc5f1a3932792014ef094871e2bf4ab83dbeeafa1012556f5b139a551f16f1",
+      "figmaImage": "72f16c18733be97bce08f378451ad5ff97033384",
+      "sourceNode": "346:382"
+    },
+    {
+      "name": "lernen/hd/parts/grammar-red.png",
+      "sha256": "689a1ccf2fa063fe47009678c588aa1e23bc747f504e44d0209df70e14f1d0bf",
+      "figmaImage": "b6511f06239de5c3136b38b91be179a2f95ef043",
+      "sourceNode": "346:383"
+    },
+    {
+      "name": "lernen/hd/parts/hangul-a.png",
+      "sha256": "f510868a72ab173417e9985f8c83efdc553bbd37a521e14df0f3140fab6b5481",
+      "figmaImage": "c34d9b71d2f0679724cd89bec05f9d1b2de129c9",
+      "sourceNode": "346:384"
+    },
+    {
+      "name": "lernen/hd/parts/tea-base.png",
+      "sha256": "af13171fa3ba05c76ac5e01187562b7afd39db499a5aaa7979ce40def4b4d3a0",
+      "figmaImage": "0ca48119ea096dd96cd59f7f166fe344e8bf3c0e",
+      "sourceNode": "346:385"
+    },
+    {
+      "name": "lernen/hd/parts/tea-lid.png",
+      "sha256": "3df895f71ce21df7c95556cfe63c9ecc1144b1915f804671f7ab8ed0f3b725d2",
+      "figmaImage": "dc653c2d3cb68d17f591306709c9c9bcb971c1e6",
+      "sourceNode": "346:386"
+    },
+    {
+      "name": "lernen/hd/Lernen-HD.png",
+      "sha256": "68438e8f99c015bb006160fe0ab5287a6a4eca9cd574c895b4d9eaceb39e06dd",
+      "figmaImage": "b059e5b303fe98c63201ec6441e3d95e4137c6aa",
+      "sourceNode": "347:348"
+    },
+    {
+      "name": "lernen/hd/Lernen-HD-registered.png",
+      "sha256": "bcd97962ec3bcd99ea5bdabd3df0b84cb228f043d9d2075848b02de5a0a8610c",
+      "figmaImage": "ce197d0846ee6571ef4c73deaa799f2670883f38",
+      "sourceNode": "347:349"
+    }
+  ]
+}

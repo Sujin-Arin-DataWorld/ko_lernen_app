@@ -3439,7 +3439,7 @@ class AppL10nDe extends AppL10n {
   String get settingsUserLevelChange => 'Level ändern';
 
   @override
-  String get statsXpTitle => 'Szenario-Fortschritt';
+  String get statsXpTitle => 'Lernpunkte (XP)';
 
   @override
   String get statsXp => 'XP';
@@ -5152,6 +5152,21 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get profileTitle => 'Profil';
+
+  @override
+  String get profileMenuGoal => 'Lernziel';
+
+  @override
+  String get profileMenuLevel => 'Startniveau ändern';
+
+  @override
+  String get profileMenuStats => 'Lernstatistik';
+
+  @override
+  String get profileMenuAccount => 'Konto & Gruppe';
+
+  @override
+  String get profileNavRewards => 'Belohnungen';
 
   @override
   String get profileGuestName => 'Gast';
@@ -8639,6 +8654,63 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get soriStageNavGye => 'Gye';
+
+  @override
+  String get soriStageNavRewards => 'Belohnungen';
+
+  @override
+  String get fiveTabsPrevious => 'Bisher gelernt';
+
+  @override
+  String get fiveTabsPreviousEmpty =>
+      'Dein erster geübter Ausdruck erscheint hier.';
+
+  @override
+  String get fiveTabsDailyTasks => 'Lernaufgaben';
+
+  @override
+  String get fiveTabsHanokTasks => 'Hanok-Aufgaben';
+
+  @override
+  String get fiveTabsOwned => 'In deiner Sammlung';
+
+  @override
+  String get fiveTabsExample => 'Übungsbeispiel';
+
+  @override
+  String get fiveTabsHearingQuestion => 'Was hörst du?';
+
+  @override
+  String get fiveTabsAllScenarios => 'Alle Szenarien';
+
+  @override
+  String get fiveTabsAllListening => 'Alle Hörübungen';
+
+  @override
+  String get fiveTabsFirstUnit => 'Erste neue Einheit';
+
+  @override
+  String get fiveTabsSecondUnit => 'Zweite neue Einheit';
+
+  @override
+  String get fiveTabsCredited => 'Gutgeschrieben';
+
+  @override
+  String get fiveTabsPending => 'Noch offen';
+
+  @override
+  String get fiveTabsChoosePack => 'Wortpaket wählen';
+
+  @override
+  String fiveTabsNeedWords(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'mindestens $count Wörtern',
+      one: 'mindestens einem Wort',
+    );
+    return 'Für diese Übung brauchst du ein Paket mit $_temp0.';
+  }
 
   @override
   String get soriStageProfileTooltip => 'Profil';
