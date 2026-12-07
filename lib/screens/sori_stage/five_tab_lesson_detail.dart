@@ -6,6 +6,7 @@ import 'package:crypto/crypto.dart';
 import 'package:flutter/material.dart';
 
 import '../../widgets/sori/pressable.dart';
+import '../../widgets/sori/button.dart';
 
 import '../../features/study_library/typed_study_bookmark_store.dart';
 import '../../l10n/generated/app_localizations.dart';
@@ -374,13 +375,17 @@ class _FiveTabLessonDetailState extends State<FiveTabLessonDetail>
                   Text(t.fiveTabsHearingQuestion, textAlign: TextAlign.center),
                 for (final (index, choice) in example.choices.indexed) ...[
                   SizedBox(height: (index == 0 ? 39 : 78) * scale),
-                  TextButton(
-                    style: TextButton.styleFrom(
-                      padding: EdgeInsets.zero,
-                      minimumSize: const Size(48, 48),
+                  SoriButton.ghost(
+                    onTap: () => setState(() => _answer = choice.correct),
+                    label: choice.text.pick(lang),
+                    textRole: SoriButtonTextRole.learning,
+                    surfaceBuilder: (_, _) => ConstrainedBox(
+                      constraints: const BoxConstraints(
+                        minWidth: 48,
+                        minHeight: 48,
+                      ),
+                      child: line(choice.text.pick(lang), scale),
                     ),
-                    onPressed: () => setState(() => _answer = choice.correct),
-                    child: line(choice.text.pick(lang), scale),
                   ),
                 ],
                 if (_answer != null)
@@ -394,22 +399,22 @@ class _FiveTabLessonDetailState extends State<FiveTabLessonDetail>
               ],
               const SizedBox(height: 12),
               if (widget.openSession case final open?)
-                FilledButton(
-                  onPressed: () => _leave(open),
-                  child: Text(t.courseMissionStartPractice),
+                SoriButton.filled(
+                  onTap: () => _leave(open),
+                  label: t.courseMissionStartPractice,
                 ),
               if (widget.openCatalog case final open?)
-                TextButton(
-                  onPressed: () => _leave(open),
-                  child: Text(
-                    hearing ? t.fiveTabsAllListening : t.fiveTabsAllScenarios,
-                  ),
+                SoriButton.ghost(
+                  onTap: () => _leave(open),
+                  label: hearing
+                      ? t.fiveTabsAllListening
+                      : t.fiveTabsAllScenarios,
                 ),
-              TextButton(
-                onPressed: () => _leave(
+              SoriButton.ghost(
+                onTap: () => _leave(
                   (c) => Navigator.pushNamed<void>(c, '/study-library'),
                 ),
-                child: Text(t.studyLibraryAppBarTitle),
+                label: t.studyLibraryAppBarTitle,
               ),
             ],
           );

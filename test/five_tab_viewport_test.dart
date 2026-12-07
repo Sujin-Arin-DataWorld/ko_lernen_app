@@ -1,6 +1,7 @@
 import 'dart:ui' show DisplayFeature, DisplayFeatureState, DisplayFeatureType;
 
 import 'package:flutter/material.dart';
+import 'package:ko_lernen_app/l10n/generated/app_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ko_lernen_app/widgets/five_tab_artwork.dart';
 import 'package:ko_lernen_app/widgets/sori/approved_chrome_assets.dart';
@@ -38,6 +39,8 @@ void main() {
       final actions = <String>[];
       await tester.pumpWidget(
         MaterialApp(
+          localizationsDelegates: AppL10n.localizationsDelegates,
+          supportedLocales: AppL10n.supportedLocales,
           home: StatefulBuilder(
             builder: (context, update) => MediaQuery(
               data: MediaQuery.of(context).copyWith(

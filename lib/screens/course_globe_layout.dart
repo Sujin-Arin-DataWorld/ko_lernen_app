@@ -741,15 +741,15 @@ class _GlobeLayout extends StatelessWidget {
                 Wrap(
                   alignment: WrapAlignment.spaceBetween,
                   children: [
-                    TextButton(
+                    SoriButton.ghost(
                       key: const ValueKey('globe-levels'),
-                      onPressed: owner._chooseStage,
-                      child: Text(_stageName(level, owner._lang)),
+                      onTap: owner._chooseStage,
+                      label: _stageName(level, owner._lang),
                     ),
-                    TextButton(
+                    SoriButton.ghost(
                       key: const ValueKey('globe-topics'),
-                      onPressed: owner._toggleIndex,
-                      child: Text(t.clozeGroupAll),
+                      onTap: owner._toggleIndex,
+                      label: t.clozeGroupAll,
                     ),
                   ],
                 ),
@@ -787,14 +787,12 @@ class _GlobeLayout extends StatelessWidget {
                       padding: const EdgeInsets.all(12),
                       child: Text(_excerpt(unit), textAlign: TextAlign.center),
                     ),
-                  FilledButton(
+                  SoriButton.filled(
                     key: const ValueKey('globe-open-unit'),
-                    onPressed: owner._openUnit,
-                    child: Text(
-                      owner._progress!.currentUnitId == unit.id
-                          ? t.courseStudyStartNext
-                          : t.hangulCheckModePractice,
-                    ),
+                    onTap: owner._openUnit,
+                    label: owner._progress!.currentUnitId == unit.id
+                        ? t.courseStudyStartNext
+                        : t.hangulCheckModePractice,
                   ),
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,

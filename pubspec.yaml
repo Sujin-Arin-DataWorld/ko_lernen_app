@@ -142,6 +142,8 @@ flutter:
 
   assets:
     - assets/five_tabs/scenes.json
+    - assets/quests/lettering/de/
+    - assets/quests/lettering/en/
     - assets/five_tabs/art/
     - assets/five_tabs/globe/
     - assets/spielprofil/

@@ -5,6 +5,7 @@ import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 
+import 'quest_lettering.dart';
 import 'sori/pressable.dart';
 import 'sori/tokens.dart';
 
@@ -14,6 +15,8 @@ import 'package:flutter/services.dart';
 
 import 'sori/approved_chrome_assets.dart';
 import 'sori/profile_hopae.dart';
+import '../l10n/generated/app_localizations.dart';
+import '../models/learner_level.dart';
 
 part 'five_tab_scene.dart';
 part 'five_tab_illustration_contour.dart';
@@ -538,12 +541,13 @@ class _FiveTabArtworkState extends State<FiveTabArtwork>
   }
 
   String _description(_Zone z, _ArtLibrary library, bool english) {
+    final t = AppL10n.of(context);
     final values = widget.values;
     final gyeMember = (int.tryParse(values['gyeCount'] ?? '') ?? 0) > 0;
     final name = switch (z.id) {
-      'chime' => english ? 'Wind chime' : 'Windspiel',
-      'collection' when english => 'Collection chest · Unwrap gift',
-      'gye' when gyeMember => english ? 'Open group' : 'Gruppe öffnen',
+      'chime' => t.decorNamePunggyeong,
+      'collection' when english => t.fiveTabsCollectionChest,
+      'gye' when gyeMember => t.fiveTabsOpenGroup,
       _ => library.label(z, english),
     };
     final stage = int.tryParse(
@@ -560,15 +564,15 @@ class _FiveTabArtworkState extends State<FiveTabArtwork>
         "${values['dailyDone']}/3",
       'knot' when values['wordChainWins'] != null =>
         '${values['wordChainWins']}/${values['wordChainTarget'] ?? '10'}',
-      'chime' => _windState(values, english),
+      'chime' => _windState(values)?.label(t),
       'room' || 'hanok' when stage != null && stage > 0 =>
-        english ? 'Construction stage $stage' : 'Baustufe $stage',
+        t.fiveTabsConstructionStage(stage),
       'creditedAmount' || 'openAmount' => switch (values[z.id ==
               'creditedAmount'
           ? 'firstUnitCredited'
           : 'secondUnitCredited']) {
-        'true' => english ? 'Credited' : 'Gutgeschrieben',
-        'false' => english ? 'Still open' : 'Noch offen',
+        'true' => t.fiveTabsCredited,
+        'false' => t.fiveTabsStillOpen,
         _ => null,
       },
       _ => null,
@@ -653,16 +657,34 @@ class _FiveTabArtworkState extends State<FiveTabArtwork>
               padding: const EdgeInsets.symmetric(vertical: 3),
               child: TapRegion(
                 groupId: zone.id == 'level' ? _levelGroup : null,
-                child: OutlinedButton(
+                child: SoriPressable(
                   focusNode: zone.id == 'level' ? _levelFocus : null,
                   key: ValueKey('five-tab-action-${zone.id}'),
-                  style: OutlinedButton.styleFrom(
-                    minimumSize: const Size(48, 48),
-                    foregroundColor: const Color(0xff164936),
-                    alignment: Alignment.centerLeft,
+                  onTap: () => _activate(zone, keyboard: true),
+                  child: Semantics(
+                    button: true,
+                    label: _description(zone, lib, english),
+                    onTap: () => _activate(zone, keyboard: true),
+                    excludeSemantics: true,
+                    child: Container(
+                      constraints: const BoxConstraints(
+                        minWidth: 48,
+                        minHeight: 48,
+                      ),
+                      alignment: Alignment.centerLeft,
+                      padding: const EdgeInsets.all(8),
+                      decoration: BoxDecoration(
+                        border: Border.all(color: const Color(0xff164936)),
+                        borderRadius: BorderRadius.circular(SoriRadius.sm),
+                      ),
+                      child: widget.tabIndex == 4
+                          ? QuestInkText(
+                              _description(zone, lib, english),
+                              size: 16,
+                            )
+                          : Text(_description(zone, lib, english)),
+                    ),
                   ),
-                  onPressed: () => _activate(zone, keyboard: true),
-                  child: Text(_description(zone, lib, english)),
                 ),
               ),
             ),

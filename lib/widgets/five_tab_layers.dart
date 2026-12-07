@@ -122,8 +122,20 @@ class _FiveTabPaint extends StatelessWidget {
       final count = int.tryParse(values[key] ?? '');
       if (count == null) return null;
       final n = count.clamp(0, 3);
-      final text = l.id.endsWith('diamonds') ? '◆' * n + '◇' * (3 - n) : '$n/3';
-      return _rewardLine(l, text);
+      if (l.id.endsWith('diamonds')) {
+        return _place(
+          l,
+          child: FittedBox(
+            fit: BoxFit.scaleDown,
+            alignment: Alignment.centerLeft,
+            child: QuestProgressMarks(
+              List.generate(3, (i) => i < n),
+              size: (view as _SceneViewport).rewards!.fontSize(l.id),
+            ),
+          ),
+        );
+      }
+      return _rewardCount(l, '$n/3');
     }
     if (key == 'questStatus') {
       final value =
@@ -146,17 +158,14 @@ class _FiveTabPaint extends StatelessWidget {
           ),
         );
       }
-      final text = credited
-          ? (english ? 'Credited' : 'Gutgeschrieben')
-          : (english ? 'Still open' : 'Noch offen');
-      return _rewardLine(l, text);
+      return _rewardWord(l, credited ? 'credited' : 'open');
     }
     if (key == 'rewardAmount') return _place(l);
     if (key == 'wordChainWins') {
       final wins = int.tryParse(values[key] ?? '');
       if (wins == null) return null;
       if (l.id == 'reward-chain-count') {
-        return _rewardLine(l, '$wins/${values['wordChainTarget'] ?? '10'}');
+        return _rewardCount(l, '$wins/${values['wordChainTarget'] ?? '10'}');
       }
       if (l.data['threshold'] is num) {
         final on = wins >= (l.data['threshold'] as num);
@@ -229,52 +238,67 @@ class _FiveTabPaint extends StatelessWidget {
     }
     if (key == 'rewardOwnership') {
       if (l.id == 'reward-bojagi-caption') {
-        final caption = _windState(values, english);
-        if (caption == null) return null;
-        final preview =
-            values['ownsWindChime'] == 'false' &&
-            values['pendingWindChime'] == 'false' &&
-            values['wordChainTarget'] != null;
-        return _rewardLine(l, preview ? '+ 1 Bojagi' : caption);
+        final state = _windState(values);
+        if (state == null) return null;
+        final showGrant =
+            state == _WindState.preview && values['wordChainTarget'] != null;
+        return _rewardWord(
+          l,
+          showGrant ? 'plus_bojagi' : state.name,
+          alignment: Alignment.center,
+        );
       }
-      return _rewardLine(l, english ? 'Wind chime' : 'Windspiel');
+      return _rewardWord(l, 'q_punggyeong', alignment: Alignment.center);
     }
     return null;
   }
 
-  Widget _rewardLine(_Layer l, String text, {Rect? rect}) {
-    final size = (view as _SceneViewport).rewards!.fontSize(l.id);
-    final centered =
-        l.id == 'reward-wind-label' || l.id == 'reward-bojagi-caption';
-    final bold =
-        l.id == 'reward-wind-label' ||
-        l.id == 'rewards-daily-count' ||
-        l.id.startsWith('reward-row-lettering-');
+  Widget _rewardWord(
+    _Layer l,
+    String id, {
+    Alignment alignment = Alignment.centerLeft,
+  }) {
+    final art = QuestWordmark(
+      id,
+      alignment: alignment,
+      darkSurface: l.id == 'rewards-heading',
+    );
+    // The aligned line box includes leading. A tightly cropped wordmark
+    // should use the ink height appropriate to its role inside that box.
+    final height = switch (l.id) {
+      'reward-status-0' ||
+      'reward-status-1' ||
+      'reward-bojagi-caption' => math.max(12.5, 17 * view.scale),
+      'reward-wind-label' => math.max(14.0, 20 * view.scale),
+      _ => null,
+    };
     return _place(
       l,
-      rect: rect,
-      child: Align(
-        alignment: centered ? Alignment.center : Alignment.centerLeft,
-        child: Text(
-          text,
-          maxLines: 1,
-          softWrap: false,
-          textScaler: TextScaler.noScaling,
-          textAlign: centered ? TextAlign.center : TextAlign.left,
-          style: TextStyle(
-            inherit: false,
-            fontFamily: IntroFonts.serif,
-            fontFamilyFallback: const ['NotoSansKR'],
-            fontWeight: bold ? FontWeight.w700 : FontWeight.w400,
-            fontSize: size,
-            height: 1.28,
-            color: _colour(l.data['color'] as String?, const Color(0xff3d2c19)),
-            decoration: TextDecoration.none,
-          ),
-        ),
-      ),
+      rect: l.ink,
+      child: height == null
+          ? art
+          : Align(
+              alignment: alignment,
+              child: SizedBox(
+                height: height,
+                width: double.infinity,
+                child: art,
+              ),
+            ),
     );
   }
+
+  Widget _rewardCount(_Layer l, String text) => _place(
+    l,
+    child: FittedBox(
+      fit: BoxFit.scaleDown,
+      alignment: Alignment.centerLeft,
+      child: QuestInkText(
+        text,
+        size: (view as _SceneViewport).rewards!.fontSize(l.id),
+      ),
+    ),
+  );
 
   Widget _wallet(String amount) => LayoutBuilder(
     builder: (context, c) {
@@ -388,8 +412,18 @@ class _FiveTabPaint extends StatelessWidget {
             ),
           ),
         );
-      } else if (english && l.id.startsWith('reward-row-lettering-')) {
-        layers.add(_rewardLine(l, _englishArt[l.id]!, rect: l.ink));
+      } else if (_rewardWords[l.id] case final word?) {
+        layers.add(_rewardWord(l, word));
+      } else if (english && titles.contains(l.id)) {
+        layers.add(
+          _rewardWord(
+            l,
+            l.id == 'rewards-heading' ? 'rewards' : 'tasks',
+            alignment: l.id == 'rewards-heading'
+                ? Alignment.centerLeft
+                : Alignment.center,
+          ),
+        );
       } else if (l.binding != null) {
         final w = _bound(l);
         if (w != null) layers.add(w);
@@ -600,14 +634,15 @@ List<double> _sample(List track, double progress) {
   );
 }
 
+const _rewardWords = {
+  'reward-row-lettering-0': 'first',
+  'reward-row-lettering-1': 'second',
+  'reward-row-lettering-2': 'chain',
+};
+
 const _englishArt = {
   'today-heading': 'Today',
   'lernen-heading': 'Learn',
-  'rewards-heading': 'Rewards',
-  'rewards-task-heading': 'Quests',
-  'reward-row-lettering-0': 'First new unit',
-  'reward-row-lettering-1': 'Second new unit',
-  'reward-row-lettering-2': 'Word chain',
   'hanok-hanoktitle': 'Your first book awaits',
   'hanok-gyetitle': 'One team, one weekly goal',
   'hanok-solo': 'Continue on my own',
@@ -650,21 +685,12 @@ Widget _placeLayer(
       const {
             'today-heading',
             'lernen-heading',
-            'rewards-heading',
             'hanok-subtab-mein-hanok',
           }.contains(layer.id)
           ? const Color(0xfff8e2bb)
           : const Color(0xff654523),
       view.scale,
     );
-    if (layer.id == 'rewards-heading') {
-      // This embedded colour font supplies its own brown pigments. Retain the
-      // actual FiveHeading glyph outline and apply the light header ink.
-      child = ColorFiltered(
-        colorFilter: const ColorFilter.mode(Color(0xfff8e2bb), BlendMode.srcIn),
-        child: child,
-      );
-    }
   }
   final body =
       child ??

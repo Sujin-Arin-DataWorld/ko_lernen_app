@@ -6354,5 +6354,13 @@
   "courseStudyBuildSentence": "Sätze aus dieser Lektion bauen",
   "courseReadFirst": "Lies das Wort zuerst selbst laut.",
   "courseReadModelFirst": "Hör zuerst zu. Sprich das Wort dann nach.",
-  "courseCheckReading": "Aussprache vergleichen"
+  "courseCheckReading": "Aussprache vergleichen",
+  "fiveTabsCollected": "Gesammelt",
+  "fiveTabsBojagiReady": "Bojagi bereit",
+  "fiveTabsPreview": "Vorschau",
+  "fiveTabsStillOpen": "Noch offen",
+  "fiveTabsCollectionChest": "Sammeltruhe · Geschenk auspacken",
+  "fiveTabsOpenGroup": "Gruppe öffnen",
+  "fiveTabsConstructionStage": "Baustufe {stage}",
+  "@fiveTabsConstructionStage": {"placeholders": {"stage": {"type": "int"}}}
 }

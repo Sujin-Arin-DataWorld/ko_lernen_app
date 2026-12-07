@@ -95,18 +95,30 @@ class _ArtLibrary {
       labels[zone.id]?[english ? 1 : 0] ?? zone.name;
 }
 
-const _levels = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+final _levels = [for (final level in LearnerLevel.values) level.display];
 
-String? _windState(Map<String, String> values, bool english) {
+enum _WindState {
+  collected,
+  ready,
+  preview;
+
+  String label(AppL10n t) => switch (this) {
+    collected => t.fiveTabsCollected,
+    ready => t.fiveTabsBojagiReady,
+    preview => t.fiveTabsPreview,
+  };
+}
+
+_WindState? _windState(Map<String, String> values) {
   if (values['ownsWindChime'] == 'true') {
-    return english ? 'Collected' : 'Gesammelt';
+    return _WindState.collected;
   }
   if (values['pendingWindChime'] == 'true') {
-    return english ? 'Bojagi ready' : 'Bojagi bereit';
+    return _WindState.ready;
   }
   if (values['ownsWindChime'] == 'false' &&
       values['pendingWindChime'] == 'false') {
-    return english ? 'Preview' : 'Vorschau';
+    return _WindState.preview;
   }
   return null;
 }

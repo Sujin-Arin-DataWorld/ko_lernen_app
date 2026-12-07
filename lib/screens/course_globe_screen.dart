@@ -5,6 +5,8 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import '../widgets/sori/pressable.dart';
+import '../widgets/sori/button.dart';
+import '../widgets/app_loading.dart';
 import '../widgets/sori/sheet.dart';
 import '../widgets/sori/tokens.dart';
 
@@ -245,13 +247,10 @@ class _CourseGlobeScreenState extends State<CourseGlobeScreen>
         body: SafeArea(
           child: _failed
               ? Center(
-                  child: FilledButton(
-                    onPressed: _load,
-                    child: Text(t.btnRetry),
-                  ),
+                  child: SoriButton.filled(onTap: _load, label: t.btnRetry),
                 )
               : _ball == null
-              ? const Center(child: CircularProgressIndicator())
+              ? const Center(child: AppLoading())
               : ValueListenableBuilder(
                   valueListenable: _wallet,
                   builder: (context, state, _) =>

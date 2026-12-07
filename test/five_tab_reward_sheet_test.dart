@@ -1,14 +1,18 @@
 import 'dart:convert';
+import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
+import 'package:ko_lernen_app/l10n/generated/app_localizations.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ko_lernen_app/widgets/five_tab_artwork.dart';
+import 'package:ko_lernen_app/widgets/quest_lettering.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
+  final wordSizes = <String, Size>{};
   setUpAll(() async {
     final fonts =
         jsonDecode(await rootBundle.loadString('FontManifest.json')) as List;
@@ -18,6 +22,29 @@ void main() {
         loader.addFont(rootBundle.load(font['asset'] as String));
       }
       await loader.load();
+    }
+    for (final lang in ['de', 'en']) {
+      for (final word in [
+        'first',
+        'second',
+        'chain',
+        'credited',
+        'open',
+        'q_punggyeong',
+        'collected',
+        'ready',
+        'plus_bojagi',
+      ]) {
+        final path = 'assets/quests/lettering/$lang/${word}_light.png';
+        final bytes = await rootBundle.loadBuffer(path);
+        final descriptor = await ui.ImageDescriptor.encoded(bytes);
+        wordSizes[path] = Size(
+          descriptor.width.toDouble(),
+          descriptor.height.toDouble(),
+        );
+        descriptor.dispose();
+        bytes.dispose();
+      }
     }
   });
   for (final (size, inset) in const [
@@ -48,6 +75,7 @@ void main() {
                 locale: Locale(language),
                 supportedLocales: const [Locale('de'), Locale('en')],
                 localizationsDelegates: const [
+                  AppL10n.delegate,
                   GlobalMaterialLocalizations.delegate,
                   GlobalWidgetsLocalizations.delegate,
                   GlobalCupertinoLocalizations.delegate,
@@ -141,6 +169,29 @@ void main() {
 
         await tapRoute('dailyQuests');
         await tapRoute('collection');
+        Rect wordInk(String id, double floor, String word) {
+          final image = find.descendant(
+            of: layer(id),
+            matching: find.byType(Image),
+          );
+          final path =
+              (tester.widget<Image>(image).image as AssetImage).assetName;
+          expect(
+            path,
+            'assets/quests/lettering/$language/${word}_light.png',
+            reason: id,
+          );
+          final render = tester.renderObject<RenderImage>(image);
+          final source = wordSizes[path]!;
+          final frame = tester.getRect(image);
+          final ink = (render.alignment as Alignment).inscribe(
+            applyBoxFit(BoxFit.contain, source, frame.size).destination,
+            frame,
+          );
+          expect(ink.height, greaterThanOrEqualTo(floor - .01), reason: id);
+          return ink;
+        }
+
         Rect glyph(String id, double floor, String value) {
           final paragraph = tester.renderObject<RenderParagraph>(
             find.descendant(of: layer(id), matching: find.byType(RichText)),
@@ -157,7 +208,7 @@ void main() {
             greaterThanOrEqualTo(floor - .01),
             reason: id,
           );
-          expect(span.style!.fontFamily, 'Lora');
+          expect(span.style!.fontFamily, 'FiveQuest');
           expect(span.style!.decoration, TextDecoration.none);
           expect(paragraph.didExceedMaxLines, isFalse, reason: id);
           final bounds = paragraph
@@ -192,27 +243,26 @@ void main() {
               collected = owns;
             });
             await tester.pump();
-            final en = lang == 'en';
             final daily = glyph('rewards-daily-count', 12, '$done/3');
-            final diamonds = glyph(
-              'rewards-daily-diamonds',
-              12,
-              '◆' * done + '◇' * (3 - done),
+            final marks = find.descendant(
+              of: layer('rewards-daily-diamonds'),
+              matching: find.byType(QuestProgressMarks),
             );
+            expect(
+              tester.widget<QuestProgressMarks>(marks).states,
+              List.generate(3, (i) => i < done),
+            );
+            final diamonds = tester.getRect(marks);
             expect(diamonds.right, lessThanOrEqualTo(daily.left - .99));
-            final status0 = glyph(
+            final status0 = wordInk(
               'reward-status-0',
-              14,
-              done > 0
-                  ? (en ? 'Credited' : 'Gutgeschrieben')
-                  : (en ? 'Still open' : 'Noch offen'),
+              12.5,
+              done > 0 ? 'credited' : 'open',
             );
-            final status1 = glyph(
+            final status1 = wordInk(
               'reward-status-1',
-              14,
-              done == 3
-                  ? (en ? 'Credited' : 'Gutgeschrieben')
-                  : (en ? 'Still open' : 'Noch offen'),
+              12.5,
+              done == 3 ? 'credited' : 'open',
             );
             final chain = glyph(
               'reward-chain-count',
@@ -223,43 +273,28 @@ void main() {
                   ? 6
                   : 10}/10',
             );
-            final wind = glyph(
-              'reward-wind-label',
-              14,
-              en ? 'Wind chime' : 'Windspiel',
-            );
-            final caption = glyph(
+            final wind = wordInk('reward-wind-label', 14, 'q_punggyeong');
+            final caption = wordInk(
               'reward-bojagi-caption',
-              14,
+              12.5,
               owns
-                  ? (en ? 'Collected' : 'Gesammelt')
+                  ? 'collected'
                   : done == 3
-                  ? (en ? 'Bojagi ready' : 'Bojagi bereit')
-                  : '+ 1 Bojagi',
+                  ? 'ready'
+                  : 'plus_bojagi',
             );
             expect(wind.bottom, lessThanOrEqualTo(caption.top - 1));
             expect(daily.overlaps(status0), isFalse);
             expect(chain.overlaps(status1), isFalse);
-            if (en) {
-              final first = glyph(
-                'reward-row-lettering-0',
-                14,
-                'First new unit',
-              );
-              final second = glyph(
-                'reward-row-lettering-1',
-                14,
-                'Second new unit',
-              );
-              final word = glyph('reward-row-lettering-2', 14, 'Word chain');
-              expect(
-                diamonds.overlaps(first) || daily.overlaps(first),
-                isFalse,
-              );
-              expect(first.bottom, lessThanOrEqualTo(status0.top));
-              expect(second.bottom, lessThanOrEqualTo(status1.top));
-              expect(word.bottom, lessThanOrEqualTo(chain.top));
-            }
+            final first = wordInk('reward-row-lettering-0', 14, 'first');
+            final second = wordInk('reward-row-lettering-1', 14, 'second');
+            final word = wordInk('reward-row-lettering-2', 14, 'chain');
+            expect(first.height, greaterThan(status0.height));
+            expect(second.height, greaterThan(status1.height));
+            expect(diamonds.overlaps(first) || daily.overlaps(first), isFalse);
+            expect(first.bottom, lessThanOrEqualTo(status0.top));
+            expect(second.bottom, lessThanOrEqualTo(status1.top));
+            expect(word.bottom, lessThanOrEqualTo(chain.top));
           }
         }
         // These previews play the two separately authored amount tracks. Opening
@@ -297,6 +332,7 @@ void main() {
         update(() => typeScale = 2);
         await tester.pump();
         await tester.ensureVisible(action('dailyQuests'));
+        await tester.pump();
         expect(hit('dailyQuests').height, greaterThanOrEqualTo(48));
         expect(
           find.descendant(
@@ -307,6 +343,7 @@ void main() {
         );
         await tapRoute('dailyQuests');
         await tester.ensureVisible(action('collection'));
+        await tester.pump();
         expect(
           find.descendant(
             of: action('collection'),

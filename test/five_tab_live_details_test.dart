@@ -22,6 +22,7 @@ import 'package:ko_lernen_app/screens/app_shell.dart';
 import 'package:ko_lernen_app/screens/sarangbang_furnish_screen.dart';
 import 'package:ko_lernen_app/services/room_layout_service.dart';
 import 'package:ko_lernen_app/services/storage_service.dart';
+import 'package:ko_lernen_app/services/yeopjeon_wallet_notifier.dart';
 import 'package:ko_lernen_app/theme.dart';
 import 'package:ko_lernen_app/widgets/five_tab_artwork.dart';
 import 'package:ko_lernen_app/widgets/sori/free_room_layer.dart';
@@ -175,6 +176,85 @@ void main() {
         expect(previous?.text.ko, market.scene.dialog.first.ko);
         expect(previous?.key, market.phrase.key);
       });
+    },
+  );
+
+  testWidgets(
+    'ledger pairs localized artwork with the live grant and quest labels',
+    (tester) async {
+      tester.view.physicalSize = const Size(390, 844);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.resetDevicePixelRatio);
+      addTearDown(tester.view.resetPhysicalSize);
+      final notifier = YeopjeonWalletNotifier();
+      addTearDown(notifier.dispose);
+      for (final lang in ['de', 'en']) {
+        await tester.pumpWidget(
+          MaterialApp(
+            key: ValueKey(lang),
+            locale: Locale(lang),
+            localizationsDelegates: AppL10n.localizationsDelegates,
+            supportedLocales: AppL10n.supportedLocales,
+            home: FiveTabRewardLedger(
+              tabIndex: 4,
+              onTabSelected: (_) {},
+              initialHanok: false,
+              initialQuests: const [],
+              wallet: notifier,
+            ),
+          ),
+        );
+        final de = lang == 'de';
+        final owner = find.byKey(const ValueKey('five-tab-grant-20'));
+        final second = find.byKey(const ValueKey('five-tab-grant-10'));
+        await pumpUntilFound(tester, owner);
+        final l10n = AppL10n.of(tester.element(owner));
+        Finder art(Finder parent, String word) => find.descendant(
+          of: parent,
+          matching: find.byWidgetPredicate(
+            (w) =>
+                w is Image &&
+                w.image is AssetImage &&
+                (w.image as AssetImage).assetName ==
+                    'assets/quests/lettering/$lang/$word.png',
+          ),
+        );
+        expect(
+          art(owner, de ? 'first_dark' : 'ledger_first_dark'),
+          findsOneWidget,
+        );
+        expect(art(second, 'pending_dark'), findsNothing);
+        final balance =
+            YeopjeonWallet.grandfather(sarangchaeStage: 0, b2Stage: 0).copyWith(
+              balance: 20,
+              completedSourceIds: const {'unit:a1-01'},
+              claims: {'daily:${Storage.todayIso()}:first': 20},
+            );
+        notifier.value = YeopjeonWalletReadState(wallet: balance);
+        await tester.pump();
+        expect(art(owner, 'credited_dark'), findsOneWidget);
+        expect(art(second, 'pending_dark'), findsOneWidget);
+        expect(
+          find.bySemanticsLabel(RegExp(l10n.fiveTabsPending)),
+          findsWidgets,
+        );
+        final hanok = find.byKey(const ValueKey('five-tab-hanok-quests'));
+        expect(art(hanok, 'hanok_tasks_light'), findsOneWidget);
+        await tester.tap(hanok);
+        await tester.pump();
+        expect(art(hanok, 'hanok_tasks_dark'), findsOneWidget);
+        final wind = find.byKey(
+          const PageStorageKey('five-tab-quest-q_punggyeong'),
+        );
+        expect(art(wind, 'q_punggyeong_dark'), findsOneWidget);
+        expect(
+          find.bySemanticsLabel(RegExp(de ? 'Windspiel' : 'Wind chime')),
+          findsWidgets,
+        );
+        expect(notifier.value.wallet, same(balance));
+        notifier.invalidate();
+      }
+      await tester.pumpWidget(const SizedBox.shrink());
     },
   );
 

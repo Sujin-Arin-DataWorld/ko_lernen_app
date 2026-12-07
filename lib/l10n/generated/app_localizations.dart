@@ -22961,6 +22961,48 @@ abstract class AppL10n {
   /// In de, this message translates to:
   /// **'Aussprache vergleichen'**
   String get courseCheckReading;
+
+  /// No description provided for @fiveTabsCollected.
+  ///
+  /// In de, this message translates to:
+  /// **'Gesammelt'**
+  String get fiveTabsCollected;
+
+  /// No description provided for @fiveTabsBojagiReady.
+  ///
+  /// In de, this message translates to:
+  /// **'Bojagi bereit'**
+  String get fiveTabsBojagiReady;
+
+  /// No description provided for @fiveTabsPreview.
+  ///
+  /// In de, this message translates to:
+  /// **'Vorschau'**
+  String get fiveTabsPreview;
+
+  /// No description provided for @fiveTabsStillOpen.
+  ///
+  /// In de, this message translates to:
+  /// **'Noch offen'**
+  String get fiveTabsStillOpen;
+
+  /// No description provided for @fiveTabsCollectionChest.
+  ///
+  /// In de, this message translates to:
+  /// **'Sammeltruhe · Geschenk auspacken'**
+  String get fiveTabsCollectionChest;
+
+  /// No description provided for @fiveTabsOpenGroup.
+  ///
+  /// In de, this message translates to:
+  /// **'Gruppe öffnen'**
+  String get fiveTabsOpenGroup;
+
+  /// No description provided for @fiveTabsConstructionStage.
+  ///
+  /// In de, this message translates to:
+  /// **'Baustufe {stage}'**
+  String fiveTabsConstructionStage(int stage);
 }
 
 class _AppL10nDelegate extends LocalizationsDelegate<AppL10n> {

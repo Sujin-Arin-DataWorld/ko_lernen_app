@@ -644,6 +644,9 @@ Future<void> _captureWholeShell(
   await settleSoriStageCaptureAssets(tester);
   final navigation = find.byKey(ValueKey('five-tab-nav-${tab.index}'));
   await pumpUntilFound(tester, navigation);
+  // The first shell can finish its scene JSON after the first asset pass.
+  // Resolve its newly inserted original images before recording the frame.
+  await settleSoriStageCaptureAssets(tester);
   if (tab.index != 0) {
     await tester.tap(navigation);
     await pumpSoriStage(tester);

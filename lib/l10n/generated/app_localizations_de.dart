@@ -13543,4 +13543,27 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get courseCheckReading => 'Aussprache vergleichen';
+
+  @override
+  String get fiveTabsCollected => 'Gesammelt';
+
+  @override
+  String get fiveTabsBojagiReady => 'Bojagi bereit';
+
+  @override
+  String get fiveTabsPreview => 'Vorschau';
+
+  @override
+  String get fiveTabsStillOpen => 'Noch offen';
+
+  @override
+  String get fiveTabsCollectionChest => 'Sammeltruhe · Geschenk auspacken';
+
+  @override
+  String get fiveTabsOpenGroup => 'Gruppe öffnen';
+
+  @override
+  String fiveTabsConstructionStage(int stage) {
+    return 'Baustufe $stage';
+  }
 }

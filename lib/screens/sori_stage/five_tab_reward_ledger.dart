@@ -3,8 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 
 import '../../widgets/sori/tokens.dart';
-
-import '../../widgets/sori/intro_tokens.dart';
+import '../../widgets/sori/pressable.dart';
 
 import '../../data/quest_catalog.dart';
 import '../../l10n/generated/app_localizations.dart';
@@ -14,6 +13,7 @@ import '../../services/quest_tracker.dart';
 import '../../services/storage_service.dart';
 import '../../services/yeopjeon_wallet_notifier.dart';
 import '../../widgets/five_tab_artwork.dart';
+import '../../widgets/quest_lettering.dart';
 
 /// A daily grant, a completed quest and a collected decoration have distinct
 /// records. Opening or expanding the ledger only reads those records.
@@ -147,45 +147,43 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
   Widget build(BuildContext context) {
     final t = AppL10n.of(context);
     final german = Localizations.localeOf(context).languageCode == 'de';
-    final lettering =
-        german && MediaQuery.textScalerOf(context).scale(16) <= 18;
+    final enlarged = MediaQuery.textScalerOf(context).scale(16) > 18;
+    final heading = german ? t.soriStageHanokTasks : t.homeQuestsCardTitle;
     return FiveTabDetailSurface(
       tabIndex: widget.tabIndex,
       onTabSelected: widget.onTabSelected,
       onBack: () => Navigator.pop(context),
-      title: t.homeQuestsCardTitle,
+      title: heading,
       ledger: true,
-      heading: lettering
+      heading: enlarged
+          ? null
+          : german
           ? FiveTabDetailIllustration(
               assetId: 'p1-tabs-4-ledger-title',
-              semanticLabel: t.homeQuestsCardTitle,
+              semanticLabel: heading,
             )
-          : null,
+          : QuestWordmark('tasks', label: heading, alignment: Alignment.center),
       child: LayoutBuilder(
         builder: (context, bounds) {
           final scale = bounds.maxWidth / 507.64;
-          Widget originalLabel(
-            String image,
-            String meaning,
-            double w,
-            double h,
-          ) => Align(
-            alignment: Alignment.centerLeft,
-            child: SizedBox(
-              width: w * scale,
-              height: h * scale,
-              child: ColorFiltered(
-                colorFilter: const ColorFilter.mode(
-                  Color(0xffffdf9d),
-                  BlendMode.srcIn,
-                ),
-                child: FiveTabDetailIllustration(
-                  assetId: image,
-                  fit: BoxFit.fill,
-                  semanticLabel: meaning,
-                ),
-              ),
-            ),
+          final titleSize = (25 * scale).clamp(17, 29).toDouble();
+          final detailSize = (18 * scale).clamp(14, 21).toDouble();
+          Widget label(
+            String id,
+            String text, {
+            bool status = false,
+            double? size,
+          }) => QuestWordmark(
+            id,
+            label: text,
+            darkSurface: true,
+            status: status,
+            size: size ?? (status ? detailSize : titleSize),
+          );
+          Widget action(String id, String name, String route) => ListTile(
+            title: label(id, name, size: (20 * scale).clamp(16, 23).toDouble()),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => _open(route),
           );
           return FutureBuilder<List<QuestProgress>>(
             future: _quests,
@@ -204,7 +202,7 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
               final owned = Storage.ownedDecor.toSet();
               Widget grant(
                 bool? credited,
-                String label,
+                String title,
                 String image,
                 int amount,
               ) {
@@ -216,10 +214,21 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
                 return ListTile(
                   key: ValueKey('five-tab-grant-$amount'),
                   minTileHeight: 82 * scale,
-                  title: lettering
-                      ? originalLabel(image, label, 247, 60)
-                      : Text(label),
-                  subtitle: Text(state),
+                  title: label(image, title),
+                  subtitle: Padding(
+                    padding: const EdgeInsets.only(top: 4),
+                    child: credited == null
+                        ? QuestInkText(
+                            state,
+                            size: detailSize,
+                            darkSurface: true,
+                          )
+                        : label(
+                            credited ? 'credited' : 'pending',
+                            state,
+                            status: true,
+                          ),
+                  ),
                   trailing: Semantics(
                     label: '+$amount',
                     child: SizedBox(
@@ -250,6 +259,9 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
                 final q = quests[id];
                 final known = q != null && q.completionVerified;
                 final name = german ? definition.name.de : definition.name.en;
+                final dailyName = german
+                    ? t.kkeunmariTitle
+                    : t.soriStageActivityTitle('kkeunmari');
                 final value = known
                     ? '${q.current.clamp(0, q.target)} / ${q.target}'
                     : '—';
@@ -273,45 +285,63 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
                   initiallyExpanded: !daily && id == 'q_punggyeong',
                   minTileHeight: 87 * scale,
                   trailing: illustration,
-                  title: daily && lettering
-                      ? originalLabel(
-                          'word-belohnungen-quest-wortkette',
-                          t.soriStageActivityTitle('kkeunmari'),
-                          144,
-                          45,
-                        )
-                      : Text(
-                          daily ? t.soriStageActivityTitle('kkeunmari') : name,
-                          style: TextStyle(
-                            fontFamily: IntroFonts.koreanDisplay,
-                            fontWeight: FontWeight.w600,
-                            fontSize: (25 * scale).clamp(16, 29).toDouble(),
+                  title: daily
+                      ? label(german ? 'chain' : 'ledger_chain', dailyName)
+                      : label(id, name),
+                  subtitle: Semantics(
+                    label: known ? '$value · $state' : value,
+                    excludeSemantics: true,
+                    child: Padding(
+                      padding: const EdgeInsets.only(top: 4),
+                      child: Wrap(
+                        spacing: 6,
+                        runSpacing: 4,
+                        crossAxisAlignment: WrapCrossAlignment.center,
+                        children: [
+                          QuestInkText(
+                            known ? '$value ·' : value,
+                            size: detailSize,
+                            darkSurface: true,
+                            status: true,
                           ),
-                        ),
-                  subtitle: Text(
-                    '$value · $state',
-                    style: TextStyle(
-                      fontSize: (19 * scale).clamp(14, 22).toDouble(),
+                          if (known)
+                            label(
+                              q.completed ? 'completed' : 'in_progress',
+                              state,
+                              status: true,
+                            ),
+                        ],
+                      ),
                     ),
                   ),
                   childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
                   expandedCrossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
+                    QuestInkText(
                       german
                           ? definition.description.de
                           : definition.description.en,
+                      size: (18 * scale).clamp(16, 20).toDouble(),
+                      darkSurface: true,
                     ),
                     if (owned.contains(definition.decorationSlug))
                       ListTile(
                         leading: const Icon(Icons.check_circle_outline),
-                        title: Text(t.fiveTabsOwned),
+                        title: label(
+                          'owned',
+                          t.fiveTabsOwned,
+                          size: detailSize,
+                        ),
                         onTap: () => _open('/sarangbang/furnish'),
                       ),
                     if (pending.contains(id))
                       ListTile(
                         leading: const Icon(Icons.card_giftcard),
-                        title: Text(t.questsOpenGiftCta),
+                        title: label(
+                          'open_gift',
+                          t.questsOpenGiftCta,
+                          size: detailSize,
+                        ),
                         onTap: () => _open('/bojagi'),
                       ),
                   ],
@@ -320,41 +350,43 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
 
               Widget sectionButton(bool section) {
                 final selected = _hanok == section;
+                void select() => setState(() => _hanok = section);
                 return Semantics(
+                  button: true,
                   selected: selected,
-                  child: OutlinedButton(
+                  onTap: select,
+                  child: SoriPressable(
                     key: ValueKey(
                       section
                           ? 'five-tab-hanok-quests'
                           : 'five-tab-daily-quests',
                     ),
-                    onPressed: () => setState(() => _hanok = section),
-                    style: OutlinedButton.styleFrom(
-                      backgroundColor: selected
-                          ? const Color(0xff234f40)
-                          : const Color(0xfffae9c9),
-                      foregroundColor: selected
-                          ? const Color(0xffffefcf)
-                          : const Color(0xff382518),
-                      minimumSize: Size(
-                        48,
-                        (66 * scale).clamp(48, 86).toDouble(),
+                    onTap: select,
+                    child: Container(
+                      constraints: BoxConstraints(
+                        minWidth: 48,
+                        minHeight: (66 * scale).clamp(48, 86).toDouble(),
                       ),
                       padding: const EdgeInsets.symmetric(
                         horizontal: 6,
                         vertical: 6,
                       ),
-                      shape: RoundedRectangleBorder(
+                      decoration: BoxDecoration(
+                        color: selected
+                            ? const Color(0xff234f40)
+                            : const Color(0xfffae9c9),
+                        border: Border.all(color: const Color(0xff705f43)),
                         borderRadius: BorderRadius.circular(SoriRadius.xxs),
                       ),
-                    ),
-                    child: Text(
-                      section ? t.fiveTabsHanokTasks : t.fiveTabsDailyTasks,
-                      style: TextStyle(
-                        fontFamily: IntroFonts.koreanDisplay,
-                        fontSize: (21 * scale).clamp(14, 24).toDouble(),
+                      child: QuestWordmark(
+                        section ? 'hanok_tasks' : 'daily_tasks',
+                        label: section
+                            ? t.fiveTabsHanokTasks
+                            : t.fiveTabsDailyTasks,
+                        darkSurface: selected,
+                        size: (23 * scale).clamp(15, 25).toDouble(),
+                        alignment: Alignment.center,
                       ),
-                      textAlign: TextAlign.center,
                     ),
                   ),
                 );
@@ -363,13 +395,18 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
               return ListView(
                 padding: const EdgeInsets.fromLTRB(12, 4, 12, 16),
                 children: [
-                  Row(
-                    children: [
-                      Expanded(child: sectionButton(false)),
-                      const SizedBox(width: 8),
-                      Expanded(child: sectionButton(true)),
-                    ],
-                  ),
+                  if (enlarged && bounds.maxWidth < 440) ...[
+                    sectionButton(false),
+                    const SizedBox(height: 8),
+                    sectionButton(true),
+                  ] else
+                    Row(
+                      children: [
+                        Expanded(child: sectionButton(false)),
+                        const SizedBox(width: 8),
+                        Expanded(child: sectionButton(true)),
+                      ],
+                    ),
                   SizedBox(height: 18 * scale),
                   if (_hanok)
                     for (final id in _illustrations.keys) quest(id)
@@ -394,26 +431,20 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
                             spacing: 12,
                             runSpacing: 4,
                             children: [
-                              Text(
+                              QuestProgressMarks(
                                 [
-                                      progress.first,
-                                      progress.second,
-                                      progress.wind?.completed,
-                                    ]
-                                    .map(
-                                      (done) => switch (done) {
-                                        true => '◆',
-                                        false => '◇',
-                                        null => '·',
-                                      },
-                                    )
-                                    .join(' '),
+                                  progress.first,
+                                  progress.second,
+                                  progress.wind?.completed,
+                                ],
+                                size: MediaQuery.textScalerOf(context)
+                                    .scale(detailSize),
+                                darkSurface: true,
                               ),
-                              Text(
+                              QuestInkText(
                                 '${progress.doneCount ?? '—'} / 3',
-                                style: const TextStyle(
-                                  fontWeight: FontWeight.w700,
-                                ),
+                                size: detailSize + 2,
+                                darkSurface: true,
                               ),
                             ],
                           ),
@@ -423,38 +454,26 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
                     grant(
                       progress.first,
                       t.fiveTabsFirstUnit,
-                      'word-belohnungen-quest-erste-neue-einheit',
+                      german ? 'first' : 'ledger_first',
                       20,
                     ),
                     grant(
                       progress.second,
                       t.fiveTabsSecondUnit,
-                      'word-belohnungen-quest-zweite-neue-einheit',
+                      german ? 'second' : 'ledger_second',
                       10,
                     ),
                     quest('q_punggyeong', daily: true),
                   ],
                   const Divider(),
-                  ListTile(
-                    title: Text(t.questsTitle),
-                    trailing: const Icon(Icons.chevron_right),
-                    onTap: () => _open('/quests'),
-                  ),
-                  ListTile(
-                    title: Text(t.soriStageOpenBojagi),
-                    trailing: const Icon(Icons.chevron_right),
-                    onTap: () => _open('/bojagi'),
-                  ),
+                  action('special_quests', t.questsTitle, '/quests'),
+                  action('open_bojagi', t.soriStageOpenBojagi, '/bojagi'),
                   if (_hanok)
-                    ListTile(
-                      title: Text(t.soriStageHanokStamps),
-                      trailing: const Icon(Icons.chevron_right),
-                      onTap: () => _open('/dojangcheop'),
-                    ),
-                  ListTile(
-                    title: Text(t.sarangbangStudyFurnish),
-                    trailing: const Icon(Icons.chevron_right),
-                    onTap: () => _open('/sarangbang/furnish'),
+                    action('stamps', t.soriStageHanokStamps, '/dojangcheop'),
+                  action(
+                    'furnish',
+                    t.sarangbangStudyFurnish,
+                    '/sarangbang/furnish',
                   ),
                 ],
               );

@@ -6173,5 +6173,13 @@
   "courseStudyBuildSentence": "Build sentences from this lesson",
   "courseReadFirst": "Read the word aloud on your own first.",
   "courseReadModelFirst": "Listen first, then say the word aloud.",
-  "courseCheckReading": "Check the pronunciation"
+  "courseCheckReading": "Check the pronunciation",
+  "fiveTabsCollected": "Collected",
+  "fiveTabsBojagiReady": "Bojagi ready",
+  "fiveTabsPreview": "Preview",
+  "fiveTabsStillOpen": "Still open",
+  "fiveTabsCollectionChest": "Collection chest · Unwrap gift",
+  "fiveTabsOpenGroup": "Open group",
+  "fiveTabsConstructionStage": "Construction stage {stage}",
+  "@fiveTabsConstructionStage": {"placeholders": {"stage": {"type": "int"}}}
 }

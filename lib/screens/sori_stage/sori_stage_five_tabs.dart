@@ -32,6 +32,7 @@ import '../../services/today_learning_snapshot.dart';
 import '../../services/vocab_pack_service.dart';
 import '../../widgets/five_tab_artwork.dart';
 import '../../widgets/sori/dialog.dart';
+import '../../widgets/sori/button.dart';
 import '../../widgets/sori/free_room_layer.dart';
 import '../../widgets/sori/level_filter_bar.dart';
 import '../../widgets/sori/learning_focus.dart';
@@ -333,13 +334,13 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
         title: Text(t.settingsBrowseLevelTitle),
         content: Text('${picked.display}\n${t.settingsBrowseLevelDescription}'),
         actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(context, false),
-            child: Text(t.btnCancel),
+          SoriButton.ghost(
+            onTap: () => Navigator.pop(context, false),
+            label: t.btnCancel,
           ),
-          FilledButton(
-            onPressed: () => Navigator.pop(context, true),
-            child: Text(t.btnApply),
+          SoriButton.filled(
+            onTap: () => Navigator.pop(context, true),
+            label: t.btnApply,
           ),
         ],
       ),
@@ -622,14 +623,14 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
                       ),
                     ),
                     const SizedBox(height: 8),
-                    FilledButton(
-                      onPressed: () => openRoom('/sarangbang'),
-                      child: Text(t.sarangbangStudyTitle),
+                    SoriButton.filled(
+                      onTap: () => openRoom('/sarangbang'),
+                      label: t.sarangbangStudyTitle,
                     ),
-                    TextButton(
+                    SoriButton.ghost(
                       key: const ValueKey('five-tab-room-furnish'),
-                      onPressed: () => openRoom('/sarangbang/furnish'),
-                      child: Text(t.sarangbangStudyFurnish),
+                      onTap: () => openRoom('/sarangbang/furnish'),
+                      label: t.sarangbangStudyFurnish,
                     ),
                   ],
                 );
@@ -657,9 +658,9 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
               viewportWidth: MediaQuery.sizeOf(context).width,
               title: AppL10n.of(context).soriStageNavHanok,
               actions: [
-                TextButton(
-                  onPressed: () => Navigator.pushNamed(context, '/hanok'),
-                  child: Text(AppL10n.of(context).sarangbangReturnCourtyard),
+                SoriButton.ghost(
+                  onTap: () => Navigator.pushNamed(context, '/hanok'),
+                  label: AppL10n.of(context).sarangbangReturnCourtyard,
                 ),
               ],
             ),

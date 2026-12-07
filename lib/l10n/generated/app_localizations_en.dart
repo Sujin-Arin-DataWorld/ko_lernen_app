@@ -13478,4 +13478,27 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get courseCheckReading => 'Check the pronunciation';
+
+  @override
+  String get fiveTabsCollected => 'Collected';
+
+  @override
+  String get fiveTabsBojagiReady => 'Bojagi ready';
+
+  @override
+  String get fiveTabsPreview => 'Preview';
+
+  @override
+  String get fiveTabsStillOpen => 'Still open';
+
+  @override
+  String get fiveTabsCollectionChest => 'Collection chest · Unwrap gift';
+
+  @override
+  String get fiveTabsOpenGroup => 'Open group';
+
+  @override
+  String fiveTabsConstructionStage(int stage) {
+    return 'Construction stage $stage';
+  }
 }
