@@ -655,8 +655,8 @@ class _HangulStartScreenState extends State<HangulStartScreen>
               Wrap(
                 alignment: WrapAlignment.center,
                 children: [
-                  // l10n: exempt — the Korean teaching formula is identical in both locales.
                   if (first)
+                    // l10n: exempt — Korean teaching formula, identical in both locales.
                     Text('ㅇ + ㅏ = ', style: HangulStartStyle.korean(32)),
                   Column(
                     mainAxisSize: MainAxisSize.min,

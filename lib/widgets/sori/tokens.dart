@@ -655,6 +655,7 @@ class SoriFonts {
   /// Legacy interface face for consumers not yet using [SoriLocaleFonts].
   /// It covers Korean, German and English without OS fallback.
   static const String interface = 'Paperlogy';
+  static const String questLettering = 'FiveQuest';
   static const List<String> fallback = [];
 }
 

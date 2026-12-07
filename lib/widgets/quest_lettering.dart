@@ -1,6 +1,8 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'sori/tokens.dart';
+import 'sori/intro_tokens.dart';
 
 /// Artwork has separate ink for emerald cloth and light paper. The localized
 /// label also supplies a reflowable version when the user enlarges text.
@@ -84,8 +86,8 @@ class QuestInkText extends StatelessWidget {
       textAlign: textAlign,
       style: TextStyle(
         inherit: false,
-        fontFamily: 'FiveQuest',
-        fontFamilyFallback: const ['Lora', 'NotoSansKR'],
+        fontFamily: SoriFonts.questLettering,
+        fontFamilyFallback: const [IntroFonts.serif, SoriFonts.korean],
         color: Colors.white,
         fontSize: size,
         height: 1.35,
