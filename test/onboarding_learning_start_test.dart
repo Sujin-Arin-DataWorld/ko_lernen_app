@@ -28,7 +28,7 @@ import 'package:ko_lernen_app/features/content_learning/content_learning_catalog
 import 'package:ko_lernen_app/features/content_learning/content_learning_models.dart';
 import 'package:ko_lernen_app/services/today_learning_snapshot.dart';
 import 'package:ko_lernen_app/theme.dart';
-import 'package:ko_lernen_app/widgets/sori/hangul_start_today.dart';
+import 'package:ko_lernen_app/widgets/five_tab_artwork.dart';
 
 import 'support/sori_stage_pump.dart';
 import 'support/sori_speech_stubs.dart';
@@ -305,20 +305,21 @@ void main() {
         );
         await pumpSoriStage(tester, frames: 4);
         final t = lookupAppL10n(Locale(locale));
-        final focusCard = find.byType(HangulStartTodayCard);
-        await pumpUntilFound(tester, focusCard);
+        final artwork = find.byType(FiveTabArtwork);
+        final start = find.byKey(const ValueKey('five-tab-action-continue'));
+        await pumpUntilFound(tester, start);
         expect(
-          find.descendant(
-            of: focusCard,
-            matching: find.text(t.todayFirstSyllable),
+          tester.widget<FiveTabArtwork>(artwork).values['unitTitle'],
+          anyOf(
+            t.todayFirstSyllable,
+            ((await _focus()).today.pick as HangulIntroPick)
+                .start
+                ?.nextLesson
+                ?.title
+                .pick(locale),
           ),
-          findsOneWidget,
         );
-        final start = find.descendant(
-          of: focusCard,
-          matching: find.text(t.todayStartHangul),
-        );
-        await tester.ensureVisible(start);
+        expect(start.hitTestable(), findsOneWidget);
         await tester.tap(start);
         await pumpSoriStage(tester, frames: 3);
         expect(opened, ['/hangul-start']);
@@ -337,14 +338,8 @@ void main() {
         nav.currentState!.popUntil((route) => route.isFirst);
         await pumpSoriStage(tester, frames: 4);
         expect(startScreen, findsNothing);
-        await pumpUntilFound(tester, find.text(t.hangulStartResume));
-        expect(
-          find.descendant(
-            of: focusCard,
-            matching: find.text(t.hangulStartResume),
-          ),
-          findsOneWidget,
-        );
+        await pumpUntilFound(tester, start);
+        expect(start.hitTestable(), findsOneWidget);
         expect(
           (await _focus()).destination?.arguments,
           HangulStartEntry.resume,

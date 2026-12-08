@@ -1,0 +1,57 @@
+{
+  "file": "sori-shell-rewards-390-de-bundled-first-course.png",
+  "captured_at_utc": "2026-12-07T14:47:25.018965Z",
+  "source_revision": "19938b9",
+  "scope": "actual SoriStageShell; isolated widget-test account",
+  "language": "de",
+  "tab": "rewards",
+  "viewport": [
+    390,
+    844
+  ],
+  "device_pixel_ratio": 1,
+  "text_scale": 1,
+  "safe_insets": {
+    "top": 24,
+    "bottom": 24
+  },
+  "greeting_text": null,
+  "header_actions": {},
+  "native_context": null,
+  "disable_animations": true,
+  "fixture": "bundled-first-course",
+  "course_unit_id": "a1_01_greetings_hangul",
+  "course_title": "Erste Begrüßung und Nachfragen",
+  "destination_route": "/vocab/pack",
+  "due_count": 0,
+  "wallet_balance": 0,
+  "sarangchae_owned_stage": 0,
+  "ownership_source": "isolated Storage saved-ledger fixture; grandfathered ownership",
+  "capture_view": "initial fold",
+  "r16_decoded_layers": [],
+  "primary_action": {
+    "key": "five-tab-action-rewards",
+    "measurement_view": "initial fold before opening details or scrolling",
+    "rect": {
+      "left": 19.082813372093028,
+      "top": 116.08662222222222,
+      "width": 227.7564611111111,
+      "height": 48.0
+    },
+    "fully_visible_above_navigation": true,
+    "hit_testable": true
+  },
+  "gye": "unauthenticated empty memberships; no Firebase account",
+  "nav_assets": [
+    "assets/five_tabs/art/nav-symbol-0.webp",
+    "assets/five_tabs/art/nav-symbol-1.webp",
+    "assets/five_tabs/art/nav-symbol-2.webp",
+    "assets/five_tabs/art/nav-symbol-3.webp",
+    "assets/five_tabs/art/nav-symbol-4.webp"
+  ],
+  "limitations": [
+    "Widget evidence, not physical-device or release-account QA.",
+    "The shell has no fixed greeting-time seam; wall-clock phase remains real.",
+    "Navigation and primary-action target dimensions are asserted; all-control tap audit is separate."
+  ]
+}

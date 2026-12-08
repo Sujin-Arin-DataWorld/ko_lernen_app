@@ -5998,7 +5998,7 @@ abstract class AppL10n {
   /// No description provided for @statsXpTitle.
   ///
   /// In de, this message translates to:
-  /// **'Szenario-Fortschritt'**
+  /// **'Lernpunkte (XP)'**
   String get statsXpTitle;
 
   /// No description provided for @statsXp.
@@ -8939,6 +8939,36 @@ abstract class AppL10n {
   /// In de, this message translates to:
   /// **'Profil'**
   String get profileTitle;
+
+  /// No description provided for @profileMenuGoal.
+  ///
+  /// In de, this message translates to:
+  /// **'Lernziel'**
+  String get profileMenuGoal;
+
+  /// No description provided for @profileMenuLevel.
+  ///
+  /// In de, this message translates to:
+  /// **'Startniveau ändern'**
+  String get profileMenuLevel;
+
+  /// No description provided for @profileMenuStats.
+  ///
+  /// In de, this message translates to:
+  /// **'Lernstatistik'**
+  String get profileMenuStats;
+
+  /// No description provided for @profileMenuAccount.
+  ///
+  /// In de, this message translates to:
+  /// **'Konto & Gruppe'**
+  String get profileMenuAccount;
+
+  /// No description provided for @profileNavRewards.
+  ///
+  /// In de, this message translates to:
+  /// **'Belohnungen'**
+  String get profileNavRewards;
 
   /// No description provided for @profileGuestName.
   ///
@@ -15005,6 +15035,102 @@ abstract class AppL10n {
   /// In de, this message translates to:
   /// **'Gye'**
   String get soriStageNavGye;
+
+  /// No description provided for @soriStageNavRewards.
+  ///
+  /// In de, this message translates to:
+  /// **'Belohnungen'**
+  String get soriStageNavRewards;
+
+  /// No description provided for @fiveTabsPrevious.
+  ///
+  /// In de, this message translates to:
+  /// **'Bisher gelernt'**
+  String get fiveTabsPrevious;
+
+  /// No description provided for @fiveTabsPreviousEmpty.
+  ///
+  /// In de, this message translates to:
+  /// **'Dein erster geübter Ausdruck erscheint hier.'**
+  String get fiveTabsPreviousEmpty;
+
+  /// No description provided for @fiveTabsDailyTasks.
+  ///
+  /// In de, this message translates to:
+  /// **'Lernaufgaben'**
+  String get fiveTabsDailyTasks;
+
+  /// No description provided for @fiveTabsHanokTasks.
+  ///
+  /// In de, this message translates to:
+  /// **'Hanok-Aufgaben'**
+  String get fiveTabsHanokTasks;
+
+  /// No description provided for @fiveTabsOwned.
+  ///
+  /// In de, this message translates to:
+  /// **'In deiner Sammlung'**
+  String get fiveTabsOwned;
+
+  /// No description provided for @fiveTabsExample.
+  ///
+  /// In de, this message translates to:
+  /// **'Übungsbeispiel'**
+  String get fiveTabsExample;
+
+  /// No description provided for @fiveTabsHearingQuestion.
+  ///
+  /// In de, this message translates to:
+  /// **'Was hörst du?'**
+  String get fiveTabsHearingQuestion;
+
+  /// No description provided for @fiveTabsAllScenarios.
+  ///
+  /// In de, this message translates to:
+  /// **'Alle Szenarien'**
+  String get fiveTabsAllScenarios;
+
+  /// No description provided for @fiveTabsAllListening.
+  ///
+  /// In de, this message translates to:
+  /// **'Alle Hörübungen'**
+  String get fiveTabsAllListening;
+
+  /// No description provided for @fiveTabsFirstUnit.
+  ///
+  /// In de, this message translates to:
+  /// **'Erste neue Einheit'**
+  String get fiveTabsFirstUnit;
+
+  /// No description provided for @fiveTabsSecondUnit.
+  ///
+  /// In de, this message translates to:
+  /// **'Zweite neue Einheit'**
+  String get fiveTabsSecondUnit;
+
+  /// No description provided for @fiveTabsCredited.
+  ///
+  /// In de, this message translates to:
+  /// **'Gutgeschrieben'**
+  String get fiveTabsCredited;
+
+  /// No description provided for @fiveTabsPending.
+  ///
+  /// In de, this message translates to:
+  /// **'Noch offen'**
+  String get fiveTabsPending;
+
+  /// No description provided for @fiveTabsChoosePack.
+  ///
+  /// In de, this message translates to:
+  /// **'Wortpaket wählen'**
+  String get fiveTabsChoosePack;
+
+  /// No description provided for @fiveTabsNeedWords.
+  ///
+  /// In de, this message translates to:
+  /// **'Für diese Übung brauchst du ein Paket mit {count, plural, =1{mindestens einem Wort} other{mindestens {count} Wörtern}}.'**
+  String fiveTabsNeedWords(int count);
 
   /// No description provided for @soriStageProfileTooltip.
   ///
@@ -22835,6 +22961,48 @@ abstract class AppL10n {
   /// In de, this message translates to:
   /// **'Aussprache vergleichen'**
   String get courseCheckReading;
+
+  /// No description provided for @fiveTabsCollected.
+  ///
+  /// In de, this message translates to:
+  /// **'Gesammelt'**
+  String get fiveTabsCollected;
+
+  /// No description provided for @fiveTabsBojagiReady.
+  ///
+  /// In de, this message translates to:
+  /// **'Bojagi bereit'**
+  String get fiveTabsBojagiReady;
+
+  /// No description provided for @fiveTabsPreview.
+  ///
+  /// In de, this message translates to:
+  /// **'Vorschau'**
+  String get fiveTabsPreview;
+
+  /// No description provided for @fiveTabsStillOpen.
+  ///
+  /// In de, this message translates to:
+  /// **'Noch offen'**
+  String get fiveTabsStillOpen;
+
+  /// No description provided for @fiveTabsCollectionChest.
+  ///
+  /// In de, this message translates to:
+  /// **'Sammeltruhe · Geschenk auspacken'**
+  String get fiveTabsCollectionChest;
+
+  /// No description provided for @fiveTabsOpenGroup.
+  ///
+  /// In de, this message translates to:
+  /// **'Gruppe öffnen'**
+  String get fiveTabsOpenGroup;
+
+  /// No description provided for @fiveTabsConstructionStage.
+  ///
+  /// In de, this message translates to:
+  /// **'Baustufe {stage}'**
+  String fiveTabsConstructionStage(int stage);
 }
 
 class _AppL10nDelegate extends LocalizationsDelegate<AppL10n> {

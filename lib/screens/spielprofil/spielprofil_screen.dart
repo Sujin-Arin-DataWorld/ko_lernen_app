@@ -187,7 +187,12 @@ class _SpielprofilScreenState extends State<SpielprofilScreen> {
             .save(LocalDataLifetime.capture());
       }
     } else {
-      await _save(_draft.copyWith(step: SpielprofilStep.complete));
+      await _save(
+        _draft.copyWith(
+          step: SpielprofilStep.complete,
+          accountUid: _draft.accountUid.isEmpty ? _gateway.anonymousUid : null,
+        ),
+      );
     }
     if (!mounted || _finished) return;
     _finished = true;

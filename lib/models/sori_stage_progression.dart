@@ -5,7 +5,7 @@ import 'hanok_competence.dart';
 import 'quest.dart';
 import '../services/today_learning_snapshot.dart';
 
-enum SoriStageTab { today, learn, games, hanok, gye }
+enum SoriStageTab { today, learn, games, hanok, rewards }
 
 /// Independent practice groups. The course is represented by the shared focus.
 enum SoriLearnSection { words, listen, hangul, review }
