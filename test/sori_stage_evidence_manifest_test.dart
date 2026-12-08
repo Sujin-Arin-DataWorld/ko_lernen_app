@@ -30,10 +30,12 @@ void main() {
           .where((f) => f.path.toLowerCase().endsWith('.png'))
           .toList();
 
-      const roots = ['today', 'learn', 'games', 'hanok', 'gye'];
-      const requiredRoots = roots;
+      // Rewards is the current fifth root. Retain the earlier Gye captures as
+      // historical evidence without treating them as current rewards evidence.
+      const roots = ['today', 'learn', 'games', 'hanok', 'rewards', 'gye'];
+      const requiredRoots = ['today', 'learn', 'games', 'hanok', 'rewards'];
       final namePattern = RegExp(
-        r'^sori-(?:stage|shell)-(today|learn|games|hanok|gye)-\d+(?:-[a-z0-9]+)*\.png$',
+        r'^sori-(?:stage|shell)-(today|learn|games|hanok|rewards|gye)-\d+(?:-[a-z0-9]+)*\.png$',
       );
 
       final byRoot = <String, List<File>>{for (final root in roots) root: []};

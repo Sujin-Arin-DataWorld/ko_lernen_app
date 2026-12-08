@@ -654,7 +654,7 @@ class _FiveTabArtworkState extends State<FiveTabArtwork>
               key: widget.tabIndex == 0 && zone.id == 'continue'
                   ? widget.continueKey
                   : null,
-              padding: const EdgeInsets.symmetric(vertical: 3),
+              padding: const EdgeInsets.symmetric(vertical: Spacing.micro),
               child: TapRegion(
                 groupId: zone.id == 'level' ? _levelGroup : null,
                 child: SoriPressable(

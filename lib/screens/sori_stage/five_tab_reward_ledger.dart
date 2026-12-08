@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../../widgets/sori/tokens.dart';
 import '../../widgets/sori/pressable.dart';
+import '../../widgets/sori/window_class.dart';
 
 import '../../data/quest_catalog.dart';
 import '../../l10n/generated/app_localizations.dart';
@@ -395,7 +396,9 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
               return ListView(
                 padding: const EdgeInsets.fromLTRB(12, 4, 12, 16),
                 children: [
-                  if (enlarged && bounds.maxWidth < 440) ...[
+                  if (enlarged &&
+                      bounds.maxWidth <
+                          SoriAdaptiveWidth.rewardLedgerSections) ...[
                     sectionButton(false),
                     const SizedBox(height: 8),
                     sectionButton(true),
@@ -407,7 +410,7 @@ class _FiveTabRewardLedgerState extends State<FiveTabRewardLedger>
                         Expanded(child: sectionButton(true)),
                       ],
                     ),
-                  SizedBox(height: 18 * scale),
+                  SizedBox(height: Spacing.comfortable * scale),
                   if (_hanok)
                     for (final id in _illustrations.keys) quest(id)
                   else ...[

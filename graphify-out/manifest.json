@@ -3306,9 +3306,9 @@
     "semantic_hash": ""
   },
   "lib/widgets/sori/window_class.dart": {
-    "mtime": 1796653009.0373752,
-    "seen": 1796654045.9574711,
-    "ast_hash": "1e6417c95d286d9ae30379d7767899b4",
+    "mtime": 1796729381.6353643,
+    "seen": 1796729924.8056273,
+    "ast_hash": "9228478d0f2ec6f52c008f9e3ef84480",
     "semantic_hash": ""
   },
   "lib/widgets/sori/wordbook_add.dart": {
@@ -10062,9 +10062,9 @@
     "semantic_hash": ""
   },
   "test/goldens/baselines/screen_vocab_packs_compact.png": {
-    "mtime": 1796653009.525352,
-    "seen": 1796654045.9744675,
-    "ast_hash": "5340e40ba4fd38b5d9432dafab6d6a27",
+    "mtime": 1796726555.977279,
+    "seen": 1796729925.9495194,
+    "ast_hash": "6849635e8d4d68ab39e4b1746687bed4",
     "semantic_hash": ""
   },
   "test/goldens/baselines/screen_vocab_packs_expanded.png": {
@@ -13902,9 +13902,9 @@
     "semantic_hash": ""
   },
   "test/sori_stage_evidence_manifest_test.dart": {
-    "mtime": 1796653010.0204754,
-    "seen": 1796654045.9607294,
-    "ast_hash": "051c4fb7f1f7ba4c58532da9b72b587b",
+    "mtime": 1796729381.637423,
+    "seen": 1796729925.004967,
+    "ast_hash": "c90dc537bba4480d08e72b86b1c34cf4",
     "semantic_hash": ""
   },
   "test/sori_stage_gye_fold_test.dart": {
@@ -40266,9 +40266,9 @@
     "semantic_hash": ""
   },
   "lib/screens/sori_stage/five_tab_reward_ledger.dart": {
-    "mtime": 1796653996.7283792,
-    "seen": 1796655343.5856152,
-    "ast_hash": "459301ec4e12fffc14a3bc5c09bf5299",
+    "mtime": 1796729383.7760062,
+    "seen": 1796729924.7037632,
+    "ast_hash": "79dc0ac82a5533a6d7c2513259ab5bd0",
     "semantic_hash": ""
   },
   "lib/screens/sori_stage/previously_learned_phrase.dart": {
@@ -40296,9 +40296,9 @@
     "semantic_hash": ""
   },
   "lib/widgets/five_tab_artwork.dart": {
-    "mtime": 1796653996.8210897,
-    "seen": 1796655343.6638298,
-    "ast_hash": "38139200ba9129cebbdb916da6947ea3",
+    "mtime": 1796729381.6364193,
+    "seen": 1796729924.7579682,
+    "ast_hash": "d0d0927ae44784834b8372eb81d3c69f",
     "semantic_hash": ""
   },
   "lib/widgets/five_tab_controls.dart": {
