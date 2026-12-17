@@ -51,10 +51,12 @@ class GlobalLocalizationOwnerAuditTest(unittest.TestCase):
             if key.startswith("example_anchor:explicit_")
         }
         # The frozen example corpus may add or retire reviewed anchor receipts.
-        self.assertEqual(sum(explicit.values()), 58)
+        # 2026-12-17 naturalness review: most rewritten examples now contain
+        # their headword surface, so fewer explicit receipts are in use.
+        self.assertEqual(sum(explicit.values()), 39)
         self.assertEqual(explicit["example_anchor:explicit_inflected_surface"], 31)
-        self.assertEqual(explicit["example_anchor:explicit_multiword_realization"], 23)
-        self.assertEqual(explicit["example_anchor:explicit_semantic_concept_example"], 4)
+        self.assertEqual(explicit["example_anchor:explicit_multiword_realization"], 7)
+        self.assertEqual(explicit["example_anchor:explicit_semantic_concept_example"], 1)
 
     def test_length_ratio_direct_ko_queue_is_fully_reviewed(self) -> None:
         summary = self.payload["summary"]

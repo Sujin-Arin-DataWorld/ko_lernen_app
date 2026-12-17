@@ -354,7 +354,7 @@
     },
     {
       "taskId": "KP17:listening:02",
-      "sha256": "7ccda74f3cbb9fa0daa32be630bd09dc9c47cf228b4476dfc8c7602bbf0c198b",
+      "sha256": "950ac9793aa8aa4d1546620adcd3cd54d15cdd12e7d16229f068b0489162286c",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [

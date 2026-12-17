@@ -341,7 +341,7 @@
     },
     {
       "taskId": "KP13:listening:01",
-      "sha256": "cc0b61a72ea37f4144e460a572fcb0f63e8fa2e02667859eb69f137d23f5c255",
+      "sha256": "dc1d0af20ad795dc3907019b5e10b7a981111a900fe384aeeffc2da3b8f11f37",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [

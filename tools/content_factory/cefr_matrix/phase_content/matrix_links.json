@@ -46,7 +46,7 @@
       "requirementKey": "B2:speechAct:analyse_framing_implicature_presupposition:R",
       "objectiveId": "KP15:objective:listening/core:R",
       "taskId": "KP15:listening:01",
-      "taskHash": "97c3a4bf02779976772283201522ab829be5b67925153f57ffe395002945a8a5",
+      "taskHash": "e5fcc926e482b66c58503cdaeac7a8b1b877d17361b876ed0b99323582367322",
       "sourceHash": "0dc9cf055272f0a74d6939721658a4e5ee2ccdf0c5a76c1a391708e56adc0ab6",
       "criterionIds": [
         "neutral",

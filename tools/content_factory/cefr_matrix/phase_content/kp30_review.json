@@ -419,7 +419,7 @@
     },
     {
       "taskId": "KP30:listening:01",
-      "sha256": "522c5669cdd8d22fe38f3c1e5526e47ea49ef45e35ac5402f7b9501e2848c1fd",
+      "sha256": "11a2453b18c3894a894ff3f088abb2fa32b5ecc5d076b118abefea4d1a04bfaf",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -445,7 +445,7 @@
     },
     {
       "taskId": "KP30:reading:01",
-      "sha256": "d11231ba7a7c319c9c9ac7ce98e97742895a2e70376d5fb97c3f7ca03dfcf4d5",
+      "sha256": "79b5b9c73ef8611c5ce94a9a4d8345ca2f0bb2948760892203c4208d3f00b92c",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -471,7 +471,7 @@
     },
     {
       "taskId": "KP30:writing:01",
-      "sha256": "9c69d3f2ba8208c9d3cee6aa61850c0f89bb7dd836244af4f4748d61ed3eafc3",
+      "sha256": "15bde1e097d2c51f62863f7fbd8d55f9b20098db55a46fba1114e1cc3cb6bde6",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -484,7 +484,7 @@
     },
     {
       "taskId": "KP30:speaking:01",
-      "sha256": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
+      "sha256": "6a3452ec12ed4fa6c165bc160a9edb410387c5bfc9399916c81c7988a8e9626b",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [

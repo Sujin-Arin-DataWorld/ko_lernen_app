@@ -7,60 +7,272 @@
     "vocab_a2_0553: Korean 조카들 does not specify gender composition; inclusive nieces and nephews may be generic. Native/scene review remains open."
   ],
   "entries": {
-    "vocab_b2_0198": {
-      "rules": [
-        "R3"
-      ],
-      "textSha256": "94349768cef2ff33e93a29c99b843c11a59cc0693f9902be13e2317b0fdcf062",
-      "reason": "드렸어요 is the normal contracted past of 드리다; grandmother, gift and completed giving are preserved. English/DE need not mimic Korean honorific morphology.",
-      "reviewedBy": "Codex",
-      "reviewedOn": "2026-12-03"
-    },
-    "vocab_b2_0201": {
-      "rules": [
-        "R3"
-      ],
-      "textSha256": "f35c1daedd034fd5a47b9fcb9d7b505ad30ba5487f8d3ab51e4d39d6d3dab1da",
-      "reason": "주무세요 is a normal polite form; parents already sleeping/asleep is preserved."
-    },
-    "vocab_b2_0202": {
-      "rules": [
-        "R3"
-      ],
-      "textSha256": "b56bbde848b2898b211b8c33a4dacb2fd41b3b9d2ca39b06fc87e3c9bc75b782",
-      "reason": "드세요 realizes 드시다; Greifen Sie zu / help yourself preserve the food invitation, not a literal quantity command."
-    },
-    "vocab_b2_0203": {
-      "rules": [
-        "R3"
-      ],
-      "textSha256": "63f7cc3bc719802869ebac9df5f3bbffd78178d787756fffaec4b3bb27cccfe7",
-      "reason": "계세요 is the polite form; mother's current location at home is preserved."
-    },
-    "vocab_b2_0204": {
-      "rules": [
-        "R3"
-      ],
-      "textSha256": "935782914f8e9e7a52593bdb1c8a85bd2e3c5859f0bdb03b910a616d9d31d39d",
-      "reason": "잡수셨어요 is the contracted past; grandmother having breakfast is preserved."
-    },
-    "vocab_b2_0431": {
+    "vocab_a1_0023": {
       "rules": [
         "R4"
       ],
-      "textSha256": "c21fd4d0b50711010018cb0052236301db252978a6b02ca49a979a4ab6441fbe",
-      "reason": "Husband's family/home needs a phrase in EN/DE; the increased word count does not add an unrelated event or spouse.",
-      "reviewedBy": "Codex",
-      "reviewedOn": "2026-12-03"
+      "textSha256": "4f4b3d96791eb6e227b5a9aa290a07cea2bc1face89766f1b6fd4734b53be3ef",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
-    "vocab_b2_0432": {
+    "vocab_a1_0039": {
       "rules": [
         "R4"
       ],
-      "textSha256": "7b0df426fa42292ec4eb9fa06739a144bfd6992c8014dca09064ec51feae8d13",
-      "reason": "Wife's family/home and Seollal need expansion; past visit and kinship direction are preserved.",
+      "textSha256": "527e7b277e6b40f816cd23c8eeb8e5b2cc3fa40d51f53e46803dd427e667772f",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a1_0050": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "095b91afb1b5273e2cf3e2defa344f53dcd5b4cdf61d60891a6bad214b3ae9c9",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a1_0071": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "dfc63f852f91606e337d75af537ee4276ef846a01d705b3e0c525e3c49256269",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a1_0097": {
+      "rules": [
+        "R3"
+      ],
+      "textSha256": "40ae7887194fafefc20ae8890b31fc6c3c21df3b3ab7d52484f3096721de8dba",
+      "reason": "R3: The example uses the headword in a normal conjugated or particle-bearing form (피곤해서 오늘은 일찍 잘게요.); the blank still targets the headword.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a1_0103": {
+      "rules": [
+        "R8"
+      ],
+      "textSha256": "83243907a2626ab72fa1d94eee516d9b46a762d3ed91d7c898f3a70aea7260e6",
+      "reason": "R8: Korean polite request (-주세요 / statement form) is naturally rendered as a polite question in German/English.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a1_0112": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "765b17375b4c28f0c84dfeca0f6a1a2fe8d1b2bc524834ffa6c11791434b117d",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a1_0133": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "68b1d301a774d56eeb8f67d9acc1a1e37974a22b3aa167bb987df8e2cb6d2621",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a1_0159": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "ccd5ae83e44731832119e44a6433a219850fe857342b5e1b52bdc3cde292ccdc",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a1_0174": {
+      "rules": [
+        "R8"
+      ],
+      "textSha256": "0a94d5d9d7e8694c3c0f2b548d1b65d40b0d0894dba02effbdf44281c1bfabdf",
+      "reason": "R8: Korean polite request (-주세요 / statement form) is naturally rendered as a polite question in German/English.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a1_0209": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "a701d004bd4d0da9a57f095e6936c624a0c5880556cddfafe7571fa9f06b1847",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a1_0210": {
+      "rules": [
+        "R8"
+      ],
+      "textSha256": "c31606a119c89990929ae0eca590f503e37ab4ac3d987943e9cbe125f0f6feb5",
+      "reason": "R8: Korean polite request (-주세요 / statement form) is naturally rendered as a polite question in German/English.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a1_0212": {
+      "rules": [
+        "R4",
+        "R8"
+      ],
+      "textSha256": "3e6a7b9466fd1655a3d2e033812270faafdabb199f028b643434d7f4641d355a",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean. R8: Korean polite request (-주세요 / statement form) is naturally rendered as a polite question in German/English.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a1_0220": {
+      "rules": [
+        "R3"
+      ],
+      "textSha256": "5d9ed4a470136a0685c866d9afdd4b7e4435cb3c15f797a512ea83b5b66237cc",
+      "reason": "R3: The example uses the headword in a normal conjugated or particle-bearing form (식당에 예약 전화를 했어요. 직원이 먼저 성함을 물었어요.); the blank still targets the headword.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a1_0236": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "dda718ce1ae6cfc3142e26d55760d71cef3df13bd25e2c2dc4d3a4e9b5019bf2",
+      "reason": "Directly compared KO/DE/EN: articles, explicit subjects and the named action or culture-specific expression require more target-language words. 현관에서 신발을 벗었어요. corresponds to Im Eingangsbereich habe ich die Schuhe ausgezogen. / I took off my shoes in the entryway.."
+    },
+    "vocab_a1_0248": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "1f3d08c614a26d4a990fac3fb299983a76a2efe19d77f17fe0413763b23f649f",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a1_0249": {
+      "rules": [
+        "R8"
+      ],
+      "textSha256": "22397e6157544cf892958a10dce9d0271876d6fbf47566b5cdd6a46b2fb19f56",
+      "reason": "R8: Korean polite request (-주세요 / statement form) is naturally rendered as a polite question in German/English.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a1_0257": {
+      "rules": [
+        "R8"
+      ],
+      "textSha256": "011a70cdad9e50232a18011c4281616af7d97c02172cbd93ebc2d1ff580a719f",
+      "reason": "R8: Korean polite request (-주세요 / statement form) is naturally rendered as a polite question in German/English.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a1_0258": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "ecb37b07b988c6ca440f22a9ffca21d208d48aeb32fe98411b2a7190a7f637f2",
+      "reason": "The Korean compound 수저 expands to spoon and chopsticks in both targets. The present act of putting the utensils down is preserved.",
       "reviewedBy": "Codex",
       "reviewedOn": "2026-12-03"
+    },
+    "vocab_a1_0261": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "1769e652e485dfd806fc4d4555036a86d748780d45ca195083e538dc8b18f067",
+      "reason": "The revised English New Year bow phrase expands 세배. Both targets express the same first-person New Year bow, without adding an elder or a completed past event."
+    },
+    "vocab_a1_0267": {
+      "rules": [
+        "R3",
+        "R4"
+      ],
+      "textSha256": "50fc74a249876e44e5f7ba36f3dd28627000a2300a87418c6e20325ac3ff11a1",
+      "reason": "세배 드려요 realizes the polite honorific verb 드리다 in the headword 세배 드리다. German explicitly names the New Year and elders while English expands the culturally specific bow; each describes the same respectful act, without asserting a universal custom.",
+      "reviewedText": {
+        "korean": "세배 드리다",
+        "german": "die Neujahrsverbeugung darbringen",
+        "english": "to offer the New Year bow",
+        "example_korean": "어른들께 세배 드려요.",
+        "example_german": "Zum Neujahrsfest verbeuge ich mich vor den Älteren.",
+        "example_english": "I give the elders a New Year's bow."
+      },
+      "humanApprovalClaim": false
+    },
+    "vocab_a1_0274": {
+      "rules": [
+        "R3"
+      ],
+      "textSha256": "10c59d5d590093aa0ea40fe3a0a75ef85cf57ecd4fdd4df72aac7a84d4feb105",
+      "reason": "Owner-requested sentence (Jin, 2026-12-17): 송편을 … 빚으면 keeps the collocation 송편 빚다 with the object particle between.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a1_0277": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "edd65d07722e414d98a54cafebeb2b2033e8eac3a2df94be177ab214946c17f3",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a1_0279": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "ab0066588aa28be4f36b10b9c4531f780516582a8ff1833534da02764db4b93b",
+      "reason": "Directly compared KO/DE/EN: articles, explicit subjects and the named action or culture-specific expression require more target-language words. 햇과일을 차례상에 올렸어요. corresponds to Ich habe Obst der neuen Ernte auf den Ahnentisch gestellt. / I put newly harvested fruit on the ancestral rite table.."
+    },
+    "vocab_a1_0337": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "0da3a6f8acb271db1ca7d664ff0a11b199f6369a8da7be68c69da3830d6b1634",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a1_0386": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "c1a86df42aada3c7d8af5d3aff6a2a8e6d23033ecbd28124669df3213b7100b0",
+      "reason": "Tag und Nacht/daytime and nighttime spell out the two temperatures in the compound. Both translations preserve the contrast and the jacket.",
+      "reviewedBy": "Codex",
+      "reviewedOn": "2026-12-03"
+    },
+    "vocab_a1_0388": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "23226dd0edc1410a45640a163eb6d3dfbebe9c7378811bde5aaf8609f1fe250c",
+      "reason": "Directly compared KO/DE/EN: articles, explicit subjects and the named action or culture-specific expression require more target-language words. 아침이 쌀쌀해서 목도리를 했어요. corresponds to Weil es am Morgen kühl war, wickelte ich mir einen Schal um. / Because the morning was chilly, I put on a scarf.."
+    },
+    "vocab_a1_0399": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "64c2cc0d793b5ef462454652a031f919e16af7aadfa29f3120ce40e43b818065",
+      "reason": "잠깐만요 is a polite request to wait a moment. The English and German moment-plus-please formulas naturally use more words without adding a waiting duration."
+    },
+    "vocab_a1_0491": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "84ffcc37a956e6dcfe584cac4f95ee1dad1702c0f38172ab36749f7f32bf45d8",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a1_0513": {
+      "rules": [
+        "R4"
+      ],
+      "reason": "Natural German uses von einem Freund and the article ein with Buch. Korean expresses the same meaning in three eojeol without articles.",
+      "textSha256": "41f38e8935955969a5a37e16914955aab7fe4653585b85100f4fcceca0be4a50"
     },
     "vocab_a1_0537": {
       "rules": [
@@ -80,8 +292,10 @@
       "rules": [
         "R7"
       ],
-      "textSha256": "20addb570d826ff67b8278fc9a79989b2d3c610b4db2267305eb600de3dab319",
-      "reason": "Basketball is a shared loanword; the weekend joint-play suggestion is preserved."
+      "textSha256": "2a519bdab7e1c85ff30550a0c89a718717288819d2d08cbb440b46051f3a6d68",
+      "reason": "R7: Proper noun or loanword that is spelled the same in German and English.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
     "vocab_a1_0575": {
       "rules": [
@@ -101,8 +315,10 @@
       "rules": [
         "R7"
       ],
-      "textSha256": "82d495f4629acb02d180a0fdcf6135bf203587b7700b8b0e2460e73bcdcf3dac",
-      "reason": "The place name legitimately has the same spelling; Daniel and the joint visit suggestion are preserved."
+      "textSha256": "90d497348b2c0d7898720ab22fe835d7993ab0071b4b2fc6473e80920e0b8b55",
+      "reason": "R7: Proper noun or loanword that is spelled the same in German and English.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
     "vocab_a1_0583": {
       "rules": [
@@ -117,6 +333,15 @@
       ],
       "textSha256": "bbbe1d61cfd69a9b8da6ce9119d08fc0b29e117527f5c1c1d708fa5ec2b816ee",
       "reason": "Articles and the picked-out-a-book construction increase target length; bookstore selection event is preserved."
+    },
+    "vocab_a1_0589": {
+      "rules": [
+        "R8"
+      ],
+      "textSha256": "2b43e3000e0e4ca568eb3516cf3209b576270fc49a0e0f39eb59d49e35206a3f",
+      "reason": "R8: Korean polite request (-주세요 / statement form) is naturally rendered as a polite question in German/English.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
     "vocab_a1_0590": {
       "rules": [
@@ -134,6 +359,15 @@
       },
       "humanApprovalClaim": false
     },
+    "vocab_a1_0593": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "ed1df2ca8ca43544e381c39d874128a953c673b58c31ecec9d02a47b6a114763",
+      "reason": "The instrumental particle in 볼펜으로 is expressed by with a ballpoint pen. English also supplies the subject and a possessive for 이름을. Both translations describe writing one’s name with a pen.",
+      "reviewedBy": "Codex",
+      "reviewedOn": "2026-12-03"
+    },
     "vocab_a1_0619": {
       "rules": [
         "R4"
@@ -148,6 +382,15 @@
       "textSha256": "4ac597faeb48b70fc94878b8b8aa9aeb10e4d043948ceb48f71a8938d1aaa5ef",
       "reason": "einen Spaziergang machen / go for a walk expand 산책하다 without changing the afternoon walk."
     },
+    "vocab_a1_0645": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "4f5f3b12640ca591acec2ac4d8aafa89b59d5e08c570270f8bfbe8b8cdac672a",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
     "vocab_a1_0653": {
       "rules": [
         "R3"
@@ -159,8 +402,10 @@
       "rules": [
         "R4"
       ],
-      "textSha256": "00709cf6fe185a1dbd7413757838fc4857d0938933d83de59914a44a66a7e170",
-      "reason": "식사하다 becomes have a meal / essen; family and weekend timing are preserved."
+      "textSha256": "d7d9a54d24394ef258daa81075bd837f106140b09be6a5792eeee536dccdcfb4",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
     "vocab_a1_0666": {
       "rules": [
@@ -184,6 +429,15 @@
         "example_english": "I learn taekwondo."
       },
       "humanApprovalClaim": false
+    },
+    "vocab_a1_0697": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "a225bdb49e902ea35851d3d2e507fffe8496ea292dc7be9718909f6678b38206",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
     "vocab_a1_0716": {
       "rules": [
@@ -246,17 +500,22 @@
     },
     "vocab_a1_0740": {
       "rules": [
-        "R3"
+        "R3",
+        "R4"
       ],
-      "textSha256": "828b4e33c539eb251b2ed21384dd86a9c57beee4899b6bb1c6bc7420a7d2c176",
-      "reason": "알려요 contracts 알리다; telling a friend the time is preserved. German masculine is not scene evidence of gender."
+      "textSha256": "c974e10ac18e44f78f995bf81ec285b77f0dd64e001c6f09bf4aead623ad21d9",
+      "reason": "R3: The example uses the headword in a normal conjugated or particle-bearing form (집에 도착해서 엄마한테 카톡으로 알렸어요.); the blank still targets the headword. R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
     "vocab_a1_0741": {
       "rules": [
         "R3"
       ],
-      "textSha256": "a7687fc8d0ef859331b649f5d342433f4acef48d5c783dc14d1fc5fb8ded0649",
-      "reason": "FP for all three 아/어 보다 pattern labels: here 찾아보다 is the lexical headword and school-search meaning, not a separately asserted trying/experience auxiliary. Do not globally exempt arbitrary V+아/어 보다 by substring."
+      "textSha256": "fac90ea58998a4275f7aa11d428136c1cf997019b3ada1ec40b0e9e42fbbd59e",
+      "reason": "R3: The example uses the headword in a normal conjugated or particle-bearing form (이 단어 뜻을 인터넷에서 찾아볼까요?); the blank still targets the headword.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
     "vocab_a1_0742": {
       "rules": [
@@ -304,8 +563,10 @@
       "rules": [
         "R3"
       ],
-      "textSha256": "7e5b004ae4862b804a3f4096c5e626d9816ee0a76e1903ccc0818bf398a8ab94",
-      "reason": "아름다워요 is the ㅂ-irregular form; the flower's beauty is preserved."
+      "textSha256": "45851ddd96605624edc6c736132693ecfeb445554349fd0df56af9244ace5ed2",
+      "reason": "R3: The example uses the headword in a normal conjugated or particle-bearing form (제주도 바다는 정말 아름다워요.); the blank still targets the headword.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
     "vocab_a1_0761": {
       "rules": [
@@ -339,146 +600,41 @@
       },
       "humanApprovalClaim": false
     },
-    "vocab_a2_0508": {
+    "vocab_a2_0010": {
       "rules": [
         "R4"
       ],
-      "textSha256": "060e7951346f684c8cb5cf3877cc18a5d4a07957d3569d0a130b202fcca8ca2d",
-      "reason": "take out the trash / den Müll rausbringen need more tokens; morning disposal is preserved."
+      "textSha256": "3e377954a727f5d0523766935e47cde5bd223f6f68a2e5b06c2e73b466bd6729",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
-    "vocab_a2_0509": {
-      "rules": [
-        "R3"
-      ],
-      "textSha256": "0c45f55c496363c9af651bc5234494c3bf82866896ef4e09ce7e50369c952e18",
-      "reason": "버렸어요 is a valid contracted past. DE/EN were repaired to remove nicht mehr / anymore; only the substring morphology flag is exempted."
-    },
-    "vocab_a2_0532": {
+    "vocab_a2_0036": {
       "rules": [
         "R4"
       ],
-      "textSha256": "858a207080f3d015c5b38af7828564c8e9ca7cda5420021969021e5fe234c73c",
-      "reason": "Articles, subject and wall-placement phrase expand naturally; hanging the family photo is preserved."
-    },
-    "vocab_a2_0534": {
-      "rules": [
-        "R7"
-      ],
-      "textSha256": "41b97bf30c29c2152484d7aa5e171ce2d67904db5b47d9f13769f388394968a1",
-      "reason": "Taekwondo/Badminton is an established shared loanword in German and English, not untranslated prose."
-    },
-    "vocab_a2_0548": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "228a6854c41c1ca26f41e454bbfe0a416354aa4d43f47342fb2dd5fb071b78f4",
-      "reason": "um den See herum spazieren gehen expands the same lake-area walk; no new participant or reason is added."
-    },
-    "vocab_a2_0553": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "95e7e62ff898c69f77128a28e82867ce20cb4abd8a9922564c797e4f8444027e",
-      "reason": "R4 only: a kinship term and plural possession need more target words. Whether nieces and nephews denotes a generic group or a mixed-gender group remains an explicit reference review question; this exemption does not resolve it."
-    },
-    "vocab_a2_0561": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "129662faaf0396a5c2e94fadeae9df50b893b4c4a946d8e3964323f6788b04df",
-      "reason": "Subject and explicit causal connection require more tokens; strong headache motivating coming to the pharmacy is preserved."
-    },
-    "vocab_a2_0519": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "080da9ce5e2b687e433d3c7006b1a7431ae7fd19df11b3887473e04ea7d92b10",
-      "reason": "The German subordinate clause spells out the news that the speaker passed, which Korean compresses into 합격 소식에. The parents, emotion, outcome and information timing match; the 13-to-5 word count is a length heuristic false positive, not a meaning change."
-    },
-    "vocab_a1_0047": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "b635923bd513a30150223d45b1c09dec2c1b263303c78c7a1337d420b3bad9c5",
-      "reason": "German separates the separable verb and explicit polite address; the mouth-opening request is preserved. Token ratio is not semantic loss.",
-      "reviewedText": {
-        "korean": "입",
-        "german": "Mund",
-        "english": "mouth",
-        "example_korean": "입을 여세요.",
-        "example_german": "Machen Sie bitte den Mund auf.",
-        "example_english": "Please open your mouth."
-      },
-      "humanApprovalClaim": false
-    },
-    "vocab_a1_0249": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "8104baff27dd55e829d58b27156a2e0701896907dd49e68ba7864f88e18a7952",
-      "reason": "수저 denotes spoon and chopsticks together, so English and German need two coordinated nouns and a request construction. Both preserve the same utensil request."
-    },
-    "vocab_a1_0257": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "c2272e40916d44e875ec3010e644e65641ef4a1c6db7dedf44e91a740f8c5371",
-      "reason": "The individual side plate requires a noun phrase in English. The first-person use of that plate matches the Korean example; the longer phrase is not another action."
-    },
-    "vocab_a1_0258": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "ecb37b07b988c6ca440f22a9ffca21d208d48aeb32fe98411b2a7190a7f637f2",
-      "reason": "The Korean compound 수저 expands to spoon and chopsticks in both targets. The present act of putting the utensils down is preserved.",
+      "textSha256": "629bec83a2f45954d8bf3647eb3ff924728e8880ae6c1ddbf5eba5634cdfb1b1",
+      "reason": "Student discount covers pupils and university students. Specifying both in German expands a three-word Korean question.",
       "reviewedBy": "Codex",
       "reviewedOn": "2026-12-03"
     },
-    "vocab_a1_0261": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "1769e652e485dfd806fc4d4555036a86d748780d45ca195083e538dc8b18f067",
-      "reason": "The revised English New Year bow phrase expands 세배. Both targets express the same first-person New Year bow, without adding an elder or a completed past event."
-    },
-    "vocab_a1_0399": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "64c2cc0d793b5ef462454652a031f919e16af7aadfa29f3120ce40e43b818065",
-      "reason": "잠깐만요 is a polite request to wait a moment. The English and German moment-plus-please formulas naturally use more words without adding a waiting duration."
-    },
-    "vocab_a1_0422": {
+    "vocab_a2_0071": {
       "rules": [
         "R3"
       ],
-      "textSha256": "592d9d60ea3ca055d6c1dad56a86b936077c09a70c6348ce80d1bf9e6b96113f",
-      "reason": "Object particle 을 separates 영수증 from 확인해요. Both headword components are present and mean checking the receipt.",
-      "reviewedText": {
-        "korean": "영수증 확인",
-        "german": "Bonkontrolle",
-        "english": "receipt check",
-        "example_korean": "결제 후에 영수증을 확인해요.",
-        "example_german": "Nach der Zahlung prüfe ich den Kassenbon.",
-        "example_english": "I check the receipt after paying."
-      },
-      "humanApprovalClaim": false
+      "textSha256": "3ad60400d94230bb5a464d9ae28f2390bd543d6f956995c4603369a445baf7bd",
+      "reason": "R3: The example uses the headword in a normal conjugated or particle-bearing form (이 앱 왜 이렇게 느려요?); the blank still targets the headword.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
-    "vocab_a1_0667": {
+    "vocab_a2_0089": {
       "rules": [
-        "R4"
+        "R8"
       ],
-      "textSha256": "038ada72652865389cd3fc5edb2ed86eb1ce1f6b19ac0e9b6f657d441da7937d",
-      "reason": "The noun 가요 means Korean pop music here, rather than the verb go. English expands the cultural noun into pop music.",
-      "reviewedText": {
-        "korean": "가요",
-        "german": "(koreanischer) Popsong",
-        "english": "(Korean) pop song",
-        "example_korean": "가요를 들어요.",
-        "example_german": "Ich höre koreanische Popmusik.",
-        "example_english": "I listen to Korean pop music."
-      },
-      "humanApprovalClaim": false
+      "textSha256": "c729bcd38cbed1f94e1835411d2ce46965cafd2e70c7838d4a055b2c74342784",
+      "reason": "R8: Korean polite request (-주세요 / statement form) is naturally rendered as a polite question in German/English.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
     "vocab_a2_0150": {
       "rules": [
@@ -487,6 +643,24 @@
       "textSha256": "e36f264e758477720df4c631a8aa8fbcab8b9df4110a086d303909baecc4865e",
       "reason": "Directly compared KO/DE/EN: articles, explicit subjects and the named action or culture-specific expression require more target-language words. 집주인에게 연락해 볼게요. corresponds to Ich versuche mal, den Vermieter zu erreichen. / I'll try getting in touch with the landlord.."
     },
+    "vocab_a2_0200": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "142c6df3510ae85c6a3578b926b8ad5a06dd39cafec5365e1846711b58d6d935",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a2_0236": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "b9450f29239237fe7e2ea2ac7708018d7ea5b0e84f9338a9e3708d36a7ec2288",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
     "vocab_a2_0246": {
       "rules": [
         "R4"
@@ -494,35 +668,12 @@
       "textSha256": "240fa617bd50d68ac3b2fbdb26cc90b0b0db7ac78f0186a515c5415bc5444236",
       "reason": "Directly compared KO/DE/EN: articles, explicit subjects and the named action or culture-specific expression require more target-language words. 교과서 20쪽을 펴세요. corresponds to Schlagen Sie das Lehrbuch auf Seite zwanzig auf. / Please open the textbook to page twenty.."
     },
-    "vocab_a1_0236": {
+    "vocab_a2_0249": {
       "rules": [
         "R4"
       ],
-      "textSha256": "dda718ce1ae6cfc3142e26d55760d71cef3df13bd25e2c2dc4d3a4e9b5019bf2",
-      "reason": "Directly compared KO/DE/EN: articles, explicit subjects and the named action or culture-specific expression require more target-language words. 현관에서 신발을 벗었어요. corresponds to Im Eingangsbereich habe ich die Schuhe ausgezogen. / I took off my shoes in the entryway.."
-    },
-    "vocab_a1_0240": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "48d1ab65bdc23b1213a65126cee1dc28f758543934b34b2e7d240aade984acd5",
-      "reason": "Directly compared KO/DE/EN: articles, explicit subjects and the named action or culture-specific expression require more target-language words. 아랫목이 따뜻해서 거기에 앉았어요. corresponds to Der warme Platz am Boden war angenehm, deshalb setzte ich mich dorthin. / The warm spot on the floor was comfortable, so I sat there..",
-      "reviewedBy": "Codex",
-      "reviewedOn": "2026-12-03"
-    },
-    "vocab_a1_0279": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "ab0066588aa28be4f36b10b9c4531f780516582a8ff1833534da02764db4b93b",
-      "reason": "Directly compared KO/DE/EN: articles, explicit subjects and the named action or culture-specific expression require more target-language words. 햇과일을 차례상에 올렸어요. corresponds to Ich habe Obst der neuen Ernte auf den Ahnentisch gestellt. / I put newly harvested fruit on the ancestral rite table.."
-    },
-    "vocab_a2_0276": {
-      "rules": [
-        "R3"
-      ],
-      "textSha256": "b19004416cfc691ede8159e56ff0e6aa1c409d2f70cef26b1ed7012ac1b3b07e",
-      "reason": "The object particle splits 통역 부탁 into 통역을 부탁했어요.",
+      "textSha256": "1cdd39c1465a2f5e7a0ccbdb828a7ed38cfa30d3b22896e7a8b24ca17c60dc64",
+      "reason": "누나 identifies a male speaker’s older sister. The speaker note in DE/EN accounts for the higher word count.",
       "reviewedBy": "Codex",
       "reviewedOn": "2026-12-03"
     },
@@ -554,19 +705,50 @@
       "reviewedBy": "Codex",
       "reviewedOn": "2026-12-03"
     },
+    "vocab_a2_0294": {
+      "rules": [
+        "R3"
+      ],
+      "textSha256": "b86bb43e8f69e82035cb88a009821e449cad58ab553c1b9ecafb8e8196d47dbd",
+      "reason": "Owner-requested 2026 sentence (Jin, 2026-12-17): the taste preference is expressed through 깨가 들어간 송편; 송편 맛 is the topic, not a literal string.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a2_0341": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "77d486e17669fb72828d71e462f2f628657622c412b2f910c235be64718f5d2c",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
     "vocab_a2_0342": {
       "rules": [
         "R4"
       ],
-      "textSha256": "4e80df7d3bbc117c3621eef0c9846a6999a32df93a6a7448d902117a541f073c",
-      "reason": "Directly compared KO/DE/EN: articles, explicit subjects and the named action or culture-specific expression require more target-language words. 휴게소에서 호두과자를 사서 같이 먹었어요. corresponds to An der Raststätte kaufte ich Walnusskuchen, den wir zusammen aßen. / I bought walnut cakes at the rest stop, and we ate them together.."
+      "textSha256": "442b9933f42e4310f94418cf946a42cce34f9f2f961a7dfea032268a8e6beeeb",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
-    "vocab_a1_0388": {
+    "vocab_a2_0348": {
       "rules": [
         "R4"
       ],
-      "textSha256": "23226dd0edc1410a45640a163eb6d3dfbebe9c7378811bde5aaf8609f1fe250c",
-      "reason": "Directly compared KO/DE/EN: articles, explicit subjects and the named action or culture-specific expression require more target-language words. 아침이 쌀쌀해서 목도리를 했어요. corresponds to Weil es am Morgen kühl war, wickelte ich mir einen Schal um. / Because the morning was chilly, I put on a scarf.."
+      "textSha256": "2ddb16d2f83420380ed332034ec23ea2f72463c5d02f8c7465f67157d51b17c6",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a2_0352": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "f79a71eb9521ae49677b3ebbceb90df49cbda379615ff0a2f5c72f482f8ed1e8",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
     "vocab_a2_0485": {
       "rules": [
@@ -575,32 +757,70 @@
       "textSha256": "8af9a470f78d33ea50a2c8d326589c1d721edf2568de7f91593f2f3954160623",
       "reason": "굽다 becomes 구워 through ㅂ-irregular conjugation."
     },
-    "vocab_a1_0220": {
+    "vocab_a2_0508": {
       "rules": [
-        "R3",
         "R4"
       ],
-      "textSha256": "d78d36757e0a7459ccd9bafc28330c6067c85d6538a155ed14cb942a60b8f49f",
-      "reason": "물었어요 is the ㄷ-irregular past of 묻다 (to ask). The polite name and past question are rendered with more words.",
-      "reviewedBy": "Codex",
-      "reviewedOn": "2026-12-03"
+      "textSha256": "060e7951346f684c8cb5cf3877cc18a5d4a07957d3569d0a130b202fcca8ca2d",
+      "reason": "take out the trash / den Müll rausbringen need more tokens; morning disposal is preserved."
     },
-    "vocab_a1_0267": {
+    "vocab_a2_0509": {
       "rules": [
-        "R3",
+        "R3"
+      ],
+      "textSha256": "0c45f55c496363c9af651bc5234494c3bf82866896ef4e09ce7e50369c952e18",
+      "reason": "버렸어요 is a valid contracted past. DE/EN were repaired to remove nicht mehr / anymore; only the substring morphology flag is exempted."
+    },
+    "vocab_a2_0519": {
+      "rules": [
         "R4"
       ],
-      "textSha256": "50fc74a249876e44e5f7ba36f3dd28627000a2300a87418c6e20325ac3ff11a1",
-      "reason": "세배 드려요 realizes the polite honorific verb 드리다 in the headword 세배 드리다. German explicitly names the New Year and elders while English expands the culturally specific bow; each describes the same respectful act, without asserting a universal custom.",
-      "reviewedText": {
-        "korean": "세배 드리다",
-        "german": "die Neujahrsverbeugung darbringen",
-        "english": "to offer the New Year bow",
-        "example_korean": "어른들께 세배 드려요.",
-        "example_german": "Zum Neujahrsfest verbeuge ich mich vor den Älteren.",
-        "example_english": "I give the elders a New Year's bow."
-      },
-      "humanApprovalClaim": false
+      "textSha256": "080da9ce5e2b687e433d3c7006b1a7431ae7fd19df11b3887473e04ea7d92b10",
+      "reason": "The German subordinate clause spells out the news that the speaker passed, which Korean compresses into 합격 소식에. The parents, emotion, outcome and information timing match; the 13-to-5 word count is a length heuristic false positive, not a meaning change."
+    },
+    "vocab_a2_0532": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "858a207080f3d015c5b38af7828564c8e9ca7cda5420021969021e5fe234c73c",
+      "reason": "Articles, subject and wall-placement phrase expand naturally; hanging the family photo is preserved."
+    },
+    "vocab_a2_0534": {
+      "rules": [
+        "R7"
+      ],
+      "textSha256": "41b97bf30c29c2152484d7aa5e171ce2d67904db5b47d9f13769f388394968a1",
+      "reason": "Taekwondo/Badminton is an established shared loanword in German and English, not untranslated prose."
+    },
+    "vocab_a2_0548": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "228a6854c41c1ca26f41e454bbfe0a416354aa4d43f47342fb2dd5fb071b78f4",
+      "reason": "um den See herum spazieren gehen expands the same lake-area walk; no new participant or reason is added."
+    },
+    "vocab_a2_0553": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "95e7e62ff898c69f77128a28e82867ce20cb4abd8a9922564c797e4f8444027e",
+      "reason": "R4 only: a kinship term and plural possession need more target words. Whether nieces and nephews denotes a generic group or a mixed-gender group remains an explicit reference review question; this exemption does not resolve it."
+    },
+    "vocab_a2_0558": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "1342687661b155e8d63e28a099943d2645b2b9f475e283435e6437abacff4570",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_a2_0561": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "129662faaf0396a5c2e94fadeae9df50b893b4c4a946d8e3964323f6788b04df",
+      "reason": "Subject and explicit causal connection require more tokens; strong headache motivating coming to the pharmacy is preserved."
     },
     "vocab_a2_0570": {
       "rules": [
@@ -613,8 +833,10 @@
       "rules": [
         "R4"
       ],
-      "textSha256": "f929d628d936542781c9b386f9f5d45b59c2dab2092f095911860b6857cd941d",
-      "reason": "2026-11-25 Claude review at A2 Batch 32-34 promotion: the DE/EN example renders the Korean connective clause (-아서/-지만/-고/-러) as a full natural clause; every word carries meaning and shortening would drop the reason or sequence. Korean agglutination, not padding."
+      "textSha256": "c0e8b039cbab66cf9c6e8f00271bfa97f9f26784a7ba4023593aa9f02dec4e20",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
     "vocab_a2_0578": {
       "rules": [
@@ -649,10 +871,10 @@
       "rules": [
         "R4"
       ],
-      "textSha256": "cc39d4f18b42a119dbc8a0feabbe0c9eca8cea523b4e0bfa83daed6443d86098",
-      "reason": "the DE/EN example renders the Korean connective clause (-아서/-지만/-고/-러) as a full natural clause; every word carries meaning and shortening would drop the reason or sequence. Korean agglutination, not padding.",
-      "reviewedBy": "Codex",
-      "reviewedOn": "2026-12-03"
+      "textSha256": "8ad0ac0b1befa9afd802ce0e03b53e612d8af3240dad1171d7cdc575843f047e",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
     "vocab_a2_0602": {
       "rules": [
@@ -693,8 +915,10 @@
       "rules": [
         "R3"
       ],
-      "textSha256": "79e3b1275b66af9689428bc462c9bbd6fe060e60e8241e043f82d96180a40aa9",
-      "reason": "2026-11-25 Claude review: the headword is used correctly in an irregular or contracted conjugation (e.g. ㅂ/ㄷ/르-irregular, 으-deletion, vowel fusion) that a plain substring check cannot match."
+      "textSha256": "71ad4b091fcf21742a5de5d02625557cae0fad40410da703c48f00add9dbbefa",
+      "reason": "R3: The example uses the headword in a normal conjugated or particle-bearing form (다리를 다쳐서 태권도 학원을 그만뒀어요.); the blank still targets the headword.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
     "vocab_a2_0629": {
       "rules": [
@@ -710,12 +934,14 @@
       "textSha256": "8b8a5d9575798a479030cdb40cdde061519daa42e6cc0b642e6aceb08759931e",
       "reason": "2026-11-25 Claude review: the headword is used correctly in an irregular or contracted conjugation (e.g. ㅂ/ㄷ/르-irregular, 으-deletion, vowel fusion) that a plain substring check cannot match."
     },
-    "vocab_a2_0641": {
+    "vocab_a2_0638": {
       "rules": [
-        "R4"
+        "R3"
       ],
-      "textSha256": "09b086623d83d52ff0c289872d344f8e6f42c1a08d63f7f152d2f7d6bb25c36b",
-      "reason": "2026-11-25 Claude review at A2 Batch 32-34 promotion: the DE/EN example renders the Korean connective clause (-아서/-지만/-고/-러) as a full natural clause; every word carries meaning and shortening would drop the reason or sequence. Korean agglutination, not padding."
+      "textSha256": "bbe426fc6204db9268f674284b326fbe97c0710e8ef497c2324264ad29145878",
+      "reason": "R3: The example uses the headword in a normal conjugated or particle-bearing form (휴대폰 용량이 꽉 차서 옛날 사진을 좀 지웠어요.); the blank still targets the headword.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
     "vocab_a2_0643": {
       "rules": [
@@ -723,6 +949,15 @@
       ],
       "textSha256": "0dff9cddfee95ff40a776006dd2dd96d977d8c592c22efa6cc72364ce5e83a6f",
       "reason": "2026-11-25 Claude review at A2 Batch 32-34 promotion: the DE/EN example renders the Korean connective clause (-아서/-지만/-고/-러) as a full natural clause; every word carries meaning and shortening would drop the reason or sequence. Korean agglutination, not padding."
+    },
+    "vocab_a2_0646": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "7a1bfa5eb9777461b9cd863b6bdc670c0a45c06e8590b91a64ced6ef38624e77",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
     "vocab_a2_0647": {
       "rules": [
@@ -742,8 +977,10 @@
       "rules": [
         "R3"
       ],
-      "textSha256": "b4d4cfc0ce955750e3055f7b29d7d5bb934139b46655785f36d28a75eda1728d",
-      "reason": "2026-11-25 Claude review: the headword is used correctly in an irregular or contracted conjugation (e.g. ㅂ/ㄷ/르-irregular, 으-deletion, vowel fusion) that a plain substring check cannot match."
+      "textSha256": "35127433755058d66041ae0ecf2efa7e3b3d125bc3a02ae1f820ebe1f3e1321e",
+      "reason": "R3: The example uses the headword in a normal conjugated or particle-bearing form (약을 먹고 푹 쉬면 감기가 빨리 나아요.); the blank still targets the headword.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
     "vocab_a2_0662": {
       "rules": [
@@ -758,6 +995,15 @@
       ],
       "textSha256": "fe3bee264a0579d66bd5dbd8ff410d535c3c3b6c90d36f1a692a1566e3a55e72",
       "reason": "2026-11-25 Claude review at A2 Batch 32-34 promotion: the DE/EN example renders the Korean connective clause (-아서/-지만/-고/-러) as a full natural clause; every word carries meaning and shortening would drop the reason or sequence. Korean agglutination, not padding."
+    },
+    "vocab_a2_0668": {
+      "rules": [
+        "R4"
+      ],
+      "textSha256": "636a0e43df5508c2453b181e00576b9b50fd9510e59117f871e935c721604c70",
+      "reason": "R4: Natural German/English needs more words than the short Korean sentence (subject, article or auxiliary); meaning checked against the Korean.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
     "vocab_a2_0669": {
       "rules": [
@@ -782,13 +1028,6 @@
       "reviewedBy": "Codex",
       "reviewedOn": "2026-12-03"
     },
-    "vocab_a2_0690": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "998ac1ff23cdaaa9569602dafdc32c1b3a2caaa55b4ebf211ecbc5213f109af6",
-      "reason": "2026-11-25 Claude review at A2 Batch 32-34 promotion: the DE/EN example renders the Korean connective clause (-아서/-지만/-고/-러) as a full natural clause; every word carries meaning and shortening would drop the reason or sequence. Korean agglutination, not padding."
-    },
     "vocab_a2_0699": {
       "rules": [
         "R3"
@@ -809,13 +1048,6 @@
       ],
       "textSha256": "64558b006284f400f4780fe39d48546ad8baddba0b5d97a7d4bdc3fded3747b2",
       "reason": "2026-11-25 Claude review: the headword is used correctly in an irregular or contracted conjugation (e.g. ㅂ/ㄷ/르-irregular, 으-deletion, vowel fusion) that a plain substring check cannot match."
-    },
-    "vocab_a2_0723": {
-      "rules": [
-        "R7"
-      ],
-      "textSha256": "27238c07639f0d135e44360862f3202c29249158a05afcafff90aacead1c6d78",
-      "reason": "2026-11-25 Claude review: the gloss is the same internationally spelled word or romanized dish name in German and English, not a copy-paste defect."
     },
     "vocab_a2_0724": {
       "rules": [
@@ -959,118 +1191,60 @@
       "textSha256": "4eb0ec5bb2e72100ec8e0788a9595e392ca951b1af0309cec3b3855a8a449041",
       "reason": "2026-11-27 Claude review at A2 Batch 45 promotion: the headword is used correctly in a contracted or irregular conjugation (vowel fusion 자랐어요/내려갔어요/데려갔어요/데려와도/뛰어갔어요/깼어요/꺼냈어요/남겼어요/넘어졌어요, 으-drop 들렀어요, ㄷ-irregular 실었어요, 르-irregular 잘랐어요) that a plain stem substring check cannot match."
     },
-    "vocab_a1_0513": {
-      "rules": [
-        "R4"
-      ],
-      "reason": "Natural German uses von einem Freund and the article ein with Buch. Korean expresses the same meaning in three eojeol without articles.",
-      "textSha256": "41f38e8935955969a5a37e16914955aab7fe4653585b85100f4fcceca0be4a50"
-    },
-    "vocab_a2_0036": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "629bec83a2f45954d8bf3647eb3ff924728e8880ae6c1ddbf5eba5634cdfb1b1",
-      "reason": "Student discount covers pupils and university students. Specifying both in German expands a three-word Korean question.",
-      "reviewedBy": "Codex",
-      "reviewedOn": "2026-12-03"
-    },
-    "vocab_a2_0236": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "faf174051d1925ac87db2c91b75063b442a527c7e76ab77fdb951c26d180a35c",
-      "reason": "형 identifies an older brother speaking relation. The speaker note in DE/EN accounts for the higher word count.",
-      "reviewedBy": "Codex",
-      "reviewedOn": "2026-12-03"
-    },
-    "vocab_a2_0249": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "1cdd39c1465a2f5e7a0ccbdb828a7ed38cfa30d3b22896e7a8b24ca17c60dc64",
-      "reason": "누나 identifies a male speaker’s older sister. The speaker note in DE/EN accounts for the higher word count.",
-      "reviewedBy": "Codex",
-      "reviewedOn": "2026-12-03"
-    },
-    "vocab_a1_0274": {
+    "vocab_b2_0198": {
       "rules": [
         "R3"
       ],
-      "textSha256": "9725cbdef8808497f01c7a323790eddd8cdd578afde3d6bb5123ac8ee0e93c7f",
-      "reason": "The object takes 을 and the verb appears in the past as 빚었어요. Both target components occur in the example.",
-      "reviewedBy": "Codex",
-      "reviewedOn": "2026-12-03"
+      "textSha256": "548e36c44fae3225b0eba8d82861290bf68fae3fd50d33c35203f86cf68ac0f1",
+      "reason": "R3: The example uses the headword in a normal conjugated or particle-bearing form (할머니께 선물을 드렸어요.); the blank still targets the headword.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
     },
-    "vocab_a1_0278": {
+    "vocab_b2_0201": {
       "rules": [
         "R3"
       ],
-      "textSha256": "137807060d13d3479c1bdd3f7b49c4d6de0aced1b1f1d921611889d40881f1e4",
-      "reason": "The object takes 을 and 찌다 is inflected as 찌는. Both components occur; the stem matcher expects adjacent uninflected words.",
-      "reviewedBy": "Codex",
-      "reviewedOn": "2026-12-03"
+      "textSha256": "f35c1daedd034fd5a47b9fcb9d7b505ad30ba5487f8d3ab51e4d39d6d3dab1da",
+      "reason": "주무세요 is a normal polite form; parents already sleeping/asleep is preserved."
     },
-    "vocab_a1_0296": {
+    "vocab_b2_0202": {
+      "rules": [
+        "R3"
+      ],
+      "textSha256": "b56bbde848b2898b211b8c33a4dacb2fd41b3b9d2ca39b06fc87e3c9bc75b782",
+      "reason": "드세요 realizes 드시다; Greifen Sie zu / help yourself preserve the food invitation, not a literal quantity command."
+    },
+    "vocab_b2_0203": {
+      "rules": [
+        "R3"
+      ],
+      "textSha256": "63f7cc3bc719802869ebac9df5f3bbffd78178d787756fffaec4b3bb27cccfe7",
+      "reason": "계세요 is the polite form; mother's current location at home is preserved."
+    },
+    "vocab_b2_0204": {
+      "rules": [
+        "R3"
+      ],
+      "textSha256": "940e07e154a1499d6a274463b96f6ae92a480b3b3e5cf80ee0802ca0bf7d836c",
+      "reason": "R3: The example uses the headword in a normal conjugated or particle-bearing form (할머니, 아침 잡수셨어요?); the blank still targets the headword.",
+      "reviewedBy": "Claude",
+      "reviewedOn": "2026-12-17"
+    },
+    "vocab_b2_0431": {
       "rules": [
         "R4"
       ],
-      "textSha256": "df97121be2f821889f32aa9fd192559ac7a9ce716b9e61dccd2c2a6103852b59",
-      "reason": "The English phrase “photo documenting your visit” explains the compound 인증샷. The request keeps the negative and the posting context.",
+      "textSha256": "c21fd4d0b50711010018cb0052236301db252978a6b02ca49a979a4ab6441fbe",
+      "reason": "Husband's family/home needs a phrase in EN/DE; the increased word count does not add an unrelated event or spouse.",
       "reviewedBy": "Codex",
       "reviewedOn": "2026-12-03"
     },
-    "vocab_a1_0386": {
+    "vocab_b2_0432": {
       "rules": [
         "R4"
       ],
-      "textSha256": "c1a86df42aada3c7d8af5d3aff6a2a8e6d23033ecbd28124669df3213b7100b0",
-      "reason": "Tag und Nacht/daytime and nighttime spell out the two temperatures in the compound. Both translations preserve the contrast and the jacket.",
-      "reviewedBy": "Codex",
-      "reviewedOn": "2026-12-03"
-    },
-    "vocab_a1_0416": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "9ef29a71a00adcd7488ac69863557a5070655688bf3541e6e2a19bab7bd6d8a6",
-      "reason": "The noun phrase “location of the post office” accounts for extra words.",
-      "reviewedBy": "Codex",
-      "reviewedOn": "2026-12-03"
-    },
-    "vocab_a1_0543": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "0ac9836fc4c75d35c47fb1c24663801c644bfdc5a8c7e2882b0c62ee6d807d51",
-      "reason": "The German wording preserves an unspecified friend’s gender and the distinction between the UK and England.",
-      "reviewedBy": "Codex",
-      "reviewedOn": "2026-12-03"
-    },
-    "vocab_a2_0551": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "616d1eef69285c7b9bef7b4ef33a779dcfd8ecdec15e6fa8d7be3d6cad41e345",
-      "reason": "The English version spells out the maternal relationship and Seollal; the larger word count follows from this.",
-      "reviewedBy": "Codex",
-      "reviewedOn": "2026-12-03"
-    },
-    "vocab_a2_0765": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "c871f40a9d8bb4a0e2c16a76b583ecd42294b427bd983e78bf8df760af6bd792",
-      "reason": "The German version gives city center, friend, movie and weekend. Gender-neutral wording uses more words.",
-      "reviewedBy": "Codex",
-      "reviewedOn": "2026-12-03"
-    },
-    "vocab_a1_0593": {
-      "rules": [
-        "R4"
-      ],
-      "textSha256": "ed1df2ca8ca43544e381c39d874128a953c673b58c31ecec9d02a47b6a114763",
-      "reason": "The instrumental particle in 볼펜으로 is expressed by with a ballpoint pen. English also supplies the subject and a possessive for 이름을. Both translations describe writing one’s name with a pen.",
+      "textSha256": "7b0df426fa42292ec4eb9fa06739a144bfd6992c8014dca09064ec51feae8d13",
+      "reason": "Wife's family/home and Seollal need expansion; past visit and kinship direction are preserved.",
       "reviewedBy": "Codex",
       "reviewedOn": "2026-12-03"
     }

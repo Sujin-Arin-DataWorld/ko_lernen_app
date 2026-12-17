@@ -1155,9 +1155,9 @@
       "answer": "상사",
       "german": "Vorgesetzte/r",
       "exampleKo": "저희 ◯◯분은 좀 까다로우세요.",
-      "exampleDe": "Meine Führungskraft ist etwas anspruchsvoll.",
+      "exampleDe": "Meine Führungskraft ist ziemlich anspruchsvoll.",
       "english": "superior / supervisor",
-      "exampleEn": "My supervisor is a little demanding."
+      "exampleEn": "My boss is a bit demanding."
      }
     ],
     "pool": [
@@ -2111,9 +2111,9 @@
       "answer": "지구",
       "german": "Erde",
       "exampleKo": "이 글은 ◯◯의 평균 기온이 높아지는 원인을 여러 관점에서 설명한다.",
-      "exampleDe": "Der Text erklärt aus verschiedenen Blickwinkeln, warum die Durchschnittstemperatur der Erde steigt.",
+      "exampleDe": "Die Durchschnittstemperatur der Erde steigt jedes Jahr ein wenig.",
       "english": "Earth",
-      "exampleEn": "The article looks at the reasons for the rise in Earth's average temperature from several perspectives."
+      "exampleEn": "The Earth's average temperature is rising a little every year."
      }
     ],
     "pool": [
@@ -2703,9 +2703,9 @@
       "answer": "반말",
       "german": "informelle Sprache",
       "exampleKo": "친한 친구와는 ◯◯을 해요.",
-      "exampleDe": "Mit engen Freunden spricht man informell.",
+      "exampleDe": "Unter engen Freunden duzt man sich und spricht locker.",
       "english": "casual speech",
-      "exampleEn": "You speak casually with close friends."
+      "exampleEn": "Close friends drop the formalities and talk casually."
      }
     ],
     "pool": [
@@ -3542,9 +3542,9 @@
       "answer": "이론",
       "german": "Theorie",
       "exampleKo": "이 ◯◯은 개인의 선택뿐 아니라 제도가 행동에 미치는 영향도 설명한다.",
-      "exampleDe": "Diese Theorie erklärt neben individuellen Entscheidungen auch den Einfluss von Institutionen auf das Verhalten.",
+      "exampleDe": "Mit dieser Theorie versteht man besser, warum Menschen sich so entscheiden.",
       "english": "theory",
-      "exampleEn": "The theory explains individual choices and also shows how institutions influence behavior."
+      "exampleEn": "This theory makes it easier to understand why people make those choices."
      }
     ],
     "pool": [
@@ -3808,9 +3808,9 @@
       "answer": "경쟁력",
       "german": "Wettbewerbsfähigkeit",
       "exampleKo": "보고서는 가격뿐 아니라 서비스 품질도 기업의 ◯◯◯에 영향을 준다고 설명한다.",
-      "exampleDe": "Der Bericht erläutert, dass neben dem Preis auch die Servicequalität die Wettbewerbsfähigkeit eines Unternehmens beeinflusst.",
+      "exampleDe": "Heute reicht ein niedriger Preis allein nicht, um wettbewerbsfähig zu sein. Der Service muss auch stimmen.",
       "english": "competitiveness",
-      "exampleEn": "The report explains that both price and service quality affect a company's competitiveness."
+      "exampleEn": "These days, being cheap isn't enough to be competitive. The service has to be good too."
      },
      {
       "dir": "h",
@@ -3847,9 +3847,9 @@
       "answer": "인권",
       "german": "Menschenrechte",
       "exampleKo": "보고서는 공공 안전을 위한 조치에서도 ◯◯에 미치는 영향을 검토해야 한다고 강조한다.",
-      "exampleDe": "Der Bericht betont, dass auch Maßnahmen für die öffentliche Sicherheit auf ihre Auswirkungen auf Menschenrechte geprüft werden sollten.",
+      "exampleDe": "Sicherheit ist wichtig, aber dafür dürfen die Menschenrechte nicht auf der Strecke bleiben.",
       "english": "human rights",
-      "exampleEn": "The report emphasizes that measures for public safety should also be examined for their effects on human rights."
+      "exampleEn": "Safety matters, but not at the expense of human rights."
      },
      {
       "dir": "v",
@@ -3920,9 +3920,9 @@
       "answer": "관점",
       "german": "Standpunkt / Perspektive",
       "exampleKo": "이 보고서는 주거 문제를 세입자와 임대인의 ◯◯에서 각각 살펴본다.",
-      "exampleDe": "Der Bericht beleuchtet die Wohnungsprobleme aus Sicht von Mietern und Vermietern.",
+      "exampleDe": "Dasselbe Wohnungsproblem sieht aus der Perspektive von Mietern ganz anders aus.",
       "english": "viewpoint / perspective",
-      "exampleEn": "The report examines housing issues from the perspectives of both tenants and landlords."
+      "exampleEn": "The same housing problem looks completely different from a tenant's perspective."
      },
      {
       "dir": "h",
@@ -3980,9 +3980,9 @@
       "answer": "전제",
       "german": "Voraussetzung / Prämisse",
       "exampleKo": "이 계산은 물가가 일정하게 유지된다는 ◯◯에 기반한다.",
-      "exampleDe": "Diese Berechnung beruht auf der Annahme, dass das Preisniveau konstant bleibt.",
+      "exampleDe": "Das ist unter der Annahme gerechnet, dass die Preise nicht steigen. In Wirklichkeit kann es also teurer werden.",
       "english": "premise / precondition",
-      "exampleEn": "This calculation is based on the premise that prices remain constant."
+      "exampleEn": "That was calculated on the assumption that prices won't rise, so it could end up costing more."
      },
      {
       "dir": "v",
@@ -4030,9 +4030,9 @@
       "answer": "현대인",
       "german": "moderner Mensch",
       "exampleKo": "이 에세이는 ◯◯◯이 겪는 시간 부족을 노동과 이동의 관점에서 살펴본다.",
-      "exampleDe": "Der Essay betrachtet den Zeitmangel im heutigen Alltag aus der Perspektive von Arbeit und Mobilität.",
+      "exampleDe": "Menschen heute sind so beschäftigt, dass sie sogar ihre Pausen planen müssen.",
       "english": "modern person",
-      "exampleEn": "The essay examines why people today are short on time, looking at work and the time they spend getting around."
+      "exampleEn": "People today are so busy that they even have to schedule their downtime."
      },
      {
       "dir": "h",
@@ -4194,9 +4194,9 @@
       "answer": "진정한",
       "german": "wahr / echt",
       "exampleKo": "힘들 때 누가 ◯◯◯ 친구인지 알 수 있어요.",
-      "exampleDe": "Wahre Freunde stehen zu einem, auch wenn man ihnen von seinen Schwierigkeiten erzählt.",
+      "exampleDe": "In schweren Zeiten merkt man, wer ein wahrer Freund ist.",
       "english": "true / genuine",
-      "exampleEn": "A true friend stands by you even when you open up about your struggles."
+      "exampleEn": "You find out who your true friends are when times are hard."
      },
      {
       "dir": "v",
@@ -4503,9 +4503,9 @@
       "answer": "현대인",
       "german": "moderner Mensch",
       "exampleKo": "이 에세이는 ◯◯◯이 겪는 시간 부족을 노동과 이동의 관점에서 살펴본다.",
-      "exampleDe": "Der Essay betrachtet den Zeitmangel im heutigen Alltag aus der Perspektive von Arbeit und Mobilität.",
+      "exampleDe": "Menschen heute sind so beschäftigt, dass sie sogar ihre Pausen planen müssen.",
       "english": "modern person",
-      "exampleEn": "The essay examines why people today are short on time, looking at work and the time they spend getting around."
+      "exampleEn": "People today are so busy that they even have to schedule their downtime."
      }
     ],
     "pool": [
@@ -4721,9 +4721,9 @@
       "answer": "타자화",
       "german": "Othering",
       "exampleKo": "이 에세이는 이주민을 늘 '외부인'으로 부르는 표현에서 ◯◯◯의 문제를 찾는다.",
-      "exampleDe": "Der Essay sieht ein Problem des Othering darin, Zugewanderte stets als „Außenstehende“ zu bezeichnen.",
+      "exampleDe": "Zugewanderte immer als „Außenstehende“ zu bezeichnen, ist eine Form von Othering.",
       "english": "othering",
-      "exampleEn": "The essay identifies othering in language that consistently labels migrants as “outsiders.”"
+      "exampleEn": "Always calling migrants “outsiders” is a form of othering."
      },
      {
       "dir": "h",
@@ -4997,9 +4997,9 @@
       "answer": "과장",
       "german": "Übertreibung",
       "exampleKo": "편집진은 연구가 보여 준 상관관계를 인과관계로 단정한 제목의 ◯◯을 지적했다.",
-      "exampleDe": "Die Redaktion kritisierte die Übertreibung in der Überschrift, die aus dem in der Studie beobachteten Zusammenhang vorschnell eine Ursache ableitete.",
+      "exampleDe": "Eine Überschrift, die eine Korrelation wie eine Ursache darstellt, ist eine klare Übertreibung.",
       "english": "exaggeration",
-      "exampleEn": "The editors pointed out that the headline exaggerated the findings by presenting the observed correlation as causation."
+      "exampleEn": "A headline that presents a correlation as cause and effect is a clear exaggeration."
      }
     ],
     "pool": [
@@ -5402,9 +5402,9 @@
       "answer": "타자화",
       "german": "Othering",
       "exampleKo": "이 에세이는 이주민을 늘 '외부인'으로 부르는 표현에서 ◯◯◯의 문제를 찾는다.",
-      "exampleDe": "Der Essay sieht ein Problem des Othering darin, Zugewanderte stets als „Außenstehende“ zu bezeichnen.",
+      "exampleDe": "Zugewanderte immer als „Außenstehende“ zu bezeichnen, ist eine Form von Othering.",
       "english": "othering",
-      "exampleEn": "The essay identifies othering in language that consistently labels migrants as “outsiders.”"
+      "exampleEn": "Always calling migrants “outsiders” is a form of othering."
      },
      {
       "dir": "v",
@@ -5682,9 +5682,9 @@
       "answer": "발화",
       "german": "Äußerung",
       "exampleKo": "대화 분석은 같은 ◯◯도 상사가 했는지 동료가 했는지에 따라 요청이나 압박으로 받아들여질 수 있다고 설명한다.",
-      "exampleDe": "Die Gesprächsanalyse zeigt, dass dieselbe Äußerung je nachdem, ob sie von einer vorgesetzten oder gleichgestellten Person stammt, als Bitte oder als Druck verstanden werden kann.",
+      "exampleDe": "Dieselbe Äußerung kann von einer vorgesetzten Person eher wie Druck klingen als wie eine Bitte.",
       "english": "utterance",
-      "exampleEn": "Conversation analysis shows that the same utterance may sound like a request or pressure depending on whether it comes from a supervisor or a coworker."
+      "exampleEn": "The same utterance can sound like pressure rather than a request when it comes from your boss."
      },
      {
       "dir": "v",
@@ -5721,9 +5721,9 @@
       "answer": "화자",
       "german": "sprechende Person / Erzählstimme",
       "exampleKo": "문학 평론은 ◯◯가 바뀔 때 같은 사건의 책임이 누구에게 있는지에 대한 독자의 판단도 달라진다고 분석한다.",
-      "exampleDe": "Die Literaturkritik zeigt, dass ein Wechsel der Erzählstimme auch das Urteil der Lesenden darüber verändert, wer für dasselbe Ereignis verantwortlich ist.",
+      "exampleDe": "In diesem Roman wechselt mittendrin die Erzählstimme. Dadurch sieht man bei demselben Ereignis plötzlich anders, wer schuld ist.",
       "english": "speaker / narrator",
-      "exampleEn": "The literary analysis finds that a shift in the narrator also changes how readers assign responsibility for the same event."
+      "exampleEn": "The narrator changes halfway through this novel, so the same event looks different, including who's to blame."
      },
      {
       "dir": "v",
@@ -5743,9 +5743,9 @@
       "answer": "발화",
       "german": "Äußerung",
       "exampleKo": "대화 분석은 같은 ◯◯도 상사가 했는지 동료가 했는지에 따라 요청이나 압박으로 받아들여질 수 있다고 설명한다.",
-      "exampleDe": "Die Gesprächsanalyse zeigt, dass dieselbe Äußerung je nachdem, ob sie von einer vorgesetzten oder gleichgestellten Person stammt, als Bitte oder als Druck verstanden werden kann.",
+      "exampleDe": "Dieselbe Äußerung kann von einer vorgesetzten Person eher wie Druck klingen als wie eine Bitte.",
       "english": "utterance",
-      "exampleEn": "Conversation analysis shows that the same utterance may sound like a request or pressure depending on whether it comes from a supervisor or a coworker."
+      "exampleEn": "The same utterance can sound like pressure rather than a request when it comes from your boss."
      },
      {
       "dir": "h",
@@ -5783,9 +5783,9 @@
       "answer": "이상화",
       "german": "Idealisierung",
       "exampleKo": "초반의 ◯◯◯는 인물의 모순이 드러날수록 그를 완벽한 사람으로 기억하던 서술자의 시각을 의심하게 한다.",
-      "exampleDe": "Mit jedem Widerspruch im Verhalten der Figur lässt die anfängliche Idealisierung stärker an der Erzählstimme zweifeln, in deren Erinnerung die Figur vollkommen war.",
+      "exampleDe": "Am Anfang habe ich die Person idealisiert. Als ich ihre Schwächen sah, konnte ich auch meiner Erinnerung nicht mehr richtig trauen.",
       "english": "idealization",
-      "exampleEn": "The initial idealization invites readers to question the narrator's memory of the character as perfect as the contradictions in the character's behavior come to light."
+      "exampleEn": "At first I idealized them, but once I started seeing their flaws, I couldn't really trust my own memories either."
      },
      {
       "dir": "v",
@@ -5794,9 +5794,9 @@
       "answer": "화자",
       "german": "sprechende Person / Erzählstimme",
       "exampleKo": "문학 평론은 ◯◯가 바뀔 때 같은 사건의 책임이 누구에게 있는지에 대한 독자의 판단도 달라진다고 분석한다.",
-      "exampleDe": "Die Literaturkritik zeigt, dass ein Wechsel der Erzählstimme auch das Urteil der Lesenden darüber verändert, wer für dasselbe Ereignis verantwortlich ist.",
+      "exampleDe": "In diesem Roman wechselt mittendrin die Erzählstimme. Dadurch sieht man bei demselben Ereignis plötzlich anders, wer schuld ist.",
       "english": "speaker / narrator",
-      "exampleEn": "The literary analysis finds that a shift in the narrator also changes how readers assign responsibility for the same event."
+      "exampleEn": "The narrator changes halfway through this novel, so the same event looks different, including who's to blame."
      },
      {
       "dir": "h",
@@ -5884,9 +5884,9 @@
       "answer": "재구성",
       "german": "Rekonstruktion",
       "exampleKo": "회고록에서 기억의 ◯◯◯은 당시 사건과 현재의 감정이 만나는 과정으로 나타난다.",
-      "exampleDe": "In den Memoiren erscheint die Rekonstruktion von Erinnerungen als ein Prozess, in dem vergangene Ereignisse und heutige Gefühle aufeinandertreffen.",
+      "exampleDe": "Beim Lesen von Memoiren merkt man, dass Erinnerungen nicht einfach abgerufen, sondern mit den heutigen Gefühlen neu zusammengesetzt werden.",
       "english": "reconstruction",
-      "exampleEn": "In the memoir, the reconstruction of memory appears as a process where past events meet present feelings."
+      "exampleEn": "Reading memoirs, you can tell that memories aren't simply retrieved; they're reconstructed through how we feel now."
      },
      {
       "dir": "v",
@@ -5997,9 +5997,9 @@
       "answer": "개연성",
       "german": "Plausibilität",
       "exampleKo": "소설 속 우연한 재회는 앞서 제시된 두 인물의 동선 덕분에 ◯◯◯을 얻는다.",
-      "exampleDe": "Das zufällige Wiedersehen im Roman gewinnt an Plausibilität, weil die Wege der beiden Figuren zuvor nachvollziehbar dargestellt wurden.",
+      "exampleDe": "Auch das zufällige Wiedersehen der beiden wirkt plausibel, weil vorher gezeigt wurde, wo sie jeweils unterwegs waren.",
       "english": "plausibility",
-      "exampleEn": "The chance reunion in the novel becomes plausible because the two characters’ movements were established earlier."
+      "exampleEn": "Even the chance reunion feels plausible, because the story showed earlier where each of them was going."
      },
      {
       "dir": "v",
@@ -6008,9 +6008,9 @@
       "answer": "재구성",
       "german": "Rekonstruktion",
       "exampleKo": "회고록에서 기억의 ◯◯◯은 당시 사건과 현재의 감정이 만나는 과정으로 나타난다.",
-      "exampleDe": "In den Memoiren erscheint die Rekonstruktion von Erinnerungen als ein Prozess, in dem vergangene Ereignisse und heutige Gefühle aufeinandertreffen.",
+      "exampleDe": "Beim Lesen von Memoiren merkt man, dass Erinnerungen nicht einfach abgerufen, sondern mit den heutigen Gefühlen neu zusammengesetzt werden.",
       "english": "reconstruction",
-      "exampleEn": "In the memoir, the reconstruction of memory appears as a process where past events meet present feelings."
+      "exampleEn": "Reading memoirs, you can tell that memories aren't simply retrieved; they're reconstructed through how we feel now."
      },
      {
       "dir": "h",
@@ -6019,9 +6019,9 @@
       "answer": "재명명",
       "german": "Umbenennung",
       "exampleKo": "해고를 인력 조정으로 바꾸어 부르는 ◯◯◯은 일자리를 잃는 사람의 경험을 가릴 수 있다.",
-      "exampleDe": "Die Umbenennung von Entlassungen in Personalanpassungen kann die Erfahrungen der Menschen verdecken, die ihre Stelle verlieren.",
+      "exampleDe": "Entlassungen „Personalanpassung“ zu nennen, ist nur eine beschönigende Umbenennung. Den Job verliert man trotzdem.",
       "english": "renaming",
-      "exampleEn": "Relabeling dismissals as workforce adjustments can obscure the experience of people losing their jobs."
+      "exampleEn": "Calling layoffs “workforce adjustment” is just a nicer-sounding relabeling. People still lose their jobs."
      }
     ],
     "pool": [
@@ -6121,9 +6121,9 @@
       "answer": "미화",
       "german": "Beschönigung",
       "exampleKo": "회고록의 ◯◯는 과거 관계의 갈등과 책임을 흐릴 수 있다.",
-      "exampleDe": "Eine Beschönigung im Rückblick kann Konflikte und Verantwortung in früheren Beziehungen verschleiern.",
+      "exampleDe": "Wenn Memoiren die Vergangenheit zu sehr beschönigen, sieht man kaum noch, wer damals verletzt wurde.",
       "english": "portraying something in an overly favorable light",
-      "exampleEn": "Glossing over the past in a memoir can obscure conflict and responsibility in past relationships."
+      "exampleEn": "When a memoir glosses over the past too much, it's hard to see who got hurt back then."
      }
     ],
     "pool": [
@@ -6171,9 +6171,9 @@
       "answer": "발화",
       "german": "Äußerung",
       "exampleKo": "대화 분석은 같은 ◯◯도 상사가 했는지 동료가 했는지에 따라 요청이나 압박으로 받아들여질 수 있다고 설명한다.",
-      "exampleDe": "Die Gesprächsanalyse zeigt, dass dieselbe Äußerung je nachdem, ob sie von einer vorgesetzten oder gleichgestellten Person stammt, als Bitte oder als Druck verstanden werden kann.",
+      "exampleDe": "Dieselbe Äußerung kann von einer vorgesetzten Person eher wie Druck klingen als wie eine Bitte.",
       "english": "utterance",
-      "exampleEn": "Conversation analysis shows that the same utterance may sound like a request or pressure depending on whether it comes from a supervisor or a coworker."
+      "exampleEn": "The same utterance can sound like pressure rather than a request when it comes from your boss."
      }
     ],
     "pool": [
@@ -6270,9 +6270,9 @@
       "answer": "재명명",
       "german": "Umbenennung",
       "exampleKo": "해고를 인력 조정으로 바꾸어 부르는 ◯◯◯은 일자리를 잃는 사람의 경험을 가릴 수 있다.",
-      "exampleDe": "Die Umbenennung von Entlassungen in Personalanpassungen kann die Erfahrungen der Menschen verdecken, die ihre Stelle verlieren.",
+      "exampleDe": "Entlassungen „Personalanpassung“ zu nennen, ist nur eine beschönigende Umbenennung. Den Job verliert man trotzdem.",
       "english": "renaming",
-      "exampleEn": "Relabeling dismissals as workforce adjustments can obscure the experience of people losing their jobs."
+      "exampleEn": "Calling layoffs “workforce adjustment” is just a nicer-sounding relabeling. People still lose their jobs."
      }
     ],
     "pool": [
@@ -6298,9 +6298,9 @@
       "answer": "잣대",
       "german": "Maßstab",
       "exampleKo": "논설은 같은 행위를 내부자에게는 실수, 외부자에게는 위반으로 보는 이중 ◯◯를 비판했다.",
-      "exampleDe": "Der Kommentar kritisierte den doppelten Maßstab, dieselbe Handlung bei Personen aus den eigenen Reihen als Fehler, bei Außenstehenden aber als Verstoß zu bewerten.",
+      "exampleDe": "Wenn man denselben Fehler beim eigenen Team durchgehen lässt, ihn beim anderen Team aber zum Problem macht, ist das ein doppelter Maßstab.",
       "english": "yardstick",
-      "exampleEn": "The editorial criticized a double standard that treats the same act as a mistake when committed by insiders and as a violation when committed by outsiders."
+      "exampleEn": "Letting a mistake slide for your own team but making it an issue for another team is a double standard."
      },
      {
       "dir": "v",
@@ -6382,9 +6382,9 @@
       "answer": "화자",
       "german": "sprechende Person / Erzählstimme",
       "exampleKo": "문학 평론은 ◯◯가 바뀔 때 같은 사건의 책임이 누구에게 있는지에 대한 독자의 판단도 달라진다고 분석한다.",
-      "exampleDe": "Die Literaturkritik zeigt, dass ein Wechsel der Erzählstimme auch das Urteil der Lesenden darüber verändert, wer für dasselbe Ereignis verantwortlich ist.",
+      "exampleDe": "In diesem Roman wechselt mittendrin die Erzählstimme. Dadurch sieht man bei demselben Ereignis plötzlich anders, wer schuld ist.",
       "english": "speaker / narrator",
-      "exampleEn": "The literary analysis finds that a shift in the narrator also changes how readers assign responsibility for the same event."
+      "exampleEn": "The narrator changes halfway through this novel, so the same event looks different, including who's to blame."
      }
     ],
     "pool": [
@@ -6434,9 +6434,9 @@
       "answer": "재명명",
       "german": "Umbenennung",
       "exampleKo": "해고를 인력 조정으로 바꾸어 부르는 ◯◯◯은 일자리를 잃는 사람의 경험을 가릴 수 있다.",
-      "exampleDe": "Die Umbenennung von Entlassungen in Personalanpassungen kann die Erfahrungen der Menschen verdecken, die ihre Stelle verlieren.",
+      "exampleDe": "Entlassungen „Personalanpassung“ zu nennen, ist nur eine beschönigende Umbenennung. Den Job verliert man trotzdem.",
       "english": "renaming",
-      "exampleEn": "Relabeling dismissals as workforce adjustments can obscure the experience of people losing their jobs."
+      "exampleEn": "Calling layoffs “workforce adjustment” is just a nicer-sounding relabeling. People still lose their jobs."
      },
      {
       "dir": "v",
@@ -6445,9 +6445,9 @@
       "answer": "재구성",
       "german": "Rekonstruktion",
       "exampleKo": "회고록에서 기억의 ◯◯◯은 당시 사건과 현재의 감정이 만나는 과정으로 나타난다.",
-      "exampleDe": "In den Memoiren erscheint die Rekonstruktion von Erinnerungen als ein Prozess, in dem vergangene Ereignisse und heutige Gefühle aufeinandertreffen.",
+      "exampleDe": "Beim Lesen von Memoiren merkt man, dass Erinnerungen nicht einfach abgerufen, sondern mit den heutigen Gefühlen neu zusammengesetzt werden.",
       "english": "reconstruction",
-      "exampleEn": "In the memoir, the reconstruction of memory appears as a process where past events meet present feelings."
+      "exampleEn": "Reading memoirs, you can tell that memories aren't simply retrieved; they're reconstructed through how we feel now."
      }
     ],
     "pool": [
@@ -6525,9 +6525,9 @@
       "answer": "이상화",
       "german": "Idealisierung",
       "exampleKo": "초반의 ◯◯◯는 인물의 모순이 드러날수록 그를 완벽한 사람으로 기억하던 서술자의 시각을 의심하게 한다.",
-      "exampleDe": "Mit jedem Widerspruch im Verhalten der Figur lässt die anfängliche Idealisierung stärker an der Erzählstimme zweifeln, in deren Erinnerung die Figur vollkommen war.",
+      "exampleDe": "Am Anfang habe ich die Person idealisiert. Als ich ihre Schwächen sah, konnte ich auch meiner Erinnerung nicht mehr richtig trauen.",
       "english": "idealization",
-      "exampleEn": "The initial idealization invites readers to question the narrator's memory of the character as perfect as the contradictions in the character's behavior come to light."
+      "exampleEn": "At first I idealized them, but once I started seeing their flaws, I couldn't really trust my own memories either."
      },
      {
       "dir": "v",
@@ -6587,9 +6587,9 @@
       "answer": "개연성",
       "german": "Plausibilität",
       "exampleKo": "소설 속 우연한 재회는 앞서 제시된 두 인물의 동선 덕분에 ◯◯◯을 얻는다.",
-      "exampleDe": "Das zufällige Wiedersehen im Roman gewinnt an Plausibilität, weil die Wege der beiden Figuren zuvor nachvollziehbar dargestellt wurden.",
+      "exampleDe": "Auch das zufällige Wiedersehen der beiden wirkt plausibel, weil vorher gezeigt wurde, wo sie jeweils unterwegs waren.",
       "english": "plausibility",
-      "exampleEn": "The chance reunion in the novel becomes plausible because the two characters’ movements were established earlier."
+      "exampleEn": "Even the chance reunion feels plausible, because the story showed earlier where each of them was going."
      },
      {
       "dir": "v",
@@ -6598,9 +6598,9 @@
       "answer": "잣대",
       "german": "Maßstab",
       "exampleKo": "논설은 같은 행위를 내부자에게는 실수, 외부자에게는 위반으로 보는 이중 ◯◯를 비판했다.",
-      "exampleDe": "Der Kommentar kritisierte den doppelten Maßstab, dieselbe Handlung bei Personen aus den eigenen Reihen als Fehler, bei Außenstehenden aber als Verstoß zu bewerten.",
+      "exampleDe": "Wenn man denselben Fehler beim eigenen Team durchgehen lässt, ihn beim anderen Team aber zum Problem macht, ist das ein doppelter Maßstab.",
       "english": "yardstick",
-      "exampleEn": "The editorial criticized a double standard that treats the same act as a mistake when committed by insiders and as a violation when committed by outsiders."
+      "exampleEn": "Letting a mistake slide for your own team but making it an issue for another team is a double standard."
      }
     ],
     "pool": [
@@ -6638,9 +6638,9 @@
       "answer": "재구성",
       "german": "Rekonstruktion",
       "exampleKo": "회고록에서 기억의 ◯◯◯은 당시 사건과 현재의 감정이 만나는 과정으로 나타난다.",
-      "exampleDe": "In den Memoiren erscheint die Rekonstruktion von Erinnerungen als ein Prozess, in dem vergangene Ereignisse und heutige Gefühle aufeinandertreffen.",
+      "exampleDe": "Beim Lesen von Memoiren merkt man, dass Erinnerungen nicht einfach abgerufen, sondern mit den heutigen Gefühlen neu zusammengesetzt werden.",
       "english": "reconstruction",
-      "exampleEn": "In the memoir, the reconstruction of memory appears as a process where past events meet present feelings."
+      "exampleEn": "Reading memoirs, you can tell that memories aren't simply retrieved; they're reconstructed through how we feel now."
      },
      {
       "dir": "h",
@@ -6678,9 +6678,9 @@
       "answer": "함의",
       "german": "Implikation",
       "exampleKo": "같은 문장의 ◯◯도 앞뒤 발화와 말한 사람의 위치에 따라 달라질 수 있다.",
-      "exampleDe": "Was derselbe Satz impliziert, kann sich je nach Gesprächsverlauf und sozialer Stellung der sprechenden Person ändern.",
+      "exampleDe": "Was eine Aussage mitschwingen lässt, hängt davon ab, wer sie in welcher Situation macht.",
       "english": "implication",
-      "exampleEn": "What the same sentence implies can vary with the surrounding remarks and the speaker's social position."
+      "exampleEn": "What a remark implies depends on who says it and in what situation."
      },
      {
       "dir": "v",
@@ -6711,9 +6711,9 @@
       "answer": "발화",
       "german": "Äußerung",
       "exampleKo": "대화 분석은 같은 ◯◯도 상사가 했는지 동료가 했는지에 따라 요청이나 압박으로 받아들여질 수 있다고 설명한다.",
-      "exampleDe": "Die Gesprächsanalyse zeigt, dass dieselbe Äußerung je nachdem, ob sie von einer vorgesetzten oder gleichgestellten Person stammt, als Bitte oder als Druck verstanden werden kann.",
+      "exampleDe": "Dieselbe Äußerung kann von einer vorgesetzten Person eher wie Druck klingen als wie eine Bitte.",
       "english": "utterance",
-      "exampleEn": "Conversation analysis shows that the same utterance may sound like a request or pressure depending on whether it comes from a supervisor or a coworker."
+      "exampleEn": "The same utterance can sound like pressure rather than a request when it comes from your boss."
      }
     ],
     "pool": [

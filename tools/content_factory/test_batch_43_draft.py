@@ -35,6 +35,7 @@ import cloze_distractor_rules as CDR  # noqa: E402
 import scan_grammar_level as SGL  # noqa: E402
 import scan_translation_pairs as STP  # noqa: E402
 from cefr_lexicon import CefrLexicon, GrammarIndex  # noqa: E402
+from vocab_headword_continuity import frozen_source_rows
 
 DRAFTS = REPO_ROOT / "tools/content_factory/drafts"
 REVIEW = REPO_ROOT / "tools/content_factory/review"
@@ -159,7 +160,7 @@ class TestBatch43DraftState(unittest.TestCase):
         # the Batch 44/45 rows promoted with it (some share grade-3 homographs).
         own_ids = {r["id"] for name in ("batch_43_b1_rows.csv", "batch_44_c1_rows.csv", "batch_45_a2_rows.csv")
                    for r in load_rows(ROWS_CSV.parent / name)}
-        live = {r["korean"] for r in load_rows(VOCAB_CSV) if r["id"] not in own_ids}
+        live = {r["korean"] for r in frozen_source_rows(load_rows(VOCAB_CSV)) if r["id"] not in own_ids}
         with R.NIKL_VOCAB_CSV.open(encoding="utf-8-sig", newline="") as f:
             g3 = {r["headword"] for r in csv.DictReader(f)
                   if r["grade"] == "3" and not r["headword"].startswith("-") and not r["headword"].endswith("-")}

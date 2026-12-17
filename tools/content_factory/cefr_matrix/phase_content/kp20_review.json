@@ -237,7 +237,7 @@
     },
     {
       "taskId": "KP20:listening:01",
-      "sha256": "28ad037cafa7616492526be5a37e34c61b2e0b02419e872760e09c4dcb2cd1f1",
+      "sha256": "5e3160711a50b1d79b49cae930712e8bb0e1293b66091ded096de9f78b971915",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [

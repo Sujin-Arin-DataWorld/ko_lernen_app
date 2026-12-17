@@ -7870,7 +7870,7 @@
       "objectiveId": "KP13:objective:listening/core:R",
       "taskId": "KP13:listening:01",
       "sourceHash": "05bc8caafcdb9e032979084c9c233549c5c18949828952b9f095f981b3ca5865",
-      "taskHash": "cc0b61a72ea37f4144e460a572fcb0f63e8fa2e02667859eb69f137d23f5c255",
+      "taskHash": "dc1d0af20ad795dc3907019b5e10b7a981111a900fe384aeeffc2da3b8f11f37",
       "criterionIds": [
         "origin",
         "commitment",
@@ -8018,7 +8018,7 @@
       "objectiveId": "KP13:objective:functions/express_certainty_doubt_hedging:R",
       "taskId": "KP13:listening:01",
       "sourceHash": "0a4bb3ae8bef27768e79143cc3a951f2c5ae3e2ae8573b4abefd055c88a31a77",
-      "taskHash": "cc0b61a72ea37f4144e460a572fcb0f63e8fa2e02667859eb69f137d23f5c255",
+      "taskHash": "dc1d0af20ad795dc3907019b5e10b7a981111a900fe384aeeffc2da3b8f11f37",
       "criterionIds": [
         "origin",
         "commitment",
@@ -8163,7 +8163,7 @@
       "objectiveId": "KP13:objective:phonology/0:R",
       "taskId": "KP13:listening:01",
       "sourceHash": "763b067905fea8d466a0cecd997a9b7921b569ff2a632e47e55151dab4106d68",
-      "taskHash": "cc0b61a72ea37f4144e460a572fcb0f63e8fa2e02667859eb69f137d23f5c255",
+      "taskHash": "dc1d0af20ad795dc3907019b5e10b7a981111a900fe384aeeffc2da3b8f11f37",
       "criterionIds": [
         "origin",
         "commitment",
@@ -8187,7 +8187,7 @@
       "objectiveId": "KP13:objective:phonology/1:R",
       "taskId": "KP13:listening:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "cc0b61a72ea37f4144e460a572fcb0f63e8fa2e02667859eb69f137d23f5c255",
+      "taskHash": "dc1d0af20ad795dc3907019b5e10b7a981111a900fe384aeeffc2da3b8f11f37",
       "criterionIds": [
         "origin",
         "commitment",
@@ -8524,7 +8524,7 @@
       "objectiveId": "KP14:objective:listening/core:R",
       "taskId": "KP14:listening:01",
       "sourceHash": "1ab4b8675e4c3046c713917ca3bfb18856c5a4154c00be8202740831c01c6977",
-      "taskHash": "935aacea2ba969c54149aa5c76ad82a252910e631c2cd5ad13368b576e7b81f9",
+      "taskHash": "50d9a57d210b0cbb562b7f7076addff130356a9d696024926a607da80ec8db89",
       "criterionIds": [
         "definition",
         "role",
@@ -8701,7 +8701,7 @@
       "objectiveId": "KP14:objective:functions/request_ask_someone_to_do:R",
       "taskId": "KP14:listening:01",
       "sourceHash": "52d29582471bf38ca9c1a52534a32b3350ed2a582a26d97016a4b392977d6848",
-      "taskHash": "935aacea2ba969c54149aa5c76ad82a252910e631c2cd5ad13368b576e7b81f9",
+      "taskHash": "50d9a57d210b0cbb562b7f7076addff130356a9d696024926a607da80ec8db89",
       "criterionIds": [
         "definition",
         "role",
@@ -8805,7 +8805,7 @@
       "objectiveId": "KP14:objective:phonology/0:R",
       "taskId": "KP14:listening:01",
       "sourceHash": "32140b7a2737d144cf56d1f2e5bae891bde2f80ddf524791f4cf9a1c7c3308c7",
-      "taskHash": "935aacea2ba969c54149aa5c76ad82a252910e631c2cd5ad13368b576e7b81f9",
+      "taskHash": "50d9a57d210b0cbb562b7f7076addff130356a9d696024926a607da80ec8db89",
       "criterionIds": [
         "definition",
         "role",
@@ -8831,7 +8831,7 @@
       "objectiveId": "KP14:objective:phonology/1:R",
       "taskId": "KP14:listening:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "935aacea2ba969c54149aa5c76ad82a252910e631c2cd5ad13368b576e7b81f9",
+      "taskHash": "50d9a57d210b0cbb562b7f7076addff130356a9d696024926a607da80ec8db89",
       "criterionIds": [
         "definition",
         "role",
@@ -9095,7 +9095,7 @@
       "objectiveId": "KP15:objective:listening/core:R",
       "taskId": "KP15:listening:01",
       "sourceHash": "0dc9cf055272f0a74d6939721658a4e5ee2ccdf0c5a76c1a391708e56adc0ab6",
-      "taskHash": "97c3a4bf02779976772283201522ab829be5b67925153f57ffe395002945a8a5",
+      "taskHash": "e5fcc926e482b66c58503cdaeac7a8b1b877d17361b876ed0b99323582367322",
       "criterionIds": [
         "neutral",
         "evaluation",
@@ -9233,7 +9233,7 @@
       "objectiveId": "KP15:objective:functions/complain_object_appeal:R",
       "taskId": "KP15:listening:01",
       "sourceHash": "d13890ec5c8c6531c31e879d1a62137908c0a95d2663346661e95cc8a19b52e5",
-      "taskHash": "97c3a4bf02779976772283201522ab829be5b67925153f57ffe395002945a8a5",
+      "taskHash": "e5fcc926e482b66c58503cdaeac7a8b1b877d17361b876ed0b99323582367322",
       "criterionIds": [
         "neutral",
         "evaluation",
@@ -9396,7 +9396,7 @@
       "objectiveId": "KP15:objective:phonology/0:R",
       "taskId": "KP15:listening:01",
       "sourceHash": "5c3310c6ec19bace1df861ee7984b1c3ce9b59b466be37a0a371fe9b962ea5f5",
-      "taskHash": "97c3a4bf02779976772283201522ab829be5b67925153f57ffe395002945a8a5",
+      "taskHash": "e5fcc926e482b66c58503cdaeac7a8b1b877d17361b876ed0b99323582367322",
       "criterionIds": [
         "neutral",
         "evaluation",
@@ -9422,7 +9422,7 @@
       "objectiveId": "KP15:objective:phonology/1:R",
       "taskId": "KP15:listening:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "97c3a4bf02779976772283201522ab829be5b67925153f57ffe395002945a8a5",
+      "taskHash": "e5fcc926e482b66c58503cdaeac7a8b1b877d17361b876ed0b99323582367322",
       "criterionIds": [
         "neutral",
         "evaluation",
@@ -9796,7 +9796,7 @@
       "objectiveId": "KP16:objective:listening/core:R",
       "taskId": "KP16:listening:01",
       "sourceHash": "827fb86c9ff53171b5a9945109ee8b3cedc2878266c88379711e15c1b96e6e19",
-      "taskHash": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
+      "taskHash": "d7809ceaad9191f67a84150ebd194b5e424024a193669d9157bffb3bfaa62714",
       "criterionIds": [
         "counterfactual",
         "condition",
@@ -9901,7 +9901,7 @@
       "objectiveId": "KP16:objective:functions/negotiate_compromise_conditions:R",
       "taskId": "KP16:listening:01",
       "sourceHash": "64fb90712789df6c44196c8691b82168828a57a975f8986b6bb3c629241b0c25",
-      "taskHash": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
+      "taskHash": "d7809ceaad9191f67a84150ebd194b5e424024a193669d9157bffb3bfaa62714",
       "criterionIds": [
         "counterfactual",
         "condition",
@@ -9927,7 +9927,7 @@
       "objectiveId": "KP16:objective:functions/refuse_set_boundaries:R",
       "taskId": "KP16:listening:01",
       "sourceHash": "c9190d850b138a0199af2a2aa1cbf9b7da16f08642832fab6b96a589ac20789c",
-      "taskHash": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
+      "taskHash": "d7809ceaad9191f67a84150ebd194b5e424024a193669d9157bffb3bfaa62714",
       "criterionIds": [
         "counterfactual",
         "condition",
@@ -10061,7 +10061,7 @@
       "objectiveId": "KP16:objective:vocabDomains/fixed_expressions_collocations:R",
       "taskId": "KP16:listening:01",
       "sourceHash": "2a6bcef9e3bbc229139f853e2fafaba377d86571703bcaee48b7236a2a6601b3",
-      "taskHash": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
+      "taskHash": "d7809ceaad9191f67a84150ebd194b5e424024a193669d9157bffb3bfaa62714",
       "criterionIds": [
         "counterfactual",
         "condition",
@@ -10087,7 +10087,7 @@
       "objectiveId": "KP16:objective:phonology/0:R",
       "taskId": "KP16:listening:01",
       "sourceHash": "39f92af22e1e1af55e28a9a3528266d3fe2473f064f438316eca84dd53c31518",
-      "taskHash": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
+      "taskHash": "d7809ceaad9191f67a84150ebd194b5e424024a193669d9157bffb3bfaa62714",
       "criterionIds": [
         "counterfactual",
         "condition",
@@ -10113,7 +10113,7 @@
       "objectiveId": "KP16:objective:phonology/1:R",
       "taskId": "KP16:listening:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
+      "taskHash": "d7809ceaad9191f67a84150ebd194b5e424024a193669d9157bffb3bfaa62714",
       "criterionIds": [
         "counterfactual",
         "condition",
@@ -10421,7 +10421,7 @@
       "objectiveId": "KP17:objective:listening/core:R",
       "taskId": "KP17:listening:02",
       "sourceHash": "7454613c1fd3f6ba6534d7bff49db63a538597a04f4f798043862e7d0ecda0c5",
-      "taskHash": "7ccda74f3cbb9fa0daa32be630bd09dc9c47cf228b4476dfc8c7602bbf0c198b",
+      "taskHash": "950ac9793aa8aa4d1546620adcd3cd54d15cdd12e7d16229f068b0489162286c",
       "criterionIds": [
         "surprise",
         "source",
@@ -10674,7 +10674,7 @@
       "objectiveId": "KP17:objective:vocabDomains/fixed_expressions_collocations:R",
       "taskId": "KP17:listening:02",
       "sourceHash": "b7957b6437e9abaefc49d3d6d4f31c5ef14a38d57b202978cb954cd18e7aac05",
-      "taskHash": "7ccda74f3cbb9fa0daa32be630bd09dc9c47cf228b4476dfc8c7602bbf0c198b",
+      "taskHash": "950ac9793aa8aa4d1546620adcd3cd54d15cdd12e7d16229f068b0489162286c",
       "criterionIds": [
         "surprise",
         "source",
@@ -10697,7 +10697,7 @@
       "objectiveId": "KP17:objective:phonology/0:R",
       "taskId": "KP17:listening:02",
       "sourceHash": "51ed6ee99af6612340565fce914e8d016c24ad752bf835aea3977d14d742a93d",
-      "taskHash": "7ccda74f3cbb9fa0daa32be630bd09dc9c47cf228b4476dfc8c7602bbf0c198b",
+      "taskHash": "950ac9793aa8aa4d1546620adcd3cd54d15cdd12e7d16229f068b0489162286c",
       "criterionIds": [
         "surprise",
         "source",
@@ -12538,7 +12538,7 @@
       "objectiveId": "KP20:objective:listening/core:R",
       "taskId": "KP20:listening:01",
       "sourceHash": "147ae721ac52f39a2dbf9161f3e297b1b73203793d034ffed3e84b79f4cc4985",
-      "taskHash": "28ad037cafa7616492526be5a37e34c61b2e0b02419e872760e09c4dcb2cd1f1",
+      "taskHash": "5e3160711a50b1d79b49cae930712e8bb0e1293b66091ded096de9f78b971915",
       "criterionIds": [
         "observation",
         "certainty",
@@ -12555,7 +12555,7 @@
       "objectiveId": "KP20:objective:listening/additional/1:R",
       "taskId": "KP20:listening:01",
       "sourceHash": "d851165e095c99f0114deb128f4d51648ca6d7b5513a258fd625367037a5253a",
-      "taskHash": "28ad037cafa7616492526be5a37e34c61b2e0b02419e872760e09c4dcb2cd1f1",
+      "taskHash": "5e3160711a50b1d79b49cae930712e8bb0e1293b66091ded096de9f78b971915",
       "criterionIds": [
         "observation",
         "certainty",
@@ -12703,7 +12703,7 @@
       "objectiveId": "KP20:objective:functions/express_certainty_doubt_hedging:R",
       "taskId": "KP20:listening:01",
       "sourceHash": "9ebe3ff2a7d34f99d0d36d47cbff255a16b63201626200762c9e50c4e97f2ede",
-      "taskHash": "28ad037cafa7616492526be5a37e34c61b2e0b02419e872760e09c4dcb2cd1f1",
+      "taskHash": "5e3160711a50b1d79b49cae930712e8bb0e1293b66091ded096de9f78b971915",
       "criterionIds": [
         "observation",
         "certainty",
@@ -12903,7 +12903,7 @@
       "objectiveId": "KP20:objective:vocabDomains/fixed_expressions_collocations:R",
       "taskId": "KP20:listening:01",
       "sourceHash": "100f2792388664a4db16592001163d417bcddd7a7ce17e974c091e6db25e23fb",
-      "taskHash": "28ad037cafa7616492526be5a37e34c61b2e0b02419e872760e09c4dcb2cd1f1",
+      "taskHash": "5e3160711a50b1d79b49cae930712e8bb0e1293b66091ded096de9f78b971915",
       "criterionIds": [
         "observation",
         "certainty",
@@ -12929,7 +12929,7 @@
       "objectiveId": "KP20:objective:phonology/0:R",
       "taskId": "KP20:listening:01",
       "sourceHash": "3e4d18dc4ca34c28748bbf7c80688446517c7cf7e10c4afaa76f34e412efb0fe",
-      "taskHash": "28ad037cafa7616492526be5a37e34c61b2e0b02419e872760e09c4dcb2cd1f1",
+      "taskHash": "5e3160711a50b1d79b49cae930712e8bb0e1293b66091ded096de9f78b971915",
       "criterionIds": [
         "observation",
         "certainty",
@@ -12955,7 +12955,7 @@
       "objectiveId": "KP20:objective:phonology/1:R",
       "taskId": "KP20:listening:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "28ad037cafa7616492526be5a37e34c61b2e0b02419e872760e09c4dcb2cd1f1",
+      "taskHash": "5e3160711a50b1d79b49cae930712e8bb0e1293b66091ded096de9f78b971915",
       "criterionIds": [
         "observation",
         "certainty",
@@ -14545,7 +14545,7 @@
       "objectiveId": "KP23:objective:listening/genre/lecture_speech_monologue:R",
       "taskId": "KP23:listening:02",
       "sourceHash": "bdc5ed4e1f55d0adab11427e837c216610d09f39df7f1ce310fe998c96684ce1",
-      "taskHash": "d293e5cc672aa8dda8878d51bad775a208deedab606f4b9e66b05b9d23f50015",
+      "taskHash": "0c8c72571b53780eefb940aee6b57862e78af339c9bd3fc79e285aac402c32f5",
       "criterionIds": [
         "structure",
         "reaction",
@@ -14754,7 +14754,7 @@
       "objectiveId": "KP23:objective:functions/reformulate_paraphrase_rewrite:R",
       "taskId": "KP23:listening:02",
       "sourceHash": "7d18ccafa5744b8b83a4008d9a2d9524ff501aa25598ff78fba0ef1027eac694",
-      "taskHash": "d293e5cc672aa8dda8878d51bad775a208deedab606f4b9e66b05b9d23f50015",
+      "taskHash": "0c8c72571b53780eefb940aee6b57862e78af339c9bd3fc79e285aac402c32f5",
       "criterionIds": [
         "structure",
         "reaction",
@@ -14837,7 +14837,7 @@
       "objectiveId": "KP23:objective:vocabDomains/fixed_expressions_collocations:R",
       "taskId": "KP23:listening:02",
       "sourceHash": "5326a61afd913609493fa66ddcd799cba4947ae7abecd7aef2636a2fa558c46f",
-      "taskHash": "d293e5cc672aa8dda8878d51bad775a208deedab606f4b9e66b05b9d23f50015",
+      "taskHash": "0c8c72571b53780eefb940aee6b57862e78af339c9bd3fc79e285aac402c32f5",
       "criterionIds": [
         "structure",
         "reaction",
@@ -14884,7 +14884,7 @@
       "objectiveId": "KP23:objective:phonology/1:R",
       "taskId": "KP23:listening:02",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "d293e5cc672aa8dda8878d51bad775a208deedab606f4b9e66b05b9d23f50015",
+      "taskHash": "0c8c72571b53780eefb940aee6b57862e78af339c9bd3fc79e285aac402c32f5",
       "criterionIds": [
         "structure",
         "reaction",
@@ -17642,7 +17642,7 @@
       "objectiveId": "KP28:objective:listening/core:R",
       "taskId": "KP28:listening:01",
       "sourceHash": "cf5cbcc58765fd5ae57a2582e9094ffa3c3e48aa9afa26d231d04ebacf4cc6a5",
-      "taskHash": "462e5b26a8fb1efc940571cc36d452dbbe3d4b8ed22b675e37a67d0ff90e0c2f",
+      "taskHash": "fc5a78aa23791c15c302bd818c227653b74d46bb84485163fc479584c4cdca6b",
       "criterionIds": [
         "command",
         "source",
@@ -17659,7 +17659,7 @@
       "objectiveId": "KP28:objective:listening/additional/1:R",
       "taskId": "KP28:listening:01",
       "sourceHash": "7ead04714285a14587ad190ff967b9e82c36f201f21db1be24621eaf4838d44a",
-      "taskHash": "462e5b26a8fb1efc940571cc36d452dbbe3d4b8ed22b675e37a67d0ff90e0c2f",
+      "taskHash": "fc5a78aa23791c15c302bd818c227653b74d46bb84485163fc479584c4cdca6b",
       "criterionIds": [
         "command",
         "source",
@@ -17736,7 +17736,7 @@
       "objectiveId": "KP28:objective:speaking/core:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "d67a22f5de4d68e055af685dece6cc04e2fce4167068e672fdbf9d8d257b4b43",
-      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
+      "taskHash": "191404114fa53cfaf22b5a367242de770c7c5ce11215f6a680e25cf5561541c7",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -17745,7 +17745,7 @@
       "objectiveId": "KP28:objective:speaking/additional/1:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "8dfad45c46135decb5172590bf15942db390996075446fd49ccc36a12a18d038",
-      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
+      "taskHash": "191404114fa53cfaf22b5a367242de770c7c5ce11215f6a680e25cf5561541c7",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -17754,7 +17754,7 @@
       "objectiveId": "KP28:objective:speaking/genre/presentation_briefing_talk:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "5605df7231fc0cafd0a001143e4e23a6cc5a1269530c29a91ba401be8b5dbdb2",
-      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
+      "taskHash": "191404114fa53cfaf22b5a367242de770c7c5ce11215f6a680e25cf5561541c7",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -17763,7 +17763,7 @@
       "objectiveId": "KP28:objective:speaking/genre/meeting_formal_discussion:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "db00f6eb63d2ba66dcabd6c69198c648faf5b90d8ce06c717b5a8d3b2cc7deb5",
-      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
+      "taskHash": "191404114fa53cfaf22b5a367242de770c7c5ce11215f6a680e25cf5561541c7",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -17772,7 +17772,7 @@
       "objectiveId": "KP28:objective:writing/core:P",
       "taskId": "KP28:writing:01",
       "sourceHash": "e28b1d07bb68a0bb1295dce72d8b942044af018b11e2eaf692b2f684c254f488",
-      "taskHash": "f5c6f71a4287528996b3d25b89da3b8e00d087587bb9edd17dd8563636beb74a",
+      "taskHash": "a654ecb6efa182cf61a88cfe8b1cfdfbc37a9bebea2356e7a6c0a081e84f4eaa",
       "criterionIds": [
         "minutes",
         "clarification"
@@ -17784,7 +17784,7 @@
       "objectiveId": "KP28:objective:writing/additional/1:P",
       "taskId": "KP28:writing:01",
       "sourceHash": "abb8f467237e06492f735153a34b41f496a6d116c345e1fddec3c309eb535b2d",
-      "taskHash": "f5c6f71a4287528996b3d25b89da3b8e00d087587bb9edd17dd8563636beb74a",
+      "taskHash": "a654ecb6efa182cf61a88cfe8b1cfdfbc37a9bebea2356e7a6c0a081e84f4eaa",
       "criterionIds": [
         "minutes",
         "clarification"
@@ -17811,7 +17811,7 @@
       "objectiveId": "KP28:objective:functions/analyse_framing_implicature_presupposition:P",
       "taskId": "KP28:writing:01",
       "sourceHash": "255359bc808cf4d3f52c5103234f579e54c9dc029c55c50e7940e22a4ae61676",
-      "taskHash": "f5c6f71a4287528996b3d25b89da3b8e00d087587bb9edd17dd8563636beb74a",
+      "taskHash": "a654ecb6efa182cf61a88cfe8b1cfdfbc37a9bebea2356e7a6c0a081e84f4eaa",
       "criterionIds": [
         "minutes",
         "clarification"
@@ -17823,7 +17823,7 @@
       "objectiveId": "KP28:objective:functions/mediate_between_parties:R",
       "taskId": "KP28:listening:01",
       "sourceHash": "114b5af9aa99d44631a0b77b83c61f06ed8b70fe67a65a3ebbfd7b890551209b",
-      "taskHash": "462e5b26a8fb1efc940571cc36d452dbbe3d4b8ed22b675e37a67d0ff90e0c2f",
+      "taskHash": "fc5a78aa23791c15c302bd818c227653b74d46bb84485163fc479584c4cdca6b",
       "criterionIds": [
         "command",
         "source",
@@ -17840,7 +17840,7 @@
       "objectiveId": "KP28:objective:functions/mediate_between_parties:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "114b5af9aa99d44631a0b77b83c61f06ed8b70fe67a65a3ebbfd7b890551209b",
-      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
+      "taskHash": "191404114fa53cfaf22b5a367242de770c7c5ce11215f6a680e25cf5561541c7",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -17849,7 +17849,7 @@
       "objectiveId": "KP28:objective:functions/manage_turns_interrupt_hold_floor:R",
       "taskId": "KP28:listening:01",
       "sourceHash": "136ef1c35d52877b5d721ac314aea026051903225f2fa7024162af62c1c53539",
-      "taskHash": "462e5b26a8fb1efc940571cc36d452dbbe3d4b8ed22b675e37a67d0ff90e0c2f",
+      "taskHash": "fc5a78aa23791c15c302bd818c227653b74d46bb84485163fc479584c4cdca6b",
       "criterionIds": [
         "command",
         "source",
@@ -17866,7 +17866,7 @@
       "objectiveId": "KP28:objective:functions/manage_turns_interrupt_hold_floor:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "136ef1c35d52877b5d721ac314aea026051903225f2fa7024162af62c1c53539",
-      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
+      "taskHash": "191404114fa53cfaf22b5a367242de770c7c5ce11215f6a680e25cf5561541c7",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -17890,7 +17890,7 @@
       "objectiveId": "KP28:objective:vocabDomains/language_metalanguage:P",
       "taskId": "KP28:writing:01",
       "sourceHash": "5962d16b08ec13ea1ab6f3448c9592678c5638b51f52e05d62e6e7aa77c19c90",
-      "taskHash": "f5c6f71a4287528996b3d25b89da3b8e00d087587bb9edd17dd8563636beb74a",
+      "taskHash": "a654ecb6efa182cf61a88cfe8b1cfdfbc37a9bebea2356e7a6c0a081e84f4eaa",
       "criterionIds": [
         "minutes",
         "clarification"
@@ -17917,7 +17917,7 @@
       "objectiveId": "KP28:objective:vocabDomains/etiquette_honorific_lexis:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "8f3811fb67f694503a289d3dda7a9f2e0d1d8e58ba9c78e923fec9e1bad28c09",
-      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
+      "taskHash": "191404114fa53cfaf22b5a367242de770c7c5ce11215f6a680e25cf5561541c7",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -17941,7 +17941,7 @@
       "objectiveId": "KP28:objective:vocabDomains/fixed_expressions_collocations:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "af38ee755f2c6c49fd0dcc00addbaccda16c2a5431e358e6b9c8289da4fba3e8",
-      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
+      "taskHash": "191404114fa53cfaf22b5a367242de770c7c5ce11215f6a680e25cf5561541c7",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -17950,7 +17950,7 @@
       "objectiveId": "KP28:objective:phonology/0:R",
       "taskId": "KP28:listening:01",
       "sourceHash": "8ab4e1750be5e949a0cf20d4fe3e3b1bf74d7e47da3ff9d21345b09b67727084",
-      "taskHash": "462e5b26a8fb1efc940571cc36d452dbbe3d4b8ed22b675e37a67d0ff90e0c2f",
+      "taskHash": "fc5a78aa23791c15c302bd818c227653b74d46bb84485163fc479584c4cdca6b",
       "criterionIds": [
         "command",
         "source",
@@ -17967,7 +17967,7 @@
       "objectiveId": "KP28:objective:phonology/0:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "8ab4e1750be5e949a0cf20d4fe3e3b1bf74d7e47da3ff9d21345b09b67727084",
-      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
+      "taskHash": "191404114fa53cfaf22b5a367242de770c7c5ce11215f6a680e25cf5561541c7",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -17976,7 +17976,7 @@
       "objectiveId": "KP28:objective:phonology/1:R",
       "taskId": "KP28:listening:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "462e5b26a8fb1efc940571cc36d452dbbe3d4b8ed22b675e37a67d0ff90e0c2f",
+      "taskHash": "fc5a78aa23791c15c302bd818c227653b74d46bb84485163fc479584c4cdca6b",
       "criterionIds": [
         "command",
         "source",
@@ -17993,7 +17993,7 @@
       "objectiveId": "KP28:objective:phonology/1:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
+      "taskHash": "191404114fa53cfaf22b5a367242de770c7c5ce11215f6a680e25cf5561541c7",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -18002,7 +18002,7 @@
       "objectiveId": "KP28:objective:register/haeyo_polite:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "920344aa07b66437829362ad7e0414331abd61794d4da66508afd492b1e16636",
-      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
+      "taskHash": "191404114fa53cfaf22b5a367242de770c7c5ce11215f6a680e25cf5561541c7",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -18011,7 +18011,7 @@
       "objectiveId": "KP28:objective:register/banmal_casual:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "920344aa07b66437829362ad7e0414331abd61794d4da66508afd492b1e16636",
-      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
+      "taskHash": "191404114fa53cfaf22b5a367242de770c7c5ce11215f6a680e25cf5561541c7",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -18020,7 +18020,7 @@
       "objectiveId": "KP28:objective:register/hapsyo_formal_business:P",
       "taskId": "KP28:speaking:01",
       "sourceHash": "920344aa07b66437829362ad7e0414331abd61794d4da66508afd492b1e16636",
-      "taskHash": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
+      "taskHash": "191404114fa53cfaf22b5a367242de770c7c5ce11215f6a680e25cf5561541c7",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: agreedcasualfriend mediation→politepeerclarification→formalbriefing with points/evidence/limits, plusmeetingagreement/disagreement. Returnfloor, repair minimisation with scopequestion not mindreading, source/recipient/hypotheticalsuggestion separate. Koreanmediation quote-to-disparagement andbriefreply-to-noresponse errors, replay/revise senseboundaries withoutguaranteedemotionalreading. Meaning/prosody/innerintent unscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -18287,7 +18287,7 @@
       "objectiveId": "KP29:objective:listening/additional/1:R",
       "taskId": "KP29:listening:02",
       "sourceHash": "2060268be9d647b109a968e6f626d37e7e63ba954f75b4103d05967cad839c87",
-      "taskHash": "b6e0e00be04945d0f60b809270bcd75bacb81317ff0e5cada5fb6c42602ed884",
+      "taskHash": "397a10c22dbd2141aaa5d59113b3833168a0af26aacde8dacf2b6de31da57701",
       "criterionIds": [
         "response",
         "method",
@@ -18301,7 +18301,7 @@
       "objectiveId": "KP29:objective:reading/core:R",
       "taskId": "KP29:reading:02",
       "sourceHash": "3e9be216beb004ac97e0a8e1abc0c7d4cbf34ab0736c844386fbab439da03cf3",
-      "taskHash": "8a319f4c9a489fec4d4625d40271765b7887ffca18939640e4f29c7a4d6f13fc",
+      "taskHash": "d7a3e703dfaddb654ce9c2d77448cb27749e6da050107223a92d2e48f7dfd6de",
       "criterionIds": [
         "criteria",
         "counter",
@@ -18346,7 +18346,7 @@
       "objectiveId": "KP29:objective:reading/genre/academic_specialised_text:R",
       "taskId": "KP29:reading:02",
       "sourceHash": "b2b844795f4ec4a172a9e34ab9f57a45d5d9dbb23debd5832899b94326b4fb0c",
-      "taskHash": "8a319f4c9a489fec4d4625d40271765b7887ffca18939640e4f29c7a4d6f13fc",
+      "taskHash": "d7a3e703dfaddb654ce9c2d77448cb27749e6da050107223a92d2e48f7dfd6de",
       "criterionIds": [
         "criteria",
         "counter",
@@ -18361,7 +18361,7 @@
       "objectiveId": "KP29:objective:speaking/core:P",
       "taskId": "KP29:speaking:01",
       "sourceHash": "e66515cdb93e834ae228fc64952f4f2bacdd5c03f2962b72cbf893d8de862eaf",
-      "taskHash": "5249e3951deb49af5297e782df497d44d6d0adc0ab50f053b023d2f8b34b380b",
+      "taskHash": "c0c0577ec882e60c63a130f3c8a79b51b8963b69f26a6149d3d0f4319efc4712",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: formalpubliccomparison andpolitenonspecialistexplanation, reasonsforwithholding withouttotaldenial/presumedassent. Recordreplay genrebased으리오/는가/으니 withfollowup notuniversal risingintonation/blame. Fictionalreproach notdefaultpeertone. Koreanmediation quotedprediction→guarantee andselfquestion→listenerduty errors; unscoredmeaning/prosody. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -18370,7 +18370,7 @@
       "objectiveId": "KP29:objective:speaking/additional/1:P",
       "taskId": "KP29:speaking:01",
       "sourceHash": "6f1b2e0a3d5bbfe1f5b7af46a9c0b0ed372190e27c91d50770c0a2773b0b391d",
-      "taskHash": "5249e3951deb49af5297e782df497d44d6d0adc0ab50f053b023d2f8b34b380b",
+      "taskHash": "c0c0577ec882e60c63a130f3c8a79b51b8963b69f26a6149d3d0f4319efc4712",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: formalpubliccomparison andpolitenonspecialistexplanation, reasonsforwithholding withouttotaldenial/presumedassent. Recordreplay genrebased으리오/는가/으니 withfollowup notuniversal risingintonation/blame. Fictionalreproach notdefaultpeertone. Koreanmediation quotedprediction→guarantee andselfquestion→listenerduty errors; unscoredmeaning/prosody. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -18379,7 +18379,7 @@
       "objectiveId": "KP29:objective:writing/core:P",
       "taskId": "KP29:writing:01",
       "sourceHash": "6806c282db0162828e162d4b11d9011e1324e8fe8ddb8740a14c59077f28679a",
-      "taskHash": "e7c2ac360d3aff8cdf0221460d2087096281b01e1999bed79ddacada2d76c505",
+      "taskHash": "2493a8b4a2edc01dec4494838be0bccaec5235d4803a6cb033be62d3c739b209",
       "criterionIds": [
         "specialist",
         "rhetorical",
@@ -18392,7 +18392,7 @@
       "objectiveId": "KP29:objective:writing/additional/1:P",
       "taskId": "KP29:writing:01",
       "sourceHash": "4d9692011be57195d9f2d08d7359fbc5202739a7c4df539e01f47c5c80da51a5",
-      "taskHash": "e7c2ac360d3aff8cdf0221460d2087096281b01e1999bed79ddacada2d76c505",
+      "taskHash": "2493a8b4a2edc01dec4494838be0bccaec5235d4803a6cb033be62d3c739b209",
       "criterionIds": [
         "specialist",
         "rhetorical",
@@ -18405,7 +18405,7 @@
       "objectiveId": "KP29:objective:writing/genre/academic_specialised_text:P",
       "taskId": "KP29:writing:01",
       "sourceHash": "5fee5d6874b038d77b911f3a1857bd094292477333520dcf056644e302369f1d",
-      "taskHash": "e7c2ac360d3aff8cdf0221460d2087096281b01e1999bed79ddacada2d76c505",
+      "taskHash": "2493a8b4a2edc01dec4494838be0bccaec5235d4803a6cb033be62d3c739b209",
       "criterionIds": [
         "specialist",
         "rhetorical",
@@ -18418,7 +18418,7 @@
       "objectiveId": "KP29:objective:writing/genre/essay_opinion_argumentative:P",
       "taskId": "KP29:writing:01",
       "sourceHash": "5e66c95dec2e77e06b61a048d88d6224933701eb0f4cf2e4cc7b05f39d2694a2",
-      "taskHash": "e7c2ac360d3aff8cdf0221460d2087096281b01e1999bed79ddacada2d76c505",
+      "taskHash": "2493a8b4a2edc01dec4494838be0bccaec5235d4803a6cb033be62d3c739b209",
       "criterionIds": [
         "specialist",
         "rhetorical",
@@ -18431,7 +18431,7 @@
       "objectiveId": "KP29:objective:functions/evaluate_assess_critique:R",
       "taskId": "KP29:reading:02",
       "sourceHash": "1810c0cfe3dc4e874ad205c4b192e9b75e28bd800c2eb398eb1c3dc043b24dc5",
-      "taskHash": "8a319f4c9a489fec4d4625d40271765b7887ffca18939640e4f29c7a4d6f13fc",
+      "taskHash": "d7a3e703dfaddb654ce9c2d77448cb27749e6da050107223a92d2e48f7dfd6de",
       "criterionIds": [
         "criteria",
         "counter",
@@ -18446,7 +18446,7 @@
       "objectiveId": "KP29:objective:functions/evaluate_assess_critique:P",
       "taskId": "KP29:writing:01",
       "sourceHash": "1810c0cfe3dc4e874ad205c4b192e9b75e28bd800c2eb398eb1c3dc043b24dc5",
-      "taskHash": "e7c2ac360d3aff8cdf0221460d2087096281b01e1999bed79ddacada2d76c505",
+      "taskHash": "2493a8b4a2edc01dec4494838be0bccaec5235d4803a6cb033be62d3c739b209",
       "criterionIds": [
         "specialist",
         "rhetorical",
@@ -18459,7 +18459,7 @@
       "objectiveId": "KP29:objective:functions/express_certainty_doubt_hedging:R",
       "taskId": "KP29:listening:02",
       "sourceHash": "dbd16da7ecf21b91288ba7201e49d018c9de488d1afa3ad1840f259d420d2260",
-      "taskHash": "b6e0e00be04945d0f60b809270bcd75bacb81317ff0e5cada5fb6c42602ed884",
+      "taskHash": "397a10c22dbd2141aaa5d59113b3833168a0af26aacde8dacf2b6de31da57701",
       "criterionIds": [
         "response",
         "method",
@@ -18473,7 +18473,7 @@
       "objectiveId": "KP29:objective:functions/express_certainty_doubt_hedging:P",
       "taskId": "KP29:speaking:01",
       "sourceHash": "dbd16da7ecf21b91288ba7201e49d018c9de488d1afa3ad1840f259d420d2260",
-      "taskHash": "5249e3951deb49af5297e782df497d44d6d0adc0ab50f053b023d2f8b34b380b",
+      "taskHash": "c0c0577ec882e60c63a130f3c8a79b51b8963b69f26a6149d3d0f4319efc4712",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: formalpubliccomparison andpolitenonspecialistexplanation, reasonsforwithholding withouttotaldenial/presumedassent. Recordreplay genrebased으리오/는가/으니 withfollowup notuniversal risingintonation/blame. Fictionalreproach notdefaultpeertone. Koreanmediation quotedprediction→guarantee andselfquestion→listenerduty errors; unscoredmeaning/prosody. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -18482,7 +18482,7 @@
       "objectiveId": "KP29:objective:functions/persuade_argue_justify:R",
       "taskId": "KP29:reading:02",
       "sourceHash": "caf9fc672278949e097e61c4ba6c9502e3d62dd0a6643418e510c362f7d45f13",
-      "taskHash": "8a319f4c9a489fec4d4625d40271765b7887ffca18939640e4f29c7a4d6f13fc",
+      "taskHash": "d7a3e703dfaddb654ce9c2d77448cb27749e6da050107223a92d2e48f7dfd6de",
       "criterionIds": [
         "criteria",
         "counter",
@@ -18497,7 +18497,7 @@
       "objectiveId": "KP29:objective:functions/persuade_argue_justify:P",
       "taskId": "KP29:writing:01",
       "sourceHash": "caf9fc672278949e097e61c4ba6c9502e3d62dd0a6643418e510c362f7d45f13",
-      "taskHash": "e7c2ac360d3aff8cdf0221460d2087096281b01e1999bed79ddacada2d76c505",
+      "taskHash": "2493a8b4a2edc01dec4494838be0bccaec5235d4803a6cb033be62d3c739b209",
       "criterionIds": [
         "specialist",
         "rhetorical",
@@ -18510,7 +18510,7 @@
       "objectiveId": "KP29:objective:functions/reformulate_paraphrase_rewrite:R",
       "taskId": "KP29:reading:02",
       "sourceHash": "b00fd4766662ad76835cc6a0558f9ddd16ccc07202c21a84ed8fa2c2adc2c2ac",
-      "taskHash": "8a319f4c9a489fec4d4625d40271765b7887ffca18939640e4f29c7a4d6f13fc",
+      "taskHash": "d7a3e703dfaddb654ce9c2d77448cb27749e6da050107223a92d2e48f7dfd6de",
       "criterionIds": [
         "criteria",
         "counter",
@@ -18525,7 +18525,7 @@
       "objectiveId": "KP29:objective:functions/reformulate_paraphrase_rewrite:P",
       "taskId": "KP29:writing:01",
       "sourceHash": "b00fd4766662ad76835cc6a0558f9ddd16ccc07202c21a84ed8fa2c2adc2c2ac",
-      "taskHash": "e7c2ac360d3aff8cdf0221460d2087096281b01e1999bed79ddacada2d76c505",
+      "taskHash": "2493a8b4a2edc01dec4494838be0bccaec5235d4803a6cb033be62d3c739b209",
       "criterionIds": [
         "specialist",
         "rhetorical",
@@ -18538,7 +18538,7 @@
       "objectiveId": "KP29:objective:vocabDomains/arts_history_memory_lexis:R",
       "taskId": "KP29:reading:02",
       "sourceHash": "d4010d6c5a26d8dc3a64ab1a7b9bb3bba186ff43acff0b76219cf4d6719bb8fc",
-      "taskHash": "8a319f4c9a489fec4d4625d40271765b7887ffca18939640e4f29c7a4d6f13fc",
+      "taskHash": "d7a3e703dfaddb654ce9c2d77448cb27749e6da050107223a92d2e48f7dfd6de",
       "criterionIds": [
         "criteria",
         "counter",
@@ -18553,7 +18553,7 @@
       "objectiveId": "KP29:objective:vocabDomains/arts_history_memory_lexis:P",
       "taskId": "KP29:writing:01",
       "sourceHash": "d4010d6c5a26d8dc3a64ab1a7b9bb3bba186ff43acff0b76219cf4d6719bb8fc",
-      "taskHash": "e7c2ac360d3aff8cdf0221460d2087096281b01e1999bed79ddacada2d76c505",
+      "taskHash": "2493a8b4a2edc01dec4494838be0bccaec5235d4803a6cb033be62d3c739b209",
       "criterionIds": [
         "specialist",
         "rhetorical",
@@ -18566,7 +18566,7 @@
       "objectiveId": "KP29:objective:vocabDomains/argumentation_evaluation_lexis:R",
       "taskId": "KP29:reading:02",
       "sourceHash": "75062400684cac857b9d082e0c181942002e2225296f5ba77e1d0146bff4ce04",
-      "taskHash": "8a319f4c9a489fec4d4625d40271765b7887ffca18939640e4f29c7a4d6f13fc",
+      "taskHash": "d7a3e703dfaddb654ce9c2d77448cb27749e6da050107223a92d2e48f7dfd6de",
       "criterionIds": [
         "criteria",
         "counter",
@@ -18581,7 +18581,7 @@
       "objectiveId": "KP29:objective:vocabDomains/argumentation_evaluation_lexis:P",
       "taskId": "KP29:writing:01",
       "sourceHash": "75062400684cac857b9d082e0c181942002e2225296f5ba77e1d0146bff4ce04",
-      "taskHash": "e7c2ac360d3aff8cdf0221460d2087096281b01e1999bed79ddacada2d76c505",
+      "taskHash": "2493a8b4a2edc01dec4494838be0bccaec5235d4803a6cb033be62d3c739b209",
       "criterionIds": [
         "specialist",
         "rhetorical",
@@ -18609,7 +18609,7 @@
       "objectiveId": "KP29:objective:vocabDomains/language_metalanguage:P",
       "taskId": "KP29:writing:01",
       "sourceHash": "20f5caa00fabb43639bc5c82de4b7b6a37739616be0636caedf9c6dd9b68cf48",
-      "taskHash": "e7c2ac360d3aff8cdf0221460d2087096281b01e1999bed79ddacada2d76c505",
+      "taskHash": "2493a8b4a2edc01dec4494838be0bccaec5235d4803a6cb033be62d3c739b209",
       "criterionIds": [
         "specialist",
         "rhetorical",
@@ -18622,7 +18622,7 @@
       "objectiveId": "KP29:objective:vocabDomains/fixed_expressions_collocations:R",
       "taskId": "KP29:reading:02",
       "sourceHash": "e503568af236de445bcde91683997a92c06a5b7e2d19d3a1996eb5a0e367270c",
-      "taskHash": "8a319f4c9a489fec4d4625d40271765b7887ffca18939640e4f29c7a4d6f13fc",
+      "taskHash": "d7a3e703dfaddb654ce9c2d77448cb27749e6da050107223a92d2e48f7dfd6de",
       "criterionIds": [
         "criteria",
         "counter",
@@ -18637,7 +18637,7 @@
       "objectiveId": "KP29:objective:vocabDomains/fixed_expressions_collocations:P",
       "taskId": "KP29:speaking:01",
       "sourceHash": "e503568af236de445bcde91683997a92c06a5b7e2d19d3a1996eb5a0e367270c",
-      "taskHash": "5249e3951deb49af5297e782df497d44d6d0adc0ab50f053b023d2f8b34b380b",
+      "taskHash": "c0c0577ec882e60c63a130f3c8a79b51b8963b69f26a6149d3d0f4319efc4712",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: formalpubliccomparison andpolitenonspecialistexplanation, reasonsforwithholding withouttotaldenial/presumedassent. Recordreplay genrebased으리오/는가/으니 withfollowup notuniversal risingintonation/blame. Fictionalreproach notdefaultpeertone. Koreanmediation quotedprediction→guarantee andselfquestion→listenerduty errors; unscoredmeaning/prosody. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -18662,7 +18662,7 @@
       "objectiveId": "KP29:objective:phonology/0:P",
       "taskId": "KP29:speaking:01",
       "sourceHash": "936b4b01cca13e48c7320adae1aabd441dd243b32ce25ada9e3650245ab5253b",
-      "taskHash": "5249e3951deb49af5297e782df497d44d6d0adc0ab50f053b023d2f8b34b380b",
+      "taskHash": "c0c0577ec882e60c63a130f3c8a79b51b8963b69f26a6149d3d0f4319efc4712",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: formalpubliccomparison andpolitenonspecialistexplanation, reasonsforwithholding withouttotaldenial/presumedassent. Recordreplay genrebased으리오/는가/으니 withfollowup notuniversal risingintonation/blame. Fictionalreproach notdefaultpeertone. Koreanmediation quotedprediction→guarantee andselfquestion→listenerduty errors; unscoredmeaning/prosody. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -18671,7 +18671,7 @@
       "objectiveId": "KP29:objective:phonology/1:R",
       "taskId": "KP29:listening:02",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "b6e0e00be04945d0f60b809270bcd75bacb81317ff0e5cada5fb6c42602ed884",
+      "taskHash": "397a10c22dbd2141aaa5d59113b3833168a0af26aacde8dacf2b6de31da57701",
       "criterionIds": [
         "response",
         "method",
@@ -18685,7 +18685,7 @@
       "objectiveId": "KP29:objective:phonology/1:P",
       "taskId": "KP29:speaking:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "5249e3951deb49af5297e782df497d44d6d0adc0ab50f053b023d2f8b34b380b",
+      "taskHash": "c0c0577ec882e60c63a130f3c8a79b51b8963b69f26a6149d3d0f4319efc4712",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: formalpubliccomparison andpolitenonspecialistexplanation, reasonsforwithholding withouttotaldenial/presumedassent. Recordreplay genrebased으리오/는가/으니 withfollowup notuniversal risingintonation/blame. Fictionalreproach notdefaultpeertone. Koreanmediation quotedprediction→guarantee andselfquestion→listenerduty errors; unscoredmeaning/prosody. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -18694,7 +18694,7 @@
       "objectiveId": "KP29:objective:register/written_plain_haeche:P",
       "taskId": "KP29:writing:01",
       "sourceHash": "ab2c85e5b94e3ffda84d6af9f66d4fb1e3d237aa3de0359b4ed1dd6e4fe207ea",
-      "taskHash": "e7c2ac360d3aff8cdf0221460d2087096281b01e1999bed79ddacada2d76c505",
+      "taskHash": "2493a8b4a2edc01dec4494838be0bccaec5235d4803a6cb033be62d3c739b209",
       "criterionIds": [
         "specialist",
         "rhetorical",
@@ -18707,7 +18707,7 @@
       "objectiveId": "KP29:objective:register/hapsyo_formal_business:P",
       "taskId": "KP29:speaking:01",
       "sourceHash": "ab2c85e5b94e3ffda84d6af9f66d4fb1e3d237aa3de0359b4ed1dd6e4fe207ea",
-      "taskHash": "5249e3951deb49af5297e782df497d44d6d0adc0ab50f053b023d2f8b34b380b",
+      "taskHash": "c0c0577ec882e60c63a130f3c8a79b51b8963b69f26a6149d3d0f4319efc4712",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: formalpubliccomparison andpolitenonspecialistexplanation, reasonsforwithholding withouttotaldenial/presumedassent. Recordreplay genrebased으리오/는가/으니 withfollowup notuniversal risingintonation/blame. Fictionalreproach notdefaultpeertone. Koreanmediation quotedprediction→guarantee andselfquestion→listenerduty errors; unscoredmeaning/prosody. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -18716,7 +18716,7 @@
       "objectiveId": "KP29:objective:register/haeyo_polite:P",
       "taskId": "KP29:speaking:01",
       "sourceHash": "ab2c85e5b94e3ffda84d6af9f66d4fb1e3d237aa3de0359b4ed1dd6e4fe207ea",
-      "taskHash": "5249e3951deb49af5297e782df497d44d6d0adc0ab50f053b023d2f8b34b380b",
+      "taskHash": "c0c0577ec882e60c63a130f3c8a79b51b8963b69f26a6149d3d0f4319efc4712",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: formalpubliccomparison andpolitenonspecialistexplanation, reasonsforwithholding withouttotaldenial/presumedassent. Recordreplay genrebased으리오/는가/으니 withfollowup notuniversal risingintonation/blame. Fictionalreproach notdefaultpeertone. Koreanmediation quotedprediction→guarantee andselfquestion→listenerduty errors; unscoredmeaning/prosody. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -18945,7 +18945,7 @@
       "objectiveId": "KP30:objective:listening/core:R",
       "taskId": "KP30:listening:01",
       "sourceHash": "0135d27595a47ae687d0dd2a753f5b1793ed7c3745b4c15e80845699cbed3991",
-      "taskHash": "522c5669cdd8d22fe38f3c1e5526e47ea49ef45e35ac5402f7b9501e2848c1fd",
+      "taskHash": "11a2453b18c3894a894ff3f088abb2fa32b5ecc5d076b118abefea4d1a04bfaf",
       "criterionIds": [
         "relationship",
         "acts",
@@ -18962,7 +18962,7 @@
       "objectiveId": "KP30:objective:listening/additional/1:R",
       "taskId": "KP30:listening:01",
       "sourceHash": "1d3fec430eff5559849f6c56b4eb5df9514e9479fd982a91b221a8b15895198a",
-      "taskHash": "522c5669cdd8d22fe38f3c1e5526e47ea49ef45e35ac5402f7b9501e2848c1fd",
+      "taskHash": "11a2453b18c3894a894ff3f088abb2fa32b5ecc5d076b118abefea4d1a04bfaf",
       "criterionIds": [
         "relationship",
         "acts",
@@ -19025,7 +19025,7 @@
       "objectiveId": "KP30:objective:reading/genre/literary_text:R",
       "taskId": "KP30:reading:01",
       "sourceHash": "bc7e07cbb04910f81194e92f508c4a0f6334d175f1b25023dbd536e2a89b525c",
-      "taskHash": "d11231ba7a7c319c9c9ac7ce98e97742895a2e70376d5fb97c3f7ca03dfcf4d5",
+      "taskHash": "79b5b9c73ef8611c5ce94a9a4d8345ca2f0bb2948760892203c4208d3f00b92c",
       "criterionIds": [
         "distance",
         "acts",
@@ -19055,7 +19055,7 @@
       "objectiveId": "KP30:objective:speaking/core:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "38f6dbd66ecd9895764e4ec560848532ed0d9b202d178acedfca999d501281f7",
-      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
+      "taskHash": "6a3452ec12ed4fa6c165bc160a9edb410387c5bfc9399916c81c7988a8e9626b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -19064,7 +19064,7 @@
       "objectiveId": "KP30:objective:speaking/additional/1:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "b67d3d232c938f1b254240fa499c72c8eff4c8e747befd8690a8c6b7b10e6acb",
-      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
+      "taskHash": "6a3452ec12ed4fa6c165bc160a9edb410387c5bfc9399916c81c7988a8e9626b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -19073,7 +19073,7 @@
       "objectiveId": "KP30:objective:speaking/genre/presentation_briefing_talk:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "63db4e8b93685586f6c04ca0af13918aa55ff17ee519c9453a8fc98a45e50edb",
-      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
+      "taskHash": "6a3452ec12ed4fa6c165bc160a9edb410387c5bfc9399916c81c7988a8e9626b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -19082,7 +19082,7 @@
       "objectiveId": "KP30:objective:writing/core:P",
       "taskId": "KP30:writing:01",
       "sourceHash": "6091d4f74278214ac6aba41ec3a590635be1b67b88af2649b2ff3045b0ad4096",
-      "taskHash": "9c69d3f2ba8208c9d3cee6aa61850c0f89bb7dd836244af4f4748d61ed3eafc3",
+      "taskHash": "15bde1e097d2c51f62863f7fbd8d55f9b20098db55a46fba1114e1cc3cb6bde6",
       "criterionIds": [
         "critique",
         "report",
@@ -19098,7 +19098,7 @@
       "objectiveId": "KP30:objective:writing/additional/1:P",
       "taskId": "KP30:writing:01",
       "sourceHash": "30804fd224abb6ae0c12ecbd0f331e0adb599805c6c60707c3f1e25b27c73c89",
-      "taskHash": "9c69d3f2ba8208c9d3cee6aa61850c0f89bb7dd836244af4f4748d61ed3eafc3",
+      "taskHash": "15bde1e097d2c51f62863f7fbd8d55f9b20098db55a46fba1114e1cc3cb6bde6",
       "criterionIds": [
         "critique",
         "report",
@@ -19114,7 +19114,7 @@
       "objectiveId": "KP30:objective:writing/genre/review_critique_text:P",
       "taskId": "KP30:writing:01",
       "sourceHash": "def44381a46c037801097ddda6c0de20d57a32c9d38cbe16d9d3f7388ad59906",
-      "taskHash": "9c69d3f2ba8208c9d3cee6aa61850c0f89bb7dd836244af4f4748d61ed3eafc3",
+      "taskHash": "15bde1e097d2c51f62863f7fbd8d55f9b20098db55a46fba1114e1cc3cb6bde6",
       "criterionIds": [
         "critique",
         "report",
@@ -19130,7 +19130,7 @@
       "objectiveId": "KP30:objective:writing/genre/report_proposal_official:P",
       "taskId": "KP30:writing:01",
       "sourceHash": "cfa8c5d60b09b2c7101235f390e775fbbbd52a684a1285a3305267220915023c",
-      "taskHash": "9c69d3f2ba8208c9d3cee6aa61850c0f89bb7dd836244af4f4748d61ed3eafc3",
+      "taskHash": "15bde1e097d2c51f62863f7fbd8d55f9b20098db55a46fba1114e1cc3cb6bde6",
       "criterionIds": [
         "critique",
         "report",
@@ -19160,7 +19160,7 @@
       "objectiveId": "KP30:objective:functions/adjust_register_speech_style:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "7f659b52e0e815f524038a5cc776643150c7a492a1e49bc009fb60d54f6e77ef",
-      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
+      "taskHash": "6a3452ec12ed4fa6c165bc160a9edb410387c5bfc9399916c81c7988a8e9626b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -19185,7 +19185,7 @@
       "objectiveId": "KP30:objective:functions/mediate_between_parties:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "1a48b23d781f23a89884088a53b3f5aeb875ae4647d1384b31e103281d049f04",
-      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
+      "taskHash": "6a3452ec12ed4fa6c165bc160a9edb410387c5bfc9399916c81c7988a8e9626b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -19210,7 +19210,7 @@
       "objectiveId": "KP30:objective:functions/summarise_reconstruct:P",
       "taskId": "KP30:writing:01",
       "sourceHash": "0b3d43ad6d6b9c81446031d9351315752505abd29256bcd9ab70eec16403df04",
-      "taskHash": "9c69d3f2ba8208c9d3cee6aa61850c0f89bb7dd836244af4f4748d61ed3eafc3",
+      "taskHash": "15bde1e097d2c51f62863f7fbd8d55f9b20098db55a46fba1114e1cc3cb6bde6",
       "criterionIds": [
         "critique",
         "report",
@@ -19242,7 +19242,7 @@
       "objectiveId": "KP30:objective:functions/compare_contrast_alternatives:P",
       "taskId": "KP30:writing:01",
       "sourceHash": "04506589f6ebead5196a25489a3a1843c661fe4e8b2abb002d5bcca9fb9f1295",
-      "taskHash": "9c69d3f2ba8208c9d3cee6aa61850c0f89bb7dd836244af4f4748d61ed3eafc3",
+      "taskHash": "15bde1e097d2c51f62863f7fbd8d55f9b20098db55a46fba1114e1cc3cb6bde6",
       "criterionIds": [
         "critique",
         "report",
@@ -19272,7 +19272,7 @@
       "objectiveId": "KP30:objective:vocabDomains/etiquette_honorific_lexis:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "5e55de67ee75f2fa681c5b8f26fe1fa4309fabac7e54f066ca740084dc6d7f03",
-      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
+      "taskHash": "6a3452ec12ed4fa6c165bc160a9edb410387c5bfc9399916c81c7988a8e9626b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -19281,7 +19281,7 @@
       "objectiveId": "KP30:objective:vocabDomains/language_metalanguage:R",
       "taskId": "KP30:reading:01",
       "sourceHash": "cc72d5fe8f838dd940766da01ff219a3e06f6f5d46fe2bcf551a40fa68d25fc0",
-      "taskHash": "d11231ba7a7c319c9c9ac7ce98e97742895a2e70376d5fb97c3f7ca03dfcf4d5",
+      "taskHash": "79b5b9c73ef8611c5ce94a9a4d8345ca2f0bb2948760892203c4208d3f00b92c",
       "criterionIds": [
         "distance",
         "acts",
@@ -19295,7 +19295,7 @@
       "objectiveId": "KP30:objective:vocabDomains/language_metalanguage:P",
       "taskId": "KP30:writing:01",
       "sourceHash": "cc72d5fe8f838dd940766da01ff219a3e06f6f5d46fe2bcf551a40fa68d25fc0",
-      "taskHash": "9c69d3f2ba8208c9d3cee6aa61850c0f89bb7dd836244af4f4748d61ed3eafc3",
+      "taskHash": "15bde1e097d2c51f62863f7fbd8d55f9b20098db55a46fba1114e1cc3cb6bde6",
       "criterionIds": [
         "critique",
         "report",
@@ -19325,7 +19325,7 @@
       "objectiveId": "KP30:objective:vocabDomains/fixed_expressions_collocations:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "edd26a12c6094502e7711f37f45bf8afe8183b14a4849ae0472c50b4005563a3",
-      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
+      "taskHash": "6a3452ec12ed4fa6c165bc160a9edb410387c5bfc9399916c81c7988a8e9626b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -19334,7 +19334,7 @@
       "objectiveId": "KP30:objective:phonology/0:R",
       "taskId": "KP30:listening:01",
       "sourceHash": "0dc39e0ecd5b5c3b42d0a44ba2f3d78598e20ac172bc388f45d9c3ec3be7260c",
-      "taskHash": "522c5669cdd8d22fe38f3c1e5526e47ea49ef45e35ac5402f7b9501e2848c1fd",
+      "taskHash": "11a2453b18c3894a894ff3f088abb2fa32b5ecc5d076b118abefea4d1a04bfaf",
       "criterionIds": [
         "relationship",
         "acts",
@@ -19351,7 +19351,7 @@
       "objectiveId": "KP30:objective:phonology/0:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "0dc39e0ecd5b5c3b42d0a44ba2f3d78598e20ac172bc388f45d9c3ec3be7260c",
-      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
+      "taskHash": "6a3452ec12ed4fa6c165bc160a9edb410387c5bfc9399916c81c7988a8e9626b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -19374,7 +19374,7 @@
       "objectiveId": "KP30:objective:phonology/1:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
+      "taskHash": "6a3452ec12ed4fa6c165bc160a9edb410387c5bfc9399916c81c7988a8e9626b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -19383,7 +19383,7 @@
       "objectiveId": "KP30:objective:register/hage_familiar:R",
       "taskId": "KP30:listening:01",
       "sourceHash": "c8326fcbad4d1b3391d0aa6ddce2e94b4f3c711d4c1a9fbe644415726271ef8d",
-      "taskHash": "522c5669cdd8d22fe38f3c1e5526e47ea49ef45e35ac5402f7b9501e2848c1fd",
+      "taskHash": "11a2453b18c3894a894ff3f088abb2fa32b5ecc5d076b118abefea4d1a04bfaf",
       "criterionIds": [
         "relationship",
         "acts",
@@ -19400,7 +19400,7 @@
       "objectiveId": "KP30:objective:register/hao_semiformal:R",
       "taskId": "KP30:listening:01",
       "sourceHash": "c8326fcbad4d1b3391d0aa6ddce2e94b4f3c711d4c1a9fbe644415726271ef8d",
-      "taskHash": "522c5669cdd8d22fe38f3c1e5526e47ea49ef45e35ac5402f7b9501e2848c1fd",
+      "taskHash": "11a2453b18c3894a894ff3f088abb2fa32b5ecc5d076b118abefea4d1a04bfaf",
       "criterionIds": [
         "relationship",
         "acts",
@@ -19417,7 +19417,7 @@
       "objectiveId": "KP30:objective:register/haeyo_polite:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "c8326fcbad4d1b3391d0aa6ddce2e94b4f3c711d4c1a9fbe644415726271ef8d",
-      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
+      "taskHash": "6a3452ec12ed4fa6c165bc160a9edb410387c5bfc9399916c81c7988a8e9626b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -19426,7 +19426,7 @@
       "objectiveId": "KP30:objective:register/hapsyo_formal_business:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "c8326fcbad4d1b3391d0aa6ddce2e94b4f3c711d4c1a9fbe644415726271ef8d",
-      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
+      "taskHash": "6a3452ec12ed4fa6c165bc160a9edb410387c5bfc9399916c81c7988a8e9626b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -19435,7 +19435,7 @@
       "objectiveId": "KP30:objective:register/banmal_casual:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "c8326fcbad4d1b3391d0aa6ddce2e94b4f3c711d4c1a9fbe644415726271ef8d",
-      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
+      "taskHash": "6a3452ec12ed4fa6c165bc160a9edb410387c5bfc9399916c81c7988a8e9626b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -19444,7 +19444,7 @@
       "objectiveId": "KP30:objective:register/intimate:P",
       "taskId": "KP30:speaking:01",
       "sourceHash": "c8326fcbad4d1b3391d0aa6ddce2e94b4f3c711d4c1a9fbe644415726271ef8d",
-      "taskHash": "30a2400f3b03a50c647174a7a2ff238c279449e81ffb9e47b46637a8039acfab",
+      "taskHash": "6a3452ec12ed4fa6c165bc160a9edb410387c5bfc9399916c81c7988a8e9626b",
       "criterionIds": [],
       "reviewer": "Codex",
       "rationaleKo": "원문·출처·자료·응답 지시의 실제 요구를 비교해 연결했다. KO/EN/DE checked: samecontent toagreedclosecontact/newpeer/publicaudience withcasual/haeyo/hapsyo, independentteacherhonorification/hearsay. Listenoldforms→modernreconstruction, anyrareproductionboundedtoassignedplayonly; noagegenderimitation. Mediatetwopartiesunderstandingversuspermission andknownlimits, presentationpoints/evidence/limits, unknownquestionsretained. Koreanmediationhonorific→guarantee/styleauthority→approvalerrors, recordreplayrevise. Meaning/prosodyunscored. 전체 어휘·자유 의미·억양 숙달은 미검증이다."
@@ -19453,7 +19453,7 @@
       "objectiveId": "KP30:objective:register/written_plain_haeche:P",
       "taskId": "KP30:writing:01",
       "sourceHash": "c8326fcbad4d1b3391d0aa6ddce2e94b4f3c711d4c1a9fbe644415726271ef8d",
-      "taskHash": "9c69d3f2ba8208c9d3cee6aa61850c0f89bb7dd836244af4f4748d61ed3eafc3",
+      "taskHash": "15bde1e097d2c51f62863f7fbd8d55f9b20098db55a46fba1114e1cc3cb6bde6",
       "criterionIds": [
         "critique",
         "report",

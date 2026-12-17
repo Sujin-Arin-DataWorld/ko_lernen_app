@@ -289,7 +289,7 @@
     },
     {
       "taskId": "KP28:listening:01",
-      "sha256": "462e5b26a8fb1efc940571cc36d452dbbe3d4b8ed22b675e37a67d0ff90e0c2f",
+      "sha256": "fc5a78aa23791c15c302bd818c227653b74d46bb84485163fc479584c4cdca6b",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -328,7 +328,7 @@
     },
     {
       "taskId": "KP28:writing:01",
-      "sha256": "f5c6f71a4287528996b3d25b89da3b8e00d087587bb9edd17dd8563636beb74a",
+      "sha256": "a654ecb6efa182cf61a88cfe8b1cfdfbc37a9bebea2356e7a6c0a081e84f4eaa",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [
@@ -341,7 +341,7 @@
     },
     {
       "taskId": "KP28:speaking:01",
-      "sha256": "71f1b215e269a1c6f091a9d392ee7f82e6f64822564f605868bda61b8692d8fb",
+      "sha256": "191404114fa53cfaf22b5a367242de770c7c5ce11215f6a680e25cf5561541c7",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [

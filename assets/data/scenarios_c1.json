@@ -4240,9 +4240,9 @@
         },
         {
           "speaker": "user",
-          "ko": "그 정도의 동기는 다음 약속을 잡기에 충분하지.",
+          "ko": "그 정도면 다음 약속을 잡을 이유로 충분하지.",
           "de": "Als Motivation für das nächste Date reicht das doch.",
-          "en": "That is enough motivation to make the next plan."
+          "en": "That's reason enough to make plans again."
         }
       ],
       "quests": [
@@ -4271,9 +4271,9 @@
                 "en": "Gladly. Though I can already guess that you will look for churros first."
               },
               {
-                "ko": "그 정도의 동기는 다음 약속을 잡기에 충분하지.",
+                "ko": "그 정도면 다음 약속을 잡을 이유로 충분하지.",
                 "de": "Als Motivation für das nächste Date reicht das doch.",
-                "en": "That is enough motivation to make the next plan."
+                "en": "That's reason enough to make plans again."
               }
             ],
             "correctIndex": 0
@@ -4329,14 +4329,14 @@
             "concept_c1_intimacy_safety"
           ],
           "data": {
-            "targetKo": "그 정도의 동기는 다음 약속을 잡기에 충분하지.",
+            "targetKo": "그 정도면 다음 약속을 잡을 이유로 충분하지.",
             "promptDe": "Als Motivation für das nächste Date reicht das doch.",
-            "promptEn": "That is enough motivation to make the next plan.",
+            "promptEn": "That's reason enough to make plans again.",
             "distractors": [
               "크리스마스 마켓이",
               "운행을"
             ],
-            "audioKo": "그 정도의 동기는 다음 약속을 잡기에 충분하지.",
+            "audioKo": "그 정도면 다음 약속을 잡을 이유로 충분하지.",
             "matchRecordingOrder": true
           }
         },

@@ -224,7 +224,7 @@
     },
     {
       "taskId": "KP23:listening:02",
-      "sha256": "d293e5cc672aa8dda8878d51bad775a208deedab606f4b9e66b05b9d23f50015",
+      "sha256": "0c8c72571b53780eefb940aee6b57862e78af339c9bd3fc79e285aac402c32f5",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [

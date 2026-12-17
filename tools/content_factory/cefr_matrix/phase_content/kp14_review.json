@@ -263,7 +263,7 @@
     },
     {
       "taskId": "KP14:listening:01",
-      "sha256": "935aacea2ba969c54149aa5c76ad82a252910e631c2cd5ad13368b576e7b81f9",
+      "sha256": "50d9a57d210b0cbb562b7f7076addff130356a9d696024926a607da80ec8db89",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [

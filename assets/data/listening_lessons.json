@@ -22071,9 +22071,9 @@
           "sourceIds": [
             "c1_theme_park_date_next_time"
           ],
-          "evidenceKo": "그 정도의 동기는 다음 약속을 잡기에 충분하지.",
-          "audioKo": "그 정도의 동기는 다음 약속을 잡기에 충분하지.",
-          "targetKo": "그 정도의 동기는 다음 약속을 잡기에 충분하지."
+          "evidenceKo": "그 정도면 다음 약속을 잡을 이유로 충분하지.",
+          "audioKo": "그 정도면 다음 약속을 잡을 이유로 충분하지.",
+          "targetKo": "그 정도면 다음 약속을 잡을 이유로 충분하지."
         },
         {
           "id": "listening.c1.c1_theme_park_date_next_time.response",
@@ -30275,7 +30275,7 @@
               "en": "I'd love that. A friend of mine plays traditional Korean music. Shall we invite them too?"
             },
             {
-              "ko": "맞아요, 농악이에요. 다니엘은 이런 공연을 자주 보셨나 봐요.",
+              "ko": "맞아요, 농악이에요. 다니엘 씨는 이런 공연을 자주 보셨나 봐요.",
               "de": "Ja, das war Nongak. Daniel, Sie haben solche Aufführungen wohl schon öfter gesehen.",
               "en": "Yes, that was nongak. Daniel, it sounds like you've seen performances like this before."
             },

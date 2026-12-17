@@ -15,8 +15,8 @@
   },
   "summary": {
     "trackedItemCount": 21587,
-    "mappedItemCount": 19008,
-    "explicitUnmappedItemCount": 2579,
+    "mappedItemCount": 18998,
+    "explicitUnmappedItemCount": 2589,
     "unparsedDraftSourceCount": 83,
     "byKind": {
       "canonical_scenario_brief": {
@@ -26,8 +26,8 @@
       },
       "cloze": {
         "total": 5788,
-        "mapped": 5232,
-        "explicitUnmapped": 556
+        "mapped": 5234,
+        "explicitUnmapped": 554
       },
       "culture_story_arc": {
         "total": 5,
@@ -46,8 +46,8 @@
       },
       "satz": {
         "total": 7565,
-        "mapped": 6946,
-        "explicitUnmapped": 619
+        "mapped": 6936,
+        "explicitUnmapped": 629
       },
       "scenario": {
         "total": 920,
@@ -66,39 +66,39 @@
       },
       "vocab": {
         "total": 6324,
-        "mapped": 5544,
-        "explicitUnmapped": 780
+        "mapped": 5542,
+        "explicitUnmapped": 782
       }
     },
     "mappedCountsByCanonicalTopic": {
       "personal_identification": 256,
-      "family_relationships": 3106,
+      "family_relationships": 3105,
       "house_home": 813,
-      "neighbourhood_environment": 365,
-      "daily_life_routines": 1507,
-      "numbers_time_dates": 816,
-      "food_drink": 727,
-      "shopping_consumption": 513,
-      "transport_wayfinding": 464,
+      "neighbourhood_environment": 363,
+      "daily_life_routines": 1506,
+      "numbers_time_dates": 814,
+      "food_drink": 725,
+      "shopping_consumption": 512,
+      "transport_wayfinding": 463,
       "travel_accommodation": 239,
       "health_body": 561,
-      "free_time_hobbies_sport": 504,
-      "media_entertainment_culture_pop": 350,
-      "education_study": 808,
-      "work_career": 1246,
+      "free_time_hobbies_sport": 506,
+      "media_entertainment_culture_pop": 349,
+      "education_study": 811,
+      "work_career": 1249,
       "services_public_admin": 492,
-      "communication_phone_digital": 336,
+      "communication_phone_digital": 334,
       "weather_nature_climate": 523,
       "feelings_character": 762,
       "social_etiquette_customs": 487,
-      "language_learning_communication_repair": 240,
-      "money_finance_contracts": 318,
-      "technology_digital_ai": 448,
+      "language_learning_communication_repair": 238,
+      "money_finance_contracts": 320,
+      "technology_digital_ai": 445,
       "environment_sustainability": 149,
-      "society_current_affairs": 665,
-      "politics_law_institutions": 846,
-      "economy_business_labour": 65,
-      "science_research_evidence": 543,
+      "society_current_affairs": 661,
+      "politics_law_institutions": 845,
+      "economy_business_labour": 67,
+      "science_research_evidence": 544,
       "arts_literature_history": 326,
       "ethics_philosophy_abstract": 500,
       "professional_specialised_fields": 16,
@@ -45073,29 +45073,24 @@
       "itemId": "vocab_a2_0376",
       "sourcePath": "assets/data/korean_vocab.csv",
       "approvalState": "live",
-      "canonicalTopicId": "technology_digital_ai",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "topic_score_margin_too_small",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 8,
-        "runnerUpScore": 2,
+        "reason": "topic_score_margin_too_small",
+        "scores": {
+          "communication_phone_digital": 2
+        },
         "hits": {
-          "technology_digital_ai": [
-            "title:데이터",
-            "pack:data"
-          ],
           "communication_phone_digital": [
             "pack:phone"
-          ],
-          "science_research_evidence": [
-            "pack:data"
           ]
         }
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "topic_score_margin_too_small"
     },
     {
       "kind": "vocab",
@@ -45166,10 +45161,14 @@
       "mappingEvidence": {
         "reason": "top_topic_score_tie",
         "scores": {
+          "numbers_time_dates": 2,
           "services_public_admin": 2,
           "money_finance_contracts": 2
         },
         "hits": {
+          "numbers_time_dates": [
+            "pack:time"
+          ],
           "services_public_admin": [
             "pack:bank"
           ],
@@ -50907,22 +50906,17 @@
       "itemId": "vocab_c1_0128",
       "sourcePath": "assets/data/korean_vocab.csv",
       "approvalState": "live",
-      "canonicalTopicId": "money_finance_contracts",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 0,
-        "hits": {
-          "money_finance_contracts": [
-            "title:요금"
-          ]
-        }
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "vocab",
@@ -77981,22 +77975,17 @@
       "itemId": "cloze_b1_0058",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": "numbers_time_dates",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 0,
-        "hits": {
-          "numbers_time_dates": [
-            "title:날짜"
-          ]
-        }
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "cloze",
@@ -78187,19 +78176,19 @@
       "itemId": "cloze_b1_0067",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": "house_home",
+      "canonicalTopicId": "daily_life_routines",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
       "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
-        "score": 4,
+        "score": 8,
         "runnerUpScore": 0,
         "hits": {
-          "house_home": [
-            "pack:home",
-            "pack:moving"
+          "daily_life_routines": [
+            "title:아침",
+            "pack:morning"
           ]
         }
       },
@@ -79365,17 +79354,22 @@
       "itemId": "cloze_b2_0110",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "work_career",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 6,
+        "runnerUpScore": 0,
+        "hits": {
+          "work_career": [
+            "title:회사"
+          ]
+        }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "cloze",
@@ -79445,44 +79439,34 @@
       "itemId": "cloze_b2_0114",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": "society_current_affairs",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 0,
-        "hits": {
-          "society_current_affairs": [
-            "title:세대"
-          ]
-        }
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "cloze",
       "itemId": "cloze_b2_0115",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": "communication_phone_digital",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 0,
-        "hits": {
-          "communication_phone_digital": [
-            "title:답장"
-          ]
-        }
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "cloze",
@@ -79520,11 +79504,16 @@
       "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 0,
+        "score": 10,
+        "runnerUpScore": 6,
         "hits": {
+          "media_entertainment_culture_pop": [
+            "title:드라마"
+          ],
           "language_learning_communication_repair": [
-            "title:언어"
+            "title:언어",
+            "pack:language",
+            "pack:korean"
           ]
         }
       },
@@ -81193,17 +81182,22 @@
       "itemId": "cloze_c1_0028",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "work_career",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 6,
+        "runnerUpScore": 0,
+        "hits": {
+          "work_career": [
+            "title:성과"
+          ]
+        }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "cloze",
@@ -81953,17 +81947,23 @@
       "itemId": "cloze_c2_0042",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "technology_digital_ai",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 5,
+        "runnerUpScore": 0,
+        "hits": {
+          "technology_digital_ai": [
+            "context:ai",
+            "pack:ai"
+          ]
+        }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "cloze",
@@ -89919,23 +89919,17 @@
       "itemId": "cloze_a1_0229",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": "transport_wayfinding",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 8,
-        "runnerUpScore": 0,
-        "hits": {
-          "transport_wayfinding": [
-            "title:버스",
-            "pack:bus"
-          ]
-        }
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "cloze",
@@ -90936,28 +90930,27 @@
       "itemId": "cloze_a2_0172",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "money_finance_contracts",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "top_topic_score_tie",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "top_topic_score_tie",
-        "scores": {
-          "money_finance_contracts": 6,
-          "technology_digital_ai": 6
-        },
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 10,
+        "runnerUpScore": 2,
         "hits": {
           "money_finance_contracts": [
-            "title:요금"
+            "title:요금",
+            "pack:bill",
+            "pack:budget"
           ],
-          "technology_digital_ai": [
-            "title:데이터"
+          "communication_phone_digital": [
+            "pack:phone"
           ]
         }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "top_topic_score_tie"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "cloze",
@@ -90971,39 +90964,9 @@
       "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
-        "score": 10,
-        "runnerUpScore": 2,
-        "hits": {
-          "technology_digital_ai": [
-            "title:데이터",
-            "pack:data",
-            "pack:internet"
-          ],
-          "science_research_evidence": [
-            "pack:data"
-          ]
-        }
-      },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
-    },
-    {
-      "kind": "cloze",
-      "itemId": "cloze_a2_0174",
-      "sourcePath": "assets/data/cloze.json",
-      "approvalState": "live",
-      "canonicalTopicId": "technology_digital_ai",
-      "secondaryCanonicalTopicIds": [],
-      "subtopicId": null,
-      "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
-      "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
         "score": 8,
         "runnerUpScore": 6,
         "hits": {
-          "daily_life_routines": [
-            "title:주말"
-          ],
           "media_entertainment_culture_pop": [
             "title:영상"
           ],
@@ -91017,6 +90980,34 @@
         }
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
+    },
+    {
+      "kind": "cloze",
+      "itemId": "cloze_a2_0174",
+      "sourcePath": "assets/data/cloze.json",
+      "approvalState": "live",
+      "canonicalTopicId": null,
+      "secondaryCanonicalTopicIds": [],
+      "subtopicId": null,
+      "registerLane": "pedagogical_or_mixed",
+      "mappingMethod": "top_topic_score_tie",
+      "mappingEvidence": {
+        "reason": "top_topic_score_tie",
+        "scores": {
+          "media_entertainment_culture_pop": 6,
+          "technology_digital_ai": 6
+        },
+        "hits": {
+          "media_entertainment_culture_pop": [
+            "title:영상"
+          ],
+          "technology_digital_ai": [
+            "title:데이터"
+          ]
+        }
+      },
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "top_topic_score_tie"
     },
     {
       "kind": "cloze",
@@ -91064,39 +91055,50 @@
       "itemId": "cloze_a2_0177",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": "services_public_admin",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "topic_score_margin_too_small",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 0,
+        "reason": "topic_score_margin_too_small",
+        "scores": {
+          "shopping_consumption": 2
+        },
         "hits": {
-          "services_public_admin": [
-            "title:신청"
+          "shopping_consumption": [
+            "pack:buy"
           ]
         }
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "topic_score_margin_too_small"
     },
     {
       "kind": "cloze",
       "itemId": "cloze_a2_0178",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "money_finance_contracts",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 8,
+        "runnerUpScore": 2,
+        "hits": {
+          "money_finance_contracts": [
+            "title:요금",
+            "pack:bill"
+          ],
+          "services_public_admin": [
+            "pack:service"
+          ]
+        }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "cloze",
@@ -91201,26 +91203,21 @@
       "itemId": "cloze_a2_0183",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": "technology_digital_ai",
+      "canonicalTopicId": "food_drink",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
       "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
-        "score": 10,
-        "runnerUpScore": 6,
+        "score": 6,
+        "runnerUpScore": 2,
         "hits": {
-          "travel_accommodation": [
-            "title:여행"
+          "food_drink": [
+            "title:카페"
           ],
-          "technology_digital_ai": [
-            "title:데이터",
-            "pack:data",
-            "pack:app"
-          ],
-          "science_research_evidence": [
-            "pack:data"
+          "communication_phone_digital": [
+            "pack:phone"
           ]
         }
       },
@@ -91248,17 +91245,25 @@
       "itemId": "cloze_a2_0185",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "services_public_admin",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 6,
+        "runnerUpScore": 2,
+        "hits": {
+          "services_public_admin": [
+            "title:은행"
+          ],
+          "technology_digital_ai": [
+            "pack:app"
+          ]
+        }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "cloze",
@@ -91331,7 +91336,8 @@
         "reason": "top_topic_score_tie",
         "scores": {
           "work_career": 6,
-          "services_public_admin": 6
+          "services_public_admin": 6,
+          "politics_law_institutions": 6
         },
         "hits": {
           "work_career": [
@@ -91339,6 +91345,9 @@
           ],
           "services_public_admin": [
             "title:서류"
+          ],
+          "politics_law_institutions": [
+            "title:법을"
           ]
         }
       },
@@ -91348,6 +91357,32 @@
     {
       "kind": "cloze",
       "itemId": "cloze_a2_0190",
+      "sourcePath": "assets/data/cloze.json",
+      "approvalState": "live",
+      "canonicalTopicId": "services_public_admin",
+      "secondaryCanonicalTopicIds": [],
+      "subtopicId": null,
+      "registerLane": "pedagogical_or_mixed",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingEvidence": {
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 8,
+        "runnerUpScore": 2,
+        "hits": {
+          "services_public_admin": [
+            "title:은행",
+            "pack:bank"
+          ],
+          "money_finance_contracts": [
+            "pack:bank"
+          ]
+        }
+      },
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+    },
+    {
+      "kind": "cloze",
+      "itemId": "cloze_a2_0191",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
       "canonicalTopicId": null,
@@ -91361,28 +91396,6 @@
       },
       "researchCoverageStatus": "manual_topic_review_required",
       "unmappedReason": "no_taxonomy_alias_or_keyword_match"
-    },
-    {
-      "kind": "cloze",
-      "itemId": "cloze_a2_0191",
-      "sourcePath": "assets/data/cloze.json",
-      "approvalState": "live",
-      "canonicalTopicId": "services_public_admin",
-      "secondaryCanonicalTopicIds": [],
-      "subtopicId": null,
-      "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
-      "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 0,
-        "hits": {
-          "services_public_admin": [
-            "title:계좌"
-          ]
-        }
-      },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "cloze",
@@ -91423,7 +91436,7 @@
       "itemId": "cloze_a2_0194",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": "communication_phone_digital",
+      "canonicalTopicId": "shopping_consumption",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
@@ -91433,8 +91446,8 @@
         "score": 6,
         "runnerUpScore": 0,
         "hits": {
-          "communication_phone_digital": [
-            "title:문자"
+          "shopping_consumption": [
+            "title:택배"
           ]
         }
       },
@@ -91547,24 +91560,28 @@
       "itemId": "cloze_a2_0200",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "free_time_hobbies_sport",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "topic_score_margin_too_small",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "topic_score_margin_too_small",
-        "scores": {
-          "language_learning_communication_repair": 2
-        },
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 6,
+        "runnerUpScore": 2,
         "hits": {
-          "language_learning_communication_repair": [
-            "pack:repeat"
+          "free_time_hobbies_sport": [
+            "title:운동"
+          ],
+          "numbers_time_dates": [
+            "pack:number"
+          ],
+          "work_career": [
+            "pack:work"
           ]
         }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "topic_score_margin_too_small"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "cloze",
@@ -92306,17 +92323,11 @@
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
         "score": 8,
-        "runnerUpScore": 2,
+        "runnerUpScore": 0,
         "hits": {
           "transport_wayfinding": [
             "title:지하철",
-            "pack:station"
-          ],
-          "work_career": [
-            "pack:office"
-          ],
-          "services_public_admin": [
-            "pack:office"
+            "pack:subway"
           ]
         }
       },
@@ -92353,13 +92364,20 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "topic_score_margin_too_small",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "topic_score_margin_too_small",
+        "scores": {
+          "transport_wayfinding": 2
+        },
+        "hits": {
+          "transport_wayfinding": [
+            "pack:station"
+          ]
+        }
       },
       "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "unmappedReason": "topic_score_margin_too_small"
     },
     {
       "kind": "cloze",
@@ -92432,20 +92450,13 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "topic_score_margin_too_small",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "topic_score_margin_too_small",
-        "scores": {
-          "numbers_time_dates": 2
-        },
-        "hits": {
-          "numbers_time_dates": [
-            "pack:number"
-          ]
-        }
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
       "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "topic_score_margin_too_small"
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "cloze",
@@ -92494,6 +92505,29 @@
       "itemId": "cloze_a2_0253",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
+      "canonicalTopicId": "shopping_consumption",
+      "secondaryCanonicalTopicIds": [],
+      "subtopicId": null,
+      "registerLane": "pedagogical_or_mixed",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingEvidence": {
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 8,
+        "runnerUpScore": 0,
+        "hits": {
+          "shopping_consumption": [
+            "title:택배",
+            "pack:delivery"
+          ]
+        }
+      },
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+    },
+    {
+      "kind": "cloze",
+      "itemId": "cloze_a2_0254",
+      "sourcePath": "assets/data/cloze.json",
+      "approvalState": "live",
       "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
@@ -92505,28 +92539,6 @@
       },
       "researchCoverageStatus": "manual_topic_review_required",
       "unmappedReason": "no_taxonomy_alias_or_keyword_match"
-    },
-    {
-      "kind": "cloze",
-      "itemId": "cloze_a2_0254",
-      "sourcePath": "assets/data/cloze.json",
-      "approvalState": "live",
-      "canonicalTopicId": "shopping_consumption",
-      "secondaryCanonicalTopicIds": [],
-      "subtopicId": null,
-      "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
-      "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 0,
-        "hits": {
-          "shopping_consumption": [
-            "title:물건"
-          ]
-        }
-      },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "cloze",
@@ -92782,17 +92794,22 @@
       "itemId": "cloze_b1_0182",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "communication_phone_digital",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 6,
+        "runnerUpScore": 0,
+        "hits": {
+          "communication_phone_digital": [
+            "title:답장"
+          ]
+        }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "cloze",
@@ -92877,13 +92894,26 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "top_topic_score_tie",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "top_topic_score_tie",
+        "scores": {
+          "numbers_time_dates": 8,
+          "work_career": 8
+        },
+        "hits": {
+          "numbers_time_dates": [
+            "title:날짜",
+            "pack:date"
+          ],
+          "work_career": [
+            "title:회의",
+            "pack:meeting"
+          ]
+        }
       },
       "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "unmappedReason": "top_topic_score_tie"
     },
     {
       "kind": "cloze",
@@ -96697,13 +96727,24 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "top_topic_score_tie",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "top_topic_score_tie",
+        "scores": {
+          "communication_phone_digital": 6,
+          "society_current_affairs": 6
+        },
+        "hits": {
+          "communication_phone_digital": [
+            "title:문자"
+          ],
+          "society_current_affairs": [
+            "title:재난"
+          ]
+        }
       },
       "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "unmappedReason": "top_topic_score_tie"
     },
     {
       "kind": "cloze",
@@ -96753,13 +96794,28 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "top_topic_score_tie",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "top_topic_score_tie",
+        "scores": {
+          "daily_life_routines": 6,
+          "communication_phone_digital": 6,
+          "society_current_affairs": 6
+        },
+        "hits": {
+          "daily_life_routines": [
+            "title:하루"
+          ],
+          "communication_phone_digital": [
+            "title:문자"
+          ],
+          "society_current_affairs": [
+            "title:재난"
+          ]
+        }
       },
       "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "unmappedReason": "top_topic_score_tie"
     },
     {
       "kind": "cloze",
@@ -96955,11 +97011,12 @@
       "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
+        "score": 8,
         "runnerUpScore": 0,
         "hits": {
           "money_finance_contracts": [
-            "title:요금"
+            "title:요금",
+            "pack:bill"
           ]
         }
       },
@@ -97974,23 +98031,28 @@
       "itemId": "cloze_c2_0081",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": "language_learning_communication_repair",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "top_topic_score_tie",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 8,
-        "runnerUpScore": 0,
+        "reason": "top_topic_score_tie",
+        "scores": {
+          "neighbourhood_environment": 6,
+          "society_current_affairs": 6
+        },
         "hits": {
-          "language_learning_communication_repair": [
-            "title:언어",
-            "pack:language"
+          "neighbourhood_environment": [
+            "title:주민"
+          ],
+          "society_current_affairs": [
+            "title:주민"
           ]
         }
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "top_topic_score_tie"
     },
     {
       "kind": "cloze",
@@ -98079,14 +98141,11 @@
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
         "score": 8,
-        "runnerUpScore": 6,
+        "runnerUpScore": 0,
         "hits": {
           "ethics_philosophy_abstract": [
             "title:담론",
             "pack:discourse"
-          ],
-          "professional_specialised_fields": [
-            "title:논문"
           ]
         }
       },
@@ -98101,13 +98160,20 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "topic_score_margin_too_small",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "topic_score_margin_too_small",
+        "scores": {
+          "work_career": 2
+        },
+        "hits": {
+          "work_career": [
+            "pack:job"
+          ]
+        }
       },
       "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "unmappedReason": "topic_score_margin_too_small"
     },
     {
       "kind": "cloze",
@@ -98118,28 +98184,20 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "top_topic_score_tie",
+      "mappingMethod": "topic_score_margin_too_small",
       "mappingEvidence": {
-        "reason": "top_topic_score_tie",
+        "reason": "topic_score_margin_too_small",
         "scores": {
-          "language_learning_communication_repair": 6,
-          "ethics_philosophy_abstract": 6,
-          "professional_specialised_fields": 6
+          "money_finance_contracts": 2
         },
         "hits": {
-          "language_learning_communication_repair": [
-            "title:우리’"
-          ],
-          "ethics_philosophy_abstract": [
-            "title:‘우리’"
-          ],
-          "professional_specialised_fields": [
-            "title:논문"
+          "money_finance_contracts": [
+            "pack:pay"
           ]
         }
       },
       "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "top_topic_score_tie"
+      "unmappedReason": "topic_score_margin_too_small"
     },
     {
       "kind": "cloze",
@@ -99899,14 +99957,10 @@
       "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
-        "score": 12,
-        "runnerUpScore": 6,
+        "score": 6,
+        "runnerUpScore": 0,
         "hits": {
-          "education_study": [
-            "title:연구"
-          ],
           "science_research_evidence": [
-            "title:연구",
             "title:상관관계"
           ]
         }
@@ -100186,7 +100240,7 @@
         "scores": {
           "language_learning_communication_repair": 6,
           "intercultural_globalisation_migration": 6,
-          "money_finance_contracts": 2
+          "work_career": 2
         },
         "hits": {
           "language_learning_communication_repair": [
@@ -100195,8 +100249,8 @@
           "intercultural_globalisation_migration": [
             "title:번역"
           ],
-          "money_finance_contracts": [
-            "pack:pay"
+          "work_career": [
+            "pack:work"
           ]
         }
       },
@@ -100317,22 +100371,16 @@
       "itemId": "cloze_c1_0202",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "economy_business_labour",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "top_topic_score_tie",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "top_topic_score_tie",
-        "scores": {
-          "society_current_affairs": 6,
-          "economy_business_labour": 6,
-          "work_career": 2
-        },
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 6,
+        "runnerUpScore": 2,
         "hits": {
-          "society_current_affairs": [
-            "title:참여"
-          ],
           "economy_business_labour": [
             "title:노동"
           ],
@@ -100341,8 +100389,7 @@
           ]
         }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "top_topic_score_tie"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "cloze",
@@ -100867,16 +100914,26 @@
       "mappingEvidence": {
         "reason": "top_topic_score_tie",
         "scores": {
-          "technology_digital_ai": 6,
+          "work_career": 6,
+          "technology_digital_ai": 8,
           "politics_law_institutions": 6,
+          "science_research_evidence": 8,
           "ethics_philosophy_abstract": 6
         },
         "hits": {
+          "work_career": [
+            "title:회사"
+          ],
           "technology_digital_ai": [
-            "title:자동"
+            "title:자동",
+            "pack:data"
           ],
           "politics_law_institutions": [
             "title:책임"
+          ],
+          "science_research_evidence": [
+            "title:근거",
+            "pack:data"
           ],
           "ethics_philosophy_abstract": [
             "title:책임"
@@ -104325,7 +104382,7 @@
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
         "score": 8,
-        "runnerUpScore": 6,
+        "runnerUpScore": 3,
         "hits": {
           "house_home": [
             "title:주거",
@@ -104333,12 +104390,6 @@
           ],
           "society_current_affairs": [
             "context:사회"
-          ],
-          "economy_business_labour": [
-            "title:임대료"
-          ],
-          "services_public_admin": [
-            "pack:service"
           ]
         }
       },
@@ -104358,22 +104409,22 @@
         "reason": "top_topic_score_tie",
         "scores": {
           "house_home": 3,
+          "food_drink": 6,
           "society_current_affairs": 3,
-          "economy_business_labour": 6,
-          "science_research_evidence": 6
+          "economy_business_labour": 6
         },
         "hits": {
           "house_home": [
             "context:주거"
+          ],
+          "food_drink": [
+            "title:카페"
           ],
           "society_current_affairs": [
             "context:사회"
           ],
           "economy_business_labour": [
             "title:임대료"
-          ],
-          "science_research_evidence": [
-            "title:근거"
           ]
         }
       },
@@ -104405,7 +104456,7 @@
             "title:물가"
           ],
           "money_finance_contracts": [
-            "pack:price"
+            "pack:pay"
           ]
         }
       },
@@ -104853,19 +104904,15 @@
       "itemId": "cloze_c2_0249",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "science_research_evidence",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "top_topic_score_tie",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "top_topic_score_tie",
-        "scores": {
-          "society_current_affairs": 3,
-          "politics_law_institutions": 6,
-          "science_research_evidence": 6,
-          "ethics_philosophy_abstract": 6
-        },
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 12,
+        "runnerUpScore": 6,
         "hits": {
           "society_current_affairs": [
             "context:인구"
@@ -104875,6 +104922,7 @@
             "context:제도"
           ],
           "science_research_evidence": [
+            "title:근거",
             "title:지표"
           ],
           "ethics_philosophy_abstract": [
@@ -104883,8 +104931,7 @@
           ]
         }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "top_topic_score_tie"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "cloze",
@@ -107723,12 +107770,11 @@
       "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
-        "score": 8,
+        "score": 6,
         "runnerUpScore": 0,
         "hits": {
           "family_relationships": [
-            "title:친구",
-            "pack:friend"
+            "title:친구"
           ]
         }
       },
@@ -108310,22 +108356,28 @@
       "itemId": "cloze_a1_0512",
       "sourcePath": "assets/data/cloze.json",
       "approvalState": "live",
-      "canonicalTopicId": "daily_life_routines",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "top_topic_score_tie",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 0,
+        "reason": "top_topic_score_tie",
+        "scores": {
+          "daily_life_routines": 6,
+          "transport_wayfinding": 6
+        },
         "hits": {
           "daily_life_routines": [
             "title:주말"
+          ],
+          "transport_wayfinding": [
+            "title:ktx"
           ]
         }
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "top_topic_score_tie"
     },
     {
       "kind": "cloze",
@@ -108380,13 +108432,24 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "top_topic_score_tie",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "top_topic_score_tie",
+        "scores": {
+          "shopping_consumption": 2,
+          "economy_business_labour": 2
+        },
+        "hits": {
+          "shopping_consumption": [
+            "pack:market"
+          ],
+          "economy_business_labour": [
+            "pack:market"
+          ]
+        }
       },
       "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "unmappedReason": "top_topic_score_tie"
     },
     {
       "kind": "cloze",
@@ -123285,22 +123348,17 @@
       "itemId": "satz_b1_0052",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": "numbers_time_dates",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 0,
-        "hits": {
-          "numbers_time_dates": [
-            "title:날짜"
-          ]
-        }
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "satz",
@@ -124603,17 +124661,22 @@
       "itemId": "satz_b2_0094",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "work_career",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 6,
+        "runnerUpScore": 0,
+        "hits": {
+          "work_career": [
+            "title:회사"
+          ]
+        }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "satz",
@@ -124683,44 +124746,34 @@
       "itemId": "satz_b2_0098",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": "society_current_affairs",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 0,
-        "hits": {
-          "society_current_affairs": [
-            "title:세대"
-          ]
-        }
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "satz",
       "itemId": "satz_b2_0099",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": "communication_phone_digital",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 0,
-        "hits": {
-          "communication_phone_digital": [
-            "title:답장"
-          ]
-        }
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "satz",
@@ -127108,17 +127161,23 @@
       "itemId": "satz_c2_0042",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "technology_digital_ai",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 5,
+        "runnerUpScore": 0,
+        "hits": {
+          "technology_digital_ai": [
+            "context:ai",
+            "pack:ai"
+          ]
+        }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "satz",
@@ -129754,7 +129813,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "송편 점"
+        "vocabKo": "송편 소"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -129882,7 +129941,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "통역 눈짓"
+        "vocabKo": "눈짓"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -130010,7 +130069,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "세면 도구"
+        "vocabKo": "세면도구"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -130474,7 +130533,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "마을 버스"
+        "vocabKo": "마을버스"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -130506,7 +130565,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "밤참"
+        "vocabKo": "야식"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -130554,7 +130613,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "반말 전환"
+        "vocabKo": "말을 놓다"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -135119,23 +135178,17 @@
       "itemId": "satz_a1_0193",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": "transport_wayfinding",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 8,
-        "runnerUpScore": 0,
-        "hits": {
-          "transport_wayfinding": [
-            "title:버스",
-            "pack:bus"
-          ]
-        }
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "satz",
@@ -135263,7 +135316,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "문패"
+        "vocabKo": "도어락"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -136159,7 +136212,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "데이터량"
+        "vocabKo": "남은 데이터"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -136168,32 +136221,28 @@
       "itemId": "satz_a2_0137",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": "technology_digital_ai",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "top_topic_score_tie",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 8,
-        "runnerUpScore": 6,
+        "reason": "top_topic_score_tie",
+        "scores": {
+          "media_entertainment_culture_pop": 6,
+          "technology_digital_ai": 6
+        },
         "hits": {
-          "daily_life_routines": [
-            "title:주말"
-          ],
           "media_entertainment_culture_pop": [
             "title:영상"
           ],
           "technology_digital_ai": [
-            "title:데이터",
-            "pack:data"
-          ],
-          "science_research_evidence": [
-            "pack:data"
+            "title:데이터"
           ]
         }
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "top_topic_score_tie"
     },
     {
       "kind": "satz",
@@ -136241,39 +136290,50 @@
       "itemId": "satz_a2_0140",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": "services_public_admin",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "topic_score_margin_too_small",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 0,
+        "reason": "topic_score_margin_too_small",
+        "scores": {
+          "shopping_consumption": 2
+        },
         "hits": {
-          "services_public_admin": [
-            "title:신청"
+          "shopping_consumption": [
+            "pack:buy"
           ]
         }
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "topic_score_margin_too_small"
     },
     {
       "kind": "satz",
       "itemId": "satz_a2_0141",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "money_finance_contracts",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 8,
+        "runnerUpScore": 2,
+        "hits": {
+          "money_finance_contracts": [
+            "title:요금",
+            "pack:bill"
+          ],
+          "services_public_admin": [
+            "pack:service"
+          ]
+        }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "satz",
@@ -136368,14 +136428,23 @@
       "itemId": "satz_a2_0146",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": "technology_digital_ai",
+      "canonicalTopicId": "food_drink",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "exact_vocabKo_topic_inheritance",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "데이터를 충전하다"
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 6,
+        "runnerUpScore": 2,
+        "hits": {
+          "food_drink": [
+            "title:카페"
+          ],
+          "communication_phone_digital": [
+            "pack:phone"
+          ]
+        }
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -136401,17 +136470,25 @@
       "itemId": "satz_a2_0148",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "services_public_admin",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 6,
+        "runnerUpScore": 2,
+        "hits": {
+          "services_public_admin": [
+            "title:은행"
+          ],
+          "technology_digital_ai": [
+            "pack:app"
+          ]
+        }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "satz",
@@ -136482,13 +136559,39 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "창구직원"
+        "vocabKo": "창구 직원"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "satz",
       "itemId": "satz_a2_0153",
+      "sourcePath": "assets/data/satz_sentences.json",
+      "approvalState": "live",
+      "canonicalTopicId": "services_public_admin",
+      "secondaryCanonicalTopicIds": [],
+      "subtopicId": null,
+      "registerLane": "pedagogical_or_mixed",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingEvidence": {
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 8,
+        "runnerUpScore": 2,
+        "hits": {
+          "services_public_admin": [
+            "title:은행",
+            "pack:bank"
+          ],
+          "money_finance_contracts": [
+            "pack:bank"
+          ]
+        }
+      },
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+    },
+    {
+      "kind": "satz",
+      "itemId": "satz_a2_0154",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
       "canonicalTopicId": null,
@@ -136502,28 +136605,6 @@
       },
       "researchCoverageStatus": "manual_topic_review_required",
       "unmappedReason": "no_taxonomy_alias_or_keyword_match"
-    },
-    {
-      "kind": "satz",
-      "itemId": "satz_a2_0154",
-      "sourcePath": "assets/data/satz_sentences.json",
-      "approvalState": "live",
-      "canonicalTopicId": "services_public_admin",
-      "secondaryCanonicalTopicIds": [],
-      "subtopicId": null,
-      "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
-      "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 0,
-        "hits": {
-          "services_public_admin": [
-            "title:계좌"
-          ]
-        }
-      },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "satz",
@@ -136564,7 +136645,7 @@
       "itemId": "satz_a2_0157",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": "communication_phone_digital",
+      "canonicalTopicId": "shopping_consumption",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
@@ -136574,8 +136655,8 @@
         "score": 6,
         "runnerUpScore": 0,
         "hits": {
-          "communication_phone_digital": [
-            "title:문자"
+          "shopping_consumption": [
+            "title:택배"
           ]
         }
       },
@@ -136669,24 +136750,28 @@
       "itemId": "satz_a2_0163",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "free_time_hobbies_sport",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "topic_score_margin_too_small",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "topic_score_margin_too_small",
-        "scores": {
-          "language_learning_communication_repair": 2
-        },
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 6,
+        "runnerUpScore": 2,
         "hits": {
-          "language_learning_communication_repair": [
-            "pack:repeat"
+          "free_time_hobbies_sport": [
+            "title:운동"
+          ],
+          "numbers_time_dates": [
+            "pack:number"
+          ],
+          "work_career": [
+            "pack:work"
           ]
         }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "topic_score_margin_too_small"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "satz",
@@ -136935,7 +137020,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "스타일리스트"
+        "vocabKo": "디자이너"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -137095,7 +137180,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "야간소음"
+        "vocabKo": "공용 복도"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -137143,7 +137228,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "재활용실"
+        "vocabKo": "분리수거장"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -137399,7 +137484,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "시급 명세서"
+        "vocabKo": "급여 명세서"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -137416,17 +137501,11 @@
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
         "score": 8,
-        "runnerUpScore": 2,
+        "runnerUpScore": 0,
         "hits": {
           "transport_wayfinding": [
             "title:지하철",
-            "pack:station"
-          ],
-          "work_career": [
-            "pack:office"
-          ],
-          "services_public_admin": [
-            "pack:office"
+            "pack:subway"
           ]
         }
       },
@@ -137463,13 +137542,20 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "topic_score_margin_too_small",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "topic_score_margin_too_small",
+        "scores": {
+          "transport_wayfinding": 2
+        },
+        "hits": {
+          "transport_wayfinding": [
+            "pack:station"
+          ]
+        }
       },
       "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "unmappedReason": "topic_score_margin_too_small"
     },
     {
       "kind": "satz",
@@ -137542,20 +137628,13 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "topic_score_margin_too_small",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "topic_score_margin_too_small",
-        "scores": {
-          "numbers_time_dates": 2
-        },
-        "hits": {
-          "numbers_time_dates": [
-            "pack:number"
-          ]
-        }
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
       "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "topic_score_margin_too_small"
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "satz",
@@ -137604,6 +137683,29 @@
       "itemId": "satz_a2_0216",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
+      "canonicalTopicId": "shopping_consumption",
+      "secondaryCanonicalTopicIds": [],
+      "subtopicId": null,
+      "registerLane": "pedagogical_or_mixed",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingEvidence": {
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 8,
+        "runnerUpScore": 0,
+        "hits": {
+          "shopping_consumption": [
+            "title:택배",
+            "pack:delivery"
+          ]
+        }
+      },
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+    },
+    {
+      "kind": "satz",
+      "itemId": "satz_a2_0217",
+      "sourcePath": "assets/data/satz_sentences.json",
+      "approvalState": "live",
       "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
@@ -137615,28 +137717,6 @@
       },
       "researchCoverageStatus": "manual_topic_review_required",
       "unmappedReason": "no_taxonomy_alias_or_keyword_match"
-    },
-    {
-      "kind": "satz",
-      "itemId": "satz_a2_0217",
-      "sourcePath": "assets/data/satz_sentences.json",
-      "approvalState": "live",
-      "canonicalTopicId": "shopping_consumption",
-      "secondaryCanonicalTopicIds": [],
-      "subtopicId": null,
-      "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
-      "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 0,
-        "hits": {
-          "shopping_consumption": [
-            "title:물건"
-          ]
-        }
-      },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "satz",
@@ -137731,7 +137811,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "안내원"
+        "vocabKo": "스태프"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -137892,17 +137972,22 @@
       "itemId": "satz_b1_0178",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "communication_phone_digital",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 6,
+        "runnerUpScore": 0,
+        "hits": {
+          "communication_phone_digital": [
+            "title:답장"
+          ]
+        }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "satz",
@@ -137987,13 +138072,26 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "top_topic_score_tie",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "top_topic_score_tie",
+        "scores": {
+          "numbers_time_dates": 8,
+          "work_career": 8
+        },
+        "hits": {
+          "numbers_time_dates": [
+            "title:날짜",
+            "pack:date"
+          ],
+          "work_career": [
+            "title:회의",
+            "pack:meeting"
+          ]
+        }
       },
       "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "unmappedReason": "top_topic_score_tie"
     },
     {
       "kind": "satz",
@@ -138316,7 +138414,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "내가 내는 금액"
+        "vocabKo": "자기부담금"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -138444,7 +138542,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "보험에 더 넣은 내용"
+        "vocabKo": "특약"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -138972,7 +139070,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "생활 기록"
+        "vocabKo": "생활기록부"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -139212,7 +139310,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "수리 완료증"
+        "vocabKo": "수리 내역서"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -139836,7 +139934,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "선택 편집"
+        "vocabKo": "악마의 편집"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -141258,7 +141356,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "질의 시간"
+        "vocabKo": "질의응답 시간"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -141274,7 +141372,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "오해 예방"
+        "vocabKo": "오해를 막다"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -141290,7 +141388,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "속보 자제"
+        "vocabKo": "보도 자제"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -141338,7 +141436,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "정정 창구"
+        "vocabKo": "정정 요청"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -141354,7 +141452,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "행동 권고"
+        "vocabKo": "행동 요령"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -141751,13 +141849,24 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "top_topic_score_tie",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "top_topic_score_tie",
+        "scores": {
+          "communication_phone_digital": 6,
+          "society_current_affairs": 6
+        },
+        "hits": {
+          "communication_phone_digital": [
+            "title:문자"
+          ],
+          "society_current_affairs": [
+            "title:재난"
+          ]
+        }
       },
       "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "unmappedReason": "top_topic_score_tie"
     },
     {
       "kind": "satz",
@@ -141807,13 +141916,28 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "top_topic_score_tie",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "top_topic_score_tie",
+        "scores": {
+          "daily_life_routines": 6,
+          "communication_phone_digital": 6,
+          "society_current_affairs": 6
+        },
+        "hits": {
+          "daily_life_routines": [
+            "title:하루"
+          ],
+          "communication_phone_digital": [
+            "title:문자"
+          ],
+          "society_current_affairs": [
+            "title:재난"
+          ]
+        }
       },
       "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "unmappedReason": "top_topic_score_tie"
     },
     {
       "kind": "satz",
@@ -141997,10 +142121,17 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "exact_vocabKo_topic_inheritance",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "요금 누진"
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 8,
+        "runnerUpScore": 0,
+        "hits": {
+          "money_finance_contracts": [
+            "title:요금",
+            "pack:bill"
+          ]
+        }
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -142900,23 +143031,28 @@
       "itemId": "satz_c2_0083",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": "language_learning_communication_repair",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "top_topic_score_tie",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 8,
-        "runnerUpScore": 0,
+        "reason": "top_topic_score_tie",
+        "scores": {
+          "neighbourhood_environment": 6,
+          "society_current_affairs": 6
+        },
         "hits": {
-          "language_learning_communication_repair": [
-            "title:언어",
-            "pack:language"
+          "neighbourhood_environment": [
+            "title:주민"
+          ],
+          "society_current_affairs": [
+            "title:주민"
           ]
         }
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "top_topic_score_tie"
     },
     {
       "kind": "satz",
@@ -142998,14 +143134,11 @@
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
         "score": 8,
-        "runnerUpScore": 6,
+        "runnerUpScore": 0,
         "hits": {
           "ethics_philosophy_abstract": [
             "title:담론",
             "pack:discourse"
-          ],
-          "professional_specialised_fields": [
-            "title:논문"
           ]
         }
       },
@@ -143020,13 +143153,20 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
+      "mappingMethod": "topic_score_margin_too_small",
       "mappingEvidence": {
-        "reason": "no_taxonomy_alias_or_keyword_match",
-        "hits": {}
+        "reason": "topic_score_margin_too_small",
+        "scores": {
+          "work_career": 2
+        },
+        "hits": {
+          "work_career": [
+            "pack:job"
+          ]
+        }
       },
       "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
+      "unmappedReason": "topic_score_margin_too_small"
     },
     {
       "kind": "satz",
@@ -143037,28 +143177,20 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "top_topic_score_tie",
+      "mappingMethod": "topic_score_margin_too_small",
       "mappingEvidence": {
-        "reason": "top_topic_score_tie",
+        "reason": "topic_score_margin_too_small",
         "scores": {
-          "language_learning_communication_repair": 6,
-          "ethics_philosophy_abstract": 6,
-          "professional_specialised_fields": 6
+          "money_finance_contracts": 2
         },
         "hits": {
-          "language_learning_communication_repair": [
-            "title:우리’"
-          ],
-          "ethics_philosophy_abstract": [
-            "title:‘우리’"
-          ],
-          "professional_specialised_fields": [
-            "title:논문"
+          "money_finance_contracts": [
+            "pack:pay"
           ]
         }
       },
       "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "top_topic_score_tie"
+      "unmappedReason": "topic_score_margin_too_small"
     },
     {
       "kind": "satz",
@@ -144771,22 +144903,17 @@
       "itemId": "satz_a1_0269",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": "shopping_consumption",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 0,
-        "hits": {
-          "shopping_consumption": [
-            "title:옷이"
-          ]
-        }
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "satz",
@@ -147570,7 +147697,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "점원"
+        "vocabKo": "탈의실"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -149076,7 +149203,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "하숙집"
+        "vocabKo": "원룸"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -149108,7 +149235,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "책방"
+        "vocabKo": "독립서점"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -150972,22 +151099,32 @@
       "itemId": "satz_b2_0391",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": "society_current_affairs",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "top_topic_score_tie",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 0,
+        "reason": "top_topic_score_tie",
+        "scores": {
+          "daily_life_routines": 6,
+          "shopping_consumption": 6,
+          "society_current_affairs": 6
+        },
         "hits": {
+          "daily_life_routines": [
+            "title:하루"
+          ],
+          "shopping_consumption": [
+            "title:마트"
+          ],
           "society_current_affairs": [
             "title:사회"
           ]
         }
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "top_topic_score_tie"
     },
     {
       "kind": "satz",
@@ -151001,24 +151138,11 @@
       "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
-        "score": 8,
-        "runnerUpScore": 6,
+        "score": 6,
+        "runnerUpScore": 0,
         "hits": {
           "numbers_time_dates": [
-            "title:시간",
-            "pack:time"
-          ],
-          "politics_law_institutions": [
-            "title:동의"
-          ],
-          "economy_business_labour": [
-            "title:노동"
-          ],
-          "ethics_philosophy_abstract": [
-            "title:관점"
-          ],
-          "work_career": [
-            "pack:work"
+            "title:시간"
           ]
         }
       },
@@ -151096,22 +151220,17 @@
       "itemId": "satz_b2_0395",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": "family_relationships",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 0,
-        "hits": {
-          "family_relationships": [
-            "title:부모"
-          ]
-        }
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "satz",
@@ -151135,22 +151254,28 @@
       "itemId": "satz_b2_0397",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": "politics_law_institutions",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "top_topic_score_tie",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 0,
+        "reason": "top_topic_score_tie",
+        "scores": {
+          "family_relationships": 6,
+          "education_study": 6
+        },
         "hits": {
-          "politics_law_institutions": [
-            "title:법을"
+          "family_relationships": [
+            "title:친구"
+          ],
+          "education_study": [
+            "title:학교"
           ]
         }
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "top_topic_score_tie"
     },
     {
       "kind": "satz",
@@ -151196,36 +151321,27 @@
       "itemId": "satz_b2_0398",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "transport_wayfinding",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "top_topic_score_tie",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "top_topic_score_tie",
-        "scores": {
-          "neighbourhood_environment": 6,
-          "society_current_affairs": 6,
-          "transport_wayfinding": 2,
-          "economy_business_labour": 2
-        },
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 10,
+        "runnerUpScore": 6,
         "hits": {
           "neighbourhood_environment": [
             "title:동네"
           ],
-          "society_current_affairs": [
-            "title:상권"
-          ],
           "transport_wayfinding": [
+            "title:지하철",
+            "pack:subway",
             "pack:station"
-          ],
-          "economy_business_labour": [
-            "pack:business"
           ]
         }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "top_topic_score_tie"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "satz",
@@ -153386,7 +153502,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "차림표"
+        "vocabKo": "키오스크"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -153738,7 +153854,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "쇠고기"
+        "vocabKo": "닭가슴살"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -154867,21 +154983,22 @@
       "itemId": "satz_b2_0510",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": "media_entertainment_culture_pop",
+      "canonicalTopicId": "education_study",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
       "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 2,
+        "score": 8,
+        "runnerUpScore": 6,
         "hits": {
-          "media_entertainment_culture_pop": [
-            "title:기사"
+          "education_study": [
+            "title:학생",
+            "pack:school"
           ],
-          "work_career": [
-            "pack:work"
+          "language_learning_communication_repair": [
+            "title:알아듣"
           ]
         }
       },
@@ -154931,7 +155048,7 @@
         "runnerUpScore": 0,
         "hits": {
           "society_current_affairs": [
-            "title:세대"
+            "title:인구"
           ]
         }
       },
@@ -155054,14 +155171,12 @@
       "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 2,
+        "score": 5,
+        "runnerUpScore": 0,
         "hits": {
           "technology_digital_ai": [
-            "title:자동"
-          ],
-          "services_public_admin": [
-            "pack:service"
+            "context:ai",
+            "pack:ai"
           ]
         }
       },
@@ -155263,14 +155378,10 @@
       "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
-        "score": 12,
-        "runnerUpScore": 6,
+        "score": 6,
+        "runnerUpScore": 0,
         "hits": {
-          "education_study": [
-            "title:연구"
-          ],
           "science_research_evidence": [
-            "title:연구",
             "title:상관관계"
           ]
         }
@@ -155550,7 +155661,7 @@
         "scores": {
           "language_learning_communication_repair": 6,
           "intercultural_globalisation_migration": 6,
-          "money_finance_contracts": 2
+          "work_career": 2
         },
         "hits": {
           "language_learning_communication_repair": [
@@ -155559,8 +155670,8 @@
           "intercultural_globalisation_migration": [
             "title:번역"
           ],
-          "money_finance_contracts": [
-            "pack:pay"
+          "work_career": [
+            "pack:work"
           ]
         }
       },
@@ -155681,22 +155792,16 @@
       "itemId": "satz_c1_0204",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": null,
+      "canonicalTopicId": "economy_business_labour",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "top_topic_score_tie",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "top_topic_score_tie",
-        "scores": {
-          "society_current_affairs": 6,
-          "economy_business_labour": 6,
-          "work_career": 2
-        },
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 6,
+        "runnerUpScore": 2,
         "hits": {
-          "society_current_affairs": [
-            "title:참여"
-          ],
           "economy_business_labour": [
             "title:노동"
           ],
@@ -155705,8 +155810,7 @@
           ]
         }
       },
-      "researchCoverageStatus": "manual_topic_review_required",
-      "unmappedReason": "top_topic_score_tie"
+      "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
     {
       "kind": "satz",
@@ -156185,16 +156289,26 @@
       "mappingEvidence": {
         "reason": "top_topic_score_tie",
         "scores": {
-          "technology_digital_ai": 6,
+          "work_career": 6,
+          "technology_digital_ai": 8,
           "politics_law_institutions": 6,
+          "science_research_evidence": 8,
           "ethics_philosophy_abstract": 6
         },
         "hits": {
+          "work_career": [
+            "title:회사"
+          ],
           "technology_digital_ai": [
-            "title:자동"
+            "title:자동",
+            "pack:data"
           ],
           "politics_law_institutions": [
             "title:책임"
+          ],
+          "science_research_evidence": [
+            "title:근거",
+            "pack:data"
           ],
           "ethics_philosophy_abstract": [
             "title:책임"
@@ -156894,14 +157008,14 @@
       "itemId": "satz_b2_0521",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": "society_current_affairs",
+      "canonicalTopicId": "house_home",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "총주거비"
+        "vocabKo": "주거비"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -157579,7 +157693,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "총주거비"
+        "vocabKo": "1인 가구"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -159268,15 +159382,27 @@
       "mappingEvidence": {
         "reason": "top_topic_score_tie",
         "scores": {
-          "media_entertainment_culture_pop": 6,
-          "work_career": 6
+          "language_learning_communication_repair": 6,
+          "economy_business_labour": 6,
+          "intercultural_globalisation_migration": 6,
+          "media_entertainment_culture_pop": 2,
+          "work_career": 2
         },
         "hits": {
+          "language_learning_communication_repair": [
+            "title:번역"
+          ],
+          "economy_business_labour": [
+            "title:노동"
+          ],
+          "intercultural_globalisation_migration": [
+            "title:번역"
+          ],
           "media_entertainment_culture_pop": [
-            "title:팬의"
+            "pack:fandom"
           ],
           "work_career": [
-            "title:성과"
+            "pack:work"
           ]
         }
       },
@@ -162187,12 +162313,11 @@
       "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
-        "score": 8,
+        "score": 6,
         "runnerUpScore": 0,
         "hits": {
           "family_relationships": [
-            "title:친구",
-            "pack:friend"
+            "title:친구"
           ]
         }
       },
@@ -162768,22 +162893,28 @@
       "itemId": "satz_a1_0493",
       "sourcePath": "assets/data/satz_sentences.json",
       "approvalState": "live",
-      "canonicalTopicId": "daily_life_routines",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "top_topic_score_tie",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
-        "runnerUpScore": 0,
+        "reason": "top_topic_score_tie",
+        "scores": {
+          "daily_life_routines": 6,
+          "transport_wayfinding": 6
+        },
         "hits": {
           "daily_life_routines": [
             "title:주말"
+          ],
+          "transport_wayfinding": [
+            "title:ktx"
           ]
         }
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "top_topic_score_tie"
     },
     {
       "kind": "satz",
@@ -162908,7 +163039,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "커피숍"
+        "vocabKo": "카페"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -164220,7 +164351,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "가요"
+        "vocabKo": "케이팝"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -164684,7 +164815,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "종업원"
+        "vocabKo": "사장님"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -165948,7 +166079,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "주일"
+        "vocabKo": "이번 주"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -167870,7 +168001,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "전철"
+        "vocabKo": "공항버스"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -170014,7 +170145,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "정거장"
+        "vocabKo": "환승역"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -170894,7 +171025,7 @@
       "mappingMethod": "exact_vocabKo_topic_inheritance",
       "mappingEvidence": {
         "reason": "exact_vocabKo_topic_inheritance",
-        "vocabKo": "자장면"
+        "vocabKo": "짜장면"
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -333436,17 +333567,17 @@
       "itemId": "satz_a2_0222",
       "sourcePath": "tools/content_factory/drafts/c2_batch08_satz_unused_live.json",
       "approvalState": "draft_or_review_artifact",
-      "canonicalTopicId": "shopping_consumption",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "draft_vocab_topic_inheritance",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "draft_vocab_topic_inheritance",
-        "sourceVocabId": "",
-        "vocabKo": "점원"
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "satz",
@@ -335034,15 +335165,23 @@
       "itemId": "satz_b1_0247",
       "sourcePath": "tools/content_factory/drafts/c2_batch08_satz_unused_live.json",
       "approvalState": "draft_or_review_artifact",
-      "canonicalTopicId": "neighbourhood_environment",
+      "canonicalTopicId": "education_study",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "draft_vocab_topic_inheritance",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "draft_vocab_topic_inheritance",
-        "sourceVocabId": "",
-        "vocabKo": "하숙집"
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 6,
+        "runnerUpScore": 2,
+        "hits": {
+          "education_study": [
+            "title:학교"
+          ],
+          "house_home": [
+            "pack:house"
+          ]
+        }
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -335072,11 +335211,16 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "draft_vocab_topic_inheritance",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "draft_vocab_topic_inheritance",
-        "sourceVocabId": "",
-        "vocabKo": "책방"
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 6,
+        "runnerUpScore": 0,
+        "hits": {
+          "neighbourhood_environment": [
+            "title:동네"
+          ]
+        }
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -339509,17 +339653,17 @@
       "itemId": "satz_a2_0286",
       "sourcePath": "tools/content_factory/drafts/c2_batch08_satz_unused_live.json",
       "approvalState": "draft_or_review_artifact",
-      "canonicalTopicId": "food_drink",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "draft_vocab_topic_inheritance",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "draft_vocab_topic_inheritance",
-        "sourceVocabId": "",
-        "vocabKo": "차림표"
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "satz",
@@ -339883,17 +340027,17 @@
       "itemId": "satz_a2_0308",
       "sourcePath": "tools/content_factory/drafts/c2_batch08_satz_unused_live.json",
       "approvalState": "draft_or_review_artifact",
-      "canonicalTopicId": "food_drink",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "draft_vocab_topic_inheritance",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "draft_vocab_topic_inheritance",
-        "sourceVocabId": "",
-        "vocabKo": "쇠고기"
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "satz",
@@ -364988,17 +365132,17 @@
       "itemId": "satz_a2_0318",
       "sourcePath": "tools/content_factory/drafts/c2_batch10_satz_unused_live.json",
       "approvalState": "draft_or_review_artifact",
-      "canonicalTopicId": "shopping_consumption",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "draft_vocab_topic_inheritance",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "draft_vocab_topic_inheritance",
-        "sourceVocabId": "",
-        "vocabKo": "점원"
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "satz",
@@ -366586,15 +366730,23 @@
       "itemId": "satz_b1_0343",
       "sourcePath": "tools/content_factory/drafts/c2_batch10_satz_unused_live.json",
       "approvalState": "draft_or_review_artifact",
-      "canonicalTopicId": "neighbourhood_environment",
+      "canonicalTopicId": "education_study",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "draft_vocab_topic_inheritance",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "draft_vocab_topic_inheritance",
-        "sourceVocabId": "",
-        "vocabKo": "하숙집"
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 6,
+        "runnerUpScore": 2,
+        "hits": {
+          "education_study": [
+            "title:학교"
+          ],
+          "house_home": [
+            "pack:house"
+          ]
+        }
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -366624,11 +366776,16 @@
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "draft_vocab_topic_inheritance",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "draft_vocab_topic_inheritance",
-        "sourceVocabId": "",
-        "vocabKo": "책방"
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 6,
+        "runnerUpScore": 0,
+        "hits": {
+          "neighbourhood_environment": [
+            "title:동네"
+          ]
+        }
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -371044,17 +371201,17 @@
       "itemId": "satz_a2_0382",
       "sourcePath": "tools/content_factory/drafts/c2_batch10_satz_unused_live.json",
       "approvalState": "draft_or_review_artifact",
-      "canonicalTopicId": "food_drink",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "draft_vocab_topic_inheritance",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "draft_vocab_topic_inheritance",
-        "sourceVocabId": "",
-        "vocabKo": "차림표"
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "satz",
@@ -371418,17 +371575,17 @@
       "itemId": "satz_a2_0404",
       "sourcePath": "tools/content_factory/drafts/c2_batch10_satz_unused_live.json",
       "approvalState": "draft_or_review_artifact",
-      "canonicalTopicId": "food_drink",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "draft_vocab_topic_inheritance",
+      "mappingMethod": "no_taxonomy_alias_or_keyword_match",
       "mappingEvidence": {
-        "reason": "draft_vocab_topic_inheritance",
-        "sourceVocabId": "",
-        "vocabKo": "쇠고기"
+        "reason": "no_taxonomy_alias_or_keyword_match",
+        "hits": {}
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "no_taxonomy_alias_or_keyword_match"
     },
     {
       "kind": "satz",

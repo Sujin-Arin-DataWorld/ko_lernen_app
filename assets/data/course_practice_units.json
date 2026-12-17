@@ -16697,8 +16697,8 @@
           },
           "lesson": {
             "ko": "카드는 편리한 반면 돈을 많이 쓰게 돼요.\n\n“편리한 반면 시간이 더 걸려요”는 한 방법의 장점과 단점을 함께 말해요. 기록을 읽을 때는 절약한 돈과 들인 시간을 따로 보세요.\n\n저는 돈을 아껴 쓰는 편이에요.\n\n커피를 사 마시는 대신 집에서 내려 마신 결과 한 달 생활비가 줄었어요.",
-            "de": "카드는 편리한 반면 돈을 많이 쓰게 돼요.\n\n편리한 반면 leitet den Gegensatz zu einem Vorteil ein: Etwas ist praktisch, hat aber auch einen Nachteil. Vergleiche beim Haushaltsbuch das gesparte Geld mit der zusätzlich benötigten Zeit.\n\n저는 돈을 아껴 쓰는 편이에요.\nIch gehe eher sparsam mit Geld um.\n\n커피를 사 마시는 대신 집에서 내려 마신 결과 한 달 생활비가 줄었어요.\nIch habe meinen Kaffee zu Hause gebrüht, statt ihn zu kaufen. Dadurch sind meine Lebenshaltungskosten für diesen Monat gesunken.",
-            "en": "카드는 편리한 반면 돈을 많이 쓰게 돼요.\n\n편리한 반면 introduces a contrast: something is convenient but has a drawback. In the spending log, compare the money saved with the extra time spent.\n\n저는 돈을 아껴 쓰는 편이에요.\nI tend to be careful with money.\n\n커피를 사 마시는 대신 집에서 내려 마신 결과 한 달 생활비가 줄었어요.\nBrewing my coffee at home instead of buying it brought down my living expenses for the month."
+            "de": "카드는 편리한 반면 돈을 많이 쓰게 돼요.\n\n편리한 반면 leitet den Gegensatz zu einem Vorteil ein: Etwas ist praktisch, hat aber auch einen Nachteil. Vergleiche beim Haushaltsbuch das gesparte Geld mit der zusätzlich benötigten Zeit.\n\n저는 돈을 아껴 쓰는 편이에요.\nIch gehe eher sparsam mit Geld um.\n\n커피를 사 마시는 대신 집에서 내려 마신 결과 한 달 생활비가 줄었어요.\nIch habe meinen Kaffee zu Hause gemacht, statt ihn zu kaufen. Dadurch habe ich diesen Monat weniger ausgegeben.",
+            "en": "카드는 편리한 반면 돈을 많이 쓰게 돼요.\n\n편리한 반면 introduces a contrast: something is convenient but has a drawback. In the spending log, compare the money saved with the extra time spent.\n\n저는 돈을 아껴 쓰는 편이에요.\nI tend to be careful with money.\n\n커피를 사 마시는 대신 집에서 내려 마신 결과 한 달 생활비가 줄었어요.\nMaking coffee at home instead of buying it cut my spending for the month."
           },
           "lessonAudio": [
             {
@@ -16722,8 +16722,8 @@
               "id": "L06.U06.satz.context_2",
               "level": "b1",
               "targetKo": "커피를 사 마시는 대신 집에서 내려 마신 결과 한 달 생활비가 줄었어요.",
-              "promptDe": "Ich habe meinen Kaffee zu Hause gebrüht, statt ihn zu kaufen. Dadurch sind meine Lebenshaltungskosten für diesen Monat gesunken.",
-              "promptEn": "Brewing my coffee at home instead of buying it brought down my living expenses for the month.",
+              "promptDe": "Ich habe meinen Kaffee zu Hause gemacht, statt ihn zu kaufen. Dadurch habe ich diesen Monat weniger ausgegeben.",
+              "promptEn": "Making coffee at home instead of buying it cut my spending for the month.",
               "distractors": [],
               "vocabKo": ""
             }
@@ -16748,8 +16748,8 @@
               "sentenceKo": "커피를 사 마시는 대신 집에서 내려 마신 결과 한 달 생활비가 ＿＿＿.",
               "answer": "줄었어요",
               "fullKo": "커피를 사 마시는 대신 집에서 내려 마신 결과 한 달 생활비가 줄었어요.",
-              "de": "Ich habe meinen Kaffee zu Hause gebrüht, statt ihn zu kaufen. Dadurch sind meine Lebenshaltungskosten für diesen Monat gesunken.",
-              "en": "Brewing my coffee at home instead of buying it brought down my living expenses for the month.",
+              "de": "Ich habe meinen Kaffee zu Hause gemacht, statt ihn zu kaufen. Dadurch habe ich diesen Monat weniger ausgegeben.",
+              "en": "Making coffee at home instead of buying it cut my spending for the month.",
               "distractors": [
                 "늘었어요",
                 "그대로였어요"

@@ -315,7 +315,7 @@
     },
     {
       "taskId": "KP16:listening:01",
-      "sha256": "e8afbd678a7c6a0676096eac2a8ca9fdf39d4bd84eaa258f93284e680766e97f",
+      "sha256": "d7809ceaad9191f67a84150ebd194b5e424024a193669d9157bffb3bfaa62714",
       "status": "MODEL_QA_PASS",
       "reviewer": "Codex",
       "checks": [

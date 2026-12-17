@@ -58,6 +58,7 @@ from distractor_rules import (  # noqa: E402
 )
 import scan_grammar_level as SGL  # noqa: E402
 from cefr_lexicon import CefrLexicon, GrammarIndex  # noqa: E402
+from vocab_headword_continuity import frozen_source_rows
 
 DRAFTS = REPO_ROOT / "tools/content_factory/drafts"
 REVIEW = REPO_ROOT / "tools/content_factory/review"
@@ -210,9 +211,9 @@ class TestBatch33NeverTouchesLiveAssets(unittest.TestCase):
 
     def test_every_headword_is_live_exactly_once_with_matching_row(self):
         # C3-T6 (2026-11-25): Batches 32-34 were Jin-approved ('표본 승인') and promoted.
-        live_rows = _load_vocab_rows(VOCAB_CSV)
-        live_counts = Counter(r["korean"] for r in live_rows)
-        live_by_id = {r["id"]: r for r in live_rows}
+        actual_rows = _load_vocab_rows(VOCAB_CSV)
+        live_counts = Counter(r["korean"] for r in frozen_source_rows(actual_rows))
+        live_by_id = {r["id"]: r for r in actual_rows}
         from course_content_revisions import predecessor, read
         entries = read(REPO_ROOT)
         for row in _load_vocab_rows(ROWS_CSV):
@@ -892,7 +893,7 @@ class TestBatch33Packs(unittest.TestCase):
             for n in (34, 42, 45)
             for r in _load_vocab_rows(DRAFTS / f"batch_{n}_a2_rows.csv")
         }
-        live = {r["korean"] for r in _load_vocab_rows(VOCAB_CSV) if r["id"] not in later_ids}
+        live = {r["korean"] for r in frozen_source_rows(_load_vocab_rows(VOCAB_CSV)) if r["id"] not in later_ids}
         drafted = set()
         for n in range(25, 31):
             path = DRAFTS / f"batch_{n}_a1_rows.csv"

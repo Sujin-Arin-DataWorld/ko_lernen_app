@@ -33,3 +33,20 @@ def reviewed_headword_aliases(
                 raise ValueError(f"ambiguous headword revision for {revision['id']}")
             aliases[old] = current
     return aliases
+
+
+def frozen_source_rows(
+    live_vocab: Iterable[dict[str, str]],
+) -> list[dict[str, str]]:
+    """Live rows with reviewed renames shown under their frozen source label.
+
+    Promotion-era checks (pack headwords, NIKL gap arithmetic) compare against
+    the labels a batch was authored and counted with. A reviewed, ID-preserving
+    rename keeps that row's identity, so those checks read the old label here.
+    """
+    rows = [dict(row) for row in live_vocab]
+    by_label = {current["id"]: old for old, current in reviewed_headword_aliases(rows).items()}
+    for row in rows:
+        if row["id"] in by_label:
+            row["korean"] = by_label[row["id"]]
+    return rows
