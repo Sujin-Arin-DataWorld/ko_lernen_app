@@ -5,6 +5,7 @@ import '../features/content_learning/content_learning_state.dart';
 import '../models/hanok_competence.dart';
 import '../models/yeopjeon_wallet.dart';
 import 'course_mastery_service.dart';
+import 'course_study_progress.dart';
 import 'curriculum_catalog.dart';
 import 'hanok_competence_projection_service.dart';
 import 'local_data_lifetime.dart';
@@ -165,7 +166,8 @@ abstract final class YeopjeonService {
           ).copyWith(
             completedSourceIds: {
               ...?local?.completedSourceIds,
-              ...(await (evidenceScanner ?? _scanCompletedSources)()).keys,
+              ...(await (evidenceScanner ?? _scanCompletedSources)()).keys
+                  .where(_preEconomySource),
             },
           );
       beforeWrite?.call();
@@ -416,7 +418,7 @@ abstract final class YeopjeonService {
         preferences: preferences,
         assertCurrent: lifetime.assertCurrent,
       );
-      final sources = await (evidenceScanner ?? _scanCompletedSources)();
+      final sources = await (evidenceScanner ?? _scanRecoverableSources)();
       lifetime.assertCurrent();
       final missing =
           sources.entries
@@ -485,6 +487,7 @@ abstract final class YeopjeonService {
           ).copyWith(
             completedSourceIds:
                 (await (evidenceScanner ?? _scanCompletedSources)()).keys
+                    .where(_preEconomySource)
                     .toSet(),
           );
       await _write(baseline, preferences, assertCurrent);
@@ -571,6 +574,11 @@ abstract final class YeopjeonService {
       (source.startsWith('unit:') && source.length > 5 ||
           source.startsWith('lesson:') && source.length > 7);
 
+  // Workbook receipts are created by this economy version only. A receipt
+  // written before the first wallet read is still owed, including after a crash.
+  static bool _preEconomySource(String id) =>
+      !RegExp(r'^unit:L\d{2}\.U\d{2}$').hasMatch(id);
+
   static Future<Map<String, DateTime?>> _scanCompletedSources() async {
     final sources = <String, DateTime?>{};
     final catalog = await CurriculumCatalog.load();
@@ -597,6 +605,12 @@ abstract final class YeopjeonService {
         }
       }
     }
+    return sources;
+  }
+
+  static Future<Map<String, DateTime?>> _scanRecoverableSources() async {
+    final sources = await _scanCompletedSources();
+    sources.addAll(await CourseStudyProgressStore().confirmedRewardSources());
     return sources;
   }
 

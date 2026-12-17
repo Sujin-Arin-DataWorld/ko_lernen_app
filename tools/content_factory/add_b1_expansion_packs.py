@@ -332,8 +332,8 @@ PACKS = [
          "어른에게는 존댓말을 써요.", "Gegenüber Älteren benutzt man die Höflichkeitssprache.",
          "honorific speech", "Noun", "You use honorific speech with elders."),
         ("반말", "banmal", "informelle Sprache", "Nomen",
-         "친한 친구와는 반말을 해요.", "Mit engen Freunden spricht man informell.",
-         "casual speech", "Noun", "You speak casually with close friends."),
+         "친한 친구끼리는 말을 놓고 반말을 해요.", "Unter engen Freunden duzt man sich und spricht locker.",
+         "casual speech", "Noun", "Close friends drop the formalities and talk casually."),
     ]),
     ("b1_character_feelings_1", "Charakter & Gefühle", [
         ("성격", "seonggyeok", "Charakter", "Nomen",

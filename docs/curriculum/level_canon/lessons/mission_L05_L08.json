@@ -54,7 +54,7 @@
     "production": {
       "skill": "writing",
       "prompt": {
-        "ko": "당신은 아린의 친한 친구예요. 세 시는 좋지만 도서관 앞에서 기다리기는 추워요. 장소를 바꾸자고 반말로 답장을 써 보세요.",
+        "ko": "아린과는 반말을 쓰는 친한 사이예요. 세 시는 좋지만 도서관 앞에서 기다리기는 추워요. 장소를 바꾸자고 반말로 답장을 써 보세요.",
         "de": "Du und Arin seid eng befreundet. Drei Uhr passt, aber vor der Bibliothek ist es zum Warten zu kalt. Schlag Arin im vertrauten 반말 einen anderen Treffpunkt vor.",
         "en": "You and Arin are close friends. Three works, but it’s too cold to wait outside the library. Text Arin in casual Korean and suggest another spot."
       },
@@ -549,7 +549,7 @@
       "sampleAnswerKo": "알람을 맞추려고 휴대폰을 들었어요. 자기 전에 영상을 한 시간씩 보게 됐고 요즘은 자꾸 늦잠을 자요.",
       "feedback": {
         "ko": "알람 맞추기가 시작이고, 오래 영상을 보는 게 새 버릇이에요. 따로 알람 시계를 쓰는 사람은 소피예요.",
-        "de": "Arin wollte zuerst nur den Wecker stellen. Inzwischen schaut sie lange Videos. Sophie benutzt einen eigenen Wecker.",
+        "de": "Arin wollte zuerst nur den Wecker stellen. Inzwischen schaut sie sich vor dem Schlafengehen eine Stunde lang Kurzvideos an. Sophie benutzt einen eigenen Wecker.",
         "en": "Setting the alarm came first, and long stretches of watching videos became the habit. Sophie is the one who uses a separate alarm clock."
       },
       "choicePrompt": {
@@ -561,7 +561,7 @@
     "production": {
       "skill": "speaking",
       "prompt": {
-        "ko": "당신에게 생긴 습관 하나를 친구에게 이야기하세요. 처음에는 왜 시작했고 반복한 결과 생활이 어떻게 달라졌나요?",
+        "ko": "새로 생긴 습관 하나를 친구에게 이야기해 보세요. 처음에는 왜 시작했고 반복한 결과 생활이 어떻게 달라졌나요?",
         "de": "Erzähl jemandem aus deinem Freundeskreis von einer Gewohnheit. Was war der ursprüngliche Anlass und wie hat die Wiederholung deinen Alltag verändert?",
         "en": "Tell a friend about a habit you developed. Why did it start, and how has repeating it changed your day?"
       },

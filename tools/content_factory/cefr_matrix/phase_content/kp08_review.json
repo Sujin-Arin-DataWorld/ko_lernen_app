@@ -276,42 +276,42 @@
     },
     {
       "taskId": "KP08:production:01",
-      "sha256": "b2444802c74887f6196e0ce0b8fa7304e5bb8e7b9ee321fd69b6d2753143d832",
+      "sha256": "4af158550b75fc19bdf52f2945f82e43b5b184814ff2af8954ce73cbe0b692ae",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: nominal notice negative, not positive availability. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: nominal notice negative, not positive availability. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP08:production:02",
-      "sha256": "c6712748471e4784266fd4d7b2aed44201b2a5d811dd2bd562a46ad4720388d4",
+      "sha256": "3f5797bd5ed38cbb1b5130880073e1c583c1ed32987d07b45fa7c5984c5a9c9c",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: honored recipient, not honored sender. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: honored recipient, not honored sender. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP08:production:03",
-      "sha256": "f2e0746984a08bfa6ee3acbb551862fe94d3cf266f0e577361fdaf593a7220ef",
+      "sha256": "2972b463266b109a2168a98db3a1f0da2c1ab932462d7ce3602ba14a14090879",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: moving actor and destination person retain roles. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "2026-12-03. 작품·기사·대화의 표현을 읽고, 주어진 현대 상황에 맞게 의미를 보존해 바꾸는 답안 2개를 연습·평가별로 확인했다."
     },
     {
       "taskId": "KP08:production:04",
@@ -367,16 +367,16 @@
     },
     {
       "taskId": "KP08:production:08",
-      "sha256": "ca3d8d25e0c87587d9b2c60bbf9f1e372e780606baa176291899cc58dc0faed5",
+      "sha256": "2973268344e9a86d70e5d3a286d1b0dbe110e2c797d23c4d6b5136024d384311",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: directly noticed realization, not command or negative weather. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: directly noticed realization, not command or negative weather. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP08:production:09",
@@ -406,16 +406,16 @@
     },
     {
       "taskId": "KP08:production:11",
-      "sha256": "883e75799787df63d734eca9c3c2afc06057f9163ae9116faaeb4a83f220a192",
+      "sha256": "a8cb36ad12e5e165edf5bb32e87e7b0d438b7a15d366d30a424f981a37bb4ed5",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: agreed close-peer knowledge confirmation, not prohibition. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: agreed close-peer knowledge confirmation, not prohibition. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP08:production:12",
@@ -432,16 +432,16 @@
     },
     {
       "taskId": "KP08:production:13",
-      "sha256": "04830318cf9089b30f267481b16fc5f7bfd785882f16b10a5ebccba08457c7a5",
+      "sha256": "74e0050c9e79ca5652a63fa0beec9e75e76543051d818d4f31ade771a994f0dd",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: directive notice, not uncertain prediction. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: directive notice, not uncertain prediction. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP08:production:14",

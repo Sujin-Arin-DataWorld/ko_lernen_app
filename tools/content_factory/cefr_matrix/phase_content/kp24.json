@@ -1165,75 +1165,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-거라 문장 만들기",
-        "en": "-거라: write a sentence",
-        "de": "-거라: einen Satz bilden"
+        "ko": "-거라 · 오늘 쓰는 말로 바꾸기",
+        "en": "-거라 · Rephrase in modern Korean",
+        "de": "-거라 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "친밀도와 위계가 명시된 장면의 명령을 읽어요. 여기서는 연극 속 보호자가 아이에게 하는 말입니다. 동등한 성인에게 기본 공손 표현으로 쓰지 않아요.",
-        "en": "Read a command in an explicitly marked relationship and hierarchy. Here it is a guardian addressing a child in a play, not a default polite form for equal adults.",
-        "de": "Lies einen Befehl in einer ausdrücklich bezeichneten Beziehung und Hierarchie. Hier spricht eine Betreuungsperson im Theaterstück zu einem Kind; es ist keine höfliche Standardform unter gleichgestellten Erwachsenen."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "먼저 들어가거라."
+        "먼저 들어가."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "연극 속 보호자의 아이에게 하는 대사만 쓰기 / 먼저 들어가다 / -거라",
+        "sourceKo": "비교할 표현: “먼저 들어가거라.”\n극중 보호자는 아이에게 무엇을 하라고 하나요? 오늘 집에서 아이에게 할 법한 반말로 바꾸세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "먼저 들어가거라."
+              "먼저 들어가.",
+              "먼저 들어가 봐."
             ],
             "rejectedAnswers": [
-              "제가 먼저 들어가겠습니다."
+              "내가 먼저 들어갈게."
             ],
             "explanation": {
-              "ko": "예: 먼저 들어가거라. 의미가 다른 예: 제가 먼저 들어가겠습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 먼저 들어가거라. Meaning or register error: 제가 먼저 들어가겠습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 먼저 들어가거라. Fehler bei Bedeutung oder Register: 제가 먼저 들어가겠습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “먼저 들어가.”",
+              "en": "One possible answer is “먼저 들어가.”",
+              "de": "Eine mögliche Antwort lautet „먼저 들어가.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "연극 속 보호자의 아이에게 하는 대사만 쓰기 / 여기 앉다 / -거라",
+        "sourceKo": "비교할 표현: “여기 앉거라.”\n극중 보호자는 아이에게 무엇을 하라고 하나요? 오늘 집에서 아이에게 할 법한 반말로 바꾸세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "여기 앉거라."
+              "여기 앉아.",
+              "여기 앉아 봐."
             ],
             "rejectedAnswers": [
-              "제가 여기 앉겠습니다."
+              "내가 여기 앉을게."
             ],
             "explanation": {
-              "ko": "예: 여기 앉거라. 의미가 다른 예: 제가 여기 앉겠습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 여기 앉거라. Meaning or register error: 제가 여기 앉겠습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 여기 앉거라. Fehler bei Bedeutung oder Register: 제가 여기 앉겠습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “여기 앉아.”",
+              "en": "One possible answer is “여기 앉아.”",
+              "de": "Eine mögliche Antwort lautet „여기 앉아.“"
             }
           }
         ]
@@ -1249,75 +1251,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-고말고 문장 만들기",
-        "en": "-고말고: write a sentence",
-        "de": "-고말고: einen Satz bilden"
+        "ko": "-고말고 · 오늘 쓰는 말로 바꾸기",
+        "en": "-고말고 · Rephrase in modern Korean",
+        "de": "-고말고 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "상대 말에 강하게 긍정하거나 동의해요. 어떤 명제에 동의하는지 문맥으로 제한하며 실행 약속까지 넓히지 않아요.",
-        "en": "Strongly affirm or agree, limited to the proposition in context. Do not extend agreement into a promise to act.",
-        "de": "Bejahe oder stimme nachdrücklich zu, begrenzt auf die Aussage im Kontext. Erweitere die Zustimmung nicht zur Handlungszusage."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "그 사정은 이해하고말고요."
+        "그럼요, 그 사정은 잘 이해해요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "사정을 이해한다는 강한 긍정만 / 그 사정은 이해하다 / -고말고요",
+        "sourceKo": "비교할 표현: “그 사정은 이해하고말고요.”\n상대가 한 말을 충분히 이해하거나 상대의 수고를 알고 있다는 뜻을 해요체로 전하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그 사정은 이해하고말고요."
+              "그럼요, 그 사정은 잘 이해해요.",
+              "그 사정은 충분히 이해해요."
             ],
             "rejectedAnswers": [
-              "그 일을 대신 맡겠습니다."
+              "무슨 사정인지 전혀 모르겠어요."
             ],
             "explanation": {
-              "ko": "예: 그 사정은 이해하고말고요. 의미가 다른 예: 그 일을 대신 맡겠습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그 사정은 이해하고말고요. Meaning or register error: 그 일을 대신 맡겠습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그 사정은 이해하고말고요. Fehler bei Bedeutung oder Register: 그 일을 대신 맡겠습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “그럼요, 그 사정은 잘 이해해요.”",
+              "en": "One possible answer is “그럼요, 그 사정은 잘 이해해요.”",
+              "de": "Eine mögliche Antwort lautet „그럼요, 그 사정은 잘 이해해요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "노고를 안다는 강한 긍정만 / 수고한 건 알다 / -고말고요",
+        "sourceKo": "비교할 표현: “수고한 건 알고말고요.”\n상대가 한 말을 충분히 이해하거나 상대의 수고를 알고 있다는 뜻을 해요체로 전하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "수고한 건 알고말고요."
+              "그럼요, 얼마나 애쓰셨는지 잘 알아요.",
+              "애쓰신 거 잘 알고 있어요."
             ],
             "rejectedAnswers": [
-              "모든 결과를 승인합니다."
+              "애쓰신 줄은 몰랐어요."
             ],
             "explanation": {
-              "ko": "예: 수고한 건 알고말고요. 의미가 다른 예: 모든 결과를 승인합니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 수고한 건 알고말고요. Meaning or register error: 모든 결과를 승인합니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 수고한 건 알고말고요. Fehler bei Bedeutung oder Register: 모든 결과를 승인합니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “그럼요, 얼마나 애쓰셨는지 잘 알아요.”",
+              "en": "One possible answer is “그럼요, 얼마나 애쓰셨는지 잘 알아요.”",
+              "de": "Eine mögliche Antwort lautet „그럼요, 얼마나 애쓰셨는지 잘 알아요.“"
             }
           }
         ]
@@ -1333,7 +1337,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-네2 문장 만들기",
@@ -1365,7 +1369,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "생각보다 꼼꼼하게 준비했네."
+              "생각보다 꼼꼼하게 준비했네.",
+              "생각했던 것보다 꼼꼼하게 준비했네."
             ],
             "rejectedAnswers": [
               "전혀 준비하지 않았네."
@@ -1393,7 +1398,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "또 일정을 바꿨네."
+              "또 일정을 바꿨네.",
+              "일정을 또 바꿨네."
             ],
             "rejectedAnswers": [
               "일정이 그대로네."
@@ -1417,7 +1423,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는걸 문장 만들기",
@@ -1449,7 +1455,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "직접 해 보니 생각보다 어려운걸."
+              "직접 해 보니 생각보다 어려운걸.",
+              "직접 해 보니까 생각보다 어려운걸."
             ],
             "rejectedAnswers": [
               "직접 해 보니 생각대로 쉬운걸."
@@ -1477,7 +1484,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "안쪽에는 아직 남아 있는걸."
+              "안쪽에는 아직 남아 있는걸.",
+              "안쪽에는 자리가 아직 남아 있는걸."
             ],
             "rejectedAnswers": [
               "안쪽에도 전혀 자리가 없는걸."
@@ -1501,7 +1509,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-으려고2 문장 만들기",
@@ -1533,7 +1541,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그 많은 일을 혼자 다 하려고?"
+              "그 많은 일을 혼자 다 하려고?",
+              "그 많은 일을 다 혼자 하려고?"
             ],
             "rejectedAnswers": [
               "그 많은 일을 반드시 혼자 다 해."
@@ -1561,7 +1570,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "지금 혼자 출발하려고?"
+              "지금 혼자 출발하려고?",
+              "혼자 지금 출발하려고?"
             ],
             "rejectedAnswers": [
               "지금 혼자 출발하지 마."
@@ -1585,7 +1595,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-게 생겼다 문장 만들기",
@@ -1617,7 +1627,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이대로라면 약속을 못 지키게 생겼어요."
+              "이대로라면 약속을 못 지키게 생겼어요.",
+              "이대로라면 약속을 지키지 못하게 생겼어요."
             ],
             "rejectedAnswers": [
               "약속을 이미 어겼어요."
@@ -1645,7 +1656,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "비가 계속 오면 행사를 미루게 생겼어요."
+              "비가 계속 오면 행사를 미루게 생겼어요.",
+              "계속 비가 오면 행사를 미루게 생겼어요."
             ],
             "rejectedAnswers": [
               "행사를 이미 미뤘어요."
@@ -1669,7 +1681,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는 척하다 문장 만들기",
@@ -1701,7 +1713,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그는 내용을 이미 알았지만 모르는 척했다."
+              "그는 내용을 이미 알았지만 모르는 척했다.",
+              "그는 이미 내용을 알았지만 모르는 척했다."
             ],
             "rejectedAnswers": [
               "그는 내용을 전혀 몰랐다."
@@ -1729,7 +1742,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그는 지루했지만 흥미롭게 듣는 척했다."
+              "그는 지루했지만 흥미롭게 듣는 척했다.",
+              "그는 지루했지만 흥미로운 듯 귀를 기울이는 척했다."
             ],
             "rejectedAnswers": [
               "그는 실제로 깊은 흥미를 느꼈다."
@@ -1753,7 +1767,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-기만 하다 문장 만들기",
@@ -1785,7 +1799,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "논의가 반복되기만 하고 결정은 나지 않았다."
+              "논의가 반복되기만 하고 결정은 나지 않았다.",
+              "논의는 반복되기만 하고 결정은 나지 않았다."
             ],
             "rejectedAnswers": [
               "논의가 반복된 뒤 결정이 났다."
@@ -1813,7 +1828,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "설명을 듣기만 했고 동의한다는 말은 하지 않았다."
+              "설명을 듣기만 했고 동의한다는 말은 하지 않았다.",
+              "설명을 듣기만 했고 동의한다는 말은 없었다."
             ],
             "rejectedAnswers": [
               "설명을 듣고 동의한다고 말했다."
@@ -1837,7 +1853,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "따라 문장 만들기",
@@ -1869,7 +1885,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "오늘따라 말이 잘 안 나오네요."
+              "오늘따라 말이 잘 안 나오네요.",
+              "오늘따라 말이 잘 나오지 않네요."
             ],
             "rejectedAnswers": [
               "항상 말이 잘 안 나오네요."
@@ -1897,7 +1914,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그날따라 질문이 많았어요."
+              "그날따라 질문이 많았어요.",
+              "그날따라 질문이 참 많았어요."
             ],
             "rejectedAnswers": [
               "항상 질문이 많았어요."
@@ -1921,7 +1939,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "이라든가 문장 만들기",
@@ -1953,7 +1971,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "문서라든가 녹음처럼 확인할 수 있는 자료가 필요해요."
+              "문서라든가 녹음처럼 확인할 수 있는 자료가 필요해요.",
+              "문서라든가 녹음이라든가, 확인에 쓸 수 있는 자료가 필요해요."
             ],
             "rejectedAnswers": [
               "문서와 녹음을 반드시 모두 내야 해요."
@@ -1981,7 +2000,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "회의록이라든가 메모로 확인해 볼까요?"
+              "회의록이라든가 메모로 확인해 볼까요?",
+              "회의록이라든가 메모 같은 자료로 확인해 볼까요?"
             ],
             "rejectedAnswers": [
               "회의록과 메모 이외의 자료는 금지예요."
@@ -2005,7 +2025,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-길래 문장 만들기",
@@ -2037,7 +2057,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "아무도 답하지 않길래 다시 물었어요."
+              "아무도 답하지 않길래 다시 물었어요.",
+              "아무도 대답하지 않길래 다시 질문했어요."
             ],
             "rejectedAnswers": [
               "아무도 답하지 않아서 거절 의도를 확정했어요."
@@ -2065,7 +2086,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "표정이 굳어 있길래 괜찮은지 물었어요."
+              "표정이 굳어 있길래 괜찮은지 물었어요.",
+              "표정이 굳어 있길래 괜찮으신지 물었어요."
             ],
             "rejectedAnswers": [
               "표정만으로 적대감을 확정했어요."
@@ -2089,7 +2111,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-으시- 문장 만들기",
@@ -2121,7 +2143,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "선생님은 내일 오신대."
+              "선생님은 내일 오신대.",
+              "내일 선생님이 오신대."
             ],
             "rejectedAnswers": [
               "선생님은 내일 온대."
@@ -2149,7 +2172,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "선생님은 회의실에서 기다리신대."
+              "선생님은 회의실에서 기다리신대.",
+              "선생님이 회의실에서 기다리신대."
             ],
             "rejectedAnswers": [
               "선생님은 회의실에서 기다린대."
@@ -3175,7 +3199,7 @@
       "requirementKeys": [],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "친밀한 성찰·공개 성찰·비평",
@@ -3183,7 +3207,7 @@
         "de": "Vertraute Reflexion, öffentliche Reflexion und Kritik"
       },
       "teaching": {
-        "ko": "첫째 친한 친구에게 성찰문을 쓰세요. 서로 반말하기로 합의한 관계를 근거로 하되, 무시나 속내를 사실로 단정하지 말고 당신의 해석과 근거를 나누어요. 둘째 같은 사건을 공개 모임 독자에게 해요체 또는 공적 문어로 다시 쓰고 제삼자 선생님 높임·전언·미결 책임을 유지하세요. 두 문체의 거리 효과를 구체 문장에 주석합니다. 셋째 두 비평 중 하나를 선택해 근거와 가장 강한 반론, 다른 가능한 읽기를 포함한 짧은 논설문을 씁니다. 감탄·의심·겉행동의 해석마다 구절을 대고, 서술자·인물·비평가를 구별하세요. 번역 A의 과잉 확신을 고치되 인물의 의도를 반대로 단정하지 않습니다. 원문과 대조해 장식적 완곡어 대신 실제 빠진 출처·조건을 고쳐요. 자유 의미·문체 효과는 미채점입니다.",
+        "ko": "첫째 친한 친구에게 성찰문을 쓰세요. 서로 반말하기로 합의한 관계를 근거로 하되, 무시나 속내를 사실로 단정하지 말고 어떻게 해석했는지, 어떤 말에서 그렇게 느꼈는지 각각 써 보세요. 둘째 같은 사건을 공개 모임 독자에게 해요체 또는 공적 문어로 다시 쓰고 제삼자 선생님 높임·전언·미결 책임을 유지하세요. 두 문체의 거리 효과를 구체 문장에 주석합니다. 셋째 두 비평 중 하나를 선택해 근거와 가장 강한 반론, 다른 가능한 읽기를 포함한 짧은 논설문을 씁니다. 감탄·의심·겉행동의 해석마다 구절을 대고, 서술자·인물·비평가를 구별하세요. 번역 A의 과잉 확신을 고치되 인물의 의도를 반대로 단정하지 않습니다. 원문과 대조해 장식적 완곡어 대신 실제 빠진 출처·조건을 고쳐요. 자유 의미·문체 효과는 미채점입니다.",
         "en": "First write a reflection to the close friend. Ground casual style in their agreement, but separate your interpretation and evidence instead of stating disregard or hidden intent as fact. Recast the same event for public readers in polite or formal written style, preserving teacher honorification, hearsay and unresolved responsibility. Annotate specific sentences for changes in interpersonal distance. Third choose one critical reading and write a short argument with evidence, its strongest objection and another possible reading. Cite passages for surprise, suspicion and performed behaviour; distinguish narrator, character and critic. Correct translation A’s added certainty without asserting the opposite intention. Compare sources and repair missing attribution or conditions instead of decorative hedging. Free meaning and stylistic effects remain unscored.",
         "de": "Schreibe zuerst eine Reflexion an die vertraute Person. Begründe vertrauten Stil mit der Vereinbarung, aber trenne eigene Deutung und Belege, statt Missachtung oder verborgene Absicht als Tatsache zu setzen. Formuliere dasselbe Ereignis für öffentliche Leser höflich oder förmlich schriftlich um und erhalte Lehrpersonen-Honorifikation, Hörensagen und offene Verantwortung. Kommentiere konkrete Sätze hinsichtlich veränderter Distanz. Wähle drittens eine kritische Lesart und schreibe eine kurze Argumentation mit Belegen, stärkstem Einwand und anderer möglicher Deutung. Belege Überraschung, Zweifel und gespieltes Verhalten; trenne Erzählinstanz, Figur und Kritik. Korrigiere die zusätzliche Gewissheit in Übersetzung A, ohne die gegenteilige Absicht zu behaupten. Vergleiche Quellen und repariere fehlende Zuschreibung oder Bedingungen statt dekorativer Abschwächung. Inhalt und Stilwirkung bleiben unbewertet."
       },
@@ -3206,7 +3230,7 @@
             "options": [],
             "acceptedAnswers": [],
             "explanation": {
-              "ko": "첫째 친한 친구에게 성찰문을 쓰세요. 서로 반말하기로 합의한 관계를 근거로 하되, 무시나 속내를 사실로 단정하지 말고 당신의 해석과 근거를 나누어요. 둘째 같은 사건을 공개 모임 독자에게 해요체 또는 공적 문어로 다시 쓰고 제삼자 선생님 높임·전언·미결 책임을 유지하세요. 두 문체의 거리 효과를 구체 문장에 주석합니다. 셋째 두 비평 중 하나를 선택해 근거와 가장 강한 반론, 다른 가능한 읽기를 포함한 짧은 논설문을 씁니다. 감탄·의심·겉행동의 해석마다 구절을 대고, 서술자·인물·비평가를 구별하세요. 번역 A의 과잉 확신을 고치되 인물의 의도를 반대로 단정하지 않습니다. 원문과 대조해 장식적 완곡어 대신 실제 빠진 출처·조건을 고쳐요. 자유 의미·문체 효과는 미채점입니다.",
+              "ko": "첫째 친한 친구에게 성찰문을 쓰세요. 서로 반말하기로 합의한 관계를 근거로 하되, 무시나 속내를 사실로 단정하지 말고 어떻게 해석했는지, 어떤 말에서 그렇게 느꼈는지 각각 써 보세요. 둘째 같은 사건을 공개 모임 독자에게 해요체 또는 공적 문어로 다시 쓰고 제삼자 선생님 높임·전언·미결 책임을 유지하세요. 두 문체의 거리 효과를 구체 문장에 주석합니다. 셋째 두 비평 중 하나를 선택해 근거와 가장 강한 반론, 다른 가능한 읽기를 포함한 짧은 논설문을 씁니다. 감탄·의심·겉행동의 해석마다 구절을 대고, 서술자·인물·비평가를 구별하세요. 번역 A의 과잉 확신을 고치되 인물의 의도를 반대로 단정하지 않습니다. 원문과 대조해 장식적 완곡어 대신 실제 빠진 출처·조건을 고쳐요. 자유 의미·문체 효과는 미채점입니다.",
               "en": "First write a reflection to the close friend. Ground casual style in their agreement, but separate your interpretation and evidence instead of stating disregard or hidden intent as fact. Recast the same event for public readers in polite or formal written style, preserving teacher honorification, hearsay and unresolved responsibility. Annotate specific sentences for changes in interpersonal distance. Third choose one critical reading and write a short argument with evidence, its strongest objection and another possible reading. Cite passages for surprise, suspicion and performed behaviour; distinguish narrator, character and critic. Correct translation A’s added certainty without asserting the opposite intention. Compare sources and repair missing attribution or conditions instead of decorative hedging. Free meaning and stylistic effects remain unscored.",
               "de": "Schreibe zuerst eine Reflexion an die vertraute Person. Begründe vertrauten Stil mit der Vereinbarung, aber trenne eigene Deutung und Belege, statt Missachtung oder verborgene Absicht als Tatsache zu setzen. Formuliere dasselbe Ereignis für öffentliche Leser höflich oder förmlich schriftlich um und erhalte Lehrpersonen-Honorifikation, Hörensagen und offene Verantwortung. Kommentiere konkrete Sätze hinsichtlich veränderter Distanz. Wähle drittens eine kritische Lesart und schreibe eine kurze Argumentation mit Belegen, stärkstem Einwand und anderer möglicher Deutung. Belege Überraschung, Zweifel und gespieltes Verhalten; trenne Erzählinstanz, Figur und Kritik. Korrigiere die zusätzliche Gewissheit in Übersetzung A, ohne die gegenteilige Absicht zu behaupten. Vergleiche Quellen und repariere fehlende Zuschreibung oder Bedingungen statt dekorativer Abschwächung. Inhalt und Stilwirkung bleiben unbewertet."
             }
@@ -3223,7 +3247,7 @@
             "options": [],
             "acceptedAnswers": [],
             "explanation": {
-              "ko": "첫째 친한 친구에게 성찰문을 쓰세요. 서로 반말하기로 합의한 관계를 근거로 하되, 무시나 속내를 사실로 단정하지 말고 당신의 해석과 근거를 나누어요. 둘째 같은 사건을 공개 모임 독자에게 해요체 또는 공적 문어로 다시 쓰고 제삼자 선생님 높임·전언·미결 책임을 유지하세요. 두 문체의 거리 효과를 구체 문장에 주석합니다. 셋째 두 비평 중 하나를 선택해 근거와 가장 강한 반론, 다른 가능한 읽기를 포함한 짧은 논설문을 씁니다. 감탄·의심·겉행동의 해석마다 구절을 대고, 서술자·인물·비평가를 구별하세요. 번역 A의 과잉 확신을 고치되 인물의 의도를 반대로 단정하지 않습니다. 원문과 대조해 장식적 완곡어 대신 실제 빠진 출처·조건을 고쳐요. 자유 의미·문체 효과는 미채점입니다.",
+              "ko": "첫째 친한 친구에게 성찰문을 쓰세요. 서로 반말하기로 합의한 관계를 근거로 하되, 무시나 속내를 사실로 단정하지 말고 어떻게 해석했는지, 어떤 말에서 그렇게 느꼈는지 각각 써 보세요. 둘째 같은 사건을 공개 모임 독자에게 해요체 또는 공적 문어로 다시 쓰고 제삼자 선생님 높임·전언·미결 책임을 유지하세요. 두 문체의 거리 효과를 구체 문장에 주석합니다. 셋째 두 비평 중 하나를 선택해 근거와 가장 강한 반론, 다른 가능한 읽기를 포함한 짧은 논설문을 씁니다. 감탄·의심·겉행동의 해석마다 구절을 대고, 서술자·인물·비평가를 구별하세요. 번역 A의 과잉 확신을 고치되 인물의 의도를 반대로 단정하지 않습니다. 원문과 대조해 장식적 완곡어 대신 실제 빠진 출처·조건을 고쳐요. 자유 의미·문체 효과는 미채점입니다.",
               "en": "First write a reflection to the close friend. Ground casual style in their agreement, but separate your interpretation and evidence instead of stating disregard or hidden intent as fact. Recast the same event for public readers in polite or formal written style, preserving teacher honorification, hearsay and unresolved responsibility. Annotate specific sentences for changes in interpersonal distance. Third choose one critical reading and write a short argument with evidence, its strongest objection and another possible reading. Cite passages for surprise, suspicion and performed behaviour; distinguish narrator, character and critic. Correct translation A’s added certainty without asserting the opposite intention. Compare sources and repair missing attribution or conditions instead of decorative hedging. Free meaning and stylistic effects remain unscored.",
               "de": "Schreibe zuerst eine Reflexion an die vertraute Person. Begründe vertrauten Stil mit der Vereinbarung, aber trenne eigene Deutung und Belege, statt Missachtung oder verborgene Absicht als Tatsache zu setzen. Formuliere dasselbe Ereignis für öffentliche Leser höflich oder förmlich schriftlich um und erhalte Lehrpersonen-Honorifikation, Hörensagen und offene Verantwortung. Kommentiere konkrete Sätze hinsichtlich veränderter Distanz. Wähle drittens eine kritische Lesart und schreibe eine kurze Argumentation mit Belegen, stärkstem Einwand und anderer möglicher Deutung. Belege Überraschung, Zweifel und gespieltes Verhalten; trenne Erzählinstanz, Figur und Kritik. Korrigiere die zusätzliche Gewissheit in Übersetzung A, ohne die gegenteilige Absicht zu behaupten. Vergleiche Quellen und repariere fehlende Zuschreibung oder Bedingungen statt dekorativer Abschwächung. Inhalt und Stilwirkung bleiben unbewertet."
             }
@@ -3240,7 +3264,7 @@
             "options": [],
             "acceptedAnswers": [],
             "explanation": {
-              "ko": "첫째 친한 친구에게 성찰문을 쓰세요. 서로 반말하기로 합의한 관계를 근거로 하되, 무시나 속내를 사실로 단정하지 말고 당신의 해석과 근거를 나누어요. 둘째 같은 사건을 공개 모임 독자에게 해요체 또는 공적 문어로 다시 쓰고 제삼자 선생님 높임·전언·미결 책임을 유지하세요. 두 문체의 거리 효과를 구체 문장에 주석합니다. 셋째 두 비평 중 하나를 선택해 근거와 가장 강한 반론, 다른 가능한 읽기를 포함한 짧은 논설문을 씁니다. 감탄·의심·겉행동의 해석마다 구절을 대고, 서술자·인물·비평가를 구별하세요. 번역 A의 과잉 확신을 고치되 인물의 의도를 반대로 단정하지 않습니다. 원문과 대조해 장식적 완곡어 대신 실제 빠진 출처·조건을 고쳐요. 자유 의미·문체 효과는 미채점입니다.",
+              "ko": "첫째 친한 친구에게 성찰문을 쓰세요. 서로 반말하기로 합의한 관계를 근거로 하되, 무시나 속내를 사실로 단정하지 말고 어떻게 해석했는지, 어떤 말에서 그렇게 느꼈는지 각각 써 보세요. 둘째 같은 사건을 공개 모임 독자에게 해요체 또는 공적 문어로 다시 쓰고 제삼자 선생님 높임·전언·미결 책임을 유지하세요. 두 문체의 거리 효과를 구체 문장에 주석합니다. 셋째 두 비평 중 하나를 선택해 근거와 가장 강한 반론, 다른 가능한 읽기를 포함한 짧은 논설문을 씁니다. 감탄·의심·겉행동의 해석마다 구절을 대고, 서술자·인물·비평가를 구별하세요. 번역 A의 과잉 확신을 고치되 인물의 의도를 반대로 단정하지 않습니다. 원문과 대조해 장식적 완곡어 대신 실제 빠진 출처·조건을 고쳐요. 자유 의미·문체 효과는 미채점입니다.",
               "en": "First write a reflection to the close friend. Ground casual style in their agreement, but separate your interpretation and evidence instead of stating disregard or hidden intent as fact. Recast the same event for public readers in polite or formal written style, preserving teacher honorification, hearsay and unresolved responsibility. Annotate specific sentences for changes in interpersonal distance. Third choose one critical reading and write a short argument with evidence, its strongest objection and another possible reading. Cite passages for surprise, suspicion and performed behaviour; distinguish narrator, character and critic. Correct translation A’s added certainty without asserting the opposite intention. Compare sources and repair missing attribution or conditions instead of decorative hedging. Free meaning and stylistic effects remain unscored.",
               "de": "Schreibe zuerst eine Reflexion an die vertraute Person. Begründe vertrauten Stil mit der Vereinbarung, aber trenne eigene Deutung und Belege, statt Missachtung oder verborgene Absicht als Tatsache zu setzen. Formuliere dasselbe Ereignis für öffentliche Leser höflich oder förmlich schriftlich um und erhalte Lehrpersonen-Honorifikation, Hörensagen und offene Verantwortung. Kommentiere konkrete Sätze hinsichtlich veränderter Distanz. Wähle drittens eine kritische Lesart und schreibe eine kurze Argumentation mit Belegen, stärkstem Einwand und anderer möglicher Deutung. Belege Überraschung, Zweifel und gespieltes Verhalten; trenne Erzählinstanz, Figur und Kritik. Korrigiere die zusätzliche Gewissheit in Übersetzung A, ohne die gegenteilige Absicht zu behaupten. Vergleiche Quellen und repariere fehlende Zuschreibung oder Bedingungen statt dekorativer Abschwächung. Inhalt und Stilwirkung bleiben unbewertet."
             }
@@ -3263,7 +3287,7 @@
             "options": [],
             "acceptedAnswers": [],
             "explanation": {
-              "ko": "첫째 친한 친구에게 성찰문을 쓰세요. 서로 반말하기로 합의한 관계를 근거로 하되, 무시나 속내를 사실로 단정하지 말고 당신의 해석과 근거를 나누어요. 둘째 같은 사건을 공개 모임 독자에게 해요체 또는 공적 문어로 다시 쓰고 제삼자 선생님 높임·전언·미결 책임을 유지하세요. 두 문체의 거리 효과를 구체 문장에 주석합니다. 셋째 두 비평 중 하나를 선택해 근거와 가장 강한 반론, 다른 가능한 읽기를 포함한 짧은 논설문을 씁니다. 감탄·의심·겉행동의 해석마다 구절을 대고, 서술자·인물·비평가를 구별하세요. 번역 A의 과잉 확신을 고치되 인물의 의도를 반대로 단정하지 않습니다. 원문과 대조해 장식적 완곡어 대신 실제 빠진 출처·조건을 고쳐요. 자유 의미·문체 효과는 미채점입니다.",
+              "ko": "첫째 친한 친구에게 성찰문을 쓰세요. 서로 반말하기로 합의한 관계를 근거로 하되, 무시나 속내를 사실로 단정하지 말고 어떻게 해석했는지, 어떤 말에서 그렇게 느꼈는지 각각 써 보세요. 둘째 같은 사건을 공개 모임 독자에게 해요체 또는 공적 문어로 다시 쓰고 제삼자 선생님 높임·전언·미결 책임을 유지하세요. 두 문체의 거리 효과를 구체 문장에 주석합니다. 셋째 두 비평 중 하나를 선택해 근거와 가장 강한 반론, 다른 가능한 읽기를 포함한 짧은 논설문을 씁니다. 감탄·의심·겉행동의 해석마다 구절을 대고, 서술자·인물·비평가를 구별하세요. 번역 A의 과잉 확신을 고치되 인물의 의도를 반대로 단정하지 않습니다. 원문과 대조해 장식적 완곡어 대신 실제 빠진 출처·조건을 고쳐요. 자유 의미·문체 효과는 미채점입니다.",
               "en": "First write a reflection to the close friend. Ground casual style in their agreement, but separate your interpretation and evidence instead of stating disregard or hidden intent as fact. Recast the same event for public readers in polite or formal written style, preserving teacher honorification, hearsay and unresolved responsibility. Annotate specific sentences for changes in interpersonal distance. Third choose one critical reading and write a short argument with evidence, its strongest objection and another possible reading. Cite passages for surprise, suspicion and performed behaviour; distinguish narrator, character and critic. Correct translation A’s added certainty without asserting the opposite intention. Compare sources and repair missing attribution or conditions instead of decorative hedging. Free meaning and stylistic effects remain unscored.",
               "de": "Schreibe zuerst eine Reflexion an die vertraute Person. Begründe vertrauten Stil mit der Vereinbarung, aber trenne eigene Deutung und Belege, statt Missachtung oder verborgene Absicht als Tatsache zu setzen. Formuliere dasselbe Ereignis für öffentliche Leser höflich oder förmlich schriftlich um und erhalte Lehrpersonen-Honorifikation, Hörensagen und offene Verantwortung. Kommentiere konkrete Sätze hinsichtlich veränderter Distanz. Wähle drittens eine kritische Lesart und schreibe eine kurze Argumentation mit Belegen, stärkstem Einwand und anderer möglicher Deutung. Belege Überraschung, Zweifel und gespieltes Verhalten; trenne Erzählinstanz, Figur und Kritik. Korrigiere die zusätzliche Gewissheit in Übersetzung A, ohne die gegenteilige Absicht zu behaupten. Vergleiche Quellen und repariere fehlende Zuschreibung oder Bedingungen statt dekorativer Abschwächung. Inhalt und Stilwirkung bleiben unbewertet."
             }
@@ -3280,7 +3304,7 @@
             "options": [],
             "acceptedAnswers": [],
             "explanation": {
-              "ko": "첫째 친한 친구에게 성찰문을 쓰세요. 서로 반말하기로 합의한 관계를 근거로 하되, 무시나 속내를 사실로 단정하지 말고 당신의 해석과 근거를 나누어요. 둘째 같은 사건을 공개 모임 독자에게 해요체 또는 공적 문어로 다시 쓰고 제삼자 선생님 높임·전언·미결 책임을 유지하세요. 두 문체의 거리 효과를 구체 문장에 주석합니다. 셋째 두 비평 중 하나를 선택해 근거와 가장 강한 반론, 다른 가능한 읽기를 포함한 짧은 논설문을 씁니다. 감탄·의심·겉행동의 해석마다 구절을 대고, 서술자·인물·비평가를 구별하세요. 번역 A의 과잉 확신을 고치되 인물의 의도를 반대로 단정하지 않습니다. 원문과 대조해 장식적 완곡어 대신 실제 빠진 출처·조건을 고쳐요. 자유 의미·문체 효과는 미채점입니다.",
+              "ko": "첫째 친한 친구에게 성찰문을 쓰세요. 서로 반말하기로 합의한 관계를 근거로 하되, 무시나 속내를 사실로 단정하지 말고 어떻게 해석했는지, 어떤 말에서 그렇게 느꼈는지 각각 써 보세요. 둘째 같은 사건을 공개 모임 독자에게 해요체 또는 공적 문어로 다시 쓰고 제삼자 선생님 높임·전언·미결 책임을 유지하세요. 두 문체의 거리 효과를 구체 문장에 주석합니다. 셋째 두 비평 중 하나를 선택해 근거와 가장 강한 반론, 다른 가능한 읽기를 포함한 짧은 논설문을 씁니다. 감탄·의심·겉행동의 해석마다 구절을 대고, 서술자·인물·비평가를 구별하세요. 번역 A의 과잉 확신을 고치되 인물의 의도를 반대로 단정하지 않습니다. 원문과 대조해 장식적 완곡어 대신 실제 빠진 출처·조건을 고쳐요. 자유 의미·문체 효과는 미채점입니다.",
               "en": "First write a reflection to the close friend. Ground casual style in their agreement, but separate your interpretation and evidence instead of stating disregard or hidden intent as fact. Recast the same event for public readers in polite or formal written style, preserving teacher honorification, hearsay and unresolved responsibility. Annotate specific sentences for changes in interpersonal distance. Third choose one critical reading and write a short argument with evidence, its strongest objection and another possible reading. Cite passages for surprise, suspicion and performed behaviour; distinguish narrator, character and critic. Correct translation A’s added certainty without asserting the opposite intention. Compare sources and repair missing attribution or conditions instead of decorative hedging. Free meaning and stylistic effects remain unscored.",
               "de": "Schreibe zuerst eine Reflexion an die vertraute Person. Begründe vertrauten Stil mit der Vereinbarung, aber trenne eigene Deutung und Belege, statt Missachtung oder verborgene Absicht als Tatsache zu setzen. Formuliere dasselbe Ereignis für öffentliche Leser höflich oder förmlich schriftlich um und erhalte Lehrpersonen-Honorifikation, Hörensagen und offene Verantwortung. Kommentiere konkrete Sätze hinsichtlich veränderter Distanz. Wähle drittens eine kritische Lesart und schreibe eine kurze Argumentation mit Belegen, stärkstem Einwand und anderer möglicher Deutung. Belege Überraschung, Zweifel und gespieltes Verhalten; trenne Erzählinstanz, Figur und Kritik. Korrigiere die zusätzliche Gewissheit in Übersetzung A, ohne die gegenteilige Absicht zu behaupten. Vergleiche Quellen und repariere fehlende Zuschreibung oder Bedingungen statt dekorativer Abschwächung. Inhalt und Stilwirkung bleiben unbewertet."
             }
@@ -3297,7 +3321,7 @@
             "options": [],
             "acceptedAnswers": [],
             "explanation": {
-              "ko": "첫째 친한 친구에게 성찰문을 쓰세요. 서로 반말하기로 합의한 관계를 근거로 하되, 무시나 속내를 사실로 단정하지 말고 당신의 해석과 근거를 나누어요. 둘째 같은 사건을 공개 모임 독자에게 해요체 또는 공적 문어로 다시 쓰고 제삼자 선생님 높임·전언·미결 책임을 유지하세요. 두 문체의 거리 효과를 구체 문장에 주석합니다. 셋째 두 비평 중 하나를 선택해 근거와 가장 강한 반론, 다른 가능한 읽기를 포함한 짧은 논설문을 씁니다. 감탄·의심·겉행동의 해석마다 구절을 대고, 서술자·인물·비평가를 구별하세요. 번역 A의 과잉 확신을 고치되 인물의 의도를 반대로 단정하지 않습니다. 원문과 대조해 장식적 완곡어 대신 실제 빠진 출처·조건을 고쳐요. 자유 의미·문체 효과는 미채점입니다.",
+              "ko": "첫째 친한 친구에게 성찰문을 쓰세요. 서로 반말하기로 합의한 관계를 근거로 하되, 무시나 속내를 사실로 단정하지 말고 어떻게 해석했는지, 어떤 말에서 그렇게 느꼈는지 각각 써 보세요. 둘째 같은 사건을 공개 모임 독자에게 해요체 또는 공적 문어로 다시 쓰고 제삼자 선생님 높임·전언·미결 책임을 유지하세요. 두 문체의 거리 효과를 구체 문장에 주석합니다. 셋째 두 비평 중 하나를 선택해 근거와 가장 강한 반론, 다른 가능한 읽기를 포함한 짧은 논설문을 씁니다. 감탄·의심·겉행동의 해석마다 구절을 대고, 서술자·인물·비평가를 구별하세요. 번역 A의 과잉 확신을 고치되 인물의 의도를 반대로 단정하지 않습니다. 원문과 대조해 장식적 완곡어 대신 실제 빠진 출처·조건을 고쳐요. 자유 의미·문체 효과는 미채점입니다.",
               "en": "First write a reflection to the close friend. Ground casual style in their agreement, but separate your interpretation and evidence instead of stating disregard or hidden intent as fact. Recast the same event for public readers in polite or formal written style, preserving teacher honorification, hearsay and unresolved responsibility. Annotate specific sentences for changes in interpersonal distance. Third choose one critical reading and write a short argument with evidence, its strongest objection and another possible reading. Cite passages for surprise, suspicion and performed behaviour; distinguish narrator, character and critic. Correct translation A’s added certainty without asserting the opposite intention. Compare sources and repair missing attribution or conditions instead of decorative hedging. Free meaning and stylistic effects remain unscored.",
               "de": "Schreibe zuerst eine Reflexion an die vertraute Person. Begründe vertrauten Stil mit der Vereinbarung, aber trenne eigene Deutung und Belege, statt Missachtung oder verborgene Absicht als Tatsache zu setzen. Formuliere dasselbe Ereignis für öffentliche Leser höflich oder förmlich schriftlich um und erhalte Lehrpersonen-Honorifikation, Hörensagen und offene Verantwortung. Kommentiere konkrete Sätze hinsichtlich veränderter Distanz. Wähle drittens eine kritische Lesart und schreibe eine kurze Argumentation mit Belegen, stärkstem Einwand und anderer möglicher Deutung. Belege Überraschung, Zweifel und gespieltes Verhalten; trenne Erzählinstanz, Figur und Kritik. Korrigiere die zusätzliche Gewissheit in Übersetzung A, ohne die gegenteilige Absicht zu behaupten. Vergleiche Quellen und repariere fehlende Zuschreibung oder Bedingungen statt dekorativer Abschwächung. Inhalt und Stilwirkung bleiben unbewertet."
             }

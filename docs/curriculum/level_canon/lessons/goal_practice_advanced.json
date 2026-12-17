@@ -73,7 +73,7 @@
         "en": "At a music club meeting, explain who the light shines on in each verse. Read aloud a line that stayed with you and distinguish your reading from the songwriter’s comment."
       },
       "sourceKo": "창작곡 〈문턱〉의 두 절\n1절 “떠난 네가 돌아오면 / 문 앞에 불 하나 켜 둘게”\n2절 “돌아오지 않는 날도 / 내 발밑에 불 하나 켜 둘게”\n소피의 감상 노트에는 “같은 불인데 두 번째는 덜 춥게 들렸다”라고 쓰여 있다.\n동네 창작곡 공모전에서 상을 받은 작곡자는 수상 소감에서 “밤길에서 누군가를 기다리던 생각이 났어요”라고 했다.",
-      "modelKo": "작곡자는 누군가를 기다리던 밤을 떠올렸다고 했죠. 제게는 두 번째 절의 ‘내 발밑에’가 오래 남았어요. 문 앞의 불은 돌아올 사람에게 길을 보여 주는데, 발밑의 불은 기다리는 사람도 걸어갈 수 있게 비춰 주잖아요. 기다림을 포기했다기보다 자신도 돌보기 시작한 것 같았어요.",
+      "modelKo": "작곡자는 누군가를 기다리던 밤을 떠올렸다고 했죠. 제게는 두 번째 절의 ‘내 발밑에 불 하나 켜 둘게’가 오래 남았어요. 문 앞의 불은 돌아올 사람에게 길을 보여 주는데, 발밑의 불은 기다리는 사람도 걸어갈 수 있게 비춰 주잖아요. 기다림을 포기했다기보다 자신도 돌보기 시작한 것 같았어요.",
       "feedback": {
         "ko": "두 절을 구체적인 말로 견주었나요? 감상은 달라도 괜찮습니다. 내가 들려준 구절이 내 해석을 뒷받침하는지 확인하세요.",
         "de": "Welche Wörter aus den beiden Strophen stützen deine Deutung? Eine andere Lesart ist möglich, wenn sie sich am Text zeigen lässt.",
@@ -149,9 +149,9 @@
       "kind": "selfCheck",
       "skill": "listening",
       "prompt": {
-        "ko": "두 화자의 말 빠르기와 말투에 귀 기울이세요. 소피가 아쉽다고 한 일과 후회하지 않는 일을 나누고, 크리스티안이 돌아오는 길에 자기 질문을 어떻게 다시 보았는지 쓰세요.",
-        "de": "Achte darauf, wie schnell die beiden sprechen und in welchem Ton. Was bedauert Sophie, und wozu steht sie? Wie beurteilt Christian auf dem Rückweg seine eigene Frage?",
-        "en": "Listen to how fast each person speaks and the tone they use. Distinguish Sophie’s regret from the decision she stands by. How does Christian reconsider his question on the way back?"
+        "ko": "인터뷰와 크리스티안의 마지막 혼잣말을 들으세요. 소피가 아쉽다고 한 일과 후회하지 않는 일을 나누고, 크리스티안이 돌아오는 길에 자기 질문을 어떻게 다시 보았는지 쓰세요.",
+        "de": "Hör das Interview und Christians Rückblick an. Was bedauert Sophie, und wozu steht sie? Wie beurteilt Christian auf dem Rückweg seine eigene Frage?",
+        "en": "Listen to the interview and Christian’s closing reflection. Distinguish Sophie’s regret from the decision she stands by. How does Christian reconsider his question on the way back?"
       },
       "sourceKo": "",
       "modelKo": "소피는 여행할 줄 알았는데 첫 달엔 거의 잠만 잤다고 했다. 크리스티안은 퇴사를 후회하는지 물었지만, 소피는 쉰 결정에는 만족했다. 아쉬운 건 그만두기 전에 일을 나눌 수 있는지 묻지 않은 점이었다. 돌아오는 길에 크리스티안은 퇴사를 후회하는지만 물은 자기 질문이 너무 좁았다고 생각했다.",
@@ -286,9 +286,9 @@
       "kind": "selfCheck",
       "skill": "listening",
       "prompt": {
-        "ko": "시사 대담을 가정한 두 발언을 듣고, 호칭을 바꾼 뒤 나타난 변화와 그 원인이라는 주장을 구별하세요. 호칭 때문에 권한까지 분산됐다는 해석을 검증하려면 누구의 어떤 행동을 더 관찰해야 하나요?",
-        "de": "Hör die beiden Beiträge in einem nachgestellten gesellschaftspolitischen Gespräch. Trenne eine beobachtete Veränderung von einer Behauptung über ihre Ursache. Wessen Verhalten müsstest du beobachten, um zu prüfen, ob die neue Anrede Entscheidungsbefugnisse verschoben hat?",
-        "en": "Listen to the two speakers in a simulated current affairs discussion. Distinguish an observed change from a claim about its cause. Whose actions would you need to observe to test whether new forms of address shifted decision-making power?"
+        "ko": "시사 대담을 가정한 두 발언을 듣고, 호칭을 바꾼 뒤 나타난 변화와 그 원인이라는 주장을 구별하세요. 호칭 때문에 권한까지 분산됐는지 검증하려면, 호칭이 바뀌기 전후에 누구의 어떤 행동을 비교해야 하나요?",
+        "de": "Hör die beiden Beiträge in einem nachgestellten gesellschaftspolitischen Gespräch. Trenne eine beobachtete Veränderung von einer Behauptung über ihre Ursache. Wessen Verhalten würdest du vor und nach der Änderung der Anrede vergleichen? Auf welche konkreten Handlungen würdest du achten, um eine Verschiebung der Entscheidungsbefugnisse zu prüfen?",
+        "en": "Listen to the two speakers in a simulated current affairs discussion. Distinguish an observed change from a claim about its cause. To test whether the change in how people were addressed shifted decision-making power, whose behavior would you compare before and after the change, and what specific actions would you look for?"
       },
       "sourceKo": "",
       "modelKo": "아린은 이름 뒤에 님을 붙이면서 이견을 낸 경험을 이야기하지만 그전에는 아무도 반대하지 못했다는 뜻은 아니다. 현우에 따르면 최종안은 여전히 자신의 확인을 거친다. 호칭이 권한을 바꾸었다고 보려면 변경 전후에 누가 수정을 제안했고 누구의 판단으로 제안이 채택되었는지 비교해야 한다. 다른 운영 방식도 함께 바뀌었는지 살펴야 한다.",

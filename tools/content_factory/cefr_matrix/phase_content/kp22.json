@@ -877,75 +877,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-을 테다 문장 만들기",
-        "en": "-을 테다: write a sentence",
-        "de": "-을 테다: einen Satz bilden"
+        "ko": "-을 테다 · 오늘 쓰는 말로 바꾸기",
+        "en": "-을 테다 · Rephrase in modern Korean",
+        "de": "-을 테다 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "화자가 강한 의지를 나타내는 용례예요. 독백의 -을 테다를 상대에게 명령하거나 기관이 보증한 사실로 읽지 않아요.",
-        "en": "Here the speaker expresses firm personal resolve. A monologic -을 테다 is neither a command to others nor an institutional guarantee.",
-        "de": "Hier drückt die sprechende Person einen festen eigenen Entschluss aus. Das monologische -을 테다 ist weder Befehl noch institutionelle Garantie."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "나는 이번에는 끝까지 확인할 테다."
+        "이번엔 내가 끝까지 확인할 거야."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "독백의 개인 결심 / 나는 이번에는 끝까지 확인하다 / -을 테다",
+        "sourceKo": "비교할 표현: “나는 이번에는 끝까지 확인할 테다.”\n독백에 담긴 자신의 결심을 친한 친구에게 반말로 알려 주세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "나는 이번에는 끝까지 확인할 테다."
+              "이번엔 내가 끝까지 확인할 거야.",
+              "이번에는 내가 끝까지 확인할게."
             ],
             "rejectedAnswers": [
-              "기관이 결과를 보증했다."
+              "이번엔 네가 끝까지 확인해야 해."
             ],
             "explanation": {
-              "ko": "예: 나는 이번에는 끝까지 확인할 테다. 의미가 다른 예: 기관이 결과를 보증했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 나는 이번에는 끝까지 확인할 테다. Meaning or register error: 기관이 결과를 보증했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 나는 이번에는 끝까지 확인할 테다. Fehler bei Bedeutung oder Register: 기관이 결과를 보증했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “이번엔 내가 끝까지 확인할 거야.”",
+              "en": "One possible answer is “이번엔 내가 끝까지 확인할 거야.”",
+              "de": "Eine mögliche Antwort lautet „이번엔 내가 끝까지 확인할 거야.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "독백의 개인 결심 / 나는 누락된 기록을 다시 찾다 / -을 테다",
+        "sourceKo": "비교할 표현: “나는 누락된 기록을 다시 찾을 테다.”\n독백에 담긴 자신의 결심을 친한 친구에게 반말로 알려 주세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "나는 누락된 기록을 다시 찾을 테다."
+              "빠진 기록은 내가 다시 찾을 거야.",
+              "빠진 기록은 내가 다시 찾아볼게."
             ],
             "rejectedAnswers": [
-              "기관이 모든 기록의 발견을 보증했다."
+              "빠진 기록은 네가 찾아야 해."
             ],
             "explanation": {
-              "ko": "예: 나는 누락된 기록을 다시 찾을 테다. 의미가 다른 예: 기관이 모든 기록의 발견을 보증했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 나는 누락된 기록을 다시 찾을 테다. Meaning or register error: 기관이 모든 기록의 발견을 보증했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 나는 누락된 기록을 다시 찾을 테다. Fehler bei Bedeutung oder Register: 기관이 모든 기록의 발견을 보증했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “빠진 기록은 내가 다시 찾을 거야.”",
+              "en": "One possible answer is “빠진 기록은 내가 다시 찾을 거야.”",
+              "de": "Eine mögliche Antwort lautet „빠진 기록은 내가 다시 찾을 거야.“"
             }
           }
         ]
@@ -961,75 +963,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-을 테면 문장 만들기",
-        "en": "-을 테면: write a sentence",
-        "de": "-을 테면: einen Satz bilden"
+        "ko": "-을 테면 · 오늘 쓰는 말로 바꾸기",
+        "en": "-을 테면 · Rephrase in modern Korean",
+        "de": "-을 테면 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "상대의 의지를 조건으로 행동을 제시해요. 도전·맞섬으로 들릴 수 있어 공손한 협의에서는 의향을 확인하는 표현으로 고쳐 말해요. 조건절 자체를 강제 명령으로 읽지 않아요.",
-        "en": "Make the other person’s intention a condition. This can sound challenging; in polite negotiation recast it as an intention check. The conditional itself is not compulsory action.",
-        "de": "Mache die Absicht des Gegenübers zur Bedingung. Das kann herausfordernd klingen; formuliere in höflicher Abstimmung eine Nachfrage zur Absicht. Der Bedingungssatz allein erzwingt keine Handlung."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "질문할 테면 먼저 자료를 읽어 보세요."
+        "질문하고 싶으시면 먼저 자료를 읽어 보세요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "질문은 선택 / 질문할 의향이 있다면 / 먼저 자료 읽어 보기 / -을 테면, -(으)세요",
+        "sourceKo": "비교할 표현: “질문할 테면 먼저 자료를 읽어 보세요.”\n극중 인물이 내건 조건을 오늘 처음 만난 참가자에게 해요체로 안내하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "질문할 테면 먼저 자료를 읽어 보세요."
+              "질문하고 싶으시면 먼저 자료를 읽어 보세요.",
+              "질문하시려면 자료부터 읽어 주세요."
             ],
             "rejectedAnswers": [
-              "질문을 반드시 하세요."
+              "질문은 꼭 하셔야 해요."
             ],
             "explanation": {
-              "ko": "예: 질문할 테면 먼저 자료를 읽어 보세요. 의미가 다른 예: 질문을 반드시 하세요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 질문할 테면 먼저 자료를 읽어 보세요. Meaning or register error: 질문을 반드시 하세요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 질문할 테면 먼저 자료를 읽어 보세요. Fehler bei Bedeutung oder Register: 질문을 반드시 하세요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “질문하고 싶으시면 먼저 자료를 읽어 보세요.”",
+              "en": "One possible answer is “질문하고 싶으시면 먼저 자료를 읽어 보세요.”",
+              "de": "Eine mögliche Antwort lautet „질문하고 싶으시면 먼저 자료를 읽어 보세요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "참여는 선택 / 참여 의향이 있다면 / 일정 먼저 확인 / -을 테면, -(으)세요",
+        "sourceKo": "비교할 표현: “참여할 테면 일정을 먼저 확인하세요.”\n극중 인물이 내건 조건을 오늘 처음 만난 참가자에게 해요체로 안내하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "참여할 테면 일정을 먼저 확인하세요."
+              "참여하고 싶으시면 먼저 일정을 확인해 주세요.",
+              "참여하시려면 일정부터 확인해 주세요."
             ],
             "rejectedAnswers": [
-              "반드시 참여하세요."
+              "일정을 확인하면 꼭 참여하셔야 해요."
             ],
             "explanation": {
-              "ko": "예: 참여할 테면 일정을 먼저 확인하세요. 의미가 다른 예: 반드시 참여하세요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 참여할 테면 일정을 먼저 확인하세요. Meaning or register error: 반드시 참여하세요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 참여할 테면 일정을 먼저 확인하세요. Fehler bei Bedeutung oder Register: 반드시 참여하세요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “참여하고 싶으시면 먼저 일정을 확인해 주세요.”",
+              "en": "One possible answer is “참여하고 싶으시면 먼저 일정을 확인해 주세요.”",
+              "de": "Eine mögliche Antwort lautet „참여하고 싶으시면 먼저 일정을 확인해 주세요.“"
             }
           }
         ]
@@ -1045,7 +1049,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-을 테지만 문장 만들기",
@@ -1077,7 +1081,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "비용은 늘어날 테지만 접근성 개선도 검토해야 합니다."
+              "비용은 늘어날 테지만 접근성 개선도 검토해야 합니다.",
+              "비용이 늘어날 테지만 접근성 개선도 검토해야 합니다."
             ],
             "rejectedAnswers": [
               "비용 증가액은 이미 확정되었습니다."
@@ -1105,7 +1110,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "질문이 많을 테지만 답변 시간을 마련하겠습니다."
+              "질문이 많을 테지만 답변 시간을 마련하겠습니다.",
+              "질문이 많을 테지만 답변할 시간을 마련하겠습니다."
             ],
             "rejectedAnswers": [
               "질문 수를 이미 집계했습니다."
@@ -1129,7 +1135,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-기 나름이다 문장 만들기",
@@ -1161,7 +1167,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "같은 자료도 해석하기 나름입니다."
+              "같은 자료도 해석하기 나름입니다.",
+              "같은 자료라도 해석하기 나름입니다."
             ],
             "rejectedAnswers": [
               "같은 자료는 해석 방식과 무관하게 뜻이 같습니다."
@@ -1189,7 +1196,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "참여 기회는 일정을 조정하기 나름이에요."
+              "참여 기회는 일정을 조정하기 나름이에요.",
+              "참여할 기회는 일정을 조정하기 나름이에요."
             ],
             "rejectedAnswers": [
               "일정을 바꿔도 참여 기회는 항상 같아요."
@@ -1213,7 +1221,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-기에 따라 문장 만들기",
@@ -1245,7 +1253,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "같은 상황도 생각하기에 따라 다르게 보입니다."
+              "같은 상황도 생각하기에 따라 다르게 보입니다.",
+              "같은 상황도 어떻게 생각하기에 따라 다르게 보입니다."
             ],
             "rejectedAnswers": [
               "같은 상황은 생각하는 방식과 무관하게 같게 보입니다."
@@ -1273,7 +1282,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "같은 제도도 운영하기에 따라 효과가 달라질 수 있어요."
+              "같은 제도도 운영하기에 따라 효과가 달라질 수 있어요.",
+              "같은 제도도 어떻게 운영하기에 따라 효과가 달라질 수 있어요."
             ],
             "rejectedAnswers": [
               "운영 방식과 무관하게 효과가 확정돼요."
@@ -1297,7 +1307,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-은 나머지 문장 만들기",
@@ -1329,7 +1339,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "너무 서두른 나머지 중요한 항목을 빠뜨렸어요."
+              "너무 서두른 나머지 중요한 항목을 빠뜨렸어요.",
+              "너무 서두른 나머지 중요한 항목을 빼먹었어요."
             ],
             "rejectedAnswers": [
               "남은 항목의 수를 셌어요."
@@ -1357,7 +1368,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "너무 걱정한 나머지 확인 전부터 결론을 내렸어요."
+              "너무 걱정한 나머지 확인 전부터 결론을 내렸어요.",
+              "너무 걱정한 나머지 확인하기 전부터 결론을 내렸어요."
             ],
             "rejectedAnswers": [
               "확인을 모두 마친 뒤 결론을 내렸어요."
@@ -1381,7 +1393,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는 이상 문장 만들기",
@@ -1413,7 +1425,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "자료를 공개한 이상 질문에도 답해야 합니다."
+              "자료를 공개한 이상 질문에도 답해야 합니다.",
+              "이미 자료를 공개한 이상 질문에도 답해야 합니다."
             ],
             "rejectedAnswers": [
               "공개하지 않은 모든 자료를 공개해야 합니다."
@@ -1441,7 +1454,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "시범 운영에 참여하는 이상 기록을 남겨야 합니다."
+              "시범 운영에 참여하는 이상 기록을 남겨야 합니다.",
+              "시범 운영에 참여하는 이상 기록도 남겨야 합니다."
             ],
             "rejectedAnswers": [
               "시범 운영 불참자도 기록을 남겨야 합니다."
@@ -1465,7 +1479,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-다가는 문장 만들기",
@@ -1497,7 +1511,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이렇게 미루다가는 기한을 놓치겠어요."
+              "이렇게 미루다가는 기한을 놓치겠어요.",
+              "이렇게 계속 미루다가는 기한을 놓치겠어요."
             ],
             "rejectedAnswers": [
               "기한을 이미 놓쳤어요."
@@ -1525,7 +1540,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "확인 없이 계속 배포하다가는 오류가 퍼지겠어요."
+              "확인 없이 계속 배포하다가는 오류가 퍼지겠어요.",
+              "확인도 없이 계속 배포하다가는 오류가 퍼지겠어요."
             ],
             "rejectedAnswers": [
               "제가 오류를 퍼뜨리겠어요."
@@ -1549,7 +1565,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-으면 몰라도 문장 만들기",
@@ -1581,7 +1597,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "추가 근거가 있으면 몰라도 지금은 단정하기 어렵습니다."
+              "추가 근거가 있으면 몰라도 지금은 단정하기 어렵습니다.",
+              "추가 근거가 있으면 몰라도 지금 단정하기는 어렵습니다."
             ],
             "rejectedAnswers": [
               "추가 근거가 이미 있어서 단정할 수 있습니다."
@@ -1609,7 +1626,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "예산 승인이 있으면 몰라도 지금은 확대를 약속할 수 없어요."
+              "예산 승인이 있으면 몰라도 지금은 확대를 약속할 수 없어요.",
+              "예산 승인이 있으면 몰라도 지금 확대를 약속하기는 어려워요."
             ],
             "rejectedAnswers": [
               "예산 승인과 무관하게 확대를 보증해요."

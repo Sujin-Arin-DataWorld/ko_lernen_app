@@ -625,6 +625,9 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
     final lang = Localizations.localeOf(context).languageCode;
     final item = _round[_idx];
     final options = item.options(_roundId * 100 + _idx);
+    final instruction = _workbook
+        ? t.courseClozeMeaningInstruction
+        : t.clozeInstruction;
     final revealed = _picked != null;
     final promptCard = ClozePromptCard(
       item: item,
@@ -659,55 +662,72 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
       eyebrow:
           '${_idx + 1} / ${_round.length} · ${t.quizScore(_score, _round.length)}',
       actions: const [TtsSpeedAction()],
-      child: SoriAdaptiveStudyBody(
-        minHeight: 520,
-        child: focusedTallWindow
-            ? Column(
+      child: _workbook
+          ? SingleChildScrollView(
+              child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  if (widget.items == null) _levelChrome(t, presentation),
-                  Expanded(
-                    child: Center(
-                      child: SingleChildScrollView(
-                        child: Column(
-                          key: const ValueKey('cloze-focus-group'),
-                          crossAxisAlignment: CrossAxisAlignment.stretch,
-                          children: [
-                            Text(
-                              t.clozeInstruction,
-                              style: SoriTextTheme.of(context).meta
-                                  .copyWith(color: s.textMuted),
-                            ),
-                            const SizedBox(height: Spacing.md),
-                            prompt,
-                            const SizedBox(height: Spacing.xl),
-                            SizedBox(height: 256, child: choices),
-                          ],
-                        ),
-                      ),
-                    ),
-                  ),
-                ],
-              )
-            : Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  if (widget.items == null) _levelChrome(t, presentation),
                   Text(
-                    t.clozeInstruction,
+                    instruction,
                     style: SoriTextTheme.of(context).meta
                         .copyWith(color: s.textMuted),
                   ),
                   const SizedBox(height: Spacing.md),
-                  Flexible(
-                    flex: 3,
-                    child: SingleChildScrollView(child: prompt),
-                  ),
-                  const SizedBox(height: Spacing.xl),
-                  Expanded(flex: 4, child: choices),
+                  prompt,
+                  const SizedBox(height: Spacing.md),
+                  choices,
                 ],
               ),
-      ),
+            )
+          : SoriAdaptiveStudyBody(
+              minHeight: 520,
+              child: focusedTallWindow
+                  ? Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        if (widget.items == null) _levelChrome(t, presentation),
+                        Expanded(
+                          child: Center(
+                            child: SingleChildScrollView(
+                              child: Column(
+                                key: const ValueKey('cloze-focus-group'),
+                                crossAxisAlignment: CrossAxisAlignment.stretch,
+                                children: [
+                                  Text(
+                                    instruction,
+                                    style: SoriTextTheme.of(context).meta
+                                        .copyWith(color: s.textMuted),
+                                  ),
+                                  const SizedBox(height: Spacing.md),
+                                  prompt,
+                                  const SizedBox(height: Spacing.xl),
+                                  SizedBox(height: 256, child: choices),
+                                ],
+                              ),
+                            ),
+                          ),
+                        ),
+                      ],
+                    )
+                  : Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        if (widget.items == null) _levelChrome(t, presentation),
+                        Text(
+                          instruction,
+                          style: SoriTextTheme.of(context).meta
+                              .copyWith(color: s.textMuted),
+                        ),
+                        const SizedBox(height: Spacing.md),
+                        Flexible(
+                          flex: 3,
+                          child: SingleChildScrollView(child: prompt),
+                        ),
+                        const SizedBox(height: Spacing.xl),
+                        Expanded(flex: 4, child: choices),
+                      ],
+                    ),
+            ),
     );
   }
 

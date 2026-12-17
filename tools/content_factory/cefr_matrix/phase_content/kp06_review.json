@@ -107,16 +107,16 @@
     },
     {
       "taskId": "KP06:grammar:09",
-      "sha256": "3d385f494d90c3b1c17490bcc2a1c3b993aa1d9db23eef46b1a2913f17c76984",
+      "sha256": "2041e663091a5708916760b7cf3a7431d4a19e44cd1cdb161a4a3f7ebb5116e1",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO contextual meaning and EN/DE guidance checked: elapsed time since start, not uninterrupted performance. Separate practice/evaluation; recognition only. Astra holdout review: study examples now contain only this task’s already-reviewed practice source; assessment text and key, KO/EN/DE teaching and rubric are unchanged. Content revision advanced; prior evidence remains history."
+      "note": "KO contextual meaning and EN/DE guidance checked: elapsed time since start, not uninterrupted performance. Separate practice/evaluation; recognition only. Astra holdout review: study examples now contain only this task’s already-reviewed practice source; assessment text and key, KO/EN/DE teaching and rubric are unchanged. Content revision advanced; prior evidence remains history. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP06:grammar:10",
@@ -341,16 +341,16 @@
     },
     {
       "taskId": "KP06:production:05",
-      "sha256": "dfe07a82614e8646855b15f0ca82de495d93a24e53c52485ed9a2f1418f010ca",
+      "sha256": "8f6505dd154c7cb2b7afb4593b8b04a690a35d0f650f85615a00959a9bc03517",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: activity object, not person object. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: activity object, not person object. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP06:production:06",
@@ -393,16 +393,16 @@
     },
     {
       "taskId": "KP06:production:09",
-      "sha256": "243cc8184878e77bebb18563cd54ce5cdd1f824e4b6547d3d6e2ed90ddca708d",
+      "sha256": "128d3584efbe6ca885b537737c76f208cf292407ff23385fda7591632835268e",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: elapsed time since event, not time spent performing it. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: elapsed time since event, not time spent performing it. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP06:production:10",
@@ -419,29 +419,29 @@
     },
     {
       "taskId": "KP06:production:11",
-      "sha256": "75d63f811b2aa36ac2e94337b8a234ab7ad5d6a172b18ecb39b360bde4036eab",
+      "sha256": "3e81908d112b7695e8f7a4c6e17f60d7b0712f914e769e5b81a6204bda2814d0",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: trying an action, not watching another act. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: trying an action, not watching another act. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP06:production:12",
-      "sha256": "c55c2c6071cffea72d812687134f31b87bc4c20a298a7c26b4677e023e52c328",
+      "sha256": "036a5ba768b5ddac4a3057db50ee510b3bd09b14633d659a09c2e41e81599d38",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: same-subject concurrency, not sequence. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: same-subject concurrency, not sequence. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP06:production:13",

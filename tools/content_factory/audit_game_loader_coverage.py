@@ -271,7 +271,12 @@ class LoaderCoverageAudit:
             for level in LEVELS
         }
         kkeunmari_words = _read_json(self._asset("kkeunmari_pool.json"))["words"]
-        kkeunmari_counts = Counter(_level(item.get("level")) for item in kkeunmari_words)
+        nouns = set(_read_json(self._asset("kkeunmari_nouns.json"))["words"])
+        kkeunmari_counts = Counter(
+            _level(item["level"]) for item in kkeunmari_words
+            if (word := item["word"]) in nouns and len(word) >= 2
+            and word[0] == item["first"] and word[-1] == item["last"]
+        )
         kkeunmari_visible = {
             learner_level: sum(
                 kkeunmari_counts[candidate]

@@ -5036,13 +5036,42 @@
       "recordId": "KP28:grammar:07",
       "jsonPointer": "/tasks/6/practice/sourceKo",
       "sourceLevel": "C2",
-      "quote": "직접 가 보니 그곳은 조용하던가요? 저는 가 보지 않았어요.",
-      "contextSha256": "e0a6022d9a5e68a68438d881734544073c5f456ed81933c5e382c654d1a186cb",
+      "quote": "직접 가 보니 그곳은 조용하던가요?",
+      "contextSha256": "50844e67799607431b04fb4655d8a0576cd81baab60fcc801f56e2200e641e38",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "직접 방문한 상대의 경험을 묻고 질문자는 방문하지 않았음을 명시한다. 신규 Phase 자료의 수용 용례이며 기존 콘텐츠 재사용이나 산출 숙달 근거로 소급하지 않는다."
+      "rationaleKo": "직접 방문한 상대의 경험을 묻고 질문자는 방문하지 않았음을 명시한다. 신규 Phase 자료의 수용 용례이며 기존 콘텐츠 재사용이나 산출 숙달 근거로 소급하지 않는다.",
+      "originalReview": {
+        "phaseId": "KP28",
+        "grammarKey": "G6:-던가1",
+        "sourcePath": "tools/content_factory/cefr_matrix/phase_content/kp28.json",
+        "recordId": "KP28:grammar:07",
+        "jsonPointer": "/tasks/6/practice/sourceKo",
+        "sourceLevel": "C2",
+        "quote": "직접 가 보니 그곳은 조용하던가요? 저는 가 보지 않았어요.",
+        "contextSha256": "e0a6022d9a5e68a68438d881734544073c5f456ed81933c5e382c654d1a186cb",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "직접 방문한 상대의 경험을 묻고 질문자는 방문하지 않았음을 명시한다. 신규 Phase 자료의 수용 용례이며 기존 콘텐츠 재사용이나 산출 숙달 근거로 소급하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Codex",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-03",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "e0a6022d9a5e68a68438d881734544073c5f456ed81933c5e382c654d1a186cb",
+        "originalReviewSha256": "78ae982118d156ac164f4ef14177878a5e7cdc929617e2bd3b3a61731117f887",
+        "contextSha256": "50844e67799607431b04fb4655d8a0576cd81baab60fcc801f56e2200e641e38",
+        "quote": "직접 가 보니 그곳은 조용하던가요?"
+      }
     },
     {
       "phaseId": "KP28",
@@ -5066,13 +5095,42 @@
       "recordId": "KP28:grammar:09",
       "jsonPointer": "/tasks/8/practice/sourceKo",
       "sourceLevel": "C2",
-      "quote": "[반말에 합의한 친구] 그 사람이 어제 뭐라고 하던?",
-      "contextSha256": "edee3c0486c234c117736d5543a806ebfc96fcd26ad4a0f9d3ab297802d30080",
+      "quote": "[작품 속 대사] 그 사람이 어제 뭐라고 하던?",
+      "contextSha256": "8d47d5fe82272089511952c134c14617b6af948cac99777e06d70c23d83fbc50",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "상대가 들은 과거 발언을 친밀한 종결 질문으로 되묻는다. 신규 Phase 자료의 수용 용례이며 기존 콘텐츠 재사용이나 산출 숙달 근거로 소급하지 않는다."
+      "rationaleKo": "문장 끝의 -던은 인물에게 과거의 경험을 묻는다. 오늘의 독자에게 제시하는 것은 작품 대사의 의미를 구별하는 수용 과제다.",
+      "originalReview": {
+        "phaseId": "KP28",
+        "grammarKey": "G6:-던2",
+        "sourcePath": "tools/content_factory/cefr_matrix/phase_content/kp28.json",
+        "recordId": "KP28:grammar:09",
+        "jsonPointer": "/tasks/8/practice/sourceKo",
+        "sourceLevel": "C2",
+        "quote": "[반말에 합의한 친구] 그 사람이 어제 뭐라고 하던?",
+        "contextSha256": "edee3c0486c234c117736d5543a806ebfc96fcd26ad4a0f9d3ab297802d30080",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "상대가 들은 과거 발언을 친밀한 종결 질문으로 되묻는다. 신규 Phase 자료의 수용 용례이며 기존 콘텐츠 재사용이나 산출 숙달 근거로 소급하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Codex",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-03",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "edee3c0486c234c117736d5543a806ebfc96fcd26ad4a0f9d3ab297802d30080",
+        "contextSha256": "8d47d5fe82272089511952c134c14617b6af948cac99777e06d70c23d83fbc50",
+        "quote": "[작품 속 대사] 그 사람이 어제 뭐라고 하던?",
+        "originalReviewSha256": "f2265f63f7d98ca30e4048648180de1e8bc834f6bf4aba6c84bdbbabc90cdbf9"
+      }
     },
     {
       "phaseId": "KP28",
@@ -5261,13 +5319,42 @@
       "recordId": "KP30:grammar:01",
       "jsonPointer": "/tasks/0/practice/sourceKo",
       "sourceLevel": "C2",
-      "quote": "[반말 합의 친구] 소식을 듣거들랑 나에게도 알려 줘.",
-      "contextSha256": "7dc41ba4198a4fe28856a51a05fc945fadd30cd5e3bead2a27e43b338da488ee",
+      "quote": "[작품 속 대사] 소식을 듣거들랑 나에게도 알려 줘.",
+      "contextSha256": "4ce52dde32bc553b1f61826a8fe97fc91972617ff2211e7611145a15d145a877",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "소식을 들을 경우라는 조건과 알림 부탁이다. 신규 Phase 자료의 수용 용례이며 기존 콘텐츠 재사용이나 산출 숙달 근거로 소급하지 않는다."
+      "rationaleKo": "작품 대사 속 조건을 읽고 이미 일어난 사건과 구별하는 수용 과제다.",
+      "originalReview": {
+        "phaseId": "KP30",
+        "grammarKey": "G6:-거들랑1",
+        "sourcePath": "tools/content_factory/cefr_matrix/phase_content/kp30.json",
+        "recordId": "KP30:grammar:01",
+        "jsonPointer": "/tasks/0/practice/sourceKo",
+        "sourceLevel": "C2",
+        "quote": "[반말 합의 친구] 소식을 듣거들랑 나에게도 알려 줘.",
+        "contextSha256": "7dc41ba4198a4fe28856a51a05fc945fadd30cd5e3bead2a27e43b338da488ee",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "소식을 들을 경우라는 조건과 알림 부탁이다. 신규 Phase 자료의 수용 용례이며 기존 콘텐츠 재사용이나 산출 숙달 근거로 소급하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Codex",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-03",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "7dc41ba4198a4fe28856a51a05fc945fadd30cd5e3bead2a27e43b338da488ee",
+        "contextSha256": "4ce52dde32bc553b1f61826a8fe97fc91972617ff2211e7611145a15d145a877",
+        "quote": "[작품 속 대사] 소식을 듣거들랑 나에게도 알려 줘.",
+        "originalReviewSha256": "079336b129ef2e713510d7127bfd771096fea52b5e8bf3d82dd04ca8cfe89936"
+      }
     },
     {
       "phaseId": "KP30",
@@ -5276,13 +5363,42 @@
       "recordId": "KP30:grammar:02",
       "jsonPointer": "/tasks/1/practice/sourceKo",
       "sourceLevel": "C2",
-      "quote": "[반말 합의 친구] 나도 그 사정은 잘 알거들랑. 어제 직접 들었어.",
-      "contextSha256": "e1db670a98874bb5181c37f609dfde3ba618a389de264b93edc1e3d7240a5085",
+      "quote": "[작품 속 대사] 나도 그 사정은 잘 알거들랑. 어제 직접 들었어.",
+      "contextSha256": "a6d9dc948a12e25cf0f7e62e5269576cd0e7dfb6ffa242b48170b35c34509368",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "종결형으로 이미 아는 배경과 직접 들은 근거를 보탠다. 신규 Phase 자료의 수용 용례이며 기존 콘텐츠 재사용이나 산출 숙달 근거로 소급하지 않는다."
+      "rationaleKo": "작품 인물이 알고 있는 배경을 덧붙이는 종결 표현을 읽는 과제다.",
+      "originalReview": {
+        "phaseId": "KP30",
+        "grammarKey": "G6:-거들랑2",
+        "sourcePath": "tools/content_factory/cefr_matrix/phase_content/kp30.json",
+        "recordId": "KP30:grammar:02",
+        "jsonPointer": "/tasks/1/practice/sourceKo",
+        "sourceLevel": "C2",
+        "quote": "[반말 합의 친구] 나도 그 사정은 잘 알거들랑. 어제 직접 들었어.",
+        "contextSha256": "e1db670a98874bb5181c37f609dfde3ba618a389de264b93edc1e3d7240a5085",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "종결형으로 이미 아는 배경과 직접 들은 근거를 보탠다. 신규 Phase 자료의 수용 용례이며 기존 콘텐츠 재사용이나 산출 숙달 근거로 소급하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Codex",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-03",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "e1db670a98874bb5181c37f609dfde3ba618a389de264b93edc1e3d7240a5085",
+        "contextSha256": "a6d9dc948a12e25cf0f7e62e5269576cd0e7dfb6ffa242b48170b35c34509368",
+        "quote": "[작품 속 대사] 나도 그 사정은 잘 알거들랑. 어제 직접 들었어.",
+        "originalReviewSha256": "63591385e5212fa15b863300b2fe842bda629aa0c3c5d513276728a0c4bcc3f8"
+      }
     },
     {
       "phaseId": "KP30",

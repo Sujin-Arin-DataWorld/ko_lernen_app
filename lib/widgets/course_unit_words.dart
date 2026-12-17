@@ -67,7 +67,11 @@ class CourseUnitWords extends StatelessWidget {
                   audioVoice: word.voice,
                 ),
               ),
-            if (showGames)
+            if (showGames) ...[
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: Spacing.md),
+                child: Text(t.courseUnitWordGameScope),
+              ),
               Wrap(
                 alignment: WrapAlignment.center,
                 spacing: Spacing.sm,
@@ -100,6 +104,7 @@ class CourseUnitWords extends StatelessWidget {
                   ...courseWordPuzzleButtons(context, unitId, words),
                 ],
               ),
+            ],
           ],
         );
       },

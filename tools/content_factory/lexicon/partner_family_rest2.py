@@ -48,7 +48,7 @@ REST2_PACKS = [
         ("안부 전화", "Ankunftsanruf", "safe-arrival call", "Nomen", "서울 도착하자마자 안부 전화를 드렸어요.", "Kaum in Seoul, rief ich an, dass wir gut angekommen sind.", "As soon as we reached Seoul I made the safe-arrival call."),
     ]),
     _pack("partner_banmal_switch", "A2", A2_UNIT, A2_CON, "plum", "반말과 존댓말 사이", "Zwischen Banmal und Höflichkeit", "Between casual and honorific speech", [
-        ("반말 전환", "Wechsel ins Vertraute", "switch to casual speech", "Nomen", "반말 전환은 동생이 먼저 하자고 했어요.", "Den Wechsel ins Vertraute schlug das jüngere Geschwister zuerst vor.", "The younger sibling suggested the switch to casual speech first."),
+        ("반말 전환", "Wechsel ins Vertraute", "switch to casual speech", "Nomen", "동생이 먼저 '우리 말 놓자'고 해서 반말 전환이 자연스러웠어요.", "Mein jüngeres Geschwister hat zuerst vorgeschlagen, dass wir uns duzen. Dadurch war der Wechsel ganz natürlich.", "My younger sibling suggested first that we drop the formalities, so switching to casual speech felt natural."),
         ("존댓말 유지", "Höflichkeit beibehalten", "keeping honorifics", "Ausdruck", "부모님 앞에서는 존댓말 유지를 약속했어요.", "Vor den Eltern versprach ich, die Höflichkeit beizubehalten.", "In front of the parents I promised to keep honorifics."),
         ("말실수", "Versprecher", "speech slip", "Nomen", "말실수로 형이라고 해서 현우가 눈을 커졌어요.", "Durch einen Versprecher sagte ich hyeong, und Hyunwoos Augen wurden groß.", "I slipped and said hyeong, and Hyunwoo's eyes went wide."),
         ("호칭 연습", "Anredeübung", "address-term practice", "Nomen", "호칭 연습을 차에 타기 전에 세 번 했어요.", "Die Anrede übte ich dreimal vor der Autofahrt.", "I practiced the address terms three times before the car ride."),
@@ -59,6 +59,6 @@ REST2_PACKS = [
         ("서로 존댓말", "gegenseitige Höflichkeit", "mutual honorifics", "Nomen", "처음엔 서로 존댓말로 시작해 마음이 놓였어요.", "Am Anfang half gegenseitige Höflichkeit, ich war erleichtert.", "Starting with mutual honorifics made me feel safer."),
         ("말투 맞추기", "den Ton anpassen", "matching speech style", "Ausdruck", "말투 맞추기는 현우가 눈짓으로 도와줬어요.", "Hyunwoo half mit einem Blick, den Ton anzupassen.", "Hyunwoo helped me match the speech style with a look."),
         ("존댓말 실수", "Höflichkeitsfehler", "honorific mistake", "Nomen", "존댓말 실수를 사과하니 아버지가 괜찮다고 하셨어요.", "Nach der Entschuldigung für den Höflichkeitsfehler sagte der Vater, es sei in Ordnung.", "When I apologized for the honorific mistake, father said it was fine."),
-        ("반말 연습", "Banmal-Übung", "casual-speech practice", "Nomen", "반말 연습은 주차장에서만 하기로 했어요.", "Banmal übten wir nur auf dem Parkplatz.", "We agreed to practice casual speech only in the parking lot."),
+        ("반말 연습", "Banmal-Übung", "casual-speech practice", "Nomen", "말 놓는 게 아직 어색해서 친구랑 반말 연습을 하고 있어요.", "Das Duzen fühlt sich noch ungewohnt an, deshalb übe ich mit Freunden, locker zu sprechen.", "Talking casually still feels awkward, so I'm practicing banmal with a friend."),
     ]),
 ]

@@ -355,7 +355,7 @@
     {
       "id": "cluster_a1_05_numbers_time_v1",
       "level": "a1",
-      "revision": 10,
+      "revision": 11,
       "sourceSeedIds": [
         "seed_vocab_pack_a1_numbers_1_v1",
         "seed_vocab_pack_a1_numbers_2_v1",
@@ -377,7 +377,8 @@
         "seed_vocab_pack_a1_months_1_v1",
         "seed_vocab_pack_a1_time_expressions_1_v1",
         "seed_vocab_pack_a1_counters_1_v1",
-        "seed_vocab_pack_a1_determiners_1_v1"
+        "seed_vocab_pack_a1_determiners_1_v1",
+        "seed_cloze_cloze_a1_0633_v1"
       ],
       "contentReferences": [
         {
@@ -463,13 +464,17 @@
         {
           "kind": "vocabPack",
           "id": "a1_determiners_1"
+        },
+        {
+          "kind": "cloze",
+          "id": "cloze_a1_0633"
         }
       ]
     },
     {
       "id": "cluster_a1_06_transport_directions_v1",
       "level": "a1",
-      "revision": 10,
+      "revision": 11,
       "sourceSeedIds": [
         "seed_scenario_taxi_kakao_v1",
         "seed_vocab_pack_a1_position_v1",
@@ -498,7 +503,8 @@
         "seed_scenario_a1_w10_taxi_stay_v1",
         "seed_scenario_a1_w10_wayfinding_v1",
         "seed_vocab_pack_a1_places_buildings_1_v1",
-        "seed_cloze_cloze_a1_0088_v1"
+        "seed_cloze_cloze_a1_0088_v1",
+        "seed_cloze_cloze_a1_0087_v1"
       ],
       "contentReferences": [
         {
@@ -612,6 +618,10 @@
         {
           "kind": "cloze",
           "id": "cloze_a1_0088"
+        },
+        {
+          "kind": "cloze",
+          "id": "cloze_a1_0087"
         }
       ]
     },
@@ -1670,7 +1680,7 @@
     {
       "id": "cluster_a1_15_first_class_work_v1",
       "level": "a1",
-      "revision": 8,
+      "revision": 9,
       "sourceSeedIds": [
         "seed_scenario_first_class_meeting_v1",
         "seed_smalltalk_smalltalk_a1_0011_v1",
@@ -1681,7 +1691,8 @@
         "seed_smalltalk_smalltalk_a1_0033_v1",
         "seed_grammar_grammar_a2_ability_v1",
         "seed_vocab_pack_a1_first_class_1_v1",
-        "seed_vocab_pack_a1_school_work_1_v1"
+        "seed_vocab_pack_a1_school_work_1_v1",
+        "seed_cloze_cloze_a1_0373_v1"
       ],
       "contentReferences": [
         {
@@ -1723,6 +1734,10 @@
         {
           "kind": "vocabPack",
           "id": "a1_school_work_1"
+        },
+        {
+          "kind": "cloze",
+          "id": "cloze_a1_0373"
         }
       ]
     },
@@ -2295,7 +2310,7 @@
     {
       "id": "cluster_a2_running_late_v1",
       "level": "a2",
-      "revision": 28,
+      "revision": 29,
       "sourceSeedIds": [
         "seed_scenario_running_late_v1",
         "seed_vocab_pack_a2_nature_1_v1",
@@ -2373,7 +2388,8 @@
         "seed_cloze_cloze_a2_0078_v1",
         "seed_scenario_a2_message_change_of_plan_2026_v1",
         "seed_vocab_pack_a2_weather_sky_1_v1",
-        "seed_vocab_pack_a2_nature_2_v1"
+        "seed_vocab_pack_a2_nature_2_v1",
+        "seed_cloze_cloze_a2_0496_v1"
       ],
       "contentReferences": [
         {
@@ -2683,6 +2699,10 @@
         {
           "kind": "vocabPack",
           "id": "a2_nature_2"
+        },
+        {
+          "kind": "cloze",
+          "id": "cloze_a2_0496"
         }
       ]
     },
@@ -4603,7 +4623,7 @@
     {
       "id": "cluster_b1_intimate_feelings_v1",
       "level": "b1",
-      "revision": 15,
+      "revision": 16,
       "sourceSeedIds": [
         "seed_vocab_pack_b1_character_feelings_1_v1",
         "seed_vocab_pack_b1_emotions_relations_1_v1",
@@ -4667,7 +4687,8 @@
         "seed_scenario_b1_andrea_minho_friday_schedule_v1",
         "seed_scenario_b1_jun_andrea_phone_house_rules_v1",
         "seed_scenario_b1_jun_christian_phone_study_habit_v1",
-        "seed_vocab_pack_b1_emotions_relations_4_v1"
+        "seed_vocab_pack_b1_emotions_relations_4_v1",
+        "seed_cloze_cloze_a2_0123_v1"
       ],
       "contentReferences": [
         {
@@ -4921,6 +4942,10 @@
         {
           "kind": "vocabPack",
           "id": "b1_emotions_relations_4"
+        },
+        {
+          "kind": "cloze",
+          "id": "cloze_a2_0123"
         }
       ]
     },

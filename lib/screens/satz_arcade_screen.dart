@@ -382,7 +382,10 @@ class _SatzArcadeScreenState extends State<SatzArcadeScreen>
             Expanded(
               child: SatzBauenQuest(
                 key: ValueKey('satz_${_roundId}_$_idx'),
-                data: item.toQuestData(),
+                data: {
+                  ...item.toQuestData(),
+                  if (item.acceptedOrders.isEmpty) 'matchRecordingOrder': true,
+                },
                 onAttempt: () {
                   if (_isCurrentCard(roundId, index, item) &&
                       gameResultAcceptsInput &&

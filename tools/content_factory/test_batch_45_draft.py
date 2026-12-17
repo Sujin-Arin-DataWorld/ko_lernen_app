@@ -201,9 +201,11 @@ class TestBatch45DraftState(unittest.TestCase):
         live = load_rows(VOCAB_CSV)
         counts = Counter(r["korean"] for r in live)
         by_id = {r["id"]: r for r in live}
+        from course_content_revisions import predecessor, read
+        entries = read(REPO_ROOT)
         for row in load_rows(ROWS_CSV):
             self.assertEqual(counts[row["korean"]], 1, row["id"])
-            self.assertEqual(by_id.get(row["id"]), row, row["id"])
+            self.assertEqual(predecessor("vocab", by_id[row["id"]], entries), row, row["id"])
     def test_generator_reproduces_checked_in_artifacts(self):
         # Post-promotion: compare what promotion does not rewrite -- the rows
         # and packet byte-for-byte, cloze/satz without the injected courseUnitId.

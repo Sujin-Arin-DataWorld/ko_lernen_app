@@ -6,6 +6,7 @@ from __future__ import annotations
 import csv
 import json
 import unittest
+from tools.content_factory import course_content_revisions
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -104,6 +105,7 @@ class ScenarioGrammarLevelContractTest(unittest.TestCase):
         self.assertEqual(violations, [])
 
     def test_c3_w10_authoring_sources_match_live_objects(self) -> None:
+        entries = course_content_revisions.read(ROOT)
         for scenario_id in C3_IDS:
             with self.subTest(scenario=scenario_id):
                 live = self.live[scenario_id]
@@ -118,7 +120,8 @@ class ScenarioGrammarLevelContractTest(unittest.TestCase):
                         1,
                         f"{relative}: expected one {scenario_id}",
                     )
-                    self.assertEqual(matches[0], live)
+                    predecessor = course_content_revisions.predecessor("scenario", live, entries)
+                    self.assertEqual(matches[0], predecessor)
 
     def test_a1_partner_no_longer_teaches_the_a2_recipient_particle(self) -> None:
         scenario = self.live["a1_w10_partner"]

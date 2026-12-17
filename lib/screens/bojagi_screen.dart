@@ -8,9 +8,11 @@ import 'package:url_launcher/link.dart';
 
 import '../l10n/generated/app_localizations.dart';
 import '../models/cultural_glossary.dart';
+import '../models/personal_room.dart';
 import '../services/decoration_reward_service.dart';
 import '../services/haptic_service.dart';
 import '../services/learning_journey.dart';
+import '../services/workbook_chest_coins.dart';
 import '../widgets/app_error.dart';
 import '../widgets/app_loading.dart';
 import '../widgets/sori/button.dart';
@@ -48,6 +50,7 @@ class _BojagiScreenState extends State<BojagiScreen> {
   bool _loading = true;
   bool _loadFailed = false;
   DecorationRewardOffer? _offer;
+  Map<String, int> _coins = const {};
 
   /// 함을 열었는가. 개봉은 후보를 보여주며 소유권은 선택 후 서비스가 확정한다.
   bool _untied = false;
@@ -77,16 +80,23 @@ class _BojagiScreenState extends State<BojagiScreen> {
       _loading = true;
       _loadFailed = false;
       _claimed = null;
+      _coins = const {};
       _untied = false;
       _hasNext = false;
     });
     try {
       final offer = await _loadOffer();
+      final coins = widget.offerLoader == null
+          ? await WorkbookChestCoins.pending().catchError(
+              (Object _) => const <String, int>{},
+            )
+          : const <String, int>{};
       if (!mounted || generation != _offerGeneration) {
         return;
       }
       setState(() {
         _offer = offer;
+        _coins = coins;
         _loading = false;
       });
     } on Object {
@@ -277,6 +287,27 @@ class _BojagiScreenState extends State<BojagiScreen> {
       );
     }
 
+    if (_coins.isNotEmpty) {
+      if (!_untied) {
+        return _KnotView(onUntie: () => setState(() => _untied = true));
+      }
+      final count = _coins.values.fold(0, (total, amount) => total + amount);
+      return Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Text(t.yeopjeonEarned(count), style: SoriTextTheme.of(context).h2),
+          const SizedBox(height: Spacing.sm),
+          Text(t.rewardChestCoinsSaved, textAlign: TextAlign.center),
+          const SizedBox(height: Spacing.lg),
+          SoriButton.filled(
+            key: const ValueKey('confirm-workbook-coins'),
+            label: MaterialLocalizations.of(context).okButtonLabel,
+            onTap: _confirmCoins,
+          ),
+        ],
+      );
+    }
+
     return switch (offer.state) {
       DecorationRewardOfferState.ready =>
         _untied
@@ -315,10 +346,26 @@ class _BojagiScreenState extends State<BojagiScreen> {
 
   void _goToRoom() {
     final navigator = Navigator.of(context);
+    final focus = _claimed == null ? null : RoomRewardFocus(_claimed!);
     if (ModalRoute.of(context)?.settings.arguments == 'furnish') {
-      navigator.pop();
+      navigator.pop(focus);
     } else {
-      navigator.pushReplacementNamed('/sarangbang/furnish');
+      navigator.pushReplacementNamed('/sarangbang/furnish', arguments: focus);
+    }
+  }
+
+  Future<void> _confirmCoins() async {
+    if (_loading) return;
+    setState(() => _loading = true);
+    try {
+      await WorkbookChestCoins.acknowledge(_coins.keys);
+      if (!mounted) return;
+      setState(() {
+        _coins = const {};
+        _loading = false;
+      });
+    } on Object {
+      _showLoadFailure();
     }
   }
 

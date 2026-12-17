@@ -155,7 +155,13 @@ class CourseReviewTest(unittest.TestCase):
         self.assertEqual(set(recall["exampleResponse"]), {"ko", "de", "en"})
         for language in recall["exampleResponse"]:
             self.assertTrue(recall["prompt"][language])
-            self.assertIn("마", assembly["prompt"][language])
+            self.assertIn("ㅁ", assembly["prompt"][language])
+            self.assertNotIn("마", assembly["prompt"][language])
+            vowel, listen = (step[language] for step in assembly["afterPlacement"])
+            self.assertIn("ㅏ", vowel)
+            self.assertIn("ㅁ", vowel)
+            self.assertIn("마", listen)
+        self.assertEqual(assembly["afterPlacement"][0]["de"], "Setz ㅏ rechts neben ㅁ")
         self.assertEqual(assembly["letters"], ["ㅁ", "ㅏ"])
         self.assertEqual(assembly["modelKo"], level["introduction"]["firstSyllable"])
 

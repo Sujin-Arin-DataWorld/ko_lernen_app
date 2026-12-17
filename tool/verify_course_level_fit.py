@@ -89,18 +89,40 @@ def skill_links(units):
 
 def review_rows(levels):
     checksums = json.loads((REVIEW / "review_inputs.json").read_text(encoding="utf-8"))
+    signed_levels = None
     for path, digest in checksums["sha256_lf"].items():
         data = (ROOT / path).read_bytes().replace(b"\r\n", b"\n")
         if hashlib.sha256(data).hexdigest() != digest:
             # The signed-off opinions describe the historical files. Never attribute
             # them to edited stimuli, but still allow current answer probes to run.
-            historical = subprocess.check_output(
+            data = subprocess.check_output(
                 ["git", "show", f"{checksums['revision']}:{path}"], cwd=ROOT,
             ).replace(b"\r\n", b"\n")
-            if hashlib.sha256(historical).hexdigest() != digest:
+            if hashlib.sha256(data).hexdigest() != digest:
                 raise ValueError(f"{path}: historical review input hash mismatch")
-    expected = {item["id"] for level in levels for owner in [*level["units"], level["gate"]]
+        if path == "assets/data/course_practice_units.json":
+            signed_levels = json.loads(data)["levels"]
+    if signed_levels is None:
+        raise ValueError("Historical review inputs lack the signed workbook")
+
+    def required_items(course_levels):
+        return {item["id"]: item for level in course_levels for owner in [*level["units"], level["gate"]]
                 for item in owner["items"]}
+
+    expected = required_items(signed_levels).keys()
+    live = required_items(levels)
+    if expected - live.keys():
+        raise ValueError(f"Missing historical activity IDs: {sorted(expected - live.keys())}")
+    additions = live.keys() - expected
+    if additions:
+        # Keep new judgments separate from the signed historical opinions.
+        with (REVIEW / "integrated_semantic_activities.tsv").open(encoding="utf-8-sig", newline="") as stream:
+            current = {row["id"]: row for row in csv.DictReader(stream, delimiter="\t")}
+        for key in sorted(additions):
+            payload = json.dumps(live[key], ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+            row = current.get(key, {})
+            if not row.get("evidence") or row.get("item_sha256") != hashlib.sha256(payload.encode()).hexdigest():
+                raise ValueError(f"New activity lacks a current editorial review: {key}")
     reviews = {}
     for locale in LOCALES:
         reviewed = {}

@@ -287,10 +287,17 @@ def report(rows, goal_counts):
                   "단원별 어휘 배정에는 한국어로 제시하는 확장 목록도 포함된다. 게임에서 번역·출제하는 단어는 별도 집계한다.", "",
                   "기존 라이브러리는 자유 연습에서 고를 수 있다. 일반 경로의 기존 대화는 단원 ID와 장면 ID를 함께 지정한 경우에 열린다. "
                   "내 단어와 책에서 가져온 자료는 학습자가 선택한 내용으로 연습한다.", ""])
-    dictionary_size = len(asset("kkeunmari_nouns.json")["words"])
+    dictionary = set(asset("kkeunmari_nouns.json")["words"])
+    chain_pool = asset("kkeunmari_pool.json")["words"]
+    playable = [word for word in chain_pool if word["word"] in dictionary
+                and len(word["word"]) >= 2 and word["first"] == word["word"][0]
+                and word["last"] == word["word"][-1]]
+    learner_only = sum(word.get("learnerInitiated") is True for word in playable)
     actions = Counter(r["suggested_action"] for r in read_csv(ROOT / "tool/content_level_suspects.csv"))
-    lines.extend(["", f"끝말잇기 자유 입력을 판정하는 사전은 {dictionary_size:,}개 표기를 담고 있다. "
-                  "게임이 학습자에게 출제하는 단어 수는 위의 word_chain 행에 있다.", "",
+    lines.extend(["", f"자유 끝말잇기의 오프라인 명사 사전에는 {len(dictionary):,}개 표기가 있다. "
+                  f"위 표의 word_chain 원자료 {len(chain_pool):,}개 중 {len(playable):,}개가 게임 단어장에 들어간다. "
+                  f"이 가운데 {learner_only:,}개는 학습자가 먼저 냈을 때만 등장하고, "
+                  f"나머지 {len(playable) - learner_only:,}개가 캐릭터의 첫 단어와 응답 후보가 된다.", "",
                   "항목별 원본 ID·등급·단원·검수 자료를 확인하려면 다음 명령을 사용한다.", "",
                   "```sh", "python tool/audit_course_practice_alignment.py --csv course_alignment.csv", "```", "",
                   f"기존 라이브러리 난도 감사에서 표시한 {sum(actions.values()):,}건 가운데 "

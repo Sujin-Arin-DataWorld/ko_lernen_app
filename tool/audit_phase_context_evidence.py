@@ -13,7 +13,7 @@ from tool.build_phase_tasks import fingerprint, validate_task
 # Original (historical) reviews stay attributed to Astra. A current Phase task
 # review may come from Astra or from Claude's 2026-11-24+ re-review; a source
 # revalidation may come from Codex or Claude.
-PHASE_REVIEWERS = frozenset({'Astra', 'Claude'})
+from tool.phase_objective_contract import REVIEWERS as PHASE_REVIEWERS
 REVALIDATORS = frozenset({'Codex', 'Claude'})
 
 ROOT = Path(__file__).resolve().parents[1]

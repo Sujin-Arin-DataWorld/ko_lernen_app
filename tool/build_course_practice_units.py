@@ -151,7 +151,7 @@ def regular_items(unit, row):
              stimulus, model, recall["feedback"], **response_choices(uid, model, row), **clips),
         item(uid + ".transfer", "selfCheck", production["skill"], production["prompt"],
              # L06.U02 explicitly asks learners to recall the sequence without subtitles.
-             "" if uid == "L06.U02" else stimulus, production["sampleAnswerKo"],
+             production.get("sourceKo", "" if uid == "L06.U02" else stimulus), production["sampleAnswerKo"],
              production["feedback"], **production_clips),
     ]
 
@@ -368,6 +368,17 @@ def reviewed_items(tasks):
     result = []
     for task in tasks:
         uid, skill, source = task["id"], task["skill"], task["sourceKo"]
+        if "choices" in task:
+            choices = task["choices"]
+            answer = task["sampleAnswerKo"]
+            if (not isinstance(choices, list) or len(choices) < 2
+                    or not all(isinstance(choice, str) and choice.strip() for choice in choices)
+                    or len(set(choices)) != len(choices) or answer not in choices):
+                raise ValueError(f"{uid}: expected distinct choices including the reviewed answer")
+            result.append(item(uid, "choice", skill, task["prompt"], display_text(source), answer,
+                               task["feedback"], choices=choices, answerIndex=choices.index(answer),
+                               criteriaKo=task["criteriaKo"], criteria=task["criteria"]))
+            continue
         listening = skill == "listening" or task.get("sourceMode") == "listening"
         fixed_price = uid == "L01.G02"
         stimulus = "" if listening else display_text(source)
@@ -385,7 +396,7 @@ def reviewed_items(tasks):
         result.append(item(uid, "dictation" if fixed_price else "selfCheck", skill, task["prompt"],
                            stimulus, task["sampleAnswerKo"],
                            task["feedback"], criteriaKo=task["criteriaKo"], criteria=task["criteria"],
-                           **({"accepted": [amount + suffix for amount in ("2500", "2,500", "2.500")
+                           **({"accepted": [amount + suffix for amount in ("2500", "2,500", "2.500", "2 500")
                                             for suffix in ("원", " 원")]} if fixed_price else {}),
                            **media))
     return result
@@ -466,7 +477,8 @@ def build():
                 # Both lines are introduced in the meeting before opening the word web.
                 for word, phrase in {
                     "이름": tr("이름이 뭐예요?", "Wie heißen Sie?", "What’s your name?"),
-                    "학생": tr("학생이에요.", "Ich studiere.", "I’m a student."),
+                    "학생": tr("학생이에요.", "Ich bin Student. (Hier spricht Christian, ein Austauschstudent.)",
+                             "I’m a student. (Christian is an exchange student.)"),
                 }.items():
                     out["wordExamples"][word].update(
                         phrase=phrase["ko"], phraseDe=phrase["de"], phraseEn=phrase["en"])

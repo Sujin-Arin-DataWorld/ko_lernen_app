@@ -45,7 +45,7 @@ void main() {
     );
     await tester.pump();
 
-    final korean = tester.widget<Text>(find.text('화이팅'));
+    final korean = tester.widget<Text>(find.text('파이팅'));
     expect(korean.style?.fontFamily, SoriFonts.culture);
     expect(find.byType(CultureNoteCard), findsOneWidget);
     expect(tester.takeException(), isNull);

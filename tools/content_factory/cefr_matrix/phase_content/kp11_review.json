@@ -94,16 +94,16 @@
     },
     {
       "taskId": "KP11:production:04",
-      "sha256": "633318f0133c692b9be5c3eba24d2108c78bd86a92c19a11a86a2bc8efb1848b",
+      "sha256": "28e3eee5a00c711ac1da51cc374b392a2b5573ff44320ced1285328e6a881983",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Nominal stated standard followed, not reversed. Held-out assessment answer absent from practice help; unknown variants unscored."
+      "note": "KO/EN/DE bounded production review: Nominal stated standard followed, not reversed. Held-out assessment answer absent from practice help; unknown variants unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP11:grammar:05",
@@ -172,16 +172,16 @@
     },
     {
       "taskId": "KP11:production:07",
-      "sha256": "0aa678f90fe120a4154f7447076e559b8b2755186f7cd6a371ebbabd48bd5f26",
+      "sha256": "a6e46e4a5afc082d0bd7c215505bf3af0a5b12104181fe5ae46e94173bc5abad",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Conceded condition leaves conclusion polarity unchanged. Held-out assessment answer absent from practice help; unknown variants unscored."
+      "note": "KO/EN/DE bounded production review: Conceded condition leaves conclusion polarity unchanged. Held-out assessment answer absent from practice help; unknown variants unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP11:grammar:08",
@@ -315,29 +315,29 @@
     },
     {
       "taskId": "KP11:grammar:13",
-      "sha256": "0750fd373dce5574f590a952e454bcc51310d1b2a59a4c02403ede2856f696e1",
+      "sha256": "a177c584799f184cbc19b30d5a88a4a74d5002b8aa86c7de1815ededc872e78f",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE meaning review: Partial concession retains reservation, not full acceptance or no advantage. Receptive sample only. Astra holdout review: study examples now contain only this task’s already-reviewed practice source; assessment text and key, KO/EN/DE teaching and rubric are unchanged. Content revision advanced; prior evidence remains history."
+      "note": "KO/EN/DE meaning review: Partial concession retains reservation, not full acceptance or no advantage. Receptive sample only. Astra holdout review: study examples now contain only this task’s already-reviewed practice source; assessment text and key, KO/EN/DE teaching and rubric are unchanged. Content revision advanced; prior evidence remains history. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP11:production:13",
-      "sha256": "49c2a3c8cff91a245f500836c6d4c41c653140a59f7c6a3bd88ec24545c0fad7",
+      "sha256": "92c5094f1e481cda4508a67b8ff2ebbb8263459d19dcc58f0c0b94c13efe01d7",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Partial concession retains reservation, not full acceptance or no advantage. Held-out assessment answer absent from practice help; unknown variants unscored."
+      "note": "KO/EN/DE bounded production review: Partial concession retains reservation, not full acceptance or no advantage. Held-out assessment answer absent from practice help; unknown variants unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP11:grammar:14",
@@ -354,16 +354,16 @@
     },
     {
       "taskId": "KP11:production:14",
-      "sha256": "9b68a45484fd1e93d7d0611b84b0dee56d82b67c7a8e973a3a414c2458c1b0e8",
+      "sha256": "d8bbaa78f261646df70ee67791249bebeb05ea8c35ed8f57855f1c28ff11a972",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Topic specified, not endorsement or fare-increase decision. Held-out assessment answer absent from practice help; unknown variants unscored."
+      "note": "KO/EN/DE bounded production review: Topic specified, not endorsement or fare-increase decision. Held-out assessment answer absent from practice help; unknown variants unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP11:listening:01",
@@ -393,16 +393,16 @@
     },
     {
       "taskId": "KP11:reading:02",
-      "sha256": "ec7e0a33f4dd3f2fc714c6755108cbea507bc1c74036834ec13961fb0ea22741",
+      "sha256": "f07080457149f64cd69138d34371afdfdc1c6672859a932555a3ef7448dce361",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "Fictional report: free text-support scheme does not remove paid admission. Four/six interviewees not all residents; reduced participation gap a reporter hypothesis, participation change unmeasured. No real financial/policy claim."
+      "note": "Fictional report: free text-support scheme does not remove paid admission. Four/six interviewees not all residents; reduced participation gap a reporter hypothesis, participation change unmeasured. No real financial/policy claim. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP11:reading:03",

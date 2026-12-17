@@ -109,22 +109,39 @@ def validate_records(data, sources, *, sha256=None):
                     assert q["audioKo"] == q["evidenceKo"]
                 if q["skill"] == "response":
                     assert "immediately after" not in q["prompt"]["en"]
-                    assert "purpose" in q["explanation"]["en"] or "goal" in q["explanation"]["en"] or "conditions" in q["prompt"]["en"]
                     if "audioKo" in q:
+                        assert ("purpose" in q["explanation"]["en"] or "goal" in q["explanation"]["en"]
+                                or "conditions" in q["prompt"]["en"]), q["id"]
                         assert any(a["ko"] == q["audioKo"] and b["ko"] == q["evidenceKo"]
                                    and a["speaker"] != b["speaker"]
                                    for index, b in enumerate(dialog)
                                    for a in dialog[:index]), q["id"]
-                    else:
+                    elif "Imagine" in q["prompt"]["en"]:
+                        # A promoted supplement can use an explicitly hypothetical
+                        # correction. Its answer must stand on its own.
                         assert source["level"] in ("b2", "c1", "c2")
-                        assert "Imagine" in q["prompt"]["en"]
-                        # Corrective follow-ups are authored propositions, not
-                        # context-dependent agreement tokens transplanted from
-                        # the source dialogue. Evidence remains exact above.
+                        assert "conditions" in q["prompt"]["en"]
                         answer = q["options"][q["correctIndex"]]
                         assert not re.match(r"^(네[,. ]|맞습니다|좋아요|그럼[,. ]|그러게|그래서)", answer["ko"]), q["id"]
                         assert not re.match(r"^(Yes[,. ]|That's right|Right[,.]|Good[,.])", answer["en"]), q["id"]
                         assert not re.match(r"^(Ja[,. ]|Das stimmt|Gut[,. ])", answer["de"]), q["id"]
+                    else:
+                        # The visible localized cue and the answer must form one
+                        # adjacent exchange between two different speakers.
+                        assert source["level"] in ("b2", "c1", "c2")
+                        answer = q["options"][q["correctIndex"]]
+                        assert answer["ko"] == q["evidenceKo"], q["id"]
+                        assert any(
+                            cue["speaker"] != reply["speaker"]
+                            and all(cue[lang] in q["prompt"][lang] for lang in LANGS)
+                            and all(reply[lang] == answer[lang] for lang in LANGS)
+                            for cue, reply in zip(dialog, dialog[1:])
+                        ), q["id"]
+                        assert all(any(all(line[lang] == option[lang] for lang in LANGS)
+                                       for line in dialog) for option in q["options"]), q["id"]
+                        assert {o["ko"] for o in q["options"]} != {
+                            o["ko"] for o in lesson["questions"][0]["options"]
+                        }, q["id"]
         if source["level"] in ("b2", "c1", "c2"):
             q = lesson["questions"][0]
             assert "의도" in q["prompt"]["ko"]

@@ -5,6 +5,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:ko_lernen_app/features/onboarding_v2/first_run_runtime.dart';
 import 'package:ko_lernen_app/main.dart';
 import 'package:ko_lernen_app/models/course_study_catalog.dart';
+import 'package:ko_lernen_app/models/word_relation.dart';
+import 'package:ko_lernen_app/services/word_relation_service.dart';
 import 'package:ko_lernen_app/screens/grammar_screen.dart';
 import 'package:ko_lernen_app/services/course_activity_scope.dart';
 import 'package:ko_lernen_app/services/review_deck_service.dart';
@@ -89,6 +91,75 @@ void main() {
       final selection = await ReviewDeckService.workbookTodayWords();
       expect(selection.map((w) => w.korean), ['아이']);
       expect(selection.single.translationFor('de'), 'Kind');
+    },
+  );
+
+  test(
+    'guided relations preserve the workbook sense and attested phrases',
+    () async {
+      final catalog = await CourseStudyCatalog.load();
+      final vocabulary = await CourseActivityScope.loadWords();
+      final canonical = await WordRelationService.load();
+      for (final (unitId, ko) in [
+        ('L01.U01', '학생'),
+        ('L01.U10', '천천히'),
+        ('L02.U01', '친구'),
+        ('L04.U03', '조용하다'),
+        ('L05.U03', '내일'),
+        ('L09.U10', '결제하다'),
+      ]) {
+        final unit = catalog.unit(unitId)!;
+        final words = vocabulary[unitId]!;
+        final source = canonical.singleWhere((c) => c.sourceKo == ko);
+        final match = courseWordExpressions(
+          unit,
+          words,
+          canonical: canonical,
+        ).singleWhere((c) => c.sourceKo == ko);
+        expect(match.sourceVocabId, '$unitId.$ko');
+        expect(match.synonyms, source.synonyms);
+        expect(match.antonyms, source.antonyms);
+        expect(match.related, source.related);
+        final original = courseWordExpressions(
+          unit,
+          words,
+        ).where((c) => c.sourceKo == ko).singleOrNull;
+        final attested = original?.expressions ?? const <WordExpression>[];
+        expect(
+          match.expressions.map((e) => (e.ko, e.de, e.en)),
+          attested.map((e) => (e.ko, e.de, e.en)),
+        );
+        final otherSense = WordRelationCluster(
+          id: source.id,
+          sourceKo: ko,
+          sourceVocabId: source.sourceVocabId,
+          level: source.level,
+          sourceDe: 'andere Bedeutung',
+          sourceEn: 'different meaning',
+          synonyms: const [
+            WordNeighbor(
+              ko: '다른 뜻',
+              de: 'andere Bedeutung',
+              en: 'different sense',
+            ),
+          ],
+        );
+        final rejected = courseWordExpressions(
+          unit,
+          words,
+          canonical: [otherSense],
+        ).where((c) => c.sourceKo == ko).singleOrNull;
+        if (original == null) {
+          expect(rejected, isNull);
+        } else {
+          expect(rejected, isNotNull);
+          expect(rejected!.synonyms, isEmpty);
+          expect(
+            rejected.expressions.map((e) => (e.ko, e.de, e.en)),
+            attested.map((e) => (e.ko, e.de, e.en)),
+          );
+        }
+      }
     },
   );
 

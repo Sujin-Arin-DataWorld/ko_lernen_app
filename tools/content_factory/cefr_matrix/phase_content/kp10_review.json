@@ -94,16 +94,16 @@
     },
     {
       "taskId": "KP10:production:04",
-      "sha256": "fa5e60d3c58573ab1f73745b0af6ddd612452759368c98e699bcc53b9e64d37c",
+      "sha256": "2082753fe6defd203c6514de17a54afdbf42a3ba3c2b5c13ca6d596bb35e4f59",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Same actor occupied with searching/meeting cannot answer/eat; no blanket because mapping. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer."
+      "note": "KO/EN/DE bounded production review: Same actor occupied with searching/meeting cannot answer/eat; no blanket because mapping. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP10:grammar:05",
@@ -120,16 +120,16 @@
     },
     {
       "taskId": "KP10:production:05",
-      "sha256": "2d0bd1c4d1b1ab040aff71c5f6f96a03d2d027ab7b6066faa41c1558a8479439",
+      "sha256": "8477ba0bfadfb3c394a7987252b040d54a38f1de02a43cb8507c1c58edb6c904",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Fetched water/copied materials transferred to subsequent use at another place. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer."
+      "note": "KO/EN/DE bounded production review: Fetched water/copied materials transferred to subsequent use at another place. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP10:grammar:06",
@@ -172,16 +172,16 @@
     },
     {
       "taskId": "KP10:production:07",
-      "sha256": "23435f65c1f010000f9814012f328f0816b4010b3bcf9345241feaf01c57fe05",
+      "sha256": "29fefd73b9d9e9b5db51edad019d6f47790fc53584278cf645357537410410f9",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Completion used as reference point, distinct from ongoing action or guaranteed success. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer."
+      "note": "KO/EN/DE bounded production review: Completion used as reference point, distinct from ongoing action or guaranteed success. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP10:grammar:08",
@@ -224,16 +224,16 @@
     },
     {
       "taskId": "KP10:production:09",
-      "sha256": "c6e61e5eefe6dce5ea5423f7a45b085bd07e7bceb241d0f4c361a478295aaf00",
+      "sha256": "fec7b272a75dc9e96d823d880973af5c46b64c1c5782081032314130f4c59e0e",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Change continuing forward from present, no physical displacement. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer."
+      "note": "KO/EN/DE bounded production review: Change continuing forward from present, no physical displacement. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP10:grammar:10",
@@ -250,16 +250,16 @@
     },
     {
       "taskId": "KP10:production:10",
-      "sha256": "e771eb9c0ef206910acbee936102332ae5e65d833999a2a05d5a2c59e3585934",
+      "sha256": "a3dd0903a4a00158fcb646b2c4d4a06957bdd186dcecb6ca9d0bd8396ebe76f8",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Process continuing from past to present, not movement of an object. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer."
+      "note": "KO/EN/DE bounded production review: Process continuing from past to present, not movement of an object. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP10:grammar:11",
@@ -276,16 +276,16 @@
     },
     {
       "taskId": "KP10:production:11",
-      "sha256": "a3d3c4fe8477eeccddcbd2c3c6f349e09fa7b096795b966091aebdd952ca1804",
+      "sha256": "3e97d02623102e860633c484199d503ce95b429aa10e620989f3c9046ac18ede",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Result deliberately left in place; stated ventilation/visibility purpose preserved. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer."
+      "note": "KO/EN/DE bounded production review: Result deliberately left in place; stated ventilation/visibility purpose preserved. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP10:grammar:12",
@@ -302,16 +302,16 @@
     },
     {
       "taskId": "KP10:production:12",
-      "sha256": "c9db40e2066de3258778efc6559bb8bd129227d77f8b5ec36b4d9fd0486055c1",
+      "sha256": "dc0713321a52e62fcafcd6012d351710ae780ff210227debdfc38f66a759eb5b",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Preparation for explicit later need: meeting material or application number. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer."
+      "note": "KO/EN/DE bounded production review: Preparation for explicit later need: meeting material or application number. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP10:grammar:13",
@@ -354,16 +354,16 @@
     },
     {
       "taskId": "KP10:production:14",
-      "sha256": "fcfebe1b3f16f8e436597cad6165f4a32e82ba76c9b9a87593c02322e036d024",
+      "sha256": "deec988afc251b3dbd170e72d3774b09216d7e88e02c5c8703faf20597b45848",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Reported result of consultation/checking, no reversed sequence or unconfirmed refund. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer."
+      "note": "KO/EN/DE bounded production review: Reported result of consultation/checking, no reversed sequence or unconfirmed refund. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP10:grammar:15",
@@ -458,16 +458,16 @@
     },
     {
       "taskId": "KP10:reading:01",
-      "sha256": "d96eb5595fd750ff0fa60755a4a162d037350fcb0d1af2b3b38383fe3518110b",
+      "sha256": "c78a8157f127503d1b738e9605bf68ae1105a626855188f4ec6080aa37a7fd65",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "Fictional news article: screen failure and later manual intake observed, preceding notice not proved causal, applicant quote not verified double charge, reporter hypothesis separate, refund not approved. No real legal/financial advice."
+      "note": "Fictional news article: screen failure and later manual intake observed, preceding notice not proved causal, applicant quote not verified double charge, reporter hypothesis separate, refund not approved. No real legal/financial advice. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP10:reading:02",

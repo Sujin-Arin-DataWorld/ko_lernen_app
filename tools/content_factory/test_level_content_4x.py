@@ -139,6 +139,10 @@ class PackSourceTest(unittest.TestCase):
                 if corrections:
                     entry = corrections[0]
                     live_headword = entry["after"]["korean"]
+                    # A later reviewed rename of the corrected headword keeps
+                    # the corrected label as its storage key.
+                    if live_headword in aliases:
+                        live_headword = aliases[live_headword]["korean"]
                     self.assertEqual(live_by_id[entry["id"]]["korean"], live_headword)
                 if korean in aliases:
                     live_headword = aliases[korean]["korean"]
