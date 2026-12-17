@@ -90,11 +90,15 @@ class CloudBackupAccessPolicy {
 class AuthAccountSnapshot {
   const AuthAccountSnapshot({
     required this.providers,
+    this.uid,
+    this.isAnonymous = false,
     this.displayName,
     this.photoUrl,
   });
 
   final AuthProviderState providers;
+  final String? uid;
+  final bool isAnonymous;
   final String? displayName;
   final String? photoUrl;
 }
@@ -2162,6 +2166,8 @@ class AuthService {
   static String? get photoUrl => current?.photoURL;
   static AuthAccountSnapshot get accountSnapshot => AuthAccountSnapshot(
     providers: providerState,
+    uid: current?.uid,
+    isAnonymous: isAnonymous,
     displayName: displayName,
     photoUrl: photoUrl,
   );

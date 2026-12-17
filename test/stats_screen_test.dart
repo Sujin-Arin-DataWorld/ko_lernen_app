@@ -17,6 +17,87 @@ void main() {
 
   setUp(Storage.resetForTesting);
 
+  for (final reduceMotion in [false, true]) {
+    testWidgets(
+      'XP fill follows saved awards and rollover, reduced motion $reduceMotion',
+      (tester) async {
+        await _seedStats();
+        _configureViewport(tester, const Size(390, 1400));
+        await tester.pumpWidget(
+          _host(
+            locale: const Locale('de'),
+            child: Builder(
+              builder: (context) => MediaQuery(
+                data: MediaQuery.of(context)
+                    .copyWith(disableAnimations: reduceMotion),
+                child: StatsScreen(now: _fixedFriday),
+              ),
+            ),
+          ),
+        );
+        expect(find.byType(SoriEmptyState), findsOneWidget);
+
+        final statsContext = tester.element(find.byType(StatsScreen));
+        final t = AppL10n.of(statsContext);
+        Finder meter(int level) => find.byWidgetPredicate(
+          (w) =>
+              w is Semantics &&
+              w.properties.label == t.statsLevelLabel(level) &&
+              w.properties.value != null,
+        );
+        double filledWidth(int level) {
+          final box = find.descendant(
+            of: meter(level),
+            matching: find.byType(FractionallySizedBox),
+          );
+          return tester
+              .getSize(
+                find.descendant(of: box, matching: find.byType(DecoratedBox)),
+              )
+              .width;
+        }
+
+        await Storage.addXp(20);
+        await tester.pump();
+        await tester.ensureVisible(meter(1));
+        await tester.pump();
+        final track = tester
+            .getSize(
+              find.descendant(of: meter(1), matching: find.byType(ClipRRect)),
+            )
+            .width;
+        expect(filledWidth(1), closeTo(reduceMotion ? track * .20 : 0, .01));
+        await tester.pump(const Duration(milliseconds: 100));
+        if (!reduceMotion) {
+          expect(filledWidth(1), inExclusiveRange(0, track * .20));
+        }
+        await tester.pumpAndSettle();
+        expect(filledWidth(1), closeTo(track * .20, .01));
+
+        for (final (total, level, points) in [
+          (99, 1, 99),
+          (100, 2, 0),
+          (140, 2, 40),
+          (320, 4, 20),
+        ]) {
+          await Storage.addXp(total - Storage.xp);
+          await tester.pump();
+          if (!reduceMotion) await tester.pumpAndSettle();
+          expect(filledWidth(level), closeTo(track * points / 100, .01));
+          expect(tester.getSemantics(meter(level)).value, '$points / 100 XP');
+          expect(find.text('$total'), findsOneWidget);
+          expect(
+            find.text(t.statsToNextLevel(100 - points, level + 1)),
+            findsOneWidget,
+          );
+        }
+        await Storage.setXp(0);
+        await tester.pumpAndSettle();
+        expect(find.byType(SoriEmptyState), findsOneWidget);
+      },
+    );
+  }
+
   for (final locale in const [Locale('de'), Locale('en')]) {
     testWidgets(
       'empty stats state stays reachable at 320x640 and 200% in ${locale.languageCode}',

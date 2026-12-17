@@ -26,6 +26,10 @@ void main() {
   /// 하고, 없으면 그 폴더를 렌더하는 코드가 사라졌다는 뜻이라 테스트가 깨진다.
   /// 면제 폴더를 늘릴 때는 반드시 근거 문자열을 함께 적을 것.
   const dynamicDirs = <String, String>{
+    // QuestWordmark selects the locale, live label and light/dark substrate.
+    // The reward and ledger tests decode these independent lettering originals.
+    'assets/quests/lettering/de/': r'assets/quests/lettering/$language/',
+    'assets/quests/lettering/en/': r'assets/quests/lettering/$language/',
     // Both seal levels and languages load their actual atlases and titles in
     // level_seal_celebration_test, which checks the whole directory for orphans.
     'assets/illustrations/milestones/': r"'seal-$level-$i'",
@@ -117,6 +121,8 @@ void main() {
           .where((f) => f.path.endsWith('.dart'))
           .map((f) => f.readAsStringSync()),
       File('assets/spielprofil/layout.json').readAsStringSync(),
+      File('assets/five_tabs/scenes.json').readAsStringSync(),
+      File('assets/five_tabs/globe/atlas.json').readAsStringSync(),
       File(
         'assets/illustrations/concept_c/approved_20261018/figma-assets.json',
       ).readAsStringSync(),

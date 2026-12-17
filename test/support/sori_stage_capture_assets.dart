@@ -1,4 +1,7 @@
+import 'dart:convert';
+
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ko_lernen_app/widgets/sori/approved_figma_scene.dart';
 import 'package:ko_lernen_app/widgets/sori/c_gallery/c_materials.dart';
@@ -10,6 +13,19 @@ Future<void>? _prepared;
 /// Resolve native C5 scene JSON and decoded atlas pixels before a capture.
 /// CAtlasArt paints ui.Image directly, so Image-only precaching misses it.
 Future<void> prepareSoriStageCaptureAssets() => _prepared ??= () async {
+  // The illustrated shell paints its original lettering through bundled colour
+  // fonts. Flutter's test binding otherwise substitutes its blank test glyphs.
+  final fonts =
+      jsonDecode(await rootBundle.loadString('FontManifest.json')) as List;
+  for (final entry in fonts) {
+    final family = entry['family'] as String;
+    if (!family.startsWith('Five')) continue;
+    final loader = FontLoader(family);
+    for (final face in entry['fonts'] as List) {
+      loader.addFont(rootBundle.load(face['asset'] as String));
+    }
+    await loader.load();
+  }
   // The original catalog exceeds AssetBundle's background-JSON threshold.
   // Warm its cached text outside widget fake async before layer art is built;
   // awaiting the first cached decode from runAsync can otherwise strand it.

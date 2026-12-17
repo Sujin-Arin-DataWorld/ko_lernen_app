@@ -40,6 +40,8 @@ class _BundledArt extends CachingAssetBundle {
 
 class _Gateway extends SpielprofilGateway {
   @override
+  String? anonymousUid;
+  @override
   String? memberUid;
   @override
   bool phoneVerified = false;
@@ -217,7 +219,7 @@ void main() {
   testWidgets(
     'roster, blank real inputs, legal links and direct guest learning',
     (tester) async {
-      final gateway = _Gateway();
+      final gateway = _Gateway()..anonymousUid = 'local-guest';
       var finished = 0;
       await _show(tester, gateway, const SpielprofilDraft(), () => finished++);
       await capture(tester, '01-select');
@@ -252,6 +254,7 @@ void main() {
       expect(gateway.syncs, 0);
       expect(gateway.sent, isEmpty);
       final saved = SpielprofilDraft.read()!;
+      expect(saved.accountUid, 'local-guest');
       expect(
         (saved.character, saved.age, saved.name, saved.step),
         (12, 24, 'Mika', SpielprofilStep.complete),

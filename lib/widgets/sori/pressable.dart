@@ -1,4 +1,5 @@
 import '../../services/haptic_service.dart';
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
@@ -40,6 +41,8 @@ class SoriPressable extends StatefulWidget {
 
   /// hit test 동작.
   final HitTestBehavior behavior;
+  final FocusNode? focusNode;
+  final ValueChanged<bool>? onFocusChange;
 
   /// scale animation을 child의 어느 alignment 기준으로 할지.
   final Alignment alignment;
@@ -69,6 +72,8 @@ class SoriPressable extends StatefulWidget {
     this.releaseCurve = SoriMotion.release,
     this.haptic = SoriHaptic.selection,
     this.behavior = HitTestBehavior.opaque,
+    this.focusNode,
+    this.onFocusChange,
     this.alignment = Alignment.center,
     this.onPressedChanged,
     this.surfaceDepth = 0,
@@ -229,8 +234,10 @@ class _SoriPressableState extends State<SoriPressable>
         : SoriColors.darkPrimary;
 
     return Focus(
+      focusNode: widget.focusNode,
       canRequestFocus: enabled,
       onFocusChange: (focused) {
+        widget.onFocusChange?.call(focused);
         if (!focused) {
           _release(cancel: true);
         }

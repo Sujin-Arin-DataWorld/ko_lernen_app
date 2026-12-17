@@ -107,6 +107,7 @@ import 'screens/gye_members_screen.dart';
 import 'screens/gye_screen.dart';
 import 'screens/gye_tab_screen.dart';
 import 'screens/course_study_screen.dart';
+import 'screens/course_globe_screen.dart';
 import 'screens/learning_path_screen.dart';
 import 'screens/learning_phases_screen.dart';
 import 'services/learning_phase_catalog.dart';
@@ -1191,7 +1192,12 @@ class _KoLernenAppState extends State<KoLernenApp> with WidgetsBindingObserver {
               );
             case '/profile':
               return SoriTransitions.page(
-                (_) => const ProfileScreen(),
+                (_) => const ProfileScreen(view: ProfileView.overview),
+                settings: settings,
+              );
+            case '/profile/account':
+              return SoriTransitions.page(
+                (_) => const ProfileScreen(view: ProfileView.account),
                 settings: settings,
               );
             case '/review':
@@ -1507,6 +1513,13 @@ class _KoLernenAppState extends State<KoLernenApp> with WidgetsBindingObserver {
             case '/course/legacy-path':
               return SoriTransitions.page(
                 (_) => const LearningPathScreen(),
+                settings: settings,
+              );
+            case '/course/globe':
+              return SoriTransitions.page<int>(
+                (_) => CourseGlobeScreen(
+                  initialLevel: settings.arguments as String?,
+                ),
                 settings: settings,
               );
             case '/course/phases':

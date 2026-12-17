@@ -12,8 +12,7 @@ import 'package:ko_lernen_app/services/learning_journey.dart';
 import 'package:ko_lernen_app/services/storage_service.dart';
 import 'package:ko_lernen_app/services/yeopjeon_wallet_notifier.dart';
 import 'package:ko_lernen_app/theme.dart';
-import 'package:ko_lernen_app/widgets/sori/approved_chrome_assets.dart';
-import 'package:ko_lernen_app/widgets/sori/settings_button.dart';
+import 'package:ko_lernen_app/widgets/five_tab_artwork.dart';
 import 'package:ko_lernen_app/widgets/sori/top_chrome.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -34,8 +33,7 @@ void main() {
     if (evidenceDir.isNotEmpty) {
       File('$evidenceDir/capture-manifest.json').writeAsStringSync(
         jsonEncode({
-          'source':
-              'Actual AppShell route widgets with a confirmed local test ledger; not a device account capture',
+          'source': 'Actual AppShell route widgets with a confirmed local test ledger; not a device account capture',
           'captures': captures,
         }),
       );
@@ -88,40 +86,43 @@ void main() {
               t.soriStageNavLearn,
               t.soriStageNavGames,
               t.soriStageNavHanok,
-              t.soriStageNavGye,
+              t.soriStageNavRewards,
             ];
             final owners = <YeopjeonWalletNotifier>{};
             for (var index = 0; index < 5; index++) {
+              final nav = find.byKey(ValueKey('five-tab-nav-$index'));
+              await pumpUntilFound(tester, nav);
               if (index > 0) {
-                await tester.tap(find.byTooltip(names[index]).last);
+                await tester.tap(nav);
                 await pumpSoriStage(tester);
               }
-              final gear = find.byType(SoriSettingsButton);
-              expect(gear, findsOneWidget);
-              expect(
-                tester.getSize(gear).shortestSide,
-                greaterThanOrEqualTo(48),
+              final gear = find.byKey(
+                const ValueKey('five-tab-action-settings'),
               );
-              final cloud = find.byWidgetPredicate(
-                (w) =>
-                    w is ApprovedChromeImage &&
-                    w.asset == ApprovedChromeAssets.cloud,
+              final cloud = find.byKey(
+                const ValueKey('five-tab-action-profile'),
               );
-              expect(cloud, findsOneWidget);
-              final badge = find.byKey(
-                const ValueKey('yeopjeon-header-balance'),
+              final badge = find.byKey(const ValueKey('five-tab-action-coins'));
+              for (final finder in [gear, cloud, badge]) {
+                if (scale >= 1.5 && finder.evaluate().isEmpty) {
+                  await tester.scrollUntilVisible(
+                    finder,
+                    160,
+                    scrollable: find.byType(Scrollable).first,
+                  );
+                }
+                expect(finder, findsOneWidget, reason: names[index]);
+                expect(
+                  tester.getSize(finder).shortestSide,
+                  greaterThanOrEqualTo(48 - 1e-8),
+                );
+              }
+              final art = tester.widget<FiveTabArtwork>(
+                find.byType(FiveTabArtwork),
               );
-              expect(badge, findsOneWidget, reason: names[index]);
-              expect(
-                find.descendant(of: badge, matching: find.text('40')),
-                findsOneWidget,
-              );
-              expect(tester.getSize(badge).height, greaterThanOrEqualTo(48));
-              owners.add(SoriWalletScope.maybeOf(tester.element(gear))!);
-              expect(
-                find.byKey(const ValueKey('sori-root-top-chrome')),
-                index == 0 ? findsNothing : findsOneWidget,
-              );
+              expect(art.tabIndex, index);
+              expect(art.values['coins'], '40', reason: names[index]);
+              owners.add(SoriWalletScope.maybeOf(tester.element(nav))!);
               if (evidenceDir.isNotEmpty) {
                 await settleEinleitungCaptureAssets(tester);
                 final repaint =
@@ -149,13 +150,7 @@ void main() {
                   'path': path,
                 });
               }
-              if (index > 0) {
-                final viewport = find.byType(CustomScrollView).first;
-                await tester.drag(viewport, const Offset(0, -220));
-                await pumpSoriStage(tester);
-                expect(gear.hitTestable(), findsOneWidget);
-                expect(badge.hitTestable(), findsOneWidget);
-              }
+              expect(nav.hitTestable(), findsOneWidget);
               for (final paragraph in tester.renderObjectList<RenderParagraph>(
                 find.byType(RichText),
               )) {
@@ -173,14 +168,13 @@ void main() {
             await Storage.writeYeopjeonRawJsonStrict(
               wallet(spent: true).encode(),
             );
-            await tester.tap(find.byTooltip(names.first).last);
+            await tester.tap(find.byKey(const ValueKey('five-tab-nav-0')));
             await pumpSoriStage(tester);
             expect(
-              find.descendant(
-                of: find.byKey(const ValueKey('yeopjeon-header-balance')),
-                matching: find.text('0'),
-              ),
-              findsOneWidget,
+              tester
+                  .widget<FiveTabArtwork>(find.byType(FiveTabArtwork))
+                  .values['coins'],
+              '0',
             );
             expect(tester.takeException(), isNull);
             await tester.pumpWidget(const SizedBox.shrink());

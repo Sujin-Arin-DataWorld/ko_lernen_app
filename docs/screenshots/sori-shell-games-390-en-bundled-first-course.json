@@ -1,7 +1,7 @@
 {
   "file": "sori-shell-games-390-en-bundled-first-course.png",
-  "captured_at_utc": "2026-11-02T02:00:30.690394Z",
-  "source_revision": "940a0110c+today-hierarchy-20261102-WIP",
+  "captured_at_utc": "2026-12-07T14:47:28.874159Z",
+  "source_revision": "19938b9",
   "scope": "actual SoriStageShell; isolated widget-test account",
   "language": "en",
   "tab": "games",
@@ -30,24 +30,24 @@
   "capture_view": "initial fold",
   "r16_decoded_layers": [],
   "primary_action": {
-    "key": "c5-game-start",
+    "key": "five-tab-action-dailyChallenge",
     "measurement_view": "initial fold before opening details or scrolling",
     "rect": {
-      "left": 13.0,
-      "top": 391.0,
-      "width": 364.0,
-      "height": 54.0
+      "left": 54.599999999999994,
+      "top": 167.72,
+      "width": 280.79999999999995,
+      "height": 68.63999999999999
     },
     "fully_visible_above_navigation": true,
     "hit_testable": true
   },
   "gye": "unauthenticated empty memberships; no Firebase account",
   "nav_assets": [
-    "assets/icons/navigation/today.png",
-    "assets/icons/navigation/learn.png",
-    "assets/icons/navigation/games.png",
-    "assets/icons/navigation/hanok.png",
-    "assets/icons/navigation/gye.png"
+    "assets/five_tabs/art/nav-symbol-0.webp",
+    "assets/five_tabs/art/nav-symbol-1.webp",
+    "assets/five_tabs/art/nav-symbol-2.webp",
+    "assets/five_tabs/art/nav-symbol-3.webp",
+    "assets/five_tabs/art/nav-symbol-4.webp"
   ],
   "limitations": [
     "Widget evidence, not physical-device or release-account QA.",

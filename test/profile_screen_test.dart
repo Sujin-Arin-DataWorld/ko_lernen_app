@@ -6,6 +6,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:ko_lernen_app/data/learner_motivation.dart';
+import 'package:ko_lernen_app/features/spielprofil/spielprofil_draft.dart';
 import 'package:ko_lernen_app/l10n/generated/app_localizations.dart';
 import 'package:ko_lernen_app/models/gye.dart';
 import 'package:ko_lernen_app/models/course_study_catalog.dart';
@@ -22,12 +23,14 @@ import 'package:ko_lernen_app/services/account/account_transition_coordinator.da
 import 'package:ko_lernen_app/services/account/account_ui_operations.dart';
 import 'package:ko_lernen_app/services/account/cloud_backup_deletion.dart';
 import 'package:ko_lernen_app/services/auth_service.dart';
+import 'package:ko_lernen_app/services/local_data_lifetime.dart';
 import 'package:ko_lernen_app/services/storage_service.dart';
 import 'package:ko_lernen_app/theme.dart';
 import 'package:ko_lernen_app/widgets/sori/button.dart';
 import 'package:ko_lernen_app/widgets/sori/character_clip.dart';
 import 'package:ko_lernen_app/widgets/sori/mascot.dart';
 import 'package:ko_lernen_app/widgets/sori/mascot_preference.dart';
+import 'package:ko_lernen_app/widgets/sori/profile_hopae.dart';
 import 'package:ko_lernen_app/widgets/sori/responsive.dart';
 
 /// Smoke-Test für den Profil-Hub (Tier 1 — 2026-06-03).
@@ -46,6 +49,77 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     await Storage.init();
     MascotPreference.load();
+  });
+
+  testWidgets('Only the current learner sees their completed onboarding name', (
+    tester,
+  ) async {
+    tester.view.physicalSize = const Size(320, 640);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    const guest = AuthProviderState(
+      isGoogleLinked: false,
+      isAppleLinked: false,
+    );
+    const member = AuthProviderState(
+      isGoogleLinked: true,
+      isAppleLinked: false,
+    );
+    const offline = AuthAccountSnapshot(providers: guest);
+    const anonymous = AuthAccountSnapshot(
+      providers: guest,
+      uid: 'owner',
+      isAnonymous: true,
+    );
+    const linked = AuthAccountSnapshot(
+      providers: member,
+      uid: 'owner',
+      displayName: 'Google Name',
+    );
+    const otherMember = AuthAccountSnapshot(
+      providers: member,
+      uid: 'other',
+      displayName: 'Another Name',
+    );
+    const completed = SpielprofilDraft(
+      step: SpielprofilStep.complete,
+      accountUid: 'owner',
+      name: ' 수진 Marie ',
+    );
+    await completed.save(LocalDataLifetime.capture());
+    for (final (account, expected, hasNameTag) in [
+      (anonymous, '수진 Marie', true),
+      (linked, '수진 Marie', true),
+      (otherMember, 'Another Name', false),
+      (offline, _l10n.profileGuestName, false),
+    ]) {
+      await tester.pumpWidget(
+        _wrap(ProfileScreen(account: account, enableCoach: false)),
+      );
+      await tester.pump();
+      final title = _l10n.profileJourneyTitle(expected);
+      if (hasNameTag) {
+        final tag = tester.widget<ProfileHopae>(find.byType(ProfileHopae));
+        expect(tag.name, expected);
+        expect(find.text(title), findsNothing);
+        expect(find.bySemanticsLabel(title), findsOneWidget);
+      } else {
+        expect(find.byType(ProfileHopae), findsNothing);
+        expect(find.text(title), findsOneWidget);
+      }
+    }
+
+    await completed.copyWith(accountUid: '').save(LocalDataLifetime.capture());
+    expect(SpielprofilDraft.completedNameFor(offline), '수진 Marie');
+    expect(SpielprofilDraft.completedNameFor(anonymous), '수진 Marie');
+    expect(SpielprofilDraft.completedNameFor(linked), isNull);
+    await completed
+        .copyWith(step: SpielprofilStep.account)
+        .save(LocalDataLifetime.capture());
+    expect(SpielprofilDraft.completedNameFor(linked), isNull);
+    await completed.copyWith(name: ' ').save(LocalDataLifetime.capture());
+    expect(SpielprofilDraft.completedNameFor(linked), isNull);
   });
 
   testWidgets('ProfileScreen baut im Gast-Modus ohne Firebase fehlerfrei', (

@@ -1,7 +1,7 @@
 {
   "file": "sori-shell-learn-390-de-bundled-first-course.png",
-  "captured_at_utc": "2026-11-02T02:00:22.365503Z",
-  "source_revision": "940a0110c+today-hierarchy-20261102-WIP",
+  "captured_at_utc": "2026-12-07T14:47:23.233321Z",
+  "source_revision": "19938b9",
   "scope": "actual SoriStageShell; isolated widget-test account",
   "language": "de",
   "tab": "learn",
@@ -30,24 +30,24 @@
   "capture_view": "initial fold",
   "r16_decoded_layers": [],
   "primary_action": {
-    "key": "c5-course-start",
+    "key": "five-tab-action-continue",
     "measurement_view": "initial fold before opening details or scrolling",
     "rect": {
-      "left": 13.0,
-      "top": 643.0,
-      "width": 364.0,
-      "height": 54.0
+      "left": 198.35154444444441,
+      "top": 582.0935,
+      "width": 172.04691111111111,
+      "height": 138.75974444444455
     },
     "fully_visible_above_navigation": true,
     "hit_testable": true
   },
   "gye": "unauthenticated empty memberships; no Firebase account",
   "nav_assets": [
-    "assets/icons/navigation/today.png",
-    "assets/icons/navigation/learn.png",
-    "assets/icons/navigation/games.png",
-    "assets/icons/navigation/hanok.png",
-    "assets/icons/navigation/gye.png"
+    "assets/five_tabs/art/nav-symbol-0.webp",
+    "assets/five_tabs/art/nav-symbol-1.webp",
+    "assets/five_tabs/art/nav-symbol-2.webp",
+    "assets/five_tabs/art/nav-symbol-3.webp",
+    "assets/five_tabs/art/nav-symbol-4.webp"
   ],
   "limitations": [
     "Widget evidence, not physical-device or release-account QA.",

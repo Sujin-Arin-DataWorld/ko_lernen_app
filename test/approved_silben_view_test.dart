@@ -48,6 +48,7 @@ void main() {
   late SoriSpeechStub speech;
 
   setUpAll(() async {
+    await rootBundle.loadString('assets/five_tabs/scenes.json');
     puzzles = await SilbenPuzzleLoader.load();
     await loadSoriRealFonts(materialIcons: true);
     for (final entry in {
@@ -277,7 +278,8 @@ void main() {
     await pumpSoriStage(tester);
     expect(find.byType(SilbenKreuzScreen), findsNothing);
     expect(speech.stops, greaterThan(stopsBeforeVisit));
-    await _tap(tester, 'sori-image-destination-${ApprovedChromeAssets.games}');
+    await pumpUntilFound(tester, _key('five-tab-nav-2'));
+    await _tap(tester, 'five-tab-nav-2');
     expect(tester.state(find.byType(SilbenKreuzScreen)), same(state));
     expect(_semantics(tester, 'silben-cell-0-0').properties.enabled, isFalse);
     expect(Storage.xp, 0);
@@ -363,16 +365,12 @@ void main() {
             silbenWoodAsset,
             silbenTileAsset,
             PracticeDokkaebiPose.ready.asset,
+            ...ApprovedChromeAssets.fiveTabNavigation,
             'assets/illustrations/decorations/decoration_dokkaebi_fire.png',
             for (final name in [
               'word_chain_jade_borderless',
               'paper',
               'cloud',
-              'nav_heute',
-              'nav_open_book',
-              'nav_spiele',
-              'nav_hanok',
-              'nav_gye',
               'word_chain_syllable_jade',
               'jade_control_approved',
             ])

@@ -12,6 +12,7 @@ import 'package:ko_lernen_app/theme.dart';
 import 'package:ko_lernen_app/widgets/sori/settings_button.dart';
 
 import 'support/real_fonts.dart';
+import 'support/sori_stage_pump.dart';
 
 void main() {
   setUpAll(() => loadSoriRealFonts(materialIcons: true));
@@ -28,11 +29,19 @@ void main() {
     ) async {
       _setViewport(tester, size);
       await tester.pumpWidget(_shellApp(textScale: 1));
-      await tester.pump();
+      await pumpUntilFound(
+        tester,
+        find.byKey(const ValueKey('five-tab-action-profile')),
+      );
 
       expect(tester.takeException(), isNull);
-      expect(find.byTooltip('Profile'), findsOneWidget);
-      final profileSize = tester.getSize(find.byTooltip('Profile'));
+      expect(
+        find.byKey(const ValueKey('five-tab-action-profile')),
+        findsOneWidget,
+      );
+      final profileSize = tester.getSize(
+        find.byKey(const ValueKey('five-tab-action-profile')),
+      );
       expect(profileSize.width, greaterThanOrEqualTo(48));
       expect(profileSize.height, greaterThanOrEqualTo(48));
     });
@@ -41,11 +50,11 @@ void main() {
   testWidgets('390dp shell remains usable at 200 percent text', (tester) async {
     _setViewport(tester, const Size(390, 844));
     await tester.pumpWidget(_shellApp(textScale: 2));
-    await tester.pump();
+    await pumpUntilFound(tester, find.byKey(const ValueKey('five-tab-nav-4')));
 
     expect(tester.takeException(), isNull);
-    expect(find.text('Today'), findsWidgets);
-    expect(find.text('Gye'), findsWidgets);
+    expect(find.byKey(const ValueKey('five-tab-nav-0')), findsOneWidget);
+    expect(find.byKey(const ValueKey('five-tab-nav-4')), findsOneWidget);
   });
 
   for (final fixture in <({Locale locale, ThemeData theme, String name})>[

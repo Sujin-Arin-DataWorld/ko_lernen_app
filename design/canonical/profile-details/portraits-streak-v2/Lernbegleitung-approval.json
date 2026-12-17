@@ -1,0 +1,13 @@
+{
+  "component": "Lernbegleitung",
+  "status": "user-approved",
+  "approvedOn": "2026-12-03",
+  "names": [
+    "Taego",
+    "Joy"
+  ],
+  "visual": "Right-looking middle portrait from the white tiger sheet and the supplied Joy portrait wearing a gat",
+  "screenSha256": "03989ABF1806D9E337088CF4AFC2D76BA8B1F2453A78BD42F2308166F17EFC5F",
+  "taegoSha256": "F73ED6D6C861B95A941E7448E4A4CFDB39D3866CBB6A10D74C648FEEE2AE54A7",
+  "joySha256": "EB6DFE872BFCDD9DD5E9BC95859B725CE74E9394D61A467CBA81C471229A0813"
+}

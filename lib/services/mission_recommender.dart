@@ -1,3 +1,4 @@
+import '../models/learner_level.dart';
 import '../models/curriculum.dart';
 import '../models/pack_progress.dart';
 import '../models/scenario.dart';
@@ -35,6 +36,15 @@ final class WorkbookPick extends MissionPick {
   final CurriculumText title;
   final bool checkpoint;
   final bool started;
+  String get stageId => id.split('.').first;
+  int? get unitNumber => checkpoint ? null : int.tryParse(id.split('.U').last);
+
+  String? get sublevel {
+    if (!stageId.startsWith('L')) return null;
+    final n = int.tryParse(stageId.substring(1));
+    if (n == null || n < 1 || n > 12) return null;
+    return '${LearnerLevel.values[(n - 1) ~/ 2].display}.${n.isOdd ? 1 : 2}';
+  }
 }
 
 final class CoursePick extends MissionPick {
