@@ -169,6 +169,7 @@ class CourseStudyItem {
       responseMode = json['responseMode'] as String?,
       skill = json['skill'] as String,
       sourceKo = json['sourceKo'] as String,
+      sourceImage = json['sourceImage'] as String?,
       sourceAnimation = json['sourceAnimation'] as String?,
       modelKo = json['modelKo'] as String,
       prompt = CurriculumText.fromJson(json['prompt'] as Map<String, dynamic>),
@@ -193,6 +194,7 @@ class CourseStudyItem {
   final String? responseMode;
   final String skill;
   final String sourceKo;
+  final String? sourceImage;
   final String? sourceAnimation;
   final String modelKo;
   final CurriculumText prompt;
@@ -223,6 +225,11 @@ class CourseStudyStory {
       assembly = CurriculumText.fromJson(
         json['activities'][1]['prompt'] as Map<String, dynamic>,
       ),
+      afterPlacement = [
+        for (final prompt
+            in json['activities'][1]['afterPlacement'] as List? ?? const [])
+          CurriculumText.fromJson(prompt as Map<String, dynamic>),
+      ],
       letters = _strings(json['activities'][1]['letters']);
 
   final Map<String, List<String>> text;
@@ -230,5 +237,12 @@ class CourseStudyStory {
   final CurriculumText recall;
   final CurriculumText example;
   final CurriculumText assembly;
+  final List<CurriculumText> afterPlacement;
+
+  CurriculumText assemblyPrompt(int placed) {
+    if (placed <= 0 || afterPlacement.isEmpty) return assembly;
+    return afterPlacement[(placed - 1).clamp(0, afterPlacement.length - 1)];
+  }
+
   final List<String> letters;
 }

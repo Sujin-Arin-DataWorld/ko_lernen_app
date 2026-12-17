@@ -1,4 +1,5 @@
 import '../../services/haptic_service.dart';
+
 import 'package:flutter/material.dart';
 
 import '../../l10n/generated/app_localizations.dart';
@@ -11,6 +12,7 @@ import 'quest_content.dart';
 import 'quest_flow.dart';
 import 'quest_layout.dart';
 import 'quest_models.dart';
+import 'quest_text.dart';
 
 /// Partikel-Pop Quest: Partikel per Drag & Drop in den Slot ziehen.
 ///
@@ -56,6 +58,10 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
   String get _suffix => (widget.data['suffix'] as String?) ?? '';
   int get _correctIndex => (widget.data['correctIndex'] as num?)?.toInt() ?? 0;
 
+  bool _isAccepted(int index) =>
+      index == _correctIndex ||
+      (widget.data['acceptedIndices'] as List? ?? const []).contains(index);
+
   List<String> get _options {
     final raw = widget.data['options'] as List? ?? const [];
     return raw.cast<String>();
@@ -73,7 +79,7 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
   }
 
   String get _fullSentence =>
-      '$_prefix${_options.isNotEmpty ? _options[_correctIndex] : ''}$_suffix';
+      '$_prefix${_options.isNotEmpty ? _options[_passed ? _droppedIndex! : _correctIndex] : ''}$_suffix';
 
   @override
   void initState() {
@@ -95,7 +101,7 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
   }
 
   Future<void> _onAccept(int idx) async {
-    if (_completed) return;
+    if (_completed || _tries >= 2) return;
 
     HapticService.selectionClick();
     setState(() {
@@ -119,7 +125,7 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
     final idx = _droppedIndex;
     if (_completed || idx == null) return;
 
-    final isCorrect = idx == _correctIndex;
+    final isCorrect = _isAccepted(idx);
 
     final instant = MediaQuery.disableAnimationsOf(context);
     if (isCorrect) {
@@ -129,36 +135,38 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
         _completed = true;
         _passed = true;
         _lastWrong = null;
+        _wrongFlash = false;
       });
       if (!instant) {
         await _scaleCtrl.forward();
         await _scaleCtrl.reverse();
         await Future<void>.delayed(const Duration(milliseconds: 200));
       }
-      if (mounted) setState(() => _showExplanation = true);
+      if (!mounted) return;
+      setState(() => _showExplanation = true);
       // 답 공개 후 정답 문장 1회 읽기(Fable 룰링, Fix round 1) — _fullSentence는
       // tool/generate_tts.py collect()의 particlePop 전용 브랜치가 모든
       // particlePop 퀘스트에 대해 무조건 수집하므로 canonical corpus에
       // 있음이 보장된다(STEP 0 확인).
-      if (mounted && widget.audioEnabled) {
+      if (widget.audioEnabled) {
         SoriSpeech.speak(_fullSentence);
       }
       _report(true);
     } else {
       SoundService.wrong();
-      _tries++;
+      final attempt = ++_tries;
       setState(() {
         _lastWrong = idx;
         _wrongFlash = !instant;
       });
       if (!instant) {
         await Future<void>.delayed(const Duration(milliseconds: 200));
-        if (mounted) {
-          setState(() => _wrongFlash = false);
-        }
+        // A later tap or reveal owns the slot while this flash is pending.
+        if (!mounted || _completed || attempt != _tries) return;
+        setState(() => _wrongFlash = false);
       }
 
-      if (_tries >= 2) {
+      if (attempt >= 2) {
         setState(() {
           _droppedIndex = _correctIndex;
           _completed = true;
@@ -167,12 +175,13 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
         if (!instant) {
           await Future<void>.delayed(const Duration(milliseconds: 200));
         }
-        if (mounted) setState(() => _showExplanation = true);
-        if (mounted && widget.audioEnabled) {
+        if (!mounted) return;
+        setState(() => _showExplanation = true);
+        if (widget.audioEnabled) {
           SoriSpeech.speak(_fullSentence);
         }
         _report(false);
-      } else if (mounted) {
+      } else {
         setState(() => _droppedIndex = null);
       }
     }
@@ -194,7 +203,7 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
 
   Widget _buildSlot(AppL10n t, SoriSurfaces s) {
     final hasValue = _droppedIndex != null;
-    final isCorrect = hasValue && _droppedIndex == _correctIndex;
+    final isCorrect = hasValue && _isAccepted(_droppedIndex!);
 
     Color slotColor;
     if (!hasValue) {
@@ -301,7 +310,7 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
   }
 
   SoriAnswerState _answerState(int index) {
-    if (_completed && index == _correctIndex) return SoriAnswerState.correct;
+    if (_completed && index == _droppedIndex) return SoriAnswerState.correct;
     if (_lastWrong == index) return SoriAnswerState.wrong;
     if (_droppedIndex == index) return SoriAnswerState.selected;
     return SoriAnswerState.idle;
@@ -317,10 +326,15 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
     }
     final t = AppL10n.of(context);
     final langCode = Localizations.localeOf(context).languageCode;
+    final orderedOptions = questDisplayOrder(
+      _options.length,
+      _prefix + _suffix,
+    );
     final s = SoriSurfaces.of(context);
+    final canReplay = _showExplanation && widget.audioEnabled;
 
     return QuestLayout(
-      showTtsSpeed: true,
+      showTtsSpeed: canReplay,
       action: ScenarioQuestAction(
         // 지시서 4.11 — _onAccept가 즉시 판정하므로 별도 확인 버튼이 없다
         // (hoerverstehen_quest.dart와 동일한 계약).
@@ -339,9 +353,8 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
           // Hinweis
           Text(
             t.particlePopHint,
-            style: SoriTextTheme.of(
-              context,
-            ).bodySmall.copyWith(color: s.textMuted),
+            style: SoriTextTheme.of(context).bodySmall
+                .copyWith(color: s.textMuted),
             textAlign: TextAlign.center,
           ),
           const SizedBox(height: 20),
@@ -356,28 +369,28 @@ class _ParticlePopQuestState extends State<ParticlePopQuest>
             ),
             child: _buildSentenceRow(s),
           ),
-          const SizedBox(height: 16),
-
-          // TTS-Button für vollständige Satz
-          Center(
-            child: SoriButton.outlined(
-              label: t.questReplayAudio,
-              semanticLabel: t.questReplayAudio,
-              icon: Icons.volume_up_rounded,
-              onTap: () => SoriSpeech.speak(_fullSentence),
+          if (canReplay) ...[
+            const SizedBox(height: 16),
+            Center(
+              child: SoriButton.outlined(
+                label: t.questReplayAudio,
+                semanticLabel: t.questReplayAudio,
+                icon: Icons.volume_up_rounded,
+                onTap: () => SoriSpeech.speak(_fullSentence),
+              ),
             ),
-          ),
+          ],
           const SizedBox(height: SoriGaps.questionToOptions),
 
           // Partikel-Chips
-          for (final entry in _options.asMap().entries) ...[
+          for (final (position, index) in orderedOptions.indexed) ...[
             SoriAnswerTile(
-              key: ValueKey('answer-${entry.key}'),
-              label: entry.value,
-              index: entry.key,
-              state: _answerState(entry.key),
-              selected: _droppedIndex == entry.key,
-              onTap: _completed ? null : () => _onAccept(entry.key),
+              key: ValueKey('answer-$index'),
+              label: _options[index],
+              index: position,
+              state: _answerState(index),
+              selected: _droppedIndex == index,
+              onTap: _completed ? null : () => _onAccept(index),
               compact: true,
             ),
             const SizedBox(height: SoriGaps.optionGap),

@@ -16,16 +16,16 @@
     },
     {
       "taskId": "KP20:production:01",
-      "sha256": "ce3d8141c86a5a143332579649df89fa16226115c629ff71aed1ec45e2d652e7",
+      "sha256": "ebf754c11ff04436fec237ae80ce0644668ed53be3efe1816cba221cd5f55963",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 듯하다 observational inference about guidance/term difficulty, not sole-cause proof or universal tested comprehension. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 듯하다 observational inference about guidance/term difficulty, not sole-cause proof or universal tested comprehension. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP20:grammar:02",
@@ -42,16 +42,16 @@
     },
     {
       "taskId": "KP20:production:02",
-      "sha256": "a05587130f6fb425fb3c305f4fe0ebacc2523bceb063104df6599b73e019b353",
+      "sha256": "e037cbdca6121f4f3642240025eaed9bfc17f30f44fa9a9ee248f3ae92ace77c",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 을 법하다 plausible confusion from circumstances, not observed universal confusion, permission or obligation. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 을 법하다 plausible confusion from circumstances, not observed universal confusion, permission or obligation. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP20:grammar:03",
@@ -68,16 +68,16 @@
     },
     {
       "taskId": "KP20:production:03",
-      "sha256": "9577579cf5edb383bc6ed4d24baa1da12c493df9b0364bac4946144410710853",
+      "sha256": "c2a7816fbb414b83731f20a2c3d5a22fa60e33e3cdcce0df9f5554bcea77cab0",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 으려나 보다 tentative intention from collecting data/searching rooms, not directly confirmed approval/schedule. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 으려나 보다 tentative intention from collecting data/searching rooms, not directly confirmed approval/schedule. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP20:grammar:04",
@@ -94,16 +94,16 @@
     },
     {
       "taskId": "KP20:production:04",
-      "sha256": "414eeb990f07811e497a295b34e1df3746ce5c8ad3347c45d427e26224479207",
+      "sha256": "30f2162d6f939b0e651636c42227bfe32a9bd1a616cd0616621d6a960d50182c",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 을 만하다 review/discussion worth, not predicted adoption, proven effectiveness or obligation. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 을 만하다 review/discussion worth, not predicted adoption, proven effectiveness or obligation. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP20:grammar:05",
@@ -120,16 +120,16 @@
     },
     {
       "taskId": "KP20:production:05",
-      "sha256": "2923658b5d16197dba580a121e181af16c046ed6c49ef17c16ecb2caab0695d7",
+      "sha256": "06e10587bb242bd27189a767f5d9680fa40fc526141e116f992d4dffde657acd",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 게 마련이다 attributed general expectation, not evidence that every case was observed or exceptions impossible. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 게 마련이다 attributed general expectation, not evidence that every case was observed or exceptions impossible. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP20:grammar:06",
@@ -146,16 +146,16 @@
     },
     {
       "taskId": "KP20:production:06",
-      "sha256": "88c7888efdb607d4ef6eb313751a06d49340689cc0bf487ea1593d9dd463f38d",
+      "sha256": "cbc6075657f80acae0f902f0359d84cff9ee4fbebc506e099ab2d30d82395c3f",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 기가 쉽다 conditional susceptibility to misunderstanding/confusion, not guaranteed failure or convenient action performance. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 기가 쉽다 conditional susceptibility to misunderstanding/confusion, not guaranteed failure or convenient action performance. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP20:grammar:07",
@@ -172,16 +172,16 @@
     },
     {
       "taskId": "KP20:production:07",
-      "sha256": "0f93dd77342ac264a160f305438c897d549ac85b4881b7ac92f31c7bb70080c0",
+      "sha256": "7e81de1a98440415b8da1f5c1a696b7952b571c159bd002351e1267da3f688ca",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 는 법이다 attributed general principle/tendency, not a step-by-step method or experimentally verified necessity. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 는 법이다 attributed general principle/tendency, not a step-by-step method or experimentally verified necessity. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP20:grammar:08",
@@ -198,16 +198,16 @@
     },
     {
       "taskId": "KP20:production:08",
-      "sha256": "35f56008852fd692b399dba038a182369883d43ffc994a1f40102a61c0d28f24",
+      "sha256": "3e1753620265d2a876785a76a11e8eeeb205b6f837a00c5cc198efa04074f513",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 는가 written open question about scope/interpretation, not an affirmative finding. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 는가 written open question about scope/interpretation, not an affirmative finding. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP20:grammar:09",
@@ -224,68 +224,68 @@
     },
     {
       "taskId": "KP20:production:09",
-      "sha256": "d4151ca3ff874221d4f71568379e8876bd59e0d947fb53c76594b5d8b36b5b80",
+      "sha256": "44442c7dd7d4a8d24ac6ab53a19e3568ed3fb3fdc82b4e879d818dc8ffb61678",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 는 것 같다 polite tentative judgement about data need/criteria difference, not confirmed insufficiency or known discrepancy. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 는 것 같다 polite tentative judgement about data need/criteria difference, not confirmed insufficiency or known discrepancy. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP20:listening:01",
-      "sha256": "f181d537e0da710bbcf61c49f090e8869276a5894d84640fb0f38e1d8f0c509e",
+      "sha256": "28ad037cafa7616492526be5a37e34c61b2e0b02419e872760e09c4dcb2cd1f1",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE: actual fictional expert/host interview,20/12 display-fatigue self-reports versus24/15 recycling-ease reports. Separate actual response count from unmeasured objective fatigue/waste and unsupported sole cause. Host raises certainty/scope/frequency with no new evidence; expert preserves valid count while correcting all/always/must. Unknown remaining answers not automatically adverse, review worth separate obligation, expected tendency separate law, intended follow-up inferred not approved. Comparable nonreplication can weaken scope, no invented result. Seven required criteria."
+      "note": "KO/EN/DE: actual fictional expert/host interview,20/12 display-fatigue self-reports versus24/15 recycling-ease reports. Separate actual response count from unmeasured objective fatigue/waste and unsupported sole cause. Host raises certainty/scope/frequency with no new evidence; expert preserves valid count while correcting all/always/must. Unknown remaining answers not automatically adverse, review worth separate obligation, expected tendency separate law, intended follow-up inferred not approved. Comparable nonreplication can weaken scope, no invented result. Seven required criteria. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP20:reading:01",
-      "sha256": "ec63ab926bb14b9c27c9395a6c35c38f2a3b9d00947e3e7485973522027bc52c",
+      "sha256": "5a96cee968002e29aa46ee8cce0987f79f5b3c036a1fe9f26cc2e07133a2d72d",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE: original abstract, overclaiming report and distinct commentary. Self-report definition, volunteers/single facility/no comparison arm, unknown nonparticipants and other changes; confirmed positive count not universal cause. Reporter alone claims mandatory adoption, no extra source. Commentary separates possibility/value/obligation/frequency and compares immediate full adoption versus limited follow-up under common verification/choice criteria with unknown costs. Seven required contrasts."
+      "note": "KO/EN/DE: original abstract, overclaiming report and distinct commentary. Self-report definition, volunteers/single facility/no comparison arm, unknown nonparticipants and other changes; confirmed positive count not universal cause. Reporter alone claims mandatory adoption, no extra source. Commentary separates possibility/value/obligation/frequency and compares immediate full adoption versus limited follow-up under common verification/choice criteria with unknown costs. Seven required contrasts. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP20:writing:01",
-      "sha256": "c946fe4cd72103d11edb704109a8a4e1945de0c2f18905518f96206eb219f339",
+      "sha256": "bd2440d67dad37b62d9aa966b1f73081c07ed9da39c4692d65c5a3d0b856941b",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE: two mandatory complete free fields, specialist and public summaries. Keep confirmed counts firm while reserving uncertain cause, preserve sample/selection bias/unmeasured outcomes, propose possible counterevidence without claiming it occurred. Explicitly compare full adoption and limited follow-up under same effect-verification/choice criteria. Source comparison and revision with certainty/frequency/obligation separately calibrated; full meaning and argument unscored."
+      "note": "KO/EN/DE: two mandatory complete free fields, specialist and public summaries. Keep confirmed counts firm while reserving uncertain cause, preserve sample/selection bias/unmeasured outcomes, propose possible counterevidence without claiming it occurred. Explicitly compare full adoption and limited follow-up under same effect-verification/choice criteria. Source comparison and revision with certainty/frequency/obligation separately calibrated; full meaning and argument unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP20:speaking:01",
-      "sha256": "28b7f979abdb5895ece21fbc8818b0752f04b2a9776e91fbbd5b27a3c1fa8be7",
+      "sha256": "842089f1d9542a6140e48ca858fbd86a715d1472a07f0ad3fedc375286c2611a",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE: polite equal colleague questions preserve expected benefit while challenging all/always/must separately, narrower joint conclusion and unknowns. Review worth versus effect likelihood in separate sentences, formal public briefing, Korean mediation of possibility-to-obligation and self-report-to-objective-effect transfer. Replay pauses/focus and revise; meaning/intonation unscored. EN/DE sequence and range punctuation reviewed: commas or ASCII range separator preserve the original meaning; KO source and assessment unchanged."
+      "note": "KO/EN/DE: polite equal colleague questions preserve expected benefit while challenging all/always/must separately, narrower joint conclusion and unknowns. Review worth versus effect likelihood in separate sentences, formal public briefing, Korean mediation of possibility-to-obligation and self-report-to-objective-effect transfer. Replay pauses/focus and revise; meaning/intonation unscored. EN/DE sequence and range punctuation reviewed: commas or ASCII range separator preserve the original meaning; KO source and assessment unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     }
   ]
 }

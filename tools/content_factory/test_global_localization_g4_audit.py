@@ -36,10 +36,10 @@ class GlobalLocalizationG4AuditTest(unittest.TestCase):
         self.assertNotIn("embedded_korean_term_de", review_counts)
         resolutions = self.summary["resolvedAuditNoteCounts"]
         self.assertEqual(
-            resolutions["explicit_korean_learning_or_culture_surface_en"], 3
+            resolutions["explicit_korean_learning_or_culture_surface_en"], 8
         )
         self.assertEqual(
-            resolutions["explicit_korean_learning_or_culture_surface_de"], 4
+            resolutions["explicit_korean_learning_or_culture_surface_de"], 9
         )
         self.assertEqual(
             resolutions["intentional_korean_recognition_surface_en"], 627
@@ -53,6 +53,16 @@ class GlobalLocalizationG4AuditTest(unittest.TestCase):
         self.assertEqual(self.summary["reviewFlaggedRecordCount"], 0)
         self.assertEqual(self.summary["topicMappedCount"], 9537)
         self.assertEqual(self.summary["topicReviewCount"], 0)
+
+    def test_reviewed_culture_examples_expire_after_a_text_change(self) -> None:
+        resolutions = audit.explicit_korean_surface_resolutions()
+        for row in self.payload["records"]:
+            if isinstance(resolutions.get(row["itemId"]), dict):
+                with self.subTest(id=row["itemId"]):
+                    self.assertTrue(audit.has_reviewed_korean_example(row, resolutions))
+                    for field in ("ko", "en", "de"):
+                        changed = {**row, field: row[field] + " 변경"}
+                        self.assertFalse(audit.has_reviewed_korean_example(changed, resolutions))
 
     def test_no_human_native_signoff_is_claimed(self) -> None:
         self.assertEqual(self.summary["humanNativeReviewedCount"], 0)

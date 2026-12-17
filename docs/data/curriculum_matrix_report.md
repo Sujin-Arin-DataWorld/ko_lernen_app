@@ -184,8 +184,8 @@
 | C2 | speechAct | `C2:speechAct:reformulate_paraphrase_rewrite:P` | P | scenario:c2_public_redress_briefing_2026, scenario:causal_claim_headline | no_approved_semantic_binding | `phase_task_path_connected` | KP26:writing:01, KP29:writing:01 · 문항/경로 계약 연결 · 전체 숙달 미검증 |
 | C2 | speechAct | `C2:speechAct:adjust_register_speech_style:P` | P | — | no_approved_semantic_binding | `phase_task_path_connected` | KP30:speaking:01 · 문항/경로 계약 연결 · 전체 숙달 미검증 |
 | C2 | speechAct | `C2:speechAct:mediate_between_parties:P` | P | scenario:c2_w10_history, scenario:relationship_story_reframing, unit:c2_05_relationship_narratives | no_approved_semantic_binding | `phase_task_path_connected` | KP28:speaking:01, KP30:speaking:01 · 문항/경로 계약 연결 · 전체 숙달 미검증 |
-| C2 | speechAct | `C2:speechAct:evaluate_assess_critique:P` | P | scenario:autonomous_delivery_liability, scenario:c2_w10_mandate, scenario:housing_tax_intergenerational, scenario:replication_failure_response, unit:c2_03_automation_redress | no_approved_semantic_binding | `phase_task_path_connected` | KP26:writing:01, KP29:writing:01 · 문항/경로 계약 연결 · 전체 숙달 미검증 |
-| C2 | speechAct | `C2:speechAct:persuade_argue_justify:P` | P | scenario:c2_w10_fandom, scenario:c2_w10_impact, scenario:protest_order_and_rights, unit:c2_01_interpretation_institutions, unit:c2_02_technology_public_ethics, unit:c2_04_sanction_accountability … | no_approved_semantic_binding | `phase_task_path_connected` | KP27:writing:01, KP29:writing:01 · 문항/경로 계약 연결 · 전체 숙달 미검증 |
+| C2 | speechAct | `C2:speechAct:evaluate_assess_critique:P` | P | scenario:autonomous_delivery_liability, scenario:c2_w10_limitation, scenario:c2_w10_mandate, scenario:housing_tax_intergenerational, scenario:replication_failure_response, unit:c2_03_automation_redress | no_approved_semantic_binding | `phase_task_path_connected` | KP26:writing:01, KP29:writing:01 · 문항/경로 계약 연결 · 전체 숙달 미검증 |
+| C2 | speechAct | `C2:speechAct:persuade_argue_justify:P` | P | scenario:c2_w10_fandom, scenario:c2_w10_impact, scenario:c2_w10_limitation, scenario:protest_order_and_rights, unit:c2_01_interpretation_institutions, unit:c2_02_technology_public_ethics … | no_approved_semantic_binding | `phase_task_path_connected` | KP27:writing:01, KP29:writing:01 · 문항/경로 계약 연결 · 전체 숙달 미검증 |
 | C2 | speechAct | `C2:speechAct:express_certainty_doubt_hedging:P` | P | scenario:automated_benefit_denial, scenario:climate_model_local_decision, scenario:diaspora_name_identity, scenario:family_memory_conflict, scenario:medical_uncertainty_consent, scenario:passive_voice_accountability … | no_approved_semantic_binding | `phase_task_path_connected` | KP29:speaking:01 · 문항/경로 계약 연결 · 전체 숙달 미검증 |
 | C2 | speechAct | `C2:speechAct:summarise_reconstruct:P` | P | scenario:c2_w10_record, scenario:central_local_disaster_responsibility | no_approved_semantic_binding | `phase_task_path_connected` | KP25:writing:01, KP30:writing:01 · 문항/경로 계약 연결 · 전체 숙달 미검증 |
 | C2 | speechAct | `C2:speechAct:manage_turns_interrupt_hold_floor:P` | P | — | no_approved_semantic_binding | `phase_task_path_connected` | KP28:speaking:01 · 문항/경로 계약 연결 · 전체 숙달 미검증 |
@@ -215,13 +215,13 @@
 
 - 콘텐츠 규모: 어휘 3352 · 문법 264 · 시나리오 219 · 코스유닛 48 · cloze 2749 · satz 3269 · 스몰토크 590 · 미디어 136 · 발음 84 · 문화노트 36
 - 매트릭스 규모: 주제 32 · 기능 39 · 텍스트 유형 31 · 어휘 영역 26 · 기능 문법 34 · 국제통용 문법 336
-- 갭 행 합계: **501** (`tool/curriculum_matrix_gaps.csv`)
+- 갭 행 합계: **497** (`tool/curriculum_matrix_gaps.csv`)
 
 | 레벨 | 주제(필수) ✅/🟡/❌ | 국제통용 문법 match/mismatch/missing | 브리프 하이라이트 ✅/🟡/❌ | 담화 특징 ✅/❌ | 기능(산출) ✅/🟡/❌ | 텍스트 유형 ✅/🟡/❌/⛔ | 어휘 영역 ✅/🟡/❌ | 문체 ✅/❌ | 시나리오 미연결 문법/전체 |
 |---|---|---|---|---|---|---|---|---|---|
-| A1 | 17/0/0 | 45/0/0 (of 45) | 24/2/1 | 2/0 | 11/4/0 | 4/0/1/5 | 14/0/0 | 2/1 | 28/55 |
-| A2 | 17/0/0 | 43/0/2 (of 45) | 16/8/0 | 1/1 | 8/6/1 | 2/0/3/5 | 11/0/0 | 3/1 | 45/63 |
-| B1 | 18/0/0 | 14/9/44 (of 67) | 7/10/4 | 4/0 | 12/3/0 | 1/1/1/6 | 9/0/0 | 4/0 | 26/38 |
+| A1 | 17/0/0 | 45/0/0 (of 45) | 24/2/1 | 2/0 | 11/4/0 | 4/0/1/5 | 14/0/0 | 2/1 | 26/55 |
+| A2 | 17/0/0 | 43/0/2 (of 45) | 16/8/0 | 1/1 | 8/6/1 | 2/0/3/5 | 11/0/0 | 3/1 | 44/63 |
+| B1 | 18/0/0 | 14/9/44 (of 67) | 7/10/4 | 4/0 | 12/3/0 | 1/1/1/6 | 9/0/0 | 4/0 | 25/38 |
 | B2 | 17/0/0 | 16/8/43 (of 67) | 5/3/9 | 3/1 | 12/1/1 | 2/0/0/7 | 7/0/0 | 4/0 | 37/54 |
 | C1 | 12/0/0 | 6/6/44 (of 56) | 1/9/4 | 3/1 | 9/2/1 | 2/0/0/7 | 4/0/2 | 3/1 | 10/28 |
 | C2 | 12/0/0 | 6/10/40 (of 56) | 3/0/5 | 3/0 | 10/0/2 | 1/1/0/8 | 6/0/0 | 3/4 | 11/26 |
@@ -321,9 +321,7 @@
 | ✅ covered | ≤8어절·절 ≤2(-고/-지만/-어서) | grammar_a1_sequence_connector, grammar_a1_want, grammar_a2_after_finishing, grammar_a2_cause_sequence … | A1/A2/B2/C1 |
 | ✅ covered | 해요체 기본 + 합쇼체 자기소개 산출 | grammar_a1_formal_statement, grammar_a1_polite_present | A1 |
 
-**⚠️ 문법 화면에만 있고 어떤 시나리오·미디어 대사에도 연결되지 않은 A1 문법 (28/55):** `grammar_a1_action_location_particle`, `grammar_a1_approx`, `grammar_a1_cannot_short`, `grammar_a1_copula_negation`, `grammar_a1_duration_span`, `grammar_a1_formal_command`, `grammar_a1_formal_question`, `grammar_a1_from_until`, `grammar_a1_long_negation`, `grammar_a1_motion_purpose`, `grammar_a1_polite_present`, `grammar_a1_possessive_particle`, `grammar_a1_sequence_connector`, `grammar_a1_service_location_question`, `grammar_a1_spoken_dative`, `grammar_a1_subject_new`, `grammar_a1_subject_particle`, `grammar_a1_topic_contrast`, `grammar_a1_topic_particle`, `grammar_a1_which_question`, `grammar_a1_with_connector`, `grammar_a2_ability`, `grammar_a2_contrast`, `grammar_a2_dative_person`, `grammar_a2_inability`, `grammar_a2_lets_formal`, `grammar_b1_after`, `grammar_b1_honorific_subject_kkeyseo`
-
-**⚠️ 시나리오·미디어가 참조하지만 grammar.csv 에 없는 문법 id (18):** `grammar_a1_exist_have`, `grammar_a1_feeling_adj`, `grammar_a1_please_do`, `grammar_a1_really_question`, `grammar_a1_shall_we`, `grammar_a1_want_to`, `grammar_a1_weather_come`, `grammar_a1_where_is`, `grammar_a2_background_reason`, `grammar_a2_banmal_base`, `grammar_a2_because_nikka`, `grammar_a2_can_cannot`, `grammar_a2_confirmation_tag`, `grammar_a2_experience`, `grammar_a2_if_when`, `grammar_a2_progressive_form`, `grammar_a2_reminder`, `grammar_a2_wanna`
+**⚠️ 문법 화면에만 있고 어떤 시나리오·미디어 대사에도 연결되지 않은 A1 문법 (26/55):** `grammar_a1_action_location_particle`, `grammar_a1_approx`, `grammar_a1_cannot_short`, `grammar_a1_copula_negation`, `grammar_a1_duration_span`, `grammar_a1_formal_command`, `grammar_a1_formal_question`, `grammar_a1_from_until`, `grammar_a1_long_negation`, `grammar_a1_polite_present`, `grammar_a1_possessive_particle`, `grammar_a1_sequence_connector`, `grammar_a1_service_location_question`, `grammar_a1_spoken_dative`, `grammar_a1_subject_new`, `grammar_a1_subject_particle`, `grammar_a1_topic_contrast`, `grammar_a1_topic_particle`, `grammar_a1_which_question`, `grammar_a1_with_connector`, `grammar_a2_contrast`, `grammar_a2_dative_person`, `grammar_a2_inability`, `grammar_a2_lets_formal`, `grammar_b1_after`, `grammar_b1_honorific_subject_kkeyseo`
 
 ### A1 기능(화행)
 
@@ -468,7 +466,7 @@
 | ✅ covered | 이유 + 행동 의도 결합(비가 오니까 택시를 타려고 해요) | grammar_a2_cause_nikka, grammar_b1_intention | A1 |
 | ❌ missing | 반말 인지(친한 사이 대화문) |  |  |
 
-**⚠️ 문법 화면에만 있고 어떤 시나리오·미디어 대사에도 연결되지 않은 A2 문법 (45/63):** `grammar_a1_future_modifier`, `grammar_a1_honorific_kke`, `grammar_a1_or_particle`, `grammar_a1_past_modifier`, `grammar_a1_present_modifier`, `grammar_a2_additive_location`, `grammar_a2_adverbial`, `grammar_a2_after_finishing`, `grammar_a2_among_set`, `grammar_a2_available_if`, `grammar_a2_become`, `grammar_a2_busy_cause`, `grammar_a2_change`, `grammar_a2_each`, `grammar_a2_exclamation`, `grammar_a2_from_person`, `grammar_a2_gentle_question`, `grammar_a2_humble_give`, `grammar_a2_in_progress`, `grammar_a2_irregular_bieup`, `grammar_a2_irregular_digeut`, `grammar_a2_irregular_eu`, `grammar_a2_irregular_rieul`, `grammar_a2_like`, `grammar_a2_no_choice_but`, `grammar_a2_nominalizer_eum`, `grammar_a2_only_negative`, `grammar_a2_or_verbs`, `grammar_a2_permission_check_batch20`, `grammar_a2_preference_soft_batch20`, `grammar_a2_purpose`, `grammar_a2_reason_because`, `grammar_a2_recommendation`, `grammar_a2_shall_we_time`, `grammar_a2_simultaneous`, `grammar_a2_spoken_result`, `grammar_a2_starting_point`, `grammar_a2_tentative_intention`, `grammar_a2_toward_person`, `grammar_a2_when`, `grammar_a2_written_directive`, `grammar_b1_duration`, `grammar_b1_experience`, `grammar_b1_nominalization`, `grammar_b1_since`
+**⚠️ 문법 화면에만 있고 어떤 시나리오·미디어 대사에도 연결되지 않은 A2 문법 (44/63):** `grammar_a1_future_modifier`, `grammar_a1_honorific_kke`, `grammar_a1_or_particle`, `grammar_a1_past_modifier`, `grammar_a1_present_modifier`, `grammar_a2_additive_location`, `grammar_a2_adverbial`, `grammar_a2_after_finishing`, `grammar_a2_among_set`, `grammar_a2_available_if`, `grammar_a2_become`, `grammar_a2_busy_cause`, `grammar_a2_change`, `grammar_a2_each`, `grammar_a2_exclamation`, `grammar_a2_from_person`, `grammar_a2_gentle_question`, `grammar_a2_humble_give`, `grammar_a2_in_progress`, `grammar_a2_irregular_bieup`, `grammar_a2_irregular_digeut`, `grammar_a2_irregular_rieul`, `grammar_a2_like`, `grammar_a2_no_choice_but`, `grammar_a2_nominalizer_eum`, `grammar_a2_only_negative`, `grammar_a2_or_verbs`, `grammar_a2_permission_check_batch20`, `grammar_a2_preference_soft_batch20`, `grammar_a2_purpose`, `grammar_a2_reason_because`, `grammar_a2_recommendation`, `grammar_a2_shall_we_time`, `grammar_a2_simultaneous`, `grammar_a2_spoken_result`, `grammar_a2_starting_point`, `grammar_a2_tentative_intention`, `grammar_a2_toward_person`, `grammar_a2_when`, `grammar_a2_written_directive`, `grammar_b1_duration`, `grammar_b1_experience`, `grammar_b1_nominalization`, `grammar_b1_since`
 
 ### A2 기능(화행)
 
@@ -615,7 +613,7 @@
 | ✅ covered | 완곡어법(-는 게 어때요/-을 것 같아요/-아 주시면 좋겠다) | grammar_b1_soft_request, grammar_b1_soft_request_batch19 | B1 |
 | ✅ covered | 사건→원인→결과→의견 담화(-기 때문에/-(으)ㄹ 텐데) | grammar_a2_reason_because, grammar_b1_expectation, grammar_b1_nominalizer_gi, grammar_b2_formal_reason … | A2/B1/B2 |
 
-**⚠️ 문법 화면에만 있고 어떤 시나리오·미디어 대사에도 연결되지 않은 B1 문법 (26/38):** `grammar_b1_about`, `grammar_b1_concede_but`, `grammar_b1_conceded_context_batch20`, `grammar_b1_conditional_geodeun`, `grammar_b1_consequence`, `grammar_b1_expectation`, `grammar_b1_indirect_command`, `grammar_b1_indirect_question`, `grammar_b1_indirect_suggestion`, `grammar_b1_irregular_hieut`, `grammar_b1_irregular_reu`, `grammar_b1_irregular_siot`, `grammar_b1_near_miss`, `grammar_b1_negative_cause`, `grammar_b1_planned_future`, `grammar_b1_prepared_state`, `grammar_b1_proportional_mankeum`, `grammar_b1_recalled_past`, `grammar_b1_scheduled_arrangement`, `grammar_b1_self_prompt`, `grammar_b1_self_should`, `grammar_b1_soft_request`, `grammar_b1_state_while`, `grammar_b1_tendency`, `grammar_b1_tentative_plan_batch20`, `grammar_b1_while_already`
+**⚠️ 문법 화면에만 있고 어떤 시나리오·미디어 대사에도 연결되지 않은 B1 문법 (25/38):** `grammar_b1_about`, `grammar_b1_concede_but`, `grammar_b1_conceded_context_batch20`, `grammar_b1_conditional_geodeun`, `grammar_b1_consequence`, `grammar_b1_expectation`, `grammar_b1_indirect_question`, `grammar_b1_indirect_suggestion`, `grammar_b1_irregular_hieut`, `grammar_b1_irregular_reu`, `grammar_b1_irregular_siot`, `grammar_b1_near_miss`, `grammar_b1_negative_cause`, `grammar_b1_planned_future`, `grammar_b1_prepared_state`, `grammar_b1_proportional_mankeum`, `grammar_b1_recalled_past`, `grammar_b1_scheduled_arrangement`, `grammar_b1_self_prompt`, `grammar_b1_self_should`, `grammar_b1_soft_request`, `grammar_b1_state_while`, `grammar_b1_tendency`, `grammar_b1_tentative_plan_batch20`, `grammar_b1_while_already`
 
 ### B1 기능(화행)
 
@@ -664,7 +662,7 @@
 | ✅ covered | `feelings_emotions_character` 감정·성격 어휘 | 74 |
 | ✅ covered | `language_metalanguage` 언어·문법·화법 메타언어 | 12 |
 | ✅ covered | `technology_devices_internet` 기기·인터넷·디지털 어휘 | 44 |
-| ✅ covered | `fixed_expressions_collocations` 관용 표현·연어·담화 표지(품사=표현) | 128 |
+| ✅ covered | `fixed_expressions_collocations` 관용 표현·연어·담화 표지(품사=표현) | 133 |
 | ➕ beyond_matrix | `argumentation_evaluation_lexis` 논증·평가·근거 어휘 | 10 |
 | ➕ beyond_matrix | `body_health_symptoms` 신체·증상·의료 | 29 |
 | ➕ beyond_matrix | `colours_shapes_description` 색·모양·기본 묘사 형용사 | 36 |
@@ -803,7 +801,7 @@
 | ✅ covered | `media_pop_culture_vocab` 미디어·대중문화 어휘 | 36 |
 | ✅ covered | `etiquette_honorific_lexis` 예절·높임·호칭 어휘 | 28 |
 | ✅ covered | `professions_workplace` 직업·직장 어휘 | 69 |
-| ✅ covered | `fixed_expressions_collocations` 관용 표현·연어·담화 표지(품사=표현) | 104 |
+| ✅ covered | `fixed_expressions_collocations` 관용 표현·연어·담화 표지(품사=표현) | 106 |
 | ➕ beyond_matrix | `arts_history_memory_lexis` 예술·역사·기억 담화 어휘 | 10 |
 | ➕ beyond_matrix | `colours_shapes_description` 색·모양·기본 묘사 형용사 | 4 |
 | ➕ beyond_matrix | `family_kinship_address_terms` 가족·친족 호칭·관계어 | 106 |
@@ -1025,8 +1023,8 @@
 | ✅ covered | `reformulate_paraphrase_rewrite` 바꿔 말하기·문장 고쳐 쓰기 | discourse | production | 2 | 0 |
 | ❌ missing | `adjust_register_speech_style` 말투·존댓말·호칭 조절하기 | discourse | production | 0 | 0 |
 | ✅ covered | `mediate_between_parties` 당사자 사이 중재·조정하기 | discourse | production | 2 | 1 |
-| ✅ covered | `evaluate_assess_critique` 평가·비판·한계 지적하기 | attitude | production | 4 | 1 |
-| ✅ covered | `persuade_argue_justify` 설득·논증·정당화하기 | suasion | production | 3 | 4 |
+| ✅ covered | `evaluate_assess_critique` 평가·비판·한계 지적하기 | attitude | production | 5 | 1 |
+| ✅ covered | `persuade_argue_justify` 설득·논증·정당화하기 | suasion | production | 4 | 4 |
 | ✅ covered | `express_certainty_doubt_hedging` 확신·의심·완곡 표현하기 | attitude | production | 7 | 0 |
 | ✅ covered | `summarise_reconstruct` 요약·재구성하기 | information | production | 2 | 0 |
 | ❌ missing | `manage_turns_interrupt_hold_floor` 발언권 관리·끼어들기 | discourse | production | 0 | 0 |

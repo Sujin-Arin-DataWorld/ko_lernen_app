@@ -1419,7 +1419,7 @@
       "requirementKeys": [],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "이유를 담은 변경 메모",
@@ -1473,7 +1473,8 @@
             "options": [],
             "acceptedAnswers": [
               "내일 세 시에 도서관에서 만날까요?",
-              "그러면 내일 세 시에 도서관에서 만날까요?"
+              "그러면 내일 세 시에 도서관에서 만날까요?",
+              "내일 세 시에 도서관에서 만나는 건 어때요?"
             ],
             "rejectedAnswers": [
               "내일 네 시에 도서관에서 만날까요?",
@@ -1526,7 +1527,8 @@
             "options": [],
             "acceptedAnswers": [
               "내일 두 시에 카페에서 만날까요?",
-              "그러면 내일 두 시에 카페에서 만날까요?"
+              "그러면 내일 두 시에 카페에서 만날까요?",
+              "내일 두 시에 카페에서 만나는 건 어때요?"
             ],
             "rejectedAnswers": [
               "내일 다섯 시에 카페에서 만날까요?",
@@ -2435,7 +2437,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-으시- 문장 만들기",
@@ -2467,7 +2469,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "선생님이 지금 오세요."
+              "선생님이 지금 오세요.",
+              "지금 선생님께서 오세요."
             ],
             "rejectedAnswers": [
               "선생님이 지금 와요."
@@ -2495,7 +2498,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "할머니가 지금 쉬세요."
+              "할머니가 지금 쉬세요.",
+              "지금 할머니께서 쉬세요."
             ],
             "rejectedAnswers": [
               "할머니가 지금 쉬어요."
@@ -2771,7 +2775,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-지만 문장 만들기",
@@ -2803,7 +2807,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "방은 작지만 깨끗해요."
+              "방은 작지만 깨끗해요.",
+              "방이 작지만 깨끗해요."
             ],
             "rejectedAnswers": [
               "방은 작지만 더러워요."
@@ -2831,7 +2836,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "가방은 비싸지만 가벼워요."
+              "가방은 비싸지만 가벼워요.",
+              "가방이 비싸지만 가벼워요."
             ],
             "rejectedAnswers": [
               "가방은 싸지만 무거워요."
@@ -2855,7 +2861,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "보다 문장 만들기",
@@ -2887,7 +2893,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "오늘은 어제보다 추워요."
+              "오늘은 어제보다 추워요.",
+              "오늘이 어제보다 더 추워요."
             ],
             "rejectedAnswers": [
               "어제는 오늘보다 추워요."
@@ -2915,7 +2922,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "책은 연필보다 무거워요."
+              "책은 연필보다 무거워요.",
+              "책이 연필보다 더 무거워요."
             ],
             "rejectedAnswers": [
               "연필은 책보다 무거워요."
@@ -3191,7 +3199,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-어야 되다 문장 만들기",
@@ -3251,7 +3259,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "표를 사야 돼요."
+              "표를 사야 돼요.",
+              "입장 전에 표를 사야 돼요."
             ],
             "rejectedAnswers": [
               "표를 사도 돼요."

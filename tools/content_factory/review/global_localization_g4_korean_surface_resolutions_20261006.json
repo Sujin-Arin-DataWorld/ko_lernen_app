@@ -4,6 +4,29 @@
   "reviewedDate": "2026-10-06",
   "humanNativeSignoff": false,
   "policy": "These entries only resolve embedded-Korean structural review flags. They do not certify EN/DE native fluency or human-native QA.",
+  "textBoundReviewDate": "2026-12-03",
+  "textBoundItems": {
+    "culture_note_005": {
+      "textSha256": "c634e3db3c5de321671983305dd5bfd29f3a4ed21b9102ac0a272120c8d09e8a",
+      "reason": "The example compares the standard spelling 파이팅 with the variant 화이팅."
+    },
+    "culture_note_006": {
+      "textSha256": "b91192a85c6c614e2a730917570f4400d2581c9f2bbd6b0cc42232a6b7e41ddf",
+      "reason": "진짜? and 진짜 맛있어요 illustrate the difference between reacting to news and intensifying a compliment."
+    },
+    "culture_note_008": {
+      "textSha256": "7de2f0b98f75d3631f0dadfba6ea79f4e8950decf661db70df56340f4f881dd7",
+      "reason": "The translations compare the dictionary form 맛있다 with the spoken exclamation 맛있어."
+    },
+    "culture_note_009": {
+      "textSha256": "14e8c6017bd9275fc586c476cd6937b92c10ae8ae1aac2e084dc748f4e4f1b9e",
+      "reason": "빨리빨리 is the repeated expression whose meaning and tone are explained."
+    },
+    "culture_note_027": {
+      "textSha256": "60b5f9eb11a80a69049be08d3e09d840194b06f0011b065419a0ee1eda4d2058",
+      "reason": "Both translations explicitly introduce 온돌 as the Korean name for floor heating."
+    }
+  },
   "items": {
     "listening.a1.dance_class_register.sentence#prompt": "The quoted Korean fragment '여기 서' is itself the object of the listening-form judgment and must remain visible in EN/DE guidance.",
     "culture_note_022": "The German culture note intentionally shows the Korean term 첫눈 as the cultural/language object being explained.",

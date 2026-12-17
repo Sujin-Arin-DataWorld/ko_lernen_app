@@ -20,24 +20,9 @@ typedef _LexicalAnswerKey = ({
   String fullKo,
 });
 
-// These corpus-matched lexical targets are price, month and time-adverb vocabulary, with
-// contextual meaning cues and distinct distractors, rather than number guesses.
-// Their complete source keys keep this exception from accepting new items.
+// The only remaining one-syllable answer is the adverb 곧. Its source ID
+// and full sentence pin the exception to the reviewed item.
 const _singleSyllableLexicalCases = <_LexicalAnswerKey>{
-  (
-    id: 'cloze_a1_0422',
-    sourceVocabId: 'vocab_a1_0488',
-    answer: '값',
-    fullKo: '이 신발 값은 싸요.',
-  ),
-  (
-    id: 'cloze_a1_0638',
-    sourceVocabId: 'vocab_a1_0704',
-    answer: '달',
-    fullKo: '일 년은 열두 달이에요.',
-  ),
-  // C3-T8 (2026-11-27): 곧 is a one-syllable adverb that takes no particle;
-  // its distractors are other adverbs (열심히, 깜짝, 혼자).
   (
     id: 'cloze_a2_0611',
     sourceVocabId: 'vocab_a2_0804',
@@ -145,10 +130,10 @@ void main() {
   });
 
   group('single-syllable lexical answer boundaries', () {
-    test('the two corpus cases retain their exact source fields', () {
-      final raw =
-          jsonDecode(File('assets/data/cloze.json').readAsStringSync())
-              as Map<String, dynamic>;
+    test('each one-syllable exception retains its exact source fields', () {
+      final raw = jsonDecode(
+        File('assets/data/cloze.json').readAsStringSync(),
+      ) as Map<String, dynamic>;
       final items = (raw['items'] as List).cast<Map<String, dynamic>>();
       for (final key in _singleSyllableLexicalCases) {
         final item = items.singleWhere((item) => item['id'] == key.id);

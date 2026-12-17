@@ -16,16 +16,16 @@
     },
     {
       "taskId": "KP15:production:01",
-      "sha256": "3a42174e5623e08995f6b6e55f8194e5c953a945591b05dc213d7f5c5fbae2d4",
+      "sha256": "69a794dc302138aae1a150213e5730e39a4099f9ddcd4c6963a879e9cfd148aa",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Observed weather/crowd state followed by change with 더니; chronology not causal inversion. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Observed weather/crowd state followed by change with 더니; chronology not causal inversion. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP15:grammar:02",
@@ -68,16 +68,16 @@
     },
     {
       "taskId": "KP15:production:03",
-      "sha256": "daab3fe6f8f94b6f5f288ac9f1ac2721af1523a5005d1218fdaeddfeb20eb113",
+      "sha256": "2fbab16e50953b8b8d6c01ba4a4213d33febc48c3909343f05037835ee7705f7",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Reason for renewed question/original-source check with 기에; judgement versus observation preserved. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Reason for renewed question/original-source check with 기에; judgement versus observation preserved. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP15:grammar:04",
@@ -172,16 +172,16 @@
     },
     {
       "taskId": "KP15:production:07",
-      "sha256": "6706d3ab418dd355fc16382cd7eeac5356f0ac25715c8984c7f0d02c7d2d5780",
+      "sha256": "a21fa74794376394f309326daec0505952922aa1cbaab6ee08988d228f6d1a4b",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Formal 인하여 does not itself blame; weather/outage causal claim still requires source verification. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Formal 인하여 does not itself blame; weather/outage causal claim still requires source verification. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP15:grammar:08",
@@ -198,16 +198,16 @@
     },
     {
       "taskId": "KP15:production:08",
-      "sha256": "d91e551c9e51ac9a68b4fbceab16324a4a2f0d307856c418bc2ac4cf83dc0d7c",
+      "sha256": "abcda239dbfc487a7e971d9745eb368bd36886a498b5feed87d8e8c27cc92836",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 사이에 locates event within absence/phone-call period; temporal overlap not intention or cause. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 사이에 locates event within absence/phone-call period; temporal overlap not intention or cause. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP15:grammar:09",
@@ -224,16 +224,16 @@
     },
     {
       "taskId": "KP15:production:09",
-      "sha256": "950394d10e73a946c998a38987b326c9a38ed757ac525297a0613af24c896b9b",
+      "sha256": "3d34d44e5e0732abad52960837cc01aea1bd0ed3cd104ca5cb685747a66a8181",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 김에 adds intentional document delivery/record check to existing trip opportunity, not cancellation. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: 김에 adds intentional document delivery/record check to existing trip opportunity, not cancellation. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP15:grammar:10",
@@ -380,68 +380,68 @@
     },
     {
       "taskId": "KP15:production:15",
-      "sha256": "72cadd65fa5542248ea6e591125e5f67dd336f58f48d4c356e08da07717a9eef",
+      "sha256": "9c216ea4964884081dbb41d7b32027dd6e18ebcef535269c88341f82201f3011",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Spiral 어 있다 resultant open/closed state in record/photo, not actor identity, intention or current action. Held-out conditions and critical contrast, unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Spiral 어 있다 resultant open/closed state in record/photo, not actor identity, intention or current action. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP15:listening:01",
-      "sha256": "e504100c0b4c39815b9c57d730a56516b9d90c3c11c32322de1b51d03c7127fd",
+      "sha256": "97c3a4bf02779976772283201522ab829be5b67925153f57ffe395002945a8a5",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE: actual fictional work report contrasts formal weather announcement, unexpected outage, participant blame, overlapping speech and staff repetition evaluation. Distinguishes avoided fall, completed personal memo deletion, preserved official record, ongoing check and uncertain notice-change cause. Seven required contrasts; loudness not stance criterion."
+      "note": "KO/EN/DE: actual fictional work report contrasts formal weather announcement, unexpected outage, participant blame, overlapping speech and staff repetition evaluation. Distinguishes avoided fall, completed personal memo deletion, preserved official record, ongoing check and uncertain notice-change cause. Seven required contrasts; loudness not stance criterion. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP15:reading:01",
-      "sha256": "db81c87d5edfe31e30be944d16dd2638f6adf21cf1fdf28eeb899896b20699b7",
+      "sha256": "a3674f369eddc52aa0420b1004dfad41751d808ccf5a32b9d2c384d6556693e5",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE: two actual sources, a fictional news article and internal report with purpose/records/limits/follow-up. Participant quote versus reporter inference, shared delay count, absent question-count comparison, scheme co-occurrence not causality; employment/consumption effects unmeasured. Facility contact not assigned blame, extra equipment unapproved."
+      "note": "KO/EN/DE: two actual sources, a fictional news article and internal report with purpose/records/limits/follow-up. Participant quote versus reporter inference, shared delay count, absent question-count comparison, scheme co-occurrence not causality; employment/consumption effects unmeasured. Facility contact not assigned blame, extra equipment unapproved. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP15:writing:01",
-      "sha256": "96f15c024f95482dd2576d02726265a6d8e159cdd2a53c824da5306f814c0ef2",
+      "sha256": "2a75dd79bb4aebe69b8064b6bf643bff16d619444f50671b36f8157ba68978c0",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE: two required free texts, headed report and formal facilities email. Same sources/facts, complaint basis versus requested investigation/response timing, no strengthened cause/liability/purchase approval; near miss and personal-versus-official record scope. No automatic semantic or style score."
+      "note": "KO/EN/DE: two required free texts, headed report and formal facilities email. Same sources/facts, complaint basis versus requested investigation/response timing, no strengthened cause/liability/purchase approval; near miss and personal-versus-official record scope. No automatic semantic or style score. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP15:speaking:01",
-      "sha256": "3b8cc4f981f1872cd7d383e986f70166aef71df5c08b2402c99309e5be7b655d",
+      "sha256": "479729f52133b98a3797bb757a2acf6424e9c0a09dc4844a79fdf9eb7a952c0a",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE: polite colleague explanation then formal work report, distinct repetition evaluation/completed deletion/avoided fall/ongoing check. Compare 탓에 and 인하여 without erasing original source; replay pauses, meaning and intonation unscored."
+      "note": "KO/EN/DE: polite colleague explanation then formal work report, distinct repetition evaluation/completed deletion/avoided fall/ongoing check. Compare 탓에 and 인하여 without erasing original source; replay pauses, meaning and intonation unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     }
   ]
 }

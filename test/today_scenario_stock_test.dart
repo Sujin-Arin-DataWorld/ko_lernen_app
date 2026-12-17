@@ -61,25 +61,27 @@ void main() {
       }
       final units = catalog.levels.skip(9).expand((level) => level.units);
       final advanced = units.expand((unit) => unit.objectivePractice).toList();
+      Set<String> authoredIds(String path) {
+        final source = data(path);
+        return {
+          for (final unit in units)
+            for (final row in (source[unit.id] as List? ?? const []))
+              row['id'] as String,
+        };
+      }
+
       const lessons = 'docs/curriculum/level_canon/lessons';
+      final originalIds = authoredIds('$lessons/goal_practice_advanced.json');
+      expect(originalIds, hasLength(11));
       final goalSources = Directory(lessons).listSync().whereType<File>().where(
         (file) =>
             RegExp(r'^goal_practice_.*\.json$')
                 .hasMatch(file.uri.pathSegments.last),
       );
-      Set<String> authoredIds(Map<String, dynamic> source) => {
-        for (final unit in units)
-          for (final row in (source[unit.id] as List? ?? const []))
-            row['id'] as String,
-      };
-      expect(
-        authoredIds(data('$lessons/goal_practice_advanced.json')),
-        hasLength(11),
-      );
       expect(
         advanced.map((item) => item.id),
         unorderedEquals({
-          for (final file in goalSources) ...authoredIds(data(file.path)),
+          for (final file in goalSources) ...authoredIds(file.path),
         }),
       );
       for (final item in advanced) {

@@ -213,9 +213,11 @@ class TestBatch33NeverTouchesLiveAssets(unittest.TestCase):
         live_rows = _load_vocab_rows(VOCAB_CSV)
         live_counts = Counter(r["korean"] for r in live_rows)
         live_by_id = {r["id"]: r for r in live_rows}
+        from course_content_revisions import predecessor, read
+        entries = read(REPO_ROOT)
         for row in _load_vocab_rows(ROWS_CSV):
             self.assertEqual(live_counts.get(row["korean"], 0), 1, row["korean"])
-            self.assertEqual(live_by_id.get(row["id"]), row, f"{row['id']}: live row differs from draft")
+            self.assertEqual(predecessor("vocab", live_by_id[row["id"]], entries), row, f"{row['id']}: live row differs from draft")
 
     def test_no_overlap_with_prior_reinforcement_drafts(self):
         draft_korean = {r["korean"] for r in _load_vocab_rows(ROWS_CSV)}

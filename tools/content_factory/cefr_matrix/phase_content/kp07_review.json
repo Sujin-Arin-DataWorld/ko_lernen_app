@@ -198,16 +198,16 @@
     },
     {
       "taskId": "KP07:writing:01",
-      "sha256": "10ce4edde41473b981d6311f7b8eaa0bd05af5123e341de49472132f84c590f6",
+      "sha256": "34197b083183715b55d1ba31866e850801fe22ccb3a1a2e3e03d2586012809e4",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "Bounded repair preserves background, inference with explicit uncertainty, unanswered proposal and speaker follow-up responsibility."
+      "note": "Bounded repair preserves background, inference with explicit uncertainty, unanswered proposal and speaker follow-up responsibility. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP07:speaking:01",
@@ -341,16 +341,16 @@
     },
     {
       "taskId": "KP07:production:07",
-      "sha256": "64c3bddb406f883c03dcb9f4039bd45b2619174e206583f7cc5bd61cbedc8b52",
+      "sha256": "0b124a44930e1c35bc94783e6f47ae225478ded6acfb2e870fd863192c4e4a97",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: first-person commitment, not third-person promise ending. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: first-person commitment, not third-person promise ending. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP07:production:08",
@@ -380,16 +380,16 @@
     },
     {
       "taskId": "KP07:production:10",
-      "sha256": "e9edfa169e50e5ce8356f4e0d720dec4cee064d2cd5436ec872f58f782ab5f8e",
+      "sha256": "c9eb376baeaa007c7acb06f660c516ea992b5e5c96f9d5f3dfc27056ee9bb8dc",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: assignment-driven change, no invented voluntary choice. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: assignment-driven change, no invented voluntary choice. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP07:production:11",
@@ -406,16 +406,16 @@
     },
     {
       "taskId": "KP07:production:12",
-      "sha256": "0245146c6a0e8e9ce6655be341cf9675b6d1e1ea38f487f84b89fbc64ddc06de",
+      "sha256": "9db921e178653e75a420d1af17deb9180388128313d48aa598062c04617570e2",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: apology cause and effect preserve direction. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged."
+      "note": "KO/EN/DE and distinct practice/evaluation sentence conditions reviewed: apology cause and effect preserve direction. Bounded production only; unlisted free wording remains unscored. Revision 2: reviewed removal of assessment-answer overlap from help; only the distinct practice example remains. All response criteria and KO/EN/DE guidance are unchanged. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP07:production:13",

@@ -22,6 +22,7 @@ if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
 import scenario_store
+from word_relation_context import apply_reviewed_context
 
 ROOT = SCRIPT_DIR.parents[1]
 DATA = ROOT / "assets" / "data"
@@ -737,7 +738,11 @@ def add_media_and_relations(root: Path, curriculum: dict[str, Any]) -> tuple[lis
             number += 1
     relations = []
     for level in LEVELS:
-        for index, row in enumerate(by_level[level][-4:], start=1):
+        source_rows = [row for row in by_level[level] if row["korean"] in RELATION_SYNONYMS]
+        source_rows.sort(key=lambda row: row["id"])
+        if len(source_rows) != 4:
+            raise ValueError(f"expected four Batch 19 relation sources at {level}")
+        for index, row in enumerate(source_rows, start=1):
             synonym = RELATION_SYNONYMS.get(row["korean"])
             if synonym is None:
                 raise ValueError(f"missing Batch 19 word relation for {row['korean']}")
@@ -745,7 +750,7 @@ def add_media_and_relations(root: Path, curriculum: dict[str, Any]) -> tuple[lis
                 "id": f"rel_batch19_{level}_{index:02d}",
                 "sourceKo": row["korean"], "sourceVocabId": row["id"],
                 "sourceDe": row["german"], "sourceEn": row["english"],
-                "level": level.upper(), "synonyms": [synonym],
+                "level": level.upper(), "synonyms": [dict(synonym)],
                 "antonyms": [], "related": [],
                 "expressions": [{
                     "ko": row["korean"], "de": row["german"], "en": row["english"],
@@ -757,7 +762,7 @@ def add_media_and_relations(root: Path, curriculum: dict[str, Any]) -> tuple[lis
     neighbor_context = {'rel_batch19_a1_02': {'nuanceDe': '배송비 eher für den Versand von Waren oder Paketen; 배달비 etwa für eine Essenslieferung. Die Begriffe überschneiden sich je nach Angebot.', 'nuanceEn': '배송비 is often used for shipping goods or parcels; 배달비 for deliveries such as food. The terms can overlap depending on the service.'}, 'rel_batch19_c2_02': {'nuanceDe': 'Authentizität ist eine Bewertung, deren Kriterien umstritten sein können; kein Beweis für einen einzigen unveränderlichen Ursprung.', 'nuanceEn': 'Authenticity is a judgment whose criteria can be contested, not proof of a single unchanging origin.'}}
     for record in relations:
         record["synonyms"][0].update(neighbor_context.get(record["id"], {}))
-    return media, relations
+    return media, apply_reviewed_context(relations)
 
 
 def promote_kkeunmari(root: Path) -> list[dict[str, Any]]:

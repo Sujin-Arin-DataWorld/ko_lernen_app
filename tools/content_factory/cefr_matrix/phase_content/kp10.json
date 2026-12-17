@@ -1897,7 +1897,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-느라고 문장 만들기",
@@ -1929,7 +1929,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "저는 자료를 찾느라고 전화를 못 받았어요."
+              "저는 자료를 찾느라고 전화를 못 받았어요.",
+              "저는 자료를 찾느라고 전화를 받지 못했어요."
             ],
             "rejectedAnswers": [
               "동료는 자료를 찾느라고 저는 전화를 못 받았어요."
@@ -1957,7 +1958,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "저는 회의하느라고 점심을 못 먹었어요."
+              "저는 회의하느라고 점심을 못 먹었어요.",
+              "저는 회의하느라고 점심을 먹지 못했어요."
             ],
             "rejectedAnswers": [
               "동료는 회의하느라고 저는 점심을 못 먹었어요."
@@ -1981,7 +1983,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-어다가 문장 만들기",
@@ -2013,7 +2015,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "물을 떠다가 화분에 주었어요."
+              "물을 떠다가 화분에 주었어요.",
+              "물을 떠다가 화분에 줬어요."
             ],
             "rejectedAnswers": [
               "물을 버리고 화분을 옮겼어요."
@@ -2041,7 +2044,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "자료를 복사해다가 동료에게 주었어요."
+              "자료를 복사해다가 동료에게 주었어요.",
+              "자료를 복사해다가 동료에게 줬어요."
             ],
             "rejectedAnswers": [
               "자료를 버리고 동료를 불렀어요."
@@ -2149,7 +2153,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-고 나다 문장 만들기",
@@ -2181,7 +2185,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "정리를 하고 나니 빈자리가 보였어요."
+              "정리를 하고 나니 빈자리가 보였어요.",
+              "정리하고 나니 빈자리가 보였어요."
             ],
             "rejectedAnswers": [
               "정리를 하기 전에만 빈자리가 보였어요."
@@ -2317,7 +2322,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-어 가다 문장 만들기",
@@ -2349,7 +2354,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "업무에 조금씩 익숙해져 가고 있어요."
+              "업무에 조금씩 익숙해져 가고 있어요.",
+              "조금씩 업무에 익숙해져 가고 있어요."
             ],
             "rejectedAnswers": [
               "업무에 이미 완전히 익숙해졌어요."
@@ -2401,7 +2407,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-어 오다 문장 만들기",
@@ -2433,7 +2439,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "우리는 지난달부터 문제를 논의해 왔어요."
+              "우리는 지난달부터 문제를 논의해 왔어요.",
+              "지난달부터 우리는 문제를 논의해 왔어요."
             ],
             "rejectedAnswers": [
               "우리는 내일부터 문제를 논의할 거예요."
@@ -2485,7 +2492,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-어 놓다 문장 만들기",
@@ -2517,7 +2524,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "저는 창문을 열어 놓았어요."
+              "저는 창문을 열어 놓았어요.",
+              "저는 창문을 열어 놨어요."
             ],
             "rejectedAnswers": [
               "저는 창문을 열었다가 닫았어요."
@@ -2545,7 +2553,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "저는 안내문을 붙여 놓았어요."
+              "저는 안내문을 붙여 놓았어요.",
+              "저는 안내문을 붙여 놨어요."
             ],
             "rejectedAnswers": [
               "저는 안내문을 붙였다가 떼었어요."
@@ -2569,7 +2578,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-어 두다 문장 만들기",
@@ -2601,7 +2610,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "저는 자료를 미리 찾아 두었어요."
+              "저는 자료를 미리 찾아 두었어요.",
+              "저는 자료를 미리 찾아 뒀어요."
             ],
             "rejectedAnswers": [
               "저는 자료를 모두 버렸어요."
@@ -2629,7 +2639,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "저는 번호를 미리 적어 두었어요."
+              "저는 번호를 미리 적어 두었어요.",
+              "저는 번호를 미리 적어 뒀어요."
             ],
             "rejectedAnswers": [
               "저는 번호를 모두 지웠어요."
@@ -2737,7 +2748,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-은 결과 문장 만들기",
@@ -2769,7 +2780,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "직원들과 의논한 결과 날짜를 바꾸었어요."
+              "직원들과 의논한 결과 날짜를 바꾸었어요.",
+              "직원들과 의논한 결과 날짜를 바꿨어요."
             ],
             "rejectedAnswers": [
               "날짜를 바꾼 결과 처음 의논했어요."
@@ -3387,7 +3399,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "접수 중단 기사: 사실과 원인 주장",
@@ -3404,7 +3416,7 @@
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "text",
-        "sourceKo": "학습용 가상 기사 | 한빛센터 접수 화면 일시 중단\n오늘 열시 접수 화면이 멈췄고, 십 분 뒤 직원이 수기 접수를 시작했다. 중단 직전 새 안내문이 게시됐지만 두 사건의 관련성은 확인되지 않았다. 담당자는 \"원인을 확인하는 중이며, 결제 취소는 아직 승인하지 않았습니다\"라고 말했다. 한 신청자는 \"5000원을 두 번 결제한 기록을 봤습니다\"라고 말했다. 기자는 안내가 늦어 혼란이 커졌을 가능성이 있다고 해석했다. 실제 중복 청구 여부와 환불 시점은 조사 중이다.",
+        "sourceKo": "학습용 가상 기사 | 한빛센터 접수 화면 일시 중단\n오늘 열 시 접수 화면이 멈췄고, 십 분 뒤 직원이 수기 접수를 시작했다. 중단 직전 새 안내문이 게시됐지만 두 사건의 관련성은 확인되지 않았다. 담당자는 \"원인을 확인하는 중이며, 결제 취소는 아직 승인하지 않았습니다\"라고 말했다. 한 신청자는 \"5000원을 두 번 결제한 기록을 봤습니다\"라고 말했다. 기자는 안내가 늦어 혼란이 커졌을 가능성이 있다고 해석했다. 실제 중복 청구 여부와 환불 시점은 조사 중이다.",
         "questions": [
           {
             "id": "fact",
@@ -3418,7 +3430,7 @@
             "options": [
               {
                 "id": "0",
-                "text": "열시 화면 중단 후 십 분 뒤 수기 접수 시작"
+                "text": "열 시 화면 중단 후 십 분 뒤 수기 접수 시작"
               },
               {
                 "id": "1",
@@ -3522,7 +3534,7 @@
       },
       "assessment": {
         "sourceKind": "text",
-        "sourceKo": "학습용 가상 기사 | 새봄도서관 접수 화면 일시 중단\n오늘 두시 접수 화면이 멈췄고, 십 분 뒤 직원이 수기 접수를 시작했다. 중단 직전 새 안내문이 게시됐지만 두 사건의 관련성은 확인되지 않았다. 담당자는 \"원인을 확인하는 중이며, 결제 취소는 아직 승인하지 않았습니다\"라고 말했다. 한 신청자는 \"8000원을 두 번 결제한 기록을 봤습니다\"라고 말했다. 기자는 안내가 늦어 혼란이 커졌을 가능성이 있다고 해석했다. 실제 중복 청구 여부와 환불 시점은 조사 중이다.",
+        "sourceKo": "학습용 가상 기사 | 새봄도서관 접수 화면 일시 중단\n오늘 두 시 접수 화면이 멈췄고, 십 분 뒤 직원이 수기 접수를 시작했다. 중단 직전 새 안내문이 게시됐지만 두 사건의 관련성은 확인되지 않았다. 담당자는 \"원인을 확인하는 중이며, 결제 취소는 아직 승인하지 않았습니다\"라고 말했다. 한 신청자는 \"8000원을 두 번 결제한 기록을 봤습니다\"라고 말했다. 기자는 안내가 늦어 혼란이 커졌을 가능성이 있다고 해석했다. 실제 중복 청구 여부와 환불 시점은 조사 중이다.",
         "questions": [
           {
             "id": "fact",
@@ -3536,7 +3548,7 @@
             "options": [
               {
                 "id": "0",
-                "text": "두시 화면 중단 후 십 분 뒤 수기 접수 시작"
+                "text": "두 시 화면 중단 후 십 분 뒤 수기 접수 시작"
               },
               {
                 "id": "1",

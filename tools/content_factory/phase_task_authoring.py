@@ -71,6 +71,40 @@ def grammar_task(phase_id, index, key, teaching, practice, assessment):
     return result
 
 
+def register_recasts(phase_id, rows, *, start_index=1, revision=3, source_label='작품 속 표현'):
+    """Read the marked source, then write its meaning for a present-day audience."""
+    tasks = []
+    for index, (form, audience, practice, assessment) in enumerate(rows, start_index):
+        title = loc(f'{form.split(":")[1]} · 오늘 쓰는 말로 바꾸기',
+                    f'{form.split(":")[1]} · Rephrase in modern Korean',
+                    f'{form.split(":")[1]} · In heutigem Koreanisch ausdrücken')
+        teaching = loc(
+            '원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.',
+            'Read the original and consider how you would express its meaning in this situation today.',
+            'Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest.')
+
+        def material(row):
+            original, answers, wrong = row
+            prompt = loc('원문의 뜻을 살려 바꿔 쓰세요.',
+                         'Rephrase the original, keeping its meaning.',
+                         'Formuliere den Ausgangstext um und erhalte seinen Sinn.')
+            if phase_id in ('KP29', 'KP30'):
+                prompt = loc('원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.',
+                             'Rephrase the original in one sentence, keeping its meaning.',
+                             'Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn.')
+            feedback = loc(f'이렇게 쓸 수 있어요. “{answers[0]}”',
+                           f'One possible answer is “{answers[0]}”',
+                           f'Eine mögliche Antwort lautet „{answers[0]}“')
+            return packet(f'{source_label}: “{original}”\n{audience}', [
+                sentence('sentence', prompt, list(answers), [wrong], feedback)], 'form')
+
+        item = task(phase_id, f'production:{index:02}', 'writing', title, teaching,
+                    material(practice), material(assessment), keys=[form], examples=[practice[1][0]])
+        item['contentRevision'] = revision
+        tasks.append(item)
+    return tasks
+
+
 def write_source(phase_id, tasks):
     """Leave an unsigned source for a separate KO/EN/DE/rubric review."""
     FOLDER.mkdir(parents=True, exist_ok=True)

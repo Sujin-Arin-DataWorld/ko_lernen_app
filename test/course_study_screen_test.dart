@@ -90,11 +90,14 @@ void main() {
       await tap(tester, t.courseStudyCompare);
       expect(find.text(catalog.story.example.en), findsOneWidget);
       await tap(tester, t.courseStudyAssemble);
+      expect(find.text('Tap ㅁ first'), findsOneWidget);
       await tap(tester, catalog.story.letters.last);
       expect(find.text(t.hangulStartBeginLesson), findsNothing);
-      for (final letter in catalog.story.letters) {
-        await tap(tester, letter);
-      }
+      expect(find.text('Tap ㅁ first'), findsOneWidget);
+      await tap(tester, catalog.story.letters.first);
+      expect(find.text('Put ㅏ to the right of ㅁ'), findsOneWidget);
+      await tap(tester, catalog.story.letters.last);
+      expect(find.text(catalog.story.afterPlacement.last.en), findsOneWidget);
       expect(find.text(catalog.story.firstSyllable), findsOneWidget);
       await tap(tester, t.hangulStartBeginLesson);
       expect(find.text(unit.lesson.en), findsOneWidget);

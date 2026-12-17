@@ -1,8 +1,8 @@
 {
   "L04.U01.satz.vocab_a2_0346": {
     "sourceKo": "역에 내려서 가족에게 도착 연락을 했어요.",
-    "ko": "역에서 내려 가족에게 도착했다고 연락했어요.",
-    "de": "Am Bahnhof bin ich ausgestiegen und habe meiner Familie Bescheid gegeben, dass ich angekommen bin.",
+    "ko": "역에 내려서 가족에게 도착 연락을 했어요.",
+    "de": "Ich bin am Bahnhof ausgestiegen und habe meiner Familie Bescheid gegeben, dass ich angekommen bin.",
     "en": "I got off at the station and let my family know I’d arrived."
   },
   "L03.U05.satz.vocab_a2_0327": {
@@ -10,5 +10,17 @@
     "ko": "문 닫기 전에 가방을 한 번 확인했어요.",
     "de": "Bevor ich die Tür geschlossen habe, habe ich meine Tasche kontrolliert.",
     "en": "Before closing the door, I checked my bag."
+  },
+  "L03.U05.satz.vocab_a2_0390": {
+    "sourceKo": "운동복을 사물함에 넣어 둬요.",
+    "ko": "운동복을 사물함에 넣어 둬요.",
+    "de": "Ich lege die Sportsachen in den Spind und lasse sie dort.",
+    "en": "I put my workout clothes in the locker and leave them there."
+  },
+  "L03.U06.satz.vocab_a1_0386": {
+    "sourceKo": "봄에는 일교차가 커서 겉옷이 필요해요.",
+    "ko": "오늘은 일교차가 커서 아침에는 추워요.",
+    "de": "Heute ist der Temperaturunterschied zwischen Tag und Nacht groß, deshalb ist es morgens kalt.",
+    "en": "There’s a big difference between daytime and nighttime temperatures today, so it’s cold in the morning."
   }
 }

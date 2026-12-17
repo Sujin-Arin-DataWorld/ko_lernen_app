@@ -973,75 +973,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-으리라 문장 만들기",
-        "en": "-으리라: write a sentence",
-        "de": "-으리라: einen Satz bilden"
+        "ko": "-으리라 · 오늘 쓰는 말로 바꾸기",
+        "en": "-으리라 · Rephrase in modern Korean",
+        "de": "-으리라 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "문학적 예측이나 의지를 드러내요. 앞으로의 기대를 이미 검증한 사건으로 바꾸지 않습니다.",
-        "en": "Express literary prediction or resolve, without turning a future expectation into a verified event.",
-        "de": "Drücke literarische Vorhersage oder Entschlossenheit aus, ohne eine Erwartung zum bestätigten Ereignis zu machen."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "언젠가는 이 차이를 이해하리라."
+        "언젠가는 이 차이를 이해할 수 있을 거야."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "문학적 기대 / 언젠가 이 차이 이해 / 이해하리라",
+        "sourceKo": "작품 속 표현: “언젠가는 이 차이를 이해하리라.”\n친구에게 앞으로의 기대나 자신의 결심을 반말로 들려주세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "언젠가는 이 차이를 이해하리라."
+              "언젠가는 이 차이를 이해할 수 있을 거야.",
+              "언젠가는 이 차이를 알게 될 거야."
             ],
             "rejectedAnswers": [
-              "이미 이 차이의 이해를 검증했다."
+              "나는 이 차이를 이미 이해했어."
             ],
             "explanation": {
-              "ko": "예: 언젠가는 이 차이를 이해하리라. 의미가 다른 예: 이미 이 차이의 이해를 검증했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 언젠가는 이 차이를 이해하리라. Meaning or register error: 이미 이 차이의 이해를 검증했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 언젠가는 이 차이를 이해하리라. Fehler bei Bedeutung oder Register: 이미 이 차이의 이해를 검증했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “언젠가는 이 차이를 이해할 수 있을 거야.”",
+              "en": "One possible answer is “언젠가는 이 차이를 이해할 수 있을 거야.”",
+              "de": "Eine mögliche Antwort lautet „언젠가는 이 차이를 이해할 수 있을 거야.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "자기 보존 결의 / 나 끝까지 기록 지키다 / 지키리라",
+        "sourceKo": "작품 속 표현: “나는 끝까지 기록을 지키리라.”\n친구에게 앞으로의 기대나 자신의 결심을 반말로 들려주세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "나는 끝까지 기록을 지키리라."
+              "이 기록은 내가 끝까지 지킬게.",
+              "내가 끝까지 이 기록을 지킬 거야."
             ],
             "rejectedAnswers": [
-              "모든 동료는 내 기록을 지켜야 한다."
+              "이 기록은 네가 끝까지 지켜야 해."
             ],
             "explanation": {
-              "ko": "예: 나는 끝까지 기록을 지키리라. 의미가 다른 예: 모든 동료는 내 기록을 지켜야 한다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 나는 끝까지 기록을 지키리라. Meaning or register error: 모든 동료는 내 기록을 지켜야 한다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 나는 끝까지 기록을 지키리라. Fehler bei Bedeutung oder Register: 모든 동료는 내 기록을 지켜야 한다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “이 기록은 내가 끝까지 지킬게.”",
+              "en": "One possible answer is “이 기록은 내가 끝까지 지킬게.”",
+              "de": "Eine mögliche Antwort lautet „이 기록은 내가 끝까지 지킬게.“"
             }
           }
         ]
@@ -1057,75 +1059,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-으리오 문장 만들기",
-        "en": "-으리오: write a sentence",
-        "de": "-으리오: einen Satz bilden"
+        "ko": "-으리오 · 오늘 쓰는 말로 바꾸기",
+        "en": "-으리오 · Rephrase in modern Korean",
+        "de": "-으리오 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "반문으로 가능성 부정을 강조할 수 있어요. 이 용례는 명단을 요구하는 질문이 아니며, 문학에만 쓰인다는 규칙도 아닙니다.",
-        "en": "A rhetorical question can stress impossibility. This example does not request a list, nor is the form restricted exclusively to literature.",
-        "de": "Eine Gegenfrage kann Unmöglichkeit betonen. Dieses Beispiel verlangt keine Namensliste; die Form ist auch nicht ausschließlich literarisch."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "그 마음을 누가 쉽게 알리오."
+        "그 마음을 누가 쉽게 알겠어?"
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "쉽게 알 수 없다는 혼잣말 반문 / 그 마음 누가 쉽게 알다 / 알리오",
+        "sourceKo": "작품 속 표현: “그 마음을 누가 쉽게 알리오.”\n독백을 읽고, 화자가 같은 생각을 오늘 친구에게 어떻게 말할지 반말로 쓰세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그 마음을 누가 쉽게 알리오."
+              "그 마음을 누가 쉽게 알겠어?",
+              "누가 그 마음을 쉽게 알겠어?"
             ],
             "rejectedAnswers": [
-              "그 마음을 아는 사람 명단을 제출하세요."
+              "그 마음은 누구나 쉽게 알 수 있어."
             ],
             "explanation": {
-              "ko": "예: 그 마음을 누가 쉽게 알리오. 의미가 다른 예: 그 마음을 아는 사람 명단을 제출하세요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그 마음을 누가 쉽게 알리오. Meaning or register error: 그 마음을 아는 사람 명단을 제출하세요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그 마음을 누가 쉽게 알리오. Fehler bei Bedeutung oder Register: 그 마음을 아는 사람 명단을 제출하세요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “그 마음을 누가 쉽게 알겠어?”",
+              "en": "One possible answer is “그 마음을 누가 쉽게 알겠어?”",
+              "de": "Eine mögliche Antwort lautet „그 마음을 누가 쉽게 알겠어?“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "자신도 안다는 혼잣말 반문 / 이 사정 어찌 모르다 / 모르리오",
+        "sourceKo": "작품 속 표현: “이 사정을 어찌 모르리오.”\n독백을 읽고, 화자가 같은 생각을 오늘 친구에게 어떻게 말할지 반말로 쓰세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 사정을 어찌 모르리오."
+              "내가 이 사정을 왜 모르겠어?",
+              "내가 이 사정을 모를 리가 없잖아."
             ],
             "rejectedAnswers": [
-              "나는 이 사정을 전혀 모른다."
+              "나는 이 사정을 전혀 몰라."
             ],
             "explanation": {
-              "ko": "예: 이 사정을 어찌 모르리오. 의미가 다른 예: 나는 이 사정을 전혀 모른다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이 사정을 어찌 모르리오. Meaning or register error: 나는 이 사정을 전혀 모른다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이 사정을 어찌 모르리오. Fehler bei Bedeutung oder Register: 나는 이 사정을 전혀 모른다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “내가 이 사정을 왜 모르겠어?”",
+              "en": "One possible answer is “내가 이 사정을 왜 모르겠어?”",
+              "de": "Eine mögliche Antwort lautet „내가 이 사정을 왜 모르겠어?“"
             }
           }
         ]
@@ -1141,75 +1145,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-으련마는 문장 만들기",
-        "en": "-으련마는: write a sentence",
-        "de": "-으련마는: einen Satz bilden"
+        "ko": "-으련마는 · 오늘 쓰는 말로 바꾸기",
+        "en": "-으련마는 · Rephrase in modern Korean",
+        "de": "-으련마는 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "실현될 법한 가능성과 어긋난 실제 행동을 대비해요. 예상된 일이 실제 발생했다고 단정하지 않습니다.",
-        "en": "Contrast a plausible possibility with a contrary actual action, without asserting that the expected event occurred.",
-        "de": "Kontrastiere plausible Möglichkeit und gegenläufiges tatsächliches Handeln, ohne das erwartete Ereignis als eingetreten zu behaupten."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "조금만 더 기다리면 소식이 오련마는 그는 자리를 떴다."
+        "조금만 더 기다리면 소식이 올 수도 있었는데 그 사람은 자리를 떴어요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "더 기다리면 소식 가능 / 그는 떠남 / 오련마는",
+        "sourceKo": "작품 속 표현: “조금만 더 기다리면 소식이 오련마는 그는 자리를 떴다.”\n가능했던 일과 실제로 한 행동을 구별해 오늘의 독자에게 해요체로 설명하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "조금만 더 기다리면 소식이 오련마는 그는 자리를 떴다."
+              "조금만 더 기다리면 소식이 올 수도 있었는데 그 사람은 자리를 떴어요.",
+              "조금 더 기다렸으면 소식을 들을 수도 있었는데 먼저 떠났어요."
             ],
             "rejectedAnswers": [
-              "소식이 실제로 온 뒤 그는 떠났다."
+              "그 사람은 소식을 듣고 나서 떠났어요."
             ],
             "explanation": {
-              "ko": "예: 조금만 더 기다리면 소식이 오련마는 그는 자리를 떴다. 의미가 다른 예: 소식이 실제로 온 뒤 그는 떠났다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 조금만 더 기다리면 소식이 오련마는 그는 자리를 떴다. Meaning or register error: 소식이 실제로 온 뒤 그는 떠났다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 조금만 더 기다리면 소식이 오련마는 그는 자리를 떴다. Fehler bei Bedeutung oder Register: 소식이 실제로 온 뒤 그는 떠났다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “조금만 더 기다리면 소식이 올 수도 있었는데 그 사람은 자리를 떴어요.”",
+              "en": "One possible answer is “조금만 더 기다리면 소식이 올 수도 있었는데 그 사람은 자리를 떴어요.”",
+              "de": "Eine mögliche Antwort lautet „조금만 더 기다리면 소식이 올 수도 있었는데 그 사람은 자리를 떴어요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "다시 읽으면 뜻 이해 가능 / 그는 책 덮음 / 보이련마는",
+        "sourceKo": "작품 속 표현: “다시 읽으면 뜻이 보이련마는 그는 책을 덮었다.”\n가능했던 일과 실제로 한 행동을 구별해 오늘의 독자에게 해요체로 설명하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "다시 읽으면 뜻이 보이련마는 그는 책을 덮었다."
+              "다시 읽으면 뜻을 알 수도 있었는데 그 사람은 책을 덮었어요.",
+              "한 번 더 읽으면 이해할 수도 있었는데 책을 덮었어요."
             ],
             "rejectedAnswers": [
-              "뜻을 완전히 이해하고 책을 덮었다."
+              "그 사람은 뜻을 다 이해하고 책을 덮었어요."
             ],
             "explanation": {
-              "ko": "예: 다시 읽으면 뜻이 보이련마는 그는 책을 덮었다. 의미가 다른 예: 뜻을 완전히 이해하고 책을 덮었다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 다시 읽으면 뜻이 보이련마는 그는 책을 덮었다. Meaning or register error: 뜻을 완전히 이해하고 책을 덮었다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 다시 읽으면 뜻이 보이련마는 그는 책을 덮었다. Fehler bei Bedeutung oder Register: 뜻을 완전히 이해하고 책을 덮었다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “다시 읽으면 뜻을 알 수도 있었는데 그 사람은 책을 덮었어요.”",
+              "en": "One possible answer is “다시 읽으면 뜻을 알 수도 있었는데 그 사람은 책을 덮었어요.”",
+              "de": "Eine mögliche Antwort lautet „다시 읽으면 뜻을 알 수도 있었는데 그 사람은 책을 덮었어요.“"
             }
           }
         ]
@@ -1225,75 +1231,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-으리라고 문장 만들기",
-        "en": "-으리라고: write a sentence",
-        "de": "-으리라고: einen Satz bilden"
+        "ko": "-으리라고 · 오늘 쓰는 말로 바꾸기",
+        "en": "-으리라고 · Rephrase in modern Korean",
+        "de": "-으리라고 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "다른 사람의 예측·의지를 인용합니다. 믿는 주체와 인용하는 주체의 보증 책임을 나누어요.",
-        "en": "Quote someone’s prediction or resolve. Separate the believer’s commitment from the reporter’s guarantee.",
-        "de": "Zitiere Vorhersage oder Entschluss und trenne die Überzeugung der Figur von einer Gewähr der berichtenden Person."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "그는 언젠가 진실이 드러나리라고 믿었다."
+        "그 사람은 언젠가 진실이 드러날 거라고 믿었어요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "그의 미래 믿음 / 언젠가 진실 드러남 / 드러나리라고 믿었다",
+        "sourceKo": "작품 속 표현: “그는 언젠가 진실이 드러나리라고 믿었다.”\n인물이 무엇을 믿거나 말했다는 것인지 동료에게 해요체로 전하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그는 언젠가 진실이 드러나리라고 믿었다."
+              "그 사람은 언젠가 진실이 드러날 거라고 믿었어요.",
+              "언젠가 진실이 밝혀질 거라고 믿었대요."
             ],
             "rejectedAnswers": [
-              "진실이 이미 드러났음을 서술자가 검증했다."
+              "진실이 이미 드러났어요."
             ],
             "explanation": {
-              "ko": "예: 그는 언젠가 진실이 드러나리라고 믿었다. 의미가 다른 예: 진실이 이미 드러났음을 서술자가 검증했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그는 언젠가 진실이 드러나리라고 믿었다. Meaning or register error: 진실이 이미 드러났음을 서술자가 검증했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그는 언젠가 진실이 드러나리라고 믿었다. Fehler bei Bedeutung oder Register: 진실이 이미 드러났음을 서술자가 검증했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “그 사람은 언젠가 진실이 드러날 거라고 믿었어요.”",
+              "en": "One possible answer is “그 사람은 언젠가 진실이 드러날 거라고 믿었어요.”",
+              "de": "Eine mögliche Antwort lautet „그 사람은 언젠가 진실이 드러날 거라고 믿었어요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "그의 예측 발언 / 기록 남음 / 남으리라고 말했다",
+        "sourceKo": "작품 속 표현: “그는 기록이 남으리라고 말했다.”\n인물이 무엇을 믿거나 말했다는 것인지 동료에게 해요체로 전하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그는 기록이 남으리라고 말했다."
+              "그 사람은 기록이 남을 거라고 말했어요.",
+              "그 사람은 기록이 남을 거라고 했어요."
             ],
             "rejectedAnswers": [
-              "기록이 모두 보존되었음이 확인되었다."
+              "기록이 다 남아 있는 걸 확인했어요."
             ],
             "explanation": {
-              "ko": "예: 그는 기록이 남으리라고 말했다. 의미가 다른 예: 기록이 모두 보존되었음이 확인되었다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그는 기록이 남으리라고 말했다. Meaning or register error: 기록이 모두 보존되었음이 확인되었다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그는 기록이 남으리라고 말했다. Fehler bei Bedeutung oder Register: 기록이 모두 보존되었음이 확인되었다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “그 사람은 기록이 남을 거라고 말했어요.”",
+              "en": "One possible answer is “그 사람은 기록이 남을 거라고 말했어요.”",
+              "de": "Eine mögliche Antwort lautet „그 사람은 기록이 남을 거라고 말했어요.“"
             }
           }
         ]
@@ -1309,75 +1317,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-으리라는 문장 만들기",
-        "en": "-으리라는: write a sentence",
-        "de": "-으리라는: einen Satz bilden"
+        "ko": "-으리라는 · 오늘 쓰는 말로 바꾸기",
+        "en": "-으리라는 · Rephrase in modern Korean",
+        "de": "-으리라는 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "인용한 예측이 명사를 꾸밉니다. 기대를 비판하는 문장에서 기대 내용의 참까지 인정하지 않아요.",
-        "en": "A quoted prediction modifies a noun. Criticising an expectation does not endorse its content as true.",
-        "de": "Eine zitierte Vorhersage bestimmt ein Nomen. Kritik an einer Erwartung bestätigt deren Inhalt nicht als wahr."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "문제가 저절로 풀리리라는 기대에는 근거가 없다."
+        "문제가 저절로 풀릴 거라고 기대할 근거는 없어요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "문제 저절로 풀릴 기대 / 근거 없음 / 풀리리라는",
+        "sourceKo": "작품 속 표현: “문제가 저절로 풀리리라는 기대에는 근거가 없다.”\n예측과 확인된 사실을 구분해서 동료에게 해요체로 설명하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "문제가 저절로 풀리리라는 기대에는 근거가 없다."
+              "문제가 저절로 풀릴 거라고 기대할 근거는 없어요.",
+              "문제가 저절로 해결될 거라는 기대에는 근거가 없어요."
             ],
             "rejectedAnswers": [
-              "문제가 저절로 풀릴 것이 입증되었다."
+              "문제가 저절로 풀릴 거라는 걸 확인했어요."
             ],
             "explanation": {
-              "ko": "예: 문제가 저절로 풀리리라는 기대에는 근거가 없다. 의미가 다른 예: 문제가 저절로 풀릴 것이 입증되었다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 문제가 저절로 풀리리라는 기대에는 근거가 없다. Meaning or register error: 문제가 저절로 풀릴 것이 입증되었다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 문제가 저절로 풀리리라는 기대에는 근거가 없다. Fehler bei Bedeutung oder Register: 문제가 저절로 풀릴 것이 입증되었다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “문제가 저절로 풀릴 거라고 기대할 근거는 없어요.”",
+              "en": "One possible answer is “문제가 저절로 풀릴 거라고 기대할 근거는 없어요.”",
+              "de": "Eine mögliche Antwort lautet „문제가 저절로 풀릴 거라고 기대할 근거는 없어요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "모두 동의 가정 / 먼저 검토 필요 / 동의하리라는",
+        "sourceKo": "작품 속 표현: “모두가 동의하리라는 가정부터 검토해야 한다.”\n예측과 확인된 사실을 구분해서 동료에게 해요체로 설명하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "모두가 동의하리라는 가정부터 검토해야 한다."
+              "모두가 동의할 거라는 가정부터 살펴봐야 해요.",
+              "모두 동의할 거라고 생각해도 될지 먼저 확인해야 해요."
             ],
             "rejectedAnswers": [
-              "모두의 동의가 이미 확정되었다."
+              "모두가 이미 동의했어요."
             ],
             "explanation": {
-              "ko": "예: 모두가 동의하리라는 가정부터 검토해야 한다. 의미가 다른 예: 모두의 동의가 이미 확정되었다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 모두가 동의하리라는 가정부터 검토해야 한다. Meaning or register error: 모두의 동의가 이미 확정되었다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 모두가 동의하리라는 가정부터 검토해야 한다. Fehler bei Bedeutung oder Register: 모두의 동의가 이미 확정되었다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “모두가 동의할 거라는 가정부터 살펴봐야 해요.”",
+              "en": "One possible answer is “모두가 동의할 거라는 가정부터 살펴봐야 해요.”",
+              "de": "Eine mögliche Antwort lautet „모두가 동의할 거라는 가정부터 살펴봐야 해요.“"
             }
           }
         ]
@@ -1393,75 +1403,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-던가2 문장 만들기",
-        "en": "-던가2: write a sentence",
-        "de": "-던가2: einen Satz bilden"
+        "ko": "-던가2 · 오늘 쓰는 말로 바꾸기",
+        "en": "-던가2 · Rephrase in modern Korean",
+        "de": "-던가2 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "자신의 불확실한 기억을 되짚는 자기 질문입니다. 청자에게 기억을 확인하는 다른 용례와 장면을 구별해요.",
-        "en": "A self-directed question searches uncertain memory. Distinguish it from questions checking a listener’s recollection.",
-        "de": "Eine Selbstfrage sucht unsichere Erinnerung. Unterscheide sie von Rückfragen nach der Erinnerung anderer."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "내가 그 자료를 어디에 두었던가?"
+        "그 자료를 어디에 뒀더라?"
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "혼잣말 자기 기억 / 내가 그 자료 어디 둠 / 두었던가",
+        "sourceKo": "작품 속 표현: “내가 그 자료를 어디에 두었던가?”\n기억이 잘 나지 않아 혼잣말로 되짚는 장면이에요. 평소 혼자 말하듯 써 보세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "내가 그 자료를 어디에 두었던가?"
+              "그 자료를 어디에 뒀더라?",
+              "내가 그 자료를 어디에 뒀지?"
             ],
             "rejectedAnswers": [
-              "당신은 자료 위치를 즉시 보고하세요."
+              "그 자료가 어디 있는지 당장 알려 줘."
             ],
             "explanation": {
-              "ko": "예: 내가 그 자료를 어디에 두었던가? 의미가 다른 예: 당신은 자료 위치를 즉시 보고하세요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 내가 그 자료를 어디에 두었던가? Meaning or register error: 당신은 자료 위치를 즉시 보고하세요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 내가 그 자료를 어디에 두었던가? Fehler bei Bedeutung oder Register: 당신은 자료 위치를 즉시 보고하세요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “그 자료를 어디에 뒀더라?”",
+              "en": "One possible answer is “그 자료를 어디에 뒀더라?”",
+              "de": "Eine mögliche Antwort lautet „그 자료를 어디에 뒀더라?“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "혼잣말 자기 발언 기억 / 내가 그때 무슨 말 함 / 했던가",
+        "sourceKo": "작품 속 표현: “내가 그때 무슨 말을 했던가?”\n기억이 잘 나지 않아 혼잣말로 되짚는 장면이에요. 평소 혼자 말하듯 써 보세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "내가 그때 무슨 말을 했던가?"
+              "내가 그때 뭐라고 했더라?",
+              "그때 내가 뭐라고 했지?"
             ],
             "rejectedAnswers": [
-              "나는 그때 아무 말도 하지 않았다."
+              "그때 나는 아무 말도 안 했어."
             ],
             "explanation": {
-              "ko": "예: 내가 그때 무슨 말을 했던가? 의미가 다른 예: 나는 그때 아무 말도 하지 않았다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 내가 그때 무슨 말을 했던가? Meaning or register error: 나는 그때 아무 말도 하지 않았다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 내가 그때 무슨 말을 했던가? Fehler bei Bedeutung oder Register: 나는 그때 아무 말도 하지 않았다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “내가 그때 뭐라고 했더라?”",
+              "en": "One possible answer is “내가 그때 뭐라고 했더라?”",
+              "de": "Eine mögliche Antwort lautet „내가 그때 뭐라고 했더라?“"
             }
           }
         ]
@@ -1477,75 +1489,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-는가2 문장 만들기",
-        "en": "-는가2: write a sentence",
-        "de": "-는가2: einen Satz bilden"
+        "ko": "-는가2 · 오늘 쓰는 말로 바꾸기",
+        "en": "-는가2 · Rephrase in modern Korean",
+        "de": "-는가2 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "핵심 문제를 제기하는 수사 의문은 뒤의 논증과 함께 읽어요. 모든 같은 종결형이 수사 질문인 것은 아닙니다.",
-        "en": "Read a rhetorical problem-posing question with the argument that follows. Not every identical ending is rhetorical.",
-        "de": "Lies eine rhetorische Problemfrage mit der folgenden Argumentation. Nicht jedes gleichlautende Satzende ist rhetorisch."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "과연 그것만으로 충분한가?"
+        "정말 그것만으로 충분할까요?"
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "근거 충분성 문제 제기 / 과연 그것만으로 충분 / 충분한가",
+        "sourceKo": "작품 속 표현: “과연 그것만으로 충분한가?”\n원문의 질문을 오늘 회의에서 동료에게 던지는 질문으로 바꾸세요. 해요체로 쓰세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "과연 그것만으로 충분한가?"
+              "정말 그것만으로 충분할까요?",
+              "그것만으로 충분할까요?"
             ],
             "rejectedAnswers": [
-              "그것만으로 충분함이 검증되었다."
+              "그것만으로 충분하다고 확인했어요."
             ],
             "explanation": {
-              "ko": "예: 과연 그것만으로 충분한가? 의미가 다른 예: 그것만으로 충분함이 검증되었다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 과연 그것만으로 충분한가? Meaning or register error: 그것만으로 충분함이 검증되었다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 과연 그것만으로 충분한가? Fehler bei Bedeutung oder Register: 그것만으로 충분함이 검증되었다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “정말 그것만으로 충분할까요?”",
+              "en": "One possible answer is “정말 그것만으로 충분할까요?”",
+              "de": "Eine mögliche Antwort lautet „정말 그것만으로 충분할까요?“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "논점 제기 / 우리 무엇 근거로 판단 / 판단하는가",
+        "sourceKo": "작품 속 표현: “우리는 무엇을 근거로 판단하는가?”\n원문의 질문을 오늘 회의에서 동료에게 던지는 질문으로 바꾸세요. 해요체로 쓰세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "우리는 무엇을 근거로 판단하는가?"
+              "우리는 뭘 근거로 판단하나요?",
+              "무엇을 근거로 판단하고 있나요?"
             ],
             "rejectedAnswers": [
-              "당신의 개인정보를 제출하라."
+              "우리 판단이 옳다는 건 이미 증명됐어요."
             ],
             "explanation": {
-              "ko": "예: 우리는 무엇을 근거로 판단하는가? 의미가 다른 예: 당신의 개인정보를 제출하라. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 우리는 무엇을 근거로 판단하는가? Meaning or register error: 당신의 개인정보를 제출하라. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 우리는 무엇을 근거로 판단하는가? Fehler bei Bedeutung oder Register: 당신의 개인정보를 제출하라. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “우리는 뭘 근거로 판단하나요?”",
+              "en": "One possible answer is “우리는 뭘 근거로 판단하나요?”",
+              "de": "Eine mögliche Antwort lautet „우리는 뭘 근거로 판단하나요?“"
             }
           }
         ]
@@ -1561,75 +1575,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-라2 문장 만들기",
-        "en": "-라2: write a sentence",
-        "de": "-라2: einen Satz bilden"
+        "ko": "-라2 · 오늘 쓰는 말로 바꾸기",
+        "en": "-라2 · Rephrase in modern Korean",
+        "de": "-라2 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "예스러운 평서 종결형으로 사실을 설명합니다. 명령형 -라와 같게 읽지 않고 현대 평서문으로 풉니다.",
-        "en": "An archaic declarative ending explains a fact. Distinguish imperative 라 and recast as a modern statement.",
-        "de": "Ein altertümliches Aussagesatzende erklärt einen Sachverhalt. Unterscheide imperatives 라 und formuliere als moderne Aussage."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "이는 모두 지나간 일이라."
+        "이건 다 지나간 일이에요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "예스러운 평서 / 이는 모두 지나간 일 / 일이라",
+        "sourceKo": "작품 속 표현: “이는 모두 지나간 일이라.”\n인물이 한 말의 뜻을 동료에게 해요체로 전하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이는 모두 지나간 일이라."
+              "이건 다 지나간 일이에요.",
+              "다 지나간 일이에요."
             ],
             "rejectedAnswers": [
-              "이 일을 앞으로 실행하라."
+              "앞으로 해야 할 일이에요."
             ],
             "explanation": {
-              "ko": "예: 이는 모두 지나간 일이라. 의미가 다른 예: 이 일을 앞으로 실행하라. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이는 모두 지나간 일이라. Meaning or register error: 이 일을 앞으로 실행하라. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이는 모두 지나간 일이라. Fehler bei Bedeutung oder Register: 이 일을 앞으로 실행하라. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “이건 다 지나간 일이에요.”",
+              "en": "One possible answer is “이건 다 지나간 일이에요.”",
+              "de": "Eine mögliche Antwort lautet „이건 다 지나간 일이에요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "예스러운 평서 / 그것 아직 정해진 바 아님 / 아니라",
+        "sourceKo": "작품 속 표현: “그것은 아직 정해진 바가 아니라.”\n인물이 한 말의 뜻을 동료에게 해요체로 전하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그것은 아직 정해진 바가 아니라."
+              "그건 아직 정해지지 않았어요.",
+              "그건 아직 결정된 게 아니에요."
             ],
             "rejectedAnswers": [
-              "그것을 지금 정하라."
+              "그건 이미 결정됐어요."
             ],
             "explanation": {
-              "ko": "예: 그것은 아직 정해진 바가 아니라. 의미가 다른 예: 그것을 지금 정하라. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그것은 아직 정해진 바가 아니라. Meaning or register error: 그것을 지금 정하라. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그것은 아직 정해진 바가 아니라. Fehler bei Bedeutung oder Register: 그것을 지금 정하라. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “그건 아직 정해지지 않았어요.”",
+              "en": "One possible answer is “그건 아직 정해지지 않았어요.”",
+              "de": "Eine mögliche Antwort lautet „그건 아직 정해지지 않았어요.“"
             }
           }
         ]
@@ -1645,75 +1661,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-으니4 문장 만들기",
-        "en": "-으니4: write a sentence",
-        "de": "-으니4: einen Satz bilden"
+        "ko": "-으니4 · 오늘 쓰는 말로 바꾸기",
+        "en": "-으니4 · Rephrase in modern Korean",
+        "de": "-으니4 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "기본 기능은 아주낮춤 질문입니다. 이 연극 장면에서는 뒤의 설명이 나무람을 명시해요. 모든 -으니 질문을 비난으로 분류하지 않습니다.",
-        "en": "Its basic function is a very familiar question. In this play, the follow-up explicitly marks reproach; not every 으니 question is accusatory.",
-        "de": "Grundfunktion ist eine stark vertrauliche Frage. Im Stück kennzeichnet die Folgeäußerung ausdrücklich Tadel; nicht jede 으니-Frage ist vorwurfsvoll."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "어쩌면 그렇게 참을성이 없으니?"
+        "왜 그렇게 못 기다려?"
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "연극 속 반말 친구 질책 대사만 재현 / 어쩌면 그렇게 참을성 없다 / 없으니",
+        "sourceKo": "작품 속 표현: “어쩌면 그렇게 참을성이 없으니?”\n극중 인물이 친구에게 서운함을 드러내요. 지금 친구 사이에서 쓸 법한 반말로 바꾸세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "어쩌면 그렇게 참을성이 없으니?"
+              "왜 그렇게 못 기다려?",
+              "조금만 더 기다려 줄 수는 없었어?"
             ],
             "rejectedAnswers": [
-              "상대에게 참을성이 항상 충분함이 확인되었다."
+              "오래 기다려 줘서 고마워."
             ],
             "explanation": {
-              "ko": "예: 어쩌면 그렇게 참을성이 없으니? 의미가 다른 예: 상대에게 참을성이 항상 충분함이 확인되었다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 어쩌면 그렇게 참을성이 없으니? Meaning or register error: 상대에게 참을성이 항상 충분함이 확인되었다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 어쩌면 그렇게 참을성이 없으니? Fehler bei Bedeutung oder Register: 상대에게 참을성이 항상 충분함이 확인되었다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “왜 그렇게 못 기다려?”",
+              "en": "One possible answer is “왜 그렇게 못 기다려?”",
+              "de": "Eine mögliche Antwort lautet „왜 그렇게 못 기다려?“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "연극 속 행동 질책 대사만 재현 / 확인 안 했는데 무슨 말 그렇게 많다 / 많으니",
+        "sourceKo": "작품 속 표현: “확인도 안 했는데 무슨 말이 그렇게 많으니?”\n극중 인물이 친구에게 서운함을 드러내요. 지금 친구 사이에서 쓸 법한 반말로 바꾸세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "확인도 안 했는데 무슨 말이 그렇게 많으니?"
+              "확인도 안 해 보고 왜 그렇게 말이 많아?",
+              "확인도 안 했는데 왜 그렇게 말을 많이 해?"
             ],
             "rejectedAnswers": [
-              "앞으로 모든 발언을 영원히 금지한다."
+              "직접 확인하고 얘기해 줘서 고마워."
             ],
             "explanation": {
-              "ko": "예: 확인도 안 했는데 무슨 말이 그렇게 많으니? 의미가 다른 예: 앞으로 모든 발언을 영원히 금지한다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 확인도 안 했는데 무슨 말이 그렇게 많으니? Meaning or register error: 앞으로 모든 발언을 영원히 금지한다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 확인도 안 했는데 무슨 말이 그렇게 많으니? Fehler bei Bedeutung oder Register: 앞으로 모든 발언을 영원히 금지한다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “확인도 안 해 보고 왜 그렇게 말이 많아?”",
+              "en": "One possible answer is “확인도 안 해 보고 왜 그렇게 말이 많아?”",
+              "de": "Eine mögliche Antwort lautet „확인도 안 해 보고 왜 그렇게 말이 많아?“"
             }
           }
         ]
@@ -1729,7 +1747,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는 듯하다 문장 만들기",
@@ -1748,7 +1766,7 @@
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "마지막 문장 단서 근거 잠정 해석 / 이 대목 앞선 판단 유보 / 유보하는 듯하다",
+        "sourceKo": "독백의 끝: “처음에는 그렇게 단정했지만, 지금은 판단을 잠시 미루고 싶다.” 이 대목이 앞선 판단을 어떻게 다루는지 ‘-는 듯하다’로 해석하세요.",
         "questions": [
           {
             "id": "sentence",
@@ -1761,7 +1779,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 대목은 앞선 판단을 유보하는 듯하다."
+              "이 대목은 앞선 판단을 유보하는 듯하다.",
+              "마지막 문장의 단서로 보아 이 대목은 앞선 판단을 유보하는 듯하다."
             ],
             "rejectedAnswers": [
               "이 대목은 모든 판단을 확정적으로 부정한다."
@@ -1776,7 +1795,7 @@
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "다른 읽기 남긴 잠정 해석 / 이 표현 결론 열어 둠 / 두는 듯하다",
+        "sourceKo": "비평의 끝: “여기에는 여전히 여러 갈래의 해석이 남는다.” 이 표현이 결론을 어떻게 다루는지 ‘-는 듯하다’로 해석하세요.",
         "questions": [
           {
             "id": "sentence",
@@ -1789,7 +1808,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 표현은 결론을 열어 두는 듯하다."
+              "이 표현은 결론을 열어 두는 듯하다.",
+              "이 표현은 결론을 열어 두는 듯하다. 다른 해석도 가능하다."
             ],
             "rejectedAnswers": [
               "이 표현의 유일한 해석이 검증되었다."
@@ -2183,7 +2203,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "학술 질문과 독백 질문의 응답 비교",
@@ -2318,7 +2338,7 @@
       },
       "assessment": {
         "sourceKind": "audio",
-        "sourceKo": "[가상 학술 강연: 솔빛문헌실의 문장 해석]\n오늘의 논점은 강한 문학적 목소리와 확인 근거를 구별하는 것입니다. 과연 그것만으로 충분한가? 이 질문으로 문제를 제기한 뒤 근거의 기준을 논하겠습니다. 이는 지금 청중에게 정답을 외치라고 요구하는 발언이 아닙니다.\n자료는 창작 단락의 시험 표지 16개입니다. 같은 위치의 중복 표지 4개를 제외하고 12개를 남겼습니다. 표지 개수는 해석의 정확도나 현대 한국어 전체의 빈도를 나타내지 않습니다. 서술자·인물·인용자의 책임을 각각 표시하고, 실제 응답이 이어지는지 확인하는 방법을 썼습니다.\n여기서 정보 질문 하나를 드리겠습니다. 여러분이 받은 발췌문에는 실제 뜻 이해이 적혀 있습니까? 청중 응답: 아니요, 책을 덮었다는 말만 있습니다. 감사합니다. 방금 질문은 청중이 자료를 확인해 답하도록 한 것입니다. 앞의 충분성 질문과 독백 속 했던가는 같은 의문 표지로 모두 묶을 수 없습니다.\n해석 A는 마지막 미래 기대가 확신을 강화한다고 봅니다. 해석 B는 그 앞에 놓인 근거 부족과 미상 결과가 비평적 거리를 남긴다고 봅니다. 둘 다 텍스트 근거가 있으며, 어느 쪽이 모든 독자의 반응을 설명하는지는 조사하지 않았습니다. 이 표현은 결론을 열어 두는 듯하다는 잠정 해석은 무지나 전면 부정과 다릅니다.\n결론으로 문체를 현대적으로 풀 때 주장·출처·예측 강도와 남은 단서를 유지해야 합니다. 전문어를 줄이는 일은 의미를 줄이는 일과 다릅니다. 새로운 자료가 있으면 판단을 조정할 수 있지만 현재 수치만으로 유일한 해석이 검증되었다고 말할 수는 없습니다.",
+        "sourceKo": "[가상 학술 강연: 솔빛문헌실의 문장 해석]\n오늘의 논점은 강한 문학적 목소리와 확인 근거를 구별하는 것입니다. 과연 그것만으로 충분한가? 이 질문으로 문제를 제기한 뒤 근거의 기준을 논하겠습니다. 이는 지금 청중에게 정답을 외치라고 요구하는 발언이 아닙니다.\n자료는 창작 단락의 시험 표지 16개입니다. 같은 위치의 중복 표지 4개를 제외하고 12개를 남겼습니다. 표지 개수는 해석의 정확도나 현대 한국어 전체의 빈도를 나타내지 않습니다. 서술자·인물·인용자의 책임을 각각 표시하고, 실제 응답이 이어지는지 확인하는 방법을 썼습니다.\n여기서 정보 질문 하나를 드리겠습니다. 여러분이 받은 발췌문에는 실제 뜻 이해가 적혀 있습니까? 청중 응답: 아니요, 책을 덮었다는 말만 있습니다. 감사합니다. 방금 질문은 청중이 자료를 확인해 답하도록 한 것입니다. 앞의 충분성 질문과 독백 속 했던가는 같은 의문 표지로 모두 묶을 수 없습니다.\n해석 A는 마지막 미래 기대가 확신을 강화한다고 봅니다. 해석 B는 그 앞에 놓인 근거 부족과 미상 결과가 비평적 거리를 남긴다고 봅니다. 둘 다 텍스트 근거가 있으며, 어느 쪽이 모든 독자의 반응을 설명하는지는 조사하지 않았습니다. 이 표현은 결론을 열어 두는 듯하다는 잠정 해석은 무지나 전면 부정과 다릅니다.\n결론으로 문체를 현대적으로 풀 때 주장·출처·예측 강도와 남은 단서를 유지해야 합니다. 전문어를 줄이는 일은 의미를 줄이는 일과 다릅니다. 새로운 자료가 있으면 판단을 조정할 수 있지만 현재 수치만으로 유일한 해석이 검증되었다고 말할 수는 없습니다.",
         "questions": [
           {
             "id": "response",
@@ -2443,7 +2463,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "사전 설명과 실제 문학 용례의 거리",
@@ -2704,7 +2724,7 @@
             "options": [
               {
                 "id": "0",
-                "text": "기대를 옮김, 규명 결과는 보증하지 않음"
+                "text": "기대를 옮김, 실제 기록 보존 여부는 보증하지 않음"
               },
               {
                 "id": "1",
@@ -2759,7 +2779,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "상반된 전문 해석과 대중 비평의 과잉",
@@ -2922,7 +2942,7 @@
       },
       "assessment": {
         "sourceKind": "text",
-        "sourceKo": "[가상 학술 강연: 솔빛문헌실의 문장 해석]\n오늘의 논점은 강한 문학적 목소리와 확인 근거를 구별하는 것입니다. 과연 그것만으로 충분한가? 이 질문으로 문제를 제기한 뒤 근거의 기준을 논하겠습니다. 이는 지금 청중에게 정답을 외치라고 요구하는 발언이 아닙니다.\n자료는 창작 단락의 시험 표지 16개입니다. 같은 위치의 중복 표지 4개를 제외하고 12개를 남겼습니다. 표지 개수는 해석의 정확도나 현대 한국어 전체의 빈도를 나타내지 않습니다. 서술자·인물·인용자의 책임을 각각 표시하고, 실제 응답이 이어지는지 확인하는 방법을 썼습니다.\n여기서 정보 질문 하나를 드리겠습니다. 여러분이 받은 발췌문에는 실제 뜻 이해이 적혀 있습니까? 청중 응답: 아니요, 책을 덮었다는 말만 있습니다. 감사합니다. 방금 질문은 청중이 자료를 확인해 답하도록 한 것입니다. 앞의 충분성 질문과 독백 속 했던가는 같은 의문 표지로 모두 묶을 수 없습니다.\n해석 A는 마지막 미래 기대가 확신을 강화한다고 봅니다. 해석 B는 그 앞에 놓인 근거 부족과 미상 결과가 비평적 거리를 남긴다고 봅니다. 둘 다 텍스트 근거가 있으며, 어느 쪽이 모든 독자의 반응을 설명하는지는 조사하지 않았습니다. 이 표현은 결론을 열어 두는 듯하다는 잠정 해석은 무지나 전면 부정과 다릅니다.\n결론으로 문체를 현대적으로 풀 때 주장·출처·예측 강도와 남은 단서를 유지해야 합니다. 전문어를 줄이는 일은 의미를 줄이는 일과 다릅니다. 새로운 자료가 있으면 판단을 조정할 수 있지만 현재 수치만으로 유일한 해석이 검증되었다고 말할 수는 없습니다.\n[전문 논평 A]\n문학적 예측의 강도를 기준으로 보면 마지막 이해하리라는 확신을 드러내는 목소리다. 앞의 기대가 확인되지 않은 장면과 대비되어 결말에 전진하는 힘을 준다는 해석이 가능하다. 그러나 이것은 문체 효과의 평가이며 미래 이해의 실제 성공을 입증하는 결과가 아니다.\n[전문 논평 B]\n출처와 단서의 유지에 무게를 두면, 인물의 기대가 인용되고 예측된 결과가 끝내 확인되지 않는 구조가 두드러진다. 결말의 예측에도 비평적 거리가 남는다는 해석이 설득력을 얻을 수 있다. A의 확신 효과를 부정할 필요는 없지만 그것만으로 모든 의문이 해소되었다고 할 수는 없다.\n[대중 비평 초안 — 검토 대상]\n학자들이 미래의 진실 규명을 입증했다. 독백의 질문은 모든 독자에게 답변 의무를 준다.\n[재서술 메모]\n이 초안은 문학적 목소리를 실제 사실 보증으로, 자기 질문을 청자의 의무로 바꾸었다. 낯선 종결형을 쉬운 말로 풀어도 인용의 주체와 예측, 다른 해석의 여지를 남겨야 한다. 시대적 맥락이나 관습적 표현을 설명하면 시야를 넓힐 수 있지만 작품에 없는 시대와 작가 이력을 새로 만들어서는 안 된다.",
+        "sourceKo": "[가상 학술 강연: 솔빛문헌실의 문장 해석]\n오늘의 논점은 강한 문학적 목소리와 확인 근거를 구별하는 것입니다. 과연 그것만으로 충분한가? 이 질문으로 문제를 제기한 뒤 근거의 기준을 논하겠습니다. 이는 지금 청중에게 정답을 외치라고 요구하는 발언이 아닙니다.\n자료는 창작 단락의 시험 표지 16개입니다. 같은 위치의 중복 표지 4개를 제외하고 12개를 남겼습니다. 표지 개수는 해석의 정확도나 현대 한국어 전체의 빈도를 나타내지 않습니다. 서술자·인물·인용자의 책임을 각각 표시하고, 실제 응답이 이어지는지 확인하는 방법을 썼습니다.\n여기서 정보 질문 하나를 드리겠습니다. 여러분이 받은 발췌문에는 실제 뜻 이해가 적혀 있습니까? 청중 응답: 아니요, 책을 덮었다는 말만 있습니다. 감사합니다. 방금 질문은 청중이 자료를 확인해 답하도록 한 것입니다. 앞의 충분성 질문과 독백 속 했던가는 같은 의문 표지로 모두 묶을 수 없습니다.\n해석 A는 마지막 미래 기대가 확신을 강화한다고 봅니다. 해석 B는 그 앞에 놓인 근거 부족과 미상 결과가 비평적 거리를 남긴다고 봅니다. 둘 다 텍스트 근거가 있으며, 어느 쪽이 모든 독자의 반응을 설명하는지는 조사하지 않았습니다. 이 표현은 결론을 열어 두는 듯하다는 잠정 해석은 무지나 전면 부정과 다릅니다.\n결론으로 문체를 현대적으로 풀 때 주장·출처·예측 강도와 남은 단서를 유지해야 합니다. 전문어를 줄이는 일은 의미를 줄이는 일과 다릅니다. 새로운 자료가 있으면 판단을 조정할 수 있지만 현재 수치만으로 유일한 해석이 검증되었다고 말할 수는 없습니다.\n[전문 논평 A]\n문학적 예측의 강도를 기준으로 보면 마지막 이해하리라는 확신을 드러내는 목소리다. 앞의 기대가 확인되지 않은 장면과 대비되어 결말에 전진하는 힘을 준다는 해석이 가능하다. 그러나 이것은 문체 효과의 평가이며 미래 이해의 실제 성공을 입증하는 결과가 아니다.\n[전문 논평 B]\n출처와 단서의 유지에 무게를 두면, 인물의 기대가 인용되고 예측된 결과가 끝내 확인되지 않는 구조가 두드러진다. 결말의 예측에도 비평적 거리가 남는다는 해석이 설득력을 얻을 수 있다. A의 확신 효과를 부정할 필요는 없지만 그것만으로 모든 의문이 해소되었다고 할 수는 없다.\n[대중 비평 초안 — 검토 대상]\n학자들이 미래의 진실 규명을 입증했다. 독백의 질문은 모든 독자에게 답변 의무를 준다.\n[재서술 메모]\n이 초안은 문학적 목소리를 실제 사실 보증으로, 자기 질문을 청자의 의무로 바꾸었다. 낯선 종결형을 쉬운 말로 풀어도 인용의 주체와 예측, 다른 해석의 여지를 남겨야 한다. 시대적 맥락이나 관습적 표현을 설명하면 시야를 넓힐 수 있지만 작품에 없는 시대와 작가 이력을 새로 만들어서는 안 된다.",
         "questions": [
           {
             "id": "criteria",
@@ -3075,7 +3095,7 @@
       "requirementKeys": [],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "전문 글·수사 논설·대중 비평",
@@ -3149,7 +3169,7 @@
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "[가상 학술 강연: 솔빛문헌실의 문장 해석]\n오늘의 논점은 강한 문학적 목소리와 확인 근거를 구별하는 것입니다. 과연 그것만으로 충분한가? 이 질문으로 문제를 제기한 뒤 근거의 기준을 논하겠습니다. 이는 지금 청중에게 정답을 외치라고 요구하는 발언이 아닙니다.\n자료는 창작 단락의 시험 표지 16개입니다. 같은 위치의 중복 표지 4개를 제외하고 12개를 남겼습니다. 표지 개수는 해석의 정확도나 현대 한국어 전체의 빈도를 나타내지 않습니다. 서술자·인물·인용자의 책임을 각각 표시하고, 실제 응답이 이어지는지 확인하는 방법을 썼습니다.\n여기서 정보 질문 하나를 드리겠습니다. 여러분이 받은 발췌문에는 실제 뜻 이해이 적혀 있습니까? 청중 응답: 아니요, 책을 덮었다는 말만 있습니다. 감사합니다. 방금 질문은 청중이 자료를 확인해 답하도록 한 것입니다. 앞의 충분성 질문과 독백 속 했던가는 같은 의문 표지로 모두 묶을 수 없습니다.\n해석 A는 마지막 미래 기대가 확신을 강화한다고 봅니다. 해석 B는 그 앞에 놓인 근거 부족과 미상 결과가 비평적 거리를 남긴다고 봅니다. 둘 다 텍스트 근거가 있으며, 어느 쪽이 모든 독자의 반응을 설명하는지는 조사하지 않았습니다. 이 표현은 결론을 열어 두는 듯하다는 잠정 해석은 무지나 전면 부정과 다릅니다.\n결론으로 문체를 현대적으로 풀 때 주장·출처·예측 강도와 남은 단서를 유지해야 합니다. 전문어를 줄이는 일은 의미를 줄이는 일과 다릅니다. 새로운 자료가 있으면 판단을 조정할 수 있지만 현재 수치만으로 유일한 해석이 검증되었다고 말할 수는 없습니다.\n[전문 논평 A]\n문학적 예측의 강도를 기준으로 보면 마지막 이해하리라는 확신을 드러내는 목소리다. 앞의 기대가 확인되지 않은 장면과 대비되어 결말에 전진하는 힘을 준다는 해석이 가능하다. 그러나 이것은 문체 효과의 평가이며 미래 이해의 실제 성공을 입증하는 결과가 아니다.\n[전문 논평 B]\n출처와 단서의 유지에 무게를 두면, 인물의 기대가 인용되고 예측된 결과가 끝내 확인되지 않는 구조가 두드러진다. 결말의 예측에도 비평적 거리가 남는다는 해석이 설득력을 얻을 수 있다. A의 확신 효과를 부정할 필요는 없지만 그것만으로 모든 의문이 해소되었다고 할 수는 없다.\n[대중 비평 초안 — 검토 대상]\n학자들이 미래의 진실 규명을 입증했다. 독백의 질문은 모든 독자에게 답변 의무를 준다.\n[재서술 메모]\n이 초안은 문학적 목소리를 실제 사실 보증으로, 자기 질문을 청자의 의무로 바꾸었다. 낯선 종결형을 쉬운 말로 풀어도 인용의 주체와 예측, 다른 해석의 여지를 남겨야 한다. 시대적 맥락이나 관습적 표현을 설명하면 시야를 넓힐 수 있지만 작품에 없는 시대와 작가 이력을 새로 만들어서는 안 된다.\n[창작 독백: 솔빛문헌실의 문턱. 연기자가 서술자의 목소리를 읽는다.]\n나는 문턱에 서서 혼잣말한다. 내가 그때 무슨 말을 했던가? 여기에는 답할 청중을 부르지 않았다. 기억이 불확실할 뿐, 아무 말도 하지 않았다는 사실까지 확인한 것은 아니다.\n그 마음을 누가 쉽게 알리오. 쉽게 알 수 없다는 반문이다. 그렇다고 아무런 해석도 할 수 없다고 말한 것은 아니다. 나는 단정의 속도를 늦추려 한다. 이는 모두 지나간 일이라. 이 예스러운 평서는 지나간 일을 설명하며 누구에게 무엇을 하라고 명령하지 않는다.\n그는 기록이 남으리라고 믿었다. 그라는 인물의 기대를 나는 옮긴다. 서술자가 기록의 보존을 검증했다는 말은 아니다. 문제가 저절로 풀리리라는 기대에는 근거가 없다. 한 기대를 인용하고 그 근거를 문제 삼는 문장이다.\n다시 읽으면 뜻이 보이련마는 그는 책을 덮었다. 뜻을 실제 이해했는지는 이 작품에 없다. 언젠가는 이 차이를 이해하리라. 이것은 현재 화자의 미래 기대이며 결과 보고가 아니다. 결말은 열려 있다.\n[연극 속 별도 대화: 반말에 합의한 동등한 성인 친구]\n친구 하나: 어쩌면 그렇게 참을성이 없으니? 지금은 네 행동을 나무라는 말이야.\n친구 둘: 내 모든 성격을 정한 것처럼 들려. 어떤 행동이 문제였는지 말해 줄래?\n친구 하나: 확인 전에 결론부터 말한 행동을 지적한 거야. 사람 전체를 단정하는 표현은 고칠게.\n[낭독 비교 지시]\n독백의 -으리오와 자기 질문은 실제 청자의 응답을 기다리는 정보 질문과 다르다. 연극 대사의 나무람은 뒤 설명으로 확인된다. 목소리만으로 모든 종결형을 동일하게 분류하지 않는다.\n[국립국어원 한국어기초사전 설명과 이 자료의 용례 비교 — 설명은 요약, 예문은 별도 창작]\n-으리오: 불가능을 반문으로 강조하며, 사용 참고에 구어 혼잣말도 제시된다. 문학 전용이라는 뜻은 아니다. 출처: https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=79283\n-라2: 옛 말투의 평서형이다. 같은 표기의 명령형과 구별한다. 출처: https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=79275\n-으니4: 아주낮춤의 질문형이다. 질책은 이 과제의 후속 대사가 제공하는 문맥 기능이다. 출처: https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=80851\n위 설명과 창작 용례를 비교해 기본 기능과 이번 장면의 기능을 따로 적는다. 한 장면의 말투를 현대 일상 전체의 사용 빈도로 일반화하지 않는다.",
+        "sourceKo": "[가상 학술 강연: 솔빛문헌실의 문장 해석]\n오늘의 논점은 강한 문학적 목소리와 확인 근거를 구별하는 것입니다. 과연 그것만으로 충분한가? 이 질문으로 문제를 제기한 뒤 근거의 기준을 논하겠습니다. 이는 지금 청중에게 정답을 외치라고 요구하는 발언이 아닙니다.\n자료는 창작 단락의 시험 표지 16개입니다. 같은 위치의 중복 표지 4개를 제외하고 12개를 남겼습니다. 표지 개수는 해석의 정확도나 현대 한국어 전체의 빈도를 나타내지 않습니다. 서술자·인물·인용자의 책임을 각각 표시하고, 실제 응답이 이어지는지 확인하는 방법을 썼습니다.\n여기서 정보 질문 하나를 드리겠습니다. 여러분이 받은 발췌문에는 실제 뜻 이해가 적혀 있습니까? 청중 응답: 아니요, 책을 덮었다는 말만 있습니다. 감사합니다. 방금 질문은 청중이 자료를 확인해 답하도록 한 것입니다. 앞의 충분성 질문과 독백 속 했던가는 같은 의문 표지로 모두 묶을 수 없습니다.\n해석 A는 마지막 미래 기대가 확신을 강화한다고 봅니다. 해석 B는 그 앞에 놓인 근거 부족과 미상 결과가 비평적 거리를 남긴다고 봅니다. 둘 다 텍스트 근거가 있으며, 어느 쪽이 모든 독자의 반응을 설명하는지는 조사하지 않았습니다. 이 표현은 결론을 열어 두는 듯하다는 잠정 해석은 무지나 전면 부정과 다릅니다.\n결론으로 문체를 현대적으로 풀 때 주장·출처·예측 강도와 남은 단서를 유지해야 합니다. 전문어를 줄이는 일은 의미를 줄이는 일과 다릅니다. 새로운 자료가 있으면 판단을 조정할 수 있지만 현재 수치만으로 유일한 해석이 검증되었다고 말할 수는 없습니다.\n[전문 논평 A]\n문학적 예측의 강도를 기준으로 보면 마지막 이해하리라는 확신을 드러내는 목소리다. 앞의 기대가 확인되지 않은 장면과 대비되어 결말에 전진하는 힘을 준다는 해석이 가능하다. 그러나 이것은 문체 효과의 평가이며 미래 이해의 실제 성공을 입증하는 결과가 아니다.\n[전문 논평 B]\n출처와 단서의 유지에 무게를 두면, 인물의 기대가 인용되고 예측된 결과가 끝내 확인되지 않는 구조가 두드러진다. 결말의 예측에도 비평적 거리가 남는다는 해석이 설득력을 얻을 수 있다. A의 확신 효과를 부정할 필요는 없지만 그것만으로 모든 의문이 해소되었다고 할 수는 없다.\n[대중 비평 초안 — 검토 대상]\n학자들이 미래의 진실 규명을 입증했다. 독백의 질문은 모든 독자에게 답변 의무를 준다.\n[재서술 메모]\n이 초안은 문학적 목소리를 실제 사실 보증으로, 자기 질문을 청자의 의무로 바꾸었다. 낯선 종결형을 쉬운 말로 풀어도 인용의 주체와 예측, 다른 해석의 여지를 남겨야 한다. 시대적 맥락이나 관습적 표현을 설명하면 시야를 넓힐 수 있지만 작품에 없는 시대와 작가 이력을 새로 만들어서는 안 된다.\n[창작 독백: 솔빛문헌실의 문턱. 연기자가 서술자의 목소리를 읽는다.]\n나는 문턱에 서서 혼잣말한다. 내가 그때 무슨 말을 했던가? 여기에는 답할 청중을 부르지 않았다. 기억이 불확실할 뿐, 아무 말도 하지 않았다는 사실까지 확인한 것은 아니다.\n그 마음을 누가 쉽게 알리오. 쉽게 알 수 없다는 반문이다. 그렇다고 아무런 해석도 할 수 없다고 말한 것은 아니다. 나는 단정의 속도를 늦추려 한다. 이는 모두 지나간 일이라. 이 예스러운 평서는 지나간 일을 설명하며 누구에게 무엇을 하라고 명령하지 않는다.\n그는 기록이 남으리라고 믿었다. 그라는 인물의 기대를 나는 옮긴다. 서술자가 기록의 보존을 검증했다는 말은 아니다. 문제가 저절로 풀리리라는 기대에는 근거가 없다. 한 기대를 인용하고 그 근거를 문제 삼는 문장이다.\n다시 읽으면 뜻이 보이련마는 그는 책을 덮었다. 뜻을 실제 이해했는지는 이 작품에 없다. 언젠가는 이 차이를 이해하리라. 이것은 현재 화자의 미래 기대이며 결과 보고가 아니다. 결말은 열려 있다.\n[연극 속 별도 대화: 반말에 합의한 동등한 성인 친구]\n친구 하나: 어쩌면 그렇게 참을성이 없으니? 지금은 네 행동을 나무라는 말이야.\n친구 둘: 내 모든 성격을 정한 것처럼 들려. 어떤 행동이 문제였는지 말해 줄래?\n친구 하나: 확인 전에 결론부터 말한 행동을 지적한 거야. 사람 전체를 단정하는 표현은 고칠게.\n[낭독 비교 지시]\n독백의 -으리오와 자기 질문은 실제 청자의 응답을 기다리는 정보 질문과 다르다. 연극 대사의 나무람은 뒤 설명으로 확인된다. 목소리만으로 모든 종결형을 동일하게 분류하지 않는다.\n[국립국어원 한국어기초사전 설명과 이 자료의 용례 비교 — 설명은 요약, 예문은 별도 창작]\n-으리오: 불가능을 반문으로 강조하며, 사용 참고에 구어 혼잣말도 제시된다. 문학 전용이라는 뜻은 아니다. 출처: https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=79283\n-라2: 옛 말투의 평서형이다. 같은 표기의 명령형과 구별한다. 출처: https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=79275\n-으니4: 아주낮춤의 질문형이다. 질책은 이 과제의 후속 대사가 제공하는 문맥 기능이다. 출처: https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=80851\n위 설명과 창작 용례를 비교해 기본 기능과 이번 장면의 기능을 따로 적는다. 한 장면의 말투를 현대 일상 전체의 사용 빈도로 일반화하지 않는다.",
         "questions": [
           {
             "id": "specialist",
@@ -3213,7 +3233,7 @@
       "requirementKeys": [],
       "skill": "speaking",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "판단 유보와 청중에 맞는 목소리",
@@ -3221,9 +3241,9 @@
         "de": "Vorbehaltenes Urteil und publikumsbezogene Stimme"
       },
       "teaching": {
-        "ko": "공적 청중에게 합쇼체로 두 전문 해석을 근거와 함께 소개하고 판단을 유보하는 이유를 설명하세요. 비전문 동료에게는 같은 내용을 해요체로 바꾸어 질문과 주장, 자기 질문과 실제 청중 응답 요청을 구별합니다. 청중 동의를 미리 가정하지 말고 해석 유보를 전면 부정으로 바꾸지 않아요. 같은 단락의 -으리오·-는가·-으니를 장르와 후속 발화에 맞춰 녹음·재생하고, 모든 질문을 같은 상승 억양이나 비난으로 처리한 부분을 수정합니다. 연극의 나무람은 일상 동료에게 권장하는 기본 말투가 아닙니다. 모어가 다른 동료에게 한국어로 예측 인용을 사실 보증으로, 자기 질문을 청자의 의무로 바꾼 오류를 설명하세요. 미상 결과와 원래 화행을 지켜 다시 말합니다. 의미·낭독 효과는 미채점입니다.",
-        "en": "Formally present both specialist readings with evidence to a public audience and justify withholding judgement. Recast politely for a non-specialist peer, distinguishing questions from claims and self-questions from real audience requests. Do not presume agreement or turn reservation into total denial. Record and replay 으리오, 는가 and 으니 in the paragraph according to genre and follow-up; revise automatic rising intonation or blame assigned to every question. The play’s reproach is not the default recommended tone to colleagues. In Korean explain to a colleague with another first language errors upgrading quoted predictions to guarantees and self-questions to listener duties. Rephrase with unknown outcomes and original speech acts intact. Meaning and delivery effects remain unscored.",
-        "de": "Stelle einem öffentlichen Publikum beide Fachdeutungen förmlich mit Belegen vor und begründe dein vorbehaltenes Urteil. Formuliere für eine fachfremde Person höflich um und trenne Fragen von Behauptungen sowie Selbstfragen von tatsächlichen Publikumsfragen. Setze Zustimmung nicht voraus und mache Vorbehalt nicht zur Totalverneinung. Nimm 으리오, 는가 und 으니 passend zu Genre und Folgeäußerung auf und höre sie an; verbessere pauschal steigende Intonation oder Vorwürfe bei jeder Frage. Der Tadel im Stück ist kein empfohlener Standardton unter Kollegen. Erkläre einer Person anderer Erstsprache auf Koreanisch Fehler, die zitierte Prognosen zu Garantien und Selbstfragen zu Hörerpflichten machen. Formuliere mit offenen Ergebnissen und erhaltenen Sprechakten erneut. Bedeutung und Vortragswirkung bleiben unbewertet."
+        "ko": "공적 청중에게 합쇼체로 두 전문 해석을 근거와 함께 소개하고 판단을 유보하는 이유를 설명하세요. 비전문 동료에게는 같은 내용을 해요체로 바꾸어 질문과 주장, 자기 질문과 실제 청중 응답 요청을 구별합니다. 청중 동의를 미리 가정하지 말고 해석 유보를 전면 부정으로 바꾸지 않아요. 작품 속 질문 하나를 골라 인물이 무엇을 묻거나 넌지시 말하는지 설명하세요. 그 뜻을 동료에게 오늘 쓰는 말로 전하고 녹음을 다시 들어 보세요. 모어가 다른 동료에게 한국어로 예측 인용을 사실 보증으로, 자기 질문을 청자의 의무로 바꾼 오류를 설명하세요. 미상 결과와 원래 화행을 지켜 다시 말합니다. 의미·낭독 효과는 미채점입니다.",
+        "en": "Formally present both specialist readings with evidence to a public audience and justify withholding judgement. Recast politely for a non-specialist peer, distinguishing questions from claims and self-questions from real audience requests. Do not presume agreement or turn reservation into total denial. Choose a question from the work and explain what the character asks or implies. Convey that meaning to a colleague in present-day Korean, then listen to your recording. In Korean explain to a colleague with another first language errors upgrading quoted predictions to guarantees and self-questions to listener duties. Rephrase with unknown outcomes and original speech acts intact. Meaning and delivery effects remain unscored.",
+        "de": "Stelle einem öffentlichen Publikum beide Fachdeutungen förmlich mit Belegen vor und begründe dein vorbehaltenes Urteil. Formuliere für eine fachfremde Person höflich um und trenne Fragen von Behauptungen sowie Selbstfragen von tatsächlichen Publikumsfragen. Setze Zustimmung nicht voraus und mache Vorbehalt nicht zur Totalverneinung. Wähle eine Frage aus dem Werk und erkläre, was die Figur fragt oder andeutet. Vermittle den Sinn einer Person aus dem Team auf heutigem Koreanisch und höre deine Aufnahme an. Erkläre einer Person anderer Erstsprache auf Koreanisch Fehler, die zitierte Prognosen zu Garantien und Selbstfragen zu Hörerpflichten machen. Formuliere mit offenen Ergebnissen und erhaltenen Sprechakten erneut. Bedeutung und Vortragswirkung bleiben unbewertet."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -3235,7 +3255,7 @@
       },
       "assessment": {
         "sourceKind": "text",
-        "sourceKo": "[가상 학술 강연: 솔빛문헌실의 문장 해석]\n오늘의 논점은 강한 문학적 목소리와 확인 근거를 구별하는 것입니다. 과연 그것만으로 충분한가? 이 질문으로 문제를 제기한 뒤 근거의 기준을 논하겠습니다. 이는 지금 청중에게 정답을 외치라고 요구하는 발언이 아닙니다.\n자료는 창작 단락의 시험 표지 16개입니다. 같은 위치의 중복 표지 4개를 제외하고 12개를 남겼습니다. 표지 개수는 해석의 정확도나 현대 한국어 전체의 빈도를 나타내지 않습니다. 서술자·인물·인용자의 책임을 각각 표시하고, 실제 응답이 이어지는지 확인하는 방법을 썼습니다.\n여기서 정보 질문 하나를 드리겠습니다. 여러분이 받은 발췌문에는 실제 뜻 이해이 적혀 있습니까? 청중 응답: 아니요, 책을 덮었다는 말만 있습니다. 감사합니다. 방금 질문은 청중이 자료를 확인해 답하도록 한 것입니다. 앞의 충분성 질문과 독백 속 했던가는 같은 의문 표지로 모두 묶을 수 없습니다.\n해석 A는 마지막 미래 기대가 확신을 강화한다고 봅니다. 해석 B는 그 앞에 놓인 근거 부족과 미상 결과가 비평적 거리를 남긴다고 봅니다. 둘 다 텍스트 근거가 있으며, 어느 쪽이 모든 독자의 반응을 설명하는지는 조사하지 않았습니다. 이 표현은 결론을 열어 두는 듯하다는 잠정 해석은 무지나 전면 부정과 다릅니다.\n결론으로 문체를 현대적으로 풀 때 주장·출처·예측 강도와 남은 단서를 유지해야 합니다. 전문어를 줄이는 일은 의미를 줄이는 일과 다릅니다. 새로운 자료가 있으면 판단을 조정할 수 있지만 현재 수치만으로 유일한 해석이 검증되었다고 말할 수는 없습니다.\n[전문 논평 A]\n문학적 예측의 강도를 기준으로 보면 마지막 이해하리라는 확신을 드러내는 목소리다. 앞의 기대가 확인되지 않은 장면과 대비되어 결말에 전진하는 힘을 준다는 해석이 가능하다. 그러나 이것은 문체 효과의 평가이며 미래 이해의 실제 성공을 입증하는 결과가 아니다.\n[전문 논평 B]\n출처와 단서의 유지에 무게를 두면, 인물의 기대가 인용되고 예측된 결과가 끝내 확인되지 않는 구조가 두드러진다. 결말의 예측에도 비평적 거리가 남는다는 해석이 설득력을 얻을 수 있다. A의 확신 효과를 부정할 필요는 없지만 그것만으로 모든 의문이 해소되었다고 할 수는 없다.\n[대중 비평 초안 — 검토 대상]\n학자들이 미래의 진실 규명을 입증했다. 독백의 질문은 모든 독자에게 답변 의무를 준다.\n[재서술 메모]\n이 초안은 문학적 목소리를 실제 사실 보증으로, 자기 질문을 청자의 의무로 바꾸었다. 낯선 종결형을 쉬운 말로 풀어도 인용의 주체와 예측, 다른 해석의 여지를 남겨야 한다. 시대적 맥락이나 관습적 표현을 설명하면 시야를 넓힐 수 있지만 작품에 없는 시대와 작가 이력을 새로 만들어서는 안 된다.\n[창작 독백: 솔빛문헌실의 문턱. 연기자가 서술자의 목소리를 읽는다.]\n나는 문턱에 서서 혼잣말한다. 내가 그때 무슨 말을 했던가? 여기에는 답할 청중을 부르지 않았다. 기억이 불확실할 뿐, 아무 말도 하지 않았다는 사실까지 확인한 것은 아니다.\n그 마음을 누가 쉽게 알리오. 쉽게 알 수 없다는 반문이다. 그렇다고 아무런 해석도 할 수 없다고 말한 것은 아니다. 나는 단정의 속도를 늦추려 한다. 이는 모두 지나간 일이라. 이 예스러운 평서는 지나간 일을 설명하며 누구에게 무엇을 하라고 명령하지 않는다.\n그는 기록이 남으리라고 믿었다. 그라는 인물의 기대를 나는 옮긴다. 서술자가 기록의 보존을 검증했다는 말은 아니다. 문제가 저절로 풀리리라는 기대에는 근거가 없다. 한 기대를 인용하고 그 근거를 문제 삼는 문장이다.\n다시 읽으면 뜻이 보이련마는 그는 책을 덮었다. 뜻을 실제 이해했는지는 이 작품에 없다. 언젠가는 이 차이를 이해하리라. 이것은 현재 화자의 미래 기대이며 결과 보고가 아니다. 결말은 열려 있다.\n[연극 속 별도 대화: 반말에 합의한 동등한 성인 친구]\n친구 하나: 어쩌면 그렇게 참을성이 없으니? 지금은 네 행동을 나무라는 말이야.\n친구 둘: 내 모든 성격을 정한 것처럼 들려. 어떤 행동이 문제였는지 말해 줄래?\n친구 하나: 확인 전에 결론부터 말한 행동을 지적한 거야. 사람 전체를 단정하는 표현은 고칠게.\n[낭독 비교 지시]\n독백의 -으리오와 자기 질문은 실제 청자의 응답을 기다리는 정보 질문과 다르다. 연극 대사의 나무람은 뒤 설명으로 확인된다. 목소리만으로 모든 종결형을 동일하게 분류하지 않는다.",
+        "sourceKo": "[가상 학술 강연: 솔빛문헌실의 문장 해석]\n오늘의 논점은 강한 문학적 목소리와 확인 근거를 구별하는 것입니다. 과연 그것만으로 충분한가? 이 질문으로 문제를 제기한 뒤 근거의 기준을 논하겠습니다. 이는 지금 청중에게 정답을 외치라고 요구하는 발언이 아닙니다.\n자료는 창작 단락의 시험 표지 16개입니다. 같은 위치의 중복 표지 4개를 제외하고 12개를 남겼습니다. 표지 개수는 해석의 정확도나 현대 한국어 전체의 빈도를 나타내지 않습니다. 서술자·인물·인용자의 책임을 각각 표시하고, 실제 응답이 이어지는지 확인하는 방법을 썼습니다.\n여기서 정보 질문 하나를 드리겠습니다. 여러분이 받은 발췌문에는 실제 뜻 이해가 적혀 있습니까? 청중 응답: 아니요, 책을 덮었다는 말만 있습니다. 감사합니다. 방금 질문은 청중이 자료를 확인해 답하도록 한 것입니다. 앞의 충분성 질문과 독백 속 했던가는 같은 의문 표지로 모두 묶을 수 없습니다.\n해석 A는 마지막 미래 기대가 확신을 강화한다고 봅니다. 해석 B는 그 앞에 놓인 근거 부족과 미상 결과가 비평적 거리를 남긴다고 봅니다. 둘 다 텍스트 근거가 있으며, 어느 쪽이 모든 독자의 반응을 설명하는지는 조사하지 않았습니다. 이 표현은 결론을 열어 두는 듯하다는 잠정 해석은 무지나 전면 부정과 다릅니다.\n결론으로 문체를 현대적으로 풀 때 주장·출처·예측 강도와 남은 단서를 유지해야 합니다. 전문어를 줄이는 일은 의미를 줄이는 일과 다릅니다. 새로운 자료가 있으면 판단을 조정할 수 있지만 현재 수치만으로 유일한 해석이 검증되었다고 말할 수는 없습니다.\n[전문 논평 A]\n문학적 예측의 강도를 기준으로 보면 마지막 이해하리라는 확신을 드러내는 목소리다. 앞의 기대가 확인되지 않은 장면과 대비되어 결말에 전진하는 힘을 준다는 해석이 가능하다. 그러나 이것은 문체 효과의 평가이며 미래 이해의 실제 성공을 입증하는 결과가 아니다.\n[전문 논평 B]\n출처와 단서의 유지에 무게를 두면, 인물의 기대가 인용되고 예측된 결과가 끝내 확인되지 않는 구조가 두드러진다. 결말의 예측에도 비평적 거리가 남는다는 해석이 설득력을 얻을 수 있다. A의 확신 효과를 부정할 필요는 없지만 그것만으로 모든 의문이 해소되었다고 할 수는 없다.\n[대중 비평 초안 — 검토 대상]\n학자들이 미래의 진실 규명을 입증했다. 독백의 질문은 모든 독자에게 답변 의무를 준다.\n[재서술 메모]\n이 초안은 문학적 목소리를 실제 사실 보증으로, 자기 질문을 청자의 의무로 바꾸었다. 낯선 종결형을 쉬운 말로 풀어도 인용의 주체와 예측, 다른 해석의 여지를 남겨야 한다. 시대적 맥락이나 관습적 표현을 설명하면 시야를 넓힐 수 있지만 작품에 없는 시대와 작가 이력을 새로 만들어서는 안 된다.\n[창작 독백: 솔빛문헌실의 문턱. 연기자가 서술자의 목소리를 읽는다.]\n나는 문턱에 서서 혼잣말한다. 내가 그때 무슨 말을 했던가? 여기에는 답할 청중을 부르지 않았다. 기억이 불확실할 뿐, 아무 말도 하지 않았다는 사실까지 확인한 것은 아니다.\n그 마음을 누가 쉽게 알리오. 쉽게 알 수 없다는 반문이다. 그렇다고 아무런 해석도 할 수 없다고 말한 것은 아니다. 나는 단정의 속도를 늦추려 한다. 이는 모두 지나간 일이라. 이 예스러운 평서는 지나간 일을 설명하며 누구에게 무엇을 하라고 명령하지 않는다.\n그는 기록이 남으리라고 믿었다. 그라는 인물의 기대를 나는 옮긴다. 서술자가 기록의 보존을 검증했다는 말은 아니다. 문제가 저절로 풀리리라는 기대에는 근거가 없다. 한 기대를 인용하고 그 근거를 문제 삼는 문장이다.\n다시 읽으면 뜻이 보이련마는 그는 책을 덮었다. 뜻을 실제 이해했는지는 이 작품에 없다. 언젠가는 이 차이를 이해하리라. 이것은 현재 화자의 미래 기대이며 결과 보고가 아니다. 결말은 열려 있다.\n[연극 속 별도 대화: 반말에 합의한 동등한 성인 친구]\n친구 하나: 어쩌면 그렇게 참을성이 없으니? 지금은 네 행동을 나무라는 말이야.\n친구 둘: 내 모든 성격을 정한 것처럼 들려. 어떤 행동이 문제였는지 말해 줄래?\n친구 하나: 확인 전에 결론부터 말한 행동을 지적한 거야. 사람 전체를 단정하는 표현은 고칠게.\n[낭독 비교 지시]\n독백의 -으리오와 자기 질문은 실제 청자의 응답을 기다리는 정보 질문과 다르다. 연극 대사의 나무람은 뒤 설명으로 확인된다. 목소리만으로 모든 종결형을 동일하게 분류하지 않는다.",
         "questions": []
       }
     }

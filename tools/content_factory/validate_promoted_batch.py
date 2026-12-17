@@ -17,6 +17,7 @@ import re
 from pathlib import Path, PurePosixPath
 from typing import Any
 
+import course_content_revisions
 import relevel_ledger
 import scenario_store
 from validate_content import ContentValidator
@@ -639,6 +640,7 @@ def validate(
     seen_kinds: set[str] = set()
     revisions = _copy_revisions(root=root, manifest_path=manifest_path)
     successors = _editorial_successors(root=root, manifest_path=manifest_path)
+    course_revisions = course_content_revisions.read(root)
     used_successors: set[tuple[str, str]] = set()
     used_revisions: set[tuple[str, str]] = set()
     batch_revisions = _batch_field_revisions(root=root)
@@ -738,7 +740,11 @@ def validate(
                     f"{str(row.get('level') or '').lower()}:"
                     f"{str(row.get(topic_field) or '').lower()}"
                 )
-            live_projection = _promotion_projection(kind, live_by_id[ident])
+            try:
+                historical_live = course_content_revisions.predecessor(kind, live_by_id[ident], course_revisions)
+            except ValueError as error:
+                raise PromotedBatchError(str(error)) from error
+            live_projection = _promotion_projection(kind, historical_live)
             draft_projection = _promotion_projection(kind, row)
             live_projection = _relevel_normalized_live(
                 kind, ident, live_projection, draft_projection, ledger

@@ -13,7 +13,7 @@
       ],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-거들랑1",
@@ -21,18 +21,18 @@
         "de": "-거들랑1"
       },
       "teaching": {
-        "ko": "친밀한 말에서 조건을 붙여 부탁해요. 조건이 이미 성립했다고 단정하지 않아요.",
-        "en": "Attach a condition to a familiar request without assuming it is fulfilled.",
-        "de": "Verbinde eine vertraute Bitte mit einer Bedingung, ohne deren Erfüllung vorauszusetzen."
+        "ko": "작품 속 부탁에 붙은 조건을 읽어요. 오늘 친구에게는 “소식 들으면 나한테도 알려 줘.”처럼 말해요.",
+        "en": "Identify the condition in this fictional line. With a friend today, you could say “소식 들으면 나한테도 알려 줘.”",
+        "de": "Erkenne die Bedingung in der literarischen Bitte. Unter Freunden passt heute etwa „소식 들으면 나한테도 알려 줘.“"
       },
       "examplesKo": [
-        "[반말 합의 친구] 소식을 듣거들랑 나에게도 알려 줘."
+        "[작품 속 대사] 소식을 듣거들랑 나에게도 알려 줘."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "text",
-        "sourceKo": "[반말 합의 친구] 소식을 듣거들랑 나에게도 알려 줘.",
+        "sourceKo": "[작품 속 대사] 소식을 듣거들랑 나에게도 알려 줘.",
         "questions": [
           {
             "id": "meaning",
@@ -57,16 +57,16 @@
               "0"
             ],
             "explanation": {
-              "ko": "친밀한 말에서 조건을 붙여 부탁해요. 조건이 이미 성립했다고 단정하지 않아요.",
-              "en": "Attach a condition to a familiar request without assuming it is fulfilled.",
-              "de": "Verbinde eine vertraute Bitte mit einer Bedingung, ohne deren Erfüllung vorauszusetzen."
+              "ko": "작품 속 부탁에 붙은 조건을 읽어요. 오늘 친구에게는 “소식 들으면 나한테도 알려 줘.”처럼 말해요.",
+              "en": "Identify the condition in this fictional line. With a friend today, you could say “소식 들으면 나한테도 알려 줘.”",
+              "de": "Erkenne die Bedingung in der literarischen Bitte. Unter Freunden passt heute etwa „소식 들으면 나한테도 알려 줘.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "text",
-        "sourceKo": "[반말 합의 친구] 시간이 나거들랑 같이 확인하자.",
+        "sourceKo": "[작품 속 대사] 시간이 나거들랑 같이 확인하자.",
         "questions": [
           {
             "id": "meaning",
@@ -91,9 +91,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "친밀한 말에서 조건을 붙여 부탁해요. 조건이 이미 성립했다고 단정하지 않아요.",
-              "en": "Attach a condition to a familiar request without assuming it is fulfilled.",
-              "de": "Verbinde eine vertraute Bitte mit einer Bedingung, ohne deren Erfüllung vorauszusetzen."
+              "ko": "작품 속 부탁에 붙은 조건을 읽어요. 오늘 친구에게는 “소식 들으면 나한테도 알려 줘.”처럼 말해요.",
+              "en": "Identify the condition in this fictional line. With a friend today, you could say “소식 들으면 나한테도 알려 줘.”",
+              "de": "Erkenne die Bedingung in der literarischen Bitte. Unter Freunden passt heute etwa „소식 들으면 나한테도 알려 줘.“"
             }
           }
         ]
@@ -109,7 +109,7 @@
       ],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-거들랑2",
@@ -117,18 +117,18 @@
         "de": "-거들랑2"
       },
       "teaching": {
-        "ko": "상대가 모르던 배경을 친밀하게 보태는 종결 용례예요. 조건 연결과 구별합니다.",
-        "en": "Add background the listener may not know in a familiar sentence-final use, distinct from a conditional connective.",
-        "de": "Ergänze vertraulich möglicherweise unbekannten Hintergrund am Satzende, anders als bei der Bedingungsverknüpfung."
+        "ko": "작품 속 인물이 이미 아는 사정을 덧붙여요. 오늘 친구에게는 “나도 그 사정은 잘 알거든.”처럼 말해요.",
+        "en": "The character offers background at the end of the sentence. With a friend today, you could say “나도 그 사정은 잘 알거든.”",
+        "de": "Die Figur erklärt am Satzende einen Hintergrund. Unter Freunden passt heute etwa „나도 그 사정은 잘 알거든.“"
       },
       "examplesKo": [
-        "[반말 합의 친구] 나도 그 사정은 잘 알거들랑. 어제 직접 들었어."
+        "[작품 속 대사] 나도 그 사정은 잘 알거들랑. 어제 직접 들었어."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "text",
-        "sourceKo": "[반말 합의 친구] 나도 그 사정은 잘 알거들랑. 어제 직접 들었어.",
+        "sourceKo": "[작품 속 대사] 나도 그 사정은 잘 알거들랑. 어제 직접 들었어.",
         "questions": [
           {
             "id": "meaning",
@@ -153,16 +153,16 @@
               "0"
             ],
             "explanation": {
-              "ko": "상대가 모르던 배경을 친밀하게 보태는 종결 용례예요. 조건 연결과 구별합니다.",
-              "en": "Add background the listener may not know in a familiar sentence-final use, distinct from a conditional connective.",
-              "de": "Ergänze vertraulich möglicherweise unbekannten Hintergrund am Satzende, anders als bei der Bedingungsverknüpfung."
+              "ko": "작품 속 인물이 이미 아는 사정을 덧붙여요. 오늘 친구에게는 “나도 그 사정은 잘 알거든.”처럼 말해요.",
+              "en": "The character offers background at the end of the sentence. With a friend today, you could say “나도 그 사정은 잘 알거든.”",
+              "de": "Die Figur erklärt am Satzende einen Hintergrund. Unter Freunden passt heute etwa „나도 그 사정은 잘 알거든.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "text",
-        "sourceKo": "[반말 합의 친구] 나도 그 기록을 읽었거들랑. 그래서 질문하는 거야.",
+        "sourceKo": "[작품 속 대사] 나도 그 기록을 읽었거들랑. 그래서 질문하는 거야.",
         "questions": [
           {
             "id": "meaning",
@@ -187,9 +187,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "상대가 모르던 배경을 친밀하게 보태는 종결 용례예요. 조건 연결과 구별합니다.",
-              "en": "Add background the listener may not know in a familiar sentence-final use, distinct from a conditional connective.",
-              "de": "Ergänze vertraulich möglicherweise unbekannten Hintergrund am Satzende, anders als bei der Bedingungsverknüpfung."
+              "ko": "작품 속 인물이 이미 아는 사정을 덧붙여요. 오늘 친구에게는 “나도 그 사정은 잘 알거든.”처럼 말해요.",
+              "en": "The character offers background at the end of the sentence. With a friend today, you could say “나도 그 사정은 잘 알거든.”",
+              "de": "Die Figur erklärt am Satzende einen Hintergrund. Unter Freunden passt heute etwa „나도 그 사정은 잘 알거든.“"
             }
           }
         ]
@@ -1549,75 +1549,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-거들랑1 문장 만들기",
-        "en": "-거들랑1: write a sentence",
-        "de": "-거들랑1: einen Satz bilden"
+        "ko": "-거들랑1 · 오늘 쓰는 말로 바꾸기",
+        "en": "-거들랑1 · Rephrase in modern Korean",
+        "de": "-거들랑1 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "친밀한 말에서 조건을 붙여 부탁해요. 조건이 이미 성립했다고 단정하지 않아요.",
-        "en": "Attach a condition to a familiar request without assuming it is fulfilled.",
-        "de": "Verbinde eine vertraute Bitte mit einer Bedingung, ohne deren Erfüllung vorauszusetzen."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "소식을 듣거들랑 나에게도 알려 줘."
+        "소식 들으면 나한테도 알려 줘."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "반말 합의 친구 / 소식 듣게 되면 내게도 알림 부탁 / 듣거들랑",
+        "sourceKo": "작품 속 표현: “소식을 듣거들랑 나에게도 알려 줘.”\n친한 친구에게 조건을 붙여 부탁하거나 제안하세요. 평소 쓰는 반말로 쓰세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "소식을 듣거들랑 나에게도 알려 줘."
+              "소식 들으면 나한테도 알려 줘.",
+              "소식 들으면 나한테도 말해 줘."
             ],
             "rejectedAnswers": [
-              "이미 소식을 들었으니 지금 보고해."
+              "지금 당장 나한테 알려 줘."
             ],
             "explanation": {
-              "ko": "예: 소식을 듣거들랑 나에게도 알려 줘. 의미가 다른 예: 이미 소식을 들었으니 지금 보고해. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 소식을 듣거들랑 나에게도 알려 줘. Meaning or register error: 이미 소식을 들었으니 지금 보고해. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 소식을 듣거들랑 나에게도 알려 줘. Fehler bei Bedeutung oder Register: 이미 소식을 들었으니 지금 보고해. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “소식 들으면 나한테도 알려 줘.”",
+              "en": "One possible answer is “소식 들으면 나한테도 알려 줘.”",
+              "de": "Eine mögliche Antwort lautet „소식 들으면 나한테도 알려 줘.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "반말 합의 친구 / 시간 나면 같이 확인 제안 / 나거들랑",
+        "sourceKo": "작품 속 표현: “시간이 나거들랑 같이 확인하자.”\n친한 친구에게 조건을 붙여 부탁하거나 제안하세요. 평소 쓰는 반말로 쓰세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "시간이 나거들랑 같이 확인하자."
+              "시간 나면 같이 확인하자.",
+              "시간 되면 같이 확인해 보자."
             ],
             "rejectedAnswers": [
-              "반드시 지금 확인해."
+              "지금 당장 같이 확인해야 해."
             ],
             "explanation": {
-              "ko": "예: 시간이 나거들랑 같이 확인하자. 의미가 다른 예: 반드시 지금 확인해. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 시간이 나거들랑 같이 확인하자. Meaning or register error: 반드시 지금 확인해. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 시간이 나거들랑 같이 확인하자. Fehler bei Bedeutung oder Register: 반드시 지금 확인해. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “시간 나면 같이 확인하자.”",
+              "en": "One possible answer is “시간 나면 같이 확인하자.”",
+              "de": "Eine mögliche Antwort lautet „시간 나면 같이 확인하자.“"
             }
           }
         ]
@@ -1633,75 +1635,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-거들랑2 문장 만들기",
-        "en": "-거들랑2: write a sentence",
-        "de": "-거들랑2: einen Satz bilden"
+        "ko": "-거들랑2 · 오늘 쓰는 말로 바꾸기",
+        "en": "-거들랑2 · Rephrase in modern Korean",
+        "de": "-거들랑2 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "상대가 모르던 배경을 친밀하게 보태는 종결 용례예요. 조건 연결과 구별합니다.",
-        "en": "Add background the listener may not know in a familiar sentence-final use, distinct from a conditional connective.",
-        "de": "Ergänze vertraulich möglicherweise unbekannten Hintergrund am Satzende, anders als bei der Bedingungsverknüpfung."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "나도 그 사정은 잘 알거들랑."
+        "나도 그 사정은 잘 알거든."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "반말 합의 친구 / 나도 그 사정 잘 앎 배경 / 알거들랑",
+        "sourceKo": "작품 속 표현: “나도 그 사정은 잘 알거들랑.”\n친구에게 이미 알고 있는 사정을 설명하는 장면이에요. 평소 쓰는 반말로 쓰세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "나도 그 사정은 잘 알거들랑."
+              "나도 그 사정은 잘 알거든.",
+              "나도 무슨 사정인지 잘 알아."
             ],
             "rejectedAnswers": [
-              "앞으로 그 사정을 알게 되면 말할게."
+              "나는 그 사정을 아직 몰라."
             ],
             "explanation": {
-              "ko": "예: 나도 그 사정은 잘 알거들랑. 의미가 다른 예: 앞으로 그 사정을 알게 되면 말할게. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 나도 그 사정은 잘 알거들랑. Meaning or register error: 앞으로 그 사정을 알게 되면 말할게. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 나도 그 사정은 잘 알거들랑. Fehler bei Bedeutung oder Register: 앞으로 그 사정을 알게 되면 말할게. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “나도 그 사정은 잘 알거든.”",
+              "en": "One possible answer is “나도 그 사정은 잘 알거든.”",
+              "de": "Eine mögliche Antwort lautet „나도 그 사정은 잘 알거든.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "반말 합의 친구 / 나도 그 기록 읽은 경험 배경 / 읽었거들랑",
+        "sourceKo": "작품 속 표현: “나도 그 기록을 읽었거들랑.”\n친구에게 이미 알고 있는 사정을 설명하는 장면이에요. 평소 쓰는 반말로 쓰세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "나도 그 기록을 읽었거들랑."
+              "나도 그 기록을 읽어 봤거든.",
+              "나도 그 기록을 읽었거든."
             ],
             "rejectedAnswers": [
-              "그 기록을 아직 읽지 않았어."
+              "난 아직 그 기록을 안 읽었어."
             ],
             "explanation": {
-              "ko": "예: 나도 그 기록을 읽었거들랑. 의미가 다른 예: 그 기록을 아직 읽지 않았어. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 나도 그 기록을 읽었거들랑. Meaning or register error: 그 기록을 아직 읽지 않았어. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 나도 그 기록을 읽었거들랑. Fehler bei Bedeutung oder Register: 그 기록을 아직 읽지 않았어. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “나도 그 기록을 읽어 봤거든.”",
+              "en": "One possible answer is “나도 그 기록을 읽어 봤거든.”",
+              "de": "Eine mögliche Antwort lautet „나도 그 기록을 읽어 봤거든.“"
             }
           }
         ]
@@ -1717,75 +1721,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-네1 문장 만들기",
-        "en": "-네1: write a sentence",
-        "de": "-네1: einen Satz bilden"
+        "ko": "-네1 · 오늘 쓰는 말로 바꾸기",
+        "en": "-네1 · Rephrase in modern Korean",
+        "de": "-네1 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "이 역할극의 하게체 평서형입니다. 관계·주변 말과 함께 읽으며 새 정보 감탄 네와 표기만으로 합치지 않아요.",
-        "en": "A hage declarative in this role-play. Read its relationship and surrounding speech, not merely the spelling shared with exclamatory 네.",
-        "de": "Ein Hage-Aussagesatz im Rollenspiel. Beachte Beziehung und Umgebung statt nur die gleiche Schreibung wie beim Ausruf 네."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "나는 그 설명을 이해하겠네."
+        "무슨 말인지 알겠어요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "극중 선임→견습 대사 재현만 / 나 그 설명 이해 / 이해하겠네",
+        "sourceKo": "작품 속 표현: “나는 그 설명을 이해하겠네.”\n오늘 처음 함께 일하는 동료에게 자신의 생각이나 의사를 해요체로 전하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "나는 그 설명을 이해하겠네."
+              "무슨 말인지 알겠어요.",
+              "설명하신 내용은 이해했어요."
             ],
             "rejectedAnswers": [
-              "상대는 그 설명에 반드시 동의해야 한다."
+              "그 설명은 전혀 이해하지 못했어요."
             ],
             "explanation": {
-              "ko": "예: 나는 그 설명을 이해하겠네. 의미가 다른 예: 상대는 그 설명에 반드시 동의해야 한다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 나는 그 설명을 이해하겠네. Meaning or register error: 상대는 그 설명에 반드시 동의해야 한다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 나는 그 설명을 이해하겠네. Fehler bei Bedeutung oder Register: 상대는 그 설명에 반드시 동의해야 한다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “무슨 말인지 알겠어요.”",
+              "en": "One possible answer is “무슨 말인지 알겠어요.”",
+              "de": "Eine mögliche Antwort lautet „무슨 말인지 알겠어요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "극중 선임→견습 대사 재현만 / 그 자료 내가 보관 의지 / 보관하겠네",
+        "sourceKo": "작품 속 표현: “그 자료는 내가 보관하겠네.”\n오늘 처음 함께 일하는 동료에게 자신의 생각이나 의사를 해요체로 전하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그 자료는 내가 보관하겠네."
+              "그 자료는 제가 보관할게요.",
+              "그 자료는 제가 보관해 둘게요."
             ],
             "rejectedAnswers": [
-              "그 자료는 자네가 반드시 보관해야 하네."
+              "그 자료는 직접 보관하세요."
             ],
             "explanation": {
-              "ko": "예: 그 자료는 내가 보관하겠네. 의미가 다른 예: 그 자료는 자네가 반드시 보관해야 하네. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그 자료는 내가 보관하겠네. Meaning or register error: 그 자료는 자네가 반드시 보관해야 하네. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그 자료는 내가 보관하겠네. Fehler bei Bedeutung oder Register: 그 자료는 자네가 반드시 보관해야 하네. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “그 자료는 제가 보관할게요.”",
+              "en": "One possible answer is “그 자료는 제가 보관할게요.”",
+              "de": "Eine mögliche Antwort lautet „그 자료는 제가 보관할게요.“"
             }
           }
         ]
@@ -1801,75 +1807,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-나2 문장 만들기",
-        "en": "-나2: write a sentence",
-        "de": "-나2: einen Satz bilden"
+        "ko": "-나2 · 오늘 쓰는 말로 바꾸기",
+        "en": "-나2 · Rephrase in modern Korean",
+        "de": "-나2 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "설정된 하게체 관계에서 정보나 생각을 묻습니다. 나이가 많다는 이유만으로 누구에게나 쓰지 않아요.",
-        "en": "Ask for information or views within the specified hage relationship, not automatically on grounds of age.",
-        "de": "Frage innerhalb der festgelegten Hage-Beziehung nach Information oder Meinung, nicht automatisch aufgrund des Alters."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "자네는 어떻게 생각하나?"
+        "어떻게 생각하세요?"
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "극중 선임→견습 대사만 / 자네 생각 묻기 / 생각하나",
+        "sourceKo": "작품 속 표현: “자네는 어떻게 생각하나?”\n처음 만난 동료에게 의견이나 읽어 본 경험을 물어보세요. 해요체로 쓰세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "자네는 어떻게 생각하나?"
+              "어떻게 생각하세요?",
+              "어떻게 생각하시는지 궁금해요."
             ],
             "rejectedAnswers": [
-              "자네는 이미 동의했네."
+              "이미 동의하셨어요."
             ],
             "explanation": {
-              "ko": "예: 자네는 어떻게 생각하나? 의미가 다른 예: 자네는 이미 동의했네. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 자네는 어떻게 생각하나? Meaning or register error: 자네는 이미 동의했네. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 자네는 어떻게 생각하나? Fehler bei Bedeutung oder Register: 자네는 이미 동의했네. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “어떻게 생각하세요?”",
+              "en": "One possible answer is “어떻게 생각하세요?”",
+              "de": "Eine mögliche Antwort lautet „어떻게 생각하세요?“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "극중 선임→견습 대사만 / 자네 이 자료 읽었는지 / 읽었나",
+        "sourceKo": "작품 속 표현: “자네는 이 자료를 읽었나?”\n처음 만난 동료에게 의견이나 읽어 본 경험을 물어보세요. 해요체로 쓰세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "자네는 이 자료를 읽었나?"
+              "이 자료 읽어 보셨어요?",
+              "이 자료를 읽으셨어요?"
             ],
             "rejectedAnswers": [
-              "자네는 이 자료를 읽었네."
+              "이 자료를 꼭 읽어 주세요."
             ],
             "explanation": {
-              "ko": "예: 자네는 이 자료를 읽었나? 의미가 다른 예: 자네는 이 자료를 읽었네. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 자네는 이 자료를 읽었나? Meaning or register error: 자네는 이 자료를 읽었네. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 자네는 이 자료를 읽었나? Fehler bei Bedeutung oder Register: 자네는 이 자료를 읽었네. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “이 자료 읽어 보셨어요?”",
+              "en": "One possible answer is “이 자료 읽어 보셨어요?”",
+              "de": "Eine mögliche Antwort lautet „이 자료 읽어 보셨어요?“"
             }
           }
         ]
@@ -1885,75 +1893,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-게3 문장 만들기",
-        "en": "-게3: write a sentence",
-        "de": "-게3: einen Satz bilden"
+        "ko": "-게3 · 오늘 쓰는 말로 바꾸기",
+        "en": "-게3 · Rephrase in modern Korean",
+        "de": "-게3 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "극중 하게체 명령입니다. 읽기 지시를 승인·복제 권한으로 넓히지 않으며 현대 동료에게는 상황에 맞게 다시 표현해요.",
-        "en": "A hage instruction in the play. Do not extend reading into approval or copying authority; recast for a contemporary peer.",
-        "de": "Eine Hage-Anweisung im Stück. Erweitere Lesen nicht zu Genehmigungs- oder Kopierbefugnis und formuliere für heutige Kollegen um."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "이 자료부터 읽어 보게."
+        "이 자료부터 읽어 주세요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "극중 선임→견습 대사만 / 이 자료 먼저 읽기 지시 / 읽어 보게",
+        "sourceKo": "작품 속 표현: “이 자료부터 읽어 보게.”\n함께 일하는 동료에게 먼저 해 달라는 일을 해요체로 부탁하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 자료부터 읽어 보게."
+              "이 자료부터 읽어 주세요.",
+              "이 자료부터 읽어 봐 주세요."
             ],
             "rejectedAnswers": [
-              "이 자료의 사용을 승인하네."
+              "이 자료를 쓰셔도 돼요."
             ],
             "explanation": {
-              "ko": "예: 이 자료부터 읽어 보게. 의미가 다른 예: 이 자료의 사용을 승인하네. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이 자료부터 읽어 보게. Meaning or register error: 이 자료의 사용을 승인하네. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이 자료부터 읽어 보게. Fehler bei Bedeutung oder Register: 이 자료의 사용을 승인하네. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “이 자료부터 읽어 주세요.”",
+              "en": "One possible answer is “이 자료부터 읽어 주세요.”",
+              "de": "Eine mögliche Antwort lautet „이 자료부터 읽어 주세요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "극중 선임→견습 대사만 / 이 항목 먼저 확인 지시 / 확인하게",
+        "sourceKo": "작품 속 표현: “이 항목부터 확인하게.”\n함께 일하는 동료에게 먼저 해 달라는 일을 해요체로 부탁하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 항목부터 확인하게."
+              "이 항목부터 확인해 주세요.",
+              "먼저 이 항목을 확인해 주세요."
             ],
             "rejectedAnswers": [
-              "자네를 최종 담당자로 정하네."
+              "이 항목은 이미 확인했어요."
             ],
             "explanation": {
-              "ko": "예: 이 항목부터 확인하게. 의미가 다른 예: 자네를 최종 담당자로 정하네. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이 항목부터 확인하게. Meaning or register error: 자네를 최종 담당자로 정하네. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이 항목부터 확인하게. Fehler bei Bedeutung oder Register: 자네를 최종 담당자로 정하네. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “이 항목부터 확인해 주세요.”",
+              "en": "One possible answer is “이 항목부터 확인해 주세요.”",
+              "de": "Eine mögliche Antwort lautet „이 항목부터 확인해 주세요.“"
             }
           }
         ]
@@ -1969,75 +1979,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-게4 문장 만들기",
-        "en": "-게4: write a sentence",
-        "de": "-게4: einen Satz bilden"
+        "ko": "-게4 · 오늘 쓰는 말로 바꾸기",
+        "en": "-게4 · Rephrase in modern Korean",
+        "de": "-게4 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "이것 보게처럼 먼저 상대의 주의를 끄는 말입니다. 별도 과제 명령의 내용과 주의 환기를 나누어요.",
-        "en": "In 이것 보게, first attract attention; separate the attention call from the content of a task instruction.",
-        "de": "Lenke mit 이것 보게 zuerst Aufmerksamkeit und trenne dies vom Inhalt einer Arbeitsanweisung."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "이것 보게, 순서가 바뀌었네."
+        "여기 보세요, 순서가 바뀌었어요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "극중 선임→견습 주의 환기 / 이것 보게 / 순서 바뀜",
+        "sourceKo": "작품 속 표현: “이것 보게, 순서가 바뀌었네.”\n동료의 주의를 끌고 방금 눈에 띈 점을 해요체로 알려 주세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이것 보게, 순서가 바뀌었네."
+              "여기 보세요, 순서가 바뀌었어요.",
+              "잠깐만요, 순서가 바뀌었네요."
             ],
             "rejectedAnswers": [
-              "이 순서를 지금 바꾸게."
+              "지금 순서를 바꿔 주세요."
             ],
             "explanation": {
-              "ko": "예: 이것 보게, 순서가 바뀌었네. 의미가 다른 예: 이 순서를 지금 바꾸게. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이것 보게, 순서가 바뀌었네. Meaning or register error: 이 순서를 지금 바꾸게. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이것 보게, 순서가 바뀌었네. Fehler bei Bedeutung oder Register: 이 순서를 지금 바꾸게. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “여기 보세요, 순서가 바뀌었어요.”",
+              "en": "One possible answer is “여기 보세요, 순서가 바뀌었어요.”",
+              "de": "Eine mögliche Antwort lautet „여기 보세요, 순서가 바뀌었어요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "극중 선임→견습 주의 환기 / 여보게 / 이름 빠짐",
+        "sourceKo": "작품 속 표현: “여보게, 이름이 빠졌네.”\n동료의 주의를 끌고 방금 눈에 띈 점을 해요체로 알려 주세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "여보게, 이름이 빠졌네."
+              "잠깐만요, 이름이 빠졌어요.",
+              "여기 보세요, 이름이 빠졌네요."
             ],
             "rejectedAnswers": [
-              "그 이름을 지금 삭제하게."
+              "이 이름을 빼 주세요."
             ],
             "explanation": {
-              "ko": "예: 여보게, 이름이 빠졌네. 의미가 다른 예: 그 이름을 지금 삭제하게. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 여보게, 이름이 빠졌네. Meaning or register error: 그 이름을 지금 삭제하게. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 여보게, 이름이 빠졌네. Fehler bei Bedeutung oder Register: 그 이름을 지금 삭제하게. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “잠깐만요, 이름이 빠졌어요.”",
+              "en": "One possible answer is “잠깐만요, 이름이 빠졌어요.”",
+              "de": "Eine mögliche Antwort lautet „잠깐만요, 이름이 빠졌어요.“"
             }
           }
         ]
@@ -2053,75 +2065,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-는구만 문장 만들기",
-        "en": "-는구만: write a sentence",
-        "de": "-는구만: einen Satz bilden"
+        "ko": "-는구만 · 오늘 쓰는 말로 바꾸기",
+        "en": "-는구만 · Rephrase in modern Korean",
+        "de": "-는구만 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "알게 된 사실에 감탄하는 표시적 구어예요. 말끝만으로 화자의 세대·성별·직위를 정하지 않습니다.",
-        "en": "A marked spoken exclamation on noticing something. The ending alone identifies no generation, gender or role.",
-        "de": "Ein markierter mündlicher Ausruf beim Bemerken. Das Satzende bestimmt weder Generation noch Geschlecht oder Rolle."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "생각보다 일이 복잡하구만."
+        "일이 생각보다 복잡하네."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "극중 표시적 감탄 대사만 / 생각보다 일 복잡 / 복잡하구만",
+        "sourceKo": "작품 속 표현: “생각보다 일이 복잡하구만.”\n대사의 ‘-구만’은 ‘-구먼’의 비표준 구어형이에요. 같은 감탄을 오늘 친구에게 할 법한 반말로 표현하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "생각보다 일이 복잡하구만."
+              "일이 생각보다 복잡하네.",
+              "생각보다 일이 복잡하구나."
             ],
             "rejectedAnswers": [
-              "이 일이 앞으로 반드시 복잡해져야 하네."
+              "생각보다 일이 단순하네."
             ],
             "explanation": {
-              "ko": "예: 생각보다 일이 복잡하구만. 의미가 다른 예: 이 일이 앞으로 반드시 복잡해져야 하네. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 생각보다 일이 복잡하구만. Meaning or register error: 이 일이 앞으로 반드시 복잡해져야 하네. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 생각보다 일이 복잡하구만. Fehler bei Bedeutung oder Register: 이 일이 앞으로 반드시 복잡해져야 하네. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “일이 생각보다 복잡하네.”",
+              "en": "One possible answer is “일이 생각보다 복잡하네.”",
+              "de": "Eine mögliche Antwort lautet „일이 생각보다 복잡하네.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "극중 표시적 감탄 대사만 / 이제 내용 이해 / 이해하는구만",
+        "sourceKo": "작품 속 표현: “이제 내용을 이해하는구만.”\n대사의 ‘-구만’은 ‘-구먼’의 비표준 구어형이에요. 같은 감탄을 오늘 친구에게 할 법한 반말로 표현하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이제 내용을 이해하는구만."
+              "이제 내용을 이해하는구나.",
+              "이제 무슨 말인지 알겠구나."
             ],
             "rejectedAnswers": [
-              "지금 반드시 내용을 이해하게."
+              "지금 이 내용을 이해해야 해."
             ],
             "explanation": {
-              "ko": "예: 이제 내용을 이해하는구만. 의미가 다른 예: 지금 반드시 내용을 이해하게. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이제 내용을 이해하는구만. Meaning or register error: 지금 반드시 내용을 이해하게. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이제 내용을 이해하는구만. Fehler bei Bedeutung oder Register: 지금 반드시 내용을 이해하게. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “이제 내용을 이해하는구나.”",
+              "en": "One possible answer is “이제 내용을 이해하는구나.”",
+              "de": "Eine mögliche Antwort lautet „이제 내용을 이해하는구나.“"
             }
           }
         ]
@@ -2137,75 +2151,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-는구먼 문장 만들기",
-        "en": "-는구먼: write a sentence",
-        "de": "-는구먼: einen Satz bilden"
+        "ko": "-는구먼 · 오늘 쓰는 말로 바꾸기",
+        "en": "-는구먼 · Rephrase in modern Korean",
+        "de": "-는구먼 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "감탄과 상대 대우는 주변 문맥으로 함께 읽어요. -구만과 모든 상황의 서열을 고정하지 않습니다.",
-        "en": "Read exclamation and address style in context, without fixing a universal hierarchy with 구만.",
-        "de": "Lies Ausruf und Anrede im Kontext, ohne eine allgemeine Rangfolge gegenüber 구만 festzulegen."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "이제야 서로 뜻이 통하는구먼."
+        "이제야 서로 말이 통하네요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "극중 감탄 대사만 / 이제 서로 뜻 통함 / 통하는구먼",
+        "sourceKo": "작품 속 표현: “이제야 서로 뜻이 통하는구먼.”\n새롭게 깨달은 점을 동료에게 해요체로 전하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이제야 서로 뜻이 통하는구먼."
+              "이제야 서로 말이 통하네요.",
+              "이제야 서로 무슨 뜻인지 알겠네요."
             ],
             "rejectedAnswers": [
-              "모든 실행안에 동의가 끝났네."
+              "모든 제안에 동의해요."
             ],
             "explanation": {
-              "ko": "예: 이제야 서로 뜻이 통하는구먼. 의미가 다른 예: 모든 실행안에 동의가 끝났네. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이제야 서로 뜻이 통하는구먼. Meaning or register error: 모든 실행안에 동의가 끝났네. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이제야 서로 뜻이 통하는구먼. Fehler bei Bedeutung oder Register: 모든 실행안에 동의가 끝났네. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “이제야 서로 말이 통하네요.”",
+              "en": "One possible answer is “이제야 서로 말이 통하네요.”",
+              "de": "Eine mögliche Antwort lautet „이제야 서로 말이 통하네요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "극중 감탄 대사만 / 생각보다 기록 많음 / 많구먼",
+        "sourceKo": "작품 속 표현: “생각보다 기록이 많구먼.”\n새롭게 깨달은 점을 동료에게 해요체로 전하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "생각보다 기록이 많구먼."
+              "생각보다 기록이 많네요.",
+              "기록이 생각했던 것보다 많네요."
             ],
             "rejectedAnswers": [
-              "모든 기록 검토를 끝냈네."
+              "기록을 다 읽었어요."
             ],
             "explanation": {
-              "ko": "예: 생각보다 기록이 많구먼. 의미가 다른 예: 모든 기록 검토를 끝냈네. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 생각보다 기록이 많구먼. Meaning or register error: 모든 기록 검토를 끝냈네. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 생각보다 기록이 많구먼. Fehler bei Bedeutung oder Register: 모든 기록 검토를 끝냈네. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “생각보다 기록이 많네요.”",
+              "en": "One possible answer is “생각보다 기록이 많네요.”",
+              "de": "Eine mögliche Antwort lautet „생각보다 기록이 많네요.“"
             }
           }
         ]
@@ -2221,75 +2237,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-소 문장 만들기",
-        "en": "-소: write a sentence",
-        "de": "-소: einen Satz bilden"
+        "ko": "-소 · 오늘 쓰는 말로 바꾸기",
+        "en": "-소 · Rephrase in modern Korean",
+        "de": "-소 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "이 극중 하오체의 진술입니다. 동의 부정의 극성을 유지하고 말투를 새 권위로 읽지 않아요.",
-        "en": "A hao statement in this play. Preserve negated agreement and do not infer new authority from style.",
-        "de": "Eine Hao-Aussage im Stück. Erhalte verneinte Zustimmung und leite keine neue Befugnis aus dem Stil ab."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "나는 그 의견에 동의하지 않소."
+        "저는 그 의견에 동의하지 않아요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "극중 동등한 기록관 둘 하오체 대사만 / 나 그 의견 동의 안 함 / 않소",
+        "sourceKo": "작품 속 표현: “나는 그 의견에 동의하지 않소.”\n동료에게 자신의 입장이나 상황을 해요체로 말하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "나는 그 의견에 동의하지 않소."
+              "저는 그 의견에 동의하지 않아요.",
+              "그 의견에는 동의하기 어려워요."
             ],
             "rejectedAnswers": [
-              "나는 그 의견에 동의하오."
+              "저도 그 의견에 동의해요."
             ],
             "explanation": {
-              "ko": "예: 나는 그 의견에 동의하지 않소. 의미가 다른 예: 나는 그 의견에 동의하오. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 나는 그 의견에 동의하지 않소. Meaning or register error: 나는 그 의견에 동의하오. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 나는 그 의견에 동의하지 않소. Fehler bei Bedeutung oder Register: 나는 그 의견에 동의하오. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “저는 그 의견에 동의하지 않아요.”",
+              "en": "One possible answer is “저는 그 의견에 동의하지 않아요.”",
+              "de": "Eine mögliche Antwort lautet „저는 그 의견에 동의하지 않아요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "극중 동등한 기록관 둘 하오체 대사만 / 나 그 자료 아직 안 읽음 / 않았소",
+        "sourceKo": "작품 속 표현: “나는 그 자료를 아직 읽지 않았소.”\n동료에게 자신의 입장이나 상황을 해요체로 말하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "나는 그 자료를 아직 읽지 않았소."
+              "저는 그 자료를 아직 안 읽었어요.",
+              "그 자료는 아직 읽어 보지 않았어요."
             ],
             "rejectedAnswers": [
-              "나는 그 자료를 모두 읽었소."
+              "그 자료를 다 읽었어요."
             ],
             "explanation": {
-              "ko": "예: 나는 그 자료를 아직 읽지 않았소. 의미가 다른 예: 나는 그 자료를 모두 읽었소. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 나는 그 자료를 아직 읽지 않았소. Meaning or register error: 나는 그 자료를 모두 읽었소. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 나는 그 자료를 아직 읽지 않았소. Fehler bei Bedeutung oder Register: 나는 그 자료를 모두 읽었소. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “저는 그 자료를 아직 안 읽었어요.”",
+              "en": "One possible answer is “저는 그 자료를 아직 안 읽었어요.”",
+              "de": "Eine mögliche Antwort lautet „저는 그 자료를 아직 안 읽었어요.“"
             }
           }
         ]
@@ -2305,75 +2323,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-으오 문장 만들기",
-        "en": "-으오: write a sentence",
-        "de": "-으오: einen Satz bilden"
+        "ko": "-으오 · 오늘 쓰는 말로 바꾸기",
+        "en": "-으오 · Rephrase in modern Korean",
+        "de": "-으오 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "읽으오처럼 받침 뒤의 하오체 형태를 확인합니다. 여기서는 극중 읽기 지시이며 현대 일상의 기본 말투로 권하지 않아요.",
-        "en": "Recognise the hao form after a consonant, as in 읽으오. This is a reading instruction in the play, not a recommended everyday default.",
-        "de": "Erkenne die Hao-Form nach Konsonant wie 읽으오. Hier ist sie eine Leseanweisung im Stück, kein empfohlener Alltagsstandard."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "이 책을 먼저 읽으오."
+        "이 책을 먼저 읽어 주세요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "극중 하오체 읽기 지시 대사만 / 이 책 먼저 읽다 / 읽으오",
+        "sourceKo": "작품 속 표현: “이 책을 먼저 읽으오.”\n동료에게 무엇을 먼저 해 달라고 요청하는지 해요체로 쓰세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 책을 먼저 읽으오."
+              "이 책을 먼저 읽어 주세요.",
+              "이 책부터 읽어 주세요."
             ],
             "rejectedAnswers": [
-              "이 책을 복제해도 좋소."
+              "이 책을 복사해 주세요."
             ],
             "explanation": {
-              "ko": "예: 이 책을 먼저 읽으오. 의미가 다른 예: 이 책을 복제해도 좋소. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이 책을 먼저 읽으오. Meaning or register error: 이 책을 복제해도 좋소. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이 책을 먼저 읽으오. Fehler bei Bedeutung oder Register: 이 책을 복제해도 좋소. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “이 책을 먼저 읽어 주세요.”",
+              "en": "One possible answer is “이 책을 먼저 읽어 주세요.”",
+              "de": "Eine mögliche Antwort lautet „이 책을 먼저 읽어 주세요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "극중 하오체 받기 지시 대사만 / 이 쪽지 먼저 받다 / 받으오",
+        "sourceKo": "작품 속 표현: “이 쪽지를 먼저 받으오.”\n동료에게 무엇을 먼저 해 달라고 요청하는지 해요체로 쓰세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 쪽지를 먼저 받으오."
+              "이 쪽지를 먼저 받아 주세요.",
+              "먼저 이 쪽지를 받아 주세요."
             ],
             "rejectedAnswers": [
-              "이 쪽지를 받았으니 동의가 확정되었소."
+              "먼저 쪽지에 답을 써 주세요."
             ],
             "explanation": {
-              "ko": "예: 이 쪽지를 먼저 받으오. 의미가 다른 예: 이 쪽지를 받았으니 동의가 확정되었소. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이 쪽지를 먼저 받으오. Meaning or register error: 이 쪽지를 받았으니 동의가 확정되었소. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이 쪽지를 먼저 받으오. Fehler bei Bedeutung oder Register: 이 쪽지를 받았으니 동의가 확정되었소. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “이 쪽지를 먼저 받아 주세요.”",
+              "en": "One possible answer is “이 쪽지를 먼저 받아 주세요.”",
+              "de": "Eine mögliche Antwort lautet „이 쪽지를 먼저 받아 주세요.“"
             }
           }
         ]
@@ -2389,75 +2409,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-구려2 문장 만들기",
-        "en": "-구려2: write a sentence",
-        "de": "-구려2: einen Satz bilden"
+        "ko": "-구려2 · 오늘 쓰는 말로 바꾸기",
+        "en": "-구려2 · Rephrase in modern Korean",
+        "de": "-구려2 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "극중 상대에게 행동을 권하거나 시키는 용례예요. 감탄 -는구려와 화행을 구별합니다.",
-        "en": "This dramatic use requests or directs an action. Distinguish its speech act from exclamatory 는구려.",
-        "de": "Diese Bühnenverwendung bittet um oder veranlasst eine Handlung. Unterscheide den Sprechakt vom Ausruf 는구려."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "날이 추우니 어서 들어오구려."
+        "날이 추우니까 어서 들어오세요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "극중 하오체 권유 대사만 / 날 추움 / 어서 들어오다 / 들어오구려",
+        "sourceKo": "작품 속 표현: “날이 추우니 어서 들어오구려.”\n손님을 맞으며 해요체로 따뜻하게 권해 보세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "날이 추우니 어서 들어오구려."
+              "날이 추우니까 어서 들어오세요.",
+              "밖이 추우니 얼른 들어오세요."
             ],
             "rejectedAnswers": [
-              "이미 안으로 들어왔구려."
+              "이미 안에 들어오셨네요."
             ],
             "explanation": {
-              "ko": "예: 날이 추우니 어서 들어오구려. 의미가 다른 예: 이미 안으로 들어왔구려. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 날이 추우니 어서 들어오구려. Meaning or register error: 이미 안으로 들어왔구려. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 날이 추우니 어서 들어오구려. Fehler bei Bedeutung oder Register: 이미 안으로 들어왔구려. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “날이 추우니까 어서 들어오세요.”",
+              "en": "One possible answer is “날이 추우니까 어서 들어오세요.”",
+              "de": "Eine mögliche Antwort lautet „날이 추우니까 어서 들어오세요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "극중 하오체 권유 대사만 / 잠시 쉬어 가다 / 가구려",
+        "sourceKo": "작품 속 표현: “잠시 쉬어 가구려.”\n손님을 맞으며 해요체로 따뜻하게 권해 보세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "잠시 쉬어 가구려."
+              "잠깐 쉬었다 가세요.",
+              "잠시 쉬고 가세요."
             ],
             "rejectedAnswers": [
-              "이미 쉼이 끝났구려."
+              "벌써 쉬고 가셨네요."
             ],
             "explanation": {
-              "ko": "예: 잠시 쉬어 가구려. 의미가 다른 예: 이미 쉼이 끝났구려. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 잠시 쉬어 가구려. Meaning or register error: 이미 쉼이 끝났구려. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 잠시 쉬어 가구려. Fehler bei Bedeutung oder Register: 이미 쉼이 끝났구려. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “잠깐 쉬었다 가세요.”",
+              "en": "One possible answer is “잠깐 쉬었다 가세요.”",
+              "de": "Eine mögliche Antwort lautet „잠깐 쉬었다 가세요.“"
             }
           }
         ]
@@ -2473,75 +2495,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-는구려 문장 만들기",
-        "en": "-는구려: write a sentence",
-        "de": "-는구려: einen Satz bilden"
+        "ko": "-는구려 · 오늘 쓰는 말로 바꾸기",
+        "en": "-는구려 · Rephrase in modern Korean",
+        "de": "-는구려 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "극중 새롭게 알게 된 데 대한 감탄입니다. 듣는 사람에게 새 행동을 명령하지 않아요.",
-        "en": "An exclamation of noticing in the play, not a new command to the listener.",
-        "de": "Ein Ausruf des Erkennens im Stück, kein neuer Befehl an das Gegenüber."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "이제야 까닭을 알겠구려."
+        "이제야 이유를 알겠네요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "극중 하오체 감탄 대사만 / 이제 까닭 알게 됨 / 알겠구려",
+        "sourceKo": "작품 속 표현: “이제야 까닭을 알겠구려.”\n동료와 이야기하면서 새로 알게 된 사실을 해요체로 표현하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이제야 까닭을 알겠구려."
+              "이제야 이유를 알겠네요.",
+              "이제야 왜 그랬는지 알겠어요."
             ],
             "rejectedAnswers": [
-              "지금 그 까닭을 알아내시오."
+              "지금 그 이유를 알아내 주세요."
             ],
             "explanation": {
-              "ko": "예: 이제야 까닭을 알겠구려. 의미가 다른 예: 지금 그 까닭을 알아내시오. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이제야 까닭을 알겠구려. Meaning or register error: 지금 그 까닭을 알아내시오. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이제야 까닭을 알겠구려. Fehler bei Bedeutung oder Register: 지금 그 까닭을 알아내시오. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “이제야 이유를 알겠네요.”",
+              "en": "One possible answer is “이제야 이유를 알겠네요.”",
+              "de": "Eine mögliche Antwort lautet „이제야 이유를 알겠네요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "극중 하오체 감탄 대사만 / 생각보다 이야기 길어짐 / 길어지는구려",
+        "sourceKo": "작품 속 표현: “생각보다 이야기가 길어지는구려.”\n동료와 이야기하면서 새로 알게 된 사실을 해요체로 표현하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "생각보다 이야기가 길어지는구려."
+              "생각보다 이야기가 길어지네요.",
+              "얘기가 생각보다 길어지네요."
             ],
             "rejectedAnswers": [
-              "이야기를 더 길게 하시오."
+              "이야기를 더 길게 해 주세요."
             ],
             "explanation": {
-              "ko": "예: 생각보다 이야기가 길어지는구려. 의미가 다른 예: 이야기를 더 길게 하시오. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 생각보다 이야기가 길어지는구려. Meaning or register error: 이야기를 더 길게 하시오. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 생각보다 이야기가 길어지는구려. Fehler bei Bedeutung oder Register: 이야기를 더 길게 하시오. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “생각보다 이야기가 길어지네요.”",
+              "en": "One possible answer is “생각보다 이야기가 길어지네요.”",
+              "de": "Eine mögliche Antwort lautet „생각보다 이야기가 길어지네요.“"
             }
           }
         ]
@@ -2557,75 +2581,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-그려 문장 만들기",
-        "en": "-그려: write a sentence",
-        "de": "-그려: einen Satz bilden"
+        "ko": "-그려 · 오늘 쓰는 말로 바꾸기",
+        "en": "-그려 · Rephrase in modern Korean",
+        "de": "-그려 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "하게체 말끝에 덧붙여 태도를 부드럽게 하는 이 용례를 읽어요. 부드러움이 합의·허가의 내용을 새로 만들지는 않습니다.",
-        "en": "Here an addition to a hage ending softens stance without adding agreement or permission.",
-        "de": "Hier mildert eine Ergänzung zum Hage-Satzende die Haltung, ohne Zustimmung oder Erlaubnis hinzuzufügen."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "오늘은 이야기가 길어졌네그려."
+        "오늘은 얘기가 좀 길어졌네요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "극중 하게체 부드러운 언급 대사만 / 오늘 이야기 길어짐 / 길어졌네그려",
+        "sourceKo": "작품 속 표현: “오늘은 이야기가 길어졌네그려.”\n동료에게 대화를 돌아보며 부드럽게 한마디 건네세요. 해요체로 쓰세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "오늘은 이야기가 길어졌네그려."
+              "오늘은 얘기가 좀 길어졌네요.",
+              "오늘 이야기가 길어졌네요."
             ],
             "rejectedAnswers": [
-              "새 시행안을 승인하네."
+              "오늘 말씀하신 안을 승인할게요."
             ],
             "explanation": {
-              "ko": "예: 오늘은 이야기가 길어졌네그려. 의미가 다른 예: 새 시행안을 승인하네. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 오늘은 이야기가 길어졌네그려. Meaning or register error: 새 시행안을 승인하네. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 오늘은 이야기가 길어졌네그려. Fehler bei Bedeutung oder Register: 새 시행안을 승인하네. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “오늘은 얘기가 좀 길어졌네요.”",
+              "en": "One possible answer is “오늘은 얘기가 좀 길어졌네요.”",
+              "de": "Eine mögliche Antwort lautet „오늘은 얘기가 좀 길어졌네요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "극중 하게체 부드러운 언급 대사만 / 자네 뜻 이해 / 알겠네그려",
+        "sourceKo": "작품 속 표현: “자네 뜻은 알겠네그려.”\n동료에게 대화를 돌아보며 부드럽게 한마디 건네세요. 해요체로 쓰세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 한 문장으로 바꿔 쓰세요.",
+              "en": "Rephrase the original in one sentence, keeping its meaning.",
+              "de": "Formuliere den Ausgangssatz in einem Satz um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "자네 뜻은 알겠네그려."
+              "무슨 뜻인지 알겠어요.",
+              "어떤 뜻으로 하신 말씀인지 알겠어요."
             ],
             "rejectedAnswers": [
-              "자네 안에 전면 동의하네."
+              "말씀하신 안에 전적으로 동의해요."
             ],
             "explanation": {
-              "ko": "예: 자네 뜻은 알겠네그려. 의미가 다른 예: 자네 안에 전면 동의하네. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 자네 뜻은 알겠네그려. Meaning or register error: 자네 안에 전면 동의하네. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 자네 뜻은 알겠네그려. Fehler bei Bedeutung oder Register: 자네 안에 전면 동의하네. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “무슨 뜻인지 알겠어요.”",
+              "en": "One possible answer is “무슨 뜻인지 알겠어요.”",
+              "de": "Eine mögliche Antwort lautet „무슨 뜻인지 알겠어요.“"
             }
           }
         ]
@@ -2641,7 +2667,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-네 문장 만들기",
@@ -2673,7 +2699,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "밖에 비가 오네요."
+              "밖에 비가 오네요.",
+              "밖에 지금 비가 오네요."
             ],
             "rejectedAnswers": [
               "비가 오도록 하세요."
@@ -2701,7 +2728,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "문이 열려 있네요."
+              "문이 열려 있네요.",
+              "문은 열려 있네요."
             ],
             "rejectedAnswers": [
               "제가 문을 열었어요."
@@ -2725,7 +2753,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-네2 문장 만들기",
@@ -2757,7 +2785,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이렇게 조용할 수가 없네!"
+              "이렇게 조용할 수가 없네!",
+              "이렇게까지 조용할 수가 없네!"
             ],
             "rejectedAnswers": [
               "여기는 전혀 조용하지 않네."
@@ -2785,7 +2814,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "생각보다 꼼꼼하네!"
+              "생각보다 꼼꼼하네!",
+              "생각했던 것보다 꼼꼼하네!"
             ],
             "rejectedAnswers": [
               "생각보다 전혀 꼼꼼하지 않네."
@@ -2809,7 +2839,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-으시- 문장 만들기",
@@ -2841,7 +2871,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "선생님이 오셨어. 내가 직접 뵈었어."
+              "선생님이 오셨어. 내가 직접 뵈었어.",
+              "선생님이 오셨어. 내가 직접 뵀어."
             ],
             "rejectedAnswers": [
               "선생님이 오신다고 들었지만 직접 보지는 못했어."
@@ -2869,7 +2900,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "선생님이 기다리신다고 들었어요. 직접 확인한 것은 아니에요."
+              "선생님이 기다리신다고 들었어요. 직접 확인한 것은 아니에요.",
+              "선생님께서 기다리신다고 들었어요. 직접 확인한 건 아니에요."
             ],
             "rejectedAnswers": [
               "선생님이 기다리시는 것을 직접 확인했어요."
@@ -2891,7 +2923,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "시대극·세대 간 대화·공개 안내",
@@ -2908,7 +2940,7 @@
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "audio",
-        "sourceKo": "[가상 시대극: 가람문헌관. 실제 시대나 모든 세대의 말투를 재현한 자료가 아니다.]\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 수요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 6개는 교실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 반말에 합의한 가까운 성인 친구 둘.\n친구 하나: 소식을 듣거들랑 나에게도 알려 줘. 나도 그 사정은 잘 알거들랑. 어제 설명을 들었어.\n친구 둘: 생각보다 일이 복잡하구만. 일부러 고른 말투이지 내 나이나 성별을 표시하려는 게 아니야. 이제야 서로 뜻이 통하는구먼.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 6개는 지정된 교실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 수요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.",
+        "sourceKo": "[가상 시대극: 가람문헌관. 실제 시대나 모든 세대의 말투를 재현한 자료가 아니다.]\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 수요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 6개는 교실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 가까운 친구 둘이 소식을 주고받는다.\n친구 하나: 소식 들으면 나한테도 알려 줘. 나도 그 사정은 잘 알거든. 어제 설명을 들었어.\n친구 둘: 일이 생각보다 복잡하네. 이제야 무슨 말인지 알겠어.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 6개는 지정된 교실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 수요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.",
         "questions": [
           {
             "id": "relationship",
@@ -3054,9 +3086,9 @@
             "id": "condition",
             "kind": "choice",
             "prompt": {
-              "ko": "두 거들랑 용례의 차이는?",
-              "en": "How do the two 거들랑 uses differ?",
-              "de": "Wie unterscheiden sich die beiden 거들랑-Verwendungen?"
+              "ko": "친구가 ‘들으면’과 ‘알거든’으로 각각 전한 뜻은?",
+              "en": "What do 들으면 and 알거든 each convey in the conversation between friends?",
+              "de": "Was drücken 들으면 und 알거든 im Gespräch unter Freunden jeweils aus?"
             },
             "required": true,
             "options": [
@@ -3110,7 +3142,7 @@
       },
       "assessment": {
         "sourceKind": "audio",
-        "sourceKo": "[가상 시대극: 솔빛기록관. 실제 시대나 모든 세대의 말투를 재현한 자료가 아니다.]\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 금요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 9개는 회의실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 반말에 합의한 가까운 성인 친구 둘.\n친구 하나: 소식을 듣거들랑 나에게도 알려 줘. 나도 그 사정은 잘 알거들랑. 어제 설명을 들었어.\n친구 둘: 생각보다 일이 복잡하구만. 일부러 고른 말투이지 내 나이나 성별을 표시하려는 게 아니야. 이제야 서로 뜻이 통하는구먼.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 9개는 지정된 회의실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 금요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.",
+        "sourceKo": "[가상 시대극: 솔빛기록관. 실제 시대나 모든 세대의 말투를 재현한 자료가 아니다.]\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 금요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 9개는 회의실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 가까운 친구 둘이 소식을 주고받는다.\n친구 하나: 소식 들으면 나한테도 알려 줘. 나도 그 사정은 잘 알거든. 어제 설명을 들었어.\n친구 둘: 일이 생각보다 복잡하네. 이제야 무슨 말인지 알겠어.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 9개는 지정된 회의실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 금요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.",
         "questions": [
           {
             "id": "relationship",
@@ -3256,9 +3288,9 @@
             "id": "condition",
             "kind": "choice",
             "prompt": {
-              "ko": "두 거들랑 용례의 차이는?",
-              "en": "How do the two 거들랑 uses differ?",
-              "de": "Wie unterscheiden sich die beiden 거들랑-Verwendungen?"
+              "ko": "친구가 ‘들으면’과 ‘알거든’으로 각각 전한 뜻은?",
+              "en": "What do 들으면 and 알거든 each convey in the conversation between friends?",
+              "de": "Was drücken 들으면 und 알거든 im Gespräch unter Freunden jeweils aus?"
             },
             "required": true,
             "options": [
@@ -3579,7 +3611,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "문학 대화의 거리와 화행",
@@ -3596,7 +3628,7 @@
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "text",
-        "sourceKo": "[가상 시대극: 가람문헌관. 실제 시대나 모든 세대의 말투를 재현한 자료가 아니다.]\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 수요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 6개는 교실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 반말에 합의한 가까운 성인 친구 둘.\n친구 하나: 소식을 듣거들랑 나에게도 알려 줘. 나도 그 사정은 잘 알거들랑. 어제 설명을 들었어.\n친구 둘: 생각보다 일이 복잡하구만. 일부러 고른 말투이지 내 나이나 성별을 표시하려는 게 아니야. 이제야 서로 뜻이 통하는구먼.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 6개는 지정된 교실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 수요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.\n[창작 단편: 문 앞에서]\n견습 기록관은 읽어 보게라는 말을 듣고 책을 폈다. 이것 보게라는 두 번째 말에는 고개를 들었다. 첫 말은 읽기 지시였고 두 번째는 순서 변화로 향하는 주의 환기였다. 선임이 자네 뜻은 알겠네그려라고 덧붙이자 견습은 거리가 조금 줄었다고 느꼈다. 그 느낌이 실제 복제 허가를 뜻하지는 않았다.\n옆방의 두 기록관은 서로 하오체를 썼다. 한 사람은 동의하지 않소라고 말한 뒤에도 상대에게 자리를 권했다. 불동의와 환대는 함께 있을 수 있었다. 서술자는 그들이 언제나 갈등한다고 쓰지 않았고, 정확한 시대와 나이도 제시하지 않았다.\n현대의 독자는 원본을 볼 수 있다는 문장을 편하게 고쳐 읽었다. 그러나 복제 불가라는 단서를 지우려다 멈췄다. 문어의 열람할 수 있다라는 문장은 특정 청자에게 반말을 건네는 장면과 다르다는 것을 알아차렸다. 명제 보존과 관계 변화는 따로 설명해야 했다.\n[비평 메모]\n장점은 불동의와 환대, 이해와 허가를 한 장면 안에서 분리한 데 있다. 한계는 내면 반응이 견습의 느낌으로만 주어져 상대의 거리감은 알 수 없다는 것이다. 문체 효과의 평가 기준을 구체 발화에 두면 호칭 체계와 화용적 함축을 설명하면서도 관계 전체를 단정하지 않을 수 있다.",
+        "sourceKo": "[가상 시대극: 가람문헌관. 실제 시대나 모든 세대의 말투를 재현한 자료가 아니다.]\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 수요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 6개는 교실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 가까운 친구 둘이 소식을 주고받는다.\n친구 하나: 소식 들으면 나한테도 알려 줘. 나도 그 사정은 잘 알거든. 어제 설명을 들었어.\n친구 둘: 일이 생각보다 복잡하네. 이제야 무슨 말인지 알겠어.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 6개는 지정된 교실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 수요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.\n[창작 단편: 문 앞에서]\n견습 기록관은 읽어 보게라는 말을 듣고 책을 폈다. 이것 보게라는 두 번째 말에는 고개를 들었다. 첫 말은 읽기 지시였고 두 번째는 순서 변화로 향하는 주의 환기였다. 선임이 자네 뜻은 알겠네그려라고 덧붙이자 견습은 거리가 조금 줄었다고 느꼈다. 그 느낌이 실제 복제 허가를 뜻하지는 않았다.\n옆방의 두 기록관은 서로 하오체를 썼다. 한 사람은 동의하지 않소라고 말한 뒤에도 상대에게 자리를 권했다. 불동의와 환대는 함께 있을 수 있었다. 서술자는 그들이 언제나 갈등한다고 쓰지 않았고, 정확한 시대와 나이도 제시하지 않았다.\n현대의 독자는 원본을 볼 수 있다는 문장을 편하게 고쳐 읽었다. 그러나 복제 불가라는 단서를 지우려다 멈췄다. 문어의 열람할 수 있다라는 문장은 특정 청자에게 반말을 건네는 장면과 다르다는 것을 알아차렸다. 명제 보존과 관계 변화는 따로 설명해야 했다.\n[비평 메모]\n장점은 불동의와 환대, 이해와 허가를 한 장면 안에서 분리한 데 있다. 한계는 내면 반응이 견습의 느낌으로만 주어져 상대의 거리감은 알 수 없다는 것이다. 문체 효과의 평가 기준을 구체 발화에 두면 호칭 체계와 화용적 함축을 설명하면서도 관계 전체를 단정하지 않을 수 있다.",
         "questions": [
           {
             "id": "distance",
@@ -3714,7 +3746,7 @@
       },
       "assessment": {
         "sourceKind": "text",
-        "sourceKo": "[가상 시대극: 솔빛기록관. 실제 시대나 모든 세대의 말투를 재현한 자료가 아니다.]\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 금요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 9개는 회의실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 반말에 합의한 가까운 성인 친구 둘.\n친구 하나: 소식을 듣거들랑 나에게도 알려 줘. 나도 그 사정은 잘 알거들랑. 어제 설명을 들었어.\n친구 둘: 생각보다 일이 복잡하구만. 일부러 고른 말투이지 내 나이나 성별을 표시하려는 게 아니야. 이제야 서로 뜻이 통하는구먼.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 9개는 지정된 회의실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 금요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.\n[창작 단편: 문 앞에서]\n견습 기록관은 읽어 보게라는 말을 듣고 책을 폈다. 이것 보게라는 두 번째 말에는 고개를 들었다. 첫 말은 읽기 지시였고 두 번째는 순서 변화로 향하는 주의 환기였다. 선임이 자네 뜻은 알겠네그려라고 덧붙이자 견습은 거리가 조금 줄었다고 느꼈다. 그 느낌이 실제 복제 허가를 뜻하지는 않았다.\n옆방의 두 기록관은 서로 하오체를 썼다. 한 사람은 동의하지 않소라고 말한 뒤에도 상대에게 자리를 권했다. 불동의와 환대는 함께 있을 수 있었다. 서술자는 그들이 언제나 갈등한다고 쓰지 않았고, 정확한 시대와 나이도 제시하지 않았다.\n현대의 독자는 원본을 볼 수 있다는 문장을 편하게 고쳐 읽었다. 그러나 복제 불가라는 단서를 지우려다 멈췄다. 문어의 열람할 수 있다라는 문장은 특정 청자에게 반말을 건네는 장면과 다르다는 것을 알아차렸다. 명제 보존과 관계 변화는 따로 설명해야 했다.\n[비평 메모]\n장점은 불동의와 환대, 이해와 허가를 한 장면 안에서 분리한 데 있다. 한계는 내면 반응이 견습의 느낌으로만 주어져 상대의 거리감은 알 수 없다는 것이다. 문체 효과의 평가 기준을 구체 발화에 두면 호칭 체계와 화용적 함축을 설명하면서도 관계 전체를 단정하지 않을 수 있다.",
+        "sourceKo": "[가상 시대극: 솔빛기록관. 실제 시대나 모든 세대의 말투를 재현한 자료가 아니다.]\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 금요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 9개는 회의실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 가까운 친구 둘이 소식을 주고받는다.\n친구 하나: 소식 들으면 나한테도 알려 줘. 나도 그 사정은 잘 알거든. 어제 설명을 들었어.\n친구 둘: 일이 생각보다 복잡하네. 이제야 무슨 말인지 알겠어.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 9개는 지정된 회의실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 금요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.\n[창작 단편: 문 앞에서]\n견습 기록관은 읽어 보게라는 말을 듣고 책을 폈다. 이것 보게라는 두 번째 말에는 고개를 들었다. 첫 말은 읽기 지시였고 두 번째는 순서 변화로 향하는 주의 환기였다. 선임이 자네 뜻은 알겠네그려라고 덧붙이자 견습은 거리가 조금 줄었다고 느꼈다. 그 느낌이 실제 복제 허가를 뜻하지는 않았다.\n옆방의 두 기록관은 서로 하오체를 썼다. 한 사람은 동의하지 않소라고 말한 뒤에도 상대에게 자리를 권했다. 불동의와 환대는 함께 있을 수 있었다. 서술자는 그들이 언제나 갈등한다고 쓰지 않았고, 정확한 시대와 나이도 제시하지 않았다.\n현대의 독자는 원본을 볼 수 있다는 문장을 편하게 고쳐 읽었다. 그러나 복제 불가라는 단서를 지우려다 멈췄다. 문어의 열람할 수 있다라는 문장은 특정 청자에게 반말을 건네는 장면과 다르다는 것을 알아차렸다. 명제 보존과 관계 변화는 따로 설명해야 했다.\n[비평 메모]\n장점은 불동의와 환대, 이해와 허가를 한 장면 안에서 분리한 데 있다. 한계는 내면 반응이 견습의 느낌으로만 주어져 상대의 거리감은 알 수 없다는 것이다. 문체 효과의 평가 기준을 구체 발화에 두면 호칭 체계와 화용적 함축을 설명하면서도 관계 전체를 단정하지 않을 수 있다.",
         "questions": [
           {
             "id": "distance",
@@ -4211,7 +4243,7 @@
       "requirementKeys": [],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "비평·보고·발표와 C2 자기 감사",
@@ -4228,7 +4260,7 @@
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "[가상 시대극: 가람문헌관. 실제 시대나 모든 세대의 말투를 재현한 자료가 아니다.]\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 수요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 6개는 교실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 반말에 합의한 가까운 성인 친구 둘.\n친구 하나: 소식을 듣거들랑 나에게도 알려 줘. 나도 그 사정은 잘 알거들랑. 어제 설명을 들었어.\n친구 둘: 생각보다 일이 복잡하구만. 일부러 고른 말투이지 내 나이나 성별을 표시하려는 게 아니야. 이제야 서로 뜻이 통하는구먼.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 6개는 지정된 교실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 수요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.\n[창작 단편: 문 앞에서]\n견습 기록관은 읽어 보게라는 말을 듣고 책을 폈다. 이것 보게라는 두 번째 말에는 고개를 들었다. 첫 말은 읽기 지시였고 두 번째는 순서 변화로 향하는 주의 환기였다. 선임이 자네 뜻은 알겠네그려라고 덧붙이자 견습은 거리가 조금 줄었다고 느꼈다. 그 느낌이 실제 복제 허가를 뜻하지는 않았다.\n옆방의 두 기록관은 서로 하오체를 썼다. 한 사람은 동의하지 않소라고 말한 뒤에도 상대에게 자리를 권했다. 불동의와 환대는 함께 있을 수 있었다. 서술자는 그들이 언제나 갈등한다고 쓰지 않았고, 정확한 시대와 나이도 제시하지 않았다.\n현대의 독자는 원본을 볼 수 있다는 문장을 편하게 고쳐 읽었다. 그러나 복제 불가라는 단서를 지우려다 멈췄다. 문어의 열람할 수 있다라는 문장은 특정 청자에게 반말을 건네는 장면과 다르다는 것을 알아차렸다. 명제 보존과 관계 변화는 따로 설명해야 했다.\n[비평 메모]\n장점은 불동의와 환대, 이해와 허가를 한 장면 안에서 분리한 데 있다. 한계는 내면 반응이 견습의 느낌으로만 주어져 상대의 거리감은 알 수 없다는 것이다. 문체 효과의 평가 기준을 구체 발화에 두면 호칭 체계와 화용적 함축을 설명하면서도 관계 전체를 단정하지 않을 수 있다.\n[가상 가람문헌관 학습용 열람 약정. 실제 법적 효력을 판단하는 과제가 아니다.]\n제1조 적용 대상. 열람 승인을 받은 이용자는 자료 6개를 지정된 교실에서 볼 수 있다. 열람은 현장에서 보는 행위이며 복제와 반출을 포함하지 않는다.\n제2조 의무와 예외. 이용자는 원본을 반출하거나 복제하지 않는다. 자료원이 별도의 복제 허가 문서를 발급한 경우에만 그 문서에 적힌 자료와 방식의 복제를 허용한다. 이 과제에는 발급된 허가 문서가 없다. 구두로 뜻을 이해한다고 말한 것은 그 문서를 대신하지 않는다.\n제3조 확인 사항. 자료 상태 확인은 안내 담당자가 맡는다. 최종 열람 승인 절차와 복제 허가 발급 책임자는 발췌문에 없다. 선생님의 수요일 참석은 전언이며 계약상 의무나 일정 보증에 포함하지 않는다.\n[현대 안내문]\n열람 승인을 받으신 분은 자료 6개를 교실에서 보실 수 있어요. 복제와 반출은 허용되지 않아요. 별도 복제 허가 문서가 있다면 그 문서의 범위를 확인해야 해요. 지금 제시된 허가 문서는 없어요. 자료 상태는 안내 담당자에게 확인하실 수 있어요.\n[공개 발표 원고]\n승인된 이용자의 현장 열람과 복제·반출 제한을 안내합니다. 별도 허가의 예외는 문서의 대상과 방식 안에서만 적용됩니다. 선생님 참석은 확인되지 않은 전언입니다. 미상 승인 책임자는 추가 확인하겠습니다.\n[전문 비교 메모]\n약정 조항은 이 학습 자료 안의 권리·의무·조건을 정의한다. 문학 인물의 읽으오는 인물 간 지시다. 공개 발표는 제시된 약정을 옮긴다. 같은 명제가 있어도 근거와 발언 책임은 같아지지 않는다. 친절한 호칭이나 격식 있는 말끝이 예외 문서를 대신하지 않는다.\n[잘못된 문체 전환]\n뜻을 알겠네그려라는 말이 있었으므로 누구나 모든 자료를 복제할 수 있다. 선생님은 반드시 참석하시며 안내 담당자가 모든 승인을 맡는다.\n[수정 기준]\n이해를 허가로, 한정 열람을 무제한 복제로, 전언을 참석 보증으로, 상태 확인을 승인 책임으로 바꾼 오류를 각각 원문으로 고친다.",
+        "sourceKo": "[가상 시대극: 가람문헌관. 실제 시대나 모든 세대의 말투를 재현한 자료가 아니다.]\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 수요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 6개는 교실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 가까운 친구 둘이 소식을 주고받는다.\n친구 하나: 소식 들으면 나한테도 알려 줘. 나도 그 사정은 잘 알거든. 어제 설명을 들었어.\n친구 둘: 일이 생각보다 복잡하네. 이제야 무슨 말인지 알겠어.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 6개는 지정된 교실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 수요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.\n[창작 단편: 문 앞에서]\n견습 기록관은 읽어 보게라는 말을 듣고 책을 폈다. 이것 보게라는 두 번째 말에는 고개를 들었다. 첫 말은 읽기 지시였고 두 번째는 순서 변화로 향하는 주의 환기였다. 선임이 자네 뜻은 알겠네그려라고 덧붙이자 견습은 거리가 조금 줄었다고 느꼈다. 그 느낌이 실제 복제 허가를 뜻하지는 않았다.\n옆방의 두 기록관은 서로 하오체를 썼다. 한 사람은 동의하지 않소라고 말한 뒤에도 상대에게 자리를 권했다. 불동의와 환대는 함께 있을 수 있었다. 서술자는 그들이 언제나 갈등한다고 쓰지 않았고, 정확한 시대와 나이도 제시하지 않았다.\n현대의 독자는 원본을 볼 수 있다는 문장을 편하게 고쳐 읽었다. 그러나 복제 불가라는 단서를 지우려다 멈췄다. 문어의 열람할 수 있다라는 문장은 특정 청자에게 반말을 건네는 장면과 다르다는 것을 알아차렸다. 명제 보존과 관계 변화는 따로 설명해야 했다.\n[비평 메모]\n장점은 불동의와 환대, 이해와 허가를 한 장면 안에서 분리한 데 있다. 한계는 내면 반응이 견습의 느낌으로만 주어져 상대의 거리감은 알 수 없다는 것이다. 문체 효과의 평가 기준을 구체 발화에 두면 호칭 체계와 화용적 함축을 설명하면서도 관계 전체를 단정하지 않을 수 있다.\n[가상 가람문헌관 학습용 열람 약정. 실제 법적 효력을 판단하는 과제가 아니다.]\n제1조 적용 대상. 열람 승인을 받은 이용자는 자료 6개를 지정된 교실에서 볼 수 있다. 열람은 현장에서 보는 행위이며 복제와 반출을 포함하지 않는다.\n제2조 의무와 예외. 이용자는 원본을 반출하거나 복제하지 않는다. 자료원이 별도의 복제 허가 문서를 발급한 경우에만 그 문서에 적힌 자료와 방식의 복제를 허용한다. 이 과제에는 발급된 허가 문서가 없다. 구두로 뜻을 이해한다고 말한 것은 그 문서를 대신하지 않는다.\n제3조 확인 사항. 자료 상태 확인은 안내 담당자가 맡는다. 최종 열람 승인 절차와 복제 허가 발급 책임자는 발췌문에 없다. 선생님의 수요일 참석은 전언이며 계약상 의무나 일정 보증에 포함하지 않는다.\n[현대 안내문]\n열람 승인을 받으신 분은 자료 6개를 교실에서 보실 수 있어요. 복제와 반출은 허용되지 않아요. 별도 복제 허가 문서가 있다면 그 문서의 범위를 확인해야 해요. 지금 제시된 허가 문서는 없어요. 자료 상태는 안내 담당자에게 확인하실 수 있어요.\n[공개 발표 원고]\n승인된 이용자의 현장 열람과 복제·반출 제한을 안내합니다. 별도 허가의 예외는 문서의 대상과 방식 안에서만 적용됩니다. 선생님 참석은 확인되지 않은 전언입니다. 미상 승인 책임자는 추가 확인하겠습니다.\n[전문 비교 메모]\n약정 조항은 이 학습 자료 안의 권리·의무·조건을 정의한다. 문학 인물의 읽으오는 인물 간 지시다. 공개 발표는 제시된 약정을 옮긴다. 같은 명제가 있어도 근거와 발언 책임은 같아지지 않는다. 친절한 호칭이나 격식 있는 말끝이 예외 문서를 대신하지 않는다.\n[잘못된 문체 전환]\n뜻을 알겠네그려라는 말이 있었으므로 누구나 모든 자료를 복제할 수 있다. 선생님은 반드시 참석하시며 안내 담당자가 모든 승인을 맡는다.\n[수정 기준]\n이해를 허가로, 한정 열람을 무제한 복제로, 전언을 참석 보증으로, 상태 확인을 승인 책임으로 바꾼 오류를 각각 원문으로 고친다.",
         "questions": [
           {
             "id": "critique",
@@ -4336,7 +4368,7 @@
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "[가상 시대극: 솔빛기록관. 실제 시대나 모든 세대의 말투를 재현한 자료가 아니다.]\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 금요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 9개는 회의실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 반말에 합의한 가까운 성인 친구 둘.\n친구 하나: 소식을 듣거들랑 나에게도 알려 줘. 나도 그 사정은 잘 알거들랑. 어제 설명을 들었어.\n친구 둘: 생각보다 일이 복잡하구만. 일부러 고른 말투이지 내 나이나 성별을 표시하려는 게 아니야. 이제야 서로 뜻이 통하는구먼.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 9개는 지정된 회의실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 금요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.\n[창작 단편: 문 앞에서]\n견습 기록관은 읽어 보게라는 말을 듣고 책을 폈다. 이것 보게라는 두 번째 말에는 고개를 들었다. 첫 말은 읽기 지시였고 두 번째는 순서 변화로 향하는 주의 환기였다. 선임이 자네 뜻은 알겠네그려라고 덧붙이자 견습은 거리가 조금 줄었다고 느꼈다. 그 느낌이 실제 복제 허가를 뜻하지는 않았다.\n옆방의 두 기록관은 서로 하오체를 썼다. 한 사람은 동의하지 않소라고 말한 뒤에도 상대에게 자리를 권했다. 불동의와 환대는 함께 있을 수 있었다. 서술자는 그들이 언제나 갈등한다고 쓰지 않았고, 정확한 시대와 나이도 제시하지 않았다.\n현대의 독자는 원본을 볼 수 있다는 문장을 편하게 고쳐 읽었다. 그러나 복제 불가라는 단서를 지우려다 멈췄다. 문어의 열람할 수 있다라는 문장은 특정 청자에게 반말을 건네는 장면과 다르다는 것을 알아차렸다. 명제 보존과 관계 변화는 따로 설명해야 했다.\n[비평 메모]\n장점은 불동의와 환대, 이해와 허가를 한 장면 안에서 분리한 데 있다. 한계는 내면 반응이 견습의 느낌으로만 주어져 상대의 거리감은 알 수 없다는 것이다. 문체 효과의 평가 기준을 구체 발화에 두면 호칭 체계와 화용적 함축을 설명하면서도 관계 전체를 단정하지 않을 수 있다.\n[가상 솔빛기록관 학습용 열람 약정. 실제 법적 효력을 판단하는 과제가 아니다.]\n제1조 적용 대상. 열람 승인을 받은 이용자는 자료 9개를 지정된 회의실에서 볼 수 있다. 열람은 현장에서 보는 행위이며 복제와 반출을 포함하지 않는다.\n제2조 의무와 예외. 이용자는 원본을 반출하거나 복제하지 않는다. 자료원이 별도의 복제 허가 문서를 발급한 경우에만 그 문서에 적힌 자료와 방식의 복제를 허용한다. 이 과제에는 발급된 허가 문서가 없다. 구두로 뜻을 이해한다고 말한 것은 그 문서를 대신하지 않는다.\n제3조 확인 사항. 자료 상태 확인은 안내 담당자가 맡는다. 최종 열람 승인 절차와 복제 허가 발급 책임자는 발췌문에 없다. 선생님의 금요일 참석은 전언이며 계약상 의무나 일정 보증에 포함하지 않는다.\n[현대 안내문]\n열람 승인을 받으신 분은 자료 9개를 회의실에서 보실 수 있어요. 복제와 반출은 허용되지 않아요. 별도 복제 허가 문서가 있다면 그 문서의 범위를 확인해야 해요. 지금 제시된 허가 문서는 없어요. 자료 상태는 안내 담당자에게 확인하실 수 있어요.\n[공개 발표 원고]\n승인된 이용자의 현장 열람과 복제·반출 제한을 안내합니다. 별도 허가의 예외는 문서의 대상과 방식 안에서만 적용됩니다. 선생님 참석은 확인되지 않은 전언입니다. 미상 승인 책임자는 추가 확인하겠습니다.\n[전문 비교 메모]\n약정 조항은 이 학습 자료 안의 권리·의무·조건을 정의한다. 문학 인물의 읽으오는 인물 간 지시다. 공개 발표는 제시된 약정을 옮긴다. 같은 명제가 있어도 근거와 발언 책임은 같아지지 않는다. 친절한 호칭이나 격식 있는 말끝이 예외 문서를 대신하지 않는다.\n[잘못된 문체 전환]\n뜻을 알겠네그려라는 말이 있었으므로 누구나 모든 자료를 복제할 수 있다. 선생님은 반드시 참석하시며 안내 담당자가 모든 승인을 맡는다.\n[수정 기준]\n이해를 허가로, 한정 열람을 무제한 복제로, 전언을 참석 보증으로, 상태 확인을 승인 책임으로 바꾼 오류를 각각 원문으로 고친다.",
+        "sourceKo": "[가상 시대극: 솔빛기록관. 실제 시대나 모든 세대의 말투를 재현한 자료가 아니다.]\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 금요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 9개는 회의실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 가까운 친구 둘이 소식을 주고받는다.\n친구 하나: 소식 들으면 나한테도 알려 줘. 나도 그 사정은 잘 알거든. 어제 설명을 들었어.\n친구 둘: 일이 생각보다 복잡하네. 이제야 무슨 말인지 알겠어.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 9개는 지정된 회의실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 금요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.\n[창작 단편: 문 앞에서]\n견습 기록관은 읽어 보게라는 말을 듣고 책을 폈다. 이것 보게라는 두 번째 말에는 고개를 들었다. 첫 말은 읽기 지시였고 두 번째는 순서 변화로 향하는 주의 환기였다. 선임이 자네 뜻은 알겠네그려라고 덧붙이자 견습은 거리가 조금 줄었다고 느꼈다. 그 느낌이 실제 복제 허가를 뜻하지는 않았다.\n옆방의 두 기록관은 서로 하오체를 썼다. 한 사람은 동의하지 않소라고 말한 뒤에도 상대에게 자리를 권했다. 불동의와 환대는 함께 있을 수 있었다. 서술자는 그들이 언제나 갈등한다고 쓰지 않았고, 정확한 시대와 나이도 제시하지 않았다.\n현대의 독자는 원본을 볼 수 있다는 문장을 편하게 고쳐 읽었다. 그러나 복제 불가라는 단서를 지우려다 멈췄다. 문어의 열람할 수 있다라는 문장은 특정 청자에게 반말을 건네는 장면과 다르다는 것을 알아차렸다. 명제 보존과 관계 변화는 따로 설명해야 했다.\n[비평 메모]\n장점은 불동의와 환대, 이해와 허가를 한 장면 안에서 분리한 데 있다. 한계는 내면 반응이 견습의 느낌으로만 주어져 상대의 거리감은 알 수 없다는 것이다. 문체 효과의 평가 기준을 구체 발화에 두면 호칭 체계와 화용적 함축을 설명하면서도 관계 전체를 단정하지 않을 수 있다.\n[가상 솔빛기록관 학습용 열람 약정. 실제 법적 효력을 판단하는 과제가 아니다.]\n제1조 적용 대상. 열람 승인을 받은 이용자는 자료 9개를 지정된 회의실에서 볼 수 있다. 열람은 현장에서 보는 행위이며 복제와 반출을 포함하지 않는다.\n제2조 의무와 예외. 이용자는 원본을 반출하거나 복제하지 않는다. 자료원이 별도의 복제 허가 문서를 발급한 경우에만 그 문서에 적힌 자료와 방식의 복제를 허용한다. 이 과제에는 발급된 허가 문서가 없다. 구두로 뜻을 이해한다고 말한 것은 그 문서를 대신하지 않는다.\n제3조 확인 사항. 자료 상태 확인은 안내 담당자가 맡는다. 최종 열람 승인 절차와 복제 허가 발급 책임자는 발췌문에 없다. 선생님의 금요일 참석은 전언이며 계약상 의무나 일정 보증에 포함하지 않는다.\n[현대 안내문]\n열람 승인을 받으신 분은 자료 9개를 회의실에서 보실 수 있어요. 복제와 반출은 허용되지 않아요. 별도 복제 허가 문서가 있다면 그 문서의 범위를 확인해야 해요. 지금 제시된 허가 문서는 없어요. 자료 상태는 안내 담당자에게 확인하실 수 있어요.\n[공개 발표 원고]\n승인된 이용자의 현장 열람과 복제·반출 제한을 안내합니다. 별도 허가의 예외는 문서의 대상과 방식 안에서만 적용됩니다. 선생님 참석은 확인되지 않은 전언입니다. 미상 승인 책임자는 추가 확인하겠습니다.\n[전문 비교 메모]\n약정 조항은 이 학습 자료 안의 권리·의무·조건을 정의한다. 문학 인물의 읽으오는 인물 간 지시다. 공개 발표는 제시된 약정을 옮긴다. 같은 명제가 있어도 근거와 발언 책임은 같아지지 않는다. 친절한 호칭이나 격식 있는 말끝이 예외 문서를 대신하지 않는다.\n[잘못된 문체 전환]\n뜻을 알겠네그려라는 말이 있었으므로 누구나 모든 자료를 복제할 수 있다. 선생님은 반드시 참석하시며 안내 담당자가 모든 승인을 맡는다.\n[수정 기준]\n이해를 허가로, 한정 열람을 무제한 복제로, 전언을 참석 보증으로, 상태 확인을 승인 책임으로 바꾼 오류를 각각 원문으로 고친다.",
         "questions": [
           {
             "id": "critique",
@@ -4451,7 +4483,7 @@
       "requirementKeys": [],
       "skill": "speaking",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "가까운 사람·새 동료·공개 청중 사이의 전환",
@@ -4459,21 +4491,21 @@
         "de": "Zwischen vertrauter Person, neuen Kollegen und Publikum wechseln"
       },
       "teaching": {
-        "ko": "같은 내용을 반말 합의한 가까운 사람, 처음 만난 동료, 공개 청중에게 친밀체·해요체·합쇼체로 각각 전하고 선택 이유를 설명하세요. 선생님 높임과 전언은 따로 유지합니다. 옛 대사를 듣고 현대 해요체로 지시·주의 환기·권유·감탄을 나누어 재구성합니다. 하게체·하오체를 쓴다면 명시된 극중 역할 대사로만 한정하고 나이·성별 흉내를 기준으로 삼지 않아요. 이해와 허가를 혼동한 두 참여자를 중개해 열람 범위·복제 예외·미상 승인자를 설명합니다. 공개 발표는 요점·근거·한계 순으로 하고 모르는 질문은 확인 과제로 남기세요. 모어가 다른 동료에게 한국어로 높임을 참석 보증으로, 문체 권위를 승인 권한으로 바꾼 오류를 짚습니다. 녹음·재생 후 선택권과 화행이 달라진 휴지·종결을 고쳐 다시 말하세요. 발음과 의미·문체 숙달은 별개이며 자유 의미·억양은 미채점입니다.",
-        "en": "Convey identical content casually to an agreed close contact, politely to a new colleague and formally to an audience, explaining choices. Preserve teacher honorification and hearsay separately. Listen to older lines and recast instructions, attention calls, invitations and exclamations in modern polite style. Any hage/hao production is limited to assigned dramatic lines; age or gender imitation is no criterion. Mediate confusion between understanding and permission through inspection scope, copying exceptions and unknown approvers. Present points, grounds and limits and leave unknown questions for checking. In Korean explain to a colleague with another first language errors turning honorification into guaranteed attendance and stylistic authority into approval powers. Record, replay and revise pauses/endings that alter choice or speech act. Pronunciation is separate from meaning/register mastery; free meaning and prosody remain unscored.",
-        "de": "Vermittle identischen Inhalt vertraulich an eine Person mit vereinbartem informellem Register, höflich an neue Kollegen und förmlich an ein Publikum und begründe die Wahl. Erhalte Lehrpersonen-Honorifikation und Hörensagen getrennt. Höre ältere Zeilen und übertrage Anweisungen, Aufmerksamkeitsrufe, Einladungen und Ausrufe in modernen höflichen Stil. Eigene Hage/Hao-Formen bleiben auf zugewiesene Bühnenzeilen begrenzt; Alters- oder Geschlechtsimitation ist kein Kriterium. Vermittle bei Verwechslung von Verstehen und Erlaubnis anhand von Einsichtsumfang, Kopierausnahme und unbekannten Zuständigen. Präsentiere Kernpunkte, Belege und Grenzen und lasse unbekannte Fragen zur Klärung offen. Erkläre einer Person anderer Erstsprache auf Koreanisch Fehler, die Honorifikation zur Teilnahmegarantie und stilistische Autorität zur Genehmigungsbefugnis machen. Nimm auf, höre zu und korrigiere Pausen oder Endungen mit veränderter Wahlfreiheit oder Sprechhandlung. Aussprache ist von Bedeutung und Registerbeherrschung getrennt; freier Inhalt und Prosodie bleiben unbewertet."
+        "ko": "같은 내용을 반말 합의한 가까운 사람, 처음 만난 동료, 공개 청중에게 친밀체·해요체·합쇼체로 각각 전하고 선택 이유를 설명하세요. 선생님 높임과 전언은 따로 유지합니다. 옛 대사를 듣고 현대 해요체로 지시·주의 환기·권유·감탄을 나누어 재구성합니다. 극중 대사에서 느낀 거리감이 지금 표현에서 어떻게 달라지는지도 설명하세요. 이해와 허가를 혼동한 두 참여자를 중개해 열람 범위·복제 예외·미상 승인자를 설명합니다. 공개 발표는 요점·근거·한계 순으로 하고 모르는 질문은 확인 과제로 남기세요. 모어가 다른 동료에게 한국어로 높임을 참석 보증으로, 문체 권위를 승인 권한으로 바꾼 오류를 짚습니다. 녹음·재생 후 선택권과 화행이 달라진 휴지·종결을 고쳐 다시 말하세요. 발음과 의미·문체 숙달은 별개이며 자유 의미·억양은 미채점입니다.",
+        "en": "Convey identical content casually to an agreed close contact, politely to a new colleague and formally to an audience, explaining choices. Preserve teacher honorification and hearsay separately. Listen to older lines and recast instructions, attention calls, invitations and exclamations in modern polite style. Explain how the social distance in the dramatic line changes in your modern version. Mediate confusion between understanding and permission through inspection scope, copying exceptions and unknown approvers. Present points, grounds and limits and leave unknown questions for checking. In Korean explain to a colleague with another first language errors turning honorification into guaranteed attendance and stylistic authority into approval powers. Record, replay and revise pauses/endings that alter choice or speech act. Pronunciation is separate from meaning/register mastery; free meaning and prosody remain unscored.",
+        "de": "Vermittle identischen Inhalt vertraulich an eine Person mit vereinbartem informellem Register, höflich an neue Kollegen und förmlich an ein Publikum und begründe die Wahl. Erhalte Lehrpersonen-Honorifikation und Hörensagen getrennt. Höre ältere Zeilen und übertrage Anweisungen, Aufmerksamkeitsrufe, Einladungen und Ausrufe in modernen höflichen Stil. Erkläre, wie sich die soziale Distanz des Bühnendialogs in deiner heutigen Fassung verändert. Vermittle bei Verwechslung von Verstehen und Erlaubnis anhand von Einsichtsumfang, Kopierausnahme und unbekannten Zuständigen. Präsentiere Kernpunkte, Belege und Grenzen und lasse unbekannte Fragen zur Klärung offen. Erkläre einer Person anderer Erstsprache auf Koreanisch Fehler, die Honorifikation zur Teilnahmegarantie und stilistische Autorität zur Genehmigungsbefugnis machen. Nimm auf, höre zu und korrigiere Pausen oder Endungen mit veränderter Wahlfreiheit oder Sprechhandlung. Aussprache ist von Bedeutung und Registerbeherrschung getrennt; freier Inhalt und Prosodie bleiben unbewertet."
       },
       "examplesKo": [],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "text",
-        "sourceKo": "[가상 시대극: 가람문헌관. 실제 시대나 모든 세대의 말투를 재현한 자료가 아니다.]\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 수요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 6개는 교실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 반말에 합의한 가까운 성인 친구 둘.\n친구 하나: 소식을 듣거들랑 나에게도 알려 줘. 나도 그 사정은 잘 알거들랑. 어제 설명을 들었어.\n친구 둘: 생각보다 일이 복잡하구만. 일부러 고른 말투이지 내 나이나 성별을 표시하려는 게 아니야. 이제야 서로 뜻이 통하는구먼.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 6개는 지정된 교실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 수요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.\n[가상 가람문헌관 학습용 열람 약정. 실제 법적 효력을 판단하는 과제가 아니다.]\n제1조 적용 대상. 열람 승인을 받은 이용자는 자료 6개를 지정된 교실에서 볼 수 있다. 열람은 현장에서 보는 행위이며 복제와 반출을 포함하지 않는다.\n제2조 의무와 예외. 이용자는 원본을 반출하거나 복제하지 않는다. 자료원이 별도의 복제 허가 문서를 발급한 경우에만 그 문서에 적힌 자료와 방식의 복제를 허용한다. 이 과제에는 발급된 허가 문서가 없다. 구두로 뜻을 이해한다고 말한 것은 그 문서를 대신하지 않는다.\n제3조 확인 사항. 자료 상태 확인은 안내 담당자가 맡는다. 최종 열람 승인 절차와 복제 허가 발급 책임자는 발췌문에 없다. 선생님의 수요일 참석은 전언이며 계약상 의무나 일정 보증에 포함하지 않는다.\n[현대 안내문]\n열람 승인을 받으신 분은 자료 6개를 교실에서 보실 수 있어요. 복제와 반출은 허용되지 않아요. 별도 복제 허가 문서가 있다면 그 문서의 범위를 확인해야 해요. 지금 제시된 허가 문서는 없어요. 자료 상태는 안내 담당자에게 확인하실 수 있어요.\n[공개 발표 원고]\n승인된 이용자의 현장 열람과 복제·반출 제한을 안내합니다. 별도 허가의 예외는 문서의 대상과 방식 안에서만 적용됩니다. 선생님 참석은 확인되지 않은 전언입니다. 미상 승인 책임자는 추가 확인하겠습니다.\n[전문 비교 메모]\n약정 조항은 이 학습 자료 안의 권리·의무·조건을 정의한다. 문학 인물의 읽으오는 인물 간 지시다. 공개 발표는 제시된 약정을 옮긴다. 같은 명제가 있어도 근거와 발언 책임은 같아지지 않는다. 친절한 호칭이나 격식 있는 말끝이 예외 문서를 대신하지 않는다.\n[잘못된 문체 전환]\n뜻을 알겠네그려라는 말이 있었으므로 누구나 모든 자료를 복제할 수 있다. 선생님은 반드시 참석하시며 안내 담당자가 모든 승인을 맡는다.\n[수정 기준]\n이해를 허가로, 한정 열람을 무제한 복제로, 전언을 참석 보증으로, 상태 확인을 승인 책임으로 바꾼 오류를 각각 원문으로 고친다.",
+        "sourceKo": "[가상 시대극: 가람문헌관. 실제 시대나 모든 세대의 말투를 재현한 자료가 아니다.]\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 수요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 6개는 교실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 가까운 친구 둘이 소식을 주고받는다.\n친구 하나: 소식 들으면 나한테도 알려 줘. 나도 그 사정은 잘 알거든. 어제 설명을 들었어.\n친구 둘: 일이 생각보다 복잡하네. 이제야 무슨 말인지 알겠어.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 6개는 지정된 교실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 수요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.\n[가상 가람문헌관 학습용 열람 약정. 실제 법적 효력을 판단하는 과제가 아니다.]\n제1조 적용 대상. 열람 승인을 받은 이용자는 자료 6개를 지정된 교실에서 볼 수 있다. 열람은 현장에서 보는 행위이며 복제와 반출을 포함하지 않는다.\n제2조 의무와 예외. 이용자는 원본을 반출하거나 복제하지 않는다. 자료원이 별도의 복제 허가 문서를 발급한 경우에만 그 문서에 적힌 자료와 방식의 복제를 허용한다. 이 과제에는 발급된 허가 문서가 없다. 구두로 뜻을 이해한다고 말한 것은 그 문서를 대신하지 않는다.\n제3조 확인 사항. 자료 상태 확인은 안내 담당자가 맡는다. 최종 열람 승인 절차와 복제 허가 발급 책임자는 발췌문에 없다. 선생님의 수요일 참석은 전언이며 계약상 의무나 일정 보증에 포함하지 않는다.\n[현대 안내문]\n열람 승인을 받으신 분은 자료 6개를 교실에서 보실 수 있어요. 복제와 반출은 허용되지 않아요. 별도 복제 허가 문서가 있다면 그 문서의 범위를 확인해야 해요. 지금 제시된 허가 문서는 없어요. 자료 상태는 안내 담당자에게 확인하실 수 있어요.\n[공개 발표 원고]\n승인된 이용자의 현장 열람과 복제·반출 제한을 안내합니다. 별도 허가의 예외는 문서의 대상과 방식 안에서만 적용됩니다. 선생님 참석은 확인되지 않은 전언입니다. 미상 승인 책임자는 추가 확인하겠습니다.\n[전문 비교 메모]\n약정 조항은 이 학습 자료 안의 권리·의무·조건을 정의한다. 문학 인물의 읽으오는 인물 간 지시다. 공개 발표는 제시된 약정을 옮긴다. 같은 명제가 있어도 근거와 발언 책임은 같아지지 않는다. 친절한 호칭이나 격식 있는 말끝이 예외 문서를 대신하지 않는다.\n[잘못된 문체 전환]\n뜻을 알겠네그려라는 말이 있었으므로 누구나 모든 자료를 복제할 수 있다. 선생님은 반드시 참석하시며 안내 담당자가 모든 승인을 맡는다.\n[수정 기준]\n이해를 허가로, 한정 열람을 무제한 복제로, 전언을 참석 보증으로, 상태 확인을 승인 책임으로 바꾼 오류를 각각 원문으로 고친다.",
         "questions": []
       },
       "assessment": {
         "sourceKind": "text",
-        "sourceKo": "[가상 시대극: 솔빛기록관. 실제 시대나 모든 세대의 말투를 재현한 자료가 아니다.]\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 금요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 9개는 회의실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 반말에 합의한 가까운 성인 친구 둘.\n친구 하나: 소식을 듣거들랑 나에게도 알려 줘. 나도 그 사정은 잘 알거들랑. 어제 설명을 들었어.\n친구 둘: 생각보다 일이 복잡하구만. 일부러 고른 말투이지 내 나이나 성별을 표시하려는 게 아니야. 이제야 서로 뜻이 통하는구먼.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 9개는 지정된 회의실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 금요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.\n[가상 솔빛기록관 학습용 열람 약정. 실제 법적 효력을 판단하는 과제가 아니다.]\n제1조 적용 대상. 열람 승인을 받은 이용자는 자료 9개를 지정된 회의실에서 볼 수 있다. 열람은 현장에서 보는 행위이며 복제와 반출을 포함하지 않는다.\n제2조 의무와 예외. 이용자는 원본을 반출하거나 복제하지 않는다. 자료원이 별도의 복제 허가 문서를 발급한 경우에만 그 문서에 적힌 자료와 방식의 복제를 허용한다. 이 과제에는 발급된 허가 문서가 없다. 구두로 뜻을 이해한다고 말한 것은 그 문서를 대신하지 않는다.\n제3조 확인 사항. 자료 상태 확인은 안내 담당자가 맡는다. 최종 열람 승인 절차와 복제 허가 발급 책임자는 발췌문에 없다. 선생님의 금요일 참석은 전언이며 계약상 의무나 일정 보증에 포함하지 않는다.\n[현대 안내문]\n열람 승인을 받으신 분은 자료 9개를 회의실에서 보실 수 있어요. 복제와 반출은 허용되지 않아요. 별도 복제 허가 문서가 있다면 그 문서의 범위를 확인해야 해요. 지금 제시된 허가 문서는 없어요. 자료 상태는 안내 담당자에게 확인하실 수 있어요.\n[공개 발표 원고]\n승인된 이용자의 현장 열람과 복제·반출 제한을 안내합니다. 별도 허가의 예외는 문서의 대상과 방식 안에서만 적용됩니다. 선생님 참석은 확인되지 않은 전언입니다. 미상 승인 책임자는 추가 확인하겠습니다.\n[전문 비교 메모]\n약정 조항은 이 학습 자료 안의 권리·의무·조건을 정의한다. 문학 인물의 읽으오는 인물 간 지시다. 공개 발표는 제시된 약정을 옮긴다. 같은 명제가 있어도 근거와 발언 책임은 같아지지 않는다. 친절한 호칭이나 격식 있는 말끝이 예외 문서를 대신하지 않는다.\n[잘못된 문체 전환]\n뜻을 알겠네그려라는 말이 있었으므로 누구나 모든 자료를 복제할 수 있다. 선생님은 반드시 참석하시며 안내 담당자가 모든 승인을 맡는다.\n[수정 기준]\n이해를 허가로, 한정 열람을 무제한 복제로, 전언을 참석 보증으로, 상태 확인을 승인 책임으로 바꾼 오류를 각각 원문으로 고친다.",
+        "sourceKo": "[가상 시대극: 솔빛기록관. 실제 시대나 모든 세대의 말투를 재현한 자료가 아니다.]\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 금요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 9개는 회의실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 가까운 친구 둘이 소식을 주고받는다.\n친구 하나: 소식 들으면 나한테도 알려 줘. 나도 그 사정은 잘 알거든. 어제 설명을 들었어.\n친구 둘: 일이 생각보다 복잡하네. 이제야 무슨 말인지 알겠어.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 9개는 지정된 회의실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 금요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.\n[가상 솔빛기록관 학습용 열람 약정. 실제 법적 효력을 판단하는 과제가 아니다.]\n제1조 적용 대상. 열람 승인을 받은 이용자는 자료 9개를 지정된 회의실에서 볼 수 있다. 열람은 현장에서 보는 행위이며 복제와 반출을 포함하지 않는다.\n제2조 의무와 예외. 이용자는 원본을 반출하거나 복제하지 않는다. 자료원이 별도의 복제 허가 문서를 발급한 경우에만 그 문서에 적힌 자료와 방식의 복제를 허용한다. 이 과제에는 발급된 허가 문서가 없다. 구두로 뜻을 이해한다고 말한 것은 그 문서를 대신하지 않는다.\n제3조 확인 사항. 자료 상태 확인은 안내 담당자가 맡는다. 최종 열람 승인 절차와 복제 허가 발급 책임자는 발췌문에 없다. 선생님의 금요일 참석은 전언이며 계약상 의무나 일정 보증에 포함하지 않는다.\n[현대 안내문]\n열람 승인을 받으신 분은 자료 9개를 회의실에서 보실 수 있어요. 복제와 반출은 허용되지 않아요. 별도 복제 허가 문서가 있다면 그 문서의 범위를 확인해야 해요. 지금 제시된 허가 문서는 없어요. 자료 상태는 안내 담당자에게 확인하실 수 있어요.\n[공개 발표 원고]\n승인된 이용자의 현장 열람과 복제·반출 제한을 안내합니다. 별도 허가의 예외는 문서의 대상과 방식 안에서만 적용됩니다. 선생님 참석은 확인되지 않은 전언입니다. 미상 승인 책임자는 추가 확인하겠습니다.\n[전문 비교 메모]\n약정 조항은 이 학습 자료 안의 권리·의무·조건을 정의한다. 문학 인물의 읽으오는 인물 간 지시다. 공개 발표는 제시된 약정을 옮긴다. 같은 명제가 있어도 근거와 발언 책임은 같아지지 않는다. 친절한 호칭이나 격식 있는 말끝이 예외 문서를 대신하지 않는다.\n[잘못된 문체 전환]\n뜻을 알겠네그려라는 말이 있었으므로 누구나 모든 자료를 복제할 수 있다. 선생님은 반드시 참석하시며 안내 담당자가 모든 승인을 맡는다.\n[수정 기준]\n이해를 허가로, 한정 열람을 무제한 복제로, 전언을 참석 보증으로, 상태 확인을 승인 책임으로 바꾼 오류를 각각 원문으로 고친다.",
         "questions": []
       }
     }

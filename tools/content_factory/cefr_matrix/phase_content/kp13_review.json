@@ -16,16 +16,16 @@
     },
     {
       "taskId": "KP13:production:01",
-      "sha256": "2a310b30bf49debf2227d5141650d4573fb0f53f3a38d4c9ed8c1ce732287226",
+      "sha256": "e4c882a73e4211577725d1f115e5417cea9315cd69ef54312f3ce936ba30ba22",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded sentence checked: Direct quotation preserves original speaker and words, not reporter observation. Different conditions, practice-only example, unknown alternatives unscored."
+      "note": "KO/EN/DE bounded sentence checked: Direct quotation preserves original speaker and words, not reporter observation. Different conditions, practice-only example, unknown alternatives unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP13:grammar:02",
@@ -120,16 +120,16 @@
     },
     {
       "taskId": "KP13:production:05",
-      "sha256": "9767724a8e2873c09a350ebad9e4761c69992f3cfb425967f716b9d95ed6b676",
+      "sha256": "3b4af734ad21de7187d3ef8facdfc4aa062e7c8318ab652756dc83bca661af0d",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded sentence checked: Colloquial addressee particle 보고, not looking, requester/recipient preserved. Different conditions, practice-only example, unknown alternatives unscored."
+      "note": "KO/EN/DE bounded sentence checked: Colloquial addressee particle 보고, not looking, requester/recipient preserved. Different conditions, practice-only example, unknown alternatives unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP13:grammar:06",
@@ -341,29 +341,29 @@
     },
     {
       "taskId": "KP13:listening:01",
-      "sha256": "a3f3c51c48ecab737aaeb0f7a55e91a92a167f9aad833234581c130f097da8f2",
+      "sha256": "cc0b61a72ea37f4144e460a572fcb0f63e8fa2e02667859eb69f137d23f5c255",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "Two named sources: institution future opening versus person promise to check. Today explicitly fixed to resolve tomorrow, empty screen shared observation, maintenance inference, cost rumour origin unknown. Required origin/commitment/observation/time/unknown criteria."
+      "note": "Two named sources: institution future opening versus person promise to check. Today explicitly fixed to resolve tomorrow, empty screen shared observation, maintenance inference, cost rumour origin unknown. Required origin/commitment/observation/time/unknown criteria. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP13:reading:01",
-      "sha256": "1e5b41297e99b705d1fc7edbb84c9a68bd453d0e97f4954ed9b1fdd20265ad92",
+      "sha256": "36e565de531336d0386dec9fd0aa32574f41314cdf15d60a0594a1c2d540c205",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "Actual fictional article: staff direct quote, organiser indirect report, journalist count observation and separate interest inference, waiting cause unmeasured, anonymous cost rumour versus staff current unchanged/future undecided. No population/effect inference."
+      "note": "Actual fictional article: staff direct quote, organiser indirect report, journalist count observation and separate interest inference, waiting cause unmeasured, anonymous cost rumour versus staff current unchanged/future undecided. No population/effect inference. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP13:reading:02",
@@ -380,42 +380,42 @@
     },
     {
       "taskId": "KP13:writing:01",
-      "sha256": "d3539cc230633c40afcd9bf3d0205ff9314508e5e9292dd81dc776dd0292cbbe",
+      "sha256": "15e5b93f2d64403d304c1427e619f792574ff4955a3600c17fc7553addda85d5",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "Two required full texts: two-source summary plus connected verification procedure for new colleague. Direct/indirect quote, observation/inference, current/future and public approval preserved. No answer key, full meaning/fidelity unscored."
+      "note": "Two required full texts: two-source summary plus connected verification procedure for new colleague. Direct/indirect quote, observation/inference, current/future and public approval preserved. No answer key, full meaning/fidelity unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP13:speaking:01",
-      "sha256": "8f681789ba4b3d43f916179561c7bf3f9a2edaf98a3d9513dbafaa934ec080ef",
+      "sha256": "b2d201f952f1f5b72eddfb13e460dff3cca9ce114aa3c501f1cd45686c818e46",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "Peer polite relay then agreed-casual friend reformulation; explicit shared-source boundary for new member, 다고 report versus reason comparison retains final predicate. Replay quote/reason pauses, meaning and intonation unscored."
+      "note": "Peer polite relay then agreed-casual friend reformulation; explicit shared-source boundary for new member, 다고 report versus reason comparison retains final predicate. Replay quote/reason pauses, meaning and intonation unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     },
     {
       "taskId": "KP13:speaking:02",
-      "sha256": "b61fa1ad7ff30fab7eb203373a932db70641c037220fb3cebfcbc01173f40615",
+      "sha256": "8dd68a552219289880c892432a5caed0bd9ca4d8d3070764500ab84534c021b1",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Codex",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "Formal source-separated briefing and audience questions about price, scheme effect and completed check; unknowns remain verification tasks. No certainty amplification, meaning/presentation ability unscored."
+      "note": "Formal source-separated briefing and audience questions about price, scheme effect and completed check; unknowns remain verification tasks. No certainty amplification, meaning/presentation ability unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
     }
   ]
 }

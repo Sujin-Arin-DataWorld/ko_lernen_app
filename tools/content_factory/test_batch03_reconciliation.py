@@ -7,6 +7,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import relevel_ledger
+import course_content_revisions
 import validate_promoted_batch as promoted
 import smalltalk_editorial_revisions as editorial
 
@@ -28,6 +29,7 @@ class Batch03ReconciliationTest(unittest.TestCase):
     def test_six_row_receipts_match_actual_and_normalized_content_exactly(self):
         self.assertEqual(6, len(self.receipt["rows"]))
         revisions = promoted._copy_revisions(root=ROOT, manifest_path=MANIFEST)
+        course_revisions = course_content_revisions.read(ROOT)
         for item in self.receipt["rows"]:
             kind, ident = item["kind"], item["id"]
             with self.subTest(id=ident):
@@ -40,6 +42,8 @@ class Batch03ReconciliationTest(unittest.TestCase):
                     current = promoted._json(ROOT / "assets/data/smalltalk.json")["phrases"]
                 draft = next(r for r in drafts if r["id"] == ident)
                 live = next(r for r in current if r["id"] == ident)
+                if kind == "grammar":
+                    live = course_content_revisions.predecessor(kind, live, course_revisions)
                 normalized = promoted._relevel_normalized_live(kind, ident, live, draft, self.levels)
                 self.assertEqual(item["beforeSha256"], promoted._fingerprint(draft))
                 entry = editorial.revisions().get(ident) if kind == "smalltalk" else None

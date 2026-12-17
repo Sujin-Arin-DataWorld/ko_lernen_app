@@ -54,12 +54,12 @@ def kp14():
       'Separate inclusion and exclusion rules, the speaker’s role and the collection method. Preserve comparison bases and denominators; co-varying numbers do not establish cause and effect. Leave room to respond to requests.',
       'Trenne Ein- und Ausschlusskriterien, Rolle der erklärenden Person und Erhebungsmethode. Erhalte Vergleichsmaßstab und Bezugsmenge; gemeinsame Veränderungen beweisen keine Ursache und Wirkung. Lasse bei Bitten Raum für eine Antwort.')
     def lecture(place,first,second):
-        return packet(f'가상 자료 설명입니다. 저는 {place}의 조사 담당자로서 표의 기준을 설명하겠습니다. 여기서 참여란 설문 제출을 뜻하며, 단순 방문은 포함하지 않습니다. 설문으로써 의견을 모았고 이름은 받지 않았습니다. 지난 조사에서는 {first}명, 이번에는 {second}명이 응답했습니다. 전체 방문자 수는 기록하지 않아 응답률은 계산할 수 없습니다. 표 안에서는 이용 시간이 길수록 만족 점수가 높았지만, 다른 조건은 통제하지 않았으므로 이용 시간이 만족의 원인이라고 확정할 수 없습니다. 같은 날 새 안내판을 설치했다는 사실은 별도의 사건입니다. 앞에서 설명했듯이 숫자를 비교할 때 정의가 같은지 먼저 확인해야 합니다. 다음에는 방문자 수를 따로 셀 수 있는지 검토해 주시겠습니까? 지금 실행을 확정해 달라는 요청은 아닙니다.',[
+        return packet(f'가상 자료 설명입니다. 저는 {place}의 조사 담당자로서 표의 기준을 설명하겠습니다. 여기서 참여란 설문 제출을 뜻하며, 단순 방문은 포함하지 않습니다. 설문으로써 의견을 모았고 이름은 받지 않았습니다. 지난 조사에서는 {first} 명, 이번에는 {second} 명이 응답했습니다. 전체 방문자 수는 기록하지 않아 응답률은 계산할 수 없습니다. 표 안에서는 이용 시간이 길수록 만족 점수가 높았지만, 다른 조건은 통제하지 않았으므로 이용 시간이 만족의 원인이라고 확정할 수 없습니다. 같은 날 새 안내판을 설치했다는 사실은 별도의 사건입니다. 앞에서 설명했듯이 숫자를 비교할 때 정의가 같은지 먼저 확인해야 합니다. 다음에는 방문자 수를 따로 셀 수 있는지 검토해 주시겠습니까? 지금 실행을 확정해 달라는 요청은 아닙니다.',[
           choice('definition',loc('참여에 포함되는 것은?', 'What counts as participation?', 'Was zählt als Teilnahme?'),['설문 제출','설문을 내지 않은 단순 방문'],h),
           choice('role',loc('으로서가 표시한 것은?', 'What does 으로서 mark?', 'Was kennzeichnet 으로서?'),['조사 담당자의 자격','설문이라는 수집 수단'],h),
           choice('means',loc('의견 수집 수단은?', 'How were opinions collected?', 'Wie wurden Meinungen erhoben?'),['설문','담당자라는 직책'],h),
           choice('denominator',loc('응답률을 구할 수 없는 이유는?', 'Why can no response rate be calculated?', 'Warum lässt sich keine Antwortquote berechnen?'),['전체 방문자 수 미기록','이번 응답자 수가 전혀 없음'],h),
-          choice('relation',loc('정도 간 변화 관계로 제시한 것은?', 'Which statement describes co-variation?', 'Welche Aussage beschreibt einen Zusammenhang zwischen Ausprägungen?'),['이용 시간이 길수록 만족 점수가 높음','같은 날 안내판이 설치됨'],h),
+          choice('relation',loc('표에서 이용 시간과 만족 점수는 어떤 관계였나요?', 'What relationship did the table show between time spent and satisfaction scores?', 'Welchen Zusammenhang zeigte die Tabelle zwischen Nutzungsdauer und Zufriedenheitswerten?'),['이용 시간이 길수록 만족 점수가 높음','같은 날 안내판이 설치됨'],h),
           choice('causal',loc('인과 판단의 한계는?', 'What limits the causal claim?', 'Was begrenzt eine kausale Aussage?'),['다른 조건을 통제하지 않음','모든 다른 조건을 통제한 실험임'],h),
           choice('request',loc('마지막 요청의 범위는?', 'What is the scope of the final request?', 'Worauf bezieht sich die letzte Bitte?'),['방문자 수 집계 가능성 검토','즉시 집계 시행 확정'],h),
         ],'audio')

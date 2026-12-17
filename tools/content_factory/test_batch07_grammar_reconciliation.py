@@ -97,10 +97,12 @@ class Batch07GrammarReconciliationTest(unittest.TestCase):
         _, drafts = promoted._csv(ROOT / artifact["draft"])
         drafts = {row["id"]: row for row in drafts}
         revisions = promoted._copy_revisions(root=ROOT, manifest_path=MANIFEST)
+        entries = promoted.course_content_revisions.read(ROOT)
         for item in receipt["rows"]:
             ident = item["id"]
             with self.subTest(id=ident):
-                draft, live = drafts[ident], self.live[ident]
+                draft = drafts[ident]
+                live = promoted.course_content_revisions.predecessor("grammar", self.live[ident], entries)
                 compared = promoted._relevel_normalized_live("grammar", ident, live, draft, levels)
                 self.assertEqual(item["beforeSha256"], promoted._fingerprint(draft))
                 self.assertEqual(item["actualAfterSha256"], promoted._fingerprint(live))
@@ -117,7 +119,8 @@ class Batch07GrammarReconciliationTest(unittest.TestCase):
                     )
         extra = receipt["relatedCorrections"]
         self.assertEqual(["grammar_b1_honorific_si"], [r["id"] for r in extra])
-        self.assertEqual(extra[0]["actualAfterSha256"], promoted._fingerprint(self.live[extra[0]["id"]]))
+        self.assertEqual(extra[0]["actualAfterSha256"], promoted._fingerprint(
+            promoted.course_content_revisions.predecessor("grammar", self.live[extra[0]["id"]], entries)))
         self.assertIsNone(extra[0]["manifest"])
 
     def test_frozen_files_and_human_gates_remain_unchanged(self):

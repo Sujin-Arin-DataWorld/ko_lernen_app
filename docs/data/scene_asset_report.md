@@ -57,12 +57,12 @@ SHA-256 바이트를 요구하며 런타임 폴백으로 사용한다.
 
 ## 생성 근거 SHA-256
 
-- `assets/data/scenarios_a1.json`: `351eee5408943d0581a5aa5177727d8586b99c919cd8e120ac821830682b6032`
-- `assets/data/scenarios_a2.json`: `4634e61e50145a67096a8c2b7dbaac5a21f29e6712baebd6a30e0bb48005654a`
-- `assets/data/scenarios_b1.json`: `58709da3606418eb292ec8a8dc7d4d871b3385e723a02502655f07a980012d1c`
-- `assets/data/scenarios_b2.json`: `1a9246bc9b20d3712ca5faa27003d49fa6e153eb216ca2b3f9ad8041d5feb44b`
-- `assets/data/scenarios_c1.json`: `a77ac95283cec6d5837371bded2b68c7c38c76133a9d2c2ca824b2494b7783b6`
-- `assets/data/scenarios_c2.json`: `2720956038673c9adea993515e0105db541e5e5bdf31799fd8efdd4e5ab62b6c`
+- `assets/data/scenarios_a1.json`: `c7c63887283a279dae2e03138d2def1ec2479703b07e0a53940a6951bf687ef4`
+- `assets/data/scenarios_a2.json`: `17ea89b0bb6cecb0bdd05c4d9635fb373a7279e66643dba0cc2901e4f8b635a1`
+- `assets/data/scenarios_b1.json`: `5a702d3ecad63e621b9b7f9a31dd2293b3b9218fed1a382f0e3cbb69166fa179`
+- `assets/data/scenarios_b2.json`: `c335103016c1908466001e21c8a0b5ce9fac037d4be239c1fdf61dba989465f8`
+- `assets/data/scenarios_c1.json`: `ae24127137120c56f16e8ed0dd517b1601e1ec7b38964f77209b0fb9a94cce15`
+- `assets/data/scenarios_c2.json`: `f55ee7069344f4d883654fa6c78aba4f239644baa5487deebcaf8142edc544aa`
 - `docs/data/scene_category_poster_lock.json`: `1036664f6008281cfcd8f969cad46953c0ed291e5047b1ad48a02555ec1432db`
 - `lib/services/scene_asset_resolver.dart`: `7f5a940853c25aaf4fbb81e8ccb7c1fcd951ea1570559c658b61d9e77aa185be`
 
