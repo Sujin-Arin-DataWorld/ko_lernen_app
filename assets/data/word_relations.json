@@ -4383,9 +4383,9 @@
           "ko": "만날 곳을 정하다",
           "de": "einen Treffpunkt festlegen",
           "en": "choose a meeting place",
-          "exampleKo": "카톡으로 만날 곳을 정했어요. 역 앞이에요.",
-          "exampleDe": "Wir haben per KakaoTalk einen Treffpunkt ausgemacht: vor dem Bahnhof.",
-          "exampleEn": "We picked a place to meet over KakaoTalk: in front of the station."
+          "exampleKo": "카톡으로 만날 곳을 정했어요. 역 앞에서 만나요.",
+          "exampleDe": "Wir haben über KakaoTalk ausgemacht, wo wir uns treffen: vor dem Bahnhof.",
+          "exampleEn": "We picked a meeting spot on KakaoTalk. We're meeting in front of the station."
         }
       ]
     },
@@ -5078,13 +5078,13 @@
           "nuanceDe": "Du schaust dir den Beleg an, etwa um den Betrag zu prüfen. Ob du ihn auf Papier oder auf dem Handy liest, spielt dabei keine Rolle.",
           "nuanceEn": "You look over the receipt, for example to check the total. It can be on paper or on your phone.",
           "vocabId": "",
-          "quizSenseDe": "Nach dem Bezahlen kontrollierst du den Betrag auf dem Beleg.",
-          "quizSenseEn": "After paying, you check the amount on the receipt.",
           "quizDistractorsKo": [
             "주소가 맞는지 보다",
             "어머니께 전화하다",
             "값을 치르다"
-          ]
+          ],
+          "quizSenseDe": "Nach dem Bezahlen kontrollierst du den Betrag auf dem Beleg.",
+          "quizSenseEn": "After paying, you check the amount on the receipt."
         }
       ],
       "antonyms": [],
@@ -5120,15 +5120,15 @@
           "ko": "차례",
           "de": "der eigene Platz in der Reihenfolge / die Reihe",
           "en": "one's turn",
-          "quizSenseDe": "Du wartest in einer Schlange und fragst, wann du drankommst.",
-          "quizSenseEn": "You are waiting in line and ask when it will be your turn.",
+          "nuanceDe": "In der Warteschlange fragst du mit 제 차례예요?, ob du an der Reihe bist. 순서 kann auch die Reihenfolge aller Wartenden meinen.",
+          "nuanceEn": "In a queue, 제 차례예요? asks whether it is your turn. 순서 can also mean the order of everyone in the queue.",
           "quizDistractorsKo": [
             "시간",
             "상황",
             "도착 시각"
           ],
-          "nuanceDe": "In der Warteschlange fragst du mit 제 차례예요?, ob du an der Reihe bist. 순서 kann auch die Reihenfolge aller Wartenden meinen.",
-          "nuanceEn": "In a queue, 제 차례예요? asks whether it is your turn. 순서 can also mean the order of everyone in the queue."
+          "quizSenseDe": "Du wartest in einer Schlange und fragst, wann du drankommst.",
+          "quizSenseEn": "You are waiting in line and ask when it will be your turn."
         }
       ],
       "antonyms": [],

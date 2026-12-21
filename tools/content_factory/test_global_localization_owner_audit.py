@@ -51,11 +51,11 @@ class GlobalLocalizationOwnerAuditTest(unittest.TestCase):
             if key.startswith("example_anchor:explicit_")
         }
         # The frozen example corpus may add or retire reviewed anchor receipts.
-        # 2026-12-17 naturalness review: most rewritten examples now contain
-        # their headword surface, so fewer explicit receipts are in use.
-        self.assertEqual(sum(explicit.values()), 39)
-        self.assertEqual(explicit["example_anchor:explicit_inflected_surface"], 31)
-        self.assertEqual(explicit["example_anchor:explicit_multiword_realization"], 7)
+        # 2026-12-21 owner-final wording (Jin): spaced or inflected headword
+        # forms such as 손님용 슬리퍼 and 입금이 확인되면 carry reviewed receipts.
+        self.assertEqual(sum(explicit.values()), 73)
+        self.assertEqual(explicit["example_anchor:explicit_inflected_surface"], 39)
+        self.assertEqual(explicit["example_anchor:explicit_multiword_realization"], 33)
         self.assertEqual(explicit["example_anchor:explicit_semantic_concept_example"], 1)
 
     def test_length_ratio_direct_ko_queue_is_fully_reviewed(self) -> None:

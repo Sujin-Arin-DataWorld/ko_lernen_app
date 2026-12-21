@@ -1559,7 +1559,7 @@
       "decision": "keep_current",
       "category": "b2_media_literacy",
       "reviewedAt": "2026-12-02",
-      "reviewedExampleKo": "인용된 수치가 맞는지 기사 내용을 원문과 대조했다.",
+      "reviewedExampleKo": "기사에 인용된 수치가 정확한지 원문과 대조했다.",
       "source": "docs/data/naturalness_v2/W1_B2_final.csv",
       "reason": "기사에 인용된 수치와 원문을 대조해 정확성을 확인하는 한 가지 행동을 연습한다. 복수 관점의 논거 평가나 담화 재구성은 요구하지 않는다. 원문과 대조하다의 합성 추정치는 C2다."
     },

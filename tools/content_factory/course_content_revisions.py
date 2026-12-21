@@ -11,7 +11,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[2]
 LEDGER_PATH = Path("tools/content_factory/review/course_content_revisions_20261203.json")
 BASE_COMMIT = "1c164b3c26b349b3f36241db75fab43daaf1a5e6"
-LEDGER_SHA256 = "8cb5c53e8184984f516c7a367fdb801a77e842bc85b06547ace33d5f4b35f518"
+LEDGER_SHA256 = "84f84ac49c09f89440ed811927d3b3a936dbdebbe6846df573c6bc9094b762a7"
 
 
 def fingerprint(value: Any) -> str:

@@ -41,7 +41,14 @@
         "vocab_b2_0156#example",
         "vocab_a1_0097#example",
         "vocab_a1_0111#example",
-        "vocab_b2_0188#example"
+        "vocab_b2_0188#example",
+        "vocab_a1_0209#example",
+        "vocab_b1_0167#example",
+        "vocab_a2_0371#example",
+        "vocab_a2_0383#example",
+        "vocab_a2_0428#example",
+        "vocab_a2_0443#example",
+        "vocab_a2_0447#example"
       ]
     },
     "multiword_realization": {
@@ -72,7 +79,29 @@
         "vocab_b2_0474#example",
         "vocab_b2_0477#example",
         "vocab_a1_0422#example",
-        "vocab_b2_0462#example"
+        "vocab_b2_0462#example",
+        "vocab_b2_0304#example",
+        "vocab_c2_0029#example",
+        "vocab_a1_0298#example",
+        "vocab_a2_0354#example",
+        "vocab_a2_0360#example",
+        "vocab_b1_0280#example",
+        "vocab_b1_0305#example",
+        "vocab_b1_0312#example",
+        "vocab_b1_0342#example",
+        "vocab_b1_0351#example",
+        "vocab_c2_0061#example",
+        "vocab_a1_0337#example",
+        "vocab_a2_0387#example",
+        "vocab_a2_0416#example",
+        "vocab_b1_0414#example",
+        "vocab_b1_0443#example",
+        "vocab_b2_0558#example",
+        "vocab_b2_0559#example",
+        "vocab_c1_0090#example",
+        "vocab_c1_0099#example",
+        "vocab_c2_0100#example",
+        "vocab_c2_0233#example"
       ]
     },
     "semantic_concept_example": {
