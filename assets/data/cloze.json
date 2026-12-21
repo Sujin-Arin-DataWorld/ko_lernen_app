@@ -31606,15 +31606,15 @@
     {
       "id": "cloze_a1_0534",
       "level": "a1",
-      "sentenceKo": "드디어 콘서트 ＿＿＿ 예매에 성공했어요!",
-      "answer": "표",
+      "sentenceKo": "드디어 ＿＿＿ 예매에 성공했어요!",
+      "answer": "콘서트 표",
       "fullKo": "드디어 콘서트 표 예매에 성공했어요!",
       "de": "Ich habe es endlich geschafft, Konzertkarten zu ergattern!",
       "en": "I finally managed to book concert tickets!",
       "distractors": [
-        "포스터",
-        "일정표",
-        "안내 책자"
+        "콘서트 우산",
+        "콘서트 의자",
+        "콘서트 냉장고"
       ],
       "topic": "Freizeit",
       "sourceVocabId": "vocab_a1_0600",
