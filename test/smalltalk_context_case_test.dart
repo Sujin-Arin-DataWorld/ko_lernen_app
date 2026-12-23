@@ -5,19 +5,32 @@ import 'package:ko_lernen_app/models/scenario_character.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   test(
-    'ten complete triads have two cases per action and a genuine transfer',
+    'complete triads cover every action and level with a genuine transfer',
     () async {
       final cases = await SmalltalkContextCatalog.load();
-      expect(cases.length, 10);
-      expect(cases.map((c) => c.id).toSet().length, 10);
+      // 10 action cases + 13 register cases (2026-12-23: same message by politeness level).
+      expect(cases.length, 23);
+      expect(cases.map((c) => c.id).toSet().length, 23);
       for (final topic in [
         'invite',
         'request',
         'refuse',
         'apologize',
         'repair',
+        'report',
+        'suggest',
+        'reassure',
       ]) {
-        expect(cases.where((c) => c.topic == topic).length, 2);
+        expect(
+          cases.where((c) => c.topic == topic).length,
+          greaterThanOrEqualTo(2),
+        );
+      }
+      for (final level in ['a1', 'a2', 'b1', 'b2', 'c1', 'c2']) {
+        expect(
+          cases.where((c) => c.level == level).length,
+          greaterThanOrEqualTo(3),
+        );
       }
       for (final c in cases) {
         expect(c.base.context.ko, isNot(c.transfer.context.ko));
