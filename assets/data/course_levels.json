@@ -2106,7 +2106,7 @@
             },
             {
               "labelKo": "핵심 표현",
-              "textKo": "이 치마가 예쁘지만 좀 비싸요. / 저 바지보다 이 바지가 더 커요. / 동생에게 티셔츠를 선물했어요. / 친구한테 모자를 줬어요."
+              "textKo": "이 치마는 예쁘지만 좀 비싸요. / 저 바지보다 이 바지가 더 커요. / 동생에게 티셔츠를 선물했어요. / 친구한테 모자를 줬어요."
             },
             {
               "labelKo": "핵심 어휘",
@@ -2526,7 +2526,7 @@
               "de": "Stell die beiden Personen auf dem Familienfoto vor. Sag, wie sie mit dir verwandt sind und wo sie gerade was machen. Verwende für die Großmutter die passende koreanische Höflichkeitsform.",
               "en": "Introduce the two people in the family photo. Say how each person is related to you, where they are, and what they’re doing. Use an appropriate Korean honorific for your grandmother."
             },
-            "sampleAnswerKo": "제 할머니하고 남동생이에요. 할머니께서는 집에서 책을 읽으세요. 남동생은 학교에서 한국어를 공부해요.",
+            "sampleAnswerKo": "저희 할머니하고 남동생이에요. 할머니께서는 집에서 책을 읽으세요. 남동생은 학교에서 한국어를 공부해요.",
             "criteriaKo": [
               "할머니와 남동생을 가족 호칭으로 구별한다.",
               "할머니의 집·독서와 남동생의 학교·한국어 공부를 각각 전달한다.",
@@ -3413,11 +3413,11 @@
                 "de": "Ihr möchtet heute zu zweit um sechs essen. Ein Tisch ohne Fensterplatz ist auch in Ordnung. Bitte am Telefon um eine Reservierung und frag nach, ob der Tisch für zwei ist.",
                 "en": "You’re calling to reserve a table for two at six today. You don’t need a window seat. Ask for the reservation and confirm that the table is for two."
               },
-              "sampleAnswerKo": "오늘 여섯 시에 두 명 예약해도 돼요?",
+              "sampleAnswerKo": "오늘 여섯 시에 두 명 예약할 수 있어요?",
               "feedback": {
-                "ko": "‘오늘 여섯 시에 두 명 예약해도 돼요?’처럼 한 문장으로 두 가지를 함께 물어도 돼요.",
-                "de": "오늘 여섯 시에 두 명 예약해도 돼요? klärt die Reservierung für sechs Uhr und die Personenzahl in einem Satz.",
-                "en": "오늘 여섯 시에 두 명 예약해도 돼요? checks the booking for six and the party size in one question."
+                "ko": "‘오늘 여섯 시에 두 명 예약할 수 있어요?’처럼 한 문장으로 두 가지를 함께 물어도 돼요.",
+                "de": "오늘 여섯 시에 두 명 예약할 수 있어요? klärt die Reservierung für sechs Uhr und die Personenzahl in einem Satz.",
+                "en": "오늘 여섯 시에 두 명 예약할 수 있어요? checks the booking for six and the party size in one question."
               },
               "sourceAudioTurns": [
                 0
@@ -3497,7 +3497,7 @@
           {
             "id": "L03.G03",
             "skill": "speaking",
-            "sourceKo": "예약 전화 · 손님 카드\n토요일 저녁　3명 · 창가 희망\n직원(첫 질문): 여보세요. 몇 시에 오세요?\n직원(손님 답변 후): 여섯 시에는 창가가 없어요. 일곱 시는 어때요?",
+            "sourceKo": "예약 전화 · 손님 카드\n토요일 저녁　3명 · 창가 희망\n직원(첫 질문): 여보세요. 몇 시에 오세요?\n직원(손님 답변 후): 여섯 시에는 창가 자리가 없어요. 일곱 시는 어떠세요?",
             "prompt": {
               "ko": "손님 역할로 토요일 저녁 여섯 시에 세 사람이 앉을 창가 자리를 부탁하세요. 직원의 두 번째 말을 들은 뒤, 일곱 시로 바꾸고 창가 자리인지 확인하세요.",
               "de": "Bitte am Telefon um einen Fenstertisch für drei am Samstagabend um sechs. Geh dann auf den Vorschlag mit sieben Uhr ein und frag nach, ob ihr am Fenster sitzt.",
@@ -5088,7 +5088,7 @@
             "vocab_a2_0134",
             "vocab_b1_0213"
           ],
-          "missionSourceKo": "마리아가 룸메이트에게 남긴 메모\n아린아, 설거지는 해 놨어. 세탁기는 아직 돌아가고 있어. 빨래가 다 되면 마당에 좀 널어 줄래? 저녁엔 내가 쓰레기를 버릴게.",
+          "missionSourceKo": "마리아가 룸메이트에게 남긴 메모\n아린아, 설거지는 해 놨어. 세탁기는 아직 돌아가고 있어. 빨래가 다 되면 베란다에 좀 널어 줄래? 저녁엔 내가 쓰레기를 버릴게.",
           "missionChecks": {
             "comprehension": {
               "status": "manuscript",
@@ -5098,7 +5098,7 @@
                 "de": "Was soll Arin wann erledigen? Was übernimmt Maria am Abend?",
                 "en": "What does Arin need to do, and when? What will Maria do in the evening?"
               },
-              "sampleAnswerKo": "세탁기가 멈추면 빨래를 마당에 널면 돼요. 저녁에 쓰레기를 버리는 건 마리아가 해요.",
+              "sampleAnswerKo": "세탁기가 멈추면 빨래를 베란다에 널면 돼요. 저녁에 쓰레기를 버리는 건 마리아가 해요.",
               "feedback": {
                 "ko": "세탁기가 아직 돌아가고 있어요. 빨래가 다 되면 아린이 널고, 저녁에는 마리아가 쓰레기를 버려요.",
                 "de": "Die Maschine läuft noch. Arin hängt die Wäsche nach dem Waschen auf. Maria bringt abends den Müll raus.",
@@ -5113,7 +5113,7 @@
                 "de": "Schreib als Arin eine Nachricht an Maria. Sag ihr, wo du am Nachmittag die Wäsche aufgehängt hast, und bitte sie, eine andere Sache im Haushalt zu erledigen.",
                 "en": "Write Maria a note as Arin. Tell her where you hung the laundry that afternoon and ask her to take care of another household chore."
               },
-              "sampleAnswerKo": "마리아, 빨래는 마당에 널어 뒀어. 저녁에 화분에 물 좀 줄래?",
+              "sampleAnswerKo": "마리아, 빨래는 베란다에 널어 뒀어. 저녁에 화분에 물 좀 줄래?",
               "feedback": {
                 "ko": "한 일은 ‘-어 뒀어’나 ‘-어 놨어’로 장소와 함께 알려 줘요. 새로 부탁하는 일은 상대가 알아듣게 따로 말해요.",
                 "de": "Nenne den Ort und beschreibe mit -어 뒀어 oder -어 놨어, was du erledigt hast. Formuliere die neue Bitte separat.",
@@ -5134,7 +5134,7 @@
               "roleKo": "핵심",
               "assessmentUseKo": "보충",
               "guideKo": "빨래를 넌 곳을 알린 뒤 자유롭게 고를 집안일 가운데 하나다. 다른 부탁도 가능하다.",
-              "exampleKo": "빨래는 마당에 널어 뒀어. 오는 길에 우유 좀 사다 줄래?"
+              "exampleKo": "빨래는 베란다에 널어 뒀어. 오는 길에 우유 좀 사다 줄래?"
             },
             {
               "word": "음식물 쓰레기",
@@ -5147,7 +5147,7 @@
               "word": "건조대",
               "roleKo": "확장",
               "assessmentUseKo": "보충",
-              "guideKo": "빨래를 어디에 널었는지 알리면 된다. 마당에 널었다는 답에 도구 이름을 덧붙일 필요는 없다.",
+              "guideKo": "빨래를 어디에 널었는지 알리면 된다. 베란다에 널었다는 답에 도구 이름을 덧붙일 필요는 없다.",
               "exampleKo": "젖은 옷을 펼쳐 걸어 말리는 데 쓰는 틀."
             }
           ]
@@ -8379,7 +8379,7 @@
             },
             {
               "labelKo": "핵심 표현",
-              "textKo": "옛날에 비하여 생활이 훨씬 편리해졌습니다. / 녹음과 비교해 보니 사람 이름을 잘못 적은 듯합니다. / 처음 써 본 기기치고는 사용법이 쉬웠어요. / 이 앱은 쓸수록 좋은 것 같아요."
+              "textKo": "예전에 비하여 휴대폰으로 할 수 있는 일이 훨씬 많아졌습니다. / 녹음과 비교해 보니 사람 이름을 잘못 적은 듯합니다. / 처음 써 본 기기치고는 사용법이 쉬웠어요. / 이 앱은 쓸수록 좋은 것 같아요."
             },
             {
               "labelKo": "핵심 어휘",

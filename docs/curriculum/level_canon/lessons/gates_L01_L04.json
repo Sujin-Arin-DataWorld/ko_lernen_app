@@ -312,7 +312,7 @@
           "de": "Stell die beiden Personen auf dem Familienfoto vor. Sag, wie sie mit dir verwandt sind und wo sie gerade was machen. Verwende für die Großmutter die passende koreanische Höflichkeitsform.",
           "en": "Introduce the two people in the family photo. Say how each person is related to you, where they are, and what they’re doing. Use an appropriate Korean honorific for your grandmother."
         },
-        "sampleAnswerKo": "제 할머니하고 남동생이에요. 할머니께서는 집에서 책을 읽으세요. 남동생은 학교에서 한국어를 공부해요.",
+        "sampleAnswerKo": "저희 할머니하고 남동생이에요. 할머니께서는 집에서 책을 읽으세요. 남동생은 학교에서 한국어를 공부해요.",
         "criteriaKo": [
           "할머니와 남동생을 가족 호칭으로 구별한다.",
           "할머니의 집·독서와 남동생의 학교·한국어 공부를 각각 전달한다.",
@@ -439,7 +439,7 @@
       {
         "id": "L03.G03",
         "skill": "speaking",
-        "sourceKo": "예약 전화 · 손님 카드\n토요일 저녁　3명 · 창가 희망\n직원(첫 질문): 여보세요. 몇 시에 오세요?\n직원(손님 답변 후): 여섯 시에는 창가가 없어요. 일곱 시는 어때요?",
+        "sourceKo": "예약 전화 · 손님 카드\n토요일 저녁　3명 · 창가 희망\n직원(첫 질문): 여보세요. 몇 시에 오세요?\n직원(손님 답변 후): 여섯 시에는 창가 자리가 없어요. 일곱 시는 어떠세요?",
         "prompt": {
           "ko": "손님 역할로 토요일 저녁 여섯 시에 세 사람이 앉을 창가 자리를 부탁하세요. 직원의 두 번째 말을 들은 뒤, 일곱 시로 바꾸고 창가 자리인지 확인하세요.",
           "de": "Bitte am Telefon um einen Fenstertisch für drei am Samstagabend um sechs. Geh dann auf den Vorschlag mit sieben Uhr ein und frag nach, ob ihr am Fenster sitzt.",

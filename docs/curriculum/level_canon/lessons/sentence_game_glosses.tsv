@@ -14,7 +14,7 @@ L02.U02	취미가 뭐예요?	Was ist dein Hobby?	What’s your hobby?	취미가	
 L02.U03	가족이 몇 명이에요?	Wie viele Personen gehören zu deiner Familie?	How many people are in your family?	가족이	0	학생이	손님이
 L02.U04	토요일에 같이 영화 볼까요?	Wollen wir am Samstag zusammen einen Film schauen?	Shall we watch a movie together on Saturday?	토요일에	0	일요일에	금요일에
 L02.U05	오늘 날씨가 어때요?	Wie ist das Wetter heute?	What’s the weather like today?	오늘	0	내일	어제
-L02.U06	이 치마가 예쁘지만 좀 비싸요.	Der Rock ist hübsch, aber etwas teuer.	This skirt is pretty, but a little expensive.	비싸요	4	작아요	길어요
+L02.U06	이 치마는 예쁘지만 좀 비싸요.	Der Rock ist hübsch, aber etwas teuer.	This skirt is pretty, but a little expensive.	비싸요	4	작아요	길어요
 L02.U07	감기에 걸려서 학교에 못 갔어요.	Ich war erkältet und konnte deshalb nicht zur Schule gehen.	I had a cold, so I couldn’t go to school.	학교에	2	회사에	병원에
 L02.U08	안녕하십니까? 저는 크리스티안입니다.	Guten Tag, ich bin Christian.	Hello, I’m Christian.	크리스티안입니다	2	마리아입니다	현우입니다
 L03.U01	꽃이나 케이크는 어때요?	Wie wäre es mit Blumen oder einer Torte?	How about flowers or a cake?	케이크는	1	화분은	책은
@@ -57,7 +57,7 @@ L08.U02	자격증을 따 놓으면 도움이 될 거야.	Es wird dir helfen, wen
 L08.U03	태풍으로 인하여 산책로 일부가 물에 잠겼습니다.	Durch den Taifun stehen Teile des Spazierwegs unter Wasser.	Parts of the walking path have been flooded by the typhoon.	태풍으로	0	지진으로	폭설로
 L08.U04	설문을 맡은 사람으로서 제가 질문을 준비하겠습니다.	Da ich für die Umfrage zuständig bin, bereite ich die Fragen vor.	As the person in charge of the survey, I’ll prepare the questions.	준비하겠습니다	5	검토했습니다	전달했습니다
 L08.U05	앱을 다시 설치하고도 로그인이 안 돼요.	Auch nach der Neuinstallation der App kann ich mich nicht anmelden.	Even after reinstalling the app, I still can’t log in.	로그인이	3	검색이	결제가
-L08.U06	옛날에 비하여 생활이 훨씬 편리해졌습니다.	Das Leben ist im Vergleich zu früher viel bequemer geworden.	Life has become much more convenient than it used to be.	편리해졌습니다	4	복잡해졌습니다	불편해졌습니다
+L08.U06	예전에 비하여 휴대폰으로 할 수 있는 일이 훨씬 많아졌습니다.	Im Vergleich zu früher kann man heute viel mehr mit dem Handy erledigen.	Compared with the past, you can do far more with your phone now.	많아졌습니다	8	줄었습니다	어려워졌습니다
 L08.U07	누군가에게 도움이 되는 일을 하기로 했어요.	Ich habe beschlossen, etwas zu tun, das jemandem hilft.	I’ve decided to do something that helps someone.	하기로	4	미루기로	그만두기로
 L09.U01	설명회 설문에 따르면 응답자 스무 명 중 열두 명이 연봉보다 배울 기회를 우선했다.	Laut der Umfrage bei der Infoveranstaltung legten zwölf der zwanzig Befragten mehr Wert auf Lernmöglichkeiten als auf das Gehalt.	According to the survey at the information session, twelve of the twenty respondents gave learning opportunities priority over salary.	우선했다	12	뒤로했다	포기했다
 L09.U02	음, 어느 요일이 좋을지는 팀 나름이라고 생각합니다.	Hm, ich denke, welcher Wochentag am besten passt, hängt vom jeweiligen Team ab.	Well, I think the best day of the week depends on the team.	요일이	2	장소가	시간대가

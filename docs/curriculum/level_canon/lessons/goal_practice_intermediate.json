@@ -69,7 +69,7 @@
         "en": "Reply as the customer. Say what you’d like to do instead of exchanging the shirt. You’ve thrown away the original box, so ask how you can send it back."
       },
       "sourceKo": "고객: 셔츠가 작아서 한 치수 큰 걸로 바꾸고 싶어요. 사흘 전에 받았고 가격표도 달려 있어요.\n판매자: 큰 치수는 다 팔렸어요. 반품하시면 환불해 드릴 수 있어요. 셔츠가 들어 있던 상자가 아직 있나요?",
-      "modelKo": "그럼 반품하고 환불받고 싶어요. 받았을 때 상자는 버렸는데 다른 상자에 넣어 보내도 될까요?",
+      "modelKo": "그럼 반품하고 환불받을게요. 원래 상자는 버렸는데, 다른 상자에 넣어 보내도 될까요?",
       "feedback": {
         "ko": "큰 치수는 품절이에요. 환불을 원한다고 밝히고, 다른 포장으로 반품해도 되는지 판매자에게 확인하세요.",
         "de": "Die größere Größe ist ausverkauft. Bitte um Erstattung und kläre mit dem Händler, ob du das Hemd in einem anderen Karton zurückschicken kannst.",

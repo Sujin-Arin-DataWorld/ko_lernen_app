@@ -255,7 +255,7 @@
         "en": "Tell the staff member you’ve lost your bag and ask for help. Then listen to their follow-up question and answer it."
       },
       "sourceKo": "",
-      "modelKo": "가방을 잃어버렸는데 좀 도와주세요.\n검은색이에요. 입구 옆 의자에 두었어요.",
+      "modelKo": "가방을 잃어버렸는데 좀 도와주세요.\n검은색이에요. 입구 옆 의자에 뒀어요.",
       "feedback": {
         "ko": "처음에는 문제와 부탁, 두 번째에는 색과 장소가 들리면 돼요.",
         "de": "In der ersten Antwort müssen Problem und Bitte klar sein. In der zweiten geht es um Farbe und Ort.",

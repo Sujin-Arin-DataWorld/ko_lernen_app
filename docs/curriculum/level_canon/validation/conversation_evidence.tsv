@@ -4,8 +4,8 @@ L01.U07	a1_w10_eat	L01.U07.transfer	커피 한 잔하고 사과 주스 세 잔 �
 L01.U10	clarify_repeat	L01.U10.transfer	선생님, 천천히 다시 말해 주세요.	clarify_repeat/dialog/5	다시 말씀해 주세요.
 L01.U10	a1_w10_repeat	L01.U10.transfer	선생님, 천천히 다시 말해 주세요.	a1_w10_repeat/dialog/4	천천히 좀 말씀해 주세요.
 L03.U04	bunshik_tteokbokki	L03.U04.transfer	비빔밥 하나 주세요. 덜 맵게 해 주세요. / 반찬 좀 더 주세요.	bunshik_tteokbokki/dialog/5	그럼 안 매운 걸로 주세요.
-L03.U07	a2_w10_booking	L03.U07.transfer	오늘 여섯 시에 두 명 예약해도 돼요?	a2_w10_booking/dialog/2	이번 주 토요일 저녁에 자리 예약하고 싶은데요.
-L03.U07	a1_w10_phone	L03.U07.transfer	오늘 여섯 시에 두 명 예약해도 돼요?	a1_w10_phone/dialog/2	안녕하세요. 자리를 예약하고 싶어서 전화드렸어요.
+L03.U07	a2_w10_booking	L03.U07.transfer	오늘 여섯 시에 두 명 예약할 수 있어요?	a2_w10_booking/dialog/2	이번 주 토요일 저녁에 자리 예약하고 싶은데요.
+L03.U07	a1_w10_phone	L03.U07.transfer	오늘 여섯 시에 두 명 예약할 수 있어요?	a1_w10_phone/dialog/2	안녕하세요. 자리를 예약하고 싶어서 전화드렸어요.
 L05.U03	a2_message_change_of_plan_2026	L05.U03.transfer	세 시 좋아! 근데 밖은 추우니까 도서관 안에서 만나자.	a2_message_change_of_plan_2026/dialog/3	응, 좋아. 카페 대신 역 앞에서 만날까?
 L08.U04	freelance_scope_change	L08.U04.transfer	원래 제가 목요일까지 질문 세 개를 만들기로 했는데 두 개가 더 필요하대요. 질문 수에 따라 일정이 달라져서요. 다섯 개를 금요일 오전까지 드려도 될까요?	freelance_scope_change/dialog/2	기존 수정 범위에는 새 촬영이 포함되어 있지 않습니다.
 L09.U06	after_hours_messages	L09.U06.transfer	아침부터 일이 몰릴까 봐 신경 쓰이시겠어요. 개인 알림부터 끄기에 앞서, 오전에 접수된 일은 점심 전에 한 번 모아서 넘겨 달라고 팀에 제안해 볼까요?	after_hours_messages/dialog/5	급하지 않은 메시지에는 ‘내일 확인해도 됩니다’라고 덧붙이고, 정말 급한 일은 별도 채널로 보내죠.
