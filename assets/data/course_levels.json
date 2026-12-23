@@ -496,11 +496,11 @@
           "w1ExampleReferences": [
             {
               "vocabId": "vocab_a1_0094",
-              "useKo": "지금 하는 활동을 말하는 보다의 영화 예문",
+              "useKo": "지금 하는 활동을 말하는 보다의 드라마 예문",
               "example": {
-                "ko": "영화를 봐요.",
-                "de": "Ich schaue einen Film.",
-                "en": "I’m watching a movie."
+                "ko": "요즘 넷플릭스에서 드라마를 봐요.",
+                "de": "Zurzeit schaue ich eine Serie auf Netflix.",
+                "en": "I'm watching a drama on Netflix these days."
               }
             }
           ],
@@ -590,6 +590,7 @@
             "vocab_a1_0020",
             "vocab_a1_0019",
             "vocab_a2_0001",
+            "vocab_a1_0585",
             "vocab_a1_0071",
             "vocab_a1_0526",
             "vocab_a1_0069",
@@ -3132,7 +3133,7 @@
               "useKo": "아침에 사용하는 물건인 칫솔과 바꾸다의 예문",
               "example": {
                 "ko": "새 칫솔로 바꿨어요.",
-                "de": "Ich habe eine neue Zahnbürste genommen.",
+                "de": "Ich habe meine Zahnbürste gegen eine neue ausgetauscht.",
                 "en": "I switched to a new toothbrush."
               }
             },
@@ -7361,6 +7362,7 @@
           ],
           "w1HeadwordCandidateIds": [
             "vocab_b1_0016",
+            "vocab_a2_0350",
             "vocab_a1_0332",
             "vocab_b1_0222",
             "vocab_a1_0768",

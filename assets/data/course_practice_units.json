@@ -5831,9 +5831,9 @@
             "en": "What are you doing?"
           },
           "lesson": {
-            "ko": "책을 읽어요.\n\n‘책을 읽어요’에서 책은 읽는 대상이에요. 받침으로 끝나는 말 뒤에는 ‘을’을, 모음으로 끝나는 말 뒤에는 ‘를’을 붙여요. ‘커피를 마셔요’처럼요.\n\n지금 뭐 해요?\n\n영화를 봐요.\n\n지금 물을 마셔요.",
-            "de": "책을 읽어요.\n\nIn 책을 읽어요 liest jemand ein Buch. Den Gegenstand der Handlung markiert nach einem Endkonsonanten 을, nach einem Vokal 를 wie in 커피를 마셔요.\n\n지금 뭐 해요?\nWas machst du gerade?\n\n영화를 봐요.\nIch schaue einen Film.\n\n지금 물을 마셔요.\nIch trinke gerade Wasser.",
-            "en": "책을 읽어요.\n\nIn 책을 읽어요 someone reads a book. Mark the object with 을 after a final consonant and 를 after a vowel, as in 커피를 마셔요.\n\n지금 뭐 해요?\nWhat are you doing right now?\n\n영화를 봐요.\nI’m watching a movie.\n\n지금 물을 마셔요.\nI’m drinking water right now."
+            "ko": "책을 읽어요.\n\n‘책을 읽어요’에서 책은 읽는 대상이에요. 받침으로 끝나는 말 뒤에는 ‘을’을, 모음으로 끝나는 말 뒤에는 ‘를’을 붙여요. ‘커피를 마셔요’처럼요.\n\n지금 뭐 해요?\n\n요즘 넷플릭스에서 드라마를 봐요.\n\n지금 물을 마셔요.",
+            "de": "책을 읽어요.\n\nIn 책을 읽어요 liest jemand ein Buch. Den Gegenstand der Handlung markiert nach einem Endkonsonanten 을, nach einem Vokal 를 wie in 커피를 마셔요.\n\n지금 뭐 해요?\nWas machst du gerade?\n\n요즘 넷플릭스에서 드라마를 봐요.\nZurzeit schaue ich eine Serie auf Netflix.\n\n지금 물을 마셔요.\nIch trinke gerade Wasser.",
+            "en": "책을 읽어요.\n\nIn 책을 읽어요 someone reads a book. Mark the object with 을 after a final consonant and 를 after a vowel, as in 커피를 마셔요.\n\n지금 뭐 해요?\nWhat are you doing right now?\n\n요즘 넷플릭스에서 드라마를 봐요.\nI'm watching a drama on Netflix these days.\n\n지금 물을 마셔요.\nI’m drinking water right now."
           },
           "lessonAudio": [
             {
@@ -5856,9 +5856,9 @@
             {
               "id": "L01.U03.satz.vocab_a1_0094",
               "level": "a1",
-              "targetKo": "영화를 봐요.",
-              "promptDe": "Ich schaue einen Film.",
-              "promptEn": "I’m watching a movie.",
+              "targetKo": "요즘 넷플릭스에서 드라마를 봐요.",
+              "promptDe": "Zurzeit schaue ich eine Serie auf Netflix.",
+              "promptEn": "I'm watching a drama on Netflix these days.",
               "distractors": [],
               "vocabKo": ""
             },
@@ -10993,7 +10993,7 @@
           },
           "lesson": {
             "ko": "음악을 들으면서 공부해요.\n\n‘들으면서 공부해요’는 두 행동을 같이 한다는 뜻이에요. ‘먹은 후에’는 먹는 일이 먼저 끝나요.\n\n아침에 일어나서 운동을 해요.\n\n일찍 일어나려고 알람을 네 개 맞췄어요.\n\n새 칫솔로 바꿨어요.\n\n운동복을 사물함에 넣어 둬요.\n\n문 닫기 전에 가방을 한 번 확인했어요.\n\n퇴근한 후에 빨래를 해요.",
-            "de": "음악을 들으면서 공부해요.\n\nBei 들으면서 공부해요 laufen Hören und Lernen gleichzeitig. Bei 먹은 후에 ist das Essen schon vorbei.\n\n아침에 일어나서 운동을 해요.\nMorgens stehe ich auf und mache Sport.\n\n일찍 일어나려고 알람을 네 개 맞췄어요.\nIch habe vier Wecker gestellt, um früh aufzustehen.\n\n새 칫솔로 바꿨어요.\nIch habe eine neue Zahnbürste genommen.\n\n운동복을 사물함에 넣어 둬요.\nIch lege die Sportsachen in den Spind und lasse sie dort.\n\n문 닫기 전에 가방을 한 번 확인했어요.\nBevor ich die Tür geschlossen habe, habe ich meine Tasche kontrolliert.\n\n퇴근한 후에 빨래를 해요.\nNach der Arbeit wasche ich Wäsche.",
+            "de": "음악을 들으면서 공부해요.\n\nBei 들으면서 공부해요 laufen Hören und Lernen gleichzeitig. Bei 먹은 후에 ist das Essen schon vorbei.\n\n아침에 일어나서 운동을 해요.\nMorgens stehe ich auf und mache Sport.\n\n일찍 일어나려고 알람을 네 개 맞췄어요.\nIch habe vier Wecker gestellt, um früh aufzustehen.\n\n새 칫솔로 바꿨어요.\nIch habe meine Zahnbürste gegen eine neue ausgetauscht.\n\n운동복을 사물함에 넣어 둬요.\nIch lege die Sportsachen in den Spind und lasse sie dort.\n\n문 닫기 전에 가방을 한 번 확인했어요.\nBevor ich die Tür geschlossen habe, habe ich meine Tasche kontrolliert.\n\n퇴근한 후에 빨래를 해요.\nNach der Arbeit wasche ich Wäsche.",
             "en": "음악을 들으면서 공부해요.\n\nIn 들으면서 공부해요, listening and studying happen together. In 먹은 후에, the eating has finished first.\n\n아침에 일어나서 운동을 해요.\nI get up in the morning and exercise.\n\n일찍 일어나려고 알람을 네 개 맞췄어요.\nI set four alarms to get up early.\n\n새 칫솔로 바꿨어요.\nI switched to a new toothbrush.\n\n운동복을 사물함에 넣어 둬요.\nI put my workout clothes in the locker and leave them there.\n\n문 닫기 전에 가방을 한 번 확인했어요.\nBefore closing the door, I checked my bag.\n\n퇴근한 후에 빨래를 해요.\nI do the laundry after work."
           },
           "lessonAudio": [
@@ -11027,7 +11027,7 @@
               "id": "L03.U05.satz.vocab_a2_0200",
               "level": "a2",
               "targetKo": "새 칫솔로 바꿨어요.",
-              "promptDe": "Ich habe eine neue Zahnbürste genommen.",
+              "promptDe": "Ich habe meine Zahnbürste gegen eine neue ausgetauscht.",
               "promptEn": "I switched to a new toothbrush.",
               "distractors": [],
               "vocabKo": ""
