@@ -30,9 +30,9 @@
   "listening.a2.a2_lena_maya_buchae_gift_choice.response": {
     "sourceSha256": "2a1955f14dcc4846d93c38804d79f54290f425b778363a53d689a5bf46aba40a",
     "prompt": {
-      "ko": "권한 부채를 고르고 이름도 넣을지 물어보세요.",
-      "de": "Nimm den empfohlenen Fächer und frag nach einer Namensbeschriftung.",
-      "en": "Choose the suggested fan and ask about adding a name."
+      "ko": "추천받은 부채로 하겠다고 하고, 이름도 넣을지 물어보세요.",
+      "de": "Nimm den empfohlenen Fächer und frag, ob ihr auch einen Namen eingravieren lasst.",
+      "en": "Go with the recommended fan and ask whether to add a name."
     }
   },
   "listening.b2.b2_hyuna_daniel_nongak_festival_filming.response": {
@@ -59,8 +59,93 @@
     "sourceSha256": "b138e76c2e6cfb9e4b63a1310f06b34caf47ac898efaf654ea98bbf44f489a78",
     "prompt": {
       "ko": "다음 판소리 공연에도 가자는 제안을 받아들이고, 그때는 추임새도 직접 해 보겠다고 하세요.",
-      "de": "Nimm die Einladung zur nächsten Pansori-Aufführung an und sage, dass du dann selbst einen ermunternden Zuruf ausprobieren möchtest.",
-      "en": "Accept the invitation to the next pansori performance and say you want to try calling out encouragement yourself."
+      "de": "Nimm die Einladung zur nächsten Pansori-Aufführung an und sag, dass du dann selbst mal einen Zuruf wie „Eolssigu!“ ausprobieren willst.",
+      "en": "Accept the invitation to the next pansori performance and say you want to try calling out a cheer like “eolssigu!” yourself."
+    },
+    "explanation": {
+      "ko": "“좋아요. 다음에는 저도 타이밍 봐서 ‘얼씨구!’ 한번 해볼게요.”라는 대답이 다음 공연을 같이 보러 가자는 제안에 가장 잘 맞아요.",
+      "de": "„좋아요. 다음에는 저도 타이밍 봐서 ‘얼씨구!’ 한번 해볼게요.“ passt am besten zum gemeinsamen Plan für die nächste Aufführung.",
+      "en": "“좋아요. 다음에는 저도 타이밍 봐서 ‘얼씨구!’ 한번 해볼게요.” best fits the goal of planning the next performance together."
+    }
+  },
+  "listening.b1.b1_dongsun_norigae_shop_post.sentence": {
+    "sourceSha256": "89453ae76bce578a5be7037a1cbeeeafd659fb0d38ecfd8e24b9f2082cd08256",
+    "prompt": {
+      "ko": "들은 문장을 순서대로 맞춰 보세요.",
+      "de": "Bring die Wörter in die Reihenfolge, die du gehört hast.",
+      "en": "Put the words in the order you heard them."
+    }
+  },
+  "listening.b1.b1_byeongcheol_hwaseong_memory_check.sentence": {
+    "sourceSha256": "5debca1a3c566a23ebbd65b824c8ec223e8c2e158739b38d505bb509be2a9f97",
+    "prompt": {
+      "ko": "들은 문장을 순서대로 맞춰 보세요.",
+      "de": "Bring die Wörter in die Reihenfolge, die du gehört hast.",
+      "en": "Put the words in the order you heard them."
+    }
+  },
+  "listening.a2.a2_jun_hwaseong_school_slide.sentence": {
+    "sourceSha256": "c06a4f02314ae2ca7eec3f281a4a1e607fc11a1cef074efb3b98b9a88fe83607",
+    "prompt": {
+      "ko": "들은 문장을 순서대로 맞춰 보세요.",
+      "de": "Bring die Wörter in die Reihenfolge, die du gehört hast.",
+      "en": "Put the words in the order you heard them."
+    }
+  },
+  "listening.c1.c1_maya_hyuna_daniel_talchum_shortform.sentence": {
+    "sourceSha256": "b655c9485ca1b0af45d686ac0b051ef7eca3fc9c307b6e75c67639fb7d54bbe2",
+    "prompt": {
+      "ko": "들은 문장을 순서대로 맞춰 보세요.",
+      "de": "Bring die Wörter in die Reihenfolge, die du gehört hast.",
+      "en": "Put the words in the order you heard them."
+    }
+  },
+  "listening.b2.b2_daniel_hyuna_hanji_filming_scope.sentence": {
+    "sourceSha256": "fac8596b86d1f294603e4d66b2c4495761b93ca3c483b8f25619aa02f1987c77",
+    "prompt": {
+      "ko": "들은 문장을 순서대로 맞춰 보세요.",
+      "de": "Bring die Wörter in die Reihenfolge, die du gehört hast.",
+      "en": "Put the words in the order you heard them."
+    }
+  },
+  "listening.a2.a2_andrea_minho_bojagi_housewarming.sentence": {
+    "sourceSha256": "c1e0bc0d62f659d97693d72132405fac681df2397d532cb8dc44c1e1524d7003",
+    "prompt": {
+      "ko": "들은 문장을 순서대로 맞춰 보세요.",
+      "de": "Bring die Wörter in die Reihenfolge, die du gehört hast.",
+      "en": "Put the words in the order you heard them."
+    }
+  },
+  "listening.b1.b1_minho_christian_hanok_cafe_meeting.sentence": {
+    "sourceSha256": "b0fe1d00e591ec638d0f43aa3a973a658baebc5986ae9d6f1a8285324331ca26",
+    "prompt": {
+      "ko": "들은 문장을 순서대로 맞춰 보세요.",
+      "de": "Bring die Wörter in die Reihenfolge, die du gehört hast.",
+      "en": "Put the words in the order you heard them."
+    }
+  },
+  "listening.a2.a2_lena_maya_buchae_gift_choice.sentence": {
+    "sourceSha256": "d10345895cd6f99345c583a839e329fd453c796d1840c7f1cb82ad31aea17e0f",
+    "prompt": {
+      "ko": "들은 문장을 순서대로 맞춰 보세요.",
+      "de": "Bring die Wörter in die Reihenfolge, die du gehört hast.",
+      "en": "Put the words in the order you heard them."
+    }
+  },
+  "listening.b2.b2_maya_daniel_pansori_promo_clip.sentence": {
+    "sourceSha256": "742517b559a9c8079f8e02c87b949e5fd1d010629dfd675a6b5dec69cfd7183a",
+    "prompt": {
+      "ko": "들은 문장을 순서대로 맞춰 보세요.",
+      "de": "Bring die Wörter in die Reihenfolge, die du gehört hast.",
+      "en": "Put the words in the order you heard them."
+    }
+  },
+  "listening.b2.b2_hyuna_daniel_nongak_festival_filming.sentence": {
+    "sourceSha256": "154580ed9e72e0fbf81c599f8a148c33705f7bccbf3716e3b2706eaa25874d7f",
+    "prompt": {
+      "ko": "들은 문장을 순서대로 맞춰 보세요.",
+      "de": "Bring die Wörter in die Reihenfolge, die du gehört hast.",
+      "en": "Put the words in the order you heard them."
     }
   }
 }
