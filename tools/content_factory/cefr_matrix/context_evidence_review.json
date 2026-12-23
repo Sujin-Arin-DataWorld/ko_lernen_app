@@ -84,12 +84,42 @@
       "jsonPointer": "/scenarios/26/dialog/0/ko",
       "sourceLevel": "A1",
       "quote": "다정식당입니다.",
-      "contextSha256": "84bf49bb7ffcba31043d1d2b47b164884469c3ed87ef3316f292a5a6bdac5020",
+      "contextSha256": "6a565e46378378c12f99a01e61c3a27b638e73429e0e2b7cdfb7dec4e853d8b4",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "전화받은 직원이 격식체 -ㅂ니다로 가게를 밝힌다. 서술격 활용의 격식체 종결 용례다. 2026-09-15 재검수: 인접 대사 자연화(Jin 판정) 반영, 인용 구절·해당 대사 불변. 2026-09-22 재검수: 4f913017의 인접 고객 대사 수정(안녕하세요. 자리를 예약하고 싶어서 전화드렸어요.)을 실제 10개 대사와 대조했다. 전화받은 식당 직원과 예약 고객의 관계, 직원 첫 발화 및 -ㅂ니다 용례는 그대로다. 해당 수용 용례만 재확인하며 전체 시나리오의 급수·산출 평가·사람 검수를 승인하지 않는다."
+      "rationaleKo": "전화받은 직원이 격식체 -ㅂ니다로 가게를 밝힌다. 서술격 활용의 격식체 종결 용례다. 2026-09-15 재검수: 인접 대사 자연화(Jin 판정) 반영, 인용 구절·해당 대사 불변. 2026-09-22 재검수: 4f913017의 인접 고객 대사 수정(안녕하세요. 자리를 예약하고 싶어서 전화드렸어요.)을 실제 10개 대사와 대조했다. 전화받은 식당 직원과 예약 고객의 관계, 직원 첫 발화 및 -ㅂ니다 용례는 그대로다. 해당 수용 용례만 재확인하며 전체 시나리오의 급수·산출 평가·사람 검수를 승인하지 않는다.",
+      "originalReview": {
+        "phaseId": "KP01",
+        "grammarKey": "G1:-습니다",
+        "sourcePath": "assets/data/scenarios_a1.json",
+        "recordId": "a1_w10_phone",
+        "jsonPointer": "/scenarios/26/dialog/0/ko",
+        "sourceLevel": "A1",
+        "quote": "다정식당입니다.",
+        "contextSha256": "84bf49bb7ffcba31043d1d2b47b164884469c3ed87ef3316f292a5a6bdac5020",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "전화받은 직원이 격식체 -ㅂ니다로 가게를 밝힌다. 서술격 활용의 격식체 종결 용례다. 2026-09-15 재검수: 인접 대사 자연화(Jin 판정) 반영, 인용 구절·해당 대사 불변. 2026-09-22 재검수: 4f913017의 인접 고객 대사 수정(안녕하세요. 자리를 예약하고 싶어서 전화드렸어요.)을 실제 10개 대사와 대조했다. 전화받은 식당 직원과 예약 고객의 관계, 직원 첫 발화 및 -ㅂ니다 용례는 그대로다. 해당 수용 용례만 재확인하며 전체 시나리오의 급수·산출 평가·사람 검수를 승인하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "84bf49bb7ffcba31043d1d2b47b164884469c3ed87ef3316f292a5a6bdac5020",
+        "contextSha256": "6a565e46378378c12f99a01e61c3a27b638e73429e0e2b7cdfb7dec4e853d8b4",
+        "quote": "다정식당입니다.",
+        "originalReviewSha256": "6f5e2971eb9742e6b588d9164c4bcb5aa6b983bb65a9d20834efbf77af757251",
+        "note": "인용 구절과 해당 문장 불변, 2026-12 대사 자연화로 인접 대사만 바뀜. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP02",
@@ -129,12 +159,42 @@
       "jsonPointer": "/scenarios/21/dialog/2/ko",
       "sourceLevel": "A1",
       "quote": "공항에서 거기까지 삼십 분쯤 걸려요.",
-      "contextSha256": "38d150610bbdc5a762e4b60dc4b5d3e606003c70610bb36bb76d579b3b3ffc3e",
+      "contextSha256": "13d7fd28ee9cc2f69f149311c394b852f1ebd27e5de1e6f9b6bb3527b4059b54",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "공항이 출발점이고 앞선 게스트하우스 주소가 거기의 지시 대상이다. 까지의 종착점과 소요 시간을 구별한다. 2026-09-15 재검수: 인접 대사 자연화(Jin 판정) 반영, 인용 구절·해당 대사 불변."
+      "rationaleKo": "공항이 출발점이고 앞선 게스트하우스 주소가 거기의 지시 대상이다. 까지의 종착점과 소요 시간을 구별한다. 2026-09-15 재검수: 인접 대사 자연화(Jin 판정) 반영, 인용 구절·해당 대사 불변.",
+      "originalReview": {
+        "phaseId": "KP02",
+        "grammarKey": "G1:까지",
+        "sourcePath": "assets/data/scenarios_a1.json",
+        "recordId": "a1_w10_taxi_stay",
+        "jsonPointer": "/scenarios/21/dialog/2/ko",
+        "sourceLevel": "A1",
+        "quote": "공항에서 거기까지 삼십 분쯤 걸려요.",
+        "contextSha256": "38d150610bbdc5a762e4b60dc4b5d3e606003c70610bb36bb76d579b3b3ffc3e",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "공항이 출발점이고 앞선 게스트하우스 주소가 거기의 지시 대상이다. 까지의 종착점과 소요 시간을 구별한다. 2026-09-15 재검수: 인접 대사 자연화(Jin 판정) 반영, 인용 구절·해당 대사 불변."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "38d150610bbdc5a762e4b60dc4b5d3e606003c70610bb36bb76d579b3b3ffc3e",
+        "contextSha256": "13d7fd28ee9cc2f69f149311c394b852f1ebd27e5de1e6f9b6bb3527b4059b54",
+        "quote": "공항에서 거기까지 삼십 분쯤 걸려요.",
+        "originalReviewSha256": "a69d7de96e886245dbebc68108390e56b694837d18c5896b12ed97922b085875",
+        "note": "인용 구절과 해당 문장 불변, 2026-12 대사 자연화로 인접 대사만 바뀜. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP02",
@@ -144,12 +204,42 @@
       "jsonPointer": "/scenarios/13/dialog/1/ko",
       "sourceLevel": "A1",
       "quote": "두 달 전에 왔어요.",
-      "contextSha256": "80aa7b517656709b6abc38e033d38006255b2e58e5a0b2882520e07055d12a10",
+      "contextSha256": "d23ef35b8431cda7ade39f989c1d3f1d33279037f17154af2a261763209ce61e",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "언제 왔느냐는 질문에 과거 도착 시점을 답한다. 왔어요는 오다의 과거 활용이다."
+      "rationaleKo": "언제 왔느냐는 질문에 과거 도착 시점을 답한다. 왔어요는 오다의 과거 활용이다.",
+      "originalReview": {
+        "phaseId": "KP02",
+        "grammarKey": "G1:-었-",
+        "sourcePath": "assets/data/scenarios_a1.json",
+        "recordId": "korea_stay_smalltalk",
+        "jsonPointer": "/scenarios/13/dialog/1/ko",
+        "sourceLevel": "A1",
+        "quote": "두 달 전에 왔어요.",
+        "contextSha256": "80aa7b517656709b6abc38e033d38006255b2e58e5a0b2882520e07055d12a10",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "언제 왔느냐는 질문에 과거 도착 시점을 답한다. 왔어요는 오다의 과거 활용이다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "80aa7b517656709b6abc38e033d38006255b2e58e5a0b2882520e07055d12a10",
+        "contextSha256": "d23ef35b8431cda7ade39f989c1d3f1d33279037f17154af2a261763209ce61e",
+        "quote": "두 달 전에 왔어요.",
+        "originalReviewSha256": "5ab6392aecab5755ae6056a165bad6d9957a653e75521a7d3d39b9d9d056329a",
+        "note": "인용 구절과 해당 문장 불변, 2026-12 대사 자연화로 인접 대사만 바뀜. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP02",
@@ -159,12 +249,42 @@
       "jsonPointer": "/scenarios/13/dialog/4/ko",
       "sourceLevel": "A1",
       "quote": "한국 드라마도 봐요?",
-      "contextSha256": "80aa7b517656709b6abc38e033d38006255b2e58e5a0b2882520e07055d12a10",
+      "contextSha256": "d23ef35b8431cda7ade39f989c1d3f1d33279037f17154af2a261763209ce61e",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "한국 생활 이야기에서 드라마 시청을 추가 활동으로 묻는다. 도를 배타적 제한으로 해석하지 않는다."
+      "rationaleKo": "한국 생활 이야기에서 드라마 시청을 추가 활동으로 묻는다. 도를 배타적 제한으로 해석하지 않는다.",
+      "originalReview": {
+        "phaseId": "KP02",
+        "grammarKey": "G1:도",
+        "sourcePath": "assets/data/scenarios_a1.json",
+        "recordId": "korea_stay_smalltalk",
+        "jsonPointer": "/scenarios/13/dialog/4/ko",
+        "sourceLevel": "A1",
+        "quote": "한국 드라마도 봐요?",
+        "contextSha256": "80aa7b517656709b6abc38e033d38006255b2e58e5a0b2882520e07055d12a10",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "한국 생활 이야기에서 드라마 시청을 추가 활동으로 묻는다. 도를 배타적 제한으로 해석하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "80aa7b517656709b6abc38e033d38006255b2e58e5a0b2882520e07055d12a10",
+        "contextSha256": "d23ef35b8431cda7ade39f989c1d3f1d33279037f17154af2a261763209ce61e",
+        "quote": "한국 드라마도 봐요?",
+        "originalReviewSha256": "b75be76ab387835e3cb7ce8901c532d9d4e4bb9bd9cfbac95c6b5847c6b159e9",
+        "note": "인용 구절과 해당 문장 불변, 2026-12 대사 자연화로 인접 대사만 바뀜. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP02",
@@ -173,13 +293,43 @@
       "recordId": "bakery_payment_bag",
       "jsonPointer": "/scenarios/1/dialog/4/ko",
       "sourceLevel": "A1",
-      "quote": "이 빵만 바로 먹을게요.",
-      "contextSha256": "52d5d030407a5997e00f569bcb1957fce23cb5d4371eb56c6bb7aaf39c481871",
+      "quote": "이것만 지금 먹어요.",
+      "contextSha256": "27c6006ddf0aa3ba87e24eff497b457730785056905d57e45ad6e6dad7d3d826",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "두 빵 가운데 바로 먹을 빵을 제한하며 직원이 그 빵을 따로 담겠다고 응답한다."
+      "rationaleKo": "두 빵 가운데 바로 먹을 빵을 제한하며 직원이 그 빵을 따로 담겠다고 응답한다.",
+      "originalReview": {
+        "phaseId": "KP02",
+        "grammarKey": "G1:만",
+        "sourcePath": "assets/data/scenarios_a1.json",
+        "recordId": "bakery_payment_bag",
+        "jsonPointer": "/scenarios/1/dialog/4/ko",
+        "sourceLevel": "A1",
+        "quote": "이 빵만 바로 먹을게요.",
+        "contextSha256": "52d5d030407a5997e00f569bcb1957fce23cb5d4371eb56c6bb7aaf39c481871",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "두 빵 가운데 바로 먹을 빵을 제한하며 직원이 그 빵을 따로 담겠다고 응답한다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "52d5d030407a5997e00f569bcb1957fce23cb5d4371eb56c6bb7aaf39c481871",
+        "contextSha256": "27c6006ddf0aa3ba87e24eff497b457730785056905d57e45ad6e6dad7d3d826",
+        "quote": "이것만 지금 먹어요.",
+        "originalReviewSha256": "01bc33c65691a1ef7aa5a94fb728a4b1874c43c11fd84f1e67a3ceb95a583e7b",
+        "note": "대사가 ‘이것만 지금 먹어요’로 자연화됨. 만이 바로 먹을 빵 하나로 범위를 제한하고 직원이 ‘그럼 이건 따로 드릴게요’로 응답하는 맥락 유지. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP03",
@@ -189,12 +339,42 @@
       "jsonPointer": "/scenarios/25/dialog/1/ko",
       "sourceLevel": "A1",
       "quote": "커트 예약하고 싶어요.",
-      "contextSha256": "84a2b52aaed439c5f294c09fe7ad20941a9f72f9b67b378b3eb92eb70076b6a7",
+      "contextSha256": "2a71c694431f7ab6e2428f70d0625cbd09bd098056e03272b9e3833a1cbd9e57",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "손님이 커트 예약 의사를 밝힌다. 이후 시각을 조율하므로 완료된 예약의 보고로 세지 않는다."
+      "rationaleKo": "손님이 커트 예약 의사를 밝힌다. 이후 시각을 조율하므로 완료된 예약의 보고로 세지 않는다.",
+      "originalReview": {
+        "phaseId": "KP03",
+        "grammarKey": "G1:-고 싶다",
+        "sourcePath": "assets/data/scenarios_a1.json",
+        "recordId": "a1_w10_numbers",
+        "jsonPointer": "/scenarios/25/dialog/1/ko",
+        "sourceLevel": "A1",
+        "quote": "커트 예약하고 싶어요.",
+        "contextSha256": "84a2b52aaed439c5f294c09fe7ad20941a9f72f9b67b378b3eb92eb70076b6a7",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "손님이 커트 예약 의사를 밝힌다. 이후 시각을 조율하므로 완료된 예약의 보고로 세지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "84a2b52aaed439c5f294c09fe7ad20941a9f72f9b67b378b3eb92eb70076b6a7",
+        "contextSha256": "2a71c694431f7ab6e2428f70d0625cbd09bd098056e03272b9e3833a1cbd9e57",
+        "quote": "커트 예약하고 싶어요.",
+        "originalReviewSha256": "66835eb1c8bced2e7292cb830367bcdfd047f4ca1bbe820fef14794fb67408c8",
+        "note": "인용 구절과 해당 문장 불변, 2026-12 대사 자연화로 인접 대사만 바뀜. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP03",
@@ -264,12 +444,42 @@
       "jsonPointer": "/scenarios/21/dialog/0/ko",
       "sourceLevel": "A1",
       "quote": "어디로 가세요?",
-      "contextSha256": "38d150610bbdc5a762e4b60dc4b5d3e606003c70610bb36bb76d579b3b3ffc3e",
+      "contextSha256": "13d7fd28ee9cc2f69f149311c394b852f1ebd27e5de1e6f9b6bb3527b4059b54",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "택시 기사가 손님의 이동 목적지를 묻고, 이동 주체인 손님을 -시-로 높인다. 사물 주체를 높이는 사례와 구별한다. 2026-09-15 재검수: 인접 대사 자연화(Jin 판정) 반영, 인용 구절·해당 대사 불변."
+      "rationaleKo": "택시 기사가 손님의 이동 목적지를 묻고, 이동 주체인 손님을 -시-로 높인다. 사물 주체를 높이는 사례와 구별한다. 2026-09-15 재검수: 인접 대사 자연화(Jin 판정) 반영, 인용 구절·해당 대사 불변.",
+      "originalReview": {
+        "phaseId": "KP04",
+        "grammarKey": "G1:-으시-",
+        "sourcePath": "assets/data/scenarios_a1.json",
+        "recordId": "a1_w10_taxi_stay",
+        "jsonPointer": "/scenarios/21/dialog/0/ko",
+        "sourceLevel": "A1",
+        "quote": "어디로 가세요?",
+        "contextSha256": "38d150610bbdc5a762e4b60dc4b5d3e606003c70610bb36bb76d579b3b3ffc3e",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "택시 기사가 손님의 이동 목적지를 묻고, 이동 주체인 손님을 -시-로 높인다. 사물 주체를 높이는 사례와 구별한다. 2026-09-15 재검수: 인접 대사 자연화(Jin 판정) 반영, 인용 구절·해당 대사 불변."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "38d150610bbdc5a762e4b60dc4b5d3e606003c70610bb36bb76d579b3b3ffc3e",
+        "contextSha256": "13d7fd28ee9cc2f69f149311c394b852f1ebd27e5de1e6f9b6bb3527b4059b54",
+        "quote": "어디로 가세요?",
+        "originalReviewSha256": "7fc60aaa0a60b4f169b3d8098a5b70ac1cbf9cca39832a1a29a6d17749e4479f",
+        "note": "인용 구절과 해당 문장 불변, 2026-12 대사 자연화로 인접 대사만 바뀜. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP04",
@@ -294,12 +504,42 @@
       "jsonPointer": "/scenarios/13/dialog/1/ko",
       "sourceLevel": "A1",
       "quote": "두 달 전에 왔어요.",
-      "contextSha256": "80aa7b517656709b6abc38e033d38006255b2e58e5a0b2882520e07055d12a10",
+      "contextSha256": "d23ef35b8431cda7ade39f989c1d3f1d33279037f17154af2a261763209ce61e",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "시간 명사 두 달 뒤의 전에이며 동사 명사형 -기 전에가 없다. 같은 전이라는 글자로 연결하지 않는다."
+      "rationaleKo": "시간 명사 두 달 뒤의 전에이며 동사 명사형 -기 전에가 없다. 같은 전이라는 글자로 연결하지 않는다.",
+      "originalReview": {
+        "phaseId": "KP04",
+        "grammarKey": "G1:-기 전에",
+        "sourcePath": "assets/data/scenarios_a1.json",
+        "recordId": "korea_stay_smalltalk",
+        "jsonPointer": "/scenarios/13/dialog/1/ko",
+        "sourceLevel": "A1",
+        "quote": "두 달 전에 왔어요.",
+        "contextSha256": "80aa7b517656709b6abc38e033d38006255b2e58e5a0b2882520e07055d12a10",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "시간 명사 두 달 뒤의 전에이며 동사 명사형 -기 전에가 없다. 같은 전이라는 글자로 연결하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "80aa7b517656709b6abc38e033d38006255b2e58e5a0b2882520e07055d12a10",
+        "contextSha256": "d23ef35b8431cda7ade39f989c1d3f1d33279037f17154af2a261763209ce61e",
+        "quote": "두 달 전에 왔어요.",
+        "originalReviewSha256": "6d6e570a4c42b8fcca3093a4656c1e10f179c535e235f487ea4a371e7cde7ac7",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 시간 명사 뒤 전에일 뿐 -기 전에 형태가 없다는 제외 사유 유지."
+      }
     },
     {
       "phaseId": "KP04",
@@ -309,12 +549,42 @@
       "jsonPointer": "/scenarios/23/dialog/6/ko",
       "sourceLevel": "A1",
       "quote": "식사 후에 드세요.",
-      "contextSha256": "4e647f89df1cd821f4c5d4020773bf713dd2c4948b1dbc691780690e79f36e49",
+      "contextSha256": "b11a9e40f20f41d9de9ecea8094f90c9c59117d197f81cdf379c1a1808e1f69e",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "명사 식사와 후에의 결합이다. 동사 관형형 -(으)ㄴ 후에의 직접 용례로는 인정하지 않는다. 2026-09-15 재검수: 인접 대사 자연화(Jin 판정) 반영, 인용 구절·해당 대사 불변."
+      "rationaleKo": "명사 식사와 후에의 결합이다. 동사 관형형 -(으)ㄴ 후에의 직접 용례로는 인정하지 않는다. 2026-09-15 재검수: 인접 대사 자연화(Jin 판정) 반영, 인용 구절·해당 대사 불변.",
+      "originalReview": {
+        "phaseId": "KP04",
+        "grammarKey": "G1:-은 후에",
+        "sourcePath": "assets/data/scenarios_a1.json",
+        "recordId": "a1_w10_repeat",
+        "jsonPointer": "/scenarios/23/dialog/6/ko",
+        "sourceLevel": "A1",
+        "quote": "식사 후에 드세요.",
+        "contextSha256": "4e647f89df1cd821f4c5d4020773bf713dd2c4948b1dbc691780690e79f36e49",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "명사 식사와 후에의 결합이다. 동사 관형형 -(으)ㄴ 후에의 직접 용례로는 인정하지 않는다. 2026-09-15 재검수: 인접 대사 자연화(Jin 판정) 반영, 인용 구절·해당 대사 불변."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "4e647f89df1cd821f4c5d4020773bf713dd2c4948b1dbc691780690e79f36e49",
+        "contextSha256": "b11a9e40f20f41d9de9ecea8094f90c9c59117d197f81cdf379c1a1808e1f69e",
+        "quote": "식사 후에 드세요.",
+        "originalReviewSha256": "241df8f220f9fb21ffa55293cf0ef8ee1f8247e66060234581222bec5567354f",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사 어순만 바뀜. 명사 식사 뒤 후에라는 제외 사유 유지."
+      }
     },
     {
       "phaseId": "KP03",
@@ -324,12 +594,42 @@
       "jsonPointer": "/scenarios/1/dialog/2/ko",
       "sourceLevel": "A1",
       "quote": "빵 두 개 맞으세요?",
-      "contextSha256": "52d5d030407a5997e00f569bcb1957fce23cb5d4371eb56c6bb7aaf39c481871",
+      "contextSha256": "27c6006ddf0aa3ba87e24eff497b457730785056905d57e45ad6e6dad7d3d826",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "수량 확인 질문이지 상대 행동 요청이 아니다. -으세요 문자열만으로 요청 종결을 충족했다고 보지 않는다."
+      "rationaleKo": "수량 확인 질문이지 상대 행동 요청이 아니다. -으세요 문자열만으로 요청 종결을 충족했다고 보지 않는다.",
+      "originalReview": {
+        "phaseId": "KP03",
+        "grammarKey": "G1:-으세요",
+        "sourcePath": "assets/data/scenarios_a1.json",
+        "recordId": "bakery_payment_bag",
+        "jsonPointer": "/scenarios/1/dialog/2/ko",
+        "sourceLevel": "A1",
+        "quote": "빵 두 개 맞으세요?",
+        "contextSha256": "52d5d030407a5997e00f569bcb1957fce23cb5d4371eb56c6bb7aaf39c481871",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "수량 확인 질문이지 상대 행동 요청이 아니다. -으세요 문자열만으로 요청 종결을 충족했다고 보지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "52d5d030407a5997e00f569bcb1957fce23cb5d4371eb56c6bb7aaf39c481871",
+        "contextSha256": "27c6006ddf0aa3ba87e24eff497b457730785056905d57e45ad6e6dad7d3d826",
+        "quote": "빵 두 개 맞으세요?",
+        "originalReviewSha256": "ee13636dca2d29711b39f21917587450e4a920f4f1c9e92223a2b84f44599d55",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 수량 확인 질문이며 상대 행동 요청이 아니라는 제외 사유 유지."
+      }
     },
     {
       "phaseId": "KP03",
@@ -354,12 +654,42 @@
       "jsonPointer": "/scenarios/4/dialog/0/ko",
       "sourceLevel": "A1",
       "quote": "주문하시겠어요?",
-      "contextSha256": "8deacbb7898b28c50d0910aa881a0a6c6e59aa42c0e1825bd7e44142f6e5bf52",
+      "contextSha256": "2307adeb467746fba000049911f30011558a4bd44f194259c9f47966effb24b5",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "직원이 손님의 주문 의향을 묻는다. 날씨·상태에 대한 추측 용례와 기능이 다르다."
+      "rationaleKo": "직원이 손님의 주문 의향을 묻는다. 날씨·상태에 대한 추측 용례와 기능이 다르다.",
+      "originalReview": {
+        "phaseId": "KP04",
+        "grammarKey": "G1:-겠-",
+        "sourcePath": "assets/data/scenarios_a1.json",
+        "recordId": "bunshik_tteokbokki",
+        "jsonPointer": "/scenarios/4/dialog/0/ko",
+        "sourceLevel": "A1",
+        "quote": "주문하시겠어요?",
+        "contextSha256": "8deacbb7898b28c50d0910aa881a0a6c6e59aa42c0e1825bd7e44142f6e5bf52",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "직원이 손님의 주문 의향을 묻는다. 날씨·상태에 대한 추측 용례와 기능이 다르다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "8deacbb7898b28c50d0910aa881a0a6c6e59aa42c0e1825bd7e44142f6e5bf52",
+        "contextSha256": "2307adeb467746fba000049911f30011558a4bd44f194259c9f47966effb24b5",
+        "quote": "주문하시겠어요?",
+        "originalReviewSha256": "04410f7c3ad97323e13c82b9efb5183de1ef6020590fe944591c03193aaec760",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사(순한 맛)만 바뀜. 주문 의향을 묻는 -겠-이라 추측 용례가 아니라는 제외 사유 유지."
+      }
     },
     {
       "phaseId": "KP01",
@@ -398,13 +728,43 @@
       "recordId": "a1_w10_eat",
       "jsonPointer": "/scenarios/22/dialog/4/ko",
       "sourceLevel": "A1",
-      "quote": "여기서 드시고 가세요, 아니면 포장이세요?",
-      "contextSha256": "9acb311e6af25318f11c0d5a007e5ba7c75f14bc0d56c26202f0fa55b52341d0",
+      "quote": "드시고 가세요, 포장이세요?",
+      "contextSha256": "68105e14a356fcc7ab2d987f981c4e4a93b5a3d3cca54198315e92c274bcfd28",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "먹고 가는 매장 이용과 포장을 대안으로 묻는다. 드시고에서 두 행동을 -고로 연결하며 이미 먹었다는 뜻은 아니다. 2026-09-15 재검수: 대사 자연화로 인용 구절 갱신."
+      "rationaleKo": "먹고 가는 매장 이용과 포장을 대안으로 묻는다. 드시고에서 두 행동을 -고로 연결하며 이미 먹었다는 뜻은 아니다. 2026-09-15 재검수: 대사 자연화로 인용 구절 갱신.",
+      "originalReview": {
+        "phaseId": "KP02",
+        "grammarKey": "G1:-고3",
+        "sourcePath": "assets/data/scenarios_a1.json",
+        "recordId": "a1_w10_eat",
+        "jsonPointer": "/scenarios/22/dialog/4/ko",
+        "sourceLevel": "A1",
+        "quote": "여기서 드시고 가세요, 아니면 포장이세요?",
+        "contextSha256": "9acb311e6af25318f11c0d5a007e5ba7c75f14bc0d56c26202f0fa55b52341d0",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "먹고 가는 매장 이용과 포장을 대안으로 묻는다. 드시고에서 두 행동을 -고로 연결하며 이미 먹었다는 뜻은 아니다. 2026-09-15 재검수: 대사 자연화로 인용 구절 갱신."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "9acb311e6af25318f11c0d5a007e5ba7c75f14bc0d56c26202f0fa55b52341d0",
+        "contextSha256": "68105e14a356fcc7ab2d987f981c4e4a93b5a3d3cca54198315e92c274bcfd28",
+        "quote": "드시고 가세요, 포장이세요?",
+        "originalReviewSha256": "91ef325d6e3187b1e3b9b2693ccf8b5a3b9dae08b40998b43852d564142ef243",
+        "note": "대사가 ‘드시고 가세요, 포장이세요?’로 줄어듦. 드시고가 먹는 행동과 가는 행동을 잇고 포장과 대안으로 묻는 기능 유지."
+      }
     },
     {
       "phaseId": "KP03",
@@ -458,13 +818,43 @@
       "recordId": "kakao_contact_after_class",
       "jsonPointer": "/scenarios/12/dialog/1/ko",
       "sourceLevel": "A1",
-      "quote": "카카오톡으로 연락할까요?",
-      "contextSha256": "0ec49bd5447e551e5fb1c18b1dee99a5ac667c16b63357dde466a537e3cfec0c",
+      "quote": "카톡으로 연락할까요?",
+      "contextSha256": "364b7930137782e7b0db9d70ef5a17180b4a2e6603d134a58f6412eae563b354",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "통신 수단의 (으)로 용례이나 KP02 요구의 이동 수단을 연습하는 예는 아니다. 형식 가족의 관련 예와 해당 기능 충족을 구별한다."
+      "rationaleKo": "통신 수단의 (으)로 용례이나 KP02 요구의 이동 수단을 연습하는 예는 아니다. 형식 가족의 관련 예와 해당 기능 충족을 구별한다.",
+      "originalReview": {
+        "phaseId": "KP02",
+        "grammarKey": "G1:으로",
+        "sourcePath": "assets/data/scenarios_a1.json",
+        "recordId": "kakao_contact_after_class",
+        "jsonPointer": "/scenarios/12/dialog/1/ko",
+        "sourceLevel": "A1",
+        "quote": "카카오톡으로 연락할까요?",
+        "contextSha256": "0ec49bd5447e551e5fb1c18b1dee99a5ac667c16b63357dde466a537e3cfec0c",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "통신 수단의 (으)로 용례이나 KP02 요구의 이동 수단을 연습하는 예는 아니다. 형식 가족의 관련 예와 해당 기능 충족을 구별한다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "0ec49bd5447e551e5fb1c18b1dee99a5ac667c16b63357dde466a537e3cfec0c",
+        "contextSha256": "364b7930137782e7b0db9d70ef5a17180b4a2e6603d134a58f6412eae563b354",
+        "quote": "카톡으로 연락할까요?",
+        "originalReviewSha256": "2e0628869769b6d1949afab609ade8413143a8a924e16ac40e0a28ceeabc91ab",
+        "note": "카카오톡이 카톡으로 바뀜. 통신 수단의 (으)로이며 이동 수단 용례가 아니라는 제외 사유 유지."
+      }
     },
     {
       "phaseId": "KP04",
@@ -474,12 +864,42 @@
       "jsonPointer": "/scenarios/22/dialog/8/ko",
       "sourceLevel": "A1",
       "quote": "다 해서 만 천 원이에요.",
-      "contextSha256": "9acb311e6af25318f11c0d5a007e5ba7c75f14bc0d56c26202f0fa55b52341d0",
+      "contextSha256": "68105e14a356fcc7ab2d987f981c4e4a93b5a3d3cca54198315e92c274bcfd28",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "합계를 제시하는 다 해서이지 원인·결과 설명이 아니다. 표면 문자열로 해당 Phase의 이유 제시를 충족시키지 않는다. 2026-09-15 재검수: 인접 대사 자연화(Jin 판정) 반영, 인용 구절·해당 대사 불변."
+      "rationaleKo": "합계를 제시하는 다 해서이지 원인·결과 설명이 아니다. 표면 문자열로 해당 Phase의 이유 제시를 충족시키지 않는다. 2026-09-15 재검수: 인접 대사 자연화(Jin 판정) 반영, 인용 구절·해당 대사 불변.",
+      "originalReview": {
+        "phaseId": "KP04",
+        "grammarKey": "G1:-어서",
+        "sourcePath": "assets/data/scenarios_a1.json",
+        "recordId": "a1_w10_eat",
+        "jsonPointer": "/scenarios/22/dialog/8/ko",
+        "sourceLevel": "A1",
+        "quote": "다 해서 만 천 원이에요.",
+        "contextSha256": "9acb311e6af25318f11c0d5a007e5ba7c75f14bc0d56c26202f0fa55b52341d0",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "합계를 제시하는 다 해서이지 원인·결과 설명이 아니다. 표면 문자열로 해당 Phase의 이유 제시를 충족시키지 않는다. 2026-09-15 재검수: 인접 대사 자연화(Jin 판정) 반영, 인용 구절·해당 대사 불변."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "9acb311e6af25318f11c0d5a007e5ba7c75f14bc0d56c26202f0fa55b52341d0",
+        "contextSha256": "68105e14a356fcc7ab2d987f981c4e4a93b5a3d3cca54198315e92c274bcfd28",
+        "quote": "다 해서 만 천 원이에요.",
+        "originalReviewSha256": "7b053ab7f6c46157df21cc96d51d0e9b60c89cb7e7aa66a7c932f43bdce9a2f8",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 합계 제시의 다 해서라는 제외 사유 유지."
+      }
     },
     {
       "phaseId": "KP05",
@@ -488,13 +908,43 @@
       "recordId": "a2_w10_buy",
       "jsonPointer": "/scenarios/21/dialog/3/ko",
       "sourceLevel": "A2",
-      "quote": "두 봉지 사면 좀 싸게 해 주실 수 있어요?",
-      "contextSha256": "c58c4c7c3a0da3c767cae368499fd15b82ef103e292a923d4c2e0d750243943d",
+      "quote": "두 봉지 사면 좀 깎아 주실 수 있어요?",
+      "contextSha256": "394818962e9fb79bda32468654f83c60597e2b37cfecd7b3126d739d8c2562d3",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "두 봉지 구매라는 조건으로 할인을 문의하고 다음 응답이 그 조건의 가격을 제시한다. 조건만으로 이미 구매·할인을 완료한 것으로 세지 않는다."
+      "rationaleKo": "두 봉지 구매라는 조건으로 할인을 문의하고 다음 응답이 그 조건의 가격을 제시한다. 조건만으로 이미 구매·할인을 완료한 것으로 세지 않는다.",
+      "originalReview": {
+        "phaseId": "KP05",
+        "grammarKey": "G2:-으면",
+        "sourcePath": "assets/data/scenarios_a2.json",
+        "recordId": "a2_w10_buy",
+        "jsonPointer": "/scenarios/21/dialog/3/ko",
+        "sourceLevel": "A2",
+        "quote": "두 봉지 사면 좀 싸게 해 주실 수 있어요?",
+        "contextSha256": "c58c4c7c3a0da3c767cae368499fd15b82ef103e292a923d4c2e0d750243943d",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "두 봉지 구매라는 조건으로 할인을 문의하고 다음 응답이 그 조건의 가격을 제시한다. 조건만으로 이미 구매·할인을 완료한 것으로 세지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "c58c4c7c3a0da3c767cae368499fd15b82ef103e292a923d4c2e0d750243943d",
+        "contextSha256": "394818962e9fb79bda32468654f83c60597e2b37cfecd7b3126d739d8c2562d3",
+        "quote": "두 봉지 사면 좀 깎아 주실 수 있어요?",
+        "originalReviewSha256": "81e3038f7fba8c7e64e66ac002a30a27e68ad146867ad686cbfe3ac82ee033f4",
+        "note": "대사가 ‘깎아 주실 수 있어요?’로 자연화됨. 두 봉지 구매 조건으로 할인을 묻고 다음 응답이 그 조건의 가격을 제시하는 맥락 유지."
+      }
     },
     {
       "phaseId": "KP05",
@@ -504,12 +954,42 @@
       "jsonPointer": "/scenarios/8/dialog/0/ko",
       "sourceLevel": "A2",
       "quote": "이 사진 올려도 돼?",
-      "contextSha256": "3af3ba8a9a4d7bb4ae80f19bccdddf2dd288a2767238e67b680d816cca807593",
+      "contextSha256": "88f922da05bd7eda0e8f3c671ba271783185d269093a2e283e66623f4ea2b7e5",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "사진 게시 허가를 묻는다. 첫 사진은 상대가 꺼리고 다음 사진만 허용하므로 모든 사진에 대한 허가로 일반화하지 않는다."
+      "rationaleKo": "사진 게시 허가를 묻는다. 첫 사진은 상대가 꺼리고 다음 사진만 허용하므로 모든 사진에 대한 허가로 일반화하지 않는다.",
+      "originalReview": {
+        "phaseId": "KP05",
+        "grammarKey": "G2:-어도 되다",
+        "sourcePath": "assets/data/scenarios_a2.json",
+        "recordId": "group_chat_photo_permission",
+        "jsonPointer": "/scenarios/8/dialog/0/ko",
+        "sourceLevel": "A2",
+        "quote": "이 사진 올려도 돼?",
+        "contextSha256": "3af3ba8a9a4d7bb4ae80f19bccdddf2dd288a2767238e67b680d816cca807593",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "사진 게시 허가를 묻는다. 첫 사진은 상대가 꺼리고 다음 사진만 허용하므로 모든 사진에 대한 허가로 일반화하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "3af3ba8a9a4d7bb4ae80f19bccdddf2dd288a2767238e67b680d816cca807593",
+        "contextSha256": "88f922da05bd7eda0e8f3c671ba271783185d269093a2e283e66623f4ea2b7e5",
+        "quote": "이 사진 올려도 돼?",
+        "originalReviewSha256": "4fc67f460df5cfcc100671f7f9c041bafd64c66aede8c2510029a23cd87e5ac2",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 첫 사진은 꺼리고 다음 사진만 허용하는 흐름 유지. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP05",
@@ -519,12 +999,42 @@
       "jsonPointer": "/scenarios/8/dialog/5/ko",
       "sourceLevel": "A2",
       "quote": "올리기 전에 물어봐 줘서 고마워.",
-      "contextSha256": "3af3ba8a9a4d7bb4ae80f19bccdddf2dd288a2767238e67b680d816cca807593",
+      "contextSha256": "88f922da05bd7eda0e8f3c671ba271783185d269093a2e283e66623f4ea2b7e5",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "사진 속 당사자를 위해 먼저 질문한 행동에 감사를 표현한다. 도움을 준 사람과 받은 사람의 역할을 바꾸지 않는다."
+      "rationaleKo": "사진 속 당사자를 위해 먼저 질문한 행동에 감사를 표현한다. 도움을 준 사람과 받은 사람의 역할을 바꾸지 않는다.",
+      "originalReview": {
+        "phaseId": "KP05",
+        "grammarKey": "G2:-어 주다",
+        "sourcePath": "assets/data/scenarios_a2.json",
+        "recordId": "group_chat_photo_permission",
+        "jsonPointer": "/scenarios/8/dialog/5/ko",
+        "sourceLevel": "A2",
+        "quote": "올리기 전에 물어봐 줘서 고마워.",
+        "contextSha256": "3af3ba8a9a4d7bb4ae80f19bccdddf2dd288a2767238e67b680d816cca807593",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "사진 속 당사자를 위해 먼저 질문한 행동에 감사를 표현한다. 도움을 준 사람과 받은 사람의 역할을 바꾸지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "3af3ba8a9a4d7bb4ae80f19bccdddf2dd288a2767238e67b680d816cca807593",
+        "contextSha256": "88f922da05bd7eda0e8f3c671ba271783185d269093a2e283e66623f4ea2b7e5",
+        "quote": "올리기 전에 물어봐 줘서 고마워.",
+        "originalReviewSha256": "3770061b69ddde1c8c75434c913d869831d323e8182e5380037f24bb98a9b359",
+        "note": "인용 구절과 해당 문장 불변, 2026-12 대사 자연화로 인접 대사만 바뀜. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP05",
@@ -549,12 +1059,42 @@
       "jsonPointer": "/scenarios/4/dialog/4/ko",
       "sourceLevel": "A2",
       "quote": "좋아하는 드라마 있어요?",
-      "contextSha256": "6164f628ded8d60e4e16804c9913b429486fed25fe266e612010e37e61da4620",
+      "contextSha256": "6a761837f7183a5dcbb9e6111676bf189baf73a5eb2ce70d1cf8a092316fb9ea",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "좋아하는이 드라마를 꾸미는 실제 동사 관형절이다. 드라마가 누군가를 좋아한다는 행위자 역할로 뒤집지 않는다."
+      "rationaleKo": "좋아하는이 드라마를 꾸미는 실제 동사 관형절이다. 드라마가 누군가를 좋아한다는 행위자 역할로 뒤집지 않는다.",
+      "originalReview": {
+        "phaseId": "KP06",
+        "grammarKey": "G2:-는2",
+        "sourcePath": "assets/data/scenarios_a2.json",
+        "recordId": "favorite_drama_chat",
+        "jsonPointer": "/scenarios/4/dialog/4/ko",
+        "sourceLevel": "A2",
+        "quote": "좋아하는 드라마 있어요?",
+        "contextSha256": "6164f628ded8d60e4e16804c9913b429486fed25fe266e612010e37e61da4620",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "좋아하는이 드라마를 꾸미는 실제 동사 관형절이다. 드라마가 누군가를 좋아한다는 행위자 역할로 뒤집지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "6164f628ded8d60e4e16804c9913b429486fed25fe266e612010e37e61da4620",
+        "contextSha256": "6a761837f7183a5dcbb9e6111676bf189baf73a5eb2ce70d1cf8a092316fb9ea",
+        "quote": "좋아하는 드라마 있어요?",
+        "originalReviewSha256": "bbdef20e42f87469509a45c446fc49ec6b4164d25475e2432d7b1ac7989f09b9",
+        "note": "인용 구절과 해당 문장 불변, 2026-12 대사 자연화로 인접 대사만 바뀜. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP06",
@@ -564,12 +1104,42 @@
       "jsonPointer": "/scenarios/0/dialog/4/ko",
       "sourceLevel": "A2",
       "quote": "큰 사이즈는 이 색이 없어요.",
-      "contextSha256": "74be1269679e1a1dc5d53bb70b83c15ed38f1a9841fa867c78a1d60219308913",
+      "contextSha256": "886df730c553c6175657e1236678876d8b1a84320c74c82dd18e73b76eddefd0",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "큰이 사이즈의 성질을 꾸민다. 과거에만 컸다는 뜻의 동사 과거 관형형으로 읽지 않는다."
+      "rationaleKo": "큰이 사이즈의 성질을 꾸민다. 과거에만 컸다는 뜻의 동사 과거 관형형으로 읽지 않는다.",
+      "originalReview": {
+        "phaseId": "KP06",
+        "grammarKey": "G2:-은3",
+        "sourcePath": "assets/data/scenarios_a2.json",
+        "recordId": "clothing_refund_size",
+        "jsonPointer": "/scenarios/0/dialog/4/ko",
+        "sourceLevel": "A2",
+        "quote": "큰 사이즈는 이 색이 없어요.",
+        "contextSha256": "74be1269679e1a1dc5d53bb70b83c15ed38f1a9841fa867c78a1d60219308913",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "큰이 사이즈의 성질을 꾸민다. 과거에만 컸다는 뜻의 동사 과거 관형형으로 읽지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "74be1269679e1a1dc5d53bb70b83c15ed38f1a9841fa867c78a1d60219308913",
+        "contextSha256": "886df730c553c6175657e1236678876d8b1a84320c74c82dd18e73b76eddefd0",
+        "quote": "큰 사이즈는 이 색이 없어요.",
+        "originalReviewSha256": "fa80bdda3239964cd1eb0d97d127a2732c909f34c07b4d63315de97a00d5af8d",
+        "note": "인용 구절 불변, 해당 문장에 ‘죄송한데,’가 덧붙고 인접 대사도 자연화됨. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP06",
@@ -578,13 +1148,43 @@
       "recordId": "forgot_house_key",
       "jsonPointer": "/scenarios/5/dialog/4/ko",
       "sourceLevel": "A2",
-      "quote": "혼자 가기 좀 어려워.",
-      "contextSha256": "5e730ff44f81f1de5a73c12dad9aa9083fed4a29014661acd5d44922cf75fc51",
+      "quote": "나 혼자 설명하기 좀 어려워.",
+      "contextSha256": "773c247d7c0b84685d0bd8da22ca292f2314fb6311c8ac467e7be9df1c0e4c94",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "가기라는 행동 명사형이 어렵다는 평가의 대상이다. 특정 인물이 어렵다고 한 것으로 바꾸지 않는다."
+      "rationaleKo": "설명하기라는 행동 명사형이 어렵다는 평가의 대상이다. 특정 인물이 어렵다고 한 것으로 바꾸지 않는다.",
+      "originalReview": {
+        "phaseId": "KP06",
+        "grammarKey": "G2:-기",
+        "sourcePath": "assets/data/scenarios_a2.json",
+        "recordId": "forgot_house_key",
+        "jsonPointer": "/scenarios/5/dialog/4/ko",
+        "sourceLevel": "A2",
+        "quote": "혼자 가기 좀 어려워.",
+        "contextSha256": "5e730ff44f81f1de5a73c12dad9aa9083fed4a29014661acd5d44922cf75fc51",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "가기라는 행동 명사형이 어렵다는 평가의 대상이다. 특정 인물이 어렵다고 한 것으로 바꾸지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "5e730ff44f81f1de5a73c12dad9aa9083fed4a29014661acd5d44922cf75fc51",
+        "contextSha256": "773c247d7c0b84685d0bd8da22ca292f2314fb6311c8ac467e7be9df1c0e4c94",
+        "quote": "나 혼자 설명하기 좀 어려워.",
+        "originalReviewSha256": "284e6f0917196718c134739ffff489ab8a80a836c9712e95e9095d84d0a44033",
+        "note": "대사가 ‘나 혼자 설명하기 좀 어려워’로 바뀜. 동사 명사형 -기가 어렵다의 평가 대상인 기능 유지, 대상 동사만 가다→설명하다로 바뀌어 근거를 갱신."
+      }
     },
     {
       "phaseId": "KP06",
@@ -609,12 +1209,42 @@
       "jsonPointer": "/scenarios/4/dialog/0/ko",
       "sourceLevel": "A2",
       "quote": "한국에 온 지 얼마나 됐어요?",
-      "contextSha256": "6164f628ded8d60e4e16804c9913b429486fed25fe266e612010e37e61da4620",
+      "contextSha256": "6a761837f7183a5dcbb9e6111676bf189baf73a5eb2ce70d1cf8a092316fb9ea",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "한국 도착 이후 경과 시간을 묻고 다음 응답이 세 달이라고 답한다. 현재 오고 있는 동작이나 세 달 내내 이동한 뜻이 아니다."
+      "rationaleKo": "한국 도착 이후 경과 시간을 묻고 다음 응답이 세 달이라고 답한다. 현재 오고 있는 동작이나 세 달 내내 이동한 뜻이 아니다.",
+      "originalReview": {
+        "phaseId": "KP06",
+        "grammarKey": "G2:-은 지2",
+        "sourcePath": "assets/data/scenarios_a2.json",
+        "recordId": "favorite_drama_chat",
+        "jsonPointer": "/scenarios/4/dialog/0/ko",
+        "sourceLevel": "A2",
+        "quote": "한국에 온 지 얼마나 됐어요?",
+        "contextSha256": "6164f628ded8d60e4e16804c9913b429486fed25fe266e612010e37e61da4620",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "한국 도착 이후 경과 시간을 묻고 다음 응답이 세 달이라고 답한다. 현재 오고 있는 동작이나 세 달 내내 이동한 뜻이 아니다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "6164f628ded8d60e4e16804c9913b429486fed25fe266e612010e37e61da4620",
+        "contextSha256": "6a761837f7183a5dcbb9e6111676bf189baf73a5eb2ce70d1cf8a092316fb9ea",
+        "quote": "한국에 온 지 얼마나 됐어요?",
+        "originalReviewSha256": "8e055d67d8b4de18ae2160dc835f4a4d1a1694c665ad46c76dedc60604c8cefc",
+        "note": "인용 구절과 해당 문장 불변, 2026-12 대사 자연화로 인접 대사만 바뀜. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP06",
@@ -623,13 +1253,43 @@
       "recordId": "library_card_problem",
       "jsonPointer": "/scenarios/11/dialog/1/ko",
       "sourceLevel": "A2",
-      "quote": "한 번 다시 찍어 보세요.",
-      "contextSha256": "39cbcbfdb739436f6ffc9e5519f89e32d9a23dfad8901d18826f0f1d4a5c9106",
+      "quote": "다시 한번 찍어 보세요.",
+      "contextSha256": "efd02bf13789b07e99c4e969b1df7185469bc824849511a169b2790a470b6f51",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "직원이 작동하지 않는 카드를 다시 시도해 보도록 권한다. 다음 응답은 재시도해도 실패했으므로 권유를 성공 완료로 세지 않는다."
+      "rationaleKo": "직원이 작동하지 않는 카드를 다시 시도해 보도록 권한다. 다음 응답은 재시도해도 실패했으므로 권유를 성공 완료로 세지 않는다.",
+      "originalReview": {
+        "phaseId": "KP06",
+        "grammarKey": "G2:-어 보다",
+        "sourcePath": "assets/data/scenarios_a2.json",
+        "recordId": "library_card_problem",
+        "jsonPointer": "/scenarios/11/dialog/1/ko",
+        "sourceLevel": "A2",
+        "quote": "한 번 다시 찍어 보세요.",
+        "contextSha256": "39cbcbfdb739436f6ffc9e5519f89e32d9a23dfad8901d18826f0f1d4a5c9106",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "직원이 작동하지 않는 카드를 다시 시도해 보도록 권한다. 다음 응답은 재시도해도 실패했으므로 권유를 성공 완료로 세지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "39cbcbfdb739436f6ffc9e5519f89e32d9a23dfad8901d18826f0f1d4a5c9106",
+        "contextSha256": "efd02bf13789b07e99c4e969b1df7185469bc824849511a169b2790a470b6f51",
+        "quote": "다시 한번 찍어 보세요.",
+        "originalReviewSha256": "0c20d176fdea1a9bd6213c28a3c47bc439dcd84d4202aee587f4f2f4721dd3b5",
+        "note": "어순이 ‘다시 한번 찍어 보세요’로 바뀜. 재시도 권유와 다음 응답의 실패 맥락 유지. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP06",
@@ -639,12 +1299,42 @@
       "jsonPointer": "/scenarios/4/dialog/5/ko",
       "sourceLevel": "A2",
       "quote": "‘봄밤’을 보고 있어요.",
-      "contextSha256": "6164f628ded8d60e4e16804c9913b429486fed25fe266e612010e37e61da4620",
+      "contextSha256": "6a761837f7183a5dcbb9e6111676bf189baf73a5eb2ce70d1cf8a092316fb9ea",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "요즘 드라마를 본다는 대화 속 지속·진행 활동이다. 가입 이후 경과 기간을 나타내는 표현과 구분한다."
+      "rationaleKo": "요즘 드라마를 본다는 대화 속 지속·진행 활동이다. 가입 이후 경과 기간을 나타내는 표현과 구분한다.",
+      "originalReview": {
+        "phaseId": "KP06",
+        "grammarKey": "G1:-고 있다",
+        "sourcePath": "assets/data/scenarios_a2.json",
+        "recordId": "favorite_drama_chat",
+        "jsonPointer": "/scenarios/4/dialog/5/ko",
+        "sourceLevel": "A2",
+        "quote": "‘봄밤’을 보고 있어요.",
+        "contextSha256": "6164f628ded8d60e4e16804c9913b429486fed25fe266e612010e37e61da4620",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "요즘 드라마를 본다는 대화 속 지속·진행 활동이다. 가입 이후 경과 기간을 나타내는 표현과 구분한다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "6164f628ded8d60e4e16804c9913b429486fed25fe266e612010e37e61da4620",
+        "contextSha256": "6a761837f7183a5dcbb9e6111676bf189baf73a5eb2ce70d1cf8a092316fb9ea",
+        "quote": "‘봄밤’을 보고 있어요.",
+        "originalReviewSha256": "d779ad9209cdfecad7aa4f7ebe5faa6bdb01b5167a57f24767776f54d3daba3c",
+        "note": "인용 구절 불변, 해당 문장에 ‘대화’가 ‘대사’로 바뀌고 인접 대사도 자연화됨. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP06",
@@ -654,12 +1344,42 @@
       "jsonPointer": "/scenarios/4/dialog/0/ko",
       "sourceLevel": "A2",
       "quote": "한국에 온 지 얼마나 됐어요?",
-      "contextSha256": "6164f628ded8d60e4e16804c9913b429486fed25fe266e612010e37e61da4620",
+      "contextSha256": "6a761837f7183a5dcbb9e6111676bf189baf73a5eb2ce70d1cf8a092316fb9ea",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "과거 도착을 포함하지만 묻는 문법은 경과 시간 -은 지이다. 경험 유무의 -은 적이 있다 형태가 없으므로 서로 바꾸지 않는다."
+      "rationaleKo": "과거 도착을 포함하지만 묻는 문법은 경과 시간 -은 지이다. 경험 유무의 -은 적이 있다 형태가 없으므로 서로 바꾸지 않는다.",
+      "originalReview": {
+        "phaseId": "KP06",
+        "grammarKey": "G2:-은 적이 있다",
+        "sourcePath": "assets/data/scenarios_a2.json",
+        "recordId": "favorite_drama_chat",
+        "jsonPointer": "/scenarios/4/dialog/0/ko",
+        "sourceLevel": "A2",
+        "quote": "한국에 온 지 얼마나 됐어요?",
+        "contextSha256": "6164f628ded8d60e4e16804c9913b429486fed25fe266e612010e37e61da4620",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "과거 도착을 포함하지만 묻는 문법은 경과 시간 -은 지이다. 경험 유무의 -은 적이 있다 형태가 없으므로 서로 바꾸지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "6164f628ded8d60e4e16804c9913b429486fed25fe266e612010e37e61da4620",
+        "contextSha256": "6a761837f7183a5dcbb9e6111676bf189baf73a5eb2ce70d1cf8a092316fb9ea",
+        "quote": "한국에 온 지 얼마나 됐어요?",
+        "originalReviewSha256": "166f3478207039f9ac772ad8c4bb72a4b4f124b1369232fe4886484017455018",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 경과 시간 -은 지이며 경험 유무 형태가 없다는 제외 사유 유지."
+      }
     },
     {
       "phaseId": "KP07",
@@ -684,12 +1404,42 @@
       "jsonPointer": "/scenarios/3/dialog/5/ko",
       "sourceLevel": "A2",
       "quote": "확인하고 다시 보낼게요.",
-      "contextSha256": "a8f40185f72e879d0cfe2ce0aaa8eca11ffbe8bb5d951fb6ce34637efd59f421",
+      "contextSha256": "f0455aee14dc88de3e4c21cb029967ad99efcd52f13b32708a2d5af961f98418",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "첨부를 빠뜨린 발신자가 자신이 확인 후 재발송하겠다고 약속한다. 수신자에게 확인 책임을 넘기는 말이 아니다."
+      "rationaleKo": "첨부를 빠뜨린 발신자가 자신이 확인 후 재발송하겠다고 약속한다. 수신자에게 확인 책임을 넘기는 말이 아니다.",
+      "originalReview": {
+        "phaseId": "KP07",
+        "grammarKey": "G2:-을게",
+        "sourcePath": "assets/data/scenarios_a2.json",
+        "recordId": "email_attachment_twice",
+        "jsonPointer": "/scenarios/3/dialog/5/ko",
+        "sourceLevel": "A2",
+        "quote": "확인하고 다시 보낼게요.",
+        "contextSha256": "a8f40185f72e879d0cfe2ce0aaa8eca11ffbe8bb5d951fb6ce34637efd59f421",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "첨부를 빠뜨린 발신자가 자신이 확인 후 재발송하겠다고 약속한다. 수신자에게 확인 책임을 넘기는 말이 아니다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "a8f40185f72e879d0cfe2ce0aaa8eca11ffbe8bb5d951fb6ce34637efd59f421",
+        "contextSha256": "f0455aee14dc88de3e4c21cb029967ad99efcd52f13b32708a2d5af961f98418",
+        "quote": "확인하고 다시 보낼게요.",
+        "originalReviewSha256": "0efe775693983c69827b20f5d8057c3253fc47be58a6266292714e8a21ffc2e1",
+        "note": "인용 구절과 해당 문장 불변, 2026-12 대사 자연화로 인접 대사만 바뀜. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP07",
@@ -713,13 +1463,43 @@
       "recordId": "package_wrong_door",
       "jsonPointer": "/scenarios/12/dialog/1/ko",
       "sourceLevel": "A2",
-      "quote": "제 택배가 여기 온 것 같아요.",
-      "contextSha256": "6cb0321e2f2b860eea21456c918a3a472c9fcf273be6d4730badf2a43c924282",
+      "quote": "제 택배가 여기 잘못 온 것 같아요.",
+      "contextSha256": "087cb6a1629e4c3b64338c02e6574b474b01b739ef7721249609c2665933d2d5",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "-은 것 같다의 과거 관형 변이로 배송 위치를 추정한다. 뒤에서 이름을 확인하므로 첫 발화의 추정과 최종 확인을 구별한다."
+      "rationaleKo": "-은 것 같다의 과거 관형 변이로 배송 위치를 추정한다. 뒤에서 이름을 확인하므로 첫 발화의 추정과 최종 확인을 구별한다.",
+      "originalReview": {
+        "phaseId": "KP07",
+        "grammarKey": "G2:-는 것 같다",
+        "sourcePath": "assets/data/scenarios_a2.json",
+        "recordId": "package_wrong_door",
+        "jsonPointer": "/scenarios/12/dialog/1/ko",
+        "sourceLevel": "A2",
+        "quote": "제 택배가 여기 온 것 같아요.",
+        "contextSha256": "6cb0321e2f2b860eea21456c918a3a472c9fcf273be6d4730badf2a43c924282",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "-은 것 같다의 과거 관형 변이로 배송 위치를 추정한다. 뒤에서 이름을 확인하므로 첫 발화의 추정과 최종 확인을 구별한다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "6cb0321e2f2b860eea21456c918a3a472c9fcf273be6d4730badf2a43c924282",
+        "contextSha256": "087cb6a1629e4c3b64338c02e6574b474b01b739ef7721249609c2665933d2d5",
+        "quote": "제 택배가 여기 잘못 온 것 같아요.",
+        "originalReviewSha256": "516732a1f0776c5ef7a36b4c55195b41ddb7fef4ff791fad895a5d1518319293",
+        "note": "대사에 ‘옆집인데요’와 ‘잘못’이 더해짐. -은 것 같다로 배송 위치를 추정하고 뒤에서 이름을 확인하는 흐름 유지."
+      }
     },
     {
       "phaseId": "KP07",
@@ -729,12 +1509,42 @@
       "jsonPointer": "/scenarios/7/dialog/1/ko",
       "sourceLevel": "A2",
       "quote": "집에 일이 생겨서 오늘은 못 갈 것 같아.",
-      "contextSha256": "00573f28cfb23bee3b8df718c618fb2a0ed9021dc0b0afff1735489da5e3131d",
+      "contextSha256": "84d2fd211b391df3f3dc6ef9810bd3e27d6452a68a88d0de3fe9df295eeff39d",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "집안 사정이 생긴 것을 불참의 이유로 설명한다. 말끝의 유보적 판단을 무시한 확정 완료로 읽지 않는다."
+      "rationaleKo": "집안 사정이 생긴 것을 불참의 이유로 설명한다. 말끝의 유보적 판단을 무시한 확정 완료로 읽지 않는다.",
+      "originalReview": {
+        "phaseId": "KP07",
+        "grammarKey": "G1:-어서",
+        "sourcePath": "assets/data/scenarios_a2.json",
+        "recordId": "friend_cancelled_plan",
+        "jsonPointer": "/scenarios/7/dialog/1/ko",
+        "sourceLevel": "A2",
+        "quote": "집에 일이 생겨서 오늘은 못 갈 것 같아.",
+        "contextSha256": "00573f28cfb23bee3b8df718c618fb2a0ed9021dc0b0afff1735489da5e3131d",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "집안 사정이 생긴 것을 불참의 이유로 설명한다. 말끝의 유보적 판단을 무시한 확정 완료로 읽지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "00573f28cfb23bee3b8df718c618fb2a0ed9021dc0b0afff1735489da5e3131d",
+        "contextSha256": "84d2fd211b391df3f3dc6ef9810bd3e27d6452a68a88d0de3fe9df295eeff39d",
+        "quote": "집에 일이 생겨서 오늘은 못 갈 것 같아.",
+        "originalReviewSha256": "dbd6367c5b62cb2fec05102d6f71c4e07048eb5e1026325f5dbb53c783f30ed9",
+        "note": "인용 구절과 해당 문장 불변, 2026-12 대사 자연화로 인접 대사만 바뀜. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP07",
@@ -744,12 +1554,42 @@
       "jsonPointer": "/scenarios/7/dialog/3/ko",
       "sourceLevel": "A2",
       "quote": "기다리게 해서 더 미안해.",
-      "contextSha256": "00573f28cfb23bee3b8df718c618fb2a0ed9021dc0b0afff1735489da5e3131d",
+      "contextSha256": "84d2fd211b391df3f3dc6ef9810bd3e27d6452a68a88d0de3fe9df295eeff39d",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "기다리도록 목적을 정하는 용례가 아니라 상대를 기다리게 만든 사동적 결과에 대한 사과다. 동일한 게 문자열로 목적 요구를 채우지 않는다."
+      "rationaleKo": "기다리도록 목적을 정하는 용례가 아니라 상대를 기다리게 만든 사동적 결과에 대한 사과다. 동일한 게 문자열로 목적 요구를 채우지 않는다.",
+      "originalReview": {
+        "phaseId": "KP07",
+        "grammarKey": "G2:-게2",
+        "sourcePath": "assets/data/scenarios_a2.json",
+        "recordId": "friend_cancelled_plan",
+        "jsonPointer": "/scenarios/7/dialog/3/ko",
+        "sourceLevel": "A2",
+        "quote": "기다리게 해서 더 미안해.",
+        "contextSha256": "00573f28cfb23bee3b8df718c618fb2a0ed9021dc0b0afff1735489da5e3131d",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "기다리도록 목적을 정하는 용례가 아니라 상대를 기다리게 만든 사동적 결과에 대한 사과다. 동일한 게 문자열로 목적 요구를 채우지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "00573f28cfb23bee3b8df718c618fb2a0ed9021dc0b0afff1735489da5e3131d",
+        "contextSha256": "84d2fd211b391df3f3dc6ef9810bd3e27d6452a68a88d0de3fe9df295eeff39d",
+        "quote": "기다리게 해서 더 미안해.",
+        "originalReviewSha256": "69dfedc5d1b03d13064a7ce210782266a69df52df19ec0150d756e3b503c0cdb",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 기다리게 만든 결과에 대한 사과이며 목적의 -게가 아니라는 제외 사유 유지."
+      }
     },
     {
       "phaseId": "KP07",
@@ -774,12 +1614,42 @@
       "jsonPointer": "/scenarios/10/dialog/2/ko",
       "sourceLevel": "A2",
       "quote": "다음 버스는 내일 아침이야.",
-      "contextSha256": "91d3266de9f2b7da396fe977154e05164801de00dc3744dc9f4ebb5af10e74f7",
+      "contextSha256": "a52cdea48a1995ba88e2cd1f3f83bae05742c38bf856405e682802865e05f838",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "버스가 없다는 제약은 있지만 다음에는 택시를 찾아보자고 한다. 정확한 수밖에 없다 형태도 없고 걷기만 가능하다고 단정할 문맥도 아니다."
+      "rationaleKo": "버스가 없다는 제약은 있지만 다음에는 택시를 찾아보자고 한다. 정확한 수밖에 없다 형태도 없고 걷기만 가능하다고 단정할 문맥도 아니다.",
+      "originalReview": {
+        "phaseId": "KP07",
+        "grammarKey": "G2:-을 수밖에 없다",
+        "sourcePath": "assets/data/scenarios_a2.json",
+        "recordId": "jeju_bus_missed",
+        "jsonPointer": "/scenarios/10/dialog/2/ko",
+        "sourceLevel": "A2",
+        "quote": "다음 버스는 내일 아침이야.",
+        "contextSha256": "91d3266de9f2b7da396fe977154e05164801de00dc3744dc9f4ebb5af10e74f7",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "버스가 없다는 제약은 있지만 다음에는 택시를 찾아보자고 한다. 정확한 수밖에 없다 형태도 없고 걷기만 가능하다고 단정할 문맥도 아니다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "91d3266de9f2b7da396fe977154e05164801de00dc3744dc9f4ebb5af10e74f7",
+        "contextSha256": "a52cdea48a1995ba88e2cd1f3f83bae05742c38bf856405e682802865e05f838",
+        "quote": "다음 버스는 내일 아침이야.",
+        "originalReviewSha256": "e888ac78900d35fd64d9403b376bac349b5d9e9136051756b4101ff48bc2f255",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 다음 대사가 여전히 택시라는 대안을 찾으므로 -을 수밖에 없다 형태·문맥이 없다는 제외 사유 유지."
+      }
     },
     {
       "phaseId": "KP07",
@@ -789,12 +1659,42 @@
       "jsonPointer": "/scenarios/26/dialog/5/ko",
       "sourceLevel": "A2",
       "quote": "수진이한테도 연락해 볼까?",
-      "contextSha256": "e95687126e92ad34516fd1a6b55077216eef484178b1ffe387ecaee7c0736326",
+      "contextSha256": "b5d50ef7536f34073695f9677221a97f540da008716b367045487f1d18f61790",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "연락 시도의 -어 보다와 제안 -을까의 결합이다. 잠정 의도의 -을까 보다와 어순·기능이 달라 같은 문법으로 세지 않는다."
+      "rationaleKo": "연락 시도의 -어 보다와 제안 -을까의 결합이다. 잠정 의도의 -을까 보다와 어순·기능이 달라 같은 문법으로 세지 않는다.",
+      "originalReview": {
+        "phaseId": "KP07",
+        "grammarKey": "G2:-을까 보다",
+        "sourcePath": "assets/data/scenarios_a2.json",
+        "recordId": "a2_w10_friends",
+        "jsonPointer": "/scenarios/26/dialog/5/ko",
+        "sourceLevel": "A2",
+        "quote": "수진이한테도 연락해 볼까?",
+        "contextSha256": "e95687126e92ad34516fd1a6b55077216eef484178b1ffe387ecaee7c0736326",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "연락 시도의 -어 보다와 제안 -을까의 결합이다. 잠정 의도의 -을까 보다와 어순·기능이 달라 같은 문법으로 세지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "e95687126e92ad34516fd1a6b55077216eef484178b1ffe387ecaee7c0736326",
+        "contextSha256": "b5d50ef7536f34073695f9677221a97f540da008716b367045487f1d18f61790",
+        "quote": "수진이한테도 연락해 볼까?",
+        "originalReviewSha256": "cfc6daaba46f53d151394cc5ab3016c3ff7a194aab7c86c9fc506491b24503a2",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. -어 보다와 -을까의 결합이라는 제외 사유 유지."
+      }
     },
     {
       "phaseId": "KP08",
@@ -804,7 +1704,7 @@
       "jsonPointer": "/scenarios/23/dialog/0/ko",
       "sourceLevel": "A2",
       "quote": "수진아, 나 좀 떨려. 추석이라 부모님께 뭐라고 인사하면 좋을까?",
-      "contextSha256": "849e03b58bec1e2cf18726ed829abfed26cf099c7a08ffaabc9e833221348856",
+      "contextSha256": "d94495858d00b33ca07fce323f0d1b466d47ad240ab2f6c380de359a00d0528d",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -825,19 +1725,36 @@
         "reviewer": "Astra",
         "rationaleKo": "인사를 받는 높임 대상이 부모님이다. 부모님이 질문이나 인사의 발신자가 된다고 바꾸지 않는다."
       },
+      "priorSourceRevalidations": [
+        {
+          "reviewer": "Codex",
+          "status": "MODEL_QA_PASS",
+          "reviewedOn": "2026-10-03",
+          "checks": [
+            "exact-quote",
+            "adjacent-context",
+            "grammar-function"
+          ],
+          "previousContextSha256": "6b1854b5fe005cc6312e5b4f579c91e82b7bc9acdad3008c0666d52db11f49c7",
+          "contextSha256": "849e03b58bec1e2cf18726ed829abfed26cf099c7a08ffaabc9e833221348856",
+          "quote": "수진아, 나 좀 떨려. 추석이라 부모님께 뭐라고 인사하면 좋을까?",
+          "originalReviewSha256": "aabf3fb755a6c1a2525de9c6fe5fa84bf7b5d666f66c1ef3e933d476120f98c3"
+        }
+      ],
       "sourceRevalidation": {
-        "reviewer": "Codex",
+        "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-10-03",
+        "reviewedOn": "2026-12-24",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "6b1854b5fe005cc6312e5b4f579c91e82b7bc9acdad3008c0666d52db11f49c7",
-        "contextSha256": "849e03b58bec1e2cf18726ed829abfed26cf099c7a08ffaabc9e833221348856",
+        "contextSha256": "d94495858d00b33ca07fce323f0d1b466d47ad240ab2f6c380de359a00d0528d",
         "quote": "수진아, 나 좀 떨려. 추석이라 부모님께 뭐라고 인사하면 좋을까?",
-        "originalReviewSha256": "aabf3fb755a6c1a2525de9c6fe5fa84bf7b5d666f66c1ef3e933d476120f98c3"
+        "originalReviewSha256": "aabf3fb755a6c1a2525de9c6fe5fa84bf7b5d666f66c1ef3e933d476120f98c3",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사(선물 크기·존댓말)만 바뀜. 부모님을 높이는 수신자 조사 께 판정 유지."
       }
     },
     {
@@ -848,12 +1765,42 @@
       "jsonPointer": "/scenarios/18/dialog/3/ko",
       "sourceLevel": "A2",
       "quote": "여기는 12B네요.",
-      "contextSha256": "30bb4e2a909b3661d118963a37a58b784ea38e558cd716a80ed245b284558d20",
+      "contextSha256": "bb375058a48b4223e5c313b88ec15edfd5a92ba19a8c502da08cb9a8bef77d12",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "좌석 번호를 잘못 봤다는 설명 후 현재 좌석을 새로 확인하는 반응이다. 좌석을 바꾸라는 지시 자체와 구별한다."
+      "rationaleKo": "좌석 번호를 잘못 봤다는 설명 후 현재 좌석을 새로 확인하는 반응이다. 좌석을 바꾸라는 지시 자체와 구별한다.",
+      "originalReview": {
+        "phaseId": "KP08",
+        "grammarKey": "G2:-네",
+        "sourcePath": "assets/data/scenarios_a2.json",
+        "recordId": "train_seat_swap",
+        "jsonPointer": "/scenarios/18/dialog/3/ko",
+        "sourceLevel": "A2",
+        "quote": "여기는 12B네요.",
+        "contextSha256": "30bb4e2a909b3661d118963a37a58b784ea38e558cd716a80ed245b284558d20",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "좌석 번호를 잘못 봤다는 설명 후 현재 좌석을 새로 확인하는 반응이다. 좌석을 바꾸라는 지시 자체와 구별한다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "30bb4e2a909b3661d118963a37a58b784ea38e558cd716a80ed245b284558d20",
+        "contextSha256": "bb375058a48b4223e5c313b88ec15edfd5a92ba19a8c502da08cb9a8bef77d12",
+        "quote": "여기는 12B네요.",
+        "originalReviewSha256": "e3bc74d8d079d229580a417a5a644dba0c974eec14f624bf7989bf14b9a6a54e",
+        "note": "인용 구절과 해당 문장 불변, 2026-12 대사 자연화로 인접 대사만 바뀜. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP08",
@@ -863,7 +1810,7 @@
       "jsonPointer": "/scenarios/22/dialog/5/ko",
       "sourceLevel": "A2",
       "quote": "아, 그렇군요.",
-      "contextSha256": "c4953e4e58ddc59597fd3eeb51388a3e5796534208eb0538d8968fafcb5698b5",
+      "contextSha256": "fe0fe98dba2378c1e29b69fbf0003533c4f41d406fd1ccc46f058d6ab9727df3",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -884,19 +1831,36 @@
         "reviewer": "Astra",
         "rationaleKo": "분리수거 요일 설명을 듣고 새로 알게 된 점을 받아들이는 -군요 활용이다. 요일을 새로 지시하는 발화가 아니다. 2026-09-15 재검수: 인접 대사 자연화(Jin 판정) 반영, 인용 구절·해당 대사 불변."
       },
+      "priorSourceRevalidations": [
+        {
+          "reviewer": "Codex",
+          "status": "MODEL_QA_PASS",
+          "reviewedOn": "2026-10-03",
+          "checks": [
+            "exact-quote",
+            "adjacent-context",
+            "grammar-function"
+          ],
+          "previousContextSha256": "e1ab702e5658362d4e6b1fb05635accc0cf86dfd8bc3acb58b430a9b450f1b53",
+          "contextSha256": "c4953e4e58ddc59597fd3eeb51388a3e5796534208eb0538d8968fafcb5698b5",
+          "quote": "아, 그렇군요.",
+          "originalReviewSha256": "9dff7ca333639e5013688d54619bab8bf807a3822e6825b2a6e82993bfddd23b"
+        }
+      ],
       "sourceRevalidation": {
-        "reviewer": "Codex",
+        "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-10-03",
+        "reviewedOn": "2026-12-24",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "e1ab702e5658362d4e6b1fb05635accc0cf86dfd8bc3acb58b430a9b450f1b53",
-        "contextSha256": "c4953e4e58ddc59597fd3eeb51388a3e5796534208eb0538d8968fafcb5698b5",
+        "contextSha256": "fe0fe98dba2378c1e29b69fbf0003533c4f41d406fd1ccc46f058d6ab9727df3",
         "quote": "아, 그렇군요.",
-        "originalReviewSha256": "9dff7ca333639e5013688d54619bab8bf807a3822e6825b2a6e82993bfddd23b"
+        "originalReviewSha256": "9dff7ca333639e5013688d54619bab8bf807a3822e6825b2a6e82993bfddd23b",
+        "note": "인용 구절 불변, 해당 문장의 뒷부분 ‘놓아요’가 ‘내놔요’로 바뀌고 인접 대사도 자연화됨. 설명을 듣고 새로 알게 된 점을 받아들이는 -군요 판정 유지."
       }
     },
     {
@@ -906,8 +1870,8 @@
       "recordId": "a2_w10_apt",
       "jsonPointer": "/scenarios/22/dialog/0/ko",
       "sourceLevel": "A2",
-      "quote": "안녕하세요. 이사 오셨죠?",
-      "contextSha256": "c4953e4e58ddc59597fd3eeb51388a3e5796534208eb0538d8968fafcb5698b5",
+      "quote": "새로 이사 오셨죠?",
+      "contextSha256": "fe0fe98dba2378c1e29b69fbf0003533c4f41d406fd1ccc46f058d6ab9727df3",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -928,19 +1892,36 @@
         "reviewer": "Astra",
         "rationaleKo": "막 이사한 상황을 확인하는 -지요 축약형이다. 높임을 포함한 해요체 수용 예이고 합의된 친구 반말 산출을 인증하지 않는다. 2026-09-15 재검수: 인접 대사 자연화(Jin 판정) 반영, 인용 구절·해당 대사 불변."
       },
+      "priorSourceRevalidations": [
+        {
+          "reviewer": "Codex",
+          "status": "MODEL_QA_PASS",
+          "reviewedOn": "2026-10-03",
+          "checks": [
+            "exact-quote",
+            "adjacent-context",
+            "grammar-function"
+          ],
+          "previousContextSha256": "e1ab702e5658362d4e6b1fb05635accc0cf86dfd8bc3acb58b430a9b450f1b53",
+          "contextSha256": "c4953e4e58ddc59597fd3eeb51388a3e5796534208eb0538d8968fafcb5698b5",
+          "quote": "안녕하세요. 이사 오셨죠?",
+          "originalReviewSha256": "d63217f8f3717ab7afda3d39603924322daab75c115ef9c942c43f1c7b02080f"
+        }
+      ],
       "sourceRevalidation": {
-        "reviewer": "Codex",
+        "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-10-03",
+        "reviewedOn": "2026-12-24",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "e1ab702e5658362d4e6b1fb05635accc0cf86dfd8bc3acb58b430a9b450f1b53",
-        "contextSha256": "c4953e4e58ddc59597fd3eeb51388a3e5796534208eb0538d8968fafcb5698b5",
-        "quote": "안녕하세요. 이사 오셨죠?",
-        "originalReviewSha256": "d63217f8f3717ab7afda3d39603924322daab75c115ef9c942c43f1c7b02080f"
+        "contextSha256": "fe0fe98dba2378c1e29b69fbf0003533c4f41d406fd1ccc46f058d6ab9727df3",
+        "quote": "새로 이사 오셨죠?",
+        "originalReviewSha256": "d63217f8f3717ab7afda3d39603924322daab75c115ef9c942c43f1c7b02080f",
+        "note": "대사가 ‘새로 이사 오셨죠?’로 바뀜. 이사한 상황을 확인하는 -지요 축약형 기능 유지."
       }
     },
     {
@@ -951,12 +1932,42 @@
       "jsonPointer": "/scenarios/12/dialog/3/ko",
       "sourceLevel": "A2",
       "quote": "상자에 제 이름이 적혀 있어요.",
-      "contextSha256": "6cb0321e2f2b860eea21456c918a3a472c9fcf273be6d4730badf2a43c924282",
+      "contextSha256": "087cb6a1629e4c3b64338c02e6574b474b01b739ef7721249609c2665933d2d5",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "이름이 쓰인 뒤 유지되는 결과 상태가 배송 상자의 소유자 확인 근거다. 쓰는 동작이 진행 중인 것으로 읽지 않는다."
+      "rationaleKo": "이름이 쓰인 뒤 유지되는 결과 상태가 배송 상자의 소유자 확인 근거다. 쓰는 동작이 진행 중인 것으로 읽지 않는다.",
+      "originalReview": {
+        "phaseId": "KP08",
+        "grammarKey": "G2:-어 있다",
+        "sourcePath": "assets/data/scenarios_a2.json",
+        "recordId": "package_wrong_door",
+        "jsonPointer": "/scenarios/12/dialog/3/ko",
+        "sourceLevel": "A2",
+        "quote": "상자에 제 이름이 적혀 있어요.",
+        "contextSha256": "6cb0321e2f2b860eea21456c918a3a472c9fcf273be6d4730badf2a43c924282",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "이름이 쓰인 뒤 유지되는 결과 상태가 배송 상자의 소유자 확인 근거다. 쓰는 동작이 진행 중인 것으로 읽지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "6cb0321e2f2b860eea21456c918a3a472c9fcf273be6d4730badf2a43c924282",
+        "contextSha256": "087cb6a1629e4c3b64338c02e6574b474b01b739ef7721249609c2665933d2d5",
+        "quote": "상자에 제 이름이 적혀 있어요.",
+        "originalReviewSha256": "02634db4e70bc44bb4be6408a5e61dab49f3cdae1409a1641f6840d448ab722b",
+        "note": "인용 구절과 해당 문장 불변, 2026-12 대사 자연화로 인접 대사만 바뀜. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP08",
@@ -966,12 +1977,42 @@
       "jsonPointer": "/scenarios/3/dialog/1/ko",
       "sourceLevel": "A2",
       "quote": "어? 다시 보냈는데요.",
-      "contextSha256": "a8f40185f72e879d0cfe2ce0aaa8eca11ffbe8bb5d951fb6ce34637efd59f421",
+      "contextSha256": "f0455aee14dc88de3e4c21cb029967ad99efcd52f13b32708a2d5af961f98418",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "앞말의 첨부 부재에 맞서 발송했다고 대응하는 문맥이다. 감탄형의 긍정적 놀라움 요구를 이 문장만으로 충족했다고 하지 않는다."
+      "rationaleKo": "앞말의 첨부 부재에 맞서 발송했다고 대응하는 문맥이다. 감탄형의 긍정적 놀라움 요구를 이 문장만으로 충족했다고 하지 않는다.",
+      "originalReview": {
+        "phaseId": "KP08",
+        "grammarKey": "G2:-는데2",
+        "sourcePath": "assets/data/scenarios_a2.json",
+        "recordId": "email_attachment_twice",
+        "jsonPointer": "/scenarios/3/dialog/1/ko",
+        "sourceLevel": "A2",
+        "quote": "어? 다시 보냈는데요.",
+        "contextSha256": "a8f40185f72e879d0cfe2ce0aaa8eca11ffbe8bb5d951fb6ce34637efd59f421",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "앞말의 첨부 부재에 맞서 발송했다고 대응하는 문맥이다. 감탄형의 긍정적 놀라움 요구를 이 문장만으로 충족했다고 하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "a8f40185f72e879d0cfe2ce0aaa8eca11ffbe8bb5d951fb6ce34637efd59f421",
+        "contextSha256": "f0455aee14dc88de3e4c21cb029967ad99efcd52f13b32708a2d5af961f98418",
+        "quote": "어? 다시 보냈는데요.",
+        "originalReviewSha256": "f7897db5f6536bbad71a7928daa33199791112c25bc9f3122c66db68553c4a87",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 첨부 부재에 대응하는 -는데요이며 감탄형 놀라움 용례가 아니라는 제외 사유 유지."
+      }
     },
     {
       "phaseId": "KP08",
@@ -981,12 +2022,42 @@
       "jsonPointer": "/scenarios/15/dialog/0/ko",
       "sourceLevel": "A2",
       "quote": "십 분쯤 늦을 것 같아.",
-      "contextSha256": "ead1e55300c9dc7e39496562eed7182d19dc4d035d78231b96d2e7ce5433f21d",
+      "contextSha256": "34404320fed1ff89cbdfe99a4cef4888ba28e4a2eaf856e60e133be314897d09",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "늦을 것 같다는 유보적 추정이다. 공지의 축약 명령·지시인 -을 것1으로 연결하면 화행이 달라진다."
+      "rationaleKo": "늦을 것 같다는 유보적 추정이다. 공지의 축약 명령·지시인 -을 것1으로 연결하면 화행이 달라진다.",
+      "originalReview": {
+        "phaseId": "KP08",
+        "grammarKey": "G2:-을 것1",
+        "sourcePath": "assets/data/scenarios_a2.json",
+        "recordId": "running_late",
+        "jsonPointer": "/scenarios/15/dialog/0/ko",
+        "sourceLevel": "A2",
+        "quote": "십 분쯤 늦을 것 같아.",
+        "contextSha256": "ead1e55300c9dc7e39496562eed7182d19dc4d035d78231b96d2e7ce5433f21d",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "늦을 것 같다는 유보적 추정이다. 공지의 축약 명령·지시인 -을 것1으로 연결하면 화행이 달라진다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "ead1e55300c9dc7e39496562eed7182d19dc4d035d78231b96d2e7ce5433f21d",
+        "contextSha256": "34404320fed1ff89cbdfe99a4cef4888ba28e4a2eaf856e60e133be314897d09",
+        "quote": "십 분쯤 늦을 것 같아.",
+        "originalReviewSha256": "dc45d225696396eb22416611e6c037cb2343fef52f3bfe2324f24bd3c0c037c3",
+        "note": "인용 구절 불변, 해당 문장에 ‘지하철이 늦어서’가 덧붙고 인접 대사도 자연화됨. 유보적 추정이며 -을 것1 지시가 아니라는 제외 사유 유지."
+      }
     },
     {
       "phaseId": "KP09",
@@ -3051,12 +4122,42 @@
       "jsonPointer": "/scenarios/4/dialog/2/ko",
       "sourceLevel": "B2",
       "quote": "어떤 메뉴가 남아 있는지 알려 주시겠어요?",
-      "contextSha256": "09dc4d431ec26a227a05ea14e8c64599687ed27fda555dd65cef837bff123e30",
+      "contextSha256": "fc0f61a4f24689cfd8673a7c8e9224fbacffa28f82e41e8bae9632b34c30e14a",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "남은 메뉴라는 미지 정보를 내포 의문으로 묻는다. 먹은 것과 남은 것을 다음 발화가 구분한다. 기존 대화·미디어의 수용 용례 여부를 확인한 것이며 산출 평가·자유 숙달의 근거가 아니다."
+      "rationaleKo": "남은 메뉴라는 미지 정보를 내포 의문으로 묻는다. 먹은 것과 남은 것을 다음 발화가 구분한다. 기존 대화·미디어의 수용 용례 여부를 확인한 것이며 산출 평가·자유 숙달의 근거가 아니다.",
+      "originalReview": {
+        "phaseId": "KP14",
+        "grammarKey": "G4:-는지",
+        "sourcePath": "assets/data/scenarios_b2.json",
+        "recordId": "delivery_refund_evidence",
+        "jsonPointer": "/scenarios/4/dialog/2/ko",
+        "sourceLevel": "B2",
+        "quote": "어떤 메뉴가 남아 있는지 알려 주시겠어요?",
+        "contextSha256": "09dc4d431ec26a227a05ea14e8c64599687ed27fda555dd65cef837bff123e30",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "남은 메뉴라는 미지 정보를 내포 의문으로 묻는다. 먹은 것과 남은 것을 다음 발화가 구분한다. 기존 대화·미디어의 수용 용례 여부를 확인한 것이며 산출 평가·자유 숙달의 근거가 아니다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "09dc4d431ec26a227a05ea14e8c64599687ed27fda555dd65cef837bff123e30",
+        "contextSha256": "fc0f61a4f24689cfd8673a7c8e9224fbacffa28f82e41e8bae9632b34c30e14a",
+        "quote": "어떤 메뉴가 남아 있는지 알려 주시겠어요?",
+        "originalReviewSha256": "1ae0e1ab27b65c53d9d38df5f44f92e6f6486436261b43e32c5005eb313e6dc8",
+        "note": "인용 구절과 해당 문장 불변, 2026-12 대사 자연화로 인접 대사만 바뀜. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP15",
@@ -3156,7 +4257,7 @@
       "jsonPointer": "/scenarios/22/dialog/1/ko",
       "sourceLevel": "B2",
       "quote": "지난주에 제출한 이의신청이 기각됐다는 문자를 받아서 다시 연락드렸습니다.",
-      "contextSha256": "eb47253719f4f279943c479c787f021c7e62a9ddea9695fb0f8229655cf29510",
+      "contextSha256": "07c54946a75596e9c2ffe832766b426a0f77a096e0d9cf27e7485e864af08790",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -3177,19 +4278,36 @@
         "reviewer": "Astra",
         "rationaleKo": "-다는은 문자를 수식하는 인용 관형형이다. 축약 전언 종결 -대요의 실제 용례는 아니다. 기존 대화·미디어의 수용 용례 여부를 확인한 것이며 산출 평가·자유 숙달의 근거가 아니다."
       },
+      "priorSourceRevalidations": [
+        {
+          "reviewer": "Codex",
+          "status": "MODEL_QA_PASS",
+          "reviewedOn": "2026-10-03",
+          "checks": [
+            "exact-quote",
+            "adjacent-context",
+            "grammar-function"
+          ],
+          "previousContextSha256": "0ad9653d0633463f7a1e2567c7d0a363c0ed6a9ece326c8eebac3e6190568d42",
+          "contextSha256": "eb47253719f4f279943c479c787f021c7e62a9ddea9695fb0f8229655cf29510",
+          "quote": "지난주에 제출한 이의신청이 기각됐다는 문자를 받아서 다시 연락드렸습니다.",
+          "originalReviewSha256": "86f7992d38382e4b6c6c43bc374a162ce0ab3f4f6ef04d75e8d946c957845a07"
+        }
+      ],
       "sourceRevalidation": {
-        "reviewer": "Codex",
+        "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-10-03",
+        "reviewedOn": "2026-12-24",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "0ad9653d0633463f7a1e2567c7d0a363c0ed6a9ece326c8eebac3e6190568d42",
-        "contextSha256": "eb47253719f4f279943c479c787f021c7e62a9ddea9695fb0f8229655cf29510",
+        "contextSha256": "07c54946a75596e9c2ffe832766b426a0f77a096e0d9cf27e7485e864af08790",
         "quote": "지난주에 제출한 이의신청이 기각됐다는 문자를 받아서 다시 연락드렸습니다.",
-        "originalReviewSha256": "86f7992d38382e4b6c6c43bc374a162ce0ab3f4f6ef04d75e8d946c957845a07"
+        "originalReviewSha256": "86f7992d38382e4b6c6c43bc374a162ce0ab3f4f6ef04d75e8d946c957845a07",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 문자를 수식하는 인용 관형형 -다는이며 -대요 종결이 아니라는 제외 사유 유지."
       }
     },
     {
@@ -4085,12 +5203,42 @@
       "jsonPointer": "/scenarios/2/dialog/2/ko",
       "sourceLevel": "C1",
       "quote": "자막은 ‘그렇습니다’로 끝나 있네.",
-      "contextSha256": "6ef1813e5434bc97aecb63f517166e4a1a1859e3b906d1d1f1182dc2979b75dc",
+      "contextSha256": "42658a5779a4f96d5a6c903a56776f8451dda2330d5d989c9e03748a81464922",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "편집된 자막의 유지되는 결과 상태다. 뒤 대화는 전언과 낮은 확신이 자막에서 사라졌음을 지적한다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
+      "rationaleKo": "편집된 자막의 유지되는 결과 상태다. 뒤 대화는 전언과 낮은 확신이 자막에서 사라졌음을 지적한다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다.",
+      "originalReview": {
+        "phaseId": "KP19",
+        "grammarKey": "G2:-어 있다",
+        "sourcePath": "assets/data/scenarios_c1.json",
+        "recordId": "ai_translation_voice_loss",
+        "jsonPointer": "/scenarios/2/dialog/2/ko",
+        "sourceLevel": "C1",
+        "quote": "자막은 ‘그렇습니다’로 끝나 있네.",
+        "contextSha256": "6ef1813e5434bc97aecb63f517166e4a1a1859e3b906d1d1f1182dc2979b75dc",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "편집된 자막의 유지되는 결과 상태다. 뒤 대화는 전언과 낮은 확신이 자막에서 사라졌음을 지적한다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "6ef1813e5434bc97aecb63f517166e4a1a1859e3b906d1d1f1182dc2979b75dc",
+        "contextSha256": "42658a5779a4f96d5a6c903a56776f8451dda2330d5d989c9e03748a81464922",
+        "quote": "자막은 ‘그렇습니다’로 끝나 있네.",
+        "originalReviewSha256": "2626df3a13bc8b049139a85858a7dbadb3f6bf6ea7af17e907a491b7fb542d79",
+        "note": "인용 구절 불변, 해당 문장에 ‘근데’가 앞에 붙고 인접 대사도 자연화됨. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP19",
@@ -4100,7 +5248,7 @@
       "jsonPointer": "/scenarios/24/dialog/3/ko",
       "sourceLevel": "C1",
       "quote": "지원자 중 한 명이 예전에 같이 연구했던 후배입니다.",
-      "contextSha256": "51de3f204feb44cae5a69a2927af28e22ad0469a7f1db6396724f3bd46dd4a10",
+      "contextSha256": "1e4918380784d497be78e437e3f5b61ccc0823d6d3b88e8f086ce4a9541ade41",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -4121,19 +5269,36 @@
         "reviewer": "Astra",
         "rationaleKo": "과거에 함께 연구한 완료 경험을 회고하는 관형형이다. 심사 제외는 해당 지원자 한 명이며 다른 네 건과 구별한다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
       },
+      "priorSourceRevalidations": [
+        {
+          "reviewer": "Codex",
+          "status": "MODEL_QA_PASS",
+          "reviewedOn": "2026-10-03",
+          "checks": [
+            "exact-quote",
+            "adjacent-context",
+            "grammar-function"
+          ],
+          "previousContextSha256": "1aa495ab5824787f06a70e5e51d374d0bf074f438071f343885dfcfc156b7c34",
+          "contextSha256": "51de3f204feb44cae5a69a2927af28e22ad0469a7f1db6396724f3bd46dd4a10",
+          "quote": "지원자 중 한 명이 예전에 같이 연구했던 후배입니다.",
+          "originalReviewSha256": "456e445385b6d5671bfb51be3e57fb68987b3b3323bdf8871e3bee3a7c045490"
+        }
+      ],
       "sourceRevalidation": {
-        "reviewer": "Codex",
+        "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-10-03",
+        "reviewedOn": "2026-12-24",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "1aa495ab5824787f06a70e5e51d374d0bf074f438071f343885dfcfc156b7c34",
-        "contextSha256": "51de3f204feb44cae5a69a2927af28e22ad0469a7f1db6396724f3bd46dd4a10",
+        "contextSha256": "1e4918380784d497be78e437e3f5b61ccc0823d6d3b88e8f086ce4a9541ade41",
         "quote": "지원자 중 한 명이 예전에 같이 연구했던 후배입니다.",
-        "originalReviewSha256": "456e445385b6d5671bfb51be3e57fb68987b3b3323bdf8871e3bee3a7c045490"
+        "originalReviewSha256": "456e445385b6d5671bfb51be3e57fb68987b3b3323bdf8871e3bee3a7c045490",
+        "note": "인용 구절과 해당 문장 불변, 2026-12 대사 자연화로 인접 대사만 바뀜. 문법 기능 판정 유지."
       }
     },
     {
@@ -4144,7 +5309,7 @@
       "jsonPointer": "/scenarios/29/dialog/2/ko",
       "sourceLevel": "C1",
       "quote": "응, 애정이 있으니까 그런 것도 괜찮다고 생각한 것 같아.",
-      "contextSha256": "321e995ba90444cece320631c08def3775f2ba456b92acdf164a1b4f30c11b8f",
+      "contextSha256": "e8e9bb74a223cf049b7914a19b77e9b59a53c6930d3decab501b0444d86a7763",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -4165,19 +5330,36 @@
         "reviewer": "Astra",
         "rationaleKo": "촬영자의 생각을 직접 확인하지 않고 추측하는 은 것 같다 변이다. 이어지는 사생활 침해 반론을 고려하면 촬영 허락이나 안전성을 인정하는 말이 아니다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
       },
+      "priorSourceRevalidations": [
+        {
+          "reviewer": "Codex",
+          "status": "MODEL_QA_PASS",
+          "reviewedOn": "2026-10-03",
+          "checks": [
+            "exact-quote",
+            "adjacent-context",
+            "grammar-function"
+          ],
+          "previousContextSha256": "0059a57eb207912b096f32c26a32cdacbec5fdfb158ece72aeba2f50467dfed9",
+          "contextSha256": "321e995ba90444cece320631c08def3775f2ba456b92acdf164a1b4f30c11b8f",
+          "quote": "응, 애정이 있으니까 그런 것도 괜찮다고 생각한 것 같아.",
+          "originalReviewSha256": "6f55406541dc3a4259322877801f086d32da3a176267f1484f625d5f8a2dcc9a"
+        }
+      ],
       "sourceRevalidation": {
-        "reviewer": "Codex",
+        "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-10-03",
+        "reviewedOn": "2026-12-24",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "0059a57eb207912b096f32c26a32cdacbec5fdfb158ece72aeba2f50467dfed9",
-        "contextSha256": "321e995ba90444cece320631c08def3775f2ba456b92acdf164a1b4f30c11b8f",
+        "contextSha256": "e8e9bb74a223cf049b7914a19b77e9b59a53c6930d3decab501b0444d86a7763",
         "quote": "응, 애정이 있으니까 그런 것도 괜찮다고 생각한 것 같아.",
-        "originalReviewSha256": "6f55406541dc3a4259322877801f086d32da3a176267f1484f625d5f8a2dcc9a"
+        "originalReviewSha256": "6f55406541dc3a4259322877801f086d32da3a176267f1484f625d5f8a2dcc9a",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 이어지는 사생활 침해 반론 유지. 문법 기능 판정 유지."
       }
     },
     {
@@ -4188,7 +5370,7 @@
       "jsonPointer": "/scenarios/29/dialog/5/ko",
       "sourceLevel": "C1",
       "quote": "이슈가 커지는 과정에서 그런 조심스러운 목소리가 배제되기 쉬워.",
-      "contextSha256": "321e995ba90444cece320631c08def3775f2ba456b92acdf164a1b4f30c11b8f",
+      "contextSha256": "e8e9bb74a223cf049b7914a19b77e9b59a53c6930d3decab501b0444d86a7763",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -4209,19 +5391,36 @@
         "reviewer": "Astra",
         "rationaleKo": "이슈 확대 상황에서 배제될 경향을 말하는 기 쉽다 용례이며 실행 편의의 의미가 아니다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
       },
+      "priorSourceRevalidations": [
+        {
+          "reviewer": "Codex",
+          "status": "MODEL_QA_PASS",
+          "reviewedOn": "2026-10-03",
+          "checks": [
+            "exact-quote",
+            "adjacent-context",
+            "grammar-function"
+          ],
+          "previousContextSha256": "0059a57eb207912b096f32c26a32cdacbec5fdfb158ece72aeba2f50467dfed9",
+          "contextSha256": "321e995ba90444cece320631c08def3775f2ba456b92acdf164a1b4f30c11b8f",
+          "quote": "이슈가 커지는 과정에서 그런 조심스러운 목소리가 배제되기 쉬워.",
+          "originalReviewSha256": "8afd155d2e149eda5055e3749756ddfbd142fa5fe6d2e1923af89a096b3b518d"
+        }
+      ],
       "sourceRevalidation": {
-        "reviewer": "Codex",
+        "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-10-03",
+        "reviewedOn": "2026-12-24",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "0059a57eb207912b096f32c26a32cdacbec5fdfb158ece72aeba2f50467dfed9",
-        "contextSha256": "321e995ba90444cece320631c08def3775f2ba456b92acdf164a1b4f30c11b8f",
+        "contextSha256": "e8e9bb74a223cf049b7914a19b77e9b59a53c6930d3decab501b0444d86a7763",
         "quote": "이슈가 커지는 과정에서 그런 조심스러운 목소리가 배제되기 쉬워.",
-        "originalReviewSha256": "8afd155d2e149eda5055e3749756ddfbd142fa5fe6d2e1923af89a096b3b518d"
+        "originalReviewSha256": "8afd155d2e149eda5055e3749756ddfbd142fa5fe6d2e1923af89a096b3b518d",
+        "note": "인용 구절과 해당 문장 불변, 2026-12 대사 자연화로 인접 대사만 바뀜. 문법 기능 판정 유지."
       }
     },
     {
@@ -4231,13 +5430,43 @@
       "recordId": "c1_w10_labor",
       "jsonPointer": "/scenarios/23/dialog/3/ko",
       "sourceLevel": "C1",
-      "quote": "화난 고객을 진정시키느라 회의 시간을 넘긴 나머지 다른 업무가 밀린 적도 많습니다.",
-      "contextSha256": "7cd8f86e36441ebecaaa202a5f5fa70e92af49df6010fab9cad972aafbf2536b",
+      "quote": "화난 고객을 진정시키느라 진을 다 뺀 나머지, 정작 제 일은 밀린 적도 많습니다.",
+      "contextSha256": "adafdd4ec4a64a087f2891fab0e5ce57138cda4e9d3d2af42e24ce695bbfd63f",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "정해진 시간을 넘긴 결과 다른 업무가 지연된 누적 경험이며 남은 수량을 뜻하지 않는다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
+      "rationaleKo": "고객을 진정시키느라 진을 다 뺀 결과 정작 자기 업무가 밀린 누적 경험이며 남은 수량을 뜻하지 않는다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다.",
+      "originalReview": {
+        "phaseId": "KP22",
+        "grammarKey": "G5:-은 나머지",
+        "sourcePath": "assets/data/scenarios_c1.json",
+        "recordId": "c1_w10_labor",
+        "jsonPointer": "/scenarios/23/dialog/3/ko",
+        "sourceLevel": "C1",
+        "quote": "화난 고객을 진정시키느라 회의 시간을 넘긴 나머지 다른 업무가 밀린 적도 많습니다.",
+        "contextSha256": "7cd8f86e36441ebecaaa202a5f5fa70e92af49df6010fab9cad972aafbf2536b",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "정해진 시간을 넘긴 결과 다른 업무가 지연된 누적 경험이며 남은 수량을 뜻하지 않는다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "7cd8f86e36441ebecaaa202a5f5fa70e92af49df6010fab9cad972aafbf2536b",
+        "contextSha256": "adafdd4ec4a64a087f2891fab0e5ce57138cda4e9d3d2af42e24ce695bbfd63f",
+        "quote": "화난 고객을 진정시키느라 진을 다 뺀 나머지, 정작 제 일은 밀린 적도 많습니다.",
+        "originalReviewSha256": "d86e7a25404c2e7d1b58a58aa2f4f4e2703e3ff07baaed001b2a4e2ac113ea0a",
+        "note": "대사가 ‘진을 다 뺀 나머지, 정작 제 일은 밀린’으로 바뀜. 동사 관형형 -은 나머지가 지나친 소진의 결과를 잇는 기능 유지."
+      }
     },
     {
       "phaseId": "KP24",
@@ -4247,7 +5476,7 @@
       "jsonPointer": "/scenarios/28/dialog/0/ko",
       "sourceLevel": "C1",
       "quote": "오랜만이다. 요즘 통 연락이 안 됐네.",
-      "contextSha256": "33a2af6aa901b8d7176a8a095c290c59e5d94677791fba560d5f610ba1052f2b",
+      "contextSha256": "1c7b059a3f7f4e0186a6c5adf18e2c775a506b6dc19d37347158d2f38a00ffef",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -4268,19 +5497,36 @@
         "reviewer": "Astra",
         "rationaleKo": "오랜만의 만남에서 최근 연락 단절을 알아차리는 평가다. 뒤에 서운함과 사정 설명이 이어져 말끝만으로 기쁨을 단정하지 않는다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
       },
+      "priorSourceRevalidations": [
+        {
+          "reviewer": "Codex",
+          "status": "MODEL_QA_PASS",
+          "reviewedOn": "2026-10-03",
+          "checks": [
+            "exact-quote",
+            "adjacent-context",
+            "grammar-function"
+          ],
+          "previousContextSha256": "04bd1cd7bf14137780f6bf9e000b0d857326d382df811d5b5514b526dd90f889",
+          "contextSha256": "33a2af6aa901b8d7176a8a095c290c59e5d94677791fba560d5f610ba1052f2b",
+          "quote": "오랜만이다. 요즘 통 연락이 안 됐네.",
+          "originalReviewSha256": "97c9d74be28286011c89f97e0386bb8133214f8a0f605ba85741473777161583"
+        }
+      ],
       "sourceRevalidation": {
-        "reviewer": "Codex",
+        "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-10-03",
+        "reviewedOn": "2026-12-24",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "04bd1cd7bf14137780f6bf9e000b0d857326d382df811d5b5514b526dd90f889",
-        "contextSha256": "33a2af6aa901b8d7176a8a095c290c59e5d94677791fba560d5f610ba1052f2b",
+        "contextSha256": "1c7b059a3f7f4e0186a6c5adf18e2c775a506b6dc19d37347158d2f38a00ffef",
         "quote": "오랜만이다. 요즘 통 연락이 안 됐네.",
-        "originalReviewSha256": "97c9d74be28286011c89f97e0386bb8133214f8a0f605ba85741473777161583"
+        "originalReviewSha256": "97c9d74be28286011c89f97e0386bb8133214f8a0f605ba85741473777161583",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 뒤에 서운함과 사정 설명이 이어지는 흐름 유지. 문법 기능 판정 유지."
       }
     },
     {
@@ -4291,12 +5537,42 @@
       "jsonPointer": "/scenarios/2/dialog/2/ko",
       "sourceLevel": "C1",
       "quote": "자막은 ‘그렇습니다’로 끝나 있네.",
-      "contextSha256": "6ef1813e5434bc97aecb63f517166e4a1a1859e3b906d1d1f1182dc2979b75dc",
+      "contextSha256": "42658a5779a4f96d5a6c903a56776f8451dda2330d5d989c9e03748a81464922",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "눈앞 자막의 말끝을 알아차린 발화다. 이후 출처와 확신 손실을 논의하며 감탄을 무조건 긍정 감정으로 읽지 않는다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
+      "rationaleKo": "눈앞 자막의 말끝을 알아차린 발화다. 이후 출처와 확신 손실을 논의하며 감탄을 무조건 긍정 감정으로 읽지 않는다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다.",
+      "originalReview": {
+        "phaseId": "KP24",
+        "grammarKey": "G5:-네2",
+        "sourcePath": "assets/data/scenarios_c1.json",
+        "recordId": "ai_translation_voice_loss",
+        "jsonPointer": "/scenarios/2/dialog/2/ko",
+        "sourceLevel": "C1",
+        "quote": "자막은 ‘그렇습니다’로 끝나 있네.",
+        "contextSha256": "6ef1813e5434bc97aecb63f517166e4a1a1859e3b906d1d1f1182dc2979b75dc",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "눈앞 자막의 말끝을 알아차린 발화다. 이후 출처와 확신 손실을 논의하며 감탄을 무조건 긍정 감정으로 읽지 않는다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "6ef1813e5434bc97aecb63f517166e4a1a1859e3b906d1d1f1182dc2979b75dc",
+        "contextSha256": "42658a5779a4f96d5a6c903a56776f8451dda2330d5d989c9e03748a81464922",
+        "quote": "자막은 ‘그렇습니다’로 끝나 있네.",
+        "originalReviewSha256": "afa0aa9f0f079e3bcdf7d331d4a9baff4777f6ca7bcc6c3c5ee4c0ebbbf0633d",
+        "note": "인용 구절 불변, 해당 문장에 ‘근데’가 앞에 붙고 인접 대사도 자연화됨. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP19",
@@ -4314,29 +5590,14 @@
       "rationaleKo": "원문은 기 전에이며 기에 앞서의 정확한 형태 용례가 아니다. 유사한 선행 관계만으로 해당 형태를 충족시키지 않는다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
     },
     {
-      "phaseId": "KP19",
-      "grammarKey": "G5:-는 동시에",
-      "sourcePath": "assets/data/scenarios_c1.json",
-      "recordId": "gentrification_storefront",
-      "jsonPointer": "/scenarios/7/dialog/2/ko",
-      "sourceLevel": "C1",
-      "quote": "사람이 많이 찾게 된 성과와 오래 있던 가게가 밀려나는 문제는 동시에 일어날 수 있습니다.",
-      "contextSha256": "7f5bfe2dd6d82072499060d085b9e390411c4900a708a2970bc051a96251dad3",
-      "decision": "rejected",
-      "mode": "R",
-      "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
-      "rationaleKo": "원문은 명사 병렬 뒤 부사 동시에이며 는 동시에라는 문법 연결의 실제 형태가 아니다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
-    },
-    {
       "phaseId": "KP21",
       "grammarKey": "G5:-느니1",
       "sourcePath": "assets/data/scenarios_c1.json",
       "recordId": "c1_w10_uncertainty",
       "jsonPointer": "/scenarios/21/dialog/3/ko",
       "sourceLevel": "C1",
-      "quote": "불확실한 수치를 확정된 것처럼 보여줄 바에야 범위로 제시하는 게 낫습니다.",
-      "contextSha256": "c559c2561d173b37ca7d664f2a0e52a04d0e26d3826fbf0e04eb363296b96d35",
+      "quote": "괜히 확정된 것처럼 숫자 하나만 보여 드릴 바에야, 차라리 범위로 드리는 게 낫습니다.",
+      "contextSha256": "8a5b7794f2eab83f0c9219c1815e43d9e7c9f2ccc45da2222175fc9922d141b5",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -4357,19 +5618,36 @@
         "reviewer": "Astra",
         "rationaleKo": "바에야 비교 용례로 느니의 실제 형태가 아니다. 비교 기능의 재사용 가능성과 형태 충족을 나눈다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
       },
+      "priorSourceRevalidations": [
+        {
+          "reviewer": "Codex",
+          "status": "MODEL_QA_PASS",
+          "reviewedOn": "2026-10-03",
+          "checks": [
+            "exact-quote",
+            "adjacent-context",
+            "grammar-function"
+          ],
+          "previousContextSha256": "50ac9efe0861671743d41890c025e9392eb5a3709b8b928ef73b283e9ed33fff",
+          "contextSha256": "c559c2561d173b37ca7d664f2a0e52a04d0e26d3826fbf0e04eb363296b96d35",
+          "quote": "불확실한 수치를 확정된 것처럼 보여줄 바에야 범위로 제시하는 게 낫습니다.",
+          "originalReviewSha256": "e42b4338853563b6cdc01fd380e7ddcbb414bf2915bd8d757577e2998fb4a3ec"
+        }
+      ],
       "sourceRevalidation": {
-        "reviewer": "Codex",
+        "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-10-03",
+        "reviewedOn": "2026-12-24",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "50ac9efe0861671743d41890c025e9392eb5a3709b8b928ef73b283e9ed33fff",
-        "contextSha256": "c559c2561d173b37ca7d664f2a0e52a04d0e26d3826fbf0e04eb363296b96d35",
-        "quote": "불확실한 수치를 확정된 것처럼 보여줄 바에야 범위로 제시하는 게 낫습니다.",
-        "originalReviewSha256": "e42b4338853563b6cdc01fd380e7ddcbb414bf2915bd8d757577e2998fb4a3ec"
+        "contextSha256": "8a5b7794f2eab83f0c9219c1815e43d9e7c9f2ccc45da2222175fc9922d141b5",
+        "quote": "괜히 확정된 것처럼 숫자 하나만 보여 드릴 바에야, 차라리 범위로 드리는 게 낫습니다.",
+        "originalReviewSha256": "e42b4338853563b6cdc01fd380e7ddcbb414bf2915bd8d757577e2998fb4a3ec",
+        "note": "대사가 ‘숫자 하나만 보여 드릴 바에야, 차라리’로 바뀜. 여전히 -을 바에야 비교이며 느니 형태가 없다는 제외 사유 유지."
       }
     },
     {
@@ -4380,12 +5658,42 @@
       "jsonPointer": "/scenarios/26/dialog/5/ko",
       "sourceLevel": "C1",
       "quote": "네, 연령대에 따라 효과가 달라질 수 있어서 그 부분도 밝혀야 합니다.",
-      "contextSha256": "d120b6e5e902267430dd4e05435876de7f4fb8a5d5fc5dddbd7e30c8de46f815",
+      "contextSha256": "6756c3e284d1b79f9c716950449350c048daed2d10b4e6f077fcba97b0533dba",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "명사 연령대에 따라이며 생각하기에 따라처럼 동사 명사화 방식에 따른 변화 용례가 아니다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
+      "rationaleKo": "명사 연령대에 따라이며 생각하기에 따라처럼 동사 명사화 방식에 따른 변화 용례가 아니다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다.",
+      "originalReview": {
+        "phaseId": "KP22",
+        "grammarKey": "G5:-기에 따라",
+        "sourcePath": "assets/data/scenarios_c1.json",
+        "recordId": "c1_w10_methodology",
+        "jsonPointer": "/scenarios/26/dialog/5/ko",
+        "sourceLevel": "C1",
+        "quote": "네, 연령대에 따라 효과가 달라질 수 있어서 그 부분도 밝혀야 합니다.",
+        "contextSha256": "d120b6e5e902267430dd4e05435876de7f4fb8a5d5fc5dddbd7e30c8de46f815",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "명사 연령대에 따라이며 생각하기에 따라처럼 동사 명사화 방식에 따른 변화 용례가 아니다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "d120b6e5e902267430dd4e05435876de7f4fb8a5d5fc5dddbd7e30c8de46f815",
+        "contextSha256": "6756c3e284d1b79f9c716950449350c048daed2d10b4e6f077fcba97b0533dba",
+        "quote": "네, 연령대에 따라 효과가 달라질 수 있어서 그 부분도 밝혀야 합니다.",
+        "originalReviewSha256": "22e090e40361d0f195cb6af4f48ddfc98f823ce11b5fafce90e518d335ca58de",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 명사 연령대에 따라라는 제외 사유 유지."
+      }
     },
     {
       "phaseId": "KP23",
@@ -4395,7 +5703,7 @@
       "jsonPointer": "/scenarios/29/dialog/0/ko",
       "sourceLevel": "C1",
       "quote": "이 영상 봤어? 사생활 부분까지 다 찍혀서 퍼졌더라.",
-      "contextSha256": "321e995ba90444cece320631c08def3775f2ba456b92acdf164a1b4f30c11b8f",
+      "contextSha256": "e8e9bb74a223cf049b7914a19b77e9b59a53c6930d3decab501b0444d86a7763",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -4416,19 +5724,36 @@
         "reviewer": "Astra",
         "rationaleKo": "원문은 더라 종결이며 더라고의 정확한 형태 용례가 아니다. 회고 기능 유사성과 형태 연결을 분리한다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
       },
+      "priorSourceRevalidations": [
+        {
+          "reviewer": "Codex",
+          "status": "MODEL_QA_PASS",
+          "reviewedOn": "2026-10-03",
+          "checks": [
+            "exact-quote",
+            "adjacent-context",
+            "grammar-function"
+          ],
+          "previousContextSha256": "0059a57eb207912b096f32c26a32cdacbec5fdfb158ece72aeba2f50467dfed9",
+          "contextSha256": "321e995ba90444cece320631c08def3775f2ba456b92acdf164a1b4f30c11b8f",
+          "quote": "이 영상 봤어? 사생활 부분까지 다 찍혀서 퍼졌더라.",
+          "originalReviewSha256": "b24a2d21bd48adc0c44050f292c97683de0854315897424f77d3c7014881fc4a"
+        }
+      ],
       "sourceRevalidation": {
-        "reviewer": "Codex",
+        "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-10-03",
+        "reviewedOn": "2026-12-24",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "0059a57eb207912b096f32c26a32cdacbec5fdfb158ece72aeba2f50467dfed9",
-        "contextSha256": "321e995ba90444cece320631c08def3775f2ba456b92acdf164a1b4f30c11b8f",
+        "contextSha256": "e8e9bb74a223cf049b7914a19b77e9b59a53c6930d3decab501b0444d86a7763",
         "quote": "이 영상 봤어? 사생활 부분까지 다 찍혀서 퍼졌더라.",
-        "originalReviewSha256": "b24a2d21bd48adc0c44050f292c97683de0854315897424f77d3c7014881fc4a"
+        "originalReviewSha256": "b24a2d21bd48adc0c44050f292c97683de0854315897424f77d3c7014881fc4a",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 원문은 더라 종결이라는 제외 사유 유지."
       }
     },
     {
@@ -4439,12 +5764,42 @@
       "jsonPointer": "/scenarios/26/dialog/5/ko",
       "sourceLevel": "C1",
       "quote": "네, 연령대에 따라 효과가 달라질 수 있어서 그 부분도 밝혀야 합니다.",
-      "contextSha256": "d120b6e5e902267430dd4e05435876de7f4fb8a5d5fc5dddbd7e30c8de46f815",
+      "contextSha256": "6756c3e284d1b79f9c716950449350c048daed2d10b4e6f077fcba97b0533dba",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "기준에 따라 달라짐이며 오늘따라처럼 특정 시점이 유독 두드러지는 조사 용례가 아니다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
+      "rationaleKo": "기준에 따라 달라짐이며 오늘따라처럼 특정 시점이 유독 두드러지는 조사 용례가 아니다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다.",
+      "originalReview": {
+        "phaseId": "KP24",
+        "grammarKey": "G5:따라",
+        "sourcePath": "assets/data/scenarios_c1.json",
+        "recordId": "c1_w10_methodology",
+        "jsonPointer": "/scenarios/26/dialog/5/ko",
+        "sourceLevel": "C1",
+        "quote": "네, 연령대에 따라 효과가 달라질 수 있어서 그 부분도 밝혀야 합니다.",
+        "contextSha256": "d120b6e5e902267430dd4e05435876de7f4fb8a5d5fc5dddbd7e30c8de46f815",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "기준에 따라 달라짐이며 오늘따라처럼 특정 시점이 유독 두드러지는 조사 용례가 아니다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "d120b6e5e902267430dd4e05435876de7f4fb8a5d5fc5dddbd7e30c8de46f815",
+        "contextSha256": "6756c3e284d1b79f9c716950449350c048daed2d10b4e6f077fcba97b0533dba",
+        "quote": "네, 연령대에 따라 효과가 달라질 수 있어서 그 부분도 밝혀야 합니다.",
+        "originalReviewSha256": "aa78b47d018dd981b8de45ffbe9ed8407ad4fdde686794e9c0a0945c2d3ec636",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 기준에 따른 달라짐이라는 제외 사유 유지."
+      }
     },
     {
       "phaseId": "KP24",
@@ -4454,7 +5809,7 @@
       "jsonPointer": "/scenarios/29/dialog/1/ko",
       "sourceLevel": "C1",
       "quote": "봤어. 그런데 그거 팬이 몰래 찍은 거라며.",
-      "contextSha256": "321e995ba90444cece320631c08def3775f2ba456b92acdf164a1b4f30c11b8f",
+      "contextSha256": "e8e9bb74a223cf049b7914a19b77e9b59a53c6930d3decab501b0444d86a7763",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -4475,19 +5830,36 @@
         "reviewer": "Astra",
         "rationaleKo": "찍은 것이라는 명사화·전언 결합이며 들어가거라 같은 명령 종결이 아니다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
       },
+      "priorSourceRevalidations": [
+        {
+          "reviewer": "Codex",
+          "status": "MODEL_QA_PASS",
+          "reviewedOn": "2026-10-03",
+          "checks": [
+            "exact-quote",
+            "adjacent-context",
+            "grammar-function"
+          ],
+          "previousContextSha256": "0059a57eb207912b096f32c26a32cdacbec5fdfb158ece72aeba2f50467dfed9",
+          "contextSha256": "321e995ba90444cece320631c08def3775f2ba456b92acdf164a1b4f30c11b8f",
+          "quote": "봤어. 그런데 그거 팬이 몰래 찍은 거라며.",
+          "originalReviewSha256": "fbeb9f85e56de7798e6455be7eb2378a81b24076f9ae99f3ee0345b227e19b73"
+        }
+      ],
       "sourceRevalidation": {
-        "reviewer": "Codex",
+        "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-10-03",
+        "reviewedOn": "2026-12-24",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "0059a57eb207912b096f32c26a32cdacbec5fdfb158ece72aeba2f50467dfed9",
-        "contextSha256": "321e995ba90444cece320631c08def3775f2ba456b92acdf164a1b4f30c11b8f",
+        "contextSha256": "e8e9bb74a223cf049b7914a19b77e9b59a53c6930d3decab501b0444d86a7763",
         "quote": "봤어. 그런데 그거 팬이 몰래 찍은 거라며.",
-        "originalReviewSha256": "fbeb9f85e56de7798e6455be7eb2378a81b24076f9ae99f3ee0345b227e19b73"
+        "originalReviewSha256": "fbeb9f85e56de7798e6455be7eb2378a81b24076f9ae99f3ee0345b227e19b73",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 찍은 것이라는 명사화·전언 결합이라는 제외 사유 유지."
       }
     },
     {
@@ -4498,7 +5870,7 @@
       "jsonPointer": "/scenarios/24/dialog/4/ko",
       "sourceLevel": "C1",
       "quote": "그렇다면 그 지원자 심사에서는 빠지시는 게 좋겠습니다.",
-      "contextSha256": "51de3f204feb44cae5a69a2927af28e22ad0469a7f1db6396724f3bd46dd4a10",
+      "contextSha256": "1e4918380784d497be78e437e3f5b61ccc0823d6d3b88e8f086ce4a9541ade41",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -4519,19 +5891,36 @@
         "reviewer": "Astra",
         "rationaleKo": "시 형태는 있지만 여기서 높이는 주체는 대화 상대다. KP24의 친밀한 청자 문체 속 제삼자 주체 높임 보존을 이 구절만으로 충족했다고 하지 않는다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
       },
+      "priorSourceRevalidations": [
+        {
+          "reviewer": "Codex",
+          "status": "MODEL_QA_PASS",
+          "reviewedOn": "2026-10-03",
+          "checks": [
+            "exact-quote",
+            "adjacent-context",
+            "grammar-function"
+          ],
+          "previousContextSha256": "1aa495ab5824787f06a70e5e51d374d0bf074f438071f343885dfcfc156b7c34",
+          "contextSha256": "51de3f204feb44cae5a69a2927af28e22ad0469a7f1db6396724f3bd46dd4a10",
+          "quote": "그렇다면 그 지원자 심사에서는 빠지시는 게 좋겠습니다.",
+          "originalReviewSha256": "a1a9dc2186c17be1761971b32b8e904d8aba18bfad0eece655bfba75f90dc2b2"
+        }
+      ],
       "sourceRevalidation": {
-        "reviewer": "Codex",
+        "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-10-03",
+        "reviewedOn": "2026-12-24",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "1aa495ab5824787f06a70e5e51d374d0bf074f438071f343885dfcfc156b7c34",
-        "contextSha256": "51de3f204feb44cae5a69a2927af28e22ad0469a7f1db6396724f3bd46dd4a10",
+        "contextSha256": "1e4918380784d497be78e437e3f5b61ccc0823d6d3b88e8f086ce4a9541ade41",
         "quote": "그렇다면 그 지원자 심사에서는 빠지시는 게 좋겠습니다.",
-        "originalReviewSha256": "a1a9dc2186c17be1761971b32b8e904d8aba18bfad0eece655bfba75f90dc2b2"
+        "originalReviewSha256": "a1a9dc2186c17be1761971b32b8e904d8aba18bfad0eece655bfba75f90dc2b2",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 대화 상대를 높이는 격식 문맥이라 친밀체 속 제삼자 주체 높임이 아니라는 제외 사유 유지."
       }
     },
     {
@@ -6623,12 +8012,42 @@
       "jsonPointer": "/scenarios/2/dialog/4/ko",
       "sourceLevel": "C2",
       "quote": "단일화하되",
-      "contextSha256": "004b4e9746cbd2bb94d0ab86139fee9081728aba9037d9e931b742871260ebbc",
+      "contextSha256": "9fa7033985ae06144eabffb9a3278412d8c3603fc15d7b7df5cba926453c1ba5",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "대외 보상 책임의 단일화는 유지하면서 내부 원인은 각각 추적한다는 제한·병행 조건이다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다."
+      "rationaleKo": "대외 보상 책임의 단일화는 유지하면서 내부 원인은 각각 추적한다는 제한·병행 조건이다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다.",
+      "originalReview": {
+        "phaseId": "KP25",
+        "grammarKey": "G6:-되",
+        "sourcePath": "assets/data/scenarios_c2.json",
+        "recordId": "autonomous_delivery_liability",
+        "jsonPointer": "/scenarios/2/dialog/4/ko",
+        "sourceLevel": "C2",
+        "quote": "단일화하되",
+        "contextSha256": "004b4e9746cbd2bb94d0ab86139fee9081728aba9037d9e931b742871260ebbc",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "대외 보상 책임의 단일화는 유지하면서 내부 원인은 각각 추적한다는 제한·병행 조건이다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "004b4e9746cbd2bb94d0ab86139fee9081728aba9037d9e931b742871260ebbc",
+        "contextSha256": "9fa7033985ae06144eabffb9a3278412d8c3603fc15d7b7df5cba926453c1ba5",
+        "quote": "단일화하되",
+        "originalReviewSha256": "c6844eb44bda01fef78738bda8419119232a76461cc402850a3f76f8270c2420",
+        "note": "인용 구절 불변, 해당 문장이 ‘피해 보상 책임은 한 곳으로 단일화하되’로 자연화됨. 보상 단일화와 원인별 추적을 병행하는 -되 판정 유지."
+      }
     },
     {
       "phaseId": "KP25",
@@ -6638,12 +8057,42 @@
       "jsonPointer": "/scenarios/19/dialog/3/ko",
       "sourceLevel": "C2",
       "quote": "정확히 쓰되",
-      "contextSha256": "b9fa0f45d7cab5cfdc83a44b24c835803db5aab6313d6b7d2178f8d7acd6280b",
+      "contextSha256": "8fb9eb05672a6d490d5675e9b0aa5def775d7df9781133ae89f0abcfc15d2b97",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "의무·처벌의 정확성을 유지하며 수정·도움 요청도 함께 안내하자는 단서다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다."
+      "rationaleKo": "의무·처벌의 정확성을 유지하며 수정·도움 요청도 함께 안내하자는 단서다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다.",
+      "originalReview": {
+        "phaseId": "KP25",
+        "grammarKey": "G6:-되",
+        "sourcePath": "assets/data/scenarios_c2.json",
+        "recordId": "welfare_fraud_presumption",
+        "jsonPointer": "/scenarios/19/dialog/3/ko",
+        "sourceLevel": "C2",
+        "quote": "정확히 쓰되",
+        "contextSha256": "b9fa0f45d7cab5cfdc83a44b24c835803db5aab6313d6b7d2178f8d7acd6280b",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "의무·처벌의 정확성을 유지하며 수정·도움 요청도 함께 안내하자는 단서다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "b9fa0f45d7cab5cfdc83a44b24c835803db5aab6313d6b7d2178f8d7acd6280b",
+        "contextSha256": "8fb9eb05672a6d490d5675e9b0aa5def775d7df9781133ae89f0abcfc15d2b97",
+        "quote": "정확히 쓰되",
+        "originalReviewSha256": "204768cab519c4a36deb170d4a3f595c52cbc9ae73d5eeafcc22b539f7826aa9",
+        "note": "인용 구절 불변, 해당 문장 뒷부분이 구어로 자연화됨. 처벌 고지의 정확성을 유지하며 수정·도움 안내를 덧붙이는 -되 판정 유지."
+      }
     },
     {
       "phaseId": "KP25",
@@ -6696,13 +8145,43 @@
       "recordId": "housing_tax_intergenerational",
       "jsonPointer": "/scenarios/11/dialog/1/ko",
       "sourceLevel": "C2",
-      "quote": "부분은 있지만",
-      "contextSha256": "d1978bbc70e1dece8c2a7e8863802e431c6b57faebe3eb79e8aceeec2c264e49",
+      "quote": "부분도 있지만",
+      "contextSha256": "4ae17a1096e351c54c27424d690186aab3724bbdc5f3221895109ae5713d9d57",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "대조 의미가 있어도 지만은 마는과 다른 형식이므로 정확한 문법 용례로 세지 않는다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다."
+      "rationaleKo": "대조 의미가 있어도 지만은 마는과 다른 형식이므로 정확한 문법 용례로 세지 않는다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다.",
+      "originalReview": {
+        "phaseId": "KP26",
+        "grammarKey": "G6:마는",
+        "sourcePath": "assets/data/scenarios_c2.json",
+        "recordId": "housing_tax_intergenerational",
+        "jsonPointer": "/scenarios/11/dialog/1/ko",
+        "sourceLevel": "C2",
+        "quote": "부분은 있지만",
+        "contextSha256": "d1978bbc70e1dece8c2a7e8863802e431c6b57faebe3eb79e8aceeec2c264e49",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "대조 의미가 있어도 지만은 마는과 다른 형식이므로 정확한 문법 용례로 세지 않는다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "d1978bbc70e1dece8c2a7e8863802e431c6b57faebe3eb79e8aceeec2c264e49",
+        "contextSha256": "4ae17a1096e351c54c27424d690186aab3724bbdc5f3221895109ae5713d9d57",
+        "quote": "부분도 있지만",
+        "originalReviewSha256": "d445df41d3a228141a0b459bafa8cf22707d318af4624fa82ec6a638598d07fe",
+        "note": "대사가 ‘설명되는 부분도 있지만’으로 바뀜. 여전히 대조 -지만이며 마는 형식이 아니라는 제외 사유 유지."
+      }
     },
     {
       "phaseId": "KP27",
@@ -6712,12 +8191,42 @@
       "jsonPointer": "/scenarios/26/dialog/5/ko",
       "sourceLevel": "C2",
       "quote": "남아 있었기에 망정이지",
-      "contextSha256": "27f490cdc262bae5a0baf775bef0f44a35cc1cbb6c540f62fb8e58cf84f7615a",
+      "contextSha256": "94dd84c30c7a87ed776c6e4738e3dad05fd787dcecb5e802f68e207c004800cd",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "다행이라는 기에 망정이지 구성이다. 불리함을 감수하는 을망정 구성과 구별한다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다."
+      "rationaleKo": "다행이라는 기에 망정이지 구성이다. 불리함을 감수하는 을망정 구성과 구별한다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다.",
+      "originalReview": {
+        "phaseId": "KP27",
+        "grammarKey": "G6:-을망정",
+        "sourcePath": "assets/data/scenarios_c2.json",
+        "recordId": "c2_w10_limitation",
+        "jsonPointer": "/scenarios/26/dialog/5/ko",
+        "sourceLevel": "C2",
+        "quote": "남아 있었기에 망정이지",
+        "contextSha256": "27f490cdc262bae5a0baf775bef0f44a35cc1cbb6c540f62fb8e58cf84f7615a",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "다행이라는 기에 망정이지 구성이다. 불리함을 감수하는 을망정 구성과 구별한다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "27f490cdc262bae5a0baf775bef0f44a35cc1cbb6c540f62fb8e58cf84f7615a",
+        "contextSha256": "94dd84c30c7a87ed776c6e4738e3dad05fd787dcecb5e802f68e207c004800cd",
+        "quote": "남아 있었기에 망정이지",
+        "originalReviewSha256": "3f2be89be9b5120327c21a7e6f88ac60af9fb091e2f403c90d1f65d695423d1b",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 기에 망정이지 구성이라는 제외 사유 유지."
+      }
     },
     {
       "phaseId": "KP27",
@@ -6727,12 +8236,42 @@
       "jsonPointer": "/scenarios/19/dialog/0/ko",
       "sourceLevel": "C2",
       "quote": "허위 신청을 줄이려면",
-      "contextSha256": "b9fa0f45d7cab5cfdc83a44b24c835803db5aab6313d6b7d2178f8d7acd6280b",
+      "contextSha256": "8fb9eb05672a6d490d5675e9b0aa5def775d7df9781133ae89f0abcfc15d2b97",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "줄이려면은 목표 달성의 조건이며 시도에도 불구한 장애를 뜻하는 으려도가 아니다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다."
+      "rationaleKo": "줄이려면은 목표 달성의 조건이며 시도에도 불구한 장애를 뜻하는 으려도가 아니다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다.",
+      "originalReview": {
+        "phaseId": "KP27",
+        "grammarKey": "G6:-으려도",
+        "sourcePath": "assets/data/scenarios_c2.json",
+        "recordId": "welfare_fraud_presumption",
+        "jsonPointer": "/scenarios/19/dialog/0/ko",
+        "sourceLevel": "C2",
+        "quote": "허위 신청을 줄이려면",
+        "contextSha256": "b9fa0f45d7cab5cfdc83a44b24c835803db5aab6313d6b7d2178f8d7acd6280b",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "줄이려면은 목표 달성의 조건이며 시도에도 불구한 장애를 뜻하는 으려도가 아니다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "b9fa0f45d7cab5cfdc83a44b24c835803db5aab6313d6b7d2178f8d7acd6280b",
+        "contextSha256": "8fb9eb05672a6d490d5675e9b0aa5def775d7df9781133ae89f0abcfc15d2b97",
+        "quote": "허위 신청을 줄이려면",
+        "originalReviewSha256": "873d7b2d12c9aa5f296747479e86412f6ca2a19ab8dcb5c87b95c71b070860fc",
+        "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 목표 조건의 -으려면이라는 제외 사유 유지."
+      }
     },
     {
       "phaseId": "KP29",
@@ -6741,13 +8280,43 @@
       "recordId": "ai_hiring_appeal",
       "jsonPointer": "/scenarios/0/dialog/5/ko",
       "sourceLevel": "C2",
-      "quote": "기준이 필요하겠군요",
-      "contextSha256": "810d157c6e6cb09779f0d0f3efc4559839e2b0ff5c818230fa57b566c79ae7e4",
+      "quote": "있어야겠군요",
+      "contextSha256": "34cc6766682fb98a172769d4db0490053c29d13d0e0929a6845844044e9b41c8",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "겠군요로 결론을 받아들이는 발화이며 문어 예측·의지 으리라가 나오지 않는다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다."
+      "rationaleKo": "겠군요로 결론을 받아들이는 발화이며 문어 예측·의지 으리라가 나오지 않는다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다.",
+      "originalReview": {
+        "phaseId": "KP29",
+        "grammarKey": "G6:-으리라",
+        "sourcePath": "assets/data/scenarios_c2.json",
+        "recordId": "ai_hiring_appeal",
+        "jsonPointer": "/scenarios/0/dialog/5/ko",
+        "sourceLevel": "C2",
+        "quote": "기준이 필요하겠군요",
+        "contextSha256": "810d157c6e6cb09779f0d0f3efc4559839e2b0ff5c818230fa57b566c79ae7e4",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "겠군요로 결론을 받아들이는 발화이며 문어 예측·의지 으리라가 나오지 않는다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "810d157c6e6cb09779f0d0f3efc4559839e2b0ff5c818230fa57b566c79ae7e4",
+        "contextSha256": "34cc6766682fb98a172769d4db0490053c29d13d0e0929a6845844044e9b41c8",
+        "quote": "있어야겠군요",
+        "originalReviewSha256": "531edb3cb362c70a492fcd7e0ddf32689510d999c7013a621f795e0ef5af9877",
+        "note": "대사가 ‘기준이 있어야겠군요’로 바뀜. 여전히 -겠군요 수용 발화이며 으리라가 없다는 제외 사유 유지."
+      }
     },
     {
       "phaseId": "KP30",
@@ -6757,12 +8326,42 @@
       "jsonPointer": "/scenarios/28/dialog/2/ko",
       "sourceLevel": "C2",
       "quote": "그 부분을 놓쳤네",
-      "contextSha256": "9e723bc486e8759e631f0c30ebd64f98fb46e5e7c1bba0854584dfb3ae6e588c",
+      "contextSha256": "24632db5302fd5701d8088482c902e6de4410a700bc2d9a1487b54cf25ec89f4",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "해체 대화에서 뒤늦게 깨닫는 네이다. 하게체 종결 네1을 재사용한 근거가 아니다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다."
+      "rationaleKo": "해체 대화에서 뒤늦게 깨닫는 네이다. 하게체 종결 네1을 재사용한 근거가 아니다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다.",
+      "originalReview": {
+        "phaseId": "KP30",
+        "grammarKey": "G6:-네1",
+        "sourcePath": "assets/data/scenarios_c2.json",
+        "recordId": "c2_w10_friends",
+        "jsonPointer": "/scenarios/28/dialog/2/ko",
+        "sourceLevel": "C2",
+        "quote": "그 부분을 놓쳤네",
+        "contextSha256": "9e723bc486e8759e631f0c30ebd64f98fb46e5e7c1bba0854584dfb3ae6e588c",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "해체 대화에서 뒤늦게 깨닫는 네이다. 하게체 종결 네1을 재사용한 근거가 아니다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "9e723bc486e8759e631f0c30ebd64f98fb46e5e7c1bba0854584dfb3ae6e588c",
+        "contextSha256": "24632db5302fd5701d8088482c902e6de4410a700bc2d9a1487b54cf25ec89f4",
+        "quote": "그 부분을 놓쳤네",
+        "originalReviewSha256": "7ea5958aa4f35c4b65a8306826944291204bb8cacb64974683fac5e4a9a695ba",
+        "note": "인용 구절 불변, 해당 문장에 ‘내가’가 들어가 자기 누락의 뒤늦은 깨달음이 더 분명해짐. 하게체 네1이 아니라는 제외 사유 유지."
+      }
     },
     {
       "phaseId": "KP30",
@@ -6772,12 +8371,42 @@
       "jsonPointer": "/scenarios/28/dialog/2/ko",
       "sourceLevel": "C2",
       "quote": "그 부분을 놓쳤네",
-      "contextSha256": "9e723bc486e8759e631f0c30ebd64f98fb46e5e7c1bba0854584dfb3ae6e588c",
+      "contextSha256": "24632db5302fd5701d8088482c902e6de4410a700bc2d9a1487b54cf25ec89f4",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "친한 공동 대표 대화에서 상대의 말을 듣고 자신의 누락을 새로 깨닫는다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다."
+      "rationaleKo": "친한 공동 대표 대화에서 상대의 말을 듣고 자신의 누락을 새로 깨닫는다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다.",
+      "originalReview": {
+        "phaseId": "KP30",
+        "grammarKey": "G2:-네",
+        "sourcePath": "assets/data/scenarios_c2.json",
+        "recordId": "c2_w10_friends",
+        "jsonPointer": "/scenarios/28/dialog/2/ko",
+        "sourceLevel": "C2",
+        "quote": "그 부분을 놓쳤네",
+        "contextSha256": "9e723bc486e8759e631f0c30ebd64f98fb46e5e7c1bba0854584dfb3ae6e588c",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "친한 공동 대표 대화에서 상대의 말을 듣고 자신의 누락을 새로 깨닫는다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "9e723bc486e8759e631f0c30ebd64f98fb46e5e7c1bba0854584dfb3ae6e588c",
+        "contextSha256": "24632db5302fd5701d8088482c902e6de4410a700bc2d9a1487b54cf25ec89f4",
+        "quote": "그 부분을 놓쳤네",
+        "originalReviewSha256": "35821cc9b1959189eab20bfbb675e443f72f667205a836b3e67d1060b9df9405",
+        "note": "인용 구절 불변, 해당 문장에 ‘내가’가 들어가 자기 누락을 새로 깨닫는 기능이 더 분명해짐. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP30",
@@ -6787,12 +8416,42 @@
       "jsonPointer": "/scenarios/14/dialog/0/ko",
       "sourceLevel": "C2",
       "quote": "찬성하십니까?",
-      "contextSha256": "97a8a535f3d6955bf5935b6fa74689bc0fc18b5a6f236245ef01754a10c0e39f",
+      "contextSha256": "8020dbc3498c068bb41222061284ad63398d7bf2055faeef0e5894525860a238",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "설문 청자를 찬성하다의 주어로 높이는 시가 격식 질문에 결합했다. 설문 평가 전제의 타당성을 인정하는 것은 아니다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다."
+      "rationaleKo": "설문 청자를 찬성하다의 주어로 높이는 시가 격식 질문에 결합했다. 설문 평가 전제의 타당성을 인정하는 것은 아니다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다.",
+      "originalReview": {
+        "phaseId": "KP30",
+        "grammarKey": "G1:-으시-",
+        "sourcePath": "assets/data/scenarios_c2.json",
+        "recordId": "poll_question_framing",
+        "jsonPointer": "/scenarios/14/dialog/0/ko",
+        "sourceLevel": "C2",
+        "quote": "찬성하십니까?",
+        "contextSha256": "97a8a535f3d6955bf5935b6fa74689bc0fc18b5a6f236245ef01754a10c0e39f",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "설문 청자를 찬성하다의 주어로 높이는 시가 격식 질문에 결합했다. 설문 평가 전제의 타당성을 인정하는 것은 아니다. 원문의 앞뒤 대화를 직접 읽었으며 산출 평가나 장르 전체 숙달로 확대하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "97a8a535f3d6955bf5935b6fa74689bc0fc18b5a6f236245ef01754a10c0e39f",
+        "contextSha256": "8020dbc3498c068bb41222061284ad63398d7bf2055faeef0e5894525860a238",
+        "quote": "찬성하십니까?",
+        "originalReviewSha256": "5c15d060d78e1d0344a1435acf65d2ba0b59d5a2950084228bf3cec6cfa1eb39",
+        "note": "인용 구절과 해당 문장 불변, 2026-12 대사 자연화로 인접 대사만 바뀜. 문법 기능 판정 유지."
+      }
     },
     {
       "phaseId": "KP25",
@@ -7368,6 +9027,28 @@
       "reviewStatus": "UNVERIFIED_REVIEW_REQUIRED",
       "humanApprovalClaim": false,
       "invalidatedBySourceGitCommit": "34f1b0ca51de4f9b69db7d499b74fc17844dd878"
+    },
+    {
+      "review": {
+        "phaseId": "KP19",
+        "grammarKey": "G5:-는 동시에",
+        "sourcePath": "assets/data/scenarios_c1.json",
+        "recordId": "gentrification_storefront",
+        "jsonPointer": "/scenarios/7/dialog/2/ko",
+        "sourceLevel": "C1",
+        "quote": "사람이 많이 찾게 된 성과와 오래 있던 가게가 밀려나는 문제는 동시에 일어날 수 있습니다.",
+        "contextSha256": "7f5bfe2dd6d82072499060d085b9e390411c4900a708a2970bc051a96251dad3",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "원문은 명사 병렬 뒤 부사 동시에이며 는 동시에라는 문법 연결의 실제 형태가 아니다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
+      },
+      "reviewSha256": "754693e80f4155b20cafb3666520755da8635384cb33abfac3ff29f1c8b91110",
+      "reason": "quote_absent",
+      "reviewStatus": "UNVERIFIED_REVIEW_REQUIRED",
+      "humanApprovalClaim": false,
+      "invalidatedBySourceGitCommit": "60a4798a"
     }
   ]
 }
