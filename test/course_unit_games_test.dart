@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter/material.dart';
@@ -8,6 +9,7 @@ import 'package:ko_lernen_app/models/course_study_catalog.dart';
 import 'package:ko_lernen_app/screens/cloze_game_screen.dart';
 import 'package:ko_lernen_app/screens/chosung_quiz_screen.dart';
 import 'package:ko_lernen_app/screens/quest_engines/quest_models.dart';
+import 'package:ko_lernen_app/screens/quest_engines/quest_flow.dart';
 import 'package:ko_lernen_app/screens/quest_engines/satz_bauen_quest.dart';
 import 'package:ko_lernen_app/screens/speed_match_screen.dart';
 import 'package:ko_lernen_app/services/satz_loader.dart';
@@ -90,6 +92,8 @@ void main() {
           tester,
           const CourseUnitWords(unitId: 'L10.U02', showGames: true),
         );
+        final t = await AppL10n.delegate.load(const Locale('en'));
+        expect(find.text(t.courseUnitWordGameScope), findsOneWidget);
         await tester.tap(
           find.byKey(
             ValueKey(pairs ? 'course-word-pairs' : 'course-first-sounds'),
@@ -181,7 +185,45 @@ void main() {
     final screen = tester.widget<ClozeGameScreen>(find.byType(ClozeGameScreen));
     expect(screen.items!.single.id, example.id);
     expect(screen.courseSentencePractice, isTrue);
+    final t = await AppL10n.delegate.load(const Locale('en'));
+    expect(find.text(t.courseClozeMeaningInstruction), findsOneWidget);
     expect(find.byKey(const Key('cloze-group-filter')), findsNothing);
+  });
+
+  testWidgets('a taught alternative order earns credit on the first attempt', (
+    tester,
+  ) async {
+    final catalog = CourseStudyCatalog.fromJson(
+      jsonDecode(File(CourseStudyCatalog.assetPath).readAsStringSync()),
+      jsonDecode(
+        File(CourseStudyCatalog.storyPath).readAsStringSync(),
+      )['introduction'],
+    );
+    final example = catalog.unit('L01.U05')!.sentenceGame.first;
+    final saved = <bool>[];
+    await render(
+      tester,
+      CourseSentenceGameButton(
+        items: [example],
+        onResult: (ok) async => saved.add(ok),
+      ),
+    );
+    await tester.tap(find.byKey(const ValueKey('course-sentence-game')));
+    await tester.pumpAndSettle();
+    for (final tile in ['어디에', '지갑이', '있어요', '?']) {
+      final target = find.byWidgetPredicate(
+        (w) => w is SoriWordTile && w.label == tile,
+      );
+      await tester.ensureVisible(target);
+      await tester.tap(target);
+      await tester.pump();
+    }
+    final t = await AppL10n.delegate.load(const Locale('en'));
+    final submit = find.text(t.questCheckAnswer);
+    await tester.ensureVisible(submit);
+    await tester.tap(submit);
+    await tester.pump();
+    expect(saved, [true]);
   });
 
   testWidgets('a miss on the first sentence survives a correct last sentence', (

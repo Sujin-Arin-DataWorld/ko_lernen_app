@@ -1,6 +1,8 @@
 import 'dart:collection';
 import 'dart:convert';
+
 import 'package:crypto/crypto.dart';
+
 import 'curriculum.dart';
 import 'learner_level.dart';
 
@@ -94,13 +96,53 @@ class PhaseQuestion {
   final List<String> acceptedAnswers, rejectedAnswers;
   final bool requiredForPass;
   final Map<String, String> options;
-  bool accepts(String answer) =>
-      acceptedAnswers.any((v) => v.trim() == answer.trim());
-  bool isUnscored(String answer) =>
-      (kind == 'freeText' || kind == 'boundedSentence') &&
-      answer.trim().isNotEmpty &&
-      !accepts(answer) &&
-      !rejectedAnswers.contains(answer.trim());
+  static final _spaces = RegExp(r'\s+');
+  static final _terminal = RegExp(r'[.!?]$');
+
+  String _normalized(String answer) => answer
+      .trim()
+      .replaceAll(_spaces, ' ')
+      .replaceAll('“', '"')
+      .replaceAll('”', '"')
+      .replaceAll('‘', "'")
+      .replaceAll('’', "'");
+
+  bool _matches(String answer, String candidate) =>
+      answer == candidate ||
+      (!_terminal.hasMatch(answer) &&
+          answer == candidate.replaceFirst(_terminal, ''));
+
+  bool accepts(String answer) {
+    if (kind != 'boundedSentence') {
+      return acceptedAnswers.any((value) => value.trim() == answer.trim());
+    }
+    final input = _normalized(answer);
+    final accepted = acceptedAnswers.map(_normalized);
+    final rejected = rejectedAnswers.map(_normalized);
+    if (accepted.contains(input)) return true;
+    if (rejected.any((value) => _matches(input, value))) return false;
+    return accepted.any((value) => _matches(input, value));
+  }
+
+  bool isUnscored(String answer) {
+    if ((kind != 'boundedSentence' && kind != 'freeText') ||
+        answer.trim().isEmpty ||
+        accepts(answer))
+      return false;
+    final input = _normalized(answer);
+    // A missing question mark can leave two explicitly contrasted readings.
+    // In that case the learner's intended speech act is unknown.
+    if (kind == 'boundedSentence' &&
+        !rejectedAnswers.map(_normalized).contains(input) &&
+        acceptedAnswers
+            .map(_normalized)
+            .any((value) => _matches(input, value))) {
+      return true;
+    }
+    return !rejectedAnswers
+        .map(_normalized)
+        .any((value) => _matches(input, value));
+  }
 }
 
 class PhaseTaskPacket {

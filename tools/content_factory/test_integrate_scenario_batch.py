@@ -124,6 +124,7 @@ class ScenarioBatchTransactionTest(unittest.TestCase):
             shutil.copytree(repository / "assets/data", root / "assets/data")
             evidence_paths = [
                 relative_manifest,
+                integration.course_content_revisions.LEDGER_PATH,
                 Path("functions/analyze_korean_text/grammar_patterns.json"),
                 Path("tools/content_factory/content_audit_manifest.json"),
                 Path("tools/content_factory/review/promoted_copy_revisions_20260822.json"),
@@ -643,6 +644,60 @@ class ScenarioCultureLinkTransactionTest(unittest.TestCase):
 
 
 class CultureStoryArcTransactionTest(unittest.TestCase):
+    def test_batch39_summary_revision_requires_both_exact_arc_versions(self) -> None:
+        repo = SCRIPT_DIR.parents[1]
+        archive = SCRIPT_DIR / "drafts/persona_culture_story_arcs_20261006.json"
+        live = repo / "assets/data/culture_story_arcs.json"
+        arc_id = "culture_in_everyday_use"
+        def find_arc(path: Path) -> dict:
+            rows = json.loads(path.read_text(encoding="utf-8"))["arcs"]
+            return next(row for row in rows if row["arcId"] == arc_id)
+
+        original, revised = find_arc(archive), find_arc(live)
+        self.assertEqual(original | {"summary": revised["summary"]}, revised)
+        self.assertEqual(
+            {
+                lang for lang, summary in original["summary"].items()
+                if revised["summary"][lang] != summary
+            },
+            {"de", "en"},
+        )
+        with tempfile.TemporaryDirectory() as directory:
+            root, data, draft = self.make_root(directory)
+            shutil.copyfile(
+                repo / "assets/data/scenario_culture_links.json",
+                data / "scenario_culture_links.json",
+            )
+            manifest = {
+                "status": "merged",
+                "cultureStoryArcsDraft": str(draft.relative_to(root)),
+            }
+            changed = revised | {"title": revised["title"] | {"en": "Unreviewed title"}}
+            target = data / "culture_story_arcs.json"
+            for case, before, after in (
+                ("recorded revision", original, revised),
+                ("live reverted", original, original),
+                ("archive overwritten", revised, revised),
+                ("live changed", original, changed),
+                ("both changed", changed, changed),
+            ):
+                with self.subTest(case=case):
+                    draft.write_text(
+                        json.dumps({"schemaVersion": 1, "status": "merged", "arcs": [before]}),
+                        encoding="utf-8",
+                    )
+                    target.write_text(
+                        json.dumps({"schemaVersion": 1, "arcs": [after]}),
+                        encoding="utf-8",
+                    )
+                    unchanged = target.read_bytes()
+                    if case == "recorded revision":
+                        self.assertTrue(integration._stage_culture_story_arcs(root, data, manifest))
+                    else:
+                        with self.assertRaisesRegex(ScenarioIntegrationError, "no longer matches"):
+                            integration._stage_culture_story_arcs(root, data, manifest)
+                    self.assertEqual(target.read_bytes(), unchanged)
+
     def make_root(self, directory: str) -> tuple[Path, Path, Path]:
         root = Path(directory)
         data = root / "assets" / "data"

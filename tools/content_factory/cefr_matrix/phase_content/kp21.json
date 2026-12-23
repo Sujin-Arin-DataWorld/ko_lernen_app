@@ -973,7 +973,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는데도 문장 만들기",
@@ -1005,7 +1005,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "충분히 설명했는데도 오해가 남았습니다."
+              "충분히 설명했는데도 오해가 남았습니다.",
+              "설명을 충분히 했는데도 오해가 남았습니다."
             ],
             "rejectedAnswers": [
               "설명 덕분에 모든 오해가 해소되었습니다."
@@ -1033,7 +1034,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "여러 번 요청했는데도 답변을 받지 못했습니다."
+              "여러 번 요청했는데도 답변을 받지 못했습니다.",
+              "여러 번 요청했는데도 답변은 받지 못했습니다."
             ],
             "rejectedAnswers": [
               "요청하지 않아서 답변을 받지 못했습니다."
@@ -1057,7 +1059,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는데도 불구하고 문장 만들기",
@@ -1089,7 +1091,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "여러 차례 확인했는데도 불구하고 오류가 발견되었습니다."
+              "여러 차례 확인했는데도 불구하고 오류가 발견되었습니다.",
+              "여러 차례 확인했는데도 불구하고 오류가 발견됐습니다."
             ],
             "rejectedAnswers": [
               "확인하지 않아서 오류가 발견되었습니다."
@@ -1117,7 +1120,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "담당자가 바뀌었는데도 불구하고 같은 문제가 반복되었습니다."
+              "담당자가 바뀌었는데도 불구하고 같은 문제가 반복되었습니다.",
+              "담당자가 바뀌었는데도 불구하고 같은 문제가 반복됐습니다."
             ],
             "rejectedAnswers": [
               "담당자가 바뀌지 않아서 같은 문제가 반복되었습니다."
@@ -1141,7 +1145,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "에도 불구하고 문장 만들기",
@@ -1173,7 +1177,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이러한 한계에도 불구하고 결과는 의미가 있습니다."
+              "이러한 한계에도 불구하고 결과는 의미가 있습니다.",
+              "이러한 한계에도 불구하고 결과에는 의미가 있습니다."
             ],
             "rejectedAnswers": [
               "아무런 한계가 없으므로 결과는 의미가 있습니다."
@@ -1201,7 +1206,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "반대 의견에도 불구하고 시범 운영은 계속되었습니다."
+              "반대 의견에도 불구하고 시범 운영은 계속되었습니다.",
+              "반대 의견에도 불구하고 시범 운영이 계속되었습니다."
             ],
             "rejectedAnswers": [
               "반대 의견이 없어서 시범 운영은 계속되었습니다."
@@ -1225,7 +1231,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-을지라도 문장 만들기",
@@ -1257,7 +1263,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "결과가 기대에 못 미칠지라도 과정을 공개하겠습니다."
+              "결과가 기대에 못 미칠지라도 과정을 공개하겠습니다.",
+              "결과가 기대에 못 미칠지라도 그 과정을 공개하겠습니다."
             ],
             "rejectedAnswers": [
               "결과가 이미 기대에 못 미쳤습니다."
@@ -1285,7 +1292,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "시간이 더 걸릴지라도 의견을 다시 듣겠습니다."
+              "시간이 더 걸릴지라도 의견을 다시 듣겠습니다.",
+              "시간이 더 걸릴지라도 다시 의견을 듣겠습니다."
             ],
             "rejectedAnswers": [
               "시간이 더 걸리면 의견을 듣지 않겠습니다."
@@ -1309,7 +1317,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "조차 문장 만들기",
@@ -1341,7 +1349,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "기본 안내조차 읽을 수 없었습니다."
+              "기본 안내조차 읽을 수 없었습니다.",
+              "기본 안내조차 읽을 수 없습니다."
             ],
             "rejectedAnswers": [
               "기본 안내만은 읽을 수 있었습니다."
@@ -1369,7 +1378,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "첫 회의 날짜조차 정하지 못했습니다."
+              "첫 회의 날짜조차 정하지 못했습니다.",
+              "첫 회의 날짜조차 정하지 못하고 있습니다."
             ],
             "rejectedAnswers": [
               "첫 회의 날짜는 정했습니다."
@@ -1393,7 +1403,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "는 말할 것도 없고 문장 만들기",
@@ -1425,7 +1435,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "초급 자료는 말할 것도 없고 전문 자료도 부족합니다."
+              "초급 자료는 말할 것도 없고 전문 자료도 부족합니다.",
+              "초급 자료는 말할 것도 없고 전문 자료까지 부족합니다."
             ],
             "rejectedAnswers": [
               "전문 자료만 부족합니다."
@@ -1453,7 +1464,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "정규 일정은 말할 것도 없고 추가 일정도 공개했습니다."
+              "정규 일정은 말할 것도 없고 추가 일정도 공개했습니다.",
+              "정규 일정은 말할 것도 없고 추가 일정도 공개되어 있습니다."
             ],
             "rejectedAnswers": [
               "추가 일정만 공개했습니다."
@@ -1477,7 +1489,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-을뿐더러 문장 만들기",
@@ -1509,7 +1521,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 방안은 비용이 적을뿐더러 실행도 간단합니다."
+              "이 방안은 비용이 적을뿐더러 실행도 간단합니다.",
+              "이 방안은 비용이 적을뿐더러 실행 또한 간단합니다."
             ],
             "rejectedAnswers": [
               "이 방안은 비용만 적고 실행은 어렵습니다."
@@ -1537,7 +1550,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 안내는 짧을뿐더러 표현도 쉽습니다."
+              "이 안내는 짧을뿐더러 표현도 쉽습니다.",
+              "이 안내는 짧을뿐더러 표현 또한 쉽습니다."
             ],
             "rejectedAnswers": [
               "이 안내는 짧지만 표현은 어렵습니다."
@@ -1561,12 +1575,12 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
-        "ko": "-는 데다가 문장 만들기",
-        "en": "-는 데다가: write a sentence",
-        "de": "-는 데다가: einen Satz bilden"
+        "ko": "-(으)ㄴ/는 데다가 문장 만들기",
+        "en": "-(으)ㄴ/는 데다가: write a sentence",
+        "de": "-(으)ㄴ/는 데다가: einen Satz bilden"
       },
       "teaching": {
         "ko": "이미 제시한 사정에 다른 요인을 더해요. 데다가를 장소의 데에다가로 오해하지 않아요.",
@@ -1580,7 +1594,7 @@
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "시간 부족 + 자료 미완성 / -는 데다가, 해요체",
+        "sourceKo": "시간 부족 + 자료 미완성 / -(으)ㄴ/는 데다가, 해요체",
         "questions": [
           {
             "id": "sentence",
@@ -1593,7 +1607,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "시간이 부족한 데다가 자료도 완성되지 않았어요."
+              "시간이 부족한 데다가 자료도 완성되지 않았어요.",
+              "시간이 부족한 데다가 자료도 아직 미완성이에요."
             ],
             "rejectedAnswers": [
               "자료가 완성돼서 시간 부족이 해결됐어요."
@@ -1608,7 +1623,7 @@
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "신청 늘어나다 + 직원 줄다 / -는 데다가, 해요체",
+        "sourceKo": "신청 늘어나다 + 직원 줄다 / -(으)ㄴ/는 데다가, 해요체",
         "questions": [
           {
             "id": "sentence",
@@ -1621,7 +1636,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "신청이 늘어나는 데다가 직원도 줄었어요."
+              "신청이 늘어나는 데다가 직원도 줄었어요.",
+              "신청이 늘어나는 데다가 직원 수도 줄었어요."
             ],
             "rejectedAnswers": [
               "신청이 줄어드는 데다가 직원도 줄었어요."
@@ -1645,7 +1661,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-느니1 문장 만들기",
@@ -1677,7 +1693,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "성급하게 결론을 내리느니 조금 더 확인하겠어요."
+              "성급하게 결론을 내리느니 조금 더 확인하겠어요.",
+              "결론을 성급하게 내리느니 조금 더 확인하겠어요."
             ],
             "rejectedAnswers": [
               "성급하게 결론을 내리고 조금 더 확인하겠어요."
@@ -1705,7 +1722,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "근거 없이 비난하느니 판단을 유보하겠어요."
+              "근거 없이 비난하느니 판단을 유보하겠어요.",
+              "근거 없이 비난하느니 판단을 일단 유보하겠어요."
             ],
             "rejectedAnswers": [
               "근거 없이 비난하고 판단을 유보하겠어요."
@@ -1729,7 +1747,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-지1 문장 만들기",
@@ -1761,7 +1779,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이것은 제안이지 확정된 계획은 아닙니다."
+              "이것은 제안이지 확정된 계획은 아닙니다.",
+              "이건 제안이지 확정된 계획은 아닙니다."
             ],
             "rejectedAnswers": [
               "이것은 확정된 계획입니다."
@@ -1789,7 +1808,8 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "제가 비판한 것은 절차이지 담당자의 인격은 아닙니다."
+              "제가 비판한 것은 절차이지 담당자의 인격은 아닙니다.",
+              "제가 비판한 건 절차이지 담당자의 인격은 아닙니다."
             ],
             "rejectedAnswers": [
               "제가 비판한 것은 담당자의 인격입니다."

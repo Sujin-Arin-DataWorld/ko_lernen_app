@@ -1,3 +1,9 @@
+import 'dart:math';
+
+/// Mix source indices once per question, preserving the layout across rebuilds.
+List<int> questDisplayOrder(int count, String cue) =>
+    List.generate(count, (index) => index)..shuffle(Random(cue.hashCode));
+
 bool hasQuestAnswerText(String text) =>
     RegExp(r'[\p{L}\p{N}]', unicode: true).hasMatch(text);
 

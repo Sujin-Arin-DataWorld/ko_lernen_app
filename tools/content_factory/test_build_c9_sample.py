@@ -20,6 +20,14 @@ class C9SampleTest(unittest.TestCase):
     def test_checked_in_packet_is_current(self):
         self.assertEqual(sample.OUTPUT.read_text(encoding='utf-8'),sample.render(self.notes,self.vocab))
 
+    def test_pilot_preserves_twenty_distinct_notes_in_original_order(self):
+        self.assertEqual(len(set(sample.PILOT_IDS)), 20)
+        self.assertTrue(set(sample.PILOT_IDS).isdisjoint(sample.BATCH_IDS))
+        rendered = sample.render(list(reversed(self.notes)), self.vocab, pilot=True)
+        self.assertEqual(sample.PILOT_OUTPUT.read_text(encoding='utf-8'), rendered)
+        headings = [line.split('`')[1] for line in rendered.splitlines() if line.startswith('## `')]
+        self.assertEqual(headings, sample.PILOT_IDS)
+
     def test_source_change_changes_packet(self):
         before=sample.render(self.notes,self.vocab)
         next(n for n in self.notes if n['id']=='vocab_b1_0159')['nuance']['de']='Eine geänderte Erklärung.'

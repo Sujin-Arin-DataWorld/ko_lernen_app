@@ -369,6 +369,11 @@ class _CourseStudyExerciseState extends State<CourseStudyExercise> {
         ] else if (item.sourceKo.isNotEmpty) ...[
           const SizedBox(height: Spacing.md),
           Text(t.courseStudySource, style: theme.labelLarge),
+          if (item.sourceImage case final String asset) ...[
+            const SizedBox(height: Spacing.sm),
+            Image.asset(asset, fit: BoxFit.contain, excludeFromSemantics: true),
+            const SizedBox(height: Spacing.sm),
+          ],
           SelectableText(item.sourceKo, style: theme.titleMedium),
         ],
         const SizedBox(height: Spacing.lg),

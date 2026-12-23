@@ -8,6 +8,7 @@ import '../widgets/sori/placed_decoration.dart';
 import 'analytics_service.dart';
 import 'room_layout_service.dart';
 import 'storage_service.dart';
+import 'local_data_lifetime.dart';
 
 /// 사랑방 보자기에서 나올 수 있는 실내 장식의 v1 순서.
 ///
@@ -94,6 +95,12 @@ class DecorationRewardService {
   /// 마일스톤 달성 보상 출처의 접두사. 출처 id 는 `milestone:<milestoneId>`
   /// (예 `milestone:level_5`). 콜론 없는 퀘스트 id·`pack:` 출처와 충돌하지 않는다.
   static const String kMilestoneSourcePrefix = 'milestone:';
+  static final _workbookCheckpointSource = RegExp(
+    r'^workbook:L(?:0\d|1[0-2])$',
+  );
+
+  static bool _isOneTimeProgressBoxSource(String id) =>
+      kQuestById.containsKey(id) || _workbookCheckpointSource.hasMatch(id);
 
   static bool _hasPrefixedBody(String id, String prefix) =>
       id.startsWith(prefix) && id.length > prefix.length;
@@ -106,7 +113,7 @@ class DecorationRewardService {
   /// 결정적·수령 가능하므로 별도 목록 검증이 필요 없다. 각 경로(pack-clear,
   /// 마일스톤 축하)가 실제 id 로만 생산하므로 잘못된 출처는 생기지 않는다.
   static bool isRewardSource(String id) =>
-      kQuestById.containsKey(id) ||
+      _isOneTimeProgressBoxSource(id) ||
       _hasPrefixedBody(id, kPackSourcePrefix) ||
       _hasPrefixedBody(id, kMilestoneSourcePrefix);
 
@@ -185,6 +192,35 @@ class DecorationRewardService {
   /// 하위호환 별칭 — 퀘스트 완료 경로([QuestTracker.persistNewCompletions]).
   static Future<void> ensurePendingBoxForQuest(String questId) =>
       ensurePendingBox(questId);
+
+  /// Serialize the permanent courtyard entitlement with its one-time indoor
+  /// gift. A delayed result from another tab may arrive after the gift was opened.
+  static Future<bool> completeQuest(String id) => _serialize(() async {
+    if (!kQuestById.containsKey(id)) return false;
+    return _completeProgressBox(id);
+  });
+
+  /// Only the durable workbook checkpoint recovery path calls this.
+  static Future<bool> completeWorkbookCheckpoint(
+    String stageId, {
+    required void Function() assertCurrent,
+  }) => _serialize(() async {
+    final id = 'workbook:$stageId';
+    if (!_workbookCheckpointSource.hasMatch(id)) return false;
+    return _completeProgressBox(id, assertCurrent: assertCurrent);
+  });
+
+  static Future<bool> _completeProgressBox(
+    String id, {
+    void Function()? assertCurrent,
+  }) async {
+    assertCurrent?.call();
+    if (Storage.hasQuestCompleted(id)) return false;
+    await _ensurePendingBox(id);
+    assertCurrent?.call();
+    await Storage.markQuestCompleted(id);
+    return true;
+  }
 
   static Future<void> _ensurePendingBox(String sourceId) async {
     if (!isRewardSource(sourceId)) {
@@ -364,6 +400,12 @@ class DecorationRewardService {
       return DecorationRewardRecoveryResult.conflict;
     }
     if (_startsWith(current, journal.pendingBefore)) {
+      // A restart may occur after the gift was enqueued but before the
+      // permanent quest marker was committed. Confirm it before consuming.
+      if (_isOneTimeProgressBoxSource(journal.sourceQuestId) &&
+          !Storage.hasQuestCompleted(journal.sourceQuestId)) {
+        await Storage.markQuestCompleted(journal.sourceQuestId);
+      }
       final suffix = current.sublist(journal.pendingBefore.length);
       if (journal.kind == _RewardClaimKind.decoration) {
         await Storage.addOwnedDecor(journal.decorationSlug!);
@@ -489,7 +531,13 @@ class DecorationRewardService {
 
   static Future<T> _serialize<T>(Future<T> Function() operation) {
     PackCompletionStorage.assertAdmission();
-    final result = _mutation.then<T>((_) => operation());
+    final lifetime = LocalDataLifetime.capture();
+    final result = _mutation.then<T>((_) async {
+      lifetime.assertCurrent();
+      final value = await operation();
+      lifetime.assertCurrent();
+      return value;
+    });
     _mutation = result.then<void>(
       (_) {},
       onError: (Object _, StackTrace __) {},

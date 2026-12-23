@@ -732,7 +732,10 @@ class TestVocabUnknownRatio(unittest.TestCase):
     lower-level smoke ratchet is pinned to the current ~0.40% actual.
     """
 
-    CAP_UNKNOWN_RATIO = 0.0041
+    # 2026-12-17 naturalness review: dated headwords were replaced with the
+    # words people use now. 키오스크, 모바일 OTP, 누진제 and 1인 가구 are not in
+    # the NIKL lexicons; honest aliases cover 스태프/도어락/케이팝/닭가슴살.
+    CAP_UNKNOWN_RATIO = 0.0045
 
     @classmethod
     def setUpClass(cls):
@@ -780,7 +783,12 @@ class TestSentenceUnknownRatio(unittest.TestCase):
     # C3-T8 (2026-11-27): Batches 43-45 add 178 sentences; 28 exact surface
     # repairs (-면서, ㅂ/르/ㄷ irregulars, written -ㄴ다) lower the live
     # ratio to 0.0167, so the ratchet tightens.
-    CAP_UNKNOWN_RATIO = 0.0168
+    # 2026-12-17 naturalness review rewrote 487 cloze sentences as 2026
+    # speech, and Jin's 2026-12-21 final wording added more everyday forms.
+    # The ratio moves to 0.0183: lemmatizer misses of ordinary
+    # conjugations (올라서, 바빠서, 계세요, 있대요) and current loanwords
+    # absent from the NIKL lists (와이파이, 단톡, 넷플릭스, 피드백).
+    CAP_UNKNOWN_RATIO = 0.0183
 
     @classmethod
     def setUpClass(cls):

@@ -4610,8 +4610,8 @@
           "de": "Familie & Beziehungen"
         },
         "korean": "기억·관점·관계 서사",
-        "english": "Interpret the relational meanings of hage, hao and modern everyday styles, adapting them to modern contexts or using them deliberately in bounded role-play.",
-        "german": "Die Beziehungsbedeutung von Hage-, Hao- und heutigen Alltagsstilen deuten und sie zeitgemäß umformulieren oder in begrenzten Rollenspielen gezielt einsetzen.",
+        "english": "Interpret relationships and intentions in fictional hage and hao dialogue, then convey the same meaning to friends, colleagues and audiences in present-day Korean.",
+        "german": "Beziehungen und Absichten in literarischen Hage- und Hao-Dialogen deuten und denselben Sinn im heutigen Koreanisch für Freunde, Kollegen und Publikum ausdrücken.",
         "koreanLevel": "C2",
         "englishLevel": "C2",
         "germanLevel": "C2",
@@ -4638,7 +4638,7 @@
         "germanLevel": "C2",
         "relation": "partial",
         "evidence": "PEDAGOGICAL",
-        "note": "같은 의사소통 목적을 달성하는 과제에서 아래 브리지 자원을 사용하되 동일 문법 구조로 간주하지 않는다. 하게체·하오체·현대 일상체의 관계적 의미를 해석하고 상황에 맞는 현대 표현으로 바꾸거나 제한된 역할극에서 의도적으로 사용한다.",
+        "note": "같은 의사소통 목적을 달성하는 과제에서 아래 브리지 자원을 사용하되 동일 문법 구조로 간주하지 않는다. 작품 속 하게체와 하오체에서 인물 관계와 말의 의도를 읽고, 같은 뜻을 오늘의 친구·동료·청중에게 어울리는 말로 전한다.",
         "phaseIds": [
           "KP30"
         ]
@@ -4847,9 +4847,9 @@
           "ko": "정보의 연결과 책임 범위",
           "en": "Information structure and commitment"
         },
-        "korean": "하게체·하오체·현대 일상체의 관계적 의미를 해석하고 상황에 맞는 현대 표현으로 바꾸거나 제한된 역할극에서 의도적으로 사용한다.",
-        "english": "Interpret the relational meanings of hage, hao and modern everyday styles, adapting them to modern contexts or using them deliberately in bounded role-play.",
-        "german": "Die Beziehungsbedeutung von Hage-, Hao- und heutigen Alltagsstilen deuten und sie zeitgemäß umformulieren oder in begrenzten Rollenspielen gezielt einsetzen.",
+        "korean": "작품 속 하게체와 하오체에서 인물 관계와 말의 의도를 읽고, 같은 뜻을 오늘의 친구·동료·청중에게 어울리는 말로 전한다.",
+        "english": "Interpret relationships and intentions in fictional hage and hao dialogue, then convey the same meaning to friends, colleagues and audiences in present-day Korean.",
+        "german": "Beziehungen und Absichten in literarischen Hage- und Hao-Dialogen deuten und denselben Sinn im heutigen Koreanisch für Freunde, Kollegen und Publikum ausdrücken.",
         "koreanLevel": "C2",
         "englishLevel": "C2",
         "germanLevel": "C2",

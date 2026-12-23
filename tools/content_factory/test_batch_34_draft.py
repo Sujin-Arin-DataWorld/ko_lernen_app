@@ -68,6 +68,7 @@ import build_batch_34_a2_draft as BUILD  # noqa: E402
 from batch_34_choice_design import CHOICES, C, T, lemma_components, validate_choice_contract
 from copy import deepcopy
 from cefr_lexicon import CefrLexicon, GrammarIndex  # noqa: E402
+from vocab_headword_continuity import frozen_source_rows
 
 DRAFTS = REPO_ROOT / "tools/content_factory/drafts"
 REVIEW = REPO_ROOT / "tools/content_factory/review"
@@ -949,7 +950,7 @@ class TestBatch34Packs(unittest.TestCase):
                 later_ids |= {r["id"] for r in rows}
                 continue
             drafted |= {r["korean"] for r in rows}
-        live = {r["korean"] for r in _load_vocab_rows(VOCAB_CSV) if r["id"] not in later_ids}
+        live = {r["korean"] for r in frozen_source_rows(_load_vocab_rows(VOCAB_CSV)) if r["id"] not in later_ids}
         # Preserve the authored manifest's historical 1085/599/535 receipt.
         # The 2026-09-24 source correction removes two malformed joined
         # headwords; it neither adds draft content nor grants human approval.

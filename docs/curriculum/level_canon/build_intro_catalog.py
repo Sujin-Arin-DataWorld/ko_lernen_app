@@ -25,7 +25,9 @@ def introduction(lesson: str) -> dict:
         tags = [lang for lang, _ in rows]
         if not rows or tags != ["KO", "DE", "EN"] * (len(rows) // 3):
             raise ValueError(f"{name}: each paragraph needs Korean, German and English")
-        if name != "story" and len(rows) != 3:
+        if name == "syllable" and len(rows) != 9:
+            raise ValueError("The first syllable needs a prompt for each letter and for listening after assembly")
+        if name not in ("story", "syllable") and len(rows) != 3:
             raise ValueError(f"{name}: expected one instruction in each language")
         copy[name] = {lang.lower(): [line.strip().replace("*", "") for tag, line in rows if tag == lang]
                       for lang in ("KO", "DE", "EN")}
@@ -37,7 +39,9 @@ def introduction(lesson: str) -> dict:
              "prompt": {lang: lines[0] for lang, lines in copy["recall"].items()},
              "exampleResponse": {lang: lines[0] for lang, lines in copy["response"].items()}},
             {"id": "L00.story.ma", "kind": "guided_assembly", "modelKo": "마", "letters": ["ㅁ", "ㅏ"],
-             "prompt": {lang: lines[0] for lang, lines in copy["syllable"].items()}},
+             "prompt": {lang: lines[0] for lang, lines in copy["syllable"].items()},
+             "afterPlacement": [{lang: lines[i] for lang, lines in copy["syllable"].items()}
+                                for i in (1, 2)]},
         ],
     }
 

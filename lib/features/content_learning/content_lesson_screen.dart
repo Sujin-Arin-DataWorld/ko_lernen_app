@@ -1661,7 +1661,8 @@ class _ContentLessonScreenState extends State<ContentLessonScreen>
                   question.prompt.pick(_lang),
                   style: SoriTextTheme.of(context).h2,
                 ),
-                if (question.audioKo.isNotEmpty) ...[
+                if (question.audioKo.isNotEmpty &&
+                    (_isListening || question.skill != 'situation')) ...[
                   const SizedBox(height: Spacing.md),
                   _audio(
                     question.audioKo,

@@ -4,15 +4,15 @@ L01.U07	a1_w10_eat	L01.U07.transfer	커피 한 잔하고 사과 주스 세 잔 �
 L01.U10	clarify_repeat	L01.U10.transfer	선생님, 천천히 다시 말해 주세요.	clarify_repeat/dialog/5	다시 말씀해 주세요.
 L01.U10	a1_w10_repeat	L01.U10.transfer	선생님, 천천히 다시 말해 주세요.	a1_w10_repeat/dialog/4	천천히 좀 말씀해 주세요.
 L03.U04	bunshik_tteokbokki	L03.U04.transfer	비빔밥 하나 주세요. 덜 맵게 해 주세요. / 반찬 좀 더 주세요.	bunshik_tteokbokki/dialog/5	그럼 안 매운 걸로 주세요.
-L03.U07	a2_w10_booking	L03.U07.transfer	오늘 저녁 여섯 시로 예약해 주세요. 두 명도 앉을 수 있지요?	a2_w10_booking/dialog/2	이번 주 토요일 저녁에 자리 예약하고 싶은데요.
-L03.U07	a1_w10_phone	L03.U07.transfer	오늘 저녁 여섯 시로 예약해 주세요. 두 명도 앉을 수 있지요?	a1_w10_phone/dialog/2	안녕하세요. 자리를 예약하고 싶어서 전화드렸어요.
+L03.U07	a2_w10_booking	L03.U07.transfer	오늘 여섯 시에 두 명 예약해도 돼요?	a2_w10_booking/dialog/2	이번 주 토요일 저녁에 자리 예약하고 싶은데요.
+L03.U07	a1_w10_phone	L03.U07.transfer	오늘 여섯 시에 두 명 예약해도 돼요?	a1_w10_phone/dialog/2	안녕하세요. 자리를 예약하고 싶어서 전화드렸어요.
 L05.U03	a2_message_change_of_plan_2026	L05.U03.transfer	세 시 좋아! 근데 밖은 추우니까 도서관 안에서 만나자.	a2_message_change_of_plan_2026/dialog/3	응, 좋아. 카페 대신 역 앞에서 만날까?
 L08.U04	freelance_scope_change	L08.U04.transfer	원래 제가 목요일까지 질문 세 개를 만들기로 했는데 두 개가 더 필요하대요. 질문 수에 따라 일정이 달라져서요. 다섯 개를 금요일 오전까지 드려도 될까요?	freelance_scope_change/dialog/2	기존 수정 범위에는 새 촬영이 포함되어 있지 않습니다.
 L09.U06	after_hours_messages	L09.U06.transfer	아침부터 일이 몰릴까 봐 신경 쓰이시겠어요. 개인 알림부터 끄기에 앞서, 오전에 접수된 일은 점심 전에 한 번 모아서 넘겨 달라고 팀에 제안해 볼까요?	after_hours_messages/dialog/5	급하지 않은 메시지에는 ‘내일 확인해도 됩니다’라고 덧붙이고, 정말 급한 일은 별도 채널로 보내죠.
 L12.U06	recycling_policy_pilot	L12.U06.transfer	비교 자료를 얻을 때까지 시범 운영을 연장하자. 메뉴가 같은 날 두 배식대에 크기가 다른 접시를 놓고 잔반과 대기 시간을 함께 재면 된다. 작은 접시에서만 잔반이 줄고 대기 시간이 늘지 않는다면 확대할 만하다.	recycling_policy_pilot/dialog/4	한 달 동안 두 방식을 같이 운영해 본 뒤 결정하면 어떨까요?
 L02.U02	smalltalk.a1.hobby.drawing	L02.U02.transfer	요즘 요리를 배우고 있어요. 주말에는 친구랑 김밥을 만들 거예요.	smalltalk.a1.hobby.drawing.smalltalk_a1_0021.meaning	저 요즘 그림 그려요.
 L02.U02	smalltalk.a1.weekend.plans	L02.U02.transfer	요즘 요리를 배우고 있어요. 주말에는 친구랑 김밥을 만들 거예요.	smalltalk.a1.weekend.plans.smalltalk_a1_0004.meaning	주말에 뭐 해요?
-L02.U03	smalltalk.a1.family.checkin	L02.U03.transfer	할아버지는 지금 집에 계세요. 어머니는 운동하러 가세요.	smalltalk.a1.family.checkin.smalltalk_a1_0024.meaning	부모님 잘 계세요?
+L02.U03	smalltalk.a1.family.checkin	L02.U03.transfer	할아버지는 지금 집에 계세요. 어머니는 운동하러 가고 계세요.	smalltalk.a1.family.checkin.smalltalk_a1_0024.meaning	부모님 잘 계세요?
 L02.U05	smalltalk.a1.weather.outside	L02.U05.transfer	오늘은 춥고 바람이 불어요. 내일 아침에는 눈이 오겠어요.	smalltalk.a1.weather.outside.smalltalk_a1_0002.meaning	오늘 좀 덥네요.
 L03.U06	smalltalk.a2.mood.condition	L03.U06.transfer	아침부터 열이 나요. 오늘은 집에서 쉬어야 해요. 다음에 같이 갈까요?	smalltalk.a2.mood.condition.smalltalk_a2_0002.meaning	요즘 좀 피곤해요.
 L04.U01	smalltalk.a2.travel.pastfuture	L04.U01.transfer	서울에 가 본 적이 있어요. 다음에는 제주도에 가려고 해요.	smalltalk.a2.travel.pastfuture.smalltalk_a2_0009.meaning	어디로 여행 가고 싶어요?
@@ -20,10 +20,10 @@ L05.U02	smalltalk.b1.hobby.afterwork	L05.U02.transfer	저는 쉬는 날에 기�
 L06.U05	smalltalk.b1.hospital.symptoms	L06.U05.transfer	어제 상자를 옮기다가 넘어져서 왼쪽 손목을 다쳤어요. 지금은 컵을 들 때마다 손목이 아파요.	smalltalk.b1.hospital.symptoms.smalltalk_b1_0035.meaning	증상이 언제부터 있었어요?
 L08.U02	smalltalk.b1.job_hunting.requirements	L08.U02.transfer	안내를 읽어 보니 처음 지원해도 괜찮고 자격증이 없어도 돼요. 금요일 오후까지 보낼 수 있게 이력서부터 써 놓으세요. 면접 날짜는 도서관에서 따로 알려 준다고 해요.	smalltalk.b1.job_hunting.requirements.smalltalk_b1_0073.meaning	지원 조건을 다 맞춰야 하나요?
 L08.U04	smalltalk.b1.work_study.coordination	L08.U04.transfer	원래 제가 목요일까지 질문 세 개를 만들기로 했는데 두 개가 더 필요하대요. 질문 수에 따라 일정이 달라져서요. 다섯 개를 금요일 오전까지 드려도 될까요?	smalltalk.b1.work_study.coordination.smalltalk_b1_0047.meaning	마감일을 하루 미뤄도 괜찮을까요?
-L09.U04	smalltalk.b2.shopping.terms	L09.U04.transfer	요금이 조금 내려갈지라도 지금 일 년 계약을 다시 맺기는 어려워요. 석 달 뒤에 이사하면 같은 조건으로 새 주소에서도 쓸 수 있을까요?	smalltalk.b2.shopping.terms.smalltalk_b2_0039.meaning	구매 조건을 서면으로 확인할 수 있을까요?
+L09.U04	smalltalk.b2.shopping.terms	L09.U04.transfer	요금이 좀 내려가도 석 달 뒤에 이사할 수 있어서요. 일 년 계약은 조금 더 생각해 볼게요. 이사한 곳에서도 같은 조건으로 쓸 수 있을까요?	smalltalk.b2.shopping.terms.smalltalk_b2_0039.meaning	구매 조건을 서면으로 확인할 수 있을까요?
 L09.U05	smalltalk.c1.health.evidence	L09.U05.transfer	판매자가 소개한 후기 두 편에서는 아침 피로가 줄었다고 합니다. 다만 후기만으로 차의 효과를 판단하기는 어렵습니다. 어떤 기준으로 후기를 골랐는지, 수면이나 근무 시간도 달라졌는지 확인해 볼 만합니다.	smalltalk.c1.health.evidence.smalltalk_c1_0006.meaning	연구 결과와 제 개인 경험이 다를 때는 어떻게 이야기하는 게 좋을까요?
 L10.U03	smalltalk.b2.transport.housingtradeoff	L10.U03.transfer	밤 근무가 계속된다면 수도권 집이 낫겠어요. 지방 집에 비해 월세는 더 들 테지만 퇴근길이 확보되니까요. 낮 근무로 바뀐다면 넓은 집과 가까운 공원을 누리는 쪽도 좋겠어요.	smalltalk.b2.transport.housingtradeoff.smalltalk_b2_0102.meaning	출근 시간이 줄어도 난방비가 크면 절약이 아니겠네요.
-L10.U07	smalltalk.b2.mood.reading	L10.U07.recall	컵은 의식해서 하나 줄였지만 손은 두 번째 빵을 먼저 집었다. 빈자리를 몸이 아직 기억하는 듯하다. 그래서 두 사람 몫의 햇빛도 남은 습관처럼 읽힌다.	smalltalk.b2.mood.reading.smalltalk_b2_0058.meaning	저는 이 문장이 단순한 묘사라기보다 상징처럼 느껴졌어요.
+L10.U07	smalltalk.b2.mood.reading	L10.U07.recall	컵은 의식해서 줄였는데 손은 두 번째 빵을 먼저 집었다. 몸이 빈자리를 기억하듯 두 사람 몫의 햇빛도 남은 습관으로 읽힌다.	smalltalk.b2.mood.reading.smalltalk_b2_0058.meaning	저는 이 문장이 단순한 묘사라기보다 상징처럼 느껴졌어요.
 L10.U08	smalltalk.b2.screen.language	L10.U08.transfer	줄임말만 남겨 두다가는 신청 조건까지 오해할 수 있겠어요. 이렇게 말하면 어떨까요? ‘운동을 시작할 분도 환영해요! 운동한 날에 한마디 남겨 주세요. 사진은 올리고 싶은 분만 올리시면 돼요.’	smalltalk.b2.screen.language.smalltalk_b2_0062.meaning	온라인에서는 같은 말도 말투와 어감에 따라 전혀 다르게 받아들여질 수 있어요.
 L12.U02	smalltalk.c2.work_study.forms_of_address	L12.U02.transfer	아린 님이 신세를 졌다고 하신 건 현우 님이 지난 발표를 대신 맡아 주셨기 때문이죠. 그러고도 수정 의견을 낼 수 있었다는 게 아린 님께는 변화였고요. 현우 님은 최종 확인은 여전히 본인 몫이었다고 하시네요. 다음 회의에서는 누가 이견을 내는지, 또 그 이견을 반영할지는 누가 정하는지 함께 살펴보면 어떨까요?	smalltalk.c2.work_study.forms_of_address.smalltalk_c2_0087.meaning	새 팀에서는 서로를 어떻게 부르면 좋을지 먼저 정해 볼까요?
 L12.U07	smalltalk.c1.work_study.evidence	L12.U07.transfer	‘광장 토론 생중계 투표, 응답자 100명 중 68명 찬성.’ 표본이란 의견을 알아보려고 실제로 조사한 사람들을 가리킨다. 이번 투표에 답한 시청자가 어느 지역 주민인지 알 수 없어 결과를 전체 주민의 뜻으로 읽기는 어렵다. 후속 조사에서는 동네별로 주민을 뽑아 생중계를 보지 않은 사람에게도 같은 질문을 해 보자.	smalltalk.c1.work_study.evidence.smalltalk_c1_0017.meaning	찬성 비율이 높아도 표본이 치우쳤다면 결론을 어디까지 말할 수 있을까요?

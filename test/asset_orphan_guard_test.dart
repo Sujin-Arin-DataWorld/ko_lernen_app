@@ -220,8 +220,11 @@ void main() {
 
   test('번들에 들어가는 모든 에셋을 lib/ 가 부른다', () {
     final catalog = CourseStudyCatalog.fromJson(
-      jsonDecode(File(CourseStudyCatalog.assetPath).readAsStringSync()),
-      jsonDecode(File(CourseStudyCatalog.storyPath).readAsStringSync())['introduction'],
+      jsonDecode(File(CourseStudyCatalog.assetPath).readAsStringSync())
+          as Map<String, dynamic>,
+      (jsonDecode(File(CourseStudyCatalog.storyPath).readAsStringSync())
+              as Map<String, dynamic>)['introduction']
+          as Map<String, dynamic>,
     );
     final courseVisuals = {
       for (final level in catalog.levels)
@@ -232,8 +235,9 @@ void main() {
             ...unit.objectivePractice,
           ],
         ])
-          if (item.sourceAnimation case final String path) path,
+          ...[item.sourceImage, item.sourceAnimation].whereType<String>(),
     };
+    expect(libSource, contains(CourseStudyCatalog.assetPath));
     for (final path in courseVisuals) {
       expect(File(path).existsSync(), isTrue, reason: path);
       expect(assetDirs, contains(path.substring(0, path.lastIndexOf('/') + 1)));

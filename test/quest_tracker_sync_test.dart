@@ -1,3 +1,4 @@
+import 'package:ko_lernen_app/services/decoration_reward_service.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:ko_lernen_app/data/quest_catalog.dart';
@@ -49,11 +50,39 @@ void main() {
     expect(Storage.pendingBoxes.length, boxes);
   });
 
-  test('syncEarnedRewards never throws and is idempotent on a clean state',
-      () async {
-    await QuestTracker.syncEarnedRewards();
-    final boxes = Storage.pendingBoxes.length;
-    await QuestTracker.syncEarnedRewards();
-    expect(Storage.pendingBoxes.length, boxes);
+  test('a stale completed quest snapshot after gift selection cannot issue another box', () async {
+    const id = 'q_punggyeong';
+    const result = QuestProgress(
+      questId: id,
+      current: 10,
+      target: 10,
+      active: true,
+      completed: true,
+      completedAtIso: null,
+    );
+    await QuestTracker.persistNewCompletions([result]);
+    final offer = await DecorationRewardService.loadNextOffer();
+    await DecorationRewardService.claimNextBox(
+      offer.candidates.first,
+      expectedSourceQuestId: id,
+    );
+    await Future.wait([
+      QuestTracker.persistNewCompletions([result]),
+      QuestTracker.persistNewCompletions([result]),
+    ]);
+    expect(Storage.hasQuestCompleted(id), isTrue);
+    expect(Storage.pendingBoxes, isEmpty);
+    expect(Storage.ownedDecor, contains(offer.candidates.first));
+    expect(Storage.ownedDecor, isNot(contains('decoration_punggyeong')));
   });
+
+  test(
+    'syncEarnedRewards never throws and is idempotent on a clean state',
+    () async {
+      await QuestTracker.syncEarnedRewards();
+      final boxes = Storage.pendingBoxes.length;
+      await QuestTracker.syncEarnedRewards();
+      expect(Storage.pendingBoxes.length, boxes);
+    },
+  );
 }

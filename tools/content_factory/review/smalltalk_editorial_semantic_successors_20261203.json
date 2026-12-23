@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 1,
+  "scope": "assets/data/smalltalk.json",
+  "reviewStatus": "MODEL_REVIEW_ONLY",
+  "humanApprovalClaim": false,
+  "humanReviewStatus": "required_before_native-quality-claim",
+  "predecessorLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261203.json",
+  "predecessorLedgerSha256": "48a6e25074e5cf5df9e2b5458e4020309ef7080a6923f15db3da6fda1dcda11e",
+  "sourceGitCommit": "da2a80354bef4a83c671779e31e6d3d24159f5b2",
+  "sourceGitPath": "assets/data/smalltalk.json",
+  "authoringReceiptSha256": "2c04858266f57b8ed59216d8a7a2e704a6e878cd1712d8e2d97ae5cfc95b2937",
+  "entries": [
+    {
+      "id": "smalltalk_c2_0026",
+      "fields": [
+        "followUp.de",
+        "followUp.en",
+        "followUp.ko"
+      ],
+      "before": {
+        "id": "smalltalk_c2_0026",
+        "category": "phone",
+        "level": "c2",
+        "kind": "reaction",
+        "ko": "창구가 있다고 해서 구제가 되는 건 아니더라고요.",
+        "de": "Ich habe festgestellt, dass eine Anlaufstelle noch keine wirksame Abhilfe garantiert.",
+        "en": "I've found that having an appeals channel doesn't necessarily mean you get redress.",
+        "relationshipContext": "peer",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "이의가 받아들여진 비율은 공개돼 있나요?",
+            "de": "Ist veröffentlicht, wie oft Einsprüche Erfolg haben?",
+            "en": "Is it published how often appeals succeed?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "그 숫자가 없으면 실제로 구제가 되는지 판단하기 어렵죠.",
+          "de": "Ohne diese Zahl lässt sich schwer beurteilen, ob tatsächlich Abhilfe geschaffen wird.",
+          "en": "Without that figure, it's hard to judge whether people actually get redress."
+        }
+      },
+      "after": {
+        "id": "smalltalk_c2_0026",
+        "category": "phone",
+        "level": "c2",
+        "kind": "reaction",
+        "ko": "창구가 있다고 해서 구제가 되는 건 아니더라고요.",
+        "de": "Ich habe festgestellt, dass eine Anlaufstelle noch keine wirksame Abhilfe garantiert.",
+        "en": "I've found that having an appeals channel doesn't necessarily mean you get redress.",
+        "relationshipContext": "peer",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "이의가 받아들여진 비율은 공개돼 있나요?",
+            "de": "Ist veröffentlicht, wie oft Einsprüche Erfolg haben?",
+            "en": "Is it published how often appeals succeed?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "실제로 이의가 받아들여진 사례도 있는지 봐야겠네요.",
+          "de": "Dann sollten wir uns ansehen, ob Einsprüche tatsächlich schon Erfolg hatten.",
+          "en": "Then we should look at whether any appeals have actually succeeded."
+        }
+      },
+      "beforeSha256": "85c444f9f2e3a5e43c899176eba127a00b10c5605979c1f5440defb8f2632d07",
+      "afterSha256": "5b327e491436a2561192acd951e1f5280f1ea04f266b0916a4921cb94ddeaf0f",
+      "predecessorKind": "source_git",
+      "predecessorAfterSha256": "85c444f9f2e3a5e43c899176eba127a00b10c5605979c1f5440defb8f2632d07",
+      "reason": "The main utterance mentions an appeals channel but gives no figure for the follow-up to refer to."
+    },
+    {
+      "id": "smalltalk_c1_0032",
+      "fields": [
+        "followUp.de",
+        "followUp.en",
+        "followUp.ko"
+      ],
+      "before": {
+        "id": "smalltalk_c1_0032",
+        "category": "dating",
+        "level": "c1",
+        "kind": "reaction",
+        "ko": "처음 만날 때는 장소를 제가 정하는 편이 마음이 편해요.",
+        "de": "Beim ersten Treffen ist es mir lieber, den Ort selbst zu wählen.",
+        "en": "For a first meeting I'd rather pick the place myself.",
+        "relationshipContext": "close_friend",
+        "safeAlternativeQuestions": [
+          {
+            "ko": "그때 누구한테 알려 두세요?",
+            "de": "Wem sagst du vorher Bescheid?",
+            "en": "Who do you tell beforehand?",
+            "turnKind": "question"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "한 명한테라도 알려 두면 확실히 낫죠.",
+          "de": "Auch nur eine Person zu informieren hilft spürbar.",
+          "en": "Telling even one person clearly helps."
+        }
+      },
+      "after": {
+        "id": "smalltalk_c1_0032",
+        "category": "dating",
+        "level": "c1",
+        "kind": "reaction",
+        "ko": "처음 만날 때는 장소를 제가 정하는 편이 마음이 편해요.",
+        "de": "Beim ersten Treffen ist es mir lieber, den Ort selbst zu wählen.",
+        "en": "For a first meeting I'd rather pick the place myself.",
+        "relationshipContext": "close_friend",
+        "safeAlternativeQuestions": [
+          {
+            "ko": "그때 누구한테 알려 두세요?",
+            "de": "Wem sagst du vorher Bescheid?",
+            "en": "Who do you tell beforehand?",
+            "turnKind": "question"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "익숙한 장소로 정하면 첫 만남이 좀 더 편하겠네요.",
+          "de": "An einem vertrauten Ort fühlst du dich beim ersten Treffen wohl etwas wohler.",
+          "en": "Picking somewhere familiar might make a first meeting feel a little easier."
+        }
+      },
+      "beforeSha256": "4043ed6104b7eb529280abbc05ef402f1d801a6351839e5b86b4d42b69b6b717",
+      "afterSha256": "1fc1436048b6ec3ea8076415d6b700d0e71a25a785ea346dbd87f26bc70e8d96",
+      "predecessorKind": "editorial_chain",
+      "predecessorAfterSha256": "4043ed6104b7eb529280abbc05ef402f1d801a6351839e5b86b4d42b69b6b717",
+      "reason": "The main utterance is about choosing a meeting place. Telling someone is introduced only by the optional question."
+    },
+    {
+      "id": "smalltalk_b2_0068",
+      "fields": [
+        "followUp.de",
+        "followUp.en",
+        "followUp.ko"
+      ],
+      "before": {
+        "id": "smalltalk_b2_0068",
+        "category": "screen",
+        "level": "b2",
+        "kind": "question",
+        "ko": "제목은 자극적인데 내용은 애매해요. 이 링크를 공유해도 될까요?",
+        "de": "Der Titel ist reißerisch, aber der Inhalt bleibt vage. Soll ich den Link teilen?",
+        "en": "The headline is dramatic, but the content is vague. Should I share the link?",
+        "reply": {
+          "ko": "저라면 원문과 날짜를 먼저 확인하고 결정할 것 같아요.",
+          "de": "Ich würde zuerst die Originalquelle und das Datum prüfen.",
+          "en": "I would check the original source and date before deciding."
+        },
+        "relationshipContext": "peer",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "같은 내용을 다룬 다른 출처도 찾아볼까요?",
+            "de": "Sollen wir noch eine andere Quelle zum selben Thema suchen?",
+            "en": "Shall we look for another source covering the same claim?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "두 곳을 비교하면 빠진 맥락도 보일 수 있겠네요.",
+          "de": "Im Vergleich könnte auch der fehlende Kontext sichtbar werden.",
+          "en": "Comparing two sources may reveal missing context."
+        }
+      },
+      "after": {
+        "id": "smalltalk_b2_0068",
+        "category": "screen",
+        "level": "b2",
+        "kind": "question",
+        "ko": "제목은 자극적인데 내용은 애매해요. 이 링크를 공유해도 될까요?",
+        "de": "Der Titel ist reißerisch, aber der Inhalt bleibt vage. Soll ich den Link teilen?",
+        "en": "The headline is dramatic, but the content is vague. Should I share the link?",
+        "reply": {
+          "ko": "저라면 원문과 날짜를 먼저 확인하고 결정할 것 같아요.",
+          "de": "Ich würde zuerst die Originalquelle und das Datum prüfen.",
+          "en": "I would check the original source and date before deciding."
+        },
+        "relationshipContext": "peer",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "같은 내용을 다룬 다른 출처도 찾아볼까요?",
+            "de": "Sollen wir noch eine andere Quelle zum selben Thema suchen?",
+            "en": "Shall we look for another source covering the same claim?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "그럼 저도 공유하기 전에 원문에서 날짜와 앞뒤 내용을 확인해 볼게요.",
+          "de": "Dann schaue ich mir vor dem Teilen auch das Datum und den Zusammenhang im Original an.",
+          "en": "Then before I share it, I’ll check the date and context in the original too."
+        }
+      },
+      "beforeSha256": "bcfc146857ddd9cf67137ff0eaecc240ebe9f7d5772462fb048d2ecbc653b859",
+      "afterSha256": "f632e97d24f2fdf247f12a38d61c4b6dda065ad49db9ee06036536880e9503a0",
+      "predecessorKind": "source_git",
+      "predecessorAfterSha256": "bcfc146857ddd9cf67137ff0eaecc240ebe9f7d5772462fb048d2ecbc653b859",
+      "reason": "The reply proposes checking the original and date. Comparing two sources depends on selecting the optional question."
+    },
+    {
+      "id": "smalltalk_b1_0087",
+      "fields": [
+        "followUp.de",
+        "followUp.en",
+        "followUp.ko"
+      ],
+      "before": {
+        "id": "smalltalk_b1_0087",
+        "category": "theme_park_date",
+        "level": "b1",
+        "kind": "reaction",
+        "ko": "와, 우리 사진 진짜 웃기게 찍혔다. 나는 표정이 너무 이상해.",
+        "de": "Wow, unser Foto ist wirklich lustig geworden. Ich mache darauf ein total komisches Gesicht.",
+        "en": "Wow, our ride photo came out so funny. My expression looks ridiculous.",
+        "relationshipContext": "romantic_partner",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "사진 뽑을까?",
+            "de": "Wollen wir das Foto ausdrucken lassen?",
+            "en": "Should we get the photo printed?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "아니, 너무 웃기게 나와서 나는 안 뽑고 싶어.",
+          "de": "Nein, ich sehe darauf so komisch aus, dass ich es lieber nicht ausdrucken möchte.",
+          "en": "No, I look so funny that I don't want a print."
+        }
+      },
+      "after": {
+        "id": "smalltalk_b1_0087",
+        "category": "theme_park_date",
+        "level": "b1",
+        "kind": "reaction",
+        "ko": "와, 우리 사진 진짜 웃기게 찍혔다. 나는 표정이 너무 이상해.",
+        "de": "Wow, unser Foto ist wirklich lustig geworden. Ich mache darauf ein total komisches Gesicht.",
+        "en": "Wow, our ride photo came out so funny. My expression looks ridiculous.",
+        "relationshipContext": "romantic_partner",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "사진 뽑을까?",
+            "de": "Wollen wir das Foto ausdrucken lassen?",
+            "en": "Should we get the photo printed?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "표정이 그대로 찍혀서 볼 때마다 웃음이 나겠다.",
+          "de": "Das Foto hat genau unsere Gesichter in dem Moment erwischt. Bestimmt muss ich jedes Mal lachen, wenn ich es sehe.",
+          "en": "It caught our faces just as they were. I bet I’ll laugh every time I look at it."
+        }
+      },
+      "beforeSha256": "b91e8824d7b8b6571a30761982dc5e22434bd136fe655cd4aeb721ad520f484a",
+      "afterSha256": "500b8d5d90a1e405db3c8b98ed7389fa30d299129b7df148aec18ea14fdd4e98",
+      "predecessorKind": "source_git",
+      "predecessorAfterSha256": "b91e8824d7b8b6571a30761982dc5e22434bd136fe655cd4aeb721ad520f484a",
+      "reason": "The original description has no yes/no question. The new response can follow the description even when the optional print question is skipped."
+    },
+    {
+      "id": "smalltalk_a1_0064",
+      "fields": [
+        "en"
+      ],
+      "before": {
+        "id": "smalltalk_a1_0064",
+        "category": "food",
+        "level": "a1",
+        "kind": "question",
+        "ko": "삼계탕하고 비빔밥 주세요.",
+        "de": "Einmal Samgyetang und einmal Bibimbap bitte.",
+        "en": "We'll have samgyetang and bibimbap please.",
+        "relationshipContext": "service",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "삼계탕하고 비빔밥을 주문해도 될까요?",
+            "de": "Könnte ich Samgyetang und Bibimbap bestellen?",
+            "en": "Could I order samgyetang and bibimbap?"
+          }
+        ],
+        "reply": {
+          "ko": "네 알겠습니다.",
+          "de": "Ja, gerne.",
+          "en": "Yes, of course."
+        },
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "감사합니다.",
+          "de": "Danke schön.",
+          "en": "Thank you."
+        }
+      },
+      "after": {
+        "id": "smalltalk_a1_0064",
+        "category": "food",
+        "level": "a1",
+        "kind": "question",
+        "ko": "삼계탕하고 비빔밥 주세요.",
+        "de": "Einmal Samgyetang und einmal Bibimbap bitte.",
+        "en": "Samgyetang and bibimbap, please.",
+        "relationshipContext": "service",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "삼계탕하고 비빔밥을 주문해도 될까요?",
+            "de": "Könnte ich Samgyetang und Bibimbap bestellen?",
+            "en": "Could I order samgyetang and bibimbap?"
+          }
+        ],
+        "reply": {
+          "ko": "네 알겠습니다.",
+          "de": "Ja, gerne.",
+          "en": "Yes, of course."
+        },
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "감사합니다.",
+          "de": "Danke schön.",
+          "en": "Thank you."
+        }
+      },
+      "beforeSha256": "114eaf7b715fd96a9a3c8aa2a35a259ef05469400fe138149ccf69103d49f7ea",
+      "afterSha256": "c092ae6b07bf05245de9ea97ddb7d15f38fa14b77b965455e454fa4842f30874",
+      "predecessorKind": "editorial_chain",
+      "predecessorAfterSha256": "114eaf7b715fd96a9a3c8aa2a35a259ef05469400fe138149ccf69103d49f7ea",
+      "reason": "Ordering two dishes does not establish a party of several diners."
+    }
+  ]
+}

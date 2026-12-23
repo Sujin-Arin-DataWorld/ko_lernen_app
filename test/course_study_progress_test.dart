@@ -2,6 +2,10 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:ko_lernen_app/services/yeopjeon_service.dart';
+
+import 'support/hanok_competence_fixture.dart';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ko_lernen_app/models/course_mastery.dart';
 import 'package:ko_lernen_app/models/course_practice_context.dart';
@@ -106,6 +110,87 @@ void main() {
     }
     return state;
   }
+
+  test(
+    'workbook receipts pay the earned day once across restart and replay',
+    () async {
+      await store.completeStory(catalog);
+      expect(await store.confirmedRewardSources(), isEmpty);
+      await study(first);
+      await study(second);
+      await study('L00.U03');
+      final day = Storage.todayIsoFor(clock.toLocal());
+      final tomorrow = clock.add(const Duration(days: 1));
+      final next = CourseStudyProgressStore(clock: () => tomorrow);
+      final sources = await next.confirmedRewardSources();
+      expect(
+        sources.keys,
+        unorderedEquals(['unit:$first', 'unit:$second', 'unit:L00.U03']),
+      );
+      Future<YeopjeonTransactionResult> settle() =>
+          YeopjeonService.recoverConfirmedLearningRewards(
+            evidenceScanner: next.confirmedRewardSources,
+            competenceLoader: () async => hanokCompetenceFixture(),
+            clock: () => tomorrow,
+          );
+      final payments = await Future.wait([settle(), settle()]);
+      expect(payments.map((p) => p.amount), unorderedEquals([30, 0]));
+      final wallet = payments.last.wallet!;
+      expect(wallet.claims['daily:$day:first'], 20);
+      expect(wallet.claims['daily:$day:second'], 10);
+      expect(
+        wallet.claims.keys.where((id) => id.startsWith('daily:')),
+        hasLength(2),
+      );
+      await next.recordGame(catalog, 'L00.U03', correct: true);
+      expect((await settle()).amount, 0);
+      expect(await next.confirmedRewardSources(), sources);
+    },
+  );
+
+  test(
+    'old workbook records give navigation without a retroactive award',
+    () async {
+      await store.completeStory(catalog);
+      await study(first);
+      final pref = await SharedPreferences.getInstance();
+      const key = 'kl_course_study_progress_v1_local';
+      final json = jsonDecode(pref.getString(key)!) as Map;
+      (json['units'][first] as Map).remove('firstFinishedAt');
+      await pref.setString(key, jsonEncode(json));
+      expect((await store.load(catalog)).studied(first), isTrue);
+      await study(first);
+      expect(await store.confirmedRewardSources(), isEmpty);
+    },
+  );
+
+  test(
+    'daily practice stays assigned through browsing and resets on the next day',
+    () async {
+      final initial = (await store.loadDailyPlan(catalog)).dailyPlan!;
+      expect(initial.practice, 'wordChain');
+      expect(initial.unitSlots, 2);
+      await store.completeStory(catalog);
+      await study(first);
+      expect((await store.loadDailyPlan(catalog)).dailyPlan, initial);
+      clock = clock.add(const Duration(days: 1));
+      expect((await store.loadDailyPlan(catalog)).dailyPlan!.practice, first);
+      await study(second);
+      final plan = await store.loadDailyPlan(catalog);
+      expect(plan.gameUnitIds, contains(first));
+      expect(plan.practicedToday(first), false);
+      await store.recordGame(catalog, first, correct: true, free: true);
+      expect((await store.load(catalog)).practicedToday(first), false);
+      expect(
+        (await store.recordGame(
+          catalog,
+          first,
+          correct: true,
+        )).practicedToday(first),
+        true,
+      );
+    },
+  );
 
   test('preserves each legacy source without converting practice to course mastery', () {
     final oldUnits =
@@ -485,17 +570,40 @@ void main() {
   test('every materialized unit and stage gate advances to its published successor', () async {
     var state = await store.completeStory(catalog);
     final studiedIds = <String>{};
+    final words = await CourseActivityScope.loadWords();
+    final completedCheckpoints = <String>[];
     for (final stage in catalog.levels) {
       for (final unit in stage.units) {
         expect(state.currentUnitId, unit.id);
         expect(state.currentGateId, isNull);
         state = await study(unit.id);
         expect(state.studied(unit.id), isTrue);
+        final scope = CourseActivityScope.fromProgress(catalog, state, words);
+        expect(scope.units.any((candidate) => candidate.id == unit.id), isTrue);
+        expect(scope.wordsByUnit[unit.id], isNotEmpty);
+        expect(state.gameUnitIds, contains(unit.id));
         studiedIds.add(unit.id);
       }
       expect(state.currentUnitId, isNull);
       expect(state.currentGateId, stage.id);
+      if (stage.id.compareTo('L02') >= 0) {
+        expect(stage.gate.items.where((item) => item.kind == 'choice'), isNotEmpty);
+      }
       for (final item in stage.gate.items) {
+        if (stage.id.compareTo('L02') >= 0 && item.kind == 'choice') {
+          state = await store.recordGateItem(
+            catalog,
+            stage.id,
+            item.id,
+            CourseStudyOutcome.incorrect,
+          );
+          expect(state.gateReadyToFinish(stage.id), isFalse);
+          await expectLater(store.finishGate(catalog, stage.id), throwsStateError);
+          expect(Storage.pendingBoxes, completedCheckpoints);
+          final resumed = await CourseStudyProgressStore(clock: () => clock).load(catalog);
+          expect(resumed.currentGateId, stage.id);
+          expect(resumed.gateCheck(stage.id, item.id), CourseStudyOutcome.incorrect);
+        }
         state = await store.recordGateItem(
           catalog,
           stage.id,
@@ -505,12 +613,50 @@ void main() {
       }
       state = await store.finishGate(catalog, stage.id);
       expect(state.gateReviewed(stage.id), isTrue);
+      completedCheckpoints.add('workbook:${stage.id}');
+      expect(Storage.pendingBoxes, completedCheckpoints);
     }
     expect(studiedIds.length, 110);
     expect(catalog.levels.length, 13);
     expect(state.currentUnitId, isNull);
     expect(state.currentGateId, isNull);
     expect(Storage.courseMasterySnapshotRawJson, isEmpty);
+    final reopened = CourseStudyProgressStore(clock: () => clock);
+    expect((await reopened.confirmedRewardSources()).keys.toSet(), {
+      for (final id in studiedIds) 'unit:$id',
+    });
+    await reopened.recoverCheckpointRewards();
+    expect(Storage.pendingBoxes, completedCheckpoints);
+  });
+
+  test('a previously finished gate stays complete without awarding its new question', () async {
+    final prefs = await SharedPreferences.getInstance();
+    const key = 'kl_course_study_progress_v1_local';
+    // Version 1 stored finished checkpoints before L02 gained scored questions.
+    await prefs.setString(key, jsonEncode({
+      'version': 1,
+      'storyCompleted': true,
+      'units': {},
+      'gates': {
+        for (final level in catalog.levels.take(3))
+          level.id: {
+            'introduced': false,
+            'finished': true,
+            'reviewError': false,
+            'answers': {
+              for (final item in level.gate.items.where((item) => item.kind == 'selfCheck'))
+                item.id: ['selfChecked', 'selfChecked'],
+            },
+          },
+      },
+    }));
+    final state = await store.load(catalog);
+    expect(state.gateReviewed('L02'), isTrue);
+    expect(state.currentUnitId, 'L03.U01');
+    final newItem = catalog.level('L02')!.gate.items.firstWhere((item) => item.kind == 'choice');
+    expect(state.gateCheck('L02', newItem.id), isNull);
+    await store.finishGate(catalog, 'L02');
+    expect(Storage.pendingBoxes, isEmpty);
   });
 
   test(

@@ -152,3 +152,12 @@ BookOcrDocument buildF4HomographDocument() {
   ];
   return BookOcrDocumentBuilder.build(lines);
 }
+
+/// Only the object-particle sentence, so a verb reading cannot come from
+/// another line.
+BookOcrDocument buildF4NounOnlyDocument() {
+  final lines = <BookOcrLine>[
+    _line(text: '저는 가요를 좋아해요.', blockIndex: 0, lineIndex: 0, top: 0),
+  ];
+  return BookOcrDocumentBuilder.build(lines);
+}

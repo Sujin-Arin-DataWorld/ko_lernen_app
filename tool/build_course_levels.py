@@ -260,11 +260,17 @@ def attach_manuscripts(levels):
                 raise ValueError(f"{review['id']}: unknown review location")
         level["cumulativeReviews"] = gate["reviews"]
         order = int(lid[1:])
+        if any("choices" in task for task in gate["items"]):
+            decision = ("자유 응답은 모범 답과 표현이 달라도 뜻과 과업이 맞으면 인정한다. "
+                        "각 자유 응답을 기준에 따라 스스로 확인한 뒤, 마지막 선택형에서는 자료에 맞는 보기 하나를 고른다. "
+                        "틀리면 피드백을 보고 다시 푼다. 앞선 자기점검을 모두 마치고 이 문항을 맞혀야 관문이 완료된다.")
+        else:
+            decision = ("각 과제의 판정 기준을 충족하면 이 반단계를 마친다. "
+                        "모범 답과 다른 표현도 뜻과 과업이 맞으면 인정한다. "
+                        "부분 충족한 과제는 피드백을 보고 다시 수행한다.")
         level["gate"].update(id=f"{lid}.gate", items=gate["items"], status="manuscript",
                              nextId=f"L{order + 1:02}.U01" if order < 12 else None,
-                             decisionKo="각 과제의 판정 기준을 충족하면 이 반단계를 마친다. "
-                                        "모범 답과 다른 표현도 뜻과 과업이 맞으면 인정한다. "
-                                        "부분 충족한 과제는 피드백을 보고 다시 수행한다.",
+                             decisionKo=decision,
                              decisionStatus="editorial_proposal")
     if samples or gates:
         raise ValueError(f"Unknown manuscript keys: {[*samples, *gates]}")

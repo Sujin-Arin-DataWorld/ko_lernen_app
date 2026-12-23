@@ -281,7 +281,6 @@ void main() {
       'guided ${daily ? 'daily' : 'cloze'} scores and rewards without scheduling a conjugated tile',
       (tester) async {
         final scope = await restored(['L01.U01']);
-        final item = scope.units.single.clozeGame.single;
         final audio = stubSoriSpeech();
         final srsBefore = Storage.srsRawJson;
         final courseBefore = Storage.courseMasterySnapshotRawJson;
@@ -298,15 +297,25 @@ void main() {
             : tester
                   .widget<ClozeGameScreen>(find.byType(ClozeGameScreen))
                   .items;
-        expect(items!.single.id, item.id);
+        expect(items!.map((item) => item.id), [
+          'L01.U01.cloze.expression',
+          'L01.U01.cloze.context_2',
+        ]);
         expect(audio.spoken, isEmpty);
         expect(find.byKey(const Key('cloze-prompt-speak')), findsNothing);
-        await tester.tap(find.text(item.answer));
-        for (var n = 0; n < 20; n++) {
-          await tester.pump(const Duration(milliseconds: 150));
+        final remaining = [...items];
+        while (remaining.isNotEmpty) {
+          final item = remaining.singleWhere(
+            (item) => find.text(item.answer).evaluate().isNotEmpty,
+          );
+          remaining.remove(item);
+          await tester.tap(find.text(item.answer));
+          for (var n = 0; n < 20; n++) {
+            await tester.pump(const Duration(milliseconds: 150));
+          }
         }
         expect(find.byType(GameOverCard), findsOneWidget);
-        expect(Storage.xp, daily ? 25 : 5);
+        expect(Storage.xp, items.length * 5 + (daily ? 20 : 0));
         expect(Storage.dailyChallengeDoneToday(), daily);
         expect(Storage.srsRawJson, srsBefore);
         expect(Storage.courseMasterySnapshotRawJson, courseBefore);
@@ -319,9 +328,11 @@ void main() {
     'a wrong workbook cloze choice keeps the missing word hidden for the retry',
     (tester) async {
       final scope = await restored(['L01.U01']);
-      final item = scope.units.single.clozeGame.single;
       final audio = stubSoriSpeech();
       await render(tester, CourseGameActivity(route: '/cloze', scope: scope));
+      final item = scope.units.single.clozeGame.singleWhere(
+        (item) => find.text(item.answer).evaluate().isNotEmpty,
+      );
       await tester.tap(find.text(item.distractors.first));
       await tester.pump();
       expect(audio.spoken, isEmpty);

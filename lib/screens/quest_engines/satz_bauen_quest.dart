@@ -1,4 +1,5 @@
 import '../../services/haptic_service.dart';
+
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
@@ -251,10 +252,17 @@ class _SatzBauenQuestState extends State<SatzBauenQuest> {
       return;
     }
     final tokens = SatzBauenQuest.tokenize(_targetKo);
-    final distractors = ((widget.data['distractors'] as List?) ?? const [])
-        .map((e) => SatzBauenQuest.normalizeToken(e.toString()))
-        .where((t) => t.isNotEmpty)
-        .toList();
+    final distractors = <String>{};
+    for (final phrase
+        in (widget.data['distractors'] as List? ?? const [])
+            .whereType<String>()) {
+      final token = SatzBauenQuest.tokenize(phrase)
+          .where(
+            (word) => !tokens.contains(word) && !distractors.contains(word),
+          )
+          .firstOrNull;
+      if (token != null) distractors.add(token);
+    }
 
     _punct = SatzBauenQuest.terminalPunctuation(_targetKo);
     final all = <String>[
@@ -354,7 +362,15 @@ class _SatzBauenQuestState extends State<SatzBauenQuest> {
       _targetKo,
     );
 
-    if (punctuationOk && SatzBauenQuest.isCorrectOrder(assembled, _targetKo)) {
+    final answers = [
+      _targetKo,
+      ...(widget.data['acceptedOrders'] as List? ?? const [])
+          .whereType<String>(),
+    ];
+    if (punctuationOk &&
+        answers.any(
+          (answer) => SatzBauenQuest.isCorrectOrder(assembled, answer),
+        )) {
       widget.correctFeedback.play(context);
       setState(() {
         _completed = true;
@@ -504,9 +520,12 @@ class _SatzBauenQuestState extends State<SatzBauenQuest> {
         );
       },
     );
+    final instruction = widget.data['matchRecordingOrder'] == true
+        ? t.questRebuildRecordingInstruction
+        : t.questSatzBauenInstruction;
     final exerciseBody = Semantics(
       label: paper && widget.compact
-          ? '${t.questBuildAnswerLabel}. ${t.questSatzBauenInstruction}'
+          ? '${t.questBuildAnswerLabel}. $instruction'
           : null,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -526,10 +545,9 @@ class _SatzBauenQuestState extends State<SatzBauenQuest> {
             ),
             const SizedBox(height: Spacing.xs),
             Text(
-              t.questSatzBauenInstruction,
-              style: SoriTextTheme.of(
-                context,
-              ).bodySmall.copyWith(color: s.textMuted),
+              instruction,
+              style: SoriTextTheme.of(context).bodySmall
+                  .copyWith(color: s.textMuted),
             ),
             SizedBox(height: compactGap),
           ],
