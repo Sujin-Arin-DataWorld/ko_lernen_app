@@ -8,9 +8,9 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 목표는 이루려고 하는 일이나 도달하려는 상태를 뜻하며, 구체적인 수치나 행동으로 정할 수도 있다.
-  - DE: 목표 bezeichnet etwas, das man erreichen möchte; ein Ziel kann auch als konkrete Zahl oder Handlung formuliert werden.
-  - EN: 목표 means something you aim to achieve or a state you want to reach; a goal can also be defined as a specific number or action.
+  - KO: 목표는 ‘이건 꼭 해내고 싶다’ 하고 정해 둔 일이에요. ‘한 달에 책 두 권’처럼 숫자로 정하기도 하고, ‘매일 운동하기’처럼 행동으로 정하기도 해요. 회사에서도 일상에서도 두루 써요.
+  - DE: 목표 ist etwas, das man sich fest vorgenommen hat. Das kann eine Zahl sein („zwei Bücher im Monat“) oder eine Handlung („jeden Tag Sport“). Das Wort passt im Job genauso wie im Alltag.
+  - EN: 목표 is something you've set out to achieve. It can be a number (“two books a month”) or an action (“work out every day”). It works at the office and in everyday talk alike.
 - 전형 상황:
   - KO: 면접에서는 “올해 목표는 무엇인가요?”라고 물을 수 있어요. 친구에게 “올해 뭐 해 보고 싶어?”라고 하면 아직 정하지 않은 바람까지 이야기할 수 있어요.
   - DE: Im Bewerbungsgespräch fragt 올해 목표는 무엇인가요? nach einem Ziel. Unter Freunden lässt 올해 뭐 해 보고 싶어? („Was würdest du dieses Jahr gern ausprobieren?“) auch ungefähre Wünsche zu.
@@ -28,18 +28,18 @@
     - EN: to set a goal
 - 대조어:
   - 목적 [vocabId: null]
-    - KO: 목적은 무엇을 위해 하는지, 목표는 무엇을 이루려는지에 초점을 둔다. 둘 다 이루고자 하는 일을 가리킬 수 있다.
-    - DE: 목적 fragt eher nach dem Zweck, 목표 nach dem angestrebten Ziel. Beide können bezeichnen, was man erreichen möchte.
-    - EN: 목적 emphasizes the purpose of an action and 목표 its target. Both can refer to what someone hopes to achieve.
+    - KO: 목적은 ‘왜 하는지’, 목표는 ‘어디까지 해내고 싶은지’예요. ‘건강해지려고’가 목적이라면 ‘하루 만 보 걷기’는 목표예요.
+    - DE: 목적 ist das Wozu, 목표 das konkrete Ziel. „Gesünder werden“ wäre der 목적, „10.000 Schritte am Tag“ der 목표.
+    - EN: 목적 is the why, 목표 is the target. “To get healthier” is the 목적; “10,000 steps a day” is the 목표.
 - 예문 2개:
   - [formal]
     - KO: 이번 분기 목표를 다음 회의 때까지 정리해서 보고드리겠습니다.
     - DE: Ich fasse das Ziel für dieses Quartal zusammen und berichte bis zum nächsten Meeting darüber.
     - EN: I will summarize this quarter's goal and report on it by the next meeting.
   - [casual]
-    - KO: 올해 목표는 그냥 매일 운동하는 거예요.
-    - DE: Mein Ziel dieses Jahr ist einfach, jeden Tag Sport zu machen.
-    - EN: My goal this year is simply to exercise every day.
+    - KO: 올해 목표? 그냥 하루에 만 보 걷기야.
+    - DE: Mein Ziel für dieses Jahr? Einfach 10.000 Schritte am Tag.
+    - EN: My goal this year? Just 10,000 steps a day.
 
 **Jin 판정:**
 
@@ -47,9 +47,9 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 결국은 여러 과정이나 시간이 지난 뒤 마지막에 이른 결과를 나타내며, 결과가 좋거나 나쁜지는 문맥에 따라 다르다.
-  - DE: 결국 bezeichnet das Ergebnis am Ende eines Ablaufs oder nach einiger Zeit; ob es positiv oder negativ ist, ergibt sich aus dem Kontext.
-  - EN: 결국 introduces the eventual outcome of a process or passage of time; the outcome can be positive or negative.
+  - KO: 결국은 이런저런 일을 다 거치고 나서 마지막에 어떻게 됐는지 말할 때 써요. 좋은 결과에도 쓰지만, ‘그렇게 애썼는데 결국…’처럼 아쉬운 결과와 함께 나오는 경우가 많아요.
+  - DE: 결국 sagt, wie etwas am Ende ausgegangen ist, nachdem einiges passiert ist. Das geht auch bei guten Ergebnissen, aber oft schwingt etwas Enttäuschung mit: „Ich hab mich so bemüht, und am Ende ...“
+  - EN: 결국 tells how things turned out in the end, after a lot went on. It works for good outcomes too, but it often comes with a sense of letdown: “I tried so hard, and in the end...”
 - 전형 상황:
   - KO: “결국 버스 탔어”는 마지막에 어떻게 됐는지 알려 줘요. 정류장에서 오래 기다린 끝에 “드디어 버스 탔어!”라고 하면 기다리던 일이 이루어졌다는 느낌이 나요.
   - DE: 결국 버스 탔어 heißt „Am Ende bin ich mit dem Bus gefahren“. 드디어 버스 탔어! passt, wenn du endlich einsteigen konntest.
@@ -67,9 +67,9 @@
     - EN: to give up in the end
 - 대조어:
   - 드디어 [vocabId: vocab_b1_0056]
-    - KO: 결국은 마지막 결과에, 드디어는 기다림이나 준비 끝에 이른 순간에 초점을 둔다. 드디어는 흔히 반가움을 담지만 항상 좋은 결과에만 쓰는 것은 아니다.
-    - DE: 결국 betont das Endergebnis, 드디어 den Moment nach langem Warten oder Vorbereiten. 드디어 klingt oft erfreut, ist aber nicht auf gute Ergebnisse beschränkt.
-    - EN: 결국 focuses on the eventual result, while 드디어 highlights a moment reached after waiting or preparation. 드디어 often conveys pleasure but is not restricted to good outcomes.
+    - KO: 결국은 ‘그래서 마지막엔 이렇게 됐다’는 결과를 말하고, 드디어는 ‘기다리던 일이 이제야 됐다’는 반가움을 담아요. 시험이 끝났을 때 ‘드디어 끝났다!’는 홀가분하게 들리지만, ‘결국 끝났다’는 좀 지친 느낌이 나요.
+    - DE: 결국 berichtet das Ergebnis, 드디어 freut sich, dass etwas Ersehntes endlich da ist. Nach der Prüfung klingt 드디어 끝났다! erleichtert, 결국 끝났다 eher erschöpft.
+    - EN: 결국 reports the outcome; 드디어 celebrates something you've been waiting for. After an exam, 드디어 끝났다! sounds relieved, while 결국 끝났다 sounds worn out.
 - 예문 2개:
   - [formal]
     - KO: 협상을 여러 번 했지만 결국 가격은 조정되지 않았습니다.
@@ -86,9 +86,9 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 드디어는 기다림이나 준비 끝에 어떤 일이 마침내 이루어짐을 나타낸다. 흔히 반가움이나 안도감을 담지만 뜻밖의 결과나 반어적인 문맥에도 쓸 수 있다.
-  - DE: 드디어 hebt hervor, dass etwas nach Warten oder Vorbereitung endlich eintritt. Es drückt oft Freude oder Erleichterung aus, kann aber auch bei unerwarteten Ergebnissen oder ironisch verwendet werden.
-  - EN: 드디어 highlights something finally happening after waiting or preparation. It often expresses joy or relief, but can also appear with unexpected outcomes or irony.
+  - KO: 드디어는 오래 기다렸거나 열심히 준비한 일이 마침내 이뤄졌을 때 써요. 보통 ‘와, 이제야!’ 하는 반가움이나 안도감이 담겨요. 늦게 온 친구에게 웃으면서 ‘드디어 왔네’라고 하면 살짝 놀리는 말이 되기도 해요.
+  - DE: 드디어 benutzt du, wenn etwas, worauf du lange gewartet oder hingearbeitet hast, endlich passiert. Meist schwingt Freude oder Erleichterung mit. Zu jemandem, der spät kommt, kann 드디어 왔네 mit einem Grinsen auch ein kleiner Seitenhieb sein.
+  - EN: 드디어 is for when something you've waited or worked for finally happens. It usually carries joy or relief. Said with a grin to someone who's late, 드디어 왔네 can also be a little tease.
 - 전형 상황:
   - KO: 오래 기다린 친구에게 “드디어 왔네!”라고 할 수 있어요. 반가운 말인지 늦었다는 타박인지는 표정과 말투에 달려 있어요.
   - DE: 드디어 왔네! („Da bist du ja endlich!“) kann eine herzliche Begrüßung oder ein Vorwurf wegen der Verspätung sein. Achte auf Ton und Gesichtsausdruck.
@@ -106,9 +106,9 @@
     - EN: to finally meet
 - 대조어:
   - 결국 [vocabId: vocab_b1_0050]
-    - KO: 드디어는 기다림 끝에 이른 순간을 강조하고, 결국은 마지막 결과에 초점을 둔다. 두 말 모두 문맥에 따라 좋은 결과나 나쁜 결과와 함께 쓸 수 있다.
-    - DE: 드디어 betont den Moment nach dem Warten, 결국 das Endergebnis. Beide können je nach Kontext mit positiven oder negativen Ergebnissen stehen.
-    - EN: 드디어 emphasizes the moment after waiting, while 결국 focuses on the eventual outcome. Both can occur with positive or negative results depending on context.
+    - KO: 드디어는 기다린 끝에 ‘이제 됐다!’ 하는 순간에 초점이 있고, 결국은 과정이 어땠든 마지막 결과를 말해요. ‘드디어 합격했어!’에서는 기쁨이, ‘결국 떨어졌어’에서는 아쉬움이 느껴져요.
+    - DE: 드디어 hebt den ersehnten Moment hervor, 결국 das Endergebnis, wie auch immer es aussieht. 드디어 합격했어! klingt nach Freude, 결국 떨어졌어 nach Enttäuschung.
+    - EN: 드디어 highlights the long-awaited moment; 결국 just states the final outcome. 드디어 합격했어! sounds happy, 결국 떨어졌어 sounds disappointed.
 - 예문 2개:
   - [formal]
     - KO: 이 년 동안 준비한 프로젝트가 드디어 다음 달에 시작됩니다.
@@ -125,13 +125,13 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 일정은 어떤 일을 언제 할지 정했거나 정하려는 계획이다. 하루의 약속 하나부터 여러 날의 행사 계획까지 가리킬 수 있다.
-  - DE: 일정 ist ein Zeitplan oder Termin. Er kann bereits feststehen oder noch abgestimmt werden.
-  - EN: 일정 is a schedule or appointment. It may already be set or still under discussion.
+  - KO: 일정은 언제 무엇을 할지 정해 둔 계획이에요. 오늘 오후 회의 하나도 일정이고, 3박 4일 여행 계획 전체도 일정이에요. 회사에서는 ‘일정 잡다’, ‘일정 조율하다’를 정말 자주 들어요.
+  - DE: 일정 ist der Plan, was wann passiert. Ein einzelnes Meeting heute Nachmittag ist ein 일정, eine ganze viertägige Reise auch. Im Büro hörst du ständig 일정 잡다 („einen Termin festlegen“) und 일정 조율하다 („Termine abstimmen“).
+  - EN: 일정 is the plan of what happens when. A single meeting this afternoon is an 일정, and so is a whole four-day trip. At work you'll constantly hear 일정 잡다 (set a date) and 일정 조율하다 (coordinate schedules).
 - 전형 상황:
-  - KO: 회의에서는 “다음 주 일정 괜찮으세요?”라고 물어요. 친구에게 “다음 주 언제 돼?”라고 하면 만날 수 있는 시간을 물어요. ‘돼’는 ‘되어’를 줄인 표준 표기예요.
-  - DE: 다음 주 일정 괜찮으세요? fragt höflich, ob der Terminplan passt. Unter Freunden fragt 다음 주 언제 돼?, wann jemand Zeit hat. 돼 ist die korrekte Kurzform von 되어.
-  - EN: 다음 주 일정 괜찮으세요? politely checks whether the schedule works. Between friends, 다음 주 언제 돼? asks when someone is free. 돼 is the standard contracted spelling of 되어.
+  - KO: 회의에서는 “다음 주 일정 괜찮으세요?”라고 물어요. 친구한테는 그냥 “다음 주 언제 돼?”라고 하면 돼요. 둘 다 상대가 언제 시간이 되는지 묻는 말이에요.
+  - DE: Im Meeting fragst du 다음 주 일정 괜찮으세요? („Passt Ihnen nächste Woche?“). Unter Freunden reicht 다음 주 언제 돼? („Wann kannst du nächste Woche?“). Beides fragt, wann jemand Zeit hat.
+  - EN: In a meeting you'd ask 다음 주 일정 괜찮으세요? (“Does next week work for you?”). With a friend, 다음 주 언제 돼? (“When are you free next week?”) is enough. Both ask when the other person has time.
 - 패턴:
     - KO: 일정을 잡다/조정하다
     - DE: einen Termin festlegen / anpassen
@@ -145,9 +145,9 @@
     - EN: schedules overlap
 - 대조어:
   - 계획 [vocabId: vocab_a2_0496]
-    - KO: 계획은 무엇을 어떻게 할지 세우는 것이고, 일정은 그중 언제 무엇을 할지에 초점을 둔다.
-    - DE: 계획 ist ein Plan dafür, was man wie tun will. Bei 일정 steht im Vordergrund, wann etwas stattfindet.
-    - EN: 계획 is a plan for what to do and how. 일정 focuses on when things happen.
+    - KO: 계획은 ‘무엇을 어떻게 할지’예요. 일정은 그 계획을 날짜와 시간에 올려놓은 거예요. ‘여행 계획’을 세운 다음에 ‘여행 일정’을 짜는 느낌이에요.
+    - DE: 계획 ist, was du wie machen willst. 일정 legt diesen Plan auf Tage und Uhrzeiten. Erst steht der 여행 계획, dann baust du den 여행 일정.
+    - EN: 계획 is what you'll do and how. 일정 puts that plan onto dates and times. You make a 여행 계획 first, then work out the 여행 일정.
 - 예문 2개:
   - [formal]
     - KO: 다음 주 회의 일정을 오늘 중으로 공유해 주시겠어요?
@@ -164,9 +164,9 @@
 
 - 레벨: B1 / register: formal
 - 뉘앙스:
-  - KO: 지불은 돈을 내는 일을 가리키는 비교적 격식 있는 말이다. 결제는 거래 대금을 처리하거나 정산하는 데 초점을 두며, 현금 결제도 가능하므로 결제 수단만을 뜻하지는 않는다.
-  - DE: 지불 ist eine eher förmliche Bezeichnung für das Bezahlen. 결제 betont die Abwicklung oder Begleichung einer Zahlung und ist nicht auf eine Zahlungsart beschränkt; auch Barzahlung heißt 현금 결제.
-  - EN: 지불 is a relatively formal term for paying. 결제 focuses on processing or settling a payment, not just the payment method; cash payment is also 현금 결제.
+  - KO: 지불은 ‘돈을 낸다’를 조금 딱딱하게 말한 거예요. 영수증, 계약서, 안내문에서 자주 보이고, 말할 때는 보통 ‘내다’나 ‘계산하다’를 써요. 카드나 앱으로 낼 때는 ‘결제하다’를 더 많이 써요.
+  - DE: 지불 ist eine etwas förmliche Art zu sagen, dass man bezahlt. Du siehst es auf Quittungen, in Verträgen und Hinweisen. Im Gespräch sagt man meist 내다 oder 계산하다, bei Karte oder App eher 결제하다.
+  - EN: 지불 is a slightly stiff way of saying you pay. You'll see it on receipts, contracts and notices. In conversation people usually say 내다 or 계산하다, and 결제하다 for card or app payments.
 - 전형 상황:
   - KO: 영수증에는 ‘지불 금액’이라고 적혀 있어도 계산대에서는 “카드로 낼게요”라고 할 수 있어요. 친구에게 “내가 낼게”라고 하면 자기가 돈을 내겠다는 뜻이에요.
   - DE: Auf dem Beleg kann 지불 금액 („gezahlter Betrag“) stehen. An der Kasse passt 카드로 낼게요 („Ich zahle mit Karte“), unter Freunden 내가 낼게 („Ich zahle“).
@@ -184,18 +184,18 @@
     - EN: payment deadline
 - 대조어:
   - 결제하다 [vocabId: vocab_a1_0412]
-    - KO: 지불은 돈을 내는 행위에, 결제하다는 거래 대금을 처리하고 마무리하는 데 초점을 두며 쓰임이 겹친다.
-    - DE: 지불 betont den Akt des Bezahlens, 결제하다 die Abwicklung und Begleichung einer Zahlung; die Verwendungen überschneiden sich.
-    - EN: 지불 emphasizes paying, while 결제하다 emphasizes processing and settling a transaction; their uses overlap.
+    - KO: 결제하다는 카드나 간편결제, 계좌이체로 돈을 내고 거래를 마무리할 때 많이 써요. 앱 버튼도 ‘결제하기’라고 되어 있죠. 지불은 돈을 내는 일 자체를 좀 더 격식 있게 가리켜요.
+    - DE: 결제하다 sagt man vor allem, wenn eine Zahlung per Karte, Bezahl-App oder Überweisung abgewickelt wird. Der Button in Apps heißt auch 결제하기. 지불 bezeichnet das Bezahlen selbst, nur etwas förmlicher.
+    - EN: 결제하다 is what you say when a payment goes through by card, payment app or transfer; app buttons say 결제하기. 지불 refers to the act of paying itself, a bit more formally.
 - 예문 2개:
   - [written]
     - KO: 계약서에 지불 기한이 명확히 적혀 있는지 확인해 주세요.
     - DE: Bitte prüfen Sie, ob die Zahlungsfrist im Vertrag klar angegeben ist.
     - EN: Please check whether the payment deadline is clearly stated in the contract.
   - [casual]
-    - KO: 카드로 지불이 안 되면 알려 주세요.
-    - DE: Falls die Zahlung mit Karte nicht funktioniert, sagen Sie mir bitte Bescheid.
-    - EN: If paying by card doesn't work, please let me know.
+    - KO: 이번 달 월세는 계좌로 지불했어.
+    - DE: Die Miete für diesen Monat hab ich per Überweisung bezahlt.
+    - EN: I paid this month's rent by bank transfer.
 
 **Jin 판정:**
 
@@ -203,9 +203,9 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 송별회는 자리를 떠나는 사람을 위해 여는 모임을 폭넓게 가리키는 일반적인 말이다.
-  - DE: 송별회 ist ein allgemeiner Begriff für ein Treffen, das für jemanden veranstaltet wird, der geht.
-  - EN: 송별회 is a general term for a gathering held for someone who is leaving.
+  - KO: 송별회는 회사를 그만두거나 멀리 떠나는 사람을 위해 다 같이 모여 인사하는 자리예요. 회사에서는 보통 저녁 회식처럼 열리고, 친구끼리도 ‘유학 가기 전에 송별회 하자’처럼 편하게 써요.
+  - DE: 송별회 ist ein Treffen, bei dem man jemanden verabschiedet, der die Firma verlässt oder weit weg zieht. In Firmen läuft das oft wie ein gemeinsames Abendessen im Team, aber auch Freunde sagen locker 유학 가기 전에 송별회 하자 („Lass uns vor deinem Auslandsstudium eine Abschiedsfeier machen“).
+  - EN: 송별회 is a get-together to say goodbye to someone who's leaving the company or moving far away. At work it often looks like a team dinner, and friends use it casually too: 유학 가기 전에 송별회 하자 (“Let's throw you a farewell party before you go abroad”).
 - 전형 상황:
   - KO: “금요일에 송별회가 있어요”는 모임의 성격을 밝혀요. 떠나는 동료에게 “가기 전에 다 같이 밥 한번 먹어요”라고 제안해도 같은 자리를 마련할 수 있어요.
   - DE: 금요일에 송별회가 있어요 kündigt eine Abschiedsfeier an. Mit 가기 전에 다 같이 밥 한번 먹어요 lädst du jemanden vor dem Abschied zu einem gemeinsamen Essen ein.
@@ -223,18 +223,18 @@
     - EN: to prepare a farewell party
 - 대조어:
   - 환송회 [vocabId: null]
-    - KO: ‘송별회’와 ‘환송회’는 모두 떠나는 사람을 배웅하는 모임이에요. 회사에서 여는 환송회도 있고 친구끼리 여는 송별회나 환송회도 있어요.
-    - DE: 송별회 und 환송회 sind beides Abschiedsfeiern. Eine Firma kann eine 환송회 ausrichten. Auch unter Freunden sind beide Wörter möglich.
-    - EN: 송별회 and 환송회 both mean a farewell gathering. A workplace might hold a 환송회, and friends can use either term for their own gathering.
+    - KO: 두 말 모두 떠나는 사람을 보내는 모임이에요. 다만 일상에서는 ‘송별회’를 훨씬 많이 쓰고, ‘환송회’는 공식 행사나 단체 안내문에서 좀 더 자주 보여요.
+    - DE: Beide Wörter meinen eine Feier zum Abschied. Im Alltag hört man aber viel öfter 송별회; 환송회 begegnet einem eher bei offiziellen Anlässen oder in Ankündigungen von Organisationen.
+    - EN: Both mean a farewell gathering. In everyday talk 송별회 is far more common; 환송회 shows up more at official events or in announcements from organizations.
 - 예문 2개:
   - [formal]
     - KO: 부장님 송별회 장소를 이번 주까지 정해야 합니다.
     - DE: Wir müssen den Ort für die Abschiedsfeier der Abteilungsleitung bis Ende dieser Woche festlegen.
     - EN: We need to decide on the venue for the department head's farewell party by the end of this week.
   - [casual]
-    - KO: 민수 송별회는 다음 주 금요일에 하기로 했어.
-    - DE: Wir haben beschlossen, Minsus Abschiedsfeier nächsten Freitag zu machen.
-    - EN: We decided to hold Minsu's farewell party next Friday.
+    - KO: 지훈이 송별회는 다음 주 금요일에 하기로 했어.
+    - DE: Jihoons Abschiedsfeier machen wir nächsten Freitag.
+    - EN: We've decided to have Jihoon's farewell party next Friday.
 
 **Jin 판정:**
 
@@ -242,13 +242,13 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: ‘똑같다’는 비교하는 점에서 차이가 없다고 강조한다. ‘우리 키가 똑같아’에서는 키를 비교한다.
-  - DE: 똑같다 betont die Übereinstimmung in dem Punkt, um den es geht. In 우리 키가 똑같아 haben beide dieselbe Körpergröße.
-  - EN: 똑같다 emphasizes sameness in the respect being compared. 우리 키가 똑같아 means the two people are the same height.
+  - KO: 똑같다는 ‘같다’보다 훨씬 강하게 ‘하나도 다른 데가 없다’고 말할 때 써요. 친구랑 옷이 겹쳤을 때 ‘완전 똑같아!’처럼, 놀랍거나 웃긴 상황에서 특히 잘 나와요.
+  - DE: 똑같다 ist viel stärker als 같다: Es gibt wirklich keinen Unterschied. Es kommt besonders oft, wenn man überrascht oder amüsiert ist, etwa wenn zwei Freunde dasselbe Outfit tragen: 완전 똑같아!
+  - EN: 똑같다 is much stronger than 같다: there's no difference at all. It's especially common when you're surprised or amused, like when you and a friend show up in the same outfit: 완전 똑같아!
 - 전형 상황:
-  - KO: 친구가 산 컵을 보고 “내 거랑 진짜 똑같아!”라고 하면 같은 모양 등을 강조해요. “내 거인 것 같아”는 그 컵이 내 것인지 짐작하는 말이에요.
-  - DE: 내 거랑 진짜 똑같아! heißt beim Anblick einer Tasse „Die sieht wirklich genauso aus wie meine!“ 내 거인 것 같아 heißt dagegen „Ich glaube, das ist meine“.
-  - EN: About a cup, 내 거랑 진짜 똑같아! means “It's exactly like mine!” 내 거인 것 같아 means “I think that one is mine.”
+  - KO: 친구가 산 컵을 보고 “내 거랑 진짜 똑같아!”라고 하면 모양이 하나도 안 다르다는 걸 강조해요. 그냥 “내 거랑 같네”라고 하면 훨씬 담담하게 들려요.
+  - DE: Siehst du die neue Tasse deines Freundes und sagst 내 거랑 진짜 똑같아!, betonst du, dass sie exakt wie deine aussieht. 내 거랑 같네 („Wie meine“) klingt viel nüchterner.
+  - EN: Seeing a friend's new mug, 내 거랑 진짜 똑같아! stresses that it's exactly like yours. 내 거랑 같네 (“Same as mine”) sounds much more matter-of-fact.
 - 패턴:
     - KO: N이/가 N와/과 똑같다
     - DE: genau gleich sein wie etwas/jemand
@@ -262,9 +262,9 @@
     - EN: almost identical
 - 대조어:
   - 같다 [vocabId: null]
-    - KO: 같다는 그냥 다르지 않다는 일반적인 말이고, 똑같다는 그 동일함을 강조해서 말하는 표현이다.
-    - DE: 같다 sagt schlicht, dass etwas nicht anders ist, 똑같다 betont diese Gleichheit ausdrücklich.
-    - EN: 같다 simply states that something is not different, while 똑같다 explicitly emphasizes that sameness.
+    - KO: 같다는 ‘다르지 않다’를 담담하게 말하고, 똑같다는 ‘정말 하나도 안 다르다’고 힘주어 말해요. ‘거의 똑같다’처럼 ‘거의’를 붙여도 강조하는 느낌은 남아요.
+    - DE: 같다 stellt nüchtern fest, dass etwas nicht anders ist; 똑같다 betont: wirklich null Unterschied. Selbst mit 거의 („fast“) bleibt bei 거의 똑같다 der Nachdruck spürbar.
+    - EN: 같다 calmly says two things aren't different; 똑같다 insists there's no difference at all. Even with 거의 (“almost”), 거의 똑같다 keeps that emphatic feel.
 - 예문 2개:
   - [written]
     - KO: 두 계약서의 조건이 세부 항목까지 똑같습니다.
@@ -281,9 +281,9 @@
 
 - 레벨: B1 / register: formal
 - 뉘앙스:
-  - KO: 퇴거하다는 살거나 머물던 곳을 비우고 나가는 것을 가리키는 격식 있는 말이다. 계약이나 법적 절차에서 자주 쓰지만, 강제로 나가는 경우만을 뜻하지는 않는다.
-  - DE: 퇴거하다 ist eine förmliche Bezeichnung für das Verlassen oder Räumen eines bewohnten oder genutzten Ortes. Es kommt oft bei Verträgen und rechtlichen Verfahren vor, bedeutet aber nicht zwangsläufig eine erzwungene Räumung.
-  - EN: 퇴거하다 is a formal term for leaving or vacating a place where one lived or stayed. It is common in contractual or legal contexts, but does not necessarily mean forced eviction.
+  - KO: 퇴거하다는 살던 집이나 방을 비우고 나간다는 뜻인데, 계약서나 관리사무소 안내문 같은 공식적인 글에서 주로 써요. 친구한테 말할 때는 보통 ‘방 빼다’나 ‘이사 나가다’라고 해요. 꼭 쫓겨나는 경우에만 쓰는 말은 아니에요.
+  - DE: 퇴거하다 heißt, eine Wohnung oder ein Zimmer zu räumen und auszuziehen. Man liest es vor allem in Verträgen oder Mitteilungen der Hausverwaltung. Unter Freunden sagt man eher 방 빼다 oder 이사 나가다. Es bedeutet nicht automatisch, dass jemand rausgeworfen wird.
+  - EN: 퇴거하다 means vacating a home or room and moving out, mostly in official writing like contracts or building management notices. With friends, people say 방 빼다 or 이사 나가다. It doesn't necessarily mean being evicted.
 - 전형 상황:
   - KO: 안내문에는 ‘퇴거 예정일’이라고 쓸 수 있어요. 집주인에게 날짜를 알려 줄 때는 “이달 말에 방을 뺄게요”라고 해도 자연스러워요.
   - DE: Auf einem Formular kann 퇴거 예정일 („voraussichtlicher Auszugstermin“) stehen. Dem Vermieter kannst du sagen 이달 말에 방을 뺄게요 („Ich ziehe Ende des Monats aus“).
@@ -301,18 +301,18 @@
     - EN: move-out date
 - 대조어:
   - 이사하다 [vocabId: vocab_a2_0147]
-    - KO: 이사하다는 사는 곳을 옮기는 데, 퇴거하다는 머물던 곳을 비우고 나가는 데 초점을 둔다. 이사도 자발적일 수도 있고 사정상 해야 할 수도 있다.
-    - DE: 이사하다 betont den Wohnungswechsel, 퇴거하다 das Verlassen oder Räumen des bisherigen Ortes. Auch ein Umzug kann freiwillig oder durch Umstände nötig sein.
-    - EN: 이사하다 focuses on moving home, while 퇴거하다 focuses on vacating the former place. Moving can also be voluntary or required by circumstances.
+    - KO: 이사하다는 새집으로 옮겨 가는 일 전체를 말하고, 퇴거하다는 ‘지금 사는 곳에서 나간다’는 쪽만 봐요. 그래서 퇴거일과 이삿날이 같은 날일 때가 많아요.
+    - DE: 이사하다 meint den ganzen Umzug in eine neue Wohnung, 퇴거하다 nur den Teil „raus aus der jetzigen Wohnung“. Deshalb fallen Auszugstag und Umzugstag oft auf denselben Tag.
+    - EN: 이사하다 covers the whole move to a new place; 퇴거하다 only looks at leaving the current one. That's why move-out day and moving day are often the same.
 - 예문 2개:
   - [written]
     - KO: 계약 종료일까지 퇴거할 예정이라고 집주인에게 알렸습니다.
     - DE: Ich habe der vermietenden Person mitgeteilt, dass ich bis zum Vertragsende ausziehen werde.
     - EN: I told the landlord that I plan to vacate by the end of the contract.
   - [casual]
-    - KO: 다음 달까지 퇴거해야 해서 요즘 집을 알아보고 있어.
-    - DE: Ich muss bis nächsten Monat ausziehen, deshalb suche ich gerade eine Wohnung.
-    - EN: I have to move out by next month, so I'm currently looking for a place.
+    - KO: 집주인이 다음 달까지 퇴거해 달래서 요즘 급하게 집 보러 다녀.
+    - DE: Mein Vermieter will, dass ich bis nächsten Monat ausziehe, deshalb schaue ich mir gerade auf die Schnelle Wohnungen an.
+    - EN: My landlord wants me out by next month, so I'm rushing around looking at places.
 
 **Jin 판정:**
 
@@ -320,9 +320,9 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 맡다는 어떤 일이나 역할을 받아 책임지고 처리하는 것을 뜻한다. 스스로 나설 수도 있고 다른 사람이 정해 준 일을 맡을 수도 있다.
-  - DE: 맡다 bedeutet, eine Aufgabe oder Rolle zu übernehmen und dafür verantwortlich zu sein. Man kann sich freiwillig melden oder eine zugewiesene Aufgabe übernehmen.
-  - EN: 맡다 means taking responsibility for a task or role. The task may be volunteered for or assigned by someone else.
+  - KO: 맡다는 어떤 일을 ‘내 일’로 받아서 책임지는 거예요. ‘통역을 맡다’라고 하면 그 자리에서 통역하는 역할이 나한테 정해졌다는 뜻이에요. 내가 자원했든 누가 부탁했든 둘 다 쓸 수 있어요.
+  - DE: 맡다 heißt, eine Aufgabe als die eigene zu übernehmen und dafür geradezustehen. 통역을 맡다 bedeutet, dass das Dolmetschen bei diesem Anlass deine Rolle ist, egal ob du dich gemeldet hast oder gefragt wurdest.
+  - EN: 맡다 means taking a task on as your own and being responsible for it. 통역을 맡다 means interpreting is your role on that occasion, whether you volunteered or were asked.
 - 전형 상황:
   - KO: 행사에서 “제가 통역을 맡았어요”라고 하면 맡은 역할을 소개해요. 외국어가 통하지 않는 친구 옆에서 “내가 통역해 줄게”라고 하면 지금 도와주겠다는 뜻이에요.
   - DE: 제가 통역을 맡았어요 stellt deine Rolle bei einer Veranstaltung vor. Mit 내가 통역해 줄게 bietest du einem Freund an, für ihn zu dolmetschen.
@@ -340,9 +340,9 @@
     - EN: to take on responsibility
 - 대조어:
   - 하다 [vocabId: vocab_a1_0093]
-    - KO: 하다는 어떤 행동을 그냥 수행한다는 중립적인 말이고, 맡다는 그 일의 책임까지 넘겨받는다는 뜻을 더한다.
-    - DE: 하다 ist neutral für das bloße Ausführen einer Handlung, 맡다 fügt hinzu, dass man auch die Verantwortung dafür übernimmt.
-    - EN: 하다 is a neutral word for simply performing an action, while 맡다 adds the sense of also taking on responsibility for it.
+    - KO: ‘통역을 했어요’는 통역했다는 사실만 말해요. ‘통역을 맡았어요’는 그 역할을 책임지고 맡았다는 느낌이 있어서, 행사나 회의에서 내 역할을 소개할 때 잘 어울려요.
+    - DE: 통역을 했어요 sagt nur, dass du gedolmetscht hast. 통역을 맡았어요 klingt nach übernommener Verantwortung und passt daher gut, wenn du bei einem Event oder Meeting deine Rolle vorstellst.
+    - EN: 통역을 했어요 just says you interpreted. 통역을 맡았어요 sounds like you took on the role, so it fits well when introducing your job at an event or meeting.
 - 예문 2개:
   - [formal]
     - KO: 이번 화상 회의 통역을 제가 맡겠습니다.
@@ -359,9 +359,9 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 정산은 수입이나 지출, 주고받을 금액 등을 계산하고 확인해 마무리하는 것을 뜻한다. 여러 사람의 공동 비용뿐 아니라 회사나 개인의 비용 처리에도 쓴다.
-  - DE: 정산 bezeichnet das abschließende Berechnen und Abgleichen von Einnahmen, Ausgaben oder fälligen Beträgen. Es wird für gemeinsame Kosten ebenso wie für betriebliche oder persönliche Abrechnungen verwendet.
-  - EN: 정산 means calculating and reconciling income, expenses, or amounts due to finalize an account. It covers shared costs as well as business or personal expenses.
+  - KO: 정산은 누가 얼마를 냈고 누가 얼마를 더 내야 하는지 계산해서 깔끔하게 맞추는 거예요. 같이 사는 사람끼리 전기세, 가스비를 나눌 때도 쓰고, 회사에서 출장비를 처리할 때도 써요.
+  - DE: 정산 heißt ausrechnen, wer was bezahlt hat und wer noch wie viel schuldet, und das dann sauber ausgleichen. Mitbewohner machen das mit Strom und Gas, in Firmen läuft so auch die Abrechnung von Reisekosten.
+  - EN: 정산 means working out who paid what and who still owes how much, then squaring it up. Housemates do it with electricity and gas, and companies do it with things like travel expenses.
 - 전형 상황:
   - KO: 같이 사는 친구에게 “이번 달 전기 요금 나눠 내자”라고 하면 비용을 나누자는 뜻이에요. 이미 낸 돈까지 따져 각자 몫을 맞출 때는 “공과금 정산하자”가 어울려요.
   - DE: 이번 달 전기 요금 나눠 내자 schlägt vor, die Stromrechnung zu teilen. Mit 공과금 정산하자 könnt ihr auch bereits gezahlte Beträge untereinander abrechnen.
@@ -379,9 +379,9 @@
     - EN: this month's settlement
 - 대조어:
   - 계산하다 [vocabId: vocab_a2_0058]
-    - KO: 계산하다는 수를 셈하거나 값을 치르는 데 널리 쓰고, 정산하다는 금액을 확인해 최종적으로 맞추고 마무리하는 데 초점을 둔다.
-    - DE: 계산하다 bedeutet allgemein Rechnen oder Bezahlen, 정산하다 betont das abschließende Abgleichen und Begleichen von Beträgen.
-    - EN: 계산하다 broadly means calculating or paying, while 정산하다 emphasizes reconciling and finalizing amounts.
+    - KO: 계산하다는 숫자를 셀 때나 가게에서 돈을 낼 때 두루 써요. 정산하다는 여러 사람이나 여러 항목의 돈을 따져서 최종적으로 맞출 때 써요. 식당에서 ‘계산할게요’는 자연스럽지만 ‘정산할게요’는 어색해요.
+    - DE: 계산하다 nutzt man fürs Rechnen allgemein und fürs Bezahlen im Laden. 정산하다 heißt, Beträge mehrerer Leute oder Posten zu prüfen und endgültig auszugleichen. Im Restaurant sagt man 계산할게요, nicht 정산할게요.
+    - EN: 계산하다 is used for calculating in general and for paying at a shop. 정산하다 is for checking several people's or items' amounts and settling them. In a restaurant you say 계산할게요, not 정산할게요.
 - 예문 2개:
   - [written]
     - KO: 이번 달 공과금 정산 내역을 메일로 보내 드리겠습니다.
@@ -398,9 +398,9 @@
 
 - 레벨: B1 / register: formal
 - 뉘앙스:
-  - KO: 담임 선생님은 학교에서 한 반을 맡아 학생들을 지도하는 선생님이다.
-  - DE: 담임 선생님 ist eine Lehrkraft, die für eine Schulklasse zuständig ist.
-  - EN: 담임 선생님 is a homeroom teacher responsible for a class at school.
+  - KO: 담임 선생님은 한 반을 1년 동안 책임지고 맡는 선생님이에요. 출석, 상담, 학부모 연락까지 챙기기 때문에 학부모들 대화에서 정말 자주 나와요. 줄여서 ‘담임’이라고도 해요.
+  - DE: 담임 선생님 ist die Lehrkraft, die ein Schuljahr lang für eine Klasse verantwortlich ist. Sie kümmert sich um Anwesenheit, Beratung und den Kontakt zu den Eltern, deshalb fällt das Wort unter Eltern ständig. Kurz sagt man auch 담임.
+  - EN: 담임 선생님 is the teacher in charge of a class for the school year. They handle attendance, counseling and contact with parents, so the word comes up constantly when parents talk. It's often shortened to 담임.
 - 전형 상황:
   - KO: 친구에게 “우리 담임 선생님이 그러셨어”라고 하면 누구한테 들은 말인지 알려 줘요. 그분을 직접 부를 때는 “선생님, 질문 있어요”라고 할 수 있어요.
   - DE: Mit 우리 담임 선생님이 그러셨어 erzählst du, was deine Klassenlehrkraft gesagt hat. Direkt ansprechen kannst du sie mit 선생님, 질문 있어요 („Ich habe eine Frage“).
@@ -418,14 +418,14 @@
     - EN: meeting with the homeroom teacher
 - 대조어:
   - 선생님 [vocabId: vocab_a1_0014]
-    - KO: 학교에서 ‘선생님’은 여러 선생님에게 쓸 수 있는 호칭이다. ‘우리 담임 선생님’은 우리 반을 맡은 선생님을 가리킨다.
-    - DE: In der Schule kann man verschiedene Lehrkräfte mit 선생님 ansprechen. 우리 담임 선생님 meint die Lehrkraft, die für die eigene Klasse zuständig ist.
-    - EN: At school, 선생님 can address different teachers. 우리 담임 선생님 refers to a teacher responsible for your own class.
+    - KO: ‘선생님’은 학교의 모든 선생님에게, 또 학원 강사나 의사에게도 쓰는 호칭이에요. ‘담임 선생님’은 그중 우리 반을 맡은 분을 콕 집어 말해요. 직접 부를 때는 그냥 ‘선생님’이라고 해요.
+    - DE: 선생님 ist eine Anrede für alle Lehrkräfte, aber auch für Nachhilfelehrkräfte oder Ärztinnen und Ärzte. 담임 선생님 zeigt gezielt auf die Person, die „unsere Klasse“ betreut. Direkt angesprochen sagt man einfach 선생님.
+    - EN: 선생님 is how you address any teacher, and also tutors or doctors. 담임 선생님 singles out the one in charge of your class. When talking to them directly, you just say 선생님.
 - 예문 2개:
   - [formal]
-    - KO: 담임 선생님께 상담 시간을 정중히 여쭤봤어요.
-    - DE: Ich habe die Klassenlehrkraft höflich nach einem Gesprächstermin gefragt.
-    - EN: I politely asked the homeroom teacher for a meeting time.
+    - KO: 담임 선생님께 상담 가능한 시간을 여쭤봤습니다.
+    - DE: Ich habe die Klassenlehrkraft gefragt, wann ein Gespräch möglich wäre.
+    - EN: I asked the homeroom teacher when they'd be available for a meeting.
   - [casual]
     - KO: 우리 애 담임 선생님이 정말 친절하시더라.
     - DE: Die Klassenlehrkraft meines Kindes ist echt freundlich.
@@ -437,13 +437,13 @@
 
 - 레벨: B1 / register: formal
 - 뉘앙스:
-  - KO: 협조는 어떤 일을 돕거나 함께 힘을 보태는 것을 뜻한다. 안내문이나 업무상 요청에서 격식 있게 쓰기도 하지만 요청 자체만을 뜻하지는 않는다.
-  - DE: 협조 bedeutet Mithilfe oder Unterstützung bei einer Aufgabe. Es steht oft in förmlichen Hinweisen oder beruflichen Bitten, bezeichnet aber nicht nur die Bitte selbst.
-  - EN: 협조 means helping or contributing to a task. It often appears in formal notices or work requests, but does not mean only the request itself.
+  - KO: 협조는 어떤 일이 잘되도록 거들어 주는 거예요. 안내문에서 ‘협조 부탁드립니다’를 정말 많이 보는데, ‘이 규칙 좀 지켜 주세요’를 정중하게 돌려 말하는 경우가 많아요. 친구 사이에서는 잘 안 쓰고 ‘좀 도와줘’라고 해요.
+  - DE: 협조 heißt, mitzuhelfen, damit etwas klappt. Auf Aushängen liest du ständig 협조 부탁드립니다; das ist oft eine höfliche Umschreibung für „Bitte halten Sie sich an diese Regel“. Unter Freunden sagt man das kaum, sondern 좀 도와줘.
+  - EN: 협조 means pitching in so something goes smoothly. You'll see 협조 부탁드립니다 on notices all the time, often as a polite way of saying “please follow this rule.” Between friends people rarely use it and just say 좀 도와줘.
 - 전형 상황:
-  - KO: 안내문의 ‘협조 부탁드립니다’만으로는 할 일이 뚜렷하지 않을 수 있어요. 문 앞에서는 “지나갈 수 있게 문 좀 잡아 주시겠어요?”처럼 원하는 행동을 말해요.
-  - DE: 협조 부탁드립니다 bittet allgemein um Mithilfe. An der Tür sagt 지나갈 수 있게 문 좀 잡아 주시겠어요? genau, was helfen würde („Würden Sie mir die Tür aufhalten?“).
-  - EN: 협조 부탁드립니다 asks for cooperation in general. 지나갈 수 있게 문 좀 잡아 주시겠어요? asks for a particular action (“Would you hold the door so I can get through?”).
+  - KO: 엘리베이터 점검 안내문에 ‘이용에 불편을 드려 죄송합니다. 협조 부탁드립니다’라고 쓰여 있으면 잠깐 계단을 이용해 달라는 뜻이에요. 직접 부탁할 때는 “문 좀 잡아 주시겠어요?”처럼 원하는 행동을 말하는 게 자연스러워요.
+  - DE: Steht auf einem Aushang zur Aufzugswartung 이용에 불편을 드려 죄송합니다. 협조 부탁드립니다, heißt das: Bitte nehmen Sie vorübergehend die Treppe. Bittest du jemanden direkt, nennst du lieber die konkrete Handlung, etwa 문 좀 잡아 주시겠어요? („Würden Sie mir kurz die Tür aufhalten?“).
+  - EN: If a notice about elevator maintenance says 이용에 불편을 드려 죄송합니다. 협조 부탁드립니다, it means “please use the stairs for now.” When asking someone face to face, it's more natural to name the action, like 문 좀 잡아 주시겠어요? (“Could you hold the door for me?”).
 - 패턴:
     - KO: N에 협조해 주시기 바랍니다
     - DE: um Mitwirkung bei etwas bitten
@@ -457,9 +457,9 @@
     - EN: active cooperation
 - 대조어:
   - 협업 [vocabId: vocab_b2_0042]
-    - KO: 협조는 일을 돕거나 요청에 응하는 데, 협업은 여러 사람이 함께 작업하는 데 초점을 둔다. 협업이 반드시 대등한 직급의 관계를 뜻하는 것은 아니다.
-    - DE: 협조 betont Mithilfe oder Entgegenkommen, 협업 das gemeinsame Arbeiten. 협업 setzt keine gleichen beruflichen Ränge voraus.
-    - EN: 협조 emphasizes helping or responding to a request, while 협업 emphasizes working together. Collaboration does not require equal job ranks.
+    - KO: 협업은 여러 사람이나 팀이 한 작업을 같이 하는 거예요. 협조는 다른 사람 일이 잘되게 거들거나 요청을 들어주는 쪽에 가까워요. 디자이너와 개발자가 같이 앱을 만들면 협업이에요.
+    - DE: 협업 heißt, dass mehrere Leute oder Teams gemeinsam an einer Sache arbeiten. 협조 ist eher, jemandem zuzuarbeiten oder einer Bitte nachzukommen. Bauen eine Designerin und ein Entwickler zusammen eine App, ist das 협업.
+    - EN: 협업 is several people or teams working on one project together. 협조 is more about helping someone else's work along or going along with a request. A designer and a developer building an app together is 협업.
 - 예문 2개:
   - [written]
     - KO: 일정 조정에 협조해 주시면 감사하겠습니다.
@@ -476,9 +476,9 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 덜은 원래 기준보다 적은 정도를 나타내는 상대적인 말이고, 정확한 양을 말하지는 않는다.
-  - DE: 덜 bedeutet „weniger“ als bei einem Vergleichswert, etwa weniger scharf als sonst. Eine genaue Menge gibt das Wort nicht an.
-  - EN: 덜 relatively indicates less than a certain baseline, without stating an exact amount.
+  - KO: 덜은 ‘보통보다, 아까보다, 생각보다 적게’라는 뜻이에요. 늘 무언가와 비교하는 말이라서 ‘어제보다 덜 춥다’처럼 기준이 같이 나오거나 대화에서 이미 정해져 있어요. 식당에서 ‘덜 맵게 해 주세요’는 꼭 알아 두면 좋은 표현이에요.
+  - DE: 덜 heißt „weniger als sonst, als vorhin oder als gedacht“. Es vergleicht immer, deshalb steht der Maßstab dabei (어제보다 덜 춥다, „weniger kalt als gestern“) oder ist aus dem Gespräch klar. Im Restaurant ist 덜 맵게 해 주세요 („Bitte weniger scharf“) Gold wert.
+  - EN: 덜 means “less than usual, than before, or than expected.” It always compares, so the reference point is stated (어제보다 덜 춥다, “less cold than yesterday”) or clear from context. At a restaurant, 덜 맵게 해 주세요 (“less spicy, please”) is a lifesaver.
 - 전형 상황:
   - KO: “덜 맵게 해 주세요”는 보통 때보다 매운맛을 줄여 달라는 부탁이에요. “조금 매워요”는 먹어 보고 얼마나 매운지 말하는 거예요.
   - DE: 덜 맵게 해 주세요 bestellt das Gericht weniger scharf als üblich. 조금 매워요 beschreibt nach dem Probieren, dass es ein bisschen scharf ist.
@@ -496,18 +496,18 @@
     - EN: to be not fully cooked
 - 대조어:
   - 조금 [vocabId: vocab_a2_0082]
-    - KO: 조금은 양이나 정도가 작음을 나타내고, 덜은 다른 때나 대상, 기대한 수준보다 적음을 나타낸다. 조금이 가리키는 양도 문맥에 따라 달라진다.
-    - DE: 조금 bezeichnet eine kleine Menge oder einen geringen Grad, 덜 weniger als zu einem anderen Zeitpunkt, bei etwas anderem oder erwartet. Auch die mit 조금 gemeinte Menge hängt vom Kontext ab.
-    - EN: 조금 indicates a small amount or degree, while 덜 means less than another time, item, or expected level. The amount meant by 조금 also depends on context.
+    - KO: 조금은 그냥 ‘양이나 정도가 적다’는 뜻이고, 덜은 ‘기준보다 적다’는 뜻이에요. ‘조금 매워요’는 맵긴 한데 많이 맵진 않다는 말이고, ‘이게 덜 매워요’는 다른 것보다 덜 맵다는 말이에요.
+    - DE: 조금 heißt einfach „ein bisschen“, 덜 „weniger als ein Vergleichswert“. 조금 매워요 heißt „ist ein bisschen scharf“, 이게 덜 매워요 „das hier ist weniger scharf (als das andere)“.
+    - EN: 조금 simply means “a little,” while 덜 means “less than something.” 조금 매워요 means it's a bit spicy; 이게 덜 매워요 means this one is less spicy than the other.
 - 예문 2개:
   - [formal]
     - KO: 다음 요리에는 설탕을 덜 넣어 주시겠어요?
     - DE: Könnten Sie beim nächsten Gericht weniger Zucker hineingeben?
     - EN: Could you put in less sugar for the next dish?
   - [casual]
-    - KO: 오늘은 어제보다 덜 피곤해.
-    - DE: Heute bin ich weniger müde als gestern.
-    - EN: I'm less tired today than yesterday.
+    - KO: 점심을 가볍게 먹었더니 오후에 덜 졸려.
+    - DE: Ich hab mittags leicht gegessen, jetzt bin ich am Nachmittag weniger müde.
+    - EN: I had a light lunch, so I'm less sleepy this afternoon.
 
 **Jin 판정:**
 
@@ -515,9 +515,9 @@
 
 - 레벨: B1 / register: casual
 - 뉘앙스:
-  - KO: 게으르다는 움직이거나 일하기 싫어하는 상태를 직설적으로 가리키는 일상적인 말이다.
-  - DE: 게으르다 ist ein direktes Alltagswort dafür, dass jemand keine Lust hat, sich zu bewegen oder zu arbeiten.
-  - EN: 게으르다 is a blunt, everyday word for being unwilling to move or work.
+  - KO: 게으르다는 움직이거나 일하기 싫어하는 걸 그대로 말하는 단어예요. ‘요즘 나 좀 게을러’처럼 자기 얘기를 할 땐 가볍게 들리지만, 남한테 ‘너 게을러’라고 하면 꽤 직설적인 비판이 돼요.
+  - DE: 게으르다 sagt ganz direkt, dass jemand keine Lust hat, sich zu bewegen oder zu arbeiten. Über dich selbst (요즘 나 좀 게을러, „Ich bin gerade etwas faul“) klingt es locker, aber 너 게을러 zu jemand anderem ist ziemlich direkte Kritik.
+  - EN: 게으르다 bluntly says someone doesn't feel like moving or working. About yourself (요즘 나 좀 게을러, “I've been a bit lazy lately”) it sounds light, but saying 너 게을러 to someone is pretty direct criticism.
 - 전형 상황:
   - KO: “너는 게을러”라고 하면 상대의 성격을 판단하는 말이 돼요. 친구와 밀린 일을 의논할 때는 “이거 아직 못 했어?”처럼 실제 행동을 물을 수 있어요.
   - DE: 너는 게을러 („Du bist faul“) beurteilt die Person. 이거 아직 못 했어? fragt einen Freund, ob er zu dieser konkreten Aufgabe noch nicht gekommen ist.
@@ -535,18 +535,18 @@
     - EN: lazy habit
 - 대조어:
   - 나태하다 [vocabId: null]
-    - KO: ‘게으르다’는 일상 대화와 글에서 두루 쓰는 표현이다. ‘나태하다’는 글이나 격식 있는 평가에 자주 쓰이며 비판적으로 들릴 수 있다.
-    - DE: 게으르다 ist in Gesprächen und Texten gebräuchlich. 나태하다 findet man häufig in schriftlichen oder förmlichen Bewertungen und es kann kritisch klingen.
-    - EN: 게으르다 is common in conversation and writing. 나태하다 often occurs in written or formal evaluations and can sound critical.
+    - KO: 나태하다는 글이나 공식적인 평가에서 ‘해야 할 일을 소홀히 한다’고 꼬집을 때 써요. 일상 대화에서는 거의 안 쓰고, 쓰더라도 꽤 무겁고 비판적으로 들려요.
+    - DE: 나태하다 findet man in Texten oder förmlichen Bewertungen, wenn jemandem vorgeworfen wird, seine Pflichten zu vernachlässigen. Im Alltag sagt man es kaum, und wenn, klingt es schwer und kritisch.
+    - EN: 나태하다 shows up in writing or formal evaluations, criticizing someone for neglecting their duties. People hardly say it in conversation, and when they do it sounds heavy and judgmental.
 - 예문 2개:
   - [written]
     - KO: 전문가들은 젊은 세대가 게으르다는 편견에 반박했다.
     - DE: Expertinnen und Experten widersprachen dem Vorurteil, die junge Generation sei faul.
     - EN: Experts pushed back against the prejudice that the younger generation is lazy.
   - [casual]
-    - KO: 나 주말엔 진짜 게을러져.
-    - DE: Am Wochenende werde ich echt faul.
-    - EN: I get really lazy on weekends.
+    - KO: 알람 다섯 번 끄고 또 잤어. 나 진짜 게으르다.
+    - DE: Ich hab den Wecker fünfmal ausgemacht und weitergeschlafen. Ich bin echt faul.
+    - EN: I turned off my alarm five times and went back to sleep. I'm so lazy.
 
 **Jin 판정:**
 
@@ -554,9 +554,9 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 궁금하다는 직접 묻지 않고도 알고 싶은 마음 상태 자체를 표현하는 심리 형용사다.
-  - DE: 궁금하다 beschreibt, dass man etwas gern wissen möchte. Man kann neugierig sein, ohne die Frage auszusprechen.
-  - EN: 궁금하다 is a psychological adjective that expresses the inner state of wanting to know something, even without directly asking.
+  - KO: 궁금하다는 ‘알고 싶다’는 마음을 말하는 단어예요. 질문하기 전에 ‘궁금한 게 있는데요’ 하고 말을 꺼내면 부드럽게 들려서 한국 사람들이 정말 자주 써요.
+  - DE: 궁금하다 drückt aus, dass man etwas gern wissen möchte. Mit 궁금한 게 있는데요 („Ich hätte da eine Frage“) leitet man eine Frage sanft ein, deshalb hört man das in Korea ständig.
+  - EN: 궁금하다 expresses wanting to know something. Starting with 궁금한 게 있는데요 (“I've got a question”) makes a question sound softer, which is why Koreans say it all the time.
 - 전형 상황:
   - KO: 직접 묻기 전에 “하나 궁금한 게 있는데요”라고 말을 꺼낼 수 있어요. “하나 물어봐도 될까요?”는 질문해도 되는지 상대에게 먼저 물어요.
   - DE: 하나 궁금한 게 있는데요 leitet etwas ein, das dich interessiert. 하나 물어봐도 될까요? bittet ausdrücklich um Erlaubnis, eine Frage zu stellen.
@@ -574,9 +574,9 @@
     - EN: to wonder about the reason
 - 대조어:
   - 물어보다 [vocabId: null]
-    - KO: 궁금하다는 알고 싶은 마음 상태만 나타내고, 물어보다는 실제로 질문하는 행동까지 포함한다.
-    - DE: 궁금하다 beschreibt nur das Gefühl, etwas wissen zu wollen, 물어보다 schließt die tatsächliche Handlung des Fragens mit ein.
-    - EN: 궁금하다 only describes the feeling of wanting to know, while 물어보다 includes the actual act of asking.
+    - KO: 궁금하다는 마음속 상태이고, 물어보다는 실제로 질문하는 행동이에요. 궁금해도 안 물어볼 수 있죠. ‘궁금해서 물어봤어’처럼 둘을 이어서 많이 써요.
+    - DE: 궁금하다 ist ein innerer Zustand, 물어보다 die Handlung des Fragens. Man kann neugierig sein, ohne zu fragen. Oft kommen beide zusammen: 궁금해서 물어봤어 („Ich hab gefragt, weil ich's wissen wollte“).
+    - EN: 궁금하다 is the feeling, 물어보다 the act of asking. You can be curious and still not ask. They often go together: 궁금해서 물어봤어 (“I asked because I was curious”).
 - 예문 2개:
   - [formal]
     - KO: 면접 결과가 언제 나오는지 궁금해서 연락드렸습니다.
@@ -593,9 +593,9 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 미루다는 해야 할 일을 나중으로 늦추는 것을 가리키는 일반적인 동사로, 때로는 부정적인 습관의 뉘앙스도 있다.
-  - DE: 미루다 ist das allgemeine Verb dafür, eine anstehende Aufgabe auf später zu verschieben, manchmal mit dem Beigeschmack einer schlechten Angewohnheit.
-  - EN: 미루다 is the general verb for pushing a task off to later, sometimes carrying a hint of a bad habit.
+  - KO: 미루다는 해야 할 일이나 약속을 나중으로 넘기는 거예요. 일상에서 정말 많이 쓰는데, ‘숙제를 또 미뤘어’처럼 쓰면 ‘해야 하는데 자꾸 안 한다’는 핀잔이 살짝 섞여요.
+  - DE: 미루다 heißt, eine Aufgabe oder einen Termin auf später zu schieben. Es ist sehr alltäglich, und in Sätzen wie 숙제를 또 미뤘어 („Schon wieder die Hausaufgaben aufgeschoben“) schwingt ein kleiner Vorwurf mit.
+  - EN: 미루다 means pushing a task or plan to later. It's very everyday, and in 숙제를 또 미뤘어 (“You put off your homework again”) there's a hint of nagging.
 - 전형 상황:
   - KO: 안내문에는 ‘회의가 연기되었습니다’라고 적어요. 동료에게 “회의를 한 시간만 미룰 수 있을까요?”라고 하면 시간을 바꿔 달라는 제안이에요.
   - DE: 회의가 연기되었습니다 teilt eine bereits beschlossene Verschiebung mit. 회의를 한 시간만 미룰 수 있을까요? schlägt vor, die Sitzung um eine Stunde zu verschieben.
@@ -613,9 +613,9 @@
     - EN: to keep procrastinating
 - 대조어:
   - 연기하다 [vocabId: null]
-    - KO: ‘미루다’는 일상에서 일정이나 일을 뒤로 늦출 때 널리 쓴다. ‘연기하다’는 공연이나 약속의 날짜, 결정이나 처리 시점을 늦출 때도 쓴다.
-    - DE: 미루다 ist im Alltag für das Aufschieben von Aufgaben oder Terminen gebräuchlich. 연기하다 kann sich auf eine Aufführung, eine Verabredung, eine Entscheidung oder eine Frist beziehen.
-    - EN: 미루다 is widely used for putting off a task or an appointment. 연기하다 can refer to postponing a performance, appointment, decision or deadline.
+    - KO: 연기하다는 날짜를 공식적으로 뒤로 옮길 때 써서 안내문이나 뉴스에 잘 어울려요. ‘경기가 연기되었습니다’처럼요. 미루다는 더 일상적이고, 하기 싫어서 늦출 때도 써요.
+    - DE: 연기하다 ist das offizielle Verschieben eines Termins und passt zu Ankündigungen oder Nachrichten, etwa 경기가 연기되었습니다 („Das Spiel wurde verschoben“). 미루다 ist alltäglicher und passt auch, wenn man etwas aus Unlust aufschiebt.
+    - EN: 연기하다 is the official way to postpone and suits announcements or the news, as in 경기가 연기되었습니다 (“The match has been postponed”). 미루다 is more everyday and also covers putting things off because you don't feel like it.
 - 예문 2개:
   - [formal]
     - KO: 고객님 사정으로 계약일을 다음 주로 미루게 되었습니다.
@@ -632,9 +632,9 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 고치다는 고장 난 물건뿐 아니라 잘못된 습관이나 글의 오류까지 폭넓게 손보는 것을 뜻하는 일상어다.
-  - DE: 고치다 ist ein Alltagswort für das Reparieren kaputter Dinge ebenso wie für das Ändern schlechter Gewohnheiten oder das Korrigieren von Textfehlern.
-  - EN: 고치다 is an everyday word covering not just fixing broken objects but also correcting bad habits or mistakes in a text.
+  - KO: 고치다는 망가진 물건을 수리할 때도, 나쁜 버릇이나 틀린 문장을 바로잡을 때도 쓰는 아주 넓은 말이에요. 병을 고친다고도 해요. 일상에서는 ‘수리하다’보다 ‘고치다’를 훨씬 많이 써요.
+  - DE: 고치다 ist sehr breit: kaputte Dinge reparieren, schlechte Angewohnheiten ablegen, falsche Sätze korrigieren. Sogar Krankheiten kann man 고치다. Im Alltag sagt man viel häufiger 고치다 als 수리하다.
+  - EN: 고치다 is very broad: fixing broken things, breaking bad habits, correcting wrong sentences. You can even 고치다 an illness. In daily life it's far more common than 수리하다.
 - 전형 상황:
   - KO: “자전거 고치러 가요”는 자전거를 수리하러 간다는 말이에요. “문장 좀 고쳐 줄래?”에서는 친구에게 글을 다듬어 달라고 부탁해요. 이때 ‘수리하다’는 어울리지 않아요.
   - DE: In 자전거 고치러 가요 geht es um eine Reparatur. 문장 좀 고쳐 줄래? bittet einen Freund um eine sprachliche Korrektur. Dafür passt 수리하다 nicht.
@@ -652,9 +652,9 @@
     - EN: to break a habit
 - 대조어:
   - 수리하다 [vocabId: null]
-    - KO: 고치다는 물건, 습관, 글의 오류 등에 두루 쓰고, 수리하다는 고장 난 기계나 물건, 시설 등을 손봐 다시 쓸 수 있게 하는 데 쓴다. 전문 기술자만 할 수 있다는 뜻은 아니다.
-    - DE: 고치다 wird für Dinge, Gewohnheiten und Textfehler verwendet. 수리하다 meint das Reparieren defekter Geräte, Gegenstände oder Anlagen, ohne eine professionelle Fachkraft vorauszusetzen.
-    - EN: 고치다 covers objects, habits, and text errors. 수리하다 means repairing broken devices, objects, or facilities, and does not imply that only a professional can do it.
+    - KO: 수리하다는 기계나 시설을 손볼 때만 써서 ‘수리 센터’, ‘수리비’처럼 좀 공식적인 느낌이 나요. 버릇이나 글에는 못 써요. ‘버릇을 수리하다’라고 하면 이상하게 들려요.
+    - DE: 수리하다 ist nur für Geräte und Anlagen und klingt etwas offizieller, wie in 수리 센터 oder 수리비 („Reparaturkosten“). Für Angewohnheiten oder Texte geht es nicht: 버릇을 수리하다 klingt seltsam.
+    - EN: 수리하다 is only for machines and facilities and sounds a bit more official, as in 수리 센터 or 수리비 (repair costs). It doesn't work for habits or writing: 버릇을 수리하다 sounds odd.
 - 예문 2개:
   - [written]
     - KO: 기사님이 오셔서 보일러를 고쳐 주시기로 했습니다.
@@ -671,9 +671,9 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 소개하다는 사람을 서로 알게 해 주거나 어떤 대상의 특징과 내용을 알려 주는 것을 뜻한다. 처음 소개하는 상황에서 자주 쓰지만 반드시 처음인 것은 아니다.
-  - DE: 소개하다 bedeutet, Menschen miteinander bekannt zu machen oder etwas mit seinen Merkmalen vorzustellen. Häufig geschieht das zum ersten Mal, aber nicht zwingend.
-  - EN: 소개하다 means introducing people to one another or presenting the features and content of something. This is often a first introduction, but need not be.
+  - KO: 소개하다는 서로 모르는 사람을 이어 주거나, 어떤 장소나 물건을 알려 줄 때 써요. 한국에서는 ‘소개팅’이라는 말이 있을 만큼 사람 소개가 흔해요. 나 자신을 알릴 때는 ‘자기소개’를 해요.
+  - DE: 소개하다 heißt, Menschen miteinander bekannt zu machen oder einen Ort oder eine Sache vorzustellen. Leute zu verkuppeln ist in Korea so verbreitet, dass es sogar ein Wort dafür gibt: 소개팅, ein von Bekannten arrangiertes Date. Sich selbst stellt man mit 자기소개 vor.
+  - EN: 소개하다 means introducing people to each other or telling someone about a place or thing. Setting people up is so common in Korea that there's a word for it: 소개팅, a date arranged by friends. Introducing yourself is 자기소개.
 - 전형 상황:
   - KO: “새로 온 분 소개할게요”라고 하면 그 사람을 처음 만나게 해 줘요. “이분을 추천해요”라고 하면 일이나 역할에 적합하다는 판단까지 전해요.
   - DE: 새로 온 분 소개할게요 stellt die neu hinzugekommene Person vor. 이분을 추천해요 empfiehlt sie für eine Aufgabe oder Rolle.
@@ -691,9 +691,9 @@
     - EN: to introduce a friend
 - 대조어:
   - 추천하다 [vocabId: vocab_a2_0089]
-    - KO: 소개하다는 사람이나 대상을 알려 주는 데, 추천하다는 좋거나 적합하다고 여겨 권하는 데 초점을 둔다.
-    - DE: 소개하다 betont das Vorstellen, 추천하다 das Empfehlen als gut oder geeignet.
-    - EN: 소개하다 focuses on introducing or presenting, while 추천하다 focuses on recommending something as good or suitable.
+    - KO: 소개하다는 ‘이런 사람이 있어요, 이런 곳이 있어요’ 하고 알려 주는 거예요. 추천하다는 거기에 ‘좋으니까 해 보세요’라는 내 평가를 더해요. 맛집을 소개할 수도 있고 추천할 수도 있어요.
+    - DE: 소개하다 heißt „es gibt da diese Person, diesen Ort“. 추천하다 fügt deine Bewertung hinzu: „Ist gut, probier's aus.“ Ein Lieblingsrestaurant kannst du 소개하다 oder 추천하다.
+    - EN: 소개하다 means “there's this person, this place.” 추천하다 adds your verdict: “it's good, give it a try.” You can 소개하다 or 추천하다 a favorite restaurant.
 - 예문 2개:
   - [formal]
     - KO: 신입 사원을 팀원들에게 소개해 드리겠습니다.
@@ -710,9 +710,9 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 제안하다는 의논할 아이디어나 방법을 내놓는 것을 뜻한다. 제안이 누구에게 유리한지는 내용과 상황에 따라 다르다.
-  - DE: 제안하다 bedeutet, eine Idee oder Vorgehensweise zur Diskussion vorzuschlagen. Wem sie nützt, hängt vom Inhalt und der Situation ab.
-  - EN: 제안하다 means putting forward an idea or approach for discussion. Who benefits depends on the proposal and situation.
+  - KO: 제안하다는 ‘이렇게 해 보면 어때요?’ 하고 아이디어나 방법을 내놓는 거예요. 회의나 업무에서 자주 쓰고, 공손하게 말할 때는 ‘제안드리다’라고도 해요. 친구 사이에서는 그냥 ‘~하자’, ‘~할까?’로 제안하는 경우가 많아요.
+  - DE: 제안하다 heißt, eine Idee oder einen Weg vorzuschlagen: „Wie wär's, wenn wir ...?“ Es kommt oft in Meetings und im Job vor, höflich auch als 제안드리다. Unter Freunden schlägt man meist einfach mit ~하자 oder ~할까? etwas vor.
+  - EN: 제안하다 means putting forward an idea or approach: “How about we...?” It's common in meetings and at work, and politely you can say 제안드리다. Among friends people usually just suggest with ~하자 or ~할까?
 - 전형 상황:
   - KO: “우리 창가에 앉을까?”는 둘이 할 일을 제안해요. “창문 좀 닫아 줄래?”는 친구에게 특정 행동을 부탁해요.
   - DE: Mit 우리 창가에 앉을까? („Wollen wir am Fenster sitzen?“) schlägst du etwas für euch beide vor. 창문 좀 닫아 줄래? bittet den anderen, das Fenster zu schließen.
@@ -730,9 +730,9 @@
     - EN: to accept a proposal
 - 대조어:
   - 부탁하다 [vocabId: vocab_a1_0396]
-    - KO: 제안하다는 아이디어나 방법을 내놓는 데, 부탁하다는 상대에게 어떤 일을 해 달라고 요청하는 데 초점을 둔다. 부탁은 자신이나 다른 사람을 위해 할 수 있다.
-    - DE: 제안하다 betont einen Vorschlag, 부탁하다 die Bitte, etwas zu tun. Eine Bitte kann dem eigenen oder dem Interesse anderer dienen.
-    - EN: 제안하다 focuses on proposing an idea or method, while 부탁하다 focuses on asking someone to do something. A request can be for yourself or for someone else.
+    - KO: 제안하다는 같이 고민해 볼 아이디어를 내놓는 거라서 상대가 받아들일지 정할 수 있어요. 부탁하다는 ‘이것 좀 해 줘’처럼 상대에게 무언가를 해 달라고 하는 거예요.
+    - DE: Beim 제안하다 bringst du eine Idee ein, und die andere Person entscheidet, ob sie sie annimmt. Beim 부탁하다 bittest du jemanden, etwas zu tun: „Mach das bitte für mich.“
+    - EN: With 제안하다 you put an idea on the table and the other person decides whether to take it. With 부탁하다 you ask someone to do something: “Could you do this for me?”
 - 예문 2개:
   - [formal]
     - KO: 회의에서 새로운 근무 방식을 제안드리고 싶습니다.
@@ -749,9 +749,9 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 약속하다는 시간 약속뿐 아니라 앞으로 반드시 지키겠다는 다짐까지 폭넓게 가리키는 말이다.
-  - DE: 약속하다 deckt sowohl Verabredungen für einen Zeitpunkt als auch das feste Versprechen ab, etwas in Zukunft sicher einzuhalten.
-  - EN: 약속하다 broadly covers both making an appointment for a time and firmly promising to keep a commitment in the future.
+  - KO: 약속하다는 다른 사람에게 ‘꼭 이렇게 할게’라고 말로 정하는 거예요. 만날 시간을 정할 때도 쓰고, ‘다시는 안 그럴게’ 같은 다짐을 할 때도 써요. 만날 약속을 정하는 건 보통 ‘약속을 잡다’라고 해요.
+  - DE: 약속하다 heißt, jemandem zu sagen: „Das mache ich ganz sicher.“ Man benutzt es fürs Verabreden genauso wie für Versprechen wie „Das passiert nie wieder“. Ein Treffen ausmachen heißt meist 약속을 잡다.
+  - EN: 약속하다 means telling someone “I'll definitely do this.” It covers both setting up a meeting and promises like “It won't happen again.” Making plans to meet is usually 약속을 잡다.
 - 전형 상황:
   - KO: “꼭 갈게”라고 친구에게 말하면 약속이 될 수 있어요. 혼자 “이번에는 꼭 가야지”라고 하면 내 다짐을 말하는 거예요.
   - DE: 꼭 갈게 kann gegenüber einem Freund ein Versprechen sein. Sagst du dir selbst 이번에는 꼭 가야지, ist es ein persönlicher Vorsatz.
@@ -769,17 +769,17 @@
     - EN: to break a promise
 - 대조어:
   - 다짐하다 [vocabId: null]
-    - KO: 약속하다는 상대에게 지키겠다고 말하는 데 자주 쓰고, 다짐하다는 굳게 결심하는 데 초점을 둔다. 스스로에게 약속하거나 다른 사람에게 다짐을 말할 수도 있다.
-    - DE: 약속하다 steht oft für ein Versprechen gegenüber jemandem, 다짐하다 betont den festen Entschluss. Man kann sich auch selbst etwas versprechen oder anderen einen Entschluss mitteilen.
-    - EN: 약속하다 is often used for making a promise to someone, while 다짐하다 emphasizes a firm resolution. You can also promise yourself something or express a resolution to others.
+    - KO: 약속하다는 상대가 있어서 ‘너한테 약속할게’가 자연스러워요. 다짐하다는 마음속으로 굳게 결심하는 데 초점이 있어서 ‘올해는 꼭 운동하겠다고 다짐했어’처럼 혼자서도 해요.
+    - DE: 약속하다 hat ein Gegenüber, daher klingt 너한테 약속할게 („Ich verspreche es dir“) natürlich. 다짐하다 betont den festen inneren Entschluss und geht auch allein: 올해는 꼭 운동하겠다고 다짐했어 („Ich habe mir fest vorgenommen, dieses Jahr Sport zu machen“).
+    - EN: 약속하다 has someone on the other end, so 너한테 약속할게 (“I promise you”) sounds natural. 다짐하다 is about a firm resolution in your own mind, so you can do it alone: 올해는 꼭 운동하겠다고 다짐했어 (“I've resolved to work out this year”).
 - 예문 2개:
   - [formal]
     - KO: 고객님께 다음 주까지 답변드리겠다고 약속드립니다.
     - DE: Ich verspreche Ihnen, bis nächste Woche zu antworten.
     - EN: I promise you a reply by next week.
   - [casual]
-    - KO: 다시는 안 늦겠다고 약속할게.
-    - DE: Ich verspreche, nie wieder zu spät zu kommen.
-    - EN: I promise I won't be late again.
+    - KO: 주말에 같이 영화 보기로 약속했잖아. 잊었어?
+    - DE: Wir hatten doch ausgemacht, am Wochenende zusammen ins Kino zu gehen. Hast du's vergessen?
+    - EN: We said we'd see a movie together this weekend. Did you forget?
 
 **Jin 판정:**
