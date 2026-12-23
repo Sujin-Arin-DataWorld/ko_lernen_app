@@ -4,7 +4,7 @@
   "cases": [
     {
       "id": "invite_friend",
-      "revision": 2,
+      "revision": 3,
       "level": "a1",
       "topic": "invite",
       "title": {
@@ -66,9 +66,9 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "같이 저녁 먹을래?",
+                "ko": "같이 저녁 먹을까?",
                 "de": "Wollen wir zusammen essen?",
-                "en": "Want to get dinner together?"
+                "en": "Shall we get dinner together?"
               },
               "followUp": {
                 "ko": "좋아. 몇 시에 만날까?",
@@ -90,9 +90,9 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "같이 저녁 먹을래?",
+                "ko": "같이 저녁 먹을까?",
                 "de": "Wollen wir zusammen essen?",
-                "en": "Want to get dinner together?"
+                "en": "Shall we get dinner together?"
               },
               "followUp": {
                 "ko": "좋아. 몇 시에 만날까?",
@@ -164,7 +164,7 @@
     },
     {
       "id": "refuse_today",
-      "revision": 1,
+      "revision": 2,
       "level": "a1",
       "topic": "refuse",
       "title": {
@@ -181,9 +181,9 @@
           "en": "You are talking to your close friend Christian outside your home. You already have plans today."
         },
         "prompt": {
-          "ko": "오늘 같이 영화 볼래?",
+          "ko": "오늘 같이 영화 볼까?",
           "de": "Wollen wir heute einen Film schauen?",
-          "en": "Want to watch a film together today?"
+          "en": "Shall we watch a film together today?"
         }
       },
       "transfer": {
@@ -194,9 +194,9 @@
           "en": "Your close friend Maya has sent a message. You have plans today and are free tomorrow. Suggest another day."
         },
         "prompt": {
-          "ko": "오늘 같이 영화 볼래?",
+          "ko": "오늘 같이 영화 볼까?",
           "de": "Wollen wir heute einen Film schauen?",
-          "en": "Want to watch a film together today?"
+          "en": "Shall we watch a film together today?"
         },
         "requiredIntentId": "offer"
       },
@@ -649,9 +649,9 @@
       "base": {
         "characterId": "andrea",
         "context": {
-          "ko": "안드레아와는 서로 존댓말을 쓰는 동료예요. 개인 업무 메시지에서 아까 공유한 파일이 열리는지 확인을 부탁해요.",
-          "de": "Andrea ist dein Kollege; ihr verwendet höfliches Koreanisch. In einer direkten Arbeitsnachricht bittest du ihn zu prüfen, ob sich die vorhin geteilte Datei öffnen lässt.",
-          "en": "Andrea is a colleague you use polite Korean with. In a direct work message, you want him to check whether the file you shared earlier opens."
+          "ko": "안드레아와는 서로 존댓말을 쓰는 동료예요. 회사 메신저 1:1 대화로 아까 공유한 파일이 열리는지 확인을 부탁해요.",
+          "de": "Andrea ist deine Kollegin; ihr verwendet höfliches Koreanisch. Im Firmenmessenger bittest du sie direkt zu prüfen, ob sich die vorhin geteilte Datei öffnen lässt.",
+          "en": "Andrea is a colleague you use polite Korean with. In a direct message on the company messenger, you want her to check whether the file you shared earlier opens."
         },
         "prompt": {
           "ko": "파일 받았어요.",
@@ -964,7 +964,7 @@
         "characterId": "andrea",
         "context": {
           "ko": "안드레아와는 서로 존댓말을 쓰는 동료예요. 회의에서 오늘 끝내야 할 일에 추가 부탁이 들어왔어요.",
-          "de": "Andrea ist dein Kollege; ihr sprecht höfliches Koreanisch. In einer Besprechung kommt eine zusätzliche Bitte zu deinen heutigen Aufgaben hinzu.",
+          "de": "Andrea ist deine Kollegin; ihr sprecht höfliches Koreanisch. In einer Besprechung kommt eine zusätzliche Bitte zu deinen heutigen Aufgaben hinzu.",
           "en": "Andrea is a colleague you use polite Korean with. During a meeting, an extra request is added to the work you need to finish today."
         },
         "prompt": {
@@ -976,9 +976,9 @@
       "transfer": {
         "characterId": "sujin",
         "context": {
-          "ko": "수진과는 서로 존댓말을 쓰는 동료예요. 개인 업무 메시지에서 같은 추가 부탁을 받았어요. 오늘은 추가 일을 맡기 어렵다고 분명히 말하세요.",
+          "ko": "수진과는 서로 존댓말을 쓰는 동료예요. 회사 메신저 1:1 대화로 같은 추가 부탁을 받았어요. 오늘은 추가 일을 맡기 어렵다고 분명히 말하세요.",
           "de": "Sujin ist deine Kollegin; ihr sprecht höfliches Koreanisch. Sie schickt dir die zusätzliche Bitte direkt. Sage klar, dass du sie heute nicht übernehmen kannst.",
-          "en": "Sujin is a colleague you use polite Korean with. She sends you the same extra request in a direct work message. Clearly say you cannot take it on today."
+          "en": "Sujin is a colleague you use polite Korean with. She sends you the same extra request in a direct message on the company messenger. Clearly say you cannot take it on today."
         },
         "prompt": {
           "ko": "이것도 오늘 맡아 주실 수 있어요?",
@@ -1434,9 +1434,9 @@
       "base": {
         "characterId": "andrea",
         "context": {
-          "ko": "안드레아와는 서로 존댓말을 쓰는 동료예요. 개인 업무 메시지에서 문제를 함께 확인하자는 내 말이 책임을 묻는 뜻으로 전달됐어요.",
-          "de": "Andrea ist dein Kollege; ihr sprecht höfliches Koreanisch. Deine direkte Arbeitsnachricht, das Problem gemeinsam zu prüfen, kam als Schuldzuweisung an.",
-          "en": "Andrea is a colleague you use polite Korean with. Your direct work message about checking a problem together came across as assigning blame."
+          "ko": "안드레아와는 서로 존댓말을 쓰는 동료예요. 회사 메신저 1:1 대화에서 문제를 함께 확인하자는 내 말이 책임을 묻는 뜻으로 전달됐어요.",
+          "de": "Andrea ist deine Kollegin; ihr sprecht höfliches Koreanisch. Deine Nachricht im Firmenmessenger, das Problem gemeinsam zu prüfen, kam als Schuldzuweisung an.",
+          "en": "Andrea is a colleague you use polite Korean with. Your direct message on the company messenger about checking a problem together came across as assigning blame."
         },
         "prompt": {
           "ko": "제 책임이라는 말씀이신가요?",
@@ -1571,6 +1571,2463 @@
                 "ko": "우선 일어난 일을 함께 정리해 볼까요?",
                 "de": "Tragen wir zuerst gemeinsam zusammen, was passiert ist?",
                 "en": "Shall we first go through what happened together?"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "register_report_done",
+      "revision": 1,
+      "level": "a1",
+      "topic": "report",
+      "title": {
+        "ko": "다 했어요, 다 했습니다",
+        "de": "Fertig melden: locker oder förmlich",
+        "en": "Saying you are done: soft or formal"
+      },
+      "sourcePhraseIds": [],
+      "base": {
+        "characterId": "instructor",
+        "context": {
+          "ko": "어학당 수업이 끝나고 강사님과 둘이 편하게 이야기해요. 강사님이 숙제를 물어봐요.",
+          "de": "Nach dem Kurs an der Sprachschule redest du entspannt mit deiner Kursleiterin. Sie fragt nach den Hausaufgaben.",
+          "en": "After class at the language school, you are chatting with your instructor. She asks about your homework."
+        },
+        "prompt": {
+          "ko": "숙제 다 했어요?",
+          "de": "Sind Sie mit den Hausaufgaben fertig?",
+          "en": "Have you finished your homework?"
+        }
+      },
+      "transfer": {
+        "characterId": "manager",
+        "context": {
+          "ko": "인턴 첫 주예요. 회의실에 팀장님과 다른 팀 사람들도 있어요. 모두 앞에서 팀장님께 대답하세요.",
+          "de": "Es ist deine erste Woche im Praktikum. Im Besprechungsraum sitzen dein Teamleiter und Leute aus anderen Teams. Antworte deinem Teamleiter vor allen.",
+          "en": "It is your first week as an intern. Your team lead and people from other teams are in the meeting room. Answer your team lead in front of everyone."
+        },
+        "prompt": {
+          "ko": "회의 자료 준비했어요?",
+          "de": "Haben Sie die Unterlagen für die Besprechung vorbereitet?",
+          "en": "Have you prepared the meeting materials?"
+        },
+        "requiredIntentId": "formal"
+      },
+      "intents": [
+        {
+          "id": "soft",
+          "label": {
+            "ko": "부드럽게 대답하기 (해요체)",
+            "de": "Freundlich höflich antworten",
+            "en": "Answer in a soft, polite way"
+          },
+          "expressions": [
+            {
+              "id": "haeyo",
+              "text": {
+                "ko": "네, 다 했어요.",
+                "de": "Ja, ich bin fertig.",
+                "en": "Yes, I’m done."
+              },
+              "effect": {
+                "ko": "가장 많이 쓰는 공손한 말이에요. 선생님, 회사 선배, 가게 직원 누구에게 써도 괜찮아요. 부드럽고 친절하게 들려요.",
+                "de": "Das ist die höfliche Form, die man im Alltag am häufigsten hört. Sie passt bei Lehrkräften, Kollegen und im Laden. Sie klingt freundlich und weich.",
+                "en": "This is the polite form you hear most in daily life. It works with teachers, senior colleagues and shop staff alike. It sounds soft and friendly."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "잘했어요. 같이 볼까요?",
+                "de": "Sehr gut. Wollen wir es zusammen ansehen?",
+                "en": "Well done. Shall we look at it together?"
+              },
+              "followUp": {
+                "ko": "네, 좋아요.",
+                "de": "Ja, gern.",
+                "en": "Sure, good."
+              }
+            },
+            {
+              "id": "here",
+              "text": {
+                "ko": "네, 했어요. 여기 있어요.",
+                "de": "Ja, hier sind sie.",
+                "en": "Yes, I did. Here it is."
+              },
+              "effect": {
+                "ko": "했다고 말하고 바로 숙제를 건네요. ‘여기 있어요’는 뭔가를 줄 때 정말 자주 쓰는 말이에요. 편하고 자연스러워요.",
+                "de": "Du sagst, dass du fertig bist, und reichst die Aufgaben gleich hinüber. „여기 있어요“ sagt man ständig, wenn man etwas übergibt. Das klingt natürlich und entspannt.",
+                "en": "You say you did it and hand it over right away. “여기 있어요” is what people say all the time when handing something over. It sounds relaxed and natural."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "잘했어요. 같이 볼까요?",
+                "de": "Sehr gut. Wollen wir es zusammen ansehen?",
+                "en": "Well done. Shall we look at it together?"
+              },
+              "followUp": {
+                "ko": "네, 좋아요.",
+                "de": "Ja, gern.",
+                "en": "Sure, good."
+              }
+            }
+          ]
+        },
+        {
+          "id": "formal",
+          "label": {
+            "ko": "격식 있게 대답하기 (합쇼체)",
+            "de": "Förmlich antworten",
+            "en": "Answer formally"
+          },
+          "expressions": [
+            {
+              "id": "hapsyo",
+              "text": {
+                "ko": "네, 다 했습니다.",
+                "de": "Ja, ich bin fertig.",
+                "en": "Yes, I have finished."
+              },
+              "effect": {
+                "ko": "‘-습니다’는 회의, 발표, 면접처럼 공식적인 자리에서 써요. 또박또박하고 믿음직하게 들려요. 둘이 편하게 이야기할 때 계속 쓰면 조금 딱딱하게 느껴질 수 있어요.",
+                "de": "„-습니다“ benutzt man in Besprechungen, Präsentationen und Vorstellungsgesprächen. Es klingt klar und zuverlässig. Im lockeren Gespräch zu zweit wirkt es auf Dauer etwas steif.",
+                "en": "“-습니다” is for meetings, presentations and job interviews. It sounds clear and reliable. In a relaxed one to one chat it can feel a little stiff if you keep using it."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "좋습니다. 그럼 시작할까요?",
+                "de": "Gut. Wollen wir dann anfangen?",
+                "en": "Good. Shall we start, then?"
+              },
+              "followUp": {
+                "ko": "네, 알겠습니다.",
+                "de": "Ja, verstanden.",
+                "en": "Yes, understood."
+              }
+            },
+            {
+              "id": "formalhere",
+              "text": {
+                "ko": "네, 여기 있습니다.",
+                "de": "Ja, hier bitte.",
+                "en": "Yes, here you are."
+              },
+              "effect": {
+                "ko": "뭔가를 건넬 때 쓰는 격식 있는 말이에요. 여러 사람 앞이나 처음 일하는 자리에서 쓰면 단정하고 예의 바르게 보여요.",
+                "de": "Die förmliche Art, etwas zu übergeben. Vor mehreren Leuten oder an einem neuen Arbeitsplatz wirkt sie ordentlich und respektvoll.",
+                "en": "The formal way to hand something over. In front of several people or at a new workplace, it comes across as neat and respectful."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "좋습니다. 그럼 시작할까요?",
+                "de": "Gut. Wollen wir dann anfangen?",
+                "en": "Good. Shall we start, then?"
+              },
+              "followUp": {
+                "ko": "네, 알겠습니다.",
+                "de": "Ja, verstanden.",
+                "en": "Yes, understood."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "register_reassure_wait",
+      "revision": 1,
+      "level": "a1",
+      "topic": "reassure",
+      "title": {
+        "ko": "괜찮아요, 괜찮습니다",
+        "de": "Schon gut: freundlich oder förmlich",
+        "en": "It’s fine: friendly or formal"
+      },
+      "sourcePhraseIds": [],
+      "base": {
+        "characterId": "landlord",
+        "context": {
+          "ko": "원룸을 보러 왔어요. 집주인이 십 분 늦게 도착해서 사과해요.",
+          "de": "Du besichtigst eine Einzimmerwohnung. Die Vermieterin kommt zehn Minuten zu spät und entschuldigt sich.",
+          "en": "You have come to view a studio flat. The landlord arrives ten minutes late and apologizes."
+        },
+        "prompt": {
+          "ko": "늦어서 죄송해요.",
+          "de": "Entschuldigen Sie die Verspätung.",
+          "en": "Sorry I’m late."
+        }
+      },
+      "transfer": {
+        "characterId": "interviewer",
+        "context": {
+          "ko": "회사 면접 날이에요. 면접이 십 분 늦게 시작해서 면접관이 사과해요. 면접 자리에 맞게 대답하세요.",
+          "de": "Du hast ein Vorstellungsgespräch. Es beginnt zehn Minuten später, und die Interviewerin entschuldigt sich. Antworte so, wie es zu einem Vorstellungsgespräch passt.",
+          "en": "It is the day of your job interview. It starts ten minutes late, and the interviewer apologizes. Answer in a way that suits an interview."
+        },
+        "prompt": {
+          "ko": "늦어서 죄송합니다.",
+          "de": "Entschuldigen Sie bitte die Verspätung.",
+          "en": "I apologize for the delay."
+        },
+        "requiredIntentId": "formal"
+      },
+      "intents": [
+        {
+          "id": "soft",
+          "label": {
+            "ko": "부드럽게 괜찮다고 하기 (해요체)",
+            "de": "Freundlich sagen, dass es okay ist",
+            "en": "Say it’s fine in a friendly way"
+          },
+          "expressions": [
+            {
+              "id": "fine",
+              "text": {
+                "ko": "괜찮아요.",
+                "de": "Schon gut.",
+                "en": "It’s fine."
+              },
+              "effect": {
+                "ko": "사과를 받았을 때 가장 기본으로 쓰는 말이에요. 집주인, 가게 직원, 처음 만난 사람에게 다 자연스러워요. 웃으면서 말하면 정말 괜찮다는 마음이 잘 전해져요.",
+                "de": "Die Standardantwort auf eine Entschuldigung. Sie passt bei Vermietern, im Laden und bei Fremden. Mit einem Lächeln merkt man, dass du es wirklich so meinst.",
+                "en": "The standard reply to an apology. It works with landlords, shop staff and people you have just met. Say it with a smile and it comes across as truly meant."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "다행이에요. 들어오세요.",
+                "de": "Da bin ich froh. Kommen Sie herein.",
+                "en": "I’m glad. Please come in."
+              },
+              "followUp": {
+                "ko": "네, 감사해요.",
+                "de": "Ja, danke.",
+                "en": "Okay, thank you."
+              }
+            },
+            {
+              "id": "nofine",
+              "text": {
+                "ko": "아니에요, 괜찮아요.",
+                "de": "Ach was, schon gut.",
+                "en": "Oh no, it’s fine."
+              },
+              "effect": {
+                "ko": "‘아니에요’를 먼저 말하면 ‘사과 안 하셔도 돼요’라는 마음이 더해져요. 상대가 많이 미안해할 때 쓰면 더 따뜻하게 들려요.",
+                "de": "Mit „아니에요“ vorneweg sagst du zusätzlich: Sie müssen sich nicht entschuldigen. Wenn sich jemand sehr schuldig fühlt, klingt das besonders warm.",
+                "en": "Starting with “아니에요” adds the sense of “no need to apologize.” When someone feels really bad, it sounds especially warm."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "다행이에요. 들어오세요.",
+                "de": "Da bin ich froh. Kommen Sie herein.",
+                "en": "I’m glad. Please come in."
+              },
+              "followUp": {
+                "ko": "네, 감사해요.",
+                "de": "Ja, danke.",
+                "en": "Okay, thank you."
+              }
+            }
+          ]
+        },
+        {
+          "id": "formal",
+          "label": {
+            "ko": "격식 있게 괜찮다고 하기 (합쇼체)",
+            "de": "Förmlich sagen, dass es okay ist",
+            "en": "Say it’s fine formally"
+          },
+          "expressions": [
+            {
+              "id": "formalfine",
+              "text": {
+                "ko": "괜찮습니다.",
+                "de": "Kein Problem.",
+                "en": "That’s quite all right."
+              },
+              "effect": {
+                "ko": "면접, 회사, 관공서처럼 공식적인 자리에서 써요. 단정하고 예의 바르게 들려요. 집주인과 편하게 이야기할 때는 조금 딱딱할 수 있어요.",
+                "de": "Das sagt man in Vorstellungsgesprächen, in der Firma oder auf dem Amt. Es klingt ordentlich und höflich. Im lockeren Gespräch mit der Vermieterin wirkt es etwas steif.",
+                "en": "This is for job interviews, offices and public agencies. It sounds neat and polite. In a relaxed chat with a landlord it can feel a bit stiff."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "감사합니다. 들어오세요.",
+                "de": "Danke. Kommen Sie bitte herein.",
+                "en": "Thank you. Please come in."
+              },
+              "followUp": {
+                "ko": "네, 실례하겠습니다.",
+                "de": "Ja, danke. Ich komme herein.",
+                "en": "Thank you, excuse me."
+              }
+            },
+            {
+              "id": "formalno",
+              "text": {
+                "ko": "아닙니다. 괜찮습니다.",
+                "de": "Aber nein. Kein Problem.",
+                "en": "Not at all. That’s quite all right."
+              },
+              "effect": {
+                "ko": "‘아닙니다’로 상대의 미안함을 먼저 덜어 주고, ‘괜찮습니다’로 깔끔하게 마무리해요. 면접처럼 긴장되는 자리에서도 여유 있게 들려요.",
+                "de": "Mit „아닙니다“ nimmst du der anderen Person zuerst das schlechte Gewissen, mit „괜찮습니다“ rundest du sauber ab. Selbst in einer angespannten Situation wie einem Vorstellungsgespräch klingt das gelassen.",
+                "en": "“아닙니다” first takes away the other person’s guilt, and “괜찮습니다” wraps it up neatly. Even in a tense setting like an interview it sounds composed."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "감사합니다. 들어오세요.",
+                "de": "Danke. Kommen Sie bitte herein.",
+                "en": "Thank you. Please come in."
+              },
+              "followUp": {
+                "ko": "네, 실례하겠습니다.",
+                "de": "Ja, danke. Ich komme herein.",
+                "en": "Thank you, excuse me."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "register_request_cafe",
+      "revision": 1,
+      "level": "a2",
+      "topic": "request",
+      "title": {
+        "ko": "주세요, 주시겠어요?",
+        "de": "Bitte geben Sie mir… oder Könnten Sie…?",
+        "en": "Please give me… or Could you…?"
+      },
+      "sourcePhraseIds": [],
+      "base": {
+        "characterId": "clerk",
+        "context": {
+          "ko": "자주 가는 동네 카페예요. 직원과 얼굴은 알지만 이야기는 거의 안 해요. 음료를 받는 중이에요.",
+          "de": "Du bist in deinem Stammcafé um die Ecke. Du kennst die Mitarbeiterin vom Sehen, ihr redet aber kaum. Gerade bekommst du dein Getränk.",
+          "en": "You are at your usual neighbourhood café. You know the staff member by sight but rarely talk. You are just getting your drink."
+        },
+        "prompt": {
+          "ko": "주문하신 아이스 라테 나왔습니다.",
+          "de": "Ihr Iced Latte ist fertig.",
+          "en": "Your iced latte is ready."
+        }
+      },
+      "transfer": {
+        "characterId": "clerk",
+        "context": {
+          "ko": "처음 가 본 카페예요. 점심시간이라 줄이 길고 직원이 아주 바빠요. 받은 라테가 미지근해서 얼음을 더 넣어 달라고 하고 싶어요.",
+          "de": "Du bist zum ersten Mal in diesem Café. Mittags ist die Schlange lang, und die Mitarbeiterin hat sehr viel zu tun. Dein Latte ist lauwarm, und du möchtest um mehr Eis bitten.",
+          "en": "It is your first time at this café. At lunchtime the queue is long and the staff member is very busy. Your latte is lukewarm and you would like more ice."
+        },
+        "prompt": {
+          "ko": "아이스 라테 나왔습니다!",
+          "de": "Iced Latte ist fertig!",
+          "en": "Iced latte’s ready!"
+        },
+        "requiredIntentId": "fix"
+      },
+      "intents": [
+        {
+          "id": "item",
+          "label": {
+            "ko": "필요한 것 달라고 하기",
+            "de": "Um etwas bitten, das du brauchst",
+            "en": "Ask for something you need"
+          },
+          "expressions": [
+            {
+              "id": "straw",
+              "text": {
+                "ko": "빨대 하나 주세요.",
+                "de": "Einen Strohhalm, bitte.",
+                "en": "A straw, please."
+              },
+              "effect": {
+                "ko": "카페나 식당에서 가장 흔한 부탁이에요. ‘주세요’는 공손하지만 짧고 분명해서, 직원이 당연히 해 줄 수 있는 일에 딱 맞아요. 말끝을 살짝 부드럽게 하면 더 친절하게 들려요.",
+                "de": "Die häufigste Bitte im Café oder Restaurant. „주세요“ ist höflich, aber kurz und klar und passt genau für Dinge, die das Personal selbstverständlich erledigt. Mit weicher Satzmelodie klingt es noch freundlicher.",
+                "en": "The most common request in a café or restaurant. “주세요” is polite but short and clear, a perfect fit for things staff naturally do for you. A soft tone at the end makes it sound even friendlier."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네, 여기 있습니다.",
+                "de": "Ja, hier bitte.",
+                "en": "Sure, here you go."
+              },
+              "followUp": {
+                "ko": "감사합니다. 수고하세요.",
+                "de": "Danke. Schönen Tag noch.",
+                "en": "Thanks. Have a good one."
+              }
+            },
+            {
+              "id": "strawcould",
+              "text": {
+                "ko": "빨대 하나 주시겠어요?",
+                "de": "Könnten Sie mir einen Strohhalm geben?",
+                "en": "Could I have a straw?"
+              },
+              "effect": {
+                "ko": "‘주시겠어요?’는 상대의 뜻을 묻는 말이라 한층 더 공손해요. 빨대처럼 간단한 걸 달라고 할 때는 조금 정중한 편이에요. 직원이 바빠 보일 때나 예의를 더 차리고 싶을 때 써요.",
+                "de": "„주시겠어요?“ fragt nach der Bereitschaft der anderen Person und ist deshalb noch höflicher. Für etwas so Einfaches wie einen Strohhalm ist es eher förmlich. Man nimmt es, wenn das Personal gestresst wirkt oder man besonders zuvorkommend sein möchte.",
+                "en": "“주시겠어요?” asks about the other person’s willingness, so it is a step more polite. For something as simple as a straw it is on the formal side. Use it when staff look busy or when you want to be extra courteous."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네, 여기 있습니다.",
+                "de": "Ja, hier bitte.",
+                "en": "Sure, here you go."
+              },
+              "followUp": {
+                "ko": "감사합니다. 수고하세요.",
+                "de": "Danke. Schönen Tag noch.",
+                "en": "Thanks. Have a good one."
+              }
+            }
+          ]
+        },
+        {
+          "id": "fix",
+          "label": {
+            "ko": "음료를 고쳐 달라고 하기",
+            "de": "Bitten, das Getränk anzupassen",
+            "en": "Ask them to fix your drink"
+          },
+          "expressions": [
+            {
+              "id": "ice",
+              "text": {
+                "ko": "얼음 좀 더 넣어 주세요.",
+                "de": "Bitte etwas mehr Eis.",
+                "en": "A bit more ice, please."
+              },
+              "effect": {
+                "ko": "‘좀’이 들어가서 부탁이 가벼워져요. 직원이 바로 해 줄 수 있는 일이라 이 정도면 충분히 예의 있어요.",
+                "de": "Mit „좀“ klingt die Bitte leichter. Weil das Personal das sofort erledigen kann, ist das völlig höflich genug.",
+                "en": "“좀” makes the request feel lighter. Since staff can do this right away, it is perfectly polite."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네, 바로 넣어 드릴게요.",
+                "de": "Klar, ich gebe gleich welches dazu.",
+                "en": "Sure, I’ll add some right away."
+              },
+              "followUp": {
+                "ko": "네, 감사합니다.",
+                "de": "Danke schön.",
+                "en": "Thank you."
+              }
+            },
+            {
+              "id": "icesorry",
+              "text": {
+                "ko": "죄송한데, 얼음 좀 더 넣어 주시겠어요?",
+                "de": "Entschuldigung, könnten Sie noch etwas Eis dazugeben?",
+                "en": "Sorry, could you add a bit more ice?"
+              },
+              "effect": {
+                "ko": "이미 만든 음료를 다시 손봐 달라는 거라 ‘죄송한데’로 먼저 양해를 구해요. ‘주시겠어요?’까지 붙이면 바쁜 직원에게도 부담 없이 들려요.",
+                "de": "Du bittest darum, ein fertiges Getränk noch einmal anzufassen, also entschuldigst du dich mit „죄송한데“ vorab. Zusammen mit „주시겠어요?“ klingt das auch für gestresstes Personal angenehm.",
+                "en": "You are asking them to redo a finished drink, so “죄송한데” asks for understanding first. Adding “주시겠어요?” keeps it easy to hear, even for busy staff."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네, 바로 넣어 드릴게요.",
+                "de": "Klar, ich gebe gleich welches dazu.",
+                "en": "Sure, I’ll add some right away."
+              },
+              "followUp": {
+                "ko": "네, 감사합니다.",
+                "de": "Danke schön.",
+                "en": "Thank you."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "register_suggest_lunch",
+      "revision": 1,
+      "level": "a2",
+      "topic": "suggest",
+      "title": {
+        "ko": "먹을까요? 먹을래요? 먹어요!",
+        "de": "Essen gehen: drei Arten vorzuschlagen",
+        "en": "Lunch: three ways to suggest"
+      },
+      "sourcePhraseIds": [],
+      "base": {
+        "characterId": "coworker",
+        "context": {
+          "ko": "회사 동료와 몇 번 같이 점심을 먹었어요. 서로 존댓말을 써요. 곧 점심시간이에요.",
+          "de": "Mit dieser Kollegin warst du schon ein paarmal mittagessen. Ihr siezt euch. Gleich ist Mittagspause.",
+          "en": "You have had lunch with this coworker a few times. You use polite Korean with each other. It is almost lunchtime."
+        },
+        "prompt": {
+          "ko": "벌써 열두 시네요.",
+          "de": "Schon zwölf Uhr.",
+          "en": "It’s already twelve."
+        }
+      },
+      "transfer": {
+        "characterId": "daniel",
+        "context": {
+          "ko": "공유 오피스에서 다니엘과 오늘 처음 같이 일해요. 아직 어색하지만 점심을 같이 먹고 싶어요. 먼저 같이 먹자고 해 보세요.",
+          "de": "Heute arbeitest du im Coworking Space zum ersten Mal mit Daniel zusammen. Es ist noch etwas ungewohnt, aber du möchtest mit ihm essen gehen. Frag zuerst, ob ihr zusammen essen wollt.",
+          "en": "Today is your first day working with Daniel at the coworking space. It still feels a bit awkward, but you would like to have lunch with him. First ask if he wants to eat together."
+        },
+        "prompt": {
+          "ko": "벌써 열두 시네요.",
+          "de": "Schon zwölf Uhr.",
+          "en": "It’s already twelve."
+        },
+        "requiredIntentId": "ask"
+      },
+      "intents": [
+        {
+          "id": "ask",
+          "label": {
+            "ko": "같이 먹자고 하기",
+            "de": "Fragen, ob ihr zusammen esst",
+            "en": "Ask to have lunch together"
+          },
+          "expressions": [
+            {
+              "id": "kkayo",
+              "text": {
+                "ko": "같이 점심 먹을까요?",
+                "de": "Wollen wir zusammen zu Mittag essen?",
+                "en": "Shall we have lunch together?"
+              },
+              "effect": {
+                "ko": "‘-을까요?’는 ‘같이 정해 봐요’라는 느낌이에요. 처음 같이 먹는 사람에게도 부담이 없어서 가장 무난해요.",
+                "de": "„-을까요?“ klingt nach „Lass uns das gemeinsam entscheiden“. Auch bei jemandem, mit dem du zum ersten Mal essen gehst, ist das unaufdringlich und immer passend.",
+                "en": "“-을까요?” feels like “let’s decide together.” It puts no pressure on someone you are eating with for the first time, so it is the safest choice."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "좋아요. 뭐 먹을까요?",
+                "de": "Gern. Was essen wir?",
+                "en": "Sure. What shall we eat?"
+              },
+              "followUp": {
+                "ko": "근처 국숫집 어때요?",
+                "de": "Wie wäre es mit dem Nudellokal in der Nähe?",
+                "en": "How about the noodle place nearby?"
+              }
+            },
+            {
+              "id": "llaeyo",
+              "text": {
+                "ko": "같이 점심 먹으러 갈래요?",
+                "de": "Hast du Lust, mit mir essen zu gehen?",
+                "en": "Do you want to go grab lunch together?"
+              },
+              "effect": {
+                "ko": "‘-을래요?’는 상대 마음을 직접 물어요. 조금 더 친근하게 들려서, 몇 번 같이 먹은 동료에게 잘 어울려요. 아주 어려운 사이에서는 살짝 가볍게 느껴질 수 있어요.",
+                "de": "„-을래요?“ fragt direkt, ob die andere Person Lust hat. Das klingt etwas vertrauter und passt gut zu Kollegen, mit denen du schon essen warst. Bei sehr formellen Beziehungen kann es etwas locker wirken.",
+                "en": "“-을래요?” asks directly what the other person feels like. It sounds a bit friendlier and suits coworkers you have eaten with before. With someone very senior it can feel a little casual."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "좋아요. 뭐 먹을까요?",
+                "de": "Gern. Was essen wir?",
+                "en": "Sure. What shall we eat?"
+              },
+              "followUp": {
+                "ko": "근처 국숫집 어때요?",
+                "de": "Wie wäre es mit dem Nudellokal in der Nähe?",
+                "en": "How about the noodle place nearby?"
+              }
+            }
+          ]
+        },
+        {
+          "id": "menu",
+          "label": {
+            "ko": "메뉴를 먼저 제안하기",
+            "de": "Gleich ein Essen vorschlagen",
+            "en": "Suggest a place right away"
+          },
+          "expressions": [
+            {
+              "id": "eottaeyo",
+              "text": {
+                "ko": "국수 어때요?",
+                "de": "Wie wäre es mit Nudeln?",
+                "en": "How about noodles?"
+              },
+              "effect": {
+                "ko": "‘어때요?’로 끝내면 내 생각을 말하면서도 상대가 고를 여지를 남겨요. 메뉴를 정할 때 정말 자주 쓰는 말이에요.",
+                "de": "Mit „어때요?“ sagst du, was du denkst, und lässt der anderen Person trotzdem die Wahl. So schlägt man im Alltag ständig Essen vor.",
+                "en": "Ending with “어때요?” shares your idea but leaves the other person room to choose. People use it all the time when picking food."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "오, 좋아요. 근처에 맛있는 데 있어요?",
+                "de": "Oh, gern. Gibt es hier in der Nähe was Gutes?",
+                "en": "Oh, sounds good. Is there a good place nearby?"
+              },
+              "followUp": {
+                "ko": "네, 건물 앞 국숫집이 정말 맛있어요.",
+                "de": "Ja, das Nudellokal vor dem Gebäude ist richtig gut.",
+                "en": "Yes, the noodle place in front of the building is really good."
+              }
+            },
+            {
+              "id": "eoyo",
+              "text": {
+                "ko": "오늘은 국수 먹어요!",
+                "de": "Heute essen wir Nudeln!",
+                "en": "Let’s have noodles today!"
+              },
+              "effect": {
+                "ko": "해요체 ‘-어요’도 말투에 따라 ‘같이 하자’는 뜻이 돼요. 밝게 말하면 친근하고 신나 보여요. 다만 상대 뜻을 묻지 않아서 조금 밀어붙이는 느낌도 있어요.",
+                "de": "Auch das normale „-어요“ kann je nach Tonfall „Lass uns…“ bedeuten. Fröhlich gesagt wirkt es herzlich und begeistert. Weil du nicht nachfragst, kann es aber etwas bestimmend klingen.",
+                "en": "The plain “-어요” form can also mean “let’s” depending on your tone. Said brightly it sounds warm and excited. Because you do not ask, it can also feel a bit pushy."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "오, 좋아요. 근처에 맛있는 데 있어요?",
+                "de": "Oh, gern. Gibt es hier in der Nähe was Gutes?",
+                "en": "Oh, sounds good. Is there a good place nearby?"
+              },
+              "followUp": {
+                "ko": "네, 건물 앞 국숫집이 정말 맛있어요.",
+                "de": "Ja, das Nudellokal vor dem Gebäude ist richtig gut.",
+                "en": "Yes, the noodle place in front of the building is really good."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "register_apologize_bump",
+      "revision": 1,
+      "level": "a2",
+      "topic": "apologize",
+      "title": {
+        "ko": "미안해요, 죄송해요, 죄송합니다",
+        "de": "Sich bei Fremden entschuldigen",
+        "en": "Apologizing to strangers"
+      },
+      "sourcePhraseIds": [],
+      "base": {
+        "characterId": "student",
+        "context": {
+          "ko": "붐비는 지하철에서 내리다가 가방으로 또래 대학생을 쳤어요.",
+          "de": "Beim Aussteigen aus der vollen U-Bahn hast du einen Studenten in deinem Alter mit der Tasche angestoßen.",
+          "en": "Getting off a crowded subway, you bumped a student about your age with your bag."
+        },
+        "prompt": {
+          "ko": "아, 깜짝이야.",
+          "de": "Oh, hab ich mich erschrocken.",
+          "en": "Oh, that made me jump."
+        }
+      },
+      "transfer": {
+        "characterId": "resident",
+        "context": {
+          "ko": "동네 병원 대기실이에요. 자리를 찾다가 나이 지긋한 어르신의 발을 밟았어요. 정중하게 사과하세요.",
+          "de": "Du bist im Wartezimmer einer Hausarztpraxis. Auf der Suche nach einem Platz trittst du einem älteren Herrn auf den Fuß. Entschuldige dich respektvoll.",
+          "en": "You are in the waiting room of a local clinic. Looking for a seat, you step on an older man’s foot. Apologize respectfully."
+        },
+        "prompt": {
+          "ko": "아이고.",
+          "de": "Autsch.",
+          "en": "Ouch."
+        },
+        "requiredIntentId": "polite"
+      },
+      "intents": [
+        {
+          "id": "light",
+          "label": {
+            "ko": "짧게 사과하기",
+            "de": "Dich kurz entschuldigen",
+            "en": "Apologize briefly"
+          },
+          "expressions": [
+            {
+              "id": "mianhaeyo",
+              "text": {
+                "ko": "아, 미안해요!",
+                "de": "Oh, sorry!",
+                "en": "Oh, sorry!"
+              },
+              "effect": {
+                "ko": "‘미안해요’도 존댓말이지만, 보통 또래나 나보다 어린 사람에게 써요. 비슷한 나이의 학생에게는 자연스러워요. 어르신께 쓰면 가볍게 들려서 실례가 될 수 있어요.",
+                "de": "„미안해요“ ist zwar höflich, aber man sagt es eher zu Gleichaltrigen oder Jüngeren. Bei einem Studenten in deinem Alter passt es. Bei älteren Menschen klingt es zu leicht und kann unhöflich wirken.",
+                "en": "“미안해요” is polite, but people mostly use it with peers or younger people. With a student your age it is natural. With an older person it sounds too light and can come across as rude."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 네. 괜찮아요.",
+                "de": "Ach, schon gut.",
+                "en": "Oh, it’s fine."
+              },
+              "followUp": {
+                "ko": "다행이에요. 조심할게요.",
+                "de": "Zum Glück. Ich passe auf.",
+                "en": "Good. I’ll be careful."
+              }
+            },
+            {
+              "id": "mianok",
+              "text": {
+                "ko": "앗, 미안해요. 괜찮아요?",
+                "de": "Oh, sorry. Alles okay?",
+                "en": "Oops, sorry. Are you okay?"
+              },
+              "effect": {
+                "ko": "사과하고 바로 상대가 괜찮은지 물어요. 짧지만 마음 쓰는 게 느껴져요. 역시 또래에게 잘 어울리는 말투예요.",
+                "de": "Du entschuldigst dich und fragst gleich, ob alles in Ordnung ist. Kurz, aber aufmerksam. Auch das passt am besten zu Gleichaltrigen.",
+                "en": "You apologize and immediately ask if they are okay. Short but caring. This tone also fits peers best."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 네. 괜찮아요.",
+                "de": "Ach, schon gut.",
+                "en": "Oh, it’s fine."
+              },
+              "followUp": {
+                "ko": "다행이에요. 조심할게요.",
+                "de": "Zum Glück. Ich passe auf.",
+                "en": "Good. I’ll be careful."
+              }
+            }
+          ]
+        },
+        {
+          "id": "polite",
+          "label": {
+            "ko": "정중하게 사과하기",
+            "de": "Dich respektvoll entschuldigen",
+            "en": "Apologize respectfully"
+          },
+          "expressions": [
+            {
+              "id": "joesonghamnida",
+              "text": {
+                "ko": "죄송합니다. 괜찮으세요?",
+                "de": "Entschuldigung. Ist alles in Ordnung?",
+                "en": "I’m sorry. Are you all right?"
+              },
+              "effect": {
+                "ko": "‘죄송합니다’는 가장 정중한 사과예요. 어르신, 손님, 처음 보는 어른에게 써요. ‘괜찮으세요?’로 상대를 높여서 물으니까 더 예의 바르게 들려요.",
+                "de": "„죄송합니다“ ist die respektvollste Entschuldigung. Man sagt sie zu älteren Menschen, Kunden und Erwachsenen, die man nicht kennt. Mit „괜찮으세요?“ fragst du respektvoll nach, das wirkt noch höflicher.",
+                "en": "“죄송합니다” is the most respectful apology. Use it with older people, customers and adults you do not know. Asking “괜찮으세요?” with the honorific makes it even more polite."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "괜찮아요, 괜찮아요.",
+                "de": "Schon gut, schon gut.",
+                "en": "It’s all right, it’s all right."
+              },
+              "followUp": {
+                "ko": "정말 죄송합니다. 조심하겠습니다.",
+                "de": "Es tut mir wirklich leid. Ich passe besser auf.",
+                "en": "I’m really sorry. I’ll be more careful."
+              }
+            },
+            {
+              "id": "joesonghaeyo",
+              "text": {
+                "ko": "아이고, 정말 죄송해요. 안 다치셨어요?",
+                "de": "Oh je, das tut mir wirklich leid. Haben Sie sich wehgetan?",
+                "en": "Oh dear, I’m so sorry. Are you hurt?"
+              },
+              "effect": {
+                "ko": "‘죄송해요’는 ‘죄송합니다’보다 조금 부드러워요. 어르신께 써도 충분히 공손하고, 걱정하는 마음이 더 따뜻하게 전해져요.",
+                "de": "„죄송해요“ ist etwas weicher als „죄송합니다“. Auch älteren Menschen gegenüber ist es höflich genug, und deine Sorge kommt wärmer an.",
+                "en": "“죄송해요” is a little softer than “죄송합니다.” It is still polite enough for an older person, and your concern comes across more warmly."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "괜찮아요, 괜찮아요.",
+                "de": "Schon gut, schon gut.",
+                "en": "It’s all right, it’s all right."
+              },
+              "followUp": {
+                "ko": "정말 죄송합니다. 조심하겠습니다.",
+                "de": "Es tut mir wirklich leid. Ich passe besser auf.",
+                "en": "I’m really sorry. I’ll be more careful."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "register_report_peer",
+      "revision": 1,
+      "level": "b1",
+      "topic": "report",
+      "title": {
+        "ko": "동기에게 반말, 회의에서는 존댓말",
+        "de": "Mit derselben Kollegin: privat locker, im Meeting höflich",
+        "en": "Same colleague: casual in private, polite in the meeting"
+      },
+      "sourcePhraseIds": [],
+      "base": {
+        "characterId": "maya",
+        "context": {
+          "ko": "마야는 같이 입사한 동기예요. 둘이 있을 때는 말을 놓았어요. 회사 메신저로 1:1 대화를 하고 있어요.",
+          "de": "Maya hat gleichzeitig mit dir in der Firma angefangen. Unter vier Augen duzt ihr euch. Ihr schreibt im Firmenmessenger.",
+          "en": "Maya joined the company at the same time as you. When it is just the two of you, you speak casually. You are chatting one to one on the company messenger."
+        },
+        "prompt": {
+          "ko": "기획안 보냈어?",
+          "de": "Hast du das Konzept geschickt?",
+          "en": "Did you send the proposal?"
+        }
+      },
+      "transfer": {
+        "characterId": "maya",
+        "context": {
+          "ko": "팀 회의 중이에요. 팀장님과 다른 팀원들도 있어요. 마야가 모두 앞에서 같은 걸 물어요. 친한 동기지만 회의 자리에 맞게 대답하세요.",
+          "de": "Ihr seid im Teammeeting. Der Teamleiter und andere Kollegen sind dabei. Maya fragt dasselbe vor allen. Ihr seid befreundet, aber antworte so, wie es zum Meeting passt.",
+          "en": "You are in a team meeting. Your team lead and other teammates are there. Maya asks the same question in front of everyone. You are close, but answer in a way that suits the meeting."
+        },
+        "prompt": {
+          "ko": "기획안은 보냈어요?",
+          "de": "Haben Sie das Konzept geschickt?",
+          "en": "Did you send the proposal?"
+        },
+        "requiredIntentId": "polite",
+        "acceptedExpressionIds": [
+          "emailformal",
+          "sharedformal"
+        ]
+      },
+      "intents": [
+        {
+          "id": "casual",
+          "label": {
+            "ko": "편하게 말하기 (반말)",
+            "de": "Locker antworten",
+            "en": "Answer casually"
+          },
+          "expressions": [
+            {
+              "id": "sent",
+              "text": {
+                "ko": "응, 아까 보냈어.",
+                "de": "Ja, vorhin geschickt.",
+                "en": "Yeah, I sent it earlier."
+              },
+              "effect": {
+                "ko": "말을 놓은 동기에게 둘이 있을 때 쓰는 말이에요. 짧고 편해서 친한 느낌이 나요. 회의처럼 다른 사람이 있는 자리에서 쓰면 사적인 사이가 드러나서 조금 프로답지 않아 보여요.",
+                "de": "So redet man mit einer befreundeten Kollegin, wenn ihr unter euch seid. Kurz und entspannt, das klingt vertraut. Im Meeting vor anderen wirkt es zu privat und etwas unprofessionell.",
+                "en": "This is how you talk to a close coworker when it is just the two of you. Short and relaxed, it sounds friendly. In a meeting in front of others, it reveals a private relationship and can look unprofessional."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "오케이, 지금 열어 볼게.",
+                "de": "Okay, ich mach’s gleich auf.",
+                "en": "Okay, I’ll open it now."
+              },
+              "followUp": {
+                "ko": "응, 이상한 데 있으면 말해 줘.",
+                "de": "Ja, sag Bescheid, wenn dir was auffällt.",
+                "en": "Yeah, tell me if anything looks off."
+              }
+            },
+            {
+              "id": "justsent",
+              "text": {
+                "ko": "어, 방금 보냈어. 메일 확인해 봐.",
+                "de": "Ja, gerade eben. Schau mal in deine Mails.",
+                "en": "Yep, just sent it. Check your email."
+              },
+              "effect": {
+                "ko": "‘확인해 봐’처럼 가볍게 부탁까지 해요. 친한 사이라서 명령처럼 들리지 않고 자연스러워요.",
+                "de": "Mit „확인해 봐“ bittest du ganz nebenbei um etwas. Unter Freunden klingt das nicht nach Befehl, sondern ganz normal.",
+                "en": "With “확인해 봐” you casually ask her to do something. Between friends it does not sound like an order, just natural."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "오케이, 지금 열어 볼게.",
+                "de": "Okay, ich mach’s gleich auf.",
+                "en": "Okay, I’ll open it now."
+              },
+              "followUp": {
+                "ko": "응, 이상한 데 있으면 말해 줘.",
+                "de": "Ja, sag Bescheid, wenn dir was auffällt.",
+                "en": "Yeah, tell me if anything looks off."
+              }
+            }
+          ]
+        },
+        {
+          "id": "polite",
+          "label": {
+            "ko": "회의에서 공손하게 말하기 (해요체)",
+            "de": "Im Meeting höflich antworten",
+            "en": "Answer politely in the meeting"
+          },
+          "expressions": [
+            {
+              "id": "sentyo",
+              "text": {
+                "ko": "네, 아까 보냈어요.",
+                "de": "Ja, vorhin.",
+                "en": "Yes, I sent it earlier."
+              },
+              "effect": {
+                "ko": "평소에 반말하는 동기라도 회의에서는 ‘마야 씨’, ‘-어요’로 바꾸는 경우가 많아요. 다른 사람들 앞에서 서로를 존중한다는 신호예요. 회의에서 가장 자연스러운 말투예요.",
+                "de": "Auch mit einer Kollegin, die man sonst duzt, wechselt man im Meeting oft zu „마야 씨“ und „-어요“. Das zeigt vor den anderen gegenseitigen Respekt. Im Meeting ist das der natürlichste Ton.",
+                "en": "Even with a coworker you normally speak casually to, people often switch to “마야 씨” and “-어요” in meetings. It signals mutual respect in front of others. It is the most natural tone for a meeting."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네, 확인해 볼게요.",
+                "de": "Gut, ich sehe es mir an.",
+                "en": "Okay, I’ll take a look."
+              },
+              "followUp": {
+                "ko": "네, 수정할 부분 있으면 말씀해 주세요.",
+                "de": "Gern, sagen Sie Bescheid, wenn etwas geändert werden soll.",
+                "en": "Sure, let me know if anything needs changing."
+              }
+            },
+            {
+              "id": "emailyo",
+              "text": {
+                "ko": "네, 방금 메일로 보냈어요.",
+                "de": "Ja, gerade per Mail.",
+                "en": "Yes, I just emailed it."
+              },
+              "effect": {
+                "ko": "‘메일로’처럼 어떻게 보냈는지 덧붙이면 다른 사람들도 바로 찾을 수 있어요. 공손하지만 딱딱하지 않아서 회의에서 쓰기 좋아요.",
+                "de": "Wenn du sagst, wie du es geschickt hast, finden es alle sofort. Höflich, aber nicht steif, also gut fürs Meeting.",
+                "en": "Adding how you sent it, like “메일로,” helps everyone find it right away. Polite without being stiff, it works well in a meeting."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네, 확인해 볼게요.",
+                "de": "Gut, ich sehe es mir an.",
+                "en": "Okay, I’ll take a look."
+              },
+              "followUp": {
+                "ko": "네, 수정할 부분 있으면 말씀해 주세요.",
+                "de": "Gern, sagen Sie Bescheid, wenn etwas geändert werden soll.",
+                "en": "Sure, let me know if anything needs changing."
+              }
+            }
+          ]
+        },
+        {
+          "id": "formal",
+          "label": {
+            "ko": "모두에게 보고하기 (합쇼체)",
+            "de": "Allen förmlich berichten",
+            "en": "Report formally to everyone"
+          },
+          "expressions": [
+            {
+              "id": "emailformal",
+              "text": {
+                "ko": "네, 오전에 메일로 보냈습니다.",
+                "de": "Ja, ich habe es heute Vormittag per Mail geschickt.",
+                "en": "Yes, I emailed it this morning."
+              },
+              "effect": {
+                "ko": "‘-습니다’는 팀장님이나 회의 전체를 향해 보고할 때 잘 어울려요. 깔끔하고 믿음직하게 들려요. 둘만의 메신저에서 동기에게 쓰면 장난처럼 들리거나 거리를 두는 느낌이 나요.",
+                "de": "„-습니다“ passt, wenn du dem Teamleiter oder der ganzen Runde berichtest. Es klingt sauber und verlässlich. Im privaten Chat mit einer befreundeten Kollegin wirkt es dagegen scherzhaft oder distanziert.",
+                "en": "“-습니다” suits reporting to your team lead or the whole meeting. It sounds clean and reliable. In a private chat with a friend at work, it sounds like a joke or feels distant."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네, 회의 끝나고 검토하겠습니다.",
+                "de": "Gut, ich sehe es mir nach dem Meeting an.",
+                "en": "All right, I’ll review it after the meeting."
+              },
+              "followUp": {
+                "ko": "네, 의견 주시면 바로 반영하겠습니다.",
+                "de": "Gern, ich arbeite Anmerkungen sofort ein.",
+                "en": "Sure, I’ll work in any feedback right away."
+              }
+            },
+            {
+              "id": "sharedformal",
+              "text": {
+                "ko": "네, 기획안은 오전에 팀 메일로 공유했습니다.",
+                "de": "Ja, das Konzept habe ich heute Vormittag über den Teamverteiler geteilt.",
+                "en": "Yes, I shared the proposal via the team mailing list this morning."
+              },
+              "effect": {
+                "ko": "무엇을, 언제, 어디로 보냈는지 한 문장에 정리했어요. 공식 보고에 딱 맞는 말이에요. 회사에서는 ‘공유했습니다’라는 말을 정말 자주 써요.",
+                "de": "Was, wann und wohin: alles in einem Satz. Genau richtig für einen offiziellen Bericht. „공유했습니다“ hört man in Firmen ständig.",
+                "en": "What, when and where, all in one sentence. Just right for a formal report. You hear “공유했습니다” constantly in Korean offices."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네, 회의 끝나고 검토하겠습니다.",
+                "de": "Gut, ich sehe es mir nach dem Meeting an.",
+                "en": "All right, I’ll review it after the meeting."
+              },
+              "followUp": {
+                "ko": "네, 의견 주시면 바로 반영하겠습니다.",
+                "de": "Gern, ich arbeite Anmerkungen sofort ein.",
+                "en": "Sure, I’ll work in any feedback right away."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "register_reassure_friend",
+      "revision": 1,
+      "level": "b1",
+      "topic": "reassure",
+      "title": {
+        "ko": "괜찮아, 됐어, 괜찮아요",
+        "de": "Schon gut, lass mal, ist okay: was bei Freunden ankommt",
+        "en": "“It’s fine” to a friend: what really lands"
+      },
+      "sourcePhraseIds": [],
+      "base": {
+        "characterId": "christian",
+        "context": {
+          "ko": "크리스티안은 친한 친구예요. 오늘 저녁에 만나기로 했는데 메시지가 왔어요.",
+          "de": "Christian ist ein guter Freund. Ihr wolltet euch heute Abend treffen, da kommt eine Nachricht.",
+          "en": "Christian is a close friend. You were going to meet this evening when a message arrives."
+        },
+        "prompt": {
+          "ko": "미안, 갑자기 과제가 생겨서 오늘 못 갈 것 같아.",
+          "de": "Sorry, mir ist plötzlich eine Aufgabe dazwischengekommen. Ich schaffe es heute wohl nicht.",
+          "en": "Sorry, an assignment came up out of nowhere. I don’t think I can make it today."
+        }
+      },
+      "transfer": {
+        "characterId": "maya",
+        "context": {
+          "ko": "친한 친구 마야가 셋이 있는 단톡방에 메시지를 남겼어요. 마야가 많이 미안해하고 있어요. 서운한 티를 내지 않고 괜찮다고 해 주세요.",
+          "de": "Deine gute Freundin Maya schreibt in euren Gruppenchat zu dritt. Es tut ihr sehr leid. Sag ihr, dass es okay ist, ohne enttäuscht zu klingen.",
+          "en": "Your close friend Maya has posted in your three person group chat. She feels really bad. Tell her it is fine without sounding hurt."
+        },
+        "prompt": {
+          "ko": "미안, 갑자기 야근이 생겨서 오늘 못 갈 것 같아.",
+          "de": "Sorry, ich muss plötzlich Überstunden machen. Ich schaffe es heute wohl nicht.",
+          "en": "Sorry, I suddenly have to work late. I don’t think I can make it today."
+        },
+        "requiredIntentId": "warm"
+      },
+      "intents": [
+        {
+          "id": "warm",
+          "label": {
+            "ko": "따뜻하게 괜찮다고 하기",
+            "de": "Herzlich sagen, dass es okay ist",
+            "en": "Say it’s fine warmly"
+          },
+          "expressions": [
+            {
+              "id": "nextime",
+              "text": {
+                "ko": "괜찮아, 다음에 보면 되지.",
+                "de": "Kein Ding, dann sehen wir uns eben ein andermal.",
+                "en": "No worries, we can just meet another time."
+              },
+              "effect": {
+                "ko": "‘-면 되지’는 ‘그렇게 하면 아무 문제 없어’라는 느낌이에요. 친구의 미안함을 가볍게 덜어 주고, 다음 만남도 기대하게 해요.",
+                "de": "„-면 되지“ heißt so viel wie „Dann machen wir es eben so, kein Problem“. Das nimmt deinem Gegenüber die Schuldgefühle und klingt nach Vorfreude aufs nächste Mal.",
+                "en": "“-면 되지” means something like “then we will just do that, no problem.” It takes the weight off your friend and sounds like you are looking forward to next time."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "진짜 미안해. 다음엔 내가 맛있는 거 살게.",
+                "de": "Tut mir echt leid. Nächstes Mal lade ich dich zum Essen ein.",
+                "en": "I’m really sorry. Next time I’ll treat you to something nice."
+              },
+              "followUp": {
+                "ko": "좋아, 그럼 다음 주에 보자.",
+                "de": "Gut, dann sehen wir uns nächste Woche.",
+                "en": "Deal, let’s meet next week then."
+              }
+            },
+            {
+              "id": "dontworry",
+              "text": {
+                "ko": "응, 괜찮아. 신경 쓰지 마.",
+                "de": "Ja, alles gut. Mach dir keinen Kopf.",
+                "en": "Yeah, it’s fine. Don’t worry about it."
+              },
+              "effect": {
+                "ko": "‘신경 쓰지 마’를 붙이면 진심으로 괜찮다는 게 확실하게 전해져요. 친한 친구 사이에서 가장 편하게 쓰는 위로예요.",
+                "de": "Mit „신경 쓰지 마“ ist klar, dass du es ehrlich meinst. Unter guten Freunden ist das die entspannteste Art, jemanden zu beruhigen.",
+                "en": "Adding “신경 쓰지 마” makes it clear you really mean it. Among close friends, it is the most relaxed way to reassure someone."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "진짜 미안해. 다음엔 내가 맛있는 거 살게.",
+                "de": "Tut mir echt leid. Nächstes Mal lade ich dich zum Essen ein.",
+                "en": "I’m really sorry. Next time I’ll treat you to something nice."
+              },
+              "followUp": {
+                "ko": "좋아, 그럼 다음 주에 보자.",
+                "de": "Gut, dann sehen wir uns nächste Woche.",
+                "en": "Deal, let’s meet next week then."
+              }
+            }
+          ]
+        },
+        {
+          "id": "short",
+          "label": {
+            "ko": "짧게만 대답하기",
+            "de": "Nur kurz antworten",
+            "en": "Just answer briefly"
+          },
+          "expressions": [
+            {
+              "id": "dwaesseo",
+              "text": {
+                "ko": "됐어.",
+                "de": "Lass gut sein.",
+                "en": "Forget it."
+              },
+              "effect": {
+                "ko": "‘됐어’는 짧게 툭 던지면 ‘그만 얘기해’처럼 차갑게 들려서 서운함이 묻어나요. 웃으면서 ‘됐어, 됐어’ 하고 두 번 말하면 오히려 ‘신경 쓰지 마’라는 따뜻한 뜻이 돼요. 메시지에서는 표정이 안 보이니까 특히 조심하세요.",
+                "de": "Kurz hingeworfen klingt „됐어“ wie „Hör auf damit“ und wirkt kühl und gekränkt. Lachend und doppelt gesagt, „됐어, 됐어“, bedeutet es dagegen herzlich „Mach dir nichts draus“. In Nachrichten sieht man kein Gesicht, also Vorsicht.",
+                "en": "Tossed out on its own, “됐어” sounds like “drop it,” cold and a bit hurt. Said twice with a laugh, “됐어, 됐어,” it turns into a warm “don’t worry about it.” In a text no one sees your face, so be careful."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "어… 혹시 화났어?",
+                "de": "Äh… bist du sauer?",
+                "en": "Uh… are you mad?"
+              },
+              "followUp": {
+                "ko": "아니야, 진짜 괜찮아. 다음에 보자.",
+                "de": "Nein, wirklich alles gut. Bis zum nächsten Mal.",
+                "en": "No, it’s honestly fine. See you next time."
+              }
+            },
+            {
+              "id": "gwaenchanayo",
+              "text": {
+                "ko": "괜찮아요.",
+                "de": "Ist schon okay.",
+                "en": "That’s quite all right."
+              },
+              "effect": {
+                "ko": "평소에 반말하는 친구에게 갑자기 존댓말을 쓰면 거리를 두는 느낌이에요. 그래서 친구는 ‘나한테 삐졌나?’ 하고 걱정할 수 있어요. 일부러 장난칠 때가 아니면 친구에게는 ‘괜찮아’가 자연스러워요.",
+                "de": "Wenn du mit Freunden plötzlich höflich sprichst, wirkt das distanziert. Dein Gegenüber fragt sich dann vielleicht, ob du eingeschnappt bist. Außer im Scherz ist „괜찮아“ unter Freunden die natürliche Wahl.",
+                "en": "Suddenly switching to polite speech with a friend you normally talk casually to feels distant. They may wonder whether you are upset with them. Unless you are joking, “괜찮아” is the natural choice with friends."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "어… 혹시 화났어?",
+                "de": "Äh… bist du sauer?",
+                "en": "Uh… are you mad?"
+              },
+              "followUp": {
+                "ko": "아니야, 진짜 괜찮아. 다음에 보자.",
+                "de": "Nein, wirklich alles gut. Bis zum nächsten Mal.",
+                "en": "No, it’s honestly fine. See you next time."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "register_suggest_idea",
+      "revision": 1,
+      "level": "b2",
+      "topic": "suggest",
+      "title": {
+        "ko": "할까요? 하면 어때요? 하면 어떨까요?",
+        "de": "Vorschläge machen: von locker bis vorsichtig",
+        "en": "Making suggestions: from easygoing to careful"
+      },
+      "sourcePhraseIds": [],
+      "base": {
+        "characterId": "coworker",
+        "context": {
+          "ko": "마케팅팀 동료와 둘이 신제품 홍보 아이디어를 편하게 이야기하고 있어요. 서로 존댓말을 써요.",
+          "de": "Du sprichst mit einer Kollegin aus dem Marketing entspannt über Ideen für die Produktwerbung. Ihr siezt euch.",
+          "en": "You and a marketing coworker are casually brainstorming ideas to promote a new product. You use polite Korean with each other."
+        },
+        "prompt": {
+          "ko": "신제품 홍보, 뭐 좋은 생각 있어요?",
+          "de": "Haben Sie eine gute Idee für die Werbung zum neuen Produkt?",
+          "en": "Any good ideas for promoting the new product?"
+        }
+      },
+      "transfer": {
+        "characterId": "manager",
+        "context": {
+          "ko": "정식 기획 회의예요. 팀장님이 이미 TV 광고 안을 냈고, 다른 팀 사람들도 있어요. 팀장님 안과 다른 의견을 조심스럽게 꺼내 보세요.",
+          "de": "Es ist ein offizielles Planungsmeeting. Dein Teamleiter hat schon einen Fernsehspot vorgeschlagen, und Leute aus anderen Teams sind dabei. Bring vorsichtig eine andere Idee ein.",
+          "en": "It is a formal planning meeting. Your team lead has already proposed a TV ad, and people from other teams are present. Carefully bring up a different idea."
+        },
+        "prompt": {
+          "ko": "혹시 다른 의견 있어요?",
+          "de": "Gibt es vielleicht andere Meinungen?",
+          "en": "Does anyone have a different view?"
+        },
+        "requiredIntentId": "careful",
+        "acceptedExpressionIds": [
+          "reasonformal"
+        ]
+      },
+      "intents": [
+        {
+          "id": "light",
+          "label": {
+            "ko": "가볍게 제안하기",
+            "de": "Locker vorschlagen",
+            "en": "Suggest casually"
+          },
+          "expressions": [
+            {
+              "id": "kkayo",
+              "text": {
+                "ko": "숏폼 영상으로 먼저 반응을 볼까요?",
+                "de": "Sollen wir erst mal mit Kurzvideos testen, wie es ankommt?",
+                "en": "Shall we test the response with short videos first?"
+              },
+              "effect": {
+                "ko": "‘-을까요?’는 ‘같이 해 봐요’라는 가벼운 제안이에요. 편한 동료끼리 아이디어를 주고받을 때 딱 좋아요. 윗사람 의견과 다른 말을 할 때는 조금 가볍게 들릴 수 있어요.",
+                "de": "„-을까요?“ ist ein lockerer Vorschlag im Sinne von „Lass es uns versuchen“. Perfekt, wenn Kollegen frei Ideen austauschen. Widersprichst du damit einer vorgesetzten Person, kann es etwas leichtfertig klingen.",
+                "en": "“-을까요?” is an easygoing “let’s try it” suggestion. Perfect when coworkers are tossing around ideas. When you are disagreeing with someone senior, it can sound a bit offhand."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "좋네요. 한번 해 봐요.",
+                "de": "Gute Idee. Probieren wir’s.",
+                "en": "Nice. Let’s give it a try."
+              },
+              "followUp": {
+                "ko": "그럼 제가 시안을 만들어 볼게요.",
+                "de": "Dann mache ich einen ersten Entwurf.",
+                "en": "Then I’ll put together a first draft."
+              }
+            },
+            {
+              "id": "eottaeyo",
+              "text": {
+                "ko": "숏폼 영상으로 먼저 반응을 보면 어때요?",
+                "de": "Wie wäre es, wenn wir erst mal mit Kurzvideos testen?",
+                "en": "How about testing the response with short videos first?"
+              },
+              "effect": {
+                "ko": "‘-으면 어때요?’는 내 생각을 분명히 내놓으면서 상대 의견을 물어요. 동료 사이에서 자연스럽고, 자신감 있게 들려요.",
+                "de": "„-으면 어때요?“ bringt deine Idee klar auf den Tisch und fragt zugleich nach der Meinung der anderen. Unter Kollegen klingt das natürlich und selbstbewusst.",
+                "en": "“-으면 어때요?” puts your idea clearly on the table while asking for the other person’s view. Between coworkers it sounds natural and confident."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "좋네요. 한번 해 봐요.",
+                "de": "Gute Idee. Probieren wir’s.",
+                "en": "Nice. Let’s give it a try."
+              },
+              "followUp": {
+                "ko": "그럼 제가 시안을 만들어 볼게요.",
+                "de": "Dann mache ich einen ersten Entwurf.",
+                "en": "Then I’ll put together a first draft."
+              }
+            }
+          ]
+        },
+        {
+          "id": "careful",
+          "label": {
+            "ko": "조심스럽게 제안하기",
+            "de": "Vorsichtig vorschlagen",
+            "en": "Suggest carefully"
+          },
+          "expressions": [
+            {
+              "id": "eotteolkkayo",
+              "text": {
+                "ko": "숏폼 영상으로 먼저 반응을 보면 어떨까요?",
+                "de": "Was halten Sie davon, wenn wir erst mal mit Kurzvideos testen?",
+                "en": "What would you think of testing the response with short videos first?"
+              },
+              "effect": {
+                "ko": "‘어때요?’ 대신 ‘어떨까요?’를 쓰면 ‘제 생각인데 어떻게 보세요?’ 하고 한 발 물러서는 느낌이 나요. 윗사람이 있는 회의에서 다른 의견을 낼 때 부드럽고 공손하게 들려요.",
+                "de": "„어떨까요?“ statt „어때요?“ tritt einen Schritt zurück, etwa „Nur ein Gedanke, was meinen Sie?“. Wenn du im Meeting mit Vorgesetzten widersprichst, klingt das weich und respektvoll.",
+                "en": "Using “어떨까요?” instead of “어때요?” takes a step back, like “just a thought, what do you think?” When you disagree in a meeting with seniors, it sounds soft and respectful."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "음, 괜찮은 생각이네요. 이유를 좀 더 들어 볼까요?",
+                "de": "Hm, keine schlechte Idee. Erzählen Sie mehr, warum?",
+                "en": "Hm, not a bad idea. Can you tell us more about why?"
+              },
+              "followUp": {
+                "ko": "요즘 고객들이 광고보다 짧은 영상을 먼저 찾아보거든요.",
+                "de": "Kunden schauen sich heute eher kurze Videos an als Werbespots.",
+                "en": "These days customers look for short videos before they look at ads."
+              }
+            },
+            {
+              "id": "neungeon",
+              "text": {
+                "ko": "숏폼 영상으로 먼저 반응을 살펴보는 건 어떨까요?",
+                "de": "Wäre es eine Möglichkeit, zunächst mit Kurzvideos die Resonanz zu prüfen?",
+                "en": "Might it be worth checking the response with short videos first?"
+              },
+              "effect": {
+                "ko": "‘-는 건 어떨까요?’는 내 의견을 하나의 선택지처럼 내놓아요. 가장 조심스럽고 정중하게 들려서, 상대 안을 정면으로 반대하는 느낌을 줄여 줘요. 친한 동료끼리 쓰면 좀 거리감이 느껴질 수 있어요.",
+                "de": "„-는 건 어떨까요?“ stellt deine Idee als eine Option unter mehreren hin. Das ist die vorsichtigste und höflichste Variante und wirkt nicht wie offener Widerspruch. Unter vertrauten Kollegen kann es etwas distanziert klingen.",
+                "en": "“-는 건 어떨까요?” presents your idea as one option among others. It is the most careful and polite version and does not feel like direct opposition. Among close coworkers it can feel a bit distant."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "음, 괜찮은 생각이네요. 이유를 좀 더 들어 볼까요?",
+                "de": "Hm, keine schlechte Idee. Erzählen Sie mehr, warum?",
+                "en": "Hm, not a bad idea. Can you tell us more about why?"
+              },
+              "followUp": {
+                "ko": "요즘 고객들이 광고보다 짧은 영상을 먼저 찾아보거든요.",
+                "de": "Kunden schauen sich heute eher kurze Videos an als Werbespots.",
+                "en": "These days customers look for short videos before they look at ads."
+              }
+            }
+          ]
+        },
+        {
+          "id": "reason",
+          "label": {
+            "ko": "근거와 함께 제안하기",
+            "de": "Mit Begründung vorschlagen",
+            "en": "Suggest with a reason"
+          },
+          "expressions": [
+            {
+              "id": "reasonyo",
+              "text": {
+                "ko": "요즘은 숏폼 반응이 빠르니까, 거기서 먼저 시작하는 게 좋을 것 같아요.",
+                "de": "Kurzvideos bekommen gerade schnell Resonanz, also sollten wir vielleicht dort anfangen.",
+                "en": "Short videos get quick responses these days, so it might be good to start there."
+              },
+              "effect": {
+                "ko": "‘-는 게 좋을 것 같아요’는 ‘제 생각엔’ 하고 의견을 부드럽게 말하는 방법이에요. 이유를 먼저 말해서 설득력이 있어요. 동료 사이나 편한 회의에 잘 맞아요.",
+                "de": "„-는 게 좋을 것 같아요“ ist eine weiche Art zu sagen „Ich finde“. Weil du zuerst den Grund nennst, überzeugt es. Passt gut unter Kollegen oder in entspannten Runden.",
+                "en": "“-는 게 좋을 것 같아요” is a soft way of saying “I think.” Giving the reason first makes it persuasive. It suits coworkers and relaxed meetings."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "그렇네요. 예산은 얼마나 필요할까요?",
+                "de": "Stimmt. Wie viel Budget bräuchten wir?",
+                "en": "That makes sense. How much budget would we need?"
+              },
+              "followUp": {
+                "ko": "큰 예산은 필요 없을 것 같아요. 다음 주까지 정리해 볼게요.",
+                "de": "Wohl kein großes Budget. Ich stelle es bis nächste Woche zusammen.",
+                "en": "Probably not a big budget. I’ll put it together by next week."
+              }
+            },
+            {
+              "id": "reasonformal",
+              "text": {
+                "ko": "제 생각에는 숏폼으로 먼저 반응을 보고 나서 광고를 정하는 게 좋을 것 같습니다.",
+                "de": "Meiner Meinung nach wäre es gut, erst mit Kurzvideos die Resonanz zu prüfen und dann über die Werbung zu entscheiden.",
+                "en": "In my view, it would be good to test the response with short videos first and then decide on the ad."
+              },
+              "effect": {
+                "ko": "‘제 생각에는’으로 개인 의견이라는 걸 밝히고, ‘-습니다’로 마무리해서 회의에 어울리게 정중해요. 팀장님 안을 부정하지 않고 순서를 바꾸자는 제안이라 받아들이기 쉬워요.",
+                "de": "Mit „제 생각에는“ machst du klar, dass es deine Meinung ist, und mit „-습니다“ bleibt es meetingtauglich förmlich. Du lehnst den Plan des Teamleiters nicht ab, sondern schlägst nur eine andere Reihenfolge vor. Das ist leicht anzunehmen.",
+                "en": "“제 생각에는” marks it as your personal view, and “-습니다” keeps it suitably formal for a meeting. You are not rejecting your team lead’s plan, just suggesting a different order, which makes it easy to accept."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "그렇네요. 예산은 얼마나 필요할까요?",
+                "de": "Stimmt. Wie viel Budget bräuchten wir?",
+                "en": "That makes sense. How much budget would we need?"
+              },
+              "followUp": {
+                "ko": "큰 예산은 필요 없을 것 같아요. 다음 주까지 정리해 볼게요.",
+                "de": "Wohl kein großes Budget. Ich stelle es bis nächste Woche zusammen.",
+                "en": "Probably not a big budget. I’ll put it together by next week."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "register_refuse_invite",
+      "revision": 1,
+      "level": "b2",
+      "topic": "refuse",
+      "title": {
+        "ko": "돌려 말하는 거절",
+        "de": "Absagen, ohne zu verletzen",
+        "en": "Saying no without stepping on toes"
+      },
+      "sourcePhraseIds": [],
+      "base": {
+        "characterId": "andrea",
+        "context": {
+          "ko": "안드레아는 등산 모임에서 알게 된 지인이에요. 서로 존댓말을 써요. 이번 주말에는 이미 다른 약속이 있어요.",
+          "de": "Andrea kennst du aus einer Wandergruppe. Ihr siezt euch. Dieses Wochenende hast du schon etwas vor.",
+          "en": "Andrea is someone you know from a hiking group. You use polite Korean with each other. You already have other plans this weekend."
+        },
+        "prompt": {
+          "ko": "이번 주 토요일에 같이 등산 가실래요?",
+          "de": "Kommen Sie am Samstag mit wandern?",
+          "en": "Would you like to go hiking with us this Saturday?"
+        }
+      },
+      "transfer": {
+        "characterId": "manager",
+        "context": {
+          "ko": "새로 온 팀장님이 처음으로 회식을 잡았어요. 금요일에는 가족 일정이 있어요. 거절만 하기는 미안하니, 다음을 약속하면서 거절하세요.",
+          "de": "Dein neuer Teamleiter hat zum ersten Mal ein Teamessen angesetzt. Am Freitag hast du einen Familientermin. Nur abzusagen wäre unangenehm, also sag ab und versprich, nächstes Mal dabei zu sein.",
+          "en": "Your new team lead has organized the first team dinner. You have a family commitment on Friday. Just saying no feels rude, so decline and promise to come next time."
+        },
+        "prompt": {
+          "ko": "이번 주 금요일 회식, 올 수 있어요?",
+          "de": "Können Sie am Freitag zum Teamessen kommen?",
+          "en": "Can you make the team dinner this Friday?"
+        },
+        "requiredIntentId": "alt"
+      },
+      "intents": [
+        {
+          "id": "soft",
+          "label": {
+            "ko": "돌려서 거절하기",
+            "de": "Indirekt absagen",
+            "en": "Decline indirectly"
+          },
+          "expressions": [
+            {
+              "id": "geotgatayo",
+              "text": {
+                "ko": "이번 주는 좀 어려울 것 같아요.",
+                "de": "Diese Woche wird es leider schwierig.",
+                "en": "This week might be a bit difficult."
+              },
+              "effect": {
+                "ko": "‘안 돼요’ 대신 ‘어려울 것 같아요’라고 하면 거절이 훨씬 부드러워져요. 한국어에서 가장 흔한 거절 방식이에요. 이유를 말하지 않아도 되지만, 너무 자주 쓰면 핑계처럼 들릴 수 있어요.",
+                "de": "„어려울 것 같아요“ statt „안 돼요“ macht die Absage viel weicher. So sagt man auf Koreanisch am häufigsten Nein. Einen Grund brauchst du nicht, aber zu oft benutzt klingt es nach Ausrede.",
+                "en": "Saying “어려울 것 같아요” instead of “안 돼요” makes the refusal much softer. It is the most common way to say no in Korean. You do not have to give a reason, but if you use it too often it can sound like an excuse."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 그래요? 알겠어요.",
+                "de": "Ach so? Alles klar.",
+                "en": "Oh, really? Okay."
+              },
+              "followUp": {
+                "ko": "다음에 또 불러 주세요.",
+                "de": "Fragen Sie mich gern wieder.",
+                "en": "Please ask me again next time."
+              }
+            },
+            {
+              "id": "seonyak",
+              "text": {
+                "ko": "아, 이번 주는 선약이 있어서요.",
+                "de": "Ach, diese Woche bin ich schon verabredet.",
+                "en": "Ah, I already have plans this week."
+              },
+              "effect": {
+                "ko": "‘-어서요’로 이유만 말하고 문장을 끝내면 ‘그래서 못 가요’라는 말을 굳이 안 해도 돼요. 여운을 남기는 부드러운 거절이에요.",
+                "de": "Wenn du mit „-어서요“ nur den Grund nennst, musst du „deshalb kann ich nicht“ gar nicht mehr aussprechen. Eine sanfte Absage, die offen ausklingt.",
+                "en": "Ending with “-어서요” after the reason means you never have to actually say “so I can’t come.” It is a gentle refusal that trails off politely."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 그래요? 알겠어요.",
+                "de": "Ach so? Alles klar.",
+                "en": "Oh, really? Okay."
+              },
+              "followUp": {
+                "ko": "다음에 또 불러 주세요.",
+                "de": "Fragen Sie mich gern wieder.",
+                "en": "Please ask me again next time."
+              }
+            }
+          ]
+        },
+        {
+          "id": "formal",
+          "label": {
+            "ko": "격식 있게 거절하기",
+            "de": "Förmlich absagen",
+            "en": "Decline formally"
+          },
+          "expressions": [
+            {
+              "id": "eoryeopgetseumnida",
+              "text": {
+                "ko": "죄송하지만 이번에는 함께하기 어렵겠습니다.",
+                "de": "Es tut mir leid, aber diesmal kann ich leider nicht dabei sein.",
+                "en": "I’m sorry, but I won’t be able to join this time."
+              },
+              "effect": {
+                "ko": "‘-겠습니다’는 회사 메일이나 공식적인 자리에 잘 어울리는 정중한 거절이에요. 깔끔하지만, 등산 모임처럼 편한 자리에서 쓰면 너무 딱딱해서 거리감이 느껴질 수 있어요.",
+                "de": "„-겠습니다“ ist eine höfliche Absage, wie sie in Firmenmails oder offiziellen Situationen passt. Sie ist klar, wirkt aber in lockerer Runde wie einer Wandergruppe zu steif und distanziert.",
+                "en": "“-겠습니다” is a polite refusal that fits company emails and formal settings. It is clean, but in a relaxed setting like a hiking group it can feel stiff and distant."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네, 알겠습니다.",
+                "de": "Gut, verstanden.",
+                "en": "All right, understood."
+              },
+              "followUp": {
+                "ko": "네, 다음 기회에 꼭 함께하겠습니다.",
+                "de": "Beim nächsten Mal bin ich auf jeden Fall dabei.",
+                "en": "Next time I’ll definitely join."
+              }
+            },
+            {
+              "id": "malsseum",
+              "text": {
+                "ko": "말씀은 감사하지만, 이번에는 어려울 것 같습니다.",
+                "de": "Danke für die Einladung, aber diesmal wird es leider nicht gehen.",
+                "en": "Thank you for asking, but I don’t think I can make it this time."
+              },
+              "effect": {
+                "ko": "‘말씀은 감사하지만’으로 먼저 초대에 고마움을 표해요. 윗사람의 제안을 거절할 때 예의 있게 들려요.",
+                "de": "Mit „말씀은 감사하지만“ bedankst du dich zuerst für die Einladung. Wenn du einer vorgesetzten Person absagst, klingt das respektvoll.",
+                "en": "“말씀은 감사하지만” thanks the person for the invitation first. When you turn down someone senior, it sounds respectful."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네, 알겠습니다.",
+                "de": "Gut, verstanden.",
+                "en": "All right, understood."
+              },
+              "followUp": {
+                "ko": "네, 다음 기회에 꼭 함께하겠습니다.",
+                "de": "Beim nächsten Mal bin ich auf jeden Fall dabei.",
+                "en": "Next time I’ll definitely join."
+              }
+            }
+          ]
+        },
+        {
+          "id": "alt",
+          "label": {
+            "ko": "다음을 약속하며 거절하기",
+            "de": "Absagen und ein nächstes Mal versprechen",
+            "en": "Decline and promise next time"
+          },
+          "expressions": [
+            {
+              "id": "nexttime",
+              "text": {
+                "ko": "이번 주는 어렵지만, 다음에는 꼭 갈게요.",
+                "de": "Diese Woche klappt es nicht, aber nächstes Mal komme ich bestimmt.",
+                "en": "This week won’t work, but I’ll definitely come next time."
+              },
+              "effect": {
+                "ko": "거절하면서 바로 다음을 약속해서 관계를 챙기는 말이에요. 새로 온 팀장님처럼 앞으로 계속 볼 사람에게 특히 좋아요. ‘-ㄹ게요’로 내 의지를 보여 줘요.",
+                "de": "Du sagst ab und versprichst gleich das nächste Mal. So pflegst du die Beziehung, besonders bei Menschen wie einem neuen Teamleiter, die du noch oft sehen wirst. Mit „-ㄹ게요“ zeigst du, dass du es ernst meinst.",
+                "en": "You decline and immediately promise next time, which takes care of the relationship. It is especially good with people you will see a lot, like a new team lead. “-ㄹ게요” shows you mean it."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "좋아요. 다음엔 꼭 같이 가요.",
+                "de": "Gut. Nächstes Mal dann aber wirklich.",
+                "en": "Okay. Next time for sure."
+              },
+              "followUp": {
+                "ko": "네, 그때는 꼭 갈게요.",
+                "de": "Ja, dann komme ich ganz sicher.",
+                "en": "Yes, I’ll definitely come then."
+              }
+            },
+            {
+              "id": "asswiwoyo",
+              "text": {
+                "ko": "이번엔 못 가서 아쉬워요. 다음번엔 꼭 불러 주세요.",
+                "de": "Schade, dass ich diesmal nicht kann. Fragen Sie mich nächstes Mal bitte unbedingt.",
+                "en": "Too bad I can’t make it this time. Please be sure to ask me next time."
+              },
+              "effect": {
+                "ko": "‘아쉬워요’로 가고 싶은 마음을 먼저 보여 줘요. ‘꼭 불러 주세요’까지 하면 거절이 아니라 ‘다음엔 함께하고 싶다’는 말로 들려요.",
+                "de": "Mit „아쉬워요“ zeigst du zuerst, dass du gern gekommen wärst. Mit „꼭 불러 주세요“ klingt es nicht mehr nach Absage, sondern nach „Ich will nächstes Mal dabei sein“.",
+                "en": "“아쉬워요” first shows that you would like to come. Adding “꼭 불러 주세요” makes it sound less like a refusal and more like “I want to be there next time.”"
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "좋아요. 다음엔 꼭 같이 가요.",
+                "de": "Gut. Nächstes Mal dann aber wirklich.",
+                "en": "Okay. Next time for sure."
+              },
+              "followUp": {
+                "ko": "네, 그때는 꼭 갈게요.",
+                "de": "Ja, dann komme ich ganz sicher.",
+                "en": "Yes, I’ll definitely come then."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "register_request_reschedule",
+      "revision": 1,
+      "level": "c1",
+      "topic": "request",
+      "title": {
+        "ko": "주세요부터 주시면 감사하겠습니다까지",
+        "de": "Bitten: von direkt bis sehr förmlich",
+        "en": "Requests: from direct to very formal"
+      },
+      "sourcePhraseIds": [],
+      "base": {
+        "characterId": "professor",
+        "context": {
+          "ko": "지도 교수님 연구실 앞이에요. 이번 주 목요일에 면담이 잡혀 있는데, 학회 준비 때문에 다음 주로 미루고 싶어요. 교수님과는 자주 뵙는 사이예요.",
+          "de": "Du stehst vor dem Büro deiner Betreuerin. Diesen Donnerstag habt ihr einen Termin, aber wegen einer Konferenzvorbereitung möchtest du ihn auf nächste Woche verschieben. Ihr seht euch regelmäßig.",
+          "en": "You are outside your supervisor’s office. You have a meeting this Thursday but want to move it to next week because of conference preparations. You see her regularly."
+        },
+        "prompt": {
+          "ko": "무슨 일로 왔어요?",
+          "de": "Was führt Sie zu mir?",
+          "en": "What brings you here?"
+        }
+      },
+      "transfer": {
+        "characterId": "interviewer",
+        "context": {
+          "ko": "목요일 면접이 다른 회사 면접과 겹쳤어요. 채용 담당자에게 처음 전화해서 일정 변경을 부탁해요. 큰 부탁이니 가장 격식 있게 요청하세요.",
+          "de": "Dein Vorstellungsgespräch am Donnerstag überschneidet sich mit einem anderen. Du rufst die Personalverantwortliche zum ersten Mal an und bittest um einen neuen Termin. Das ist eine große Bitte, also formuliere sie so förmlich wie möglich.",
+          "en": "Your Thursday interview clashes with one at another company. You call the recruiter for the first time to ask for a new time. It is a big favour, so make the request as formal as possible."
+        },
+        "prompt": {
+          "ko": "네, 인사팀입니다. 무엇을 도와드릴까요?",
+          "de": "Personalabteilung, guten Tag. Wie kann ich Ihnen helfen?",
+          "en": "HR, hello. How can I help you?"
+        },
+        "requiredIntentId": "formal",
+        "acceptedExpressionIds": [
+          "permission"
+        ]
+      },
+      "intents": [
+        {
+          "id": "direct",
+          "label": {
+            "ko": "직접 부탁하기",
+            "de": "Direkt bitten",
+            "en": "Ask directly"
+          },
+          "expressions": [
+            {
+              "id": "juseyo",
+              "text": {
+                "ko": "일정을 다음 주로 바꿔 주세요.",
+                "de": "Bitte verschieben Sie den Termin auf nächste Woche.",
+                "en": "Please move the appointment to next week."
+              },
+              "effect": {
+                "ko": "‘주세요’는 공손한 말이지만 사실상 요청이 아니라 지시에 가까워요. 카페 주문에는 괜찮아도, 교수님이나 채용 담당자처럼 내 부탁을 들어줄 의무가 없는 사람에게는 무례하게 들려요.",
+                "de": "„주세요“ ist zwar höflich, kommt aber eher einer Anweisung als einer Bitte gleich. Beim Bestellen im Café ist das in Ordnung, aber bei einer Professorin oder Personalerin, die dir keinen Gefallen schuldet, klingt es unhöflich.",
+                "en": "“주세요” is polite in form, but it is closer to an instruction than a request. Fine for ordering coffee, but rude to a professor or recruiter who has no obligation to help you."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "음, 갑자기 무슨 일 있어요?",
+                "de": "Hm, ist etwas passiert?",
+                "en": "Hm, did something come up?"
+              },
+              "followUp": {
+                "ko": "갑자기 일정이 겹쳐서요. 죄송합니다.",
+                "de": "Mir ist kurzfristig etwas dazwischengekommen. Entschuldigung.",
+                "en": "Something suddenly clashed. I’m sorry."
+              }
+            },
+            {
+              "id": "jusigesseoyo",
+              "text": {
+                "ko": "일정을 다음 주로 바꿔 주시겠어요?",
+                "de": "Würden Sie den Termin auf nächste Woche verschieben?",
+                "en": "Would you move the appointment to next week?"
+              },
+              "effect": {
+                "ko": "‘주시겠어요?’는 상대의 뜻을 묻는 공손한 말이에요. 그래도 ‘당연히 해 주실 거죠?’ 하는 느낌이 조금 남아 있어서, 일정을 바꿔 달라는 큰 부탁에는 아직 부족해요.",
+                "de": "„주시겠어요?“ fragt höflich nach der Bereitschaft. Es schwingt aber noch ein „Das machen Sie doch, oder?“ mit, für eine große Bitte wie eine Terminverschiebung ist das noch zu wenig.",
+                "en": "“주시겠어요?” politely asks about willingness. But a hint of “you will do it, won’t you?” remains, so it falls short for a big favour like rescheduling."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "음, 갑자기 무슨 일 있어요?",
+                "de": "Hm, ist etwas passiert?",
+                "en": "Hm, did something come up?"
+              },
+              "followUp": {
+                "ko": "갑자기 일정이 겹쳐서요. 죄송합니다.",
+                "de": "Mir ist kurzfristig etwas dazwischengekommen. Entschuldigung.",
+                "en": "Something suddenly clashed. I’m sorry."
+              }
+            }
+          ]
+        },
+        {
+          "id": "careful",
+          "label": {
+            "ko": "조심스럽게 부탁하기",
+            "de": "Vorsichtig bitten",
+            "en": "Ask carefully"
+          },
+          "expressions": [
+            {
+              "id": "suisseulkkayo",
+              "text": {
+                "ko": "혹시 일정을 다음 주로 바꿔 주실 수 있을까요?",
+                "de": "Wäre es vielleicht möglich, den Termin auf nächste Woche zu verschieben?",
+                "en": "Would it be possible to move the appointment to next week?"
+              },
+              "effect": {
+                "ko": "‘-실 수 있을까요?’는 해 줄 수 있는지 가능성을 물어서, 상대가 거절할 여지를 남겨요. ‘혹시’까지 붙이면 훨씬 조심스러워져요. 교수님께 대면으로 부탁할 때 가장 자연스러운 말이에요.",
+                "de": "„-실 수 있을까요?“ fragt, ob es überhaupt möglich ist, und lässt Raum für ein Nein. Mit „혹시“ wird es noch vorsichtiger. Wenn du deine Professorin persönlich fragst, ist das die natürlichste Form.",
+                "en": "“-실 수 있을까요?” asks whether it is possible at all, leaving room to say no. Adding “혹시” makes it even more careful. It is the most natural way to ask your professor in person."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네, 조정해 볼게요. 언제가 괜찮으세요?",
+                "de": "Gut, ich schaue, was geht. Wann passt es Ihnen?",
+                "en": "All right, I’ll see what I can do. When would suit you?"
+              },
+              "followUp": {
+                "ko": "다음 주 화요일 오후는 어떠세요?",
+                "de": "Wie wäre nächster Dienstagnachmittag?",
+                "en": "How about next Tuesday afternoon?"
+              }
+            },
+            {
+              "id": "permission",
+              "text": {
+                "ko": "죄송하지만, 일정 조정을 부탁드려도 될까요?",
+                "de": "Entschuldigen Sie, dürfte ich Sie um eine Terminänderung bitten?",
+                "en": "I’m sorry, but may I ask you to reschedule?"
+              },
+              "effect": {
+                "ko": "‘부탁드려도 될까요?’는 부탁하는 것 자체에 허락을 구하는 말이라 가장 조심스럽고 겸손하게 들려요. 처음 연락하는 사람이나 부담스러운 부탁을 할 때 잘 어울려요.",
+                "de": "„부탁드려도 될까요?“ bittet um Erlaubnis, überhaupt bitten zu dürfen, und klingt dadurch besonders vorsichtig und bescheiden. Passt gut bei Erstkontakt oder wenn die Bitte unangenehm groß ist.",
+                "en": "“부탁드려도 될까요?” asks permission to even make the request, so it sounds the most careful and humble. It fits first contact or a request that feels like a big ask."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네, 조정해 볼게요. 언제가 괜찮으세요?",
+                "de": "Gut, ich schaue, was geht. Wann passt es Ihnen?",
+                "en": "All right, I’ll see what I can do. When would suit you?"
+              },
+              "followUp": {
+                "ko": "다음 주 화요일 오후는 어떠세요?",
+                "de": "Wie wäre nächster Dienstagnachmittag?",
+                "en": "How about next Tuesday afternoon?"
+              }
+            }
+          ]
+        },
+        {
+          "id": "formal",
+          "label": {
+            "ko": "격식 있게 요청하기",
+            "de": "Förmlich ersuchen",
+            "en": "Make a formal request"
+          },
+          "expressions": [
+            {
+              "id": "gamsahagetseumnida",
+              "text": {
+                "ko": "번거로우시겠지만, 일정을 다음 주로 조정해 주시면 감사하겠습니다.",
+                "de": "Ich weiß, es macht Umstände, aber ich wäre Ihnen dankbar, wenn wir den Termin auf nächste Woche verlegen könnten.",
+                "en": "I realize it’s an inconvenience, but I would be grateful if we could move the appointment to next week."
+              },
+              "effect": {
+                "ko": "‘번거로우시겠지만’으로 상대의 수고를 먼저 인정하고, ‘-주시면 감사하겠습니다’로 부탁을 감사 인사처럼 바꿔요. 채용 담당자와의 전화나 이메일처럼 공식적인 자리에 딱 맞아요. 자주 뵙는 교수님께 대면으로 하면 조금 딱딱할 수 있어요.",
+                "de": "Mit „번거로우시겠지만“ erkennst du zuerst die Mühe an, und „-주시면 감사하겠습니다“ verwandelt die Bitte in einen Dank. Genau richtig für ein Telefonat oder eine Mail mit der Personalabteilung. Bei einer Professorin, die du oft siehst, wirkt es persönlich etwas steif.",
+                "en": "“번거로우시겠지만” first acknowledges the trouble, and “-주시면 감사하겠습니다” turns the request into a thank you. Perfect for a call or email with a recruiter. In person with a professor you see often, it can feel a bit stiff."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네, 알겠습니다. 가능한 날짜를 확인해 볼게요.",
+                "de": "Verstanden. Ich prüfe, welche Termine möglich sind.",
+                "en": "Understood. I’ll check which dates are possible."
+              },
+              "followUp": {
+                "ko": "감사합니다. 번거롭게 해 드려 죄송합니다.",
+                "de": "Vielen Dank. Entschuldigen Sie die Umstände.",
+                "en": "Thank you. I’m sorry for the trouble."
+              }
+            },
+            {
+              "id": "syeosseumyeon",
+              "text": {
+                "ko": "가능하시다면 다음 주로 옮겨 주셨으면 합니다. 어려우시면 편하게 말씀해 주세요.",
+                "de": "Wenn es möglich ist, würde ich den Termin gern auf nächste Woche verlegen. Sagen Sie mir aber ruhig, falls das schwierig ist.",
+                "en": "If possible, I would like to move it to next week. Please don’t hesitate to tell me if that’s difficult."
+              },
+              "effect": {
+                "ko": "‘-셨으면 합니다’는 바람을 조심스럽게 밝히는 격식체예요. ‘어려우시면 편하게 말씀해 주세요’로 거절해도 괜찮다는 길을 열어 두니까, 공식적이면서도 배려가 느껴져요.",
+                "de": "„-셨으면 합니다“ äußert einen Wunsch vorsichtig und förmlich. Mit „어려우시면 편하게 말씀해 주세요“ gibst du ausdrücklich die Möglichkeit abzulehnen. Das ist förmlich und trotzdem rücksichtsvoll.",
+                "en": "“-셨으면 합니다” states a wish carefully and formally. “어려우시면 편하게 말씀해 주세요” openly makes it okay to say no, so it feels formal yet considerate."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네, 알겠습니다. 가능한 날짜를 확인해 볼게요.",
+                "de": "Verstanden. Ich prüfe, welche Termine möglich sind.",
+                "en": "Understood. I’ll check which dates are possible."
+              },
+              "followUp": {
+                "ko": "감사합니다. 번거롭게 해 드려 죄송합니다.",
+                "de": "Vielen Dank. Entschuldigen Sie die Umstände.",
+                "en": "Thank you. I’m sorry for the trouble."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "register_apologize_error",
+      "revision": 1,
+      "level": "c1",
+      "topic": "apologize",
+      "title": {
+        "ko": "죄송해요, 죄송합니다, 사과드립니다",
+        "de": "Einen Fehler eingestehen: vom Kollegen bis zum Kunden",
+        "en": "Owning a mistake: from colleague to client"
+      },
+      "sourcePhraseIds": [],
+      "base": {
+        "characterId": "andrea",
+        "context": {
+          "ko": "안드레아는 다른 팀 팀장이에요. 회사 메신저로 내가 보낸 보고서에서 틀린 숫자를 찾아 알려 줬어요.",
+          "de": "Andrea leitet ein anderes Team. Im Firmenmessenger weist sie dich auf eine falsche Zahl in deinem Bericht hin.",
+          "en": "Andrea leads another team. On the company messenger, she points out a wrong figure in your report."
+        },
+        "prompt": {
+          "ko": "보고서에 숫자가 하나 틀렸던데요.",
+          "de": "In Ihrem Bericht ist eine Zahl falsch.",
+          "en": "One of the figures in your report seems to be wrong."
+        }
+      },
+      "transfer": {
+        "characterId": "customer",
+        "context": {
+          "ko": "거래처 담당자가 전화했어요. 내가 보낸 견적서 금액이 잘못됐대요. 회사를 대표해서 공식적으로 사과하세요.",
+          "de": "Ein Ansprechpartner beim Kunden ruft an. Der Betrag in deinem Angebot ist falsch. Entschuldige dich offiziell im Namen der Firma.",
+          "en": "A contact at a client company calls. The amount in the quote you sent is wrong. Apologize formally on behalf of your company."
+        },
+        "prompt": {
+          "ko": "보내 주신 견적서 금액이 저희가 받은 것과 다릅니다.",
+          "de": "Der Betrag in Ihrem Angebot stimmt nicht mit unseren Unterlagen überein.",
+          "en": "The amount on the quote you sent doesn’t match what we were given."
+        },
+        "requiredIntentId": "formal"
+      },
+      "intents": [
+        {
+          "id": "own",
+          "label": {
+            "ko": "바로 인정하고 사과하기",
+            "de": "Sofort zugeben und dich entschuldigen",
+            "en": "Admit it right away and apologize"
+          },
+          "expressions": [
+            {
+              "id": "nochyeonne",
+              "text": {
+                "ko": "아, 제가 놓쳤네요. 죄송해요.",
+                "de": "Oh, das habe ich übersehen. Entschuldigung.",
+                "en": "Oh, I missed that. Sorry."
+              },
+              "effect": {
+                "ko": "‘놓쳤네요’로 내 실수를 바로 인정하고 ‘죄송해요’로 부드럽게 사과해요. 다른 팀이라도 평소에 자주 연락하는 사이라면 이 정도가 자연스러워요. 실수가 크면 조금 가볍게 들릴 수 있어요.",
+                "de": "Mit „놓쳤네요“ gibst du den Fehler sofort zu, mit „죄송해요“ entschuldigst du dich freundlich. Bei jemandem aus einem anderen Team, mit dem du oft zu tun hast, passt das. Bei einem größeren Fehler kann es zu leicht klingen.",
+                "en": "“놓쳤네요” owns the mistake right away, and “죄송해요” apologizes in a soft way. With someone from another team you work with often, this is natural. For a bigger mistake it can sound a bit light."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네, 수정해서 다시 보내 주세요.",
+                "de": "Gut, schicken Sie ihn bitte korrigiert noch einmal.",
+                "en": "Okay, please fix it and send it again."
+              },
+              "followUp": {
+                "ko": "네, 오늘 안에 다시 보내 드리겠습니다.",
+                "de": "Ja, ich schicke ihn heute noch einmal.",
+                "en": "Yes, I’ll send it again today."
+              }
+            },
+            {
+              "id": "hwagin",
+              "text": {
+                "ko": "죄송합니다. 제가 확인을 제대로 못 했습니다.",
+                "de": "Entschuldigung. Ich habe nicht sorgfältig genug geprüft.",
+                "en": "I apologize. I didn’t check it properly."
+              },
+              "effect": {
+                "ko": "‘죄송합니다’와 ‘못 했습니다’로 끝까지 합쇼체를 쓰면 더 진지하게 들려요. 직급이 높은 사람에게 사과할 때 잘 맞아요. 원인을 내 쪽에 두니까 책임감 있어 보여요.",
+                "de": "Mit „죄송합니다“ und „못 했습니다“ bleibst du durchgehend förmlich, das wirkt ernsthafter. Gut, wenn du dich bei jemandem in höherer Position entschuldigst. Du suchst die Ursache bei dir, das wirkt verantwortungsvoll.",
+                "en": "Staying formal throughout with “죄송합니다” and “못 했습니다” sounds more serious. It fits an apology to someone senior. Placing the cause on yourself comes across as responsible."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네, 수정해서 다시 보내 주세요.",
+                "de": "Gut, schicken Sie ihn bitte korrigiert noch einmal.",
+                "en": "Okay, please fix it and send it again."
+              },
+              "followUp": {
+                "ko": "네, 오늘 안에 다시 보내 드리겠습니다.",
+                "de": "Ja, ich schicke ihn heute noch einmal.",
+                "en": "Yes, I’ll send it again today."
+              }
+            }
+          ]
+        },
+        {
+          "id": "formal",
+          "label": {
+            "ko": "공식적으로 사과하기",
+            "de": "Offiziell um Entschuldigung bitten",
+            "en": "Apologize formally"
+          },
+          "expressions": [
+            {
+              "id": "honran",
+              "text": {
+                "ko": "혼란을 드려 죄송합니다. 바로 수정해서 다시 보내 드리겠습니다.",
+                "de": "Entschuldigen Sie die Verwirrung. Ich korrigiere es sofort und schicke es Ihnen erneut.",
+                "en": "I apologize for the confusion. I’ll correct it right away and send it again."
+              },
+              "effect": {
+                "ko": "‘혼란을 드려’처럼 상대가 겪은 불편을 먼저 말하고, 바로 해결 방법을 약속해요. 고객이나 거래처에 사과할 때 기본이 되는 말이에요. 회사를 대표하는 말투라 믿음을 줘요.",
+                "de": "Mit „혼란을 드려“ nennst du zuerst die Unannehmlichkeit für die andere Seite und versprichst sofort eine Lösung. Das ist die Standardentschuldigung gegenüber Kunden. Der Ton spricht für die Firma und schafft Vertrauen.",
+                "en": "“혼란을 드려” names the inconvenience first, then you promise a fix right away. This is the standard apology to clients. It speaks for the company and builds trust."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네, 수정본 받으면 다시 확인하겠습니다.",
+                "de": "Gut, ich prüfe die korrigierte Fassung, sobald sie da ist.",
+                "en": "All right, I’ll check again once I get the corrected version."
+              },
+              "followUp": {
+                "ko": "네, 다시 한번 죄송합니다.",
+                "de": "Ja, nochmals Entschuldigung.",
+                "en": "Yes, my apologies again."
+              }
+            },
+            {
+              "id": "chago",
+              "text": {
+                "ko": "착오가 있었던 점 사과드립니다. 수정본은 오늘 중으로 보내 드리겠습니다.",
+                "de": "Bitte entschuldigen Sie den Fehler. Die korrigierte Fassung erhalten Sie noch heute.",
+                "en": "Please accept our apologies for the error. You will receive the corrected version today."
+              },
+              "effect": {
+                "ko": "‘사과드립니다’는 ‘죄송합니다’보다 한층 더 공식적이에요. ‘착오’라는 말로 실수를 정중하게 표현하고, ‘오늘 중으로’라는 기한까지 줘서 책임감이 느껴져요. 메일이나 공식 통화에 어울리고, 동료에게 쓰면 너무 무겁게 들려요.",
+                "de": "„사과드립니다“ ist noch eine Stufe förmlicher als „죄송합니다“. „착오“ benennt den Fehler höflich, und „오늘 중으로“ setzt eine Frist, das wirkt verantwortungsvoll. Passt zu Mails und offiziellen Telefonaten, unter Kollegen klingt es zu schwer.",
+                "en": "“사과드립니다” is a notch more formal than “죄송합니다.” “착오” names the error politely, and “오늘 중으로” sets a deadline, which feels responsible. It suits emails and formal calls; with coworkers it sounds too heavy."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네, 수정본 받으면 다시 확인하겠습니다.",
+                "de": "Gut, ich prüfe die korrigierte Fassung, sobald sie da ist.",
+                "en": "All right, I’ll check again once I get the corrected version."
+              },
+              "followUp": {
+                "ko": "네, 다시 한번 죄송합니다.",
+                "de": "Ja, nochmals Entschuldigung.",
+                "en": "Yes, my apologies again."
+              }
+            }
+          ]
+        },
+        {
+          "id": "light",
+          "label": {
+            "ko": "사과 없이 해결만 말하기",
+            "de": "Nur die Lösung nennen, ohne Entschuldigung",
+            "en": "Just mention the fix, no apology"
+          },
+          "expressions": [
+            {
+              "id": "gochilgeyo",
+              "text": {
+                "ko": "앗, 그러네요. 바로 고칠게요.",
+                "de": "Oh, stimmt. Ich korrigiere es gleich.",
+                "en": "Oops, you’re right. I’ll fix it right away."
+              },
+              "effect": {
+                "ko": "빨리 고치겠다는 건 좋지만 사과가 빠져 있어요. 친한 동료 사이의 작은 실수라면 괜찮지만, 다른 팀 팀장님이나 고객에게는 실수를 가볍게 넘기는 것처럼 들려요.",
+                "de": "Dass du es schnell korrigierst, ist gut, aber die Entschuldigung fehlt. Unter vertrauten Kollegen bei einem kleinen Fehler geht das, bei einer anderen Teamleiterin oder einem Kunden klingt es, als würdest du den Fehler kleinreden.",
+                "en": "Fixing it fast is good, but the apology is missing. Between close coworkers for a small slip it is fine, but with another team’s lead or a client it sounds like you are brushing the mistake off."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네… 다음부터는 한 번 더 확인해 주세요.",
+                "de": "Hm… prüfen Sie bitte künftig noch einmal nach.",
+                "en": "Hm… please double check next time."
+              },
+              "followUp": {
+                "ko": "네, 죄송합니다. 앞으로 더 꼼꼼히 보겠습니다.",
+                "de": "Ja, Entschuldigung. Ich passe künftig genauer auf.",
+                "en": "Yes, sorry. I’ll be more careful from now on."
+              }
+            },
+            {
+              "id": "silsu",
+              "text": {
+                "ko": "아, 실수했네요. 금방 수정할게요.",
+                "de": "Ach, da ist mir ein Fehler passiert. Ich ändere es schnell.",
+                "en": "Ah, my mistake. I’ll change it in a sec."
+              },
+              "effect": {
+                "ko": "‘실수했네요’로 인정은 하지만 남 얘기하듯 가볍게 들릴 수 있어요. 상대가 기분이 상했다면 ‘죄송해요’ 한마디가 꼭 필요해요.",
+                "de": "„실수했네요“ gibt den Fehler zwar zu, klingt aber leicht so, als ginge es um jemand anderen. Ist die andere Person verärgert, fehlt unbedingt ein „죄송해요“.",
+                "en": "“실수했네요” admits the mistake but can sound oddly detached, as if talking about someone else. If the other person is annoyed, a “죄송해요” is a must."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네… 다음부터는 한 번 더 확인해 주세요.",
+                "de": "Hm… prüfen Sie bitte künftig noch einmal nach.",
+                "en": "Hm… please double check next time."
+              },
+              "followUp": {
+                "ko": "네, 죄송합니다. 앞으로 더 꼼꼼히 보겠습니다.",
+                "de": "Ja, Entschuldigung. Ich passe künftig genauer auf.",
+                "en": "Yes, sorry. I’ll be more careful from now on."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "register_report_switch",
+      "revision": 1,
+      "level": "c2",
+      "topic": "report",
+      "title": {
+        "ko": "같은 소식, 세 가지 말투",
+        "de": "Eine Nachricht, drei Tonlagen",
+        "en": "One piece of news, three registers"
+      },
+      "sourcePhraseIds": [],
+      "base": {
+        "characterId": "maya",
+        "context": {
+          "ko": "마야는 같이 입사한 동기이고 둘이 있을 때는 말을 놓아요. 회의가 끝나고 탕비실에서 커피를 마시며 이야기해요. 출시 일정이 한 달 미뤄졌어요.",
+          "de": "Maya hat gleichzeitig mit dir angefangen, unter vier Augen duzt ihr euch. Nach dem Meeting redet ihr bei einem Kaffee in der Teeküche. Der Produktstart wurde um einen Monat verschoben.",
+          "en": "Maya joined the company with you, and you speak casually when it is just the two of you. After the meeting you chat over coffee in the break room. The launch has been pushed back a month."
+        },
+        "prompt": {
+          "ko": "아까 일정 얘기 뭐야? 진짜 밀린 거야?",
+          "de": "Was war das vorhin mit dem Zeitplan? Wird es echt verschoben?",
+          "en": "What was that about the schedule earlier? Is it really delayed?"
+        }
+      },
+      "transfer": {
+        "characterId": "maya",
+        "context": {
+          "ko": "오후에 거래처와 화상 회의가 있어요. 이번에는 마야가 진행을 맡았고, 거래처 사람들이 다 듣고 있어요. 같은 소식을 공식적으로 전하세요.",
+          "de": "Am Nachmittag gibt es eine Videokonferenz mit dem Kunden. Diesmal moderiert Maya, und alle beim Kunden hören zu. Überbringe dieselbe Nachricht offiziell.",
+          "en": "In the afternoon there is a video call with the client. This time Maya is chairing, and everyone at the client is listening. Deliver the same news formally."
+        },
+        "prompt": {
+          "ko": "출시 일정 관련해서 공유해 주실 내용 있으실까요?",
+          "de": "Gibt es zum Starttermin etwas, das Sie mit uns teilen möchten?",
+          "en": "Is there anything you would like to share regarding the launch schedule?"
+        },
+        "requiredIntentId": "public"
+      },
+      "intents": [
+        {
+          "id": "private",
+          "label": {
+            "ko": "동기에게 털어놓기 (반말)",
+            "de": "Der Kollegin offen erzählen",
+            "en": "Tell your friend at work frankly"
+          },
+          "expressions": [
+            {
+              "id": "milryeosseo",
+              "text": {
+                "ko": "응, 한 달 밀렸어. 위에서 그렇게 정해졌대.",
+                "de": "Ja, einen Monat später. Das wurde wohl von oben so entschieden.",
+                "en": "Yeah, pushed back a month. Apparently that came from upstairs."
+              },
+              "effect": {
+                "ko": "반말에 ‘-대’까지 써서 들은 이야기를 편하게 전해요. ‘위에서’는 ‘윗선에서’라는 뜻으로 회사에서 정말 자주 써요. 둘만 있을 때 쓰는 솔직하고 가까운 말투예요.",
+                "de": "Locker und mit „-대“ gibst du weiter, was du gehört hast. „위에서“ heißt hier „von der Führungsebene“ und fällt in Firmen ständig. Ein offener, vertrauter Ton nur für unter vier Augen.",
+                "en": "Casual speech plus “-대” passes on what you heard in a relaxed way. “위에서” means “from upper management” and is used all the time at work. It is a frank, close tone for when it is just the two of you."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "헐, 한 달이나? 그럼 우리 홍보 일정도 다 바꿔야겠네.",
+                "de": "Was, einen ganzen Monat? Dann müssen wir ja unseren ganzen Werbeplan umwerfen.",
+                "en": "Seriously, a whole month? Then we’ll have to redo our entire promo plan."
+              },
+              "followUp": {
+                "ko": "응, 오늘 오후에 같이 다시 짜 보자.",
+                "de": "Ja, lass ihn uns heute Nachmittag zusammen neu planen.",
+                "en": "Yeah, let’s rework it together this afternoon."
+              }
+            },
+            {
+              "id": "heotal",
+              "text": {
+                "ko": "한 달 미뤄졌어. 솔직히 좀 허탈하다.",
+                "de": "Um einen Monat verschoben. Ehrlich gesagt bin ich ziemlich ernüchtert.",
+                "en": "Delayed by a month. Honestly, I feel kind of deflated."
+              },
+              "effect": {
+                "ko": "‘허탈하다’처럼 감정까지 솔직하게 털어놓을 수 있는 건 친한 사이라서예요. 문장 끝 ‘-다’는 혼잣말처럼 마음을 드러내는 반말이에요. 공식 자리에서는 절대 안 쓰는 말투예요.",
+                "de": "Dass du Gefühle wie „허탈하다“ offen aussprichst, geht nur unter Vertrauten. Die Endung „-다“ klingt hier wie ein Gedanke laut ausgesprochen. In offiziellen Situationen ist dieser Ton tabu.",
+                "en": "Being able to share a feeling like “허탈하다” comes from being close. The “-다” ending here sounds like thinking out loud. It is a tone you would never use in a formal setting."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "헐, 한 달이나? 그럼 우리 홍보 일정도 다 바꿔야겠네.",
+                "de": "Was, einen ganzen Monat? Dann müssen wir ja unseren ganzen Werbeplan umwerfen.",
+                "en": "Seriously, a whole month? Then we’ll have to redo our entire promo plan."
+              },
+              "followUp": {
+                "ko": "응, 오늘 오후에 같이 다시 짜 보자.",
+                "de": "Ja, lass ihn uns heute Nachmittag zusammen neu planen.",
+                "en": "Yeah, let’s rework it together this afternoon."
+              }
+            }
+          ]
+        },
+        {
+          "id": "softpolite",
+          "label": {
+            "ko": "다른 팀 선배에게 부드럽게 전하기 (해요체)",
+            "de": "Einer Kollegin aus einem anderen Team höflich erzählen",
+            "en": "Tell a senior colleague from another team politely"
+          },
+          "expressions": [
+            {
+              "id": "mallige",
+              "text": {
+                "ko": "일정이 한 달 정도 밀리게 됐어요. 아직 최종 확정은 아니래요.",
+                "de": "Der Zeitplan verschiebt sich wohl um etwa einen Monat. Endgültig ist es aber noch nicht.",
+                "en": "The schedule is going to slip by about a month. Apparently it isn’t final yet."
+              },
+              "effect": {
+                "ko": "‘-게 됐어요’는 내 뜻이 아니라 상황 때문에 그렇게 됐다는 느낌을 줘요. 해요체라서 공손하지만 딱딱하지 않아서, 아직 말을 놓지 않은 다른 팀 선배에게 딱 맞아요.",
+                "de": "„-게 됐어요“ zeigt, dass es die Umstände so ergeben haben, nicht deine Entscheidung. Höflich, aber nicht steif, genau richtig für eine Kollegin aus einem anderen Team, mit der du noch nicht per Du bist.",
+                "en": "“-게 됐어요” suggests it happened because of circumstances, not your choice. Polite without being stiff, it is just right for a senior colleague from another team you have not switched to casual speech with."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 그래요? 확정되면 꼭 알려 주세요.",
+                "de": "Ach so? Sagen Sie mir bitte Bescheid, wenn es feststeht.",
+                "en": "Oh, really? Please let me know once it’s confirmed."
+              },
+              "followUp": {
+                "ko": "네, 정해지는 대로 바로 말씀드릴게요.",
+                "de": "Ja, sobald es feststeht, sage ich Ihnen Bescheid.",
+                "en": "Sure, I’ll let you know as soon as it’s settled."
+              }
+            },
+            {
+              "id": "neujeojil",
+              "text": {
+                "ko": "아무래도 출시가 한 달쯤 늦어질 것 같아요.",
+                "de": "Der Start wird sich wohl um rund einen Monat verzögern.",
+                "en": "It looks like the launch will probably be about a month late."
+              },
+              "effect": {
+                "ko": "‘아무래도 -것 같아요’로 확신을 낮춰서, 아직 정해지지 않은 소식을 조심스럽게 전해요. 듣는 사람이 놀라지 않게 완충해 주는 말투예요.",
+                "de": "Mit „아무래도 -것 같아요“ schwächst du die Gewissheit ab und überbringst eine noch offene Nachricht behutsam. Der Ton federt die Überraschung ab.",
+                "en": "“아무래도 -것 같아요” lowers your certainty, so you deliver news that is not settled yet with care. It cushions the surprise for the listener."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 그래요? 확정되면 꼭 알려 주세요.",
+                "de": "Ach so? Sagen Sie mir bitte Bescheid, wenn es feststeht.",
+                "en": "Oh, really? Please let me know once it’s confirmed."
+              },
+              "followUp": {
+                "ko": "네, 정해지는 대로 바로 말씀드릴게요.",
+                "de": "Ja, sobald es feststeht, sage ich Ihnen Bescheid.",
+                "en": "Sure, I’ll let you know as soon as it’s settled."
+              }
+            }
+          ]
+        },
+        {
+          "id": "public",
+          "label": {
+            "ko": "공식적으로 알리기 (합쇼체)",
+            "de": "Offiziell mitteilen",
+            "en": "Announce formally"
+          },
+          "expressions": [
+            {
+              "id": "yeongi",
+              "text": {
+                "ko": "출시 일정은 내부 검토 결과 한 달가량 연기되었습니다.",
+                "de": "Nach interner Prüfung wurde der Starttermin um etwa einen Monat verschoben.",
+                "en": "Following an internal review, the launch has been postponed by about a month."
+              },
+              "effect": {
+                "ko": "‘연기되었습니다’처럼 한자어와 피동형을 쓰면 개인 감정이 빠지고 공식 발표처럼 들려요. ‘내부 검토 결과’로 이유를 짧게 밝혀서 거래처가 불안해하지 않게 해요. 탕비실에서 동기에게 이렇게 말하면 연설처럼 어색해요.",
+                "de": "Sino-koreanische Wörter und Passiv wie „연기되었습니다“ nehmen persönliche Gefühle heraus und klingen wie eine offizielle Mitteilung. „내부 검토 결과“ nennt kurz den Grund, damit der Kunde nicht nervös wird. In der Teeküche zu einer Freundin wäre das so seltsam wie eine Rede.",
+                "en": "Sino-Korean words and the passive, as in “연기되었습니다,” remove personal feelings and sound like an official announcement. “내부 검토 결과” gives a brief reason so the client does not worry. Said to a friend in the break room, it would sound oddly like a speech."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네, 공유 감사합니다. 변경된 일정표는 참석자분들께 메일로 보내 주실 수 있을까요?",
+                "de": "Danke für die Information. Könnten Sie den geänderten Zeitplan allen Teilnehmenden per Mail schicken?",
+                "en": "Thank you for the update. Could you email the revised schedule to everyone on the call?"
+              },
+              "followUp": {
+                "ko": "네, 오늘 중으로 보내 드리겠습니다.",
+                "de": "Ja, Sie erhalten ihn noch heute.",
+                "en": "Yes, I’ll send it to you today."
+              }
+            },
+            {
+              "id": "jojeong",
+              "text": {
+                "ko": "일정이 한 달 정도 조정되었습니다. 세부 내용은 회의 후 메일로 공유드리겠습니다.",
+                "de": "Der Zeitplan wurde um rund einen Monat angepasst. Die Details schicke ich Ihnen nach dem Meeting per Mail.",
+                "en": "The schedule has been adjusted by about a month. I’ll share the details by email after the meeting."
+              },
+              "effect": {
+                "ko": "‘미뤄졌다’ 대신 ‘조정되었다’를 쓰면 같은 소식도 덜 부정적으로 들려요. 회사에서 자주 쓰는 완곡한 표현이에요. ‘공유드리겠습니다’로 다음 단계까지 약속해서 신뢰를 줘요.",
+                "de": "„조정되었다“ statt „미뤄졌다“ lässt dieselbe Nachricht weniger negativ klingen. Ein typischer beschönigender Ausdruck im Büro. Mit „공유드리겠습니다“ kündigst du gleich den nächsten Schritt an, das schafft Vertrauen.",
+                "en": "Saying “조정되었다” instead of “미뤄졌다” makes the same news sound less negative. It is a typical office euphemism. “공유드리겠습니다” commits to the next step, which builds trust."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "네, 공유 감사합니다. 변경된 일정표는 참석자분들께 메일로 보내 주실 수 있을까요?",
+                "de": "Danke für die Information. Könnten Sie den geänderten Zeitplan allen Teilnehmenden per Mail schicken?",
+                "en": "Thank you for the update. Could you email the revised schedule to everyone on the call?"
+              },
+              "followUp": {
+                "ko": "네, 오늘 중으로 보내 드리겠습니다.",
+                "de": "Ja, Sie erhalten ihn noch heute.",
+                "en": "Yes, I’ll send it to you today."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "register_refuse_offer",
+      "revision": 1,
+      "level": "c2",
+      "topic": "refuse",
+      "title": {
+        "ko": "마음은 굴뚝같지만",
+        "de": "Ich würde ja gern, aber…",
+        "en": "I’d love to, but…"
+      },
+      "sourcePhraseIds": [],
+      "base": {
+        "characterId": "hyuna",
+        "context": {
+          "ko": "현아는 대학원 선배예요. 선배는 나에게 반말을 하고, 나는 해요체를 써요. 다음 달 학회 발표를 맡아 달라고 해요. 이번 달은 논문 마감이 겹쳐 있어요.",
+          "de": "Hyuna ist eine ältere Kommilitonin an deinem Institut. Sie duzt dich, du sprichst sie höflich an. Sie bittet dich, nächsten Monat einen Konferenzvortrag zu übernehmen. Diesen Monat hast du aber eine Abgabefrist für deine Arbeit.",
+          "en": "Hyuna is a senior student in your graduate program. She speaks casually to you, and you use polite speech with her. She asks you to give a conference talk next month. This month, though, you have a thesis deadline."
+        },
+        "prompt": {
+          "ko": "다음 달 학회 발표, 네가 맡아 줄 수 있어?",
+          "de": "Kannst du nächsten Monat den Konferenzvortrag übernehmen?",
+          "en": "Could you take on the conference talk next month?"
+        }
+      },
+      "transfer": {
+        "characterId": "professor",
+        "context": {
+          "ko": "지도 교수님 연구실 면담이에요. 교수님은 평소 학생들에게 편하게 말씀하세요. 발표자를 찾지 못해 고민 중이세요. 발표는 거절하되, 대신 도울 수 있는 일을 제안하세요.",
+          "de": "Du hast eine Sprechstunde bei deiner Betreuerin. Sie spricht mit Studierenden meist locker. Sie findet niemanden für den Vortrag. Sag ab, aber biete an, auf andere Weise zu helfen.",
+          "en": "You are in a meeting with your supervisor. She usually speaks casually to students. She is struggling to find a speaker. Decline the talk, but offer another way to help."
+        },
+        "prompt": {
+          "ko": "다음 달 학회 발표 말인데, 네가 맡아 주면 좋겠어.",
+          "de": "Wegen des Konferenzvortrags nächsten Monat: Ich fände es gut, wenn du ihn übernimmst.",
+          "en": "About next month’s conference talk, I’d like you to take it on."
+        },
+        "requiredIntentId": "counter"
+      },
+      "intents": [
+        {
+          "id": "warm",
+          "label": {
+            "ko": "아쉬운 마음을 보이며 거절하기",
+            "de": "Mit Bedauern absagen",
+            "en": "Decline with genuine regret"
+          },
+          "expressions": [
+            {
+              "id": "gulttuk",
+              "text": {
+                "ko": "마음은 굴뚝같은데, 이번 달은 논문 마감이 겹쳐서 어려울 것 같아요.",
+                "de": "Ich würde wirklich gern, aber diesen Monat kollidiert es mit meiner Abgabefrist.",
+                "en": "I’d really love to, but this month it clashes with my thesis deadline."
+              },
+              "effect": {
+                "ko": "‘마음은 굴뚝같다’는 ‘정말 하고 싶다’는 뜻의 관용 표현이에요. 하고 싶은 마음을 먼저 보여 주니까 거절이 덜 차갑게 들려요. 친한 선배에게 쓰기 좋고, 공식 메일에는 너무 구어적이에요.",
+                "de": "„마음은 굴뚝같다“ ist eine Redewendung für „Ich würde es wirklich gern tun“. Weil du zuerst zeigst, dass du willst, klingt die Absage weniger kühl. Gut bei vertrauten Älteren, für offizielle Mails aber zu umgangssprachlich.",
+                "en": "“마음은 굴뚝같다” is an idiom meaning “I would really love to.” Showing your willingness first makes the refusal feel less cold. Great with a senior you are close to, but too colloquial for a formal email."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "그래, 마감이 겹치면 어쩔 수 없지.",
+                "de": "Na gut, wenn die Abgabe dazwischenkommt, geht es eben nicht.",
+                "en": "Okay, if it clashes with your deadline, there’s nothing to be done."
+              },
+              "followUp": {
+                "ko": "다음 기회에는 꼭 해 볼게요.",
+                "de": "Beim nächsten Mal mache ich es auf jeden Fall.",
+                "en": "Next time I’ll definitely do it."
+              }
+            },
+            {
+              "id": "dulda",
+              "text": {
+                "ko": "저도 정말 해 보고 싶은데요, 지금 맡으면 둘 다 제대로 못 할 것 같아서요.",
+                "de": "Ich würde es wirklich gern machen, aber wenn ich es jetzt übernehme, mache ich wohl beides nur halb.",
+                "en": "I’d really like to do it, but if I take it on now, I don’t think I’d do either one properly."
+              },
+              "effect": {
+                "ko": "‘둘 다 제대로 못 할 것 같다’는 말로, 거절이 발표를 위해서이기도 하다는 걸 보여 줘요. ‘-어서요’로 문장을 맺어서 끝까지 부드럽게 들려요.",
+                "de": "Mit „둘 다 제대로 못 할 것 같다“ zeigst du, dass die Absage auch dem Vortrag zugutekommt. Das abschließende „-어서요“ hält den Ton bis zum Ende weich.",
+                "en": "“둘 다 제대로 못 할 것 같다” shows the refusal is also for the talk’s sake. Ending with “-어서요” keeps it soft right to the end."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "그래, 마감이 겹치면 어쩔 수 없지.",
+                "de": "Na gut, wenn die Abgabe dazwischenkommt, geht es eben nicht.",
+                "en": "Okay, if it clashes with your deadline, there’s nothing to be done."
+              },
+              "followUp": {
+                "ko": "다음 기회에는 꼭 해 볼게요.",
+                "de": "Beim nächsten Mal mache ich es auf jeden Fall.",
+                "en": "Next time I’ll definitely do it."
+              }
+            }
+          ]
+        },
+        {
+          "id": "formal",
+          "label": {
+            "ko": "격식을 갖춰 사양하기",
+            "de": "Förmlich ablehnen",
+            "en": "Decline formally"
+          },
+          "expressions": [
+            {
+              "id": "saryang",
+              "text": {
+                "ko": "말씀은 감사하지만, 이번에는 정중히 사양하겠습니다.",
+                "de": "Vielen Dank für das Angebot, aber diesmal muss ich höflich ablehnen.",
+                "en": "Thank you for the offer, but I must respectfully decline this time."
+              },
+              "effect": {
+                "ko": "‘정중히 사양하겠습니다’는 공식 문서나 외부 초청을 거절할 때 쓰는 말이에요. 매일 보는 선배나 교수님께 말로 하면 너무 격식을 차려서 오히려 차갑고 서운하게 들릴 수 있어요. 공적인 말투와 사적인 말투를 잘 구분해야 하는 이유예요.",
+                "de": "„정중히 사양하겠습니다“ benutzt man in offiziellen Schreiben oder bei externen Einladungen. Mündlich zu jemandem, den du täglich siehst, ist das so förmlich, dass es kühl und verletzend wirken kann. Genau deshalb muss man öffentliche und private Sprache auseinanderhalten.",
+                "en": "“정중히 사양하겠습니다” is used in official letters or when turning down outside invitations. Said aloud to a senior or professor you see every day, it is so formal that it can sound cold and hurtful. That is exactly why public and private registers need to be kept apart."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아니, 그렇게까지 딱딱하게 말할 건 없는데. 무슨 일 있어?",
+                "de": "Na, so förmlich musst du doch nicht sein. Ist irgendwas?",
+                "en": "Hey, no need to be that formal. Is something wrong?"
+              },
+              "followUp": {
+                "ko": "아니에요. 논문 마감 때문에 여유가 좀 없어서요.",
+                "de": "Nein, nein. Ich habe wegen der Abgabe gerade nur wenig Luft.",
+                "en": "No, no. I just don’t have much breathing room because of my thesis deadline."
+              }
+            },
+            {
+              "id": "gamsahamnidaman",
+              "text": {
+                "ko": "좋은 기회를 주셔서 감사합니다만, 이번 발표는 제가 맡기 어렵겠습니다.",
+                "de": "Danke, dass Sie mir die Chance geben, aber diesen Vortrag kann ich leider nicht übernehmen.",
+                "en": "Thank you for the opportunity, but I’m afraid I can’t take on this talk."
+              },
+              "effect": {
+                "ko": "‘-습니다만’은 감사와 거절을 격식 있게 이어 주는 말이에요. 외부 기관이나 처음 일하는 분께는 아주 예의 바르지만, 가까운 선배에게는 거리를 두는 느낌이 나요.",
+                "de": "„-습니다만“ verbindet Dank und Absage auf förmliche Weise. Gegenüber externen Stellen oder neuen Kontakten ist das sehr höflich, bei einer vertrauten Älteren wirkt es distanziert.",
+                "en": "“-습니다만” links thanks and refusal formally. With outside organizations or new contacts it is very polite, but with a senior you are close to it feels distant."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아니, 그렇게까지 딱딱하게 말할 건 없는데. 무슨 일 있어?",
+                "de": "Na, so förmlich musst du doch nicht sein. Ist irgendwas?",
+                "en": "Hey, no need to be that formal. Is something wrong?"
+              },
+              "followUp": {
+                "ko": "아니에요. 논문 마감 때문에 여유가 좀 없어서요.",
+                "de": "Nein, nein. Ich habe wegen der Abgabe gerade nur wenig Luft.",
+                "en": "No, no. I just don’t have much breathing room because of my thesis deadline."
+              }
+            }
+          ]
+        },
+        {
+          "id": "counter",
+          "label": {
+            "ko": "대신 도울 일을 제안하기",
+            "de": "Absagen und andere Hilfe anbieten",
+            "en": "Decline and offer other help"
+          },
+          "expressions": [
+            {
+              "id": "dowadeuril",
+              "text": {
+                "ko": "발표 전체는 어렵지만, 자료 정리는 제가 도와드릴 수 있을 것 같아요.",
+                "de": "Den ganzen Vortrag schaffe ich nicht, aber bei den Unterlagen kann ich helfen.",
+                "en": "I can’t do the whole talk, but I think I can help put the materials together."
+              },
+              "effect": {
+                "ko": "‘전체는 어렵지만’으로 안 되는 부분만 분명히 하고, 할 수 있는 일을 바로 제안해요. 상대 입장에서는 거절이라기보다 해결책처럼 들려서 관계를 지키기 좋아요. ‘도와드리다’로 윗사람을 높였어요.",
+                "de": "Mit „전체는 어렵지만“ grenzt du nur ab, was nicht geht, und bietest gleich an, was du tun kannst. Für die andere Seite klingt das eher nach Lösung als nach Absage, das schont die Beziehung. „도와드리다“ ist die respektvolle Form gegenüber Älteren.",
+                "en": "“전체는 어렵지만” limits the refusal to what you cannot do, and you immediately offer what you can. To the other person it sounds more like a solution than a no, which protects the relationship. “도와드리다” is the respectful form for helping someone senior."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 그것도 큰 도움이 되지. 그럼 자료 쪽을 부탁할게.",
+                "de": "Oh, das hilft auch schon sehr. Dann übernimm du die Unterlagen.",
+                "en": "Oh, that would be a big help too. Then I’ll leave the materials to you."
+              },
+              "followUp": {
+                "ko": "네, 이번 주 안에 초안을 정리해서 보내 드릴게요.",
+                "de": "Gern, ich schicke Ihnen bis Ende der Woche einen Entwurf.",
+                "en": "Sure, I’ll put a draft together and send it to you this week."
+              }
+            },
+            {
+              "id": "nexthakgi",
+              "text": {
+                "ko": "이번에는 맡기 어렵지만, 다음 학기 발표는 제가 해 보면 어떨까요?",
+                "de": "Diesmal geht es leider nicht, aber wie wäre es, wenn ich den Vortrag im nächsten Semester übernehme?",
+                "en": "I can’t take it on this time, but what if I gave the talk next semester?"
+              },
+              "effect": {
+                "ko": "거절과 동시에 다음 기회를 내가 먼저 제안해요. ‘-면 어떨까요?’로 결정은 상대에게 맡기니까 공손하면서도 적극적으로 보여요.",
+                "de": "Du sagst ab und schlägst gleichzeitig selbst die nächste Gelegenheit vor. Mit „-면 어떨까요?“ überlässt du die Entscheidung der anderen Person, das wirkt höflich und zugleich engagiert.",
+                "en": "You decline and at the same time offer the next opportunity yourself. “-면 어떨까요?” leaves the decision to the other person, so you come across as polite and proactive."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 그것도 큰 도움이 되지. 그럼 자료 쪽을 부탁할게.",
+                "de": "Oh, das hilft auch schon sehr. Dann übernimm du die Unterlagen.",
+                "en": "Oh, that would be a big help too. Then I’ll leave the materials to you."
+              },
+              "followUp": {
+                "ko": "네, 이번 주 안에 초안을 정리해서 보내 드릴게요.",
+                "de": "Gern, ich schicke Ihnen bis Ende der Woche einen Entwurf.",
+                "en": "Sure, I’ll put a draft together and send it to you this week."
               }
             }
           ]
