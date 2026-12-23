@@ -327,8 +327,8 @@
       "level": "b2",
       "kind": "opener",
       "ko": "요즘 일교차가 커서 감기 걸리기 쉽더라고요.",
-      "de": "Bei den großen Temperaturunterschieden in letzter Zeit habe ich den Eindruck, mich leichter zu erkälten.",
-      "en": "I've noticed that I seem to catch colds more easily with the big temperature swings lately.",
+      "de": "Bei den großen Temperaturschwankungen gerade erkältet man sich leicht.",
+      "en": "With the big temperature swings lately, it's easy to catch a cold.",
       "relationshipContext": "peer",
       "safeAlternativeQuestions": [
         {
@@ -340,9 +340,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "맞아요. 저도 아침저녁으로 겉옷을 꼭 챙겨요.",
+        "de": "Stimmt. Ich nehme morgens und abends immer eine Jacke mit.",
+        "en": "True. I always bring a jacket for the mornings and evenings."
       }
     },
     {
@@ -417,9 +417,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "고생 많으셨어요. 오늘은 푹 쉬세요.",
+        "de": "Klingt nach einem vollen Tag. Ruhen Sie sich heute gut aus.",
+        "en": "Sounds like a long day. Get some good rest tonight."
       }
     },
     {
@@ -528,9 +528,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "저도 요즘 산책을 자주 해요.",
+        "de": "Ich gehe in letzter Zeit auch oft spazieren.",
+        "en": "I've been going on a lot of walks lately too."
       }
     },
     {
@@ -639,9 +639,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "오, 어디서 먹었는지 궁금하네요.",
+        "de": "Oh, wo denn? Jetzt bin ich neugierig.",
+        "en": "Ooh, now I'm curious where you had it."
       }
     },
     {
@@ -692,9 +692,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "저도 한 잔 마셨어요.",
+        "de": "Ich hab auch schon eine getrunken.",
+        "en": "I've had one too."
       }
     },
     {
@@ -716,9 +716,9 @@
       ],
       "followUp": {
         "turnKind": "question",
-        "ko": "일찍 일어나니까 어때요?",
-        "de": "Wie ist es für dich, so früh aufzustehen?",
-        "en": "How does getting up early feel?"
+        "ko": "와, 몇 시에 일어났어요?",
+        "de": "Wow, wann bist du denn aufgestanden?",
+        "en": "Wow, what time did you get up?"
       }
     },
     {
@@ -846,9 +846,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "아, 그거 진짜 유명하죠. 저도 보고 싶었어요.",
+        "de": "Ach, die ist ja richtig bekannt. Die wollte ich auch schon immer sehen.",
+        "en": "Oh, that one's really famous. I've been wanting to watch it."
       }
     },
     {
@@ -928,9 +928,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "저도 케이팝 좋아해요.",
+        "de": "Ich mag K-Pop auch.",
+        "en": "I like K-pop too."
       }
     },
     {
@@ -957,9 +957,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "재즈 좋죠. 비 오는 날에 들으면 딱이에요.",
+        "de": "Jazz ist toll. An Regentagen passt er perfekt.",
+        "en": "Jazz is great. It's perfect for a rainy day."
       }
     },
     {
@@ -1010,9 +1010,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "와, 저도 사진 좋아해요.",
+        "de": "Oh, ich fotografiere auch gern.",
+        "en": "Oh, I like taking photos too."
       }
     },
     {
@@ -1039,9 +1039,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "저도 영화 보는 거 좋아해요.",
+        "de": "Ich schaue auch gern Filme.",
+        "en": "I like watching movies too."
       }
     },
     {
@@ -1068,9 +1068,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "음악 들으면 마음이 편해지죠.",
+        "de": "Musik entspannt einen wirklich.",
+        "en": "Music really helps you unwind."
       }
     },
     {
@@ -1097,9 +1097,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "운동이 최고죠. 땀 흘리고 나면 개운하잖아요.",
+        "de": "Sport ist das Beste. Nach dem Schwitzen fühlt man sich wie neu.",
+        "en": "Exercise is the best. You feel so refreshed after a good sweat."
       }
     },
     {
@@ -1150,9 +1150,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "제주도 좋죠. 저도 가 보고 싶어요.",
+        "de": "Jeju ist toll. Da will ich auch mal hin.",
+        "en": "Jeju's great. I'd love to go too."
       }
     },
     {
@@ -1179,9 +1179,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "부산 좋죠. 바다도 있고 음식도 맛있잖아요.",
+        "de": "Busan ist schön. Da hat man das Meer und richtig gutes Essen.",
+        "en": "Busan's lovely. You've got the sea and great food."
       }
     },
     {
@@ -1232,9 +1232,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "아, 그래요? 힘내세요.",
+        "de": "Ach echt? Halt durch.",
+        "en": "Oh really? Hang in there."
       }
     },
     {
@@ -1261,9 +1261,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "아, 재미있겠어요.",
+        "de": "Oh, das klingt spannend.",
+        "en": "Oh, that sounds interesting."
       }
     },
     {
@@ -1290,9 +1290,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "그 기분 알아요. 그 맛에 일하는 거죠.",
+        "de": "Das Gefühl kenne ich. Dafür arbeitet man ja.",
+        "en": "I know that feeling. That's what makes it worth it."
       }
     },
     {
@@ -1401,9 +1401,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "꾸준히 연락하시네요.",
-        "de": "Sie bleiben also regelmäßig in Kontakt.",
-        "en": "So you stay in touch regularly."
+        "ko": "가족이랑 사이가 좋으신가 봐요.",
+        "de": "Sie scheinen sich gut mit Ihrer Familie zu verstehen.",
+        "en": "Sounds like you're close to your family."
       }
     },
     {
@@ -1454,9 +1454,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "저도요. 같이 운동해요!",
+        "de": "Ich auch. Lass uns mal zusammen trainieren!",
+        "en": "Me too. Let's work out together sometime!"
       }
     },
     {
@@ -1483,9 +1483,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "와, 저는 달리기가 제일 힘들어요.",
+        "de": "Wow, Laufen finde ich am anstrengendsten.",
+        "en": "Wow, running is the hardest for me."
       }
     },
     {
@@ -1512,9 +1512,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "요가 좋죠. 저도 한번 해 보고 싶었어요.",
+        "de": "Yoga ist super. Das wollte ich auch schon immer mal ausprobieren.",
+        "en": "Yoga's great. I've always wanted to try it."
       }
     },
     {
@@ -1589,9 +1589,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "잘 챙겨 오셨네요.",
-        "de": "Gut, dass du einen mitgebracht hast.",
-        "en": "Good thing you brought one."
+        "ko": "다행이에요. 저는 깜빡했어요.",
+        "de": "Zum Glück. Ich hab meinen vergessen.",
+        "en": "Good thing. I forgot mine."
       }
     },
     {
@@ -1637,9 +1637,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "맞아요. 저도 나가기 전에 미세먼지 앱부터 확인해요.",
+        "de": "Stimmt. Ich schaue vor dem Rausgehen auch zuerst in die Feinstaub-App.",
+        "en": "Same. I check the air quality app before I head out."
       }
     },
     {
@@ -1815,9 +1815,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "푹 쉬고 싶으시군요.",
-        "de": "Du möchtest dich also richtig ausruhen.",
-        "en": "So you would like a good rest."
+        "ko": "좋죠. 가끔은 그런 주말도 필요해요.",
+        "de": "Gute Idee. So ein Wochenende braucht man auch mal.",
+        "en": "Good idea. Sometimes you need a weekend like that."
       }
     },
     {
@@ -1839,9 +1839,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "다들 그렇죠. 저도 주말엔 늦잠이 제일 좋아요.",
+        "de": "Geht doch allen so. Ich finde Ausschlafen am Wochenende auch am schönsten.",
+        "en": "Everyone does. Sleeping in is the best part of my weekend too."
       }
     },
     {
@@ -1892,9 +1892,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "그럼 다음에 떡볶이 먹으러 가요.",
+        "de": "Dann lass uns mal Tteokbokki essen gehen.",
+        "en": "Then let's go get tteokbokki sometime."
       }
     },
     {
@@ -1999,8 +1999,8 @@
       "followUp": {
         "turnKind": "reaction",
         "ko": "괜찮아요. 조심해서 오세요.",
-        "de": "Schon gut. Komm vorsichtig her.",
-        "en": "It's okay. Take care on your way here."
+        "de": "Kein Problem. Komm in Ruhe.",
+        "en": "No problem. Take your time getting here."
       }
     },
     {
@@ -2046,9 +2046,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "그럴 땐 그냥 푹 쉬는 게 답이에요.",
+        "de": "Dann hilft nur eins: einfach ausruhen.",
+        "en": "Then the only answer is to rest."
       }
     },
     {
@@ -2152,9 +2152,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "저도 그래요. 한 편만 보려다가 새벽 세 시가 돼요.",
+        "de": "Kenn ich. Eigentlich nur eine Folge, und plötzlich ist es drei Uhr nachts.",
+        "en": "Same here. Just one episode, and suddenly it's 3 a.m."
       }
     },
     {
@@ -2234,9 +2234,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "저도 그 노래 좋아해요. 들으면 마음이 차분해져요.",
+        "de": "Das Lied mag ich auch. Es beruhigt mich immer.",
+        "en": "I love that song too. It always calms me down."
       }
     },
     {
@@ -2258,9 +2258,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "음악 없이 지하철 타면 너무 길게 느껴지죠.",
+        "de": "Ohne Musik zieht sich die U-Bahn-Fahrt endlos.",
+        "en": "Without music, the subway ride feels endless."
       }
     },
     {
@@ -2359,9 +2359,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "그래도 한 달에 한 번이라도 시간을 내 보세요.",
+        "de": "Nimm dir trotzdem wenigstens einmal im Monat Zeit dafür.",
+        "en": "Still, try to make time for it at least once a month."
       }
     },
     {
@@ -2441,9 +2441,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "친구랑 가면 더 재미있죠.",
+        "de": "Mit Freunden macht es auch mehr Spaß.",
+        "en": "It's more fun with friends."
       }
     },
     {
@@ -2465,9 +2465,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "맞아요. 저도 길을 잃었던 날이 제일 기억에 남아요.",
+        "de": "Stimmt. Am besten erinnere ich mich an den Tag, an dem wir uns verlaufen haben.",
+        "en": "True. The day we got lost is the one I remember most."
       }
     },
     {
@@ -2561,9 +2561,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "맞아요. 퇴근하고도 업무 카톡이 계속 오잖아요.",
+        "de": "Stimmt. Selbst nach Feierabend kommen ständig Arbeitsnachrichten.",
+        "en": "Right. Even after work, work messages keep coming in."
       }
     },
     {
@@ -2619,9 +2619,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "아, 동생이 있으시군요.",
-        "de": "Du hast also ein jüngeres Geschwisterkind.",
-        "en": "So you have a younger sibling."
+        "ko": "저는 외동이에요.",
+        "de": "Ich bin Einzelkind.",
+        "en": "I'm an only child."
       }
     },
     {
@@ -2648,9 +2648,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "명절에 함께 모이시는군요.",
-        "de": "Sie kommen also an den Feiertagen als Familie zusammen.",
-        "en": "So you get together as a family for the holidays."
+        "ko": "가족이 다 모이면 북적북적하겠어요.",
+        "de": "Da ist bestimmt richtig was los, wenn alle zusammenkommen.",
+        "en": "It must get lively when everyone gets together."
       }
     },
     {
@@ -2725,9 +2725,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "잘 자고 있다니 다행이에요.",
-        "de": "Schön, dass du gut schläfst.",
-        "en": "I'm glad you're sleeping well."
+        "ko": "다행이에요. 저는 요즘 잠을 잘 못 자요.",
+        "de": "Schön. Ich schlafe gerade nicht so gut.",
+        "en": "Good. I haven't been sleeping well lately."
       }
     },
     {
@@ -2749,9 +2749,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "좋은 습관이네요. 저도 따라 해 볼게요.",
+        "de": "Gute Angewohnheit. Das probiere ich auch mal.",
+        "en": "Good habit. I'll give it a try too."
       }
     },
     {
@@ -2773,9 +2773,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "무리하지 말고 쉬엄쉬엄 하세요.",
+        "de": "Mach langsam und übernimm dich nicht.",
+        "en": "Take it easy and don't overdo it."
       }
     },
     {
@@ -2821,9 +2821,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "아, 저도 알아요!",
+        "de": "Ach, das kenne ich auch!",
+        "en": "Oh, I know that one too!"
       }
     },
     {
@@ -2879,9 +2879,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "표를 구해서 다행이네요!",
-        "de": "Schön, dass du eine Karte bekommen hast!",
-        "en": "I'm glad you managed to get a ticket!"
+        "ko": "와, 진짜 부러워요!",
+        "de": "Wow, ich bin echt neidisch!",
+        "en": "Wow, I'm so jealous!"
       }
     },
     {
@@ -2961,9 +2961,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "저도요. 컴백 주간엔 음방 다시보기까지 챙겨 봐요.",
+        "de": "Ich auch. In der Comeback-Woche schaue ich sogar die Musiksendungen nachträglich an.",
+        "en": "Me too. During comeback week I even catch the music show replays."
       }
     },
     {
@@ -2985,9 +2985,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "맞아요. 그래도 그게 덕질의 재미죠.",
+        "de": "Stimmt. Aber genau das macht das Fan-Sein aus.",
+        "en": "True. But that's the fun of being a fan."
       }
     },
     {
@@ -3014,9 +3014,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "아, 그렇군요.",
-        "de": "Ach so.",
-        "en": "Oh, I see."
+        "ko": "아, 그래요? 저도 없어요.",
+        "de": "Ach echt? Ich auch nicht.",
+        "en": "Oh really? Me neither."
       }
     },
     {
@@ -3043,9 +3043,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "아, 그렇군요.",
-        "de": "Ach so.",
-        "en": "Oh, I see."
+        "ko": "와, 좋겠어요!",
+        "de": "Oh, wie schön!",
+        "en": "Oh, lucky you!"
       }
     },
     {
@@ -3072,9 +3072,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "아, 그렇군요.",
-        "de": "Ach so.",
-        "en": "Oh, I see."
+        "ko": "저도 웃긴 사람이 좋아요.",
+        "de": "Ich mag auch Leute, die lustig sind.",
+        "en": "I like funny people too."
       }
     },
     {
@@ -3101,9 +3101,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "아, 그렇군요.",
-        "de": "Ach so.",
-        "en": "Oh, I see."
+        "ko": "와, 저는 한 번도 안 해 봤어요.",
+        "de": "Wow, ich hatte noch nie eins.",
+        "en": "Wow, I've never been on one."
       }
     },
     {
@@ -3130,9 +3130,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "아, 그렇군요.",
-        "de": "Ach so.",
-        "en": "Oh, I see."
+        "ko": "잘 웃는 사람 좋죠. 같이 있으면 기분이 좋아지잖아요.",
+        "de": "Jemand, der viel lacht, ist toll. Da hat man gleich bessere Laune.",
+        "en": "Someone who smiles a lot is great. They put you in a good mood."
       }
     },
     {
@@ -3159,9 +3159,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "아, 그렇군요.",
-        "de": "Ach so.",
-        "en": "Oh, I see."
+        "ko": "좋은 사람 곧 나타날 거예요.",
+        "de": "Da kommt bestimmt bald jemand Nettes.",
+        "en": "Someone great will come along soon."
       }
     },
     {
@@ -3183,9 +3183,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "아, 그렇군요.",
-        "de": "Ach so.",
-        "en": "Oh, I see."
+        "ko": "맞아요. 연락 하나에도 하루 종일 두근거리잖아요.",
+        "de": "Stimmt. Da reicht eine Nachricht, und man ist den ganzen Tag aufgeregt.",
+        "en": "True. One text and you're giddy all day."
       }
     },
     {
@@ -3207,9 +3207,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "아, 그렇군요.",
-        "de": "Ach so.",
-        "en": "Oh, I see."
+        "ko": "맞아요. 아무리 잘 맞아도 타이밍이 안 맞으면 어려운 것 같아요.",
+        "de": "Stimmt. Auch wenn man gut zusammenpasst, wird es schwierig, wenn das Timing nicht stimmt.",
+        "en": "True. Even if you click, it's hard when the timing's off."
       }
     },
     {
@@ -3231,9 +3231,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "잠깐 숨 돌려요.",
-        "de": "Atme erst einmal kurz durch.",
-        "en": "Take a moment to catch your breath."
+        "ko": "괜찮아요. 크게 숨 한번 쉬어요.",
+        "de": "Ganz ruhig. Atme einmal tief durch.",
+        "en": "It's okay. Take a deep breath."
       }
     },
     {
@@ -3342,9 +3342,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "열심히 준비하셨군요.",
-        "de": "Du hast dich also gründlich vorbereitet.",
-        "en": "So you prepared thoroughly."
+        "ko": "그럼 잘될 거예요. 결과 나오면 알려 줘요.",
+        "de": "Dann klappt das bestimmt. Sag Bescheid, wenn du was hörst.",
+        "en": "Then it'll go well. Let me know how it turns out."
       }
     },
     {
@@ -3371,9 +3371,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "좋네요. 구체적인 경험이 있으면 기억에 잘 남아요.",
+        "de": "Gut. Konkrete Erfahrungen bleiben im Gedächtnis.",
+        "en": "Good idea. Concrete examples stick in people's minds."
       }
     },
     {
@@ -3419,9 +3419,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "맞아요. 모르는 건 솔직하게 말하는 게 오히려 나아요.",
+        "de": "Stimmt. Wenn man etwas nicht weiß, ist Ehrlichkeit oft besser.",
+        "en": "Right. If you don't know something, it's better to just say so."
       }
     },
     {
@@ -3443,9 +3443,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "힘내세요! 응원해요.",
+        "de": "Viel Kraft dabei! Ich drück dir die Daumen.",
+        "en": "Hang in there! I'm rooting for you."
       }
     },
     {
@@ -3472,9 +3472,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "좋은 곳을 찾으면 좋겠어요.",
-        "de": "Ich hoffe, du findest eine gute Stelle.",
-        "en": "I hope you find a good place."
+        "ko": "와, 힘내세요! 저도 응원해요.",
+        "de": "Oh, viel Erfolg! Ich drück dir die Daumen.",
+        "en": "Oh, good luck! I'm rooting for you."
       }
     },
     {
@@ -3501,9 +3501,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그 분야에 관심이 있으시군요.",
-        "de": "Du interessierst dich also für diesen Bereich.",
-        "en": "So you're interested in that field."
+        "ko": "IT 쪽이요? 요즘 인기가 많죠.",
+        "de": "IT? Das ist gerade sehr gefragt.",
+        "en": "IT? That's really popular these days."
       }
     },
     {
@@ -3512,8 +3512,8 @@
       "level": "a2",
       "kind": "question",
       "ko": "자소서 다 썼어요?",
-      "de": "Hast du den Text über dich selbst für die Bewerbung schon fertig?",
-      "en": "Have you finished your personal statement for the job application?",
+      "de": "Ist dein Motivationsschreiben schon fertig?",
+      "en": "Have you finished your cover letter yet?",
       "reply": {
         "ko": "아직 반밖에 못 썼어요.",
         "de": "Erst die Hälfte.",
@@ -3530,9 +3530,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "아직 쓰는 중이시군요.",
-        "de": "Du bist also noch dabei, den Text zu schreiben.",
-        "en": "So you're still working on it."
+        "ko": "조금만 더 힘내요!",
+        "de": "Nur noch ein bisschen, du schaffst das!",
+        "en": "Just a bit more, you've got this!"
       }
     },
     {
@@ -3559,9 +3559,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "그렇죠. 요즘 다들 힘들어해요.",
+        "de": "Ja, gerade tun sich alle schwer.",
+        "en": "Yeah, everyone's having a hard time right now."
       }
     },
     {
@@ -3588,9 +3588,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "마케팅이요? 잘 어울릴 것 같아요.",
+        "de": "Marketing? Das passt bestimmt gut zu dir.",
+        "en": "Marketing? That suits you."
       }
     },
     {
@@ -3612,9 +3612,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "속상하겠어요. 필요하면 모의 면접 같이 해 줄게요.",
+        "de": "Das ist bestimmt frustrierend. Wenn du willst, üben wir zusammen ein Probegespräch.",
+        "en": "That must be frustrating. If you want, we can do a mock interview together."
       }
     },
     {
@@ -3747,9 +3747,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "생각보다 짐이 많으시군요.",
-        "de": "Du hast also mehr Sachen als gedacht.",
-        "en": "So you have more stuff than expected."
+        "ko": "필요하면 제가 도와줄게요.",
+        "de": "Wenn du Hilfe brauchst, helfe ich dir.",
+        "en": "If you need help, I'll give you a hand."
       }
     },
     {
@@ -3776,9 +3776,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "새 집이 마음에 드시나 봐요.",
-        "de": "Dein neues Zuhause scheint dir zu gefallen.",
-        "en": "It sounds as though you like your new place."
+        "ko": "잘됐네요. 집들이 할 때 꼭 불러 줘요.",
+        "de": "Wie schön. Lad mich unbedingt zur Einweihungsparty ein.",
+        "en": "That's great. Invite me to the housewarming!"
       }
     },
     {
@@ -3805,9 +3805,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "이사하면 생각보다 돈이 많이 들죠.",
+        "de": "Ein Umzug kostet immer mehr, als man denkt.",
+        "en": "Moving always costs more than you think."
       }
     },
     {
@@ -3853,9 +3853,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "맞아요. 조건 맞는 집 찾기가 정말 어렵죠.",
+        "de": "Stimmt. Eine passende Wohnung zu finden ist echt schwer.",
+        "en": "True. Finding a place that fits is really hard."
       }
     },
     {
@@ -3887,7 +3887,7 @@
       "category": "hospital",
       "level": "a1",
       "kind": "question",
-      "ko": "어디 아파요?",
+      "ko": "어디가 아프세요?",
       "de": "Wo tut es Ihnen weh?",
       "en": "Where does it hurt?",
       "reply": {
@@ -3906,9 +3906,9 @@
       ],
       "followUp": {
         "turnKind": "response",
-        "ko": "네, 알겠습니다.",
-        "de": "Ja, verstanden.",
-        "en": "Yes, I understand."
+        "ko": "네, 목을 한번 볼게요.",
+        "de": "Gut, ich schaue mir Ihren Hals einmal an.",
+        "en": "All right, let me take a look at your throat."
       }
     },
     {
@@ -3916,7 +3916,7 @@
       "category": "hospital",
       "level": "a2",
       "kind": "question",
-      "ko": "예약했어요?",
+      "ko": "예약하셨어요?",
       "de": "Haben Sie einen Termin?",
       "en": "Do you have an appointment?",
       "reply": {
@@ -3935,9 +3935,9 @@
       ],
       "followUp": {
         "turnKind": "response",
-        "ko": "네, 알겠습니다.",
-        "de": "Ja, verstanden.",
-        "en": "Yes, I understand."
+        "ko": "네, 확인해 볼게요. 잠시만 기다려 주세요.",
+        "de": "Gut, ich sehe nach. Einen Moment bitte.",
+        "en": "All right, let me check. One moment, please."
       }
     },
     {
@@ -3945,7 +3945,7 @@
       "category": "hospital",
       "level": "a2",
       "kind": "question",
-      "ko": "보험 있어요?",
+      "ko": "건강보험 있으세요?",
       "de": "Sind Sie krankenversichert?",
       "en": "Do you have health insurance?",
       "reply": {
@@ -3964,9 +3964,9 @@
       ],
       "followUp": {
         "turnKind": "response",
-        "ko": "네, 알겠습니다.",
-        "de": "Ja, verstanden.",
-        "en": "Yes, I understand."
+        "ko": "그럼 신분증 좀 보여 주세요.",
+        "de": "Dann zeigen Sie mir bitte Ihren Ausweis.",
+        "en": "Then may I see your ID, please?"
       }
     },
     {
@@ -3974,7 +3974,7 @@
       "category": "hospital",
       "level": "b1",
       "kind": "question",
-      "ko": "증상이 언제부터 있었어요?",
+      "ko": "언제부터 아프셨어요?",
       "de": "Seit wann haben Sie diese Beschwerden?",
       "en": "How long have you had these symptoms?",
       "reply": {
@@ -3993,9 +3993,9 @@
       ],
       "followUp": {
         "turnKind": "response",
-        "ko": "네, 알겠습니다.",
-        "de": "Ja, verstanden.",
-        "en": "Yes, I understand."
+        "ko": "그럼 열부터 한번 재 볼게요.",
+        "de": "Dann messen wir zuerst einmal Fieber.",
+        "en": "Then let's take your temperature first."
       }
     },
     {
@@ -4022,9 +4022,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "약국에도 들르시는군요.",
-        "de": "Du gehst also auch zur Apotheke.",
-        "en": "So you're going to the pharmacy, too."
+        "ko": "약 잘 챙겨 먹고 푹 쉬어요.",
+        "de": "Nimm deine Medikamente und ruh dich gut aus.",
+        "en": "Take your medicine and get plenty of rest."
       }
     },
     {
@@ -4093,7 +4093,7 @@
         }
       ],
       "reply": {
-        "ko": "네 알겠습니다.",
+        "ko": "네, 알겠습니다.",
         "de": "Ja, verstanden.",
         "en": "Yes, understood."
       },
@@ -4151,7 +4151,7 @@
         }
       ],
       "reply": {
-        "ko": "네 가요.",
+        "ko": "네, 가요.",
         "de": "Ja, der fährt dorthin.",
         "en": "Yes, it does."
       },
@@ -4238,7 +4238,7 @@
         }
       ],
       "reply": {
-        "ko": "네 손님.",
+        "ko": "네, 손님.",
         "de": "Ja, gerne.",
         "en": "Sure."
       },
@@ -4457,7 +4457,7 @@
       "category": "shopping",
       "level": "a1",
       "kind": "question",
-      "ko": "저것 좀 보여 주세요.",
+      "ko": "저거 좀 보여 주세요.",
       "de": "Zeigen Sie mir das bitte.",
       "en": "Could you show me that, please?",
       "relationshipContext": "service",
@@ -4470,7 +4470,7 @@
         }
       ],
       "reply": {
-        "ko": "네 여기요.",
+        "ko": "네, 여기 있어요.",
         "de": "Ja, bitte sehr.",
         "en": "Here you go."
       },
@@ -4612,7 +4612,7 @@
       "followUp": {
         "turnKind": "reaction",
         "ko": "그럼 만 팔천 원만 내세요.",
-        "de": "Dann zahlen Sie nur 18000 Won.",
+        "de": "Dann zahlen Sie nur 18.000 Won.",
         "en": "Then it's just 18,000 won."
       }
     },
@@ -4650,7 +4650,7 @@
       "category": "shopping",
       "level": "a2",
       "kind": "opener",
-      "ko": "한국 치수를 잘 몰라요.",
+      "ko": "한국 사이즈를 잘 몰라요.",
       "de": "Ich kenne die koreanischen Größen nicht gut.",
       "en": "I'm not familiar with Korean sizes.",
       "relationshipContext": "service",
@@ -4846,9 +4846,9 @@
         }
       ],
       "reply": {
-        "ko": "네 다시 말할게요.",
-        "de": "Ja, ich wiederhole es.",
-        "en": "Sure, I'll repeat it."
+        "ko": "네, 다시 말씀드릴게요.",
+        "de": "Gern, ich sage es noch einmal.",
+        "en": "Sure, I'll say it again."
       },
       "followUp": {
         "turnKind": "reaction",
@@ -4949,16 +4949,16 @@
       "category": "phone",
       "level": "a2",
       "kind": "opener",
-      "ko": "문자 메시지 보냈어요.",
-      "de": "Ich habe dir eine SMS geschickt.",
-      "en": "I sent you a text message.",
+      "ko": "카톡 보냈어요.",
+      "de": "Ich hab dir auf Kakao geschrieben.",
+      "en": "I sent you a KakaoTalk message.",
       "relationshipContext": "peer",
       "safeAlternativeQuestions": [
         {
           "turnKind": "question",
-          "ko": "문자 받았어요?",
-          "de": "Hast du meine Nachricht bekommen?",
-          "en": "Did you get my text?"
+          "ko": "카톡 봤어요?",
+          "de": "Hast du meine Nachricht gesehen?",
+          "en": "Did you see my message?"
         }
       ],
       "followUp": {
@@ -5183,7 +5183,7 @@
         }
       ],
       "reply": {
-        "ko": "네 찍습니다. 하나 둘 셋!",
+        "ko": "네, 찍어요. 하나, 둘, 셋!",
         "de": "Gern. Achtung: eins, zwei, drei!",
         "en": "Sure. One, two, three!"
       },
@@ -5300,7 +5300,7 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "네 갑니다.",
+        "ko": "네, 가요!",
         "de": "Komme sofort.",
         "en": "Coming right away."
       }
@@ -5323,7 +5323,7 @@
         }
       ],
       "reply": {
-        "ko": "네 알겠습니다.",
+        "ko": "네, 알겠습니다.",
         "de": "Ja, gerne.",
         "en": "Yes, of course."
       },
@@ -15201,9 +15201,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그래, 저기 빈자리가 있어.",
-        "de": "Ja, da drüben ist ein Platz frei.",
-        "en": "Yeah, there's an empty seat over there."
+        "ko": "그럼 저기 빈자리에 좀 앉자.",
+        "de": "Dann setzen wir uns kurz da drüben hin, da ist frei.",
+        "en": "Then let's sit down over there. There's a free spot."
       }
     },
     {
@@ -16115,9 +16115,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "보고 나면 덜 긴장될 수도 있고, 더 긴장될 수도 있겠다.",
-        "de": "Danach sind wir vielleicht weniger nervös oder erst recht nervös.",
-        "en": "Watching might make us less nervous or even more nervous."
+        "ko": "맞아, 앞사람들 젖는 거 보면 더 떨려.",
+        "de": "Stimmt, wenn man sieht, wie nass die vor uns werden, wird man noch nervöser.",
+        "en": "Right, watching the people ahead get soaked makes it even worse."
       }
     },
     {
@@ -16312,9 +16312,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "오히려 언제 떨어질지 몰라서 더 무서울지도 몰라.",
-        "de": "Vielleicht wäre es sogar gruseliger, weil man nicht wüsste, wann es bergab geht.",
-        "en": "It might actually be scarier because you wouldn't know when the drop was coming."
+        "ko": "맞아, 그 소리가 들리면 이제 곧이라는 걸 아니까 더 떨려.",
+        "de": "Genau. Bei dem Geräusch weiß man, gleich geht es los, und wird noch nervöser.",
+        "en": "Exactly. When you hear it, you know it's coming, and that makes it even more thrilling."
       }
     },
     {
