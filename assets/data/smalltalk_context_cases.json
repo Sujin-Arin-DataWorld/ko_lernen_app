@@ -4033,6 +4033,1511 @@
           ]
         }
       ]
+    },
+    {
+      "id": "discourse_yakgan_soften",
+      "revision": 1,
+      "level": "a2",
+      "topic": "discourse",
+      "title": {
+        "ko": "약간, 좀: 부드럽게 말하기",
+        "de": "„Ein bisschen“: Kritik abfedern",
+        "en": "“A bit”: softening what you say"
+      },
+      "sourcePhraseIds": [],
+      "base": {
+        "characterId": "christian",
+        "context": {
+          "ko": "크리스티안은 친한 친구예요. 크리스티안이 추천한 식당에 어제 다녀왔어요. 음식이 생각보다 짰어요.",
+          "de": "Christian ist ein guter Freund. Gestern warst du in dem Restaurant, das er dir empfohlen hat. Das Essen war salziger als gedacht.",
+          "en": "Christian is a close friend. Yesterday you went to the restaurant he recommended. The food was saltier than you expected."
+        },
+        "prompt": {
+          "ko": "어제 그 식당 갔어? 어땠어?",
+          "de": "Warst du gestern in dem Restaurant? Wie war’s?",
+          "en": "Did you go to that restaurant yesterday? How was it?"
+        }
+      },
+      "transfer": {
+        "characterId": "coworker",
+        "context": {
+          "ko": "식당을 추천해 준 사람은 회사 선배예요. 서로 존댓말을 써요. 음식이 짰다는 건 솔직하게 말하되, 선배가 민망하지 않게 부드럽게 말하세요.",
+          "de": "Die Empfehlung kam von einer Kollegin, die schon länger in der Firma ist. Ihr siezt euch. Sag ehrlich, dass das Essen salzig war, aber so sanft, dass es ihr nicht unangenehm ist.",
+          "en": "The restaurant was recommended by a senior coworker. You use polite Korean with each other. Be honest that the food was salty, but put it gently so she doesn’t feel awkward."
+        },
+        "prompt": {
+          "ko": "어제 그 식당 가 봤어요? 어땠어요?",
+          "de": "Waren Sie gestern in dem Restaurant? Wie war es?",
+          "en": "Did you try that restaurant yesterday? How was it?"
+        },
+        "requiredIntentId": "politesoft"
+      },
+      "intents": [
+        {
+          "id": "soft",
+          "label": {
+            "ko": "‘약간’, ‘좀’으로 부드럽게 말하기 (반말)",
+            "de": "Mit „약간“ und „좀“ abfedern",
+            "en": "Soften it with “약간” and “좀”"
+          },
+          "expressions": [
+            {
+              "id": "yakgan",
+              "text": {
+                "ko": "음, 맛있었어. 근데 약간 짰어.",
+                "de": "Hm, war lecker. Aber ein bisschen salzig.",
+                "en": "Hmm, it was good. But a bit salty."
+              },
+              "effect": {
+                "ko": "‘약간’은 ‘조금’과 비슷한데, 요즘 말할 때는 아쉬운 점을 부드럽게 말하는 데 정말 많이 써요. 좋은 점을 먼저 말하고 ‘근데 약간’으로 이어서, 추천해 준 친구가 서운하지 않게 해요. 요즘 젊은 사람들은 ‘약간 그런 느낌?’처럼 거의 말버릇처럼 붙이기도 해요.",
+                "de": "„약간“ ähnelt „조금“ (ein bisschen). Im Gespräch benutzt man es heute ständig, um Kritik abzufedern. Du sagst zuerst etwas Gutes und schiebst dann „근데 약간“ nach, so ist dein Freund wegen seiner Empfehlung nicht gekränkt. Jüngere Leute hängen es inzwischen fast aus Gewohnheit an, etwa „약간 그런 느낌?“ („so irgendwie, weißt du?“).",
+                "en": "“약간” is similar to “조금” (a little). In everyday speech it is used constantly to soften criticism. You say something nice first and follow with “근데 약간,” so your friend doesn’t feel bad about the recommendation. Younger people now tack it on almost out of habit, as in “약간 그런 느낌?” (“kind of like that, you know?”)."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 그래? 너한테는 좀 짰구나.",
+                "de": "Ach so? Für dich war es wohl etwas zu salzig.",
+                "en": "Oh really? I guess it was a bit salty for you."
+              },
+              "followUp": {
+                "ko": "응, 그래도 분위기는 진짜 좋았어.",
+                "de": "Ja, aber die Atmosphäre war echt schön.",
+                "en": "Yeah, but the atmosphere was really nice."
+              }
+            },
+            {
+              "id": "jom",
+              "text": {
+                "ko": "괜찮았어. 근데 나한테는 좀 짰어.",
+                "de": "War okay. Für mich war es nur etwas salzig.",
+                "en": "It was fine. Just a bit salty for me."
+              },
+              "effect": {
+                "ko": "‘좀’도 ‘조금’을 줄인 말로 말을 부드럽게 해 줘요. ‘나한테는’을 붙이면 음식이 나쁜 게 아니라 내 입맛 이야기라는 뜻이 돼서 더 배려 있게 들려요.",
+                "de": "„좀“ ist die Kurzform von „조금“ und macht Aussagen ebenfalls weicher. Mit „나한테는“ (für mich) sagst du: Es liegt an meinem Geschmack, nicht am Essen. Das klingt rücksichtsvoll.",
+                "en": "“좀” is short for “조금” and softens what you say too. Adding “나한테는” (for me) makes it about your taste rather than the food, which sounds considerate."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 그래? 너한테는 좀 짰구나.",
+                "de": "Ach so? Für dich war es wohl etwas zu salzig.",
+                "en": "Oh really? I guess it was a bit salty for you."
+              },
+              "followUp": {
+                "ko": "응, 그래도 분위기는 진짜 좋았어.",
+                "de": "Ja, aber die Atmosphäre war echt schön.",
+                "en": "Yeah, but the atmosphere was really nice."
+              }
+            }
+          ]
+        },
+        {
+          "id": "direct",
+          "label": {
+            "ko": "그대로 말하기",
+            "de": "Es direkt sagen",
+            "en": "Say it straight"
+          },
+          "expressions": [
+            {
+              "id": "byeollo",
+              "text": {
+                "ko": "별로였어.",
+                "de": "War nicht so toll.",
+                "en": "It wasn’t great."
+              },
+              "effect": {
+                "ko": "‘별로’는 ‘좋지 않다’를 돌려 말하는 표현이지만, 이렇게 한마디로 끝내면 꽤 직접적으로 들려요. 추천해 준 친구는 미안해할 수 있어요.",
+                "de": "„별로“ ist an sich schon eine indirekte Art, „nicht gut“ zu sagen. Als einziges Wort klingt es trotzdem recht direkt. Dein Freund fühlt sich wegen der Empfehlung vielleicht schlecht.",
+                "en": "“별로” is already an indirect way of saying “not good,” but on its own it still sounds pretty blunt. Your friend may feel bad for recommending it."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아… 미안, 거기 별로였구나.",
+                "de": "Oh… sorry, dann war es wohl nicht so toll.",
+                "en": "Oh… sorry, so it wasn’t great."
+              },
+              "followUp": {
+                "ko": "아니, 네 잘못 아니야. 분위기는 좋았어.",
+                "de": "Ach was, nicht deine Schuld. Die Atmosphäre war schön.",
+                "en": "No, it’s not your fault. The atmosphere was nice."
+              }
+            },
+            {
+              "id": "masseo",
+              "text": {
+                "ko": "솔직히 맛없었어.",
+                "de": "Ehrlich gesagt hat es nicht geschmeckt.",
+                "en": "Honestly, it wasn’t tasty."
+              },
+              "effect": {
+                "ko": "아주 친한 사이라면 이렇게 솔직하게 말할 수도 있어요. 하지만 친구가 추천한 곳이라서 서운하게 들릴 수 있어요. ‘약간’이나 ‘좀’ 하나만 넣어도 느낌이 많이 달라져요.",
+                "de": "Unter sehr guten Freunden darf man so ehrlich sein. Weil die Empfehlung aber von ihm kam, kann es ihn kränken. Schon ein „약간“ oder „좀“ verändert die Wirkung stark.",
+                "en": "With a very close friend you can be this honest. But since it was his recommendation, it may sting. Adding just “약간” or “좀” changes the feel a lot."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아… 미안, 거기 별로였구나.",
+                "de": "Oh… sorry, dann war es wohl nicht so toll.",
+                "en": "Oh… sorry, so it wasn’t great."
+              },
+              "followUp": {
+                "ko": "아니, 네 잘못 아니야. 분위기는 좋았어.",
+                "de": "Ach was, nicht deine Schuld. Die Atmosphäre war schön.",
+                "en": "No, it’s not your fault. The atmosphere was nice."
+              }
+            }
+          ]
+        },
+        {
+          "id": "politesoft",
+          "label": {
+            "ko": "존댓말로 부드럽게 말하기 (해요체)",
+            "de": "Höflich und sanft sagen",
+            "en": "Say it gently and politely"
+          },
+          "expressions": [
+            {
+              "id": "politeyakgan",
+              "text": {
+                "ko": "맛있었어요. 근데 저한테는 약간 짰어요.",
+                "de": "Es war lecker. Für mich war es nur ein bisschen salzig.",
+                "en": "It was good. Just a little salty for me."
+              },
+              "effect": {
+                "ko": "존댓말에서도 ‘약간’, ‘좀’은 자연스럽게 써요. 좋은 점을 먼저 말하고 ‘저한테는’으로 내 입맛 이야기로 돌리면, 추천해 준 선배도 기분 좋게 들을 수 있어요.",
+                "de": "Auch in der höflichen Form sind „약간“ und „좀“ ganz natürlich. Du sagst zuerst etwas Positives und machst es mit „저한테는“ zu einer Frage des eigenen Geschmacks. So kann die Kollegin es gut annehmen.",
+                "en": "“약간” and “좀” work naturally in polite speech too. Saying something positive first and framing it with “저한테는” as your own taste lets your senior coworker take it well."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 그랬어요? 거기가 원래 좀 짜요.",
+                "de": "Ach, wirklich? Dort wird tatsächlich eher salzig gekocht.",
+                "en": "Oh, really? That place does tend to be a bit salty."
+              },
+              "followUp": {
+                "ko": "그래도 분위기는 정말 좋았어요.",
+                "de": "Aber die Atmosphäre war wirklich schön.",
+                "en": "But the atmosphere was really nice."
+              }
+            },
+            {
+              "id": "politejom",
+              "text": {
+                "ko": "분위기가 정말 좋았어요. 음식은 좀 짰어요.",
+                "de": "Die Atmosphäre war wirklich schön. Das Essen war etwas salzig.",
+                "en": "The atmosphere was really nice. The food was a bit salty."
+              },
+              "effect": {
+                "ko": "칭찬할 점을 앞에 두고 아쉬운 점은 ‘좀’으로 짧게 말해요. 윗사람에게 의견을 말할 때 한국에서 자주 쓰는 순서예요.",
+                "de": "Du nennst zuerst das Positive und den Kritikpunkt kurz mit „좀“. In Korea ist das die übliche Reihenfolge, wenn man Ranghöheren seine Meinung sagt.",
+                "en": "You lead with the good part and mention the downside briefly with “좀.” In Korea, that is the usual order when sharing an opinion with someone senior."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 그랬어요? 거기가 원래 좀 짜요.",
+                "de": "Ach, wirklich? Dort wird tatsächlich eher salzig gekocht.",
+                "en": "Oh, really? That place does tend to be a bit salty."
+              },
+              "followUp": {
+                "ko": "그래도 분위기는 정말 좋았어요.",
+                "de": "Aber die Atmosphäre war wirklich schön.",
+                "en": "But the atmosphere was really nice."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "discourse_ani_clarify",
+      "revision": 1,
+      "level": "b1",
+      "topic": "discourse",
+      "title": {
+        "ko": "아니, 그게 아니라…",
+        "de": "„Nee, so ist das nicht…“",
+        "en": "“No, it’s not like that…”"
+      },
+      "sourcePhraseIds": [],
+      "base": {
+        "characterId": "maya",
+        "context": {
+          "ko": "마야는 친한 친구예요. 요즘 바빠서 마야의 카톡에 짧게만 답했어요. 마야가 전화로 조심스럽게 물어봐요.",
+          "de": "Maya ist eine gute Freundin. Du warst in letzter Zeit so beschäftigt, dass du ihr auf KakaoTalk nur kurz geantwortet hast. Jetzt fragt sie am Telefon vorsichtig nach.",
+          "en": "Maya is a close friend. You have been busy lately and only sent her short replies on KakaoTalk. Now she asks you carefully on the phone."
+        },
+        "prompt": {
+          "ko": "너 혹시 나한테 화났어? 답장이 계속 짧아서.",
+          "de": "Bist du sauer auf mich? Deine Antworten sind in letzter Zeit so kurz.",
+          "en": "Are you mad at me? Your replies have been really short."
+        }
+      },
+      "transfer": {
+        "characterId": "coworker",
+        "context": {
+          "ko": "회사 선배와 탕비실에서 마주쳤어요. 서로 존댓말을 쓰는 사이예요. 요즘 일이 많아서 선배 메시지에 짧게만 답했어요. 오해를 풀어 보세요.",
+          "de": "In der Teeküche triffst du eine Kollegin, die schon länger in der Firma ist. Ihr siezt euch. Weil du gerade viel zu tun hast, hast du ihre Nachrichten nur knapp beantwortet. Räum das Missverständnis aus.",
+          "en": "You run into a senior coworker in the office kitchen. You use polite Korean with each other. You have been swamped and only sent her short replies. Clear up the misunderstanding."
+        },
+        "prompt": {
+          "ko": "혹시 제가 뭐 실수한 거 있어요? 요즘 답장이 좀 짧아서요.",
+          "de": "Habe ich etwas falsch gemacht? Ihre Antworten waren in letzter Zeit so kurz.",
+          "en": "Did I do something wrong? Your replies have been a bit short lately."
+        },
+        "requiredIntentId": "polite"
+      },
+      "intents": [
+        {
+          "id": "clarify",
+          "label": {
+            "ko": "아니라고 하고 진짜 이유 말하기 (반말)",
+            "de": "Verneinen und den wahren Grund nennen",
+            "en": "Say no and give the real reason"
+          },
+          "expressions": [
+            {
+              "id": "geuge",
+              "text": {
+                "ko": "아니, 그게 아니라 요즘 일이 너무 많아서 그랬어.",
+                "de": "Nee, das ist es nicht. Ich hab gerade einfach total viel zu tun.",
+                "en": "No, it’s not that. I’ve just had way too much work lately."
+              },
+              "effect": {
+                "ko": "여기서 ‘아니’는 ‘화 안 났어’라는 대답이에요. 바로 ‘그게 아니라’를 붙이면 ‘네가 생각한 그 이유가 아니고’라는 뜻이 돼서, 상대의 오해를 부드럽게 바로잡아요. 진짜 이유까지 말해서 친구가 안심해요.",
+                "de": "Hier ist „아니“ wirklich ein Nein: Ich bin nicht sauer. Mit „그게 아니라“ direkt danach sagst du: Es ist nicht der Grund, den du vermutest. So korrigierst du das Missverständnis sanft, und weil du den echten Grund nennst, ist deine Freundin beruhigt.",
+                "en": "Here “아니” really is a no: you are not mad. Adding “그게 아니라” right after means “it’s not what you think,” so you gently correct the misunderstanding. Giving the real reason puts your friend at ease."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 다행이다. 난 또 내가 뭐 잘못한 줄 알았어.",
+                "de": "Puh, zum Glück. Ich dachte schon, ich hätte was falsch gemacht.",
+                "en": "Oh, phew. I thought I’d done something wrong."
+              },
+              "followUp": {
+                "ko": "미안, 다음엔 바쁘면 바쁘다고 말할게.",
+                "de": "Sorry, nächstes Mal sag ich einfach, wenn ich viel um die Ohren habe.",
+                "en": "Sorry, next time I’ll just tell you when I’m busy."
+              }
+            },
+            {
+              "id": "aniani",
+              "text": {
+                "ko": "아니 아니, 화 안 났어! 그냥 정신이 없었어.",
+                "de": "Nein, nein, ich bin nicht sauer! Ich war einfach total im Stress.",
+                "en": "No, no, I’m not mad! I’ve just been all over the place."
+              },
+              "effect": {
+                "ko": "‘아니 아니’처럼 두 번 빠르게 말하면 ‘전혀 아니야, 걱정하지 마’ 하고 급히 안심시키는 느낌이에요. 친구 사이에서 정말 자주 들려요. 밝은 목소리로 말해야 진심으로 들려요.",
+                "de": "Ein schnelles doppeltes „아니 아니“ heißt so viel wie „Ach was, mach dir keine Sorgen“. Unter Freunden hört man das ständig. Mit fröhlicher Stimme klingt es ehrlich.",
+                "en": "A quick double “아니 아니” is like “no, no, don’t worry at all.” You hear it all the time between friends. Said brightly, it sounds sincere."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 다행이다. 난 또 내가 뭐 잘못한 줄 알았어.",
+                "de": "Puh, zum Glück. Ich dachte schon, ich hätte was falsch gemacht.",
+                "en": "Oh, phew. I thought I’d done something wrong."
+              },
+              "followUp": {
+                "ko": "미안, 다음엔 바쁘면 바쁘다고 말할게.",
+                "de": "Sorry, nächstes Mal sag ich einfach, wenn ich viel um die Ohren habe.",
+                "en": "Sorry, next time I’ll just tell you when I’m busy."
+              }
+            }
+          ]
+        },
+        {
+          "id": "short",
+          "label": {
+            "ko": "‘아니’라고만 하기",
+            "de": "Nur „Nein“ sagen",
+            "en": "Just say “no”"
+          },
+          "expressions": [
+            {
+              "id": "ani",
+              "text": {
+                "ko": "아니.",
+                "de": "Nein.",
+                "en": "No."
+              },
+              "effect": {
+                "ko": "뜻은 ‘화 안 났어’지만, 한 단어로 툭 던지면 오히려 화난 것처럼 들려요. 특히 카톡이나 전화에서는 표정이 안 보여서 더 차갑게 느껴져요. 친구는 계속 걱정할 거예요.",
+                "de": "Gemeint ist „Ich bin nicht sauer“, aber ein knappes Wort klingt gerade so, als wärst du es doch. Am Telefon oder im Chat sieht man dein Gesicht nicht, deshalb wirkt es noch kühler. Deine Freundin macht sich weiter Sorgen.",
+                "en": "You mean “I’m not mad,” but a single curt word makes you sound exactly like you are. On the phone or in chat nobody sees your face, so it feels even colder. Your friend will keep worrying."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "…진짜? 뭔가 있는 것 같은데.",
+                "de": "…Echt jetzt? Irgendwas ist doch.",
+                "en": "…Really? Something seems off."
+              },
+              "followUp": {
+                "ko": "아니, 진짜 그냥 바빠서 그랬어.",
+                "de": "Nein, wirklich, ich war einfach nur beschäftigt.",
+                "en": "No, honestly, I was just busy."
+              }
+            },
+            {
+              "id": "geunyang",
+              "text": {
+                "ko": "아니야, 그냥.",
+                "de": "Nee, einfach so.",
+                "en": "No, it’s nothing."
+              },
+              "effect": {
+                "ko": "‘그냥’으로 끝내면 이유를 말하기 싫다는 느낌이 나요. 한국어에서 ‘아니야, 그냥’은 ‘사실 뭔가 있어’로 들리는 경우가 많아서 상대가 더 신경 쓰게 돼요.",
+                "de": "Wenn du mit „그냥“ aufhörst, klingt es, als wolltest du den Grund nicht sagen. „아니야, 그냥“ wird im Koreanischen oft als „Eigentlich ist doch was“ verstanden, und die andere Person grübelt erst recht.",
+                "en": "Ending with “그냥” sounds like you don’t want to say why. In Korean, “아니야, 그냥” is often heard as “actually, something is wrong,” so the other person worries even more."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "…진짜? 뭔가 있는 것 같은데.",
+                "de": "…Echt jetzt? Irgendwas ist doch.",
+                "en": "…Really? Something seems off."
+              },
+              "followUp": {
+                "ko": "아니, 진짜 그냥 바빠서 그랬어.",
+                "de": "Nein, wirklich, ich war einfach nur beschäftigt.",
+                "en": "No, honestly, I was just busy."
+              }
+            }
+          ]
+        },
+        {
+          "id": "polite",
+          "label": {
+            "ko": "존댓말로 오해 풀기 (해요체)",
+            "de": "Höflich das Missverständnis ausräumen",
+            "en": "Clear it up politely"
+          },
+          "expressions": [
+            {
+              "id": "anieyo",
+              "text": {
+                "ko": "아니에요, 그런 거 전혀 없어요. 요즘 일이 좀 많아서요.",
+                "de": "Nein, gar nicht. Ich habe gerade nur ziemlich viel zu tun.",
+                "en": "No, not at all. I’ve just had a lot on my plate lately."
+              },
+              "effect": {
+                "ko": "‘아니에요’는 ‘아니’의 공손한 말이에요. ‘전혀 없어요’로 걱정을 확실히 덜고, ‘-어서요’로 이유만 말하고 끝내서 부드러워요. 선배나 아직 어색한 동료에게 딱 맞아요.",
+                "de": "„아니에요“ ist die höfliche Form von „아니“. Mit „전혀 없어요“ nimmst du die Sorge ganz weg, und mit „-어서요“ nennst du nur den Grund, das klingt weich. Genau richtig bei älteren oder noch fremden Kolleginnen und Kollegen.",
+                "en": "“아니에요” is the polite form of “아니.” “전혀 없어요” clearly removes the worry, and ending on “-어서요” just gives the reason, which sounds soft. Just right for a senior coworker or one you don’t know well yet."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 그랬어요? 괜히 혼자 신경 썼네요.",
+                "de": "Ach so? Dann habe ich mir umsonst Gedanken gemacht.",
+                "en": "Oh, was that it? I was worrying over nothing."
+              },
+              "followUp": {
+                "ko": "걱정 끼쳐 드려서 죄송해요.",
+                "de": "Entschuldigen Sie, dass ich Ihnen Sorgen gemacht habe.",
+                "en": "Sorry for making you worry."
+              }
+            },
+            {
+              "id": "aniyo",
+              "text": {
+                "ko": "아, 아니요. 그게 아니라 요즘 정신이 좀 없었어요.",
+                "de": "Oh, nein. Das ist es nicht, ich war in letzter Zeit nur ziemlich durch den Wind.",
+                "en": "Oh, no. It’s not that, I’ve just been a bit scattered lately."
+              },
+              "effect": {
+                "ko": "‘아니요’ 뒤에 ‘그게 아니라’를 붙이면 존댓말로도 오해를 자연스럽게 바로잡을 수 있어요. 존댓말을 쓰는 선배에게 반말 ‘아니’를 쓰면 버릇없게 들리니까, 꼭 ‘아니요’나 ‘아니에요’로 말하세요.",
+                "de": "Mit „그게 아니라“ nach „아니요“ korrigierst du das Missverständnis auch in der höflichen Form ganz natürlich. Ein lockeres „아니“ gegenüber einer älteren Kollegin, die du siezt, wirkt respektlos, also sag „아니요“ oder „아니에요“.",
+                "en": "Adding “그게 아니라” after “아니요” lets you correct the misunderstanding naturally in polite speech too. A casual “아니” to a senior coworker you speak politely with sounds rude, so stick to “아니요” or “아니에요.”"
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 그랬어요? 괜히 혼자 신경 썼네요.",
+                "de": "Ach so? Dann habe ich mir umsonst Gedanken gemacht.",
+                "en": "Oh, was that it? I was worrying over nothing."
+              },
+              "followUp": {
+                "ko": "걱정 끼쳐 드려서 죄송해요.",
+                "de": "Entschuldigen Sie, dass ich Ihnen Sorgen gemacht habe.",
+                "en": "Sorry for making you worry."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "discourse_amatda_shift",
+      "revision": 1,
+      "level": "b1",
+      "topic": "discourse",
+      "title": {
+        "ko": "아 맞다, 근데: 화제 바꾸기",
+        "de": "„Ach ja“ und „übrigens“: das Thema wechseln",
+        "en": "“Oh right” and “by the way”: changing the subject"
+      },
+      "sourcePhraseIds": [],
+      "base": {
+        "characterId": "maya",
+        "context": {
+          "ko": "마야는 같은 스터디의 친한 친구예요. 수업이 끝나고 마야가 주말 이야기를 해요. 그런데 내일 스터디 장소가 바뀐 걸 마야에게 꼭 알려야 해요.",
+          "de": "Maya ist eine gute Freundin aus deiner Lerngruppe. Nach dem Kurs erzählt sie von ihrem Wochenende. Du musst ihr aber unbedingt sagen, dass ihr euch morgen woanders trefft.",
+          "en": "Maya is a close friend from your study group. After class, she tells you about her weekend. But you really need to tell her the group is meeting somewhere else tomorrow."
+        },
+        "prompt": {
+          "ko": "나 주말에 부산 갔다 왔는데, 바다 진짜 예뻤어.",
+          "de": "Ich war am Wochenende in Busan. Das Meer war so schön.",
+          "en": "I went to Busan at the weekend. The sea was so beautiful."
+        }
+      },
+      "transfer": {
+        "characterId": "coworker",
+        "context": {
+          "ko": "몇 번 같이 점심을 먹은 회사 동료예요. 서로 존댓말을 써요. 동료가 주말 이야기를 하는데, 내일 회의실이 바뀐 걸 알려 줘야 해요. 먼저 이야기에 반응하고 자연스럽게 화제를 바꿔 보세요.",
+          "de": "Mit dieser Kollegin warst du schon ein paarmal mittagessen. Ihr siezt euch. Sie erzählt von ihrem Wochenende, aber du musst ihr sagen, dass die Besprechung morgen in einem anderen Raum ist. Reagiere zuerst auf ihre Geschichte und wechsle dann natürlich das Thema.",
+          "en": "You have had lunch with this coworker a few times. You use polite Korean with each other. She tells you about her weekend, but you need to let her know tomorrow’s meeting room has changed. React to her story first, then change the subject naturally."
+        },
+        "prompt": {
+          "ko": "주말에 부산 다녀왔는데, 바다가 정말 예뻤어요.",
+          "de": "Ich war am Wochenende in Busan. Das Meer war wirklich wunderschön.",
+          "en": "I went to Busan at the weekend. The sea was really beautiful."
+        },
+        "requiredIntentId": "polite"
+      },
+      "intents": [
+        {
+          "id": "react",
+          "label": {
+            "ko": "먼저 반응하고 화제 바꾸기 (반말)",
+            "de": "Erst reagieren, dann das Thema wechseln",
+            "en": "React first, then change the subject"
+          },
+          "expressions": [
+            {
+              "id": "amatda",
+              "text": {
+                "ko": "와, 좋았겠다! 아 맞다, 내일 스터디 장소 바뀐 거 들었어?",
+                "de": "Wow, das klingt toll! Ach ja, hast du gehört, dass wir uns morgen woanders treffen?",
+                "en": "Wow, sounds amazing! Oh right, did you hear we’re meeting somewhere else tomorrow?"
+              },
+              "effect": {
+                "ko": "‘아 맞다’는 갑자기 뭔가가 생각났을 때 쓰는 말이에요. 친구 이야기에 먼저 ‘좋았겠다’로 반응해서, 잘 듣고 있었다는 걸 보여 준 뒤 화제를 바꿔요. 한국 사람들이 하루에도 몇 번씩 쓰는 아주 자연스러운 말이에요.",
+                "de": "„아 맞다“ sagt man, wenn einem plötzlich etwas einfällt, wie „Ach ja!“. Weil du zuerst mit „좋았겠다“ auf die Geschichte reagierst, merkt deine Freundin, dass du zugehört hast. Erst dann wechselst du das Thema. Koreaner sagen das mehrmals am Tag.",
+                "en": "“아 맞다” is what you say when something suddenly comes to mind, like “Oh right!” Reacting first with “좋았겠다” shows you were listening before you change the subject. Koreans say it several times a day."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 진짜? 어디로 바뀌었는데?",
+                "de": "Echt? Wohin denn?",
+                "en": "Oh, really? Where to?"
+              },
+              "followUp": {
+                "ko": "학교 앞 카페로 바뀌었어.",
+                "de": "Ins Café vor der Uni.",
+                "en": "To the café in front of campus."
+              }
+            },
+            {
+              "id": "geunde",
+              "text": {
+                "ko": "부럽다. 근데 그 얘기 하니까 생각났는데, 내일 스터디 장소 바뀌었대.",
+                "de": "Beneidenswert. Übrigens, wo du das sagst, fällt mir ein: Wir treffen uns morgen woanders.",
+                "en": "Lucky you. Oh, that reminds me, we’re meeting somewhere else tomorrow."
+              },
+              "effect": {
+                "ko": "‘근데’는 ‘그런데’를 줄인 말로, 말할 때 화제를 바꾸는 가장 흔한 신호예요. ‘그 얘기 하니까 생각났는데’를 붙이면 친구 이야기와 내 용건을 자연스럽게 이어 줘요.",
+                "de": "„근데“ ist die Kurzform von „그런데“ und im Gespräch das häufigste Signal für einen Themenwechsel, ähnlich wie „übrigens“. Mit „그 얘기 하니까 생각났는데“ verbindest du ihre Geschichte elegant mit deinem Anliegen.",
+                "en": "“근데” is short for “그런데” and the most common spoken signal that you are changing topic, a bit like “by the way.” Adding “그 얘기 하니까 생각났는데” links her story smoothly to what you need to say."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 진짜? 어디로 바뀌었는데?",
+                "de": "Echt? Wohin denn?",
+                "en": "Oh, really? Where to?"
+              },
+              "followUp": {
+                "ko": "학교 앞 카페로 바뀌었어.",
+                "de": "Ins Café vor der Uni.",
+                "en": "To the café in front of campus."
+              }
+            }
+          ]
+        },
+        {
+          "id": "abrupt",
+          "label": {
+            "ko": "바로 내 용건만 말하기",
+            "de": "Gleich zur Sache kommen",
+            "en": "Jump straight to your point"
+          },
+          "expressions": [
+            {
+              "id": "geundeonly",
+              "text": {
+                "ko": "근데 내일 스터디 장소 바뀌었어.",
+                "de": "Übrigens, wir treffen uns morgen woanders.",
+                "en": "By the way, we’re meeting somewhere else tomorrow."
+              },
+              "effect": {
+                "ko": "친구가 신나서 한 이야기에 아무 반응 없이 ‘근데’로 바로 넘어가면 ‘네 얘기는 관심 없어’처럼 들려요. 같은 ‘근데’라도 먼저 한마디 반응을 해 주는 게 중요해요.",
+                "de": "Wenn du auf die begeisterte Geschichte gar nicht eingehst und sofort mit „근데“ weitermachst, klingt es wie „Interessiert mich nicht“. Auch mit „근데“ gilt: erst ein kurzes Echo auf das Gesagte.",
+                "en": "Moving straight on with “근데” without reacting to her excited story sounds like “I don’t care about that.” Even with “근데,” a quick reaction first makes all the difference."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "어… 내 얘기 안 들었구나?",
+                "de": "Äh… du hast mir gar nicht zugehört, oder?",
+                "en": "Uh… you weren’t listening to me, were you?"
+              },
+              "followUp": {
+                "ko": "아니, 미안. 바다 사진 보여 줘.",
+                "de": "Doch, sorry. Zeig mal die Fotos vom Meer.",
+                "en": "No, I was, sorry. Show me the sea photos."
+              }
+            },
+            {
+              "id": "amatdaonly",
+              "text": {
+                "ko": "아 맞다, 내일 스터디 장소 바뀌었어.",
+                "de": "Ach ja, wir treffen uns morgen woanders.",
+                "en": "Oh right, we’re meeting somewhere else tomorrow."
+              },
+              "effect": {
+                "ko": "‘아 맞다’ 자체는 자연스럽지만, 친구 말을 듣는 동안 내 생각만 하고 있었던 것처럼 보여요. 급한 일이라도 ‘좋았겠다’ 같은 짧은 반응을 먼저 하면 훨씬 부드러워요.",
+                "de": "„아 맞다“ an sich ist ganz natürlich, aber so wirkt es, als hättest du die ganze Zeit nur an dein eigenes Thema gedacht. Selbst wenn es dringend ist: Ein kurzes „좋았겠다“ vorweg macht es viel freundlicher.",
+                "en": "“아 맞다” itself is perfectly natural, but here it looks like you were only thinking about your own thing the whole time. Even when it’s urgent, a quick “좋았겠다” first makes it much smoother."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "어… 내 얘기 안 들었구나?",
+                "de": "Äh… du hast mir gar nicht zugehört, oder?",
+                "en": "Uh… you weren’t listening to me, were you?"
+              },
+              "followUp": {
+                "ko": "아니, 미안. 바다 사진 보여 줘.",
+                "de": "Doch, sorry. Zeig mal die Fotos vom Meer.",
+                "en": "No, I was, sorry. Show me the sea photos."
+              }
+            }
+          ]
+        },
+        {
+          "id": "polite",
+          "label": {
+            "ko": "존댓말로 반응하고 화제 바꾸기 (해요체)",
+            "de": "Höflich reagieren und das Thema wechseln",
+            "en": "React politely and change the subject"
+          },
+          "expressions": [
+            {
+              "id": "politeamatda",
+              "text": {
+                "ko": "와, 좋으셨겠어요. 아, 맞다. 내일 회의실 바뀐 거 들으셨어요?",
+                "de": "Oh, das war bestimmt schön. Ach, übrigens: Haben Sie gehört, dass die Besprechung morgen in einem anderen Raum ist?",
+                "en": "Oh, that must have been lovely. Oh, right, did you hear tomorrow’s meeting room has changed?"
+              },
+              "effect": {
+                "ko": "‘아, 맞다’는 존댓말 대화에서도 자연스럽게 쓸 수 있어요. ‘좋으셨겠어요’처럼 상대를 높여서 먼저 반응하면 예의 바르게 화제를 바꿀 수 있어요. 다만 공식 회의 중에는 ‘한 가지 더 말씀드릴 게 있는데요’처럼 말하는 게 좋아요.",
+                "de": "„아, 맞다“ kann man auch im höflichen Gespräch ganz natürlich verwenden. Wenn du zuerst respektvoll mit „좋으셨겠어요“ reagierst, wechselst du höflich das Thema. In einer offiziellen Besprechung sagst du aber besser „한 가지 더 말씀드릴 게 있는데요“ („Ich hätte noch einen Punkt“).",
+                "en": "“아, 맞다” works fine in polite conversation too. Reacting first with the respectful “좋으셨겠어요” lets you change topic courteously. In a formal meeting, though, “한 가지 더 말씀드릴 게 있는데요” (“there’s one more thing I’d like to mention”) is better."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아니요, 몰랐어요. 어디로 바뀌었어요?",
+                "de": "Nein, wusste ich nicht. Wohin denn?",
+                "en": "No, I didn’t know. Where to?"
+              },
+              "followUp": {
+                "ko": "삼 층 큰 회의실로 바뀌었어요.",
+                "de": "In den großen Besprechungsraum im dritten Stock.",
+                "en": "To the big meeting room on the third floor."
+              }
+            },
+            {
+              "id": "politegeunde",
+              "text": {
+                "ko": "부러워요. 그런데 혹시 내일 회의실 바뀐 건 보셨어요?",
+                "de": "Da bin ich neidisch. Haben Sie übrigens gesehen, dass die Besprechung morgen in einem anderen Raum ist?",
+                "en": "I’m jealous. By the way, did you see tomorrow’s meeting room has changed?"
+              },
+              "effect": {
+                "ko": "존댓말로 말할 때는 ‘근데’ 대신 ‘그런데’를 쓰면 조금 더 단정하게 들려요. ‘혹시’를 붙여서 상대가 이미 알 수도 있다는 여지를 남겨요. 편한 동료라면 ‘근데’도 충분히 자연스러워요.",
+                "de": "In der höflichen Form klingt „그런데“ statt „근데“ etwas ordentlicher. Mit „혹시“ lässt du offen, dass sie es vielleicht schon weiß. Bei Kolleginnen, mit denen du locker bist, ist „근데“ aber auch völlig natürlich.",
+                "en": "In polite speech, “그런데” instead of “근데” sounds a little neater. “혹시” leaves room for the possibility that she already knows. With a coworker you’re relaxed with, “근데” is perfectly natural too."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아니요, 몰랐어요. 어디로 바뀌었어요?",
+                "de": "Nein, wusste ich nicht. Wohin denn?",
+                "en": "No, I didn’t know. Where to?"
+              },
+              "followUp": {
+                "ko": "삼 층 큰 회의실로 바뀌었어요.",
+                "de": "In den großen Besprechungsraum im dritten Stock.",
+                "en": "To the big meeting room on the third floor."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "discourse_geunikka",
+      "revision": 1,
+      "level": "b1",
+      "topic": "discourse",
+      "title": {
+        "ko": "그니까! vs 그러니까 내 말은",
+        "de": "„Genau!“ oder „Ich meine…“",
+        "en": "“Exactly!” vs “What I mean is…”"
+      },
+      "sourcePhraseIds": [],
+      "base": {
+        "characterId": "sujin",
+        "context": {
+          "ko": "수진은 친한 친구예요. 아까 내가 요즘 배달을 좀 줄여야겠다고 했더니, 수진이 맞장구를 쳐요.",
+          "de": "Sujin ist eine gute Freundin. Vorhin hast du gesagt, dass du weniger Essen bestellen willst, und jetzt steigt sie darauf ein.",
+          "en": "Sujin is a close friend. Earlier you said you should order less delivery food, and now she joins in."
+        },
+        "prompt": {
+          "ko": "배달비 진짜 너무하다. 너도 이제 배달 끊을 거지?",
+          "de": "Die Liefergebühren sind echt der Wahnsinn. Du hörst jetzt auch auf zu bestellen, oder?",
+          "en": "Delivery fees are ridiculous. You’re going to quit ordering too, right?"
+        }
+      },
+      "transfer": {
+        "characterId": "andrea",
+        "context": {
+          "ko": "안드레아와는 서로 존댓말을 쓰는 동료예요. 팀 회식이 좀 잦다고 했더니, 안드레아가 내 말을 다르게 이해했어요. 오해를 차분하게 바로잡으세요.",
+          "de": "Andrea ist deine Kollegin; ihr siezt euch. Du hast gesagt, dass es ziemlich viele Teamessen gibt, und sie hat dich anders verstanden. Korrigiere das Missverständnis ruhig.",
+          "en": "Andrea is a colleague you use polite Korean with. You said there are rather a lot of team dinners, and she understood you differently. Calmly correct the misunderstanding."
+        },
+        "prompt": {
+          "ko": "그럼 회식을 아예 없애자는 말씀이세요?",
+          "de": "Sie meinen also, wir sollten die Teamessen ganz abschaffen?",
+          "en": "So you’re saying we should get rid of team dinners completely?"
+        },
+        "requiredIntentId": "clarifypolite"
+      },
+      "intents": [
+        {
+          "id": "agree",
+          "label": {
+            "ko": "‘그니까’로 맞장구치기",
+            "de": "Mit „그니까“ voll zustimmen",
+            "en": "Agree with “그니까”"
+          },
+          "expressions": [
+            {
+              "id": "geunikka",
+              "text": {
+                "ko": "그니까. 나도 이번 달은 진짜 안 시킬 거야.",
+                "de": "Genau. Ich bestelle diesen Monat echt nichts.",
+                "en": "Exactly. I’m really not ordering anything this month."
+              },
+              "effect": {
+                "ko": "‘그니까’는 ‘그러니까’를 짧게 줄인 말로, 친구 말에 ‘내 말이 그 말이야!’ 하고 세게 맞장구칠 때 써요. 말할 때 정말 자주 쓰고, 카톡에서는 ‘ㄱㄴㄲ’로 줄이기도 해요. 존댓말로는 ‘그러니까요’라고 해요.",
+                "de": "„그니까“ ist die Kurzform von „그러니까“. Damit stimmst du kräftig zu, so wie „Genau das meine ich!“. Im Gespräch hört man es ständig, im Chat schreibt man sogar nur „ㄱㄴㄲ“. Höflich heißt es „그러니까요“.",
+                "en": "“그니까” is short for “그러니까.” You use it to agree strongly, like “Exactly, that’s what I’m saying!” People say it constantly, and in chats it even shrinks to “ㄱㄴㄲ.” The polite form is “그러니까요.”"
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "그치? 우리 같이 아껴 보자.",
+                "de": "Oder? Lass uns zusammen sparen.",
+                "en": "Right? Let’s save money together."
+              },
+              "followUp": {
+                "ko": "좋아, 이번 달은 집밥이다.",
+                "de": "Gut, diesen Monat wird selbst gekocht.",
+                "en": "Deal, home cooking this month."
+              }
+            },
+            {
+              "id": "mariya",
+              "text": {
+                "ko": "그니까 말이야. 배달비만 사천 원이 넘어.",
+                "de": "Eben, sag ich doch. Allein die Liefergebühr liegt über 4.000 Won.",
+                "en": "Right? The delivery fee alone is over 4,000 won."
+              },
+              "effect": {
+                "ko": "‘그니까 말이야’는 맞장구를 더 길게, 감정을 담아 하는 말이에요. 같이 불평하거나 공감할 때 잘 어울려요. 친한 사이에서만 쓰세요.",
+                "de": "„그니까 말이야“ ist eine längere, gefühlvollere Zustimmung, so wie „Eben, sag ich doch“. Passt gut, wenn ihr zusammen meckert oder einander recht gebt. Nur unter guten Freunden.",
+                "en": "“그니까 말이야” is a longer, more emotional way to agree, like “Right? That’s what I’m saying.” It suits moments when you are complaining or sympathizing together. Use it only with close friends."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "그치? 우리 같이 아껴 보자.",
+                "de": "Oder? Lass uns zusammen sparen.",
+                "en": "Right? Let’s save money together."
+              },
+              "followUp": {
+                "ko": "좋아, 이번 달은 집밥이다.",
+                "de": "Gut, diesen Monat wird selbst gekocht.",
+                "en": "Deal, home cooking this month."
+              }
+            }
+          ]
+        },
+        {
+          "id": "clarify",
+          "label": {
+            "ko": "‘그러니까 내 말은’으로 다시 설명하기 (반말)",
+            "de": "Mit „Ich meine…“ klarstellen",
+            "en": "Clarify with “what I mean is”"
+          },
+          "expressions": [
+            {
+              "id": "mareun",
+              "text": {
+                "ko": "아니, 그러니까 내 말은 아예 끊자는 게 아니라 좀 줄이자는 거야.",
+                "de": "Nee, ich meine, nicht ganz aufhören, nur weniger bestellen.",
+                "en": "No, what I mean is, not quit completely, just cut back a bit."
+              },
+              "effect": {
+                "ko": "여기서 ‘그러니까’는 맞장구가 아니라 ‘다시 말하면’이라는 뜻이에요. ‘그러니까 내 말은’은 내 뜻이 잘못 전해졌을 때 다시 설명하는 말이에요. 짜증 섞인 목소리로 ‘그러니까!’ 하고 세게 말하면 ‘내가 아까 말했잖아’처럼 들릴 수 있으니 차분하게 말하세요.",
+                "de": "Hier ist „그러니까“ keine Zustimmung, sondern bedeutet „anders gesagt“. Mit „그러니까 내 말은“ erklärst du noch einmal, was du gemeint hast, wenn es falsch angekommen ist. Ein genervtes, scharfes „그러니까!“ klingt aber wie „Hab ich doch gerade gesagt“. Bleib also ruhig.",
+                "en": "Here “그러니까” isn’t agreement; it means “in other words.” “그러니까 내 말은” is how you re-explain when your point came across wrong. Snap “그러니까!” in an irritated voice, though, and it sounds like “I just told you,” so keep it calm."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 줄이자는 거였구나. 그건 나도 찬성.",
+                "de": "Ach, weniger, nicht gar nicht. Da bin ich dabei.",
+                "en": "Oh, you meant cut back. I’m on board with that."
+              },
+              "followUp": {
+                "ko": "응, 주말에만 시켜 먹자.",
+                "de": "Ja, lass uns nur am Wochenende bestellen.",
+                "en": "Yeah, let’s only order on weekends."
+              }
+            },
+            {
+              "id": "geugeanira",
+              "text": {
+                "ko": "그게 아니라, 매일 말고 주말에만 시키자는 거지.",
+                "de": "Nee, so mein ich das nicht. Nicht jeden Tag, nur am Wochenende.",
+                "en": "That’s not it. I just mean weekends instead of every day."
+              },
+              "effect": {
+                "ko": "‘그게 아니라’로 오해를 먼저 짚고, ‘-자는 거지’로 원래 하려던 말을 다시 정리해요. 친구 사이에서 부담 없이 쓰는 말이에요.",
+                "de": "Mit „그게 아니라“ sprichst du zuerst das Missverständnis an, mit „-자는 거지“ fasst du zusammen, was du eigentlich vorschlagen wolltest. Unter Freunden ganz unkompliziert.",
+                "en": "“그게 아니라” first flags the misunderstanding, and “-자는 거지” restates what you actually meant to suggest. Easygoing and natural between friends."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 줄이자는 거였구나. 그건 나도 찬성.",
+                "de": "Ach, weniger, nicht gar nicht. Da bin ich dabei.",
+                "en": "Oh, you meant cut back. I’m on board with that."
+              },
+              "followUp": {
+                "ko": "응, 주말에만 시켜 먹자.",
+                "de": "Ja, lass uns nur am Wochenende bestellen.",
+                "en": "Yeah, let’s only order on weekends."
+              }
+            }
+          ]
+        },
+        {
+          "id": "clarifypolite",
+          "label": {
+            "ko": "존댓말로 내 뜻 다시 설명하기 (해요체)",
+            "de": "Höflich klarstellen",
+            "en": "Clarify politely"
+          },
+          "expressions": [
+            {
+              "id": "jemareun",
+              "text": {
+                "ko": "아뇨, 그러니까 제 말은 횟수를 좀 줄이자는 거예요.",
+                "de": "Nein, ich meine, wir sollten sie nur etwas seltener machen.",
+                "en": "No, what I mean is that we should have them a bit less often."
+              },
+              "effect": {
+                "ko": "‘그러니까 제 말은’은 회의나 토론에서도 자주 써요. 존댓말로 말하고 목소리를 낮추면 오해를 정중하게 바로잡을 수 있어요. 같은 말을 여러 번 하게 되면 ‘다시 말씀드리면’처럼 바꿔 말해도 좋아요.",
+                "de": "„그러니까 제 말은“ hört man auch oft in Besprechungen und Diskussionen. Höflich und ruhig gesagt, korrigierst du damit ein Missverständnis respektvoll. Wenn du dich mehrmals wiederholen musst, kannst du auch „다시 말씀드리면“ („anders gesagt“) nehmen.",
+                "en": "“그러니까 제 말은” is common in meetings and discussions too. In polite speech and a calm voice, it corrects a misunderstanding respectfully. If you find yourself repeating it, switch to “다시 말씀드리면” (“to put it another way”)."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 그런 뜻이었군요. 그럼 한 달에 몇 번이 좋을까요?",
+                "de": "Ach, so war das gemeint. Wie oft im Monat wäre dann gut?",
+                "en": "Oh, so that’s what you meant. How many times a month would be good, then?"
+              },
+              "followUp": {
+                "ko": "한 달에 한 번 정도면 좋을 것 같아요.",
+                "de": "Etwa einmal im Monat fände ich gut.",
+                "en": "About once a month would be good, I think."
+              }
+            },
+            {
+              "id": "geugeaniragoyo",
+              "text": {
+                "ko": "아, 그게 아니라, 조금 덜 자주 하면 좋겠다는 뜻이었어요.",
+                "de": "Oh, nein, ich meinte nur, dass es schön wäre, sie etwas seltener zu machen.",
+                "en": "Oh, no, I just meant it would be nice to have them a bit less often."
+              },
+              "effect": {
+                "ko": "‘그게 아니라’는 존댓말 대화에서도 자연스러워요. ‘-면 좋겠다는 뜻이었어요’로 내 바람을 부드럽게 말해서, 회사 일에 대한 의견도 덜 날카롭게 들려요.",
+                "de": "„그게 아니라“ passt auch ins höfliche Gespräch. Mit „-면 좋겠다는 뜻이었어요“ formulierst du deinen Wunsch weich, so klingt deine Meinung zu Firmenthemen weniger scharf.",
+                "en": "“그게 아니라” is natural in polite conversation too. Phrasing your wish softly with “-면 좋겠다는 뜻이었어요” makes an opinion about work matters sound less pointed."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아, 그런 뜻이었군요. 그럼 한 달에 몇 번이 좋을까요?",
+                "de": "Ach, so war das gemeint. Wie oft im Monat wäre dann gut?",
+                "en": "Oh, so that’s what you meant. How many times a month would be good, then?"
+              },
+              "followUp": {
+                "ko": "한 달에 한 번 정도면 좋을 것 같아요.",
+                "de": "Etwa einmal im Monat fände ich gut.",
+                "en": "About once a month would be good, I think."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "discourse_reaction_news",
+      "revision": 1,
+      "level": "b1",
+      "topic": "discourse",
+      "title": {
+        "ko": "헐, 대박! vs 정말요?",
+        "de": "„Krass!“ oder „Wirklich?“",
+        "en": "“No way!” vs “Really?”"
+      },
+      "sourcePhraseIds": [],
+      "base": {
+        "characterId": "maya",
+        "context": {
+          "ko": "마야는 친한 친구예요. 카페에서 만났는데 마야가 좋은 소식을 전해요.",
+          "de": "Maya ist eine gute Freundin. Ihr trefft euch im Café, und sie hat gute Neuigkeiten.",
+          "en": "Maya is a close friend. You meet at a café and she has good news."
+        },
+        "prompt": {
+          "ko": "나 다음 달에 회사 옮겨! 오늘 합격 연락 받았어.",
+          "de": "Ich wechsle nächsten Monat den Job! Heute kam die Zusage.",
+          "en": "I’m switching jobs next month! I got the offer today."
+        }
+      },
+      "transfer": {
+        "characterId": "coworker",
+        "context": {
+          "ko": "같은 팀 선배와 탕비실에서 마주쳤어요. 서로 존댓말을 쓰고, 선배는 나보다 열 살쯤 많아요. 선배가 좋은 소식을 전해요. 선배에게 맞게 축하하세요.",
+          "de": "In der Teeküche triffst du eine Kollegin aus deinem Team, die etwa zehn Jahre älter ist als du. Ihr siezt euch. Sie erzählt dir eine gute Nachricht. Gratuliere so, wie es zu ihr passt.",
+          "en": "You run into a senior teammate in the office kitchen. You use polite Korean, and she is about ten years older than you. She shares some good news. Congratulate her in a way that fits."
+        },
+        "prompt": {
+          "ko": "저 다음 달에 회사 옮겨요. 오늘 연락 받았어요.",
+          "de": "Ich wechsle nächsten Monat die Firma. Heute kam die Zusage.",
+          "en": "I’m moving to another company next month. I heard back today."
+        },
+        "requiredIntentId": "polite"
+      },
+      "intents": [
+        {
+          "id": "hype",
+          "label": {
+            "ko": "‘헐’, ‘대박’으로 크게 반응하기 (반말)",
+            "de": "Mit „헐“ und „대박“ groß reagieren",
+            "en": "React big with “헐” and “대박”"
+          },
+          "expressions": [
+            {
+              "id": "daebak",
+              "text": {
+                "ko": "헐, 대박! 진짜 축하해!",
+                "de": "Krass, Wahnsinn! Herzlichen Glückwunsch!",
+                "en": "No way, that’s amazing! Congrats!"
+              },
+              "effect": {
+                "ko": "‘헐’은 깜짝 놀랐을 때, ‘대박’은 아주 좋거나 놀라운 일에 쓰는 말이에요. 친구의 좋은 소식에 같이 신나서 반응하면 진심으로 기뻐한다는 게 전해져요. 둘 다 아주 편한 말이라 선배, 선생님, 손님에게는 쓰지 않아요.",
+                "de": "„헐“ drückt Überraschung aus, „대박“ sagt man bei etwas richtig Gutem oder Erstaunlichem, etwa „Wahnsinn!“. Wenn du dich so mitfreust, merkt deine Freundin, dass du es ehrlich meinst. Beides ist sehr locker, also nicht bei Vorgesetzten, Lehrkräften oder Kunden.",
+                "en": "“헐” expresses surprise, and “대박” is for something really great or amazing, like “awesome!” Getting excited with your friend shows you are genuinely happy for her. Both are very casual, so not for seniors, teachers or customers."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "고마워! 오늘 저녁은 내가 쏠게.",
+                "de": "Danke! Heute Abend geht auf mich.",
+                "en": "Thanks! Dinner’s on me tonight."
+              },
+              "followUp": {
+                "ko": "좋아, 맛있는 거 먹으러 가자.",
+                "de": "Super, lass uns was Leckeres essen gehen.",
+                "en": "Great, let’s go get something good."
+              }
+            },
+            {
+              "id": "jinjja",
+              "text": {
+                "ko": "진짜? 와, 완전 잘됐다!",
+                "de": "Echt jetzt? Wow, wie schön für dich!",
+                "en": "Seriously? Wow, that’s so great!"
+              },
+              "effect": {
+                "ko": "‘진짜?’는 정말 묻는 게 아니라 ‘믿을 수 없을 만큼 좋다’는 반응이에요. ‘완전 잘됐다’까지 붙이면 내 일처럼 기뻐하는 느낌이 나요. 친한 친구에게 딱 맞아요.",
+                "de": "„진짜?“ ist keine echte Frage, sondern heißt: „Das ist ja unglaublich gut!“. Mit „완전 잘됐다“ freust du dich, als wäre es deine eigene Nachricht. Genau richtig bei guten Freunden.",
+                "en": "“진짜?” isn’t a real question; it means “that’s unbelievably good!” Adding “완전 잘됐다” sounds as happy as if it were your own news. Perfect for a close friend."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "고마워! 오늘 저녁은 내가 쏠게.",
+                "de": "Danke! Heute Abend geht auf mich.",
+                "en": "Thanks! Dinner’s on me tonight."
+              },
+              "followUp": {
+                "ko": "좋아, 맛있는 거 먹으러 가자.",
+                "de": "Super, lass uns was Leckeres essen gehen.",
+                "en": "Great, let’s go get something good."
+              }
+            }
+          ]
+        },
+        {
+          "id": "flat",
+          "label": {
+            "ko": "짧게만 반응하기",
+            "de": "Nur knapp reagieren",
+            "en": "Give a flat reaction"
+          },
+          "expressions": [
+            {
+              "id": "geurae",
+              "text": {
+                "ko": "아, 그래?",
+                "de": "Ach so?",
+                "en": "Oh, really?"
+              },
+              "effect": {
+                "ko": "‘아, 그래?’는 평범한 소식에는 괜찮지만, 친구가 신나서 전한 큰 소식에 이렇게만 답하면 관심이 없거나 샘내는 것처럼 들릴 수 있어요. 한국어에서는 좋은 소식에 크게 반응해 주는 게 예의예요.",
+                "de": "„아, 그래?“ passt bei alltäglichen Neuigkeiten. Auf eine große, freudige Nachricht so knapp zu antworten, kann aber desinteressiert oder sogar neidisch wirken. Im Koreanischen gehört es zum guten Ton, sich bei guten Nachrichten deutlich mitzufreuen.",
+                "en": "“아, 그래?” is fine for ordinary news, but answering a friend’s big, excited news this way can sound uninterested or even jealous. In Korean, reacting warmly and visibly to good news is part of good manners."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "…응. 너 별로 안 기뻐 보인다?",
+                "de": "…Ja. Du wirkst nicht gerade begeistert?",
+                "en": "…Yeah. You don’t seem very happy for me?"
+              },
+              "followUp": {
+                "ko": "아니, 너무 놀라서 그래. 진짜 축하해!",
+                "de": "Doch, ich bin nur total überrascht. Herzlichen Glückwunsch!",
+                "en": "No, I’m just so surprised. Congrats, really!"
+              }
+            },
+            {
+              "id": "okay",
+              "text": {
+                "ko": "오, 잘됐네.",
+                "de": "Oh, schön.",
+                "en": "Oh, nice."
+              },
+              "effect": {
+                "ko": "축하하는 말이긴 하지만 너무 담담해서 친구는 서운할 수 있어요. 같은 말이라도 ‘와, 진짜 잘됐네!’처럼 감탄사와 ‘진짜’를 더하면 훨씬 따뜻해져요.",
+                "de": "Es ist zwar ein Glückwunsch, klingt aber so nüchtern, dass deine Freundin enttäuscht sein kann. Mit Ausruf und „진짜“, also „와, 진짜 잘됐네!“, wird es viel wärmer.",
+                "en": "It is congratulations, but so low-key that your friend may feel let down. Add an exclamation and “진짜,” as in “와, 진짜 잘됐네!”, and it becomes much warmer."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "…응. 너 별로 안 기뻐 보인다?",
+                "de": "…Ja. Du wirkst nicht gerade begeistert?",
+                "en": "…Yeah. You don’t seem very happy for me?"
+              },
+              "followUp": {
+                "ko": "아니, 너무 놀라서 그래. 진짜 축하해!",
+                "de": "Doch, ich bin nur total überrascht. Herzlichen Glückwunsch!",
+                "en": "No, I’m just so surprised. Congrats, really!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "polite",
+          "label": {
+            "ko": "존댓말로 축하하기 (해요체)",
+            "de": "Höflich gratulieren",
+            "en": "Congratulate politely"
+          },
+          "expressions": [
+            {
+              "id": "jeongmalyo",
+              "text": {
+                "ko": "와, 정말요? 축하드려요!",
+                "de": "Oh, wirklich? Herzlichen Glückwunsch!",
+                "en": "Oh, really? Congratulations!"
+              },
+              "effect": {
+                "ko": "‘정말요?’는 ‘진짜?’의 공손한 말이에요. ‘축하드려요’로 상대를 높여서, 선배에게도 기쁜 마음을 예의 바르게 전할 수 있어요. 아주 편한 선배라면 ‘진짜요?’도 쓰지만, ‘헐’, ‘대박’은 친구끼리만 써요.",
+                "de": "„정말요?“ ist die höfliche Form von „진짜?“. Mit „축하드려요“ gratulierst du respektvoll, so kommt deine Freude auch bei Älteren gut an. Bei sehr vertrauten Kolleginnen geht auch „진짜요?“, aber „헐“ und „대박“ bleiben unter Freunden.",
+                "en": "“정말요?” is the polite version of “진짜?” and “축하드려요” honors the other person, so you can share your joy respectfully with someone senior. With a very relaxed senior, “진짜요?” works too, but “헐” and “대박” stay among friends."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "고마워요. 그동안 많이 도와줘서 고마웠어요.",
+                "de": "Danke. Und danke, dass Sie mir die ganze Zeit so geholfen haben.",
+                "en": "Thank you. And thanks for all your help."
+              },
+              "followUp": {
+                "ko": "저도 많이 배웠어요. 자주 연락드릴게요.",
+                "de": "Ich habe auch viel gelernt. Ich melde mich regelmäßig.",
+                "en": "I learned a lot too. I’ll keep in touch."
+              }
+            },
+            {
+              "id": "jaldwaenneyo",
+              "text": {
+                "ko": "아, 그래요? 정말 잘됐네요. 축하해요.",
+                "de": "Ach, wirklich? Das freut mich sehr für Sie. Glückwunsch!",
+                "en": "Oh, really? That’s wonderful. Congratulations."
+              },
+              "effect": {
+                "ko": "같은 ‘아, 그래요?’라도 ‘정말 잘됐네요’를 바로 붙이면 따뜻한 축하가 돼요. ‘-네요’로 지금 느낀 기쁨을 자연스럽게 표현해요.",
+                "de": "Auch „아, 그래요?“ wird zu einem herzlichen Glückwunsch, wenn du direkt „정말 잘됐네요“ anhängst. Mit „-네요“ drückst du deine spontane Freude natürlich aus.",
+                "en": "Even “아, 그래요?” becomes a warm congratulation when you add “정말 잘됐네요” right away. “-네요” expresses your joy in the moment naturally."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "고마워요. 그동안 많이 도와줘서 고마웠어요.",
+                "de": "Danke. Und danke, dass Sie mir die ganze Zeit so geholfen haben.",
+                "en": "Thank you. And thanks for all your help."
+              },
+              "followUp": {
+                "ko": "저도 많이 배웠어요. 자주 연락드릴게요.",
+                "de": "Ich habe auch viel gelernt. Ich melde mich regelmäßig.",
+                "en": "I learned a lot too. I’ll keep in touch."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "discourse_ani_geunde",
+      "revision": 1,
+      "level": "b2",
+      "topic": "discourse",
+      "title": {
+        "ko": "아니 근데, 편들기일까 따지기일까",
+        "de": "„Nee, aber…“: Mitgefühl oder Angriff?",
+        "en": "“No but…”: sympathy or attack?"
+      },
+      "sourcePhraseIds": [],
+      "base": {
+        "characterId": "christian",
+        "context": {
+          "ko": "크리스티안은 친한 친구예요. 저녁을 먹다가 크리스티안이 속상한 소식을 털어놓아요.",
+          "de": "Christian ist ein guter Freund. Beim Abendessen erzählt er dir etwas, das ihn ärgert.",
+          "en": "Christian is a close friend. Over dinner, he tells you some frustrating news."
+        },
+        "prompt": {
+          "ko": "집주인이 다음 달부터 월세를 십만 원 올린대. 문자로 딱 한 줄 왔어.",
+          "de": "Ab nächstem Monat soll ich 100.000 Won mehr Miete zahlen. Kam per SMS, ein einziger Satz.",
+          "en": "My landlord is putting the rent up by 100,000 won from next month. Just a one-line text."
+        }
+      },
+      "transfer": {
+        "characterId": "landlord",
+        "context": {
+          "ko": "이번에는 내 일이에요. 집주인이 직접 찾아와서 월세 이야기를 꺼냈어요. 서로 존댓말을 쓰고, 앞으로도 계속 볼 사이예요. 따지지 말고 이유와 계약 내용을 차분하게 물어보세요.",
+          "de": "Diesmal geht es um dich. Deine Vermieterin kommt persönlich vorbei und spricht die Miete an. Ihr siezt euch und werdet noch länger miteinander zu tun haben. Frag ruhig nach dem Grund und dem Vertrag, ohne sie anzugreifen.",
+          "en": "This time it is about you. Your landlord comes by in person and brings up the rent. You use polite Korean and will keep dealing with each other. Calmly ask about the reason and the contract instead of challenging her."
+        },
+        "prompt": {
+          "ko": "다음 달부터 월세를 십만 원 올리려고 해요.",
+          "de": "Ich möchte die Miete ab nächstem Monat um 100.000 Won erhöhen.",
+          "en": "I’m planning to raise the rent by 100,000 won from next month."
+        },
+        "requiredIntentId": "ask"
+      },
+      "intents": [
+        {
+          "id": "vent",
+          "label": {
+            "ko": "‘아니 근데’로 같이 열 내기",
+            "de": "Mit „Nee, aber…“ mitschimpfen",
+            "en": "Get worked up together with “no but…”"
+          },
+          "expressions": [
+            {
+              "id": "what",
+              "text": {
+                "ko": "아니, 갑자기 십만 원이나? 말도 안 돼.",
+                "de": "Hä? Einfach so 100.000 Won mehr? Das gibt’s doch nicht.",
+                "en": "Wait, what? 100,000 more, just like that? No way."
+              },
+              "effect": {
+                "ko": "여기서 ‘아니’는 ‘아니요’가 아니에요. ‘뭐라고? 어떻게 그래?’ 하는 놀람과 황당함을 여는 말이에요. 친구가 속상한 일을 말할 때 이렇게 반응하면 ‘나는 네 편이야’라는 뜻이 돼서 위로가 돼요.",
+                "de": "Hier heißt „아니“ nicht „nein“. Es leitet Überraschung und Empörung ein, ungefähr wie „Hä? Wie bitte?“. Wenn ein Freund dir seinen Ärger erzählt, zeigst du damit: Ich bin auf deiner Seite. Das tröstet.",
+                "en": "Here “아니” does not mean “no.” It opens surprise and disbelief, like “Wait, what?” When a friend shares something frustrating, reacting this way says “I’m on your side,” which is comforting."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "그러니까. 나도 진짜 어이없어.",
+                "de": "Eben. Ich fass es auch nicht.",
+                "en": "Right? I can’t believe it either."
+              },
+              "followUp": {
+                "ko": "계약서부터 같이 한번 보자.",
+                "de": "Lass uns erst mal zusammen in den Vertrag schauen.",
+                "en": "Let’s look at the contract together first."
+              }
+            },
+            {
+              "id": "geunde",
+              "text": {
+                "ko": "아니 근데, 그걸 그냥 문자 하나로 통보한 거야?",
+                "de": "Nee, aber mal ehrlich: Das kommt einfach so per SMS?",
+                "en": "No but seriously, they just told you by text?"
+              },
+              "effect": {
+                "ko": "‘아니 근데’는 한국 사람들이 정말 자주 쓰는 말이에요. 앞의 말을 부정하는 게 아니라, ‘잠깐, 이건 좀 이상하지 않아?’ 하고 불만이나 의문으로 넘어갈 때 써요. 친구끼리 맞장구칠 때는 자연스럽지만, 당사자인 집주인이나 윗사람에게 직접 하면 따지는 말로 들려요.",
+                "de": "„아니 근데“ hört man in Korea ständig. Es widerspricht nicht dem, was gerade gesagt wurde, sondern leitet über zu Ärger oder Zweifel, so wie „Moment mal, ist das nicht komisch?“. Unter Freunden passt das gut zum Mitschimpfen. Direkt zur Vermieterin oder zu Vorgesetzten gesagt, klingt es aber nach Streit.",
+                "en": "“아니 근데” is something Koreans say constantly. It does not deny what was just said; it shifts into a complaint or doubt, like “hang on, isn’t that weird?” Between friends it is a natural way to back each other up. Said directly to the landlord or a boss, it sounds like you are picking a fight."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "그러니까. 나도 진짜 어이없어.",
+                "de": "Eben. Ich fass es auch nicht.",
+                "en": "Right? I can’t believe it either."
+              },
+              "followUp": {
+                "ko": "계약서부터 같이 한번 보자.",
+                "de": "Lass uns erst mal zusammen in den Vertrag schauen.",
+                "en": "Let’s look at the contract together first."
+              }
+            }
+          ]
+        },
+        {
+          "id": "calm",
+          "label": {
+            "ko": "차분하게 반응하기",
+            "de": "Ruhig reagieren",
+            "en": "React calmly"
+          },
+          "expressions": [
+            {
+              "id": "heol",
+              "text": {
+                "ko": "헐, 진짜? 한 번에 많이 오르네.",
+                "de": "Krass, echt? Das ist ja auf einmal ganz schön viel.",
+                "en": "Whoa, really? That’s a big jump all at once."
+              },
+              "effect": {
+                "ko": "‘헐’은 놀랐을 때 쓰는 아주 편한 감탄사예요. 친구의 기분은 인정하면서도 같이 화를 내지는 않아서 차분하게 들려요. 윗사람이나 처음 보는 사람에게는 쓰지 않아요.",
+                "de": "„헐“ ist ein sehr lockerer Ausruf der Überraschung. Du nimmst die Gefühle deines Freundes ernst, ohne mitzuschimpfen, das wirkt gelassen. Bei Vorgesetzten oder Fremden sagt man es nicht.",
+                "en": "“헐” is a very casual exclamation of surprise. You acknowledge your friend’s feelings without getting angry along with him, so it sounds calm. You don’t use it with superiors or strangers."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아직 모르겠어. 일단 계약서부터 보려고.",
+                "de": "Weiß ich noch nicht. Ich schaue erst mal in den Vertrag.",
+                "en": "Not sure yet. I’ll check the contract first."
+              },
+              "followUp": {
+                "ko": "그래, 보고 나서 다시 얘기하자.",
+                "de": "Okay, dann reden wir danach noch mal.",
+                "en": "Okay, let’s talk again once you’ve looked."
+              }
+            },
+            {
+              "id": "move",
+              "text": {
+                "ko": "아, 진짜? 그럼 이사도 생각하고 있어?",
+                "de": "Oh, echt? Denkst du dann übers Umziehen nach?",
+                "en": "Oh, really? Are you thinking about moving, then?"
+              },
+              "effect": {
+                "ko": "놀람을 짧게 보여 주고 바로 다음 계획을 물어요. 친구가 위로보다 같이 고민해 주기를 바랄 때 좋아요. 다만 너무 빨리 해결책으로 넘어가면 서운해할 수도 있어요.",
+                "de": "Du zeigst kurz deine Überraschung und fragst gleich nach dem nächsten Schritt. Gut, wenn dein Freund eher gemeinsam überlegen als getröstet werden will. Springst du zu schnell zur Lösung, kann er sich aber übergangen fühlen.",
+                "en": "You show brief surprise and go straight to what he plans next. Good when your friend wants to think it through together rather than be comforted. Jump to solutions too fast, though, and he may feel brushed off."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아직 모르겠어. 일단 계약서부터 보려고.",
+                "de": "Weiß ich noch nicht. Ich schaue erst mal in den Vertrag.",
+                "en": "Not sure yet. I’ll check the contract first."
+              },
+              "followUp": {
+                "ko": "그래, 보고 나서 다시 얘기하자.",
+                "de": "Okay, dann reden wir danach noch mal.",
+                "en": "Okay, let’s talk again once you’ve looked."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ask",
+          "label": {
+            "ko": "이유와 계약 내용을 정중하게 묻기",
+            "de": "Höflich nach Grund und Vertrag fragen",
+            "en": "Politely ask about the reason and the contract"
+          },
+          "expressions": [
+            {
+              "id": "reason",
+              "text": {
+                "ko": "아, 그러세요? 혹시 갑자기 올리시는 이유를 여쭤봐도 될까요?",
+                "de": "Ach so? Darf ich fragen, warum die Erhöhung so plötzlich kommt?",
+                "en": "Oh, I see. May I ask why it’s going up so suddenly?"
+              },
+              "effect": {
+                "ko": "같은 놀람이라도 ‘아니 근데’ 대신 ‘아, 그러세요?’로 받으면 일단 상대 말을 들었다는 신호가 돼요. ‘여쭤봐도 될까요?’로 이유를 물으면 따지는 게 아니라 궁금한 걸 확인하는 말로 들려요.",
+                "de": "Auch wenn du überrascht bist: Mit „아, 그러세요?“ statt „아니 근데“ zeigst du zuerst, dass du zugehört hast. Mit „여쭤봐도 될까요?“ klingt die Frage nach dem Grund nicht nach Vorwurf, sondern nach ehrlichem Nachfragen.",
+                "en": "Even if you’re surprised, answering with “아, 그러세요?” instead of “아니 근데” first signals that you heard her. Asking “여쭤봐도 될까요?” makes your question sound like genuine curiosity, not an accusation."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "관리비랑 세금이 많이 올라서요. 계약서도 같이 봐요.",
+                "de": "Die Nebenkosten und Steuern sind stark gestiegen. Schauen wir gern zusammen in den Vertrag.",
+                "en": "Maintenance fees and taxes have gone up a lot. Let’s look at the contract together."
+              },
+              "followUp": {
+                "ko": "네, 확인해 보고 다시 말씀드릴게요.",
+                "de": "Gut, ich sehe es mir an und melde mich dann.",
+                "en": "All right, I’ll take a look and get back to you."
+              }
+            },
+            {
+              "id": "contract",
+              "text": {
+                "ko": "죄송한데, 계약서에는 어떻게 되어 있는지 같이 확인해 볼 수 있을까요?",
+                "de": "Entschuldigung, könnten wir zusammen nachsehen, was im Vertrag dazu steht?",
+                "en": "Sorry, could we check together what the contract says about it?"
+              },
+              "effect": {
+                "ko": "‘죄송한데’로 부드럽게 시작하고, ‘같이 확인해 볼 수 있을까요?’로 상대를 몰아세우지 않고 사실을 확인하자고 해요. 앞으로 계속 볼 사이에서 관계를 지키면서 내 권리도 챙기는 말이에요.",
+                "de": "Du beginnst weich mit „죄송한데“ und schlägst mit „같이 확인해 볼 수 있을까요?“ vor, die Fakten gemeinsam zu prüfen, statt sie in die Ecke zu drängen. So schützt du die Beziehung und achtest trotzdem auf deine Rechte.",
+                "en": "You open softly with “죄송한데” and, with “같이 확인해 볼 수 있을까요?”, suggest checking the facts together instead of cornering her. It protects an ongoing relationship while still standing up for yourself."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "관리비랑 세금이 많이 올라서요. 계약서도 같이 봐요.",
+                "de": "Die Nebenkosten und Steuern sind stark gestiegen. Schauen wir gern zusammen in den Vertrag.",
+                "en": "Maintenance fees and taxes have gone up a lot. Let’s look at the contract together."
+              },
+              "followUp": {
+                "ko": "네, 확인해 보고 다시 말씀드릴게요.",
+                "de": "Gut, ich sehe es mir an und melde mich dann.",
+                "en": "All right, I’ll take a look and get back to you."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "discourse_pushback_soft",
+      "revision": 1,
+      "level": "c1",
+      "topic": "discourse",
+      "title": {
+        "ko": "아니 그건 아니지 vs 그렇긴 한데",
+        "de": "„Nee, echt nicht“ oder „Stimmt schon, aber…“",
+        "en": "“Nah, that’s not it” vs “True, but…”"
+      },
+      "sourcePhraseIds": [],
+      "base": {
+        "characterId": "sujin",
+        "context": {
+          "ko": "수진은 오래된 친구예요. 둘이 재택근무 이야기를 하다가 의견이 갈렸어요. 편하게 반말로 이야기해요.",
+          "de": "Sujin ist eine langjährige Freundin. Ihr redet über Homeoffice und seid unterschiedlicher Meinung. Ihr sprecht locker miteinander.",
+          "en": "Sujin is a longtime friend. You are talking about working from home and disagree. You speak casually with each other."
+        },
+        "prompt": {
+          "ko": "재택하면 솔직히 다들 일 덜 하지 않아?",
+          "de": "Mal ehrlich, im Homeoffice arbeiten doch alle weniger, oder?",
+          "en": "Honestly, doesn’t everyone work less from home?"
+        }
+      },
+      "transfer": {
+        "characterId": "manager",
+        "context": {
+          "ko": "팀 회의 중이에요. 팀장님이 재택근무를 줄이자는 의견을 냈고, 다른 팀원들도 듣고 있어요. 팀장님 말을 먼저 인정하고 다른 의견을 정중하게 말하세요.",
+          "de": "Ihr seid im Teammeeting. Dein Teamleiter schlägt vor, weniger Homeoffice zu erlauben, und das ganze Team hört zu. Erkenne seinen Punkt zuerst an und bring dann höflich deine andere Sicht ein.",
+          "en": "You are in a team meeting. Your team lead suggests cutting back on working from home, and the whole team is listening. Acknowledge his point first, then politely give a different view."
+        },
+        "prompt": {
+          "ko": "재택을 하면 아무래도 업무 효율이 떨어지는 것 같아요.",
+          "de": "Im Homeoffice leidet die Effizienz einfach, finde ich.",
+          "en": "I feel that efficiency inevitably drops when people work from home."
+        },
+        "requiredIntentId": "formal"
+      },
+      "intents": [
+        {
+          "id": "blunt",
+          "label": {
+            "ko": "‘아니’로 바로 반박하기",
+            "de": "Mit „아니“ direkt widersprechen",
+            "en": "Push back directly with “아니”"
+          },
+          "expressions": [
+            {
+              "id": "geugeon",
+              "text": {
+                "ko": "아니, 그건 아니지.",
+                "de": "Nee, das stimmt so nicht.",
+                "en": "Nah, that’s not true."
+              },
+              "effect": {
+                "ko": "이때 ‘아니’는 강한 반대예요. 오래된 친구끼리 편하게 토론할 때는 오히려 솔직하고 친근하게 들릴 수 있어요. 하지만 말투가 세서, 친하지 않은 사람에게 쓰면 상대 말을 무시하는 것처럼 들려요.",
+                "de": "Hier ist „아니“ ein klarer Widerspruch. Unter langjährigen Freunden kann das in einer lockeren Diskussion sogar ehrlich und vertraut wirken. Weil es aber hart klingt, wirkt es bei Menschen, die dir nicht nahestehen, als würdest du ihre Meinung abtun.",
+                "en": "Here “아니” is a strong objection. Between old friends debating casually, it can even come across as honest and familiar. But it is blunt, so with people you are not close to it sounds dismissive."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아니 왜, 내 주변은 진짜 그렇던데?",
+                "de": "Wieso denn, bei mir im Umfeld ist das echt so.",
+                "en": "Why not? That’s really how it is with people I know."
+              },
+              "followUp": {
+                "ko": "그건 사람마다 다르지. 나는 집에서 더 집중돼.",
+                "de": "Das ist doch bei jedem anders. Ich kann mich zu Hause besser konzentrieren.",
+                "en": "That depends on the person. I focus better at home."
+              }
+            },
+            {
+              "id": "ilban",
+              "text": {
+                "ko": "아니 근데, 그건 너무 일반화 아니야?",
+                "de": "Nee, aber ist das nicht ein bisschen pauschal?",
+                "en": "No but, isn’t that a bit of a generalization?"
+              },
+              "effect": {
+                "ko": "‘아니 근데’로 시작하면 ‘잠깐, 그 말은 좀 이상한데?’ 하고 반박에 들어가는 신호가 돼요. 친구 사이 토론에서는 자연스럽지만, 회의에서 윗사람에게 하면 정면으로 맞서는 것처럼 들려요. 한국 회사에서는 특히 조심해야 하는 말이에요.",
+                "de": "Mit „아니 근데“ signalisierst du: „Moment, da stimmt was nicht“, und gehst zum Widerspruch über. In Diskussionen unter Freunden ist das normal, im Meeting gegenüber Vorgesetzten klingt es aber nach offener Konfrontation. In koreanischen Firmen solltest du damit besonders vorsichtig sein.",
+                "en": "Starting with “아니 근데” signals “hang on, something’s off” and launches a rebuttal. Normal in a debate between friends, but in a meeting with your boss it sounds like open confrontation. In Korean workplaces this one calls for real care."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "아니 왜, 내 주변은 진짜 그렇던데?",
+                "de": "Wieso denn, bei mir im Umfeld ist das echt so.",
+                "en": "Why not? That’s really how it is with people I know."
+              },
+              "followUp": {
+                "ko": "그건 사람마다 다르지. 나는 집에서 더 집중돼.",
+                "de": "Das ist doch bei jedem anders. Ich kann mich zu Hause besser konzentrieren.",
+                "en": "That depends on the person. I focus better at home."
+              }
+            }
+          ]
+        },
+        {
+          "id": "yield",
+          "label": {
+            "ko": "먼저 인정하고 내 의견 말하기 (반말)",
+            "de": "Erst zustimmen, dann widersprechen",
+            "en": "Concede first, then disagree"
+          },
+          "expressions": [
+            {
+              "id": "itgin",
+              "text": {
+                "ko": "그런 사람도 있긴 하지. 근데 나는 오히려 집에서 더 집중되더라.",
+                "de": "Solche Leute gibt’s schon. Ich kann mich zu Hause aber sogar besser konzentrieren.",
+                "en": "Some people, sure. But I actually find I focus better at home."
+              },
+              "effect": {
+                "ko": "‘-긴 하지’로 상대 말에 맞는 부분이 있다고 먼저 인정하고, ‘근데’로 내 경험을 말해요. 같은 반대라도 훨씬 부드럽고, 상대도 내 말을 들을 마음이 생겨요.",
+                "de": "Mit „-긴 하지“ gibst du zuerst zu, dass etwas dran ist, und mit „근데“ erzählst du deine eigene Erfahrung. Es bleibt ein Widerspruch, klingt aber viel weicher, und die andere Person hört eher zu.",
+                "en": "With “-긴 하지” you first concede there is something to it, then use “근데” to share your own experience. It is still disagreement, but much softer, and the other person is more willing to listen."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "음, 그건 그렇네. 사람마다 다르긴 하지.",
+                "de": "Hm, stimmt auch wieder. Ist wohl bei jedem anders.",
+                "en": "Hm, fair enough. It does depend on the person."
+              },
+              "followUp": {
+                "ko": "응, 결국 일하는 방식 차이 같아.",
+                "de": "Ja, am Ende ist es wohl eine Frage des Arbeitsstils.",
+                "en": "Yeah, in the end it’s probably about how people work."
+              }
+            },
+            {
+              "id": "majneun",
+              "text": {
+                "ko": "맞는 말이긴 한데, 다 그렇다고 하기는 좀 어렵지 않아?",
+                "de": "Da ist schon was dran, aber kann man das wirklich für alle sagen?",
+                "en": "There’s some truth to that, but can you really say it about everyone?"
+              },
+              "effect": {
+                "ko": "‘맞는 말이긴 한데’는 한국 사람들이 반대 의견을 꺼낼 때 정말 자주 쓰는 완충 표현이에요. 끝을 ‘-지 않아?’로 물어서, 내 생각을 강요하지 않고 같이 생각해 보자는 느낌을 줘요.",
+                "de": "„맞는 말이긴 한데“ ist ein Polster, das Koreaner sehr oft benutzen, bevor sie widersprechen, ähnlich wie „Da ist schon was dran, aber…“. Mit der Frage „-지 않아?“ am Ende drängst du deine Meinung nicht auf, sondern lädst zum gemeinsamen Nachdenken ein.",
+                "en": "“맞는 말이긴 한데” is a cushion Koreans use all the time before disagreeing, like “There’s some truth to that, but…” Ending on the question “-지 않아?” invites the other person to think it through with you rather than pushing your view."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "음, 그건 그렇네. 사람마다 다르긴 하지.",
+                "de": "Hm, stimmt auch wieder. Ist wohl bei jedem anders.",
+                "en": "Hm, fair enough. It does depend on the person."
+              },
+              "followUp": {
+                "ko": "응, 결국 일하는 방식 차이 같아.",
+                "de": "Ja, am Ende ist es wohl eine Frage des Arbeitsstils.",
+                "en": "Yeah, in the end it’s probably about how people work."
+              }
+            }
+          ]
+        },
+        {
+          "id": "formal",
+          "label": {
+            "ko": "회의에서 정중하게 다른 의견 말하기",
+            "de": "Im Meeting höflich widersprechen",
+            "en": "Disagree politely in a meeting"
+          },
+          "expressions": [
+            {
+              "id": "illi",
+              "text": {
+                "ko": "말씀하신 부분도 일리가 있는데요, 재택 때 성과가 더 좋았다는 자료도 있어서요.",
+                "de": "Da ist sicher etwas dran. Es gibt allerdings auch Zahlen, nach denen die Ergebnisse im Homeoffice besser waren.",
+                "en": "That’s a fair point. There’s also data showing results were better when people worked from home, though."
+              },
+              "effect": {
+                "ko": "‘일리가 있는데요’로 팀장님 의견을 먼저 존중하고, 반대 근거는 ‘-어서요’로 끝내 여운을 남겨요. ‘아니 근데’와 똑같이 반대하는 말이지만, 듣는 사람은 공격이 아니라 의견을 보태는 말로 받아들여요.",
+                "de": "Mit „일리가 있는데요“ würdigst du zuerst die Meinung deines Teamleiters. Das Gegenargument lässt du mit „-어서요“ offen ausklingen. Inhaltlich widersprichst du genauso wie mit „아니 근데“, aber es kommt als Beitrag an, nicht als Angriff.",
+                "en": "“일리가 있는데요” first shows respect for your team lead’s view, and ending your counterpoint on “-어서요” leaves it open. You disagree just as much as with “아니 근데,” but it lands as a contribution, not an attack."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "좋은 지적이네요. 그 부분도 같이 검토해 봅시다.",
+                "de": "Guter Punkt. Das schauen wir uns auch gemeinsam an.",
+                "en": "Good point. Let’s look into that as well."
+              },
+              "followUp": {
+                "ko": "네, 관련 자료를 정리해서 공유드리겠습니다.",
+                "de": "Gern, ich stelle die passenden Unterlagen zusammen und teile sie.",
+                "en": "Sure, I’ll put the relevant material together and share it."
+              }
+            },
+            {
+              "id": "dalliseo",
+              "text": {
+                "ko": "그렇게 볼 수도 있을 것 같습니다. 다만 업무 성격에 따라 다르지 않을까 싶습니다.",
+                "de": "So kann man das sicher sehen. Ich frage mich nur, ob es nicht auch von der Art der Arbeit abhängt.",
+                "en": "That’s one way to see it. I do wonder, though, whether it depends on the type of work."
+              },
+              "effect": {
+                "ko": "‘그렇게 볼 수도 있을 것 같습니다’로 상대 관점을 인정하고, ‘다만’과 ‘-지 않을까 싶습니다’로 내 의견을 한 발 물러서서 말해요. 여러 사람 앞에서 윗사람과 다른 의견을 말할 때 가장 안전한 방식이에요.",
+                "de": "Mit „그렇게 볼 수도 있을 것 같습니다“ erkennst du die Sichtweise an. Mit „다만“ und „-지 않을까 싶습니다“ bringst du deine Meinung zurückhaltend ein. Das ist die sicherste Art, vor anderen einem Vorgesetzten zu widersprechen.",
+                "en": "“그렇게 볼 수도 있을 것 같습니다” acknowledges the other view, and “다만” plus “-지 않을까 싶습니다” lets you voice yours while stepping back slightly. It is the safest way to disagree with a superior in front of others."
+              },
+              "grammarValid": true,
+              "partnerReply": {
+                "ko": "좋은 지적이네요. 그 부분도 같이 검토해 봅시다.",
+                "de": "Guter Punkt. Das schauen wir uns auch gemeinsam an.",
+                "en": "Good point. Let’s look into that as well."
+              },
+              "followUp": {
+                "ko": "네, 관련 자료를 정리해서 공유드리겠습니다.",
+                "de": "Gern, ich stelle die passenden Unterlagen zusammen und teile sie.",
+                "en": "Sure, I’ll put the relevant material together and share it."
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }
