@@ -1069,7 +1069,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "이라고2 문장 만들기",
@@ -1108,9 +1108,9 @@
               "그 도움은 전적으로 유익했다."
             ],
             "explanation": {
-              "ko": "예: 도움이라고 내민 것이 오히려 짐이 되었다. 의미가 다른 예: 그 도움은 전적으로 유익했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 도움이라고 내민 것이 오히려 짐이 되었다. Meaning or register error: 그 도움은 전적으로 유익했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 도움이라고 내민 것이 오히려 짐이 되었다. Fehler bei Bedeutung oder Register: 그 도움은 전적으로 유익했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 도움이라고 내민 것이 오히려 짐이 되었다. 뜻이나 말투가 달라진 예: 그 도움은 전적으로 유익했다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 도움이라고 내민 것이 오히려 짐이 되었다. Wrong meaning or register: 그 도움은 전적으로 유익했다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 도움이라고 내민 것이 오히려 짐이 되었다. Falsch in Bedeutung oder Ton: 그 도움은 전적으로 유익했다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1137,9 +1137,9 @@
               "그 조언에는 자세한 설명이 있었다."
             ],
             "explanation": {
-              "ko": "예: 조언이라고 한 말이 설명도 없이 명령뿐이었다. 의미가 다른 예: 그 조언에는 자세한 설명이 있었다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 조언이라고 한 말이 설명도 없이 명령뿐이었다. Meaning or register error: 그 조언에는 자세한 설명이 있었다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 조언이라고 한 말이 설명도 없이 명령뿐이었다. Fehler bei Bedeutung oder Register: 그 조언에는 자세한 설명이 있었다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 조언이라고 한 말이 설명도 없이 명령뿐이었다. 뜻이나 말투가 달라진 예: 그 조언에는 자세한 설명이 있었다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 조언이라고 한 말이 설명도 없이 명령뿐이었다. Wrong meaning or register: 그 조언에는 자세한 설명이 있었다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 조언이라고 한 말이 설명도 없이 명령뿐이었다. Falsch in Bedeutung oder Ton: 그 조언에는 자세한 설명이 있었다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1155,7 +1155,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "이라고는 문장 만들기",
@@ -1194,9 +1194,9 @@
               "대답이 전혀 없었다."
             ],
             "explanation": {
-              "ko": "예: 대답이라고는 짧은 한마디뿐이었다. 의미가 다른 예: 대답이 전혀 없었다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 대답이라고는 짧은 한마디뿐이었다. Meaning or register error: 대답이 전혀 없었다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 대답이라고는 짧은 한마디뿐이었다. Fehler bei Bedeutung oder Register: 대답이 전혀 없었다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 대답이라고는 짧은 한마디뿐이었다. 뜻이나 말투가 달라진 예: 대답이 전혀 없었다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 대답이라고는 짧은 한마디뿐이었다. Wrong meaning or register: 대답이 전혀 없었다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 대답이라고는 짧은 한마디뿐이었다. Falsch in Bedeutung oder Ton: 대답이 전혀 없었다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1223,9 +1223,9 @@
               "출처가 다른 근거가 여러 개 있었다."
             ],
             "explanation": {
-              "ko": "예: 근거라고는 출처 없는 메모 하나뿐이었다. 의미가 다른 예: 출처가 다른 근거가 여러 개 있었다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 근거라고는 출처 없는 메모 하나뿐이었다. Meaning or register error: 출처가 다른 근거가 여러 개 있었다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 근거라고는 출처 없는 메모 하나뿐이었다. Fehler bei Bedeutung oder Register: 출처가 다른 근거가 여러 개 있었다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 근거라고는 출처 없는 메모 하나뿐이었다. 뜻이나 말투가 달라진 예: 출처가 다른 근거가 여러 개 있었다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 근거라고는 출처 없는 메모 하나뿐이었다. Wrong meaning or register: 출처가 다른 근거가 여러 개 있었다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 근거라고는 출처 없는 메모 하나뿐이었다. Falsch in Bedeutung oder Ton: 출처가 다른 근거가 여러 개 있었다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1413,7 +1413,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "이라면 문장 만들기",
@@ -1452,9 +1452,9 @@
               "누구나 밤새 책을 읽어야 한다."
             ],
             "explanation": {
-              "ko": "예: 책이라면 밤을 새워서라도 읽는 사람이다. 의미가 다른 예: 누구나 밤새 책을 읽어야 한다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 책이라면 밤을 새워서라도 읽는 사람이다. Meaning or register error: 누구나 밤새 책을 읽어야 한다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 책이라면 밤을 새워서라도 읽는 사람이다. Fehler bei Bedeutung oder Register: 누구나 밤새 책을 읽어야 한다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 책이라면 밤을 새워서라도 읽는 사람이다. 뜻이나 말투가 달라진 예: 누구나 밤새 책을 읽어야 한다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 책이라면 밤을 새워서라도 읽는 사람이다. Wrong meaning or register: 누구나 밤새 책을 읽어야 한다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 책이라면 밤을 새워서라도 읽는 사람이다. Falsch in Bedeutung oder Ton: 누구나 밤새 책을 읽어야 한다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1481,9 +1481,9 @@
               "그 사람은 모든 메모의 사실성을 검증했다."
             ],
             "explanation": {
-              "ko": "예: 기록이라면 작은 메모도 모아 두는 사람이다. 의미가 다른 예: 그 사람은 모든 메모의 사실성을 검증했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 기록이라면 작은 메모도 모아 두는 사람이다. Meaning or register error: 그 사람은 모든 메모의 사실성을 검증했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 기록이라면 작은 메모도 모아 두는 사람이다. Fehler bei Bedeutung oder Register: 그 사람은 모든 메모의 사실성을 검증했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 기록이라면 작은 메모도 모아 두는 사람이다. 뜻이나 말투가 달라진 예: 그 사람은 모든 메모의 사실성을 검증했다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 기록이라면 작은 메모도 모아 두는 사람이다. Wrong meaning or register: 그 사람은 모든 메모의 사실성을 검증했다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 기록이라면 작은 메모도 모아 두는 사람이다. Falsch in Bedeutung oder Ton: 그 사람은 모든 메모의 사실성을 검증했다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1585,7 +1585,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-던가1 문장 만들기",
@@ -1624,9 +1624,9 @@
               "제가 직접 가서 그곳이 조용함을 확인했어요."
             ],
             "explanation": {
-              "ko": "예: 직접 가 보니 그곳은 조용하던가요? 의미가 다른 예: 제가 직접 가서 그곳이 조용함을 확인했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 직접 가 보니 그곳은 조용하던가요? Meaning or register error: 제가 직접 가서 그곳이 조용함을 확인했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 직접 가 보니 그곳은 조용하던가요? Fehler bei Bedeutung oder Register: 제가 직접 가서 그곳이 조용함을 확인했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 직접 가 보니 그곳은 조용하던가요? 뜻이나 말투가 달라진 예: 제가 직접 가서 그곳이 조용함을 확인했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 직접 가 보니 그곳은 조용하던가요? Wrong meaning or register: 제가 직접 가서 그곳이 조용함을 확인했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 직접 가 보니 그곳은 조용하던가요? Falsch in Bedeutung oder Ton: 제가 직접 가서 그곳이 조용함을 확인했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1653,9 +1653,9 @@
               "제가 읽어서 설명이 자세함을 검증했어요."
             ],
             "explanation": {
-              "ko": "예: 직접 읽어 보니 설명은 자세하던가요? 의미가 다른 예: 제가 읽어서 설명이 자세함을 검증했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 직접 읽어 보니 설명은 자세하던가요? Meaning or register error: 제가 읽어서 설명이 자세함을 검증했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 직접 읽어 보니 설명은 자세하던가요? Fehler bei Bedeutung oder Register: 제가 읽어서 설명이 자세함을 검증했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 직접 읽어 보니 설명은 자세하던가요? 뜻이나 말투가 달라진 예: 제가 읽어서 설명이 자세함을 검증했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 직접 읽어 보니 설명은 자세하던가요? Wrong meaning or register: 제가 읽어서 설명이 자세함을 검증했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 직접 읽어 보니 설명은 자세하던가요? Falsch in Bedeutung oder Ton: 제가 읽어서 설명이 자세함을 검증했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1671,7 +1671,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-는다던가1 문장 만들기",
@@ -1710,9 +1710,9 @@
               "자료를 이미 제출했습니다."
             ],
             "explanation": {
-              "ko": "예: 자료를 누구에게 제출하라던가요? 의미가 다른 예: 자료를 이미 제출했습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 자료를 누구에게 제출하라던가요? Meaning or register error: 자료를 이미 제출했습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 자료를 누구에게 제출하라던가요? Fehler bei Bedeutung oder Register: 자료를 이미 제출했습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 자료를 누구에게 제출하라던가요? 뜻이나 말투가 달라진 예: 자료를 이미 제출했습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 자료를 누구에게 제출하라던가요? Wrong meaning or register: 자료를 이미 제출했습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 자료를 누구에게 제출하라던가요? Falsch in Bedeutung oder Ton: 자료를 이미 제출했습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1739,9 +1739,9 @@
               "요약을 지금 여기 올리세요."
             ],
             "explanation": {
-              "ko": "예: 요약을 어디에 올리라던가요? 의미가 다른 예: 요약을 지금 여기 올리세요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 요약을 어디에 올리라던가요? Meaning or register error: 요약을 지금 여기 올리세요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 요약을 어디에 올리라던가요? Fehler bei Bedeutung oder Register: 요약을 지금 여기 올리세요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 요약을 어디에 올리라던가요? 뜻이나 말투가 달라진 예: 요약을 지금 여기 올리세요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 요약을 어디에 올리라던가요? Wrong meaning or register: 요약을 지금 여기 올리세요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 요약을 어디에 올리라던가요? Falsch in Bedeutung oder Ton: 요약을 지금 여기 올리세요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1843,7 +1843,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-으래서야 문장 만들기",
@@ -1882,9 +1882,9 @@
               "확인 없이 지금 결정하십시오."
             ],
             "explanation": {
-              "ko": "예: 확인할 시간도 없이 결정하래서야 되겠습니까? 의미가 다른 예: 확인 없이 지금 결정하십시오. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 확인할 시간도 없이 결정하래서야 되겠습니까? Meaning or register error: 확인 없이 지금 결정하십시오. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 확인할 시간도 없이 결정하래서야 되겠습니까? Fehler bei Bedeutung oder Register: 확인 없이 지금 결정하십시오. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 확인할 시간도 없이 결정하래서야 되겠습니까? 뜻이나 말투가 달라진 예: 확인 없이 지금 결정하십시오. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 확인할 시간도 없이 결정하래서야 되겠습니까? Wrong meaning or register: 확인 없이 지금 결정하십시오. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 확인할 시간도 없이 결정하래서야 되겠습니까? Falsch in Bedeutung oder Ton: 확인 없이 지금 결정하십시오. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1911,9 +1911,9 @@
               "출처와 관계없이 동의해야 합니다."
             ],
             "explanation": {
-              "ko": "예: 출처도 모른 채 동의하래서야 되겠습니까? 의미가 다른 예: 출처와 관계없이 동의해야 합니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 출처도 모른 채 동의하래서야 되겠습니까? Meaning or register error: 출처와 관계없이 동의해야 합니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 출처도 모른 채 동의하래서야 되겠습니까? Fehler bei Bedeutung oder Register: 출처와 관계없이 동의해야 합니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 출처도 모른 채 동의하래서야 되겠습니까? 뜻이나 말투가 달라진 예: 출처와 관계없이 동의해야 합니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 출처도 모른 채 동의하래서야 되겠습니까? Wrong meaning or register: 출처와 관계없이 동의해야 합니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 출처도 모른 채 동의하래서야 되겠습니까? Falsch in Bedeutung oder Ton: 출처와 관계없이 동의해야 합니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1929,7 +1929,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "이라고1 문장 만들기",
@@ -1968,9 +1968,9 @@
               "작성자는 이를 확정 결론이라고 불렀다."
             ],
             "explanation": {
-              "ko": "예: 작성자는 이를 잠정 결론이라고 불렀다. 의미가 다른 예: 작성자는 이를 확정 결론이라고 불렀다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 작성자는 이를 잠정 결론이라고 불렀다. Meaning or register error: 작성자는 이를 확정 결론이라고 불렀다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 작성자는 이를 잠정 결론이라고 불렀다. Fehler bei Bedeutung oder Register: 작성자는 이를 확정 결론이라고 불렀다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 작성자는 이를 잠정 결론이라고 불렀다. 뜻이나 말투가 달라진 예: 작성자는 이를 확정 결론이라고 불렀다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 작성자는 이를 잠정 결론이라고 불렀다. Wrong meaning or register: 작성자는 이를 확정 결론이라고 불렀다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 작성자는 이를 잠정 결론이라고 불렀다. Falsch in Bedeutung oder Ton: 작성자는 이를 확정 결론이라고 불렀다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1997,9 +1997,9 @@
               "진행자는 이 문서를 최종 승인서라고 소개했다."
             ],
             "explanation": {
-              "ko": "예: 진행자는 이 문서를 검토 메모라고 소개했다. 의미가 다른 예: 진행자는 이 문서를 최종 승인서라고 소개했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 진행자는 이 문서를 검토 메모라고 소개했다. Meaning or register error: 진행자는 이 문서를 최종 승인서라고 소개했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 진행자는 이 문서를 검토 메모라고 소개했다. Fehler bei Bedeutung oder Register: 진행자는 이 문서를 최종 승인서라고 소개했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 진행자는 이 문서를 검토 메모라고 소개했다. 뜻이나 말투가 달라진 예: 진행자는 이 문서를 최종 승인서라고 소개했다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 진행자는 이 문서를 검토 메모라고 소개했다. Wrong meaning or register: 진행자는 이 문서를 최종 승인서라고 소개했다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 진행자는 이 문서를 검토 메모라고 소개했다. Falsch in Bedeutung oder Ton: 진행자는 이 문서를 최종 승인서라고 소개했다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2013,7 +2013,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "인용된 지시와 두 가지 반문",
@@ -2021,9 +2021,9 @@
         "de": "Berichtete Anweisungen und zwei Fragefunktionen"
       },
       "teaching": {
-        "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-        "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-        "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+        "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+        "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+        "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -2055,9 +2055,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2083,9 +2083,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2111,9 +2111,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2139,9 +2139,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2167,9 +2167,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2195,9 +2195,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2223,9 +2223,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           }
         ]
@@ -2257,9 +2257,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2285,9 +2285,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2313,9 +2313,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2341,9 +2341,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2369,9 +2369,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2397,9 +2397,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2425,9 +2425,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           }
         ]
@@ -2441,7 +2441,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "명칭·평가·중첩 출처의 기사",
@@ -2449,9 +2449,9 @@
         "de": "Artikel über Benennung, Wertung und Quellenebenen"
       },
       "teaching": {
-        "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-        "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-        "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+        "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+        "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+        "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -2483,9 +2483,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2511,9 +2511,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2539,9 +2539,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2567,9 +2567,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2595,9 +2595,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           }
         ]
@@ -2629,9 +2629,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2657,9 +2657,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2685,9 +2685,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2713,9 +2713,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2741,9 +2741,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           }
         ]
@@ -2757,7 +2757,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "같은 인물의 문학적 명명과 여백",
@@ -2765,9 +2765,9 @@
         "de": "Literarische Benennung und Offenheit derselben Figur"
       },
       "teaching": {
-        "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-        "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-        "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+        "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+        "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+        "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -2799,9 +2799,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2827,9 +2827,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2855,9 +2855,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2883,9 +2883,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2911,9 +2911,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           }
         ]
@@ -2945,9 +2945,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -2973,9 +2973,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -3001,9 +3001,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -3029,9 +3029,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           },
           {
@@ -3057,9 +3057,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "명칭·문자 내용·평가·인용 출처·확인 질문을 분리하세요. 답변 흐름으로 질문과 이의를 구별하며 남은 모호성은 표시합니다. 같은 말끝만으로 비꼼이나 동기를 확정하지 않아요.",
-              "en": "Separate naming, literal content, evaluation, quotation source and checking questions. Use responses to distinguish questions from challenges, retaining ambiguity. An ending alone establishes neither irony nor motive.",
-              "de": "Trenne Benennung, Wortinhalt, Wertung, Zitatherkunft und Rückfrage. Unterscheide Fragen und Einwände anhand der Antworten und erhalte Mehrdeutigkeit. Ein Satzende belegt weder Ironie noch Motiv."
+              "ko": "어떻게 이름 붙였는지, 말 그대로의 내용, 평가, 인용 출처, 확인하려는 질문을 나눠 보세요. 답이 어떻게 이어지는지 보고 정말 묻는 말인지 이의를 제기하는 말인지 가리되, 애매한 부분은 애매하다고 표시해요. 말끝 하나만으로 비꼼이나 속셈을 단정하지 않아요.",
+              "en": "Keep apart what something is called, what is literally said, how it’s judged, where a quote comes from, and questions that only check facts. Look at how the reply goes to tell a real question from a challenge, and mark anything that stays unclear. An ending alone doesn’t prove sarcasm or a hidden motive.",
+              "de": "Unterscheide, wie etwas genannt wird, was wörtlich gesagt wird, wie es bewertet wird, woher ein Zitat stammt und welche Fragen nur etwas klären sollen. Ob eine echte Frage oder ein Einwand gemeint ist, zeigt die Antwort; was unklar bleibt, markierst du als unklar. Ein Satzende allein beweist weder Ironie noch Hintergedanken."
             }
           }
         ]

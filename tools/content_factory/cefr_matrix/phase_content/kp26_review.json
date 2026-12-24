@@ -68,16 +68,16 @@
     },
     {
       "taskId": "KP26:production:03",
-      "sha256": "a904854d721f59e3bf3939fb9d5bb6ea79690832af85756d856d70f9b4cff2fd",
+      "sha256": "556e91e2d93737357b90af77e5b7eb3f28b4acf6f1fa1c5bd5348a6a28cb9302",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 어 치우다 decisive completion of tidying/cleaning, no automatic regret; explicit no-regret statement kept. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 어 치우다 decisive completion of tidying/cleaning, no automatic regret; explicit no-regret statement kept. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP26:grammar:04",
@@ -94,16 +94,16 @@
     },
     {
       "taskId": "KP26:production:04",
-      "sha256": "a1244c508beed72a7f0ba926279e09527294bcc8324169472430233f43f9bf27",
+      "sha256": "326da2faaa3c0682cd6f66467df0d55bc532c917ed04c88c16345d13b31804c7",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 기 일쑤이다 frequent undesirable pattern with explicit exceptions, current date omission not entailed. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 기 일쑤이다 frequent undesirable pattern with explicit exceptions, current date omission not entailed. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP26:grammar:05",
@@ -120,16 +120,16 @@
     },
     {
       "taskId": "KP26:production:05",
-      "sha256": "a947ecfff82431554094099e6417f31f2014863843303068e17bf2c291becf71",
+      "sha256": "8d0f1a9f01565d7624d68b1f02edb4f220ce06239be10513b5363f35a0ace8cc",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 기 짝이 없다 strong narrator evaluation of conduct/empty chair, not legal adjudication or a chair experiencing emotion. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 기 짝이 없다 strong narrator evaluation of conduct/empty chair, not legal adjudication or a chair experiencing emotion. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP26:grammar:06",
@@ -146,16 +146,16 @@
     },
     {
       "taskId": "KP26:production:06",
-      "sha256": "90127cbfec3c2180b03d93d8bcf72ec5247a3f324f8eb732bb97f7931ecb98be",
+      "sha256": "e15e5348ffa79be3ca588fa8637c2eb82dc303a2ade2b0bdc3adde57e24d3120",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 디1 literary adjectival intensity 깊디깊은/길디긴, not exact event count/duration/length. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 디1 literary adjectival intensity 깊디깊은/길디긴, not exact event count/duration/length. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP26:grammar:07",
@@ -198,55 +198,55 @@
     },
     {
       "taskId": "KP26:production:08",
-      "sha256": "0b0d4f8a43e99855edfc88070ebf06fe24d51e29f350a031c5d4776b31e63d46",
+      "sha256": "634dc10d545a315954cd1d381dcfef74d4f7b0b900cdb731e478c2acfc504c3a",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 어 버리다 completed tearing/deletion with explicitly subsequent regret/relief; emotion not mechanically inferred from ending. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 어 버리다 completed tearing/deletion with explicitly subsequent regret/relief; emotion not mechanically inferred from ending. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP26:listening:01",
-      "sha256": "9fdb1310719b7e3832b63ae60bcca86cb70076fb65ca3b26ddfe6bc8e59732e4",
+      "sha256": "2a8d287e3a787d53b7170ac306d93a22624f48b4b22270b076da7b00309ccb75",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: original narrative reading PLUS distinct everyday recollection, mutually agreed casual adult peers. Monday receipt3letters→Tuesday waiting→Wednesday morning versusThursday4→Friday→Saturday; internal morning order/time unknown. Narration begins present empty-chair memory then reverses; narrator evaluation not object property, habitual date omission not current proof, later regret explicit. Six required chronology/unknown/evaluation/habit/regret/voice criteria. Neutral TTS does not certify expressive-vs-restrained prosody or actual author anger; learner records comparative readings, those effects unscored."
+      "note": "KO/EN/DE checked: original narrative reading PLUS distinct everyday recollection, mutually agreed casual adult peers. Monday receipt3letters→Tuesday waiting→Wednesday morning versusThursday4→Friday→Saturday; internal morning order/time unknown. Narration begins present empty-chair memory then reverses; narrator evaluation not object property, habitual date omission not current proof, later regret explicit. Six required chronology/unknown/evaluation/habit/regret/voice criteria. Neutral TTS does not certify expressive-vs-restrained prosody or actual author anger; learner records comparative readings, those effects unscored. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP26:reading:01",
-      "sha256": "4234a80b32c5e00c9798917cd3159de1c874322d3b9a8156515d904bd5cbc050",
+      "sha256": "1496fb30cf2a5f96fe7d42598790b53b5356f48c51175c4721d387cf0e167524",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: actual original multi-paragraph fiction, two full critical readings and neutral event account. Criterion chronology recoverability and memory representation, strengths/limits/counterreading, preserved source and polarity. Strong wording can reveal or conceal memory limits without accusing author of intentional manipulation. Envelope symbolic interpretation allowed but motive unknown, promotional historical-memory claim not historical proof. Five required perspective/completion/alternative/neutral/symbol criteria."
+      "note": "KO/EN/DE checked: actual original multi-paragraph fiction, two full critical readings and neutral event account. Criterion chronology recoverability and memory representation, strengths/limits/counterreading, preserved source and polarity. Strong wording can reveal or conceal memory limits without accusing author of intentional manipulation. Envelope symbolic interpretation allowed but motive unknown, promotional historical-memory claim not historical proof. Five required perspective/completion/alternative/neutral/symbol criteria. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP26:reading:02",
-      "sha256": "31e28a662aed5a98ccf8b297e7e02be1af203e4c8801272a3fd359323b335ef8",
+      "sha256": "c7f087f9664c9747cd82cc5dd9efdedd74d190893669376cbac33b1c91ce3201",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: separate fictional arts report distinguishes journalist-observed group discussion from fictional letters/waiting; two attributed reader quotes, reporter interpretation and promotional claim. No attendee count/date or unanimity. Headline invents collective confirmation and author intention; correction preserves two differing readings. Four required observation/quote/reporter/headline criteria."
+      "note": "KO/EN/DE checked: separate fictional arts report distinguishes journalist-observed group discussion from fictional letters/waiting; two attributed reader quotes, reporter interpretation and promotional claim. No attendee count/date or unanimity. Headline invents collective confirmation and author intention; correction preserves two differing readings. Four required observation/quote/reporter/headline criteria. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP26:writing:01",

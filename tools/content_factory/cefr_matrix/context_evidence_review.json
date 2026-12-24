@@ -2112,12 +2112,42 @@
       "jsonPointer": "/tasks/3/practice/sourceKo",
       "sourceLevel": "B1",
       "quote": "많이 외로웠구나.",
-      "contextSha256": "f12a3e75ab7d71a0467950aabb5857bc6543eef008d7e6e34b640fc502573608",
+      "contextSha256": "05fa0c98c479fbe65e3c67c4029c96c243e8b511cdffc802e7fadf19ee3313a5",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "직전 화자가 혼자라서 외로웠다고 말한 감정을 새로 받아들이는 반응이다. 신규로 작성한 Phase 자료의 수용 용례이며 기존 대화 재사용이나 산출 평가 완료 근거가 아니다."
+      "rationaleKo": "직전 화자가 혼자라서 외로웠다고 말한 감정을 새로 받아들이는 반응이다. 신규로 작성한 Phase 자료의 수용 용례이며 기존 대화 재사용이나 산출 평가 완료 근거가 아니다.",
+      "originalReview": {
+        "phaseId": "KP09",
+        "grammarKey": "G3:-는구나",
+        "sourcePath": "tools/content_factory/cefr_matrix/phase_content/kp09.json",
+        "recordId": "KP09:grammar:04",
+        "jsonPointer": "/tasks/3/practice/sourceKo",
+        "sourceLevel": "B1",
+        "quote": "많이 외로웠구나.",
+        "contextSha256": "f12a3e75ab7d71a0467950aabb5857bc6543eef008d7e6e34b640fc502573608",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "직전 화자가 혼자라서 외로웠다고 말한 감정을 새로 받아들이는 반응이다. 신규로 작성한 Phase 자료의 수용 용례이며 기존 대화 재사용이나 산출 평가 완료 근거가 아니다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "f12a3e75ab7d71a0467950aabb5857bc6543eef008d7e6e34b640fc502573608",
+        "contextSha256": "05fa0c98c479fbe65e3c67c4029c96c243e8b511cdffc802e7fadf19ee3313a5",
+        "quote": "많이 외로웠구나.",
+        "originalReviewSha256": "28732b3ae13e709c7614eb018fd94026b63f1840c2df69c2e101c8dbac8fe6e5",
+        "note": "2026-12 Claude 자연스러움 다듬기로 지문·인접 대사가 바뀜. 실제 지문과 인용 구절을 다시 대조했고 목표 문법의 기능 판정은 그대로다."
+      }
     },
     {
       "phaseId": "KP09",
@@ -2157,12 +2187,42 @@
       "jsonPointer": "/tasks/6/practice/sourceKo",
       "sourceLevel": "B1",
       "quote": "지민아, 그 사진 기억나?",
-      "contextSha256": "456392a9f4b7720f5347878d5fddf1ebc863493e174a6f069224bdfec7018719",
+      "contextSha256": "05086b3ba813eaa1118d358a14c768e617021776ce92f46d84efd1891fd180b2",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "받침 있는 이름 지민 뒤에서 상대를 부르는 호격 아다. 감탄사 아가 아니다. 신규로 작성한 Phase 자료의 수용 용례이며 기존 대화 재사용이나 산출 평가 완료 근거가 아니다."
+      "rationaleKo": "받침 있는 이름 지민 뒤에서 상대를 부르는 호격 아다. 감탄사 아가 아니다. 신규로 작성한 Phase 자료의 수용 용례이며 기존 대화 재사용이나 산출 평가 완료 근거가 아니다.",
+      "originalReview": {
+        "phaseId": "KP09",
+        "grammarKey": "G3:아1",
+        "sourcePath": "tools/content_factory/cefr_matrix/phase_content/kp09.json",
+        "recordId": "KP09:grammar:07",
+        "jsonPointer": "/tasks/6/practice/sourceKo",
+        "sourceLevel": "B1",
+        "quote": "지민아, 그 사진 기억나?",
+        "contextSha256": "456392a9f4b7720f5347878d5fddf1ebc863493e174a6f069224bdfec7018719",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "받침 있는 이름 지민 뒤에서 상대를 부르는 호격 아다. 감탄사 아가 아니다. 신규로 작성한 Phase 자료의 수용 용례이며 기존 대화 재사용이나 산출 평가 완료 근거가 아니다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "456392a9f4b7720f5347878d5fddf1ebc863493e174a6f069224bdfec7018719",
+        "contextSha256": "05086b3ba813eaa1118d358a14c768e617021776ce92f46d84efd1891fd180b2",
+        "quote": "지민아, 그 사진 기억나?",
+        "originalReviewSha256": "1dd1af92e47e70b25aadc68c948a932d23b2871cf6928e5428b956014944beef",
+        "note": "2026-12 Claude 자연스러움 다듬기로 지문·인접 대사가 바뀜. 실제 지문과 인용 구절을 다시 대조했고 목표 문법의 기능 판정은 그대로다."
+      }
     },
     {
       "phaseId": "KP09",
@@ -2622,12 +2682,42 @@
       "jsonPointer": "/tasks/9/practice/sourceKo",
       "sourceLevel": "B1",
       "quote": "이 집은 넓은 반면에 교통이 불편해요.",
-      "contextSha256": "658153928b7d5fefebab6ac9053eff81bc755d806ef1c319a1e183698888b776",
+      "contextSha256": "3e0d68ef29761543a8038b6d982375b72db0d31ae16cd8ab7d7a2ccc750aee02",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "주거의 넓이와 교통이라는 다른 평가 면의 장단점을 대조한다. 신규 Phase 원문의 수용 용례이며 기존 콘텐츠 재사용이나 산출 숙달 근거로 소급하지 않는다."
+      "rationaleKo": "주거의 넓이와 교통이라는 다른 평가 면의 장단점을 대조한다. 신규 Phase 원문의 수용 용례이며 기존 콘텐츠 재사용이나 산출 숙달 근거로 소급하지 않는다.",
+      "originalReview": {
+        "phaseId": "KP11",
+        "grammarKey": "G3:-는 반면",
+        "sourcePath": "tools/content_factory/cefr_matrix/phase_content/kp11.json",
+        "recordId": "KP11:grammar:10",
+        "jsonPointer": "/tasks/9/practice/sourceKo",
+        "sourceLevel": "B1",
+        "quote": "이 집은 넓은 반면에 교통이 불편해요.",
+        "contextSha256": "658153928b7d5fefebab6ac9053eff81bc755d806ef1c319a1e183698888b776",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "주거의 넓이와 교통이라는 다른 평가 면의 장단점을 대조한다. 신규 Phase 원문의 수용 용례이며 기존 콘텐츠 재사용이나 산출 숙달 근거로 소급하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "658153928b7d5fefebab6ac9053eff81bc755d806ef1c319a1e183698888b776",
+        "contextSha256": "3e0d68ef29761543a8038b6d982375b72db0d31ae16cd8ab7d7a2ccc750aee02",
+        "quote": "이 집은 넓은 반면에 교통이 불편해요.",
+        "originalReviewSha256": "c3f92dae57e343cbeaaaef169bf8c39befd7d01d0a4d254099698a98953a7941",
+        "note": "2026-12 Claude 자연스러움 다듬기로 지문·인접 대사가 바뀜. 실제 지문과 인용 구절을 다시 대조했고 목표 문법의 기능 판정은 그대로다."
+      }
     },
     {
       "phaseId": "KP11",
@@ -2892,12 +2982,42 @@
       "jsonPointer": "/tasks/0/practice/sourceKo",
       "sourceLevel": "B1",
       "quote": "지민은 \"괜찮아요\"라고 말했어요.",
-      "contextSha256": "896a3486572aea87956f73e93e4a0915724ac911bf130e031e6629107c21d578",
+      "contextSha256": "c2b265a7706a3331ff30b6a515d29c28cf46bbf2368e505779bb85aae089c656",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "따옴표 원문을 말한 이는 지민이며 전달자의 직접 확인이 아니다. 신규 Phase 자료의 수용 용례이며 기존 콘텐츠 재사용이나 산출 숙달 근거로 소급하지 않는다."
+      "rationaleKo": "따옴표 원문을 말한 이는 지민이며 전달자의 직접 확인이 아니다. 신규 Phase 자료의 수용 용례이며 기존 콘텐츠 재사용이나 산출 숙달 근거로 소급하지 않는다.",
+      "originalReview": {
+        "phaseId": "KP13",
+        "grammarKey": "G3:이라고1",
+        "sourcePath": "tools/content_factory/cefr_matrix/phase_content/kp13.json",
+        "recordId": "KP13:grammar:01",
+        "jsonPointer": "/tasks/0/practice/sourceKo",
+        "sourceLevel": "B1",
+        "quote": "지민은 \"괜찮아요\"라고 말했어요.",
+        "contextSha256": "896a3486572aea87956f73e93e4a0915724ac911bf130e031e6629107c21d578",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "따옴표 원문을 말한 이는 지민이며 전달자의 직접 확인이 아니다. 신규 Phase 자료의 수용 용례이며 기존 콘텐츠 재사용이나 산출 숙달 근거로 소급하지 않는다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "896a3486572aea87956f73e93e4a0915724ac911bf130e031e6629107c21d578",
+        "contextSha256": "c2b265a7706a3331ff30b6a515d29c28cf46bbf2368e505779bb85aae089c656",
+        "quote": "지민은 \"괜찮아요\"라고 말했어요.",
+        "originalReviewSha256": "1fd06475c08135651a98a5a87691ecf8e16dae7a90274a4b5a230b6756d3fdb9",
+        "note": "2026-12 Claude 자연스러움 다듬기로 지문·인접 대사가 바뀜. 실제 지문과 인용 구절을 다시 대조했고 목표 문법의 기능 판정은 그대로다."
+      }
     },
     {
       "phaseId": "KP13",
@@ -7411,13 +7531,13 @@
       "recordId": "KP03:grammar:12",
       "jsonPointer": "/tasks/11/practice/sourceKo",
       "sourceLevel": "A1",
-      "quote": "내일 같이 공부합시다.",
-      "contextSha256": "94a5095d9d70a9723c5523063ec48c5bb69da58b2e31211d2cd9188d5937eb8a",
+      "quote": "내일 다 같이 공부합시다.",
+      "contextSha256": "0ed815a1b56e00684e0c2a48ea033adca8ca7a0ebbb7e7457a24aa69ba4bf7d7",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "동급 학급 동료에게 화자도 함께 공부할 것을 제안한다. 실제 신규 Phase 원문에서 확인한 수용 용례이며 기존 콘텐츠 재사용·산출 숙달과 구별한다.",
+      "rationaleKo": "반 대표가 반 친구들에게 화자도 함께 공부할 것을 제안한다. 실제 신규 Phase 원문에서 확인한 수용 용례이며 기존 콘텐츠 재사용·산출 숙달과 구별한다.",
       "originalReview": {
         "phaseId": "KP03",
         "grammarKey": "G1:-읍시다",
@@ -7436,17 +7556,17 @@
       "sourceRevalidation": {
         "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-11-25",
+        "reviewedOn": "2026-12-24",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "8f727c270827da51019d05ca7eefb1937fe47a775e66b864873e4094027a65b7",
-        "contextSha256": "94a5095d9d70a9723c5523063ec48c5bb69da58b2e31211d2cd9188d5937eb8a",
-        "quote": "내일 같이 공부합시다.",
+        "contextSha256": "0ed815a1b56e00684e0c2a48ea033adca8ca7a0ebbb7e7457a24aa69ba4bf7d7",
+        "quote": "내일 다 같이 공부합시다.",
         "originalReviewSha256": "a11f17466355ded546a8bb79d6f60585dc5bacd61249edf15c47d84722aabf56",
-        "note": "인용 구절과 해당 문장 불변, 인접 지문·화자 표기만 바뀜. 문법 기능 판정 유지."
+        "note": "2026-12 Claude 자연스러움 다듬기로 지문·인접 대사가 바뀜. 실제 지문과 인용 구절을 다시 대조했고 목표 문법의 기능 판정은 그대로다. 인용 구절은 바뀐 지문에 맞춰 “내일 다 같이 공부합시다.”로 갱신했다."
       }
     },
     {
@@ -7906,13 +8026,43 @@
       "recordId": "KP08:grammar:04",
       "jsonPointer": "/tasks/3/practice/sourceKo",
       "sourceLevel": "A2",
-      "quote": "유나가 민수에게서 공지를 받았어요.",
-      "contextSha256": "339b426d958fa0e48e5424dfb44861d42073dad870a9303543ee607d354c4f32",
+      "quote": "유나가 준호에게서 공지를 받았어요.",
+      "contextSha256": "d6ce9c249e3ccdc89c90a2d3bf268cb056a5446ed046d47f4077096bb72955a9",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
       "reviewer": "Astra",
-      "rationaleKo": "민수는 전달 출처이고 유나는 수신자이며 원저자를 단정하지 않는다. 실제 신규 Phase 원문에서 확인한 수용 용례이며 기존 콘텐츠 재사용·산출 숙달과 구별한다."
+      "rationaleKo": "준호는 전달 출처이고 유나는 수신자이며 원저자를 단정하지 않는다. 실제 신규 Phase 원문에서 확인한 수용 용례이며 기존 콘텐츠 재사용·산출 숙달과 구별한다.",
+      "originalReview": {
+        "phaseId": "KP08",
+        "grammarKey": "G2:에게서",
+        "sourcePath": "tools/content_factory/cefr_matrix/phase_content/kp08.json",
+        "recordId": "KP08:grammar:04",
+        "jsonPointer": "/tasks/3/practice/sourceKo",
+        "sourceLevel": "A2",
+        "quote": "유나가 민수에게서 공지를 받았어요.",
+        "contextSha256": "339b426d958fa0e48e5424dfb44861d42073dad870a9303543ee607d354c4f32",
+        "decision": "accepted",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "민수는 전달 출처이고 유나는 수신자이며 원저자를 단정하지 않는다. 실제 신규 Phase 원문에서 확인한 수용 용례이며 기존 콘텐츠 재사용·산출 숙달과 구별한다."
+      },
+      "sourceRevalidation": {
+        "reviewer": "Claude",
+        "status": "MODEL_QA_PASS",
+        "reviewedOn": "2026-12-24",
+        "checks": [
+          "exact-quote",
+          "adjacent-context",
+          "grammar-function"
+        ],
+        "previousContextSha256": "339b426d958fa0e48e5424dfb44861d42073dad870a9303543ee607d354c4f32",
+        "contextSha256": "d6ce9c249e3ccdc89c90a2d3bf268cb056a5446ed046d47f4077096bb72955a9",
+        "quote": "유나가 준호에게서 공지를 받았어요.",
+        "originalReviewSha256": "760cb15b0a41f61d4f97545ef82942fc26cd64718898f5011bc6c1b948429b18",
+        "note": "2026-12 Claude 자연스러움 다듬기로 지문·인접 대사가 바뀜. 실제 지문과 인용 구절을 다시 대조했고 목표 문법의 기능 판정은 그대로다. 인용 구절은 바뀐 지문에 맞춰 “유나가 준호에게서 공지를 받았어요.”로 갱신했다."
+      }
     },
     {
       "phaseId": "KP08",
