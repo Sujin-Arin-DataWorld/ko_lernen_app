@@ -1506,11 +1506,11 @@
           }
         },
         {
-          "korean": "그럼 계산대 쪽은 빼고, 창가 쪽만 5분 정도 찍을게요.",
+          "korean": "그럼 계산대를 찍는 대신 창가 쪽을 5분만 찍을게요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Dann lasse ich die Kasse weg und filme nur etwa fünf Minuten am Fenster.",
-            "en": "Then I'll leave out the counter and film just by the window for about five minutes."
+            "de": "Dann filme ich statt der Kasse nur fünf Minuten am Fenster.",
+            "en": "Then instead of filming the counter, I'll film by the window for just five minutes."
           }
         },
         {
@@ -1568,9 +1568,9 @@
         },
         {
           "speaker": "user",
-          "ko": "그럼 계산대 쪽은 빼고, 창가 쪽만 5분 정도 찍을게요.",
-          "de": "Dann lasse ich die Kasse weg und filme nur etwa fünf Minuten am Fenster.",
-          "en": "Then I'll leave out the counter and film just by the window for about five minutes."
+          "ko": "그럼 계산대를 찍는 대신 창가 쪽을 5분만 찍을게요.",
+          "de": "Dann filme ich statt der Kasse nur fünf Minuten am Fenster.",
+          "en": "Then instead of filming the counter, I'll film by the window for just five minutes."
         },
         {
           "speaker": "clerk",
@@ -1636,10 +1636,10 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "그럼 계산대 쪽은 빼고, 창가 쪽만 5분 정도 찍을게요.",
-            "audioKo": "그럼 계산대 쪽은 빼고, 창가 쪽만 5분 정도 찍을게요.",
-            "promptDe": "Dann lasse ich die Kasse weg und filme nur etwa fünf Minuten am Fenster.",
-            "promptEn": "Then I'll leave out the counter and film just by the window for about five minutes.",
+            "targetKo": "그럼 계산대를 찍는 대신 창가 쪽을 5분만 찍을게요.",
+            "audioKo": "그럼 계산대를 찍는 대신 창가 쪽을 5분만 찍을게요.",
+            "promptDe": "Dann filme ich statt der Kasse nur fünf Minuten am Fenster.",
+            "promptEn": "Then instead of filming the counter, I'll film by the window for just five minutes.",
             "distractors": [
               "가게 안을 잠깐 촬영해도 괜찮으세요?",
               "어디에 올릴 영상이에요? 가게 어디까지 찍으실 거예요?",

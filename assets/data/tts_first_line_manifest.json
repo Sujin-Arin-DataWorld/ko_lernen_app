@@ -11,8 +11,8 @@
     "assets/data/scenarios_a1.json": "e257670d7b64aa072fa1386f356893e53210f3c593ec582282862ceb74897815",
     "assets/data/scenarios_a2.json": "629a8a6039211812c54772592733acd03bc98545a7dade527d45667209133cc8",
     "assets/data/scenarios_b1.json": "e0c5ae4cc42f3b9ed8f7ef03d296c524a99f166fa006276bf4f91fd469a0887c",
-    "assets/data/scenarios_b2.json": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
-    "assets/data/scenarios_c1.json": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+    "assets/data/scenarios_b2.json": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
+    "assets/data/scenarios_c1.json": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
     "assets/data/scenarios_c2.json": "8232ff1daec59467df17cd46b5b4c35a5f4f67bd34caaf0ad0224514f4deacc0"
   },
   "scenarioCount": 219,
@@ -1631,7 +1631,7 @@
     {
       "scenarioId": "accessible_festival_route",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "포토존 줄이 경사로 앞까지 이어져서 지나갈 수가 없어요.",
       "speakerRole": "resident",
       "voice": "male",
@@ -1645,7 +1645,7 @@
     {
       "scenarioId": "ai_image_disclosure",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "이 배경은 시안용이니까 굳이 설명하지 않아도 되지 않을까요?",
       "speakerRole": "coworker",
       "voice": "female",
@@ -1659,7 +1659,7 @@
     {
       "scenarioId": "b2_byeongcheol_sujin_heat_electricity",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "아빠, 근데 요새 우리 에어컨 맨날 켜는데 전기요금 엄청 나오겠지?",
       "speakerRole": "user",
       "voice": "female",
@@ -1673,7 +1673,7 @@
     {
       "scenarioId": "b2_daniel_hyuna_hanji_filming_scope",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "작업실에서 촬영은 가능하다고 했는데, 작업 전 과정을 공개하는 건 부담스럽다고 했어요.",
       "speakerRole": "hyuna",
       "voice": "female",
@@ -1687,7 +1687,7 @@
     {
       "scenarioId": "b2_daniel_sujin_ai_asset_handoff",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "수진 씨, 실제로 찍은 이미지랑 AI로 생성한 이미지는 폴더부터 나눠 둘게요.",
       "speakerRole": "user",
       "voice": "male",
@@ -1701,7 +1701,7 @@
     {
       "scenarioId": "b2_hyuna_andrea_work_family_choices",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "요즘 출생이나 일과 가정 얘기 나오면 숫자부터 앞에 나오잖아요.",
       "speakerRole": "user",
       "voice": "female",
@@ -1715,7 +1715,7 @@
     {
       "scenarioId": "b2_hyuna_daniel_gyeongju_after_apec",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "APEC 끝난 뒤에 경주 다시 찍으면 행사 때랑 분위기 완전 다르겠죠.",
       "speakerRole": "user",
       "voice": "female",
@@ -1729,7 +1729,7 @@
     {
       "scenarioId": "b2_hyuna_daniel_nongak_festival_filming",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "아까 본 게 농악이죠? 저는 음악만 하는 줄 알았는데 사람들이 계속 움직이고 춤도 추더라고요.",
       "speakerRole": "user",
       "voice": "male",
@@ -1743,7 +1743,7 @@
     {
       "scenarioId": "b2_hyuna_daniel_resident_flow_filming",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "이 골목, 화면은 진짜 좋은데 오후엔 사람이 끊이질 않네요.",
       "speakerRole": "user",
       "voice": "male",
@@ -1757,7 +1757,7 @@
     {
       "scenarioId": "b2_hyuna_sujin_gyeongju_fieldnotes",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "수진아, 나 다음 주에 경주로 답사 가. APEC 이후에 도시 소개가 어떻게 바뀌었는지도 좀 보려고.",
       "speakerRole": "user",
       "voice": "female",
@@ -1771,7 +1771,7 @@
     {
       "scenarioId": "b2_maya_daniel_pansori_promo_clip",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "와… 생각보다 훨씬 강렬하네요. 무대에는 두 분밖에 없는데 꽉 찬 느낌이었어요.",
       "speakerRole": "daniel",
       "voice": "male",
@@ -1785,7 +1785,7 @@
     {
       "scenarioId": "b2_maya_daniel_tradition_reinterpretation",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "이번 영상에서 전통 장신구를 현대 의상에 같이 쓰면 진짜 예쁠 것 같아요.",
       "speakerRole": "user",
       "voice": "female",
@@ -1799,7 +1799,7 @@
     {
       "scenarioId": "b2_meeting_hold_for_evidence_2026",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "오늘 안에 이 제안을 확정하면 좋겠습니다.",
       "speakerRole": "andrea",
       "voice": "female",
@@ -1813,7 +1813,7 @@
     {
       "scenarioId": "b2_sujin_minho_shorter_hours_tradeoff",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "팀장님, 요즘 근무시간 줄이는 얘기 많잖아요. 예전 팀이면 뭐부터 없애셨을 것 같아요?",
       "speakerRole": "user",
       "voice": "female",
@@ -1827,7 +1827,7 @@
     {
       "scenarioId": "b2_theme_park_date_safety",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "출발하기 전에 주머니 다 확인했어?",
       "speakerRole": "christian",
       "voice": "male",
@@ -1841,7 +1841,7 @@
     {
       "scenarioId": "b2_w10_authorities",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "안녕하세요. 오늘은 어떤 업무로 오셨어요?",
       "speakerRole": "official",
       "voice": "male",
@@ -1855,7 +1855,7 @@
     {
       "scenarioId": "b2_w10_fandom",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "이번 지하철 광고 비용 때문에 회원들 의견이 갈렸어.",
       "speakerRole": "moderator",
       "voice": "female",
@@ -1869,7 +1869,7 @@
     {
       "scenarioId": "b2_w10_health",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "처방전 확인했습니다. 약 드시는 방법 설명해 드릴게요.",
       "speakerRole": "pharmacist",
       "voice": "female",
@@ -1883,7 +1883,7 @@
     {
       "scenarioId": "b2_w10_hiring",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "지원자님의 강점과 약점을 하나씩 말씀해 주시겠어요?",
       "speakerRole": "interviewer",
       "voice": "female",
@@ -1897,7 +1897,7 @@
     {
       "scenarioId": "b2_w10_negotiate",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "이번 브랜드 영상은 이틀 촬영에 백오십만 원으로 생각하고 있습니다.",
       "speakerRole": "manager",
       "voice": "male",
@@ -1911,7 +1911,7 @@
     {
       "scenarioId": "b2_w10_notice",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "네, 주정차 단속 민원 담당입니다. 어떤 일로 전화 주셨어요?",
       "speakerRole": "official",
       "voice": "male",
@@ -1925,7 +1925,7 @@
     {
       "scenarioId": "b2_w10_partner",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "저기, 요즘 부모님이 갑자기 오시는 일이 잦아진 것 같아.",
       "speakerRole": "user",
       "voice": "male",
@@ -1939,7 +1939,7 @@
     {
       "scenarioId": "b2_w10_privacy",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "몇 년 전에 가입한 계정인데요, 지금 어떤 정보가 저장돼 있는지 알고 싶어서요.",
       "speakerRole": "user",
       "voice": "female",
@@ -1953,7 +1953,7 @@
     {
       "scenarioId": "b2_w10_travel",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "죄송하지만 오늘 항공편이 전부 결항됐습니다.",
       "speakerRole": "clerk",
       "voice": "female",
@@ -1967,7 +1967,7 @@
     {
       "scenarioId": "brand_private_account_boundary",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "마야 씨가 개인 계정에 올리는 후기처럼 현장감 있게 써 보면 어때요?",
       "speakerRole": "andrea",
       "voice": "female",
@@ -1981,7 +1981,7 @@
     {
       "scenarioId": "community_event_compromise",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "영화제가 골목 상권에는 도움이 된다는 의견이 많습니다.",
       "speakerRole": "official",
       "voice": "male",
@@ -1995,7 +1995,7 @@
     {
       "scenarioId": "delivery_refund_evidence",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "불편을 드려 죄송합니다. 음식은 모두 그대로 있나요?",
       "speakerRole": "clerk",
       "voice": "female",
@@ -2009,7 +2009,7 @@
     {
       "scenarioId": "direct_feedback_misread",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "아까 ‘이건 다시 해야 해’라고만 해서, 내 작업이 전부 별로라는 줄 알았어.",
       "speakerRole": "maya",
       "voice": "female",
@@ -2023,7 +2023,7 @@
     {
       "scenarioId": "feedback_specific_example",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "다음 프로젝트에서는 조금 더 주도적으로 움직였으면 해요.",
       "speakerRole": "andrea",
       "voice": "female",
@@ -2037,7 +2037,7 @@
     {
       "scenarioId": "filming_permission",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "가게 안을 잠깐 촬영해도 괜찮으세요?",
       "speakerRole": "user",
       "voice": "male",
@@ -2051,7 +2051,7 @@
     {
       "scenarioId": "freelance_scope_change",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "분위기가 생각과 달라서 촬영부터 다시 하면 좋겠습니다.",
       "speakerRole": "official",
       "voice": "male",
@@ -2065,7 +2065,7 @@
     {
       "scenarioId": "fremdschaemen_live",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "오늘 라이브 어땠어? 분위기 좋았지?",
       "speakerRole": "maya",
       "voice": "female",
@@ -2079,7 +2079,7 @@
     {
       "scenarioId": "library_quiet_zone_conflict",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "죄송한데 여기서는 계속 통화하시면 안 돼요.",
       "speakerRole": "student",
       "voice": "male",
@@ -2093,7 +2093,7 @@
     {
       "scenarioId": "meeting_disagreement_evidence",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "이 영상은 조회 수가 가장 높으니 성과가 좋았다고 볼 수 있겠어요.",
       "speakerRole": "andrea",
       "voice": "female",
@@ -2107,7 +2107,7 @@
     {
       "scenarioId": "meeting_opening_context",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "제가 이 회의는 처음이라서요, 하나만 먼저 여쭤봐도 될까요?",
       "speakerRole": "user",
       "voice": "female",
@@ -2121,7 +2121,7 @@
     {
       "scenarioId": "neighborhood_filming_notice",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "여기에 삼각대를 두면 사람들이 지나가기 어렵지 않을까요?",
       "speakerRole": "resident",
       "voice": "male",
@@ -2135,7 +2135,7 @@
     {
       "scenarioId": "partner_family_titles",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "부모님을 어떻게 부르는 게 편할까요?",
       "speakerRole": "user",
       "voice": "male",
@@ -2149,7 +2149,7 @@
     {
       "scenarioId": "portfolio_interview_gap",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "이 기간에는 등록된 프로젝트가 없는데, 어떤 일을 하셨나요?",
       "speakerRole": "interviewer",
       "voice": "female",
@@ -2163,7 +2163,7 @@
     {
       "scenarioId": "recycling_policy_pilot",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "새 기기를 쓰면 냄새는 줄지만 화면이 복잡하다는 의견도 있어요.",
       "speakerRole": "user",
       "voice": "female",
@@ -2177,7 +2177,7 @@
     {
       "scenarioId": "rental_repair_deposit",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "이 얼룩은 새로 생긴 것 같아서 수리비를 확인해야겠어요.",
       "speakerRole": "landlord",
       "voice": "female",
@@ -2191,7 +2191,7 @@
     {
       "scenarioId": "train_delay_connection",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "기차가 늦어져서 다음 열차를 놓칠 것 같은데, 혹시 변경할 수 있을까요?",
       "speakerRole": "user",
       "voice": "male",
@@ -2205,7 +2205,7 @@
     {
       "scenarioId": "wedding_invitation_expectation",
       "sourceShard": "scenarios_b2.json",
-      "sourceSha256": "59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c",
+      "sourceSha256": "ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188",
       "firstDialogKo": "동료한테 청첩장을 받았어요. 그날 약속을 취소해야겠죠?",
       "speakerRole": "user",
       "voice": "female",
@@ -2219,7 +2219,7 @@
     {
       "scenarioId": "after_hours_messages",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "퇴근 뒤 메시지가 오면 급한 건지 내일 봐도 되는 건지 모르겠어요.",
       "speakerRole": "coworker",
       "voice": "female",
@@ -2233,7 +2233,7 @@
     {
       "scenarioId": "ai_interview_screening_transparency",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "기술 설명을 길게 넣으면 지원자가 더 혼란스러울 수 있어요.",
       "speakerRole": "andrea",
       "voice": "female",
@@ -2247,7 +2247,7 @@
     {
       "scenarioId": "ai_translation_voice_loss",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "자동 자막이 짧고 읽기도 쉬워졌는데, 뭐가 문제야?",
       "speakerRole": "user",
       "voice": "male",
@@ -2261,7 +2261,7 @@
     {
       "scenarioId": "anonymous_survey_trust",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "이름과 이메일을 받지 않으니 익명 설문이라고 안내해도 되겠죠?",
       "speakerRole": "andrea",
       "voice": "female",
@@ -2275,7 +2275,7 @@
     {
       "scenarioId": "c1_maya_hyuna_daniel_talchum_shortform",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "공연 장면 뒤에 우리가 만든 짧은 동작을 붙이면 영상 리듬이 좋아질 것 같아요.",
       "speakerRole": "daniel",
       "voice": "male",
@@ -2289,7 +2289,7 @@
     {
       "scenarioId": "c1_theme_park_date_next_time",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "아쉽네. 오늘은 운행하지 않는 모양이야.",
       "speakerRole": "christian",
       "voice": "male",
@@ -2303,7 +2303,7 @@
     {
       "scenarioId": "c1_w10_access",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "이번 캠페인 자료 준비 때문에 계약서 폴더 접근 권한이 필요합니다.",
       "speakerRole": "user",
       "voice": "female",
@@ -2317,7 +2317,7 @@
     {
       "scenarioId": "c1_w10_clinical",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "이 연구는 새로운 약물의 효과를 확인하는 임상시험입니다.",
       "speakerRole": "researcher",
       "voice": "female",
@@ -2331,7 +2331,7 @@
     {
       "scenarioId": "c1_w10_conflict_interest",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "오늘 지원서 다섯 건을 같이 검토하겠습니다.",
       "speakerRole": "professor",
       "voice": "female",
@@ -2345,7 +2345,7 @@
     {
       "scenarioId": "c1_w10_facework",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "잠깐 시간 괜찮으면 보고서 하나만 같이 볼까요?",
       "speakerRole": "user",
       "voice": "female",
@@ -2359,7 +2359,7 @@
     {
       "scenarioId": "c1_w10_fandom",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "이 영상 봤어? 사생활 부분까지 다 찍혀서 퍼졌더라.",
       "speakerRole": "user",
       "voice": "female",
@@ -2373,7 +2373,7 @@
     {
       "scenarioId": "c1_w10_friends",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "오랜만이다. 요즘 통 연락이 안 됐네.",
       "speakerRole": "hyuna",
       "voice": "female",
@@ -2387,7 +2387,7 @@
     {
       "scenarioId": "c1_w10_labor",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "이번 평가는 실적표에 나온 숫자를 기준으로 하려고 합니다.",
       "speakerRole": "manager",
       "voice": "male",
@@ -2401,7 +2401,7 @@
     {
       "scenarioId": "c1_w10_methodology",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "응답자가 서른 명밖에 안 되는데 결론이 너무 단정적이네요.",
       "speakerRole": "professor",
       "voice": "female",
@@ -2415,7 +2415,7 @@
     {
       "scenarioId": "c1_w10_uncertainty",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "이번 예측치를 고객사에 어떻게 전달할지 오늘 정해야 합니다.",
       "speakerRole": "manager",
       "voice": "male",
@@ -2429,7 +2429,7 @@
     {
       "scenarioId": "deepfake_verification",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "영상이 이미 엄청 퍼졌으니까, 발언 내용 위주로 기사 내죠.",
       "speakerRole": "editor",
       "voice": "female",
@@ -2443,7 +2443,7 @@
     {
       "scenarioId": "delivery_rider_safety_tradeoff",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "‘빠른 배달’ 배지 덕분에 고객이 가게를 빨리 고르고, 주문도 늘었습니다.",
       "speakerRole": "official",
       "voice": "male",
@@ -2457,7 +2457,7 @@
     {
       "scenarioId": "fan_translation_credit",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "팬들이 자발적으로 올린 번역이니 공식 자막에 일부 활용해도 되지 않을까요?",
       "speakerRole": "editor",
       "voice": "female",
@@ -2471,7 +2471,7 @@
     {
       "scenarioId": "gentrification_storefront",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "홍보를 시작한 뒤로 방문객도, 카드 매출도 다 늘었습니다.",
       "speakerRole": "official",
       "voice": "male",
@@ -2485,7 +2485,7 @@
     {
       "scenarioId": "heatwave_shelter_access",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "저희 구는 기준보다 무더위 쉼터를 더 많이 운영하고 있습니다.",
       "speakerRole": "official",
       "voice": "male",
@@ -2499,7 +2499,7 @@
     {
       "scenarioId": "kiosk_generation_access",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "키오스크로 바꾼 뒤에 평균 대기 시간이 2분 줄었습니다.",
       "speakerRole": "official",
       "voice": "male",
@@ -2513,7 +2513,7 @@
     {
       "scenarioId": "museum_label_multiple_views",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "설명문은 짧아야 해서, 이 도구가 생활을 편리하게 했다는 점만 남겼습니다.",
       "speakerRole": "official",
       "voice": "male",
@@ -2527,7 +2527,7 @@
     {
       "scenarioId": "nightlife_noise_balance",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "야간 영업을 시작하고 매출도 일자리도 늘어서, 영업시간을 줄이기는 어렵습니다.",
       "speakerRole": "official",
       "voice": "male",
@@ -2541,7 +2541,7 @@
     {
       "scenarioId": "platform_moderation_appeal",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "표현이 거칠었던 건 인정하지만 계좌와 피해 방식까지 전부 가려졌어요.",
       "speakerRole": "resident",
       "voice": "male",
@@ -2555,7 +2555,7 @@
     {
       "scenarioId": "public_consultation_access",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "설문 응답이 천 건을 넘었으니까 참여는 충분했다고 봅니다.",
       "speakerRole": "official",
       "voice": "male",
@@ -2569,7 +2569,7 @@
     {
       "scenarioId": "research_limits_presentation",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "‘도시 청년의 주거 인식이 바뀌었다’는 제목이 관심을 끌기는 합니다.",
       "speakerRole": "professor",
       "voice": "female",
@@ -2583,7 +2583,7 @@
     {
       "scenarioId": "school_phone_rule",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "수업 시작 전에 휴대폰을 모두 걷으면 집중 문제가 줄어들 겁니다.",
       "speakerRole": "official",
       "voice": "male",
@@ -2597,7 +2597,7 @@
     {
       "scenarioId": "tradition_reinterpreted_stage",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "젊은 관객에게 닿으려면 도입부를 줄이고 후렴을 더 강하게 만들면 어떨까요?",
       "speakerRole": "user",
       "voice": "female",
@@ -2611,7 +2611,7 @@
     {
       "scenarioId": "training_data_copyright",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "시안 반응이 좋아서 이 이미지를 최종 캠페인에도 쓰고 싶습니다.",
       "speakerRole": "official",
       "voice": "male",
@@ -2625,7 +2625,7 @@
     {
       "scenarioId": "workload_allocation_hidden_labor",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "업무표를 보면 세 사람이 맡은 결과물 수는 거의 같네요.",
       "speakerRole": "andrea",
       "voice": "female",
@@ -2639,7 +2639,7 @@
     {
       "scenarioId": "youth_housing_plain_language",
       "sourceShard": "scenarios_c1.json",
-      "sourceSha256": "0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35",
+      "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "조건을 빼면 안내가 부정확해질 수 있어서, 원문 그대로 두는 게 맞습니다.",
       "speakerRole": "official",
       "voice": "male",

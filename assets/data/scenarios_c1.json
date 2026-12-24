@@ -47,11 +47,11 @@
           }
         },
         {
-          "korean": "퇴근 후에 보내는 것까진 괜찮아요. 문제는 받는 사람이 바로 답해야 한다고 느끼는 거죠.",
+          "korean": "퇴근 후에 연락을 보내는 것과 바로 답해야 한다고 기대하는 것은 구분할 필요가 있어요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Dass nach Feierabend etwas geschickt wird, ist okay. Das Problem ist, dass man glaubt, sofort antworten zu müssen.",
-            "en": "Sending things after work is fine. The problem is that people feel they have to reply right away."
+            "de": "Wir sollten zwischen dem Senden nach Feierabend und der Erwartung einer sofortigen Antwort unterscheiden.",
+            "en": "We need to distinguish sending a message after work from expecting an immediate response."
           }
         },
         {
@@ -113,9 +113,9 @@
         },
         {
           "speaker": "user",
-          "ko": "퇴근 후에 보내는 것까진 괜찮아요. 문제는 받는 사람이 바로 답해야 한다고 느끼는 거죠.",
-          "de": "Dass nach Feierabend etwas geschickt wird, ist okay. Das Problem ist, dass man glaubt, sofort antworten zu müssen.",
-          "en": "Sending things after work is fine. The problem is that people feel they have to reply right away."
+          "ko": "퇴근 후에 연락을 보내는 것과 바로 답해야 한다고 기대하는 것은 구분할 필요가 있어요.",
+          "de": "Wir sollten zwischen dem Senden nach Feierabend und der Erwartung einer sofortigen Antwort unterscheiden.",
+          "en": "We need to distinguish sending a message after work from expecting an immediate response."
         },
         {
           "speaker": "coworker",
@@ -152,8 +152,8 @@
                 "en": "We work with teams in other time zones, so we can't really limit when messages go out."
               },
               {
-                "de": "Dass nach Feierabend etwas geschickt wird, ist okay. Das Problem ist, dass man glaubt, sofort antworten zu müssen.",
-                "en": "Sending things after work is fine. The problem is that people feel they have to reply right away."
+                "de": "Wir sollten zwischen dem Senden nach Feierabend und der Erwartung einer sofortigen Antwort unterscheiden.",
+                "en": "We need to distinguish sending a message after work from expecting an immediate response."
               },
               {
                 "de": "Genau. Weil nie dabeisteht, bis wann man antworten soll, wirkt alles dringend.",
@@ -167,11 +167,11 @@
           "id": "quest_after_hours_messages_02",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Dass nach Feierabend etwas geschickt wird, ist okay. Das Problem ist, dass man glaubt, sofort antworten zu müssen.",
-            "promptEn": "Sending things after work is fine. The problem is that people feel they have to reply right away.",
+            "promptDe": "Wir sollten zwischen dem Senden nach Feierabend und der Erwartung einer sofortigen Antwort unterscheiden.",
+            "promptEn": "We need to distinguish sending a message after work from expecting an immediate response.",
             "options": [
               {
-                "ko": "퇴근 후에 보내는 것까진 괜찮아요. 문제는 받는 사람이 바로 답해야 한다고 느끼는 거죠."
+                "ko": "퇴근 후에 연락을 보내는 것과 바로 답해야 한다고 기대하는 것은 구분할 필요가 있어요."
               },
               {
                 "ko": "퇴근 뒤 메시지가 오면 급한 건지 내일 봐도 되는 건지 모르겠어요."
@@ -200,7 +200,7 @@
             "distractors": [
               "퇴근 뒤 메시지가 오면 급한 건지 내일 봐도 되는 건지 모르겠어요.",
               "시차가 있는 팀이랑 같이 일하다 보니, 보내는 시간 자체를 막기는 어렵습니다.",
-              "퇴근 후에 보내는 것까진 괜찮아요. 문제는 받는 사람이 바로 답해야 한다고 느끼는 거죠."
+              "퇴근 후에 연락을 보내는 것과 바로 답해야 한다고 기대하는 것은 구분할 필요가 있어요."
             ],
             "matchRecordingOrder": true
           }

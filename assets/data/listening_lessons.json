@@ -15284,34 +15284,34 @@
           "skill": "sentence",
           "prompt": {
             "ko": "들은 문장을 순서대로 맞춰 보세요.",
-            "de": "Bring die Wörter in die Reihenfolge, die du gehört hast. Bedeutung: Dann lasse ich die Kasse weg und filme nur etwa fünf Minuten am Fenster.",
-            "en": "Put the words in the order you heard them. Meaning: Then I'll leave out the counter and film just by the window for about five minutes."
+            "de": "Bring die Wörter in die Reihenfolge, die du gehört hast. Bedeutung: Dann filme ich statt der Kasse nur fünf Minuten am Fenster.",
+            "en": "Put the words in the order you heard them. Meaning: Then instead of filming the counter, I'll film by the window for just five minutes."
           },
           "explanation": {
-            "ko": "“그럼 계산대 쪽은 빼고, 창가 쪽만 5분 정도 찍을게요.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
-            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „그럼 계산대 쪽은 빼고, 창가 쪽만 5분 정도 찍을게요.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
-            "en": "This task checks the exact word order you heard: “그럼 계산대 쪽은 빼고, 창가 쪽만 5분 정도 찍을게요.” Another wording with the same meaning does not count."
+            "ko": "“그럼 계산대를 찍는 대신 창가 쪽을 5분만 찍을게요.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
+            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „그럼 계산대를 찍는 대신 창가 쪽을 5분만 찍을게요.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
+            "en": "This task checks the exact word order you heard: “그럼 계산대를 찍는 대신 창가 쪽을 5분만 찍을게요.” Another wording with the same meaning does not count."
           },
           "sourceIds": [
             "filming_permission"
           ],
-          "evidenceKo": "그럼 계산대 쪽은 빼고, 창가 쪽만 5분 정도 찍을게요.",
-          "audioKo": "그럼 계산대 쪽은 빼고, 창가 쪽만 5분 정도 찍을게요.",
-          "targetKo": "그럼 계산대 쪽은 빼고, 창가 쪽만 5분 정도 찍을게요."
+          "evidenceKo": "그럼 계산대를 찍는 대신 창가 쪽을 5분만 찍을게요.",
+          "audioKo": "그럼 계산대를 찍는 대신 창가 쪽을 5분만 찍을게요.",
+          "targetKo": "그럼 계산대를 찍는 대신 창가 쪽을 5분만 찍을게요."
         },
         {
           "id": "listening.b2.filming_permission.response",
           "type": "choice",
           "skill": "response",
           "prompt": {
-            "ko": "“그럼 계산대 쪽은 빼고, 창가 쪽만 5분 정도 찍을게요.”라는 말에 상대는 뭐라고 대답했나요?",
-            "de": "Im Gespräch fällt der Satz „그럼 계산대 쪽은 빼고, 창가 쪽만 5분 정도 찍을게요.“ (Dann lasse ich die Kasse weg und filme nur etwa fünf Minuten am Fenster.). Was antwortet die andere Person?",
-            "en": "In the conversation, someone says “그럼 계산대 쪽은 빼고, 창가 쪽만 5분 정도 찍을게요.” (Then I'll leave out the counter and film just by the window for about five minutes.). How does the other person reply?"
+            "ko": "“그럼 계산대를 찍는 대신 창가 쪽을 5분만 찍을게요.”라는 말에 상대는 뭐라고 대답했나요?",
+            "de": "Im Gespräch fällt der Satz „그럼 계산대를 찍는 대신 창가 쪽을 5분만 찍을게요.“ (Dann filme ich statt der Kasse nur fünf Minuten am Fenster.). Was antwortet die andere Person?",
+            "en": "In the conversation, someone says “그럼 계산대를 찍는 대신 창가 쪽을 5분만 찍을게요.” (Then instead of filming the counter, I'll film by the window for just five minutes.). How does the other person reply?"
           },
           "explanation": {
-            "ko": "“그럼 계산대 쪽은 빼고, 창가 쪽만 5분 정도 찍을게요.”라는 말에 상대는 “네, 그 정도면 괜찮아요.”라고 대답해요. 나머지 보기는 같은 대화의 다른 곳에서 나온 대사예요.",
-            "de": "Auf „Dann lasse ich die Kasse weg und filme nur etwa fünf Minuten am Fenster.“ antwortet die andere Person: „Ja, so ist es in Ordnung.“ Die beiden anderen Sätze kommen an anderen Stellen im Gespräch vor.",
-            "en": "The response to “Then I'll leave out the counter and film just by the window for about five minutes.” is “Yes, that would be fine.” The other two lines occur elsewhere in the conversation."
+            "ko": "“그럼 계산대를 찍는 대신 창가 쪽을 5분만 찍을게요.”라는 말에 상대는 “네, 그 정도면 괜찮아요.”라고 대답해요. 나머지 보기는 같은 대화의 다른 곳에서 나온 대사예요.",
+            "de": "Auf „Dann filme ich statt der Kasse nur fünf Minuten am Fenster.“ antwortet die andere Person: „Ja, so ist es in Ordnung.“ Die beiden anderen Sätze kommen an anderen Stellen im Gespräch vor.",
+            "en": "The response to “Then instead of filming the counter, I'll film by the window for just five minutes.” is “Yes, that would be fine.” The other two lines occur elsewhere in the conversation."
           },
           "sourceIds": [
             "filming_permission"
@@ -18909,14 +18909,14 @@
             "en": "Which reading fits both what is said and what the speakers mean?"
           },
           "explanation": {
-            "ko": "“퇴근 후에 보내는 것까진 괜찮아요. 문제는 받는 사람이 바로 답해야 한다고 느끼는 거죠.”라는 말이 근거예요. 그래서 “발송 시간과 답변 기대 시간을 구분해야 해요.”라는 해석이 맞아요. “퇴근 뒤에는 어떤 메시지도 보내면 안 돼요.”와 “시차가 있으면 모든 메시지에 바로 답해야 해요.”는 대화에서 나눈 기준이나 조건을 바꿨어요.",
-            "de": "Der Hinweis steckt in „퇴근 후에 보내는 것까진 괜찮아요. 문제는 받는 사람이 바로 답해야 한다고 느끼는 거죠.“ (Dass nach Feierabend etwas geschickt wird, ist okay. Das Problem ist, dass man glaubt, sofort antworten zu müssen.). Das heißt: Sendezeit und erwartete Antwortzeit müssen getrennt werden. „Nach Feierabend darf keine Nachricht verschickt werden.“ und „Bei Zeitverschiebung muss jede Nachricht sofort beantwortet werden.“ verschieben eine Unterscheidung oder Bedingung aus dem Gespräch.",
-            "en": "The clue is “퇴근 후에 보내는 것까진 괜찮아요. 문제는 받는 사람이 바로 답해야 한다고 느끼는 거죠.” (Sending things after work is fine. The problem is that people feel they have to reply right away.). So the right reading is: Sending time and expected response time need to be distinguished. “No messages may be sent after work.” and “With time differences, every message needs an immediate reply.” shift a distinction or condition from the conversation."
+            "ko": "“퇴근 후에 연락을 보내는 것과 바로 답해야 한다고 기대하는 것은 구분할 필요가 있어요.”라는 말이 근거예요. 그래서 “발송 시간과 답변 기대 시간을 구분해야 해요.”라는 해석이 맞아요. “퇴근 뒤에는 어떤 메시지도 보내면 안 돼요.”와 “시차가 있으면 모든 메시지에 바로 답해야 해요.”는 대화에서 나눈 기준이나 조건을 바꿨어요.",
+            "de": "Der Hinweis steckt in „퇴근 후에 연락을 보내는 것과 바로 답해야 한다고 기대하는 것은 구분할 필요가 있어요.“ (Wir sollten zwischen dem Senden nach Feierabend und der Erwartung einer sofortigen Antwort unterscheiden.). Das heißt: Sendezeit und erwartete Antwortzeit müssen getrennt werden. „Nach Feierabend darf keine Nachricht verschickt werden.“ und „Bei Zeitverschiebung muss jede Nachricht sofort beantwortet werden.“ verschieben eine Unterscheidung oder Bedingung aus dem Gespräch.",
+            "en": "The clue is “퇴근 후에 연락을 보내는 것과 바로 답해야 한다고 기대하는 것은 구분할 필요가 있어요.” (We need to distinguish sending a message after work from expecting an immediate response.). So the right reading is: Sending time and expected response time need to be distinguished. “No messages may be sent after work.” and “With time differences, every message needs an immediate reply.” shift a distinction or condition from the conversation."
           },
           "sourceIds": [
             "after_hours_messages"
           ],
-          "evidenceKo": "퇴근 후에 보내는 것까진 괜찮아요. 문제는 받는 사람이 바로 답해야 한다고 느끼는 거죠.",
+          "evidenceKo": "퇴근 후에 연락을 보내는 것과 바로 답해야 한다고 기대하는 것은 구분할 필요가 있어요.",
           "options": [
             {
               "ko": "발송 시간과 답변 기대 시간을 구분해야 해요.",
@@ -18967,9 +18967,9 @@
               "en": "Then let's add \"This can wait until tomorrow\" to non-urgent messages and send real emergencies through a separate channel."
             },
             {
-              "ko": "맞아요. 언제까지 답하라는 말이 없으니까 다 급한 것처럼 보여요.",
-              "de": "Genau. Weil nie dabeisteht, bis wann man antworten soll, wirkt alles dringend.",
-              "en": "Exactly. Since nobody says when we need to reply, everything looks urgent."
+              "ko": "퇴근 후에 연락을 보내는 것과 바로 답해야 한다고 기대하는 것은 구분할 필요가 있어요.",
+              "de": "Wir sollten zwischen dem Senden nach Feierabend und der Erwartung einer sofortigen Antwort unterscheiden.",
+              "en": "We need to distinguish sending a message after work from expecting an immediate response."
             }
           ],
           "correctIndex": 0
@@ -19005,19 +19005,19 @@
             "en": "In the conversation, someone says “시차가 있는 팀이랑 같이 일하다 보니, 보내는 시간 자체를 막기는 어렵습니다.” (We work with teams in other time zones, so we can't really limit when messages go out.). How does the other person reply?"
           },
           "explanation": {
-            "ko": "“시차가 있는 팀이랑 같이 일하다 보니, 보내는 시간 자체를 막기는 어렵습니다.”라는 말에 상대는 “퇴근 후에 보내는 것까진 괜찮아요. 문제는 받는 사람이 바로 답해야 한다고 느끼는 거죠.”라고 대답해요. 나머지 보기는 같은 대화의 다른 곳에서 나온 대사예요.",
-            "de": "Auf „Wir arbeiten mit Teams in anderen Zeitzonen, da können wir schlecht festlegen, wann Nachrichten verschickt werden.“ antwortet die andere Person: „Dass nach Feierabend etwas geschickt wird, ist okay. Das Problem ist, dass man glaubt, sofort antworten zu müssen.“ Die beiden anderen Sätze kommen an anderen Stellen im Gespräch vor.",
-            "en": "The response to “We work with teams in other time zones, so we can't really limit when messages go out.” is “Sending things after work is fine. The problem is that people feel they have to reply right away.” The other two lines occur elsewhere in the conversation."
+            "ko": "“시차가 있는 팀이랑 같이 일하다 보니, 보내는 시간 자체를 막기는 어렵습니다.”라는 말에 상대는 “퇴근 후에 연락을 보내는 것과 바로 답해야 한다고 기대하는 것은 구분할 필요가 있어요.”라고 대답해요. 나머지 보기는 같은 대화의 다른 곳에서 나온 대사예요.",
+            "de": "Auf „Wir arbeiten mit Teams in anderen Zeitzonen, da können wir schlecht festlegen, wann Nachrichten verschickt werden.“ antwortet die andere Person: „Wir sollten zwischen dem Senden nach Feierabend und der Erwartung einer sofortigen Antwort unterscheiden.“ Die beiden anderen Sätze kommen an anderen Stellen im Gespräch vor.",
+            "en": "The response to “We work with teams in other time zones, so we can't really limit when messages go out.” is “We need to distinguish sending a message after work from expecting an immediate response.” The other two lines occur elsewhere in the conversation."
           },
           "sourceIds": [
             "after_hours_messages"
           ],
-          "evidenceKo": "퇴근 후에 보내는 것까진 괜찮아요. 문제는 받는 사람이 바로 답해야 한다고 느끼는 거죠.",
+          "evidenceKo": "퇴근 후에 연락을 보내는 것과 바로 답해야 한다고 기대하는 것은 구분할 필요가 있어요.",
           "options": [
             {
-              "ko": "퇴근 후에 보내는 것까진 괜찮아요. 문제는 받는 사람이 바로 답해야 한다고 느끼는 거죠.",
-              "de": "Dass nach Feierabend etwas geschickt wird, ist okay. Das Problem ist, dass man glaubt, sofort antworten zu müssen.",
-              "en": "Sending things after work is fine. The problem is that people feel they have to reply right away."
+              "ko": "퇴근 후에 연락을 보내는 것과 바로 답해야 한다고 기대하는 것은 구분할 필요가 있어요.",
+              "de": "Wir sollten zwischen dem Senden nach Feierabend und der Erwartung einer sofortigen Antwort unterscheiden.",
+              "en": "We need to distinguish sending a message after work from expecting an immediate response."
             },
             {
               "ko": "그럼 급하지 않은 메시지에는 ‘내일 확인해도 돼요’라고 붙이고, 정말 급한 건 따로 정한 채널로 보내죠.",

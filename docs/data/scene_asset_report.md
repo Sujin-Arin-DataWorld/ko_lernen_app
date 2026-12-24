@@ -60,8 +60,8 @@ SHA-256 바이트를 요구하며 런타임 폴백으로 사용한다.
 - `assets/data/scenarios_a1.json`: `e257670d7b64aa072fa1386f356893e53210f3c593ec582282862ceb74897815`
 - `assets/data/scenarios_a2.json`: `629a8a6039211812c54772592733acd03bc98545a7dade527d45667209133cc8`
 - `assets/data/scenarios_b1.json`: `e0c5ae4cc42f3b9ed8f7ef03d296c524a99f166fa006276bf4f91fd469a0887c`
-- `assets/data/scenarios_b2.json`: `59a684b05401c324ff5c4a62614a9c1f5f17aea37fd33ab2be9f4051d92f2c9c`
-- `assets/data/scenarios_c1.json`: `0830db70fbfea52113a87ddb887662b5f1d537efddb42795b86c98ba7c35cc35`
+- `assets/data/scenarios_b2.json`: `ad27b7b04e0d7d337c12575af240428418b214247e76593653d475b6401db188`
+- `assets/data/scenarios_c1.json`: `e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df`
 - `assets/data/scenarios_c2.json`: `8232ff1daec59467df17cd46b5b4c35a5f4f67bd34caaf0ad0224514f4deacc0`
 - `docs/data/scene_category_poster_lock.json`: `1036664f6008281cfcd8f969cad46953c0ed291e5047b1ad48a02555ec1432db`
 - `lib/services/scene_asset_resolver.dart`: `7f5a940853c25aaf4fbb81e8ccb7c1fcd951ea1570559c658b61d9e77aa185be`
