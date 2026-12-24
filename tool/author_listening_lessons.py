@@ -452,7 +452,7 @@ def apply_listening_revisions(lesson, corrections):
         source = json.dumps(question, ensure_ascii=False, sort_keys=True, separators=(',', ':'))
         if hashlib.sha256(source.encode()).hexdigest() != revision['sourceSha256']:
             raise ValueError(f"Listening manuscript changed: {question['id']}")
-        for field in ('prompt', 'explanation'):
+        for field in ('prompt', 'explanation', 'audioKo', 'evidenceKo', 'targetKo'):
             if field in revision:
                 question[field] = revision[field]
         for index, replacement in revision.get('options', {}).items():

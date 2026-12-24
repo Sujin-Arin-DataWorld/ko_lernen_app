@@ -81143,7 +81143,7 @@
         },
         {
           "phraseId": "smalltalk_a1_0006",
-          "phraseFingerprintSha256": "c28144d58eabcb173dd961d5c67945f71739d548679c8c7b37f305f14a86e945",
+          "phraseFingerprintSha256": "558990c26daffbce7d9160f0833d3d75767ce37ad3e440953423f419318727c0",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a1_12_daily_negation",
           "canDoFingerprintSha256": "fbea0f8682214cf2ea2c2d029ca3522039241f46111ce026233ae8f5a6d42658",
@@ -81152,8 +81152,8 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261203.json",
-          "previousPhraseFingerprintSha256": "7bb704573eb774aaae0fbedc4570f37482a58218e949b68a333287ba3a464ea3"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "c28144d58eabcb173dd961d5c67945f71739d548679c8c7b37f305f14a86e945"
         },
         {
           "phraseId": "smalltalk_a1_0007",
@@ -81185,13 +81185,17 @@
         },
         {
           "phraseId": "smalltalk_a1_0009",
-          "phraseFingerprintSha256": "5b63aacd6fc0454ac71e9a6fa3f5196fe1c673fbfc979dd8d87849dea7b2ecca",
+          "phraseFingerprintSha256": "8236abf49dbddf9a59eaea25373c57a8304bf3f946460b0b9b94f4e458fa7c5d",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a1_09_home_daily_life",
           "canDoFingerprintSha256": "bc299bc52558e0f926332ffd2476226a6fb0f30c8bd73fd8c346c5cc83e57fc3",
           "semanticStatus": "approved",
           "reasonCode": "topicAndFunctionMatch",
-          "reviewRevision": 2
+          "reviewRevision": 2,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "5b63aacd6fc0454ac71e9a6fa3f5196fe1c673fbfc979dd8d87849dea7b2ecca"
         },
         {
           "phraseId": "smalltalk_a1_0010",
@@ -81209,13 +81213,17 @@
         },
         {
           "phraseId": "smalltalk_a1_0011",
-          "phraseFingerprintSha256": "8c82e0082cefd7ffcbc136fc3232fbfe43339ccda424b693ea2636b6e5066053",
+          "phraseFingerprintSha256": "454305f4f86b974e1302e3c45a11bdce7d40d6d9c8bede468223c390a68cc5c8",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a1_15_first_class_work",
           "canDoFingerprintSha256": "600f95f993a50ece22baf4b8504f46148ebe15154fbff0ab0089ef6db654f915",
           "semanticStatus": "approved",
           "reasonCode": "topicAndFunctionMatch",
-          "reviewRevision": 2
+          "reviewRevision": 2,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "8c82e0082cefd7ffcbc136fc3232fbfe43339ccda424b693ea2636b6e5066053"
         },
         {
           "phraseId": "smalltalk_a1_0012",
@@ -81233,13 +81241,17 @@
         },
         {
           "phraseId": "smalltalk_a1_0013",
-          "phraseFingerprintSha256": "521fef19e7369e1620a1d6390e2f601634697df0eb1e96322ae9b46319c72848",
+          "phraseFingerprintSha256": "7417032c142a0c2f9061bf2eaec2bf5fcd6d688199a1173652d8bafae6cc69cb",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a1_10_health_safety",
           "canDoFingerprintSha256": "7ff72fde93ad1fa7104d4ef4fd12ee486df2170933a6f8b57bfd8ab51a5eb084",
           "semanticStatus": "approved",
           "reasonCode": "topicAndFunctionMatch",
-          "reviewRevision": 2
+          "reviewRevision": 2,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "521fef19e7369e1620a1d6390e2f601634697df0eb1e96322ae9b46319c72848"
         },
         {
           "phraseId": "smalltalk_a1_0014",
@@ -81425,17 +81437,21 @@
         },
         {
           "phraseId": "smalltalk_a1_0027",
-          "phraseFingerprintSha256": "fc86b0989a43bc9bd5f167f87202efa5cae3408d4d8501681aead1e944b18c9f",
+          "phraseFingerprintSha256": "c86ff8989f534176aee00312c7ed2622e29565ba64ae28af82dffa0d961edf1c",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a1_09_home_daily_life",
           "canDoFingerprintSha256": "bc299bc52558e0f926332ffd2476226a6fb0f30c8bd73fd8c346c5cc83e57fc3",
           "semanticStatus": "approved",
           "reasonCode": "topicAndFunctionMatch",
-          "reviewRevision": 2
+          "reviewRevision": 2,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "fc86b0989a43bc9bd5f167f87202efa5cae3408d4d8501681aead1e944b18c9f"
         },
         {
           "phraseId": "smalltalk_a1_0028",
-          "phraseFingerprintSha256": "2b497b170ea9232431a6936e91022180251fb6307ac7f023e9f4e081c1264a51",
+          "phraseFingerprintSha256": "b3fb211e918ceccf31305e427306ece98e6f6a23286c8d0ecdd5574b50706af4",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a1_11_titles_relationships",
           "canDoFingerprintSha256": "41d7b41c710721891f9fe0961502e0bd35ac66e9549dce15f3be6bb2bf02e65e",
@@ -81444,12 +81460,12 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "48752a9c0eb75582925598be16541a84c28a637ebfa52bc9e613c275f6550210"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "2b497b170ea9232431a6936e91022180251fb6307ac7f023e9f4e081c1264a51"
         },
         {
           "phraseId": "smalltalk_a1_0029",
-          "phraseFingerprintSha256": "acbf440341f8667f4794d9d7ad10cd8d3a25bd76e6b51744da01b7cab3ae5982",
+          "phraseFingerprintSha256": "4d528761016677bc105dcb581e3d825df2a738a00bccd1ea23f7a27589c32773",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a1_11_titles_relationships",
           "canDoFingerprintSha256": "41d7b41c710721891f9fe0961502e0bd35ac66e9549dce15f3be6bb2bf02e65e",
@@ -81458,12 +81474,12 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "e4112204dc919931ba613d1e2328667bf5ad7b64536550cecd2f0e4e3fc9ef78"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "acbf440341f8667f4794d9d7ad10cd8d3a25bd76e6b51744da01b7cab3ae5982"
         },
         {
           "phraseId": "smalltalk_a1_0030",
-          "phraseFingerprintSha256": "c60b55b929dff5c363bd61003ec09f2a5120da8d44e407d1a7baf6f38557c908",
+          "phraseFingerprintSha256": "19d0b6a53a4c7a97011ee915036a0793e683724a675a07c640435f9fcf5ff2c7",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a1_15_first_class_work",
           "canDoFingerprintSha256": "600f95f993a50ece22baf4b8504f46148ebe15154fbff0ab0089ef6db654f915",
@@ -81472,8 +81488,8 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "df4b81a683e6c006cdc3a558fa2c3fdb3b9aee8c457ee320b428f4af8b1286b2"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "c60b55b929dff5c363bd61003ec09f2a5120da8d44e407d1a7baf6f38557c908"
         },
         {
           "phraseId": "smalltalk_a1_0031",
@@ -81491,7 +81507,7 @@
         },
         {
           "phraseId": "smalltalk_a1_0032",
-          "phraseFingerprintSha256": "5aa8418d4fbf7576c360e57bb877825e4c8d1f19d434ab4a2416883077a7f374",
+          "phraseFingerprintSha256": "22dd66af92e73bfec7bf0faa7f00a57e8ce92a1028c0183b726170f5a8f49c3b",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a1_15_first_class_work",
           "canDoFingerprintSha256": "600f95f993a50ece22baf4b8504f46148ebe15154fbff0ab0089ef6db654f915",
@@ -81500,12 +81516,12 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "7cb968f33e35587b2252f74605f10a4dd1b92cd02fd9d0b8989f194e4a426753"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "5aa8418d4fbf7576c360e57bb877825e4c8d1f19d434ab4a2416883077a7f374"
         },
         {
           "phraseId": "smalltalk_a1_0033",
-          "phraseFingerprintSha256": "1202776ed780a9c7dfa4e85bf856a85d69a62913a87ca510f658f31913548b3a",
+          "phraseFingerprintSha256": "dfcd37a1bbe52834e5b5970694190aa6602e238c84f14c3efbe775100591a70f",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a1_15_first_class_work",
           "canDoFingerprintSha256": "600f95f993a50ece22baf4b8504f46148ebe15154fbff0ab0089ef6db654f915",
@@ -81514,8 +81530,8 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261005.json",
-          "previousPhraseFingerprintSha256": "979009b4a9ae4c4bc155cdb8b87ead8cb331952e2b0cad0f6fe7f56b848db33e"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "1202776ed780a9c7dfa4e85bf856a85d69a62913a87ca510f658f31913548b3a"
         },
         {
           "phraseId": "smalltalk_a1_0034",
@@ -81561,7 +81577,7 @@
         },
         {
           "phraseId": "smalltalk_a1_0037",
-          "phraseFingerprintSha256": "195c3a9024073c2f72c820764f6d2468dcc35bb0941c908e87caa6523d21e4d7",
+          "phraseFingerprintSha256": "d694a35ca911a007d6dcd2d7d5288ca06cb60f9ddabd66261a8c7e469bca18d9",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a1_10_health_safety",
           "canDoFingerprintSha256": "7ff72fde93ad1fa7104d4ef4fd12ee486df2170933a6f8b57bfd8ab51a5eb084",
@@ -81570,12 +81586,12 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "56e450be5ff666f15cd141e883b49c44e3b3d7f49e2cec96fc6f51a2c9bb9b7d"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "195c3a9024073c2f72c820764f6d2468dcc35bb0941c908e87caa6523d21e4d7"
         },
         {
           "phraseId": "smalltalk_a1_0038",
-          "phraseFingerprintSha256": "c14c7e58da66fd6a688bb9de0c84da633ee1f0d604386d6087e83c18e1559597",
+          "phraseFingerprintSha256": "843f83c7a977daa18338ff36492164a54786e1deee54c5e4bfe5f20a4f0a9130",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a1_06_transport_directions",
           "canDoFingerprintSha256": "70981f0e7c1439893fc71aa299b562052ec9a4dd74936afb9994e63c0c9473c4",
@@ -81584,8 +81600,8 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "7f06f3bf91ca4fa18e4948325d29360353e408ccc5bca975a427701f72e057f1"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "c14c7e58da66fd6a688bb9de0c84da633ee1f0d604386d6087e83c18e1559597"
         },
         {
           "phraseId": "smalltalk_a1_0039",
@@ -81603,13 +81619,17 @@
         },
         {
           "phraseId": "smalltalk_a1_0040",
-          "phraseFingerprintSha256": "bb50e039f13f0f9cb20f9163561be784a98a8b747c11ac6de600278583249931",
+          "phraseFingerprintSha256": "daa44a1b65a720acc8d6f4aef0575007d63da86b627c11538f642e19398ac44b",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a1_06_transport_directions",
           "canDoFingerprintSha256": "70981f0e7c1439893fc71aa299b562052ec9a4dd74936afb9994e63c0c9473c4",
           "semanticStatus": "approved",
           "reasonCode": "topicAndFunctionMatch",
-          "reviewRevision": 2
+          "reviewRevision": 2,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "bb50e039f13f0f9cb20f9163561be784a98a8b747c11ac6de600278583249931"
         },
         {
           "phraseId": "smalltalk_a1_0041",
@@ -81641,7 +81661,7 @@
         },
         {
           "phraseId": "smalltalk_a1_0043",
-          "phraseFingerprintSha256": "64cde28b1da498d3e856a2ff42e253f299a75bbcaf10b817fa534512bde8936a",
+          "phraseFingerprintSha256": "6d2e055eb3ab1e36c0b6551538e45912d0ab2ddf06bcb9bf7e68faaf6f0cd060",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a1_06_transport_directions",
           "canDoFingerprintSha256": "70981f0e7c1439893fc71aa299b562052ec9a4dd74936afb9994e63c0c9473c4",
@@ -81650,8 +81670,8 @@
           "reviewRevision": 1,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/content_humanization_20260821.json",
-          "previousPhraseFingerprintSha256": "fe5701062d0bfbb4049e1318f3501bdf63283874e7699aaa1aba71c5a6f90532"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "64cde28b1da498d3e856a2ff42e253f299a75bbcaf10b817fa534512bde8936a"
         },
         {
           "phraseId": "smalltalk_a1_0044",
@@ -81669,7 +81689,7 @@
         },
         {
           "phraseId": "smalltalk_a1_0045",
-          "phraseFingerprintSha256": "2f5c960575152b84abc6aa6d2bfdd2c188c08485858dc89307f50f28acf944e7",
+          "phraseFingerprintSha256": "5c27b2c8324720244fbe5e3ca20ae8a5a066b43dca2754a60983952d59980086",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a1_04_order_request_object",
           "canDoFingerprintSha256": "7a1c0355c9e9cab017255e62ff5a89b40a06ae3fd588bec241e2def30a11fc2d",
@@ -81678,8 +81698,8 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "cc3afc8f4e4479e085a168a20bede442fce90723f2c423ca5a4165ae18dadf30"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "2f5c960575152b84abc6aa6d2bfdd2c188c08485858dc89307f50f28acf944e7"
         },
         {
           "phraseId": "smalltalk_a1_0046",
@@ -81765,7 +81785,7 @@
         },
         {
           "phraseId": "smalltalk_a1_0053",
-          "phraseFingerprintSha256": "d7764c9e073c2604f51dde6c4f53f25ee7ce7266e728edcf765427e96b128169",
+          "phraseFingerprintSha256": "972c296b3698961bd4ffb63d81c031b434f8fe7c391780476e27c8ce8cbf081b",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_a1_08_clarify_repair",
           "canDoFingerprintSha256": "2c8abeefaefda451b1c100d8a6b62bb336e3b9b4262bc5297ea500ee5964c7e2",
@@ -81774,8 +81794,8 @@
           "reviewRevision": 3,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "7d7803ece33ab87bf3f9ff52c27bd6257df4baf66c6dda57b554db276d5a25ef"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "d7764c9e073c2604f51dde6c4f53f25ee7ce7266e728edcf765427e96b128169"
         },
         {
           "phraseId": "smalltalk_a1_0054",
@@ -81849,7 +81869,7 @@
         },
         {
           "phraseId": "smalltalk_a1_0059",
-          "phraseFingerprintSha256": "1f9902aae763a9ae810a8a87bc7a96708eda92d2d57bcfa7d657db5bc2be4f13",
+          "phraseFingerprintSha256": "38c79e1dc18d165d3e297c95b69ee02b78c5ab48f3ee24409615131102d40061",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_a1_04_order_request_object",
           "canDoFingerprintSha256": "7a1c0355c9e9cab017255e62ff5a89b40a06ae3fd588bec241e2def30a11fc2d",
@@ -81858,8 +81878,8 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "dd1360ca15f73c60bddda1d07a7c864c5afd59da6d9e7b0f629bce55f7b3c061"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "1f9902aae763a9ae810a8a87bc7a96708eda92d2d57bcfa7d657db5bc2be4f13"
         },
         {
           "phraseId": "smalltalk_a1_0060",
@@ -81901,7 +81921,7 @@
         },
         {
           "phraseId": "smalltalk_a1_0063",
-          "phraseFingerprintSha256": "bb7be9f3c37cc35bfcaa740d8ee098625d36c2fb25945145d087c9cf96e94a6c",
+          "phraseFingerprintSha256": "01d694276f24c88da7275ab4126e73a463076f08d44a4fe63939c166bf481255",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a1_04_order_request_object",
           "canDoFingerprintSha256": "7a1c0355c9e9cab017255e62ff5a89b40a06ae3fd588bec241e2def30a11fc2d",
@@ -81910,12 +81930,12 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "28f86ed1cb3a7d3073c4f344c09085b981aa4dc814e8abf988595750f1366770"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "bb7be9f3c37cc35bfcaa740d8ee098625d36c2fb25945145d087c9cf96e94a6c"
         },
         {
           "phraseId": "smalltalk_a1_0064",
-          "phraseFingerprintSha256": "c092ae6b07bf05245de9ea97ddb7d15f38fa14b77b965455e454fa4842f30874",
+          "phraseFingerprintSha256": "4542bd361a2d0c8f683924f144e2f162d9546b098d64cd86bfc1cc2ca53e0792",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a1_04_order_request_object",
           "canDoFingerprintSha256": "7a1c0355c9e9cab017255e62ff5a89b40a06ae3fd588bec241e2def30a11fc2d",
@@ -81924,8 +81944,8 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_semantic_successors_20261203.json",
-          "previousPhraseFingerprintSha256": "114eaf7b715fd96a9a3c8aa2a35a259ef05469400fe138149ccf69103d49f7ea"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "c092ae6b07bf05245de9ea97ddb7d15f38fa14b77b965455e454fa4842f30874"
         },
         {
           "phraseId": "smalltalk_a1_0065",
@@ -82461,7 +82481,7 @@
         },
         {
           "phraseId": "smalltalk_a2_0005",
-          "phraseFingerprintSha256": "04a804c2c1923adc22048a1544ecb71cfd26400699b01407b1fde34135d45ebb",
+          "phraseFingerprintSha256": "5cecf79a81114ca0aa7ec8058f8fbf5a3d08deab8914f18e948687a3b58c26c1",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a2_haeyo_register_transition",
           "canDoFingerprintSha256": "234bc7fd236eb78c08b80ff7bddfdc9e7f9506aec46cecc9a867c13704f59dcb",
@@ -82470,8 +82490,8 @@
           "reviewRevision": 1,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "c6ba32e27e9bc090a7d7dd778ed235842eb4eaf661fcf4e0779651ba0b37cfac"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "04a804c2c1923adc22048a1544ecb71cfd26400699b01407b1fde34135d45ebb"
         },
         {
           "phraseId": "smalltalk_a2_0006",
@@ -82489,7 +82509,7 @@
         },
         {
           "phraseId": "smalltalk_a2_0007",
-          "phraseFingerprintSha256": "c13fe091c21e737781ab904224f1656c0d27f88ac55553fb95b194bab8144a18",
+          "phraseFingerprintSha256": "87c7b8f96777e82a0ff5508fb2376c6a85f9233070ce8dea5ded75bb728e26aa",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_a2_plans_with_friend",
           "canDoFingerprintSha256": "592f94001e11a3849742dfa720ba17eac39cc9d45f2024882c8bd3d6eb18e33e",
@@ -82498,38 +82518,50 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261005.json",
-          "previousPhraseFingerprintSha256": "745447b9f9443191d8f627eed514a8c8af64ff1fb4be441e70c334122f2441a0"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "c13fe091c21e737781ab904224f1656c0d27f88ac55553fb95b194bab8144a18"
         },
         {
           "phraseId": "smalltalk_a2_0008",
-          "phraseFingerprintSha256": "1b072620aae176156fb482b364cd8b19f45745af75fae64904775b859747e283",
+          "phraseFingerprintSha256": "cca6356a6d26223c83b0d730807e0ab2f13a6b102f2fcb14874d8bf8440d6b4f",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_a2_plans_with_friend",
           "canDoFingerprintSha256": "592f94001e11a3849742dfa720ba17eac39cc9d45f2024882c8bd3d6eb18e33e",
           "semanticStatus": "approved",
           "reasonCode": "topicAndFunctionMatch",
-          "reviewRevision": 2
+          "reviewRevision": 2,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "1b072620aae176156fb482b364cd8b19f45745af75fae64904775b859747e283"
         },
         {
           "phraseId": "smalltalk_a2_0009",
-          "phraseFingerprintSha256": "65575cf35a4cde928d99d515b2d08d4d148a285f7cc11b5e14c8a397451d804c",
+          "phraseFingerprintSha256": "6bc92ed8941a7da866ef855e1ac0aadfe27a166e528c79112fa3ba0ab72a5f6a",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_a2_plans_with_friend",
           "canDoFingerprintSha256": "592f94001e11a3849742dfa720ba17eac39cc9d45f2024882c8bd3d6eb18e33e",
           "semanticStatus": "approved",
           "reasonCode": "topicAndFunctionMatch",
-          "reviewRevision": 2
+          "reviewRevision": 2,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "65575cf35a4cde928d99d515b2d08d4d148a285f7cc11b5e14c8a397451d804c"
         },
         {
           "phraseId": "smalltalk_a2_0010",
-          "phraseFingerprintSha256": "5fdedb7aaa82e1b22b96fec9231b536ff147c7489807275d1615de5be68c57e7",
+          "phraseFingerprintSha256": "c6b22eecbb75284be9b526d3bee32599a3b0b19337c5cbb0b19ae31dc21c1ecd",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a2_cafe_study",
           "canDoFingerprintSha256": "285e2e12eccad1778367e0ad24cb1f5a3c6ca51118c7a268ef333009b310a515",
           "semanticStatus": "bestAvailable",
           "reasonCode": "closestPublishedCoreSegment",
-          "reviewRevision": 1
+          "reviewRevision": 1,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "5fdedb7aaa82e1b22b96fec9231b536ff147c7489807275d1615de5be68c57e7"
         },
         {
           "phraseId": "smalltalk_a2_0011",
@@ -82547,17 +82579,21 @@
         },
         {
           "phraseId": "smalltalk_a2_0012",
-          "phraseFingerprintSha256": "19d506b2ae68ae43e8ade2b7f7c66a185b28934fd3fff8f6b46d05b493162f85",
+          "phraseFingerprintSha256": "54fd22c9290ea7d368da178a442eab4df779899489cd63f264373ab64167b82d",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_a2_gym_signup",
           "canDoFingerprintSha256": "673649c1ca92c9e09d766f7f3b3f090ccbace9fac3a2db43f91fa20e679667d1",
           "semanticStatus": "approved",
           "reasonCode": "topicAndFunctionMatch",
-          "reviewRevision": 3
+          "reviewRevision": 3,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "19d506b2ae68ae43e8ade2b7f7c66a185b28934fd3fff8f6b46d05b493162f85"
         },
         {
           "phraseId": "smalltalk_a2_0013",
-          "phraseFingerprintSha256": "e58f14b07efda34de5a8316f7bd48b26d421bd424a3a74e92d1bfe1bf1955214",
+          "phraseFingerprintSha256": "974556fd44ff38c4b61cb0bf0a62e22b881235906c81eef6a0307a73a06fdcb7",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_a2_plans_with_friend",
           "canDoFingerprintSha256": "592f94001e11a3849742dfa720ba17eac39cc9d45f2024882c8bd3d6eb18e33e",
@@ -82566,8 +82602,8 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "3be35be9fcb7cbf7af034555e351d177df396006240ee12f035204c4bc14042c"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "e58f14b07efda34de5a8316f7bd48b26d421bd424a3a74e92d1bfe1bf1955214"
         },
         {
           "phraseId": "smalltalk_a2_0014",
@@ -82599,7 +82635,7 @@
         },
         {
           "phraseId": "smalltalk_a2_0016",
-          "phraseFingerprintSha256": "89ea5e1ddd8d1c90b0b955e39c65f89a78b51a78b5ea08b154a41bb233c10c9e",
+          "phraseFingerprintSha256": "9b8371ec20f93dac21286ebb47dba58c813f740254d5be85a179bf71db999b65",
           "routingSource": "categoryFallback",
           "canDoSegmentId": "segment_a2_cafe_starbucks_basic",
           "canDoFingerprintSha256": "23de0a68ee5e7803e95b6fbe7ee50cddd6fa66cf56a7b8feac41f1d8f430bd8c",
@@ -82608,12 +82644,12 @@
           "reviewRevision": 1,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261203.json",
-          "previousPhraseFingerprintSha256": "0cd85280c550bde4dbbd699500cf434914f7d47758808c7b33d94bdb76881221"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "89ea5e1ddd8d1c90b0b955e39c65f89a78b51a78b5ea08b154a41bb233c10c9e"
         },
         {
           "phraseId": "smalltalk_a2_0017",
-          "phraseFingerprintSha256": "77bedff89e818466c9d4e1cd6e5094044506e294a886e765d221650636dc26bb",
+          "phraseFingerprintSha256": "1d53febdc25f8e3371c8a799b05e9321412e82f530bf0781e3cd525567b06846",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_a2_running_late",
           "canDoFingerprintSha256": "8d77321e597225b4d499225f11d639025bd1ed432dfdb9ecc3c90dcba211f8aa",
@@ -82622,8 +82658,8 @@
           "reviewRevision": 3,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "71fc72d6abdc6ef33a7c8a9bc65d4da78d85c6cf4f5f72091915addab08f4b62"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "77bedff89e818466c9d4e1cd6e5094044506e294a886e765d221650636dc26bb"
         },
         {
           "phraseId": "smalltalk_a2_0018",
@@ -82693,7 +82729,7 @@
         },
         {
           "phraseId": "smalltalk_a2_0023",
-          "phraseFingerprintSha256": "3e7dbc1345aebeefb04fadb1c12751cc600befcb28857c1e06604018e38b5167",
+          "phraseFingerprintSha256": "ca990b7ca1714daf5fe2d642fde9acfc7a864f49261371436eca2cca76b27bf2",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_a2_plans_with_friend",
           "canDoFingerprintSha256": "592f94001e11a3849742dfa720ba17eac39cc9d45f2024882c8bd3d6eb18e33e",
@@ -82702,12 +82738,12 @@
           "reviewRevision": 1,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "aa340e23500a65a65486d95cd8f94f1ce64d1d5ff7d5a7eb1832295c854651ad"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "3e7dbc1345aebeefb04fadb1c12751cc600befcb28857c1e06604018e38b5167"
         },
         {
           "phraseId": "smalltalk_a2_0024",
-          "phraseFingerprintSha256": "442441c84ce04748f26d422efd2e93500b5ca390cfa4a69f784df39201e9c512",
+          "phraseFingerprintSha256": "0845133dd1cf35f893c62e7a226fa55745a8c0233090036c58037667cfe9ac9a",
           "routingSource": "categoryFallback",
           "canDoSegmentId": "segment_a2_feeling_sick",
           "canDoFingerprintSha256": "c063f6602f0aa7dac6d1128268a6820c655feb8b2f1a40edc1c3bc3aadae5f12",
@@ -82716,8 +82752,8 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "e52ff80eb918bf64c03c51ed23a34fd3983574e3cef34cc93007d4679b7a38e8"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "442441c84ce04748f26d422efd2e93500b5ca390cfa4a69f784df39201e9c512"
         },
         {
           "phraseId": "smalltalk_a2_0025",
@@ -82735,7 +82771,7 @@
         },
         {
           "phraseId": "smalltalk_a2_0026",
-          "phraseFingerprintSha256": "359514c4f41e8ec6b495e7d5a135fae99fc41e4e080b5a3c3b44f5d6332acdaa",
+          "phraseFingerprintSha256": "0f27b183a1b9256cd4c8db292b81d5d8963ae6f98b2fddb09404fb483066e297",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_a2_plans_with_friend",
           "canDoFingerprintSha256": "592f94001e11a3849742dfa720ba17eac39cc9d45f2024882c8bd3d6eb18e33e",
@@ -82744,12 +82780,12 @@
           "reviewRevision": 1,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "736f0acc2a775b595c0a2ece238ca93c360d34ce825d1a8a81b82dec6b382481"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "359514c4f41e8ec6b495e7d5a135fae99fc41e4e080b5a3c3b44f5d6332acdaa"
         },
         {
           "phraseId": "smalltalk_a2_0027",
-          "phraseFingerprintSha256": "020de6fdc526425e27c5cd5cdc99b80e09f9fb314a87e1b9dc325742790d4abf",
+          "phraseFingerprintSha256": "f9e6af0e580d2bc2f2943e007dcf8fb37dd236298637fa7b9bc19933e259304b",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_a2_plans_with_friend",
           "canDoFingerprintSha256": "592f94001e11a3849742dfa720ba17eac39cc9d45f2024882c8bd3d6eb18e33e",
@@ -82758,12 +82794,12 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "3da3f3801f9ce86c2e24f02be523d2a37c10b5474b7948b7e15bf490f9aec7d2"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "020de6fdc526425e27c5cd5cdc99b80e09f9fb314a87e1b9dc325742790d4abf"
         },
         {
           "phraseId": "smalltalk_a2_0028",
-          "phraseFingerprintSha256": "7322bc307faad4c601230dcca4918a585edf2e4c6fff559adf0f329c19ca99ae",
+          "phraseFingerprintSha256": "93abfd9ee85bde07165441dba7ee08265416b3477d3eae016e9c2775e228f73d",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_a2_plans_with_friend",
           "canDoFingerprintSha256": "592f94001e11a3849742dfa720ba17eac39cc9d45f2024882c8bd3d6eb18e33e",
@@ -82772,8 +82808,8 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "b6938dddc20431e7118d8a53b179f35d7459d6de43462a4d7bc5c5c58536c3f7"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "7322bc307faad4c601230dcca4918a585edf2e4c6fff559adf0f329c19ca99ae"
         },
         {
           "phraseId": "smalltalk_a2_0029",
@@ -82805,7 +82841,7 @@
         },
         {
           "phraseId": "smalltalk_a2_0031",
-          "phraseFingerprintSha256": "f7453e142399d8672a5bfb26c84036cefcf40edbbdf544f821b8ca283d1f0e1a",
+          "phraseFingerprintSha256": "ca6ec937d37b02b53c9e2658a84c12ef80dbc288035c3d747821d5499ce3e4b0",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a2_cafe_study",
           "canDoFingerprintSha256": "285e2e12eccad1778367e0ad24cb1f5a3c6ca51118c7a268ef333009b310a515",
@@ -82814,12 +82850,12 @@
           "reviewRevision": 1,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "628a8da4809c8bd17a2a7f5a90367e9239f8b504e38c65de77f31299057a68fb"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "f7453e142399d8672a5bfb26c84036cefcf40edbbdf544f821b8ca283d1f0e1a"
         },
         {
           "phraseId": "smalltalk_a2_0032",
-          "phraseFingerprintSha256": "1cd9da87106ce35e7ebad85e638a10c1683aa2c3168fd61564b2dde304c981f7",
+          "phraseFingerprintSha256": "727201ef29fbfdca28a169d4f37df3077636b652444ffe3a2c477b0471cb77ae",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a2_cafe_study",
           "canDoFingerprintSha256": "285e2e12eccad1778367e0ad24cb1f5a3c6ca51118c7a268ef333009b310a515",
@@ -82828,8 +82864,8 @@
           "reviewRevision": 1,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "7556676e291578360b5e15c06f54c066b7c72168431a72b14e69b2cfd83041d7"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "1cd9da87106ce35e7ebad85e638a10c1683aa2c3168fd61564b2dde304c981f7"
         },
         {
           "phraseId": "smalltalk_a2_0033",
@@ -82847,7 +82883,7 @@
         },
         {
           "phraseId": "smalltalk_a2_0034",
-          "phraseFingerprintSha256": "36cebf04420f8ca672145623199601e5ff6d5178a8da6d6b292e6162c5716022",
+          "phraseFingerprintSha256": "6f85cc06c0cb3720a4ca589121c636319e9cc57ba6070acb334eccf305377a19",
           "routingSource": "categoryFallback",
           "canDoSegmentId": "segment_a2_rent_bank_transfer",
           "canDoFingerprintSha256": "44f037f3b53b77f475f0cd4d14f8f9c676c899a908c6b32e6b47687cb3625c13",
@@ -82856,12 +82892,12 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "9d7308ed1ac715e7f7de0c830de23a8bfbe8b424e80f597bb29d2f39ed97895c"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "36cebf04420f8ca672145623199601e5ff6d5178a8da6d6b292e6162c5716022"
         },
         {
           "phraseId": "smalltalk_a2_0035",
-          "phraseFingerprintSha256": "a1f25da612b3899e49aa3bc17f36397fe3f6fe90170d7883a1d21642b0840a20",
+          "phraseFingerprintSha256": "30c9f22fa1606b7d3f73341acc4f54cc69a6b928070bc3d7eea331fd7676f64c",
           "routingSource": "categoryFallback",
           "canDoSegmentId": "segment_a2_pharmacy_headache",
           "canDoFingerprintSha256": "d81c0c13ce917cdea14a5b791888382b3f6573102a97609e99e280ad800f0817",
@@ -82870,12 +82906,12 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "a91fbe66f50f433a625c6a5f0465ca6229d1cd8a024c4686d04fc78b28226bd6"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "a1f25da612b3899e49aa3bc17f36397fe3f6fe90170d7883a1d21642b0840a20"
         },
         {
           "phraseId": "smalltalk_a2_0036",
-          "phraseFingerprintSha256": "0cea421087f4f0ba6acdd77fb84b4f5d0a8b9c73dc37c8a5db1ad0a21e7bff4a",
+          "phraseFingerprintSha256": "57d10f37527351e72526c2e338172d91b9a5a90a45c9ae5244b25310ef36b81b",
           "routingSource": "categoryFallback",
           "canDoSegmentId": "segment_a2_pharmacy_headache",
           "canDoFingerprintSha256": "d81c0c13ce917cdea14a5b791888382b3f6573102a97609e99e280ad800f0817",
@@ -82884,8 +82920,8 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "e020b1b2f1f1afa7e5b4248f8580da905549af89816b4c00f8ff8a1a5b5a278a"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "0cea421087f4f0ba6acdd77fb84b4f5d0a8b9c73dc37c8a5db1ad0a21e7bff4a"
         },
         {
           "phraseId": "smalltalk_a2_0037",
@@ -82965,7 +83001,7 @@
         },
         {
           "phraseId": "smalltalk_a2_0043",
-          "phraseFingerprintSha256": "824c46be3829e60de17e35fa25c2f341ae0fc80029891ff64e5b4615a39c5452",
+          "phraseFingerprintSha256": "e9c0061ea6551200613fa3a25cc9e905bb95a4c430fc48815293899ef0330edb",
           "routingSource": "categoryFallback",
           "canDoSegmentId": "segment_a2_myeongdong_shopping",
           "canDoFingerprintSha256": "c82ee1b27476bd9d495fa5e42b09f7739c3b7fa4ddf084734003a8d0504cb064",
@@ -82974,8 +83010,8 @@
           "reviewRevision": 1,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "8e85934c6c559d376b05627ee833314e4957f93bc8dc3a645c2e2a19eeed9724"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "824c46be3829e60de17e35fa25c2f341ae0fc80029891ff64e5b4615a39c5452"
         },
         {
           "phraseId": "smalltalk_a2_0044",
@@ -82993,7 +83029,7 @@
         },
         {
           "phraseId": "smalltalk_a2_0045",
-          "phraseFingerprintSha256": "ddc63d3f8dfe60cb18e31c531a09cd1e9af54d8b188c197a5abc2c813cdd9f31",
+          "phraseFingerprintSha256": "3b20817fc8460286eee785029572fe8a9df0f970f6032935978bbe988094ce28",
           "routingSource": "categoryFallback",
           "canDoSegmentId": "segment_a2_myeongdong_shopping",
           "canDoFingerprintSha256": "c82ee1b27476bd9d495fa5e42b09f7739c3b7fa4ddf084734003a8d0504cb064",
@@ -83002,8 +83038,8 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "012919e2d367e0c6c3d2f75d946c3b253978883e93b65f630a42616ac20ca73e"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "ddc63d3f8dfe60cb18e31c531a09cd1e9af54d8b188c197a5abc2c813cdd9f31"
         },
         {
           "phraseId": "smalltalk_a2_0046",
@@ -83087,13 +83123,17 @@
         },
         {
           "phraseId": "smalltalk_a2_0052",
-          "phraseFingerprintSha256": "dc98c366b9d9290e7920675af56597e346206af104f17dd55872272d3ff4ed58",
+          "phraseFingerprintSha256": "4ca20c388cf750ddb20e8ced5eb40703dc82813463eef35a5ae7557614b11cd9",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a2_running_late",
           "canDoFingerprintSha256": "8d77321e597225b4d499225f11d639025bd1ed432dfdb9ecc3c90dcba211f8aa",
           "semanticStatus": "approved",
           "reasonCode": "topicAndFunctionMatch",
-          "reviewRevision": 2
+          "reviewRevision": 2,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "dc98c366b9d9290e7920675af56597e346206af104f17dd55872272d3ff4ed58"
         },
         {
           "phraseId": "smalltalk_a2_0053",
@@ -83519,13 +83559,17 @@
         },
         {
           "phraseId": "smalltalk_a2_0084",
-          "phraseFingerprintSha256": "ba859ae48fece78f8886fc169314e1f15a5e0234b2633f50f74266d0b40cac8e",
+          "phraseFingerprintSha256": "234577865ab1bac2f8b13d2621c5ca33bdcc1aa4ab5f8518319725972f1a3e3d",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_a2_running_late",
           "canDoFingerprintSha256": "8d77321e597225b4d499225f11d639025bd1ed432dfdb9ecc3c90dcba211f8aa",
           "semanticStatus": "approved",
           "reasonCode": "topicAndFunctionMatch",
-          "reviewRevision": 3
+          "reviewRevision": 3,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "ba859ae48fece78f8886fc169314e1f15a5e0234b2633f50f74266d0b40cac8e"
         },
         {
           "phraseId": "smalltalk_a2_0085",
@@ -83649,7 +83693,7 @@
         },
         {
           "phraseId": "smalltalk_b1_0002",
-          "phraseFingerprintSha256": "33bce78d1dce1dde32dde797cfe61e4c1a864d76f720879522f508988b34c56a",
+          "phraseFingerprintSha256": "e67f9190290f050a03909045f0fb66d285afc5fc9bee351f95742410761e0fab",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_b1_plans_with_reasons",
           "canDoFingerprintSha256": "94fc5a228818e26c760738f32fd0a61021013e0e1732ec0af2d8fe87edbc07e9",
@@ -83658,12 +83702,12 @@
           "reviewRevision": 1,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "2c68c043aeb739155aacc9c6f50278685eb735c2a086a089d35c1146a1ed7775"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "33bce78d1dce1dde32dde797cfe61e4c1a864d76f720879522f508988b34c56a"
         },
         {
           "phraseId": "smalltalk_b1_0003",
-          "phraseFingerprintSha256": "74c5cf740b6bb0f70e21b1841d0681236b03c9c169cb33bfe70486583d6fcb99",
+          "phraseFingerprintSha256": "65d66aa3d2c9ecfdfb4a6c3de541ee575e30324a65fe2445a798d6a262579ec8",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_b1_plans_with_reasons",
           "canDoFingerprintSha256": "94fc5a228818e26c760738f32fd0a61021013e0e1732ec0af2d8fe87edbc07e9",
@@ -83672,18 +83716,22 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "766664b603e12af48084b8d95848192bb711ea99361f1fe1c653756eeeb2f3ec"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "74c5cf740b6bb0f70e21b1841d0681236b03c9c169cb33bfe70486583d6fcb99"
         },
         {
           "phraseId": "smalltalk_b1_0004",
-          "phraseFingerprintSha256": "d1c50727acecb58c74e67b762b2b485b31eda86f2f6d2368027c68b267d2d5e8",
+          "phraseFingerprintSha256": "1f32d047ef5927a35f65d0235c83328c0076a920fff94f9343e5b57c1338e242",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b1_social_invitation",
           "canDoFingerprintSha256": "837295b71a292d00b8b05e70e1a97463f2a72ed03e0345b7cb52739a496fd819",
           "semanticStatus": "exactMapped",
           "reasonCode": "explicitSemanticRoute",
-          "reviewRevision": 2
+          "reviewRevision": 2,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "d1c50727acecb58c74e67b762b2b485b31eda86f2f6d2368027c68b267d2d5e8"
         },
         {
           "phraseId": "smalltalk_b1_0005",
@@ -83701,7 +83749,7 @@
         },
         {
           "phraseId": "smalltalk_b1_0006",
-          "phraseFingerprintSha256": "4d6a2dc3f88cfdb1f9ab95b6c70b2a3966e3425782bfd497d5230c21089d3068",
+          "phraseFingerprintSha256": "63a02f3ca2532d10f08218cf3c7ca7edb2f6bfca8ecb9c24ab0517c74a3ca0b2",
           "routingSource": "categoryFallback",
           "canDoSegmentId": "segment_b1_relay_media_claim",
           "canDoFingerprintSha256": "513cdec2b725f43de77b233f455a919478cb0120569a8fe8a28b764508247d36",
@@ -83710,12 +83758,12 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261203.json",
-          "previousPhraseFingerprintSha256": "806eb7309dc3deece952650c0b3a22554d784723995b1237b9d51bcdcc441562"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "4d6a2dc3f88cfdb1f9ab95b6c70b2a3966e3425782bfd497d5230c21089d3068"
         },
         {
           "phraseId": "smalltalk_b1_0007",
-          "phraseFingerprintSha256": "40afa5f7eec8f98ef63140c3acb4f01d8848e9139ae2983a2e3c57400bec0496",
+          "phraseFingerprintSha256": "32a896c158eea53a77e343ae6fef3704300040006d01a8180acf99bde7689bdd",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_b1_plans_with_reasons",
           "canDoFingerprintSha256": "94fc5a228818e26c760738f32fd0a61021013e0e1732ec0af2d8fe87edbc07e9",
@@ -83724,12 +83772,12 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261203.json",
-          "previousPhraseFingerprintSha256": "59304af0ad44c6e0c4e8f95e4459df56c68b4adf8934438f8820e9f4f3c5cef8"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "40afa5f7eec8f98ef63140c3acb4f01d8848e9139ae2983a2e3c57400bec0496"
         },
         {
           "phraseId": "smalltalk_b1_0008",
-          "phraseFingerprintSha256": "522aed56d1211504faa1ec2d5fb94febbdac1d6ceb8a99938780a14c735936a2",
+          "phraseFingerprintSha256": "7c1aeb8948f28e279511a48f1c9f654f0728642a127f6ab30bcadd4f40767390",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_b1_plans_with_reasons",
           "canDoFingerprintSha256": "94fc5a228818e26c760738f32fd0a61021013e0e1732ec0af2d8fe87edbc07e9",
@@ -83738,12 +83786,12 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "5163656093db9befdd7d5b00c15de1f9854ca5b08b267976eb2a4103eea3fc91"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "522aed56d1211504faa1ec2d5fb94febbdac1d6ceb8a99938780a14c735936a2"
         },
         {
           "phraseId": "smalltalk_b1_0009",
-          "phraseFingerprintSha256": "c25e80bd27b8dd5ed11824bb741afcb12be6255207cdc9f0ab43d55d57afd3aa",
+          "phraseFingerprintSha256": "dfb25a3af184d04833311b9731342b7aa18e6a78c4b24b2c52d98f0d8893c04b",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b1_travel_experience",
           "canDoFingerprintSha256": "5f046df367c966828b2d6c611cd26e8e9388faf2300c8b971f2d24e1ae1fe5e9",
@@ -83752,12 +83800,12 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "765d58adab0e762531920fe6b0ed967058cd9db3596279b8ad135e39a7d17712"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "c25e80bd27b8dd5ed11824bb741afcb12be6255207cdc9f0ab43d55d57afd3aa"
         },
         {
           "phraseId": "smalltalk_b1_0010",
-          "phraseFingerprintSha256": "4084b0de1826872a8f4b1ae7af78e2f10fe645c57727b6abeeb2371a157d74bf",
+          "phraseFingerprintSha256": "88547879774d2857d4ff455c96c178c3bf22ab3865981e28960045f4dc875467",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_b1_team_role_coordination",
           "canDoFingerprintSha256": "bab502a04681afd1380caba6da4f53b356cfe91570f92891217ac77bd946eb49",
@@ -83766,12 +83814,12 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "9dd25467a03a03dd3f8365317c8d25d3bc35986d3f52114307661c537843e5cf"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "4084b0de1826872a8f4b1ae7af78e2f10fe645c57727b6abeeb2371a157d74bf"
         },
         {
           "phraseId": "smalltalk_b1_0011",
-          "phraseFingerprintSha256": "7f5c9b208cbd0bce4d0a2348af4a9dfb02ed385ac63eee962136787cc83e8801",
+          "phraseFingerprintSha256": "fd094db0358b525e51e00767a1a73592acfac910e7236dbb66977f133aead59a",
           "routingSource": "categoryFallback",
           "canDoSegmentId": "segment_b1_intimate_feelings",
           "canDoFingerprintSha256": "f8713bca25f894a761f3f3e85c70102c3e03c905ca5125dec427c8c3f8484828",
@@ -83780,12 +83828,12 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "89bb6145a1d313709eb38b94ea43530c75c1be50e9c98c67caabbb9fd15a3cab"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "7f5c9b208cbd0bce4d0a2348af4a9dfb02ed385ac63eee962136787cc83e8801"
         },
         {
           "phraseId": "smalltalk_b1_0012",
-          "phraseFingerprintSha256": "7f8502d5a3f3ba8499f12057d2684bfbfd545d5f7685d3c29c2cb6860936e3d5",
+          "phraseFingerprintSha256": "dcfea6c07248792d3b73cf6d4b77dae4799da2b836e349ea513cbdd85eb4a3b1",
           "routingSource": "categoryFallback",
           "canDoSegmentId": "segment_b1_safety_health_concern",
           "canDoFingerprintSha256": "2ed9f0133a5f86a4d1bf1df1611f4bf9f815e57d41c114b791464a380772edce",
@@ -83794,8 +83842,8 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "1e0a0aff8b052b00592878b3c0e817ff32a252cf44df4df1bc1b21b44067343d"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "7f8502d5a3f3ba8499f12057d2684bfbfd545d5f7685d3c29c2cb6860936e3d5"
         },
         {
           "phraseId": "smalltalk_b1_0013",
@@ -83827,7 +83875,7 @@
         },
         {
           "phraseId": "smalltalk_b1_0015",
-          "phraseFingerprintSha256": "465ba4e8f97e1999ea42020479f755064e5ee69d53d79dcf4cf893af28982784",
+          "phraseFingerprintSha256": "9ffa5af0ee318bba56b2b81f959b67ab3633af3dde5f535e5f52aa01483806e7",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_b1_plans_with_reasons",
           "canDoFingerprintSha256": "94fc5a228818e26c760738f32fd0a61021013e0e1732ec0af2d8fe87edbc07e9",
@@ -83836,8 +83884,8 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "10a556c72108418570bc03fea3ce91c82a16596a60d51db7214b05db04a95ddd"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "465ba4e8f97e1999ea42020479f755064e5ee69d53d79dcf4cf893af28982784"
         },
         {
           "phraseId": "smalltalk_b1_0016",
@@ -83883,7 +83931,7 @@
         },
         {
           "phraseId": "smalltalk_b1_0019",
-          "phraseFingerprintSha256": "9b1ea2702e088241fc024bb42427e7711b8aa9726a42d013a0d70077e6b92c0e",
+          "phraseFingerprintSha256": "fbcb84fd9fa67cefe2b958e1d3f41070a0d5c1bcf9164cdcf19dd3dc8ee2405d",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_b1_plans_with_reasons",
           "canDoFingerprintSha256": "94fc5a228818e26c760738f32fd0a61021013e0e1732ec0af2d8fe87edbc07e9",
@@ -83892,8 +83940,8 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261203.json",
-          "previousPhraseFingerprintSha256": "63bc4903fc721f01c52bcb460f5fc15bd1d6c47cd10919eb4c337059c9955926"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "9b1ea2702e088241fc024bb42427e7711b8aa9726a42d013a0d70077e6b92c0e"
         },
         {
           "phraseId": "smalltalk_b1_0020",
@@ -83911,13 +83959,17 @@
         },
         {
           "phraseId": "smalltalk_b1_0021",
-          "phraseFingerprintSha256": "f386bc1ca84e0699059a36a41c4d46d951ee0ff85177da5ee24d41c3613588d7",
+          "phraseFingerprintSha256": "326a3a53fb40a0f22d28c3e13d6ca24dafa8be6f0abf00978c4029ba8784dca5",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b1_travel_experience",
           "canDoFingerprintSha256": "5f046df367c966828b2d6c611cd26e8e9388faf2300c8b971f2d24e1ae1fe5e9",
           "semanticStatus": "exactMapped",
           "reasonCode": "explicitSemanticRoute",
-          "reviewRevision": 2
+          "reviewRevision": 2,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "f386bc1ca84e0699059a36a41c4d46d951ee0ff85177da5ee24d41c3613588d7"
         },
         {
           "phraseId": "smalltalk_b1_0022",
@@ -83935,7 +83987,7 @@
         },
         {
           "phraseId": "smalltalk_b1_0023",
-          "phraseFingerprintSha256": "782cd85ba1e829a1ed3b0f1af947821fc9ad3d032d6aaa065b526c2d4d78f99d",
+          "phraseFingerprintSha256": "e0b98439075c01439b482224aa6ce60ad18c27319583b039f0fdba911ccc8bec",
           "routingSource": "categoryFallback",
           "canDoSegmentId": "segment_b1_intimate_feelings",
           "canDoFingerprintSha256": "f8713bca25f894a761f3f3e85c70102c3e03c905ca5125dec427c8c3f8484828",
@@ -83944,12 +83996,12 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "ebc4b1a93286af51cfbea3f45d4469d88f3c74137e34f8acfc6d182b6bc19e53"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "782cd85ba1e829a1ed3b0f1af947821fc9ad3d032d6aaa065b526c2d4d78f99d"
         },
         {
           "phraseId": "smalltalk_b1_0024",
-          "phraseFingerprintSha256": "fa7e3264d06dc2b09857c237a21c7280ec2adbfe2d9781910ac31771c55567c9",
+          "phraseFingerprintSha256": "c75e8a5abdba9613eeef89979b8810df00dfe25d38ce3a2c808ab1d2ed449de6",
           "routingSource": "categoryFallback",
           "canDoSegmentId": "segment_b1_safety_health_concern",
           "canDoFingerprintSha256": "2ed9f0133a5f86a4d1bf1df1611f4bf9f815e57d41c114b791464a380772edce",
@@ -83958,8 +84010,8 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "3c680135ae47c8e584a191e8adad4b781b9fb7eb91a85ba81ed47cdcb52bf0b9"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "fa7e3264d06dc2b09857c237a21c7280ec2adbfe2d9781910ac31771c55567c9"
         },
         {
           "phraseId": "smalltalk_b1_0025",
@@ -83991,7 +84043,7 @@
         },
         {
           "phraseId": "smalltalk_b1_0027",
-          "phraseFingerprintSha256": "8832e5c7661579bdc1f700b04f91f1de3737b4456b0e8cde775782c83fe063eb",
+          "phraseFingerprintSha256": "a892bac0cfc207718be16a2cbba436c0fd451f31b41e2eb08f87a28abc5ce55a",
           "routingSource": "categoryFallback",
           "canDoSegmentId": "segment_b1_intimate_feelings",
           "canDoFingerprintSha256": "f8713bca25f894a761f3f3e85c70102c3e03c905ca5125dec427c8c3f8484828",
@@ -84000,12 +84052,12 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "f086fe38c5460bdd6bf7e720437e65c5fb4b7a0cd6aca079f3fb9ef53abc644d"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "8832e5c7661579bdc1f700b04f91f1de3737b4456b0e8cde775782c83fe063eb"
         },
         {
           "phraseId": "smalltalk_b1_0028",
-          "phraseFingerprintSha256": "01e84c79ef7634729cf6ca748b559ad26e066123d5472bd3a5ef388db873258c",
+          "phraseFingerprintSha256": "ddcbcdd9c16fe40e4dd096b87ae7c06cbc05c6ef443d59dd8be364fd98be4b63",
           "routingSource": "categoryFallback",
           "canDoSegmentId": "segment_b1_intimate_feelings",
           "canDoFingerprintSha256": "f8713bca25f894a761f3f3e85c70102c3e03c905ca5125dec427c8c3f8484828",
@@ -84014,12 +84066,12 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "9488df2c49670251f053b9d6a455e65990ea400b73733aaaff44bc87588a70c3"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "01e84c79ef7634729cf6ca748b559ad26e066123d5472bd3a5ef388db873258c"
         },
         {
           "phraseId": "smalltalk_b1_0029",
-          "phraseFingerprintSha256": "212233a69a766c61bdd946c3a7ee895bbdc60191819a25ae883de9b9c401b684",
+          "phraseFingerprintSha256": "ad2de4a0048b06abe4fc17346259e0c12d6208527aeafcfea3bbde580499bf24",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_b1_team_role_coordination",
           "canDoFingerprintSha256": "bab502a04681afd1380caba6da4f53b356cfe91570f92891217ac77bd946eb49",
@@ -84028,12 +84080,12 @@
           "reviewRevision": 1,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "358bb45e837f1ce9afd9668082c2f8a0c2d80356566339a535f0a126a34396dc"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "212233a69a766c61bdd946c3a7ee895bbdc60191819a25ae883de9b9c401b684"
         },
         {
           "phraseId": "smalltalk_b1_0030",
-          "phraseFingerprintSha256": "ef0ae87b209dc2c3a1d437b08ddbf2e072a49759d2eb3bbedebe84b34a0b3e3f",
+          "phraseFingerprintSha256": "486b6abf7338fea4c7433719e69cad10f7cc1d6e42609a86a44f87c335ba117e",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_b1_team_role_coordination",
           "canDoFingerprintSha256": "bab502a04681afd1380caba6da4f53b356cfe91570f92891217ac77bd946eb49",
@@ -84042,32 +84094,40 @@
           "reviewRevision": 1,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/content_humanization_20260821.json",
-          "previousPhraseFingerprintSha256": "5bc841f533c39ef573cc81b9ee175bbe1ad1aa18d950eb26a77e6b7ec7f35644"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "ef0ae87b209dc2c3a1d437b08ddbf2e072a49759d2eb3bbedebe84b34a0b3e3f"
         },
         {
           "phraseId": "smalltalk_b1_0031",
-          "phraseFingerprintSha256": "99fb9f930239728d3c549ddc138676c752c35d7294b65714c517d65c157d4b12",
+          "phraseFingerprintSha256": "f28ba96149b25b971d73e985baf7cdf44201177a698ffb8881c6c18447f7d919",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_b1_team_role_coordination",
           "canDoFingerprintSha256": "bab502a04681afd1380caba6da4f53b356cfe91570f92891217ac77bd946eb49",
           "semanticStatus": "approved",
           "reasonCode": "topicAndFunctionMatch",
-          "reviewRevision": 2
+          "reviewRevision": 2,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "99fb9f930239728d3c549ddc138676c752c35d7294b65714c517d65c157d4b12"
         },
         {
           "phraseId": "smalltalk_b1_0032",
-          "phraseFingerprintSha256": "c4128122d0d79ccdd1a3db8976c5c55b925ebff1d493b1a40da3e8a00abde576",
+          "phraseFingerprintSha256": "95b02c6910391ed36e7fb4600d73b0d7c76efe5d562ef2e9143bb1b1961768ae",
           "routingSource": "courseUnitFallback",
           "canDoSegmentId": "segment_b1_team_role_coordination",
           "canDoFingerprintSha256": "bab502a04681afd1380caba6da4f53b356cfe91570f92891217ac77bd946eb49",
           "semanticStatus": "approved",
           "reasonCode": "topicAndFunctionMatch",
-          "reviewRevision": 2
+          "reviewRevision": 2,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "c4128122d0d79ccdd1a3db8976c5c55b925ebff1d493b1a40da3e8a00abde576"
         },
         {
           "phraseId": "smalltalk_b1_0033",
-          "phraseFingerprintSha256": "2c58bbc00464aaab476a0e80ff0ef88dca2dbacf300d65124f316f053f07effd",
+          "phraseFingerprintSha256": "17d17312860ad8b9a4e58100c14e1173b370573060e1ed7d5baf327659310612",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b1_move_in_handover",
           "canDoFingerprintSha256": "41d09f057199e28cb40b8d1ef7b316b90e09878265954771505b511812c34bd3",
@@ -84076,22 +84136,26 @@
           "reviewRevision": 3,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "59ec3cc9136a0ff03cb6395eb03e5723ab3d21b41e2ccbb603085efbe7d8b4c8"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "2c58bbc00464aaab476a0e80ff0ef88dca2dbacf300d65124f316f053f07effd"
         },
         {
           "phraseId": "smalltalk_b1_0034",
-          "phraseFingerprintSha256": "ebfc309930b7e69c33697cc38e3651a3c3f16925769b9f011529051bfd28c97d",
+          "phraseFingerprintSha256": "f5157a2119e5877d9dda1e0aca3abb57ceb34e80dc66c9451c39aa6163a404da",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b1_housing_contract",
           "canDoFingerprintSha256": "cd68a24c4f45c05c8aa7cfd585ef181dc2ed59d76a5ca72336c0fbf42a171657",
           "semanticStatus": "approved",
           "reasonCode": "topicAndFunctionMatch",
-          "reviewRevision": 3
+          "reviewRevision": 3,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "ebfc309930b7e69c33697cc38e3651a3c3f16925769b9f011529051bfd28c97d"
         },
         {
           "phraseId": "smalltalk_b1_0035",
-          "phraseFingerprintSha256": "c48a47d78c64336dd9fce3d071f9541f74003413a4a133ddee1c8ec58cd559bc",
+          "phraseFingerprintSha256": "015702adac347dbf175b1f7025a3c9956a051cebda6a89ebded9e137c4a4db45",
           "routingSource": "categoryFallback",
           "canDoSegmentId": "segment_b1_safety_health_concern",
           "canDoFingerprintSha256": "2ed9f0133a5f86a4d1bf1df1611f4bf9f815e57d41c114b791464a380772edce",
@@ -84100,12 +84164,12 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "890a40b461c6939675e5dc98ad9634f65bcb6aac4906e40d026bf77d872d821c"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "c48a47d78c64336dd9fce3d071f9541f74003413a4a133ddee1c8ec58cd559bc"
         },
         {
           "phraseId": "smalltalk_b1_0036",
-          "phraseFingerprintSha256": "68247a0511c73299fd1ff4ed8170974dd976826de5332aa35adc1da019b2b523",
+          "phraseFingerprintSha256": "1e665a64f393fcdcf96e1195465573869b19fcf7b4b39a4acec3e879f1e911a2",
           "routingSource": "categoryFallback",
           "canDoSegmentId": "segment_b1_safety_health_concern",
           "canDoFingerprintSha256": "2ed9f0133a5f86a4d1bf1df1611f4bf9f815e57d41c114b791464a380772edce",
@@ -84114,8 +84178,8 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "7ebd7d0cbb4d0d174c2e8d82534777f7c1c5246f26355860974e3a46324a6ba6"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "68247a0511c73299fd1ff4ed8170974dd976826de5332aa35adc1da019b2b523"
         },
         {
           "phraseId": "smalltalk_b1_0037",
@@ -84771,7 +84835,7 @@
         },
         {
           "phraseId": "smalltalk_b2_0001",
-          "phraseFingerprintSha256": "fb6c37e504294499fe9488f3c9d269bb3775b3a0a8fa1f0fc270c006cc2812d3",
+          "phraseFingerprintSha256": "2c64af830dc92c8d122461f1a954e723ee3f59ec5e0d24a66f0bc077c5868af0",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b2_personal_boundaries",
           "canDoFingerprintSha256": "13faab7590c785aaec24161f8cf7aef48a6156f0c13f663d5b74a29db74b3cd7",
@@ -84780,8 +84844,8 @@
           "reviewRevision": 1,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "6fd2c30743d3ef3d5e8be41514e778914589d5d19f9a27357ce68e001a877e4d"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "fb6c37e504294499fe9488f3c9d269bb3775b3a0a8fa1f0fc270c006cc2812d3"
         },
         {
           "phraseId": "smalltalk_b2_0002",
@@ -84869,7 +84933,7 @@
         },
         {
           "phraseId": "smalltalk_b2_0008",
-          "phraseFingerprintSha256": "ce72248e91c9fd5b846a96725aa007703a099945347bbb514c70cc077c447da1",
+          "phraseFingerprintSha256": "e6b095dd2110195bf54a710d43d8c5d3015770a8205969b455d175dbb555d6d3",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b2_personal_boundaries",
           "canDoFingerprintSha256": "13faab7590c785aaec24161f8cf7aef48a6156f0c13f663d5b74a29db74b3cd7",
@@ -84878,8 +84942,8 @@
           "reviewRevision": 1,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "6d5561991185fbfae79905b1f6085e9881a6ca8dc68abc557cfab778f71842d3"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "ce72248e91c9fd5b846a96725aa007703a099945347bbb514c70cc077c447da1"
         },
         {
           "phraseId": "smalltalk_b2_0009",
@@ -84939,7 +85003,7 @@
         },
         {
           "phraseId": "smalltalk_b2_0013",
-          "phraseFingerprintSha256": "440207e92cf37a19a6c693c33f917c0f9b59078187fd43a411875a97bbd414f8",
+          "phraseFingerprintSha256": "69815edfa1c460928d15687f17a070793ff863f0946bf5bbc00ca5a24a440bbf",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b2_environmental_tradeoff",
           "canDoFingerprintSha256": "315b2fe5b4a7f4abd2fe3f6c4f3c58acb64cf06161dd8029c0ab74451cedc04c",
@@ -84948,8 +85012,8 @@
           "reviewRevision": 1,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "d6d67160b42081d6f7d7182d2bd31de33a7599c9639fe1ef109537f38e090148"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "440207e92cf37a19a6c693c33f917c0f9b59078187fd43a411875a97bbd414f8"
         },
         {
           "phraseId": "smalltalk_b2_0014",
@@ -84967,13 +85031,17 @@
         },
         {
           "phraseId": "smalltalk_b2_0015",
-          "phraseFingerprintSha256": "3eda0a24bdb1c8e791082fb80bcce2965f697bb2b1b2fa7f18ea155e0dfa99ed",
+          "phraseFingerprintSha256": "3bc59fe0195aaee1842f6bbe205b9da60ba4a9dbd514121c9b29afa8c15f033a",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b2_personal_boundaries",
           "canDoFingerprintSha256": "13faab7590c785aaec24161f8cf7aef48a6156f0c13f663d5b74a29db74b3cd7",
           "semanticStatus": "bestAvailable",
           "reasonCode": "closestPublishedCoreSegment",
-          "reviewRevision": 1
+          "reviewRevision": 1,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "3eda0a24bdb1c8e791082fb80bcce2965f697bb2b1b2fa7f18ea155e0dfa99ed"
         },
         {
           "phraseId": "smalltalk_b2_0016",
@@ -84991,17 +85059,21 @@
         },
         {
           "phraseId": "smalltalk_b2_0017",
-          "phraseFingerprintSha256": "a7b23b85ddb75bb5c5fd2f59e0ea524d55de2a77294e7c1bb57578d4a0b90657",
+          "phraseFingerprintSha256": "bbe894d1687bc0c361ff941081f7e06c18e161cb678837d94cd3962d0954d879",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b2_personal_boundaries",
           "canDoFingerprintSha256": "13faab7590c785aaec24161f8cf7aef48a6156f0c13f663d5b74a29db74b3cd7",
           "semanticStatus": "bestAvailable",
           "reasonCode": "closestPublishedCoreSegment",
-          "reviewRevision": 1
+          "reviewRevision": 1,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "a7b23b85ddb75bb5c5fd2f59e0ea524d55de2a77294e7c1bb57578d4a0b90657"
         },
         {
           "phraseId": "smalltalk_b2_0018",
-          "phraseFingerprintSha256": "7fd0761c0f3f7f33c7535948c9052d22d7d6d2764d64ff37926a2c20afe2c33a",
+          "phraseFingerprintSha256": "4027aacfc62ee3d9acbe54604925e127e75d3c33da9b8c9dfb2568d5e0e7ae38",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b2_literary_cultural_response",
           "canDoFingerprintSha256": "e99e9cacd4a66254c25cfb6957e52f6322313a7b1872d518f7b3601aa4b59409",
@@ -85010,22 +85082,26 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "11ec60beab121ebcfa7ef39fe8fa5f50b466287198a44052f7008a5a60f5271b"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "7fd0761c0f3f7f33c7535948c9052d22d7d6d2764d64ff37926a2c20afe2c33a"
         },
         {
           "phraseId": "smalltalk_b2_0019",
-          "phraseFingerprintSha256": "291cd8193ad71c40b99d83dec84482bc243a17a72f08bc03fb7ed3394806219f",
+          "phraseFingerprintSha256": "3c9b132608454d9084bb91850fbbea5acb4bd16c020838ade6cd894238d3731b",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b2_literary_cultural_response",
           "canDoFingerprintSha256": "e99e9cacd4a66254c25cfb6957e52f6322313a7b1872d518f7b3601aa4b59409",
           "semanticStatus": "approved",
           "reasonCode": "topicAndFunctionMatch",
-          "reviewRevision": 2
+          "reviewRevision": 2,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "291cd8193ad71c40b99d83dec84482bc243a17a72f08bc03fb7ed3394806219f"
         },
         {
           "phraseId": "smalltalk_b2_0020",
-          "phraseFingerprintSha256": "06989c15d0a2fbd0e3f6cfd4f8ec0ba472ba90325c942b6b297815308a0c2b34",
+          "phraseFingerprintSha256": "b61e8e34c0411023de1e8bfc1a0cf2bcea06367b8c5027519b33ddc1c1078f1d",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b2_personal_boundaries",
           "canDoFingerprintSha256": "13faab7590c785aaec24161f8cf7aef48a6156f0c13f663d5b74a29db74b3cd7",
@@ -85034,12 +85110,12 @@
           "reviewRevision": 1,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/content_humanization_20260821.json",
-          "previousPhraseFingerprintSha256": "d40b4bb920f8c822859239e215d874597e4f6fad4b4fdb7847c3e692a91fed34"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "06989c15d0a2fbd0e3f6cfd4f8ec0ba472ba90325c942b6b297815308a0c2b34"
         },
         {
           "phraseId": "smalltalk_b2_0021",
-          "phraseFingerprintSha256": "069d1d662c43633d8242d275799e84bb99fd3b268f140ef9fc25db611147052f",
+          "phraseFingerprintSha256": "aa9cd251b06d4efb467fdf28ee20433c98d3401c2ca2ff2da0891c5b2e0277e0",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b2_personal_boundaries",
           "canDoFingerprintSha256": "13faab7590c785aaec24161f8cf7aef48a6156f0c13f663d5b74a29db74b3cd7",
@@ -85048,18 +85124,22 @@
           "reviewRevision": 1,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "8246fafcac91fa19a8f7de4e165a386586de8eb266e6b3075e99fa3d53a73096"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "069d1d662c43633d8242d275799e84bb99fd3b268f140ef9fc25db611147052f"
         },
         {
           "phraseId": "smalltalk_b2_0022",
-          "phraseFingerprintSha256": "152eee7bdc02a1a2f0f0ac73436db4e787d53f60291d4b6093c64ddb0d8b7bbc",
+          "phraseFingerprintSha256": "b5cfb933d1ba993accc86fa33c7150aed48d3a4dfa3b858d8339ab0dd1259d8b",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b2_personal_boundaries",
           "canDoFingerprintSha256": "13faab7590c785aaec24161f8cf7aef48a6156f0c13f663d5b74a29db74b3cd7",
           "semanticStatus": "bestAvailable",
           "reasonCode": "closestPublishedCoreSegment",
-          "reviewRevision": 1
+          "reviewRevision": 1,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "152eee7bdc02a1a2f0f0ac73436db4e787d53f60291d4b6093c64ddb0d8b7bbc"
         },
         {
           "phraseId": "smalltalk_b2_0023",
@@ -85077,7 +85157,7 @@
         },
         {
           "phraseId": "smalltalk_b2_0024",
-          "phraseFingerprintSha256": "d79696e70bdb82c5d2aa71e5fb36819855a1350f6d91a5b184b9195b66d8dba1",
+          "phraseFingerprintSha256": "113f8ffa71d0a2f4a7519ce6aa29cc8eab2fe99c6ace38f86d843e2b92e93f64",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b2_medical_precision",
           "canDoFingerprintSha256": "9e4d5ba5bda1bf85c7ea62e9fad31afb27061b170cd8fdca210e2c2128510451",
@@ -85086,12 +85166,12 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "24928b35ae1f6a6d85c81da48e3731a520761b1e5ad3cf97d67a09974c6abca2"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "d79696e70bdb82c5d2aa71e5fb36819855a1350f6d91a5b184b9195b66d8dba1"
         },
         {
           "phraseId": "smalltalk_b2_0025",
-          "phraseFingerprintSha256": "8cff207ad5c5ef0536bc3ba4102669761786d8c4a493d6849ba810a70eccad32",
+          "phraseFingerprintSha256": "b74488b16e5fdbcb63af4a2ed78c130e9ce518ea460a43fbf2d949091d429e03",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b2_literary_cultural_response",
           "canDoFingerprintSha256": "e99e9cacd4a66254c25cfb6957e52f6322313a7b1872d518f7b3601aa4b59409",
@@ -85100,22 +85180,26 @@
           "reviewRevision": 1,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/content_humanization_20260821.json",
-          "previousPhraseFingerprintSha256": "3df04f0be8087d10f2c59b079045f1bd94d51c6908cf68545b6280dc0bda4881"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "8cff207ad5c5ef0536bc3ba4102669761786d8c4a493d6849ba810a70eccad32"
         },
         {
           "phraseId": "smalltalk_b2_0026",
-          "phraseFingerprintSha256": "7a7ecceefe7f867787d735a81387acfaf811d3ebb076303fa1d2b3b6c59ad809",
+          "phraseFingerprintSha256": "69d989646156baff2c1bb326fe62305f9178da9f12b3fe9601bf27ab3c2d5700",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b2_literary_cultural_response",
           "canDoFingerprintSha256": "e99e9cacd4a66254c25cfb6957e52f6322313a7b1872d518f7b3601aa4b59409",
           "semanticStatus": "approved",
           "reasonCode": "topicAndFunctionMatch",
-          "reviewRevision": 2
+          "reviewRevision": 2,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "7a7ecceefe7f867787d735a81387acfaf811d3ebb076303fa1d2b3b6c59ad809"
         },
         {
           "phraseId": "smalltalk_b2_0027",
-          "phraseFingerprintSha256": "451f8ad82cf932d5ec4ddbece8a6031698faddd892eacb67b3181232405252bf",
+          "phraseFingerprintSha256": "ea02ef82af7834110c7c34f62152bd506dd674fa82d8e237993d9764c40e5a0f",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b2_personal_boundaries",
           "canDoFingerprintSha256": "13faab7590c785aaec24161f8cf7aef48a6156f0c13f663d5b74a29db74b3cd7",
@@ -85124,12 +85208,12 @@
           "reviewRevision": 1,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "1e75320c3eb70f9455934d7f7b2e1425e1831c91caccaf7a4e54cac50508a0c8"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "451f8ad82cf932d5ec4ddbece8a6031698faddd892eacb67b3181232405252bf"
         },
         {
           "phraseId": "smalltalk_b2_0028",
-          "phraseFingerprintSha256": "91a7c4abeee89f54c7def4369e13a801cab7ca6a539b98897614f06f1eaae26a",
+          "phraseFingerprintSha256": "5db88b401446de92601b53c4321b03052f76706f0c775d235c98443c6cdf8480",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b2_personal_boundaries",
           "canDoFingerprintSha256": "13faab7590c785aaec24161f8cf7aef48a6156f0c13f663d5b74a29db74b3cd7",
@@ -85138,8 +85222,8 @@
           "reviewRevision": 1,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "47752ae23c287dc81680035897627f86559cf0596a8a49b63db4858e4a2bb488"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "91a7c4abeee89f54c7def4369e13a801cab7ca6a539b98897614f06f1eaae26a"
         },
         {
           "phraseId": "smalltalk_b2_0029",
@@ -85157,7 +85241,7 @@
         },
         {
           "phraseId": "smalltalk_b2_0030",
-          "phraseFingerprintSha256": "3f00e76f525628430353269d0a121bdca776558d2957cb5b01246ccc48318de7",
+          "phraseFingerprintSha256": "565b627abd761b95b67f93ad218bebbae3a46114e016a6a1bb08cd9a9ff12878",
           "routingSource": "categoryFallback",
           "canDoSegmentId": "segment_b2_interview_experience",
           "canDoFingerprintSha256": "768fa31b6996a5f9301abb1afcbd1512c4da29a045544e5a17bde41ac2dcf666",
@@ -85166,12 +85250,12 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "8b5bb5ba3826ae27cf5b1219dc8b92e3e0d93bde380720bcdf6f7a9bf41d1349"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "3f00e76f525628430353269d0a121bdca776558d2957cb5b01246ccc48318de7"
         },
         {
           "phraseId": "smalltalk_b2_0031",
-          "phraseFingerprintSha256": "969f475337975ae62028037ea1e6b075d0fefeae019d2668ea8ede01d1112090",
+          "phraseFingerprintSha256": "b77a8a880c1808d7944fd76c9c9c46ede32eac9c141c2d00dddd48bcca824812",
           "routingSource": "categoryFallback",
           "canDoSegmentId": "segment_b2_interview_experience",
           "canDoFingerprintSha256": "768fa31b6996a5f9301abb1afcbd1512c4da29a045544e5a17bde41ac2dcf666",
@@ -85180,8 +85264,8 @@
           "reviewRevision": 2,
           "copyRevision": 1,
           "copyReviewStatus": "nativeReviewRequired",
-          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_revisions_20261002.json",
-          "previousPhraseFingerprintSha256": "2136af6a59fecea4a1ab0092a9cb53aaca2e83fc27edb859c8cf335d8819d4a1"
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "969f475337975ae62028037ea1e6b075d0fefeae019d2668ea8ede01d1112090"
         },
         {
           "phraseId": "smalltalk_b2_0032",
@@ -85213,13 +85297,17 @@
         },
         {
           "phraseId": "smalltalk_b2_0034",
-          "phraseFingerprintSha256": "344626fda15db834795adfcc6ffdb2e2080634c714b0e2fc5ada828256b78936",
+          "phraseFingerprintSha256": "bee48b33e5e5e04c106e0e9b9f0ef969c8fbaf320d388c4e20efcea18f67bcfe",
           "routingSource": "exactOverride",
           "canDoSegmentId": "segment_b2_contract_scope",
           "canDoFingerprintSha256": "beef75c8d40b74b12b27536e52bea0a9bcc91e675508ae291d32bf8c1dad8ff6",
           "semanticStatus": "approved",
           "reasonCode": "topicAndFunctionMatch",
-          "reviewRevision": 3
+          "reviewRevision": 3,
+          "copyRevision": 1,
+          "copyReviewStatus": "nativeReviewRequired",
+          "copyRevisionLedger": "tools/content_factory/review/smalltalk_editorial_successors_20261223.json",
+          "previousPhraseFingerprintSha256": "344626fda15db834795adfcc6ffdb2e2080634c714b0e2fc5ada828256b78936"
         },
         {
           "phraseId": "smalltalk_b2_0035",

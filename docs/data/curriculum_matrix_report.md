@@ -402,7 +402,7 @@
 
 | 상태 | 주제 | 초점(매트릭스) | 단어 | 팩 | 시나리오 | 유닛 | 스몰토크 | cloze | 근거 출처 |
 |---|---|---|---|---|---|---|---|---|---|
-| ✅ covered | `communication_phone_digital` 전화·메신저·인터넷 소통 | 전화·메신저·인터넷·약속 변경 알리기 | 16 | 3 | 5 | 1 | 4 | 14 | model_knowledge |
+| ✅ covered | `communication_phone_digital` 전화·메신저·인터넷 소통 | 전화·메신저·인터넷·약속 변경 알리기 | 16 | 3 | 4 | 1 | 4 | 14 | model_knowledge |
 | ✅ covered | `daily_life_routines` 일상생활·하루 일과 | 약속·일정·문제 상황 | 120 | 11 | 9 | 0 | 7 | 97 | model_knowledge |
 | ✅ covered | `education_study` 교육·학교·학습 | 학교생활·수업 등록·실수 바로잡기 | 48 | 5 | 5 | 1 | 2 | 32 | model_knowledge |
 | ✅ covered | `family_relationships` 가족·인간관계 | 초대·외모/성격·연인·파트너 가족 명절 | 96 | 8 | 4 | 0 | 30 | 96 | model_knowledge |
@@ -563,7 +563,7 @@
 | ✅ covered | `technology_digital_ai` 기술·디지털·AI·데이터 | 인터넷·앱·AI 도구 사용 경험 | 12 | 4 | 3 | 0 | 0 | 5 | model_knowledge |
 | ✅ covered | `transport_wayfinding` 교통·길 찾기 | 지연·사고·대체 경로 | 13 | 1 | 5 | 0 | 2 | 0 | model_knowledge |
 | ✅ covered | `travel_accommodation` 여행·숙박 | 여행 경험·일정 변경 | 36 | 3 | 2 | 0 | 2 | 24 | model_knowledge |
-| ✅ covered | `work_career` 직업·직장·취업 | 취업·직장생활·업무 실수 수습·인수인계 | 80 | 8 | 10 | 1 | 17 | 51 | model_knowledge |
+| ✅ covered | `work_career` 직업·직장·취업 | 취업·직장생활·업무 실수 수습·인수인계 | 80 | 8 | 11 | 1 | 17 | 51 | model_knowledge |
 | ✅ optional_covered | `communication_phone_digital` 전화·메신저·인터넷 소통 | 메신저 어조·업무 메일 | 32 | 6 | 2 | 0 | 6 | 27 | model_knowledge |
 | ✅ optional_covered | `food_drink` 식음료·식당 | 배달 오배송 등 문제 해결 | 0 | 1 | 3 | 0 | 2 | 0 | model_knowledge |
 | ✅ optional_covered | `free_time_hobbies_sport` 여가·취미·운동 | 대회·운동 계획 | 12 | 1 | 6 | 0 | 16 | 12 | model_knowledge |

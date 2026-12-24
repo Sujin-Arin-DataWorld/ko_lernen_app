@@ -6407,7 +6407,7 @@
         },
         {
           "speaker": "user",
-          "ko": "좋지. 집에 김치 있어.",
+          "ko": "좋아. 집에 김치가 있어.",
           "de": "Gute Idee. Wir haben Kimchi zu Hause.",
           "en": "Good idea. We have kimchi at home."
         },
@@ -6882,9 +6882,9 @@
         },
         {
           "speaker": "jun",
-          "ko": "고마워요. 그때까지 숙제 끝낼게요.",
+          "ko": "감사해요. 그때까지 숙제를 끝낼게요.",
           "de": "Danke. Bis dahin mache ich meine Hausaufgaben fertig.",
-          "en": "Thanks. I’ll finish my homework by then."
+          "en": "Thank you. I’ll finish my homework by then."
         },
         {
           "speaker": "user",
@@ -7018,10 +7018,10 @@
             "concept_proposal_casual"
           ],
           "data": {
-            "targetKo": "고마워요. 그때까지 숙제 끝낼게요.",
-            "audioKo": "고마워요. 그때까지 숙제 끝낼게요.",
+            "targetKo": "감사해요. 그때까지 숙제를 끝낼게요.",
+            "audioKo": "감사해요. 그때까지 숙제를 끝낼게요.",
             "promptDe": "Danke. Bis dahin mache ich meine Hausaufgaben fertig.",
-            "promptEn": "Thanks. I’ll finish my homework by then."
+            "promptEn": "Thank you. I’ll finish my homework by then."
           }
         }
       ],
