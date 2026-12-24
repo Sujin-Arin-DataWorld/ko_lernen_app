@@ -1078,11 +1078,11 @@
           }
         },
         {
-          "korean": "어느 부분인지 말을 안 하니까 더 그렇게 느껴졌어.",
+          "korean": "그니까. 어느 부분인지 말을 안 해 줘서 더 그렇게 느껴졌어.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Weil du nicht gesagt hast, welche Stelle, kam es noch pauschaler rüber.",
-            "en": "Since you didn't say which part, it felt even more sweeping."
+            "de": "Genau. Weil du nicht gesagt hast, welche Stelle, kam es noch pauschaler rüber.",
+            "en": "Exactly. Since you didn't say which part, it felt even more sweeping."
           }
         },
         {
@@ -1094,11 +1094,11 @@
           }
         },
         {
-          "korean": "그렇게 딱 짚어 주니까 이해되네.",
+          "korean": "아, 그렇게 딱 짚어 주니까 이제 이해되네.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Jetzt, wo du es genau benennst, verstehe ich es.",
-            "en": "Now that you've pinpointed it, I get it."
+            "de": "Ah, jetzt, wo du es genau benennst, verstehe ich es.",
+            "en": "Ah, now that you've pinpointed it, I get it."
           }
         },
         {
@@ -1144,9 +1144,9 @@
         },
         {
           "speaker": "maya",
-          "ko": "어느 부분인지 말을 안 하니까 더 그렇게 느껴졌어.",
-          "de": "Weil du nicht gesagt hast, welche Stelle, kam es noch pauschaler rüber.",
-          "en": "Since you didn't say which part, it felt even more sweeping."
+          "ko": "그니까. 어느 부분인지 말을 안 해 줘서 더 그렇게 느껴졌어.",
+          "de": "Genau. Weil du nicht gesagt hast, welche Stelle, kam es noch pauschaler rüber.",
+          "en": "Exactly. Since you didn't say which part, it felt even more sweeping."
         },
         {
           "speaker": "user",
@@ -1156,9 +1156,9 @@
         },
         {
           "speaker": "maya",
-          "ko": "그렇게 딱 짚어 주니까 이해되네.",
-          "de": "Jetzt, wo du es genau benennst, verstehe ich es.",
-          "en": "Now that you've pinpointed it, I get it."
+          "ko": "아, 그렇게 딱 짚어 주니까 이제 이해되네.",
+          "de": "Ah, jetzt, wo du es genau benennst, verstehe ich es.",
+          "en": "Ah, now that you've pinpointed it, I get it."
         },
         {
           "speaker": "user",
@@ -1183,8 +1183,8 @@
                 "en": "I meant it needed revision, but it sounded like I thought the whole thing was bad."
               },
               {
-                "de": "Weil du nicht gesagt hast, welche Stelle, kam es noch pauschaler rüber.",
-                "en": "Since you didn't say which part, it felt even more sweeping."
+                "de": "Genau. Weil du nicht gesagt hast, welche Stelle, kam es noch pauschaler rüber.",
+                "en": "Exactly. Since you didn't say which part, it felt even more sweeping."
               },
               {
                 "de": "Wegen der knappen Deadline war ich zu kurz angebunden. Nur das Tempo im Einstieg muss angepasst werden; der Rest ist gut aufgebaut.",
@@ -1208,7 +1208,7 @@
                 "ko": "아까 ‘이건 다시 해야 해’라고만 해서, 내 작업이 전부 별로라는 줄 알았어."
               },
               {
-                "ko": "어느 부분인지 말을 안 하니까 더 그렇게 느껴졌어."
+                "ko": "그니까. 어느 부분인지 말을 안 해 줘서 더 그렇게 느껴졌어."
               },
               {
                 "ko": "마감 때문에 짧게 말했는데, 도입부 속도만 조금 고치면 되고 나머지 구성은 좋아."
@@ -1231,7 +1231,7 @@
             "distractors": [
               "아까 ‘이건 다시 해야 해’라고만 해서, 내 작업이 전부 별로라는 줄 알았어.",
               "수정이 필요하다는 뜻이었는데, 작업 전체가 별로라는 말로 들렸구나.",
-              "어느 부분인지 말을 안 하니까 더 그렇게 느껴졌어."
+              "그니까. 어느 부분인지 말을 안 해 줘서 더 그렇게 느껴졌어."
             ],
             "matchRecordingOrder": true
           }

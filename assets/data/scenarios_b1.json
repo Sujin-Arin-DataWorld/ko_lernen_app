@@ -886,11 +886,11 @@
           }
         },
         {
-          "korean": "그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.",
+          "korean": "아, 진짜? 그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Bevor wir noch mal umbuchen, suchen wir erst eine Zeit, die für uns beide passt.",
-            "en": "Before we change the tickets again, let's find a time that works for both of us."
+            "de": "Oh, echt? Bevor wir noch mal umbuchen, suchen wir erst eine Zeit, die für uns beide passt.",
+            "en": "Oh, really? Before we change the tickets again, let's find a time that works for both of us."
           }
         },
         {
@@ -948,9 +948,9 @@
         },
         {
           "speaker": "user",
-          "ko": "그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.",
-          "de": "Bevor wir noch mal umbuchen, suchen wir erst eine Zeit, die für uns beide passt.",
-          "en": "Before we change the tickets again, let's find a time that works for both of us."
+          "ko": "아, 진짜? 그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.",
+          "de": "Oh, echt? Bevor wir noch mal umbuchen, suchen wir erst eine Zeit, die für uns beide passt.",
+          "en": "Oh, really? Before we change the tickets again, let's find a time that works for both of us."
         },
         {
           "speaker": "lena",
@@ -1016,10 +1016,10 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.",
-            "audioKo": "그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.",
-            "promptDe": "Bevor wir noch mal umbuchen, suchen wir erst eine Zeit, die für uns beide passt.",
-            "promptEn": "Before we change the tickets again, let's find a time that works for both of us.",
+            "targetKo": "아, 진짜? 그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.",
+            "audioKo": "아, 진짜? 그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.",
+            "promptDe": "Oh, echt? Bevor wir noch mal umbuchen, suchen wir erst eine Zeit, die für uns beide passt.",
+            "promptEn": "Oh, really? Before we change the tickets again, let's find a time that works for both of us.",
             "distractors": [
               "일이 늦게 끝날 것 같아서 오후 기차로 바꿨어.",
               "시간 바뀐 것보다, 나한테 먼저 안 물어본 게 서운했어.",
@@ -1892,11 +1892,11 @@
           }
         },
         {
-          "korean": "그럼 오늘 섬에는 못 가겠네.",
+          "korean": "아, 진짜? 그럼 오늘 섬에는 못 가겠네.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Dann kommen wir heute nicht auf die Insel.",
-            "en": "Then we won't be able to get to the island today."
+            "de": "Echt jetzt? Dann kommen wir heute nicht auf die Insel.",
+            "en": "Oh, really? Then we won't be able to get to the island today."
           }
         },
         {
@@ -1908,11 +1908,11 @@
           }
         },
         {
-          "korean": "근처에 작은 박물관이 있어.",
+          "korean": "아 맞다, 근처에 작은 박물관이 있어.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "In der Nähe gibt es ein kleines Museum.",
-            "en": "There's a small museum nearby."
+            "de": "Ach ja, in der Nähe gibt es ein kleines Museum.",
+            "en": "Oh right, there's a small museum nearby."
           }
         },
         {
@@ -1960,9 +1960,9 @@
         },
         {
           "speaker": "daniel",
-          "ko": "그럼 오늘 섬에는 못 가겠네.",
-          "de": "Dann kommen wir heute nicht auf die Insel.",
-          "en": "Then we won't be able to get to the island today."
+          "ko": "아, 진짜? 그럼 오늘 섬에는 못 가겠네.",
+          "de": "Echt jetzt? Dann kommen wir heute nicht auf die Insel.",
+          "en": "Oh, really? Then we won't be able to get to the island today."
         },
         {
           "speaker": "user",
@@ -1972,9 +1972,9 @@
         },
         {
           "speaker": "daniel",
-          "ko": "근처에 작은 박물관이 있어.",
-          "de": "In der Nähe gibt es ein kleines Museum.",
-          "en": "There's a small museum nearby."
+          "ko": "아 맞다, 근처에 작은 박물관이 있어.",
+          "de": "Ach ja, in der Nähe gibt es ein kleines Museum.",
+          "en": "Oh right, there's a small museum nearby."
         },
         {
           "speaker": "user",
@@ -1994,11 +1994,11 @@
           "id": "quest_jeju_rain_plan_change_01",
           "type": "hoerverstehen",
           "data": {
-            "audioKo": "그럼 오늘 섬에는 못 가겠네.",
+            "audioKo": "아, 진짜? 그럼 오늘 섬에는 못 가겠네.",
             "options": [
               {
-                "de": "Dann kommen wir heute nicht auf die Insel.",
-                "en": "Then we won't be able to get to the island today."
+                "de": "Echt jetzt? Dann kommen wir heute nicht auf die Insel.",
+                "en": "Oh, really? Then we won't be able to get to the island today."
               },
               {
                 "de": "Ich habe gehört, dass die Fähre wegen des starken Winds abgesagt wurde.",
@@ -2009,8 +2009,8 @@
                 "en": "Should we look for somewhere worth going even in this weather?"
               },
               {
-                "de": "In der Nähe gibt es ein kleines Museum.",
-                "en": "There's a small museum nearby."
+                "de": "Ach ja, in der Nähe gibt es ein kleines Museum.",
+                "en": "Oh right, there's a small museum nearby."
               }
             ],
             "correctIndex": 0
@@ -2027,13 +2027,13 @@
                 "ko": "바람이 너무 세서 배가 취소됐대."
               },
               {
-                "ko": "그럼 오늘 섬에는 못 가겠네."
+                "ko": "아, 진짜? 그럼 오늘 섬에는 못 가겠네."
               },
               {
                 "ko": "날씨 안 좋아도 갈 만한 데 찾아볼까?"
               },
               {
-                "ko": "근처에 작은 박물관이 있어."
+                "ko": "아 맞다, 근처에 작은 박물관이 있어."
               }
             ],
             "correctIndex": 0
@@ -2052,7 +2052,7 @@
             "promptEn": "Let's go there today and walk the coastal trail when the weather gets better.",
             "distractors": [
               "바람이 너무 세서 배가 취소됐대.",
-              "그럼 오늘 섬에는 못 가겠네.",
+              "아, 진짜? 그럼 오늘 섬에는 못 가겠네.",
               "날씨 안 좋아도 갈 만한 데 찾아볼까?"
             ],
             "matchRecordingOrder": true
@@ -2106,11 +2106,11 @@
           }
         },
         {
-          "korean": "버스는 바로 탈 수 있지만 도착하면 더 피곤할 것 같아.",
+          "korean": "음, 버스는 바로 탈 수 있는데 도착하면 더 피곤할 것 같아.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Den Bus könnten wir sofort nehmen, aber danach wären wir wahrscheinlich müder.",
-            "en": "We could take the bus right away, but I think we'd be more tired when we arrive."
+            "de": "Hm, den Bus könnten wir sofort nehmen, aber danach wären wir wahrscheinlich müder.",
+            "en": "Hmm, we could take the bus right away, but I think we'd be more tired when we arrive."
           }
         },
         {
@@ -2172,9 +2172,9 @@
         },
         {
           "speaker": "user",
-          "ko": "버스는 바로 탈 수 있지만 도착하면 더 피곤할 것 같아.",
-          "de": "Den Bus könnten wir sofort nehmen, aber danach wären wir wahrscheinlich müder.",
-          "en": "We could take the bus right away, but I think we'd be more tired when we arrive."
+          "ko": "음, 버스는 바로 탈 수 있는데 도착하면 더 피곤할 것 같아.",
+          "de": "Hm, den Bus könnten wir sofort nehmen, aber danach wären wir wahrscheinlich müder.",
+          "en": "Hmm, we could take the bus right away, but I think we'd be more tired when we arrive."
         },
         {
           "speaker": "hyuna",
@@ -2211,8 +2211,8 @@
                 "en": "The three o'clock KTX is completely sold out."
               },
               {
-                "de": "Den Bus könnten wir sofort nehmen, aber danach wären wir wahrscheinlich müder.",
-                "en": "We could take the bus right away, but I think we'd be more tired when we arrive."
+                "de": "Hm, den Bus könnten wir sofort nehmen, aber danach wären wir wahrscheinlich müder.",
+                "en": "Hmm, we could take the bus right away, but I think we'd be more tired when we arrive."
               },
               {
                 "de": "Der KTX um sechs fährt später, aber es gibt noch Plätze.",
@@ -2236,7 +2236,7 @@
                 "ko": "네 시 버스는 자리가 있어."
               },
               {
-                "ko": "버스는 바로 탈 수 있지만 도착하면 더 피곤할 것 같아."
+                "ko": "음, 버스는 바로 탈 수 있는데 도착하면 더 피곤할 것 같아."
               },
               {
                 "ko": "여섯 시 KTX는 늦지만 아직 자리가 있어."
@@ -2259,7 +2259,7 @@
             "distractors": [
               "세 시 KTX는 다 매진이야.",
               "네 시 버스는 자리가 있어.",
-              "버스는 바로 탈 수 있지만 도착하면 더 피곤할 것 같아."
+              "음, 버스는 바로 탈 수 있는데 도착하면 더 피곤할 것 같아."
             ],
             "matchRecordingOrder": true
           }
@@ -2708,11 +2708,11 @@
       "backdrop": "office",
       "vocab": [
         {
-          "korean": "웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여.",
+          "korean": "아니, 웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Ich wollte witzig sein, aber es wirkt, als würde ich den Laden verspotten.",
-            "en": "I meant it to be funny, but it looks like I'm mocking the shop."
+            "de": "Also echt, das sollte witzig sein, aber es wirkt, als würde ich den Laden verspotten.",
+            "en": "I mean, it was supposed to be funny, but it looks like I'm mocking the shop."
           }
         },
         {
@@ -2778,9 +2778,9 @@
       "dialog": [
         {
           "speaker": "user",
-          "ko": "웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여.",
-          "de": "Ich wollte witzig sein, aber es wirkt, als würde ich den Laden verspotten.",
-          "en": "I meant it to be funny, but it looks like I'm mocking the shop."
+          "ko": "아니, 웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여.",
+          "de": "Also echt, das sollte witzig sein, aber es wirkt, als würde ich den Laden verspotten.",
+          "en": "I mean, it was supposed to be funny, but it looks like I'm mocking the shop."
         },
         {
           "speaker": "daniel",
@@ -2825,8 +2825,8 @@
                 "en": "'I'll grow old waiting' reads like it's aimed at the staff."
               },
               {
-                "de": "Ich wollte witzig sein, aber es wirkt, als würde ich den Laden verspotten.",
-                "en": "I meant it to be funny, but it looks like I'm mocking the shop."
+                "de": "Also echt, das sollte witzig sein, aber es wirkt, als würde ich den Laden verspotten.",
+                "en": "I mean, it was supposed to be funny, but it looks like I'm mocking the shop."
               },
               {
                 "de": "Eigentlich meinte ich, dass wir uns ewig nicht entscheiden konnten.",
@@ -2844,11 +2844,11 @@
           "id": "quest_reel_caption_misunderstanding_02",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Ich wollte witzig sein, aber es wirkt, als würde ich den Laden verspotten.",
-            "promptEn": "I meant it to be funny, but it looks like I'm mocking the shop.",
+            "promptDe": "Also echt, das sollte witzig sein, aber es wirkt, als würde ich den Laden verspotten.",
+            "promptEn": "I mean, it was supposed to be funny, but it looks like I'm mocking the shop.",
             "options": [
               {
-                "ko": "웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여."
+                "ko": "아니, 웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여."
               },
               {
                 "ko": "‘기다리다 늙겠다’가 직원한테 하는 말처럼 읽혀."
@@ -2875,7 +2875,7 @@
             "promptDe": "Oh, gut. Der Witz bleibt, aber es muss klar sein, dass er auf uns zielt.",
             "promptEn": "Oh, nice. Let's keep the joke and just make it clear it's about us.",
             "distractors": [
-              "웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여.",
+              "아니, 웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여.",
               "‘기다리다 늙겠다’가 직원한테 하는 말처럼 읽혀.",
               "사실은 우리가 메뉴를 오래 못 고른 걸 말한 거였어."
             ],
@@ -4419,7 +4419,7 @@
         },
         {
           "speaker": "user",
-          "ko": "응. 그런데 360도로 두 번이나 돌 줄은 몰랐어.",
+          "ko": "응. 근데 360도로 두 번이나 돌 줄은 몰랐어.",
           "de": "Ja. Aber ich hatte nicht erwartet, dass wir uns gleich zweimal komplett überschlagen.",
           "en": "Yeah. But I didn't expect us to flip all the way around twice."
         },
@@ -4431,9 +4431,9 @@
         },
         {
           "speaker": "user",
-          "ko": "너무 무서워서 눈물까지 났어. 소리도 엄청 질렀고.",
-          "de": "Es war so gruselig, dass mir sogar die Tränen kamen. Und ich habe wahnsinnig geschrien.",
-          "en": "It was so scary I actually teared up. And I screamed so much."
+          "ko": "아니, 진짜 너무 무서워서 눈물까지 났어. 소리도 엄청 질렀고.",
+          "de": "Mann, das war so gruselig, dass mir sogar die Tränen kamen. Und ich habe wahnsinnig geschrien.",
+          "en": "I mean, it was so scary I actually teared up. And I screamed so much."
         },
         {
           "speaker": "christian",
@@ -6567,9 +6567,9 @@
         },
         {
           "speaker": "lena",
-          "ko": "당연하지. 우리는 응원법도 미리 연습해야지.",
-          "de": "Klar. Wir müssen vorher auch noch die Fanchants üben.",
-          "en": "Of course. We should also practice the fan chants beforehand."
+          "ko": "당연하지. 아 맞다, 우리 응원법도 미리 연습해야 돼.",
+          "de": "Klar. Ach ja, wir müssen vorher auch noch die Fanchants üben.",
+          "en": "Of course. Oh right, we need to practice the fan chants beforehand too."
         },
         {
           "speaker": "user",
@@ -8666,9 +8666,9 @@
         },
         {
           "speaker": "user",
-          "ko": "그래서 실제로 몇 개 없애자는 얘기가 나왔어. 금요일 오후 비면 준이랑 일찍 먹자.",
-          "de": "Genau darüber reden sie tatsächlich schon. Wenn der Freitagnachmittag frei wird, lass uns mit Jun früher essen.",
-          "en": "That's actually what they're talking about: dropping a few of them. If Friday afternoon opens up, let's eat early with Jun."
+          "ko": "그니까. 그래서 실제로 몇 개 없애자는 얘기가 나왔어. 금요일 오후 비면 준이랑 일찍 먹자.",
+          "de": "Eben. Genau darüber reden sie tatsächlich schon. Wenn der Freitagnachmittag frei wird, lass uns mit Jun früher essen.",
+          "en": "Exactly. That's actually what they're talking about: dropping a few of them. If Friday afternoon opens up, let's eat early with Jun."
         },
         {
           "speaker": "minho",
@@ -8714,11 +8714,11 @@
             "concept_b1_relationships"
           ],
           "data": {
-            "promptDe": "Genau darüber reden sie tatsächlich schon. Wenn der Freitagnachmittag frei wird, lass uns mit Jun früher essen.",
-            "promptEn": "That's actually what they're talking about: dropping a few of them. If Friday afternoon opens up, let's eat early with Jun.",
+            "promptDe": "Eben. Genau darüber reden sie tatsächlich schon. Wenn der Freitagnachmittag frei wird, lass uns mit Jun früher essen.",
+            "promptEn": "Exactly. That's actually what they're talking about: dropping a few of them. If Friday afternoon opens up, let's eat early with Jun.",
             "options": [
               {
-                "ko": "그래서 실제로 몇 개 없애자는 얘기가 나왔어. 금요일 오후 비면 준이랑 일찍 먹자."
+                "ko": "그니까. 그래서 실제로 몇 개 없애자는 얘기가 나왔어. 금요일 오후 비면 준이랑 일찍 먹자."
               },
               {
                 "ko": "요즘 회사에서 금요일 오후를 어떻게 할지 얘기가 계속 나와."
@@ -9565,9 +9565,9 @@
         },
         {
           "speaker": "maya",
-          "ko": "한 곡 들었다가 여행 일정까지 바뀐 거예요?",
-          "de": "Du hast ein Lied gehört und am Ende gleich deine Reise umgeplant?",
-          "en": "You listened to one song and ended up changing your whole itinerary?"
+          "ko": "진짜요? 한 곡 들었다가 여행 일정까지 바뀐 거예요?",
+          "de": "Echt jetzt? Du hast ein Lied gehört und am Ende gleich deine Reise umgeplant?",
+          "en": "Seriously? You listened to one song and ended up changing your whole itinerary?"
         },
         {
           "speaker": "user",
@@ -9605,8 +9605,8 @@
                 "en": "True. But these days I read novels, hunt down Korean food, and even my travel plans have changed."
               },
               {
-                "de": "Du hast ein Lied gehört und am Ende gleich deine Reise umgeplant?",
-                "en": "You listened to one song and ended up changing your whole itinerary?"
+                "de": "Echt jetzt? Du hast ein Lied gehört und am Ende gleich deine Reise umgeplant?",
+                "en": "Seriously? You listened to one song and ended up changing your whole itinerary?"
               }
             ],
             "correctIndex": 0
