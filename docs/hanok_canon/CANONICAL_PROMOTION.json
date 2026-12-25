@@ -1,0 +1,635 @@
+{
+  "schemaVersion": 1,
+  "revision": "ildu-canon-20261225",
+  "designation": "일두고택 Blender 디자인 정본",
+  "approved": true,
+  "approval": {
+    "date": "2026-12-25",
+    "source": "direct human user message in this conversation",
+    "request": "오케이 이걸로 정본 올려서 메인병합해줘"
+  },
+  "supersedes": {
+    "revision": "ildu-r16",
+    "scope": "건물·마당·담장·식재의 외형과 재질 기준",
+    "unchanged": "R16 앱 실행 이미지, 128공정 계약, 학습 ID·진도·보상, R16 Blender 원본"
+  },
+  "runtimeIntegrated": false,
+  "blenderVersion": "5.2",
+  "season": "autumn",
+  "natives": [
+    {
+      "kind": "estate",
+      "variant": "canon-native",
+      "path": "estate.blend",
+      "sha256": "1145af8068a18c8e4956b0f0080a1bb7183a8e1ed256b16240411e267cb1462c",
+      "bytes": 1043827057
+    },
+    {
+      "kind": "sarangchae",
+      "variant": "canon-native",
+      "path": "sarangchae.blend",
+      "sha256": "854af0d0bd1d32f5369532487cff687bd16e811cbe3d0d83b96cd0bac4034140",
+      "bytes": 211459026
+    }
+  ],
+  "buildings": [
+    {
+      "key": "sarang",
+      "name": "사랑채",
+      "image": "review/sarang360/01.webp"
+    },
+    {
+      "key": "ansarang",
+      "name": "안사랑채",
+      "image": "review/buildings/ansarang.webp"
+    },
+    {
+      "key": "anchae",
+      "name": "안채",
+      "image": "review/buildings/anchae.webp"
+    },
+    {
+      "key": "arae",
+      "name": "아래채",
+      "image": "review/buildings/arae.webp"
+    },
+    {
+      "key": "jung",
+      "name": "중문간채",
+      "image": "review/buildings/jung.webp"
+    },
+    {
+      "key": "angotgan",
+      "name": "안곳간",
+      "image": "review/buildings/angotgan.webp"
+    },
+    {
+      "key": "gokgan",
+      "name": "곳간채",
+      "image": "review/buildings/gokgan.webp"
+    },
+    {
+      "key": "sadang",
+      "name": "사당",
+      "image": "review/buildings/sadang.webp"
+    },
+    {
+      "key": "changgo",
+      "name": "창고",
+      "image": "review/buildings/changgo.webp"
+    },
+    {
+      "key": "toilet",
+      "name": "화장실, 앞마당",
+      "image": "review/buildings/toilet.webp"
+    },
+    {
+      "key": "toilet1",
+      "name": "화장실, 안마당",
+      "image": "review/buildings/toilet1.webp"
+    },
+    {
+      "key": "gate",
+      "name": "솟을대문",
+      "image": "review/buildings/gate.webp"
+    },
+    {
+      "key": "sadangmun",
+      "name": "사당문",
+      "image": "review/buildings/sadangmun.webp"
+    },
+    {
+      "key": "left_changgo",
+      "name": "협문, 창고 쪽",
+      "image": "review/buildings/left_changgo.webp"
+    },
+    {
+      "key": "right_ansarang",
+      "name": "협문, 안사랑 쪽",
+      "image": "review/buildings/right_ansarang.webp"
+    },
+    {
+      "key": "reargate",
+      "name": "뒤꼍문",
+      "image": "review/buildings/reargate.webp"
+    }
+  ],
+  "sarangStages": {
+    "count": 16,
+    "frames": "sarangchae.blend / estate.blend 프레임 1~16",
+    "images": "review/sarang_stage/01.webp ~ 16.webp"
+  },
+  "planting": {
+    "source": "일두고택 식재현황도와 식재 목록 (canon-inputs)",
+    "mapped": 129,
+    "planted": 125,
+    "skipped": "원본 감나무 3그루와 겹치는 도면 감나무 4그루"
+  },
+  "images": [
+    {
+      "path": "review/estate/01_jeongyeong.webp",
+      "width": 2400,
+      "height": 1560,
+      "bytes": 4769400,
+      "sha256": "2bd55bc858b02d8389858122a413b8d1721a221ad9c26464eb880616251c5254",
+      "sourcePng": "estate/01_jeongyeong.png",
+      "sourceSha256": "b2a652e574fb0b3a0d8de9cd3ff9b97caebb88974b24ca8aec8e95581fe79fd6"
+    },
+    {
+      "path": "review/estate/02_sotdaeulmun.webp",
+      "width": 1500,
+      "height": 1000,
+      "bytes": 1734804,
+      "sha256": "3a616bb69c878c9c96ceb1342064bb95f5902b463579a587e8f5efb3f8bb72ea",
+      "sourcePng": "estate/02_sotdaeulmun.png",
+      "sourceSha256": "5226bd09520583fb93b12e41eaf20e427974abd674a1804d9f750207c7bd837a"
+    },
+    {
+      "path": "review/estate/03_sarang_madang.webp",
+      "width": 1500,
+      "height": 1000,
+      "bytes": 1554786,
+      "sha256": "b90ab17ab259d30f78bdc3ebca0eef1a57cfabe3c6e2cb036968fcc1dd86c3cc",
+      "sourcePng": "estate/03_sarang_madang.png",
+      "sourceSha256": "5b0958e8482314bfe0304584ee3ea3fa29645c89f8d665850a4141e401e0d38f"
+    },
+    {
+      "path": "review/estate/04_an_madang.webp",
+      "width": 1500,
+      "height": 1000,
+      "bytes": 1444196,
+      "sha256": "429d37e5bbc461944f6cb3ccb23541b11d7e2767598eff54b7c1cab2b217df80",
+      "sourcePng": "estate/04_an_madang.png",
+      "sourceSha256": "9d00443874be7bbab4fdcd2334a77fabae1598637739f7a488e928572ca82832"
+    },
+    {
+      "path": "review/estate/05_seokgasan.webp",
+      "width": 1500,
+      "height": 1000,
+      "bytes": 1774762,
+      "sha256": "e649ee02996f3a2ee6b41fa49ad232bd66944d5a063a8c171888888999e8276b",
+      "sourcePng": "estate/05_seokgasan.png",
+      "sourceSha256": "221872b615047f6a961027e2c92785a03c3bc003068f90b6e357b16d9d76c6f8"
+    },
+    {
+      "path": "review/estate/06_jangdokdae.webp",
+      "width": 1500,
+      "height": 1000,
+      "bytes": 2139112,
+      "sha256": "c9e9b2de459a70a8488c4bc470a85bde471d454617a26693e3de8e4b8766cd63",
+      "sourcePng": "estate/06_jangdokdae.png",
+      "sourceSha256": "308c85cfd2e9e68135565f18a9d27a9d6af990b9cc0dea26cc44d76d239295d9"
+    },
+    {
+      "path": "review/estate/07_teotbat.webp",
+      "width": 1500,
+      "height": 1000,
+      "bytes": 1886924,
+      "sha256": "21138b45391caebd3ac350d42214d4ab62e7c3a16d742e2bf395b6b26b6172b5",
+      "sourcePng": "estate/07_teotbat.png",
+      "sourceSha256": "68815e4927db4005ae8699e85f41d8e8974a0e389bcffce14c4bc12682b995af"
+    },
+    {
+      "path": "review/estate/08_sarang_jeonyeok.webp",
+      "width": 1500,
+      "height": 1000,
+      "bytes": 1469892,
+      "sha256": "2eb40d832096d8fcb0bc9090ecfa2fcd1192d6c36fcd44ae019645ac81319038",
+      "sourcePng": "estate/08_sarang_jeonyeok.png",
+      "sourceSha256": "27727d7dbd8cb07f6033bfa11f617c30294b93b44ddf7ae806465e74f3e9c7ea"
+    },
+    {
+      "path": "review/estate/09_gokgan.webp",
+      "width": 1500,
+      "height": 1000,
+      "bytes": 1504696,
+      "sha256": "ff0413f41232e25810c50678db6e6eeb35472d74ba45b6430f0aab8aff1d01d9",
+      "sourcePng": "estate/09_gokgan.png",
+      "sourceSha256": "12e329c9a20d9e5f76f7613eadf43975617836b643de62a370de1f3f3fe83043"
+    },
+    {
+      "path": "review/estate/10_daemun_gakkai.webp",
+      "width": 1500,
+      "height": 1000,
+      "bytes": 1440186,
+      "sha256": "b06addf1ba53c6a34b08cde293878912f8178dbd98883516578caa7641957e2f",
+      "sourcePng": "estate/10_daemun_gakkai.png",
+      "sourceSha256": "f7292abdb9aeb267e96418b7e75ce8ca356baa6ed4ec638c04291d4fb7fad38d"
+    },
+    {
+      "path": "review/estate/11_dolbyeok.webp",
+      "width": 1200,
+      "height": 1000,
+      "bytes": 1388932,
+      "sha256": "da46ce6d1fa5decc22fbdfeacaed35c1362f8997cc20a91e39d1ccf47b7745f0",
+      "sourcePng": "estate/11_dolbyeok.png",
+      "sourceSha256": "83c2dd66004aed336d3e3a02a7456dca8c3bfde98d8a4b8af38aa5ecaf63e633"
+    },
+    {
+      "path": "review/estate/12_gidan.webp",
+      "width": 1200,
+      "height": 1000,
+      "bytes": 1389012,
+      "sha256": "915fe34f53a9171e75a0c3099b8f78fc003b425b19a62588e8f7bf9e897b2061",
+      "sourcePng": "estate/12_gidan.png",
+      "sourceSha256": "c6aa3eb5ed01548876be394f834bceea8bb1fe74560d9ab8dac5181afda1b68e"
+    },
+    {
+      "path": "review/buildings/anchae.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 307742,
+      "sha256": "7fc1c31fa3e01d78b748f58fde04cb6b663a97536f4e8ee13dc44b84a47b02ed",
+      "sourcePng": "buildings/anchae.png",
+      "sourceSha256": "7143c27d3208b9a546fd8c201f2f1727e9a8edf779a62450e311d46ad1b2c7b8"
+    },
+    {
+      "path": "review/buildings/angotgan.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 521936,
+      "sha256": "e66577e8465e895088b07dc9c45312b7497a3d1d078cce0e348a3e3a56efb101",
+      "sourcePng": "buildings/angotgan.png",
+      "sourceSha256": "4cab44eb0382bc4bb89b15578183b9087b97b0ec538c8dd75c8d3ed185993c2b"
+    },
+    {
+      "path": "review/buildings/ansarang.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 582174,
+      "sha256": "8e71ce6d3bb68d59a659ce5d895cf6e055aaf71d1512faa15aeb15f57fa00285",
+      "sourcePng": "buildings/ansarang.png",
+      "sourceSha256": "c9292958da467dd8818e35862a4a214abe7ac8756721de79b07e6cdd073da828"
+    },
+    {
+      "path": "review/buildings/arae.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 608320,
+      "sha256": "3e8ca9f4cb50b539e230d75b7bae9c46c63d98301d43a7719e46cfa0860b7bbe",
+      "sourcePng": "buildings/arae.png",
+      "sourceSha256": "031565f8403913ed0177943eded13d3cfc5278045f12f98867c962e0a204fd7e"
+    },
+    {
+      "path": "review/buildings/changgo.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 491994,
+      "sha256": "aff150dd1820ccaa3924bdfd63ed9d600ce5c14f0ef45fd6daaae54db58a5614",
+      "sourcePng": "buildings/changgo.png",
+      "sourceSha256": "ea2eb752f5fe14744e74651c349a627e9b58a84cb8e6faf1429ddc736d38a039"
+    },
+    {
+      "path": "review/buildings/gate.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 624696,
+      "sha256": "d42cc9241704eb63e70af78047736192f6af41d78b3521475159cf33b32ebbb5",
+      "sourcePng": "buildings/gate.png",
+      "sourceSha256": "e55b6e30dc8d2382533a5f9d95ec022dd78b315e6c3615c7ae2c53a64a18ea95"
+    },
+    {
+      "path": "review/buildings/gokgan.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 470908,
+      "sha256": "293b86329ab61e0a226f96364b7148ac180259073cef99f722fd82e100230605",
+      "sourcePng": "buildings/gokgan.png",
+      "sourceSha256": "14e19fc9c41e228e089a7b77835b85ad503ba792e79914fb7272b726a9e1c28a"
+    },
+    {
+      "path": "review/buildings/jung.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 575586,
+      "sha256": "24e499ba94122721cece0f6c080a2e7581118e06b467f84f445c6f666a67b74b",
+      "sourcePng": "buildings/jung.png",
+      "sourceSha256": "4591607b12068c5e0e9dd9ec35a97ae40a7d15219827b3dc165a8482f197d6b1"
+    },
+    {
+      "path": "review/buildings/left_changgo.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 246822,
+      "sha256": "68bfd3a99d0677860369cbebc489de0d7444b20260f56e0cf2f1c30d4f34b6b2",
+      "sourcePng": "buildings/left_changgo.png",
+      "sourceSha256": "a04631fbeb50aae2b528f86a7cf8968ab5e11626bc9294ca90a2d90386861ff1"
+    },
+    {
+      "path": "review/buildings/reargate.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 214482,
+      "sha256": "2b9d938e4acaaa3fbf46b25f38a47015d98b8b957bfb51b40ecab31c1d057398",
+      "sourcePng": "buildings/reargate.png",
+      "sourceSha256": "d18f3c8ba9db3f674f52dea7650df13547db8be05e0a3853cf322e40bb1df5ad"
+    },
+    {
+      "path": "review/buildings/right_ansarang.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 204756,
+      "sha256": "9e41c4fc8dce95680396b71ac9e487b35d7e660bfd2cb169ac9c9a7dc0fd68dd",
+      "sourcePng": "buildings/right_ansarang.png",
+      "sourceSha256": "3f7dee6f39c607ad55e322263e81814c7969ebde638e70106a4a0f5aed14caa6"
+    },
+    {
+      "path": "review/buildings/sadang.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 527710,
+      "sha256": "c9aab94cbb3ce51c05323c441de5e17a53e4cd8d6e166a38ed1a3faea4c51551",
+      "sourcePng": "buildings/sadang.png",
+      "sourceSha256": "7739bc946f3945e4085ce8d83bb7e898348eb2b8c1d58078a63a68dec9241d40"
+    },
+    {
+      "path": "review/buildings/sadangmun.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 238920,
+      "sha256": "9988afdd19e663f369cf46480fdbbe395ca045bf982da1f5285b563e0cce7b67",
+      "sourcePng": "buildings/sadangmun.png",
+      "sourceSha256": "2623836c1a9c3368d9740b0ad2f1d5a633ee3c730203f42916beec8762d0ef82"
+    },
+    {
+      "path": "review/buildings/toilet.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 350176,
+      "sha256": "aa4049aacb0ba6614858b50586d98079ad6e6a5808e59a44e9d3d5cf8a13f61d",
+      "sourcePng": "buildings/toilet.png",
+      "sourceSha256": "19feb71e7a62ba8653323f608348039162d0d5051f04142b0a63ac2b524096d2"
+    },
+    {
+      "path": "review/buildings/toilet1.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 339654,
+      "sha256": "2af48fd64b54f402739333a4aa8d3c46ef80436d92f1adc738ef8cb45c8cfe59",
+      "sourcePng": "buildings/toilet1.png",
+      "sourceSha256": "c27054dbee1057791a4e3edbcc2f3dcc0526111cc26402b3269b491d59e4ba6c"
+    },
+    {
+      "path": "review/sarang360/01.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 646746,
+      "sha256": "5708adace5f763b9b3e48da3c0b378169c5fc0b5bf2e4523f60d62f68bc7ffeb",
+      "sourcePng": "sarang360/01.png",
+      "sourceSha256": "4a90f336923d2878a73f383e6f4983858d050e6f8ac08c3cd0052fda04bc1d9a"
+    },
+    {
+      "path": "review/sarang360/02.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 668884,
+      "sha256": "15d358225c476640926d63397d5aee0e1ad11b3db62e9d701dfe31d54d6cd04c",
+      "sourcePng": "sarang360/02.png",
+      "sourceSha256": "a18a1cf632c885111b01bf2afcf01b31cdad30e7b6f075e699f74516f289abc2"
+    },
+    {
+      "path": "review/sarang360/03.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 616782,
+      "sha256": "f8037fb512a57dff367edfcc3948a992432f2275941e8342e587e7e41262357b",
+      "sourcePng": "sarang360/03.png",
+      "sourceSha256": "98cbd904a5e51410fb85966e69734e69eabed2ed79e5168468f4f353bf921308"
+    },
+    {
+      "path": "review/sarang360/04.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 631790,
+      "sha256": "0634e0216927392ad1e94337a405a7af32013e0a2b7bd164c3cd36f473e350e4",
+      "sourcePng": "sarang360/04.png",
+      "sourceSha256": "4708faeb849b9435afcf83e03447560533a00f77189ec3849f3466fbe8aa71bd"
+    },
+    {
+      "path": "review/sarang360/05.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 668164,
+      "sha256": "d1f95d61b1329b326694a9874cc72ee2d379f1f0768e18085a9296a4461fe1c8",
+      "sourcePng": "sarang360/05.png",
+      "sourceSha256": "697eb18c06d497dec183fe5d9e6b09a125ef5cd809c3707d1361391edff9adc5"
+    },
+    {
+      "path": "review/sarang360/06.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 694930,
+      "sha256": "5205962a18fbe1fd417ddb74848dad6db9ed48587bbef959ff8f2ecb450da201",
+      "sourcePng": "sarang360/06.png",
+      "sourceSha256": "136531f642bff4c8361842d4273c760802ed42289070b6d83290336f043d21dd"
+    },
+    {
+      "path": "review/sarang360/07.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 662094,
+      "sha256": "ccaa14037bf4e9492285507fcba216842c256dcbc3ce8f94739eef91188c6ed0",
+      "sourcePng": "sarang360/07.png",
+      "sourceSha256": "6032f581889ef5c60933a760bb790d764cf9f868e06649abd039b1fb569b9a9c"
+    },
+    {
+      "path": "review/sarang360/08.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 529546,
+      "sha256": "8f6d60382bed9e5bf5b185305e57faf3de0515c9a65639a637af0bb5f7a9569d",
+      "sourcePng": "sarang360/08.png",
+      "sourceSha256": "4e8e0a22da07010992aee997eee514d200e3682f8c4cd7e1e3240698959ac0d8"
+    },
+    {
+      "path": "review/sarang_in/01_sarangbang.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 875942,
+      "sha256": "e9e2245bf56821973d265d6b6c5e399e281d330b48acebd077edf1454a13de66",
+      "sourcePng": "sarang_in/01_sarangbang.png",
+      "sourceSha256": "df4b4ce8c045417b8a0339469e84b3c1ed33f2bdc87898300922c32317798ebb"
+    },
+    {
+      "path": "review/sarang_in/02_sarangbang_west.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 926812,
+      "sha256": "b5c99ed14fa93d797567a012769f160a000561b4cb34bed2030079121968f45b",
+      "sourcePng": "sarang_in/02_sarangbang_west.png",
+      "sourceSha256": "1eede041043a27665eb0b1f9a739837e7370e448babf59a6ec255d4fa6db3092"
+    },
+    {
+      "path": "review/sarang_in/03_numaru.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 979144,
+      "sha256": "8767e9a5addd76d4a187266a198952626c473d45bcd4fbddbbdd6218e39d4ed1",
+      "sourcePng": "sarang_in/03_numaru.png",
+      "sourceSha256": "d4dafe2325e28b33ca7afbd35cddd85bcc9a7f638bee315005a46777e036bb5e"
+    },
+    {
+      "path": "review/sarang_in/04_toenmaru.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 903528,
+      "sha256": "46fc15c878137ea20e46f63d5b6b243ad0d0c6da76652fd2dc5614d37dc86cd9",
+      "sourcePng": "sarang_in/04_toenmaru.png",
+      "sourceSha256": "f841e756b322c510b0b112159380b968fef78202ef56585f93263fdd57781547"
+    },
+    {
+      "path": "review/sarang_in/05_hanji.webp",
+      "width": 1200,
+      "height": 1000,
+      "bytes": 1199680,
+      "sha256": "b210181f95079a2103a57ae4022be8126ff14bd1a589059e1ef11c04d1be3b8d",
+      "sourcePng": "sarang_in/05_hanji.png",
+      "sourceSha256": "c6ac4cf28bbb14a024dd5a59266ef6229f62bb2fd37bee82755a896ee124328d"
+    },
+    {
+      "path": "review/sarang_stage/01.webp",
+      "width": 1080,
+      "height": 720,
+      "bytes": 776572,
+      "sha256": "b2d0f50a826ef6f25348c87aa7b60c49a470b282c7dfeeb02a2e90d2eccf2ae0",
+      "sourcePng": "sarang_stage/01.png",
+      "sourceSha256": "7eb98e4b906d12fe5cee3bdef13b6f479d41ce7fef0eeabd9a7c292cbe84f3bd"
+    },
+    {
+      "path": "review/sarang_stage/02.webp",
+      "width": 1080,
+      "height": 720,
+      "bytes": 791334,
+      "sha256": "fe3782898fbe2c2a5980ebf036ecde6de012ebe6155201442428b5f79dd0264b",
+      "sourcePng": "sarang_stage/02.png",
+      "sourceSha256": "887a56116cfaa27ae0a782e90580bef628532879dbc47b7083b6cada5fabc65c"
+    },
+    {
+      "path": "review/sarang_stage/03.webp",
+      "width": 1080,
+      "height": 720,
+      "bytes": 791938,
+      "sha256": "b8a3e108228b735b250ca01ce78dc3ab7e237b1876de4efff97132d5b2cbd949",
+      "sourcePng": "sarang_stage/03.png",
+      "sourceSha256": "3e509fa486fe722c7015f7b38ad9f65cad14cd4fa33d7eb405ab75339f8a9ac9"
+    },
+    {
+      "path": "review/sarang_stage/04.webp",
+      "width": 1080,
+      "height": 720,
+      "bytes": 791938,
+      "sha256": "b8a3e108228b735b250ca01ce78dc3ab7e237b1876de4efff97132d5b2cbd949",
+      "sourcePng": "sarang_stage/04.png",
+      "sourceSha256": "70bca5d468dcfa031bad36325935e580c5e034a719b3df686d514abd6fc6b208"
+    },
+    {
+      "path": "review/sarang_stage/05.webp",
+      "width": 1080,
+      "height": 720,
+      "bytes": 792172,
+      "sha256": "7b4bd6f2d8579a472d8332f857321321cc0c1af91bd402bf9015008c6ffc2c08",
+      "sourcePng": "sarang_stage/05.png",
+      "sourceSha256": "554d5756068fb0f0da7710d0e9963c79649f2bce508bab864dc7f99b39c3b771"
+    },
+    {
+      "path": "review/sarang_stage/06.webp",
+      "width": 1080,
+      "height": 720,
+      "bytes": 797412,
+      "sha256": "8b490ac5d2ba41be54a2b06b2832c5a291857c7f91edb9aec21e86c5dd3e0d60",
+      "sourcePng": "sarang_stage/06.png",
+      "sourceSha256": "c93c8ab96480a850e771179ca06a4ba18d6ac870b62650ae8ff6e4556ac71b99"
+    },
+    {
+      "path": "review/sarang_stage/07.webp",
+      "width": 1080,
+      "height": 720,
+      "bytes": 799936,
+      "sha256": "6a632380eb537ec3bd458c4d590569c89f25e615f8ded161de30abc53c23c8cc",
+      "sourcePng": "sarang_stage/07.png",
+      "sourceSha256": "797ccd26bdf55879700fc4180e6a846b937f62b4c3593e8c14ac1c6012b87654"
+    },
+    {
+      "path": "review/sarang_stage/08.webp",
+      "width": 1080,
+      "height": 720,
+      "bytes": 812890,
+      "sha256": "1f7af256d175ca82f147395717fe1649423ed4d2af1be4dc550d3832e3915e4c",
+      "sourcePng": "sarang_stage/08.png",
+      "sourceSha256": "285d1b96dcb5386b84cf42b2b023a0057e539b8f06170312508f54d1ebb02cf2"
+    },
+    {
+      "path": "review/sarang_stage/09.webp",
+      "width": 1080,
+      "height": 720,
+      "bytes": 800890,
+      "sha256": "16a014d1f93cf1efba33e1ebd8e6f875275e9c122083113fb7c656d625737730",
+      "sourcePng": "sarang_stage/09.png",
+      "sourceSha256": "4f954547ee5cd88362201bfc4f8d11e202f6168703c33e69a556be9f44ba4e7f"
+    },
+    {
+      "path": "review/sarang_stage/10.webp",
+      "width": 1080,
+      "height": 720,
+      "bytes": 800324,
+      "sha256": "33d3df0fde553c595dfc48f06519d03a75c85633104180f90eee6b100c0f6e0e",
+      "sourcePng": "sarang_stage/10.png",
+      "sourceSha256": "fcd8f33ea366c48d2093d5d8d8f78b3b9496aba0d0f04a85467679a3bdce3e7a"
+    },
+    {
+      "path": "review/sarang_stage/11.webp",
+      "width": 1080,
+      "height": 720,
+      "bytes": 816972,
+      "sha256": "503a5998e305cdefe4f73ac5dab53e2842626bd23867646ce135c9cada577fd0",
+      "sourcePng": "sarang_stage/11.png",
+      "sourceSha256": "7b0fb58095840549f1310f28795bdbc84e14279c1924e769d4ff3bd610530cdf"
+    },
+    {
+      "path": "review/sarang_stage/12.webp",
+      "width": 1080,
+      "height": 720,
+      "bytes": 817264,
+      "sha256": "4df4e4ec1d8fd6f2b4ca23f0e0a89cbd638042d689b5c4169f7de096d9e35bdc",
+      "sourcePng": "sarang_stage/12.png",
+      "sourceSha256": "584a4c166b4f3c4f287fa31c5a50927a361714ddb5bf96310d9e49d4a137b545"
+    },
+    {
+      "path": "review/sarang_stage/13.webp",
+      "width": 1080,
+      "height": 720,
+      "bytes": 817132,
+      "sha256": "d5814b2bf4a8ea8011be64377913606bf118c9efa0d02176dce473fbdb26a704",
+      "sourcePng": "sarang_stage/13.png",
+      "sourceSha256": "095925f40a7338f54a9e9da69fe09ba7d919ddd3f192201461ef2dc65f13468c"
+    },
+    {
+      "path": "review/sarang_stage/14.webp",
+      "width": 1080,
+      "height": 720,
+      "bytes": 813586,
+      "sha256": "991a4f1a316156a365ff320c11e254bd06df43c641b418f91d6e3c0bde8c9bb4",
+      "sourcePng": "sarang_stage/14.png",
+      "sourceSha256": "af51f7e9d0cf5704ab2793a39ed6f7a68a84352dd3323e6349c57e66e7dfc7e4"
+    },
+    {
+      "path": "review/sarang_stage/15.webp",
+      "width": 1080,
+      "height": 720,
+      "bytes": 817928,
+      "sha256": "15fde78429737cfb790b28c3ccc0b645da139538a735f9ccf4d9113e029aeda9",
+      "sourcePng": "sarang_stage/15.png",
+      "sourceSha256": "6082814a341fcce048199d6552ddf7cf5b1d292d636f3d8fa2614c78470168b9"
+    },
+    {
+      "path": "review/sarang_stage/16.webp",
+      "width": 1080,
+      "height": 720,
+      "bytes": 817590,
+      "sha256": "ab6f703110ef368955b6e7d22384978e3f8e53b31b0c4a6c5d00690f1fa5d1f3",
+      "sourcePng": "sarang_stage/16.png",
+      "sourceSha256": "a12c4da30abcf4cd170e8a5a49dec3caa12a47fea6a177dff431826484853180"
+    }
+  ],
+  "archive": "ARCHIVE.json"
+}
