@@ -104,9 +104,9 @@
           "ko": "도와줘서 고마워",
           "de": "Danke für deine Hilfe (vertraut)",
           "en": "Thanks for helping (casual)",
-          "exampleKo": "친구가 짐을 들어 줬어요. 도와줘서 고마워!",
-          "exampleDe": "Ein Freund hat mir das Gepäck getragen. Danke für deine Hilfe!",
-          "exampleEn": "A friend carried my bag for me. Thanks for helping!"
+          "exampleKo": "친구가 짐을 같이 들었어요. 도와줘서 진짜 고마워!",
+          "exampleDe": "Ein Freund hat mein Gepäck mitgetragen. Vielen, vielen Dank für deine Hilfe!",
+          "exampleEn": "A friend helped me carry my bags. Thanks so much for helping!"
         }
       ]
     },
@@ -150,17 +150,17 @@
           "ko": "늦어서 죄송합니다",
           "de": "Entschuldigung, dass ich zu spät bin",
           "en": "Sorry I'm late",
-          "exampleKo": "버스가 막혀서 늦었습니다. 죄송합니다.",
-          "exampleDe": "Der Bus steckte fest, deshalb komme ich zu spät. Entschuldigung.",
-          "exampleEn": "The bus was stuck, so I'm late. I'm sorry."
+          "exampleKo": "길이 막혀서 늦었습니다. 죄송합니다.",
+          "exampleDe": "Ich stand im Stau, deshalb komme ich zu spät. Entschuldigung.",
+          "exampleEn": "I got stuck in traffic, so I'm late. I'm sorry."
         },
         {
           "ko": "늦어서 미안해",
           "de": "Tut mir leid, dass ich zu spät bin (vertraut)",
           "en": "Sorry I’m late (casual)",
-          "exampleKo": "친구가 기다리고 있었어요. 늦어서 미안해. 많이 기다렸어?",
-          "exampleDe": "Eine Freundin hat auf mich gewartet. Tut mir leid, dass ich zu spät bin. Wartest du schon lange?",
-          "exampleEn": "A friend was waiting for me. Sorry I’m late. Have you been waiting long?"
+          "exampleKo": "친구가 기다리고 있었어요. 늦어서 진짜 미안해. 많이 기다렸어?",
+          "exampleDe": "Eine Freundin hat auf mich gewartet. Tut mir echt leid, dass ich zu spät bin. Wartest du schon lange?",
+          "exampleEn": "A friend was waiting for me. I’m really sorry I’m late. Have you been waiting long?"
         }
       ]
     },
@@ -175,7 +175,7 @@
         {
           "ko": "문제없어요",
           "de": "kein Problem",
-          "en": "there is no problem",
+          "en": "no problem",
           "nuanceDe": "Nach einem kleinen Missgeschick kann 괜찮아요 beruhigen. Bei einem Angebot kann es „Nein, danke“ bedeuten. Nach einem Terminvorschlag kann es auch Zustimmung ausdrücken. Mit 세 시 좋아요 sagst du dem Treffen um drei eindeutig zu.",
           "nuanceEn": "After a minor mishap, 괜찮아요 can reassure someone. In response to an offer, it can mean 'No, thanks.' It can also accept a proposed time. Saying 세 시 좋아요 makes it clear that three works for you.",
           "vocabId": "vocab_a1_0397",
@@ -308,8 +308,8 @@
           "ko": "아빠",
           "de": "Papa",
           "en": "dad",
-          "nuanceDe": "Vertraute Bezeichnung für den eigenen Vater, auch unter Erwachsenen. 아버지 ist förmlicher und passt eher in offizielle Texte.",
-          "nuanceEn": "A familiar word for your own father, also used by adults. 아버지 is more formal and more suitable for official writing.",
+          "nuanceDe": "Vertraute Bezeichnung für den eigenen Vater, auch unter Erwachsenen. 아버지 klingt respektvoller und passt auch in förmliche Situationen.",
+          "nuanceEn": "A familiar word for your own father, also used by adults. 아버지 sounds more respectful and also suits formal situations.",
           "vocabId": "vocab_a1_0034",
           "quizSenseDe": "Du sprichst zu Hause vertraut über deinen eigenen Vater.",
           "quizSenseEn": "You are talking informally at home about your own father.",
@@ -484,8 +484,8 @@
           "ko": "벗",
           "de": "Freund (schriftsprachlich)",
           "en": "friend (literary)",
-          "nuanceDe": "In Texten und Reden. Im Café bleibt 친구 natürlicher.",
-          "nuanceEn": "In writing and speeches. In a café, 친구 stays more natural.",
+          "nuanceDe": "In Texten und Reden. Im Alltag sagt man 친구.",
+          "nuanceEn": "In writing and speeches. In everyday talk, people say 친구.",
           "vocabId": "",
           "quizSenseDe": "In einer Festrede beschreibst du eine langjährige Freundschaft in literarischem Ton.",
           "quizSenseEn": "In a speech, you describe a long friendship in literary language.",
@@ -580,8 +580,8 @@
       "expressions": [
         {
           "ko": "가방이 크다",
-          "de": "groß sein (Tasche)",
-          "en": "for a bag to be big",
+          "de": "die Tasche ist groß",
+          "en": "the bag is big",
           "exampleKo": "이 가방은 너무 커요. 작은 가방으로 볼게요.",
           "exampleDe": "Diese Tasche ist zu groß. Ich schaue mir eine kleinere an.",
           "exampleEn": "This bag is too big. I'll look at a smaller one."
@@ -972,10 +972,10 @@
       "expressions": [
         {
           "ko": "좀 조용히 해 주세요",
-          "de": "Bitte sei etwas leiser",
+          "de": "Bitte etwas leiser",
           "en": "Please keep it down a bit",
           "exampleKo": "도서관이니까 좀 조용히 해 주세요.",
-          "exampleDe": "Wir sind in der Bibliothek, bitte sei etwas leiser.",
+          "exampleDe": "Wir sind hier in der Bibliothek. Bitte etwas leiser.",
           "exampleEn": "We're in the library, so please keep it down a bit."
         }
       ]
@@ -992,8 +992,8 @@
           "ko": "떠들썩하다",
           "de": "laut und unruhig sein",
           "en": "to be noisy and bustling",
-          "nuanceDe": "Viele Stimmen auf einmal. 시끄럽다 kann schon ein Lautsprecher sein.",
-          "nuanceEn": "Many voices at once. 시끄럽다 can already be one speaker.",
+          "nuanceDe": "Viele Stimmen und Trubel auf einmal. 시끄럽다 passt schon bei einem einzigen lauten Geräusch.",
+          "nuanceEn": "Lots of voices and bustle at once. 시끄럽다 already works for a single loud noise.",
           "vocabId": "",
           "quizSenseDe": "Auf dem Markt rufen viele Menschen durcheinander.",
           "quizSenseEn": "Many people are calling out at once in a market.",
@@ -1426,9 +1426,9 @@
           "ko": "이리 오세요",
           "de": "Kommen Sie bitte her",
           "en": "Please come this way",
-          "exampleKo": "이쪽으로 오세요. 자리가 있어요.",
-          "exampleDe": "Kommen Sie bitte hierher. Es ist noch Platz.",
-          "exampleEn": "Please come this way. There's a seat."
+          "exampleKo": "이리 오세요. 여기 자리 있어요.",
+          "exampleDe": "Kommen Sie bitte hierher. Hier ist noch frei.",
+          "exampleEn": "Please come over here. There's a free seat."
         }
       ],
       "relatedQuizExclusions": [
@@ -1603,11 +1603,11 @@
       ],
       "expressions": [
         {
-          "ko": "문제 없어요",
+          "ko": "문제없어요",
           "de": "Kein Problem",
           "en": "No problem",
-          "exampleKo": "천천히 해도 돼요. 문제 없어요.",
-          "exampleDe": "Du kannst dir Zeit lassen. Kein Problem.",
+          "exampleKo": "천천히 하세요. 문제없어요.",
+          "exampleDe": "Lass dir ruhig Zeit. Kein Problem.",
           "exampleEn": "You can take your time. No problem."
         }
       ],
@@ -1672,8 +1672,8 @@
           "de": "Ich mag das",
           "en": "I like this",
           "exampleKo": "매운 음식 좋아해요. 김치찌개요.",
-          "exampleDe": "Ich mag scharfes Essen. Kimchi-Jjigae.",
-          "exampleEn": "I like spicy food. Kimchi stew."
+          "exampleDe": "Ich mag scharfes Essen, zum Beispiel Kimchi-Jjigae.",
+          "exampleEn": "I like spicy food, like kimchi stew."
         }
       ]
     },
@@ -1733,7 +1733,7 @@
           "de": "Kaffee mag ich nicht",
           "en": "I don't like coffee",
           "exampleKo": "커피는 싫어해요. 차 주세요.",
-          "exampleDe": "Kaffee mag ich nicht. Bitte Tee.",
+          "exampleDe": "Kaffee mag ich nicht. Lieber Tee, bitte.",
           "exampleEn": "I don't like coffee. Tea, please."
         }
       ]
@@ -2036,10 +2036,10 @@
       "expressions": [
         {
           "ko": "천천히 말해 주세요",
-          "de": "Bitte sprich langsam",
+          "de": "Bitte sprechen Sie langsam",
           "en": "Please speak slowly",
           "exampleKo": "한국어를 배우고 있어요. 천천히 말해 주세요.",
-          "exampleDe": "Ich lerne Koreanisch. Bitte sprich langsam.",
+          "exampleDe": "Ich lerne Koreanisch. Bitte sprechen Sie langsam.",
           "exampleEn": "I'm learning Korean. Please speak slowly."
         }
       ],
@@ -2093,11 +2093,11 @@
       "expressions": [
         {
           "ko": "오늘 어때요?",
-          "de": "Wie ist dein Tag heute?",
-          "en": "How's today going?",
+          "de": "Wie sieht es heute aus?",
+          "en": "How about today?",
           "exampleKo": "오늘 어때요? 바빠요?",
-          "exampleDe": "Wie ist dein Tag heute? Bist du beschäftigt?",
-          "exampleEn": "How's today going? Are you busy?"
+          "exampleDe": "Wie sieht es bei dir heute aus? Hast du viel zu tun?",
+          "exampleEn": "How about today? Are you busy?"
         }
       ],
       "relatedQuizExclusions": [
@@ -2388,10 +2388,10 @@
       "expressions": [
         {
           "ko": "항상 고마워요",
-          "de": "Ich bin dir immer dankbar",
-          "en": "I'm always grateful to you",
+          "de": "Danke dir für alles",
+          "en": "Thanks for everything",
           "exampleKo": "항상 도와줘서 고마워요.",
-          "exampleDe": "Danke, dass du immer hilfst.",
+          "exampleDe": "Danke, dass du mir immer hilfst.",
           "exampleEn": "Thank you for always helping."
         }
       ]
@@ -2445,7 +2445,7 @@
           "de": "zu Hause sein",
           "en": "to be at home",
           "exampleKo": "오늘은 약속이 없어서 집에 있어요.",
-          "exampleDe": "Heute habe ich keinen Termin, deshalb bin ich zu Hause.",
+          "exampleDe": "Heute habe ich nichts vor, deshalb bleibe ich zu Hause.",
           "exampleEn": "I have no plans today, so I'm at home."
         }
       ]
@@ -2544,7 +2544,7 @@
           "de": "Ich gehe zur Schule / Ich studiere",
           "en": "I'm a student",
           "exampleKo": "안녕하세요. 저는 학생이에요. 한국어를 배워요.",
-          "exampleDe": "Hallo. Ich gehe zur Schule und lerne Koreanisch. (An der Hochschule: Ich studiere und lerne Koreanisch.)",
+          "exampleDe": "Hallo. Ich studiere und lerne Koreanisch.",
           "exampleEn": "Hello. I'm a student. I'm learning Korean."
         }
       ],
@@ -2609,8 +2609,8 @@
           "de": "Heute bin ich wirklich glücklich",
           "en": "I'm really happy today",
           "exampleKo": "친구를 오랜만에 만나서 오늘 정말 행복해요.",
-          "exampleDe": "Heute bin ich wirklich glücklich, weil ich nach langer Zeit jemanden aus meinem Freundeskreis wiedergesehen habe.",
-          "exampleEn": "I'm really happy today because I saw a friend for the first time in a long while."
+          "exampleDe": "Ich habe nach langer Zeit einen Freund wiedergesehen, deshalb bin ich heute richtig glücklich.",
+          "exampleEn": "I saw a friend I hadn't seen in ages, so I'm really happy today."
         }
       ]
     },
@@ -2671,8 +2671,8 @@
           "de": "eine traurige Geschichte",
           "en": "a sad story",
           "exampleKo": "그 영화는 슬픈 이야기라서 중간에 울었어요.",
-          "exampleDe": "Der Film ist eine traurige Geschichte, deshalb habe ich zwischendurch geweint.",
-          "exampleEn": "The film is a sad story, so I cried in the middle."
+          "exampleDe": "Der Film erzählt eine traurige Geschichte, deshalb musste ich zwischendurch weinen.",
+          "exampleEn": "That film tells a sad story, so I cried partway through."
         }
       ],
       "relatedQuizExclusions": [
@@ -2708,7 +2708,7 @@
           "ko": "한가하다",
           "de": "frei / nicht beschäftigt sein",
           "en": "to be free / not busy",
-          "nuanceDe": "Zeit haben. Das Gegenteil von voller Termine.",
+          "nuanceDe": "Zeit haben. Das Gegenteil eines vollen Kalenders.",
           "nuanceEn": "Having time. The opposite of a full calendar.",
           "vocabId": "",
           "quizSenseDe": "Heute haben sich mehrere Aufgaben gleichzeitig angesammelt.",
@@ -2823,8 +2823,8 @@
           "ko": "홀로",
           "de": "allein / für sich",
           "en": "alone / by oneself",
-          "nuanceDe": "Etwas schriftlicher. 혼자 ist der Alltagsatz.",
-          "nuanceEn": "A bit more written. 혼자 is the everyday sentence.",
+          "nuanceDe": "Etwas schriftlicher. Im Alltag sagt man 혼자.",
+          "nuanceEn": "A bit more written. In everyday speech, people say 혼자.",
           "vocabId": "",
           "quizSenseDe": "Jemand fragt, ob dich auf der Reise eine andere Person begleitet.",
           "quizSenseEn": "Someone asks if anyone else is going on the trip with you.",
@@ -2885,8 +2885,8 @@
           "ko": "함께",
           "de": "gemeinsam",
           "en": "together",
-          "nuanceDe": "Etwas förmlicher als 같이, aber dieselbe Richtung.",
-          "nuanceEn": "A bit more formal than 같이, but the same direction.",
+          "nuanceDe": "Etwas förmlicher als 같이, bedeutet aber dasselbe.",
+          "nuanceEn": "A bit more formal than 같이, with the same meaning.",
           "vocabId": "",
           "quizSenseDe": "Ihr besprecht, wer mit zum Essen geht.",
           "quizSenseEn": "You discuss who is joining you for a meal.",
@@ -3128,9 +3128,9 @@
           "ko": "성공을 거두다",
           "de": "Erfolg haben",
           "en": "to achieve success",
-          "exampleKo": "이번 프로젝트에서 성공을 거뒀어요.",
-          "exampleDe": "Bei diesem Projekt hatte ich Erfolg.",
-          "exampleEn": "I achieved success with this project."
+          "exampleKo": "이번 프로젝트는 큰 성공을 거뒀어요.",
+          "exampleDe": "Dieses Projekt war ein großer Erfolg.",
+          "exampleEn": "This project was a big success."
         }
       ],
       "relatedQuizExclusions": [
@@ -3194,9 +3194,9 @@
           "ko": "너무 복잡해요",
           "de": "Das ist zu kompliziert",
           "en": "That's too complicated",
-          "exampleKo": "이 설명은 너무 복잡해요. 다시 말해 주세요.",
-          "exampleDe": "Diese Erklärung ist zu kompliziert. Sag es bitte noch einmal.",
-          "exampleEn": "This explanation is too complicated. Please say it again."
+          "exampleKo": "이 설명은 너무 복잡해요. 좀 더 쉽게 설명해 주세요.",
+          "exampleDe": "Diese Erklärung ist mir zu kompliziert. Erklären Sie es bitte etwas einfacher.",
+          "exampleEn": "This explanation is too complicated. Please explain it more simply."
         }
       ],
       "relatedQuizExclusions": [
@@ -3324,9 +3324,9 @@
           "ko": "방이 밝아요",
           "de": "Das Zimmer ist hell",
           "en": "The room is bright",
-          "exampleKo": "커튼을 여니 방이 밝아요.",
-          "exampleDe": "Seit ich den Vorhang geöffnet habe, ist das Zimmer hell.",
-          "exampleEn": "Now that I've opened the curtain, the room is bright."
+          "exampleKo": "커튼을 여니까 방이 훨씬 밝아요.",
+          "exampleDe": "Jetzt, wo der Vorhang offen ist, ist das Zimmer viel heller.",
+          "exampleEn": "With the curtains open, the room is much brighter."
         }
       ]
     },
@@ -3403,8 +3403,8 @@
           "ko": "찬성하다",
           "de": "dafür sein",
           "en": "to be in favor",
-          "nuanceDe": "Oft bei einer Abstimmung. 동의하다 kann auch nur zustimmen.",
-          "nuanceEn": "Often in a vote. 동의하다 can also just mean agreeing.",
+          "nuanceDe": "Oft bei einer Abstimmung. 동의하다 heißt ganz allgemein zustimmen.",
+          "nuanceEn": "Often in a vote. 동의하다 is agreeing in general.",
           "vocabId": "",
           "quizSenseDe": "Ihr besprecht eure Haltung zu einem konkreten Vorschlag.",
           "quizSenseEn": "You discuss your position on a specific proposal.",
@@ -3465,8 +3465,8 @@
           "ko": "통과하다",
           "de": "durchkommen / bestehen",
           "en": "to pass / to get through",
-          "nuanceDe": "Ein Filter, eine Prüfung, eine Kontrolle. 합격하다 ist oft die Prüfung selbst.",
-          "nuanceEn": "A filter, a test, a check. 합격하다 is often the exam itself.",
+          "nuanceDe": "Für Prüfungen, Kontrollen oder Auswahlrunden. 합격하다 heißt, eine Prüfung oder Auswahl offiziell bestanden zu haben.",
+          "nuanceEn": "For tests, checks or screening rounds. 합격하다 means officially passing an exam or selection.",
           "vocabId": "",
           "quizSenseDe": "Die Ergebnisse einer Aufnahmeprüfung liegen vor.",
           "quizSenseEn": "The results of an entrance exam are out.",
@@ -3704,8 +3704,8 @@
           "de": "klar erklären",
           "en": "to explain clearly",
           "exampleKo": "조건을 명확하게 설명해 주세요.",
-          "exampleDe": "Erklär die Bedingung bitte klar.",
-          "exampleEn": "Please explain the condition clearly."
+          "exampleDe": "Erklären Sie die Bedingungen bitte genau.",
+          "exampleEn": "Please explain the conditions clearly."
         }
       ]
     },
@@ -3833,9 +3833,9 @@
           "ko": "출입을 금지하다",
           "de": "den Zutritt verbieten",
           "en": "to prohibit entry",
-          "exampleKo": "공사 중이라 출입을 금지해요.",
-          "exampleDe": "Wegen der Baustelle ist der Zutritt verboten.",
-          "exampleEn": "Entry is prohibited because of construction."
+          "exampleKo": "공사 중이라 당분간 출입을 금지합니다.",
+          "exampleDe": "Wegen Bauarbeiten ist der Zutritt vorerst verboten.",
+          "exampleEn": "Due to construction work, entry is prohibited for now."
         }
       ]
     },
@@ -4028,7 +4028,7 @@
           "en": "to terminate a contract",
           "exampleKo": "이번 달에 계약을 해지할 거예요.",
           "exampleDe": "Diesen Monat kündige ich den Vertrag.",
-          "exampleEn": "I will terminate the contract this month."
+          "exampleEn": "I'm going to cancel the contract this month."
         }
       ]
     },
@@ -4044,8 +4044,8 @@
           "ko": "침착하다",
           "de": "ruhig / gefasst sein",
           "en": "to be composed",
-          "nuanceDe": "Man bleibt klar. 태연하다 kann auch heißen: man zeigt nichts.",
-          "nuanceEn": "You stay clear. 태연하다 can also mean you show nothing.",
+          "nuanceDe": "Man bleibt besonnen. 태연하다 heißt eher, dass man sich nach außen nichts anmerken lässt.",
+          "nuanceEn": "You stay level-headed. 태연하다 suggests you show nothing on the outside.",
           "vocabId": "",
           "quizSenseDe": "Du beschreibst, wie jemand vor anderen auf eine Überraschung reagiert.",
           "quizSenseEn": "You describe someone's visible reaction to a surprise.",
@@ -4085,10 +4085,10 @@
       "expressions": [
         {
           "ko": "태연한 척하다",
-          "de": "so tun, als sei nichts",
+          "de": "so tun, als wäre nichts",
           "en": "to pretend to be unfazed",
           "exampleKo": "걱정돼도 태연한 척했어요.",
-          "exampleDe": "Obwohl ich besorgt war, tat ich, als sei nichts.",
+          "exampleDe": "Ich war besorgt, habe aber so getan, als wäre nichts.",
           "exampleEn": "Even though I was worried, I pretended to be unfazed."
         }
       ]
