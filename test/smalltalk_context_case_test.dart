@@ -8,9 +8,10 @@ void main() {
     'complete triads cover every action and level with a genuine transfer',
     () async {
       final cases = await SmalltalkContextCatalog.load();
-      // 10 action cases + 13 register cases (2026-12-23: same message by politeness level).
-      expect(cases.length, 23);
-      expect(cases.map((c) => c.id).toSet().length, 23);
+      // 10 action cases + 13 register cases (2026-12-23: same message by politeness level)
+      // + 7 discourse-marker cases (2026-12-24: 아니, 아니 근데, 근데, 아 맞다, 그니까, 약간/좀, 헐/대박).
+      expect(cases.length, 30);
+      expect(cases.map((c) => c.id).toSet().length, 30);
       for (final topic in [
         'invite',
         'request',
