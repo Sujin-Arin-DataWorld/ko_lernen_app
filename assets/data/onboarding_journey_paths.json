@@ -6,8 +6,8 @@
       "en": "Greet & introduce yourself",
       "example": {
         "ko": "저는 학생이에요.",
-        "de": "Ich bin Schüler/in oder Student/in.",
-        "en": "I am a student."
+        "de": "Ich studiere.",
+        "en": "I'm a student."
       }
     },
     {
@@ -48,7 +48,7 @@
       "en": "Make requests & check conditions",
       "example": {
         "ko": "학생증이 있으면 할인돼요.",
-        "de": "Mit einem Studierenden- oder Schülerausweis gibt es eine Ermäßigung.",
+        "de": "Mit Schüler- oder Studierendenausweis gibt es Rabatt.",
         "en": "You get a discount if you have a student ID."
       }
     },
@@ -57,9 +57,9 @@
       "de": "Erfahrungen & Gefühle erklären",
       "en": "Explain experiences & feelings",
       "example": {
-        "ko": "처음 혼자 여행했을 때 무척 설렜어요.",
-        "de": "Als ich zum ersten Mal allein verreist bin, war ich sehr aufgeregt.",
-        "en": "I was excited the first time I traveled alone."
+        "ko": "처음 혼자 여행했을 때 정말 설렜어요.",
+        "de": "Als ich zum ersten Mal allein verreist bin, war ich voller Vorfreude.",
+        "en": "The first time I traveled alone, I was so excited."
       }
     },
     {
@@ -89,9 +89,9 @@
       "de": "Erlebnisse & Beziehungen",
       "en": "Experiences & relationships",
       "example": {
-        "ko": "나는 지금 옛 사진을 본다.",
-        "de": "Ich sehe mir gerade alte Fotos an.",
-        "en": "I am looking at old photos now."
+        "ko": "나는 요즘 옛날 사진을 자주 본다.",
+        "de": "In letzter Zeit schaue ich mir oft alte Fotos an.",
+        "en": "These days I often look at old photos."
       }
     },
     {
@@ -129,9 +129,9 @@
       "de": "Informationen einordnen",
       "en": "Evaluate information",
       "example": {
-        "ko": "지민은 \"괜찮아요\"라고 말했어요.",
-        "de": "Jimin sagte: „Es ist in Ordnung.“",
-        "en": "Jimin said, “It’s okay.”"
+        "ko": "지민 씨가 \"괜찮아요\"라고 했어요.",
+        "de": "Jimin hat gesagt: „Alles gut.“",
+        "en": "Jimin said, “It’s fine.”"
       }
     }
   ],
@@ -161,9 +161,9 @@
       "de": "Kompromisse aushandeln",
       "en": "Negotiate compromises",
       "example": {
-        "ko": "아직 미정인 지원이 늘어난다면 더 많은 사람이 참여할 수 있어요.",
-        "de": "Wenn die noch nicht festgelegte Unterstützung erhöht würde, könnten mehr Menschen teilnehmen.",
-        "en": "If the support, which is still undecided, were increased, more people could take part."
+        "ko": "지원이 조금만 늘어난다면 더 많은 사람이 참여할 수 있을 거예요.",
+        "de": "Wenn die Förderung nur ein bisschen steigen würde, könnten mehr Leute mitmachen.",
+        "en": "If the support went up even a little, more people could take part."
       }
     },
     {
@@ -172,7 +172,7 @@
       "en": "Clear up misunderstandings",
       "example": {
         "ko": "제가 말한 건 취소하자는 게 아니라 날짜를 옮기자는 뜻이었어요.",
-        "de": "Ich wollte nur den Termin verschieben, als ich das sagte. Eine Absage hatte ich nicht gemeint.",
+        "de": "Ich meinte nicht, dass wir absagen, sondern dass wir den Termin verschieben.",
         "en": "I meant that we should reschedule. I wasn’t suggesting we cancel."
       }
     },
@@ -234,7 +234,7 @@
       "en": "Mediate sources & intentions",
       "example": {
         "ko": "동료가 추가 설명이 필요하다기에 자료를 보냈습니다.",
-        "de": "Weil ein Kollege sagte, dass weitere Erläuterungen nötig seien, habe ich die Unterlagen geschickt.",
+        "de": "Ein Kollege meinte, er brauche noch Erläuterungen, also habe ich ihm die Unterlagen geschickt.",
         "en": "I sent the material because a colleague said further explanation was needed."
       }
     },
@@ -285,9 +285,9 @@
       "de": "Ironie & Untertöne verstehen",
       "en": "Understand irony & undertones",
       "example": {
-        "ko": "도움이라고 내민 것이 오히려 짐이 되었다. 화자는 그 도움을 낮추어 평가했다.",
-        "de": "Was als Hilfe angeboten wurde, wurde stattdessen zur Last. Die sprechende Person wertete diese Hilfe ab.",
-        "en": "What was offered as help became a burden instead. The speaker judged that help negatively."
+        "ko": "도움이라고 내민 것이 오히려 짐이 되었다.",
+        "de": "Was als Hilfe gedacht war, wurde am Ende zur Last.",
+        "en": "What was meant as help ended up being a burden."
       }
     },
     {
