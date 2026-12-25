@@ -23,6 +23,7 @@ AUDIT_SUCCESSOR_REF = 'tools/content_factory/review/smalltalk_editorial_successo
 SEMANTIC_SUCCESSOR_REF = 'tools/content_factory/review/smalltalk_editorial_semantic_successors_20261203.json'
 BRANCH_SUCCESSOR_REF = 'tools/content_factory/review/smalltalk_branch_revisions_20261203.json'
 NATURALNESS_SUCCESSOR_REF = 'tools/content_factory/review/smalltalk_editorial_successors_20261223.json'
+HELD_FOLLOWUP_SUCCESSOR_REF = 'tools/content_factory/review/smalltalk_editorial_successors_20261224.json'
 
 
 def fingerprint(value: Any) -> str:
@@ -227,6 +228,7 @@ def load_revisions(root: Path) -> dict[str, dict[str, Any]]:
     _load_copy_successor(root, ledger['scope'], result, SEMANTIC_SUCCESSOR_REF, AUDIT_SUCCESSOR_REF)
     _load_copy_successor(root, ledger['scope'], result, BRANCH_SUCCESSOR_REF, SEMANTIC_SUCCESSOR_REF)
     _load_copy_successor(root, ledger['scope'], result, NATURALNESS_SUCCESSOR_REF, BRANCH_SUCCESSOR_REF)
+    _load_copy_successor(root, ledger['scope'], result, HELD_FOLLOWUP_SUCCESSOR_REF, NATURALNESS_SUCCESSOR_REF)
     return result
 
 

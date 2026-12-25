@@ -115,7 +115,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--spec', required=True)
     parser.add_argument('--ledger', required=True)
-    parser.add_argument('--predecessor', default=editorial.NATURALNESS_SUCCESSOR_REF)
+    parser.add_argument('--predecessor', default=editorial.HELD_FOLLOWUP_SUCCESSOR_REF)
     parser.add_argument('--write', action='store_true')
     args = parser.parse_args()
 

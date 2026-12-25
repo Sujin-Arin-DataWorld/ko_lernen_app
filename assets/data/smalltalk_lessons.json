@@ -9249,18 +9249,18 @@
           "type": "choice",
           "skill": "meaning",
           "prompt": {
-            "ko": "“치수가 안 맞아요. 교환할 수 있어요?”\n이 말의 전체 뜻과 맞는 것을 고르세요.",
-            "de": "„치수가 안 맞아요. 교환할 수 있어요?“\nWelche Bedeutung gibt die ganze Äußerung wieder?",
-            "en": "“치수가 안 맞아요. 교환할 수 있어요?”\nWhich meaning matches the whole utterance?"
+            "ko": "“사이즈가 안 맞아요. 교환할 수 있어요?”\n이 말의 전체 뜻과 맞는 것을 고르세요.",
+            "de": "„사이즈가 안 맞아요. 교환할 수 있어요?“\nWelche Bedeutung gibt die ganze Äußerung wieder?",
+            "en": "“사이즈가 안 맞아요. 교환할 수 있어요?”\nWhich meaning matches the whole utterance?"
           },
           "options": [
             {
-              "ko": "조금 비싸요. 깎아 주세요.",
-              "de": "Das ist etwas teuer. Können Sie es etwas günstiger machen?",
-              "en": "That's a bit expensive. Could you lower the price a little?"
+              "ko": "한국 사이즈를 잘 몰라요.",
+              "de": "Ich kenne die koreanischen Größen nicht gut.",
+              "en": "I'm not familiar with Korean sizes."
             },
             {
-              "ko": "치수가 안 맞아요. 교환할 수 있어요?",
+              "ko": "사이즈가 안 맞아요. 교환할 수 있어요?",
               "de": "Die Größe passt nicht. Kann ich es umtauschen?",
               "en": "This size doesn't fit me. Can I exchange it?"
             },
@@ -9272,15 +9272,15 @@
           ],
           "correctIndex": 1,
           "explanation": {
-            "ko": "“치수가 안 맞아요. 교환할 수 있어요?”의 뜻을 그대로 옮긴 선택지가 정답이에요. 언제 일인지, 누구 이야기인지, 묻는 말인지 말하는 말인지도 함께 확인하세요.",
+            "ko": "“사이즈가 안 맞아요. 교환할 수 있어요?”의 뜻을 그대로 옮긴 선택지가 정답이에요. 언제 일인지, 누구 이야기인지, 묻는 말인지 말하는 말인지도 함께 확인하세요.",
             "de": "Gemeint ist: Die Größe passt nicht. Kann ich es umtauschen? Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.",
             "en": "The meaning is: This size doesn't fit me. Can I exchange it? Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement."
           },
           "sourceIds": [
             "smalltalk_a2_0044"
           ],
-          "audioKo": "치수가 안 맞아요. 교환할 수 있어요?",
-          "evidenceKo": "치수가 안 맞아요. 교환할 수 있어요?"
+          "audioKo": "사이즈가 안 맞아요. 교환할 수 있어요?",
+          "evidenceKo": "사이즈가 안 맞아요. 교환할 수 있어요?"
         },
         {
           "id": "smalltalk.a2.shopping.purchase.smalltalk_a2_0045.meaning",
@@ -9379,7 +9379,7 @@
               "en": "Where can I buy souvenirs?"
             },
             {
-              "ko": "치수가 안 맞아요. 교환할 수 있어요?",
+              "ko": "사이즈가 안 맞아요. 교환할 수 있어요?",
               "de": "Die Größe passt nicht. Kann ich es umtauschen?",
               "en": "This size doesn't fit me. Can I exchange it?"
             }
