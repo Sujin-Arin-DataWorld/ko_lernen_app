@@ -5610,14 +5610,14 @@
             "en": "What is happening in this conversation?"
           },
           "explanation": {
-            "ko": "“큰일이야. 케이블을 안 가져왔어.”라는 말에서 상황을 알 수 있어요. 발표 직전에 케이블이 없다는 걸 알았어요. 다른 두 보기는 물건이나 이유, 목적, 순서가 대화와 달라요.",
-            "de": "Der Hinweis steckt in „큰일이야. 케이블을 안 가져왔어.“ (Mist. Ich habe das Kabel vergessen.). Das heißt: Kurz vor der Präsentation merkst du, dass das Kabel fehlt. Die beiden anderen Antworten ändern einen Gegenstand, einen Grund, ein Ziel oder die Reihenfolge.",
-            "en": "The clue is “큰일이야. 케이블을 안 가져왔어.” (This is bad. I forgot the cable.). So: Right before the presentation, you realize the cable is missing. The other two options change an object, a reason, a goal, or the order of events."
+            "ko": "“아 맞다, 나 케이블 안 가져왔어. 큰일이야.”라는 말에서 상황을 알 수 있어요. 발표 직전에 케이블이 없다는 걸 알았어요. 다른 두 보기는 물건이나 이유, 목적, 순서가 대화와 달라요.",
+            "de": "Der Hinweis steckt in „아 맞다, 나 케이블 안 가져왔어. 큰일이야.“ (Ach Mist, ich hab das Kabel vergessen. Das ist echt blöd.). Das heißt: Kurz vor der Präsentation merkst du, dass das Kabel fehlt. Die beiden anderen Antworten ändern einen Gegenstand, einen Grund, ein Ziel oder die Reihenfolge.",
+            "en": "The clue is “아 맞다, 나 케이블 안 가져왔어. 큰일이야.” (Oh shoot, I forgot the cable. This is bad.). So: Right before the presentation, you realize the cable is missing. The other two options change an object, a reason, a goal, or the order of events."
           },
           "sourceIds": [
             "forgot_presentation_cable"
           ],
-          "evidenceKo": "큰일이야. 케이블을 안 가져왔어.",
+          "evidenceKo": "아 맞다, 나 케이블 안 가져왔어. 큰일이야.",
           "options": [
             {
               "ko": "발표 직전에 케이블이 없다는 걸 알았어요.",
@@ -5647,20 +5647,20 @@
             "en": "What does the line you just heard mean?"
           },
           "explanation": {
-            "ko": "“기숙사에 있어?”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
-            "de": "Zu hören war „기숙사에 있어?“: Liegt es im Wohnheim? Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
-            "en": "You heard “기숙사에 있어?”: Is it at the dorm? The other options are different lines from the same conversation, with different content or a different purpose."
+            "ko": "“헐, 기숙사에 있어?”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
+            "de": "Zu hören war „헐, 기숙사에 있어?“: Oh nein, liegt es im Wohnheim? Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
+            "en": "You heard “헐, 기숙사에 있어?”: Oh no, is it at the dorm? The other options are different lines from the same conversation, with different content or a different purpose."
           },
           "sourceIds": [
             "forgot_presentation_cable"
           ],
-          "evidenceKo": "기숙사에 있어?",
-          "audioKo": "기숙사에 있어?",
+          "evidenceKo": "헐, 기숙사에 있어?",
+          "audioKo": "헐, 기숙사에 있어?",
           "options": [
             {
-              "ko": "기숙사에 있어?",
-              "de": "Liegt es im Wohnheim?",
-              "en": "Is it at the dorm?"
+              "ko": "헐, 기숙사에 있어?",
+              "de": "Oh nein, liegt es im Wohnheim?",
+              "en": "Oh no, is it at the dorm?"
             },
             {
               "ko": "응. 책상에 두고 왔어.",
@@ -9848,14 +9848,14 @@
               "en": "What hurt wasn't the new time. It was that you didn't ask me first."
             },
             {
-              "ko": "그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.",
-              "de": "Bevor wir noch mal umbuchen, suchen wir erst eine Zeit, die für uns beide passt.",
-              "en": "Before we change the tickets again, let's find a time that works for both of us."
-            },
-            {
               "ko": "그리고 나 오후에 다른 약속 있어.",
               "de": "Außerdem habe ich am Nachmittag schon etwas vor.",
               "en": "And I already have plans in the afternoon."
+            },
+            {
+              "ko": "아, 진짜? 그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.",
+              "de": "Oh, echt? Bevor wir noch mal umbuchen, suchen wir erst eine Zeit, die für uns beide passt.",
+              "en": "Oh, really? Before we change the tickets again, let's find a time that works for both of us."
             }
           ],
           "correctIndex": 0
@@ -9866,29 +9866,29 @@
           "skill": "sentence",
           "prompt": {
             "ko": "들은 문장을 순서대로 맞춰 보세요.",
-            "de": "Bring die Wörter in die Reihenfolge, die du gehört hast. Bedeutung: Bevor wir noch mal umbuchen, suchen wir erst eine Zeit, die für uns beide passt.",
-            "en": "Put the words in the order you heard them. Meaning: Before we change the tickets again, let's find a time that works for both of us."
+            "de": "Bring die Wörter in die Reihenfolge, die du gehört hast. Bedeutung: Oh, echt? Bevor wir noch mal umbuchen, suchen wir erst eine Zeit, die für uns beide passt.",
+            "en": "Put the words in the order you heard them. Meaning: Oh, really? Before we change the tickets again, let's find a time that works for both of us."
           },
           "explanation": {
-            "ko": "“그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
-            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
-            "en": "This task checks the exact word order you heard: “그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.” Another wording with the same meaning does not count."
+            "ko": "“아, 진짜? 그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
+            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „아, 진짜? 그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
+            "en": "This task checks the exact word order you heard: “아, 진짜? 그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.” Another wording with the same meaning does not count."
           },
           "sourceIds": [
             "cancelled_trip_hurt_feelings"
           ],
-          "evidenceKo": "그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.",
-          "audioKo": "그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.",
-          "targetKo": "그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자."
+          "evidenceKo": "아, 진짜? 그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.",
+          "audioKo": "아, 진짜? 그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.",
+          "targetKo": "아, 진짜? 그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자."
         },
         {
           "id": "listening.b1.cancelled_trip_hurt_feelings.response",
           "type": "choice",
           "skill": "response",
           "prompt": {
-            "ko": "상대가 “그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.”라고 말해요. 이번에는 혼자 정하지 말고 같이 정하자고 하세요. 알맞은 대답을 고르세요.",
-            "de": "Dein Gegenüber sagt: „그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.“ (Bevor wir noch mal umbuchen, suchen wir erst eine Zeit, die für uns beide passt.). Deine Aufgabe: Schlag vor, diesmal gemeinsam zu entscheiden, statt allein. Welche Antwort passt?",
-            "en": "The other person says “그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.” (Before we change the tickets again, let's find a time that works for both of us.). Your task: Suggest deciding together this time instead of alone. Which reply fits?"
+            "ko": "상대가 “아, 진짜? 그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.”라고 말해요. 이번에는 혼자 정하지 말고 같이 정하자고 하세요. 알맞은 대답을 고르세요.",
+            "de": "Dein Gegenüber sagt: „아, 진짜? 그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.“ (Oh, echt? Bevor wir noch mal umbuchen, suchen wir erst eine Zeit, die für uns beide passt.). Deine Aufgabe: Schlag vor, diesmal gemeinsam zu entscheiden, statt allein. Welche Antwort passt?",
+            "en": "The other person says “아, 진짜? 그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.” (Oh, really? Before we change the tickets again, let's find a time that works for both of us.). Your task: Suggest deciding together this time instead of alone. Which reply fits?"
           },
           "explanation": {
             "ko": "대화에서는 “응. 이번에는 같이 정하자.”라고 대답해요. 이 말이 과제의 목적에 맞아요. “응. 이번에도 내가 혼자 정할게.”와 “오후에 약속이 없다니까 오후 표로 그냥 가자.”는 해야 할 행동이나 사실, 조건을 바꿨어요. 다른 상황이라면 자연스러운 말일 수도 있어요.",
@@ -9899,7 +9899,7 @@
             "cancelled_trip_hurt_feelings"
           ],
           "evidenceKo": "응. 이번에는 같이 정하자.",
-          "audioKo": "그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.",
+          "audioKo": "아, 진짜? 그럼 표 다시 바꾸기 전에, 둘 다 되는 시간부터 찾아보자.",
           "options": [
             {
               "ko": "응. 이번에는 같이 정하자.",
@@ -10607,30 +10607,30 @@
             "en": "What does the line you just heard mean?"
           },
           "explanation": {
-            "ko": "“그럼 오늘 섬에는 못 가겠네.”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
-            "de": "Zu hören war „그럼 오늘 섬에는 못 가겠네.“: Dann kommen wir heute nicht auf die Insel. Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
-            "en": "You heard “그럼 오늘 섬에는 못 가겠네.”: Then we won't be able to get to the island today. The other options are different lines from the same conversation, with different content or a different purpose."
+            "ko": "“아, 진짜? 그럼 오늘 섬에는 못 가겠네.”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
+            "de": "Zu hören war „아, 진짜? 그럼 오늘 섬에는 못 가겠네.“: Echt jetzt? Dann kommen wir heute nicht auf die Insel. Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
+            "en": "You heard “아, 진짜? 그럼 오늘 섬에는 못 가겠네.”: Oh, really? Then we won't be able to get to the island today. The other options are different lines from the same conversation, with different content or a different purpose."
           },
           "sourceIds": [
             "jeju_rain_plan_change"
           ],
-          "evidenceKo": "그럼 오늘 섬에는 못 가겠네.",
-          "audioKo": "그럼 오늘 섬에는 못 가겠네.",
+          "evidenceKo": "아, 진짜? 그럼 오늘 섬에는 못 가겠네.",
+          "audioKo": "아, 진짜? 그럼 오늘 섬에는 못 가겠네.",
           "options": [
             {
-              "ko": "그럼 오늘 섬에는 못 가겠네.",
-              "de": "Dann kommen wir heute nicht auf die Insel.",
-              "en": "Then we won't be able to get to the island today."
+              "ko": "아, 진짜? 그럼 오늘 섬에는 못 가겠네.",
+              "de": "Echt jetzt? Dann kommen wir heute nicht auf die Insel.",
+              "en": "Oh, really? Then we won't be able to get to the island today."
             },
             {
-              "ko": "바람이 너무 세서 배가 취소됐대.",
-              "de": "Ich habe gehört, dass die Fähre wegen des starken Winds abgesagt wurde.",
-              "en": "They say the ferry was canceled because the wind is too strong."
+              "ko": "좋아, 그렇게 하자.",
+              "de": "Gut, so machen wir's.",
+              "en": "Sounds good, let's do that."
             },
             {
-              "ko": "오늘은 거기 가고, 날씨 좋아지면 해안길 걷자.",
-              "de": "Heute gehen wir dahin, und wenn das Wetter besser wird, laufen wir den Küstenweg.",
-              "en": "Let's go there today and walk the coastal trail when the weather gets better."
+              "ko": "아 맞다, 근처에 작은 박물관이 있어.",
+              "de": "Ach ja, in der Nähe gibt es ein kleines Museum.",
+              "en": "Oh right, there's a small museum nearby."
             }
           ],
           "correctIndex": 0
@@ -10661,9 +10661,9 @@
           "type": "choice",
           "skill": "response",
           "prompt": {
-            "ko": "상대가 “근처에 작은 박물관이 있어.”라고 말해요. 오늘은 실내로 가고, 해안길은 날씨가 좋아지면 걷자고 하세요. 알맞은 대답을 고르세요.",
-            "de": "Dein Gegenüber sagt: „근처에 작은 박물관이 있어.“ (In der Nähe gibt es ein kleines Museum.). Deine Aufgabe: Wähle heute die Innenalternative und verschiebe den Küstenweg auf besseres Wetter. Welche Antwort passt?",
-            "en": "The other person says “근처에 작은 박물관이 있어.” (There's a small museum nearby.). Your task: Choose an indoor alternative today and leave the coastal walk for better weather. Which reply fits?"
+            "ko": "상대가 “아 맞다, 근처에 작은 박물관이 있어.”라고 말해요. 오늘은 실내로 가고, 해안길은 날씨가 좋아지면 걷자고 하세요. 알맞은 대답을 고르세요.",
+            "de": "Dein Gegenüber sagt: „아 맞다, 근처에 작은 박물관이 있어.“ (Ach ja, in der Nähe gibt es ein kleines Museum.). Deine Aufgabe: Wähle heute die Innenalternative und verschiebe den Küstenweg auf besseres Wetter. Welche Antwort passt?",
+            "en": "The other person says “아 맞다, 근처에 작은 박물관이 있어.” (Oh right, there's a small museum nearby.). Your task: Choose an indoor alternative today and leave the coastal walk for better weather. Which reply fits?"
           },
           "explanation": {
             "ko": "대화에서는 “오늘은 거기 가고, 날씨 좋아지면 해안길 걷자.”라고 대답해요. 이 말이 과제의 목적에 맞아요. “배가 정상 운항하니까 오늘 섬부터 가자.”와 “날씨와 상관없이 지금 해안길만 걷자.”는 해야 할 행동이나 사실, 조건을 바꿨어요. 다른 상황이라면 자연스러운 말일 수도 있어요.",
@@ -10674,7 +10674,7 @@
             "jeju_rain_plan_change"
           ],
           "evidenceKo": "오늘은 거기 가고, 날씨 좋아지면 해안길 걷자.",
-          "audioKo": "근처에 작은 박물관이 있어.",
+          "audioKo": "아 맞다, 근처에 작은 박물관이 있어.",
           "options": [
             {
               "ko": "오늘은 거기 가고, 날씨 좋아지면 해안길 걷자.",
@@ -11190,14 +11190,14 @@
             "en": "What is happening in this conversation?"
           },
           "explanation": {
-            "ko": "“웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여.”라는 말에서 상황을 알 수 있어요. 재미로 쓴 자막이 가게를 비꼬는 말처럼 보여요. 다른 두 보기는 물건이나 이유, 목적, 순서가 대화와 달라요.",
-            "de": "Der Hinweis steckt in „웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여.“ (Ich wollte witzig sein, aber es wirkt, als würde ich den Laden verspotten.). Das heißt: Eine scherzhafte Bildunterschrift wirkt, als würdet ihr das Geschäft verspotten. Die beiden anderen Antworten ändern einen Gegenstand, einen Grund, ein Ziel oder die Reihenfolge.",
-            "en": "The clue is “웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여.” (I meant it to be funny, but it looks like I'm mocking the shop.). So: A caption meant as a joke looks like it's mocking the shop. The other two options change an object, a reason, a goal, or the order of events."
+            "ko": "“아니, 웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여.”라는 말에서 상황을 알 수 있어요. 재미로 쓴 자막이 가게를 비꼬는 말처럼 보여요. 다른 두 보기는 물건이나 이유, 목적, 순서가 대화와 달라요.",
+            "de": "Der Hinweis steckt in „아니, 웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여.“ (Also echt, das sollte witzig sein, aber es wirkt, als würde ich den Laden verspotten.). Das heißt: Eine scherzhafte Bildunterschrift wirkt, als würdet ihr das Geschäft verspotten. Die beiden anderen Antworten ändern einen Gegenstand, einen Grund, ein Ziel oder die Reihenfolge.",
+            "en": "The clue is “아니, 웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여.” (I mean, it was supposed to be funny, but it looks like I'm mocking the shop.). So: A caption meant as a joke looks like it's mocking the shop. The other two options change an object, a reason, a goal, or the order of events."
           },
           "sourceIds": [
             "reel_caption_misunderstanding"
           ],
-          "evidenceKo": "웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여.",
+          "evidenceKo": "아니, 웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여.",
           "options": [
             {
               "ko": "재미로 쓴 자막이 가게를 비꼬는 말처럼 보여요.",
@@ -11243,9 +11243,9 @@
               "en": "'I'll grow old waiting' reads like it's aimed at the staff."
             },
             {
-              "ko": "웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여.",
-              "de": "Ich wollte witzig sein, aber es wirkt, als würde ich den Laden verspotten.",
-              "en": "I meant it to be funny, but it looks like I'm mocking the shop."
+              "ko": "아니, 웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여.",
+              "de": "Also echt, das sollte witzig sein, aber es wirkt, als würde ich den Laden verspotten.",
+              "en": "I mean, it was supposed to be funny, but it looks like I'm mocking the shop."
             },
             {
               "ko": "사실은 우리가 메뉴를 오래 못 고른 걸 말한 거였어.",
@@ -12467,18 +12467,18 @@
             "en": "What does the line you just heard mean?"
           },
           "explanation": {
-            "ko": "“응. 그런데 360도로 두 번이나 돌 줄은 몰랐어.”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
-            "de": "Zu hören war „응. 그런데 360도로 두 번이나 돌 줄은 몰랐어.“: Ja. Aber ich hatte nicht erwartet, dass wir uns gleich zweimal komplett überschlagen. Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
-            "en": "You heard “응. 그런데 360도로 두 번이나 돌 줄은 몰랐어.”: Yeah. But I didn't expect us to flip all the way around twice. The other options are different lines from the same conversation, with different content or a different purpose."
+            "ko": "“응. 근데 360도로 두 번이나 돌 줄은 몰랐어.”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
+            "de": "Zu hören war „응. 근데 360도로 두 번이나 돌 줄은 몰랐어.“: Ja. Aber ich hatte nicht erwartet, dass wir uns gleich zweimal komplett überschlagen. Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
+            "en": "You heard “응. 근데 360도로 두 번이나 돌 줄은 몰랐어.”: Yeah. But I didn't expect us to flip all the way around twice. The other options are different lines from the same conversation, with different content or a different purpose."
           },
           "sourceIds": [
             "b1_theme_park_date_thrill"
           ],
-          "evidenceKo": "응. 그런데 360도로 두 번이나 돌 줄은 몰랐어.",
-          "audioKo": "응. 그런데 360도로 두 번이나 돌 줄은 몰랐어.",
+          "evidenceKo": "응. 근데 360도로 두 번이나 돌 줄은 몰랐어.",
+          "audioKo": "응. 근데 360도로 두 번이나 돌 줄은 몰랐어.",
           "options": [
             {
-              "ko": "응. 그런데 360도로 두 번이나 돌 줄은 몰랐어.",
+              "ko": "응. 근데 360도로 두 번이나 돌 줄은 몰랐어.",
               "de": "Ja. Aber ich hatte nicht erwartet, dass wir uns gleich zweimal komplett überschlagen.",
               "en": "Yeah. But I didn't expect us to flip all the way around twice."
             },
@@ -13883,9 +13883,9 @@
               "en": "Whoa, really? So you couldn't get any?"
             },
             {
-              "ko": "근데 암표는 절대 사지 말자. 가격도 너무 비싸고 위험해.",
-              "de": "Aber lass uns auf keinen Fall Tickets vom Schwarzmarkt kaufen. Die sind viel zu teuer und das ist riskant.",
-              "en": "But let's definitely not buy scalped tickets. They're way too expensive, and it's risky."
+              "ko": "당연하지. 아 맞다, 우리 응원법도 미리 연습해야 돼.",
+              "de": "Klar. Ach ja, wir müssen vorher auch noch die Fanchants üben.",
+              "en": "Of course. Oh right, we need to practice the fan chants beforehand too."
             }
           ],
           "correctIndex": 0
@@ -14963,9 +14963,9 @@
               "en": "I meant it needed revision, but it sounded like I thought the whole thing was bad."
             },
             {
-              "ko": "마감 때문에 짧게 말했는데, 도입부 속도만 조금 고치면 되고 나머지 구성은 좋아.",
-              "de": "Wegen der knappen Deadline war ich zu kurz angebunden. Nur das Tempo im Einstieg muss angepasst werden; der Rest ist gut aufgebaut.",
-              "en": "I was too brief because of the deadline. Only the pacing in the opening needs work; the rest is well structured."
+              "ko": "그니까. 어느 부분인지 말을 안 해 줘서 더 그렇게 느껴졌어.",
+              "de": "Genau. Weil du nicht gesagt hast, welche Stelle, kam es noch pauschaler rüber.",
+              "en": "Exactly. Since you didn't say which part, it felt even more sweeping."
             }
           ],
           "correctIndex": 0
@@ -14996,14 +14996,14 @@
           "type": "choice",
           "skill": "response",
           "prompt": {
-            "ko": "“어느 부분인지 말을 안 하니까 더 그렇게 느껴졌어.”라는 말에 상대는 뭐라고 대답했나요?",
-            "de": "Im Gespräch fällt der Satz „어느 부분인지 말을 안 하니까 더 그렇게 느껴졌어.“ (Weil du nicht gesagt hast, welche Stelle, kam es noch pauschaler rüber.). Was antwortet die andere Person?",
-            "en": "In the conversation, someone says “어느 부분인지 말을 안 하니까 더 그렇게 느껴졌어.” (Since you didn't say which part, it felt even more sweeping.). How does the other person reply?"
+            "ko": "“그니까. 어느 부분인지 말을 안 해 줘서 더 그렇게 느껴졌어.”라는 말에 상대는 뭐라고 대답했나요?",
+            "de": "Im Gespräch fällt der Satz „그니까. 어느 부분인지 말을 안 해 줘서 더 그렇게 느껴졌어.“ (Genau. Weil du nicht gesagt hast, welche Stelle, kam es noch pauschaler rüber.). Was antwortet die andere Person?",
+            "en": "In the conversation, someone says “그니까. 어느 부분인지 말을 안 해 줘서 더 그렇게 느껴졌어.” (Exactly. Since you didn't say which part, it felt even more sweeping.). How does the other person reply?"
           },
           "explanation": {
-            "ko": "“어느 부분인지 말을 안 하니까 더 그렇게 느껴졌어.”라는 말에 상대는 “마감 때문에 짧게 말했는데, 도입부 속도만 조금 고치면 되고 나머지 구성은 좋아.”라고 대답해요. 나머지 보기는 같은 대화의 다른 곳에서 나온 대사예요.",
-            "de": "Auf „Weil du nicht gesagt hast, welche Stelle, kam es noch pauschaler rüber.“ antwortet die andere Person: „Wegen der knappen Deadline war ich zu kurz angebunden. Nur das Tempo im Einstieg muss angepasst werden; der Rest ist gut aufgebaut.“ Die beiden anderen Sätze kommen an anderen Stellen im Gespräch vor.",
-            "en": "The response to “Since you didn't say which part, it felt even more sweeping.” is “I was too brief because of the deadline. Only the pacing in the opening needs work; the rest is well structured.” The other two lines occur elsewhere in the conversation."
+            "ko": "“그니까. 어느 부분인지 말을 안 해 줘서 더 그렇게 느껴졌어.”라는 말에 상대는 “마감 때문에 짧게 말했는데, 도입부 속도만 조금 고치면 되고 나머지 구성은 좋아.”라고 대답해요. 나머지 보기는 같은 대화의 다른 곳에서 나온 대사예요.",
+            "de": "Auf „Genau. Weil du nicht gesagt hast, welche Stelle, kam es noch pauschaler rüber.“ antwortet die andere Person: „Wegen der knappen Deadline war ich zu kurz angebunden. Nur das Tempo im Einstieg muss angepasst werden; der Rest ist gut aufgebaut.“ Die beiden anderen Sätze kommen an anderen Stellen im Gespräch vor.",
+            "en": "The response to “Exactly. Since you didn't say which part, it felt even more sweeping.” is “I was too brief because of the deadline. Only the pacing in the opening needs work; the rest is well structured.” The other two lines occur elsewhere in the conversation."
           },
           "sourceIds": [
             "direct_feedback_misread"
