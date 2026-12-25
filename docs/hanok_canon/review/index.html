@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>일두고택 Blender 정본</title>
+<style>
+:root{--g:#0d4a38;--gd:#08392b;--au:#d9ac58;--cr:#f8efe0;--ink:#2b221a}
+*{box-sizing:border-box}body{margin:0;background:var(--cr);color:var(--ink);font:17px/1.65 "Noto Serif KR","Nanum Myeongjo",Batang,serif;word-break:keep-all}
+header{background:var(--gd);color:var(--cr)}header img{display:block;width:100%;height:auto}
+header div,main{max-width:1320px;margin:0 auto;padding:28px 24px}h1{font-size:34px;margin:0 0 6px}h2{font-size:25px;color:var(--g);margin:52px 0 6px;padding-bottom:8px;border-bottom:2px solid var(--au)}h3{font-size:19px;color:var(--g);margin:28px 0 10px}p{margin:4px 0 16px;max-width:52em}
+.g{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr))}.s{grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr))}
+figure{margin:0;background:#fffaf0;border-radius:12px;overflow:hidden;border:1px solid #e6d5b4}figure img{display:block;width:100%;aspect-ratio:3/2;object-fit:contain;background:#fdfdfb}figcaption{padding:9px 14px;font-size:15.5px}
+</style></head><body>
+<header><img src="estate/01_jeongyeong.webp" alt="일두고택 전경"><div><h1>일두고택 Blender 정본</h1><p>승인된 사랑채 정본(Sarang-Canon-06)을 기준으로 11동과 대문·협문·담장·마당을 한 장면에 맞췄습니다. 수목은 식재현황도의 수종·위치·크기를 따르고, 계절은 가을입니다.</p></div></header>
+<main>
+<h2>고택 안 장면</h2><div class="g" id="e"></div>
+<h2>사랑채 정본</h2><h3>건설 3단계 (16스텝)</h3><p>1단계 기초는 1~4, 2단계 골조와 지붕은 5~11, 3단계 벽과 마감은 12~16입니다.</p>
+<h3>1단계 · 기초</h3><div class="g s" id="s1"></div><h3>2단계 · 골조와 지붕</h3><div class="g s" id="s2"></div><h3>3단계 · 벽과 마감</h3><div class="g s" id="s3"></div>
+<h3>360°</h3><div class="g s" id="r"></div><h3>안쪽 내부</h3><div class="g" id="i"></div>
+<h2>건물별 정본</h2><div class="g" id="b"></div>
+</main><script>
+const f=(id,p,a)=>{document.getElementById(id).innerHTML=a.map(([n,c])=>`<figure><img loading="lazy" src="${p}${n}.webp" alt="${c}"><figcaption>${c}</figcaption></figure>`).join('')};
+f('e','estate/',[['02_sotdaeulmun','솟을대문'],['10_daemun_gakkai','솟을대문 문짝'],['11_dolbyeok','대문 돌벽과 기둥 모서리'],['12_gidan','사랑채 기단 모서리와 협문'],['03_sarang_madang','사랑마당'],['04_an_madang','안마당'],['05_seokgasan','석가산과 누마루'],['06_jangdokdae','바깥마당 장독대와 낟가리'],['07_teotbat','텃밭'],['09_gokgan','곳간채'],['08_sarang_jeonyeok','사랑채의 저녁']]);
+const st=['터','기단','주춧돌','초석 맞춤','기둥','보','도리','서까래','개판','보토','기와','벽체','온돌','마루','창호','완성'].map((t,i)=>[String(i+1).padStart(2,'0'),`${i+1}. ${t}`]);
+f('s1','sarang_stage/',st.slice(0,4));f('s2','sarang_stage/',st.slice(4,11));f('s3','sarang_stage/',st.slice(11));
+f('r','sarang360/',[...Array(8)].map((_,i)=>['0'+(i+1),`${i*45}°`]));
+f('i','sarang_in/',[['01_sarangbang','사랑방, 동쪽'],['02_sarangbang_west','사랑방, 서쪽'],['03_numaru','누마루'],['04_toenmaru','툇마루'],['05_hanji','한지 벽지와 문갑']]);
+f('b','buildings/',[['ansarang','안사랑채'],['anchae','안채'],['arae','아래채'],['jung','중문간채'],['angotgan','안곳간'],['gokgan','곳간채'],['sadang','사당'],['changgo','창고'],['toilet','화장실, 앞마당'],['toilet1','화장실, 안마당'],['gate','솟을대문'],['sadangmun','사당문'],['left_changgo','협문, 창고 쪽'],['right_ansarang','협문, 안사랑 쪽'],['reargate','뒤꼍문']]);
+</script></body></html>
