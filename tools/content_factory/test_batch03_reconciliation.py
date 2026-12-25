@@ -44,7 +44,11 @@ class Batch03ReconciliationTest(unittest.TestCase):
                 live = next(r for r in current if r["id"] == ident)
                 if kind == "grammar":
                     live = course_content_revisions.predecessor(kind, live, course_revisions)
-                normalized = promoted._relevel_normalized_live(kind, ident, live, draft, self.levels)
+                # Like validate(): a later recorded course-content copy edit is
+                # reversed before the frozen promotion copy revision is checked.
+                reviewed = (course_content_revisions.predecessor(kind, live, course_revisions)
+                            if kind == "smalltalk" else live)
+                normalized = promoted._relevel_normalized_live(kind, ident, reviewed, draft, self.levels)
                 self.assertEqual(item["beforeSha256"], promoted._fingerprint(draft))
                 entry = editorial.revisions().get(ident) if kind == "smalltalk" else None
                 historical = entry["before"] if entry else live

@@ -470,9 +470,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "저도 주말에는 집이 제일 좋아요.",
+        "de": "Ich auch. Am Wochenende ist es zu Hause am schönsten.",
+        "en": "Same here. Home is the best place on weekends."
       }
     },
     {
@@ -740,9 +740,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "맛있는 커피로 시작하셨네요.",
-        "de": "Du hast den Tag also mit einem guten Kaffee begonnen.",
-        "en": "So you started the day with a good coffee."
+        "ko": "좋네요. 어디 커피예요?",
+        "de": "Schön! Wo hast du den Kaffee her?",
+        "en": "Nice! Where's it from?"
       }
     },
     {
@@ -875,9 +875,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "아, 그거 진짜 좋다고 들었어요. 이번 주말에 정주행해 볼게요.",
+        "de": "Oh, von der habe ich echt nur Gutes gehört. Die schaue ich mir am Wochenende am Stück an.",
+        "en": "Oh, I've heard it's really good. I'll binge it this weekend."
       }
     },
     {
@@ -2937,9 +2937,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇군요.",
-        "de": "Ach so.",
-        "en": "I see."
+        "ko": "아, 메인보컬이요? 라이브 무대 보면 반할 수밖에 없죠.",
+        "de": "Oh, Main Vocal? Wer die Live-Auftritte sieht, wird ja zwangsläufig Fan.",
+        "en": "Oh, the main vocalist? Once you see them live, how could you not be a fan?"
       }
     },
     {
@@ -4621,7 +4621,7 @@
       "category": "shopping",
       "level": "a2",
       "kind": "question",
-      "ko": "치수가 안 맞아요. 교환할 수 있어요?",
+      "ko": "사이즈가 안 맞아요. 교환할 수 있어요?",
       "de": "Die Größe passt nicht. Kann ich es umtauschen?",
       "en": "This size doesn't fit me. Can I exchange it?",
       "relationshipContext": "service",
@@ -4640,9 +4640,9 @@
       },
       "followUp": {
         "turnKind": "reaction",
-        "ko": "영수증을 확인해 볼게요.",
-        "de": "Ich schaue nach dem Kassenbon.",
-        "en": "I'll check for the receipt."
+        "ko": "네, 여기 있어요.",
+        "de": "Ja, hier ist er.",
+        "en": "Yes, here it is."
       }
     },
     {
@@ -6288,9 +6288,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그 선을 정하면 양보할 부분도 더 잘 보일 것 같아요.",
-        "de": "Wenn diese Grenze klar ist, wird auch deutlicher, wo ein Zugeständnis möglich ist.",
-        "en": "Once that boundary is clear, it will be easier to see where a concession is possible."
+        "ko": "그럴 땐 절대 양보 못 하는 것 하나만 먼저 정해 보세요. 나머지는 의외로 쉽게 풀려요.",
+        "de": "Legen Sie dann erst einmal fest, was für Sie wirklich nicht verhandelbar ist. Der Rest klärt sich oft leichter als gedacht.",
+        "en": "Then start by deciding the one thing you really won't give up. The rest often falls into place more easily than you'd think."
       }
     },
     {
@@ -6500,9 +6500,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그렇게 하면 의도가 더 잘 전달될 것 같아요.",
-        "de": "Dann kommt die Absicht vermutlich besser an.",
-        "en": "That should make the intention come across more clearly."
+        "ko": "맞아요. 저도 카톡에 ‘네.’라고만 보냈다가 화났냐는 말을 들은 적 있어요.",
+        "de": "Stimmt. Ich habe mal nur „Ja.“ geschrieben, und prompt kam die Frage, ob ich sauer bin.",
+        "en": "True. I once replied with just “Okay.” and got asked if I was mad."
       }
     },
     {
@@ -6553,9 +6553,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그 표현이면 상대가 의도를 오해할 가능성도 줄겠어요.",
-        "de": "Mit dieser Formulierung ist es weniger wahrscheinlich, dass die Absicht missverstanden wird.",
-        "en": "With that wording, the intention is less likely to be misunderstood."
+        "ko": "맞아요. 친구끼리는 웃자고 한 말이 처음 보는 사람한테는 무례하게 들릴 수 있죠.",
+        "de": "Stimmt. Was unter Freunden ein Witz ist, kann bei Fremden ziemlich respektlos rüberkommen.",
+        "en": "True. What's a joke between friends can come across as rude to someone you've just met."
       }
     },
     {
@@ -6814,9 +6814,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "필요한 시간을 알면 서로 한발씩 양보하기 쉽겠어요.",
-        "de": "Wenn wir den Bedarf kennen, können wir leichter aufeinander zugehen.",
-        "en": "Knowing what each person needs should make compromise easier."
+        "ko": "그럼 저는 아홉 시 전에 꼭 빼 놓을게요. 고마워요.",
+        "de": "Dann hole ich meine Wäsche auf jeden Fall vor neun raus. Danke!",
+        "en": "Then I'll make sure my laundry is out before nine. Thanks!"
       }
     },
     {
@@ -6901,9 +6901,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "자리가 정해지면 같은 일이 덜 생기겠네요.",
-        "de": "Mit festen Plätzen dürfte das seltener passieren.",
-        "en": "Once everything has a place, the same issue should happen less often."
+        "ko": "그게 좋겠네요. 길게 변명하는 것보다 훨씬 깔끔하겠어요.",
+        "de": "Gute Idee. Das wirkt viel besser, als sich lange zu rechtfertigen.",
+        "en": "Good idea. That's much cleaner than over-explaining."
       }
     },
     {
@@ -6988,9 +6988,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그 말을 들으면 미루자는 제안도 덜 불안하게 느껴지겠어요.",
-        "de": "Dann wirkt der Vorschlag, später weiterzureden, weniger verunsichernd.",
-        "en": "That would make postponing feel less unsettling."
+        "ko": "그니까요. 화났을 때 한 말은 나중에 꼭 후회하게 되잖아요.",
+        "de": "Eben. Was man im Ärger sagt, bereut man hinterher fast immer.",
+        "en": "Exactly. You almost always regret what you say in anger."
       }
     },
     {
@@ -7017,9 +7017,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "시험 기간이 있으면 둘 다 부담 없이 의견을 말할 수 있겠네요.",
-        "de": "Mit einer Testphase können beide Seiten leichter sagen, was funktioniert.",
-        "en": "A trial period would make it easier for both sides to say what works."
+        "ko": "아, 그거 좋네요. 예를 들면 ‘퇴근하면 카톡 한 번’ 이런 식으로요?",
+        "de": "Oh, gute Idee. Also zum Beispiel: „Nach Feierabend einmal kurz schreiben“?",
+        "en": "Oh, I like that. Like, “one text after work,” something like that?"
       }
     },
     {
@@ -7075,9 +7075,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "문제와 해법을 함께 들으면 일방적으로 정할 위험이 줄겠어요.",
-        "de": "Wenn wir Problem und Lösung gemeinsam hören, entscheiden wir weniger leicht über die Köpfe anderer hinweg.",
-        "en": "Hearing both the problem and preferred solutions reduces the risk of deciding for people."
+        "ko": "좋은 질문이네요. 그걸 물어보면 저희가 미처 생각 못 한 부분이 나올 것 같아요.",
+        "de": "Gute Frage. Da kommen bestimmt Punkte zur Sprache, an die wir selbst gar nicht gedacht haben.",
+        "en": "Good question. That would probably bring up things we hadn't even thought of."
       }
     },
     {
@@ -7104,9 +7104,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "재현 여부를 보면 우연인지 판단하기 쉬워지겠네요.",
-        "de": "Die Reproduzierbarkeit hilft uns, Zufall besser einzuschätzen.",
-        "en": "Reproducibility would make it easier to judge whether this was chance."
+        "ko": "그럼 보고서에는 ‘예비 결과’라고 분명히 적어 둘게요.",
+        "de": "Dann kennzeichne ich es im Bericht klar als vorläufiges Ergebnis.",
+        "en": "Then I'll clearly label it as a preliminary result in the report."
       }
     },
     {
@@ -7220,9 +7220,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "기준이 보이면 특혜라는 오해도 줄일 수 있겠네요.",
-        "de": "Klare Kriterien können den Eindruck von Bevorzugung verringern.",
-        "en": "Visible criteria could reduce the impression of favoritism."
+        "ko": "그렇네요. 똑같이 대하는 것과 공정하게 대하는 건 다른 문제니까요.",
+        "de": "Stimmt. Alle gleich zu behandeln heißt ja noch nicht, alle fair zu behandeln.",
+        "en": "True. Treating everyone the same isn't the same as treating everyone fairly."
       }
     },
     {
@@ -7307,9 +7307,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "비교가 정확하다면 숫자의 크기를 이해하는 데 도움이 되겠네요.",
-        "de": "Ein genauer Vergleich kann helfen, die Größenordnung der Zahl zu verstehen.",
-        "en": "If the comparison is accurate, it could help people understand the scale."
+        "ko": "예를 들면 ‘가능은 하지만 백 명 중 한 명꼴이에요’처럼요?",
+        "de": "Also zum Beispiel: „Es ist möglich, betrifft aber etwa einen von hundert“?",
+        "en": "So something like, “It's possible, but it affects about one in a hundred”?"
       }
     },
     {
@@ -7336,9 +7336,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그 설명이 있으면 같은 실수를 막는 조치도 설득력을 얻겠어요.",
-        "de": "Mit dieser Erklärung wirken auch die Vorbeugemaßnahmen nachvollziehbarer.",
-        "en": "That explanation would make the preventive steps more credible."
+        "ko": "결론이 그대로라면 그것도 분명히 적어 두는 게 좋겠네요.",
+        "de": "Und wenn sich an der Schlussfolgerung nichts ändert, sollten wir das auch ausdrücklich dazuschreiben.",
+        "en": "And if the conclusion stays the same, we should say that explicitly too."
       }
     },
     {
@@ -7394,9 +7394,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "성과가 보이면 참여를 이어 갈 이유도 생기겠네요.",
-        "de": "Wenn Fortschritte sichtbar werden, wäre das auch ein Grund, weiter mitzumachen.",
-        "en": "Visible progress would give people a reason to stay involved."
+        "ko": "맞아요. 끝나고 정하자고 하면 결국 아무도 안 맡더라고요.",
+        "de": "Stimmt. Wenn man sagt, wir klären das hinterher, kümmert sich am Ende keiner.",
+        "en": "True. If you say you'll sort it out afterward, nobody ends up taking it on."
       }
     },
     {
@@ -7568,9 +7568,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그 목적이 보이면 추상적인 구호에 그치지 않겠네요.",
-        "de": "Dann bleiben die Prinzipien nicht bloß abstrakte Parolen.",
-        "en": "That would keep the principles from becoming abstract slogans."
+        "ko": "그렇네요. 서둘러 합의하면 나중에 각자 다르게 해석할 수도 있고요.",
+        "de": "Stimmt. Eine schnelle Einigung legt hinterher womöglich jeder anders aus.",
+        "en": "Right. And with a rushed agreement, everyone might read it differently later."
       }
     },
     {
@@ -7597,9 +7597,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그 표현을 보면 기사마다 만든 해석의 틀이 드러나겠네요.",
-        "de": "Daran wird der jeweilige Deutungsrahmen der Artikel sichtbar.",
-        "en": "That wording could reveal the frame each article constructs."
+        "ko": "맞아요. 사실은 같아도 무엇을 앞에 두느냐에 따라 이야기가 완전히 달라지죠.",
+        "de": "Stimmt. Selbst bei denselben Fakten wird es eine ganz andere Geschichte, je nachdem, was vorne steht.",
+        "en": "Right. Even with the same facts, it becomes a different story depending on what comes first."
       }
     },
     {
@@ -7655,9 +7655,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "반례까지 보면 더 설득력 있는 해석을 가릴 수 있겠네요.",
-        "de": "Gegenbeispiele helfen, die überzeugendere Lesart zu erkennen.",
-        "en": "Considering counterexamples could help us identify the stronger reading."
+        "ko": "그럼 결국 해석의 자유에도 본문이라는 울타리가 있는 셈이네요.",
+        "de": "Dann hat die Deutungsfreiheit am Ende doch einen Rahmen: den Text selbst.",
+        "en": "So in the end, even interpretive freedom has a fence around it: the text itself."
       }
     },
     {
@@ -7684,9 +7684,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "권한까지 보면 글로 드러나지 않은 불균형도 보이겠네요.",
-        "de": "Der Blick auf die Zuständigkeit zeigt auch Ungleichheiten, die nicht im Text stehen.",
-        "en": "Examining authority may reveal imbalances that the written rule does not show."
+        "ko": "맞아요. 글로는 공정해 보여도 실제로는 한쪽에만 불리하게 작동할 수 있으니까요.",
+        "de": "Genau. Auf dem Papier kann etwas fair aussehen und in der Praxis trotzdem nur eine Seite benachteiligen.",
+        "en": "Exactly. Something can look fair on paper and still work against one side in practice."
       }
     },
     {
@@ -7800,9 +7800,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "여러 통로가 있으면 침묵에 의미를 억지로 붙이지 않아도 되겠네요.",
-        "de": "Mit mehreren Wegen müssen wir dem Schweigen keine Bedeutung aufzwingen.",
-        "en": "With multiple channels, we would not need to force meaning onto silence."
+        "ko": "그렇네요. 직급 차이가 있으면 반대 의견을 말하기가 더 어렵기도 하고요.",
+        "de": "Stimmt. Bei Hierarchieunterschieden fällt es ohnehin schwerer, zu widersprechen.",
+        "en": "True. And when there's a difference in rank, it's even harder to disagree."
       }
     },
     {
@@ -7887,9 +7887,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "사람의 검토가 보장돼야 이의 제기가 형식에 그치지 않겠네요.",
-        "de": "Erst eine garantierte menschliche Prüfung macht den Einspruch mehr als bloße Formsache.",
-        "en": "So human review needs to be guaranteed if the appeal is to be more than a formality."
+        "ko": "특히 처리 기한이 없으면 신청한 사람은 하염없이 기다리게 되겠네요.",
+        "de": "Gerade ohne Bearbeitungsfrist hängen Antragstellende sonst endlos in der Luft.",
+        "en": "Without a processing deadline in particular, applicants would just be left waiting indefinitely."
       }
     },
     {
@@ -7916,9 +7916,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "개입 기준이 있으면 자동화를 믿거나 거부하는 문제로만 보지 않겠네요.",
-        "de": "Mit Interventionskriterien geht es nicht mehr nur um blindes Vertrauen oder Ablehnung.",
-        "en": "With intervention criteria, this becomes more than a choice between blind trust and rejection."
+        "ko": "맞아요. 틀릴 때도 빨리 틀리니까 오히려 피해가 금방 커질 수 있죠.",
+        "de": "Genau. Wenn es falsch liegt, dann eben auch schnell, und der Schaden kann sich rasch ausweiten.",
+        "en": "Right. When it's wrong, it's wrong fast, so the damage can spread quickly."
       }
     },
     {
@@ -7945,9 +7945,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "선택권이 있어야 안전이라는 목적이 무제한 감시로 번지지 않겠네요.",
-        "de": "Wahlmöglichkeiten verhindern, dass Sicherheit zur unbegrenzten Überwachung wird.",
-        "en": "Choice would keep a safety goal from expanding into unlimited surveillance."
+        "ko": "특히 ‘필요가 끝나는 시점’을 누가 정하는지가 핵심이겠네요.",
+        "de": "Entscheidend ist dann wohl, wer festlegt, wann der Bedarf endet.",
+        "en": "The key question, then, is who decides when the need has ended."
       }
     },
     {
@@ -8526,9 +8526,9 @@
         }
       ],
       "followUp": {
-        "ko": "송편이랑 전이 많이 나오는군요.",
-        "de": "Also gibt es viel Songpyeon und Jeon.",
-        "en": "So there will be plenty of songpyeon and jeon.",
+        "ko": "와, 저도 송편 같이 만들고 싶어요.",
+        "de": "Oh, beim Songpyeon würde ich gern mithelfen.",
+        "en": "Oh, I'd love to help make the songpyeon.",
         "turnKind": "reaction"
       }
     },
@@ -8707,9 +8707,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "아, 그렇군요.",
-        "de": "Ach so.",
-        "en": "Ah, I see."
+        "ko": "아, 대구요! 저도 꼭 한번 가 보고 싶어요.",
+        "de": "Oh, Daegu! Da möchte ich unbedingt mal hin.",
+        "en": "Oh, Daegu! I'd love to go there sometime."
       }
     },
     {
@@ -9067,9 +9067,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "아, 그렇군요.",
-        "de": "Ach so.",
-        "en": "Ah, I see."
+        "ko": "생각보다 금방 가네요. 중간에 휴게소에서 쉬어요?",
+        "de": "Das geht ja schneller als gedacht. Machen Sie unterwegs an einer Raststätte Pause?",
+        "en": "That's quicker than I thought. Do you stop at a rest area on the way?"
       }
     },
     {
@@ -9366,9 +9366,9 @@
         }
       ],
       "followUp": {
-        "ko": "잔을 받을 때와 마실 때가 다르군요.",
-        "de": "Das Entgegennehmen und das Trinken sind also zwei verschiedene Situationen.",
-        "en": "So receiving the glass and drinking are two different situations.",
+        "ko": "아, 그건 처음 알았어요. 오늘 저녁에 한번 해 볼게요.",
+        "de": "Oh, das wusste ich noch nicht. Das probiere ich heute Abend gleich mal aus.",
+        "en": "Oh, I didn't know that. I'll try it tonight.",
         "turnKind": "reaction"
       }
     },
@@ -11249,9 +11249,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "세대 이름보다 실제 우선순위를 듣는 게 낫겠어요.",
-        "de": "Besser als ein Generationsetikett sind die tatsächlichen Prioritäten.",
-        "en": "It is better to hear actual priorities than rely on a generation label."
+        "ko": "맞아요. 저도 면접 때 재택이 되는지부터 물어봤어요.",
+        "de": "Stimmt. Ich habe im Vorstellungsgespräch auch als Erstes gefragt, ob Homeoffice möglich ist.",
+        "en": "True. In my interview, the first thing I asked was whether remote work was an option."
       },
       "id": "smalltalk_b2_0104",
       "level": "b2"
@@ -11396,9 +11396,9 @@
         }
       ],
       "followUp": {
-        "ko": "그 지표들과 계약 시점별 차이를 함께 봐야 지원이 필요한 대상을 찾겠네요.",
-        "de": "Wir müssen diese Kennzahlen und die Unterschiede nach Vertragsbeginn gemeinsam betrachten, um den Unterstützungsbedarf zu erkennen.",
-        "en": "We need to consider those indicators alongside differences by lease date to identify who needs support.",
+        "ko": "그럼 발표에서 ‘안정적’이라고 단정하기는 어렵겠네요.",
+        "de": "Dann können wir in der Präsentation nicht pauschal von „stabil“ sprechen.",
+        "en": "Then we can't flatly call it “stable” in the presentation.",
         "turnKind": "reaction"
       },
       "id": "smalltalk_c1_0033",
@@ -11426,9 +11426,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그 숫자가 있어야 사각지대를 줄일 수 있겠네요.",
-        "de": "Diese Zahl ist nötig, um Lücken zu verkleinern.",
-        "en": "We need that number to reduce gaps."
+        "ko": "맞아요. 서류만 열 장이 넘으면 시작도 안 하는 사람이 많을 거예요.",
+        "de": "Genau. Wenn allein der Antrag zehn Seiten hat, fangen viele gar nicht erst an.",
+        "en": "Exactly. If the application alone runs over ten pages, a lot of people won't even start."
       },
       "id": "smalltalk_c1_0034",
       "level": "c1"
@@ -11455,9 +11455,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그 자료가 있어야 효율과 공정성을 나눠 볼 수 있겠네요.",
-        "de": "Erst damit lassen sich Effizienz und Fairness getrennt beurteilen.",
-        "en": "We need that data to assess efficiency and fairness separately."
+        "ko": "그럼 표본이 쌓일 때까지는 사람이 결과를 한 번 더 보는 게 안전하겠네요.",
+        "de": "Dann wäre es sicherer, die Ergebnisse noch einmal von Menschen prüfen zu lassen, bis genug Daten da sind.",
+        "en": "Then it'd be safer to have a person double-check the results until there's enough data."
       },
       "id": "smalltalk_c1_0035",
       "level": "c1"
@@ -15312,9 +15312,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "그래도 손을 흔들어 주니까 귀엽다.",
-        "de": "Aber wie die Figur uns zuwinkt, ist trotzdem süß.",
-        "en": "Still, it's cute how the character is waving at us."
+        "ko": "그러게. 그래도 손 흔들어 주는 거 진짜 귀엽다.",
+        "de": "Echt. Aber wie die Figur uns zuwinkt, ist trotzdem total süß.",
+        "en": "I know. Still, the way the character waves at us is so cute."
       }
     },
     {
@@ -15437,9 +15437,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "생각보다 오래 안 기다렸네.",
-        "de": "Wir haben gar nicht so lange gewartet wie gedacht.",
-        "en": "We didn't wait as long as I expected."
+        "ko": "그러게, 생각보다 오래 안 기다렸네.",
+        "de": "Stimmt, wir mussten gar nicht so lange warten wie gedacht.",
+        "en": "Yeah, we didn't wait nearly as long as I expected."
       }
     },
     {
@@ -15485,9 +15485,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "주말에 왔으면 정말 장난 아니었겠다.",
-        "de": "Wenn wir am Wochenende gekommen wären, wäre es bestimmt extrem voll gewesen.",
-        "en": "If we'd come on the weekend, it would've been wild."
+        "ko": "그니까. 주말에 왔으면 진짜 장난 아니었겠다.",
+        "de": "Eben. Am Wochenende wäre es hier echt der Wahnsinn gewesen.",
+        "en": "Right? If we'd come on the weekend, it would've been insane."
       }
     },
     {
@@ -15677,9 +15677,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "무섭기는 했는데 또 타고 싶다.",
-        "de": "Es war zwar gruselig, aber ich möchte trotzdem noch einmal fahren.",
-        "en": "It was scary, but I still want to ride it again."
+        "ko": "진짜. 무섭긴 했는데 또 타고 싶어.",
+        "de": "Echt. Es war zwar gruselig, aber ich will gleich noch mal.",
+        "en": "Seriously. It was scary, but I want to go again."
       }
     },
     {
@@ -16043,9 +16043,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "결국 네 목적은 츄러스였구나.",
-        "de": "Am Ende geht es dir also doch nur um die Churros.",
-        "en": "So the churros were your real goal all along."
+        "ko": "아니 근데, 결국 네 목적은 츄러스였구나.",
+        "de": "Moment mal, dann ging es dir also die ganze Zeit um die Churros.",
+        "en": "Wait, so it was about the churros all along."
       }
     },
     {
