@@ -301,7 +301,7 @@
 | ✅ match | 하고 | A1/B2 | grammar_a1_with_connector | A1 |
 | ❌ missing | 있다/없다 | — |  |  |
 | ✅ match | -아요/어요 | A1 | grammar_a1_polite_present | A1 |
-| ✅ match | 안 | — | grammar_a1_cannot_short, grammar_a1_duration_span, grammar_a1_long_negation, grammar_a1_short_negation … | A1/A2/B1/C1/C2 |
+| ✅ match | 안 | — | grammar_a1_cannot_short, grammar_a1_duration_span, grammar_a1_long_negation, grammar_a1_short_negation … | A1/A2/C1/C2 |
 | ✅ match | 못 | — | grammar_a1_cannot_short, grammar_a2_inability | A1 |
 | ✅ match | -았/었어요 | A1 | grammar_a1_polite_past, grammar_b2_counterfactual_past | A1/B2 |
 | 🟡 level_mismatch | -(으)ㄹ 거예요 | — | grammar_a2_future_intention | A2 |
@@ -888,7 +888,7 @@
 
 | 상태 | 담화 특징 | 앱 id | 앱 레벨 |
 |---|---|---|---|
-| ✅ covered | 명사화(정부가 지원을 확대했다 → 정부의 지원 확대) | grammar_a2_nominalizer_eum, grammar_a2_purpose, grammar_a2_reason_because, grammar_a2_written_directive … | A1/A2/B1/B2/C1/C2 |
+| ✅ covered | 명사화(정부가 지원을 확대했다 → 정부의 지원 확대) | grammar_a2_nominalizer_eum, grammar_a2_purpose, grammar_a2_reason_because, grammar_b1_before … | A1/A2/B1/B2/C1/C2 |
 | ❌ missing | 객관화(-는 것으로 나타나다/-는 것으로 보아) |  |  |
 | ✅ covered | hedging(타당성이 다소 부족한 것으로 보인다/-을 수도 있다/단정하기 어렵다) | grammar_c1_difficult_to_conclude_batch20, grammar_c1_room_for | C1 |
 | ✅ covered | 격식 연결(-기에 앞서/-고자/-(으)며/-(으)므로/-는 데 비해) | grammar_b2_compared_with, grammar_b2_formal_intention, grammar_b2_formal_reason | B2 |

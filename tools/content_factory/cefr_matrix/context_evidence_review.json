@@ -5695,21 +5695,6 @@
       }
     },
     {
-      "phaseId": "KP19",
-      "grammarKey": "G5:-기에 앞서(서)",
-      "sourcePath": "assets/data/media_phrases.json",
-      "recordId": "media_097",
-      "jsonPointer": "/phrases/96/korean",
-      "sourceLevel": "C1",
-      "quote": "제도를 바꾸기 전에 지원자와 채용 담당자를 모두 이해관계자로 불러야 합니다.",
-      "contextSha256": "fec51ad2489b6f52f54e712e4e273bedc294ab5c0f7daeab49de59079aeba645",
-      "decision": "rejected",
-      "mode": "R",
-      "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
-      "rationaleKo": "원문은 기 전에이며 기에 앞서의 정확한 형태 용례가 아니다. 유사한 선행 관계만으로 해당 형태를 충족시키지 않는다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
-    },
-    {
       "phaseId": "KP21",
       "grammarKey": "G5:-느니1",
       "sourcePath": "assets/data/scenarios_c1.json",
@@ -9199,6 +9184,28 @@
       "reviewStatus": "UNVERIFIED_REVIEW_REQUIRED",
       "humanApprovalClaim": false,
       "invalidatedBySourceGitCommit": "60a4798a"
+    },
+    {
+      "review": {
+        "phaseId": "KP19",
+        "grammarKey": "G5:-기에 앞서(서)",
+        "sourcePath": "assets/data/media_phrases.json",
+        "recordId": "media_097",
+        "jsonPointer": "/phrases/96/korean",
+        "sourceLevel": "C1",
+        "quote": "제도를 바꾸기 전에 지원자와 채용 담당자를 모두 이해관계자로 불러야 합니다.",
+        "contextSha256": "fec51ad2489b6f52f54e712e4e273bedc294ab5c0f7daeab49de59079aeba645",
+        "decision": "rejected",
+        "mode": "R",
+        "status": "MODEL_QA_PASS",
+        "reviewer": "Astra",
+        "rationaleKo": "원문은 기 전에이며 기에 앞서의 정확한 형태 용례가 아니다. 유사한 선행 관계만으로 해당 형태를 충족시키지 않는다. 기존 대화·미디어의 해당 수용 요구를 검수한 것이며 산출 평가나 자유 숙달을 인정한 것이 아니다."
+      },
+      "reviewSha256": "676a2b0f18a7029dc0992b798665f47e27ea3aa9610fb08d9d8c47abdc21c5d9",
+      "reason": "quote_absent",
+      "reviewStatus": "UNVERIFIED_REVIEW_REQUIRED",
+      "humanApprovalClaim": false,
+      "invalidatedBySourceGitCommit": "838fecc7"
     }
   ]
 }
