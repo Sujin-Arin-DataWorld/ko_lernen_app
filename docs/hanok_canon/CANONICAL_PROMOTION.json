@@ -117,7 +117,9 @@
   "sarangStages": {
     "count": 16,
     "frames": "sarangchae.blend / estate.blend 프레임 1~16",
-    "images": "review/sarang_stage/01.webp ~ 16.webp"
+    "images": "review/sarang_stage/01.webp ~ 16.webp",
+    "displayUse": "appearance-reference-only",
+    "appStageScenes": "ruin/REGISTRATION.json"
   },
   "planting": {
     "source": "일두고택 식재현황도와 식재 목록 (canon-inputs)",
