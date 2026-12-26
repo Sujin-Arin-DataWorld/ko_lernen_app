@@ -38,11 +38,11 @@
           }
         },
         {
-          "korean": "사진 찍는 사람들만 생각하고 이동 공간을 놓쳤네요.",
+          "korean": "사진 찍는 분들만 생각하고, 지나다니는 길은 미처 못 챙겼네요. 죄송합니다.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Wir haben nur an die Menschen beim Fotografieren gedacht und den Bewegungsraum übersehen.",
-            "en": "We focused only on the people taking photos and overlooked the space others need to move."
+            "de": "Wir haben nur an die Leute beim Fotografieren gedacht und den Durchgang übersehen. Das tut mir leid.",
+            "en": "We only thought about people taking photos and didn't think about the walkway. I'm sorry."
           }
         },
         {
@@ -54,19 +54,19 @@
           }
         },
         {
-          "korean": "포토존을 유지하되 경사로 앞은 비워야 해요.",
+          "korean": "포토존은 살리고, 경사로 앞은 꼭 비워 둘게요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Wir behalten den Fotopunkt, müssen aber den Bereich vor der Rampe freihalten.",
-            "en": "We can keep the photo spot, but the area in front of the ramp must stay clear."
+            "de": "Den Fotopunkt behalten wir, aber der Bereich vor der Rampe bleibt auf jeden Fall frei.",
+            "en": "We'll keep the photo spot, but we'll make sure the area in front of the ramp stays clear."
           }
         },
         {
-          "korean": "옆 벽으로 옮기고 대기 줄 표지도 새로 두겠습니다.",
+          "korean": "옆 벽 쪽으로 옮기고, 줄 서는 곳도 따로 표시하겠습니다.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Wir versetzen ihn an die Seitenwand und stellen ein neues Schild für die Warteschlange auf.",
-            "en": "We'll move it to the side wall and add a new sign for the queue."
+            "de": "Wir stellen ihn an die Seitenwand und markieren extra, wo man sich anstellt.",
+            "en": "We'll move it to the side wall and mark a separate spot for the queue."
           }
         },
         {
@@ -106,9 +106,9 @@
         },
         {
           "speaker": "user",
-          "ko": "사진 찍는 사람들만 생각하고 이동 공간을 놓쳤네요.",
-          "de": "Wir haben nur an die Menschen beim Fotografieren gedacht und den Bewegungsraum übersehen.",
-          "en": "We focused only on the people taking photos and overlooked the space others need to move."
+          "ko": "사진 찍는 분들만 생각하고, 지나다니는 길은 미처 못 챙겼네요. 죄송합니다.",
+          "de": "Wir haben nur an die Leute beim Fotografieren gedacht und den Durchgang übersehen. Das tut mir leid.",
+          "en": "We only thought about people taking photos and didn't think about the walkway. I'm sorry."
         },
         {
           "speaker": "resident",
@@ -118,15 +118,15 @@
         },
         {
           "speaker": "user",
-          "ko": "포토존을 유지하되 경사로 앞은 비워야 해요.",
-          "de": "Wir behalten den Fotopunkt, müssen aber den Bereich vor der Rampe freihalten.",
-          "en": "We can keep the photo spot, but the area in front of the ramp must stay clear."
+          "ko": "포토존은 살리고, 경사로 앞은 꼭 비워 둘게요.",
+          "de": "Den Fotopunkt behalten wir, aber der Bereich vor der Rampe bleibt auf jeden Fall frei.",
+          "en": "We'll keep the photo spot, but we'll make sure the area in front of the ramp stays clear."
         },
         {
           "speaker": "user",
-          "ko": "옆 벽으로 옮기고 대기 줄 표지도 새로 두겠습니다.",
-          "de": "Wir versetzen ihn an die Seitenwand und stellen ein neues Schild für die Warteschlange auf.",
-          "en": "We'll move it to the side wall and add a new sign for the queue."
+          "ko": "옆 벽 쪽으로 옮기고, 줄 서는 곳도 따로 표시하겠습니다.",
+          "de": "Wir stellen ihn an die Seitenwand und markieren extra, wo man sich anstellt.",
+          "en": "We'll move it to the side wall and mark a separate spot for the queue."
         },
         {
           "speaker": "resident",
@@ -147,16 +147,16 @@
                 "en": "The line for the photo spot reaches the ramp, and I can't get through."
               },
               {
-                "de": "Wir haben nur an die Menschen beim Fotografieren gedacht und den Bewegungsraum übersehen.",
-                "en": "We focused only on the people taking photos and overlooked the space others need to move."
+                "de": "Wir haben nur an die Leute beim Fotografieren gedacht und den Durchgang übersehen. Das tut mir leid.",
+                "en": "We only thought about people taking photos and didn't think about the walkway. I'm sorry."
               },
               {
                 "de": "Ich verlange nicht, den Fotopunkt abzubauen. Der Zugang muss nur frei bleiben.",
                 "en": "I'm not asking you to remove the photo spot. Just keep the entrance clear."
               },
               {
-                "de": "Wir behalten den Fotopunkt, müssen aber den Bereich vor der Rampe freihalten.",
-                "en": "We can keep the photo spot, but the area in front of the ramp must stay clear."
+                "de": "Den Fotopunkt behalten wir, aber der Bereich vor der Rampe bleibt auf jeden Fall frei.",
+                "en": "We'll keep the photo spot, but we'll make sure the area in front of the ramp stays clear."
               }
             ],
             "correctIndex": 0
@@ -166,11 +166,11 @@
           "id": "quest_accessible_festival_route_02",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Wir haben nur an die Menschen beim Fotografieren gedacht und den Bewegungsraum übersehen.",
-            "promptEn": "We focused only on the people taking photos and overlooked the space others need to move.",
+            "promptDe": "Wir haben nur an die Leute beim Fotografieren gedacht und den Durchgang übersehen. Das tut mir leid.",
+            "promptEn": "We only thought about people taking photos and didn't think about the walkway. I'm sorry.",
             "options": [
               {
-                "ko": "사진 찍는 사람들만 생각하고 이동 공간을 놓쳤네요."
+                "ko": "사진 찍는 분들만 생각하고, 지나다니는 길은 미처 못 챙겼네요. 죄송합니다."
               },
               {
                 "ko": "포토존 줄이 경사로 앞까지 이어져서 지나갈 수가 없어요."
@@ -179,7 +179,7 @@
                 "ko": "포토존을 없애 달라는 건 아니에요. 입구만 비워 주세요."
               },
               {
-                "ko": "포토존을 유지하되 경사로 앞은 비워야 해요."
+                "ko": "포토존은 살리고, 경사로 앞은 꼭 비워 둘게요."
               }
             ],
             "correctIndex": 0
@@ -192,13 +192,13 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "옆 벽으로 옮기고 대기 줄 표지도 새로 두겠습니다.",
-            "audioKo": "옆 벽으로 옮기고 대기 줄 표지도 새로 두겠습니다.",
-            "promptDe": "Wir versetzen ihn an die Seitenwand und stellen ein neues Schild für die Warteschlange auf.",
-            "promptEn": "We'll move it to the side wall and add a new sign for the queue.",
+            "targetKo": "옆 벽 쪽으로 옮기고, 줄 서는 곳도 따로 표시하겠습니다.",
+            "audioKo": "옆 벽 쪽으로 옮기고, 줄 서는 곳도 따로 표시하겠습니다.",
+            "promptDe": "Wir stellen ihn an die Seitenwand und markieren extra, wo man sich anstellt.",
+            "promptEn": "We'll move it to the side wall and mark a separate spot for the queue.",
             "distractors": [
               "포토존 줄이 경사로 앞까지 이어져서 지나갈 수가 없어요.",
-              "사진 찍는 사람들만 생각하고 이동 공간을 놓쳤네요.",
+              "사진 찍는 분들만 생각하고, 지나다니는 길은 미처 못 챙겼네요. 죄송합니다.",
               "포토존을 없애 달라는 건 아니에요. 입구만 비워 주세요."
             ],
             "matchRecordingOrder": true
@@ -245,35 +245,35 @@
           }
         },
         {
-          "korean": "AI로 만든 이미지라는 점은 먼저 알려야 하지 않을까요?",
+          "korean": "그래도 AI로 만든 이미지라는 건 미리 말씀드려야 하지 않을까요?",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Sollten wir nicht zuerst darauf hinweisen, dass das Bild mit KI erstellt wurde?",
-            "en": "Shouldn't we disclose that the image was made with AI first?"
+            "de": "Sollten wir nicht trotzdem vorher sagen, dass das Bild mit KI erstellt wurde?",
+            "en": "Shouldn't we still tell them up front that the image was made with AI?"
           }
         },
         {
-          "korean": "임시 시안과 최종 사용은 구분할 필요가 있어요.",
+          "korean": "시안이랑 최종본은 나눠서 생각해야 할 것 같아요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Wir sollten zwischen einem vorläufigen Entwurf und der endgültigen Nutzung unterscheiden.",
-            "en": "We need to distinguish between a temporary draft and final use."
+            "de": "Ich glaube, wir sollten Entwurf und finale Version getrennt betrachten.",
+            "en": "I think we should think about the draft and the final version separately."
           }
         },
         {
-          "korean": "시안에는 표시하고 최종본은 조건을 확인하자는 뜻인가요?",
+          "korean": "그럼 시안에는 AI라고 표시하고, 최종본은 사용 조건을 확인하자는 거죠?",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Also kennzeichnen wir den Entwurf und prüfen vor der finalen Nutzung die Bedingungen?",
-            "en": "So we label the draft and check the terms before final use?"
+            "de": "Also kennzeichnen wir den Entwurf als KI und prüfen für die finale Version die Nutzungsbedingungen?",
+            "en": "So we label the draft as AI and check the usage terms for the final version?"
           }
         },
         {
-          "korean": "네. 나중에 알리는 대신 지금 선택할 수 있게 해야 해요.",
+          "korean": "네. 나중에 알게 되는 것보다, 지금 알려 드리고 클라이언트가 선택하게 하는 게 맞아요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Ja. Statt es später mitzuteilen, sollten wir jetzt eine echte Entscheidung ermöglichen.",
-            "en": "Yes. Instead of disclosing it later, we should let them decide now."
+            "de": "Ja. Besser wir sagen es jetzt und lassen die Kundschaft entscheiden, als dass sie es später herausfindet.",
+            "en": "Yes. Rather than have them find out later, we should tell them now and let the client decide."
           }
         },
         {
@@ -313,27 +313,27 @@
         },
         {
           "speaker": "user",
-          "ko": "AI로 만든 이미지라는 점은 먼저 알려야 하지 않을까요?",
-          "de": "Sollten wir nicht zuerst darauf hinweisen, dass das Bild mit KI erstellt wurde?",
-          "en": "Shouldn't we disclose that the image was made with AI first?"
+          "ko": "그래도 AI로 만든 이미지라는 건 미리 말씀드려야 하지 않을까요?",
+          "de": "Sollten wir nicht trotzdem vorher sagen, dass das Bild mit KI erstellt wurde?",
+          "en": "Shouldn't we still tell them up front that the image was made with AI?"
         },
         {
           "speaker": "sujin",
-          "ko": "임시 시안과 최종 사용은 구분할 필요가 있어요.",
-          "de": "Wir sollten zwischen einem vorläufigen Entwurf und der endgültigen Nutzung unterscheiden.",
-          "en": "We need to distinguish between a temporary draft and final use."
+          "ko": "시안이랑 최종본은 나눠서 생각해야 할 것 같아요.",
+          "de": "Ich glaube, wir sollten Entwurf und finale Version getrennt betrachten.",
+          "en": "I think we should think about the draft and the final version separately."
         },
         {
           "speaker": "coworker",
-          "ko": "시안에는 표시하고 최종본은 조건을 확인하자는 뜻인가요?",
-          "de": "Also kennzeichnen wir den Entwurf und prüfen vor der finalen Nutzung die Bedingungen?",
-          "en": "So we label the draft and check the terms before final use?"
+          "ko": "그럼 시안에는 AI라고 표시하고, 최종본은 사용 조건을 확인하자는 거죠?",
+          "de": "Also kennzeichnen wir den Entwurf als KI und prüfen für die finale Version die Nutzungsbedingungen?",
+          "en": "So we label the draft as AI and check the usage terms for the final version?"
         },
         {
           "speaker": "user",
-          "ko": "네. 나중에 알리는 대신 지금 선택할 수 있게 해야 해요.",
-          "de": "Ja. Statt es später mitzuteilen, sollten wir jetzt eine echte Entscheidung ermöglichen.",
-          "en": "Yes. Instead of disclosing it later, we should let them decide now."
+          "ko": "네. 나중에 알게 되는 것보다, 지금 알려 드리고 클라이언트가 선택하게 하는 게 맞아요.",
+          "de": "Ja. Besser wir sagen es jetzt und lassen die Kundschaft entscheiden, als dass sie es später herausfindet.",
+          "en": "Yes. Rather than have them find out later, we should tell them now and let the client decide."
         },
         {
           "speaker": "sujin",
@@ -354,16 +354,16 @@
                 "en": "The background is only for the draft. Do we really need to mention it?"
               },
               {
-                "de": "Sollten wir nicht zuerst darauf hinweisen, dass das Bild mit KI erstellt wurde?",
-                "en": "Shouldn't we disclose that the image was made with AI first?"
+                "de": "Sollten wir nicht trotzdem vorher sagen, dass das Bild mit KI erstellt wurde?",
+                "en": "Shouldn't we still tell them up front that the image was made with AI?"
               },
               {
-                "de": "Wir sollten zwischen einem vorläufigen Entwurf und der endgültigen Nutzung unterscheiden.",
-                "en": "We need to distinguish between a temporary draft and final use."
+                "de": "Ich glaube, wir sollten Entwurf und finale Version getrennt betrachten.",
+                "en": "I think we should think about the draft and the final version separately."
               },
               {
-                "de": "Also kennzeichnen wir den Entwurf und prüfen vor der finalen Nutzung die Bedingungen?",
-                "en": "So we label the draft and check the terms before final use?"
+                "de": "Also kennzeichnen wir den Entwurf als KI und prüfen für die finale Version die Nutzungsbedingungen?",
+                "en": "So we label the draft as AI and check the usage terms for the final version?"
               }
             ],
             "correctIndex": 0
@@ -373,20 +373,20 @@
           "id": "quest_ai_image_disclosure_02",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Sollten wir nicht zuerst darauf hinweisen, dass das Bild mit KI erstellt wurde?",
-            "promptEn": "Shouldn't we disclose that the image was made with AI first?",
+            "promptDe": "Sollten wir nicht trotzdem vorher sagen, dass das Bild mit KI erstellt wurde?",
+            "promptEn": "Shouldn't we still tell them up front that the image was made with AI?",
             "options": [
               {
-                "ko": "AI로 만든 이미지라는 점은 먼저 알려야 하지 않을까요?"
+                "ko": "그래도 AI로 만든 이미지라는 건 미리 말씀드려야 하지 않을까요?"
               },
               {
                 "ko": "이 배경은 시안용이니까 굳이 설명하지 않아도 되지 않을까요?"
               },
               {
-                "ko": "임시 시안과 최종 사용은 구분할 필요가 있어요."
+                "ko": "시안이랑 최종본은 나눠서 생각해야 할 것 같아요."
               },
               {
-                "ko": "시안에는 표시하고 최종본은 조건을 확인하자는 뜻인가요?"
+                "ko": "그럼 시안에는 AI라고 표시하고, 최종본은 사용 조건을 확인하자는 거죠?"
               }
             ],
             "correctIndex": 0
@@ -399,14 +399,14 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "네. 나중에 알리는 대신 지금 선택할 수 있게 해야 해요.",
-            "audioKo": "네. 나중에 알리는 대신 지금 선택할 수 있게 해야 해요.",
-            "promptDe": "Ja. Statt es später mitzuteilen, sollten wir jetzt eine echte Entscheidung ermöglichen.",
-            "promptEn": "Yes. Instead of disclosing it later, we should let them decide now.",
+            "targetKo": "네. 나중에 알게 되는 것보다, 지금 알려 드리고 클라이언트가 선택하게 하는 게 맞아요.",
+            "audioKo": "네. 나중에 알게 되는 것보다, 지금 알려 드리고 클라이언트가 선택하게 하는 게 맞아요.",
+            "promptDe": "Ja. Besser wir sagen es jetzt und lassen die Kundschaft entscheiden, als dass sie es später herausfindet.",
+            "promptEn": "Yes. Rather than have them find out later, we should tell them now and let the client decide.",
             "distractors": [
               "이 배경은 시안용이니까 굳이 설명하지 않아도 되지 않을까요?",
-              "AI로 만든 이미지라는 점은 먼저 알려야 하지 않을까요?",
-              "임시 시안과 최종 사용은 구분할 필요가 있어요."
+              "그래도 AI로 만든 이미지라는 건 미리 말씀드려야 하지 않을까요?",
+              "시안이랑 최종본은 나눠서 생각해야 할 것 같아요."
             ],
             "matchRecordingOrder": true
           }
@@ -443,11 +443,11 @@
       "backdrop": "office",
       "vocab": [
         {
-          "korean": "마야가 개인 계정에 올리는 후기처럼 현장감 있게 쓰면 어떨까요?",
+          "korean": "마야 씨가 개인 계정에 올리는 후기처럼 현장감 있게 써 보면 어때요?",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Wie wäre es mit einem lebendigen Ton, ähnlich wie in Mayas Beiträgen auf ihrem privaten Account?",
-            "en": "What if we make it feel immediate, like the posts Maya shares on her personal account?"
+            "de": "Wie wäre es, wenn wir so lebendig schreiben wie Sie in Ihren Beiträgen auf Ihrem privaten Account?",
+            "en": "What if we write it with the same on-the-spot feel as the posts you share on your personal account?"
           }
         },
         {
@@ -467,11 +467,11 @@
           }
         },
         {
-          "korean": "후기 형식은 유지하되 단정적인 평가는 한 번 확인받는 게 좋겠어요.",
+          "korean": "후기 느낌은 살리고, 단정적으로 평가하는 문장만 한 번 확인받으면 좋겠어요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Wir behalten den persönlichen Stil bei, prüfen aber pauschale Bewertungen vorher.",
-            "en": "Let's keep the personal format but review any broad judgments first."
+            "de": "Der persönliche Ton kann bleiben, aber Sätze mit pauschalen Urteilen sollten wir vorher absegnen lassen.",
+            "en": "Let's keep the personal feel and just get the sentences with sweeping judgments checked first."
           }
         },
         {
@@ -513,9 +513,9 @@
       "dialog": [
         {
           "speaker": "andrea",
-          "ko": "마야가 개인 계정에 올리는 후기처럼 현장감 있게 쓰면 어떨까요?",
-          "de": "Wie wäre es mit einem lebendigen Ton, ähnlich wie in Mayas Beiträgen auf ihrem privaten Account?",
-          "en": "What if we make it feel immediate, like the posts Maya shares on her personal account?"
+          "ko": "마야 씨가 개인 계정에 올리는 후기처럼 현장감 있게 써 보면 어때요?",
+          "de": "Wie wäre es, wenn wir so lebendig schreiben wie Sie in Ihren Beiträgen auf Ihrem privaten Account?",
+          "en": "What if we write it with the same on-the-spot feel as the posts you share on your personal account?"
         },
         {
           "speaker": "user",
@@ -531,9 +531,9 @@
         },
         {
           "speaker": "user",
-          "ko": "후기 형식은 유지하되 단정적인 평가는 한 번 확인받는 게 좋겠어요.",
-          "de": "Wir behalten den persönlichen Stil bei, prüfen aber pauschale Bewertungen vorher.",
-          "en": "Let's keep the personal format but review any broad judgments first."
+          "ko": "후기 느낌은 살리고, 단정적으로 평가하는 문장만 한 번 확인받으면 좋겠어요.",
+          "de": "Der persönliche Ton kann bleiben, aber Sätze mit pauschalen Urteilen sollten wir vorher absegnen lassen.",
+          "en": "Let's keep the personal feel and just get the sentences with sweeping judgments checked first."
         },
         {
           "speaker": "andrea",
@@ -553,11 +553,11 @@
           "id": "quest_brand_private_account_boundary_01",
           "type": "hoerverstehen",
           "data": {
-            "audioKo": "마야가 개인 계정에 올리는 후기처럼 현장감 있게 쓰면 어떨까요?",
+            "audioKo": "마야 씨가 개인 계정에 올리는 후기처럼 현장감 있게 써 보면 어때요?",
             "options": [
               {
-                "de": "Wie wäre es mit einem lebendigen Ton, ähnlich wie in Mayas Beiträgen auf ihrem privaten Account?",
-                "en": "What if we make it feel immediate, like the posts Maya shares on her personal account?"
+                "de": "Wie wäre es, wenn wir so lebendig schreiben wie Sie in Ihren Beiträgen auf Ihrem privaten Account?",
+                "en": "What if we write it with the same on-the-spot feel as the posts you share on your personal account?"
               },
               {
                 "de": "Auch wenn es persönlich klingt, kann es auf dem Firmenaccount als offizielle Position verstanden werden.",
@@ -568,8 +568,8 @@
                 "en": "That doesn't mean we have to make the post completely stiff."
               },
               {
-                "de": "Wir behalten den persönlichen Stil bei, prüfen aber pauschale Bewertungen vorher.",
-                "en": "Let's keep the personal format but review any broad judgments first."
+                "de": "Der persönliche Ton kann bleiben, aber Sätze mit pauschalen Urteilen sollten wir vorher absegnen lassen.",
+                "en": "Let's keep the personal feel and just get the sentences with sweeping judgments checked first."
               }
             ],
             "correctIndex": 0
@@ -586,13 +586,13 @@
                 "ko": "개인 의견처럼 보여도 회사 계정에 올라가면 공식 입장으로 읽힐 수 있어요."
               },
               {
-                "ko": "마야가 개인 계정에 올리는 후기처럼 현장감 있게 쓰면 어떨까요?"
+                "ko": "마야 씨가 개인 계정에 올리는 후기처럼 현장감 있게 써 보면 어때요?"
               },
               {
                 "ko": "그렇다고 후기를 전부 딱딱하게 만들 필요는 없어요."
               },
               {
-                "ko": "후기 형식은 유지하되 단정적인 평가는 한 번 확인받는 게 좋겠어요."
+                "ko": "후기 느낌은 살리고, 단정적으로 평가하는 문장만 한 번 확인받으면 좋겠어요."
               }
             ],
             "correctIndex": 0
@@ -610,7 +610,7 @@
             "promptDe": "Ja. Ich trenne außerdem persönliche Erfahrung und offizielle Information.",
             "promptEn": "Got it. I'll also keep personal experience separate from official information.",
             "distractors": [
-              "마야가 개인 계정에 올리는 후기처럼 현장감 있게 쓰면 어떨까요?",
+              "마야 씨가 개인 계정에 올리는 후기처럼 현장감 있게 써 보면 어때요?",
               "개인 의견처럼 보여도 회사 계정에 올라가면 공식 입장으로 읽힐 수 있어요.",
               "그렇다고 후기를 전부 딱딱하게 만들 필요는 없어요."
             ],
@@ -674,11 +674,11 @@
           }
         },
         {
-          "korean": "처음부터 여러 차례 열기보다 주말 하루만 시험해 볼 수 있습니다.",
+          "korean": "처음부터 여러 번 하기보다는, 주말에 하루만 먼저 해 보는 방법도 있습니다.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Statt gleich mehrere Termine anzusetzen, könnten wir es zunächst an einem Tag am Wochenende testen.",
-            "en": "Rather than schedule several events right away, we could test it on one weekend day."
+            "de": "Statt gleich mehrere Termine anzusetzen, könnten wir es zunächst an einem Tag am Wochenende ausprobieren.",
+            "en": "Rather than holding it several times right away, we could try it on one weekend day first."
           }
         },
         {
@@ -690,11 +690,11 @@
           }
         },
         {
-          "korean": "좋아요. 시험 운영 뒤 주민과 상인의 의견을 같이 확인하죠.",
+          "korean": "좋아요. 해 보고 나서 주민분들하고 상인분들 의견을 같이 들어 보죠.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Gut. Nach dem Test hören wir sowohl Anwohner als auch Geschäftsleute an.",
-            "en": "Good. After the trial, let's review feedback from residents and businesses."
+            "de": "Gut. Danach hören wir uns die Meinungen von Anwohnern und Geschäftsleuten gemeinsam an.",
+            "en": "Good. After we try it, let's hear from both residents and shop owners."
           }
         }
       ],
@@ -738,9 +738,9 @@
         },
         {
           "speaker": "official",
-          "ko": "처음부터 여러 차례 열기보다 주말 하루만 시험해 볼 수 있습니다.",
-          "de": "Statt gleich mehrere Termine anzusetzen, könnten wir es zunächst an einem Tag am Wochenende testen.",
-          "en": "Rather than schedule several events right away, we could test it on one weekend day."
+          "ko": "처음부터 여러 번 하기보다는, 주말에 하루만 먼저 해 보는 방법도 있습니다.",
+          "de": "Statt gleich mehrere Termine anzusetzen, könnten wir es zunächst an einem Tag am Wochenende ausprobieren.",
+          "en": "Rather than holding it several times right away, we could try it on one weekend day first."
         },
         {
           "speaker": "resident",
@@ -750,9 +750,9 @@
         },
         {
           "speaker": "user",
-          "ko": "좋아요. 시험 운영 뒤 주민과 상인의 의견을 같이 확인하죠.",
-          "de": "Gut. Nach dem Test hören wir sowohl Anwohner als auch Geschäftsleute an.",
-          "en": "Good. After the trial, let's review feedback from residents and businesses."
+          "ko": "좋아요. 해 보고 나서 주민분들하고 상인분들 의견을 같이 들어 보죠.",
+          "de": "Gut. Danach hören wir uns die Meinungen von Anwohnern und Geschäftsleuten gemeinsam an.",
+          "en": "Good. After we try it, let's hear from both residents and shop owners."
         }
       ],
       "quests": [
@@ -775,8 +775,8 @@
                 "en": "How about keeping the event but ending outdoor sound at nine?"
               },
               {
-                "de": "Statt gleich mehrere Termine anzusetzen, könnten wir es zunächst an einem Tag am Wochenende testen.",
-                "en": "Rather than schedule several events right away, we could test it on one weekend day."
+                "de": "Statt gleich mehrere Termine anzusetzen, könnten wir es zunächst an einem Tag am Wochenende ausprobieren.",
+                "en": "Rather than holding it several times right away, we could try it on one weekend day first."
               }
             ],
             "correctIndex": 0
@@ -799,7 +799,7 @@
                 "ko": "취지는 좋지만 영화가 끝난 뒤까지 소음이 이어질까 걱정돼요."
               },
               {
-                "ko": "처음부터 여러 차례 열기보다 주말 하루만 시험해 볼 수 있습니다."
+                "ko": "처음부터 여러 번 하기보다는, 주말에 하루만 먼저 해 보는 방법도 있습니다."
               }
             ],
             "correctIndex": 0
@@ -812,10 +812,10 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "좋아요. 시험 운영 뒤 주민과 상인의 의견을 같이 확인하죠.",
-            "audioKo": "좋아요. 시험 운영 뒤 주민과 상인의 의견을 같이 확인하죠.",
-            "promptDe": "Gut. Nach dem Test hören wir sowohl Anwohner als auch Geschäftsleute an.",
-            "promptEn": "Good. After the trial, let's review feedback from residents and businesses.",
+            "targetKo": "좋아요. 해 보고 나서 주민분들하고 상인분들 의견을 같이 들어 보죠.",
+            "audioKo": "좋아요. 해 보고 나서 주민분들하고 상인분들 의견을 같이 들어 보죠.",
+            "promptDe": "Gut. Danach hören wir uns die Meinungen von Anwohnern und Geschäftsleuten gemeinsam an.",
+            "promptEn": "Good. After we try it, let's hear from both residents and shop owners.",
             "distractors": [
               "영화제가 골목 상권에는 도움이 된다는 의견이 많습니다.",
               "취지는 좋지만 영화가 끝난 뒤까지 소음이 이어질까 걱정돼요.",
@@ -864,11 +864,11 @@
           }
         },
         {
-          "korean": "일부는 먹었기 때문에 전액 환불을 요구하는 건 아니에요.",
+          "korean": "조금은 먹어서, 전액 환불해 달라는 건 아니에요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Da wir einen Teil gegessen haben, verlange ich keine vollständige Erstattung.",
-            "en": "We ate some of it, so I'm not asking for a full refund."
+            "de": "Wir haben schon etwas davon gegessen, deshalb verlange ich keine volle Erstattung.",
+            "en": "We already ate some, so I'm not asking for a full refund."
           }
         },
         {
@@ -896,11 +896,11 @@
           }
         },
         {
-          "korean": "네, 실제로 먹지 않은 부분만 반영해 주세요.",
+          "korean": "네, 안 먹은 것만 환불해 주시면 돼요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Ja, bitte berücksichtigen Sie nur den Teil, den wir nicht gegessen haben.",
-            "en": "Yes, please reflect only the portion we didn't eat."
+            "de": "Ja, erstatten Sie mir einfach nur das, was wir nicht gegessen haben.",
+            "en": "Yes, just refund what we didn't eat."
           }
         }
       ],
@@ -932,9 +932,9 @@
         },
         {
           "speaker": "user",
-          "ko": "일부는 먹었기 때문에 전액 환불을 요구하는 건 아니에요.",
-          "de": "Da wir einen Teil gegessen haben, verlange ich keine vollständige Erstattung.",
-          "en": "We ate some of it, so I'm not asking for a full refund."
+          "ko": "조금은 먹어서, 전액 환불해 달라는 건 아니에요.",
+          "de": "Wir haben schon etwas davon gegessen, deshalb verlange ich keine volle Erstattung.",
+          "en": "We already ate some, so I'm not asking for a full refund."
         },
         {
           "speaker": "clerk",
@@ -956,9 +956,9 @@
         },
         {
           "speaker": "user",
-          "ko": "네, 실제로 먹지 않은 부분만 반영해 주세요.",
-          "de": "Ja, bitte berücksichtigen Sie nur den Teil, den wir nicht gegessen haben.",
-          "en": "Yes, please reflect only the portion we didn't eat."
+          "ko": "네, 안 먹은 것만 환불해 주시면 돼요.",
+          "de": "Ja, erstatten Sie mir einfach nur das, was wir nicht gegessen haben.",
+          "en": "Yes, just refund what we didn't eat."
         }
       ],
       "quests": [
@@ -973,8 +973,8 @@
                 "en": "We're sorry for the inconvenience. Is all of the food untouched?"
               },
               {
-                "de": "Da wir einen Teil gegessen haben, verlange ich keine vollständige Erstattung.",
-                "en": "We ate some of it, so I'm not asking for a full refund."
+                "de": "Wir haben schon etwas davon gegessen, deshalb verlange ich keine volle Erstattung.",
+                "en": "We already ate some, so I'm not asking for a full refund."
               },
               {
                 "de": "Welche Gerichte sind noch unberührt?",
@@ -992,11 +992,11 @@
           "id": "quest_delivery_refund_evidence_02",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Da wir einen Teil gegessen haben, verlange ich keine vollständige Erstattung.",
-            "promptEn": "We ate some of it, so I'm not asking for a full refund.",
+            "promptDe": "Wir haben schon etwas davon gegessen, deshalb verlange ich keine volle Erstattung.",
+            "promptEn": "We already ate some, so I'm not asking for a full refund.",
             "options": [
               {
-                "ko": "일부는 먹었기 때문에 전액 환불을 요구하는 건 아니에요."
+                "ko": "조금은 먹어서, 전액 환불해 달라는 건 아니에요."
               },
               {
                 "ko": "불편을 드려 죄송합니다. 음식은 모두 그대로 있나요?"
@@ -1018,13 +1018,13 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "네, 실제로 먹지 않은 부분만 반영해 주세요.",
-            "audioKo": "네, 실제로 먹지 않은 부분만 반영해 주세요.",
-            "promptDe": "Ja, bitte berücksichtigen Sie nur den Teil, den wir nicht gegessen haben.",
-            "promptEn": "Yes, please reflect only the portion we didn't eat.",
+            "targetKo": "네, 안 먹은 것만 환불해 주시면 돼요.",
+            "audioKo": "네, 안 먹은 것만 환불해 주시면 돼요.",
+            "promptDe": "Ja, erstatten Sie mir einfach nur das, was wir nicht gegessen haben.",
+            "promptEn": "Yes, just refund what we didn't eat.",
             "distractors": [
               "불편을 드려 죄송합니다. 음식은 모두 그대로 있나요?",
-              "일부는 먹었기 때문에 전액 환불을 요구하는 건 아니에요.",
+              "조금은 먹어서, 전액 환불해 달라는 건 아니에요.",
               "어떤 메뉴가 남아 있는지 알려 주시겠어요?"
             ],
             "matchRecordingOrder": true
@@ -1062,15 +1062,15 @@
       "backdrop": "office",
       "vocab": [
         {
-          "korean": "아까 ‘이건 다시 해야 해’라고만 해서 제 작업이 전부 별로라는 줄 알았어요.",
+          "korean": "아까 ‘이건 다시 해야 해’라고만 해서, 내 작업이 전부 별로라는 줄 알았어.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Als du nur „Das müssen wir neu machen“ gesagt hast, dachte ich, du fändest meine ganze Arbeit schlecht.",
-            "en": "When you only said, 'We need to redo this,' I thought you disliked all of my work."
+            "de": "Als du vorhin nur „Das müssen wir neu machen“ gesagt hast, dachte ich, du findest meine ganze Arbeit schlecht.",
+            "en": "When you only said, 'We need to redo this,' I thought you didn't like any of my work."
           }
         },
         {
-          "korean": "수정이 필요하다는 뜻이었는데 작업 전체가 별로라는 말처럼 들렸구나.",
+          "korean": "수정이 필요하다는 뜻이었는데, 작업 전체가 별로라는 말로 들렸구나.",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Ich meinte nur, dass eine Überarbeitung nötig ist. Es klang aber, als würde ich alles abwerten.",
@@ -1078,15 +1078,15 @@
           }
         },
         {
-          "korean": "어느 부분인지 없으니까 더 그렇게 느꼈어요.",
+          "korean": "그니까. 어느 부분인지 말을 안 해 줘서 더 그렇게 느껴졌어.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Weil du keine Stelle genannt hast, wirkte es noch pauschaler.",
-            "en": "Without naming a specific part, it felt even more sweeping."
+            "de": "Genau. Weil du nicht gesagt hast, welche Stelle, kam es noch pauschaler rüber.",
+            "en": "Exactly. Since you didn't say which part, it felt even more sweeping."
           }
         },
         {
-          "korean": "마감 때문에 짧게 말했지만, 도입부 속도만 조정하면 되고 나머지 구성은 좋아.",
+          "korean": "마감 때문에 짧게 말했는데, 도입부 속도만 조금 고치면 되고 나머지 구성은 좋아.",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Wegen der knappen Deadline war ich zu kurz angebunden. Nur das Tempo im Einstieg muss angepasst werden; der Rest ist gut aufgebaut.",
@@ -1094,11 +1094,11 @@
           }
         },
         {
-          "korean": "그렇게 범위를 말해 주니까 이해됐어요.",
+          "korean": "아, 그렇게 딱 짚어 주니까 이제 이해되네.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Mit dieser Eingrenzung verstehe ich die Rückmeldung.",
-            "en": "That makes sense now that you've narrowed it down."
+            "de": "Ah, jetzt, wo du es genau benennst, verstehe ich es.",
+            "en": "Ah, now that you've pinpointed it, I get it."
           }
         },
         {
@@ -1132,33 +1132,33 @@
       "dialog": [
         {
           "speaker": "maya",
-          "ko": "아까 ‘이건 다시 해야 해’라고만 해서 제 작업이 전부 별로라는 줄 알았어요.",
-          "de": "Als du nur „Das müssen wir neu machen“ gesagt hast, dachte ich, du fändest meine ganze Arbeit schlecht.",
-          "en": "When you only said, 'We need to redo this,' I thought you disliked all of my work."
+          "ko": "아까 ‘이건 다시 해야 해’라고만 해서, 내 작업이 전부 별로라는 줄 알았어.",
+          "de": "Als du vorhin nur „Das müssen wir neu machen“ gesagt hast, dachte ich, du findest meine ganze Arbeit schlecht.",
+          "en": "When you only said, 'We need to redo this,' I thought you didn't like any of my work."
         },
         {
           "speaker": "user",
-          "ko": "수정이 필요하다는 뜻이었는데 작업 전체가 별로라는 말처럼 들렸구나.",
+          "ko": "수정이 필요하다는 뜻이었는데, 작업 전체가 별로라는 말로 들렸구나.",
           "de": "Ich meinte nur, dass eine Überarbeitung nötig ist. Es klang aber, als würde ich alles abwerten.",
           "en": "I meant it needed revision, but it sounded like I thought the whole thing was bad."
         },
         {
           "speaker": "maya",
-          "ko": "어느 부분인지 없으니까 더 그렇게 느꼈어요.",
-          "de": "Weil du keine Stelle genannt hast, wirkte es noch pauschaler.",
-          "en": "Without naming a specific part, it felt even more sweeping."
+          "ko": "그니까. 어느 부분인지 말을 안 해 줘서 더 그렇게 느껴졌어.",
+          "de": "Genau. Weil du nicht gesagt hast, welche Stelle, kam es noch pauschaler rüber.",
+          "en": "Exactly. Since you didn't say which part, it felt even more sweeping."
         },
         {
           "speaker": "user",
-          "ko": "마감 때문에 짧게 말했지만, 도입부 속도만 조정하면 되고 나머지 구성은 좋아.",
+          "ko": "마감 때문에 짧게 말했는데, 도입부 속도만 조금 고치면 되고 나머지 구성은 좋아.",
           "de": "Wegen der knappen Deadline war ich zu kurz angebunden. Nur das Tempo im Einstieg muss angepasst werden; der Rest ist gut aufgebaut.",
           "en": "I was too brief because of the deadline. Only the pacing in the opening needs work; the rest is well structured."
         },
         {
           "speaker": "maya",
-          "ko": "그렇게 범위를 말해 주니까 이해됐어요.",
-          "de": "Mit dieser Eingrenzung verstehe ich die Rückmeldung.",
-          "en": "That makes sense now that you've narrowed it down."
+          "ko": "아, 그렇게 딱 짚어 주니까 이제 이해되네.",
+          "de": "Ah, jetzt, wo du es genau benennst, verstehe ich es.",
+          "en": "Ah, now that you've pinpointed it, I get it."
         },
         {
           "speaker": "user",
@@ -1172,19 +1172,19 @@
           "id": "quest_direct_feedback_misread_01",
           "type": "hoerverstehen",
           "data": {
-            "audioKo": "아까 ‘이건 다시 해야 해’라고만 해서 제 작업이 전부 별로라는 줄 알았어요.",
+            "audioKo": "아까 ‘이건 다시 해야 해’라고만 해서, 내 작업이 전부 별로라는 줄 알았어.",
             "options": [
               {
-                "de": "Als du nur „Das müssen wir neu machen“ gesagt hast, dachte ich, du fändest meine ganze Arbeit schlecht.",
-                "en": "When you only said, 'We need to redo this,' I thought you disliked all of my work."
+                "de": "Als du vorhin nur „Das müssen wir neu machen“ gesagt hast, dachte ich, du findest meine ganze Arbeit schlecht.",
+                "en": "When you only said, 'We need to redo this,' I thought you didn't like any of my work."
               },
               {
                 "de": "Ich meinte nur, dass eine Überarbeitung nötig ist. Es klang aber, als würde ich alles abwerten.",
                 "en": "I meant it needed revision, but it sounded like I thought the whole thing was bad."
               },
               {
-                "de": "Weil du keine Stelle genannt hast, wirkte es noch pauschaler.",
-                "en": "Without naming a specific part, it felt even more sweeping."
+                "de": "Genau. Weil du nicht gesagt hast, welche Stelle, kam es noch pauschaler rüber.",
+                "en": "Exactly. Since you didn't say which part, it felt even more sweeping."
               },
               {
                 "de": "Wegen der knappen Deadline war ich zu kurz angebunden. Nur das Tempo im Einstieg muss angepasst werden; der Rest ist gut aufgebaut.",
@@ -1202,16 +1202,16 @@
             "promptEn": "I meant it needed revision, but it sounded like I thought the whole thing was bad.",
             "options": [
               {
-                "ko": "수정이 필요하다는 뜻이었는데 작업 전체가 별로라는 말처럼 들렸구나."
+                "ko": "수정이 필요하다는 뜻이었는데, 작업 전체가 별로라는 말로 들렸구나."
               },
               {
-                "ko": "아까 ‘이건 다시 해야 해’라고만 해서 제 작업이 전부 별로라는 줄 알았어요."
+                "ko": "아까 ‘이건 다시 해야 해’라고만 해서, 내 작업이 전부 별로라는 줄 알았어."
               },
               {
-                "ko": "어느 부분인지 없으니까 더 그렇게 느꼈어요."
+                "ko": "그니까. 어느 부분인지 말을 안 해 줘서 더 그렇게 느껴졌어."
               },
               {
-                "ko": "마감 때문에 짧게 말했지만, 도입부 속도만 조정하면 되고 나머지 구성은 좋아."
+                "ko": "마감 때문에 짧게 말했는데, 도입부 속도만 조금 고치면 되고 나머지 구성은 좋아."
               }
             ],
             "correctIndex": 0
@@ -1229,9 +1229,9 @@
             "promptDe": "Nächstes Mal trenne ich klarer zwischen dem, was geändert werden muss, und dem, was schon gut funktioniert.",
             "promptEn": "Next time, I'll separate what needs changing from what is already working well.",
             "distractors": [
-              "아까 ‘이건 다시 해야 해’라고만 해서 제 작업이 전부 별로라는 줄 알았어요.",
-              "수정이 필요하다는 뜻이었는데 작업 전체가 별로라는 말처럼 들렸구나.",
-              "어느 부분인지 없으니까 더 그렇게 느꼈어요."
+              "아까 ‘이건 다시 해야 해’라고만 해서, 내 작업이 전부 별로라는 줄 알았어.",
+              "수정이 필요하다는 뜻이었는데, 작업 전체가 별로라는 말로 들렸구나.",
+              "그니까. 어느 부분인지 말을 안 해 줘서 더 그렇게 느껴졌어."
             ],
             "matchRecordingOrder": true
           }
@@ -1284,7 +1284,7 @@
           }
         },
         {
-          "korean": "회의 전에 필요한 자료를 먼저 모으고 안건을 제안하는 거예요.",
+          "korean": "예를 들면 회의 전에 필요한 자료를 먼저 모으고, 안건도 직접 제안해 보는 거예요.",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Zum Beispiel vor dem Meeting die nötigen Unterlagen sammeln und einen Tagesordnungspunkt vorschlagen.",
@@ -1308,11 +1308,11 @@
           }
         },
         {
-          "korean": "네. 그 역할을 기준으로 준비해 보겠습니다.",
+          "korean": "네. 그럼 그 자료 정리부터 맡아서 준비해 보겠습니다.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Ja. Daran orientiere ich meine Vorbereitung.",
-            "en": "Yes. I'll use that role as my concrete target."
+            "de": "Ja. Dann übernehme ich zuerst die Unterlagen und bereite mich darauf vor.",
+            "en": "Yes. Then I'll take on preparing those materials first."
           }
         }
       ],
@@ -1350,7 +1350,7 @@
         },
         {
           "speaker": "andrea",
-          "ko": "회의 전에 필요한 자료를 먼저 모으고 안건을 제안하는 거예요.",
+          "ko": "예를 들면 회의 전에 필요한 자료를 먼저 모으고, 안건도 직접 제안해 보는 거예요.",
           "de": "Zum Beispiel vor dem Meeting die nötigen Unterlagen sammeln und einen Tagesordnungspunkt vorschlagen.",
           "en": "For example, gathering the needed materials before a meeting and proposing an agenda item."
         },
@@ -1368,9 +1368,9 @@
         },
         {
           "speaker": "user",
-          "ko": "네. 그 역할을 기준으로 준비해 보겠습니다.",
-          "de": "Ja. Daran orientiere ich meine Vorbereitung.",
-          "en": "Yes. I'll use that role as my concrete target."
+          "ko": "네. 그럼 그 자료 정리부터 맡아서 준비해 보겠습니다.",
+          "de": "Ja. Dann übernehme ich zuerst die Unterlagen und bereite mich darauf vor.",
+          "en": "Yes. Then I'll take on preparing those materials first."
         }
       ],
       "quests": [
@@ -1414,7 +1414,7 @@
                 "ko": "다음 프로젝트에서는 조금 더 주도적으로 움직였으면 해요."
               },
               {
-                "ko": "회의 전에 필요한 자료를 먼저 모으고 안건을 제안하는 거예요."
+                "ko": "예를 들면 회의 전에 필요한 자료를 먼저 모으고, 안건도 직접 제안해 보는 거예요."
               },
               {
                 "ko": "모든 일을 혼자 결정하라는 뜻은 아니군요."
@@ -1430,14 +1430,14 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "네. 그 역할을 기준으로 준비해 보겠습니다.",
-            "audioKo": "네. 그 역할을 기준으로 준비해 보겠습니다.",
-            "promptDe": "Ja. Daran orientiere ich meine Vorbereitung.",
-            "promptEn": "Yes. I'll use that role as my concrete target.",
+            "targetKo": "네. 그럼 그 자료 정리부터 맡아서 준비해 보겠습니다.",
+            "audioKo": "네. 그럼 그 자료 정리부터 맡아서 준비해 보겠습니다.",
+            "promptDe": "Ja. Dann übernehme ich zuerst die Unterlagen und bereite mich darauf vor.",
+            "promptEn": "Yes. Then I'll take on preparing those materials first.",
             "distractors": [
               "다음 프로젝트에서는 조금 더 주도적으로 움직였으면 해요.",
               "주도적으로 하라는 말이 어떤 행동을 뜻하는지 예를 들어 주실 수 있을까요?",
-              "회의 전에 필요한 자료를 먼저 모으고 안건을 제안하는 거예요."
+              "예를 들면 회의 전에 필요한 자료를 먼저 모으고, 안건도 직접 제안해 보는 거예요."
             ],
             "matchRecordingOrder": true
           }
@@ -2358,11 +2358,11 @@
           }
         },
         {
-          "korean": "이번 보고에는 두 지표를 모두 넣고 결론은 제한해서 쓰죠.",
+          "korean": "이번 보고서에는 두 지표를 다 넣고, 결론은 조심스럽게 쓰죠.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Dann nehmen wir beide Kennzahlen in den Bericht auf und formulieren die Schlussfolgerung vorsichtig.",
-            "en": "Let's include both metrics in this report and keep the conclusion limited."
+            "de": "Dann nehmen wir beide Kennzahlen in den Bericht auf und formulieren das Fazit vorsichtig.",
+            "en": "Let's put both metrics in this report and word the conclusion carefully."
           }
         },
         {
@@ -2420,9 +2420,9 @@
         },
         {
           "speaker": "andrea",
-          "ko": "이번 보고에는 두 지표를 모두 넣고 결론은 제한해서 쓰죠.",
-          "de": "Dann nehmen wir beide Kennzahlen in den Bericht auf und formulieren die Schlussfolgerung vorsichtig.",
-          "en": "Let's include both metrics in this report and keep the conclusion limited."
+          "ko": "이번 보고서에는 두 지표를 다 넣고, 결론은 조심스럽게 쓰죠.",
+          "de": "Dann nehmen wir beide Kennzahlen in den Bericht auf und formulieren das Fazit vorsichtig.",
+          "en": "Let's put both metrics in this report and word the conclusion carefully."
         },
         {
           "speaker": "user",
@@ -2532,11 +2532,11 @@
       "backdrop": "office",
       "vocab": [
         {
-          "korean": "저는 이 회의가 처음이라 먼저 확인하고 싶어요.",
+          "korean": "제가 이 회의는 처음이라서요, 하나만 먼저 여쭤봐도 될까요?",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Ich bin heute zum ersten Mal dabei und würde gern kurz etwas klären.",
-            "en": "This is my first time in this meeting, so I'd like to clarify something first."
+            "de": "Ich bin heute zum ersten Mal dabei. Darf ich vorab kurz etwas fragen?",
+            "en": "This is my first time in this meeting. May I ask one thing first?"
           }
         },
         {
@@ -2572,11 +2572,11 @@
           }
         },
         {
-          "korean": "알겠습니다. 오늘 결정할 범위부터 메모할게요.",
+          "korean": "알겠습니다. 그럼 오늘 정할 것부터 메모해 둘게요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Verstanden. Dann halte ich zuerst den heutigen Entscheidungsrahmen fest.",
-            "en": "Understood. I'll note the scope of today's decision first."
+            "de": "Verstanden. Dann notiere ich mir zuerst, was wir heute entscheiden.",
+            "en": "Understood. Then I'll note down what we're deciding today first."
           }
         }
       ],
@@ -2602,9 +2602,9 @@
       "dialog": [
         {
           "speaker": "user",
-          "ko": "저는 이 회의가 처음이라 먼저 확인하고 싶어요.",
-          "de": "Ich bin heute zum ersten Mal dabei und würde gern kurz etwas klären.",
-          "en": "This is my first time in this meeting, so I'd like to clarify something first."
+          "ko": "제가 이 회의는 처음이라서요, 하나만 먼저 여쭤봐도 될까요?",
+          "de": "Ich bin heute zum ersten Mal dabei. Darf ich vorab kurz etwas fragen?",
+          "en": "This is my first time in this meeting. May I ask one thing first?"
         },
         {
           "speaker": "user",
@@ -2632,9 +2632,9 @@
         },
         {
           "speaker": "user",
-          "ko": "알겠습니다. 오늘 결정할 범위부터 메모할게요.",
-          "de": "Verstanden. Dann halte ich zuerst den heutigen Entscheidungsrahmen fest.",
-          "en": "Understood. I'll note the scope of today's decision first."
+          "ko": "알겠습니다. 그럼 오늘 정할 것부터 메모해 둘게요.",
+          "de": "Verstanden. Dann notiere ich mir zuerst, was wir heute entscheiden.",
+          "en": "Understood. Then I'll note down what we're deciding today first."
         }
       ],
       "quests": [
@@ -2649,8 +2649,8 @@
                 "en": "Today, we only need to decide the campaign direction and audience."
               },
               {
-                "de": "Ich bin heute zum ersten Mal dabei und würde gern kurz etwas klären.",
-                "en": "This is my first time in this meeting, so I'd like to clarify something first."
+                "de": "Ich bin heute zum ersten Mal dabei. Darf ich vorab kurz etwas fragen?",
+                "en": "This is my first time in this meeting. May I ask one thing first?"
               },
               {
                 "de": "Was genau sollen wir heute entscheiden?",
@@ -2668,11 +2668,11 @@
           "id": "quest_meeting_opening_context_02",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Ich bin heute zum ersten Mal dabei und würde gern kurz etwas klären.",
-            "promptEn": "This is my first time in this meeting, so I'd like to clarify something first.",
+            "promptDe": "Ich bin heute zum ersten Mal dabei. Darf ich vorab kurz etwas fragen?",
+            "promptEn": "This is my first time in this meeting. May I ask one thing first?",
             "options": [
               {
-                "ko": "저는 이 회의가 처음이라 먼저 확인하고 싶어요."
+                "ko": "제가 이 회의는 처음이라서요, 하나만 먼저 여쭤봐도 될까요?"
               },
               {
                 "ko": "오늘 회의에서 어디까지 결정하면 될까요?"
@@ -2694,12 +2694,12 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "알겠습니다. 오늘 결정할 범위부터 메모할게요.",
-            "audioKo": "알겠습니다. 오늘 결정할 범위부터 메모할게요.",
-            "promptDe": "Verstanden. Dann halte ich zuerst den heutigen Entscheidungsrahmen fest.",
-            "promptEn": "Understood. I'll note the scope of today's decision first.",
+            "targetKo": "알겠습니다. 그럼 오늘 정할 것부터 메모해 둘게요.",
+            "audioKo": "알겠습니다. 그럼 오늘 정할 것부터 메모해 둘게요.",
+            "promptDe": "Verstanden. Dann notiere ich mir zuerst, was wir heute entscheiden.",
+            "promptEn": "Understood. Then I'll note down what we're deciding today first.",
             "distractors": [
-              "저는 이 회의가 처음이라 먼저 확인하고 싶어요.",
+              "제가 이 회의는 처음이라서요, 하나만 먼저 여쭤봐도 될까요?",
               "오늘 회의에서 어디까지 결정하면 될까요?",
               "오늘은 캠페인 방향과 대상만 정하면 돼요."
             ],
@@ -2746,11 +2746,11 @@
           }
         },
         {
-          "korean": "맞습니다. 통행을 막지 않도록 벽 쪽으로 옮기겠습니다.",
+          "korean": "아, 맞네요. 지나가시는 데 불편하지 않게 벽 쪽으로 옮길게요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Sie haben recht. Ich stelle es an die Wand, damit der Durchgang frei bleibt.",
-            "en": "You're right. I'll move it against the wall so it doesn't block the way."
+            "de": "Oh, stimmt. Ich stelle es an die Wand, damit niemand behindert wird.",
+            "en": "Oh, you're right. I'll move it against the wall so it's not in anyone's way."
           }
         },
         {
@@ -2762,11 +2762,11 @@
           }
         },
         {
-          "korean": "현관이 화면에 들어가지 않도록 각도를 바꾸겠습니다.",
+          "korean": "현관이 안 나오게 각도를 바꿔서 찍을게요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Ich ändere den Winkel so, dass der Eingang nicht zu sehen ist.",
-            "en": "I'll change the angle so the entrance isn't in frame."
+            "de": "Ich ändere den Winkel, damit Ihr Eingang nicht zu sehen ist.",
+            "en": "I'll change the angle so your front door isn't in the shot."
           }
         },
         {
@@ -2778,11 +2778,11 @@
           }
         },
         {
-          "korean": "필요한 장면만 찍고 20분 안에 끝내겠습니다.",
+          "korean": "필요한 장면만 찍고 20분 안에 끝낼게요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Ich nehme nur die nötigen Szenen auf und bin in zwanzig Minuten fertig.",
-            "en": "I'll capture only what I need and finish within twenty minutes."
+            "de": "Ich filme nur, was ich brauche, und bin in zwanzig Minuten fertig.",
+            "en": "I'll shoot only what I need and be done within twenty minutes."
           }
         }
       ],
@@ -2814,9 +2814,9 @@
         },
         {
           "speaker": "user",
-          "ko": "맞습니다. 통행을 막지 않도록 벽 쪽으로 옮기겠습니다.",
-          "de": "Sie haben recht. Ich stelle es an die Wand, damit der Durchgang frei bleibt.",
-          "en": "You're right. I'll move it against the wall so it doesn't block the way."
+          "ko": "아, 맞네요. 지나가시는 데 불편하지 않게 벽 쪽으로 옮길게요.",
+          "de": "Oh, stimmt. Ich stelle es an die Wand, damit niemand behindert wird.",
+          "en": "Oh, you're right. I'll move it against the wall so it's not in anyone's way."
         },
         {
           "speaker": "resident",
@@ -2826,9 +2826,9 @@
         },
         {
           "speaker": "user",
-          "ko": "현관이 화면에 들어가지 않도록 각도를 바꾸겠습니다.",
-          "de": "Ich ändere den Winkel so, dass der Eingang nicht zu sehen ist.",
-          "en": "I'll change the angle so the entrance isn't in frame."
+          "ko": "현관이 안 나오게 각도를 바꿔서 찍을게요.",
+          "de": "Ich ändere den Winkel, damit Ihr Eingang nicht zu sehen ist.",
+          "en": "I'll change the angle so your front door isn't in the shot."
         },
         {
           "speaker": "resident",
@@ -2838,9 +2838,9 @@
         },
         {
           "speaker": "user",
-          "ko": "필요한 장면만 찍고 20분 안에 끝내겠습니다.",
-          "de": "Ich nehme nur die nötigen Szenen auf und bin in zwanzig Minuten fertig.",
-          "en": "I'll capture only what I need and finish within twenty minutes."
+          "ko": "필요한 장면만 찍고 20분 안에 끝낼게요.",
+          "de": "Ich filme nur, was ich brauche, und bin in zwanzig Minuten fertig.",
+          "en": "I'll shoot only what I need and be done within twenty minutes."
         }
       ],
       "quests": [
@@ -2855,16 +2855,16 @@
                 "en": "Won't it be hard for people to pass if the tripod is here?"
               },
               {
-                "de": "Sie haben recht. Ich stelle es an die Wand, damit der Durchgang frei bleibt.",
-                "en": "You're right. I'll move it against the wall so it doesn't block the way."
+                "de": "Oh, stimmt. Ich stelle es an die Wand, damit niemand behindert wird.",
+                "en": "Oh, you're right. I'll move it against the wall so it's not in anyone's way."
               },
               {
                 "de": "Unser Hauseingang scheint ebenfalls im Bild zu sein.",
                 "en": "It looks like our front door is in the shot too."
               },
               {
-                "de": "Ich ändere den Winkel so, dass der Eingang nicht zu sehen ist.",
-                "en": "I'll change the angle so the entrance isn't in frame."
+                "de": "Ich ändere den Winkel, damit Ihr Eingang nicht zu sehen ist.",
+                "en": "I'll change the angle so your front door isn't in the shot."
               }
             ],
             "correctIndex": 0
@@ -2874,11 +2874,11 @@
           "id": "quest_neighborhood_filming_notice_02",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Sie haben recht. Ich stelle es an die Wand, damit der Durchgang frei bleibt.",
-            "promptEn": "You're right. I'll move it against the wall so it doesn't block the way.",
+            "promptDe": "Oh, stimmt. Ich stelle es an die Wand, damit niemand behindert wird.",
+            "promptEn": "Oh, you're right. I'll move it against the wall so it's not in anyone's way.",
             "options": [
               {
-                "ko": "맞습니다. 통행을 막지 않도록 벽 쪽으로 옮기겠습니다."
+                "ko": "아, 맞네요. 지나가시는 데 불편하지 않게 벽 쪽으로 옮길게요."
               },
               {
                 "ko": "여기에 삼각대를 두면 사람들이 지나가기 어렵지 않을까요?"
@@ -2887,7 +2887,7 @@
                 "ko": "저희 집 현관도 화면에 들어가는 것 같아요."
               },
               {
-                "ko": "현관이 화면에 들어가지 않도록 각도를 바꾸겠습니다."
+                "ko": "현관이 안 나오게 각도를 바꿔서 찍을게요."
               }
             ],
             "correctIndex": 0
@@ -2900,13 +2900,13 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "필요한 장면만 찍고 20분 안에 끝내겠습니다.",
-            "audioKo": "필요한 장면만 찍고 20분 안에 끝내겠습니다.",
-            "promptDe": "Ich nehme nur die nötigen Szenen auf und bin in zwanzig Minuten fertig.",
-            "promptEn": "I'll capture only what I need and finish within twenty minutes.",
+            "targetKo": "필요한 장면만 찍고 20분 안에 끝낼게요.",
+            "audioKo": "필요한 장면만 찍고 20분 안에 끝낼게요.",
+            "promptDe": "Ich filme nur, was ich brauche, und bin in zwanzig Minuten fertig.",
+            "promptEn": "I'll shoot only what I need and be done within twenty minutes.",
             "distractors": [
               "여기에 삼각대를 두면 사람들이 지나가기 어렵지 않을까요?",
-              "맞습니다. 통행을 막지 않도록 벽 쪽으로 옮기겠습니다.",
+              "아, 맞네요. 지나가시는 데 불편하지 않게 벽 쪽으로 옮길게요.",
               "저희 집 현관도 화면에 들어가는 것 같아요."
             ],
             "matchRecordingOrder": true
@@ -2968,11 +2968,11 @@
           }
         },
         {
-          "korean": "네. 일단 인사할 때는 이름 없이 존댓말로 말하면 돼요.",
+          "korean": "네. 처음 인사할 때는 호칭 없이 존댓말로만 해도 충분해요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Genau. Am Anfang kannst du höflich sprechen, ohne eine direkte Anrede zu verwenden.",
-            "en": "Right. At first, you can speak politely without using a title."
+            "de": "Genau. Beim ersten Kennenlernen reicht es, höflich zu sprechen, ganz ohne Anrede.",
+            "en": "Right. When you first greet them, polite speech without a title is enough."
           }
         },
         {
@@ -3032,9 +3032,9 @@
         },
         {
           "speaker": "sujin",
-          "ko": "네. 일단 인사할 때는 이름 없이 존댓말로 말하면 돼요.",
-          "de": "Genau. Am Anfang kannst du höflich sprechen, ohne eine direkte Anrede zu verwenden.",
-          "en": "Right. At first, you can speak politely without using a title."
+          "ko": "네. 처음 인사할 때는 호칭 없이 존댓말로만 해도 충분해요.",
+          "de": "Genau. Beim ersten Kennenlernen reicht es, höflich zu sprechen, ganz ohne Anrede.",
+          "en": "Right. When you first greet them, polite speech without a title is enough."
         },
         {
           "speaker": "user",
@@ -3069,8 +3069,8 @@
                 "en": "So I don't have to call them 어머님 and 아버님 right away?"
               },
               {
-                "de": "Genau. Am Anfang kannst du höflich sprechen, ohne eine direkte Anrede zu verwenden.",
-                "en": "Right. At first, you can speak politely without using a title."
+                "de": "Genau. Beim ersten Kennenlernen reicht es, höflich zu sprechen, ganz ohne Anrede.",
+                "en": "Right. When you first greet them, polite speech without a title is enough."
               }
             ],
             "correctIndex": 0
@@ -3093,7 +3093,7 @@
                 "ko": "그럼 어머님, 아버님이라고 안 불러도 돼요?"
               },
               {
-                "ko": "네. 일단 인사할 때는 이름 없이 존댓말로 말하면 돼요."
+                "ko": "네. 처음 인사할 때는 호칭 없이 존댓말로만 해도 충분해요."
               }
             ],
             "correctIndex": 0
@@ -3169,11 +3169,11 @@
           }
         },
         {
-          "korean": "정규직으로 일한 기간은 아니지만 프리랜서 협업을 했습니다.",
+          "korean": "그 기간에는 정규직으로 일하지 않았고, 프리랜서로 몇 가지 프로젝트에 참여했습니다.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Ich war in dieser Zeit nicht fest angestellt, habe aber freiberuflich an gemeinsamen Projekten gearbeitet.",
-            "en": "I wasn't employed full-time during that period, but I worked on collaborative projects as a freelancer."
+            "de": "In dieser Zeit war ich nicht fest angestellt, sondern habe freiberuflich an einigen Projekten mitgearbeitet.",
+            "en": "I wasn't in a full-time job then, but I worked on several projects as a freelancer."
           }
         },
         {
@@ -3201,11 +3201,11 @@
           }
         },
         {
-          "korean": "네. 공개 가능한 두 프로젝트와 제 담당 범위를 표시해 두었습니다.",
+          "korean": "네. 공개할 수 있는 프로젝트 두 개를 준비했고, 제가 맡은 부분은 따로 표시해 두었습니다.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Ja. Ich habe zwei freigegebene Projekte und meinen jeweiligen Anteil gekennzeichnet.",
-            "en": "Yes. I've included two projects I can share and marked my contribution."
+            "de": "Ja. Ich habe zwei Projekte vorbereitet, die ich zeigen darf, und meinen Anteil jeweils markiert.",
+            "en": "Yes. I've prepared two projects I'm allowed to share and marked the parts I was responsible for."
           }
         }
       ],
@@ -3237,9 +3237,9 @@
         },
         {
           "speaker": "user",
-          "ko": "정규직으로 일한 기간은 아니지만 프리랜서 협업을 했습니다.",
-          "de": "Ich war in dieser Zeit nicht fest angestellt, habe aber freiberuflich an gemeinsamen Projekten gearbeitet.",
-          "en": "I wasn't employed full-time during that period, but I worked on collaborative projects as a freelancer."
+          "ko": "그 기간에는 정규직으로 일하지 않았고, 프리랜서로 몇 가지 프로젝트에 참여했습니다.",
+          "de": "In dieser Zeit war ich nicht fest angestellt, sondern habe freiberuflich an einigen Projekten mitgearbeitet.",
+          "en": "I wasn't in a full-time job then, but I worked on several projects as a freelancer."
         },
         {
           "speaker": "interviewer",
@@ -3261,9 +3261,9 @@
         },
         {
           "speaker": "user",
-          "ko": "네. 공개 가능한 두 프로젝트와 제 담당 범위를 표시해 두었습니다.",
-          "de": "Ja. Ich habe zwei freigegebene Projekte und meinen jeweiligen Anteil gekennzeichnet.",
-          "en": "Yes. I've included two projects I can share and marked my contribution."
+          "ko": "네. 공개할 수 있는 프로젝트 두 개를 준비했고, 제가 맡은 부분은 따로 표시해 두었습니다.",
+          "de": "Ja. Ich habe zwei Projekte vorbereitet, die ich zeigen darf, und meinen Anteil jeweils markiert.",
+          "en": "Yes. I've prepared two projects I'm allowed to share and marked the parts I was responsible for."
         }
       ],
       "quests": [
@@ -3278,8 +3278,8 @@
                 "en": "There are no listed projects for this period. What were you working on then?"
               },
               {
-                "de": "Ich war in dieser Zeit nicht fest angestellt, habe aber freiberuflich an gemeinsamen Projekten gearbeitet.",
-                "en": "I wasn't employed full-time during that period, but I worked on collaborative projects as a freelancer."
+                "de": "In dieser Zeit war ich nicht fest angestellt, sondern habe freiberuflich an einigen Projekten mitgearbeitet.",
+                "en": "I wasn't in a full-time job then, but I worked on several projects as a freelancer."
               },
               {
                 "de": "Welche Aufgaben haben Sie dabei konkret übernommen?",
@@ -3297,11 +3297,11 @@
           "id": "quest_portfolio_interview_gap_02",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Ich war in dieser Zeit nicht fest angestellt, habe aber freiberuflich an gemeinsamen Projekten gearbeitet.",
-            "promptEn": "I wasn't employed full-time during that period, but I worked on collaborative projects as a freelancer.",
+            "promptDe": "In dieser Zeit war ich nicht fest angestellt, sondern habe freiberuflich an einigen Projekten mitgearbeitet.",
+            "promptEn": "I wasn't in a full-time job then, but I worked on several projects as a freelancer.",
             "options": [
               {
-                "ko": "정규직으로 일한 기간은 아니지만 프리랜서 협업을 했습니다."
+                "ko": "그 기간에는 정규직으로 일하지 않았고, 프리랜서로 몇 가지 프로젝트에 참여했습니다."
               },
               {
                 "ko": "이 기간에는 등록된 프로젝트가 없는데, 어떤 일을 하셨나요?"
@@ -3323,13 +3323,13 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "네. 공개 가능한 두 프로젝트와 제 담당 범위를 표시해 두었습니다.",
-            "audioKo": "네. 공개 가능한 두 프로젝트와 제 담당 범위를 표시해 두었습니다.",
-            "promptDe": "Ja. Ich habe zwei freigegebene Projekte und meinen jeweiligen Anteil gekennzeichnet.",
-            "promptEn": "Yes. I've included two projects I can share and marked my contribution.",
+            "targetKo": "네. 공개할 수 있는 프로젝트 두 개를 준비했고, 제가 맡은 부분은 따로 표시해 두었습니다.",
+            "audioKo": "네. 공개할 수 있는 프로젝트 두 개를 준비했고, 제가 맡은 부분은 따로 표시해 두었습니다.",
+            "promptDe": "Ja. Ich habe zwei Projekte vorbereitet, die ich zeigen darf, und meinen Anteil jeweils markiert.",
+            "promptEn": "Yes. I've prepared two projects I'm allowed to share and marked the parts I was responsible for.",
             "distractors": [
               "이 기간에는 등록된 프로젝트가 없는데, 어떤 일을 하셨나요?",
-              "정규직으로 일한 기간은 아니지만 프리랜서 협업을 했습니다.",
+              "그 기간에는 정규직으로 일하지 않았고, 프리랜서로 몇 가지 프로젝트에 참여했습니다.",
               "구체적으로 어떤 역할을 맡으셨나요?"
             ],
             "matchRecordingOrder": true
@@ -3376,11 +3376,11 @@
           }
         },
         {
-          "korean": "저는 카드 찍는 순서를 몰라서 뒤에 사람이 오면 더 급해져요.",
+          "korean": "저는 카드를 어떻게 찍는지 잘 몰라서, 뒤에 사람이 기다리면 마음이 급해져요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Ich kenne die Reihenfolge beim Scannen nicht und werde nervös, wenn jemand hinter mir wartet.",
-            "en": "I don't know the scanning steps, and I get flustered when someone is waiting behind me."
+            "de": "Ich weiß nicht so recht, wie man die Karte scannt, und wenn jemand hinter mir wartet, werde ich nervös.",
+            "en": "I'm not sure how to tap the card, so I get flustered when someone's waiting behind me."
           }
         },
         {
@@ -3408,11 +3408,11 @@
           }
         },
         {
-          "korean": "좋아요. 전면 도입하는 대신 한 동에서 먼저 시험하죠.",
+          "korean": "좋아요. 한꺼번에 바꾸지 말고, 한 동에서 먼저 해 보죠.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Gut. Statt es sofort überall einzuführen, testen wir es zunächst in einem Gebäude.",
-            "en": "Good. Instead of rolling it out everywhere, let's test it in one building first."
+            "de": "Gut. Statt alles auf einmal umzustellen, probieren wir es zuerst in einem Gebäude.",
+            "en": "Good. Instead of switching everything at once, let's try it in one building first."
           }
         }
       ],
@@ -3444,9 +3444,9 @@
         },
         {
           "speaker": "resident",
-          "ko": "저는 카드 찍는 순서를 몰라서 뒤에 사람이 오면 더 급해져요.",
-          "de": "Ich kenne die Reihenfolge beim Scannen nicht und werde nervös, wenn jemand hinter mir wartet.",
-          "en": "I don't know the scanning steps, and I get flustered when someone is waiting behind me."
+          "ko": "저는 카드를 어떻게 찍는지 잘 몰라서, 뒤에 사람이 기다리면 마음이 급해져요.",
+          "de": "Ich weiß nicht so recht, wie man die Karte scannt, und wenn jemand hinter mir wartet, werde ich nervös.",
+          "en": "I'm not sure how to tap the card, so I get flustered when someone's waiting behind me."
         },
         {
           "speaker": "neighbor",
@@ -3468,9 +3468,9 @@
         },
         {
           "speaker": "neighbor",
-          "ko": "좋아요. 전면 도입하는 대신 한 동에서 먼저 시험하죠.",
-          "de": "Gut. Statt es sofort überall einzuführen, testen wir es zunächst in einem Gebäude.",
-          "en": "Good. Instead of rolling it out everywhere, let's test it in one building first."
+          "ko": "좋아요. 한꺼번에 바꾸지 말고, 한 동에서 먼저 해 보죠.",
+          "de": "Gut. Statt alles auf einmal umzustellen, probieren wir es zuerst in einem Gebäude.",
+          "en": "Good. Instead of switching everything at once, let's try it in one building first."
         }
       ],
       "quests": [
@@ -3478,11 +3478,11 @@
           "id": "quest_recycling_policy_pilot_01",
           "type": "hoerverstehen",
           "data": {
-            "audioKo": "저는 카드 찍는 순서를 몰라서 뒤에 사람이 오면 더 급해져요.",
+            "audioKo": "저는 카드를 어떻게 찍는지 잘 몰라서, 뒤에 사람이 기다리면 마음이 급해져요.",
             "options": [
               {
-                "de": "Ich kenne die Reihenfolge beim Scannen nicht und werde nervös, wenn jemand hinter mir wartet.",
-                "en": "I don't know the scanning steps, and I get flustered when someone is waiting behind me."
+                "de": "Ich weiß nicht so recht, wie man die Karte scannt, und wenn jemand hinter mir wartet, werde ich nervös.",
+                "en": "I'm not sure how to tap the card, so I get flustered when someone's waiting behind me."
               },
               {
                 "de": "Das neue Gerät reduziert Gerüche, aber einige finden den Bildschirm zu kompliziert.",
@@ -3511,7 +3511,7 @@
                 "ko": "새 기기를 쓰면 냄새는 줄지만 화면이 복잡하다는 의견도 있어요."
               },
               {
-                "ko": "저는 카드 찍는 순서를 몰라서 뒤에 사람이 오면 더 급해져요."
+                "ko": "저는 카드를 어떻게 찍는지 잘 몰라서, 뒤에 사람이 기다리면 마음이 급해져요."
               },
               {
                 "ko": "그렇다고 예전 방식만 유지하면 냄새 문제는 그대로예요."
@@ -3536,7 +3536,7 @@
             "promptEn": "How about running both systems for a month and deciding afterward?",
             "distractors": [
               "새 기기를 쓰면 냄새는 줄지만 화면이 복잡하다는 의견도 있어요.",
-              "저는 카드 찍는 순서를 몰라서 뒤에 사람이 오면 더 급해져요.",
+              "저는 카드를 어떻게 찍는지 잘 몰라서, 뒤에 사람이 기다리면 마음이 급해져요.",
               "그렇다고 예전 방식만 유지하면 냄새 문제는 그대로예요."
             ],
             "matchRecordingOrder": true
@@ -3598,11 +3598,11 @@
           }
         },
         {
-          "korean": "자국이 보인다고 해서 전부 제가 만든 것은 아니잖아요.",
+          "korean": "자국이 있다고 해서 다 제가 만든 건 아니에요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Nur weil der Fleck jetzt sichtbar ist, heißt das nicht, dass ich ihn vollständig verursacht habe.",
-            "en": "Just because the mark is visible now doesn't mean I caused all of it."
+            "de": "Nur weil es den Fleck gibt, heißt das nicht, dass ich ihn ganz verursacht habe.",
+            "en": "Just because there's a mark doesn't mean I caused all of it."
           }
         },
         {
@@ -3614,11 +3614,11 @@
           }
         },
         {
-          "korean": "좋습니다. 두 사진의 날짜도 함께 보내 드릴게요.",
+          "korean": "좋아요. 두 사진을 찍은 날짜도 같이 보내 드릴게요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Gut. Ich schicke Ihnen auch beide Fotos mit Datum.",
-            "en": "Good. I'll send both photos with their dates."
+            "de": "Gut. Ich schicke Ihnen auch, an welchem Tag die beiden Fotos gemacht wurden.",
+            "en": "Okay. I'll also send you the dates both photos were taken."
           }
         }
       ],
@@ -3662,9 +3662,9 @@
         },
         {
           "speaker": "user",
-          "ko": "자국이 보인다고 해서 전부 제가 만든 것은 아니잖아요.",
-          "de": "Nur weil der Fleck jetzt sichtbar ist, heißt das nicht, dass ich ihn vollständig verursacht habe.",
-          "en": "Just because the mark is visible now doesn't mean I caused all of it."
+          "ko": "자국이 있다고 해서 다 제가 만든 건 아니에요.",
+          "de": "Nur weil es den Fleck gibt, heißt das nicht, dass ich ihn ganz verursacht habe.",
+          "en": "Just because there's a mark doesn't mean I caused all of it."
         },
         {
           "speaker": "landlord",
@@ -3674,9 +3674,9 @@
         },
         {
           "speaker": "user",
-          "ko": "좋습니다. 두 사진의 날짜도 함께 보내 드릴게요.",
-          "de": "Gut. Ich schicke Ihnen auch beide Fotos mit Datum.",
-          "en": "Good. I'll send both photos with their dates."
+          "ko": "좋아요. 두 사진을 찍은 날짜도 같이 보내 드릴게요.",
+          "de": "Gut. Ich schicke Ihnen auch, an welchem Tag die beiden Fotos gemacht wurden.",
+          "en": "Okay. I'll also send you the dates both photos were taken."
         }
       ],
       "quests": [
@@ -3699,8 +3699,8 @@
                 "en": "It does look a little darker in the current photo."
               },
               {
-                "de": "Nur weil der Fleck jetzt sichtbar ist, heißt das nicht, dass ich ihn vollständig verursacht habe.",
-                "en": "Just because the mark is visible now doesn't mean I caused all of it."
+                "de": "Nur weil es den Fleck gibt, heißt das nicht, dass ich ihn ganz verursacht habe.",
+                "en": "Just because there's a mark doesn't mean I caused all of it."
               }
             ],
             "correctIndex": 0
@@ -3723,7 +3723,7 @@
                 "ko": "지금 사진만 보면 더 진해진 것 같기도 해요."
               },
               {
-                "ko": "자국이 보인다고 해서 전부 제가 만든 것은 아니잖아요."
+                "ko": "자국이 있다고 해서 다 제가 만든 건 아니에요."
               }
             ],
             "correctIndex": 0
@@ -3736,10 +3736,10 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "좋습니다. 두 사진의 날짜도 함께 보내 드릴게요.",
-            "audioKo": "좋습니다. 두 사진의 날짜도 함께 보내 드릴게요.",
-            "promptDe": "Gut. Ich schicke Ihnen auch beide Fotos mit Datum.",
-            "promptEn": "Good. I'll send both photos with their dates.",
+            "targetKo": "좋아요. 두 사진을 찍은 날짜도 같이 보내 드릴게요.",
+            "audioKo": "좋아요. 두 사진을 찍은 날짜도 같이 보내 드릴게요.",
+            "promptDe": "Gut. Ich schicke Ihnen auch, an welchem Tag die beiden Fotos gemacht wurden.",
+            "promptEn": "Okay. I'll also send you the dates both photos were taken.",
             "distractors": [
               "이 얼룩은 새로 생긴 것 같아서 수리비를 확인해야겠어요.",
               "입주할 때 찍은 사진에도 비슷한 자국이 있어요.",
@@ -3780,11 +3780,11 @@
       "backdrop": "station",
       "vocab": [
         {
-          "korean": "이 지연 때문에 다음 열차를 놓칠 가능성이 큰데 변경할 수 있을까요?",
+          "korean": "기차가 늦어져서 다음 열차를 놓칠 것 같은데, 혹시 변경할 수 있을까요?",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Wegen dieser Verspätung verpasse ich wahrscheinlich meinen Anschluss. Kann ich die Buchung ändern?",
-            "en": "This delay will probably make me miss my next train. Can I change the booking?"
+            "de": "Wegen der Verspätung verpasse ich wohl meinen Anschluss. Kann ich das vielleicht umbuchen?",
+            "en": "My train is delayed and I'll probably miss my next one. Could I change it?"
           }
         },
         {
@@ -3804,11 +3804,11 @@
           }
         },
         {
-          "korean": "그 경우 보상 여부와 변경 가능 여부를 바로 말씀드리기는 어렵지만, 두 예약을 함께 확인해 볼 수 있어요.",
+          "korean": "그런 경우에는 보상이나 변경이 되는지 바로 말씀드리기 어려워요. 대신 두 예약을 같이 확인해 볼게요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "In diesem Fall kann ich weder eine Erstattung noch eine Umbuchung sofort zusagen, aber ich kann beide Buchungen gemeinsam prüfen.",
-            "en": "In that case, I can't confirm compensation or a change right away, but I can check both bookings together."
+            "de": "In dem Fall kann ich Ihnen nicht sofort sagen, ob eine Entschädigung oder Umbuchung möglich ist. Aber ich prüfe beide Buchungen zusammen.",
+            "en": "In that case, I can't tell you right away whether compensation or a change is possible. But I'll check both bookings together."
           }
         },
         {
@@ -3820,11 +3820,11 @@
           }
         },
         {
-          "korean": "네. 예약 번호 두 개를 같이 보겠습니다.",
+          "korean": "네. 예약 번호 두 개 다 보여 주시겠어요?",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Ja. Ich prüfe beide Buchungsnummern zusammen.",
-            "en": "Certainly. I'll look at both booking numbers."
+            "de": "Gern. Zeigen Sie mir bitte beide Buchungsnummern?",
+            "en": "Sure. Could you show me both booking numbers?"
           }
         }
       ],
@@ -3850,9 +3850,9 @@
       "dialog": [
         {
           "speaker": "user",
-          "ko": "이 지연 때문에 다음 열차를 놓칠 가능성이 큰데 변경할 수 있을까요?",
-          "de": "Wegen dieser Verspätung verpasse ich wahrscheinlich meinen Anschluss. Kann ich die Buchung ändern?",
-          "en": "This delay will probably make me miss my next train. Can I change the booking?"
+          "ko": "기차가 늦어져서 다음 열차를 놓칠 것 같은데, 혹시 변경할 수 있을까요?",
+          "de": "Wegen der Verspätung verpasse ich wohl meinen Anschluss. Kann ich das vielleicht umbuchen?",
+          "en": "My train is delayed and I'll probably miss my next one. Could I change it?"
         },
         {
           "speaker": "clerk",
@@ -3868,9 +3868,9 @@
         },
         {
           "speaker": "clerk",
-          "ko": "그 경우 보상 여부와 변경 가능 여부를 바로 말씀드리기는 어렵지만, 두 예약을 함께 확인해 볼 수 있어요.",
-          "de": "In diesem Fall kann ich weder eine Erstattung noch eine Umbuchung sofort zusagen, aber ich kann beide Buchungen gemeinsam prüfen.",
-          "en": "In that case, I can't confirm compensation or a change right away, but I can check both bookings together."
+          "ko": "그런 경우에는 보상이나 변경이 되는지 바로 말씀드리기 어려워요. 대신 두 예약을 같이 확인해 볼게요.",
+          "de": "In dem Fall kann ich Ihnen nicht sofort sagen, ob eine Entschädigung oder Umbuchung möglich ist. Aber ich prüfe beide Buchungen zusammen.",
+          "en": "In that case, I can't tell you right away whether compensation or a change is possible. But I'll check both bookings together."
         },
         {
           "speaker": "user",
@@ -3880,9 +3880,9 @@
         },
         {
           "speaker": "clerk",
-          "ko": "네. 예약 번호 두 개를 같이 보겠습니다.",
-          "de": "Ja. Ich prüfe beide Buchungsnummern zusammen.",
-          "en": "Certainly. I'll look at both booking numbers."
+          "ko": "네. 예약 번호 두 개 다 보여 주시겠어요?",
+          "de": "Gern. Zeigen Sie mir bitte beide Buchungsnummern?",
+          "en": "Sure. Could you show me both booking numbers?"
         }
       ],
       "quests": [
@@ -3897,16 +3897,16 @@
                 "en": "Was the next ticket booked separately?"
               },
               {
-                "de": "Wegen dieser Verspätung verpasse ich wahrscheinlich meinen Anschluss. Kann ich die Buchung ändern?",
-                "en": "This delay will probably make me miss my next train. Can I change the booking?"
+                "de": "Wegen der Verspätung verpasse ich wohl meinen Anschluss. Kann ich das vielleicht umbuchen?",
+                "en": "My train is delayed and I'll probably miss my next one. Could I change it?"
               },
               {
                 "de": "Ja. Ich habe beide in derselben App gekauft, aber die Buchungsnummern sind verschieden.",
                 "en": "Yes. I bought both in the same app, but the booking numbers are different."
               },
               {
-                "de": "In diesem Fall kann ich weder eine Erstattung noch eine Umbuchung sofort zusagen, aber ich kann beide Buchungen gemeinsam prüfen.",
-                "en": "In that case, I can't confirm compensation or a change right away, but I can check both bookings together."
+                "de": "In dem Fall kann ich Ihnen nicht sofort sagen, ob eine Entschädigung oder Umbuchung möglich ist. Aber ich prüfe beide Buchungen zusammen.",
+                "en": "In that case, I can't tell you right away whether compensation or a change is possible. But I'll check both bookings together."
               }
             ],
             "correctIndex": 0
@@ -3916,11 +3916,11 @@
           "id": "quest_train_delay_connection_02",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Wegen dieser Verspätung verpasse ich wahrscheinlich meinen Anschluss. Kann ich die Buchung ändern?",
-            "promptEn": "This delay will probably make me miss my next train. Can I change the booking?",
+            "promptDe": "Wegen der Verspätung verpasse ich wohl meinen Anschluss. Kann ich das vielleicht umbuchen?",
+            "promptEn": "My train is delayed and I'll probably miss my next one. Could I change it?",
             "options": [
               {
-                "ko": "이 지연 때문에 다음 열차를 놓칠 가능성이 큰데 변경할 수 있을까요?"
+                "ko": "기차가 늦어져서 다음 열차를 놓칠 것 같은데, 혹시 변경할 수 있을까요?"
               },
               {
                 "ko": "다음 표는 따로 예약하신 건가요?"
@@ -3929,7 +3929,7 @@
                 "ko": "네. 같은 앱에서 샀지만 예약 번호는 달라요."
               },
               {
-                "ko": "그 경우 보상 여부와 변경 가능 여부를 바로 말씀드리기는 어렵지만, 두 예약을 함께 확인해 볼 수 있어요."
+                "ko": "그런 경우에는 보상이나 변경이 되는지 바로 말씀드리기 어려워요. 대신 두 예약을 같이 확인해 볼게요."
               }
             ],
             "correctIndex": 0
@@ -3947,7 +3947,7 @@
             "promptDe": "Bitte prüfen Sie zuerst, welchen späteren Zug ich nehmen könnte.",
             "promptEn": "Please first check which later train I could take.",
             "distractors": [
-              "이 지연 때문에 다음 열차를 놓칠 가능성이 큰데 변경할 수 있을까요?",
+              "기차가 늦어져서 다음 열차를 놓칠 것 같은데, 혹시 변경할 수 있을까요?",
               "다음 표는 따로 예약하신 건가요?",
               "네. 같은 앱에서 샀지만 예약 번호는 달라요."
             ],
@@ -3994,11 +3994,11 @@
           }
         },
         {
-          "korean": "두 사람이 평소에 얼마나 가까워요?",
+          "korean": "그분이랑 평소에 얼마나 친해요?",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Wie nah steht ihr euch normalerweise?",
-            "en": "How close are the two of you normally?"
+            "de": "Wie gut kennt ihr euch eigentlich?",
+            "en": "How close are you two, usually?"
           }
         },
         {
@@ -4018,11 +4018,11 @@
           }
         },
         {
-          "korean": "맞아요. 초대 방식과 관계를 보고 직접 축하할지 따로 인사할지 정하면 돼요.",
+          "korean": "맞아요. 모바일 청첩장만 받은 건지, 직접 받은 건지, 얼마나 친한지 보고 정하면 돼요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Genau. Entscheide je nach Art der Einladung und eurer Beziehung, ob du hingehst oder auf andere Weise gratulierst.",
-            "en": "Right. Based on the invitation and your relationship, you can attend or congratulate them another way."
+            "de": "Genau. Das hängt davon ab, ob du nur eine digitale Einladung oder sie persönlich bekommen hast und wie nah ihr euch steht.",
+            "en": "Right. It depends on whether you just got a mobile invitation or were handed one in person, and how close you are."
           }
         },
         {
@@ -4062,9 +4062,9 @@
         },
         {
           "speaker": "andrea",
-          "ko": "두 사람이 평소에 얼마나 가까워요?",
-          "de": "Wie nah steht ihr euch normalerweise?",
-          "en": "How close are the two of you normally?"
+          "ko": "그분이랑 평소에 얼마나 친해요?",
+          "de": "Wie gut kennt ihr euch eigentlich?",
+          "en": "How close are you two, usually?"
         },
         {
           "speaker": "user",
@@ -4080,9 +4080,9 @@
         },
         {
           "speaker": "andrea",
-          "ko": "맞아요. 초대 방식과 관계를 보고 직접 축하할지 따로 인사할지 정하면 돼요.",
-          "de": "Genau. Entscheide je nach Art der Einladung und eurer Beziehung, ob du hingehst oder auf andere Weise gratulierst.",
-          "en": "Right. Based on the invitation and your relationship, you can attend or congratulate them another way."
+          "ko": "맞아요. 모바일 청첩장만 받은 건지, 직접 받은 건지, 얼마나 친한지 보고 정하면 돼요.",
+          "de": "Genau. Das hängt davon ab, ob du nur eine digitale Einladung oder sie persönlich bekommen hast und wie nah ihr euch steht.",
+          "en": "Right. It depends on whether you just got a mobile invitation or were handed one in person, and how close you are."
         },
         {
           "speaker": "user",
@@ -4096,11 +4096,11 @@
           "id": "quest_wedding_invitation_expectation_01",
           "type": "hoerverstehen",
           "data": {
-            "audioKo": "두 사람이 평소에 얼마나 가까워요?",
+            "audioKo": "그분이랑 평소에 얼마나 친해요?",
             "options": [
               {
-                "de": "Wie nah steht ihr euch normalerweise?",
-                "en": "How close are the two of you normally?"
+                "de": "Wie gut kennt ihr euch eigentlich?",
+                "en": "How close are you two, usually?"
               },
               {
                 "de": "Jemand aus dem Kollegenkreis hat mich zur Hochzeit eingeladen. Ich muss wohl meine anderen Pläne absagen, oder?",
@@ -4129,7 +4129,7 @@
                 "ko": "동료한테 청첩장을 받았어요. 그날 약속을 취소해야겠죠?"
               },
               {
-                "ko": "두 사람이 평소에 얼마나 가까워요?"
+                "ko": "그분이랑 평소에 얼마나 친해요?"
               },
               {
                 "ko": "같은 층이지만 같이 일한 적은 많지 않아요."
@@ -4154,7 +4154,7 @@
             "promptEn": "Then I'll keep my original plans and send them a personal congratulations message.",
             "distractors": [
               "동료한테 청첩장을 받았어요. 그날 약속을 취소해야겠죠?",
-              "두 사람이 평소에 얼마나 가까워요?",
+              "그분이랑 평소에 얼마나 친해요?",
               "같은 층이지만 같이 일한 적은 많지 않아요."
             ],
             "matchRecordingOrder": true
@@ -4745,9 +4745,9 @@
       "dialog": [
         {
           "speaker": "official",
-          "ko": "네, 주정차 단속 민원 담당입니다. 어떤 내용이시죠?",
-          "de": "Guten Tag, hier ist die Anlaufstelle für Anliegen zur Parkraumüberwachung. Worum geht es?",
-          "en": "Hello, you've reached the desk for parking enforcement inquiries. How can I help?"
+          "ko": "네, 주정차 단속 민원 담당입니다. 어떤 일로 전화 주셨어요?",
+          "de": "Guten Tag, Anlaufstelle Parkraumüberwachung. Worum geht es?",
+          "en": "Hello, parking enforcement inquiries. How can I help?"
         },
         {
           "speaker": "user",
@@ -4757,39 +4757,39 @@
         },
         {
           "speaker": "official",
-          "ko": "네, 확인해 보니 표지판이 있는 구간이라 단속이 정당하다고 봤습니다.",
-          "de": "Ja, laut unserer Prüfung war das ein Bereich mit Beschilderung, deshalb wurde die Kontrolle als rechtmäßig eingestuft.",
-          "en": "Yes, based on our review, that was an area with signage, so the enforcement was judged valid."
+          "ko": "네, 확인해 보니 표지판이 있는 구간이라 단속이 맞다고 판단됐습니다.",
+          "de": "Ja, laut unserer Prüfung war dort ein Schild, deshalb wurde die Kontrolle als korrekt eingestuft.",
+          "en": "Yes, according to our review there was a sign in that zone, so the enforcement was judged correct."
         },
         {
           "speaker": "user",
-          "ko": "그런데 그 표지판이 나뭇가지에 가려서 안 보였다는 사진을 이미 첨부했습니다.",
-          "de": "Aber ich habe bereits ein Foto beigefügt, das zeigt, dass das Schild von Ästen verdeckt und deshalb nicht sichtbar war.",
-          "en": "But I already attached a photo showing that sign was hidden behind a tree branch and wasn't visible."
+          "ko": "그런데 표지판이 나뭇가지에 가려서 안 보이는 사진을 이미 첨부했거든요.",
+          "de": "Aber ich habe doch schon ein Foto beigefügt, auf dem das Schild von Ästen verdeckt ist.",
+          "en": "But I already attached a photo showing the sign hidden behind branches."
         },
         {
           "speaker": "official",
-          "ko": "이미 받은 결과와 사진을 바탕으로 어떤 절차가 가능한지는 결과 안내문과 담당 기관에 다시 확인하셔야 합니다.",
-          "de": "Welche Schritte auf Grundlage des bereits erhaltenen Bescheids und der Fotos möglich sind, müssen Sie noch einmal anhand der Mitteilung und bei der zuständigen Stelle klären.",
-          "en": "You need to check the decision notice and the responsible office again to find out which steps may be available based on the decision and photos."
+          "ko": "결과 안내문에 다음 절차하고 기한이 나와 있어요. 그 사진은 그때 다시 제출하시면 됩니다.",
+          "de": "Im Bescheid stehen die nächsten Schritte und die Frist. Das Foto können Sie dann noch einmal einreichen.",
+          "en": "The decision notice lists the next steps and the deadline. You can submit the photo again at that point."
         },
         {
           "speaker": "user",
-          "ko": "그럼 결과 안내문을 다시 확인하고, 사진을 포함해 어떤 절차가 가능한지 문의해 보겠습니다.",
-          "de": "Dann prüfe ich die Mitteilung noch einmal und frage unter Beifügung der Fotos nach, welche Möglichkeiten ich habe.",
-          "en": "Then I'll review the decision notice again and ask what options are available, including the photos with my inquiry."
+          "ko": "아, 그럼 안내문부터 다시 보고, 사진도 같이 내면 되겠네요.",
+          "de": "Ach so, dann lese ich erst den Bescheid noch mal und reiche das Foto mit ein.",
+          "en": "Oh, so I'll reread the notice first and submit the photo along with it."
         },
         {
           "speaker": "official",
-          "ko": "네. 결과 안내문에 적힌 방법과 기한을 확인하시고, 사진을 포함해 문의해 보세요.",
-          "de": "Ja. Prüfen Sie den in der Mitteilung genannten Weg und die Frist und fügen Sie die Fotos Ihrer Anfrage bei.",
-          "en": "Yes. Check the method and deadline stated in the decision notice, and include the photos when you contact the office."
+          "ko": "네. 기한이 지나면 진행이 어려울 수 있으니까 날짜를 꼭 확인하세요.",
+          "de": "Genau. Nach Ablauf der Frist geht es unter Umständen nicht mehr, also prüfen Sie unbedingt das Datum.",
+          "en": "Yes. Once the deadline passes it may not be possible, so be sure to check the date."
         },
         {
           "speaker": "user",
-          "ko": "알겠습니다. 결과 안내문을 확인한 뒤 필요한 절차를 문의하겠습니다.",
-          "de": "Verstanden. Ich prüfe die Mitteilung und erkundige mich dann nach dem nötigen Verfahren.",
-          "en": "Understood. I'll review the decision notice and then ask about the required procedure."
+          "ko": "알겠습니다. 오늘 바로 확인해 볼게요. 감사합니다.",
+          "de": "Verstanden. Ich schaue heute noch nach. Vielen Dank.",
+          "en": "Understood. I'll check it today. Thank you."
         }
       ],
       "quests": [
@@ -4797,12 +4797,12 @@
           "id": "quest_b2_w10_notice_hear",
           "type": "hoerverstehen",
           "data": {
-            "audioKo": "이미 받은 결과와 사진을 바탕으로 어떤 절차가 가능한지는 결과 안내문과 담당 기관에 다시 확인하셔야 합니다.",
+            "audioKo": "결과 안내문에 다음 절차하고 기한이 나와 있어요. 그 사진은 그때 다시 제출하시면 됩니다.",
             "options": [
               {
-                "ko": "이미 받은 결과와 사진을 바탕으로 어떤 절차가 가능한지는 결과 안내문과 담당 기관에 다시 확인하셔야 합니다.",
-                "de": "Welche Schritte auf Grundlage des bereits erhaltenen Bescheids und der Fotos möglich sind, müssen Sie noch einmal anhand der Mitteilung und bei der zuständigen Stelle klären.",
-                "en": "You need to check the decision notice and the responsible office again to find out which steps may be available based on the decision and photos."
+                "ko": "결과 안내문에 다음 절차하고 기한이 나와 있어요. 그 사진은 그때 다시 제출하시면 됩니다.",
+                "de": "Im Bescheid stehen die nächsten Schritte und die Frist. Das Foto können Sie dann noch einmal einreichen.",
+                "en": "The decision notice lists the next steps and the deadline. You can submit the photo again at that point."
               },
               {
                 "ko": "지난주에 제출한 이의신청이 기각됐다는 문자를 받아서 다시 연락드렸습니다.",
@@ -4810,14 +4810,14 @@
                 "en": "I received a text saying that the objection I filed last week had been rejected, so I'm calling again."
               },
               {
-                "ko": "네, 확인해 보니 표지판이 있는 구간이라 단속이 정당하다고 봤습니다.",
-                "de": "Ja, laut unserer Prüfung war das ein Bereich mit Beschilderung, deshalb wurde die Kontrolle als rechtmäßig eingestuft.",
-                "en": "Yes, based on our review, that was an area with signage, so the enforcement was judged valid."
+                "ko": "네, 확인해 보니 표지판이 있는 구간이라 단속이 맞다고 판단됐습니다.",
+                "de": "Ja, laut unserer Prüfung war dort ein Schild, deshalb wurde die Kontrolle als korrekt eingestuft.",
+                "en": "Yes, according to our review there was a sign in that zone, so the enforcement was judged correct."
               },
               {
-                "ko": "네. 결과 안내문에 적힌 방법과 기한을 확인하시고, 사진을 포함해 문의해 보세요.",
-                "de": "Ja. Prüfen Sie den in der Mitteilung genannten Weg und die Frist und fügen Sie die Fotos Ihrer Anfrage bei.",
-                "en": "Yes. Check the method and deadline stated in the decision notice, and include the photos when you contact the office."
+                "ko": "네. 기한이 지나면 진행이 어려울 수 있으니까 날짜를 꼭 확인하세요.",
+                "de": "Genau. Nach Ablauf der Frist geht es unter Umständen nicht mehr, also prüfen Sie unbedingt das Datum.",
+                "en": "Yes. Once the deadline passes it may not be possible, so be sure to check the date."
               }
             ],
             "correctIndex": 0
@@ -4827,20 +4827,20 @@
           "id": "quest_b2_w10_notice_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Dann prüfe ich die Mitteilung noch einmal und frage unter Beifügung der Fotos nach, welche Möglichkeiten ich habe.",
-            "promptEn": "Then I'll review the decision notice again and ask what options are available, including the photos with my inquiry.",
+            "promptDe": "Ach so, dann lese ich erst den Bescheid noch mal und reiche das Foto mit ein.",
+            "promptEn": "Oh, so I'll reread the notice first and submit the photo along with it.",
             "options": [
               {
-                "ko": "그럼 결과 안내문을 다시 확인하고, 사진을 포함해 어떤 절차가 가능한지 문의해 보겠습니다."
+                "ko": "아, 그럼 안내문부터 다시 보고, 사진도 같이 내면 되겠네요."
               },
               {
                 "ko": "지난주에 제출한 이의신청이 기각됐다는 문자를 받아서 다시 연락드렸습니다."
               },
               {
-                "ko": "그런데 그 표지판이 나뭇가지에 가려서 안 보였다는 사진을 이미 첨부했습니다."
+                "ko": "그런데 표지판이 나뭇가지에 가려서 안 보이는 사진을 이미 첨부했거든요."
               },
               {
-                "ko": "알겠습니다. 결과 안내문을 확인한 뒤 필요한 절차를 문의하겠습니다."
+                "ko": "알겠습니다. 오늘 바로 확인해 볼게요. 감사합니다."
               }
             ],
             "correctIndex": 0
@@ -4850,14 +4850,14 @@
           "id": "quest_b2_w10_notice_build",
           "type": "satzBauen",
           "data": {
-            "targetKo": "알겠습니다. 결과 안내문을 확인한 뒤 필요한 절차를 문의하겠습니다.",
-            "promptDe": "Verstanden. Ich prüfe die Mitteilung und erkundige mich dann nach dem nötigen Verfahren.",
-            "promptEn": "Understood. I'll review the decision notice and then ask about the required procedure.",
+            "targetKo": "알겠습니다. 오늘 바로 확인해 볼게요. 감사합니다.",
+            "promptDe": "Verstanden. Ich schaue heute noch nach. Vielen Dank.",
+            "promptEn": "Understood. I'll check it today. Thank you.",
             "distractors": [
               "표지판이",
               "결과 안내문을"
             ],
-            "audioKo": "알겠습니다. 결과 안내문을 확인한 뒤 필요한 절차를 문의하겠습니다.",
+            "audioKo": "알겠습니다. 오늘 바로 확인해 볼게요. 감사합니다.",
             "matchRecordingOrder": true
           }
         }
@@ -4997,9 +4997,9 @@
         },
         {
           "speaker": "clerk",
-          "ko": "지금으로선 이틀 후에 자리가 있습니다.",
+          "ko": "지금으로서는 이틀 뒤에나 자리가 있습니다.",
           "de": "Im Moment gibt es erst in zwei Tagen wieder einen Platz.",
-          "en": "At the moment, the next available seat is in two days."
+          "en": "At the moment, the earliest available seat is in two days."
         },
         {
           "speaker": "user",
@@ -5021,21 +5021,21 @@
         },
         {
           "speaker": "manager",
-          "ko": "제가 담당 매니저입니다. 상황을 들어 보겠습니다.",
-          "de": "Ich bin der zuständige Manager. Schildern Sie mir bitte kurz die Situation.",
-          "en": "I'm the manager on duty. Please tell me what happened."
+          "ko": "제가 담당 매니저입니다. 어떤 상황인지 말씀해 주시겠어요?",
+          "de": "Ich bin hier zuständig. Schildern Sie mir bitte, was passiert ist.",
+          "en": "I'm the manager on duty. Could you tell me what happened?"
         },
         {
           "speaker": "user",
-          "ko": "날씨에 따라 오늘 비행이 어려울 수 있다는 건 이해합니다. 다른 항공사나 다른 경로가 가능한지 확인해 주실 수 있을까요?",
-          "de": "Ich verstehe, dass Fliegen heute je nach Wetter schwierig sein kann. Könnten Sie prüfen, ob eine andere Fluggesellschaft oder eine andere Verbindung möglich ist?",
-          "en": "I understand that flying today may be difficult depending on the weather. Could you check whether another airline or another route is possible?"
+          "ko": "날씨 때문인 건 이해합니다. 다만 다른 항공사나 다른 경로로 갈 수 있는지 확인해 주실 수 있을까요?",
+          "de": "Ich verstehe, dass es am Wetter liegt. Könnten Sie aber prüfen, ob ich mit einer anderen Fluggesellschaft oder über eine andere Route fliegen kann?",
+          "en": "I understand it's because of the weather. But could you check whether I can go with another airline or by another route?"
         },
         {
           "speaker": "manager",
-          "ko": "제휴 항공사 좌석과 가능한 대체 경로를 확인해 보고, 가능 여부를 안내해 드리겠습니다.",
-          "de": "Ich prüfe Plätze bei der Partnerfluggesellschaft und mögliche Alternativverbindungen und informiere Sie dann über die Möglichkeiten.",
-          "en": "I'll check seats with partner airlines and possible alternative routes, then let you know what is available."
+          "ko": "제휴 항공사 좌석하고 다른 경로를 같이 알아보고 바로 말씀드리겠습니다.",
+          "de": "Ich prüfe Plätze bei unseren Partnerfluggesellschaften und andere Routen und sage Ihnen gleich Bescheid.",
+          "en": "I'll look into seats with our partner airlines and other routes and let you know right away."
         }
       ],
       "quests": [
@@ -5043,11 +5043,11 @@
           "id": "quest_b2_w10_travel_hear",
           "type": "hoerverstehen",
           "data": {
-            "audioKo": "날씨에 따라 오늘 비행이 어려울 수 있다는 건 이해합니다. 다른 항공사나 다른 경로가 가능한지 확인해 주실 수 있을까요?",
+            "audioKo": "날씨 때문인 건 이해합니다. 다만 다른 항공사나 다른 경로로 갈 수 있는지 확인해 주실 수 있을까요?",
             "options": [
               {
-                "de": "Ich verstehe, dass Fliegen heute je nach Wetter schwierig sein kann. Könnten Sie prüfen, ob eine andere Fluggesellschaft oder eine andere Verbindung möglich ist?",
-                "en": "I understand that flying today may be difficult depending on the weather. Could you check whether another airline or another route is possible?"
+                "de": "Ich verstehe, dass es am Wetter liegt. Könnten Sie aber prüfen, ob ich mit einer anderen Fluggesellschaft oder über eine andere Route fliegen kann?",
+                "en": "I understand it's because of the weather. But could you check whether I can go with another airline or by another route?"
               },
               {
                 "de": "Es tut mir leid, aber alle heutigen Flüge sind ausgefallen.",
@@ -5069,20 +5069,20 @@
           "id": "quest_b2_w10_travel_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Ich prüfe Plätze bei der Partnerfluggesellschaft und mögliche Alternativverbindungen und informiere Sie dann über die Möglichkeiten.",
-            "promptEn": "I'll check seats with partner airlines and possible alternative routes, then let you know what is available.",
+            "promptDe": "Ich prüfe Plätze bei unseren Partnerfluggesellschaften und andere Routen und sage Ihnen gleich Bescheid.",
+            "promptEn": "I'll look into seats with our partner airlines and other routes and let you know right away.",
             "options": [
               {
-                "ko": "제휴 항공사 좌석과 가능한 대체 경로를 확인해 보고, 가능 여부를 안내해 드리겠습니다."
+                "ko": "제휴 항공사 좌석하고 다른 경로를 같이 알아보고 바로 말씀드리겠습니다."
               },
               {
                 "ko": "죄송하지만 오늘 항공편이 전부 결항됐습니다."
               },
               {
-                "ko": "지금으로선 이틀 후에 자리가 있습니다."
+                "ko": "지금으로서는 이틀 뒤에나 자리가 있습니다."
               },
               {
-                "ko": "제가 담당 매니저입니다. 상황을 들어 보겠습니다."
+                "ko": "제가 담당 매니저입니다. 어떤 상황인지 말씀해 주시겠어요?"
               }
             ],
             "correctIndex": 0
@@ -5215,51 +5215,51 @@
       "dialog": [
         {
           "speaker": "pharmacist",
-          "ko": "처방전은 확인했습니다. 이 약은 졸릴 수 있으니, 복용 시간이나 다른 선택지는 처방 내용과 현재 상태를 확인한 뒤 안내해 드릴게요.",
-          "de": "Ich habe das Rezept geprüft. Dieses Medikament kann müde machen; zu Einnahmezeit oder anderen Möglichkeiten kann ich Sie beraten, nachdem wir die Verordnung und Ihre aktuelle Situation geklärt haben.",
-          "en": "I have checked the prescription. This medicine can cause drowsiness, so I can advise you on timing or other options after we check the prescription and your current situation."
+          "ko": "처방전 확인했습니다. 약 드시는 방법 설명해 드릴게요.",
+          "de": "Ich habe das Rezept geprüft. Ich erkläre Ihnen kurz, wie Sie die Medikamente einnehmen.",
+          "en": "I've checked the prescription. Let me explain how to take your medicine."
         },
         {
           "speaker": "user",
-          "ko": "이 약 중에 부작용으로 졸릴 수 있는 게 있을까요? 오후에 수업이 있어서요.",
-          "de": "Kann eines dieser Medikamente müde machen? Ich habe nämlich nachmittags Unterricht.",
-          "en": "Can any of these medicines make me drowsy? I have class in the afternoon."
+          "ko": "혹시 이 중에 부작용으로 졸릴 수 있는 약이 있을까요? 오후에 수업이 있어서요.",
+          "de": "Kann eines davon als Nebenwirkung müde machen? Ich habe nämlich nachmittags Unterricht.",
+          "en": "Could any of these make me drowsy as a side effect? I have class in the afternoon."
         },
         {
           "speaker": "pharmacist",
-          "ko": "졸릴 수 있는 약이 있습니다. 다만 복용 시간을 바꾸거나 다른 약으로 바꾸기 전에는 처방 내용과 현재 상태를 먼저 확인해야 해요.",
-          "de": "Ein Medikament kann müde machen. Bevor Sie die Einnahmezeit ändern oder zu einem anderen Medikament wechseln, müssen wir aber zuerst die Verordnung und Ihre aktuelle Situation prüfen.",
-          "en": "One of the medicines can cause drowsiness. Before changing the timing or switching medicines, we need to check the prescription and your current situation first."
+          "ko": "네, 하나는 좀 졸릴 수 있어요. 다만 드시는 시간이나 약을 바꾸려면 먼저 병원에 확인해야 해요.",
+          "de": "Ja, eins kann etwas müde machen. Wenn Sie aber die Einnahmezeit oder das Medikament ändern möchten, muss das zuerst mit der Praxis abgeklärt werden.",
+          "en": "Yes, one of them can make you a bit drowsy. But if you want to change the timing or the medicine, we need to check with the clinic first."
         },
         {
           "speaker": "user",
-          "ko": "그럼 낮에 복용해도 덜 졸린 방법이 있는지 처방의와 확인해 주실 수 있을까요?",
-          "de": "Könnten Sie mit der verschreibenden Praxis klären, ob es für tagsüber eine Alternative gibt, die weniger müde macht?",
-          "en": "Could you check with the prescribing clinician whether there is a less drowsy option for daytime?"
+          "ko": "그럼 낮에 먹어도 덜 졸린 방법이 있는지 병원에 한번 여쭤봐 주실 수 있을까요?",
+          "de": "Könnten Sie dann bei der Praxis nachfragen, ob es für tagsüber eine Möglichkeit gibt, die weniger müde macht?",
+          "en": "Could you ask the clinic whether there's an option that makes me less drowsy during the day?"
         },
         {
           "speaker": "pharmacist",
-          "ko": "가능한 복용 방법이나 대체 약이 있는지 처방의와 확인해 보겠습니다. 확인하기 전까지는 처방대로 복용해 주세요.",
-          "de": "Ich kläre mit der verschreibenden Praxis, ob eine andere Einnahmeweise oder ein Ersatzmedikament möglich ist. Bis das geklärt ist, nehmen Sie das Medikament bitte wie verordnet ein.",
-          "en": "I'll check with the prescribing clinician whether there's another way to take it or an alternative medicine. Until that's clarified, please take it as prescribed."
+          "ko": "네, 다른 복용 방법이나 대체 약이 있는지 병원에 확인해 볼게요. 그 전까지는 처방대로 드세요.",
+          "de": "Ja, ich frage bei der Praxis nach, ob eine andere Einnahmeweise oder ein Ersatzmedikament möglich ist. Bis dahin nehmen Sie es bitte wie verordnet ein.",
+          "en": "Sure, I'll check with the clinic whether there's another way to take it or an alternative medicine. Until then, please take it as prescribed."
         },
         {
           "speaker": "user",
-          "ko": "확인된 방법을 들은 뒤에 결정하고 싶습니다.",
-          "de": "Ich möchte entscheiden, nachdem ich erfahren habe, welche Möglichkeiten tatsächlich infrage kommen.",
-          "en": "I'd like to decide after I hear what options are actually available."
+          "ko": "네, 어떻게 할지는 확인하고 나서 정할게요.",
+          "de": "Gut, ich entscheide dann, wenn ich die Antwort habe.",
+          "en": "Okay, I'll decide once I hear back."
         },
         {
           "speaker": "pharmacist",
-          "ko": "네. 확인 결과와 주의할 점을 함께 안내해 드릴게요.",
-          "de": "Ja. Ich erkläre Ihnen dann sowohl das Ergebnis als auch die Punkte, auf die Sie achten sollten.",
-          "en": "Yes. I'll explain the result and what to watch out for."
+          "ko": "확인되면 주의할 점도 같이 알려 드릴게요.",
+          "de": "Sobald ich etwas weiß, sage ich Ihnen auch, worauf Sie achten sollten.",
+          "en": "Once I know, I'll also tell you what to watch out for."
         },
         {
           "speaker": "user",
-          "ko": "알겠습니다. 확인된 내용을 알려 주세요.",
-          "de": "Verstanden. Bitte teilen Sie mir mit, was Sie herausfinden.",
-          "en": "Understood. Please let me know what you find out."
+          "ko": "감사합니다. 연락 기다릴게요.",
+          "de": "Danke. Ich warte dann auf Ihre Nachricht.",
+          "en": "Thank you. I'll wait to hear from you."
         }
       ],
       "quests": [
@@ -5267,27 +5267,27 @@
           "id": "quest_b2_w10_health_hear",
           "type": "hoerverstehen",
           "data": {
-            "audioKo": "가능한 복용 방법이나 대체 약이 있는지 처방의와 확인해 보겠습니다. 확인하기 전까지는 처방대로 복용해 주세요.",
+            "audioKo": "네, 다른 복용 방법이나 대체 약이 있는지 병원에 확인해 볼게요. 그 전까지는 처방대로 드세요.",
             "options": [
               {
-                "ko": "가능한 복용 방법이나 대체 약이 있는지 처방의와 확인해 보겠습니다. 확인하기 전까지는 처방대로 복용해 주세요.",
-                "de": "Ich kläre mit der verschreibenden Praxis, ob eine andere Einnahmeweise oder ein Ersatzmedikament möglich ist. Bis das geklärt ist, nehmen Sie das Medikament bitte wie verordnet ein.",
-                "en": "I'll check with the prescribing clinician whether there's another way to take it or an alternative medicine. Until that's clarified, please take it as prescribed."
+                "ko": "네, 다른 복용 방법이나 대체 약이 있는지 병원에 확인해 볼게요. 그 전까지는 처방대로 드세요.",
+                "de": "Ja, ich frage bei der Praxis nach, ob eine andere Einnahmeweise oder ein Ersatzmedikament möglich ist. Bis dahin nehmen Sie es bitte wie verordnet ein.",
+                "en": "Sure, I'll check with the clinic whether there's another way to take it or an alternative medicine. Until then, please take it as prescribed."
               },
               {
-                "ko": "처방전은 확인했습니다. 이 약은 졸릴 수 있으니, 복용 시간이나 다른 선택지는 처방 내용과 현재 상태를 확인한 뒤 안내해 드릴게요.",
-                "de": "Ich habe das Rezept geprüft. Dieses Medikament kann müde machen; zu Einnahmezeit oder anderen Möglichkeiten kann ich Sie beraten, nachdem wir die Verordnung und Ihre aktuelle Situation geklärt haben.",
-                "en": "I have checked the prescription. This medicine can cause drowsiness, so I can advise you on timing or other options after we check the prescription and your current situation."
+                "ko": "처방전 확인했습니다. 약 드시는 방법 설명해 드릴게요.",
+                "de": "Ich habe das Rezept geprüft. Ich erkläre Ihnen kurz, wie Sie die Medikamente einnehmen.",
+                "en": "I've checked the prescription. Let me explain how to take your medicine."
               },
               {
-                "ko": "졸릴 수 있는 약이 있습니다. 다만 복용 시간을 바꾸거나 다른 약으로 바꾸기 전에는 처방 내용과 현재 상태를 먼저 확인해야 해요.",
-                "de": "Ein Medikament kann müde machen. Bevor Sie die Einnahmezeit ändern oder zu einem anderen Medikament wechseln, müssen wir aber zuerst die Verordnung und Ihre aktuelle Situation prüfen.",
-                "en": "One of the medicines can cause drowsiness. Before changing the timing or switching medicines, we need to check the prescription and your current situation first."
+                "ko": "네, 하나는 좀 졸릴 수 있어요. 다만 드시는 시간이나 약을 바꾸려면 먼저 병원에 확인해야 해요.",
+                "de": "Ja, eins kann etwas müde machen. Wenn Sie aber die Einnahmezeit oder das Medikament ändern möchten, muss das zuerst mit der Praxis abgeklärt werden.",
+                "en": "Yes, one of them can make you a bit drowsy. But if you want to change the timing or the medicine, we need to check with the clinic first."
               },
               {
-                "ko": "네. 확인 결과와 주의할 점을 함께 안내해 드릴게요.",
-                "de": "Ja. Ich erkläre Ihnen dann sowohl das Ergebnis als auch die Punkte, auf die Sie achten sollten.",
-                "en": "Yes. I'll explain the result and what to watch out for."
+                "ko": "확인되면 주의할 점도 같이 알려 드릴게요.",
+                "de": "Sobald ich etwas weiß, sage ich Ihnen auch, worauf Sie achten sollten.",
+                "en": "Once I know, I'll also tell you what to watch out for."
               }
             ],
             "correctIndex": 0
@@ -5297,20 +5297,20 @@
           "id": "quest_b2_w10_health_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Könnten Sie mit der verschreibenden Praxis klären, ob es für tagsüber eine Alternative gibt, die weniger müde macht?",
-            "promptEn": "Could you check with the prescribing clinician whether there is a less drowsy option for daytime?",
+            "promptDe": "Könnten Sie dann bei der Praxis nachfragen, ob es für tagsüber eine Möglichkeit gibt, die weniger müde macht?",
+            "promptEn": "Could you ask the clinic whether there's an option that makes me less drowsy during the day?",
             "options": [
               {
-                "ko": "그럼 낮에 복용해도 덜 졸린 방법이 있는지 처방의와 확인해 주실 수 있을까요?"
+                "ko": "그럼 낮에 먹어도 덜 졸린 방법이 있는지 병원에 한번 여쭤봐 주실 수 있을까요?"
               },
               {
-                "ko": "이 약 중에 부작용으로 졸릴 수 있는 게 있을까요? 오후에 수업이 있어서요."
+                "ko": "혹시 이 중에 부작용으로 졸릴 수 있는 약이 있을까요? 오후에 수업이 있어서요."
               },
               {
-                "ko": "확인된 방법을 들은 뒤에 결정하고 싶습니다."
+                "ko": "네, 어떻게 할지는 확인하고 나서 정할게요."
               },
               {
-                "ko": "알겠습니다. 확인된 내용을 알려 주세요."
+                "ko": "감사합니다. 연락 기다릴게요."
               }
             ],
             "correctIndex": 0
@@ -5320,14 +5320,14 @@
           "id": "quest_b2_w10_health_build",
           "type": "satzBauen",
           "data": {
-            "targetKo": "알겠습니다. 확인된 내용을 알려 주세요.",
-            "promptDe": "Verstanden. Bitte teilen Sie mir mit, was Sie herausfinden.",
-            "promptEn": "Understood. Please let me know what you find out.",
+            "targetKo": "감사합니다. 연락 기다릴게요.",
+            "promptDe": "Danke. Ich warte dann auf Ihre Nachricht.",
+            "promptEn": "Thank you. I'll wait to hear from you.",
             "distractors": [
               "처방 내용",
               "대체 약이"
             ],
-            "audioKo": "알겠습니다. 확인된 내용을 알려 주세요.",
+            "audioKo": "감사합니다. 연락 기다릴게요.",
             "matchRecordingOrder": true
           }
         }
@@ -5414,11 +5414,11 @@
           }
         },
         {
-          "korean": "곤란할 뿐만 아니라",
+          "korean": "나뿐만 아니라",
           "note": {
-            "ko": "곤란한 데다가 다른 문제도 있다는 말",
-            "de": "nicht nur schwierig, sondern auch",
-            "en": "not only awkward but also"
+            "ko": "나 혼자만 그런 게 아니라 다른 사람도 그렇다는 말",
+            "de": "nicht nur ich, sondern auch",
+            "en": "not just me, but also"
           }
         },
         {
@@ -5472,15 +5472,15 @@
         },
         {
           "speaker": "sujin",
-          "ko": "부모님께는 익숙한 방식일 수 있지만, 우리 둘 다 편하려면 미리 연락을 부탁드리는 게 좋겠어.",
-          "de": "Für meine Eltern mag das eine vertraute Art sein, aber damit wir beide uns wohlfühlen, sollten wir sie bitten, vorher Bescheid zu geben.",
-          "en": "It may be a familiar way for my parents, but for both of us to feel comfortable, I think we should ask them to let us know beforehand."
+          "ko": "엄마 아빠한테는 그게 익숙하겠지만, 우리 둘 다 편하려면 미리 연락 달라고 하는 게 좋겠다.",
+          "de": "Für meine Eltern ist das wohl normal, aber damit wir uns beide wohlfühlen, sollten wir sie bitten, vorher Bescheid zu sagen.",
+          "en": "My parents are probably used to it, but for both of us to be comfortable, we should ask them to let us know first."
         },
         {
           "speaker": "user",
-          "ko": "맞아. 특히 화상 회의가 있을 때는 갑자기 오시면 곤란할 뿐만 아니라 좀 당황스러워.",
-          "de": "Genau. Besonders wenn ich eine Videokonferenz habe, ist es nicht nur unpraktisch, wenn sie plötzlich kommen, sondern auch ziemlich unangenehm.",
-          "en": "Exactly. Especially when I'm on a video call, a surprise visit isn't just inconvenient. It really throws me off."
+          "ko": "맞아. 특히 화상 회의 중에 갑자기 오시면, 나뿐만 아니라 회의하는 사람들도 당황스러워해.",
+          "de": "Genau. Wenn sie plötzlich kommen, während ich in einer Videokonferenz bin, sind nicht nur ich, sondern auch alle anderen im Meeting überrumpelt.",
+          "en": "Exactly. If they show up while I'm on a video call, it's not just me. Everyone in the meeting gets thrown off."
         },
         {
           "speaker": "sujin",
@@ -5506,11 +5506,11 @@
           "id": "quest_b2_w10_partner_hear",
           "type": "hoerverstehen",
           "data": {
-            "audioKo": "맞아. 특히 화상 회의가 있을 때는 갑자기 오시면 곤란할 뿐만 아니라 좀 당황스러워.",
+            "audioKo": "맞아. 특히 화상 회의 중에 갑자기 오시면, 나뿐만 아니라 회의하는 사람들도 당황스러워해.",
             "options": [
               {
-                "de": "Genau. Besonders wenn ich eine Videokonferenz habe, ist es nicht nur unpraktisch, wenn sie plötzlich kommen, sondern auch ziemlich unangenehm.",
-                "en": "Exactly. Especially when I'm on a video call, a surprise visit isn't just inconvenient. It really throws me off."
+                "de": "Genau. Wenn sie plötzlich kommen, während ich in einer Videokonferenz bin, sind nicht nur ich, sondern auch alle anderen im Meeting überrumpelt.",
+                "en": "Exactly. If they show up while I'm on a video call, it's not just me. Everyone in the meeting gets thrown off."
               },
               {
                 "de": "Ach, wirklich? Mir ist das gar nicht so aufgefallen.",
@@ -5542,7 +5542,7 @@
                 "ko": "어, 그런가? 나는 별로 신경 안 썼는데."
               },
               {
-                "ko": "부모님께는 익숙한 방식일 수 있지만, 우리 둘 다 편하려면 미리 연락을 부탁드리는 게 좋겠어."
+                "ko": "엄마 아빠한테는 그게 익숙하겠지만, 우리 둘 다 편하려면 미리 연락 달라고 하는 게 좋겠다."
               },
               {
                 "ko": "그럼 몇 시간 전에라도 문자로 미리 알려 달라고 부탁드려 볼까?"
@@ -5935,45 +5935,45 @@
         },
         {
           "speaker": "user",
-          "ko": "체류 기간을 연장하려고 하는데, 제 경우에 신청 시기와 필요한 서류를 확인하고 싶습니다.",
-          "de": "Ich möchte meinen Aufenthalt verlängern und wissen, wann ich den Antrag stellen sollte und welche Unterlagen ich dafür brauche.",
-          "en": "I'd like to extend my stay and find out when I should apply and which documents I need."
+          "ko": "체류 기간을 연장하려고 하는데요, 언제 신청해야 하고 어떤 서류가 필요한지 알고 싶어서요.",
+          "de": "Ich möchte meinen Aufenthalt verlängern und wissen, wann ich den Antrag stellen muss und welche Unterlagen ich brauche.",
+          "en": "I'd like to extend my stay, and I want to know when to apply and what documents I need."
         },
         {
           "speaker": "official",
-          "ko": "신청 시기와 필요한 서류는 체류 자격과 현재 상황에 따라 달라질 수 있어요. 여권과 현재 체류 정보를 먼저 확인해 볼게요.",
-          "de": "Antragszeitpunkt und Unterlagen können je nach Aufenthaltsstatus und aktueller Situation unterschiedlich sein. Wir sehen uns zuerst Ihren Pass und Ihre aktuellen Aufenthaltsdaten an.",
-          "en": "The timing and documents can vary by residence status and current situation. Let's first check your passport and current residence-status details."
+          "ko": "그건 체류 자격이나 현재 상황에 따라 조금씩 달라요. 여권하고 외국인등록증 먼저 보여 주시겠어요?",
+          "de": "Das hängt etwas von Ihrem Aufenthaltsstatus und Ihrer aktuellen Situation ab. Darf ich zuerst Ihren Pass und Ihre Ausländerregistrierungskarte sehen?",
+          "en": "That depends a little on your residence status and current situation. Could I see your passport and alien registration card first?"
         },
         {
           "speaker": "user",
-          "ko": "만료일이 가까우면 어떤 점을 먼저 확인해야 할까요?",
-          "de": "Was sollte ich zuerst prüfen, wenn das Ablaufdatum kurz bevorsteht?",
-          "en": "What should I check first if the expiration date is close?"
+          "ko": "만료일이 다음 달인데, 너무 늦은 건 아니죠?",
+          "de": "Mein Ablaufdatum ist nächsten Monat. Das ist doch noch nicht zu spät, oder?",
+          "en": "My expiration date is next month. That's not too late, is it?"
         },
         {
           "speaker": "official",
-          "ko": "기한과 절차는 관련 안내문이나 공식 웹사이트에서 다시 확인하셔야 합니다. 가능한 빨리 신청 가능 여부를 확인해 보세요.",
-          "de": "Fristen und Verfahren sollten Sie noch einmal in den einschlägigen Hinweisen oder auf der offiziellen Website prüfen. Klären Sie möglichst bald, ob ein Antrag möglich ist.",
-          "en": "You should check the deadlines and procedure again in the relevant guidance or on the official website. Confirm as soon as possible whether an application is possible."
+          "ko": "만료일 전에는 꼭 신청하셔야 해요. 자세한 기한은 공식 안내문에서도 한번 확인해 보세요.",
+          "de": "Sie müssen den Antrag auf jeden Fall vor dem Ablaufdatum stellen. Die genauen Fristen sollten Sie auch noch einmal im offiziellen Merkblatt nachlesen.",
+          "en": "You definitely need to apply before the expiration date. Please also check the exact deadlines in the official guidance."
         },
         {
           "speaker": "user",
-          "ko": "그럼 제 경우에 필요한 서류와 신청 방법을 확인해 주세요.",
-          "de": "Dann prüfen Sie bitte, welche Unterlagen ich brauche und wie ich den Antrag in meinem Fall stellen soll.",
-          "en": "Then please check which documents I need and how I should apply in my case."
+          "ko": "네. 그럼 제 경우에 필요한 서류랑 신청 방법을 알려 주시겠어요?",
+          "de": "Gut. Können Sie mir dann sagen, welche Unterlagen ich in meinem Fall brauche und wie ich den Antrag stelle?",
+          "en": "Okay. Then could you tell me which documents I need in my case and how to apply?"
         },
         {
           "speaker": "official",
-          "ko": "확인한 뒤 필요한 서류와 다음 절차를 안내해 드리겠습니다.",
-          "de": "Nachdem wir das geprüft haben, teile ich Ihnen mit, welche Unterlagen Sie brauchen und wie es weitergeht.",
-          "en": "Once we've checked, I'll explain which documents you need and what happens next."
+          "ko": "네, 확인해 보고 필요한 서류 목록을 뽑아 드릴게요.",
+          "de": "Ja, ich prüfe das und drucke Ihnen eine Liste der nötigen Unterlagen aus.",
+          "en": "Sure, I'll check and print out a list of the documents you need."
         },
         {
           "speaker": "user",
-          "ko": "알겠습니다. 필요한 내용이 확인되면 그에 맞춰 준비하겠습니다.",
-          "de": "Verstanden. Sobald geklärt ist, was nötig ist, bereite ich alles entsprechend vor.",
-          "en": "All right. Once it's clear what's needed, I'll prepare accordingly."
+          "ko": "감사합니다. 그거 보고 빠짐없이 준비할게요.",
+          "de": "Danke. Damit bereite ich dann alles vollständig vor.",
+          "en": "Thank you. I'll use it to get everything ready."
         }
       ],
       "quests": [
@@ -5981,12 +5981,12 @@
           "id": "quest_b2_w10_authorities_hear",
           "type": "hoerverstehen",
           "data": {
-            "audioKo": "기한과 절차는 관련 안내문이나 공식 웹사이트에서 다시 확인하셔야 합니다. 가능한 빨리 신청 가능 여부를 확인해 보세요.",
+            "audioKo": "만료일 전에는 꼭 신청하셔야 해요. 자세한 기한은 공식 안내문에서도 한번 확인해 보세요.",
             "options": [
               {
-                "ko": "기한과 절차는 관련 안내문이나 공식 웹사이트에서 다시 확인하셔야 합니다. 가능한 빨리 신청 가능 여부를 확인해 보세요.",
-                "de": "Fristen und Verfahren sollten Sie noch einmal in den einschlägigen Hinweisen oder auf der offiziellen Website prüfen. Klären Sie möglichst bald, ob ein Antrag möglich ist.",
-                "en": "You should check the deadlines and procedure again in the relevant guidance or on the official website. Confirm as soon as possible whether an application is possible."
+                "ko": "만료일 전에는 꼭 신청하셔야 해요. 자세한 기한은 공식 안내문에서도 한번 확인해 보세요.",
+                "de": "Sie müssen den Antrag auf jeden Fall vor dem Ablaufdatum stellen. Die genauen Fristen sollten Sie auch noch einmal im offiziellen Merkblatt nachlesen.",
+                "en": "You definitely need to apply before the expiration date. Please also check the exact deadlines in the official guidance."
               },
               {
                 "ko": "안녕하세요. 오늘은 어떤 업무로 오셨어요?",
@@ -5994,14 +5994,14 @@
                 "en": "Hello. What brings you in today?"
               },
               {
-                "ko": "신청 시기와 필요한 서류는 체류 자격과 현재 상황에 따라 달라질 수 있어요. 여권과 현재 체류 정보를 먼저 확인해 볼게요.",
-                "de": "Antragszeitpunkt und Unterlagen können je nach Aufenthaltsstatus und aktueller Situation unterschiedlich sein. Wir sehen uns zuerst Ihren Pass und Ihre aktuellen Aufenthaltsdaten an.",
-                "en": "The timing and documents can vary by residence status and current situation. Let's first check your passport and current residence-status details."
+                "ko": "그건 체류 자격이나 현재 상황에 따라 조금씩 달라요. 여권하고 외국인등록증 먼저 보여 주시겠어요?",
+                "de": "Das hängt etwas von Ihrem Aufenthaltsstatus und Ihrer aktuellen Situation ab. Darf ich zuerst Ihren Pass und Ihre Ausländerregistrierungskarte sehen?",
+                "en": "That depends a little on your residence status and current situation. Could I see your passport and alien registration card first?"
               },
               {
-                "ko": "확인한 뒤 필요한 서류와 다음 절차를 안내해 드리겠습니다.",
-                "de": "Nachdem wir das geprüft haben, teile ich Ihnen mit, welche Unterlagen Sie brauchen und wie es weitergeht.",
-                "en": "Once we've checked, I'll explain which documents you need and what happens next."
+                "ko": "네, 확인해 보고 필요한 서류 목록을 뽑아 드릴게요.",
+                "de": "Ja, ich prüfe das und drucke Ihnen eine Liste der nötigen Unterlagen aus.",
+                "en": "Sure, I'll check and print out a list of the documents you need."
               }
             ],
             "correctIndex": 0
@@ -6011,20 +6011,20 @@
           "id": "quest_b2_w10_authorities_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Ich möchte meinen Aufenthalt verlängern und wissen, wann ich den Antrag stellen sollte und welche Unterlagen ich dafür brauche.",
-            "promptEn": "I'd like to extend my stay and find out when I should apply and which documents I need.",
+            "promptDe": "Ich möchte meinen Aufenthalt verlängern und wissen, wann ich den Antrag stellen muss und welche Unterlagen ich brauche.",
+            "promptEn": "I'd like to extend my stay, and I want to know when to apply and what documents I need.",
             "options": [
               {
-                "ko": "체류 기간을 연장하려고 하는데, 제 경우에 신청 시기와 필요한 서류를 확인하고 싶습니다."
+                "ko": "체류 기간을 연장하려고 하는데요, 언제 신청해야 하고 어떤 서류가 필요한지 알고 싶어서요."
               },
               {
-                "ko": "만료일이 가까우면 어떤 점을 먼저 확인해야 할까요?"
+                "ko": "만료일이 다음 달인데, 너무 늦은 건 아니죠?"
               },
               {
-                "ko": "그럼 제 경우에 필요한 서류와 신청 방법을 확인해 주세요."
+                "ko": "네. 그럼 제 경우에 필요한 서류랑 신청 방법을 알려 주시겠어요?"
               },
               {
-                "ko": "알겠습니다. 필요한 내용이 확인되면 그에 맞춰 준비하겠습니다."
+                "ko": "감사합니다. 그거 보고 빠짐없이 준비할게요."
               }
             ],
             "correctIndex": 0
@@ -6034,14 +6034,14 @@
           "id": "quest_b2_w10_authorities_build",
           "type": "satzBauen",
           "data": {
-            "targetKo": "알겠습니다. 필요한 내용이 확인되면 그에 맞춰 준비하겠습니다.",
-            "promptDe": "Verstanden. Sobald geklärt ist, was nötig ist, bereite ich alles entsprechend vor.",
-            "promptEn": "All right. Once it's clear what's needed, I'll prepare accordingly.",
+            "targetKo": "감사합니다. 그거 보고 빠짐없이 준비할게요.",
+            "promptDe": "Danke. Damit bereite ich dann alles vollständig vor.",
+            "promptEn": "Thank you. I'll use it to get everything ready.",
             "distractors": [
               "현재 체류",
               "신청 방법"
             ],
-            "audioKo": "알겠습니다. 필요한 내용이 확인되면 그에 맞춰 준비하겠습니다.",
+            "audioKo": "감사합니다. 그거 보고 빠짐없이 준비할게요.",
             "matchRecordingOrder": true
           }
         }
@@ -6168,51 +6168,51 @@
       "dialog": [
         {
           "speaker": "user",
-          "ko": "몇 년 전에 가입한 계정인데 지금 어떤 정보가 저장되어 있는지와 보관해야 하는 정보가 있는지 확인하고 싶습니다.",
-          "de": "Ich habe dieses Konto vor einigen Jahren angelegt und möchte wissen, welche Daten noch gespeichert sind und ob etwas aufbewahrt werden muss.",
-          "en": "I signed up for this account a few years ago and would like to know what information is still stored and whether anything needs to be retained."
+          "ko": "몇 년 전에 가입한 계정인데요, 지금 어떤 정보가 저장돼 있는지 알고 싶어서요.",
+          "de": "Ich habe dieses Konto vor ein paar Jahren angelegt und möchte wissen, welche Daten darin noch gespeichert sind.",
+          "en": "I signed up for this account a few years ago, and I'd like to know what information is still stored."
         },
         {
           "speaker": "official",
-          "ko": "네, 확인해 보니 이름과 연락처, 결제 내역이 남아 있습니다. 다만 법적 또는 계약상 보관해야 하는 정보가 있는지 먼저 확인해야 합니다.",
-          "de": "Ja, ich sehe hier Ihren Namen, Ihre Kontaktdaten und Zahlungsvorgänge. Zuerst müssen wir aber prüfen, ob Daten aus rechtlichen oder vertraglichen Gründen aufbewahrt werden müssen.",
-          "en": "Yes. I can see your name, contact information, and payment history. First, though, we need to check whether any information must be retained for legal or contractual reasons."
+          "ko": "확인해 보니 이름, 연락처, 결제 내역이 남아 있네요. 다만 법에 따라 일정 기간 보관해야 하는 정보도 있어요.",
+          "de": "Ich sehe hier Ihren Namen, Ihre Kontaktdaten und Ihren Zahlungsverlauf. Manche Daten müssen allerdings gesetzlich eine Zeit lang aufbewahrt werden.",
+          "en": "I can see your name, contact details, and payment history. Some information, though, has to be kept for a certain period by law."
         },
         {
           "speaker": "user",
-          "ko": "그럼 삭제할 수 있는 정보와 계속 보관되는 정보가 무엇인지 알려 주세요.",
-          "de": "Dann teilen Sie mir bitte mit, welche Daten gelöscht werden können und welche weiter aufbewahrt werden.",
-          "en": "Then please tell me which information can be deleted and which will continue to be retained."
+          "ko": "그럼 바로 삭제할 수 있는 정보랑 계속 보관되는 정보를 나눠서 알려 주시겠어요?",
+          "de": "Könnten Sie mir dann getrennt sagen, welche Daten sofort gelöscht werden können und welche aufbewahrt werden?",
+          "en": "Then could you tell me separately which information can be deleted right away and which will be kept?"
         },
         {
           "speaker": "official",
-          "ko": "먼저 확인한 뒤 삭제할 수 있는 정보와 계속 보관되는 정보를 안내해 드리겠습니다.",
-          "de": "Nach der Prüfung erläutere ich Ihnen, welche Daten gelöscht werden können und welche weiter aufbewahrt werden.",
-          "en": "I'll check first, then explain which information can be deleted and which will be kept."
+          "ko": "네, 확인해서 따로 정리해 드릴게요.",
+          "de": "Ja, ich prüfe das und stelle es Ihnen getrennt zusammen.",
+          "en": "Sure, I'll check and lay it out for you separately."
         },
         {
           "speaker": "user",
-          "ko": "네, 더 이상 이용할 계획은 없지만 처리 결과는 이메일로 받아 보고 싶습니다.",
-          "de": "Ja, ich möchte den Dienst nicht mehr nutzen, hätte das Ergebnis aber gern per E-Mail.",
-          "en": "Yes, I no longer plan to use the service, but I would like to receive the outcome by email."
+          "ko": "더 이상 쓸 일은 없어서요. 처리 결과는 이메일로 받고 싶어요.",
+          "de": "Ich nutze den Dienst nicht mehr. Das Ergebnis hätte ich gern per E-Mail.",
+          "en": "I don't use it anymore. I'd like to get the result by email."
         },
         {
           "speaker": "official",
-          "ko": "네. 본인 확인 후 요청을 접수하고, 처리 결과를 등록된 이메일로 보내 드리겠습니다.",
-          "de": "Ja. Nach der Identitätsprüfung nehmen wir Ihren Antrag auf und senden das Ergebnis an die hinterlegte E-Mail-Adresse.",
-          "en": "Yes. After identity verification, we will record your request and send the outcome to the email address on file."
+          "ko": "네, 본인 확인을 하고 나서 요청을 접수하고, 결과는 등록된 이메일로 보내 드릴게요.",
+          "de": "Gut. Nach der Identitätsprüfung nehmen wir Ihren Antrag auf und schicken das Ergebnis an Ihre hinterlegte E-Mail-Adresse.",
+          "en": "Okay. After we verify your identity, we'll log your request and send the result to the email on file."
         },
         {
           "speaker": "user",
-          "ko": "확인 절차는 어떻게 하면 되나요?",
-          "de": "Wie läuft die Prüfung ab?",
-          "en": "How does the verification process work?"
+          "ko": "인증은 어떻게 하면 돼요?",
+          "de": "Wie läuft die Bestätigung ab?",
+          "en": "How do I verify it?"
         },
         {
           "speaker": "official",
-          "ko": "가입하신 이메일로 인증 링크를 보내 드리겠습니다.",
-          "de": "Wir senden Ihnen einen Bestätigungslink an die bei der Anmeldung verwendete E-Mail-Adresse.",
-          "en": "We'll send a verification link to the email address you signed up with."
+          "ko": "가입하신 이메일로 인증 링크를 보내 드릴게요.",
+          "de": "Wir schicken Ihnen einen Bestätigungslink an die E-Mail-Adresse, mit der Sie sich angemeldet haben.",
+          "en": "We'll send a verification link to the email you signed up with."
         }
       ],
       "quests": [
@@ -6220,27 +6220,27 @@
           "id": "quest_b2_w10_privacy_hear",
           "type": "hoerverstehen",
           "data": {
-            "audioKo": "네, 확인해 보니 이름과 연락처, 결제 내역이 남아 있습니다. 다만 법적 또는 계약상 보관해야 하는 정보가 있는지 먼저 확인해야 합니다.",
+            "audioKo": "확인해 보니 이름, 연락처, 결제 내역이 남아 있네요. 다만 법에 따라 일정 기간 보관해야 하는 정보도 있어요.",
             "options": [
               {
-                "ko": "네, 확인해 보니 이름과 연락처, 결제 내역이 남아 있습니다. 다만 법적 또는 계약상 보관해야 하는 정보가 있는지 먼저 확인해야 합니다.",
-                "de": "Ja, ich sehe hier Ihren Namen, Ihre Kontaktdaten und Zahlungsvorgänge. Zuerst müssen wir aber prüfen, ob Daten aus rechtlichen oder vertraglichen Gründen aufbewahrt werden müssen.",
-                "en": "Yes. I can see your name, contact information, and payment history. First, though, we need to check whether any information must be retained for legal or contractual reasons."
+                "ko": "확인해 보니 이름, 연락처, 결제 내역이 남아 있네요. 다만 법에 따라 일정 기간 보관해야 하는 정보도 있어요.",
+                "de": "Ich sehe hier Ihren Namen, Ihre Kontaktdaten und Ihren Zahlungsverlauf. Manche Daten müssen allerdings gesetzlich eine Zeit lang aufbewahrt werden.",
+                "en": "I can see your name, contact details, and payment history. Some information, though, has to be kept for a certain period by law."
               },
               {
-                "ko": "그럼 삭제할 수 있는 정보와 계속 보관되는 정보가 무엇인지 알려 주세요.",
-                "de": "Dann teilen Sie mir bitte mit, welche Daten gelöscht werden können und welche weiter aufbewahrt werden.",
-                "en": "Then please tell me which information can be deleted and which will continue to be retained."
+                "ko": "그럼 바로 삭제할 수 있는 정보랑 계속 보관되는 정보를 나눠서 알려 주시겠어요?",
+                "de": "Könnten Sie mir dann getrennt sagen, welche Daten sofort gelöscht werden können und welche aufbewahrt werden?",
+                "en": "Then could you tell me separately which information can be deleted right away and which will be kept?"
               },
               {
-                "ko": "먼저 확인한 뒤 삭제할 수 있는 정보와 계속 보관되는 정보를 안내해 드리겠습니다.",
-                "de": "Nach der Prüfung erläutere ich Ihnen, welche Daten gelöscht werden können und welche weiter aufbewahrt werden.",
-                "en": "I'll check first, then explain which information can be deleted and which will be kept."
+                "ko": "네, 확인해서 따로 정리해 드릴게요.",
+                "de": "Ja, ich prüfe das und stelle es Ihnen getrennt zusammen.",
+                "en": "Sure, I'll check and lay it out for you separately."
               },
               {
-                "ko": "네. 본인 확인 후 요청을 접수하고, 처리 결과를 등록된 이메일로 보내 드리겠습니다.",
-                "de": "Ja. Nach der Identitätsprüfung nehmen wir Ihren Antrag auf und senden das Ergebnis an die hinterlegte E-Mail-Adresse.",
-                "en": "Yes. After identity verification, we will record your request and send the outcome to the email address on file."
+                "ko": "네, 본인 확인을 하고 나서 요청을 접수하고, 결과는 등록된 이메일로 보내 드릴게요.",
+                "de": "Gut. Nach der Identitätsprüfung nehmen wir Ihren Antrag auf und schicken das Ergebnis an Ihre hinterlegte E-Mail-Adresse.",
+                "en": "Okay. After we verify your identity, we'll log your request and send the result to the email on file."
               }
             ],
             "correctIndex": 0
@@ -6250,20 +6250,20 @@
           "id": "quest_b2_w10_privacy_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Dann teilen Sie mir bitte mit, welche Daten gelöscht werden können und welche weiter aufbewahrt werden.",
-            "promptEn": "Then please tell me which information can be deleted and which will continue to be retained.",
+            "promptDe": "Könnten Sie mir dann getrennt sagen, welche Daten sofort gelöscht werden können und welche aufbewahrt werden?",
+            "promptEn": "Then could you tell me separately which information can be deleted right away and which will be kept?",
             "options": [
               {
-                "ko": "그럼 삭제할 수 있는 정보와 계속 보관되는 정보가 무엇인지 알려 주세요."
+                "ko": "그럼 바로 삭제할 수 있는 정보랑 계속 보관되는 정보를 나눠서 알려 주시겠어요?"
               },
               {
-                "ko": "몇 년 전에 가입한 계정인데 지금 어떤 정보가 저장되어 있는지와 보관해야 하는 정보가 있는지 확인하고 싶습니다."
+                "ko": "몇 년 전에 가입한 계정인데요, 지금 어떤 정보가 저장돼 있는지 알고 싶어서요."
               },
               {
-                "ko": "네, 더 이상 이용할 계획은 없지만 처리 결과는 이메일로 받아 보고 싶습니다."
+                "ko": "더 이상 쓸 일은 없어서요. 처리 결과는 이메일로 받고 싶어요."
               },
               {
-                "ko": "확인 절차는 어떻게 하면 되나요?"
+                "ko": "인증은 어떻게 하면 돼요?"
               }
             ],
             "correctIndex": 0
@@ -6273,14 +6273,14 @@
           "id": "quest_b2_w10_privacy_build",
           "type": "satzBauen",
           "data": {
-            "targetKo": "확인 절차는 어떻게 하면 되나요?",
-            "promptDe": "Wie läuft die Prüfung ab?",
-            "promptEn": "How does the verification process work?",
+            "targetKo": "인증은 어떻게 하면 돼요?",
+            "promptDe": "Wie läuft die Bestätigung ab?",
+            "promptEn": "How do I verify it?",
             "distractors": [
               "인증 링크를",
               "본인 확인"
             ],
-            "audioKo": "확인 절차는 어떻게 하면 되나요?",
+            "audioKo": "인증은 어떻게 하면 돼요?",
             "matchRecordingOrder": true
           }
         }
@@ -6407,9 +6407,9 @@
       "dialog": [
         {
           "speaker": "moderator",
-          "ko": "이번 지하철 광고 비용을 둘러싸고 회원들 사이에 의견이 갈렸어.",
-          "de": "Bei den Kosten für diese U-Bahn-Werbung gehen die Meinungen unter den Mitgliedern auseinander.",
-          "en": "Members are divided over the cost of this subway ad."
+          "ko": "이번 지하철 광고 비용 때문에 회원들 의견이 갈렸어.",
+          "de": "Wegen der Kosten für die U-Bahn-Werbung sind sich die Mitglieder uneinig.",
+          "en": "The members are split over the cost of this subway ad."
         },
         {
           "speaker": "user",
@@ -6419,15 +6419,15 @@
         },
         {
           "speaker": "moderator",
-          "ko": "모금 총액을 공개하자는 쪽과 개인 정보라 안 된다는 쪽으로 나뉘었어.",
-          "de": "Die einen wollen die Gesamtsumme der Spenden veröffentlichen, die anderen sagen, das seien persönliche Daten.",
-          "en": "Some want to disclose the total amount raised, while others say that would involve personal information."
+          "ko": "모금 총액을 공개하자는 쪽이랑, 개인 정보라서 안 된다는 쪽으로 나뉘었어.",
+          "de": "Die einen wollen die Gesamtsumme der Spenden veröffentlichen, die anderen sagen, das geht nicht, weil es um persönliche Daten geht.",
+          "en": "Some want to publish the total raised, and others say we can't because it's personal information."
         },
         {
           "speaker": "user",
-          "ko": "총액을 정확히 밝힌다는 점에서 투명하기는 하지만 개인별 금액이 드러날까 봐 걱정하는 사람도 있겠다.",
-          "de": "Die genaue Gesamtsumme offenzulegen wäre zwar transparent, aber manche haben sicher Angst, dass dadurch einzelne Beiträge erkennbar werden.",
-          "en": "Publishing the exact total would be transparent, but I can see why some people worry that individual contributions might be exposed."
+          "ko": "총액을 밝히면 투명하긴 한데, 누가 얼마 냈는지 드러날까 봐 걱정하는 사람도 있겠다.",
+          "de": "Die Gesamtsumme offenzulegen wäre zwar transparent, aber manche haben bestimmt Angst, dass man sieht, wer wie viel gegeben hat.",
+          "en": "Publishing the total would be transparent, but some people probably worry it'll show who gave how much."
         },
         {
           "speaker": "moderator",
@@ -6443,9 +6443,9 @@
         },
         {
           "speaker": "moderator",
-          "ko": "그거 괜찮다. 개인 정보를 지킨다는 점에서도 그게 더 낫겠어.",
-          "de": "Das klingt gut. Auch was den Schutz persönlicher Daten angeht, wäre das besser.",
-          "en": "That sounds good. It'd be better in terms of protecting personal information too."
+          "ko": "오, 그거 괜찮다. 개인 정보 생각하면 그게 더 낫겠어.",
+          "de": "Oh, das klingt gut. Wenn man an die persönlichen Daten denkt, ist das besser.",
+          "en": "Oh, that's a good idea. With personal information in mind, that'd be better."
         },
         {
           "speaker": "user",
@@ -6465,7 +6465,7 @@
           "id": "quest_b2_w10_fandom_hear",
           "type": "hoerverstehen",
           "data": {
-            "audioKo": "총액을 정확히 밝힌다는 점에서 투명하기는 하지만 개인별 금액이 드러날까 봐 걱정하는 사람도 있겠다.",
+            "audioKo": "총액을 밝히면 투명하긴 한데, 누가 얼마 냈는지 드러날까 봐 걱정하는 사람도 있겠다.",
             "options": [
               {
                 "de": "Auch wenn es transparent ist, die genaue Gesamtsumme offenzulegen, gibt es sicher Leute, die befürchten, dass dabei einzelne Beträge sichtbar werden.",
@@ -6491,14 +6491,14 @@
           "id": "quest_b2_w10_fandom_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Das klingt gut. Auch was den Schutz persönlicher Daten angeht, wäre das besser.",
-            "promptEn": "That sounds good. It'd be better in terms of protecting personal information too.",
+            "promptDe": "Oh, das klingt gut. Wenn man an die persönlichen Daten denkt, ist das besser.",
+            "promptEn": "Oh, that's a good idea. With personal information in mind, that'd be better.",
             "options": [
               {
-                "ko": "그거 괜찮다. 개인 정보를 지킨다는 점에서도 그게 더 낫겠어."
+                "ko": "오, 그거 괜찮다. 개인 정보 생각하면 그게 더 낫겠어."
               },
               {
-                "ko": "모금 총액을 공개하자는 쪽과 개인 정보라 안 된다는 쪽으로 나뉘었어."
+                "ko": "모금 총액을 공개하자는 쪽이랑, 개인 정보라서 안 된다는 쪽으로 나뉘었어."
               },
               {
                 "ko": "맞아. 그렇다고 아예 숨기면 신뢰를 잃을 수도 있고."
@@ -6655,7 +6655,7 @@
         },
         {
           "speaker": "andrea",
-          "ko": "어떤 자료가 더 필요합니까?",
+          "ko": "어떤 자료가 더 필요할까요?",
           "de": "Welche Daten brauchen wir zusätzlich?",
           "en": "What additional data do we need?"
         },
@@ -6673,9 +6673,9 @@
         },
         {
           "speaker": "user",
-          "ko": "아닙니다. 오늘은 범위를 좁혀 임시 결정으로 남기고, 다음 회의에서 보완 자료를 검토하자는 제안입니다.",
-          "de": "Nein. Ich schlage vor, heute eine enger gefasste vorläufige Entscheidung festzuhalten und die ergänzenden Unterlagen in der nächsten Sitzung zu prüfen.",
-          "en": "No. I propose that we record a narrower interim decision today and review the additional evidence at the next meeting."
+          "ko": "아닙니다. 오늘은 범위를 좁혀서 임시 결정으로 두고, 보완 자료는 다음 회의에서 검토하면 좋겠습니다.",
+          "de": "Nein. Ich schlage vor, heute eine enger gefasste vorläufige Entscheidung zu treffen und die ergänzenden Unterlagen in der nächsten Sitzung zu prüfen.",
+          "en": "No. I'd suggest we make a narrower interim decision today and review the additional evidence at the next meeting."
         },
         {
           "speaker": "andrea",
@@ -6715,17 +6715,17 @@
           "id": "quest_b2_meeting_hold_for_evidence_2026_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Nein. Ich schlage vor, heute eine enger gefasste vorläufige Entscheidung festzuhalten und die ergänzenden Unterlagen in der nächsten Sitzung zu prüfen.",
-            "promptEn": "No. I propose that we record a narrower interim decision today and review the additional evidence at the next meeting.",
+            "promptDe": "Nein. Ich schlage vor, heute eine enger gefasste vorläufige Entscheidung zu treffen und die ergänzenden Unterlagen in der nächsten Sitzung zu prüfen.",
+            "promptEn": "No. I'd suggest we make a narrower interim decision today and review the additional evidence at the next meeting.",
             "options": [
               {
-                "ko": "아닙니다. 오늘은 범위를 좁혀 임시 결정으로 남기고, 다음 회의에서 보완 자료를 검토하자는 제안입니다."
+                "ko": "아닙니다. 오늘은 범위를 좁혀서 임시 결정으로 두고, 보완 자료는 다음 회의에서 검토하면 좋겠습니다."
               },
               {
                 "ko": "오늘 안에 이 제안을 확정하면 좋겠습니다."
               },
               {
-                "ko": "어떤 자료가 더 필요합니까?"
+                "ko": "어떤 자료가 더 필요할까요?"
               },
               {
                 "ko": "그 부분은 다음 보고서에서 보자는 뜻인가요?"
@@ -6837,13 +6837,13 @@
         },
         {
           "speaker": "hyuna",
-          "ko": "좋아요. 제작 방법 설명은 우리가 추측해서 쓰지 말고 장인에게 확인해요.",
+          "ko": "좋아요. 제작 방법 설명은 우리가 추측해서 쓰지 말고 장인분께 확인받아요.",
           "de": "Gut. Wie das Papier hergestellt wird, sollten wir uns von der Person erklären lassen, die es fertigt. Raten wir lieber nicht.",
           "en": "Good. We shouldn't guess how to describe the making process; let's have the craftsperson confirm it."
         },
         {
           "speaker": "user",
-          "ko": "자막 초안을 먼저 보내고, 공개하기 싫은 장면이 있으면 빼 달라고 하겠습니다.",
+          "ko": "자막 초안을 먼저 보내고, 공개하기 싫은 장면이 있으면 빼 달라고 말씀드릴게요.",
           "de": "Ich schicke zuerst einen Untertitelentwurf und bitte sie, Szenen zu markieren, die nicht veröffentlicht werden sollen.",
           "en": "I'll send the draft captions first and ask them to flag any scenes they don't want published."
         },
@@ -6855,13 +6855,13 @@
         },
         {
           "speaker": "user",
-          "ko": "맞아요. 게시 전 확인 범위까지 문서로 정리할게요.",
+          "ko": "맞아요. 올리기 전에 뭘 다시 확인받을지도 문서로 정리해 둘게요.",
           "de": "Genau. Ich halte auch schriftlich fest, was vor der Veröffentlichung noch einmal bestätigt werden soll.",
           "en": "Right. I'll also put in writing what should be checked again before publication."
         },
         {
           "speaker": "hyuna",
-          "ko": "그러면 작업실도 무엇이 나가는지 알고 결정할 수 있겠네요.",
+          "ko": "그럼 작업실에서도 뭐가 나가는지 알고 결정할 수 있겠네요.",
           "de": "Dann kann die Werkstatt entscheiden, während sie weiß, was tatsächlich veröffentlicht wird.",
           "en": "Then the workshop can decide knowing exactly what will be published."
         }
@@ -6913,10 +6913,10 @@
                 "ko": "작업실에서 촬영은 가능하다고 했는데, 작업 전 과정을 공개하는 건 부담스럽다고 했어요."
               },
               {
-                "ko": "좋아요. 제작 방법 설명은 우리가 추측해서 쓰지 말고 장인에게 확인해요."
+                "ko": "좋아요. 제작 방법 설명은 우리가 추측해서 쓰지 말고 장인분께 확인받아요."
               },
               {
-                "ko": "그러면 작업실도 무엇이 나가는지 알고 결정할 수 있겠네요."
+                "ko": "그럼 작업실에서도 뭐가 나가는지 알고 결정할 수 있겠네요."
               }
             ],
             "correctIndex": 0
@@ -6929,8 +6929,8 @@
             "concept_b2_precise_requests"
           ],
           "data": {
-            "targetKo": "자막 초안을 먼저 보내고, 공개하기 싫은 장면이 있으면 빼 달라고 하겠습니다.",
-            "audioKo": "자막 초안을 먼저 보내고, 공개하기 싫은 장면이 있으면 빼 달라고 하겠습니다.",
+            "targetKo": "자막 초안을 먼저 보내고, 공개하기 싫은 장면이 있으면 빼 달라고 말씀드릴게요.",
+            "audioKo": "자막 초안을 먼저 보내고, 공개하기 싫은 장면이 있으면 빼 달라고 말씀드릴게요.",
             "promptDe": "Ich schicke zuerst einen Untertitelentwurf und bitte sie, Szenen zu markieren, die nicht veröffentlicht werden sollen.",
             "promptEn": "I'll send the draft captions first and ask them to flag any scenes they don't want published.",
             "distractors": [
@@ -7025,14 +7025,14 @@
         {
           "speaker": "daniel",
           "ko": "저는 옆에서 북 치시는 분도 진짜 인상적이었어요. 그냥 박자만 맞추는 줄 알았는데 중간중간 ‘좋다!’ 하면서 계속 반응하시던데요?",
-          "de": "Ich fand auch den Mann an der Trommel sehr beeindruckend. Ich dachte, er hält nur den Rhythmus, aber zwischendurch reagierte er immer wieder mit „Jota!“.",
-          "en": "I was really impressed by the person playing the drum too. I thought he was just keeping the beat, but he kept responding with 'Jota!' in between."
+          "de": "Ich fand auch die Person an der Trommel sehr beeindruckend. Ich dachte, sie hält nur den Rhythmus, aber zwischendurch hat sie immer wieder mit „Jota!“ reagiert.",
+          "en": "I was really impressed by the person playing the drum too. I thought they were just keeping the beat, but they kept responding with 'Jota!' in between."
         },
         {
           "speaker": "user",
-          "ko": "맞아요. 그분을 고수라고 해요. 북도 치고 추임새도 넣으면서 소리꾼이랑 계속 호흡해요. 관객도 ‘얼씨구’, ‘좋다’ 같은 추임새를 넣을 수 있고요.",
-          "de": "Genau. Diese Person nennt man Gosu. Der Gosu spielt die Trommel, ruft Chueimsae und reagiert ständig auf den Sänger. Auch das Publikum kann Rufe wie „Eolssigu!“ oder „Jota!“ einwerfen.",
-          "en": "Right. That person is called the gosu. The gosu plays the drum, adds chueimsae calls, and keeps responding to the singer. The audience can also join in with calls like 'Eolssigu!' or 'Jota!'"
+          "ko": "맞아요, 그분이 고수예요. 북 치면서 추임새도 넣고요. 관객도 ‘얼씨구’, ‘좋다’ 하고 같이 넣을 수 있어요.",
+          "de": "Genau, das ist der Gosu. Der Gosu trommelt und ruft dabei Chueimsae. Auch das Publikum kann mit „Eolssigu!“ oder „Jota!“ einstimmen.",
+          "en": "Right, that's the gosu. The gosu drums and adds chueimsae calls. The audience can join in too, with 'Eolssigu!' or 'Jota!'"
         },
         {
           "speaker": "daniel",
@@ -7971,7 +7971,7 @@
         },
         {
           "speaker": "user",
-          "ko": "그러면 삼각대는 벽 쪽으로 붙이고, 한 장면도 짧게 갈게요.",
+          "ko": "그러면 삼각대는 벽 쪽으로 붙이고, 한 장면씩 짧게 찍을게요.",
           "de": "Dann stelle ich das Stativ an die Wand und halte jede Einstellung kurz.",
           "en": "Then I'll keep the tripod against the wall and keep each shot short."
         },
@@ -8041,7 +8041,7 @@
                 "ko": "이 골목, 화면은 진짜 좋은데 오후엔 사람이 끊이질 않네요."
               },
               {
-                "ko": "그러면 삼각대는 벽 쪽으로 붙이고, 한 장면도 짧게 갈게요."
+                "ko": "그러면 삼각대는 벽 쪽으로 붙이고, 한 장면씩 짧게 찍을게요."
               },
               {
                 "ko": "맞아요. 여기서는 예쁜 화면보다 사람들이 계속 생활하는 게 먼저예요."
@@ -8155,9 +8155,9 @@
         },
         {
           "speaker": "user",
-          "ko": "맞아요 ㅋㅋ. 원래 쓰임은 따로 설명하고, 이 장면은 우리가 새로 연출했다고 표시해요.",
-          "de": "Genau, haha. Wir erklären die ursprüngliche Verwendung separat und kennzeichnen die Szene als unsere eigene Neuinterpretation.",
-          "en": "Exactly haha. Let's explain the original use separately and label this scene as our own reinterpretation."
+          "ko": "맞아요, 그럼 큰일이죠. 원래 쓰임은 따로 설명하고, 이 장면은 우리가 새로 연출했다고 표시해요.",
+          "de": "Allerdings. Wir erklären die ursprüngliche Verwendung separat und kennzeichnen die Szene als unsere eigene Inszenierung.",
+          "en": "Exactly, that'd be bad. Let's explain the original use separately and label this scene as our own staging."
         },
         {
           "speaker": "daniel",
@@ -8173,7 +8173,7 @@
         },
         {
           "speaker": "daniel",
-          "ko": "네. 그래야 짧게 잘라도 둘이 섞여서 새 전통 하나 만드는 일은 없겠네요.",
+          "ko": "네. 그래야 짧게 잘려도 둘이 섞여서 없던 전통이 생기는 일은 없겠네요.",
           "de": "Ja. Dann vermischen wir beides auch in einem kurzen Schnitt nicht so, dass plötzlich eine neue 'Tradition' entsteht.",
           "en": "Right. Then even if we cut it short, we won't accidentally blend the two into some 'new tradition.'"
         }
@@ -8197,8 +8197,8 @@
                 "en": "I think pairing traditional jewelry with modern clothes would look amazing in this video."
               },
               {
-                "de": "Genau, haha. Wir erklären die ursprüngliche Verwendung separat und kennzeichnen die Szene als unsere eigene Neuinterpretation.",
-                "en": "Exactly haha. Let's explain the original use separately and label this scene as our own reinterpretation."
+                "de": "Allerdings. Wir erklären die ursprüngliche Verwendung separat und kennzeichnen die Szene als unsere eigene Inszenierung.",
+                "en": "Exactly, that'd be bad. Let's explain the original use separately and label this scene as our own staging."
               },
               {
                 "de": "Dann trenne ich beim Dreh von Anfang an die Ordner für Referenzmaterial und die neu inszenierten Szenen.",
@@ -8225,10 +8225,10 @@
                 "ko": "이번 영상에서 전통 장신구를 현대 의상에 같이 쓰면 진짜 예쁠 것 같아요."
               },
               {
-                "ko": "맞아요 ㅋㅋ. 원래 쓰임은 따로 설명하고, 이 장면은 우리가 새로 연출했다고 표시해요."
+                "ko": "맞아요, 그럼 큰일이죠. 원래 쓰임은 따로 설명하고, 이 장면은 우리가 새로 연출했다고 표시해요."
               },
               {
-                "ko": "네. 그래야 짧게 잘라도 둘이 섞여서 새 전통 하나 만드는 일은 없겠네요."
+                "ko": "네. 그래야 짧게 잘려도 둘이 섞여서 없던 전통이 생기는 일은 없겠네요."
               }
             ],
             "correctIndex": 0
@@ -8241,8 +8241,8 @@
             "concept_b2_opinion"
           ],
           "data": {
-            "targetKo": "네. 그래야 짧게 잘라도 둘이 섞여서 새 전통 하나 만드는 일은 없겠네요.",
-            "audioKo": "네. 그래야 짧게 잘라도 둘이 섞여서 새 전통 하나 만드는 일은 없겠네요.",
+            "targetKo": "네. 그래야 짧게 잘려도 둘이 섞여서 없던 전통이 생기는 일은 없겠네요.",
+            "audioKo": "네. 그래야 짧게 잘려도 둘이 섞여서 없던 전통이 생기는 일은 없겠네요.",
             "promptDe": "Ja. Dann vermischen wir beides auch in einem kurzen Schnitt nicht so, dass plötzlich eine neue 'Tradition' entsteht.",
             "promptEn": "Right. Then even if we cut it short, we won't accidentally blend the two into some 'new tradition.'",
             "distractors": [
@@ -8360,7 +8360,7 @@
         },
         {
           "speaker": "daniel",
-          "ko": "좋아요. 경주가 정상회의 배경화면으로만 남으면 너무 아깝잖아요.",
+          "ko": "좋아요. 경주가 정상회의 배경으로만 기억되면 너무 아깝잖아요.",
           "de": "Gut. Es wäre schade, wenn Gyeongju am Ende nur als Kulisse für ein Gipfeltreffen hängen bliebe.",
           "en": "Sounds good. It'd be a shame if Gyeongju were remembered only as a backdrop for a summit."
         }
@@ -8415,7 +8415,7 @@
                 "ko": "좋아요. 다만 ‘APEC 도시’랑 경주가 원래 가진 문화유산을 한 덩어리로 섞지만 말아요."
               },
               {
-                "ko": "좋아요. 경주가 정상회의 배경화면으로만 남으면 너무 아깝잖아요."
+                "ko": "좋아요. 경주가 정상회의 배경으로만 기억되면 너무 아깝잖아요."
               }
             ],
             "correctIndex": 0
@@ -8428,8 +8428,8 @@
             "concept_b2_opinion"
           ],
           "data": {
-            "targetKo": "좋아요. 경주가 정상회의 배경화면으로만 남으면 너무 아깝잖아요.",
-            "audioKo": "좋아요. 경주가 정상회의 배경화면으로만 남으면 너무 아깝잖아요.",
+            "targetKo": "좋아요. 경주가 정상회의 배경으로만 기억되면 너무 아깝잖아요.",
+            "audioKo": "좋아요. 경주가 정상회의 배경으로만 기억되면 너무 아깝잖아요.",
             "promptDe": "Gut. Es wäre schade, wenn Gyeongju am Ende nur als Kulisse für ein Gipfeltreffen hängen bliebe.",
             "promptEn": "Sounds good. It'd be a shame if Gyeongju were remembered only as a backdrop for a summit.",
             "distractors": [
@@ -8517,21 +8517,21 @@
       "dialog": [
         {
           "speaker": "user",
-          "ko": "수진아, 나 다음 주에 경주 답사 가려고. APEC 이후에 도시 소개가 어떻게 달라졌는지도 좀 보고 오려고.",
-          "de": "Sujin, ich fahre nächste Woche für eine Feldrecherche nach Gyeongju. Ich will auch schauen, wie sich die Darstellung der Stadt seit der APEC verändert hat.",
-          "en": "Sujin, I'm going to Gyeongju for fieldwork next week. I also want to see how the city has been presented differently since APEC."
+          "ko": "수진아, 나 다음 주에 경주로 답사 가. APEC 이후에 도시 소개가 어떻게 바뀌었는지도 좀 보려고.",
+          "de": "Sujin, ich fahre nächste Woche zur Feldrecherche nach Gyeongju. Ich will auch sehen, wie sich die Vorstellung der Stadt seit der APEC verändert hat.",
+          "en": "Sujin, I'm going to Gyeongju for fieldwork next week. I also want to see how the city's been presented since APEC."
         },
         {
           "speaker": "sujin",
-          "ko": "또 사진보다 메모를 더 많이 찍어 오는 거 아니야? ㅋㅋ",
-          "de": "Kommst du wieder mit mehr Notizen als Fotos zurück? haha",
-          "en": "Are you going to come back with more notes than photos again? haha"
+          "ko": "너 또 사진보다 메모를 더 많이 해 오는 거 아니야?",
+          "de": "Kommst du wieder mit mehr Notizen als Fotos zurück?",
+          "en": "Are you going to come back with more notes than photos again?"
         },
         {
           "speaker": "user",
-          "ko": "그럴 수도 있지 ㅋㅋ. 근데 행사 홍보 문구랑 원래 문화유산 설명은 따로 봐야 하잖아.",
-          "de": "Kann passieren, haha. Aber Werbetexte zur Veranstaltung und die eigentlichen Erklärungen zum Kulturerbe muss ich getrennt betrachten.",
-          "en": "Could happen haha. But I need to separate the event's promotional wording from the original heritage explanations."
+          "ko": "그럴 수도 있지. 근데 행사 홍보 문구랑 원래 문화유산 설명은 따로 봐야 하잖아.",
+          "de": "Kann gut sein. Aber Werbetexte zur Veranstaltung und die eigentlichen Erklärungen zum Kulturerbe muss ich getrennt betrachten.",
+          "en": "Could be. But I have to look at the event's promotional wording separately from the actual heritage explanations."
         },
         {
           "speaker": "sujin",
@@ -8547,9 +8547,9 @@
         },
         {
           "speaker": "sujin",
-          "ko": "역시 ㅋㅋ. 경주 가서도 감상보다 검증부터 하네.",
-          "de": "Typisch, haha. Selbst in Gyeongju kommt bei dir erst die Prüfung und dann der Eindruck.",
-          "en": "Of course haha. You go to Gyeongju and still verify things before you let yourself have an impression."
+          "ko": "역시. 경주까지 가서도 감상보다 검증부터 하네.",
+          "de": "Typisch. Selbst in Gyeongju kommt bei dir erst die Prüfung und dann der Eindruck.",
+          "en": "Of course. Even in Gyeongju, you verify things before you let yourself enjoy them."
         }
       ],
       "quests": [
@@ -8560,19 +8560,19 @@
             "concept_b2_opinion"
           ],
           "data": {
-            "audioKo": "또 사진보다 메모를 더 많이 찍어 오는 거 아니야? ㅋㅋ",
+            "audioKo": "너 또 사진보다 메모를 더 많이 해 오는 거 아니야?",
             "options": [
               {
-                "de": "Kommst du wieder mit mehr Notizen als Fotos zurück? haha",
-                "en": "Are you going to come back with more notes than photos again? haha"
+                "de": "Kommst du wieder mit mehr Notizen als Fotos zurück?",
+                "en": "Are you going to come back with more notes than photos again?"
               },
               {
-                "de": "Sujin, ich fahre nächste Woche für eine Feldrecherche nach Gyeongju. Ich will auch schauen, wie sich die Darstellung der Stadt seit der APEC verändert hat.",
-                "en": "Sujin, I'm going to Gyeongju for fieldwork next week. I also want to see how the city has been presented differently since APEC."
+                "de": "Sujin, ich fahre nächste Woche zur Feldrecherche nach Gyeongju. Ich will auch sehen, wie sich die Vorstellung der Stadt seit der APEC verändert hat.",
+                "en": "Sujin, I'm going to Gyeongju for fieldwork next week. I also want to see how the city's been presented since APEC."
               },
               {
-                "de": "Kann passieren, haha. Aber Werbetexte zur Veranstaltung und die eigentlichen Erklärungen zum Kulturerbe muss ich getrennt betrachten.",
-                "en": "Could happen haha. But I need to separate the event's promotional wording from the original heritage explanations."
+                "de": "Kann gut sein. Aber Werbetexte zur Veranstaltung und die eigentlichen Erklärungen zum Kulturerbe muss ich getrennt betrachten.",
+                "en": "Could be. But I have to look at the event's promotional wording separately from the actual heritage explanations."
               },
               {
                 "de": "Dann wäre es spannend zu vergleichen, welche Orte wegen der Veranstaltung besonders oft vorgestellt wurden und welche schon vorher bekannt waren.",
@@ -8596,13 +8596,13 @@
                 "ko": "응. 현장에서 느낀 건 메모로 남기고, 연대나 역사 사실은 자료로 다시 확인하려고."
               },
               {
-                "ko": "수진아, 나 다음 주에 경주 답사 가려고. APEC 이후에 도시 소개가 어떻게 달라졌는지도 좀 보고 오려고."
+                "ko": "수진아, 나 다음 주에 경주로 답사 가. APEC 이후에 도시 소개가 어떻게 바뀌었는지도 좀 보려고."
               },
               {
-                "ko": "그럴 수도 있지 ㅋㅋ. 근데 행사 홍보 문구랑 원래 문화유산 설명은 따로 봐야 하잖아."
+                "ko": "그럴 수도 있지. 근데 행사 홍보 문구랑 원래 문화유산 설명은 따로 봐야 하잖아."
               },
               {
-                "ko": "역시 ㅋㅋ. 경주 가서도 감상보다 검증부터 하네."
+                "ko": "역시. 경주까지 가서도 감상보다 검증부터 하네."
               }
             ],
             "correctIndex": 0
@@ -8615,10 +8615,10 @@
             "concept_b2_opinion"
           ],
           "data": {
-            "targetKo": "역시 ㅋㅋ. 경주 가서도 감상보다 검증부터 하네.",
-            "audioKo": "역시 ㅋㅋ. 경주 가서도 감상보다 검증부터 하네.",
-            "promptDe": "Typisch, haha. Selbst in Gyeongju kommt bei dir erst die Prüfung und dann der Eindruck.",
-            "promptEn": "Of course haha. You go to Gyeongju and still verify things before you let yourself have an impression.",
+            "targetKo": "역시. 경주까지 가서도 감상보다 검증부터 하네.",
+            "audioKo": "역시. 경주까지 가서도 감상보다 검증부터 하네.",
+            "promptDe": "Typisch. Selbst in Gyeongju kommt bei dir erst die Prüfung und dann der Eindruck.",
+            "promptEn": "Of course. Even in Gyeongju, you verify things before you let yourself enjoy them.",
             "distractors": [
               "아마 다음에",
               "그냥 아무거나",
@@ -8728,9 +8728,9 @@
         },
         {
           "speaker": "user",
-          "ko": "응, 알겠어요. 역시 우리 아빠 최고야 ㅎㅎ.",
-          "de": "Okay, verstanden. Mein Papa ist eben der Beste, haha.",
-          "en": "Okay, got it. My dad is the best haha."
+          "ko": "응, 알겠어. 역시 우리 아빠 최고야.",
+          "de": "Okay, verstanden. Mein Papa ist eben der Beste.",
+          "en": "Okay, got it. My dad is the best."
         },
         {
           "speaker": "byeongcheol",
@@ -8776,11 +8776,11 @@
             "concept_b2_advanced"
           ],
           "data": {
-            "promptDe": "Okay, verstanden. Mein Papa ist eben der Beste, haha.",
-            "promptEn": "Okay, got it. My dad is the best haha.",
+            "promptDe": "Okay, verstanden. Mein Papa ist eben der Beste.",
+            "promptEn": "Okay, got it. My dad is the best.",
             "options": [
               {
-                "ko": "응, 알겠어요. 역시 우리 아빠 최고야 ㅎㅎ."
+                "ko": "응, 알겠어. 역시 우리 아빠 최고야."
               },
               {
                 "ko": "아빠, 근데 요새 우리 에어컨 맨날 켜는데 전기요금 엄청 나오겠지?"

@@ -164,7 +164,7 @@ const placementDiagnosticQuestions = <PlacementDiagnosticQuestion>[
     skill: PlacementDiagnosticSkill.meaning,
     promptDe: 'Was ist tatsächlich passiert?',
     promptEn: 'What actually happened?',
-    korean: '길이 막힐 줄 알았으면 좀 더 일찍 나왔을 텐데요. 결국 약속 시간에 늦었어요.',
+    korean: '결국 약속 시간에 늦었어요. 길이 이렇게 막힐 줄 알았으면 좀 더 일찍 나왔을 텐데요.',
     choicesDe: [
       "Die Person fuhr früher los, kam aber dennoch zu spät.",
       "Die Person sagte den Termin wegen des Staus noch rechtzeitig ab.",

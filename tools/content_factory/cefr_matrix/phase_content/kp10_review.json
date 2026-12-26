@@ -16,16 +16,16 @@
     },
     {
       "taskId": "KP10:production:01",
-      "sha256": "ae5c3d03cbc859aa473418f9fe47fba822c1bde8093f3dbd5593f07fe5e5272c",
+      "sha256": "c736f434144e7ee0db41f3c7166ec28fc5f1b7e25c2fb0dabbb9209eb0219e1a",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Actual ongoing reading/writing interrupted, not intention only. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer."
+      "note": "KO/EN/DE bounded production review: Actual ongoing reading/writing interrupted, not intention only. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP10:grammar:02",
@@ -42,16 +42,16 @@
     },
     {
       "taskId": "KP10:production:02",
-      "sha256": "c4600bf10eeda780705c2ec2e5bf82e56a051ad46b4739a341c9f38c00769774",
+      "sha256": "501831a5ef5222deb9faffcb2dbe5a77514326fef6787d542ae4f774399dc714",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Intention changed before the intended action is asserted complete. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer."
+      "note": "KO/EN/DE bounded production review: Intention changed before the intended action is asserted complete. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP10:grammar:03",
@@ -68,16 +68,16 @@
     },
     {
       "taskId": "KP10:production:03",
-      "sha256": "9ecfe0efd4cd433a4e95cbd88dbb9c6c06368f6f75e9018953696620aea75522",
+      "sha256": "b7d245c3f04d5856735c684b58c461b70830b5908559192df7b11b36f56cbb73",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Result discovered after opening/asking; no prior prediction as observation. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer."
+      "note": "KO/EN/DE bounded production review: Result discovered after opening/asking; no prior prediction as observation. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP10:grammar:04",
@@ -94,16 +94,16 @@
     },
     {
       "taskId": "KP10:production:04",
-      "sha256": "2082753fe6defd203c6514de17a54afdbf42a3ba3c2b5c13ca6d596bb35e4f59",
+      "sha256": "11dc91410fe8aa48e12fbf48248e224810cadcd7c6e987fc62dc1031920c80fd",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Same actor occupied with searching/meeting cannot answer/eat; no blanket because mapping. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production review: Same actor occupied with searching/meeting cannot answer/eat; no blanket because mapping. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP10:grammar:05",
@@ -120,16 +120,16 @@
     },
     {
       "taskId": "KP10:production:05",
-      "sha256": "8477ba0bfadfb3c394a7987252b040d54a38f1de02a43cb8507c1c58edb6c904",
+      "sha256": "d8aa677f37ec2f8e3ffce833c2ba250243268a471a62bddeb57b76add5c8add4",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Fetched water/copied materials transferred to subsequent use at another place. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production review: Fetched water/copied materials transferred to subsequent use at another place. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP10:grammar:06",
@@ -146,16 +146,16 @@
     },
     {
       "taskId": "KP10:production:06",
-      "sha256": "29fbf79743acf0a92d506f4bc73e8a60091e47c4ab12a0584d8ce6e86a2986b9",
+      "sha256": "88a4b144695bb68cc9dfb2f1fb3fb24875757a3977e5516e50e3cd07ce54d30b",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Immediate succession preserves order, does not prove causal connection. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer."
+      "note": "KO/EN/DE bounded production review: Immediate succession preserves order, does not prove causal connection. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP10:grammar:07",
@@ -172,16 +172,16 @@
     },
     {
       "taskId": "KP10:production:07",
-      "sha256": "29fefd73b9d9e9b5db51edad019d6f47790fc53584278cf645357537410410f9",
+      "sha256": "2e7ff85da98496dd320193f0e62b65fc33f2372235182c4413043e12b6a246c3",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Completion used as reference point, distinct from ongoing action or guaranteed success. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production review: Completion used as reference point, distinct from ongoing action or guaranteed success. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP10:grammar:08",
@@ -198,16 +198,16 @@
     },
     {
       "taskId": "KP10:production:08",
-      "sha256": "90304cceaa033f6f4e51415b3fa0486e8eed794b9a73aa900cb443bfe69857ef",
+      "sha256": "724e5ffd38bdf0c75cb8740bec6165d4794171aa770f3484deb035c112eb2352",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Actual undesired deletion/deadline lapse, not fear without occurrence. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer."
+      "note": "KO/EN/DE bounded production review: Actual undesired deletion/deadline lapse, not fear without occurrence. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP10:grammar:09",
@@ -224,16 +224,16 @@
     },
     {
       "taskId": "KP10:production:09",
-      "sha256": "fec7b272a75dc9e96d823d880973af5c46b64c1c5782081032314130f4c59e0e",
+      "sha256": "d7ba9a52678bc47153f3fd7648dbb86a44e9101de60d1847b3de5f2fe9df8fb9",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Change continuing forward from present, no physical displacement. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production review: Change continuing forward from present, no physical displacement. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP10:grammar:10",
@@ -250,16 +250,16 @@
     },
     {
       "taskId": "KP10:production:10",
-      "sha256": "a3dd0903a4a00158fcb646b2c4d4a06957bdd186dcecb6ca9d0bd8396ebe76f8",
+      "sha256": "521f08efbe6a9a53c5c2e38b4fbe9c29274736c9185668b1a9af24c2f2628a09",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Process continuing from past to present, not movement of an object. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production review: Process continuing from past to present, not movement of an object. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP10:grammar:11",
@@ -276,16 +276,16 @@
     },
     {
       "taskId": "KP10:production:11",
-      "sha256": "3e97d02623102e860633c484199d503ce95b429aa10e620989f3c9046ac18ede",
+      "sha256": "571ff07526e416d7adfa61cfc4db35ce2482a85569b5f2daad0958366b06f654",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Result deliberately left in place; stated ventilation/visibility purpose preserved. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production review: Result deliberately left in place; stated ventilation/visibility purpose preserved. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP10:grammar:12",
@@ -302,16 +302,16 @@
     },
     {
       "taskId": "KP10:production:12",
-      "sha256": "dc0713321a52e62fcafcd6012d351710ae780ff210227debdfc38f66a759eb5b",
+      "sha256": "ed1bba57b35dd2836b51b77af8f74b0dda28d6654d4971222b01d5703a2eef93",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Preparation for explicit later need: meeting material or application number. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production review: Preparation for explicit later need: meeting material or application number. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP10:grammar:13",
@@ -328,16 +328,16 @@
     },
     {
       "taskId": "KP10:production:13",
-      "sha256": "afcbeb4668fe6ee1e00c2cbbe8209afc2e1061cd85a4663b8c0325cce4096cfa",
+      "sha256": "62b503b3eaadcfd12475a4c76c71ea559d58a96f1407176a594741e1dc94afb9",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Adjective state change, not all German werden/passive/future usages. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer."
+      "note": "KO/EN/DE bounded production review: Adjective state change, not all German werden/passive/future usages. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP10:grammar:14",
@@ -354,16 +354,16 @@
     },
     {
       "taskId": "KP10:production:14",
-      "sha256": "deec988afc251b3dbd170e72d3774b09216d7e88e02c5c8703faf20597b45848",
+      "sha256": "45a6a7526b95d7ae33c025aeddc9018156271bf57fa3bd13eacbada74111b761",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Reported result of consultation/checking, no reversed sequence or unconfirmed refund. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production review: Reported result of consultation/checking, no reversed sequence or unconfirmed refund. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP10:grammar:15",
@@ -380,16 +380,16 @@
     },
     {
       "taskId": "KP10:production:15",
-      "sha256": "933fe831d93a79ef7038ab85879fd28d27052bfc833b6669de95935d4e226f75",
+      "sha256": "4078c1e5a10be2bdad3b946375a5fa1c97e37776d8519a1431a5738aff72a0a9",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Completed first step then submission/saving, no chronology-to-cause inference. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer."
+      "note": "KO/EN/DE bounded production review: Completed first step then submission/saving, no chronology-to-cause inference. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP10:grammar:16",
@@ -406,16 +406,16 @@
     },
     {
       "taskId": "KP10:production:16",
-      "sha256": "9e4cc5f050e5042d986576f0c045f55ac054cbb5e507b24310b42dde33fbb4a3",
+      "sha256": "f658fd91ceb9c2b4c31d88a8a244a45807940210393f005e693f15f1e02c9b73",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Colloquial causal connection, traffic/file size direction preserved; formal report may reformulate. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer."
+      "note": "KO/EN/DE bounded production review: Colloquial causal connection, traffic/file size direction preserved; formal report may reformulate. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP10:grammar:17",
@@ -432,16 +432,16 @@
     },
     {
       "taskId": "KP10:production:17",
-      "sha256": "88ec93ee288d5c078139114eb532ea800144787f5afa21d36689e751bf158713",
+      "sha256": "d7ef42b62f0d5cb57133ffc6581cf3468638b89f173a2a107b335544fc642519",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production review: Resulting open/closed state, no invented agent or ongoing opening/closing action. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer."
+      "note": "KO/EN/DE bounded production review: Resulting open/closed state, no invented agent or ongoing opening/closing action. Distinct item conditions; unknown legitimate variants remain unscored, practice example contains no held-out answer. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP10:listening:01",
@@ -484,16 +484,16 @@
     },
     {
       "taskId": "KP10:writing:01",
-      "sha256": "82c6c866baaa2ce827571f961afcb8cefeb1c6ba202254f78a7fcaf75969b4a8",
+      "sha256": "58c8a8e7a8042dc6763b2989bf0993f0da71b0f89105d16ea67c046bbf59f630",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "Two required full free texts from same explicit fictional facts: formal record and first-person narrative, costs/numbers/source/uncertainty maintained. Corrected 동료의 도움으로. No keys, no automatic meaning or narrative-quality score."
+      "note": "Two required full free texts from same explicit fictional facts: formal record and first-person narrative, costs/numbers/source/uncertainty maintained. Corrected 동료의 도움으로. No keys, no automatic meaning or narrative-quality score. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP10:writing:02",

@@ -251,7 +251,7 @@ void main() {
         );
         final tiles = t.widgetList<SoriWordTile>(find.byType(SoriWordTile));
         expect(tiles.every((tile) => !tile.label.contains(' ')), isTrue);
-        for (final token in ['제', '번호', '여기', '적을게요']) {
+        for (final token in ['네', '제', '번호', '여기', '적을게요']) {
           await tap(
             t,
             find

@@ -67,7 +67,7 @@
     }
   },
   "L05.U04": {
-    "sourceKo": "마리아가 룸메이트에게 남긴 메모\n아린아, 설거지는 해 놨어. 세탁기는 아직 돌아가고 있어. 빨래가 다 되면 마당에 좀 널어 줄래? 저녁엔 내가 쓰레기를 버릴게.",
+    "sourceKo": "마리아가 룸메이트에게 남긴 메모\n아린아, 설거지는 해 놨어. 세탁기는 아직 돌아가고 있어. 빨래가 다 되면 베란다에 좀 널어 줄래? 저녁엔 내가 쓰레기를 버릴게.",
     "comprehension": {
       "skill": "reading",
       "prompt": {
@@ -75,7 +75,7 @@
         "de": "Was soll Arin wann erledigen? Was übernimmt Maria am Abend?",
         "en": "What does Arin need to do, and when? What will Maria do in the evening?"
       },
-      "sampleAnswerKo": "세탁기가 멈추면 빨래를 마당에 널면 돼요. 저녁에 쓰레기를 버리는 건 마리아가 해요.",
+      "sampleAnswerKo": "세탁기가 멈추면 빨래를 베란다에 널면 돼요. 저녁에 쓰레기를 버리는 건 마리아가 해요.",
       "feedback": {
         "ko": "세탁기가 아직 돌아가고 있어요. 빨래가 다 되면 아린이 널고, 저녁에는 마리아가 쓰레기를 버려요.",
         "de": "Die Maschine läuft noch. Arin hängt die Wäsche nach dem Waschen auf. Maria bringt abends den Müll raus.",
@@ -89,7 +89,7 @@
         "de": "Schreib als Arin eine Nachricht an Maria. Sag ihr, wo du am Nachmittag die Wäsche aufgehängt hast, und bitte sie, eine andere Sache im Haushalt zu erledigen.",
         "en": "Write Maria a note as Arin. Tell her where you hung the laundry that afternoon and ask her to take care of another household chore."
       },
-      "sampleAnswerKo": "마리아, 빨래는 마당에 널어 뒀어. 저녁에 화분에 물 좀 줄래?",
+      "sampleAnswerKo": "마리아, 빨래는 베란다에 널어 뒀어. 저녁에 화분에 물 좀 줄래?",
       "feedback": {
         "ko": "한 일은 ‘-어 뒀어’나 ‘-어 놨어’로 장소와 함께 알려 줘요. 새로 부탁하는 일은 상대가 알아듣게 따로 말해요.",
         "de": "Nenne den Ort und beschreibe mit -어 뒀어 oder -어 놨어, was du erledigt hast. Formuliere die neue Bitte separat.",

@@ -301,7 +301,7 @@
       ],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-는구나",
@@ -314,13 +314,13 @@
         "de": "-는구나/-구나 reagiert auf eine neue Erkenntnis. Es ist keine Frage und erlaubt nicht, der anderen Person ungenannte Gefühle zuzuschreiben."
       },
       "examplesKo": [
-        "가: 그때 혼자라서 많이 외로웠어.\n나: 많이 외로웠구나."
+        "가: 그때 혼자라서 많이 외로웠어.\n나: 아, 많이 외로웠구나."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "text",
-        "sourceKo": "가: 그때 혼자라서 많이 외로웠어.\n나: 많이 외로웠구나.",
+        "sourceKo": "가: 그때 혼자라서 많이 외로웠어.\n나: 아, 많이 외로웠구나.",
         "questions": [
           {
             "id": "meaning",
@@ -354,7 +354,7 @@
       },
       "assessment": {
         "sourceKind": "text",
-        "sourceKo": "가: 요즘 새 일을 배우느라 바빠.\n나: 새 일을 배우는구나.",
+        "sourceKo": "가: 요즘 새 일을 배우느라 바빠.\n나: 아, 새 일을 배우는구나.",
         "questions": [
           {
             "id": "meaning",
@@ -589,7 +589,7 @@
       ],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "아1",
@@ -642,7 +642,7 @@
       },
       "assessment": {
         "sourceKind": "text",
-        "sourceKo": "민수야, 잠깐 이야기할까?",
+        "sourceKo": "준호야, 잠깐 이야기할까?",
         "questions": [
           {
             "id": "meaning",
@@ -656,11 +656,11 @@
             "options": [
               {
                 "id": "0",
-                "text": "민수를 직접 부르는 말이에요."
+                "text": "준호를 직접 부르는 말이에요."
               },
               {
                 "id": "1",
-                "text": "민수라는 장소로 가자는 말이에요."
+                "text": "준호라는 장소로 가자는 말이에요."
               }
             ],
             "acceptedAnswers": [
@@ -1069,7 +1069,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-는다 문장 만들기",
@@ -1108,9 +1108,9 @@
               "옛 사진을 같이 보자."
             ],
             "explanation": {
-              "ko": "예: 나는 지금 옛 사진을 본다. 의미가 다른 예: 옛 사진을 같이 보자. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 나는 지금 옛 사진을 본다. Meaning or register error: 옛 사진을 같이 보자. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 나는 지금 옛 사진을 본다. Fehler bei Bedeutung oder Register: 옛 사진을 같이 보자. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 나는 지금 옛 사진을 본다. 뜻이나 말투가 달라진 예: 옛 사진을 같이 보자. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 나는 지금 옛 사진을 본다. Wrong meaning or register: 옛 사진을 같이 보자. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 나는 지금 옛 사진을 본다. Falsch in Bedeutung oder Ton: 옛 사진을 같이 보자. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1137,9 +1137,9 @@
               "집에 같이 가자."
             ],
             "explanation": {
-              "ko": "예: 나는 이제 집에 간다. 의미가 다른 예: 집에 같이 가자. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 나는 이제 집에 간다. Meaning or register error: 집에 같이 가자. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 나는 이제 집에 간다. Fehler bei Bedeutung oder Register: 집에 같이 가자. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 나는 이제 집에 간다. 뜻이나 말투가 달라진 예: 집에 같이 가자. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 나는 이제 집에 간다. Wrong meaning or register: 집에 같이 가자. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 나는 이제 집에 간다. Falsch in Bedeutung oder Ton: 집에 같이 가자. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1155,7 +1155,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-니2 문장 만들기",
@@ -1194,9 +1194,9 @@
               "그때 거기에 살았으니."
             ],
             "explanation": {
-              "ko": "예: 그때 어디에 살았니? 의미가 다른 예: 그때 거기에 살았으니. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그때 어디에 살았니? Meaning or register error: 그때 거기에 살았으니. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그때 어디에 살았니? Fehler bei Bedeutung oder Register: 그때 거기에 살았으니. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 그때 어디에 살았니? 뜻이나 말투가 달라진 예: 그때 거기에 살았으니. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 그때 어디에 살았니? Wrong meaning or register: 그때 거기에 살았으니. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 그때 어디에 살았니? Falsch in Bedeutung oder Ton: 그때 거기에 살았으니. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1223,9 +1223,9 @@
               "요즘 그것을 준비하자."
             ],
             "explanation": {
-              "ko": "예: 요즘 무엇을 준비하니? 의미가 다른 예: 요즘 그것을 준비하자. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 요즘 무엇을 준비하니? Meaning or register error: 요즘 그것을 준비하자. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 요즘 무엇을 준비하니? Fehler bei Bedeutung oder Register: 요즘 그것을 준비하자. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 요즘 무엇을 준비하니? 뜻이나 말투가 달라진 예: 요즘 그것을 준비하자. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 요즘 무엇을 준비하니? Wrong meaning or register: 요즘 그것을 준비하자. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 요즘 무엇을 준비하니? Falsch in Bedeutung oder Ton: 요즘 그것을 준비하자. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1241,7 +1241,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-자3 문장 만들기",
@@ -1280,9 +1280,9 @@
               "옛 사진을 혼자 봐."
             ],
             "explanation": {
-              "ko": "예: 옛 사진을 같이 보자. 의미가 다른 예: 옛 사진을 혼자 봐. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 옛 사진을 같이 보자. Meaning or register error: 옛 사진을 혼자 봐. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 옛 사진을 같이 보자. Fehler bei Bedeutung oder Register: 옛 사진을 혼자 봐. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 옛 사진을 같이 보자. 뜻이나 말투가 달라진 예: 옛 사진을 혼자 봐. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 옛 사진을 같이 보자. Wrong meaning or register: 옛 사진을 혼자 봐. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 옛 사진을 같이 보자. Falsch in Bedeutung oder Ton: 옛 사진을 혼자 봐. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1308,9 +1308,9 @@
               "너만 쉬었다가 다시 해."
             ],
             "explanation": {
-              "ko": "예: 조금 쉬었다가 다시 하자. 의미가 다른 예: 너만 쉬었다가 다시 해. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 조금 쉬었다가 다시 하자. Meaning or register error: 너만 쉬었다가 다시 해. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 조금 쉬었다가 다시 하자. Fehler bei Bedeutung oder Register: 너만 쉬었다가 다시 해. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 조금 쉬었다가 다시 하자. 뜻이나 말투가 달라진 예: 너만 쉬었다가 다시 해. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 조금 쉬었다가 다시 하자. Wrong meaning or register: 너만 쉬었다가 다시 해. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 조금 쉬었다가 다시 하자. Falsch in Bedeutung oder Ton: 너만 쉬었다가 다시 해. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1326,7 +1326,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는구나 문장 만들기",
@@ -1364,9 +1364,9 @@
               "많이 외롭지 않았구나."
             ],
             "explanation": {
-              "ko": "예: 많이 외로웠구나. 의미가 다른 예: 많이 외롭지 않았구나. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 많이 외로웠구나. Meaning or register error: 많이 외롭지 않았구나. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 많이 외로웠구나. Fehler bei Bedeutung oder Register: 많이 외롭지 않았구나. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 많이 외로웠구나. 뜻이나 말투가 달라진 예: 많이 외롭지 않았구나. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 많이 외로웠구나. Wrong meaning or register: 많이 외롭지 않았구나. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 많이 외로웠구나. Falsch in Bedeutung oder Ton: 많이 외롭지 않았구나. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1392,9 +1392,9 @@
               "새 일을 다 배웠구나."
             ],
             "explanation": {
-              "ko": "예: 새 일을 배우는구나. 의미가 다른 예: 새 일을 다 배웠구나. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 새 일을 배우는구나. Meaning or register error: 새 일을 다 배웠구나. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 새 일을 배우는구나. Fehler bei Bedeutung oder Register: 새 일을 다 배웠구나. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 새 일을 배우는구나. 뜻이나 말투가 달라진 예: 새 일을 다 배웠구나. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 새 일을 배우는구나. Wrong meaning or register: 새 일을 다 배웠구나. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 새 일을 배우는구나. Falsch in Bedeutung oder Ton: 새 일을 다 배웠구나. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1410,7 +1410,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-던- 문장 만들기",
@@ -1448,9 +1448,9 @@
               "내일 처음 갈 카페를 찾았어요."
             ],
             "explanation": {
-              "ko": "예: 학생 때 매일 가던 카페를 다시 찾았어요. 의미가 다른 예: 내일 처음 갈 카페를 찾았어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 학생 때 매일 가던 카페를 다시 찾았어요. Meaning or register error: 내일 처음 갈 카페를 찾았어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 학생 때 매일 가던 카페를 다시 찾았어요. Fehler bei Bedeutung oder Register: 내일 처음 갈 카페를 찾았어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 학생 때 매일 가던 카페를 다시 찾았어요. 뜻이나 말투가 달라진 예: 내일 처음 갈 카페를 찾았어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 학생 때 매일 가던 카페를 다시 찾았어요. Wrong meaning or register: 내일 처음 갈 카페를 찾았어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 학생 때 매일 가던 카페를 다시 찾았어요. Falsch in Bedeutung oder Ton: 내일 처음 갈 카페를 찾았어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1476,9 +1476,9 @@
               "앞으로 살 집을 찾아갔어요."
             ],
             "explanation": {
-              "ko": "예: 어릴 때 살던 집을 찾아갔어요. 의미가 다른 예: 앞으로 살 집을 찾아갔어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 어릴 때 살던 집을 찾아갔어요. Meaning or register error: 앞으로 살 집을 찾아갔어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 어릴 때 살던 집을 찾아갔어요. Fehler bei Bedeutung oder Register: 앞으로 살 집을 찾아갔어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 어릴 때 살던 집을 찾아갔어요. 뜻이나 말투가 달라진 예: 앞으로 살 집을 찾아갔어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 어릴 때 살던 집을 찾아갔어요. Wrong meaning or register: 앞으로 살 집을 찾아갔어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 어릴 때 살던 집을 찾아갔어요. Falsch in Bedeutung oder Ton: 앞으로 살 집을 찾아갔어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1494,7 +1494,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-던데2 문장 만들기",
@@ -1533,9 +1533,9 @@
               "그 식당 음식이 맛있다는 소문만 들었어요."
             ],
             "explanation": {
-              "ko": "예: 그 식당 음식이 정말 맛있던데요! 의미가 다른 예: 그 식당 음식이 맛있다는 소문만 들었어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그 식당 음식이 정말 맛있던데요! Meaning or register error: 그 식당 음식이 맛있다는 소문만 들었어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그 식당 음식이 정말 맛있던데요! Fehler bei Bedeutung oder Register: 그 식당 음식이 맛있다는 소문만 들었어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 그 식당 음식이 정말 맛있던데요! 뜻이나 말투가 달라진 예: 그 식당 음식이 맛있다는 소문만 들었어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 그 식당 음식이 정말 맛있던데요! Wrong meaning or register: 그 식당 음식이 맛있다는 소문만 들었어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 그 식당 음식이 정말 맛있던데요! Falsch in Bedeutung oder Ton: 그 식당 음식이 맛있다는 소문만 들었어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1562,9 +1562,9 @@
               "그 공연이 멋있다는 소문만 들었어요."
             ],
             "explanation": {
-              "ko": "예: 그 공연이 정말 멋있던데요! 의미가 다른 예: 그 공연이 멋있다는 소문만 들었어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그 공연이 정말 멋있던데요! Meaning or register error: 그 공연이 멋있다는 소문만 들었어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그 공연이 정말 멋있던데요! Fehler bei Bedeutung oder Register: 그 공연이 멋있다는 소문만 들었어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 그 공연이 정말 멋있던데요! 뜻이나 말투가 달라진 예: 그 공연이 멋있다는 소문만 들었어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 그 공연이 정말 멋있던데요! Wrong meaning or register: 그 공연이 멋있다는 소문만 들었어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 그 공연이 정말 멋있던데요! Falsch in Bedeutung oder Ton: 그 공연이 멋있다는 소문만 들었어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1580,7 +1580,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "아1 문장 만들기",
@@ -1618,16 +1618,16 @@
               "지민야, 잠깐 이야기할까?"
             ],
             "explanation": {
-              "ko": "예: 지민아, 잠깐 이야기할까? 의미가 다른 예: 지민야, 잠깐 이야기할까? 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 지민아, 잠깐 이야기할까? Meaning or register error: 지민야, 잠깐 이야기할까? Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 지민아, 잠깐 이야기할까? Fehler bei Bedeutung oder Register: 지민야, 잠깐 이야기할까? Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 지민아, 잠깐 이야기할까? 뜻이나 말투가 달라진 예: 지민야, 잠깐 이야기할까? 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 지민아, 잠깐 이야기할까? Wrong meaning or register: 지민야, 잠깐 이야기할까? Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 지민아, 잠깐 이야기할까? Falsch in Bedeutung oder Ton: 지민야, 잠깐 이야기할까? Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "가까운 친구 민수를 이름으로 부른 뒤 잠깐 이야기할까? / 호격 조사",
+        "sourceKo": "가까운 친구 준호를 이름으로 부른 뒤 잠깐 이야기할까? / 호격 조사",
         "questions": [
           {
             "id": "sentence",
@@ -1640,15 +1640,15 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "민수야, 잠깐 이야기할까?"
+              "준호야, 잠깐 이야기할까?"
             ],
             "rejectedAnswers": [
-              "민수아, 잠깐 이야기할까?"
+              "준호아, 잠깐 이야기할까?"
             ],
             "explanation": {
-              "ko": "예: 민수야, 잠깐 이야기할까? 의미가 다른 예: 민수아, 잠깐 이야기할까? 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 민수야, 잠깐 이야기할까? Meaning or register error: 민수아, 잠깐 이야기할까? Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 민수야, 잠깐 이야기할까? Fehler bei Bedeutung oder Register: 민수아, 잠깐 이야기할까? Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 준호야, 잠깐 이야기할까? 뜻이나 말투가 달라진 예: 준호아, 잠깐 이야기할까? 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 준호야, 잠깐 이야기할까? Wrong meaning or register: 준호아, 잠깐 이야기할까? Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 준호야, 잠깐 이야기할까? Falsch in Bedeutung oder Ton: 준호아, 잠깐 이야기할까? Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1664,7 +1664,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "요1 문장 만들기",
@@ -1702,9 +1702,9 @@
               "너요."
             ],
             "explanation": {
-              "ko": "예: 저요. 의미가 다른 예: 너요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 저요. Meaning or register error: 너요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 저요. Fehler bei Bedeutung oder Register: 너요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 저요. 뜻이나 말투가 달라진 예: 너요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 저요. Wrong meaning or register: 너요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 저요. Falsch in Bedeutung oder Ton: 너요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1730,9 +1730,9 @@
               "내일요."
             ],
             "explanation": {
-              "ko": "예: 어제요. 의미가 다른 예: 내일요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 어제요. Meaning or register error: 내일요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 어제요. Fehler bei Bedeutung oder Register: 내일요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 어제요. 뜻이나 말투가 달라진 예: 내일요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 어제요. Wrong meaning or register: 내일요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 어제요. Falsch in Bedeutung oder Ton: 내일요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1748,7 +1748,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-었었- 문장 만들기",
@@ -1787,9 +1787,9 @@
               "지금도 이 동네에 살아요."
             ],
             "explanation": {
-              "ko": "예: 예전에는 이 동네에 살았었어요. 의미가 다른 예: 지금도 이 동네에 살아요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 예전에는 이 동네에 살았었어요. Meaning or register error: 지금도 이 동네에 살아요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 예전에는 이 동네에 살았었어요. Fehler bei Bedeutung oder Register: 지금도 이 동네에 살아요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 예전에는 이 동네에 살았었어요. 뜻이나 말투가 달라진 예: 지금도 이 동네에 살아요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 예전에는 이 동네에 살았었어요. Wrong meaning or register: 지금도 이 동네에 살아요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 예전에는 이 동네에 살았었어요. Falsch in Bedeutung oder Ton: 지금도 이 동네에 살아요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1816,9 +1816,9 @@
               "지금도 주말마다 수영해요."
             ],
             "explanation": {
-              "ko": "예: 예전에는 주말마다 수영했었어요. 의미가 다른 예: 지금도 주말마다 수영해요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 예전에는 주말마다 수영했었어요. Meaning or register error: 지금도 주말마다 수영해요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 예전에는 주말마다 수영했었어요. Fehler bei Bedeutung oder Register: 지금도 주말마다 수영해요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 예전에는 주말마다 수영했었어요. 뜻이나 말투가 달라진 예: 지금도 주말마다 수영해요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 예전에는 주말마다 수영했었어요. Wrong meaning or register: 지금도 주말마다 수영해요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 예전에는 주말마다 수영했었어요. Falsch in Bedeutung oder Ton: 지금도 주말마다 수영해요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1834,7 +1834,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는 중이다 문장 만들기",
@@ -1872,9 +1872,9 @@
               "이사 준비를 다 끝냈어요."
             ],
             "explanation": {
-              "ko": "예: 지금 이사 준비를 하는 중이에요. 의미가 다른 예: 이사 준비를 다 끝냈어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 지금 이사 준비를 하는 중이에요. Meaning or register error: 이사 준비를 다 끝냈어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 지금 이사 준비를 하는 중이에요. Fehler bei Bedeutung oder Register: 이사 준비를 다 끝냈어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 지금 이사 준비를 하는 중이에요. 뜻이나 말투가 달라진 예: 이사 준비를 다 끝냈어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 지금 이사 준비를 하는 중이에요. Wrong meaning or register: 이사 준비를 다 끝냈어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 지금 이사 준비를 하는 중이에요. Falsch in Bedeutung oder Ton: 이사 준비를 다 끝냈어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1900,9 +1900,9 @@
               "발표 자료를 다 고쳤어요."
             ],
             "explanation": {
-              "ko": "예: 지금 발표 자료를 고치는 중이에요. 의미가 다른 예: 발표 자료를 다 고쳤어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 지금 발표 자료를 고치는 중이에요. Meaning or register error: 발표 자료를 다 고쳤어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 지금 발표 자료를 고치는 중이에요. Fehler bei Bedeutung oder Register: 발표 자료를 다 고쳤어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 지금 발표 자료를 고치는 중이에요. 뜻이나 말투가 달라진 예: 발표 자료를 다 고쳤어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 지금 발표 자료를 고치는 중이에요. Wrong meaning or register: 발표 자료를 다 고쳤어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 지금 발표 자료를 고치는 중이에요. Falsch in Bedeutung oder Ton: 발표 자료를 다 고쳤어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1918,7 +1918,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-고 싶어 하다 문장 만들기",
@@ -1956,9 +1956,9 @@
               "동생은 제주도에 갔어요."
             ],
             "explanation": {
-              "ko": "예: 동생은 제주도에 가고 싶어 해요. 의미가 다른 예: 동생은 제주도에 갔어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 동생은 제주도에 가고 싶어 해요. Meaning or register error: 동생은 제주도에 갔어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 동생은 제주도에 가고 싶어 해요. Fehler bei Bedeutung oder Register: 동생은 제주도에 갔어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 동생은 제주도에 가고 싶어 해요. 뜻이나 말투가 달라진 예: 동생은 제주도에 갔어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 동생은 제주도에 가고 싶어 해요. Wrong meaning or register: 동생은 제주도에 갔어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 동생은 제주도에 가고 싶어 해요. Falsch in Bedeutung oder Ton: 동생은 제주도에 갔어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1984,9 +1984,9 @@
               "친구는 그 공연을 봤어요."
             ],
             "explanation": {
-              "ko": "예: 친구는 그 공연을 보고 싶어 해요. 의미가 다른 예: 친구는 그 공연을 봤어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 친구는 그 공연을 보고 싶어 해요. Meaning or register error: 친구는 그 공연을 봤어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 친구는 그 공연을 보고 싶어 해요. Fehler bei Bedeutung oder Register: 친구는 그 공연을 봤어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 친구는 그 공연을 보고 싶어 해요. 뜻이나 말투가 달라진 예: 친구는 그 공연을 봤어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 친구는 그 공연을 보고 싶어 해요. Wrong meaning or register: 친구는 그 공연을 봤어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 친구는 그 공연을 보고 싶어 해요. Falsch in Bedeutung oder Ton: 친구는 그 공연을 봤어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2000,7 +2000,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "옛집의 기억과 지금의 생활",
@@ -2017,7 +2017,7 @@
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "audio",
-        "sourceKo": "가: 지민아, 그때 어디에 살았니?\n나: 예전에는 부산에 살았었어. 지금은 서울에서 살아. 그때 매일 가던 도서관이 생각나. 혼자 지낼 때는 좀 외로웠어.\n가: 많이 외로웠구나. 지금은 어때?\n나: 여기서는 친구들과 자주 만나. 지금은 이사 준비를 하는 중이야. 동생은 제주도에 가고 싶어 해. 아직 한 적은 없어.\n가: 그렇구나. 준비가 끝나면 같이 사진을 보자.",
+        "sourceKo": "가: 지민아, 너 예전에 어디에 살았니?\n나: 아, 예전에는 부산에 살았었어. 지금은 서울에서 살아. 그때 매일 가던 도서관이 생각나. 혼자 지낼 때는 좀 외로웠어.\n가: 진짜? 많이 외로웠구나. 지금은 어때?\n나: 여기서는 친구들과 자주 만나. 지금은 이사 준비를 하는 중이야. 동생은 제주도에 가고 싶어 해. 근데 아직 가 본 적은 없어.\n가: 그렇구나. 그럼 준비 끝나면 같이 사진 보자.",
         "questions": [
           {
             "id": "past",
@@ -2025,7 +2025,7 @@
             "prompt": {
               "ko": "예전에 살던 곳은?",
               "en": "Where did the speaker live before?",
-              "de": "Wo wohnte die Person früher?"
+              "de": "Wo hat die Person früher gewohnt?"
             },
             "required": true,
             "options": [
@@ -2135,7 +2135,7 @@
       },
       "assessment": {
         "sourceKind": "audio",
-        "sourceKo": "가: 민수야, 그때 어디에 살았니?\n나: 예전에는 대구에 살았었어. 지금은 인천에서 살아. 그때 매일 가던 도서관이 생각나. 혼자 지낼 때는 좀 외로웠어.\n가: 많이 외로웠구나. 지금은 어때?\n나: 여기서는 친구들과 자주 만나. 지금은 발표 자료를 고치는 중이야. 동생은 도예를 배우고 싶어 해. 아직 한 적은 없어.\n가: 그렇구나. 준비가 끝나면 같이 사진을 보자.",
+        "sourceKo": "가: 준호야, 너 예전에 어디에 살았니?\n나: 아, 예전에는 대구에 살았었어. 지금은 인천에서 살아. 그때 매일 가던 도서관이 생각나. 혼자 지낼 때는 좀 외로웠어.\n가: 진짜? 많이 외로웠구나. 지금은 어때?\n나: 여기서는 친구들과 자주 만나. 지금은 발표 자료를 고치는 중이야. 동생은 도예를 배우고 싶어 해. 근데 아직 배워 본 적은 없어.\n가: 그렇구나. 그럼 준비 끝나면 같이 사진 보자.",
         "questions": [
           {
             "id": "past",
@@ -2143,7 +2143,7 @@
             "prompt": {
               "ko": "예전에 살던 곳은?",
               "en": "Where did the speaker live before?",
-              "de": "Wo wohnte die Person früher?"
+              "de": "Wo hat die Person früher gewohnt?"
             },
             "required": true,
             "options": [
@@ -2260,7 +2260,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "첫 활동을 돌아보는 짧은 강연",
@@ -2277,7 +2277,7 @@
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "audio",
-        "sourceKo": "새 회원을 위한 짧은 경험 발표입니다. 저는 2022년에 마을 도서관에서 책 정리 활동을 처음 시작했었습니다. 그때 매주 만나던 동료가 지금도 기억납니다. 처음에는 서툴러서 속상했습니다. 동료가 괜찮아요, 천천히 해요라고 말해 주었습니다. 그 말 덕분에 마음이 놓였습니다. 지금은 그곳을 떠나 새 회원 교육 자료를 만드는 중입니다. 제 친구도 같은 활동을 하고 싶어 하지만 아직 신청하지는 않았습니다.",
+        "sourceKo": "새 회원을 위한 짧은 경험 발표입니다. 저는 2022년에 마을 도서관에서 책 정리 활동을 처음 시작했었습니다. 그때 매주 만나던 동료가 지금도 기억납니다. 처음에는 서툴러서 속상했습니다. 동료가 “괜찮아요, 천천히 해요.”라고 말해 주었습니다. 그 말 덕분에 마음이 놓였습니다. 지금은 그곳을 떠나 새 회원 교육 자료를 만드는 중입니다. 제 친구도 같은 활동을 하고 싶어 하지만 아직 신청하지는 않았습니다.",
         "questions": [
           {
             "id": "sequence",
@@ -2395,7 +2395,7 @@
       },
       "assessment": {
         "sourceKind": "audio",
-        "sourceKo": "새 회원을 위한 짧은 경험 발표입니다. 저는 2023년에 동네 문화센터에서 공연 안내 활동을 처음 시작했었습니다. 그때 매주 만나던 동료가 지금도 기억납니다. 처음에는 서툴러서 속상했습니다. 동료가 괜찮아요, 천천히 해요라고 말해 주었습니다. 그 말 덕분에 마음이 놓였습니다. 지금은 그곳을 떠나 새 회원 교육 자료를 만드는 중입니다. 제 친구도 같은 활동을 하고 싶어 하지만 아직 신청하지는 않았습니다.",
+        "sourceKo": "새 회원을 위한 짧은 경험 발표입니다. 저는 2023년에 동네 문화센터에서 공연 안내 활동을 처음 시작했었습니다. 그때 매주 만나던 동료가 지금도 기억납니다. 처음에는 서툴러서 속상했습니다. 동료가 “괜찮아요, 천천히 해요.”라고 말해 주었습니다. 그 말 덕분에 마음이 놓였습니다. 지금은 그곳을 떠나 새 회원 교육 자료를 만드는 중입니다. 제 친구도 같은 활동을 하고 싶어 하지만 아직 신청하지는 않았습니다.",
         "questions": [
           {
             "id": "sequence",
@@ -2520,7 +2520,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "회고 게시글과 공감 댓글",
@@ -2537,7 +2537,7 @@
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "text",
-        "sourceKo": "공개 회고 게시글 — 도윤\n처음 독서 모임 활동을 할 때 나는 대전에 살았었다. 매주 가던 모임에서 실수를 하면 얼굴이 빨개졌다. 동료가 누구나 처음은 있어요라고 말해 주었다. 지금 나는 그 경험을 글로 정리하는 중이다. 친구는 다음 모임에 오고 싶어 한다. 아직 참석 여부는 정하지 않았다.\n댓글 — 수아: 실수해서 당황했던 마음은 이해해요. 모임 운영 방식은 제가 잘 몰라서 판단하기 어려워요.",
+        "sourceKo": "공개 회고 게시글 — 도윤\n처음 독서 모임 활동을 할 때 나는 대전에 살았었다. 매주 가던 모임에서 실수를 하면 얼굴이 빨개졌다. 동료가 “누구나 처음은 있어요.”라고 말해 주었다. 지금 나는 그 경험을 글로 정리하는 중이다. 친구는 다음 모임에 오고 싶어 한다. 아직 참석 여부는 정하지 않았다.\n댓글 — 수아: 실수해서 당황했던 마음은 이해해요. 모임 운영 방식은 제가 잘 몰라서 판단하기 어려워요.",
         "questions": [
           {
             "id": "quote",
@@ -2655,7 +2655,7 @@
       },
       "assessment": {
         "sourceKind": "text",
-        "sourceKo": "공개 회고 게시글 — 하린\n처음 사진 모임 활동을 할 때 나는 광주에 살았었다. 매주 가던 모임에서 실수를 하면 얼굴이 빨개졌다. 동료가 누구나 처음은 있어요라고 말해 주었다. 지금 나는 그 경험을 글로 정리하는 중이다. 친구는 다음 모임에 오고 싶어 한다. 아직 참석 여부는 정하지 않았다.\n댓글 — 수아: 실수해서 당황했던 마음은 이해해요. 모임 운영 방식은 제가 잘 몰라서 판단하기 어려워요.",
+        "sourceKo": "공개 회고 게시글 — 하린\n처음 사진 모임 활동을 할 때 나는 광주에 살았었다. 매주 가던 모임에서 실수를 하면 얼굴이 빨개졌다. 동료가 “누구나 처음은 있어요.”라고 말해 주었다. 지금 나는 그 경험을 글로 정리하는 중이다. 친구는 다음 모임에 오고 싶어 한다. 아직 참석 여부는 정하지 않았다.\n댓글 — 수아: 실수해서 당황했던 마음은 이해해요. 모임 운영 방식은 제가 잘 몰라서 판단하기 어려워요.",
         "questions": [
           {
             "id": "quote",
@@ -2850,7 +2850,7 @@
       "requirementKeys": [],
       "skill": "speaking",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "친구의 기억에 호응하고 되묻기",
@@ -2872,7 +2872,7 @@
       },
       "assessment": {
         "sourceKind": "text",
-        "sourceKo": "내 역할: 예전에는 대구에 살았고 매주 문화센터에 갔음. 지금은 인천에서 발표 준비 중. 동생은 도예를 배우고 싶지만 아직 안 배움.\n가까운 친구 민수: 그때 실수해서 당황했어.\n민수를 이름으로 부르고 감정에 호응한 뒤 당시 함께 하던 활동을 질문. 이어 새 회원에게 해요체로 확인된 사실만 전달.",
+        "sourceKo": "내 역할: 예전에는 대구에 살았고 매주 문화센터에 갔음. 지금은 인천에서 발표 준비 중. 동생은 도예를 배우고 싶지만 아직 안 배움.\n가까운 친구 준호: 그때 실수해서 당황했어.\n준호를 이름으로 부르고 감정에 호응한 뒤 당시 함께 하던 활동을 질문. 이어 새 회원에게 해요체로 확인된 사실만 전달.",
         "questions": []
       }
     },

@@ -270,10 +270,10 @@
           }
         },
         {
-          "korean": "이 빵만 바로 먹을게요.",
+          "korean": "이것만 지금 먹어요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Nur dieses hier esse ich gleich.",
+            "de": "Das hier esse ich gleich.",
             "en": "I'll eat just this one now."
           }
         },
@@ -332,8 +332,8 @@
         },
         {
           "speaker": "user",
-          "ko": "이 빵만 바로 먹을게요.",
-          "de": "Nur dieses hier esse ich gleich.",
+          "ko": "이것만 지금 먹어요.",
+          "de": "Das hier esse ich gleich.",
           "en": "I'll eat just this one now."
         },
         {
@@ -400,9 +400,9 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "이 빵만 바로 먹을게요.",
-            "audioKo": "이 빵만 바로 먹을게요.",
-            "promptDe": "Nur dieses hier esse ich gleich.",
+            "targetKo": "이것만 지금 먹어요.",
+            "audioKo": "이것만 지금 먹어요.",
+            "promptDe": "Das hier esse ich gleich.",
             "promptEn": "I'll eat just this one now.",
             "distractors": [
               "봉투 필요하세요?",
@@ -484,11 +484,11 @@
           }
         },
         {
-          "korean": "네, 괜찮아요.",
+          "korean": "네, 감사합니다.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Alles gut.",
-            "en": "It's okay."
+            "de": "Danke.",
+            "en": "Thanks."
           }
         }
       ],
@@ -544,9 +544,9 @@
         },
         {
           "speaker": "sujin",
-          "ko": "네, 괜찮아요.",
-          "de": "Alles gut.",
-          "en": "It's okay."
+          "ko": "네, 감사합니다.",
+          "de": "Danke.",
+          "en": "Thanks."
         }
       ],
       "quests": [
@@ -701,11 +701,11 @@
           }
         },
         {
-          "korean": "그럼 큰 것만 모아 주세요.",
+          "korean": "그럼 큰 것만 주워 주세요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Dann sammle bitte nur die großen Stücke ein.",
-            "en": "Then please just gather the big pieces."
+            "de": "Dann heb bitte nur die großen Stücke auf.",
+            "en": "Then just pick up the big pieces, please."
           }
         }
       ],
@@ -761,9 +761,9 @@
         },
         {
           "speaker": "sujin",
-          "ko": "그럼 큰 것만 모아 주세요.",
-          "de": "Dann sammle bitte nur die großen Stücke ein.",
-          "en": "Then please just gather the big pieces."
+          "ko": "그럼 큰 것만 주워 주세요.",
+          "de": "Dann heb bitte nur die großen Stücke auf.",
+          "en": "Then just pick up the big pieces, please."
         }
       ],
       "quests": [
@@ -891,7 +891,7 @@
           }
         },
         {
-          "korean": "조금 매워요. 안 매운 것도 있어요.",
+          "korean": "좀 매워요. 순한 맛도 있어요.",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Ein bisschen. Es gibt auch eine milde Variante.",
@@ -899,7 +899,7 @@
           }
         },
         {
-          "korean": "그럼 안 매운 걸로 주세요.",
+          "korean": "그럼 순한 맛으로 주세요.",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Dann bitte die milde Variante.",
@@ -907,7 +907,7 @@
           }
         },
         {
-          "korean": "네, 안 매운 걸로 드릴게요.",
+          "korean": "네, 순한 맛으로 드릴게요.",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Gern, dann die milde Variante.",
@@ -956,19 +956,19 @@
         },
         {
           "speaker": "server",
-          "ko": "조금 매워요. 안 매운 것도 있어요.",
+          "ko": "좀 매워요. 순한 맛도 있어요.",
           "de": "Ein bisschen. Es gibt auch eine milde Variante.",
           "en": "A little. We also have a mild version."
         },
         {
           "speaker": "user",
-          "ko": "그럼 안 매운 걸로 주세요.",
+          "ko": "그럼 순한 맛으로 주세요.",
           "de": "Dann bitte die milde Variante.",
           "en": "Then I'll have the mild version, please."
         },
         {
           "speaker": "server",
-          "ko": "네, 안 매운 걸로 드릴게요.",
+          "ko": "네, 순한 맛으로 드릴게요.",
           "de": "Gern, dann die milde Variante.",
           "en": "Sure, I'll make it mild."
         }
@@ -1017,7 +1017,7 @@
                 "ko": "많이 매워요?"
               },
               {
-                "ko": "조금 매워요. 안 매운 것도 있어요."
+                "ko": "좀 매워요. 순한 맛도 있어요."
               }
             ],
             "correctIndex": 0
@@ -1031,8 +1031,8 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "그럼 안 매운 걸로 주세요.",
-            "audioKo": "그럼 안 매운 걸로 주세요.",
+            "targetKo": "그럼 순한 맛으로 주세요.",
+            "audioKo": "그럼 순한 맛으로 주세요.",
             "promptDe": "Dann bitte die milde Variante.",
             "promptEn": "Then I'll have the mild version, please.",
             "distractors": [
@@ -1313,19 +1313,19 @@
           }
         },
         {
-          "korean": "다시 말씀해 주세요.",
+          "korean": "죄송해요. 천천히 말씀해 주세요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Bitte sagen Sie das noch einmal.",
-            "en": "Could you say that again?"
+            "de": "Entschuldigung. Bitte sagen Sie es langsam.",
+            "en": "Sorry. Could you say it slowly?"
           }
         },
         {
-          "korean": "십삼 번 출구예요.",
+          "korean": "십, 삼. 십삼 번 출구예요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Ausgang dreizehn.",
-            "en": "Exit thirteen."
+            "de": "Drei-zehn. Ausgang dreizehn.",
+            "en": "Thir-teen. Exit thirteen."
           }
         }
       ],
@@ -1375,15 +1375,15 @@
         },
         {
           "speaker": "user",
-          "ko": "다시 말씀해 주세요.",
-          "de": "Bitte sagen Sie das noch einmal.",
-          "en": "Could you say that again?"
+          "ko": "죄송해요. 천천히 말씀해 주세요.",
+          "de": "Entschuldigung. Bitte sagen Sie es langsam.",
+          "en": "Sorry. Could you say it slowly?"
         },
         {
           "speaker": "clerk",
-          "ko": "십삼 번 출구예요.",
-          "de": "Ausgang dreizehn.",
-          "en": "Exit thirteen."
+          "ko": "십, 삼. 십삼 번 출구예요.",
+          "de": "Drei-zehn. Ausgang dreizehn.",
+          "en": "Thir-teen. Exit thirteen."
         }
       ],
       "quests": [
@@ -1443,10 +1443,10 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "다시 말씀해 주세요.",
-            "audioKo": "다시 말씀해 주세요.",
-            "promptDe": "Bitte sagen Sie das noch einmal.",
-            "promptEn": "Could you say that again?",
+            "targetKo": "죄송해요. 천천히 말씀해 주세요.",
+            "audioKo": "죄송해요. 천천히 말씀해 주세요.",
+            "promptDe": "Entschuldigung. Bitte sagen Sie es langsam.",
+            "promptEn": "Sorry. Could you say it slowly?",
             "distractors": [
               "시청은 몇 번 출구예요?",
               "13번 출구예요.",
@@ -1719,7 +1719,7 @@
           }
         },
         {
-          "korean": "네, 아주 좋아해요.",
+          "korean": "네, 진짜 좋아해요.",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Ja, sehr sogar.",
@@ -1743,11 +1743,11 @@
           }
         },
         {
-          "korean": "저도 좋아해요. 새 노래도 좋아해요?",
+          "korean": "저도요! 새 노래도 들었어요?",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Ich mag sie auch. Magst du ihr neues Lied auch?",
-            "en": "I like her too. Do you like her new song too?"
+            "de": "Ich auch! Hast du das neue Lied schon gehört?",
+            "en": "Me too! Have you heard the new song?"
           }
         },
         {
@@ -1787,7 +1787,7 @@
         },
         {
           "speaker": "user",
-          "ko": "네, 아주 좋아해요.",
+          "ko": "네, 진짜 좋아해요.",
           "de": "Ja, sehr sogar.",
           "en": "Yes, very much."
         },
@@ -1805,9 +1805,9 @@
         },
         {
           "speaker": "maya",
-          "ko": "저도 좋아해요. 새 노래도 좋아해요?",
-          "de": "Ich mag sie auch. Magst du ihr neues Lied auch?",
-          "en": "I like her too. Do you like her new song too?"
+          "ko": "저도요! 새 노래도 들었어요?",
+          "de": "Ich auch! Hast du das neue Lied schon gehört?",
+          "en": "Me too! Have you heard the new song?"
         },
         {
           "speaker": "user",
@@ -1851,7 +1851,7 @@
             "promptEn": "Yes, very much.",
             "options": [
               {
-                "ko": "네, 아주 좋아해요."
+                "ko": "네, 진짜 좋아해요."
               },
               {
                 "ko": "한국 음악도 좋아해요?"
@@ -1879,7 +1879,7 @@
             "promptEn": "Yes, that's the only song I listen to these days.",
             "distractors": [
               "한국 음악도 좋아해요?",
-              "네, 아주 좋아해요.",
+              "네, 진짜 좋아해요.",
               "어떤 가수 좋아해요?"
             ],
             "matchRecordingOrder": true
@@ -2143,7 +2143,7 @@
           }
         },
         {
-          "korean": "책 아래에 있어.",
+          "korean": "책 밑에 있어.",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Sie liegt unter dem Buch.",
@@ -2211,7 +2211,7 @@
         },
         {
           "speaker": "lena",
-          "ko": "책 아래에 있어.",
+          "ko": "책 밑에 있어.",
           "de": "Sie liegt unter dem Buch.",
           "en": "It's under the book."
         },
@@ -2245,7 +2245,7 @@
           "id": "quest_home_morning_routine_01",
           "type": "hoerverstehen",
           "data": {
-            "audioKo": "책 아래에 있어.",
+            "audioKo": "책 밑에 있어.",
             "options": [
               {
                 "de": "Sie liegt unter dem Buch.",
@@ -2278,7 +2278,7 @@
                 "ko": "교통카드 어디 있어?"
               },
               {
-                "ko": "책 아래에 있어."
+                "ko": "책 밑에 있어."
               },
               {
                 "ko": "여기 없어."
@@ -2303,7 +2303,7 @@
             "promptEn": "Oh, here it is.",
             "distractors": [
               "교통카드 어디 있어?",
-              "책 아래에 있어.",
+              "책 밑에 있어.",
               "여기 없어."
             ],
             "matchRecordingOrder": true
@@ -2373,7 +2373,7 @@
           }
         },
         {
-          "korean": "죄송해요. 이름을 다시 말해 주세요.",
+          "korean": "죄송해요. 이름 한 번만 더 말해 주세요.",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Entschuldigung, können Sie Ihren Namen bitte noch einmal sagen?",
@@ -2437,7 +2437,7 @@
         },
         {
           "speaker": "user",
-          "ko": "죄송해요. 이름을 다시 말해 주세요.",
+          "ko": "죄송해요. 이름 한 번만 더 말해 주세요.",
           "de": "Entschuldigung, können Sie Ihren Namen bitte noch einmal sagen?",
           "en": "Sorry, could you say your name again, please?"
         },
@@ -2507,8 +2507,8 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "죄송해요. 이름을 다시 말해 주세요.",
-            "audioKo": "죄송해요. 이름을 다시 말해 주세요.",
+            "targetKo": "죄송해요. 이름 한 번만 더 말해 주세요.",
+            "audioKo": "죄송해요. 이름 한 번만 더 말해 주세요.",
             "promptDe": "Entschuldigung, können Sie Ihren Namen bitte noch einmal sagen?",
             "promptEn": "Sorry, could you say your name again, please?",
             "distractors": [
@@ -2559,10 +2559,10 @@
           }
         },
         {
-          "korean": "카카오톡으로 연락할까요?",
+          "korean": "카톡으로 연락할까요?",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Wollen wir über KakaoTalk schreiben?",
+            "de": "Wollen wir uns auf KakaoTalk schreiben?",
             "en": "Shall we message each other on KakaoTalk?"
           }
         },
@@ -2575,11 +2575,11 @@
           }
         },
         {
-          "korean": "여기에 QR 코드가 있어요.",
+          "korean": "이거 제 QR 코드예요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Hier ist mein QR-Code.",
-            "en": "My QR code is right here."
+            "de": "Das ist mein QR-Code.",
+            "en": "This is my QR code."
           }
         },
         {
@@ -2627,8 +2627,8 @@
         },
         {
           "speaker": "maya",
-          "ko": "카카오톡으로 연락할까요?",
-          "de": "Wollen wir über KakaoTalk schreiben?",
+          "ko": "카톡으로 연락할까요?",
+          "de": "Wollen wir uns auf KakaoTalk schreiben?",
           "en": "Shall we message each other on KakaoTalk?"
         },
         {
@@ -2639,9 +2639,9 @@
         },
         {
           "speaker": "maya",
-          "ko": "여기에 QR 코드가 있어요.",
-          "de": "Hier ist mein QR-Code.",
-          "en": "My QR code is right here."
+          "ko": "이거 제 QR 코드예요.",
+          "de": "Das ist mein QR-Code.",
+          "en": "This is my QR code."
         },
         {
           "speaker": "user",
@@ -2657,9 +2657,9 @@
         },
         {
           "speaker": "user",
-          "ko": "아, 됐어요. 이제 친구예요.",
-          "de": "Ah, geschafft. Jetzt sind wir verbunden.",
-          "en": "Oh, it worked. We're connected now."
+          "ko": "아, 됐어요. 친구 추가했어요.",
+          "de": "Ah, hat geklappt. Ich habe dich hinzugefügt.",
+          "en": "Oh, it worked. I added you."
         }
       ],
       "quests": [
@@ -2674,7 +2674,7 @@
                 "en": "Let's do the homework together."
               },
               {
-                "de": "Wollen wir über KakaoTalk schreiben?",
+                "de": "Wollen wir uns auf KakaoTalk schreiben?",
                 "en": "Shall we message each other on KakaoTalk?"
               },
               {
@@ -2682,8 +2682,8 @@
                 "en": "Yes, sounds good."
               },
               {
-                "de": "Hier ist mein QR-Code.",
-                "en": "My QR code is right here."
+                "de": "Das ist mein QR-Code.",
+                "en": "This is my QR code."
               }
             ],
             "correctIndex": 0
@@ -2703,10 +2703,10 @@
                 "ko": "우리 숙제 같이 해요."
               },
               {
-                "ko": "카카오톡으로 연락할까요?"
+                "ko": "카톡으로 연락할까요?"
               },
               {
-                "ko": "여기에 QR 코드가 있어요."
+                "ko": "이거 제 QR 코드예요."
               }
             ],
             "correctIndex": 0
@@ -2719,13 +2719,13 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "아, 됐어요. 이제 친구예요.",
-            "audioKo": "아, 됐어요. 이제 친구예요.",
-            "promptDe": "Ah, geschafft. Jetzt sind wir verbunden.",
-            "promptEn": "Oh, it worked. We're connected now.",
+            "targetKo": "아, 됐어요. 친구 추가했어요.",
+            "audioKo": "아, 됐어요. 친구 추가했어요.",
+            "promptDe": "Ah, hat geklappt. Ich habe dich hinzugefügt.",
+            "promptEn": "Oh, it worked. I added you.",
             "distractors": [
               "우리 숙제 같이 해요.",
-              "카카오톡으로 연락할까요?",
+              "카톡으로 연락할까요?",
               "네, 좋아요."
             ],
             "matchRecordingOrder": true
@@ -2787,11 +2787,11 @@
           }
         },
         {
-          "korean": "재미있어요. 조금 어려워요.",
+          "korean": "재미있지만 좀 어려워요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Es macht Spaß. Manches ist etwas schwierig.",
-            "en": "It's fun. Some things are a little hard."
+            "de": "Es macht Spaß, aber manches ist etwas schwierig.",
+            "en": "It's fun, but some things are a little hard."
           }
         },
         {
@@ -2851,9 +2851,9 @@
         },
         {
           "speaker": "user",
-          "ko": "재미있어요. 조금 어려워요.",
-          "de": "Es macht Spaß. Manches ist etwas schwierig.",
-          "en": "It's fun. Some things are a little hard."
+          "ko": "재미있지만 좀 어려워요.",
+          "de": "Es macht Spaß, aber manches ist etwas schwierig.",
+          "en": "It's fun, but some things are a little hard."
         },
         {
           "speaker": "maya",
@@ -2888,8 +2888,8 @@
                 "en": "How is life in Korea?"
               },
               {
-                "de": "Es macht Spaß. Manches ist etwas schwierig.",
-                "en": "It's fun. Some things are a little hard."
+                "de": "Es macht Spaß, aber manches ist etwas schwierig.",
+                "en": "It's fun, but some things are a little hard."
               }
             ],
             "correctIndex": 0
@@ -2912,7 +2912,7 @@
                 "ko": "한국 생활은 어때요?"
               },
               {
-                "ko": "재미있어요. 조금 어려워요."
+                "ko": "재미있지만 좀 어려워요."
               }
             ],
             "correctIndex": 0
@@ -2969,7 +2969,7 @@
       "backdrop": "market",
       "vocab": [
         {
-          "korean": "저기요. 두부는 어디에 있어요?",
+          "korean": "저기요, 두부 어디 있어요?",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Entschuldigung, wo finde ich Tofu?",
@@ -3040,7 +3040,7 @@
       "dialog": [
         {
           "speaker": "user",
-          "ko": "저기요. 두부는 어디에 있어요?",
+          "ko": "저기요, 두부 어디 있어요?",
           "de": "Entschuldigung, wo finde ich Tofu?",
           "en": "Excuse me, where is the tofu?"
         },
@@ -3110,7 +3110,7 @@
             "promptEn": "Excuse me, where is the tofu?",
             "options": [
               {
-                "ko": "저기요. 두부는 어디에 있어요?"
+                "ko": "저기요, 두부 어디 있어요?"
               },
               {
                 "ko": "저쪽 냉장고 옆에 있어요."
@@ -3138,7 +3138,7 @@
             "promptDe": "Dann ist es das hier?",
             "promptEn": "Then is it this one?",
             "distractors": [
-              "저기요. 두부는 어디에 있어요?",
+              "저기요, 두부 어디 있어요?",
               "저쪽 냉장고 옆에 있어요.",
               "이거 두부예요?"
             ],
@@ -4572,9 +4572,9 @@
         },
         {
           "speaker": "user",
-          "ko": "네, 알겠어요. 가방 하나 있어요.",
-          "de": "Okay. Ich habe eine Tasche dabei.",
-          "en": "Okay. I have one bag with me."
+          "ko": "네. 캐리어가 하나 있어요.",
+          "de": "Okay. Ich habe einen Koffer dabei.",
+          "en": "Okay. I have a suitcase with me."
         },
         {
           "speaker": "driver",
@@ -4644,11 +4644,11 @@
           "id": "quest_a1_w10_taxi_stay_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Okay, verstanden. Ich habe eine Tasche.",
-            "promptEn": "Okay, got it. I have one bag.",
+            "promptDe": "Okay. Ich habe einen Koffer dabei.",
+            "promptEn": "Okay. I have a suitcase with me.",
             "options": [
               {
-                "ko": "네, 알겠어요. 가방이 하나 있어요."
+                "ko": "네. 캐리어가 하나 있어요."
               },
               {
                 "ko": "트렁크에 넣어 드릴게요."
@@ -4828,8 +4828,8 @@
         },
         {
           "speaker": "clerk",
-          "ko": "여기서 드시고 가세요, 아니면 포장이세요?",
-          "de": "Möchten Sie hier essen oder alles zum Mitnehmen?",
+          "ko": "드시고 가세요, 포장이세요?",
+          "de": "Zum Hieressen oder zum Mitnehmen?",
           "en": "For here or to go?"
         },
         {
@@ -4990,7 +4990,7 @@
           }
         },
         {
-          "korean": "천천히 좀 말씀해 주세요.",
+          "korean": "좀 천천히 말씀해 주세요.",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Bitte sagen Sie das ein bisschen langsamer.",
@@ -5064,7 +5064,7 @@
         },
         {
           "speaker": "user",
-          "ko": "천천히 좀 말씀해 주세요.",
+          "ko": "좀 천천히 말씀해 주세요.",
           "de": "Bitte sagen Sie das ein bisschen langsamer.",
           "en": "Please say that a bit more slowly."
         },
@@ -5128,7 +5128,7 @@
             "promptEn": "Please say that a bit more slowly.",
             "options": [
               {
-                "ko": "천천히 좀 말씀해 주세요."
+                "ko": "좀 천천히 말씀해 주세요."
               },
               {
                 "ko": "죄송해요. 잘 못 들었어요."
@@ -5197,7 +5197,7 @@
       "backdrop": "home",
       "vocab": [
         {
-          "korean": "네, 좀 떨려요.",
+          "korean": "응, 좀 떨려.",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Ja, ich bin ein bisschen nervös.",
@@ -5213,7 +5213,7 @@
           }
         },
         {
-          "korean": "이거 어머니한테 드리는 거예요.",
+          "korean": "이거 어머니한테 드리는 거야.",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Das hier ist für deine Mutter.",
@@ -5229,19 +5229,19 @@
           }
         },
         {
-          "korean": "처음 뵙겠습니다.",
+          "korean": "안녕하세요. 처음 뵙겠습니다.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Es freut mich, Sie kennenzulernen.",
-            "en": "It's nice to meet you."
+            "de": "Guten Tag. Freut mich sehr, Sie kennenzulernen.",
+            "en": "Hello. It's a pleasure to meet you."
           }
         },
         {
-          "korean": "반가워요. 선물 고마워요. 편하게 있어요.",
+          "korean": "반가워요. 선물 고마워요. 여기 편하게 앉아요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Freut mich. Danke für das Geschenk. Machen Sie es sich bequem.",
-            "en": "It's nice to meet you. Thank you for the gift. Make yourself at home."
+            "de": "Freut mich. Danke für das Geschenk. Setzen Sie sich doch.",
+            "en": "Nice to meet you. Thank you for the gift. Please, have a seat."
           }
         }
       ],
@@ -5275,7 +5275,7 @@
         },
         {
           "speaker": "user",
-          "ko": "네, 좀 떨려요.",
+          "ko": "응, 좀 떨려.",
           "de": "Ja, ich bin ein bisschen nervös.",
           "en": "Yeah, I'm a little nervous."
         },
@@ -5287,7 +5287,7 @@
         },
         {
           "speaker": "user",
-          "ko": "이거 어머니한테 드리는 거예요.",
+          "ko": "이거 어머니한테 드리는 거야.",
           "de": "Das hier ist für deine Mutter.",
           "en": "This is for your mom."
         },
@@ -5299,15 +5299,15 @@
         },
         {
           "speaker": "user",
-          "ko": "처음 뵙겠습니다.",
-          "de": "Es freut mich, Sie kennenzulernen.",
-          "en": "It's nice to meet you."
+          "ko": "안녕하세요. 처음 뵙겠습니다.",
+          "de": "Guten Tag. Freut mich sehr, Sie kennenzulernen.",
+          "en": "Hello. It's a pleasure to meet you."
         },
         {
           "speaker": "dongsun",
-          "ko": "반가워요. 선물 고마워요. 편하게 있어요.",
-          "de": "Freut mich. Danke für das Geschenk. Machen Sie es sich bequem.",
-          "en": "It's nice to meet you. Thank you for the gift. Make yourself at home."
+          "ko": "반가워요. 선물 고마워요. 여기 편하게 앉아요.",
+          "de": "Freut mich. Danke für das Geschenk. Setzen Sie sich doch.",
+          "en": "Nice to meet you. Thank you for the gift. Please, have a seat."
         },
         {
           "speaker": "user",
@@ -5336,8 +5336,8 @@
                 "en": "It's fine. Take off your shoes here."
               },
               {
-                "de": "Freut mich. Danke für das Geschenk. Mach es dir bequem.",
-                "en": "It's nice to meet you. Thank you for the gift. Make yourself at home."
+                "de": "Freut mich. Danke für das Geschenk. Setzen Sie sich doch.",
+                "en": "Nice to meet you. Thank you for the gift. Please, have a seat."
               }
             ],
             "correctIndex": 0
@@ -5351,16 +5351,16 @@
             "promptEn": "This is for your mom.",
             "options": [
               {
-                "ko": "이거 어머니한테 드리는 거예요."
+                "ko": "이거 어머니한테 드리는 거야."
               },
               {
-                "ko": "네, 좀 떨려요."
+                "ko": "응, 좀 떨려."
               },
               {
                 "ko": "괜찮아요. 신발은 여기서 벗으세요."
               },
               {
-                "ko": "처음 뵙겠습니다."
+                "ko": "안녕하세요. 처음 뵙겠습니다."
               }
             ],
             "correctIndex": 0
@@ -5449,11 +5449,11 @@
           }
         },
         {
-          "korean": "가격이 얼마예요?",
+          "korean": "얼마예요?",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Was kostet das?",
-            "en": "How much does it cost?"
+            "en": "How much is it?"
           }
         },
         {
@@ -5531,9 +5531,9 @@
         },
         {
           "speaker": "user",
-          "ko": "네, 좋아요. 가격이 얼마예요?",
+          "ko": "네, 좋아요. 얼마예요?",
           "de": "Ja, gut. Was kostet das?",
-          "en": "Yes, that's fine. How much does it cost?"
+          "en": "Yes, that's fine. How much is it?"
         },
         {
           "speaker": "clerk",
@@ -5604,10 +5604,10 @@
           "type": "uebersetzen",
           "data": {
             "promptDe": "Ja, gut. Was kostet das?",
-            "promptEn": "Yes, that's fine. How much does it cost?",
+            "promptEn": "Yes, that's fine. How much is it?",
             "options": [
               {
-                "ko": "네, 좋아요. 가격이 얼마예요?"
+                "ko": "네, 좋아요. 얼마예요?"
               },
               {
                 "ko": "커트 예약하고 싶어요."
@@ -5779,7 +5779,7 @@
         },
         {
           "speaker": "server",
-          "ko": "언제 오실 거예요?",
+          "ko": "언제 오세요?",
           "de": "Wann möchten Sie kommen?",
           "en": "When would you like to come?"
         },
@@ -5803,8 +5803,8 @@
         },
         {
           "speaker": "server",
-          "ko": "네, 여덟 시는 가능해요.",
-          "de": "Ja, acht Uhr geht.",
+          "ko": "네, 여덟 시는 돼요.",
+          "de": "Ja, um acht geht es.",
           "en": "Yes, eight works."
         },
         {
@@ -5834,7 +5834,7 @@
                 "en": "Sorry, there's no table at seven."
               },
               {
-                "de": "Ja, acht Uhr geht.",
+                "de": "Ja, um acht geht es.",
                 "en": "Yes, eight works."
               }
             ],
@@ -5917,11 +5917,11 @@
       "backdrop": "directions",
       "vocab": [
         {
-          "korean": "은행이 어디에 있어요?",
+          "korean": "이 근처에 은행 있어요?",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Wo ist die Bank?",
-            "en": "Where is the bank?"
+            "de": "Gibt es hier in der Nähe eine Bank?",
+            "en": "Is there a bank near here?"
           }
         },
         {
@@ -5989,17 +5989,17 @@
           "en": "얼마나 + verb: how much/long"
         },
         "explanation": {
-          "ko": "얼마나 걸어요?처럼 얼마나는 정도나 시간을 물을 때 써요.",
-          "de": "얼마나 fragt nach Grad oder Dauer, z. B. 얼마나 걸어요?",
-          "en": "얼마나 asks about degree or duration, as in 얼마나 걸어요?"
+          "ko": "얼마나 걸려요?처럼 얼마나는 정도나 시간을 물을 때 써요.",
+          "de": "얼마나 fragt nach Grad oder Dauer, z. B. 얼마나 걸려요?",
+          "en": "얼마나 asks about degree or duration, as in 얼마나 걸려요?"
         }
       },
       "dialog": [
         {
           "speaker": "user",
-          "ko": "저기요, 은행이 어디에 있어요?",
-          "de": "Entschuldigung, wo ist die Bank?",
-          "en": "Excuse me, where is the bank?"
+          "ko": "저기요, 이 근처에 은행 있어요?",
+          "de": "Entschuldigung, gibt es hier in der Nähe eine Bank?",
+          "en": "Excuse me, is there a bank near here?"
         },
         {
           "speaker": "resident",
@@ -6239,9 +6239,9 @@
         },
         {
           "speaker": "maya",
-          "ko": "제가 제일 좋아하는 가수예요.",
-          "de": "Das ist mein Lieblingssänger.",
-          "en": "That's my favorite singer."
+          "ko": "제 최애예요. 제일 좋아하는 가수예요.",
+          "de": "Das ist mein Bias. Mein absoluter Lieblingssänger.",
+          "en": "That's my bias. My absolute favorite singer."
         },
         {
           "speaker": "user",
@@ -6251,15 +6251,15 @@
         },
         {
           "speaker": "maya",
-          "ko": "포토카드도 있어요. 배지도 있어요. 볼까요?",
-          "de": "Es gibt auch Fotokarten und Anstecker. Wollen wir schauen?",
+          "ko": "포토카드하고 배지도 있어요. 구경할까요?",
+          "de": "Es gibt auch Fotokarten und Anstecker. Wollen wir sie uns ansehen?",
           "en": "There are photocards and badges too. Want to take a look?"
         },
         {
           "speaker": "user",
-          "ko": "네. 포토카드 주세요.",
-          "de": "Ja. Eine Fotokarte, bitte.",
-          "en": "Yes. A photocard, please."
+          "ko": "네! 포토카드 보고 싶어요.",
+          "de": "Ja! Ich möchte die Fotokarten sehen.",
+          "en": "Yes! I want to see the photocards."
         },
         {
           "speaker": "maya",
@@ -6279,11 +6279,11 @@
           "id": "quest_a1_w10_fandom_hear",
           "type": "hoerverstehen",
           "data": {
-            "audioKo": "제가 제일 좋아하는 가수예요.",
+            "audioKo": "제 최애예요. 제일 좋아하는 가수예요.",
             "options": [
               {
-                "de": "Das ist mein Lieblingssänger.",
-                "en": "That's my favorite singer."
+                "de": "Das ist mein Bias. Mein absoluter Lieblingssänger.",
+                "en": "That's my bias. My absolute favorite singer."
               },
               {
                 "de": "Wow, wirklich schön. Wer ist das für ein Sänger?",
@@ -6305,11 +6305,11 @@
           "id": "quest_a1_w10_fandom_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Ja. Eine Fotokarte, bitte.",
-            "promptEn": "Yes. A photocard, please.",
+            "promptDe": "Ja! Ich möchte die Fotokarten sehen.",
+            "promptEn": "Yes! I want to see the photocards.",
             "options": [
               {
-                "ko": "네. 포토카드 주세요."
+                "ko": "네! 포토카드 보고 싶어요."
               },
               {
                 "ko": "와, 진짜 예뻐요. 이 가수 누구예요?"
@@ -6332,15 +6332,15 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "포토카드도 있어요. 배지도 있어요. 볼까요?",
-            "promptDe": "Es gibt auch Fotokarten und Anstecker. Wollen wir schauen?",
+            "targetKo": "포토카드하고 배지도 있어요. 구경할까요?",
+            "promptDe": "Es gibt auch Fotokarten und Anstecker. Wollen wir sie uns ansehen?",
             "promptEn": "There are photocards and badges too. Want to take a look?",
             "distractors": [
               "가수",
               "앨범",
               "를"
             ],
-            "audioKo": "포토카드도 있어요. 배지도 있어요. 볼까요?",
+            "audioKo": "포토카드하고 배지도 있어요. 구경할까요?",
             "matchRecordingOrder": true
           }
         }
@@ -6396,19 +6396,19 @@
           }
         },
         {
-          "korean": "카카오톡",
+          "korean": "카톡",
           "note": {
-            "ko": "메시지를 주고받는 앱",
-            "de": "KakaoTalk",
-            "en": "KakaoTalk"
+            "ko": "카카오톡을 줄여서 부르는 말",
+            "de": "KakaoTalk (Kurzform)",
+            "en": "KakaoTalk (short form)"
           }
         },
         {
-          "korean": "이름",
+          "korean": "아이디",
           "note": {
-            "ko": "사람을 부르는 말",
-            "de": "Name",
-            "en": "name"
+            "ko": "앱에서 나를 찾을 때 쓰는 이름",
+            "de": "ID, Benutzername",
+            "en": "ID, username"
           }
         },
         {
@@ -6428,11 +6428,11 @@
           }
         },
         {
-          "korean": "메시지",
+          "korean": "보내다",
           "note": {
-            "ko": "짧게 보내는 글",
-            "de": "Nachricht",
-            "en": "message"
+            "ko": "글이나 물건이 다른 사람에게 가게 하다",
+            "de": "schicken",
+            "en": "to send"
           }
         }
       ],
@@ -6452,9 +6452,9 @@
           "en": "Means or direction"
         },
         "explanation": {
-          "ko": "카카오톡으로 연락해요처럼 연락 수단을 말할 때 쓸 수 있어요.",
-          "de": "Mit N(으)로 kann man wie in 카카오톡으로 연락해요 das Kontaktmittel nennen.",
-          "en": "Use N(으)로 to name the means of contact, as in 카카오톡으로 연락해요."
+          "ko": "카톡으로 연락할까요?처럼 연락 수단을 말할 때 쓸 수 있어요.",
+          "de": "Mit N(으)로 kann man wie in 카톡으로 연락할까요? das Kontaktmittel nennen.",
+          "en": "Use N(으)로 to name the means of contact, as in 카톡으로 연락할까요?"
         }
       },
       "dialog": [
@@ -6472,15 +6472,15 @@
         },
         {
           "speaker": "maya",
-          "ko": "좋아요. 카카오톡으로 연락해요?",
+          "ko": "좋아요. 카톡으로 연락할까요?",
           "de": "Gern. Sollen wir über KakaoTalk schreiben?",
           "en": "Sure. Shall we message on KakaoTalk?"
         },
         {
           "speaker": "user",
-          "ko": "네. 제 이름은 레나예요. 레나로 검색해 보세요.",
-          "de": "Ja. Ich heiße Lena. Such einmal nach Lena.",
-          "en": "Yes. My name is Lena. Try searching for Lena."
+          "ko": "네. 제 아이디는 레나예요. 검색해 보세요.",
+          "de": "Ja. Meine ID ist Lena. Such einfach danach.",
+          "en": "Yes. My ID is Lena. Try searching for it."
         },
         {
           "speaker": "maya",
@@ -6490,15 +6490,15 @@
         },
         {
           "speaker": "user",
-          "ko": "네, 맞아요. 사진도 보여요?",
-          "de": "Ja, genau. Siehst du auch das Foto?",
-          "en": "Yes, that's right. Can you see the photo too?"
+          "ko": "네, 맞아요. 프로필 사진도 보여요?",
+          "de": "Ja, genau. Siehst du auch mein Profilbild?",
+          "en": "Yes, that's right. Can you see my profile picture too?"
         },
         {
           "speaker": "maya",
-          "ko": "네, 보여요. 제가 먼저 메시지 보낼게요.",
+          "ko": "네, 보여요. 제가 먼저 카톡 보낼게요.",
           "de": "Ja, ich sehe es. Ich schreibe dir zuerst.",
-          "en": "Yes, I can. I’ll send the first message."
+          "en": "Yes, I can. I'll message you first."
         }
       ],
       "quests": [
@@ -6506,7 +6506,7 @@
           "id": "quest_a1_message_contact_after_class_2026_hear",
           "type": "hoerverstehen",
           "data": {
-            "audioKo": "좋아요. 카카오톡으로 연락해요?",
+            "audioKo": "좋아요. 카톡으로 연락할까요?",
             "options": [
               {
                 "de": "Gern. Sollen wir über KakaoTalk schreiben?",
@@ -6522,7 +6522,7 @@
               },
               {
                 "de": "Ja, ich sehe es. Ich schreibe dir zuerst.",
-                "en": "Yes, I can. I’ll send the first message."
+                "en": "Yes, I can. I'll message you first."
               }
             ],
             "correctIndex": 0
@@ -6532,11 +6532,11 @@
           "id": "quest_a1_message_contact_after_class_2026_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Ja. Ich heiße Lena. Such einmal nach Lena.",
-            "promptEn": "Yes. My name is Lena. Try searching for Lena.",
+            "promptDe": "Ja. Meine ID ist Lena. Such einfach danach.",
+            "promptEn": "Yes. My ID is Lena. Try searching for it.",
             "options": [
               {
-                "ko": "네. 제 이름은 레나예요. 레나로 검색해 보세요."
+                "ko": "네. 제 아이디는 레나예요. 검색해 보세요."
               },
               {
                 "ko": "오늘 수업 어땠어요?"
@@ -6545,7 +6545,7 @@
                 "ko": "'레나' 맞아요?"
               },
               {
-                "ko": "네, 보여요. 제가 먼저 메시지 보낼게요."
+                "ko": "네, 보여요. 제가 먼저 카톡 보낼게요."
               }
             ],
             "correctIndex": 0
@@ -6558,10 +6558,10 @@
             "concept_a1_contact_address"
           ],
           "data": {
-            "targetKo": "네, 맞아요. 사진도 보여요?",
-            "audioKo": "네, 맞아요. 사진도 보여요?",
-            "promptDe": "Ja, genau. Siehst du auch das Foto?",
-            "promptEn": "Yes, that's right. Can you see the photo too?",
+            "targetKo": "네, 맞아요. 프로필 사진도 보여요?",
+            "audioKo": "네, 맞아요. 프로필 사진도 보여요?",
+            "promptDe": "Ja, genau. Siehst du auch mein Profilbild?",
+            "promptEn": "Yes, that's right. Can you see my profile picture too?",
             "distractors": [
               "카카오톡으로",
               "숙제도",

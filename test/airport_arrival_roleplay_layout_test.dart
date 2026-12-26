@@ -116,7 +116,7 @@ void main() {
       expect(find.text('Rollenspiel'), findsOneWidget);
       expect(
         find.textContaining(
-          'Ich bin heute zum ersten Mal dabei und würde gern kurz etwas klären.',
+          'Ich bin heute zum ersten Mal dabei. Darf ich vorab kurz etwas fragen?',
         ),
         findsOneWidget,
       );
