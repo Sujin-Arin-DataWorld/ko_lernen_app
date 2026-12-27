@@ -97,6 +97,22 @@ void main() {
     );
   });
 
+  test('units beyond the Sarangchae raise the estate only when it is on', () {
+    int estate(int units, {bool on = true}) =>
+        HanokCompetenceProjection.fromSnapshot(
+          snapshot: CourseMasterySnapshot(
+            completedUnitIds: [for (var i = 1; i <= units; i++) 'a1_$i'],
+          ),
+          courseUnits: [for (var i = 1; i <= 40; i++) _unit('a1_$i', 'a1', i)],
+          buildsEstate: on,
+        ).estateConstructionStage;
+    expect(
+      [for (final units in const [0, 16, 17, 24, 25, 40]) estate(units)],
+      [0, 0, 1, 8, 8, 8],
+    );
+    expect(estate(40, on: false), 0);
+  });
+
   test('Sarangchae projection clamps at 16 and ignores replay or bypass', () {
     final units = [
       for (var index = 1; index <= 20; index++) _unit('a1_$index', 'a1', index),
@@ -115,6 +131,7 @@ void main() {
 
     expect(projection.completedUnitCount, 18);
     expect(projection.sarangchaeConstructionStage, 16);
+    expect(projection.estateConstructionStage, projection.buildsEstate ? 2 : 0);
     expect(
       const HanokCompetenceProjection.empty().sarangchaeConstructionStage,
       0,

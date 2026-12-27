@@ -172,6 +172,7 @@ void main() {
     );
     await tester.pump();
     expect(_key('traveler-figure-none'), findsOneWidget);
+    expect(_key('traveler-gate'), findsOneWidget);
     await tester.tap(_key('traveler-confirm'), warnIfMissed: false);
     expect(chosen, isNull);
 
@@ -191,6 +192,7 @@ void main() {
     for (final (size, scale) in const [
       (Size(344, 440), 1.0),
       (Size(344, 440), 1.4),
+      (Size(344, 440), 2.0),
       (Size(390, 640), 1.0),
       (Size(828, 230), 1.0),
       (Size(784, 1060), 1.0),

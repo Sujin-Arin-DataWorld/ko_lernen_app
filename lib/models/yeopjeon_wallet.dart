@@ -1,9 +1,13 @@
 import 'dart:convert';
 
+import 'hanok_estate.dart';
 import 'ildu_construction_art.dart';
 import 'sarangchae_construction.dart';
 
-enum YeopjeonBuilding { sarangchae, b2 }
+/// [estate] is one running line of stages after the Sarangchae, in season order
+/// (see [HanokEstate]). It overlaps [b2] only from estate stage 89 on; that is
+/// decided when those buildings open.
+enum YeopjeonBuilding { sarangchae, b2, estate }
 
 /// One validated document owns money, claim identities, and built stages.
 /// Its balance is checked against the full transaction history on every read.
@@ -16,6 +20,8 @@ final class YeopjeonWallet {
     required this.b2OwnedStage,
     required this.grandfatheredSarangchaeStage,
     required this.grandfatheredB2Stage,
+    this.estateEligibleStage = 0,
+    this.estateOwnedStage = 0,
     required Map<String, int> claims,
     required Set<String> completedSourceIds,
     required Set<String> reviewedSourceIds,
@@ -26,6 +32,10 @@ final class YeopjeonWallet {
   }
 
   static const schemaVersion = 1;
+
+  /// Written only once an estate stage exists. Every other wallet keeps the
+  /// exact bytes of version 1.
+  static const estateSchemaVersion = 2;
   static const nextConstructionCost = 40;
 
   final int balance;
@@ -35,6 +45,8 @@ final class YeopjeonWallet {
   final int b2OwnedStage;
   final int grandfatheredSarangchaeStage;
   final int grandfatheredB2Stage;
+  final int estateEligibleStage;
+  final int estateOwnedStage;
   final Map<String, int> claims;
   final Set<String> completedSourceIds;
   final Set<String> reviewedSourceIds;
@@ -43,6 +55,7 @@ final class YeopjeonWallet {
       balance == 0 &&
       sarangchaeEligibleStage == 0 &&
       b2EligibleStage == 0 &&
+      estateEligibleStage == 0 &&
       claims.isEmpty &&
       reviewedSourceIds.isEmpty;
 
@@ -55,6 +68,8 @@ final class YeopjeonWallet {
         b2EligibleStage < older.b2EligibleStage ||
         sarangchaeOwnedStage < older.sarangchaeOwnedStage ||
         b2OwnedStage < older.b2OwnedStage ||
+        estateEligibleStage < older.estateEligibleStage ||
+        estateOwnedStage < older.estateOwnedStage ||
         !completedSourceIds.containsAll(older.completedSourceIds) ||
         !reviewedSourceIds.containsAll(older.reviewedSourceIds)) {
       return false;
@@ -67,19 +82,26 @@ final class YeopjeonWallet {
     return true;
   }
 
-  int eligibleStage(YeopjeonBuilding building) =>
-      building == YeopjeonBuilding.sarangchae
-      ? sarangchaeEligibleStage
-      : b2EligibleStage;
+  int eligibleStage(YeopjeonBuilding building) => switch (building) {
+    YeopjeonBuilding.sarangchae => sarangchaeEligibleStage,
+    YeopjeonBuilding.b2 => b2EligibleStage,
+    YeopjeonBuilding.estate => estateEligibleStage,
+  };
 
-  int ownedStage(YeopjeonBuilding building) =>
-      building == YeopjeonBuilding.sarangchae
-      ? sarangchaeOwnedStage
-      : b2OwnedStage;
+  int ownedStage(YeopjeonBuilding building) => switch (building) {
+    YeopjeonBuilding.sarangchae => sarangchaeOwnedStage,
+    YeopjeonBuilding.b2 => b2OwnedStage,
+    YeopjeonBuilding.estate => estateOwnedStage,
+  };
+
+  /// Season stages from the Sarangchae onwards, as the Hanok tab counts them.
+  int get seasonEligibleStage => sarangchaeEligibleStage + estateEligibleStage;
+  int get seasonOwnedStage => sarangchaeOwnedStage + estateOwnedStage;
 
   int get nextConstructionGoal =>
       sarangchaeOwnedStage < sarangchaeEligibleStage ||
-          b2OwnedStage < b2EligibleStage
+          b2OwnedStage < b2EligibleStage ||
+          estateOwnedStage < estateEligibleStage
       ? nextConstructionCost
       : 0;
 
@@ -105,6 +127,8 @@ final class YeopjeonWallet {
     int? b2EligibleStage,
     int? sarangchaeOwnedStage,
     int? b2OwnedStage,
+    int? estateEligibleStage,
+    int? estateOwnedStage,
     Map<String, int>? claims,
     Set<String>? completedSourceIds,
     Set<String>? reviewedSourceIds,
@@ -117,13 +141,17 @@ final class YeopjeonWallet {
     b2OwnedStage: b2OwnedStage ?? this.b2OwnedStage,
     grandfatheredSarangchaeStage: grandfatheredSarangchaeStage,
     grandfatheredB2Stage: grandfatheredB2Stage,
+    estateEligibleStage: estateEligibleStage ?? this.estateEligibleStage,
+    estateOwnedStage: estateOwnedStage ?? this.estateOwnedStage,
     claims: claims ?? this.claims,
     completedSourceIds: completedSourceIds ?? this.completedSourceIds,
     reviewedSourceIds: reviewedSourceIds ?? this.reviewedSourceIds,
   );
 
+  bool get _hasEstate => estateEligibleStage > 0 || estateOwnedStage > 0;
+
   Map<String, Object> toJson() => {
-    'schemaVersion': schemaVersion,
+    'schemaVersion': _hasEstate ? estateSchemaVersion : schemaVersion,
     'balance': balance,
     'sarangchaeEligibleStage': sarangchaeEligibleStage,
     'b2EligibleStage': b2EligibleStage,
@@ -131,6 +159,10 @@ final class YeopjeonWallet {
     'b2OwnedStage': b2OwnedStage,
     'grandfatheredSarangchaeStage': grandfatheredSarangchaeStage,
     'grandfatheredB2Stage': grandfatheredB2Stage,
+    if (_hasEstate) ...{
+      'estateEligibleStage': estateEligibleStage,
+      'estateOwnedStage': estateOwnedStage,
+    },
     'claims': Map<String, int>.fromEntries(
       claims.entries.toList()..sort((a, b) => a.key.compareTo(b.key)),
     ),
@@ -142,8 +174,11 @@ final class YeopjeonWallet {
 
   factory YeopjeonWallet.decode(String raw) {
     final value = jsonDecode(raw);
+    final withEstate =
+        value is Map<String, dynamic> &&
+        value['schemaVersion'] == estateSchemaVersion;
     if (value is! Map<String, dynamic> ||
-        value.keys.toSet().difference(const {
+        value.keys.toSet().difference({
           'schemaVersion',
           'balance',
           'sarangchaeEligibleStage',
@@ -152,12 +187,13 @@ final class YeopjeonWallet {
           'b2OwnedStage',
           'grandfatheredSarangchaeStage',
           'grandfatheredB2Stage',
+          if (withEstate) ...const {'estateEligibleStage', 'estateOwnedStage'},
           'claims',
           'completedSourceIds',
           'reviewedSourceIds',
         }).isNotEmpty ||
-        value.length != 11 ||
-        value['schemaVersion'] != schemaVersion ||
+        value.length != (withEstate ? 13 : 11) ||
+        (!withEstate && value['schemaVersion'] != schemaVersion) ||
         value['claims'] is! Map<String, dynamic>) {
       throw const FormatException('Invalid Yeopjeon wallet schema.');
     }
@@ -195,6 +231,8 @@ final class YeopjeonWallet {
       b2OwnedStage: number('b2OwnedStage'),
       grandfatheredSarangchaeStage: number('grandfatheredSarangchaeStage'),
       grandfatheredB2Stage: number('grandfatheredB2Stage'),
+      estateEligibleStage: withEstate ? number('estateEligibleStage') : 0,
+      estateOwnedStage: withEstate ? number('estateOwnedStage') : 0,
       claims: claims,
       completedSourceIds: ids(value['completedSourceIds']),
       reviewedSourceIds: ids(value['reviewedSourceIds']),
@@ -212,7 +250,13 @@ final class YeopjeonWallet {
         sarangchaeOwnedStage > sarangchaeEligibleStage ||
         grandfatheredB2Stage < 0 ||
         grandfatheredB2Stage > b2OwnedStage ||
-        b2OwnedStage > b2EligibleStage) {
+        b2OwnedStage > b2EligibleStage ||
+        estateOwnedStage < 0 ||
+        estateOwnedStage > estateEligibleStage ||
+        estateEligibleStage > HanokEstate.stageCount ||
+        // The Sarangchae is complete before the next building begins.
+        (estateOwnedStage > 0 &&
+            sarangchaeOwnedStage < SarangchaeConstruction.stageCount)) {
       throw const FormatException('Invalid Yeopjeon ownership.');
     }
     var earned = 0;
@@ -239,6 +283,15 @@ final class YeopjeonWallet {
             stage <= grandfatheredB2Stage ||
             stage > b2EligibleStage) {
           throw const FormatException('Invalid B2 grant.');
+        }
+      } else if (key.startsWith('milestone:e:')) {
+        final stage = int.tryParse(key.substring('milestone:e:'.length));
+        if (amount != nextConstructionCost ||
+            stage == null ||
+            key != 'milestone:e:$stage' ||
+            stage < 1 ||
+            stage > estateEligibleStage) {
+          throw const FormatException('Invalid estate grant.');
         }
       } else if (RegExp(
         r'^daily:\d{4}-\d{2}-\d{2}:(first|second|review)$',
@@ -286,6 +339,11 @@ final class YeopjeonWallet {
         throw const FormatException('Missing B2 stage grant.');
       }
     }
+    for (var stage = 1; stage <= estateEligibleStage; stage++) {
+      if (claims['milestone:e:$stage'] != nextConstructionCost) {
+        throw const FormatException('Missing estate stage grant.');
+      }
+    }
     if (completionClaims > completedSourceIds.length ||
         reviewClaims > reviewedSourceIds.length) {
       throw const FormatException('Unbacked Yeopjeon daily claim.');
@@ -304,7 +362,8 @@ final class YeopjeonWallet {
     final spent =
         nextConstructionCost *
         ((sarangchaeOwnedStage - grandfatheredSarangchaeStage) +
-            (b2OwnedStage - grandfatheredB2Stage));
+            (b2OwnedStage - grandfatheredB2Stage) +
+            estateOwnedStage);
     if (earned - spent != balance) {
       throw const FormatException('Yeopjeon balance does not reconcile.');
     }
