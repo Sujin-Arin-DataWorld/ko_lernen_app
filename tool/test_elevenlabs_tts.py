@@ -8,14 +8,13 @@ from unittest import mock
 from tool import elevenlabs_tts as E
 
 
-def fake_audio(count, gap=.5):
-    """0.3초 음과 무음을 번갈아 count 번."""
-    expr = f"if(lt(mod(t,{.3 + gap}),.3),.4*sin(2*PI*300*t),0)"
+def fake_audio():
+    """앞뒤로 0.5초 무음이 있는 0.3초 음."""
     with tempfile.TemporaryDirectory() as tmp:
         path = os.path.join(tmp, "a.mp3")
         subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i",
-                        f"aevalsrc='{expr}':s=44100:d={count * (.3 + gap)}",
-                        path], check=True)
+                        "aevalsrc='if(between(t,.5,.8),.4*sin(2*PI*300*t),0)'"
+                        ":s=44100:d=1.3", path], check=True)
         with open(path, "rb") as fh:
             return fh.read()
 
@@ -33,37 +32,27 @@ class ElevenLabsTtsTest(unittest.TestCase):
         self.addCleanup(patch.stop)
 
     @needs_ffmpeg
-    def test_batch_is_cut_and_saved_under_every_app_key(self):
-        pairs = [("female", "가"), ("male", "나"), ("male", "가방")]
+    def test_each_clip_is_its_own_request(self):
         calls = []
 
         def synth(key, vid, text, stable):
             calls.append(text)
-            return fake_audio(3)
+            return fake_audio()
 
+        pairs = [("female", "가"), ("male", "가"), ("male", "가방")]
         runner = E.Runner("k", 100, synth)
-        runner.run("v", pairs)
-        self.assertEqual(calls, ["가.\n\n나.\n\n가방."])
-        self.assertTrue(all(os.path.getsize(E.out_path(p)) > 500 for p in pairs))
-
-    @needs_ffmpeg
-    def test_wrong_piece_count_is_never_saved_as_is(self):
-        sizes = []
-
-        def synth(key, vid, text, stable):
-            wanted = text.count("\n\n") + 1
-            sizes.append(wanted)
-            return fake_audio(3 if wanted == 4 else wanted)
-
-        runner = E.Runner("k", 200, synth)
-        runner.run("v", [("female", t) for t in "가나다라"])
-        self.assertEqual(sizes, [4, 2, 2])
-        self.assertEqual(runner.saved, 4)
+        for job in E.plan(pairs):
+            runner.run(*job)
+        self.assertEqual(calls, ["가.", "가방."])
+        self.assertEqual(runner.saved, 3)
+        for pair in pairs:
+            levels = E.loudness(E.out_path(pair))
+            self.assertTrue(.35 < len(levels) / 100 < .65)  # 무음은 다듬는다
 
     def test_budget_stops_before_the_request(self):
         runner = E.Runner("k", 3, lambda *a: self.fail("must not be called"))
         with self.assertRaises(E.Budget):
-            runner.run("v", [("female", "안녕하세요")])
+            runner.run("v", "안녕하세요", [("female", "안녕하세요")])
 
     def test_letters_use_one_voice_and_scopes_partition_the_corpus(self):
         stable, cast, rest, every = (
@@ -75,9 +64,9 @@ class ElevenLabsTtsTest(unittest.TestCase):
         self.assertIn("가", {t for _, t in stable})
         letters = E.hangul_texts()
         jobs = E.plan(stable)
-        self.assertEqual(sum(len(p) for _, p in jobs), len(stable))
-        for vid, pairs in jobs:
-            if any(t in letters for _, t in pairs):
+        self.assertEqual(sum(len(p) for _, _, p in jobs), len(stable))
+        for vid, text, _ in jobs:
+            if text in letters:
                 self.assertEqual(vid, E.VOICES["female"])
 
     def test_each_character_keeps_their_own_voice_and_file(self):
@@ -86,7 +75,7 @@ class ElevenLabsTtsTest(unittest.TestCase):
         chosen = [vid for vid in E.CAST.values() if vid]
         self.assertEqual(len(chosen), len(set(chosen)))
         jobs = E.plan([("maya", "네"), ("lena", "네")])
-        self.assertEqual([vid for vid, _ in jobs], [E.CAST["maya"], E.CAST["lena"]])
+        self.assertEqual([vid for vid, _, _ in jobs], [E.CAST["maya"], E.CAST["lena"]])
         self.assertNotEqual(E.out_path(("maya", "네")), E.out_path(("lena", "네")))
 
 
