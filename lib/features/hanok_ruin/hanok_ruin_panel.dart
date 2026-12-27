@@ -54,6 +54,7 @@ class _RuinPanel extends StatelessWidget {
     final ink = type.body.copyWith(color: FiveTabMaterial.ink);
     final soft = type.bodySmall.copyWith(color: FiveTabMaterial.softInk);
     final action = view.action;
+    final many = view.letters.length > 3;
     return Column(
       key: const ValueKey('hanok-ruin-panel'),
       mainAxisSize: MainAxisSize.min,
@@ -121,22 +122,29 @@ class _RuinPanel extends StatelessWidget {
           ),
         ),
         if (view.letters.isNotEmpty) ...[
-          const SizedBox(height: Spacing.md),
-          Row(
-            mainAxisAlignment: MainAxisAlignment.center,
-            // Four name tags share one row, also on a small phone.
-            spacing: view.letters.length > 3 ? Spacing.sm : Spacing.xl,
-            children: [
-              for (final (letter, label) in view.letters)
-                _LetterKey(
-                  letter: letter,
-                  size: view.letters.length > 3 ? 60 : 72,
-                  label: label,
-                  onTap: view.placed.contains(letter)
-                      ? null
-                      : () => view.onLetter?.call(letter),
-                ),
-            ],
+          SizedBox(height: many ? Spacing.sm : Spacing.md),
+          LayoutBuilder(
+            builder: (context, bounds) => Wrap(
+              alignment: WrapAlignment.center,
+              // Four name tags share one row where they fit.
+              spacing: many ? Spacing.sm : Spacing.xl,
+              runSpacing: Spacing.xs,
+              children: [
+                for (final (letter, label) in view.letters)
+                  _LetterKey(
+                    letter: letter,
+                    size: many
+                        ? ((bounds.maxWidth - Spacing.sm * 3) / 4)
+                              .clamp(48.0, 60.0)
+                              .floorToDouble()
+                        : 72,
+                    label: label,
+                    onTap: view.placed.contains(letter)
+                        ? null
+                        : () => view.onLetter?.call(letter),
+                  ),
+              ],
+            ),
           ),
           const SizedBox(height: Spacing.sm),
         ],
