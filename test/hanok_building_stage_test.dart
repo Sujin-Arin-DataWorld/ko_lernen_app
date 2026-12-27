@@ -295,7 +295,7 @@ void main() {
     expect(first(yard), isNull);
     expect(first(site.sublist(0, 5)), isNull);
     expect(first(site), 17);
-    for (var stage = 1; stage <= 16; stage++) {
+    for (var stage = 1; stage <= 24; stage++) {
       expect(File(hanokMaterialPicturePath(stage)).existsSync(), isTrue);
     }
   });
