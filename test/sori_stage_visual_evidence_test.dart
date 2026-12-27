@@ -760,6 +760,20 @@ Future<void> _captureWholeShell(
       () => Future<void>.delayed(const Duration(seconds: 2)),
     );
     await pumpSoriStage(tester);
+    // The scene keeps the old picture until the next one is decoded, and
+    // loading takes turns between the real and the test clock.
+    for (var turn = 0; turn < 10; turn++) {
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 200)),
+      );
+      await tester.pump();
+    }
+    if (tapPrimary) {
+      expect(
+        find.byKey(const ValueKey('hanok-ruin-art-changgo_e4')),
+        findsOneWidget,
+      );
+    }
     await settleSoriStageCaptureAssets(tester);
   }
   for (var index = 0; index < 5; index++) {
