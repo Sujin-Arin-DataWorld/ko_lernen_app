@@ -1,0 +1,763 @@
+{
+  "schema": "hangulsori-building-copy/1.0",
+  "status": "candidate_native_review_pending",
+  "date": "2026-12-27",
+  "script": "CHANGGO_SCENES.md",
+  "building": {
+    "id": "changgo",
+    "name": {
+      "ko": "창고",
+      "de": "Changgo · Speicher",
+      "en": "Changgo · storehouse"
+    },
+    "stages": 8
+  },
+  "rules": {
+    "address": {
+      "ko": "안내는 해요체, 공정 완성 문구는 사랑채와 같은 합니다체",
+      "de": "du (여럿이 함께 하면 ihr)",
+      "en": "you"
+    },
+    "paid": "paid=true인 재료 화면만 엽전을 쓴다. {cost}에는 앱의 기존 가격을 넣는다.",
+    "terms": "용어는 그림과 소리로 보여 준다. 읽기 시험으로 내지 않는다.",
+    "playerView": "번호는 PLAYER_PICTURES.md. 빈 목록이면 주인공을 보이지 않는다."
+  },
+  "screens": [
+    {
+      "id": "changgo_clean_start",
+      "title": {
+        "ko": "창고 자리부터 치워요",
+        "de": "Hier soll der Speicher hin",
+        "en": "This is where the storehouse goes"
+      },
+      "body": {
+        "ko": "덩굴이 터를 다 덮었어요. 다 같이 당겨요.",
+        "de": "Ranken haben alles überwuchert. Zieht alle zusammen!",
+        "en": "Vines have covered everything. Everybody pull!"
+      },
+      "button": {
+        "ko": "덩굴 당기기",
+        "de": "An den Ranken ziehen",
+        "en": "Pull the vines"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": [
+        "H5"
+      ]
+    },
+    {
+      "id": "changgo_vine_done",
+      "title": {
+        "ko": "모두 엉덩방아!",
+        "de": "Alle auf dem Hosenboden!",
+        "en": "Everyone's on their backside!"
+      },
+      "body": {
+        "ko": "덩굴은 걷혔어요. 이제 돌이 보여요.",
+        "de": "Die Ranken sind weg. Darunter liegen Steine.",
+        "en": "The vines are gone. Now you can see the stones."
+      },
+      "button": {
+        "ko": "돌 들추기",
+        "de": "Steine umdrehen",
+        "en": "Lift the stones"
+      },
+      "term": "덩굴",
+      "gloss": {
+        "ko": "덩굴",
+        "de": "Ranke",
+        "en": "vine"
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": [
+        "H4"
+      ]
+    },
+    {
+      "id": "changgo_toad_done",
+      "title": {
+        "ko": "누가 살고 있었어요",
+        "de": "Hier wohnt schon jemand",
+        "en": "Somebody lives here"
+      },
+      "body": {
+        "ko": "두꺼비는 비킬 생각이 없어요. 그늘을 만들어 줬어요.",
+        "de": "Die Kröte will nicht weg. Sie bekommt einen Platz im Schatten.",
+        "en": "The toad isn't moving. It gets a shady spot of its own."
+      },
+      "button": {
+        "ko": "땅 밟기",
+        "de": "Boden feststampfen",
+        "en": "Stamp the ground"
+      },
+      "term": "두꺼비",
+      "gloss": {
+        "ko": "두꺼비",
+        "de": "Kröte",
+        "en": "toad"
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": [
+        "H6"
+      ]
+    },
+    {
+      "id": "changgo_ground_done",
+      "title": {
+        "ko": "터가 단단해졌어요",
+        "de": "Der Boden ist fest",
+        "en": "The ground is firm"
+      },
+      "body": {
+        "ko": "이제 창고를 지을 수 있어요.",
+        "de": "Jetzt kann hier gebaut werden.",
+        "en": "Now you can build here."
+      },
+      "button": {
+        "ko": "다음 수업으로",
+        "de": "Zur nächsten Lektion",
+        "en": "To the next lesson"
+      },
+      "term": "터",
+      "gloss": {
+        "ko": "터",
+        "de": "Bauplatz",
+        "en": "building site"
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": []
+    },
+    {
+      "id": "changgo_signs",
+      "title": {
+        "ko": "푯말이 뒤섞였어요",
+        "de": "Die Schilder sind durcheinander",
+        "en": "The signs are mixed up"
+      },
+      "body": {
+        "ko": "도깨비가 쓴 글자를 제자리에 놓아 주세요.",
+        "de": "Dokkaebi hat sie geschrieben. Bring die Silben in die richtige Reihenfolge.",
+        "en": "Dokkaebi wrote them. Put the syllables in the right order."
+      },
+      "button": {
+        "ko": "푯말 고치기",
+        "de": "Schilder ordnen",
+        "en": "Fix the signs"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": 1,
+      "processId": "ildu.changgo-foundation",
+      "playerView": [
+        "H2"
+      ],
+      "pairs": [
+        [
+          "무나",
+          "나무"
+        ],
+        [
+          "구도",
+          "도구"
+        ],
+        [
+          "루마",
+          "마루"
+        ]
+      ],
+      "glosses": {
+        "나무": {
+          "ko": "나무",
+          "de": "Holz, Baum",
+          "en": "wood, tree"
+        },
+        "도구": {
+          "ko": "도구",
+          "de": "Werkzeug",
+          "en": "tool"
+        },
+        "마루": {
+          "ko": "마루",
+          "de": "Holzboden",
+          "en": "wooden floor"
+        }
+      }
+    },
+    {
+      "id": "changgo_1_material",
+      "title": {
+        "ko": "막돌 더미",
+        "de": "Ein Haufen Feldsteine",
+        "en": "A pile of rough stones"
+      },
+      "body": {
+        "ko": "모양은 제각각이에요. 다듬지 않고 그대로 써요.",
+        "de": "Jeder sieht anders aus. Sie kommen so in den Sockel, wie sie sind.",
+        "en": "No two are alike. They go in just as they are."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 1,
+      "processId": "ildu.changgo-foundation",
+      "playerView": [
+        "H4"
+      ]
+    },
+    {
+      "id": "changgo_1_done",
+      "title": {
+        "ko": "생긴 대로 놓은 돌",
+        "de": "Steine, wie sie sind",
+        "en": "Stones as they come"
+      },
+      "body": {
+        "ko": "다듬지 않은 돌이 길고 낮은 자리를 만듭니다.",
+        "de": "Unbehauene Steine fassen einen langen, niedrigen Sockel ein.",
+        "en": "Undressed stones edge a long, low base."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "막돌",
+      "gloss": {
+        "ko": "막돌",
+        "de": "unbehauener Stein",
+        "en": "undressed stone"
+      },
+      "paid": false,
+      "stage": 1,
+      "processId": "ildu.changgo-foundation",
+      "playerView": []
+    },
+    {
+      "id": "changgo_2_material",
+      "title": {
+        "ko": "기둥 열네 개",
+        "de": "Vierzehn Stützen",
+        "en": "Fourteen posts"
+      },
+      "body": {
+        "ko": "앞에 일곱, 뒤에 일곱이에요.",
+        "de": "Sieben kommen nach vorn, sieben nach hinten.",
+        "en": "Seven for the front, seven for the back."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 2,
+      "processId": "ildu.changgo-posts",
+      "playerView": [
+        "H3"
+      ]
+    },
+    {
+      "id": "changgo_2_done",
+      "title": {
+        "ko": "두 줄로 선 기둥",
+        "de": "Stützen in zwei Reihen",
+        "en": "Posts in two rows"
+      },
+      "body": {
+        "ko": "열네 개의 기둥이 여섯 칸을 나눕니다.",
+        "de": "Vierzehn Stützen teilen das Haus in sechs Felder.",
+        "en": "Fourteen posts divide the building into six bays."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "기둥",
+      "gloss": {
+        "ko": "기둥",
+        "de": "Holzstütze",
+        "en": "timber post"
+      },
+      "paid": false,
+      "stage": 2,
+      "processId": "ildu.changgo-posts",
+      "playerView": []
+    },
+    {
+      "id": "changgo_3_material",
+      "title": {
+        "ko": "긴 나무와 짧은 나무",
+        "de": "Lange und kurze Hölzer",
+        "en": "Long timbers and short ones"
+      },
+      "body": {
+        "ko": "긴 것은 도리, 짧은 것은 보가 돼요.",
+        "de": "Aus den langen werden Pfetten, aus den kurzen Balken.",
+        "en": "The long ones become purlins, the short ones beams."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 3,
+      "processId": "ildu.changgo-beams",
+      "playerView": [
+        "H4"
+      ]
+    },
+    {
+      "id": "changgo_3_done",
+      "title": {
+        "ko": "기둥을 길게 잇다",
+        "de": "Alles hängt zusammen",
+        "en": "Tying the posts together"
+      },
+      "body": {
+        "ko": "도리가 긴 지붕을 받칠 준비를 합니다.",
+        "de": "Die Pfetten werden später das lange Dach tragen.",
+        "en": "The purlins will carry the long roof."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "도리",
+      "gloss": {
+        "ko": "도리",
+        "de": "Pfette",
+        "en": "purlin"
+      },
+      "paid": false,
+      "stage": 3,
+      "processId": "ildu.changgo-beams",
+      "playerView": []
+    },
+    {
+      "id": "changgo_4_material",
+      "title": {
+        "ko": "서까래 다발",
+        "de": "Bündel von Dachsparren",
+        "en": "Bundles of rafters"
+      },
+      "body": {
+        "ko": "가늘고 곧은 나무만 골랐어요.",
+        "de": "Dafür taugen nur dünne, gerade Stämme.",
+        "en": "Only slim, straight timbers will do."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 4,
+      "processId": "ildu.changgo-rafters",
+      "playerView": [
+        "H6"
+      ]
+    },
+    {
+      "id": "changgo_4_done",
+      "title": {
+        "ko": "처마가 나오다",
+        "de": "Das Dach reicht weiter",
+        "en": "The eaves reach out"
+      },
+      "body": {
+        "ko": "서까래 끝이 벽보다 조금 더 나와 비를 막아 줍니다.",
+        "de": "Die Sparren ragen über die Wand hinaus und halten den Regen ab.",
+        "en": "The rafters reach past the walls to keep the rain off."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "처마",
+      "gloss": {
+        "ko": "처마",
+        "de": "Dachüberstand",
+        "en": "eaves"
+      },
+      "paid": false,
+      "stage": 4,
+      "processId": "ildu.changgo-rafters",
+      "playerView": []
+    },
+    {
+      "id": "changgo_box_memory",
+      "title": {
+        "ko": "방금 상자가 보였어요",
+        "de": "Da stand eben eine Kiste",
+        "en": "There was a box just now"
+      },
+      "body": {
+        "ko": "끈으로 묶여 있었어요. 누가 두었는지는 몰라요.",
+        "de": "Sie war mit einer Schnur verknotet. Wer sie hingestellt hat, weißt du nicht.",
+        "en": "It was tied with a knotted cord. You don't know who left it there."
+      },
+      "button": {
+        "ko": "본 것만 적기",
+        "de": "Nur notieren, was du gesehen hast",
+        "en": "Note only what you saw"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": 4,
+      "processId": "ildu.changgo-rafters",
+      "playerView": [
+        "H0"
+      ]
+    },
+    {
+      "id": "changgo_5_material",
+      "title": {
+        "ko": "넓은 널",
+        "de": "Breite Bretter",
+        "en": "Wide boards"
+      },
+      "body": {
+        "ko": "서까래 위에 틈 없이 깔 거예요.",
+        "de": "Sie werden dicht an dicht auf die Sparren gelegt.",
+        "en": "They go side by side on top of the rafters."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 5,
+      "processId": "ildu.changgo-roof-bed",
+      "playerView": [
+        "H7"
+      ]
+    },
+    {
+      "id": "changgo_5_done",
+      "title": {
+        "ko": "하늘을 한 장씩 덮다",
+        "de": "Brett für Brett wird es dunkler",
+        "en": "Closing the sky, board by board"
+      },
+      "body": {
+        "ko": "기와가 누울 자리를 널로 깝니다.",
+        "de": "Die Bretter tragen später die Dachziegel.",
+        "en": "The boards make a bed for the tiles."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "바탕널",
+      "gloss": {
+        "ko": "바탕널",
+        "de": "Dachschalung",
+        "en": "roof boarding"
+      },
+      "paid": false,
+      "stage": 5,
+      "processId": "ildu.changgo-roof-bed",
+      "playerView": []
+    },
+    {
+      "id": "changgo_6_material",
+      "title": {
+        "ko": "첫날의 기와",
+        "de": "Ziegel vom ersten Tag",
+        "en": "Tiles from day one"
+      },
+      "body": {
+        "ko": "직접 골라 둔 기와에 새 기와를 보태요.",
+        "de": "Zu den alten, die du aufgehoben hast, kommen neue dazu.",
+        "en": "New ones join the old ones you saved."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 6,
+      "processId": "ildu.changgo-roof-tiles",
+      "playerView": [
+        "H4"
+      ]
+    },
+    {
+      "id": "changgo_6_done",
+      "title": {
+        "ko": "지붕의 가장 높은 줄",
+        "de": "Die höchste Linie des Dachs",
+        "en": "The highest line of the roof"
+      },
+      "body": {
+        "ko": "두 지붕면이 만나는 곳에 용마루가 놓입니다.",
+        "de": "Wo sich beide Dachflächen treffen, liegt der First.",
+        "en": "The ridge runs where the two slopes meet."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "용마루",
+      "gloss": {
+        "ko": "용마루",
+        "de": "Dachfirst",
+        "en": "roof ridge"
+      },
+      "paid": false,
+      "stage": 6,
+      "processId": "ildu.changgo-roof-tiles",
+      "playerView": []
+    },
+    {
+      "id": "changgo_7_material",
+      "title": {
+        "ko": "널과 회반죽",
+        "de": "Bretter und Kalkputz",
+        "en": "Boards and lime plaster"
+      },
+      "body": {
+        "ko": "세 면만 막고 앞은 비워 둬요.",
+        "de": "Drei Seiten werden geschlossen, vorn bleibt es offen.",
+        "en": "Three sides get closed. The front stays open."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 7,
+      "processId": "ildu.changgo-walls",
+      "playerView": [
+        "H4"
+      ]
+    },
+    {
+      "id": "changgo_7_done",
+      "title": {
+        "ko": "비바람을 막는 벽",
+        "de": "Drei Seiten sind zu",
+        "en": "Closed on three sides"
+      },
+      "body": {
+        "ko": "뒤는 널로, 양옆은 흙과 회반죽으로 막습니다.",
+        "de": "Hinten Bretter, an den Seiten Lehm und Kalkputz.",
+        "en": "Planks at the back, earth and lime plaster at the sides."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "판벽",
+      "gloss": {
+        "ko": "판벽",
+        "de": "Bretterwand",
+        "en": "plank wall"
+      },
+      "paid": false,
+      "stage": 7,
+      "processId": "ildu.changgo-walls",
+      "playerView": []
+    },
+    {
+      "id": "changgo_8_material",
+      "title": {
+        "ko": "문짝 열두 장",
+        "de": "Zwölf Türflügel",
+        "en": "Twelve door leaves"
+      },
+      "body": {
+        "ko": "나무 널로 짠 문에 쇠고리를 달았어요.",
+        "de": "Sie sind aus Brettern gebaut und haben Griffe aus Eisen.",
+        "en": "They're made of planks and fitted with iron handles."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 8,
+      "processId": "ildu.changgo-complete",
+      "playerView": [
+        "H3"
+      ]
+    },
+    {
+      "id": "changgo_8_done",
+      "title": {
+        "ko": "창고가 완성됐어요",
+        "de": "Dein Speicher ist fertig",
+        "en": "Your storehouse is complete"
+      },
+      "body": {
+        "ko": "여섯 칸마다 두 짝씩, 열두 짝의 문이 닫힙니다.",
+        "de": "Sechs Felder, zwölf Türflügel. Jetzt lässt sich alles schließen.",
+        "en": "Six bays, twelve door leaves. Now everything can be shut."
+      },
+      "button": {
+        "ko": "창고 열어 보기",
+        "de": "Speicher öffnen",
+        "en": "Open the storehouse"
+      },
+      "term": "판문",
+      "gloss": {
+        "ko": "판문",
+        "de": "Brettertür",
+        "en": "plank door"
+      },
+      "paid": false,
+      "stage": 8,
+      "processId": "ildu.changgo-complete",
+      "playerView": [
+        "B1"
+      ]
+    },
+    {
+      "id": "changgo_pouch",
+      "title": {
+        "ko": "빈 주머니 하나",
+        "de": "Ein leerer Beutel",
+        "en": "An empty pouch"
+      },
+      "body": {
+        "ko": "도깨비도 왜 못 버리는지 몰라요. 도깨비 칸에 넣어 뒀어요.",
+        "de": "Dokkaebi weiß selbst nicht, warum er ihn behalten muss. Jetzt liegt er in seinem Fach.",
+        "en": "Dokkaebi doesn't know why he can't throw it away. It's safe in his own bay now."
+      },
+      "button": {
+        "ko": "함께 보관하기",
+        "de": "Gemeinsam aufbewahren",
+        "en": "Keep it safe"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": 8,
+      "processId": "ildu.changgo-complete",
+      "playerView": [],
+      "revealsClue": "S1-E03"
+    },
+    {
+      "id": "changgo_wall_gap",
+      "title": {
+        "ko": "담 밑에 두꺼비",
+        "de": "Eine Kröte im Weg",
+        "en": "A toad in the way"
+      },
+      "body": {
+        "ko": "담을 쌓아야 하는데 비켜 주지 않아요.",
+        "de": "Hier soll die Mauer hin. Die Kröte bleibt sitzen.",
+        "en": "The wall has to go here. The toad stays put."
+      },
+      "button": {
+        "ko": "돌 놓기",
+        "de": "Steine setzen",
+        "en": "Place the stones"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": [
+        "H4"
+      ]
+    },
+    {
+      "id": "changgo_wall_half",
+      "title": {
+        "ko": "여기만 비워 둬요",
+        "de": "Hier bleibt ein Loch",
+        "en": "Leave this bit open"
+      },
+      "body": {
+        "ko": "두꺼비 위로 넓적한 돌을 걸쳤어요.",
+        "de": "Ein flacher Stein liegt jetzt über der Kröte wie ein Dach.",
+        "en": "A flat stone now sits over the toad like a roof."
+      },
+      "button": {
+        "ko": "틈 메우기",
+        "de": "Lücken füllen",
+        "en": "Fill the gaps"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": [
+        "H2"
+      ]
+    },
+    {
+      "id": "changgo_wall_done",
+      "title": {
+        "ko": "두꺼비 문이 생겼어요",
+        "de": "Eine Tür für die Kröte",
+        "en": "A door for the toad"
+      },
+      "body": {
+        "ko": "다음은 중문간채예요. 안채로 가는 두 번째 문이에요.",
+        "de": "Als Nächstes: 중문간채, das zweite Tor auf dem Weg ins Innere.",
+        "en": "Next up: 중문간채, the second gate on the way in."
+      },
+      "button": {
+        "ko": "계속",
+        "de": "Weiter",
+        "en": "Continue"
+      },
+      "term": "담",
+      "gloss": {
+        "ko": "담",
+        "de": "Mauer",
+        "en": "wall"
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": []
+    }
+  ]
+}
