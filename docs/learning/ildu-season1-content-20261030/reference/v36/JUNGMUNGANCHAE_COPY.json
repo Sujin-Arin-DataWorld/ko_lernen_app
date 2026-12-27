@@ -1,0 +1,1004 @@
+{
+  "schema": "hangulsori-building-copy/1.0",
+  "status": "candidate_native_review_pending",
+  "date": "2026-12-27",
+  "script": "JUNGMUNGANCHAE_SCENES.md",
+  "building": {
+    "id": "jungmunganchae",
+    "name": {
+      "ko": "중문간채",
+      "de": "Jungmunganchae · Haus mit dem mittleren Tor",
+      "en": "Jungmunganchae · middle-gate building"
+    },
+    "stages": 12
+  },
+  "rules": {
+    "address": {
+      "ko": "안내는 해요체, 공정 완성 문구는 사랑채와 같은 합니다체",
+      "de": "du (여럿이 함께 하면 ihr)",
+      "en": "you"
+    },
+    "paid": "paid=true인 재료 화면만 엽전을 쓴다. {cost}에는 앱의 기존 가격을 넣는다.",
+    "terms": "용어는 그림과 소리로 보여 준다. 읽기 시험으로 내지 않는다.",
+    "playerView": "번호는 PLAYER_PICTURES.md. 빈 목록이면 주인공을 보이지 않는다."
+  },
+  "screens": [
+    {
+      "id": "jungmun_clean_start",
+      "title": {
+        "ko": "기와에 귀를 대 봐요",
+        "de": "Hör dir die Ziegel an",
+        "en": "Listen to the tiles"
+      },
+      "body": {
+        "ko": "맑은 소리가 나면 멀쩡한 기와예요.",
+        "de": "Klingt ein Ziegel hell, ist er noch heil.",
+        "en": "A clear ring means the tile is still sound."
+      },
+      "button": {
+        "ko": "기와 두드리기",
+        "de": "An die Ziegel klopfen",
+        "en": "Tap the tiles"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": [
+        "H4"
+      ]
+    },
+    {
+      "id": "jungmun_tiles_done",
+      "title": {
+        "ko": "멀쩡한 것만 남겼어요",
+        "de": "Nur die heilen bleiben",
+        "en": "Only the sound ones stay"
+      },
+      "body": {
+        "ko": "몇 장 안 돼도 잘 쌓아 둬요. 흙도 벽에 쓸 거예요.",
+        "de": "Es sind nicht viele, aber ihr hebt sie auf. Auch die Erde braucht ihr noch, für die Wände.",
+        "en": "There aren't many, but you keep them. The earth will go into the walls."
+      },
+      "button": {
+        "ko": "나무 치우기",
+        "de": "Holz wegräumen",
+        "en": "Clear the timber"
+      },
+      "term": "소리",
+      "gloss": {
+        "ko": "소리",
+        "de": "Klang, Laut",
+        "en": "sound"
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": [
+        "H3"
+      ]
+    },
+    {
+      "id": "jungmun_branches_done",
+      "title": {
+        "ko": "길이 뚫렸어요",
+        "de": "Der Weg ist frei",
+        "en": "The way is clear"
+      },
+      "body": {
+        "ko": "조이의 나뭇가지만 아직 어딘가에 걸려 있어요.",
+        "de": "Nur Joy hängt mit einem langen Ast noch irgendwo fest.",
+        "en": "Only Joy is still stuck somewhere with a long branch."
+      },
+      "button": {
+        "ko": "지나던 자리 찾기",
+        "de": "Den alten Weg suchen",
+        "en": "Find the old path"
+      },
+      "term": "가지",
+      "gloss": {
+        "ko": "가지",
+        "de": "Ast, Zweig",
+        "en": "branch"
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": [
+        "B1"
+      ]
+    },
+    {
+      "id": "jungmun_path_done",
+      "title": {
+        "ko": "발이 기억하고 있었어요",
+        "de": "Die Füße wissen es noch",
+        "en": "His feet remembered"
+      },
+      "body": {
+        "ko": "도깨비가 늘 같은 자리에서 발을 들어요. 여기가 길이에요.",
+        "de": "Dokkaebi hebt immer an derselben Stelle den Fuß. Hier ging es durch.",
+        "en": "Dokkaebi always lifts his foot at the same spot. This was the way through."
+      },
+      "button": {
+        "ko": "다음 수업으로",
+        "de": "Zur nächsten Lektion",
+        "en": "To the next lesson"
+      },
+      "term": "길",
+      "gloss": {
+        "ko": "길",
+        "de": "Weg",
+        "en": "way, path"
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": []
+    },
+    {
+      "id": "jungmun_1_material",
+      "title": {
+        "ko": "또 말뚝과 새끼줄",
+        "de": "Wieder Pflöcke und Strohseil",
+        "en": "Pegs and rope again"
+      },
+      "body": {
+        "ko": "이번에는 방보다 길을 먼저 표시해요.",
+        "de": "Diesmal steckst du zuerst den Weg ab, dann die Zimmer.",
+        "en": "This time you mark the path before the rooms."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 1,
+      "processId": "ildu.jungmunganchae-site-route",
+      "playerView": [
+        "H5"
+      ]
+    },
+    {
+      "id": "jungmun_1_done",
+      "title": {
+        "ko": "길부터 비워 둔 집",
+        "de": "Zuerst bleibt der Weg frei",
+        "en": "The way through comes first"
+      },
+      "body": {
+        "ko": "방 두 칸 옆으로 지나갈 자리를 남깁니다.",
+        "de": "Neben den beiden Zimmern bleibt Platz zum Durchgehen.",
+        "en": "Beside the two rooms, a way through stays open."
+      },
+      "button": {
+        "ko": "이름표 달기",
+        "de": "Schilder aufhängen",
+        "en": "Hang up the name tags"
+      },
+      "term": "통로",
+      "gloss": {
+        "ko": "통로",
+        "de": "Durchgang",
+        "en": "passage"
+      },
+      "paid": false,
+      "stage": 1,
+      "processId": "ildu.jungmunganchae-site-route",
+      "playerView": []
+    },
+    {
+      "id": "jungmun_name_tags",
+      "title": {
+        "ko": "여기는 뭐라고 할까요?",
+        "de": "Was ist was?",
+        "en": "What goes where?"
+      },
+      "body": {
+        "ko": "이름표를 제자리에 걸면 길을 잃지 않아요.",
+        "de": "Häng jedes Schild an seinen Platz. Dann verläuft sich niemand mehr.",
+        "en": "Hang each tag in its place and nobody will get lost."
+      },
+      "button": {
+        "ko": "다 걸었어요",
+        "de": "Alles hängt",
+        "en": "All done"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": 1,
+      "processId": "ildu.jungmunganchae-site-route",
+      "playerView": [
+        "H2"
+      ],
+      "glosses": {
+        "문": {
+          "ko": "문",
+          "de": "Tor, Tür",
+          "en": "gate, door"
+        },
+        "방": {
+          "ko": "방",
+          "de": "Zimmer",
+          "en": "room"
+        },
+        "길": {
+          "ko": "길",
+          "de": "Weg",
+          "en": "way, path"
+        },
+        "마당": {
+          "ko": "마당",
+          "de": "Hof",
+          "en": "courtyard"
+        }
+      }
+    },
+    {
+      "id": "jungmun_2_material",
+      "title": {
+        "ko": "다듬지 않은 돌",
+        "de": "Unbehauene Steine",
+        "en": "Undressed stones"
+      },
+      "body": {
+        "ko": "창고 때보다 훨씬 높이 쌓을 거예요.",
+        "de": "Dieser Sockel wird viel höher als der vom Speicher.",
+        "en": "This base will be much higher than the storehouse's."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 2,
+      "processId": "ildu.jungmunganchae-stone-foundation",
+      "playerView": [
+        "H4"
+      ]
+    },
+    {
+      "id": "jungmun_2_done",
+      "title": {
+        "ko": "마당보다 한참 높은 자리",
+        "de": "Hoch über dem Hof",
+        "en": "High above the courtyard"
+      },
+      "body": {
+        "ko": "높은 기단에는 오르내릴 계단이 필요합니다.",
+        "de": "Zu einem hohen Sockel gehört eine Treppe.",
+        "en": "A base this high needs steps."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "돌계단",
+      "gloss": {
+        "ko": "돌계단",
+        "de": "Steintreppe",
+        "en": "stone steps"
+      },
+      "paid": false,
+      "stage": 2,
+      "processId": "ildu.jungmunganchae-stone-foundation",
+      "playerView": []
+    },
+    {
+      "id": "jungmun_3_material",
+      "title": {
+        "ko": "기둥감 열네 개",
+        "de": "Holz für vierzehn Stützen",
+        "en": "Timber for fourteen posts"
+      },
+      "body": {
+        "ko": "방에 설 기둥도, 문에 설 기둥도 여기 있어요.",
+        "de": "Manche stehen später am Zimmer, andere am Tor.",
+        "en": "Some will stand by the rooms, others by the gate."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 3,
+      "processId": "ildu.jungmunganchae-posts",
+      "playerView": [
+        "H3"
+      ]
+    },
+    {
+      "id": "jungmun_3_done",
+      "title": {
+        "ko": "같은 기둥, 다른 자리",
+        "de": "Gleiche Stützen, verschiedene Plätze",
+        "en": "Same posts, different places"
+      },
+      "body": {
+        "ko": "열네 개의 기둥이 마루와 방과 길을 나눕니다.",
+        "de": "Vierzehn Stützen teilen Maru, Zimmer und Durchgang.",
+        "en": "Fourteen posts divide the maru, the rooms and the passage."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "기둥",
+      "gloss": {
+        "ko": "기둥",
+        "de": "Holzstütze",
+        "en": "timber post"
+      },
+      "paid": false,
+      "stage": 3,
+      "processId": "ildu.jungmunganchae-posts",
+      "playerView": []
+    },
+    {
+      "id": "jungmun_4_material",
+      "title": {
+        "ko": "긴 나무, 짧은 나무",
+        "de": "Lange und kurze Hölzer",
+        "en": "Long and short timbers"
+      },
+      "body": {
+        "ko": "기둥 위에서 서로 맞물릴 거예요.",
+        "de": "Oben auf den Stützen greifen sie ineinander.",
+        "en": "They'll lock together on top of the posts."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 4,
+      "processId": "ildu.jungmunganchae-beams-purlins",
+      "playerView": [
+        "H4"
+      ]
+    },
+    {
+      "id": "jungmun_4_done",
+      "title": {
+        "ko": "집의 모양이 보여요",
+        "de": "Man erkennt schon das Haus",
+        "en": "You can see the house now"
+      },
+      "body": {
+        "ko": "긴 나무와 짧은 나무가 만나 뼈대가 됩니다.",
+        "de": "Lange und kurze Hölzer werden zum Gerüst.",
+        "en": "Long and short timbers join into a frame."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "뼈대",
+      "gloss": {
+        "ko": "뼈대",
+        "de": "Holzgerüst",
+        "en": "timber frame"
+      },
+      "paid": false,
+      "stage": 4,
+      "processId": "ildu.jungmunganchae-beams-purlins",
+      "playerView": []
+    },
+    {
+      "id": "jungmun_5_material",
+      "title": {
+        "ko": "서까래 다발",
+        "de": "Bündel von Dachsparren",
+        "en": "Bundles of rafters"
+      },
+      "body": {
+        "ko": "창고에서 해 봤으니 이번엔 더 빨라요.",
+        "de": "Vom Speicher kennst du das schon. Diesmal geht es schneller.",
+        "en": "You did this for the storehouse. It'll go faster now."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 5,
+      "processId": "ildu.jungmunganchae-rafters-eaves",
+      "playerView": [
+        "H6"
+      ]
+    },
+    {
+      "id": "jungmun_5_done",
+      "title": {
+        "ko": "양쪽으로 기운 지붕",
+        "de": "Zwei Seiten, ein Dach",
+        "en": "Two slopes, one roof"
+      },
+      "body": {
+        "ko": "앞뒤로 기운 두 면이 꼭대기에서 만납니다.",
+        "de": "Vorn und hinten fällt das Dach ab, oben treffen sich beide Seiten.",
+        "en": "The front and back slopes meet at the top."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "맞배지붕",
+      "gloss": {
+        "ko": "맞배지붕",
+        "de": "Satteldach",
+        "en": "gable roof"
+      },
+      "paid": false,
+      "stage": 5,
+      "processId": "ildu.jungmunganchae-rafters-eaves",
+      "playerView": []
+    },
+    {
+      "id": "jungmun_6_material",
+      "title": {
+        "ko": "지붕에 덮을 널",
+        "de": "Bretter für das Dach",
+        "en": "Boards for the roof"
+      },
+      "body": {
+        "ko": "서까래 사이로 보이는 하늘을 가려요.",
+        "de": "Sie decken den Himmel zwischen den Sparren zu.",
+        "en": "They'll cover the sky between the rafters."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 6,
+      "processId": "ildu.jungmunganchae-roof-bed",
+      "playerView": [
+        "H7"
+      ]
+    },
+    {
+      "id": "jungmun_6_done",
+      "title": {
+        "ko": "비 피할 곳이 생겼어요",
+        "de": "Endlich ein Dach über dem Kopf",
+        "en": "A roof over your head"
+      },
+      "body": {
+        "ko": "널을 다 덮자 통로에도 그늘이 집니다.",
+        "de": "Die Bretter liegen, und im Durchgang wird es schattig.",
+        "en": "The boards are down, and the passage falls into shade."
+      },
+      "button": {
+        "ko": "통로로 가기",
+        "de": "Zum Durchgang",
+        "en": "Go to the passage"
+      },
+      "term": "지붕",
+      "gloss": {
+        "ko": "지붕",
+        "de": "Dach",
+        "en": "roof"
+      },
+      "paid": false,
+      "stage": 6,
+      "processId": "ildu.jungmunganchae-roof-bed",
+      "playerView": []
+    },
+    {
+      "id": "jungmun_gatekeeper",
+      "title": {
+        "ko": "오늘은 도깨비가 문지기",
+        "de": "Heute bewacht Dokkaebi das Tor",
+        "en": "Dokkaebi is the gatekeeper today"
+      },
+      "body": {
+        "ko": "이름을 말해 보세요. 못 들었으면 다시 물어봐도 돼요.",
+        "de": "Sag ihm, wie du heißt. Wenn du etwas nicht verstehst, frag einfach nach.",
+        "en": "Tell him your name. If you miss something, just ask again."
+      },
+      "button": {
+        "ko": "대답하기",
+        "de": "Antworten",
+        "en": "Answer"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": 6,
+      "processId": "ildu.jungmunganchae-roof-bed",
+      "playerView": [],
+      "phrases": [
+        {
+          "ko": "누구예요?",
+          "de": "Wer bist du?",
+          "en": "Who are you?"
+        },
+        {
+          "ko": "다시 말해 주세요.",
+          "de": "Sag das bitte noch einmal.",
+          "en": "Please say that again."
+        }
+      ]
+    },
+    {
+      "id": "jungmun_7_material",
+      "title": {
+        "ko": "새 기와",
+        "de": "Neue Dachziegel",
+        "en": "New roof tiles"
+      },
+      "body": {
+        "ko": "이번 지붕은 모두 새 기와로 덮어요.",
+        "de": "Dieses Dach bekommt lauter neue Ziegel.",
+        "en": "This whole roof gets new tiles."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 7,
+      "processId": "ildu.jungmunganchae-tiles",
+      "playerView": [
+        "H4"
+      ]
+    },
+    {
+      "id": "jungmun_7_done",
+      "title": {
+        "ko": "빗물이 내려갈 길",
+        "de": "Ein Weg für den Regen",
+        "en": "A path for the rain"
+      },
+      "body": {
+        "ko": "기와 줄 사이로 빗물이 흘러내립니다.",
+        "de": "Zwischen den Ziegelreihen läuft der Regen ab.",
+        "en": "Rain runs down between the rows of tiles."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "기왓골",
+      "gloss": {
+        "ko": "기왓골",
+        "de": "Rinne zwischen den Ziegelreihen",
+        "en": "channel between tile rows"
+      },
+      "paid": false,
+      "stage": 7,
+      "processId": "ildu.jungmunganchae-tiles",
+      "playerView": []
+    },
+    {
+      "id": "jungmun_8_material",
+      "title": {
+        "ko": "외와 짚과 흙",
+        "de": "Flechtwerk, Stroh und Lehm",
+        "en": "Wattle, straw and earth"
+      },
+      "body": {
+        "ko": "대나무와 싸리를 엮고 짚 섞은 흙을 발라요.",
+        "de": "Bambus und Zweige werden verflochten, darauf kommt Lehm mit Stroh.",
+        "en": "Bamboo and twigs are woven, then daubed with earth and straw."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 8,
+      "processId": "ildu.jungmunganchae-room-walls",
+      "playerView": [
+        "H4"
+      ]
+    },
+    {
+      "id": "jungmun_8_done",
+      "title": {
+        "ko": "이제 안이 안 보여요",
+        "de": "Jetzt sieht man nicht mehr hinein",
+        "en": "No more peeking in"
+      },
+      "body": {
+        "ko": "뼈대 사이를 엮고 바르자 방 두 칸이 생깁니다.",
+        "de": "Geflecht, Lehm und Putz: Schon gibt es zwei Zimmer.",
+        "en": "Woven, daubed and plastered, two rooms appear."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "회벽",
+      "gloss": {
+        "ko": "회벽",
+        "de": "weiß verputzte Wand",
+        "en": "lime-plastered wall"
+      },
+      "paid": false,
+      "stage": 8,
+      "processId": "ildu.jungmunganchae-room-walls",
+      "playerView": []
+    },
+    {
+      "id": "jungmun_9_material",
+      "title": {
+        "ko": "구들장으로 쓸 돌",
+        "de": "Flache Steine für den Boden",
+        "en": "Flat stones for the floor"
+      },
+      "body": {
+        "ko": "넓적할수록 좋아요. 온기가 이 돌을 데워요.",
+        "de": "Je flacher, desto besser. Die Wärme zieht in diese Steine.",
+        "en": "The flatter the better. These stones hold the warmth."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 9,
+      "processId": "ildu.jungmunganchae-ondol-floors",
+      "playerView": [
+        "H4"
+      ]
+    },
+    {
+      "id": "jungmun_9_done",
+      "title": {
+        "ko": "바닥 밑에 숨은 돌",
+        "de": "Steine, die man nicht mehr sieht",
+        "en": "Stones hidden under the floor"
+      },
+      "body": {
+        "ko": "넓적한 돌이 두 방의 바닥을 받칩니다.",
+        "de": "Flache Steine tragen den Boden der beiden Zimmer.",
+        "en": "Flat stones carry the floor of both rooms."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "구들장",
+      "gloss": {
+        "ko": "구들장",
+        "de": "Steinplatte unter dem warmen Boden",
+        "en": "heated-floor slab"
+      },
+      "paid": false,
+      "stage": 9,
+      "processId": "ildu.jungmunganchae-ondol-floors",
+      "playerView": []
+    },
+    {
+      "id": "jungmun_10_material",
+      "title": {
+        "ko": "마룻널",
+        "de": "Dielenbretter",
+        "en": "Floorboards"
+      },
+      "body": {
+        "ko": "남쪽 끝에 깔아요. 여기는 벽을 세우지 않아요.",
+        "de": "Sie kommen ans südliche Ende. Dort bleibt es ohne Wände.",
+        "en": "They go at the south end. No walls there."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 10,
+      "processId": "ildu.jungmunganchae-open-maru",
+      "playerView": [
+        "H7"
+      ]
+    },
+    {
+      "id": "jungmun_10_done",
+      "title": {
+        "ko": "기다리기 좋은 자리",
+        "de": "Ein guter Platz zum Warten",
+        "en": "A good place to wait"
+      },
+      "body": {
+        "ko": "벽이 없는 마루 한 칸에 바람이 지나갑니다.",
+        "de": "Über die offene Diele weht der Wind.",
+        "en": "The breeze passes over the open maru."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "마룻널",
+      "gloss": {
+        "ko": "마룻널",
+        "de": "Dielenbrett",
+        "en": "floorboard"
+      },
+      "paid": false,
+      "stage": 10,
+      "processId": "ildu.jungmunganchae-open-maru",
+      "playerView": []
+    },
+    {
+      "id": "jungmun_11_material",
+      "title": {
+        "ko": "창호와 판문",
+        "de": "Papiertüren und Torflügel",
+        "en": "Paper doors and gate leaves"
+      },
+      "body": {
+        "ko": "한지 문은 방에, 나무 문은 통로에 달아요.",
+        "de": "Die Papiertüren sind für die Zimmer, die Holzflügel für den Durchgang.",
+        "en": "Paper doors for the rooms, wooden leaves for the passage."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 11,
+      "processId": "ildu.jungmunganchae-gate-changho",
+      "playerView": [
+        "H3"
+      ]
+    },
+    {
+      "id": "jungmun_11_done",
+      "title": {
+        "ko": "넘어가는 자리",
+        "de": "Ein Schritt darüber",
+        "en": "One step over"
+      },
+      "body": {
+        "ko": "가운데가 휜 문지방 위로 두 짝 문이 닫힙니다.",
+        "de": "Über der geschwungenen Schwelle schließen sich zwei Torflügel.",
+        "en": "Two gate leaves close above the curved threshold."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "문지방",
+      "gloss": {
+        "ko": "문지방",
+        "de": "Türschwelle",
+        "en": "threshold"
+      },
+      "paid": false,
+      "stage": 11,
+      "processId": "ildu.jungmunganchae-gate-changho",
+      "playerView": []
+    },
+    {
+      "id": "jungmun_12_material",
+      "title": {
+        "ko": "비와 연장",
+        "de": "Besen und Werkzeug",
+        "en": "Broom and tools"
+      },
+      "body": {
+        "ko": "쓸고 치우면 끝이에요. 연장도 제자리에 둬요.",
+        "de": "Noch fegen und aufräumen, dann ist es geschafft.",
+        "en": "Sweep up, put the tools away, and you're done."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 12,
+      "processId": "ildu.jungmunganchae-complete-use",
+      "playerView": [
+        "H5"
+      ]
+    },
+    {
+      "id": "jungmun_12_done",
+      "title": {
+        "ko": "중문간채가 완성됐어요",
+        "de": "Dein Jungmunganchae ist fertig",
+        "en": "Your jungmunganchae is complete"
+      },
+      "body": {
+        "ko": "마루와 방과 문이 한 지붕 아래 모였습니다.",
+        "de": "Maru, Zimmer und Tor liegen unter einem Dach.",
+        "en": "Maru, rooms and gate share one roof."
+      },
+      "button": {
+        "ko": "문 앞에 서기",
+        "de": "Vor das Tor treten",
+        "en": "Step up to the gate"
+      },
+      "term": "중문간채",
+      "gloss": {
+        "ko": "중문간채",
+        "de": "Haus mit dem mittleren Tor",
+        "en": "middle-gate building"
+      },
+      "paid": false,
+      "stage": 12,
+      "processId": "ildu.jungmunganchae-complete-use",
+      "playerView": []
+    },
+    {
+      "id": "jungmun_ask",
+      "title": {
+        "ko": "들어가도 될까요?",
+        "de": "Darf ich hereinkommen?",
+        "en": "May I come in?"
+      },
+      "body": {
+        "ko": "문 앞에서는 먼저 물어봐요. 도깨비가 안에서 기다려요.",
+        "de": "Am Tor fragt man zuerst. Drinnen wartet Dokkaebi.",
+        "en": "At the gate, you ask first. Dokkaebi is waiting inside."
+      },
+      "button": {
+        "ko": "문지방 넘기",
+        "de": "Über die Schwelle gehen",
+        "en": "Step over the threshold"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": 12,
+      "processId": "ildu.jungmunganchae-complete-use",
+      "playerView": []
+    },
+    {
+      "id": "jungmun_memory",
+      "title": {
+        "ko": "누군가 지나갔어요",
+        "de": "Jemand ist vorbeigelaufen",
+        "en": "Someone ran past"
+      },
+      "body": {
+        "ko": "비와 발소리를 들었어요. 책 보자기도 봤어요. 누구였는지는 몰라요.",
+        "de": "Du hast Regen und Schritte gehört und ein Tuch mit Büchern gesehen. Wer es war, weißt du nicht.",
+        "en": "You heard rain and footsteps. You saw books wrapped in a cloth. You don't know who it was."
+      },
+      "button": {
+        "ko": "본 것과 들은 것 나누기",
+        "de": "Gesehen oder gehört?",
+        "en": "Seen or heard?"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": 12,
+      "processId": "ildu.jungmunganchae-complete-use",
+      "playerView": [
+        "H0"
+      ],
+      "revealsClue": "S1-E04"
+    },
+    {
+      "id": "jungmun_wall_gap",
+      "title": {
+        "ko": "도깨비가 먼저 나와 있어요",
+        "de": "Dokkaebi ist schon draußen",
+        "en": "Dokkaebi is out here already"
+      },
+      "body": {
+        "ko": "아무 말 없이 돌만 쌓고 있어요.",
+        "de": "Er sagt nichts und setzt Stein auf Stein.",
+        "en": "He isn't talking. He just keeps stacking stones."
+      },
+      "button": {
+        "ko": "같이 쌓기",
+        "de": "Mitmachen",
+        "en": "Help him build"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": [
+        "H4"
+      ]
+    },
+    {
+      "id": "jungmun_wall_half",
+      "title": {
+        "ko": "이만하면 됐을까요?",
+        "de": "Hoch genug?",
+        "en": "High enough?"
+      },
+      "body": {
+        "ko": "더 높이면 오는 사람도 안 보여요.",
+        "de": "Noch höher, und man sieht nicht mehr, wer kommt.",
+        "en": "Any higher and you won't see who's coming."
+      },
+      "button": {
+        "ko": "마지막 틈 메우기",
+        "de": "Letzte Lücke füllen",
+        "en": "Fill the last gap"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": [
+        "H2"
+      ]
+    },
+    {
+      "id": "jungmun_wall_done",
+      "title": {
+        "ko": "넘겨다볼 수 있는 담",
+        "de": "Eine Mauer zum Drüberschauen",
+        "en": "A wall you can see over"
+      },
+      "body": {
+        "ko": "다음은 아랫채예요. 도깨비가 시간표를 벌써 짜 놨대요.",
+        "de": "Als Nächstes: 아랫채. Dokkaebi hat angeblich schon einen Zeitplan.",
+        "en": "Next up: 아랫채. Dokkaebi says he already has a schedule."
+      },
+      "button": {
+        "ko": "계속",
+        "de": "Weiter",
+        "en": "Continue"
+      },
+      "term": "담",
+      "gloss": {
+        "ko": "담",
+        "de": "Mauer",
+        "en": "wall"
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": []
+    }
+  ]
+}
