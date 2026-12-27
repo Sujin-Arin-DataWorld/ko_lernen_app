@@ -1,7 +1,7 @@
 {
   "file": "sori-shell-hanok-390-en-saved-owned-16.png",
-  "captured_at_utc": "2026-12-07T14:47:33.450992Z",
-  "source_revision": "19938b9",
+  "captured_at_utc": "2026-12-27T08:52:53.508067Z",
+  "source_revision": "9f0c6e6",
   "scope": "actual SoriStageShell; isolated widget-test account",
   "language": "en",
   "tab": "hanok",
@@ -30,13 +30,13 @@
   "capture_view": "initial fold",
   "r16_decoded_layers": [],
   "primary_action": {
-    "key": "five-tab-action-room",
+    "key": "hanok-ruin-primary",
     "measurement_view": "initial fold before opening details or scrolling",
     "rect": {
-      "left": 133.38,
-      "top": 432.9200000000001,
-      "width": 124.40999999999997,
-      "height": 112.31999999999994
+      "left": 27.300000000000004,
+      "top": 682.8333333333334,
+      "width": 335.4,
+      "height": 54.0
     },
     "fully_visible_above_navigation": true,
     "hit_testable": true

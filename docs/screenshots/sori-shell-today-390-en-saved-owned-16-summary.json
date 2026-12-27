@@ -1,7 +1,7 @@
 {
   "file": "sori-shell-today-390-en-saved-owned-16-summary.png",
-  "captured_at_utc": "2026-12-07T14:47:34.367113Z",
-  "source_revision": "19938b9",
+  "captured_at_utc": "2026-12-27T08:52:53.784076Z",
+  "source_revision": "9f0c6e6",
   "scope": "actual SoriStageShell; isolated widget-test account",
   "language": "en",
   "tab": "today",
@@ -47,13 +47,13 @@
     "week": {
       "left": 12.0,
       "top": 152.39999999999998,
-      "width": 86.72259303501674,
+      "width": 86.72233363560268,
       "height": 48.0
     },
     "stats": {
-      "left": 98.72259303501674,
+      "left": 98.72233363560268,
       "top": 152.39999999999998,
-      "width": 137.02456447056358,
+      "width": 137.02412196568076,
       "height": 48.0
     }
   },
@@ -84,7 +84,7 @@
   ],
   "summary_action_rect": {
     "left": 25.0,
-    "top": 442.4,
+    "top": 440.4,
     "width": 340.0,
     "height": 170.0
   },
