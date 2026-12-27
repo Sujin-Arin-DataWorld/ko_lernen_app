@@ -678,6 +678,7 @@ void main() {
           (ruinWallet(owned: 36), ['jungmun_ask']),
           (ruinWallet(owned: 36), ['jungmun_memory', 'jungmun_rest']),
         ]) {
+          debugPrint('STATE ${wallet.seasonOwnedStage} $steps $size $scale');
           await Storage.addHanokRuinSteps(steps);
           await tester.pumpWidget(const SizedBox.shrink());
           await show(
@@ -693,7 +694,9 @@ void main() {
             tester.getSize(button).shortestSide,
             greaterThanOrEqualTo(48),
           );
-          expect(tester.takeException(), isNull);
+          final overflow = tester.takeException();
+          if (overflow != null) debugPrint('OVER ${(overflow as FlutterError).toStringDeep()}');
+          expect(overflow, isNull);
           if (wallet.seasonOwnedStage case 6 || 22 || 31) {
             await primary(tester);
             final listen = key('hanok-voice-listened');
