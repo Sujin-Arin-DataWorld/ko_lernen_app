@@ -278,6 +278,30 @@ void main() {
         fixture: 'due-review-12',
       ),
     );
+    for (final entry in <String, List<String>?>{
+      'visit-0-traveler': null,
+      'visit-1-gate': const <String>[],
+      'visit-2-site': const ['gate'],
+      'visit-3-yard': const ['gate', 'book'],
+      'visit-4-lesson': const ['gate', 'book', 'stones', 'weeds', 'yard'],
+    }.entries) {
+      testWidgets('capture ${entry.key} $language', skip: !_captureEvidence, (
+        tester,
+      ) async {
+        final prefs = await SharedPreferences.getInstance();
+        if (entry.value != null) {
+          await prefs.setString('kl_traveler_v1', 'willow');
+          await prefs.setStringList('kl_hanok_ruin_steps_v1', entry.value!);
+        }
+        await _captureWholeShell(
+          tester,
+          language: language,
+          tab: SoriStageTab.hanok,
+          focus: _bookCardFocus,
+          fixture: entry.key,
+        );
+      });
+    }
     for (final owned in [1, 8, 16]) {
       testWidgets(
         'capture whole shell hanok owned$owned $language',
@@ -675,6 +699,7 @@ Future<void> _captureWholeShell(
     SoriStageTab.today => 'five-tab-action-continue',
     SoriStageTab.learn => 'five-tab-action-continue',
     SoriStageTab.games => 'five-tab-action-dailyChallenge',
+    SoriStageTab.hanok when fixture == 'visit-0-traveler' => 'traveler-confirm',
     SoriStageTab.hanok => 'hanok-ruin-primary',
     SoriStageTab.rewards => 'five-tab-action-rewards',
   };

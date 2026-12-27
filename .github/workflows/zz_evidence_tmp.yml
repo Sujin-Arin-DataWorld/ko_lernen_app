@@ -1,0 +1,26 @@
+name: Hanok evidence (temporary)
+on:
+  push:
+    branches: [ci/hanok-evidence-20261227]
+permissions:
+  contents: read
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+        with:
+          flutter-version: 3.47.8
+          channel: stable
+          cache: true
+      - run: python3 tool/prepare_fontshare_fonts.py
+      - run: flutter pub get
+      - run: flutter test --update-goldens --dart-define=CAPTURE_SORI_STAGE_EVIDENCE=true test/sori_stage_visual_evidence_test.dart
+        continue-on-error: true
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: hanok-evidence
+          path: docs/screenshots
+          retention-days: 3
