@@ -9,7 +9,7 @@
 
 --scope stable(기본)은 단어·예문·글자, cast 는 시나리오 대사(등장인물은 각자
 목소리, 점원 같은 역할은 sehee/KO Calm), rest 는 나머지, all 은 전부다.
-수진·크리스티안은 본인 목소리를 쓸 예정이라 CAST 의 id 가 None 인 동안 건너뛴다.
+CAST 의 id 가 None 인 인물(수진·크리스티안은 본인 목소리 예정)은 건너뛴다.
 등장인물 클립은 _elevenlabs/cast/{인물}/ 에 저장한다. 앱은 아직 여성·남성 키만
 알아서, 이 클립을 재생하려면 앱·함수에 인물별 키를 넣어야 한다.
 끊겨도 같은 명령으로 이어서 하며, 있는 파일은 건너뛴다.
@@ -49,7 +49,7 @@ CAST = {
     "minho": "pb3lVZVjdFWbkhPKlelB",  # Harry Kim
     "dongsun": "qNaZx6wRiQJf4VSKTneI",  # Mrs. Kim
     "byeongcheol": "FQ3MuLxZh0jHcZmA5vW1",  # Do Hyeon
-    "jun": "5V2uWsOsumN3Tb0gFgeS",  # Minjun
+    "jun": None,  # 후보를 다시 듣는 중
 }
 MODEL = "eleven_v4"
 OUT = os.path.join(G.OUT, "_elevenlabs")
