@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
+import 'dart:math' show max, min;
 
 import 'package:flutter/foundation.dart' show precisionErrorTolerance;
 import 'package:flutter/material.dart';
@@ -25,30 +26,44 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'support/real_fonts.dart';
 import 'support/sori_speech_stubs.dart';
 
-/// [owned] stages predate the ledger; every further eligible one is unpaid.
+/// [owned] and [eligible] are season stages. Built Sarangchae stages predate the
+/// ledger; estate stages always have their claim.
 YeopjeonWallet ruinWallet({int owned = 0, int? eligible}) {
+  const first = SarangchaeConstruction.stageCount;
   final unlocked = eligible ?? owned;
+  final house = min(owned, first);
   return YeopjeonWallet(
     balance: YeopjeonWallet.nextConstructionCost * (unlocked - owned),
-    sarangchaeEligibleStage: unlocked,
+    sarangchaeEligibleStage: min(unlocked, first),
     b2EligibleStage: 0,
-    sarangchaeOwnedStage: owned,
+    sarangchaeOwnedStage: house,
     b2OwnedStage: 0,
-    grandfatheredSarangchaeStage: owned,
+    grandfatheredSarangchaeStage: house,
     grandfatheredB2Stage: 0,
+    estateEligibleStage: max(0, unlocked - first),
+    estateOwnedStage: owned - house,
     claims: {
-      for (var stage = owned + 1; stage <= unlocked; stage++)
+      for (var stage = house + 1; stage <= min(unlocked, first); stage++)
         'milestone:s:$stage': YeopjeonWallet.nextConstructionCost,
+      for (var stage = 1; stage <= unlocked - first; stage++)
+        'milestone:e:$stage': YeopjeonWallet.nextConstructionCost,
     },
     completedSourceIds: const {},
     reviewedSourceIds: const {},
   );
 }
 
-YeopjeonWallet _afterPurchase(YeopjeonWallet wallet) => wallet.copyWith(
-  balance: wallet.balance - YeopjeonWallet.nextConstructionCost,
-  sarangchaeOwnedStage: wallet.sarangchaeOwnedStage + 1,
-);
+YeopjeonWallet _afterPurchase(YeopjeonWallet wallet) {
+  final house = wallet.sarangchaeOwnedStage < SarangchaeConstruction.stageCount;
+  return wallet.copyWith(
+    balance: wallet.balance - YeopjeonWallet.nextConstructionCost,
+    sarangchaeOwnedStage: house ? wallet.sarangchaeOwnedStage + 1 : null,
+    estateOwnedStage: house ? null : wallet.estateOwnedStage + 1,
+  );
+}
+
+const _wall = ['wall_1', 'wall_2', 'wall_3'];
+const _site = ['changgo_vines', 'changgo_stones', 'changgo_ground'];
 
 class _Harness {
   _Harness(YeopjeonWallet wallet)
@@ -384,8 +399,128 @@ void main() {
     expect(find.textContaining('창고'), findsOneWidget);
     expect(harness.purchases, 0);
     expect(harness.refreshes, 0);
+    expect(harness.study, 0);
+    // The finished wall leads straight to the next plot.
+    await primary(tester);
+    expect(picture(tester), 'changgo_n0');
+    expect(title(tester), 'Hier soll der Speicher hin');
+  });
+
+  testWidgets('the storehouse: clearing, signs, eight stages, box and wall', (
+    tester,
+  ) async {
+    final speech = stubSoriSpeech();
+    await Storage.addHanokRuinSteps(_wall);
+    final harness = _Harness(ruinWallet(owned: 16, eligible: 24));
+    await show(tester, harness);
+    final seen = <String>[picture(tester)];
+    for (var job = 0; job < 3; job++) {
+      await primary(tester);
+      seen.add(picture(tester));
+    }
+    expect(seen, ['changgo_n0', 'changgo_n1', 'changgo_n2', 'changgo_n3']);
+
+    expect(title(tester), 'Die Schilder sind durcheinander');
+    expect(key('hanok-ruin-primary'), findsNothing);
+    await tap(tester, 'hanok-ruin-letter-무');
+    expect(speech.spoken, ['나무'], reason: 'a wrong tap plays the word');
+    expect(find.textContaining('Hör noch einmal hin'), findsOneWidget);
+    for (final word in ['나무', '도구', '마루']) {
+      for (final syllable in word.split('')) {
+        await tap(tester, 'hanok-ruin-letter-$syllable');
+      }
+      expect(speech.spoken.last, word);
+      expect(find.textContaining(word), findsWidgets);
+      await tester.pump(const Duration(milliseconds: 1200));
+    }
+    expect(Storage.hanokRuinSteps, contains('changgo_signs'));
+
+    for (var stage = 1; stage <= 8; stage++) {
+      expect(picture(tester), 'changgo_k0$stage');
+      await primary(tester);
+      await tap(tester, 'hanok-voice-listened');
+      harness.ledger.value = YeopjeonWalletReadState(
+        wallet: _afterPurchase(harness.ledger.value.wallet!),
+      );
+      await tester.pump();
+      expect(harness.purchases, stage);
+      expect(picture(tester), 'changgo_c0$stage');
+      await primary(tester);
+      if (stage == 4) {
+        expect(title(tester), 'Da stand eben eine Kiste');
+        expect(find.byType(TravelerHand), findsOneWidget);
+        await primary(tester);
+        expect(find.byType(TravelerHand), findsNothing);
+      }
+    }
+    expect(harness.ledger.value.wallet!.balance, 0);
+    expect(title(tester), 'Ein leerer Beutel');
+    expect(picture(tester), 'changgo_c08');
+    for (final wall in ['changgo_e1', 'changgo_e2', 'changgo_e3']) {
+      await primary(tester);
+      expect(picture(tester), wall);
+    }
+    expect(harness.study, 0);
     await primary(tester);
     expect(harness.study, 1);
+    expect(harness.purchases, 8);
+    expect(Storage.hanokRuinSteps.toSet(), {
+      ..._wall,
+      for (final step in HanokRuinStep.values)
+        if (step.id.startsWith('changgo_')) step.id,
+    });
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('a cleared plot without a unit leads to the next lesson', (
+    tester,
+  ) async {
+    await Storage.addHanokRuinSteps([..._wall, ..._site]);
+    final harness = _Harness(ruinWallet(owned: 16));
+    await show(tester, harness);
+    expect(picture(tester), 'changgo_n3');
+    expect(title(tester), 'Der Boden ist fest');
+    await primary(tester);
+    expect(harness.study, 1);
+    expect(harness.purchases, 0);
+  });
+
+  testWidgets('the map tells an empty, a growing and a finished plot apart', (
+    tester,
+  ) async {
+    await Storage.addHanokRuinSteps(_wall);
+    final harness = _Harness(ruinWallet(owned: 16));
+    await show(tester, harness);
+    await tap(tester, 'hanok-ruin-estate-toggle');
+    expect(title(tester), 'Changgo');
+    expect(find.text('Hier geht es weiter.'), findsOneWidget);
+    expect(find.text('0 von 8 Bauphasen'), findsOneWidget);
+    expect(key('hanok-ruin-primary'), findsNothing);
+    final checks = find.descendant(
+      of: find.byType(HanokRuinEstate),
+      matching: find.byIcon(Icons.check),
+    );
+    expect(checks, findsOneWidget);
+
+    harness.ledger.value = YeopjeonWalletReadState(
+      wallet: ruinWallet(owned: 20),
+    );
+    await tester.pump();
+    expect(find.text('Hier baust du gerade.'), findsOneWidget);
+    expect(find.text('4 von 8 Bauphasen'), findsOneWidget);
+
+    harness.ledger.value = YeopjeonWalletReadState(
+      wallet: ruinWallet(owned: 24),
+    );
+    await tester.pump();
+    expect(find.text('Dieses Haus steht wieder.'), findsOneWidget);
+    expect(checks, findsNWidgets(2));
+    expect(key('hanok-ruin-primary'), findsNothing);
+
+    await tester.tap(key('hanok-ruin-pin-sarangchae'));
+    await tester.pump();
+    await primary(tester);
+    expect(harness.rooms, 1);
   });
 
   testWidgets('the estate names empty plots and opens only a finished room', (
@@ -448,6 +583,9 @@ void main() {
     for (final (size, scale) in const [
       (Size(344, 440), 1.0),
       (Size(344, 440), 1.4),
+      (Size(344, 440), 2.0),
+      (Size(360, 640), 1.0),
+      (Size(360, 640), 2.0),
       (Size(390, 640), 1.0),
       (Size(828, 230), 1.0),
       (Size(784, 1060), 1.0),
@@ -457,11 +595,17 @@ void main() {
         tester,
       ) async {
         stubSoriSpeech();
-        for (final wallet in [
-          ruinWallet(),
-          ruinWallet(owned: 6, eligible: 7),
-          ruinWallet(owned: 16),
+        for (final (wallet, steps) in [
+          (ruinWallet(), <String>[]),
+          (ruinWallet(owned: 6, eligible: 7), <String>[]),
+          (ruinWallet(owned: 16), <String>[]),
+          (ruinWallet(owned: 16), _wall),
+          (ruinWallet(owned: 16), [..._wall, _site.first, _site[1]]),
+          (ruinWallet(owned: 22, eligible: 23), <String>[]),
+          (ruinWallet(owned: 24), ['changgo_box_memory']),
+          (ruinWallet(owned: 24), ['changgo_box_memory', 'changgo_pouch']),
         ]) {
+          await Storage.addHanokRuinSteps(steps);
           await tester.pumpWidget(const SizedBox.shrink());
           await show(
             tester,
@@ -477,7 +621,7 @@ void main() {
             greaterThanOrEqualTo(48),
           );
           expect(tester.takeException(), isNull);
-          if (wallet.sarangchaeOwnedStage == 6) {
+          if (wallet.seasonOwnedStage case 6 || 22) {
             await primary(tester);
             final listen = key('hanok-voice-listened');
             await tester.ensureVisible(listen);
@@ -486,6 +630,26 @@ void main() {
             expect(tester.takeException(), isNull);
           }
         }
+      });
+
+      testWidgets('signs fit $size at text scale $scale in $language', (
+        tester,
+      ) async {
+        stubSoriSpeech();
+        await Storage.addHanokRuinSteps([..._wall, ..._site]);
+        await show(
+          tester,
+          _Harness(ruinWallet(owned: 16, eligible: 17)),
+          size: size,
+          language: language,
+          textScale: scale,
+        );
+        for (final syllable in ['무', '나']) {
+          final tile = key('hanok-ruin-letter-$syllable');
+          expect(tile.hitTestable(), findsOneWidget);
+          expect(tester.getSize(tile).shortestSide, greaterThanOrEqualTo(48));
+        }
+        expect(tester.takeException(), isNull);
       });
     }
   }

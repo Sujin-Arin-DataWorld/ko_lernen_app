@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:crypto/crypto.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ko_lernen_app/features/hanok_ruin/hanok_ruin_journey.dart';
+import 'package:ko_lernen_app/models/hanok_estate.dart';
 import 'package:ko_lernen_app/services/cloud_sync.dart';
 import 'package:ko_lernen_app/services/storage_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -22,13 +23,27 @@ HanokRuinJourney journey({
   showResult: showResult,
 );
 
-/// Highest finished stage a scene reveals; a material lies on the stage before.
-int revealed(String name) => switch (name[0]) {
-  's' => int.parse(name.substring(1)),
-  'p' => int.parse(name.substring(1)) - 1,
-  'w' => HanokRuinJourney.stageCount,
-  _ => 0,
-};
+/// Highest finished season stage a scene reveals; a material lies on the stage
+/// before it.
+int revealed(String name) {
+  const first = HanokRuinJourney.stageCount;
+  if (name.startsWith('changgo_')) {
+    final rest = name.substring('changgo_'.length);
+    final number = int.parse(rest.substring(1));
+    return switch (rest[0]) {
+      'c' => first + number,
+      'k' => first + number - 1,
+      'e' => first + HanokEstateBuilding.changgo.stageCount,
+      _ => first,
+    };
+  }
+  return switch (name[0]) {
+    's' => int.parse(name.substring(1)),
+    'p' => int.parse(name.substring(1)) - 1,
+    'w' => first,
+    _ => 0,
+  };
+}
 
 Future<void> _initializeStorage([Map<String, Object> values = const {}]) async {
   SharedPreferences.setMockInitialValues(values);
@@ -81,12 +96,14 @@ void main() {
   });
 
   test('no scene shows or falls back to a stage that is not built', () {
-    for (var owned = 0; owned <= HanokRuinJourney.stageCount; owned++) {
-      for (var eligible = owned; eligible <= 16; eligible++) {
+    final last = HanokEstate.readySeasonStage;
+    for (var owned = 0; owned <= last; owned++) {
+      for (var eligible = owned; eligible <= last; eligible++) {
         for (final showResult in [false, true]) {
           for (final steps in [
             const <HanokRuinStep>[],
             HanokRuinStep.beginning,
+            [...HanokRuinStep.beginning, ...HanokRuinSite.sarangchae.wall],
             HanokRuinStep.values,
           ]) {
             final now = journey(
@@ -97,9 +114,12 @@ void main() {
             );
             expect(revealed(now.picture), lessThanOrEqualTo(owned));
             expect(HanokRuinArt.names, contains(now.picture));
-            final fallback = HanokRuinArt.fallback(now.picture);
-            if (fallback != null) {
+            // Pictures can be missing in a row; every earlier one is safe.
+            var fallback = HanokRuinArt.fallback(now.picture);
+            for (var depth = 0; fallback != null; depth++) {
+              expect(depth, lessThan(HanokRuinArt.names.length));
               expect(revealed(fallback), lessThanOrEqualTo(owned));
+              fallback = HanokRuinArt.fallback(fallback);
             }
             final next = now.nextPicture;
             if (next != null) {
@@ -124,7 +144,12 @@ void main() {
     final done = <HanokRuinStep>[];
     final pictures = <String>[];
     while (true) {
-      final now = journey(steps: done, owned: 16, eligible: 16);
+      final now = journey(
+        steps: done,
+        owned: 16,
+        eligible: 16,
+        showResult: true,
+      );
       pictures.add(now.picture);
       final next = now.nextStep;
       if (next == null) {
@@ -133,7 +158,97 @@ void main() {
       done.add(next);
     }
     expect(pictures, ['s16', 'w1', 'w2', 'w3']);
-    expect(done, HanokRuinStep.wall);
+    expect(done, HanokRuinSite.sarangchae.wall);
+    expect(journey(steps: done, owned: 16, eligible: 16).picture, 'changgo_n0');
+  });
+
+  test('the storehouse follows the wall in one fixed order', () {
+    final done = [...HanokRuinSite.sarangchae.wall];
+    final seen = <String>[];
+    var owned = 16;
+    var showResult = false;
+    while (true) {
+      final now = journey(
+        steps: done,
+        owned: owned,
+        eligible: HanokEstate.readySeasonStage,
+        showResult: showResult,
+      );
+      seen.add('${now.phase.name}:${now.picture}');
+      expect(now.site, HanokRuinSite.changgo);
+      if (now.phase == HanokRuinPhase.material) {
+        owned++;
+        showResult = true;
+      } else if (now.phase == HanokRuinPhase.result) {
+        showResult = false;
+      } else if (now.nextStep case final step?) {
+        done.add(step);
+      } else {
+        break;
+      }
+    }
+    expect(seen, [
+      'clearing:changgo_n0',
+      'clearing:changgo_n1',
+      'clearing:changgo_n2',
+      'moment:changgo_n3',
+      for (var stage = 1; stage <= 8; stage++) ...[
+        'material:changgo_k0$stage',
+        'result:changgo_c0$stage',
+        if (stage == 4 || stage == 8) 'moment:changgo_c0$stage',
+      ],
+      'wall:changgo_e1',
+      'wall:changgo_e2',
+      'wall:changgo_e3',
+    ]);
+    expect(done.toSet(), {
+      ...HanokRuinSite.sarangchae.wall,
+      for (final step in HanokRuinStep.values)
+        if (step.id.startsWith('changgo_')) step,
+    });
+  });
+
+  test('the cleared plot waits for a unit without showing a material', () {
+    final now = journey(
+      steps: [
+        ...HanokRuinSite.sarangchae.wall,
+        for (final (step, _) in HanokRuinSite.changgo.clearing) step,
+      ],
+      owned: 16,
+      eligible: 16,
+    );
+    expect(now.phase, HanokRuinPhase.firstLesson);
+    expect(now.picture, 'changgo_n3');
+    expect(now.nextStep, isNull);
+  });
+
+  test('stages from another device never lead back to the clearing', () {
+    for (var owned = 17; owned < HanokEstate.readySeasonStage; owned++) {
+      final now = journey(owned: owned, eligible: owned, showResult: true);
+      expect(now.site, HanokRuinSite.changgo);
+      expect(now.phase, HanokRuinPhase.result);
+      expect(now.picture, HanokRuinArt.result(owned));
+    }
+  });
+
+  test('the ledger and the tab ask for the same free work', () {
+    expect(HanokEstateBuilding.changgo.requiredSteps, {
+      for (final step in HanokRuinSite.sarangchae.wall) step.id,
+      for (final (step, _) in HanokRuinSite.changgo.clearing) step.id,
+    });
+  });
+
+  test('the season table adds up to 128 stages', () {
+    var offset = 0;
+    for (final building in HanokEstateBuilding.values) {
+      expect(building.offset, offset);
+      expect(HanokEstate.at(offset + 1), (building, 1));
+      offset += building.stageCount;
+      expect(HanokEstate.at(offset), (building, building.stageCount));
+    }
+    expect(offset, 128);
+    expect(HanokEstate.stageCount, 112);
+    expect(HanokEstate.readyStage, 8);
   });
 
   test('persisted step ids stay stable and unique', () {
@@ -146,6 +261,14 @@ void main() {
       'wall_1',
       'wall_2',
       'wall_3',
+      'changgo_vines',
+      'changgo_stones',
+      'changgo_ground',
+      'changgo_signs',
+      'changgo_box_memory',
+      'changgo_pouch',
+      'changgo_wall_1',
+      'changgo_wall_2',
     ]);
   });
 

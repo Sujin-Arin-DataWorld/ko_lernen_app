@@ -278,6 +278,72 @@ void main() {
         fixture: 'due-review-12',
       ),
     );
+    for (final entry in <String, List<String>?>{
+      'visit-0-traveler': null,
+      'visit-1-gate': const <String>[],
+      'visit-2-site': const ['gate'],
+      'visit-3-yard': const ['gate', 'book'],
+      'visit-4-lesson': const ['gate', 'book', 'stones', 'weeds', 'yard'],
+    }.entries) {
+      testWidgets('capture ${entry.key} $language', skip: !_captureEvidence, (
+        tester,
+      ) async {
+        final prefs = await SharedPreferences.getInstance();
+        if (entry.value != null) {
+          await prefs.setString('kl_traveler_v1', 'willow');
+          await prefs.setStringList('kl_hanok_ruin_steps_v1', entry.value!);
+        }
+        await _captureWholeShell(
+          tester,
+          language: language,
+          tab: SoriStageTab.hanok,
+          focus: _bookCardFocus,
+          fixture: entry.key,
+        );
+      });
+    }
+    const site = [
+      'wall_1',
+      'wall_2',
+      'wall_3',
+      'changgo_vines',
+      'changgo_stones',
+      'changgo_ground',
+      'changgo_signs',
+    ];
+    const moments = ['changgo_box_memory', 'changgo_pouch'];
+    for (final (fixture, steps, owned, eligible) in [
+      ('changgo-0-vines', site.sublist(0, 3), 0, 0),
+      ('changgo-1-material', site, 0, 1),
+      ('changgo-2-stage-4', [...site, moments.first], 4, 4),
+      ('changgo-3-complete', [...site, moments.first], 8, 8),
+      (
+        'changgo-4-wall',
+        [...site, ...moments, 'changgo_wall_1', 'changgo_wall_2'],
+        8,
+        8,
+      ),
+      ('changgo-5-map', [...site, moments.first], 4, 4),
+    ]) {
+      testWidgets('capture $fixture $language', skip: !_captureEvidence, (
+        tester,
+      ) async {
+        final prefs = await SharedPreferences.getInstance();
+        await prefs.setString('kl_traveler_v1', 'willow');
+        await prefs.setStringList('kl_hanok_ruin_steps_v1', steps);
+        await _captureWholeShell(
+          tester,
+          language: language,
+          tab: SoriStageTab.hanok,
+          focus: _bookCardFocus,
+          fixture: fixture,
+          ownedStages: 16,
+          ownedEstateStages: owned,
+          eligibleEstateStages: eligible,
+          openMap: fixture == 'changgo-5-map',
+        );
+      });
+    }
     for (final owned in [1, 8, 16]) {
       testWidgets(
         'capture whole shell hanok owned$owned $language',
@@ -588,14 +654,28 @@ Future<void> _captureWholeShell(
   required LearningFocus focus,
   required String fixture,
   int ownedStages = 0,
+  int ownedEstateStages = 0,
+  int eligibleEstateStages = 0,
   bool focusHanokSummary = false,
+  bool openMap = false,
 }) async {
   _setViewport(tester, const Size(390, 844));
   // Isolated saved-ledger fixture, never a live-account ownership claim.
-  final savedWallet = YeopjeonWallet.grandfather(
-    sarangchaeStage: ownedStages,
-    b2Stage: 0,
-  );
+  final savedWallet =
+      YeopjeonWallet.grandfather(
+        sarangchaeStage: ownedStages,
+        b2Stage: 0,
+      ).copyWith(
+        balance:
+            YeopjeonWallet.nextConstructionCost *
+            (eligibleEstateStages - ownedEstateStages),
+        estateOwnedStage: ownedEstateStages,
+        estateEligibleStage: eligibleEstateStages,
+        claims: {
+          for (var stage = 1; stage <= eligibleEstateStages; stage++)
+            'milestone:e:$stage': YeopjeonWallet.nextConstructionCost,
+        },
+      );
   await Storage.writeYeopjeonRawJsonStrict(savedWallet.encode());
   final replay = ValueNotifier(0);
   addTearDown(replay.dispose);
@@ -656,6 +736,11 @@ Future<void> _captureWholeShell(
     tester.widget<FiveTabArtwork>(find.byType(FiveTabArtwork)).tabIndex,
     tab.index,
   );
+  if (openMap) {
+    await tester.tap(find.byKey(const ValueKey('hanok-ruin-estate-toggle')));
+    await pumpSoriStage(tester);
+    await settleSoriStageCaptureAssets(tester);
+  }
   for (var index = 0; index < 5; index++) {
     final destination = find.byKey(ValueKey('five-tab-nav-$index'));
     final size = tester.getSize(destination);
@@ -664,7 +749,8 @@ Future<void> _captureWholeShell(
   final ownedWallet = tester
       .widget<SoriWalletScope>(find.byType(SoriWalletScope))
       .notifier!;
-  expect(ownedWallet.value.wallet?.balance, 0);
+  expect(ownedWallet.value.wallet?.balance, savedWallet.balance);
+  expect(ownedWallet.value.wallet?.estateOwnedStage, ownedEstateStages);
   expect(ownedWallet.value.wallet?.sarangchaeOwnedStage, ownedStages);
   expect(ownedWallet.value.failed, isFalse);
   final ownedFocus = tester
@@ -675,6 +761,9 @@ Future<void> _captureWholeShell(
     SoriStageTab.today => 'five-tab-action-continue',
     SoriStageTab.learn => 'five-tab-action-continue',
     SoriStageTab.games => 'five-tab-action-dailyChallenge',
+    SoriStageTab.hanok when fixture == 'visit-0-traveler' => 'traveler-confirm',
+    // The plot being built has no button of its own; the way back is there.
+    SoriStageTab.hanok when openMap => 'hanok-ruin-estate-toggle',
     SoriStageTab.hanok => 'hanok-ruin-primary',
     SoriStageTab.rewards => 'five-tab-action-rewards',
   };

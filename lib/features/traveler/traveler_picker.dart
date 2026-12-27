@@ -8,6 +8,7 @@ import '../../widgets/sori/pressable.dart';
 import '../../widgets/sori/sheet.dart';
 import '../../widgets/sori/toast.dart';
 import '../../widgets/sori/tokens.dart';
+import '../hanok_ruin/hanok_ruin_scene.dart';
 import 'traveler_catalog.dart';
 
 /// Changes the traveler from the profile, in a sheet like level and companion.
@@ -57,6 +58,14 @@ class TravelerPicker extends StatefulWidget {
 }
 
 class _TravelerPickerState extends State<TravelerPicker> {
+  /// Free of the paper edge that overlaps the picture.
+  static const _inset = EdgeInsets.fromLTRB(
+    Spacing.sm,
+    Spacing.sm,
+    Spacing.sm,
+    Spacing.xl,
+  );
+
   late Traveler? _selected = widget.current;
   late TravelerGroup _group = widget.current?.group ?? TravelerGroup.women;
 
@@ -66,15 +75,7 @@ class _TravelerPickerState extends State<TravelerPicker> {
     builder: (context, bounds) => FiveTabPicturePanel(
       picture: ColoredBox(
         color: const Color(0xffeadabb),
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(
-            Spacing.sm,
-            Spacing.sm,
-            Spacing.sm,
-            Spacing.xl,
-          ),
-          child: _figure(context),
-        ),
+        child: _figure(context),
       ),
       freePictureHeight: 240,
       panelShare: .74,
@@ -85,31 +86,68 @@ class _TravelerPickerState extends State<TravelerPicker> {
     ),
   );
 
+  /// The gate the journey starts at, with the hint on a strip of paper. Nobody
+  /// stands there until the learner decides who.
+  Widget _gate(BuildContext context) => Stack(
+    key: const ValueKey('traveler-figure-none'),
+    fit: StackFit.expand,
+    children: [
+      Image(
+        key: const ValueKey('traveler-gate'),
+        image: hanokRuinImage(context, 'g0'),
+        fit: BoxFit.cover,
+        excludeFromSemantics: true,
+        filterQuality: FilterQuality.medium,
+        errorBuilder: (_, _, _) => const SizedBox.shrink(),
+      ),
+      Padding(
+        padding: _inset,
+        child: Align(
+          alignment: Alignment.bottomCenter,
+          child: DecoratedBox(
+            decoration: BoxDecoration(
+              color: const Color(0xfffff7e6),
+              borderRadius: SoriRadius.brSm,
+              border: Border.all(color: CPalette.fineEdge),
+            ),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(
+                horizontal: Spacing.md,
+                vertical: Spacing.xs,
+              ),
+              child: Text(
+                AppL10n.of(context).travelerHint,
+                textAlign: TextAlign.center,
+                style: SoriTextTheme.of(
+                  context,
+                ).body.copyWith(color: FiveTabMaterial.ink),
+              ),
+            ),
+          ),
+        ),
+      ),
+    ],
+  );
+
   Widget _figure(BuildContext context) {
     final t = AppL10n.of(context);
     final selected = _selected;
     return AnimatedSwitcher(
       duration: SoriMotion.respect(context, SoriMotion.medium),
       child: selected == null
-          ? Center(
-              key: const ValueKey('traveler-figure-none'),
-              child: Text(
-                t.travelerHint,
-                textAlign: TextAlign.center,
-                style: SoriTextTheme.of(
-                  context,
-                ).body.copyWith(color: FiveTabMaterial.softInk),
-              ),
-            )
-          : SizedBox.expand(
+          ? _gate(context)
+          : Padding(
               key: ValueKey('traveler-figure-${selected.id}'),
-              child: Image.asset(
-                selected.figurePath,
-                fit: BoxFit.contain,
-                alignment: Alignment.bottomCenter,
-                filterQuality: FilterQuality.medium,
-                semanticLabel: selected.description(t),
-                errorBuilder: (_, _, _) => const SizedBox.shrink(),
+              padding: _inset,
+              child: SizedBox.expand(
+                child: Image.asset(
+                  selected.figurePath,
+                  fit: BoxFit.contain,
+                  alignment: Alignment.bottomCenter,
+                  filterQuality: FilterQuality.medium,
+                  semanticLabel: selected.description(t),
+                  errorBuilder: (_, _, _) => const SizedBox.shrink(),
+                ),
               ),
             ),
     );

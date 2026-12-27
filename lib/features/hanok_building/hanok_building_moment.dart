@@ -16,7 +16,7 @@ Future<bool> showHanokBuildingMoment(
   BuildContext context, {
   required SarangchaeConstruction construction,
   required int stage,
-  HanokStagePicturePath picturePath = hanokStagePicturePath,
+  HanokStagePicturePath picturePath = hanokStageGroundPath,
   HanokStagePicturePath materialPath = hanokMaterialPicturePath,
   bool enabled = showUnfinishedHanok,
 }) async {
@@ -51,14 +51,16 @@ class HanokBuildingMoment extends StatefulWidget {
     required this.stage,
     required this.onOpenHanok,
     required this.onDismiss,
-    this.picturePath = hanokStagePicturePath,
+    this.picturePath = hanokStageGroundPath,
     this.materialPath = hanokMaterialPicturePath,
-  }) : assert(stage >= 1 && stage <= SarangchaeConstruction.stageCount);
+  }) : assert(stage >= 1 && stage <= 128);
 
   static const duration = Duration(milliseconds: 3000);
 
   final SarangchaeConstruction construction;
   final int stage;
+
+  /// The plot before the stage, and the same view with its material.
   final HanokStagePicturePath picturePath;
   final HanokStagePicturePath materialPath;
   final VoidCallback onOpenHanok;
@@ -104,24 +106,25 @@ class _HanokBuildingMomentState extends State<HanokBuildingMoment>
     key: ValueKey('hanok-moment-material-$stage'),
     fit: BoxFit.cover,
     alignment: const Alignment(0, -.16),
-    errorBuilder: (_, _, _) => _picture(stage - 1),
+    errorBuilder: (_, _, _) => _picture(stage),
   );
 
   Widget _picture(int stage) => Image.asset(
     widget.picturePath(stage),
-    key: ValueKey('hanok-moment-picture-$stage'),
+    key: ValueKey('hanok-moment-ground-$stage'),
     // The scenes are portrait; keep the building in this landscape frame.
     fit: BoxFit.cover,
     alignment: const Alignment(0, -.16),
-    errorBuilder: (context, _, _) => stage == 0
+    errorBuilder: (context, _, _) =>
+        stage == 1 || stage > SarangchaeConstruction.stageCount
         ? ColoredBox(
             color: SoriSurfaces.of(context).surfaceAlt,
             child: const Center(child: Icon(Icons.home_work_outlined)),
           )
         : SarangchaeStageArtwork(
             construction: widget.construction,
-            earnedStageCount: stage,
-            sequence: stage,
+            earnedStageCount: stage - 1,
+            sequence: stage - 1,
           ),
   );
 
@@ -130,8 +133,13 @@ class _HanokBuildingMomentState extends State<HanokBuildingMoment>
     final t = AppL10n.of(context);
     final type = SoriTextTheme.of(context);
     final language = Localizations.localeOf(context).languageCode;
-    final stage = widget.construction.stage(widget.stage);
-    final before = _picture(widget.stage - 1);
+    final copy = hanokRuinResultCopy(
+      t,
+      widget.stage,
+      construction: widget.construction,
+      language: language,
+    )!;
+    final before = _picture(widget.stage);
     final after = _material(widget.stage);
     return AnimatedBuilder(
       animation: _controller,
@@ -186,14 +194,14 @@ class _HanokBuildingMomentState extends State<HanokBuildingMoment>
                     child: Column(
                       children: [
                         Text(
-                          stage.term,
+                          copy.term,
                           key: const ValueKey('hanok-moment-term'),
                           locale: const Locale('ko'),
                           style: type.koDisplay,
                           textAlign: TextAlign.center,
                         ),
                         Text(
-                          stage.text('gloss', language),
+                          copy.gloss,
                           style: type.gloss,
                           textAlign: TextAlign.center,
                         ),

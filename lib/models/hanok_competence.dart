@@ -1,5 +1,7 @@
+import '../config/hanok_release.dart';
 import 'course_mastery.dart';
 import 'curriculum.dart';
+import 'hanok_estate.dart';
 import 'hanok_stage.dart';
 import 'ildu_construction_art.dart';
 import 'sarangchae_construction.dart';
@@ -21,6 +23,7 @@ class HanokCompetenceProjection {
     required this.totalUnitCount,
     required this.stage,
     required this.workbookUnitIds,
+    required this.buildsEstate,
   });
 
   const HanokCompetenceProjection.empty()
@@ -31,7 +34,8 @@ class HanokCompetenceProjection {
       completedUnitCount = 0,
       totalUnitCount = 0,
       stage = HanokStage.empty,
-      workbookUnitIds = const {};
+      workbookUnitIds = const {},
+      buildsEstate = showUnfinishedHanok;
 
   final double a1Ratio;
   final double a2Ratio;
@@ -43,6 +47,10 @@ class HanokCompetenceProjection {
   /// Distinct workbook units (L00.U01 …) with a confirmed completion. They
   /// have their own ids and never overlap the curriculum units above.
   final Set<String> workbookUnitIds;
+
+  /// Whether units beyond the Sarangchae raise the next buildings. Off in the
+  /// public release, so its wallets never receive an estate stage.
+  final bool buildsEstate;
 
   /// Everything that raises the house: one completed unit, one stage.
   int get constructionUnitCount => completedUnitCount + workbookUnitIds.length;
@@ -60,6 +68,13 @@ class HanokCompetenceProjection {
   /// or replay always derives the same owned stage from the mastery snapshot.
   int get sarangchaeConstructionStage =>
       constructionUnitCount.clamp(0, SarangchaeConstruction.stageCount).toInt();
+
+  /// Stages after the Sarangchae, as far as their buildings are delivered.
+  int get estateConstructionStage => !buildsEstate
+      ? 0
+      : (constructionUnitCount - SarangchaeConstruction.stageCount)
+            .clamp(0, HanokEstate.readyStage)
+            .toInt();
 
   /// The part proven by curriculum units alone. Only this may be handed over
   /// as already built when an account from before the economy gets its ledger;
@@ -79,6 +94,7 @@ class HanokCompetenceProjection {
     required CourseMasterySnapshot snapshot,
     required Iterable<CourseUnit> courseUnits,
     Iterable<String> workbookUnitIds = const [],
+    bool buildsEstate = showUnfinishedHanok,
   }) {
     const levels = <String>{'a1', 'a2', 'b1', 'b2'};
     final unitsById = <String, CourseUnit>{
@@ -123,6 +139,7 @@ class HanokCompetenceProjection {
       workbookUnitIds: Set.unmodifiable(
         workbookUnitIds.where(_workbookUnit.hasMatch),
       ),
+      buildsEstate: buildsEstate,
     );
   }
 }

@@ -30,13 +30,16 @@ CoursePick _pick({String level = 'a1'}) => CoursePick(
   started: false,
 );
 
-HanokCompetenceProjection _competence(int completed) =>
-    HanokCompetenceProjection.fromSnapshot(
-      snapshot: CourseMasterySnapshot(
-        completedUnitIds: [for (var i = 1; i <= completed; i++) 'a1_$i'],
-      ),
-      courseUnits: [for (var i = 1; i <= 20; i++) _unit(i)],
-    );
+HanokCompetenceProjection _competence(
+  int completed, {
+  bool buildsEstate = true,
+}) => HanokCompetenceProjection.fromSnapshot(
+  snapshot: CourseMasterySnapshot(
+    completedUnitIds: [for (var i = 1; i <= completed; i++) 'a1_$i'],
+  ),
+  courseUnits: [for (var i = 1; i <= 40; i++) _unit(i)],
+  buildsEstate: buildsEstate,
+);
 
 RewardReceipt _receipt(List<String> claims) => RewardReceipt(
   activityId: 'course',
@@ -56,7 +59,7 @@ void main() {
   test('n completed units announce stage n + 1, with its own sentence', () {
     for (final t in [AppL10nDe(), AppL10nEn()]) {
       final lines = <String>{};
-      for (var completed = 0; completed < 16; completed++) {
+      for (var completed = 0; completed < 24; completed++) {
         final stage = hanokStageFromLesson(
           pick: _pick(),
           competence: _competence(completed),
@@ -68,7 +71,7 @@ void main() {
         expect(line, endsWith('.'));
         lines.add(line);
       }
-      expect(lines, hasLength(16));
+      expect(lines, hasLength(24));
     }
   });
 
@@ -128,9 +131,10 @@ void main() {
       int completed = 3,
       YeopjeonWallet? wallet,
       bool walletUnavailable = false,
+      bool buildsEstate = true,
     }) => hanokStageFromLesson(
       pick: pick,
-      competence: _competence(completed),
+      competence: _competence(completed, buildsEstate: buildsEstate),
       wallet: wallet,
       walletUnavailable: walletUnavailable,
       enabled: true,
@@ -147,8 +151,9 @@ void main() {
     );
     expect(stage(checkpoint), isNull, reason: 'it pays a gift, not a stage');
     expect(stage(_pick(level: 'c1')), isNull);
-    expect(stage(_pick(), completed: 16), isNull);
-    expect(stage(_pick(), completed: 18), isNull);
+    expect(stage(_pick(), completed: 16), 17);
+    expect(stage(_pick(), completed: 16, buildsEstate: false), isNull);
+    expect(stage(_pick(), completed: 24), isNull);
     expect(stage(_pick(), walletUnavailable: true), isNull);
     expect(
       stage(
@@ -167,17 +172,22 @@ void main() {
       isNull,
     );
     expect(hanokBuildingLineText(AppL10nDe(), null), isNull);
-    expect(hanokBuildingLineText(AppL10nDe(), 17), isNull);
+    expect(hanokBuildingLineText(AppL10nDe(), 25), isNull);
   });
 
-  test('only a new Sarangchae claim starts a building moment', () {
+  test('only a new season claim starts a building moment', () {
     int? stage(List<String> claims) =>
         hanokStageUnlockedBy(_receipt(claims), enabled: true);
     expect(stage(['daily:2026-12-26:first', 'milestone:s:8']), 8);
     expect(stage(['milestone:s:10', 'milestone:s:9']), 10);
     expect(stage(['daily:2026-12-26:first']), isNull);
     expect(stage(['milestone:b:2']), isNull);
-    expect(stage(['milestone:s:17', 'milestone:s:x']), isNull);
+    expect(stage(['milestone:s:16', 'milestone:e:1']), 17);
+    expect(stage(['milestone:e:8']), 24);
+    expect(
+      stage(['milestone:s:17', 'milestone:s:x', 'milestone:e:9']),
+      isNull,
+    );
     expect(hanokStageUnlockedBy(null, enabled: true), isNull);
   });
 
@@ -216,11 +226,13 @@ void main() {
     );
   });
 
-  test('pictures are named s00 to s16', () {
-    expect(hanokStagePicturePath(0), endsWith('/s00.webp'));
-    expect(hanokStagePicturePath(16), endsWith('/s16.webp'));
-    for (var stage = 0; stage <= 16; stage++) {
-      final path = hanokStagePicturePath(stage);
+  test('every stage has its ground, also where a building begins', () {
+    expect(hanokStageGroundPath(1), endsWith('/m3.webp'));
+    expect(hanokStageGroundPath(16), endsWith('/s15.webp'));
+    expect(hanokStageGroundPath(17), endsWith('/changgo_n3.webp'));
+    expect(hanokStageGroundPath(18), endsWith('/changgo_c01.webp'));
+    for (var stage = 1; stage <= 24; stage++) {
+      final path = hanokStageGroundPath(stage);
       expect(File(path).existsSync(), isTrue, reason: path);
     }
   });
@@ -261,7 +273,29 @@ void main() {
       hanokMomentStage(unlocked: 1, wallet: null, steps: yard),
       isNull,
     );
-    for (var stage = 1; stage <= 16; stage++) {
+    final storehouse = YeopjeonWallet.grandfather(
+      sarangchaeStage: 16,
+      b2Stage: 0,
+    ).copyWith(
+      balance: 40,
+      estateEligibleStage: 1,
+      claims: const {'milestone:e:1': 40},
+    );
+    final site = [
+      'wall_1',
+      'wall_2',
+      'wall_3',
+      'changgo_vines',
+      'changgo_stones',
+      'changgo_ground',
+      'changgo_signs',
+    ];
+    int? first(List<String> steps) =>
+        hanokMomentStage(unlocked: 17, wallet: storehouse, steps: steps);
+    expect(first(yard), isNull);
+    expect(first(site.sublist(0, 5)), isNull);
+    expect(first(site), 17);
+    for (var stage = 1; stage <= 24; stage++) {
       expect(File(hanokMaterialPicturePath(stage)).existsSync(), isTrue);
     }
   });

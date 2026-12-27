@@ -1,6 +1,7 @@
 import '../../config/hanok_release.dart';
 import '../../l10n/generated/app_localizations.dart';
 import '../../models/hanok_competence.dart';
+import '../../models/hanok_estate.dart';
 import '../../models/sarangchae_construction.dart';
 import '../../models/sori_stage_progression.dart';
 import '../../models/yeopjeon_wallet.dart';
@@ -16,6 +17,7 @@ import '../hanok_ruin/hanok_ruin_journey.dart';
 const _constructionLevels = {'a1', 'a2', 'b1', 'b2'};
 
 const _sarangchaeClaimPrefix = 'milestone:s:';
+const _estateClaimPrefix = 'milestone:e:';
 
 /// The stage that finishing [pick] unlocks, or null when it unlocks none.
 ///
@@ -42,17 +44,19 @@ int? hanokStageFromLesson({
     return null;
   }
   final next = competence.constructionUnitCount + 1;
-  if (next > SarangchaeConstruction.stageCount ||
-      (wallet != null && next <= wallet.sarangchaeEligibleStage)) {
+  final last = competence.buildsEstate
+      ? HanokEstate.readySeasonStage
+      : SarangchaeConstruction.stageCount;
+  if (next > last || (wallet != null && next <= wallet.seasonEligibleStage)) {
     return null;
   }
   return next;
 }
 
-/// The highest Sarangchae stage newly unlocked in [receipt], or null.
+/// The highest season stage newly unlocked in [receipt], or null.
 ///
 /// The confirmed 40-yeopjeon claim is the evidence, so replays, grandfathered
-/// progress and the other building never start a building moment.
+/// progress and the B2 line never start a building moment.
 int? hanokStageUnlockedBy(
   RewardReceipt? receipt, {
   bool enabled = showUnfinishedHanok,
@@ -63,22 +67,30 @@ int? hanokStageUnlockedBy(
   int? newest;
   for (final item in receipt.items) {
     final identity = item.identity;
-    if (item.kind != SoriRewardKind.yeopjeon ||
-        identity == null ||
-        !identity.startsWith(_sarangchaeClaimPrefix)) {
+    if (item.kind != SoriRewardKind.yeopjeon || identity == null) {
       continue;
     }
-    final stage = int.tryParse(
-      identity.substring(_sarangchaeClaimPrefix.length),
-    );
-    if (stage != null &&
-        stage >= 1 &&
-        stage <= SarangchaeConstruction.stageCount &&
-        (newest == null || stage > newest)) {
+    final stage = _seasonStageOf(identity);
+    if (stage != null && (newest == null || stage > newest)) {
       newest = stage;
     }
   }
   return newest;
+}
+
+int? _seasonStageOf(String claim) {
+  int? within(String prefix, int last) {
+    if (!claim.startsWith(prefix)) {
+      return null;
+    }
+    final stage = int.tryParse(claim.substring(prefix.length));
+    return stage != null && stage >= 1 && stage <= last ? stage : null;
+  }
+
+  final estate = within(_estateClaimPrefix, HanokEstate.readyStage);
+  return estate != null
+      ? SarangchaeConstruction.stageCount + estate
+      : within(_sarangchaeClaimPrefix, SarangchaeConstruction.stageCount);
 }
 
 /// The material the building moment may show after a unit unlocked [unlocked].
@@ -95,8 +107,8 @@ int? hanokMomentStage({
   }
   final journey = HanokRuinJourney(
     steps: steps.toSet(),
-    owned: wallet.sarangchaeOwnedStage,
-    eligible: wallet.sarangchaeEligibleStage,
+    owned: wallet.seasonOwnedStage,
+    eligible: wallet.seasonEligibleStage,
     balance: wallet.balance,
   );
   return journey.phase == HanokRuinPhase.material && journey.stage <= unlocked
@@ -123,16 +135,24 @@ String? hanokBuildingLineText(AppL10n t, int? stage) => switch (stage) {
   14 => t.hanokBuildLine14,
   15 => t.hanokBuildLine15,
   16 => t.hanokBuildLine16,
+  17 => t.hanokBuildLine17,
+  18 => t.hanokBuildLine18,
+  19 => t.hanokBuildLine19,
+  20 => t.hanokBuildLine20,
+  21 => t.hanokBuildLine21,
+  22 => t.hanokBuildLine22,
+  23 => t.hanokBuildLine23,
+  24 => t.hanokBuildLine24,
   _ => null,
 };
 
-/// Asset path of the picture that shows the house after [stage] (0 = before
-/// any work, 16 = finished).
+/// Asset path of a picture that belongs to a season stage.
 typedef HanokStagePicturePath = String Function(int stage);
 
-/// The approved ruin scenes s00..s16, shared with the Hanok tab.
-String hanokStagePicturePath(int stage) =>
-    HanokRuinArt.path(HanokRuinArt.result(stage));
+/// What stands before [stage] is built: the previous stage, or the cleared plot
+/// when a building begins.
+String hanokStageGroundPath(int stage) =>
+    HanokRuinArt.path(HanokRuinArt.fallback(HanokRuinArt.material(stage))!);
 
 /// The material for [stage], lying beside the house as it stands before it.
 String hanokMaterialPicturePath(int stage) =>
