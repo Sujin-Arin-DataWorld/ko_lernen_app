@@ -1069,7 +1069,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-다4 문장 만들기",
@@ -1108,9 +1108,9 @@
               "두 지역을 비교해라."
             ],
             "explanation": {
-              "ko": "예: 이 연구는 두 지역의 기록을 비교한다. 의미가 다른 예: 두 지역을 비교해라. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이 연구는 두 지역의 기록을 비교한다. Meaning or register error: 두 지역을 비교해라. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이 연구는 두 지역의 기록을 비교한다. Fehler bei Bedeutung oder Register: 두 지역을 비교해라. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이 연구는 두 지역의 기록을 비교한다. 뜻이나 말투가 달라진 예: 두 지역을 비교해라. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이 연구는 두 지역의 기록을 비교한다. Wrong meaning or register: 두 지역을 비교해라. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이 연구는 두 지역의 기록을 비교한다. Falsch in Bedeutung oder Ton: 두 지역을 비교해라. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1137,9 +1137,9 @@
               "중복 응답을 제외합니까?"
             ],
             "explanation": {
-              "ko": "예: 이번 분석은 중복 응답을 제외한다. 의미가 다른 예: 중복 응답을 제외합니까? 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이번 분석은 중복 응답을 제외한다. Meaning or register error: 중복 응답을 제외합니까? Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이번 분석은 중복 응답을 제외한다. Fehler bei Bedeutung oder Register: 중복 응답을 제외합니까? Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이번 분석은 중복 응답을 제외한다. 뜻이나 말투가 달라진 예: 중복 응답을 제외합니까? 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이번 분석은 중복 응답을 제외한다. Wrong meaning or register: 중복 응답을 제외합니까? Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이번 분석은 중복 응답을 제외한다. Falsch in Bedeutung oder Ton: 중복 응답을 제외합니까? Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1155,7 +1155,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-기에 앞서(서) 문장 만들기",
@@ -1194,9 +1194,9 @@
               "자료를 공개한 뒤에 이용 조건을 확인했다."
             ],
             "explanation": {
-              "ko": "예: 자료를 공개하기에 앞서 이용 조건을 확인했다. 의미가 다른 예: 자료를 공개한 뒤에 이용 조건을 확인했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 자료를 공개하기에 앞서 이용 조건을 확인했다. Meaning or register error: 자료를 공개한 뒤에 이용 조건을 확인했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 자료를 공개하기에 앞서 이용 조건을 확인했다. Fehler bei Bedeutung oder Register: 자료를 공개한 뒤에 이용 조건을 확인했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 자료를 공개하기에 앞서 이용 조건을 확인했다. 뜻이나 말투가 달라진 예: 자료를 공개한 뒤에 이용 조건을 확인했다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 자료를 공개하기에 앞서 이용 조건을 확인했다. Wrong meaning or register: 자료를 공개한 뒤에 이용 조건을 확인했다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 자료를 공개하기에 앞서 이용 조건을 확인했다. Falsch in Bedeutung oder Ton: 자료를 공개한 뒤에 이용 조건을 확인했다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1223,9 +1223,9 @@
               "결론을 내린 뒤 누락 검토를 생략한다."
             ],
             "explanation": {
-              "ko": "예: 결론을 내리기에 앞서 빠진 기록을 검토한다. 의미가 다른 예: 결론을 내린 뒤 누락 검토를 생략한다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 결론을 내리기에 앞서 빠진 기록을 검토한다. Meaning or register error: 결론을 내린 뒤 누락 검토를 생략한다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 결론을 내리기에 앞서 빠진 기록을 검토한다. Fehler bei Bedeutung oder Register: 결론을 내린 뒤 누락 검토를 생략한다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 결론을 내리기에 앞서 빠진 기록을 검토한다. 뜻이나 말투가 달라진 예: 결론을 내린 뒤 누락 검토를 생략한다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 결론을 내리기에 앞서 빠진 기록을 검토한다. Wrong meaning or register: 결론을 내린 뒤 누락 검토를 생략한다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 결론을 내리기에 앞서 빠진 기록을 검토한다. Falsch in Bedeutung oder Ton: 결론을 내린 뒤 누락 검토를 생략한다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1241,7 +1241,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-는 가운데 문장 만들기",
@@ -1280,9 +1280,9 @@
               "논의가 끝난 뒤에야 자료가 공개됐다."
             ],
             "explanation": {
-              "ko": "예: 논의가 계속되는 가운데 새 자료가 공개됐다. 의미가 다른 예: 논의가 끝난 뒤에야 자료가 공개됐다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 논의가 계속되는 가운데 새 자료가 공개됐다. Meaning or register error: 논의가 끝난 뒤에야 자료가 공개됐다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 논의가 계속되는 가운데 새 자료가 공개됐다. Fehler bei Bedeutung oder Register: 논의가 끝난 뒤에야 자료가 공개됐다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 논의가 계속되는 가운데 새 자료가 공개됐다. 뜻이나 말투가 달라진 예: 논의가 끝난 뒤에야 자료가 공개됐다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 논의가 계속되는 가운데 새 자료가 공개됐다. Wrong meaning or register: 논의가 끝난 뒤에야 자료가 공개됐다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 논의가 계속되는 가운데 새 자료가 공개됐다. Falsch in Bedeutung oder Ton: 논의가 끝난 뒤에야 자료가 공개됐다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1309,9 +1309,9 @@
               "모든 점검과 장비 교체가 완료됐다."
             ],
             "explanation": {
-              "ko": "예: 점검이 진행되는 가운데 일부 장비가 교체됐다. 의미가 다른 예: 모든 점검과 장비 교체가 완료됐다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 점검이 진행되는 가운데 일부 장비가 교체됐다. Meaning or register error: 모든 점검과 장비 교체가 완료됐다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 점검이 진행되는 가운데 일부 장비가 교체됐다. Fehler bei Bedeutung oder Register: 모든 점검과 장비 교체가 완료됐다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 점검이 진행되는 가운데 일부 장비가 교체됐다. 뜻이나 말투가 달라진 예: 모든 점검과 장비 교체가 완료됐다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 점검이 진행되는 가운데 일부 장비가 교체됐다. Wrong meaning or register: 모든 점검과 장비 교체가 완료됐다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 점검이 진행되는 가운데 일부 장비가 교체됐다. Falsch in Bedeutung oder Ton: 모든 점검과 장비 교체가 완료됐다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1327,7 +1327,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-는 동시에 문장 만들기",
@@ -1366,9 +1366,9 @@
               "기록을 중단해야만 접근을 제한한다."
             ],
             "explanation": {
-              "ko": "예: 이 장치는 기록을 남기는 동시에 접근을 제한한다. 의미가 다른 예: 기록을 중단해야만 접근을 제한한다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이 장치는 기록을 남기는 동시에 접근을 제한한다. Meaning or register error: 기록을 중단해야만 접근을 제한한다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이 장치는 기록을 남기는 동시에 접근을 제한한다. Fehler bei Bedeutung oder Register: 기록을 중단해야만 접근을 제한한다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이 장치는 기록을 남기는 동시에 접근을 제한한다. 뜻이나 말투가 달라진 예: 기록을 중단해야만 접근을 제한한다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이 장치는 기록을 남기는 동시에 접근을 제한한다. Wrong meaning or register: 기록을 중단해야만 접근을 제한한다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이 장치는 기록을 남기는 동시에 접근을 제한한다. Falsch in Bedeutung oder Ton: 기록을 중단해야만 접근을 제한한다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1395,9 +1395,9 @@
               "오류를 모두 찾은 뒤에만 기준 기록을 시작했다."
             ],
             "explanation": {
-              "ko": "예: 연구팀은 오류를 찾는 동시에 분류 기준을 기록했다. 의미가 다른 예: 오류를 모두 찾은 뒤에만 기준 기록을 시작했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 연구팀은 오류를 찾는 동시에 분류 기준을 기록했다. Meaning or register error: 오류를 모두 찾은 뒤에만 기준 기록을 시작했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 연구팀은 오류를 찾는 동시에 분류 기준을 기록했다. Fehler bei Bedeutung oder Register: 오류를 모두 찾은 뒤에만 기준 기록을 시작했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 연구팀은 오류를 찾는 동시에 분류 기준을 기록했다. 뜻이나 말투가 달라진 예: 오류를 모두 찾은 뒤에만 기준 기록을 시작했다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 연구팀은 오류를 찾는 동시에 분류 기준을 기록했다. Wrong meaning or register: 오류를 모두 찾은 뒤에만 기준 기록을 시작했다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 연구팀은 오류를 찾는 동시에 분류 기준을 기록했다. Falsch in Bedeutung oder Ton: 오류를 모두 찾은 뒤에만 기준 기록을 시작했다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1413,7 +1413,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-은 채로 문장 만들기",
@@ -1452,9 +1452,9 @@
               "원인을 확인한 뒤 회의가 끝났다."
             ],
             "explanation": {
-              "ko": "예: 원인을 확인하지 못한 채 회의가 끝났다. 의미가 다른 예: 원인을 확인한 뒤 회의가 끝났다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 원인을 확인하지 못한 채 회의가 끝났다. Meaning or register error: 원인을 확인한 뒤 회의가 끝났다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 원인을 확인하지 못한 채 회의가 끝났다. Fehler bei Bedeutung oder Register: 원인을 확인한 뒤 회의가 끝났다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 원인을 확인하지 못한 채 회의가 끝났다. 뜻이나 말투가 달라진 예: 원인을 확인한 뒤 회의가 끝났다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 원인을 확인하지 못한 채 회의가 끝났다. Wrong meaning or register: 원인을 확인한 뒤 회의가 끝났다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 원인을 확인하지 못한 채 회의가 끝났다. Falsch in Bedeutung oder Ton: 원인을 확인한 뒤 회의가 끝났다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1481,9 +1481,9 @@
               "장비를 끈 뒤 설정을 점검했다."
             ],
             "explanation": {
-              "ko": "예: 장비를 켠 채로 설정을 점검했다. 의미가 다른 예: 장비를 끈 뒤 설정을 점검했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 장비를 켠 채로 설정을 점검했다. Meaning or register error: 장비를 끈 뒤 설정을 점검했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 장비를 켠 채로 설정을 점검했다. Fehler bei Bedeutung oder Register: 장비를 끈 뒤 설정을 점검했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 장비를 켠 채로 설정을 점검했다. 뜻이나 말투가 달라진 예: 장비를 끈 뒤 설정을 점검했다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 장비를 켠 채로 설정을 점검했다. Wrong meaning or register: 장비를 끈 뒤 설정을 점검했다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 장비를 켠 채로 설정을 점검했다. Falsch in Bedeutung oder Ton: 장비를 끈 뒤 설정을 점검했다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1499,7 +1499,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-고는 문장 만들기",
@@ -1538,9 +1538,9 @@
               "연구원은 표를 읽기 전부터 계속 말하지 않았다."
             ],
             "explanation": {
-              "ko": "예: 연구원은 표를 읽고는 잠시 말을 멈췄다. 의미가 다른 예: 연구원은 표를 읽기 전부터 계속 말하지 않았다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 연구원은 표를 읽고는 잠시 말을 멈췄다. Meaning or register error: 연구원은 표를 읽기 전부터 계속 말하지 않았다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 연구원은 표를 읽고는 잠시 말을 멈췄다. Fehler bei Bedeutung oder Register: 연구원은 표를 읽기 전부터 계속 말하지 않았다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 연구원은 표를 읽고는 잠시 말을 멈췄다. 뜻이나 말투가 달라진 예: 연구원은 표를 읽기 전부터 계속 말하지 않았다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 연구원은 표를 읽고는 잠시 말을 멈췄다. Wrong meaning or register: 연구원은 표를 읽기 전부터 계속 말하지 않았다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 연구원은 표를 읽고는 잠시 말을 멈췄다. Falsch in Bedeutung oder Ton: 연구원은 표를 읽기 전부터 계속 말하지 않았다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1567,9 +1567,9 @@
               "담당자는 기록 확인 전에 설명 수정을 마쳤다."
             ],
             "explanation": {
-              "ko": "예: 담당자는 기록을 확인하고는 설명을 고쳤다. 의미가 다른 예: 담당자는 기록 확인 전에 설명 수정을 마쳤다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 담당자는 기록을 확인하고는 설명을 고쳤다. Meaning or register error: 담당자는 기록 확인 전에 설명 수정을 마쳤다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 담당자는 기록을 확인하고는 설명을 고쳤다. Fehler bei Bedeutung oder Register: 담당자는 기록 확인 전에 설명 수정을 마쳤다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 담당자는 기록을 확인하고는 설명을 고쳤다. 뜻이나 말투가 달라진 예: 담당자는 기록 확인 전에 설명 수정을 마쳤다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 담당자는 기록을 확인하고는 설명을 고쳤다. Wrong meaning or register: 담당자는 기록 확인 전에 설명 수정을 마쳤다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 담당자는 기록을 확인하고는 설명을 고쳤다. Falsch in Bedeutung oder Ton: 담당자는 기록 확인 전에 설명 수정을 마쳤다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1585,7 +1585,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-기가 바쁘게 문장 만들기",
@@ -1624,9 +1624,9 @@
               "질문이 끝난 뒤 발표를 시작했다."
             ],
             "explanation": {
-              "ko": "예: 발표가 끝나기가 바쁘게 질문이 이어졌다. 의미가 다른 예: 질문이 끝난 뒤 발표를 시작했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 발표가 끝나기가 바쁘게 질문이 이어졌다. Meaning or register error: 질문이 끝난 뒤 발표를 시작했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 발표가 끝나기가 바쁘게 질문이 이어졌다. Fehler bei Bedeutung oder Register: 질문이 끝난 뒤 발표를 시작했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 발표가 끝나기가 바쁘게 질문이 이어졌다. 뜻이나 말투가 달라진 예: 질문이 끝난 뒤 발표를 시작했다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 발표가 끝나기가 바쁘게 질문이 이어졌다. Wrong meaning or register: 질문이 끝난 뒤 발표를 시작했다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 발표가 끝나기가 바쁘게 질문이 이어졌다. Falsch in Bedeutung oder Ton: 질문이 끝난 뒤 발표를 시작했다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1653,9 +1653,9 @@
               "자료 도착 전에 검토를 마쳤다."
             ],
             "explanation": {
-              "ko": "예: 자료가 도착하기가 바쁘게 연구팀이 검토를 시작했다. 의미가 다른 예: 자료 도착 전에 검토를 마쳤다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 자료가 도착하기가 바쁘게 연구팀이 검토를 시작했다. Meaning or register error: 자료 도착 전에 검토를 마쳤다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 자료가 도착하기가 바쁘게 연구팀이 검토를 시작했다. Fehler bei Bedeutung oder Register: 자료 도착 전에 검토를 마쳤다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 자료가 도착하기가 바쁘게 연구팀이 검토를 시작했다. 뜻이나 말투가 달라진 예: 자료 도착 전에 검토를 마쳤다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 자료가 도착하기가 바쁘게 연구팀이 검토를 시작했다. Wrong meaning or register: 자료 도착 전에 검토를 마쳤다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 자료가 도착하기가 바쁘게 연구팀이 검토를 시작했다. Falsch in Bedeutung oder Ton: 자료 도착 전에 검토를 마쳤다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1671,7 +1671,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-었던 문장 만들기",
@@ -1710,9 +1710,9 @@
               "그 공간은 지금도 계속 폐쇄돼 있다."
             ],
             "explanation": {
-              "ko": "예: 작년에 폐쇄됐던 공간을 이번 달에 다시 열었다. 의미가 다른 예: 그 공간은 지금도 계속 폐쇄돼 있다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 작년에 폐쇄됐던 공간을 이번 달에 다시 열었다. Meaning or register error: 그 공간은 지금도 계속 폐쇄돼 있다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 작년에 폐쇄됐던 공간을 이번 달에 다시 열었다. Fehler bei Bedeutung oder Register: 그 공간은 지금도 계속 폐쇄돼 있다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 작년에 폐쇄됐던 공간을 이번 달에 다시 열었다. 뜻이나 말투가 달라진 예: 그 공간은 지금도 계속 폐쇄돼 있다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 작년에 폐쇄됐던 공간을 이번 달에 다시 열었다. Wrong meaning or register: 그 공간은 지금도 계속 폐쇄돼 있다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 작년에 폐쇄됐던 공간을 이번 달에 다시 열었다. Falsch in Bedeutung oder Ton: 그 공간은 지금도 계속 폐쇄돼 있다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1739,9 +1739,9 @@
               "그 제안을 이미 최종 승인했다."
             ],
             "explanation": {
-              "ko": "예: 한때 주목받았던 제안을 다시 검토했다. 의미가 다른 예: 그 제안을 이미 최종 승인했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 한때 주목받았던 제안을 다시 검토했다. Meaning or register error: 그 제안을 이미 최종 승인했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 한때 주목받았던 제안을 다시 검토했다. Fehler bei Bedeutung oder Register: 그 제안을 이미 최종 승인했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 한때 주목받았던 제안을 다시 검토했다. 뜻이나 말투가 달라진 예: 그 제안을 이미 최종 승인했다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 한때 주목받았던 제안을 다시 검토했다. Wrong meaning or register: 그 제안을 이미 최종 승인했다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 한때 주목받았던 제안을 다시 검토했다. Falsch in Bedeutung oder Ton: 그 제안을 이미 최종 승인했다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1757,7 +1757,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "에 관하여 문장 만들기",
@@ -1796,9 +1796,9 @@
               "자료의 무제한 이용을 승인하겠습니다."
             ],
             "explanation": {
-              "ko": "예: 자료의 이용 조건에 관하여 설명하겠습니다. 의미가 다른 예: 자료의 무제한 이용을 승인하겠습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 자료의 이용 조건에 관하여 설명하겠습니다. Meaning or register error: 자료의 무제한 이용을 승인하겠습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 자료의 이용 조건에 관하여 설명하겠습니다. Fehler bei Bedeutung oder Register: 자료의 무제한 이용을 승인하겠습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 자료의 이용 조건에 관하여 설명하겠습니다. 뜻이나 말투가 달라진 예: 자료의 무제한 이용을 승인하겠습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 자료의 이용 조건에 관하여 설명하겠습니다. Wrong meaning or register: 자료의 무제한 이용을 승인하겠습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 자료의 이용 조건에 관하여 설명하겠습니다. Falsch in Bedeutung oder Ton: 자료의 무제한 이용을 승인하겠습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1825,9 +1825,9 @@
               "기록 삭제를 마쳤다."
             ],
             "explanation": {
-              "ko": "예: 기록의 보존 기간에 관하여 질문을 받았다. 의미가 다른 예: 기록 삭제를 마쳤다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 기록의 보존 기간에 관하여 질문을 받았다. Meaning or register error: 기록 삭제를 마쳤다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 기록의 보존 기간에 관하여 질문을 받았다. Fehler bei Bedeutung oder Register: 기록 삭제를 마쳤다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 기록의 보존 기간에 관하여 질문을 받았다. 뜻이나 말투가 달라진 예: 기록 삭제를 마쳤다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 기록의 보존 기간에 관하여 질문을 받았다. Wrong meaning or register: 기록 삭제를 마쳤다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 기록의 보존 기간에 관하여 질문을 받았다. Falsch in Bedeutung oder Ton: 기록 삭제를 마쳤다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1843,7 +1843,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-어 내다 문장 만들기",
@@ -1882,9 +1882,9 @@
               "연구팀은 중복 기록을 찾을 계획이다."
             ],
             "explanation": {
-              "ko": "예: 연구팀은 여러 번 대조한 끝에 중복 기록을 찾아냈다. 의미가 다른 예: 연구팀은 중복 기록을 찾을 계획이다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 연구팀은 여러 번 대조한 끝에 중복 기록을 찾아냈다. Meaning or register error: 연구팀은 중복 기록을 찾을 계획이다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 연구팀은 여러 번 대조한 끝에 중복 기록을 찾아냈다. Fehler bei Bedeutung oder Register: 연구팀은 중복 기록을 찾을 계획이다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 연구팀은 여러 번 대조한 끝에 중복 기록을 찾아냈다. 뜻이나 말투가 달라진 예: 연구팀은 중복 기록을 찾을 계획이다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 연구팀은 여러 번 대조한 끝에 중복 기록을 찾아냈다. Wrong meaning or register: 연구팀은 중복 기록을 찾을 계획이다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 연구팀은 여러 번 대조한 끝에 중복 기록을 찾아냈다. Falsch in Bedeutung oder Ton: 연구팀은 중복 기록을 찾을 계획이다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1911,9 +1911,9 @@
               "동료들은 초안을 최종 규정으로 승인했다."
             ],
             "explanation": {
-              "ko": "예: 동료들은 긴 논의 끝에 공동 초안을 만들어 냈다. 의미가 다른 예: 동료들은 초안을 최종 규정으로 승인했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 동료들은 긴 논의 끝에 공동 초안을 만들어 냈다. Meaning or register error: 동료들은 초안을 최종 규정으로 승인했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 동료들은 긴 논의 끝에 공동 초안을 만들어 냈다. Fehler bei Bedeutung oder Register: 동료들은 초안을 최종 규정으로 승인했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 동료들은 긴 논의 끝에 공동 초안을 만들어 냈다. 뜻이나 말투가 달라진 예: 동료들은 초안을 최종 규정으로 승인했다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 동료들은 긴 논의 끝에 공동 초안을 만들어 냈다. Wrong meaning or register: 동료들은 초안을 최종 규정으로 승인했다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 동료들은 긴 논의 끝에 공동 초안을 만들어 냈다. Falsch in Bedeutung oder Ton: 동료들은 초안을 최종 규정으로 승인했다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1929,7 +1929,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-어 있다 문장 만들기",
@@ -1968,9 +1968,9 @@
               "실험이 끝난 뒤에 문을 닫고 있었다."
             ],
             "explanation": {
-              "ko": "예: 실험이 끝난 뒤에도 문이 닫혀 있었다. 의미가 다른 예: 실험이 끝난 뒤에 문을 닫고 있었다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 실험이 끝난 뒤에도 문이 닫혀 있었다. Meaning or register error: 실험이 끝난 뒤에 문을 닫고 있었다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 실험이 끝난 뒤에도 문이 닫혀 있었다. Fehler bei Bedeutung oder Register: 실험이 끝난 뒤에 문을 닫고 있었다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 실험이 끝난 뒤에도 문이 닫혀 있었다. 뜻이나 말투가 달라진 예: 실험이 끝난 뒤에 문을 닫고 있었다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 실험이 끝난 뒤에도 문이 닫혀 있었다. Wrong meaning or register: 실험이 끝난 뒤에 문을 닫고 있었다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 실험이 끝난 뒤에도 문이 닫혀 있었다. Falsch in Bedeutung oder Ton: 실험이 끝난 뒤에 문을 닫고 있었다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1997,9 +1997,9 @@
               "점검이 끝난 뒤 화면을 켜고 있었다."
             ],
             "explanation": {
-              "ko": "예: 점검이 끝난 뒤에도 화면이 켜져 있었다. 의미가 다른 예: 점검이 끝난 뒤 화면을 켜고 있었다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 점검이 끝난 뒤에도 화면이 켜져 있었다. Meaning or register error: 점검이 끝난 뒤 화면을 켜고 있었다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 점검이 끝난 뒤에도 화면이 켜져 있었다. Fehler bei Bedeutung oder Register: 점검이 끝난 뒤 화면을 켜고 있었다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 점검이 끝난 뒤에도 화면이 켜져 있었다. 뜻이나 말투가 달라진 예: 점검이 끝난 뒤 화면을 켜고 있었다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 점검이 끝난 뒤에도 화면이 켜져 있었다. Wrong meaning or register: 점검이 끝난 뒤 화면을 켜고 있었다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 점검이 끝난 뒤에도 화면이 켜져 있었다. Falsch in Bedeutung oder Ton: 점검이 끝난 뒤 화면을 켜고 있었다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2013,7 +2013,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "전문 발표의 순서와 논점 복원",
@@ -2021,9 +2021,9 @@
         "de": "Abfolge und Themenwechsel im Fachvortrag rekonstruieren"
       },
       "teaching": {
-        "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-        "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-        "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+        "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+        "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+        "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -2055,9 +2055,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2083,9 +2083,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2111,9 +2111,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2139,9 +2139,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2167,9 +2167,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2195,9 +2195,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2223,9 +2223,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           }
         ]
@@ -2257,9 +2257,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2285,9 +2285,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2313,9 +2313,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2341,9 +2341,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2369,9 +2369,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2397,9 +2397,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2425,9 +2425,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           }
         ]
@@ -2441,7 +2441,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "학술 설명의 정의와 결과 상태",
@@ -2449,9 +2449,9 @@
         "de": "Definitionen und Ergebniszustände im Fachtext"
       },
       "teaching": {
-        "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-        "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-        "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+        "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+        "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+        "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -2483,9 +2483,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2511,9 +2511,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2539,9 +2539,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2567,9 +2567,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2595,9 +2595,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           }
         ]
@@ -2629,9 +2629,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2657,9 +2657,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2685,9 +2685,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2713,9 +2713,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2741,9 +2741,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           }
         ]
@@ -2757,7 +2757,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "명사화 뒤의 책임 주체 확인",
@@ -2765,9 +2765,9 @@
         "de": "Handelnde hinter Nominalisierungen erkennen"
       },
       "teaching": {
-        "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-        "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-        "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+        "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+        "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+        "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -2799,9 +2799,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2827,9 +2827,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2855,9 +2855,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2883,9 +2883,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2911,9 +2911,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           }
         ]
@@ -2945,9 +2945,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -2973,9 +2973,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -3001,9 +3001,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -3029,9 +3029,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           },
           {
@@ -3057,9 +3057,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "먼저 자료가 정의한 용어와 포함·제외 범위를 확인하세요. 주장·부연·전후·동시·유지 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 시각에 일어난 일이 원인이라는 추론은 별도 근거가 필요해요. 명사화로 주체가 생략되면 미상으로 남기고 보고서의 -다를 독자에게 반말하는 기능과 혼동하지 마세요.",
-              "en": "First check the source’s terms and inclusion rules. Separate claim, elaboration, sequence, simultaneity and maintained state; identify who did what. A causal inference from events at the same time needs separate evidence. If nominalisation omits the actor, leave them unknown. Report-style -다 is not casual speech directed at the reader.",
-              "de": "Prüfe zuerst Begriffe und Ein- und Ausschlussregeln der Quelle. Trenne These, Erläuterung, Abfolge, Gleichzeitigkeit und fortbestehenden Zustand und benenne die Handelnden. Gleichzeitigkeit belegt keine Ursache. Fehlt durch Nominalisierung das Subjekt, bleibt es unbekannt. Das -다 eines Berichts ist keine vertrauliche Anrede der Lesenden."
+              "ko": "먼저 자료가 용어를 어떻게 정의하고 무엇을 넣고 빼는지 확인하세요. 주장과 덧붙인 설명, 앞뒤 순서, 동시에 일어난 일, 계속되는 상태를 나누고 누가 무엇을 했는지 표시해요. 같은 때 일어났다고 원인이 되는 건 아니니 따로 근거가 필요해요. 명사로 바꾸면서 행위자가 빠졌다면 모르는 채로 두세요. 보고서의 -다는 독자에게 반말하는 게 아니에요.",
+              "en": "First check how the source defines its terms and what it includes or leaves out. Separate the claim from its explanation, keep track of what came before, after and at the same time and of what stays the same, and note who did what. Two things happening at the same time doesn’t make one the cause; that needs its own evidence. If turning a verb into a noun drops the actor, leave the actor unknown. The -다 ending in a report is not casual speech to the reader.",
+              "de": "Prüfe zuerst, wie die Quelle ihre Begriffe festlegt und was sie ein- oder ausschließt. Trenne die These von der Erläuterung, achte auf vorher, nachher, gleichzeitig und auf Zustände, die andauern, und halte fest, wer was getan hat. Was gleichzeitig passiert, ist deshalb noch keine Ursache; dafür braucht es eigene Belege. Fällt durch eine Nominalisierung die handelnde Person weg, bleibt sie unbekannt. Das -다 im Bericht ist keine lockere Anrede an die Lesenden."
             }
           }
         ]

@@ -250,68 +250,68 @@
     },
     {
       "taskId": "KP29:production:10",
-      "sha256": "0d02010f72ae43ae9442f15956083cf8f487554168cd1a326b6752bd9cf090c6",
+      "sha256": "7d5de1afbc58c3c5910a033eed450749cb960a598bd37cb7319f91d0542fa8cc",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 는 듯하다 sourcecue-based tentativeinterpretation with alternatives, not complete negation or uniqueprovenreading. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 는 듯하다 sourcecue-based tentativeinterpretation with alternatives, not complete negation or uniqueprovenreading. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP29:listening:01",
-      "sha256": "54ba060b180f76124288339b1c5f2a86de60ec1ab64866b15f48ae48ec554f6c",
+      "sha256": "a4a1f90163e523a2e5dc3b44b0ce8100206b286c1dc866e73dc2344a9d90f79a",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: original monologue plus separately marked mutuallycasualadultpeerplay. Practice uncertain materiallocation/charactertruthbelief/leavingbeforepossiblearrival; assessment uncertainownwords/recordpreservationbelief/bookclosingbeforepossibleunderstanding. Future result unknown, rhetoricalselfquestion notlistenerduty, raredeclarative notorder, reproach establishedbyfollowup and repairedtoaction. Six required speaker/polarity/quotation/forecast/declarative/contextcriteria. Actual vocalemotion notcertified."
+      "note": "KO/EN/DE checked: original monologue plus separately marked mutuallycasualadultpeerplay. Practice uncertain materiallocation/charactertruthbelief/leavingbeforepossiblearrival; assessment uncertainownwords/recordpreservationbelief/bookclosingbeforepossibleunderstanding. Future result unknown, rhetoricalselfquestion notlistenerduty, raredeclarative notorder, reproach establishedbyfollowup and repairedtoaction. Six required speaker/polarity/quotation/forecast/declarative/contextcriteria. Actual vocalemotion notcertified. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP29:listening:02",
-      "sha256": "397a10c22dbd2141aaa5d59113b3833168a0af26aacde8dacf2b6de31da57701",
+      "sha256": "8b19698413c2b134df8a77ea197309b27855981cb83323abe29cbafe8b5e1b59",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: separate academiclecture12-3=9 versus16-4=12testmarkers, not languagefrequency/accuracy. Initialproblemposing rhetoricalquestion vsactualsourcecheck answeredbyaudience, matched arrival/leaving versusunderstanding/bookclosing sources. Opposingconfidence/distance readings havegrounds but audienceeffect unmeasured; withholding notignorance/totaldenial. Four required response/method/reservation/structurecriteria. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE checked: separate academiclecture12-3=9 versus16-4=12testmarkers, not languagefrequency/accuracy. Initialproblemposing rhetoricalquestion vsactualsourcecheck answeredbyaudience, matched arrival/leaving versusunderstanding/bookclosing sources. Opposingconfidence/distance readings havegrounds but audienceeffect unmeasured; withholding notignorance/totaldenial. Four required response/method/reservation/structurecriteria. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP29:reading:01",
-      "sha256": "69263d3ee6e29e775b7b9dd89a668a3a774b0d8eb37e80ae2ed5cf64654ead90",
+      "sha256": "5b7401149a1754acb156a055db1f1c29582ce17952f4a2ed232381f559a82fe9",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: original fiction plus shortparaphrases of directlyfetched NIKLKoreanBasicDictionary79283,79275,80851 withexactURLs. Basicfunction vscontext, spoken selftalk note preventsliterature-only inference, 으니 question notalwaysreproach, 라2 archaicdeclarative vsimperative. No borrowed dictionaryexamples. Five required dictionary/function/modern/paraphrase/distributioncriteria, noall-modern-use claim. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE checked: original fiction plus shortparaphrases of directlyfetched NIKLKoreanBasicDictionary79283,79275,80851 withexactURLs. Basicfunction vscontext, spoken selftalk note preventsliterature-only inference, 으니 question notalwaysreproach, 라2 archaicdeclarative vsimperative. No borrowed dictionaryexamples. Five required dictionary/function/modern/paraphrase/distributioncriteria, noall-modern-use claim. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP29:reading:02",
-      "sha256": "d7a3e703dfaddb654ce9c2d77448cb27749e6da050107223a92d2e48f7dfd6de",
+      "sha256": "e51229959c5e111591210de16b716aa32ab993deeaffe4b7e2a12df8e88eb351",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: separate academiclecture/twofullcommentaries withcriteria confidencevoice vsretainedsource/qualification. Strongestcounterview conceded, nofutureeventconfirmation, smallmarkerdata notuniqueinterpretation orallreaderresponse. Publicdraft invents academicproof andreaderobligation; sourceboundrevision. Five requiredcriteria. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE checked: separate academiclecture/twofullcommentaries withcriteria confidencevoice vsretainedsource/qualification. Strongestcounterview conceded, nofutureeventconfirmation, smallmarkerdata notuniqueinterpretation orallreaderresponse. Publicdraft invents academicproof andreaderobligation; sourceboundrevision. Five requiredcriteria. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP29:writing:01",

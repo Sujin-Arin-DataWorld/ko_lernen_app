@@ -3938,7 +3938,7 @@
           {
             "objectiveId": "KP03:objective:functions/express_intention_plan_wish:P",
             "taskId": "KP03:production:05",
-            "taskHash": "3f1b441e6904ad912e5efff4ee98af9761e3f9521612abbc4cead028a6e0c051",
+            "taskHash": "1b051f5b8244f2838a5f7bc30dcc7d48f05b5a2872e554538a1db2ed0a5f809c",
             "materialIds": [
               "KP03:production:05/practice/material",
               "KP03:production:05/assessment/material"
@@ -3966,7 +3966,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP03",
             "taskId": "KP03:production:05",
-            "contentHash": "3f1b441e6904ad912e5efff4ee98af9761e3f9521612abbc4cead028a6e0c051",
+            "contentHash": "1b051f5b8244f2838a5f7bc30dcc7d48f05b5a2872e554538a1db2ed0a5f809c",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -4572,7 +4572,7 @@
           {
             "objectiveId": "KP03:objective:listening/genre/service_encounter_counter:R",
             "taskId": "KP03:listening:01",
-            "taskHash": "0c7b7191d9b5c7fb2bdda04581d914cd1cbdfdeecc288fa6b8364a7fee44f4e5",
+            "taskHash": "2157a7c0281bb20baae9c6e0412fb87aa6b0bc1952ce8621cd39df07ea62cbb2",
             "materialIds": [
               "KP03:listening:01/practice/material",
               "KP03:listening:01/assessment/material"
@@ -4604,7 +4604,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP03",
             "taskId": "KP03:listening:01",
-            "contentHash": "0c7b7191d9b5c7fb2bdda04581d914cd1cbdfdeecc288fa6b8364a7fee44f4e5",
+            "contentHash": "2157a7c0281bb20baae9c6e0412fb87aa6b0bc1952ce8621cd39df07ea62cbb2",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -4922,7 +4922,7 @@
           {
             "objectiveId": "KP02:objective:listening/genre/phone_call:R",
             "taskId": "KP02:listening:02",
-            "taskHash": "0c8ffacb65938870589ed8b528d0b5cc41717336ed30fc1242600a9de5bb4d61",
+            "taskHash": "a072841c6064803bdb35d3e733e883abe4477e84518cf995584ed7e129b8cfc1",
             "materialIds": [
               "KP02:listening:02/practice/material",
               "KP02:listening:02/assessment/material"
@@ -4954,7 +4954,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP02",
             "taskId": "KP02:listening:02",
-            "contentHash": "0c8ffacb65938870589ed8b528d0b5cc41717336ed30fc1242600a9de5bb4d61",
+            "contentHash": "a072841c6064803bdb35d3e733e883abe4477e84518cf995584ed7e129b8cfc1",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -5664,7 +5664,7 @@
           {
             "objectiveId": "KP07:objective:functions/explain_reason_cause_effect:P",
             "taskId": "KP07:production:03",
-            "taskHash": "1b3da7879111250b515eca9a6fbef7da9c8550ad8b994eece97fce9569d17d27",
+            "taskHash": "5ba9fbbd5aa3b98bdb70978aa6cb2dac9702865347246390f4e43c329f50219f",
             "materialIds": [
               "KP07:production:03/practice/material",
               "KP07:production:03/assessment/material"
@@ -5692,7 +5692,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP07",
             "taskId": "KP07:production:03",
-            "contentHash": "1b3da7879111250b515eca9a6fbef7da9c8550ad8b994eece97fce9569d17d27",
+            "contentHash": "5ba9fbbd5aa3b98bdb70978aa6cb2dac9702865347246390f4e43c329f50219f",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -5726,7 +5726,7 @@
           {
             "objectiveId": "KP06:objective:functions/express_feelings_emotions:P",
             "taskId": "KP06:speaking:02",
-            "taskHash": "5fc3ad87033e92acda9c4aa05d5dd5acee90638a431a1fc63f409a43e3e8d7df",
+            "taskHash": "677364faaca8e2172af5d577ea6f802bf509c0721a1e9a6d14b6d5b05f90bd87",
             "materialIds": [
               "KP06:speaking:02/practice/material",
               "KP06:speaking:02/assessment/material"
@@ -5750,7 +5750,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP06",
             "taskId": "KP06:speaking:02",
-            "contentHash": "5fc3ad87033e92acda9c4aa05d5dd5acee90638a431a1fc63f409a43e3e8d7df",
+            "contentHash": "677364faaca8e2172af5d577ea6f802bf509c0721a1e9a6d14b6d5b05f90bd87",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -5945,7 +5945,7 @@
           {
             "objectiveId": "KP06:objective:functions/report_relay_information:P",
             "taskId": "KP06:speaking:02",
-            "taskHash": "5fc3ad87033e92acda9c4aa05d5dd5acee90638a431a1fc63f409a43e3e8d7df",
+            "taskHash": "677364faaca8e2172af5d577ea6f802bf509c0721a1e9a6d14b6d5b05f90bd87",
             "materialIds": [
               "KP06:speaking:02/practice/material",
               "KP06:speaking:02/assessment/material"
@@ -5988,7 +5988,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP06",
             "taskId": "KP06:speaking:02",
-            "contentHash": "5fc3ad87033e92acda9c4aa05d5dd5acee90638a431a1fc63f409a43e3e8d7df",
+            "contentHash": "677364faaca8e2172af5d577ea6f802bf509c0721a1e9a6d14b6d5b05f90bd87",
             "kind": "published_route_contract_not_device_result"
           },
           {
@@ -6132,7 +6132,7 @@
           {
             "objectiveId": "KP06:objective:functions/congratulate_sympathise_comfort:P",
             "taskId": "KP06:speaking:02",
-            "taskHash": "5fc3ad87033e92acda9c4aa05d5dd5acee90638a431a1fc63f409a43e3e8d7df",
+            "taskHash": "677364faaca8e2172af5d577ea6f802bf509c0721a1e9a6d14b6d5b05f90bd87",
             "materialIds": [
               "KP06:speaking:02/practice/material",
               "KP06:speaking:02/assessment/material"
@@ -6175,7 +6175,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP06",
             "taskId": "KP06:speaking:02",
-            "contentHash": "5fc3ad87033e92acda9c4aa05d5dd5acee90638a431a1fc63f409a43e3e8d7df",
+            "contentHash": "677364faaca8e2172af5d577ea6f802bf509c0721a1e9a6d14b6d5b05f90bd87",
             "kind": "published_route_contract_not_device_result"
           },
           {
@@ -6587,7 +6587,7 @@
           {
             "objectiveId": "KP08:objective:functions/adjust_register_speech_style:R",
             "taskId": "KP08:listening:02",
-            "taskHash": "d38708cdca354feab2f839c19d887a169a355f632453274ba6327a743cc72175",
+            "taskHash": "62978a344543e4eb427bdf23a24314cece11bdb10e6880b71f12907ea21aa4d5",
             "materialIds": [
               "KP08:listening:02/practice/material",
               "KP08:listening:02/assessment/material"
@@ -6619,7 +6619,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP08",
             "taskId": "KP08:listening:02",
-            "contentHash": "d38708cdca354feab2f839c19d887a169a355f632453274ba6327a743cc72175",
+            "contentHash": "62978a344543e4eb427bdf23a24314cece11bdb10e6880b71f12907ea21aa4d5",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -6988,7 +6988,7 @@
           {
             "objectiveId": "KP08:objective:listening/genre/drama_film_line:R",
             "taskId": "KP08:listening:02",
-            "taskHash": "d38708cdca354feab2f839c19d887a169a355f632453274ba6327a743cc72175",
+            "taskHash": "62978a344543e4eb427bdf23a24314cece11bdb10e6880b71f12907ea21aa4d5",
             "materialIds": [
               "KP08:listening:02/practice/material",
               "KP08:listening:02/assessment/material"
@@ -7020,7 +7020,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP08",
             "taskId": "KP08:listening:02",
-            "contentHash": "d38708cdca354feab2f839c19d887a169a355f632453274ba6327a743cc72175",
+            "contentHash": "62978a344543e4eb427bdf23a24314cece11bdb10e6880b71f12907ea21aa4d5",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -7205,7 +7205,7 @@
           {
             "objectiveId": "KP07:objective:listening/genre/phone_call:R",
             "taskId": "KP07:listening:02",
-            "taskHash": "9aec688e599830b72fdf15ebc5d47d16f18e8523bdd893591a156fa0a5900346",
+            "taskHash": "290add10fe5ce6e4dcffcb6cfcd99aa19fee52b4185a5f43a6cea5dc1d876f96",
             "materialIds": [
               "KP07:listening:02/practice/material",
               "KP07:listening:02/assessment/material"
@@ -7235,7 +7235,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP07",
             "taskId": "KP07:listening:02",
-            "contentHash": "9aec688e599830b72fdf15ebc5d47d16f18e8523bdd893591a156fa0a5900346",
+            "contentHash": "290add10fe5ce6e4dcffcb6cfcd99aa19fee52b4185a5f43a6cea5dc1d876f96",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -7785,7 +7785,7 @@
           {
             "objectiveId": "KP06:objective:register/banmal_casual:P",
             "taskId": "KP06:speaking:02",
-            "taskHash": "5fc3ad87033e92acda9c4aa05d5dd5acee90638a431a1fc63f409a43e3e8d7df",
+            "taskHash": "677364faaca8e2172af5d577ea6f802bf509c0721a1e9a6d14b6d5b05f90bd87",
             "materialIds": [
               "KP06:speaking:02/practice/material",
               "KP06:speaking:02/assessment/material"
@@ -7828,7 +7828,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP06",
             "taskId": "KP06:speaking:02",
-            "contentHash": "5fc3ad87033e92acda9c4aa05d5dd5acee90638a431a1fc63f409a43e3e8d7df",
+            "contentHash": "677364faaca8e2172af5d577ea6f802bf509c0721a1e9a6d14b6d5b05f90bd87",
             "kind": "published_route_contract_not_device_result"
           },
           {
@@ -8047,7 +8047,7 @@
           {
             "objectiveId": "KP13:objective:functions/report_relay_information:P",
             "taskId": "KP13:speaking:01",
-            "taskHash": "b2d201f952f1f5b72eddfb13e460dff3cca9ce114aa3c501f1cd45686c818e46",
+            "taskHash": "78e51b9ad8bf3cccfe02e08fc92206ccaa0a677e0e51811b8141a3633081ca71",
             "materialIds": [
               "KP13:speaking:01/practice/material",
               "KP13:speaking:01/assessment/material"
@@ -8084,7 +8084,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP13",
             "taskId": "KP13:speaking:01",
-            "contentHash": "b2d201f952f1f5b72eddfb13e460dff3cca9ce114aa3c501f1cd45686c818e46",
+            "contentHash": "78e51b9ad8bf3cccfe02e08fc92206ccaa0a677e0e51811b8141a3633081ca71",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -8114,7 +8114,7 @@
           {
             "objectiveId": "KP13:objective:functions/summarise_reconstruct:P",
             "taskId": "KP13:writing:01",
-            "taskHash": "15e5b93f2d64403d304c1427e619f792574ff4955a3600c17fc7553addda85d5",
+            "taskHash": "23201c7fe45d9af4653a685d106d54c28536590973a9ebac716e6a0768bbe891",
             "materialIds": [
               "KP13:writing:01/practice/material",
               "KP13:writing:01/assessment/material"
@@ -8144,7 +8144,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP13",
             "taskId": "KP13:writing:01",
-            "contentHash": "15e5b93f2d64403d304c1427e619f792574ff4955a3600c17fc7553addda85d5",
+            "contentHash": "23201c7fe45d9af4653a685d106d54c28536590973a9ebac716e6a0768bbe891",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -8176,7 +8176,7 @@
           {
             "objectiveId": "KP13:objective:functions/express_certainty_doubt_hedging:P",
             "taskId": "KP13:speaking:02",
-            "taskHash": "8dd68a552219289880c892432a5caed0bd9ca4d8d3070764500ab84534c021b1",
+            "taskHash": "1675854687fe68666b4cce4cd7fb499ea7000173144e6da32226221aa72c63cb",
             "materialIds": [
               "KP13:speaking:02/practice/material",
               "KP13:speaking:02/assessment/material"
@@ -8200,7 +8200,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP13",
             "taskId": "KP13:speaking:02",
-            "contentHash": "8dd68a552219289880c892432a5caed0bd9ca4d8d3070764500ab84534c021b1",
+            "contentHash": "1675854687fe68666b4cce4cd7fb499ea7000173144e6da32226221aa72c63cb",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -8288,7 +8288,7 @@
           {
             "objectiveId": "KP12:objective:functions/negotiate_compromise_conditions:P",
             "taskId": "KP12:speaking:01",
-            "taskHash": "3ab3bdf29987ed21dd3f72b962da699ee3ba7591b3df7987c96a0669b2180919",
+            "taskHash": "794d92639a98b08a091877ab46fe119fe55b3650f0d973ee4ed04ca7ca2c7fe1",
             "materialIds": [
               "KP12:speaking:01/practice/material",
               "KP12:speaking:01/assessment/material"
@@ -8312,7 +8312,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP12",
             "taskId": "KP12:speaking:01",
-            "contentHash": "3ab3bdf29987ed21dd3f72b962da699ee3ba7591b3df7987c96a0669b2180919",
+            "contentHash": "794d92639a98b08a091877ab46fe119fe55b3650f0d973ee4ed04ca7ca2c7fe1",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -8341,7 +8341,7 @@
           {
             "objectiveId": "KP12:objective:functions/refuse_set_boundaries:P",
             "taskId": "KP12:speaking:01",
-            "taskHash": "3ab3bdf29987ed21dd3f72b962da699ee3ba7591b3df7987c96a0669b2180919",
+            "taskHash": "794d92639a98b08a091877ab46fe119fe55b3650f0d973ee4ed04ca7ca2c7fe1",
             "materialIds": [
               "KP12:speaking:01/practice/material",
               "KP12:speaking:01/assessment/material"
@@ -8365,7 +8365,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP12",
             "taskId": "KP12:speaking:01",
-            "contentHash": "3ab3bdf29987ed21dd3f72b962da699ee3ba7591b3df7987c96a0669b2180919",
+            "contentHash": "794d92639a98b08a091877ab46fe119fe55b3650f0d973ee4ed04ca7ca2c7fe1",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -8449,7 +8449,7 @@
           {
             "objectiveId": "KP13:objective:functions/reformulate_paraphrase_rewrite:P",
             "taskId": "KP13:speaking:01",
-            "taskHash": "b2d201f952f1f5b72eddfb13e460dff3cca9ce114aa3c501f1cd45686c818e46",
+            "taskHash": "78e51b9ad8bf3cccfe02e08fc92206ccaa0a677e0e51811b8141a3633081ca71",
             "materialIds": [
               "KP13:speaking:01/practice/material",
               "KP13:speaking:01/assessment/material"
@@ -8473,7 +8473,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP13",
             "taskId": "KP13:speaking:01",
-            "contentHash": "b2d201f952f1f5b72eddfb13e460dff3cca9ce114aa3c501f1cd45686c818e46",
+            "contentHash": "78e51b9ad8bf3cccfe02e08fc92206ccaa0a677e0e51811b8141a3633081ca71",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -8503,7 +8503,7 @@
           {
             "objectiveId": "KP09:objective:functions/adjust_register_speech_style:P",
             "taskId": "KP09:speaking:01",
-            "taskHash": "31326130a6b30023a15fde59c6fe2d441208dd9212d2fcb05c2583bd267b0c89",
+            "taskHash": "b0a9c3f897ea4c7f923de8bafd368c3924b85dce2c96e3a8dc911a9cbf89911d",
             "materialIds": [
               "KP09:speaking:01/practice/material",
               "KP09:speaking:01/assessment/material"
@@ -8527,7 +8527,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP09",
             "taskId": "KP09:speaking:01",
-            "contentHash": "31326130a6b30023a15fde59c6fe2d441208dd9212d2fcb05c2583bd267b0c89",
+            "contentHash": "b0a9c3f897ea4c7f923de8bafd368c3924b85dce2c96e3a8dc911a9cbf89911d",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -8584,7 +8584,7 @@
           {
             "objectiveId": "KP12:objective:functions/explain_reason_cause_effect:P",
             "taskId": "KP12:writing:01",
-            "taskHash": "fbd84a3c24b4396b07d0c6a8e1ef58e7d64991dbd573a5aa27e3a14ec02c7eb0",
+            "taskHash": "dab49038200eea194e36932238320c5e5ceebc90ab53bb793125216e45d77907",
             "materialIds": [
               "KP12:writing:01/practice/material",
               "KP12:writing:01/assessment/material"
@@ -8627,7 +8627,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP12",
             "taskId": "KP12:writing:01",
-            "contentHash": "fbd84a3c24b4396b07d0c6a8e1ef58e7d64991dbd573a5aa27e3a14ec02c7eb0",
+            "contentHash": "dab49038200eea194e36932238320c5e5ceebc90ab53bb793125216e45d77907",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -8677,7 +8677,7 @@
           {
             "objectiveId": "KP10:objective:functions/narrate_experience_events:P",
             "taskId": "KP10:writing:01",
-            "taskHash": "82c6c866baaa2ce827571f961afcb8cefeb1c6ba202254f78a7fcaf75969b4a8",
+            "taskHash": "58c8a8e7a8042dc6763b2989bf0993f0da71b0f89105d16ea67c046bbf59f630",
             "materialIds": [
               "KP10:writing:01/practice/material",
               "KP10:writing:01/assessment/material"
@@ -8722,7 +8722,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP10",
             "taskId": "KP10:writing:01",
-            "contentHash": "82c6c866baaa2ce827571f961afcb8cefeb1c6ba202254f78a7fcaf75969b4a8",
+            "contentHash": "58c8a8e7a8042dc6763b2989bf0993f0da71b0f89105d16ea67c046bbf59f630",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -8753,7 +8753,7 @@
           {
             "objectiveId": "KP12:objective:functions/complain_object_appeal:P",
             "taskId": "KP12:writing:01",
-            "taskHash": "fbd84a3c24b4396b07d0c6a8e1ef58e7d64991dbd573a5aa27e3a14ec02c7eb0",
+            "taskHash": "dab49038200eea194e36932238320c5e5ceebc90ab53bb793125216e45d77907",
             "materialIds": [
               "KP12:writing:01/practice/material",
               "KP12:writing:01/assessment/material"
@@ -8781,7 +8781,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP12",
             "taskId": "KP12:writing:01",
-            "contentHash": "fbd84a3c24b4396b07d0c6a8e1ef58e7d64991dbd573a5aa27e3a14ec02c7eb0",
+            "contentHash": "dab49038200eea194e36932238320c5e5ceebc90ab53bb793125216e45d77907",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -8925,7 +8925,7 @@
           {
             "objectiveId": "KP09:objective:functions/express_feelings_emotions:P",
             "taskId": "KP09:speaking:01",
-            "taskHash": "31326130a6b30023a15fde59c6fe2d441208dd9212d2fcb05c2583bd267b0c89",
+            "taskHash": "b0a9c3f897ea4c7f923de8bafd368c3924b85dce2c96e3a8dc911a9cbf89911d",
             "materialIds": [
               "KP09:speaking:01/practice/material",
               "KP09:speaking:01/assessment/material"
@@ -8949,7 +8949,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP09",
             "taskId": "KP09:speaking:01",
-            "contentHash": "31326130a6b30023a15fde59c6fe2d441208dd9212d2fcb05c2583bd267b0c89",
+            "contentHash": "b0a9c3f897ea4c7f923de8bafd368c3924b85dce2c96e3a8dc911a9cbf89911d",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -9268,7 +9268,7 @@
           {
             "objectiveId": "KP09:objective:listening/genre/lecture_speech_monologue:R",
             "taskId": "KP09:listening:02",
-            "taskHash": "c89a2e1ba74fbe4b02b6393d06eab69f95f8438def4f12dbffb513916fa264d0",
+            "taskHash": "af368f93fc7267e7a63d300a4ec5e10b6f2e3d4e8adf4e8637098fb65143dda4",
             "materialIds": [
               "KP09:listening:02/practice/material",
               "KP09:listening:02/assessment/material"
@@ -9302,7 +9302,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP09",
             "taskId": "KP09:listening:02",
-            "contentHash": "c89a2e1ba74fbe4b02b6393d06eab69f95f8438def4f12dbffb513916fa264d0",
+            "contentHash": "af368f93fc7267e7a63d300a4ec5e10b6f2e3d4e8adf4e8637098fb65143dda4",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -9329,7 +9329,7 @@
           {
             "objectiveId": "KP09:objective:reading/genre/social_media_post_comment:R",
             "taskId": "KP09:reading:01",
-            "taskHash": "dbaeb099ea525088eca4e7fe66983fd2481dfc346b867c99e456c50f9c7a853d",
+            "taskHash": "c0e0f2fc99ab06d28779b7dfe64316dec3f3007eb210097ed3333b9bbffbee6f",
             "materialIds": [
               "KP09:reading:01/practice/material",
               "KP09:reading:01/assessment/material"
@@ -9347,7 +9347,7 @@
           {
             "objectiveId": "KP11:objective:reading/genre/social_media_post_comment:R",
             "taskId": "KP11:reading:03",
-            "taskHash": "c5b61928a1fed9cd8161c85c7fdbb79dcdfae0ca220b0cd4aa3b0e9e90303bc9",
+            "taskHash": "0dcd68d577f2977008d8f8f612b68efc12c6d8df338bc84f6d89e77fcdaa798d",
             "materialIds": [
               "KP11:reading:03/practice/material",
               "KP11:reading:03/assessment/material"
@@ -9390,14 +9390,14 @@
             "route": "/learning-phase/task",
             "phaseId": "KP09",
             "taskId": "KP09:reading:01",
-            "contentHash": "dbaeb099ea525088eca4e7fe66983fd2481dfc346b867c99e456c50f9c7a853d",
+            "contentHash": "c0e0f2fc99ab06d28779b7dfe64316dec3f3007eb210097ed3333b9bbffbee6f",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP11",
             "taskId": "KP11:reading:03",
-            "contentHash": "c5b61928a1fed9cd8161c85c7fdbb79dcdfae0ca220b0cd4aa3b0e9e90303bc9",
+            "contentHash": "0dcd68d577f2977008d8f8f612b68efc12c6d8df338bc84f6d89e77fcdaa798d",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -9444,7 +9444,7 @@
           {
             "objectiveId": "KP13:objective:reading/genre/email_letter_formal:R",
             "taskId": "KP13:reading:02",
-            "taskHash": "d7ca94cd6df49fc792d1531ddf1239fc33c0792ee7c9286b904fa5cb18bf5f28",
+            "taskHash": "58839d8ae15aa7dbf7c35cefd4570439338bd939f9ea0fbac07ec28000d1abc3",
             "materialIds": [
               "KP13:reading:02/practice/material",
               "KP13:reading:02/assessment/material"
@@ -9498,7 +9498,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP13",
             "taskId": "KP13:reading:02",
-            "contentHash": "d7ca94cd6df49fc792d1531ddf1239fc33c0792ee7c9286b904fa5cb18bf5f28",
+            "contentHash": "58839d8ae15aa7dbf7c35cefd4570439338bd939f9ea0fbac07ec28000d1abc3",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -9538,7 +9538,7 @@
           {
             "objectiveId": "KP13:objective:speaking/genre/presentation_briefing_talk:P",
             "taskId": "KP13:speaking:02",
-            "taskHash": "8dd68a552219289880c892432a5caed0bd9ca4d8d3070764500ab84534c021b1",
+            "taskHash": "1675854687fe68666b4cce4cd7fb499ea7000173144e6da32226221aa72c63cb",
             "materialIds": [
               "KP13:speaking:02/practice/material",
               "KP13:speaking:02/assessment/material"
@@ -9575,7 +9575,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP13",
             "taskId": "KP13:speaking:02",
-            "contentHash": "8dd68a552219289880c892432a5caed0bd9ca4d8d3070764500ab84534c021b1",
+            "contentHash": "1675854687fe68666b4cce4cd7fb499ea7000173144e6da32226221aa72c63cb",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -9679,7 +9679,7 @@
           {
             "objectiveId": "KP12:objective:writing/genre/email_letter_formal:P",
             "taskId": "KP12:writing:01",
-            "taskHash": "fbd84a3c24b4396b07d0c6a8e1ef58e7d64991dbd573a5aa27e3a14ec02c7eb0",
+            "taskHash": "dab49038200eea194e36932238320c5e5ceebc90ab53bb793125216e45d77907",
             "materialIds": [
               "KP12:writing:01/practice/material",
               "KP12:writing:01/assessment/material"
@@ -9707,7 +9707,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP12",
             "taskId": "KP12:writing:01",
-            "contentHash": "fbd84a3c24b4396b07d0c6a8e1ef58e7d64991dbd573a5aa27e3a14ec02c7eb0",
+            "contentHash": "dab49038200eea194e36932238320c5e5ceebc90ab53bb793125216e45d77907",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -9804,7 +9804,7 @@
           {
             "objectiveId": "KP13:objective:writing/genre/explanatory_informational_text:P",
             "taskId": "KP13:writing:01",
-            "taskHash": "15e5b93f2d64403d304c1427e619f792574ff4955a3600c17fc7553addda85d5",
+            "taskHash": "23201c7fe45d9af4653a685d106d54c28536590973a9ebac716e6a0768bbe891",
             "materialIds": [
               "KP13:writing:01/practice/material",
               "KP13:writing:01/assessment/material"
@@ -9849,7 +9849,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP13",
             "taskId": "KP13:writing:01",
-            "contentHash": "15e5b93f2d64403d304c1427e619f792574ff4955a3600c17fc7553addda85d5",
+            "contentHash": "23201c7fe45d9af4653a685d106d54c28536590973a9ebac716e6a0768bbe891",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -9891,7 +9891,7 @@
           {
             "objectiveId": "KP10:objective:writing/genre/narrative_story_diary:P",
             "taskId": "KP10:writing:01",
-            "taskHash": "82c6c866baaa2ce827571f961afcb8cefeb1c6ba202254f78a7fcaf75969b4a8",
+            "taskHash": "58c8a8e7a8042dc6763b2989bf0993f0da71b0f89105d16ea67c046bbf59f630",
             "materialIds": [
               "KP10:writing:01/practice/material",
               "KP10:writing:01/assessment/material"
@@ -9936,7 +9936,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP10",
             "taskId": "KP10:writing:01",
-            "contentHash": "82c6c866baaa2ce827571f961afcb8cefeb1c6ba202254f78a7fcaf75969b4a8",
+            "contentHash": "58c8a8e7a8042dc6763b2989bf0993f0da71b0f89105d16ea67c046bbf59f630",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -9989,7 +9989,7 @@
           {
             "objectiveId": "KP09:objective:register/haeyo_polite:P",
             "taskId": "KP09:speaking:01",
-            "taskHash": "31326130a6b30023a15fde59c6fe2d441208dd9212d2fcb05c2583bd267b0c89",
+            "taskHash": "b0a9c3f897ea4c7f923de8bafd368c3924b85dce2c96e3a8dc911a9cbf89911d",
             "materialIds": [
               "KP09:speaking:01/practice/material",
               "KP09:speaking:01/assessment/material"
@@ -10028,7 +10028,7 @@
           {
             "objectiveId": "KP12:objective:register/haeyo_polite:P",
             "taskId": "KP12:speaking:01",
-            "taskHash": "3ab3bdf29987ed21dd3f72b962da699ee3ba7591b3df7987c96a0669b2180919",
+            "taskHash": "794d92639a98b08a091877ab46fe119fe55b3650f0d973ee4ed04ca7ca2c7fe1",
             "materialIds": [
               "KP12:speaking:01/practice/material",
               "KP12:speaking:01/assessment/material"
@@ -10041,7 +10041,7 @@
           {
             "objectiveId": "KP13:objective:register/haeyo_polite:P",
             "taskId": "KP13:speaking:01",
-            "taskHash": "b2d201f952f1f5b72eddfb13e460dff3cca9ce114aa3c501f1cd45686c818e46",
+            "taskHash": "78e51b9ad8bf3cccfe02e08fc92206ccaa0a677e0e51811b8141a3633081ca71",
             "materialIds": [
               "KP13:speaking:01/practice/material",
               "KP13:speaking:01/assessment/material"
@@ -10089,7 +10089,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP09",
             "taskId": "KP09:speaking:01",
-            "contentHash": "31326130a6b30023a15fde59c6fe2d441208dd9212d2fcb05c2583bd267b0c89",
+            "contentHash": "b0a9c3f897ea4c7f923de8bafd368c3924b85dce2c96e3a8dc911a9cbf89911d",
             "kind": "published_route_contract_not_device_result"
           },
           {
@@ -10110,14 +10110,14 @@
             "route": "/learning-phase/task",
             "phaseId": "KP12",
             "taskId": "KP12:speaking:01",
-            "contentHash": "3ab3bdf29987ed21dd3f72b962da699ee3ba7591b3df7987c96a0669b2180919",
+            "contentHash": "794d92639a98b08a091877ab46fe119fe55b3650f0d973ee4ed04ca7ca2c7fe1",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP13",
             "taskId": "KP13:speaking:01",
-            "contentHash": "b2d201f952f1f5b72eddfb13e460dff3cca9ce114aa3c501f1cd45686c818e46",
+            "contentHash": "78e51b9ad8bf3cccfe02e08fc92206ccaa0a677e0e51811b8141a3633081ca71",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -10156,7 +10156,7 @@
           {
             "objectiveId": "KP09:objective:register/banmal_casual:P",
             "taskId": "KP09:speaking:01",
-            "taskHash": "31326130a6b30023a15fde59c6fe2d441208dd9212d2fcb05c2583bd267b0c89",
+            "taskHash": "b0a9c3f897ea4c7f923de8bafd368c3924b85dce2c96e3a8dc911a9cbf89911d",
             "materialIds": [
               "KP09:speaking:01/practice/material",
               "KP09:speaking:01/assessment/material"
@@ -10169,7 +10169,7 @@
           {
             "objectiveId": "KP13:objective:register/banmal_casual:P",
             "taskId": "KP13:speaking:01",
-            "taskHash": "b2d201f952f1f5b72eddfb13e460dff3cca9ce114aa3c501f1cd45686c818e46",
+            "taskHash": "78e51b9ad8bf3cccfe02e08fc92206ccaa0a677e0e51811b8141a3633081ca71",
             "materialIds": [
               "KP13:speaking:01/practice/material",
               "KP13:speaking:01/assessment/material"
@@ -10199,14 +10199,14 @@
             "route": "/learning-phase/task",
             "phaseId": "KP09",
             "taskId": "KP09:speaking:01",
-            "contentHash": "31326130a6b30023a15fde59c6fe2d441208dd9212d2fcb05c2583bd267b0c89",
+            "contentHash": "b0a9c3f897ea4c7f923de8bafd368c3924b85dce2c96e3a8dc911a9cbf89911d",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP13",
             "taskId": "KP13:speaking:01",
-            "contentHash": "b2d201f952f1f5b72eddfb13e460dff3cca9ce114aa3c501f1cd45686c818e46",
+            "contentHash": "78e51b9ad8bf3cccfe02e08fc92206ccaa0a677e0e51811b8141a3633081ca71",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -10237,7 +10237,7 @@
           {
             "objectiveId": "KP10:objective:register/hapsyo_formal_business:P",
             "taskId": "KP10:writing:01",
-            "taskHash": "82c6c866baaa2ce827571f961afcb8cefeb1c6ba202254f78a7fcaf75969b4a8",
+            "taskHash": "58c8a8e7a8042dc6763b2989bf0993f0da71b0f89105d16ea67c046bbf59f630",
             "materialIds": [
               "KP10:writing:01/practice/material",
               "KP10:writing:01/assessment/material"
@@ -10266,7 +10266,7 @@
           {
             "objectiveId": "KP12:objective:register/hapsyo_formal_business:P",
             "taskId": "KP12:writing:01",
-            "taskHash": "fbd84a3c24b4396b07d0c6a8e1ef58e7d64991dbd573a5aa27e3a14ec02c7eb0",
+            "taskHash": "dab49038200eea194e36932238320c5e5ceebc90ab53bb793125216e45d77907",
             "materialIds": [
               "KP12:writing:01/practice/material",
               "KP12:writing:01/assessment/material"
@@ -10281,7 +10281,7 @@
           {
             "objectiveId": "KP13:objective:register/hapsyo_formal_business:P",
             "taskId": "KP13:speaking:02",
-            "taskHash": "8dd68a552219289880c892432a5caed0bd9ca4d8d3070764500ab84534c021b1",
+            "taskHash": "1675854687fe68666b4cce4cd7fb499ea7000173144e6da32226221aa72c63cb",
             "materialIds": [
               "KP13:speaking:02/practice/material",
               "KP13:speaking:02/assessment/material"
@@ -10328,7 +10328,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP10",
             "taskId": "KP10:writing:01",
-            "contentHash": "82c6c866baaa2ce827571f961afcb8cefeb1c6ba202254f78a7fcaf75969b4a8",
+            "contentHash": "58c8a8e7a8042dc6763b2989bf0993f0da71b0f89105d16ea67c046bbf59f630",
             "kind": "published_route_contract_not_device_result"
           },
           {
@@ -10342,14 +10342,14 @@
             "route": "/learning-phase/task",
             "phaseId": "KP12",
             "taskId": "KP12:writing:01",
-            "contentHash": "fbd84a3c24b4396b07d0c6a8e1ef58e7d64991dbd573a5aa27e3a14ec02c7eb0",
+            "contentHash": "dab49038200eea194e36932238320c5e5ceebc90ab53bb793125216e45d77907",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP13",
             "taskId": "KP13:speaking:02",
-            "contentHash": "8dd68a552219289880c892432a5caed0bd9ca4d8d3070764500ab84534c021b1",
+            "contentHash": "1675854687fe68666b4cce4cd7fb499ea7000173144e6da32226221aa72c63cb",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -10385,7 +10385,7 @@
           {
             "objectiveId": "KP09:objective:register/intimate:P",
             "taskId": "KP09:speaking:01",
-            "taskHash": "31326130a6b30023a15fde59c6fe2d441208dd9212d2fcb05c2583bd267b0c89",
+            "taskHash": "b0a9c3f897ea4c7f923de8bafd368c3924b85dce2c96e3a8dc911a9cbf89911d",
             "materialIds": [
               "KP09:speaking:01/practice/material",
               "KP09:speaking:01/assessment/material"
@@ -10398,7 +10398,7 @@
           {
             "objectiveId": "KP12:objective:register/intimate:P",
             "taskId": "KP12:speaking:01",
-            "taskHash": "3ab3bdf29987ed21dd3f72b962da699ee3ba7591b3df7987c96a0669b2180919",
+            "taskHash": "794d92639a98b08a091877ab46fe119fe55b3650f0d973ee4ed04ca7ca2c7fe1",
             "materialIds": [
               "KP12:speaking:01/practice/material",
               "KP12:speaking:01/assessment/material"
@@ -10428,14 +10428,14 @@
             "route": "/learning-phase/task",
             "phaseId": "KP09",
             "taskId": "KP09:speaking:01",
-            "contentHash": "31326130a6b30023a15fde59c6fe2d441208dd9212d2fcb05c2583bd267b0c89",
+            "contentHash": "b0a9c3f897ea4c7f923de8bafd368c3924b85dce2c96e3a8dc911a9cbf89911d",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP12",
             "taskId": "KP12:speaking:01",
-            "contentHash": "3ab3bdf29987ed21dd3f72b962da699ee3ba7591b3df7987c96a0669b2180919",
+            "contentHash": "794d92639a98b08a091877ab46fe119fe55b3650f0d973ee4ed04ca7ca2c7fe1",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -11472,7 +11472,7 @@
           {
             "objectiveId": "KP15:objective:listening/core:R",
             "taskId": "KP15:listening:01",
-            "taskHash": "e5fcc926e482b66c58503cdaeac7a8b1b877d17361b876ed0b99323582367322",
+            "taskHash": "717780a80edcbb4ddaaa6c38fade4427792d1eca55f6ab60f3aed5182a0798ce",
             "materialIds": [
               "KP15:listening:01/practice/material",
               "KP15:listening:01/assessment/material"
@@ -11504,7 +11504,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP15",
             "taskId": "KP15:listening:01",
-            "contentHash": "e5fcc926e482b66c58503cdaeac7a8b1b877d17361b876ed0b99323582367322",
+            "contentHash": "717780a80edcbb4ddaaa6c38fade4427792d1eca55f6ab60f3aed5182a0798ce",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -11531,7 +11531,7 @@
           {
             "objectiveId": "KP16:objective:reading/genre/essay_opinion_argumentative:R",
             "taskId": "KP16:reading:01",
-            "taskHash": "b409c5a2aa720e3e178a2d1999d0850b5769a1aad16bcede1889e77f3e2245cd",
+            "taskHash": "2fb7f0f829538cfcd09e95a258cbe2e5c920a0d1bd1de0d086ea2532f7099e97",
             "materialIds": [
               "KP16:reading:01/practice/material",
               "KP16:reading:01/assessment/material"
@@ -11551,7 +11551,7 @@
           {
             "objectiveId": "KP18:objective:reading/genre/essay_opinion_argumentative:R",
             "taskId": "KP18:reading:01",
-            "taskHash": "60e1edfd92350187fca95c88d3ddc3c3f004296cc0226af3ac1684a07796a47b",
+            "taskHash": "17556c758436ad17a89ab580fa45a4cd67be60dd4c96ee5366feaa147a8df632",
             "materialIds": [
               "KP18:reading:01/practice/material",
               "KP18:reading:01/assessment/material"
@@ -11604,14 +11604,14 @@
             "route": "/learning-phase/task",
             "phaseId": "KP16",
             "taskId": "KP16:reading:01",
-            "contentHash": "b409c5a2aa720e3e178a2d1999d0850b5769a1aad16bcede1889e77f3e2245cd",
+            "contentHash": "2fb7f0f829538cfcd09e95a258cbe2e5c920a0d1bd1de0d086ea2532f7099e97",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP18",
             "taskId": "KP18:reading:01",
-            "contentHash": "60e1edfd92350187fca95c88d3ddc3c3f004296cc0226af3ac1684a07796a47b",
+            "contentHash": "17556c758436ad17a89ab580fa45a4cd67be60dd4c96ee5366feaa147a8df632",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -11638,7 +11638,7 @@
           {
             "objectiveId": "KP14:objective:reading/genre/report_proposal_official:R",
             "taskId": "KP14:reading:01",
-            "taskHash": "da66cb945dd2cb97be35e99bcb8137286b84f18e3789b150c48a72d75943babf",
+            "taskHash": "43997b5c35d768fb55cd9c06493c742616d90289fbec04459c49a9f7d0c15a58",
             "materialIds": [
               "KP14:reading:01/practice/material",
               "KP14:reading:01/assessment/material"
@@ -11656,7 +11656,7 @@
           {
             "objectiveId": "KP15:objective:reading/genre/report_proposal_official:R",
             "taskId": "KP15:reading:01",
-            "taskHash": "a3674f369eddc52aa0420b1004dfad41751d808ccf5a32b9d2c384d6556693e5",
+            "taskHash": "727a69cf67e6c2f611fb6492417b4a1d0f3b1818036863c29b29427d4dcffc5b",
             "materialIds": [
               "KP15:reading:01/practice/material",
               "KP15:reading:01/assessment/material"
@@ -11705,14 +11705,14 @@
             "route": "/learning-phase/task",
             "phaseId": "KP14",
             "taskId": "KP14:reading:01",
-            "contentHash": "da66cb945dd2cb97be35e99bcb8137286b84f18e3789b150c48a72d75943babf",
+            "contentHash": "43997b5c35d768fb55cd9c06493c742616d90289fbec04459c49a9f7d0c15a58",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP15",
             "taskId": "KP15:reading:01",
-            "contentHash": "a3674f369eddc52aa0420b1004dfad41751d808ccf5a32b9d2c384d6556693e5",
+            "contentHash": "727a69cf67e6c2f611fb6492417b4a1d0f3b1818036863c29b29427d4dcffc5b",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -11758,7 +11758,7 @@
           {
             "objectiveId": "KP16:objective:reading/genre/contract_terms_legal_text:R",
             "taskId": "KP16:reading:01",
-            "taskHash": "b409c5a2aa720e3e178a2d1999d0850b5769a1aad16bcede1889e77f3e2245cd",
+            "taskHash": "2fb7f0f829538cfcd09e95a258cbe2e5c920a0d1bd1de0d086ea2532f7099e97",
             "materialIds": [
               "KP16:reading:01/practice/material",
               "KP16:reading:01/assessment/material"
@@ -11815,7 +11815,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP16",
             "taskId": "KP16:reading:01",
-            "contentHash": "b409c5a2aa720e3e178a2d1999d0850b5769a1aad16bcede1889e77f3e2245cd",
+            "contentHash": "2fb7f0f829538cfcd09e95a258cbe2e5c920a0d1bd1de0d086ea2532f7099e97",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -11842,7 +11842,7 @@
           {
             "objectiveId": "KP17:objective:reading/genre/literary_text:R",
             "taskId": "KP17:reading:01",
-            "taskHash": "5a847e94452ea13d64dc12bf347ac5a77d2cf4b601b78e7c544a2472029a9e88",
+            "taskHash": "5a3316ea92df166e83fe64e69f25e5a5b015d96ed8224535d79ac9fc11985d62",
             "materialIds": [
               "KP17:reading:01/practice/material",
               "KP17:reading:01/assessment/material"
@@ -11878,7 +11878,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP17",
             "taskId": "KP17:reading:01",
-            "contentHash": "5a847e94452ea13d64dc12bf347ac5a77d2cf4b601b78e7c544a2472029a9e88",
+            "contentHash": "5a3316ea92df166e83fe64e69f25e5a5b015d96ed8224535d79ac9fc11985d62",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -11927,7 +11927,7 @@
           {
             "objectiveId": "KP17:objective:listening/genre/meeting_formal_discussion:R",
             "taskId": "KP17:listening:01",
-            "taskHash": "d2b67f3d7632decc68f017094e9567ea57d047694b945f685b8ec26157ea76e6",
+            "taskHash": "e5f0bf229656f36c5a6f125fee70d29afa058a748838e4c639f16d0798be347d",
             "materialIds": [
               "KP17:listening:01/practice/material",
               "KP17:listening:01/assessment/material"
@@ -11965,7 +11965,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP17",
             "taskId": "KP17:listening:01",
-            "contentHash": "d2b67f3d7632decc68f017094e9567ea57d047694b945f685b8ec26157ea76e6",
+            "contentHash": "e5f0bf229656f36c5a6f125fee70d29afa058a748838e4c639f16d0798be347d",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -11992,7 +11992,7 @@
           {
             "objectiveId": "KP15:objective:reading/genre/news_article_report:R",
             "taskId": "KP15:reading:01",
-            "taskHash": "a3674f369eddc52aa0420b1004dfad41751d808ccf5a32b9d2c384d6556693e5",
+            "taskHash": "727a69cf67e6c2f611fb6492417b4a1d0f3b1818036863c29b29427d4dcffc5b",
             "materialIds": [
               "KP15:reading:01/practice/material",
               "KP15:reading:01/assessment/material"
@@ -12012,7 +12012,7 @@
           {
             "objectiveId": "KP18:objective:reading/genre/news_article_report:R",
             "taskId": "KP18:reading:01",
-            "taskHash": "60e1edfd92350187fca95c88d3ddc3c3f004296cc0226af3ac1684a07796a47b",
+            "taskHash": "17556c758436ad17a89ab580fa45a4cd67be60dd4c96ee5366feaa147a8df632",
             "materialIds": [
               "KP18:reading:01/practice/material",
               "KP18:reading:01/assessment/material"
@@ -12065,14 +12065,14 @@
             "route": "/learning-phase/task",
             "phaseId": "KP15",
             "taskId": "KP15:reading:01",
-            "contentHash": "a3674f369eddc52aa0420b1004dfad41751d808ccf5a32b9d2c384d6556693e5",
+            "contentHash": "727a69cf67e6c2f611fb6492417b4a1d0f3b1818036863c29b29427d4dcffc5b",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP18",
             "taskId": "KP18:reading:01",
-            "contentHash": "60e1edfd92350187fca95c88d3ddc3c3f004296cc0226af3ac1684a07796a47b",
+            "contentHash": "17556c758436ad17a89ab580fa45a4cd67be60dd4c96ee5366feaa147a8df632",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -14073,7 +14073,7 @@
           {
             "objectiveId": "KP19:objective:reading/genre/academic_specialised_text:R",
             "taskId": "KP19:reading:01",
-            "taskHash": "51aa1b29cfc0c44c02b230bf762eb9ab51e0dd25ffc201bab30047f3fa45c348",
+            "taskHash": "e084ca83ebfbac1ca3486347e019a58f99594dc1c2c54ebf432365c91d0d667b",
             "materialIds": [
               "KP19:reading:01/practice/material",
               "KP19:reading:01/assessment/material"
@@ -14092,7 +14092,7 @@
           {
             "objectiveId": "KP20:objective:reading/genre/academic_specialised_text:R",
             "taskId": "KP20:reading:01",
-            "taskHash": "5a96cee968002e29aa46ee8cce0987f79f5b3c036a1fe9f26cc2e07133a2d72d",
+            "taskHash": "ebe49287c5796707e8cc917b00df3f628e108c68187761633ecc9ef93773ef49",
             "materialIds": [
               "KP20:reading:01/practice/material",
               "KP20:reading:01/assessment/material"
@@ -14144,14 +14144,14 @@
             "route": "/learning-phase/task",
             "phaseId": "KP19",
             "taskId": "KP19:reading:01",
-            "contentHash": "51aa1b29cfc0c44c02b230bf762eb9ab51e0dd25ffc201bab30047f3fa45c348",
+            "contentHash": "e084ca83ebfbac1ca3486347e019a58f99594dc1c2c54ebf432365c91d0d667b",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP20",
             "taskId": "KP20:reading:01",
-            "contentHash": "5a96cee968002e29aa46ee8cce0987f79f5b3c036a1fe9f26cc2e07133a2d72d",
+            "contentHash": "ebe49287c5796707e8cc917b00df3f628e108c68187761633ecc9ef93773ef49",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -14178,7 +14178,7 @@
           {
             "objectiveId": "KP21:objective:listening/genre/lecture_speech_monologue:R",
             "taskId": "KP21:listening:02",
-            "taskHash": "91a58745bf3c3b830b8ae66bbee54ed0b7e56eb901ae91bba09473ae60972077",
+            "taskHash": "cbdb7645d519187d848b71164e30017bd3cbab671cc172c9946504d8fb3acee2",
             "materialIds": [
               "KP21:listening:02/practice/material",
               "KP21:listening:02/assessment/material"
@@ -14195,7 +14195,7 @@
           {
             "objectiveId": "KP23:objective:listening/genre/lecture_speech_monologue:R",
             "taskId": "KP23:listening:02",
-            "taskHash": "0c8c72571b53780eefb940aee6b57862e78af339c9bd3fc79e285aac402c32f5",
+            "taskHash": "c934574bd24a1a9d2351c522bfb8d89f62faa86059ae476b3553c4ac2ba0528c",
             "materialIds": [
               "KP23:listening:02/practice/material",
               "KP23:listening:02/assessment/material"
@@ -14212,7 +14212,7 @@
           {
             "objectiveId": "KP24:objective:listening/genre/lecture_speech_monologue:R",
             "taskId": "KP24:listening:02",
-            "taskHash": "08c75de082184a9274a02360b83053bf572113659872a6f408d54d269e7070f7",
+            "taskHash": "35f64a65ce3c59c65db37ff0022a65300ee575d6196fe4ebfe833d8453632ef6",
             "materialIds": [
               "KP24:listening:02/practice/material",
               "KP24:listening:02/assessment/material"
@@ -14264,21 +14264,21 @@
             "route": "/learning-phase/task",
             "phaseId": "KP21",
             "taskId": "KP21:listening:02",
-            "contentHash": "91a58745bf3c3b830b8ae66bbee54ed0b7e56eb901ae91bba09473ae60972077",
+            "contentHash": "cbdb7645d519187d848b71164e30017bd3cbab671cc172c9946504d8fb3acee2",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP23",
             "taskId": "KP23:listening:02",
-            "contentHash": "0c8c72571b53780eefb940aee6b57862e78af339c9bd3fc79e285aac402c32f5",
+            "contentHash": "c934574bd24a1a9d2351c522bfb8d89f62faa86059ae476b3553c4ac2ba0528c",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP24",
             "taskId": "KP24:listening:02",
-            "contentHash": "08c75de082184a9274a02360b83053bf572113659872a6f408d54d269e7070f7",
+            "contentHash": "35f64a65ce3c59c65db37ff0022a65300ee575d6196fe4ebfe833d8453632ef6",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -14305,7 +14305,7 @@
           {
             "objectiveId": "KP24:objective:reading/genre/literary_text:R",
             "taskId": "KP24:reading:01",
-            "taskHash": "d8234ee1e4d3d5db3a5327f50e7dfac5d8a5b001f379c9a78dc54a317c845034",
+            "taskHash": "d0d2df734ac20f1e2d60538544f7c9166babc065cc9a5e9345bcc088c85996a1",
             "materialIds": [
               "KP24:reading:01/practice/material",
               "KP24:reading:01/assessment/material"
@@ -14345,7 +14345,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP24",
             "taskId": "KP24:reading:01",
-            "contentHash": "d8234ee1e4d3d5db3a5327f50e7dfac5d8a5b001f379c9a78dc54a317c845034",
+            "contentHash": "d0d2df734ac20f1e2d60538544f7c9166babc065cc9a5e9345bcc088c85996a1",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -14372,7 +14372,7 @@
           {
             "objectiveId": "KP19:objective:reading/genre/report_proposal_official:R",
             "taskId": "KP19:reading:02",
-            "taskHash": "250beab2f105c89dcd7611ccf1200a58366d219f1b06e7563db48e31fe67019f",
+            "taskHash": "90d672ba132e8e0d2a434395d313784a578ef37f65a42decf6ae2185a7554166",
             "materialIds": [
               "KP19:reading:02/practice/material",
               "KP19:reading:02/assessment/material"
@@ -14391,7 +14391,7 @@
           {
             "objectiveId": "KP22:objective:reading/genre/report_proposal_official:R",
             "taskId": "KP22:reading:01",
-            "taskHash": "4fb86d0915861b3e9fa38a85821ab8a52f684c16522c6f4ffc9dc37e77e2b7bf",
+            "taskHash": "f31cac95b3bfcd4751eb2baf44431693f5c16d48fec520fd9de933d4b696454e",
             "materialIds": [
               "KP22:reading:01/practice/material",
               "KP22:reading:01/assessment/material"
@@ -14443,14 +14443,14 @@
             "route": "/learning-phase/task",
             "phaseId": "KP19",
             "taskId": "KP19:reading:02",
-            "contentHash": "250beab2f105c89dcd7611ccf1200a58366d219f1b06e7563db48e31fe67019f",
+            "contentHash": "90d672ba132e8e0d2a434395d313784a578ef37f65a42decf6ae2185a7554166",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP22",
             "taskId": "KP22:reading:01",
-            "contentHash": "4fb86d0915861b3e9fa38a85821ab8a52f684c16522c6f4ffc9dc37e77e2b7bf",
+            "contentHash": "f31cac95b3bfcd4751eb2baf44431693f5c16d48fec520fd9de933d4b696454e",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -14477,7 +14477,7 @@
           {
             "objectiveId": "KP20:objective:reading/genre/news_article_report:R",
             "taskId": "KP20:reading:01",
-            "taskHash": "5a96cee968002e29aa46ee8cce0987f79f5b3c036a1fe9f26cc2e07133a2d72d",
+            "taskHash": "ebe49287c5796707e8cc917b00df3f628e108c68187761633ecc9ef93773ef49",
             "materialIds": [
               "KP20:reading:01/practice/material",
               "KP20:reading:01/assessment/material"
@@ -14498,7 +14498,7 @@
           {
             "objectiveId": "KP23:objective:reading/genre/news_article_report:R",
             "taskId": "KP23:reading:01",
-            "taskHash": "fb1067147fec4d1726aad2bfc529e88ed9f636667f1999510fcb3e34f9363d91",
+            "taskHash": "d2d5b61be510da9355c5f3a7fc45e55c7e5d98443f87c7ed9632578148a76560",
             "materialIds": [
               "KP23:reading:01/practice/material",
               "KP23:reading:01/assessment/material"
@@ -14552,14 +14552,14 @@
             "route": "/learning-phase/task",
             "phaseId": "KP20",
             "taskId": "KP20:reading:01",
-            "contentHash": "5a96cee968002e29aa46ee8cce0987f79f5b3c036a1fe9f26cc2e07133a2d72d",
+            "contentHash": "ebe49287c5796707e8cc917b00df3f628e108c68187761633ecc9ef93773ef49",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP23",
             "taskId": "KP23:reading:01",
-            "contentHash": "fb1067147fec4d1726aad2bfc529e88ed9f636667f1999510fcb3e34f9363d91",
+            "contentHash": "d2d5b61be510da9355c5f3a7fc45e55c7e5d98443f87c7ed9632578148a76560",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -14586,7 +14586,7 @@
           {
             "objectiveId": "KP21:objective:reading/genre/contract_terms_legal_text:R",
             "taskId": "KP21:reading:01",
-            "taskHash": "75abc2f14f22f88a66e68f2b950a05c6ee07ffd84e49ae9e57ca504a3a6d1858",
+            "taskHash": "2e3f9ac0b9617a00bd83f61a21e6d58f32f5c36b34315ad6b5585e08ea2b4047",
             "materialIds": [
               "KP21:reading:01/practice/material",
               "KP21:reading:01/assessment/material"
@@ -14607,7 +14607,7 @@
           {
             "objectiveId": "KP22:objective:reading/genre/contract_terms_legal_text:R",
             "taskId": "KP22:reading:01",
-            "taskHash": "4fb86d0915861b3e9fa38a85821ab8a52f684c16522c6f4ffc9dc37e77e2b7bf",
+            "taskHash": "f31cac95b3bfcd4751eb2baf44431693f5c16d48fec520fd9de933d4b696454e",
             "materialIds": [
               "KP22:reading:01/practice/material",
               "KP22:reading:01/assessment/material"
@@ -14661,14 +14661,14 @@
             "route": "/learning-phase/task",
             "phaseId": "KP21",
             "taskId": "KP21:reading:01",
-            "contentHash": "75abc2f14f22f88a66e68f2b950a05c6ee07ffd84e49ae9e57ca504a3a6d1858",
+            "contentHash": "2e3f9ac0b9617a00bd83f61a21e6d58f32f5c36b34315ad6b5585e08ea2b4047",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP22",
             "taskId": "KP22:reading:01",
-            "contentHash": "4fb86d0915861b3e9fa38a85821ab8a52f684c16522c6f4ffc9dc37e77e2b7bf",
+            "contentHash": "f31cac95b3bfcd4751eb2baf44431693f5c16d48fec520fd9de933d4b696454e",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -16671,7 +16671,7 @@
           {
             "objectiveId": "KP25:objective:reading/genre/academic_specialised_text:R",
             "taskId": "KP25:reading:02",
-            "taskHash": "8b9ea5b9cd2a0d56bc32b403514ff01c5b4404ce66f8387a8a976036129cf720",
+            "taskHash": "079ca517134f820aed0ce04b4be4d02f327461b3ac89d9bcd4b0dbc31058f759",
             "materialIds": [
               "KP25:reading:02/practice/material",
               "KP25:reading:02/assessment/material"
@@ -16690,7 +16690,7 @@
           {
             "objectiveId": "KP29:objective:reading/genre/academic_specialised_text:R",
             "taskId": "KP29:reading:02",
-            "taskHash": "d7a3e703dfaddb654ce9c2d77448cb27749e6da050107223a92d2e48f7dfd6de",
+            "taskHash": "e51229959c5e111591210de16b716aa32ab993deeaffe4b7e2a12df8e88eb351",
             "materialIds": [
               "KP29:reading:02/practice/material",
               "KP29:reading:02/assessment/material"
@@ -16738,14 +16738,14 @@
             "route": "/learning-phase/task",
             "phaseId": "KP25",
             "taskId": "KP25:reading:02",
-            "contentHash": "8b9ea5b9cd2a0d56bc32b403514ff01c5b4404ce66f8387a8a976036129cf720",
+            "contentHash": "079ca517134f820aed0ce04b4be4d02f327461b3ac89d9bcd4b0dbc31058f759",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP29",
             "taskId": "KP29:reading:02",
-            "contentHash": "d7a3e703dfaddb654ce9c2d77448cb27749e6da050107223a92d2e48f7dfd6de",
+            "contentHash": "e51229959c5e111591210de16b716aa32ab993deeaffe4b7e2a12df8e88eb351",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -16772,7 +16772,7 @@
           {
             "objectiveId": "KP26:objective:reading/genre/literary_text:R",
             "taskId": "KP26:reading:01",
-            "taskHash": "4234a80b32c5e00c9798917cd3159de1c874322d3b9a8156515d904bd5cbc050",
+            "taskHash": "1496fb30cf2a5f96fe7d42598790b53b5356f48c51175c4721d387cf0e167524",
             "materialIds": [
               "KP26:reading:01/practice/material",
               "KP26:reading:01/assessment/material"
@@ -16791,7 +16791,7 @@
           {
             "objectiveId": "KP28:objective:reading/genre/literary_text:R",
             "taskId": "KP28:reading:02",
-            "taskHash": "1bd33bf5e63e5c9d4e438ad4b9ccecd5fad0efb89598e10d33fe19a62303cf46",
+            "taskHash": "57c95a1cdeb818a7f311e261487c631a6605a1377d9f23b7065082f738ec2098",
             "materialIds": [
               "KP28:reading:02/practice/material",
               "KP28:reading:02/assessment/material"
@@ -16810,7 +16810,7 @@
           {
             "objectiveId": "KP29:objective:reading/genre/literary_text:R",
             "taskId": "KP29:reading:01",
-            "taskHash": "69263d3ee6e29e775b7b9dd89a668a3a774b0d8eb37e80ae2ed5cf64654ead90",
+            "taskHash": "5b7401149a1754acb156a055db1f1c29582ce17952f4a2ed232381f559a82fe9",
             "materialIds": [
               "KP29:reading:01/practice/material",
               "KP29:reading:01/assessment/material"
@@ -16829,7 +16829,7 @@
           {
             "objectiveId": "KP30:objective:reading/genre/literary_text:R",
             "taskId": "KP30:reading:01",
-            "taskHash": "79b5b9c73ef8611c5ce94a9a4d8345ca2f0bb2948760892203c4208d3f00b92c",
+            "taskHash": "e8462a8bcc6b5f2156bcf45191fc5815950ff8951b06f7564717843d7b077a59",
             "materialIds": [
               "KP30:reading:01/practice/material",
               "KP30:reading:01/assessment/material"
@@ -16899,28 +16899,28 @@
             "route": "/learning-phase/task",
             "phaseId": "KP26",
             "taskId": "KP26:reading:01",
-            "contentHash": "4234a80b32c5e00c9798917cd3159de1c874322d3b9a8156515d904bd5cbc050",
+            "contentHash": "1496fb30cf2a5f96fe7d42598790b53b5356f48c51175c4721d387cf0e167524",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP28",
             "taskId": "KP28:reading:02",
-            "contentHash": "1bd33bf5e63e5c9d4e438ad4b9ccecd5fad0efb89598e10d33fe19a62303cf46",
+            "contentHash": "57c95a1cdeb818a7f311e261487c631a6605a1377d9f23b7065082f738ec2098",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP29",
             "taskId": "KP29:reading:01",
-            "contentHash": "69263d3ee6e29e775b7b9dd89a668a3a774b0d8eb37e80ae2ed5cf64654ead90",
+            "contentHash": "5b7401149a1754acb156a055db1f1c29582ce17952f4a2ed232381f559a82fe9",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP30",
             "taskId": "KP30:reading:01",
-            "contentHash": "79b5b9c73ef8611c5ce94a9a4d8345ca2f0bb2948760892203c4208d3f00b92c",
+            "contentHash": "e8462a8bcc6b5f2156bcf45191fc5815950ff8951b06f7564717843d7b077a59",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -16947,7 +16947,7 @@
           {
             "objectiveId": "KP27:objective:listening/genre/lecture_speech_monologue:R",
             "taskId": "KP27:listening:02",
-            "taskHash": "417b067fa39df5c85328aa00850d11844d95a71f69fb9a965a3ead81cd5ba94c",
+            "taskHash": "9178e323254dbf9eb36cfc7e3cc536ed7780002b03c2f9cdb79e01a97e5dd584",
             "materialIds": [
               "KP27:listening:02/practice/material",
               "KP27:listening:02/assessment/material"
@@ -16965,7 +16965,7 @@
           {
             "objectiveId": "KP30:objective:listening/genre/lecture_speech_monologue:R",
             "taskId": "KP30:listening:02",
-            "taskHash": "984b253c8116b7569f1bcc379a3f571ad7ae617ef4305180bd2cce095789165f",
+            "taskHash": "246fabd6662aefdf2d77aa2d5942e114eda50ee7bccc8694e55bc6f3e692e361",
             "materialIds": [
               "KP30:listening:02/practice/material",
               "KP30:listening:02/assessment/material"
@@ -17010,14 +17010,14 @@
             "route": "/learning-phase/task",
             "phaseId": "KP27",
             "taskId": "KP27:listening:02",
-            "contentHash": "417b067fa39df5c85328aa00850d11844d95a71f69fb9a965a3ead81cd5ba94c",
+            "contentHash": "9178e323254dbf9eb36cfc7e3cc536ed7780002b03c2f9cdb79e01a97e5dd584",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP30",
             "taskId": "KP30:listening:02",
-            "contentHash": "984b253c8116b7569f1bcc379a3f571ad7ae617ef4305180bd2cce095789165f",
+            "contentHash": "246fabd6662aefdf2d77aa2d5942e114eda50ee7bccc8694e55bc6f3e692e361",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -17044,7 +17044,7 @@
           {
             "objectiveId": "KP26:objective:reading/genre/news_article_report:R",
             "taskId": "KP26:reading:02",
-            "taskHash": "31e28a662aed5a98ccf8b297e7e02be1af203e4c8801272a3fd359323b335ef8",
+            "taskHash": "c7f087f9664c9747cd82cc5dd9efdedd74d190893669376cbac33b1c91ce3201",
             "materialIds": [
               "KP26:reading:02/practice/material",
               "KP26:reading:02/assessment/material"
@@ -17062,7 +17062,7 @@
           {
             "objectiveId": "KP28:objective:reading/genre/news_article_report:R",
             "taskId": "KP28:reading:01",
-            "taskHash": "2537808c316e87a25fdb25e342673b046e8f452cffb77365110b4a8c88d917d3",
+            "taskHash": "d57617ab71c30877e2c391fd44969f87c8939f644837ef3a80069a1585696db8",
             "materialIds": [
               "KP28:reading:01/practice/material",
               "KP28:reading:01/assessment/material"
@@ -17109,14 +17109,14 @@
             "route": "/learning-phase/task",
             "phaseId": "KP26",
             "taskId": "KP26:reading:02",
-            "contentHash": "31e28a662aed5a98ccf8b297e7e02be1af203e4c8801272a3fd359323b335ef8",
+            "contentHash": "c7f087f9664c9747cd82cc5dd9efdedd74d190893669376cbac33b1c91ce3201",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP28",
             "taskId": "KP28:reading:01",
-            "contentHash": "2537808c316e87a25fdb25e342673b046e8f452cffb77365110b4a8c88d917d3",
+            "contentHash": "d57617ab71c30877e2c391fd44969f87c8939f644837ef3a80069a1585696db8",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -17143,7 +17143,7 @@
           {
             "objectiveId": "KP25:objective:reading/genre/contract_terms_legal_text:R",
             "taskId": "KP25:reading:01",
-            "taskHash": "042da449cdb493da423f2ffa1736cebfb138f5341bb46cbf889aadba131f29c2",
+            "taskHash": "9efb9c4e60556f92cc2e51da9539c298c326bbb06a805f516c5807ddfb3da7e9",
             "materialIds": [
               "KP25:reading:01/practice/material",
               "KP25:reading:01/assessment/material"
@@ -17163,7 +17163,7 @@
           {
             "objectiveId": "KP30:objective:reading/genre/contract_terms_legal_text:R",
             "taskId": "KP30:reading:02",
-            "taskHash": "2c2886bb2721bc2f45964b0f19c0d430176c03934f3ffd2240c818d78e1b8803",
+            "taskHash": "dddd0fe2c39a37ed87d80cd6b09cf69f6db400ddbc952fc1b2324fccd6228d33",
             "materialIds": [
               "KP30:reading:02/practice/material",
               "KP30:reading:02/assessment/material"
@@ -17214,14 +17214,14 @@
             "route": "/learning-phase/task",
             "phaseId": "KP25",
             "taskId": "KP25:reading:01",
-            "contentHash": "042da449cdb493da423f2ffa1736cebfb138f5341bb46cbf889aadba131f29c2",
+            "contentHash": "9efb9c4e60556f92cc2e51da9539c298c326bbb06a805f516c5807ddfb3da7e9",
             "kind": "published_route_contract_not_device_result"
           },
           {
             "route": "/learning-phase/task",
             "phaseId": "KP30",
             "taskId": "KP30:reading:02",
-            "contentHash": "2c2886bb2721bc2f45964b0f19c0d430176c03934f3ffd2240c818d78e1b8803",
+            "contentHash": "dddd0fe2c39a37ed87d80cd6b09cf69f6db400ddbc952fc1b2324fccd6228d33",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -17248,7 +17248,7 @@
           {
             "objectiveId": "KP27:objective:reading/genre/essay_opinion_argumentative:R",
             "taskId": "KP27:reading:01",
-            "taskHash": "68fb89bb8437ba55a81c31bc16579c7a56ce0dc60c46001a5cd27e55242dd7c2",
+            "taskHash": "2aa5428796d8cc6ee8e4d46ce336bab0217134a4b403066b8e00ebb7c3d4f145",
             "materialIds": [
               "KP27:reading:01/practice/material",
               "KP27:reading:01/assessment/material"
@@ -17286,7 +17286,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP27",
             "taskId": "KP27:reading:01",
-            "contentHash": "68fb89bb8437ba55a81c31bc16579c7a56ce0dc60c46001a5cd27e55242dd7c2",
+            "contentHash": "2aa5428796d8cc6ee8e4d46ce336bab0217134a4b403066b8e00ebb7c3d4f145",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -18626,7 +18626,7 @@
           {
             "objectiveId": "KP30:objective:register/hage_familiar:R",
             "taskId": "KP30:listening:01",
-            "taskHash": "11a2453b18c3894a894ff3f088abb2fa32b5ecc5d076b118abefea4d1a04bfaf",
+            "taskHash": "d6e34e9b86c65d21e985eddc2b871785923cd0f29241e4932a2d73f6916194c6",
             "materialIds": [
               "KP30:listening:01/practice/material",
               "KP30:listening:01/assessment/material"
@@ -18666,7 +18666,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP30",
             "taskId": "KP30:listening:01",
-            "contentHash": "11a2453b18c3894a894ff3f088abb2fa32b5ecc5d076b118abefea4d1a04bfaf",
+            "contentHash": "d6e34e9b86c65d21e985eddc2b871785923cd0f29241e4932a2d73f6916194c6",
             "kind": "published_route_contract_not_device_result"
           }
         ],
@@ -18693,7 +18693,7 @@
           {
             "objectiveId": "KP30:objective:register/hao_semiformal:R",
             "taskId": "KP30:listening:01",
-            "taskHash": "11a2453b18c3894a894ff3f088abb2fa32b5ecc5d076b118abefea4d1a04bfaf",
+            "taskHash": "d6e34e9b86c65d21e985eddc2b871785923cd0f29241e4932a2d73f6916194c6",
             "materialIds": [
               "KP30:listening:01/practice/material",
               "KP30:listening:01/assessment/material"
@@ -18733,7 +18733,7 @@
             "route": "/learning-phase/task",
             "phaseId": "KP30",
             "taskId": "KP30:listening:01",
-            "contentHash": "11a2453b18c3894a894ff3f088abb2fa32b5ecc5d076b118abefea4d1a04bfaf",
+            "contentHash": "d6e34e9b86c65d21e985eddc2b871785923cd0f29241e4932a2d73f6916194c6",
             "kind": "published_route_contract_not_device_result"
           }
         ],

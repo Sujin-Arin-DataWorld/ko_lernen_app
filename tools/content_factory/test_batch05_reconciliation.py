@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import unittest
 
+import course_content_revisions
 import relevel_ledger
 import validate_promoted_batch as promoted
 import smalltalk_editorial_revisions as editorial
@@ -31,6 +32,7 @@ class Batch05ReconciliationTest(unittest.TestCase):
         drafts = {r["id"]: r for r in promoted._json(ROOT / artifact["draft"])["phrases"]}
         current = {r["id"]: r for r in promoted._json(ROOT / "assets/data/smalltalk.json")["phrases"]}
         revisions = promoted._copy_revisions(root=ROOT, manifest_path=MANIFEST)
+        course_revisions = course_content_revisions.read(ROOT)
         self.assertEqual(5, len(self.receipt["rows"]))
         for item in self.receipt["rows"]:
             ident = item["id"]
@@ -42,11 +44,14 @@ class Batch05ReconciliationTest(unittest.TestCase):
                 if entry:
                     self.assertEqual(entry["afterSha256"], promoted._fingerprint(live))
                 self.assertEqual(item["actualAfterSha256"], promoted._fingerprint(historical))
+                # Like validate(): a later recorded course-content copy edit is
+                # reversed before the frozen promotion copy revision is checked.
+                reviewed = course_content_revisions.predecessor("smalltalk", live, course_revisions)
                 self.assertTrue(promoted._require_reviewed_copy_revision(
-                    kind="smalltalk", ident=ident, draft=draft, live=live,
+                    kind="smalltalk", ident=ident, draft=draft, live=reviewed,
                     revisions=revisions, batch_revisions={},
                 ))
-                changed = copy.deepcopy(live)
+                changed = copy.deepcopy(reviewed)
                 changed["followUp"]["en"] = "An unreviewed change to the condition."
                 with self.assertRaises(promoted.PromotedBatchError):
                     promoted._require_reviewed_copy_revision(

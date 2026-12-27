@@ -9,7 +9,7 @@
     { "speaker": "직원", "textKo": "주문하시겠어요?", "voice": "male" }
   ] },
   "L01.U10": { "audio": [
-    { "speaker": "선생님", "textKo": "도서관에서 공부해요.", "voice": "female" }
+    { "speaker": "선생님", "textKo": "다음 시간에는 도서관에서 공부해요.", "voice": "female" }
   ] },
   "L03.U02": { "audio": [
     { "speaker": "선생님", "textKo": "오랜만이에요. 잘 지냈어요?", "voice": "female" }

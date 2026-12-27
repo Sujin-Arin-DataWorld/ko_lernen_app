@@ -1261,7 +1261,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-거든1 문장 만들기",
@@ -1299,9 +1299,9 @@
               "시간이 없어도 지금 연락하세요."
             ],
             "explanation": {
-              "ko": "예: 시간이 나거든 연락해 주세요. 의미가 다른 예: 시간이 없어도 지금 연락하세요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 시간이 나거든 연락해 주세요. Meaning or register error: 시간이 없어도 지금 연락하세요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 시간이 나거든 연락해 주세요. Fehler bei Bedeutung oder Register: 시간이 없어도 지금 연락하세요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 시간이 나거든 연락해 주세요. 뜻이나 말투가 달라진 예: 시간이 없어도 지금 연락하세요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 시간이 나거든 연락해 주세요. Wrong meaning or register: 시간이 없어도 지금 연락하세요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 시간이 나거든 연락해 주세요. Falsch in Bedeutung oder Ton: 시간이 없어도 지금 연락하세요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1327,9 +1327,9 @@
               "자료가 준비되지 않아도 완료라고 알려 주세요."
             ],
             "explanation": {
-              "ko": "예: 자료가 준비되거든 알려 주세요. 의미가 다른 예: 자료가 준비되지 않아도 완료라고 알려 주세요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 자료가 준비되거든 알려 주세요. Meaning or register error: 자료가 준비되지 않아도 완료라고 알려 주세요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 자료가 준비되거든 알려 주세요. Fehler bei Bedeutung oder Register: 자료가 준비되지 않아도 완료라고 알려 주세요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 자료가 준비되거든 알려 주세요. 뜻이나 말투가 달라진 예: 자료가 준비되지 않아도 완료라고 알려 주세요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 자료가 준비되거든 알려 주세요. Wrong meaning or register: 자료가 준비되지 않아도 완료라고 알려 주세요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 자료가 준비되거든 알려 주세요. Falsch in Bedeutung oder Ton: 자료가 준비되지 않아도 완료라고 알려 주세요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1345,7 +1345,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-어야 문장 만들기",
@@ -1383,9 +1383,9 @@
               "예약을 하지 않아야 들어갈 수 있어요."
             ],
             "explanation": {
-              "ko": "예: 예약을 해야 들어갈 수 있어요. 의미가 다른 예: 예약을 하지 않아야 들어갈 수 있어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 예약을 해야 들어갈 수 있어요. Meaning or register error: 예약을 하지 않아야 들어갈 수 있어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 예약을 해야 들어갈 수 있어요. Fehler bei Bedeutung oder Register: 예약을 하지 않아야 들어갈 수 있어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 예약을 해야 들어갈 수 있어요. 뜻이나 말투가 달라진 예: 예약을 하지 않아야 들어갈 수 있어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 예약을 해야 들어갈 수 있어요. Wrong meaning or register: 예약을 하지 않아야 들어갈 수 있어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 예약을 해야 들어갈 수 있어요. Falsch in Bedeutung oder Ton: 예약을 하지 않아야 들어갈 수 있어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1411,9 +1411,9 @@
               "허가를 받지 않아도 자료를 공개할 수 있어요."
             ],
             "explanation": {
-              "ko": "예: 허가를 받아야 자료를 공개할 수 있어요. 의미가 다른 예: 허가를 받지 않아도 자료를 공개할 수 있어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 허가를 받아야 자료를 공개할 수 있어요. Meaning or register error: 허가를 받지 않아도 자료를 공개할 수 있어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 허가를 받아야 자료를 공개할 수 있어요. Fehler bei Bedeutung oder Register: 허가를 받지 않아도 자료를 공개할 수 있어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 허가를 받아야 자료를 공개할 수 있어요. 뜻이나 말투가 달라진 예: 허가를 받지 않아도 자료를 공개할 수 있어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 허가를 받아야 자료를 공개할 수 있어요. Wrong meaning or register: 허가를 받지 않아도 자료를 공개할 수 있어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 허가를 받아야 자료를 공개할 수 있어요. Falsch in Bedeutung oder Ton: 허가를 받지 않아도 자료를 공개할 수 있어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1429,7 +1429,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-어야지1 문장 만들기",
@@ -1467,9 +1467,9 @@
               "서로 믿지 않아야 함께 일할 수 있어요."
             ],
             "explanation": {
-              "ko": "예: 서로 믿어야지 함께 일할 수 있어요. 의미가 다른 예: 서로 믿지 않아야 함께 일할 수 있어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 서로 믿어야지 함께 일할 수 있어요. Meaning or register error: 서로 믿지 않아야 함께 일할 수 있어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 서로 믿어야지 함께 일할 수 있어요. Fehler bei Bedeutung oder Register: 서로 믿지 않아야 함께 일할 수 있어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 서로 믿어야지 함께 일할 수 있어요. 뜻이나 말투가 달라진 예: 서로 믿지 않아야 함께 일할 수 있어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 서로 믿어야지 함께 일할 수 있어요. Wrong meaning or register: 서로 믿지 않아야 함께 일할 수 있어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 서로 믿어야지 함께 일할 수 있어요. Falsch in Bedeutung oder Ton: 서로 믿지 않아야 함께 일할 수 있어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1495,9 +1495,9 @@
               "역할을 정하지 않아야 일을 나눌 수 있어요."
             ],
             "explanation": {
-              "ko": "예: 역할을 정해야지 일을 나눌 수 있어요. 의미가 다른 예: 역할을 정하지 않아야 일을 나눌 수 있어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 역할을 정해야지 일을 나눌 수 있어요. Meaning or register error: 역할을 정하지 않아야 일을 나눌 수 있어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 역할을 정해야지 일을 나눌 수 있어요. Fehler bei Bedeutung oder Register: 역할을 정하지 않아야 일을 나눌 수 있어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 역할을 정해야지 일을 나눌 수 있어요. 뜻이나 말투가 달라진 예: 역할을 정하지 않아야 일을 나눌 수 있어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 역할을 정해야지 일을 나눌 수 있어요. Wrong meaning or register: 역할을 정하지 않아야 일을 나눌 수 있어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 역할을 정해야지 일을 나눌 수 있어요. Falsch in Bedeutung oder Ton: 역할을 정하지 않아야 일을 나눌 수 있어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1513,7 +1513,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-어야겠- 문장 만들기",
@@ -1552,9 +1552,9 @@
               "이번에는 동료가 이미 준비를 끝냈어요."
             ],
             "explanation": {
-              "ko": "예: 이번에는 제가 미리 준비해야겠어요. 의미가 다른 예: 이번에는 동료가 이미 준비를 끝냈어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이번에는 제가 미리 준비해야겠어요. Meaning or register error: 이번에는 동료가 이미 준비를 끝냈어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이번에는 제가 미리 준비해야겠어요. Fehler bei Bedeutung oder Register: 이번에는 동료가 이미 준비를 끝냈어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이번에는 제가 미리 준비해야겠어요. 뜻이나 말투가 달라진 예: 이번에는 동료가 이미 준비를 끝냈어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이번에는 제가 미리 준비해야겠어요. Wrong meaning or register: 이번에는 동료가 이미 준비를 끝냈어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이번에는 제가 미리 준비해야겠어요. Falsch in Bedeutung oder Ton: 이번에는 동료가 이미 준비를 끝냈어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1581,9 +1581,9 @@
               "담당자가 제 일을 대신하기로 했어요."
             ],
             "explanation": {
-              "ko": "예: 제가 먼저 담당자에게 확인해야겠어요. 의미가 다른 예: 담당자가 제 일을 대신하기로 했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 제가 먼저 담당자에게 확인해야겠어요. Meaning or register error: 담당자가 제 일을 대신하기로 했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 제가 먼저 담당자에게 확인해야겠어요. Fehler bei Bedeutung oder Register: 담당자가 제 일을 대신하기로 했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 제가 먼저 담당자에게 확인해야겠어요. 뜻이나 말투가 달라진 예: 담당자가 제 일을 대신하기로 했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 제가 먼저 담당자에게 확인해야겠어요. Wrong meaning or register: 담당자가 제 일을 대신하기로 했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 제가 먼저 담당자에게 확인해야겠어요. Falsch in Bedeutung oder Ton: 담당자가 제 일을 대신하기로 했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1599,7 +1599,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-으려면 문장 만들기",
@@ -1637,9 +1637,9 @@
               "이 공간을 쓰려면 예약하지 않아야 해요."
             ],
             "explanation": {
-              "ko": "예: 이 공간을 쓰려면 먼저 예약해야 해요. 의미가 다른 예: 이 공간을 쓰려면 예약하지 않아야 해요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이 공간을 쓰려면 먼저 예약해야 해요. Meaning or register error: 이 공간을 쓰려면 예약하지 않아야 해요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이 공간을 쓰려면 먼저 예약해야 해요. Fehler bei Bedeutung oder Register: 이 공간을 쓰려면 예약하지 않아야 해요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이 공간을 쓰려면 먼저 예약해야 해요. 뜻이나 말투가 달라진 예: 이 공간을 쓰려면 예약하지 않아야 해요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이 공간을 쓰려면 먼저 예약해야 해요. Wrong meaning or register: 이 공간을 쓰려면 예약하지 않아야 해요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이 공간을 쓰려면 먼저 예약해야 해요. Falsch in Bedeutung oder Ton: 이 공간을 쓰려면 예약하지 않아야 해요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1666,9 +1666,9 @@
               "함께 발표하려면 역할을 나누면 안 돼요."
             ],
             "explanation": {
-              "ko": "예: 함께 발표하려면 역할을 나누어야 해요. 의미가 다른 예: 함께 발표하려면 역할을 나누면 안 돼요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 함께 발표하려면 역할을 나누어야 해요. Meaning or register error: 함께 발표하려면 역할을 나누면 안 돼요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 함께 발표하려면 역할을 나누어야 해요. Fehler bei Bedeutung oder Register: 함께 발표하려면 역할을 나누면 안 돼요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 함께 발표하려면 역할을 나누어야 해요. 뜻이나 말투가 달라진 예: 함께 발표하려면 역할을 나누면 안 돼요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 함께 발표하려면 역할을 나누어야 해요. Wrong meaning or register: 함께 발표하려면 역할을 나누면 안 돼요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 함께 발표하려면 역할을 나누어야 해요. Falsch in Bedeutung oder Ton: 함께 발표하려면 역할을 나누면 안 돼요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1684,7 +1684,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-도록 문장 만들기",
@@ -1723,9 +1723,9 @@
               "시간을 바꾸어서 모두 참석한 것이 확정됐어요."
             ],
             "explanation": {
-              "ko": "예: 모두 참여할 수 있도록 시간을 바꾸었어요. 의미가 다른 예: 시간을 바꾸어서 모두 참석한 것이 확정됐어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 모두 참여할 수 있도록 시간을 바꾸었어요. Meaning or register error: 시간을 바꾸어서 모두 참석한 것이 확정됐어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 모두 참여할 수 있도록 시간을 바꾸었어요. Fehler bei Bedeutung oder Register: 시간을 바꾸어서 모두 참석한 것이 확정됐어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 모두 참여할 수 있도록 시간을 바꾸었어요. 뜻이나 말투가 달라진 예: 시간을 바꾸어서 모두 참석한 것이 확정됐어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 모두 참여할 수 있도록 시간을 바꾸었어요. Wrong meaning or register: 시간을 바꾸어서 모두 참석한 것이 확정됐어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 모두 참여할 수 있도록 시간을 바꾸었어요. Falsch in Bedeutung oder Ton: 시간을 바꾸어서 모두 참석한 것이 확정됐어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1751,9 +1751,9 @@
               "문을 닫아서 모두 이해한 것이 확정됐어요."
             ],
             "explanation": {
-              "ko": "예: 잘 들리도록 문을 닫았어요. 의미가 다른 예: 문을 닫아서 모두 이해한 것이 확정됐어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 잘 들리도록 문을 닫았어요. Meaning or register error: 문을 닫아서 모두 이해한 것이 확정됐어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 잘 들리도록 문을 닫았어요. Fehler bei Bedeutung oder Register: 문을 닫아서 모두 이해한 것이 확정됐어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 잘 들리도록 문을 닫았어요. 뜻이나 말투가 달라진 예: 문을 닫아서 모두 이해한 것이 확정됐어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 잘 들리도록 문을 닫았어요. Wrong meaning or register: 문을 닫아서 모두 이해한 것이 확정됐어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 잘 들리도록 문을 닫았어요. Falsch in Bedeutung oder Ton: 문을 닫아서 모두 이해한 것이 확정됐어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1769,7 +1769,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-기 위해 문장 만들기",
@@ -1807,9 +1807,9 @@
               "사진을 찍어서 공개 허가를 받았어요."
             ],
             "explanation": {
-              "ko": "예: 기록을 남기기 위해 사진을 찍었어요. 의미가 다른 예: 사진을 찍어서 공개 허가를 받았어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 기록을 남기기 위해 사진을 찍었어요. Meaning or register error: 사진을 찍어서 공개 허가를 받았어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 기록을 남기기 위해 사진을 찍었어요. Fehler bei Bedeutung oder Register: 사진을 찍어서 공개 허가를 받았어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 기록을 남기기 위해 사진을 찍었어요. 뜻이나 말투가 달라진 예: 사진을 찍어서 공개 허가를 받았어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 기록을 남기기 위해 사진을 찍었어요. Wrong meaning or register: 사진을 찍어서 공개 허가를 받았어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 기록을 남기기 위해 사진을 찍었어요. Falsch in Bedeutung oder Ton: 사진을 찍어서 공개 허가를 받았어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1835,9 +1835,9 @@
               "안내문을 써서 혼란이 완전히 사라졌어요."
             ],
             "explanation": {
-              "ko": "예: 혼란을 줄이기 위해 안내문을 썼어요. 의미가 다른 예: 안내문을 써서 혼란이 완전히 사라졌어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 혼란을 줄이기 위해 안내문을 썼어요. Meaning or register error: 안내문을 써서 혼란이 완전히 사라졌어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 혼란을 줄이기 위해 안내문을 썼어요. Fehler bei Bedeutung oder Register: 안내문을 써서 혼란이 완전히 사라졌어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 혼란을 줄이기 위해 안내문을 썼어요. 뜻이나 말투가 달라진 예: 안내문을 써서 혼란이 완전히 사라졌어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 혼란을 줄이기 위해 안내문을 썼어요. Wrong meaning or register: 안내문을 써서 혼란이 완전히 사라졌어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 혼란을 줄이기 위해 안내문을 썼어요. Falsch in Bedeutung oder Ton: 안내문을 써서 혼란이 완전히 사라졌어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1853,7 +1853,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-게 하다 문장 만들기",
@@ -1891,9 +1891,9 @@
               "교사는 학생들 대신 주제를 모두 정했어요."
             ],
             "explanation": {
-              "ko": "예: 교사는 학생들이 주제를 직접 고르게 했어요. 의미가 다른 예: 교사는 학생들 대신 주제를 모두 정했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 교사는 학생들이 주제를 직접 고르게 했어요. Meaning or register error: 교사는 학생들 대신 주제를 모두 정했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 교사는 학생들이 주제를 직접 고르게 했어요. Fehler bei Bedeutung oder Register: 교사는 학생들 대신 주제를 모두 정했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 교사는 학생들이 주제를 직접 고르게 했어요. 뜻이나 말투가 달라진 예: 교사는 학생들 대신 주제를 모두 정했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 교사는 학생들이 주제를 직접 고르게 했어요. Wrong meaning or register: 교사는 학생들 대신 주제를 모두 정했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 교사는 학생들이 주제를 직접 고르게 했어요. Falsch in Bedeutung oder Ton: 교사는 학생들 대신 주제를 모두 정했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1919,9 +1919,9 @@
               "담당자는 참가자들이 질문하지 못하게 했어요."
             ],
             "explanation": {
-              "ko": "예: 담당자는 참가자들이 먼저 질문하게 했어요. 의미가 다른 예: 담당자는 참가자들이 질문하지 못하게 했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 담당자는 참가자들이 먼저 질문하게 했어요. Meaning or register error: 담당자는 참가자들이 질문하지 못하게 했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 담당자는 참가자들이 먼저 질문하게 했어요. Fehler bei Bedeutung oder Register: 담당자는 참가자들이 질문하지 못하게 했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 담당자는 참가자들이 먼저 질문하게 했어요. 뜻이나 말투가 달라진 예: 담당자는 참가자들이 질문하지 못하게 했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 담당자는 참가자들이 먼저 질문하게 했어요. Wrong meaning or register: 담당자는 참가자들이 질문하지 못하게 했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 담당자는 참가자들이 먼저 질문하게 했어요. Falsch in Bedeutung oder Ton: 담당자는 참가자들이 질문하지 못하게 했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1937,7 +1937,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-어 드리다 문장 만들기",
@@ -1976,9 +1976,9 @@
               "선생님이 저에게 자료를 보내 주셨어요."
             ],
             "explanation": {
-              "ko": "예: 제가 선생님께 자료를 보내 드렸어요. 의미가 다른 예: 선생님이 저에게 자료를 보내 주셨어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 제가 선생님께 자료를 보내 드렸어요. Meaning or register error: 선생님이 저에게 자료를 보내 주셨어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 제가 선생님께 자료를 보내 드렸어요. Fehler bei Bedeutung oder Register: 선생님이 저에게 자료를 보내 주셨어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 제가 선생님께 자료를 보내 드렸어요. 뜻이나 말투가 달라진 예: 선생님이 저에게 자료를 보내 주셨어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 제가 선생님께 자료를 보내 드렸어요. Wrong meaning or register: 선생님이 저에게 자료를 보내 주셨어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 제가 선생님께 자료를 보내 드렸어요. Falsch in Bedeutung oder Ton: 선생님이 저에게 자료를 보내 주셨어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2005,9 +2005,9 @@
               "담당자가 저에게 일정을 알려 주셨어요."
             ],
             "explanation": {
-              "ko": "예: 제가 담당자께 일정을 알려 드렸어요. 의미가 다른 예: 담당자가 저에게 일정을 알려 주셨어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 제가 담당자께 일정을 알려 드렸어요. Meaning or register error: 담당자가 저에게 일정을 알려 주셨어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 제가 담당자께 일정을 알려 드렸어요. Fehler bei Bedeutung oder Register: 담당자가 저에게 일정을 알려 주셨어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 제가 담당자께 일정을 알려 드렸어요. 뜻이나 말투가 달라진 예: 담당자가 저에게 일정을 알려 주셨어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 제가 담당자께 일정을 알려 드렸어요. Wrong meaning or register: 담당자가 저에게 일정을 알려 주셨어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 제가 담당자께 일정을 알려 드렸어요. Falsch in Bedeutung oder Ton: 담당자가 저에게 일정을 알려 주셨어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2023,7 +2023,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-으면 안 되다 문장 만들기",
@@ -2061,9 +2061,9 @@
               "허가 없이 사진을 공개해도 돼요."
             ],
             "explanation": {
-              "ko": "예: 허가 없이 사진을 공개하면 안 돼요. 의미가 다른 예: 허가 없이 사진을 공개해도 돼요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 허가 없이 사진을 공개하면 안 돼요. Meaning or register error: 허가 없이 사진을 공개해도 돼요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 허가 없이 사진을 공개하면 안 돼요. Fehler bei Bedeutung oder Register: 허가 없이 사진을 공개해도 돼요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 허가 없이 사진을 공개하면 안 돼요. 뜻이나 말투가 달라진 예: 허가 없이 사진을 공개해도 돼요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 허가 없이 사진을 공개하면 안 돼요. Wrong meaning or register: 허가 없이 사진을 공개해도 돼요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 허가 없이 사진을 공개하면 안 돼요. Falsch in Bedeutung oder Ton: 허가 없이 사진을 공개해도 돼요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2089,9 +2089,9 @@
               "여기에 물건을 놓아야 해요."
             ],
             "explanation": {
-              "ko": "예: 여기에 물건을 놓으면 안 돼요. 의미가 다른 예: 여기에 물건을 놓아야 해요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 여기에 물건을 놓으면 안 돼요. Meaning or register error: 여기에 물건을 놓아야 해요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 여기에 물건을 놓으면 안 돼요. Fehler bei Bedeutung oder Register: 여기에 물건을 놓아야 해요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 여기에 물건을 놓으면 안 돼요. 뜻이나 말투가 달라진 예: 여기에 물건을 놓아야 해요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 여기에 물건을 놓으면 안 돼요. Wrong meaning or register: 여기에 물건을 놓아야 해요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 여기에 물건을 놓으면 안 돼요. Falsch in Bedeutung oder Ton: 여기에 물건을 놓아야 해요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2107,7 +2107,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-으면 좋겠다 문장 만들기",
@@ -2145,9 +2145,9 @@
               "모두 함께하기로 확정했어요."
             ],
             "explanation": {
-              "ko": "예: 모두 함께할 수 있으면 좋겠어요. 의미가 다른 예: 모두 함께하기로 확정했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 모두 함께할 수 있으면 좋겠어요. Meaning or register error: 모두 함께하기로 확정했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 모두 함께할 수 있으면 좋겠어요. Fehler bei Bedeutung oder Register: 모두 함께하기로 확정했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 모두 함께할 수 있으면 좋겠어요. 뜻이나 말투가 달라진 예: 모두 함께하기로 확정했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 모두 함께할 수 있으면 좋겠어요. Wrong meaning or register: 모두 함께하기로 확정했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 모두 함께할 수 있으면 좋겠어요. Falsch in Bedeutung oder Ton: 모두 함께하기로 확정했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2173,9 +2173,9 @@
               "상대가 이번 주에 답하기로 약속했어요."
             ],
             "explanation": {
-              "ko": "예: 이번 주에 답을 받을 수 있으면 좋겠어요. 의미가 다른 예: 상대가 이번 주에 답하기로 약속했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이번 주에 답을 받을 수 있으면 좋겠어요. Meaning or register error: 상대가 이번 주에 답하기로 약속했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이번 주에 답을 받을 수 있으면 좋겠어요. Fehler bei Bedeutung oder Register: 상대가 이번 주에 답하기로 약속했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이번 주에 답을 받을 수 있으면 좋겠어요. 뜻이나 말투가 달라진 예: 상대가 이번 주에 답하기로 약속했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이번 주에 답을 받을 수 있으면 좋겠어요. Wrong meaning or register: 상대가 이번 주에 답하기로 약속했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이번 주에 답을 받을 수 있으면 좋겠어요. Falsch in Bedeutung oder Ton: 상대가 이번 주에 답하기로 약속했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2191,7 +2191,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-을 테니 문장 만들기",
@@ -2229,9 +2229,9 @@
               "상대가 확인할 테니 제가 기다릴게요."
             ],
             "explanation": {
-              "ko": "예: 제가 확인할 테니 잠시 기다려 주세요. 의미가 다른 예: 상대가 확인할 테니 제가 기다릴게요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 제가 확인할 테니 잠시 기다려 주세요. Meaning or register error: 상대가 확인할 테니 제가 기다릴게요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 제가 확인할 테니 잠시 기다려 주세요. Fehler bei Bedeutung oder Register: 상대가 확인할 테니 제가 기다릴게요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 제가 확인할 테니 잠시 기다려 주세요. 뜻이나 말투가 달라진 예: 상대가 확인할 테니 제가 기다릴게요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 제가 확인할 테니 잠시 기다려 주세요. Wrong meaning or register: 상대가 확인할 테니 제가 기다릴게요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 제가 확인할 테니 잠시 기다려 주세요. Falsch in Bedeutung oder Ton: 상대가 확인할 테니 제가 기다릴게요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2257,9 +2257,9 @@
               "제가 정리를 이미 다 끝냈어요."
             ],
             "explanation": {
-              "ko": "예: 제가 정리할 테니 번호를 알려 주세요. 의미가 다른 예: 제가 정리를 이미 다 끝냈어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 제가 정리할 테니 번호를 알려 주세요. Meaning or register error: 제가 정리를 이미 다 끝냈어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 제가 정리할 테니 번호를 알려 주세요. Fehler bei Bedeutung oder Register: 제가 정리를 이미 다 끝냈어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 제가 정리할 테니 번호를 알려 주세요. 뜻이나 말투가 달라진 예: 제가 정리를 이미 다 끝냈어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 제가 정리할 테니 번호를 알려 주세요. Wrong meaning or register: 제가 정리를 이미 다 끝냈어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 제가 정리할 테니 번호를 알려 주세요. Falsch in Bedeutung oder Ton: 제가 정리를 이미 다 끝냈어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2275,7 +2275,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "만 아니면 문장 만들기",
@@ -2313,9 +2313,9 @@
               "비가 와야만 밖에서 할 수 있어요."
             ],
             "explanation": {
-              "ko": "예: 비만 아니면 밖에서 할 수 있어요. 의미가 다른 예: 비가 와야만 밖에서 할 수 있어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 비만 아니면 밖에서 할 수 있어요. Meaning or register error: 비가 와야만 밖에서 할 수 있어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 비만 아니면 밖에서 할 수 있어요. Fehler bei Bedeutung oder Register: 비가 와야만 밖에서 할 수 있어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 비만 아니면 밖에서 할 수 있어요. 뜻이나 말투가 달라진 예: 비가 와야만 밖에서 할 수 있어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 비만 아니면 밖에서 할 수 있어요. Wrong meaning or register: 비가 와야만 밖에서 할 수 있어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 비만 아니면 밖에서 할 수 있어요. Falsch in Bedeutung oder Ton: 비가 와야만 밖에서 할 수 있어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2341,9 +2341,9 @@
               "월요일에만 시간을 낼 수 있어요."
             ],
             "explanation": {
-              "ko": "예: 월요일만 아니면 시간을 낼 수 있어요. 의미가 다른 예: 월요일에만 시간을 낼 수 있어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 월요일만 아니면 시간을 낼 수 있어요. Meaning or register error: 월요일에만 시간을 낼 수 있어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 월요일만 아니면 시간을 낼 수 있어요. Fehler bei Bedeutung oder Register: 월요일에만 시간을 낼 수 있어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 월요일만 아니면 시간을 낼 수 있어요. 뜻이나 말투가 달라진 예: 월요일에만 시간을 낼 수 있어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 월요일만 아니면 시간을 낼 수 있어요. Wrong meaning or register: 월요일에만 시간을 낼 수 있어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 월요일만 아니면 시간을 낼 수 있어요. Falsch in Bedeutung oder Ton: 월요일에만 시간을 낼 수 있어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2357,7 +2357,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "협의에서 조건과 약속 구분",
@@ -2374,7 +2374,7 @@
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "audio",
-        "sourceKo": "공동 발표를 준비하는 동등한 동료입니다.\n가: 지민 씨, 월요일까지 자료를 선생님께 보내 드릴 수 있어요? 장소가 바뀌었다는 안내가 늦어서 제가 당황했어요. 교통편도 다시 확인해야 해요.\n나: 월요일에는 다른 업무가 있어서 전체 검토는 어려워요. 화요일이라면 20분 동안 제목과 번호를 확인해 드릴 수 있어요. 선생님께 자료를 보내는 일은 맡아 주실래요?\n가: 네, 제가 선생님께 보내 드릴게요. 전체 검토는 담당자에게 따로 요청하겠어요.\n나: 담당자 허가를 받아야 자료를 공개할 수 있어요. 허가 없이 사진을 올리면 안 돼요. 모두 함께할 수 있으면 좋겠지만 참석은 아직 확인 전이에요.\n가: 알겠어요. 제가 장소를 확인할 테니 잠시 기다려 주세요.",
+        "sourceKo": "두 사람은 같이 발표를 준비하는 동료예요.\n가: 지민 씨, 월요일까지 자료를 선생님께 보내 드릴 수 있어요? 장소가 바뀌었다는 안내가 늦어서 제가 당황했어요. 교통편도 다시 확인해야 해요.\n나: 월요일에는 다른 업무가 있어서 전체 검토는 어려워요. 화요일이라면 20분 동안 제목과 번호를 확인해 드릴 수 있어요. 선생님께 자료를 보내는 일은 맡아 주실래요?\n가: 네, 제가 선생님께 보내 드릴게요. 전체 검토는 담당자에게 따로 요청하겠어요.\n나: 담당자 허가를 받아야 자료를 공개할 수 있어요. 허가 없이 사진을 올리면 안 돼요. 모두 함께할 수 있으면 좋겠지만 참석은 아직 확인 전이에요.\n가: 알겠어요. 제가 장소를 확인할 테니 잠깐만 기다려 주세요.",
         "questions": [
           {
             "id": "boundary",
@@ -2520,7 +2520,7 @@
       },
       "assessment": {
         "sourceKind": "audio",
-        "sourceKo": "공동 발표를 준비하는 동등한 동료입니다.\n가: 민수 씨, 수요일까지 자료를 선생님께 보내 드릴 수 있어요? 장소가 바뀌었다는 안내가 늦어서 제가 당황했어요. 교통편도 다시 확인해야 해요.\n나: 수요일에는 다른 업무가 있어서 전체 검토는 어려워요. 목요일이라면 30분 동안 제목과 번호를 확인해 드릴 수 있어요. 선생님께 자료를 보내는 일은 맡아 주실래요?\n가: 네, 제가 선생님께 보내 드릴게요. 전체 검토는 담당자에게 따로 요청하겠어요.\n나: 담당자 허가를 받아야 자료를 공개할 수 있어요. 허가 없이 사진을 올리면 안 돼요. 모두 함께할 수 있으면 좋겠지만 참석은 아직 확인 전이에요.\n가: 알겠어요. 제가 장소를 확인할 테니 잠시 기다려 주세요.",
+        "sourceKo": "두 사람은 같이 발표를 준비하는 동료예요.\n가: 준호 씨, 수요일까지 자료를 선생님께 보내 드릴 수 있어요? 장소가 바뀌었다는 안내가 늦어서 제가 당황했어요. 교통편도 다시 확인해야 해요.\n나: 수요일에는 다른 업무가 있어서 전체 검토는 어려워요. 목요일이라면 30분 동안 제목과 번호를 확인해 드릴 수 있어요. 선생님께 자료를 보내는 일은 맡아 주실래요?\n가: 네, 제가 선생님께 보내 드릴게요. 전체 검토는 담당자에게 따로 요청하겠어요.\n나: 담당자 허가를 받아야 자료를 공개할 수 있어요. 허가 없이 사진을 올리면 안 돼요. 모두 함께할 수 있으면 좋겠지만 참석은 아직 확인 전이에요.\n가: 알겠어요. 제가 장소를 확인할 테니 잠깐만 기다려 주세요.",
         "questions": [
           {
             "id": "boundary",
@@ -3305,7 +3305,7 @@
       "requirementKeys": [],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "도움을 요청하고 범위를 정해 수락",
@@ -3322,7 +3322,7 @@
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "가상 준비 모임에서 나는 자료 정리 담당, 게시 담당자는 승인 담당. 장소 변경 안내가 늦어 교통편을 다시 확인해야 함. 정확한 장소 확인 요청 필요.\n나는 월요일에 다른 업무 때문에 전체 검토 불가. 화요일라면 20분 동안 제목·번호 확인 가능. 선생님께 자료를 보내는 것은 다른 동료가 맡음. 전체 검토와 공개 승인은 게시 담당자의 확인 필요. 회신 희망은 이번 주이며 약속받지는 않음.\n담당자에게 문제·영향·요청을 말하고, 내가 가능한 일과 기한을 조건부로 수락하는 메일을 쓰세요. 승인이나 기한 연장을 대신 약속하지 마세요.",
+        "sourceKo": "가상 준비 모임에서 나는 자료 정리 담당, 게시 담당자는 승인 담당. 장소 변경 안내가 늦어 교통편을 다시 확인해야 함. 정확한 장소 확인 요청 필요.\n나는 월요일에 다른 업무 때문에 전체 검토 불가. 화요일이라면 20분 동안 제목·번호 확인 가능. 선생님께 자료를 보내는 것은 다른 동료가 맡음. 전체 검토와 공개 승인은 게시 담당자의 확인 필요. 회신 희망은 이번 주이며 약속받지는 않음.\n담당자에게 문제·영향·요청을 말하고, 내가 가능한 일과 기한을 조건부로 수락하는 메일을 쓰세요. 승인이나 기한 연장을 대신 약속하지 마세요.",
         "questions": [
           {
             "id": "email",
@@ -3345,7 +3345,7 @@
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "가상 준비 모임에서 나는 자료 정리 담당, 영상 담당자는 승인 담당. 장소 변경 안내가 늦어 교통편을 다시 확인해야 함. 정확한 장소 확인 요청 필요.\n나는 수요일에 다른 업무 때문에 전체 검토 불가. 목요일라면 30분 동안 제목·번호 확인 가능. 선생님께 자료를 보내는 것은 다른 동료가 맡음. 전체 검토와 공개 승인은 영상 담당자의 확인 필요. 회신 희망은 이번 주이며 약속받지는 않음.\n담당자에게 문제·영향·요청을 말하고, 내가 가능한 일과 기한을 조건부로 수락하는 메일을 쓰세요. 승인이나 기한 연장을 대신 약속하지 마세요.",
+        "sourceKo": "가상 준비 모임에서 나는 자료 정리 담당, 영상 담당자는 승인 담당. 장소 변경 안내가 늦어 교통편을 다시 확인해야 함. 정확한 장소 확인 요청 필요.\n나는 수요일에 다른 업무 때문에 전체 검토 불가. 목요일이라면 30분 동안 제목·번호 확인 가능. 선생님께 자료를 보내는 것은 다른 동료가 맡음. 전체 검토와 공개 승인은 영상 담당자의 확인 필요. 회신 희망은 이번 주이며 약속받지는 않음.\n담당자에게 문제·영향·요청을 말하고, 내가 가능한 일과 기한을 조건부로 수락하는 메일을 쓰세요. 승인이나 기한 연장을 대신 약속하지 마세요.",
         "questions": [
           {
             "id": "email",
@@ -3375,7 +3375,7 @@
       "requirementKeys": [],
       "skill": "speaking",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "부탁의 부담을 협의하고 친구에게 공감",
@@ -3392,12 +3392,12 @@
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "text",
-        "sourceKo": "가상 준비 모임에서 나는 자료 정리 담당, 게시 담당자는 승인 담당. 장소 변경 안내가 늦어 교통편을 다시 확인해야 함. 정확한 장소 확인 요청 필요.\n나는 월요일에 다른 업무 때문에 전체 검토 불가. 화요일라면 20분 동안 제목·번호 확인 가능. 선생님께 자료를 보내는 것은 다른 동료가 맡음. 전체 검토와 공개 승인은 게시 담당자의 확인 필요. 회신 희망은 이번 주이며 약속받지는 않음.\n담당자에게 문제·영향·요청을 말하고, 내가 가능한 일과 기한을 조건부로 수락하는 메일을 쓰세요. 승인이나 기한 연장을 대신 약속하지 마세요.\n별도 사적 장면: 가까운 친구가 이번 준비 때문에 걱정되고 지쳤다고 말함. 오늘 잠깐 이야기를 들어 줄 수 있지만 담당자 승인이나 전체 준비 완료를 대신 약속할 권한은 없음.",
+        "sourceKo": "가상 준비 모임에서 나는 자료 정리 담당, 게시 담당자는 승인 담당. 장소 변경 안내가 늦어 교통편을 다시 확인해야 함. 정확한 장소 확인 요청 필요.\n나는 월요일에 다른 업무 때문에 전체 검토 불가. 화요일이라면 20분 동안 제목·번호 확인 가능. 선생님께 자료를 보내는 것은 다른 동료가 맡음. 전체 검토와 공개 승인은 게시 담당자의 확인 필요. 회신 희망은 이번 주이며 약속받지는 않음.\n담당자에게 문제·영향·요청을 말하고, 내가 가능한 일과 기한을 조건부로 수락하는 메일을 쓰세요. 승인이나 기한 연장을 대신 약속하지 마세요.\n별도 사적 장면: 가까운 친구가 이번 준비 때문에 걱정되고 지쳤다고 말함. 오늘 잠깐 이야기를 들어 줄 수 있지만 담당자 승인이나 전체 준비 완료를 대신 약속할 권한은 없음.",
         "questions": []
       },
       "assessment": {
         "sourceKind": "text",
-        "sourceKo": "가상 준비 모임에서 나는 자료 정리 담당, 영상 담당자는 승인 담당. 장소 변경 안내가 늦어 교통편을 다시 확인해야 함. 정확한 장소 확인 요청 필요.\n나는 수요일에 다른 업무 때문에 전체 검토 불가. 목요일라면 30분 동안 제목·번호 확인 가능. 선생님께 자료를 보내는 것은 다른 동료가 맡음. 전체 검토와 공개 승인은 영상 담당자의 확인 필요. 회신 희망은 이번 주이며 약속받지는 않음.\n담당자에게 문제·영향·요청을 말하고, 내가 가능한 일과 기한을 조건부로 수락하는 메일을 쓰세요. 승인이나 기한 연장을 대신 약속하지 마세요.\n별도 사적 장면: 가까운 친구가 일정 변경 때문에 당황하고 불안하다고 말함. 내일 잠깐 이야기를 들어 줄 수 있지만 담당자 승인이나 기한 연장을 대신 약속할 권한은 없음.",
+        "sourceKo": "가상 준비 모임에서 나는 자료 정리 담당, 영상 담당자는 승인 담당. 장소 변경 안내가 늦어 교통편을 다시 확인해야 함. 정확한 장소 확인 요청 필요.\n나는 수요일에 다른 업무 때문에 전체 검토 불가. 목요일이라면 30분 동안 제목·번호 확인 가능. 선생님께 자료를 보내는 것은 다른 동료가 맡음. 전체 검토와 공개 승인은 영상 담당자의 확인 필요. 회신 희망은 이번 주이며 약속받지는 않음.\n담당자에게 문제·영향·요청을 말하고, 내가 가능한 일과 기한을 조건부로 수락하는 메일을 쓰세요. 승인이나 기한 연장을 대신 약속하지 마세요.\n별도 사적 장면: 가까운 친구가 일정 변경 때문에 당황하고 불안하다고 말함. 내일 잠깐 이야기를 들어 줄 수 있지만 담당자 승인이나 기한 연장을 대신 약속할 권한은 없음.",
         "questions": []
       }
     },

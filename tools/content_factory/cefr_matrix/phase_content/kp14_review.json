@@ -16,16 +16,16 @@
     },
     {
       "taskId": "KP14:production:01",
-      "sha256": "cc3df2c7a17437a53d4bf764436758294f1e070692e5e2595bcb0b91d8c64150",
+      "sha256": "dcf2810da45c72607e2bb4bc5544a96d2b094d76459da3f8505d16628455b331",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Embedded unresolved question: method suitability or included people, never a concluded universal claim. Held-out conditions and critical rejection; unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Embedded unresolved question: method suitability or included people, never a concluded universal claim. Held-out conditions and critical rejection; unknown alternate wording unscored. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP14:grammar:02",
@@ -42,16 +42,16 @@
     },
     {
       "taskId": "KP14:production:02",
-      "sha256": "5b31e3f41bdd4753b390fb76411e6c69a0a48f851b62dccb868d4facb9271c58",
+      "sha256": "c260bb94a2ac1f0fbb76a69771724e0e1a1644f8a3a05af46317dc1bf1ed86ce",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Previously explained reference with 듯이; retain checking condition/source, not omission or guaranteed identical result. Held-out conditions and critical rejection; unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: Previously explained reference with 듯이; retain checking condition/source, not omission or guaranteed identical result. Held-out conditions and critical rejection; unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP14:grammar:03",
@@ -68,16 +68,16 @@
     },
     {
       "taskId": "KP14:production:03",
-      "sha256": "063a90f5fdc92a42091d17dd37f273ad1d64c233ec4c28af75a9a96af28eaee0",
+      "sha256": "4cfb77aa434499a4fd41e73a095211bf32bf109d4b057bc434e2beb993f1f78d",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Predicate coordination: free and member-only; anonymous and internal-only. No causal widening of access. Held-out conditions and critical rejection; unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Predicate coordination: free and member-only; anonymous and internal-only. No causal widening of access. Held-out conditions and critical rejection; unknown alternate wording unscored. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP14:grammar:04",
@@ -94,16 +94,16 @@
     },
     {
       "taskId": "KP14:production:04",
-      "sha256": "13ec127b0b0ad78c6f0ff8db8a808366b6f76979a3e04927504e83ab4583bd26",
+      "sha256": "6455885c7509be2ee455ed257a2f17d2656f56d1cf18eceb6a18872baa211c22",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Noun enumeration 학생이며 교사며 / 책이며 노트며, multiple groups/items, not dual role of one person. Held-out conditions and critical rejection; unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Noun enumeration 학생이며 교사며 / 책이며 노트며, multiple groups/items, not dual role of one person. Held-out conditions and critical rejection; unknown alternate wording unscored. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP14:grammar:05",
@@ -120,16 +120,16 @@
     },
     {
       "taskId": "KP14:production:05",
-      "sha256": "d0f0f0dc8c642857304973b61c28997da63017567202afd6934ad0087edf9f2f",
+      "sha256": "3a0406aac28bb424f3d5c2dc06b584208072fbcd3a7a8d962f7c7bef824d34f1",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Capacity 으로서 with survey staff or representative; role does not create approval authority. Held-out conditions and critical rejection; unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Capacity 으로서 with survey staff or representative; role does not create approval authority. Held-out conditions and critical rejection; unknown alternate wording unscored. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP14:grammar:06",
@@ -146,16 +146,16 @@
     },
     {
       "taskId": "KP14:production:06",
-      "sha256": "c054ef5e169d1bd72032087a9d37b93908b5badae9bd4a9fff960913ce32795b",
+      "sha256": "b99c3502c4f29fd9849570a4c7f135c61a266a33187a552dd7fc2f022cabc16a",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Means 으로써 with questionnaire/conversation, not role; wrong 서 form expressly rejected. Held-out conditions and critical rejection; unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: Means 으로써 with questionnaire/conversation, not role; wrong 서 form expressly rejected. Held-out conditions and critical rejection; unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP14:grammar:07",
@@ -172,16 +172,16 @@
     },
     {
       "taskId": "KP14:production:07",
-      "sha256": "7b123ae67c301ff87c0d24ad9af5890101e6bab65be11358fadeaa0dba762a55",
+      "sha256": "657beeb38aee7f019a69b9f30066c35a4092a26a288193ebc9573dbb2b70e30e",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Local report/terms definition 이란 with inclusion and exclusion; no universal definition extension. Held-out conditions and critical rejection; unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Local report/terms definition 이란 with inclusion and exclusion; no universal definition extension. Held-out conditions and critical rejection; unknown alternate wording unscored. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP14:grammar:08",
@@ -198,16 +198,16 @@
     },
     {
       "taskId": "KP14:production:08",
-      "sha256": "bff754b8bdfdf822cbadbaa5d382332ae773b8f24bc372fc9f6f61a47b9b0ee3",
+      "sha256": "214d9e1ab5d0ab48f01324d91bfae7ab843e53882e3a1f55946e0052fbe2a68e",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Variation by participant count/application type, not independence of criterion or scientific causal proof. Held-out conditions and critical rejection; unknown alternate wording unscored."
+      "note": "KO/EN/DE bounded production checked: Variation by participant count/application type, not independence of criterion or scientific causal proof. Held-out conditions and critical rejection; unknown alternate wording unscored. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP14:grammar:09",
@@ -224,16 +224,16 @@
     },
     {
       "taskId": "KP14:production:09",
-      "sha256": "831dbc0aabb402ef152e878dac365834df0469250afd6372ddf3b173fdcf01e0",
+      "sha256": "9d4978b56681d83227b41f9f9fe239eae26792b393ccf59062c54c17c783f54d",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Comparison of respondent counts, preserves reference period and count versus rate/denominator distinction. Held-out conditions and critical rejection; unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: Comparison of respondent counts, preserves reference period and count versus rate/denominator distinction. Held-out conditions and critical rejection; unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP14:grammar:10",
@@ -250,42 +250,42 @@
     },
     {
       "taskId": "KP14:production:10",
-      "sha256": "d77ed947b4b91db0cd8f1e80a690c578c1525f452e0d30884a33fcc434055707",
+      "sha256": "0cf337c2253ae7c39c953e93134d00b47561213173215ed6f3e81cd1ad788c31",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: Co-variation in supplied data, not mere simultaneity or causal experiment; direction preserved. Held-out conditions and critical rejection; unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: Co-variation in supplied data, not mere simultaneity or causal experiment; direction preserved. Held-out conditions and critical rejection; unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP14:listening:01",
-      "sha256": "50d9a57d210b0cbb562b7f7076addff130356a9d696024926a607da80ec8db89",
+      "sha256": "597fe0b6396b86d059305f286351fcf09c10c5fed0bfe7c7f7395452770c9d39",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "Fictional data briefing: participation=submitted survey, visit excluded; role as survey staff versus questionnaire means; response counts with absent visitor denominator; time/satisfaction co-variation versus same-day sign installation; uncontrolled confounds; review request not implementation commitment. Seven required criteria. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "Fictional data briefing: participation=submitted survey, visit excluded; role as survey staff versus questionnaire means; response counts with absent visitor denominator; time/satisfaction co-variation versus same-day sign installation; uncontrolled confounds; review request not implementation commitment. Seven required criteria. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP14:reading:01",
-      "sha256": "da66cb945dd2cb97be35e99bcb8137286b84f18e3789b150c48a72d75943babf",
+      "sha256": "43997b5c35d768fb55cd9c06493c742616d90289fbec04459c49a9f7d0c15a58",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "Connected fictional report with headings and two-period count table. Same definition and missing denominators. Access-gap counterpoint; online-only versus added paper using same access criterion, unknown cost/staff/effect. Conditional proposal, not approved policy or employment/consumption finding."
+      "note": "Connected fictional report with headings and two-period count table. Same definition and missing denominators. Access-gap counterpoint; online-only versus added paper using same access criterion, unknown cost/staff/effect. Conditional proposal, not approved policy or employment/consumption finding. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP14:reading:02",

@@ -875,7 +875,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "창구의 조건과 가격",
@@ -960,7 +960,7 @@
             "prompt": {
               "ko": "직원이 허용한 것은?",
               "en": "What does the staff member permit?",
-              "de": "Was erlaubt die Person vom Personal?"
+              "de": "Was ist laut Personal erlaubt?"
             },
             "required": true,
             "options": [
@@ -1054,7 +1054,7 @@
             "prompt": {
               "ko": "직원이 허용한 것은?",
               "en": "What does the staff member permit?",
-              "de": "Was erlaubt die Person vom Personal?"
+              "de": "Was ist laut Personal erlaubt?"
             },
             "required": true,
             "options": [
@@ -2601,7 +2601,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-으면 문장 만들기",
@@ -2639,9 +2639,9 @@
               "시간이 없어도 꼭 같이 가요."
             ],
             "explanation": {
-              "ko": "예: 시간이 있으면 같이 가요. 의미가 다른 예: 시간이 없어도 꼭 같이 가요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 시간이 있으면 같이 가요. Meaning or register error: 시간이 없어도 꼭 같이 가요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 시간이 있으면 같이 가요. Fehler bei Bedeutung oder Register: 시간이 없어도 꼭 같이 가요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 시간이 있으면 같이 가요. 뜻이나 말투가 달라진 예: 시간이 없어도 꼭 같이 가요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 시간이 있으면 같이 가요. Wrong meaning or register: 시간이 없어도 꼭 같이 가요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 시간이 있으면 같이 가요. Falsch in Bedeutung oder Ton: 시간이 없어도 꼭 같이 가요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2667,9 +2667,9 @@
               "비가 안 와도 꼭 집에 있어요."
             ],
             "explanation": {
-              "ko": "예: 비가 오면 집에 있어요. 의미가 다른 예: 비가 안 와도 꼭 집에 있어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 비가 오면 집에 있어요. Meaning or register error: 비가 안 와도 꼭 집에 있어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 비가 오면 집에 있어요. Fehler bei Bedeutung oder Register: 비가 안 와도 꼭 집에 있어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 비가 오면 집에 있어요. 뜻이나 말투가 달라진 예: 비가 안 와도 꼭 집에 있어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 비가 오면 집에 있어요. Wrong meaning or register: 비가 안 와도 꼭 집에 있어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 비가 오면 집에 있어요. Falsch in Bedeutung oder Ton: 비가 안 와도 꼭 집에 있어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2685,7 +2685,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 3,
+      "contentRevision": 4,
       "rubricVersion": 1,
       "title": {
         "ko": "-거나 문장 만들기",
@@ -2724,9 +2724,9 @@
               "주말에는 집에서 쉬고 친구를 만나요."
             ],
             "explanation": {
-              "ko": "예: 주말에는 집에서 쉬거나 친구를 만나요. 의미가 다른 예: 주말에는 집에서 쉬고 친구를 만나요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 주말에는 집에서 쉬거나 친구를 만나요. Meaning or register error: 주말에는 집에서 쉬고 친구를 만나요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 주말에는 집에서 쉬거나 친구를 만나요. Fehler bei Bedeutung oder Register: 주말에는 집에서 쉬고 친구를 만나요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 주말에는 집에서 쉬거나 친구를 만나요. 뜻이나 말투가 달라진 예: 주말에는 집에서 쉬고 친구를 만나요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 주말에는 집에서 쉬거나 친구를 만나요. Wrong meaning or register: 주말에는 집에서 쉬고 친구를 만나요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 주말에는 집에서 쉬거나 친구를 만나요. Falsch in Bedeutung oder Ton: 주말에는 집에서 쉬고 친구를 만나요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2753,9 +2753,9 @@
               "저녁에는 책을 읽고 영화를 봐요."
             ],
             "explanation": {
-              "ko": "예: 저녁에는 책을 읽거나 영화를 봐요. 의미가 다른 예: 저녁에는 책을 읽고 영화를 봐요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 저녁에는 책을 읽거나 영화를 봐요. Meaning or register error: 저녁에는 책을 읽고 영화를 봐요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 저녁에는 책을 읽거나 영화를 봐요. Fehler bei Bedeutung oder Register: 저녁에는 책을 읽고 영화를 봐요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 저녁에는 책을 읽거나 영화를 봐요. 뜻이나 말투가 달라진 예: 저녁에는 책을 읽고 영화를 봐요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 저녁에는 책을 읽거나 영화를 봐요. Wrong meaning or register: 저녁에는 책을 읽고 영화를 봐요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 저녁에는 책을 읽거나 영화를 봐요. Falsch in Bedeutung oder Ton: 저녁에는 책을 읽고 영화를 봐요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2771,7 +2771,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 3,
+      "contentRevision": 4,
       "rubricVersion": 1,
       "title": {
         "ko": "이나 문장 만들기",
@@ -2810,9 +2810,9 @@
               "차하고 커피를 모두 마실까요?"
             ],
             "explanation": {
-              "ko": "예: 차나 커피를 마실까요? 의미가 다른 예: 차하고 커피를 모두 마실까요? 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 차나 커피를 마실까요? Meaning or register error: 차하고 커피를 모두 마실까요? Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 차나 커피를 마실까요? Fehler bei Bedeutung oder Register: 차하고 커피를 모두 마실까요? Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 차나 커피를 마실까요? 뜻이나 말투가 달라진 예: 차하고 커피를 모두 마실까요? 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 차나 커피를 마실까요? Wrong meaning or register: 차하고 커피를 모두 마실까요? Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 차나 커피를 마실까요? Falsch in Bedeutung oder Ton: 차하고 커피를 모두 마실까요? Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2839,9 +2839,9 @@
               "빵하고 과일을 모두 먹을까요?"
             ],
             "explanation": {
-              "ko": "예: 빵이나 과일을 먹을까요? 의미가 다른 예: 빵하고 과일을 모두 먹을까요? 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 빵이나 과일을 먹을까요? Meaning or register error: 빵하고 과일을 모두 먹을까요? Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 빵이나 과일을 먹을까요? Fehler bei Bedeutung oder Register: 빵하고 과일을 모두 먹을까요? Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 빵이나 과일을 먹을까요? 뜻이나 말투가 달라진 예: 빵하고 과일을 모두 먹을까요? 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 빵이나 과일을 먹을까요? Wrong meaning or register: 빵하고 과일을 모두 먹을까요? Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 빵이나 과일을 먹을까요? Falsch in Bedeutung oder Ton: 빵하고 과일을 모두 먹을까요? Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2857,7 +2857,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "마다 문장 만들기",
@@ -2895,9 +2895,9 @@
               "이번 주말에만 운동해요."
             ],
             "explanation": {
-              "ko": "예: 주말마다 운동해요. 의미가 다른 예: 이번 주말에만 운동해요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 주말마다 운동해요. Meaning or register error: 이번 주말에만 운동해요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 주말마다 운동해요. Fehler bei Bedeutung oder Register: 이번 주말에만 운동해요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 주말마다 운동해요. 뜻이나 말투가 달라진 예: 이번 주말에만 운동해요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 주말마다 운동해요. Wrong meaning or register: 이번 주말에만 운동해요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 주말마다 운동해요. Falsch in Bedeutung oder Ton: 이번 주말에만 운동해요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2923,9 +2923,9 @@
               "이번 월요일에만 수업이 있어요."
             ],
             "explanation": {
-              "ko": "예: 월요일마다 수업이 있어요. 의미가 다른 예: 이번 월요일에만 수업이 있어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 월요일마다 수업이 있어요. Meaning or register error: 이번 월요일에만 수업이 있어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 월요일마다 수업이 있어요. Fehler bei Bedeutung oder Register: 이번 월요일에만 수업이 있어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 월요일마다 수업이 있어요. 뜻이나 말투가 달라진 예: 이번 월요일에만 수업이 있어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 월요일마다 수업이 있어요. Wrong meaning or register: 이번 월요일에만 수업이 있어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 월요일마다 수업이 있어요. Falsch in Bedeutung oder Ton: 이번 월요일에만 수업이 있어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2941,7 +2941,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 3,
+      "contentRevision": 4,
       "rubricVersion": 1,
       "title": {
         "ko": "밖에 문장 만들기",
@@ -2980,9 +2980,9 @@
               "물이 한 병도 없어요."
             ],
             "explanation": {
-              "ko": "예: 물이 한 병밖에 없어요. 의미가 다른 예: 물이 한 병도 없어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 물이 한 병밖에 없어요. Meaning or register error: 물이 한 병도 없어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 물이 한 병밖에 없어요. Fehler bei Bedeutung oder Register: 물이 한 병도 없어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 물이 한 병밖에 없어요. 뜻이나 말투가 달라진 예: 물이 한 병도 없어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 물이 한 병밖에 없어요. Wrong meaning or register: 물이 한 병도 없어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 물이 한 병밖에 없어요. Falsch in Bedeutung oder Ton: 물이 한 병도 없어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3009,9 +3009,9 @@
               "표가 두 장도 없어요."
             ],
             "explanation": {
-              "ko": "예: 표가 두 장밖에 없어요. 의미가 다른 예: 표가 두 장도 없어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 표가 두 장밖에 없어요. Meaning or register error: 표가 두 장도 없어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 표가 두 장밖에 없어요. Fehler bei Bedeutung oder Register: 표가 두 장도 없어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 표가 두 장밖에 없어요. 뜻이나 말투가 달라진 예: 표가 두 장도 없어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 표가 두 장밖에 없어요. Wrong meaning or register: 표가 두 장도 없어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 표가 두 장밖에 없어요. Falsch in Bedeutung oder Ton: 표가 두 장도 없어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3027,7 +3027,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "처럼 문장 만들기",
@@ -3065,9 +3065,9 @@
               "가수보다 노래를 잘하고 싶어요."
             ],
             "explanation": {
-              "ko": "예: 가수처럼 노래하고 싶어요. 의미가 다른 예: 가수보다 노래를 잘하고 싶어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 가수처럼 노래하고 싶어요. Meaning or register error: 가수보다 노래를 잘하고 싶어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 가수처럼 노래하고 싶어요. Fehler bei Bedeutung oder Register: 가수보다 노래를 잘하고 싶어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 가수처럼 노래하고 싶어요. 뜻이나 말투가 달라진 예: 가수보다 노래를 잘하고 싶어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 가수처럼 노래하고 싶어요. Wrong meaning or register: 가수보다 노래를 잘하고 싶어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 가수처럼 노래하고 싶어요. Falsch in Bedeutung oder Ton: 가수보다 노래를 잘하고 싶어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3093,9 +3093,9 @@
               "친구보다 그림을 잘 그리고 싶어요."
             ],
             "explanation": {
-              "ko": "예: 친구처럼 그림을 그리고 싶어요. 의미가 다른 예: 친구보다 그림을 잘 그리고 싶어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 친구처럼 그림을 그리고 싶어요. Meaning or register error: 친구보다 그림을 잘 그리고 싶어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 친구처럼 그림을 그리고 싶어요. Fehler bei Bedeutung oder Register: 친구보다 그림을 잘 그리고 싶어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 친구처럼 그림을 그리고 싶어요. 뜻이나 말투가 달라진 예: 친구보다 그림을 잘 그리고 싶어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 친구처럼 그림을 그리고 싶어요. Wrong meaning or register: 친구보다 그림을 잘 그리고 싶어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 친구처럼 그림을 그리고 싶어요. Falsch in Bedeutung oder Ton: 친구보다 그림을 잘 그리고 싶어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3111,7 +3111,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-어도 되다 문장 만들기",
@@ -3149,9 +3149,9 @@
               "여기에 앉아야 돼요."
             ],
             "explanation": {
-              "ko": "예: 여기에 앉아도 돼요? 의미가 다른 예: 여기에 앉아야 돼요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 여기에 앉아도 돼요? Meaning or register error: 여기에 앉아야 돼요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 여기에 앉아도 돼요? Fehler bei Bedeutung oder Register: 여기에 앉아야 돼요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 여기에 앉아도 돼요? 뜻이나 말투가 달라진 예: 여기에 앉아야 돼요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 여기에 앉아도 돼요? Wrong meaning or register: 여기에 앉아야 돼요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 여기에 앉아도 돼요? Falsch in Bedeutung oder Ton: 여기에 앉아야 돼요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3177,9 +3177,9 @@
               "사진을 찍어야 돼요."
             ],
             "explanation": {
-              "ko": "예: 사진을 찍어도 돼요? 의미가 다른 예: 사진을 찍어야 돼요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 사진을 찍어도 돼요? Meaning or register error: 사진을 찍어야 돼요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 사진을 찍어도 돼요? Fehler bei Bedeutung oder Register: 사진을 찍어야 돼요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 사진을 찍어도 돼요? 뜻이나 말투가 달라진 예: 사진을 찍어야 돼요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 사진을 찍어도 돼요? Wrong meaning or register: 사진을 찍어야 돼요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 사진을 찍어도 돼요? Falsch in Bedeutung oder Ton: 사진을 찍어야 돼요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3195,7 +3195,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 3,
+      "contentRevision": 4,
       "rubricVersion": 1,
       "title": {
         "ko": "-지 말다 문장 만들기",
@@ -3234,9 +3234,9 @@
               "여기에서 사진을 찍으세요."
             ],
             "explanation": {
-              "ko": "예: 여기에서 사진을 찍지 마세요. 의미가 다른 예: 여기에서 사진을 찍으세요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 여기에서 사진을 찍지 마세요. Meaning or register error: 여기에서 사진을 찍으세요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 여기에서 사진을 찍지 마세요. Fehler bei Bedeutung oder Register: 여기에서 사진을 찍으세요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 여기에서 사진을 찍지 마세요. 뜻이나 말투가 달라진 예: 여기에서 사진을 찍으세요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 여기에서 사진을 찍지 마세요. Wrong meaning or register: 여기에서 사진을 찍으세요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 여기에서 사진을 찍지 마세요. Falsch in Bedeutung oder Ton: 여기에서 사진을 찍으세요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3263,9 +3263,9 @@
               "여기에서 전화하세요."
             ],
             "explanation": {
-              "ko": "예: 여기에서 전화하지 마세요. 의미가 다른 예: 여기에서 전화하세요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 여기에서 전화하지 마세요. Meaning or register error: 여기에서 전화하세요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 여기에서 전화하지 마세요. Fehler bei Bedeutung oder Register: 여기에서 전화하세요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 여기에서 전화하지 마세요. 뜻이나 말투가 달라진 예: 여기에서 전화하세요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 여기에서 전화하지 마세요. Wrong meaning or register: 여기에서 전화하세요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 여기에서 전화하지 마세요. Falsch in Bedeutung oder Ton: 여기에서 전화하세요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3281,7 +3281,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-어 주다 문장 만들기",
@@ -3319,9 +3319,9 @@
               "제가 이름을 쓸게요."
             ],
             "explanation": {
-              "ko": "예: 이름을 써 주세요. 의미가 다른 예: 제가 이름을 쓸게요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이름을 써 주세요. Meaning or register error: 제가 이름을 쓸게요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이름을 써 주세요. Fehler bei Bedeutung oder Register: 제가 이름을 쓸게요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이름을 써 주세요. 뜻이나 말투가 달라진 예: 제가 이름을 쓸게요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이름을 써 주세요. Wrong meaning or register: 제가 이름을 쓸게요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이름을 써 주세요. Falsch in Bedeutung oder Ton: 제가 이름을 쓸게요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3347,9 +3347,9 @@
               "제가 문을 열게요."
             ],
             "explanation": {
-              "ko": "예: 문을 열어 주세요. 의미가 다른 예: 제가 문을 열게요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 문을 열어 주세요. Meaning or register error: 제가 문을 열게요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 문을 열어 주세요. Fehler bei Bedeutung oder Register: 제가 문을 열게요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 문을 열어 주세요. 뜻이나 말투가 달라진 예: 제가 문을 열게요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 문을 열어 주세요. Wrong meaning or register: 제가 문을 열게요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 문을 열어 주세요. Falsch in Bedeutung oder Ton: 제가 문을 열게요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]

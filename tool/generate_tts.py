@@ -83,19 +83,40 @@ VOICES = {"female": "ko-KR-Chirp3-HD-Zephyr", "male": "ko-KR-Chirp3-HD-Enceladus
 # ⚠️ functions/tts/index.js 의 RATE 와 반드시 동일하게 유지.
 RATE = 1.0
 
-# --demo 남성 후보(Chirp3-HD). Jin 청취 후 1종 선택 → VOICES["male"] 교체.
+# --demo 목소리 오디션 후보(Chirp3-HD). 맨 앞이 현재 채택본.
+# Jin 청취 후 선택 → VOICES 교체(functions/tts, tts_service.dart 와 함께).
+FEMALE_CANDIDATES = [
+    "ko-KR-Chirp3-HD-Zephyr",  # 현재 여성 채택본
+    "ko-KR-Chirp3-HD-Kore",
+    "ko-KR-Chirp3-HD-Aoede",
+    "ko-KR-Chirp3-HD-Leda",
+    "ko-KR-Chirp3-HD-Sulafat",
+]
 MALE_CANDIDATES = [
-    "ko-KR-Chirp3-HD-Charon",  # 따뜻·깊음
-    "ko-KR-Chirp3-HD-Puck",  # 밝음·경쾌
-    "ko-KR-Chirp3-HD-Fenrir",  # 활기·단단
-    "ko-KR-Chirp3-HD-Algenib",  # 중립·차분
+    "ko-KR-Chirp3-HD-Enceladus",  # 현재 남성 채택본
+    "ko-KR-Chirp3-HD-Charon",
+    "ko-KR-Chirp3-HD-Algenib",
+    "ko-KR-Chirp3-HD-Achird",
+    "ko-KR-Chirp3-HD-Orus",
 ]
 
-# --demo 대표 문장(짧은 인사 / 중간 질문 / 감정·사과).
+# --demo 오디션 문장: 레벨·말투·감정·숫자·안내방송을 고루 담는다.
 DEMO_LINES = [
-    "안녕하세요, 뭐 도와드릴까요?",
-    "이 근처에 지하철역이 어디에 있어요?",
+    "안녕하세요. 뭐 도와드릴까요?",
+    "저기요, 이 근처에 지하철역 있어요?",
+    "아메리카노 두 잔이랑 치즈케이크 하나 주세요.",
+    "오늘 몇 시에 끝나요? 일곱 시 반쯤이요?",
+    "아 맞다, 나 케이블 안 가져왔어. 큰일이야.",
+    "아니 근데, 그걸 그냥 문자 하나로 통보한 거야?",
+    "헐, 진짜? 대박, 완전 부럽다!",
     "정말 죄송한데, 오늘은 좀 어려울 것 같아요.",
+    "괜찮아, 다음에 보면 되지. 신경 쓰지 마.",
+    "번거로우시겠지만, 일정을 다음 주로 조정해 주시면 감사하겠습니다.",
+    "이번 역은 서울역입니다. 내리실 문은 오른쪽입니다.",
+    "숏폼 영상으로 먼저 반응을 보면 어떨까요?",
+    "이번 방학에는 섬으로 여행을 가려고 해요. 같이 갈래요?",
+    "상황이 이런 마당에 평가표만 그대로 두면 불공평하겠네요.",
+    "할머니, 진지 드셨어요? 오늘 날씨가 많이 추워요.",
 ]
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -1552,28 +1573,36 @@ def synth(tok, voice, text):
 
 
 def demo(tok):
-    """업로드 없이 남성 후보 + 여성 rate-존중 프로브를 로컬 합성(청취용).
-    산출: .tts_pregen/_demo/{voice}/{i}.mp3, .../_rate_probe/zephyr_{rate}.mp3.
-    Chirp3-HD 가 speakingRate 를 존중하면 zephyr_0.5 가 zephyr_1.0 보다 길다
-    (ffprobe 로 확인). 무시하면 두 길이가 같다 → 서버측 속도 조절 불가."""
+    """업로드 없이 여성·남성 후보 목소리로 오디션 문장을 로컬 합성(청취용).
+    산출: .tts_pregen/_demo/{voice}/{nn}.mp3 와 비교 청취용 index.html."""
+    import html as _html
     base = os.path.join(OUT, "_demo")
-    for name in MALE_CANDIDATES:
+    voices = FEMALE_CANDIDATES + MALE_CANDIDATES
+    for name in voices:
         short = name.split("-")[-1].lower()
         for i, line in enumerate(DEMO_LINES):
-            path = os.path.join(base, short, f"{i}.mp3")
+            path = os.path.join(base, short, f"{i:02d}.mp3")
             os.makedirs(os.path.dirname(path), exist_ok=True)
-            with open(path, "wb") as fh:
-                fh.write(_synth_raw(tok, name, line, 1.0))
-            print(f"  남성 {short} [{i}]")
-    probe = os.path.join(base, "_rate_probe")
-    os.makedirs(probe, exist_ok=True)
-    for rate in (0.5, 1.0):
-        data = _synth_raw(tok, VOICES["female"], DEMO_LINES[1], rate)
-        with open(os.path.join(probe, f"zephyr_{rate}.mp3"), "wb") as fh:
-            fh.write(data)
-        print(f"  여성 Zephyr rate={rate}  ({len(data):,} bytes)")
-    print("  ↑ 0.5 파일이 1.0 보다 훨씬 크면 Chirp3-HD 가 속도를 존중(느려짐).")
-    print(f"✅ 데모 완료 → {base}  (남성 후보 청취 후 1종 선택)")
+            if not os.path.exists(path):
+                with open(path, "wb") as fh:
+                    fh.write(_synth_raw(tok, name, line, RATE))
+        print(f"  {short}: {len(DEMO_LINES)}문장")
+    rows = []
+    for i, line in enumerate(DEMO_LINES):
+        cells = "".join(
+            f'<td><div class="v">{n.split("-")[-1]}</div>'
+            f'<audio controls preload="none" src="{n.split("-")[-1].lower()}/{i:02d}.mp3"></audio></td>'
+            for n in voices)
+        rows.append(f"<tr><th>{i + 1}. {_html.escape(line)}</th>{cells}</tr>")
+    page = ("<!doctype html><meta charset=utf-8><title>목소리 오디션</title>"
+            "<style>body{font-family:sans-serif;margin:16px}table{border-collapse:collapse}"
+            "th{text-align:left;min-width:280px;font-weight:500}td,th{border-bottom:1px solid #ddd;padding:6px}"
+            ".v{font-size:12px;color:#666}audio{width:150px}</style>"
+            "<h1>목소리 오디션</h1><p>왼쪽 5개 여성(Zephyr = 현재), 오른쪽 5개 남성(Enceladus = 현재)</p>"
+            "<table>" + "".join(rows) + "</table>")
+    with open(os.path.join(base, "index.html"), "w", encoding="utf-8") as fh:
+        fh.write(page)
+    print(f"✅ 오디션 완료 → {os.path.join(base, 'index.html')} 를 브라우저로 열어 비교")
 
 
 def _parse_args(argv=None):

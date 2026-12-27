@@ -25,7 +25,7 @@ def tri(text):
 
 # level | topic | stable semantic slug | source number list | KO~DE~EN title | KO~DE~EN scene
 ROWS = '''
-a1|weather|outside|1,2,14|밖의 날씨~Das Wetter draußen~The weather outside|밖에 나왔어요. 날씨가 좋아서 그 느낌으로 대화를 시작해요.~Du kommst nach draußen. Das angenehme Wetter bietet einen Gesprächseinstieg.~You step outside and start a conversation by commenting on the pleasant weather.
+a1|weather|outside|1,2,14|밖의 날씨~Das Wetter draußen~The weather outside|밖에 나왔어요. 날씨가 좋아서 그 느낌으로 대화를 시작해요.~Du gehst nach draußen. Das Wetter ist schön, und du sprichst die andere Person darauf an.~You step outside and start a conversation by commenting on the pleasant weather.
 a1|mood|today|3,15|지금 기분~Wie es gerade geht~How you feel now|오늘 기분이 좋아요. 그 기분을 말해요.~Du bist heute gut gelaunt und möchtest das sagen.~You are in a good mood today and want to say so.
 a1|weekend|plans|4,16|주말 이야기~Über das Wochenende sprechen~Talking about the weekend|주말에 보통 무엇을 하는지 궁금해요.~Du möchtest wissen, was die andere Person normalerweise am Wochenende macht.~You want to know what the other person does on weekends.
 a1|food|meal|5,17,63,64,82|함께 먹기~Gemeinsam essen~Eating together|음식을 먹었어요. 정말 맛있다고 말해요.~Du probierst das Essen und findest es wirklich lecker.~You taste the food and want to say it is really delicious.
@@ -65,18 +65,18 @@ a2|food|preferences|4,16,56,57|함께 먹을 음식~Gemeinsam Essen auswählen~C
 a2|daily|morning|5,17|아침과 시간~Der Morgen und die Zeit~Mornings and timing|오늘 아침 일찍 일어났다는 이야기를 해요.~Du erzählst, dass du heute Morgen früh aufgestanden bist.~You say that you got up early this morning.
 a2|screen|watching|6,18|요즘 보는 작품~Was du gerade schaust~What you are watching|상대가 요즘 어떤 드라마를 보는지 물어봐요.~Du fragst, welche Serie die andere Person gerade schaut.~You ask which drama the other person is watching these days.
 a2|music|preferences|7,19|음악 취향과 공연~Musikgeschmack und Konzerte~Music tastes and concerts|좋아하는 음악이 무엇인지 물어봐요.~Du fragst nach dem Musikgeschmack.~You ask what kind of music the other person likes.
-a2|hobby|freetime|8,20|여가와 새로운 취미~Freizeit und neue Hobbys~Free time and new hobbies|시간이 날 때 보통 무엇을 하는지 궁금해요.~Du möchtest wissen, was die andere Person gewöhnlich in ihrer Freizeit macht.~You want to know what the other person usually does in their free time.
+a2|hobby|freetime|8,20|여가와 새로운 취미~Freizeit und neue Hobbys~Free time and new hobbies|시간이 날 때 보통 무엇을 하는지 궁금해요.~Du möchtest wissen, was die andere Person normalerweise in ihrer Freizeit macht.~You want to know what the other person usually does in their free time.
 a2|travel|pastfuture|9,21|가고 싶은 곳과 다녀온 곳~Reiseziele und Urlaubserinnerungen~Travel wishes and past trips|다음에 여행하고 싶은 곳이 어디인지 물어봐요.~Du fragst, wohin die andere Person gern reisen würde.~You ask where the other person would like to travel.
-a2|work_study|activity|10,22|하는 일과 함께 공부하기~Arbeit und gemeinsames Lernen~Work and studying together|상대가 요즘 무슨 일을 하는지 물어봐요.~Du fragst, was die andere Person derzeit beruflich macht.~You ask what kind of work the other person does these days.
+a2|work_study|activity|10,22|하는 일과 함께 공부하기~Arbeit und gemeinsames Lernen~Work and studying together|상대가 요즘 무슨 일을 하는지 물어봐요.~Du fragst, was die andere Person gerade beruflich macht.~You ask what kind of work the other person does these days.
 a2|family|time|11,23|가족과 보내는 시간~Zeit mit der Familie~Time with family|주말에 가족과 무엇을 하는지 물어봐요.~Du fragst nach gemeinsamen Wochenendaktivitäten mit der Familie.~You ask what the other person does with family on weekends.
-a2|health|habits|12,24,75|운동과 휴식 습관~Sport und Erholung im Alltag~Exercise and rest habits|평소에 어떤 운동을 하는지 물어봐요.~Du fragst, welche Sportart die andere Person normalerweise ausübt.~You ask what kind of exercise the other person usually does.
+a2|health|habits|12,24,75|운동과 휴식 습관~Sport und Erholung im Alltag~Exercise and rest habits|평소에 어떤 운동을 하는지 물어봐요.~Du fragst, welchen Sport die andere Person normalerweise macht.~You ask what kind of exercise the other person usually does.
 a2|kpop|fan|25,26|좋아하는 아이돌과 공연~Idols und Konzerte~Idols and concerts|상대가 좋아하는 아이돌이 누구인지 물어봐요.~Du fragst nach dem Lieblingsidol der anderen Person.~You ask which idol the other person likes.
-a2|dating|experience|27,28|취향과 만남 경험~Vorlieben und Dating-Erfahrungen~Preferences and dating experiences|어떤 사람에게 끌리는지 물어봐요.~Du fragst, welchen Typ Mensch die andere Person mag.~You ask what type of person the other person likes.
+a2|dating|experience|27,28|취향과 만남 경험~Vorlieben und Dating-Erfahrungen~Preferences and dating experiences|어떤 사람에게 끌리는지 물어봐요.~Du fragst, auf welchen Typ Mensch die andere Person steht.~You ask what type of person the other person likes.
 a2|interview|application|29,30|면접 일정과 지원처~Termin und Bewerbung~Interview timing and applications|면접이 잡혔다는 말을 듣고 날짜를 물어봐요.~Du hörst von einem anstehenden Vorstellungsgespräch und fragst nach dem Termin.~You hear about an upcoming interview and ask when it is.
 a2|job_hunting|applications|31,32|희망 회사와 지원서~Wunschunternehmen und Bewerbung~Preferred companies and applications|어떤 회사에 취업하고 싶은지 물어봐요.~Du fragst, bei welcher Art von Unternehmen die andere Person arbeiten möchte.~You ask what kind of company the other person wants to work for.
 a2|moving|logistics|33,34,82,83|집 보기와 이사 일정~Besichtigung und Umzugstermin~Viewing a home and moving dates|이사할 계획을 듣고 어디로 가는지 물어봐요.~Du hörst von einem geplanten Umzug und fragst nach dem Ziel.~You hear about plans to move and ask where the person is moving to.
 a2|moving|contract|78,79,80,81|집 계약 확인~Den Mietvertrag klären~Checking rental terms|관리비가 안내되어 있어요. 인터넷 요금도 포함인지 물어봐요.~Die Nebenkosten sind angegeben. Du fragst, ob Internet enthalten ist.~The maintenance fee is listed. You ask whether internet is included.
-a2|hospital|appointment|35,36|진료 전 확인~Vor dem Arzttermin~Before a medical appointment|진료 이야기를 하며 예약 여부를 물어봐요.~Im Gespräch über einen Arztbesuch fragst du, ob ein Termin vereinbart wurde.~While discussing a clinic visit, you ask whether an appointment was booked.
+a2|hospital|appointment|35,36|진료 전 확인~Vor dem Arzttermin~Before a medical appointment|병원 접수처에서 일해요. 온 환자에게 예약했는지 물어봐요.~Du arbeitest am Empfang einer Arztpraxis und fragst, ob die Person einen Termin hat.~You work at a clinic reception desk and ask whether the patient has an appointment.
 a2|transport|route|37,38,39,40,41,42|길과 환승 묻기~Route und Umsteigen~Routes and transfers|코엑스에 가려고 해요. 지하철 몇 호선을 타는지 물어봐요.~Du möchtest zum COEX und fragst nach der passenden U-Bahn-Linie.~You want to get to COEX and ask which subway line to take.
 a2|shopping|purchase|43,44,45,46,47,48|가격과 교환~Preis und Umtausch~Prices and exchanges|가격이 조금 비싸다고 느껴요. 값을 깎아 달라고 부탁해요.~Dir ist der Preis etwas zu hoch. Du bittest um einen Preisnachlass.~You find the price a little high and ask for a discount.
 a2|phone|contact|49,50,51,52|전화 연결과 메시지~Verbinden und Nachrichten~Connecting calls and messages|전화를 걸었어요. 현우 씨와 통화하고 싶어요.~Du rufst an und möchtest mit Hyunwoo sprechen.~You call and ask to speak to Hyunwoo.
@@ -91,7 +91,7 @@ a2|theme_park_date|waterqueue|90,91,92,93|물놀이와 줄 기다리기~Wasserba
 ROWS += '''
 b1|weather|season|1,13|날씨와 산책~Wetter und Spaziergänge~Weather and walks|산책하기 좋은 날씨라며 상대의 공감을 구해요.~Du findest das Wetter ideal zum Spazierengehen und suchst Zustimmung.~You comment that the weather is perfect for a walk and invite agreement.
 b1|mood|day|2,14|하루와 피로~Der Tag und die Müdigkeit~The day and fatigue|하루가 어땠는지 상대에게 정중하게 물어봐요.~Du erkundigst dich höflich, wie der Tag der anderen Person war.~You politely ask how the other person's day was.
-b1|weekend|rest|3,15|쉬는 날 보내기~Freie Tage gestalten~Spending days off|보통 쉬는 날을 어떻게 보내는지 물어봐요.~Du fragst, wie die andere Person gewöhnlich freie Tage verbringt.~You ask how the other person usually spends days off.
+b1|weekend|rest|3,15|쉬는 날 보내기~Freie Tage gestalten~Spending days off|보통 쉬는 날을 어떻게 보내는지 물어봐요.~Du fragst, wie die andere Person normalerweise ihre freien Tage verbringt.~You ask how the other person usually spends days off.
 b1|food|recommend|4,16|먹어 본 음식과 추천~Essen und Empfehlungen~Food experiences and recommendations|최근에 맛있게 먹은 음식이 있는지 물어봐요.~Du fragst nach etwas, das der anderen Person kürzlich gut geschmeckt hat.~You ask whether the other person has eaten anything especially good recently.
 b1|daily|rhythm|5,17|하루의 리듬~Der Rhythmus des Tages~The rhythm of the day|아침 커피가 맛있었어요. 덕분에 하루가 기분 좋게 시작됐다고 말해요.~Der Kaffee war gut und hat dir einen schönen Start in den Tag beschert.~The morning coffee tasted good and made for a pleasant start to your day.
 b1|screen|recommend|6,18|볼 만한 작품 추천~Sehenswerte Serien und Filme~Recommending something to watch|요즘 볼 만한 드라마를 추천받고 싶어요.~Du suchst eine sehenswerte Serie.~You want a recommendation for a drama worth watching these days.
@@ -294,7 +294,7 @@ a2.interview.application|면접은 어디에서 봐요?|면접 결과 언제 나
 a2.job_hunting.applications|어떤 회사에 다녔어요?|그 회사는 어디에 있어요?
 a2.moving.logistics|언제 이사 가요?|누구랑 이사 가요?
 a2.moving.contract|인터넷 요금은 언제 내요?|관리비는 매달 달라져요?
-a2.hospital.appointment|진료 다 받았어요?|예약을 취소할 거예요?
+a2.hospital.appointment|진료 다 받으셨어요?|예약을 취소하실 거예요?
 a2.transport.route|코엑스 근처 역에서는 몇 번 출구로 나가요?|코엑스에서 지하철은 몇 시에 끊겨요?
 a2.shopping.purchase|비싸도 괜찮아요. 그냥 살게요.|조금 비싸니까 다른 걸 보여 주세요.
 a2.phone.contact|현우 씨가 전화하셨나요?|현우 씨에게 제 번호를 알려 주세요.
@@ -323,7 +323,7 @@ b1.dating.gettingtoknow|지금 만나는 사람과 어디서 만났어요?|이�
 b1.interview.prepare|면접 결과를 많이 기다렸어요?|면접은 이미 다 끝났어요?
 b1.job_hunting.requirements|다음 주 면접 장소가 어디예요?|취업하면 첫 월급은 어디에 쓸 거예요?
 b1.moving.settling|새 집에는 언제 이사할 거예요?|예전에 살던 집은 얼마나 컸어요?
-b1.hospital.symptoms|증상은 지금 얼마나 심해요?|증상이 어느 부위에 있어요?
+b1.hospital.symptoms|지금 얼마나 아프세요?|어디가 제일 아프세요?
 b1.transport.commute|이 버스가 시청역에서 출발하는지 아세요?|시청역에서 버스가 몇 시에 끊기는지 아세요?
 b1.shopping.purchase|이 상품은 포장이나 배송이 가능한가요?|이 상품은 할인이나 적립이 가능한가요?
 b1.shopping.repair|수리가 오늘 안에 반드시 끝나는지 확인할 수 있을까요?|수리 기사님이 지난번에 언제 왔는지 알 수 있을까요?
@@ -640,7 +640,7 @@ def build():
                 'options': [meaning(o) for o in options],
                 'correctIndex': options.index(p),
                 'explanation': {
-                    'ko': f'이 표현의 내용은 “{p["ko"]}”입니다. 시간, 대상, 질문인지 진술인지까지 함께 확인하세요.',
+                    'ko': f'“{p["ko"]}”의 뜻을 그대로 옮긴 선택지가 정답이에요. 언제 일인지, 누구 이야기인지, 묻는 말인지 말하는 말인지도 함께 확인하세요.',
                     'de': f'Gemeint ist: {pm["de"]} Achte auch darauf, wann etwas passiert, wer oder was gemeint ist und ob es eine Frage oder eine Aussage ist.',
                     'en': f'The meaning is: {pm["en"]} Pay attention to the time reference, who or what is being referred to, and whether it is a question or a statement.',
                 },
@@ -649,7 +649,7 @@ def build():
             if p['id'] in nuance:
                 authored = nuance[p['id']]
                 q = questions[-1]
-                q['prompt'] = {lang: f'“{p["ko"]}”\n{authored["prompt"][lang]}' for lang in ('ko','de','en')}
+                q['prompt'] = {lang: (f'„{p["ko"]}“' if lang == 'de' else f'“{p["ko"]}”') + f'\n{authored["prompt"][lang]}' for lang in ('ko','de','en')}
                 opts = authored['options']
                 q['options'] = opts[offset:] + opts[:offset]
                 q['correctIndex'] = q['options'].index(opts[0])
@@ -667,7 +667,7 @@ def build():
             'prompt': {
                 'ko': scene_tri['ko'] + '\n이 뜻을 가장 정확히 전하는 표현은 무엇인가요?',
                 'de': scene_tri['de'] + '\nWelche Äußerung drückt genau diese Absicht aus?',
-                'en': scene_tri['en'] + '\nWhich expression conveys this precise intention?',
+                'en': scene_tri['en'] + '\nWhich expression says exactly this?',
             },
             'options': [{lang: o for lang in ('ko', 'de', 'en')} for o in options],
             'correctIndex': options.index(anchor['ko']),

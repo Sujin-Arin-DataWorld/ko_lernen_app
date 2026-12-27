@@ -139,14 +139,14 @@ class ScenarioGrammarLevelContractTest(unittest.TestCase):
             if "b1_w10_insurance" in item.get("contentIds", [])
         )
         encoded = json.dumps(lesson, ensure_ascii=False)
-        ko = "보험 내용과 받은 진료를 먼저 확인해야 해요. 확인한 뒤에 알려 드릴게요."
+        ko = "가입하신 보험 내용하고 진료 내역을 먼저 확인해 볼게요. 확인되면 바로 알려 드릴게요."
         de = (
-            "Wir müssen zuerst Ihren Tarif und die Behandlung prüfen. "
-            "Danach kann ich Ihnen Bescheid geben."
+            "Ich prüfe zuerst Ihren Tarif und die Behandlungsdaten. "
+            "Sobald ich es weiß, sage ich Ihnen Bescheid."
         )
         en = (
-            "We need to check your coverage and the treatment first. "
-            "Then I can let you know."
+            "I'll check your policy and treatment record first. "
+            "I'll let you know as soon as I know."
         )
         self.assertIn(ko, encoded)
         self.assertIn(de, encoded)

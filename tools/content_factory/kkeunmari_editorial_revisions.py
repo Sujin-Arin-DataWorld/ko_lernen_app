@@ -14,11 +14,19 @@ NOUN_GLOSSES = ROOT / 'tools/content_factory/review/kkeunmari_noun_glosses.tsv'
 # Retain dictionary recognition and glosses when a learner chooses these terms.
 # Random character turns lack the setting needed for historical titles,
 # socially marked forms of address, and sensitive terms.
+# The third group are rare or dated noun senses whose spoken form a learner
+# hears as something else (a swear word, a verb form, a particle, an
+# interjection or a number phrase), so a character never opens with them.
 LEARNER_INITIATED = {
     '강간', '계집', '난쟁이', '살인', '살해', '섹스', '아가리', '암살', '염병',
     '인디언', '자살', '창녀',
     '각하', '니들', '당신', '동무', '마누라', '마님', '마마', '아씨', '애비', '여보',
     '자네', '전하', '폐하',
+    '가야', '가이', '간의', '갈래', '공이', '굴지', '꼬부랑', '남아', '두개', '드림',
+    '등에', '레지', '마담', '마실', '먹지', '변한', '본적', '살기', '성은', '시발',
+    '아악', '아참', '양은', '어우', '오기', '오오', '용의', '위의', '이비', '인해',
+    '일어', '작고', '적의', '전의', '죽기', '중인', '차로', '타기', '터무니', '파란',
+    '하오', '한대',
 }
 
 # Subtitle frequency counts common grammatical fragments, not these rare

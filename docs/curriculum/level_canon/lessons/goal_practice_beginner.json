@@ -678,11 +678,11 @@
         "en": "As the visitor, ask if you can come over today. Then play the person at home. Turn down the visit politely and explain why."
       },
       "sourceKo": "친구는 오늘 집에 놀러 오고 싶어요. 나는 감기에 걸려서 쉬어야 해요.",
-      "modelKo": "오늘 집에 놀러 가도 돼요? / 미안해요. 감기에 걸렸기 때문에 오늘은 좀 어려워요. 다음에 와 주세요.",
+      "modelKo": "오늘 집에 놀러 가도 돼요? / 미안해요. 감기 때문에 오늘은 좀 어려워요. 다음에 놀러 오세요.",
       "feedback": {
-        "ko": "가도 돼요?는 허락을 구해요. 감기에 걸렸기 때문에처럼 이유를 덧붙이고, 오늘은 어렵다는 답을 했나요?",
-        "de": "Mit 가도 돼요? bittest du um Erlaubnis. Sag in deiner Antwort, warum es heute nicht geht, zum Beispiel mit 감기에 걸렸기 때문에.",
-        "en": "가도 돼요? asks permission. In your reply, say why a visit won’t work today, for example with 감기에 걸렸기 때문에."
+        "ko": "가도 돼요?는 허락을 구해요. 감기 때문에처럼 이유를 덧붙이고, 오늘은 어렵다는 답을 했나요?",
+        "de": "Mit 가도 돼요? bittest du um Erlaubnis. Sag in deiner Antwort, warum es heute nicht geht, zum Beispiel mit 감기 때문에.",
+        "en": "가도 돼요? asks permission. In your reply, say why a visit won’t work today, for example with 감기 때문에."
       },
       "responseMode": "recorded"
     }

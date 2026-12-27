@@ -781,7 +781,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-는다는 문장 만들기",
@@ -820,9 +820,9 @@
               "오차가 모두 사라졌음이 검증되었다."
             ],
             "explanation": {
-              "ko": "예: 오차가 모두 사라진다는 주장은 아직 검증되지 않았다. 의미가 다른 예: 오차가 모두 사라졌음이 검증되었다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 오차가 모두 사라진다는 주장은 아직 검증되지 않았다. Meaning or register error: 오차가 모두 사라졌음이 검증되었다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 오차가 모두 사라진다는 주장은 아직 검증되지 않았다. Fehler bei Bedeutung oder Register: 오차가 모두 사라졌음이 검증되었다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 오차가 모두 사라진다는 주장은 아직 검증되지 않았다. 뜻이나 말투가 달라진 예: 오차가 모두 사라졌음이 검증되었다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 오차가 모두 사라진다는 주장은 아직 검증되지 않았다. Wrong meaning or register: 오차가 모두 사라졌음이 검증되었다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 오차가 모두 사라진다는 주장은 아직 검증되지 않았다. Falsch in Bedeutung oder Ton: 오차가 모두 사라졌음이 검증되었다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -849,9 +849,9 @@
               "비용이 절반으로 줄었음이 입증되었다."
             ],
             "explanation": {
-              "ko": "예: 비용이 절반으로 줄어든다는 설명에는 계산 근거가 없다. 의미가 다른 예: 비용이 절반으로 줄었음이 입증되었다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 비용이 절반으로 줄어든다는 설명에는 계산 근거가 없다. Meaning or register error: 비용이 절반으로 줄었음이 입증되었다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 비용이 절반으로 줄어든다는 설명에는 계산 근거가 없다. Fehler bei Bedeutung oder Register: 비용이 절반으로 줄었음이 입증되었다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 비용이 절반으로 줄어든다는 설명에는 계산 근거가 없다. 뜻이나 말투가 달라진 예: 비용이 절반으로 줄었음이 입증되었다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 비용이 절반으로 줄어든다는 설명에는 계산 근거가 없다. Wrong meaning or register: 비용이 절반으로 줄었음이 입증되었다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 비용이 절반으로 줄어든다는 설명에는 계산 근거가 없다. Falsch in Bedeutung oder Ton: 비용이 절반으로 줄었음이 입증되었다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -867,7 +867,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-이라야 문장 만들기",
@@ -906,9 +906,9 @@
               "등록 연구원이면 반드시 승인된다."
             ],
             "explanation": {
-              "ko": "예: 등록 연구원이라야 신청할 수 있다. 의미가 다른 예: 등록 연구원이면 반드시 승인된다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 등록 연구원이라야 신청할 수 있다. Meaning or register error: 등록 연구원이면 반드시 승인된다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 등록 연구원이라야 신청할 수 있다. Fehler bei Bedeutung oder Register: 등록 연구원이면 반드시 승인된다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 등록 연구원이라야 신청할 수 있다. 뜻이나 말투가 달라진 예: 등록 연구원이면 반드시 승인된다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 등록 연구원이라야 신청할 수 있다. Wrong meaning or register: 등록 연구원이면 반드시 승인된다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 등록 연구원이라야 신청할 수 있다. Falsch in Bedeutung oder Ton: 등록 연구원이면 반드시 승인된다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -935,9 +935,9 @@
               "지정 검토자는 교육을 받지 않아도 된다."
             ],
             "explanation": {
-              "ko": "예: 지정 검토자라야 원본을 열람할 수 있다. 의미가 다른 예: 지정 검토자는 교육을 받지 않아도 된다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 지정 검토자라야 원본을 열람할 수 있다. Meaning or register error: 지정 검토자는 교육을 받지 않아도 된다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 지정 검토자라야 원본을 열람할 수 있다. Fehler bei Bedeutung oder Register: 지정 검토자는 교육을 받지 않아도 된다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 지정 검토자라야 원본을 열람할 수 있다. 뜻이나 말투가 달라진 예: 지정 검토자는 교육을 받지 않아도 된다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 지정 검토자라야 원본을 열람할 수 있다. Wrong meaning or register: 지정 검토자는 교육을 받지 않아도 된다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 지정 검토자라야 원본을 열람할 수 있다. Falsch in Bedeutung oder Ton: 지정 검토자는 교육을 받지 않아도 된다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -953,7 +953,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-되 문장 만들기",
@@ -992,9 +992,9 @@
               "요약과 식별 정보를 모두 공개한다."
             ],
             "explanation": {
-              "ko": "예: 요약은 공개하되 식별 정보는 제외한다. 의미가 다른 예: 요약과 식별 정보를 모두 공개한다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 요약은 공개하되 식별 정보는 제외한다. Meaning or register error: 요약과 식별 정보를 모두 공개한다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 요약은 공개하되 식별 정보는 제외한다. Fehler bei Bedeutung oder Register: 요약과 식별 정보를 모두 공개한다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 요약은 공개하되 식별 정보는 제외한다. 뜻이나 말투가 달라진 예: 요약과 식별 정보를 모두 공개한다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 요약은 공개하되 식별 정보는 제외한다. Wrong meaning or register: 요약과 식별 정보를 모두 공개한다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 요약은 공개하되 식별 정보는 제외한다. Falsch in Bedeutung oder Ton: 요약과 식별 정보를 모두 공개한다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1021,9 +1021,9 @@
               "사본과 원본을 모두 반출한다."
             ],
             "explanation": {
-              "ko": "예: 사본은 제공하되 원본은 반출하지 않는다. 의미가 다른 예: 사본과 원본을 모두 반출한다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 사본은 제공하되 원본은 반출하지 않는다. Meaning or register error: 사본과 원본을 모두 반출한다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 사본은 제공하되 원본은 반출하지 않는다. Fehler bei Bedeutung oder Register: 사본과 원본을 모두 반출한다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 사본은 제공하되 원본은 반출하지 않는다. 뜻이나 말투가 달라진 예: 사본과 원본을 모두 반출한다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 사본은 제공하되 원본은 반출하지 않는다. Wrong meaning or register: 사본과 원본을 모두 반출한다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 사본은 제공하되 원본은 반출하지 않는다. Falsch in Bedeutung oder Ton: 사본과 원본을 모두 반출한다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1039,7 +1039,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "를 막론하고 문장 만들기",
@@ -1078,9 +1078,9 @@
               "등록 여부를 막론하고 누구나 신청할 수 있다."
             ],
             "explanation": {
-              "ko": "예: 전공을 막론하고 등록 연구원은 신청할 수 있다. 의미가 다른 예: 등록 여부를 막론하고 누구나 신청할 수 있다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 전공을 막론하고 등록 연구원은 신청할 수 있다. Meaning or register error: 등록 여부를 막론하고 누구나 신청할 수 있다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 전공을 막론하고 등록 연구원은 신청할 수 있다. Fehler bei Bedeutung oder Register: 등록 여부를 막론하고 누구나 신청할 수 있다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 전공을 막론하고 등록 연구원은 신청할 수 있다. 뜻이나 말투가 달라진 예: 등록 여부를 막론하고 누구나 신청할 수 있다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 전공을 막론하고 등록 연구원은 신청할 수 있다. Wrong meaning or register: 등록 여부를 막론하고 누구나 신청할 수 있다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 전공을 막론하고 등록 연구원은 신청할 수 있다. Falsch in Bedeutung oder Ton: 등록 여부를 막론하고 누구나 신청할 수 있다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1107,9 +1107,9 @@
               "교육 여부를 막론하고 누구나 참석할 수 있다."
             ],
             "explanation": {
-              "ko": "예: 소속을 막론하고 교육 이수자는 설명회에 참석할 수 있다. 의미가 다른 예: 교육 여부를 막론하고 누구나 참석할 수 있다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 소속을 막론하고 교육 이수자는 설명회에 참석할 수 있다. Meaning or register error: 교육 여부를 막론하고 누구나 참석할 수 있다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 소속을 막론하고 교육 이수자는 설명회에 참석할 수 있다. Fehler bei Bedeutung oder Register: 교육 여부를 막론하고 누구나 참석할 수 있다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 소속을 막론하고 교육 이수자는 설명회에 참석할 수 있다. 뜻이나 말투가 달라진 예: 교육 여부를 막론하고 누구나 참석할 수 있다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 소속을 막론하고 교육 이수자는 설명회에 참석할 수 있다. Wrong meaning or register: 교육 여부를 막론하고 누구나 참석할 수 있다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 소속을 막론하고 교육 이수자는 설명회에 참석할 수 있다. Falsch in Bedeutung oder Ton: 교육 여부를 막론하고 누구나 참석할 수 있다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1125,7 +1125,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "는 마당에 문장 만들기",
@@ -1164,9 +1164,9 @@
               "정의가 모두 같으므로 결과를 통합한다."
             ],
             "explanation": {
-              "ko": "예: 정의부터 서로 다른 마당에 결과를 한데 묶을 수는 없다. 의미가 다른 예: 정의가 모두 같으므로 결과를 통합한다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 정의부터 서로 다른 마당에 결과를 한데 묶을 수는 없다. Meaning or register error: 정의가 모두 같으므로 결과를 통합한다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 정의부터 서로 다른 마당에 결과를 한데 묶을 수는 없다. Fehler bei Bedeutung oder Register: 정의가 모두 같으므로 결과를 통합한다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 정의부터 서로 다른 마당에 결과를 한데 묶을 수는 없다. 뜻이나 말투가 달라진 예: 정의가 모두 같으므로 결과를 통합한다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 정의부터 서로 다른 마당에 결과를 한데 묶을 수는 없다. Wrong meaning or register: 정의가 모두 같으므로 결과를 통합한다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 정의부터 서로 다른 마당에 결과를 한데 묶을 수는 없다. Falsch in Bedeutung oder Ton: 정의가 모두 같으므로 결과를 통합한다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1193,9 +1193,9 @@
               "근거가 충분하므로 결론을 확정한다."
             ],
             "explanation": {
-              "ko": "예: 근거가 빠진 마당에 결론을 확정하기는 어렵다. 의미가 다른 예: 근거가 충분하므로 결론을 확정한다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 근거가 빠진 마당에 결론을 확정하기는 어렵다. Meaning or register error: 근거가 충분하므로 결론을 확정한다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 근거가 빠진 마당에 결론을 확정하기는 어렵다. Fehler bei Bedeutung oder Register: 근거가 충분하므로 결론을 확정한다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 근거가 빠진 마당에 결론을 확정하기는 어렵다. 뜻이나 말투가 달라진 예: 근거가 충분하므로 결론을 확정한다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 근거가 빠진 마당에 결론을 확정하기는 어렵다. Wrong meaning or register: 근거가 충분하므로 결론을 확정한다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 근거가 빠진 마당에 결론을 확정하기는 어렵다. Falsch in Bedeutung oder Ton: 근거가 충분하므로 결론을 확정한다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1211,7 +1211,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-느니만큼 문장 만들기",
@@ -1250,9 +1250,9 @@
               "여러 기관이 쓰므로 모든 기준을 없애야 한다."
             ],
             "explanation": {
-              "ko": "예: 여러 기관이 함께 쓰느니만큼 용어의 경계를 명시해야 한다. 의미가 다른 예: 여러 기관이 쓰므로 모든 기준을 없애야 한다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 여러 기관이 함께 쓰느니만큼 용어의 경계를 명시해야 한다. Meaning or register error: 여러 기관이 쓰므로 모든 기준을 없애야 한다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 여러 기관이 함께 쓰느니만큼 용어의 경계를 명시해야 한다. Fehler bei Bedeutung oder Register: 여러 기관이 쓰므로 모든 기준을 없애야 한다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 여러 기관이 함께 쓰느니만큼 용어의 경계를 명시해야 한다. 뜻이나 말투가 달라진 예: 여러 기관이 쓰므로 모든 기준을 없애야 한다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 여러 기관이 함께 쓰느니만큼 용어의 경계를 명시해야 한다. Wrong meaning or register: 여러 기관이 쓰므로 모든 기준을 없애야 한다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 여러 기관이 함께 쓰느니만큼 용어의 경계를 명시해야 한다. Falsch in Bedeutung oder Ton: 여러 기관이 쓰므로 모든 기준을 없애야 한다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1279,9 +1279,9 @@
               "영향이 큰 사안이므로 모든 예외를 삭제한다."
             ],
             "explanation": {
-              "ko": "예: 영향이 큰 사안이니만큼 적용 범위를 확인해야 한다. 의미가 다른 예: 영향이 큰 사안이므로 모든 예외를 삭제한다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 영향이 큰 사안이니만큼 적용 범위를 확인해야 한다. Meaning or register error: 영향이 큰 사안이므로 모든 예외를 삭제한다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 영향이 큰 사안이니만큼 적용 범위를 확인해야 한다. Fehler bei Bedeutung oder Register: 영향이 큰 사안이므로 모든 예외를 삭제한다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 영향이 큰 사안이니만큼 적용 범위를 확인해야 한다. 뜻이나 말투가 달라진 예: 영향이 큰 사안이므로 모든 예외를 삭제한다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 영향이 큰 사안이니만큼 적용 범위를 확인해야 한다. Wrong meaning or register: 영향이 큰 사안이므로 모든 예외를 삭제한다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 영향이 큰 사안이니만큼 적용 범위를 확인해야 한다. Falsch in Bedeutung oder Ton: 영향이 큰 사안이므로 모든 예외를 삭제한다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1383,7 +1383,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-기 문장 만들기",
@@ -1422,9 +1422,9 @@
               "기록팀은 날짜 확인과 승인을 담당한다."
             ],
             "explanation": {
-              "ko": "예: 기록팀은 제출 날짜를 확인하는 일을 맡았다. 승인 주체는 적혀 있지 않다. 의미가 다른 예: 기록팀은 날짜 확인과 승인을 담당한다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 기록팀은 제출 날짜를 확인하는 일을 맡았다. 승인 주체는 적혀 있지 않다. Meaning or register error: 기록팀은 날짜 확인과 승인을 담당한다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 기록팀은 제출 날짜를 확인하는 일을 맡았다. 승인 주체는 적혀 있지 않다. Fehler bei Bedeutung oder Register: 기록팀은 날짜 확인과 승인을 담당한다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 기록팀은 제출 날짜를 확인하는 일을 맡았다. 승인 주체는 적혀 있지 않다. 뜻이나 말투가 달라진 예: 기록팀은 날짜 확인과 승인을 담당한다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 기록팀은 제출 날짜를 확인하는 일을 맡았다. 승인 주체는 적혀 있지 않다. Wrong meaning or register: 기록팀은 날짜 확인과 승인을 담당한다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 기록팀은 제출 날짜를 확인하는 일을 맡았다. 승인 주체는 적혀 있지 않다. Falsch in Bedeutung oder Ton: 기록팀은 날짜 확인과 승인을 담당한다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1451,9 +1451,9 @@
               "연구팀은 재현과 배포 결정을 맡는다."
             ],
             "explanation": {
-              "ko": "예: 연구팀은 결과를 재현하는 것을 목표로 삼았다. 배포 결정자는 명시되지 않았다. 의미가 다른 예: 연구팀은 재현과 배포 결정을 맡는다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 연구팀은 결과를 재현하는 것을 목표로 삼았다. 배포 결정자는 명시되지 않았다. Meaning or register error: 연구팀은 재현과 배포 결정을 맡는다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 연구팀은 결과를 재현하는 것을 목표로 삼았다. 배포 결정자는 명시되지 않았다. Fehler bei Bedeutung oder Register: 연구팀은 재현과 배포 결정을 맡는다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 연구팀은 결과를 재현하는 것을 목표로 삼았다. 배포 결정자는 명시되지 않았다. 뜻이나 말투가 달라진 예: 연구팀은 재현과 배포 결정을 맡는다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 연구팀은 결과를 재현하는 것을 목표로 삼았다. 배포 결정자는 명시되지 않았다. Wrong meaning or register: 연구팀은 재현과 배포 결정을 맡는다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 연구팀은 결과를 재현하는 것을 목표로 삼았다. 배포 결정자는 명시되지 않았다. Falsch in Bedeutung oder Ton: 연구팀은 재현과 배포 결정을 맡는다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1467,7 +1467,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "정의·필요조건·단서 복원",
@@ -1475,9 +1475,9 @@
         "de": "Definitionen, Bedingungen und Vorbehalte rekonstruieren"
       },
       "teaching": {
-        "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-        "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-        "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+        "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+        "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+        "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -1509,9 +1509,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -1537,9 +1537,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -1565,9 +1565,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -1593,9 +1593,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -1621,9 +1621,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -1649,9 +1649,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -1677,9 +1677,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           }
         ]
@@ -1711,9 +1711,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -1739,9 +1739,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -1767,9 +1767,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -1795,9 +1795,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -1823,9 +1823,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -1851,9 +1851,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -1879,9 +1879,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           }
         ]
@@ -1895,7 +1895,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "학습용 약정과 요약의 적용 범위",
@@ -1903,9 +1903,9 @@
         "de": "Geltungsbereich fiktiver Bedingungen und Zusammenfassungen"
       },
       "teaching": {
-        "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-        "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-        "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+        "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+        "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+        "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -1937,9 +1937,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -1965,9 +1965,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -1993,9 +1993,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -2021,9 +2021,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -2049,9 +2049,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -2077,9 +2077,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           }
         ]
@@ -2111,9 +2111,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -2139,9 +2139,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -2167,9 +2167,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -2195,9 +2195,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -2223,9 +2223,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -2251,9 +2251,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           }
         ]
@@ -2267,7 +2267,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "전문 정의·재현·인과의 경계",
@@ -2275,9 +2275,9 @@
         "de": "Grenzen von Definition, Reproduktion und Kausalität"
       },
       "teaching": {
-        "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-        "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-        "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+        "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+        "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+        "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -2309,9 +2309,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -2337,9 +2337,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -2365,9 +2365,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -2393,9 +2393,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -2421,9 +2421,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           }
         ]
@@ -2455,9 +2455,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -2483,9 +2483,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -2511,9 +2511,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -2539,9 +2539,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           },
           {
@@ -2567,9 +2567,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "제시된 가상 문서 안에서 정의의 외연·필요조건·충분조건·단서를 나누세요. 무관한 범주는 명시된 범주뿐입니다. 인용된 주장은 사실과 다르고, 미상 행위자와 결정은 미상으로 남깁니다.",
-              "en": "Within these fictional documents, separate definitional extension, necessary conditions, sufficient conditions and provisos. Only the named category is irrelevant. A quoted claim is not a fact; keep unknown actors and decisions unknown.",
-              "de": "Trenne innerhalb der fiktiven Unterlagen Begriffsumfang, notwendige und hinreichende Bedingungen sowie Vorbehalte. Nur die genannte Kategorie ist unerheblich. Zitierte Behauptungen sind keine Tatsachen; lasse unbekannte Zuständige und Entscheidungen offen."
+              "ko": "가상 문서 안에서 용어가 어디까지를 가리키는지, 꼭 있어야 하는 조건과 그것만으로 충분한 조건, 단서를 나눠 보세요. 상관없다고 한 건 문서가 밝힌 범주뿐이에요. 인용한 주장은 사실과 다르고, 누가 했는지 모르는 일과 결정은 모르는 채로 둬요.",
+              "en": "In these fictional documents, sort out how far each term reaches, which conditions are necessary, which are enough on their own, and which provisos apply. Only the category the text names is irrelevant. A quoted claim is not a fact, and if you don’t know who acted or decided, leave it open.",
+              "de": "Kläre in den fiktiven Unterlagen, wie weit ein Begriff reicht, welche Bedingungen notwendig und welche allein ausreichend sind und welche Vorbehalte gelten. Unerheblich ist nur die Kategorie, die der Text ausdrücklich nennt. Eine zitierte Behauptung ist keine Tatsache, und wer unbekannt handelt oder entscheidet, bleibt unbekannt."
             }
           }
         ]

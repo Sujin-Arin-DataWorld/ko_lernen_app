@@ -17,8 +17,8 @@
       "phaseId": "KP01",
       "course": {
         "ko": "저는 학생이에요.",
-        "de": "Ich bin Schüler/in oder Student/in.",
-        "en": "I am a student."
+        "de": "Ich studiere.",
+        "en": "I'm a student."
       },
       "smalltalk": {
         "id": "smalltalk_a1_0004",
@@ -146,7 +146,7 @@
       "phaseId": "KP05",
       "course": {
         "ko": "학생증이 있으면 할인돼요.",
-        "de": "Mit einem Studierenden- oder Schülerausweis gibt es eine Ermäßigung.",
+        "de": "Mit Schüler- oder Studierendenausweis gibt es Rabatt.",
         "en": "You get a discount if you have a student ID."
       },
       "smalltalk": {
@@ -274,9 +274,9 @@
     "B1": {
       "phaseId": "KP09",
       "course": {
-        "ko": "나는 지금 옛 사진을 본다.",
-        "de": "Ich sehe mir gerade alte Fotos an.",
-        "en": "I am looking at old photos now."
+        "ko": "나는 요즘 옛날 사진을 자주 본다.",
+        "de": "In letzter Zeit schaue ich mir oft alte Fotos an.",
+        "en": "These days I often look at old photos."
       },
       "smalltalk": {
         "id": "smalltalk_b1_0002",

@@ -1337,7 +1337,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-네2 문장 만들기",
@@ -1376,9 +1376,9 @@
               "전혀 준비하지 않았네."
             ],
             "explanation": {
-              "ko": "예: 생각보다 꼼꼼하게 준비했네. 의미가 다른 예: 전혀 준비하지 않았네. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 생각보다 꼼꼼하게 준비했네. Meaning or register error: 전혀 준비하지 않았네. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 생각보다 꼼꼼하게 준비했네. Fehler bei Bedeutung oder Register: 전혀 준비하지 않았네. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 생각보다 꼼꼼하게 준비했네. 뜻이나 말투가 달라진 예: 전혀 준비하지 않았네. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 생각보다 꼼꼼하게 준비했네. Wrong meaning or register: 전혀 준비하지 않았네. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 생각보다 꼼꼼하게 준비했네. Falsch in Bedeutung oder Ton: 전혀 준비하지 않았네. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1405,9 +1405,9 @@
               "일정이 그대로네."
             ],
             "explanation": {
-              "ko": "예: 또 일정을 바꿨네. 의미가 다른 예: 일정이 그대로네. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 또 일정을 바꿨네. Meaning or register error: 일정이 그대로네. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 또 일정을 바꿨네. Fehler bei Bedeutung oder Register: 일정이 그대로네. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 또 일정을 바꿨네. 뜻이나 말투가 달라진 예: 일정이 그대로네. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 또 일정을 바꿨네. Wrong meaning or register: 일정이 그대로네. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 또 일정을 바꿨네. Falsch in Bedeutung oder Ton: 일정이 그대로네. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1423,7 +1423,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-는걸 문장 만들기",
@@ -1462,9 +1462,9 @@
               "직접 해 보니 생각대로 쉬운걸."
             ],
             "explanation": {
-              "ko": "예: 직접 해 보니 생각보다 어려운걸. 의미가 다른 예: 직접 해 보니 생각대로 쉬운걸. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 직접 해 보니 생각보다 어려운걸. Meaning or register error: 직접 해 보니 생각대로 쉬운걸. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 직접 해 보니 생각보다 어려운걸. Fehler bei Bedeutung oder Register: 직접 해 보니 생각대로 쉬운걸. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 직접 해 보니 생각보다 어려운걸. 뜻이나 말투가 달라진 예: 직접 해 보니 생각대로 쉬운걸. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 직접 해 보니 생각보다 어려운걸. Wrong meaning or register: 직접 해 보니 생각대로 쉬운걸. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 직접 해 보니 생각보다 어려운걸. Falsch in Bedeutung oder Ton: 직접 해 보니 생각대로 쉬운걸. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1491,9 +1491,9 @@
               "안쪽에도 전혀 자리가 없는걸."
             ],
             "explanation": {
-              "ko": "예: 안쪽에는 아직 남아 있는걸. 의미가 다른 예: 안쪽에도 전혀 자리가 없는걸. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 안쪽에는 아직 남아 있는걸. Meaning or register error: 안쪽에도 전혀 자리가 없는걸. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 안쪽에는 아직 남아 있는걸. Fehler bei Bedeutung oder Register: 안쪽에도 전혀 자리가 없는걸. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 안쪽에는 아직 남아 있는걸. 뜻이나 말투가 달라진 예: 안쪽에도 전혀 자리가 없는걸. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 안쪽에는 아직 남아 있는걸. Wrong meaning or register: 안쪽에도 전혀 자리가 없는걸. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 안쪽에는 아직 남아 있는걸. Falsch in Bedeutung oder Ton: 안쪽에도 전혀 자리가 없는걸. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1509,7 +1509,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-으려고2 문장 만들기",
@@ -1548,9 +1548,9 @@
               "그 많은 일을 반드시 혼자 다 해."
             ],
             "explanation": {
-              "ko": "예: 그 많은 일을 혼자 다 하려고? 의미가 다른 예: 그 많은 일을 반드시 혼자 다 해. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그 많은 일을 혼자 다 하려고? Meaning or register error: 그 많은 일을 반드시 혼자 다 해. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그 많은 일을 혼자 다 하려고? Fehler bei Bedeutung oder Register: 그 많은 일을 반드시 혼자 다 해. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 그 많은 일을 혼자 다 하려고? 뜻이나 말투가 달라진 예: 그 많은 일을 반드시 혼자 다 해. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 그 많은 일을 혼자 다 하려고? Wrong meaning or register: 그 많은 일을 반드시 혼자 다 해. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 그 많은 일을 혼자 다 하려고? Falsch in Bedeutung oder Ton: 그 많은 일을 반드시 혼자 다 해. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1577,9 +1577,9 @@
               "지금 혼자 출발하지 마."
             ],
             "explanation": {
-              "ko": "예: 지금 혼자 출발하려고? 의미가 다른 예: 지금 혼자 출발하지 마. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 지금 혼자 출발하려고? Meaning or register error: 지금 혼자 출발하지 마. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 지금 혼자 출발하려고? Fehler bei Bedeutung oder Register: 지금 혼자 출발하지 마. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 지금 혼자 출발하려고? 뜻이나 말투가 달라진 예: 지금 혼자 출발하지 마. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 지금 혼자 출발하려고? Wrong meaning or register: 지금 혼자 출발하지 마. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 지금 혼자 출발하려고? Falsch in Bedeutung oder Ton: 지금 혼자 출발하지 마. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1595,7 +1595,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-게 생겼다 문장 만들기",
@@ -1634,9 +1634,9 @@
               "약속을 이미 어겼어요."
             ],
             "explanation": {
-              "ko": "예: 이대로라면 약속을 못 지키게 생겼어요. 의미가 다른 예: 약속을 이미 어겼어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이대로라면 약속을 못 지키게 생겼어요. Meaning or register error: 약속을 이미 어겼어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이대로라면 약속을 못 지키게 생겼어요. Fehler bei Bedeutung oder Register: 약속을 이미 어겼어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이대로라면 약속을 못 지키게 생겼어요. 뜻이나 말투가 달라진 예: 약속을 이미 어겼어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이대로라면 약속을 못 지키게 생겼어요. Wrong meaning or register: 약속을 이미 어겼어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이대로라면 약속을 못 지키게 생겼어요. Falsch in Bedeutung oder Ton: 약속을 이미 어겼어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1663,9 +1663,9 @@
               "행사를 이미 미뤘어요."
             ],
             "explanation": {
-              "ko": "예: 비가 계속 오면 행사를 미루게 생겼어요. 의미가 다른 예: 행사를 이미 미뤘어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 비가 계속 오면 행사를 미루게 생겼어요. Meaning or register error: 행사를 이미 미뤘어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 비가 계속 오면 행사를 미루게 생겼어요. Fehler bei Bedeutung oder Register: 행사를 이미 미뤘어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 비가 계속 오면 행사를 미루게 생겼어요. 뜻이나 말투가 달라진 예: 행사를 이미 미뤘어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 비가 계속 오면 행사를 미루게 생겼어요. Wrong meaning or register: 행사를 이미 미뤘어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 비가 계속 오면 행사를 미루게 생겼어요. Falsch in Bedeutung oder Ton: 행사를 이미 미뤘어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1681,7 +1681,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-는 척하다 문장 만들기",
@@ -1720,9 +1720,9 @@
               "그는 내용을 전혀 몰랐다."
             ],
             "explanation": {
-              "ko": "예: 그는 내용을 이미 알았지만 모르는 척했다. 의미가 다른 예: 그는 내용을 전혀 몰랐다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그는 내용을 이미 알았지만 모르는 척했다. Meaning or register error: 그는 내용을 전혀 몰랐다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그는 내용을 이미 알았지만 모르는 척했다. Fehler bei Bedeutung oder Register: 그는 내용을 전혀 몰랐다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 그는 내용을 이미 알았지만 모르는 척했다. 뜻이나 말투가 달라진 예: 그는 내용을 전혀 몰랐다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 그는 내용을 이미 알았지만 모르는 척했다. Wrong meaning or register: 그는 내용을 전혀 몰랐다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 그는 내용을 이미 알았지만 모르는 척했다. Falsch in Bedeutung oder Ton: 그는 내용을 전혀 몰랐다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1749,9 +1749,9 @@
               "그는 실제로 깊은 흥미를 느꼈다."
             ],
             "explanation": {
-              "ko": "예: 그는 지루했지만 흥미롭게 듣는 척했다. 의미가 다른 예: 그는 실제로 깊은 흥미를 느꼈다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그는 지루했지만 흥미롭게 듣는 척했다. Meaning or register error: 그는 실제로 깊은 흥미를 느꼈다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그는 지루했지만 흥미롭게 듣는 척했다. Fehler bei Bedeutung oder Register: 그는 실제로 깊은 흥미를 느꼈다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 그는 지루했지만 흥미롭게 듣는 척했다. 뜻이나 말투가 달라진 예: 그는 실제로 깊은 흥미를 느꼈다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 그는 지루했지만 흥미롭게 듣는 척했다. Wrong meaning or register: 그는 실제로 깊은 흥미를 느꼈다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 그는 지루했지만 흥미롭게 듣는 척했다. Falsch in Bedeutung oder Ton: 그는 실제로 깊은 흥미를 느꼈다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1767,7 +1767,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-기만 하다 문장 만들기",
@@ -1806,9 +1806,9 @@
               "논의가 반복된 뒤 결정이 났다."
             ],
             "explanation": {
-              "ko": "예: 논의가 반복되기만 하고 결정은 나지 않았다. 의미가 다른 예: 논의가 반복된 뒤 결정이 났다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 논의가 반복되기만 하고 결정은 나지 않았다. Meaning or register error: 논의가 반복된 뒤 결정이 났다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 논의가 반복되기만 하고 결정은 나지 않았다. Fehler bei Bedeutung oder Register: 논의가 반복된 뒤 결정이 났다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 논의가 반복되기만 하고 결정은 나지 않았다. 뜻이나 말투가 달라진 예: 논의가 반복된 뒤 결정이 났다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 논의가 반복되기만 하고 결정은 나지 않았다. Wrong meaning or register: 논의가 반복된 뒤 결정이 났다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 논의가 반복되기만 하고 결정은 나지 않았다. Falsch in Bedeutung oder Ton: 논의가 반복된 뒤 결정이 났다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1835,9 +1835,9 @@
               "설명을 듣고 동의한다고 말했다."
             ],
             "explanation": {
-              "ko": "예: 설명을 듣기만 했고 동의한다는 말은 하지 않았다. 의미가 다른 예: 설명을 듣고 동의한다고 말했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 설명을 듣기만 했고 동의한다는 말은 하지 않았다. Meaning or register error: 설명을 듣고 동의한다고 말했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 설명을 듣기만 했고 동의한다는 말은 하지 않았다. Fehler bei Bedeutung oder Register: 설명을 듣고 동의한다고 말했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 설명을 듣기만 했고 동의한다는 말은 하지 않았다. 뜻이나 말투가 달라진 예: 설명을 듣고 동의한다고 말했다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 설명을 듣기만 했고 동의한다는 말은 하지 않았다. Wrong meaning or register: 설명을 듣고 동의한다고 말했다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 설명을 듣기만 했고 동의한다는 말은 하지 않았다. Falsch in Bedeutung oder Ton: 설명을 듣고 동의한다고 말했다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1853,7 +1853,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "따라 문장 만들기",
@@ -1892,9 +1892,9 @@
               "항상 말이 잘 안 나오네요."
             ],
             "explanation": {
-              "ko": "예: 오늘따라 말이 잘 안 나오네요. 의미가 다른 예: 항상 말이 잘 안 나오네요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 오늘따라 말이 잘 안 나오네요. Meaning or register error: 항상 말이 잘 안 나오네요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 오늘따라 말이 잘 안 나오네요. Fehler bei Bedeutung oder Register: 항상 말이 잘 안 나오네요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 오늘따라 말이 잘 안 나오네요. 뜻이나 말투가 달라진 예: 항상 말이 잘 안 나오네요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 오늘따라 말이 잘 안 나오네요. Wrong meaning or register: 항상 말이 잘 안 나오네요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 오늘따라 말이 잘 안 나오네요. Falsch in Bedeutung oder Ton: 항상 말이 잘 안 나오네요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1921,9 +1921,9 @@
               "항상 질문이 많았어요."
             ],
             "explanation": {
-              "ko": "예: 그날따라 질문이 많았어요. 의미가 다른 예: 항상 질문이 많았어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그날따라 질문이 많았어요. Meaning or register error: 항상 질문이 많았어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그날따라 질문이 많았어요. Fehler bei Bedeutung oder Register: 항상 질문이 많았어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 그날따라 질문이 많았어요. 뜻이나 말투가 달라진 예: 항상 질문이 많았어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 그날따라 질문이 많았어요. Wrong meaning or register: 항상 질문이 많았어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 그날따라 질문이 많았어요. Falsch in Bedeutung oder Ton: 항상 질문이 많았어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1939,7 +1939,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "이라든가 문장 만들기",
@@ -1978,9 +1978,9 @@
               "문서와 녹음을 반드시 모두 내야 해요."
             ],
             "explanation": {
-              "ko": "예: 문서라든가 녹음처럼 확인할 수 있는 자료가 필요해요. 의미가 다른 예: 문서와 녹음을 반드시 모두 내야 해요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 문서라든가 녹음처럼 확인할 수 있는 자료가 필요해요. Meaning or register error: 문서와 녹음을 반드시 모두 내야 해요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 문서라든가 녹음처럼 확인할 수 있는 자료가 필요해요. Fehler bei Bedeutung oder Register: 문서와 녹음을 반드시 모두 내야 해요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 문서라든가 녹음처럼 확인할 수 있는 자료가 필요해요. 뜻이나 말투가 달라진 예: 문서와 녹음을 반드시 모두 내야 해요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 문서라든가 녹음처럼 확인할 수 있는 자료가 필요해요. Wrong meaning or register: 문서와 녹음을 반드시 모두 내야 해요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 문서라든가 녹음처럼 확인할 수 있는 자료가 필요해요. Falsch in Bedeutung oder Ton: 문서와 녹음을 반드시 모두 내야 해요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2007,9 +2007,9 @@
               "회의록과 메모 이외의 자료는 금지예요."
             ],
             "explanation": {
-              "ko": "예: 회의록이라든가 메모로 확인해 볼까요? 의미가 다른 예: 회의록과 메모 이외의 자료는 금지예요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 회의록이라든가 메모로 확인해 볼까요? Meaning or register error: 회의록과 메모 이외의 자료는 금지예요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 회의록이라든가 메모로 확인해 볼까요? Fehler bei Bedeutung oder Register: 회의록과 메모 이외의 자료는 금지예요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 회의록이라든가 메모로 확인해 볼까요? 뜻이나 말투가 달라진 예: 회의록과 메모 이외의 자료는 금지예요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 회의록이라든가 메모로 확인해 볼까요? Wrong meaning or register: 회의록과 메모 이외의 자료는 금지예요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 회의록이라든가 메모로 확인해 볼까요? Falsch in Bedeutung oder Ton: 회의록과 메모 이외의 자료는 금지예요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2025,7 +2025,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-길래 문장 만들기",
@@ -2064,9 +2064,9 @@
               "아무도 답하지 않아서 거절 의도를 확정했어요."
             ],
             "explanation": {
-              "ko": "예: 아무도 답하지 않길래 다시 물었어요. 의미가 다른 예: 아무도 답하지 않아서 거절 의도를 확정했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 아무도 답하지 않길래 다시 물었어요. Meaning or register error: 아무도 답하지 않아서 거절 의도를 확정했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 아무도 답하지 않길래 다시 물었어요. Fehler bei Bedeutung oder Register: 아무도 답하지 않아서 거절 의도를 확정했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 아무도 답하지 않길래 다시 물었어요. 뜻이나 말투가 달라진 예: 아무도 답하지 않아서 거절 의도를 확정했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 아무도 답하지 않길래 다시 물었어요. Wrong meaning or register: 아무도 답하지 않아서 거절 의도를 확정했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 아무도 답하지 않길래 다시 물었어요. Falsch in Bedeutung oder Ton: 아무도 답하지 않아서 거절 의도를 확정했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2093,9 +2093,9 @@
               "표정만으로 적대감을 확정했어요."
             ],
             "explanation": {
-              "ko": "예: 표정이 굳어 있길래 괜찮은지 물었어요. 의미가 다른 예: 표정만으로 적대감을 확정했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 표정이 굳어 있길래 괜찮은지 물었어요. Meaning or register error: 표정만으로 적대감을 확정했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 표정이 굳어 있길래 괜찮은지 물었어요. Fehler bei Bedeutung oder Register: 표정만으로 적대감을 확정했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 표정이 굳어 있길래 괜찮은지 물었어요. 뜻이나 말투가 달라진 예: 표정만으로 적대감을 확정했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 표정이 굳어 있길래 괜찮은지 물었어요. Wrong meaning or register: 표정만으로 적대감을 확정했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 표정이 굳어 있길래 괜찮은지 물었어요. Falsch in Bedeutung oder Ton: 표정만으로 적대감을 확정했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2111,7 +2111,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-으시- 문장 만들기",
@@ -2150,9 +2150,9 @@
               "선생님은 내일 온대."
             ],
             "explanation": {
-              "ko": "예: 선생님은 내일 오신대. 의미가 다른 예: 선생님은 내일 온대. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 선생님은 내일 오신대. Meaning or register error: 선생님은 내일 온대. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 선생님은 내일 오신대. Fehler bei Bedeutung oder Register: 선생님은 내일 온대. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 선생님은 내일 오신대. 뜻이나 말투가 달라진 예: 선생님은 내일 온대. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 선생님은 내일 오신대. Wrong meaning or register: 선생님은 내일 온대. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 선생님은 내일 오신대. Falsch in Bedeutung oder Ton: 선생님은 내일 온대. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2179,9 +2179,9 @@
               "선생님은 회의실에서 기다린대."
             ],
             "explanation": {
-              "ko": "예: 선생님은 회의실에서 기다리신대. 의미가 다른 예: 선생님은 회의실에서 기다린대. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 선생님은 회의실에서 기다리신대. Meaning or register error: 선생님은 회의실에서 기다린대. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 선생님은 회의실에서 기다리신대. Fehler bei Bedeutung oder Register: 선생님은 회의실에서 기다린대. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 선생님은 회의실에서 기다리신대. 뜻이나 말투가 달라진 예: 선생님은 회의실에서 기다린대. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 선생님은 회의실에서 기다리신대. Wrong meaning or register: 선생님은 회의실에서 기다린대. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 선생님은 회의실에서 기다리신대. Falsch in Bedeutung oder Ton: 선생님은 회의실에서 기다린대. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2195,7 +2195,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "같은 감탄의 다른 문맥",
@@ -2203,16 +2203,16 @@
         "de": "Verschiedene Kontexte desselben Ausrufs"
       },
       "teaching": {
-        "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-        "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-        "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+        "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+        "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+        "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
       },
       "examplesKo": [],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "audio",
-        "sourceKo": "[가상 가람극회 대화. 두 친구는 서로 반말하기로 합의한 동등한 성인이다. 공개 모임에서는 다른 참석자에게 해요체와 합쇼체를 쓴다.]\n장면 A. 민서: 이번에는 빠진 항목 없이 6개를 점검했어.\n준호: 생각보다 꼼꼼하게 준비했네. 네 표 덕분에 확인하기 편하겠어. 고마워.\n민서: 도움이 된다니 다행이야. 쉬울 줄 알았는데 직접 해 보니 생각보다 어려운걸.\n장면 B. 같은 말의 다른 문맥. 민서: 사실 이번에도 확인하기 전에 표부터 보냈어. 빠진 항목이 있어.\n준호: 생각보다 꼼꼼하게 준비했네. 아니, 표에 빈칸이 그대로잖아. 이 말은 칭찬으로 한 게 아니야.\n민서: 비꼼으로 들려서 속상했어. 무엇이 빠졌는지 직접 말해 줄래?\n준호: 미안해. 네 능력을 단정하려던 건 아니야. 빈칸부터 같이 확인하자는 뜻이었어. 그 많은 일을 혼자 다 하려고? 부담되면 나눠도 돼.\n장면 C. 공개 모임. 준호: 사정을 이해하고말고요. 하지만 대신 맡겠다는 약속은 아닙니다. 빈칸의 내용과 역할 배분을 목요일에 함께 확인하자는 제안입니다. 선생님은 그날 오신다고 들었습니다. 참석을 제가 직접 확인한 것은 아닙니다.\n진행자: 두 분은 확인 필요성에 동의했고 담당 배분은 아직 정하지 않았습니다. 고개를 끄덕이는 행동만으로 전원 동의를 기록하지 않겠습니다. 문서라든가 녹음처럼 확인할 자료가 있으면 함께 살펴보겠습니다.\n후기. 민서: 아무도 답하지 않길래 다시 물었어요. 침묵의 이유는 아직 몰라요. 오늘따라 말이 잘 안 나오네요. 말끝보다 앞뒤 사정을 봐 주셨으면 해요.",
+        "sourceKo": "[가상 가람극회 대화. 두 친구는 서로 반말하기로 합의한 동등한 성인이다. 공개 모임에서는 다른 참석자에게 해요체와 합쇼체를 쓴다.]\n장면 A. 민서: 이번에는 빠진 항목 없이 6개를 점검했어.\n준호: 생각보다 꼼꼼하게 준비했네. 네 표 덕분에 확인하기 편하겠어. 고마워.\n민서: 도움이 된다니 다행이야. 쉬울 줄 알았는데 직접 해 보니 생각보다 어려운걸.\n장면 B. 같은 말의 다른 문맥. 민서: 사실 이번에도 확인하기 전에 표부터 보냈어. 빠진 항목이 있어.\n준호: 생각보다 꼼꼼하게 준비했네. 아니, 표에 빈칸이 그대로잖아. 이 말은 칭찬으로 한 게 아니야.\n민서: 솔직히 비꼬는 말로 들려서 속상했어. 무엇이 빠졌는지 직접 말해 줄래?\n준호: 미안해. 네 능력을 단정하려던 건 아니야. 빈칸부터 같이 확인하자는 뜻이었어. 그 많은 일을 혼자 다 하려고? 부담되면 나눠도 돼.\n장면 C. 공개 모임. 준호: 사정을 이해하고말고요. 하지만 대신 맡겠다는 약속은 아닙니다. 빈칸의 내용과 역할 배분을 목요일에 함께 확인하자는 제안입니다. 선생님은 그날 오신다고 들었습니다. 참석을 제가 직접 확인한 것은 아닙니다.\n진행자: 두 분은 확인 필요성에 동의했고 담당 배분은 아직 정하지 않았습니다. 고개를 끄덕이는 행동만으로 전원 동의를 기록하지 않겠습니다. 문서라든가 녹음처럼 확인할 자료가 있으면 함께 살펴보겠습니다.\n후기. 민서: 아무도 답하지 않길래 다시 물었어요. 침묵의 이유는 아직 몰라요. 오늘따라 말이 잘 안 나오네요. 말끝보다 앞뒤 사정을 봐 주셨으면 해요.",
         "questions": [
           {
             "id": "support",
@@ -2237,9 +2237,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -2265,9 +2265,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -2293,9 +2293,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -2321,9 +2321,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -2349,9 +2349,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -2377,16 +2377,16 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "audio",
-        "sourceKo": "[가상 솔빛낭독회 대화. 두 친구는 서로 반말하기로 합의한 동등한 성인이다. 공개 모임에서는 다른 참석자에게 해요체와 합쇼체를 쓴다.]\n장면 A. 지수: 이번에는 빠진 항목 없이 9개를 점검했어.\n도하: 생각보다 꼼꼼하게 준비했네. 네 표 덕분에 확인하기 편하겠어. 고마워.\n지수: 도움이 된다니 다행이야. 쉬울 줄 알았는데 직접 해 보니 생각보다 어려운걸.\n장면 B. 같은 말의 다른 문맥. 지수: 사실 이번에도 확인하기 전에 표부터 보냈어. 빠진 항목이 있어.\n도하: 생각보다 꼼꼼하게 준비했네. 아니, 표에 빈칸이 그대로잖아. 이 말은 칭찬으로 한 게 아니야.\n지수: 비꼼으로 들려서 속상했어. 무엇이 빠졌는지 직접 말해 줄래?\n도하: 미안해. 네 능력을 단정하려던 건 아니야. 빈칸부터 같이 확인하자는 뜻이었어. 그 많은 일을 혼자 다 하려고? 부담되면 나눠도 돼.\n장면 C. 공개 모임. 도하: 사정을 이해하고말고요. 하지만 대신 맡겠다는 약속은 아닙니다. 빈칸의 내용과 역할 배분을 금요일에 함께 확인하자는 제안입니다. 선생님은 그날 오신다고 들었습니다. 참석을 제가 직접 확인한 것은 아닙니다.\n진행자: 두 분은 확인 필요성에 동의했고 담당 배분은 아직 정하지 않았습니다. 고개를 끄덕이는 행동만으로 전원 동의를 기록하지 않겠습니다. 문서라든가 녹음처럼 확인할 자료가 있으면 함께 살펴보겠습니다.\n후기. 지수: 아무도 답하지 않길래 다시 물었어요. 침묵의 이유는 아직 몰라요. 오늘따라 말이 잘 안 나오네요. 말끝보다 앞뒤 사정을 봐 주셨으면 해요.",
+        "sourceKo": "[가상 솔빛낭독회 대화. 두 친구는 서로 반말하기로 합의한 동등한 성인이다. 공개 모임에서는 다른 참석자에게 해요체와 합쇼체를 쓴다.]\n장면 A. 지수: 이번에는 빠진 항목 없이 9개를 점검했어.\n도하: 생각보다 꼼꼼하게 준비했네. 네 표 덕분에 확인하기 편하겠어. 고마워.\n지수: 도움이 된다니 다행이야. 쉬울 줄 알았는데 직접 해 보니 생각보다 어려운걸.\n장면 B. 같은 말의 다른 문맥. 지수: 사실 이번에도 확인하기 전에 표부터 보냈어. 빠진 항목이 있어.\n도하: 생각보다 꼼꼼하게 준비했네. 아니, 표에 빈칸이 그대로잖아. 이 말은 칭찬으로 한 게 아니야.\n지수: 솔직히 비꼬는 말로 들려서 속상했어. 무엇이 빠졌는지 직접 말해 줄래?\n도하: 미안해. 네 능력을 단정하려던 건 아니야. 빈칸부터 같이 확인하자는 뜻이었어. 그 많은 일을 혼자 다 하려고? 부담되면 나눠도 돼.\n장면 C. 공개 모임. 도하: 사정을 이해하고말고요. 하지만 대신 맡겠다는 약속은 아닙니다. 빈칸의 내용과 역할 배분을 금요일에 함께 확인하자는 제안입니다. 선생님은 그날 오신다고 들었습니다. 참석을 제가 직접 확인한 것은 아닙니다.\n진행자: 두 분은 확인 필요성에 동의했고 담당 배분은 아직 정하지 않았습니다. 고개를 끄덕이는 행동만으로 전원 동의를 기록하지 않겠습니다. 문서라든가 녹음처럼 확인할 자료가 있으면 함께 살펴보겠습니다.\n후기. 지수: 아무도 답하지 않길래 다시 물었어요. 침묵의 이유는 아직 몰라요. 오늘따라 말이 잘 안 나오네요. 말끝보다 앞뒤 사정을 봐 주셨으면 해요.",
         "questions": [
           {
             "id": "support",
@@ -2411,9 +2411,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -2439,9 +2439,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -2467,9 +2467,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -2495,9 +2495,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -2523,9 +2523,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -2551,9 +2551,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           }
         ]
@@ -2567,7 +2567,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "문맥·서술자·문체의 효과 강연",
@@ -2575,9 +2575,9 @@
         "de": "Vortrag über Kontext, Erzählinstanz und Register"
       },
       "teaching": {
-        "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-        "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-        "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+        "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+        "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+        "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -2609,9 +2609,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -2637,9 +2637,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -2665,9 +2665,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           }
         ]
@@ -2699,9 +2699,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -2727,9 +2727,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -2755,9 +2755,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           }
         ]
@@ -2771,7 +2771,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "문학의 여백과 번역이 더한 확신",
@@ -2779,9 +2779,9 @@
         "de": "Literarische Offenheit und hinzugefügte Gewissheit"
       },
       "teaching": {
-        "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-        "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-        "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+        "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+        "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+        "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -2813,9 +2813,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -2841,9 +2841,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -2869,9 +2869,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -2897,9 +2897,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -2925,9 +2925,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -2953,9 +2953,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -2981,9 +2981,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           }
         ]
@@ -3015,9 +3015,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -3043,9 +3043,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -3071,9 +3071,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -3099,9 +3099,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -3127,9 +3127,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -3155,9 +3155,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           },
           {
@@ -3183,9 +3183,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 말끝도 앞뒤 발화와 관계에 따라 다르게 읽힙니다. 제시 음성의 억양만으로 실제 속마음을 확정하지 마세요. 명시된 사실·서술자의 앎·등장인물의 추측·비평가의 해석을 나누고 다른 가능한 읽기를 남겨요. 동의·공손함·행동 약속도 별개입니다.",
-              "en": "The same ending can be read differently depending on context and relationship. Do not infer actual inner feelings from the presented voice alone. Separate explicit facts, narrator knowledge, character inference and critical interpretation; retain alternative readings. Agreement, politeness and action commitments are separate.",
-              "de": "Dasselbe Satzende kann je nach Kontext und Beziehung anders gelesen werden. Leite tatsächliche Gefühle nicht allein aus der vorliegenden Stimme ab. Trenne Fakten, Erzählerwissen, Figurenvermutung und kritische Deutung; erhalte Alternativlesarten. Zustimmung, Höflichkeit und Handlungszusagen sind getrennt."
+              "ko": "같은 말끝도 앞뒤 말과 관계에 따라 다르게 읽혀요. 들려준 목소리의 억양만으로 진짜 속마음을 단정하지 마세요. 드러난 사실, 서술자가 아는 것, 인물의 짐작, 비평가의 해석을 나누고 다른 읽기의 가능성도 남겨 두세요. 동의, 공손함, 하겠다는 약속도 각각 다른 거예요.",
+              "en": "The same ending can read differently depending on what’s said around it and on the relationship. Don’t decide someone’s true feelings from the intonation in the recording alone. Separate stated facts, what the narrator knows, what a character guesses and what a critic interprets, and leave room for other readings. Agreeing, being polite and promising to act are three different things.",
+              "de": "Dasselbe Satzende kann je nach Zusammenhang und Beziehung anders wirken. Schließe nicht allein aus der Intonation der Aufnahme auf echte Gefühle. Trenne genannte Fakten, das Wissen der Erzählinstanz, Vermutungen der Figuren und die Deutung der Kritik, und lass Raum für andere Lesarten. Zustimmen, höflich sein und etwas zusagen sind drei verschiedene Dinge."
             }
           }
         ]

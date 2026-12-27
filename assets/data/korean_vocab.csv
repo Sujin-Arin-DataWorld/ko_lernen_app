@@ -13,7 +13,7 @@ korean,romanization,german,level,pos_de,example_korean,example_german,topic,pack
 나라,nara,Land,A1,Nomen,어느 나라 사람이에요?,Aus welchem Land kommen Sie?,Geographie,a1_misc_1,1,false,country,Noun,Which country are you from?,vocab_a1_0012
 학생,haksaeng,"Student/in, Schüler/in",A1,Nomen,저는 학생이에요.,Ich bin Student.,Person,a1_self_intro,3,false,student / pupil,Noun,I'm a student.,vocab_a1_0013
 선생님,seonsaengnim,Lehrer/in,A1,Nomen,"선생님, 안녕하세요.",Guten Tag! (zu einer Lehrkraft),Person,a1_self_intro,4,false,teacher,Noun,Hello! (to a teacher),vocab_a1_0014
-친구,chingu,Freund/Freundin,A1,Nomen,이쪽은 제 친구 지훈예요.,"Das ist Jihun, ein Freund von mir.",Beziehungen,a1_family_1,1,false,friend,Noun,This is my friend Jihun.,vocab_a1_0015
+친구,chingu,Freund/Freundin,A1,Nomen,이쪽은 제 친구 지훈이에요.,"Das ist Jihun, ein Freund von mir.",Beziehungen,a1_family_1,1,false,friend,Noun,This is my friend Jihun.,vocab_a1_0015
 남자친구,namjachingu,Freund (Beziehung),A1,Nomen,남자친구가 있어요.,Ich habe einen Freund.,Beziehungen,a1_family_1,2,false,boyfriend,Noun,I have a boyfriend.,vocab_a1_0016
 여자친구,yeojachingu,Freundin (Beziehung),A1,Nomen,여자친구가 있어요.,Ich habe eine Freundin.,Beziehungen,a1_family_1,3,false,girlfriend,Noun,I have a girlfriend.,vocab_a1_0017
 가족,gajok,Familie,A1,Nomen,저희 가족은 네 명이에요.,In meiner Familie sind wir zu viert.,Familie,a1_family_1,4,false,family,Noun,There are four of us in my family.,vocab_a1_0018

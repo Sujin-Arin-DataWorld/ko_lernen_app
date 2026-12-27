@@ -2841,7 +2841,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 3,
+      "contentRevision": 4,
       "rubricVersion": 1,
       "title": {
         "ko": "이다 문장 만들기",
@@ -2880,9 +2880,9 @@
               "미나는 의사가 아니에요."
             ],
             "explanation": {
-              "ko": "예: 미나는 의사예요. 의미가 다른 예: 미나는 의사가 아니에요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 미나는 의사예요. Meaning or register error: 미나는 의사가 아니에요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 미나는 의사예요. Fehler bei Bedeutung oder Register: 미나는 의사가 아니에요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 미나는 의사예요. 뜻이나 말투가 달라진 예: 미나는 의사가 아니에요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 미나는 의사예요. Wrong meaning or register: 미나는 의사가 아니에요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 미나는 의사예요. Falsch in Bedeutung oder Ton: 미나는 의사가 아니에요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2909,9 +2909,9 @@
               "준호는 선생님이에요."
             ],
             "explanation": {
-              "ko": "예: 준호는 학생이에요. 의미가 다른 예: 준호는 선생님이에요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 준호는 학생이에요. Meaning or register error: 준호는 선생님이에요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 준호는 학생이에요. Fehler bei Bedeutung oder Register: 준호는 선생님이에요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 준호는 학생이에요. 뜻이나 말투가 달라진 예: 준호는 선생님이에요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 준호는 학생이에요. Wrong meaning or register: 준호는 선생님이에요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 준호는 학생이에요. Falsch in Bedeutung oder Ton: 준호는 선생님이에요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2927,7 +2927,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 3,
+      "contentRevision": 4,
       "rubricVersion": 1,
       "title": {
         "ko": "이 아니다 문장 만들기",
@@ -2966,9 +2966,9 @@
               "저는 학생이에요."
             ],
             "explanation": {
-              "ko": "예: 저는 학생이 아니에요. 의미가 다른 예: 저는 학생이에요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 저는 학생이 아니에요. Meaning or register error: 저는 학생이에요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 저는 학생이 아니에요. Fehler bei Bedeutung oder Register: 저는 학생이에요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 저는 학생이 아니에요. 뜻이나 말투가 달라진 예: 저는 학생이에요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 저는 학생이 아니에요. Wrong meaning or register: 저는 학생이에요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 저는 학생이 아니에요. Falsch in Bedeutung oder Ton: 저는 학생이에요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2995,9 +2995,9 @@
               "저는 의사예요."
             ],
             "explanation": {
-              "ko": "예: 저는 의사가 아니에요. 의미가 다른 예: 저는 의사예요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 저는 의사가 아니에요. Meaning or register error: 저는 의사예요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 저는 의사가 아니에요. Fehler bei Bedeutung oder Register: 저는 의사예요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 저는 의사가 아니에요. 뜻이나 말투가 달라진 예: 저는 의사예요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 저는 의사가 아니에요. Wrong meaning or register: 저는 의사예요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 저는 의사가 아니에요. Falsch in Bedeutung oder Ton: 저는 의사예요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3013,7 +3013,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 3,
+      "contentRevision": 4,
       "rubricVersion": 1,
       "title": {
         "ko": "은/는 문장 만들기",
@@ -3051,9 +3051,9 @@
               "지아는 학생이에요."
             ],
             "explanation": {
-              "ko": "예: 지아는 의사예요. 의미가 다른 예: 지아는 학생이에요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 지아는 의사예요. Meaning or register error: 지아는 학생이에요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 지아는 의사예요. Fehler bei Bedeutung oder Register: 지아는 학생이에요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 지아는 의사예요. 뜻이나 말투가 달라진 예: 지아는 학생이에요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 지아는 의사예요. Wrong meaning or register: 지아는 학생이에요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 지아는 의사예요. Falsch in Bedeutung oder Ton: 지아는 학생이에요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3079,9 +3079,9 @@
               "준호는 선생님이에요."
             ],
             "explanation": {
-              "ko": "예: 준호는 회사원이에요. 의미가 다른 예: 준호는 선생님이에요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 준호는 회사원이에요. Meaning or register error: 준호는 선생님이에요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 준호는 회사원이에요. Fehler bei Bedeutung oder Register: 준호는 선생님이에요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 준호는 회사원이에요. 뜻이나 말투가 달라진 예: 준호는 선생님이에요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 준호는 회사원이에요. Wrong meaning or register: 준호는 선생님이에요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 준호는 회사원이에요. Falsch in Bedeutung oder Ton: 준호는 선생님이에요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3097,7 +3097,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "이/가 문장 만들기",
@@ -3135,9 +3135,9 @@
               "친구를 와요."
             ],
             "explanation": {
-              "ko": "예: 친구가 와요. 의미가 다른 예: 친구를 와요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 친구가 와요. Meaning or register error: 친구를 와요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 친구가 와요. Fehler bei Bedeutung oder Register: 친구를 와요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 친구가 와요. 뜻이나 말투가 달라진 예: 친구를 와요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 친구가 와요. Wrong meaning or register: 친구를 와요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 친구가 와요. Falsch in Bedeutung oder Ton: 친구를 와요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3163,9 +3163,9 @@
               "학생을 공부해요."
             ],
             "explanation": {
-              "ko": "예: 학생이 공부해요. 의미가 다른 예: 학생을 공부해요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 학생이 공부해요. Meaning or register error: 학생을 공부해요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 학생이 공부해요. Fehler bei Bedeutung oder Register: 학생을 공부해요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 학생이 공부해요. 뜻이나 말투가 달라진 예: 학생을 공부해요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 학생이 공부해요. Wrong meaning or register: 학생을 공부해요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 학생이 공부해요. Falsch in Bedeutung oder Ton: 학생을 공부해요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3181,7 +3181,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "을/를 문장 만들기",
@@ -3219,9 +3219,9 @@
               "저는 물이 마셔요."
             ],
             "explanation": {
-              "ko": "예: 저는 물을 마셔요. 의미가 다른 예: 저는 물이 마셔요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 저는 물을 마셔요. Meaning or register error: 저는 물이 마셔요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 저는 물을 마셔요. Fehler bei Bedeutung oder Register: 저는 물이 마셔요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 저는 물을 마셔요. 뜻이나 말투가 달라진 예: 저는 물이 마셔요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 저는 물을 마셔요. Wrong meaning or register: 저는 물이 마셔요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 저는 물을 마셔요. Falsch in Bedeutung oder Ton: 저는 물이 마셔요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3247,9 +3247,9 @@
               "저는 책이 읽어요."
             ],
             "explanation": {
-              "ko": "예: 저는 책을 읽어요. 의미가 다른 예: 저는 책이 읽어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 저는 책을 읽어요. Meaning or register error: 저는 책이 읽어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 저는 책을 읽어요. Fehler bei Bedeutung oder Register: 저는 책이 읽어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 저는 책을 읽어요. 뜻이나 말투가 달라진 예: 저는 책이 읽어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 저는 책을 읽어요. Wrong meaning or register: 저는 책이 읽어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 저는 책을 읽어요. Falsch in Bedeutung oder Ton: 저는 책이 읽어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3265,7 +3265,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 4,
+      "contentRevision": 5,
       "rubricVersion": 1,
       "title": {
         "ko": "의 문장 만들기",
@@ -3304,9 +3304,9 @@
               "이것은 제 가방이에요."
             ],
             "explanation": {
-              "ko": "예: 이것은 지아의 가방이에요. 의미가 다른 예: 이것은 제 가방이에요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이것은 지아의 가방이에요. Meaning or register error: 이것은 제 가방이에요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이것은 지아의 가방이에요. Fehler bei Bedeutung oder Register: 이것은 제 가방이에요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이것은 지아의 가방이에요. 뜻이나 말투가 달라진 예: 이것은 제 가방이에요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이것은 지아의 가방이에요. Wrong meaning or register: 이것은 제 가방이에요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이것은 지아의 가방이에요. Falsch in Bedeutung oder Ton: 이것은 제 가방이에요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3333,9 +3333,9 @@
               "이것은 제 공책이에요."
             ],
             "explanation": {
-              "ko": "예: 이것은 현우의 공책이에요. 의미가 다른 예: 이것은 제 공책이에요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이것은 현우의 공책이에요. Meaning or register error: 이것은 제 공책이에요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이것은 현우의 공책이에요. Fehler bei Bedeutung oder Register: 이것은 제 공책이에요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이것은 현우의 공책이에요. 뜻이나 말투가 달라진 예: 이것은 제 공책이에요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이것은 현우의 공책이에요. Wrong meaning or register: 이것은 제 공책이에요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이것은 현우의 공책이에요. Falsch in Bedeutung oder Ton: 이것은 제 공책이에요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3351,7 +3351,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 3,
+      "contentRevision": 4,
       "rubricVersion": 1,
       "title": {
         "ko": "과/와 문장 만들기",
@@ -3390,9 +3390,9 @@
               "책만 있어요."
             ],
             "explanation": {
-              "ko": "예: 책과 연필이 있어요. 의미가 다른 예: 책만 있어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 책과 연필이 있어요. Meaning or register error: 책만 있어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 책과 연필이 있어요. Fehler bei Bedeutung oder Register: 책만 있어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 책과 연필이 있어요. 뜻이나 말투가 달라진 예: 책만 있어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 책과 연필이 있어요. Wrong meaning or register: 책만 있어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 책과 연필이 있어요. Falsch in Bedeutung oder Ton: 책만 있어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3419,9 +3419,9 @@
               "사과만 있어요."
             ],
             "explanation": {
-              "ko": "예: 사과와 빵이 있어요. 의미가 다른 예: 사과만 있어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 사과와 빵이 있어요. Meaning or register error: 사과만 있어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 사과와 빵이 있어요. Fehler bei Bedeutung oder Register: 사과만 있어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 사과와 빵이 있어요. 뜻이나 말투가 달라진 예: 사과만 있어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 사과와 빵이 있어요. Wrong meaning or register: 사과만 있어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 사과와 빵이 있어요. Falsch in Bedeutung oder Ton: 사과만 있어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3437,7 +3437,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "이랑/랑 문장 만들기",
@@ -3475,9 +3475,9 @@
               "친구만 이야기해요."
             ],
             "explanation": {
-              "ko": "예: 친구랑 이야기해요. 의미가 다른 예: 친구만 이야기해요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 친구랑 이야기해요. Meaning or register error: 친구만 이야기해요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 친구랑 이야기해요. Fehler bei Bedeutung oder Register: 친구만 이야기해요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 친구랑 이야기해요. 뜻이나 말투가 달라진 예: 친구만 이야기해요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 친구랑 이야기해요. Wrong meaning or register: 친구만 이야기해요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 친구랑 이야기해요. Falsch in Bedeutung oder Ton: 친구만 이야기해요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3503,9 +3503,9 @@
               "동생만 공부해요."
             ],
             "explanation": {
-              "ko": "예: 동생이랑 공부해요. 의미가 다른 예: 동생만 공부해요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 동생이랑 공부해요. Meaning or register error: 동생만 공부해요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 동생이랑 공부해요. Fehler bei Bedeutung oder Register: 동생만 공부해요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 동생이랑 공부해요. 뜻이나 말투가 달라진 예: 동생만 공부해요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 동생이랑 공부해요. Wrong meaning or register: 동생만 공부해요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 동생이랑 공부해요. Falsch in Bedeutung oder Ton: 동생만 공부해요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3521,7 +3521,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 3,
+      "contentRevision": 4,
       "rubricVersion": 1,
       "title": {
         "ko": "하고 문장 만들기",
@@ -3560,9 +3560,9 @@
               "빵만 있어요."
             ],
             "explanation": {
-              "ko": "예: 빵하고 물이 있어요. 의미가 다른 예: 빵만 있어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 빵하고 물이 있어요. Meaning or register error: 빵만 있어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 빵하고 물이 있어요. Fehler bei Bedeutung oder Register: 빵만 있어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 빵하고 물이 있어요. 뜻이나 말투가 달라진 예: 빵만 있어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 빵하고 물이 있어요. Wrong meaning or register: 빵만 있어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 빵하고 물이 있어요. Falsch in Bedeutung oder Ton: 빵만 있어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3589,9 +3589,9 @@
               "공책만 있어요."
             ],
             "explanation": {
-              "ko": "예: 공책하고 연필이 있어요. 의미가 다른 예: 공책만 있어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 공책하고 연필이 있어요. Meaning or register error: 공책만 있어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 공책하고 연필이 있어요. Fehler bei Bedeutung oder Register: 공책만 있어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 공책하고 연필이 있어요. 뜻이나 말투가 달라진 예: 공책만 있어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 공책하고 연필이 있어요. Wrong meaning or register: 공책만 있어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 공책하고 연필이 있어요. Falsch in Bedeutung oder Ton: 공책만 있어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3607,7 +3607,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 3,
+      "contentRevision": 4,
       "rubricVersion": 1,
       "title": {
         "ko": "-아/어요 문장 만들기",
@@ -3646,9 +3646,9 @@
               "물이 차갑다."
             ],
             "explanation": {
-              "ko": "예: 물이 차가워요. 의미가 다른 예: 물이 차갑다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 물이 차가워요. Meaning or register error: 물이 차갑다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 물이 차가워요. Fehler bei Bedeutung oder Register: 물이 차갑다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 물이 차가워요. 뜻이나 말투가 달라진 예: 물이 차갑다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 물이 차가워요. Wrong meaning or register: 물이 차갑다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 물이 차가워요. Falsch in Bedeutung oder Ton: 물이 차갑다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3675,9 +3675,9 @@
               "방이 조용하다."
             ],
             "explanation": {
-              "ko": "예: 방이 조용해요. 의미가 다른 예: 방이 조용하다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 방이 조용해요. Meaning or register error: 방이 조용하다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 방이 조용해요. Fehler bei Bedeutung oder Register: 방이 조용하다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 방이 조용해요. 뜻이나 말투가 달라진 예: 방이 조용하다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 방이 조용해요. Wrong meaning or register: 방이 조용하다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 방이 조용해요. Falsch in Bedeutung oder Ton: 방이 조용하다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3693,7 +3693,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 3,
+      "contentRevision": 4,
       "rubricVersion": 1,
       "title": {
         "ko": "-습니다/ㅂ니다 문장 만들기",
@@ -3732,9 +3732,9 @@
               "저는 학생입니까?"
             ],
             "explanation": {
-              "ko": "예: 저는 학생입니다. 의미가 다른 예: 저는 학생입니까? 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 저는 학생입니다. Meaning or register error: 저는 학생입니까? Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 저는 학생입니다. Fehler bei Bedeutung oder Register: 저는 학생입니까? Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 저는 학생입니다. 뜻이나 말투가 달라진 예: 저는 학생입니까? 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 저는 학생입니다. Wrong meaning or register: 저는 학생입니까? Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 저는 학생입니다. Falsch in Bedeutung oder Ton: 저는 학생입니까? Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3761,9 +3761,9 @@
               "저는 의사입니까?"
             ],
             "explanation": {
-              "ko": "예: 저는 의사입니다. 의미가 다른 예: 저는 의사입니까? 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 저는 의사입니다. Meaning or register error: 저는 의사입니까? Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 저는 의사입니다. Fehler bei Bedeutung oder Register: 저는 의사입니까? Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 저는 의사입니다. 뜻이나 말투가 달라진 예: 저는 의사입니까? 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 저는 의사입니다. Wrong meaning or register: 저는 의사입니까? Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 저는 의사입니다. Falsch in Bedeutung oder Ton: 저는 의사입니까? Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3779,7 +3779,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-습니까/ㅂ니까 문장 만들기",
@@ -3817,9 +3817,9 @@
               "학생입니다."
             ],
             "explanation": {
-              "ko": "예: 학생입니까? 의미가 다른 예: 학생입니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 학생입니까? Meaning or register error: 학생입니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 학생입니까? Fehler bei Bedeutung oder Register: 학생입니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 학생입니까? 뜻이나 말투가 달라진 예: 학생입니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 학생입니까? Wrong meaning or register: 학생입니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 학생입니까? Falsch in Bedeutung oder Ton: 학생입니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3845,9 +3845,9 @@
               "선생님입니다."
             ],
             "explanation": {
-              "ko": "예: 선생님입니까? 의미가 다른 예: 선생님입니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 선생님입니까? Meaning or register error: 선생님입니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 선생님입니까? Fehler bei Bedeutung oder Register: 선생님입니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 선생님입니까? 뜻이나 말투가 달라진 예: 선생님입니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 선생님입니까? Wrong meaning or register: 선생님입니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 선생님입니까? Falsch in Bedeutung oder Ton: 선생님입니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]

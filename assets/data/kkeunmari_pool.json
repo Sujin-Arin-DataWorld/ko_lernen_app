@@ -1110,7 +1110,8 @@
       "topic": "",
       "next_count": 6,
       "is_dead_end": false,
-      "english": "Gaya (ancient Korean confederacy)"
+      "english": "Gaya (ancient Korean confederacy)",
+      "learnerInitiated": true
     },
     {
       "word": "걱정",
@@ -2994,7 +2995,8 @@
       "topic": "",
       "next_count": 0,
       "is_dead_end": true,
-      "english": "branch or category"
+      "english": "branch or category",
+      "learnerInitiated": true
     },
     {
       "word": "아내",
@@ -3301,7 +3303,8 @@
       "topic": "",
       "next_count": 43,
       "is_dead_end": false,
-      "english": "boy"
+      "english": "boy",
+      "learnerInitiated": true
     },
     {
       "word": "보안",
@@ -3376,7 +3379,8 @@
       "topic": "",
       "next_count": 25,
       "is_dead_end": false,
-      "english": "bamboo vessel"
+      "english": "bamboo vessel",
+      "learnerInitiated": true
     },
     {
       "word": "섹스",
@@ -3751,18 +3755,20 @@
       "topic": "",
       "next_count": 13,
       "is_dead_end": false,
-      "english": "short visit to a neighbor"
+      "english": "short visit to a neighbor",
+      "learnerInitiated": true
     },
     {
       "word": "오기",
       "first": "오",
       "last": "기",
       "level": "A1",
-      "german": "Tippfehler",
+      "german": "Trotz, verletzter Stolz; auch: Schreibfehler",
       "topic": "",
       "next_count": 25,
       "is_dead_end": false,
-      "english": "typographical error"
+      "english": "stubborn pride; also: a typo",
+      "learnerInitiated": true
     },
     {
       "word": "개의",
@@ -3960,7 +3966,8 @@
       "topic": "",
       "next_count": 13,
       "is_dead_end": false,
-      "english": "traffic lane"
+      "english": "traffic lane",
+      "learnerInitiated": true
     },
     {
       "word": "정보",
@@ -4333,7 +4340,8 @@
       "topic": "",
       "next_count": 19,
       "is_dead_end": false,
-      "english": "sea of people"
+      "english": "sea of people",
+      "learnerInitiated": true
     },
     {
       "word": "지미",
@@ -4936,7 +4944,8 @@
       "topic": "",
       "next_count": 28,
       "is_dead_end": false,
-      "english": "carbon paper"
+      "english": "carbon paper",
+      "learnerInitiated": true
     },
     {
       "word": "사라",
@@ -5284,7 +5293,8 @@
       "topic": "",
       "next_count": 28,
       "is_dead_end": false,
-      "english": "prominence; standing among the foremost"
+      "english": "prominence; standing among the foremost",
+      "learnerInitiated": true
     },
     {
       "word": "시체",
@@ -5831,7 +5841,8 @@
       "topic": "",
       "next_count": 29,
       "is_dead_end": false,
-      "english": "the cold zone (climate)"
+      "english": "the cold zone (climate)",
+      "learnerInitiated": true
     },
     {
       "word": "테스트",
@@ -6142,7 +6153,8 @@
       "topic": "",
       "next_count": 31,
       "is_dead_end": false,
-      "english": "member of the middle class in Joseon society"
+      "english": "member of the middle class in Joseon society",
+      "learnerInitiated": true
     },
     {
       "word": "다니엘",
@@ -6619,7 +6631,8 @@
       "topic": "",
       "next_count": 25,
       "is_dead_end": false,
-      "english": "menacing or murderous air"
+      "english": "menacing or murderous air",
+      "learnerInitiated": true
     },
     {
       "word": "자살",
@@ -7424,7 +7437,8 @@
       "topic": "",
       "next_count": 23,
       "is_dead_end": false,
-      "english": "passing away (respectful)"
+      "english": "passing away (respectful)",
+      "learnerInitiated": true
     },
     {
       "word": "유령",
@@ -7553,7 +7567,8 @@
       "topic": "",
       "next_count": 17,
       "is_dead_end": false,
-      "english": "hostility"
+      "english": "hostility",
+      "learnerInitiated": true
     },
     {
       "word": "군요",
@@ -8068,7 +8083,8 @@
       "topic": "",
       "next_count": 3,
       "is_dead_end": false,
-      "english": "nickel silver (copper alloy)"
+      "english": "nickel silver (copper alloy)",
+      "learnerInitiated": true
     },
     {
       "word": "거울",
@@ -8316,7 +8332,8 @@
       "topic": "",
       "next_count": 17,
       "is_dead_end": false,
-      "english": "suspicion"
+      "english": "suspicion",
+      "learnerInitiated": true
     },
     {
       "word": "외상",
@@ -8432,7 +8449,8 @@
       "topic": "",
       "next_count": 0,
       "is_dead_end": true,
-      "english": "upheaval"
+      "english": "upheaval",
+      "learnerInitiated": true
     },
     {
       "word": "귀가",
@@ -8868,7 +8886,8 @@
       "topic": "",
       "next_count": 33,
       "is_dead_end": false,
-      "english": "afternoon (dated)"
+      "english": "afternoon (dated)",
+      "learnerInitiated": true
     },
     {
       "word": "내말",
@@ -9097,7 +9116,8 @@
       "topic": "",
       "next_count": 4,
       "is_dead_end": false,
-      "english": "female proprietor of a bar, café or shop (traditional term)"
+      "english": "female proprietor of a bar, café or shop (traditional term)",
+      "learnerInitiated": true
     },
     {
       "word": "군인",
@@ -9545,7 +9565,8 @@
       "topic": "",
       "next_count": 7,
       "is_dead_end": false,
-      "english": "horsefly"
+      "english": "horsefly",
+      "learnerInitiated": true
     },
     {
       "word": "폭발",
@@ -10134,7 +10155,8 @@
       "topic": "",
       "next_count": 17,
       "is_dead_end": false,
-      "english": "will to fight"
+      "english": "will to fight",
+      "learnerInitiated": true
     },
     {
       "word": "짜증",
@@ -10275,7 +10297,8 @@
       "topic": "",
       "next_count": 7,
       "is_dead_end": false,
-      "english": "registered place of family origin (historical)"
+      "english": "registered place of family origin (historical)",
+      "learnerInitiated": true
     },
     {
       "word": "피부",
@@ -11080,7 +11103,8 @@
       "topic": "",
       "next_count": 10,
       "is_dead_end": false,
-      "english": "first departure or beginning"
+      "english": "first departure or beginning",
+      "learnerInitiated": true
     },
     {
       "word": "사회",
@@ -11339,7 +11363,8 @@
       "topic": "",
       "next_count": 28,
       "is_dead_end": false,
-      "english": "woman serving customers in a traditional coffeehouse (dated term)"
+      "english": "woman serving customers in a traditional coffeehouse (dated term)",
+      "learnerInitiated": true
     },
     {
       "word": "일부",
@@ -11673,7 +11698,8 @@
       "topic": "",
       "next_count": 7,
       "is_dead_end": false,
-      "english": "cranium"
+      "english": "cranium",
+      "learnerInitiated": true
     },
     {
       "word": "이빨",
@@ -11868,7 +11894,8 @@
       "topic": "",
       "next_count": 17,
       "is_dead_end": false,
-      "english": "historical astronomical instrument"
+      "english": "historical astronomical instrument",
+      "learnerInitiated": true
     },
     {
       "word": "재판",
@@ -13536,7 +13563,8 @@
       "topic": "",
       "next_count": 14,
       "is_dead_end": false,
-      "english": "Byeonhan, an ancient Korean confederacy"
+      "english": "Byeonhan, an ancient Korean confederacy",
+      "learnerInitiated": true
     },
     {
       "word": "분석",
@@ -14062,7 +14090,8 @@
       "topic": "",
       "next_count": 19,
       "is_dead_end": false,
-      "english": "ears and nose (technical term)"
+      "english": "ears and nose (technical term)",
+      "learnerInitiated": true
     },
     {
       "word": "천재",
@@ -14313,7 +14342,8 @@
       "topic": "",
       "next_count": 12,
       "is_dead_end": false,
-      "english": "Japanese language"
+      "english": "Japanese language",
+      "learnerInitiated": true
     },
     {
       "word": "피아노",
@@ -14560,7 +14590,8 @@
       "topic": "",
       "next_count": 17,
       "is_dead_end": false,
-      "english": "dignified bearing"
+      "english": "dignified bearing",
+      "learnerInitiated": true
     },
     {
       "word": "개시",
@@ -16386,11 +16417,11 @@
       "first": "상",
       "last": "의",
       "level": "A2",
-      "german": "Beratung",
+      "german": "Oberteil; auch: Beratung",
       "topic": "",
       "next_count": 17,
       "is_dead_end": false,
-      "english": "consultation"
+      "english": "top (clothing); also: consultation"
     },
     {
       "word": "해고",
@@ -16552,7 +16583,8 @@
       "topic": "",
       "next_count": 48,
       "is_dead_end": false,
-      "english": "pestle"
+      "english": "pestle",
+      "learnerInitiated": true
     },
     {
       "word": "유죄",
@@ -16862,7 +16894,8 @@
       "topic": "",
       "next_count": 8,
       "is_dead_end": false,
-      "english": "rule by a monarch (historical)"
+      "english": "rule by a monarch (historical)",
+      "learnerInitiated": true
     },
     {
       "word": "프랭클린",
@@ -17452,7 +17485,8 @@
       "topic": "",
       "next_count": 3,
       "is_dead_end": false,
-      "english": "royal favor (historical)"
+      "english": "royal favor (historical)",
+      "learnerInitiated": true
     },
     {
       "word": "행복",
@@ -19899,7 +19933,8 @@
       "topic": "",
       "next_count": 0,
       "is_dead_end": true,
-      "english": "hanging ornament (craftwork)"
+      "english": "hanging ornament (craftwork)",
+      "learnerInitiated": true
     },
     {
       "word": "출산",
@@ -19932,7 +19967,8 @@
       "topic": "",
       "next_count": 5,
       "is_dead_end": false,
-      "english": "Korean Confucian ritual court music"
+      "english": "Korean Confucian ritual court music",
+      "learnerInitiated": true
     },
     {
       "word": "시멘트",
@@ -20633,7 +20669,8 @@
       "topic": "",
       "next_count": 2,
       "is_dead_end": false,
-      "english": "assembly of officials for court attendance (historical)"
+      "english": "assembly of officials for court attendance (historical)",
+      "learnerInitiated": true
     },
     {
       "word": "시설",
@@ -20751,7 +20788,8 @@
       "topic": "",
       "next_count": 32,
       "is_dead_end": false,
-      "english": "noisy discontent among a group (historical)"
+      "english": "noisy discontent among a group (historical)",
+      "learnerInitiated": true
     },
     {
       "word": "아마추어",
@@ -23747,7 +23785,8 @@
       "topic": "",
       "next_count": 48,
       "is_dead_end": false,
-      "english": "historical ritual vessel decorated with ears of rice"
+      "english": "historical ritual vessel decorated with ears of rice",
+      "learnerInitiated": true
     },
     {
       "word": "터무니",
@@ -23758,7 +23797,8 @@
       "topic": "",
       "next_count": 2,
       "is_dead_end": false,
-      "english": "basis or grounds"
+      "english": "basis or grounds",
+      "learnerInitiated": true
     },
     {
       "word": "재산",
@@ -24210,7 +24250,8 @@
       "topic": "",
       "next_count": 0,
       "is_dead_end": true,
-      "english": "a bent or crooked shape"
+      "english": "a bent or crooked shape",
+      "learnerInitiated": true
     },
     {
       "word": "서요",
@@ -24716,7 +24757,8 @@
       "topic": "",
       "next_count": 25,
       "is_dead_end": false,
-      "english": "rudder of a vessel (technical term)"
+      "english": "rudder of a vessel (technical term)",
+      "learnerInitiated": true
     },
     {
       "word": "국내",

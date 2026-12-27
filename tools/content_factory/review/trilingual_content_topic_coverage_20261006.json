@@ -15,9 +15,9 @@
   },
   "summary": {
     "trackedItemCount": 21587,
-    "mappedItemCount": 19006,
-    "explicitUnmappedItemCount": 2581,
-    "unparsedDraftSourceCount": 83,
+    "mappedItemCount": 19004,
+    "explicitUnmappedItemCount": 2583,
+    "unparsedDraftSourceCount": 85,
     "byKind": {
       "canonical_scenario_brief": {
         "total": 120,
@@ -36,8 +36,8 @@
       },
       "listening": {
         "total": 214,
-        "mapped": 159,
-        "explicitUnmapped": 55
+        "mapped": 158,
+        "explicitUnmapped": 56
       },
       "living_korea_scene": {
         "total": 23,
@@ -51,8 +51,8 @@
       },
       "scenario": {
         "total": 920,
-        "mapped": 497,
-        "explicitUnmapped": 423
+        "mapped": 496,
+        "explicitUnmapped": 424
       },
       "scenario_culture_link": {
         "total": 10,
@@ -74,12 +74,12 @@
       "personal_identification": 256,
       "family_relationships": 3105,
       "house_home": 815,
-      "neighbourhood_environment": 363,
+      "neighbourhood_environment": 360,
       "daily_life_routines": 1506,
       "numbers_time_dates": 816,
       "food_drink": 725,
       "shopping_consumption": 512,
-      "transport_wayfinding": 463,
+      "transport_wayfinding": 466,
       "travel_accommodation": 239,
       "health_body": 561,
       "free_time_hobbies_sport": 506,
@@ -87,14 +87,14 @@
       "education_study": 811,
       "work_career": 1249,
       "services_public_admin": 496,
-      "communication_phone_digital": 334,
+      "communication_phone_digital": 331,
       "weather_nature_climate": 523,
       "feelings_character": 762,
       "social_etiquette_customs": 487,
       "language_learning_communication_repair": 238,
       "money_finance_contracts": 320,
       "technology_digital_ai": 447,
-      "environment_sustainability": 149,
+      "environment_sustainability": 150,
       "society_current_affairs": 661,
       "politics_law_institutions": 845,
       "economy_business_labour": 67,
@@ -1503,15 +1503,15 @@
       "itemId": "running_late",
       "sourcePath": "assets/data/scenarios_a2.json",
       "approvalState": "live",
-      "canonicalTopicId": "communication_phone_digital",
+      "canonicalTopicId": "transport_wayfinding",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "everyday_casual",
       "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
-        "score": 8,
-        "runnerUpScore": 5,
+        "score": 5,
+        "runnerUpScore": 3,
         "hits": {
           "numbers_time_dates": [
             "context:시간"
@@ -1521,7 +1521,6 @@
             "pack:subway"
           ],
           "communication_phone_digital": [
-            "title:카카오톡",
             "pack:chat"
           ]
         }
@@ -2700,29 +2699,32 @@
       "itemId": "shared_cup_recycling",
       "sourcePath": "assets/data/scenarios_b1.json",
       "approvalState": "live",
-      "canonicalTopicId": "neighbourhood_environment",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "relationship_or_service",
-      "mappingMethod": "weighted_taxonomy_keyword_match",
+      "mappingMethod": "top_topic_score_tie",
       "mappingEvidence": {
-        "reason": "weighted_taxonomy_keyword_match",
-        "score": 8,
-        "runnerUpScore": 6,
+        "reason": "top_topic_score_tie",
+        "scores": {
+          "work_career": 6,
+          "environment_sustainability": 6,
+          "neighbourhood_environment": 2
+        },
         "hits": {
-          "neighbourhood_environment": [
-            "title:공용",
-            "pack:neighbor"
-          ],
           "work_career": [
-            "context:회의"
+            "title:회의"
           ],
           "environment_sustainability": [
             "title:일회용"
+          ],
+          "neighbourhood_environment": [
+            "pack:neighbor"
           ]
         }
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "top_topic_score_tie"
     },
     {
       "kind": "scenario",
@@ -8129,7 +8131,7 @@
       "itemId": "listening.a2.running_late",
       "sourcePath": "assets/data/listening_lessons.json",
       "approvalState": "live",
-      "canonicalTopicId": "communication_phone_digital",
+      "canonicalTopicId": "transport_wayfinding",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
@@ -8790,18 +8792,32 @@
       "itemId": "listening.b1.shared_cup_recycling",
       "sourcePath": "assets/data/listening_lessons.json",
       "approvalState": "live",
-      "canonicalTopicId": "neighbourhood_environment",
+      "canonicalTopicId": null,
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "pedagogical_or_mixed",
-      "mappingMethod": "source_scenario_topic_inheritance",
+      "mappingMethod": "top_topic_score_tie",
       "mappingEvidence": {
-        "reason": "source_scenario_topic_inheritance",
-        "contentIds": [
-          "shared_cup_recycling"
-        ]
+        "reason": "top_topic_score_tie",
+        "scores": {
+          "work_career": 6,
+          "environment_sustainability": 6,
+          "neighbourhood_environment": 2
+        },
+        "hits": {
+          "work_career": [
+            "title:회의"
+          ],
+          "environment_sustainability": [
+            "title:일회용"
+          ],
+          "neighbourhood_environment": [
+            "pack:neighbor"
+          ]
+        }
       },
-      "researchCoverageStatus": "topic_profile_deep_pass_complete"
+      "researchCoverageStatus": "manual_topic_review_required",
+      "unmappedReason": "top_topic_score_tie"
     },
     {
       "kind": "listening",
@@ -12471,11 +12487,12 @@
       "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
         "reason": "weighted_taxonomy_keyword_match",
-        "score": 6,
+        "score": 8,
         "runnerUpScore": 2,
         "hits": {
           "free_time_hobbies_sport": [
-            "title:운동"
+            "title:운동",
+            "pack:sport"
           ],
           "health_body": [
             "pack:health"
@@ -175300,7 +175317,7 @@
       "itemId": "running_late",
       "sourcePath": "tools/content_factory/canonical_scenarios/scenario_briefs.json",
       "approvalState": "review_only",
-      "canonicalTopicId": "communication_phone_digital",
+      "canonicalTopicId": "transport_wayfinding",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "everyday_casual",
@@ -176029,14 +176046,31 @@
       "itemId": "shared_cup_recycling",
       "sourcePath": "tools/content_factory/canonical_scenarios/scenario_briefs.json",
       "approvalState": "review_only",
-      "canonicalTopicId": "neighbourhood_environment",
+      "canonicalTopicId": "environment_sustainability",
       "secondaryCanonicalTopicIds": [],
       "subtopicId": null,
       "registerLane": "relationship_or_service",
-      "mappingMethod": "canonical_brief_inherits_live_scenario_topic",
+      "mappingMethod": "weighted_taxonomy_keyword_match",
       "mappingEvidence": {
-        "reason": "canonical_brief_inherits_live_scenario_topic",
-        "scenarioId": "shared_cup_recycling"
+        "reason": "weighted_taxonomy_keyword_match",
+        "score": 8,
+        "runnerUpScore": 6,
+        "hits": {
+          "neighbourhood_environment": [
+            "title:공용"
+          ],
+          "work_career": [
+            "context:회사",
+            "context:회의"
+          ],
+          "environment_sustainability": [
+            "title:일회용",
+            "pack:environment"
+          ],
+          "society_current_affairs": [
+            "pack:community"
+          ]
+        }
       },
       "researchCoverageStatus": "topic_profile_deep_pass_complete"
     },
@@ -385581,6 +385615,18 @@
     },
     {
       "sourcePath": "tools/content_factory/drafts/productive_assessments.json",
+      "approvalState": "draft_or_review_artifact",
+      "trackingStatus": "file_level_explicit_unmapped",
+      "unmappedReason": "legacy_or_batch_specific_draft_schema_not_registered_for_item_level_topic_mapping"
+    },
+    {
+      "sourcePath": "tools/content_factory/drafts/smalltalk_copy_review_20261223.json",
+      "approvalState": "draft_or_review_artifact",
+      "trackingStatus": "file_level_explicit_unmapped",
+      "unmappedReason": "legacy_or_batch_specific_draft_schema_not_registered_for_item_level_topic_mapping"
+    },
+    {
+      "sourcePath": "tools/content_factory/drafts/smalltalk_copy_review_20261224.json",
       "approvalState": "draft_or_review_artifact",
       "trackingStatus": "file_level_explicit_unmapped",
       "unmappedReason": "legacy_or_batch_specific_draft_schema_not_registered_for_item_level_topic_mapping"

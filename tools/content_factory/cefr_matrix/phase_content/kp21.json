@@ -973,7 +973,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-는데도 문장 만들기",
@@ -1012,9 +1012,9 @@
               "설명 덕분에 모든 오해가 해소되었습니다."
             ],
             "explanation": {
-              "ko": "예: 충분히 설명했는데도 오해가 남았습니다. 의미가 다른 예: 설명 덕분에 모든 오해가 해소되었습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 충분히 설명했는데도 오해가 남았습니다. Meaning or register error: 설명 덕분에 모든 오해가 해소되었습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 충분히 설명했는데도 오해가 남았습니다. Fehler bei Bedeutung oder Register: 설명 덕분에 모든 오해가 해소되었습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 충분히 설명했는데도 오해가 남았습니다. 뜻이나 말투가 달라진 예: 설명 덕분에 모든 오해가 해소되었습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 충분히 설명했는데도 오해가 남았습니다. Wrong meaning or register: 설명 덕분에 모든 오해가 해소되었습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 충분히 설명했는데도 오해가 남았습니다. Falsch in Bedeutung oder Ton: 설명 덕분에 모든 오해가 해소되었습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1041,9 +1041,9 @@
               "요청하지 않아서 답변을 받지 못했습니다."
             ],
             "explanation": {
-              "ko": "예: 여러 번 요청했는데도 답변을 받지 못했습니다. 의미가 다른 예: 요청하지 않아서 답변을 받지 못했습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 여러 번 요청했는데도 답변을 받지 못했습니다. Meaning or register error: 요청하지 않아서 답변을 받지 못했습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 여러 번 요청했는데도 답변을 받지 못했습니다. Fehler bei Bedeutung oder Register: 요청하지 않아서 답변을 받지 못했습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 여러 번 요청했는데도 답변을 받지 못했습니다. 뜻이나 말투가 달라진 예: 요청하지 않아서 답변을 받지 못했습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 여러 번 요청했는데도 답변을 받지 못했습니다. Wrong meaning or register: 요청하지 않아서 답변을 받지 못했습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 여러 번 요청했는데도 답변을 받지 못했습니다. Falsch in Bedeutung oder Ton: 요청하지 않아서 답변을 받지 못했습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1059,7 +1059,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-는데도 불구하고 문장 만들기",
@@ -1098,9 +1098,9 @@
               "확인하지 않아서 오류가 발견되었습니다."
             ],
             "explanation": {
-              "ko": "예: 여러 차례 확인했는데도 불구하고 오류가 발견되었습니다. 의미가 다른 예: 확인하지 않아서 오류가 발견되었습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 여러 차례 확인했는데도 불구하고 오류가 발견되었습니다. Meaning or register error: 확인하지 않아서 오류가 발견되었습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 여러 차례 확인했는데도 불구하고 오류가 발견되었습니다. Fehler bei Bedeutung oder Register: 확인하지 않아서 오류가 발견되었습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 여러 차례 확인했는데도 불구하고 오류가 발견되었습니다. 뜻이나 말투가 달라진 예: 확인하지 않아서 오류가 발견되었습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 여러 차례 확인했는데도 불구하고 오류가 발견되었습니다. Wrong meaning or register: 확인하지 않아서 오류가 발견되었습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 여러 차례 확인했는데도 불구하고 오류가 발견되었습니다. Falsch in Bedeutung oder Ton: 확인하지 않아서 오류가 발견되었습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1127,9 +1127,9 @@
               "담당자가 바뀌지 않아서 같은 문제가 반복되었습니다."
             ],
             "explanation": {
-              "ko": "예: 담당자가 바뀌었는데도 불구하고 같은 문제가 반복되었습니다. 의미가 다른 예: 담당자가 바뀌지 않아서 같은 문제가 반복되었습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 담당자가 바뀌었는데도 불구하고 같은 문제가 반복되었습니다. Meaning or register error: 담당자가 바뀌지 않아서 같은 문제가 반복되었습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 담당자가 바뀌었는데도 불구하고 같은 문제가 반복되었습니다. Fehler bei Bedeutung oder Register: 담당자가 바뀌지 않아서 같은 문제가 반복되었습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 담당자가 바뀌었는데도 불구하고 같은 문제가 반복되었습니다. 뜻이나 말투가 달라진 예: 담당자가 바뀌지 않아서 같은 문제가 반복되었습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 담당자가 바뀌었는데도 불구하고 같은 문제가 반복되었습니다. Wrong meaning or register: 담당자가 바뀌지 않아서 같은 문제가 반복되었습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 담당자가 바뀌었는데도 불구하고 같은 문제가 반복되었습니다. Falsch in Bedeutung oder Ton: 담당자가 바뀌지 않아서 같은 문제가 반복되었습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1145,7 +1145,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "에도 불구하고 문장 만들기",
@@ -1184,9 +1184,9 @@
               "아무런 한계가 없으므로 결과는 의미가 있습니다."
             ],
             "explanation": {
-              "ko": "예: 이러한 한계에도 불구하고 결과는 의미가 있습니다. 의미가 다른 예: 아무런 한계가 없으므로 결과는 의미가 있습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이러한 한계에도 불구하고 결과는 의미가 있습니다. Meaning or register error: 아무런 한계가 없으므로 결과는 의미가 있습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이러한 한계에도 불구하고 결과는 의미가 있습니다. Fehler bei Bedeutung oder Register: 아무런 한계가 없으므로 결과는 의미가 있습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이러한 한계에도 불구하고 결과는 의미가 있습니다. 뜻이나 말투가 달라진 예: 아무런 한계가 없으므로 결과는 의미가 있습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이러한 한계에도 불구하고 결과는 의미가 있습니다. Wrong meaning or register: 아무런 한계가 없으므로 결과는 의미가 있습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이러한 한계에도 불구하고 결과는 의미가 있습니다. Falsch in Bedeutung oder Ton: 아무런 한계가 없으므로 결과는 의미가 있습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1213,9 +1213,9 @@
               "반대 의견이 없어서 시범 운영은 계속되었습니다."
             ],
             "explanation": {
-              "ko": "예: 반대 의견에도 불구하고 시범 운영은 계속되었습니다. 의미가 다른 예: 반대 의견이 없어서 시범 운영은 계속되었습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 반대 의견에도 불구하고 시범 운영은 계속되었습니다. Meaning or register error: 반대 의견이 없어서 시범 운영은 계속되었습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 반대 의견에도 불구하고 시범 운영은 계속되었습니다. Fehler bei Bedeutung oder Register: 반대 의견이 없어서 시범 운영은 계속되었습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 반대 의견에도 불구하고 시범 운영은 계속되었습니다. 뜻이나 말투가 달라진 예: 반대 의견이 없어서 시범 운영은 계속되었습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 반대 의견에도 불구하고 시범 운영은 계속되었습니다. Wrong meaning or register: 반대 의견이 없어서 시범 운영은 계속되었습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 반대 의견에도 불구하고 시범 운영은 계속되었습니다. Falsch in Bedeutung oder Ton: 반대 의견이 없어서 시범 운영은 계속되었습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1231,7 +1231,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-을지라도 문장 만들기",
@@ -1270,9 +1270,9 @@
               "결과가 이미 기대에 못 미쳤습니다."
             ],
             "explanation": {
-              "ko": "예: 결과가 기대에 못 미칠지라도 과정을 공개하겠습니다. 의미가 다른 예: 결과가 이미 기대에 못 미쳤습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 결과가 기대에 못 미칠지라도 과정을 공개하겠습니다. Meaning or register error: 결과가 이미 기대에 못 미쳤습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 결과가 기대에 못 미칠지라도 과정을 공개하겠습니다. Fehler bei Bedeutung oder Register: 결과가 이미 기대에 못 미쳤습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 결과가 기대에 못 미칠지라도 과정을 공개하겠습니다. 뜻이나 말투가 달라진 예: 결과가 이미 기대에 못 미쳤습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 결과가 기대에 못 미칠지라도 과정을 공개하겠습니다. Wrong meaning or register: 결과가 이미 기대에 못 미쳤습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 결과가 기대에 못 미칠지라도 과정을 공개하겠습니다. Falsch in Bedeutung oder Ton: 결과가 이미 기대에 못 미쳤습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1299,9 +1299,9 @@
               "시간이 더 걸리면 의견을 듣지 않겠습니다."
             ],
             "explanation": {
-              "ko": "예: 시간이 더 걸릴지라도 의견을 다시 듣겠습니다. 의미가 다른 예: 시간이 더 걸리면 의견을 듣지 않겠습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 시간이 더 걸릴지라도 의견을 다시 듣겠습니다. Meaning or register error: 시간이 더 걸리면 의견을 듣지 않겠습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 시간이 더 걸릴지라도 의견을 다시 듣겠습니다. Fehler bei Bedeutung oder Register: 시간이 더 걸리면 의견을 듣지 않겠습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 시간이 더 걸릴지라도 의견을 다시 듣겠습니다. 뜻이나 말투가 달라진 예: 시간이 더 걸리면 의견을 듣지 않겠습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 시간이 더 걸릴지라도 의견을 다시 듣겠습니다. Wrong meaning or register: 시간이 더 걸리면 의견을 듣지 않겠습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 시간이 더 걸릴지라도 의견을 다시 듣겠습니다. Falsch in Bedeutung oder Ton: 시간이 더 걸리면 의견을 듣지 않겠습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1317,7 +1317,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "조차 문장 만들기",
@@ -1356,9 +1356,9 @@
               "기본 안내만은 읽을 수 있었습니다."
             ],
             "explanation": {
-              "ko": "예: 기본 안내조차 읽을 수 없었습니다. 의미가 다른 예: 기본 안내만은 읽을 수 있었습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 기본 안내조차 읽을 수 없었습니다. Meaning or register error: 기본 안내만은 읽을 수 있었습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 기본 안내조차 읽을 수 없었습니다. Fehler bei Bedeutung oder Register: 기본 안내만은 읽을 수 있었습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 기본 안내조차 읽을 수 없었습니다. 뜻이나 말투가 달라진 예: 기본 안내만은 읽을 수 있었습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 기본 안내조차 읽을 수 없었습니다. Wrong meaning or register: 기본 안내만은 읽을 수 있었습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 기본 안내조차 읽을 수 없었습니다. Falsch in Bedeutung oder Ton: 기본 안내만은 읽을 수 있었습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1385,9 +1385,9 @@
               "첫 회의 날짜는 정했습니다."
             ],
             "explanation": {
-              "ko": "예: 첫 회의 날짜조차 정하지 못했습니다. 의미가 다른 예: 첫 회의 날짜는 정했습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 첫 회의 날짜조차 정하지 못했습니다. Meaning or register error: 첫 회의 날짜는 정했습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 첫 회의 날짜조차 정하지 못했습니다. Fehler bei Bedeutung oder Register: 첫 회의 날짜는 정했습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 첫 회의 날짜조차 정하지 못했습니다. 뜻이나 말투가 달라진 예: 첫 회의 날짜는 정했습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 첫 회의 날짜조차 정하지 못했습니다. Wrong meaning or register: 첫 회의 날짜는 정했습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 첫 회의 날짜조차 정하지 못했습니다. Falsch in Bedeutung oder Ton: 첫 회의 날짜는 정했습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1403,7 +1403,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "는 말할 것도 없고 문장 만들기",
@@ -1442,9 +1442,9 @@
               "전문 자료만 부족합니다."
             ],
             "explanation": {
-              "ko": "예: 초급 자료는 말할 것도 없고 전문 자료도 부족합니다. 의미가 다른 예: 전문 자료만 부족합니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 초급 자료는 말할 것도 없고 전문 자료도 부족합니다. Meaning or register error: 전문 자료만 부족합니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 초급 자료는 말할 것도 없고 전문 자료도 부족합니다. Fehler bei Bedeutung oder Register: 전문 자료만 부족합니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 초급 자료는 말할 것도 없고 전문 자료도 부족합니다. 뜻이나 말투가 달라진 예: 전문 자료만 부족합니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 초급 자료는 말할 것도 없고 전문 자료도 부족합니다. Wrong meaning or register: 전문 자료만 부족합니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 초급 자료는 말할 것도 없고 전문 자료도 부족합니다. Falsch in Bedeutung oder Ton: 전문 자료만 부족합니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1471,9 +1471,9 @@
               "추가 일정만 공개했습니다."
             ],
             "explanation": {
-              "ko": "예: 정규 일정은 말할 것도 없고 추가 일정도 공개했습니다. 의미가 다른 예: 추가 일정만 공개했습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 정규 일정은 말할 것도 없고 추가 일정도 공개했습니다. Meaning or register error: 추가 일정만 공개했습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 정규 일정은 말할 것도 없고 추가 일정도 공개했습니다. Fehler bei Bedeutung oder Register: 추가 일정만 공개했습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 정규 일정은 말할 것도 없고 추가 일정도 공개했습니다. 뜻이나 말투가 달라진 예: 추가 일정만 공개했습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 정규 일정은 말할 것도 없고 추가 일정도 공개했습니다. Wrong meaning or register: 추가 일정만 공개했습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 정규 일정은 말할 것도 없고 추가 일정도 공개했습니다. Falsch in Bedeutung oder Ton: 추가 일정만 공개했습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1489,7 +1489,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-을뿐더러 문장 만들기",
@@ -1528,9 +1528,9 @@
               "이 방안은 비용만 적고 실행은 어렵습니다."
             ],
             "explanation": {
-              "ko": "예: 이 방안은 비용이 적을뿐더러 실행도 간단합니다. 의미가 다른 예: 이 방안은 비용만 적고 실행은 어렵습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이 방안은 비용이 적을뿐더러 실행도 간단합니다. Meaning or register error: 이 방안은 비용만 적고 실행은 어렵습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이 방안은 비용이 적을뿐더러 실행도 간단합니다. Fehler bei Bedeutung oder Register: 이 방안은 비용만 적고 실행은 어렵습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이 방안은 비용이 적을뿐더러 실행도 간단합니다. 뜻이나 말투가 달라진 예: 이 방안은 비용만 적고 실행은 어렵습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이 방안은 비용이 적을뿐더러 실행도 간단합니다. Wrong meaning or register: 이 방안은 비용만 적고 실행은 어렵습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이 방안은 비용이 적을뿐더러 실행도 간단합니다. Falsch in Bedeutung oder Ton: 이 방안은 비용만 적고 실행은 어렵습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1557,9 +1557,9 @@
               "이 안내는 짧지만 표현은 어렵습니다."
             ],
             "explanation": {
-              "ko": "예: 이 안내는 짧을뿐더러 표현도 쉽습니다. 의미가 다른 예: 이 안내는 짧지만 표현은 어렵습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이 안내는 짧을뿐더러 표현도 쉽습니다. Meaning or register error: 이 안내는 짧지만 표현은 어렵습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이 안내는 짧을뿐더러 표현도 쉽습니다. Fehler bei Bedeutung oder Register: 이 안내는 짧지만 표현은 어렵습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이 안내는 짧을뿐더러 표현도 쉽습니다. 뜻이나 말투가 달라진 예: 이 안내는 짧지만 표현은 어렵습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이 안내는 짧을뿐더러 표현도 쉽습니다. Wrong meaning or register: 이 안내는 짧지만 표현은 어렵습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이 안내는 짧을뿐더러 표현도 쉽습니다. Falsch in Bedeutung oder Ton: 이 안내는 짧지만 표현은 어렵습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1575,7 +1575,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-(으)ㄴ/는 데다가 문장 만들기",
@@ -1614,9 +1614,9 @@
               "자료가 완성돼서 시간 부족이 해결됐어요."
             ],
             "explanation": {
-              "ko": "예: 시간이 부족한 데다가 자료도 완성되지 않았어요. 의미가 다른 예: 자료가 완성돼서 시간 부족이 해결됐어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 시간이 부족한 데다가 자료도 완성되지 않았어요. Meaning or register error: 자료가 완성돼서 시간 부족이 해결됐어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 시간이 부족한 데다가 자료도 완성되지 않았어요. Fehler bei Bedeutung oder Register: 자료가 완성돼서 시간 부족이 해결됐어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 시간이 부족한 데다가 자료도 완성되지 않았어요. 뜻이나 말투가 달라진 예: 자료가 완성돼서 시간 부족이 해결됐어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 시간이 부족한 데다가 자료도 완성되지 않았어요. Wrong meaning or register: 자료가 완성돼서 시간 부족이 해결됐어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 시간이 부족한 데다가 자료도 완성되지 않았어요. Falsch in Bedeutung oder Ton: 자료가 완성돼서 시간 부족이 해결됐어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1643,9 +1643,9 @@
               "신청이 줄어드는 데다가 직원도 줄었어요."
             ],
             "explanation": {
-              "ko": "예: 신청이 늘어나는 데다가 직원도 줄었어요. 의미가 다른 예: 신청이 줄어드는 데다가 직원도 줄었어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 신청이 늘어나는 데다가 직원도 줄었어요. Meaning or register error: 신청이 줄어드는 데다가 직원도 줄었어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 신청이 늘어나는 데다가 직원도 줄었어요. Fehler bei Bedeutung oder Register: 신청이 줄어드는 데다가 직원도 줄었어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 신청이 늘어나는 데다가 직원도 줄었어요. 뜻이나 말투가 달라진 예: 신청이 줄어드는 데다가 직원도 줄었어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 신청이 늘어나는 데다가 직원도 줄었어요. Wrong meaning or register: 신청이 줄어드는 데다가 직원도 줄었어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 신청이 늘어나는 데다가 직원도 줄었어요. Falsch in Bedeutung oder Ton: 신청이 줄어드는 데다가 직원도 줄었어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1661,7 +1661,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-느니1 문장 만들기",
@@ -1700,9 +1700,9 @@
               "성급하게 결론을 내리고 조금 더 확인하겠어요."
             ],
             "explanation": {
-              "ko": "예: 성급하게 결론을 내리느니 조금 더 확인하겠어요. 의미가 다른 예: 성급하게 결론을 내리고 조금 더 확인하겠어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 성급하게 결론을 내리느니 조금 더 확인하겠어요. Meaning or register error: 성급하게 결론을 내리고 조금 더 확인하겠어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 성급하게 결론을 내리느니 조금 더 확인하겠어요. Fehler bei Bedeutung oder Register: 성급하게 결론을 내리고 조금 더 확인하겠어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 성급하게 결론을 내리느니 조금 더 확인하겠어요. 뜻이나 말투가 달라진 예: 성급하게 결론을 내리고 조금 더 확인하겠어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 성급하게 결론을 내리느니 조금 더 확인하겠어요. Wrong meaning or register: 성급하게 결론을 내리고 조금 더 확인하겠어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 성급하게 결론을 내리느니 조금 더 확인하겠어요. Falsch in Bedeutung oder Ton: 성급하게 결론을 내리고 조금 더 확인하겠어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1729,9 +1729,9 @@
               "근거 없이 비난하고 판단을 유보하겠어요."
             ],
             "explanation": {
-              "ko": "예: 근거 없이 비난하느니 판단을 유보하겠어요. 의미가 다른 예: 근거 없이 비난하고 판단을 유보하겠어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 근거 없이 비난하느니 판단을 유보하겠어요. Meaning or register error: 근거 없이 비난하고 판단을 유보하겠어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 근거 없이 비난하느니 판단을 유보하겠어요. Fehler bei Bedeutung oder Register: 근거 없이 비난하고 판단을 유보하겠어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 근거 없이 비난하느니 판단을 유보하겠어요. 뜻이나 말투가 달라진 예: 근거 없이 비난하고 판단을 유보하겠어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 근거 없이 비난하느니 판단을 유보하겠어요. Wrong meaning or register: 근거 없이 비난하고 판단을 유보하겠어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 근거 없이 비난하느니 판단을 유보하겠어요. Falsch in Bedeutung oder Ton: 근거 없이 비난하고 판단을 유보하겠어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1747,7 +1747,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-지1 문장 만들기",
@@ -1786,9 +1786,9 @@
               "이것은 확정된 계획입니다."
             ],
             "explanation": {
-              "ko": "예: 이것은 제안이지 확정된 계획은 아닙니다. 의미가 다른 예: 이것은 확정된 계획입니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이것은 제안이지 확정된 계획은 아닙니다. Meaning or register error: 이것은 확정된 계획입니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이것은 제안이지 확정된 계획은 아닙니다. Fehler bei Bedeutung oder Register: 이것은 확정된 계획입니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이것은 제안이지 확정된 계획은 아닙니다. 뜻이나 말투가 달라진 예: 이것은 확정된 계획입니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이것은 제안이지 확정된 계획은 아닙니다. Wrong meaning or register: 이것은 확정된 계획입니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이것은 제안이지 확정된 계획은 아닙니다. Falsch in Bedeutung oder Ton: 이것은 확정된 계획입니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1815,9 +1815,9 @@
               "제가 비판한 것은 담당자의 인격입니다."
             ],
             "explanation": {
-              "ko": "예: 제가 비판한 것은 절차이지 담당자의 인격은 아닙니다. 의미가 다른 예: 제가 비판한 것은 담당자의 인격입니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 제가 비판한 것은 절차이지 담당자의 인격은 아닙니다. Meaning or register error: 제가 비판한 것은 담당자의 인격입니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 제가 비판한 것은 절차이지 담당자의 인격은 아닙니다. Fehler bei Bedeutung oder Register: 제가 비판한 것은 담당자의 인격입니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 제가 비판한 것은 절차이지 담당자의 인격은 아닙니다. 뜻이나 말투가 달라진 예: 제가 비판한 것은 담당자의 인격입니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 제가 비판한 것은 절차이지 담당자의 인격은 아닙니다. Wrong meaning or register: 제가 비판한 것은 담당자의 인격입니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 제가 비판한 것은 절차이지 담당자의 인격은 아닙니다. Falsch in Bedeutung oder Ton: 제가 비판한 것은 담당자의 인격입니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1831,7 +1831,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "양보 전후의 입장 추적",
@@ -1839,9 +1839,9 @@
         "de": "Positionen vor und nach Zugeständnissen verfolgen"
       },
       "teaching": {
-        "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-        "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-        "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+        "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+        "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+        "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -1873,9 +1873,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -1901,9 +1901,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -1929,9 +1929,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -1957,9 +1957,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -1985,9 +1985,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2013,9 +2013,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           }
         ]
@@ -2047,9 +2047,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2075,9 +2075,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2103,9 +2103,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2131,9 +2131,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2159,9 +2159,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2187,9 +2187,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           }
         ]
@@ -2203,7 +2203,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "강연의 반례·부연·결론",
@@ -2211,9 +2211,9 @@
         "de": "Gegenbeispiel, Erläuterung und Fazit im Vortrag"
       },
       "teaching": {
-        "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-        "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-        "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+        "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+        "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+        "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -2245,9 +2245,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2273,9 +2273,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2301,9 +2301,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           }
         ]
@@ -2335,9 +2335,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2363,9 +2363,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2391,9 +2391,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           }
         ]
@@ -2407,7 +2407,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "예외와 반례를 다르게 읽는 문서들",
@@ -2415,9 +2415,9 @@
         "de": "Texte über Ausnahmen und Gegenbeispiele"
       },
       "teaching": {
-        "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-        "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-        "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+        "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+        "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+        "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -2449,9 +2449,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2477,9 +2477,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2505,9 +2505,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2533,9 +2533,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2561,9 +2561,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2589,9 +2589,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2617,9 +2617,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           }
         ]
@@ -2651,9 +2651,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2679,9 +2679,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2707,9 +2707,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2735,9 +2735,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2763,9 +2763,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2791,9 +2791,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           },
           {
@@ -2819,9 +2819,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "인정한 전제, 받아들이지 않은 결론, 남은 이견을 따로 확인해요. 조차의 최소 기대와 양보의 반기대 효과는 주변 구절에서 찾습니다. 비용·형평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 확정하지 않아요.",
-              "en": "Separate accepted premises, rejected conclusions and remaining disagreement. Identify the expected minimum in 조차 and the counterexpectation of a concession from context. Compare costs and equity consistently; one case cannot establish population frequency.",
-              "de": "Trenne anerkannte Prämissen, abgelehnte Schlüsse und offenen Dissens. Bestimme das erwartete Minimum bei 조차 und die Gegen-Erwartung einer Einräumung aus dem Kontext. Vergleiche Kosten und Fairness nach gleichen Maßstäben; ein Einzelfall belegt keine allgemeine Häufigkeit."
+              "ko": "인정한 전제, 받아들이지 않은 결론, 아직 남은 이견을 따로 확인해요. 조차가 가리키는 최소한의 기대와 양보 표현이 뒤집는 기대는 앞뒤 구절에서 찾아요. 비용과 공평성은 같은 기준으로 비교하고, 사례 한 건으로 전체 빈도를 단정하지 않아요.",
+              "en": "Check separately which premises are accepted, which conclusions are rejected and where people still disagree. Use the surrounding words to see the minimum that 조차 expects and the expectation a concession overturns. Compare cost and fairness by the same yardstick, and don’t judge how often something happens from a single case.",
+              "de": "Prüfe getrennt, welche Voraussetzungen anerkannt und welche Schlüsse abgelehnt werden und wo man sich noch uneinig ist. Welche Mindesterwartung 조차 anzeigt und welche Erwartung ein Zugeständnis umkehrt, erschließt du aus dem Umfeld. Vergleiche Kosten und Fairness mit demselben Maßstab, und schließe nicht von einem Einzelfall darauf, wie oft etwas vorkommt."
             }
           }
         ]

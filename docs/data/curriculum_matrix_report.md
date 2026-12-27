@@ -301,7 +301,7 @@
 | ✅ match | 하고 | A1/B2 | grammar_a1_with_connector | A1 |
 | ❌ missing | 있다/없다 | — |  |  |
 | ✅ match | -아요/어요 | A1 | grammar_a1_polite_present | A1 |
-| ✅ match | 안 | — | grammar_a1_cannot_short, grammar_a1_duration_span, grammar_a1_long_negation, grammar_a1_short_negation … | A1/A2/B1/C1/C2 |
+| ✅ match | 안 | — | grammar_a1_cannot_short, grammar_a1_duration_span, grammar_a1_long_negation, grammar_a1_short_negation … | A1/A2/C1/C2 |
 | ✅ match | 못 | — | grammar_a1_cannot_short, grammar_a2_inability | A1 |
 | ✅ match | -았/었어요 | A1 | grammar_a1_polite_past, grammar_b2_counterfactual_past | A1/B2 |
 | 🟡 level_mismatch | -(으)ㄹ 거예요 | — | grammar_a2_future_intention | A2 |
@@ -402,7 +402,7 @@
 
 | 상태 | 주제 | 초점(매트릭스) | 단어 | 팩 | 시나리오 | 유닛 | 스몰토크 | cloze | 근거 출처 |
 |---|---|---|---|---|---|---|---|---|---|
-| ✅ covered | `communication_phone_digital` 전화·메신저·인터넷 소통 | 전화·메신저·인터넷·약속 변경 알리기 | 16 | 3 | 5 | 1 | 4 | 14 | model_knowledge |
+| ✅ covered | `communication_phone_digital` 전화·메신저·인터넷 소통 | 전화·메신저·인터넷·약속 변경 알리기 | 16 | 3 | 4 | 1 | 4 | 14 | model_knowledge |
 | ✅ covered | `daily_life_routines` 일상생활·하루 일과 | 약속·일정·문제 상황 | 120 | 11 | 9 | 0 | 7 | 97 | model_knowledge |
 | ✅ covered | `education_study` 교육·학교·학습 | 학교생활·수업 등록·실수 바로잡기 | 48 | 5 | 5 | 1 | 2 | 32 | model_knowledge |
 | ✅ covered | `family_relationships` 가족·인간관계 | 초대·외모/성격·연인·파트너 가족 명절 | 96 | 8 | 4 | 0 | 30 | 96 | model_knowledge |
@@ -563,7 +563,7 @@
 | ✅ covered | `technology_digital_ai` 기술·디지털·AI·데이터 | 인터넷·앱·AI 도구 사용 경험 | 12 | 4 | 3 | 0 | 0 | 5 | model_knowledge |
 | ✅ covered | `transport_wayfinding` 교통·길 찾기 | 지연·사고·대체 경로 | 13 | 1 | 5 | 0 | 2 | 0 | model_knowledge |
 | ✅ covered | `travel_accommodation` 여행·숙박 | 여행 경험·일정 변경 | 36 | 3 | 2 | 0 | 2 | 24 | model_knowledge |
-| ✅ covered | `work_career` 직업·직장·취업 | 취업·직장생활·업무 실수 수습·인수인계 | 80 | 8 | 10 | 1 | 17 | 51 | model_knowledge |
+| ✅ covered | `work_career` 직업·직장·취업 | 취업·직장생활·업무 실수 수습·인수인계 | 80 | 8 | 11 | 1 | 17 | 51 | model_knowledge |
 | ✅ optional_covered | `communication_phone_digital` 전화·메신저·인터넷 소통 | 메신저 어조·업무 메일 | 32 | 6 | 2 | 0 | 6 | 27 | model_knowledge |
 | ✅ optional_covered | `food_drink` 식음료·식당 | 배달 오배송 등 문제 해결 | 0 | 1 | 3 | 0 | 2 | 0 | model_knowledge |
 | ✅ optional_covered | `free_time_hobbies_sport` 여가·취미·운동 | 대회·운동 계획 | 12 | 1 | 6 | 0 | 16 | 12 | model_knowledge |
@@ -888,7 +888,7 @@
 
 | 상태 | 담화 특징 | 앱 id | 앱 레벨 |
 |---|---|---|---|
-| ✅ covered | 명사화(정부가 지원을 확대했다 → 정부의 지원 확대) | grammar_a2_nominalizer_eum, grammar_a2_purpose, grammar_a2_reason_because, grammar_a2_written_directive … | A1/A2/B1/B2/C1/C2 |
+| ✅ covered | 명사화(정부가 지원을 확대했다 → 정부의 지원 확대) | grammar_a2_nominalizer_eum, grammar_a2_purpose, grammar_a2_reason_because, grammar_b1_before … | A1/A2/B1/B2/C1/C2 |
 | ❌ missing | 객관화(-는 것으로 나타나다/-는 것으로 보아) |  |  |
 | ✅ covered | hedging(타당성이 다소 부족한 것으로 보인다/-을 수도 있다/단정하기 어렵다) | grammar_c1_difficult_to_conclude_batch20, grammar_c1_room_for | C1 |
 | ✅ covered | 격식 연결(-기에 앞서/-고자/-(으)며/-(으)므로/-는 데 비해) | grammar_b2_compared_with, grammar_b2_formal_intention, grammar_b2_formal_reason | B2 |

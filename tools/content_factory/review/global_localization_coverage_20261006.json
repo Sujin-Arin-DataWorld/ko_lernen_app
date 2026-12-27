@@ -983,7 +983,7 @@
       "ownerKind": "canonical_owner",
       "ownerId": "vocab_a1_0015#example",
       "derived": false,
-      "ko": "이쪽은 제 친구 지훈예요.",
+      "ko": "이쪽은 제 친구 지훈이에요.",
       "en": "This is my friend Jihun.",
       "de": "Das ist Jihun, ein Freund von mir.",
       "localizedPresence": {
@@ -584643,7 +584643,7 @@
       "ownerKind": "derived_from_vocab_example",
       "ownerId": "vocab_a1_0015#example",
       "derived": true,
-      "ko": "이쪽은 제 친구 지훈예요.",
+      "ko": "이쪽은 제 친구 지훈이에요.",
       "en": "This is my friend Jihun.",
       "de": "Das ist Jihun, ein Freund von mir.",
       "localizedPresence": {

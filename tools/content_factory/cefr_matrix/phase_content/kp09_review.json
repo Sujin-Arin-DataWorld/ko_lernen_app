@@ -16,16 +16,16 @@
     },
     {
       "taskId": "KP09:production:01",
-      "sha256": "229d42c1593aa7976deb9d60db1600b951386b04463209032331563bc27cab2e",
+      "sha256": "f62183e5fc6a60d2cf33942201b0f3adde1302cb61db62ed866d15610935f473",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO, EN and DE individually compared. Verb plain statement in self-talk; no imperative/promise substitution. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO, EN and DE individually compared. Verb plain statement in self-talk; no imperative/promise substitution. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP09:grammar:02",
@@ -42,16 +42,16 @@
     },
     {
       "taskId": "KP09:production:02",
-      "sha256": "81e21cbb465e288004cea838d03459dc649000a240a75767077008352d065351",
+      "sha256": "2f3ae1c3901e3eee0509f86134d5a85edcf355e5afe8b01cc0c1d1bbcb7cab04",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO, EN and DE individually compared. Question-final 니 in explicitly agreed casual relationship, not causal connective. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO, EN and DE individually compared. Question-final 니 in explicitly agreed casual relationship, not causal connective. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP09:grammar:03",
@@ -68,42 +68,42 @@
     },
     {
       "taskId": "KP09:production:03",
-      "sha256": "9fbfabae488cde8d6dca8ddd1f97a62d8136596bf72af589da2243b551c1ab3e",
+      "sha256": "d31a394b5df45301e32a0f34d0b1381293682016b8d73014cfea9bb65e0ff15d",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO, EN and DE individually compared. Shared proposal 자, not listener-only instruction or temporal connective. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO, EN and DE individually compared. Shared proposal 자, not listener-only instruction or temporal connective. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP09:grammar:04",
-      "sha256": "d083659421539672a22b0a990892eccf0aac66f3c59e5419a582b2b96bfbe68b",
+      "sha256": "a45fc11c5f68b463e02b8db4b5366015586415d328ba21550553aaae0aaff3e0",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO, EN and DE individually compared. Realization responds to stated loneliness/current learning, not invented feeling or completion. Receptive meaning sample only. Astra holdout review: study examples now contain only this task’s already-reviewed practice source; assessment text and key, KO/EN/DE teaching and rubric are unchanged. Content revision advanced; prior evidence remains history."
+      "note": "KO, EN and DE individually compared. Realization responds to stated loneliness/current learning, not invented feeling or completion. Receptive meaning sample only. Astra holdout review: study examples now contain only this task’s already-reviewed practice source; assessment text and key, KO/EN/DE teaching and rubric are unchanged. Content revision advanced; prior evidence remains history. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP09:production:04",
-      "sha256": "81fb8d0b605ca3c0f1c8c9baa92181b4b76da0c3557f833e54d81b4eae0315d2",
+      "sha256": "e18c7af7fa4897e6988a35a1af4a7c850826e3f6045272615cd8b96b282d09c9",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO, EN and DE individually compared. Realization responds to stated loneliness/current learning, not invented feeling or completion. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored."
+      "note": "KO, EN and DE individually compared. Realization responds to stated loneliness/current learning, not invented feeling or completion. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP09:grammar:05",
@@ -120,16 +120,16 @@
     },
     {
       "taskId": "KP09:production:05",
-      "sha256": "0c46728493f85fa5a9b563441d288e32f26ab8fd6dbe92b7aeba08333329d72d",
+      "sha256": "07daee6305d2d3b34339ff63f8a90de581ea0a537bf2b817c1cd7555d5350c1d",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO, EN and DE individually compared. 던 recalls explicitly repeated/experienced past; no universal incomplete-only claim. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored."
+      "note": "KO, EN and DE individually compared. 던 recalls explicitly repeated/experienced past; no universal incomplete-only claim. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP09:grammar:06",
@@ -146,42 +146,42 @@
     },
     {
       "taskId": "KP09:production:06",
-      "sha256": "cde1c83ae7a47a702fb7f66d533e7e86829d662caf5ff553854233c23b3bf021",
+      "sha256": "2d67727f25b0090dae56bbc8f80c3732886f891003f9d2e876b4f6e563aa2b38",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO, EN and DE individually compared. Sentence-final experiential impression 던데2, direct visit/viewing specified, no hearsay. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO, EN and DE individually compared. Sentence-final experiential impression 던데2, direct visit/viewing specified, no hearsay. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP09:grammar:07",
-      "sha256": "c8d5ef9d81a82c80dee5c8557445c382202988cd15b08b80342cc43234c273b2",
+      "sha256": "645dcc204ac14fcac64a9b0ef2baf80f0afa59df347ce8b113ebbd883025046a",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO, EN and DE individually compared. Vocative 아 after final consonant, 야 after vowel, established familiarity. Receptive meaning sample only. Astra holdout review: study examples now contain only this task’s already-reviewed practice source; assessment text and key, KO/EN/DE teaching and rubric are unchanged. Content revision advanced; prior evidence remains history."
+      "note": "KO, EN and DE individually compared. Vocative 아 after final consonant, 야 after vowel, established familiarity. Receptive meaning sample only. Astra holdout review: study examples now contain only this task’s already-reviewed practice source; assessment text and key, KO/EN/DE teaching and rubric are unchanged. Content revision advanced; prior evidence remains history. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP09:production:07",
-      "sha256": "c4ee57bf6dff72a88bae68ed8e57d6d9c6c3fc310661122727bfddc250d9bc61",
+      "sha256": "cdafff7f687b7029b78c2454075a7a1755b86eff1dd4e8e39f809053aac121a3",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO, EN and DE individually compared. Vocative 아 after final consonant, 야 after vowel, established familiarity. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored."
+      "note": "KO, EN and DE individually compared. Vocative 아 after final consonant, 야 after vowel, established familiarity. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP09:grammar:08",
@@ -198,16 +198,16 @@
     },
     {
       "taskId": "KP09:production:08",
-      "sha256": "3dac6d4c231a0cbaeb156c532ba24296f66a38be7abb94db3bd9922e805f70e9",
+      "sha256": "d449da9db712764974986ac41da6748e3cd1728e15a1a27db1fd44519d84fe2e",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO, EN and DE individually compared. Politeness particle 요; preceding word carries person/time, not future conversion. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO, EN and DE individually compared. Politeness particle 요; preceding word carries person/time, not future conversion. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP09:grammar:09",
@@ -224,16 +224,16 @@
     },
     {
       "taskId": "KP09:production:09",
-      "sha256": "0f69c923d740b734ebf0dadcf89dae4f58c6e2c52ce72c82aeec86f0455ede03",
+      "sha256": "3348a63b8ce60dc5609fb4a5289933dca2bcda55bfaf8291d58709a008806979",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO, EN and DE individually compared. Earlier past contrasted with explicit current situation; no automatic English past-perfect equivalence. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO, EN and DE individually compared. Earlier past contrasted with explicit current situation; no automatic English past-perfect equivalence. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP09:grammar:10",
@@ -250,16 +250,16 @@
     },
     {
       "taskId": "KP09:production:10",
-      "sha256": "5a33f5f4a5dc7d1bf7d26c5fe9dd5755369fe908816d987d344038ae78ad3555",
+      "sha256": "868f2ab8ccc7e46b5bc2e00b445bf688a3f26ac03c7714e765f0437f8057b3f6",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO, EN and DE individually compared. Reference-time process ongoing, not already completed. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored."
+      "note": "KO, EN and DE individually compared. Reference-time process ongoing, not already completed. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP09:grammar:11",
@@ -276,55 +276,55 @@
     },
     {
       "taskId": "KP09:production:11",
-      "sha256": "1042924510524b963c61fef9f4694f91bee840dd0d67c3720b263f495ee40bdd",
+      "sha256": "6611f5d75650737e1a119d95b3f9d904c5de2cf1d252e91f2397e35183b83e52",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO, EN and DE individually compared. Other-person wish remains unfulfilled and belongs to sibling/friend, not speaker. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored."
+      "note": "KO, EN and DE individually compared. Other-person wish remains unfulfilled and belongs to sibling/friend, not speaker. Distinct practice/assessment slot conditions; practice-only help example, full bounded sentence, unknown alternative unscored. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP09:listening:01",
-      "sha256": "6c616a2e74f1d1df0896955eb9cef84775442a46a7ddcf57b7627945815eee42",
+      "sha256": "b68d4034c880b1316985293fbd89ffb6331c3544c32fd29cd6eae167bac98eb4",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "Close-friend dialogue: former/current city, ongoing process, sibling unfulfilled wish, explicitly stated feeling and repair question. Reviewed generated option inflections; source and quoted people preserved. Pauses are practice, not automated prosody mastery."
+      "note": "Close-friend dialogue: former/current city, ongoing process, sibling unfulfilled wish, explicitly stated feeling and repair question. Reviewed generated option inflections; source and quoted people preserved. Pauses are practice, not automated prosody mastery. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP09:listening:02",
-      "sha256": "c89a2e1ba74fbe4b02b6393d06eab69f95f8438def4f12dbffb513916fa264d0",
+      "sha256": "af368f93fc7267e7a63d300a4ec5e10b6f2e3d4e8adf4e8637098fb65143dda4",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "Actual short orientation experience talk: year/place/role, former colleague quote, stated relief, current material creation, friend not yet registered. Timeline/source/emotion/limit required."
+      "note": "Actual short orientation experience talk: year/place/role, former colleague quote, stated relief, current material creation, friend not yet registered. Timeline/source/emotion/limit required. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP09:reading:01",
-      "sha256": "dbaeb099ea525088eca4e7fe66983fd2481dfc346b867c99e456c50f9c7a853d",
+      "sha256": "c0e0f2fc99ab06d28779b7dfe64316dec3f3007eb210097ed3333b9bbffbee6f",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "Actual retrospective SNS post and comment. Direct experience versus colleague quotation, current drafting, friend undecided. Comment empathises with feeling but withholds judgement on organisation."
+      "note": "Actual retrospective SNS post and comment. Direct experience versus colleague quotation, current drafting, friend undecided. Comment empathises with feeling but withholds judgement on organisation. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP09:writing:01",
@@ -341,16 +341,16 @@
     },
     {
       "taskId": "KP09:speaking:01",
-      "sha256": "31326130a6b30023a15fde59c6fe2d441208dd9212d2fcb05c2583bd267b0c89",
+      "sha256": "b0a9c3f897ea4c7f923de8bafd368c3924b85dce2c96e3a8dc911a9cbf89911d",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "Defined long-standing close-friend private context and agreed casual speech, vocative and feeling response, follow-up memory question, same facts relayed politely to new member. Audio replay/revision rubric, meaning/register/intonation unscored."
+      "note": "Defined long-standing close-friend private context and agreed casual speech, vocative and feeling response, follow-up memory question, same facts relayed politely to new member. Audio replay/revision rubric, meaning/register/intonation unscored. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP09:speaking:02",

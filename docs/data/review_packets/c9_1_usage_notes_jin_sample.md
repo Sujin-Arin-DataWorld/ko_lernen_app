@@ -8,9 +8,9 @@
 
 - 레벨: B1 / register: casual
 - 뉘앙스:
-  - KO: 막내는 형제자매나 집단에서 나이가 가장 어린 사람을 가리키며, 다정한 느낌이 드는지는 관계와 문맥에 따라 다르다.
-  - DE: 막내 bezeichnet das jüngste Geschwister oder Gruppenmitglied; ob es liebevoll klingt, hängt von Beziehung und Kontext ab.
-  - EN: 막내 refers to the youngest sibling or group member; whether it sounds affectionate depends on the relationship and context.
+  - KO: 막내는 형제자매 중에서, 또는 어떤 모임이나 팀에서 나이가 제일 어린 사람이에요. 회사에서는 제일 늦게 들어온 사람을 막내라고 부르기도 해요. 귀엽고 다정하게 들릴 때도 많지만, 팀에서는 잔심부름을 맡는 사람이라는 느낌이 있을 때도 있어요.
+  - DE: 막내 ist das jüngste Geschwisterkind oder die jüngste Person in einer Gruppe oder einem Team. In Firmen nennt man auch die Person so, die zuletzt angefangen hat. Es klingt oft liebevoll, im Team kann aber auch mitschwingen, dass man die kleinen Botengänge erledigt.
+  - EN: 막내 is the youngest sibling, or the youngest person in a group or team. At work it can also mean whoever joined most recently. It often sounds affectionate, but on a team it can also imply being the one who runs the little errands.
 - 전형 상황:
   - KO: “제가 팀 막내예요.” 하면 팀에서 나이가 가장 어리다는 뜻일 수 있어요. “제가 팀에 제일 늦게 들어왔어요.”는 들어온 순서를 분명히 밝혀요. 나이와 입사 순서는 다를 수 있어요.
   - DE: „제가 팀 막내예요.“ kann heißen, dass man im Team am jüngsten ist. „제가 팀에 제일 늦게 들어왔어요.“ sagt eindeutig, wer zuletzt dazukam. Das muss nicht dieselbe Person sein.
@@ -28,9 +28,9 @@
     - EN: to be born as the youngest
 - 대조어:
   - 첫째 [vocabId: null]
-    - KO: 막내는 형제자매 중 나이가 가장 어린 사람을 가리키고, 첫째는 반대로 가장 나이가 많은 사람을 가리킨다.
-    - DE: 막내 ist das jüngste Geschwisterkind, 첫째 ist das älteste.
-    - EN: 막내 is the youngest sibling, while 첫째 is the oldest.
+    - KO: 첫째는 형제자매 중 제일 먼저 태어난 사람으로, 막내의 반대예요. 둘째, 셋째처럼 순서대로 세다가 마지막이 막내예요.
+    - DE: 첫째 ist das älteste Geschwisterkind, also das Gegenteil von 막내. Man zählt 둘째, 셋째 („das Zweite, das Dritte“) und so weiter, und das letzte ist der 막내.
+    - EN: 첫째 is the firstborn sibling, the opposite of 막내. You count 둘째, 셋째 (second, third) and so on, and the last one is the 막내.
 - 예문 2개:
   - [formal]
     - KO: 저희 집 막내는 이제 대학생이 되었습니다.
@@ -47,9 +47,9 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 해결은 문제나 갈등을 풀거나 어려운 일을 처리하는 것을 가리킨다.
-  - DE: 해결 bezeichnet das Lösen eines Problems, das Beilegen eines Konflikts oder das Bewältigen einer Schwierigkeit.
-  - EN: 해결 refers to solving a problem, resolving a conflict, or dealing with a difficulty.
+  - KO: 해결은 문제나 갈등을 풀어서 끝내는 거예요. ‘해결하다’, ‘해결되다’로 정말 많이 쓰고, 고장이나 오해, 돈 문제처럼 골치 아픈 일이라면 거의 다 ‘해결’할 수 있어요.
+  - DE: 해결 heißt, ein Problem oder einen Konflikt zu lösen und abzuhaken. Sehr häufig als 해결하다 („lösen“) und 해결되다 („gelöst werden“). Fast alles, was Kopfzerbrechen macht, ob Panne, Missverständnis oder Geldsorgen, kann man 해결.
+  - EN: 해결 means sorting out a problem or conflict for good. It's mostly used as 해결하다 (to solve) and 해결되다 (to get solved). Almost any headache, from a breakdown to a misunderstanding to money trouble, can be 해결.
 - 전형 상황:
   - KO: 접속이 안 되던 앱이 다시 열리면 “이제 돼요!”라고 해도 문제가 해결됐다는 말이 돼요. 퀴즈에서 “답을 찾았어요”는 정답을 알아냈다는 말이에요.
   - DE: Funktioniert eine App wieder, meldet 이제 돼요! („Jetzt geht’s!“) die Lösung des Problems. Beim Quiz sagt 답을 찾았어요, dass du die Antwort gefunden hast.
@@ -67,9 +67,9 @@
     - EN: conflict resolution
 - 대조어:
   - 답 [vocabId: null]
-    - KO: 해결은 문제를 풀어 나가는 일이나 그 결과를 가리키고, 답은 질문에 대한 대답이나 문제의 정답을 가리킨다.
-    - DE: 해결 bezeichnet die Lösung eines Problems als Vorgang oder Ergebnis, 답 eine Antwort auf eine Frage oder Aufgabe.
-    - EN: 해결 refers to solving a problem or its resolution, while 답 refers to an answer to a question or problem.
+    - KO: 답은 질문에 대한 대답이나 정답이에요. 해결은 문제 상황 자체가 정리되는 거예요. 답을 알아도 문제가 해결 안 될 때가 있죠. ‘답이 없다’는 ‘방법이 안 보인다’는 뜻으로 자주 쓰는 표현이기도 해요.
+    - DE: 답 ist die Antwort auf eine Frage oder die richtige Lösung im Quiz. 해결 heißt, dass die Problemsituation selbst bereinigt ist. Man kann die Antwort kennen und das Problem trotzdem nicht lösen. 답이 없다 sagt man übrigens oft im Sinn von „da ist nichts zu machen“.
+    - EN: 답 is the answer to a question or the right answer in a quiz. 해결 means the problem situation itself is sorted out. You can know the answer and still not solve the problem. 답이 없다 is also a common way of saying “it's hopeless.”
 - 예문 2개:
   - [formal]
     - KO: 이번 회의에서는 소음 문제의 해결 방안을 논의하겠습니다.
@@ -86,9 +86,9 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 참여하다는 활동이나 일에 함께하는 것을 가리키며, 참여의 방식이나 적극성은 문맥에 따라 달라진다.
-  - DE: 참여하다 bedeutet, bei einer Tätigkeit mitzumachen; wie und wie intensiv, ergibt sich aus dem Kontext.
-  - EN: 참여하다 means taking part in an activity; the form and degree of involvement depend on context.
+  - KO: 참여하다는 어떤 활동에 직접 들어가서 함께하는 거예요. 봉사 활동, 프로젝트, 이벤트처럼 내가 뭔가를 하는 자리에 잘 어울려요. 앱이나 SNS 이벤트에서도 ‘참여하기’ 버튼을 자주 봐요.
+  - DE: 참여하다 heißt, bei einer Aktivität selbst mitzumachen. Es passt zu Ehrenamt, Projekten oder Aktionen, bei denen man aktiv etwas tut. In Apps und auf Social Media siehst du oft einen 참여하기-Button („Mitmachen“).
+  - EN: 참여하다 means actually joining in an activity. It suits volunteering, projects or campaigns where you do something yourself. In apps and on social media you'll often see a 참여하기 (Join in) button.
 - 전형 상황:
   - KO: “토론에 참여했어”라고 하면 토론 활동에 함께했다는 뜻이에요. “회의에는 갔는데 듣기만 했어”는 자리에 있었지만 발언하지 않았다는 말이에요.
   - DE: 토론에 참여했어 sagt, dass du an der Diskussion mitgewirkt hast. 회의에는 갔는데 듣기만 했어 sagt ausdrücklich, dass du beim Treffen nur zugehört hast.
@@ -106,9 +106,9 @@
     - EN: to participate actively
 - 대조어:
   - 참석하다 [vocabId: vocab_b1_0185]
-    - KO: 참여하다는 활동에 함께하는 데, 참석하다는 회의나 행사에 나오는 데 초점을 두지만 둘 다 적극적으로 함께하는 상황에 쓸 수 있다.
-    - DE: 참여하다 betont das Mitmachen, 참석하다 die Anwesenheit bei einem Termin; beide können aktive Beteiligung einschließen.
-    - EN: 참여하다 emphasizes taking part, while 참석하다 emphasizes attending; either can involve active participation.
+    - KO: 참석하다는 회의나 결혼식처럼 정해진 자리에 ‘가서 있는’ 데 초점이 있어요. 참여하다는 그 안에서 ‘같이 움직이는’ 데 초점이 있어요. 회의에 참석해서 토론에 적극적으로 참여할 수도 있죠.
+    - DE: 참석하다 betont, bei einem festen Termin wie einem Meeting oder einer Hochzeit anwesend zu sein. 참여하다 betont, darin aktiv mitzumachen. Man kann an einem Meeting 참석하다 und sich dort lebhaft an der Diskussion 참여하다.
+    - EN: 참석하다 is about being present at a set occasion like a meeting or wedding. 참여하다 is about actively taking part. You can 참석하다 a meeting and then 참여하다 actively in the discussion.
 - 예문 2개:
   - [written]
     - KO: 작년에는 세 학교가 공동 연구에 참여했습니다.
@@ -125,9 +125,9 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 진행하다는 일을 이어 나가거나 회의와 행사 등을 맡아 이끄는 것을 가리킨다.
-  - DE: 진행하다 bedeutet, eine Sache voranzubringen oder eine Besprechung beziehungsweise Veranstaltung durchzuführen.
-  - EN: 진행하다 means moving work forward or conducting a meeting or event.
+  - KO: 진행하다는 일을 계속 앞으로 해 나가거나 회의나 행사를 이끄는 거예요. 회사나 방송에서 정말 많이 들리고, ‘진행 중이에요’라고 하면 아직 끝나지 않고 하고 있다는 뜻이에요.
+  - DE: 진행하다 heißt, eine Sache weiter voranzubringen oder ein Meeting oder Event zu leiten. Man hört es ständig im Job und im Fernsehen, und 진행 중이에요 heißt „läuft noch“.
+  - EN: 진행하다 means moving something forward or running a meeting or event. You hear it all the time at work and on TV, and 진행 중이에요 means “it's still in progress.”
 - 전형 상황:
   - KO: “제가 회의를 진행할게요”라고 하면 회의를 이끌겠다는 뜻이에요. “회의 시작할까요?”는 지금 시작하자고 제안하는 말이에요.
   - DE: 제가 회의를 진행할게요 bietet an, die Sitzung zu leiten. 회의 시작할까요? schlägt vor, mit der Sitzung anzufangen.
@@ -145,9 +145,9 @@
     - EN: to run a meeting
 - 대조어:
   - 실시하다 [vocabId: null]
-    - KO: 진행하다는 일을 이어 가는 흐름이나 운영에, 실시하다는 조사나 시험, 제도 등을 실제로 시행하는 데 초점을 둔다.
-    - DE: 진행하다 betont den Verlauf oder die Leitung, 실시하다 die tatsächliche Durchführung etwa einer Umfrage, Prüfung oder Maßnahme.
-    - EN: 진행하다 focuses on progress or running something, while 실시하다 focuses on carrying out a survey, test, or measure.
+    - KO: 실시하다는 조사나 시험, 제도처럼 정해진 걸 실제로 시작해서 한다는 공식적인 말이에요. 진행하다는 그걸 이어서 해 나가는 흐름에 가까워요. 안내문에서 ‘설문 조사를 실시합니다’를 자주 봐요.
+    - DE: 실시하다 ist das offizielle Wort dafür, etwas Festgelegtes wie Umfragen, Prüfungen oder Regelungen tatsächlich durchzuführen. 진행하다 ist eher das laufende Voranbringen. 설문 조사를 실시합니다 („Wir führen eine Umfrage durch“) liest man oft auf Aushängen.
+    - EN: 실시하다 is the official word for actually carrying out something set, like a survey, exam or policy. 진행하다 is more about keeping it going. You'll often see 설문 조사를 실시합니다 (“We will conduct a survey”) on notices.
 - 예문 2개:
   - [formal]
     - KO: 오늘 설명회는 질문을 먼저 받고 진행하겠습니다.
@@ -164,9 +164,9 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 전통은 한 사회나 집단에서 여러 세대에 걸쳐 이어져 내려온 문화나 방식을 가리키며, 명절이나 지역 축제와 관련된 글에서 자주 쓴다.
-  - DE: 전통 bezeichnet eine Kultur oder Weise, die in einer Gesellschaft über mehrere Generationen weitergegeben wurde; man findet es oft in Texten über Feiertage oder lokale Feste.
-  - EN: 전통 refers to a culture or way of doing things passed down over generations within a society; it appears often in writing about holidays or local festivals.
+  - KO: 전통은 오랜 세월 이어져 내려온 문화나 방식이에요. 한복이나 명절 음식처럼 나라의 전통도 있고, ‘우리 집 전통’처럼 가족이나 학교가 지켜 온 작은 전통도 있어요.
+  - DE: 전통 ist eine Kultur oder Gewohnheit, die über lange Zeit weitergegeben wurde. Es gibt nationale Traditionen wie Hanbok oder Feiertagsessen, aber auch kleine wie 우리 집 전통 („unsere Familientradition“) in Familien oder Schulen.
+  - EN: 전통 is a culture or custom passed down over a long time. There are national ones like hanbok or holiday food, and small ones too, like 우리 집 전통 (a family tradition) or a school's.
 - 전형 상황:
   - KO: “우리 집은 명절에 같이 만두를 빚어”는 그 가족이 이어 온 일을 말해요. 다른 집에서도 꼭 같은 방식으로 한다고 넓혀 말할 필요는 없어요.
   - DE: 우리 집은 명절에 같이 만두를 빚어 erzählt, dass die eigene Familie an Feiertagen gemeinsam Mandu macht. Andere Familien können es anders halten.
@@ -184,9 +184,9 @@
     - EN: traditional culture
 - 대조어:
   - 관습 [vocabId: null]
-    - KO: 전통은 이어져 내려온 문화나 방식을, 관습은 사회에서 오래 정착되어 인정받는 관행을 가리키며 두 말의 쓰임은 겹칠 수 있다.
-    - DE: 전통 betont überlieferte Kultur oder Vorgehensweisen, 관습 gesellschaftlich etablierte und anerkannte Bräuche oder Praktiken; die Verwendungen können sich überschneiden.
-    - EN: 전통 emphasizes inherited culture or ways of doing things, while 관습 refers to long-established, socially recognized customs or practices; their uses can overlap.
+    - KO: 관습은 사회에서 오래 굳어져서 ‘원래 다들 그렇게 해’ 하고 따르는 방식이에요. 전통은 그중에서도 지키고 이어 갈 만한 문화라는 긍정적인 느낌이 더 있어요.
+    - DE: 관습 ist eine Gewohnheit, die sich in der Gesellschaft festgesetzt hat und der man folgt, weil „man das halt so macht“. 전통 klingt positiver, nach Kultur, die es wert ist, bewahrt zu werden.
+    - EN: 관습 is a long-settled social practice people follow because “that's just how it's done.” 전통 sounds more positive, like culture worth keeping alive.
 - 예문 2개:
   - [formal]
     - KO: 전시에서는 지역의 음식 전통을 소개합니다.
@@ -203,13 +203,13 @@
 
 - 레벨: B1 / register: casual
 - 뉘앙스:
-  - KO: 두통약은 머리의 통증을 줄이기 위해 쓰는 약을 일상적으로 이르는 말이다.
-  - DE: 두통약 ist die alltägliche Bezeichnung für ein Mittel gegen Kopfschmerzen.
-  - EN: 두통약 is an everyday term for medicine used to relieve a headache.
+  - KO: 두통약은 머리 아플 때 먹는 약을 쉽게 부르는 말이에요. 약국에서 ‘두통약 주세요’라고 하면 바로 알아들어요. 이름은 두통약이지만 실제로는 다른 통증에도 쓰는 진통제인 경우가 많아요.
+  - DE: 두통약 ist die einfache Bezeichnung für ein Mittel gegen Kopfschmerzen. Sagst du in der Apotheke 두통약 주세요, versteht man dich sofort. Oft ist es eigentlich ein allgemeines Schmerzmittel, das auch bei anderen Schmerzen hilft.
+  - EN: 두통약 is the everyday word for something you take for a headache. Say 두통약 주세요 at a pharmacy and they'll know right away. Often it's actually a general painkiller that works for other aches too.
 - 전형 상황:
-  - KO: 약국에서 “머리가 아파요”라고 하면 먼저 증상을 말하는 거예요. “두통약 있나요?”는 두통에 쓰는 약을 묻고, ‘진통제’는 다른 부위의 통증에도 쓰는 더 넓은 말이에요.
-  - DE: 머리가 아파요 beschreibt in der Apotheke das Symptom. 두통약 있나요? fragt nach einem Mittel gegen Kopfschmerzen. 진통제 ist der allgemeinere Ausdruck für Schmerzmittel.
-  - EN: 머리가 아파요 describes a symptom at the pharmacy. 두통약 있나요? asks for headache medicine. 진통제 is the broader term for a pain reliever.
+  - KO: 약국에서는 “머리가 너무 아파서요” 하고 증상부터 말해도 되고, 바로 “두통약 있어요?”라고 물어봐도 돼요. 약사님이 증상을 듣고 맞는 약을 골라 줘요.
+  - DE: In der Apotheke kannst du erst das Symptom nennen, 머리가 너무 아파서요 („Ich habe starke Kopfschmerzen“), oder direkt fragen: 두통약 있어요? („Haben Sie etwas gegen Kopfschmerzen?“). Dort sucht man dir dann das passende Mittel aus.
+  - EN: At the pharmacy you can start with the symptom, 머리가 너무 아파서요 (“I have a bad headache”), or ask straight out: 두통약 있어요? (“Do you have something for headaches?”). The pharmacist will pick the right medicine for you.
 - 패턴:
     - KO: 두통약이 있다/필요하다
     - DE: ein Mittel gegen Kopfschmerzen haben / brauchen
@@ -223,14 +223,14 @@
     - EN: to buy headache medicine
 - 대조어:
   - 진통제 [vocabId: vocab_b1_0160]
-    - KO: ‘두통약’은 두통에 쓰는 약을 가리킨다. ‘진통제’는 통증을 줄이는 약을 넓게 부르는 말이어서 이 말만으로 어느 부위가 아픈지는 알 수 없다.
-    - DE: 두통약 ist ein Mittel gegen Kopfschmerzen. 진통제 ist ein allgemeiner Ausdruck für Schmerzmittel und sagt allein nichts über die schmerzende Körperstelle aus.
-    - EN: 두통약 means medicine for a headache. 진통제 is a general word for pain medicine and does not specify which part of the body hurts.
+    - KO: 진통제는 통증을 줄이는 약을 넓게 부르는 말이에요. 머리, 이, 허리 어디가 아파도 쓸 수 있어요. 두통약은 ‘머리 아플 때’라는 용도를 콕 집어 말하는 거예요.
+    - DE: 진통제 ist der Oberbegriff für Schmerzmittel, egal ob Kopf, Zähne oder Rücken wehtun. 두통약 nennt gezielt den Zweck „bei Kopfschmerzen“.
+    - EN: 진통제 is the general word for painkillers, whether it's your head, teeth or back. 두통약 pinpoints the purpose: for headaches.
 - 예문 2개:
   - [formal]
-    - KO: 두통약이 필요하신 분은 약국을 이용해 주세요.
-    - DE: Wer Kopfschmerztabletten benötigt, wende sich bitte an die Apotheke.
-    - EN: Anyone who needs headache medicine, please visit the pharmacy.
+    - KO: 두통약은 식사하시고 나서 한 알씩 드시면 됩니다.
+    - DE: Nehmen Sie von dem Kopfschmerzmittel jeweils eine Tablette nach dem Essen.
+    - EN: Take one headache tablet after each meal.
   - [casual]
     - KO: 두통약 어디 뒀는지 기억이 안 나요.
     - DE: Ich weiß nicht mehr, wo ich das Kopfwehmittel hingelegt habe.
@@ -242,9 +242,9 @@
 
 - 레벨: B1 / register: casual
 - 뉘앙스:
-  - KO: 외식은 집이 아닌 식당에서 돈을 내고 사 먹는 식사를 가리키며, 외식하다처럼 동사로도 쓰고 외식비, 외식 문화 같은 합성어도 많다.
-  - DE: 외식 bedeutet, außerhalb der eigenen Wohnung im Restaurant zu essen und dafür zu bezahlen; man benutzt es auch als Verb 외식하다 und in Komposita wie 외식비 (Restaurantkosten) oder 외식 문화 (Esskultur außer Haus).
-  - EN: 외식 refers to paying to eat a meal at a restaurant rather than at home; it is also used as the verb 외식하다 and appears in compounds like 외식비 (dining-out expenses) or 외식 문화 (dining-out culture).
+  - KO: 외식은 집에서 해 먹지 않고 밖에 나가 식당에서 사 먹는 거예요. ‘오늘 외식할까?’처럼 가족끼리 많이 쓰고, 조금 특별한 식사라는 느낌이 있어요. 배달 음식은 집에서 먹으니까 보통 외식이라고 하지 않아요.
+  - DE: 외식 heißt, nicht zu Hause zu kochen, sondern auswärts im Restaurant zu essen. Familien sagen oft 오늘 외식할까? („Gehen wir heute essen?“), und es klingt ein bisschen nach etwas Besonderem. Lieferessen isst man zu Hause, das nennt man normalerweise nicht 외식.
+  - EN: 외식 means eating out at a restaurant instead of cooking at home. Families often say 오늘 외식할까? (“Shall we eat out tonight?”), and it has a slightly special-occasion feel. Delivery food is eaten at home, so it usually isn't called 외식.
 - 전형 상황:
   - KO: “오늘은 나가서 먹자”는 밖에서 먹자는 제안이에요. “오늘은 시켜 먹자”는 음식을 주문하자는 말이라 집에서 먹을 수도 있어요.
   - DE: 오늘은 나가서 먹자 schlägt vor, auswärts zu essen. 오늘은 시켜 먹자 schlägt eine Bestellung vor, die man auch zu Hause essen kann.
@@ -262,9 +262,9 @@
     - EN: to decide what to eat when dining out
 - 대조어:
   - 배달음식 [vocabId: null]
-    - KO: 외식은 식당 등 집 밖에서 사 먹는 식사를, 배달음식은 주문한 곳으로 가져다주는 음식을 뜻한다. 배달받는 곳은 집 외에 직장 등일 수도 있다.
-    - DE: 외식 bezeichnet Essen außer Haus, etwa im Restaurant. 배달음식 ist geliefertes Essen; es kann auch an einen Arbeitsplatz statt nach Hause geliefert werden.
-    - EN: 외식 means eating out, for example at a restaurant. 배달음식 is delivered food, which can be delivered to a workplace as well as a home.
+    - KO: 배달 음식은 앱으로 시켜서 집이나 회사로 받아 먹는 음식이에요. ‘시켜 먹자’는 배달이고, ‘나가서 먹자’는 외식이에요.
+    - DE: 배달음식 ist Essen, das man per App bestellt und sich nach Hause oder ins Büro liefern lässt. 시켜 먹자 heißt bestellen, 나가서 먹자 heißt essen gehen, also 외식.
+    - EN: 배달음식 is food you order through an app and have delivered to your home or office. 시켜 먹자 means let's order in; 나가서 먹자 means let's eat out, which is 외식.
 - 예문 2개:
   - [formal]
     - KO: 오늘 저녁은 팀원들과 외식을 하기로 했습니다.
@@ -281,9 +281,9 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 부동산은 주택이나 토지 같은 재산을 뜻한다. 집을 구하는 일상 대화에서는 매매·임대를 중개하는 '부동산 중개소'를 줄여 부르는 말로도 쓴다.
-  - DE: 부동산 bedeutet Immobilien wie Häuser oder Grundstücke. Bei der Wohnungssuche wird es auch als Kurzform von 부동산 중개소 für ein Maklerbüro verwendet.
-  - EN: 부동산 means real estate, such as houses or land. In everyday conversation about finding a home, it can also be short for 부동산 중개소, a real estate agency.
+  - KO: 부동산은 원래 집이나 땅 같은 재산을 말해요. 그런데 집 구할 때 ‘부동산 가 봤어?’라고 하면 공인중개사 사무소를 줄여서 말하는 거예요. 동네마다 부동산이 많아서 일상에서는 이 뜻으로 더 자주 들려요.
+  - DE: 부동산 bedeutet eigentlich Immobilien wie Häuser oder Grundstücke. Fragt man bei der Wohnungssuche aber 부동산 가 봤어?, ist das Maklerbüro gemeint. Weil es in jedem Viertel viele davon gibt, hört man das Wort im Alltag oft in dieser Bedeutung.
+  - EN: 부동산 originally means real estate like houses or land. But when someone flat-hunting asks 부동산 가 봤어?, they mean a real estate agency. Since every neighborhood is full of them, you'll often hear the word used this way.
 - 전형 상황:
   - KO: 집을 알아보며 “집 앞 부동산에 들렀어.” 하면 동네 중개사무소를 다녀온 거예요. “부동산 가격이 올랐어.”에서 부동산은 가격이 오른 집이나 땅이에요.
   - DE: In „집 앞 부동산에 들렀어.“ ist mit 부동산 das Maklerbüro gemeint. In „부동산 가격이 올랐어.“ geht es um die Preise von Immobilien.
@@ -301,9 +301,9 @@
     - EN: to ask a real estate agency
 - 대조어:
   - 집 [vocabId: vocab_a1_0019]
-    - KO: 부동산은 집이나 땅 같은 재산을 뜻하고 일상에서는 중개소를 가리키기도 하며, 집은 주거 공간이나 건물 자체를 뜻한다.
-    - DE: 부동산 bezeichnet Immobilien oder umgangssprachlich ein Maklerbüro, 집 das Zuhause oder Wohngebäude selbst.
-    - EN: 부동산 refers to real estate or, colloquially, an estate agency, while 집 refers to the home or residential building itself.
+    - KO: 집은 내가 사는 공간이에요. 부동산은 집이나 땅을 ‘재산’으로 볼 때 쓰는 말이에요. ‘집이 좋다’는 살기 좋다는 말이고, ‘부동산이 오른다’는 집값이나 땅값이 오른다는 말이에요.
+    - DE: 집 ist der Ort, an dem man wohnt. 부동산 sagt man, wenn man Häuser oder Grundstücke als Vermögen betrachtet. 집이 좋다 heißt „Es wohnt sich gut“, 부동산이 오른다 „Die Immobilienpreise steigen“.
+    - EN: 집 is the place you live. 부동산 is used when you think of homes or land as assets. 집이 좋다 means it's a nice place to live; 부동산이 오른다 means property prices are going up.
 - 예문 2개:
   - [formal]
     - KO: 자세한 매물 정보는 부동산에 문의해 주십시오.
@@ -320,9 +320,9 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 사고 접수는 사고 내용을 담당 기관이나 업체에 알리거나 그곳에서 받아 기록하는 일을 가리킨다.
-  - DE: 사고 접수 bezeichnet die Meldung eines Unfalls bei der zuständigen Stelle oder deren Erfassung dieser Meldung.
-  - EN: 사고 접수 means reporting an accident to the responsible organization or that organization receiving and recording the report.
+  - KO: 사고 접수는 교통사고 같은 일이 났을 때 보험사나 담당하는 곳에 알리고 정식으로 등록하는 거예요. 보통 보험사 앱이나 전화로 하고, 접수하면 ‘접수 번호’를 받아요.
+  - DE: 사고 접수 heißt, einen Unfall wie einen Verkehrsunfall bei der Versicherung oder der zuständigen Stelle zu melden und offiziell aufnehmen zu lassen. Meist geht das per Versicherungs-App oder Telefon, und danach bekommt man eine 접수 번호 (Vorgangsnummer).
+  - EN: 사고 접수 means reporting an accident, like a car crash, to your insurer or the relevant office and getting it officially registered. It's usually done by insurance app or phone, and you get a 접수 번호 (claim number).
 - 전형 상황:
   - KO: “사고를 접수했어요.” 하면 사고 내용을 담당하는 곳에 알리거나 그곳에서 기록했다는 뜻이에요. “수리가 끝났어요.”라고 하면 수리까지 마쳤다는 뜻이에요.
   - DE: „사고를 접수했어요.“ heißt, dass der Vorfall gemeldet oder aufgenommen wurde. Erst „수리가 끝났어요.“ bestätigt, dass die Reparatur abgeschlossen ist.
@@ -340,9 +340,9 @@
     - EN: to report an accident online
 - 대조어:
   - 신고 [vocabId: null]
-    - KO: ‘신고’는 사고 사실을 알리는 일이다. ‘사고 접수’는 사고 내용을 등록하는 일로, 고객이 ‘사고를 접수했어요’라고 하거나 직원이 ‘사고를 접수해 드렸어요’라고 말할 수 있다.
-    - DE: 신고 bedeutet, einen Vorfall zu melden. 사고 접수 bezeichnet das Registrieren einer Unfallmeldung. Der Kunde kann damit das Einreichen meinen, die Mitarbeiterin das Aufnehmen der Meldung.
-    - EN: 신고 means reporting an incident. 사고 접수 refers to registering the report. A customer can use it for submitting the report and a staff member for taking it.
+    - KO: 신고는 경찰이나 소방서 같은 공공기관에 사고나 사건이 났다고 알리는 거예요. 사고 접수는 보험사 같은 곳에서 처리할 수 있게 정식으로 등록하는 일이에요. 큰 사고라면 신고도 하고 보험 접수도 해요.
+    - DE: 신고 heißt, einen Unfall oder Vorfall einer Behörde wie Polizei oder Feuerwehr zu melden. 사고 접수 ist die offizielle Aufnahme, damit etwa die Versicherung den Fall bearbeiten kann. Bei einem schweren Unfall macht man beides.
+    - EN: 신고 means reporting an accident or incident to authorities like the police or fire department. 사고 접수 is officially registering it so that, say, your insurer can process it. For a serious accident, you'd do both.
 - 예문 2개:
   - [formal]
     - KO: 사고 접수는 앱을 통해 바로 하실 수 있습니다.
@@ -359,9 +359,9 @@
 
 - 레벨: B1 / register: neutral
 - 뉘앙스:
-  - KO: 면접 일정은 채용이나 입학 등에서 면접을 언제 진행할지 정한 계획이다. 여러 사람의 면접을 며칠에 나누어 진행하는 일정도 있다.
-  - DE: 면접 일정 ist ein Termin oder Zeitplan für Bewerbungsgespräche, etwa bei der Einstellung oder bei der Aufnahme an einer Hochschule. Er kann mehrere Tage umfassen.
-  - EN: 면접 일정 is an interview appointment or schedule, for example for a job or admission to a school. It can cover several days.
+  - KO: 면접 일정은 면접을 언제, 어디서 보는지 정한 계획이에요. 보통 회사에서 문자나 메일로 알려 주고, 사정이 생기면 ‘면접 일정 조정이 가능할까요?’라고 정중하게 물어볼 수 있어요.
+  - DE: 면접 일정 ist der Plan, wann und wo das Vorstellungsgespräch stattfindet. Meist teilt die Firma ihn per SMS oder Mail mit, und wenn etwas dazwischenkommt, kann man höflich fragen: 면접 일정 조정이 가능할까요? („Wäre es möglich, den Termin zu verschieben?“).
+  - EN: 면접 일정 is the plan for when and where your interview takes place. Companies usually send it by text or email, and if something comes up you can politely ask 면접 일정 조정이 가능할까요? (“Would it be possible to reschedule the interview?”).
 - 전형 상황:
   - KO: “면접은 언제예요?”는 면접 날짜나 시작 시각을 물어요. “면접은 몇 분쯤 걸려요?”는 한 번 면접을 보는 데 얼마나 걸리는지 물어요.
   - DE: „면접은 언제예요?“ fragt nach Datum oder Beginn des Vorstellungsgesprächs. „면접은 몇 분쯤 걸려요?“ fragt, wie lange es ungefähr dauert.
@@ -379,9 +379,9 @@
     - EN: to confirm the interview schedule
 - 대조어:
   - 일정 [vocabId: vocab_b1_0072]
-    - KO: ‘면접 일정’은 면접의 날짜나 진행 계획이다. ‘일정’은 여행이나 행사 등 다른 계획에도 쓴다.
-    - DE: 면접 일정 ist ein Termin oder Ablaufplan für Interviews. 일정 kann auch der Zeitplan einer Reise oder Veranstaltung sein.
-    - EN: 면접 일정 is the date or schedule for interviews. 일정 can also refer to the schedule for a trip or an event.
+    - KO: 일정은 여행, 회의, 행사 등 모든 계획에 쓰는 넓은 말이고, 면접 일정은 그중 면접에 관한 일정만 말해요.
+    - DE: 일정 ist breit und passt zu Reisen, Meetings, Events und allem anderen; 면접 일정 meint nur den Plan fürs Vorstellungsgespräch.
+    - EN: 일정 is broad and covers trips, meetings, events and more; 면접 일정 only refers to the interview schedule.
 - 예문 2개:
   - [written]
     - KO: 면접은 다음 주 화요일 오후에 진행합니다. 자세한 일정은 메일로 보내 드리겠습니다.

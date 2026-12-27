@@ -4507,6 +4507,8 @@ def _validate_smalltalk_review_history(
                 smalltalk_editorial_revisions.AUDIT_SUCCESSOR_REF,
                 smalltalk_editorial_revisions.SEMANTIC_SUCCESSOR_REF,
                 smalltalk_editorial_revisions.BRANCH_SUCCESSOR_REF,
+                smalltalk_editorial_revisions.NATURALNESS_SUCCESSOR_REF,
+                smalltalk_editorial_revisions.HELD_FOLLOWUP_SUCCESSOR_REF,
             }:
                 raise ValueError(f"smalltalk {phrase_id!r} copy revision ledger is invalid")
             previous_fingerprint = decision.get("previousPhraseFingerprintSha256")

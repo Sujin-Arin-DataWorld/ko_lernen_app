@@ -953,7 +953,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-어 치우다 문장 만들기",
@@ -992,9 +992,9 @@
               "그는 남은 정리를 아직 끝내지 못했다."
             ],
             "explanation": {
-              "ko": "예: 그는 남은 정리를 한꺼번에 해 치웠다. 의미가 다른 예: 그는 남은 정리를 아직 끝내지 못했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그는 남은 정리를 한꺼번에 해 치웠다. Meaning or register error: 그는 남은 정리를 아직 끝내지 못했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그는 남은 정리를 한꺼번에 해 치웠다. Fehler bei Bedeutung oder Register: 그는 남은 정리를 아직 끝내지 못했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 그는 남은 정리를 한꺼번에 해 치웠다. 뜻이나 말투가 달라진 예: 그는 남은 정리를 아직 끝내지 못했다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 그는 남은 정리를 한꺼번에 해 치웠다. Wrong meaning or register: 그는 남은 정리를 아직 끝내지 못했다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 그는 남은 정리를 한꺼번에 해 치웠다. Falsch in Bedeutung oder Ton: 그는 남은 정리를 아직 끝내지 못했다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1021,9 +1021,9 @@
               "그는 상자를 그대로 두고 청소도 하지 않았다."
             ],
             "explanation": {
-              "ko": "예: 그는 쌓인 상자를 모두 치워 버리고 청소까지 해 치웠다. 의미가 다른 예: 그는 상자를 그대로 두고 청소도 하지 않았다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그는 쌓인 상자를 모두 치워 버리고 청소까지 해 치웠다. Meaning or register error: 그는 상자를 그대로 두고 청소도 하지 않았다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그는 쌓인 상자를 모두 치워 버리고 청소까지 해 치웠다. Fehler bei Bedeutung oder Register: 그는 상자를 그대로 두고 청소도 하지 않았다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 그는 쌓인 상자를 모두 치워 버리고 청소까지 해 치웠다. 뜻이나 말투가 달라진 예: 그는 상자를 그대로 두고 청소도 하지 않았다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 그는 쌓인 상자를 모두 치워 버리고 청소까지 해 치웠다. Wrong meaning or register: 그는 상자를 그대로 두고 청소도 하지 않았다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 그는 쌓인 상자를 모두 치워 버리고 청소까지 해 치웠다. Falsch in Bedeutung oder Ton: 그는 상자를 그대로 두고 청소도 하지 않았다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1039,7 +1039,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-기 일쑤이다 문장 만들기",
@@ -1078,9 +1078,9 @@
               "맥락을 빼면 누구나 항상 오해한다."
             ],
             "explanation": {
-              "ko": "예: 맥락을 빼면 뜻을 오해하기 일쑤이다. 그렇지 않은 때도 있다. 의미가 다른 예: 맥락을 빼면 누구나 항상 오해한다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 맥락을 빼면 뜻을 오해하기 일쑤이다. 그렇지 않은 때도 있다. Meaning or register error: 맥락을 빼면 누구나 항상 오해한다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 맥락을 빼면 뜻을 오해하기 일쑤이다. 그렇지 않은 때도 있다. Fehler bei Bedeutung oder Register: 맥락을 빼면 누구나 항상 오해한다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 맥락을 빼면 뜻을 오해하기 일쑤이다. 그렇지 않은 때도 있다. 뜻이나 말투가 달라진 예: 맥락을 빼면 누구나 항상 오해한다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 맥락을 빼면 뜻을 오해하기 일쑤이다. 그렇지 않은 때도 있다. Wrong meaning or register: 맥락을 빼면 누구나 항상 오해한다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 맥락을 빼면 뜻을 오해하기 일쑤이다. 그렇지 않은 때도 있다. Falsch in Bedeutung oder Ton: 맥락을 빼면 누구나 항상 오해한다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1107,9 +1107,9 @@
               "이번에도 날짜를 빠뜨렸다."
             ],
             "explanation": {
-              "ko": "예: 급히 쓰면 날짜를 빠뜨리기 일쑤이다. 이번에는 적었다. 의미가 다른 예: 이번에도 날짜를 빠뜨렸다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 급히 쓰면 날짜를 빠뜨리기 일쑤이다. 이번에는 적었다. Meaning or register error: 이번에도 날짜를 빠뜨렸다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 급히 쓰면 날짜를 빠뜨리기 일쑤이다. 이번에는 적었다. Fehler bei Bedeutung oder Register: 이번에도 날짜를 빠뜨렸다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 급히 쓰면 날짜를 빠뜨리기 일쑤이다. 이번에는 적었다. 뜻이나 말투가 달라진 예: 이번에도 날짜를 빠뜨렸다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 급히 쓰면 날짜를 빠뜨리기 일쑤이다. 이번에는 적었다. Wrong meaning or register: 이번에도 날짜를 빠뜨렸다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 급히 쓰면 날짜를 빠뜨리기 일쑤이다. 이번에는 적었다. Falsch in Bedeutung oder Ton: 이번에도 날짜를 빠뜨렸다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1125,7 +1125,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-기 짝이 없다 문장 만들기",
@@ -1164,9 +1164,9 @@
               "법원은 그 태도의 위법성을 확정했다."
             ],
             "explanation": {
-              "ko": "예: 확인도 없이 단정한 태도는 무책임하기 짝이 없다고 화자는 적었다. 의미가 다른 예: 법원은 그 태도의 위법성을 확정했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 확인도 없이 단정한 태도는 무책임하기 짝이 없다고 화자는 적었다. Meaning or register error: 법원은 그 태도의 위법성을 확정했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 확인도 없이 단정한 태도는 무책임하기 짝이 없다고 화자는 적었다. Fehler bei Bedeutung oder Register: 법원은 그 태도의 위법성을 확정했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 확인도 없이 단정한 태도는 무책임하기 짝이 없다고 화자는 적었다. 뜻이나 말투가 달라진 예: 법원은 그 태도의 위법성을 확정했다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 확인도 없이 단정한 태도는 무책임하기 짝이 없다고 화자는 적었다. Wrong meaning or register: 법원은 그 태도의 위법성을 확정했다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 확인도 없이 단정한 태도는 무책임하기 짝이 없다고 화자는 적었다. Falsch in Bedeutung oder Ton: 법원은 그 태도의 위법성을 확정했다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1193,9 +1193,9 @@
               "빈 의자가 실제로 슬픔을 느꼈다."
             ],
             "explanation": {
-              "ko": "예: 화자는 빈 의자가 쓸쓸하기 짝이 없었다고 썼다. 의미가 다른 예: 빈 의자가 실제로 슬픔을 느꼈다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 화자는 빈 의자가 쓸쓸하기 짝이 없었다고 썼다. Meaning or register error: 빈 의자가 실제로 슬픔을 느꼈다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 화자는 빈 의자가 쓸쓸하기 짝이 없었다고 썼다. Fehler bei Bedeutung oder Register: 빈 의자가 실제로 슬픔을 느꼈다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 화자는 빈 의자가 쓸쓸하기 짝이 없었다고 썼다. 뜻이나 말투가 달라진 예: 빈 의자가 실제로 슬픔을 느꼈다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 화자는 빈 의자가 쓸쓸하기 짝이 없었다고 썼다. Wrong meaning or register: 빈 의자가 실제로 슬픔을 느꼈다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 화자는 빈 의자가 쓸쓸하기 짝이 없었다고 썼다. Falsch in Bedeutung oder Ton: 빈 의자가 실제로 슬픔을 느꼈다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1211,7 +1211,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-디1 문장 만들기",
@@ -1250,9 +1250,9 @@
               "침묵이 정확히 두 번 발생했다."
             ],
             "explanation": {
-              "ko": "예: 깊디깊은 침묵이 방 안에 내려앉았다. 의미가 다른 예: 침묵이 정확히 두 번 발생했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 깊디깊은 침묵이 방 안에 내려앉았다. Meaning or register error: 침묵이 정확히 두 번 발생했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 깊디깊은 침묵이 방 안에 내려앉았다. Fehler bei Bedeutung oder Register: 침묵이 정확히 두 번 발생했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 깊디깊은 침묵이 방 안에 내려앉았다. 뜻이나 말투가 달라진 예: 침묵이 정확히 두 번 발생했다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 깊디깊은 침묵이 방 안에 내려앉았다. Wrong meaning or register: 침묵이 정확히 두 번 발생했다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 깊디깊은 침묵이 방 안에 내려앉았다. Falsch in Bedeutung oder Ton: 침묵이 정확히 두 번 발생했다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1279,9 +1279,9 @@
               "복도의 길이는 정확히 이 미터였다."
             ],
             "explanation": {
-              "ko": "예: 길디긴 복도가 눈앞에 놓여 있었다. 의미가 다른 예: 복도의 길이는 정확히 이 미터였다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 길디긴 복도가 눈앞에 놓여 있었다. Meaning or register error: 복도의 길이는 정확히 이 미터였다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 길디긴 복도가 눈앞에 놓여 있었다. Fehler bei Bedeutung oder Register: 복도의 길이는 정확히 이 미터였다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 길디긴 복도가 눈앞에 놓여 있었다. 뜻이나 말투가 달라진 예: 복도의 길이는 정확히 이 미터였다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 길디긴 복도가 눈앞에 놓여 있었다. Wrong meaning or register: 복도의 길이는 정확히 이 미터였다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 길디긴 복도가 눈앞에 놓여 있었다. Falsch in Bedeutung oder Ton: 복도의 길이는 정확히 이 미터였다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1383,7 +1383,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-어 버리다 문장 만들기",
@@ -1422,9 +1422,9 @@
               "편지를 찢었지만 화자는 후회하지 않는다고 말했다."
             ],
             "explanation": {
-              "ko": "예: 편지를 찢어 버렸다. 화자는 그 일을 후회한다고 말했다. 의미가 다른 예: 편지를 찢었지만 화자는 후회하지 않는다고 말했다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 편지를 찢어 버렸다. 화자는 그 일을 후회한다고 말했다. Meaning or register error: 편지를 찢었지만 화자는 후회하지 않는다고 말했다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 편지를 찢어 버렸다. 화자는 그 일을 후회한다고 말했다. Fehler bei Bedeutung oder Register: 편지를 찢었지만 화자는 후회하지 않는다고 말했다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 편지를 찢어 버렸다. 화자는 그 일을 후회한다고 말했다. 뜻이나 말투가 달라진 예: 편지를 찢었지만 화자는 후회하지 않는다고 말했다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 편지를 찢어 버렸다. 화자는 그 일을 후회한다고 말했다. Wrong meaning or register: 편지를 찢었지만 화자는 후회하지 않는다고 말했다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 편지를 찢어 버렸다. 화자는 그 일을 후회한다고 말했다. Falsch in Bedeutung oder Ton: 편지를 찢었지만 화자는 후회하지 않는다고 말했다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1451,9 +1451,9 @@
               "초안을 아직 지우지 않았다."
             ],
             "explanation": {
-              "ko": "예: 초안을 지워 버렸다. 화자는 홀가분했다고 말했다. 의미가 다른 예: 초안을 아직 지우지 않았다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 초안을 지워 버렸다. 화자는 홀가분했다고 말했다. Meaning or register error: 초안을 아직 지우지 않았다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 초안을 지워 버렸다. 화자는 홀가분했다고 말했다. Fehler bei Bedeutung oder Register: 초안을 아직 지우지 않았다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 초안을 지워 버렸다. 화자는 홀가분했다고 말했다. 뜻이나 말투가 달라진 예: 초안을 아직 지우지 않았다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 초안을 지워 버렸다. 화자는 홀가분했다고 말했다. Wrong meaning or register: 초안을 아직 지우지 않았다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 초안을 지워 버렸다. 화자는 홀가분했다고 말했다. Falsch in Bedeutung oder Ton: 초안을 아직 지우지 않았다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1467,7 +1467,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "서사 낭독과 일상 회고 비교",
@@ -1475,16 +1475,16 @@
         "de": "Erzählvortrag und alltäglichen Rückblick vergleichen"
       },
       "teaching": {
-        "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-        "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-        "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+        "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+        "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+        "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
       },
       "examplesKo": [],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "audio",
-        "sourceKo": "[창작 단편: 빛이 바랜 봉투 — 가람독서회 읽기 자료]\n나는 지금 빈 의자부터 떠올린다. 화요일 밤새 기다렸건만 아무도 오지 않았다. 깊디깊은 침묵이 방 안에 내려앉았다. 의자가 쓸쓸하기 짝이 없었다고 적은 것은 그때의 나다. 의자의 객관적 성질을 측정한 말은 아니다.\n이야기를 월요일로 돌리자. 그날 오후 나는 모임 날짜가 적힌 편지 3장을 받았다. 날짜를 제대로 대조했는지는 지금 기억나지 않는다. 급히 읽으면 날짜를 놓치기 일쑤였지만 이번에도 그랬다고 확정할 자료는 없다. 상대가 일부러 나를 기다리게 했다는 증거도 없다.\n화요일 밤이 지나고 수요일 아침, 나는 남은 정리를 한꺼번에 해 치웠다. 봉투는 상자에 넣어 두었다. 편지를 찢어 버린 것은 사실이다. 정확히 몇 시였는지는 적지 않았다. 나는 나중에 그 일을 후회한다고 말했다. 정리를 마친 사실과 편지를 찢은 사실은 적었지만 그날 아침 둘 중 무엇을 먼저 했는지는 여기 쓰지 않는다.\n지금 옛길을 걷노라면 그 장면이 떠오른다. 뜻은 좋다마는 그때의 내 방법에는 동의하기 어렵다. 이 문장의 나는 과거의 자신을 평가한다. 누군가의 진심까지 안다는 말은 아니다. 편지를 받았다는 사실, 아무도 오지 않았다는 경험, 훗날의 후회가 한 장면처럼 겹쳐 보이지만 서로 다른 시간의 진술이다.\n[독자를 위한 열린 질문]\n빈 봉투를 상징으로 읽을 수는 있다. 그러나 봉투를 남긴 이유가 화해인지 집착인지는 본문에 없다. 역사적 기억을 재현하는 작품이라는 홍보 문구가 붙더라도 이 허구의 사건이 실제 지역사에서 일어났다고 보증하지 않는다. 행간을 읽는 일은 빈칸을 새 사실로 채우는 일과 다르다.\n[일상 회고 대화. 서로 반말하기로 합의한 동등한 성인 친구 둘.]\n독자 하나: 나는 월요일에 편지 3장을 받았고, 화요일 밤에 기다렸어. 아무도 안 왔어. 왜 안 왔는지는 아직 몰라. 수요일 아침에 정리를 끝냈고 편지도 찢었어. 그 두 일의 순서와 정확한 시각은 안 적었어. 찢은 일은 나중에 후회했어.\n독자 둘: 소설에서는 깊디깊다거나 쓸쓸하기 짝이 없다고 하니까 더 강하게 느껴져. 그럼 작가가 모두를 비난한 거야?\n독자 하나: 그건 단정하지 말자. 소설 속 나는 자기 방법을 평가해. 실제 저자의 모든 생각은 모르지. 일쑤였다는 말도 매번 그랬다는 기록은 아니야. 문학적 과장이 실제 분노를 증명하는 건 아니고.\n독자 둘: 절제해서 읽을 때와 휴지를 길게 두어 읽을 때 여운이 다르겠네. 그렇다고 녹음에 없는 감정을 정답처럼 붙이면 안 되겠어.\n독자 하나: 맞아. 목소리와 텍스트를 나란히 보고, 확인한 휴지만 적자. 다른 독자가 다르게 느낄 여지는 남기자.",
+        "sourceKo": "[창작 단편: 빛이 바랜 봉투 — 가람독서회 읽기 자료]\n나는 지금 빈 의자부터 떠올린다. 화요일 밤새 기다렸건만 아무도 오지 않았다. 깊디깊은 침묵이 방 안에 내려앉았다. 의자가 쓸쓸하기 짝이 없었다고 적은 것은 그때의 나다. 의자의 객관적 성질을 측정한 말은 아니다.\n이야기를 월요일로 돌리자. 그날 오후 나는 모임 날짜가 적힌 편지 3장을 받았다. 날짜를 제대로 대조했는지는 지금 기억나지 않는다. 급히 읽으면 날짜를 놓치기 일쑤였지만 이번에도 그랬다고 확정할 자료는 없다. 상대가 일부러 나를 기다리게 했다는 증거도 없다.\n화요일 밤이 지나고 수요일 아침, 나는 남은 정리를 한꺼번에 해 치웠다. 봉투는 상자에 넣어 두었다. 편지를 찢어 버린 것은 사실이다. 정확히 몇 시였는지는 적지 않았다. 나는 나중에 그 일을 후회한다고 말했다. 정리를 마친 사실과 편지를 찢은 사실은 적었지만 그날 아침 둘 중 무엇을 먼저 했는지는 여기 쓰지 않는다.\n지금 옛길을 걷노라면 그 장면이 떠오른다. 뜻은 좋다마는 그때의 내 방법에는 동의하기 어렵다. 이 문장의 나는 과거의 자신을 평가한다. 누군가의 진심까지 안다는 말은 아니다. 편지를 받았다는 사실, 아무도 오지 않았다는 경험, 훗날의 후회가 한 장면처럼 겹쳐 보이지만 서로 다른 시간의 진술이다.\n[독자를 위한 열린 질문]\n빈 봉투를 상징으로 읽을 수는 있다. 그러나 봉투를 남긴 이유가 화해인지 집착인지는 본문에 없다. 역사적 기억을 재현하는 작품이라는 홍보 문구가 붙더라도 이 허구의 사건이 실제 지역사에서 일어났다고 보증하지 않는다. 행간을 읽는 일은 빈칸을 새 사실로 채우는 일과 다르다.\n[일상 회고 대화. 서로 반말하기로 합의한 동등한 성인 친구 둘.]\n독자 하나: 나는 월요일에 편지 3장을 받았고, 화요일 밤에 기다렸어. 아무도 안 왔어. 왜 안 왔는지는 아직 몰라. 수요일 아침에 정리를 끝냈고 편지도 찢었어. 그 두 일의 순서와 정확한 시각은 안 적었어. 찢은 일은 나중에 후회했어.\n독자 둘: 소설에서는 깊디깊다거나 쓸쓸하기 짝이 없다고 하니까 더 강하게 느껴져. 아니 근데, 그럼 작가가 모두를 비난한 거야?\n독자 하나: 음, 그건 단정하지 말자. 소설 속 나는 자기 방법을 평가해. 실제 저자의 모든 생각은 모르지. 일쑤였다는 말도 매번 그랬다는 기록은 아니야. 문학적 과장이 실제 분노를 증명하는 건 아니고.\n독자 둘: 절제해서 읽을 때와 휴지를 길게 두어 읽을 때 여운이 다르겠네. 그렇다고 녹음에 없는 감정을 정답처럼 붙이면 안 되겠어.\n독자 하나: 맞아. 목소리와 텍스트를 나란히 보고, 확인한 휴지만 적자. 다른 독자가 다르게 느낄 여지는 남기자.",
         "questions": [
           {
             "id": "chronology",
@@ -1509,9 +1509,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -1537,9 +1537,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -1565,9 +1565,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -1593,9 +1593,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -1621,9 +1621,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -1649,16 +1649,16 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "audio",
-        "sourceKo": "[창작 단편: 빛이 바랜 봉투 — 솔빛문학회 읽기 자료]\n나는 지금 빈 의자부터 떠올린다. 금요일 밤새 기다렸건만 아무도 오지 않았다. 깊디깊은 침묵이 방 안에 내려앉았다. 의자가 쓸쓸하기 짝이 없었다고 적은 것은 그때의 나다. 의자의 객관적 성질을 측정한 말은 아니다.\n이야기를 목요일로 돌리자. 그날 오후 나는 모임 날짜가 적힌 편지 4장을 받았다. 날짜를 제대로 대조했는지는 지금 기억나지 않는다. 급히 읽으면 날짜를 놓치기 일쑤였지만 이번에도 그랬다고 확정할 자료는 없다. 상대가 일부러 나를 기다리게 했다는 증거도 없다.\n금요일 밤이 지나고 토요일 아침, 나는 남은 정리를 한꺼번에 해 치웠다. 봉투는 상자에 넣어 두었다. 편지를 찢어 버린 것은 사실이다. 정확히 몇 시였는지는 적지 않았다. 나는 나중에 그 일을 후회한다고 말했다. 정리를 마친 사실과 편지를 찢은 사실은 적었지만 그날 아침 둘 중 무엇을 먼저 했는지는 여기 쓰지 않는다.\n지금 옛길을 걷노라면 그 장면이 떠오른다. 뜻은 좋다마는 그때의 내 방법에는 동의하기 어렵다. 이 문장의 나는 과거의 자신을 평가한다. 누군가의 진심까지 안다는 말은 아니다. 편지를 받았다는 사실, 아무도 오지 않았다는 경험, 훗날의 후회가 한 장면처럼 겹쳐 보이지만 서로 다른 시간의 진술이다.\n[독자를 위한 열린 질문]\n빈 봉투를 상징으로 읽을 수는 있다. 그러나 봉투를 남긴 이유가 화해인지 집착인지는 본문에 없다. 역사적 기억을 재현하는 작품이라는 홍보 문구가 붙더라도 이 허구의 사건이 실제 지역사에서 일어났다고 보증하지 않는다. 행간을 읽는 일은 빈칸을 새 사실로 채우는 일과 다르다.\n[일상 회고 대화. 서로 반말하기로 합의한 동등한 성인 친구 둘.]\n독자 하나: 나는 목요일에 편지 4장을 받았고, 금요일 밤에 기다렸어. 아무도 안 왔어. 왜 안 왔는지는 아직 몰라. 토요일 아침에 정리를 끝냈고 편지도 찢었어. 그 두 일의 순서와 정확한 시각은 안 적었어. 찢은 일은 나중에 후회했어.\n독자 둘: 소설에서는 깊디깊다거나 쓸쓸하기 짝이 없다고 하니까 더 강하게 느껴져. 그럼 작가가 모두를 비난한 거야?\n독자 하나: 그건 단정하지 말자. 소설 속 나는 자기 방법을 평가해. 실제 저자의 모든 생각은 모르지. 일쑤였다는 말도 매번 그랬다는 기록은 아니야. 문학적 과장이 실제 분노를 증명하는 건 아니고.\n독자 둘: 절제해서 읽을 때와 휴지를 길게 두어 읽을 때 여운이 다르겠네. 그렇다고 녹음에 없는 감정을 정답처럼 붙이면 안 되겠어.\n독자 하나: 맞아. 목소리와 텍스트를 나란히 보고, 확인한 휴지만 적자. 다른 독자가 다르게 느낄 여지는 남기자.",
+        "sourceKo": "[창작 단편: 빛이 바랜 봉투 — 솔빛문학회 읽기 자료]\n나는 지금 빈 의자부터 떠올린다. 금요일 밤새 기다렸건만 아무도 오지 않았다. 깊디깊은 침묵이 방 안에 내려앉았다. 의자가 쓸쓸하기 짝이 없었다고 적은 것은 그때의 나다. 의자의 객관적 성질을 측정한 말은 아니다.\n이야기를 목요일로 돌리자. 그날 오후 나는 모임 날짜가 적힌 편지 4장을 받았다. 날짜를 제대로 대조했는지는 지금 기억나지 않는다. 급히 읽으면 날짜를 놓치기 일쑤였지만 이번에도 그랬다고 확정할 자료는 없다. 상대가 일부러 나를 기다리게 했다는 증거도 없다.\n금요일 밤이 지나고 토요일 아침, 나는 남은 정리를 한꺼번에 해 치웠다. 봉투는 상자에 넣어 두었다. 편지를 찢어 버린 것은 사실이다. 정확히 몇 시였는지는 적지 않았다. 나는 나중에 그 일을 후회한다고 말했다. 정리를 마친 사실과 편지를 찢은 사실은 적었지만 그날 아침 둘 중 무엇을 먼저 했는지는 여기 쓰지 않는다.\n지금 옛길을 걷노라면 그 장면이 떠오른다. 뜻은 좋다마는 그때의 내 방법에는 동의하기 어렵다. 이 문장의 나는 과거의 자신을 평가한다. 누군가의 진심까지 안다는 말은 아니다. 편지를 받았다는 사실, 아무도 오지 않았다는 경험, 훗날의 후회가 한 장면처럼 겹쳐 보이지만 서로 다른 시간의 진술이다.\n[독자를 위한 열린 질문]\n빈 봉투를 상징으로 읽을 수는 있다. 그러나 봉투를 남긴 이유가 화해인지 집착인지는 본문에 없다. 역사적 기억을 재현하는 작품이라는 홍보 문구가 붙더라도 이 허구의 사건이 실제 지역사에서 일어났다고 보증하지 않는다. 행간을 읽는 일은 빈칸을 새 사실로 채우는 일과 다르다.\n[일상 회고 대화. 서로 반말하기로 합의한 동등한 성인 친구 둘.]\n독자 하나: 나는 목요일에 편지 4장을 받았고, 금요일 밤에 기다렸어. 아무도 안 왔어. 왜 안 왔는지는 아직 몰라. 토요일 아침에 정리를 끝냈고 편지도 찢었어. 그 두 일의 순서와 정확한 시각은 안 적었어. 찢은 일은 나중에 후회했어.\n독자 둘: 소설에서는 깊디깊다거나 쓸쓸하기 짝이 없다고 하니까 더 강하게 느껴져. 아니 근데, 그럼 작가가 모두를 비난한 거야?\n독자 하나: 음, 그건 단정하지 말자. 소설 속 나는 자기 방법을 평가해. 실제 저자의 모든 생각은 모르지. 일쑤였다는 말도 매번 그랬다는 기록은 아니야. 문학적 과장이 실제 분노를 증명하는 건 아니고.\n독자 둘: 절제해서 읽을 때와 휴지를 길게 두어 읽을 때 여운이 다르겠네. 그렇다고 녹음에 없는 감정을 정답처럼 붙이면 안 되겠어.\n독자 하나: 맞아. 목소리와 텍스트를 나란히 보고, 확인한 휴지만 적자. 다른 독자가 다르게 느낄 여지는 남기자.",
         "questions": [
           {
             "id": "chronology",
@@ -1683,9 +1683,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -1711,9 +1711,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -1739,9 +1739,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -1767,9 +1767,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -1795,9 +1795,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -1823,9 +1823,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           }
         ]
@@ -1839,7 +1839,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "회고 순서·사건 순서·두 비평",
@@ -1847,9 +1847,9 @@
         "de": "Erzählfolge, Ereignisfolge und zwei Kritiken"
       },
       "teaching": {
-        "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-        "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-        "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+        "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+        "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+        "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -1881,9 +1881,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -1909,9 +1909,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -1937,9 +1937,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -1965,9 +1965,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -1993,9 +1993,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           }
         ]
@@ -2027,9 +2027,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -2055,9 +2055,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -2083,9 +2083,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -2111,9 +2111,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -2139,9 +2139,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           }
         ]
@@ -2155,7 +2155,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "문화 기사의 관찰·인용·해석",
@@ -2163,9 +2163,9 @@
         "de": "Beobachtung, Zitat und Deutung im Kulturbericht"
       },
       "teaching": {
-        "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-        "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-        "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+        "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+        "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+        "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -2197,9 +2197,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -2225,9 +2225,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -2253,9 +2253,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -2281,9 +2281,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           }
         ]
@@ -2315,9 +2315,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -2343,9 +2343,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -2371,9 +2371,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           },
           {
@@ -2399,9 +2399,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "사건·회고 순서·평가를 나누고 근거 구절을 찾으세요. 완료는 감정 자체가 아니며 반복 경향은 항상과 다릅니다. 서술자·인물·기사 작성자·실제 저자를 구별하고 미상 시각과 의도는 남깁니다.",
-              "en": "Separate events, narration order and evaluation, citing passages. Completion is not emotion itself and frequency is not always. Distinguish narrator, character, journalist and real author; leave unknown times and intentions open.",
-              "de": "Trenne Ereignisse, Erzählfolge und Wertung mit Textbelegen. Abschluss ist nicht selbst ein Gefühl, Häufigkeit nicht immer. Unterscheide Erzählinstanz, Figur, Journalismus und reale Autorschaft; lasse unbekannte Zeiten und Absichten offen."
+              "ko": "사건, 회고하는 순서, 평가를 나누고 근거가 되는 구절을 찾으세요. 일을 끝냈다는 것이 곧 감정은 아니고, 자주 그랬다는 건 늘 그랬다는 뜻이 아니에요. 서술자·인물·기사를 쓴 사람·실제 작가를 구별하고, 모르는 시각과 의도는 모르는 채로 둬요.",
+              "en": "Separate the events, the order in which they’re recalled and the evaluation, and find the passage that supports each. Finishing something isn’t a feeling in itself, and “often” doesn’t mean “always”. Distinguish narrator, character, whoever wrote the article and the real author, and leave unknown times and intentions open.",
+              "de": "Trenne Ereignisse, die Reihenfolge der Erinnerung und die Wertung, und suche jeweils die Belegstelle. Etwas abzuschließen ist noch kein Gefühl, und „oft“ heißt nicht „immer“. Unterscheide Erzählinstanz, Figur, die Person hinter dem Artikel und die reale Autorschaft; unbekannte Zeiten und Absichten bleiben offen."
             }
           }
         ]

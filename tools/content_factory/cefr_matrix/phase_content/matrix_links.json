@@ -46,14 +46,14 @@
       "requirementKey": "B2:speechAct:analyse_framing_implicature_presupposition:R",
       "objectiveId": "KP15:objective:listening/core:R",
       "taskId": "KP15:listening:01",
-      "taskHash": "e5fcc926e482b66c58503cdaeac7a8b1b877d17361b876ed0b99323582367322",
+      "taskHash": "717780a80edcbb4ddaaa6c38fade4427792d1eca55f6ab60f3aed5182a0798ce",
       "sourceHash": "0dc9cf055272f0a74d6939721658a4e5ee2ccdf0c5a76c1a391708e56adc0ab6",
       "criterionIds": [
         "neutral",
         "evaluation",
         "hypothesis"
       ],
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "rationaleKo": "인하여의 중립성과 탓에의 비난 평가를 구별하고 참가자 평가·원인 추측을 조사 결과로 확대하지 않는 실제 문항을 확인했다."
     }
   ]

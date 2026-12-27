@@ -2667,7 +2667,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-네 문장 만들기",
@@ -2706,9 +2706,9 @@
               "비가 오도록 하세요."
             ],
             "explanation": {
-              "ko": "예: 밖에 비가 오네요. 의미가 다른 예: 비가 오도록 하세요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 밖에 비가 오네요. Meaning or register error: 비가 오도록 하세요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 밖에 비가 오네요. Fehler bei Bedeutung oder Register: 비가 오도록 하세요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 밖에 비가 오네요. 뜻이나 말투가 달라진 예: 비가 오도록 하세요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 밖에 비가 오네요. Wrong meaning or register: 비가 오도록 하세요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 밖에 비가 오네요. Falsch in Bedeutung oder Ton: 비가 오도록 하세요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2735,9 +2735,9 @@
               "제가 문을 열었어요."
             ],
             "explanation": {
-              "ko": "예: 문이 열려 있네요. 의미가 다른 예: 제가 문을 열었어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 문이 열려 있네요. Meaning or register error: 제가 문을 열었어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 문이 열려 있네요. Fehler bei Bedeutung oder Register: 제가 문을 열었어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 문이 열려 있네요. 뜻이나 말투가 달라진 예: 제가 문을 열었어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 문이 열려 있네요. Wrong meaning or register: 제가 문을 열었어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 문이 열려 있네요. Falsch in Bedeutung oder Ton: 제가 문을 열었어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2753,7 +2753,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-네2 문장 만들기",
@@ -2792,9 +2792,9 @@
               "여기는 전혀 조용하지 않네."
             ],
             "explanation": {
-              "ko": "예: 이렇게 조용할 수가 없네! 의미가 다른 예: 여기는 전혀 조용하지 않네. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이렇게 조용할 수가 없네! Meaning or register error: 여기는 전혀 조용하지 않네. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이렇게 조용할 수가 없네! Fehler bei Bedeutung oder Register: 여기는 전혀 조용하지 않네. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이렇게 조용할 수가 없네! 뜻이나 말투가 달라진 예: 여기는 전혀 조용하지 않네. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이렇게 조용할 수가 없네! Wrong meaning or register: 여기는 전혀 조용하지 않네. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이렇게 조용할 수가 없네! Falsch in Bedeutung oder Ton: 여기는 전혀 조용하지 않네. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2821,9 +2821,9 @@
               "생각보다 전혀 꼼꼼하지 않네."
             ],
             "explanation": {
-              "ko": "예: 생각보다 꼼꼼하네! 의미가 다른 예: 생각보다 전혀 꼼꼼하지 않네. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 생각보다 꼼꼼하네! Meaning or register error: 생각보다 전혀 꼼꼼하지 않네. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 생각보다 꼼꼼하네! Fehler bei Bedeutung oder Register: 생각보다 전혀 꼼꼼하지 않네. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 생각보다 꼼꼼하네! 뜻이나 말투가 달라진 예: 생각보다 전혀 꼼꼼하지 않네. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 생각보다 꼼꼼하네! Wrong meaning or register: 생각보다 전혀 꼼꼼하지 않네. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 생각보다 꼼꼼하네! Falsch in Bedeutung oder Ton: 생각보다 전혀 꼼꼼하지 않네. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2839,7 +2839,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-으시- 문장 만들기",
@@ -2878,9 +2878,9 @@
               "선생님이 오신다고 들었지만 직접 보지는 못했어."
             ],
             "explanation": {
-              "ko": "예: 선생님이 오셨어. 내가 직접 뵈었어. 의미가 다른 예: 선생님이 오신다고 들었지만 직접 보지는 못했어. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 선생님이 오셨어. 내가 직접 뵈었어. Meaning or register error: 선생님이 오신다고 들었지만 직접 보지는 못했어. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 선생님이 오셨어. 내가 직접 뵈었어. Fehler bei Bedeutung oder Register: 선생님이 오신다고 들었지만 직접 보지는 못했어. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 선생님이 오셨어. 내가 직접 뵈었어. 뜻이나 말투가 달라진 예: 선생님이 오신다고 들었지만 직접 보지는 못했어. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 선생님이 오셨어. 내가 직접 뵈었어. Wrong meaning or register: 선생님이 오신다고 들었지만 직접 보지는 못했어. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 선생님이 오셨어. 내가 직접 뵈었어. Falsch in Bedeutung oder Ton: 선생님이 오신다고 들었지만 직접 보지는 못했어. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2907,9 +2907,9 @@
               "선생님이 기다리시는 것을 직접 확인했어요."
             ],
             "explanation": {
-              "ko": "예: 선생님이 기다리신다고 들었어요. 직접 확인한 것은 아니에요. 의미가 다른 예: 선생님이 기다리시는 것을 직접 확인했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 선생님이 기다리신다고 들었어요. 직접 확인한 것은 아니에요. Meaning or register error: 선생님이 기다리시는 것을 직접 확인했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 선생님이 기다리신다고 들었어요. 직접 확인한 것은 아니에요. Fehler bei Bedeutung oder Register: 선생님이 기다리시는 것을 직접 확인했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 선생님이 기다리신다고 들었어요. 직접 확인한 것은 아니에요. 뜻이나 말투가 달라진 예: 선생님이 기다리시는 것을 직접 확인했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 선생님이 기다리신다고 들었어요. 직접 확인한 것은 아니에요. Wrong meaning or register: 선생님이 기다리시는 것을 직접 확인했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 선생님이 기다리신다고 들었어요. 직접 확인한 것은 아니에요. Falsch in Bedeutung oder Ton: 선생님이 기다리시는 것을 직접 확인했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2923,7 +2923,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "시대극·세대 간 대화·공개 안내",
@@ -2931,16 +2931,16 @@
         "de": "Historisches Spiel, Generationengespräch und öffentliche Ansage"
       },
       "teaching": {
-        "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-        "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-        "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+        "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+        "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+        "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
       },
       "examplesKo": [],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "audio",
-        "sourceKo": "가람문헌관을 배경으로 한 시대극이에요. 옛날 말투를 그대로 옮긴 건 아니에요.\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 수요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 6개는 교실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 가까운 친구 둘이 소식을 주고받는다.\n친구 하나: 소식 들으면 나한테도 알려 줘. 나도 그 사정은 잘 알거든. 어제 설명을 들었어.\n친구 둘: 일이 생각보다 복잡하네. 이제야 무슨 말인지 알겠어.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 6개는 지정된 교실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 수요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.",
+        "sourceKo": "가람문헌관을 배경으로 한 시대극이에요. 옛날 말투를 그대로 옮긴 건 아니에요.\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 수요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 6개는 교실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 가까운 친구 둘이 소식을 주고받는다.\n친구 하나: 소식 들으면 나한테도 알려 줘. 나도 그 사정은 잘 알거든. 어제 설명을 들었어.\n친구 둘: 아, 일이 생각보다 복잡하네. 이제야 무슨 말인지 알겠어.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 6개는 지정된 교실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 수요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.",
         "questions": [
           {
             "id": "relationship",
@@ -2965,9 +2965,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -2993,9 +2993,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3021,9 +3021,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3049,9 +3049,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3077,9 +3077,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3105,9 +3105,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3133,16 +3133,16 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "audio",
-        "sourceKo": "솔빛기록관을 배경으로 한 시대극이에요. 옛날 말투를 그대로 옮긴 건 아니에요.\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 금요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 9개는 회의실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 가까운 친구 둘이 소식을 주고받는다.\n친구 하나: 소식 들으면 나한테도 알려 줘. 나도 그 사정은 잘 알거든. 어제 설명을 들었어.\n친구 둘: 일이 생각보다 복잡하네. 이제야 무슨 말인지 알겠어.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 9개는 지정된 회의실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 금요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.",
+        "sourceKo": "솔빛기록관을 배경으로 한 시대극이에요. 옛날 말투를 그대로 옮긴 건 아니에요.\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 금요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 9개는 회의실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 가까운 친구 둘이 소식을 주고받는다.\n친구 하나: 소식 들으면 나한테도 알려 줘. 나도 그 사정은 잘 알거든. 어제 설명을 들었어.\n친구 둘: 아, 일이 생각보다 복잡하네. 이제야 무슨 말인지 알겠어.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 9개는 지정된 회의실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 금요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.",
         "questions": [
           {
             "id": "relationship",
@@ -3167,9 +3167,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3195,9 +3195,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3223,9 +3223,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3251,9 +3251,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3279,9 +3279,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3307,9 +3307,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3335,9 +3335,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           }
         ]
@@ -3351,7 +3351,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "말투·권한·출처를 구별하는 강연",
@@ -3359,9 +3359,9 @@
         "de": "Vortrag über Stil, Befugnis und Quelle"
       },
       "teaching": {
-        "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-        "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-        "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+        "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+        "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+        "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -3393,9 +3393,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3421,9 +3421,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3449,9 +3449,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3477,9 +3477,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           }
         ]
@@ -3511,9 +3511,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3539,9 +3539,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3567,9 +3567,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3595,9 +3595,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           }
         ]
@@ -3611,7 +3611,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "문학 대화의 거리와 화행",
@@ -3619,16 +3619,16 @@
         "de": "Distanz und Sprechakte im literarischen Dialog"
       },
       "teaching": {
-        "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-        "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-        "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+        "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+        "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+        "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
       },
       "examplesKo": [],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "text",
-        "sourceKo": "가람문헌관을 배경으로 한 시대극이에요. 옛날 말투를 그대로 옮긴 건 아니에요.\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 수요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 6개는 교실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 가까운 친구 둘이 소식을 주고받는다.\n친구 하나: 소식 들으면 나한테도 알려 줘. 나도 그 사정은 잘 알거든. 어제 설명을 들었어.\n친구 둘: 일이 생각보다 복잡하네. 이제야 무슨 말인지 알겠어.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 6개는 지정된 교실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 수요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.\n[창작 단편: 문 앞에서]\n견습 기록관은 읽어 보게라는 말을 듣고 책을 폈다. 이것 보게라는 두 번째 말에는 고개를 들었다. 첫 말은 읽기 지시였고 두 번째는 순서 변화로 향하는 주의 환기였다. 선임이 자네 뜻은 알겠네그려라고 덧붙이자 견습은 거리가 조금 줄었다고 느꼈다. 그 느낌이 실제 복제 허가를 뜻하지는 않았다.\n옆방의 두 기록관은 서로 하오체를 썼다. 한 사람은 동의하지 않소라고 말한 뒤에도 상대에게 자리를 권했다. 불동의와 환대는 함께 있을 수 있었다. 서술자는 그들이 언제나 갈등한다고 쓰지 않았고, 정확한 시대와 나이도 제시하지 않았다.\n현대의 독자는 원본을 볼 수 있다는 문장을 편하게 고쳐 읽었다. 그러나 복제 불가라는 단서를 지우려다 멈췄다. 문어의 열람할 수 있다라는 문장은 특정 청자에게 반말을 건네는 장면과 다르다는 것을 알아차렸다. 명제 보존과 관계 변화는 따로 설명해야 했다.\n[비평 메모]\n장점은 불동의와 환대, 이해와 허가를 한 장면 안에서 분리한 데 있다. 한계는 내면 반응이 견습의 느낌으로만 주어져 상대의 거리감은 알 수 없다는 것이다. 문체 효과의 평가 기준을 구체 발화에 두면 호칭 체계와 화용적 함축을 설명하면서도 관계 전체를 단정하지 않을 수 있다.",
+        "sourceKo": "가람문헌관을 배경으로 한 시대극이에요. 옛날 말투를 그대로 옮긴 건 아니에요.\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 수요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 6개는 교실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 가까운 친구 둘이 소식을 주고받는다.\n친구 하나: 소식 들으면 나한테도 알려 줘. 나도 그 사정은 잘 알거든. 어제 설명을 들었어.\n친구 둘: 아, 일이 생각보다 복잡하네. 이제야 무슨 말인지 알겠어.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 6개는 지정된 교실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 수요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.\n[창작 단편: 문 앞에서]\n견습 기록관은 읽어 보게라는 말을 듣고 책을 폈다. 이것 보게라는 두 번째 말에는 고개를 들었다. 첫 말은 읽기 지시였고 두 번째는 순서 변화로 향하는 주의 환기였다. 선임이 자네 뜻은 알겠네그려라고 덧붙이자 견습은 거리가 조금 줄었다고 느꼈다. 그 느낌이 실제 복제 허가를 뜻하지는 않았다.\n옆방의 두 기록관은 서로 하오체를 썼다. 한 사람은 동의하지 않소라고 말한 뒤에도 상대에게 자리를 권했다. 불동의와 환대는 함께 있을 수 있었다. 서술자는 그들이 언제나 갈등한다고 쓰지 않았고, 정확한 시대와 나이도 제시하지 않았다.\n현대의 독자는 원본을 볼 수 있다는 문장을 편하게 고쳐 읽었다. 그러나 복제 불가라는 단서를 지우려다 멈췄다. 문어의 열람할 수 있다라는 문장은 특정 청자에게 반말을 건네는 장면과 다르다는 것을 알아차렸다. 명제 보존과 관계 변화는 따로 설명해야 했다.\n[비평 메모]\n장점은 불동의와 환대, 이해와 허가를 한 장면 안에서 분리한 데 있다. 한계는 내면 반응이 견습의 느낌으로만 주어져 상대의 거리감은 알 수 없다는 것이다. 문체 효과의 평가 기준을 구체 발화에 두면 호칭 체계와 화용적 함축을 설명하면서도 관계 전체를 단정하지 않을 수 있다.",
         "questions": [
           {
             "id": "distance",
@@ -3653,9 +3653,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3681,9 +3681,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3709,9 +3709,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3737,16 +3737,16 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "text",
-        "sourceKo": "솔빛기록관을 배경으로 한 시대극이에요. 옛날 말투를 그대로 옮긴 건 아니에요.\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 금요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 9개는 회의실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 가까운 친구 둘이 소식을 주고받는다.\n친구 하나: 소식 들으면 나한테도 알려 줘. 나도 그 사정은 잘 알거든. 어제 설명을 들었어.\n친구 둘: 일이 생각보다 복잡하네. 이제야 무슨 말인지 알겠어.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 9개는 지정된 회의실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 금요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.\n[창작 단편: 문 앞에서]\n견습 기록관은 읽어 보게라는 말을 듣고 책을 폈다. 이것 보게라는 두 번째 말에는 고개를 들었다. 첫 말은 읽기 지시였고 두 번째는 순서 변화로 향하는 주의 환기였다. 선임이 자네 뜻은 알겠네그려라고 덧붙이자 견습은 거리가 조금 줄었다고 느꼈다. 그 느낌이 실제 복제 허가를 뜻하지는 않았다.\n옆방의 두 기록관은 서로 하오체를 썼다. 한 사람은 동의하지 않소라고 말한 뒤에도 상대에게 자리를 권했다. 불동의와 환대는 함께 있을 수 있었다. 서술자는 그들이 언제나 갈등한다고 쓰지 않았고, 정확한 시대와 나이도 제시하지 않았다.\n현대의 독자는 원본을 볼 수 있다는 문장을 편하게 고쳐 읽었다. 그러나 복제 불가라는 단서를 지우려다 멈췄다. 문어의 열람할 수 있다라는 문장은 특정 청자에게 반말을 건네는 장면과 다르다는 것을 알아차렸다. 명제 보존과 관계 변화는 따로 설명해야 했다.\n[비평 메모]\n장점은 불동의와 환대, 이해와 허가를 한 장면 안에서 분리한 데 있다. 한계는 내면 반응이 견습의 느낌으로만 주어져 상대의 거리감은 알 수 없다는 것이다. 문체 효과의 평가 기준을 구체 발화에 두면 호칭 체계와 화용적 함축을 설명하면서도 관계 전체를 단정하지 않을 수 있다.",
+        "sourceKo": "솔빛기록관을 배경으로 한 시대극이에요. 옛날 말투를 그대로 옮긴 건 아니에요.\n장면 하나. 선임 기록관과 견습 기록관은 극의 관계 설정에 따라 하게체를 사용한다.\n선임: 자네는 이 자료를 읽었나?\n견습: 아직 읽지 않았습니다. 먼저 볼 수 있겠습니까?\n선임: 이 자료부터 읽어 보게. 원본은 이 방에서만 볼 수 있고 복제는 안 되네. 이것 보게, 순서가 바뀌었네. 자네는 어떻게 생각하나?\n견습: 바뀐 까닭은 아직 모르겠습니다.\n선임: 자네 뜻은 알겠네그려. 이해한다는 말이지 복제를 허가한다는 말은 아니네.\n장면 둘. 동등한 기록관 두 사람은 다른 극중 관계 설정에서 하오체를 쓴다.\n기록관 하나: 이 책을 먼저 읽으오. 복제 권한을 준 것은 아니오.\n기록관 둘: 나는 복제 허용 의견에 동의하지 않소. 이제야 까닭을 알겠구려.\n기록관 하나: 날이 추우니 어서 들어오구려. 먼저 읽고 다시 이야기합시다.\n장면 셋. 세대가 다른 동등한 현대 동료 둘은 서로 해요체로 말하기로 했다. 나이만으로 하게체를 쓰는 장면이 아니다.\n동료 하나: 선생님이 금요일에 오신다고 들었어요. 제가 직접 확인한 것은 아니에요. 자료 9개는 회의실에서 볼 수 있어요. 복제는 허용되지 않아요.\n동료 둘: 문이 열려 있네요. 지금 보고 알았어요. 선생님 참석은 확인할 항목으로 남겨 둘게요.\n장면 넷. 가까운 친구 둘이 소식을 주고받는다.\n친구 하나: 소식 들으면 나한테도 알려 줘. 나도 그 사정은 잘 알거든. 어제 설명을 들었어.\n친구 둘: 아, 일이 생각보다 복잡하네. 이제야 무슨 말인지 알겠어.\n친구 하나: 그렇다고 복제 허용에 동의한 건 아니야. 선생님은 그날 오신대. 전해 들은 말이야.\n장면 다섯. 같은 내용의 공개 안내.\n발표자: 자료 9개는 지정된 회의실에서 열람할 수 있습니다. 복제는 허용되지 않습니다. 선생님의 금요일 참석은 전해 들은 정보이며 확인이 필요합니다. 모르는 질문은 추가 확인 사항으로 남기겠습니다.\n[창작 단편: 문 앞에서]\n견습 기록관은 읽어 보게라는 말을 듣고 책을 폈다. 이것 보게라는 두 번째 말에는 고개를 들었다. 첫 말은 읽기 지시였고 두 번째는 순서 변화로 향하는 주의 환기였다. 선임이 자네 뜻은 알겠네그려라고 덧붙이자 견습은 거리가 조금 줄었다고 느꼈다. 그 느낌이 실제 복제 허가를 뜻하지는 않았다.\n옆방의 두 기록관은 서로 하오체를 썼다. 한 사람은 동의하지 않소라고 말한 뒤에도 상대에게 자리를 권했다. 불동의와 환대는 함께 있을 수 있었다. 서술자는 그들이 언제나 갈등한다고 쓰지 않았고, 정확한 시대와 나이도 제시하지 않았다.\n현대의 독자는 원본을 볼 수 있다는 문장을 편하게 고쳐 읽었다. 그러나 복제 불가라는 단서를 지우려다 멈췄다. 문어의 열람할 수 있다라는 문장은 특정 청자에게 반말을 건네는 장면과 다르다는 것을 알아차렸다. 명제 보존과 관계 변화는 따로 설명해야 했다.\n[비평 메모]\n장점은 불동의와 환대, 이해와 허가를 한 장면 안에서 분리한 데 있다. 한계는 내면 반응이 견습의 느낌으로만 주어져 상대의 거리감은 알 수 없다는 것이다. 문체 효과의 평가 기준을 구체 발화에 두면 호칭 체계와 화용적 함축을 설명하면서도 관계 전체를 단정하지 않을 수 있다.",
         "questions": [
           {
             "id": "distance",
@@ -3771,9 +3771,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3799,9 +3799,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3827,9 +3827,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3855,9 +3855,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           }
         ]
@@ -3871,7 +3871,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "약정·안내·발표의 같은 명제",
@@ -3879,9 +3879,9 @@
         "de": "Eine Aussage in Bedingungen, Hinweisen und Vortrag"
       },
       "teaching": {
-        "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-        "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-        "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+        "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+        "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+        "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -3913,9 +3913,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3941,9 +3941,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3969,9 +3969,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -3997,9 +3997,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -4025,9 +4025,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -4053,9 +4053,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           }
         ]
@@ -4087,9 +4087,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -4115,9 +4115,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -4143,9 +4143,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -4171,9 +4171,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -4199,9 +4199,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           },
           {
@@ -4227,9 +4227,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "관계·채널·화행과 출처를 함께 보세요. 하게체·하오체는 설정된 역할에서 인식하고 현대 말투로 옮깁니다. 나이·성별로 말투를 정하지 않으며 부드러운 말이 허가를 만들지 않아요.",
-              "en": "Read relationship, channel, speech act and source together. Recognise hage/hao in assigned roles and recast them in modern style. Neither age nor gender determines style; softness creates no permission.",
-              "de": "Prüfe Beziehung, Kanal, Sprechakt und Quelle gemeinsam. Erkenne Hage/Hao in festgelegten Rollen und formuliere modern um. Alter oder Geschlecht bestimmen den Stil nicht; Freundlichkeit schafft keine Erlaubnis."
+              "ko": "누가 누구에게, 어떤 자리에서, 무엇을 하려고 하는 말인지, 그리고 출처가 어디인지 함께 보세요. 하게체·하오체는 극 속 역할에서 알아보고 오늘 쓰는 말로 바꿔요. 나이나 성별로 말투를 정하지 않고, 말이 부드럽다고 허락한 것은 아니에요.",
+              "en": "Look at who is speaking to whom, in what setting, for what purpose, and where the information comes from. Recognise 하게체 and 하오체 within the roles of the play and put them into today’s Korean. Age or gender doesn’t decide the speech style, and a gentle tone doesn’t mean permission.",
+              "de": "Achte darauf, wer mit wem spricht, in welcher Situation, mit welcher Absicht und woher die Information stammt. Erkenne 하게체 und 하오체 an den Rollen im Stück und übertrage sie ins heutige Koreanisch. Alter oder Geschlecht bestimmen den Sprechstil nicht, und ein freundlicher Ton ist noch keine Erlaubnis."
             }
           }
         ]

@@ -16,16 +16,16 @@
     },
     {
       "taskId": "KP28:production:01",
-      "sha256": "147b155907752651908c43a3260c9996e4850b8235ad97f75f7c5c96d4c94b80",
+      "sha256": "4182ffa9226b408c258cf1bb4ad65307de04c116bcc00ce4359eaa59280bd35e",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 이라고2 naming-help/advice contrasts burden/unsupported command with explicit criticism, distinguished from neutral quote. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 이라고2 naming-help/advice contrasts burden/unsupported command with explicit criticism, distinguished from neutral quote. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP28:grammar:02",
@@ -42,16 +42,16 @@
     },
     {
       "taskId": "KP28:production:02",
-      "sha256": "dda4447a1047e3a681241cc7a5efc31b489e3b3680c9fb1138767d70a33e3446",
+      "sha256": "9d8458f50570aaa2a3a2bc12e18efaaab75ce85a040804d08cb2be4919ad54dd",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 이라고는 one brief reply/one unsourced note exists; minimal scope and insufficiency do not mean zero response. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 이라고는 one brief reply/one unsourced note exists; minimal scope and insufficiency do not mean zero response. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP28:grammar:03",
@@ -120,16 +120,16 @@
     },
     {
       "taskId": "KP28:production:05",
-      "sha256": "0d200d7caeb866e3a2de2a6dbbad95f738ccff60de51e399e7c660a0f6624649",
+      "sha256": "23637ada8530ecb1a52930a4940d93609b42076d36180a535888efb9db08d144",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 이라면 marked strong reading/collecting disposition, not universal reading duty or verification of all records. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 이라면 marked strong reading/collecting disposition, not universal reading duty or verification of all records. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP28:grammar:06",
@@ -172,16 +172,16 @@
     },
     {
       "taskId": "KP28:production:07",
-      "sha256": "10b2586b5ba560ec151e5220e0a76c483b63b718af91a012492229fa677f137e",
+      "sha256": "e2ef9146af49777d2657055ba96b028b53e4778e03639f2f74e002329377d616",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 던가1 asks listener direct visit/reading experience, questioner explicitly lacks that experience; state not asserted before response. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 던가1 asks listener direct visit/reading experience, questioner explicitly lacks that experience; state not asserted before response. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP28:grammar:08",
@@ -198,16 +198,16 @@
     },
     {
       "taskId": "KP28:production:08",
-      "sha256": "43e0c5c044fdf040e0081429c31833f726a47ccedc6efb66619cf7ba8566dc00",
+      "sha256": "88e2fd3d2b9a1d3f0a397eab2adc1951031bca9fade0949db613d276262c2689",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 는다던가1 canonical directive variant 하라던가 asks remembered reported recipient/location, not completed submission or newly issued command. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 는다던가1 canonical directive variant 하라던가 asks remembered reported recipient/location, not completed submission or newly issued command. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP28:grammar:09",
@@ -250,16 +250,16 @@
     },
     {
       "taskId": "KP28:production:10",
-      "sha256": "10f86669139ec15a612aaa5e3d4d819d43f91135996117a92e81afad46c21455",
+      "sha256": "7accf83659bb6ba23b1f92efd4652557e7a3411d97054e77c34ce7049d705aaa",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 으래서야 challenges reported demand to decide without time/agree without source, not endorsement or new order. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 으래서야 challenges reported demand to decide without time/agree without source, not endorsement or new order. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP28:grammar:11",
@@ -276,55 +276,55 @@
     },
     {
       "taskId": "KP28:production:11",
-      "sha256": "4c14ce4c408644cd47d3a310b4391f3e7ad79742db897f15e6b60ee6bacaa4e3",
+      "sha256": "c943d489dbc3d63138e5a418a6db435c54c6433c26405510b17201c7e0e4b7b7",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 이라고1 neutral author/host label quotation, no dismissive context; temporary conclusion/review note not upgraded to final approval. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 이라고1 neutral author/host label quotation, no dismissive context; temporary conclusion/review note not upgraded to final approval. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP28:listening:01",
-      "sha256": "fc5a78aa23791c15c302bd818c227653b74d46bb84485163fc479584c4cdca6b",
+      "sha256": "23d5eb7c99d9686e5604cbcdd3550880d7dff6d8cd7d21df459d4fd106355c6c",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "2026-12-03. 연습과 평가의 현대 대화, 자료에 인용된 말, 화자 의도 및 KO/EN/DE 응답 지시를 대조했다."
+      "note": "2026-12-03. 연습과 평가의 현대 대화, 자료에 인용된 말, 화자 의도 및 KO/EN/DE 응답 지시를 대조했다. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP28:reading:01",
-      "sha256": "2537808c316e87a25fdb25e342673b046e8f452cffb77365110b4a8c88d917d3",
+      "sha256": "d57617ab71c30877e2c391fd44969f87c8939f644837ef3a80069a1585696db8",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: original news article directlyquotes provisional label, contrasts evalnaminghelp, identifies reporterinterpretation. Nested interview→receivedinstruction→unknownorigin, repetition notindependent corroboration; visitquietness respondentonly. Conditional futureproposal and date notattendanceagreement. Overstatement correction excludescompletedsubmission/unanimousverification/attendance. Five required naming/evaluation/source/witness/correction criteria."
+      "note": "KO/EN/DE checked: original news article directlyquotes provisional label, contrasts evalnaminghelp, identifies reporterinterpretation. Nested interview→receivedinstruction→unknownorigin, repetition notindependent corroboration; visitquietness respondentonly. Conditional futureproposal and date notattendanceagreement. Overstatement correction excludescompletedsubmission/unanimousverification/attendance. Five required naming/evaluation/source/witness/correction criteria. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP28:reading:02",
-      "sha256": "1bd33bf5e63e5c9d4e438ad4b9ccecd5fad0efb89598e10d33fe19a62303cf46",
+      "sha256": "57c95a1cdeb818a7f311e261487c631a6605a1377d9f23b7065082f738ec2098",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "2026-12-03. 연습과 평가의 현대 대화, 자료에 인용된 말, 화자 의도 및 KO/EN/DE 응답 지시를 대조했다."
+      "note": "2026-12-03. 연습과 평가의 현대 대화, 자료에 인용된 말, 화자 의도 및 KO/EN/DE 응답 지시를 대조했다. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP28:writing:01",

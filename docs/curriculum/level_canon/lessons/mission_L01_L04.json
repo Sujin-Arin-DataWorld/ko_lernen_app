@@ -714,11 +714,11 @@
         "de": "Ihr möchtet heute zu zweit um sechs essen. Ein Tisch ohne Fensterplatz ist auch in Ordnung. Bitte am Telefon um eine Reservierung und frag nach, ob der Tisch für zwei ist.",
         "en": "You’re calling to reserve a table for two at six today. You don’t need a window seat. Ask for the reservation and confirm that the table is for two."
       },
-      "sampleAnswerKo": "오늘 여섯 시에 두 명 예약해도 돼요?",
+      "sampleAnswerKo": "오늘 여섯 시에 두 명 예약할 수 있어요?",
       "feedback": {
-        "ko": "‘오늘 여섯 시에 두 명 예약해도 돼요?’처럼 한 문장으로 두 가지를 함께 물어도 돼요.",
-        "de": "오늘 여섯 시에 두 명 예약해도 돼요? klärt die Reservierung für sechs Uhr und die Personenzahl in einem Satz.",
-        "en": "오늘 여섯 시에 두 명 예약해도 돼요? checks the booking for six and the party size in one question."
+        "ko": "‘오늘 여섯 시에 두 명 예약할 수 있어요?’처럼 한 문장으로 두 가지를 함께 물어도 돼요.",
+        "de": "오늘 여섯 시에 두 명 예약할 수 있어요? klärt die Reservierung für sechs Uhr und die Personenzahl in einem Satz.",
+        "en": "오늘 여섯 시에 두 명 예약할 수 있어요? checks the booking for six and the party size in one question."
       },
       "sourceAudioTurns": [
         0

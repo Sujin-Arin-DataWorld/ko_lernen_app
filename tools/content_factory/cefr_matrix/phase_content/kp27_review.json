@@ -16,16 +16,16 @@
     },
     {
       "taskId": "KP27:production:01",
-      "sha256": "301ab8b4e1611edfda9d222dfcaca2a18eaedfc060be8815b9a7e93c14716d77",
+      "sha256": "033e3e5e7016293d629743fc6c137321691e6b3da2c6f73331399fc7d2e9da51",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 은들 rhetorical non-restoration/non-entailment despite regret/more people; no guaranteed recovery or popularity-truth equivalence. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 은들 rhetorical non-restoration/non-entailment despite regret/more people; no guaranteed recovery or popularity-truth equivalence. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP27:grammar:02",
@@ -42,16 +42,16 @@
     },
     {
       "taskId": "KP27:production:02",
-      "sha256": "aedc8af69d31b4ce40d119693cc2d9b900e783a961f2428418eaef923f2b1dcc",
+      "sha256": "2842fd57929f75495c1e71c015bcc7b063d8506259f637e5d161a3c62933c3c7",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 을망정 personal loss/delay accepted while factual speech/consent maintained, not forced sacrifice or exemption. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 을망정 personal loss/delay accepted while factual speech/consent maintained, not forced sacrifice or exemption. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP27:grammar:03",
@@ -68,16 +68,16 @@
     },
     {
       "taskId": "KP27:production:03",
-      "sha256": "f3f6268879a5ebf20c751b09a8f49abb3c6e7452df020bfa1092b80f23ad8acc",
+      "sha256": "c0e4cf114d21a495300d60c6c292f7af4859dd7469f7e03aeec327cf5f7b1595",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 는 한이 있어도 speaker time/rewriting commitment, explicit no imposition on others. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 는 한이 있어도 speaker time/rewriting commitment, explicit no imposition on others. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP27:grammar:04",
@@ -120,16 +120,16 @@
     },
     {
       "taskId": "KP27:production:05",
-      "sha256": "7276a58e2ca6bcafc65404ff2aa64a1eb8fae33f29bc9e2a357a13c5cc215a58",
+      "sha256": "7c0d5253bff240bed8f39d074092bc97298ca062d7272258930795f340616fd9",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 는다고1 explicitly confirmed intended comforting/helping purpose contrasted with unintended hurt/reduced choice, not G3reason or deliberate harm. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 는다고1 explicitly confirmed intended comforting/helping purpose contrasted with unintended hurt/reduced choice, not G3reason or deliberate harm. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP27:grammar:06",
@@ -146,16 +146,16 @@
     },
     {
       "taskId": "KP27:production:06",
-      "sha256": "9c93521c5473332f3db9af2f4c3202ef265096a33b3e0ecff6cca9fbbdf0d13f",
+      "sha256": "7aafb68bc86396176caeb5c72df9af10b39ae62ef07e157396ea80dc88a2eee9",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 자면1 intended explanation/common ground requires context/listening, not accomplished explanation or identical refusal reasons. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 자면1 intended explanation/common ground requires context/listening, not accomplished explanation or identical refusal reasons. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP27:grammar:07",
@@ -172,16 +172,16 @@
     },
     {
       "taskId": "KP27:production:07",
-      "sha256": "2e54fbd4f1321d744ee72c37ceaf02936fee1065802904289869a6d942242d43",
+      "sha256": "d9bc4b7d4b845123da8ae9d61b8ed4f099111c5e73a32f447e811351397a98cb",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 자니3 contemplated maintenance/cancellation causes worry, explicitly undecided, not occurred damage/cancellation. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 자니3 contemplated maintenance/cancellation causes worry, explicitly undecided, not occurred damage/cancellation. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP27:grammar:08",
@@ -250,16 +250,16 @@
     },
     {
       "taskId": "KP27:production:10",
-      "sha256": "f3f5b4d6597dbc2daee569da2c862282834e0c04cf2d528482497b006f4503b0",
+      "sha256": "98f5d8d77df9f958eb4fb1df385cb3222c6b1ae585fea3a6c08efb0f09d0dddf",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 을 바에 speaker chooses rechecking over giving up/shortening over source deletion; not command or reversed alternative. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 을 바에 speaker chooses rechecking over giving up/shortening over source deletion; not command or reversed alternative. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP27:grammar:11",
@@ -276,55 +276,55 @@
     },
     {
       "taskId": "KP27:production:11",
-      "sha256": "a823eeb1a3dead978961cd7ac3dd0c4ebf67fe177957cf4ad3461d2917d417a1",
+      "sha256": "1aa3169d3c71975d1133b5a147c094f7ee3a8bb51050f8576c756e745be0af5d",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Codex",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE bounded production checked: 더라도 changed outcome/delay leaves disclosure proviso/consent check intact; force compared through contextual costs, not fixed form ranking. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen."
+      "note": "KO/EN/DE bounded production checked: 더라도 changed outcome/delay leaves disclosure proviso/consent check intact; force compared through contextual costs, not fixed form ranking. Held-out conditions and critical contrast, unknown alternate wording unscored. 2026-12-03 Codex: Aufgabe, Sprachfassungen und Antwortkriterien mit der überarbeiteten Fassung abgeglichen. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP27:listening:01",
-      "sha256": "67787106ad390a96233ed6ef350bdf04dfab642b5a4c52248c2fba7b2824a625",
+      "sha256": "5fa9c2a9d5186dabc347d0c23b3b88dee4fc08475698d4d64d753fe7c8cd728f",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: fictional equal-participant environmental meeting,12stock8checkedWednesday versus15stock9checkedFriday. No measured environmental effect/cost, no delegated implementation approval. Personal time resolve versus worker consent and checked scope; distinct objections missing time consent versus missing cost evidence. Intention of comfort explicitly contrasts harmful impact without erasing impact; blocked explanation versus then-repeated interruptions, interrupter identity unknown. Only re-review date decided. Six required responsibility/conditions/reasons/intention/obstacle/decision distinctions."
+      "note": "KO/EN/DE checked: fictional equal-participant environmental meeting,12stock8checkedWednesday versus15stock9checkedFriday. No measured environmental effect/cost, no delegated implementation approval. Personal time resolve versus worker consent and checked scope; distinct objections missing time consent versus missing cost evidence. Intention of comfort explicitly contrasts harmful impact without erasing impact; blocked explanation versus then-repeated interruptions, interrupter identity unknown. Only re-review date decided. Six required responsibility/conditions/reasons/intention/obstacle/decision distinctions. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP27:listening:02",
-      "sha256": "417b067fa39df5c85328aa00850d11844d95a71f69fb9a965a3ead81cd5ba94c",
+      "sha256": "9178e323254dbf9eb36cfc7e3cc536ed7780002b03c2f9cdb79e01a97e5dd584",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: separate sustained lecture resolve vsconditions→contextual cost comparison→reproach/intention→implementation boundaries. 망정 limited personal travel cost vs더라도 potential professional disadvantage prevents fixed expression-force hierarchy. Privacy/consent retained; satisfying one objection does not remove another. Four required structure/force/repair/limit criteria. Actual intonation not certified."
+      "note": "KO/EN/DE checked: separate sustained lecture resolve vsconditions→contextual cost comparison→reproach/intention→implementation boundaries. 망정 limited personal travel cost vs더라도 potential professional disadvantage prevents fixed expression-force hierarchy. Privacy/consent retained; satisfying one objection does not remove another. Four required structure/force/repair/limit criteria. Actual intonation not certified. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP27:reading:01",
-      "sha256": "68fb89bb8437ba55a81c31bc16579c7a56ce0dc60c46001a5cd27e55242dd7c2",
+      "sha256": "2aa5428796d8cc6ee8e4d46ce336bab0217134a4b403066b8e00ebb7c3d4f145",
       "status": "MODEL_QA_PASS",
-      "reviewer": "Astra",
+      "reviewer": "Claude",
       "checks": [
         "KO",
         "EN",
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: meeting transcript plus two complete original essays with criteria, strongest objection and matching reply. A limited checked consensual trial yet defers untilcostgrounding; B costfirst acknowledges time choice but denies unsupported offset. Commonfacts distinctvalues, publicresolve creates no authority, educational ethical debate not quantitative environmental recommendation. Six critical criteria include G6intention sense and conditional non-equivalence."
+      "note": "KO/EN/DE checked: meeting transcript plus two complete original essays with criteria, strongest objection and matching reply. A limited checked consensual trial yet defers untilcostgrounding; B costfirst acknowledges time choice but denies unsupported offset. Commonfacts distinctvalues, publicresolve creates no authority, educational ethical debate not quantitative environmental recommendation. Six critical criteria include G6intention sense and conditional non-equivalence. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
     },
     {
       "taskId": "KP27:writing:01",

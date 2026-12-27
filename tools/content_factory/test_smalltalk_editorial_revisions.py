@@ -24,13 +24,28 @@ class SmalltalkEditorialRevisionsTest(unittest.TestCase):
         ledger = json.loads((editorial.ROOT / editorial.BRANCH_SUCCESSOR_REF).read_text(encoding='utf-8'))
         self.assertEqual(len(ledger['entries']), 19)
         self.assertEqual(sum(len(row['fields']) for row in ledger['entries']), 36)
+        # Rows that a later exact successor (2026-12-24 held follow-up pass)
+        # rewrote must descend from the branch overlay: that successor's
+        # recorded predecessor is this ledger's `after`, byte for byte.
+        later = json.loads((editorial.ROOT / editorial.HELD_FOLLOWUP_SUCCESSOR_REF).read_text(encoding='utf-8'))
+        superseded = {row['id']: row for row in later['entries']}
         for row in ledger['entries']:
             with self.subTest(ident=row['id']):
-                self.assertEqual(live[row['id']], row['after'])
-                self.assertEqual(editorial.revise_authored_phrase(copy.deepcopy(row['before'])), row['after'])
-                metadata = editorial.copy_revision_metadata(row['after'])
-                self.assertEqual(metadata['copyRevisionLedger'], editorial.BRANCH_SUCCESSOR_REF)
-                self.assertEqual(metadata['previousPhraseFingerprintSha256'], row['beforeSha256'])
+                successor = superseded.get(row['id'])
+                if successor is None:
+                    self.assertEqual(live[row['id']], row['after'])
+                    self.assertEqual(editorial.revise_authored_phrase(copy.deepcopy(row['before'])), row['after'])
+                    metadata = editorial.copy_revision_metadata(row['after'])
+                    self.assertEqual(metadata['copyRevisionLedger'], editorial.BRANCH_SUCCESSOR_REF)
+                    self.assertEqual(metadata['previousPhraseFingerprintSha256'], row['beforeSha256'])
+                else:
+                    self.assertEqual(successor['before'], row['after'])
+                    self.assertEqual(successor['predecessorAfterSha256'], row['afterSha256'])
+                    self.assertEqual(live[row['id']], successor['after'])
+                    self.assertEqual(editorial.revise_authored_phrase(copy.deepcopy(row['before'])), successor['after'])
+                    metadata = editorial.copy_revision_metadata(successor['after'])
+                    self.assertEqual(metadata['copyRevisionLedger'], editorial.HELD_FOLLOWUP_SUCCESSOR_REF)
+                    self.assertEqual(metadata['previousPhraseFingerprintSha256'], successor['beforeSha256'])
 
     def test_exact_successor_keeps_historical_overlay_and_rejects_unrecorded_copy(self):
         entry = self.entry
