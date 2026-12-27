@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:flutter/foundation.dart' show precisionErrorTolerance;
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ko_lernen_app/features/hanok_building/hanok_part_voice_step.dart';
@@ -400,7 +401,11 @@ void main() {
     expect(key('hanok-ruin-primary'), findsNothing);
     for (final plot in HanokRuinPlot.values) {
       final pin = key('hanok-ruin-pin-${plot.name}');
-      expect(tester.getSize(pin).shortestSide, greaterThanOrEqualTo(44));
+      // The map scales, so the size can miss 44 by a rounding error.
+      expect(
+        tester.getSize(pin).shortestSide,
+        greaterThanOrEqualTo(44 - precisionErrorTolerance),
+      );
       await tester.tap(pin);
       await tester.pump();
       expect(find.text(plot.korean), findsOneWidget);

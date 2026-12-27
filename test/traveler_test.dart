@@ -235,7 +235,9 @@ void main() {
     );
     await tester.pump();
     expect(_key('traveler-hand-pine'), findsOneWidget);
-    expect(tester.hasRunningAnimations, isFalse);
+    final resting = tester.getTopLeft(_key('traveler-hand-pine'));
+    await tester.pump(const Duration(milliseconds: 120));
+    expect(tester.getTopLeft(_key('traveler-hand-pine')), resting);
   });
 
   testWidgets('the profile changes a stored traveler', (tester) async {

@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import '../config/hanok_release.dart';
 import '../models/course_mastery.dart';
 import '../models/hanok_competence.dart';
@@ -5,6 +7,7 @@ import '../models/yeopjeon_wallet.dart';
 import 'course_mastery_service.dart';
 import 'course_study_progress.dart';
 import 'curriculum_catalog.dart';
+import 'diagnostics_service.dart';
 import 'storage_service.dart';
 
 typedef HanokCompetenceCatalogLoader = Future<CurriculumCatalog> Function();
@@ -82,13 +85,26 @@ abstract final class HanokCompetenceProjectionService {
       if (raw != null) {
         addAll(YeopjeonWallet.decode(raw).completedSourceIds);
       }
-    } catch (_) {
-      // The wallet's own readers report this.
+    } catch (error, stackTrace) {
+      unawaited(
+        DiagnosticsService.reportSwallowed(
+          'hanok_competence_projection.wallet_sources',
+          error,
+          stackTrace,
+        ),
+      );
     }
     try {
       addAll((await CourseStudyProgressStore().confirmedRewardSources()).keys);
-    } catch (_) {
-      // An account change is in progress; the next read has the new owner.
+    } catch (error, stackTrace) {
+      // An account change can be in progress; the next read has the new owner.
+      unawaited(
+        DiagnosticsService.reportSwallowed(
+          'hanok_competence_projection.workbook_sources',
+          error,
+          stackTrace,
+        ),
+      );
     }
     return ids;
   }

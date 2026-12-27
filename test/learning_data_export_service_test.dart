@@ -130,6 +130,7 @@ void main() {
       'dailyGoalMinutes': 15,
       'motivation': 'travel',
       'companion': 'magpie',
+      'traveler': null,
       'interests': ['food', 'travel'],
     });
     expect(decoded['progress']['xp'], 420);
