@@ -219,33 +219,40 @@ class FiveTabGoldAction extends StatelessWidget {
   final InlineSpan? inscription;
 
   @override
-  Widget build(BuildContext context) => LayoutBuilder(
-    builder: (context, bounds) => Opacity(
-      opacity: onTap == null ? .55 : 1,
-      child: CMaterialAction(
-        label: label,
-        exactSurface: true,
-        surfaceTexture: Image.asset(
-          FiveTabMaterial.gold,
-          fit: BoxFit.fill,
-          excludeFromSemantics: true,
-          errorBuilder: (_, _, _) => const ColoredBox(color: CPalette.brass),
-        ),
-        // The carved flowers take 21 % at both ends of the plate.
-        contentPadding: EdgeInsets.symmetric(
-          horizontal: bounds.maxWidth * .21,
-          vertical: Spacing.md,
-        ),
-        onTap: onTap,
-        child: Text.rich(
-          inscription ?? TextSpan(text: label),
-          textAlign: TextAlign.center,
-          style: FiveTabMaterial.heading(
-            context,
-            size: 19,
-          ).copyWith(color: const Color(0xff40220e)),
+  Widget build(BuildContext context) {
+    // Large text may cover the carved flowers, and stops growing before a
+    // long label would push everything else off a small phone.
+    final scaler = MediaQuery.textScalerOf(context);
+    final large = scaler.scale(19) > 19 * 1.3;
+    return LayoutBuilder(
+      builder: (context, bounds) => Opacity(
+        opacity: onTap == null ? .55 : 1,
+        child: CMaterialAction(
+          label: label,
+          exactSurface: true,
+          surfaceTexture: Image.asset(
+            FiveTabMaterial.gold,
+            fit: BoxFit.fill,
+            excludeFromSemantics: true,
+            errorBuilder: (_, _, _) => const ColoredBox(color: CPalette.brass),
+          ),
+          // The carved flowers take 21 % at both ends of the plate.
+          contentPadding: EdgeInsets.symmetric(
+            horizontal: bounds.maxWidth * (large ? .13 : .21),
+            vertical: Spacing.md,
+          ),
+          onTap: onTap,
+          child: Text.rich(
+            inscription ?? TextSpan(text: label),
+            textAlign: TextAlign.center,
+            textScaler: scaler.clamp(maxScaleFactor: 1.5),
+            style: FiveTabMaterial.heading(
+              context,
+              size: 19,
+            ).copyWith(color: const Color(0xff40220e)),
+          ),
         ),
       ),
-    ),
-  );
+    );
+  }
 }
