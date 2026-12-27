@@ -20,3 +20,12 @@ jobs:
       - run: flutter analyze --no-fatal-warnings --no-fatal-infos || true
       - run: flutter test test/hanok_ruin_home_test.dart test/hanok_ruin_journey_test.dart test/traveler_test.dart test/hanok_building*_test.dart test/yeopjeon*_test.dart 2>&1 | tail -400
         continue-on-error: true
+      - run: flutter test --update-goldens --dart-define=CAPTURE_SORI_STAGE_EVIDENCE=true test/sori_stage_visual_evidence_test.dart
+        continue-on-error: true
+      - name: Keep the pictures on this temporary branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/screenshots
+          git commit -q -m "ci: captured screens (temporary) [skip ci]"
+          git push origin HEAD:ci/hanok-evidence-20261227
