@@ -98,6 +98,11 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
   /// Two-syllable signs that hang in the wrong order before the storehouse is
   /// built. The scene mixes them; nothing here grades the learner.
   static const _signWords = ['나무', '도구', '마루'];
+
+  /// Name tags that are hung whole, one place after the other.
+  static const _tagWords = ['문', '방', '길', '마당'];
+
+  /// Round of the signs or tags, or the second line of a short talk.
   int _sign = 0;
   bool _signMissed = false;
 
@@ -282,22 +287,24 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
     );
   }
 
-  /// The syllables of a sign, tapped in the order in which they are read.
-  void _hang(String syllable) {
-    final word = _signWords[_sign];
-    if (_letters.length == word.length || _letters.contains(syllable)) {
+  /// The syllables of a sign, tapped in the order in which they are read, or
+  /// one whole tag. [step] is saved after the last word.
+  void _hang(HanokRuinStep step, List<String> words, String tile) {
+    final word = words[_sign];
+    final hung = _letters.join();
+    if (hung == word || _letters.contains(tile)) {
       return;
     }
-    if (word[_letters.length] != syllable) {
+    if (!word.startsWith('$hung$tile')) {
       unawaited(_speak(word));
       setState(() => _signMissed = true);
       return;
     }
     setState(() {
       _signMissed = false;
-      _letters.add(syllable);
+      _letters.add(tile);
     });
-    if (_letters.length < word.length) {
+    if ('$hung$tile' != word) {
       return;
     }
     unawaited(_speak(word));
@@ -308,11 +315,11 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
       }
       setState(() {
         _letters.clear();
-        if (_sign + 1 < _signWords.length) {
+        if (_sign + 1 < words.length) {
           _sign++;
         } else {
           _sign = 0;
-          _finish(HanokRuinStep.changgoSigns);
+          _finish(step);
         }
       });
     });
@@ -346,6 +353,12 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
     construction: _construction,
     language: Localizations.localeOf(context).languageCode,
   );
+
+  /// The finished wall stays until the learner turns to the next plot.
+  void _finishWall(HanokRuinStep step) {
+    _showResult = true;
+    _work(step);
+  }
 
   bool _speaking(HanokRuinJourney journey) =>
       !_estate &&
@@ -576,12 +589,13 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
                     : t.hanokRuinBookScene,
               ),
             // An open palm belongs where something is offered or shown: the
-            // old book on its desk, a plot that is ready for a house and the
-            // spot where a box stood a moment ago.
+            // old book on its desk, a plot that is ready for a house, the spot
+            // where a box stood a moment ago and rain that does not wet it.
             if (!reading &&
                 (journey.phase == HanokRuinPhase.desk ||
                     journey.phase == HanokRuinPhase.firstLesson ||
-                    journey.nextStep == HanokRuinStep.changgoBox))
+                    journey.nextStep == HanokRuinStep.changgoBox ||
+                    journey.nextStep == HanokRuinStep.jungmunMemory))
               TravelerHand(
                 key: ValueKey('hanok-ruin-hand-${journey.phase.name}'),
                 traveler: _traveler,
@@ -686,6 +700,17 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
           action: t.hanokRuinStudy,
           onAction: widget.onStudy,
         ),
+      HanokRuinPhase.firstLesson
+          when journey.site == HanokRuinSite.jungmunganchae =>
+        _RuinView(
+          title: t.hanokJungmunReadyTitle,
+          term: '길',
+          gloss: t.hanokJungmunReadyGloss,
+          body: t.hanokJungmunReadyBody,
+          note: t.hanokRuinStudyHint,
+          action: t.hanokRuinStudy,
+          onAction: widget.onStudy,
+        ),
       HanokRuinPhase.firstLesson => _RuinView(
         title: t.hanokRuinCleanTitle,
         term: '마당',
@@ -698,8 +723,16 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
       HanokRuinPhase.result => _resultView(context, t, journey),
       HanokRuinPhase.wall => switch (journey.site) {
         HanokRuinSite.sarangchae => _wallView(t, journey),
-        HanokRuinSite.changgo => _changgoWallView(t, journey),
+        _ => _changgoWallView(t, journey),
       },
+      HanokRuinPhase.finished => _RuinView(
+        title: t.hanokJungmunNextTitle,
+        body: t.hanokJungmunNextBody,
+        action: journey.hasNextSite
+            ? t.hanokRuinSyllableAction
+            : t.hanokRuinStudy,
+        onAction: journey.hasNextSite ? _goOn : widget.onStudy,
+      ),
     };
   }
 
@@ -721,6 +754,28 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
         gloss: t.hanokChanggoGroundGloss,
         body: t.hanokChanggoGroundBody,
         action: t.hanokChanggoGroundButton,
+        onAction: work,
+      ),
+      HanokRuinStep.jungmunTiles => _RuinView(
+        title: t.hanokJungmunTilesTitle,
+        body: t.hanokJungmunTilesBody,
+        action: t.hanokJungmunTilesButton,
+        onAction: work,
+      ),
+      HanokRuinStep.jungmunBranches => _RuinView(
+        title: t.hanokJungmunBranchesTitle,
+        term: '소리',
+        gloss: t.hanokJungmunBranchesGloss,
+        body: t.hanokJungmunBranchesBody,
+        action: t.hanokJungmunBranchesButton,
+        onAction: work,
+      ),
+      HanokRuinStep.jungmunPath => _RuinView(
+        title: t.hanokJungmunPathTitle,
+        term: '가지',
+        gloss: t.hanokJungmunPathGloss,
+        body: t.hanokJungmunPathBody,
+        action: t.hanokJungmunPathButton,
         onAction: work,
       ),
       _ => _RuinView(
@@ -748,30 +803,112 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
         action: t.hanokChanggoPouchButton,
         onAction: finish,
       ),
+      HanokRuinStep.jungmunTags => _tagsView(t),
+      HanokRuinStep.jungmunGatekeeper => _gatekeeperView(t, finish),
+      HanokRuinStep.jungmunAsk => _RuinView(
+        title: t.hanokJungmunAskTitle,
+        term: '들어가도 될까요?',
+        speak: '들어가도 될까요?',
+        body: t.hanokJungmunAskBody,
+        action: t.hanokJungmunAskButton,
+        onAction: finish,
+      ),
+      HanokRuinStep.jungmunMemory => _RuinView(
+        title: t.hanokJungmunMemoryTitle,
+        body: t.hanokJungmunMemoryBody,
+        action: t.hanokChanggoBoxButton,
+        onAction: finish,
+      ),
+      HanokRuinStep.jungmunRest => _RuinView(
+        title: t.hanokJungmunRestTitle,
+        body: t.hanokJungmunRestBody,
+        action: t.hanokRuinSyllableAction,
+        onAction: () {
+          // What comes next stays on screen until the learner turns to it.
+          _showResult = true;
+          finish();
+        },
+      ),
       _ => _signsView(t),
     };
   }
 
-  _RuinView _signsView(AppL10n t) {
-    final word = _signWords[_sign];
-    final hung = _letters.length == word.length;
+  /// A question at the gate, then the sentence that asks for it once more.
+  _RuinView _gatekeeperView(AppL10n t, VoidCallback finish) => _sign == 0
+      ? _RuinView(
+          title: t.hanokJungmunGatekeeperTitle,
+          term: '누구예요?',
+          gloss: t.hanokJungmunGatekeeperWho,
+          speak: '누구예요?',
+          body: t.hanokJungmunGatekeeperBody,
+          action: t.hanokJungmunGatekeeperButton,
+          onAction: () => setState(() => _sign = 1),
+        )
+      : _RuinView(
+          title: t.hanokJungmunGatekeeperTitle,
+          term: '다시 말해 주세요.',
+          gloss: t.hanokJungmunGatekeeperAgain,
+          speak: '다시 말해 주세요.',
+          body: t.hanokJungmunGatekeeperWind,
+          action: t.hanokRuinSyllableAction,
+          onAction: () {
+            _sign = 0;
+            finish();
+          },
+        );
+
+  _RuinView _tagsView(AppL10n t) => _wordsView(
+    step: HanokRuinStep.jungmunTags,
+    words: _tagWords,
+    title: t.hanokJungmunTagsTitle,
+    body: _signMissed ? t.hanokJungmunTagsRetry : t.hanokJungmunTagsBody,
+    meaning: switch (_sign) {
+      0 => t.hanokJungmunTagGate,
+      1 => t.hanokJungmunTagRoom,
+      2 => t.hanokJungmunReadyGloss,
+      _ => t.hanokJungmunTagYard,
+    },
+    // Not in the order in which they are asked for.
+    tiles: const ['길', '마당', '문', '방'],
+    placed: {..._tagWords.take(_sign), ..._letters},
+  );
+
+
+  _RuinView _signsView(AppL10n t) => _wordsView(
+    step: HanokRuinStep.changgoSigns,
+    words: _signWords,
+    title: t.hanokChanggoSignsTitle,
+    body: _signMissed ? t.hanokChanggoSignsAgain : t.hanokChanggoSignsBody,
+    meaning: switch (_sign) {
+      0 => t.hanokChanggoSignWood,
+      1 => t.hanokChanggoSignTool,
+      _ => t.hanokChanggoSignFloor,
+    },
+    tiles: _signWords[_sign].split('').reversed.toList(),
+    placed: _letters,
+  );
+
+  _RuinView _wordsView({
+    required HanokRuinStep step,
+    required List<String> words,
+    required String title,
+    required String body,
+    required String meaning,
+    required List<String> tiles,
+    required Set<String> placed,
+  }) {
+    final solved = words.take(
+      _letters.join() == words[_sign] ? _sign + 1 : _sign,
+    );
     return _RuinView(
-      title: t.hanokChanggoSignsTitle,
-      term: hung || _sign > 0
-          ? _signWords.take(hung ? _sign + 1 : _sign).join(' · ')
-          : null,
-      body: _signMissed ? t.hanokChanggoSignsAgain : t.hanokChanggoSignsBody,
-      note: t.hanokChanggoSignsMeaning(switch (_sign) {
-        0 => t.hanokChanggoSignWood,
-        1 => t.hanokChanggoSignTool,
-        _ => t.hanokChanggoSignFloor,
-      }),
-      speak: word,
-      letters: [
-        for (final syllable in word.split('').reversed) (syllable, syllable),
-      ],
-      placed: _letters,
-      onLetter: _hang,
+      title: title,
+      term: solved.isEmpty ? null : solved.join(' · '),
+      body: body,
+      note: AppL10n.of(context).hanokChanggoSignsMeaning(meaning),
+      speak: words[_sign],
+      letters: [for (final tile in tiles) (tile, tile)],
+      placed: placed,
+      onLetter: (tile) => _hang(step, words, tile),
     );
   }
 
@@ -809,8 +946,17 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
         t.hanokRuinWallGo,
         () => setState(() => _finish(HanokRuinStep.wallStones)),
       ),
-      HanokRuinJourney(complete: true) => (t.hanokChanggoOpen, _goOn),
-      HanokRuinJourney(momentWaits: true) => (t.hanokRuinSyllableAction, _goOn),
+      HanokRuinJourney(:final waitingMoment?) => (
+        switch (waitingMoment) {
+          HanokRuinStep.changgoPouch => t.hanokChanggoOpen,
+          HanokRuinStep.jungmunTags => t.hanokJungmunTagsGo,
+          HanokRuinStep.jungmunGatekeeper => t.hanokJungmunGatekeeperGo,
+          HanokRuinStep.jungmunAsk => t.hanokJungmunAskGo,
+          _ => t.hanokRuinSyllableAction,
+        },
+        _goOn,
+      ),
+      HanokRuinJourney(complete: true) => (t.hanokRuinSyllableAction, _goOn),
       HanokRuinJourney(stageAvailable: true) => (
         t.hanokRuinNextMaterial,
         _goOn,
@@ -843,11 +989,7 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
           gloss: t.hanokRuinWeedsTerm,
           body: t.hanokRuinWall2Body,
           action: t.hanokRuinWall2Action,
-          onAction: () {
-            // The finished wall stays until the learner turns to the next plot.
-            _showResult = true;
-            _work(HanokRuinStep.wallDone);
-          },
+          onAction: () => _finishWall(HanokRuinStep.wallDone),
         ),
         _ => _RuinView(
           title: t.hanokRuinWall3Title,
@@ -873,15 +1015,15 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
           title: t.hanokChanggoWall2Title,
           body: t.hanokChanggoWall2Body,
           action: t.hanokChanggoWall2Button,
-          onAction: () => _work(HanokRuinStep.changgoWallDone),
+          onAction: () => _finishWall(HanokRuinStep.changgoWallDone),
         ),
         _ => _RuinView(
           title: t.hanokChanggoWall3Title,
           term: '담',
           gloss: t.hanokChanggoWall3Gloss,
           body: t.hanokChanggoWall3Body,
-          action: t.hanokRuinStudy,
-          onAction: widget.onStudy,
+          action: t.hanokRuinSyllableAction,
+          onAction: _goOn,
         ),
       };
 

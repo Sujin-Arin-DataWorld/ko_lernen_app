@@ -1,5 +1,5 @@
 {
-  "purpose": "Hanok tab scenes: ruin, 16 Sarangchae stages, wall, 8 Changgo stages, gate, plot map",
+  "purpose": "Hanok tab scenes: ruin, 16 Sarangchae stages, wall, 8 Changgo stages, 12 Jungmunganchae stages, gate, plot map",
   "canon": "docs/hanok_canon/ruin/README.md",
   "release": "Excluded from the public bundle by tool/prepare_public_hanok_bundle.py",
   "assets": [
@@ -57,11 +57,6 @@
       "asset": "assets/illustrations/hanok_ruin/changgo_e2.webp",
       "sha256": "4ba018062926c8a2134ae107c9925ca1f954ff6cd8ddcf69fe27454bf5c3a632",
       "bytes": 303984
-    },
-    {
-      "asset": "assets/illustrations/hanok_ruin/changgo_e3.webp",
-      "sha256": "7dc942ade69e4fbba720cb3f9d0fb92083286d130b3a1601a4f587ad7dcef342",
-      "bytes": 282460
     },
     {
       "asset": "assets/illustrations/hanok_ruin/changgo_k01.webp",
@@ -379,5 +374,37 @@
       "bytes": 339562
     }
   ],
-  "pending": []
+  "pending": [
+    "changgo_e4.webp",
+    "jungmun_c01.webp",
+    "jungmun_c02.webp",
+    "jungmun_c03.webp",
+    "jungmun_c04.webp",
+    "jungmun_c05.webp",
+    "jungmun_c06.webp",
+    "jungmun_c07.webp",
+    "jungmun_c08.webp",
+    "jungmun_c09.webp",
+    "jungmun_c10.webp",
+    "jungmun_c11.webp",
+    "jungmun_c12.webp",
+    "jungmun_g1.webp",
+    "jungmun_g2.webp",
+    "jungmun_k01.webp",
+    "jungmun_k02.webp",
+    "jungmun_k03.webp",
+    "jungmun_k04.webp",
+    "jungmun_k05.webp",
+    "jungmun_k06.webp",
+    "jungmun_k07.webp",
+    "jungmun_k08.webp",
+    "jungmun_k09.webp",
+    "jungmun_k10.webp",
+    "jungmun_k11.webp",
+    "jungmun_k12.webp",
+    "jungmun_n0.webp",
+    "jungmun_n1.webp",
+    "jungmun_n2.webp",
+    "jungmun_n3.webp"
+  ]
 }

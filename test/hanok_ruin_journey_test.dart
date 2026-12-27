@@ -27,15 +27,22 @@ HanokRuinJourney journey({
 /// before it.
 int revealed(String name) {
   const first = HanokRuinJourney.stageCount;
-  if (name.startsWith('changgo_')) {
-    final rest = name.substring('changgo_'.length);
+  for (final (prefix, building) in const [
+    ('changgo_', HanokEstateBuilding.changgo),
+    ('jungmun_', HanokEstateBuilding.jungmunganchae),
+  ]) {
+    if (!name.startsWith(prefix)) {
+      continue;
+    }
+    final rest = name.substring(prefix.length);
     final number = int.parse(rest.substring(1));
-    return switch (rest[0]) {
-      'c' => first + number,
-      'k' => first + number - 1,
-      'e' => first + HanokEstateBuilding.changgo.stageCount,
-      _ => first,
-    };
+    return building.offset +
+        switch (rest[0]) {
+          'c' => number,
+          'k' => number - 1,
+          'e' || 'g' => building.stageCount,
+          _ => 0,
+        };
   }
   return switch (name[0]) {
     's' => int.parse(name.substring(1)),
@@ -162,10 +169,10 @@ void main() {
     expect(journey(steps: done, owned: 16, eligible: 16).picture, 'changgo_n0');
   });
 
-  test('the storehouse follows the wall in one fixed order', () {
-    final done = [...HanokRuinSite.sarangchae.wall];
+  /// Plays one site to its end and returns every phase with its picture.
+  List<String> play(HanokRuinSite site, List<HanokRuinStep> done) {
     final seen = <String>[];
-    var owned = 16;
+    var owned = site.building.offset;
     var showResult = false;
     while (true) {
       final now = journey(
@@ -174,20 +181,40 @@ void main() {
         eligible: HanokEstate.readySeasonStage,
         showResult: showResult,
       );
+      if (now.site != site) {
+        break;
+      }
       seen.add('${now.phase.name}:${now.picture}');
-      expect(now.site, HanokRuinSite.changgo);
       if (now.phase == HanokRuinPhase.material) {
         owned++;
         showResult = true;
-      } else if (now.phase == HanokRuinPhase.result) {
-        showResult = false;
       } else if (now.nextStep case final step?) {
         done.add(step);
+        // The last free step keeps its view until the learner moves on.
+        showResult =
+            now.complete &&
+            (step == site.wall.lastOrNull || step == HanokRuinStep.jungmunRest);
+      } else if (showResult) {
+        showResult = false;
+        if (now.phase != HanokRuinPhase.result) {
+          final after = journey(
+            steps: done,
+            owned: owned,
+            eligible: HanokEstate.readySeasonStage,
+          );
+          expect(after.site == site, !now.hasNextSite);
+          break;
+        }
       } else {
         break;
       }
     }
-    expect(seen, [
+    return seen;
+  }
+
+  test('the storehouse follows the wall in one fixed order', () {
+    final done = [...HanokRuinSite.sarangchae.wall];
+    expect(play(HanokRuinSite.changgo, done), [
       'clearing:changgo_n0',
       'clearing:changgo_n1',
       'clearing:changgo_n2',
@@ -199,13 +226,45 @@ void main() {
       ],
       'wall:changgo_e1',
       'wall:changgo_e2',
-      'wall:changgo_e3',
+      'wall:changgo_e4',
     ]);
     expect(done.toSet(), {
       ...HanokRuinSite.sarangchae.wall,
       for (final step in HanokRuinStep.values)
         if (step.id.startsWith('changgo_')) step,
     });
+  });
+
+  test('the middle gate has moments but no wall', () {
+    final done = [...HanokRuinSite.changgo.wall, HanokRuinStep.changgoPouch];
+    String two(int number) => number.toString().padLeft(2, '0');
+    expect(play(HanokRuinSite.jungmunganchae, done), [
+      'clearing:jungmun_n0',
+      'clearing:jungmun_n1',
+      'clearing:jungmun_n2',
+      for (var stage = 1; stage <= 12; stage++) ...[
+        'material:jungmun_k${two(stage)}',
+        'result:jungmun_c${two(stage)}',
+        if (stage == 1 || stage == 6) 'moment:jungmun_c${two(stage)}',
+      ],
+      'moment:jungmun_g1',
+      'moment:jungmun_g2',
+      'moment:jungmun_c12',
+      'finished:jungmun_c12',
+    ]);
+    expect(
+      done.where((step) => step.id.startsWith('jungmun_')).toSet(),
+      hasLength(8),
+    );
+  });
+
+  test('a plot opens only after the wall and moments before it', () {
+    final wall = [...HanokRuinSite.changgo.wall];
+    expect(journey(steps: wall, owned: 24).site, HanokRuinSite.changgo);
+    expect(
+      journey(steps: [...wall, HanokRuinStep.changgoPouch], owned: 24).picture,
+      'jungmun_n0',
+    );
   });
 
   test('the cleared plot waits for a unit without showing a material', () {
@@ -225,17 +284,22 @@ void main() {
   test('stages from another device never lead back to the clearing', () {
     for (var owned = 17; owned < HanokEstate.readySeasonStage; owned++) {
       final now = journey(owned: owned, eligible: owned, showResult: true);
-      expect(now.site, HanokRuinSite.changgo);
+      expect(
+        now.site,
+        owned <= 24 ? HanokRuinSite.changgo : HanokRuinSite.jungmunganchae,
+      );
       expect(now.phase, HanokRuinPhase.result);
       expect(now.picture, HanokRuinArt.result(owned));
     }
   });
 
   test('the ledger and the tab ask for the same free work', () {
-    expect(HanokEstateBuilding.changgo.requiredSteps, {
-      for (final step in HanokRuinSite.sarangchae.wall) step.id,
-      for (final (step, _) in HanokRuinSite.changgo.clearing) step.id,
-    });
+    for (final site in HanokRuinSite.values.skip(1)) {
+      expect(site.building.requiredSteps, {
+        for (final step in HanokRuinSite.values[site.index - 1].wall) step.id,
+        for (final (step, _) in site.clearing) step.id,
+      });
+    }
   });
 
   test('the season table adds up to 128 stages', () {
@@ -248,7 +312,8 @@ void main() {
     }
     expect(offset, 128);
     expect(HanokEstate.stageCount, 112);
-    expect(HanokEstate.readyStage, 8);
+    expect(HanokEstate.readyStage, 20);
+    expect(HanokRuinSite.values.last.building, HanokEstate.readyBuilding);
   });
 
   test('persisted step ids stay stable and unique', () {
@@ -269,6 +334,14 @@ void main() {
       'changgo_pouch',
       'changgo_wall_1',
       'changgo_wall_2',
+      'jungmun_tiles',
+      'jungmun_branches',
+      'jungmun_path',
+      'jungmun_name_tags',
+      'jungmun_gatekeeper',
+      'jungmun_ask',
+      'jungmun_memory',
+      'jungmun_rest',
     ]);
   });
 

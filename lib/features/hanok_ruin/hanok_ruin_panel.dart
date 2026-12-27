@@ -105,22 +105,32 @@ class _RuinPanel extends StatelessWidget {
                       textAlign: TextAlign.center,
                       style: soft,
                     ),
+                  // Inside the scroll view: with large text on a small phone
+                  // only the main button has a claim to a fixed place.
+                  if (view.speak case final text?)
+                    SoriSpeechIndicator(text: text),
+                  if (view.link case final link?)
+                    SoriButton.ghost(
+                      key: const ValueKey('hanok-ruin-link'),
+                      label: link,
+                      onTap: view.onLink,
+                    ),
                 ],
               ),
             ),
           ),
         ),
-        if (view.speak case final text?)
-          Center(child: SoriSpeechIndicator(text: text)),
         if (view.letters.isNotEmpty) ...[
           const SizedBox(height: Spacing.md),
           Row(
             mainAxisAlignment: MainAxisAlignment.center,
-            spacing: Spacing.xl,
+            // Four name tags share one row, also on a small phone.
+            spacing: view.letters.length > 3 ? Spacing.sm : Spacing.xl,
             children: [
               for (final (letter, label) in view.letters)
                 _LetterKey(
                   letter: letter,
+                  size: view.letters.length > 3 ? 60 : 72,
                   label: label,
                   onTap: view.placed.contains(letter)
                       ? null
@@ -130,12 +140,6 @@ class _RuinPanel extends StatelessWidget {
           ),
           const SizedBox(height: Spacing.sm),
         ],
-        if (view.link case final link?)
-          SoriButton.ghost(
-            key: const ValueKey('hanok-ruin-link'),
-            label: link,
-            onTap: view.onLink,
-          ),
         if (action != null) ...[
           const SizedBox(height: Spacing.sm),
           FiveTabGoldAction(
@@ -199,11 +203,13 @@ class _LetterKey extends StatelessWidget {
   const _LetterKey({
     required this.letter,
     required this.label,
+    required this.size,
     required this.onTap,
   });
 
   final String letter;
   final String label;
+  final double size;
   final VoidCallback? onTap;
 
   @override
@@ -224,21 +230,24 @@ class _LetterKey extends StatelessWidget {
           surfaceRadius: SoriRadius.md,
           surfaceEdgeColor: CPalette.brass,
           child: Container(
-            width: 72,
-            height: 72,
+            width: size,
+            height: size,
             alignment: Alignment.center,
             decoration: BoxDecoration(
               color: const Color(0xfffffaf0),
               borderRadius: SoriRadius.brMd,
               border: Border.all(color: CPalette.brass, width: 2),
             ),
-            child: Text(
-              letter,
-              textScaler: TextScaler.noScaling,
-              style: SoriTextTheme.of(context).koDisplay.copyWith(
-                fontSize: 40,
-                height: 1,
-                color: FiveTabMaterial.ink,
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Text(
+                letter,
+                textScaler: TextScaler.noScaling,
+                style: SoriTextTheme.of(context).koDisplay.copyWith(
+                  fontSize: 40,
+                  height: 1,
+                  color: FiveTabMaterial.ink,
+                ),
               ),
             ),
           ),

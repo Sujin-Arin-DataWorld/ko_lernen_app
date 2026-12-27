@@ -14303,4 +14303,378 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get hanokRuinPlotStands => 'This house stands again.';
+
+  @override
+  String get hanokJungmunTilesTitle => 'Listen to the tiles';
+
+  @override
+  String get hanokJungmunTilesBody =>
+      'A clear ring means the tile is still sound.';
+
+  @override
+  String get hanokJungmunTilesButton => 'Tap the tiles';
+
+  @override
+  String get hanokJungmunBranchesTitle => 'Only the sound ones stay';
+
+  @override
+  String get hanokJungmunBranchesGloss => 'sound';
+
+  @override
+  String get hanokJungmunBranchesBody =>
+      'There aren\'t many, but you keep them. The earth will go into the walls.';
+
+  @override
+  String get hanokJungmunBranchesButton => 'Clear the timber';
+
+  @override
+  String get hanokJungmunPathTitle => 'The way is clear';
+
+  @override
+  String get hanokJungmunPathGloss => 'branch';
+
+  @override
+  String get hanokJungmunPathBody =>
+      'Only Joy is still stuck somewhere with a long branch.';
+
+  @override
+  String get hanokJungmunPathButton => 'Find the old path';
+
+  @override
+  String get hanokJungmunReadyTitle => 'His feet remembered';
+
+  @override
+  String get hanokJungmunReadyGloss => 'way, path';
+
+  @override
+  String get hanokJungmunReadyBody =>
+      'Dokkaebi always lifts his foot at the same spot. This was the way through.';
+
+  @override
+  String get hanokJungmunMaterial1Title => 'Pegs and rope again';
+
+  @override
+  String get hanokJungmunMaterial1Body =>
+      'This time you mark the path before the rooms.';
+
+  @override
+  String get hanokJungmunResult1Title => 'The way through comes first';
+
+  @override
+  String get hanokJungmunResult1Gloss => 'passage';
+
+  @override
+  String get hanokJungmunResult1Body =>
+      'Beside the two rooms, a way through stays open.';
+
+  @override
+  String get hanokJungmunMaterial2Title => 'Undressed stones';
+
+  @override
+  String get hanokJungmunMaterial2Body =>
+      'This base will be much higher than the storehouse\'s.';
+
+  @override
+  String get hanokJungmunResult2Title => 'High above the courtyard';
+
+  @override
+  String get hanokJungmunResult2Gloss => 'stone steps';
+
+  @override
+  String get hanokJungmunResult2Body => 'A base this high needs steps.';
+
+  @override
+  String get hanokJungmunMaterial3Title => 'Timber for fourteen posts';
+
+  @override
+  String get hanokJungmunMaterial3Body =>
+      'Some will stand by the rooms, others by the gate.';
+
+  @override
+  String get hanokJungmunResult3Title => 'Same posts, different places';
+
+  @override
+  String get hanokJungmunResult3Gloss => 'timber post';
+
+  @override
+  String get hanokJungmunResult3Body =>
+      'Fourteen posts divide the maru, the rooms and the passage.';
+
+  @override
+  String get hanokJungmunMaterial4Title => 'Long and short timbers';
+
+  @override
+  String get hanokJungmunMaterial4Body =>
+      'They\'ll lock together on top of the posts.';
+
+  @override
+  String get hanokJungmunResult4Title => 'You can see the house now';
+
+  @override
+  String get hanokJungmunResult4Gloss => 'timber frame';
+
+  @override
+  String get hanokJungmunResult4Body =>
+      'Long and short timbers join into a frame.';
+
+  @override
+  String get hanokJungmunMaterial5Title => 'Bundles of rafters';
+
+  @override
+  String get hanokJungmunMaterial5Body =>
+      'You did this for the storehouse. It\'ll go faster now.';
+
+  @override
+  String get hanokJungmunResult5Title => 'Two slopes, one roof';
+
+  @override
+  String get hanokJungmunResult5Gloss => 'gable roof';
+
+  @override
+  String get hanokJungmunResult5Body =>
+      'The front and back slopes meet at the top.';
+
+  @override
+  String get hanokJungmunMaterial6Title => 'Boards for the roof';
+
+  @override
+  String get hanokJungmunMaterial6Body =>
+      'They\'ll cover the sky between the rafters.';
+
+  @override
+  String get hanokJungmunResult6Title => 'A roof over your head';
+
+  @override
+  String get hanokJungmunResult6Gloss => 'roof';
+
+  @override
+  String get hanokJungmunResult6Body =>
+      'The boards are down, and the passage falls into shade.';
+
+  @override
+  String get hanokJungmunMaterial7Title => 'New roof tiles';
+
+  @override
+  String get hanokJungmunMaterial7Body => 'This whole roof gets new tiles.';
+
+  @override
+  String get hanokJungmunResult7Title => 'A path for the rain';
+
+  @override
+  String get hanokJungmunResult7Gloss => 'channel between tile rows';
+
+  @override
+  String get hanokJungmunResult7Body =>
+      'Rain runs down between the rows of tiles.';
+
+  @override
+  String get hanokJungmunMaterial8Title => 'Wattle, straw and earth';
+
+  @override
+  String get hanokJungmunMaterial8Body =>
+      'Bamboo and twigs are woven, then daubed with earth and straw.';
+
+  @override
+  String get hanokJungmunResult8Title => 'No more peeking in';
+
+  @override
+  String get hanokJungmunResult8Gloss => 'lime-plastered wall';
+
+  @override
+  String get hanokJungmunResult8Body =>
+      'Woven, daubed and plastered, two rooms appear.';
+
+  @override
+  String get hanokJungmunMaterial9Title => 'Flat stones for the floor';
+
+  @override
+  String get hanokJungmunMaterial9Body =>
+      'The flatter the better. These stones hold the warmth.';
+
+  @override
+  String get hanokJungmunResult9Title => 'Stones hidden under the floor';
+
+  @override
+  String get hanokJungmunResult9Gloss => 'heated-floor slab';
+
+  @override
+  String get hanokJungmunResult9Body =>
+      'Flat stones carry the floor of both rooms.';
+
+  @override
+  String get hanokJungmunMaterial10Title => 'Floorboards';
+
+  @override
+  String get hanokJungmunMaterial10Body =>
+      'They go at the south end. No walls there.';
+
+  @override
+  String get hanokJungmunResult10Title => 'A good place to wait';
+
+  @override
+  String get hanokJungmunResult10Gloss => 'floorboard';
+
+  @override
+  String get hanokJungmunResult10Body =>
+      'The breeze passes over the open maru.';
+
+  @override
+  String get hanokJungmunMaterial11Title => 'Paper doors and gate leaves';
+
+  @override
+  String get hanokJungmunMaterial11Body =>
+      'Paper doors for the rooms, wooden leaves for the passage.';
+
+  @override
+  String get hanokJungmunResult11Title => 'One step over';
+
+  @override
+  String get hanokJungmunResult11Gloss => 'threshold';
+
+  @override
+  String get hanokJungmunResult11Body =>
+      'Two gate leaves close above the curved threshold.';
+
+  @override
+  String get hanokJungmunMaterial12Title => 'A broom and a few tiles';
+
+  @override
+  String get hanokJungmunMaterial12Body =>
+      'Sweep up, stack the tiles, and you\'re done.';
+
+  @override
+  String get hanokJungmunResult12Title => 'Your jungmunganchae is complete';
+
+  @override
+  String get hanokJungmunResult12Gloss => 'middle-gate building';
+
+  @override
+  String get hanokJungmunResult12Body => 'Maru, rooms and gate share one roof.';
+
+  @override
+  String get hanokJungmunTagsGo => 'Hang the name tags';
+
+  @override
+  String get hanokJungmunTagsTitle => 'What goes where?';
+
+  @override
+  String get hanokJungmunTagsBody =>
+      'Hang each tag in its place and nobody will get lost.';
+
+  @override
+  String get hanokJungmunTagsRetry => 'Listen once more. Which tag fits?';
+
+  @override
+  String get hanokJungmunTagGate => 'gate, door';
+
+  @override
+  String get hanokJungmunTagRoom => 'room';
+
+  @override
+  String get hanokJungmunTagYard => 'courtyard';
+
+  @override
+  String get hanokJungmunGatekeeperGo => 'Go to the passage';
+
+  @override
+  String get hanokJungmunGatekeeperTitle => 'Dokkaebi is the gatekeeper today';
+
+  @override
+  String get hanokJungmunGatekeeperBody =>
+      'Tell him your name. If you miss something, just ask again.';
+
+  @override
+  String get hanokJungmunGatekeeperButton => 'Answer';
+
+  @override
+  String get hanokJungmunGatekeeperWho => 'Who are you?';
+
+  @override
+  String get hanokJungmunGatekeeperAgain => 'Please say that again.';
+
+  @override
+  String get hanokJungmunGatekeeperWind =>
+      'The wind swallows what Dokkaebi says.';
+
+  @override
+  String get hanokJungmunAskGo => 'Step up to the gate';
+
+  @override
+  String get hanokJungmunAskTitle => 'May I come in?';
+
+  @override
+  String get hanokJungmunAskBody =>
+      'At the gate, you ask first. Dokkaebi is waiting inside.';
+
+  @override
+  String get hanokJungmunAskButton => 'Cross the threshold';
+
+  @override
+  String get hanokJungmunMemoryTitle => 'Someone ran past';
+
+  @override
+  String get hanokJungmunMemoryBody =>
+      'You heard rain and footsteps. You saw books wrapped in a cloth. You don\'t know who it was.';
+
+  @override
+  String get hanokJungmunRestTitle => 'The sun is back';
+
+  @override
+  String get hanokJungmunRestBody =>
+      'Joy and Taego sit down next to Dokkaebi. Nobody says a word.';
+
+  @override
+  String get hanokJungmunNextTitle => 'Dokkaebi is pointing ahead';
+
+  @override
+  String get hanokJungmunNextBody =>
+      'Next up: 아랫채. Dokkaebi says he already has a schedule.';
+
+  @override
+  String get hanokBuildLine25 =>
+      'After this unit, you’ll mark out the way through the middle gate.';
+
+  @override
+  String get hanokBuildLine26 =>
+      'After this unit, you’ll build the high stone base by the middle gate.';
+
+  @override
+  String get hanokBuildLine27 =>
+      'After this unit, you’ll raise fourteen posts on the high base.';
+
+  @override
+  String get hanokBuildLine28 =>
+      'After this unit, you’ll join the posts by the middle gate into a frame.';
+
+  @override
+  String get hanokBuildLine29 =>
+      'After this unit, you’ll put up the rafters over the middle gate.';
+
+  @override
+  String get hanokBuildLine30 =>
+      'After this unit, you’ll lay the roof boards over the middle gate.';
+
+  @override
+  String get hanokBuildLine31 =>
+      'After this unit, you’ll tile the roof over the middle gate.';
+
+  @override
+  String get hanokBuildLine32 =>
+      'After this unit, you’ll give the two rooms by the middle gate their walls.';
+
+  @override
+  String get hanokBuildLine33 =>
+      'After this unit, you’ll lay flat stones under the warm floor of the two rooms.';
+
+  @override
+  String get hanokBuildLine34 =>
+      'After this unit, you’ll lay the boards of the open maru.';
+
+  @override
+  String get hanokBuildLine35 =>
+      'After this unit, you’ll hang the gate leaves and the paper doors.';
+
+  @override
+  String get hanokBuildLine36 =>
+      'After this unit, you’ll finish the middle-gate building.';
 }
