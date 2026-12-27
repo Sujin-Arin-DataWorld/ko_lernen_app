@@ -1,4 +1,5 @@
 import os
+import shutil
 import subprocess
 import tempfile
 import unittest
@@ -19,6 +20,10 @@ def fake_audio(count, gap=.5):
             return fh.read()
 
 
+# The tool runs on Jin's laptop; the CI job for tool/ tests has no ffmpeg.
+needs_ffmpeg = unittest.skipUnless(shutil.which("ffmpeg"), "ffmpeg not installed")
+
+
 class ElevenLabsTtsTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
@@ -27,6 +32,7 @@ class ElevenLabsTtsTest(unittest.TestCase):
         patch.start()
         self.addCleanup(patch.stop)
 
+    @needs_ffmpeg
     def test_batch_is_cut_and_saved_under_every_app_key(self):
         pairs = [("female", "가"), ("male", "나"), ("male", "가방")]
         calls = []
@@ -40,6 +46,7 @@ class ElevenLabsTtsTest(unittest.TestCase):
         self.assertEqual(calls, ["가.\n\n나.\n\n가방."])
         self.assertTrue(all(os.path.getsize(E.out_path(p)) > 500 for p in pairs))
 
+    @needs_ffmpeg
     def test_wrong_piece_count_is_never_saved_as_is(self):
         sizes = []
 
