@@ -66,8 +66,11 @@ class ElevenLabsTtsTest(unittest.TestCase):
             runner.run("v", [("female", "안녕하세요")])
 
     def test_letters_use_one_voice_and_scopes_partition_the_corpus(self):
-        stable, held, every = (E.select(s) for s in ("stable", "held", "all"))
-        self.assertEqual(sorted(stable + held), every)
+        stable, cast, rest, every = (
+            E.select(s) for s in ("stable", "cast", "rest", "all"))
+        self.assertEqual(sorted(set(stable + cast + rest)), every)
+        # 앱이 읽는 문장은 하나도 빠지지 않는다.
+        self.assertFalse({t for _, t in E.G.collect()} - {t for _, t in every})
         self.assertFalse([t for _, t in stable if E.NAMES.search(t)])
         self.assertIn("가", {t for _, t in stable})
         letters = E.hangul_texts()
@@ -76,6 +79,15 @@ class ElevenLabsTtsTest(unittest.TestCase):
         for vid, pairs in jobs:
             if any(t in letters for _, t in pairs):
                 self.assertEqual(vid, E.VOICES["female"])
+
+    def test_each_character_keeps_their_own_voice_and_file(self):
+        cast = E.cast_pairs()
+        self.assertEqual({v for v, _ in cast}, set(E.CAST) | {"female", "male"})
+        chosen = [vid for vid in E.CAST.values() if vid]
+        self.assertEqual(len(chosen), len(set(chosen)))
+        jobs = E.plan([("maya", "네"), ("lena", "네")])
+        self.assertEqual([vid for vid, _ in jobs], [E.CAST["maya"], E.CAST["lena"]])
+        self.assertNotEqual(E.out_path(("maya", "네")), E.out_path(("lena", "네")))
 
 
 if __name__ == "__main__":

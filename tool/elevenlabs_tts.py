@@ -5,10 +5,14 @@
 
     python tool/elevenlabs_tts.py                      # 분량·예상 비용만 (무료)
     python tool/elevenlabs_tts.py --go --max-chars 3000   # 3,000자만 시험 합성
-    python tool/elevenlabs_tts.py --go --max-chars 285000 # 안정 범위 전체
+    python tool/elevenlabs_tts.py --scope cast --go --max-chars 50000  # 시나리오 대사
 
---scope stable(기본)은 등장인물 구조가 정해지지 않은 시나리오·듣기 문장과 인물
-이름이 든 문장을 뺀다. 끊겨도 같은 명령으로 이어서 하며, 있는 파일은 건너뛴다.
+--scope stable(기본)은 단어·예문·글자, cast 는 시나리오 대사(등장인물은 각자
+목소리, 점원 같은 역할은 sehee/KO Calm), rest 는 나머지, all 은 전부다.
+수진·크리스티안은 본인 목소리를 쓸 예정이라 CAST 의 id 가 None 인 동안 건너뛴다.
+등장인물 클립은 _elevenlabs/cast/{인물}/ 에 저장한다. 앱은 아직 여성·남성 키만
+알아서, 이 클립을 재생하려면 앱·함수에 인물별 키를 넣어야 한다.
+끊겨도 같은 명령으로 이어서 하며, 있는 파일은 건너뛴다.
 API 키는 환경변수 ELEVENLABS_API_KEY 또는 .env. ffmpeg 필요.
 
 짧은 글자·단어는 따로 읽히면 흔들려서 여러 개를 한 번에 읽힌 뒤 무음에서 자른다.
@@ -18,6 +22,7 @@ import argparse
 import array
 import csv
 import glob
+import hashlib
 import json
 import math
 import os
@@ -33,6 +38,19 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from tool import generate_tts as G  # noqa: E402
 
 VOICES = {"female": "jtpXJKfc8wz06n9OW6cG", "male": "L4az9Gb378GIycFl2nAB"}
+CAST = {
+    "sujin": None,  # Jin 본인 목소리 예정
+    "christian": None,  # Christian 본인 목소리 예정
+    "maya": "bQlkYuipD5BHEhntA5iz",  # JY Trendy
+    "hyuna": "y5f7HlwtZW6hFLxr7puu",  # Jin - Natural & Friendly
+    "andrea": "HCCfthU951yGEv1opAki",  # Soyeon
+    "lena": "nMMuB1GJKX8pVED6FALk",  # Haeun
+    "daniel": "xsfFw9plbX0VhNMhHgl1",  # Apollo
+    "minho": "pb3lVZVjdFWbkhPKlelB",  # Harry Kim
+    "dongsun": "qNaZx6wRiQJf4VSKTneI",  # Mrs. Kim
+    "byeongcheol": "FQ3MuLxZh0jHcZmA5vW1",  # Do Hyeon
+    "jun": "5V2uWsOsumN3Tb0gFgeS",  # Minjun
+}
 MODEL = "eleven_v4"
 OUT = os.path.join(G.OUT, "_elevenlabs")
 SHORT = 8  # 이 길이 이하는 묶어서 읽힌다
@@ -88,21 +106,45 @@ def vocab_texts():
                 for k in ("korean", "example_korean")}
 
 
+def cast_pairs():
+    """장면 대사. 등장인물은 (인물 id, 문장), 역할은 앱 키 (female/male, 문장)."""
+    voices = G.load_scenario_character_voices(G.ROOT)
+    spoken_by = set()
+    for path in glob.glob(os.path.join(G.ROOT, "assets/data/scenarios_*.json")):
+        for scene in _load(os.path.basename(path))["scenarios"]:
+            for line in scene["dialog"]:
+                who = line["speaker"].strip().lower()
+                user = who == "user"
+                if user:
+                    who = str(scene.get("playerCharacterId") or "").strip().lower()
+                fallback = voices.get(who, "female" if user else "male")
+                spoken_by.add((who if who in CAST else fallback, line["ko"].strip()))
+    return {pair for pair in spoken_by if pair[1]}
+
+
 def select(scope):
+    cast = cast_pairs()
+    if scope == "cast":
+        return sorted(cast)
     pairs = sorted(set(G.collect()))
     if scope == "all":
-        return pairs
+        return sorted(cast | set(select("stable")) | set(select("rest")))
     keep = hangul_texts() | vocab_texts()
     scenes = scenario_texts()
     stable = [p for p in pairs if not NAMES.search(p[1])
               and (p[1] in keep or p[1] not in scenes)]
     if scope == "stable":
         return stable
-    chosen = set(stable)
-    return [p for p in pairs if p not in chosen]
+    done = set(stable) | cast
+    lines = {text for _, text in cast}
+    return [p for p in pairs if p not in done and p[1] not in lines]
 
 
 def out_path(pair):
+    voice, text = pair
+    if voice in CAST:
+        digest = hashlib.sha1(f"{voice}|{text}".encode("utf-8")).hexdigest()
+        return os.path.join(OUT, "cast", voice, digest + ".mp3")
     return os.path.join(OUT, *G.cache_relative_path(*pair).split("/"))
 
 
@@ -116,6 +158,9 @@ def plan(pairs):
     groups, jobs = {}, []
     for pair in pairs:
         voice, text = pair
+        if voice in CAST:  # 대사는 억양이 살아야 해서 묶지 않는다
+            jobs.append((CAST[voice], [pair]))
+            continue
         letter = text in letters
         vid = VOICES["female"] if letter else VOICES[voice]
         if letter or len(text) <= SHORT:
@@ -276,7 +321,7 @@ def main(argv=None):
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description="ElevenLabs v4 로컬 합성")
-    parser.add_argument("--scope", choices=("stable", "held", "all"), default="stable")
+    parser.add_argument("--scope", choices=("stable", "cast", "rest", "all"), default="stable")
     parser.add_argument("--go", action="store_true", help="실제로 합성 (크레딧 사용)")
     parser.add_argument("--max-chars", type=int, help="이번에 쓸 최대 글자 수")
     args = parser.parse_args(argv)
@@ -284,11 +329,17 @@ def main(argv=None):
         parser.error("--go 에는 --max-chars 가 필요합니다")
 
     selected = select(args.scope)
+    waiting = [p for p in selected if p[0] in CAST and not CAST[p[0]]]
+    skip = set(waiting)
+    selected = [p for p in selected if p not in skip]
     todo = [p for p in selected if not os.path.exists(out_path(p))]
     jobs = plan(todo)
     chars = sum(len(script(_unique(pairs))) for _, pairs in jobs)
     print(f"범위 {args.scope}: 클립 {len(selected):,}개, 남은 클립 {len(todo):,}개")
     print(f"요청 {len(jobs):,}번, 약 {chars:,}자, API 단가로 약 ${chars * RATE_USD:.2f}")
+    if waiting:
+        names = ", ".join(sorted({voice for voice, _ in waiting}))
+        print(f"목소리를 기다리는 대사 {len(waiting):,}개는 건너뜁니다 ({names})")
     if not args.go:
         print("분량만 확인했습니다. 합성하려면 --go --max-chars N")
         return 0
