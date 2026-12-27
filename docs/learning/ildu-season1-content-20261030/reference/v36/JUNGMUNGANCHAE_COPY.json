@@ -697,9 +697,9 @@
         "en": "Stones hidden under the floor"
       },
       "body": {
-        "ko": "넓적한 돌이 두 방의 바닥을 받칩니다.",
-        "de": "Flache Steine tragen den Boden der beiden Zimmer.",
-        "en": "Flat stones carry the floor of both rooms."
+        "ko": "넓적한 돌이 두 방의 바닥을 받칩니다. 시험 삼아 불을 넣자 첫 연기가 오릅니다.",
+        "de": "Flache Steine tragen den Boden der beiden Zimmer. Vom ersten Probefeuer steigt Rauch auf.",
+        "en": "Flat stones carry the floor of both rooms. Smoke rises from the first test fire."
       },
       "button": {
         "ko": "이어서 배우기",
@@ -774,14 +774,14 @@
     {
       "id": "jungmun_11_material",
       "title": {
-        "ko": "창호와 판문",
-        "de": "Papiertüren und Torflügel",
-        "en": "Paper doors and gate leaves"
+        "ko": "한지를 바른 문",
+        "de": "Türen aus Holz und Papier",
+        "en": "Doors of wood and paper"
       },
       "body": {
-        "ko": "한지 문은 방에, 나무 문은 통로에 달아요.",
-        "de": "Die Papiertüren sind für die Zimmer, die Holzflügel für den Durchgang.",
-        "en": "Paper doors for the rooms, wooden leaves for the passage."
+        "ko": "방에 달 문이에요. 통로에는 나무 문 두 짝이 들어가요.",
+        "de": "Sie sind für die Zimmer. Der Durchgang bekommt zwei Flügel aus Holz.",
+        "en": "These are for the rooms. The passage gets two wooden leaves."
       },
       "button": {
         "ko": "엽전 {cost}개로 가져오기",

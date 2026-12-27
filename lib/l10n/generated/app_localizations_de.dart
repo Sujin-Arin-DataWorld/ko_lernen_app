@@ -14570,7 +14570,7 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get hanokJungmunResult9Body =>
-      'Flache Steine tragen den Boden der beiden Zimmer.';
+      'Flache Steine tragen den Boden der beiden Zimmer. Vom ersten Probefeuer steigt Rauch auf.';
 
   @override
   String get hanokJungmunMaterial10Title => 'Dielenbretter';
@@ -14589,11 +14589,11 @@ class AppL10nDe extends AppL10n {
   String get hanokJungmunResult10Body => 'Über die offene Diele weht der Wind.';
 
   @override
-  String get hanokJungmunMaterial11Title => 'Papiertüren und Torflügel';
+  String get hanokJungmunMaterial11Title => 'Türen aus Holz und Papier';
 
   @override
   String get hanokJungmunMaterial11Body =>
-      'Die Papiertüren sind für die Zimmer, die Holzflügel für den Durchgang.';
+      'Sie sind für die Zimmer. Der Durchgang bekommt zwei Flügel aus Holz.';
 
   @override
   String get hanokJungmunResult11Title => 'Ein Schritt darüber';

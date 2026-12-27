@@ -234,7 +234,7 @@ void main() {
     expect(hanokStageGroundPath(18), endsWith('/changgo_c01.webp'));
     expect(hanokStageGroundPath(25), endsWith('/jungmun_n3.webp'));
     expect(hanokStageGroundPath(26), endsWith('/jungmun_c01.webp'));
-    for (var stage = 1; stage <= 24; stage++) {
+    for (var stage = 1; stage <= 36; stage++) {
       final path = hanokStageGroundPath(stage);
       expect(File(path).existsSync(), isTrue, reason: path);
     }
@@ -298,7 +298,7 @@ void main() {
     expect(first(yard), isNull);
     expect(first(site.sublist(0, 5)), isNull);
     expect(first(site), 17);
-    for (var stage = 1; stage <= 24; stage++) {
+    for (var stage = 1; stage <= 36; stage++) {
       expect(File(hanokMaterialPicturePath(stage)).existsSync(), isTrue);
     }
   });
