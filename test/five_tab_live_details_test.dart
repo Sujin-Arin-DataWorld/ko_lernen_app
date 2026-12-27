@@ -7,6 +7,7 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ko_lernen_app/config/hanok_release.dart';
+import 'package:ko_lernen_app/features/hanok_ruin/hanok_ruin_home.dart';
 import 'package:ko_lernen_app/features/study_library/typed_study_bookmark_store.dart';
 import 'package:ko_lernen_app/l10n/generated/app_localizations.dart';
 import 'package:ko_lernen_app/models/quest.dart';
@@ -38,6 +39,7 @@ Future<void> _roomFixture(int owned) async {
   final wallet = YeopjeonWallet.grandfather(sarangchaeStage: owned, b2Stage: 0);
   SharedPreferences.setMockInitialValues({
     'kl_tut_home_tour': true,
+    'kl_traveler_v1': 'pine',
     Storage.yeopjeonWalletPreferenceKey: wallet.encode(),
   });
   await Storage.init();
@@ -376,9 +378,21 @@ void main() {
         await pumpUntilFound(tester, hanok);
         await tester.tap(hanok);
         await pumpSoriStage(tester);
-        final room = find.byKey(const ValueKey('five-tab-action-room'));
+        final home = find.byType(HanokRuinHome);
+        await pumpUntilFound(tester, home);
+        final room = find.byKey(const ValueKey('hanok-ruin-primary'));
         await pumpUntilFound(tester, room);
-        await tester.tap(room);
+        if (owned == 0) {
+          // No room is offered before the Sarangchae stands. The guard behind
+          // the action still sends unfinished owners to the study route.
+          tester.widget<HanokRuinHome>(home).onRoom();
+        } else {
+          await tester.tap(
+            find.byKey(const ValueKey('hanok-ruin-estate-toggle')),
+          );
+          await pumpSoriStage(tester);
+          await tester.tap(room);
+        }
         await pumpSoriStage(tester);
         final illustration = find.byWidgetPredicate(
           (w) =>
@@ -533,7 +547,8 @@ void main() {
         findsOneWidget,
         reason: 'Validated local owned-room fixture',
       );
-      await tap('five-tab-action-room');
+      await tap('hanok-ruin-estate-toggle');
+      await tap('hanok-ruin-primary');
       await capture('owned-sarangbang', 'five-tab-detail-nav-3');
       expect(Storage.xp, 0);
       await tester.pumpWidget(const SizedBox.shrink());

@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import 'intro_tokens.dart';
 import 'pressable.dart';
+import 'tokens.dart';
 
 import '../../l10n/generated/app_localizations.dart';
 import 'profile_hopae.dart';
@@ -32,10 +33,14 @@ class ProfileFolio extends StatelessWidget {
     required this.onCompanion,
     required this.onStats,
     required this.onAccount,
+    this.onTraveler,
   });
 
   final String name;
   final VoidCallback onGoal, onLevel, onCompanion, onStats, onAccount;
+
+  /// Optional entry in the free cloth beside the title.
+  final VoidCallback? onTraveler;
 
   static const _green = Color(0xff073c2b);
   static const _ink = Color(0xff492b16);
@@ -153,6 +158,25 @@ class ProfileFolio extends StatelessWidget {
                       child: ProfileHopae(name: name),
                     ),
                   ),
+                  if (onTraveler case final openTraveler?)
+                    Card(
+                      color: const Color(0xffffe7c2),
+                      child: ListTile(
+                        key: const ValueKey('profile-traveler'),
+                        leading: const SizedBox.square(
+                          dimension: 48,
+                          child: Icon(Icons.hiking_rounded, color: _ink),
+                        ),
+                        title: Text(
+                          t.travelerProfileEntry,
+                          style: const TextStyle(
+                            color: _ink,
+                            fontFamily: IntroFonts.koreanDisplay,
+                          ),
+                        ),
+                        onTap: openTraveler,
+                      ),
+                    ),
                   for (final row in rows)
                     Card(
                       color: const Color(0xffffe7c2),
@@ -272,6 +296,48 @@ class ProfileFolio extends StatelessWidget {
                             ),
                           ),
                         ],
+                        if (onTraveler case final openTraveler?)
+                          at(
+                            (500, 158, 375, math.max(100, 48 / s)),
+                            Semantics(
+                              key: const ValueKey('profile-traveler'),
+                              container: true,
+                              button: true,
+                              label: t.travelerProfileEntry,
+                              onTap: openTraveler,
+                              child: ExcludeSemantics(
+                                child: SoriPressable(
+                                  onTap: openTraveler,
+                                  child: DecoratedBox(
+                                    decoration: BoxDecoration(
+                                      border: Border.all(
+                                        color: const Color(0xffd8b06a),
+                                      ),
+                                      borderRadius: SoriRadius.brPill,
+                                    ),
+                                    child: Padding(
+                                      padding: EdgeInsets.symmetric(
+                                        horizontal: 28 * s,
+                                      ),
+                                      child: FittedBox(
+                                        fit: BoxFit.scaleDown,
+                                        child: Text(
+                                          t.travelerProfileEntry,
+                                          style: TextStyle(
+                                            fontFamily:
+                                                IntroFonts.koreanDisplay,
+                                            fontWeight: FontWeight.w700,
+                                            fontSize: 52 * s,
+                                            color: const Color(0xffffe7bf),
+                                          ),
+                                        ),
+                                      ),
+                                    ),
+                                  ),
+                                ),
+                              ),
+                            ),
+                          ),
                         hit((0, 0, 180, 152), back, goBack),
                         hit((750, 0, 184, 152), t.settingsTitle, settings),
                         for (final row in rows)

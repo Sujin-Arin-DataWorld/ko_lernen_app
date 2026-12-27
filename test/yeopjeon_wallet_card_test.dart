@@ -2,11 +2,15 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:ko_lernen_app/config/hanok_release.dart';
 import 'package:ko_lernen_app/l10n/generated/app_localizations.dart';
+import 'package:ko_lernen_app/models/sori_stage_progression.dart';
 import 'package:ko_lernen_app/models/yeopjeon_wallet.dart';
+import 'package:ko_lernen_app/screens/app_shell.dart';
 import 'package:ko_lernen_app/services/storage_service.dart';
 import 'package:ko_lernen_app/services/yeopjeon_service.dart';
 import 'package:ko_lernen_app/theme.dart';
+import 'package:ko_lernen_app/widgets/sori/ildu_r16_process_image.dart';
 import 'package:ko_lernen_app/widgets/sori/yeopjeon_wallet_card.dart';
 import 'package:ko_lernen_app/widgets/sori/approved_chrome_assets.dart';
 import 'package:ko_lernen_app/widgets/sori/video_lease.dart';
@@ -38,6 +42,7 @@ void main() {
     required String language,
     required Future<YeopjeonTransactionResult> Function(YeopjeonBuilding) build,
     double scale = 1,
+    bool? buildsSarangchae = true,
   }) async {
     tester.view.physicalSize = const Size(390, 844);
     tester.view.devicePixelRatio = 1;
@@ -58,10 +63,16 @@ void main() {
         ),
         home: Scaffold(
           body: SingleChildScrollView(
-            child: YeopjeonWalletCard(
-              loader: () async => wallet(),
-              builder: build,
-            ),
+            child: buildsSarangchae == null
+                ? YeopjeonWalletCard(
+                    loader: () async => wallet(),
+                    builder: build,
+                  )
+                : YeopjeonWalletCard(
+                    loader: () async => wallet(),
+                    builder: build,
+                    buildsSarangchae: buildsSarangchae,
+                  ),
           ),
         ),
       ),
@@ -201,6 +212,35 @@ void main() {
       expect(find.text('A new part of your hanok is ready!'), findsOneWidget);
       expect(tester.takeException(), isNull);
     },
+  );
+  testWidgets(
+    'the ruin experience builds the Sarangchae only in the Hanok tab',
+    (tester) async {
+      addTearDown(() => AppShell.requestedStageTab.value = -1);
+      var calls = 0;
+      await render(
+        tester,
+        language: 'de',
+        buildsSarangchae: null,
+        build: (_) async {
+          calls++;
+          return const YeopjeonTransactionResult(
+            status: YeopjeonTransactionStatus.failed,
+            amount: 0,
+          );
+        },
+      );
+      expect(
+        find.byKey(const ValueKey('yeopjeon-build-sarangchae')),
+        findsNothing,
+      );
+      expect(find.byType(IlDuR16ProcessImage), findsNothing);
+      await tester.tap(find.byKey(const ValueKey('yeopjeon-open-hanok')));
+      await tester.pump();
+      expect(AppShell.requestedStageTab.value, SoriStageTab.hanok.index);
+      expect(calls, 0);
+    },
+    skip: !showUnfinishedHanok,
   );
   testWidgets(
     'unknown purchase keeps saved money visible and offers safe retry',

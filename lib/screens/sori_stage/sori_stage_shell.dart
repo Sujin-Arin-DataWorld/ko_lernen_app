@@ -1,3 +1,6 @@
+import '../../features/hanok_building/hanok_building_moment.dart';
+import '../../features/hanok_building/hanok_building_stage.dart';
+import '../../models/sarangchae_construction.dart';
 import '../../services/storage_service.dart';
 import '../../services/yeopjeon_wallet_notifier.dart';
 import '../../widgets/sori/top_chrome.dart';
@@ -112,6 +115,16 @@ class _SoriStageShellState extends State<SoriStageShell> with RouteAware {
     LearningJourneyObserver.forContext(context)?.cancel();
     _focus.lastJourneyResult = null;
     unawaited(_focus.refresh(force: true));
+  }
+
+  /// The moment is optional; a missing catalog must not look like a failed
+  /// lesson.
+  Future<SarangchaeConstruction?> _loadConstruction() async {
+    try {
+      return await SarangchaeConstruction.load();
+    } catch (_) {
+      return null;
+    }
   }
 
   Future<void> _open(
@@ -234,6 +247,45 @@ class _SoriStageShellState extends State<SoriStageShell> with RouteAware {
           unit: unit,
           evidenceIdsBefore: capturedEvidence,
         );
+      }
+      // Read the full receipt: the claim that unlocked a stage may already
+      // have been shown natively and removed from [remaining].
+      final unlocked = hanokStageUnlockedBy(receipt);
+      if (unlocked == null) {
+        return;
+      }
+      await _wallet.refresh();
+      if (!mounted) {
+        return;
+      }
+      final hanokStage = hanokMomentStage(
+        unlocked: unlocked,
+        wallet: _wallet.value.wallet,
+        steps: Storage.hanokRuinSteps,
+      );
+      if (hanokStage != null) {
+        final construction = await _loadConstruction();
+        if (construction == null ||
+            !mounted ||
+            !context.mounted ||
+            account != cloudWriteSessionController.current ||
+            origin?.isCurrent != true) {
+          return;
+        }
+        final openHanok = await showHanokBuildingMoment(
+          context,
+          construction: construction,
+          stage: hanokStage,
+        );
+        if (openHanok &&
+            mounted &&
+            context.mounted &&
+            account == cloudWriteSessionController.current) {
+          if (shellRoute != null && origin != shellRoute) {
+            Navigator.of(context).popUntil((route) => route == shellRoute);
+          }
+          _select(SoriStageTab.hanok.index);
+        }
       }
     } catch (_) {
       if (context.mounted) {

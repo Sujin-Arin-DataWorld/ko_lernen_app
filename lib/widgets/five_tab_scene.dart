@@ -162,8 +162,29 @@ class _Scene {
       actions = [
         for (final value in json['actions'] as List) _Zone(value as _Json),
       ];
+  _Scene._(this.layers, this.actions);
   final List<_Layer> layers;
   final List<_Zone> actions;
+
+  /// The Hanok page without its finished buildings and their controls.
+  late final _Scene withoutEstate = _Scene._(
+    [
+      for (final layer in layers)
+        if (!layer.id.startsWith('hanok-') ||
+            layer.id.startsWith('hanok-subtab-'))
+          layer,
+    ],
+    [
+      for (final zone in actions)
+        if (!const {
+          'hanok',
+          'room',
+          'hanokBook',
+          'hanokQuests',
+        }.contains(zone.id))
+          zone,
+    ],
+  );
 }
 
 class _Layer {

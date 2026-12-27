@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/foundation.dart';
 
+import '../config/hanok_release.dart';
+import '../features/traveler/traveler_picker.dart';
 import '../widgets/sori/section_header.dart';
 import '../widgets/sori/profile_folio.dart';
 import '../widgets/sori/profile_hopae.dart';
@@ -507,6 +509,9 @@ class _ProfileScreenState extends State<ProfileScreen>
           await Navigator.pushNamed(context, '/profile/account');
           if (mounted) setState(() {});
         },
+        onTraveler: showUnfinishedHanok
+            ? () => showTravelerSheet(context)
+            : null,
       );
     }
     final motivation =

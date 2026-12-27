@@ -173,6 +173,24 @@ void main() {
       },
     );
 
+    test('different travelers keep the local person without a conflict', () {
+      final result = AccountReconciliationMerger.merge(
+        local: _snapshot(
+          fields: {
+            'progress': {'traveler': 'pine'},
+          },
+        ),
+        remote: _snapshot(
+          fields: {
+            'progress': {'traveler': 'willow'},
+          },
+        ),
+        catalog: catalog,
+      );
+      expect(result.conflicts, isEmpty);
+      expect((result.merged!.fields['progress'] as Map)['traveler'], 'pine');
+    });
+
     test('canonically orders and normalizes mixed-type collection values', () {
       final first = _snapshot(
         fields: {

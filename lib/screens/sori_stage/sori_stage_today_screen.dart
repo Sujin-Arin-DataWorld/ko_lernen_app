@@ -6,6 +6,8 @@ import 'dart:async' show unawaited;
 
 import '../../features/dancheong/dancheong_connections.dart';
 import '../../features/dancheong/dancheong_store.dart';
+import '../../features/hanok_building/hanok_building_line.dart';
+import '../../features/hanok_building/hanok_building_stage.dart';
 import '../../features/content_learning/content_learning_widgets.dart';
 import '../../widgets/sori/learning_focus.dart';
 
@@ -1355,6 +1357,17 @@ class _TodayDetailsContent extends StatelessWidget {
   Widget build(BuildContext context) {
     final t = AppL10n.of(context);
     final todayUnavailable = snapshot.today.isUnavailable;
+    final hanokLine = todayUnavailable || snapshot.today.showHangulA11
+        ? null
+        : hanokBuildingLineText(
+            t,
+            hanokStageFromLesson(
+              pick: snapshot.today.pick,
+              competence: snapshot.hanokCompetence,
+              wallet: snapshot.wallet,
+              walletUnavailable: snapshot.walletUnavailable,
+            ),
+          );
     // §W-D D6: 미션·보자기·한옥·섹션 2개 — 실제로 그려지는 블록 순서대로
     // 40ms 씩 늘려 stagger 한다(최대 6블록, 이 화면은 그 안에 든다).
     // reduce-motion 은 SoriEntrance 자체가 처리한다(§ 재확인 필요 없음).
@@ -1428,6 +1441,13 @@ class _TodayDetailsContent extends StatelessWidget {
                             ],
                           ),
                   ),
+                  if (hanokLine != null) ...[
+                    const SizedBox(height: Spacing.sm),
+                    HanokBuildingLine(
+                      hanokLine,
+                      key: const ValueKey('today-details-hanok-line'),
+                    ),
+                  ],
                   const TodayGuideChecklistSection(topSpacing: Spacing.md),
                   const ContentDailyGoals(),
                   // A partial Today snapshot must not look like a complete daily

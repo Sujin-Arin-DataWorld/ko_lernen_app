@@ -2,6 +2,7 @@
 
 > 기준: `STORY_V3_5.md` §7.1 (P-1 ~ P-7). 원본은 고치지 않았다. 이 문서는 바뀌는 장면만 담는다.
 > 상태: **제안**. Jin 확정 전에는 정본이 아니다.
+> **2026-12-27 확정:** 이 제안은 확정 개정본 [STORY_V3_6_PROLOGUE.md](../../learning/ildu-season1-content-20261030/reference/v36/STORY_V3_6_PROLOGUE.md)로 대신한다. 정본에 옮길 변경표는 [CHANGES_V3_5_TO_V3_6.md](../../learning/ildu-season1-content-20261030/reference/v36/CHANGES_V3_5_TO_V3_6.md)다. v3.5와 아래 글은 이력으로 남긴다.
 
 ## 1. 무엇이 바뀌나
 

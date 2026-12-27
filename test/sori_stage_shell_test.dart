@@ -828,8 +828,14 @@ void main() {
       await tester.binding.handlePopRoute();
       await pumpSoriStage(tester);
       expect(
-        find.byKey(const ValueKey('five-tab-action-room')),
+        find.byKey(const ValueKey('five-tab-hanok-home')),
         findsOneWidget,
+      );
+      // The live ruin replaces every painted finished building in this tab.
+      expect(find.byKey(const ValueKey('five-tab-action-room')), findsNothing);
+      expect(
+        find.byKey(const ValueKey('five-tab-layer-hanok-hanok-plate')),
+        findsNothing,
       );
       await tap('five-tab-action-sectionDancheong');
       await tap('five-tab-action-dancheongArtworks');

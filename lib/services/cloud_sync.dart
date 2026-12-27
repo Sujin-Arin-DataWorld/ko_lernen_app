@@ -179,6 +179,11 @@ class CloudSync {
           // 가능하다. 미개봉 꾸러미/슬롯 배치는 고유 보상 id·충돌 정책이
           // 확정될 때까지 의도적으로 이 스냅샷에 넣지 않는다.
           'owned_decor': Storage.ownedDecor,
+          // Free gate, book, yard and wall steps. Omitted while empty so older
+          // backups and accounts that never opened the ruin keep their shape.
+          if (Storage.hanokRuinSteps.isNotEmpty)
+            'hanok_ruin_steps': Storage.hanokRuinSteps,
+          if (Storage.travelerId case final traveler?) 'traveler': traveler,
         },
       };
 
@@ -713,6 +718,23 @@ class CloudSync {
         beforeWrite,
         () => Storage.addOwnedDecor(slug),
       ); // Union — duplicate safe by Storage contract
+    }
+    final traveler = progress['traveler'];
+    if (traveler is String &&
+        traveler.isNotEmpty &&
+        traveler.length <= 64 &&
+        Storage.travelerId == null) {
+      await _guardedWrite(
+        beforeWrite,
+        () => Storage.setTravelerId(traveler),
+      ); // Eine lokale Wahl nicht überschreiben
+    }
+    final ruinSteps = _stringValues(progress['hanok_ruin_steps']).toList();
+    if (ruinSteps.isNotEmpty) {
+      await _guardedWrite(
+        beforeWrite,
+        () => Storage.addHanokRuinSteps(ruinSteps),
+      ); // Union
     }
     final questCompletions = _map(progress['quest_completions']);
     for (final entry in questCompletions.entries) {
