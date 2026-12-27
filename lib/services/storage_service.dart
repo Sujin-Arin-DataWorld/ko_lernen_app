@@ -5109,6 +5109,40 @@ class Storage {
     );
   }
 
+  /// Free Hanok beginnings and wall steps already done by this learner.
+  /// Unordered union, like [ownedDecor]; it never carries money or stages.
+  static List<String> get hanokRuinSteps => _l('kl_hanok_ruin_steps_v1');
+
+  /// The person travelling with the learner, or null while nobody is chosen.
+  /// The feature's catalog decides whether the id is known.
+  static String? get travelerId {
+    final id = _s('kl_traveler_v1');
+    return id.isEmpty ? null : id;
+  }
+
+  static Future<void> setTravelerId(String id) {
+    final lifetime = LocalDataLifetime.capture();
+    return _ssStrict(
+      'kl_traveler_v1',
+      id,
+      assertCurrentWrite: lifetime.assertCurrent,
+    );
+  }
+
+  static Future<void> addHanokRuinSteps(Iterable<String> steps) async {
+    final current = hanokRuinSteps;
+    final merged = {...current, ...steps};
+    if (merged.length == current.length) {
+      return;
+    }
+    final lifetime = LocalDataLifetime.capture();
+    await _slStrict(
+      'kl_hanok_ruin_steps_v1',
+      merged.toList()..sort(),
+      assertCurrentWrite: lifetime.assertCurrent,
+    );
+  }
+
   /// 장식 slug → 획득 시각(ISO 8601). `reward_unused` 계측(며칠째 미배치인지)
   /// 전용 — 소유권 자체의 정본은 여전히 [ownedDecor]다. 클레임 시점에 기록만
   /// 하고 이후 절대 덮어쓰지 않는다(첫 획득 시각이 정답).

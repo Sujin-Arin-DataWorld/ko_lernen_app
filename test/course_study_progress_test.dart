@@ -11,6 +11,8 @@ import 'package:ko_lernen_app/models/course_mastery.dart';
 import 'package:ko_lernen_app/models/course_practice_context.dart';
 import 'package:ko_lernen_app/models/curriculum.dart';
 import 'package:ko_lernen_app/models/learner_level.dart';
+import 'package:ko_lernen_app/config/hanok_release.dart';
+import 'package:ko_lernen_app/models/yeopjeon_wallet.dart';
 import 'package:ko_lernen_app/models/course_study_catalog.dart';
 import 'package:ko_lernen_app/services/course_progress_service.dart';
 import 'package:ko_lernen_app/services/course_activity_scope.dart';
@@ -146,6 +148,63 @@ void main() {
       expect((await settle()).amount, 0);
       expect(await next.confirmedRewardSources(), sources);
     },
+  );
+
+  test(
+    'each workbook unit raises the house once, also on a restored device',
+    () async {
+      Future<YeopjeonWallet> settle() async =>
+          (await YeopjeonService.recoverConfirmedLearningRewards()).wallet!;
+      int milestones(YeopjeonWallet wallet) => wallet.claims.keys
+          .where((id) => id.startsWith('milestone:s:'))
+          .length;
+
+      expect((await YeopjeonService.loadCurrent()).sarangchaeEligibleStage, 0);
+      await store.completeStory(catalog);
+      await study(first);
+      var wallet = await settle();
+      expect(wallet.sarangchaeEligibleStage, 1);
+      expect(wallet.sarangchaeOwnedStage, 0);
+      expect(milestones(wallet), 1);
+      wallet = await settle();
+      expect(milestones(wallet), 1);
+      await study(second);
+      wallet = await settle();
+      expect(wallet.sarangchaeEligibleStage, 2);
+
+      // The workbook itself is local; only the ledger reaches the new device.
+      final cloud = wallet.encode();
+      SharedPreferences.setMockInitialValues({});
+      Storage.resetForTesting();
+      await Storage.init();
+      await YeopjeonService.restoreFromCloudJson(cloud);
+      store = CourseStudyProgressStore(clock: () => clock);
+      await store.completeStory(catalog);
+      await study(first);
+      await study(second);
+      wallet = await settle();
+      expect(wallet.sarangchaeEligibleStage, 2);
+      expect(wallet.encode(), cloud);
+      await study('L00.U03');
+      wallet = await settle();
+      expect(wallet.sarangchaeEligibleStage, 3);
+      expect(milestones(wallet), 3);
+    },
+    skip: !workbookUnitsBuildHanok,
+  );
+
+  test(
+    'workbook units finished before the first ledger are credited, not given',
+    () async {
+      await store.completeStory(catalog);
+      await study(first);
+      final wallet = await YeopjeonService.loadCurrent();
+      expect(wallet.grandfatheredSarangchaeStage, 0);
+      expect(wallet.sarangchaeOwnedStage, 0);
+      expect(wallet.sarangchaeEligibleStage, 1);
+      expect(wallet.claims['milestone:s:1'], 40);
+    },
+    skip: !workbookUnitsBuildHanok,
   );
 
   test(

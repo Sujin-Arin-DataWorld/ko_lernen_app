@@ -5,6 +5,7 @@ import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 
+import '../features/hanok_building/hanok_building_line.dart';
 import 'quest_lettering.dart';
 import 'sori/pressable.dart';
 import 'sori/tokens.dart';
@@ -40,6 +41,7 @@ class FiveTabArtwork extends StatefulWidget {
     this.values = const {},
     this.continueKey,
     this.onReady,
+    this.hanokHome,
   }) : assert(tabIndex >= 0 && tabIndex < 5);
 
   final int tabIndex;
@@ -48,6 +50,10 @@ class FiveTabArtwork extends StatefulWidget {
   final Map<String, String> values;
   final Key? continueKey;
   final VoidCallback? onReady;
+
+  /// Live content for "Mein Hanok". It takes the place of the painted estate;
+  /// header, section titles and navigation stay as they are.
+  final Widget? hanokHome;
 
   @override
   State<FiveTabArtwork> createState() => _FiveTabArtworkState();
@@ -92,6 +98,28 @@ class _FiveTabArtworkState extends State<FiveTabArtwork>
     3 => _hanok,
     _ => 'belohnungen',
   };
+
+  /// Free green areas on Today: beside the heading, right above the lesson
+  /// card, or the wider one above the navigation for small phones and larger
+  /// text.
+  static const _hanokLineBesideHeading = Rect.fromLTRB(214, 84, 526, 171);
+  static const _hanokLineAboveRail = Rect.fromLTRB(22, 906, 518, 983);
+
+  /// Below this (landscape phones) neither area can hold readable text.
+  static const _minHanokLineScale = .45;
+
+  Rect _hanokLineRect(BuildContext context, _ArtViewport view, String line) {
+    final beside = view.project(_hanokLineBesideHeading);
+    return HanokBuildingArtworkLine.fits(context, line, beside.size)
+        ? beside
+        : view.project(_hanokLineAboveRail);
+  }
+
+  String? get _hanokLine {
+    final line = widget.values['hanokLine'] ?? '';
+    return widget.tabIndex == 0 && line.isNotEmpty ? line : null;
+  }
+
   bool get _hasInnerPage =>
       widget.tabIndex == 2 && _gamesSecond ||
       widget.tabIndex == 3 && _hanok != 'hanok' ||
@@ -393,7 +421,9 @@ class _FiveTabArtworkState extends State<FiveTabArtwork>
   @override
   Widget build(BuildContext context) {
     final library = _library;
-    final scene = library?.scenes[_page];
+    final home = _page == 'hanok' ? widget.hanokHome : null;
+    final painted = library?.scenes[_page];
+    final scene = home == null ? painted : painted?.withoutEstate;
     if (library == null || scene == null) {
       return const ColoredBox(color: _backdrop, child: SizedBox.expand());
     }
@@ -492,10 +522,28 @@ class _FiveTabArtworkState extends State<FiveTabArtwork>
                               ),
                             ),
                           ),
+                          if (home != null)
+                            Positioned(
+                              key: const ValueKey('five-tab-hanok-home'),
+                              left: 0,
+                              right: 0,
+                              top: view.hanokHomeTop,
+                              bottom: view.railHeight,
+                              child: home,
+                            ),
                           for (final zone in scene.actions)
                             if (menu == null ||
                                 !view.target(zone).overlaps(menu))
                               _control(zone, view, library, english),
+                          if (_hanokLine case final line?
+                              when view.scale >= _minHanokLineScale)
+                            Positioned.fromRect(
+                              key: const ValueKey('five-tab-hanok-line'),
+                              rect: _hanokLineRect(context, view, line),
+                              child: IgnorePointer(
+                                child: HanokBuildingArtworkLine(line),
+                              ),
+                            ),
                           if (view.roomSign case final Rect sign)
                             _control(
                               scene.actions.firstWhere((z) => z.id == 'room'),
@@ -517,7 +565,7 @@ class _FiveTabArtworkState extends State<FiveTabArtwork>
                         ] else ...[
                           Positioned.fill(
                             bottom: view.railHeight,
-                            child: _accessible(scene, library, english),
+                            child: _accessible(scene, library, english, home),
                           ),
                           for (final layer in scene.layers.where(
                             (l) => l.id.startsWith('nav-'),
@@ -630,7 +678,12 @@ class _FiveTabArtworkState extends State<FiveTabArtwork>
     );
   }
 
-  Widget _accessible(_Scene scene, _ArtLibrary lib, bool english) {
+  Widget _accessible(
+    _Scene scene,
+    _ArtLibrary lib,
+    bool english,
+    Widget? home,
+  ) {
     final heading = lib.labels['nav-${widget.tabIndex}']![english ? 1 : 0];
     return ColoredBox(
       color: const Color(0xfff8e6c6),
@@ -649,6 +702,12 @@ class _FiveTabArtworkState extends State<FiveTabArtwork>
               ),
             ),
           ),
+          if (home != null)
+            Padding(
+              key: const ValueKey('five-tab-hanok-home'),
+              padding: const EdgeInsets.symmetric(vertical: Spacing.sm),
+              child: home,
+            ),
           for (final zone in scene.actions.where((z) => z.tab == null)) ...[
             Padding(
               key: widget.tabIndex == 0 && zone.id == 'continue'
@@ -688,6 +747,13 @@ class _FiveTabArtworkState extends State<FiveTabArtwork>
                 ),
               ),
             ),
+            if (zone.id == 'continue')
+              if (_hanokLine case final line?)
+                Padding(
+                  key: const ValueKey('five-tab-hanok-line'),
+                  padding: const EdgeInsets.all(8),
+                  child: Text(line),
+                ),
             if (zone.id == 'level' && _levelOpen)
               SizedBox(height: 60, child: _levelChoices(lib, 1)),
           ],

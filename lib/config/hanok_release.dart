@@ -5,6 +5,13 @@ const showUnfinishedHanok = bool.fromEnvironment(
   defaultValue: kDebugMode,
 );
 
+/// Workbook units (`/course/study`) raise the Sarangchae like course units do.
+///
+/// Every raised stage also credits its 40 yeopjeon to the permanent ledger, so
+/// this waits for the Hanok release. Nothing is lost meanwhile: the units are
+/// recorded, and all of them count as soon as this turns on.
+const workbookUnitsBuildHanok = showUnfinishedHanok;
+
 bool isUnfinishedHanokRoute(String route) {
   final path = Uri.tryParse(route)?.path ?? route;
   return path == '/hanok' ||

@@ -127,7 +127,8 @@ class CourseStudyProgress {
 
   bool get storyCompleted => _storyCompleted;
   bool introduced(String unitId) => _units[unitId]?.introduced ?? false;
-  // Workbook study is independent of the legacy mastery and construction graph.
+  // Workbook study is independent of the legacy mastery graph. Its confirmed
+  // units raise the Hanok through HanokCompetenceProjectionService.
   bool studied(String unitId) => _units[unitId]?.finished ?? false;
   bool gateReviewed(String stageId) => _gates[stageId]?.finished ?? false;
   CourseStudyOutcome? check(String unitId, String itemId) =>

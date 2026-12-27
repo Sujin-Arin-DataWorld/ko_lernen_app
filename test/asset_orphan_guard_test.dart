@@ -40,6 +40,12 @@ void main() {
     // layer source test verifies exact folder coverage, provenance and bytes.
     'assets/illustrations/ildu_r16_layers/':
         'assets/illustrations/ildu_r16_layers/',
+    // HanokRuinArt assembles m/p/s/w scene names; hanok_ruin_art_test compares
+    // the whole folder with the reviewed manifest and its SHA-256 values.
+    'assets/illustrations/hanok_ruin/': 'assets/illustrations/hanok_ruin/',
+    // Traveler assembles figure-/portrait-/hand- names; traveler_test compares
+    // the folder with its reviewed manifest, including the spare sleeves.
+    'assets/illustrations/travelers/': 'assets/illustrations/travelers/',
     // ApprovedFigmaScene loads these five scene exports and their atlas map.
     'assets/illustrations/concept_c/approved_20261018/':
         'assets/illustrations/concept_c/approved_20261018/',

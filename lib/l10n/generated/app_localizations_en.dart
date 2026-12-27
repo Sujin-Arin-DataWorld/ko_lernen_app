@@ -13518,4 +13518,494 @@ class AppL10nEn extends AppL10n {
   String fiveTabsConstructionStage(int stage) {
     return 'Construction stage $stage';
   }
+
+  @override
+  String get hanokRuinGateTitle => 'The gate stands again';
+
+  @override
+  String get hanokRuinGateBody =>
+      'Dokkaebi rebuilt it. Only the bolt is still crooked.';
+
+  @override
+  String get hanokRuinGateNote =>
+      'This house is a memory. The real Ildu Gotaek still stands in Hamyang.';
+
+  @override
+  String get hanokRuinGateAction => 'Open the gate';
+
+  @override
+  String get hanokRuinDeskTitle => 'The old book';
+
+  @override
+  String get hanokRuinDeskBody =>
+      'There\'s a book on the desk. Its writing is gone.';
+
+  @override
+  String get hanokRuinDeskAction => 'Open the book';
+
+  @override
+  String get hanokRuinBookScene => 'An old, empty book';
+
+  @override
+  String get hanokRuinLettersTitle => 'Put the first letter together';
+
+  @override
+  String get hanokRuinLetterCircle => 'Circle, silent at the start';
+
+  @override
+  String get hanokRuinLetterVowel => 'Vowel a';
+
+  @override
+  String get hanokRuinSyllableTitle => '“아!”';
+
+  @override
+  String get hanokRuinSyllableBody =>
+      'This is how the first letter sounds: a, as in “father”. The book is remembering again.';
+
+  @override
+  String get hanokRuinSyllableAction => 'Continue';
+
+  @override
+  String get hanokRuinStonesTitle => 'First, we clear up';
+
+  @override
+  String get hanokRuinStonesBody =>
+      'Dokkaebi lends a hand. Anything still useful gets saved.';
+
+  @override
+  String get hanokRuinStonesAction => 'Pick out stones';
+
+  @override
+  String get hanokRuinWeedsTitle => 'Sorted and stacked';
+
+  @override
+  String get hanokRuinWeedsTerm => 'stone';
+
+  @override
+  String get hanokRuinWeedsBody =>
+      'Stones, tiles and timber stay in the courtyard. You\'ll need them again.';
+
+  @override
+  String get hanokRuinWeedsAction => 'Cut the grass';
+
+  @override
+  String get hanokRuinSweepTitle => 'There\'s the building site';
+
+  @override
+  String get hanokRuinSweepTerm => 'grass, weeds';
+
+  @override
+  String get hanokRuinSweepBody =>
+      'A place for a whole house was hiding under the grass.';
+
+  @override
+  String get hanokRuinSweepAction => 'Sweep up';
+
+  @override
+  String get hanokRuinCleanTitle => 'The courtyard is clean';
+
+  @override
+  String get hanokRuinCleanTerm => 'courtyard';
+
+  @override
+  String get hanokRuinCleanBody => 'Now something new can stand here.';
+
+  @override
+  String get hanokRuinCleanAction => 'To the first lesson';
+
+  @override
+  String get hanokRuinMaterial1Title => 'Pegs and straw rope';
+
+  @override
+  String get hanokRuinMaterial1Body =>
+      'Use them to mark out where the rooms will be.';
+
+  @override
+  String get hanokRuinMaterial2Title => 'Stones for the base';
+
+  @override
+  String get hanokRuinMaterial2Body =>
+      'They raise the house above the courtyard.';
+
+  @override
+  String get hanokRuinMaterial3Title => 'Stones for the posts';
+
+  @override
+  String get hanokRuinMaterial3Body =>
+      'Later, one of them will lie under each timber post.';
+
+  @override
+  String get hanokRuinMaterial4Title => 'A trunk on trestles';
+
+  @override
+  String get hanokRuinMaterial4Body =>
+      'Its foot is shaped bit by bit to fit the stone.';
+
+  @override
+  String get hanokRuinMaterial5Title => 'Trunks for the posts';
+
+  @override
+  String get hanokRuinMaterial5Body => 'They are peeled and kept dry on beams.';
+
+  @override
+  String get hanokRuinMaterial6Title => 'Beams with tenons';
+
+  @override
+  String get hanokRuinMaterial6Body =>
+      'They slot into the posts and hold them together.';
+
+  @override
+  String get hanokRuinMaterial7Title => 'The ridge beam';
+
+  @override
+  String get hanokRuinMaterial7Body =>
+      'Wrapped in white cloth, it waits for its place at the very top.';
+
+  @override
+  String get hanokRuinMaterial8Title => 'Slim trunks for the roof';
+
+  @override
+  String get hanokRuinMaterial8Body => 'They will become rafters.';
+
+  @override
+  String get hanokRuinMaterial9Title => 'Boards and mats';
+
+  @override
+  String get hanokRuinMaterial9Body => 'They close the roof from above.';
+
+  @override
+  String get hanokRuinMaterial10Title => 'Earth for the roof';
+
+  @override
+  String get hanokRuinMaterial10Body => 'It goes under the tiles.';
+
+  @override
+  String get hanokRuinMaterial11Title => 'New roof tiles';
+
+  @override
+  String get hanokRuinMaterial11Body => 'Now the roof will keep the rain out.';
+
+  @override
+  String get hanokRuinMaterial12Title => 'Clay with straw';
+
+  @override
+  String get hanokRuinMaterial12Body => 'This will become the walls.';
+
+  @override
+  String get hanokRuinMaterial13Title => 'Flat stones';
+
+  @override
+  String get hanokRuinMaterial13Body =>
+      'They go under the floors of the rooms.';
+
+  @override
+  String get hanokRuinMaterial14Title => 'Wooden floorboards';
+
+  @override
+  String get hanokRuinMaterial14Body =>
+      'They become the open floor where people sit.';
+
+  @override
+  String get hanokRuinMaterial15Title => 'Doors with paper';
+
+  @override
+  String get hanokRuinMaterial15Body =>
+      'Soft light comes into the room through the paper.';
+
+  @override
+  String get hanokRuinMaterial16Title => 'The name board';
+
+  @override
+  String get hanokRuinMaterial16Body =>
+      'It is the last thing to go on the house.';
+
+  @override
+  String hanokRuinPay(int cost, String coin) {
+    return 'Get it for $cost $coin';
+  }
+
+  @override
+  String get hanokRuinCoinName => 'yeopjeon';
+
+  @override
+  String get hanokRuinNextMaterial => 'Next material';
+
+  @override
+  String get hanokRuinStudy => 'Next lesson';
+
+  @override
+  String get hanokRuinStudyHint =>
+      'The next building stage is waiting in your study book.';
+
+  @override
+  String get hanokRuinWallGo => 'To the wall';
+
+  @override
+  String get hanokRuinWall1Title => 'A gap in the wall';
+
+  @override
+  String get hanokRuinWall1Body =>
+      'The house is up. The wall beside it is still down.';
+
+  @override
+  String get hanokRuinWall1Action => 'Bring the stones';
+
+  @override
+  String get hanokRuinWall2Title => 'Stone on stone';
+
+  @override
+  String get hanokRuinWall2Body =>
+      'These are the stones from day one. You picked them out yourself.';
+
+  @override
+  String get hanokRuinWall2Action => 'Keep building';
+
+  @override
+  String get hanokRuinWall3Title => 'It feels like a courtyard again';
+
+  @override
+  String get hanokRuinWall3Term => 'stone wall';
+
+  @override
+  String get hanokRuinWall3Body =>
+      'Next up: 창고, the storehouse. That plot gets cleared first, too.';
+
+  @override
+  String get hanokRuinEstate => 'Whole estate';
+
+  @override
+  String get hanokRuinEstateBack => 'Back to the courtyard';
+
+  @override
+  String get hanokRuinValleyScene =>
+      'The valley: rice fields, thatched houses and mountains around the ruined estate';
+
+  @override
+  String get hanokRuinPlotScene =>
+      'The estate from above: eleven plots, only the gate stands from the start';
+
+  @override
+  String get hanokRuinPlotGate =>
+      'Standing again. Only the bolt is still crooked.';
+
+  @override
+  String get hanokRuinPlotStart => 'This is where you begin.';
+
+  @override
+  String get hanokRuinPlotBuilding => 'You are building here.';
+
+  @override
+  String get hanokRuinPlotDone => 'Your first house stands.';
+
+  @override
+  String hanokRuinPlotStages(int count, int total) {
+    return '$count of $total building stages';
+  }
+
+  @override
+  String hanokRuinPlotEmpty(int number, int total) {
+    return 'Plot $number of $total. Only stones are left here.';
+  }
+
+  @override
+  String get hanokRuinRoom => 'To the study room';
+
+  @override
+  String get hanokRuinNameGate => 'Soteuldaemun';
+
+  @override
+  String get hanokRuinNameSarangchae => 'Sarangchae';
+
+  @override
+  String get hanokRuinNameChanggo => 'Changgo';
+
+  @override
+  String get hanokRuinNameJungmunganchae => 'Jungmunganchae';
+
+  @override
+  String get hanokRuinNameAraechae => 'Araechae';
+
+  @override
+  String get hanokRuinNameSouthPrivy => 'South privy';
+
+  @override
+  String get hanokRuinNameAnchae => 'Anchae';
+
+  @override
+  String get hanokRuinNameAnchaeStore => 'Anchae storehouse';
+
+  @override
+  String get hanokRuinNameNorthPrivy => 'North privy';
+
+  @override
+  String get hanokRuinNameGotganchae => 'Gotganchae';
+
+  @override
+  String get hanokRuinNameAnsarangchae => 'Ansarangchae';
+
+  @override
+  String get hanokRuinNameSadang => 'Sadang';
+
+  @override
+  String get hanokBuildLine01 =>
+      'After this unit, you’ll mark out the rooms of your house.';
+
+  @override
+  String get hanokBuildLine02 =>
+      'After this unit, you’ll build the raised stone base.';
+
+  @override
+  String get hanokBuildLine03 =>
+      'After this unit, you’ll lay the foundation stones.';
+
+  @override
+  String get hanokBuildLine04 =>
+      'After this unit, you’ll fit the timber posts to the stones.';
+
+  @override
+  String get hanokBuildLine05 =>
+      'After this unit, you’ll put up the timber posts.';
+
+  @override
+  String get hanokBuildLine06 =>
+      'After this unit, you’ll join the posts with beams.';
+
+  @override
+  String get hanokBuildLine07 =>
+      'After this unit, you’ll raise the ridge beam.';
+
+  @override
+  String get hanokBuildLine08 =>
+      'After this unit, you’ll set the rafters in place.';
+
+  @override
+  String get hanokBuildLine09 =>
+      'After this unit, you’ll lay the base for the roof tiles.';
+
+  @override
+  String get hanokBuildLine10 =>
+      'After this unit, the earth layer goes on the roof.';
+
+  @override
+  String get hanokBuildLine11 => 'After this unit, you’ll tile the roof.';
+
+  @override
+  String get hanokBuildLine12 =>
+      'After this unit, you’ll build the earthen walls.';
+
+  @override
+  String get hanokBuildLine13 =>
+      'After this unit, your house gets underfloor heating.';
+
+  @override
+  String get hanokBuildLine14 =>
+      'After this unit, your house gets a raised place to rest.';
+
+  @override
+  String get hanokBuildLine15 =>
+      'After this unit, you’ll fit the doors and windows.';
+
+  @override
+  String get hanokBuildLine16 =>
+      'After this unit, you’ll finish your sarangchae.';
+
+  @override
+  String get hanokMomentTitle => 'This is waiting for you now';
+
+  @override
+  String get hanokMomentBody =>
+      'The material is ready in the courtyard. Use it to keep building your Hanok.';
+
+  @override
+  String get hanokVoicePrompt => 'Say the word or just listen. Both count.';
+
+  @override
+  String get hanokVoiceSaid => 'I said it';
+
+  @override
+  String get hanokVoiceListenOnly => 'Just listen';
+
+  @override
+  String get hanokVoiceNoSound =>
+      'Audio isn’t available right now. You can still continue.';
+
+  @override
+  String get hanokRuinStudyFirst => 'Keep learning';
+
+  @override
+  String hanokRuinPayThem(int cost, String coin) {
+    return 'Get them for $cost $coin';
+  }
+
+  @override
+  String get hanokRuinWakeTitle => 'TalSunbi is awake';
+
+  @override
+  String get hanokRuinWakeBody =>
+      'Dokkaebi\'s old friend had been asleep in this book for a very long time.';
+
+  @override
+  String get hanokRuinWakeAction => 'To the courtyard';
+
+  @override
+  String get travelerTitle => 'Choose your traveler';
+
+  @override
+  String get travelerWomen => 'Women';
+
+  @override
+  String get travelerMen => 'Men';
+
+  @override
+  String get travelerHint => 'Who travels for you? Tap a picture.';
+
+  @override
+  String get travelerStart => 'Start journey';
+
+  @override
+  String get travelerProfileEntry => 'Traveler';
+
+  @override
+  String get travelerMagnolia =>
+      'Cream jacket with embroidered blossoms, wine-red skirt';
+
+  @override
+  String get travelerWillow => 'Light jacket with green cuffs, green skirt';
+
+  @override
+  String get travelerRiver => 'Light blue jacket, dark purple skirt';
+
+  @override
+  String get travelerAzalea =>
+      'Coral jacket with embroidered blossoms, pink skirt';
+
+  @override
+  String get travelerPersimmon =>
+      'Ochre jacket with embroidered blossoms, rust-red skirt';
+
+  @override
+  String get travelerPlumBlossom =>
+      'Lilac jacket with embroidered blossoms, purple skirt';
+
+  @override
+  String get travelerPine =>
+      'Dark green coat with wide sleeves, light trousers';
+
+  @override
+  String get travelerMidnight => 'Dark blue coat, light trousers';
+
+  @override
+  String get travelerMaple =>
+      'Rust-red coat, light trousers, sitting on a wooden bench';
+
+  @override
+  String get travelerHarvest => 'Ochre vest over a blue jacket, brown trousers';
+
+  @override
+  String get travelerReed =>
+      'Sand-coloured coat with wide sleeves, grey trousers';
+
+  @override
+  String get travelerMoonrise =>
+      'Plum-coloured coat and a black wide-brimmed hat';
 }

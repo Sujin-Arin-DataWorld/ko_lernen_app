@@ -192,6 +192,9 @@ class _SceneViewport extends _ArtViewport {
   final _hits = <String, Rect>{};
   final _offsets = <String, Offset>{};
   double levelInkY = 0;
+
+  /// First free line below the Mein Hanok / Gye / Dancheong titles.
+  double get hanokHomeTop => (_hits['sectionMeinHanok']?.bottom ?? 0) + _gap;
   Rect? roomSign;
   final HopaeSize? hopaeSize;
   Rect? profileHopae;

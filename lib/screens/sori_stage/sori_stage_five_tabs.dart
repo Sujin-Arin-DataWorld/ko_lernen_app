@@ -11,6 +11,8 @@ import '../../features/dancheong/dancheong_catalog.dart';
 import '../../features/dancheong/dancheong_screens.dart';
 import '../../features/dancheong/dancheong_store.dart';
 import '../../features/dancheong/dancheong_visitor_entry.dart';
+import '../../features/hanok_building/hanok_building_stage.dart';
+import '../../features/hanok_ruin/hanok_ruin_home.dart';
 import '../../features/spielprofil/spielprofil_draft.dart';
 import '../../l10n/generated/app_localizations.dart';
 import '../../models/learner_level.dart';
@@ -30,6 +32,7 @@ import '../../services/room_layout_service.dart';
 import '../../services/storage_service.dart';
 import '../../services/today_learning_snapshot.dart';
 import '../../services/vocab_pack_service.dart';
+import '../../services/yeopjeon_wallet_notifier.dart';
 import '../../widgets/five_tab_artwork.dart';
 import '../../widgets/sori/dialog.dart';
 import '../../widgets/sori/button.dart';
@@ -685,7 +688,8 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
     final lang = Localizations.localeOf(context).languageCode;
     final focus = LearningFocusScope.maybeOf(context)?.notifier?.value;
     final pick = focus?.today.pick;
-    final wallet = SoriWalletScope.maybeOf(context)?.value.wallet;
+    final ledger = SoriWalletScope.maybeOf(context);
+    final wallet = ledger?.value.wallet;
     final rewards = FiveTabRewardProgress.from(
       wallet,
       widget.snapshot?.quests,
@@ -718,6 +722,18 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
             HangulIntroPick(:final start) => start?.nextLesson?.order,
             _ => null,
           };
+    final snapshot = widget.snapshot;
+    final hanokLine = a11 || snapshot == null
+        ? null
+        : hanokBuildingLineText(
+            t,
+            hanokStageFromLesson(
+              pick: pick,
+              competence: snapshot.hanokCompetence,
+              wallet: wallet ?? snapshot.wallet,
+              walletUnavailable: snapshot.walletUnavailable,
+            ),
+          );
     return FutureBuilder<PreviouslyLearnedPhrase?>(
       future: _history,
       builder: (context, history) {
@@ -742,12 +758,30 @@ class _SoriStageFiveTabsState extends State<SoriStageFiveTabs>
               onReady: widget.onReady,
               onTabSelected: widget.onSelect,
               onAction: (action) => unawaited(_action(action, phrase)),
+              hanokHome:
+                  showUnfinishedHanok &&
+                      widget.tabIndex == SoriStageTab.hanok.index
+                  ? HanokRuinHome(
+                      wallet: ledger?.value ?? const YeopjeonWalletReadState(),
+                      onStudy: () => widget.onSelect(SoriStageTab.learn.index),
+                      onFirstLesson: () =>
+                          unawaited(_action('continue', phrase)),
+                      onRoom: () => unawaited(_action('room', phrase)),
+                      onStories: () => unawaited(
+                        Navigator.pushNamed(context, '/culture-stories'),
+                      ),
+                      onWalletChanged: () async {
+                        await ledger?.refresh();
+                      },
+                    )
+                  : null,
               values: {
                 if (profileName != null) 'profileName': profileName,
                 'selectedLevel': SoriLevelFilterBar.resolveStartLevel()
                     .toUpperCase(),
                 if (wallet != null) 'coins': '${wallet.balance}',
                 if (title != null) 'unitTitle': title,
+                if (hanokLine != null) 'hanokLine': hanokLine,
                 if (number != null)
                   'unitNumber': number.toString().padLeft(2, '0'),
                 if (pick is WorkbookPick && pick.sublevel != null)

@@ -12,6 +12,8 @@ PRIVATE_PREFIXES = (
     'assets/illustrations/ildu_r16/',
     'assets/illustrations/ildu_r16_layers/',
     'assets/illustrations/ildu_r16_support/',
+    'assets/illustrations/hanok_ruin/',
+    'assets/illustrations/travelers/',
 )
 PRIVATE_HANOK_IMAGES = {
     'assets/illustrations/hanok/estate_overview.webp',

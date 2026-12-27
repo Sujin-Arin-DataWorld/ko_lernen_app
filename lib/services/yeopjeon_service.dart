@@ -161,7 +161,7 @@ abstract final class YeopjeonService {
       }
       final baseline =
           YeopjeonWallet.grandfather(
-            sarangchaeStage: projection.sarangchaeConstructionStage,
+            sarangchaeStage: projection.courseConstructionStage,
             b2Stage: projection.b2ConstructionStage,
           ).copyWith(
             completedSourceIds: {
@@ -479,10 +479,11 @@ abstract final class YeopjeonService {
       preferences: preferences,
     );
     assertCurrent();
+    final YeopjeonWallet current;
     if (raw == null) {
-      final baseline =
+      current =
           YeopjeonWallet.grandfather(
-            sarangchaeStage: projection.sarangchaeConstructionStage,
+            sarangchaeStage: projection.courseConstructionStage,
             b2Stage: projection.b2ConstructionStage,
           ).copyWith(
             completedSourceIds:
@@ -490,10 +491,10 @@ abstract final class YeopjeonService {
                     .where(_preEconomySource)
                     .toSet(),
           );
-      await _write(baseline, preferences, assertCurrent);
-      return baseline;
+      await _write(current, preferences, assertCurrent);
+    } else {
+      current = YeopjeonWallet.decode(raw);
     }
-    final current = YeopjeonWallet.decode(raw);
     final sarangchae = projection.sarangchaeConstructionStage;
     final b2 = projection.b2ConstructionStage;
     if (sarangchae <= current.sarangchaeEligibleStage &&

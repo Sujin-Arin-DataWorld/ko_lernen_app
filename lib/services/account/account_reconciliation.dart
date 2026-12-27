@@ -604,7 +604,15 @@ class AccountReconciliationMerger {
             right.remove('level'),
           )
         : null;
+    // A look is a preference. Two devices may differ without a conflict; the
+    // person chosen on this device stays.
+    final localTraveler = left.remove('traveler');
+    final remoteTraveler = right.remove('traveler');
+    final traveler = localTraveler ?? remoteTraveler;
     final result = _mergeFields(left, right, conflicts, accountRoot: false);
+    if (traveler != null) {
+      result['traveler'] = traveler;
+    }
     if (hasLevel) {
       result['level'] = level;
     }

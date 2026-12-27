@@ -675,7 +675,7 @@ Future<void> _captureWholeShell(
     SoriStageTab.today => 'five-tab-action-continue',
     SoriStageTab.learn => 'five-tab-action-continue',
     SoriStageTab.games => 'five-tab-action-dailyChallenge',
-    SoriStageTab.hanok => 'five-tab-action-room',
+    SoriStageTab.hanok => 'hanok-ruin-primary',
     SoriStageTab.rewards => 'five-tab-action-rewards',
   };
   final primary = find.byKey(ValueKey(primaryKey));

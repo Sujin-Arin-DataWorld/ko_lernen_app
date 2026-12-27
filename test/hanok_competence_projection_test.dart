@@ -64,6 +64,39 @@ void main() {
     },
   );
 
+  test('course and workbook units count together, each id once', () {
+    HanokCompetenceProjection project(Iterable<String> workbook) =>
+        HanokCompetenceProjection.fromSnapshot(
+          snapshot: CourseMasterySnapshot(
+            completedUnitIds: const ['a1_01', 'a1_02'],
+            bypassedPrerequisiteUnitIds: const ['a1_02'],
+          ),
+          courseUnits: [_unit('a1_01', 'a1', 1), _unit('a1_02', 'a1', 2)],
+          workbookUnitIds: workbook,
+        );
+    final both = project(const [
+      'L00.U01',
+      'L00.U01',
+      'L01.U02',
+      'L01.G',
+      'a1_01',
+      'legacy-unit',
+    ]);
+    expect(both.workbookUnitIds, {'L00.U01', 'L01.U02'});
+    expect(both.completedUnitCount, 1);
+    expect(both.constructionUnitCount, 3);
+    expect(both.sarangchaeConstructionStage, 3);
+    expect(both.courseConstructionStage, 1);
+    expect(both.a1Ratio, project(const []).a1Ratio);
+    expect(both.b2ConstructionStage, 0);
+    expect(
+      project([
+        for (var i = 1; i <= 20; i++) 'L01.U${i.toString().padLeft(2, '0')}',
+      ]).sarangchaeConstructionStage,
+      16,
+    );
+  });
+
   test('Sarangchae projection clamps at 16 and ignores replay or bypass', () {
     final units = [
       for (var index = 1; index <= 20; index++) _unit('a1_$index', 'a1', index),
