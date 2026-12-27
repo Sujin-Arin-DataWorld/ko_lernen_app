@@ -143,6 +143,18 @@ String? hanokBuildingLineText(AppL10n t, int? stage) => switch (stage) {
   22 => t.hanokBuildLine22,
   23 => t.hanokBuildLine23,
   24 => t.hanokBuildLine24,
+  25 => t.hanokBuildLine25,
+  26 => t.hanokBuildLine26,
+  27 => t.hanokBuildLine27,
+  28 => t.hanokBuildLine28,
+  29 => t.hanokBuildLine29,
+  30 => t.hanokBuildLine30,
+  31 => t.hanokBuildLine31,
+  32 => t.hanokBuildLine32,
+  33 => t.hanokBuildLine33,
+  34 => t.hanokBuildLine34,
+  35 => t.hanokBuildLine35,
+  36 => t.hanokBuildLine36,
   _ => null,
 };
 

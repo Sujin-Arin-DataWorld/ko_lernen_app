@@ -738,6 +738,26 @@ void main() {
       expect((await buy(17)).status, YeopjeonTransactionStatus.built);
     });
 
+    test('the next house needs its own cleared site', () async {
+      await load(16);
+      await load(25);
+      await clearSite();
+      for (var stage = 1; stage <= 8; stage++) {
+        expect((await buy(25)).status, YeopjeonTransactionStatus.built);
+      }
+      expect((await buy(25)).status, YeopjeonTransactionStatus.locked);
+      final before = YeopjeonWallet.decode(store.durable!);
+      expect(before.balance, 40);
+      expect(before.estateOwnedStage, 8);
+      await Storage.addHanokRuinSteps(
+        HanokEstateBuilding.jungmunganchae.requiredSteps,
+      );
+      final first = await buy(25);
+      expect(first.status, YeopjeonTransactionStatus.built);
+      expect(first.wallet!.estateOwnedStage, 9);
+      expect(first.wallet!.balance, 0);
+    });
+
     test('rapid purchases serialize and cannot overspend', () async {
       await load(16);
       await load(19);

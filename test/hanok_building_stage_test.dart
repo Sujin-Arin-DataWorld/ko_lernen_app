@@ -59,7 +59,7 @@ void main() {
   test('n completed units announce stage n + 1, with its own sentence', () {
     for (final t in [AppL10nDe(), AppL10nEn()]) {
       final lines = <String>{};
-      for (var completed = 0; completed < 24; completed++) {
+      for (var completed = 0; completed < 36; completed++) {
         final stage = hanokStageFromLesson(
           pick: _pick(),
           competence: _competence(completed),
@@ -71,7 +71,7 @@ void main() {
         expect(line, endsWith('.'));
         lines.add(line);
       }
-      expect(lines, hasLength(24));
+      expect(lines, hasLength(36));
     }
   });
 
@@ -153,7 +153,7 @@ void main() {
     expect(stage(_pick(level: 'c1')), isNull);
     expect(stage(_pick(), completed: 16), 17);
     expect(stage(_pick(), completed: 16, buildsEstate: false), isNull);
-    expect(stage(_pick(), completed: 24), isNull);
+    expect(stage(_pick(), completed: 36), isNull);
     expect(stage(_pick(), walletUnavailable: true), isNull);
     expect(
       stage(
@@ -172,7 +172,7 @@ void main() {
       isNull,
     );
     expect(hanokBuildingLineText(AppL10nDe(), null), isNull);
-    expect(hanokBuildingLineText(AppL10nDe(), 25), isNull);
+    expect(hanokBuildingLineText(AppL10nDe(), 37), isNull);
   });
 
   test('only a new season claim starts a building moment', () {
@@ -184,8 +184,9 @@ void main() {
     expect(stage(['milestone:b:2']), isNull);
     expect(stage(['milestone:s:16', 'milestone:e:1']), 17);
     expect(stage(['milestone:e:8']), 24);
+    expect(stage(['milestone:e:20']), 36);
     expect(
-      stage(['milestone:s:17', 'milestone:s:x', 'milestone:e:9']),
+      stage(['milestone:s:17', 'milestone:s:x', 'milestone:e:21']),
       isNull,
     );
     expect(hanokStageUnlockedBy(null, enabled: true), isNull);
@@ -231,6 +232,8 @@ void main() {
     expect(hanokStageGroundPath(16), endsWith('/s15.webp'));
     expect(hanokStageGroundPath(17), endsWith('/changgo_n3.webp'));
     expect(hanokStageGroundPath(18), endsWith('/changgo_c01.webp'));
+    expect(hanokStageGroundPath(25), endsWith('/jungmun_n3.webp'));
+    expect(hanokStageGroundPath(26), endsWith('/jungmun_c01.webp'));
     for (var stage = 1; stage <= 24; stage++) {
       final path = hanokStageGroundPath(stage);
       expect(File(path).existsSync(), isTrue, reason: path);

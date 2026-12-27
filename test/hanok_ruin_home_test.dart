@@ -64,6 +64,8 @@ YeopjeonWallet _afterPurchase(YeopjeonWallet wallet) {
 
 const _wall = ['wall_1', 'wall_2', 'wall_3'];
 const _site = ['changgo_vines', 'changgo_stones', 'changgo_ground'];
+const _storehouse = ['changgo_pouch', 'changgo_wall_1', 'changgo_wall_2'];
+const _gateSite = ['jungmun_tiles', 'jungmun_branches', 'jungmun_path'];
 
 class _Harness {
   _Harness(YeopjeonWallet wallet)
@@ -456,19 +458,83 @@ void main() {
     expect(harness.ledger.value.wallet!.balance, 0);
     expect(title(tester), 'Ein leerer Beutel');
     expect(picture(tester), 'changgo_c08');
-    for (final wall in ['changgo_e1', 'changgo_e2', 'changgo_e3']) {
+    for (final wall in ['changgo_e1', 'changgo_e2', 'changgo_e4']) {
       await primary(tester);
       expect(picture(tester), wall);
     }
-    expect(harness.study, 0);
+    expect(title(tester), 'Eine Tür für die Kröte');
     await primary(tester);
-    expect(harness.study, 1);
+    expect(picture(tester), 'jungmun_n0');
+    expect(harness.study, 0);
     expect(harness.purchases, 8);
     expect(Storage.hanokRuinSteps.toSet(), {
       ..._wall,
       for (final step in HanokRuinStep.values)
         if (step.id.startsWith('changgo_')) step.id,
     });
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('the middle gate: clearing, tags, gatekeeper, asking, memory', (
+    tester,
+  ) async {
+    final speech = stubSoriSpeech();
+    await Storage.addHanokRuinSteps(_storehouse);
+    final harness = _Harness(ruinWallet(owned: 24, eligible: 36));
+    await show(tester, harness);
+    final seen = <String>[picture(tester)];
+    for (var job = 0; job < 3; job++) {
+      await primary(tester);
+      seen.add(picture(tester));
+    }
+    expect(seen, ['jungmun_n0', 'jungmun_n1', 'jungmun_n2', 'jungmun_k01']);
+
+    for (var stage = 1; stage <= 12; stage++) {
+      final two = stage.toString().padLeft(2, '0');
+      expect(picture(tester), 'jungmun_k$two');
+      await primary(tester);
+      await tap(tester, 'hanok-voice-listened');
+      harness.ledger.value = YeopjeonWalletReadState(
+        wallet: _afterPurchase(harness.ledger.value.wallet!),
+      );
+      await tester.pump();
+      expect(harness.purchases, stage);
+      expect(picture(tester), 'jungmun_c$two');
+      await primary(tester);
+      if (stage == 1) {
+        expect(title(tester), 'Was ist was?');
+        await tap(tester, 'hanok-ruin-letter-마당');
+        expect(speech.spoken.last, '문', reason: 'a wrong tag plays the word');
+        for (final tag in ['문', '방', '길', '마당']) {
+          await tap(tester, 'hanok-ruin-letter-$tag');
+          expect(speech.spoken.last, tag);
+          await tester.pump(const Duration(milliseconds: 1200));
+        }
+        expect(Storage.hanokRuinSteps, contains('jungmun_name_tags'));
+      }
+      if (stage == 6) {
+        expect(find.textContaining('누구예요?'), findsOneWidget);
+        await primary(tester);
+        expect(find.textContaining('다시 말해 주세요.'), findsOneWidget);
+        expect(Storage.hanokRuinSteps, isNot(contains('jungmun_gatekeeper')));
+        await primary(tester);
+      }
+    }
+    expect(picture(tester), 'jungmun_g1');
+    expect(find.textContaining('들어가도 될까요?'), findsOneWidget);
+    await primary(tester);
+    expect(picture(tester), 'jungmun_g2');
+    expect(find.byType(TravelerHand), findsOneWidget);
+    await primary(tester);
+    expect(picture(tester), 'jungmun_c12');
+    expect(title(tester), 'Die Sonne ist zurück');
+    await primary(tester);
+    expect(find.textContaining('아랫채'), findsOneWidget);
+    expect(harness.study, 0);
+    await primary(tester);
+    expect(harness.study, 1);
+    expect(harness.purchases, 12);
+    expect(harness.ledger.value.wallet!.balance, 0);
     expect(tester.takeException(), isNull);
   });
 
@@ -604,6 +670,13 @@ void main() {
           (ruinWallet(owned: 22, eligible: 23), <String>[]),
           (ruinWallet(owned: 24), ['changgo_box_memory']),
           (ruinWallet(owned: 24), ['changgo_box_memory', 'changgo_pouch']),
+          (ruinWallet(owned: 24), _storehouse),
+          (ruinWallet(owned: 24), _gateSite),
+          (ruinWallet(owned: 31, eligible: 32), <String>[]),
+          (ruinWallet(owned: 30), ['jungmun_name_tags']),
+          (ruinWallet(owned: 36), <String>[]),
+          (ruinWallet(owned: 36), ['jungmun_ask']),
+          (ruinWallet(owned: 36), ['jungmun_memory', 'jungmun_rest']),
         ]) {
           await Storage.addHanokRuinSteps(steps);
           await tester.pumpWidget(const SizedBox.shrink());
@@ -621,7 +694,7 @@ void main() {
             greaterThanOrEqualTo(48),
           );
           expect(tester.takeException(), isNull);
-          if (wallet.seasonOwnedStage case 6 || 22) {
+          if (wallet.seasonOwnedStage case 6 || 22 || 31) {
             await primary(tester);
             final listen = key('hanok-voice-listened');
             await tester.ensureVisible(listen);
@@ -646,6 +719,21 @@ void main() {
         );
         for (final syllable in ['무', '나']) {
           final tile = key('hanok-ruin-letter-$syllable');
+          expect(tile.hitTestable(), findsOneWidget);
+          expect(tester.getSize(tile).shortestSide, greaterThanOrEqualTo(48));
+        }
+        expect(tester.takeException(), isNull);
+
+        await tester.pumpWidget(const SizedBox.shrink());
+        await show(
+          tester,
+          _Harness(ruinWallet(owned: 25)),
+          size: size,
+          language: language,
+          textScale: scale,
+        );
+        for (final tag in ['문', '방', '길', '마당']) {
+          final tile = key('hanok-ruin-letter-$tag');
           expect(tile.hitTestable(), findsOneWidget);
           expect(tester.getSize(tile).shortestSide, greaterThanOrEqualTo(48));
         }

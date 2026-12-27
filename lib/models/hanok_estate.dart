@@ -15,7 +15,13 @@ enum HanokEstateBuilding {
     'changgo_stones',
     'changgo_ground',
   }),
-  jungmunganchae(12),
+  jungmunganchae(12, {
+    'changgo_wall_1',
+    'changgo_wall_2',
+    'jungmun_tiles',
+    'jungmun_branches',
+    'jungmun_path',
+  }),
   araechae(12),
   southPrivy(9),
   anchae(14),
@@ -55,7 +61,7 @@ abstract final class HanokEstate {
 
   /// Last building whose pictures and texts are delivered. Learning credits
   /// stop here.
-  static const readyBuilding = HanokEstateBuilding.changgo;
+  static const readyBuilding = HanokEstateBuilding.jungmunganchae;
 
   static final int readySeasonStage =
       readyBuilding.offset + readyBuilding.stageCount;

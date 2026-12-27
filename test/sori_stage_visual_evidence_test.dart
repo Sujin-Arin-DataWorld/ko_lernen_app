@@ -312,18 +312,26 @@ void main() {
       'changgo_signs',
     ];
     const moments = ['changgo_box_memory', 'changgo_pouch'];
+    const gate = ['changgo_pouch', 'changgo_wall_1', 'changgo_wall_2'];
+    const gateSite = ['jungmun_tiles', 'jungmun_branches', 'jungmun_path'];
+    const gateMoments = ['jungmun_name_tags', 'jungmun_gatekeeper'];
     for (final (fixture, steps, owned, eligible) in [
       ('changgo-0-vines', site.sublist(0, 3), 0, 0),
       ('changgo-1-material', site, 0, 1),
       ('changgo-2-stage-4', [...site, moments.first], 4, 4),
       ('changgo-3-complete', [...site, moments.first], 8, 8),
-      (
-        'changgo-4-wall',
-        [...site, ...moments, 'changgo_wall_1', 'changgo_wall_2'],
-        8,
-        8,
-      ),
+      ('changgo-4-wall', [...site, ...moments, 'changgo_wall_1'], 8, 8),
       ('changgo-5-map', [...site, moments.first], 4, 4),
+      ('jungmun-0-clearing', gate, 8, 8),
+      ('jungmun-1-material', [...gate, ...gateSite], 8, 9),
+      ('jungmun-2-stage-6', [...gate, ...gateSite, ...gateMoments], 14, 14),
+      (
+        'jungmun-3-complete',
+        [...gate, 'jungmun_ask', 'jungmun_memory', 'jungmun_rest'],
+        20,
+        20,
+      ),
+      ('jungmun-4-ask', gate, 20, 20),
     ]) {
       testWidgets('capture $fixture $language', skip: !_captureEvidence, (
         tester,
@@ -341,6 +349,8 @@ void main() {
           ownedEstateStages: owned,
           eligibleEstateStages: eligible,
           openMap: fixture == 'changgo-5-map',
+          // The finished wall is only on screen right after its last step.
+          tapPrimary: fixture == 'changgo-4-wall',
         );
       });
     }
@@ -658,6 +668,7 @@ Future<void> _captureWholeShell(
   int eligibleEstateStages = 0,
   bool focusHanokSummary = false,
   bool openMap = false,
+  bool tapPrimary = false,
 }) async {
   _setViewport(tester, const Size(390, 844));
   // Isolated saved-ledger fixture, never a live-account ownership claim.
@@ -736,8 +747,12 @@ Future<void> _captureWholeShell(
     tester.widget<FiveTabArtwork>(find.byType(FiveTabArtwork)).tabIndex,
     tab.index,
   );
-  if (openMap) {
-    await tester.tap(find.byKey(const ValueKey('hanok-ruin-estate-toggle')));
+  if (openMap || tapPrimary) {
+    await tester.tap(
+      find.byKey(
+        ValueKey(openMap ? 'hanok-ruin-estate-toggle' : 'hanok-ruin-primary'),
+      ),
+    );
     await pumpSoriStage(tester);
     await settleSoriStageCaptureAssets(tester);
   }

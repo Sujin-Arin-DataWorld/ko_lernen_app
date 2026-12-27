@@ -21,7 +21,15 @@ enum HanokRuinStep {
   changgoBox('changgo_box_memory'),
   changgoPouch('changgo_pouch'),
   changgoWallStones('changgo_wall_1'),
-  changgoWallDone('changgo_wall_2');
+  changgoWallDone('changgo_wall_2'),
+  jungmunTiles('jungmun_tiles'),
+  jungmunBranches('jungmun_branches'),
+  jungmunPath('jungmun_path'),
+  jungmunTags('jungmun_name_tags'),
+  jungmunGatekeeper('jungmun_gatekeeper'),
+  jungmunAsk('jungmun_ask'),
+  jungmunMemory('jungmun_memory'),
+  jungmunRest('jungmun_rest');
 
   const HanokRuinStep(this.id);
   final String id;
@@ -58,9 +66,34 @@ enum HanokRuinSite {
     ],
     cleared: 'changgo_n3',
     before: {1: HanokRuinStep.changgoSigns},
-    after: {4: HanokRuinStep.changgoBox, 8: HanokRuinStep.changgoPouch},
+    after: {
+      4: [HanokRuinStep.changgoBox],
+      8: [HanokRuinStep.changgoPouch],
+    },
     wall: [HanokRuinStep.changgoWallStones, HanokRuinStep.changgoWallDone],
-    wallPictures: ['changgo_e1', 'changgo_e2', 'changgo_e3'],
+    wallPictures: ['changgo_e1', 'changgo_e2', 'changgo_e4'],
+  ),
+  jungmunganchae(
+    HanokEstateBuilding.jungmunganchae,
+    clearing: [
+      (HanokRuinStep.jungmunTiles, 'jungmun_n0'),
+      (HanokRuinStep.jungmunBranches, 'jungmun_n1'),
+      (HanokRuinStep.jungmunPath, 'jungmun_n2'),
+    ],
+    cleared: 'jungmun_n3',
+    after: {
+      1: [HanokRuinStep.jungmunTags],
+      6: [HanokRuinStep.jungmunGatekeeper],
+      12: [
+        HanokRuinStep.jungmunAsk,
+        HanokRuinStep.jungmunMemory,
+        HanokRuinStep.jungmunRest,
+      ],
+    },
+    momentPictures: {
+      HanokRuinStep.jungmunAsk: 'jungmun_g1',
+      HanokRuinStep.jungmunMemory: 'jungmun_g2',
+    },
   );
 
   const HanokRuinSite(
@@ -69,8 +102,9 @@ enum HanokRuinSite {
     required this.cleared,
     this.before = const {},
     this.after = const {},
-    required this.wall,
-    required this.wallPictures,
+    this.momentPictures = const {},
+    this.wall = const [],
+    this.wallPictures = const [],
   });
 
   final HanokEstateBuilding building;
@@ -83,13 +117,20 @@ enum HanokRuinSite {
 
   /// Free moments right before or after a stage of this building.
   final Map<int, HanokRuinStep> before;
-  final Map<int, HanokRuinStep> after;
+  final Map<int, List<HanokRuinStep>> after;
 
+  /// Close-ups for moments that are not shown on the standing building.
+  final Map<HanokRuinStep, String> momentPictures;
+
+  /// Free wall beside the finished building; empty where the plan has none.
   final List<HanokRuinStep> wall;
 
   /// One picture per number of finished wall steps. Null keeps the last result
   /// on screen, so the first step only leads to the wall.
   final List<String?> wallPictures;
+
+  bool get wallStartsOnResult =>
+      wallPictures.isNotEmpty && wallPictures.first == null;
 }
 
 enum HanokRuinPhase {
@@ -110,6 +151,9 @@ enum HanokRuinPhase {
   material,
   result,
   wall,
+
+  /// A building without a wall is complete and nothing is left to do on it.
+  finished,
 }
 
 /// Decides the one scene of the Hanok tab. The ledger supplies [owned],
@@ -139,6 +183,11 @@ class HanokRuinJourney {
 
   bool _done(HanokRuinStep step) => steps.contains(step.id);
 
+  /// Whether all free work after the last stage of [site] is done.
+  bool _closed(HanokRuinSite site) =>
+      site.wall.every(_done) &&
+      (site.after[site.building.stageCount] ?? const []).every(_done);
+
   /// The building being worked on: the first unfinished one. The one before it
   /// stays while [showResult] asks for it.
   HanokRuinSite get site {
@@ -149,8 +198,7 @@ class HanokRuinJourney {
         current = next;
         continue;
       }
-      final finished =
-          owned == next.building.offset && current.wall.every(_done);
+      final finished = owned == next.building.offset && _closed(current);
       final begun = next.clearing.any((work) => _done(work.$1));
       if (!finished || (showResult && !begun)) {
         break;
@@ -172,16 +220,17 @@ class HanokRuinJourney {
 
   /// The free moment that comes before the next material or lesson.
   HanokRuinStep? get _moment {
-    final after = site.after[built];
-    if (built > 0 && after != null && !_done(after)) {
-      return after;
+    for (final step in site.after[built] ?? const <HanokRuinStep>[]) {
+      if (!_done(step)) {
+        return step;
+      }
     }
     final before = site.before[built + 1];
     return stageAvailable && before != null && !_done(before) ? before : null;
   }
 
-  /// Whether such a moment follows what is on screen now.
-  bool get momentWaits => _moment != null;
+  /// Such a moment that follows what is on screen now.
+  HanokRuinStep? get waitingMoment => _moment;
 
   HanokRuinPhase get phase {
     if (built == 0) {
@@ -192,6 +241,8 @@ class HanokRuinJourney {
               : HanokRuinPhase.clearing;
         }
       }
+    } else if (complete && site.wall.isEmpty && _closed(site)) {
+      return HanokRuinPhase.finished;
     } else if (showResult && wallCourses == 0) {
       return HanokRuinPhase.result;
     }
@@ -202,7 +253,7 @@ class HanokRuinJourney {
       return HanokRuinPhase.moment;
     }
     if (complete) {
-      return site.wallPictures.first == null
+      return site.wallStartsOnResult
           ? HanokRuinPhase.result
           : HanokRuinPhase.wall;
     }
@@ -227,7 +278,7 @@ class HanokRuinJourney {
     if (now == HanokRuinPhase.wall ||
         (now == HanokRuinPhase.result &&
             complete &&
-            site.wallPictures.first == null)) {
+            site.wallStartsOnResult)) {
       return wallCourses < site.wall.length ? site.wall[wallCourses] : null;
     }
     return null;
@@ -246,9 +297,10 @@ class HanokRuinJourney {
   String get picture => switch (phase) {
     HanokRuinPhase.material => HanokRuinArt.material(stage),
     HanokRuinPhase.wall => site.wallPictures[wallCourses]!,
+    HanokRuinPhase.moment => site.momentPictures[_moment] ?? _standing,
     HanokRuinPhase.firstLesson ||
-    HanokRuinPhase.moment ||
-    HanokRuinPhase.result => _standing,
+    HanokRuinPhase.result ||
+    HanokRuinPhase.finished => _standing,
     _ => site.clearing.firstWhere((work) => work.$1 == nextStep).$2,
   };
 
@@ -274,13 +326,16 @@ class HanokRuinJourney {
         return after;
       }
     }
-    if (now == HanokRuinPhase.wall) {
+    if (now == HanokRuinPhase.wall || now == HanokRuinPhase.finished) {
       return hasNextSite
           ? HanokRuinSite.values[site.index + 1].clearing.first.$2
           : null;
     }
+    if (site.momentPictures[_moment] case final closeUp?) {
+      return closeUp;
+    }
     return complete
-        ? site.wallPictures.nonNulls.first
+        ? site.wallPictures.nonNulls.firstOrNull
         : HanokRuinArt.material(owned + 1);
   }
 }
@@ -295,7 +350,7 @@ abstract final class HanokRuinArt {
     final (building, own) = HanokEstate.at(stage);
     return building == HanokEstateBuilding.sarangchae
         ? 'p${_two(own)}'
-        : '${building.name}_k${_two(own)}';
+        : '${_prefix(building)}_k${_two(own)}';
   }
 
   static String result(int stage) {
@@ -305,8 +360,13 @@ abstract final class HanokRuinArt {
     final (building, own) = HanokEstate.at(stage);
     return building == HanokEstateBuilding.sarangchae
         ? 's${_two(own)}'
-        : '${building.name}_c${_two(own)}';
+        : '${_prefix(building)}_c${_two(own)}';
   }
+
+  static String _prefix(HanokEstateBuilding building) => switch (building) {
+    HanokEstateBuilding.jungmunganchae => 'jungmun',
+    _ => building.name,
+  };
 
   static String _two(int number) => number.toString().padLeft(2, '0');
 
@@ -317,6 +377,7 @@ abstract final class HanokRuinArt {
       for (final (_, picture) in site.clearing) picture,
       site.cleared,
       ...site.wallPictures.nonNulls,
+      ...site.momentPictures.values,
       for (var i = 1; i <= site.building.stageCount; i++) ...[
         result(site.building.offset + i),
         material(site.building.offset + i),
@@ -332,8 +393,18 @@ abstract final class HanokRuinArt {
     'panel',
   });
 
+  static String _lastResult(HanokRuinSite site) =>
+      result(site.building.offset + site.building.stageCount);
+
   static final Map<String, String> _fallbacks = {
     for (final site in HanokRuinSite.values) ...{
+      // A plot nobody has painted yet keeps the last view of the house before.
+      if (site.index > 0)
+        site.clearing.first.$2: _lastResult(
+          HanokRuinSite.values[site.index - 1],
+        ),
+      for (final closeUp in site.momentPictures.values)
+        closeUp: _lastResult(site),
       for (var i = 1; i < site.clearing.length; i++)
         if (site.clearing[i].$2 != site.clearing[i - 1].$2)
           site.clearing[i].$2: site.clearing[i - 1].$2,
@@ -349,7 +420,7 @@ abstract final class HanokRuinArt {
       for (final (index, picture) in site.wallPictures.indexed)
         if (picture != null)
           picture: index == 0 || site.wallPictures[index - 1] == null
-              ? result(site.building.offset + site.building.stageCount)
+              ? _lastResult(site)
               : site.wallPictures[index - 1]!,
     },
   };
