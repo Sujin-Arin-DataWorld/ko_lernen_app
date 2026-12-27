@@ -212,6 +212,7 @@ void main() {
     Storage.resetForTesting();
     SharedPreferences.setMockInitialValues(<String, Object>{
       'kl_user_level': 'a1',
+      'kl_traveler_v1': 'willow',
       'kl_tut_home_tour': true,
       'kl_tut_gye_tab': true,
       // §W-J2(b): Today's post-onboarding guide card otherwise covers the
@@ -289,8 +290,9 @@ void main() {
         tester,
       ) async {
         final prefs = await SharedPreferences.getInstance();
-        if (entry.value != null) {
-          await prefs.setString('kl_traveler_v1', 'willow');
+        if (entry.value == null) {
+          await prefs.remove('kl_traveler_v1');
+        } else {
           await prefs.setStringList('kl_hanok_ruin_steps_v1', entry.value!);
         }
         await _captureWholeShell(
@@ -752,6 +754,10 @@ Future<void> _captureWholeShell(
       find.byKey(
         ValueKey(openMap ? 'hanok-ruin-estate-toggle' : 'hanok-ruin-primary'),
       ),
+    );
+    // The scene keeps the old picture until the next one is decoded.
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(seconds: 2)),
     );
     await pumpSoriStage(tester);
     await settleSoriStageCaptureAssets(tester);
