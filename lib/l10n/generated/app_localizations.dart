@@ -24765,7 +24765,7 @@ abstract class AppL10n {
   /// No description provided for @hanokJungmunResult9Body.
   ///
   /// In de, this message translates to:
-  /// **'Flache Steine tragen den Boden der beiden Zimmer.'**
+  /// **'Flache Steine tragen den Boden der beiden Zimmer. Vom ersten Probefeuer steigt Rauch auf.'**
   String get hanokJungmunResult9Body;
 
   /// No description provided for @hanokJungmunMaterial10Title.
@@ -24801,13 +24801,13 @@ abstract class AppL10n {
   /// No description provided for @hanokJungmunMaterial11Title.
   ///
   /// In de, this message translates to:
-  /// **'Papiertüren und Torflügel'**
+  /// **'Türen aus Holz und Papier'**
   String get hanokJungmunMaterial11Title;
 
   /// No description provided for @hanokJungmunMaterial11Body.
   ///
   /// In de, this message translates to:
-  /// **'Die Papiertüren sind für die Zimmer, die Holzflügel für den Durchgang.'**
+  /// **'Sie sind für die Zimmer. Der Durchgang bekommt zwei Flügel aus Holz.'**
   String get hanokJungmunMaterial11Body;
 
   /// No description provided for @hanokJungmunResult11Title.

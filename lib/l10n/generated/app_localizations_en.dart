@@ -14499,7 +14499,7 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get hanokJungmunResult9Body =>
-      'Flat stones carry the floor of both rooms.';
+      'Flat stones carry the floor of both rooms. Smoke rises from the first test fire.';
 
   @override
   String get hanokJungmunMaterial10Title => 'Floorboards';
@@ -14519,11 +14519,11 @@ class AppL10nEn extends AppL10n {
       'The breeze passes over the open maru.';
 
   @override
-  String get hanokJungmunMaterial11Title => 'Paper doors and gate leaves';
+  String get hanokJungmunMaterial11Title => 'Doors of wood and paper';
 
   @override
   String get hanokJungmunMaterial11Body =>
-      'Paper doors for the rooms, wooden leaves for the passage.';
+      'These are for the rooms. The passage gets two wooden leaves.';
 
   @override
   String get hanokJungmunResult11Title => 'One step over';
