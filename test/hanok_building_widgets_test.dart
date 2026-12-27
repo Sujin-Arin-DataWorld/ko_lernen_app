@@ -49,14 +49,14 @@ void main() {
     late int opened;
     late int dismissed;
 
-    Widget moment({bool reduced = false, double scale = 1}) {
+    Widget moment({bool reduced = false, double scale = 1, int stage = 8}) {
       opened = 0;
       dismissed = 0;
       return _app(
         SingleChildScrollView(
           child: HanokBuildingMoment(
             construction: _construction,
-            stage: 8,
+            stage: stage,
             picturePath: (_) => _picture,
             materialPath: (_) => _picture,
             onOpenHanok: () => opened++,
@@ -92,12 +92,21 @@ void main() {
       expect(find.text('서까래'), findsOneWidget);
       expect(find.text('Dachsparren'), findsOneWidget);
       expect(_key('hanok-moment-material-8'), findsOneWidget);
-      expect(_key('hanok-moment-picture-8'), findsNothing);
+      expect(_key('hanok-moment-ground-8'), findsNothing);
       expect(find.text('Schließen'), findsOneWidget);
       await tester.ensureVisible(_key('hanok-moment-open'));
       await tester.tap(_key('hanok-moment-open'));
       expect(opened, 1);
       expect(dismissed, 0);
+      await tester.pumpWidget(const SizedBox());
+    });
+
+    testWidgets('names the parts of the storehouse too', (tester) async {
+      await tester.pumpWidget(moment(reduced: true, stage: 17));
+      expect(find.text('막돌'), findsOneWidget);
+      expect(find.text('unbehauener Stein'), findsOneWidget);
+      expect(_key('hanok-moment-material-17'), findsOneWidget);
+      expect(tester.takeException(), isNull);
       await tester.pumpWidget(const SizedBox());
     });
 

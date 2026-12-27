@@ -42,14 +42,7 @@ Widget _sceneImage(BuildContext context, String name, Alignment alignment) =>
         final fallback = HanokRuinArt.fallback(name);
         return fallback == null
             ? const ColoredBox(color: _sky)
-            : Image(
-                image: hanokRuinImage(context, fallback),
-                fit: BoxFit.cover,
-                alignment: alignment,
-                gaplessPlayback: true,
-                excludeFromSemantics: true,
-                errorBuilder: (_, _, _) => const ColoredBox(color: _sky),
-              );
+            : _sceneImage(context, fallback, alignment);
       },
     );
 

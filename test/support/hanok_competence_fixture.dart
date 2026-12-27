@@ -1,3 +1,4 @@
+import 'package:ko_lernen_app/config/hanok_release.dart';
 import 'package:ko_lernen_app/models/course_mastery.dart';
 import 'package:ko_lernen_app/models/curriculum.dart';
 import 'package:ko_lernen_app/models/hanok_competence.dart';
@@ -13,6 +14,7 @@ HanokCompetenceProjection hanokCompetenceFixture({
   int b1Total = 4,
   int b2Completed = 0,
   int b2Total = 4,
+  bool buildsEstate = showUnfinishedHanok,
 }) {
   final units = <CourseUnit>[];
   final completed = <String>[];
@@ -41,5 +43,6 @@ HanokCompetenceProjection hanokCompetenceFixture({
   return HanokCompetenceProjection.fromSnapshot(
     snapshot: CourseMasterySnapshot(completedUnitIds: completed),
     courseUnits: units,
+    buildsEstate: buildsEstate,
   );
 }

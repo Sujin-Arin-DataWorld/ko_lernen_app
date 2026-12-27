@@ -95,6 +95,12 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
   Timer? _approach;
   String? _prepared;
 
+  /// Two-syllable signs that hang in the wrong order before the storehouse is
+  /// built. The scene mixes them; nothing here grades the learner.
+  static const _signWords = ['나무', '도구', '마루'];
+  int _sign = 0;
+  bool _signMissed = false;
+
   /// Stage whose Korean word is being said before its payment, if any.
   int? _voiceStage;
 
@@ -123,8 +129,8 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
 
   HanokRuinJourney _journey(YeopjeonWallet wallet) => HanokRuinJourney(
     steps: {...Storage.hanokRuinSteps, ..._unsavedSteps},
-    owned: wallet.sarangchaeOwnedStage,
-    eligible: wallet.sarangchaeEligibleStage,
+    owned: wallet.seasonOwnedStage,
+    eligible: wallet.seasonEligibleStage,
     balance: wallet.balance,
     showResult: _showResult,
   );
@@ -184,6 +190,8 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
       _picked = null;
       _opening = _bookOpen = _joined = _awake = false;
       _showResult = _busy = _failed = _estate = _near = false;
+      _signMissed = false;
+      _sign = 0;
       _voiceStage = null;
       _plot = HanokRuinPlot.sarangchae;
     });
@@ -265,7 +273,7 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
           return;
         }
         // Hearing the syllable is enough. Missing audio never blocks the yard.
-        unawaited(_speak());
+        unawaited(_speak(HanokRuinBookScene.syllable));
         setState(() {
           _joined = true;
           _finish(HanokRuinStep.book);
@@ -274,11 +282,47 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
     );
   }
 
-  Future<void> _speak() async {
+  /// The syllables of a sign, tapped in the order in which they are read.
+  void _hang(String syllable) {
+    final word = _signWords[_sign];
+    if (_letters.length == word.length || _letters.contains(syllable)) {
+      return;
+    }
+    if (word[_letters.length] != syllable) {
+      unawaited(_speak(word));
+      setState(() => _signMissed = true);
+      return;
+    }
+    setState(() {
+      _signMissed = false;
+      _letters.add(syllable);
+    });
+    if (_letters.length < word.length) {
+      return;
+    }
+    unawaited(_speak(word));
+    _join?.cancel();
+    _join = Timer(const Duration(milliseconds: 1200), () {
+      if (!mounted) {
+        return;
+      }
+      setState(() {
+        _letters.clear();
+        if (_sign + 1 < _signWords.length) {
+          _sign++;
+        } else {
+          _sign = 0;
+          _finish(HanokRuinStep.changgoSigns);
+        }
+      });
+    });
+  }
+
+  Future<void> _speak(String korean) async {
     try {
-      await SoriSpeech.speak(HanokRuinBookScene.syllable);
+      await SoriSpeech.speak(korean);
     } catch (_) {
-      // The speaker button next to the syllable offers another attempt.
+      // The speaker button next to the word offers another attempt.
     }
   }
 
@@ -293,6 +337,16 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
     setState(() => _finish(step));
   }
 
+  /// Leaves what was just finished and shows what comes next.
+  void _goOn() => setState(() => _showResult = false);
+
+  HanokStageCopy? _copy(BuildContext context, int stage) => hanokRuinResultCopy(
+    AppL10n.of(context),
+    stage,
+    construction: _construction,
+    language: Localizations.localeOf(context).languageCode,
+  );
+
   bool _speaking(HanokRuinJourney journey) =>
       !_estate &&
       journey.phase == HanokRuinPhase.material &&
@@ -304,7 +358,7 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
     if (_busy) {
       return;
     }
-    if (_construction == null) {
+    if (_copy(context, journey.stage) == null) {
       unawaited(_build(journey));
       return;
     }
@@ -328,10 +382,17 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
       _failed = false;
     });
     YeopjeonTransactionResult? result;
+    final estate = journey.site != HanokRuinSite.sarangchae;
     try {
+      if (estate && _unsavedSteps.isNotEmpty) {
+        // The ledger opens a new house only on a plot that is known as ready.
+        await _save();
+      }
       result =
           await (widget.buildNext ??
-              () => YeopjeonService.buildNext(YeopjeonBuilding.sarangchae))();
+              () => YeopjeonService.buildNext(
+                estate ? YeopjeonBuilding.estate : YeopjeonBuilding.sarangchae,
+              ))();
     } catch (_) {
       result = null;
     }
@@ -381,11 +442,14 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
       return;
     }
     final still = SoriMotion.reduceMotion(context);
+    final wallet = _wallet;
     setState(() {
       _estate = true;
       _voiceStage = null;
       _near = still;
-      _plot = HanokRuinPlot.sarangchae;
+      _plot = wallet == null
+          ? HanokRuinPlot.sarangchae
+          : HanokRuinPlot.of(_journey(wallet).site);
     });
     if (!still) {
       _approach = Timer(const Duration(milliseconds: 900), () {
@@ -431,7 +495,7 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
     }
     final view = _view(context, journey);
     final speaking = _speaking(journey);
-    final stage = speaking ? _construction?.stage(journey.stage) : null;
+    final word = speaking ? _copy(context, journey.stage) : null;
     return PopScope(
       canPop: !_estate && !_bookOpen && !speaking,
       onPopInvokedWithResult: (didPop, _) {
@@ -448,12 +512,12 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
       },
       child: FiveTabPicturePanel(
         picture: _picture(context, journey, view.title),
-        panelShare: stage == null ? .62 : .76,
-        panel: stage == null
+        panelShare: word == null ? .62 : .76,
+        panel: word == null
             ? _RuinPanel(view: view, busy: _busy || _opening)
             : _VoicePanel(
                 key: ValueKey('hanok-ruin-voice-$_voiceAttempt'),
-                stage: stage,
+                word: word,
                 onPlaced: () => unawaited(_build(journey)),
               ),
       ),
@@ -475,6 +539,8 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
           if (_estate)
             HanokRuinEstate(
               near: _near,
+              owned: journey.owned,
+              current: HanokRuinPlot.of(journey.site),
               selected: _plot,
               onSelected: (plot) => setState(() => _plot = plot),
             )
@@ -510,10 +576,12 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
                     : t.hanokRuinBookScene,
               ),
             // An open palm belongs where something is offered or shown: the
-            // old book on its desk and the yard that is ready for a house.
+            // old book on its desk, a plot that is ready for a house and the
+            // spot where a box stood a moment ago.
             if (!reading &&
                 (journey.phase == HanokRuinPhase.desk ||
-                    journey.phase == HanokRuinPhase.firstLesson))
+                    journey.phase == HanokRuinPhase.firstLesson ||
+                    journey.nextStep == HanokRuinStep.changgoBox))
               TravelerHand(
                 key: ValueKey('hanok-ruin-hand-${journey.phase.name}'),
                 traveler: _traveler,
@@ -606,6 +674,18 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
         action: t.hanokRuinSweepAction,
         onAction: () => _work(HanokRuinStep.yard),
       ),
+      HanokRuinPhase.clearing => _clearingView(t, journey),
+      HanokRuinPhase.moment => _momentView(t, journey),
+      HanokRuinPhase.firstLesson when journey.site == HanokRuinSite.changgo =>
+        _RuinView(
+          title: t.hanokChanggoReadyTitle,
+          term: '터',
+          gloss: t.hanokChanggoReadyGloss,
+          body: t.hanokChanggoReadyBody,
+          note: t.hanokRuinStudyHint,
+          action: t.hanokRuinStudy,
+          onAction: widget.onStudy,
+        ),
       HanokRuinPhase.firstLesson => _RuinView(
         title: t.hanokRuinCleanTitle,
         term: '마당',
@@ -616,8 +696,83 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
       ),
       HanokRuinPhase.material => _materialView(t, journey),
       HanokRuinPhase.result => _resultView(context, t, journey),
-      HanokRuinPhase.wall => _wallView(t, journey),
+      HanokRuinPhase.wall => switch (journey.site) {
+        HanokRuinSite.sarangchae => _wallView(t, journey),
+        HanokRuinSite.changgo => _changgoWallView(t, journey),
+      },
     };
+  }
+
+  _RuinView _clearingView(AppL10n t, HanokRuinJourney journey) {
+    final step = journey.nextStep!;
+    void work() => _work(step);
+    return switch (step) {
+      HanokRuinStep.changgoStones => _RuinView(
+        title: t.hanokChanggoStonesTitle,
+        term: '덩굴',
+        gloss: t.hanokChanggoStonesGloss,
+        body: t.hanokChanggoStonesBody,
+        action: t.hanokChanggoStonesButton,
+        onAction: work,
+      ),
+      HanokRuinStep.changgoGround => _RuinView(
+        title: t.hanokChanggoGroundTitle,
+        term: '두꺼비',
+        gloss: t.hanokChanggoGroundGloss,
+        body: t.hanokChanggoGroundBody,
+        action: t.hanokChanggoGroundButton,
+        onAction: work,
+      ),
+      _ => _RuinView(
+        title: t.hanokChanggoVinesTitle,
+        body: t.hanokChanggoVinesBody,
+        action: t.hanokChanggoVinesButton,
+        onAction: work,
+      ),
+    };
+  }
+
+  _RuinView _momentView(AppL10n t, HanokRuinJourney journey) {
+    final step = journey.nextStep!;
+    void finish() => setState(() => _finish(step));
+    return switch (step) {
+      HanokRuinStep.changgoBox => _RuinView(
+        title: t.hanokChanggoBoxTitle,
+        body: t.hanokChanggoBoxBody,
+        action: t.hanokChanggoBoxButton,
+        onAction: finish,
+      ),
+      HanokRuinStep.changgoPouch => _RuinView(
+        title: t.hanokChanggoPouchTitle,
+        body: t.hanokChanggoPouchBody,
+        action: t.hanokChanggoPouchButton,
+        onAction: finish,
+      ),
+      _ => _signsView(t),
+    };
+  }
+
+  _RuinView _signsView(AppL10n t) {
+    final word = _signWords[_sign];
+    final hung = _letters.length == word.length;
+    return _RuinView(
+      title: t.hanokChanggoSignsTitle,
+      term: hung || _sign > 0
+          ? _signWords.take(hung ? _sign + 1 : _sign).join(' · ')
+          : null,
+      body: _signMissed ? t.hanokChanggoSignsAgain : t.hanokChanggoSignsBody,
+      note: t.hanokChanggoSignsMeaning(switch (_sign) {
+        0 => t.hanokChanggoSignWood,
+        1 => t.hanokChanggoSignTool,
+        _ => t.hanokChanggoSignFloor,
+      }),
+      speak: word,
+      letters: [
+        for (final syllable in word.split('').reversed) (syllable, syllable),
+      ],
+      placed: _letters,
+      onLetter: _hang,
+    );
   }
 
   _RuinView _materialView(AppL10n t, HanokRuinJourney journey) {
@@ -633,10 +788,10 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
           ? t.yeopjeonNeedCoins(missing)
           : null,
       cost: missing > 0 ? null : cost,
-      many: hanokRuinSeveralPieces.contains(journey.stage),
+      many: hanokRuinSeveralPieces(journey.stage),
       action: missing > 0
           ? t.hanokRuinStudy
-          : hanokRuinSeveralPieces.contains(journey.stage)
+          : hanokRuinSeveralPieces(journey.stage)
           ? t.hanokRuinPayThem(cost, t.hanokRuinCoinName)
           : t.hanokRuinPay(cost, t.hanokRuinCoinName),
       onAction: missing > 0 ? widget.onStudy : () => _startBuild(journey),
@@ -648,30 +803,29 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
     AppL10n t,
     HanokRuinJourney journey,
   ) {
-    final stage = _construction?.stage(journey.stage);
-    final language = Localizations.localeOf(context).languageCode;
+    final copy = _copy(context, journey.stage);
+    final (action, onAction) = switch (journey) {
+      HanokRuinJourney(complete: true, site: HanokRuinSite.sarangchae) => (
+        t.hanokRuinWallGo,
+        () => setState(() => _finish(HanokRuinStep.wallStones)),
+      ),
+      HanokRuinJourney(complete: true) => (t.hanokChanggoOpen, _goOn),
+      HanokRuinJourney(momentWaits: true) => (t.hanokRuinSyllableAction, _goOn),
+      HanokRuinJourney(stageAvailable: true) => (
+        t.hanokRuinNextMaterial,
+        _goOn,
+      ),
+      HanokRuinJourney(stage: 1) => (t.hanokRuinStudyFirst, widget.onStudy),
+      _ => (t.hanokRuinStudy, widget.onStudy),
+    };
     return _RuinView(
-      title:
-          stage?.text('title', language) ??
-          t.fiveTabsConstructionStage(journey.stage),
-      term: stage?.term,
-      gloss: stage?.text('gloss', language),
-      body: stage?.text('caption', language),
-      note: journey.complete || journey.stageAvailable
-          ? null
-          : t.hanokRuinStudyHint,
-      action: journey.complete
-          ? t.hanokRuinWallGo
-          : journey.stageAvailable
-          ? t.hanokRuinNextMaterial
-          : journey.stage == 1
-          ? t.hanokRuinStudyFirst
-          : t.hanokRuinStudy,
-      onAction: journey.complete
-          ? () => setState(() => _finish(HanokRuinStep.wallStones))
-          : journey.stageAvailable
-          ? () => setState(() => _showResult = false)
-          : widget.onStudy,
+      title: copy?.title ?? t.fiveTabsConstructionStage(journey.siteStage),
+      term: copy?.term,
+      gloss: copy?.gloss,
+      body: copy?.body,
+      note: onAction == widget.onStudy ? t.hanokRuinStudyHint : null,
+      action: action,
+      onAction: onAction,
     );
   }
 
@@ -689,13 +843,43 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
           gloss: t.hanokRuinWeedsTerm,
           body: t.hanokRuinWall2Body,
           action: t.hanokRuinWall2Action,
-          onAction: () => _work(HanokRuinStep.wallDone),
+          onAction: () {
+            // The finished wall stays until the learner turns to the next plot.
+            _showResult = true;
+            _work(HanokRuinStep.wallDone);
+          },
         ),
         _ => _RuinView(
           title: t.hanokRuinWall3Title,
           term: '돌담',
           gloss: t.hanokRuinWall3Term,
           body: t.hanokRuinWall3Body,
+          action: t.hanokRuinSyllableAction,
+          onAction: _goOn,
+        ),
+      };
+
+  _RuinView _changgoWallView(AppL10n t, HanokRuinJourney journey) =>
+      switch (journey.wallCourses) {
+        0 => _RuinView(
+          title: t.hanokChanggoWall1Title,
+          term: '두꺼비',
+          gloss: t.hanokChanggoGroundGloss,
+          body: t.hanokChanggoWall1Body,
+          action: t.hanokChanggoWall1Button,
+          onAction: () => _work(HanokRuinStep.changgoWallStones),
+        ),
+        1 => _RuinView(
+          title: t.hanokChanggoWall2Title,
+          body: t.hanokChanggoWall2Body,
+          action: t.hanokChanggoWall2Button,
+          onAction: () => _work(HanokRuinStep.changgoWallDone),
+        ),
+        _ => _RuinView(
+          title: t.hanokChanggoWall3Title,
+          term: '담',
+          gloss: t.hanokChanggoWall3Gloss,
+          body: t.hanokChanggoWall3Body,
           action: t.hanokRuinStudy,
           onAction: widget.onStudy,
         ),
@@ -703,27 +887,33 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
 
   _RuinView _plotView(AppL10n t, HanokRuinJourney journey) {
     final plot = _plot;
-    final site = plot == HanokRuinPlot.sarangchae;
+    final owned = journey.owned;
+    final first = plot == HanokRuinPlot.sarangchae;
+    final current = plot == HanokRuinPlot.of(journey.site);
+    final done = plot.isComplete(owned);
+    final room = first && done;
     return _RuinView(
       title: hanokRuinPlotName(t, plot),
       term: plot.korean,
-      body: switch (plot) {
-        HanokRuinPlot.gate => t.hanokRuinPlotGate,
-        HanokRuinPlot.sarangchae =>
-          journey.complete
-              ? t.hanokRuinPlotDone
-              : journey.owned == 0
-              ? t.hanokRuinPlotStart
-              : t.hanokRuinPlotBuilding,
-        _ => t.hanokRuinPlotEmpty(plot.index + 1, HanokRuinPlot.plotCount),
-      },
-      note: site
-          ? t.hanokRuinPlotStages(journey.owned, HanokRuinJourney.stageCount)
+      body: plot == HanokRuinPlot.gate
+          ? t.hanokRuinPlotGate
+          : done
+          ? (first ? t.hanokRuinPlotDone : t.hanokRuinPlotStands)
+          : plot.built(owned) > 0
+          ? t.hanokRuinPlotBuilding
+          : current
+          ? (first ? t.hanokRuinPlotStart : t.hanokRuinPlotNext)
+          : t.hanokRuinPlotEmpty(plot.index + 1, HanokRuinPlot.plotCount),
+      note: current || plot.built(owned) > 0
+          ? t.hanokRuinPlotStages(
+              plot.built(owned),
+              plot.building!.stageCount,
+            )
           : null,
       link: t.cultureStoriesTitle,
       onLink: widget.onStories,
-      action: site && journey.complete ? t.hanokRuinRoom : null,
-      onAction: site && journey.complete ? widget.onRoom : null,
+      action: room ? t.hanokRuinRoom : null,
+      onAction: room ? widget.onRoom : null,
     );
   }
 }

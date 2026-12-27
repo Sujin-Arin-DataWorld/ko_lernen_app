@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import '../../l10n/generated/app_localizations.dart';
+import '../../widgets/sori/c_gallery/c_materials.dart';
 import '../../widgets/sori/tokens.dart';
 import 'hanok_ruin_journey.dart';
 import 'hanok_ruin_scene.dart';
@@ -22,17 +23,25 @@ String hanokRuinPlotName(AppL10n t, HanokRuinPlot plot) => switch (plot) {
   HanokRuinPlot.sadang => t.hanokRuinNameSadang,
 };
 
-/// Valley first, then the plots. It never draws a house that is not built;
-/// the picture only knows the gate and empty ground.
+/// Valley first, then the plots. It never draws a house that is not built: the
+/// picture only knows the gate and empty ground, and the pins tell the rest.
 class HanokRuinEstate extends StatelessWidget {
   const HanokRuinEstate({
     super.key,
     required this.near,
+    required this.owned,
+    required this.current,
     required this.selected,
     required this.onSelected,
   });
 
   final bool near;
+
+  /// Built season stages; see [HanokEstateBuilding].
+  final int owned;
+
+  /// The plot being cleared or built on now.
+  final HanokRuinPlot current;
   final HanokRuinPlot selected;
   final ValueChanged<HanokRuinPlot> onSelected;
 
@@ -138,6 +147,16 @@ class HanokRuinEstate extends StatelessWidget {
                                     ),
                                     plot: plot,
                                     label: hanokRuinPlotName(t, plot),
+                                    progress: plot.built(owned) == 0
+                                        ? null
+                                        : t.hanokRuinPlotStages(
+                                            plot.built(owned),
+                                            plot.building!.stageCount,
+                                          ),
+                                    current: plot == current,
+                                    complete:
+                                        plot.building != null &&
+                                        plot.isComplete(owned),
                                     selected: plot == selected,
                                     onSelected: () => onSelected(plot),
                                   ),
@@ -163,12 +182,20 @@ class _Pin extends StatefulWidget {
     super.key,
     required this.plot,
     required this.label,
+    required this.progress,
+    required this.current,
+    required this.complete,
     required this.selected,
     required this.onSelected,
   });
 
   final HanokRuinPlot plot;
   final String label;
+
+  /// Spoken only; the panel below shows the same count for the chosen plot.
+  final String? progress;
+  final bool current;
+  final bool complete;
   final bool selected;
   final VoidCallback onSelected;
 
@@ -181,7 +208,8 @@ class _PinState extends State<_Pin> {
 
   @override
   Widget build(BuildContext context) {
-    final start = widget.plot == HanokRuinPlot.sarangchae;
+    final complete = widget.complete;
+    final start = widget.current && !complete;
     final size = start ? 32.0 : 24.0;
     // Pointer taps are resolved by the map; this node serves screen readers
     // and keyboards with its own full-size target.
@@ -190,6 +218,7 @@ class _PinState extends State<_Pin> {
       button: true,
       selected: widget.selected,
       label: widget.label,
+      value: widget.progress,
       onTap: widget.onSelected,
       child: FocusableActionDetector(
         mouseCursor: SystemMouseCursors.click,
@@ -209,7 +238,11 @@ class _PinState extends State<_Pin> {
             alignment: Alignment.center,
             decoration: BoxDecoration(
               shape: BoxShape.circle,
-              color: start ? const Color(0xfff2b63c) : const Color(0xfffff3dc),
+              color: complete
+                  ? CPalette.deepJade
+                  : start
+                  ? const Color(0xfff2b63c)
+                  : const Color(0xfffff3dc),
               border: Border.all(
                 color: widget.selected || _focused
                     ? Colors.white
@@ -231,6 +264,8 @@ class _PinState extends State<_Pin> {
                       size: 16,
                       color: Color(0xff3b2417),
                     )
+                  : complete
+                  ? const Icon(Icons.check, size: 16, color: CPalette.paper)
                   : Text(
                       '${widget.plot.index + 1}',
                       textScaler: TextScaler.noScaling,

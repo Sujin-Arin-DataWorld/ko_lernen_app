@@ -199,7 +199,11 @@ class _YeopjeonWalletCardState extends State<YeopjeonWalletCard> {
                   style: type.label,
                 ),
               ] else if (!widget.compact) ...[
-                for (final building in YeopjeonBuilding.values) ...[
+                // The estate line after the Sarangchae is built in the Hanok tab.
+                for (final building in const [
+                  YeopjeonBuilding.sarangchae,
+                  YeopjeonBuilding.b2,
+                ]) ...[
                   const SizedBox(height: Spacing.lg),
                   Text(
                     building == YeopjeonBuilding.sarangchae

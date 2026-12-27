@@ -493,14 +493,14 @@
     {
       "id": "changgo_6_material",
       "title": {
-        "ko": "첫날의 기와",
-        "de": "Ziegel vom ersten Tag",
-        "en": "Tiles from day one"
+        "ko": "새 기와",
+        "de": "Neue Ziegel fürs Dach",
+        "en": "New tiles for the roof"
       },
       "body": {
-        "ko": "직접 골라 둔 기와에 새 기와를 보태요.",
-        "de": "Zu den alten, die du aufgehoben hast, kommen neue dazu.",
-        "en": "New ones join the old ones you saved."
+        "ko": "한 줄씩 올려 긴 지붕을 덮어요.",
+        "de": "Reihe für Reihe decken sie das lange Dach.",
+        "en": "Row by row, they cover the long roof."
       },
       "button": {
         "ko": "엽전 {cost}개로 가져오기",
@@ -547,9 +547,9 @@
     {
       "id": "changgo_7_material",
       "title": {
-        "ko": "널과 회반죽",
-        "de": "Bretter und Kalkputz",
-        "en": "Boards and lime plaster"
+        "ko": "널과 외, 짚",
+        "de": "Bretter, Latten und Stroh",
+        "en": "Boards, lath and straw"
       },
       "body": {
         "ko": "세 면만 막고 앞은 비워 둬요.",

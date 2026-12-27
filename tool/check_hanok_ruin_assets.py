@@ -2,7 +2,7 @@
 """Compare the ruin scenes with their manifest. --write records new renders.
 
     python3 tool/check_hanok_ruin_assets.py          # check
-    python3 tool/check_hanok_ruin_assets.py --write  # after adding p09..p16
+    python3 tool/check_hanok_ruin_assets.py --write  # after adding renders
 """
 
 import argparse
@@ -22,6 +22,9 @@ SIZES = {
     **{f's{i:02}': SCENE for i in range(17)},
     **{f'p{i:02}': SCENE for i in range(1, 17)},
     **{f'w{i}': SCENE for i in range(1, 4)},
+    **{f'changgo_n{i}': SCENE for i in range(4)},
+    **{f'changgo_{kind}{i:02}': SCENE for kind in 'ck' for i in range(1, 9)},
+    **{f'changgo_e{i}': SCENE for i in range(1, 4)},
     'g0': SCENE,
     **{f'g{i}': (368, 689) for i in range(1, 6)},
     'map': (1080, 1440),
@@ -65,7 +68,7 @@ def scan(root):
             'bytes': len(data),
         })
     return {
-        'purpose': 'Hanok tab scenes: ruin, 16 Sarangchae stages, wall, gate, plot map',
+        'purpose': 'Hanok tab scenes: ruin, 16 Sarangchae stages, wall, 8 Changgo stages, gate, plot map',
         'canon': 'docs/hanok_canon/ruin/README.md',
         'release': 'Excluded from the public bundle by tool/prepare_public_hanok_bundle.py',
         'assets': assets,

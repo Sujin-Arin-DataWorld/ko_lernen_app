@@ -179,16 +179,16 @@ class _RuinPanel extends StatelessWidget {
 
 /// The word of the coming part, said or only heard, before anything is paid.
 class _VoicePanel extends StatelessWidget {
-  const _VoicePanel({super.key, required this.stage, required this.onPlaced});
-  final SarangchaeConstructionStage stage;
+  const _VoicePanel({super.key, required this.word, required this.onPlaced});
+  final HanokStageCopy word;
   final VoidCallback onPlaced;
 
   @override
   Widget build(BuildContext context) => SingleChildScrollView(
     primary: false,
     child: HanokPartVoiceStep(
-      term: stage.term,
-      gloss: stage.text('gloss', Localizations.localeOf(context).languageCode),
+      term: word.term,
+      gloss: word.gloss,
       // Both answers count the same, so the choice is not passed on.
       onPlaced: (_) => onPlaced(),
     ),

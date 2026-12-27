@@ -14075,4 +14075,301 @@ class AppL10nDe extends AppL10n {
   @override
   String get travelerMoonrise =>
       'Pflaumenfarbener Mantel und schwarzer Hut mit breiter Krempe';
+
+  @override
+  String get hanokChanggoVinesTitle => 'Hier soll der Speicher hin';
+
+  @override
+  String get hanokChanggoVinesBody =>
+      'Ranken haben alles überwuchert. Zieht alle zusammen!';
+
+  @override
+  String get hanokChanggoVinesButton => 'Kräftig ziehen';
+
+  @override
+  String get hanokChanggoStonesTitle => 'Alle auf dem Hosenboden!';
+
+  @override
+  String get hanokChanggoStonesGloss => 'Ranke';
+
+  @override
+  String get hanokChanggoStonesBody =>
+      'Die Ranken sind weg. Darunter liegen Steine.';
+
+  @override
+  String get hanokChanggoStonesButton => 'Steine umdrehen';
+
+  @override
+  String get hanokChanggoGroundTitle => 'Hier wohnt schon jemand';
+
+  @override
+  String get hanokChanggoGroundGloss => 'Kröte';
+
+  @override
+  String get hanokChanggoGroundBody =>
+      'Die Kröte will nicht weg. Sie bekommt einen Platz im Schatten.';
+
+  @override
+  String get hanokChanggoGroundButton => 'Boden feststampfen';
+
+  @override
+  String get hanokChanggoReadyTitle => 'Der Boden ist fest';
+
+  @override
+  String get hanokChanggoReadyGloss => 'Bauplatz';
+
+  @override
+  String get hanokChanggoReadyBody => 'Jetzt kann hier gebaut werden.';
+
+  @override
+  String get hanokChanggoSignsTitle => 'Die Schilder sind durcheinander';
+
+  @override
+  String get hanokChanggoSignsBody =>
+      'Dokkaebi hat sie geschrieben. Bring die Silben in die richtige Reihenfolge.';
+
+  @override
+  String hanokChanggoSignsMeaning(String gloss) {
+    return 'Auf dem Schild soll stehen: $gloss';
+  }
+
+  @override
+  String get hanokChanggoSignsAgain =>
+      'Hör noch einmal hin. Welche Silbe kommt zuerst?';
+
+  @override
+  String get hanokChanggoSignWood => 'Holz, Baum';
+
+  @override
+  String get hanokChanggoSignTool => 'Werkzeug';
+
+  @override
+  String get hanokChanggoSignFloor => 'Holzboden';
+
+  @override
+  String get hanokChanggoMaterial1Title => 'Ein Haufen Feldsteine';
+
+  @override
+  String get hanokChanggoMaterial1Body =>
+      'Jeder sieht anders aus. Sie kommen so in den Sockel, wie sie sind.';
+
+  @override
+  String get hanokChanggoResult1Title => 'Steine, wie sie sind';
+
+  @override
+  String get hanokChanggoResult1Gloss => 'unbehauener Stein';
+
+  @override
+  String get hanokChanggoResult1Body =>
+      'Unbehauene Steine fassen einen langen, niedrigen Sockel ein.';
+
+  @override
+  String get hanokChanggoMaterial2Title => 'Vierzehn Stützen';
+
+  @override
+  String get hanokChanggoMaterial2Body =>
+      'Sieben kommen nach vorn, sieben nach hinten.';
+
+  @override
+  String get hanokChanggoResult2Title => 'Stützen in zwei Reihen';
+
+  @override
+  String get hanokChanggoResult2Gloss => 'Holzstütze';
+
+  @override
+  String get hanokChanggoResult2Body =>
+      'Vierzehn Stützen teilen das Haus in sechs Felder.';
+
+  @override
+  String get hanokChanggoMaterial3Title => 'Lange und kurze Hölzer';
+
+  @override
+  String get hanokChanggoMaterial3Body =>
+      'Aus den langen werden Pfetten, aus den kurzen Balken.';
+
+  @override
+  String get hanokChanggoResult3Title => 'Alles hängt zusammen';
+
+  @override
+  String get hanokChanggoResult3Gloss => 'Pfette';
+
+  @override
+  String get hanokChanggoResult3Body =>
+      'Die Pfetten werden später das lange Dach tragen.';
+
+  @override
+  String get hanokChanggoMaterial4Title => 'Bündel von Dachsparren';
+
+  @override
+  String get hanokChanggoMaterial4Body =>
+      'Dafür taugen nur dünne, gerade Stämme.';
+
+  @override
+  String get hanokChanggoResult4Title => 'Das Dach reicht weiter';
+
+  @override
+  String get hanokChanggoResult4Gloss => 'Dachüberstand';
+
+  @override
+  String get hanokChanggoResult4Body =>
+      'Die Sparren ragen über die Wand hinaus und halten den Regen ab.';
+
+  @override
+  String get hanokChanggoMaterial5Title => 'Breite Bretter';
+
+  @override
+  String get hanokChanggoMaterial5Body =>
+      'Sie werden dicht an dicht auf die Sparren gelegt.';
+
+  @override
+  String get hanokChanggoResult5Title => 'Brett für Brett wird es dunkler';
+
+  @override
+  String get hanokChanggoResult5Gloss => 'Dachschalung';
+
+  @override
+  String get hanokChanggoResult5Body =>
+      'Die Bretter tragen später die Dachziegel.';
+
+  @override
+  String get hanokChanggoMaterial6Title => 'Neue Ziegel fürs Dach';
+
+  @override
+  String get hanokChanggoMaterial6Body =>
+      'Reihe für Reihe decken sie das lange Dach.';
+
+  @override
+  String get hanokChanggoResult6Title => 'Die höchste Linie des Dachs';
+
+  @override
+  String get hanokChanggoResult6Gloss => 'Dachfirst';
+
+  @override
+  String get hanokChanggoResult6Body =>
+      'Wo sich beide Dachflächen treffen, liegt der First.';
+
+  @override
+  String get hanokChanggoMaterial7Title => 'Bretter, Latten und Stroh';
+
+  @override
+  String get hanokChanggoMaterial7Body =>
+      'Drei Seiten werden geschlossen, vorn bleibt es offen.';
+
+  @override
+  String get hanokChanggoResult7Title => 'Drei Seiten sind zu';
+
+  @override
+  String get hanokChanggoResult7Gloss => 'Bretterwand';
+
+  @override
+  String get hanokChanggoResult7Body =>
+      'Hinten Bretter, an den Seiten Lehm und Kalkputz.';
+
+  @override
+  String get hanokChanggoMaterial8Title => 'Zwölf Türflügel';
+
+  @override
+  String get hanokChanggoMaterial8Body =>
+      'Sie sind aus Brettern gebaut und haben Griffe aus Eisen.';
+
+  @override
+  String get hanokChanggoResult8Title => 'Dein Speicher ist fertig';
+
+  @override
+  String get hanokChanggoResult8Gloss => 'Brettertür';
+
+  @override
+  String get hanokChanggoResult8Body =>
+      'Sechs Felder, zwölf Türflügel. Jetzt lässt sich alles schließen.';
+
+  @override
+  String get hanokChanggoBoxTitle => 'Da stand eben eine Kiste';
+
+  @override
+  String get hanokChanggoBoxBody =>
+      'Sie war mit einer Schnur verknotet. Wer sie hingestellt hat, weißt du nicht.';
+
+  @override
+  String get hanokChanggoBoxButton => 'Nur das notieren';
+
+  @override
+  String get hanokChanggoOpen => 'Speicher öffnen';
+
+  @override
+  String get hanokChanggoPouchTitle => 'Ein leerer Beutel';
+
+  @override
+  String get hanokChanggoPouchBody =>
+      'Dokkaebi weiß selbst nicht, warum er ihn behalten muss. Jetzt liegt er in seinem Fach.';
+
+  @override
+  String get hanokChanggoPouchButton => 'Gut aufbewahren';
+
+  @override
+  String get hanokChanggoWall1Title => 'Eine Kröte im Weg';
+
+  @override
+  String get hanokChanggoWall1Body =>
+      'Hier soll die Mauer hin. Die Kröte bleibt sitzen.';
+
+  @override
+  String get hanokChanggoWall1Button => 'Steine setzen';
+
+  @override
+  String get hanokChanggoWall2Title => 'Hier bleibt ein Loch';
+
+  @override
+  String get hanokChanggoWall2Body =>
+      'Ein flacher Stein liegt jetzt über der Kröte wie ein Dach.';
+
+  @override
+  String get hanokChanggoWall2Button => 'Lücken füllen';
+
+  @override
+  String get hanokChanggoWall3Title => 'Eine Tür für die Kröte';
+
+  @override
+  String get hanokChanggoWall3Gloss => 'Mauer';
+
+  @override
+  String get hanokChanggoWall3Body =>
+      'Als Nächstes: 중문간채, das zweite Tor auf dem Weg ins Innere.';
+
+  @override
+  String get hanokBuildLine17 =>
+      'Nach dieser Einheit setzt du den Steinsockel für den Speicher.';
+
+  @override
+  String get hanokBuildLine18 =>
+      'Nach dieser Einheit stellst du die Stützen für den Speicher auf.';
+
+  @override
+  String get hanokBuildLine19 =>
+      'Nach dieser Einheit verbindest du die Stützen mit Balken und Pfetten.';
+
+  @override
+  String get hanokBuildLine20 =>
+      'Nach dieser Einheit bringst du die Dachsparren am Speicher an.';
+
+  @override
+  String get hanokBuildLine21 =>
+      'Nach dieser Einheit legst du die Bretter aufs Speicherdach.';
+
+  @override
+  String get hanokBuildLine22 =>
+      'Nach dieser Einheit deckst du den Speicher mit Ziegeln.';
+
+  @override
+  String get hanokBuildLine23 =>
+      'Nach dieser Einheit schließt du drei Wände des Speichers.';
+
+  @override
+  String get hanokBuildLine24 =>
+      'Nach dieser Einheit hängst du die Türen ein und stellst den Speicher fertig.';
+
+  @override
+  String get hanokRuinPlotNext => 'Hier geht es weiter.';
+
+  @override
+  String get hanokRuinPlotStands => 'Dieses Haus steht wieder.';
 }

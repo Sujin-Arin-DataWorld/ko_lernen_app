@@ -14008,4 +14008,299 @@ class AppL10nEn extends AppL10n {
   @override
   String get travelerMoonrise =>
       'Plum-coloured coat and a black wide-brimmed hat';
+
+  @override
+  String get hanokChanggoVinesTitle => 'This is where the storehouse goes';
+
+  @override
+  String get hanokChanggoVinesBody =>
+      'Vines have covered everything. Everybody pull!';
+
+  @override
+  String get hanokChanggoVinesButton => 'Pull the vines';
+
+  @override
+  String get hanokChanggoStonesTitle => 'Everyone\'s on their backside!';
+
+  @override
+  String get hanokChanggoStonesGloss => 'vine';
+
+  @override
+  String get hanokChanggoStonesBody =>
+      'The vines are gone. Now you can see the stones.';
+
+  @override
+  String get hanokChanggoStonesButton => 'Lift the stones';
+
+  @override
+  String get hanokChanggoGroundTitle => 'Somebody lives here';
+
+  @override
+  String get hanokChanggoGroundGloss => 'toad';
+
+  @override
+  String get hanokChanggoGroundBody =>
+      'The toad isn\'t moving. It gets a shady spot of its own.';
+
+  @override
+  String get hanokChanggoGroundButton => 'Stamp the ground';
+
+  @override
+  String get hanokChanggoReadyTitle => 'The ground is firm';
+
+  @override
+  String get hanokChanggoReadyGloss => 'building site';
+
+  @override
+  String get hanokChanggoReadyBody => 'Now you can build here.';
+
+  @override
+  String get hanokChanggoSignsTitle => 'The signs are mixed up';
+
+  @override
+  String get hanokChanggoSignsBody =>
+      'Dokkaebi wrote them. Put the syllables in the right order.';
+
+  @override
+  String hanokChanggoSignsMeaning(String gloss) {
+    return 'The sign should say: $gloss';
+  }
+
+  @override
+  String get hanokChanggoSignsAgain =>
+      'Listen once more. Which syllable comes first?';
+
+  @override
+  String get hanokChanggoSignWood => 'wood, tree';
+
+  @override
+  String get hanokChanggoSignTool => 'tool';
+
+  @override
+  String get hanokChanggoSignFloor => 'wooden floor';
+
+  @override
+  String get hanokChanggoMaterial1Title => 'A pile of rough stones';
+
+  @override
+  String get hanokChanggoMaterial1Body =>
+      'No two are alike. They go in just as they are.';
+
+  @override
+  String get hanokChanggoResult1Title => 'Stones as they come';
+
+  @override
+  String get hanokChanggoResult1Gloss => 'undressed stone';
+
+  @override
+  String get hanokChanggoResult1Body =>
+      'Undressed stones edge a long, low base.';
+
+  @override
+  String get hanokChanggoMaterial2Title => 'Fourteen posts';
+
+  @override
+  String get hanokChanggoMaterial2Body =>
+      'Seven for the front, seven for the back.';
+
+  @override
+  String get hanokChanggoResult2Title => 'Posts in two rows';
+
+  @override
+  String get hanokChanggoResult2Gloss => 'timber post';
+
+  @override
+  String get hanokChanggoResult2Body =>
+      'Fourteen posts divide the building into six bays.';
+
+  @override
+  String get hanokChanggoMaterial3Title => 'Long timbers and short ones';
+
+  @override
+  String get hanokChanggoMaterial3Body =>
+      'The long ones become purlins, the short ones beams.';
+
+  @override
+  String get hanokChanggoResult3Title => 'Tying the posts together';
+
+  @override
+  String get hanokChanggoResult3Gloss => 'purlin';
+
+  @override
+  String get hanokChanggoResult3Body => 'The purlins will carry the long roof.';
+
+  @override
+  String get hanokChanggoMaterial4Title => 'Bundles of rafters';
+
+  @override
+  String get hanokChanggoMaterial4Body =>
+      'Only slim, straight timbers will do.';
+
+  @override
+  String get hanokChanggoResult4Title => 'The eaves reach out';
+
+  @override
+  String get hanokChanggoResult4Gloss => 'eaves';
+
+  @override
+  String get hanokChanggoResult4Body =>
+      'The rafters reach past the walls to keep the rain off.';
+
+  @override
+  String get hanokChanggoMaterial5Title => 'Wide boards';
+
+  @override
+  String get hanokChanggoMaterial5Body =>
+      'They go side by side on top of the rafters.';
+
+  @override
+  String get hanokChanggoResult5Title => 'Closing the sky, board by board';
+
+  @override
+  String get hanokChanggoResult5Gloss => 'roof boarding';
+
+  @override
+  String get hanokChanggoResult5Body => 'The boards make a bed for the tiles.';
+
+  @override
+  String get hanokChanggoMaterial6Title => 'New tiles for the roof';
+
+  @override
+  String get hanokChanggoMaterial6Body =>
+      'Row by row, they cover the long roof.';
+
+  @override
+  String get hanokChanggoResult6Title => 'The highest line of the roof';
+
+  @override
+  String get hanokChanggoResult6Gloss => 'roof ridge';
+
+  @override
+  String get hanokChanggoResult6Body =>
+      'The ridge runs where the two slopes meet.';
+
+  @override
+  String get hanokChanggoMaterial7Title => 'Boards, lath and straw';
+
+  @override
+  String get hanokChanggoMaterial7Body =>
+      'Three sides get closed. The front stays open.';
+
+  @override
+  String get hanokChanggoResult7Title => 'Closed on three sides';
+
+  @override
+  String get hanokChanggoResult7Gloss => 'plank wall';
+
+  @override
+  String get hanokChanggoResult7Body =>
+      'Planks at the back, earth and lime plaster at the sides.';
+
+  @override
+  String get hanokChanggoMaterial8Title => 'Twelve door leaves';
+
+  @override
+  String get hanokChanggoMaterial8Body =>
+      'They\'re made of planks and fitted with iron handles.';
+
+  @override
+  String get hanokChanggoResult8Title => 'Your storehouse is complete';
+
+  @override
+  String get hanokChanggoResult8Gloss => 'plank door';
+
+  @override
+  String get hanokChanggoResult8Body =>
+      'Six bays, twelve door leaves. Now everything can be shut.';
+
+  @override
+  String get hanokChanggoBoxTitle => 'There was a box just now';
+
+  @override
+  String get hanokChanggoBoxBody =>
+      'It was tied with a knotted cord. You don\'t know who left it there.';
+
+  @override
+  String get hanokChanggoBoxButton => 'Note only that';
+
+  @override
+  String get hanokChanggoOpen => 'Open the storehouse';
+
+  @override
+  String get hanokChanggoPouchTitle => 'An empty pouch';
+
+  @override
+  String get hanokChanggoPouchBody =>
+      'Dokkaebi doesn\'t know why he can\'t throw it away. It\'s safe in his own bay now.';
+
+  @override
+  String get hanokChanggoPouchButton => 'Keep it safe';
+
+  @override
+  String get hanokChanggoWall1Title => 'A toad in the way';
+
+  @override
+  String get hanokChanggoWall1Body =>
+      'The wall has to go here. The toad stays put.';
+
+  @override
+  String get hanokChanggoWall1Button => 'Place the stones';
+
+  @override
+  String get hanokChanggoWall2Title => 'Leave this bit open';
+
+  @override
+  String get hanokChanggoWall2Body =>
+      'A flat stone now sits over the toad like a roof.';
+
+  @override
+  String get hanokChanggoWall2Button => 'Fill the gaps';
+
+  @override
+  String get hanokChanggoWall3Title => 'A door for the toad';
+
+  @override
+  String get hanokChanggoWall3Gloss => 'wall';
+
+  @override
+  String get hanokChanggoWall3Body =>
+      'Next up: 중문간채, the second gate on the way in.';
+
+  @override
+  String get hanokBuildLine17 =>
+      'After this unit, you’ll lay the stone base for the storehouse.';
+
+  @override
+  String get hanokBuildLine18 =>
+      'After this unit, you’ll raise the posts of the storehouse.';
+
+  @override
+  String get hanokBuildLine19 =>
+      'After this unit, you’ll join the posts with beams and purlins.';
+
+  @override
+  String get hanokBuildLine20 =>
+      'After this unit, you’ll put up the rafters of the storehouse.';
+
+  @override
+  String get hanokBuildLine21 =>
+      'After this unit, you’ll lay the boards on the storehouse roof.';
+
+  @override
+  String get hanokBuildLine22 =>
+      'After this unit, you’ll tile the roof of the storehouse.';
+
+  @override
+  String get hanokBuildLine23 =>
+      'After this unit, you’ll close three walls of the storehouse.';
+
+  @override
+  String get hanokBuildLine24 =>
+      'After this unit, you’ll hang the doors and finish the storehouse.';
+
+  @override
+  String get hanokRuinPlotNext => 'This is where you go on.';
+
+  @override
+  String get hanokRuinPlotStands => 'This house stands again.';
 }
