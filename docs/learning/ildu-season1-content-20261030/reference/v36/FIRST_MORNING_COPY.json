@@ -1,0 +1,438 @@
+{
+  "schema": "hangulsori-first-morning-copy/1.0",
+  "status": "confirmed_revision_2026-12-27_native_review_pending",
+  "date": "2026-12-27",
+  "script": "STORY_V3_6_PROLOGUE.md",
+  "reference": "/home/claude/d/demo/index.html, 2026-12-26 (읽기 전용 참고)",
+  "rules": {
+    "address": {
+      "ko": "해요체",
+      "de": "du (여럿이 함께 하면 ihr)",
+      "en": "you"
+    },
+    "terms": "돌·풀·마당은 그림과 소리로만 보여 준다. 읽기 문제로 내지 않는다.",
+    "paid": "paid=false인 화면은 엽전을 내지도 받지도 않는다. {cost}에는 앱의 기존 가격을 넣는다.",
+    "playerView": "버튼을 누를 때 보이는 주인공 그림. 번호는 PLAYER_PICTURES.md. 고른 여행자의 그림을 쓰고, 빈 목록이면 주인공을 보이지 않는다.",
+    "review": "원어민 검수 전"
+  },
+  "common": {
+    "overviewOpen": {
+      "ko": "전체 보기",
+      "de": "Ganzes Gehöft",
+      "en": "Whole estate"
+    },
+    "overviewBack": {
+      "ko": "마당으로 돌아가기",
+      "de": "Zurück zum Hof",
+      "en": "Back to the courtyard"
+    },
+    "plotEmpty": {
+      "ko": "{total}곳 중 {n}번째 터예요. 아직 돌만 남아 있어요.",
+      "de": "Platz {n} von {total}. Hier liegen nur noch Steine.",
+      "en": "Plot {n} of {total}. Only stones are left here."
+    },
+    "gatePin": {
+      "ko": "다시 섰어요. 빗장만 아직 삐뚤어요.",
+      "de": "Steht wieder. Nur der Riegel sitzt noch schief.",
+      "en": "Standing again. Only the bolt is still crooked."
+    }
+  },
+  "screens": [
+    {
+      "id": "gate",
+      "title": {
+        "ko": "대문이 다시 섰어요",
+        "de": "Das Tor steht wieder",
+        "en": "The gate stands again"
+      },
+      "body": {
+        "ko": "도깨비가 다시 세웠어요. 빗장 하나만 아직 삐뚤어요.",
+        "de": "Dokkaebi hat es aufgebaut. Nur der Riegel sitzt noch schief.",
+        "en": "Dokkaebi rebuilt it. Only the bolt is still crooked."
+      },
+      "button": {
+        "ko": "대문 열기",
+        "de": "Tor öffnen",
+        "en": "Open the gate"
+      },
+      "term": null,
+      "gloss": null,
+      "note": {
+        "ko": "이곳은 기억 속의 집이에요. 함양의 일두고택은 지금도 서 있어요.",
+        "de": "Dieses Gehöft ist eine Erinnerung. Das echte Ildu Gotaek steht bis heute in Hamyang.",
+        "en": "This house is a memory. The real Ildu Gotaek still stands in Hamyang."
+      },
+      "script": "아침 1",
+      "demoStep": 0,
+      "paid": false,
+      "playerView": [
+        "H3"
+      ]
+    },
+    {
+      "id": "book_found",
+      "title": {
+        "ko": "낡은 책",
+        "de": "Das alte Buch",
+        "en": "The old book"
+      },
+      "body": {
+        "ko": "서안 위에 책이 있어요. 글자가 다 사라졌어요.",
+        "de": "Auf dem Pult liegt ein Buch. Seine Schrift ist verschwunden.",
+        "en": "There's a book on the desk. Its writing is gone."
+      },
+      "button": {
+        "ko": "책 펼치기",
+        "de": "Buch öffnen",
+        "en": "Open the book"
+      },
+      "term": null,
+      "gloss": null,
+      "script": "아침 2",
+      "demoStep": 1,
+      "paid": false,
+      "playerView": [
+        "H4"
+      ]
+    },
+    {
+      "id": "book_assemble",
+      "title": {
+        "ko": "첫 글자를 맞춰 보세요",
+        "de": "Setz das erste Zeichen ein",
+        "en": "Put the first letter together"
+      },
+      "body": null,
+      "button": null,
+      "term": null,
+      "gloss": null,
+      "script": "아침 2 · LQ-01",
+      "demoStep": 2,
+      "pieces": [
+        {
+          "glyph": "ㅇ",
+          "label": {
+            "ko": "동그라미, 첫자리에서는 소리가 없어요",
+            "de": "Kreis, stummer Anlaut",
+            "en": "Circle, silent at the start"
+          }
+        },
+        {
+          "glyph": "ㅏ",
+          "label": {
+            "ko": "모음 ㅏ",
+            "de": "Vokal a",
+            "en": "Vowel a"
+          }
+        }
+      ],
+      "paid": false,
+      "playerView": [
+        "H2"
+      ]
+    },
+    {
+      "id": "book_restored",
+      "title": {
+        "ko": "“아!”",
+        "de": "„아!“",
+        "en": "“아!”"
+      },
+      "body": {
+        "ko": "첫 글자는 이런 소리예요. 책이 다시 기억을 찾고 있어요.",
+        "de": "So klingt das erste Zeichen: a, wie in „Tag“. Das Buch erinnert sich wieder.",
+        "en": "This is how the first letter sounds: a, as in “father”. The book is remembering again."
+      },
+      "button": {
+        "ko": "계속",
+        "de": "Weiter",
+        "en": "Continue"
+      },
+      "term": null,
+      "gloss": null,
+      "script": "아침 2 · LQ-01",
+      "demoStep": 3,
+      "paid": false,
+      "playerView": [
+        "H2"
+      ]
+    },
+    {
+      "id": "talsunbi_wakes",
+      "title": {
+        "ko": "탈선비가 깨어났어요",
+        "de": "TalSunbi ist wach",
+        "en": "TalSunbi is awake"
+      },
+      "body": {
+        "ko": "책 속에서 오래 잠들어 있던 도깨비의 친구예요.",
+        "de": "Dokkaebis alter Freund hat lange in diesem Buch geschlafen.",
+        "en": "Dokkaebi's old friend had been asleep in this book for a very long time."
+      },
+      "button": {
+        "ko": "마당으로",
+        "de": "Zurück in den Hof",
+        "en": "Back to the courtyard"
+      },
+      "term": null,
+      "gloss": null,
+      "script": "아침 2 · LQ-01",
+      "demoStep": null,
+      "paid": false,
+      "playerView": []
+    },
+    {
+      "id": "clean_start",
+      "title": {
+        "ko": "마당부터 치워요",
+        "de": "Erst wird aufgeräumt",
+        "en": "First, we clear up"
+      },
+      "body": {
+        "ko": "도깨비도 거들어요. 쓸 만한 건 모아 둬요.",
+        "de": "Dokkaebi packt mit an. Was noch etwas taugt, hebt ihr auf.",
+        "en": "Dokkaebi lends a hand. Anything still useful gets saved."
+      },
+      "button": {
+        "ko": "쓸 만한 것 고르기",
+        "de": "Brauchbares aussuchen",
+        "en": "Pick out what's useful"
+      },
+      "term": null,
+      "gloss": null,
+      "script": "아침 3 · 하나",
+      "demoStep": 4,
+      "paid": false,
+      "playerView": [
+        "H4"
+      ]
+    },
+    {
+      "id": "clean_stones_done",
+      "title": {
+        "ko": "가지런히 쌓았어요",
+        "de": "Sortiert und gestapelt",
+        "en": "Sorted and stacked"
+      },
+      "body": {
+        "ko": "돌과 기와와 나무는 마당에 남겨 둬요. 또 쓸 데가 있어요.",
+        "de": "Steine, Ziegel und Holz bleiben im Hof. Ihr braucht sie noch.",
+        "en": "Stones, tiles and timber stay in the courtyard. You'll need them again."
+      },
+      "button": {
+        "ko": "풀 베기",
+        "de": "Gras schneiden",
+        "en": "Cut the grass"
+      },
+      "term": "돌",
+      "gloss": {
+        "ko": "돌",
+        "de": "Stein",
+        "en": "stone"
+      },
+      "script": "아침 3 · 하나 → 둘",
+      "demoStep": 5,
+      "paid": false,
+      "playerView": [
+        "H6"
+      ]
+    },
+    {
+      "id": "clean_grass_done",
+      "title": {
+        "ko": "집터가 보여요",
+        "de": "Der Bauplatz kommt zum Vorschein",
+        "en": "There's the building site"
+      },
+      "body": {
+        "ko": "풀 밑에 집 한 채 자리가 숨어 있었어요.",
+        "de": "Unter dem Gras lag der Platz für ein ganzes Haus.",
+        "en": "A place for a whole house was hiding under the grass."
+      },
+      "button": {
+        "ko": "마당 쓸기",
+        "de": "Hof fegen",
+        "en": "Sweep the courtyard"
+      },
+      "term": "풀",
+      "gloss": {
+        "ko": "풀",
+        "de": "Gras, Unkraut",
+        "en": "grass, weeds"
+      },
+      "script": "아침 3 · 둘 → 셋",
+      "demoStep": 6,
+      "paid": false,
+      "playerView": [
+        "H5"
+      ]
+    },
+    {
+      "id": "clean_done",
+      "title": {
+        "ko": "마당이 깨끗해졌어요",
+        "de": "Der Hof ist sauber",
+        "en": "The courtyard is clean"
+      },
+      "body": {
+        "ko": "이제 여기에 새 집이 설 수 있어요.",
+        "de": "Jetzt kann hier etwas Neues stehen.",
+        "en": "Now something new can stand here."
+      },
+      "button": {
+        "ko": "첫 수업으로",
+        "de": "Zur ersten Lektion",
+        "en": "To the first lesson"
+      },
+      "term": "마당",
+      "gloss": {
+        "ko": "마당",
+        "de": "Hof",
+        "en": "courtyard"
+      },
+      "script": "아침 3 · 셋",
+      "demoStep": 7,
+      "paid": false,
+      "playerView": []
+    },
+    {
+      "id": "site_material",
+      "title": {
+        "ko": "말뚝과 새끼줄",
+        "de": "Pflöcke und Strohseil",
+        "en": "Pegs and straw rope"
+      },
+      "body": {
+        "ko": "방이 어디쯤 놓일지 줄로 표시해요.",
+        "de": "Damit steckst du ab, wo die Räume liegen.",
+        "en": "Use them to mark out where the rooms will be."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "script": "터 닦기",
+      "demoStep": 8,
+      "paid": true,
+      "playerView": [
+        "H0"
+      ]
+    },
+    {
+      "id": "site_done",
+      "title": {
+        "ko": "방마다 자리가 생겼어요",
+        "de": "Platz für jeden Raum",
+        "en": "A place for each room"
+      },
+      "body": {
+        "ko": "먼저, 살아갈 자리를 그려요.",
+        "de": "Zuerst entsteht ein Ort zum Leben.",
+        "en": "First comes a place to live."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "칸",
+      "gloss": {
+        "ko": "칸",
+        "de": "Gefach",
+        "en": "bay"
+      },
+      "script": "터 닦기 · 1/16",
+      "demoStep": 9,
+      "paid": false,
+      "playerView": [
+        "H5"
+      ]
+    },
+    {
+      "id": "wall_gap",
+      "title": {
+        "ko": "담에 구멍이 났어요",
+        "de": "Eine Lücke in der Mauer",
+        "en": "A gap in the wall"
+      },
+      "body": {
+        "ko": "집은 섰는데 옆 담이 아직 무너져 있어요.",
+        "de": "Das Haus steht. Die Mauer daneben ist noch eingestürzt.",
+        "en": "The house is up. The wall beside it is still down."
+      },
+      "button": {
+        "ko": "돌 가져오기",
+        "de": "Steine herbringen",
+        "en": "Bring the stones"
+      },
+      "term": null,
+      "gloss": null,
+      "script": "담 한 구간",
+      "paid": false,
+      "playerView": [
+        "H4"
+      ]
+    },
+    {
+      "id": "wall_half",
+      "title": {
+        "ko": "돌 위에 돌",
+        "de": "Stein auf Stein",
+        "en": "Stone on stone"
+      },
+      "body": {
+        "ko": "첫날 직접 골라 둔 돌이에요.",
+        "de": "Das sind die Steine vom ersten Tag. Du hast sie selbst aufgehoben.",
+        "en": "These are the stones from day one. You picked them out yourself."
+      },
+      "button": {
+        "ko": "더 쌓기",
+        "de": "Weiter mauern",
+        "en": "Keep building"
+      },
+      "term": "돌",
+      "gloss": {
+        "ko": "돌",
+        "de": "Stein",
+        "en": "stone"
+      },
+      "script": "담 한 구간",
+      "paid": false,
+      "playerView": [
+        "H2"
+      ]
+    },
+    {
+      "id": "wall_done",
+      "title": {
+        "ko": "이제 마당이 아늑해요",
+        "de": "Der Hof ist wieder ein Hof",
+        "en": "It feels like a courtyard again"
+      },
+      "body": {
+        "ko": "다음은 창고예요. 거기도 먼저 치워요.",
+        "de": "Als Nächstes: 창고, der Speicher. Auch dort wird zuerst aufgeräumt.",
+        "en": "Next up: 창고, the storehouse. That plot gets cleared first, too."
+      },
+      "button": {
+        "ko": "계속",
+        "de": "Weiter",
+        "en": "Continue"
+      },
+      "term": "돌담",
+      "gloss": {
+        "ko": "돌담",
+        "de": "Steinmauer",
+        "en": "stone wall"
+      },
+      "script": "담 한 구간 → 창고",
+      "paid": false,
+      "playerView": [
+        "F2"
+      ]
+    }
+  ]
+}
