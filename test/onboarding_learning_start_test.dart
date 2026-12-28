@@ -332,7 +332,9 @@ void main() {
         await tester.ensureVisible(startLesson);
         await tester.tap(startLesson);
         await pumpSoriStage(tester, frames: 3);
-        expect(find.text(t.hangulStartBeginLesson), findsOneWidget);
+        // F01 opens with the six first-reading screens.
+        expect(find.text(t.hangulOriginsLetterTitle), findsOneWidget);
+        expect(find.text(t.hangulStartNext), findsOneWidget);
         expect(Storage.recentCatalogActivityId(SoriStageTab.learn), isNull);
         expect(Storage.xp, 0);
         nav.currentState!.popUntil((route) => route.isFirst);

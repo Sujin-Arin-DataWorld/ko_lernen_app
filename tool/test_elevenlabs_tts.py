@@ -54,6 +54,26 @@ class ElevenLabsTtsTest(unittest.TestCase):
         with self.assertRaises(E.Budget):
             runner.run("v", "안녕하세요", [("female", "안녕하세요")])
 
+    def test_upload_skips_flagged_character_and_finished_clips(self):
+        pairs = [("female", "가방"), ("male", "나무"), ("female", "이상"), ("maya", "네")]
+        for pair in pairs:
+            os.makedirs(os.path.dirname(E.out_path(pair)), exist_ok=True)
+            with open(E.out_path(pair), "wb") as fh:
+                fh.write(b"x")
+        with open(os.path.join(E.OUT, "check_these.csv"), "w", encoding="utf-8-sig") as fh:
+            fh.write("이상,9.9\n")
+        commands = []
+
+        def runner(argv, check):
+            commands.append(argv)
+
+        with mock.patch.object(E.G, "gcloud_argv", lambda *a: ["gcloud", *a]):
+            self.assertEqual(E.upload(pairs, runner), (2, 1))
+            self.assertEqual(E.upload(pairs, runner), (0, 1))
+        self.assertEqual(len(commands), 2)
+        sources = [a for c in commands for a in c if a.endswith(".mp3")]
+        self.assertEqual(sources, [E.out_path(p) for p in pairs[:2]])
+
     def test_letters_use_one_voice_and_scopes_partition_the_corpus(self):
         stable, cast, rest, every = (
             E.select(s) for s in ("stable", "cast", "rest", "all"))
