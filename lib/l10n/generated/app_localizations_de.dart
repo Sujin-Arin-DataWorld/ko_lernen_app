@@ -14253,20 +14253,20 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get hanokChanggoMaterial7Body =>
-      'Drei Seiten werden geschlossen, vorn bleibt es offen.';
+      'Drei Felder bleiben offen. Dort kommen später die Türen hin.';
 
   @override
-  String get hanokChanggoResult7Title => 'Drei Seiten sind zu';
+  String get hanokChanggoResult7Title => 'Wände gegen Wind und Regen';
 
   @override
   String get hanokChanggoResult7Gloss => 'Bretterwand';
 
   @override
   String get hanokChanggoResult7Body =>
-      'Hinten Bretter, an den Seiten Lehm und Kalkputz.';
+      'Vorn stehen Bretterwände, an der Seite eine dicke Lehmwand.';
 
   @override
-  String get hanokChanggoMaterial8Title => 'Zwölf Türflügel';
+  String get hanokChanggoMaterial8Title => 'Sechs Türflügel';
 
   @override
   String get hanokChanggoMaterial8Body =>
@@ -14280,7 +14280,7 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get hanokChanggoResult8Body =>
-      'Sechs Felder, zwölf Türflügel. Jetzt lässt sich alles schließen.';
+      'Drei Türen mit je zwei Flügeln. Das erste Feld bleibt ein offener Schuppen.';
 
   @override
   String get hanokChanggoBoxTitle => 'Da stand eben eine Kiste';

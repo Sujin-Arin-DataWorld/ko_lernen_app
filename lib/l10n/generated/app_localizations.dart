@@ -24207,13 +24207,13 @@ abstract class AppL10n {
   /// No description provided for @hanokChanggoMaterial7Body.
   ///
   /// In de, this message translates to:
-  /// **'Drei Seiten werden geschlossen, vorn bleibt es offen.'**
+  /// **'Drei Felder bleiben offen. Dort kommen später die Türen hin.'**
   String get hanokChanggoMaterial7Body;
 
   /// No description provided for @hanokChanggoResult7Title.
   ///
   /// In de, this message translates to:
-  /// **'Drei Seiten sind zu'**
+  /// **'Wände gegen Wind und Regen'**
   String get hanokChanggoResult7Title;
 
   /// No description provided for @hanokChanggoResult7Gloss.
@@ -24225,13 +24225,13 @@ abstract class AppL10n {
   /// No description provided for @hanokChanggoResult7Body.
   ///
   /// In de, this message translates to:
-  /// **'Hinten Bretter, an den Seiten Lehm und Kalkputz.'**
+  /// **'Vorn stehen Bretterwände, an der Seite eine dicke Lehmwand.'**
   String get hanokChanggoResult7Body;
 
   /// No description provided for @hanokChanggoMaterial8Title.
   ///
   /// In de, this message translates to:
-  /// **'Zwölf Türflügel'**
+  /// **'Sechs Türflügel'**
   String get hanokChanggoMaterial8Title;
 
   /// No description provided for @hanokChanggoMaterial8Body.
@@ -24255,7 +24255,7 @@ abstract class AppL10n {
   /// No description provided for @hanokChanggoResult8Body.
   ///
   /// In de, this message translates to:
-  /// **'Sechs Felder, zwölf Türflügel. Jetzt lässt sich alles schließen.'**
+  /// **'Drei Türen mit je zwei Flügeln. Das erste Feld bleibt ein offener Schuppen.'**
   String get hanokChanggoResult8Body;
 
   /// No description provided for @hanokChanggoBoxTitle.
