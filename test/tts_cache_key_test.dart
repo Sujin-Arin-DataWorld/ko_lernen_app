@@ -13,6 +13,18 @@ void main() {
     expect(TtsVoicePolicy.resolve(text: '감사합니다', voice: 'male'), 'male');
   });
 
+  test('a character keeps their own clip inside the female/male folder', () {
+    expect(TtsVoicePolicy.resolve(text: '네', voice: 'maya'), 'maya');
+    expect(
+      TtsCacheKey.forRequest(voice: 'maya', text: ' 네 ').storagePath,
+      'tts/v3/female/d39cf11f4e679bc1c9b0f38e28e7b84d39a3431c.mp3',
+    );
+    expect(
+      TtsCacheKey.forRequest(voice: 'daniel', text: '네').storagePath,
+      'tts/v3/male/e4fad4a6ff745fde6357789885262729a5fbd018.mp3',
+    );
+  });
+
   test('v3 cache keys isolate newly synthesized audio from old objects', () {
     final key = TtsCacheKey.forRequest(voice: 'female', text: '안녕하세요');
 

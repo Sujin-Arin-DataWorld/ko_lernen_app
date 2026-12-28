@@ -159,6 +159,32 @@ void main() {
     },
   );
 
+  test('a character line prefers their clip and falls back when missing', () async {
+    const text = '갑자기 취소해서 미안해.';
+    final maya = TtsCacheKey.forRequest(voice: 'maya', text: text);
+    final female = TtsCacheKey.forRequest(voice: 'female', text: text);
+    expect(await TtsCanonicalManifest.contains(maya), isTrue);
+    expect(await maya.bundledAssetPath(), isNull);
+    expect(await female.bundledAssetPath(), isNull);
+    final available = <String, Uint8List>{
+      female.storagePath: _validMp3(marker: 3),
+    };
+    final requested = <String>[];
+    TtsService.setCacheDirForTesting(sandbox);
+    TtsService.setCanonicalDownloadForTesting((key) async {
+      requested.add(key.storagePath);
+      return available[key.storagePath];
+    });
+
+    final fallback = await TtsService.resolveAudioForTesting(text, 'maya');
+    expect(requested, [maya.storagePath, female.storagePath]);
+    expect(fallback?.path, endsWith(female.localFileName));
+
+    available[maya.storagePath] = _validMp3(marker: 5);
+    final own = await TtsService.resolveAudioForTesting(text, 'maya');
+    expect(own?.path, endsWith(maya.localFileName));
+  });
+
   test('private text never enters canonical download or disk cache', () async {
     var downloads = 0;
     TtsService.setCacheDirForTesting(sandbox);

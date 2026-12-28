@@ -20,6 +20,7 @@ import 'tts_bundled_manifest.dart';
 import 'tts_installation_id.dart';
 import 'tts_cache_key.dart';
 import 'tts_canonical_manifest.dart';
+import 'tts_cast_voices.dart';
 import 'tts_private_cache.dart';
 import 'tts_private_playback.dart';
 import 'tts_public_web_audio.dart';
@@ -239,7 +240,9 @@ class TtsVoicePolicy {
     if (voice == TtsRecordedJamo.voiceTag) {
       return voice;
     }
-    if (voice == 'female' || voice == 'male') {
+    if (voice == 'female' ||
+        voice == 'male' ||
+        ttsCastVoices.containsKey(voice)) {
       return voice;
     }
     final normalizedText = text.trim();
@@ -420,7 +423,8 @@ class TtsPlaybackEngine {
     _cancellation?.complete();
     final cancellation = Completer<void>();
     _cancellation = cancellation;
-    final normalizedVoice = voice == 'male' ? 'male' : 'female';
+    final normalizedVoice =
+        voice == 'male' || ttsCastVoices.containsKey(voice) ? voice : 'female';
     final rates = TtsPlaybackRates.compose(
       baseRate: baseRate,
       multiplier: rateMultiplier,
@@ -1082,6 +1086,7 @@ class TtsService {
     String text,
     String voice, {
     bool allowSynthesis = true,
+    bool castClipOnly = false,
   }) async {
     if (voice == TtsRecordedJamo.voiceTag) {
       try {
@@ -1101,6 +1106,22 @@ class TtsService {
         );
       }
       return null;
+    }
+    // A character clip is only ever looked up, never synthesized. Without one
+    // the line is spoken in the character's plain female/male voice.
+    final castFolder = ttsCastVoices[voice];
+    if (castFolder != null && !castClipOnly) {
+      return await _resolveAudio(
+            text,
+            voice,
+            allowSynthesis: false,
+            castClipOnly: true,
+          ) ??
+          await _resolveAudio(
+            text,
+            castFolder,
+            allowSynthesis: allowSynthesis,
+          );
     }
     final key = TtsCacheKey.forRequest(voice: voice, text: text);
     final introductionBytes = await TtsBundledIntroduction.bytesFor(key);

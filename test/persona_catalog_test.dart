@@ -8,6 +8,7 @@ import 'package:ko_lernen_app/models/persona_presentation.dart';
 import 'package:ko_lernen_app/models/scenario.dart';
 import 'package:ko_lernen_app/models/scenario_character.dart';
 
+import 'package:ko_lernen_app/services/tts_cast_voices.dart';
 import 'support/scenario_json.dart';
 
 void main() {
@@ -95,7 +96,9 @@ void main() {
           expect(scene.dialog.any((line) => line.speaker == id), isTrue);
           expect(
             scene.voiceForSpeaker(id),
-            ScenarioCharacterCatalog.profileFor(id)!.voice,
+            ttsCastVoices.containsKey(id)
+                ? id
+                : ScenarioCharacterCatalog.profileFor(id)!.voice,
           );
         }
       }

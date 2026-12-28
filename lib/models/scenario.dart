@@ -17,6 +17,7 @@ library;
 
 export 'learner_level.dart';
 
+import '../services/tts_cast_voices.dart';
 import 'curriculum.dart' show SpeechStyle, SpeechStyleX;
 import 'learner_level.dart';
 import 'scenario_character.dart';
@@ -394,7 +395,8 @@ class Scenario {
     final resolved = resolvedCharacterIdForSpeaker(speaker);
     final profile = ScenarioCharacterCatalog.profileFor(resolved);
     if (profile != null) {
-      return profile.voice;
+      // Characters with their own recordings speak in that voice.
+      return ttsCastVoices.containsKey(profile.id) ? profile.id : profile.voice;
     }
     return speaker.trim().toLowerCase() == 'user' ? 'female' : 'male';
   }

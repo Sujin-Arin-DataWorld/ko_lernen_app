@@ -2,6 +2,8 @@ import 'dart:convert';
 
 import 'package:crypto/crypto.dart';
 
+import 'tts_cast_voices.dart';
+
 /// Immutable, revisioned address for one synthesized TTS request.
 ///
 /// The same `{voice}|{text}` SHA-1 input is deliberately shared with the
@@ -42,19 +44,23 @@ final class TtsCacheKey {
     required String voice,
     required String text,
   }) {
-    final normalizedVoice = voice == 'male' ? 'male' : 'female';
+    final folder =
+        ttsCastVoices[voice] ?? (voice == 'male' ? 'male' : 'female');
+    final speaker = ttsCastVoices.containsKey(voice) ? voice : folder;
     final normalizedText = text.trim();
     final hash = sha1
-        .convert(utf8.encode('$normalizedVoice|$normalizedText'))
+        .convert(utf8.encode('$speaker|$normalizedText'))
         .toString();
     return TtsCacheKey._(
       revision: currentRevision,
-      voice: normalizedVoice,
+      voice: folder,
       hash: hash,
     );
   }
 
   final String revision;
+
+  /// Storage folder: always `female` or `male`, also for character clips.
   final String voice;
   final String hash;
 
