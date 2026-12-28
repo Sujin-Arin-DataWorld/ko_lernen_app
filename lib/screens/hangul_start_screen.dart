@@ -742,17 +742,17 @@ class _HangulStartScreenState extends State<HangulStartScreen>
 
   Widget _originsVisual() {
     final (asset, label) = switch (_item) {
-      0 => ('letter', '안녕'),
-      1 => ('history', null),
-      2 => ('sound', 'ㅁ'),
-      3 => ('vowel', 'ㅏ'),
-      4 => ('build', 'ㅁ + ㅏ'),
-      _ => ('result', '마'),
+      0 => ('origins-letter.jpg', '안녕'),
+      1 => ('origins-history.jpg', null),
+      2 => ('origins-sound.jpg', 'ㅁ'),
+      3 => ('origins-vowel.jpg', 'ㅏ'),
+      4 => ('origins-build.jpg', 'ㅁ + ㅏ'),
+      _ => ('origins-result.jpg', '마'),
     };
     return ClipRRect(
-      borderRadius: BorderRadius.circular(12),
+      borderRadius: BorderRadius.circular(SoriRadius.sm),
       child: Image.asset(
-        '${HangulStartStyle.art}origins-$asset.jpg',
+        '${HangulStartStyle.art}$asset',
         height: HangulStartStyle.compact(context) ? 132 : 274,
         fit: BoxFit.contain,
         semanticLabel: label,
@@ -1004,6 +1004,7 @@ class _HangulStartScreenState extends State<HangulStartScreen>
             ),
             if (done || _hint) Text(target, style: HangulStartStyle.korean(34)),
             if (done || _hint) _small(romanizeKorean(target)),
+            // l10n: exempt — compares the Korean target, not shown as text.
             if (done && target == '아' && _lesson?.id == _originsLesson)
               const HangulStartArt('celadon-a', height: 84, onPaper: true),
           ],
